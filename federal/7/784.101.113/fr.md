@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20070401-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er avril 2007)
+du 9 décembre 1997 (Etat le 1er mars 2009)
 
 L’Office fédéral de la communication,
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1,
@@ -42,7 +42,7 @@ RS 784.101.1
 3
 RS 784.104
 4
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 989).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 989).
 
 1
 
@@ -68,28 +68,27 @@ clients du service téléphonique public (4e édition)
 2.
 
 Prescriptions techniques et administratives concernant la qualité du service
-universel (3e édition)
+universel (5e édition)
 
 3.
 
 Prescriptions techniques et administratives concernant l’acheminement et la
-localisation des appels d’urgence (9e édition)
+localisation des appels d’urgence (10e édition)
 
 4.
 
 Prescriptions techniques et administratives concernant la communication et
 la publication des interfaces pour l’accès aux réseaux de télécommunication
-(4e édition)
+(5e édition)
 
 5.
 
-Prescriptions techniques et administratives concernant le justificatif des
-taxes (2e édition)
+…
 
 6.
 
 Prescriptions techniques et administratives concernant les caractéristiques
-d’interface du service universel (2e édition)
+d’interface du service universel (4e édition)
 
 7.
 
@@ -98,12 +97,13 @@ ligne appelante (1re édition)
 
 8.
 
-...
+…
 
 Le texte de ces prescriptions n’est publié ni au RO ni au RS.
 Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
-case postale, 2501 Bienne (voir RO 2001 3130, 2002 2673 4226, 2003 3246 4769,
-2005 673 2327 5033, 2007 989).
+case postale, 2501 Bienne ou téléchargé à l’adresse www.bakom.admin.ch.
+(voir RO 2001 3130, 2002 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989,
+2009 715).
 
 Services de télécommunication et ressources d’adressage
 
@@ -115,7 +115,7 @@ Plans nationaux de numérotation et prescriptions techniques
 et administratives relatives aux ressources d’adressage6
 1.
 
-...
+…
 
 2.
 
@@ -168,9 +168,9 @@ de numérotation télex F.69 (1re édition)
 
 Le texte de ces plans et de ces prescriptions n’est publié ni dans le RO ni dans le RS.
 Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
-case postale, 2501 Bienne ou téléchargé à l’adresse www.bakom.admin.ch (voir RO 1999
-600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276
-368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989).
+case postale, 2501 Bienne ou téléchargé à l’adresse www.bakom.admin.ch
+(voir RO 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
+2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989).
 Approuvé par la Commission fédérale de la communication le 20 août 2003.
 Approuvé par la Commission fédérale de la communication le 28 fév. 2007.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
