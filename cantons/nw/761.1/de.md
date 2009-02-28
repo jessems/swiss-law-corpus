@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/64020/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/64025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ Art. 8
 
 2. örtlich
 
-1 Die Durchführung der generellen Sozialhilfe obliegt gemäss den Bestimmungen von Art. 19-24 den Politischen
+1 Die Durchführung der generellen Sozialhilfe obliegt gemäss den Bestimmungen von Art. 19–24 den Politischen
 Gemeinden und dem Kanton.
 2 Die Durchführung der individuellen Sozialhilfe obliegt jener Politischen Gemeinde, in der die hilfeempfangende
 Person den Unterstützungswohnsitz gemäss den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die
@@ -180,7 +180,7 @@ Regierungsrat
 
 1 Dem Regierungsrat obliegt die Oberaufsicht über das Sozialhilfewesen.
 2 Er ist im Rahmen der gesetzlichen Vorschriften und bestehender vertraglicher Verpflichtungen insbesondere
-zuständig zur Gewährung von Beiträgen im Sinne der Art. 58-65, wobei er nicht an die verfassungsmässigen
+zuständig zur Gewährung von Beiträgen im Sinne der Art. 58–65, wobei er nicht an die verfassungsmässigen
 Finanzkompetenzen gebunden ist.
 
 III.
@@ -422,7 +422,7 @@ Art. 41
 
 Nidwaldner Heimatgemeinde
 
-Werden einer Person mit Nidwaldner Kantonsbürgerrecht und mit aus-serkantonalem Unterstützungswohnsitz
+Werden einer Person mit Nidwaldner Kantonsbürgerrecht und mit ausserkantonalem Unterstützungswohnsitz
 Unterstützungen im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger entrichtet, ist im
 Rahmen dieser Bundesgesetzgebung die Heimatgemeinde kostenersatzpflichtig.
 C.
@@ -449,7 +449,7 @@ Art. 43
 
 Grundsatz
 
-Aufsichtsbehörde im Sinne der Bundesgesetzgebung über die Adop-tionsvermittlung 3 ist die zuständige Direktion; sie
+Aufsichtsbehörde im Sinne der Bundesgesetzgebung über die Adoptionsvermittlung 3 ist die zuständige Direktion; sie
 entscheidet über Gesuche um die Bewilligung der Vermittlung von Kindern zur späteren Adoption.
 3.
 
@@ -457,18 +457,18 @@ Aufnahme von Personen in Privathaushalte, Heime oder ähnliche Einrichtungen
 
 Art. 44
 
-Bewilligungspflicht
+Bewilligungspflicht 16
 
-1 Wer Behinderten, Betreuungsbedürftigen oder Personen über 65 Jahren gewerbsmässig Unterkunft, Betreuung und
-Pflege gewährt, bedarf einer Bewilligung der zuständigen Direktion und untersteht ihrer Aufsicht.
+1 Wer Behinderten, Betreuungsbedürftigen oder Personen über 65 Jahren gewerbsmässig Unterkunft und Betreuung
+gewährt, bedarf einer Bewilligung der zuständigen Direktion und untersteht ihrer Aufsicht.
 2 Die Bewilligung ist zu erteilen, wenn das Wohlergehen der Behinderten, Betreuungsbedürftigen oder der Personen
-über 65 Jahren gewährleistet ist. Insbesondere muss eine angemessene körperliche und soziale Betreuung durch
-Fachpersonal sichergestellt werden und es müssen die notwendigen Einrichtungen vorhanden sein.
+über 65 Jahren gewährleistet ist. Insbesondere muss eine angemessene Betreuung durch Fachpersonal sichergestellt
+werden und es müssen die notwendigen Einrichtungen vorhanden sein.
 3 Die zuständige Direktion hat die Bewilligung zu entziehen, wenn das Wohlergehen der betreuten Personen nicht
 mehr gewährleistet ist.
 4 Einrichtungen, welche gestützt auf die Bundesgesetzgebung über die Invalidenversicherung 4 eine eidgenössische
 
-Anerkennung besitzen, sind für die Gewährung von Unterkunft, Betreuung und Pflege von der Bewilligungspflicht
+Anerkennung besitzen, sind für die Gewährung von Unterkunft und Betreuung von der Bewilligungspflicht
 ausgenommen.
 4.
 
@@ -953,9 +953,9 @@ Art. 77
 Umbenennung
 
 Die Landratskanzlei wird ermächtigt, bei der Nachführung der Nidwaldner Gesetzessammlung in den jeweiligen
-Gesetzen, Verordnungen und Reglementen die Begriffe «Fürsorgebehörde», «Fürsorgedirektion»
-und «Fürsorgekommission» durch die Begriffe «Sozialbehörde», «Sozial-direktion»
-beziehungsweise «Sozialkommission» zu ersetzen.
+Gesetzen, Verordnungen und Reglementen die Begriffe «Fürsorgebehörde», «Fürsorgedirektion» und
+«Fürsorgekommission» durch die Begriffe «Sozialbehörde», «Sozialdirektion» beziehungsweise «Sozialkommission» zu
+ersetzen.
 Art. 78
 
 Aufhebung des Gemeindeverbandes
@@ -1066,3 +1066,8 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraf
 15
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1403, 1845; in Kraft seit 1. Oktober 2008
+
+16
+
+A 2007, 889; Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199; Datum des
+Inkrafttretens: 1. März 2009
