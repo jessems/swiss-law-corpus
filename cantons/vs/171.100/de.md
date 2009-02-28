@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2009-02-11"
-source: "https://www.lexfind.ch/tolv/95878/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/95883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1589,7 +1589,7 @@ Eine allgemeine Diskussion wird nicht eröffnet, ausser der Grosse Rat beschlies
 3
 Danach wird die Resolution der Abstimmung unterbreitet.
 
-g) Einfache Anfrage
+g) Schriftliche Anfrage
 Art. 1431 Behandlung
 1
 Der Staatsrat antwortet schriftlich innert zwei Monaten seit dem Tage der
@@ -1721,18 +1721,15 @@ Eine jährliche Präsidialentschädigung von 30 000 Franken.
 Eine jährliche Sekretariatsentschädigung von 20 000 Franken.
 Eine Entschädigung von 250 Franken pro offizielle Repräsentation, inklusive
 Chauffeurkosten, aber maximal 500 Franken pro Tag.
-Eine Sessionsentschädigung von 250 Franken pro Tag und 180 Franken pro
-Halbtag, sowie eine Entschädigung von 250 Franken pro Sitzung des Büros.
+Eine Sessionsentschädigung von 200 Franken Halbtag. 2
 Erster Vizepräsident des Grossen Rates
 Eine Jahresentschädigung von 7000 Franken.
-Eine Sessionsentschädigung von 250 Franken pro Tag und 180 Franken pro
-Halbtag.
+Eine Sessionsentschädigung von 200 Franken pro Halbtag. 2
 Eine Entschädigung von 250 Franken pro offizielle Repräsentation, inklusive
 Chauffeurkosten, aber maximal 500 Franken pro Tag.
 Zweiter Vizepräsident des Grossen Rates
 Eine Jahresentschädigung von 4000 Franken.
-Eine Sessionsentschädigung von 250 Franken pro Tag und 180 Franken pro
-Halbtag.
+Eine Sessionsentschädigung von 200 Franken pro Halbtag. 2
 Eine Entschädigung von 250 Franken pro offizielle Repräsentation, inklusive
 Chauffeurkosten, aber maximal 500 Franken pro Tag.
 Fraktionspräsidenten2
@@ -1741,20 +1738,21 @@ Büro
 Eine Entschädigung von 250 Franken pro Sitzung.
 Abgeordnete und Suppleanten2
 Ein Sitzungsgeld von 200 Franken pro Halbtag im Grossen Rat und in den
+Kommissionen, sofern der Abgeordnete oder Suppleant nicht gleichzeitig im
+Plenum sitzt.
+Diese gleichen Entschädigungen werden den Mitgliedern des Büros des Gros-
 
 36
 
 171.100
 - 36 -
 
-Kommissionen, sofern der Abgeordnete oder Suppleant nicht gleichzeitig im
-Plenum sitzt.
-Diese gleichen Entschädigungen werden den Mitgliedern des Büros des Grossen Rates ausbezahlt, wenn sie als Mitglied einer ordentlichen Kommission
+sen Rates ausbezahlt, wenn sie als Mitglied einer ordentlichen Kommission
 des Grossen Rates bezeichnet werden.
 Eine Entschädigung von 200 Franken für eine Fraktionssitzung pro Session
 des Grossen Rates.
 Kommissionspräsidenten
-Eine Entschädigung von 250 Franken pro Tages- und 180 Franken pro Halbtagessitzung oder deren Vorbereitung.
+Eine Entschädigung von 200 Franken pro Halbtagessitzung oder deren Vorbereitung. 2
 Stundensatz
 Eine zusätzliche Entschädigung von 50 Franken pro Stunde für
 – die Redaktion des Berichts durch den Berichterstatter
@@ -1785,21 +1783,24 @@ Im Weiteren wird auf die Bestimmungen des Reglements vom 20. Dezember
 
 Anhang 2
 Arbeitsfristen
-Sechs Wochen vor der Session des Grossen Rates
-Überweisung durch den Staatsrat der detaillierten Liste der zu behandelnden
-Geschäfte (Art. 63 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten)
-Vier Wochen vor der Session des Grossen Rates
-Hinterlegung der schriftlichen Kommissionsberichte beim Parlamentsdienst
-(Art. 38 des Reglements des Grossen Rates)
-29 Tage vor der Session des Grossen Rates
-(In den Kompetenzen des Büros und in seiner Handlungsfreiheit, gemäss Artikel 19 des Reglements des Grossen Rates)
-– Sitzung des Büros des Grossen Rates, Kenntnisnahme der Berichte und
-Festlegung der endgültigen Tagesordnung,
-– Übersetzung (ungefähr eine Woche für diese Arbeit. Die Übersetzung kann
-früher gemacht werden, sobald die Texte vorliegen),
-– Zustellung der Dokumente.
+
+1
+
+Letzter Donnerstag der Monate Mai und November
+Überweisung durch den Staatsrat der Halbjahresplanung der Geschäfte, die
+vom Grossen Rat behandelt werden sollen (Art. 63 Abs. 2 GORBG).
+Zehn Wochen vor der Session des Grossen Rates
+Überweisung durch den Staatsrat der detaillierten Aufstellung der Geschäfte,
+die er angenommen hat, sowie der Berichte (Art. 63 Abs. 3 GORBG und
+Art. 123 Abs. 1 des Reglements des Grossen Rates).
+Acht Wochen vor der Session des Grossen Rates
+Einreichung durch den Staatsrat der Berichte für den Voranschlag und die
+integrierte Mehrjahresplanung (Art. 123 Abs. 1 des Reglements des Grossen
+Rates).
+40 Tage vor der Session des Grossen Rates
+Hinterlegung der schriftlichen Kommissionsberichte (Art. 38 Abs. 2 des Reglements des Grossen Rates).
+Hinterlegung durch den Staatsrat der Antworten auf die Motionen und Postulate (Art. 136 Abs. 2 des Reglements des Grossen Rates).
 20 Tage vor der Session
-(Art. 38 des Reglements des Grossen Rates, Art. 64 des Gesetzes über die
-Organisation der Räte und die Beziehungen zwischen den Gewalten)
-Empfang der übersetzten Berichte und des definitiven Sessionsprogramms
-durch die Parlamentarier.
+Einberufung der Abgeordneten zur Session durch den Präsidenten des Grossen Rates und Zustellung sämtlicher Unterlagen auf postalischem Weg
+(Art. 64 Abs. 1 GORBG und Art. 73bis Abs. 2 des Reglements des Grossen
+Rates).
