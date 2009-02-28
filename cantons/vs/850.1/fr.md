@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/96480/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/96481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -72,24 +72,7 @@ Les communes sont responsables de l'organisation et de l'application de
 l'aide. Elles peuvent déléguer leurs tâches aux centres médico-sociaux.
 3
 Elles transmettent au département chargé des affaires sociales les informations nécessaires à la conduite de la politique sociale cantonale.
-Art. 5
-Contrôle du domicile
-1
-Les communes sont tenues d'exercer un contrôle à l'égard des personnes qui
-s'établissent sur leur territoire.
-2
-En cas de changement de domicile, toute personne majeure doit déposer ses
-papiers au nouveau domicile dans un délai de huit jours.
-3
-Lorsqu'une personne quitte sa commune de domicile sans retirer ses papiers,
-et que le nouveau domicile est connu, ceux-ci peuvent lui être renvoyés, avec
-copie à la nouvelle commune de domicile et à la commune d'origine.
-4
-Si le nouveau domicile est inconnu, les papiers peuvent être renvoyés à la
-commune d'origine, après un délai d'une année.
-5
-Les contraventions à l'article 5 de la présente loi sont punies d'une amende
-d'ordre jusqu'à cent francs par le Conseil communal.
+Art. 5 1
 Art. 6
 Le Conseil d'Etat
 Le Conseil d'Etat:
@@ -113,10 +96,7 @@ des données;
 e) avance les montants nécessaires pour régler les cas d'urgence;
 f) est habilité à verser des acomptes aux communes pour leurs dépenses;
 g) s'occupe de l'information du public et des communes.
-
-850.1
--32
-
+2
 Le Département confie l'exécution de ses tâches au service cantonal de l'action sociale.
 Art. 8
 Le Conseil de l'action sociale
@@ -124,7 +104,13 @@ Le Conseil de l'action sociale, composé de sept à neuf membres, a les tâches
 suivantes:
 a) rechercher les causes des difficultés sociales et proposer les mesures préventives appropriées;
 b) évaluer les effets de la politique sociale mise en oeuvre par le canton et les
-communes, en signaler les insuffisances et proposer les moyens d'y remédier;
+communes, en signaler les insuffisances et proposer les moyens d'y remé1
+
+Abrogé par la L sur le contrôle d’habitat du 14 nov. 2008, en vigueur depuis le 1 er
+mars 2009 (BO No 49/2009)
+
+850.1
+-3dier;
 c) donner son préavis sur des projets de lois, de décrets et d'ordonnances,
 ainsi que sur d'autres questions se rapportant à l'action sociale.
 
@@ -164,10 +150,7 @@ conclure, avec le soutien du département compétent, un contrat d'insertion
 sociale.
 3
 Par le contrat d'insertion sociale, la personne s'engage à participer à une activité d'utilité publique, à entreprendre une démarche de formation ou d'intégration professionnelle. Le contrat peut en outre comprendre toute autre disposition de nature à favoriser le recouvrement de l'autonomie.
-
-850.1
--44
-
+4
 En contrepartie, la commune libère la personne de l'obligation de remboursement des montants avancés au titre de l'aide sociale durant la période couverte par le contrat.
 5
 Le contrat est conclu pour une durée de six mois, renouvelable, après nouvel
@@ -177,7 +160,10 @@ L'organisation et l'application du contrat d'insertion sociale doivent être
 coordonnées avec l'action des instances chargées de l'intégration professionnelle et de l'aide aux chômeurs.
 7
 En cas de rupture du contrat ou d'obtention frauduleuse des montants de
-l'aide sociale, la commune peut en exiger le remboursement, selon les dispositions prévues à l'article 21, alinéa 2.
+l'aide sociale, la commune peut en exiger le remboursement, selon les disposi-
+
+850.1
+-4tions prévues à l'article 21, alinéa 2.
 8
 Les modalités d'application du contrat d'insertion sociale sont définies par
 directives du département compétent qui assure la coordination au niveau
@@ -216,10 +202,7 @@ Secret de fonction
 Les personnes qui ont connaissance des dossiers d'aide sociale sont tenues à
 la plus grande discrétion sur les renseignements concernant la personne ayant
 besoin de l'aide.
-
-850.1
--52
-
+2
 Elles sont soumises au secret de fonction ou au secret professionnel. Les
 infractions seront réprimées conformément aux dispositions du Code pénal
 suisse.
@@ -229,9 +212,11 @@ Art. 16
 Charges soumises à la répartition
 Font l'objet d'une répartition entre l'Etat et les communes:
 a) les aides matérielles et les avances;
-b) les dépenses engagées par l'autorité pour faire valoir les droits à des contributions alimentaires ou au remboursement de l'aide.
-Art. 171
-Répartition financière
+b) les dépenses engagées par l'autorité pour faire valoir les droits à des contri-
+
+850.1
+-5butions alimentaires ou au remboursement de l'aide.
+Art. 17 2 Répartition financière
 1
 Les communes établissent chaque semestre le montant net de leurs charges et
 le communiquent au département.
@@ -240,25 +225,20 @@ Les dépenses nettes de l’ensemble du canton sont prises en charge par l’Eta
 et les communes conformément aux dispositions de la loi sur l’harmonisation
 du financement des régimes sociaux et d'insertion socio-professionnelle.
 3
-Abrogé
+…
 4
-Abrogé
+…
 5
-Abrogé
-Art. 181
-Abrogé
-
-Obligations du canton
-
-Art. 191
-Obligations des communes
+…
+Art. 18 3
+Art. 19 4 Obligations des communes
 1
 Durant les deux premières années de domicile ou de séjour dans une commune, les frais d'aide sociale sont remboursés par la commune de domicile
 précédent, sous réserve des dispositions de la loi fédérale en matière d'assistance.
 2
-Abrogé
+…
 3
-Abrogé
+…
 
 Chapitre 6: A. Obligation d'entretien et dette alimentaire fondée
 sur le droit de la famille
@@ -270,9 +250,6 @@ l'aide en vertu du Code civil suisse.
 2
 S'il n'est pas possible d'arriver à un accord, l'action sera portée devant l'autorité judiciaire ordinaire.
 
-850.1
--6-
-
 B. Remboursement de l'aide sociale
 Art. 21
 Remboursement
@@ -282,7 +259,18 @@ est tenue de la rembourser, si elle est revenue à meilleure fortune au sens de 
 loi sur la poursuite pour dettes et la faillite.
 2
 Les montants à rembourser sont non productifs d'intérêts, sauf s'ils ont été
-obtenus frauduleusement.
+2
+
+Teneur selon L sur l’harmonisation du financement des régimes sociaux et d’insertion
+socio-professionnelle du 8 avr. 2004. En vigueur depuis le 1 er janv. 2005 (RO/VS 2004,
+66)
+3
+Abrogé par L du 8 avr. 2004
+4
+Teneur selon L du 8 avr. 2004
+
+850.1
+-6obtenus frauduleusement.
 3
 L'action en remboursement se prescrit par dix ans à partir du jour où la dernière prestation a été versée.
 4
@@ -334,16 +322,15 @@ Les tribunaux civils sont compétents pour connaître de l'action en rembourseme
 La procédure accélérée est applicable, conformément au code de procédure
 civile de la République et du canton du Valais.
 
-850.1
--7-
-
 Chapitre 7: Autres mesures de prévoyance
 A. Subventions aux institutions spécialisées
 Art. 25
 Conditions d'octroi
 Pour obtenir, en vertu de la présente loi, une subvention d'investissement ou
 d'exploitation, une institution spécialisée publique ou privée doit remplir les
-conditions suivantes:
+
+850.1
+-7conditions suivantes:
 a) être reconnue d'utilité publique par le Conseil d'Etat;
 b) être liée à l'Etat par une convention en force;
 c) ne pas disposer de ressources suffisantes;
@@ -383,9 +370,7 @@ Remboursement
 L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché.
 Une cessation d'activité ou un changement d'affectation entraînent un remboursement pro rata temporis de la subvention. L'obligation de rembourser fait
 l'objet d'une décision du Conseil d'Etat.
-
-850.1
--8Art. 30
+Art. 30
 Etablissements hors canton
 Une subvention ne peut être versée hors canton qu'en échange de droits de
 placement correspondant à des besoins cantonaux permanents.
@@ -397,7 +382,9 @@ bénéfice d'une convention en force.
 2
 Ces subventions ne peuvent être attribuées à des établissements qui relèvent
 de l'application de:
-– la loi sur la santé publique;
+
+850.1
+-8– la loi sur la santé publique;
 – la loi sur l'intégration des personnes handicapées;
 – la loi sur la protection des mineurs;
 – le décret sur l'enseignement spécialisé.
@@ -431,18 +418,23 @@ Les conditions et modalités d'octroi de ces subventions sont arrêtées par le
 Conseil d'Etat.
 
 C. Répartition des frais
-Art. 352
-Répartition des frais
+Art. 35 5 Répartition des frais
 1
 La dépense globale des frais d’exploitation reconnus et des aides octroyées
 aux institutions et associations est répartie entre l’Etat et les communes à raison de 37 pour cent pour les communes et 63 pour cent pour l’Etat.
-
-850.1
--92
-
+2
 La contribution des communes est fixée conformément aux dispositions de la
 loi sur l’harmonisation du financement des régimes sociaux et d’insertion
 socio-professionnelle.
+
+5
+
+Teneur selon D concernant la modification d’actes dans le cadre de la mise en œuvre
+de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons du 13 sept. 2007. En vigueur depuis le 1er janv. 2008. Valable
+jusqu’au 31 déc. 2010 (RO/VS 2007, 168)
+
+850.1
+-9-
 
 Chapitre 8: Dispositions finales
 Art. 36
@@ -451,33 +443,14 @@ La présente loi abroge la loi du 2 juin 1955 sur l'assistance publique et toute
 les dispositions légales qui lui sont contraires.
 2
 Le Conseil d'Etat est chargé de l'exécution de la loi et édictera à cet effet les
-dispositions nécessaires; il fixe la date d'entrée en vigueur1.
+dispositions nécessaires; il fixe la date d'entrée en vigueur. 6
 3
 La présente loi est soumise au référendum facultatif.
 Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
 29 mars 1996.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
-Intitulé et modifications
-L sur l’intégration et l’aide sociale du 29 mars 1996
-1
-modification du 8 avril 2004: a.: art. 18; n.t.: art. 17,
-19
-2
-modification du 13 septembre 2007: n.t.: art. 35
-(valable jusqu’au 31.12.2010)
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
-Publication
+6
 
-Entrée en
-vigueur
-RO/VS 1996, 164
-1.1.1997
-RO/VS 2004, 66
-
-1.1.2005
-
-BO No 52/2007
-
-1.1.2008
+Entrée en vigueur le 1 er janv. 1997 (RO/VS 1996, 164)
