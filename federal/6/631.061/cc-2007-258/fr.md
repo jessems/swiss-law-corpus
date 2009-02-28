@@ -4,8 +4,8 @@ sr: "631.061"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/258"
 title: "Ordonnance du 4 avril 2007 sur le traitement des données personnelles dans l'Administration fédérale des douanes (Ordonnance sur le traitement des données dans l'AFD)"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20080701-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans l’Administration fédérale des douanes
 631.061
 
 (Ordonnance sur le traitement des données dans l’AFD)1
-du 4 avril 2007 (Etat le 1er juillet 2008)
+du 4 avril 2007 (Etat le 1er mars 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 110, al. 3 et 112, al. 5, de la loi du 18 mars 2005 sur les douanes (LD)2,
@@ -166,7 +166,7 @@ Art. 5
 
 Principe
 
-1 Les données personnelles ne peuvent être traîtées que dans les limites du but assi-
+1 Les données personnelles ne peuvent être traitées que dans les limites du but assi-
 
 gné par chacune des annexes.
 2 La collecte de données personnelles doit être reconnaissable par les personnes
@@ -666,11 +666,10 @@ RS 641.811
 Ordonnance sur le traitement des données AFD
 
 631.061
-Annexe A 8
+Annexe A 818
 
-Rapports et communications du Cgfr (RUMACA)
-(art. 94 à 96, 100 et 103 LD; art. 226 OD18)
-
+Système d’information du Cgfr
+(art. 94 à 96, 100 et 103 LD; art. 226 OD19)
 1. But
 Vu l’art. 110, al. 2, let. b, d à f et h, LD, le système d’information sert à la gestion
 des dossiers, au contrôle de gestion, à l’établissement d’analyses de risques et à
@@ -678,52 +677,42 @@ l’information des supérieurs, des autorités de police et des offices fédér
 des mandats.
 2. Contenu
 Le système d’information peut contenir les données suivantes:
-1.
+a.
 
 des indications sur les constatations et événements à la frontière (identité et
 adresse de personnes, photographies d’identité, descriptions de personnes,
 précisions sur les véhicules, les objets et les cas concrets);
 
-2.
+b.
 
-des annonces concernant des interceptions à la frontière (identité et adresse
-de personnes, photographies d’identité, descriptions de personnes, précisions
-sur les véhicules, les objets et les cas concrets).
+des communications concernant des interceptions à la frontière (identité et
+adresse de personnes, photographies d’identité, descriptions de personnes,
+précisions sur les véhicules, les objets et les cas concrets);
+
+c.
+
+les données suivantes, transmises en vertu de l’art. 6 de l’ordonnance du
+11 février 2009 sur le contrôle du trafic transfrontière de l’argent liquide20:
+1. l’identité et l’adresse de la personne assujettie à l’obligation de renseigner,
+2. le montant de l’argent liquide,
+3. des données sur l’origine et l’utilisation prévue de l’argent liquide,
+4. l’identité et l’adresse des ayants droit économiques,
+5. des informations sur le séquestre provisoire,
+6. des données indiquant si la personne assujettie à l’obligation de renseigner a refusé de fournir un renseignement ou fourni un renseignement
+erroné,
+7. des données concernant les véhicules, les objets et les cas concrets.
 
 3. Compétence et organisation
-Le Commandement Cgfr gère le système d’exploitation.
-4. Accès et traitement
+Le commandement du Cgfr gère le système d’information.
 
 18
+19
+20
 
-1.
-
-Les collaborateurs compétents du Cgfr ont accès aux données du système
-d’information et sont autorisés à les traiter.
-
-2.
-
-Les collaborateurs compétents de la division Affaires pénales de la DGD et
-ceux des sections Enquêtes des directions d’arrondissement ont accès aux
-données du système d’information.
-
-3.
-
-Les spécialistes des stupéfiants des bureaux de douane ont accès aux données concernant les stupéfiants et sont autorisés à les traiter.
-
-4.
-
-Les collaborateurs compétents de la police judiciaire fédérale et de l’Office
-fédéral des migrations ont accès aux données du système d’information par
-la procédure d’appel.
-
-5.
-
-Les collaborateurs compétents des autorités de police cantonale ont accès
-aux données du système d’information par la procédure d’appel dans les
-limites des accords prévus à l’art. 97 LD.
-
+Nouvelle teneur selon l’art. 10 de l’O du 11 fév. 2009 sur le contrôle du trafic
+transfrontière de l’argent liquide, en vigueur depuis le 1er mars 2009 (RS 631.052).
 RS 631.01
+RS 631.052
 
 13
 
@@ -731,11 +720,71 @@ RS 631.01
 
 Régime général
 
+4. Accès et traitement
+1. Les données visées au ch. 2, let a et b, sont régies par les droits d’accès et de
+traitement suivants:
+a.
+
+les collaborateurs compétents du Cgfr ont accès aux données et sont autorisés à les traiter;
+
+b.
+
+les collaborateurs compétents de la division Affaires pénales et du service
+Analyse des risques de la DGD ainsi que ceux des sections Enquêtes des
+directions d’arrondissement ont accès aux données;
+
+c.
+
+les spécialistes des stupéfiants des bureaux de douane ont accès aux données
+concernant les stupéfiants et sont autorisés à les traiter;
+
+d.
+
+les collaborateurs compétents de la Police judiciaire fédérale et de l’Office
+fédéral des migrations ont accès aux données par la procédure d’appel;
+
+e.
+
+les collaborateurs compétents des autorités de police cantonale ont accès aux
+données par la procédure d’appel dans les limites des accords prévus à
+l’art. 97 LD.
+
+2. Les données visées au ch. 2, let. c, sont régies par les droits d’accès et de traitement suivants:
+
+14
+
+a.
+
+les collaborateurs compétents du Cgfr et les spécialistes des bureaux de
+douane compétents en matière de communications ont accès aux données et
+sont autorisés à les traiter;
+
+b.
+
+les collaborateurs compétents de la division Affaires pénales et du service
+Analyse des risques de la DGD, ainsi que les personnes compétentes en
+matière d’analyses au sens de l’art. 9 de l’ordonnance du 11 février 2009 sur
+le contrôle du trafic transfrontière de l’argent liquide, ont accès aux données
+et sont autorisés à les traiter;
+
+c.
+
+les collaborateurs compétents des sections Enquêtes des directions d’arrondissement ont accès aux données;
+
+d.
+
+les collaborateurs de la Police judiciaire fédérale compétents en matière de
+lutte contre le blanchiment d’argent et le financement du terrorisme ont
+accès aux données par la procédure d’appel.
+
+Ordonnance sur le traitement des données AFD
+
+631.061
 Annexe A 9
 
 Banque de données pour la recherche de personnes
 (art. 94 à 96 LD; art. 19 de l’O du 11 déc. 2000 sur l’organisation du Département fédéral des
-finances19)
+finances21)
 
 1. But
 Vu l’art. 110, al. 2, let. a, c et f à h, LD, le système d’information sert à la saisie
@@ -786,9 +835,7 @@ d’information.
 4. Accès et traitement
 1.
 
-19
-
-14
+21
 
 Les collaborateurs compétents du Commandement Cgfr et ceux des commandements de région gardes-frontière ont accès:
 a. aux données de leur propre système d’information et sont habilités à les
@@ -798,9 +845,11 @@ l’arrondissement douanier.
 
 RS 172.215.1
 
-Ordonnance sur le traitement des données AFD
+15
 
 631.061
+
+Régime général
 
 2.
 
@@ -820,11 +869,11 @@ des commandements de région gardes-frontière.
 Les données contenues dans les systèmes d’information sont supprimées à l’issue
 d’une période de deux ans.
 
-15
+16
 
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe A 10
 
@@ -832,7 +881,7 @@ Centre d’analyse et de renseignement du Commandement Cgfr
 et cellule de renseignement des commandements de région
 gardes-frontière
 (art. 96, al. 1, LD; art. 19 de l’O du 11 déc. 2000 sur l’organisation du Département fédéral des
-finances20)
+finances22)
 
 1. But
 Vu l’art. 110, al. 2, let. f à h, LD, le système d’information sert à permettre l’accès
@@ -856,20 +905,21 @@ gardes-frontière sont habilités à gérer un système d’information.
 Les collaborateurs compétents de la section Opérations du Commandement Cgfr et
 des commandements de région gardes-frontière ont accès aux données et sont autorisés à les traiter.
 
-20
-
-16
+22
 
 RS 172.215.1
 
-Ordonnance sur le traitement des données AFD
+17
 
 631.061
+
+Régime général
+
 Annexe A 11
 
 Gestion des contingents (e-quota)
-(LF du 9 oct. 1981 sur les préférences tarifaires21; art. 21 à 25 de la loi du 29 avril 1998 sur
-l’agriculture22)
+(LF du 9 oct. 1981 sur les préférences tarifaires23; art. 21 à 25 de la loi du 29 avril 1998 sur
+l’agriculture24)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information (e-quota) sert à la gestion des contingents tarifaires.
@@ -891,8 +941,10 @@ ensemble, à l’exception des données relatives au tabac qui sont traitées pa
 Imposition du tabac et de la bière de la DGD.
 4. Accès et traitement
 
-21
-22
+23
+24
+
+18
 
 1.
 
@@ -907,20 +959,17 @@ aux données par la procédure d’appel et sont autorisés à les traiter.
 RS 632.91
 RS 910.1
 
-17
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 12
 
 Systèmes de placement sous régime douanier (dans le trafic
 des marchandises et dans le trafic postal) et listes d’adresses
 des entreprises et de leurs employés appliquant ces systèmes
-(art. 21 à 31 LD; art. 75 à 83 OD23; conv. du 20 mai 1987 relative à un régime de transit
-commun24; art. 22 du prot. n° 3 du 28 avril 2004 relatif à la définition de la notion de «Produits
-originaires» et aux méthodes de coopération administrative25)
+(art. 21 à 31 LD; art. 75 à 83 OD25; conv. du 20 mai 1987 relative à un régime de transit
+commun26; art. 22 du prot. n° 3 du 28 avril 2004 relatif à la définition de la notion de «Produits
+originaires» et aux méthodes de coopération administrative27)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b, e et g, LD, le système d’information sert à la gestion des
@@ -954,13 +1003,12 @@ autonomes.
 2. Contenu
 Les systèmes d’information peuvent contenir les données suivantes relatives au
 placement sous régime douanier:
-1.
 
-23
-24
 25
+26
+27
 
-18
+1.
 
 l’identité et l’adresse des exportateurs, des importateurs et des transitaires
 qui procèdent au placement sous régime douanier dans un système particulier;
@@ -982,8 +1030,9 @@ RS 631.01
 RS 0.631.242.04
 RS 0.632.401.3
 
-Ordonnance sur le traitement des données AFD
+19
 
+631.061
 5.
 
 les éventuelles contestations;
@@ -992,7 +1041,7 @@ les éventuelles contestations;
 
 des remarques et le genre de liquidation.
 
-631.061
+Régime général
 
 3. Compétence et organisation
 La DGD, les directions d’arrondissement et les bureaux de douane sont habilités à
@@ -1019,18 +1068,18 @@ offices hiérarchiquement supérieurs et inférieurs.
 Les données contenues dans les systèmes d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-19
+20
 
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe A 13
 
 Propriété intellectuelle; liste des personnes ayant requis
 l’intervention de l’Administration des douanes
-(art. 75 à 77 de la loi du 9 oct. 1992 sur le droit d’auteur26; art. 70 à 72 de la loi du 28 août
-1992 sur la protection des marques27; art. 46 à 48 de la loi du 5 oct. 2001 sur les designs28)
+(art. 75 à 77 de la loi du 9 oct. 1992 sur le droit d’auteur28; art. 70 à 72 de la loi du 28 août
+1992 sur la protection des marques29; art. 46 à 48 de la loi du 5 oct. 2001 sur les designs30)
 
 1. But
 Vu l’art. 110, al. 2, let. g et h, LD, le système d’information sert de point de contact
@@ -1073,11 +1122,9 @@ la durée de validité de la demande d’intervention.
 La section Procédures douanières de la DGD gère le système d’information.
 4. Accès et traitement
 
-26
-27
 28
-
-20
+29
+30
 
 1.
 
@@ -1092,15 +1139,18 @@ RS 231.1
 RS 232.11
 RS 232.12
 
-Ordonnance sur le traitement des données AFD
+21
 
 631.061
+
+Régime général
+
 Annexe A 14
 
 Preuves du placement sous régime douanier
 pour l’admission d’aéronefs (form. 15.15)
-(art. 21 à 31 LD; art. 138 à 144 OD29; art. 105 de la loi du 21 déc. 1948 sur l’aviation30; art. 11
-et 20 de l’O du 14 nov. 1973 sur l’aviation31;)
+(art. 21 à 31 LD; art. 138 à 144 OD31; art. 105 de la loi du 21 déc. 1948 sur l’aviation32; art. 11
+et 20 de l’O du 14 nov. 1973 sur l’aviation33;)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle du
@@ -1122,62 +1172,7 @@ La section Véhicules et redevances sur le trafic routier de la DGD gère le sys
 d’information.
 4. Accès et traitement
 
-29
-30
 31
-
-1.
-
-Les collaborateurs compétents de la section Véhicules et redevances sur le
-trafic routier de la DGD ont accès aux données et sont autorisés à les traiter.
-
-2.
-
-Les collaborateurs compétents de la section Opérations du Commandement
-Cgfr ont accès aux données.
-
-3.
-
-Les collaborateurs compétents des directions d’arrondissement et ceux des
-bureaux de douane ont accès aux données.
-
-RS 631.01
-RS 748.0
-RS 748.01
-
-21
-
-631.061
-
-Régime général
-
-Annexe A 15
-
-Contrôle du placement sous régime douanier des aéronefs suisses
-et étrangers
-(art. 138 à 144 OD32; art. 105 de la loi du 21 déc. 1948 sur l’aviation33)
-
-1. But
-Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle du placement sous régime douanier des aéronefs suisses et étrangers.
-2. Contenu
-Le système d’information peut contenir les données suivantes:
-1.
-
-des indications tirées des preuves du placement sous régime douanier pour
-l’immatriculation des aéronefs, avec le genre d’aéronef, le fabricant, le type
-de construction, le numéro de série, la marque d’enregistrement, le numéro
-de la décision de taxation douane et TVA et du timbre à date du bureau de
-douane;
-
-2.
-
-le statut douanier (taxé ou non taxé) et l’emplacement des aéronefs.
-
-3. Compétence et organisation
-La section Véhicules et redevances sur le trafic routier de la DGD gère le système
-d’information.
-4. Accès et traitement
-
 32
 33
 
@@ -1200,18 +1195,73 @@ bureaux de douane ont accès aux données.
 
 RS 631.01
 RS 748.0
+RS 748.01
 
 631.061
 
 Ordonnance sur le traitement des données AFD
+
+Annexe A 15
+
+Contrôle du placement sous régime douanier des aéronefs suisses
+et étrangers
+(art. 138 à 144 OD34; art. 105 de la loi du 21 déc. 1948 sur l’aviation35)
+
+1. But
+Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle du placement sous régime douanier des aéronefs suisses et étrangers.
+2. Contenu
+Le système d’information peut contenir les données suivantes:
+1.
+
+des indications tirées des preuves du placement sous régime douanier pour
+l’immatriculation des aéronefs, avec le genre d’aéronef, le fabricant, le type
+de construction, le numéro de série, la marque d’enregistrement, le numéro
+de la décision de taxation douane et TVA et du timbre à date du bureau de
+douane;
+
+2.
+
+le statut douanier (taxé ou non taxé) et l’emplacement des aéronefs.
+
+3. Compétence et organisation
+La section Véhicules et redevances sur le trafic routier de la DGD gère le système
+d’information.
+4. Accès et traitement
+
+34
+35
+
+1.
+
+Les collaborateurs compétents de la section Véhicules et redevances sur le
+trafic routier de la DGD ont accès aux données et sont autorisés à les traiter.
+
+2.
+
+Les collaborateurs compétents de la section Opérations du Commandement
+Cgfr ont accès aux données.
+
+3.
+
+Les collaborateurs compétents des directions d’arrondissement et ceux des
+bureaux de douane ont accès aux données.
+
+RS 631.01
+RS 748.0
+
+23
+
+631.061
+
+Régime général
 
 Annexe A 16
 
 Titulaires d’autorisations pour l’utilisation et
 l’admission temporaires en franchise de véhicules routiers
 destinés à l’usage propre (formulaires 15.30 et 15.40)
-(art. 21 à 31 LD; art. 35 à 37 et 75 à 83 OD34; art. 122 de l’O du 27 oct. 1976 réglant
-l’admission à la circulation routière35)
+(art. 21 à 31 LD; art. 35 à 37 et 75 à 83 OD36; art. 122 de l’O du 27 oct. 1976 réglant
+l’admission à la circulation routière37)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle du placement sous régime douanier et de l’admission des véhicules routiers qui n’ont pas été
@@ -1226,23 +1276,22 @@ Les collaborateurs compétents de la section Véhicules et redevances sur le tra
 routier de la DGD, ceux des directions d’arrondissement et ceux des bureaux de
 douane ont accès aux données et sont autorisés à les traiter.
 
-34
-35
+36
+37
+
+24
 
 RS 631.01
 RS 741.51
 
-23
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 17
 
 Entreprises exploitant des autocars en trafic de ligne
 dans le cadre d’une concession
-(art. 3 et 7 de l’O du 6 mars 2000 concernant une redevance sur le trafic des poids lourds36)
+(art. 3 et 7 de l’O du 6 mars 2000 concernant une redevance sur le trafic des poids lourds38)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle du trafic
@@ -1273,22 +1322,23 @@ d’information.
 Les collaborateurs compétents de la section Véhicules et redevances sur le trafic
 routier de la DGD ont accès aux données et sont autorisés à les traiter.
 
-36
-
-24
+38
 
 RS 641.811
 
-Ordonnance sur le traitement des données AFD
+25
 
 631.061
+
+Régime général
+
 Annexe A 18
 
 Personnes sollicitant le remboursement de la redevance
 forfaitaire sur le trafic des poids lourds (RPLP) pour les courses
 à l’étranger, les courses en TCNA et les transports de bois
 (art. 8 à 12a et 33 de l’O du 6 mars 2000 concernant une redevance sur le trafic des poids
-lourds37)
+lourds39)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au traitement et au
@@ -1314,21 +1364,20 @@ d’information.
 Les collaborateurs compétents de la section Véhicules et redevances sur le trafic
 routier de la DGD ont accès aux données et sont autorisés à les traiter.
 
-37
+39
+
+26
 
 RS 641.811
 
-25
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 19
 
 Preuves du placement sous régime douanier pour l’admission
 ordinaire de bateaux (formulaire 15.10)
-(art. 96 et 164 de l’O du 8 nov. 1978 sur la navigation intérieure38)
+(art. 96 et 164 de l’O du 8 nov. 1978 sur la navigation intérieure40)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle du placement sous régime douanier et au contrôle de l’admission des bateaux.
@@ -1350,22 +1399,22 @@ d’information.
 Les collaborateurs compétents de la section Véhicules et redevances sur le trafic
 routier de la DGD ont accès aux données et sont autorisés à les traiter.
 
-38
-
-26
+40
 
 RS 747.201.1
 
+27
+
 631.061
 
-Ordonnance sur le traitement des données AFD
+Régime général
 
 Annexe A 20
 
 Titulaires d’autorisations pour l’utilisation et l’admission
 temporaire en franchise de bateaux (formulaire 15.32)
-(art. 9 LD; art. 35 et 164 OD39 en relation avec les art. 95 et 164 de l’O du 8 nov. 1978 sur la
-navigation intérieure40)
+(art. 9 LD; art. 35 et 164 OD41 en relation avec les art. 95 et 164 de l’O du 8 nov. 1978 sur la
+navigation intérieure42)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle du placement sous régime douanier et de l’admission des bateaux qui n’ont pas été taxés.
@@ -1379,22 +1428,22 @@ d’information.
 Les collaborateurs compétents de la section Véhicules et redevances sur le trafic
 routier de la DGD ont accès aux données et sont autorisés à les traiter.
 
-39
-40
+41
+42
+
+28
 
 RS 631.01
 RS 747.201.1
 
-27
-
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe A 21
 
 Banque de données pour les analyses de risques
-(art. 21 à 31 LD; art. 75 à 83 OD41)
+(art. 21 à 31 LD; art. 75 à 83 OD43)
 
 1. But
 Vu l’art. 110, al. 2, let. b et c, LD, le système d’information sert à la collecte et à la
@@ -1407,8 +1456,7 @@ Le système d’information peut contenir les données suivantes:
 1.
 
 l’identité et l’adresse d’entreprises ainsi que des précisions les concernant
-(personnes assujetties à l’obligation de déclarer, transitaires, branche,
-numéro TVA, etc.);
+(personnes assujetties à l’obligation de déclarer, transitaires, branche, numéro TVA, etc.);
 
 2.
 
@@ -1432,9 +1480,7 @@ des indications sur les analyses de risques effectuées et les éventuelles mesu
 Le service Analyse des risques de la DGD gère le système d’information.
 4. Accès et traitement
 
-41
-
-28
+43
 
 1.
 
@@ -1449,9 +1495,13 @@ données.
 
 RS 631.01
 
-Ordonnance sur le traitement des données AFD
+29
 
 631.061
+
+30
+
+Régime général
 
 3.
 
@@ -1461,17 +1511,14 @@ Les collaborateurs compétents des bureaux de douane ont accès aux données.
 
 Les analyses de risques peuvent être publiées sur intranet.
 
-29
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 22
 
 Liste des importateurs de tabacs manufacturés
 et de papier à cigarettes pour la revente
-(art. 13 à 15 de la loi du 21 mars 1969 sur l’imposition du tabac42)
+(art. 13 à 15 de la loi du 21 mars 1969 sur l’imposition du tabac44)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à l’enregistrement
@@ -1499,9 +1546,7 @@ le sursis de paiement.
 La section Imposition du tabac et de la bière de la DGD gère le système d’information.
 4. Accès et traitement
 
-42
-
-30
+44
 
 1.
 
@@ -1514,15 +1559,18 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.31
 
-Ordonnance sur le traitement des données AFD
+31
 
 631.061
+
+Régime général
+
 Annexe A 23
 
 Liste des personnes qui importent des matières brutes
 issues de la libre pratique ou qui en font le commerce
 (tabac et succédanés de tabac)
-(art. 13 à 15 de la loi du 21 mars 1969 sur l’imposition du tabac43)
+(art. 13 à 15 de la loi du 21 mars 1969 sur l’imposition du tabac45)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à l’enregistrement
@@ -1549,7 +1597,9 @@ le numéro de revers.
 La section Imposition du tabac et de la bière de la DGD gère le système d’information.
 4. Accès et traitement
 
-43
+45
+
+32
 
 1.
 
@@ -1562,17 +1612,15 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.31
 
-31
-
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe A 24
 
 Liste des fabricants de tabacs manufacturés et de papier
 à cigarettes
-(art. 13 à 15 de la loi du 21 mars 1969 sur l’imposition du tabac44)
+(art. 13 à 15 de la loi du 21 mars 1969 sur l’imposition du tabac46)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à l’enregistrement
@@ -1600,9 +1648,7 @@ le sursis de paiement.
 La section Imposition du tabac et de la bière de la DGD gère le système d’information.
 4. Accès et traitement
 
-44
-
-32
+46
 
 1.
 
@@ -1615,14 +1661,17 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.31
 
-Ordonnance sur le traitement des données AFD
+33
 
 631.061
+
+Régime général
+
 Annexe A 25
 
 Liste des fabricants professionnels de bière
-(art. 44 à 47 du R d’ex. du 27 nov. 193445 de l’ACF du 4 août 1934 concernant un impôt
-fédéral sur les boissons46)
+(art. 44 à 47 du R d’ex. de l’ACF du 4 août 1934 concernant un impôt fédéral sur les boissons,
+du 27 nov. 193447)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à l’enregistrement
@@ -1645,23 +1694,21 @@ d’information.
 Les collaborateurs compétents de la section Imposition du tabac et de la bière de la
 DGD ont accès aux données et sont autorisés à les traiter.
 
-45
-46
+47
 
-RS 641.411.1
-Dès l’entrée en vigueur de la loi du 6 oct. 2006 sur l’imposition de la bière
-(RS 641.411; FF 2006 7969) le 1er juillet 2007, on se référera à l’art. 15 de cette loi.
+34
 
-33
+[RS 6 285; RO 1974 1955, 2007 1469 annexe 4 ch. 27. RO 2007 2909 art. 23 ch. 1].
+Dès l’entrée en vigueur de la loi du 6 oct. 2006 sur l’imposition de la bière (RS 641.411)
+le 1er juillet 2007, on se référera à l’art. 15 de ladite loi.
+
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 26
 
 Titulaires d’autorisation pour la procédure de report
-(art. 82 et 83 de la loi du 2 sept. 1999 sur la TVA, LTVA47)
+(art. 82 et 83 de la loi du 2 sept. 1999 sur la TVA, LTVA48)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à contrôler
@@ -1690,59 +1737,6 @@ le début et la fin de la période de validité de l’autorisation.
 La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
 4. Accès et traitement
 
-47
-
-34
-
-1.
-
-Les collaborateurs compétents de la section Taxe sur la valeur ajoutée de la
-DGD ont accès aux données et sont autorisés à les traiter.
-
-2.
-
-Les collaborateurs de l’AFD ont accès aux données par intranet.
-
-RS 641.20
-
-Ordonnance sur le traitement des données AFD
-
-631.061
-Annexe A 27
-
-Titulaires suisses d’une autorisation qui décomptent
-volontairement auprès de l’Administration fédérale
-des contributions (déclaration d’engagement)
-(art. 82 LTVA48)
-
-1. But
-Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle des
-intermédiaires suisses qui, dans le cadre du placement sous régime douanier pour
-des opérations triangulaires et en chaîne, établissent volontairement un décompte
-auprès de l’Administration fédérale des contributions.
-2. Contenu
-Le système d’information peut contenir les données suivantes:
-1.
-
-l’identité et l’adresse du titulaire de l’autorisation;
-
-2.
-
-le numéro de l’autorisation;
-
-3.
-
-le numéro sous lequel le titulaire de l’autorisation apparaît dans le registre
-des assujettis à la TVA sur le territoire suisse;
-
-4.
-
-le début et la fin de la période de décompte volontaire.
-
-3. Compétence et organisation
-La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
-4. Accès et traitement
-
 48
 
 1.
@@ -1762,17 +1756,18 @@ RS 641.20
 
 Régime général
 
-Annexe A 28
+Annexe A 27
 
-Fournisseurs étrangers décomptant auprès de l’Administration
-fédérale des contributions (déclaration d’engagement)
+Titulaires suisses d’une autorisation qui décomptent
+volontairement auprès de l’Administration fédérale
+des contributions (déclaration d’engagement)
 (art. 82 LTVA49)
 
 1. But
-Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle
-des fournisseurs étrangers qui établissent volontairement un décompte auprès de
-l’Administration fédérale des contributions à l’occasion de livraisons à destination
-du territoire douanier.
+Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle des
+intermédiaires suisses qui, dans le cadre du placement sous régime douanier pour
+des opérations triangulaires et en chaîne, établissent volontairement un décompte
+auprès de l’Administration fédérale des contributions.
 2. Contenu
 Le système d’information peut contenir les données suivantes:
 1.
@@ -1814,6 +1809,59 @@ RS 641.20
 Ordonnance sur le traitement des données AFD
 
 631.061
+Annexe A 28
+
+Fournisseurs étrangers décomptant auprès de l’Administration
+fédérale des contributions (déclaration d’engagement)
+(art. 82 LTVA50)
+
+1. But
+Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle
+des fournisseurs étrangers qui établissent volontairement un décompte auprès de
+l’Administration fédérale des contributions à l’occasion de livraisons à destination
+du territoire douanier.
+2. Contenu
+Le système d’information peut contenir les données suivantes:
+1.
+
+l’identité et l’adresse du titulaire de l’autorisation;
+
+2.
+
+le numéro de l’autorisation;
+
+3.
+
+le numéro sous lequel le titulaire de l’autorisation apparaît dans le registre
+des assujettis à la TVA sur le territoire suisse;
+
+4.
+
+le début et la fin de la période de décompte volontaire.
+
+3. Compétence et organisation
+La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
+4. Accès et traitement
+
+50
+
+1.
+
+Les collaborateurs compétents de la section Taxe sur la valeur ajoutée de la
+DGD ont accès aux données et sont autorisés à les traiter.
+
+2.
+
+Les collaborateurs de l’AFD ont accès aux données par intranet.
+
+RS 641.20
+
+37
+
+631.061
+
+Régime général
+
 Annexe A 29
 
 Titulaires d’une autorisation acquittant volontairement l’impôt
@@ -1821,7 +1869,7 @@ sur territoire suisse pour des livraisons provenant de dépôts
 francs sous douane ou d’entrepôts douaniers ouverts (EDO)
 (décompte par le fournisseur à partir d’un dépôt franc sous
 douane ou d’un EDO)
-(art. 82 LTVA50)
+(art. 82 LTVA51)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle des
@@ -1850,7 +1898,9 @@ le début et la fin de la période d’imposition volontaire.
 La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
 4. Accès et traitement
 
-50
+51
+
+38
 
 1.
 
@@ -1863,17 +1913,14 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.20
 
-37
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 30
 
 Titulaires d’une autorisation pour l’importation en franchise
 d’aéronefs et de pièces d’aéronefs
-(art. 74, al. 1, ch. 10, et art. 82 LTVA51)
+(art. 74, al. 1, ch. 10, et art. 82 LTVA52)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert au contrôle à l’occasion du placement sous régime douanier des aéronefs et des pièces d’aéronefs.
@@ -1900,9 +1947,7 @@ le début et la fin de la période d’importation en franchise.
 La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
 4. Accès et traitement
 
-51
-
-38
+52
 
 1.
 
@@ -1915,14 +1960,17 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.20
 
-Ordonnance sur le traitement des données AFD
+39
 
 631.061
+
+Régime général
+
 Annexe A 31
 
 Contrôle de la valeur lors du placement d’aéronefs
 sous régime douanier (valeur des aéronefs taxés)
-(art. 76, al. 1, let. a, et 82 LTVA52)
+(art. 76, al. 1, let. a, et 82 LTVA53)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert, lors de la mise en
@@ -1959,7 +2007,9 @@ la valeur de l’aéronef.
 La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
 4. Accès et traitement
 
-52
+53
+
+40
 
 1.
 
@@ -1972,17 +2022,14 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.20
 
-39
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 32
 
 Conventions sur les valeurs moyennes des livraisons de logiciels
 en provenance de l’étranger (valeurs moyennes des logiciels)
-(art. 76, al. 1, let. b, et 82 LTVA53)
+(art. 76, al. 1, let. b, et 82 LTVA54)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à s’assurer de la
@@ -2012,9 +2059,7 @@ le début et la fin de la période couverte par la convention.
 La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
 4. Accès et traitement
 
-53
-
-40
+54
 
 1.
 
@@ -2027,15 +2072,18 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.20
 
-Ordonnance sur le traitement des données AFD
+41
 
 631.061
+
+Régime général
+
 Annexe A 33
 
 Perception de l’impôt sur la contre-prestation due
 pour l’utilisation de biens placés sous le régime de l’admission
 temporaire lors de leur importation
-(art. 76, al. 1, let. g, et 82 LTVA54)
+(art. 76, al. 1, let. g, et 82 LTVA55)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à la perception de
@@ -2074,21 +2122,21 @@ La section Taxe sur la valeur ajoutée de la DGD gère le système d’informati
 Les collaborateurs compétents de la section Taxe sur la valeur ajoutée de la DGD
 ont accès aux données et sont autorisés à les traiter.
 
-54
+55
+
+42
 
 RS 641.20
 
-41
-
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe A 34
 
 Entreprises étrangères présentant un chiffre d’affaires
 imposable sur territoire suisse
-(art. 54, al. 5, LTVA55)
+(art. 54, al. 5, LTVA56)
 
 1. But
 Vu l’art. 110, al. 2, let. g, LD, le système d’information sert à l’identification des
@@ -2115,9 +2163,7 @@ le bureau de douane ayant procédé à l’annonce et la date de celle-ci.
 La section Taxe sur la valeur ajoutée de la DGD gère le système d’information.
 4. Accès et traitement
 
-55
-
-42
+56
 
 1.
 
@@ -2130,14 +2176,17 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 
 RS 641.20
 
-Ordonnance sur le traitement des données AFD
+43
 
 631.061
+
+Régime général
+
 Annexe A 35
 
 Enquêtes préliminaires et analyse spéciale de l’AFD
 (art. 128 LD en relation avec les art. 32 à 72 de la LF du 22 mars 1974 sur le droit pénal
-administratif56)
+administratif57)
 
 1. But
 Vu l’art. 110, al. 2, let. a et c, LD, le système d’information sert à collecter, analyser
@@ -2176,7 +2225,9 @@ et de la région.
 4. Accès et traitement
 1.
 
-56
+57
+
+44
 
 Les collaborateurs compétents de la division Affaires pénales de la DGD et
 ceux de la section Opérations du Commandement Cgfr ont accès:
@@ -2188,11 +2239,9 @@ renseignement des régions gardes-frontière.
 
 RS 313.0
 
-43
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
 
 2.
 
@@ -2215,16 +2264,16 @@ données.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de deux ans.
 
-44
+45
 
 631.061
 
-Ordonnance sur le traitement des données AFD
+Régime général
 
 Annexe A 36
 
 Documentation tarifaire TADOC II
-(art. 7 et 20 LD en relation avec la loi du 9 oct. 1986 sur le tarif des douanes57)
+(art. 7 et 20 LD en relation avec la loi du 9 oct. 1986 sur le tarif des douanes58)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à l’enregistrement et au
@@ -2273,7 +2322,9 @@ les résultats de contrôles subséquents.
 La division Tarif douanier de la DGD gère le système d’information.
 4. Accès et traitement
 
-57
+58
+
+46
 
 1.
 
@@ -2289,12 +2340,11 @@ données.
 
 RS 632.10
 
-45
+Ordonnance sur le traitement des données AFD
 
-631.061
 3.
 
-Régime général
+631.061
 
 Les collaborateurs compétents des bureaux de douane ont accès aux données.
 
@@ -2302,18 +2352,19 @@ Les collaborateurs compétents des bureaux de douane ont accès aux données.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-46
-
-Ordonnance sur le traitement des données AFD
+47
 
 631.061
+
+Régime général
+
 Annexe A 37
 
 Exportateurs agréés
-(O du 28 mai 1997 sur l’établissement de preuves d’origine58; accords énumérés dans l’annexe
+(O du 28 mai 1997 sur l’établissement de preuves d’origine59; accords énumérés dans l’annexe
 1 de l’O du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic
-avec les Etats ayant conclu des accords de libre-échange [excepté la CE et l’AELE]59; accords
-énumérés à l’art. 1 de l’O du 8 mars 2002 sur le libre-échange60)
+avec les Etats ayant conclu des accords de libre-échange [excepté la CE et l’AELE]60; accords
+énumérés à l’art. 1 de l’O du 8 mars 2002 sur le libre-échange61)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à répondre au devoir de
@@ -2343,9 +2394,11 @@ preuves d’origine.
 La section Origine et textiles de la DGD gère le système d’information.
 4. Accès et traitement
 
-58
 59
 60
+61
+
+48
 
 1.
 
@@ -2360,19 +2413,18 @@ traiter.
 
 RS 632.411.3
 RS 632.319
-RS 632.421.0
+[RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
+ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417. RO 2008 3519 art. 7]. Voir
+actuellement l’O du 18 juin 2008 sur le libre-échange 1 (RS 632.421.0).
 
-47
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 38
 
 Banque de données impôt sur les huiles minérales
-(art. 20 et 31 de la loi du 21 juin 1996 sur l’imposition des huiles minérales61; art. 36 à 45 et 80
-à 83 de l’O du 20 nov. 1996 sur l’imposition des huiles minérales62)
+(art. 20 et 31 de la loi du 21 juin 1996 sur l’imposition des huiles minérales62; art. 36 à 45 et 80
+à 83 de l’O du 20 nov. 1996 sur l’imposition des huiles minérales63)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b, e et g, LD, le système d’information sert à surveiller le
@@ -2424,23 +2476,24 @@ des entrepôts est publiée sur internet.
 5. Délai de conservation
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
-61
 62
-
-48
+63
 
 RS 641.61
 RS 641.611
 
-Ordonnance sur le traitement des données AFD
+49
 
 631.061
+
+Régime général
+
 Annexe A 39
 
 Déclarations particulières concernant l’impôt
 sur les huiles minérales
-(art. 14 de la loi du 21 juin 1996 sur l’imposition des huiles minérales63; art. 20 à 25 de l’O du
-20 nov. 1996 sur l’imposition des huiles minérales64)
+(art. 14 de la loi du 21 juin 1996 sur l’imposition des huiles minérales64; art. 20 à 25 de l’O du
+20 nov. 1996 sur l’imposition des huiles minérales65)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à la gestion des
@@ -2485,24 +2538,24 @@ intranet.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-63
 64
+65
+
+50
 
 RS 641.61
 RS 641.611
 
-49
-
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe A 40
 
 Déclarations de garantie concernant l’impôt
 sur les huiles minérales
-(art. 14 de la loi du 21 juin 1996 sur l’imposition des huiles minérales65; art. 20 à 25 de l’O du
-20 nov. 1996 sur l’imposition des huiles minérales66)
+(art. 14 de la loi du 21 juin 1996 sur l’imposition des huiles minérales66; art. 20 à 25 de l’O du
+20 nov. 1996 sur l’imposition des huiles minérales67)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à la gestion des
@@ -2547,22 +2600,23 @@ intranet.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-65
 66
-
-50
+67
 
 RS 641.61
 RS 641.611
 
-Ordonnance sur le traitement des données AFD
+51
 
 631.061
+
+Régime général
+
 Annexe A 41
 
 Contrôles d’entreprises
-(art. 6 de la loi du 21 juin 1996 sur l’imposition des huiles minérales67; art. 4 à 7 de l’O du
-20 nov. 1996 sur l’imposition des huiles minérales68)
+(art. 6 de la loi du 21 juin 1996 sur l’imposition des huiles minérales68; art. 4 à 7 de l’O du
+20 nov. 1996 sur l’imposition des huiles minérales69)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b, e et g, LD, le système d’information sert à la gestion des
@@ -2611,24 +2665,23 @@ traiter.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-67
 68
+69
+
+52
 
 RS 641.61
 RS 641.611
 
-51
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 42
 
 Contrôle de la coloration et du marquage de l’huile
 de chauffage extra-légère
-(art. 6 et 15 de la loi du 21 juin 1996 sur l’imposition des huiles minérales69; art. 4 à 7 et 90 de
-l’O du 20 nov. 1996 sur l’imposition des huiles minérales70)
+(art. 6 et 15 de la loi du 21 juin 1996 sur l’imposition des huiles minérales70; art. 4 à 7 et 90 de
+l’O du 20 nov. 1996 sur l’imposition des huiles minérales71)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b, e et g, LD, le système d’information sert:
@@ -2673,26 +2726,27 @@ Les contrôleurs d’entreprises ont accès aux données.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-69
 70
-
-52
+71
 
 RS 641.61
 RS 641.611
 
-Ordonnance sur le traitement des données AFD
+53
 
 631.061
+
+Régime général
+
 Annexe A 43
 
 Contrôle de la teneur en soufre de l’huile de chauffage
 extra-légère, de l’essence et de l’huile diesel
-(art. 6 et 15 de la loi du 21 juin 1996 sur l’imposition des huiles minérales71; art. 4 à 7 de l’O
-du 20 nov. 1996 sur l’imposition des huiles minérales72; O du 12 nov. 1997 sur la taxe
-d’incitation sur l’huile de chauffage extra-légère d’une teneur en soufre supérieure à 0,1 %73;
+(art. 6 et 15 de la loi du 21 juin 1996 sur l’imposition des huiles minérales72; art. 4 à 7 de l’O
+du 20 nov. 1996 sur l’imposition des huiles minérales73; O du 12 nov. 1997 sur la taxe
+d’incitation sur l’huile de chauffage extra-légère d’une teneur en soufre supérieure à 0,1 %74;
 O du 15 oct. 2003 sur la taxe d’incitation sur l’essence et l’huile diesel d’une teneur en soufre
-supérieure à 0,001 %74)
+supérieure à 0,001 %75)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b, e et g, LD, le système d’information sert:
@@ -2737,27 +2791,26 @@ Les contrôleurs d’entreprises ont accès aux données.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-71
 72
 73
 74
+75
+
+54
 
 RS 641.61
 RS 641.611
 RS 814.019
 RS 814.020
 
-53
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 44
 
 Contrôles de carburant
-(art. 6 de la loi du 21 juin 1996 sur l’imposition des huiles minérales75; art. 4 à 7 de l’O du
-20 nov. 1996 sur l’imposition des huiles minérales76)
+(art. 6 de la loi du 21 juin 1996 sur l’imposition des huiles minérales76; art. 4 à 7 de l’O du
+20 nov. 1996 sur l’imposition des huiles minérales77)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b, e et g, LD, le système d’information sert à la gestion des
@@ -2801,23 +2854,24 @@ traiter.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-75
 76
-
-54
+77
 
 RS 641.61
 RS 641.611
 
-Ordonnance sur le traitement des données AFD
+55
 
 631.061
+
+Régime général
+
 Annexe A 45
 
 Remboursements de l’impôt sur les carburants
-(art. 17, al. 3, et 18 de la loi du 21 juin 1996 sur l’imposition des huiles minérales77; art. 49 à
-66 de l’O du 20 nov. 1996 sur l’imposition des huiles minérales78; O du DFF du 28 nov. 1996
-sur les allégements fiscaux et l’intérêt de retard pour l’impôt sur les huiles minérales79)
+(art. 17, al. 3, et 18 de la loi du 21 juin 1996 sur l’imposition des huiles minérales78; art. 49 à
+66 de l’O du 20 nov. 1996 sur l’imposition des huiles minérales79; O du DFF du 28 nov. 1996
+sur les allégements fiscaux et l’intérêt de retard pour l’impôt sur les huiles minérales80)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b et g, LD, le système d’information permet de procéder,
@@ -2868,28 +2922,27 @@ Les contrôleurs d’entreprises ont accès aux données.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-77
 78
 79
+80
+
+56
 
 RS 641.61
 RS 641.611
 RS 641.612
 
-55
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
-Annexe A 45a80
+Annexe A 45a81
 (ch. III/2)
 
 Preuve du bilan écologique global positif et des conditions
 de production socialement acceptables pour les carburants issus
 de matières premières renouvelables
-(Art. 12b, al. 2, let. b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales81; art. 19c
-et 19d de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales82)
+(Art. 12b, al. 2, let. b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales82; art. 19c
+et 19d de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales83)
 
 1. But
 Le système d’information sert à la gestion des preuves du bilan écologique global
@@ -2936,20 +2989,20 @@ contrôle subséquent.
 3. Compétence et organisation
 La section Impôt sur les huiles minérales de la DGD gère le système d’information.
 
-80
 81
 82
-
-56
+83
 
 Introduite par le ch. III 2 de l’O du 30 janv. 2008, en vigueur depuis le 1er juillet 2008
 (RO 2008 583).
 RS 641.61
 RS 641.611
 
-Ordonnance sur le traitement des données AFD
+57
 
 631.061
+
+Régime général
 
 4. Accès et traitement
 1.
@@ -2969,18 +3022,17 @@ par le biais de l’intranet.
 5. Délai de conservation
 Les données contenues dans le système d’information sont effacées après dix ans.
 
-57
+58
+
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe A 46
 
 Fichier des requérants en matière de contributions
 à l’exportation et de trafic de perfectionnement
 (art. 12 LD en relation avec la LF du 13 déc. 1974 sur l’importation et l’exportation de produits
-agricoles transformés83 et l’O du 22 déc. 2004 sur les contributions à l’exportation84)
+agricoles transformés84 et l’O du 22 déc. 2004 sur les contributions à l’exportation85)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b et g, LD, le système d’information sert au contrôle et à la
@@ -3005,26 +3057,28 @@ Les collaborateurs compétents de la section Allégements douaniers, contributio
 l’exportation et trafic de perfectionnement de la DGD ont accès aux données et sont
 autorisés à les traiter.
 
-83
 84
-
-58
+85
 
 RS 632.111.72
 RS 632.111.723
 
-Ordonnance sur le traitement des données AFD
+59
 
 631.061
+
+Régime général
+
 Annexe A 47
 
 Engagements d’emploi pour les allégements douaniers fondés
 sur l’emploi
-(art. 14 LD; art. 51 OD85)
+(art. 14 LD; art. 51 OD86)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b et g, LD, le système d’information sert au contrôle et à la
-gestion des marchandises bénéficiant d’allégements douaniers fondés sur leur emploi.
+gestion des marchandises bénéficiant d’allégements douaniers fondés sur leur
+emploi.
 2. Contenu
 Le système d’information peut contenir les données suivantes:
 1.
@@ -3065,22 +3119,21 @@ Les collaborateurs de l’AFD ont accès aux données par intranet.
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de dix ans.
 
-85
+86
+
+60
 
 RS 631.01
 
-59
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe B 1
 
 Autorisations pour le franchissement de la frontière
 en dehors des points de passage autorisés
 (art. 22 LD; art. 6 de l’O du 6 mars 2000 concernant une redevance sur le trafic des poids
-lourds86)
+lourds87)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b et g, LD, le système d’information sert au contrôle de
@@ -3109,9 +3162,7 @@ Chaque section Exploitation des directions d’arrondissement et chaque bureau d
 douane est habilité à gérer un système d’information.
 4. Accès et traitement
 
-86
-
-60
+87
 
 1.
 
@@ -3134,15 +3185,17 @@ Les collaborateurs compétents des commandements de région gardes-frontière et
 
 RS 641.811
 
+61
+
 631.061
 
-Ordonnance sur le traitement des données AFD
+Régime général
 
 Annexe B 2
 
 Placement de véhicules sous régime douanier
-(art. 14 à 24 de la loi du 21 juin 1996 sur l’imposition des véhicules automobiles87; art. 21 à
-31 LD; art. 14 à 18 OD88)
+(art. 14 à 24 de la loi du 21 juin 1996 sur l’imposition des véhicules automobiles88; art. 21 à
+31 LD; art. 14 à 18 OD89)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à la gestion et au
@@ -3182,8 +3235,10 @@ habilitée à gérer un système d’information. Les indications susmentionnée
 être réparties en différents systèmes d’information.
 4. Accès et traitement
 
-87
 88
+89
+
+62
 
 1.
 
@@ -3197,19 +3252,16 @@ Les collaborateurs compétents des bureaux de douane d’un même arrondissement
 RS 641.51
 RS 631.01
 
-61
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe B 3
 
 Trafic de frontière et trafic d’emprunt du territoire
-(Conv. germano-suisse du 5 fév. 1958 sur le trafic de frontière et de transit89; Conv. du 30 avril
-1947 entre la Suisse et l’Autriche relative au trafic de frontière90; Conv. du 31 janv. 1938 entre
-la Suisse et la France sur les rapports de voisinage et la surveillance des forêts limitrophes91;
-Conv. du 2 juillet 1953 entre la Suisse et l’Italie relative au trafic de frontière et au pacage92)
+(Conv. germano-suisse du 5 fév. 1958 sur le trafic de frontière et de transit90; Conv. du 30 avril
+1947 entre la Suisse et l’Autriche relative au trafic de frontière91; Conv. du 31 janv. 1938 entre
+la Suisse et la France sur les rapports de voisinage et la surveillance des forêts limitrophes92;
+Conv. du 2 juillet 1953 entre la Suisse et l’Italie relative au trafic de frontière et au pacage93)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle du trafic de
@@ -3238,12 +3290,10 @@ Direction de Genève, la section Exploitation) est habilitée à gérer un syst�
 d’information.
 4. Accès et traitement
 
-89
 90
 91
 92
-
-62
+93
 
 1.
 
@@ -3260,9 +3310,11 @@ RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
+63
+
 631.061
 
-Ordonnance sur le traitement des données AFD
+Régime général
 
 Annexe B 4
 
@@ -3292,19 +3344,18 @@ est habilitée à gérer le système d’information.
 Les collaborateurs compétents de la section Tarif et régimes douaniers ont accès aux
 données et sont autorisés à les traiter.
 
-63
+64
+
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe B 5
 
 Trafic rural de frontière
-(Conv. germano-suisse du 5 fév. 1958 sur le trafic de frontière et de transit93; Conv. du 30 avril
-1947 entre la Suisse et l’Autriche relative au trafic de frontière94; Conv. du 31 janv. 1938 entre
-la Suisse et la France sur les rapports de voisinage et la surveillance des forêts limitrophes95;
-Conv. du 2 juillet 1953 entre la Suisse et l’Italie relative au trafic de frontière et au pacage96)
+(Conv. germano-suisse du 5 fév. 1958 sur le trafic de frontière et de transit94; Conv. du 30 avril
+1947 entre la Suisse et l’Autriche relative au trafic de frontière95; Conv. du 31 janv. 1938 entre
+la Suisse et la France sur les rapports de voisinage et la surveillance des forêts limitrophes96;
+Conv. du 2 juillet 1953 entre la Suisse et l’Italie relative au trafic de frontière et au pacage97)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à l’enregistrement des
@@ -3330,12 +3381,10 @@ Direction de Genève, la section Exploitation) est habilitée à gérer un syst�
 d’information.
 4. Accès et traitement
 
-93
 94
 95
 96
-
-64
+97
 
 1.
 
@@ -3351,15 +3400,18 @@ RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
-Ordonnance sur le traitement des données AFD
+65
 
 631.061
+
+Régime général
+
 Annexe B 6
 
 Contrôles a posteriori de l’origine
-(O du 28 mai 1997 sur l’établissement de preuves d’origine97; accords énumérés dans l’annexe 1
+(O du 28 mai 1997 sur l’établissement de preuves d’origine98; accords énumérés dans l’annexe 1
 de l’O du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec
-les Etats ayant conclu des accords de libre-échange [excepté la CE et l’AELE]98; accords énumérés à l’art. 1 de l’O du 8 mars 2002 sur le libre-échange99)
+les Etats ayant conclu des accords de libre-échange [excepté la CE et l’AELE]99; accords énumérés à l’art. 1 de l’O du 8 mars 2002 sur le libre-échange100)
 
 1. But
 Vu l’art. 110, al. 2, let. a et d, LD, le système d’information sert aux contrôles a
@@ -3397,12 +3449,13 @@ une mention relative à la liquidation.
 Chaque section Tarif et régimes douaniers des directions d’arrondissement et chaque
 bureau de douane est habilité à gérer un tel système d’information.
 4. Accès et traitement
+1.
 
-97
 98
 99
+100
 
-1.
+66
 
 Les collaborateurs compétents des directions d’arrondissement ont accès:
 a. aux données de leur propre système d’information et sont habilités à les
@@ -3410,36 +3463,35 @@ traiter;
 b. aux données des systèmes d’information des bureaux de douane de
 l’arrondissement.
 
+RS 632.411.3
+RS 632.319
+[RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
+ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417. RO 2008 3519 art. 7]. Voir
+actuellement l’O du 18 juin 2008 sur le libre-échange 1 (RS 632.421.0).
+
+Ordonnance sur le traitement des données AFD
+
 2.
+
+631.061
 
 Les collaborateurs compétents des bureaux de douane ont accès:
 a. aux données de leur propre système d’information et sont habilités à les
 traiter;
+b. aux données du système d’information de la direction de leur arrondissement.
 
-RS 632.411.3
-RS 632.319
-RS 632.421.0
-
-65
+67
 
 631.061
-b.
-
-66
 
 Régime général
 
-aux données du système d’information de la direction de leur arrondissement.
-
-Ordonnance sur le traitement des données AFD
-
-631.061
 Annexe B 7
 
 Liste des enquêtes pénales menées par les sections Enquêtes
 des directions d’arrondissement
 (art. 128 LD en relation avec les art. 32 à 72 de la LF du 22 mars 1974 sur le droit pénal
-administratif100)
+administratif101)
 
 1. But
 Vu l’art. 110, al. 2, let. b et c, LD, le système d’information sert à la documentation
@@ -3479,7 +3531,9 @@ Les sections Enquêtes des directions d’arrondissement sont habilitées à gé
 système d’information.
 4. Accès et traitement
 
-100
+101
+
+68
 
 1.
 
@@ -3500,27 +3554,26 @@ données.
 
 RS 313.0
 
-67
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
 
 5. Conservation
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de deux ans.
 
-68
-
-Ordonnance sur le traitement des données AFD
+69
 
 631.061
+
+Régime général
+
 Annexe B 8
 
 Importation de produits des zones franches de la Haute-Savoie
 et du Pays de Gex
 (Sentence arbitrale du 1er déc. 1933 concernant les importations en Suisse des produits des
-zones franches de la Haute-Savoie et du Pays de Gex101; art. 6 du R du 1er déc. 1933 concernant les importations en Suisse des produits des zones franches102)
+zones franches de la Haute-Savoie et du Pays de Gex102; art. 6 du R du 1er déc. 1933 concernant les importations en Suisse des produits des zones franches103)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert au contrôle de
@@ -3549,8 +3602,10 @@ La section Exploitation de la Direction d’arrondissement de Genève est habili
 gérer un système d’information.
 4. Accès et traitement
 
-101
 102
+103
+
+70
 
 1.
 
@@ -3566,17 +3621,15 @@ ont accès aux données.
 RS 0.631.256.934.952
 RS 0.631.256.934.953
 
-69
-
 631.061
 
-Régime général
+Ordonnance sur le traitement des données AFD
 
 Annexe C 1
 
 Etablissement de rapports (reporting), analyse de risques
 et statistique à l’échelon du bureau de douane
-(art. 21 à 31 LD; art. 75 à 83 OD103)
+(art. 21 à 31 LD; art. 75 à 83 OD104)
 
 1. But
 Vu l’art. 110, al. 2, let. a à c et e, LD, le système d’information sert à la consignation
@@ -3589,8 +3642,7 @@ Le système d’information peut contenir les données suivantes:
 1.
 
 l’identité, l’adresse, la branche d’activité, le numéro TVA, les personnes
-assujetties à l’obligation de déclarer, etc., des entreprises et de leurs
-employés.
+assujetties à l’obligation de déclarer, etc., des entreprises et de leurs employés.
 
 2.
 
@@ -3619,9 +3671,7 @@ répartir les données collectées dans trois systèmes d’information (reporti
 de risques et statistique).
 4. Accès et traitement
 
-103
-
-70
+104
 
 1.
 
@@ -3635,13 +3685,16 @@ et ceux du service Analyse des risques de la DGD ont accès aux données.
 
 RS 631.01
 
-Ordonnance sur le traitement des données AFD
+71
 
 631.061
+
+Régime général
+
 Annexe C 2
 
 Système d’information pour les installations à rayons X
-(art. 21 à 31 LD; art. 75 à 83 OD104)
+(art. 21 à 31 LD; art. 75 à 83 OD105)
 
 1. But
 Vu l’art. 110, al. 2, let. a à c, LD, les systèmes d’information servent à la collecte
@@ -3683,7 +3736,9 @@ risque.
 Les collaborateurs compétents des bureaux de douane gèrent les systèmes d’information.
 4. Accès et traitement
 
-104
+105
+
+72
 
 1.
 
@@ -3697,17 +3752,14 @@ accès aux données et sont autorisés à les traiter.
 
 RS 631.01
 
-71
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe C 3
 
 Certificats d’agrément pour carnets TIR
 (Conv. douanière du 14 nov. 1975 relative au transport international de marchandises sous le
-couvert de carnets TIR, Convention TIR105)
+couvert de carnets TIR, Convention TIR106)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à la gestion des certificats d’agrément pour carnets TIR (aperçu des certificats établis, contrôle des délais,
@@ -3744,19 +3796,20 @@ Chaque bureau de douane est habilité à gérer un système d’information.
 Les collaborateurs compétents des bureaux de douane ont accès aux données et sont
 autorisés à les traiter.
 
-105
-
-72
+106
 
 RS 0.631.252.512
 
-Ordonnance sur le traitement des données AFD
+73
 
 631.061
+
+Régime général
+
 Annexe C 4
 
 Déclarations en douane sur les aérodromes
-(art. 151 OD106)
+(art. 151 OD107)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b et f, LD, le système d’information sert à la surveillance
@@ -3796,20 +3849,19 @@ ont accès aux données.
 La liste des passagers est détruite à l’issue d’une période de 72 heures (art. 151,
 al. 4, OD).
 
-106
+107
+
+74
 
 RS 631.01
 
-73
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe C 5
 
 Dépouillement des plans de vol sur les aérodromes
-(art. 151 OD107)
+(art. 151 OD108)
 
 1. But
 Vu l’art. 110, al. 2, let. a, b et f, LD, le système d’information sert à la planification
@@ -3830,9 +3882,7 @@ Le bureau de douane compétent en la matière est habilité à gérer un systèm
 d’information.
 4. Accès et traitement
 
-107
-
-74
+108
 
 1.
 
@@ -3847,14 +3897,17 @@ ont accès aux données.
 
 RS 631.01
 
-Ordonnance sur le traitement des données AFD
+75
 
 631.061
+
+Régime général
+
 Annexe C 6
 
 Contrôle des aéronefs suisses et étrangers stationnés
 sur un aérodrome suisse
-(art. 138 à 144 OD108)
+(art. 138 à 144 OD109)
 
 1. But
 Vu l’art. 110, al. 2, let. a et b, LD, le système d’information sert:
@@ -3886,7 +3939,9 @@ Les bureaux de douane dont les compétences incluent les divers aérodromes sont
 habilités à gérer un système d’information.
 4. Accès et traitement
 
-108
+109
+
+76
 
 1.
 
@@ -3899,23 +3954,20 @@ Les collaborateurs compétents de la section Enquêtes de la direction d’arron
 
 RS 631.01
 
-75
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe C 7
 
 Autorisations pour le franchissement de la frontière
 en dehors des points de passage autorisés ou en dehors
 des heures d’ouverture du bureau de douane
 (art. 6 de l’ac. du 21 mai 1970 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale d’Allemagne concernant le mouvement des personnes dans le petit trafic
-frontalier109; art. 2 de l’ac. du 13 juin 1973 entre la Confédération suisse et la République
-d’Autriche concernant le mouvement des personnes dans le petit trafic frontalier110; art. 2 de
-l’ac. du 1er août 1946 entre la Suisse et la France relatif à la circulation frontalière111; art. 1 de
+frontalier110; art. 2 de l’ac. du 13 juin 1973 entre la Confédération suisse et la République
+d’Autriche concernant le mouvement des personnes dans le petit trafic frontalier111; art. 2 de
+l’ac. du 1er août 1946 entre la Suisse et la France relatif à la circulation frontalière112; art. 1 de
 la conv. du 2 juillet 1953 entre la Suisse et l’Italie relative au trafic de frontière et au
-pacage112)
+pacage113)
 
 1. But
 Vu l’art. 110, al. 2, let. a et b, LD, le système d’information sert à l’enregistrement
@@ -3952,12 +4004,10 @@ Chaque bureau de douane est habilité à gérer un système d’information. Lor
 cela s’avère judicieux, le système est géré par la direction d’arrondissement directement supérieure.
 4. Accès et traitement
 
-109
 110
 111
 112
-
-76
+113
 
 1.
 
@@ -3975,14 +4025,16 @@ RS 0.631.256.916.33
 RS 0.631.256.934.91
 RS 0.631.256.945.41
 
+77
+
 631.061
 
-Ordonnance sur le traitement des données AFD
+Régime général
 
 Annexe C 8
 
-Listes des effets de déménagement
-(art. 14 OD113)
+Liste des effets de déménagement
+(art. 14 OD114)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à la surveillance des
@@ -4007,20 +4059,19 @@ Chaque bureau de douane est habilité à gérer un système d’information.
 Les collaborateurs compétents des bureaux de douane ont accès aux données et sont
 autorisés à les traiter.
 
-113
+114
+
+78
 
 RS 631.01
 
-77
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe C 9
 
 Fouille corporelle et fouille de véhicules
-(art. 36, 100 et 102 LD; art. 222 et 225 OD114)
+(art. 36, 100 et 102 LD; art. 222 et 225 OD115)
 
 1. But
 Vu l’art. 110, al. 2, let. a et h, LD, le système d’information sert à la saisie des
@@ -4064,21 +4115,21 @@ Les collaborateurs compétents du Commandement Cgfr et ceux des commandements de
 Les données contenues dans le système d’information sont supprimées à l’issue
 d’une période de deux ans.
 
-114
-
-78
+115
 
 RS 631.01
 
+79
+
 631.061
 
-Ordonnance sur le traitement des données AFD
+Régime général
 
 Annexe C 10
 
 Conservation des espèces
 (art. 95 LD en liaison avec les art. 3, 17 et 18 de l’O du 19 août 1981 sur la conservation des
-espèces115)
+espèces116)
 
 1. But
 Vu l’art. 110, al. 2, let. g, LD, le système d’information sert:
@@ -4110,7 +4161,9 @@ une éventuelle remarque au sujet de la livraison à l’Office vétérinaire f�
 Les bureaux de douane de Zurich-aéroport, Genève-aéroport et Bâle/Mulhouseaéroport sont habilités à gérer un système d’information.
 4. Accès et traitement
 
-115
+116
+
+80
 
 1.
 
@@ -4121,18 +4174,18 @@ aux données et sont autorisés à les traiter.
 
 Les collaborateurs compétents de la section Enquêtes de la direction d’arrondissement directement supérieure ont accès aux données.
 
-RS 453
+[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
+1998 708 ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33,
+2007 1469 annexe 4 ch. 8. RO 2007 2661 art. 42]. Voir actuellement l’O du 18 avril 2007
+(RS 453).
 
-79
+Ordonnance sur le traitement des données AFD
 
 631.061
-
-Régime général
-
 Annexe C 11
 
 Listes d’adresses RPLP
-(art. 5 de la loi du 19 déc. 1997 concernant une redevance sur le trafic des poids lourds116)
+(art. 5 de la loi du 19 déc. 1997 concernant une redevance sur le trafic des poids lourds117)
 
 1. But
 Vu l’art. 110, al. 2, let. a, LD, le système d’information sert à la gestion des listes
@@ -4151,9 +4204,7 @@ l’identité et l’adresse professionnelle de l’interlocuteur.
 Chaque bureau de douane est habilité à gérer un système d’information.
 4. Accès et traitement
 
-116
-
-80
+117
 
 1.
 
@@ -4166,15 +4217,18 @@ Les collaborateurs compétents de la section Enquêtes de la direction d’arron
 
 RS 641.81
 
-Ordonnance sur le traitement des données AFD
+81
 
 631.061
+
+Régime général
+
 Annexe C 12
 
 Perception de l’impôt sur la contre-prestation due
 pour l’utilisation de biens placés sous le régime de l’admission
 temporaire pour expositions ou congrès lors de leur importation
-(art. 76, al. 1, let. g, et 82 LTVA117)
+(art. 76, al. 1, let. g, et 82 LTVA118)
 
 1. But
 Vu l’art. 110, al. 2, let. a et g, LD, le système d’information sert à la perception de
@@ -4214,14 +4268,8 @@ douane de Zurich et la subdivision Palexpo de l’inspection de douane de Genèv
 Les collaborateurs compétents de chacun des bureaux de douane ont accès aux
 données et sont autorisés à les traiter.
 
-117
-
-RS 641.20
-
-81
-
-631.061
+118
 
 82
 
-Régime général
+RS 641.20
