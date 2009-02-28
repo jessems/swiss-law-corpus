@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.41"
 title: "Convention collective cadre dans le commerce de détail 2008-2010"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/169680/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/169681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30876"
 format: "pdf"
 ---
@@ -274,9 +274,7 @@ personnel des employés.
 L’employeur veille au maintien et au développement des compétences professionnelles des employés en encourageant la formation continue.
 19. Paix du travail
 La paix du travail sera maintenue pendant la durée de validité de la présente convention, pour tous les rapports de travail réglés par ladite convention.
-20.
-
-Rémunération
+20.(1) Rémunération
 La fixation des salaires individuels tiendra compte du poste occupé, de l’expérience professionnelle, de la formation suivie, de l’engagement personnel et des capacités
 particulières du collaborateur.
 L’égalité des hommes et des femmes pour un travail de valeur égale est garantie.
@@ -285,39 +283,48 @@ Les salaires annuels suivants sont des minima et comprennent les gratifications,
 politique salariale de l’entreprise.
 Les employeurs ont l’obligation de verser, mensuellement, au minimum 95% du 12 e ou du 13 e des salaires annuels prescrits ci-après. Le solde du salaire annuel est payable
 au plus tard le 31 décembre de l’année concernée.
-
 20.1. Apprentis
 –
 
 Employé(e) en 1 re année d’apprentissage
 
-8 400 F
+9 000 F
 
 –
 
 Employé(e) en 2 e année d’apprentissage
 
-10 800 F
+11 400 F
 
 –
 
 Employé(e) en 3 e année d’apprentissage
 
-13 200 F
+13 800 F
 
 20.2. Personnel fixe
+
+20.3
+
 –
 
-Employé(e) sans CFC :
+Employé(e) sans CFC
 
-43 560 F
+44 650 F
+
+–
+
+Employé(e) sans CFC
+et 5 ans de pratique professionnelle
+
+45 830 F
 
 –
 
 Employé(e) avec diplôme
 d’assistant(e) du commerce de détail
 
-43 980 F
+45 080 F
 
 –
 
@@ -325,27 +332,27 @@ Employé(e) avec diplôme
 d’assistant(e) du commerce de détail
 et 5 ans de pratique professionnelle
 
-45 180 F
+46 310 F
 
 –
 
-Employé(e) avec CFC :
+Employé(e) avec CFC
 
-45 360 F
+46 500 F
 
 –
 
 Employé(e) avec CFC
 et 5 ans de pratique professionnelle
 
-46 560 F
+47 730 F
 
-20.3 Personnel temporaire
+Personnel temporaire
 –
 
 Employé(e) sans CFC
 
-19,00 F à l’heure
+20,45 F à l’heure
 
 En dessous de 18 ans le salaire
 peut être de 10% inférieur
@@ -353,9 +360,9 @@ peut être de 10% inférieur
 
 Employé(e) avec CFC
 
-19,90 F à l’heure
+21,30 F à l’heure
 
-Ces salaires sont réputés indexés à l’indice des prix suisses à la consommation de juin 2007.
+Ces salaires sont réputés indexés à l’indice des prix suisses à la consommation de juin 2008.
 21.
 
 Adaptation des salaires
@@ -464,4 +471,9 @@ a.
 ad 7.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi
 additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les jours fériés du 10.05.1844)
 
-Modification : néant
+21.01.2009
+
+01.03.2009
+
+Modification :
+1. n.t.: 20
