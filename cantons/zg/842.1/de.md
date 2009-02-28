@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/109841/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/109843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20596"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 842.1
 §3
@@ -69,63 +69,78 @@ Sie ist Meldestelle für Leistungserbringer, die sich nicht den Bestimmungen des
 §5
 Gemeinden
 1
-Die Einwohnergemeinden sorgen für die Einhaltung der Versicherungspflicht und weisen versicherungspflichtige Personen ohne Versicherungsschutz einem Krankenversicherer zu (Art. 6 KVG).
+Die Einwohnergemeinden sorgen für die Einhaltung der Versicherungspflicht und weisen versicherungspflichtige Personen ohne Versicherungsschutz einem Krankenversicherer zu (Art. 6 KVG). Die Versicherer benachrichtigen die zuständige Einwohnergemeinde über säumige Versicherte, die
+mit Leistungsaufschub belegt sind (Art. 64a KVG).2)
 2
 Die Einwohner- und Bürgergemeinden übernehmen bei ausgewiesener
 Bedürftigkeit im Rahmen der Sozialhilfegesetzgebung uneinbringliche Prämien und Kostenanteile der obligatorischen Krankenpflegeversicherung.
 
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss § 70 GesG vom 30. Okt. 2008 (GS 30, 1); in Kraft am 1. März 2009.
+
+842.1
 III. Rechtspflege
 §6
 Verwaltungsrechtspflege
 Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung
 ist das Verwaltungsgericht.
-1)
-
-2
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-842.1
+§ 6 bis
+Kostengutsprache1)
+Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das
+Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)2).
 §7
 Zivilrechtspflege
 1
 Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2 KVG
 sind die Zivilgerichte zuständig.
 2
-Die sachliche Zuständigkeit richtet sich nach dem Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 19401).
+Die sachliche Zuständigkeit richtet sich nach dem Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 19403).
 3
 Für das Verfahren gelten die Bestimmungen über das beschleunigte
 Verfahren im Sinne von § 58 der Zivilprozessordnung für den Kanton Zug
-vom 3. Oktober 19402).
+vom 3. Oktober 19404).
 §8
 Schiedsgericht
 Als Schiedsgericht amtet die sozialversicherungsrechtliche Kammer des
 Verwaltungsgerichts in Dreierbesetzung, ergänzt durch je einen Vertreter oder
 eine Vertreterin der beteiligten Parteien.
 
+Fassung gemäss § 70 GesG vom 30. Okt. 2008 (GS 30, 1); in Kraft am 1. März 2009.
+SR 830.1
+3)
+BGS 161.1
+4)
+BGS 222.1
+1)
+2)
+
+3
+2. A. – 1. 4. 2009 – 7
+
+842.1
 IV. Schlussbestimmungen
 §9
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) das Einführungsgesetz zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 19703);
-b) § 23 des Gesetzes über das Spitalwesen vom 20. Februar 19754).
+a) das Einführungsgesetz zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 19701);
+b) § 23 des Gesetzes über das Spitalwesen vom 20. Februar 19752).
 § 10
-Änderung bisherigen Rechts5)
+Änderung bisherigen Rechts3)
 § 11
 Inkrafttreten
 Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung rückwirkend auf den 1. Januar 1996 in Kraft.
 
-BGS 161.1
-BGS 222.1
-3)
 GS 20, 125
-4)
 GS 20, 545
-5)
+3)
 Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
 1)
 2)
 
-3
-2. A. – 1. 1. 2007 – 0
+4
