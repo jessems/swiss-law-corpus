@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2008-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20080526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20080526-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’Assemblée fédérale
 171.10
 
 (Loi sur le Parlement, LParl)
-du 13 décembre 2002 (Etat le 26 mai 2008)
+du 13 décembre 2002 (Etat le 1er mars 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. g, de la Constitution1,
@@ -1605,8 +1605,8 @@ déposée par une minorité (proposition de minorité).
 15
 16
 
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature),
+en vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
 
 23
@@ -2911,9 +2911,10 @@ Art. 145
 
 Examen du rapport de gestion
 
-1 Le président de la Confédération défend devant les conseils le rapport dans lequel
+1 Sauf disposition contraire des règlements des conseils, le président de la Confédé-
 
-le Conseil fédéral rend compte de sa gestion.
+ration défend devant les conseils le rapport dans lequel le Conseil fédéral rend
+compte de sa gestion.27
 2 L’Assemblée fédérale approuve ce rapport sous la forme d’un arrêté fédéral sim-
 
 ple.
@@ -2921,13 +2922,16 @@ ple.
 24
 25
 26
+27
 
 Nouvelle teneur selon l’art. 65 ch. 1 de la loi du 7 oct. 2005 sur les finances, en vigueur
 depuis le 1er mai 2006 (RS 611.0).
 Introduit par l’art. 65 ch. 1 de la loi du 7 oct. 2005 sur les finances, en vigueur depuis
 le 1er mai 2006 (RS 611.0).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature),
+en vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Rapport de gestion du Conseil
+fédéral), en vigueur depuis le 1er mars 2009 (RO 2009 697; FF 2008 985 995).
 
 43
 
@@ -2935,7 +2939,7 @@ vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
 
 Assemblée fédérale
 
-Art. 14627
+Art. 14628
 
 Programme de la législature
 
@@ -2957,7 +2961,7 @@ prévoit de soumettre à l’Assemblée fédérale durant la législature (progr
 4 Le message présente le plan financier de la législature. Celui-ci fixe les besoins
 
 financiers pour la législature et indique leur financement. Les objectifs et les mesures du programme de la législature et du plan financier de la législature sont coordonnés par objets et par échéances.
-Art. 14728
+Art. 14729
 
 Examen du programme de la législature
 
@@ -2992,15 +2996,15 @@ importants, ou les conséquences de ces planifications ou rapports.
 
 politique extérieure.
 
-27
 28
+29
 
 44
 
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature),
+en vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature),
+en vigueur depuis le 1er déc. 2007 (RO 2007 5231 5233; FF 2006 1803 1825).
 
 Loi sur le Parlement
 
@@ -3113,7 +3117,7 @@ d’adopter ou de modifier ce mandat. Le Conseil fédéral informe ces commissio
 l’état d’avancement des travaux dans la perspective des orientations prises et de
 l’avancement des négociations.
 3bis Le Conseil fédéral consulte les commissions compétentes avant d’appliquer à
-titre provisoire un traité international dont l’approbation relève de l’Assemblée fédérale.29
+titre provisoire un traité international dont l’approbation relève de l’Assemblée fédérale.30
 4 En cas d’urgence, le Conseil fédéral consulte les présidents des commissions com-
 
 pétentes en matière de politique extérieure. Ceux-ci informent immédiatement leurs
@@ -3123,7 +3127,7 @@ commissions respectives.
 missions compétentes peuvent demander au Conseil fédéral qu’il les informe ou les
 consulte.
 
-29
+30
 
 46
 
@@ -3148,7 +3152,7 @@ remettent tous documents dont elles ont besoin.
 
 l’exige, les commissions de surveillance peuvent également demander à des personnes ou des services extérieurs à l’administration fédérale qu’ils leur fournissent des
 renseignements ou des documents. L’art. 42 de la loi fédérale de procédure civile
-fédérale du 4 décembre 194730 relatif au droit de refuser de témoigner est applicable
+fédérale du 4 décembre 194731 relatif au droit de refuser de témoigner est applicable
 par analogie.
 3 Avant d’interroger une personne subordonnée au Conseil fédéral, elles informent
 
@@ -3189,14 +3193,14 @@ d’entendre des personnes en qualité de témoins.
 
 gation des finances, accompagnées des co-rapports correspondants.
 
-30
+31
 
 RS 273
 
 47
 
 171.10
-Art. 154a31
+Art. 154a32
 
 Assemblée fédérale
 
@@ -3237,7 +3241,7 @@ fournir des renseignements.
 4 Les témoins sont informés de leur obligation de déposer et de dire la vérité, et les
 
 personnes appelées à fournir des renseignements, de leur droit de refuser de déposer.
-L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 194732
+L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 194733
 relatif au droit de refuser de témoigner est réservé.
 5 Les
 
@@ -3254,8 +3258,8 @@ Statut des personnes au service de la Confédération
 1 Toute personne au service de la Confédération est tenue de donner des renseigne-
 
 ments complets et véridiques et de donner toutes les références aux documents utiles.
-31
 32
+33
 
 48
 
@@ -3267,7 +3271,7 @@ Loi sur le Parlement
 
 171.10
 
-2 L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 194733
+2 L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 194734
 
 relatif au droit de refuser de témoigner est applicable par analogie.
 3 Il est interdit de faire subir un quelconque préjudice à une personne au service de la
@@ -3316,7 +3320,7 @@ de la Confédération ou par des experts. Exceptionnellement, et à la demande d
 de département, la parole peut être donnée à ces personnes ou experts lorsque la
 question traitée présente un caractère particulièrement technique.
 
-33
+34
 
 RS 273
 
@@ -3422,7 +3426,7 @@ s’appliquent par analogie.
 
 lement mettent à sa disposition le personnel dont elle a besoin. La commission peut
 engager du personnel supplémentaire sur la base de rapports de travail régis par le
-code des obligations34.
+code des obligations35.
 Art. 165
 
 Procédure
@@ -3447,7 +3451,7 @@ sion d’enquête parlementaire dispose du même droit à l’information que le
 d’administrer les preuves. Celui-ci agit conformément au mandat que lui a confié la
 commission d’enquête et suivant ses instructions.
 
-34
+35
 
 RS 220
 
@@ -3466,7 +3470,7 @@ dre aux questions qui leur sont posées ou de remettre certains documents. Dans 
 cas où elles refusent, elles sont interrogées par la commission d’enquête.
 5 Sauf disposition contraire de la présente loi, les art. 42 à 48 et 51 à 54 de la loi
 
-fédérale de procédure civile fédérale du 4 décembre 194735 s’appliquent par analogie à l’administration des preuves.
+fédérale de procédure civile fédérale du 4 décembre 194736 s’appliquent par analogie à l’administration des preuves.
 Art. 167
 
 Droits du Conseil fédéral
@@ -3509,7 +3513,7 @@ est uniquement autorisé à procéder à des réquisitions de preuve ou à poser
 conseils, les personnes auxquelles des reproches sont adressés sont admises à consulter les passages du rapport qui les concernent. La commission d’enquête leur
 donne la possibilité de s’exprimer oralement ou par écrit sur ces passages dans un
 délai approprié.
-35
+36
 
 52
 
@@ -3537,7 +3541,7 @@ leur ont été posées ou des documents qui leur ont été demandés.
 3 Le président et le vice-président de la commission d’enquête, ou, s’ils ont quitté le
 
 conseil, le président et le vice-président de la délégation des Commissions de gestion, statuent sur les demandes de consultation des dossiers faites pendant les délais
-de protection prévus aux art. 9 à 12 de la loi du 26 juin 1998 sur l’archivage36.
+de protection prévus aux art. 9 à 12 de la loi du 26 juin 1998 sur l’archivage37.
 Art. 170
 
 Faux témoignage et faux rapport
@@ -3545,7 +3549,7 @@ Faux témoignage et faux rapport
 1 Celui qui, étant témoin, aura fait un faux témoignage devant une commission
 
 d’enquête ou, étant expert, aura fourni un constat ou un rapport faux sera puni des
-peines prévues à l’art. 307 du code pénal37.
+peines prévues à l’art. 307 du code pénal38.
 2 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des
 
 documents sera puni des peines prévues à l’art. 292 du code pénal.
@@ -3567,8 +3571,8 @@ suite d’une procédure judiciaire civile ou administrative, d’une enquête p
 ou des personnes qui sont ou ont été visées par l’enquête de la commission. Les procédures en cours doivent être interrompues jusqu’à ce que la commission d’enquête
 autorise leur reprise.
 
-36
 37
+38
 
 RS 152.1
 RS 311.0
@@ -3619,14 +3623,14 @@ l’ancien droit.
 parlementaire)
 Les art. 163 à 171 ne sont applicables qu’aux commissions instituées après l’entrée
 en vigueur de la présente loi.
-5.38 Disposition transitoire concernant l’art. 40a (Commission judiciaire)
+5.39 Disposition transitoire concernant l’art. 40a (Commission judiciaire)
 1 La commission judiciaire est chargée de la constitution initiale des cours du Tribu-
 
 nal administratif fédéral.
 2 Lors de la constitution des cours, elle tient compte des compétences des juges et de
 
 la représentation des langues officielles.
-38
+39
 
 54
 
@@ -3647,18 +3651,18 @@ Entrée en vigueur
 3 Les art. 14, 15 et 61 entrent en vigueur le premier jour de la session qui suit le
 
 premier renouvellement intégral du Conseil national intervenant après l’entrée en
-vigueur de la présente loi39. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques40 (annexe ch. II 1) est abrogé.
-Date de l’entrée en vigueur: 1er décembre 200341
+vigueur de la présente loi40. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques41 (annexe ch. II 1) est abrogé.
+Date de l’entrée en vigueur: 1er décembre 200342
 
-Disposition transitoire de la modification du 5 octobre 200742
+Disposition transitoire de la modification du 5 octobre 200743
 L’art. 122 dans sa version du 5 octobre 2007 ne s’applique qu’aux motions qui n’ont
 pas encore été adoptées par les deux conseils au moment de l’entrée en vigueur de la
 présente loi.
 
-39
 40
 41
 42
+43
 
 Premier jour de la session d’hiver 2007, le 3 déc. 2007.
 RS 161.1
@@ -3679,35 +3683,35 @@ I
 Sont abrogés:
 1.
 
-La loi du 26 mars 1934 sur les garanties politiques43.
+La loi du 26 mars 1934 sur les garanties politiques44.
 
 2.
 
-Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération44.
+Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération45.
 
 3.
 
-La loi du 23 mars 1962 sur les rapports entre les conseils45. L’art. 8septies
+La loi du 23 mars 1962 sur les rapports entre les conseils46. L’art. 8septies
 reste en vigueur jusqu’à l’entrée en vigueur de l’art. 61 de la loi sur le Parlement (art. 174, al. 3).
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale du 17 décembre 1976 sur les droits politiques46
+1. Loi fédérale du 17 décembre 1976 sur les droits politiques47
 Art. 18
 Abrogé
 Art. 59
-...
+…
 
-2. Loi du 14 mars 1958 sur la responsabilité47
+2. Loi du 14 mars 1958 sur la responsabilité48
 Art. 1, al. 1, let. a
 Abrogée
 
-43
 44
 45
 46
 47
+48
 
 56
 
@@ -3724,33 +3728,33 @@ Loi sur le Parlement
 171.10
 
 Art. 2, al. 2
-...
+…
 Art. 14, al. 1, 3 et 4
 ...
 3 Abrogé
 
-...
+…
 
 3. Loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration48
+de l’administration49
 Art. 7a
-...
+…
 Art. 48a
-...
+…
 Art. 61a
-...
+…
 Art. 61b
 Actuel art. 61a
 Titre précédant l’art. 62d
-...
+…
 Art. 62d
-...
+…
 Art. 62e
-...
+…
 Titre précédant l’art. 62f
-...
+…
 
-48
+49
 
 RS 172.010. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -3761,31 +3765,31 @@ RS 172.010. Les modifications mentionnées ci-dessous sont insérées dans ladit
 Assemblée fédérale
 
 Art. 62f
-...
+…
 
 4. Loi fédérale d’organisation judiciaire du 16 décembre 1943,
 loi sur le Tribunal fédéral et loi du 4 octobre 2002
 sur le Tribunal pénal fédéral
-a. Loi fédérale d’organisation judiciaire du 16 décembre 194349
+a. Loi fédérale d’organisation judiciaire du 16 décembre 194350
 Art. 5a
-...
-b. Si le projet de loi sur le Tribunal fédéral50 prévu par le projet de révision totale
+…
+b. Si le projet de loi sur le Tribunal fédéral51 prévu par le projet de révision totale
 de l’organisation judiciaire remplace la loi fédérale d’organisation judiciaire du
-16 décembre 1943, la loi sur le Tribunal fédéral est complétée par l’art. 10a suivant:51
-...
-c. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral52
+16 décembre 1943, la loi sur le Tribunal fédéral est complétée par l’art. 10a suivant:52
+…
+c. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral53
 Art. 11a
-...
+…
 
-5. Code pénal suisse53
+5. Code pénal suisse54
 Art. 340, ch. 1, par. 1
-...
-49
-
+…
 50
+
 51
 52
 53
+54
 
 58
 
@@ -3812,29 +3816,29 @@ Loi sur le Parlement
 
 171.10
 
-6. Procédure pénale militaire du 23 mars 197954
+6. Procédure pénale militaire du 23 mars 197955
 Art. 15a
-...
+…
 
-7. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération55
+7. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération56
 Art. 23, al. 2 à 4
 Abrogés
 Art. 27
-...
+…
 
-8. Loi fédérale du 21 juin 1932 sur l’alcool56
+8. Loi fédérale du 21 juin 1932 sur l’alcool57
 Art. 71, al. 3
-...
+…
 
-9. Arrêté du 4 octobre 1991 sur le transit alpin57
+9. Arrêté du 4 octobre 1991 sur le transit alpin58
 Art. 20, al. 3, 2e phrase
-...
+…
 
-54
 55
-
 56
+
 57
+58
 
 RS 322.1. La modification mentionnée ci-dessous est insérée dans ledit code.
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
