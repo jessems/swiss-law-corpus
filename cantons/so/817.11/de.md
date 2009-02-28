@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/77110/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/77116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "pdf"
 ---
 
 817.11
 Spitalgesetz (SpiG)
-KRB Nr. RG 112/2003 vom 12. Mai 2004 (Stand 1. Januar 2008)
+KRB Nr. RG 112/2003 vom 12. Mai 2004 (Stand 1. März 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 40 Absatz 2, 76 Absatz 2, 100 und 101 der Kantonsver1
@@ -200,6 +200,29 @@ ________________
 BGS 115.1.
 
 817.11
+bis
+
+C
+
+1
+
+Rettungsdienste und Alarmzentrale )
+bis 2
+
+§ 14 . )
+Der Kanton stellt die sanitätsdienstliche Rettung sicher.
+2
+Der Regierungsrat oder das von ihm beauftragte kantonale Spital können
+mit Rettungsorganisationen Leistungsvereinbarungen abschliessen. Die §§
+9 bis 12 sind sinngemäss anwendbar.
+3
+Der Kanton führt eine Alarmzentrale. Der Regierungsrat kann einen
+Dritten mit der Führung der Alarmzentrale beauftragen.
+4
+Die Koordination der Rettungsdienste erfolgt über die Einsatzleitstelle
+der Alarmzentrale.
+1
+
 D. Finanzierung der Beiträge
 § 15. Finanzierung aus den allgemeinen Staatsmitteln
 Der Kanton beschafft die zur Finanzierung seiner Beiträge an die Spitäler
@@ -227,6 +250,23 @@ Errichtung der Gesellschaft vom Kantonsrat genehmigt werden.
 Der Regierungsrat wählt die Mitglieder und den Präsidenten oder die
 Präsidentin des ersten Verwaltungsrates sowie die erste aktienrechtliche
 Revisionsstelle nach der Gründung.
+________________
+1
+
+)
+)
+
+2
+
+bis
+
+Titel C eingefügt am 28. Oktober 2008.
+bis
+§ 14 eingefügt am 28. Oktober 2008.
+
+5
+
+817.11
 § 17. Aktien des Kantons
 1
 Der Kanton muss mindestens 67 Prozent des Aktienkapitals und der Aktienstimmen der Aktiengesellschaft halten.
@@ -243,15 +283,17 @@ Spitalbetrieben mit Ausnahme der Betriebsstätten der psychiatrischen
 Dienste.
 2
 Jeder Spitalbetrieb muss mindestens eine medizinische Disziplin der stationären oder ambulanten Behandlung akuter Krankheiten oder der
-5
-
-817.11
 Durchführung von Massnahmen der medizinischen Rehabilitation anbieten.
-§ 19. Rechtsbeziehungen zu Dritten
+1
+
+§ 19. ) Rechtsbeziehungen zu Dritten
 1
 Die Leistungsvereinbarung zwischen der Aktiengesellschaft und dem
-Kanton ist ein Vertrag nach dem öffentlichen Recht. Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Verantwortlichkeitsgesetz. Für die Vergütung von Leistungen, die durch die Sozialversicherungen nicht gedeckt sind, gilt öffentliches Recht.
+Kanton ist ein Vertrag nach öffentlichem Recht. Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Verantwortlichkeitsgesetz.
 2
+Für die Vergütung von Leistungen, die durch die Sozialversicherung nicht
+gedeckt sind, gilt öffentliches Recht. Auf diese Leistungen finden die Tarifbestimmungen der Solothurner Spitäler AG Anwendung.
+3
 Die Rechtsbeziehungen zum Personal richten sich nach dem Gesetz über
 das Staatspersonal. Die Verbände des im Spital tätigen Personals können
 mit der Aktiengesellschaft einen Gesamtarbeitsvertrag auf der Grundlage
@@ -268,6 +310,16 @@ bestehen.
 Bis spätestens drei Jahre nach Inkrafttreten des Gesetzes regelt der Regierungsrat auf Antrag der Aktiengesellschaft die berufliche Vorsorge des
 gesamten Personals. Er hört vorher die Vertreter der Personalverbände
 und die bisherigen Versicherungsträger an.
+________________
+1
+
+)
+
+6
+
+§ 19 Fassung vom 28. Oktober 2008.
+
+817.11
 § 21. Verzögerung bei der Umwandlung der Rechtsform
 Können bestehende öffentliche Spitäler bei Inkrafttreten des Gesetzes
 vorläufig nicht in die Aktiengesellschaft nach § 16 überführt werden, weil
@@ -276,19 +328,18 @@ haben oder diese Beschlüsse noch nicht rechtskräftig sind, beschliesst der
 Kantonsrat, in welcher Höhe diese Spitäler bis zu einer Überführung in die
 Aktiengesellschaft Beiträge des Kantons erhalten. Der Beschluss des Kantonsrates unterliegt nicht dem Referendum.
 § 22. Unmöglichkeit einer Umwandlung der Rechtsform
-1
 Können bestehende öffentliche Spitäler definitiv nicht in die Aktiengesellschaft überführt werden, weil die zuständigen Organe die Überführung abgelehnt haben oder weil ein Beschluss zur Überführung von den
 zuständigen Behörden oder Gerichten aufgehoben worden ist, entfällt mit
 dem Eintritt der Rechtskraft eines entsprechenden Entscheides der Anspruch auf die Beiträge nach § 21.
 2
 Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons,
 schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf
-6
-
-817.11
 Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der
 Regierungsrat legt die Einzelheiten der Bewertung fest.
+1
+
 § 23. Aufhebung bisherigen Rechts
+1
 1
 Die Spitalvorlage IV vom 26. Mai 1963 ) und die Spitalvorlage VI vom
 2
@@ -297,8 +348,6 @@ Die Spitalvorlage IV vom 26. Mai 1963 ) und die Spitalvorlage VI vom
 Die unter dem bisherigen Recht zulasten des Fonds der Spezialfinanzierung Spitalbauten bewilligten Verpflichtungskredite und die entsprechenden Beschlüsse behalten ihre Gültigkeit. Der Aufwand wird ab Inkrafttreten des Gesetzes der allgemeinen Staatsrechnung belastet.
 3
 Der bei Inkrafttreten des Gesetzes vorhandene Fondsbestand der Spezialfinanzierung Spitalbauten wird ergebniswirksam der allgemeinen Staatsrechnung gutgeschrieben, ein negativer Fondsbestand wird der Staatsrechnung belastet.
-1
-
 § 24. Änderungen bisherigen Rechts
 Folgende Gesetze werden geändert:
 3
@@ -313,7 +362,24 @@ bis
 Der Regierungsrat wählt für das kantonale Spital eine Ethikkommission. Er
 kann diese als für den ganzen Kanton zuständige Ethikkommission im
 Sinne der Bundesgesetzgebung über die Heilmittel bezeichnen.
-4
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+GS 82, 406 (BGS 817.12).
+GS 86, 398 (BGS 817.11).
+GS 94, 739 (BGS 811.11).
+
+7
+
+817.11
+1
 
 b) Gesetz über das Staatspersonal vom 27. September 1992 )
 § 2 Absatz 1 lautet neu:
@@ -327,27 +393,7 @@ genannt).
 1
 Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen
 sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen.
-
-________________
-1
-
-)
-)
-)
-4
-)
 2
-3
-
-GS 82, 406 (BGS 817.12).
-GS 86, 398 (BGS 817.11).
-GS 94, 739 (BGS 811.11).
-GS 92, 594 (BGS 126.1).
-
-7
-
-817.11
-1
 
 c) Gesetz über die Staats- und Gemeindesteuern vom 1. Dezember 1985 )
 § 5 Absatz 3 lautet neu:
@@ -355,7 +401,7 @@ c) Gesetz über die Staats- und Gemeindesteuern vom 1. Dezember 1985 )
 Der Kantonsrat bestimmt alljährlich bei Feststellung des Voranschlages
 den Steuerfuss für das folgende Jahr; er kann Zuschläge bis zu 20% der
 ganzen Steuer beschliessen. Weitere Zuschläge unterliegen der Volksabstimmung. Vorausbezüge sind unstatthaft.
-2
+3
 
 d) Verantwortlichkeitsgesetz vom 26. Juni 1966 )
 § 1 Absatz 3 lautet neu:
@@ -364,7 +410,7 @@ Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genannten Gemei
 Spital.
 § 25. Inkrafttreten
 1
-3
+4
 Dieses Gesetz tritt am 1. Januar 2006 in Kraft. )
 2
 Der Regierungsrat wählt die Organe der Aktiengesellschaft bereits vor
@@ -383,13 +429,16 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
 8
 
+GS 92, 594 (BGS 126.1).
 GS 90, 185 (BGS 614.11).
 GS 83, 299 (BGS 124.21).
 Inkrafttreten der Änderungen vom:
-- 31. Januar 2007 am 1. Januar 2008.
+- 31. Januar 2007 am 1. Januar 2008;
+- 28. Oktober 2008 am 1. März 2009.
