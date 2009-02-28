@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/101125/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/101131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,54 +16,51 @@ Ordonnance
 sur la préservation des bases naturelles de la vie et des paysages
 (OPBNP)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 41, 44 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture [RSB 910.1] (LCAB),
+vu les articles 41, 44 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB) [RSB 910.1],
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Objet
-Article premier
+Art. 1
 La présente ordonnance contient les dispositions d'exécution de la loi cantonale sur l'agriculture (LCAB)
 dans le domaine de la préservation des bases naturelles de la vie et des paysages.
 2. Protection du sol dans l'agriculture
-Art. 2 [Teneur du 18. 10. 2006]
+Art. 2 [Teneur du 10. 12. 2008]
 Principe [Teneur du 18. 10. 2006]
-L’Office de l’agriculture et de la nature (OAN) surveille et évalue les sols au sens de l’ordonnance fédérale
-du 1er juillet 1998 sur les atteintes portées aux sols (OSol) [RS 814.12] et prend les mesures préventives
-nécessaires.
-Art. 2a [Introduit le 18. 10. 2006]
-Subventions à la conversion de l’exploitation
-1 Le Service de la protection des sols peut encourager la conversion de l’exploitation à des méthodes de
+L’Office de l’agriculture et de la nature (OAN) entretient un Service de la protection des sols. Celui-ci
+surveille et évalue les sols au sens de l’ordonnance fédérale du 1er juillet 1998 sur les atteintes portées
+aux sols (OSol) [RS 814.12] et prend les mesures préventives nécessaires.
+Art. 2a [Teneur du 10. 12. 2008]
+Encouragement des systèmes de production ménageant les ressources [Teneur du 10. 12. 2008]
+1 Le Service de la protection des sols peut encourager par l’octroi d’aides financières des systèmes de
 
-culture adaptées au lieu et ménageant les sols (comme le semis direct, le semis en bande fraisée ou le
-semis direct sous litière) en allouant des aides financières.
-2 Il peut s’engager par voie contractuelle à verser aux exploitants et exploitantes des subventions à la
+production adaptés au lieu qui ménagent les ressources, notamment le sol, l’eau, l’air et l’énergie.
+2 Il peut s’engager par voie contractuelle à verser aux exploitants et exploitantes des subventions
 
-conversion pendant cinq ans au plus et des indemnités pour les frais qu’ils encourent pour faire effectuer
-par des tiers les contrôles nécessaires.
-3 Les subventions à la conversion s’élèvent à 600 francs au plus par hectare et par an; elles sont
+d’encouragement pendant une certaine durée contractuelle et des indemnités pour les frais qu’ils
+encourent pour faire effectuer par des tiers les contrôles nécessaires.
+3 Le montant des subventions d’encouragement par mesure et par an s’élève à 600 francs au plus par
 
-modulées en fonction du type et des méthodes de culture. Les subventions que la Confédération verse le
-cas échéant simultanément pour des mesures identiques sur les mêmes surfaces sont déduites de la
-subvention cantonale.
-4 Les contrats par lesquels le Service de la protection des sols s’engage à verser des subventions à la
+hectare. Les subventions que la Confédération verse le cas échéant simultanément pour des mesures
+identiques sur les mêmes surfaces sont déduites de la subvention cantonale.
+4 Les contrats par lesquels le Service de la protection des sols s’engage à verser des subventions
 
-conversion sont conclus selon un ordre des priorités qu’il détermine, étant prises en compte en premier
-lieu les exploitations situées dans une région comportant des risques particuliers en raison de la teneur
-particulièrement élevée du sol en nitrates, du danger de compactage ou d’érosion, ou dans le bassin d’une
-zone de protection des eaux souterraines ou d’eaux de surface polluées.
+d’encouragement sont conclus selon les priorités de prévention qui résultent de la surveillance et de
+l’évaluation des sols par le Service de la protection des sols.
 Art. 2b [Introduit le 18. 10. 2006]
 Versement des subventions
-1 L’OAN verse les subventions dans le cadre du crédit approuvé.
-2 Si le crédit approuvé s’avère insuffisant, la priorité est donnée aux subventions versées à des surfaces
+1 L’OAN verse les subventions dans le cadre des crédits approuvés [Teneur du 10. 12. 2008] .
+2 Si les crédits approuvés s’avèrent insuffisants, la priorité est donnée aux subventions versées à des
 
-pour lesquelles existent déjà des obligations contractuelles.
-3 S’il s’avère nécessaire, au moment du versement des subventions à la conversion, de faire un choix
+surfaces pour lesquelles existent déjà des obligations contractuelles. Les subventions pour les mesures
+les plus coûteuses sont ensuite réduites ou supprimées en premier lieu. [Teneur du 10. 12. 2008]
+3 S’il s’avère nécessaire, au moment du versement des subventions [Teneur du 10. 12. 2008] , de faire un
 
-parmi les surfaces nouvellement déclarées, la préférence sera donnée aux surfaces subventionnées par la
-Confédération, pour autant que le versement de subventions cantonales constitue une condition préalable
-à l’octroi de subventions fédérales.
+choix parmi les surfaces nouvellement déclarées, la préférence sera donnée aux surfaces subventionnées
+par la Confédération, pour autant que le versement de subventions cantonales constitue une condition
+préalable à l’octroi de subventions fédérales.
 3. ... [Abrogé le 18. 10. 2006]
-
 Art. 3 à 11
+
 ... [Abrogés le 18. 10. 2006]
 4. Mesures de compensation écologique [Teneur du 12. 9. 2001]
 4.1 Subventions à la mise en réseau de surfaces et d'objets de compensation écologique [Teneur
@@ -79,7 +76,7 @@ de subventions fédérales. [Teneur du 18. 10. 2006]
 2 Les subventions ne sont versées qu'à des exploitants et exploitantes qui ont droit à des paiements
 
 directs selon l’ordonnance fédérale du 7 décembre 1998 sur les paiements directs versés dans
-l’agriculture (ordonnance sur les paiements directs, OPD) [RS 910.13] [Teneur du 18. 10. 2006] .
+l’agriculture (ordonnance sur les paiements directs, OPD) [RS 910.13]. [Teneur du 18. 10. 2006] .
 Art. 13 [Teneur du 3. 9. 2003]
 Parcelles et objets donnant droit à subvention
 Donnent droit à subvention les surfaces et objets de compensation écologique visés à l'annexe, chiffre 3.1
@@ -143,6 +140,7 @@ protection de la nature. [Teneur du 3. 9. 2003]
 
 édicter des directives internes relatives à l’exécution des exigences minimales en matière de mise en
 réseau. [Teneur du 12. 3. 2008]
+
 Art. 15a [Teneur du 3. 9. 2003]
 3. Organisme responsable
 1 Un organisme responsable élabore le projet de mise en réseau et consulte ce faisant les autorités
@@ -204,11 +202,11 @@ comparables.
 recommande d’éventuelles mesures de perfectionnement professionnel.
 Art. 18 [Teneur du 3. 9. 2003]
 Montant des subventions
-
 1 Pour la mise en réseau, le canton peut verser des subventions dans les limites fixées par l’article 7,
 
 alinéa 2 OQE; ces subventions comprennent l’aide financière de la Confédération selon l’article 7, alinéa 1
 OQE. [Teneur du 12. 3. 2008]
+
 2 Le montant des subventions [Teneur du 12. 3. 2008] est fixé en fonction de la situation au jour de
 
 référence au sens de l'article 9 OQE [RS 910.14].
@@ -278,9 +276,9 @@ constituent une condition préalable à l’octroi de subventions fédérales.
 Art. 20b [Introduit le 12. 9. 2001]
 Droit aux subventions
 Les subventions ne peuvent être versées qu'à des exploitants et exploitantes qui ont droit à des
-
 paiements directs selon l'OPD.
 Art. 20c [Introduit le 12. 9. 2001]
+
 Parcelles et objets donnant droit à subvention
 Les surfaces et objets de compensation écologique visés à l’article 40 OPD [RS 910.13] et au chiffre 3.1
 de l’annexe de l’OPD donnent droit à subvention s’ils [Teneur du 12. 3. 2008]
@@ -420,11 +418,11 @@ remboursement des subventions pour des prestations déjà fournies.
 4 Si des exploitants ou exploitantes renoncent à des subventions à la mise en réseau en application de
 
 l'article 19, alinéa 4, il ne sera pas exigé de remboursement des subventions pour des prestations déjà
-
 fournies.
 5 Si l'organisme responsable a confirmé (art. 20, al. 4) par erreur que des directives claires du projet de
 
 mise en réseau ont été respectées, l'OAN [Teneur du 18. 10. 2006] peut exiger de lui qu'il rembourse les
+
 subventions versées en trop.
 5. Protection des plantes dans l'agriculture
 Art. 21
@@ -502,7 +500,6 @@ Art. 22b [Introduit le 3. 9. 2003]
 
 et détruire les organismes nuisibles visés [Teneur du 18. 10. 2006] ; au cas où la parcelle n'est pas
 exploitée, ces mesures doivent être prises par les propriétaires.
-
 3 La Station phytosanitaire fixe à cette fin un délai approprié.
 4 Si des règles d'exploitation selon la législation sur l'agriculture sont applicables aux parcelles
 
@@ -593,11 +590,11 @@ autorités. [Teneur du 12. 9. 2001]
 être accordée aux communes qui soutiennent financièrement le remplacement approprié des arbres
 fruitiers à pépins haute-tige abattus dans le cadre de la lutte contre le feu bactérien. [Introduit le 12. 3. 2008]
 Art. 26
-
 3. Demandes de subvention
 1 Les demandes de subvention doivent être déposées à la Station phytosanitaire avant la mise en uvre de
 
 la mesure.
+
 2 ... [Abrogé le 18. 10. 2006]
 3 Les demandes d'indemnisation au sens de l'article 25, 3e alinéa doivent être motivées et déposées
 
@@ -664,11 +661,11 @@ Personnes ayant droit aux subventions [Teneur du 18. 10. 2006]
 Ont droit aux subventions les exploitants et exploitantes domiciliés dans le canton de Berne, qui ont droit
 à des paiements directs selon l’OPD.
 Art. 29
-
 Montant des subventions à l’exploitation [Teneur du 18. 10. 2006]
 1 Les subventions à l’exploitation s’élèvent à 260 francs au plus par hectare et par année. [Teneur du 18.
 
 10. 2006]
+
 2 L’OAN fixe les régions prioritaires (art. 27, al. 1, lit. a), ainsi que les taux de subventionnement par
 
 hectare et par an y relatifs. Les régions prioritaires sont définies en fonction de l’impact social du
@@ -727,7 +724,6 @@ Accès aux données
 1 Afin de relever et de contrôler les données qui sont nécessaires au versement des subventions prévues
 
 par la présente ordonnance, l'OAN [Teneur du 18. 10. 2006] est autorisé à accéder, par une procédure
-
 d'appel, aux banques de données suivantes de l'Intendance cantonale des impôts: [Teneur du 27. 1. 1999]
 a
 
@@ -786,10 +782,10 @@ espèces végétales et animales constituant un danger général,
 Art. 42
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 1998, exception faite de l'article 28, lettre b.
-
 2 L'article 28, lettre b entre en vigueur le 1er janvier 2002.
 
 Berne, 5 novembre 1997
+
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
@@ -846,6 +842,7 @@ biologique des surfaces et objets de compensation écologique.
 2. La subvention cantonale selon la teneur des articles 15 et 15a OPBNP en vigueur jusqu'au 30
 septembre 2003 pourra être versée aux organismes responsables au sens du chiffre 1 pour la
 dernière fois pour l'exercice 2003.
+
 3. Les exploitants et exploitantes, dont le contrat d'exploitation avec un organisme responsable au
 sens du chiffre 1 est soutenu au moyen d'une subvention cantonale selon le chiffre 2, ne peuvent
 pas demander de subventions à la mise en réseau selon les articles 12 ss OPBNP pour
@@ -880,3 +877,5 @@ Entrée en vigueur
 1er janvier 2008.
 Limitation de la durée de validité
 L’article 25, alinéa 4 sera d’office abrogé le 31 décembre 2013.
+10.12.2008 O
+ROB 09–6; en vigueur dès le 1. 3. 2009
