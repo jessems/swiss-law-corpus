@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.100"
 title: "Ausführungsreglement zum Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2005-01-07"
-source: "https://www.lexfind.ch/tolv/95388/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/95390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18873"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement d'exécution
 de la loi sur l'intégration et l'aide sociale
 du 9 octobre 1996
-
+_______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 57, alinéa 1 de la Constitution cantonale;
 vu l'article 36 de la loi cantonale du 29 mars 1996 sur l'intégration et l'aide
@@ -29,10 +29,9 @@ Chaque commune fait partie d'une région sanitaire déterminante pour la répart
 Art. 2
 Contrôle des habitants
 1
-Le Conseil communal désigne un préposé ou un office responsable du
-contrôle des habitants.
+…1
 2
-Sous réserve des dispositions de la loi sur la protection des données, le registre du contrôle des habitants est public.
+…2
 3
 En cas de difficulté concernant la détermination du domicile d'assistance, le
 département tranche en se référant aux dispositions du Code civil suisse et de
@@ -48,11 +47,16 @@ Département compétent
 En qualité d'autorité de contrôle, le département est habilité notamment à:
 a) contrôler les décisions des communes en veillant au respect du principe de
 subsidiarité défini aux articles 2 et 10 de la LIAS;
-b) mandater le centre médico-social de la région pour l'évaluation de la situation, l'établissement de rapports et l'organisation des mesures adéquates,
-lorsqu'une commune ne dispose pas du personnel qualifié nécessaire à l'accomplissement des tâches d'aide sociale;
+b) mandater le centre médico-social de la région pour l'évaluation de la situa1
+
+Abrogé par l’art. 15 al. 2 de la L sur le contrôle de l’habitat du 14 nov. 2008, en vigueur depuis le 1 er mars 2009 (BO No 49/2008)
+2
+Abrogé par l’art. 15 al. 2 de la L sur le contrôle de l’habitat du 14 nov. 2008, en vigueur depuis le 1 er mars 2009 (BO No 49/2008)
 
 850.100
--2c) refuser la reconnaissance de frais non justifiés;
+-2tion, l'établissement de rapports et l'organisation des mesures adéquates,
+lorsqu'une commune ne dispose pas du personnel qualifié nécessaire à l'accomplissement des tâches d'aide sociale;
+c) refuser la reconnaissance de frais non justifiés;
 d) déterminer les modalités d'établissement des avis de secours, des comptes
 et de la statistique nécessaires à l'application de la loi.
 
@@ -170,7 +174,7 @@ introduite par la commune auprès du tribunal civil de son for.
 3
 Les montants remboursés sont répartis entre communes et cantons au pro rata
 de la clé de répartition en vigueur au moment de l'engagement des dépenses.
-Art. 18bis1 Remboursement d'avances sur assurances
+Art. 18bis3 Remboursement d'avances sur assurances
 Si les prestations prévues par la loi sur l'intégration et l'aide sociale ont été
 accordées dans l'attente d'une rente AVS, d'une rente ou d'indemnités journalières de l'AI, ou d'indemnités d'assurance chômage, accident ou perte de
 gains, l'autorité d'aide sociale peut demander à la Caisse de compensation ou à
@@ -195,11 +199,14 @@ Subventions à l'exploitation
 Les subventions aux frais d'exploitation sont versées annuellement. Elles
 sont calculées en fonction du déficit prévisionnel reconnu par l'Etat et peuvent
 être converties en subventions au pro rata de la journée d'accueil ou de l'heure
-de travail.
+3
+
+Introduit par la modification du 24 mars 1999, en vigueur depuis le 1er janv. 1999
+(RO/VS 1999, 208)
 
 850.100
--52
-
+-5de travail.
+2
 Les subventions d'exploitation peuvent également être établies sur la base
 d'un mandat de prestations et d'une subvention forfaitaire.
 3
@@ -230,7 +237,7 @@ Le département notifiera annuellement aux communes leur contribution calculée 
 2
 La participation comprendra, d'une part, les avances faites par l'Etat pour
 l'année en cours et, d'autre part, le solde versé pour l'année précédente.
-Art. 25bis1 Assurance maladie
+Art. 25bis4 Assurance maladie
 1
 Dans le cadre de la procédure de subventionnement des primes d'assurance
 maladie sur acte de défaut de biens, le décompte des primes, des franchises et
@@ -239,22 +246,25 @@ participations est effectué par la Caisse cantonale de compensation.
 Le Service de la santé refacture semestriellement au Service de l'action sociale, le montant des franchises et participations.
 3
 La dépense globale des frais de franchises et participations est répartie entre
-l'Etat et les communes, conformément à l'art. 17, al. 2 et 3 LIAS.
+l'Etat et les communes, conformément à l'art. 17 alinéas 2 et 3 LIAS.
 4
 La contribution des communes est fixée au pro rata de leur population.
-5
-Le Service de l'action sociale transmet aux communes concernées la liste des
-personnes ayant fait l'objet d'une telle procédure.
+4
+
+Introduit par la modification du 24 mars 1999, en vigueur depuis le 1er janv. 1999
+(RO/VS 1999, 208)
 
 850.100
--62,3
+-65
 
-Art. 25ter
+Le Service de l'action sociale transmet aux communes concernées la liste des
+personnes ayant fait l'objet d'une telle procédure.
+Art. 25ter 5
 Factures de transport et de soins en contentieux
 1
 En cas d'impossibilité de recouvrement des créances concernant les factures
 de soins, de transport ou de sauvetage par voie de poursuite ou par une maison
-d'encaissement, le dossier est transmis au Service de l'action sociale qui détermine l'instance responsable du paiement.
+d'encaissement, le dossier est transmis au Service de l'action sociale qui détermine l'instance responsable du paiement.6
 2
 Les frais de transport et de soins qui n'ont pu être encaissés sous déduction
 de la participation de la caisse maladie, sont payés par l'aide sociale. Les frais
@@ -262,7 +272,7 @@ de recherches infructueuses, ainsi que les participations LAMal non versées,
 sont remboursées par l'OCVS et portées sur le compte des frais irrécupérables.
 Les intérêts, frais de rappel et de poursuite, ainsi que les factures refusées pour
 défaut de diligence de l'entreprise de transport, de l’hôpital ou du médecin,
-restent exclusivement à charge de ceux-ci.
+restent exclusivement à charge de ceux-ci. 7
 3
 Le Service de l'action sociale décide du paiement en première instance. Il
 communique sa décision aux parties concernées.
@@ -284,35 +294,20 @@ Disposition finale
 Le département veille à l'application du présent règlement.
 2
 Le présent règlement sera publié au Bulletin officiel et entrera en vigueur en
-même temps que la loi.
+même temps que la loi. 8
 Ainsi adopté en Conseil d'Etat, à Sion, le 9 octobre 1996
 Le président du Conseil d'Etat: Serge Sierro
 Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
-R d'exécution de la loi sur l'intégration et l'aide
-sociale du 9 octobre 1996
-1
-modification du 24 mars 1999: n.: art. 18bis,
-25bis
-2
-modification du 7 juillet 2000: n.: art. 25ter
-3
-modification du 22 décembre 2004: art. 25ter
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
-Publication
+5
 
-Entrée en
-vigueur
-
-RO/VS 1996, 434
-
-1.1.1997
-
-RO/VS 1999, 208
-RO/VS 2000, 216
-BO No 1/2005
-
-1.1.1999
-25.8.2000
-7.1.2005
+Introduit par la modification du 7 juillet 2000, en vigueur depuis le 25 août 2000
+(RO/VS 2000, 216)
+6
+Teneur selon modification du 22 déc. 2004, en vigueur depuis le 7 janv. 2005 (RO/VS
+2005, 203)
+7
+T eneur selon modification du 22 déc. 2004, en vigueur depuis le 7 janv. 2005 (RO/VS
+2005, 203)
+8
+Entrée en vigueur le 1 er janv. 1997 (RO/VS 1996, 434)
