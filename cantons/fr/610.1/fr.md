@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25533/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/25540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "pdf"
 ---
@@ -120,7 +120,6 @@ Définition
 1 Le bilan renseigne sur le patrimoine, les engagements ainsi que sur la
 
 fortune nette ou le découvert.
-
 2 Il comprend les actifs et les passifs à la date du bouclement annuel.
 
 Art. 14
@@ -163,11 +162,9 @@ Fonds spéciaux
 1 Les fonds spéciaux sont des moyens financiers qu’une loi ou un décret
 
 affecte à l’accomplissement d’une tâche publique déterminée.
-
 2 Les engagements envers les fonds portent des intérêts lorsqu’une loi ou
 
 un décret en dispose ainsi.
-
 3 Les fonds dont le but est atteint ou ne peut plus l’être sont dissous.
 
 Art. 17
@@ -272,7 +269,6 @@ Imputations internes
 1 Les imputations internes sont des facturations de prestations effectuées
 
 entre unités administratives.
-
 2 Le Conseil d’Etat peut désigner les activités et les unités administratives
 
 soumises à ces imputations.
@@ -299,7 +295,6 @@ Finances de l'Etat – L
 4 Les prêts et les participations du patrimoine administratif sont amortis
 
 selon les principes commerciaux.
-
 Art. 28
 Provisions
 La provision est un montant grevant les comptes en prévision du
@@ -335,10 +330,10 @@ Objet
 
 1 Doivent faire l’objet d’un crédit d’engagement notamment :
 
-a) les dépenses brutes d’investissements dont la valeur excède 1/8 %du
+a) les dépenses brutes d’investissements dont la valeur excède 1/8 % du
 total des dépenses des derniers comptes arrêtés par le Grand Conseil ;
 b) les dépenses brutes de transformation et de rénovation d’immeubles
-dont la valeur excède, pour un seul objet, 1/8 %du total des dépenses
+dont la valeur excède, pour un seul objet, 1/8 % du total des dépenses
 des derniers comptes arrêtés par le Grand Conseil ;
 
 7
@@ -348,8 +343,9 @@ Finances de l'Etat – L
 610.1
 
 c) les dépenses de subventionnement d’investissements dont le coût à la
-charge de l’Etat excède, sur une période de trois ans au moins, 1/8 %du
-total des dépenses des derniers comptes arrêtés par le Grand Conseil ;
+charge de l’Etat excède, sur une période de trois ans au moins, 1/8 %
+du total des dépenses des derniers comptes arrêtés par le Grand
+Conseil ;
 d) les dépenses brutes de plus de 500 000 francs pour des études en vue
 d’estimer le coût d’investissements. Ce montant peut être
 périodiquement adapté au renchérissement par le Conseil d’Etat.
@@ -376,7 +372,6 @@ Crédit additionnel
 1 Si un crédit d’engagement se révèle insuffisant, un crédit additionnel doit
 
 être demandé avant tout nouvel engagement.
-
 2 Le Conseil d’Etat peut autoriser la poursuite d’un projet qui ne souffre
 
 aucun retard avant que le crédit additionnel ne soit ouvert. Il requiert au
@@ -424,7 +419,6 @@ exercice, la dépense supplémentaire soit couverte par des recettes qui lui
 sont liées.
 2 Les dépassements de crédits sont portés à la connaissance du Grand
 Conseil lors de la présentation des comptes.
-
 Art. 37
 Report de crédit
 Lors de la clôture des comptes, des crédits destinés à des investissements
@@ -486,7 +480,6 @@ c) Principe de l’équilibre budgétaire
 2 Des déficits budgétaires sont toutefois admissibles en cas de situation
 
 conjoncturelle difficile ou de besoins financiers exceptionnels.
-
 3 Les déficits engendrés par ces situations doivent être compensés dans les
 
 années suivantes (art. 83 al. 3 Cst.). A défaut d’y parvenir, le Grand
@@ -581,7 +574,6 @@ Compte administratif
 1 Le compte administratif a la même structure que le budget. Il est tenu
 
 selon les principes de la comptabilité publique.
-
 2 Le compte administratif est accompagné :
 
 a)
@@ -601,16 +593,32 @@ transmis au Grand Conseil pour la session de mai.
 4 Le Conseil d’Etat fixe la date limite pour la comptabilisation des
 dépenses et des recettes dans le compte de l’année écoulée.
 5…
+Art. 42a
 
+Excédent important du compte de fonctionnement et du produit
+de la fiscalité
+1 Lorsque le résultat du compte de fonctionnement et le produit de la
+fiscalité cantonale présentent, par rapport au budget, un excédent de
 12
 
 Finances de l'Etat – L
 
 610.1
 
+revenus particulièrement important, le Conseil d’Etat soumet au Grand
+Conseil, à la session de mai, un rapport proposant des baisses fiscales,
+notamment en ce qui concerne la fiscalité des familles.
+2 L’excédent de revenus du compte de fonctionnement est qualifié de
+particulièrement important s’il équivaut au moins à 4 % des dépenses.
+L’excédent du produit de la fiscalité cantonale est qualifié de
+particulièrement important lorsqu’il est supérieur d’au moins 6 % au
+montant prévu au budget. Le produit de la fiscalité cantonale correspond
+au total des impôts sur le revenu et la fortune des personnes physiques, des
+impôts sur le bénéfice et le capital des personnes morales et de l’impôt à la
+source.
 CHAPITRE 5a
 Gestion par prestations
-Art. 42a
+Art. 42b
 
 Budget par prestations
 a) Contenu
@@ -621,42 +629,21 @@ revenus ainsi que le solde qui en résulte.
 de prestations, les objectifs annuels et les indicateurs y relatifs.
 3 La Direction en charge des finances règle les détails de la présentation du
 budget.
-Art. 42b
+Art. 42c
 
 b) Décision
 
 1 La décision budgétaire du Grand Conseil porte sur le solde des charges
 
 ou revenus de chaque groupe de prestations.
-
 2 Les charges et revenus de fonctionnement qui n’entrent pas dans le calcul
 
 du coût des prestations ainsi que les recettes et dépenses d’investissements
 font l’objet d’une décision selon la procédure ordinaire de l’article 34 de la
 présente loi.
-Art. 42c Compte par prestations
+Art. 42d Compte par prestations
 Les comptes sont présentés et adoptés selon la même forme et les mêmes
 règles que le budget.
-Art. 42d
-
-Crédit pluriannuel par prestations
-
-1 Le Conseil d’Etat peut octroyer un crédit pluriannuel par prestation et
-
-groupe de prestations aux unités gérées par prestations.
-
-2 Le crédit pluriannuel doit respecter le plan financier.
-3 Le crédit pluriannuel ne lie pas le Grand Conseil.
-4 Le Conseil d’Etat précise, par voie réglementaire, les conditions et les
-
-effets pour l’unité administrative de l’attribution d’un crédit pluriannuel.
-Art. 42e
-
-Comptabilité analytique
-
-1 L’unité administrative qui se gère par prestations tient, parallèlement à la
-
-comptabilité financière, une comptabilité analytique.
 
 13
 
@@ -664,11 +651,25 @@ Finances de l'Etat – L
 
 610.1
 
+Art. 42e Crédit pluriannuel par prestations
+1 Le Conseil d’Etat peut octroyer un crédit pluriannuel par prestation et
+groupe de prestations aux unités gérées par prestations.
+2 Le crédit pluriannuel doit respecter le plan financier.
+3 Le crédit pluriannuel ne lie pas le Grand Conseil.
+4 Le Conseil d’Etat précise, par voie réglementaire, les conditions et les
+effets pour l’unité administrative de l’attribution d’un crédit pluriannuel.
+Art. 42f
+
+Comptabilité analytique
+
+1 L’unité administrative qui se gère par prestations tient, parallèlement à la
+
+comptabilité financière, une comptabilité analytique.
 2 Cette comptabilité doit permettre la détermination, par prestation, des
 
 charges et des revenus, des coûts complets et du degré de couverture des
 coûts. Elle se fonde sur un décompte horaire par prestation.
-Art. 42f
+Art. 42g
 
 Controlling
 
@@ -681,7 +682,7 @@ finances et, le cas échéant, sur la réalisation du mandat de prestations.
 3 Il est exercé, à l’aide de tableaux de bord et de rapports périodiques, aux
 échelons de l’unité administrative, de la Direction dont elle dépend et du
 Conseil d’Etat.
-Art. 42g Dérogation
+Art. 42h Dérogation
 Lors de l’exécution du budget par prestations, le Conseil d’Etat peut
 déroger aux dispositions des articles 34 à 37 de la présente loi.
 2 Il peut notamment déroger aux principes comptables de spécialités
@@ -694,23 +695,28 @@ Organes, tâches et compétences
 Art. 43
 Grand Conseil
 Le Grand Conseil a les attributions suivantes :
-a) il prend acte du plan financier ;
-b) il adopte le budget ;
-c) il adopte les comptes ;
-d) il octroie les crédits d’engagement ;
-e) il prend connaissance des crédits supplémentaires et des dépassements
-de crédits ;
-f) il autorise les émissions d’emprunts publics ;
-g) il autorise l’acquisition de biens immobiliers portant sur le patrimoine
-administratif, l’octroi de cautionnements et d’autres garanties et la
-participation à des entreprises économiques si les montants en jeu sont
-
 14
 
 Finances de l'Etat – L
 
 610.1
 
+a)
+b)
+c)
+d)
+e)
+
+il prend acte du plan financier ;
+il adopte le budget ;
+il adopte les comptes ;
+il octroie les crédits d’engagement ;
+il prend connaissance des crédits supplémentaires et des dépassements
+de crédits ;
+f) il autorise les émissions d’emprunts publics ;
+g) il autorise l’acquisition de biens immobiliers portant sur le patrimoine
+administratif, l’octroi de cautionnements et d’autres garanties et la
+participation à des entreprises économiques si les montants en jeu sont
 supérieurs à 0,2 ‰ des charges du dernier compte de fonctionnement
 arrêté par le Grand Conseil ;
 h) il autorise les achats et les aliénations de biens du patrimoine financier
@@ -736,6 +742,13 @@ Grand Conseil ;
 g) acheter ou vendre des biens du patrimoine financier si les montants en
 jeu sont égaux ou inférieurs à ½ % des charges du dernier compte de
 fonctionnement arrêté par le Grand Conseil ;
+
+15
+
+Finances de l'Etat – L
+
+610.1
+
 h) engager les dépenses qui ne sont pas déterminées par une loi s’il s’agit
 d’un montant inférieur à 100 000 francs et pour autant que les crédits
 budgétaires aient été préalablement accordés ;
@@ -746,13 +759,6 @@ l) transférer dans le patrimoine financier les biens du patrimoine
 administratif qui ont perdu leur utilité ;
 m) accepter, au nom de l’Etat, sauf dispositions légales contraires, les
 successions, les legs et les donations ;
-
-15
-
-Finances de l'Etat – L
-
-610.1
-
 n) conclure les conventions-programmes avec la Confédération, sous
 réserve des dispositions des articles 29 et 30 en matière de crédits
 d’engagement.
@@ -782,6 +788,13 @@ dispositions légales particulières ou des dispositions réglementaires
 d) présenter les demandes de crédits supplémentaires au Conseil d’Etat ;
 e) accorder une remise de dettes pour autant que la poursuite n’ait pas de
 chance de succès ou que les frais de recouvrement soient
+
+16
+
+Finances de l'Etat – L
+
+610.1
+
 disproportionnés par rapport à la créance à récupérer ; les dispositions
 légales spéciales sont réservées.
 3 Les Directions peuvent déléguer à leurs services la compétence d’engager
@@ -797,12 +810,6 @@ Direction en charge des finances
 Direction en charge des finances) est notamment compétente pour :
 a) fixer le plan comptable et organiser la comptabilité et la conservation
 des documents comptables ;
-16
-
-Finances de l'Etat – L
-
-610.1
-
 b) préparer à l’intention du Conseil d’Etat les projets de plan financier, de
 budget et de comptes et contrôler les demandes de crédits et les
 estimations des recettes ;
@@ -828,6 +835,13 @@ l) élaborer les concepts de comptabilité analytique et de controlling
 applicables dans les unités administratives ;
 m) fixer les règles de calculation et d’imputation des coûts et trancher les
 différends y relatifs ;
+
+17
+
+Finances de l'Etat – L
+
+610.1
+
 n) évaluer, en collaboration avec la Direction concernée, si une unité
 administrative remplit les conditions d’une gestion par prestations ;
 o) assister le Conseil d’Etat dans l’exercice du controlling.
@@ -840,13 +854,6 @@ Etablissements et services
 1 Les établissements et services ont les attributions ou tâches suivantes :
 a) ils gèrent de manière efficace et économique les crédits et les biens mis
 à leur disposition ;
-
-17
-
-Finances de l'Etat – L
-
-610.1
-
 b) ils établissent les documents nécessaires à l’élaboration du plan
 financier, du budget et du compte de l’Etat ;
 c) ils assurent le contrôle des engagements et de l’utilisation des crédits,
@@ -876,7 +883,14 @@ membre du Conseil d’Etat pour le contrôle d’une unité administrative de sa
 propre Direction.
 4 Elle peut faire appel à des experts si l’exécution d’un contrôle requiert
 des connaissances spéciales.
+18
+
+Finances de l'Etat – L
+
+610.1
+
 5 Elle ne peut exercer aucune tâche qui ne lui est pas dévolue par la loi.
+
 Art. 49
 Critères de contrôle
 L’Inspection des finances exerce son activité notamment en s’assurant de
@@ -889,13 +903,6 @@ Champ d’activité
 1 Le contrôle de l’Inspection des finances s’étend :
 
 a) à l’administration cantonale et à ses établissements ;
-
-18
-
-Finances de l'Etat – L
-
-610.1
-
 b) aux organismes désignés par le Grand Conseil ou le Conseil d’Etat, en
 exécution de mandats spéciaux.
 2 L’Inspection des finances peut être chargée de contrôler les comptes
@@ -925,26 +932,28 @@ membre du Conseil d’Etat sur les dépenses qui lui paraissent évitables.
 3 Elle participe à l’élaboration de prescriptions sur le contrôle interne, la
 révision, la comptabilité, le service des paiements et des encaissements, la
 tenue des inventaires.
-Art. 52
-Obligation de renseigner et d’informer
-Nonobstant l’obligation de garder le secret, les organes soumis au
-contrôle de l’Inspection des finances doivent lui fournir les renseignements
-et les pièces nécessaires à l’accomplissement de sa tâche.
-2 Les Directions transmettent à l’Inspection des finances un exemplaire des
-rapports de révision effectuée par des experts ou des sociétés fiduciaires.
-1
-
 19
 
 Finances de l'Etat – L
 
 610.1
 
+Art. 52
+Obligation de renseigner et d’informer
+1 Nonobstant l’obligation de garder le secret, les organes soumis au
+contrôle de l’Inspection des finances doivent lui fournir les renseignements
+et les pièces nécessaires à l’accomplissement de sa tâche.
+2 Les Directions transmettent à l’Inspection des finances un exemplaire des
+rapports de révision effectuée par des experts ou des sociétés fiduciaires.
 Art. 53
+
 Rapports de contrôle
+
 1 L’Inspection des finances consigne dans un rapport la nature et l’étendue
+
 de ses investigations ainsi que le résultat de son contrôle.
 2 Le Conseil d’Etat et la Commission des finances et de gestion reçoivent
+
 les rapports de contrôle de l’Inspection des finances.
 Art. 54
 
@@ -973,6 +982,13 @@ Art. 56
 Rapport annuel
 L’Inspection des finances présente un rapport annuel sur son activité au
 Conseil d’Etat et à la Commission des finances et de gestion.
+
+20
+
+Finances de l'Etat – L
+
+610.1
+
 CHAPITRE 8
 Dispositions transitoires et finales
 Art. 57
@@ -981,12 +997,6 @@ Sont abrogés :
 a) la loi financière du 15 novembre 1960 (RSF 610.1) ;
 b) le décret du 25 septembre 1992 (RSF 610.1a) relatif à la durée
 d’amortissement des crédits d’engagement.
-20
-
-Finances de l'Etat – L
-
-610.1
-
 Art. 58
 Modification
 La loi du 7 juillet 1972 sur les impôts cantonaux (RSF 631.1) est modifiée
