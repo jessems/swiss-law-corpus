@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/101125/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/101131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -25,45 +25,43 @@ Art. 1
 Diese Verordnung enthält die Ausführungsvorschriften zum KLwG im Bereich Erhaltung der
 Lebensgrundlagen und der Kulturlandschaft.
 2. Landwirtschaftlicher Bodenschutz
-Art. 2 [Fassung vom 18. 10. 2006]
+Art. 2 [Fassung vom 10. 12. 2008]
 Grundsatz
-Das Amt für Landwirtschaft und Natur (LANAT) überwacht und beurteilt den Boden im Sinne der
-eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo [SR 814.12]) und trifft
-die erforderlichen Vorsorgemassnahmen.
-Art. 2a [Eingefügt am 18. 10. 2006]
-Beiträge zur Umstellung der Bewirtschaftung
-1 Die Bodenschutzfachstelle kann die Umstellung der Bewirtschaftung auf standortangepasste und
+Das Amt für Landwirtschaft und Natur (LANAT) unterhält eine Bodenschutzfachstelle. Diese überwacht
+und beurteilt den Boden im Sinne der eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen
+des Bodens (VBBo [SR 814.12]) und trifft die erforderlichen Vorsorgemassnahmen.
+Art. 2a [Fassung vom 10. 12. 2008]
+Förderung ressourcenschonender Produktionssysteme
+1 Die Bodenschutzfachstelle kann standortangepasste Produktionssysteme, die Ressourcen,
 
-bodenschonende Anbauverfahren (wie Direktsaat- und Streifenfrässaatverfahren oder Direktmulchlegen)
-durch Finanzhilfen fördern.
-2 Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während höchstens fünf
+insbesondere Boden, Wasser, Luft und Energie, schonen, durch finanzielle Beiträge fördern.
+2 Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während einer
 
-Jahren Umstellungsbeiträge zu entrichten sowie die Kosten für die Vornahme der erforderlichen Kontrollen
-durch Dritte abzugelten.
-3 Die Umstellungsbeiträge betragen je Hektare und Jahr höchstens 600 Franken; sie sind nach Kultur und
+bestimmten Vertragsdauer Förderbeiträge zu entrichten sowie die Kosten für die Vornahme der
+erforderlichen Kontrollen durch Dritte abzugelten.
+3 Die Förderbeiträge betragen je Massnahme und Jahr höchstens 600 Franken pro Hektare. Der Ansatz
 
-Anbauverfahren abgestuft auszurichten. Der Ansatz wird um die Beiträge gekürzt, die der Bund
-gegebenenfalls für die gleichen Massnahmen auf derselben Fläche gleichzeitig ausgerichtet.
-4 Der Abschluss von Verträgen, mit welchen sich die Bodenschutzfachstelle zur Entrichtung von
+wird um die Beiträge gekürzt, die der Bund gegebenenfalls für die gleichen Massnahmen auf derselben
+Fläche gleichzeitig ausrichtet.
+4 Der Abschluss von Verträgen, mit denen sich die Bodenschutzfachstelle zur Entrichtung von
 
-Umstellungsbeiträgen verpflichtet, erfolgt nach von ihr festzulegenden Prioritäten, wobei in erster Linie
-Betriebe berücksichtigt werden, die in einem besonders nitratbelasteten, verdichtungs- oder
-erosionsgefährdeten Gebiet oder im Einzugsgebiet einer Grundwasserschutzzone oder belasteter
-Oberflächengewässer liegen.
+Förderbeiträgen verpflichtet, erfolgt nach den Vorsorgeprioritäten, die sich aus der Überwachung und
+Beurteilung des Bodens durch die Bodenschutzfachstelle ergeben.
 Art. 2b [Eingefügt am 18. 10. 2006]
 Auszahlung
-1 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus.
-2 Reicht der genehmigte Kredit nicht aus, werden zunächst jene Beiträge ausbezahlt, welche Flächen
+1 Das LANAT richtet die Beiträge im Rahmen der genehmigten Kredite [Fassung vom 10. 12. 2008] aus.
+2 Reichen die genehmigten Kredite nicht aus, werden zunächst jene Beiträge ausbezahlt, die Flächen
 
-betreffen, für die bereits vertragliche Verpflichtungen bestehen.
-3 Muss bei der Ausrichtung der Umstellungsbeiträge unter den neu angemeldeten Flächen ausgewählt
+betreffen, für die bereits vertragliche Verpflichtungen bestehen. Danach werden vorab die Beiträge für die
+kostenintensivsten Massnahmen gekürzt oder aufgehoben. [Fassung vom 10. 12. 2008]
+3 Muss bei der Ausrichtung der Beiträge [Fassung vom 10. 12. 2008] unter den neu angemeldeten Flächen
 
-werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die Ausrichtung von
-Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen darstellt.
+ausgewählt werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die
+Ausrichtung von Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen darstellt.
 3. ... [Titel aufgehoben am 18. 10. 2006]
-
 Art. 3 bis 11
 ... [Aufgehoben am 18. 10. 2006]
+
 4. Ökologische Ausgleichsmassnahmen [Titel Fassung vom 12. 9. 2001]
 4.1 Vernetzungsbeiträge für ökologische Ausgleichsflächen und -objekte [Titel Fassung vom 3. 9.
 2003]
@@ -204,10 +202,10 @@ Beitragshöhe
 1 Für die Vernetzung kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV ausrichten;
 
 darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
-
 2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
 
 Art. 19 [Fassung vom 3. 9. 2003]
+
 Verpflichtungsdauer und Bewirtschaftung
 1 Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder Objekte während
 
@@ -275,7 +273,6 @@ Direktzahlungen nach der DZV haben.
 Art. 20c [Fassung vom 3. 9. 2003]
 Beitragsberechtigte Flächen und Objekte
 Beitragsberechtigt sind ökologische Ausgleichsflächen und -Objekte nach Artikel 40 DZV [SR 910.13] und
-
 Ziffer 3.1 des Anhangs zur DZV, sofern sie, [Einleitungssatz Fassung vom 12. 3. 2008]
 a
 
@@ -355,8 +352,8 @@ eine Qualitätsbescheinigung.
 erteilt. Mit dieser Bescheinigung wird bestätigt, dass die Anforderungen an die biologische Qualität nach
 Artikel 20d erfüllt sind.
 4.3 Fachstelle, Kontrolle und Beitragszahlung [Titel eingefügt am 3. 9. 2003]
-
 Art. 20i [Fassung vom 3. 9. 2003]
+
 Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA)
 1 Die FöA nimmt die Aufgaben wahr, welche die ÖQV und die DZV der kantonalen Fachstelle für
 
@@ -418,8 +415,8 @@ bestätigt hat (Art. 20 Abs. 4), kann das LANAT [Fassung vom 18. 10. 2006] die z
 von ihr zurückfordern.
 5. Landwirtschaftlicher Pflanzenschutz
 Art. 21
-
 Vollzugsorgane [Fassung vom 12. 3. 2008]
+
 1 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich genutzten Flächen vor
 
 Schadorganismen unterhält das LANAT eine Fachstelle für Pflanzenschutz, welche zweckmässige und
@@ -502,8 +499,8 @@ Eigentümern zu treffen.
 4 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so
 
 sind diese einzuhalten.
-
 Art. 23 [Fassung vom 12. 3. 2008]
+
 3. Bekämpfung des Feuerbrands
 1 Die Bekämpfung des Feuerbrands hat in erster Linie Schutzobjekte mit ihrer Umgebung im Umkreis von
 
@@ -593,7 +590,6 @@ Art. 26
 
 einzureichen.
 2 ... [Aufgehoben am 18. 10. 2006]
-
 3 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens,
 
 spätestens aber innert Jahresfrist seit Durchführung der schädigenden Massnahme einzureichen und zu
@@ -666,8 +662,8 @@ Höhe der Bewirtschaftungsbeiträge [Fassung vom 18. 10. 2006]
 2 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die entsprechenden
 
 Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der
-
 Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und
+
 landwirtschaftlicher Kriterien. [Fassung vom 18. 10. 2006]
 3 ... [Aufgehoben am 28. 6. 2000]
 4 Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das
@@ -732,8 +728,8 @@ Beitragsempfängerinnen und Beitragsempfänger.
 2 Wirken andere kantonale Fachstellen, Gemeinden oder Kontrollorganisationen bei der Erhebung und
 
 Kontrolle der Daten für die Ausrichtung der Beiträge nach dieser Verordnung mit, so kann ihnen das
-
 LANAT [Fassung vom 22. 10. 2003] seine mit der Beitragsausrichtung zusammenhängenden Datenbanken
+
 mit einem Abrufverfahren zugänglich machen, jedoch nur im Umfang der sich aus der Mitwirkung
 ergebenden Bearbeitungserfordernisse. Das LANAT [Fassung vom 22. 10. 2003] führt eine Liste mit den
 Namen jener Mitarbeitenden von Kontrollorganisationen ausserhalb der Verwaltungen von Kanton und
@@ -763,7 +759,9 @@ Art. 39
 ... [Aufgehoben am 3. 9. 2003]
 Art. 40
 Änderung eines Erlasses
-Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: [BSG 825.111]
+Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: [Aufgehoben durch Änderung vom 29.
+10. 2008 der V über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BSG
+152.221.191, BAG 08–125]
 Art. 41
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -783,8 +781,8 @@ Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Anhang 1 [Eingefügt am 12. 3. 2008]
 zu Artikel 23
-Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
 
+Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
 Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
 Cotoneaster Ehrh. (Stein-, Zwergmispel)
 Crataegus L. (Weissdorn)
@@ -864,3 +862,5 @@ Juni 2008 in Kraft.
 2008 in Kraft.
 Befristung
 Artikel 25 Absatz 4 tritt am 31. Dezember 2013 ohne Weiteres ausser Kraft.
+10.12.2008 V
+BAG 09–6, in Kraft am 1. 3. 2009
