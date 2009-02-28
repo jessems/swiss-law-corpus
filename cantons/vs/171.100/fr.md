@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2009-02-11"
-source: "https://www.lexfind.ch/tolv/95878/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/95883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -1711,50 +1711,46 @@ Modification du 9 octobre 2008: a: art. 15, 51,
 Modification du 11 février 2009: n.t.: annexe 1
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
-Indemnités parlementaires
-
 BO No 8/2009
 
 1.3.2009
 11.2.2009
 
 Annexe 1
-
+Indemnités parlementaires
 Président du Grand Conseil
 Une indemnité de présidence annuelle de 30'000 francs.
 Une indemnité annuelle de secrétariat de 20'000 francs.
 Une indemnité de 250 francs par représentation officielle, y compris les frais
 de chauffeur, mais pour un maximum de 500 francs par jour.
-Une indemnité de 250 francs par séance de session et de bureau, et de 180
-francs par demi-journée de session.
+Une indemnité de 200 francs par demi-journée de session.2
 Premier vice-président du Grand Conseil
 Une indemnité annuelle de 7’000 francs.
-Une indemnité de session de 250 francs par jour et de 180 francs par demijournée.
+Une indemnité de 200 francs par demi-journée de session.2
 Une indemnité de 250 francs par représentation officielle, y compris les frais
 de chauffeur, mais pour un maximum de 500 francs par jour.
 Deuxième vice-président du Grand Conseil
 Une indemnité annuelle de 4’000 francs.
-Une indemnité de session de 250 francs par jour et de 180 francs par demijournée.
+Une indemnité de 200 francs par demi-journée de session.2
 Une indemnité de 250 francs par représentation officielle, y compris les frais
 de chauffeur, mais pour un maximum de 500 francs par jour.
-Présidents de groupe 1
+Présidents de groupe 2
 Une indemnité annuelle de 3’000 francs.
 Bureau
 Une indemnité de 250 francs par séance.
-Députés et suppléants
+Députés et suppléants 2
 Une indemnité de 200 francs par demi-journée par séance au Grand Conseil et
 par séance de commission pour autant que le député ou le suppléant ne siège
+pas simultanément au plénum.
+Ces mêmes indemnités sont versées aux membres du Bureau du Grand
 
 171.100
-- 35 pas simultanément au plénum.
-Ces mêmes indemnités sont versées aux membres du Bureau du Grand
-Conseil si ces derniers sont appelés à faire partie d’une commission ordinaire
+- 35 Conseil si ces derniers sont appelés à faire partie d’une commission ordinaire
 du Grand Conseil.
 Une indemnité de 200 francs pour une séance de groupe, par session du Grand
 Conseil.
 Présidents de commission
-Une indemnité de 250 francs par jour et de 180 francs par demi-journée de
-séance ou de préparation.
+Une indemnité de 200 francs par demi-journée de séance ou de préparation.2
 Indemnités horaires
 Une indemnité supplémentaire de 50 francs par heure pour
 - la rédaction du rapport par le rapporteur
@@ -1787,25 +1783,26 @@ Grand Conseil.
 171.100
 - 36 -
 
-Délais de travail
+Délais de travail1
 
 Annexe 2
 
-Six semaines avant la session du Grand Conseil
-Transmission par le Conseil d’Etat au président du Grand Conseil de la liste
-détaillée des objets à traiter (art. 63 de la loi sur l’organisation des Conseils et
-les rapports entre les pouvoirs).
-Quatre semaines avant la session du Grand Conseil
-Dépôt du rapport écrit de la commission auprès du service parlementaire (art.
-38 du règlement du Grand Conseil).
-29 jours avant la session du Grand Conseil
-(Dans les compétences du Bureau et sa liberté d’action, selon l’article 19 du
-règlement du Grand Conseil)
-– Séance du Bureau du Grand Conseil. Prise de connaissance des rapport s
-entrés et fixation de l’ordre du jour définitif.
-– Réalisation de la traduction (environ une semaine à disposition pour ce travail. Cette traduction peut être faite avant, dès que le rapport est rentré).
-Envoi des documents.
+Dernier jeudi des mois de mai et de novembre
+Remise par le Conseil d’Etat de la planification semestrielle des objets qu’il
+souhaite voir traités par le parlement (art. 63 al. 2 LOCRP).
+Dix semaines avant la session du Grand Conseil
+Transmission par le Conseil d’Etat de la liste détaillée des objets adoptés ainsi
+que des rapport s (art. 63 al. 3 LOCRP et art. 123 al. 1 du règlement du Grand
+Conseil).
+Huit semaines avant la session du Grand Conseil
+Transmission par le Conseil d’Etat du budget et de la planification intégrée
+pluriannuelle (art. 123 al. 1 du règlement du Grand Conseil).
+40 jours avant la session du Grand Conseil
+Dépôt du rapport écrit de la commission (art. 38 al. 2 du règlement du Grand
+Conseil).
+Dépôt par le Conseil d’Etat des réponses aux motions et aux postulats (art.
+136 al. 2 du règlement du Grand Conseil).
 20 jours avant la session du Grand Conseil
-(Art. 38 du règlement du Grand Conseil, art. 64 de la loi sur l’organisation des
-Conseils et les rapports entre les pouvoirs)
-Réception par les parlementaires des rapports traduits et du programme définitif de la session.
+Convocation par le président du Grand Conseil des députés à la session et
+envoi des documents par voie postale (Art. 64 al. 1 LOCRP et art. 73bis al. 2
+du règlement du Grand Conseil).
