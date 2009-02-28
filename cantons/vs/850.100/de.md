@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.100"
 title: "Ausführungsreglement zum Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2005-01-07"
-source: "https://www.lexfind.ch/tolv/95388/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/95390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18873"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 -1-
 
 Ausführungsreglement
-zum Gesetz über die Eingliederung
-und die Sozialhilfe
+zum Gesetz über die Eingliederung und die Sozialhilfe
 vom 9. Oktober 1996
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57, Absatz 1, der Kantonsverfassung;
 eingesehen Artikel 36 des kantonalen Gesetzes vom 29. März 1996 über die
@@ -32,10 +31,9 @@ die Kostenaufteilung und die Organisation der Sozialhilfe.
 Art. 2
 Wohnsitzkontrolle
 1
-Der Gemeinderat bestimmt eine Amtsperson oder eine mit der Einwohnerkontrolle beauftragte Stelle.
+…1
 2
-Unter Vorbehalt der Bestimmungen des Gesetzes über den Datenschutz ist
-das Einwohnerverzeichnis allen zugänglich.
+…2
 3
 Treten bei der Festlegung des Unterstützungswohnsitzes Schwierigkeiten
 auf, entscheidet das Departement unter Berufung auf das schweizerische Zivilgesetzbuch und das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger
@@ -47,11 +45,19 @@ Art. 4
 Zuständiges Departement
 In seiner Eigenschaft als Kontrollbehörde ist das Departement insbesondere
 befugt:
-a) die Entscheide der Gemeinden zu prüfen und darauf zu achten, dass dem in
-den Artikeln 2 und 10 GES definierten Subsidiaritätsprinzip Rechnung getragen wird;
+
+1
+
+Aufgehoben durch Art. 15 Abs. 2 des G über die Einwohnerkontrolle vom 14. Nov.
+2008, in Kraft seit 1. März 2009 (Abl. Nr. 49/2008)
+2
+Aufgehoben durch Art. 15 Abs. 2 des G über die Einwohnerkontrolle vom 14. Nov.
+2008, in Kraft seit 1. März 2009 (Abl. Nr. 49/2008)
 
 850.100
--2b) das sozialmedizinische Regionalzentrum mit der Klärung der Situation, der
+-2a) die Entscheide der Gemeinden zu prüfen und darauf zu achten, dass dem in
+den Artikeln 2 und 10 GES definierten Subsidiaritätsprinzip Rechnung getragen wird;
+b) das sozialmedizinische Regionalzentrum mit der Klärung der Situation, der
 Berichterstattung und der Organisation angemessener Massnahmen zu beauftragen, wenn eine Gemeinde nicht über das zur Erfüllung der sozialen
 Aufgaben notwendige qualifizierte Personal verfügt;
 c) die Anerkennung nicht gerechtfertigter Kosten abzulehnen;
@@ -97,16 +103,15 @@ Massnahmen, insbesondere berufliche Eingliederungsmassnahmen, nicht getroffen wu
 das sozialmedizinische Regionalzentrum oder eine andere Dienststelle mit der
 Überprüfung der Situation und der Bereitstellung einer angemessenen Hilfe
 beauftragen oder die Anerkennung der Sozialhilfe verweigern.
-Art. 9
+
+850.100
+-3Art. 9
 Vertrag der sozialen Eingliederung
 1
 Die laut Vertrag zugestandenen Beträge umfassen die Sozialhilfe zuzüglich
 einer ausserordentlichen, in den departementalen Richtlinien festgelegten
 Leistung.
-
-850.100
--32
-
+2
 Die Verweigerung des Vertrages durch den Berechtigten beeinträchtigt den
 Anspruch auf Sozialhilfe nicht; letztere wird aber auf den Minimalanspruch
 reduziert
@@ -155,11 +160,11 @@ voraus mitzuteilen; sie tritt zu Beginn eines Ziviljahres in Kraft.
 Art. 15
 Im Wallis ansässige Personen
 Die Abrechnung für Sozialhilfeaufwendungen und deren Rückzahlung für im
-Wallis wohnhafte Personen ist dem Departement für das 1. Halbjahr vor dem
-31. Juli und für das 2. Halbjahr vor dem 31. Januar des folgenden Jahres zuzustellen.
 
 850.100
--4Art. 16
+-4Wallis wohnhafte Personen ist dem Departement für das 1. Halbjahr vor dem
+31. Juli und für das 2. Halbjahr vor dem 31. Januar des folgenden Jahres zuzustellen.
+Art. 16
 Kostenverteilung
 Auf Ersuchen der Regionen kann das Departement die kommunale und regionale Aufteilung der Kosten vornehmen und für jede Gemeinde die Abrechnung erstellen.
 Art. 17
@@ -185,7 +190,7 @@ ihren Anspruch beim zuständigen Zivilgericht geltend.
 3
 Die zurückerstatteten Beträge werden gemäss dem bei der Unterstützungszusage geltenden Verteilerschlüssel zwischen den Gemeinden und dem Kanton
 aufgeteilt.
-Art. 18bis1 Rückerstattung von Vorschüssen auf Versicherungsleistungen
+Art. 18bis3 Rückerstattung von Vorschüssen auf Versicherungsleistungen
 Wenn die im Gesetz über die Eingliederung und die Sozialhilfe vorgesehenen
 Leistungen in Erwartung einer AHV-Rente, einer IV-Rente oder von Taggeldern der IV, von Taggeldern der Arbeitslosen- oder Unfallversicherung oder
 von Erwerbsausfallentschädigungen gewährt wurden, so kann die betroffene
@@ -196,15 +201,19 @@ werden.
 Art. 19
 Verträge
 Die unter Artikel 25, Buchstabe b des Gesetzes vorgesehenen Verträge zwischen dem Staat und spezialisierten, als gemeinnützig anerkannten Institutionen, beinhalten namentlich deren Aktivitätsbereich, die Leistungen neben
-jenen des Staates, die Subventionsmodalitäten und die Minimalanforderungen
+3
+
+Eingefügt durch die Änderung vom 24. März 1999, in Kraft seit 1. Jan. 1999 (GS/VS
+1999, 216)
+
+850.100
+-5jenen des Staates, die Subventionsmodalitäten und die Minimalanforderungen
 bezüglich Anzahl und Qualifikation des Personals.
 Art. 20
 Investitionsbeiträge
 Subventionsgesuche für Kauf, Bau, Vergrösserung, Renovierung, Anpassung,
 Umbau und Ausstattung der Anstalt sind an das Departement zu richten.
-
-850.100
--5Art. 21
+Art. 21
 Betriebsbeiträge
 1
 Die Beiträge an die Betriebskosten werden jährlich ausbezahlt. Sie werden je
@@ -241,7 +250,11 @@ Gesetzes errechnete Beteiligung bekannt.
 2
 Diese Beteiligung umfasst zum einen die vom Staat für das laufende Jahr
 geleisteten Vorschüsse und zum anderen den für das Vorjahr gezahlten Restbetrag.
-Art. 25bis1 Krankenversicherung
+
+850.100
+-64
+
+Art. 25bis Krankenversicherung
 1
 Im Rahmen des Verfahrens der Krankenkassenprämiensubventionierung auf
 der Grundlage eines Verlustscheines wird die Abrechnung der Prämien, der
@@ -253,26 +266,23 @@ halbjährlich den Betrag der Franchisen und der Beteiligungen in Rechnung.
 Die Gesamtausgaben der Kosten für Franchisen und Beteiligungen werden
 zwischen dem Staat und den Gemeinden gemäss Artikel 17, Absätze 2 und 3
 GES aufgeteilt.
-
-850.100
--64
-
+4
 Die Beteiligung der Gemeinden wird im Verhältnis zu ihrer Bevölkerungszahl festgelegt.
 5
 Die Dienststelle für Sozialwesen übermittelt den betroffenen Gemeinden die
 Liste der Personen, die diesem Verfahren unterworfen waren.
-Art. 25ter2,3
+Art. 25ter 5
 Strittige Rechnungen für Transport - und Pflegekosten
 1
 Wenn Schuldforderungen betreffend Rechnungen für Pflege, Transporte oder
 Rettungen nicht mittels Betreibung oder durch ein Inkassobüro eingetrieben
 werden können, wird das Dossier der Dienststelle für Sozialwesen übermittelt,
-welche die für die Zahlung verantwortliche Instanz bestimmt.
+welche die für die Zahlung verantwortliche Instanz bestimmt.6
 2
 Die Transport - und Pflegekosten, die nicht eingezogen werden konnten, werden unter Abzug der Beteiligung der Krankenkasse von der Sozialhilfe
 übernommen. Die Kosten für erfolglose Suchaktionen sowie die nichtbezahlten Beteiligungen aufgrund des KVG werden von der KWRO übernommen
 und dem Konto «nichtzurückerstattete Kosten» belastet. Die Zinsen, die Mahnungs- und Betreibungskosten sowie die wegen fehlender Sorgfalt des Transportunternehmens, des Spitals oder des Arztes zurückgewiesenen Rechnungen
-gehen ausschliesslich zu deren Lasten.
+gehen ausschliesslich zu deren Lasten.7
 3
 Die Dienststelle für Sozialwesen entscheidet in Bezug auf die Zahlung in
 erster Instanz. Sie teilt ihren Entscheid den betroffenen Parteien mit.
@@ -285,42 +295,32 @@ Gegen Subventionsentscheide des Departements kann innerhalb 30 Tagen
 nach ihrer Eröffnung Einsprache erhoben werden.
 2
 Gegen den Einspracheentscheid kann beim Staatsrat Beschwerde geführt
-werden. Im übrigen ist die kantonale Gesetzgebung über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
+werden. Im Übrigen ist die kantonale Gesetzgebung über das Verwaltungsver4
+
+Eingefügt durch die Änderung vom 24. März 1999, in Kraft seit 1. Jan. 1999 (GS/VS
+1999, 216)
+5
+Eingefügt durch die Änderung vom 7. Jul. 2000, in Kraft seit 25. Aug. 2000 (GS/VS
+2000, 216)
+6
+Fassung gemäss Änderung vom 22. Dez. 2004, in Kraft seit 7. Jan. 2005 (GS/VS
+2005, 208)
+7
+Fassung gemäss Änderung vom 22. Dez. 2004, in Kraft seit 7. Jan. 2005 (GS/VS
+2005, 208)
+
+850.100
+-7fahren und die Verwaltungsrechtspflege anwendbar.
 Art. 27
 Schlussbestimmungen
 1
 Das Departement wacht über die Einhaltung dieses Reglements.
 2
-Vorliegendes Reglement wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz in Kraft.
+Vorliegendes Reglement wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz in Kraft.8
 So angenommen im Staatsrat zu Sitten, den 9. Oktober 1996.
 Der Präsident des Staatsrates: Serge Sierro
 Der Staatskanzler: Henri v. Roten
 
-850.100
--7Titel und Änderungen
-AR zum G über die Eingliederung und die
-Sozialhilfe vom 9. Oktober 1996
-1
-Änderung vom 24. März 1999: n.: Art. 18bis,
-25bis
-2
-Änderung vom 7. Juli 2000: n.: Art. 25ter
-3
-Änderung vom 22. Dezember 2004: Art. 25ter
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+8
 
-Publikation
-
-In Kraft
-
-GS/VS 1996, 440
-
-1.1.1997
-
-GS/VS 1999, 216
-GS/VS 2000, 216
-Abl. Nr. 1/2005
-
-1.1.1999
-25.8.2000
-7.1.2005
+Inkrafttreten am 1. Jan. 1997 (GS/VS 1996, 440)
