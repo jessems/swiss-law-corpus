@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96801/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/96803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -810,8 +810,8 @@ Le recours en grâce doit être présenté sous la forme d'un mémoire signé pa
 le condamné ou par son représentant autorisé. Le mémoire doit être adressé au
 
 311.1
-- 17 Conseil d'Etat, au plus tard 50 jours avant le début des sessions du Grand
-Conseil des mois de mai et de novembre.
+- 17 Conseil d'Etat au plus tard 40 jours avant le début des sessions du Grand
+Conseil réservée à l’examen des recours en grâce. 1
 2
 Le recours en grâce doit être motivé et accompagné:
 a) des pièces nécessaires à l'examen du cas;
@@ -862,13 +862,16 @@ La décision du Grand Conseil intervient par vote au bulletin secret; de plus,
 il sera fait en sorte que l'identité du requérant ne soit pas connue du public.
 2
 La grâce peut comporter la remise partielle ou totale des peines principales et
-accessoires, consister dans une commutation de peine et être assortie de certaines conditions.
-3
-En cas de rejet total ou partiel de la grâce, une nouvelle demande ne peut être
-introduite avant le délai d'une année à compter de la décision, sauf circons-
+1
+
+Nouvelle teneur selon ch. II de la modification du 9 octobre 2008 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs en vigueur depuis le 1er mars 2009
+(BO No 45/2008)
 
 311.1
-- 18 tance exceptionnelle dûment établie par le recourant.
+- 18 accessoires, consister dans une commutation de peine et être assortie de certaines conditions.
+3
+En cas de rejet total ou partiel de la grâce, une nouvelle demande ne peut être
+introduite avant le délai d'une année à compter de la décision, sauf circonstance exceptionnelle dûment établie par le recourant.
 
 Chapitre 5: Droit pénal cantonal
 Art. 59
@@ -911,13 +914,13 @@ chiffre 1 alinéa 2 de l'ancien droit remplissent les conditions d'une mesure
 thérapeutique (art. 59 à 61 ou 63 CP).
 2
 Dans l'affirmative, le juge ordonne cette mesure. Dans le cas contraire, l'internement se poursuit conformément au nouveau droit.
-Art. 63
+
+311.1
+- 19 Art. 63
 Casier judiciaire cantonal
 Après l'introduction complète du casier judiciaire informatisé, les fiches du
 casier judiciaire cantonal servent exclusivement à l'exécution des peines.
-
-311.1
-- 19 Art. 64
+Art. 64
 Régime transitoire
 Les dispositions de la présente loi définissant les compétences des autorités
 judiciaires et administratives s'appliquent à l'exécution des jugements pénaux
@@ -958,12 +961,10 @@ C. Libération provisoire - Conditions
 Art. 81 ch. 2
 Échéance des sûretés
 2. Les sûretés échues servent d'abord à payer les frais, puis à réparer le
-dommage, enfin à acquitter la peine pécuniaire et l'amende.
 
 311.1
-- 20 e
-
-Art. 141 chiffre 1 2 § Indemnité à l'accusé acquitté
+- 20 dommage, enfin à acquitter la peine pécuniaire et l'amende.
+Art. 141 chiffre 1 2e § Indemnité à l'accusé acquitté
 1. (…)
 Si l'équité l'exige, une indemnité sera également allouée à celui qui n'a
 été condamné qu'à une peine pécuniaire, à une amende ou à une peine
@@ -1069,7 +1070,7 @@ L'article 68 alinéa 2 de la présente loi demeure réservé.
 Entrée en vigueur
 1
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi et édicte
-les dispositions d'exécution nécessaires.1
+les dispositions d'exécution nécessaires. 2
 2
 Jusqu'à l'entrée en vigueur des ordonnances et règlements prévus par la présente loi, demeurent en force, dans la mesure où leurs dispositions ne contreviennent pas aux règles susmentionnées, les ordonnances et règlements du
 Conseil d'Etat adoptés en exécution de la loi d'application du code pénal
@@ -1084,6 +1085,7 @@ Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le
 14 septembre 2006.
 Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
-1
 
-Entrée en vigueur le 1er janvier 2007
+2
+
+Entrée en vigueur le 1 er janvier 2007

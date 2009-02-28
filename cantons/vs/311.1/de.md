@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96801/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/96803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ Einführungsgesetz
 zum Schweizerischen Strafgesetzbuch (EGStGB)
 vom 14. September 2006
 ______________________________________________________________
-
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 333, 335, 338, 339 ff., 356 ff., 372 ff., 381 ff. und 391
 des Schweizerischen Strafgesetzbuchs (StGB);
@@ -168,11 +167,10 @@ Dieselbe Befugnis steht der Verwaltungsbehörde zu, die aufgrund der Artikel
 Art. 13
 h) Rechtshilfe
 1
-Die Strafkammer des Kantonsgerichts ist zuständig, die Zuführung des unter
-Haft- oder Vorführbefehl stehenden Beschuldigten oder Verurteilten in einen
-anderen Kanton zu verweigern, sofern es sich um ein politisches oder durch
-eine Medienveröffentlichung begangenes Verbrechen oder Vergehen handelt
-(Art. 365 Abs. 2 StGB).
+Die Beschwerdebehörde ist zuständig, die Zuführung des unter Haft- oder
+Vorführbefehl stehenden Beschuldigten oder Verurteilten in einen anderen
+Kanton zu verweigern, sofern es sich um ein politisches oder durch eine Medienveröffentlichung begangenes Verbrechen oder Vergehen handelt (Art. 365
+Abs. 2 StGB).
 2
 Die Artikel 36a ff. der Strafprozessordnung sowie das Konkordat über die
 Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen bleiben
@@ -184,11 +182,8 @@ Zentralstelle zur Bekämpfung der Pornografie zuständig.
 
 311.1
 -5Art. 15
-
 j) Polizeigericht
-
 1
-
 Das Polizeigericht sorgt dafür, dass die in seine Zuständigkeit fallenden Urteile gegen Übertretungen vollstreckt werden. Es spricht die Umwandlung der
 von einer Gemeindebehörde ausgefällten Busse aus, wenn die Spezialgesetzgebung diese Art des Vollzugs vorsieht.
 2
@@ -200,18 +195,14 @@ Art. 16
 
 Verfahren
 a) vor dem Straf- und Massnahmenvollzugsrichter
-
 1
-
 Vorbehältlich der Bestimmungen des Bundesrechts ist für Entscheide vor
 dem Straf- und Massnahmenvollzugsrichter das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 2
 Verwaltungsgerichtsbeschwerden gegen Entscheide des Straf- und Mas snahmenvollzugsrichters werden vom Kantonsgericht beurteilt.
 Art. 17
-1
-
 b) vor einer anderen richterlichen Behörde
-
+1
 Soweit die Bestimmungen der Strafprozessordnung nicht anwendbar sind
 und vorbehältlich anders lautender Bestimmungen des Bundesrechts und dieses Gesetzes entscheidet die angerufene richterliche Behörde im summarischen Verfahren.
 2
@@ -810,9 +801,10 @@ Begnadigungsgesuch
 Das Begnadigungsgesuch ist in Form einer vom Verurteilten oder seinem
 
 311.1
-- 18 ermächtigten Vertreter unterzeichneten Rechtsschrift einzureichen. Diese ist
-mindestens 50 Tage vor Beginn der Mai- bzw. Novembersession des Grossen
-Rates an den Staatsrat zu richten.
+- 18 ermächtigten Vertreter unterzeichneten Rechtsschrift einzureichen. Die
+Rechtsschrift ist mindestens 40 Tage vor Beginn der für die Behandlung der
+Begnadigungsgesuche vorgesehenen Grossratssession an den Staatsrat zu
+richten.1
 2
 Das Begnadigungsgesuch muss begründet und begleitet sein von:
 a) den zur Prüfung des Falles notwendigen Akten;
@@ -853,15 +845,19 @@ b) Eintragungen im Strafregister;
 c) verjährten Strafen;
 d) der Verurteilung zu den Kosten;
 e) administrativen Massnahmen und Sanktionen.
-Art. 58
+
+1
+
+Fassung gemäss Ziff. II der Änderung vom 9. Okt. 2008 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten in Kraft seit 1. März 2009
+(Abl. Nr. 45/2008)
+
+311.1
+- 19 Art. 58
 Entscheid über das Gesuch
 1
 Der Entscheid des Grossen Rates erfolgt in geheimer Abstimmung. Im Weiteren hat er so vorzugehen, dass die Identität des Gesuchstellers der Öffentlichkeit nicht bekannt wird.
 2
-Die Begnadigung kann in einem ganzen oder teilweisen Erlass von Haupt-
-
-311.1
-- 19 und Nebenstrafen, in einer Strafumwandlung und in der Auferlegung von
+Die Begnadigung kann in einem ganzen oder teilweisen Erlass von Hauptund Nebenstrafen, in einer Strafumwandlung und in der Auferlegung von
 gewissen Bedingungen bestehen.
 3
 Bei Ablehnung der Begnadigung darf ein neues Begnadigungsgesuch erst
@@ -902,15 +898,14 @@ Art. 62
 Anordnung und Vollzug von Massnahmen
 1
 Bis spätestens zwölf Monate nach Inkrafttreten des neuen Rechts überprüft
-der Richter oder der Präsident des in letzter kantonaler Instanz urteilenden
+
+311.1
+- 20 der Richter oder der Präsident des in letzter kantonaler Instanz urteilenden
 Gerichts von Amtes wegen, ob bei Personen, die nach den Artikeln 42 und 43
 Ziffer 1 Absatz 2 des alten Rechts verwahrt sind, die Voraussetzungen für
 eine therapeutische Massnahme (Art. 59 bis 61 oder 63 StGB) erfüllt sind.
 2
-Trifft dies zu, ordnet der Richter die entsprechende Massnahme an. Andern-
-
-311.1
-- 20 falls wird die Verwahrung nach neuem Recht weitergeführt.
+Trifft dies zu, ordnet der Richter die entsprechende Massnahme an. Andernfalls wird die Verwahrung nach neuem Recht weitergeführt.
 Art. 63
 Kantonales Strafregister
 Nach vollständiger Einführung des automatisierten Strafregisters dienen die
@@ -950,11 +945,11 @@ Indiz ihn belastet und überdies eine der nachfolgenden Voraussetzungen
 vorliegt:
 a) wenn zu befürchten ist, dass sich der Beschuldigte der Untersuchung
 und der Strafe durch die Flucht entzieht. Die Flucht ist hauptsächlich
-dann zu befürchten, wenn der Beschuldigte einer mit einer Freiheitsstrafe von mehr als einem Jahr bestraften Tat bezichtigt wird, wenn er
-nicht in der Lage ist, seine Identität darzutun oder in der Schweiz keinen Wohnsitz hat;
 
 311.1
-- 21 Art. 75 Ziff. 4
+- 21 dann zu befürchten, wenn der Beschuldigte einer mit einer Freiheitsstrafe von mehr als einem Jahr bestraften Tat bezichtigt wird, wenn er
+nicht in der Lage ist, seine Identität darzutun oder in der Schweiz keinen Wohnsitz hat;
+Art. 75 Ziff. 4
 4. Aufgehoben.
 
 C. Provisorische Freilassung – Voraussetzungen
@@ -993,7 +988,8 @@ Aufgehoben.
 
 Busse
 
-Art. 214
+311.1
+- 22 Art. 214
 Aufgehoben.
 
 Widerruf des bedingten Strafvollzugs
@@ -1001,10 +997,7 @@ Widerruf des bedingten Strafvollzugs
 3. Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 wird wie folgt geändert:
 Art. 34h
 Sachliche Zuständigkeit
-
-311.1
-- 22 1
-
+1
 Die kantonale oder kommunale Gesetzgebung kann eine Verwaltungsbehörde mit der Verfolgung und Entscheidung von Übertretungen beauftragen.
 2
 Die zuständige Verwaltungsbehörde erklärt sich zugunsten der Untersuchungsbehörde für unzuständig:
@@ -1044,7 +1037,9 @@ Die zur Ahndung von Übertretungen zuständigen Verwaltungsbehörden sorgen für
 Sie schalten nötigenfalls den Straf- und Massnahmenvollzugsrichter bzw.
 das Polizeigericht ein, wenn die Bezahlung der Busse nicht auf dem Wege der
 Schuldbetreibung geltend gemacht werden kann.
-Art. 67
+
+311.1
+- 23 Art. 67
 Aufhebungen
 1
 Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich:
@@ -1053,9 +1048,7 @@ a) das Einführungsgesetz zum Schweizerischen Strafgesetzbuch vom 16. Mai
 b) das Reglement über das automatisierte Strafregister vom 15. Dezember
 1999;
 c) das Reglement über die Strafanstalten des Kantons Wallis vom 10. Dezember 1993;
-
-311.1
-- 23 d) das Reglement über die Organisation und die Tätigkeit der Kommission für
+d) das Reglement über die Organisation und die Tätigkeit der Kommission für
 bedingte Entlassung vom 26. März 1997;
 e) das Reglement zur Beurteilung der Gemeingefährlichkeit von Straft ätern vom
 9. April 1997;
@@ -1069,7 +1062,7 @@ Art. 68
 Inkrafttreten
 1
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
-Gesetzes und erlässt die notwendigen Vollziehungsbestimmungen.1
+Gesetzes und erlässt die notwendigen Vollziehungsbestimmungen. 2
 2
 Bis zum Inkrafttreten der im vorliegenden Gesetz vorgesehenen Verordnungen und Reglemente bleiben die vom Staatsrat in Vollziehung des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 16. Mai 1990 erlassenen Verordnungen und Reglemente, soweit sie den vorgenannten Bestimmungen nicht widersprechen, in Kraft.
 Art. 69
@@ -1082,6 +1075,7 @@ Die Artikel 59 bis 61 und 65 unterstehen dem fakultativen Referendum.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14. September 2006.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
-1
+
+2
 
 Inkrafttreten am 1. Januar 2007
