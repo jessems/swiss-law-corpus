@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/179016/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/179018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -83,17 +83,21 @@ Art. 10 Subrogation
 1 L’Hospice général est légalement subrogé aux droits du créancier :
 a) de la dette alimentaire instituée par l’article 328 du code civil suisse, conformément à son article 329;
 b) de l'obligation d'entretien des père et mère prévue par les articles 276 et 277 du code civil suisse, conformément à son article 289.
-2 L’Hospice général fixe au débiteur le montant de sa participation selon l’article 328 du code civil suisse, respectivement selon les articles 276 et 277 du code civil suisse.
-3 Si le débiteur refuse le montant fixé par l’Hospice général ou s’il refuse de s’acquitter de celui-ci, l’Hospice général est habilité à saisir les tribunaux.
+2 Lorsque les ressources du débiteur sont supérieures aux normes arrêtées par le Conseil d’Etat, l'Hospice général fixe, en accord avec lui, le montant de sa contribution selon l'article
+328 du code civil suisse, respectivement selon les articles 276 et 277 du code civil suisse. (2)
+3 En cas de désaccord ou lorsque le débiteur refuse de s'acquitter de sa contribution, l'Hospice général est habilité à saisir les tribunaux. (2)
+4 Le département des finances est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour
+évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions
+sociales, selon la législation genevoise sur l’imposition des personnes physiques.(2)
 
 Section 2 Bénéficiaires
 Art. 11 Principes
 1 Ont droit à des prestations d'aide financière prévues par la présente loi les personnes qui :
+
 a) ont leur domicile et leur résidence effective sur le territoire de la République et canton de Genève,
 b) ne sont pas en mesure de subvenir à leur entretien et
 c) répondent aux autres conditions de la présente loi.
 2 L’aide financière accordée aux requérants d’asile est régie par les dispositions d’application de la loi fédérale sur l’asile.
-
 3 Le Conseil d’Etat fixe par règlement les conditions d’une aide financière exceptionnelle, qui peut être inférieure à l'aide financière ordinaire et/ou limitée dans le temps, en faveur des
 catégories de personnes suivantes qui n'ont pas droit aux prestations ordinaires prévues par l'article 2, lettre b, de la présente loi :
 a) les étudiants et les personnes en formation;
@@ -181,10 +185,10 @@ sous réserve des exceptions temporaires prévues par règlement du Conseil d'Et
 d'assurance-maladie obligatoire dépasse la prime moyenne cantonale;
 d) les prestations circonstancielles destinées à prendre en charge d'autres frais, définies par règlement du Conseil d'Etat.
 3 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux.
+
 Art. 22 Revenus pris en compte
 1 Sont pris en compte les revenus et les déductions sur le revenu prévus aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai
 2005, sous réserve des éléments suivants, qui ne font pas partie du revenu pris en compte :
-
 a) les allocations de naissance;
 b) les prestations pour impotence versées par l'assurance-vieillesse et survivants, l'assurance-invalidité, l'assurance-accidents, l'assurance militaire;
 c) les prestations ponctuelles provenant de personnes, d'institutions publiques ou d'institutions privées ayant manifestement le caractère d'aide occasionnelle;
@@ -266,6 +270,7 @@ e) le bénéficiaire ne veut pas s’engager dans un contrat d'aide sociale indi
 f) le bénéficiaire refuse de rembourser à l'Hospice général des prestations sociales ou d'assurances sociales constituant des revenus au sens de l'article 22, perçues avec effet
 rétroactif, et qui concernent une période durant laquelle il bénéficiait des prestations d'aide financière.
 2 En cas de réduction, suspension, refus ou suppression des prestations d'aide financière, l'Hospice général rend une décision écrite et motivée, indiquant les voies de droit.
+
 3 Les décisions de réduction sont rendues pour une durée déterminée à l’échéance de laquelle la situation est réexaminée.
 4 Le Conseil d’Etat précise, par règlement, les taux de réduction applicables. Dans tous les cas, le bénéficiaire doit disposer d’un montant correspondant à l’aide financière versée aux
 étrangers non titulaires d’une autorisation de séjour régulière.
@@ -353,7 +358,6 @@ propres du destinataire.
 
 Titre III Procédure, voies de droit, dispositions pénales
 Art. 48 Communication de données
-
 La communication de données personnelles pertinentes entre l’Hospice général et les différents services publics ou privés octroyant des prestations sociales est autorisée, y compris
 par voie électronique, lorsqu'elle est nécessaire à l'accomplissement des tâches prévues par la présente loi.
 Art. 49 Entraide administrative
@@ -390,7 +394,7 @@ puni, à moins d'encourir une peine plus sévère en vertu du code pénal suisse
 
 Titre IV Dispositions finales et transitoires
 Art. 56 Evaluation
-1 Les effets de la présente loi sont évalués par une instance extérieure et indépendante trois ans après son entrée en vigueur.
+1 Les effets de la présente loi sont évalués par une instance extérieure et indépendante 3 ans après son entrée en vigueur.
 2 Une évaluation ultérieure sera décidée par le Conseil d'Etat en cas de besoin.
 3 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats des évaluations.
 Art. 57 Dispositions d'application
@@ -414,12 +418,19 @@ J 4 04
 L sur l’aide sociale individuelle
 
 Date d'adoption
-22.03.2007
-
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (3/2)
-
-11.11.200811.11.2008
 
 Entrée en vigueur
+
+22.03.2007
+
 19.06.2007
+
+11.11.2008
+14.11.2008
+
+11.11.2008
+01.03.2009
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+2. n. : 10/4; n.t. : 10/2, 10/3
