@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80704/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/80705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 212.472
 Verordnung über die Führung des
 Grundbuches
-RRB vom 26. September 1995 (Stand 1. Januar 2007)
+RRB vom 26. September 1995 (Stand 1. Mai 2009)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf die Artikel 5 Absatz 1, 949 Absatz 2 und 953 des Schweizeri1
@@ -253,7 +253,8 @@ Es darf nur das vom Obergericht vorgeschriebene und vom Bund genehmigte Formular
 Die Hauptbuchblätter sind gemeindeweise in Schränken oder Behältern
 aufzubewahren, die feuerhemmend sind und vor Wasserschaden schützen.
 2
-Sie sind alle 5 Jahre im Mikrofilmverfahren zu kopieren; der Grundbuchinspektor ordnet die Durchführung der Verfilmung gemeindeweise an.
+3
+... )
 § 20.
 
 Hilfsregister
@@ -270,7 +271,7 @@ Grundpfandrechte geführt (Art. 66 Abs. 2 GBV).
 In den Hilfsregistern werden folgende Personendaten aufgenommen:
 a) von natürlichen Personen: der Name, mindestens ein ausgeschriebener
 Vorname, das Geschlecht, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, der Heimatort oder die Staatszugehörigkeit,
-der Wohnort und die Adresse sowie bei verheirateten Frauen der an3
+der Wohnort und die Adresse sowie bei verheirateten Frauen der an4
 gestammte Name oder der Name, den sie vor der Heirat trugen; )
 b) von juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder der Name, der Sitz mit Adresse und die Rechtsform,
 sowie die Firmennummer, wenn eine solche vom Handelsregister geführt wird.
@@ -280,12 +281,14 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
 § 17 Fassung vom 9. November 1999.
 BGS 212.471.21.
+§ 19 Absatz 2 aufgehoben am 24. Februar 2009.
 § 21 Buchstabe a Fassung vom 23. Oktober 2006.
 
 5
@@ -312,9 +315,13 @@ Führung des Grundbuches mit elektronischer Datenverarbeitung anordnen
 Der Schutz und die Sicherung der Daten des EDV-Grundbuches richten
 sich nach dem vom Regierungsrat genehmigten Konzept (Art. 111i Abs. 2
 GBV).
+3
+Die Rechtsgrundausweise für Grundbucheinträge sind laufend vollständig
+1
+elektronisch zu erfassen. )
 § 25. Verhältnis zu den vorangehenden Abschnitten
 Soweit dieser Abschnitt keine besonderen Bestimmungen über die Führung des Grundbuchs mit elektronischer Datenverarbeitung enthält, gelten die übrigen Bestimmungen dieser Verordnung.
-1
+2
 
 § 26. ... )
 § 27. Zugriff im Abrufverfahren, Datenbezug, Meldewesen
@@ -323,8 +330,8 @@ Der Amtschreiberei-Inspektor bewilligt den Zugriff auf die Daten des
 informatisierten Grundbuchs im elektronischen Abrufverfahren. Er
 schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art. 111m
 Abs. 4 der eidg. Verordnung betreffend das Grundbuch vom 22. Februar
-2
 3
+4
 1910 (GBV) ) ab. )
 2
 Das Grundbuchamt darf die Daten der Grundstücksbeschreibung sowie
@@ -338,14 +345,20 @@ Meldungen des Grundbuchverwalters nach § 15 dürfen elektronisch
 ________________
 1
 
-) § 26 aufgehoben am 23. Oktober 2006.
-) SR 211.432.1.
-) § 27 Absatz 1 Fassung vom 6. November 2006.
-
+)
+)
+)
+4
+)
 2
 3
 
 6
+
+§ 24 Absatz 3 eingefügt am 24. Februar 2009.
+§ 26 aufgehoben am 23. Oktober 2006.
+SR 211.432.1.
+§ 27 Absatz 1 Fassung vom 6. November 2006.
 
 212.472
 § 28. Meldung von Änderungen (Art. 111p GBV)
@@ -448,9 +461,10 @@ ________________
 GS 75, 152 (BGS 212.471.1).
 GS 79, 197 (BGS 212.473.71).
 Inkrafttreten der Änderungen vom:
-- 18. Mai 1999 am 1. September 1999:
+- 18. Mai 1999 am 1. September 1999;
 - 9. November 1999 am 1. Februar 2000;
 - 1. Juni 2004 am 1. Oktober 2004;
 - 23. Oktober 2006 am 1. Januar 2007;
-- 6. November 2006 am 1. Januar 2007; vom EJPD am 3.1.2007 genehmigt.
+- 6. November 2006 am 1. Januar 2007; vom EJPD am 3.1.2007 genehmigt;
+- 24. Februar 2009 am 1. Mai 2009.
 AS 1995, 14ff.
