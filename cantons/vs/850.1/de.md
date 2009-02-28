@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/96480/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/96481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ Gesetz
 über die Eingliederung und die Sozialhilfe
 vom 29. März 1996
 ______________________________________________________________
-
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 45 und 48 der Bundesverfassung;
 eingesehen die Artikel 31 und 42 der Kantonsverfassung;
@@ -52,13 +51,13 @@ Geltungsbereich
 1
 Die Bestimmungen dieses Gesetzes gelten für alle Personen, die im Kanton
 wohnen, sich dort aufhalten oder auf der Durchreise sind.
-
-850.1
--22
-
+2
 Die Bestimmungen des Schweizerischen Zivilgesetzbuches sind für den
 Wohnsitzbegriff anwendbar.
-3
+
+850.1
+-23
+
 Die Bestimmungen der Bundesgesetzgebung und der internationalen Verträge bleiben vorbehalten.
 
 2. Kapitel: Organisation der Sozialhilfe
@@ -72,22 +71,7 @@ verantwortlich. Sie können ihre Aufgaben den sozialmedizinischen Zentren
 übertragen.
 3
 Sie übermitteln dem Departement der Sozialdienste die für eine zweckmässige kantonale Sozialpolitik notwendigen Informationen.
-Art. 5
-Wohnsitzkontrolle
-1
-Die Gemeinden sind verpflichtet, Personen, die sich auf ihrem Gebiete niederlassen, zu kontrollieren.
-2
-Bei Wohnsitzwechsel ist jede volljährige Person verpflichtet, ihre Papiere
-innert acht Tagen am neuen Wohnsitz abzugeben.
-3
-Verlässt jemand seine Wohngemeinde ohne die Papiere zurückzuziehen und
-ist der neue Wohnsitz bekannt, können ihm diese zugesandt werden, mit Kopie an die neue Wohngemeinde und an die Heimatgemeinde.
-4
-Ist der neue Wohnsitz unbekannt, können die Papiere nach Jahresfrist an die
-Heimatgemeinde gesandt werden.
-5
-Missachtungen dieses Gesetzesartikels werden durch den Gemeinderat mit
-einer Ordnungsbusse bis zu 100 Franken geahndet.
+Art. 5 1
 Art. 6
 Staatsrat
 Der Staatsrat:
@@ -105,9 +89,7 @@ a) kontrolliert den Vollzug der Sozialhilfe durch die Gemeinden;
 b) verhandelt mit den Kantonen, dem eidgenössischen Justiz- und Polizeidepartement und den diplomatischen Vertretungen;
 c) koordiniert seine Aktion mit jener der Organe, die mit der Hilfe an Arbeitslose und Arbeitssuchende beauftragt sind sowie mit jeder öffentlichen oder
 privaten Institution, die im Bereiche der Sozialhilfe tätig ist;
-
-850.1
--3d) regelt unter Beachtung des Datenschutzes die Erstellung, die Analyse und
+d) regelt unter Beachtung des Datenschutzes die Erstellung, die Analyse und
 die Veröffentlichung von Statistiken, derer die Anwendung des vorliegenden Gesetzes bedarf;
 e) leistet die erforderlichen Vorschüsse für Notfälle;
 f) ist befugt, den Gemeinden Vorschüsse für ihre Ausgaben zu leisten;
@@ -115,7 +97,14 @@ g) sorgt für die Information der Öffentlichkeit und der Gemeinden.
 2
 Das Departement überträgt den Vollzug seiner Aufgaben der kantonalen
 Dienststelle für Sozialwesen.
-Art. 8
+
+1
+
+Aufgehoben durch das G über die Einwohnerkontrolle vom 14. Nov. 2008, in Kraft
+seit 1. März 2009 (Abl. Nr. 49/2008)
+
+850.1
+-3Art. 8
 Sozialrat
 Der Sozialrat, bestehend aus sieben bis neun Mitgliedern, hat folgende Aufgaben:
 a) klärt die Ursachen und Zusammenhänge sozialer Notlagen ab und beantragt geeignete Vorbeugungsmassnahmen;
@@ -153,17 +142,17 @@ Vertrag der sozialen Eingliederung
 1
 Die Gemeinde trifft die entsprechenden Massnahmen, um die soziale und
 berufliche Integration der auf ihrem Territorium wohnenden Personen zu fördern.
-
-850.1
--42
-
+2
 Zu diesem Zweck können die Gemeinde und die hilfesuchende Person mit
 der Unterstützung des verantwortlichen Departements einen sozialen Eingliederungsvertrag abschliessen.
 3
 Durch diesen sozialen Eingliederungsvertrag verpflichtet sich die hilfesuchende Person, an einer gemeinnützigen Tätigkeit teilzunehmen, den Schritt
 zu einer Ausbildung oder beruflichen Integration vorzunehmen. Der Vertrag
 kann ausserdem alle anderen geeigneten Vereinbarungen zur Wiedererlangung der Selbständigkeit umfassen.
-4
+
+850.1
+-44
+
 Als Gegenleistung befreit die Gemeinde die Person von der Rückzahlungspflicht der unter dem Titel der Sozialhilfe bevorschussten Beiträge während
 der durch den Vertrag abgedeckten Zeitspanne.
 5
@@ -202,9 +191,7 @@ Ist das sozialmedizinische Zentrum beauftragt, so prüft es den Fall und erstell
 Art. 13
 Verfügung
 Die Gemeinde teilt ihre Verfügung dem Gesuchsteller oder dem Bevollmächtigten unter Angabe der Beschwerdemöglichkeiten schriftlich mit und informiert das Departement.
-
-850.1
--5Art. 14
+Art. 14
 Beschwerde
 Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Gesetzes
 über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
@@ -213,7 +200,10 @@ Amtsgeheimnis
 1
 Personen, die Kenntnis von den Akten eines Hilfesuchenden haben, sind zur
 Verschwiegenheit verpflichtet.
-2
+
+850.1
+-52
+
 Sie unterstehen dem Amtsgeheimnis oder dem Berufsgeheimnis. Übertretungen werden gemäss den Bestimmungen des Schweizerischen Strafgesetzbuches geahndet.
 
 5. Kapitel: Verteilung der Lasten
@@ -223,8 +213,7 @@ Gegenstand der Lastenverteilung zwischen dem Staat und den Gemeinden
 sind:
 a) die materiellen Leistungen und die Vorschüsse;
 b) die der Behörde entstandenen Kosten für die Geltendmachung der Unterstützungspflicht oder für die Rückerstattung von geleisteter Sozialhilfe.
-Art. 171
-Finanzielle Verteilung
+Art. 17 2 Finanzielle Verteilung
 1
 Die Gemeinden erstellen jedes Semester den Gesamtbetrag ihrer Nettoausgaben und teilen ihn dem Departement mit.
 2
@@ -233,23 +222,21 @@ Gemeinden entsprechend den Bestimmungen des Gesetzes über die
 Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für
 die soziale und berufliche Eingliederung aufgeteilt.
 3
-Aufgehoben
+…
 4
-Aufgehoben
+…
 5
-Aufgehoben
-Art. 181
-Verpflichtungen des Kantons
-Aufgehoben
-Art. 191
-Verpflichtungen der Gemeinden
+…
+Art. 18 3
+…
+Art. 19 4 Verpflichtungen der Gemeinden
 1
 Während den ersten zwei Jahren des Wohnsitzes oder des Aufenthaltes in
 einer Gemeinde werden die Kosten der geleisteten Sozialhilfe durch die vorherige Wohngemeinde unter Vorbehalt der Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger zurückvergütet.
 2
-Aufgehoben
+…
 3
-Aufgehoben
+…
 
 6. Kapitel: A. Familienrechtliche Unterhalts- und
 Unterstützungspflicht
@@ -257,10 +244,19 @@ Art. 20
 Unterhalts- und Unterstützungspflicht
 1
 Der Gemeinde beziehungsweise dem Kanton obliegt die Geltendmachung
+der familienrechtlichen Unterhalts- und Unterstützungspflicht gemäss den
+2
+
+Fassung gemäss G über die Harmonisierung der Finanzierung der Sozialsysteme sowie
+der Systeme für die soziale und berufliche Eingliederung vom 8. Apr. 2004, in Kraft seit
+1. Jan. 2005 (GS/VS 2004, 69)
+3
+Aufgehoben durch Gesetz vom 8. Apr. 2004
+4
+Fassung gemäss Gesetz vom 8. Apr. 2004
 
 850.1
--6der familienrechtlichen Unterhalts- und Unterstützungspflicht gemäss den
-Bestimmungen des Schweizerischen Zivilgesetzbuches, wenn die öffentlichen
+-6Bestimmungen des Schweizerischen Zivilgesetzbuches, wenn die öffentlichen
 Gemeinwesen Sozialhilfe geleistet haben.
 2
 Wenn keine gütliche Regelung zustande kommt, wird die ordentliche Gerichtsbehörde angerufen.
@@ -309,14 +305,13 @@ zur Höhe der Erbschaft zurückzuerstatten.
 2
 Der Rückerstattungsanspruch verjährt zwei Jahre nach dem Ableben des
 Sozialhilfeempfängers.
-
-850.1
--73
-
+3
 Indessen kann auf Güter, auf die der überlebende Ehegatte die Nutzniessung
 hat, auch wenn dieser immer noch Sozialhilfe beansprucht, die Rückerstattung
 erst nach seinem Ableben verlangt werden.
-Art. 24
+
+850.1
+-7Art. 24
 Rückerstattungsanspruch
 1
 Der Rückerstattungsanspruch ist von der Gemeinde beziehungsweise vom
@@ -358,12 +353,11 @@ Diese Beiträge können nicht an Einrichtungen gewährt werden, die folgenden Ge
 – Gesetz über die Eingliederung von behinderten Menschen,
 – Gesetz über den Schutz von Minderjährigen,
 – Dekret über die Hilfs- und Sonderschulen.
+3
+Das Gesetz vom 24. Juni 1980 über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle ist anwendbar.
 
 850.1
--83
-
-Das Gesetz vom 24. Juni 1980 über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle ist anwendbar.
-Art. 28
+-8Art. 28
 Ansatz
 Der Subventionsansatz variiert von 10 bis 40 Prozent je nach den finanziellen
 Möglichkeiten der spezialisierten Institution und der Art der Investition.
@@ -373,17 +367,12 @@ Der Bezug eines Beitrages verpflichtet, das angestrebte Ziel während 30 Jahren 
 vor Ablauf dieser Zeitspanne ziehen eine Rückzahlung des Beitrages nach
 sich, dessen Höhe nach der abgelaufenen Zeit berechnet wird. Die Rückzahlungsverpflichtung ist Gegenstand eines Staatsratsbeschlusses.
 Art. 30
-
 Ausserkantonale Einrichtungen
-
 Ausserhalb des Kantons können nur Beiträge geleistet werden, wenn als Gegenleistung Plätze gesichert werden, die den dauernden Bedürfnissen des
 Kantons entsprechen.
 Art. 31
-
 Betriebsbeiträge
-
 1
-
 Der Staat beteiligt sich an den Betriebskosten der Anstalten und Institutionen, mit denen ein Vertragsverhältnis besteht.
 2
 Diese Beiträge können nicht an Einrichtungen gewährt werden, die folgenden Gesetzgebungen unterstehen:
@@ -405,15 +394,14 @@ Die Beiträge an die Betriebskosten für ausserhalb des Kantons gelegene Einrich
 Platzierung vorgängig durch das Departement bewilligt wurde. Dieser Beitrag
 kann das gesamte Platzierungsdefizit abdecken.
 
-850.1
--9-
-
 B. Weitere Leistungen
 Art. 34
 Leistungen an Vereine und Institutionen
 1
 Das Departement ermutigt die Tätigkeit der öffentlichen und privaten Vereine und Institutionen, die sich zum Ziel gesetzt haben, die gegenseitige Hilfe,
-die soziale Integration und die persönliche Autonomie zu fördern. Es kann
+
+850.1
+-9die soziale Integration und die persönliche Autonomie zu fördern. Es kann
 diese finanziell unterstützen.
 2
 Beiträge können ebenfalls an Vereine und Institutionen mit sozialem Charakter gewährt werden, insofern ihre Tätigkeiten dem in Artikel 1, Absatz 4, aufgeführten Ziel entsprechen.
@@ -422,8 +410,7 @@ Die Bedingungen und Modalitäten zur Gewährung dieser Beiträge werden
 durch den Staatsrat festgelegt.
 
 C. Kostenaufteilung
-Art. 352
-Kostenaufteilung
+Art. 35 5 Kostenaufteilung
 1
 Die Gesamtausgaben für die anerkannten Betriebskosten und die an Institutionen und Vereine gewährten Hilfen werden zu 37 Prozent auf die Gemeinden
 und zu 63 Prozent auf den Staat verteilt.
@@ -438,31 +425,18 @@ Das vorliegende Gesetz hebt dasjenige vom 2. Juni 1955 über die öffentliche
 Armenpflege sowie alle zuwiderlaufenden gesetzlichen Bestimmungen auf.
 2
 Der Staatsrat ist mit dem Vollzug des Gesetzes beauftragt und erlässt zu diesem Zweck die erforderlichen Vorschriften; er bestimmt den Zeitpunkt des
-Inkrafttretens.
+Inkrafttretens.6
 3
 Dieses Gesetz ist dem fakultativen Referendum unterstellt.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 29. März
 1996.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
-Titel und Änderungen
 
-Publikation
+5
 
-G über die Eingliederung und die Sozialhilfe vom
-29. März 1996
-GS/VS 1996, 169
-1
-Änderung vom 8. April 2004: a.: Art. 18; n.W.:
-Art. 17, 19
-GS/VS 2004, 69
-2
-Änderung vom 13. September 2007: n.W.: Art. 35
-(gültig bis 31.12.2010)
-Abl. Nr. 52/2007
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
-
-In Kraft
-1.1.1997
-1.1.2005
-1.1.2008
+Fassung gemäss D über die Änderung von Erlassen im Rahmen der Umsetzung der
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 13. Sept. 2007, in Kraft seit 1. Jan. 2008. Gültig bis zum 31. Dez. 2010
+(GS/VS 2007, 170).
+6
+Inkrafttreten am 1. Jan. 1997 (GS/VS 1996, 169).
