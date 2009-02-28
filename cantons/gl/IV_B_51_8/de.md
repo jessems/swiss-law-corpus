@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "IV B/51/8"
-title: "Reglement über die Durchführung der Abschlussprüfungen der Berufsmaturitätsschulen"
+title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33913/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/33914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "pdf"
 ---
@@ -14,154 +14,196 @@ Kanton Glarus
 
 IV B/51/8
 
-Reglement über die Durchführung der
-Abschlussprüfungen der Berufsmaturitätsschulen
-(Vom 13. März 2001)
+Reglement über die Berufsmaturität
+(Vom 3. März 2009)
 
-Der Regierungsrat,
-gestützt auf Artikel 28a des Einführungsgesetzes zum Bundesgesetz über
-die Berufsbildung1) und auf die Bestimmungen der Eidgenössischen Berufsmaturitätskommission,
-beschliesst:
+Die Berufsbildungskommission,
+gestützt auf Artikel 15 Absatz 2 der Verordnung vom 2. Oktober 2007 über
+die Berufsfachschulen und den Vollzug in der Berufsbildung,1)
+verordnet:
 Art. 1
-Aufgabe der Berufsmaturitätskommission
-Die Berufsmaturitätskommission organisiert und überwacht die Abschlussprüfungen.
+Zuständigkeiten
+1 Die Berufsbildungskommission des Kantons Glarus beaufsichtigt die Aufnahme- und Schlussprüfungen der Berufsmaturitätsschulen.
+2
+Sie ernennt die Prüfungsleitungen, welche die Aufnahme- und Abschlussprüfungen organisieren sowie Entscheide im Rahmen der Aufnahme, der
+Promotion und des Abschlusses gemäss dem vorliegenden Reglement
+fällen.
+3 Für Aufnahme-, Promotions- und Abschlussentscheide können die Prüfungsleitungen die unterrichtenden und bewertenden Fachlehrpersonen beiziehen.
+
+I. Aufnahmeprüfung
 Art. 2
-Prüfungstermin
-Die Abschlussprüfungen finden jeweils am Ende des letzten Berufsschuljahres statt. Die Daten werden von der Kommission festgelegt und im Amtsblatt des Kantons Glarus publiziert.
+Zeitpunkt
+Der Zeitpunkt für die Aufnahmeprüfung wird von den Berufsfachschulen
+festgelegt.
 Art. 3
-Expertinnen und Experten
-Die Kommission ernennt die Expertinnen und Experten für die mündlichen
-und schriftlichen Prüfungen. Sie achtet auf eine angemessene Vertretung
-der Fachhochschulen.
+Umfang
+1
+
+Die Aufnahmeprüfung umfasst die Fächer Deutsch, Französisch und Mathematik.
+2
+Die Fächer werden schriftlich geprüft und umfassen den Schulstoff bis und
+mit dritter Klasse der Sekundarschule des Kantons Glarus.
 Art. 4
-Kandidatinnen und Kandidaten
-Zugelassen zu den Prüfungen wird, wer den ordentlichen Berufsmaturitätsunterricht gemäss den Lehrplänen und Schulorganisation erfüllt hat. Über
-Ausnahmen entscheidet die Kommission.
+Bedingungen für die Aufnahme
+1
+
+Die Prüfung ist bestanden, wenn der Durchschnitt aus den drei Prüfungsnoten mindestens 4,0 beträgt und nicht mehr als eine der drei Prüfungsnoten unter 4,0 liegt.
+1) GS IV B/51/3
+
+1. 7. 2009 – 34
+
+1
+
+IV B/51/8
+
+Berufsmaturität – R
+
+2 Bei Prüfungsdurchschnitten von 3,8 und 3,9 können die Prüfungsleitungen
+
+unter Berücksichtigung der Zeugnisnoten und der Empfehlungen der abgebenden Lehrpersonen über eine Aufnahme entscheiden.
+3 Prüfungsfrei in die Berufsmaturitätsschule eintreten kann, wer am Ende
+des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die Bedingungen für eine definitive Promotion erfüllt. Die Prüfungsleitungen können bei gleichwertiger Vorbildung die Prüfung erlassen oder
+deren Umfang reduzieren.
 Art. 5
-Prüfungsinhalt
-1
-Der Prüfungsinhalt richtet sich nach den Lehrplänen und den eidgenössischen Vorschriften.
-1)
+Ergebnisse
+Die Ergebnisse werden den Kandidatinnen und Kandidaten schriftlich mitgeteilt.
 
-GS IV B/51/1
-
-7. 5. 2006 – 30/31
-
-1
-
-IV B/51/8
-
-Abschlussprüfungen Berufsmaturitätsschulen – R
-
-2 Deutsch,
-
-eine Fremdsprache und Mathematik werden in jedem Falle
-geprüft. Die übrigen Fächer werden von der Berufsmaturitätskommission
-bezeichnet. Sie achtet darauf, dass im Turnus alle Fächer geprüft werden.
-3 Berufsmaturität technischer Richtung: Die Abschlussprüfung erstreckt sich
-über mindestens fünf Grundlagenfächer und zusätzlich mindestens ein
-Schwerpunktfach. Die Schwerpunktfächer werden schriftlich, die Grundlagenfächer schriftlich und/oder mündlich geprüft.
-4 Berufsmaturität kaufmännischer Richtung: Die Abschlussprüfung erstreckt
-sich über mindestens fünf Fächer, die schriftlich und/oder mündlich geprüft
-werden.
+II. Promotion
 Art. 6
-Wegleitungen
-Ergänzende Bestimmungen werden in den Wegleitungen der kaufmännischen sowie der gewerblich-industriellen Berufsfachschule erlassen.
+Zeitpunkt
+Am Ende jedes Semesters wird aufgrund der Zeugnisnoten über die Promotion entschieden.
 Art. 7
-Noten
-1 Als Fachnote in den Prüfungsfächern gilt der Durchschnitt des Prüfungsergebnisses und der Durchschnittsnote aus den letzten zwei SemesterZeugnisnoten.
-2 In den Fächern, die nicht geprüft werden, gilt der Durchschnitt aus den
-letzten zwei Semester-Zeugnisnoten als Fachnote.
-3 Die Gesamtnote der Abschlussprüfung ist der Durchschnitt aus allen Fachnoten; sie wird auf eine Dezimalstelle gerundet.
-4 Die Abschlussprüfung ist bestanden, wenn die Gesamtnote mindestens
-den Wert 4,0 erreicht, nicht mehr als zwei ungenügende Fachnoten vorliegen und die Differenz der ungenügenden Noten von der Note 4,0 nicht mehr
-als 2,0 beträgt.
+Bedingungen für die Promotion
+1
 
+Entscheidend für die Promotion sind alle Noten des Berufsmaturitätszeugnisses.
+2
+Die Promotion in das nächste Semester erfolgt, wenn:
+a. der Durchschnitt der Fachnoten mindestens 4,0 beträgt;
+b. höchstens zwei Fachnoten ungenügend sind;
+c. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
+Wert 2,0 nicht übersteigt.
+3 Wer diese Voraussetzungen nicht erfüllt, wird provisorisch promoviert,
+jedoch nur ein Mal während der gesamten Ausbildung.
+4 Wenn die Promotion definitiv nicht erreicht wird, erfolgt der Wechsel in die
+Grundbildung oder das Schuljahr wird wiederholt.
+
+III. Abschluss
 Art. 8
-Vorprüfung
-Eine Vorprüfung kann durchgeführt werden, sofern das Prüfungsfach ein
-oder zwei Jahre vor der Beendigung der Berufsmaturitätsschule abgeschlossen wird.
-Art. 9
-Nachholen der Prüfung
-1 Kann eine Kandidatin oder ein Kandidat aus wichtigen Gründen zur Prüfung nicht antreten oder sie nicht beenden, legt die Prüfungsleitung den Termin für die Nachprüfung fest.
+Zeitpunkt
+1 Die Berufsmaturitätsprüfungen in den einzelnen Fächern finden in der Regel
+am Ende desjenigen Semesters statt, in dem das betreffende Fach zum letzten Mal unterrichtet wird, oder zu Beginn des folgenden Semesters.
 
 2
 
-Abschlussprüfungen Berufsmaturitätsschulen – R
+Berufsmaturität – R
 
 IV B/51/8
 
-2 In den einzelnen Fächern bereits abgelegte Prüfungen müssen nicht wieder-
+2 Ein Prüfungsfach kann vor dem Ende der Ausbildung geprüft werden, sofern
 
-holt werden.
-Art. 10
-Ausweis
-1 Die Kommission entscheidet aufgrund des Prüfungsergebnisses über die
-
-Erteilung des Berufsmaturazeugnisses.
-2
-Der Vorsteher oder die Vorsteherin des Departements für Bildung und Kultur und der Schulleiter unterschreiben den Ausweis.
-Art. 11
-Einsprachemöglichkeit
+es ein oder zwei Jahre vor der Beendigung der Berufsmaturitätsschule
+abgeschlossen wird. Die Prüfung findet gegen Ende des Semesters, in dem
+das Fach unterrichtet wird, oder zu Beginn des Folgesemesters statt.
+Art. 9
+Prüfungsablauf
 1 Die
 
-Kandidatinnen und Kandidaten können bei Nichtbestehen der Abschlussprüfung gegen den Entscheid der Kommission Rekurs erheben.
+Abschlussprüfungen werden von den Fachlehrkräften erstellt und
+durchgeführt. Sie bewerten die Prüfungen gemäss den schulspezifischen
+Wegleitungen.
 2
-Diese Einsprache muss innert zehn Tagen nach Erhalt des Entscheides
-schriftlich und begründet beim Departement für Bildung und Kultur eingereicht werden.
-Art. 12
-Erteilung des Fähigkeitsausweises
-1 Mit der bestandenen Berufsmaturität wird der Fähigkeitsausweis erteilt.
-2 Über die Erteilung des Fähigkeitsausweises bei nicht bestandener Berufsmaturität erlassen die zuständigen Behörden besondere Bestimmungen.
-
-Art. 13
-Wiederholung
-1 Allgemein: Die Abschlussprüfung kann nur einmal, frühestens nach Ablauf
-eines Jahres wiederholt werden. Repetentinnen und Repetenten geniessen
-an der Berufsmaturitätsschule den gleichen Status wie Berufsschülerinnen
-und Berufsschüler.
-2 Prüfungsfächer: Nur die mit einer ungenügenden Note abgeschlossenen
-Fächer können wiederholt werden. Die Kandidatin oder der Kandidat gibt die
-Fächer mit der Anmeldung zur Prüfung an. Bei einer ungenügenden Kombinationsnote werden alle Teilfächer wiederholt. Setzt sich die Fachnote nur
-aus Zeugnisnoten zusammen, wird eine zusätzliche Prüfung anberaumt.
+Externe Experten kontrollieren die Rechtmässigkeit der Durchführung und
+der Bewertungen der mündlichen und schriftlichen Prüfungen.
 3
-Vornoten: Bei den Wiederholungsprüfungen werden die Vornoten nur
-gezählt, wenn der Unterricht übers Jahr regelmässig und mit allen Notenarbeiten besucht worden ist.
-4
-Vorbereitung: Die Berufsfachschulen des Kantons Glarus führen keine Vorbereitungen für Repetentinnen und Repetenten durch. Den Repetentinnen
-und Repetenten ist es freigestellt, den regulären Unterricht als Hospitantin
-oder Hospitant zu besuchen.
-
-7. 5. 2006 – 30/31
+Als Experten amten Lehrpersonen von der Sekundarstufe II, von höheren
+Fachschulen oder von Fachhochschulen. Sie werden auf Vorschlag der Prüfungsleitungen von der Berufsbildungskommission gewählt.
+Art. 10
+Zulassung
+Zugelassen zu den Prüfungen wird, wer den Unterricht regelmässig besucht
+hat.
+Art. 11
+Aufgebot
+Die Prüfungsleitungen bieten die Kandidatinnen und Kandidaten mindestens einen Monat vor den Abschlussprüfungen schriftlich auf.
+Art. 12
+Verhinderung
+1 Ist eine Kandidatin oder ein Kandidat an der Teilnahme an einer Berufsmaturitätsprüfung verhindert, so muss die Prüfungsleitung unverzüglich
+informiert werden. Bei Krankheit oder Unfällen ist der Prüfungsleitung so
+bald als möglich ein Arztzeugnis einzureichen. Bei dienstlichen Verpflichtungen hat die Kandidatin oder der Kandidat rechtzeitig ein entsprechendes
+Urlaubsgesuch an die militärische Vorgesetztenstelle einzureichen.
+2
+Kandidatinnen und Kandidaten, die aus entschuldbaren Gründen die Prüfung oder einen Teil davon nicht ablegen, erhalten von der Prüfungsleitung
+die Gelegenheit, die Prüfung zum nächstmöglichen Zeitpunkt abzulegen
+bzw. zu ergänzen. Andernfalls wird die Note 1,0 gesetzt.
+Art. 13
+Ausschluss
+Die Prüfungsaufgaben sind von den Kandidatinnen und Kandidaten selbstständig unter Aufsicht zu lösen. Wer unerlaubte Hilfsmittel benützt oder sich
+1. 7. 2009 – 34
 
 3
 
 IV B/51/8
 
-Abschlussprüfungen Berufsmaturitätsschulen – R
+Berufsmaturität – R
 
+andere Unredlichkeiten zuschulden kommen lässt, wird von den Prüfungen
+ausgeschlossen. Die Prüfungsleitung entscheidet über den Ausschluss.
 Art. 14
-Widerhandlung
-1 Bei Zuwiderhandlung gegen die Prüfungsbestimmungen und Anweisungen
-der Prüfungsorgane kann die Kommission die Kandidatinnen und Kandidaten von der Prüfung ausschliessen.
-2 Auch der Gebrauch unerlaubter Hilfsmittel sowie der aktive und passive
-Austausch von Informationen haben den Ausschluss aus der Gesamtprüfung zur Folge.
-3 Es wird in diesen Fällen in allen Prüfungsfächern die Note 1 gesetzt. Das
-Recht zur Wiederholung gemäss Artikel 13 dieses Reglementes bleibt bestehen.
-
+Prüfungsstoff
+Der Prüfungsstoff richtet sich nach den Lehrplänen und den eidgenössischen Vorschriften und ist in den Wegleitungen beschrieben.
 Art. 15
-Kosten
-Die Abschlussprüfung ist für die Kandidatinnen und Kandidaten unentgeltlich.
+Noten
+1
+Die Erfahrungsnote ist der Durchschnitt aus den letzten zwei Semesterzeugnissen.
+2
+Die Fachnote in den Prüfungsfächern ist der Durchschnitt des Prüfungsergebnisses und der Erfahrungsnote, auf eine Dezimalstelle gerundet.
+3
+In den Fächern, die nicht geprüft werden, gilt die Erfahrungsnote als Fachnote, auf eine Dezimalstelle gerundet.
+4 Die Gesamtnote der Abschlussprüfung ist der Durchschnitt aus allen Fachnoten, auf eine Dezimalstelle gerundet.
 Art. 16
-Übergangsbestimmungen
-Die neuen Bestimmungen in den Artikeln 5 und 7 gelten für die Abschlussprüfungen der Kantonalen gewerblichen Berufsfachschule ab 2002, für die
-kaufmännische Berufsfachschule ab 2001.
+Bedingungen für das Bestehen
+Die Prüfung gilt als bestanden, wenn die Gesamtnote 4,0 nicht unterschritten wird, nicht mehr als zwei Noten unter 4,0 liegen und die Differenz der
+ungenügenden Noten von der Note 4,0 nicht mehr als 2,0 beträgt.
 Art. 17
-Inkrafttreten
-Dieses Reglement tritt rückwirkend auf den 1. August 2000 in Kraft und
-ersetzt das Reglement vom 17. April 1997.
-Änderung des Reglements:
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 6, 10 Abs. 2, 11 Abs. 2, 13 Abs. 4, 16 in Kraft ab LG 2005
+Ergebnisse
+1 Die ermittelten Fachnoten sowie die Gesamtnote werden den Kandidatinnen und Kandidaten durch die Prüfungsleitungen eröffnet.
+2
+Die Bildungsdirektorin oder der Bildungsdirektor und die Rektorin oder der
+Rektor unterschreiben das Berufsmaturitätszeugnis.
+
+Art. 18
+Erteilung des Fähigkeitszeugnisses
+Bei nicht bestandener Berufsmaturität wird das Eidgenössische Fähigkeitszeugnis erteilt, wenn die Bedingungen für dessen Erwerb erfüllt sind.
+Art. 19
+Wiederholung
+1
+Die Berufsmaturitätsprüfung kann einmal wiederholt werden. Dabei werden nur die Fächer geprüft, in denen beim ersten Versuch eine ungenü-
 
 4
+
+Berufsmaturität – R
+
+IV B/51/8
+
+gende Fachnote erreicht wurde. Die Wiederholung findet frühestens nach
+einem und spätestens nach drei Jahren statt.
+2 Falls der Unterricht zur Vorbereitung der Wiederholungsprüfungen noch
+einmal besucht wird, können die entsprechenden Erfahrungsnoten auf
+Wunsch der Kandidatinnen und Kandidaten mitgezählt werden. Andernfalls
+zählt nur die Prüfungsnote.
+Art. 20
+Prüfungsbericht
+Die Prüfungsleitung erstellt zuhanden der Berufsbildungskommission einen
+Prüfungsbericht.
+Art. 21
+Rechtsmittel
+Entscheide aufgrund dieses Reglements können innert zehn Tagen mit Beschwerde beim Departement Bildung und Kultur angefochten werden.
+Art. 22
+Inkrafttreten
+Dieses Reglement tritt am 1. März 2009 in Kraft und ersetzt das Reglement
+vom 13. März 2001 über die Durchführung der Abschlussprüfungen der
+Berufsmaturitätsschulen.
+
+1. 7. 2009 – 34
+
+5
