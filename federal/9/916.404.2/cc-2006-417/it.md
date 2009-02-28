@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080801-it-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20090301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 16 giugno 2006 (Stato 1° agosto 2008)
+del 16 giugno 2006 (Stato 1° marzo 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15b della legge del 1° luglio 19661 sulle epizoozie,
@@ -68,10 +68,10 @@ RS 916.40
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6437).
 3
-Nuovo testo giusta il n. II dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+Nuovo testo giusta il n. II dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3579).
 4
-Introdotta dal n. II dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+Introdotta dal n. II dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3579).
 5
 RS 172.041.1
@@ -128,7 +128,7 @@ a.
 per animali della specie bovina (marchio auricolare
 doppio) compresi i bufali
 
-5.—
+5.––
 
 b.
 
@@ -153,9 +153,11 @@ in parchi, ad eccezione degli animali da zoo
 ogni marchio auricolare (per i bovini: marchio auricolare doppio) è fissato come
 segue:
 a.
-b.
 
 ...
+
+b.
+
 entro 24 ore
 
 7.50
@@ -163,7 +165,9 @@ entro 24 ore
 3. Emolumento per la sostituzione di ciascun marchio auricolare
 per animali della specie bovina, con un termine di consegna di
 cinque giorni feriali
+
 2.50
+
 4. Supplemento per la spedizione entro 24 ore di marchi
 auricolari sostitutivi
 
@@ -171,18 +175,15 @@ auricolari sostitutivi
 
 5. Emolumento per ogni bovino macellato
 
-5.–
+5.––
 
 6. Tassa amministrativa secondo l’articolo 3 capoverso 2 per:
-
-8
-
 a.
 
 l’indicazione mancante o lacunosa della razza, del colore,
 del sesso, del numero dell’azienda detentrice dell’animale
-2.–
-o del tipo di uscita
+2.––
+o del tipo di uscita per cartella di notifica
 
 b.
 
@@ -191,34 +192,35 @@ del numero dell’azienda detentrice dell’animale,
 del numero di identificazione dell’animale,
 del numero di identificazione della madre o del padre,
 della data di nascita, d’entrata o d’uscita,
-della data del decesso o della macellazione dell’animale 5.–
+della data del decesso o della macellazione dell’animale
+per cartella di notifica
 
-c.
+5.––
 
 i solleciti per fatture non saldate
 
-20.–
+20.––
 
-Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437) e del 25 giu. 2008, in
-vigore dal 1° ago. 2008 (RU 2008 3579).
+c.
+8
+
+Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437), del 25 giu. 2008
+(RU 2008 3579) e del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
 
 3
 
 916.404.2
 
-Agricoltura
-
-fr.
-
 7. Costi forfettari per la fatturazione più le spese di spedizione
 secondo la tariffa postale
 
+Agricoltura
+
 1.50
 
-8. Emolumenti per le consultazioni ai sensi dell’articolo 6 capoverso 2 e 8 dell’ordinanza BDTA del 23 novembre 20059, sempre
-che non siano gratuite, e per l’acquisizione e l’utilizzazione dei
-dati di cui all’articolo 8 dell’ordinanza BDTA del 23 novembre
-2005:
+8. Emolumenti per la consultazione ai sensi dell’articolo 6 capoverso 2 dell’ordinanza BDTA del 23 novembre 20059, sempre che
+non siano gratuite, e per l’acquisizione e l’utilizzazione dei dati di
+cui all’articolo 8 dell’ordinanza BDTA del 23 novembre 2005:
 a.
 
 per i dati di base di cui all’articolo 4 capoverso 1 lettera a
@@ -241,17 +243,16 @@ c.
 
 per i dati riguardanti l’effettivo di un’azienda detentrice di
 animali nel corso di un anno civile, secondo gli articoli 2
-lettera e, nonché 3 capoverso 1 lettere b–d dell’ordinanza
-BDTA, e per il numero di identificazione, il sesso,
-la razza e il colore dei singoli animali che si trovano
-nell’azienda detentrice o che vi si trovavano dall’inizio
-dell’anno civile. L’emolumento si intende per anno civile,
-azienda detentrice di animali e destinatario dei dati.
-Richieste ripetitive riguardanti lo stesso animale e
+lettera e, nonché 3 capoverso 1 lettere b-d dell’ordinanza
+BDTA del 23 novembre 2005, e per il numero di identificazione, il sesso, la razza e il colore dei singoli animali
+che si trovano nell’azienda detentrice o che vi si trovavano
+dall’inizio dell’anno civile. L’emolumento si intende per
+anno civile, azienda detentrice di animali e destinatario dei
+dati. Richieste ripetitive riguardanti lo stesso animale e
 provenienti dallo stesso destinatario dei dati sono soggette
 a emolumento solo se sono state presentate nel corso di
-5.–
 anni civili diversi.
+2.––
 
 9. Per estratti di dati non consultabili in Internet o per la loro
 valutazione all’attenzione dei servizi ufficiali autorizzati
@@ -260,9 +261,9 @@ valutazione all’attenzione dei servizi ufficiali autorizzati
 
 4
 
-RS 916.404
-
 –.50
+
+RS 916.404
 
 in funzione
 del dispendio
