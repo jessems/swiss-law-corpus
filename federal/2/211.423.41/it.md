@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/121_125_70"
 title: "Ordinanza del 23 gennaio 1931 sull'emissione di obbligazioni fondiarie (OAF)"
 short: "OOF"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-47-121_125_70-20090101-it-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-47-121_125_70-20090301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’emissione di obbligazioni fondiarie (OOF)1
 
 211.423.41
 
-del 23 gennaio 1931 (Stato 1° gennaio 2009)
+del 23 gennaio 1931 (Stato 1° marzo 2009)
 
 Il Consiglio federale svizzero,
 in virtù della legge federale del 25 giugno 19302 sull’emissione di obbligazioni
@@ -369,13 +369,37 @@ Totale del bilancio
 capitale sociale versato, alle riserve portate in bilancio e al saldo attivo riportato
 dall’esercizio precedente, il 75 per cento del capitale sociale non versato per il quale
 la centrale è in possesso di un impegno scritto dei membri.
+2bis In casi speciali, l’Autorità federale di vigilanza sui mercati finanziari (FINMA)
+può ammettere come capitale proprio altri elementi del capitale, in particolare i
+mutui di grado posteriore.14
+2ter Il rimborso degli elementi del capitale secondo il capoverso 2bis necessita del
+
+consenso della FINMA. La compensazione con crediti verso uno o più finanziatori è
+assimilata al rimborso.15
 3 In ogni bilancio intermedio dovrà inoltre figurare la somma degli interessi annui
 
 versati sulle obbligazioni fondiarie e il prodotto degli interessi annui della loro
 copertura, come pure la proporzione tra i mezzi propri e la totalità dei fondi di terzi.
-Art. 1914
+Art. 1916
 Il bilancio annuale delle due centrali conterrà le medesime rubriche dei bilanci intermedi, più l’indicazione dell’utile o della perdita dell’esercizio.
-Art. 2015
+14
+15
+16
+
+6
+
+Introdotto dal n. I dell’O del 18 feb. 2009, in vigore dal 1° mar. 2009 al 31 dic. 2014
+(RU 2009 823).
+Introdotto dal n. I dell’O del 18 feb. 2009, in vigore dal 1° mar. 2009 al 31 dic. 2014
+(RU 2009 823).
+Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989
+(RU 1988 1708).
+
+Emissione di obbligazioni fondiarie. O
+
+211.423.41
+
+Art. 2017
 Il conto profitti e perdite delle due centrali conterrà almeno le seguenti rubriche:
 1.
 
@@ -388,20 +412,6 @@ Interessi attivi su
 1.1.1
 
 Copertura di obbligazioni fondiarie
-
-14
-15
-
-6
-
-Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989
-(RU 1988 1708).
-Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989
-(RU 1988 1708).
-
-Emissione di obbligazioni fondiarie. O
-
-211.423.41
 
 1.1.1.1 Mutui ai membri della centrale
 1.1.1.2 Mutui a istituti che non fanno parte della centrale
@@ -474,6 +484,14 @@ Costi d’emissione
 
 Perdite e ammortamenti
 
+17
+
+Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989
+(RU 1988 1708).
+
+7
+
+211.423.41
 2.6
 
 Riserve
@@ -490,13 +508,9 @@ Utile dell’esercizio
 
 Totale
 
-7
-
-211.423.41
-
 Disposizioni di complemento e d'applicazione del CC
 
-Art. 2116
+Art. 2118
 1 Le centrali delle obbligazioni fondiarie allestiscono per ogni esercizio un rapporto
 
 di gestione. Quest’ultimo consta dei conti annuali e del rapporto annuale.
@@ -509,20 +523,20 @@ quella delle obbligazioni fondiarie.
 ca e finanziaria della società.
 4 L’attestato della società di audit deve essere riprodotto nel rapporto di gestione.
 
-VI. Entrata in vigore17
-Art. 22 a 2418
+VI. Entrata in vigore19
+Art. 22 a 2420
 Art. 25
 La presente ordinanza entra in vigore il 1° febbraio 1931, contemporaneamente alla
-legge federale del 25 giugno 193019 sull’emissione di obbligazioni fondiarie.
+legge federale del 25 giugno 193021 sull’emissione di obbligazioni fondiarie.
 
-16
-17
 18
 19
+20
+21
 
 8
 
-Nuovo testo giusta il n. 4 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
+Nuovo testo giusta il n. 4 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RS 956.161).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1982, in vigore dal 1° gen. 1983
 (RU 1982 1879).
@@ -532,9 +546,9 @@ Ora: L sulle obbligazioni fondiarie.
 Emissione di obbligazioni fondiarie. O
 
 211.423.41
-Moduli N. 1 a 320
+Moduli N. 1 a 322
 
-20
+22
 
 Abrogati dal n. I dellO del 16 apr. 1986 (RU 1986 694).
 

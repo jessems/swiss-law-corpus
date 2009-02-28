@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/121_125_70"
 title: "Ordonnance du 23 janvier 1931 sur l'émission de lettres de gage (OLG)"
 short: "OLG"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-121_125_70-20090101-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-121_125_70-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’émission de lettres de gage
 211.423.41
 
 (OLG)1
-du 23 janvier 1931 (Etat le 1er janvier 2009)
+du 23 janvier 1931 (Etat le 1er mars 2009)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 25 juin 1930 sur l’émission de lettres de gage2
@@ -370,14 +370,41 @@ Total du bilan
 versé, les réserves figurant au bilan et le solde actif reporté de l’exercice précédent,
 75 pour cent du capital social non versé pour lequel la centrale est en possession
 d’un engagement écrit des sociétaires.
+2bis L’Autorité de surveillance des marchés financiers (FINMA) peut, dans des cas
+particuliers, agréer d’autres parties du capital comme capital propre, notamment des
+prêts de rang subordonné.14
+2ter Le
+
+remboursement des parties du capital au sens de l’al. 2bis est soumis à
+l’autorisation de la FINMA. La compensation avec des créances à l’encontre d’un ou
+de plusieurs bailleurs de fonds est assimilée au remboursement. 15
+
 3 Chaque bilan intermédiaire devra indiquer en outre le montant des intérêts annuels
 
 versés sur les lettres de gage et le produit des intérêts annuels de leur couverture,
 ainsi que la proportion entre les fonds propres et la totalité des fonds de tiers.
-Art. 1914
+Art. 1916
 Le bilan annuel des deux centrales comprendra les mêmes rubriques que les bilans
 intermédiaires, plus l’indication du bénéfice ou de la perte de l’exercice.
-Art. 2015
+
+14
+15
+16
+
+6
+
+Introduit par le ch. I de l'O du 18 fév. 2009, en vigueur du 1er mars 2009 au 31 déc. 2014
+(RO 2009 823).
+Introduit par le ch. I de l'O du 18 fév. 2009, en vigueur du 1er mars 2009 au 31 déc. 2014
+(RO 2009 823).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989
+(RO 1988 1708).
+
+Emission de lettres de gage – O
+
+211.423.41
+
+Art. 2017
 Le compte de pertes et profits des deux centrales contiendra au moins les rubriques
 suivantes:
 1.
@@ -393,20 +420,6 @@ Intérêts créditeurs sur
 Couverture des lettres de gage
 
 1.1.1.1 Prêts aux membres de la centrale
-14
-15
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989
-(RO 1988 1708).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989
-(RO 1988 1708).
-
-Emission de lettres de gage – O
-
-211.423.41
-
 1.1.1.2 Prêts aux établissements ne faisant pas partie de la centrale
 1.1.1.3 Reconnaissances de dettes de la Confédération, des cantons et des communes
 1.1.1.4 Lettres de rente
@@ -474,6 +487,14 @@ Organes de la banque et personnel
 
 Frais généraux et de bureau
 
+17
+
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 1988, en vigueur depuis le 1er janv. 1989
+(RO 1988 1708).
+
+7
+
+211.423.41
 2.4
 
 Frais d’émission
@@ -498,13 +519,9 @@ Bénéfice de l’exercice
 
 Total
 
-7
-
-211.423.41
-
 Dispositions complémentaires et d’exécution du CC
 
-Art. 2116
+Art. 2118
 1 Les centrales d’émission de lettres de gage établissent pour chaque exercice un
 
 rapport de gestion. Celui-ci se compose des comptes annuels et du rapport annuel.
@@ -517,15 +534,15 @@ celle des lettres de gage.
 et financière de la société.
 4 L’attestation de la société d’audit doit être reproduite dans le rapport de gestion.
 
-VI. Entrée en vigueur17
-Art. 22 à 2418
+VI. Entrée en vigueur19
+Art. 22 à 2420
 Art. 25
 La présente ordonnance entre en vigueur le 1er février 1931 en même temps que la
 loi fédérale du 25 juin 1930 sur l’émission de lettres de gage.
 
-16
-17
 18
+19
+20
 
 8
 
@@ -538,9 +555,9 @@ Abrogés par le ch. I de l’O du 20 oct. 1982 (RO 1982 1879).
 Emission de lettres de gage – O
 
 211.423.41
-Formulaires nos 1 à 319
+Formulaires nos 1 à 321
 
-19
+21
 
 Abrogés par le ch. I de l’O du 16 avril 1986 (RO 1986 694).
 
