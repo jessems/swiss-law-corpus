@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.26"
 title: "Convention collective de travail pour le métier de monteur électricien dans le canton de Genève"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/170325/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/170327/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30930"
 format: "pdf"
 ---
@@ -90,14 +90,14 @@ En aucun cas, les textes ne peuvent traiter de questions sujettes à polémique.
 L’affichage ne peut se faire que sur les tableaux réservés à cet effet dans les ateliers et sur les chantiers, à l’exclusion de tout autre emplacement.
 Art. 1.09 Congé de formation professionnelle
 Des congés de formation peuvent être accordés aux travailleurs désirant améliorer leurs connaissances professionnelles, selon les dispositions suivantes :
-– Le travailleur doit avoir exercé une activité auprès de son employeur depuis au moins un an d’affilée. Des dérogations peuvent être convenues entre employeur et travailleur, au
+– le travailleur doit avoir exercé une activité auprès de son employeur depuis au moins un an d’affilée. Des dérogations peuvent être convenues entre employeur et travailleur, au
 profit de ce dernier.
-– Les demandes doivent être présentées par écrit, et dans la mesure du possible, au moins deux mois à l’avance. Le travailleur tiendra compte des possibilités de l’entreprise lors
+– les demandes doivent être présentées par écrit, et dans la mesure du possible, au moins deux mois à l’avance. Le travailleur tiendra compte des possibilités de l’entreprise lors
 du dépôt de sa demande.
-– L’employeur se prononce par écrit, et en principe au moins un mois avant le début des cours. Son refus, dûment motivé, peut être porté devant la Commission paritaire prévue
-à l’article 6.01 dans un délai de 30 jours à compter du refus.
-– Pendant la durée des cours, le travailleur n’a droit à aucune rémunération sous quelque forme que ce soit de la part de son employeur.
-– Par exception à la clause ci-dessus, les congés de formation professionnelle ne réduisent pas le droit aux vacances ni celui aux allocations familiales.
+– l’employeur se prononce par écrit, et en principe au moins un mois avant le début des cours. Son refus, dûment motivé, peut être porté devant la Commission paritaire prévue à
+l’article 6.01 dans un délai de 30 jours à compter du refus.
+– pendant la durée des cours, le travailleur n’a droit à aucune rémunération sous quelque forme que ce soit de la part de son employeur.
+– par exception à la clause ci-dessus, les congés de formation professionnelle ne réduisent pas le droit aux vacances ni celui aux allocations familiales.
 
 II. CONDITIONS D’ENGAGEMENT ET DE TRAVAIL
 Art. 2.01 Durée du travail
@@ -107,9 +107,9 @@ La durée conventionnelle du travail effectif est fixée uniformément à 40 heu
 b) Aménagement du temps de travail
 D’entente entre les travailleurs et l’employeur, la durée de travail hebdomadaire peut être fixée entre 38 heures au minimum et 45 heures au maximum, sans variation du salaire
 horaire, dans les limites décrites ci-après :
-– Lorsque c’est à la demande de l’employeur que la durée hebdomadaire est établie en-dessous de la durée conventionnelle, les travailleurs reçoivent une avance sur le
+– lorsque c’est à la demande de l’employeur que la durée hebdomadaire est établie en-dessous de la durée conventionnelle, les travailleurs reçoivent une avance sur le
 salaire. Celle-ci leur permet, sous réserve d’un rattrapage ultérieur des heures, de recevoir un salaire correspondant à la durée hebdomadaire de travail conventionnelle.
-– La durée annuelle du travail effectif ne peut excéder 2000 heures par travailleur.
+– la durée annuelle du travail effectif ne peut excéder 2000 heures par travailleur.
 Les intéressés s’efforcent de préserver une organisation rationnelle du travail.
 La Commission paritaire, instituée par l’article 6.01, se prononce sur toute demande de dérogation aux stipulations ci-dessus. Elle peut, en cas de situation conjoncturelle exceptionnelle,
 donner des recommandations particulières.
@@ -154,40 +154,49 @@ Art 2.06 Pause
 Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 
 III. SALAIRES ET INDEMNITÉS DIVERSES
-Art. 3.01(2) Salaires
-Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
-Les salaires minimaux sont fixés comme suit :
-a) Installateur électricien qualifié, électricien de montage qualifié et télématicien qualifié 27,53 F
-b) Réassujettis :
-– détenteur du diplôme de monteur électricien :
+Art. 3.01(3) Salaires
+Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables. Les
+salaires minimaux sont fixés comme suit :
+– Installateur électricien qualifié, électricien de montage qualifié et télématicien qualifié
+
+28,33 F
+
+– Réassujettis :
+–
+
+–
+
+détenteur du diplôme de monteur électricien :
 pendant la 1 re année qui suit l’apprentissage
 
-25,68 F
+26,42 F
 
 pendant la 2 e année qui suit l’apprentissage
 
-26,20 F
+26,96 F
 
-– télématicien :
+télématicien :
 pendant la 1 re année qui suit l’apprentissage
 
-26,20 F
+–
 
-– électricien de montage :
+26,96 F
+
+électricien de montage :
 pendant les 18 premiers mois qui suivent l’apprentissage
 
-25,68 F
+26,42 F
 
 du 18e mois au 30 e mois qui suivent l’apprentissage
 
-26,20 F
+26,96 F
 
-c) Aide-monteur
+– Aide-monteur
 
-23,51 F
+24,19 F
 
-(Valeur au 01.01.2008)
-Les salaires réels sont augmentés de 90 F par mois (pour un travail à temps complet) ou de 0,52 F de l’heure dès le1 er janvier 2008.
+(Valeur au 01.01.2009)
+Les salaires réels sont augmentés de 120 F par mois (pour un travail à temps complet) ou de 0,69 F de l’heure dès le 1 er janvier 2009.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l’atelier ou au magasin.
@@ -205,11 +214,11 @@ l’embauche de :
 
 de
 
-1 manœuvre
-
 1 à
 
 7
+
+1 manœuvre
 
 de
 
@@ -333,13 +342,13 @@ Le nettoyage et l’entretien de ces vêtements de travail appartiennent au trav
 Art. 3.13 Allocation de fin d’année
 Principe
 L’employeur verse au travailleur, dans la règle en fin d’année, une allocation (13e salaire) équivalant à une fraction des salaires payés par ledit employeur pour les heures effectives de
-
 travail au cours des douze derniers mois.
 Imputations
-Les rétributions spéciales, que l’employeur est tenu de verser au travailleur au sens de l’article 322 d, alinéa 1 er, CO, peuvent être imputées sur l’allocation de fin d’année (13e salaire) à
-concurrence de leur montant.
+Les rétributions spéciales, que l’employeur est tenu de verser au travailleur au sens de l’article 322 d, alinéa 1 er, CO, peuvent être imputées sur l’allocation de fin d’année (13 e salaire)
+à concurrence de leur montant.
 Versement « prorata temporis »
-En cas de cessation des rapports de travail, le versement de l’allocation de fin d’année (13e salaire)est effectué « prorata temporis ».
+En cas de cessation des rapports de travail, le versement de l’allocation de fin d’année (13e salaire) est effectué « prorata temporis ».
+
 Quotité
 La fraction des salaires à prendre en considération est de 8,33% dès l’allocation de décembre 2002.
 Maladie de longue durée
@@ -815,12 +824,12 @@ Lorsqu’un jour férié indemnisé coïncide avec un samedi ou un dimanche, l�
 parties signataires de la convention collective.
 Le versement des indemnités est effectué par les employeurs sur la base des instructions et pour le compte de la Caisse de compensation prévue à l’article 6.02.
 Art. 4.03 Indemnités pour inspection militaire
-
 Les travailleurs régulièrement engagés ont droit, lorsqu’ils sont appelés à l’inspection d’armes et d’habillement, à l’indemnisation du 100% de la perte du salaire pendant une demijournée au maximum.
 Cette indemnité est versée par la Caisse de compensation prévue à l’article 6.02 sur présentation du livret de service, à condition que le travailleur ait travaillé le jour de l’inspection
 aussi longtemps que possible le matin ou l’après-midi.
 Art. 4.04 Indemnités pour absences justifiées
 Pour compenser la perte de salaire causée par l’arrêt du travail pendant les jours d’absences justifiées, les travailleurs qui travaillent régulièrement chez les employeurs affiliés à la
+
 Caisse de compensation visée à l’article 6.02 ont droit aux indemnités suivantes :
 a) naissance d’un enfant légitime : 1 jour;
 b) mariage de l’intéressé : 2 jours;
@@ -912,13 +921,13 @@ Le travailleur est tenu de se conformer à ces mesures et doit utiliser les moye
 Le travailleur doit attirer l’attention de l’employeur ou de son représentant sur les défectuosités ou les dommages qu’il pourrait remarquer et pouvant présenter des risques d’accidents.
 Tout accident doit être annoncé sans délai au chef de l’entreprise ou à ses représentants s’ils sont sur place, sinon au bureau de l’entreprise.
 La victime est tenue de demander et/ou d’accepter tout de suite des soins médicaux.
-
 Art. 5.02 Travail au noir
 Il est formellement interdit aux travailleurs d’exécuter des travaux relevant de la profession, à titre lucratif ou non, soit pour leur propre compte, soit pour le compte de tiers autres qu’un
 employeur régulièrement établi, signataire de la présente convention collective de travail.
 Toute infraction à ces dispositions constitue non seulement un juste motif de résiliation au sens de l’article 337 CO, mais est en outre passible des sanctions et amendes décidées par
 la Commission paritaire prévue à l’article 6.01.
 De leur côté, les employeurs ne peuvent utiliser les services occasionnels de travailleurs qui sont au bénéfice d’un emploi régulier.
+
 Art. 5.03 Obligations des employeurs et des travailleurs
 L’employeur est tenu :
 a) de traiter le travailleur correctement, de le renseigner exactement et clairement sur les travaux à exécuter et de répartir les tâches selon la position professionnelle du
@@ -1013,7 +1022,6 @@ Principe
 La Commission paritaire professionnelle a la compétence d’infliger des amendes aux employeurs et aux travailleurs ayant transgressé leurs obligations conventionnelles.
 Montant
 Le montant de la peine est arrêté notamment selon les critères suivants :
-
 – faute commise (intention, négligence grave, négligence légère, etc.);
 – violation unique ou multiple des dispositions conventionnelles;
 – gravité de cette violation;
@@ -1021,6 +1029,7 @@ Le montant de la peine est arrêté notamment selon les critères suivants :
 – réparation totale ou partielle par le fautif avant le prononcé de la peine conventionnelle;
 – taille de l’entreprise / nombre d’ouvriers.
 Les infractions à la présente convention collective sont passibles d’une amende de 10 000 F au plus par cas. Ce montant peut être porté à 20 000 F en cas de récidive ou de violation
+
 grave des dispositions de la présente convention.
 Lorsque l’employeur n’a pas du tout ou pas totalement versé des prestations prévues par la présente convention collective, il est passible d’une amende pouvant aller jusqu’à 100% de
 la valeur des prestations dues.
@@ -1076,32 +1085,28 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.26
 
 Convention collective de travail pour le métier de monteur électricien dans le canton de Genève
 
 09.06.2006
 
+01.01.2007
+
+25.07.2007
+16.01.2008
+21.01.2009
+
+01.09.2007
+01.03.2008
+01.03.2009
+
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 3.01
-25.07.2007
-01.09.2007
-—
-2007 639
-—
-57
-1.
 2. n.t. : 3.01
-16.01.2008
-01.03.2008
-—
-A venir
-—
-61
-2.
-
-Entrée en
-vigueur
-01.01.2007
+3. n.t. : 3.01
