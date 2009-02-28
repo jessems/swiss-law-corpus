@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.500"
 title: "Einführungsgesetz zum Ausländerrecht"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/971/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/302"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ EG Ausländerrecht (EGAR)
 122.500
 
 Bbis. Massnahmen zur Integration 1)
-§ 6a 2) (Inkraftsetzung ausstehend)
+§ 6a 2)
 1
 Der Kanton kann im Rahmen der Erfüllung seiner Aufgaben für die Grundsatz
 Massnahmen zur Integration von Ausländerinnen und Ausländern finanzielle Beiträge ausrichten.
@@ -140,12 +140,12 @@ Gegen Verfügungen der Fremdenpolizei oder einer anderen vom Regie- Einsprache
 rungsrat gemäss § 3 Abs. 4 bezeichneten Behörde kann unter Vorbehalt
 von § 21 Abs. 2 und 4 sowie von § 31 bei der verfügenden Behörde
 schriftlich Einsprache erhoben werden.
-2
-Die Einsprachefrist beträgt 30 Tage ab Zustellung. 1)
 1) Eingefügt durch Gesetz vom 29. August 2006, in Kraft seit 1. November 2008
 
 (AGS 2008 S. 311).
-2) AGS 2008 S. 313 (Inkraftsetzung ausstehend)
+2) Fassung gemäss Gesetz vom 29. August 2006, in Kraft seit 1. März 2009 (AGS
+
+2009 S. 39).
 3) Eingefügt durch Gesetz vom 29. August 2006, in Kraft seit 1. November 2008
 
 (AGS 2008 S. 311).
@@ -156,9 +156,11 @@ Die Einsprachefrist beträgt 30 Tage ab Zustellung. 1)
 
 EG Ausländerrecht (EGAR)
 
+Die Einsprachefrist beträgt 30 Tage ab Zustellung. 1)
 Die Einsprache hat aufschiebende Wirkung, wenn nicht durch besondere
 Vorschrift oder aus wichtigen Gründen in den Verfügungen selbst etwas
 anderes bestimmt wird.
+2
 3
 
 Einspracheentscheid
