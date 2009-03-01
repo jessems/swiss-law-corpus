@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20090301-fr-pdf-a.pdf"
+version: "2009-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20090302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20090302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 1er mars 2009)
+du 3 octobre 2003 (Etat le 2 mars 2009)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -352,43 +352,16 @@ Art. 10
 Commissions permanentes
 
 Le conseil compte les commissions permanentes suivantes:
-1.
-
-Commission des finances (CdF);
-
-2.
-
-Commission de gestion (CdG);
-
-3.
-
-Commission de politique extérieure (CPE);
-
-4.
-
-Commission de la science, de l’éducation et de la culture (CSEC);
-
-5.
-
-Commission de la sécurité sociale et de la santé publique (CSSS);
-
-6.
-
-Commission de l’environnement, de l’aménagement du territoire et de
+1. Commission des finances (CdF);
+2. Commission de gestion (CdG);
+3. Commission de politique extérieure (CPE);
+4. Commission de la science, de l’éducation et de la culture (CSEC);
+5. Commission de la sécurité sociale et de la santé publique (CSSS);
+6. Commission de l’environnement, de l’aménagement du territoire et de
 l’énergie (CEATE);
-
-7.
-
-Commission de la politique de sécurité (CPS);
-
-8.
-
-Commission des transports et des télécommunications (CTT);
-
-9.
-
-Commission de l’économie et des redevances (CER);
-
+7. Commission de la politique de sécurité (CPS);
+8. Commission des transports et des télécommunications (CTT);
+9. Commission de l’économie et des redevances (CER);
 10. Commission des institutions politiques (CIP);
 11. Commission des affaires juridiques (CAJ);
 12. Commission des constructions publiques (CCP).
@@ -440,10 +413,9 @@ Répartition des sièges
 
 de la loi fédérale du 17 décembre 1976 sur les droits politiques4, qui s’appliquent par
 analogie:
-a.
-
-les sièges des membres des différentes commissions;
-
+a.5 l’ensemble des sièges à pourvoir au sein des commissions permanentes
+visées à l’art. 10, ch. 1 à 11;
+abis.6 les sièges à pourvoir au sein de chacune des autres commissions;
 b.
 
 les sièges qui reviennent de droit au Conseil national dans une commission
@@ -454,11 +426,7 @@ c.
 
 les sièges des présidents des commissions permanentes.
 
-2 Si, en raison de sa trop faible importance numérique, un groupe ne peut prétendre
-
-de plein droit à un siège au sein d’une commission permanente, il lui est attribué un
-nombre de sièges total proportionnel à son importance relative par rapport à
-l’ensemble des sièges à pourvoir au sein des commissions visées à l’art. 10.
+2 ...7
 3 Sauf exception, un député ne peut être membre simultanément de plus de deux des
 
 commissions visées à l’art. 10, ch. 1 à 11.
@@ -485,21 +453,32 @@ d.
 représente la commission à l’extérieur.
 
 2 Si le président est empêché, l’art. 7, al. 2 et 3, est applicable par analogie.
-3 Le président prend part aux votes de la commission. Il départage en cas d’égalité
-
-des voix.
 
 4
+5
+
+6
+7
 
 6
 
 RS 161.1
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir
+aussi les disp. trans. de cette modification, à la fin du présent texte.
+Introduite par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Abrogé par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Règlement du Conseil national
 
-Art. 17
-
 171.13
+
+3 Le président prend part aux votes de la commission. Il départage en cas d’égalité
+
+des voix.
+Art. 17
 
 Durée du mandat
 
@@ -519,6 +498,19 @@ cette commission.
 4 Si une vacance intervient en cours de mandat au sein d’une commission, le siège
 
 est repourvu pour la durée restante.
+5 Un renouvellement intégral extraordinaire des commissions pour la durée restante
+
+du mandat a lieu dans les cas suivants:
+a.
+
+la force numérique d’un groupe parlementaire s’est modifiée au point qu’il
+est surreprésenté ou sous-représenté de plus d’un membre dans une des
+commissions permanentes visées à l’art. 10;
+
+b.
+
+un nouveau groupe est constitué. 8
+
 Art. 18
 
 Remplacement
@@ -538,7 +530,18 @@ remplaçant au secrétariat de la commission.
 
 d’enquête parlementaire ne peuvent se faire remplacer, ni en commission, ni en
 sous-commission.
+
+8
+
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur au début de la session d’hiver 2011 (RO 2009 733; FF 2008 1687 2813).
+
+7
+
+171.13
 Art. 19
+
+Assemblée fédérale
 
 Rapport
 
@@ -556,13 +559,7 @@ L’exposé d’entrée en matière est limité aux points principaux de l’aff
 
 lorsqu’il n’existe aucun document officiel éclairant l’affaire concernée, ou lorsqu’il
 a été décidé que celle-ci ferait l’objet d’une procédure écrite (art. 49).
-
-7
-
-171.13
 Art. 20
-
-Assemblée fédérale
 
 Information du public
 
@@ -588,6 +585,9 @@ Examen préalable
 1 Les commissions compétentes procèdent à l’examen préalable des objets soumis à
 
 délibération au sens de l’art. 71 LParl, à l’exception:
+
+8
+
 a.
 
 des interventions déposées par les députés ou par les groupes;
@@ -608,6 +608,10 @@ e.
 
 des autres objets visés par la loi ou par le présent règlement.
 
+Règlement du Conseil national
+
+171.13
+
 2 Une intervention peut être soumise à examen préalable si la commission compé-
 
 tente ou le conseil en décident ainsi.
@@ -626,13 +630,6 @@ sion pour examen préalable, généralement au début de la session.
 2 Si l’un des conseils prend une décision qui entraîne l’attribution d’un objet à une
 
 commission, cette attribution intervient à la fin de la session.
-
-8
-
-Règlement du Conseil national
-
-171.13
-
 3 Un rapport émanant du Conseil fédéral peut être attribué à la commission compé-
 
 tente afin qu’elle liquide l’affaire elle-même. La commission peut proposer au
@@ -667,8 +664,16 @@ cours de la même session (art. 85 LParl).
 
 le bureau décide de l’opportunité de le retirer du programme de la session.
 
+9
+
+171.13
+
 Section 2
+
+Assemblée fédérale
+
 Objets soumis à délibération: examen
+
 a. Initiatives parlementaires et interventions
 Art. 25
 
@@ -686,28 +691,21 @@ de développement.
 2 Un développement séparé doit être adjoint à toute initiative parlementaire. Il est
 
 facultatif pour les motions, les postulats et les interpellations.
-
-9
-
-171.13
-Art. 27
-
-Assemblée fédérale
+Art. 279
 
 Réponse aux interventions
 
-Le destinataire d’une intervention y répond par écrit avant le début de la session
-ordinaire suivant son dépôt. Si, exceptionnellement, il ne peut y répondre dans ce
-délai, il en informe le bureau et l’auteur de l’intervention, en indiquant les raisons du
-retard.
+Si, exceptionnellement, le destinataire d’une intervention ne peut y répondre dans les
+délais, il en informe le bureau et l’auteur de l’intervention, en indiquant les raisons
+du retard.
 Art. 28
 
-Examen par le conseil
+Examen par le conseil, dispositions générales10
 
-1 Au moins deux demi-journées des deuxième et troisième semaines de session sont
-
-consacrées à l’examen préalable des initiatives parlementaires et à l’examen des
-interventions déposées par les députés ou les groupes.
+1 Lors de chaque session ordinaire, huit heures au moins sont consacrées à l’examen
+préalable des initiatives parlementaires et à l’examen des interventions parlementaires (sans les interpellations déclarées urgentes). Si, exceptionnellement, le temps
+consacré à cet examen est inférieur à huit heures lors d’une session, il est prolongé
+d’autant lors de la session suivante. 11
 2 Les interventions déposées par les députés, par les groupes et concernant un même
 sujet ou un sujet de nature analogue, sont examinées dans l’ordre de leur dépôt.
 3 Les initiatives parlementaires qui, en commission, ont été appuyées par moins d’un
@@ -717,6 +715,50 @@ cinquième des membres, sont examinées en procédure écrite (art. 49).
 
 par le Conseil fédéral, même lorsque le conseil refuse de débattre de l’interpellation
 concernée.
+
+9
+10
+11
+
+10
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+Règlement du Conseil national
+
+Art. 28a12
+
+171.13
+
+Examen des motions et des postulats par le conseil
+
+Le conseil achève l’examen des motions adoptées par le Conseil des Etats ainsi que
+des motions et des postulats déposés par une commission au plus tard à la deuxième
+session ordinaire suivant leur adoption ou la publication de l’avis du Conseil fédéral.
+Art. 28b13
+
+Examen préalable des initiatives parlementaires par le conseil
+
+1 Après qu’une initiative parlementaire déposée par un député ou un groupe a été
+
+soumise à la commission pour examen préalable, celle-ci décide dans un délai d’un
+an si elle donne suite à l’initiative ou si elle propose au conseil de ne pas y donner
+suite.
+2 Si la commission propose au conseil de donner suite à une initiative, celui-ci
+
+l’examine au plus tard à la deuxième session ordinaire suivant le dépôt de la proposition de la commission.
+3 Si le Conseil des Etats donne suite à une initiative, le conseil l’examine au plus
+
+tard à la deuxième session ordinaire suivant cette décision.
+4 Si la commission propose de ne pas donner suite à l’initiative et que l’examen de
+
+cette dernière n’est pas achevé dans un délai de deux ans suivant son dépôt, le
+conseil l’examine en procédure écrite. L’art. 46, al. 4, n’est pas applicable.
 Art. 29
 
 Cosignataires
@@ -732,34 +774,56 @@ Art. 30
 Procédure d’urgence
 
 1 Une interpellation ou une question peuvent être déclarées urgentes.
-2 La déclaration d’urgence est prononcée, pour les interpellations, par le bureau,
+2 L’urgence est déclarée:
 
-pour les questions, par le président. Si le président refuse la déclaration d’urgence, le
-bureau tranche.
+a.
+
+pour les interpellations, par le bureau, sauf décision contraire du conseil;
+
+b.
+
+pour les questions, par le président; si celui-ci la refuse, le bureau statue. 14
+
 3 Une interpellation urgente doit avoir été déposée au plus tard au début de la troi-
 
 sième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours
 de la même session.
+
+12
+
+13
+
+14
+
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp.
+trans. de cette mod. à la fin du présent texte.
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp.
+trans. de cette modification, à la fin du présent texte.
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+11
+
+171.13
+
+Assemblée fédérale
+
 4 Une question urgente doit avoir été déposée au moins une semaine avant la fin
 
 d’une session de trois semaines, et au plus tard le premier jour d’une session d’une
 semaine. Le Conseil fédéral y répond par écrit dans les trois semaines suivant son
 dépôt.
-
-10
-
-Règlement du Conseil national
-
-171.13
-
 b. Heure des questions
 Art. 31
 1 La deuxième et la troisième semaines de la session débutent par une heure des
 
 questions, de 90 minutes au plus, consacrée à l’actualité.
-2 Les questions doivent avoir été déposées par écrit avant la fin de la séance du con-
+2 Les questions doivent avoir été déposées par écrit avant la fin de la séance du
 
-seil du mercredi précédent; elles doivent être concises et ne pas comporter de développement.
+matin du mercredi précédent; elles doivent être concises et ne pas comporter de
+développement. 15
 3 Les questions sont distribuées aux députés avant le début de la séance; elles ne sont
 pas lues à la tribune.
 4 Le représentant du Conseil fédéral répond brièvement, à condition que l’auteur de
@@ -772,7 +836,6 @@ rapportant au même sujet.
 
 tes, aux questions auxquelles le temps restant n’a pas permis de répondre, et aux
 questions complémentaires nécessitant des recherches préalables.
-
 c. Déclarations
 Art. 32
 
@@ -794,13 +857,18 @@ Déclarations du Conseil fédéral
 un problème important de politique extérieure ou intérieure.
 2 Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-11
+15
+
+12
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+Règlement du Conseil national
 
 171.13
 
-Assemblée fédérale
-
-d.5 Programme de la législature
+d.16 Programme de la législature
 Art. 33a
 
 Avis des groupes
@@ -835,32 +903,51 @@ par article) doit faire l’objet d’un débat organisé, conformément à l’
 gée de l’examen préalable commence l’examen du projet d’arrêté.
 3 Chacun des groupes dispose d’un temps de parole d’au moins dix minutes.
 
-e.6 Rapport de gestion du Conseil fédéral
+e.17 Rapport de gestion du Conseil fédéral
 Art. 33cbis
 En règle générale, les membres du Conseil fédéral et le chancelier de la Confédération défendent devant le Conseil national la partie du rapport de gestion du Conseil
 fédéral relative à leur département ou à la Chancellerie.
 
-5
-6
-
-12
+16
+17
 
 Introduite par le ch. I de l’A du 22 juin 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 3773 5231; FF 2006 1803 1825).
-Introduite par le ch. I de l’A du 19 déc. 2008 (Rapport de gestion du Conseil fédéral),
-en vigueur depuis le 1er mars 2009 (RO 2009 699; FF 2008 985 995).
+Introduite par le ch. I de l’A du 19 déc. 2008 (Rapport de gestion du Conseil fédéral), en
+vigueur depuis le 1er mars 2009 (RO 2009 699; FF 2008 985 995).
 
-Règlement du Conseil national
+13
+
+171.13
+
+Assemblée fédérale
 
 Section 3
 
 Organisation des séances du conseil
 
+Art. 33d18
+
+Sessions
+
+1 Sauf exception, le conseil se réunit:
+
+a.
+
+les mêmes jours que le Conseil des Etats lors des quatre sessions ordinaires
+de trois semaines de l’Assemblée fédérale;
+
+b.
+
+chaque année en session spéciale d’une durée maximale d’une semaine, à
+condition qu’un nombre suffisant d’objets soient prêts à être examinés.
+
+2 L’organisation de sessions extraordinaires est réservée (art. 2 de la loi du 13 déc.
+
+2002 sur le Parlement19).
 Art. 34
 
 Horaire des séances
-
-171.13
 
 1 Sauf exception, le conseil siège:
 
@@ -912,7 +999,21 @@ autre précision sous un titre générique.
 4 Le président peut modifier l’ordre du jour en cours de séance, notamment pour
 
 permettre l’élimination de divergences, ou l’examen d’objets ajournés ou le traitement d’interventions.
+
+18
+19
+
+14
+
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+RS 171.10
+
+Règlement du Conseil national
+
 Art. 36
+
+171.13
 
 Procès-verbal
 
@@ -934,12 +1035,6 @@ les propositions déposées;
 d.
 
 le résultat des votes et des élections;
-
-13
-
-171.13
-
-Assemblée fédérale
 
 e.
 
@@ -973,7 +1068,7 @@ a.
 
 avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur
 une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution7;
+députés, conformément à l’art. 159, al. 3, de la Constitution20;
 
 b.
 
@@ -999,8 +1094,16 @@ qui troublent par leur comportement les délibérations du conseil.
 
 ciplinaire au sens de l’art. 13, al. 1, LParl.
 3 Si la personne concernée fait recours, le conseil tranche sans discussion.
+20
 
+RS 101
+
+15
+
+171.13
 Art. 40
+
+Assemblée fédérale
 
 Députés absents
 
@@ -1009,14 +1112,6 @@ Députés absents
 
 rale, si possible avant la séance.
 
-7
-
-14
-
-RS 101
-
-Règlement du Conseil national
-
 Section 4
 
 Délibérations du conseil
@@ -1024,8 +1119,6 @@ Délibérations du conseil
 Art. 41
 
 Demande et attribution de parole
-
-171.13
 
 1 Nul ne peut prendre la parole s’il n’y a pas été invité par le président.
 2 Quiconque souhaite prendre la parole en fait la demande par écrit au président.
@@ -1067,7 +1160,14 @@ diatement.
 3 Tout groupe peut faire une brève déclaration avant le vote final, afin de défendre sa
 
 position.
+
+16
+
+Règlement du Conseil national
+
 Art. 44
+
+171.13
 
 Temps de parole
 
@@ -1088,12 +1188,6 @@ c.
 d.
 
 5 minutes pour chacun des autres orateurs.
-
-15
-
-171.13
-
-Assemblée fédérale
 
 2 Dans les autres débats, le temps de parole est de 5 minutes pour les porte-parole
 
@@ -1129,6 +1223,8 @@ II:
 débat organisé
 
 III: débat réduit
+IIIa:21 débat de groupe
+IIIb:22 débat de groupe réduit
 IV: bref débat
 V: procédure écrite
 2 Lorsqu’il arrête le programme de la session, le bureau décide également des caté-
@@ -1138,6 +1234,20 @@ gories dans lesquelles classer les objets qui seront soumis à délibération.
 
 s’exprimer sur tout objet soumis à délibération, quelle que soit la catégorie dans
 laquelle il a été classé.
+21
+22
+
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+17
+
+171.13
+
+Assemblée fédérale
+
 4 Les auteurs d’une initiative parlementaire, d’une motion ou d’un postulat peuvent
 
 développer oralement leur intervention, quelle que soit la catégorie dans laquelle elle
@@ -1160,13 +1270,6 @@ l’examen d’une interpellation ou d’un rapport.
 3 Le président répartit équitablement le temps de parole entre les rapporteurs des
 
 commissions, les représentants du Conseil fédéral et les groupes.
-
-16
-
-Règlement du Conseil national
-
-171.13
-
 4 Les groupes indiquent suffisamment tôt comment ils entendent répartir entre leurs
 
 membres le temps de parole qui leur a été attribué.
@@ -1175,14 +1278,17 @@ membres le temps de parole qui leur a été attribué.
 à aucun groupe.
 Art. 48
 
-Débat réduit et bref débat
+Débat de groupe et bref débat23
 
-1 En débat réduit, seuls ont droit à la parole les porte-parole des groupes et les dépu-
+1 En débat de groupe, seuls ont droit à la parole les porte-parole des groupes et les
 
-tés ayant déposé une proposition.
-2 En bref débat, seuls ont droit à la parole les porte-parole des minorités de commis-
-
-sion.
+députés ayant déposé une proposition. En débat de groupe réduit, les temps de parole
+applicables au débat d’entrée en matière en vertu de l’art. 44 sont divisés par deux,
+sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d. 24
+2 En bref débat, seuls ont droit à la parole les porte-parole des minorités de commission.
+2bis Lors d’un bref débat traitant de motions ou de postulats déposés par un député ou
+un groupe, le premier député qui a proposé le rejet de l’intervention a droit à la
+parole. 25
 3 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
 Art. 49
@@ -1192,7 +1298,24 @@ Procédure écrite
 1 Il n’y a pas de droit à la parole en procédure écrite.
 2 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
+23
+24
+25
+
+18
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+Règlement du Conseil national
+
 Art. 50
+
+171.13
 
 Propositions
 
@@ -1219,19 +1342,13 @@ Art. 51
 Motion d’ordre
 
 1 Lorsqu’une motion d’ordre est déposée, le conseil l’examine sur-le-champ.
-2 Lorsqu’une proposition de renvoi est déposée, le conseil se prononce sans discus-
+2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-sion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de développer brièvement.
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de développer brièvement. 26
 3 Lorsque le conseil approuve une proposition de réexamen, il examine ultérieure-
 
 ment l’article ou le chapitre concerné.
-
-17
-
-171.13
 Art. 52
-
-Assemblée fédérale
 
 Clôture de la discussion
 
@@ -1250,7 +1367,18 @@ Seconde lecture
 
 Tout projet de modification du présent règlement fait l’objet de deux lectures, sauf si
 la modification concernée est de portée mineure. Après vérification par la Commission de rédaction, le texte fait l’objet d’un vote final.
+
+26
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+19
+
+171.13
 Art. 54
+
+Assemblée fédérale
 
 Mise au net du texte
 
@@ -1287,48 +1415,36 @@ Publication des données relatives aux votes
 que scrutin. Les suffrages des députés et le résultat du vote sont affichés sur des
 panneaux électroniques.
 2 Le président communique le résultat du vote.
-
-18
-
-Règlement du Conseil national
-
-171.13
-
-3 Le résultat du vote est publié sous la forme d’une liste nominative:
-
-a.
-
-lorsqu’il s’agit d’un vote sur l’ensemble;
-
-b.
-
-lorsqu’il s’agit d’un vote final;
-
-c.
-
-lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
-l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution8;
-
-d.
-
-lorsque 30 députés au moins en font la demande.
-
+3 Le résultat du vote est publié sous la forme d’une liste nominative. 27
 4 Pour chacun des députés, il sera indiqué sur la liste nominative s’il a voté oui ou
 
 non, s’il s’est abstenu ou s’il n’a pas participé au vote. Si un député est empêché en
 raison d’un mandat qui lui a été confié par une délégation permanente au sens de
 l’art. 60 LParl, ce motif sera indiqué sur la liste précitée.
-5 Les autres résultats de vote sont publiés sous la forme d’une liste nominative
+5 ...28
 
-accessible au public.
 Art. 58
 
 Exceptions à l’utilisation du système de vote électronique
 
 Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe
 en panne, le vote a lieu par assis et levé, ou à l’appel nominal.
+
+27
+28
+
+20
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Abrogé par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
+avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+Règlement du Conseil national
+
 Art. 59
+
+171.13
 
 Vote par assis et levé
 
@@ -1349,7 +1465,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution9.
+la Constitution29.
 
 Art. 60
 
@@ -1363,19 +1479,6 @@ le résultat du vote est publié selon les modalités prévues à l’art. 57.
 
 bétique et de leur place par «oui», «non» ou «abstention» à la question posée par le
 président.
-
-8
-9
-
-RS 101
-RS 101
-
-19
-
-171.13
-
-Assemblée fédérale
-
 3 Après chaque réponse, le secrétaire général de l’Assemblée fédérale indique le
 
 total des voix que réunit la dernière opinion exprimée.
@@ -1392,6 +1495,9 @@ Accès à la salle du conseil et aux salles adjacentes
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes (anti-
 
 chambres et salles des pas perdus) est réservé:
+
+29
+
 a.
 
 aux membres des conseils;
@@ -1418,6 +1524,13 @@ f.
 
 aux photographes et aux cadreurs qui sont porteurs d’un laissez-passer établi
 par les Services du Parlement.
+RS 101
+
+21
+
+171.13
+
+Assemblée fédérale
 
 2 Ont également accès aux salles adjacentes pendant les sessions les journalistes
 
@@ -1443,13 +1556,6 @@ Comportement des personnes non membres du conseil
 d’approbation ou de désapprobation. Les prises de vues et les prises de son sont
 soumises à l’autorisation des Services du Parlement.
 2 Le président fait sortir de la salle du conseil toute personne non autorisée.
-
-20
-
-Règlement du Conseil national
-
-171.13
-
 3 Il fait évacuer de la salle du conseil toute personne autorisée non membre du con-
 
 seil, et des tribunes tout visiteur, qui, malgré un avertissement, persiste à se conduire
@@ -1466,24 +1572,36 @@ Art. 63
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil national du 22 juin 199010 est abrogé.
+Le règlement du Conseil national du 22 juin 199030 est abrogé.
 Art. 64
 
 Dispositions transitoires relatives à la vérification des pouvoirs
 
 1 Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa ver-
 
-sion du 12 mars 200011, le conseil, sur proposition du bureau provisoire, se prononce
+sion du 12 mars 200031, le conseil, sur proposition du bureau provisoire, se prononce
 sur les recours déposés contre une décision prise par un gouvernement cantonal
 portant sur la validité de l’élection d’un député.
 2 Le conseil se prononce:
 
 a.
 
+30
+31
+
+22
+
 sur proposition du bureau provisoire, et avant qu’il n’ait constaté sa constitution: sur les recours déposés contre l’élection d’un député dans le cadre du
 renouvellement intégral;
+[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
+1999 161 2612]
+RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
+
+Règlement du Conseil national
 
 b.
+
+171.13
 
 sur proposition du bureau, et avant l’assermentation du député concerné: sur
 les recours déposés contre l’élection d’un député en cours de législature.
@@ -1498,17 +1616,23 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-10
-11
+Dispositions transitoires de la modification du 3 octobre 200832
+1. Disposition transitoire concernant l’art. 15
+Tout groupe ayant droit à des sièges supplémentaires au sein des commissions en
+vertu de l’art. 15, al. 1, let. a, se les voit attribuer à l’entrée en vigueur de la présente
+modification pour la durée restante du mandat.
+2. Disposition transitoire concernant les art. 28a et 28b
+Les art. 28a et 28b s’appliquent aux initiatives parlementaires, motions et postulats
+qui n’ont pas encore été déposés au moment de l’entrée en vigueur de la modification du 3 octobre 2008.
 
-[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
-1999 161 2612]
-RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
+32
 
-21
+RO 2009 733
+
+23
 
 171.13
 
-22
+24
 
 Assemblée fédérale
