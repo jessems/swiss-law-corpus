@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accordo europeo del 5 marzo 1996 concernente le persone partecipanti alle procedure davanti alla Corte europea dei diritti dell'uomo"
 lang: "it"
-version: "2005-04-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20050413/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20050413-it-pdf-a.pdf"
+version: "2009-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20090303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20090303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,13 @@ Concluso a Strasburgo il 5 marzo 1996
 Firmato dalla Svizzera il 27 agosto 1998 2
 Entrato in vigore per la Svizzera il 1° gennaio 1999
 
-(Stato 3 maggio 2005)
+(Stato 3 marzo 2009)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari del presente Accordo,
 vista la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali3, firmata a Roma il 4 novembre 1950 (chiamata in seguito «la Convenzione»);
 visto l’Accordo europeo concernente le persone partecipanti alle procedure penali
-davanti alla Commissione e alla Corte europee dei diritti dell’uomo4, firmata a Londra
-il 6 maggio 1969;
+davanti alla Commissione e alla Corte europee dei diritti dell’uomo4, firmata a Londra il 6 maggio 1969;
 visto il Protocollo n. 11 alla Convenzione, che ristruttura il meccanismo di controllo
 istituito dalla Convenzione5, firmato a Strasburgo l’11 maggio 1994 (chiamato in
 seguito «Protocollo n. 11 alla Convenzione»), che istituisce una nuova Corte permanente europea dei diritti dell’uomo (chiamata in seguito «la Corte») in sostituzione
@@ -42,11 +41,10 @@ Art. 1
 (a) ogni persona che partecipa alla procedura davanti alla Corte, sia in quanto
 parte, sia come rappresentante o consulente di una parte;
 (b) i testimoni, i periti chiamati dalla Corte, e le altre persone invitate dal Presidente della Corte a partecipare alla procedura.
-
 RU 2000 1664
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Senza riserva di ratifica.
 3
@@ -63,14 +61,13 @@ RS 0.101.09
 Diritto dell'uomo e libertà fondamentali
 
 2. Per l’applicazione del presente Accordo, la parola «Corte» designa i comitati, le
-camere, il collegio della Grande Camera, la Grande Camera e i giudici. L’espressione
-«partecipare alla procedura» designa inoltre ogni comunicazione preliminare relativa
-all’introduzione di un’istanza diretta contro uno Stato parte alla Convenzione.
+camere, il collegio della Grande Camera, la Grande Camera e i giudici. L’espressione «partecipare alla procedura» designa inoltre ogni comunicazione preliminare
+relativa all’introduzione di un’istanza diretta contro uno Stato parte alla Convenzione.
 3. Nel caso in cui, nel corso dell’esercizio da parte del Comitato dei Ministri delle
 funzioni che gli sono devolute in applicazione dell’articolo 46, paragrafo 2, della
 Convenzione, una persona designata nel primo paragrafo del presente articolo sia
-chiamata a comparire davanti al Comitato o a sottoporgli delle dichiarazioni scritte, le
-disposizioni del presente Accordo si applicheranno ugualmente a questa persona.
+chiamata a comparire davanti al Comitato o a sottoporgli delle dichiarazioni scritte,
+le disposizioni del presente Accordo si applicheranno ugualmente a questa persona.
 Art. 2
 1. Le persone designate nel primo paragrafo dell’articolo 1 del presente Accordo
 godono dell’immunità di giurisdizione per quel che concerne le loro dichiarazioni
@@ -78,8 +75,7 @@ orali o scritte alla Corte e i documenti che queste persone sottomettono alla Co
 2. Questa immunità non si applica alla comunicazione al di fuori della Corte delle
 dichiarazioni fatte o di documenti prodotti davanti alla Corte.
 Art. 3
-1. Le Parti contraenti rispettano il diritto delle persone designate nel primo paragrafo
-dell’articolo 1 del presente Accordo di corrispondere liberamente con la Corte.
+1. Le Parti contraenti rispettano il diritto delle persone designate nel primo paragrafo dell’articolo 1 del presente Accordo di corrispondere liberamente con la Corte.
 2. Per quel che concerne le persone detenute, l’esercizio di questo diritto implica in
 particolare quanto segue:
 (a) la loro corrispondenza deve essere trasmessa e consegnata loro senza indugi
@@ -93,62 +89,47 @@ patrocinare davanti ai tribunali del Paese dove esse sono detenute e di intratte
 un’autorità pubblica, salvo che si tratti di un’ingerenza prevista dalla legge e che
 costituisce una misura necessaria, in una società democratica, alla sicurezza nazionale, alla ricerca e all’incriminazione di un delitto o alla protezione della salute.
 Art. 4
-1. (a)
-
-Le Parti contraenti s’impegnano a non impedire alle persone designate nel
+1. (a) Le Parti contraenti s’impegnano a non impedire alle persone designate nel
 primo paragrafo dell’articolo 1 del presente Accordo di circolare e viaggiare
 liberamente per assistere alla procedura davanti alla Corte e di ritornarne.
-
-(b) Nessun’altra restrizione può essere imposta a tali movimenti e spostamenti se
-non quelle, previste dalla legge, costituenti misure necessarie, in una società
-democratica, alla sicurezza nazionale, alla sicurezza pubblica, al man2
+(b) Nessun’altra restrizione può essere imposta a tali movimenti e spostamenti
+se non quelle, previste dalla legge, costituenti misure necessarie, in una so2
 
 Persone partecipanti alle procedure davanti alla Corte europea
-dei diritti dell'uomo - Acc. europeo
+dei diritti dell'uomo. Acc. europeo
 
 0.101.3
 
-tenimento dell’ordine pubblico, alla prevenzione dei delitti, alla protezione
+cietà democratica, alla sicurezza nazionale, alla sicurezza pubblica, al mantenimento dell’ordine pubblico, alla prevenzione dei delitti, alla protezione
 della salute o della morale, o alla protezione dei diritti e delle libertà altrui.
-2. (a)
-
-Nei Paesi di transito e nel Paese dove si svolge la procedura, queste persone
+2. (a) Nei Paesi di transito e nel Paese dove si svolge la procedura, queste persone
 non possono essere né perseguite, né detenute, né sottoposte ad alcuna altra
 restrizione della libertà personale, per fatti o condanne anteriori all’inizio del
 viaggio.
-
 (b) Ogni Parte contraente può, al momento della firma, della ratifica, dell’accettazione o dell’approvazione del presente Accordo, dichiarare che le disposizioni di questo paragrafo non si applicheranno ai propri cittadini. Una tale
 dichiarazione può essere ritirata in ogni momento mediante notificazione al
 Segretario generale del Consiglio d’Europa.
-3. Le Parti contraenti s’impegnano a lasciar rientrare queste persone sul loro territorio
-allorché le stesse vi hanno iniziato il viaggio.
+3. Le Parti contraenti s’impegnano a lasciar rientrare queste persone sul loro territorio allorché le stesse vi hanno iniziato il viaggio.
 4. Le disposizioni dei paragrafi 1 e 2 del presente articolo cessano d’essere applicate
-quando la persona interessata ha avuto la possibilità, durante quindici giorni consecutivi dopo che la sua presenza non era più richiesta dalla Corte, di rientrare nel Paese
-dal quale era iniziato il suo viaggio.
-5. In caso di conflitto tra i doveri risultanti per una Parte contraente dal paragrafo 2 del
-presente articolo e i doveri risultanti da una convenzione del Consiglio d’Europa o da
-un trattato d’estradizione o da altro trattato relativo all’assistenza giudiziaria in
+quando la persona interessata ha avuto la possibilità, durante quindici giorni consecutivi dopo che la sua presenza non era più richiesta dalla Corte, di rientrare nel
+Paese dal quale era iniziato il suo viaggio.
+5. In caso di conflitto tra i doveri risultanti per una Parte contraente dal paragrafo 2
+del presente articolo e i doveri risultanti da una convenzione del Consiglio d’Europa
+o da un trattato d’estradizione o da altro trattato relativo all’assistenza giudiziaria in
 materia penale concluso con altre Parti contraenti, le disposizioni del paragrafo 2 del
 presente articolo sono poziori.
 Art. 5
-1. Le immunità e facilitazioni sono accordate alle persone designate nel primo paragrafo dell’articolo 1 del presente Accordo unicamente per assicurare loro la libertà di
-parola e l’indipendenza necessarie al compimento delle funzioni, dei compiti o
+1. Le immunità e facilitazioni sono accordate alle persone designate nel primo paragrafo dell’articolo 1 del presente Accordo unicamente per assicurare loro la libertà
+di parola e l’indipendenza necessarie al compimento delle funzioni, dei compiti o
 doveri, o all’esercizio dei loro diritti davanti alla Corte.
-2. (a)
-
-Soltanto la Corte ha facoltà di decidere che l’immunità prevista al primo
-paragrafo dell’articolo 2 del presente Accordo sia levata totalmente o
-parzialmente; essa non ha soltanto il diritto ma il dovere di levare l’immunità
-in tutti quei casi dove, a suo parere, la stessa impedisca di far giustizia o possa
+2. (a) Soltanto la Corte ha facoltà di decidere che l’immunità prevista al primo
+paragrafo dell’articolo 2 del presente Accordo sia levata totalmente o parzialmente; essa non ha soltanto il diritto ma il dovere di levare l’immunità in
+tutti quei casi dove, a suo parere, la stessa impedisca di far giustizia o possa
 essere levata senza nuocere allo scopo per cui è concessa.
-
-(b) L’immunità può essere levata dalla Corte sia d’ufficio, sia su richiesta di ogni
-Parte contraente o di qualsiasi persona interessata.
+(b) L’immunità può essere levata dalla Corte sia d’ufficio, sia su richiesta di ogni Parte contraente o di qualsiasi persona interessata.
 (c) Le decisioni che pronunciano o rifiutano la levata dell’immunità sono motivate.
-3. Se una Parte contraente attesta che la levata dell’immunità prevista al primo paragrafo dell’articolo 2 del presente Accordo è necessaria per perseguire un delitto contro
-la sicurezza nazionale, la Corte deve levare l’immunità nella misura specificata
-nell’attestazione.
-
+3. Se una Parte contraente attesta che la levata dell’immunità prevista al primo paragrafo dell’articolo 2 del presente Accordo è necessaria per perseguire un delitto
+contro la sicurezza nazionale, la Corte deve levare l’immunità nella misura specificata nell’attestazione.
 3
 
 0.101.3
@@ -174,25 +155,22 @@ scadere di un periodo di un mese dopo la data alla quale dieci Stati membri del 
 conformemente alle disposizioni dell’articolo 7, se a questa data il Protocollo n. 11
 alla Convenzione è entrato in vigore, o alla data di entrata in vigore del Protocollo
 n. 11 alla Convenzione in caso contrario.
-2. Per ogni Stato membro che esprimerà in seguito il suo consenso a essere vincolato
-dall’Accordo, esso entrerà in vigore il primo giorno del mese successivo allo scadere
-di un periodo di un mese dopo la data della firma o del deposito dello strumento di
-ratifica, accettazione o approvazione.
+2. Per ogni Stato membro che esprimerà in seguito il suo consenso a essere vincolato dall’Accordo, esso entrerà in vigore il primo giorno del mese successivo allo
+scadere di un periodo di un mese dopo la data della firma o del deposito dello strumento di ratifica, accettazione o approvazione.
 Art. 9
 1. Ogni Stato contraente può, al momento del deposito del proprio strumento di
 ratifica, accettazione o approvazione, o a qualsiasi altro momento successivo, estendere l’applicazione del presente Accordo, mediante dichiarazione al Segretario generale del Consiglio d’Europa, a ogni altro territorio designato nella dichiarazione e di
 cui assicura le relazioni internazionali o per il quale è competente a stipulare.
 2. Il presente Accordo entrerà in vigore per ogni territorio designato in virtù del
-paragrafo precedente il primo giorno del mese successivo allo scadere di un periodo di
-un mese dopo la data di ricevuta della dichiarazione da parte del Segretario generale.
+paragrafo precedente il primo giorno del mese successivo allo scadere di un periodo
+di un mese dopo la data di ricevuta della dichiarazione da parte del Segretario generale.
 3. Ogni dichiarazione in virtù del primo paragrafo potrà essere ritirata, per quel che
 concerne ogni territorio designato in questa dichiarazione, alle condizioni previste
 all’articolo 10 del presente Accordo.
-
 4
 
 Persone partecipanti alle procedure davanti alla Corte europea
-dei diritti dell'uomo - Acc. europeo
+dei diritti dell'uomo. Acc. europeo
 
 0.101.3
 
@@ -212,12 +190,9 @@ Il Segretario generale del Consiglio d’Europa notificherà agli Stati membri d
 (c) ogni data d’entrata in vigore del presente Accordo, conformemente alle
 disposizioni degli articoli 8 e 9;
 (d) ogni altro atto, notifica o comunicazione relativi al presente Accordo.
-In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il
-presente Accordo.
-Fatto a Strasburgo, il 5 marzo 1996, nelle lingue francese e inglese, i due testi facenti
-ugualmente fede, in un solo esemplare che sarà depositato all’archivio del Consiglio
-d’Europa. Il Segretario generale del Consiglio d’Europa comunicherà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
-
+In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il presente Accordo.
+Fatto a Strasburgo, il 5 marzo 1996, nelle lingue francese e inglese, i due testi facenti ugualmente fede, in un solo esemplare che sarà depositato all’archivio del
+Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa comunicherà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
 (Seguono le firme)
 
 5
@@ -226,7 +201,7 @@ d’Europa. Il Segretario generale del Consiglio d’Europa comunicherà copia c
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d'applicazione il 13 aprile 2005
+Campo d'applicazione il 3 marzo 20096
 Stati partecipanti
 
 Ratifica
@@ -238,6 +213,7 @@ Andorra
 Austria
 Belgio
 Bulgaria*
+Ceca, Repubblica*
 Cipro
 Croazia*
 Danimarca
@@ -249,17 +225,18 @@ Grecia*
 Irlanda
 Islanda
 Italia*
+Lettonia*
 Liechtenstein*
 Lituania
 Lussemburgo
 Moldova*
+Monaco*
 Norvegia
-Paesi Bassi*
+Paesi Bassi* a
 Antille olandesi
 Aruba
 Regno Unito
 Isola di Man
-Repubblica Ceca*
 Romania
 Slovacchia*
 Slovenia
@@ -267,14 +244,13 @@ Spagna*
 Svezia
 Svizzera*
 Turchia*
-Ucraina
-Ungheria*
 
 26 febbraio
 24 novembre
 10 gennaio
 29 giugno
 31 maggio
+24 giugno
 9 febbraio
 2 dicembre
 28 agosto
@@ -286,17 +262,18 @@ Ungheria*
 7 maggio
 4 novembre
 6 marzo
+27 luglio
 21 gennaio
 18 febbraio
 12 marzo
 8 novembre
+19 marzo
 12 dicembre
 21 gennaio
 21 gennaio
 21 gennaio
 9 novembre
 2 ottobre
-24 giugno
 9 aprile
 21 maggio
 29 novembre
@@ -304,8 +281,10 @@ Ungheria*
 30 settembre
 27 agosto
 6 ottobre
-4 novembre
-1° aprile
+
+6
+
+6
 
 Entrata in vigore
 
@@ -314,6 +293,7 @@ Entrata in vigore
 2001
 2000
 2001
+1998
 2000
 1999
 1998
@@ -325,17 +305,18 @@ Entrata in vigore
 1999
 1998
 1998
+2006
 1999 F
 2003
 1999
 2001
+2007
 2001 F
 1997
 1997
 1997
 2001
 2003
-1998
 1999
 2003
 2001
@@ -343,8 +324,6 @@ Entrata in vigore
 1998
 1998 F
 2004
-2004
-1998
 
 1° aprile
 2003
@@ -355,6 +334,7 @@ Entrata in vigore
 2000
 1° luglio
 2001
+1° gennaio 1999
 1° aprile
 2000
 1° febbraio 2000
@@ -370,6 +350,7 @@ Entrata in vigore
 1999
 1° gennaio 1999
 1° gennaio 1999
+1° settembre 2006
 1° marzo
 1999
 1° aprile
@@ -377,13 +358,14 @@ Entrata in vigore
 1° maggio
 1999
 1° gennaio 2002
+1° maggio
+2007
 1° febbraio 2002
 1° gennaio 1999
 1° gennaio 1999
 1° gennaio 1999
 1° gennaio 2002
 1° novembre 2003
-1° gennaio 1999
 1° giugno
 1999
 1° luglio
@@ -394,32 +376,51 @@ Entrata in vigore
 1° gennaio 1999
 1° gennaio 1999
 1° dicembre 2004
-1° gennaio 2005
-1° gennaio 1999
 
-* Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese possono essere consultati sul sito internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-
-6
-
-Persone partecipanti alle procedure davanti alla Corte europea
-dei diritti dell'uomo - Acc. europeo
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.101.3
 
+Persone partecipanti alle procedure davanti alla Corte europea
+dei diritti dell'uomo. Acc. europeo
+
+Stati partecipanti
+
+Ratifica
+Firmato senza riserva
+di ratificazione (F)
+
+Ucraina
+Ungheria*
+
+4 novembre
+1° aprile
+
+Entrata in vigore
+
+2004
+1998
+
+1° gennaio
+1° gennaio
+
+2005
+1999
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultare sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
+
 Riserve e dichiarazioni
 Svizzera
-A causa di un errore di trasmissione, la firma dell’Accordo non ha potuto essere
-corredata della dichiarazione seguente del Consiglio federale svizzero, di cui si
-sarebbe dovuto tenere conto nel processo verbale di firma:
-«Le disposizioni del paragrafo 2 lettera a dell’articolo 4 dell’Accordo non si applicano
-ai cittadini svizzeri sottoposti a un procedimento penale o condannati in Svizzera per
-un crimine grave contro lo Stato, la difesa nazionale o il potenziale militare del
-Paese.»
+A causa di un errore di trasmissione, la firma dell’Accordo non ha potuto essere corredata della dichiarazione seguente del Consiglio federale svizzero, di cui si sarebbe
+dovuto tenere conto nel processo verbale di firma:
+«Le disposizioni del paragrafo 2 lettera a dell’articolo 4 dell’Accordo non si applicano ai cittadini svizzeri sottoposti a un procedimento penale o condannati in Svizzera per un crimine grave contro lo Stato, la difesa nazionale o il potenziale militare
+del Paese.»
 
 7
 

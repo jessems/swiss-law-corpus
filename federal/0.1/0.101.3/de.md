@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Europäisches Übereinkommen vom 5. März 1996 über Personen, welche an Verfahren vor dem europäischen Gerichtshof für Menschenrechte teilnehmen"
 lang: "de"
-version: "2005-04-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20050413/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20050413-de-pdf-a.pdf"
+version: "2009-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20090303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20090303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Strassburg am 5. März 1996
 Von der Schweiz unterzeichnet am 27. August 19982
 In Kraft getreten für die Schweiz am 1. Januar 1999
 
-(Stand am 3. Mai 2005)
+(Stand am 3. März 2009)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Übereinkommen unterzeichnen,
@@ -39,10 +39,7 @@ Europäische Übereinkommen über die an Verfahren vor dem Europäischen Gericht
 Übereinkommen» bezeichnet), bestimmte Immunitäten und Erleichterungen gewährt
 werden,
 haben Folgendes vereinbart:
-Art. 1
-(1) Dieses Übereinkommen findet auf die folgenden Personen Anwendung:
-(a) alle Personen, die als Partei oder als Vertreter oder Berater einer Partei an
-einem Verfahren vor dem Gerichtshof teilnehmen;
+
 AS 2000 1664
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -62,6 +59,10 @@ SR 0.101.09
 
 Menschenrechte und Grundfreiheiten
 
+Art. 1
+(1) Dieses Übereinkommen findet auf die folgenden Personen Anwendung:
+(a) alle Personen, die als Partei oder als Vertreter oder Berater einer Partei an
+einem Verfahren vor dem Gerichtshof teilnehmen;
 (b) Zeugen und Sachverständige, die auf Vorladung des Gerichtshofs am Verfahren teilnehmen, und andere Personen, denen der Präsident des Gerichtshofs Gelegenheit gibt, am Verfahren teilzunehmen.
 (2) Für die Anwendung dieses Übereinkommen bezeichnet der Begriff «Gerichtshof» die Ausschüsse, die Kammern, einen Ausschuss der Grossen Kammer, die
 Grosse Kammer und die Richter. Der Begriff «am Verfahren teilnehmen» umfasst
@@ -74,13 +75,17 @@ Art. 2
 (1) Die in Artikel 1 Absatz 1 genannten Personen geniessen Immunität von der
 Gerichtsbarkeit in Bezug auf ihre mündlichen oder schriftlichen Äusserungen gegenüber dem Gerichtshof sowie in Bezug auf Urkunden oder andere Beweismittel,
 die sie dem Gerichtshof vorlegen.
-(2) Diese Immunität besteht nicht, wenn sie von Äusserungen gegenüber dem Gerichtshof oder von Urkunden oder Beweismitteln, die ihm vorgelegt worden sind,
+(2) Diese Immunität besteht nicht, wenn sie von Äusserungen gegenüber dem
+Gerichtshof oder von Urkunden oder Beweismitteln, die ihm vorgelegt worden sind,
 ausserhalb des Gerichtshofs Kenntnis geben.
 Art. 3
 (1) Die Vertragsparteien erkennen das Recht der in Artikel 1 Absatz 1 genannten
 Personen auf ungehinderten schriftlichen Verkehr mit dem Gerichtshof an.
 (2) Für Personen, denen die Freiheit entzogen ist, gehört zur Ausübung dieses
 Rechts insbesondere, dass
+
+2
+
 a)
 
 ihre Korrespondenz ohne ungebührliche Verzögerung und ohne Änderung
@@ -99,17 +104,14 @@ des Staates auftreten kann, in dem ihnen die Freiheit entzogen ist, schriftlich
 zu verkehren und sich mit ihm zu beraten, ohne dass eine andere Person
 mithört.
 
-(3) Bei der Anwendung der Absätze 1 und 2 ist ein Eingriff einer Behörde nur statthaft, soweit er gesetzlich vorgesehen und in einer demokratischen Gesellschaft im
-Interesse der nationalen Sicherheit, zur Aufdeckung und Verfolgung von Straftaten
-oder zum Schutz der Gesundheit notwendig ist.
-
-2
-
 Personen, welche an Verfahren vor dem europäischen Gerichtshof
 für Menschenrechte teilnehmen - Europäisches Übereinkommen
 
 0.101.3
 
+(3) Bei der Anwendung der Absätze 1 und 2 ist ein Eingriff einer Behörde nur statthaft, soweit er gesetzlich vorgesehen und in einer demokratischen Gesellschaft im
+Interesse der nationalen Sicherheit, zur Aufdeckung und Verfolgung von Straftaten
+oder zum Schutz der Gesundheit notwendig ist.
 Art. 4
 (1) a) Die Vertragsparteien verpflichten sich, die in Artikel 1 Absatz 1 dieses
 Übereinkommens genannten Personen nicht zu hindern, sich frei zu bewegen und zu reisen, um am Verfahren vor dem Gerichtshof teilzunehmen und
@@ -136,24 +138,23 @@ Hoheitsgebiet angetreten hat, die Rückkehr in dieses Gebiet zu gestatten.
 (4) Die Absätze 1 und 2 werden nicht mehr angewendet, wenn die betreffende Person, nachdem ihre Anwesenheit vom Gerichtshof nicht mehr für notwendig gehalten
 wurde, fünfzehn aufeinanderfolgende Tage lang die Möglichkeit hatte, in das Land
 zurückzukehren, in dem sie ihre Reise begonnen hatte.
-(5) Bei einer Kollision zwischen Verpflichtungen einer Vertragspartei nach Absatz 2
-und Verpflichtungen, die sich für sie aus einem Übereinkommen des Europarats
-oder aus einem Auslieferungs- oder sonstigen Rechtshilfevertrag in Strafsachen mit
-anderen Vertragsparteien ergeben, geht Absatz 2 vor.
+(5) Bei einer Kollision zwischen Verpflichtungen einer Vertragspartei nach Absatz 2 und Verpflichtungen, die sich für sie aus einem Übereinkommen des Europarats oder aus einem Auslieferungs- oder sonstigen Rechtshilfevertrag in Strafsachen
+mit anderen Vertragsparteien ergeben, geht Absatz 2 vor.
 Art. 5
 (1) Immunitäten und Erleichterungen werden den in Artikel 1 Absatz 1 dieses Übereinkommens genannten Personen nur gewährt, um ihnen die Redefreiheit und Unabhängigkeit zu sichern, die für die Wahrnehmung ihrer Funktionen, Aufgaben und
 Pflichten oder für die Ausübung ihrer Rechte gegenüber dem Gerichtshof erforderlich sind.
-(2) a) Nur der Gerichtshof ist zuständig, die in Artikel 2 Absatz 1 vorgesehene
-Immunität ganz oder teilweise aufzuheben; er hat nicht nur das Recht, sondern auch die Pflicht, die Immunität in allen Fällen aufzuheben, in denen sie
-nach seiner Auffassung verhindern würde, dass der Gerechtigkeit Genüge
-geschieht, und in denen die vollständige oder teilweise Aufhebung den in
-Absatz 1 dieses Artikels bezeichneten Zweck nicht beeinträchtigen würde.
+
 3
 
 0.101.3
 
 Menschenrechte und Grundfreiheiten
 
+(2) a) Nur der Gerichtshof ist zuständig, die in Artikel 2 Absatz 1 vorgesehene
+Immunität ganz oder teilweise aufzuheben; er hat nicht nur das Recht, sondern auch die Pflicht, die Immunität in allen Fällen aufzuheben, in denen sie
+nach seiner Auffassung verhindern würde, dass der Gerechtigkeit Genüge
+geschieht, und in denen die vollständige oder teilweise Aufhebung den in
+Absatz 1 dieses Artikels bezeichneten Zweck nicht beeinträchtigen würde.
 b)
 
 Der Gerichtshof kann die Immunität von Amts wegen oder auf Antrag einer
@@ -186,9 +187,6 @@ Art. 8
 Zeitabschnitt von einem Monat nach dem Tag folgt, an dem zehn Mitgliedstaaten
 des Europarats nach Artikel 7 ihre Zustimmung ausgedrückt haben, durch dieses
 Übereinkommen gebunden zu sein, beziehungsweise an dem Tag, an dem das Protokoll Nr. 11 zur Konvention in Kraft tritt, je nachdem, welcher Zeitpunkt der spätere ist.
-(2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch dieses
-Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
-auf einen Zeitabschnitt von einem Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 
 4
 
@@ -197,20 +195,21 @@ für Menschenrechte teilnehmen - Europäisches Übereinkommen
 
 0.101.3
 
+(2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch dieses
+Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
+auf einen Zeitabschnitt von einem Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 Art. 9
 (1) Jeder Vertragsstaat kann bei der Hinterlegung seiner Ratifikations-, Annahmeoder Genehmigungsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung dieses Übereinkommens auf einzelne oder
 mehrere in der Erklärung bezeichnete Hoheitsgebiete erstrecken, für deren internationale Beziehungen er verantwortlich ist oder für die er Vereinbarungen treffen
 kann.
 (2) Für das oder die in einer Erklärung nach Absatz 1 bezeichneten Hoheitsgebiete
 tritt dieses Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
-(3) Jede nach Absatz 1 abgegebene Erklärung kann in Bezug auf jedes darin genannte Hoheitsgebiet nach Massgabe des in Artikel 10 für die Kündigung vorgesehenen
-Verfahrens zurückgenommen werden.
+(3) Jede nach Absatz 1 abgegebene Erklärung kann in Bezug auf jedes darin genannte Hoheitsgebiet nach Massgabe des in Artikel 10 für die Kündigung vorgesehenen Verfahrens zurückgenommen werden.
 Art. 10
 (1) Dieses Übereinkommen bleibt auf unbegrenzte Zeit in Kraft.
 (2) Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generalsekretär des Europarats gerichtete Notifikation für sich kündigen.
-(3) Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam. Sie bewirkt nicht die Entlassung der betreffenden Vertragspartei
-aus etwaigen Verpflichtungen, die aus diesem Übereinkommen gegenüber einer in
-Artikel 1 Absatz 1 genannten Person erwachsen sind.
+(3) Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam. Sie bewirkt nicht die Entlassung der betreffenden Vertragspartei aus etwaigen Verpflichtungen, die aus diesem Übereinkommen gegenüber einer
+in Artikel 1 Absatz 1 genannten Person erwachsen sind.
 Art. 11
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates
 a)
@@ -242,21 +241,14 @@ wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-6
-
-0.101.3
-
-Personen, welche an Verfahren vor dem europäischen Gerichtshof
-für Menschenrechte teilnehmen - Europäisches Übereinkommen
-
-Geltungsbereich am 13. April 2005
+Geltungsbereich am 3. März 20096
 Vertragsstaaten
 
 Ratifikation
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Andorra
@@ -272,25 +264,17 @@ Irland
 Island
 Italien*
 Kroatien*
+Lettland*
 Liechtenstein*
 Litauen
 Luxemburg
 Moldau*
+Monaco*
 Niederlande*
 Aruba
 Niederländische Antillen
 Norwegen
 Österreich
-Rumänien
-Schweden
-Schweiz*
-Slowakei*
-Slowenien
-Spanien*
-Tschechische Republik*
-Türkei*
-Ukraine
-Ungarn*
 
 26. Februar
 2003
@@ -314,6 +298,8 @@ Ungarn*
 6. März
 1998
 2. Dezember 1999
+27. Juli
+2006
 21. Januar
 1999 U
 18. Februar
@@ -321,6 +307,8 @@ Ungarn*
 12. März
 1999
 8. November 2001
+19. März
+2007
 21. Januar
 1997
 21. Januar
@@ -330,23 +318,6 @@ Ungarn*
 12. Dezember 2001 U
 10. Januar
 2001
-9. April
-1999
-30. September 1998
-27. August
-1998 U
-21. Mai
-2003
-29. November 2001
-19. Januar
-2001
-24. Juni
-1998
-6. Oktober
-2004
-4. November 2004
-1. April
-1998
 
 1. April
 2003
@@ -375,6 +346,7 @@ Ungarn*
 1999
 1. Februar
 2000
+1. September 2006
 1. März
 1999
 1. April
@@ -383,6 +355,8 @@ Ungarn*
 1999
 1. Januar
 2002
+1. Mai
+2007
 1. Januar
 1999
 1. Januar
@@ -393,6 +367,64 @@ Ungarn*
 2002
 1. März
 2001
+
+6
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+0.101.3
+
+Personen, welche an Verfahren vor dem europäischen Gerichtshof
+für Menschenrechte teilnehmen - Europäisches Übereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Rumänien
+Schweden
+Schweiz*
+Slowakei*
+Slowenien
+Spanien*
+Tschechische Republik*
+Türkei*
+Ukraine
+Ungarn*
+Vereinigtes Königreich
+Insel Man
+Zypern
+
+9. April
+1999
+30. September 1998
+27. August
+1998 U
+21. Mai
+2003
+29. November 2001
+19. Januar
+2001
+24. Juni
+1998
+6. Oktober
+2004
+4. November 2004
+1. April
+1998
+9. November 2001
+2. Oktober
+2003
+9. Februar
+2000
+
 1. Juni
 1999
 1. Januar
@@ -412,31 +444,6 @@ Ungarn*
 2005
 1. Januar
 1999
-
-7
-
-0.101.3
-
-Menschenrechte und Grundfreiheiten
-
-Vertragsstaaten
-
-Ratifikation
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-In-Kraft-Treten
-
-Vereinigtes Königreich
-Insel Man
-Zypern
-
-9. November 2001
-2. Oktober
-2003
-9. Februar
-2000
-
 1. Januar
 2002
 1. November 2003
@@ -461,4 +468,10 @@ finden keine Anwendung auf Schweizer Staatsangehörige, die in der Schweiz wegen
 eines schweren Verbrechens gegen den Staat, die Landesverteidigung oder die
 Verteidigungskraft des Landes verfolgt werden oder verurteilt wurden».
 
+7
+
+0.101.3
+
 8
+
+Menschenrechte und Grundfreiheiten
