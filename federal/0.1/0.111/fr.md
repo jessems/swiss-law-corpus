@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convention de Vienne du 23 mai 1969 sur le droit des traités (avec annexe)"
 lang: "fr"
-version: "2006-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20060126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20060126-fr-pdf-a.pdf"
+version: "2009-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20090304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20090304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19891
 Instrument d’adhésion déposé par la Suisse le 7 mai 1990
 Entrée en vigueur pour la Suisse le 6 juin 1990
 
-(Etat le 11 avril 2006)
+(Etat le 4
+
+mars 2009)
 
 Les Etats Parties à la présente Convention,
 Considérant le rôle fondamental des traités dans l’histoire des relations internationales,
@@ -45,7 +47,7 @@ Affirmant que les règles du droit international coutumier continueront à régi
 questions non réglées dans les dispositions de la présente Convention,
 Sont convenus de ce qui suit:
 
-RO 1990 1112; FF 1989 II 697
+RO 1990 1112
 1
 RO 1990 1111
 2
@@ -147,12 +149,14 @@ a)
 b)
 
 à l’application à ces accords de toutes règles énoncées dans la présente
-Convention auxquelles ils seraient soumis en vertu du droit international indépendamment de ladite Convention;
+Convention auxquelles ils seraient soumis en vertu du droit international
+indépendamment de ladite Convention;
 
 c)
 
-à l’application de la Convention aux relations entre Etats régies par des accords internationaux auxquels sont également parties d’autres sujets du droit
-international.
+à l’application de la Convention aux relations entre Etats régies par des
+accords internationaux auxquels sont également parties d’autres sujets du
+droit international.
 
 Art. 4
 
@@ -182,15 +186,16 @@ Pleins pouvoirs
 1. Une personne est considérée comme représentant un Etat pour l’adoption ou
 l’authentification du texte d’un traité ou pour exprimer le consentement de l’Etat à
 être lié par un traité:
-a)
-
-si elle produit des pleins pouvoirs appropriés; ou
 
 3
 
 0.111
 
 Droit des traités
+
+a)
+
+si elle produit des pleins pouvoirs appropriés; ou
 
 b)
 
@@ -212,7 +217,8 @@ l’Etat accréditant et l’Etat accréditaire;
 
 c)
 
-les représentants accrédités des Etats à une conférence internationale ou auprès d’une organisation internationale ou d’un de ses organes, pour
+les représentants accrédités des Etats à une conférence internationale ou
+auprès d’une organisation internationale ou d’un de ses organes, pour
 l’adoption du texte d’un traité dans cette conférence, cette organisation ou
 cet organe.
 
@@ -263,7 +269,8 @@ Art. 12
 
 Expression, par la signature, du consentement à être lié par un traité
 
-1. Le consentement d’un Etat à être lié par un traité s’exprime par la signature du représentant de cet Etat:
+1. Le consentement d’un Etat à être lié par un traité s’exprime par la signature du
+représentant de cet Etat:
 a)
 
 lorsque le traité prévoit que la signature aura cet effet;
@@ -433,7 +440,8 @@ ne figure pas la réserve en question, peuvent être faites; ou
 
 c)
 
-que, dans les cas autres que ceux visés aux al. a) et b), la réserve ne soit incompatible avec l’objet et le but du traité.
+que, dans les cas autres que ceux visés aux al. a) et b), la réserve ne soit
+incompatible avec l’objet et le but du traité.
 
 Art. 20
 
@@ -458,15 +466,19 @@ vigueur ou lorsqu’il entre en vigueur pour ces Etats;
 b)
 
 l’objection faite à une réserve par un autre Etat contractant n’empêche pas le
-traité d’entrer en vigueur entre l’Etat qui a formulé l’objection et l’Etat auteur de la réserve, à moins que l’intention contraire n’ait été nettement exprimée par l’Etat qui a formulé l’objection;
+traité d’entrer en vigueur entre l’Etat qui a formulé l’objection et l’Etat
+auteur de la réserve, à moins que l’intention contraire n’ait été nettement
+exprimée par l’Etat qui a formulé l’objection;
 
 c)
 
-un acte exprimant le consentement d’un Etat à être lié par le traité et contenant une réserve prend effet dès qu’au moins un autre Etat contractant a accepté la réserve.
+un acte exprimant le consentement d’un Etat à être lié par le traité et contenant une réserve prend effet dès qu’au moins un autre Etat contractant a
+accepté la réserve.
 
-5. Aux fins des par. 2 et 4 et à moins que le traité n’en dispose autrement, une réserve est réputée avoir été acceptée par un Etat si ce dernier n’a pas formulé
-d’objection à la réserve soit à l’expiration des douze mois qui suivent la date à laquelle il en a reçu notification, soit à la date à laquelle il a exprimé son consentement
-à être lié par le traité, si celle-ci est postérieure.
+5. Aux fins des par. 2 et 4 et à moins que le traité n’en dispose autrement, une
+réserve est réputée avoir été acceptée par un Etat si ce dernier n’a pas formulé
+d’objection à la réserve soit à l’expiration des douze mois qui suivent la date à
+laquelle il en a reçu notification, soit à la date à laquelle il a exprimé son consentement à être lié par le traité, si celle-ci est postérieure.
 
 7
 
@@ -527,7 +539,8 @@ l’Etat qui en est l’auteur, au moment où il exprime son consentement à êt
 traité. En pareil cas, la réserve sera réputée avoir été faite à la date à laquelle elle a
 été confirmée.
 3. Une acceptation expresse d’une réserve ou une objection faite à une réserve, si
-elles sont antérieures à la confirmation de cette dernière, n’ont pas besoin d’être elles-mêmes confirmées.
+elles sont antérieures à la confirmation de cette dernière, n’ont pas besoin d’être
+elles-mêmes confirmées.
 4. Le retrait d’une réserve ou d’une objection à une réserve doit être formulé par
 écrit.
 8
@@ -546,7 +559,8 @@ Entrée en vigueur
 2. A défaut de telles dispositions ou d’un tel accord, un traité entre en vigueur dès
 que le consentement à être lié par le traité a été établi pour tous les Etats ayant participé à la négociation.
 3. Lorsque le consentement d’un Etat à être lié par un traité est établi à une date
-postérieure à l’entrée en vigueur dudit traité, celui-ci, à moins qu’il n’en dispose autrement, entre en vigueur à l’égard de cet Etat à cette date.
+postérieure à l’entrée en vigueur dudit traité, celui-ci, à moins qu’il n’en dispose
+autrement, entre en vigueur à l’égard de cet Etat à cette date.
 4. Les dispositions d’un traité qui réglementent l’authentification du texte, l’établissement du consentement des Etats à être liés par le traité, les modalités ou la date
 d’entrée en vigueur, les réserves, les fonctions du dépositaire, ainsi que les autres
 questions qui se posent nécessairement avant l’entrée en vigueur du traité, sont
@@ -628,10 +642,11 @@ dans les relations entre un Etat partie aux deux traités et un Etat partie à l
 de ces traités seulement, le traité auquel les deux Etats sont parties régit leurs
 droits et obligations réciproques.
 
-5. Le paragraphe 4 s’applique sans préjudice de l’art. 41, de toute question d’extinction ou de suspension de l’application d’un traité aux termes de l’art. 60 ou de toute
-question de responsabilité qui peut naître pour un Etat de la conclusion ou de
-l’application d’un traité dont les dispositions sont incompatibles avec les obligations
-qui lui incombent à l’égard d’un autre Etat en vertu d’un autre traité.
+5. Le par. 4 s’applique sans préjudice de l’art. 41, de toute question d’extinction ou
+de suspension de l’application d’un traité aux termes de l’art. 60 ou de toute question
+de responsabilité qui peut naître pour un Etat de la conclusion ou de l’application
+d’un traité dont les dispositions sont incompatibles avec les obligations qui lui
+incombent à l’égard d’un autre Etat en vertu d’un autre traité.
 
 10
 
@@ -665,7 +680,8 @@ du traité ou de l’application de ses dispositions;
 
 b)
 
-de toute pratique ultérieurement suivie dans l’application du traité par laquelle est établi l’accord des parties à l’égard de l’interprétation du traité;
+de toute pratique ultérieurement suivie dans l’application du traité par
+laquelle est établi l’accord des parties à l’égard de l’interprétation du traité;
 
 c)
 
@@ -724,7 +740,8 @@ Art. 35
 Traités prévoyant des obligations pour des Etats tiers
 
 Une obligation naît pour un Etat tiers d’une disposition d’un traité si les parties à ce
-traité entendent créer l’obligation au moyen de cette disposition et si l’Etat tiers accepte expressément par écrit cette obligation.
+traité entendent créer l’obligation au moyen de cette disposition et si l’Etat tiers
+accepte expressément par écrit cette obligation.
 Art. 36
 
 Traités prévoyant des droits pour des Etats tiers
@@ -788,7 +805,8 @@ b)
 à la négociation et à la conclusion de tout accord ayant pour objet d’amender
 le traité.
 
-3. Tout Etat ayant qualité pour devenir partie au traité a également qualité pour devenir partie au traité tel qu’il est amendé.
+3. Tout Etat ayant qualité pour devenir partie au traité a également qualité pour
+devenir partie au traité tel qu’il est amendé.
 4. L’accord portant amendement ne lie pas les Etats qui sont déjà parties au traité et
 qui ne deviennent pas parties à cet accord; l’al. b) du par. 4 de l’art. 30 s’applique à
 l’égard de ces Etats.
@@ -851,7 +869,8 @@ Obligations imposées par le droit international indépendamment
 d’un traité
 
 La nullité, l’extinction ou la dénonciation d’un traité, le retrait d’une des parties ou
-la suspension de l’application du traité, lorsqu’ils résultent de l’application de la présente Convention ou des dispositions du traité, n’affectent en aucune manière le devoir d’un Etat de remplir toute obligation énoncée dans le traité à laquelle il est
+la suspension de l’application du traité, lorsqu’ils résultent de l’application de la présente Convention ou des dispositions du traité, n’affectent en aucune manière le
+devoir d’un Etat de remplir toute obligation énoncée dans le traité à laquelle il est
 soumis en vertu du droit international indépendamment dudit traité.
 Art. 44
 
@@ -961,8 +980,9 @@ Art. 50
 Corruption du représentant d’un Etat
 
 Si l’expression du consentement d’un Etat à être lié par un traité a été obtenue au
-moyen de la corruption de son représentant par l’action directe ou indirecte d’un autre Etat ayant participé à la négociation, l’Etat peut invoquer cette corruption comme
-viciant son consentement à être lié par le traité.
+moyen de la corruption de son représentant par l’action directe ou indirecte d’un
+autre Etat ayant participé à la négociation, l’Etat peut invoquer cette corruption
+comme viciant son consentement à être lié par le traité.
 Art. 51
 
 Contrainte exercée sur le représentant d’un Etat
@@ -1255,7 +1275,9 @@ les procédures ci-après seront appliquées:
 a)
 
 toute partie à un différend concernant l’application ou l’interprétation des
-art. 53 ou 64 peut, par une requête, le soumettre à la décision de la Cour internationale de Justice, à moins que les parties ne décident d’un commun accord de soumettre le différend à l’arbitrage;
+art. 53 ou 64 peut, par une requête, le soumettre à la décision de la Cour
+internationale de Justice, à moins que les parties ne décident d’un commun
+accord de soumettre le différend à l’arbitrage;
 
 b)
 
@@ -1273,8 +1295,9 @@ du traité
 2. Tout acte déclarant la nullité d’un traité, y mettant fin ou réalisant le retrait ou la
 suspension de l’application du traité sur la base de ses dispositions ou des par. 2 ou 3
 de l’art. 65 doit être consigné dans un instrument communiqué aux autres parties. Si
-l’instrument n’est pas signé par le chef de l’Etat, le chef du gouvernement ou le ministre des affaires étrangères, le représentant de l’Etat qui fait la communication peut
-être invité à produire ses pleins pouvoirs.
+l’instrument n’est pas signé par le chef de l’Etat, le chef du gouvernement ou le
+ministre des affaires étrangères, le représentant de l’Etat qui fait la communication
+peut être invité à produire ses pleins pouvoirs.
 Art. 68
 
 Révocation des notifications et des instruments prévus
@@ -1374,7 +1397,8 @@ la suspension de l’application d’un traité sur la base de ses dispositions 
 a)
 
 libère les parties entres lesquelles l’application du traité est suspendue de
-l’obligation d’exécuter le traité dans leurs relations mutuelles pendant la période de suspension;
+l’obligation d’exécuter le traité dans leurs relations mutuelles pendant la
+période de suspension;
 
 b)
 
@@ -1437,7 +1461,8 @@ Fonctions des dépositaires
 autrement, les fonctions du dépositaire sont notamment les suivantes:
 a)
 
-assurer la garde du texte original du traité et des pleins pouvoirs qui lui seraient remis;
+assurer la garde du texte original du traité et des pleins pouvoirs qui lui
+seraient remis;
 
 b)
 
@@ -1455,7 +1480,8 @@ porter la question à l’attention de l’Etat en cause;
 
 e)
 
-informer les parties au traité et les Etats ayant qualité pour le devenir des actes, notifications et communications relatifs au traité;
+informer les parties au traité et les Etats ayant qualité pour le devenir des
+actes, notifications et communications relatifs au traité;
 
 f)
 
@@ -1502,7 +1528,8 @@ dépositaire;
 c)
 
 si elle est transmise à un dépositaire, n’est considérée comme ayant été reçue
-par l’Etat auquel elle est destinée qu’à partir du moment où cet Etat aura reçu du dépositaire l’information prévue à l’al. e) du par. 1 de l’art. 77.
+par l’Etat auquel elle est destinée qu’à partir du moment où cet Etat aura
+reçu du dépositaire l’information prévue à l’al. e) du par. 1 de l’art. 77.
 
 Art. 79
 
@@ -1537,12 +1564,14 @@ dans le texte, dresse un procès-verbal de rectification du texte et en communiq
 
 b)
 
-une objection a été faite, le dépositaire communique l’objection aux Etats signataires et aux Etats contractants.
+une objection a été faite, le dépositaire communique l’objection aux Etats
+signataires et aux Etats contractants.
 
 3. Les règles énoncées aux par. 1 et 2 s’appliquent également lorsque le texte a été
 authentifié en deux ou plusieurs langues et qu’apparaît un défaut de concordance
 qui, de l’accord des Etats signataires et des Etats contractants, doit être corrigé.
-4. Le texte corrigé remplace ab initio le texte défectueux, à moins que les Etats signataires et les Etats contractants n’en décident autrement.
+4. Le texte corrigé remplace ab initio le texte défectueux, à moins que les Etats
+signataires et les Etats contractants n’en décident autrement.
 5. La correction du texte d’un traité qui a été enregistré est notifiée au Secrétariat de
 l’Organisation des Nations Unies.
 
@@ -1659,11 +1688,12 @@ susceptible de faciliter un règlement amiable.
 5. La Commission entend les parties, examine les prétentions et les objections et fait
 des propositions aux parties en vue de les aider à parvenir à un règlement amiable du
 différend.
+
 28
 
-0.111
-
 Convention de Vienne
+
+0.111
 
 6. La Commission fait rapport dans les douze mois qui suivent sa constitution. Son
 rapport est déposé auprès du Secrétaire général et communiqué aux parties au différend. Le rapport de la Commission, y compris toutes conclusions y figurant sur les
@@ -1672,7 +1702,13 @@ de recommandations soumises à l’examen des parties en vue de faciliter un rè
 7. Le Secrétaire général fournit à la Commission l’assistance et les facilités dont elle
 peut avoir besoin. Les dépenses de la Commission sont supportées par l’Organisation des Nations Unies.
 
-Champ d'application le 26 janvier 20063
+29
+
+0.111
+
+Droit des traités
+
+Champ d'application le 4 mars 20093
 Etats parties
 
 Ratification
@@ -1683,19 +1719,20 @@ succession (S)
 Entrée en vigueur
 
 Albanie
-Algérie* **
+Algérie
 Allemagne* **
 Andorre
 Arabie Saoudite*
 Argentine*
-Arménie
+Arménie*
 Australie
-Autriche**
+Autriche
 Barbade
 Bélarus*
 Belgique*
 Bosnie et Herzégovine
 Bulgarie
+Burkina Faso
 Cameroun
 Canada* **
 Chili* **
@@ -1708,6 +1745,17 @@ Corée (Sud)
 Costa Rica*
 Croatie
 Cuba*
+Danemark* **
+Egypte**
+Equateur*
+Espagne
+Estonie
+Finlande* **
+Gabon
+Géorgie
+Grèce
+Guatemala*
+Guinée
 
 27 juin
 2001 A
@@ -1733,6 +1781,8 @@ Cuba*
 1er septembre 1993 S
 21 avril
 1987 A
+25 mai
+2006 A
 23 octobre
 1991 A
 14 octobre
@@ -1753,6 +1803,26 @@ Cuba*
 12 octobre
 1992 S
 9 septembre 1998 A
+1er juin
+1976
+11 février
+1982 A
+11 février
+2005
+16 mai
+1972 A
+21 octobre
+1991 A
+19 août
+1977
+5 novembre 2004 A
+8 juin
+1995 A
+30 octobre
+1974 A
+21 juillet
+1997
+16 septembre 2005 A
 
 27 juillet
 8 décembre
@@ -1768,6 +1838,7 @@ Cuba*
 1er octobre
 6 mars
 21 mai
+24 juin
 22 novembre
 27 janvier
 9 mai
@@ -1780,8 +1851,21 @@ Cuba*
 22 décembre
 8 octobre
 9 octobre
+27 janvier
+13 mars
+13 mars
+27 janvier
+20 novembre
+27 janvier
+5 décembre
+8 juillet
+27 janvier
+20 août
+16 octobre
 
 3
+
+30
 
 2001
 1988
@@ -1797,6 +1881,7 @@ Cuba*
 1992
 1992
 1987
+2006
 1991
 1980
 1981
@@ -1809,15 +1894,24 @@ Cuba*
 1996
 1991
 1998
+1980
+1982
+2005
+1980
+1991
+1980
+2004
+1995
+1980
+1997
+2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-29
+(http://www.dfae.admin.ch/traites).
 
 0.111
 
-Droit des traités
+Convention de Vienne
 
 Etats parties
 
@@ -1826,21 +1920,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Danemark* **
-Egypte**
-Equateur*
-Espagne*
-Estonie
-Finlande* **
-Gabon
-Géorgie
-Grèce
-Guatemala*
-Guinée
 Guyana
 Haïti
 Honduras
 Hongrie*
+Irlande
 Italie
 Jamaïque
 Japon**
@@ -1852,6 +1936,7 @@ Laos
 Lesotho
 Lettonie
 Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
@@ -1860,32 +1945,31 @@ Malaisie
 Malawi
 Maldives
 Mali
-Maroc*
+Maroc
 Maurice
 Mexique
 Moldova
 Mongolie*
+Monténégro
 Mozambique
 Myanmar
 Nauru
 Niger
 Nigéria
+Nouvelle-Zélande**
+Oman*
+Ouzbékistan
+Panama
+Paraguay
+Pays-Bas* **
+Pérou*
+Philippines
 
-1er juin
-11 février
-11 février
-16 mai
-21 octobre
-19 août
-5 novembre
-8 juin
-30 octobre
-21 juillet
-16 septembre
 15 septembre
 25 août
 20 septembre
 19 juin
+7 août
 25 juillet
 28 juillet
 2 juillet
@@ -1897,6 +1981,7 @@ Nigéria
 3 mars
 4 mai
 29 août
+22 décembre
 8 février
 15 janvier
 25 mai
@@ -1910,31 +1995,28 @@ Nigéria
 25 septembre
 26 janvier
 16 mai
+23 octobre
 8 mai
 16 septembre
 5 mai
 27 octobre
 31 juillet
-
-30
+4 août
+18 octobre
+12 juillet
+28 juillet
+3 février
+9 avril
+14 septembre
+15 novembre
 
 Entrée en vigueur
 
-1976
-1982 A
-2005
-1972 A
-1991 A
-1977
-2004 A
-1995 A
-1974 A
-1997
-2005 A
 2005
 1980 A
 1979
 1987 A
+2006 A
 1974
 1970
 1981 A
@@ -1946,6 +2028,7 @@ Entrée en vigueur
 1972 A
 1993 A
 1985
+2008 A
 1990 A
 1992 A
 2003
@@ -1959,27 +2042,26 @@ Entrée en vigueur
 1974
 1993 A
 1988 A
+2006 S
 2001 A
 1998 A
 1978 A
 1971 A
 1969
+1971
+1990 A
+1995 A
+1980 A
+1972 A
+1985 A
+2000
+1972
 
-27 janvier
-13 mars
-13 mars
-27 janvier
-20 novembre
-27 janvier
-5 décembre
-8 juillet
-27 janvier
-20 août
-16 octobre
 15 octobre
 24 septembre
 27 janvier
 19 juillet
+6 septembre
 27 janvier
 27 janvier
 1er août
@@ -1991,6 +2073,7 @@ Entrée en vigueur
 27 janvier
 3 juin
 28 septembre
+21 janvier
 10 mars
 14 février
 22 juin
@@ -2004,27 +2087,26 @@ Entrée en vigueur
 27 janvier
 25 février
 15 juin
+3 juin
 7 juin
 16 octobre
 27 janvier
 27 janvier
 27 janvier
+27 janvier
+17 novembre
+11 août
+27 août
+27 janvier
+9 mai
+14 octobre
+27 janvier
 
-1980
-1982
-2005
-1980
-1991
-1980
-2004
-1995
-1980
-1997
-2005
 2005
 1980
 1980
 1987
+2006
 1980
 1980
 1981
@@ -2036,6 +2118,7 @@ Entrée en vigueur
 1980
 1993
 1985
+2009
 1990
 1992
 2003
@@ -2049,15 +2132,25 @@ Entrée en vigueur
 1980
 1993
 1988
+2006
 2001
 1998
 1980
 1980
 1980
+1980
+1990
+1995
+1980
+1980
+1985
+2000
+1980
+31
 
 0.111
 
-Convention de Vienne
+Droit des traités
 
 Etats parties
 
@@ -2066,14 +2159,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Nouvelle-Zélande**
-Oman*
-Ouzbékistan
-Panama
-Paraguay
-Pays-Bas* **
-Pérou*
-Philippines
 Pologne
 Portugal*
 République centrafricaine
@@ -2085,7 +2170,7 @@ Saint-Siège
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Soudan
@@ -2102,14 +2187,6 @@ Ukraine*
 Uruguay
 Vietnam*
 
-4 août
-18 octobre
-12 juillet
-28 juillet
-3 février
-9 avril
-14 septembre
-15 novembre
 2 juillet
 6 février
 10 décembre
@@ -2138,16 +2215,13 @@ Vietnam*
 5 mars
 10 octobre
 
+*
+**
+
+32
+
 Entrée en vigueur
 
-1971
-1990 A
-1995 A
-1980 A
-1972 A
-1985 A
-2000
-1972
 1990 A
 2004 A
 1971 A
@@ -2176,14 +2250,6 @@ Entrée en vigueur
 1982
 2001 A
 
-27 janvier
-17 novembre
-11 août
-27 août
-27 janvier
-9 mai
-14 octobre
-27 janvier
 1er août
 7 mars
 27 janvier
@@ -2212,14 +2278,6 @@ Entrée en vigueur
 4 avril
 9 novembre
 
-1980
-1990
-1995
-1980
-1980
-1985
-2000
-1980
 1990
 2004
 1980
@@ -2248,18 +2306,9 @@ Entrée en vigueur
 1982
 2001
 
-* Réserves et déclarations.
-** Objections.
-
-Les réserves, les déclarations et les objections ne sont pas publiées au RO. Les textes en
-français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-
-31
-
-0.111
-
-32
-
-Droit des traités
+Réserves et déclarations.
+Objections
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
