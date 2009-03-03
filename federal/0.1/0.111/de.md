@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Wiener Übereinkommen vom 23. Mai 1969 über das Recht der Verträge (mit Anhang)"
 lang: "de"
-version: "2006-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20060126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20060126-de-pdf-a.pdf"
+version: "2009-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20090304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20090304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19892
 Schweizerische Beitrittsurkunde hinterlegt am 7. Mai 1990
 In Kraft getreten für die Schweiz am 6. Juni 1990
 
-(Stand am 11. April 2006)
+(Stand am 4. März 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der grundlegenden Rolle der Verträge in der Geschichte der internationalen Beziehungen,
@@ -79,8 +79,7 @@ einer oder in mehreren zusammengehörigen Urkunden enthalten ist und welche beso
 b)
 
 bedeutet «Ratifikation», «Annahme», «Genehmigung» und «Beitritt» jeweils
-die so bezeichnete völkerrechtliche Handlung, durch die ein Staat im internationalen Bereich seine Zustimmung bekundet, durch einen Vertrag gebunden
-zu sein;
+die so bezeichnete völkerrechtliche Handlung, durch die ein Staat im internationalen Bereich seine Zustimmung bekundet, durch einen Vertrag gebunden zu sein;
 
 c)
 
@@ -245,8 +244,7 @@ nach dem Verfahren, das darin vorgesehen oder von den an seiner Abfassung beteil
 
 b)
 
-in Ermangelung eines solchen Verfahrens, durch Unterzeichnung, Unterzeichnung ad referendum oder Paraphierung des Vertragswortlauts oder
-einer den Wortlaut enthaltenden Schlussakte einer Konferenz durch die Vertreter dieser Staaten.
+in Ermangelung eines solchen Verfahrens, durch Unterzeichnung, Unterzeichnung ad referendum oder Paraphierung des Vertragswortlauts oder einer den Wortlaut enthaltenden Schlussakte einer Konferenz durch die Vertreter dieser Staaten.
 
 Wiener Übereink.
 
@@ -453,10 +451,6 @@ Vorbehalt der Annahme durch alle Vertragsparteien.
 sieht er nichts anderes vor, so bedarf ein Vorbehalt der Annahme durch das zuständige Organ der Organisation.
 (4) In den nicht in den Absätzen 1 bis 3 bezeichneten Fällen und sofern der Vertrag
 nichts anderes vorsieht,
-a)
-
-macht die Annahme eines Vorbehalts durch einen anderen Vertragsstaat den
-den Vorbehalt anbringenden Staat zur Vertragspartei im Verhältnis zu jenem
 
 7
 
@@ -464,8 +458,13 @@ den Vorbehalt anbringenden Staat zur Vertragspartei im Verhältnis zu jenem
 
 Recht der Verträge
 
+a)
+
+macht die Annahme eines Vorbehalts durch einen anderen Vertragsstaat den
+den Vorbehalt anbringenden Staat zur Vertragspartei im Verhältnis zu jenem
 anderen Staat, sofern der Vertrag für diese Staaten in Kraft getreten ist oder
 sobald er für sie in Kraft tritt;
+
 b)
 
 schliesst der Einspruch eines anderen Vertragsstaats gegen einen Vorbehalt
@@ -511,14 +510,14 @@ Zurückziehen von Vorbehalten und von Einsprüchen gegen Vorbehalte
 (1) Sofern der Vertrag nichts anderes vorsieht, kann ein Vorbehalt jederzeit zurückgezogen werden; das Zurückziehen bedarf nicht der Zustimmung eines Staates, der
 den Vorbehalt angenommen hat.
 (2) Sofern der Vertrag nichts anderes vorsieht, kann ein Einspruch gegen einen Vorbehalt jederzeit zurückgezogen werden.
-(3) Sofern der Vertrag nichts anderes vorsieht oder sofern nichts anderes vereinbart
-ist,
+
 8
 
 Wiener Übereink.
 
 0.111
 
+(3) Sofern der Vertrag nichts anderes vorsieht oder sofern nichts anderes vereinbart ist,
 a)
 
 wird das Zurückziehen eines Vorbehalts im Verhältnis zu einem anderen
@@ -870,7 +869,10 @@ Teil V
 Ungültigkeit, Beendigung und Suspendierung von Verträgen
 Abschnitt 1
 Allgemeine Bestimmungen
-Art. 42 Gültigkeit und Weitergeltung von Verträgen
+Art. 42
+
+Gültigkeit und Weitergeltung von Verträgen
+
 (1) Die Gültigkeit eines Vertrags oder der Zustimmung eines Staates, durch einen
 Vertrag gebunden zu sein, kann nur in Anwendung dieses Übereinkommens angefochten werden.
 (2) Die Beendigung eines Vertrags, seine Kündigung oder der Rücktritt einer Vertragspartei kann nur in Anwendung der Bestimmungen des Vertrags oder dieses
@@ -1140,19 +1142,18 @@ solchem Masse unvereinbar sind, dass die beiden Verträge eine gleichzeitige
 Anwendung nicht zulassen.
 
 (2) Der frühere Vertrag gilt als nur suspendiert, wenn eine solche Absicht der Vertragsparteien aus dem späteren Vertrag hervorgeht oder anderweitig feststeht.
+
+19
+
+0.111
 Art. 60
+
+Recht der Verträge
 
 Beendigung oder Suspendierung eines Vertrags
 infolge Vertragsverletzung
 
 (1) Eine erhebliche Verletzung eines zweiseitigen Vertrags durch eine Vertragspartei berechtigt die andere Vertragspartei, die Vertragsverletzung als Grund für die
-
-19
-
-0.111
-
-Recht der Verträge
-
 Beendigung des Vertrags oder für seine gänzliche oder teilweise Suspendierung
 geltend zu machen.
 (2) Eine erhebliche Verletzung eines mehrseitigen Vertrags durch eine Vertragspartei
@@ -1200,8 +1201,6 @@ die Beendigung des Vertrags oder den Rücktritt vom Vertrag geltend machen, wenn
 sich die Unmöglichkeit aus dem endgültigen Verschwinden oder der Vernichtung
 eines zur Ausführung des Vertrags unerlässlichen Gegenstandes ergibt. Eine vorübergehende Unmöglichkeit kann nur als Grund für die Suspendierung des Vertrags
 geltend gemacht werden.
-(2) Eine Vertragspartei kann die Unmöglichkeit der Vertragserfüllung nicht als
-Grund für die Beendigung des Vertrags, den Rücktritt vom Vertrag oder seine Suspendierung geltend machen, wenn sie die Unmöglichkeit durch die Verletzung einer
 
 20
 
@@ -1209,6 +1208,8 @@ Wiener Übereink.
 
 0.111
 
+(2) Eine Vertragspartei kann die Unmöglichkeit der Vertragserfüllung nicht als
+Grund für die Beendigung des Vertrags, den Rücktritt vom Vertrag oder seine Suspendierung geltend machen, wenn sie die Unmöglichkeit durch die Verletzung einer
 Vertragsverpflichtung oder einer sonstigen, gegenüber einer anderen Vertragspartei
 bestehenden internationalen Verpflichtung selbst herbeigeführt hat.
 Art. 62
@@ -1282,7 +1283,8 @@ vorgesehenen Form die angekündigte Massnahme durchführen.
 (3) Hat jedoch eine andere Vertragspartei Einspruch erhoben, so bemühen sich die
 Vertragsparteien um eine Lösung durch die in Artikel 33 der Charta der Vereinten
 Nationen genannten Mittel.
-(4) Die Absätze 1 bis 3 berühren nicht die Rechte oder Pflichten der Vertragsparteien auf Grund in Kraft befindlicher und für die Vertragsparteien verbindlicher Bestimmungen über die Beilegung von Streitigkeiten.
+(4) Die Absätze 1 bis 3 berühren nicht die Rechte oder Pflichten der Vertragsparteien auf Grund in Kraft befindlicher und für die Vertragsparteien verbindlicher
+Bestimmungen über die Beilegung von Streitigkeiten.
 (5) Unbeschadet des Artikels 45 hindert der Umstand, dass ein Staat die nach Absatz 1 vorgeschriebene Notifikation noch nicht abgegeben hat, diesen nicht daran,
 eine solche Notifikation als Antwort gegenüber einer anderen Vertragspartei abzugeben, die Vertragserfüllung fordert oder eine Vertragsverletzung behauptet.
 Art. 66
@@ -1408,8 +1410,7 @@ b)
 
 sie berührt nicht die vor Beendigung des Vertrags begründeten Rechte und
 Pflichten der Vertragsparteien und ihre dadurch geschaffene Rechtslage; solche Rechte, Pflichten und Rechtslagen dürfen danach jedoch nur insoweit
-aufrechterhalten werden, als ihre Aufrechterhaltung als solche nicht im
-Widerspruch zu der neuen zwingenden Norm des allgemeinen Völkerrechts
+aufrechterhalten werden, als ihre Aufrechterhaltung als solche nicht im Widerspruch zu der neuen zwingenden Norm des allgemeinen Völkerrechts
 steht.
 
 Art. 72
@@ -1744,7 +1745,7 @@ werden von den Vereinten Nationen getragen.
 
 Recht der Verträge
 
-Geltungsbereich am 26. Januar 20064
+Geltungsbereich am 4. März 20094
 Vertragsstaaten
 
 Ratifikation
@@ -1759,13 +1760,14 @@ Albanien
 Algerien* **
 Andorra
 Argentinien*
-Armenien
+Armenien*
 Australien
 Barbados
 Belarus*
 Belgien*
 Bosnien und Herzegowina
 Bulgarien
+Burkina Faso
 Chile* **
 China*
 Costa Rica*
@@ -1783,6 +1785,7 @@ Guyana
 Haiti
 Heiliger Stuhl
 Honduras
+Irland
 Italien
 Jamaika
 Japan**
@@ -1791,8 +1794,6 @@ Kanada* **
 Kasachstan
 Kirgisistan
 Kiribati
-Kolumbien*
-Kongo (Brazzaville)
 
 11. Februar
 1982 B
@@ -1814,6 +1815,8 @@ Kongo (Brazzaville)
 1. September 1993 N
 21. April
 1987 B
+25. Mai
+2006 B
 9. April
 1981
 3. September 1997 B
@@ -1842,6 +1845,8 @@ Kongo (Brazzaville)
 25. Februar
 1977
 20. September 1979
+7. August
+2006 B
 25. Juli
 1974
 28. Juli
@@ -1857,10 +1862,6 @@ Kongo (Brazzaville)
 11. Mai
 1999 B
 15. September 2005 B
-10. April
-1985
-12. April
-1982
 
 13. März
 1982
@@ -1885,6 +1886,8 @@ Kongo (Brazzaville)
 1992
 21. Mai
 1987
+24. Juni
+2006
 9. Mai
 1981
 3. Oktober
@@ -1915,6 +1918,7 @@ Kongo (Brazzaville)
 1980
 27. Januar
 1980
+6. September 2006
 27. Januar
 1980
 27. Januar
@@ -1930,17 +1934,13 @@ Kongo (Brazzaville)
 1999
 15. Oktober
 2005
-10. Mai
-1985
-12. Mai
-1982
 
 4
 
 32
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.111
 
@@ -1955,6 +1955,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kolumbien*
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
@@ -1964,6 +1966,7 @@ Laos
 Lesotho
 Lettland
 Liberia
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
@@ -1977,6 +1980,7 @@ Mazedonien
 Mexiko
 Moldau
 Mongolei*
+Montenegro
 Mosambik
 Myanmar
 Nauru
@@ -1994,12 +1998,11 @@ Polen
 Portugal*
 Ruanda
 Russland*
-Salomoninseln
-Saudi-Arabien*
-Schweden**
-Schweiz
-Senegal
 
+10. April
+1985
+12. April
+1982
 25. Juli
 1977 B
 27. April
@@ -2016,6 +2019,7 @@ Senegal
 1993 B
 29. August
 1985
+22. Dezember 2008 B
 8. Februar
 1990 B
 15. Januar
@@ -2039,6 +2043,8 @@ Senegal
 1993 B
 16. Mai
 1988 B
+23. Oktober
+2006 N
 8. Mai
 2001 B
 16. September 1998 B
@@ -2070,17 +2076,11 @@ Senegal
 1980 B
 29. April
 1986 B
-9. August
-1989 B
-14. April
-2003 B
-4. Februar
-1975
-7. Mai
-1990 B
-11. April
-1986 B
 
+10. Mai
+1985
+12. Mai
+1982
 27. Januar
 1980
 27. Januar
@@ -2098,6 +2098,8 @@ Senegal
 3. Juni
 1993
 28. September 1985
+21. Januar
+2009
 10. März
 1990
 14. Februar
@@ -2121,6 +2123,8 @@ Senegal
 1993
 15. Juni
 1988
+3. Juni
+2006
 7. Juni
 2001
 16. Oktober
@@ -2154,15 +2158,7 @@ Senegal
 1980
 29. Mai
 1986
-8. September 1989
-14. Mai
-2003
-27. Januar
-1980
-6. Juni
-1990
-11. Mai
-1986
+
 33
 
 0.111
@@ -2178,7 +2174,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Serbien und Montenegro
+Salomoninseln
+Saudi-Arabien*
+Schweden**
+Schweiz
+Senegal
+Serbien
 Slowakei
 Slowenien
 Spanien*
@@ -2201,6 +2202,16 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+9. August
+1989 B
+14. April
+2003 B
+4. Februar
+1975
+7. Mai
+1990 B
+11. April
+1986 B
 12. März
 2001 N
 28. Mai
@@ -2243,6 +2254,15 @@ Zypern
 10. Dezember 1971 B
 28. Dezember 1976 B
 
+8. September 1989
+14. Mai
+2003
+27. Januar
+1980
+6. Juni
+1990
+11. Mai
+1986
 27. April
 1992
 1. Januar
