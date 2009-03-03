@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2006-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20060427/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20060427-de-pdf-a.pdf"
+version: "2009-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20090304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20090304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19892
 Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 30. Mai 2006)
+(Stand am 4. März 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten
@@ -54,7 +54,8 @@ eines Vertragsstaates führen.
 
 AS 1991 307; BBl 1989 I 745
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung
 2
 AS 1991 306
 
@@ -79,8 +80,7 @@ Dieses Übereinkommen findet keine Anwendung auf den Kauf
 a)
 
 von Ware für den persönlichen Gebrauch oder den Gebrauch in der Familie
-oder im Haushalt, es sei denn, dass der Verkäufer vor oder bei Vertragsabschluss weder wusste noch wissen musste, dass die Ware für einen solchen
-Gebrauch gekauft wurde;
+oder im Haushalt, es sei denn, dass der Verkäufer vor oder bei Vertragsabschluss weder wusste noch wissen musste, dass die Ware für einen solchen Gebrauch gekauft wurde;
 
 b)
 
@@ -103,16 +103,14 @@ f)
 von elektrischer Energie.
 
 Art. 3
-1 Den
+1 Den Kaufverträgen stehen Verträge über die Lieferung herzustellender oder zu
 
-Kaufverträgen stehen Verträge über die Lieferung herzustellender oder zu
 erzeugender Ware gleich, es sei denn, dass der Besteller einen wesentlichen Teil der
 für die Herstellung oder Erzeugung notwendigen Stoffe selbst zu liefern hat.
+2 Dieses Übereinkommen ist auf Verträge nicht anzuwenden, bei denen der über-
 
-2 Dieses Übereinkommen ist auf Verträge nicht anzuwenden, bei denen der überwie-
-
-gende Teil der Pflichten der Partei, welche die Ware liefert, in der Ausführung von
-Arbeiten oder anderen Dienstleistungen besteht.
+wiegende Teil der Pflichten der Partei, welche die Ware liefert, in der Ausführung
+von Arbeiten oder anderen Dienstleistungen besteht.
 Art. 4
 Dieses Übereinkommen regelt ausschliesslich den Abschluss des Kaufvertrages und
 die aus ihm erwachsenden Rechte und Pflichten des Verkäufers und des Käufers.
@@ -159,22 +157,21 @@ Art. 8
 
 halten einer Partei nach deren Willen auszulegen, wenn die andere Partei diesen
 Willen kannte oder darüber nicht in Unkenntnis sein konnte.
-2 Ist Absatz 1 nicht anwendbar, so sind Erklärungen und das sonstige Verhalten einer
+2 Ist Absatz 1 nicht anwendbar, so sind Erklärungen und das sonstige Verhalten
 
-Partei so auszulegen, wie eine vernünftige Person in gleicher Stellung wie die andere
-Partei sie unter den gleichen Umständen aufgefasst hätte.
+einer Partei so auszulegen, wie eine vernünftige Person in gleicher Stellung wie die
+andere Partei sie unter den gleichen Umständen aufgefasst hätte.
 3 Um den Willen einer Partei oder die Auffassung festzustellen, die eine vernünftige
+
 Person gehabt hätte, sind alle erheblichen Umstände zu berücksichtigen, insbesondere die Verhandlungen zwischen den Parteien, die zwischen ihnen entstandenen
 Gepflogenheiten, die Handelsbräuche und das spätere Verhalten der Parteien.
-
 Art. 9
 1 Die Parteien sind an die Handelsbräuche, mit denen sie sich einverstanden erklärt
 
 haben, und an die Gepflogenheiten gebunden, die zwischen ihnen entstanden sind.
 2 Haben die Parteien nichts anderes vereinbart, so wird angenommen, dass sie sich in
 
-ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche
-bezogen haben, die sie kannten oder kennen mussten und die im internationalen
+ihrem Vertrag oder bei seinem Abschluss stillschweigend auf Handelsbräuche bezogen haben, die sie kannten oder kennen mussten und die im internationalen Han-
 
 3
 
@@ -182,7 +179,7 @@ bezogen haben, die sie kannten oder kennen mussten und die im internationalen
 
 Obligationenrecht
 
-Handel den Parteien von Verträgen dieser Art in dem betreffenden Geschäftszweig
+del den Parteien von Verträgen dieser Art in dem betreffenden Geschäftszweig
 weithin bekannt sind und von ihnen regelmässig beachtet werden.
 Art. 10
 Für die Zwecke dieses Übereinkommens ist,
@@ -258,10 +255,10 @@ Art. 17
 Ein Angebot erlischt, selbst wenn es unwiderruflich ist, sobald dem Anbietenden
 eine Ablehnung zugeht.
 Art. 18
-1 Eine Erklärung oder ein sonstiges Verhalten des Empfängers, das eine Zustimmung
+1 Eine Erklärung oder ein sonstiges Verhalten des Empfängers, das eine Zustim-
 
-zum Angebot ausdrückt, stellt eine Annahme dar. Schweigen oder Untätigkeit allein
-stellen keine Annahme dar.
+mung zum Angebot ausdrückt, stellt eine Annahme dar. Schweigen oder Untätigkeit
+allein stellen keine Annahme dar.
 2 Die Annahme eines Angebots wird wirksam, sobald die Äusserung der Zustim-
 
 mung dem Anbietenden zugeht. Sie wird nicht wirksam, wenn die Äusserung der
@@ -287,30 +284,27 @@ Art. 19
 
 gen, Einschränkungen oder sonstige Änderungen enthält, ist eine Ablehnung des
 Angebotes und stellt ein Gegenangebot dar.
-2 Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzungen
+2 Eine Antwort auf ein Angebot, die eine Annahme darstellen soll, aber Ergänzun-
 
-oder Abweichungen enthält, welche die Bedingungen des Angebots nicht wesentlich
-ändern, stellt jedoch eine Annahme dar, wenn der Anbietende das Fehlen der Übereinstimmung nicht unverzüglich mündlich beanstandet oder eine entsprechende
-Mitteilung absendet. Unterlässt er dies, so bilden die Bedingungen des Angebots mit
-den in der Annahme enthaltenen Änderungen den Vertragsinhalt.
-3 Ergänzungen
+gen oder Abweichungen enthält, welche die Bedingungen des Angebots nicht wesentlich ändern, stellt jedoch eine Annahme dar, wenn der Anbietende das Fehlen
+der Übereinstimmung nicht unverzüglich mündlich beanstandet oder eine entsprechende Mitteilung absendet. Unterlässt er dies, so bilden die Bedingungen des
+Angebots mit den in der Annahme enthaltenen Änderungen den Vertragsinhalt.
+3 Ergänzungen oder Abweichungen, die sich insbesondere auf Preis, Bezahlung,
 
-oder Abweichungen, die sich insbesondere auf Preis, Bezahlung,
 Qualität und Menge der Ware, auf Ort und Zeit der Lieferung, auf den Umfang der
 Haftung der einen Partei gegenüber der anderen oder auf die Beilegung von Streitigkeiten beziehen, werden so angesehen, als änderten sie die Bedingungen des Angebots wesentlich.
 Art. 20
-
 1 Eine vom Anbietenden in einem Telegramm oder einem Brief gesetzte Annahme-
 
 frist beginnt mit Aufgabe des Telegramms oder mit dem im Brief angegebenen
 Datum oder, wenn kein Datum angegeben ist, mit dem auf dem Umschlag angegebenen Datum zu laufen. Eine vom Anbietenden telefonisch, durch Fernschreiben
 oder eine andere sofortige Übermittlungsart gesetzte Annahmefrist beginnt zu laufen, sobald das Angebot dem Empfänger zugeht.
 2 Gesetzliche Feiertage oder arbeitsfreie Tage, die in die Laufzeit der Annahmefrist
+
 fallen, werden bei der Fristberechnung mitgezählt. Kann jedoch die Mitteilung der
 Annahme am letzten Tag der Frist nicht an die Anschrift des Anbietenden zugestellt
 werden, weil dieser Tag am Ort der Niederlassung des Anbietenden auf einen gesetzlichen Feiertag oder arbeitsfreien Tag fällt, so verlängert sich die Frist bis zum
 ersten darauf folgenden Arbeitstag.
-
 Art. 21
 1 Eine verspätete Annahme ist dennoch als Annahme wirksam, wenn der Anbietende
 
@@ -440,7 +434,8 @@ wenn ein Zeitpunkt im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt 
 b)
 
 wenn ein Zeitraum im Vertrag bestimmt ist oder aufgrund des Vertrages bestimmt werden kann, jederzeit innerhalb dieses Zeitraums, sofern sich nicht
-aus den Umständen ergibt, dass der Käufer den Zeitpunkt zu wählen hat, oder
+aus den Umständen ergibt, dass der Käufer den Zeitpunkt zu wählen hat,
+oder
 
 c)
 
@@ -518,9 +513,9 @@ Verträge über den internationalen Warenkauf
 0.221.211.1
 
 Art. 38
-1 Der Käufer hat die Ware innerhalb einer so kurzen Frist zu untersuchen oder unter-
+1 Der Käufer hat die Ware innerhalb einer so kurzen Frist zu untersuchen oder
 
-suchen zu lassen, wie es die Umstände erlauben.
+untersuchen zu lassen, wie es die Umstände erlauben.
 2 Erfordert der Vertrag eine Beförderung der Ware, so kann die Untersuchung bis
 
 nach dem Eintreffen der Ware am Bestimmungsort aufgeschoben werden.
@@ -537,10 +532,10 @@ fen, wenn er sie dem Verkäufer nicht innerhalb einer angemessenen Frist nach de
 Zeitpunkt, in dem er sie festgestellt hat oder hätte feststellen müssen, anzeigt und
 dabei die Art der Vertragswidrigkeit genau bezeichnet.
 2 Der Käufer verliert in jedem Fall das Recht, sich auf die Vertragswidrigkeit der
-
 Ware zu berufen, wenn er sie nicht spätestens innerhalb von zwei Jahren, nachdem
 ihm die Ware tatsächlich übergeben worden ist, dem Verkäufer anzeigt, es sei denn,
 dass diese Frist mit einer vertraglichen Garantiefrist unvereinbar ist.
+
 Art. 40
 Der Verkäufer kann sich auf die Artikel 38 und 39 nicht berufen, wenn die Vertragswidrigkeit auf Tatsachen beruht, die er kannte oder über die er nicht in Unkenntnis sein konnte und die er dem Käufer nicht offenbart hat.
 Art. 41
@@ -555,10 +550,6 @@ ist, die auf gewerblichem oder anderem geistigen Eigentum beruhen und die der
 Verkäufer bei Vertragsabschluss kannte oder über die er nicht in Unkenntnis sein
 konnte, vorausgesetzt, das Recht oder der Anspruch beruht auf gewerblichem oder
 anderem geistigen Eigentum:
-a)
-
-nach dem Recht des Staates, in dem die Ware weiterverkauft oder in dem sie
-in anderer Weise verwendet wird oder verwendet werden soll, wenn die Par-
 
 11
 
@@ -566,8 +557,12 @@ in anderer Weise verwendet wird oder verwendet werden soll, wenn die Par-
 
 Obligationenrecht
 
-teien bei Vertragsabschluss in Betracht gezogen haben, dass die Ware dort
+a)
+
+nach dem Recht des Staates, in dem die Ware weiterverkauft oder in dem sie
+in anderer Weise verwendet wird oder verwendet werden soll, wenn die Parteien bei Vertragsabschluss in Betracht gezogen haben, dass die Ware dort
 weiterverkauft oder verwendet wird, oder
+
 b)
 
 in jedem anderen Falle nach dem Recht des Staates, in dem der Käufer seine
@@ -620,7 +615,6 @@ andere Rechte ausübt.
 3 Übt der Käufer ein Recht wegen Vertragsverletzung aus, so darf ein Gericht oder
 
 Schiedsgericht dem Verkäufer keine zusätzliche Frist gewähren.
-
 12
 
 Verträge über den internationalen Warenkauf
@@ -662,10 +656,10 @@ nach diesem Übereinkommen zu verlangen.
 
 men will, und entspricht der Käufer der Aufforderung nicht innerhalb einer angemessenen Frist, so kann der Verkäufer innerhalb der in seiner Aufforderung angegebenen Frist erfüllen. Der Käufer kann vor Ablauf dieser Frist kein Recht ausüben,
 das mit der Erfüllung durch den Verkäufer unvereinbar ist.
-3 Zeigt der Verkäufer dem Käufer an, dass er innerhalb einer bestimmten Frist erfül-
+3 Zeigt der Verkäufer dem Käufer an, dass er innerhalb einer bestimmten Frist
 
-len wird, so wird vermutet, dass die Anzeige eine Aufforderung an den Käufer nach
-Absatz 2 enthält, seine Entscheidung mitzuteilen.
+erfüllen wird, so wird vermutet, dass die Anzeige eine Aufforderung an den Käufer
+nach Absatz 2 enthält, seine Entscheidung mitzuteilen.
 4 Eine Aufforderung oder Anzeige des Verkäufers nach den Absätzen 2 oder 3 ist
 
 nur wirksam, wenn der Käufer sie erhalten hat.
@@ -765,16 +759,18 @@ Art. 57
 1 Ist der Käufer nicht verpflichtet, den Kaufpreis an einem anderen bestimmten Ort
 
 zu zahlen, so hat er ihn dem Verkäufer wie folgt zu zahlen:
-a)
-
-am Ort der Niederlassung des Verkäufers oder,
 
 15
 
 0.221.211.1
-b)
 
 Obligationenrecht
+
+a)
+
+am Ort der Niederlassung des Verkäufers oder,
+
+b)
 
 wenn die Zahlung gegen Übergabe der Ware oder von Dokumenten zu leisten ist, an dem Ort, an dem die Übergabe stattfindet.
 
@@ -952,9 +948,9 @@ Verkäufers zu übernehmen, so geht die Gefahr über, sobald die Lieferung fäll
 und der Käufer Kenntnis davon hat, dass ihm die Ware an diesem Ort zur Verfügung
 steht.
 3 Betrifft der Vertrag Ware, die noch nicht individualisiert ist, so gilt sie erst dann als
-
 dem Käufer zur Verfügung gestellt, wenn sie eindeutig dem Vertrag zugeordnet
 worden ist.
+
 Art. 70
 Hat der Verkäufer eine wesentliche Vertragsverletzung begangen, so berühren die
 Artikel 67, 68 und 69 nicht die dem Käufer wegen einer solchen Verletzung zustehenden Rechte.
@@ -970,15 +966,18 @@ Art. 71
 
 abschluss herausstellt, dass die andere Partei einen wesentlichen Teil ihrer Pflichten
 nicht erfüllen wird:
-a)
 
-wegen eines schwerwiegenden Mangels ihrer Fähigkeit, den Vertrag zu erfüllen, oder ihrer Zahlungsfähigkeit oder
 19
 
 0.221.211.1
-b)
 
 Obligationenrecht
+
+a)
+
+wegen eines schwerwiegenden Mangels ihrer Fähigkeit, den Vertrag zu erfüllen, oder ihrer Zahlungsfähigkeit oder
+
+b)
 
 wegen ihres Verhaltens bei der Vorbereitung der Erfüllung oder bei der Erfüllung des Vertrages.
 
@@ -1095,6 +1094,7 @@ wenn der Dritte selbst ebenfalls nach Absatz 1 befreit wäre, sofern Absatz 1
 auf ihn Anwendung fände.
 
 3 Die in diesem Artikel vorgesehene Befreiung gilt für die Zeit, während der der
+
 Hinderungsgrund besteht.
 4 Die Partei, die nicht erfüllt, hat den Hinderungsgrund und seine Auswirkung auf
 
@@ -1170,8 +1170,9 @@ b)
 
 Obligationenrecht
 
-wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben,
-in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
+wenn es ihm unmöglich ist, die Ware ganz oder teilweise zurückzugeben
+oder sie ganz oder teilweise im wesentlichen in dem Zustand zurückzugeben, in dem er sie erhalten hat, er aber dennoch die Aufhebung des Vertrages
+erklärt oder vom Verkäufer Ersatzlieferung verlangt hat.
 
 Abschnitt VI
 Erhaltung der Ware
@@ -1257,15 +1258,16 @@ Art. 92
 Genehmigung oder dem Beitritt erklären, dass Teil II dieses Übereinkommens für
 ihn nicht verbindlich ist oder dass Teil III dieses Übereinkommens für ihn nicht
 verbindlich ist.
-2 Ein Vertragsstaat, der eine Erklärung nach Absatz 1 zu Teil II oder Teil III dieses
 
-Übereinkommens abgegeben hat, ist hinsichtlich solcher Gegenstände, die durch den
 25
 
 0.221.211.1
 
 Obligationenrecht
 
+2 Ein Vertragsstaat, der eine Erklärung nach Absatz 1 zu Teil II oder Teil III dieses
+
+Übereinkommens abgegeben hat, ist hinsichtlich solcher Gegenstände, die durch den
 Teil geregelt werden, auf den sich die Erklärung bezieht, nicht als Vertragsstaat im
 Sinne des Artikels 1 Absatz 1 zu betrachten.
 Art. 93
@@ -1276,7 +1278,9 @@ Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass die
 Übereinkommen sich auf alle seine Gebietseinheiten oder nur auf eine oder mehrere
 derselben erstreckt; er kann seine Erklärung jederzeit durch eine neue Erklärung
 ändern.
-2 Die Erklärungen sind dem Depositar zu notifizieren und haben ausdrücklich anzugeben, auf welche Gebietseinheiten das Übereinkommen sich erstreckt.
+2 Die Erklärungen sind dem Depositar zu notifizieren und haben ausdrücklich an-
+
+zugeben, auf welche Gebietseinheiten das Übereinkommen sich erstreckt.
 3 Erstreckt sich das Übereinkommen aufgrund einer Erklärung nach diesem Artikel
 
 auf eine oder mehrere, jedoch nicht auf alle Gebietseinheiten eines Vertragsstaats
@@ -1299,6 +1303,7 @@ werden, Rechtsvorschriften, die denen eines oder mehrerer Nichtvertragsstaaten
 gleich sind oder sehr nahe kommen, so kann er jederzeit erklären, dass das Übereinkommen auf Kaufverträge oder ihren Abschluss keine Anwendung findet, wenn die
 Parteien ihre Niederlassung in diesen Staaten haben.
 3 Wird ein Staat, auf den sich eine Erklärung nach Absatz 2 bezieht, Vertragsstaat,
+
 so hat die Erklärung von dem Tag an, an dem das Übereinkommen für den neuen
 Vertragsstaat in Kraft tritt, die Wirkung einer nach Absatz 1 abgegebenen Erklärung,
 vorausgesetzt, dass der neue Vertragsstaat sich einer solchen Erklärung anschliesst
@@ -1314,7 +1319,10 @@ Art. 95
 Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass Artikel 1 Absatz 1 Buchstabe b für ihn
 nicht verbindlich ist.
 Art. 96
-Ein Vertragsstaat, nach dessen Rechtsvorschriften Kaufverträge schriftlich zu schliessen oder nachzuweisen sind, kann jederzeit eine Erklärung nach Artikel 12 abgeben, dass die Bestimmungen der Artikel 11 und 29 oder des Teils 11 dieses Übereinkommens, die für den Abschluss eines Kaufvertrages, seine Änderung oder
+Ein Vertragsstaat, nach dessen Rechtsvorschriften Kaufverträge schriftlich zu
+schliessen oder nachzuweisen sind, kann jederzeit eine Erklärung nach Artikel 12
+abgeben, dass die Bestimmungen der Artikel 11 und 29 oder des Teils 11 dieses
+Übereinkommens, die für den Abschluss eines Kaufvertrages, seine Änderung oder
 Aufhebung durch Vereinbarung oder für ein Angebot, eine Annahme oder eine
 sonstige Willenserklärung eine andere als die schriftliche Form gestatten, nicht
 gelten, wenn eine Partei ihre Niederlassung in diesem Staat hat.
@@ -1322,11 +1330,9 @@ Art. 97
 1 Erklärungen, die nach diesem Übereinkommen bei der Unterzeichnung abgegeben
 
 werden, bedürfen der Bestätigung bei der Ratifikation, Annahme oder Genehmigung.
-2 Erklärungen
+2 Erklärungen und Bestätigungen von Erklärungen bedürfen der Schriftform und
 
-und Bestätigungen von Erklärungen bedürfen der Schriftform und
 sind dem Depositar zu notifizieren.
-
 3 Eine Erklärung wird gleichzeitig mit dem Inkrafttreten dieses Übereinkommens für
 
 den betreffenden Staat wirksam. Eine Erklärung, die dem Depositar nach diesem
@@ -1341,9 +1347,8 @@ zeit durch eine an den Depositar gerichtete schriftliche Notifikation zurückneh
 Eine solche Rücknahme wird am ersten Tag des Monats wirksam, der auf einen
 Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Depositar
 folgt.
-5 Die
+5 Die Rücknahme einer nach Artikel 94 abgegebenen Erklärung macht eine von
 
-Rücknahme einer nach Artikel 94 abgegebenen Erklärung macht eine von
 einem anderen Staat nach Artikel 94 abgegebene, darauf bezogene Erklärung von
 dem Tag an unwirksam, an dem die Rücknahme wirksam wird.
 Art. 98
@@ -1415,12 +1420,10 @@ Art. 101
 1 Ein Vertragsstaat kann dieses Übereinkommen oder dessen Teil II oder Teil III
 
 durch eine an den Depositar gerichtete schriftliche Notifikation kündigen.
-2 Eine Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitab-
+2 Eine Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeit-
 
-schnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt. Ist
-in der Notifikation eine längere Kündigungsfrist angegeben, so wird die Kündigung
-nach Ablauf dieser längeren Frist nach Eingang der Notifikation beim Depositar
-wirksam.
+abschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt.
+Ist in der Notifikation eine längere Kündigungsfrist angegeben, so wird die Kündigung nach Ablauf dieser längeren Frist nach Eingang der Notifikation beim Depositar wirksam.
 Geschehen zu Wien, am 11. April 1980 in einer Urschrift in arabischer, chinesischer,
 englischer, französischer, russischer und spanischer Sprache, wobei jeder Wortlaut
 gleichermassen verbindlich ist.
@@ -1434,204 +1437,172 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Obligationenrecht
 
-Geltungsbereich am 27. April 20063
+Geltungsbereich am 4. März 20093
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Ägypten
+6. Dezember 1982 B
 Argentinien*
-Australien*
-Australische Aussenbesitzungen mit Ausnahme
-der Weihnachtsinsel, der
-Kokos-Inseln (Keeling)
-und der Ashmore- und
-Cartier-Inseln
-Bundesstaaten Australiens
-und Territorien Australiens auf dem Kontinent
-Belarus*
-Belgien
-Bosnien und Herzegowina
-Bulgarien
-Burundi
-Chile*
-China*
-Dänemark*
-Deutschland*
-Ekuador
-Estland*
-Finnland*
-Frankreich
-Gabun
-Georgien
-Griechenland
-Guinea
-Honduras
-Irak
-Island*
-Israel
-Italien
-Kanada*
-Kirgisistan
-Kolumbien
-Korea (Süd-)
-Kroatien
-Kuba
-
-6. Dezember
 19. Juli
-17. März
-
-1982 B
 1983 B
+Armenien*
+2. Dezember 2008 B
+Australien*
+17. März
 1988 B
-
-1. Januar
-1. Januar
-1. April
-
-1988
-1988
-1989
-
+Australische Aussenbesitzungen
+mit Ausnahme der Weihnachtsinsel, der Kokos-Inseln
+(Keeling) und der Ashmoreund Cartier-Inseln
 17. März
-
 1988
-
-1. April
-
-1989
-
+Bundesstaaten Australiens und
+Territorien Australiens auf dem
+Kontinent
 17. März
+1988
+Belarus*
 9. Oktober
-31. Oktober
-12. Januar
-9. Juli
-4. September
-7. Februar
-11. Dezember
-14. Februar
-21. Dezember
-27. Januar
-20. September
-15. Dezember
-6. August
-15. Dezember
-16. August
-12. Januar
-23. Januar
-10. Oktober
-5. März
-10. Mai
-22. Januar
-11. Dezember
-23. April
-11. Mai
-10. Juli
-17. Februar
-8. Juni
-2. November
-
-1988
 1989 B
+Belgien
+31. Oktober
 1996 B
+Bosnien und Herzegowina
+12. Januar
 1994 N
+Bulgarien
+9. Juli
 1990 B
-1998 B
+Burundi
+4. September 1998 B
+Chile*
+7. Februar
 1990
-1986
+China*
+11. Dezember 1986
+Dänemark*
+14. Februar
 1989
-1989
+Deutschland*
+21. Dezember 1989
+Ecuador
+27. Januar
 1992 B
-1993 B
-1987
+El Salvador
+27. November 2006 B
+Estland*
+20. September 1993 B
+Finnland*
+15. Dezember 1987
+Frankreich
+6. August
 1982
-2004 B
+Gabun
+15. Dezember 2004 B
+Georgien
+16. August
 1994 B
+Griechenland
+12. Januar
 1998 B
+Guinea
+23. Januar
 1991 B
+Honduras
+10. Oktober
 2002 B
+Irak
+5. März
 1990 B
+Island*
+10. Mai
 2001 B
+Israel
+22. Januar
 2002 B
-1986
+Italien
+11. Dezember 1986
+Japan
+1. Juli
+2008 B
+Kanada*
+23. April
 1991 B
-1999 B
-2001 B
-2004 B
-1998 N
-1994 B
 
 3
 
 30
 
-In-Kraft-Treten
+Inkrafttreten
+
+1. Januar
+1. Januar
+1. Januar
+1. April
+
+1988
+1988
+2010
+1989
 
 1. April
-1. November
-1. November
+
+1989
+
+1. April
+1989
+1. November 1990
+1. November 1997
 6. März
-1. August
-1. Oktober
-1. März
-1. Januar
-1. März
-1. Januar
-1. Februar
-1. Oktober
-1. Januar
-1. Januar
-1. Januar
-1. September
-1. Februar
-1. Februar
-1. November
-1. April
-1. Juni
-1. Februar
-1. Januar
-1. Mai
-1. Juni
-1. August
-1. März
-8. Oktober
-1. Dezember
-
-1989
-1990
-1997
 1992
+1. August
 1991
+1. Oktober
 1999
+1. März
 1991
+1. Januar
 1988
+1. März
 1990
+1. Januar
 1991
+1. Februar
 1993
+1. Dezember 2007
+1. Oktober
 1994
+1. Januar
 1989
+1. Januar
 1988
+1. Januar
 2006
-1995
+1. September 1995
+1. Februar
 1999
+1. Februar
 1992
-2003
+1. November 2003
+1. April
 1991
+1. Juni
 2002
+1. Februar
 2003
+1. Januar
 1988
+1. August
+2009
+1. Mai
 1992
-2000
-2002
-2005
-1991
-1995
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.221.211.1
 
@@ -1641,17 +1612,28 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Kirgisistan
+Kolumbien
+Korea (Süd-)
+Kroatien
+Kuba
 Lesotho
 Lettland*
+Libanon
 Liberia
 Litauen*
 Luxemburg*
 Mauretanien
+Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Neuseeland*
 Niederlande
 Aruba
@@ -1663,11 +1645,10 @@ Polen
 Rumänien
 Russland*
 Sambia
-St. Vincent und die
-Grenadinen*
+St. Vincent und die Grenadinen*
 Schweden*
 Schweiz
-Serbien und Montenegro
+Serbien
 Singapur*
 Slowakei*
 Slowenien
@@ -1678,179 +1659,193 @@ Uganda
 Ukraine*
 Ungarn*
 Uruguay
-Usbekistan
-Vereinigte Staaten*
-Zypern
 
+11. Mai
+1999 B
+10. Juli
+2001 B
+17. Februar
+2004 B
+8. Juni
+1998 N
+2. November 1994 B
 18. Juni
-31. Juli
-16. September
-18. Januar
-30. Januar
-20. August
-29. Dezember
-13. Oktober
-31. Dezember
-22. September
-13. Dezember
-13. Dezember
-20. Juli
-29. Dezember
-13. Januar
-25. März
-19. Mai
-22. Mai
-16. August
-6. Juni
-
 1981
+31. Juli
 1997 B
-2005 B
+21. November 2008 B
+16. September 2005 B
+18. Januar
 1995 B
+30. Januar
 1997 B
+20. August
 1999 B
-1987 B
+22. November 2006 N
+29. Dezember 1987 B
+13. Oktober
 1994 B
-1997 B
-1994 B
-1990
-1990
+31. Dezember 1997 B
+23. Oktober
+2006 N
+22. September 1994 B
+13. Dezember 1990
+13. Dezember 1990
+20. Juli
 1988
-1987
+29. Dezember 1987
+13. Januar
 2006 B
+25. März
 1999 B
+19. Mai
 1995
+22. Mai
 1991 B
+16. August
 1990 B
+6. Juni
 1986 B
-
-1. Januar
-1. August
-1. Oktober
-1. Februar
-1. Februar
-1. September
-1. Januar
-1. November
-1. Januar
-1. Oktober
-1. Januar
-1. Januar
-1. August
-1. Januar
-1. Februar
-1. April
-1. Juni
-1. Juni
-1. September
-1. Januar
-
-1988
-1998
-2006
-1996
-1998
-2000
-1989
-1995
-1999
-1995
-1992
-1992
-1989
-1989
-2007
-2000
-1996
-1992
-1991
-1988
-
-12. September
-15. Dezember
+12. September 2000 B
+15. Dezember 1987
 21. Februar
+1990 B
 12. März
-16. Februar
-28. Mai
-7. Januar
-24. Juli
-19. Oktober
-30. September
-12. Februar
-3. Januar
-16. Juni
-25. Januar
-27. November
-11. Dezember
-7. März
-
-2000 B
-1987
-1990 B
 2001 N
+16. Februar
 1995
+28. Mai
 1993 N
+7. Januar
 1994 N
+24. Juli
 1990 B
+19. Oktober
 1982 B
-1993 N
+30. September 1993 N
+12. Februar
 1992 B
+3. Januar
 1990 B
+16. Juni
 1983
+25. Januar
 1999 B
-1996 B
-1986
-2005 B
 
-1. Oktober
-1. Januar
-1. März
-27. April
-1. März
-1. Januar
-25. Juni
-1. August
-1. Januar
-1. Januar
-1. März
-1. Februar
-1. Januar
-1. Februar
-1. Dezember
-1. Januar
-1. April
-
-2001
-1989
-1991
-1992
-1996
-1993
-1991
-1991
-1988
-1993
-1993
-1991
-1988
+1. Juni
 2000
-1997
+1. August
+2002
+1. März
+2005
+8. Oktober
+1991
+1. Dezember 1995
+1. Januar
 1988
+1. August
+1998
+1. Dezember 2009
+1. Oktober
 2006
-
-*
-
-In-Kraft-Treten
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+1. Februar
+1996
+1. Februar
+1998
+1. September 2000
+17. November 1991
+1. Januar
+1989
+1. November 1995
+1. Januar
+1999
+3. Juni
+2006
+1. Oktober
+1995
+1. Januar
+1992
+1. Januar
+1992
+1. August
+1989
+1. Januar
+1989
+1. Februar
+2007
+1. April
+2000
+1. Juni
+1996
+1. Juni
+1992
+1. September 1991
+1. Januar
+1988
+1. Oktober
+2001
+1. Januar
+1989
+1. März
+1991
+27. April
+1992
+1. März
+1996
+1. Januar
+1993
+25. Juni
+1991
+1. August
+1991
+1. Januar
+1988
+1. Januar
+1993
+1. März
+1993
+1. Februar
+1991
+1. Januar
+1988
+1. Februar
+2000
 
 31
 
 0.221.211.1
 
+Obligationenrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Usbekistan
+Vereinigte Staaten*
+Zypern
+
+27. November 1996 B
+11. Dezember 1986
+7. März
+2005 B
+
+1. Dezember 1997
+1. Januar
+1988
+1. April
+2006
+
+*
+
 32
 
-Obligationenrecht
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
