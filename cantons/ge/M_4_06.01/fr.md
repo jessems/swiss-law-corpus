@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175629/fr"
+version: "2009-03-05"
+source: "https://www.lexfind.ch/tolv/175632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Art. 7 Délivrance des permis
 1 Les permis journaliers pour la pêche dans le lac Léman et la pêche en rivières sont délivrés par les postes de gendarmerie du canton, ainsi que par les marchands d’articles de pêche
 et par les loueurs de bateaux agréés par le département.
 2 Pour l’obtention de tous les autres permis, une requête sur formule officielle doit être adressée au service.
-3 Les permis ne sont délivrés que si toutes les conditions préalables fixées par la loi sont remplies. (2)
+3 Les permis ne sont délivrés que si toutes les conditions préalables fixées par la législation fédérale et cantonale sont remplies. (6)
 4 Les titulaires de permis sont tenus de se procurer la législation et les documents officiels qui concernent l’exercice de la pêche.
 Art. 8 (2) Durée de validité des permis
 1 Les permis annuels sont valables jusqu'au 31 décembre de l'année pour laquelle ils ont été établis, les permis journaliers le jour qu'ils indiquent.
@@ -75,10 +75,7 @@ a) permis annuel
 
 80 F
 
-b) permis journalier
-
-20 F
-
+b) permis journalier 20 F
 2 Il est accordé une réduction de 50% pour les permis annuels :
 a) aux enfants de moins de 16 ans révolus à la date du 31 décembre de l’année qui précède celle de validité du permis;
 b) aux personnes domiciliées dans le canton de Genève, bénéficiant des prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité,
@@ -96,8 +93,8 @@ Art. 12 Procédure de délégation
 2 Le département fait paraître dans la Feuille d’avis officielle des avis visant à informer le public de la mise au concours, en vue de leur gestion, d’étangs destinés à la pêche, aménagés
 par l’Etat ou à sa demande, de certains secteurs de rivières ou d’installations d’élevage de poissons destinés au repeuplement.
 3 Un délai de 30 jours est imparti aux intéressés pour faire valoir leur candidature.
-
 4 Les candidatures doivent être adressées à la commission de la pêche, qui choisit le gestionnaire de l’objet.
+
 5 Il appartient au département d’approuver ce choix et d’envoyer au gestionnaire désigné, pour signature, la convention, qui est ensuite signée par le département et la commission de
 la pêche;
 6 La proposition de la commission de la pêche sera, notamment, refusée par le département, s’il apparaît que le candidat n’est pas en mesure de répondre aux conditions posées par
@@ -106,8 +103,8 @@ la convention.
 Chapitre III Exercice de la pêche (Lac Léman excepté)
 Section 1 Conditions de capture des poissons
 Art. 13 Méthodes et engins de pêche prohibés
-1 La pêche les pieds dans l’eau est interdite dans tous les cours d’eau, sauf dans l’Arve et le Rhône, avant la date de l’ouverture de l’ombre. Toutefois, en tout temps et sous sa
-responsabilité, le pêcheur peut traverser la rivière par le trajet le plus court.
+1 La pêche les pieds dans l'eau est interdite dans tous les cours d'eau, sauf dans l'Arve et le Rhône, avant la date de l'ouverture de l'ombre. Elle est interdite toute l'année dans le
+Foron. Toutefois, en tout temps et sous sa responsabilité, le pêcheur peut traverser les cours d'eau par le trajet le plus court.(6)
 2 Sont prohibés (modes de pêche) :
 a) l’emploi simultané de plusieurs lignes;
 b) la pêche au moyen d’une canne ou d’une ligne non tenue à la main, sauf dans le Rhône et dans l’Arve, où la canne ou la ligne doit être sous la surveillance continue du
@@ -126,8 +123,8 @@ d) la pêche au moyen d'amorce autre que ver de terre, dandinette, poisson mort 
 l'ombre, sauf dans le Rhône et dans l'Arve. (1)
 4 Sont prohibés (autres) :
 a) la pêche à partir d’un bateau sauf dans le Rhône :
-1° entre le pont Butin et la passerelle de Chèvres toute l’année;
-2° entre la passerelle de Chèvres et les bouées d’interdiction de navigation situées en amont du barrage de Verbois du 1 er avril au 30 septembre;
+1° entre le pont Butin et la passerelle de Chèvres toute l’année,
+2° entre la passerelle de Chèvres et les bouées d’interdiction de navigation situées en amont du barrage de Verbois du 1 er avril au 30 septembre,
 3° entre le pont de La Plaine et le barrage de Chancy-Pougny du 1 er avril au 30 septembre; (2)
 b) tous procédés, ainsi que l’usage de tous engins destinés à capturer le poisson autrement que par la bouche. Toutefois, l’emploi de l’épuisette ou de la gaffe est autorisé pour
 retirer de l’eau le poisson déjà ferré; cette mesure ne s’applique pas à la capture des amorces au moyen d’engins autorisés;
@@ -160,22 +157,26 @@ mars jusqu’à la veille de l’ouverture de l’ombre. Elle est ensuite autori
 Art. 15 Taille minimale de capture
 1 La taille du poisson est mesurée du bout du museau à l’extrémité de la nageoire caudale normalement déployée.
 2 Les poissons ne peuvent être conservés que s’ils ont atteint la taille minimale suivante :
-a)
+a) truites de rivière, de lac (Salmo trutta) et arc-en-ciel :
+1°
 
-truites de rivière, de lac (Salmo trutta) et arc-en-ciel :
-1° dans le Rhône
+dans le Rhône
 
 35 cm
 
-2° dans l'Allondon
+2°
+
+dans l'Allondon
 
 33 cm
 
-3° dans la Versoix
+3°
 
-30 cm
+dans la Versoix
 
-4° dans tous les autres cours d'eau
+4°
+
+dans tous les autres cours d'eau
 
 25 cm(2)
 
@@ -221,18 +222,20 @@ carpe (Cyprinus carpio)
 
 20 cm
 
+30 cm
+
 3 Le poisson capturé qui n’atteint pas la dimension réglementaire ou pris pendant une période de protection doit être remis à l’eau immédiatement et correctement, mort ou vivant.
 4 Ces mesures ne s’appliquent ni aux poissons destinés au repeuplement, ni aux poissons destinés à la consommation et provenant d’une pisciculture. Dans ces cas, il incombe au
 détenteur des poissons d’en prouver la provenance.
 Art. 16 Comportement
 1 Lorsque le pêcheur doit remettre le poisson à l’eau, il doit couper le fil, au moins 5 cm hors de la bouche, si l’hameçon est engagé trop profondément dans sa gorge.
 2 Si le poisson capturé est nettoyé et vidé au bord de la rivière, il est interdit de lui enlever la tête.
-
 3 Les pêcheurs doivent éviter tous les mauvais traitements à l’égard du poisson. Les poissons qui ne sont pas gardés vivants dans de l’eau doivent être tués immédiatement afin
 d’éviter toute agonie.
 4 L’abandon de matériaux et de déchets de toute nature hors des lieux destinés à cet effet est formellement interdit.
 Art. 17 Limitations
 1 Les prises journalières de salmonidés sont limitées à 3 pièces au maximum, parmi lesquelles un ombre au plus.
+
 2 Les prises journalières de perches sont limitées à 80 pièces au maximum.
 3 Les prises journalières de brochets sont limitées à 3 pièces au maximum. (2)
 4 Les prises mensuelles de truites sont limitées à 10 pièces au maximum. (2)
@@ -244,21 +247,22 @@ La pêche est ouverte, sous réserve des mesures de protection énoncées aux ar
 a) toute l'année dans le Rhône entre la passerelle du Lignon et les bouées situées à l'amont du barrage de Verbois, ainsi que de l'aval du pont de la Plaine jusqu'à la sortie du
 territoire genevois;
 b) du premier samedi de mars au dernier dimanche soir d'octobre, dans tout le Rhône et dans l'Arve;
-c) du premier samedi de mars au dernier dimanche soir de septembre, dans toutes les autres rivières.
+c) du premier samedi de mars au dernier dimanche soir de septembre, dans toutes les autres rivières, hormis les secteurs limitrophes mentionnés à la lettre d; (6)
+d) du deuxième samedi de mars au dernier dimanche soir de septembre pour tous les secteurs limitrophes avec la France, à l'exception du Rhône. (6)
 Art. 19(2) Heures de pêche
 1 La pêche ne peut débuter qu’une demi-heure avant le lever du soleil et doit se terminer au plus tard une demi-heure après le coucher du soleil (selon l’éphéméride). Le jour de
-l’ouverture défini à l’article 18, lettres b et c, la pêche est autorisée à partir de 7 h.
+l’ouverture défini à l’article 18, lettres b, c et d, la pêche est autorisée à partir de 7 h.(6)
 Pêche de nuit
 
 2 La pêche de nuit est autorisée :
 a) dans le Rhône depuis les ponts et quais, entre le pont du Mont-Blanc (côté aval uniquement) et le pont de Sous-Terre inclus;
 b) dans l'Arve depuis le pont du Val d'Arve (côté aval uniquement), le pont de la Fontenette, le pont de Carouge, le pont des Acacias, la passerelle de l'Ecole de Médecine, le
 pont de Saint-Georges et la passerelle du Bois-de-la-Bâtie.
-Toutefois, le jour de l’ouverture défini à l’article 18, lettres b et c, la pêche n'est autorisée qu'à partir de 7 h.
+Toutefois, le jour de l’ouverture défini à l’article 18, lettres b, c et d, la pêche n’est autorisée qu’à partir de 7 h. (6)
 Art. 20 Jours de trêve
 1 Durant la période d’ouverture de la pêche, celle-ci est interdite les jours impairs.
 2 Cette interdiction n’est pas applicable :
-a) les samedis, dimanches et jours fériés prévus par la loi sur les jours fériés, du 3 novembre 1951 (Vendredi-Saint, lundi de Pâques, Ascension, lundi de Pentecôte,1 er août,
+a) les samedis, dimanches et jours fériés prévus par la loi sur les jours fériés, du 3 novembre 1951 (Vendredi-Saint, lundi de Pâques, Ascension, lundi de Pentecôte, 1 er août,
 Jeûne genevois(a));
 b) le 1 er mai et le 1 er juin;
 c) dans le Rhône, l’Arve et les tronçons de rivières formant frontière avec un Etat voisin, ces tronçons étant délimités en amont et en aval par des écriteaux portant la mention
@@ -282,30 +286,28 @@ Section 3 Interdictions
 Art. 23 Lieux où la pêche est interdite
 1 La pêche, y compris celle des amorces, est interdite toute l’année dans les secteurs suivants, délimités en principe par des écriteaux :
 a) Rhône :
-1° depuis l’île Rousseau et la passerelle qui y conduit;
-2° depuis le pont de la Coulouvrenière et le côté amont du pont des Bergues; (2)
+1° depuis l’île Rousseau et la passerelle qui y conduit,
+2° depuis le pont de la Coulouvrenière et le côté amont du pont des Bergues, (2)
 3° depuis le bâtiment des forces motrices de la Coulouvrenière, ainsi que depuis le tronçon de la promenade des Lavandières situé entre les Halles de l'Ile et le pont de la
-Coulouvrenière;(2)
+Coulouvrenière,(2)
 4° en amont et en aval du barrage du Seujet, depuis une ligne passant par la façade ouest du bâtiment des forces motrices (petite aile) jusqu’à une ligne passant par la
-façade ouest du dernier bâtiment de la rue de la Coulouvrenière (n° 1) côté Rhône;
-5° entre les bouées d’interdiction de navigation et le barrage de Verbois;
-6° entre le barrage de Verbois et l'écriteau d'interdiction placé en aval de l'échelle à poissons du barrage; (2)
+façade ouest du dernier bâtiment de la rue de la Coulouvrenière (n° 1) côté Rhône,
+5° entre les bouées d’interdiction de navigation et le barrage de Verbois,
+6° entre le barrage de Verbois et l'écriteau d'interdiction placé en aval de l'échelle à poissons du barrage, (2)
 7° (2)
-8° dans les étangs inclus dans des réserves naturelles ou des réserves biologiques forestières;
+8° dans les étangs inclus dans des réserves naturelles ou des réserves biologiques forestières,
 9° à l’usine de Chancy-Pougny, dans le secteur dont l’accès est interdit;
 b) Arve :
-1° à l’usine de Vessy, dans le secteur dont l’accès est interdit;
+1° à l’usine de Vessy, dans le secteur dont l’accès est interdit,
 2° depuis l’île située en amont du pont du val d’Arve;
 c) Versoix :
-1° dans la partie du canal de la Papeterie qui traverse les bâtiments de la papeterie;
+1° dans la partie du canal de la Papeterie qui traverse les bâtiments de la papeterie,
 2° dans les ouvrages de franchissement pour le poisson, ainsi que 25 m en aval et 25 m en amont de ceux-ci. Les ouvrages concernés sont la passe CFF, la passe du canal
 de la Papeterie, la passe Estier et la passe du canal du Martinet;(2)
 d) Aire :
 dans le tunnel de l’Aire, du pont Rouge à l’embouchure dans l’Arve;
-e) Foron :
-depuis la rive suisse du Foron;
-f) divers :
-dans les canaux et bassins d’élevage, ainsi que dans les ruisseaux ou dérivations de rivières aménagés pour la reproduction naturelle. (2)
+e) divers :
+dans les canaux et bassins d’élevage, ainsi que dans les ruisseaux ou dérivations de rivières aménagés pour la reproduction naturelle. (6)
 2 Le département peut faire poser des écriteaux restreignant ou interdisant la pêche dans des secteurs de rivières.
 3 Les engins de pêche, en particulier les lignes, ne doivent pas pénétrer dans des lieux où la pêche est interdite. (2)
 Art. 24 Vidange de Verbois
@@ -317,11 +319,11 @@ Art. 25 Libre passage
 personnes, animaux et véhicules.
 2 Ce droit de passage ne s’applique ni aux passerelles, ni aux enceintes d’installations techniques ou de chantiers dont l’accès est interdit, ni aux emplacements dangereux signalés
 comme tels, notamment à proximité d’installations hydrauliques.
-
 3 Reste réservé le passage pour la surveillance et l’entretien des cours d’eau.
 Art. 26 Jet d’objets et de substances
 Il est interdit d’entraver l’exercice de la pêche en jetant dans les eaux des objets et des substances qui sont de nature à éloigner les poissons ou à détériorer les engins de pêche.
 Art. 27 Entretien des véhicules automobiles et d'autres objets(2)
+
 Le nettoyage et l’entretien de tout véhicule ou d’autres objets de toute nature dans les cours d’eau ou à proximité de ceux-ci sont formellement interdits.
 Art. 28 Circulation des bateaux
 Pendant la période d’ouverture de la pêche, la navigation sur les rivières autres que le Rhône et l’Arve n’est admise que les jours impairs.
@@ -341,9 +343,9 @@ Chapitre IV Protection du milieu piscicole
 Art. 31 Requête
 Les requêtes pour l’obtention des autorisations d’interventions techniques, prévues à l’article 8 de la loi fédérale sur la pêche, du 21 juin 1991, doivent être présentées au service en 2
 exemplaires et comprendre au moins :
-a) un exposé des motifs,
-b) un plan de situation et un plan cadastral,
-c) des plans et coupes des ouvrages projetés,
+a) un exposé des motifs;
+b) un plan de situation et un plan cadastral;
+c) des plans et coupes des ouvrages projetés;
 d) un concept d’exploitation pour les installations de pisciculture.
 Art. 32 Etudes
 Il appartient à celui qui sollicite l’autorisation prévue à l’article 31 du présent règlement de mettre à la disposition du service les données et études permettant de déterminer les
@@ -382,7 +384,7 @@ h) de procéder au séquestre des permis de pêche et des carnets de contrôle, 
 i) de contraindre les pêcheurs à accoster;
 j) de procéder à tous les contrôles et interventions utiles lors d’atteintes aux eaux.
 
-Chapitre VII Dispositions finales
+Chapitre VII Dispositions finales et transitoires
 Art. 40 Clause abrogatoire
 Le règlement d’application de la loi sur la pêche, du 19 septembre 1988, est abrogé.
 Art. 41 Entrée en vigueur
@@ -415,18 +417,15 @@ R d’application de la loi sur la pêche
 28.02.2006
 30.05.2006
 11.11.2008
+25.02.2009
 
 28.02.2006
 30.05.2006
 11.11.2008
+05.03.2009
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
-et les jours fériés du 10.05.1844)25,
-36,
-38
-texte intégral (1-16).
-1-2.
-1-2.
+et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 13/3
 2. n. : 17/4-5, 23/3;
@@ -435,3 +434,6 @@ a. : 23/1a 7°
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/2b)
+6. n. : 18/d;
+n.t. : 7/3, 13/1, 18/c, 19/1 phr. 2, 19/2 phr. 2;
+a. : 23/1e (d. : 23/1f >> 23/1e)
