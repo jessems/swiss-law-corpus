@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2008-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20080819/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20080819-de-pdf-a.pdf"
+version: "2009-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20090306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20090306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 19. August 2008)
+(Stand am 25. Mai 2009)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -96,7 +96,7 @@ Art. 7
 1. Dieses Protokoll liegt für jeden Staat, der den Pakt unterzeichnet hat, zur Unterzeichnung auf.
 2. Dieses Protokoll bedarf der Ratifikation, die von allen Staaten vorgenommen
 werden kann, die den Pakt ratifiziert haben oder ihm beigetreten sind. Die Ratifikationsurkunden werden beim Generalsekretär der Vereinigten Nationen hinterlegt.
-3. Dieses Protokoll sieht jedem Staat, der den Pakt ratifiziert hat oder ihm beigetreten ist, zum Beitritt offen.
+3. Dieses Protokoll steht jedem Staat, der den Pakt ratifiziert hat oder ihm beigetreten ist, zum Beitritt offen.
 4. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär der Vereinten Nationen.
 5. Der Generalsekretär der Vereinten Nationen unterrichtet alle Staaten, die dieses
 Protokoll unterzeichnet haben oder ihm beigetreten sind, von der Hinterlegung jeder
@@ -147,7 +147,7 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe
 
-Geltungsbereich am 19. August 20084
+Geltungsbereich am 25. Mai 20094
 Vertragsstaaten
 
 Ratifikation
@@ -159,11 +159,13 @@ Inkrafttreten
 
 Albanien
 Andorra
+Argentinien
 Aserbaidschan*
 Australien
 Belgien
 Bosnien und Herzegowina
 Bulgarien
+Chile*
 Costa Rica
 Dänemark
 Deutschland**
@@ -192,13 +194,11 @@ Mexiko
 Moldau*
 Monaco
 Montenegro
-Mosambik
-Namibia
-Nepal
 
 17. Oktober
 2007 B
 22. September 2006
+2. September 2008
 22. Januar
 1999 B
 2. Oktober
@@ -208,6 +208,7 @@ Nepal
 2001
 10. August
 1999
+26. September 2008
 5. Juni
 1998
 24. Februar
@@ -257,15 +258,11 @@ Nepal
 2000 B
 23. Oktober
 2006 N
-21. Juli
-1993 B
-28. November 1994 B
-4. März
-1998 B
 
 17. Januar
 2008
 22. Dezember 2006
+2. Dezember 2008
 22. April
 1999
 11. Juli
@@ -275,6 +272,7 @@ Nepal
 16. Juni
 2001
 10. November 1999
+26. Dezember 2008
 5. September 1998
 24. Mai
 1994
@@ -324,12 +322,6 @@ Nepal
 2000
 3. Juni
 2006
-21. Oktober
-1993
-28. Februar
-1995
-4. Juni
-1998
 
 4
 
@@ -351,7 +343,11 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Mosambik
+Namibia
+Nepal
 Neuseeland
+Nicaragua
 Niederlande**a
 Aruba
 Niederländische Antillen
@@ -361,6 +357,7 @@ Panama
 Paraguay
 Philippinen
 Portugal
+Ruanda
 Rumänien
 San Marino
 Schweden**
@@ -378,15 +375,18 @@ Turkmenistan
 Ukraine
 Ungarn
 Uruguay
+Usbekistan
 Venezuela
-Vereinigtes Königreich
-Guernsey
-Insel Man
-Jersey
-Zypern
 
+21. Juli
+1993 B
+28. November 1994 B
+4. März
+1998 B
 22. Februar
 1990
+25. Februar
+2009
 26. März
 1991
 26. März
@@ -403,6 +403,7 @@ Zypern
 20. November 2007
 17. Oktober
 1990
+15. Dezember 2008 B
 27. Februar
 1991
 17. August
@@ -434,16 +435,20 @@ Zypern
 1994 B
 21. Januar
 1993
+23. Dezember 2008 B
 22. Februar
 1993
-10. Dezember 1999
-10. Dezember 1999
-10. Dezember 1999
-10. Dezember 1999
-10. September 1999 B
 
+21. Oktober
+1993
+28. Februar
+1995
+4. Juni
+1998
 11. Juli
 1991
+25. Mai
+2009
 11. Juli
 1991
 11. Juli
@@ -460,6 +465,8 @@ Zypern
 2008
 11. Juli
 1991
+15. März
+2009
 11. Juli
 1991
 17. November 2004
@@ -487,8 +494,38 @@ Zypern
 1994
 21. April
 1993
+23. März
+2009
 22. Mai
 1993
+
+6
+
+0.103.22
+
+Abschaffung der Todesstrafe
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Guernsey
+Insel Man
+Jersey
+Zypern
+
+10. Dezember 1999
+10. Dezember 1999
+10. Dezember 1999
+10. Dezember 1999
+10. September 1999 B
+
 10. März
 2000
 10. März
@@ -504,12 +541,18 @@ a
 *
 **
 
-6
-
 Für das Königreich in Europa.
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+7
+
+0.103.22
+
+8
+
+Menschenrechte und Grundfreiheiten
