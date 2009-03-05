@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20080617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20080617-fr-pdf-a.pdf"
+version: "2009-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20090306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20090306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 17 juin 2008)
+(Etat le 12 mars 2009)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -270,13 +270,16 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d’application le 17 juin 20086
+Champ d'application le 12 mars 20096
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Afghanistan*
+Albanie*
 Allemagne* **
 Andorre*
 Angola*
@@ -297,6 +300,7 @@ Botswana*
 Brésil*
 Bulgarie*
 Burkina Faso*
+Burundi*
 Cambodge*
 Canada*
 Cap-Vert*
@@ -310,13 +314,9 @@ Corée (Sud)*
 Costa Rica*
 Croatie*
 Cuba*
-Danemark*
-Groenland
-Iles Féroé
-Dominique*
-Egypte*
 
 24 septembre
+9 décembre
 13 décembre
 30 avril
 11 octobre
@@ -337,6 +337,7 @@ Egypte*
 27 janvier
 12 février
 6 juillet
+24 juin
 16 juillet
 7 juillet
 10 mai
@@ -350,17 +351,13 @@ Egypte*
 24 janvier
 13 mai
 9 février
-27 août
-23 octobre
-23 octobre
-20 septembre
-6 février
 
 6
 
 Entrée en vigueur
 
 2003 A
+2008 A
 2004
 2001
 2007 A
@@ -381,6 +378,7 @@ Entrée en vigueur
 2004
 2002
 2007
+2008
 2004
 2000
 2002 A
@@ -394,13 +392,9 @@ Entrée en vigueur
 2003
 2002
 2007
-2002
-2004
-2004
-2002 A
-2007 A
 
 24 octobre
+9 janvier
 13 janvier
 12 février
 11 novembre
@@ -418,9 +412,10 @@ Entrée en vigueur
 22 janvier
 10 novembre
 4 novembre
-26 février
+27 février
 12 mars
 5 août
+24 juillet
 16 août
 12 février
 10 juin
@@ -434,13 +429,9 @@ Entrée en vigueur
 24 février
 13 juin
 9 mars
-27 septembre
-23 novembre
-23 novembre
-20 octobre
-6 mars
 
 2003
+2009
 2005
 2002
 2007
@@ -461,6 +452,7 @@ Entrée en vigueur
 2004
 2002
 2007
+2008
 2004
 2002
 2002
@@ -472,11 +464,6 @@ Entrée en vigueur
 2002
 2004
 2003
-2002
-2007
-2002
-2004
-2004
 2002
 2007
 
@@ -493,7 +480,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Danemark*
+Groenland
+Iles Féroé
+Dominique*
+Egypte*
 El Salvador*
 Equateur*
 Erythrée*
@@ -505,6 +499,7 @@ Grèce*
 Guatemala*
 Honduras*
 Inde*
+Iraq*
 Irlande*
 Islande*
 Israël*
@@ -529,16 +524,14 @@ Maldives*
 Mali*
 Malte*
 Maroc*
+Maurice*
 Mexique*
-Moldova*
-Monaco*
-Mongolie*
-Monténégro*
-Mozambique*
-Namibie*
-Népal*
-Nicaragua*
 
+27 août
+23 octobre
+23 octobre
+20 septembre
+6 février
 18 avril
 7 juin
 16 février
@@ -550,6 +543,7 @@ Nicaragua*
 9 mai
 14 août
 30 novembre
+24 juin
 18 novembre
 1er octobre
 18 juillet
@@ -574,20 +568,18 @@ Nicaragua*
 16 mai
 9 mai
 22 mai
+12 février
 15 mars
-7 avril
-13 novembre
-6 octobre
-2 mai
-19 octobre
-16 avril
-3 janvier
-17 mars
 
 8
 
 Entrée en vigueur
 
+2002
+2004
+2004
+2002 A
+2007 A
 2002
 2004
 2005 A
@@ -599,6 +591,7 @@ Entrée en vigueur
 2002
 2002 A
 2005
+2008 A
 2002
 2001
 2005
@@ -623,16 +616,14 @@ Entrée en vigueur
 2002
 2002
 2002
+2009
 2002
-2004
-2001
-2004
-2007 S
-2004 A
-2002
-2007
-2005 A
 
+27 septembre
+23 novembre
+23 novembre
+20 octobre
+6 mars
 18 mai
 7 juillet
 16 mars
@@ -644,6 +635,7 @@ Entrée en vigueur
 9 juin
 14 septembre
 30 décembre
+24 juillet
 18 décembre
 12 février
 18 août
@@ -668,18 +660,16 @@ Entrée en vigueur
 16 juin
 9 juin
 22 juin
+12 mars
 15 avril
-7 mai
-12 février
-6 novembre
-3 juin
-19 novembre
-16 mai
-3 février
-17 avril
 
 2002
 2004
+2004
+2002
+2007
+2002
+2004
 2005
 2002
 2003
@@ -689,6 +679,7 @@ Entrée en vigueur
 2002
 2002
 2005
+2008
 2002
 2002
 2005
@@ -713,15 +704,8 @@ Entrée en vigueur
 2002
 2002
 2002
+2009
 2002
-2004
-2002
-2004
-2007
-2004
-2002
-2007
-2005
 
 0.107.1
 
@@ -731,11 +715,22 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Moldova*
+Monaco*
+Mongolie*
+Monténégro*
+Mozambique*
+Namibie*
+Népal*
+Nicaragua*
 Norvège* **
 Nouvelle-Zélande* b
 Oman*
 Ouganda*
+Ouzbékistan*
 Panama*
 Paraguay*
 Pérou*
@@ -746,11 +741,13 @@ Qatar*
 République tchèque*
 Roumanie*
 Royaume-Uni* **
+Russie*
 Rwanda*
 Saint-Siège*
 Sénégal*
 Serbie*
 Sierra Leone*
+Singapour*
 Slovaquie*
 Slovénie*
 Soudan*
@@ -764,18 +761,20 @@ Tchad*
 Thaïlande*
 Timor-Leste*
 Togo*
-Tunisie*
-Turkménistan*
-Turquie*
-Ukraine*
-Uruguay*
-Vanuatu*
-Venezuela*
 
+7 avril
+13 novembre
+6 octobre
+2 mai
+19 octobre
+16 avril
+3 janvier
+17 mars
 23 septembre
 12 novembre
 17 septembre
 6 mai
+23 décembre
 8 août
 27 septembre
 8 mai
@@ -786,11 +785,13 @@ Venezuela*
 30 novembre
 10 novembre
 24 juin
+24 septembre
 23 avril
 24 octobre
 3 mars
 31 janvier
 15 mai
+11 décembre
 7 juillet
 23 septembre
 26 juillet
@@ -804,20 +805,22 @@ Venezuela*
 27 février
 2 août
 28 novembre
-2 janvier
-29 avril
-4 mai
-11 juillet
-9 septembre
-26 septembre
-23 septembre
 
 Entrée en vigueur
 
+2004
+2001
+2004
+2007 S
+2004 A
+2002
+2007
+2005 A
 2003
 2001
 2004 A
 2002 A
+2008 A
 2001
 2002
 2002
@@ -828,11 +831,13 @@ Entrée en vigueur
 2001
 2001
 2003
+2008
 2002 A
 2001
 2004
 2003
 2002
+2008
 2006
 2004
 2005
@@ -846,18 +851,20 @@ Entrée en vigueur
 2006 A
 2004 A
 2005
-2003
-2005 A
-2004
-2005
-2003
-2007
-2003
 
+7 mai
+12 février
+6 novembre
+3 juin
+19 novembre
+16 mai
+3 février
+17 avril
 23 octobre
 12 février
 17 octobre
 6 juin
+23 janvier
 12 février
 27 octobre
 8 juin
@@ -868,11 +875,13 @@ Entrée en vigueur
 12 février
 12 février
 24 juillet
+24 octobre
 23 mai
 12 février
 3 avril
 28 février
 5 juin
+11 janvier
 7 août
 23 octobre
 26 août
@@ -886,54 +895,50 @@ Entrée en vigueur
 27 mars
 2 septembre
 28 décembre
-2 février
-29 mai
-4 juin
-11 août
-9 octobre
-26 octobre
-23 octobre
 
-2003
-2002
 2004
 2002
-2002
-2002
-2002
-2003
-2005
-2003
-2002
-2002
-2002
-2003
-2002
-2002
 2004
-2003
-2002
-2006
-2004
-2005
-2002
-2003
-2002
-2003
-2002
-2004
-2002
-2006
-2004
-2005
-2003
-2005
-2004
-2005
-2003
 2007
+2004
+2002
+2007
+2005
 2003
-
+2002
+2004
+2002
+2009
+2002
+2002
+2002
+2003
+2005
+2003
+2002
+2002
+2002
+2003
+2008
+2002
+2002
+2004
+2003
+2002
+2009
+2006
+2004
+2005
+2002
+2003
+2002
+2003
+2002
+2004
+2002
+2006
+2004
+2005
 9
 
 0.107.1
@@ -944,10 +949,26 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Tunisie*
+Turkménistan*
+Turquie*
+Ukraine*
+Uruguay*
+Vanuatu*
+Venezuela*
 Vietnam*
 Yémen*
 
+2 janvier
+29 avril
+4 mai
+11 juillet
+9 septembre
+26 septembre
+23 septembre
 20 décembre
 2 mars
 
@@ -959,12 +980,33 @@ b
 
 Entrée en vigueur
 
+2003
+2005 A
+2004
+2005
+2003
+2007
+2003
 2001
 2007 A
 
+2 février
+29 mai
+4 juin
+11 août
+9 octobre
+26 octobre
+23 octobre
 12 février
 2 avril
 
+2003
+2005
+2004
+2005
+2003
+2007
+2003
 2002
 2007
 
@@ -972,7 +1014,7 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
