@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20080617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20080617-de-pdf-a.pdf"
+version: "2009-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20090306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20090306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 17. Juni 2008)
+(Stand am 12. März 2009)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -203,8 +203,8 @@ Fakultativprot. zum Übereink. über die Rechte des Kindes
 
 Art. 7
 1. Die Vertragsstaaten arbeiten bei der Durchführung dieses Protokolls zusammen,
-so bei der Verhütung von Verstössen gegen das Protokoll sowie bei der Rehabilitation und sozialen Wiedereingliederung von Personen, die Opfer von Verstössen gegen
-das Protokoll geworden sind, einschliesslich technischer Zusammenarbeit und
+so bei der Verhütung von Verstössen gegen das Protokoll sowie bei der Rehabilitation und sozialen Wiedereingliederung von Personen, die Opfer von Verstössen
+gegen das Protokoll geworden sind, einschliesslich technischer Zusammenarbeit und
 finanzieller Unterstützung. Diese Unterstützung und Zusammenarbeit erfolgt in
 Absprache zwischen den betreffenden Vertragsstaaten und den zuständigen internationalen Organisationen.
 2. Vertragsstaaten, die hierzu in der Lage sind, leisten diese Unterstützung im
@@ -215,8 +215,9 @@ Art. 8
 zwei Jahren nach dem Inkrafttreten des Protokolls für den betreffenden Vertragsstaat
 einen Bericht mit umfassenden Angaben über die Massnahmen vor, die er zur
 Durchführung der Bestimmungen des Protokolls, einschliesslich derjenigen betreffend Teilnahme und Einziehung, ergriffen hat.
-2. Nach Abgabe des umfassenden Berichts nimmt jeder Vertragsstaat in die Berichte, die er dem Ausschuss für die Rechte des Kindes nach Artikel 44 des Übereinkommens vorlegt, alle weiteren Angaben in Bezug auf die Durchführung des Protokolls auf. Die anderen Vertragsstaaten des Protokolls legen alle fünf Jahre einen
-Bericht vor.
+2. Nach Abgabe des umfassenden Berichts nimmt jeder Vertragsstaat in die Berichte, die er dem Ausschuss für die Rechte des Kindes nach Artikel 44 des Übereinkommens vorlegt, alle weiteren Angaben in Bezug auf die Durchführung des
+Protokolls auf. Die anderen Vertragsstaaten des Protokolls legen alle fünf Jahre
+einen Bericht vor.
 3. Der Ausschuss für die Rechte des Kindes kann die Vertragsstaaten um weitere
 Angaben über die Durchführung des Protokolls ersuchen.
 Art. 9
@@ -288,7 +289,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 17. Juni 20088
+Geltungsbereich am 12. März 20098
 Vertragsstaaten
 
 Ratifikation
@@ -298,6 +299,7 @@ Inkrafttreten
 
 Afghanistan*
 Ägypten*
+Albanien*
 Andorra*
 Angola*
 Argentinien*
@@ -316,6 +318,7 @@ Botsuana*
 Brasilien*
 Bulgarien*
 Burkina Faso*
+Burundi*
 Chile*
 China*
 Hongkong
@@ -334,12 +337,11 @@ Frankreich*
 Griechenland*
 Guatemala*
 Heiliger Stuhl*
-Honduras*
-Indien*
 
 24. September 2003 B
 6. Februar
 2007 B
+9. Dezember 2008 B
 30. April
 2001
 11. Oktober
@@ -369,6 +371,8 @@ Indien*
 2002
 6. Juli
 2007
+24. Juni
+2008
 31. Juli
 2003
 20. Februar
@@ -403,14 +407,13 @@ Indien*
 2002
 24. Oktober
 2001
-14. August
-2002 B
-30. November 2005
 
 24. Oktober
 2003
 6. März
 2007
+9. Januar
+2009
 12. Februar
 2002
 11. November 2007
@@ -444,6 +447,8 @@ Indien*
 2002
 5. August
 2007
+24. Juli
+2008
 31. August
 2003
 20. März
@@ -476,8 +481,6 @@ Indien*
 2002
 12. Februar
 2002
-14. September 2002
-30. Dezember 2005
 
 8
 
@@ -498,6 +501,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Honduras*
+Indien*
+Irak*
 Irland*
 Island*
 Israel*
@@ -531,6 +537,7 @@ Malediven*
 Mali*
 Malta*
 Marokko*
+Mauritius*
 Mazedonien*
 Mexiko*
 Moldau*
@@ -538,9 +545,12 @@ Monaco*
 Mongolei*
 Montenegro*
 Mosambik*
-Namibia*
-Nepal*
 
+14. August
+2002 B
+30. November 2005
+24. Juni
+2008 B
 18. November 2002
 1. Oktober
 2001
@@ -599,6 +609,8 @@ Nepal*
 2002
 22. Mai
 2002
+12. Februar
+2009
 12. Januar
 2004
 15. März
@@ -612,11 +624,11 @@ Nepal*
 2007 N
 19. Oktober
 2004 B
-16. April
-2002
-3. Januar
-2007
 
+14. September 2002
+30. Dezember 2005
+24. Juli
+2008
 18. Dezember 2002
 12. Februar
 2002
@@ -677,6 +689,8 @@ Nepal*
 2002
 22. Juni
 2002
+12. März
+2009
 12. Februar
 2004
 15. April
@@ -689,11 +703,6 @@ Nepal*
 3. Juni
 2007
 19. November 2004
-16. Mai
-2002
-3. Februar
-2007
-
 9
 
 0.107.1
@@ -707,6 +716,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Namibia*
+Nepal*
 Neuseeland* b
 Nicaragua*
 Norwegen* **
@@ -720,11 +731,13 @@ Polen* **
 Portugal*
 Ruanda*
 Rumänien*
+Russland*
 Schweden* **
 Schweiz*
 Senegal*
 Serbien*
 Sierra Leone*
+Singapur*
 Slowakei*
 Slowenien*
 Spanien* **
@@ -744,10 +757,15 @@ Turkmenistan*
 Uganda*
 Ukraine*
 Uruguay*
+Usbekistan*
 Vanuatu*
 Venezuela*
 Vereinigte Staaten*
 
+16. April
+2002
+3. Januar
+2007
 12. November 2001
 17. März
 2005 B
@@ -769,6 +787,7 @@ Vereinigte Staaten*
 23. April
 2002 B
 10. November 2001
+24. September 2008
 20. Februar
 2003
 26. Juni
@@ -779,6 +798,7 @@ Vereinigte Staaten*
 2003
 15. Mai
 2002
+11. Dezember 2008
 7. Juli
 2006
 23. September 2004
@@ -811,10 +831,15 @@ Vereinigte Staaten*
 11. Juli
 2005
 9. September 2003
+23. Dezember 2008 B
 26. September 2007
 23. September 2003
 23. Dezember 2002
 
+16. Mai
+2002
+3. Februar
+2007
 12. Februar
 2002
 17. April
@@ -839,6 +864,8 @@ Vereinigte Staaten*
 2002
 12. Februar
 2002
+24. Oktober
+2008
 20. März
 2003
 26. Juli
@@ -849,6 +876,8 @@ Vereinigte Staaten*
 2003
 5. Juni
 2002
+11. Januar
+2009
 7. August
 2006
 23. Oktober
@@ -881,6 +910,8 @@ Vereinigte Staaten*
 2005
 9. Oktober
 2003
+23. Januar
+2009
 26. Oktober
 2007
 23. Oktober

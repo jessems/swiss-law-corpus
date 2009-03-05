@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20080617/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20080617-it-pdf-a.pdf"
+version: "2009-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20090306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20090306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 17 giugno 2008)
+(Stato 12 marzo 2009)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
@@ -275,13 +275,14 @@ gli Stati che hanno firmato la Convenzione.
 Partecipazione di fanciulli a conflitti armati.
 Prot. facoltativo alla Conv. sui diritti del fanciullo
 
-Campo d’applicazione il 17 giugno 20087
+Campo d’applicazione il 6 marzo 20097
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Afghanistan*
+Albania*
 Andorra*
 Angola*
 Argentina*
@@ -301,6 +302,7 @@ Botswana*
 Brasile*
 Bulgaria*
 Burkina Faso*
+Burundi*
 Cambogia*
 Canada*
 Capo Verde*
@@ -318,6 +320,7 @@ Croazia*
 Cuba*
 
 24 settembre
+9 dicembre
 30 aprile
 11 ottobre
 10 settembre
@@ -337,6 +340,7 @@ Cuba*
 27 gennaio
 12 febbraio
 6 luglio
+24 giugno
 16 luglio
 7 luglio
 10 maggio
@@ -358,6 +362,7 @@ Cuba*
 Entrata in vigore
 
 2003 A
+2008 A
 2001
 2007 A
 2002
@@ -377,6 +382,7 @@ Entrata in vigore
 2004
 2002
 2007
+2008
 2004
 2000
 2002 A
@@ -394,6 +400,7 @@ Entrata in vigore
 2007
 
 24 ottobre
+9 gennaio
 12 febbraio
 11 novembre
 10 ottobre
@@ -413,6 +420,7 @@ Entrata in vigore
 26 febbraio
 12 marzo
 5 agosto
+24 luglio
 16 agosto
 12 febbraio
 10 giugno
@@ -430,6 +438,7 @@ Entrata in vigore
 9 marzo
 
 2003
+2009
 2002
 2007
 2002
@@ -449,6 +458,7 @@ Entrata in vigore
 2004
 2002
 2007
+2008
 2004
 2002
 2002
@@ -465,8 +475,8 @@ Entrata in vigore
 2002
 2007
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -498,6 +508,7 @@ Grecia*
 Guatemala*
 Honduras*
 India*
+Iraq*
 Irlanda*
 Islanda*
 Israele*
@@ -519,7 +530,10 @@ Maldive*
 Mali*
 Malta*
 Marocco*
+Maurizio*
 Messico*
+Moldova*
+Monaco*
 
 27 agosto
 23 ottobre
@@ -540,6 +554,7 @@ Messico*
 9 maggio
 14 agosto
 30 novembre
+24 giugno
 18 novembre
 1° ottobre
 18 luglio
@@ -561,7 +576,10 @@ Messico*
 16 maggio
 9 maggio
 22 maggio
+12 febbraio
 15 marzo
+7 aprile
+13 novembre
 
 8
 
@@ -586,6 +604,7 @@ Entrata in vigore
 2002
 2002 A
 2005
+2008 A
 2002
 2001
 2005
@@ -607,7 +626,10 @@ Entrata in vigore
 2002
 2002
 2002
+2009
 2002
+2004
+2001
 
 27 settembre
 23 novembre
@@ -628,6 +650,7 @@ Entrata in vigore
 9 giugno
 14 settembre
 30 dicembre
+24 luglio
 18 dicembre
 12 febbraio
 18 agosto
@@ -649,7 +672,10 @@ Entrata in vigore
 16 giugno
 9 giugno
 22 giugno
+12 marzo
 15 aprile
+7 maggio
+12 febbraio
 
 2002
 2004
@@ -670,6 +696,7 @@ Entrata in vigore
 2002
 2002
 2005
+2008
 2002
 2002
 2005
@@ -691,6 +718,9 @@ Entrata in vigore
 2002
 2002
 2002
+2009
+2002
+2004
 2002
 
 0.107.1
@@ -703,8 +733,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Moldova*
-Monaco*
 Mongolia*
 Montenegro*
 Mozambico*
@@ -723,10 +751,12 @@ Qatar*
 Regno Unito* **
 Romania*
 Ruanda*
+Russia*
 Santa Sede*
 Senegal*
 Serbia*
 Sierra Leone*
+Singapore*
 Siria*
 Slovacchia*
 Slovenia*
@@ -743,9 +773,11 @@ Timor-Leste*
 Togo*
 Tunisia*
 Turchia*
+Turkmenistan*
+Ucraina*
+Uganda*
+Uruguay*
 
-7 aprile
-13 novembre
 6 ottobre
 2 maggio
 19 ottobre
@@ -764,10 +796,12 @@ Turchia*
 24 giugno
 10 novembre
 23 aprile
+24 settembre
 24 ottobre
 3 marzo
 31 gennaio
 15 maggio
+11 dicembre
 17 ottobre
 7 luglio
 23 settembre
@@ -784,11 +818,13 @@ Turchia*
 28 novembre
 2 gennaio
 4 maggio
+29 aprile
+11 luglio
+6 maggio
+9 settembre
 
 Entrata in vigore
 
-2004
-2001
 2004
 2007 S
 2004 A
@@ -807,10 +843,12 @@ Entrata in vigore
 2003
 2001
 2002 A
+2008
 2001
 2004
 2003
 2002
+2008
 2003 A
 2006
 2004
@@ -827,9 +865,11 @@ Entrata in vigore
 2005
 2003
 2004
+2005 A
+2005
+2002 A
+2003
 
-7 maggio
-12 febbraio
 6 novembre
 3 giugno
 19 novembre
@@ -848,10 +888,12 @@ Entrata in vigore
 24 luglio
 12 febbraio
 23 maggio
+24 ottobre
 12 febbraio
 3 aprile
 28 febbraio
 5 giugno
+11 gennaio
 17 novembre
 7 agosto
 23 ottobre
@@ -868,9 +910,11 @@ Entrata in vigore
 28 dicembre
 2 febbraio
 4 giugno
+29 maggio
+11 agosto
+6 giugno
+9 ottobre
 
-2004
-2002
 2004
 2007
 2004
@@ -889,10 +933,12 @@ Entrata in vigore
 2003
 2002
 2002
+2008
 2002
 2004
 2003
 2002
+2009
 2003
 2006
 2004
@@ -909,7 +955,10 @@ Entrata in vigore
 2005
 2003
 2004
-
+2005
+2005
+2002
+2003
 9
 
 0.107.1
@@ -921,19 +970,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Turkmenistan*
-Ucraina*
-Uganda*
-Uruguay*
+Uzbekistan*
 Vanuatu*
 Venezuela*
 Vietnam*
 Yemen*
 
-29 aprile
-11 luglio
-6 maggio
-9 settembre
+23 dicembre
 26 settembre
 23 settembre
 20 dicembre
@@ -947,28 +990,19 @@ b
 
 Entrata in vigore
 
-2005 A
-2005
-2002 A
-2003
+2008 A
 2007
 2003
 2001
 2007 A
 
-29 maggio
-11 agosto
-6 giugno
-9 ottobre
+23 gennaio
 26 ottobre
 23 ottobre
 12 febbraio
 2 aprile
 
-2005
-2005
-2002
-2003
+2009
 2007
 2003
 2002
@@ -976,11 +1010,11 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
-nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le riserve, le dichiarazioni e le obiezioni, non sono pubblicate nella RU, eccetto quelle
+della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
 La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
