@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/176707/fr"
+version: "2009-03-07"
+source: "https://www.lexfind.ch/tolv/176711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -18,8 +18,6 @@ A 2 00
 Tableau historique
 du 24 mai 1847 (51)
 (Entrée en vigueur : 25 mai 1847)
-
-Etat à ce jour
 
 Le peuple genevois a décrété la constitution suivante :
 
@@ -86,7 +84,6 @@ Art. 12(75) Liberté individuelle
 une autorité à qui le présent titre en donne le pouvoir.
 2 Le cas du flagrant délit est réservé.
 Art. 13(75) Inviolabilité du domicile
-
 Le domicile est inviolable.
 
 Chapitre II(75) Mandats
@@ -169,9 +166,9 @@ Art. 26(75) Mise en liberté par la Chambre d’accusation
 2 La chambre examine la demande dans sa plus prochaine audience utile et fixe, le cas échéant, les sûretés exigées de l’inculpé.
 Art. 27(75) Conditions de refus
 La mise en liberté ne peut être refusée que si :
-
 a) la gravité de l’infraction l’exige;
 b) les circonstances font penser qu’il y a danger de fuite, de collusion, de nouvelle infraction;
+
 c) l’intérêt de l’instruction l’exige.
 
 Chapitre V(75) Mise au secret
@@ -247,9 +244,9 @@ communale à leur lieu de domicile.
 2 Pour le surplus, les législations tant fédérale que cantonale en la matière s’appliquent.
 Art. 43 Privation(78)
 Ne peuvent exercer de droits politiques dans le canton :
-
 a) ceux qui sont interdits pour cause de maladie mentale ou de faiblesse d’esprit; (78)
 b) ceux qui exercent des droits politiques hors du canton;
+
 c) ceux qui sont au service d’une puissance étrangère.
 Art. 44(78)
 Art. 45 Service militaire
@@ -327,8 +324,8 @@ Art. 56(52) Référendum financier
 1 Sont soumises obligatoirement au référendum facultatif toutes les lois entraînant, pour le canton et pour un même objet, une dépense unique de plus de 125 000 F ou une dépense
 annuelle de plus de 60 000 F.(89)
 2 En cas de référendum, ces lois sont soumises au vote populaire concurremment avec leur couverture financière.
-
 Art. 57(52) Exclusion de l’urgence
+
 L’urgence ne peut être prononcée par le Grand Conseil pour les lois prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
 Art. 58(52) Votation
 1 Dans le cas où le nombre de 7 000 signatures valables exigé par la constitution est atteint, le Conseil d’Etat soumet la loi à la votation populaire. (53)
@@ -406,9 +403,9 @@ e) 4 000 électeurs dans la Ville de Genève.
 2 Elle doit être munie d’une clause de retrait total et sans réserve.
 Art. 68C(95) Invalidation
 1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre.
-
 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare
 l’initiative nulle.
+
 3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare
 l’initiative nulle.
 Art. 68D(95) Prise en considération
@@ -484,7 +481,6 @@ Le Grand Conseil reçoit annuellement le compte rendu par le Conseil d’Etat de
 il statue.
 Art. 83 Traitements des fonctionnaires
 Le Grand Conseil statue par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution.
-
 Art. 84 Mandats impératifs
 Les députés ne peuvent être liés par des mandats impératifs.
 
@@ -558,21 +554,20 @@ Art. 102 (56) Mode d’élection et durée du mandat
 Art. 103 (56)
 Art. 104 Eligibilité
 Sont éligibles au Conseil d’Etat les électeurs laïques, âgés de vingt-sept ans accomplis.
-
 Art. 105 (53) Incompatibilités d’ordre familial
 Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en ligne directe, des frères, des soeurs, des frères et soeurs, ainsi que des alliés au premier degré.
+
 Art. 106 (71) Autres incompatibilités
 1 La charge de conseiller d’Etat est incompatible :
 a) avec toute autre fonction publique salariée;
-b) avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative.
+b) avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative;
+c) avec le mandat de conseiller national ou conseiller aux Etats. (123)
 2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans laquelle il exerce, soit directement, soit par personne interposée, une influence prépondérante, ne peut être en relations
 d’affaires, directes ou indirectes, avec l’Etat.
 3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations auxquelles la
 Confédération, l’Etat ou les communes sont intéressés, au sens de l’article 762 du code des obligations.
-4 Ils peuvent être également conseiller national ou conseiller aux Etats. Toutefois, seuls deux d’entre eux au plus peuvent être conseiller national ou conseiller aux Etats.
-5 Si le nombre fixé à l’alinéa 4 est dépassé et à défaut de renonciation volontaire à l’un ou l’autre des mandats, la priorité appartient, lors d’une élection au Conseil d’Etat, aux plus
-anciens conseillers d’Etat, et lors d’une élection à l’Assemblée fédérale, aux conseillers nationaux ou aux Etats sortants, puis aux plus anciens conseillers d’Etat. A ancienneté égale, le
-plus âgé a la préséance.
+4 (123)
+5 (123)
 6 Les conseillers d’Etat doivent, dans les 6 mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article.
 7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
 Art. 107 Décorations et pensions étrangères
@@ -636,10 +631,10 @@ magistrature, le Conseil d’Etat veille à ce que les tribunaux remplissent leu
 Art. 125 Règlements de police
 1 Le Conseil d’Etat édicte les règlements de police dans les limites fixées par la loi.
 2 Il en ordonne et en surveille l’exécution.
-
 Art. 125A(106)
 1 La police est exercée dans tout le canton par un seul corps de police placé sous la haute surveillance du Conseil d’Etat.
 2 La loi règle ce qui a trait à cet exercice, notamment les attributions, l’organisation et les modes d’intervention de la police.
+
 3 La loi peut aussi déléguer au personnel qualifié des communes des pouvoirs de police limités.
 Art. 126 Force armée
 1 Le Conseil d’Etat dispose de la force armée pour le maintien de l’ordre public et de la sûreté de l’Etat. Il ne peut employer à cet effet que des corps organisés par la loi.
@@ -713,7 +708,6 @@ chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’
 5 Sont électeurs et éligibles les employeurs et les salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le
 canton. Sont également éligibles les employeurs et les salariés étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au
 moins dans le canton.
-
 6 La loi règle les modalités d’élection ainsi que les conditions à remplir pour être élu comme juge employeur ou salarié. Elle fixe également l’organisation de la juridiction des
 prud’hommes (juridiction du travail).
 
@@ -793,9 +787,9 @@ puis aux plus anciens conseillers administratifs. A ancienneté égale, le plus 
 9 Les conseillers administratifs doivent, dans les six mois qui suivent la proclamation de leur élection, renoncer à toute activité incompatible avec les prescriptions du présent article. (70)
 Art. 156 Compétences
 Les compétences du Conseil municipal et du Conseil administratif de la Ville sont déterminées par la loi.
-
 Art. 157 Dépenses
 1 Les dépenses résultant des travaux exécutés dans le territoire de la Ville sont supportées par cette dernière.
+
 2 Elles sont soumises à l’approbation du Conseil municipal de la Ville, si la loi cantonale sur les routes n’en dispose autrement.
 
 Titre XA(68) Services industriels de Genève
@@ -882,7 +876,6 @@ Financement
 
 5 Le contrat de prestations est soumis à l’approbation du Grand Conseil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget
 de l’Etat pour la durée du contrat.
-
 Dispositions législatives d’exécution
 
 6 La loi règle tout ce qui concerne l’exécution du présent titre.
@@ -976,9 +969,9 @@ Art. 164 Liberté des cultes
 1 La liberté des cultes est garantie.
 2 L’Etat et les communes ne salarient ni ne subventionnent aucun culte.
 3 Nul ne peut être tenu de contribuer par l’impôt aux dépenses d’un culte.
-
 Art. 165 Organisation des Eglises
 1 Les cultes s’exercent et les Eglises s’organisent en vertu de la liberté de réunion et du droit d’association. Leurs adhérents sont tenus de se conformer aux lois générales ainsi qu’aux
+
 règlements de police sur leur exercice extérieur.
 2 Les Eglises peuvent, en se conformant aux prescriptions du code fédéral des obligations, acquérir la personnalité civile avec toutes les conséquences juridiques qui en découlent.
 Elles peuvent se constituer en fondation.
@@ -1031,7 +1024,14 @@ Art. 174 Dispositions législatives d’exécution
 La loi règle tout ce qui concerne l’application du présent titre.
 
 Titre XIV Dispositions diverses
-Art. 174A(99) Organisation administrative
+Art. 174A(122) Gestion de l'Etat
+1 La gestion de l’Etat doit être économe et efficace; elle respecte le principe de subsidiarité, notamment à l’égard des communes et des particuliers.
+2 L’Etat se dote d’une planification financière quadriennale.
+3 L'approbation d'un budget de fonctionnement déficitaire requiert la majorité absolue des membres composant le Grand Conseil.
+4 Toute prestation ou subvention doit reposer sur une base légale.
+5 L’Etat vérifie périodiquement que les prestations qu’il fournit et les subventions qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce aux prestations et
+subventions qui ne répondent pas à ces conditions.
+Art. 174B(122) Organisation administrative
 1 L’administration de l’Etat de Genève et des communes doit être fonctionnelle, efficace et structurée de manière à éviter des lenteurs, des travaux faits à double et, d’une manière
 générale, des dépenses sans relation avec le résultat recherché.
 2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat mandate une fiduciaire pour procéder à un audit général ou sectoriel afin de :
@@ -1050,12 +1050,12 @@ Art. 176 Congrégations
 Art. 177 (96) Banque cantonale de Genève
 1 La Banque cantonale de Genève, créée par la fusion de la Caisse d’épargne de la République et canton de Genève, fondée en 1816, et de la Banque hypothécaire du canton de
 Genève, fondée en 1847, est une société anonyme de droit public.
+
 2 La Banque cantonale de Genève a pour but principal de contribuer au développement économique du canton et de la région.
 3 Le canton et les communes détiennent la majorité des voix attachées au capital social de la banque.
 4 La loi et les statuts règlent l’organisation et les activités de la banque.
 Art. 178 Décorations et titres étrangers
 1 Aucun membre du Grand Conseil, aucun fonctionnaire ou employé salarié de l’Etat ne peut accepter un titre, une décoration, des émoluments ou une pension d’un gouvernement
-
 étranger, sans autorisation.
 2 Cette autorisation est donnée par le Grand Conseil pour ses membres et par le Conseil d’Etat pour les employés et les fonctionnaires publics.
 Art. 178A(69) Chasse
@@ -1088,7 +1088,7 @@ autorisation de détention délivrée par l'autorité compétente. Celle-ci est 
 maîtriser en toutes circonstances.
 4 Les agents de la force publique ainsi que les gardes-frontière ayant une formation adéquate sont autorisés à utiliser des chiens de races dites d'attaque. Le Conseil d'Etat adopte des
 règles quant à l'utilisation de chiens par la force publique.
-5 Toute violation des alinéas 1 et 2 ainsi que de l'article 182, alinéa 2, est passible d'une peine pénale de police et entraîne le séquestre ainsi que, le cas échéant, l'euthanasie de
+5 Toute violation des alinéas 1 et 2 ainsi que de l'article 182, alinéa 4, est passible d'une peine pénale de police et entraîne le séquestre ainsi que, le cas échéant, l'euthanasie de
 l'animal. L'autorité compétente peut retirer l'effet suspensif aux recours interjetés contre ces mesures, qui sont également applicables aux chiens de grande taille, au sens de l'alinéa 3,
 n'ayant pas fait l'objet d'une autorisation de détention.
 6 L'application des dispositions du présent article est confiée à une autorité désignée par le Conseil d'Etat, laquelle doit présenter chaque année au Grand Conseil un rapport sur ses
@@ -1116,7 +1116,7 @@ i) supprimant le budget des cultes, du 15 juin 1907;
 j) décrétant l’incompatibilité des fonctions de conseiller d’Etat et de celles des magistrats de l’ordre judiciaire (à l’exception des juges à la Cour de cassation, des juges
 suppléants, des juges assesseurs et des juges de conseils de prud’hommes) avec le mandat de député au Grand Conseil et abrogeant l’article 69 de la constitution du 24 mai
 1847, du 13 mars 1926;
-k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière du 9 mars 1927 et la remplaçant par d’autres dispositions, du 21 février 1931;
+k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière, du 9 mars 1927, et la remplaçant par d’autres dispositions, du 21 février 1931;
 l) abrogeant la loi constitutionnelle du 13 septembre 1919 pour l’élection par le peuple des députés au Conseil des Etats et la remplaçant par des dispositions nouvelles, du 9 mai
 1931.
 Art. 182 (106) Dispositions transitoires
@@ -1131,6 +1131,7 @@ plein droit d’une modification légale. (117)
 adoption par le peuple. Toutefois et dès son entrée en vigueur, les détenteurs de chiens au sens des alinéas 1 à 3 doivent déclarer ces chiens à l'autorité compétente et obtenir, dans le
 délai d'une année, une autorisation de détention au sens de l'alinéa 3. De plus, les chiens visés par les alinéas 1 et 2 doivent être tenus en laisse et muselés, lorsqu'ils ne sont pas
 enfermés, et ils doivent être castrés ou stérilisés pour éviter une reproduction.(120)
+5 L'article 106, alinéa 1, lettre c, déploie ses effets pour la première fois lors du premier renouvellement du Conseil d'Etat consécutif à son adoption. (123)
 
 RSG
 
@@ -1217,12 +1218,102 @@ Constitution de la République et canton de Genève
 13.10.1901
 28.11.1904
 21.03.1905
+07.10.1905
+07.10.1905
 01.01.1906
-07.10.1905
-07.10.1905
 01.01.1909
 
+Modifications et commentaires :
+Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes.
+L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
+a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile
+1. n. : LC pour la création d’un hospice général;
+a. : 10, 128-129, 131-132, 134, 145-148, 150-151
+2. n. : LC sur le culte catholique;
+a. : 130, 133
+3. n.t. : 105
+4. n.t. : 109
+5. n.t. : 21
+6. n.t. : 114-123, 126; a. : 124-125, 127
+7. n. : 30bis; a. : 28
+b. n. : LC sur le référendum facultatif en matière cantonale
+c. n. : LC instituant des conseils de prud’hommes
+8. n.t. : 32-33
+9. n.t. : 27, 30, 30bis
+d. n.t. : 4-5 LC pour la création d’un hospice général
+e. n.t. : 1 LC instituant des conseils de prud’hommes
+10. n. : LC sur le droit d’initiative en matière cantonale;
+a. : 49, 81
+11. n.t. : 39, 45, 66, 68
+12. n. : LC concernant l’élection des députés au Grand Conseil
+a. : 37-38
+13. n.t. : 117
+f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
+g. n. : LC introduisant le référendum facultatif dans le domaine municipal
+14. n.t. : 46
+h. n. : LC modifiant l’organisation de l’assistance publique
+i. n. : LC concernant l’initiative populaire sur les incompatibilités
+15. n.t. : 19
+16. n.t. : 117, 123
+17. n.t. : 99
+j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale
+18. n.t. : LC sur le droit d’initiative en matière cantonale
+19. n.t. : 27, 66
+20. n.t. : 18-20
+21. n. : LC supprimant le budget des cultes;
+a. : titre X (114-134), 138;
+a. : 2-3 LC pour la création d’un hospice général;
+a. : LC sur le culte catholique
+22. n.t. : 152
+
 27.10.1909
+
+04.01.1910
+
+23. n.t. : 80
+24. n.t. : 96/1, 101
+k. n.t. : 4 LC instituant des conseils de prud’hommes
+25. n.t. : 104
+l. n.t. : LC concernant l’élection des députés au Grand Conseil
+m. n.t. : 4 LC instituant des conseils de prud’hommes
+n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire
+26. n.t. : 109-110, 112
+o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
+27. n.t. : 39, 45
+28. n.t. : 104
+29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil;
+a. : 69
+30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat;
+a. : 45, 68
+31. n.t. : 108, 110
+p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile
+q. n. : LC sur le référendum obligatoire en matière financière
+32. n.t. : 108, 110
+33. n. : 27bis;
+a. : 75/2, 109/4, 152;
+a. : 4 LC sur le référendum facultatif en matière cantonale;
+a. : 5 LC sur le droit d’initiative en matière cantonale;
+a. : 4 LC sur le référendum facultatif dans le domaine municipal
+34. n.t. : titre IX (102-120);
+n.t. : 7 LC modifiant l’organisation de l’assistance publique;
+n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
+r. n.t. : 4 LC instituant des conseils de prud’hommes
+s. n.t. : LC sur le référendum obligatoire en matière financière
+35. n.t. : 106
+t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
+36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
+a. : 31-38
+37. n. : 97bis
+38. n. : 98/3
+u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile
+v. n.t. : 1, 4 LC sur le référendum facultatif cantonal;
+n.t. : 2 LC sur le droit d’initiative
+39. n. : 61bis-61quinto
+40. n. : 14bis, 23/4
+w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat
+41. n. : 99bis; n.t. : 85
+42. a. : 14bis, 23/4
+
 27.10.1909
 26.01.1910
 26.01.1910
@@ -1233,8 +1324,9 @@ Constitution de la République et canton de Genève
 24.02.1917
 13.09.1919
 13.09.1919
+25.02.1922
+13.03.1926
 
-04.01.1910
 04.01.1910
 26.07.1910
 26.07.1910
@@ -1245,10 +1337,6 @@ Constitution de la République et canton de Genève
 28.03.1917
 15.10.1919
 15.10.1919
-
-25.02.1922
-13.03.1926
-
 27.03.1922
 12.04.1926
 
@@ -1299,111 +1387,27 @@ Constitution de la République et canton de Genève
 16.12.1938
 27.06.1942
 29.12.1945
-22.03.1947
-09.04.1949
 
 30.06.1937
 30.06.1937
 24.05.1939
 30.11.1942
 22.02.1946
-20.07.1947
-03.06.1949
 
-Modifications et commentaires :
-Les modifications apportées à la Constitution de 1847 sont signalées par des chiffres arabes.
-L’adoption, la modification et l’abrogation de lois constitutionnelles (LC) sont signalées par des lettres.
-a. n. : LC sur la liberté individuelle et sur l’inviolabilité du domicile
-1. n. : LC pour la création d’un hospice général;
-a. : 10, 128-129, 131-132, 134, 145-148, 150-151
-2. n. : LC sur le culte catholique;
-a. : 130, 133
-3. n.t. : 105
-4. n.t. : 109
-5. n.t. : 21
-6. n.t. : 114-123, 126; a. : 124-125, 127
-7. n. : 30bis; a. : 28
-b. n. : LC sur le référendum facultatif en matière cantonale
-c. n. : LC instituant des conseils de prud’hommes
-8. n.t. : 32-33
-9. n.t. : 27, 30, 30bis
-d. n.t. : 4-5 LC pour la création d’un hospice général
-e. n.t. : 1 LC instituant des conseils de prud’hommes
-10. n. : LC sur le droit d’initiative en matière cantonale;
-a. : 49, 81
-11. n.t. : 39, 45, 66, 68
-12. n. : LC concernant l’élection des députés au Grand Conseil
-a. : 37-38
-13. n.t. : 117
-f. n. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-g. n. : LC introduisant le référendum facultatif dans le domaine municipal
-14. n.t. : 46
-h. n. : LC modifiant l’organisation de l’assistance publique
-i. n. : LC concernant l’initiative populaire sur les incompatibilités
-15. n.t. : 19
-16. n.t. : 117, 123
-17. n.t. : 99
-j. n.t. : 1, 4 LC sur le référendum facultatif en matière cantonale
-18. n.t. : 18-20
-19. n.t. : LC sur le droit d’initiative en matière cantonale
-20. n.t. : 27, 66
-21. n. : LC supprimant le budget des cultes;
-a. : titre X (114-134), 138;
-a. : 2-3 LC pour la création d’un hospice général;
-a. : LC sur le culte catholique
-22. n.t. : 152
-23. n.t. : 80
-24. n.t. : 96/1, 101
-k. n.t. : 4 LC instituant des conseils de prud’hommes
-25. n.t. : 104
-l. n.t. : LC concernant l’élection des députés au Grand Conseil
-m. n.t. : 4 LC instituant des conseils de prud’hommes
-n. n. : LC prorogeant les fonctions des magistrats de l’ordre judiciaire
-26. n.t. : 109-110, 112
-o. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-27. n.t. : 39, 45
-28. n.t. : 104
-29. n. : LC décrétant l’incompatibilité des fonctions de conseillers d’Etat et de celles de magistrats de l’ordre judiciaire avec le mandat de député au Grand Conseil;
-a. : 69
-30. n. : LC concernant l’époque de l’élection ordinaire des membres du Grand Conseil et du Conseil d’Etat;
-a. : 45, 68
-31. n.t. : 108, 110
-p. n.t. : 4, 14/2 LC sur la liberté individuelle et sur l’inviolabilité du domicile
-q. n. : LC sur le référendum obligatoire en matière financière
-32. n.t. : 108, 110
-33. n. : 27bis;
-a. : 75/2, 109/4, 152;
-a. : 4 LC sur le référendum facultatif en matière cantonale;
-a. : 5 LC sur le droit d’initiative en matière cantonale;
-a. : 4 LC sur le référendum facultatif dans le domaine municipal
-34. n.t. : titre IX (102-120);
-n.t. : 7 LC modifiant l’organisation de l’assistance publique;
-n.t. : 1 LC introduisant le référendum facultatif dans le domaine municipal
-r. n.t. : 4 LC instituant des conseils de prud’hommes
-s. n.t. : LC sur le référendum obligatoire en matière financière
-35. n.t. : 106
-t. n.t. : LC pour l’élection, par le peuple, des députés au Conseil des Etats
-36. n. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
-a. : 31-38
-37. n. : 97bis
-38. n. : 98/3
-u. n.t. : 19/3 LC sur la liberté individuelle et sur l’inviolabilité du domicile
-v. n.t. : 1, 4 LC sur le référendum facultatif cantonal;
-n.t. : 2 LC sur le droit d’initiative
-39. n. : 61bis-61quinto
-40. n. : 14bis, 23/4
-w. n.t. : 2 LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat
-41. n. : 99bis; n.t. : 85
-42. a. : 14bis, 23/4
 43. n.t. : 120/2
 44. n.t. : 46
+
+22.03.1947
+09.04.1949
+
+20.07.1947
+03.06.1949
 
 45. n.t. : 27
 x. n.t. : 4 LC sur le référendum facultatif cantonal;
 n.t. : 4 LC introduisant le référendum facultatif dans le domaine municipal
 46. n.t. : 29
-47. n. : (d. : 96/2
-96/3) 96/2
+47. n. : (d. : 96/2 >> 96/3) 96/2
 y. n. : 1/2 LC instituant des conseils de prud’hommes
 48. n.t. : 58
 49. a. : LC concernant l’élection des membres du Grand Conseil et du Conseil d’Etat;
@@ -1430,13 +1434,9 @@ a. : 103, 108
 62. n. : 85A; n.t. : 85
 63. n.t. : 50/5
 64. n.t. : 85A, 86
-65. n. : (d. : 131/2
+65. n. : (d. : 131/2 >> 131/4) 131/2-3
 66. n.t. : 159/1 phr. 1, 159/3
-
-131/4) 131/2-3
-
-67. n. : (d. : 40/e-f
-40/f-g) 40/e; n.t. : 40/d
+67. n. : (d. : 40/e-f >> 40/f-g) 40/e; n.t. : 40/d
 68. n. : titre XA (158, 158A-158C, 159-160)
 69. n. : 178A
 70. n. : 155/4-9; n.t. : 155/3
@@ -1464,8 +1464,7 @@ n.t. : chap. III du titre VI
 88. n.t. : 40/b, 40/d-e
 89. n.t. : 56/1, 85A, 86/1, 96 (note), 96/2, 97/1
 90. n. : titre XD, 160C
-91. n. : (d. : 2A
-2B) 2A
+91. n. : (d. : 2A >> 2B) 2A
 92. n. : 10A
 93. n.t. : 133, 136
 94. n.t. : 40
@@ -1491,8 +1490,7 @@ a. : 141-143
 110. n. : 53A; n.t. : 54/2a
 111. n.t. :158/1, 158B/1
 112. n. : chap. I-III du titre XB,
-(d. : 160A-C
-160C-E) 160A-160B;
+(d. : 160A-C >> 160C-E) 160A-160B;
 n.t. : titre XB
 z. ad 160B/3a-b : lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours interjeté contre cette décision a été rejeté par arrêt du Tribunal
 fédéral du 26.01.01
@@ -1508,14 +1506,12 @@ n.t. : 47/1, 49/1, 74/1
 
 15.10.1949
 03.05.1952
-
-23.12.1949
-20.07.1952
-
 17.03.1956
 07.07.1956
 25.01.1957
 
+23.12.1949
+20.07.1952
 25.05.1956
 06.03.1957
 01.11.1957
@@ -1549,23 +1545,8 @@ n.t. : 47/1, 49/1, 74/1
 20.06.1969
 09.10.1969
 27.02.1970
-
-30.12.1962
-29.03.1963
-09.06.1963
-31.12.1966
-31.12.1968
-21.05.1970
-21.05.1970
-21.05.1970
-21.05.1970
-
 19.12.1970
 23.02.1973
-
-20.02.1971
-06.10.1973
-
 22.06.1973
 19.05.1974
 25.04.1974
@@ -1576,6 +1557,17 @@ n.t. : 47/1, 49/1, 74/1
 21.05.1976
 17.06.1977
 
+30.12.1962
+29.03.1963
+09.06.1963
+31.12.1966
+31.12.1968
+21.05.1970
+21.05.1970
+21.05.1970
+21.05.1970
+20.02.1971
+06.10.1973
 27.09.1973
 01.06.1974
 17.06.1975
@@ -1607,6 +1599,10 @@ n.t. : 47/1, 49/1, 74/1
 13.09.1985
 07.12.1986
 18.09.1987
+11.05.1989
+03.05.1991
+13.03.1992
+25.09.1992
 
 27.03.1982
 27.03.1982
@@ -1617,12 +1613,6 @@ n.t. : 47/1, 49/1, 74/1
 08.03.1986
 25.12.1986
 24.12.1987
-
-11.05.1989
-03.05.1991
-13.03.1992
-25.09.1992
-
 07.03.1992
 25.01.1992
 17.10.1992
@@ -1684,13 +1674,15 @@ n.t. : 47/1, 49/1, 74/1
 
 115. n. : 53B
 116. n.t. : 74/1e
-117. n. : 53A/2, titre XE, 160F, 182/2-3;
+117. n. : 53A/2, titre XE, 160F, 182/2, 182/3;
 n.t. : 53A (note)
 aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garantie par l’Assemblée fédérale, selon arrêté du 15.03.2007
 118. n.t. : 158B/1
 119. n.t. : 158
 120. n. : 178C, 182/4
 121. n. : 178B
+122. n. : (d. : 174A >> 174B) 174A
+123. n. : 106/1c, 182/5; a. : 106/4, 106/5
 
 21.05.2006
 24.09.2006
@@ -1705,9 +1697,13 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 16.12.2007
 24.02.2008
 24.02.2008
+30.11.2008
+08.02.2009
 
 —
 05.07.2007
 29.01.2008
 08.04.2008
 01.07.2008
+13.01.2009
+07.03.2009
