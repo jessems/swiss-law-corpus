@@ -4,14 +4,13 @@ sr: "0.131.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076"
 title: "Convenzione quadro europea del 21 maggio 1980 sulla cooperazione transfrontaliera delle collettività o autorità territoriali (con. All.)"
 lang: "it"
-version: "2005-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20050706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20050706-it-pdf-a.pdf"
+version: "2009-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20090309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20090309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.131.1
+Traduzione1
 
 Convenzione-quadro europea sulla cooperazione
 transfrontaliera delle collettività o autorità territoriali
@@ -20,15 +19,15 @@ Approvata dall’Assemblea federale il 3 dicembre 19812
 Istrumenti di ratificazione depositati dalla Svizzera il 3 marzo 1982
 Entrata in vigore per la Svizzera il 4 giugno 1982
 
-(Stato 2 agosto 2005)
+(Stato 9 marzo 2009)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 Considerando che lo scopo del Consiglio d’Europa è di realizzare una più stretta
 unione tra i suoi membri e di promuovere la cooperazione tra essi;
-Considerando che ai sensi dell’articolo 1 dello Statuto del Consiglio d’Europa 3
-questo scopo sarà conseguito principalmente con la conclusione di accordi
-nell’ambito amministrativo;
+Considerando che ai sensi dell’articolo 1 dello Statuto del Consiglio d’Europa3 questo
+scopo sarà conseguito principalmente con la conclusione di accordi nell’ambito
+amministrativo;
 Considerando che il Consiglio d’Europa mira ad assicurare la partecipazione delle
 collettività o autorità territoriali d’Europa alla realizzazione del suo scopo;
 Considerando l’importanza che può rivestire per il raggiungimento di questo obiettivo
@@ -45,9 +44,7 @@ popoli europei,
 Hanno stabilito quanto segue:
 Art. 1
 Ogni Parte contraente s’impegna ad agevolare e a promuovere la cooperazione
-transfrontaliera tra le collettività o autorità territoriali che dipendono dalla sua giurisdizione e le collettività o autorità territoriali dipendenti dalla competenza di altre
-Parti contraenti. Essa s’adopererà a promuovere la conclusione degli accordi e intese
-RU 1982 1076; FF 1981 II 801
+transfrontaliera tra le collettività o autorità territoriali che dipendono dalla sua giuriRU 1982 1076; FF 1981 II 801
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
@@ -62,6 +59,8 @@ RS 0.192.030
 
 Cooperazione transfrontaliera
 
+sdizione e le collettività o autorità territoriali dipendenti dalla competenza di altre
+Parti contraenti. Essa s’adopererà a promuovere la conclusione degli accordi e intese
 che si renderanno necessari a tal fine, nel rispetto delle norme costituzionali proprie di
 ciascuna Parte.
 Art. 2
@@ -96,9 +95,7 @@ possibilità di agire le collettività e autorità territoriali interessate alla
 transfrontaliera. Ogni accordo può parimenti definire le collettività o organismi ai
 quali si applica.
 3. Le disposizioni che precedono non intaccano la facoltà delle Parti contraenti di
-ricorrere di comune accordo ad altre forme di cooperazione transfrontaliera. Ugualmente, le disposizioni della presente Convenzione non possono essere interpretate tali
-da rendere privi d’effetto gli accordi di cooperazione già esistenti.
-4
+ricorrere di comune accordo ad altre forme di cooperazione transfrontaliera. Ugual4
 
 2
 
@@ -108,6 +105,8 @@ Conv.-quadro europea
 
 0.131.1
 
+mente, le disposizioni della presente Convenzione non possono essere interpretate tali
+da rendere privi d’effetto gli accordi di cooperazione già esistenti.
 4. Gli accordi e le intese saranno conclusi nel rispetto delle competenze previste dal
 diritto interno di ogni Parte contraente in materia di relazioni internazionali e di
 orientamento politico generale, come pure nel rispetto delle norme di controllo o di
@@ -136,15 +135,16 @@ Art. 8
 2. Ogni proposta fatta da una o più Parti contraenti allo scopo di completare o di
 sviluppare la Convenzione o i modelli di accordi e di intese sarà trasmessa al Segretario Generale del Consiglio d’Europa. Questi la sottoporrà al Comitato dei Ministri
 del Consiglio d’Europa che deciderà sugli sviluppi da darle.
-Art. 9
-1. La presente Convenzione è aperta alla firma degli Stati membri del Consiglio
-d’Europa. Essa sarà ratificata, accettata o approvata. Gli strumenti di ratifica,
+
 3
 
 0.131.1
 
 Cooperazione transfrontaliera
 
+Art. 9
+1. La presente Convenzione è aperta alla firma degli Stati membri del Consiglio
+d’Europa. Essa sarà ratificata, accettata o approvata. Gli strumenti di ratifica,
 d’accettazione o d’approvazione saranno depositati presso il Segretario Generale del
 Consiglio d’Europa.
 2. La Convenzione entrerà in vigore tre mesi dopo il deposito del quarto strumento di
@@ -170,6 +170,9 @@ Segretario Generale.
 Art. 12
 Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
 Consiglio e a ogni Stato che ha aderito alla presente Convenzione:
+
+4
+
 a.
 
 ogni firma;
@@ -194,15 +197,12 @@ e.
 ogni notificazione ricevuta in applicazione delle disposizioni dell’articolo 11
 e la data in cui la denuncia produrrà i suoi effetti.
 
-In fede di che, i sottoscritti, debitamente autorizzati a tale fine, hanno firmato la
-presente Convenzione.
-
-4
-
 Conv.-quadro europea
 
 0.131.1
 
+In fede di che, i sottoscritti, debitamente autorizzati a tale fine, hanno firmato la
+presente Convenzione.
 Fatto a Madrid, il 2l maggio 1980, in francese e in inglese, i due testi facendo
 ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio
 d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà copia
@@ -216,7 +216,7 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Cooperazione transfrontaliera
 
-Campo d’applicazione il 6 luglio 2005
+Campo d’applicazione il 9 marzo 20095
 Stati partecipanti
 
 Ratifica
@@ -227,14 +227,17 @@ Armenia
 Austria
 Azerbaigian*
 Belgio
+Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Croazia
 Danimarca*
 Groenlandia
 Isole Faeröer
 Finlandia*
 Francia
-Germania
+Georgia*
+Germania*
 Irlanda
 Italia*
 Lettonia*
@@ -242,11 +245,11 @@ Liechtenstein
 Lituania
 Lussemburgo
 Moldova
+Monaco*
 Norvegia
 Paesi Bassi
 Polonia
 Portogallo
-Repubblica Ceca
 Romania*
 Russia
 Slovacchia*
@@ -254,22 +257,22 @@ Slovenia
 Spagna*
 Svezia*
 Svizzera
-Turchia*
-Ucraina
-Ungheria*
 
 7 novembre
 31 ottobre
 18 ottobre
 30 marzo
 6 aprile
+28 marzo
 7 maggio
+20 dicembre
 17 settembre
 2 aprile
 2 aprile
 2 aprile
 11 settembre
 14 febbraio
+24 luglio
 21 settembre
 3 novembre
 29 marzo
@@ -278,11 +281,11 @@ Ungheria*
 13 giugno
 30 marzo
 30 novembre
+18 settembre
 12 agosto
 26 ottobre
 19 marzo
 10 gennaio
-20 dicembre
 16 luglio
 4 ottobre
 1° febbraio
@@ -290,11 +293,8 @@ Ungheria*
 24 agosto
 23 aprile
 3 marzo
-11 luglio
-21 settembre
-21 marzo
 
-*
+5
 
 6
 
@@ -305,6 +305,8 @@ Entrata in vigore
 1982
 2004
 1987
+2008
+1999
 1999
 2003
 1981
@@ -312,6 +314,7 @@ Entrata in vigore
 1981
 1990
 1984
+2006
 1981
 1982
 1985
@@ -320,11 +323,11 @@ Entrata in vigore
 1997
 1983
 1999
+2007
 1980
 1981
 1993
 1989
-1999
 2003
 2002
 2000
@@ -332,22 +335,22 @@ Entrata in vigore
 1990
 1981
 1982
-2001
-1993 A
-1994
 
 8 febbraio
 1° febbraio
 19 gennaio
 1° luglio
 7 luglio
+29 giugno
 8 agosto
+21 marzo
 18 dicembre
 22 dicembre
 22 dicembre
 22 dicembre
 12 dicembre
 15 maggio
+25 ottobre
 22 dicembre
 4 febbraio
 30 giugno
@@ -356,11 +359,11 @@ Entrata in vigore
 14 settembre
 1° luglio
 1° febbraio
+19 dicembre
 22 dicembre
 27 gennaio
 20 giugno
 11 aprile
-21 marzo
 17 ottobre
 5 gennaio
 2 maggio
@@ -368,22 +371,22 @@ Entrata in vigore
 25 novembre
 22 dicembre
 4 giugno
-12 ottobre
-22 dicembre
-22 giugno
 
 2002
 2004
 1983
 2004
 1987
+2008
 1999
+2000
 2003
 1981
 1981
 1981
 1990
 1984
+2006
 1981
 1983
 1985
@@ -392,11 +395,11 @@ Entrata in vigore
 1997
 1983
 2000
+2007
 1981
 1982
 1993
 1989
-2000
 2003
 2003
 2000
@@ -404,21 +407,56 @@ Entrata in vigore
 1990
 1981
 1982
-2001
-1993
-1994
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono
-consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.131.1
 
 Conv.-quadro europea
 
-Allegato5
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Turchia*
+Ucraina
+Ungheria*
+
+11 luglio
+21 settembre
+21 marzo
+
+*
+
+Entrata in vigore
+
+2001
+1993 A
+1994
+
+12 ottobre
+22 dicembre
+22 giugno
+
+2001
+1993
+1994
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+
+7
+
+0.131.1
+
+Cooperazione transfrontaliera
+
+Allegato6
 
 Modelli e schemi di accordi, di statuti e di contratti in materia di
 cooperazione transfrontaliera di collettività o autorità
@@ -490,16 +528,16 @@ autorità locali.
 di prestazione di servizi tra collettività locali di frontiera (del tipo «di
 diritto pubblico»);
 
-5
+6
 
-Com’è indicato nell’art. 3 par. 1 secondo cpv. della Conv., i modelli e gli schemi di
-accordi, di statuti e di contratti, essendo di natura indicativa, non hanno valore contrattuale.
+8
 
-7
+Com’è indicato nell’art. 3 par. 1 secondo cpv. della Conv., i modelli e gli schemi di accordi,
+di statuti e di contratti, essendo di natura indicativa, non hanno valore contrattuale.
 
 0.131.1
 
-Cooperazione transfrontaliera
+Conv.-quadro europea
 
 2.6 Schema di accordo per la creazione
 di organismi di cooperazione
@@ -541,7 +579,7 @@ La molteplicità dei modelli di accordi sopra descritti permette a ciascun Gover
 scegliere la forma per esso più conveniente di cooperazione transfrontaliera, avvalendosi eventualmente del solo accordo interstatale per la promozione della cooperazione transfrontaliera (1.1) come base ovvero integrandolo con alcuni degli altri
 accordi opzionali (modelli di accordo da 1.2 a 1.5). Gli Stati possono far ricorso ad
 uno o a più modelli opzionali, anche a tutti, e possono farlo sia simultaneamente, sia in
-tempi successivi. In6 caso di accordi fra Stati che hanno sistemi di diritto assai simili,
+tempi successivi. In7 caso di accordi fra Stati che hanno sistemi di diritto assai simili,
 per esempio gli Stati scandinavi, il ricorso ad accordi così specifici potrebbe non
 essere necessario.
 
@@ -550,19 +588,19 @@ Art. a
 1. Sono considerate «autorità locali» nel senso del presente accordo le autorità,
 collettività o organismi che esercitano funzioni locali secondo il diritto interno di
 ciascuno Stato.
-6
-
-8
+7
 
 RU 1982 1352
 
-Conv.-quadro europea
+9
 
 0.131.1
 
+Cooperazione transfrontaliera
+
 2. Sono considerate «autorità regionali» nel senso del presente accordo le autorità,
 collettività o organismi che esercitano funzioni regionali secondo il diritto interno di
-ciascuno Stato.7
+ciascuno Stato.8
 Art. b
 Il presente accordo non incide sui modi di cooperazione transfrontaliera esistenti,
 sotto diverse forme, negli Stati-parte ed in particolare su quelli che sono stati stabiliti
@@ -590,15 +628,15 @@ Le Parti potranno portare al presente accordo, con un semplice scambio di note,
 modificazioni di poca importanza, di cui l’esperienza possa aver fatto risaltare
 l’opportunità.
 
-7
+8
+
+10
 
 Questo paragrafo 2 è soppresso per i modelli di accordo 1.3, 1.4 e 1.5.
 
-9
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 Art. i
 1. Ciascuna delle Parti notificherà all’altra l’adempimento degli atti procedurali
@@ -614,7 +652,8 @@ rimane in vigore per la parte restante, salvo denuncia di recesso generale da pa
 dell’altra o delle altre Parti fatta entro quattro mesi dalla notifica della denuncia di
 recesso parziale.
 4. Le Parti possono in ogni momento sospendere, per un determinato periodo,
-l’applicazione del presente accordo. Esse possono, egualmente, concordare la sospensione o la cessazione dell’attività di un determinato comitato8.
+l’applicazione del presente accordo. Esse possono, egualmente, concordare la
+sospensione o la cessazione dell’attività di un determinato comitato9.
 
 1.1 Modello di accordo interstatale sulla promozione della cooperazione
 transfrontaliera
@@ -632,15 +671,15 @@ a sviluppare i rapporti di vicinato tra zone situate dall’una o dall’altra p
 frontiera, come pure la conclusione di accordi al fine di risolvere i problemi che
 sorgono in questo campo.
 
-8
-
-10
+9
 
 RU 1982 1352
 
-Conv.-quadro europea
+11
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Queste misure potranno, in particolare, tendere al miglioramento delle condizioni
 dello sviluppo regionale e urbano, della protezione delle ricchezze naturali, dell’aiuto
@@ -648,7 +687,7 @@ reciproco in casi di sinistro e di calamità, come anche al miglioramento dei se
 le popolazioni.
 Art. 2
 Le Parti si adoperano, di concerto tra loro, a procurare alle autorità regionali di loro
-competenza i mezzi atti a permettere l’instaurazione tra esse di rapporti9 di collaborazione.
+competenza i mezzi atti a permettere l’instaurazione tra esse di rapporti10 di collaborazione.
 Art. 3
 Esse si adoperano ugualmente a favorire le iniziative delle autorità locali allo scopo di
 instaurare e di sviluppare la collaborazione transfrontaliera.
@@ -676,22 +715,22 @@ Le Parti avranno cura di ricercare a mezzo di arbitrato, o altrimenti, la soluzi
 questioni controverse di importanza locale il cui componimento preventivo sia
 necessario per la riuscita di azioni di collaborazione transfrontaliera.
 
-9
+10
+
+12
 
 RU 1982 1352
 
-11
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 1.2 Modello di accordo interstatale sulla concertazione regionale
 transfrontaliera
 Nota preliminare: Questo accordo può essere concluso sia singolarmente, sia
 congiuntamente con uno o più modelli di accordo interstatale (testi da 1.1 a 1.5).
 Art. 1
-Al fine di promuovere la concertazione transfrontaliera nelle regioni definite 10 )
+Al fine di promuovere la concertazione transfrontaliera nelle regioni definite 11 )
 nell’allegato al presente accordo, le Parti istituiscono una commissione mista (designata qui di seguito «Commissione») integrata, all’occorrenza, da uno o più comitati
 regionali (designati qui di seguito «Comitati») incaricati di trattare le questioni
 relative alla concertazione transfrontaliera.
@@ -701,26 +740,22 @@ di ciascuna delle Parti.
 2. Le delegazioni della Commissione sono composte di otto membri al massimo, tra i
 quali tre almeno rappresentano le autorità regionali. I presidenti delle delegazioni nei
 Comitati, o i loro rappresentanti, partecipano, con voto consultivo, ai lavori della
-Commissione11.
+Commissione12.
 3. I Comitati, formati di ... delegazioni di ... membri, sono costituiti ad iniziativa della
 Commissione e d’intesa con le autorità regionali e locali delle zone di frontiera
 considerate nel presente accordo. Le delegazioni presso i Comitati saranno composte
 di rappresentanti di queste autorità o di organismi regionali o locali. Inoltre, un
 delegato sarà designato dalle autorità centrali. Quest’ultimo sarà, all’occorrenza,
 scelto tra gli organi che rappresentano le autorità centrali nelle zone di frontiera per le
-quali i Comitati sono responsabili12.
+quali i Comitati sono responsabili13.
 4. La Commissione si riunisce almeno una volta l’anno. I Comitati si riuniscono ogni
 qualvolta le esigenze lo impongano, comunque non meno di due volte l’anno.
 5. La Commissione e i Comitati stabiliscono il loro regolamento interno.
-Art. 3
-Ognuna delle Parti assume le spese della sua delegazione presso la Commissione.
 
-10
 11
-
 12
 
-12
+13
 
 RU 1982 1352
 Le cifre relative al numero dei membri della Commissione non hanno che un carattere
@@ -732,10 +767,14 @@ ugualmente voluto dare indicazioni sulla proporzione tra i rappresentanti delle 
 centrali, da una parte, e i rappresentanti delle autorità regionali, dall’altra.
 RU 1982 1352
 
-Conv.-quadro europea
+13
 
 0.131.1
 
+Cooperazione transfrontaliera
+
+Art. 3
+Ognuna delle Parti assume le spese della sua delegazione presso la Commissione.
 Le spese delle delegazioni presso i Comitati saranno sopportate dalle autorità che
 hanno istituito queste delegazioni.
 Art. 4
@@ -749,9 +788,11 @@ indicate in un allegato all’accordo, allegato il cui contenuto potrà essere m
 con un semplice scambio di note.
 Art. 6
 1. I problemi che formano l’oggetto della concertazione transfrontaliera sono quelli
-che sorgono nelle seguenti materie13:
+che sorgono nelle seguenti materie14:
 
-13
+14
+
+14
 
 –
 
@@ -791,25 +832,23 @@ insegnamento, formazione professionale e ricerca;
 salute pubblica (ad esempio l’utilizzazione di un centro di cura situato in una
 zona, da parte degli abitanti dell’altra zona);
 
-–
-
-cultura, svaghi e sport (teatri, orchestre, centri sportivi, colonie di vacanza,
-circoli giovanili, ecc.); - aiuto reciproco in caso di catastrofe (incendi, inondazioni, epidemie, incidenti aerei, terremoti, incidenti di montagna, ecc.);
-
-–
-
-turismo (realizzazioni comuni per promuovere il turismo);
-
 Questa lista ha valore meramente indicativo e dovrà essere adattata in ogni caso di
 cooperazione. Essa non può essere interpretata come modifica delle competenze delle
 autorità territoriali secondo il diritto interno. In effetti, in seno alla Commissione sono
 rappresentate tanto le autorità centrali che regionali.
 
-13
+Conv.-quadro europea
 
 0.131.1
 
-Cooperazione transfrontaliera
+–
+
+cultura, svaghi e sport (teatri, orchestre, centri sportivi, colonie di vacanza,
+circoli giovanili, ecc.); – aiuto reciproco in caso di catastrofe (incendi, inondazioni, epidemie, incidenti aerei, terremoti, incidenti di montagna, ecc.);
+
+–
+
+turismo (realizzazioni comuni per promuovere il turismo);
 
 –
 
@@ -859,12 +898,11 @@ Art. 9
 delle conclusioni alle quali essi sono giunti.
 2. Se le conclusioni richiedono decisioni a livello della Commissione o dei rispettivi
 governi, i Comitati indirizzano raccomandazioni alla Commissione.
-
-14
-
-Conv.-quadro europea
+15
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Art. 10
 1. Tanto la Commissione come i Comitati sono abilitati a regolare, col consenso dei
@@ -894,17 +932,16 @@ membri. Le autorità superiori, qualora non si associno ai lavori, sono ragguagl
 di essi dai membri del gruppo.
 I gruppi di concertazione sono associati ai lavori delle Commissioni regionali di
 concertazione transfrontaliera, alle condizioni definite da quest’ultime, se nella
-regione considerata sono state create tali Commissioni. A loro volta, queste
-Commissioni prestano la loro collaborazione ai lavori dei gruppi.
+regione considerata sono state create tali Commissioni. A loro volta, queste Commissioni prestano la loro collaborazione ai lavori dei gruppi.
 Questi ultimi possono ugualmente intervenire, come gruppi di consultazione, nel
 quadro dell’applicazione di accordi interstatali su un particolare oggetto, conclusi nel
 campo della cooperazione transfrontaliera.
 
-15
+16
+
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 Art. 3
 La funzione dei gruppi di concertazione è di assicurare lo scambio d’informazioni, la
@@ -938,17 +975,17 @@ I contratti di cooperazione transfrontaliera sono conclusi dalle autorità local
 della loro competenza quale risulta dal diritto interno.
 Essi vertono in particolare sulla fornitura di prestazioni o servizi, nell’attuazione di
 azioni comuni, nella creazione di associazioni costituite sulla base del diritto civile o
-commerciale di uno degli Stati-parte o sulla partecipazione a tali associazioni14.
+commerciale di uno degli Stati-parte o sulla partecipazione a tali associazioni15.
 
-14
-
-16
+15
 
 La coerenza dell’Acc. sussisterebbe anche se questo capoverso non fosse incluso.
 
-Conv.-quadro europea
+17
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Art. 3
 I contraenti stabiliscono la disciplina da applicare a detti contratti in riferimento al
@@ -961,7 +998,7 @@ finanziario è più importante.
 I cittadini di ciascuna delle autorità locali che sono parti nel contratto conservano, in
 ogni caso, nei confronti di dette autorità ogni diritto d’azione e di ricorso di cui
 avrebbero goduto nei confronti di dette autorità se queste avessero conservato nei loro
-riguardi l’onere di effettuare le prestazioni15, forniture o servizi. Le autorità locali
+riguardi l’onere di effettuare le prestazioni16, forniture o servizi. Le autorità locali
 fatte oggetto di tale azione o ricorso dispongono di azione riconvenzionale nei
 confronti delle autorità locali che si sono assunte l’onere delle prestazioni, forniture o
 servizi.
@@ -986,15 +1023,15 @@ I contratti conclusi nel quadro del presente accordo sussistono dopo la sua denu
 Nondimeno, i contratti comprenderanno una clausola che autorizzerà le Parti a
 rescinderli, salvo il rispetto di un preavviso di almeno cinque anni, nel caso in cui il
 
-15
+16
+
+18
 
 RU 1982 1352
 
-17
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 presente accordo fosse stato denunciato esso stesso. Gli Stati-parte avranno facoltà di
 provocare l’applicazione di questa clausola.
@@ -1027,11 +1064,12 @@ Art. 4
 dell’associazione o del sindacato ed eventualmente le funzioni e il luogo di insediamento degli impianti destinati a realizzarli. Essi fissano le condizioni per la designazione degli organi di gestione e di amministrazione, la misura degli impegni degli
 associati e del loro contributo agli oneri comuni: gli organi di gestione devono
 comprendere almeno un rappresentante delle collettività locali membri di ciascun
-18
 
-Conv.-quadro europea
+19
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Paese. Gli Stati stessi fissano la composizione e le modalità di deliberazione
 dell’assemblea generale, la forma dei processi verbali di seduta, le modalità di
@@ -1065,20 +1103,22 @@ processi verbali delle riunioni degli organi dell’associazione o sindacato, i 
 annuali e il progetto di bilancio, se esiste, dal momento che il diritto interno prescrive
 la loro comunicazione alle autorità di tutela o di controllo. Esse possono comunicare
 direttamente con gli organi dell’associazione o sindacato con le autorità di tutela o di
-controllo di queste, indirizzar loro osservazioni e chiedere d’essere
-consultate direttamente in casi e su questioni determinati.
+controllo di queste, indirizzar loro osservazioni e chiedere d’essere consultate direttamente in casi e su questioni determinati.
 3. Le autorità competenti degli altri Stati avranno ugualmente il diritto di notificare
-all’associazione o al sindacato che esse si opporranno a che le collettività che dipendono dalla loro competenza continuino a partecipare all’associazione o al sindacato. Questa notificazione debitamente motivata sarà considerata una causa di esclusione e riportata come tale negli statuti. Le autorità considerate nei paragrafi 1 e 2 del
-presente articolo hanno parimenti il diritto di farsi rappresentare da un delegato presso
-gli organi di gestione dell’associazione o sindacato, avendo tale delegato la facoltà di
-19
+all’associazione o al sindacato che esse si opporranno a che le collettività che
+dipendono dalla loro competenza continuino a partecipare all’associazione o al
+sindacato. Questa notificazione debitamente motivata sarà considerata una causa di
+esclusione e riportata come tale negli statuti. Le autorità considerate nei paragrafi 1 e 2
+del presente articolo hanno parimenti il diritto di farsi rappresentare da un delegato
+presso gli organi di gestione dell’associazione o sindacato, avendo tale delegato la
+20
+
+Conv.-quadro europea
 
 0.131.1
 
-Cooperazione transfrontaliera
-
-assistere a tutte le riunioni dei detti organi e di riceverne gli ordini del giorno e i
-processi verbali.
+facoltà di assistere a tutte le riunioni dei detti organi e di riceverne gli ordini del giorno
+e i processi verbali.
 Art. 8
 Le prestazioni o forniture di cui l’associazione o sindacato sarà incaricato sul territorio dei suoi membri, in conformità con gli statuti, saranno effettuate sotto la propria
 responsabilità e a completo discarico di questi. L’associazione o sindacato ne sarà
@@ -1113,11 +1153,12 @@ Schemi di accordi, di contratti e di statuti destinati alle autorità locali
 Come gli Stati, le collettività locali dovrebbero disporre di una raccolta di accordi e di
 contratti, raccolta che esiste già oggi in un certo numero di Stati, come dimostra
 l’assai copiosa documentazione sugli accordi.
-20
 
-Conv.-quadro europea
+21
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Il sistema proposto comprende sei schemi di accordi, di contratti e di statuti corrispondenti a differenti gradi e forme di cooperazione locale transfrontaliera. Questi
 schemi sono, in base all’oggetto e alle normative nazionali, sia suscettibili di
@@ -1138,7 +1179,7 @@ potrebbero assimilarsi alla struttura delle Commissioni, Comitati e gruppi di la
 previsti nel modello di accordo interstatale per la concertazione regionale transfrontaliera (vedi 1.2).
 È pure opportuno notare che questi modelli sono stati concepiti su base schematica,
 dato che non è possibile immaginare la pluralità dei problemi che possono porsi in
-ogni caso di specie16. Questi schemi costituiscono una preziosa guida ma potranno
+ogni caso di specie17. Questi schemi costituiscono una preziosa guida ma potranno
 essere modificati secondo le necessità riscontrate dalle collettività locali che ne
 faranno uso.
 Sarà ugualmente compito delle collettività locali di determinare la maniera in cui esse
@@ -1157,15 +1198,15 @@ possibilità. Tuttavia, se sussistessero incertezze di carattere giuridico o di 
 sarebbe opportuno che le condizioni di ricorso a questo tipo di concertazione fossero
 fissate in un accordo interstatale (vedi modello 1.3).
 
-16
+17
+
+22
 
 RU 1982 1352
 
-21
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 Scopo del gruppo di concertazione e sede
 Art. 1
@@ -1175,7 +1216,7 @@ competenza (specificare il campo o i campi di competenza o eventualmente riferir
 qui di seguito chiamato «gruppo» la cui sede è a ...
 Il compito del gruppo è di assicurare lo scambio di informazioni, la concertazione e la
 consultazione tra i suoi membri, per le materie indicate nel capoverso precedente. Le
-autorità che sono membri del gruppo17 si impegnano a trasmettere al gruppo tutte le
+autorità che sono membri del gruppo18 si impegnano a trasmettere al gruppo tutte le
 informazioni necessarie per il raggiungimento del suo scopo e a consultarsi in seno ad
 esso, prima di adottare decisioni o misure nelle suddette materie.
 
@@ -1201,15 +1242,15 @@ come pure le raccomandazioni che è stato stabilito d’indirizzare alle autorit
 raggruppamenti considerati.
 Il gruppo è abilitato a far compiere studi e inchieste sulle questioni di sua competenza.
 
-17
-
-22
+18
 
 RU 1982 1352
 
-Conv.-quadro europea
+23
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Art. 4
 I membri del gruppo possono stabilire di affidare al gruppo l’adempimento di certi
@@ -1242,11 +1283,11 @@ Il Segretariato è assicurato da una delle istituzioni membri (con o senza un si
 rinnovo annuale).
 Ogni collettività è tenuta a contribuire alle spese di segretariato secondo i modi fissati
 qui di seguito:
-23
+24
+
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 ...
 In via di principio, l’invio delle informazioni e della documentazione viene fatto nella
@@ -1273,16 +1314,16 @@ Art. 1
 L’articolo 1 definisce lo scopo e l’oggetto dell’accordo (per esempio la ricerca di uno
 sviluppo armonico della regione di frontiera) e i campi interessati.
 
-24
-
-Conv.-quadro europea
+25
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Territorio considerato dall’accordo
 Art. 2
 È il caso di precisare, nell’articolo 2, i territori, considerati dall’accordo, dei due (o
-tre) versanti della frontiera18.
+tre) versanti della frontiera19.
 
 Impegno
 Art. 3
@@ -1310,7 +1351,9 @@ Art. 4
 Nell’articolo 4, è precisato, secondo le circostanze e le necessità proprie a ciascuno
 accordo, in quali circostanze si svolge il coordinamento:
 
-18
+19
+
+26
 
 –
 
@@ -1329,11 +1372,9 @@ interessate.
 
 RU 1982 1352
 
-25
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 Conciliazione
 Art. 5
@@ -1379,11 +1420,12 @@ un’intesa internazionale tra gli Stati interessati (vedi i modelli di accordi 
 Di regola, le associazioni di diritto privato devono attenersi alla disciplina prevista
 dalla legge del Paese in cui la associazione ha la sua sede. Qui di seguito figura la lista
 delle disposizioni che il loro statuto dovrebbe dare, nella misura in cui la legge
-26
 
-Conv.-quadro europea
+27
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 applicabile non le preveda. D’altra parte, le disposizioni relative al gruppo di
 concertazione (vedi schema 2.1) possono applicarsi anche, mutatis mutandis, a questo
@@ -1429,7 +1471,7 @@ d’Europa della creazione di un’associazione transfrontaliera e di comunicarg
 2.4 Schema di contratto di fornitura o di prestazione di servizi
 tra collettività locali di frontiera (del tipo «di diritto privato»)
 Nota preliminare: Si presume che le collettività locali siano abilitate a concludere un
-tale tipo di contratto con autorità locali di altri Paesi. Se così non è,19 tale possibilità
+tale tipo di contratto con autorità locali di altri Paesi. Se così non è,20 tale possibilità
 dovrebbe essere prevista nel quadro di un accordo interstatale (vedi modello 1.4).
 Si tratta d’un contratto cui possono far ricorso le collettività locali per la vendita, la
 locazione, un negozio di lavori, la fornitura di beni o di prestazioni, la cessione di
@@ -1444,15 +1486,15 @@ potuto concludere. Per ogni operazione che comporti l’intervento delle collett
 locali per l’esercizio delle attribuzioni che non possono essere che del potere pubblico, è opportuno considerare, oltre alle disposizioni qui di seguito riportate, la
 disciplina supplementare sviluppata nel contratto modello del tipo «di diritto pubblico» (vedi 2.5).
 
-19
+20
+
+28
 
 RU 1982 1352
 
-27
+Conv.-quadro europea
 
 0.131.1
-
-Cooperazione transfrontaliera
 
 Parti
 L’articolo 1 designa le Parti (e precisa se l’accordo è o no aperto ad altre collettività
@@ -1494,9 +1536,6 @@ Procedura di arbitrato
 L’articolo 7 prevede, quando ve n’é motivo, una procedura di conciliazione e prevede
 una procedura di arbitrato.
 In quest’ultima eventualità, la commissione di arbitrato è composta come segue:
-
-28
-
 –
 
 ogni Parte che abbia un interesse opposto designa (variante: i presidenti degli
@@ -1510,9 +1549,11 @@ membri indipendenti in modo da raggiungere un numero dispari di membri;
 in caso di numero pari dei membri della commissione di arbitrato e di parità di
 voti, il voto del membro indipendente prevale.
 
-Conv.-quadro europea
+29
 
 0.131.1
+
+Cooperazione transfrontaliera
 
 Modificazione e risoluzione del contratto
 L’articolo 8 fissa le norme che si applicano in caso di modificazione o risoluzione del
@@ -1524,7 +1565,7 @@ conclusione di quest’accordo e gliene trasmetteranno il testo.
 tra collettività locali di frontiera (del tipo «di diritto pubblico»)
 Nota preliminare: Questa categoria di contratti si avvicina a quella prevista sotto 2.4
 (contratti conclusi per uno scopo definito). Questa categoria comprende più particolarmente le concessioni di servizi pubblici o di lavori pubblici (o in ogni modo
-considerati «pubblici» da uno dei Paesi in causa), l’appalto e le offerte di concorso20
+considerati «pubblici» da uno dei Paesi in causa), l’appalto e le offerte di concorso21
 di un comune ad un altro comune o ad un altro organismo dall’altra parte della
 frontiera. La concessione di tali prestazioni di carattere pubblico implica responsabilità e rischi particolari, legati ai servizi pubblici, che rendono di conseguenza necessaria l’introduzione nel contratto di disposizioni supplementari oltre quelle previste
 per il contratto del tipo «di diritto privato».
@@ -1539,21 +1580,12 @@ Nel caso che un contratto metta in gioco, almeno in uno dei Paesi, l’istituzio
 gestione del demanio pubblico, di un servizio pubblico o di un’opera pubblica di una
 collettività locale, è necessario prevedere garanzie contrattuali in conformità alle
 norme in vigore nel o nei Paesi interessati.
-
-20
-
-Questa formula potrebbe essere utile alle collettività di frontiera particolarmente in materia
-di inquinamento: una collettività potrebbe offrire il proprio concorso finanziario a un’altra
-collettività di frontiera affinché quest’ultima realizzi taluni lavori di sua competenza, ma
-che, nello stesso tempo, presentano un certo interesse per la prima.
-
-29
-
-0.131.1
-
-Cooperazione transfrontaliera
-
 Il contratto si richiamerà, quanto necessario, alle seguenti circostanze particolari:
+
+21
+
+30
+
 1.
 
 al regolamento che fissa le condizioni di istituzione o di funzionamento
@@ -1563,6 +1595,15 @@ d’utilizzazione, ecc.);
 2.
 
 alle condizioni particolari di realizzazione dell’impresa o della gestione considerata, per esempio: abilitazione e autorizzazione richieste, procedure, ecc.;
+
+Questa formula potrebbe essere utile alle collettività di frontiera particolarmente in materia
+di inquinamento: una collettività potrebbe offrire il proprio concorso finanziario a un’altra
+collettività di frontiera affinché quest’ultima realizzi taluni lavori di sua competenza,
+ma che, nello stesso tempo, presentano un certo interesse per la prima.
+
+Conv.-quadro europea
+
+0.131.1
 
 3.
 
@@ -1590,7 +1631,7 @@ nello schema di contratto (del tipo «di diritto privato») sotto 2.4.
 intercomunale transfrontaliera
 Nota preliminare: Si presume che molte autorità locali siano ammesse a creare
 insieme un organismo dotato della personalità giuridica per la realizzazione e la
-gestione di un’opera pubblica21 o di un servizio pubblico.
+gestione di un’opera pubblica22 o di un servizio pubblico.
 La creazione ed il funzionamento di questa associazione o di questo sindacato
 dipenderanno essenzialmente dalla legislazione applicabile e dalle eventuali precisazioni che comporterà un accordo interstatale preventivo, autorizzante questa forma di
 cooperazione (vedi modello 1.5).
@@ -1598,9 +1639,7 @@ Qui di seguito è riportata la lista delle disposizioni che gli statuti dovrebbe
 nella misura in cui la legge applicabile non le prevede.
 Gli statuti in particolare definiranno:
 
-21
-
-30
+22
 
 1.
 
@@ -1624,12 +1663,6 @@ il modo in cui è formato il capitale della società;
 
 la portata degli impegni degli associati ed i loro limiti;
 
-RU 1982 1352
-
-Conv.-quadro europea
-
-0.131.1
-
 6.
 
 le modalità di nomina e di revoca degli amministratori o gerenti
@@ -1639,6 +1672,14 @@ dell’associazione e i loro poteri;
 
 i rapporti dell’associazione con i membri, i terzi e le autorità superiori, in
 particolare per quanto concerne la comunicazione dei preventivi, dei consuntivi e dei conti;
+
+RU 1982 1352
+
+31
+
+0.131.1
+
+Cooperazione transfrontaliera
 
 8.
 
@@ -1652,10 +1693,4 @@ le condizioni di modificazione degli statuti e di scioglimento;
 10. le norme applicabili in materia di personale;
 11. le norme applicabili in materia di lingua.
 
-31
-
-0.131.1
-
 32
-
-Cooperazione transfrontaliera
