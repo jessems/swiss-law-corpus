@@ -4,8 +4,8 @@ sr: "0.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/523"
 title: "Protocollo aggiuntivo del 9 novembre 1995 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali"
 lang: "it"
-version: "2006-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20060126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20060126-it-pdf-a.pdf"
+version: "2009-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20090309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20090309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 9 giugno 19982
 Ratificato dalla Svizzera con strumento depositato il 1° settembre 1998
 Entrato in vigore per la Svizzera il 1° dicembre 1998
 
-(Stato 11 aprile 2006)
+(Stato 9 marzo 2009)
 
 Gli Stati membri del Consiglio d’Europa
 firmatari del presente Protocollo aggiuntivo alla Convenzione-quadro europea sulla
@@ -66,7 +66,8 @@ Convenzione-quadro di concludere, nei settori di competenze comuni, accordi di
 cooperazione transfrontaliera con le collettività o autorità territoriali di altri Stati,
 secondo le procedure previste dai loro statuti, in conformità con la legislazione
 nazionale e nel rispetto degli impegni internazionali presi dalle Parti.
-2. Un accordo di cooperazione transfrontaliera ricade esclusivamente sotto la responsabilità delle collettività o autorità territoriali che lo hanno concluso.
+2. Un accordo di cooperazione transfrontaliera ricade esclusivamente sotto la
+responsabilità delle collettività o autorità territoriali che lo hanno concluso.
 Art. 2
 Le decisioni prese nell’ambito di un accordo di cooperazione transfrontaliera vengono attuate dalle collettività o autorità territoriali nell’ambito dei rispettivi ordinamenti giuridici e in conformità alle rispettive legislazioni nazionali. Le decisioni così
 messe in atto sono considerate come aventi il valore giuridico e gli effetti propri di
@@ -100,7 +101,7 @@ b.
 l’organismo di cooperazione transfrontaliera non è tuttavia abilitato a decidere di atti di portata generale o suscettibili di incidere sui diritti e sulle
 libertà dei singoli;
 
-Collettività o autorità territoriali - Prot. agg.
+Collettività o autorità territoriali – Prot. agg.
 
 0.131.11
 
@@ -113,7 +114,8 @@ alle collettività o autorità territoriali, ad altri utenti o a terzi;
 
 d.
 
-l’organismo di cooperazione transfrontaliera predispone un bilancio di previsione annuale e un bilancio consuntivo che dovrà essere approvato da esperti indipendenti dalle collettività o autorità territoriali partecipanti
+l’organismo di cooperazione transfrontaliera predispone un bilancio di previsione annuale e un bilancio consuntivo che dovrà essere approvato da
+esperti indipendenti dalle collettività o autorità territoriali partecipanti
 all’accordo.
 
 Art. 5
@@ -190,7 +192,7 @@ deposito stesso.
 
 4
 
-Collettività o autorità territoriali - Prot. agg.
+Collettività o autorità territoriali – Prot. agg.
 
 0.131.11
 
@@ -238,7 +240,7 @@ Stato invitato ad aderire al presente Protocollo.
 
 Cooperazione transfrontaliera
 
-Campo di applicazione il 26 gennaio 20065
+Campo di applicazione il 9 marzo 20095
 Stati partecipanti
 
 Ratifica
@@ -249,6 +251,7 @@ Albaniaa
 Armeniaa
 Austriab
 Azerbaigian* b
+Bosnia e Erzegovinaa
 Bulgariab
 Franciab
 Germaniab
@@ -256,7 +259,9 @@ Lettoniab
 Lituaniaa
 Lussemburgoa
 Moldova
+Monacob
 Paesi Bassia c
+Russiaa
 Slovacchiab
 Sloveniaa
 Sveziab
@@ -267,6 +272,7 @@ Ucrainaa
 31 ottobre
 17 marzo
 30 marzo
+7 ottobre
 30 giugno
 4 ottobre
 16 settembre
@@ -274,12 +280,24 @@ Ucrainaa
 26 novembre
 25 febbraio
 27 giugno
+18 settembre
 9 maggio
+27 novembre
 1° febbraio
 17 settembre
 9 novembre
 1° settembre
 4 novembre
+
+*
+
+a
+b
+c
+
+5
+
+6
 
 Entrata in vigore
 
@@ -287,6 +305,7 @@ Entrata in vigore
 2003
 2004
 2004
+2008
 2005
 1999
 1998
@@ -294,7 +313,9 @@ Entrata in vigore
 2002
 1997
 2001 F
+2007
 1997
+2008
 2000
 2003
 1995
@@ -305,6 +326,7 @@ Entrata in vigore
 1° febbraio
 18 giugno
 1° luglio
+8 gennaio
 1° ottobre
 5 gennaio
 17 dicembre
@@ -312,7 +334,9 @@ Entrata in vigore
 27 febbraio
 1° dicembre
 28 settembre
+19 dicembre
 1° dicembre
+28 febbraio
 2 maggio
 18 dicembre
 1° dicembre
@@ -323,6 +347,7 @@ Entrata in vigore
 2004
 2004
 2004
+2009
 2005
 2000
 1998
@@ -330,27 +355,25 @@ Entrata in vigore
 2003
 1998
 2001
+2007
 1998
+2009
 2000
 2003
 1998
 1998
 2005
 
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
-essere consultati sul sito internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Conformemente all’art. 8 par. 1 del Prot. aggiuntivo, questa Parte contraente ha dichiarato
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+Conformemente all’art. 8 par. 1 del Prot. aggiuntivo, questa Parte contraente ha dichiarato
 che applicherà le disposizioni degli art. 4 e 5.
-b Conformemente all’art. 8 par. 1 del Prot. aggiuntivo, questa Parte contraente ha dichiarato
+Conformemente all’art. 8 par. 1 del Prot. aggiuntivo, questa Parte contraente ha dichiarato
 che applicherà soltanto le disposizioni dell’art. 4.
-c Il Protocollo si applica al Regno in Europa.
+Per il Regno in Europa.
 
-5
-
-6
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
