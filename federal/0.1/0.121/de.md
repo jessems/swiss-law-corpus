@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Antarktis-Vertrag vom 1. Dezember 1959"
 lang: "de"
-version: "2003-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20030319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20030319-de-pdf-a.pdf"
+version: "2009-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20090309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20090309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,23 +19,24 @@ Von der Bundesversammlung genehmigt am 22. Juni 19902
 Schweizerische Beitrittsurkunde hinterlegt am 15. November 1990
 In Kraft getreten für die Schweiz am 15. November 1990
 
-(Stand am 5. August 2003)
+(Stand am 9. März 2009)
 
 Die Regierungen
 Argentiniens, Australiens, Belgiens, Chiles, der Französischen Republik, Japans,
-Neuseelands, Norwegens, der Südafrikanischen Union, der Union der Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs Grossbritanniens, Nordirland
-und der Vereinigten Staaten von Amerika,
+Neuseelands, Norwegens, der Südafrikanischen Union, der Union der
+Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs Grossbritanniens,
+Nordirland und der Vereinigten Staaten von Amerika,
 in der Erkenntnis, dass es im Interesse der ganzen Menschheit liegt, die Antarktis für
 alle Zeiten ausschliesslich für friedliche Zwecke zu nutzen und nicht zum Schauplatz oder Gegenstand internationaler Zwietracht werden zu lassen;
 in Anerkennung der bedeutenden wissenschaftlichen Fortschritte, die sich aus der
 internationalen Zusammenarbeit bei der wissenschaftlichen Forschung in der Antarktis ergeben;
 überzeugt, dass die Schaffung eines festen Fundaments für die Fortsetzung und den
 Ausbau dieser Zusammenarbeit auf der Grundlage der Freiheit der wissenschaftlichen Forschung in der Antarktis, wie sie während des internationalen Geophysikalischen Jahres gehandhabt wurde, den Interessen der Wissenschaft und dem Fortschritt der ganzen Menschheit entspricht;
-sowie in der Überzeugung, dass ein Vertrag, der die Nutzung der Antarktis für ausschliesslich friedliche Zwecke und die Erhaltung der internationalen Eintracht in der
-Antarktis sichert, die in der Charta der Vereinten Nationen niedergelegten Ziele und
-Grundsätze fördern wird –
+sowie in der Überzeugung, dass ein Vertrag, der die Nutzung der Antarktis für
+ausschliesslich friedliche Zwecke und die Erhaltung der internationalen Eintracht in
+der Antarktis sichert, die in der Charta der Vereinten Nationen3 niedergelegten Ziele
+und Grundsätze fördern wird –
 sind wie folgt übereingekommen:
-
 Art. I
 (1) Die Antarktis wird nur für friedliche Zwecke genutzt. Es werden unter anderem
 alle Massnahmen militärischer Art wie die Einrichtung militärischer Stützpunkte
@@ -43,13 +44,14 @@ und Befestigungen, die Durchführung militärischer Manöver sowie die Erprobung
 von Waffen jeder Art verboten.
 (2) Dieser Vertrag steht dem Einsatz militärischen Personals oder Materials für die
 wissenschaftliche Forschung oder für sonstige friedliche Zwecke nicht entgegen.
-
 AS 1990 1925, 1991 87; BBl 1989 III 297
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1990 1924
+3
+SR 0.120
 
 1
 
@@ -69,8 +71,7 @@ ausgetauscht werden, um ein Höchstmass an Wirtschaftlichkeit und Leistungsfähi
 
 b)
 
-wissenschaftliches Personal in der Antarktis zwischen Expeditionen und
-Stationen ausgetauscht wird;
+wissenschaftliches Personal in der Antarktis zwischen Expeditionen und Stationen ausgetauscht wird;
 
 c)
 
@@ -99,8 +100,8 @@ für den Anspruch eines anderen Staates auf Gebietshoheit in der Antarktis
 vor.
 
 (2) Handlungen oder Tätigkeiten, die während der Geltungsdauer dieses Vertrags
-vorgenommen werden, bilden keine Grundlage für die Geltendmachung, Unterstützung oder Ablehnung eines Anspruchs auf Gebietshoheit in der Antarktis und
-begründen dort keine Hoheitsrechte. Solange dieser Vertrag in Kraft ist, werden keine neuen Ansprüche oder Erweiterungen neuer Ansprüche auf Gebietshoheit in der
+vorgenommen werden, bilden keine Grundlage für die Geltendmachung, Unterstützung oder Ablehnung eines Anspruchs auf Gebietshoheit in der Antarktis und begründen dort keine Hoheitsrechte. Solange dieser Vertrag in Kraft ist, werden keine
+neuen Ansprüche oder Erweiterungen neuer Ansprüche auf Gebietshoheit in der
 Antarktis geltend gemacht.
 
 2
@@ -112,9 +113,9 @@ Antarktis-Vertrag
 Art. V
 (1) Kernexplosionen und die Beseitigung radioaktiven Abfalls sind in der Antarktis
 verboten.
-(2) Werden internationale Übereinkünfte über die Nutzung der Kernenergie einschliesslich von Kernexplosionen und der Beseitigung radioaktiven Abfalls
-geschlossen, denen alle Vertragsparteien angehören, deren Vertreter zur Teilnahme
-an den Artikel IX vorgesehenen Tagungen berechtigt sind, so finden die durch solche Übereinkünfte festgelegten Vorschriften in der Antarktis Anwendung.
+(2) Werden internationale Übereinkünfte über die Nutzung der Kernenergie einschliesslich von Kernexplosionen und der Beseitigung radioaktiven Abfalls geschlossen, denen alle Vertragsparteien angehören, deren Vertreter zur Teilnahme an
+den Artikel IX vorgesehenen Tagungen berechtigt sind, so finden die durch solche
+Übereinkünfte festgelegten Vorschriften in der Antarktis Anwendung.
 Art. VI
 Dieser Vertrag gilt für das Gebiet südlich von 60° südlicher Breite einschliesslich
 aller Eisbänke; jedoch lässt dieser Vertrag die Rechte oder die Ausübung der Rechte
@@ -140,8 +141,7 @@ durchführen.
 in Kraft tritt, und danach jeweils im voraus die anderen Vertragsparteien
 a)
 
-über alle nach und innerhalb der Antarktis von ihren Schiffen oder Staatsangehörigen durchgeführten Expeditionen und alle in ihrem Hoheitsgebiet
-organisierten oder von dort aus durchgeführten Expeditionen nach der Antarktis;
+über alle nach und innerhalb der Antarktis von ihren Schiffen oder Staatsangehörigen durchgeführten Expeditionen und alle in ihrem Hoheitsgebiet organisierten oder von dort aus durchgeführten Expeditionen nach der Antarktis;
 
 b)
 
@@ -152,7 +152,6 @@ c)
 
 über alles militärische Personal oder Material, das sie unter den in Artikel I
 Absatz 2 vorgesehenen Bedingungen in der Antarktis verbringen will.
-
 3
 
 0.121
@@ -161,9 +160,11 @@ Internationale Zusammenarbeit
 
 Art. VIII
 (1) Um den nach Artikel 7 Absatz 1 benannten Beobachtern und dem nach Artikel
-III Absatz 1 Buchstabe b ausgetauschten wissenschaftlichen Personal sowie den diese Personen begleitenden Mitarbeitern die Wahrnehmung ihrer Aufgaben nach diesem Vertrag zu erleichtern, unterstehen sie – unbeschadet der Haltung der Vertragsparteien bezüglich der Gerichtsbarkeit über alle anderen Personen in der Antarktis –
-in bezug auf alle Handlungen oder Unterlassungen, die sie während ihres der Wahrnehmung ihrer Aufgaben dienenden Aufenthalts in der Antarktis begehen, nur der
-Gerichtsbarkeit der Vertragsparteien, deren Staatsangehörige sie sind.
+III Absatz 1 Buchstabe b ausgetauschten wissenschaftlichen Personal sowie den
+diese Personen begleitenden Mitarbeitern die Wahrnehmung ihrer Aufgaben nach
+diesem Vertrag zu erleichtern, unterstehen sie – unbeschadet der Haltung der Vertragsparteien bezüglich der Gerichtsbarkeit über alle anderen Personen in der Antarktis – in bezug auf alle Handlungen oder Unterlassungen, die sie während ihres der
+Wahrnehmung ihrer Aufgaben dienenden Aufenthalts in der Antarktis begehen, nur
+der Gerichtsbarkeit der Vertragsparteien, deren Staatsangehörige sie sind.
 (2) Unbeschadet des Absatzes 1 werden bis zur Annahme von Massnahmen nach
 Artikel IX Absatz 1 Buchstabe e die Vertragsparteien, die an einer Streitigkeit über
 die Ausübung von Gerichtsbarkeit in der Antarktis beteiligt sind, einander umgehend konsultieren, um zu einer für alle Seiten annehmbaren Lösungen zu gelangen.
@@ -201,12 +202,10 @@ f)
 
 zur Erhaltung und zum Schutz der lebenden Schätze in der Antarktis.
 
-(2) Jede Vertragspartei, die durch Beitritt nach Artikel XIII Vertragspartei geworden
-ist, ist zur Benennung von Vertretern berechtigt, die an den in Absatz 1 genannten
-Tagungen teilnehmen, solange die betreffende Vertragspartei durch die Ausführung
-erheblicher wissenschaftlicher Forschungsarbeiten in der Antarktis wie die Einrichtung einer wissenschaftlichen Station oder die Entsendung einer wissenschaftlichen
-Expedition ihr Interesse an der Antarktis bekundet.
-(3) Berichte der in Artikel VII genannten Beobachter werden den Vertretern der Vertragsparteien übermittelt, die an den in Absatz 1 genannten Tagungen teilnehmen.
+(2) Jede Vertragspartei, die durch Beitritt nach Artikel XIII Vertragspartei geworden ist, ist zur Benennung von Vertretern berechtigt, die an den in Absatz 1 genannten Tagungen teilnehmen, solange die betreffende Vertragspartei durch die Ausführung erheblicher wissenschaftlicher Forschungsarbeiten in der Antarktis wie die
+Einrichtung einer wissenschaftlichen Station oder die Entsendung einer wissenschaftlichen Expedition ihr Interesse an der Antarktis bekundet.
+(3) Berichte der in Artikel VII genannten Beobachter werden den Vertretern der
+Vertragsparteien übermittelt, die an den in Absatz 1 genannten Tagungen teilnehmen.
 (4) Die in Absatz 1 genannten Massnahmen werden wirksam, sobald sie von allen
 Vertragsparteien genehmigt worden sind, deren Vertreter zur Teilnahme an den zur
 Erörterung dieser Massnahmen abgehaltenen berechtigt waren.
@@ -222,29 +221,25 @@ des Inkrafttretens des Vertrags an ausgeübt werden, gleichviel ob Massnahmen zu
 Erleichterung der Ausübung solcher Rechte nach diesem Artikel vorgeschlagen,
 erörtert oder genehmigt worden sind.
 Art. X
-Jede Vertragspartei verpflichtet sich, geeignete, im Einklang mit der Charta der Vereinten Nationen stehende Anstrengungen zu unternehmen, um zu verhindern, dass in
-der Antarktis eine Tätigkeit entgegen den Grundsätzen oder Zielen dieses Vertrags
-aufgenommen wird.
+Jede Vertragspartei verpflichtet sich, geeignete, im Einklang mit der Charta der
+Vereinten Nationen stehende Anstrengungen zu unternehmen, um zu verhindern,
+dass in der Antarktis eine Tätigkeit entgegen den Grundsätzen oder Zielen dieses
+Vertrags aufgenommen wird.
 Art. XI
 (1) Entsteht zwischen zwei oder mehr Vertragsparteien eine Streitigkeit über die
 Auslegung oder Anwendung dieses Vertrags, so konsultieren die betreffenden Vertragsparteien einander, um die Streitigkeit durch Verhandlung, Untersuchung, Vermittlung, Vergleich, Schiedsverfahren, gerichtliche Beilegung oder sonstige friedliche Mittel ihrer Wahl beilegen zu lassen.
-(2) Jede derartige Streitigkeit, die nicht auf diese Weise beigelegt werden kann, wird
-– jeweils mit Zustimmung aller Streitparteien – dem Internationalen Gerichtshof zur
-Beilegung unterbreitet; wird keine Einigkeit über die Verweisung an den Internationalen Gerichtshof erzielt, so sind die Streitparteien nicht von der Verpflichtung befreit, sich weiterhin zu bemühen, die Streitigkeit durch eines der verschiedenen in
-Absatz 1 genannten friedlichen Mittel beizulegen.
+(2) Jede derartige Streitigkeit, die nicht auf diese Weise beigelegt werden kann,
+wird – jeweils mit Zustimmung aller Streitparteien – dem Internationalen Gerichtshof zur Beilegung unterbreitet; wird keine Einigkeit über die Verweisung an den
+Internationalen Gerichtshof erzielt, so sind die Streitparteien nicht von der Verpflichtung befreit, sich weiterhin zu bemühen, die Streitigkeit durch eines der verschiedenen in Absatz 1 genannten friedlichen Mittel beizulegen.
 Art. XII
 (1) a) Dieser Vertrag kann jederzeit durch einhellige Übereinstimmung der Vertragsparteien, deren Vertreter zur Teilnahme an den in Artikel IX vorgesehenen Tagungen berechtigt sind, geändert oder ergänzt werden. Eine solche
-Änderung oder Ergänzung tritt in Kraft, wenn die Depositarregierung von
-allen diesen Vertragsparteien die Anzeige erhalten hat, dass sie sie ratifiziert
+Änderung oder Ergänzung tritt in Kraft, wenn die Depositarregierung von allen diesen Vertragsparteien die Anzeige erhalten hat, dass sie sie ratifiziert
 haben.
 (b) Danach tritt eine solche Änderung oder Ergänzung für jede andere Vertragspartei in Kraft, wenn deren Ratifikationsanzeige bei der Depositarregierung
-eingegangen ist. Jede Vertragspartei, von der binnen zwei Jahren nach
-Inkrafttreten der Änderung oder Ergänzung nach Buchstabe a keine Ratifikationsanzeige eingegangen ist, gilt mit Ablauf dieser Frist dem Vertrag
-zurückgetreten.
+eingegangen ist. Jede Vertragspartei, von der binnen zwei Jahren nach Inkrafttreten der Änderung oder Ergänzung nach Buchstabe a keine Ratifikationsanzeige eingegangen ist, gilt mit Ablauf dieser Frist dem Vertrag zurückgetreten.
 (2) a) Eine Konferenz aller Vertragsparteien wird so bald wie möglich abgehalten,
 um die Wirkungsweise dieses Vertrags zu überprüfen, wenn nach Ablauf
-von dreissig Jahren nach Inkrafttreten des Vertrags eine der Vertragsparteien, deren Vertreter zur Teilnahme an den in Artikel IX vorgesehenen
-Tagungen berechtigt sind, durch eine Mitteilung an die Depositarregierung
+von dreissig Jahren nach Inkrafttreten des Vertrags eine der Vertragsparteien, deren Vertreter zur Teilnahme an den in Artikel IX vorgesehenen Tagungen berechtigt sind, durch eine Mitteilung an die Depositarregierung
 darum ersucht.
 
 5
@@ -272,10 +267,12 @@ Art. XIII
 (1) Dieser Vertrag bedarf der Ratifikation durch die Unterzeichnerstaaten. Er liegt
 für jeden Staat zum Beitritt auf, der Mitglied der Vereinten Nationen ist, sowie für
 jeden anderen Staat, der mit Zustimmung aller Vertragsparteien, deren Vertreter zur
-Teilnahme an den in Artikel IX vorgesehenen Tagungen berechtigt sind, zum Beitritt eingeladen wird.
+Teilnahme an den in Artikel IX vorgesehenen Tagungen berechtigt sind, zum Beitritt
+eingeladen wird.
 (2) Die Ratifikation dieses Vertrags oder der Beitritt dazu wird durch jeden Staat
 nach Massgabe seiner verfassungsrechtlichen Verfahren durchgeführt.
-(3) Ratifikationsurkunden und Beitrittsurkunden werden bei der Regierung der Vereinigten Staaten von Amerika hinterlegt, die hiermit zur Depositarregierung
+(3) Ratifikationsurkunden und Beitrittsurkunden werden bei der Regierung der
+Vereinigten Staaten von Amerika hinterlegt, die hiermit zur Depositarregierung
 bestimmt wird.
 (4) Die Depositarregierung teilt allen Unterzeichnerstaaten und beitretenden Staaten
 den Tag der Hinterlegung jeder Ratifikations- oder Beitrittsurkunde sowie den Tag
@@ -309,15 +306,19 @@ Geschehen zu Washington am 1. Dezember 1959.
 
 Internationale Zusammenarbeit
 
-Geltungsbereich des Vertrags am 19. März 2003
+Geltungsbereich des Vertrags am 9. März 20094
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Argentiniena
 Australiena
+Belarus
 Belgiena
 Brasiliena
 Bulgariena
@@ -339,8 +340,9 @@ Kolumbien
 Korea (Nord-)
 Korea (Süd-)a
 Kuba
+Monaco
 Neuseelanda
-Niederlande a
+Niederlandea
 Aruba
 Niederländische Antillen
 Norwegena
@@ -353,192 +355,155 @@ Russlanda
 Schwedena
 Schweiz
 Slowakei
-Spaniena
-Südafrikaa
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
 
 23. Juni
+1961
 23. Juni
+1961
+27. Dezember 2006 B
 26. Juli
+1960
 16. Mai
-11. September
+1975 B
+11. September 1978 B
 23. Juni
+1961
 8. Juni
+1983 B
 20. Mai
+1965 B
 5. Februar
-15. September
+1979 B
+15. September 1987 B
 17. Mai
+2001 B
 5. Mai
-16. September
+1984 B
+16. September 1960
 8. Januar
+1987 B
 31. Juli
+1991 B
 19. August
+1983 B
 18. März
+1981 B
 4. August
+1960
 4. Mai
+1988 B
 31. Januar
+1989 B
 21. Januar
-28. November
+1987 B
+28. November 1986 B
 16. August
-1. November
+1984 B
+31. Mai
+2008 B
+1. November 1960
 30. März
+1967 B
 1. Januar
+1986
 30. März
+1967
 24. August
+1960
 25. August
+1987 B
 16. März
+1981 N
 10. April
+1981 B
 8. Juni
-15. September
-2. November
+1961 B
+15. September 1971 B
+2. November 1960
 24. April
-15. November
-15. September
-31. März
-21. Juni
-15. September
-24. Januar
-28. Oktober
-27. Januar
+1984 B
+15. November 1990 B
+15. September 1993 N
+
+23. Juni
+1961
+23. Juni
+1961
+27. Dezember 2006
+23. Juni
+1961
+16. Mai
+1975
+11. September 1978
+23. Juni
+1961
+8. Juni
+1983
+20. Mai
+1965
+5. Februar
+1979
+15. September 1987
+17. Mai
+2001
+5. Mai
+1984
+23. Juni
+1961
+8. Januar
+1987
+31. Juli
+1991
+19. August
+1983
+18. März
+1981
+23. Juni
+1961
+4. Mai
+1988
+31. Januar
+1989
+21. Januar
+1987
+28. November 1986
+16. August
+1984
+31. Mai
+2008
+23. Juni
+1961
+30. März
+1967
+1. Januar
+1986
+30. März
+1967
+23. Juni
+1961
+25. August
+1987
+16. März
+1981
+10. April
+1981
+23. Juni
+1961
+15. September 1971
+23. Juni
+1961
+24. April
+1984
+15. November 1990
+1. Januar
+1993
+
+4
 
 8
 
-In-Kraft-Treten
-
-1961
-1961
-1960
-1975 B
-1978 B
-1961
-1983 B
-1965 B
-1979 B
-1987 B
-2001 B
-1984 B
-1960
-1987 B
-1991 B
-1983 B
-1981 B
-1960
-1988 B
-1989 B
-1987 B
-1986 B
-1984 B
-1960
-1967 B
-1986
-1967
-1960
-1987 B
-1981 N
-1981 B
-1961 B
-1971 B
-1960
-1984 B
-1990 B
-1993 N
-1982 B
-1960
-1993 N
-1996 B
-1992 B
-1984 B
-
-23. Juni
-23. Juni
-23. Juni
-16. Mai
-11. September
-23. Juni
-8. Juni
-20. Mai
-5. Februar
-15. September
-17. Mai
-5. Mai
-23. Juni
-8. Januar
-31. Juli
-19. August
-18. März
-23. Juni
-4. Mai
-31. Januar
-21. Januar
-28. November
-16. August
-23. Juni
-30. März
-1. Januar
-30. März
-23. Juni
-25. August
-16. März
-10. April
-23. Juni
-15. September
-23. Juni
-24. April
-15. November
-1. Januar
-31. März
-23. Juni
-1. Januar
-24. Januar
-28. Oktober
-27. Januar
-
-1961
-1961
-1961
-1975
-1978
-1961
-1983
-1965
-1979
-1987
-2001
-1984
-1961
-1987
-1991
-1983
-1981
-1961
-1988
-1989
-1987
-1986
-1984
-1961
-1967
-1986
-1967
-1961
-1987
-1981
-1981
-1961
-1971
-1961
-1984
-1990
-1993
-1982
-1961
-1993
-1996
-1992
-1984
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.121
 
@@ -548,32 +513,61 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Spaniena
+Südafrikaa
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
 Uruguaya
 Venezuela
 Vereinigte Staatena
 Vereinigtes Königreicha
 
+31. März
+1982 B
+21. Juni
+1960
+15. September 1993 N
+24. Januar
+1996 B
+28. Oktober
+1992 B
+27. Januar
+1984 B
+11. Januar
+1980 B
+24. März
+1999 B
+18. August
+1960
+31. Mai
+1960
+
+31. März
+23. Juni
+1. Januar
+24. Januar
+28. Oktober
+27. Januar
 11. Januar
 24. März
-18. August
-31. Mai
+23. Juni
+23. Juni
 
 a
 
-In-Kraft-Treten
-
-1980 B
-1999 B
-1960
-1960
-
-11. Januar
-24. März
-23. Juni
-23. Juni
-
+1982
+1961
+1993
+1996
+1992
+1984
 1980
 1999
 1961

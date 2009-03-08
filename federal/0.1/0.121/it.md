@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Trattato del 1<sup>o</sup> dicembre 1959 sull'Antartide"
 lang: "it"
-version: "2003-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20030319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20030319-it-pdf-a.pdf"
+version: "2009-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20090309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20090309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,10 +19,11 @@ Approvato dall’Assemblea federale il 22 giugno 19902
 Istrumento di adesione depositato dalla Svizzera il 15 novembre 1990
 Entrato in vigore per la Svizzera il 15 novembre 1990
 
-(Stato 5 agosto 2003)
+(Stato 9 marzo 2009)
 
-I Governi dell’Argentina, dell’Australia, dei Belgio, del Cile, della Repubblica Francese, del Giappone, della Nuova Zelanda, della Norvegia, dell’Unione Sud-Africana,
-dell’Unione delle Repubbliche Socialiste Sovietiche, del Regno Unito di Gran Bretagna e d’Irlanda del Nord e degli Stati Uniti d’America,
+I Governi dell’Argentina, dell’Australia, dei Belgio, del Cile, della Repubblica
+Francese, del Giappone, della Nuova Zelanda, della Norvegia, dell’Unione SudAfricana, dell’Unione delle Repubbliche Socialiste Sovietiche, del Regno Unito di
+Gran Bretagna e d’Irlanda del Nord e degli Stati Uniti d’America,
 riconoscendo che giova all’interesse di tutta l’umanità che l’Antartide sia riservata
 per sempre soltanto ad attività pacifiche e non divenga né il teatro né il motivo di
 vertenze internazionali;
@@ -33,16 +34,14 @@ istituire una solida struttura che consenta di proseguire e di sviluppare tale c
 stata praticata durante l’Anno Geofisico Internazionale;
 convinti che un Trattato inteso a riservare l’Antartide soltanto per attività pacifiche e
 a mantenere in questa regione l’armonia internazionale gioverà agli intenti ed ai
-princìpi della Carta delle Nazioni Unite;
+princìpi della Carta delle Nazioni Unite3;
 hanno convenuto quanto segue:
 Art. I
 (1) Nell’Antartide sono autorizzate soltanto attività pacifiche. Sono vietati, fra
 l’altro, tutti i provvedimenti di carattere militare, come l’insediamento di basi, la
 costruzione di fortificazioni, manovre ed esperimenti di armi di qualsiasi genere.
-(2) Il presente Trattato non si oppone all’impiego di personale o di materiale militari per la ricerca scientifica o per qualsiasi altro scopo pacifico.
-Art. II
-La libertà della ricerca scientifica nell’Antartide e la cooperazione a tale scopo,
-come esse sono state praticate durante l’Anno Geofisico Internazionale, sono proseguite conformemente alle disposizioni del presente Trattato.
+(2) Il presente Trattato non si oppone all’impiego di personale o di materiale militari
+per la ricerca scientifica o per qualsiasi altro scopo pacifico.
 
 RU 1990 1925, 1991 87; FF 1989 III 253
 1
@@ -50,6 +49,8 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 della presente Raccolta.
 2
 RU 1990 1924
+3
+RS 0.120
 
 1
 
@@ -57,6 +58,9 @@ RU 1990 1924
 
 Cooperazione internazionale
 
+Art. II
+La libertà della ricerca scientifica nell’Antartide e la cooperazione a tale scopo,
+come esse sono state praticate durante l’Anno Geofisico Internazionale, sono proseguite conformemente alle disposizioni del presente Trattato.
 Art. III
 (1) Per rafforzare nell’Antartide la cooperazione internazionale in materia di ricerca
 scientifica, come previsto nell’articolo II del presente Trattato, le Parti contraenti
@@ -80,9 +84,8 @@ Art. IV
 (1) Nessuna disposizione dei presente Trattato può essere interpretata:
 a)
 
-come costituente, per una Parte contraente, una rinuncia ai suoi diritti di
-sovranità territoriale oppure alle rivendicazioni territoriali nell’Antartide da
-essa precedentemente fatte valere;
+come costituente, per una Parte contraente, una rinuncia ai suoi diritti di sovranità territoriale oppure alle rivendicazioni territoriali nell’Antartide da essa
+precedentemente fatte valere;
 
 b)
 
@@ -94,19 +97,12 @@ altra causa;
 c)
 
 come pregiudicante la posizione d’una Parte contraente per quanto concerne
-il riconoscimento o il non riconoscimento di questa Parte del diritto di
-sovranità, di una rivendicazione o di una base di rivendicazione di sovranità
-territoriale di qualsiasi altro Stato nell’Antartide.
+il riconoscimento o il non riconoscimento di questa Parte del diritto di sovranità, di una rivendicazione o di una base di rivendicazione di sovranità territoriale di qualsiasi altro Stato nell’Antartide.
 
 (2) Nessun atto o attività intrapresi durante la validità del presente Trattato costituisce una base che consente di far valere, sostenere o contestare una rivendicazione di
-sovranità territoriale nell’Antartide né di istituire diritti di sovranità in questa regione. Durante la validità del presente Trattato, non deve essere presentata alcuna
-nuova rivendicazione né estesa una rivendicazione di sovranità territoriale precedentemente fatta valere.
-Art. V
-(1) Nell’Antartide, sono vietate le esplosioni nucleari e l’eliminazione di scorie
-radioattive.
-(2) Nel caso in cui siano conclusi accordi internazionali, dei quali sono partecipi
-tutte le Parti contraenti i cui rappresentanti sono autorizzati a prender parte alle
-riunioni previste nell’articolo IX, concernenti l’utilizzazione dell’energia nucleare,
+sovranità territoriale nell’Antartide né di istituire diritti di sovranità in questa regione. Durante la validità del presente Trattato, non deve essere presentata alcuna nuova
+rivendicazione né estesa una rivendicazione di sovranità territoriale precedentemente
+fatta valere.
 
 2
 
@@ -114,11 +110,17 @@ Trattato sull’Antartide
 
 0.121
 
+Art. V
+(1) Nell’Antartide, sono vietate le esplosioni nucleari e l’eliminazione di scorie
+radioattive.
+(2) Nel caso in cui siano conclusi accordi internazionali, dei quali sono partecipi
+tutte le Parti contraenti i cui rappresentanti sono autorizzati a prender parte alle
+riunioni previste nell’articolo IX, concernenti l’utilizzazione dell’energia nucleare,
 comprese le esplosioni nucleari e l’eliminazione di scorie radioattive, nell’Antartide
 si applicano le norme istituite da siffatti accordi.
 Art. VI
-Le disposizioni del presente Trattato si applicano alla regione situata a Sud del 60°
-grado di latitudine Sud, compresi tutti i tavolati glaciali; nulla però nel presente
+Le disposizioni del presente Trattato si applicano alla regione situata a Sud del
+60° grado di latitudine Sud, compresi tutti i tavolati glaciali; nulla però nel presente
 Trattato può pregiudicare in nessun modo i diritti o l’esercizio dei diritti riconosciuti
 a qualsiasi Stato della normativa internazionale per quanto concerne le parti di alto
 mare situate nella regione così delimitata.
@@ -150,16 +152,16 @@ b)
 
 l’esistenza di qualsiasi stazione occupata nell’Antartide da suoi cittadini;
 
-c)
-
-la sua intenzione di trasferire nell’Antartide, conformemente alle disposizioni del paragrafo 2 dell’articolo 1 del presente Trattato, qualsiasi personale o
-materiale militare.
-
 3
 
 0.121
 
 Cooperazione internazionale
+
+c)
+
+la sua intenzione di trasferire nell’Antartide, conformemente alle disposizioni del paragrafo 2 dell’articolo 1 del presente Trattato, qualsiasi personale o
+materiale militare.
 
 Art. VIII
 (1) Per agevolare l’esercizio delle funzioni ad essi attribuite dal presente Trattato e
@@ -169,17 +171,17 @@ conformemente alle disposizioni del paragrafo 1 dell’articolo VII e il persona
 scientifico costituente l’oggetto di uno scambio secondo il numero 1b) dell’articolo
 III del Trattato, come anche le persone ad essi aggregate che li accompagnano
 rispondono unicamente dinanzi alla giurisdizione della Parte contraente di cui sono
-cittadini, per quanto concerne qualsiasi atto od omissione commessi durante il
-soggiorno svolto nell’Antartide nell’adempimento delle loro funzioni.
+cittadini, per quanto concerne qualsiasi atto od omissione commessi durante il soggiorno svolto nell’Antartide nell’adempimento delle loro funzioni.
 (2) Senza pregiudicare le disposizioni del paragrafo 1 del presente articolo e
-nell’attesa dei provvedimenti previsti nel numero 1 e) dell’articolo IX, le Parti contraenti, tra le quali è sorta una vertenza inerente all’esercizio della giurisdizione
+nell’attesa dei provvedimenti previsti nel numero 1 e) dell’articolo IX, le Parti
+contraenti, tra le quali è sorta una vertenza inerente all’esercizio della giurisdizione
 nell’Antartide, dovranno consultarsi immediatamente per giungere a una soluzione
 reciprocamente accettabile.
 Art. IX
 (1) I rappresentanti delle Parti contraenti menzionate nell’ingresso del presente
-Trattato si adunano a Canberra entro due mesi dopo la sua entrata in vigore e,
-successivamente, ad intervalli e in luoghi appropriati, per scambiarsi informazioni,
-consultarsi riguardo a questioni d’interesse comune concernenti l’Antartide, studiare, formulare e raccomandare ai loro governi provvedimenti destinati ad assicurare
+Trattato si adunano a Canberra entro due mesi dopo la sua entrata in vigore e, successivamente, ad intervalli e in luoghi appropriati, per scambiarsi informazioni,
+consultarsi riguardo a questioni d’interesse comune concernenti l’Antartide, studiare,
+formulare e raccomandare ai loro governi provvedimenti destinati ad assicurare
 l’osservanza dei prìncipi e il perseguimento delle finalità del presente Trattato, in
 particolare misure:
 a)
@@ -196,8 +198,7 @@ facilitanti la cooperazione scientifica internazionale in questa regione;
 
 d)
 
-facilitanti l’esercizio dei diritti d’ispezione previsti nell’articolo VII del
-presente Trattato;
+facilitanti l’esercizio dei diritti d’ispezione previsti nell’articolo VII del presente Trattato;
 
 e)
 
@@ -211,21 +212,23 @@ nell’Antartide.
 (2) Qualsiasi Parte contraente che ha aderito al presente Trattato conformemente
 alle disposizioni dell’articolo XIII ha il diritto di nominare rappresentanti partecipanti alle riunioni menzionate nel paragrafo 1 del presente articolo, fintanto che essa
 manifesta interesse per l’Antartide, svolgendovi attività sostanziali di ricerca scientifica, come l’insediamento d’una stazione o l’invio di una spedizione.
-(3) I rapporti degli osservatori di cui l’articolo VII del presente Trattato sono
-trasmessi ai rappresentanti delle Parti contraenti che partecipano alle riunioni indicate nel paragrafo 1 del presente articolo.
-(4) I provvedimenti previsti nel paragrafo 1 del presente articolo hanno effetto dalla
-loro approvazione da parte di tutte le Parti contraenti i cui rappresentanti sono autorizzati a partecipare alle riunioni tenute per l’esame di siffatti provvedimenti.
+
 4
 
 Trattato sull’Antartide
 
 0.121
 
+(3) I rapporti degli osservatori di cui l’articolo VII del presente Trattato sono trasmessi ai rappresentanti delle Parti contraenti che partecipano alle riunioni indicate
+nel paragrafo 1 del presente articolo.
+(4) I provvedimenti previsti nel paragrafo 1 del presente articolo hanno effetto dalla
+loro approvazione da parte di tutte le Parti contraenti i cui rappresentanti sono autorizzati a partecipare alle riunioni tenute per l’esame di siffatti provvedimenti.
 (5) Qualsiasi diritto istituito dal presente Trattato può essere esercitato dall’entrata
 in vigore di quest’ultimo, indipendentemente se i provvedimenti agevolanti l’esercizio di tali diritti siano stati esaminati, proposti o approvati conformemente al
 presente articolo.
 Art. X
-Ciascuna Parte contraente si obbliga ad adottare provvedimenti adeguati, compatibili con la Carta delle Nazioni Unite, per impedire, nell’Antartide, qualsiasi attività
+Ciascuna Parte contraente si obbliga ad adottare provvedimenti adeguati, compatibili
+con la Carta delle Nazioni Unite, per impedire, nell’Antartide, qualsiasi attività
 contraria ai princìpi o alle intenzioni del presente Trattato.
 Art. XI
 (1) Nel caso di vertenza tra due o più Parti contraenti, per quanto concerne
@@ -242,49 +245,43 @@ Art. XII
 con l’accordo unanime delle Parti contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni previste nell’articolo IX. Una tale modificazione o un tale emendamento entra in vigore qualora il governo depositario abbia ricevuto da tutte queste Parti contraenti la rispettiva ratificazione.
 b)
 
-Successivamente, una tale modificazione o un tale emendamento entra in
-vigore riguardo a qualsiasi altra Parte contraente nel momento in cui il
-governo depositario ha ricevuto da quest’ultima un avviso di ratificazione.
-Ciascuna Parte contraente, il cui avviso di ratificazione non sia stato ricevuto
+Successivamente, una tale modificazione o un tale emendamento entra in vigore riguardo a qualsiasi altra Parte contraente nel momento in cui il governo depositario ha ricevuto da quest’ultima un avviso di ratificazione. Ciascuna Parte contraente, il cui avviso di ratificazione non sia stato ricevuto
 entro due anni dopo l’entrata in vigore della modificazione o dell’emendamento giusta le disposizioni del numero 1 a) del presente articolo, sarà
 considerata come se avesse cessato di essere partecipe del presente Trattato
 alla scadenza di questo termine.
 
-(2) a) Se, alla scadenza di un periodo di trent’anni a contare dall’entrata in vigore
-dei presente Trattato, una delle Parti contraenti, i cui rappresentanti sono
-autorizzati a partecipare alle riunioni previste nell’articolo IX, ne fa domanda con una comunicazione indirizzata al governo depositario, sarà convocata, non appena possibile, una conferenza di tutte le Parti contraenti onde
-riesaminare il funzionamento del Trattato.
-b)
-
-Qualsiasi modificazione o qualsiasi emendamento del presente Trattato,
-approvato in occasione di una siffatta conferenza dalla maggioranza delle
 5
 
 0.121
 
 Cooperazione internazionale
 
-Parti contraenti che vi saranno rappresentate, compresa la maggioranza delle
-Parti contraenti i cui rappresentanti sono autorizzati a partecipare alle
-riunioni previste nell’articolo IX, è comunicato a tutte le Parti contraenti dal
-governo depositario, non appena terminata la conferenza, ed entra in vigore
-conformemente alle disposizioni del paragrafo 1 del presente articolo.
+(2) a) Se, alla scadenza di un periodo di trent’anni a contare dall’entrata in vigore
+dei presente Trattato, una delle Parti contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni previste nell’articolo IX, ne fa domanda
+con una comunicazione indirizzata al governo depositario, sarà convocata,
+non appena possibile, una conferenza di tutte le Parti contraenti onde riesaminare il funzionamento del Trattato.
+b)
+
+Qualsiasi modificazione o qualsiasi emendamento del presente Trattato, approvato in occasione di una siffatta conferenza dalla maggioranza delle Parti
+contraenti che vi saranno rappresentate, compresa la maggioranza delle Parti
+contraenti i cui rappresentanti sono autorizzati a partecipare alle riunioni
+previste nell’articolo IX, è comunicato a tutte le Parti contraenti dal governo
+depositario, non appena terminata la conferenza, ed entra in vigore conformemente alle disposizioni del paragrafo 1 del presente articolo.
+
 c)
 
 Se una tale modificazione o un tale emendamento non è entrato in vigore,
 conformemente alle disposizioni del numero 1 a) del presente articolo, entro
 un termine di due anni a contare dalla data in cui tutte le Parti contraenti
-hanno ricevuto la comunicazione, qualsiasi Parte può, in ogni momento
-dopo la scadenza di questo termine, notificare al governo depositario che
-cessa di essere parte del presente Trattato; il recesso ha effetto due anni dopo
-la ricezione di questa notificazione da parte del governo depositario.
+hanno ricevuto la comunicazione, qualsiasi Parte può, in ogni momento dopo
+la scadenza di questo termine, notificare al governo depositario che cessa di
+essere parte del presente Trattato; il recesso ha effetto due anni dopo la ricezione di questa notificazione da parte del governo depositario.
 
 Art. XIII
 (1) Il presente Trattato è sottoposto alla ratificazione degli Stati firmatari. Resta
 aperto all’adesione di qualsiasi Stato membro delle Nazioni Unite o di qualsiasi altro
-Stato che potrebbe essere invitato ad aderirvi con il consenso di tutte le Parti
-contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni di cui
-l’articolo IX del presente Trattato.
+Stato che potrebbe essere invitato ad aderirvi con il consenso di tutte le Parti contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni di cui l’articolo
+IX del presente Trattato.
 (2) La ratificazione del presente Trattato o l’adesione a quest’ultimo è eseguita da
 ogni Stato conformemente alla propria procedura costituzionale.
 (3) Gli strumenti di ratificazione e gli strumenti d’adesione sono depositati presso il
@@ -293,14 +290,10 @@ governo degli Stati Uniti d’America, che è il governo depositario.
 deposito di ogni strumento di ratificazione o d’adesione, come anche la data
 dell’entrata in vigore del Trattato e di qualsiasi modificazione o emendamento.
 (5) Quando tutti gli Stati firmatari avranno depositato i loro strumenti di ratificazione, il presente Trattato entrerà in vigore per questi Stati e per quelli che avranno
-depositato i loro strumenti d’adesione. Successivamente, il Trattato entrerà in vigore, per qualsiasi Stato aderente, alla data del deposito del suo strumento d’adesione.
+depositato i loro strumenti d’adesione. Successivamente, il Trattato entrerà in vigore,
+per qualsiasi Stato aderente, alla data del deposito del suo strumento d’adesione.
 (6) Il presente Trattato è registrato dal governo depositario conformemente alle
 disposizioni dell’articolo 102 della Carta delle Nazioni Unite.
-Art. XIV
-Il presente Trattato, redatto nelle lingue inglese, francese, russa e spagnola, ogni
-versione facente parimente fede, è depositato negli archivi del governo degli Stati
-Uniti d’America, che ne trasmetterà copie certificate conformi ai governi degli Stati
-firmatari o aderenti.
 
 6
 
@@ -308,6 +301,11 @@ Trattato sull’Antartide
 
 0.121
 
+Art. XIV
+Il presente Trattato, redatto nelle lingue inglese, francese, russa e spagnola, ogni
+versione facente parimente fede, è depositato negli archivi del governo degli Stati
+Uniti d’America, che ne trasmetterà copie certificate conformi ai governi degli Stati
+firmatari o aderenti.
 In fede di che, i plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato il
 presente Trattato.
 Fatto a Washington il primo dicembre millenovecentocinquantanove.
@@ -319,20 +317,25 @@ Fatto a Washington il primo dicembre millenovecentocinquantanove.
 
 Cooperazione internazionale
 
-Campo di applicazione del trattato il 19 marzo 2003
+Campo d'applicazione il 9 marzo 20094
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
 
 Argentinaa
 Australiaa
 Austria
+Belarus
 Belgioa
 Brasilea
 Bulgariaa
 Canada
+Ceca, Repubblica
 Cilea
 Cinaa
 Colombia
@@ -350,32 +353,97 @@ Grecia
 Guatemala
 Indiaa
 Italiaa
+Monaco
 Norvegiaa
 Nuova Zelandaa
 Paesi Bassia
 Antille olandesi
 Aruba
-Papua-Nuova Guinea
+Papua Nuova Guinea
 Perùa
 Poloniaa
 Regno Unitoa
-Repubblica Ceca
 Romania
 Russiaa
 Slovacchia
-Spagnaa
-Stati Unitia
-Sudafricaa
-Sveziaa
-Svizzera
+
+23 giugno
+1961
+23 giugno
+1961
+25 agosto
+1987 A
+27 dicembre 2006 A
+26 luglio
+1960
+16 maggio
+1975 A
+11 settembre 1978 A
+4 maggio
+1988 A
+15 settembre 1993 S
+23 giugno
+1961
+8 giugno
+1983 A
+31 gennaio
+1989 A
+21 gennaio
+1987 A
+28 novembre 1986 A
+16 agosto
+1984 A
+20 maggio
+1965 A
+15 settembre 1987 A
+17 maggio
+2001 A
+5 maggio
+1984 A
+16 settembre 1960
+5 febbraio
+1979 A
+4 agosto
+1960
+8 gennaio
+1987 A
+31 luglio
+1991 A
+19 agosto
+1983 A
+18 marzo
+1981 A
+31 maggio
+2008 A
+24 agosto
+1960
+1° novembre 1960
+30 marzo
+1967 A
+30 marzo
+1967
+1° gennaio 1986
+16 marzo
+1981 S
+10 aprile
+1981 A
+8 giugno
+1961 A
+31 maggio
+1960
+15 settembre 1971 A
+2 novembre 1960
+15 settembre 1993 S
 
 23 giugno
 23 giugno
 25 agosto
-26 luglio
+27 dicembre
+23 giugno
 16 maggio
 11 settembre
 4 maggio
+1° gennaio
 23 giugno
 8 giugno
 31 gennaio
@@ -386,129 +454,43 @@ Svizzera
 15 settembre
 17 maggio
 5 maggio
-16 settembre
+23 giugno
 5 febbraio
-4 agosto
+23 giugno
 8 gennaio
 31 luglio
 19 agosto
 18 marzo
-24 agosto
-1° novembre
+31 maggio
+23 giugno
+23 giugno
 30 marzo
 30 marzo
 1° gennaio
 16 marzo
 10 aprile
-8 giugno
-31 maggio
+23 giugno
+23 giugno
 15 settembre
-15 settembre
-2 novembre
-15 settembre
-31 marzo
-18 agosto
-21 giugno
-24 aprile
-15 novembre
+23 giugno
+1° gennaio
+
+4
 
 8
 
-Entrata in vigore
-
-1961
-1961
-1987 A
-1960
-1975 A
-1978 A
-1988 A
-1961
-1983 A
-1989 A
-1987 A
-1986 A
-1984 A
-1965 A
-1987 A
-2001 A
-1984 A
-1960
-1979 A
-1960
-1987 A
-1991 A
-1983 A
-1981 A
-1960
-1960
-1967 A
-1967
-1986
-1981 S
-1981 A
-1961 A
-1960
-1993 S
-1971 A
-1960
-1993 S
-1982 A
-1960
-1960
-1984 A
-1990 A
-
-23 giugno
-23 giugno
-25 agosto
-23 giugno
-16 maggio
-11 settembre
-4 maggio
-23 giugno
-8 giugno
-31 gennaio
-21 gennaio
-28 novembre
-16 agosto
-20 maggio
-15 settembre
-17 maggio
-5 maggio
-23 giugno
-5 febbraio
-23 giugno
-8 gennaio
-31 luglio
-19 agosto
-18 marzo
-23 giugno
-23 giugno
-30 marzo
-30 marzo
-1° gennaio
-16 marzo
-10 aprile
-23 giugno
-23 giugno
-1° gennaio
-15 settembre
-23 giugno
-1° gennaio
-31 marzo
-23 giugno
-23 giugno
-24 aprile
-15 novembre
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1961
 1961
 1987
+2006
 1961
 1975
 1978
 1988
+1993
 1961
 1983
 1989
@@ -526,6 +508,7 @@ Entrata in vigore
 1991
 1983
 1981
+2008
 1961
 1961
 1967
@@ -535,15 +518,9 @@ Entrata in vigore
 1981
 1961
 1961
-1993
 1971
 1961
 1993
-1982
-1961
-1961
-1984
-1990
 
 0.121
 
@@ -553,14 +530,25 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Spagnaa
+Stati Unitia
+Sudafricaa
+Sveziaa
+Svizzera
 Turchia
 Ucraina
 Ungheria
 Uruguaya
 Venezuela
 
+31 marzo
+18 agosto
+21 giugno
+24 aprile
+15 novembre
 24 gennaio
 28 ottobre
 27 gennaio
@@ -571,25 +559,40 @@ a
 
 Entrata in vigore
 
+1982 A
+1960
+1960
+1984 A
+1990 A
 1996 A
 1992 A
 1984 A
 1980 A
 1999 A
 
+31 marzo
+23 giugno
+23 giugno
+24 aprile
+15 novembre
 24 gennaio
 28 ottobre
 27 gennaio
 11 gennaio
 24 marzo
 
+1982
+1961
+1961
+1984
+1990
 1996
 1992
 1984
 1980
 1999
 
-Membro consultivo secondo l’articolo IX paragrafo 2
+Membro consultivo secondo l'art. IX par. 2.
 
 9
 
