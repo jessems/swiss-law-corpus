@@ -4,8 +4,8 @@ sr: "0.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/523"
 title: "Zusatzprotokoll vom 9. November 1995 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften"
 lang: "de"
-version: "2006-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20060126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20060126-de-pdf-a.pdf"
+version: "2009-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/523/20090309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-523-20090309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19983
 Schweizerische Ratifikationsurkunde hinterlegt am 1. September 1998
 In Kraft getreten für die Schweiz am 1. Dezember 1998
 
-(Stand am 11. April 2006)
+(Stand am 9. März 2009)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Protokoll zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften4 (im Folgenden als
@@ -97,7 +97,7 @@ a.
 
 Die Massnahmen der Einrichtung für die grenzüberschreitende Zusammenarbeit unterliegen ihrer Satzung und dem Recht des Sitzstaats;
 
-Gebietskörperschaften - Zusatzprot.
+Gebietskörperschaften – Zusatzprot.
 
 0.131.11
 
@@ -182,7 +182,7 @@ das Protokoll gebunden zu sein.
 
 4
 
-Gebietskörperschaften - Zusatzprot.
+Gebietskörperschaften – Zusatzprot.
 
 0.131.11
 
@@ -236,9 +236,9 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 0.131.11
 
-Gebietskörperschaften - Zusatzprot.
+Gebietskörperschaften – Zusatzprot.
 
-Geltungsbereich am 26. Januar 20066
+Geltungsbereich am 9. März 20096
 Vertragsstaaten
 
 Ratifikation
@@ -250,6 +250,7 @@ Inkrafttreten
 Albaniena
 Armeniena
 Aserbaidschan* b
+Bosnien und Herzegowinaa
 Bulgarienb
 Deutschlandb
 Frankreichb
@@ -257,8 +258,10 @@ Lettlandb
 Litauena
 Luxemburga
 Moldau
+Monacob
 Niederlandea c
 Österreichb
+Russlanda
 Schwedenb
 Schweizb
 Slowakeib
@@ -270,6 +273,8 @@ Ukrainea
 2003
 30. März
 2004
+7. Oktober
+2008
 30. Juni
 2005
 16. September 1998
@@ -281,10 +286,12 @@ Ukrainea
 1997
 27. Juni
 2001 U
+18. September 2007
 9. Mai
 1997
 17. März
 2004
+27. November 2008
 9. November 1995
 1. September 1998
 1. Februar
@@ -298,6 +305,8 @@ Ukrainea
 2004
 1. Juli
 2004
+8. Januar
+2009
 1. Oktober
 2005
 17. Dezember 1998
@@ -309,9 +318,12 @@ Ukrainea
 2003
 1. Dezember 1998
 28. September 2001
+19. Dezember 2007
 1. Dezember 1998
 18. Juni
 2004
+28. Februar
+2009
 1. Dezember 1998
 1. Dezember 1998
 2. Mai
@@ -331,8 +343,8 @@ c
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://conventions.coe.int/treaty/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Gemäss Art. 8 Abs. 1 des Zusatzprot. hat diese Vertragspartei erklärt, dass sie die
 Bestimmungen der Artikel 4 und 5 anwenden wird.
 Gemäss Art. 8 Abs. 1 des Zusatzprot. hat diese Vertragspartei erklärt, dass sie nur die
@@ -340,7 +352,7 @@ Bestimmungen des Artikels 4 anwenden wird.
 Das Zusatzprot. gilt für das Königreich in Europa.
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
