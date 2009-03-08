@@ -4,14 +4,13 @@ sr: "0.131.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076"
 title: "Europäisches Rahmenübereinkommen vom 21. Mai 1980 über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften (mit Anlage)"
 lang: "de"
-version: "2005-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20050706/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20050706-de-pdf-a.pdf"
+version: "2009-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1076_1076_1076/20090309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1076_1076_1076-20090309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.131.1
+Übersetzung1
 
 Europäisches Rahmenübereinkommen
 über die grenzüberschreitende Zusammenarbeit
@@ -21,7 +20,7 @@ Von der Bundesversammlung genehmigt am 3. Dezember 19813
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1982
 In Kraft getreten für die Schweiz am 4. Juni 1982
 
-(Stand am 2. August 2005)
+(Stand am 9. März 2009)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
@@ -30,8 +29,9 @@ seinen Mitgliedern herzustellen und die Zusammenarbeit zwischen ihnen zu förder
 in der Erwägung, dass nach Artikel 1 der Satzung des Europarats4 dieses Ziel insbesondere durch den Abschluss von Abkommen auf dem Gebiet der Verwaltung
 verwirklicht wird;
 in der Erwägung, dass der Europarat bestrebt ist, die Mitwirkung der Gebietskörperschaften5 Europas bei der Verwirklichung seiner Ziele zu gewährleisten;
-angesichts der Bedeutung, die der Zusammenarbeit zwischen den Gebietskörperschaften6 der Grenzgebiete in Bereichen wie der Regional-, Stadt- und Landentwicklung, dem Umweltschutz, der Verbesserung der öffentlichen Infrastruktur
-und der Dienstleistungen für den Bürger sowie der gegenseitigen Hilfe im Unglücksund Katastrophenfall bei der Verfolgung dieses Zieles zukommen kann;
+angesichts der Bedeutung, die der Zusammenarbeit zwischen den Gebietskörperschaften6 der Grenzgebiete in Bereichen wie der Regional-, Stadt- und Landentwicklung, dem Umweltschutz, der Verbesserung der öffentlichen Infrastruktur und der
+Dienstleistungen für den Bürger sowie der gegenseitigen Hilfe im Unglücks- und
+Katastrophenfall bei der Verfolgung dieses Zieles zukommen kann;
 in der Erwägung, dass die Erfahrung gezeigt hat, dass die Zusammenarbeit zwischen
 den Gemeinden und Regionen Europas die wirksame Durchführung ihrer Aufgabe
 erleichtern und insbesondere zur Erschliessung und Entwicklung der Grenzgebiete
@@ -41,7 +41,7 @@ Weise zum wirtschaftlichen und sozialen Fortschritt der Grenzgebiete und zum
 Zusammengehörigkeitsgefühl der Völker Europas beizutragen,
 sind wie folgt übereingekommen:
 
-AS 1982 1076; BBl 1981 II 833
+AS 2002 3497; BBl 1997 IV 610
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
@@ -83,7 +83,7 @@ Gegenstände und Formen festlegen, auf die sie den Anwendungsbereich dieses
 Art. 3
 1. Für die Zwecke dieses Übereinkommens fördern die Vertragsparteien vorbehaltlich des Artikels 2 Absatz 2 die Vorhaben von Gebietskörperschaften14, welche die
 im Rahmen des Europarats ausgearbeiteten Grundrisse für Vereinbarungen zwischen
-Gebietskörperschaften15 berücksichtigen. Wenn sie es für erforderlich halten, können sie die im Europarat ausgearbeiteten Muster für zwei- oder mehrseitige zwischenstaatliche Vereinbarungen berücksichtigen, welche die Zusammenarbeit zwischen Gebietskörperschaften16 erleichtern sollen. Die zu schliessenden
+Gebietskörperschaften15 berücksichtigen. Wenn sie es für erforderlich halten, können sie die im Europarat ausgearbeiteten Muster für zwei- oder mehrseitige zwischenstaatliche Vereinbarungen berücksichtigen, welche die Zusammenarbeit zwischen Gebietskörperschaften16 erleichtern sollen. Die zu schliessenden Vereinbarun-
 
 7
 8
@@ -113,11 +113,8 @@ Europäisches Rahmenübereinkommen
 
 0.131.1
 
-Vereinbarungen17 können sich insbesondere nach den diesem Übereinkommen unter
-den Ziffern 1.1 bis 1.5 und 2.1 bis 2.6 beigefügten Mustern und Grundrissen von
-Vereinbarungen, Satzungen und Verträgen richten, die der besonderen Situation
-jeder Vertragspartei anzupassen sind. Diese Muster und Grundrisse von Vereinbarungen, Satzungen und Verträgen dienen lediglich als Anhaltspunkt und haben
-keinen Vertragscharakter.
+gen17 können sich insbesondere nach den diesem Übereinkommen unter den Ziffern
+1.1 bis 1.5 und 2.1 bis 2.6 beigefügten Mustern und Grundrissen von Vereinbarungen, Satzungen und Verträgen richten, die der besonderen Situation jeder Vertragspartei anzupassen sind. Diese Muster und Grundrisse von Vereinbarungen, Satzungen und Verträgen dienen lediglich als Anhaltspunkt und haben keinen Vertragscharakter.
 2. Halten es die Vertragsparteien für erforderlich, zwischenstaatliche Vereinbarungen zu schliessen, so können diese unter anderem den Rahmen, die Form und die
 Grenzen festlegen, innerhalb deren die mit der grenzüberschreitenden Zusammenarbeit befassten Gebietskörperschaften18 tätig werden dürfen. In jeder Vereinbarung
 können auch die Körperschaften, Behörden oder Organe festgelegt werden, auf die
@@ -237,18 +234,19 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Grenzüberschreitende Zusammenarbeit
 
-Geltungsbereich am 6. Juli 2005
+Geltungsbereich am 9. März 200925
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Armenien
 Aserbaidschan*
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark*
 Färöer
@@ -256,6 +254,7 @@ Grönland
 Deutschland
 Finnland*
 Frankreich
+Georgien*
 Irland
 Italien*
 Kroatien
@@ -264,6 +263,7 @@ Liechtenstein
 Litauen
 Luxemburg
 Moldau
+Monaco*
 Niederlande
 Norwegen
 Österreich
@@ -278,8 +278,6 @@ Slowenien
 Spanien*
 Tschechische Republik
 Türkei*
-Ukraine
-Ungarn*
 
 7. November 2001
 31. Oktober
@@ -288,6 +286,8 @@ Ungarn*
 2004
 6. April
 1987
+28. März
+2008
 7. Mai
 1999
 2. April
@@ -300,6 +300,8 @@ Ungarn*
 11. September 1990
 14. Februar
 1984
+24. Juli
+2006
 3. November 1982
 29. März
 1985
@@ -312,6 +314,7 @@ Ungarn*
 30. März
 1983
 30. November 1999
+18. September 2007
 26. Oktober
 1981
 12. August
@@ -339,9 +342,6 @@ Ungarn*
 20. Dezember 1999
 11. Juli
 2001
-21. September 1993 B
-21. März
-1994
 
 8. Februar
 2002
@@ -351,6 +351,8 @@ Ungarn*
 2004
 7. Juli
 1987
+29. Juni
+2008
 8. August
 1999
 22. Dezember 1981
@@ -360,6 +362,8 @@ Ungarn*
 12. Dezember 1990
 15. Mai
 1984
+25. Oktober
+2006
 4. Februar
 1983
 30. Juni
@@ -374,6 +378,7 @@ Ungarn*
 1983
 1. Februar
 2000
+19. Dezember 2007
 27. Januar
 1982
 22. Dezember 1981
@@ -399,29 +404,55 @@ Ungarn*
 2000
 12. Oktober
 2001
+
+25
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
+0.131.1
+
+Europäisches Rahmenübereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Ukraine
+Ungarn*
+
+21. September 1993 B
+21. März
+1994
+
 22. Dezember 1993
 22. Juni
 1994
 
 *
 
-6
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite des Europarates
+http://conventions.coe.int/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
+
+7
 
 0.131.1
 
-Europäisches Rahmenübereinkommen
+Grenzüberschreitende Zusammenarbeit
 
 Anlage*
 
 Muster und Grundrisse von Vereinbarungen, Satzungen
 und Verträgen im Bereich der Grenzüberschreitenden
-Zusammenarbeit (zwischen Gebietskörperschaften25)
+Zusammenarbeit (zwischen Gebietskörperschaften26)
 Dieses abgestufte System von Mustervereinbarungen unterscheidet je nach der
 Ebene des Abschlusses der Vereinbarung zwei Hauptgruppen:
 –
@@ -431,12 +462,12 @@ Zusammenarbeit auf regionaler und örtlicher Ebene;
 
 –
 
-Grundrisse von Vereinbarungen, Verträgen und Satzungen, die als Grundlage für die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften26 dienen können.
+Grundrisse von Vereinbarungen, Verträgen und Satzungen, die als Grundlage für die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften27 dienen können.
 
 Wie die nachstehende Tabelle zeigt, fallen nur die beiden Muster zwischenstaatlicher Vereinbarungen über die Förderung der grenzüberschreitenden Zusammenarbeit und über die regionale grenzüberschreitende Abstimmung ausschliesslich in die
 Zuständigkeit der Staaten. Die anderen zwischenstaatlichen Vereinbarungen stecken
 nur den rechtlichen Rahmen für den Abschluss von Vereinbarungen oder Verträgen
-zwischen Gebietskörperschaften27 ab, deren Grundrisse in die zweite Gruppe eingestuft worden sind.
+zwischen Gebietskörperschaften28 ab, deren Grundrisse in die zweite Gruppe eingestuft worden sind.
 1.
 
 Muster zwischenstaatlicher
@@ -446,13 +477,14 @@ Allgemeine Klauseln für zwischenstaatliche Vereinbarungen
 2.
 
 Grundrisse von Vereinbarungen,
-Satzungen und Verträgen, die
-zwischen den örtlichen
+Satzungen und Verträgen,
+die zwischen den örtlichen
 Behörden geschlossen werden
 
 1.1 Muster einer zwischenstaatlichen
 Vereinbarung über die Förderung
-der grenzüberschreitenden Zusammenarbeit
+der grenzüberschreitenden
+Zusammenarbeit
 
 2.1 Grundriss einer Vereinbarung zur
 Schaffung einer Gruppe für die
@@ -472,45 +504,43 @@ Vereinbarung über die örtliche
 grenzüberschreitende Abstimmung
 
 2.3 Grundriss einer Vereinbarung zur
-Schaffung von grenzüberschreitenden privatrechtlichen
-Vereinigungen
-
-1.4 Muster einer zwischenstaatlichen
-
-2.4 Grundriss eines («privatrecht-
+Schaffung von grenzüberschreitenden privatrechtlichen Vereinigungen
 
 *
-25
 26
 27
+28
+
+8
 
 Wie bereits in Art. 3 Abs. 1 Unterabsatz 2 gesagt, dienen diese Muster und Grundrisse
-von Vereinbarungen, Satzungen und Verträgen lediglich als Anhaltspunkt und haben keinen Vertragscharakter.
+von Vereinbarungen, Satzungen und Verträgen lediglich als Anhaltspunkt und haben
+keinen Vertragscharakter.
 Für die Schweiz: oder Behörden
 Für die Schweiz: oder Behörden
 Für die Schweiz: oder Behörden
-
-7
 
 0.131.1
 
-Grenzüberschreitende Zusammenarbeit
+Europäisches Rahmenübereinkommen
 
+1.4 Muster einer zwischenstaatlichen
 Vereinbarung über die vertragliche
 grenzüberschreitende Zusammenarbeit zwischen örtlichen
 Behörden
 
-lichen») Vertrags über die Bereitstellung von Lieferungen oder
-Leistungen28 zwischen örtlichen
+2.4 Grundriss eines («privatrechtlichen») Vertrags über die Bereitstellung von Lieferungen oder
+Leistungen29 zwischen örtlichen
 Körperschaften in Grenzgebieten
 
 1.5 Muster einer zwischenstaatlichen
 Vereinbarung über die Organe
-der grenzüberschreitenden Zusammenarbeit zwischen örtlichen
-Behörden
+der grenzüberschreitenden
+Zusammenarbeit zwischen
+örtlichen Behörden
 
 2.5 Grundriss eines («öffentlich-rechtlichen») Vertrags über die Bereitstellung von Lieferungen oder
-Leistungen29 zwischen örtlichen
+Leistungen30 zwischen örtlichen
 Körperschaften in Grenzgebieten
 2.6 Grundriss einer Vereinbarung
 zur Schaffung von Organen für die
@@ -549,22 +579,22 @@ Das oben beschriebene System von Mustervereinbarungen mit verschiedenen
 Wahlmöglichkeiten ermöglicht es den Regierungen, der grenzüberschreitenden
 Zusammenarbeit den ihnen am besten zusagenden Rahmen zu geben, ausgehend von
 der Vereinbarung über die Förderung der grenzüberschreitenden Zusammenarbeit
-(1.1) als Grundlage, die nach Bedarf durch die anderen Muster ergänzt wird
-(Mustervereinbarungen 1.2 bis 1.5). Die Staaten können von einer oder von mehreren oder sogar von allen Möglichkeiten Gebrauch machen, entweder gleichzeitig
-28
+(1.1) als Grundlage, die nach Bedarf durch die anderen Muster ergänzt wird (Mustervereinbarungen 1.2 bis 1.5). Die Staaten können von einer oder von mehreren
 29
-
-8
+30
 
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 
-Europäisches Rahmenübereinkommen
+9
 
 0.131.1
 
-oder nacheinander. Im Falle von Vereinbarungen zwischen Staaten mit ähnlichen
-Rechtssystemen, beispielsweise den skandinavischen Staaten, dürften derart spezielle Vereinbarungen nicht erforderlich sein.
+Grenzüberschreitende Zusammenarbeit
+
+oder sogar von allen Möglichkeiten Gebrauch machen, entweder gleichzeitig oder
+nacheinander. Im Falle von Vereinbarungen zwischen Staaten mit ähnlichen Rechtssystemen, beispielsweise den skandinavischen Staaten, dürften derart spezielle
+Vereinbarungen nicht erforderlich sein.
 
 Allgemeine Klauseln für die Mustervereinbarungen 1.1 bis 1.5
 Art. a
@@ -590,17 +620,18 @@ unberührt, wie sie im innerstaatlichen Recht der Vertragsstaaten bestimmt sind.
 Art. f
 Jeder Staat kann jederzeit die Teile seines Hoheitsgebiets, die Gegenstände und die
 Formen der Zusammenarbeit bezeichnen, die von der Anwendung dieser Vereinbarung ausgeschlossen sind.
-Diese Bezeichnung darf jedoch die im Rahmen der bereits durchgeführten Zusammenarbeit erworbenen Rechte nicht beeinträchtigen.
+
 *
+
+10
 
 Absatz 2 entfällt in den Mustervereinbarungen 1.3, 1.4 und 1.5
 
-9
+Europäisches Rahmenübereinkommen
 
 0.131.1
 
-Grenzüberschreitende Zusammenarbeit
-
+Diese Bezeichnung darf jedoch die im Rahmen der bereits durchgeführten Zusammenarbeit erworbenen Rechte nicht beeinträchtigen.
 Art. g
 Die Vertragsparteien halten den Generalsekretär des Europarats über die Tätigkeit
 der Kommissionen, Ausschüsse und anderen Gremien, die eine Aufgabe nach dieser
@@ -615,7 +646,8 @@ diese tritt mit dem Tag der letzten Notifikation in Kraft.
 2. Diese Vereinbarung wird für die Dauer von fünf Jahren nach ihrem Inkrafttreten
 geschlossen. Wird sie nicht sechs Monate vor ihrem Ausserkrafttreten gekündigt, so
 verlängert sie sich stillschweigend zu denselben Bedingungen um weitere Zeitabschnitte von jeweils fünf Jahren.
-3. Die Vertragspartei, die ihre Kündigung notifiziert, kann deren Geltung auf bestimmte ausdrücklich bezeichnete Artikel, auf bestimmte geographische Regionen
+3. Die Vertragspartei, die ihre Kündigung notifiziert, kann deren Geltung auf
+bestimmte ausdrücklich bezeichnete Artikel, auf bestimmte geographische Regionen
 oder auf bestimmte Tätigkeitsbereiche begrenzen. In diesem Fall bleibt die Vereinbarung in Bezug auf den übrigen Inhalt in Kraft, sofern sie nicht von der oder den
 anderen Vertragsparteien innerhalb von vier Monaten nach Eingang der Teilkündigung gekündigt wird.
 4. Die Vertragsparteien können jederzeit vereinbaren, die Anwendung dieser Vereinbarung für eine bestimmte Zeit auszusetzen. Sie können ebenso vereinbaren, dass
@@ -628,17 +660,16 @@ Einleitende Bemerkung: Es handelt sich um ein Muster einer zwischenstaatlichen
 Vereinbarung, die allgemeine Grundbestimmungen enthält und die entweder ausschliesslich oder zusammen mit einer oder mehreren der nachstehend aufgeführten
 zwischenstaatlichen Mustervereinbarungen geschlossen werden kann.
 
-Die Regierungen (von)...................................................................................................
-und (von)...................................................................................................................... ,
-
-10
-
-Europäisches Rahmenübereinkommen
+11
 
 0.131.1
 
+Grenzüberschreitende Zusammenarbeit
+
+Die Regierungen (von)...................................................................................................
+und (von) ...................................................................................................................... ,
 im Bewusstsein der aus der grenzüberschreitenden Zusammenarbeit erwachsenden
-Vorteile, wie sie in dem Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften30 aufgezeigt sind –
+Vorteile, wie sie in dem Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften31 aufgezeigt sind –
 haben folgendes vereinbart:
 Art. 1
 Die Vertragsparteien verpflichten sich, die Möglichkeiten der grenzüberschreitenden
@@ -647,7 +678,8 @@ Unter grenzüberschreitender Zusammenarbeit verstehen sie alle Abgestimmten
 Massnahmen administrativer, technischer, wirtschaftlicher, sozialer oder kultureller
 Art zur Festigung und Entwicklung der nachbarschaftlichen Beziehungen zwischen
 Gebieten auf beiden Seiten der Grenze sowie den Abschluss geeigneter Vereinbarungen zur Lösung der in diesem Bereich auftretenden Probleme.
-Diese Massnahmen könnten insbesondere auf die Verbesserung der Voraussetzungen für die Regional- und Stadtentwicklung, den Schutz der Naturschätze, die gegenseitige Hilfe im Unglücks- und Katastrophenfall und die Verbesserung der
+Diese Massnahmen könnten insbesondere auf die Verbesserung der Voraussetzungen für die Regional- und Stadtentwicklung, den Schutz der Naturschätze, die
+gegenseitige Hilfe im Unglücks- und Katastrophenfall und die Verbesserung der
 öffentlichen Dienstleistungen gerichtet sein.
 Art. 2
 Die Vertragsparteien bemühen sich in gegenseitiger Abstimmung, den regionalen
@@ -657,22 +689,23 @@ Art. 3
 Sie bemühen sich ferner, Massnahmen der örtlichen Behörden zur Herstellung und
 zum Ausbau der grenzüberschreitenden Zusammenarbeit zu fördern.
 Art. 4
-Die an einer grenzüberschreitenden Zusammenarbeit im Rahmen dieser Vereinbarung teilnehmenden örtlichen und regionalen Behörden31 geniessen dieselben Erleichterungen und denselben Schutz wie im Fall einer innerstaatlichen Zusammenarbeit.
+Die an einer grenzüberschreitenden Zusammenarbeit im Rahmen dieser Vereinbarung teilnehmenden örtlichen und regionalen Behörden32 geniessen dieselben
+Erleichterungen und denselben Schutz wie im Fall einer innerstaatlichen Zusammenarbeit.
 Die zuständigen Behörden jeder Vertragspartei sorgen dafür, dass die erforderlichen
 Mittel zur Deckung der Kosten der Arbeit der Organe bereitgestellt werden, die mit
 der Förderung der grenzüberschreitenden Zusammenarbeit im Rahmen dieser Vereinbarung beauftragt sind.
 
-30
 31
+32
+
+12
 
 Für die Schweiz: oder Behörden
 Für die Schweiz: und Körperschaften
 
-11
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Art. 5
 Jede Vertragspartei beauftragt die von ihr bezeichneten Organe, Kommissionen oder
@@ -691,20 +724,22 @@ Beilegung Voraussetzung für den Erfolg der Massnahmen der grenzüberschreitende
 
 1.2 Muster einer zwischenstaatlichen Vereinbarung über die regionale
 grenzüberschreitende Abstimmung
-Einleitende Bemerkung: Diese Vereinbarung kann entweder einzeln oder in Verbindung mit einer oder mehreren der zwischenstaatlichen Mustervereinbarungen geschlossen werden (Muster 1.1 bis 1.5).
+Einleitende Bemerkung: Diese Vereinbarung kann entweder einzeln oder in Verbindung mit einer oder mehreren der zwischenstaatlichen Mustervereinbarungen
+geschlossen werden (Muster 1.1 bis 1.5).
 Art. 1
 Zur Förderung der grenzüberschreitenden Abstimmung in der in der Anlage zu
-dieser Vereinbarung bezeichneten Region setzen die Vertragsparteien eine gemischte Kommission (im folgenden als «Kommission» bezeichnet) und gegebenenfalls
-einen oder mehrere regionale Ausschüsse (im folgenden als «Ausschüsse» bezeichnet) ein, die beauftragt sind, Fragen bezüglich der grenzüberschreitenden Abstimmung zu behandeln.
+dieser Vereinbarung bezeichneten Region setzen die Vertragsparteien eine gemischte Kommission (im folgenden als «Kommission» bezeichnet) und gegebenenfalls einen oder mehrere regionale Ausschüsse (im folgenden als «Ausschüsse»
+bezeichnet) ein, die beauftragt sind, Fragen bezüglich der grenzüberschreitenden
+Abstimmung zu behandeln.
 Art. 2
 1. Die Kommission und die Ausschüsse werden aus Delegationen gebildet, deren
 Mitglieder von jeder der Vertragsparteien bestimmt werden.
 
-12
-
-Europäisches Rahmenübereinkommen
+13
 
 0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 2. Die Delegationen der Kommission bestehen aus höchstens 8 Mitgliedern, von
 denen mindestens 3 die regionalen Behörden vertreten. Die Vorsitzenden der Delegationen in den Ausschüssen oder ihre Vertreter nehmen mit beratender Stimme an
@@ -732,18 +767,20 @@ Vereinbarung festgelegt, deren Inhalt durch einfachen Notenwechsel geändert wer
 
 *
 
-Die Angaben für die Anzahl der Mitglieder der Kommission sind nur als Anregung
-gedacht und müssen der jeweiligen Lage angepasst werden, wie übrigens alle Bestimmungen dieser Mustervereinbarung. Durch diese Angaben wollten die Verfasser der
-Mustervereinbarungen die Notwendigkeit unterstreichen, Kommissionen zu schaffen, die
-aus einer begrenzten Anzahl von Mitgliedern bestehen und in der Lage sind, wirksam zu
-arbeiten. Ausserdem wollten sie einen Hinweis auf das Verhältnis zwischen den
-Vertretern der Zentralbehörden einerseits und den Vertretern der regionalen Behörden andererseits geben.
+14
 
-13
+Die Angaben für die Anzahl der Mitglieder der Kommission sind nur als Anregung
+gedacht und müssen der jeweiligen Lage angepasst werden, wie übrigens alle
+Bestimmungen dieser Mustervereinbarung. Durch diese Angaben wollten die Verfasser
+der Mustervereinbarungen die Notwendigkeit unterstreichen, Kommissionen zu schaffen,
+die aus einer begrenzten Anzahl von Mitgliedern bestehen und in der Lage sind, wirksam
+zu arbeiten. Ausserdem wollten sie einen Hinweis auf das Verhältnis zwischen den
+Vertretern der Zentralbehörden einerseits und den Vertretern der regionalen Behörden
+andererseits geben.
+
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Art. 6
 1. Gegenstand der grenzüberschreitenden Abstimmung sind Fragen aus folgenden
@@ -824,17 +861,17 @@ Aufstellung zu ändern.
 
 *
 
-14
-
 Diese Aufstellung soll nur als Anhaltspunkt dienen und muss an jeden Fall der
 Zusammenarbeit angepasst werden. Sie darf nicht so ausgelegt werden, als ändere sie die
 Zuständigkeiten der verschiedenen Gebietskörperschaften nach dem innerstaatlichen
 Recht. In der Kommission sind schliesslich sowohl die Zentralbehörden als auch die
 regionalen Behörden vertreten.
 
-Europäisches Rahmenübereinkommen
+15
 
 0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 Art. 7
 1. Vorbehaltlich von Sonderbestimmungen hat die Kommission die Aufgabe, allgemeine Fragen und Grundsatzfragen wie die Ausarbeitung von Programmen für die
@@ -865,15 +902,16 @@ Art. 10
 ihrer Mitglieder Fragen von gemeinsamem Interesse zu regeln, soweit ihre Mitglieder
 nach den jeweiligen Rechtsvorschriften der Vertragsparteien dafür zuständig sind.
 2. Die Kommission und die Ausschüsse unterrichten einander über die entsprechenden Beschlüsse.
-Art. 11
-1. Die Delegationen innerhalb der Kommission oder der Ausschüsse unterrichten
-einander über die Massnahmen, die von den zuständigen Behörden auf Grund der
-15
+
+16
+
+Europäisches Rahmenübereinkommen
 
 0.131.1
 
-Grenzüberschreitende Zusammenarbeit
-
+Art. 11
+1. Die Delegationen innerhalb der Kommission oder der Ausschüsse unterrichten
+einander über die Massnahmen, die von den zuständigen Behörden auf Grund der
 nach Artikel 7 Absatz 2 und Artikel 9 Absatz 2 abgegebenen Empfehlungen oder
 ausgearbeiteten Entwürfe von Übereinkünften getroffen wurden.
 2. Die Kommission und die Ausschüsse prüfen, welche Schritte auf Grund von
@@ -881,9 +919,13 @@ Massnahmen der in Absatz 1 genannten zuständigen Behörden unternommen werden s
 
 1.3 Muster einer zwischenstaatlichen Vereinbarung über die örtliche
 grenzüberschreitende Abstimmung
-Einleitende Bemerkung: Diese Vereinbarung kann entweder einzeln oder in Verbindung mit einer oder mehreren der zwischenstaatlichen Mustervereinbarungen geschlossen werden (Muster 1.1 bis 1.5).
+Einleitende Bemerkung: Diese Vereinbarung kann entweder einzeln oder in Verbindung mit einer oder mehreren der zwischenstaatlichen Mustervereinbarungen
+geschlossen werden (Muster 1.1 bis 1.5).
 Art. 1
-Im Hinblick auf eine bessere gegenseitige Unterrichtung und den Ausbau der Abstimmung zwischen den örtlichen Behörden diesseits und jenseits der Grenze fordern die Vertragsparteien diese Behörden auf, alle örtlichen Probleme von gemeinsamem Interesse im Rahmen von Abstimmungsgruppen zu untersuchen.
+Im Hinblick auf eine bessere gegenseitige Unterrichtung und den Ausbau der
+Abstimmung zwischen den örtlichen Behörden diesseits und jenseits der Grenze
+fordern die Vertragsparteien diese Behörden auf, alle örtlichen Probleme von
+gemeinsamem Interesse im Rahmen von Abstimmungsgruppen zu untersuchen.
 Art. 2
 Die Regeln für die Arbeitsweise dieser Gruppen werden einvernehmlich voll ihren
 Mitgliedern festgelegt. Die übergeordneten Behörden werden an ihren Arbeiten
@@ -900,45 +942,6 @@ Art. 3
 Es ist Aufgabe der Abstimmungsgruppen, den Informationsaustausch, die gegenseitige Konsultation, die Prüfung der Fragen von gemeinsamem Interesse sowie die
 Festlegung gemeinsamer Ziele zu gewährleisten.
 Ihre Tätigkeit wird unter Achtung der Verantwortlichkeiten ihrer Mitglieder durchgeführt und bringt keinerlei Zuständigkeitsübertragung mit sich.
-Im Rahmen der Vereinbarungen über Zusammenarbeit können die Mitglieder dieser
-Gruppen jedoch gemeinsam Massnahmen oder Beschränkungen, die als Richtschnur
-für ihre jeweilige Tätigkeit dienen sollen, oder vorherige Konsultationsverfahren, die
-sie einhalten wollen, festlegen.
-16
-
-Europäisches Rahmenübereinkommen
-
-0.131.1
-
-Art. 4 (Alternative)
-Zur Erleichterung der Tätigkeit dieser Abstimmungsgruppen können die beteiligten
-örtlichen Behörden im Rahmen der ihnen nach dem innerstaatlichen Recht zustehenden Befugnisse Vereinigungen gründen, die eine Rechtsgrundlage für ihre Zusammenarbeit liefern sollen.
-Diese Vereinigungen werden auf der Grundlage des bürgerlichen Rechts der Vereine
-oder des Handelsrechts eines der betroffenen Staaten gegründet. Zur Anwendung
-des gewählten Rechtssystems wird gegebenenfalls von den Bedingungen, Förmlichkeiten oder besonderen Genehmigungen abgesehen, die mit der Staatsangehörigkeit
-der Mitglieder dieser Verbände zusammenhängen.
-Die den übergeordneten Behörden nach Artikel 2 zur Verfügung gestellten Informationen umfassen jede Auskunft über die Tätigkeit der im vorliegenden Artikel genannten Vereinigungen.
-
-1.4 Muster einer zwischenstaatlichen Vereinbarung über die
-vertragliche grenzüberschreitende Zusammenarbeit zwischen
-örtlichen Behörden
-Einleitende Bemerkung: Diese Vereinbarung kann entweder einzeln oder in Verbindung mit einer oder mehreren der zwischenstaatlichen Mustervereinbarungen geschlossen werden (Muster 1.1 bis 1.5).
-Art. 1
-Die grenzüberschreitende Zusammenarbeit zwischen örtlichen Behörden wird insbesondere durch Verträge mit administrativem, wirtschaftlichem oder technischem
-Charakter durchgeführt.
-Art. 2
-Die Verträge über die grenzüberschreitende Zusammenarbeit werden von den örtlichen Behörden im Rahmen der ihnen nach dem innerstaatlichen Recht zustehenden
-Befugnisse geschlossen.
-Sie betreffen insbesondere die Bereitstellung von Lieferungen oder Leistungen32, die
-Durchführung gemeinsamer Unternehmungen, die Gründung von Vereinigungen,
-die auf der Grundlage des bürgerlichen Rechts oder des Handelsrechts eines der Vertragsstaaten gebildet werden, oder die Beteiligung an derartigen Vereinigungen.*
-
-32
-*
-
-Für die Schweiz: Dienstleistungen
-Der Zusammenhang der Vereinbarung wäre auch gewährleistet, wenn dieser Absatz nicht
-eingefügt würde.
 
 17
 
@@ -946,6 +949,42 @@ eingefügt würde.
 
 Grenzüberschreitende Zusammenarbeit
 
+Im Rahmen der Vereinbarungen über Zusammenarbeit können die Mitglieder dieser
+Gruppen jedoch gemeinsam Massnahmen oder Beschränkungen, die als Richtschnur
+für ihre jeweilige Tätigkeit dienen sollen, oder vorherige Konsultationsverfahren, die
+sie einhalten wollen, festlegen.
+Art. 4 (Alternative)
+Zur Erleichterung der Tätigkeit dieser Abstimmungsgruppen können die beteiligten
+örtlichen Behörden im Rahmen der ihnen nach dem innerstaatlichen Recht zustehenden Befugnisse Vereinigungen gründen, die eine Rechtsgrundlage für ihre
+Zusammenarbeit liefern sollen.
+Diese Vereinigungen werden auf der Grundlage des bürgerlichen Rechts der Vereine
+oder des Handelsrechts eines der betroffenen Staaten gegründet. Zur Anwendung
+des gewählten Rechtssystems wird gegebenenfalls von den Bedingungen, Förmlichkeiten oder besonderen Genehmigungen abgesehen, die mit der Staatsangehörigkeit
+der Mitglieder dieser Verbände zusammenhängen.
+Die den übergeordneten Behörden nach Artikel 2 zur Verfügung gestellten Informationen umfassen jede Auskunft über die Tätigkeit der im vorliegenden Artikel
+genannten Vereinigungen.
+
+1.4 Muster einer zwischenstaatlichen Vereinbarung über die
+vertragliche grenzüberschreitende Zusammenarbeit zwischen
+örtlichen Behörden
+Einleitende Bemerkung: Diese Vereinbarung kann entweder einzeln oder in Verbindung mit einer oder mehreren der zwischenstaatlichen Mustervereinbarungen
+geschlossen werden (Muster 1.1 bis 1.5).
+Art. 1
+Die grenzüberschreitende Zusammenarbeit zwischen örtlichen Behörden wird insbesondere durch Verträge mit administrativem, wirtschaftlichem oder technischem
+Charakter durchgeführt.
+Art. 2
+Die Verträge über die grenzüberschreitende Zusammenarbeit werden von den örtlichen Behörden im Rahmen der ihnen nach dem innerstaatlichen Recht zustehenden
+Befugnisse geschlossen.
+
+18
+
+Europäisches Rahmenübereinkommen
+
+0.131.1
+
+Sie betreffen insbesondere die Bereitstellung von Lieferungen oder Leistungen33, die
+Durchführung gemeinsamer Unternehmungen, die Gründung von Vereinigungen,
+die auf der Grundlage des bürgerlichen Rechts oder des Handelsrechts eines der Vertragsstaaten gebildet werden, oder die Beteiligung an derartigen Vereinigungen.*
 Art. 3
 Die Vertragspartner bestimmen das auf die genannten Verträge anzuwendende
 Recht unter Bezugnahme auf das Recht der Verträge (öffentlich und privat) eines der
@@ -957,10 +996,11 @@ Wenn der Vertrag nichts vorsieht, ist das Recht des Staates anzuwenden, dem die
 der umfangreichsten Sachleistung beauftragt ist, oder andernfalls des Staates, dem
 die örtliche Behörde angehört, deren finanzielle Verpflichtung am grössten ist.
 Unter allen Umständen behalten die Personen, deren örtliche Behörden den Vertrag
-geschlossen haben, gegen diese jedes Klage- und Beschwerderecht, das ihnen gegenüber diesen Behörden zustände, wenn diese weiterhin verpflichtet wären, die
-Lieferungen oder Leistungen33 vorzunehmen. Den örtlichen Behörden, gegen die
+geschlossen haben, gegen diese jedes Klage- und Beschwerderecht, das ihnen
+gegenüber diesen Behörden zustände, wenn diese weiterhin verpflichtet wären, die
+Lieferungen oder Leistungen34 vorzunehmen. Den örtlichen Behörden, gegen die
 eine solche Klage erhoben oder eine solche Beschwerde eingelegt worden ist, steht
-ein Rückgriffsanspruch gegenüber den örtlichen Behörden zu, welche die Lieferungen oder Leistungen34 übernommen haben.
+ein Rückgriffsanspruch gegenüber den örtlichen Behörden zu, welche die Lieferungen oder Leistungen35 übernommen haben.
 Art. 4
 Die Vorschläge zum Abschluss oder zur Änderung von Verträgen unterliegen
 gleichzeitig in jedem Staat den üblichen Vorschriften über das Eingreifen der übergeordneten Behörden. Es ist jedoch keine Genehmigung seitens der Behörden erforderlich, die Vertragspartner sind. Jeder Beschluss einer übergeordneten Behörde, der
@@ -973,22 +1013,26 @@ Im Fall einer Streitigkeit bestimmt das anzuwendende Recht das zuständige Geric
 Die Verträge über die grenzüberschreitende Zusammenarbeit können jedoch
 Schiedsklauseln vorsehen. Benutzer und Dritte behalten die vorhandenen Rechtsmittel gegen die örtlichen Behörden des Staates, dem sie angehören, wobei es Sache
 dieser Behörden ist, gegen den säumigen Vertragspartner vorzugehen.
-Die übergeordneten Behörden treffen alle in ihrer Macht stehenden Massnahmen,
-um die sofortige Ausführung der gerichtlichen Entscheidungen zu gewährleisten,
-ungeachtet dessen, in welchem Staat sich das Gericht befindet, das diese Entscheidungen gefällt hat.
-
 33
+*
 34
+35
 
-18
-
+Für die Schweiz: Dienstleistungen
+Der Zusammenhang der Vereinbarung wäre auch gewährleistet, wenn dieser Absatz nicht
+eingefügt würde.
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 
-Europäisches Rahmenübereinkommen
+19
 
 0.131.1
 
+Grenzüberschreitende Zusammenarbeit
+
+Die übergeordneten Behörden treffen alle in ihrer Macht stehenden Massnahmen,
+um die sofortige Ausführung der gerichtlichen Entscheidungen zu gewährleisten,
+ungeachtet dessen, in welchem Staat sich das Gericht befindet, das diese Entscheidungen gefällt hat.
 Art. 6
 Die im Rahmen dieser Vereinbarung geschlossenen Verträge bestehen nach Kündigung der Vereinbarung weiter. Die Verträge enthalten jedoch eine Klausel, welche
 die Parteien ermächtigt, sie unter Einhaltung einer Kündigungsfrist von mindestens
@@ -1002,11 +1046,10 @@ Einleitende Bemerkung: Diese Vereinbarung kann einzeln oder in Verbindung mit
 einer oder mehreren der zwischenstaatlichen Mustervereinbarungen geschlossen
 werden (Muster 1.1 bis 1.5).
 Art. 1
-Für die Zwecke, die auf Grund des innerstaatlichen Rechts im Rahmen einer Vereinigung oder eines Verbands verwirklicht werden dürfen, können die örtlichen Körperschaften und andere Personen des öffentlichen Rechts an den Gemeindevereinigungen oder -verbänden teilnehmen, die im Hoheitsgebiet einer anderen
-Vertragspartei nach deren innerstaatlichem Recht gegründet werden.
+Für die Zwecke, die auf Grund des innerstaatlichen Rechts im Rahmen einer Vereinigung oder eines Verbands verwirklicht werden dürfen, können die örtlichen Körperschaften und andere Personen des öffentlichen Rechts an den Gemeindevereinigungen oder -verbänden teilnehmen, die im Hoheitsgebiet einer anderen Vertragspartei nach deren innerstaatlichem Recht gegründet werden.
 Art. 2
-Innerhalb der Grenzen der Zuständigkeiten ihrer Mitglieder sind die in Artikel 1
-genannten Vereinigungen oder Verbände berechtigt, ihre Tätigkeit im Zusammenhang mit ihrem Gesellschaftszweck im Hoheitsgebiet jeder der beteiligten Vertragsparteien auszuüben. Dabei unterliegen sie den von diesem Staat erlassenen Vorschriften, sofern er nicht eine Abweichung zulässt.
+Innerhalb der Grenzen der Zuständigkeiten ihrer Mitglieder sind die in Artikel 1 genannten Vereinigungen oder Verbände berechtigt, ihre Tätigkeit im Zusammenhang
+mit ihrem Gesellschaftszweck im Hoheitsgebiet jeder der beteiligten Vertragsparteien auszuüben. Dabei unterliegen sie den von diesem Staat erlassenen Vorschriften, sofern er nicht eine Abweichung zulässt.
 Art. 3
 1. Die Gründungsakte der Vereinigung oder des Verbands und die Einzelsatzungen
 sowie die Änderungen dieser Urkunden werden den übergeordneten Behörden aller
@@ -1014,14 +1057,13 @@ beteiligten örtlichen Körperschaften zur Genehmigung vorgelegt. Dasselbe gilt 
 den Eintritt in eine schon bestehende Vereinigung oder in einen schon bestehenden
 Verband.
 2. Diese Urkunden und die entsprechenden Genehmigungen werden allen beteiligten Bevölkerungsgruppen nach den in jedem Staat üblichen Bekanntmachungsverfahren zur Kenntnis gebracht. Dasselbe gilt für jede Änderung des Geschäftssitzes
-sowie für alle Beschlüsse über die Personen, die für die Vereinigung oder den Verband handeln können, und die Grenzen ihrer Befugnisse.
+20
 
-19
+Europäisches Rahmenübereinkommen
 
 0.131.1
 
-Grenzüberschreitende Zusammenarbeit
-
+sowie für alle Beschlüsse über die Personen, die für die Vereinigung oder den Verband handeln können, und die Grenzen ihrer Befugnisse.
 3. Die vorstehend genannten Urkunden werden in den Amtssprachen der Staaten
 ausgefertigt, in denen sie wirksam werden sollen. Die verschiedenen Fassungen sind
 gleichermassen verbindlich.
@@ -1054,12 +1096,11 @@ Vorteile verfügen, die zur wirksamen Erfüllung ihres bzw. seines Auftrags zugu
 sind, so haben diese das Recht und die Pflicht, an Stelle der Vereinigung oder des
 Verbands zu handeln, um diese Befugnisse, Rechte oder Vorteile auszuüben oder zu
 erhalten.
-
-20
-
-Europäisches Rahmenübereinkommen
+21
 
 0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 Art. 7
 1. Die Befugnisse der Kontrolle, Aufsicht oder Überwachung in Bezug auf die
@@ -1068,8 +1109,8 @@ zuständigen Behörden des Staates ausgeübt, in dem sich der Sitz befindet. Die
 Behörden sorgen auch für die Wahrung der Interessen der örtlichen Körperschaften,
 die anderen Staaten angehören.
 2. Die zuständigen Behörden der anderen Staaten haben ein Recht auf Unterrichtung über die Tätigkeit und die Beschlüsse der Vereinigung oder des Verbands und
-über die in Ausübung der Kontrolle, Aufsicht oder Überwachung getroffenen Massnahmen. Sie erhalten auf Antrag insbesondere die verabschiedeten Texte und Protokolle der Sitzungen der Organe der Vereinigung oder des Verbands, die Jahresabrechnungen sowie den Haushaltsvoranschlag, wenn es einen solchen gibt, sofern das
-innerstaatliche Recht ihre Mitteilung an die Kontroll-, Aufsichts- oder Überwachungsbehörden vorschreibt. Sie können unmittelbar mit den Organen der Vereinigung oder des Verbands sowie mit den Kontroll-, Aufsichts- oder Überwachungsbehörden in Verbindung treten, Stellungnahmen an sie richten und darum ersuchen,
+über die in Ausübung der Kontrolle, Aufsicht oder Überwachung getroffenen Massnahmen. Sie erhalten auf Antrag insbesondere die verabschiedeten Texte und Protokolle der Sitzungen der Organe der Vereinigung oder des Verbands, die Jahresabrechnungen sowie den Haushaltsvoranschlag, wenn es einen solchen gibt, sofern
+das innerstaatliche Recht ihre Mitteilung an die Kontroll-, Aufsichts- oder Überwachungsbehörden vorschreibt. Sie können unmittelbar mit den Organen der Vereinigung oder des Verbands sowie mit den Kontroll-, Aufsichts- oder Überwachungsbehörden in Verbindung treten, Stellungnahmen an sie richten und darum ersuchen,
 in bestimmten Fällen und Fragen unmittelbar konsultiert zu werden.
 3. Die zuständigen Behörden der anderen Staaten- haben ebenfalls das Recht, der
 Vereinigung oder dem Verband zu notifizieren, dass sie dagegen sind, dass die örtlichen Körperschaften in ihrem Zuständigkeitsbereich weiterhin an der Vereinigung
@@ -1077,28 +1118,29 @@ oder dem Verband beteiligt sind. Diese gebührend begründete Notifikation wird 
 Ausschlussgrund betrachtet und als solcher in der Satzung aufgeführt. Die in den
 Absätzen 1 und 2 genannten Behörden haben auch das Recht, sich durch einen
 Delegierten bei den Führungsorganen der Vereinigung oder des Verbands vertreten
-zu lassen, wobei dieser Delegierte die Möglichkeit hat, an allen Sitzungen der genannten Organe teilzunehmen und ihre Tagesordnungen und Protokolle zu erhalten.
+zu lassen, wobei dieser Delegierte die Möglichkeit hat, an allen Sitzungen der
+genannten Organe teilzunehmen und ihre Tagesordnungen und Protokolle zu erhalten.
 Art. 8
-Die Lieferungen oder Leistungen35, mit denen die Vereinigung oder der Verband
-nach der Satzung im Hoheitsgebiet ihrer bzw. seiner Mitglieder beauftragt ist, werden unter ihrer bzw. seiner Verantwortung und bei völliger Entlastung der Mitglieder durchgeführt. Die Vereinigung oder der Verband ist dafür auch gegenüber Benutzern und Dritten verantwortlich. Diese behalten jedoch gegenüber den örtlichen
-Behörden, zu deren Gunsten und in deren Namen die Lieferungen oder Leistungen36
-durchgeführt werden, alle Klage- und Beschwerderechte, die ihnen gegenüber den
-genannten Behörden zustünden, wenn diese weiterhin verpflichtet wären, die Lieferungen oder Leistungen37 vorzunehmen. Den Behörden, gegen die eine solche Klage
-erhoben oder eine solche Beschwerde eingelegt worden ist, steht ein Rückgriffsanspruch gegenüber der Vereinigung oder dem Verband zu.
+Die Lieferungen oder Leistungen36, mit denen die Vereinigung oder der Verband
+nach der Satzung im Hoheitsgebiet ihrer bzw. seiner Mitglieder beauftragt ist, werden unter ihrer bzw. seiner Verantwortung und bei völliger Entlastung der Mitglieder durchgeführt. Die Vereinigung oder der Verband ist dafür auch gegenüber
+Benutzern und Dritten verantwortlich. Diese behalten jedoch gegenüber den örtlichen Behörden, zu deren Gunsten und in deren Namen die Lieferungen oder Leistungen37 durchgeführt werden, alle Klage- und Beschwerderechte, die ihnen gegenüber den genannten Behörden zustünden, wenn diese weiterhin verpflichtet wären,
+die Lieferungen oder Leistungen38 vorzunehmen. Den Behörden, gegen die eine
+solche Klage erhoben oder eine solche Beschwerde eingelegt worden ist, steht ein
+Rückgriffsanspruch gegenüber der Vereinigung oder dem Verband zu.
 
-35
 36
 37
+38
+
+22
 
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 
-21
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Art. 9
 1. Kommt es nicht zu einem Vergleich, so werden die Streitigkeiten zwischen der
@@ -1133,14 +1175,15 @@ unter denen diese Vereinbarungen von den örtlichen Körperschaften verwendet
 werden können. Der Abschluss zwischenstaatlicher Vereinbarungen erscheint in
 jedem Fall erforderlich, wenn die unter Ziffer 2.6 bezeichnete Vereinbarung (Organe
 für die grenzüberschreitende Zusammenarbeit) angewendet werden soll.
-Das System dieser Grundrisse von Vereinbarungen, die für örtliche Körperschaften
-bestimmt sind, entspricht den zwischenstaatlichen Mustervereinbarungen. Ein Hin22
 
-Europäisches Rahmenübereinkommen
+23
 
 0.131.1
 
-weis auf die zwischenstaatlichen Vereinbarungen findet sich in den einleitenden
+Grenzüberschreitende Zusammenarbeit
+
+Das System dieser Grundrisse von Vereinbarungen, die für örtliche Körperschaften
+bestimmt sind, entspricht den zwischenstaatlichen Mustervereinbarungen. Ein Hinweis auf die zwischenstaatlichen Vereinbarungen findet sich in den einleitenden
 Bemerkungen vor jedem Grundriss.
 Auf diese Weise kann man die auf örtlicher Ebene geschaffenen Vereinbarungen
 und Organe und die Formen der grenzüberschreitenden Abstimmung, die auf regionaler oder nationaler Ebene gewählt werden, einbeziehen. So liessen sich beispielsweise die örtlichen Abstimmungsgruppen (siehe Grundriss 2.1) in den Aufbau der in
@@ -1170,12 +1213,11 @@ ihren Zuständigkeitsbereich fallenden Gebieten abzustimmen: (Aufführung des od
 der Zuständigkeitsbereiche oder möglicherweise Bezugnahme auf «örtliche Nachbarschaftsprobleme»).
 Zu diesem Zweck bilden sie eine Abstimmungsgruppe, im Folgenden als «Gruppe»
 bezeichnet, deren Sitz sich in ......................... befindet.
+24
 
-23
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Der Auftrag der Gruppe besteht darin, den Informationsaustausch, die Abstimmung
 und die Konsultation zwischen ihren Mitgliedern in den in Absatz 1 aufgeführten
@@ -1188,11 +1230,13 @@ Mitglieder der Gruppe
 Art. 2
 Jede teilnehmende örtliche Behörde wird in der Gruppe durch eine Delegation von
 .... Mitgliedern vertreten, die von ihr beauftragt werden. Jede Delegation kann sich
-im Einvernehmen mit der Gruppe von Vertretern privater sozioökonomischer Organe und von Sachverständigen begleiten lassen (diese Alternative schliesst die Teilnahme anderer Gremien als örtlicher Behörden in der Eigenschaft als Mitglied aus,
-was diese Möglichkeit von der privatrechtlichen Vereinigung nach 2.3 unterscheidet).
-Mögliche Alternative: Die Anzahl der Mitglieder jeder Delegation kann unterschiedlich sein. Mitglieder der Gruppe können die örtlichen und regionalen Behörden, die
-sozioökonomischen Gruppen und die natürlichen Personen werden, die diese Vereinbarung unterschreiben. Die Gruppe beschliesst über die Aufnahme neuer Mitglieder. Jede Delegation kann sich im Einvernehmen mit der Gruppe von Vertretern
-privater Organe oder von Sachverständigen begleiten lassen.
+im Einvernehmen mit der Gruppe von Vertretern privater sozioökonomischer Organe und von Sachverständigen begleiten lassen (diese Alternative schliesst die
+Teilnahme anderer Gremien als örtlicher Behörden in der Eigenschaft als Mitglied
+aus, was diese Möglichkeit von der privatrechtlichen Vereinigung nach 2.3 unterscheidet).
+Mögliche Alternative: Die Anzahl der Mitglieder jeder Delegation kann unterschiedlich sein. Mitglieder der Gruppe können die örtlichen und regionalen Behörden, die sozioökonomischen Gruppen und die natürlichen Personen werden, die
+diese Vereinbarung unterschreiben. Die Gruppe beschliesst über die Aufnahme
+neuer Mitglieder. Jede Delegation kann sich im Einvernehmen mit der Gruppe von
+Vertretern privater Organe oder von Sachverständigen begleiten lassen.
 
 Aufgaben der Gruppe
 Art. 3
@@ -1205,11 +1249,11 @@ bestimmter genau abgegrenzter Aufgaben praktischer Art zu übertragen. Die Grupp
 kann ausserdem alle Aufträge erfüllen, die ihr von anderen Institutionen übertragen
 werden.
 
-24
-
-Europäisches Rahmenübereinkommen
+25
 
 0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 Arbeitsweise der Gruppe
 Art. 5
@@ -1239,11 +1283,11 @@ Jede Körperschaft hat zu den Sekretariatsunkosten nach den nachstehend festgele
 Grundsätzlich werden die Informationen und die Dokumentation in der Sprache des
 Staates versandt, aus dem sie kommen.
 
-25
+26
+
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Beitritt und Austritt
 Art. 10
@@ -1277,11 +1321,11 @@ Art. 2
 In Artikel 2 ist auf die Hoheitsgebiete hinzuweisen, für welche die Vereinbarung auf
 zwei (oder drei) Seiten der Grenze gilt.
 
-26
-
-Europäisches Rahmenübereinkommen
+27
 
 0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 Verpflichtungen
 Art. 3
@@ -1328,6 +1372,9 @@ Jedes Mitglied der Abstimmungsgruppe (jede Vertragspartei, wenn es keine Gruppe
 gibt) kann sich an die Gruppe (an die andere Vertragspartei, wenn es keine Gruppe
 gibt) wenden, wenn es (bzw. sie) der Auffassung ist, dass die Vereinbarung nicht
 angewendet wurde,
+
+28
+
 –
 
 entweder weil die vorherige Konsultation nicht durchgeführt wurde
@@ -1340,11 +1387,10 @@ oder weil die getroffenen Massnahmen der Vereinbarung nicht entsprechen
 
 oder weil die zur Verwirklichung des Zieles der Vereinbarung erforderlichen
 Massnahmen nicht getroffen wurden.
-27
+
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Gelangen die Vertragsparteien nicht zu einer Einigung, so können sie sich an eine
 Vergleichskommission wenden, die beauftragt ist, die Einhaltung der Verpflichtungen zu überwachen.
@@ -1365,8 +1411,8 @@ grenzüberschreitenden privatrechtlichen Vereinigungen
 Einleitende Bemerkung: Es wird davon ausgegangen, dass die Beteiligung einer
 örtlichen Körperschaft eines Staates an einer privatrechtlichen Vereinigung eines
 anderen Staates nach denselben Regeln und unter denselben Bedingungen möglich
-ist, die für die Beteiligung der genannten örtlichen Körperschaft an einer privatrechtlichen Vereinigung ihres eigenen Staates gelten. Wenn dies gegenwärtig nicht der
-Fall ist, sollte diese Möglichkeit ausdrücklich im Rahmen einer internationalen
+ist, die für die Beteiligung der genannten örtlichen Körperschaft an einer privatrechtlichen Vereinigung ihres eigenen Staates gelten. Wenn dies gegenwärtig nicht
+der Fall ist, sollte diese Möglichkeit ausdrücklich im Rahmen einer internationalen
 Vereinbarung zwischen den betreffenden Staaten vorgesehen werden (siehe zwischenstaatliche Mustervereinbarungen 1.3 und 1.4).
 Normalerweise müssen sich die privatrechtlichen Vereinigungen den Regeln unterwerfen, die im Recht des Staates vorgesehen sind, in dem die Vereinigung ihren Sitz
 hat. Nachstehend werden die Bestimmungen aufgeführt, die ihre Satzung festlegen
@@ -1374,9 +1420,6 @@ müsste, soweit das anzuwendende Recht sie nicht vorsieht. Ausserdem können die
 Bestimmungen über die Abstimmungsgruppe (siehe Grundriss 2.1) sinngemäss auch
 für diese Art von Vereinigungen gelten.
 Die Satzung bestimmt unter anderem
-
-28
-
 1.
 
 die Gründungsmitglieder der Vereinigung und die Beitrittsbedingungen für
@@ -1386,9 +1429,11 @@ neue Mitglieder;
 
 den Namen, den Sitz und die Rechtsform der Vereinigung (unter Bezugnahme auf das innerstaatliche Recht);
 
-Europäisches Rahmenübereinkommen
+29
 
 0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 3.
 
@@ -1419,14 +1464,14 @@ die Verpflichtung der Vertragsparteien, den Generalsekretär des Europarats
 und ihm die Satzung zu übermitteln.
 
 2.4 Grundriss eines («privatrechtlichen») Vertrags über
-die Bereitstellung von Lieferungen oder Leistungen38 zwischen
+die Bereitstellung von Lieferungen oder Leistungen39 zwischen
 örtlichen Körperschaften in Grenzgebieten
 Einleitende Bemerkung: Es wird davon ausgegangen, dass die örtlichen Körperschaften befugt sind, derartige Verträge mit den örtlichen Behörden anderer Staaten
 abzuschliessen. Wenn dies nicht der Fall ist, sollte diese Möglichkeit im Rahmen
 einer zwischenstaatlichen Vereinbarung vorgesehen werden (siehe Muster 1.4).
 Es handelt sich um einen Vertragstyp, dessen sich die örtlichen Körperschaften beim
 Verkauf, der Vermietung, auf dem Arbeitsmarkt, bei der Lieferung von Gütern oder
-Leistungen39, bei der Abtretung von Nutzungsrechten usw. bedienen können. Die
+Leistungen40, bei der Abtretung von Nutzungsrechten usw. bedienen können. Die
 Verwendung «privatrechtlicher» Verträge durch die örtlichen Körperschaften wird je
 nach den innerstaatlichen Rechtsvorschriften und Praktiken in mehr oder weniger
 grossem Umfang zugestanden, und die Grenze zwischen «privatrechtlichen» Verträgen und «öffentlich-rechtlichen» Verträgen ist schwer zu ziehen. Trotzdem wird
@@ -1437,17 +1482,17 @@ Körperschaften beteiligt sein müssen, die Befugnisse ausüben, die nur Sache d
 Staates sein können, müssen ausser den nachstehend angeführten Bestimmungen die
 Zusatzvorschriften berücksichtigt werden, die im «öffentlich-rechtlichen» Mustervertrag (siehe 2.5) enthalten sind.
 
-38
 39
+40
+
+30
 
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 
-29
+Europäisches Rahmenübereinkommen
 
 0.131.1
-
-Grenzüberschreitende Zusammenarbeit
 
 Vertragsparteien
 Artikel 1 bezeichnet die Vertragsparteien (und führt aus, ob die Vereinbarung anderen örtlichen Körperschaften offen steht oder nicht).
@@ -1487,20 +1532,19 @@ Schiedsverfahren.
 im letzteren Fall setzt sich die Schiedskommission wie folgt zusammen:
 –
 
-30
-
 Jede Partei mit entgegengesetztem Interesse benennt (Alternative: Die Präsidenten der für jede der Parteien zuständigen Verwaltungsgerichte benennen)
 ein Mitglied der Schiedskommission, und die Parteien benennen gemeinsam
 ein oder zwei unabhängige Mitglieder, so dass eine ungerade Mitgliederzahl
 erreicht wird;
 
-Europäisches Rahmenübereinkommen
-
 –
+
+im Fall einer Schiedskommission mit gerader Mitgliederzahl und bei Stimmengleichheit gibt die Stimme des unabhängigen Mitglieds den Ausschlag.
+31
 
 0.131.1
 
-im Fall einer Schiedskommission mit gerader Mitgliederzahl und bei Stimmengleichheit gibt die Stimme des unabhängigen Mitglieds den Ausschlag.
+Grenzüberschreitende Zusammenarbeit
 
 Änderung und Auflösung des Vertrags
 Artikel 8 bestimmt die Vorschriften, die für den Fall der Änderung oder Auflösung
@@ -1509,17 +1553,16 @@ Artikel 9. Die Vertragsparteien unterrichten den Generalsekretär des Europarats
 den Abschluss dieses Vertrags und übermitteln ihm den Wortlaut.
 
 2.5 Grundriss eines («öffentlich-rechtlichen») Vertrags über
-die Bereitstellung von Lieferungen oder Leistungen40 zwischen
+die Bereitstellung von Lieferungen oder Leistungen41 zwischen
 örtlichen Körperschaften in Grenzgebieten
 Einleitende Bemerkung: Diese Vertragsform ähnelt der unter 2.4 vorgesehenen
 (Verträge mit einem bestimmten Zweck). Diese Form befasst sich insbesondere mit
-Konzessionen oder Verträgen für öffentliche Leistungen41 oder öffentliche Arbeiten
-(oder Leistungen42) oder Arbeiten, die jedenfalls von einem der betreffenden Staaten
+Konzessionen oder Verträgen für öffentliche Leistungen42 oder öffentliche Arbeiten
+(oder Leistungen43) oder Arbeiten, die jedenfalls von einem der betreffenden Staaten
 als «öffentlich» betrachtet werden) und der Bereitstellung finanzieller Hilfe* durch
 eine Gemeinde für eine andere Gemeinde oder ein anderes Organ auf der anderen
-Seite der Grenze. Die Gewährung derartiger Leistungen43 öffentlicher Art bringt
-generell besondere Haftungen und Risiken mit sich und erfordert daher die Aufnahme von Zusatzbestimmungen in den Vertrag, die über die für den privatrechtlichen
-Vertrag vorgesehenen hinausgehen.
+Seite der Grenze. Die Gewährung derartiger Leistungen44 öffentlicher Art bringt
+generell besondere Haftungen und Risiken mit sich und erfordert daher die Aufnahme von Zusatzbestimmungen in den Vertrag, die über die für den privatrechtlichen Vertrag vorgesehenen hinausgehen.
 «Grenzüberschreitende» Verträge dieser Art sind nicht zwangsläufig in allen Staaten
 vorgesehen, und daher müssen eine derartige Möglichkeit und die Festlegung der
 Bedingungen für ihre Anwendung oft zunächst in einer zwischenstaatlichen Vereinbarung geregelt werden (siehe Mustervereinbarung 1.4).
@@ -1529,28 +1572,31 @@ Organs von der Art eines «interkommunalen grenzüberschreitenden Verbands»
 (siehe 2.6) überflüssig machen, der andere juristische Probleme aufwirft.
 
 Vorzusehende vertragliche Bestimmungen
-40
+Wenn der Vertrag die Errichtung oder Verwaltung des öffentlichen Vermögens,
+einer öffentlichen Einrichtung oder einer öffentlichen Anlage einer örtlichen Körperschaft in mindestens einem der Staaten berührt, müssen nach Massgabe der in
+
 41
 42
+43
 *
 
-43
+44
+
+32
 
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 Für die Schweiz: Dienstleistungen
 Diese Möglichkeit könnte für die Körperschaften in Grenzgebieten insbesondere auf dem
-Gebiet der Umweltverschmutzung von Nutzen sein: Eine Körperschaft könnte einer anderen finanzielle Hilfe anbieten, damit die letztere bestimmte Arbeiten durchführt, die in ihre Zuständigkeit fallen, aber für die erstere von Interesse sind.
+Gebiet der Umweltverschmutzung von Nutzen sein: Eine Körperschaft könnte einer
+anderen finanzielle Hilfe anbieten, damit die letztere bestimmte Arbeiten durchführt,
+die in ihre Zuständigkeit fallen, aber für die erstere von Interesse sind.
 Für die Schweiz: Dienstleistungen
 
-31
+Europäisches Rahmenübereinkommen
 
 0.131.1
 
-Grenzüberschreitende Zusammenarbeit
-
-Wenn der Vertrag die Errichtung oder Verwaltung des öffentlichen Vermögens,
-einer öffentlichen Einrichtung oder einer öffentlichen Anlage einer örtlichen Körperschaft in mindestens einem der Staaten berührt, müssen nach Massgabe der in
 dem oder den betreffenden Staaten geltenden Vorschriften vertragliche Garantien
 vorgesehen werden.
 Ausserdem wird in dem Vertrag, soweit notwendig, auf folgende besonderen Bedingungen Bezug genommen:
@@ -1572,7 +1618,8 @@ die Ausschreibungsbedingungen des Unternehmens oder des Betriebs,
 4.
 
 die Verfahren zur Anpassung des Vertrags während der Ausführung an die
-Erfordernisse des öffentlichen Interesses und den sich daraus ergebenden finanziellen Ausgleich,
+Erfordernisse des öffentlichen Interesses und den sich daraus ergebenden
+finanziellen Ausgleich,
 
 5.
 
@@ -1597,17 +1644,16 @@ Die Gründung und die Arbeitsweise dieser Vereinigung oder dieses Verbands häng
 etwaigen Richtlinien in einer vorherigen zwischenstaatlichen Vereinbarung zur
 Genehmigung dieser Form der Zusammenarbeit (siehe Muster 1.5) ab.
 Nachstehend sind die Bestimmungen aufgeführt, die in der Satzung festgelegt werden sollten, soweit das geltende Recht sie nicht vorsieht.
-
-32
-
-Europäisches Rahmenübereinkommen
-
-0.131.1
-
 Die Satzung bestimmt insbesondere
 1.
 
 die Gründungsmitglieder der Vereinigung und die Bedingungen für den Beitritt neuer Mitglieder,
+
+33
+
+0.131.1
+
+Grenzüberschreitende Zusammenarbeit
 
 2.
 
@@ -1629,11 +1675,13 @@ den Umfang und die Grenzen der Verpflichtungen der Mitglieder,
 
 6.
 
-die Methode der Ernennung und der Abberufung der Verwalter oder Geschäftsführer der Vereinigung sowie ihre Befugnisse,
+die Methode der Ernennung und der Abberufung der Verwalter oder
+Geschäftsführer der Vereinigung sowie ihre Befugnisse,
 
 7.
 
-die Beziehungen der Vereinigung zu ihren Mitgliedern, Dritten und den übergeordneten Behörden, insbesondere in Bezug auf die Mitteilung der
+die Beziehungen der Vereinigung zu ihren Mitgliedern, Dritten und den
+übergeordneten Behörden, insbesondere in Bezug auf die Mitteilung der
 Haushalte, Bilanzen und Abrechnungen,
 
 8.
@@ -1648,10 +1696,4 @@ die Bedingungen für die Satzungsänderung und die Auflösung der Vereinigung,
 10. die Vorschriften für das Personalwesen,
 11. die Vorschriften in Bezug auf die Sprache.
 
-33
-
-0.131.1
-
 34
-
-Grenzüberschreitende Zusammenarbeit
