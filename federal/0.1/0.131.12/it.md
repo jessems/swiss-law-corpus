@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protocollo n. 2 del 5 maggio 1998 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali relativo alla cooperazione interterritoriale"
 lang: "it"
-version: "2006-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20060130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20060130-it-pdf-a.pdf"
+version: "2009-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20090310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20090310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,16 +22,14 @@ Approvato dall’Assemblea federale il 4 ottobre 20022
 Strumento di ratifica depositato dalla Svizzera il 26 febbraio 2003
 Entrato in vigore per la Svizzera il 27 maggio 2003
 
-(Stato 11 aprile 2006)
+(Stato 10 marzo 2009)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa firmatari del presente Protocollo n. 2 alla
 Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o
 autorità territoriali3,
-considerata la conclusione, il 9 novembre 19954, del Protocollo aggiuntivo alla
-Convenzione-quadro relativo agli effetti giuridici degli atti posti in essere
-nell’ambito della cooperazione transfrontaliera e allo statuto giuridico degli organismi di cooperazione eventualmente creati mediante accordi di cooperazione
-transfrontaliera;
+considerata la conclusione, il 9 novembre 19954, del Protocollo aggiuntivo alla Convenzione-quadro relativo agli effetti giuridici degli atti posti in essere nell’ambito
+della cooperazione transfrontaliera e allo statuto giuridico degli organismi di cooperazione eventualmente creati mediante accordi di cooperazione transfrontaliera;
 considerato che per un più efficace adempimento delle proprie funzioni, le collettività o autorità territoriali collaborano sempre più non solo con le collettività confinanti di altri Stati (cooperazione transfrontaliera), ma anche con le collettività estere
 non limitrofe che presentino una comunanza di interessi (cooperazione interterritoriale) e ciò non solo nell’ambito di organismi di cooperazione transfrontaliera e di
 associazioni di collettività o autorità territoriali, ma anche sul piano bilaterale;
@@ -62,8 +60,8 @@ Cooperazione transfrontaliera
 
 Art. 1
 Ai sensi del presente Protocollo, per «cooperazione interterritoriale» si intende qualsiasi concertazione volta ad instaurare rapporti tra collettività o autorità territoriali di
-due o più Parti contraenti, diversi da quelli di cooperazione transfrontaliera fra
-collettività confinanti, compresa la conclusione di accordi con le collettività o autorità territoriali di altri Stati.
+due o più Parti contraenti, diversi da quelli di cooperazione transfrontaliera fra collettività confinanti, compresa la conclusione di accordi con le collettività o autorità
+territoriali di altri Stati.
 Art. 2
 (1) Ogni Parte contraente riconosce e rispetta il diritto delle collettività o autorità
 territoriali sottoposte alla propria giurisdizione ed indicate negli articoli 1 e 2 della
@@ -78,8 +76,7 @@ responsabilità delle collettività o autorità territoriali che lo hanno conclu
 Art. 3
 Le Parti contraenti del presente Protocollo applicano mutatis mutandis la Convenzione-quadro alla cooperazione interterritoriale.
 Art. 4
-Le Parti contraenti del presente Protocollo che sono anche Parti contraenti del
-Protocollo aggiuntivo alla Convenzione-quadro (in appresso denominato «Protocollo
+Le Parti contraenti del presente Protocollo che sono anche Parti contraenti del Protocollo aggiuntivo alla Convenzione-quadro (in appresso denominato «Protocollo
 aggiuntivo») applicano mutatis mutandis detto Protocollo alla cooperazione interterritoriale.
 Art. 5
 Ai sensi del presente Protocollo, l’espressione «mutatis mutandis» sta ad indicare
@@ -88,13 +85,12 @@ transfrontaliera» deve intendersi come «cooperazione interterritoriale» e che
 diversamente disposto dal presente Protocollo.
 Art. 6
 (1) Ogni Parte contraente della Convenzione-quadro e del Protocollo aggiuntivo
-indica, al momento della firma del presente Protocollo o del deposito dello
-strumento di ratifica, di accettazione o di approvazione, se intende applicare, conformemente a quanto previsto dall’articolo 4 del presente Protocollo, le disposizioni
+indica, al momento della firma del presente Protocollo o del deposito dello strumento di ratifica, di accettazione o di approvazione, se intende applicare, conformemente a quanto previsto dall’articolo 4 del presente Protocollo, le disposizioni
 degli articoli 4 e 5 del Protocollo aggiuntivo o di uno solo di essi.
 
 2
 
-Collettività o autorità territoriali – Prot. agg. n. 2
+Collettività o autorità territoriali. Prot. agg. n. 2
 
 0.131.12
 
@@ -140,8 +136,7 @@ del Segretario Generale del Consiglio d’Europa.
 Cooperazione transfrontaliera
 
 Art. 12
-Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
-Consiglio d’Europa ed ad ogni Stato che avrà aderito al presente Protocollo:
+Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio d’Europa ed ad ogni Stato che avrà aderito al presente Protocollo:
 a)
 
 ogni dichiarazione notificata da una Parte contraente conformemente all’articolo 6;
@@ -163,8 +158,7 @@ e)
 
 ogni altro atto, notifica o comunicazione concernente il presente Protocollo.
 
-In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il
-presente Protocollo.
+In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il presente Protocollo.
 Fatto a Strasburgo, il 5 maggio 1998, in francese e in inglese, entrambi i testi facenti
 ugualmente fede, in un unico esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmetterà copia
 certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa e ad ogni
@@ -175,56 +169,77 @@ Stato invitato ad aderire al presente Protocollo.
 
 0.131.12
 
-Collettività o autorità territoriali – Prot. agg. n. 2
+Collettività o autorità territoriali. Prot. agg. n. 2
 
-Campo di applicazione il 30 gennaio 20065
+Campo d'applicazione il 22 maggio 20095
 Stati partecipanti
 
 Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
-Albaniaa
+Albania a
 Armeniaa
+Austriab
 Azerbaigianb
+Bosnia e Erzegovinaa
 Bulgariab
-Germaniab
-Lituaniaa
+Franciab
+Germania b
+Lituania a
 Lussemburgoa
-Moldova
-Paesi Bassic
-Slovacchiab
+Moldovab
+Monacob
+Paesi Bassi c
+Russiaa
+Slovacchia b
 Sloveniaa
-Sveziab
-Svizzerab
+Svezia b
+Svizzera b
 Ucrainaa
 
 11 dicembre
 31 ottobre
+22 settembre
 30 marzo
+7 ottobre
 30 giugno
+7 maggio
 2 ottobre
 26 novembre
 2 luglio
 27 giugno
+18 settembre
 11 agosto
+27 novembre
 31 ottobre
 17 settembre
 5 maggio
 26 febbraio
 4 novembre
 
+a
+b
+c
+
+5
+
 Entrata in vigore
 
 2001
 2003
+2006
 2004
+2008
 2005
+2007
 2001 F
 2002
 1999
 2001 F
+2007
 1999
+2008
 2000
 2003
 1998 F
@@ -233,13 +248,18 @@ Entrata in vigore
 
 12 marzo
 1° febbraio
+23 dicembre
 1° luglio
+8 gennaio
 1° ottobre
+8 agosto
 3 gennaio
 27 febbraio
 1° febbraio
 28 settembre
+19 dicembre
 1° febbraio
+28 febbraio
 1° febbraio
 18 dicembre
 1° febbraio
@@ -248,31 +268,32 @@ Entrata in vigore
 
 2002
 2004
+2006
 2004
+2009
 2005
+2007
 2002
 2003
 2001
 2001
+2007
 2001
+2009
 2001
 2003
 2001
 2003
 2005
 
-a
+Conformemente all’art. 6 par. 1 del Pr. n. 2, tale Parte contraente ha dichiarato che
+applicherà le disposizioni degli art. 4 e 5 del Prot. aggiuntivo.
+Conformemente all’art. 6 par. 1 del Prot. n. 2, tale Parte contraente ha dichiarato che
+applicherà soltanto le disposizioni dell’art. 4 del Prot.
+Il Prot. n. 2 si applica al Regno in Europa.
 
-Conformemente all’art. 6 par. 1 del Protocollo n. 2, questa Parte contraente ha dichiarato
-che applicherà le disposizioni degli art. 4 e 5.
-b Conformemente all’art. 6 par. 1 del Protocollo n. 2, questa Parte contraente ha dichiarato
-che applicherà le sole disposizioni dell’art. 4.
-c Il Protocollo n. 2 si applica al Regno in Europa.
-
-5
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 

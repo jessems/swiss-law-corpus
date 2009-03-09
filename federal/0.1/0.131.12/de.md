@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protokoll Nr. 2 vom 5. Mai 1998 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder Behörden betreffend die interterritoriale Zusammenarbeit"
 lang: "de"
-version: "2006-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20060130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20060130-de-pdf-a.pdf"
+version: "2009-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20090310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20090310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Februar 2003
 In Kraft getreten für die Schweiz am 27. Mai 2003
 
-(Stand am 11. April 2006)
+(Stand am 10. März 2009)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Protokoll Nr. 2 zum Europäischen
@@ -35,8 +35,7 @@ Vereinbarungen über grenzüberschreitende Zusammenarbeit eingesetzt wurden;
 in der Erwägung, dass die Gebietskörperschaften oder Behörden für die wirksame
 Erfüllung ihrer Aufgaben in immer stärkerem Masse nicht nur mit den benachbarten
 Gebietskörperschaften anderer Staaten zusammenarbeiten (grenzüberschreitende
-Zusammenarbeit), sondern auch mit nichtbenachbarten ausländischen Gebietskörperschaften, mit denen sie gemeinsame Interessen haben (interterritoriale
-Zusammenarbeit), und dies nicht nur im Rahmen von Einrichtungen für die grenzüberschreitende Zusammenarbeit und von Vereinigungen von Gebietskörperschaften
+Zusammenarbeit), sondern auch mit nichtbenachbarten ausländischen Gebietskörperschaften, mit denen sie gemeinsame Interessen haben (interterritoriale Zusammenarbeit), und dies nicht nur im Rahmen von Einrichtungen für die grenzüberschreitende Zusammenarbeit und von Vereinigungen von Gebietskörperschaften
 oder Behörden, sondern auch auf zweiseitiger Ebene;
 eingedenk der Wiener Erklärung von 1993, in der die Staats- und Regierungschefs
 der Mitgliedstaaten die Rolle des Europarats bei der Schaffung eines Europas anerkennen, in dem durch die grenzüberschreitende Zusammenarbeit der Gebietskörperschaften oder Behörden Toleranz und Wohlstand herrschen;
@@ -64,9 +63,8 @@ in dem Wunsch, der interterritorialen Zusammenarbeit einen rechtlichen Rahmen
 auf internationaler Ebene zu verschaffen,
 sind wie folgt übereingekommen:
 Art. 1
-Im Sinne dieses Protokolls bedeutet «interterritoriale Zusammenarbeit» jede
-Abstimmung mit dem Ziel, andere Beziehungen zwischen Gebietskörperschaften
-oder Behörden von zwei oder mehr Vertragsparteien herzustellen als die grenzüberschreitende Zusammenarbeit von benachbarten Gebietskörperschaften, einschliesslich des Abschlusses von Vereinbarungen über die Zusammenarbeit mit
+Im Sinne dieses Protokolls bedeutet «interterritoriale Zusammenarbeit» jede Abstimmung mit dem Ziel, andere Beziehungen zwischen Gebietskörperschaften oder
+Behörden von zwei oder mehr Vertragsparteien herzustellen als die grenzüberschreitende Zusammenarbeit von benachbarten Gebietskörperschaften, einschliesslich des Abschlusses von Vereinbarungen über die Zusammenarbeit mit
 Gebietskörperschaften oder Behörden anderer Staaten.
 Art. 2
 (1) Jede Vertragspartei anerkennt das Recht der ihrer Zuständigkeit unterstehenden,
@@ -78,8 +76,7 @@ Recht.
 Art. 3
 Die Vertragsparteien dieses Protokolls wenden das Rahmenübereinkommen sinngemäss auf die interterritoriale Zusammenarbeit an.
 Art. 4
-Die Vertragsparteien dieses Protokolls, die auch Vertragsparteien des Zusatzprotokolls zum Rahmenübereinkommen (im Folgenden als «Zusatzprotokoll»
-bezeichnet) sind, wenden das genannte Protokoll sinngemäss auf die interterritoriale
+Die Vertragsparteien dieses Protokolls, die auch Vertragsparteien des Zusatzprotokolls zum Rahmenübereinkommen (im Folgenden als «Zusatzprotokoll» bezeichnet) sind, wenden das genannte Protokoll sinngemäss auf die interterritoriale
 Zusammenarbeit an.
 Art. 5
 Im Sinne dieses Protokolls bedeutet «sinngemäss», dass der Begriff «grenzüberschreitende Zusammenarbeit» im Rahmenübereinkommen und im Zusatzprotokoll
@@ -87,7 +84,7 @@ durch den Begriff «interterritoriale Zusammenarbeit» zu ersetzen ist und dass 
 
 2
 
-Gebietskörperschaften - Prot. Nr. 2
+Gebietskörperschaften – Prot. Nr. 2
 
 0.131.12
 
@@ -154,13 +151,12 @@ jede Unterzeichnung dieses Protokolls;
 
 c)
 
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde;
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 
 d)
 
-jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach den Artikeln 9
-und 10;
+jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach den Artikeln 9 und
+10;
 
 e)
 
@@ -178,9 +174,9 @@ eingeladenen Staaten beglaubigte Abschriften.
 
 0.131.12
 
-Gebietskörperschaften - Prot. Nr. 2
+Gebietskörperschaften – Prot. Nr. 2
 
-Geltungsbereich am 30. Januar 20065
+Geltungsbereich am 10. März 20095
 Vertragsstaaten
 
 Ratifikation
@@ -192,12 +188,17 @@ Inkrafttreten
 Albaniena
 Armeniena
 Aserbaidschanb
+Bosnien und Herzegowinaa
 Bulgarienb
 Deutschlandb
+Frankreichb
 Litauena
 Luxemburga
 Moldau
+Monacob
 Niederlandec
+Österreichb
+Russlanda
 Schwedenb
 Schweizb
 Slowakeib
@@ -209,17 +210,24 @@ Ukrainea
 2003
 30. März
 2004
+7. Oktober
+2008
 30. Juni
 2005
 2. Oktober
 2001 U
+7. Mai
+2007
 26. November 2002
 2. Juli
 1999
 27. Juni
 2001 U
+18. September 2007
 11. August
 1999
+22. September 2006
+27. November 2008
 5. Mai
 1998 U
 26. Februar
@@ -235,17 +243,25 @@ Ukrainea
 2004
 1. Juli
 2004
+8. Januar
+2009
 1. Oktober
 2005
 3. Januar
 2002
+8. August
+2007
 27. Februar
 2003
 1. Februar
 2001
 28. September 2001
+19. Dezember 2007
 1. Februar
 2001
+23. Dezember 2006
+28. Februar
+2009
 1. Februar
 2001
 27. Mai
