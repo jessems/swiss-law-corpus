@@ -4,8 +4,8 @@ sr: "0.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/96"
 title: "Protocole n<sup>o</sup> 2 du 5 mai 1998 à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales relatif à la coopération interterritoriale"
 lang: "fr"
-version: "2006-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20060130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20060130-fr-pdf-a.pdf"
+version: "2009-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/96/20090310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-96-20090310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Texte original
 
 0.131.12
 
-Protocole No 2
+Protocole no 2
 à la Convention-cadre européenne sur la coopération
 transfrontalière des collectivités ou autorités territoriales
 relatif à la coopération interterritoriale
@@ -22,7 +22,9 @@ Approuvé par l’Assemblée fédérale le 4 octobre 20021
 Instrument de ratification déposé par la Suisse le 26 février 2003
 Entré en vigueur pour la Suisse le 27 mai 2003
 
-(Etat le 11 avril 2006)
+(Etat le 10
+
+mars 2009)
 
 Préambule
 Les Etats membres du Conseil de l’Europe signataires du présent Protocole no 2 à la
@@ -42,7 +44,8 @@ gouvernement des Etats membres reconnaissent le rôle du Conseil de l’Europe d
 la création d’une Europe tolérante et prospère par le biais de la coopération transfrontalière des collectivités ou autorités territoriales;
 relevant que dans le domaine de la coopération interterritoriale il n’existe pas
 d’instrument comparable à la Convention-cadre;
-souhaitant donner à la coopération interterritoriale un cadre juridique sur le plan international,
+souhaitant donner à la coopération interterritoriale un cadre juridique sur le plan
+international,
 sont convenus des dispositions suivantes:
 
 RO 2004 833; FF 2002 2937
@@ -75,7 +78,8 @@ Art. 3
 Les Parties contractantes au présent Protocole appliquent, mutatis mutandis, la
 Convention-cadre à la coopération interterritoriale.
 Art. 4
-Les Parties contractantes au présent Protocole qui sont également Parties contractantes au Protocole additionnel à la Convention-cadre (ci-après dénommé «le Protocole additionnel») appliquent, mutatis mutandis, ledit Protocole à la coopération interterritoriale.
+Les Parties contractantes au présent Protocole qui sont également Parties contractantes au Protocole additionnel à la Convention-cadre (ci-après dénommé «le Protocole additionnel») appliquent, mutatis mutandis, ledit Protocole à la coopération
+interterritoriale.
 Art. 5
 Au sens du présent Protocole, l’expression «mutatis mutandis» signifie que dans la
 Convention-cadre et le Protocole additionnel le terme «coopération transfrontalière»
@@ -89,7 +93,7 @@ Protocole additionnel ou d’un seul de ces articles.
 
 2
 
-des collectivités ou autorités territoriales - Prot. N°2
+des collectivités ou autorités territoriales - Prot. n°2
 
 0.131.12
 
@@ -109,7 +113,8 @@ de ratification, d’acceptation ou d’approbation.
 
 (2) Un Etat membre du Conseil de l’Europe ne peut signer le présent Protocole sans
 réserve de ratification, d’acceptation ou d’approbation, ou déposer un instrument de
-ratification, d’acceptation ou d’approbation, s’il n’a pas déjà déposé ou s’il ne dépose pas simultanément un instrument de ratification, d’acceptation ou d’approbation de la Convention-cadre.
+ratification, d’acceptation ou d’approbation, s’il n’a pas déjà déposé ou s’il ne
+dépose pas simultanément un instrument de ratification, d’acceptation ou d’approbation de la Convention-cadre.
 (3) Les instruments de ratification, d’acceptation ou d’approbation seront déposés
 près le Secrétaire Général du Conseil de l’Europe.
 Art. 9
@@ -117,9 +122,11 @@ Art. 9
 Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés
 par le Protocole, conformément aux dispositions de l’art. 8.
 (2) Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
-par le présent Protocole, celui-ci entrera en vigueur trois mois après la date de la signature ou du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
+par le présent Protocole, celui-ci entrera en vigueur trois mois après la date de la
+signature ou du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 Art. 10
-(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la Convention-cadre pourra adhérer également au présent Protocole.
+(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la
+Convention-cadre pourra adhérer également au présent Protocole.
 (2) L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
 l’Europe, d’un instrument d’adhésion qui prendra effet trois mois après la date de
 son dépôt.
@@ -127,7 +134,6 @@ Art. 11
 (1) Toute Partie contractante peut, à tout moment, dénoncer le présent Protocole en
 adressant une notification au Secrétaire Général du Conseil de l’Europe.
 (2) La dénonciation prendra effet six mois après la date de réception de la notification par le Secrétaire Général du Conseil de l’Europe.
-
 3
 
 0.131.12
@@ -135,7 +141,8 @@ adressant une notification au Secrétaire Général du Conseil de l’Europe.
 Coopération transfrontalière
 
 Art. 12
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe et à tout Etat ayant adhéré au présent Protocole:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil de l’Europe et à tout Etat ayant adhéré au présent Protocole:
 a)
 
 toutes déclarations notifiées par une Partie contractante conformément à
@@ -171,9 +178,9 @@ invité à adhérer au présent Protocole.
 
 0.131.12
 
-des collectivités ou autorités territoriales - Prot. N°2
+des collectivités ou autorités territoriales - Prot. n°2
 
-Champ d'application le 30 janvier 20064
+Champ d’application le 10 mars 20094
 Etats parties
 
 Ratification
@@ -183,30 +190,40 @@ réserve de ratification
 
 Entrée en vigueur
 
-Albanie a
-Allemagne b
-Arménie a
-Azerbaïdjan b
-Bulgarie b
-Lituanie a
-Luxembourg a
+Albaniea
+Allemagneb
+Arméniea
+Autricheb
+Azerbaïdjanb
+Bosnie et Herzégovinea
+Bulgarieb
+Franceb
+Lituaniea
+Luxembourga
 Moldova
-Pays-Bas c
-Slovaquie b
-Slovénie a
-Suède b
-Suisse b
-Ukraine a
+Monacob
+Pays-Basc
+Russiea
+Slovaquieb
+Slovéniea
+Suèdeb
+Suisseb
+Ukrainea
 
 11 décembre
 2 octobre
 31 octobre
+22 septembre
 30 mars
+7 octobre
 30 juin
+7 mai
 26 novembre
 2 juillet
 27 juin
+18 septembre
 11 août
+27 novembre
 31 octobre
 17 septembre
 5 mai
@@ -216,27 +233,43 @@ Ukraine a
 12 mars
 3 janvier
 1er février
+23 décembre
 1er juillet
+8 janvier
 1er octobre
+8 août
 27 février
 1er février
 28 septembre
+19 décembre
 1er février
+28 février
 1er février
 18 décembre
 1er février
 27 mai
 5 février
 
+a
+b
+c
+
+4
+
 2001
 2001 Si
 2003
+2006
 2004
+2008
 2005
+2007
 2002
 1999
 2001 Si
+2007
 1999
+2008
 2000
 2003
 1998 Si
@@ -246,31 +279,31 @@ Ukraine a
 2002
 2002
 2004
+2006
 2004
+2009
 2005
+2007
 2003
 2001
 2001
+2007
 2001
+2009
 2001
 2003
 2001
 2003
 2005
 
-a
-
-Conformément à l’art. 6, par. 1, du Protocole n° 2, cette Partie contractante a déclaré qu’elle
-appliquera les dispositions des art. 4 et 5.
-Conformément à l’art. 6, par. 1, du Protocole n° 2, cette Partie contractante a déclaré qu’elle
-appliquera les seules dispositions de l’art. 4.
-c Le Protocole n° 2 s'applique au Royaume en Europe.
-b
-
-4
+Conformément à l’art. 6, par. 1, du Protocole no 2, cette Partie contractante a déclaré
+qu’elle appliquera les dispositions des art. 4 et 5.
+Conformément à l’art. 6, par. 1, du Protocole no 2, cette Partie contractante a déclaré
+qu’elle appliquera les seules dispositions de l’art. 4.
+Le Protocole no 2 s’applique au Royaume en Europe.
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 5
 
