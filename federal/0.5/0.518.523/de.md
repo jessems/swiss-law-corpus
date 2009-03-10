@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2007-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20071218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20071218-de-pdf-a.pdf"
+version: "2009-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,15 +22,14 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 28. Mai 2008)
+(Stand am 29. Juli 2009)
 
 Präambel
 Die Hohen Vertragsparteien,
 (PP1) in Bekräftigung der Bestimmungen der Genfer Abkommen vom 12. August
 19493 (insbesondere der Artikel 26, 38, 42 und 44 des I. Genfer Abkommens4) und,
-soweit anwendbar, ihrer Zusatzprotokolle vom 8. Juni 1977 5 (insbesondere der
-Artikel 18 und 38 des Zusatzprotokolls I6 und des Artikels 12 des Zusatzprotokolls
-II7), welche die Verwendung der Schutzzeichen betreffen,
+soweit anwendbar, ihrer Zusatzprotokolle vom 8. Juni 19775 (insbesondere der Artikel 18 und 38 des Zusatzprotokolls I6 und des Artikels 12 des Zusatzprotokolls II7),
+welche die Verwendung der Schutzzeichen betreffen,
 (PP2) in dem Wunsch, die genannten Bestimmungen zu ergänzen, um ihren schützenden Wert und ihren universellen Charakter zu stärken,
 (PP3) in Anbetracht dessen, dass dieses Protokoll das anerkannte Recht der Hohen
 Vertragsparteien nicht berührt, die Zeichen weiter zu verwenden, die sie in Übereinstimmung mit ihren Verpflichtungen aus den Genfer Abkommen und, soweit anwendbar, aus deren Zusatzprotokollen bereits verwenden,
@@ -116,7 +115,8 @@ Verwendung des Zeichens des III. Protokolls
 zum Zweck der Bezeichnung
 
 1. Die nationalen Gesellschaften der Hohen Vertragsparteien, die sich für die Verwendung des Zeichens des III. Protokolls entscheiden, können bei der Verwendung
-dieses Zeichens in Übereinstimmung mit den einschlägigen innerstaatlichen Rechtsvorschriften zum Zweck der Bezeichnung Folgendes in das Zeichen einfügen:
+dieses Zeichens in Übereinstimmung mit den einschlägigen innerstaatlichen
+Rechtsvorschriften zum Zweck der Bezeichnung Folgendes in das Zeichen einfügen:
 a)
 
 ein durch die Genfer Abkommen anerkanntes Schutzzeichen oder eine
@@ -187,7 +187,7 @@ Die Hohen Vertragsparteien verpflichten sich, in Friedenszeiten wie in Zeiten ei
 bewaffneten Konflikts dieses Protokoll in ihren Ländern so weit wie möglich zu
 verbreiten, insbesondere sein Studium in ihre militärischen Ausbildungsprogramme
 aufzunehmen und die Zivilbevölkerung zu seinem Studium anzuregen, so dass diese
-Übereinkunft den Streitkräften und der Zivilbevölkerung bekannt werden.
+Übereinkunft den Streitkräften und der Zivilbevölkerung bekannt wird.
 Art. 8
 
 Unterzeichnung
@@ -336,52 +336,78 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 28. Mai 20089
+Geltungsbereich am 29. Juli 20099
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Albanien
 Belize
 Bulgarien
+Costa Rica
 Dänemark
 El Salvador
+Estland
+Fidschi
+Finnland
 Georgien
+Guatemala
 Honduras
 Island
 Israel*
+Italien
 Kanada*
 Kroatien
 Lettland
 Liechtenstein
 Litauen
+Mazedonien
+Mexiko
+Moldau*
 Monaco
 Niederlandea
 Niederländische Antillen
 Arubab
 Norwegen
+Paraguay
 Philippinen
 San Marino
 Schweiz
+Singapur
 Slowakei
+Slowenien
 Tschechische Republik
+Uganda
 Ungarn
-Vereinigte Staaten
-Zypern
 
+6. Februar
+2008 B
 3. April
 2007 B
 13. September 2006
+30. Juni
+2008
 25. Mai
 2007
 12. September 2007
+28. Februar
+2008
+30. Juli
+2008 B
+14. Januar
+2009
 19. März
 2007
+14. März
+2008
 8. Dezember 2006
 4. August
 2006
 22. November 2007
+29. Januar
+2009
 26. November 2007
 13. Juni
 2007
@@ -390,6 +416,12 @@ Zypern
 24. August
 2006
 28. November 2007
+14. Oktober
+2008
+7. Juli
+2008
+19. August
+2008
 12. März
 2007
 13. Dezember 2006
@@ -397,35 +429,52 @@ Zypern
 13. Dezember 2006
 13. Juni
 2006
+13. Oktober
+2008
 22. August
 2006
 22. Juni
 2007
 14. Juli
 2006
+7. Juli
+2008
 30. Mai
 2007
+10. März
+2008
 23. Mai
 2007
+21. Mai
+2008 B
 15. November 2006
-8. März
-2007
-27. November 2007
 
+6. August
+2008
 3. Oktober
 2007
 13. März
 2007
+30. Dezember 2008
 25. November 2007
 12. März
 2008
+28. August
+2008
+30. Januar
+2009
+14. Juli
+2009
 19. September 2007
+14. September 2008
 8. Juni
 2007
 4. Februar
 2007
 22. Mai
 2008
+29. Juli
+2009
 26. Mai
 2008
 13. Dezember 2007
@@ -435,6 +484,12 @@ Zypern
 2007
 28. Mai
 2008
+14. April
+2009
+7. Januar
+2009
+19. Februar
+2009
 12. September 2007
 13. Juni
 2007
@@ -444,15 +499,46 @@ Zypern
 2007
 14. Januar
 2007
+13. April
+2009
 22. Februar
 2007
 22. Dezember 2007
 14. Januar
 2007
+7. Januar
+2009
 30. November 2007
+10. September 2008
 23. November 2007
+21. November 2008
 15. Mai
 2007
+
+9
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internet-Seite des
+EDA (www.eda.admin.ch/depositar).
+
+0.518.523
+
+Annahme eines zusätzlichen Schutzzeichens - Prot. III
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Vereinigte Staaten
+Zypern
+
+8. März
+2007
+27. November 2007
+
 8. September 2007
 27. Mai
 2008
@@ -461,10 +547,6 @@ Zypern
 
 a
 b
-
-9
-
-8
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
@@ -475,5 +557,10 @@ Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Anti
 innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internet-Seite des
-EDA (www.eda.admin.ch/depositar).
+9
+
+0.518.523
+
+10
+
+Schutz der Kriegsopfer

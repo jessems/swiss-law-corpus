@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2007-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20071218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20071218-fr-pdf-a.pdf"
+version: "2009-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 28 mai 2008)
+(Etat le 29 juillet 2009)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -294,7 +294,8 @@ Art. 16
 Enregistrement
 
 1. Après son entrée en vigueur, le présent Protocole sera transmis par le dépositaire
-au Secrétariat des Nations Unies aux fins d’enregistrement et de publication, conformément à l’art. 102 de la Charte des Nations Unies7.
+au Secrétariat des Nations Unies aux fins d’enregistrement et de publication,
+conformément à l’art. 102 de la Charte des Nations Unies7.
 2. Le dépositaire informera également le Secrétariat des Nations Unies de toutes les
 ratifications, adhésions et dénonciations qu’il pourra recevoir au sujet du présent
 Protocole.
@@ -314,9 +315,10 @@ Genève.
 
 RS 0.120
 
+0.518.523
+
 Adoption d'un signe distinctif additionnel - prot. III
 
-0.518.523
 Annexe
 
 Emblème du troisième Protocole
@@ -331,69 +333,149 @@ Usage indicatif de l’emblème du troisième Protocole
 
 Incorporation selon l’art. 3
 
+Champ d’application le 29 juillet 20098
+Etats parties
+
+Ratification
+
+Albanie
+Belize
+Bulgarie
+Canada*
+Chypre
+Costa Rica
+Croatie
+Danemark
+El Salvador
+Estonie
+Etats-Unis
+Fidji
+
+6 février
+3 avril
+13 septembre
+26 novembre
+27 novembre
+30 juin
+13 juin
+25 mai
+12 septembre
+28 février
+8 mars
+30 juillet
+
+8
+
+Entrée en vigueur
+
+2008 A
+2007 A
+2006
+2007
+2007
+2008
+2007
+2007
+2007
+2008
+2007
+2008 A
+
+6 août
+3 octobre
+13 mars
+26 mai
+27 mai
+30 décembre
+13 décembre
+25 novembre
+12 mars
+28 août
+8 septembre
+30 janvier
+
+2008
+2007
+2007
+2008
+2008
+2008
+2007
+2007
+2008
+2008
+2007
+2009
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 7
 
 0.518.523
 
 Protection des victimes de la guerre
 
-Champ d’application le 28 mai 20088
 Etats parties
 
 Ratification
 
-Belize
-Bulgarie
-Canada*
-Chypre
-Croatie
-Danemark
-El Salvador
-Etats-Unis
+Finlande
 Géorgie
+Guatemala
 Honduras
 Hongrie
 Islande
 Israël*
+Italie
 Lettonie
 Liechtenstein
 Lituanie
+Macédoine
+Mexique
+Moldova*
 Monaco
 Norvège
+Ouganda
+Paraguay
 Pays-Basa
 Antilles-néerlandaises
 Arubab
 Philippines
 République tchèque
 Saint-Marin
+Singapour
 Slovaquie
+Slovénie
 Suisse
 
-3 avril
-13 septembre
-26 novembre
-27 novembre
-13 juin
-25 mai
-12 septembre
-8 mars
+14 janvier
 19 mars
+14 mars
 8 décembre
 15 novembre
 4 août
 22 novembre
+29 janvier
 2 avril
 24 août
 28 novembre
+14 octobre
+7 juillet
+19 août
 12 mars
 13 juin
+21 mai
+13 octobre
 13 décembre
 13 décembre
 13 décembre
 22 août
 23 mai
 22 juin
+7 juillet
 30 mai
+10 mars
 14 juillet
 
 *
@@ -403,89 +485,93 @@ b
 
 8
 
-8
-
 Entrée en vigueur
 
-2007 A
-2006
+2009
 2007
-2007
-2007
-2007
-2007
-2007
-2007
+2008
 2006
 2006
 2006
 2007
+2009
 2007
 2006
 2007
+2008
+2008
+2008
 2007
 2006
+2008 A
+2008
 2006
 2006
 2006
 2006
 2007
 2007
+2008
 2007
+2008
 2006
 
-3 octobre
-13 mars
-26 mai
-27 mai
-13 décembre
-25 novembre
-12 mars
-8 septembre
+14 juillet
 19 septembre
+14 septembre
 8 juin
 15 mai
 4 février
 22 mai
+29 juillet
 2 octobre
 24 février
 28 mai
+14 avril
+7 janvier
+19 février
 12 septembre
 14 janvier
+21 novembre
+13 avril
 13 juin
 13 juin
 13 juin
 22 février
 23 novembre
 22 décembre
+7 janvier
 30 novembre
+10 septembre
 14 janvier
 
-2007
-2007
-2008
-2008
-2007
+2009
 2007
 2008
 2007
 2007
 2007
+2008
+2009
 2007
 2007
 2008
+2009
+2009
+2009
 2007
 2007
 2008
+2009
 2007
 2007
 2007
 2007
 2007
 2007
+2009
 2007
-2007
-2007
+2008
 2007
 
 Réserves et déclarations.
@@ -497,6 +583,3 @@ Pour le Royaume en Europe.
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/depositaire).

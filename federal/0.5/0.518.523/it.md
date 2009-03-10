@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2007-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20071218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20071218-it-pdf-a.pdf"
+version: "2009-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 28 agosto 2008)
+(Stato 29 luglio 2009)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -108,7 +108,7 @@ rafforzare la loro protezione.
 
 2
 
-Adozione di un segno distintivo addizionale – Prot. III
+Adozione di un segno distintivo addizionale. Prot. III
 
 Art. 3
 
@@ -221,7 +221,7 @@ deposito ad opera di detta Parte dello strumento di ratifica o di adesione.
 
 4
 
-Adozione di un segno distintivo addizionale – Prot. III
+Adozione di un segno distintivo addizionale. Prot. III
 
 Art. 12
 
@@ -312,7 +312,7 @@ Ginevra.
 
 RS 0.120
 
-Adozione di un segno distintivo addizionale – Prot. III
+Adozione di un segno distintivo addizionale. Prot. III
 
 0.518.523
 Allegato
@@ -335,70 +335,89 @@ Incorporazione secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 28 agosto 20089
+Campo d’applicazione il 29 luglio 20099
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Belize
 Bulgaria
 Canada*
 Ceca, Repubblica
 Cipro
+Costa Rica
 Croazia
 Danimarca
 El Salvador
+Estonia
+Figi
 Filippine
+Finlandia
 Georgia
+Guatemala
 Honduras
 Islanda
 Israele*
+Italia
 Lettonia
 Liechtenstein
 Lituania
+Macedonia
+Messico
+Moldova*
 Monaco
 Norvegia
 Paesi Bassia
 Antille Olandesi
 Arubab
+Paraguay
 San Marino
+Singapore
 Slovacchia
+Slovenia
 Stati Uniti
 Svizzera
-Ungheria
 
+6 febbraio
 3 aprile
 13 settembre
 26 novembre
 23 maggio
 27 novembre
+30 giugno
 13 giugno
 25 maggio
 12 settembre
+28 febbraio
+30 luglio
 22 agosto
+14 gennaio
 19 marzo
+14 marzo
 8 dicembre
 4 agosto
 22 novembre
+29 gennaio
 2 aprile
 24 agosto
 28 novembre
+14 ottobre
+7 luglio
+19 agosto
 12 marzo
 13 giugno
 13 dicembre
 13 dicembre
 13 dicembre
+13 ottobre
 22 giugno
+7 luglio
 30 maggio
+10 marzo
 8 marzo
 14 luglio
-15 novembre
-
-*
-
-a
-b
 
 9
 
@@ -406,96 +425,171 @@ b
 
 Entrata in vigore
 
+2008 A
 2007 A
 2006
 2007
 2007
 2007
+2008
 2007
 2007
 2007
+2008
+2008 A
 2006
+2009
 2007
-2006
-2006
-2007
-2007
-2006
-2007
-2007
-2006
-2006
+2008
 2006
 2006
 2007
-2007
+2009
 2007
 2006
+2007
+2008
+2008
+2008
+2007
+2006
+2006
+2006
+2006
+2008
+2007
+2008
+2007
+2008
+2007
 2006
 
+6 agosto
 3 ottobre
 13 marzo
 26 maggio
 23 novembre
 27 maggio
+30 dicembre
 13 dicembre
 25 novembre
 12 marzo
+28 agosto
+30 gennaio
 22 febbraio
+14 luglio
 19 settembre
+14 settembre
 8 giugno
 4 febbraio
 22 maggio
+29 luglio
 2 ottobre
 24 febbraio
 28 maggio
+14 aprile
+7 gennaio
+19 febbraio
 12 settembre
 14 gennaio
 13 giugno
 13 giugno
 13 giugno
+13 aprile
 22 dicembre
+7 gennaio
 30 novembre
+10 settembre
 8 settembre
 14 gennaio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2008
+2007
+2007
+2008
+2007
+2008
+2008
+2007
+2007
+2008
+2008
+2009
+2007
+2009
+2007
+2008
+2007
+2007
+2008
+2009
+2007
+2007
+2008
+2009
+2009
+2009
+2007
+2007
+2007
+2007
+2007
+2009
+2007
+2009
+2007
+2008
+2007
+2007
+
+0.518.523
+
+Adozione di un segno distintivo addizionale. Prot. III
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uganda
+Ungheria
+
+21 maggio
+15 novembre
+
+*
+
+a
+b
+
+Entrata in vigore
+
+2008 A
+2006
+
+21 novembre
 15 maggio
 
-2007
-2007
 2008
-2007
-2008
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2008
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
 2007
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo può essere consultato sul sito Internet del depositario
-www.dfae.admin.ch/depositario oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo può essere consultato
+sul sito Internet del depositario www.dfae.admin.ch/depositario, oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 Per il Regno in Europa.
 Il 1° gen. 1986 l’Isola di Aruba, che faceva parte delle Antille Olandesi, ha ottenuto
 l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
 unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/depositario).
+9
+
+0.518.523
+
+10
+
+Protezione delle vittime della guerra
