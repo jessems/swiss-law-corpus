@@ -1,120 +1,117 @@
 ---
 jurisdiction: "ZH"
 number: "415.443"
-title: "Promotionsordnung der Veterinärmedizinischen Fakultät der Universität Zürich"
+title: "Promotionsreglement über die Erteilung der Doktorwürde (Doctor medicinae veterinariae) durch die Vetsuisse-Fakultät der Universitäten Bern und Zürich"
 lang: "de"
-version: "2003-01-01"
-source: "https://zh.odat.ch/cc/415.443-039.html"
+version: "2009-03-11"
+source: "https://zh.odat.ch/cc/415.443-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21848"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Promotionsordnung der Veterinärmedizinischen Fakultät der Universität Zürich
+Promotionsreglement über die Erteilung der Doktorwürde (Doctor medicinae veterinariae) durch die Vetsuisse-Fakultät der Universitäten Bern und Zürich
 
-(vom 25. November 2002)[^1]
+(vom 11. März 2009)[^1]
 
-###### § 1 Allgemeines
+Der Vetsuisse-Rat beschliesst[^2]:
 
-Die Veterinärmedizinische Fakultät der Universität Zürich verleiht gestützt auf das Universitätsgesetz[^2] den akademischen Grad einer Doktorin oder eines Doktors der Veterinärmedizin:
+###### § 1 Grundlagen
 
-- 1. auf Grund einer eingereichten Dissertation (Dr. med. vet.),
-- 2. ehrenhalber (Dr. h. c.) als Würdigung von Verdiensten um die Veterinärmedizin.
+Die Vetsuisse-Fakultät der Universitäten Bern und Zürich, in Folge als Vetsuisse-Fakultät bezeichnet, kann einer Antragstellerin oder einem Antragsteller nach Anfertigung einer Dissertationsschrift (in Folge als Dissertation bezeichnet) den Titel eines «Doctor medicinae veterinariae» (Dr. med. vet.) verleihen.
 
-# 1. Teil: Promotion auf Grund einer eingereichten Dissertation
+###### § 2 Dissertation und Betreuung
 
-###### § 2 Antrag auf Promotion nach Abschluss des Studiums
+<sup>1</sup> Als Dissertation gilt eine von der Doktorierenden oder vom Doktorierenden abgefasste wissenschaftliche Abhandlung.
 
-Der Antrag für den akademischen Grad einer Doktorin oder eines Doktors der Veterinärmedizin muss schriftlich bei der Dekanin oder beim Dekan der Fakultät eingereicht werden.
+<sup>2</sup> Jede Dissertation muss von einer Fachvertreterin oder einem Fachvertreter der Vetsuisse-Fakultät (Privatdozentin oder Privatdozent, Professorin oder Professor), in Folge als Referentin oder Referent bezeichnet, gegenüber der Vetsuisse-Fakultätsversammlung vertreten werden.
 
-Dem Antrag müssen folgende Unterlagen beigelegt werden:
+<sup>3</sup> Zwischen der oder dem Doktorierenden und der Referentin oder dem Referenten wird eine Doktorats-Vereinbarung über den Ablauf, die Ziele und die Rahmenbedingungen des Doktorats sowie Ansprechpartnerin oder Ansprechpartner (insbesondere für die fachliche Betreuung) geschlossen. Die Vereinbarung hat keinen Vertragscharakter.
 
-- 1. eine Kopie des Ausweises über die bestandene eidgenössische Schlussprüfung für Tierärztinnen und Tierärzte oder über das bestandene tierärztliche Fakultätsexamen oder bei einem nicht schweizerischen Diplom der Nachweis über den positiven Bescheid der Dekanin oder des Dekans über die Zulassung zur Promotion,
-- 2. die Dissertation und eine von der Referentin bzw. dem Referenten unterschriebene Zusammenfassung,
-- 3. die Erklärung, dass die Dissertation selbstständig erarbeitet und bisher an keiner anderen Fakultät eingereicht wurde,
-- 4. der Lebenslauf (Curriculum Vitae),
-- 5. die Bestätigung, dass die Dissertation gemäss § 6 vorgestellt wurde,
-- 6. der Nachweis über die Immatrikulation als Doktorandin oder Doktorand an der Universität Zürich während der gesamten Doktoratszeit.
+###### § 3 Zulassung und Immatrikulation
 
-###### § 3 Antrag auf Promotion vor Abschluss des Studiums
+<sup>1</sup> Die Antragstellerin oder der Antragsteller aus der Schweiz muss einen universitären Hochschulabschluss in Veterinärmedizin nachweisen.
 
-In besonderen Fällen können die Studierenden die Abhandlung vor bestandener eidgenössischer Schlussprüfung oder bestandenem tierärztlichem Fakultätsexamen einreichen. Dem Antrag müssen die Beilagen 2, 3, 4 und 5 gemäss § 2 beigefügt werden. Bei Annahme der Abhandlung verpflichtet sich die Fakultät, diese nach bestandener
+<sup>2</sup> Bei einer Antragstellerin oder einem Antragsteller aus der EU werden bilaterale Verträge der gegenseitigen Anerkennung von Studienabschlüssen berücksichtigt. Über alle anderen Fälle entscheidet die Vetsuisse-Lehrkommission auf Antrag.
 
-veterinärmedizinischer Schlussprüfung als Dissertation zu anerkennen, sofern zwischen Annahme und Schlussprüfung nicht mehr als drei Jahre vergangen sind.
+<sup>3</sup> Doktorierende müssen für die gesamte Zeit der Arbeit bis zum Einreichen der vollständigen Promotionsunterlagen gemäss Vorgaben der jeweiligen Vetsuisse-Standortuniversitäten[^3] immatrikuliert sein.
 
-Eine Drucklegung als Dissertation ist erst nach bestandener Schlussprüfung zulässig.
+###### § 4 Einreichen der Promotionsunterlagen
 
-Nach Studienabschluss muss der Antrag auf die Verleihung der Doktorwürde schriftlich bei der Dekanin oder beim Dekan der Fakultät erfolgen. Dem Antrag ist eine Kopie des Ausweises über die bestandene eidgenössische Schlussprüfung für Tierärztinnen und Tierärzte oder über das bestandene tierärztliche Fakultätsexamen beizulegen.
+<sup>1</sup> Der Promotionsantrag einschliesslich Dissertation und erforderlicher Promotionsunterlagen kann jederzeit beim Standort-Dekanat schriftlich eingereicht werden.
 
-###### § 4 Dissertation
+<sup>2</sup> Der Antrag wird erst dann weiter behandelt, wenn alle erforderlichen Unterlagen vorliegen. Die Einzelheiten sind dem Leitfaden für Doktorierende (in der Folge als Leitfaden bezeichnet) zu entnehmen.
 
-Die Dissertation ist eine wissenschaftliche Arbeit, aus der die Befähigung der oder des Doktorierenden ersichtlich ist, ein wissenschaftliches Problem zu erfassen, zu bearbeiten und unter Berücksichtigung der vorhandenen Literatur verständlich darzustellen. Die Arbeit muss ein Thema aus dem Gebiet der Veterinärmedizin oder der verwandten biologischen Wissenschaften behandeln.
+<sup>3</sup> Die Dissertation samt Promotionsunterlagen muss im Standort-Dekanat mindestens vier Wochen aufliegen. In dieser Zeit sind die Einsprachen einzureichen.
 
-Die Dissertation ist eine selbstständige Arbeit. Auf Antrag des zuständigen Fakultätsmitgliedes und mit Zustimmung des Fakultätsvorstandes kann auch eine Gemeinschaftsarbeit von einer massgebend daran beteiligten Autorin oder einem massgebend daran beteiligten Autor unter ihrem oder seinem Namen als Dissertation eingereicht werden. Es muss jedoch ersichtlich sein, welchen Beitrag die oder der Doktorierende an der Gemeinschaftsarbeit geleistet hat.
+###### § 5 Sprache und Layout
 
-Die Dissertation kann sowohl in Deutsch, in Französisch, in Italienisch als auch in Englisch verfasst sein.
+<sup>1</sup> Die Dissertation kann in Deutsch, Französisch, Italienisch oder Englisch angefertigt werden.
 
-###### § 5 Form der Dissertation
+<sup>2</sup> Die Zusammenfassung der Arbeit muss am Anfang der Dissertation, nach dem Inhaltsverzeichnis, eingefügt werden.
 
-Die Dissertation kann in Form einer Monografie oder in Form einer Veröffentlichung in einer anerkannten wissenschaftlichen Zeitschrift mit Begutachterprozess eingereicht werden, wobei die Doktorandin oder der Doktorand als Erstautorin bzw. als Erstautor zeichnen muss.
+<sup>3</sup> Falls die Dissertation nicht in englischer Sprache verfasst ist, müssen Titel, Zusammenfassung und Schlüsselwörter zusätzlich in Englisch beiliegen.
 
-###### § 6 Mündliche Vorstellung der Dissertation
+<sup>4</sup> Einzelheiten zu Titelblatt, Format und Textgestaltung, Inhaltsverzeichnis, Literaturverzeichnis, Lebenslauf und Danksagung finden sich im Leitfaden.
 
-Vor dem Antrag auf Promotion muss die Dissertation im Rahmen eines Institutskolloquiums oder anlässlich einer Fachtagung vorgestellt werden.
+###### § 6 Format und Autorschaft
 
-###### § 7 Referentin oder Referent
+<sup>1</sup> Dissertationen können in Form einer Monografie, eines eingereichten oder eines angenommenen Publikationsmanuskriptes (Journal-Artikel) abgegeben werden.
 
-Wurde die Dissertation unter der Leitung einer ordentlichen oder ausserordentlichen Professorin bzw. eines ordentlichen oder ausserordentlichen Professors, einer Assistenzprofessorin bzw. eines Assistenzprofessors oder einer Privatdozentin bzw. eines Privatdozenten der Fakultät erarbeitet, hat diese bzw. dieser einen schriftlichen Bericht (Referat) zur Dissertation zu verfassen und einen Antrag zur Annahme der Dissertation an die Fakultät zu stellen.
+<sup>2</sup> Die oder der Doktorierende zeichnet in jedem Fall als Erstautorin bzw. Erstautor.
 
-Wurde die Dissertation unter der Leitung einer nicht habilitierten Oberassistentin bzw. eines nicht habilitierten Oberassistenten oder einer ausserhalb der Fakultät stehenden Expertin bzw. eines Experten erarbeitet, hat die zuständige ordentliche oder ausserordentliche Professorin bzw. der zuständige ordentliche oder ausserordentliche Professor der Fakultät einen schriftlichen Bericht zur Dissertation zu verfassen und einen Antrag zur Annahme der Dissertation an die Fakultät zu stellen.
+<sup>3</sup> Einzelheiten zu Art und Umfang der jeweils einzureichenden Unterlagen finden sich im Leitfaden.
 
-###### § 8 Korreferentin oder Korreferent
+###### § 7 Gutachten und öffentlicher Vortrag
 
-Ebenfalls schriftlich zur Dissertation Stellung zu nehmen hat die Korreferentin oder der Korreferent. Die Stellungnahme (Korreferat) muss dem Antrag zur Annahme der Dissertation an die Fakultät beigelegt werden.
+<sup>1</sup> Gleichzeitig mit der Dissertation müssen dem Dekanat ein schriftliches Gutachten der Referentin oder des Referenten (§ 2 Abs. 2), ein schriftliches Gutachten einer Korreferentin oder eines Korreferenten sowie die Bestätigung der fachlichen Betreuerin oder des fachlichen Betreuers, dass die Arbeit durch die Doktorandin oder den Doktoranden anlässlich einer Fachtagung oder eines Vetsuisse-öffentlichen Kolloquiums vorgetragen wurde, vorliegen.
 
-Die Korreferentin oder der Korreferent muss eine Professorin bzw. ein Professor oder eine Privatdozentin bzw. ein Privatdozent sein. Diese oder dieser darf nicht derselben Klinik bzw. demselben Institut oder Departement angehören wie die oder der Referierende.
+<sup>2</sup> Die Korreferentin oder der Korreferent wird von der Referentin oder vom Referenten vorgeschlagen, muss eine Habilitation oder gleichwertige wissenschaftliche Qualifikation besitzen und mit dem Fachgebiet der Arbeit vertraut sein.
 
-###### § 9 Einsichtnahme
+<sup>3</sup> Bei Abgabe der Dissertationsschrift im Format eines zur Publikation in einem «PEER REVIEWED»-Fachjournal angenommenen oder bereits gedruckten Manuskriptes ist kein Zweitgutachten (Korreferat) erforderlich.
 
-Wenn im Dekanat alle Akten vollständig vorliegen, wird dies den Fakultätsmitgliedern und allen Privatdozierenden der Fakultät schriftlich mitgeteilt. Sie erhalten von diesem Zeitpunkt an während vier Wochen die Gelegenheit, sowohl in die Akten Einsicht zu nehmen als auch die Dissertation zu begutachten.
+###### § 8 Pflichtexemplare
 
-###### § 10 Annahme der Dissertation
+<sup>1</sup> Anzahl und Zeitpunkt der bei der Bibliothek einzureichenden gebundenen Pflichtexemplare und elektronischen Unterlagen legt die jeweilige Standort-Universität fest.
 
-Die Dissertation gilt als angenommen, wenn innerhalb der Frist keine Berechtigte bzw. kein Berechtigter gegen die Zulassung oder die Annahme bei der Dekanin oder dem Dekan schriftlich Einspruch erhebt.
+<sup>2</sup> Hinweise dazu finden sich im Leitfaden und bei den zuständigen Standort-Dekanaten.
 
-###### § 11 Einspruch gegen die Dissertation
+###### § 9 Promotion und Urkunde
 
-Sofern in der Frist gegen die Zulassung einer Kandidatin oder eines Kandidaten zur Promotion oder gegen die Annahme der Dissertation Einspruch erhoben wird, muss die Angelegenheit in einer Fakultätsversammlung behandelt werden. In der Fakultätsversammlung wird durch Stimmenmehrheit der abgegebenen Stimmen entschieden, ob die Kandidatin oder der Kandidat zur Promotion zugelassen bzw. die Dissertation angenommen wird.
+<sup>1</sup> Nach Erfüllung aller formalen Kriterien (insbesondere § 7) und Ablauf der Einsprachefrist (§ 4 Abs. 3) entscheidet die Vetsuisse-Fakultätsversammlung über die Annahme oder Ablehnung der Dissertationsschrift.
 
-Den Doktorierenden steht das Akteneinsichtsrecht zu.
+<sup>2</sup> Der Entscheid wird der Kandidatin oder dem Kandidaten von der Vetsuisse-Dekanin oder vom Vetsuisse-Dekan, mit Kopie an die jeweilige Universitätsleitung, schriftlich mitgeteilt.
 
-###### § 12 Vorzeitige Veröffentlichung der Dissertation
+<sup>3</sup> Die schriftliche Mitteilung der Genehmigung der Dissertation berechtigt zur Führung des Doktortitels (Dr. med. vet.).
 
-Die vorzeitige Veröffentlichung der Dissertation oder von Teilen der Dissertation muss dem Fakultätsvorstand schriftlich gemeldet werden.
+<sup>4</sup> Die Promotionsurkunde wird von der Leitung der Standort-Universität und von der Vetsuisse-Standortdekanin oder vom Vetsuisse-Standortdekan unterzeichnet und trägt das Datum der Genehmigung durch die Vetsuisse-Fakultät. Sie enthält kein Prädikat.
 
-###### § 13 Pflichtexemplare
+<sup>5</sup> Die Urkunde wird wahlweise in deutscher, französischer, italienischer oder englischer Sprache ausgestellt.
 
-Nach Annahme der Dissertation ist die Doktorandin oder der Doktorand verpflichtet, innerhalb eines Jahres die geforderte Anzahl Pflichtexemplare der Arbeit der Zentralbibliothek Zürich und dem Institut oder der Klinik, aus der die Arbeit hervorgegangen ist, abzugeben.
+###### § 10 Wiedervorlage
 
-Die Druckfreigabe für die Dissertation darf nur mit Bewilligung des zuständigen Fakultätsmitgliedes und der Dekanin bzw. des Dekans erteilt werden.
+Die Wiedervorlage einer abgelehnten Dissertation ist einmalig möglich und wird gleich behandelt wie eine Neuvorlage.
 
-###### § 14 Verleihung der Doktorwürde
+###### § 11 Promotionsgebühr
 
-Nach Annahme der Dissertation und der Abgabe der Pflichtexemplare erfolgt die Verleihung der Doktorwürde. Erst dann darf der akademische Titel Doctor medicinae veterinariae (Dr. med. vet.) geführt werden.
+Die Höhe der Promotionsgebühr wird von der Vetsuisse-Fakultätsversammlung festgesetzt. Die Zahlungsformalitäten regelt das Standort-Dekanat.
 
-Studierende, die vor der bestandenen eidgenössischen tierärztlichen Schlussprüfung oder dem bestandenen tierärztlichen Fakultätsexamen ihre Dissertation einreichen, erhalten die Doktorwürde erst mit bestandenem Examen.
+###### § 12 Schlussbestimmungen
 
-# 2. Teil: Ehrenpromotion
+<sup>1</sup> Änderungen des Vetsuisse-Promotionsreglements bedürfen der Beschlussfassung durch den Vetsuisse-Rat.
 
-###### § 15 Verfahren
+<sup>2</sup> Der Leitfaden für Doktorierende wird durch die Vetsuisse-Geschäftsleitung in Zusammenarbeit mit den Standort-Dekanaten auf dem aktuellen Stand gehalten.
 
-Für besondere Verdienste um die Veterinärmedizin kann die Fakultät die Doktorwürde honoris causa verleihen. Der Antrag auf Ehrenpromotion wird von einem Fakultätsmitglied gestellt und muss in einer Fakultätsversammlung bekannt gegeben werden. Die Ehrenpromotion gilt als angenommen, wenn mindestens drei Viertel aller berechtigten abgegebenen Stimmen für den Antrag stimmen.
+###### § 13 Übergangsbestimmungen
 
-# 3. Teil: Schlussbestimmungen
+Zum Zeitpunkt des Inkrafttretens bereits begonnene Dissertationen können nach den alten Standort-Richtlinien eingereicht werden.
 
-###### § 16 Inkrafttreten
+###### § 14 Inkrafttreten
 
-Diese Promotionsordnung tritt auf den 1. Januar 2003 in Kraft und ersetzt die Promotionsordnung der Veterinärmedizinischen Fakultät der Universität Zürich vom 15. Oktober 1991.
+<sup>1</sup> Dieses Reglement tritt mit der Beschlussfassung des Vetsuisse-Rates in Kraft.
 
-[^1]: OS 57, 404. Vom Universitätsrat erlassen.
-[^2]: 415.11.
+<sup>2</sup> Es ersetzt das Promotionsreglement der Vetsuisse-Fakultät, Universität Bern, in der Fassung vom 30. Juli 1993 und die Promotionsrichtlinien der Vetsuisse-Fakultät, Universität Zürich, in der Fassung vom 23. August 2007 sowie die Promotionsordnung der Veterinärmedizinischen Fakultät, Universität Zürich vom 25. November 2002.
+
+[^1]: OS 64, 274.
+[^2]: Gestützt auf Art. 6 Abs. 3 Bst. e der Vereinbarung der Kantone Bern und Zürich über die Vetsuisse-Fakultät der Universitäten Bern und Zürich vom 16. November / 6. Dezember 2005 (LS 415.442) sowie auf das gemeinsame Fakultätsreglement vom 12. Dezember 2007 (Fakultätsreglement der Vetsuisse-Fakultät, Universitäten Bern und Zürich).
+[^3]: Das Präfix «Standort» bezeichnet die entsprechenden Institution der jeweiligen Vetsuisse-Fakultät, also Bern oder Zürich.
