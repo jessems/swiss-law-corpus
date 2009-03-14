@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20080101-de-pdf-a.pdf"
+version: "2009-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20090315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20090315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Januar 2008)
+vom 30. Oktober 2002 (Stand am 15. März 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -531,43 +531,62 @@ A. Produzentenorganisation Schweizer Milchproduzenten
 Nichtmitglieder müssen folgende Beiträge an den Verband der Schweizer Milchproduzenten (SMP) als Produzentenorganisation nach Artikel 2 Absatz 2 leisten:
 a.
 
-0,5 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen
-nach Ziffer 2.1;
+1 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen nach
+Ziffer 2.1;
 
 b.
 
 0,725 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen
-nach Ziffer 2.5.
+nach Ziffer 2.6.
 
 2. Verwendung der Beiträge
-2.1. Der gemäss Ziffer 1 Buchstabe a geleistete Beitrag muss für folgende Massnahmen eingesetzt werden:
+2.1 Der gemäss Ziffer 1 Buchstabe a geleistete Beitrag muss für folgende zeitlich
+befristete Massnahmen eingesetzt werden:
 a.
 
-Stützungsaktionen für einzelne Milchprodukte;
+Intervention bei Veredelungsverkehrsbegehren;
 
 b.
 
-Förderung der Ausfuhr von Nahrungsmitteln mit hohem Milch- oder Milchproduktanteil;
+Intervention zur Förderung des Absatzes von Butter zur Verwendung in
+Gewerbe und Industrie im Inland;
 
 c.
 
-Erschliessung neuer Märkte.
+Intervention beim Absatz von Rahm im Speiseeis;
 
-Ende Jahr nicht aufgebrauchte Mittel können aufs nächste Jahr für dieselben Massnahmen übertragen werden.
-2.2. Bevor Massnahmen nach Ziffer 2.1 getroffen werden, sind die Organisation der
-gewerblichen Milchverarbeiter (Fromarte) und die Vereinigung der Schweizer
-Milchindustrie (VMI) zu konsultieren.
-2.3. Wenn es technisch möglich ist, muss für Massnahmen nach Ziffer 2.1 eine
+d.
+
+Intervention zugunsten von Rahmexporten.
+
+Ende Jahr nicht aufgebrauchte Mittel können im nächsten Jahr für dieselben Massnahmen verwendet werden.
+2.2 Bevor Massnahmen nach Ziffer 2.1 getroffen werden, sind die Organisation der
+gewerblichen Milchverarbeiter (Fromarte), die Vereinigung der Schweizer Milchindustrie (VMI), die Branchenorganisation Butter (BOB) und der Verein Schweizer
+Milch (VSM) zu konsultieren. Die Konsultation betrifft die Notwendigkeit der
+Intervention, die Art und die Dauer der Massnahmen sowie die eingesetzten Mittel.
+2.3 Der SMP informiert die konsultierten Organisationen und das Bundesamt umgehend über die beschlossenen Massnahmen, die Zeitdauer der Massnahmen und,
+nach deren Umsetzung, über den eingesetzten Betrag (Menge × Ansatz = Betrag)
+pro Massnahme.
+2.4 Wenn es technisch möglich ist, muss für Massnahmen nach Ziffer 2.1 eine
 Ausschreibung stattfinden.
-2.4. Mit dem Jahresbericht nach Artikel 13 sind die eingesetzten Mittel pro Firma
+2.5 Mit dem Jahresbericht nach Artikel 13 sind die eingesetzten Mittel pro Firma
 zuhanden der Verwaltung mitzuteilen.
-2.5. Der gemäss Ziffer 1 Buchstabe b geleistete Beitrag muss für folgende internationale, nationale oder regionale Selbsthilfemassnahmen zur markenneutralen
+
+10
+
+10
+
+Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5581). Bereinigt gemäss Ziff. I der V vom 12. Sept. 2007 (AS 2007 4665),
+Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465) und Ziff. I der V vom 25. Febr. 2009,
+in Kraft seit 1. März 2009 (AS 2009 883).
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
+
+2.6 Der gemäss Ziffer 1 Buchstabe b geleistete Beitrag muss für folgende internationale, nationale oder regionale Selbsthilfemassnahmen zur markenneutralen
 Absatzförderung im In- und Ausland eingesetzt werden:
-
-10
-
-10
-
 a.
 
 Marktforschung;
@@ -585,21 +604,13 @@ d.
 Öffentlichkeitsarbeit über ernährungsphysiologischen Wert, Frische und
 Qualität von Milch und Milchprodukten;
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5581). Bereinigt gemäss Ziff. I der V vom 12. Sept. 2007 (AS 2007 4665)
-sowie Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6465).
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 e.
 
-Branchenübergreifende Massnahmen in Zusammenarbeit mit der AgroMarketing Suisse AMS;
+branchenübergreifende Massnahmen in Zusammenarbeit mit der AgroMarketing Suisse (AMS);
 
 f.
 
-Marketingmassnahmen der Switzerland Cheese Marketing SCM zugunsten
+Marketingmassnahmen der Switzerland Cheese Marketing (SCM) zugunsten
 des Schweizer Käses.
 
 3. Weitergabe von Daten
@@ -617,7 +628,7 @@ die Milchmenge, welche die Produzentinnen und Produzenten den Milchverwertern ve
 Die Beitragspflicht für Nichtmitglieder gilt:
 a.
 
-für den Beitrag nach Ziffer 1 Buchstabe a bis zum 31. Dezember 2008.
+für den Beitrag nach Ziffer 1 Buchstabe a bis zum 31. Dezember 2009;
 
 b.
 
@@ -643,6 +654,12 @@ d.
 
 1 Rappen pro geborenes Tier der Ziegengattung.
 
+11
+
+919.117.72
+
+Landwirtschaft
+
 2. Verwendung der Beiträge
 Die gemäss Ziffer 1 geleisteten Beiträge müssen für die Marketing-Kommunikation
 Schweizer Landwirtschaft gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 199811 eingesetzt werden.
@@ -651,16 +668,6 @@ Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 deren Tierbestände.
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
-11
-
-[AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
-Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
-
-11
-
-919.117.72
-
-Landwirtschaft
 
 C. Produzentenorganisation GalloSuisse
 1. Höhe der Beiträge
@@ -692,6 +699,17 @@ die von ihnen eingeführten Mengen.
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
 
+11
+
+12
+
+[AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
+Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
+
 D. Branchenorganisation Emmentaler Switzerland
 1. Höhe der Beiträge
 1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 17 Rappen
@@ -699,13 +717,6 @@ je Kilogramm produzierten Emmentalers an die «Emmentaler Switzerland» (ES) als
 Branchenorganisation nach Artikel 2 Absatz 1 leisten.
 1.2. Wird der Beitrag auf Grund der zu Emmentaler verarbeiteten Milchmenge
 berechnet, so ist ein Ausbeutefaktor von 8,15 anzuwenden.
-
-12
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 2. Verwendung der Beiträge
 Der gemäss Ziffer 1 geleistete Beitrag muss für folgende Massnahmen eingesetzt
 werden:
@@ -763,14 +774,13 @@ E. Branchenorganisation Interprofession du Vacherin Fribourgeois
 1. Höhe der Beiträge
 1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 80 Rappen
 je Kilogramm Vacherin Fribourgeois an die Interprofession du Vacherin Fribourgeois als Branchenorganisation nach Artikel 2 Absatz 1 leisten.
-1.2. Wird der Beitrag auf Grund der zu Vacherin Fribourgeois verarbeiteten Milchmenge berechnet, so ist ein Ausbeutefaktor von 11,026 anzuwenden.
-
 13
 
 919.117.72
 
 Landwirtschaft
 
+1.2. Wird der Beitrag auf Grund der zu Vacherin Fribourgeois verarbeiteten Milchmenge berechnet, so ist ein Ausbeutefaktor von 11,026 anzuwenden.
 2. Selbsthilfemassnahme
 Der gemäss Ziffer 1 geleistete Beitrag muss für folgende Massnahmen eingesetzt
 werden:
@@ -824,9 +834,6 @@ Produzentenorganisation nach Artikel 2 Absatz 2 leisten. Massgebend ist die durc
 befreit, wenn von der kantonalen Tierseuchenkasse ein ordentlicher Jahresbeitrag
 von mehr als 4 Franken je Tier der Rindergattung erhoben wird und die kantonale
 Tierseuchenkasse den Beitrag für Nichtmitglieder leistet.
-2. Verwendung der Beiträge
-Die nach Ziffer 1 geleisteten Beiträge müssen für die Ausrottung der Bovinen VirusDiarrhoe (BVD) eingesetzt werden. Ende Jahr nicht aufgebrauchte Mittel können für
-dieselben Massnahmen aufs nächste Jahr übertragen werden.
 
 14
 
@@ -834,6 +841,9 @@ Branchen- und Produzentenorganisationen
 
 919.117.72
 
+2. Verwendung der Beiträge
+Die nach Ziffer 1 geleisteten Beiträge müssen für die Ausrottung der Bovinen VirusDiarrhoe (BVD) eingesetzt werden. Ende Jahr nicht aufgebrauchte Mittel können für
+dieselben Massnahmen aufs nächste Jahr übertragen werden.
 3. Weitergabe von Daten
 Der Betreiber der Tierverkehrsdatenbank übermittelt den Schweizer Rindviehproduzenten SRP auf Anfrage folgende Daten:
 a.
