@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20080101-it-pdf-a.pdf"
+version: "2009-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20090315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20090315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° gennaio 2008)
+del 30 ottobre 2002 (Stato 15 marzo 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -469,7 +469,7 @@ Tassazione
 150.–
 
 2.2 L’organizzazione di categoria del Gruyère è incaricata di incassare gli importi.
-2. Dopo deduzione delle spese per l’incasso, gli importi sono versati alla Confederazione.
+2.3 Dopo deduzione delle spese per l’incasso, gli importi sono versati alla Confederazione.
 
 8
 
@@ -489,7 +489,7 @@ In caso di procedimento legale, i produttori di Gruyère indicano, su richiesta,
 all’organizzazione di categoria del Gruyère i quantitativi di altro formaggio fabbricati, il nome dell’acquirente e la denominazione con la quale è venduto il prodotto.
 4. Trasmissione di dati
 4.1. Per ogni produttore di Gruyère o di «altro formaggio a pasta dura, grasso»
-(lettera d), giusta la lista dei prodotti SAAL, la TSM Fiduciaria trasmette
+(lettera d), giusta la lista dei prodotti SAAL, la TSM Fiduciaria (TSM) trasmette
 all’organizzazione di categoria del Gruyère, su richiesta, i seguenti dati:
 a.
 
@@ -535,43 +535,61 @@ quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, i seg
 contributi:
 a.
 
-0,5 centesimi per chilogrammo di latte commercializzato a favore delle misure di cui al numero 2.1;
+1 centesimo per chilogrammo di latte commercializzato a favore delle
+misure di cui al numero 2.1;
 
 b.
 
 0,725 centesimi per chilogrammo di latte commercializzato a favore delle
-misure di cui al numero 2.5.
+misure di cui al numero 2.6.
 
 2. Utilizzazione dei contributi
-2.1 Il contributo versato conformemente al numero 1 lettera a deve essere impiegato per le misure seguenti:
+2.1 Il contributo versato conformemente al numero 1 lettera a deve essere impiegato
+per le misure temporanee seguenti:
 a.
 
-azioni di sostegno per singoli prodotti lattieri;
+intervento nel quadro di richieste di traffico di perfezionamento;
 
 b.
 
-promozione dell’esportazione di derrate alimentari contenenti una parte
-importante di latte o di latticini;
+intervento nel quadro della promozione dello smercio di burro per uso artigianale e industriale a livello nazionale;
 
 c.
 
-apertura di nuovi sbocchi commerciali.
+intervento nel quadro dello smercio di panna nel gelato;
+
+d.
+
+intervento a favore delle esportazioni di panna.
 
 Alla fine dell’anno, i mezzi non impiegati possono essere riportati all’anno successivo per le stesse misure.
-2.2 L’adozione di misure di cui al numero 2.1 è vincolata alla preventiva consultazione dell’Organizzazione Artigiani svizzeri del formaggio (Fromarte) e dell’Associazione dell’industria svizzera del latte.
-2. Per le misure di cui al numero 2.1 occorre, per quanto tecnicamente possibile,
+2.2 L’adozione di misure di cui al numero 2.1 è vincolata alla preventiva consultazione dell’Organizzazione Artigiani svizzeri del formaggio (Fromarte), dell’Associazione dell’industria svizzera del latte (AIL), dell’Organizzazione settoriale Burro
+(OSB) e dell’Associazione latte svizzero (ALS). La consultazione verte sulla necessità dell’intervento, sul tipo e sulla durata delle misure e sui mezzi impiegati.
+2.3 La PSL informa immediatamente le organizzazioni consultate e l’Ufficio federale sulle misure decise e sulla rispettiva durata e, dopo la loro attuazione,
+sull’importo impiegato (quantitativo × aliquota = importo) per ogni singola misura.
+2.4 Per le misure di cui al numero 2.1 occorre, per quanto tecnicamente possibile,
 indire un bando di concorso.
-2. Nel rapporto annuale di cui all’articolo 13 sono illustrati i mezzi impiegati per
-ogni singola azienda.
-2.5 Il contributo versato conformemente al numero 1 lettera b deve essere impiegato
-per le seguenti misure di solidarietà internazionali, nazionali o regionali intese a
-promuovere lo smercio indipendentemente dalla marca in Svizzera e all’estero:
+2.5 Nel rapporto annuale di cui all’articolo 13 devono essere illustrati all’attenzione
+dell’Amministrazione i mezzi impiegati per ogni singola azienda.
 
 9
 
+Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005 (RU 2005 5581). Aggiornato dal
+n. I dell’O del 12 set. 2007 (RU 2007 4665), dal n. II dell’O del 14 nov. 2007 (RU 2007
+6465) e dal n. I O dell'O del 25 feb. 2009, in vigore dal 15 mar. 2009 (RU 2009 883).
+
+9
+
+919.117.72
+
+Agricoltura
+
+2.6 Il contributo versato conformemente al numero 1 lettera b deve essere impiegato
+per le seguenti misure di solidarietà internazionali, nazionali o regionali intese a
+promuovere lo smercio in Svizzera e all’estero indipendentemente dalla marca:
 a.
 
-ricerca in materia di marketing;
+ricerche di marketing;
 
 b.
 
@@ -580,16 +598,6 @@ pubblicità di base generica;
 c.
 
 misure generiche di promozione delle vendite;
-
-Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005 (RU 2005 5581). Aggiornato dal
-n. I dell'O del 12 set. 2007 (RU 2007 4665) e dal n. II dell’O del 14 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 6465).
-
-9
-
-919.117.72
-
-Agricoltura
 
 d.
 
@@ -602,7 +610,8 @@ misure che interessano più categorie adottate in collaborazione con AgroMarketi
 
 f.
 
-misure di marketing adottate da Switzerland Cheese Marketing SCM a favore dei formaggi svizzeri.
+misure di marketing adottate da Switzerland Cheese Marketing (SCM) a
+favore dei formaggi svizzeri.
 
 3. Trasmissione di dati
 I servizi amministrativi incaricati del contingentamento lattiero e la TSM trasmettono su richiesta alla PSL i seguenti dati:
@@ -619,15 +628,18 @@ i quantitativi di latte che i produttori hanno venduto agli addetti alla valoriz
 L’obbligo contributivo per i non membri si applica:
 a.
 
-per l’importo di cui al n. 1 lett. a, fino al 31 dicembre 2008.
+per l’importo di cui al numero 1 lettera a, fino al 31 dicembre 2009;
 
 b.
 
-per l’importo di cui al n. 1, lett. b, fino al 31 dicembre 2011.
+per l’importo di cui al numero 1 lettera b, fino al 31 dicembre 2011.
 
 B. Organizzazione di produttori Unione svizzera dei contadini
 1. Importo dei contributi
 I non membri devono versare all’Unione svizzera dei contadini (USC), quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, i seguenti contributi:
+
+10
+
 a.
 
 9 centesimi per ogni animale nato della specie bovina;
@@ -644,21 +656,14 @@ d.
 
 1 centesimo per ogni animale nato della specie caprina.
 
-2. Utilizzazione dei contributi
-I contributi versati conformemente al numero 1 devono essere impiegati nel settore
-marketing/comunicazione per l’agricoltura svizzera secondo l’articolo 1 dell’ordinanza del 7 dicembre 199810 sulla promozione dello smercio.
-
-10
-
-10
-
-[RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695 art.
-19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello smercio
-di prodotti agricoli (RS 916.010).
-
 Organizzazioni di categoria e di produttori
 
 919.117.72
+
+2. Utilizzazione dei contributi
+I contributi versati conformemente al numero 1 devono essere impiegati nel settore
+marketing/comunicazione per l’agricoltura svizzera secondo l’articolo 1
+dell’ordinanza del 7 dicembre 199810 sulla promozione dello smercio.
 
 3. Trasmissione di dati
 L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentori di animali
@@ -686,6 +691,9 @@ marketing/comunicazione per le uova svizzere secondo l’articolo 1 dell’ordin
 del 7 dicembre 1998 sulla promozione dello smercio.
 3. Trasmissione dei dati
 L’Ufficio federale trasmette a GalloSuisse, su richiesta, i seguenti dati:
+
+10
+
 a.
 
 gli indirizzi dei produttori svizzeri che detengono almeno 500 galline da
@@ -697,14 +705,18 @@ b.
 gli indirizzi degli importatori di uova da cova, pulcini e pollastrelle, nonché i
 rispettivi quantitativi importati.
 
-4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
+[RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695 art.
+19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello smercio
+di prodotti agricoli (RS 916.010).
 
 11
 
 919.117.72
 
 Agricoltura
+
+4. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
 D. Organizzazione di categoria Emmentaler Switzerland
 1. Importo dei contributi
@@ -767,7 +779,6 @@ per formaggio fuso, grasso» le cui forme pesano di più di 70 chilogrammi.
 
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
-
 12
 
 Organizzazioni di categoria e di produttori

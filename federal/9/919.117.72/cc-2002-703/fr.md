@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20080101-fr-pdf-a.pdf"
+version: "2009-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20090315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20090315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,9 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er janvier 2008)
+du 30 octobre 2002 (Etat le 15
+
+mars 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -546,41 +548,60 @@ Producteurs Suisses de Lait (PSL), en tant qu’organisation de producteurs au s
 l’art. 2, al. 2:
 a.
 
-0,5 centime/kg de lait commercialisé pour les mesures visées au ch. 2.1;
+1 centime/kg de lait commercialisé pour les mesures visées au ch. 2.1;
 
 b.
 
-0,725 centime/kg de lait commercialisé pour les mesures visées au ch. 2.5.
+0,725 centime/kg de lait commercialisé pour les mesures visées au ch. 2.6.
 
 2. Utilisation des contributions
-2.1. La contribution versée conformément au ch. 1, let. a, doit être utilisée pour les
-mesures suivantes:
+2.1 La contribution versée conformément au ch. 1, let. a, doit être utilisée pour les
+mesures temporaires suivantes:
 a.
 
-des actions de soutien pour des produits laitiers déterminés;
+l’intervention en cas de demande de trafic de perfectionnement;
 
 b.
 
-la promotion des exportations de denrées alimentaires contenant une part
-élevée de lait ou de produits laitiers;
+l’intervention pour la promotion des ventes de beurre destiné à une utilisation artisanale ou industrielle en Suisse;
 
 c.
 
-l’ouverture de nouveaux débouchés.
+l’intervention pour la vente de crème destinée à la fabrication de glaces comestibles;
 
-Au terme d’une année, les moyens non utilisés peuvent être reportés sur l’année
-suivante pour les mêmes mesures.
-2.2. L’organisation des artisans fromagers (Fromarte) et l’Association de l’industrie
-laitière suisse seront consultées avant l’application des mesures prévues au ch. 2.1.
-2.3. Un appel d’offres doit être organisé pour les mesures visées au ch. 2.1, lorsque
+d.
+
+l’intervention en faveur d’exportations de crème.
+
+Les moyens non dépensés à la fin de l’année peuvent être utilisés l’année suivante
+pour les mêmes mesures.
+2.2 L’organisation des artisans fromagers (Fromarte), l’Association de l’industrie
+laitière suisse (AIL), l’Organisation sectorielle pour le beurre (OSB) et l’Association
+Lait suisse (ALS) sont consultées avant l’application des mesures visées au ch. 2.1.
+La consultation porte sur la nécessité de l’intervention, le type de mesures et leur
+durée, ainsi que sur les fonds engagés.
+2.3 PSL informe immédiatement les organisations consultées et l’office des mesures
+décidées et de leur durée et, après leur mise en oeuvre, du montant engagé par mesure (quantité × taux = montant).
+2.4 Un appel d’offres doit être organisé pour les mesures visées au ch. 2.1, lorsque
 cela est possible sur le plan technique.
-2.4. Les moyens engagés par entreprise doivent être indiqués, à l’attention de
+2.5 Les moyens engagés par entreprise doivent être indiqués, à l’attention de
 l’administration, dans le rapport annuel visé à l’art. 13.
-2.5. La contribution versée conformément au ch. 1, let. b, doit être utilisée pour les
-mesures d’entraide internationales, nationales ou régionales ci-après servant à promouvoir les ventes en Suisse et à l’étranger indépendamment de la marque:
 
 9
 
+Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5581). Mise à jour
+selon le ch. I de l'O du 12 sept. 2007 (RO 2007 4665), le ch. II de l'O du 14 nov. 2007
+(RO 2007 6465) et le ch. I de l'O du 25 fév. 2009, en vigueur depuis le 15 mars 2009
+(RO 2009 883).
+
+9
+
+919.117.72
+
+Agriculture
+
+2.6 La contribution versée conformément au ch. 1, let. b, doit être utilisée pour les
+mesures d’entraide internationales, nationales ou régionales suivantes visant à promouvoir les ventes en Suisse et à l’étranger indépendamment de la marque:
 a.
 
 la recherche marketing;
@@ -600,21 +621,13 @@ qualité du lait et des produits laitiers;
 
 e.
 
-les mesures portant sur plusieurs branches prises en collaboration avec
-Agro-Marketing Suisse AMS;
-Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5581). Mise à jour
-selon le ch. I de l’O du 12 sept. 2007 (RO 2007 4665) et le ch. I de l’O du 14 nov. 2007,
-en vigueur depuis le 1er janv. 2008 (RO 2007 6465).
+les mesures portant sur plusieurs branches prises en collaboration avec AMS
+Agro-Marketing Suisse;
 
-9
-
-919.117.72
 f.
 
-Agriculture
-
-les mesures marketing de Switzerland Cheese Marketing SCM au profit des
-fromages suisses.
+les mesures marketing de Switzerland Cheese Marketing (SCM) au profit
+des fromages suisses.
 
 3. Transmission de données
 Les services administratifs chargés du contingentement laitier et la TSM transmettent sur demande à la PSL les données suivantes:
@@ -630,7 +643,7 @@ la quantité de lait vendue aux utilisateurs par les producteurs.
 L’obligation des non-membres de payer des contributions s’applique:
 a.
 
-pour la contribution au sens du ch. 1, let. a, jusqu’au 31 décembre 2008.
+pour la contribution au sens du ch. 1, let. a, jusqu’au 31 décembre 2009;
 
 b.
 
@@ -640,6 +653,9 @@ B. Organisation de producteurs Union suisse des paysans
 1. Montant des contributions
 Les non-membres doivent verser les contributions suivantes à l’Union suisse des
 paysans (USP), en tant qu’organisation de producteurs au sens de l’art. 2, al. 2:
+
+10
+
 a.
 
 9 centimes par animal né de l’espèce bovine;
@@ -656,6 +672,10 @@ d.
 
 1 centime par animal né de l’espèce caprine.
 
+Interprofessions et organisations de producteurs
+
+919.117.72
+
 2. Utilisation des contributions
 Les contributions versées conformément au ch. 1 doivent être utilisées pour des
 mesures de communication liées au marketing de l’agriculture suisse conformément
@@ -667,18 +687,6 @@ données concernant leurs cheptels.
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2011.
-
-10
-
-10
-
-[RO 1998 3205, 2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415. RO 2006 2695
-art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits
-agricoles (RS 916.010).
-
-Interprofessions et organisations de producteurs
-
-919.117.72
 
 C. Organisation de producteurs GalloSuisse
 1. Montant des contributions
@@ -701,6 +709,9 @@ mesures de communication liées au marketing pour les œufs conformément à l�
 de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles.
 3. Transmission de données
 L’office transmet sur demande à GalloSuisse les données suivantes:
+
+10
+
 a.
 
 les adresses des producteurs suisses détenant plus de 500 animaux d’élevage
@@ -710,6 +721,16 @@ b.
 
 les adresses des importateurs d’œufs à couver, de poussins et de poulettes
 ainsi que les quantités importées.
+
+[RO 1998 3205, 2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415. RO 2006 2695
+art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits
+agricoles (RS 916.010).
+
+11
+
+919.117.72
+
+Agriculture
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
@@ -721,13 +742,6 @@ D. Interprofession Emmentaler Switzerland
 17 centimes/kg d’Emmentaler fabriqué.
 1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Emmentaler, le facteur de conversion entre le poids mûr et le lait utilisé doit
 être de 8,15.
-
-11
-
-919.117.72
-
-Agriculture
-
 2. Utilisation des contributions
 La contribution versée conformément au ch. 1 doit être utilisée pour les mesures
 suivantes:
@@ -747,6 +761,9 @@ les foires et expositions.
 La TSM transmet sur demande à ES les données suivantes par fabricant produisant
 de l’Emmentaler ou «d’autres fromages à pâte dure, gras» (let. d), selon la liste des
 produits SAAL:
+
+12
+
 a.
 
 les adresses des fabricants et, le cas échéant, celles des affineurs;
@@ -780,6 +797,10 @@ g.
 la quantité de lait transformée en «fromages à pâte dure pour la fonte, gras»,
 d’un poids de meule supérieur à 70 kilos.
 
+Interprofessions et organisations de producteurs
+
+919.117.72
+
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2011.
@@ -791,13 +812,6 @@ Vacherin Fribourgeois, en tant qu’interprofession au sens de l’art. 2, al. 1
 contribution de 80 centimes/kg de Vacherin Fribourgeois fabriqué
 1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Vacherin fribourgeois, le facteur de conversion entre le poids mûr et le lait
 utilisé doit être de 11,026.
-
-12
-
-Interprofessions et organisations de producteurs
-
-919.117.72
-
 2. Mesure d’entraide
 La contribution versée conformément au ch. 1 doit être utilisée pour les mesures
 suivantes:
@@ -844,6 +858,12 @@ d’un poids de meule compris entre 5 et 12 kilos.
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2011.
 
+13
+
+919.117.72
+
+Agriculture
+
 F. ...
 G. Organisation de producteurs Producteurs suisses de bétail bovin
 PSBB
@@ -855,13 +875,6 @@ Est déterminant le nombre moyen d’animaux. Les non-membres sont libérés de
 l’obligation de payer des contributions lorsque la caisse cantonale des épizooties
 prélève une cotisation annuelle ordinaire supérieure à quatre francs par animal de
 l’espèce bovine et qu’elle prend à sa charge la contribution pour les non-membres.
-
-13
-
-919.117.72
-
-Agriculture
-
 2. Utilisations des contributions
 Les contributions versées conformément au ch. 1 doivent être utilisées pour l’éradication de la diarrhée virale bovine (DVB). Au terme d’une année les moyens non
 utilisés peuvent être reportés sur l’année suivante pour les mêmes mesures.
