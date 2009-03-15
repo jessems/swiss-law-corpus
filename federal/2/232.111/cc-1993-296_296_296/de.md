@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV)"
 short: "MSchV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20080701-de-pdf-a.pdf"
+version: "2009-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20090316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20090316-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Markenschutzverordnung
 232.111
 
 (MSchV)
-vom 23. Dezember 1992 (Stand am 1. Juli 2008)
+vom 23. Dezember 1992 (Stand am 16. März 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 38 Absätze 2 und 3, 39 Absatz 3, 51 und 73
@@ -152,8 +152,8 @@ Hinterlegung
 
 1 Für die Hinterlegung muss das amtliche, ein vom Institut zugelassenes privates
 
-oder ein der Ausführungsordnung zum Markenrechtsvertrag vom 27. Oktober
-199414 entsprechendes Formular verwendet werden.15
+oder ein der Ausführungsordnung zum Markenrechtsvertrag von Singapur vom
+27. März 200614 entsprechendes Formular verwendet werden.15
 2 Das Institut bescheinigt dem Hinterleger die Hinterlegung.
 
 Art. 8a16
@@ -169,13 +169,6 @@ Art. 9
 Eintragungsgesuch
 
 1 Das Eintragungsgesuch umfasst:
-
-12
-13
-14
-15
-16
-17
 
 a.
 
@@ -194,24 +187,14 @@ d.
 
 …17.
 
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. II der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-SR 0.232.112.1
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1119).
-
-3
-
-232.111
-
-Gewerblicher Rechtsschutz
-
 2 Es ist gegebenenfalls zu ergänzen mit:
+
+12
+13
+14
+15
+16
+17
 
 a.
 
@@ -221,7 +204,23 @@ b.
 
 der Prioritätserklärung (Art. 12–14);
 
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Eingefügt durch Ziff. II der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+SR 0.232.112.11
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 16. März 2009
+(AS 2009 859).
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1119).
+
+3
+
+232.111
 c.
+
+Gewerblicher Rechtsschutz
 
 der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
 
@@ -263,7 +262,18 @@ Priorität nach der Pariser Verbandsübereinkunft
 
 Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom
 20. März 188323 zum Schutz des gewerblichen Eigentums umfasst folgende Angaben:
+a.
 
+das Datum der Ersthinterlegung;
+
+b.
+
+das Land, in dem oder für das diese Hinterlegung erfolgt ist.
+
+2 Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über
+
+die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer
+der Marke.
 18
 19
 20
@@ -285,20 +295,8 @@ SR 0.232.01/.04
 
 Markenschutzverordnung
 
-a.
-
-das Datum der Ersthinterlegung;
-
-b.
-
-das Land, in dem oder für das diese Hinterlegung erfolgt ist.
-
 232.111
 
-2 Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über
-
-die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer
-der Marke.
 3 Das Institut führt ein Verzeichnis derjenigen Staaten, die der Schweiz Gegenrecht
 
 nach Artikel 7 Absatz 2 MSchG halten.
@@ -351,6 +349,11 @@ Formalprüfung
 
 formalen Erfordernissen nicht entspricht, so setzt das Institut dem Hinterleger eine
 Frist zur Behebung des Mangels an.
+2 Wird der Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz
+
+oder teilweise zurückgewiesen. Das Institut kann ausnahmsweise weitere Fristen
+ansetzen.
+
 24
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
@@ -359,14 +362,9 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 5
 
 232.111
+Art. 17
 
 Gewerblicher Rechtsschutz
-
-2 Wird der Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz
-
-oder teilweise zurückgewiesen. Das Institut kann ausnahmsweise weitere Fristen
-ansetzen.
-Art. 17
 
 Materielle Prüfung
 
@@ -406,6 +404,9 @@ Art. 18a30
 Beschleunigung der Prüfung
 
 1 Der Hinterleger kann die beschleunigte Durchführung der Prüfung beantragen.
+2 Der Antrag gilt erst dann als gestellt, wenn zusätzlich zur Hinterlegungsgebühr die
+
+Gebühr für die beschleunigte Durchführung der Prüfung bezahlt ist.31
 
 25
 26
@@ -413,6 +414,7 @@ Beschleunigung der Prüfung
 28
 29
 30
+31
 
 6
 
@@ -427,15 +429,14 @@ Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
 (AS 1997 865).
 Eingefügt durch Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2170).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
 
 Markenschutzverordnung
 
-232.111
-
-2 Der Antrag gilt erst dann als gestellt, wenn zusätzlich zur Hinterlegungsgebühr die
-
-Gebühr für die beschleunigte Durchführung der Prüfung bezahlt ist.31
 Art. 19
+
+232.111
 
 Eintragung und Veröffentlichung
 
@@ -489,21 +490,7 @@ Widerspruch nicht eingetreten.32
 vom Institut angesetzten Frist den Namen und die Adresse des Vertreters anzugeben
 und eine Vollmacht einzureichen. Kommt er dieser Verpflichtung nicht nach, so
 wird er vom Verfahren ausgeschlossen.
-
-31
-32
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-
-7
-
-232.111
 Art. 22
-
-Gewerblicher Rechtsschutz
 
 Schriftenwechsel
 
@@ -511,6 +498,18 @@ Schriftenwechsel
 
 derspruchsgegner zur Kenntnis und setzt ihm eine Frist zur Stellungnahme an.
 2 Die Stellungnahme des Widerspruchsgegners ist in zwei Exemplaren einzureichen.
+
+32
+
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+
+7
+
+232.111
+
+Gewerblicher Rechtsschutz
+
 3 Der Widerspruchsgegner muss in seiner ersten Stellungnahme gegebenenfalls den
 
 Nichtgebrauch der Marke des Widersprechenden nach Artikel 12 Absatz 1 MSchG
@@ -552,9 +551,17 @@ Das Institut kann den im Register eingetragenen Inhaber oder dessen Vertreter vo
 Ablauf der Gültigkeitsdauer der Eintragung an das Datum des Ablaufs und die
 Möglichkeit einer Verlängerung erinnern. Das Institut kann auch Mitteilungen ins
 Ausland versenden.
+Art. 26
 
+Verfahren35
+
+1 Der Antrag auf Verlängerung der Markeneintragung kann frühestens zwölf Monate
+
+vor Ablauf der Gültigkeitsdauer gestellt werden.36
 33
 34
+35
+36
 
 8
 
@@ -562,18 +569,15 @@ Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
 (AS 2008 1893).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4479).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
 
 Markenschutzverordnung
 
-Art. 26
-
 232.111
 
-Verfahren35
-
-1 Der Antrag auf Verlängerung der Markeneintragung kann frühestens zwölf Monate
-
-vor Ablauf der Gültigkeitsdauer gestellt werden.36
 2 Die Verlängerung wird mit dem Ablauf der vorangegangenen Gültigkeitsdauer
 
 wirksam.
@@ -615,17 +619,27 @@ welche die Marke übertragen worden ist.
 
 tragung des übertragenen Teils gleichzeitig mit derjenigen der Eintragung des dem
 bisherigen Inhaber verbliebenen Teils der Marke.
+Art. 29
 
-35
-36
+Lizenz
+
+1 Der Antrag auf Eintragung der Lizenz ist vom Markeninhaber oder vom Lizenz-
+
+nehmer zu stellen und umfasst:
+
 37
 38
 39
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
+a.
+
+eine ausdrückliche Erklärung des Markeninhabers oder eine andere genügende Urkunde, nach welcher der Inhaber die Marke dem Lizenznehmer
+zum Gebrauch überlässt;
+
+b.
+
+den Namen und Vornamen oder die Firma sowie die Adresse des Lizenznehmers;
+
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158). Fassung gemäss Ziff. I
 der V vom 14. März 2008, in Kraft seit 1. Juli 2008 (AS 2008 1891).
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
@@ -636,23 +650,8 @@ Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
 9
 
 232.111
-Art. 29
 
 Gewerblicher Rechtsschutz
-
-Lizenz
-
-1 Der Antrag auf Eintragung der Lizenz ist vom Markeninhaber oder vom Lizenz-
-
-nehmer zu stellen und umfasst:
-a.
-
-eine ausdrückliche Erklärung des Markeninhabers oder eine andere genügende Urkunde, nach welcher der Inhaber die Marke dem Lizenznehmer
-zum Gebrauch überlässt;
-
-b.
-
-den Namen und Vornamen oder die Firma sowie die Adresse des Lizenznehmers;
 
 c.
 
@@ -704,20 +703,23 @@ berichtigt.
 von Amtes wegen.
 Art. 33−3440
 
+5. Abschnitt: Löschung der Markeneintragung
+Art. 3541
+Die vollständige oder teilweise Löschung der Markeneintragung ist gebührenfrei.
+
 40
+41
 
 10
 
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4479).
+Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
 
 Markenschutzverordnung
 
 232.111
-
-5. Abschnitt: Löschung der Markeneintragung
-Art. 3541
-Die vollständige oder teilweise Löschung der Markeneintragung ist gebührenfrei.
 
 3. Kapitel: Aktenheft und Markenregister
 1. Abschnitt: Das Aktenheft
@@ -762,32 +764,31 @@ oder zurückgewiesener Eintragungsgesuche Einsicht nehmen.
 3 Nach der Eintragung der Marke kann jede Person Einsicht in das Aktenheft neh-
 
 men.
-41
+4 Über die Einsicht in ausgesonderte Beweisurkunden (Art. 36 Abs. 3) entscheidet
+
+das Institut nach Anhörung des Hinterlegers oder des Inhabers der Marke.
+5 Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.45
+
 42
 43
 44
+45
 
-Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
-(AS 2008 1891).
 Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
 (AS 1997 865).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4479).
 Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
 der V vom 3. Dez. 2004 (AS 2004 5019).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4479).
 
 11
 
 232.111
+Art. 38
 
 Gewerblicher Rechtsschutz
-
-4 Über die Einsicht in ausgesonderte Beweisurkunden (Art. 36 Abs. 3) entscheidet
-
-das Institut nach Anhörung des Hinterlegers oder des Inhabers der Marke.
-5 Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.45
-
-Art. 38
 
 Auskünfte über Eintragungsgesuche
 
@@ -816,13 +817,6 @@ Art. 40
 Registerinhalt
 
 1 Die Eintragung der Marke im Markenregister enthält:
-
-45
-46
-47
-48
-
-12
 
 a.
 
@@ -854,20 +848,28 @@ g.
 
 das Datum der Veröffentlichung der Eintragung.
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
+h.49 Angaben über die Ersetzung einer früheren nationalen Eintragung durch eine
+internationale Registrierung;
+
+46
+47
+48
+49
+
+12
+
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4479).
 Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
 der V vom 3. Dez. 2004 (AS 2004 5019).
 SR 0.232.112.7/.9
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
 
 Markenschutzverordnung
 
 232.111
 
-h.49 Angaben über die Ersetzung einer früheren nationalen Eintragung durch eine
-internationale Registrierung;
 i.50 das Datum der Eintragung;
 k.51 die Nummer des Eintragungsgesuchs.
 2 Die Eintragung wird gegebenenfalls ergänzt mit:
@@ -941,14 +943,12 @@ i.
 der Hinweis auf eine Änderung des Markenreglements.
 
 4 Das Institut kann weitere Angaben von öffentlichem Interesse eintragen.
-49
+
 50
 51
 52
 53
 
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
 Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
 (AS 1997 865).
 Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordonnance du 23 décembre 1992 sur la protection des marques et des indications de provenance (OPM)"
 short: "OPM"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20080701-fr-pdf-a.pdf"
+version: "2009-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20090316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20090316-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,9 @@ sur la protection des marques
 232.111
 
 (OPM)
-du 23 décembre 1992 (Etat le 1er juillet 2008)
+du 23 décembre 1992 (Etat le 16
+
+mars 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 38, al. 2 et 3, 39, al. 3, 51 et 73 de la loi fédérale
@@ -160,9 +162,10 @@ Art. 8
 
 Dépôt
 
-1 Le dépôt doit être présenté au moyen du formulaire officiel, au moyen d’un formu-
+1 Le dépôt doit être présenté au moyen du formulaire officiel, d’un formulaire agréé
 
-laire agréé par l’Institut ou au moyen d’un formulaire conforme au règlement d’exécution relatif au Traité du 27 octobre 1994 sur le droit des marques14.15
+par l’Institut ou d’un formulaire conforme au règlement d’exécution relatif au Traité
+de Singapour du 27 mars 2006 sur le droit des marques14.15
 2 L’Institut délivre un certificat de dépôt au déposant.
 
 Art. 8a16
@@ -216,9 +219,9 @@ Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1
 (RO 1997 865).
 Introduit par le ch. II de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
-RS 0.232.112.1
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
+RS 0.232.112.11
+Nouvelle teneur selon le ch. I de l'O du 27 juin 2007, en vigueur depuis le 16 mars 2009
+(RO 2009 859).
 Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
 Abrogée par le ch. I de l’O du 8 mars 2002 (RO 2002 1119).
