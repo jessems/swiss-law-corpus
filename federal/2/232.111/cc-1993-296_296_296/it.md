@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordinanza del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (OPM)"
 short: "OPM"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20080701-it-pdf-a.pdf"
+version: "2009-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20090316/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20090316-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei marchi
 232.111
 
 (OPM)
-del 23 dicembre 1992 (Stato 1° luglio 2008)
+del 23 dicembre 1992 (Stato 16 marzo 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 38 capoversi 2 e 3, 39 capoverso 5, 51 e 73 della legge federale
@@ -156,8 +156,8 @@ Deposito
 
 1 Per il deposito deve essere utilizzato il modulo ufficiale, un modulo privato auto-
 
-rizzato dall’Istituto oppure un modulo conforme al regolamento d’esecuzione del
-27 ottobre 199415 relativo al contratto sul diritto dei marchi.16
+rizzato dall’Istituto oppure un modulo conforme al regolamento d’esecuzione relativo
+al Trattato di Singapore del 27 marzo 200615 sul diritto dei marchi.16
 2 L’Istituto rilascia al depositante un certificato di deposito.
 
 Art. 8a17
@@ -211,12 +211,12 @@ la dichiarazione di priorità (art. 12–14);
 c.
 
 l’indicazione che si tratta di un marchio di garanzia o di un marchio collettivo.
+
 Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
 Introdotto dal n. II dell’O del 31 mar. 1999 relativa ai brevetti d’invenzione, in vigore dal
 1° mag. 1999 (RU 1999 1443).
-RS 0.232.112.1
-Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997
-(RU 1997 865).
+RS 0.232.112.11
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 16 mar. 2009 (RU 2009 859).
 Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
 Abrogata dal n. I dell’O dell’8 mar. 2002 (RU 2002 1119).
 
