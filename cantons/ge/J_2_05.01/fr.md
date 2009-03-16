@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d’exécution de la loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2008-12-09"
-source: "https://www.lexfind.ch/tolv/177361/fr"
+version: "2009-03-17"
+source: "https://www.lexfind.ch/tolv/177362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
@@ -148,15 +148,14 @@ par le département. Elles peuvent également adopter leur propre règlement de 
 soumis à l'approbation du conseil.
 3 Toutes les commissions et sous-commissions sont présidées par un représentant du département.
 4 Les membres et les suppléants du conseil, des commissions et sous-commissions sont nommés pour 4 ans par le Conseil d’Etat.
-Art. 23(13) Main-d’oeuvre étrangère
+Art. 23(17) Main-d’œuvre étrangère
 Les compétences et la composition de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, chargée de donner des préavis en matière
-de main-d'oeuvre étrangère, sont précisées dans le règlement d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 26 mai 2004.
+de main-d'œuvre étrangère, sont précisées dans le règlement d'application de la loi fédérale sur les étrangers, du 9 mars 2009.
 Art. 23A(15)
 Art. 23B(10) Commission des mesures d'accompagnement
 1 Le conseil constitue en son sein une commission des mesures d’accompagnement, au sens de la loi fédérale sur les conditions minimales de travail et de salaire applicables aux
-travailleurs détachés en Suisse et sur les mesures d’accompagnement, du 8 octobre 1999 (ci-après : loi sur les travailleurs détachés).
-2 La commission comprend deux représentants de l’Etat, dont l’un qui la préside, et quatre représentants des milieux professionnels (deux employeurs et deux travailleurs), ainsi que
-leurs suppléants.
+travailleurs détachés en Suisse et sur les mesures d’accompagnement, du 8 octobre 1999 (ci-après : la loi sur les travailleurs détachés).
+2 La commission comprend 2 représentants de l’Etat, dont l’un qui la préside, et 4 représentants des milieux professionnels (2 employeurs et 2 travailleurs), ainsi que leurs suppléants.
 3 Dans l’accomplissement de ses tâches, la commission peut constituer des sous-commissions ou des groupes de travail. Elle peut également faire appel à des experts provenant
 notamment des secteurs en cause.
 4 La commission transmet ses constatations au conseil et rend des préavis techniques.
@@ -175,8 +174,8 @@ Composition
 a) 2 représentants de l'office, dont l'un la préside, ou leurs suppléants;
 b) 4 représentants des milieux professionnels (2 employeurs et 2 travailleurs) ou leurs suppléants, nommés sur proposition des associations d'employeurs et de travailleurs
 représentatives au sens de l'article 12, alinéa 3, lettre b, de la loi;
-
 c) 1 expert permanent de l'office pour l'orientation, la formation professionnelle et continue, ou son suppléant.
+
 Art. 25(5) Secrétariat
 Le secrétariat du conseil, des commissions et sous-commissions, est assuré par le département.
 Art. 26 Indemnité
@@ -207,10 +206,12 @@ Section 3 Annonce des places vacantes
 Art. 32 Annonce
 1 L’annonce obligatoire des places vacantes prévues à l’article 21, alinéa 1, de la loi, est prescrite par arrêté du Conseil d’Etat.
 2 Dans la règle, l’annonce doit être faite au moyen d’une formule ad hoc que l’office tient à la disposition des employeurs.
-Art. 33 Démarches et recherches de l’employeur
-En outre et en application de l’ordonnance du Conseil fédéral limitant le nombre des étrangers, l’employeur qui sollicite une autorisation de travail en faveur d’un étranger doit prouver :
-a) qu’il a entrepris en temps voulu toutes les démarches nécessaires en vue de recruter un travailleur sur le marché de l’emploi indigène;
-b) qu’il a effectué des recherches suffisantes (notamment insertion d’annonces dans la presse et inscription dans les bureaux privés de placement ou d’associations
+Art. 33(17) Démarches et recherches de l’employeur
+En outre et en application de la loi fédérale sur les étrangers, du 16 décembre 2005, et de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24
+octobre 2007, l'employeur qui sollicite une autorisation de travail en faveur d'un étranger doit prouver :
+a) qu'il a entrepris en temps voulu toutes les démarches nécessaires en vue de recruter un travailleur en Suisse ou un ressortissant d'un Etat avec lequel a été conclu un accord
+sur la libre circulation des personnes;
+b) qu'il a effectué des recherches suffisantes (notamment insertion d'annonces dans la presse et inscription dans les bureaux privés de placement ou d'associations
 professionnelles).
 Art. 34 Sanctions
 1 Dans la règle, lorsque l’obligation d’annoncer une place vacante n’a pas été respectée, l’office rejette la requête de l’employeur qui sollicite l’autorisation d’engager un travailleur
@@ -224,9 +225,9 @@ Art. 35 Offres et demandes d’emploi
 a) les emplois à temps complet;
 b) les emplois à temps partiel;
 c) les emplois temporaires.
-3 Le fichier des demandeurs d’emploi comprend :
-a) les demandeurs d’emploi de nationalité suisse ou assimilés au sens de la législation fédérale sur le séjour et l’établissement des étrangers, susceptibles d’être placés;
-b) les chômeurs au bénéfice de l’assurance-chômage fédérale ou de prestations cantonales de chômage.
+3 Le fichier des demandeurs d'emploi comprend :
+a) les demandeurs d'emploi de nationalité suisse ou assimilés au sens de la législation fédérale sur les étrangers, susceptibles d'être placés;
+b) les chômeurs au bénéfice de l'assurance-chômage fédérale ou de prestations cantonales de chômage. (17)
 
 Section 5 Annonce des licenciements collectifs
 Art. 36(3) Annonce aux autorités compétentes
@@ -296,6 +297,7 @@ Entrée en vigueur
 20.02.2007
 21.02.2007
 01.12.2008
+09.03.2009
 
 14.02.2002
 01.06.2002
@@ -307,6 +309,7 @@ Entrée en vigueur
 20.02.2007
 01.03.2007
 09.12.2008
+17.03.2009
 
 Modifications et commentaire :
 a. l’annulation de l’art. 8 de la loi J 2 05,
@@ -330,3 +333,4 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 14. n.t. : 23A/3c; a. : 23A/3b
 15. a. : 23A
 16. n.t. : 24
+17. n.t. : 23, 33, 35/3
