@@ -3,17 +3,16 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/177395/fr"
+version: "2009-03-17"
+source: "https://www.lexfind.ch/tolv/177398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
 
-Loi sur les établissements publics médicaux
+Loi sur les établissements publics médicaux(a)
 (LEPM)
 
 K 2 05
-(a)
 
 Tableau historique
 du 19 septembre 1980
@@ -25,7 +24,7 @@ décrète ce qui suit :
 Titre I Dispositions générales
 Chapitre I Désignation et but
 Art. 1 (19) Désignation
-Les établissements publics médicaux (ci-après : les établissements) sont les suivants :
+Les établissements publics médicaux (ci-après : établissements) sont les suivants :
 a) les Hôpitaux universitaires de Genève;
 b) la clinique de Joli-Mont et la clinique de Montana.
 Art. 2 But
@@ -123,7 +122,7 @@ dans l’exercice de leurs fonctions doivent demander sans retard au conseil d�
 témoigner que dans le cadre de l’autorisation reçue.
 6 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 7 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
-8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le conseil d’administration des établissements, soit pour lui son
+8 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son
 président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 9 L’accès des personnes soignées dans un établissement public médical aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la
 santé, du 7 avril 2006.(30)
@@ -137,8 +136,8 @@ Art. 10A(30) Professions de la santé
 Les établissements publics médicaux appliquent les dispositions de la loi sur la santé lorsqu’ils engagent du personnel appartenant aux professions de la santé, du 7 avril 2006.
 Art. 11 Limite d’âge
 1 La limite d’âge des membres du personnel des établissements est fixée à 65 ans.
-2 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, du département chargé de l’instruction publique et sont soumis aux
-dispositions de la loi sur l’université, du 26 mai 1973.
+2 Les médecins qui exercent également une fonction universitaire relèvent, pour cette partie de leurs activités, de l’Université de Genève et sont soumis aux dispositions de la loi sur
+l’université, du 13 juin 2008. (31)
 Art. 11A(3) Pratique privée
 Bénéficiaires(22)
 
@@ -248,16 +247,16 @@ b) le responsable des soins;
 c) le responsable de l’administration;
 d) un membre du personnel élu.
 Art. 21A bis(26) Médecins chefs de service
-1 Les médecins chefs de service sont engagés par le Conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous.
+1 Les médecins chefs de service sont engagés par le conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous.
 2 Le règlement des services médicaux règle les modalités d'engagement en cas de promotion interne.
-3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l'université; la commission de coordination et
-d'arbitrage, telle qu'instituée par l'article 44 de la loi sur l'université, détermine, en cas de divergence entre le rectorat et le Conseil d'administration, la proposition de nomination
-transmise au Conseil d'Etat.
-4 A titre exceptionnel et sur proposition du Conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier
+3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l’université, du 13 juin 2008; le règlement du
+Conseil d’Etat prévu par l’article 38 de cette loi institue une commission de coordination et d’arbitrage en cas de divergence entre le rectorat et le conseil d’administration. (31)
+4 A titre exceptionnel et sur proposition du conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier
 n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université
 n'envisage pas la création d'un poste professoral.
 5 Les médecins chefs de service sont engagés pour un premier mandat de trois ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un
-préavis de six mois pour la fin d'un mois. La loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux est applicable pour le surplus.
+préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 14 décembre 1997, est applicable
+pour le surplus.
 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie
 conjointement par les Hôpitaux universitaires de Genève et par l'université.
 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion.
@@ -286,17 +285,17 @@ Les cliniques genevoises de Joli-Mont et de Montana constituent un établissemen
 hospitalisations intermédiaires ou de longue durée, de caractère médico-social, ainsi que pour des convalescences.
 Art. 34(14) Administration
 1 L’administration de l’établissement est confiée à un conseil d’administration composé de :
-a) un président nommé par le Conseil d’Etat; (19)
+a) 1 président nommé par le Conseil d’Etat;(19)
 b) 1 membre par parti représenté au Grand Conseil et élu par lui;
 c) 4 membres désignés par le Conseil d’Etat;
 d) 1 membre désigné par l’Association des médecins du canton de Genève;
 e) 1 membre désigné par la Fédération genevoise des caisses-maladie;
 f) 2 membres désignés par le personnel, dont l’un désigné par le personnel de la clinique de Joli-Mont et l’autre par le personnel de la clinique de Montana. (17)
-2 Les administrateurs visés à l’alinéa 1, lettres a à e ci-dessus, doivent être de nationalité suisse.
+2 Les administrateurs visés à l’alinéa 1, lettres a à e, doivent être de nationalité suisse.
 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à
 l’alinéa 5.
 4 Ils sont élus au bulletin secret par l’ensemble du personnel de chaque clinique, séparément, selon le système majoritaire appliqué à l’élection du Conseil d’Etat.
-5 Ont le droit de vote pour élire ces 2 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur
+5 Ont le droit de vote pour élire ces 2 administrateurs les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur
 période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction.
 6 Les délégués du personnel perdent leur qualité d’administrateur s’ils cessent leur activité dans les services des cliniques de Joli-Mont et de Montana.
 Art. 35(6) Direction
@@ -310,7 +309,7 @@ Joli-Mont et de Montana, dès le 1 er janvier 1985.
 Titre III(19)
 [Art. 36, 37] (19)
 
-Titre IV(9) Dispositions transitoires et finales
+Titre IV(9) Dispositions finales et transitoires
 [Art. 38, 39] (19)
 Art. 40(9) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1981.
@@ -334,7 +333,7 @@ L sur les établissements publics médicaux
 1. n. : 9/6
 2. n.t. : 20/1d
 3. n. : 11A; n.t. : 10
-4. n. : chap VIII du titre I (17A-17E)
+4. n. : chap. VIII du titre I (17A-17E)
 5. n.t. : 1/c, 13/1, chap. III du titre II, 26, 28/1, 28/5, 29/1
 6. n. : 35A, 35B;
 n.t. : 1/e, chap. V du titre II, 33-35
@@ -365,10 +364,8 @@ n.t. : 20/4, 24/4, 28/4, 31/4, 34/4
 01.01.1986
 01.07.1987
 
-9. n. : (d. : 35B-36
-39-40) 36, 37,
-(d. : titre III
-titre IV) titre III, 38;
+9. n. : (d. : 35B-36 >> 39-40) 36, 37,
+(d. : titre III >> titre IV) titre III, 38;
 n.t. : titre IV
 10. n.t. : 9/6
 11. n.t. : 5/2 phr. 2
@@ -393,6 +390,13 @@ a. : 11A/4
 25. n.t. : 9
 26. n. : 21A bis; a. : 21A/2
 27. n.t. : 6/4
+28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
+n.t. : 20/1a
+29. n.t. : rectification selon 7C/1, B 2 05 (17B)
+30. n. : 9A;
+n.t. : 9/1, 9/9, 10A, 17;
+a. : chap. VIII, 17A-17E
+31. n.t. : 11/2, 21A bis/3
 
 15.09.1988
 
@@ -451,15 +455,12 @@ a. : 11A/4
 28.02.2006
 01.09.2006
 
+13.06.200865
+
+17.03.2009
+
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
 Modifications :
-
-28. n. : (d. : 20/2-6
-20/3-7) 20/2; n.t. : 20/1a
-29. n.t. : rectification selon 7C/1, B 2 05 (17B)
-30. n. : 9A;
-n.t. : 9/1, 9/9, 10A, 17;
-a. : chap. VIII, 17A-17E
 
 01.01.1988
