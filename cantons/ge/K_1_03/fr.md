@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2008-11-25"
-source: "https://www.lexfind.ch/tolv/178805/fr"
+version: "2009-03-17"
+source: "https://www.lexfind.ch/tolv/178806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 Chapitre I Dispositions générales
 Art. 1 Buts
 1 La présente loi a pour but de contribuer à la promotion, à la protection, au maintien et au rétablissement de la santé des personnes, des groupes de personnes, de la population et
-des animaux, dans le respect de la dignité, de la liberté et de l’égalité de chacun. (3)
+des animaux, dans le respect de la dignité, de la liberté et de l’égalité de chacun. (4)
 2 Elle garantit une égalité d’accès de chacun à des soins de qualité.
 3 Elle encourage les responsabilités individuelle, familiale et collective ainsi que la solidarité.
 Art. 2 Définitions
@@ -132,8 +132,8 @@ e) la détection précoce des risques et des problèmes de santé;
 f) le traitement préventif ou précoce des problèmes de santé;
 g) le recueil d’informations et la recherche épidémiologique;
 h) l’éducation dans le recours aux services de santé;
-i) la formation des professionnels de la santé et des autres personnes intervenant dans la promotion de la santé et la prévention, la loi sur l’université, du 26 mai 1973, étant
-réservée;
+i) la formation des professionnels de la santé et des autres personnes intervenant dans la promotion de la santé et la prévention, la loi sur l’université, du 13 juin 2008, étant
+réservée; (1)
 j) l’intégration des personnes handicapées.
 2 La conception, la réalisation et l’évaluation de ces mesures font l’objet d’actions spécifiques.
 3 Dans chaque domaine où il intervient, l’Etat encourage les attitudes et les conditions de vie qui permettent de prévenir ou de limiter les atteintes à la santé et leurs conséquences et
@@ -173,8 +173,8 @@ Art. 26 Prévention des accidents
 2 Il soutient la diffusion dans les populations concernées d’informations sur les comportements sûrs et sur la gestion et la maîtrise des risques.
 Art. 27 Prévention des dépendances
 1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs.
-2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales
 
+2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales
 et cantonales.
 
 Chapitre IV Planification sanitaire
@@ -338,8 +338,8 @@ professionnel de la santé de son choix.
 professionnel.
 Art. 56 Traitement des données
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
-personnelles ainsi que par les dispositions spéciales de la présente loi.
 
+personnelles ainsi que par les dispositions spéciales de la présente loi.
 2 Le traitement des données dans le cadre du réseau communautaire d’informatique médicale est au surplus régi par la loi spéciale y relative.
 Art. 57 Conservation du dossier
 1 Les éléments du dossier doivent être conservés aussi longtemps qu’ils présentent un intérêt pour la santé du patient, mais au moins pendant dix ans dès la dernière consultation.
@@ -357,10 +357,10 @@ placés sous leur responsabilité.
 4 L’article 57 relatif à la conservation du dossier leur est applicable.
 
 Section 4 Mesures médicales spéciales
-Art. 58A(2) Prélèvement et transplantation – Autorité compétente
-L'autorité compétente pour appliquer la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ci-après : loi sur la transplantation), du 8 octobre 2004, est le médecin
+Art. 58A(3) Prélèvement et transplantation – Autorité compétente
+L'autorité compétente pour appliquer la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ci-après : la loi sur la transplantation), du 8 octobre 2004, est le médecin
 cantonal.
-Art. 59(2) Prélèvement et transplantation – Prélèvement sur une personne mineure ou incapable de discernement
+Art. 59(3) Prélèvement et transplantation – Prélèvement sur une personne mineure ou incapable de discernement
 L'autorité indépendante pour autoriser à titre exceptionnel le prélèvement de tissus ou de cellules régénérables sur une personne mineure ou incapable de discernement, selon l'article
 13 de la loi sur la transplantation, est le Tribunal tutélaire.
 Art. 60 Prélèvement et transplantation – Prélèvement à des fins étrangères à la transplantation
@@ -422,8 +422,8 @@ Art. 69 Sort du cadavre et sépulture
 Le Conseil d’Etat fixe les conditions de levée de corps, d’octroi du permis d’inhumation et d’incinération, de transport, d’inhumation et d’exhumation des cadavres ainsi que les
 interventions qui peuvent être pratiquées sur eux. Il fixe également les conditions auxquelles une personne peut faire don de son corps à la science, à des fins d’enseignement ou de
 recherche.
-Art. 70 Autopsie
 
+Art. 70 Autopsie
 1 Une autopsie ou un prélèvement sur un cadavre ne peut être pratiqué que si la personne décédée ou ses proches y ont expressément consenti, la volonté de la personne décédée
 devant toujours être respectée.
 2 Les proches peuvent être informés des conclusions de l’autopsie par le truchement d’un médecin, à moins que la personne décédée ne s’y soit opposée.
@@ -438,16 +438,16 @@ des raisons de santé publique.
 2 Tout soin qui, compte tenu de la formation et de l’expérience requises pour le prodiguer, relève spécifiquement d’une profession soumise à la présente loi ne peut être fourni que par
 une personne ayant le droit de pratiquer cette profession.
 3 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur droit de pratique.
-Art. 71A(3) Professions médicales universitaires
+Art. 71A(4) Professions médicales universitaires
 En plus de la présente loi, les dispositions de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont applicables aux professions suivantes exercées à titre
 indépendant : médecin, dentiste, chiropraticien, pharmacien et vétérinaire.
-Art. 72(3) Catégories de professionnels
+Art. 72(4) Catégories de professionnels
 1 La présente loi s’applique aux trois catégories de professionnels de la santé suivantes :
 a) ceux qui exercent à titre indépendant;
 b) ceux qui exercent à titre dépendant sous leur propre responsabilité;
 c) ceux qui exercent à titre dépendant sous la responsabilité d’un professionnel de la santé cité aux lettres a ou b.
 2 Les notions d’indépendance et de dépendance s’entendent au sens de la législation en matière d’assurances sociales.
-Art. 72A(3) Formation professionnelle
+Art. 72A(4) Formation professionnelle
 1 Dans le cadre de sa formation, le professionnel de la santé ne peut pas pratiquer sous sa propre responsabilité.
 2 Sous réserve du droit fédéral, le Conseil d’Etat fixe la durée de formation admise selon la profession et la spécialisation ainsi que le nombre de personnes en formation dont peut être
 responsable un professionnel autorisé, en distinguant la formation en pratique privée de celle en institution de santé. Il peut charger le département de régler le détail de cette matière.
@@ -464,11 +464,11 @@ a) possède le diplôme ou le titre requis en fonction de la profession ou un ti
 b) présente un certificat médical attestant qu’il ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
 c) n’a pas fait l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession.
 2 Lorsque le professionnel de la santé est au bénéfice d’une autorisation de pratiquer dans un autre canton, le département peut lui demander de lui fournir une copie conforme et
-actuelle de cette autorisation.(3)
-[Art. 76, 77] (3)
-Art. 78(3) Durée du droit de pratique
+actuelle de cette autorisation.(4)
+[Art. 76, 77] (4)
+Art. 78(4) Durée du droit de pratique
 Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit
-de pratiquer peut être prolongé pour trois ans, puis d’année en année jusqu’à 80 ans.
+de pratiquer peut être prolongé pour 3 ans, puis d’année en année jusqu’à 80 ans.
 Art. 79 Inscription dans les registres
 1 Le département tient, par profession, un registre dans lequel sont inscrites les autorisations délivrées.
 2 Les registres sont publics.
@@ -476,13 +476,13 @@ Art. 79 Inscription dans les registres
 4 L’exercice d’une profession médicale universitaire est exclusif de toute autre profession régie par la présente loi, à l’exception du médecin qui est également dentiste. Il en va de
 même de l’exercice des professions d’assistant-médecin, d’assistant en médecine dentaire, d’assistant-pharmacien, d’assistant-vétérinaire, de droguiste, d’opticien et de préparateur en
 pharmacie. Les autres professions de la santé ne sont pas exclusives les unes des autres dans les limites définies, par voie réglementaire, par le Conseil d’Etat après consultation des
-associations professionnelles concernées.(3)
+associations professionnelles concernées.(4)
 
 Section 3 Droits et devoirs
-Art. 80(3) Devoirs professionnels
+Art. 80(4) Devoirs professionnels
 Sauf dispositions contraires de la présente loi, les devoirs professionnels prévus à l’article 40 de la loi fédérale sur les professions médicales, du 23 juin 2006, s’appliquent à tous les
 professionnels de la santé.
-Art. 80A(3) Respect de la dignité humaine et de la liberté du patient
+Art. 80A(4) Respect de la dignité humaine et de la liberté du patient
 1 Le professionnel de la santé doit veiller au respect de la dignité et des droits de la personnalité de ses patients.
 2 Dans le cadre de ses activités, le professionnel de la santé s’abstient de tout endoctrinement des patients.
 Art. 81 Libre choix
@@ -504,7 +504,7 @@ Art. 84 Compétences et responsabilité
 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à
 fournir ces soins ou d’adresser le patient à un professionnel compétent.
 
-Art. 85(3) Assurance responsabilité civile
+Art. 85(4) Assurance responsabilité civile
 1 Les professionnels de la santé qui entendent exercer à titre indépendant ou dépendant sous leur propre responsabilité doivent être couverts par une assurance responsabilité civile
 professionnelle.
 2 L’assurance responsabilité civile professionnelle doit offrir une couverture adaptée à la nature et à l’étendue des risques liés aux activités développées.
@@ -529,11 +529,11 @@ Art. 90 Lieux de pratique – En général
 2 Une personne ne peut pratiquer une profession de la santé que dans un cabinet, dans une institution de santé ou au chevet du patient, les cas d’urgence étant réservés.
 Art. 91 Lieux de pratique – Cabinets de groupe
 1 Par cabinet de groupe, on entend le regroupement, dans des locaux communs, d’un ou de plusieurs professionnels de la santé, lesquels exercent chacun sous leur propre
-responsabilité.(3)
+responsabilité.(4)
 2 Tous les professionnels de la santé qui pratiquent dans un cabinet de groupe doivent être au bénéfice d’une autorisation de pratique.
 Art. 92 Remplacement
 1 Une personne qui pratique sous sa propre responsabilité une profession de la santé peut se faire remplacer temporairement à son lieu de travail pour cause de formation, vacances,
-service militaire, congé de maternité ou pour raisons de santé. Elle en informe le département. Le remplaçant doit avoir l’autorisation de pratiquer la même profession.(3)
+service militaire, congé de maternité ou pour raisons de santé. Elle en informe le département. Le remplaçant doit avoir l’autorisation de pratiquer la même profession.(4)
 2 Lorsqu’un intérêt prépondérant de santé publique l’exige, le département peut exceptionnellement autoriser un remplacement par une personne autorisée à pratiquer une autre
 profession.
 Art. 93 Service de garde
@@ -585,7 +585,6 @@ définies par voie réglementaire par le Conseil d’Etat.
 procéder aux contrôles nécessaires afin de s’assurer du respect des exigences de la présente loi.
 
 Chapitre VIII Institutions de santé
-
 Art. 100 Définition et champ d’application
 1 Par institution de santé, on entend tout établissement, organisation, institut ou service qui a, parmi ses missions, celle de fournir des soins.
 2 En fonction de leur mission, les catégories d’institutions de santé sont les suivantes :
@@ -616,7 +615,7 @@ f) garantit, s’il y a lieu, la fourniture adéquate en médicaments.
 notamment l'aménagement des locaux, l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail
 de cette matière.
 Art. 102 Autorisation d’assistance pharmaceutique
-1 Les institutions de santé visées à l’article 100, alinéa 2, lettre a doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des
+1 Les institutions de santé visées à l’article 100, alinéa 2, lettre a, doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des
 médicaments, adapté à ses besoins. Une autorisation particulière d’assistance pharmaceutique lui est alors délivrée par le département.
 2 Les médicaments que le pharmacien responsable commande sont destinés exclusivement aux patients hospitalisés.
 3 L’institution peut demander à être exemptée de cette obligation si elle ne traite qu’un volume restreint de médicaments.
@@ -661,16 +660,16 @@ Le département peut interdire la fabrication et/ou la mise sur le marché de m�
 l’établissement titulaire d’une autorisation de fabrication s’ils sont inadaptés ou s’ils présentent un danger pour la santé.
 Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
-tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(3)
+tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments, dans la mesure fixée par le droit fédéral, doivent posséder une autorisation délivrée par le département.
-2 Cette autorisation n’est accordée qu’aux personnes qui possèdent les titres, les qualifications et les connaissances nécessaires tels que fixés par le Conseil d’Etat, les compétences
 
+2 Cette autorisation n’est accordée qu’aux personnes qui possèdent les titres, les qualifications et les connaissances nécessaires tels que fixés par le Conseil d’Etat, les compétences
 de l’autorité fédérale compétente étant réservées.
 3 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les dentistes peuvent cependant administrer directement de manière non
-renouvelable des médicaments à leurs patients dans les cas d’urgence.(3)
+renouvelable des médicaments à leurs patients dans les cas d’urgence.(4)
 4 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.
 Art. 115 Vente par correspondance
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la législation fédérale en la matière.
@@ -693,7 +692,7 @@ Art. 120 Séquestre, destruction et autres mesures administratives
 2 Le département peut notamment ordonner le séquestre et la destruction de tout produit thérapeutique.
 
 Chapitre X Police sanitaire
-Art. 121 (3) Lutte contre les maladies transmissibles – Principes
+Art. 121 (4) Lutte contre les maladies transmissibles – Principes
 1 La direction générale de la santé exécute les tâches de lutte contre les maladies transmissibles et les zoonoses, prévues par la législation fédérale.
 2 Elle a notamment les attributions suivantes :
 a) assurer la coordination entre la Confédération, les cantons et les organes concernés aux niveaux cantonal et communal;
@@ -713,13 +712,13 @@ Art. 123 Contrôle des stupéfiants et lutte contre leur abus
 1 L’Etat adopte les mesures nécessaires afin de contrôler les stupéfiants et de lutter contre leur abus.
 2 Le Conseil d’Etat fixe les modalités d’application de la législation fédérale sur le contrôle des stupéfiants et la lutte contre leur abus, notamment les compétences du pharmacien
 cantonal, du médecin cantonal, du département, des professionnels et des institutions de la santé.
-3 Les mesures et sanctions administratives prévues aux articles 126 et suivants s’appliquent aux professionnels de la santé enfreignant la législation fédérale sur les stupéfiants. (3)
+3 Les mesures et sanctions administratives prévues aux articles 126 et suivants s’appliquent aux professionnels de la santé enfreignant la législation fédérale sur les stupéfiants. (4)
 Art. 124 Activités pouvant mettre en danger la santé
 1 Le Conseil d’Etat peut soumettre à conditions et contrôler d’autres activités ne relevant pas de l’exercice des professions de la santé mais qui peuvent mettre en danger la santé
 humaine, comme les soins corporels ou esthétiques, voire les interdire lorsqu’un intérêt prépondérant de santé publique l’exige.
 2 Dans ce cas, il fixe des prescriptions en matière d’hygiène, de moyens utilisés et de protection des mineurs.
 3 Il peut charger le département de régler le détail de cette matière.
-4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre c, sont applicables. (3)
+4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre c, sont applicables. (4)
 Art. 125 Hygiène générale
 1 L’Etat et les communes veillent, dans les limites de leurs compétences, au maintien de l’hygiène sur les places, dans les rues, les écoles, les plages, les établissements et
 emplacements de bains publics, ainsi que les cimetières sis sur leur territoire.
@@ -736,7 +735,7 @@ c) ordonner la fermeture de locaux;
 d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités.
 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité.
 3 Les coûts de ces mesures sont à la charge des personnes responsables.
-Art. 127 (3) Sanctions administratives – Dispositions générales
+Art. 127 (4) Sanctions administratives – Dispositions générales
 Professionnels de la santé
 
 1 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnels de la santé sont les
@@ -753,6 +752,7 @@ institutions de santé sont les suivantes :
 a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
 c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F.
+
 Pratiques complémentaires
 
 4 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques
@@ -769,7 +769,7 @@ de pratiquer ou d’exploiter, l’assortir de charges ou la retirer.
 Art. 128 Sanctions administratives – Limitation, retrait ou révocation du droit de pratique
 1 Le droit de pratiquer d’un professionnel de la santé peut être limité ou retiré :
 a) si une condition de son octroi n’est plus remplie;
-b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (3)
+b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (4)
 2 Le retrait peut porter sur tout ou partie du droit de pratique et être d’une durée déterminée ou indéterminée.
 3 Le département peut révoquer le droit de pratique lorsqu’il a connaissance après coup de faits qui auraient justifié un refus de son octroi.
 4 Le retrait et la révocation de l’autorisation font l’objet d’une publication dans la Feuille d’avis officielle.
@@ -799,20 +799,20 @@ c) en cas de manquements graves ou répétés dans l’organisation de l’insti
 2 Si l’ayant droit ne remédie pas à la situation aux conditions et dans les délais fixés par le département, l’autorisation est retirée.
 3 Le retrait de l’autorisation fait l’objet d’une publication dans la Feuille d’avis officielle.
 Art. 132 Sanctions administratives – Notification de la décision du département
-1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et des droits des patients du 7 avril 2006 et, le cas échéant, la personne
+1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, et, le cas échéant, la personne
 exerçant des pratiques complémentaires mise en cause, reçoivent notification de la décision du département.
 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal.
 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet égard de tous les intérêts publics et privés en présence, notamment, s’il
 y a lieu, du secret médical protégeant des tiers.
 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière appropriée de l’issue de la procédure concernant l’un de ses employés.
-Art. 133 (3) Sanctions administratives – Exécution
+Art. 133 (4) Sanctions administratives – Exécution
 Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur
 la poursuite pour dettes et la faillite, du 11 avril 1889.
-Art. 133A(3) Prescription
+Art. 133A(4) Prescription
 Les dispositions prévues à l’article 46 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, en matière de prescription sont applicables aux procédures
 disciplinaires visées par la présente loi.
 Art. 134 Sanctions pénales
-1 Est passible de l’amende jusqu’à 20 000 F la personne qui : (3)
+1 Est passible de l’amende jusqu’à 20 000 F la personne qui : (4)
 a) n’aura pas transmis des informations utiles aux autorités en violation des dispositions de la présente loi;
 b) aura imposé des mesures de contrainte à un patient en violation grave des exigences de l’article 50;
 c) aura induit en erreur des tiers de bonne foi sur sa formation, ses compétences et sur ses activités dans le domaine des soins;
@@ -822,28 +822,28 @@ f) aura contrevenu aux dispositions relatives à la publicité prévues aux arti
 g) aura, sans droit, modifié ou détruit tout ou partie d’un dossier de patient dans le but d’empêcher ce dernier de faire valoir ses droits;
 h) sans droit, n’aura pas respecté le secret professionnel au sens de la présente loi;
 i) aura, sans droit, exploité une institution de santé;
-j) n’aura pas fourni des soins à un patient en violation grave des exigences de l’article 81, alinéa 1 et 107, alinéa 1;
+j) n’aura pas fourni des soins à un patient en violation grave des exigences de l’article 81, alinéa 1, et 107, alinéa 1;
 k) aura contrevenu aux interdictions de fabrication et de mise sur le marché de produits thérapeutiques formulées à l’article 112;
 l) aura, sans droit, proposé à la vente, administré ou remis des produits thérapeutiques, ou prescrit ceux dont la vente est soumise à ordonnance médicale;
 m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’Etat en application de l’article 124.
-2 La tentative et la complicité sont punissables. (3)
-3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (3)
+2 La tentative et la complicité sont punissables. (4)
+3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4)
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale.
 Art. 135 Voies de droit
 1 Les sanctions administratives prononcées en vertu de la présente loi peuvent faire l’objet d’un recours au Tribunal administratif conformément aux articles 56A et suivants de la loi sur
 l’organisation judiciaire, du 22 novembre 1941, et de la loi sur la procédure administrative, du 12 septembre 1985.
 2 Sont réservées les décisions prises par le médecin cantonal et le pharmacien cantonal, en vertu de l'article 127, alinéa 1, lettre c, de la présente loi, qui peuvent faire l'objet d'un
-recours préalable dans les 10 jours auprès de la commission de surveillance. (1)
-3 Le plaignant, au sens de l’article 8 alinéa 1 er de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006 ne peut pas recourir
+recours préalable dans les 10 jours auprès de la commission de surveillance. (2)
+3 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir
 contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
 
 Chapitre XII Dispositions finales et transitoires
 Art. 136 Clause abrogatoire
-Sont abrogées:
+Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
-c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996; (a)
 
+c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996; (a)
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
 Art. 137 Entrée en vigueur
@@ -872,19 +872,22 @@ Entrée en vigueur
 01.09.2006
 
 07.04.2006
+13.06.2008
 18.09.2008
 19.09.2008
 19.09.2008
 
 01.07.2007
+17.03.2009
 01.01.2009
 25.11.2008
 25.11.2008
 
 Modifications et commentaires :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
-1. n.t. : 135/2
-2. n. : 58A; n.t. : 59
-3. n. : 71A, 72A, ( d. : 80 >> 80A) 80, 123/3, 124/4, 133A;
+1. n.t. : 16/1i
+2. n.t. : 135/2
+3. n. : 58A; n.t. : 59
+4. n. : 71A, 72A, ( d. : 80 >> 80A) 80, 123/3, 124/4, 133A;
 n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
 a. : 75/1d, 76, 77
