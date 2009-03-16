@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171098/fr"
+version: "2009-03-17"
+source: "https://www.lexfind.ch/tolv/171099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 1re partie Principes et définitions
 Art. 1 But et nature des prestations
 1 L’Etat encourage les jeunes et les adultes qui reprennent des études à développer leurs connaissances et à acquérir, dans le cadre des établissements de l’instruction publique ou de
-certains autres établissements subventionnés ou privés reconnus au sens de l’article 6, alinéa 2 de la présente loi, une instruction et une formation aussi étendues que possible.
+certains autres établissements subventionnés ou privés reconnus au sens de l’article 6, alinéa 2, de la présente loi, une instruction et une formation aussi étendues que possible.
 2 A cet effet, ils bénéficient de la gratuité de la formation ou d’exonérations ou de remboursements partiels de taxes, dans les limites fixées dans la deuxième partie de la présente loi.
 3 Selon les conditions définies dans la troisième partie de la présente loi, ils reçoivent des allocations et des prêts qui complètent l’effort financier incombant aux parents, au tiers qui y
 est légalement tenu et, le cas échéant, à eux-mêmes.
@@ -147,10 +147,10 @@ b) que, sans être allocataire, le revenu déterminant du groupe familial du ré
 de base prévue à l’article 18, alinéa 1.
 Modalité de remboursement
 
-5 Le service des allocations d’études et d’apprentissage (20) effectue le remboursement des taxes sur présentation des pièces justificatives.
+5 Le service des allocations d’études et d’apprentissage (21) effectue le remboursement des taxes sur présentation des pièces justificatives.
 Art. 12 Limites
-1 Pour les enseignements de formation continue au sens de l’article 5 de la loi sur l’université, du 26 mai 1973, ainsi que pour les formations et perfectionnements professionnels
-énumérés dans le règlement, seul l’étudiant qui jouit du statut d’allocataire bénéficie de la gratuité des études.
+1 Pour les enseignements de formation continue au sens de l’article 2 de la loi sur l’université, du 13 juin 2008, ainsi que pour les formations et perfectionnements professionnels
+énumérés dans le règlement, seul l’étudiant qui jouit du statut d’allocataire bénéficie de la gratuité des études. (19)
 2 Le règlement fixe les conditions et modalités d’exonération et de remboursement partiels de taxes s’appliquant à l’étudiant qui n’a pas le statut d’allocataire.
 
 Titre III Exonération et remboursement de taxes pour le perfectionnement linguistique
@@ -158,7 +158,7 @@ Art. 13 Perfectionnement linguistique
 1 L’étudiant a droit au remboursement des taxes jusqu’à concurrence d’un montant global de 3 220 F (3) pour la période complète de formation, pour autant :
 a) qu’il ait le statut d’allocataire;
 b) que, s’il n’est pas allocataire, le revenu déterminant du groupe familial de son répondant ne dépasse pas le double de la limite fixée pour l’octroi d’une allocation complète.
-2 Le service des allocations d’études et d’apprentissage (20) effectue le remboursement des taxes sur présentation des pièces justificatives.
+2 Le service des allocations d’études et d’apprentissage (21) effectue le remboursement des taxes sur présentation des pièces justificatives.
 
 3e partie Allocations et prêts
 Titre I Conditions d’octroi des allocations et des prêts
@@ -228,7 +228,7 @@ déclarations fiscales consécutives faisant état d’un revenu annuel brut min
 1° de 17 200 F(3) chacune, lorsqu’il entreprend sa formation avant l’âge de 25 ans révolus,
 2° de 20 650 F(3) chacune, lorsqu’il entreprend sa formation après l’âge de 25 ans révolus;
 Pour les étudiants qui ont obtenu un certificat de maturité au collège pour adultes ou un diplôme à l’école technique supérieure du soir ou à l’école de culture générale pour
-adultes, les montants de 17 200 F(3) et 20 650 F (3) sont remplacés par un montant de 13 760 F; (3)
+adultes, les montants de 17 200 F(3) et 20 650 F(3) sont remplacés par un montant de 13 760 F; (3)
 c) occupe un logement indépendant de celui de son répondant ou – à défaut – lui verse une contribution régulière pour le paiement du loyer, laquelle figure dans la déclaration
 fiscale du répondant;
 d) pendant la formation, exerce, en principe, une activité rémunérée;
@@ -280,8 +280,8 @@ Art. 24(17) Limite du revenu déterminant
 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la
 progression à froid), du 22 septembre 2000.
 2 Pour l’octroi d’une allocation complète, la limite du revenu déterminant d’un couple marié ou lié par un partenariat enregistré, dont un seul conjoint ou partenaire enregistré est
-étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net –
 
+étudiant, est fixée à 30 970 F, montant augmenté de 7 460 F pour chaque enfant à charge au sens de la loi sur l’imposition des personnes physiques (Détermination du revenu net –
 Calcul de l’impôt – Compensation des effets de la progression à froid), du 22 septembre 2000.
 Art. 25 Référence au revenu déterminant du groupe familial
 1 Le droit à toute allocation cesse lorsque le revenu déterminant du groupe familial du répondant d’un étudiant marié ou lié par un partenariat enregistré dépasse le triple de la limite
@@ -367,19 +367,19 @@ un logement séparé.
 2 L’étudiant qui poursuit sa formation dans un établissement en Suisse ou le cas échéant à l’étranger, parce qu’il n’existe pas d’établissement dispensant une formation équivalente à
 Genève, reçoit l’allocation à laquelle il a droit, augmentée de 20% s’il vit chez son répondant, ou de 30% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
 3 L’étudiant qui poursuit en tout ou partie sa formation dans un établissement en Suisse, alors qu’il existe un établissement dispensant une formation équivalente à Genève, reçoit
-l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
 
+l’allocation à laquelle il a droit, augmentée de 10% s’il peut justifier qu’il a pris un logement sur le lieu de ses études.
 4 L’étudiant de moins de 25 ans révolus, orphelin de père et de mère, reçoit l’allocation à laquelle il a droit, augmentée de 30%. L’étudiant qui remplit les conditions de l’article 19, alinéa
 3, lettre b ou c, peut être assimilé à un orphelin de père et de mère.
 5 L’étudiant célibataire dépendant a droit à une allocation augmentée de 20% lorsque le revenu déterminant du groupe familial de son répondant n’atteint pas 85% de la limite fixée à
 l’article 18.
 6 Les dispositions ci-dessus ne sont pas cumulatives.
 
-Chapitre IV(6) Allocations pour frais de matériel(19)
+Chapitre IV(6) Allocations pour frais de matériel(20)
 Art. 36(6) Allocation pour frais de matériel
 Tout allocataire a droit à une allocation annuelle pour frais de matériel fixée à 440 F pour des études au niveau de l’enseignement secondaire et à 710 F pour des études au niveau de
 l’enseignement universitaire.
-Art. 36A(19)
+Art. 36A(20)
 
 Titre III Montants des prêts
 Art. 37 Montants
@@ -395,19 +395,19 @@ b) qu’il poursuive normalement sa formation dans les conditions fixées par le
 Allocation sur demande
 
 3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations
-d’études et d’apprentissage(20).
+d’études et d’apprentissage(21).
 
 Chapitre II Examen par la commission des allocations spéciales
 Art. 39 Examen des demandes
 La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le
-demandeur, par le service des allocations d’études et d’apprentissage(20) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que
+demandeur, par le service des allocations d’études et d’apprentissage(21) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que
 l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se
 satisfaire de déclarations faites sous serment et sur l’honneur.
 
 4e partie Organes d’exécution
-Titre I Service des allocations d’études et d’apprentissage(20)
+Titre I Service des allocations d’études et d’apprentissage(21)
 Art. 40 Compétences
-1 Le service des allocations d’études et d’apprentissage (20) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1.
+1 Le service des allocations d’études et d’apprentissage (21) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1.
 2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
 
 Titre II Commission des allocations spéciales
@@ -466,15 +466,15 @@ Tout droit à la réclamation d’une allocation ou d’un remboursement de taxe
 est réclamée.
 Art. 48 Changement de situation
 L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un remboursement de taxes, ou leurs représentants légaux :
-a) doivent déclarer au service des allocations d’études et d’apprentissage (20) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont
+a) doivent déclarer au service des allocations d’études et d’apprentissage (21) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont
 accordées;
-b) doivent déclarer au service des allocations d’études et d’apprentissage (20) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
+b) doivent déclarer au service des allocations d’études et d’apprentissage (21) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
 Art. 49 Aide indûment reçue
 1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations
 spéciales, de les restituer totalement ou partiellement.
 2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a
 reçu l’aide financière.
-3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (20) a eu connaissance des faits qui
+3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (21) a eu connaissance des faits qui
 justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
 Art. 50 Sanctions pénales
 1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins
@@ -482,7 +482,7 @@ d'encourir une peine plus sévère en vertu du code pénal suisse.(15)
 2 Le département de l'instruction publique prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
 Art. 51 Secret fiscal
-Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (20) sont tenus au secret de fonction. Ils
+Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (21) sont tenus au secret de fonction. Ils
 prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
 
 Titre II Dispositions finales et transitoires
@@ -512,6 +512,18 @@ Entrée en vigueur
 
 01.09.1991
 
+1. n.t. : 54-55
+2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE)
+3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE)
+4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997
+5. n.t. : 11
+6. n. : 36A;
+n.t. : chap. IV du titre II de la troisième partie, 36
+7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note)
+8. a. : 46/2
+9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b
+10. a. : titre III de la 4 e partie, 44
+
 07.06.1990
 10.06.1991
 02.09.1992
@@ -530,6 +542,20 @@ Entrée en vigueur
 —
 19.03.1998
 11.06.1999
+
+01.01.1996
+31.08.1997
+16.05.1998
+01.01.2000
+
+11. n.t. : 21/2, 23/2, 24/1-2, 29/1
+12. n.t. : 36A/3b; a. : 36A/3c
+13. n. : 46/2
+14. n.t. : 4/1b, 6/1b
+15. n.: 50/3; n.t. : 50/1-2
+16. n.t. : rectification selon 7C/1, B 2 05 (19/3b)
+17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b;
+
 22.09.2000
 21.09.2001
 28.06.2002
@@ -538,10 +564,6 @@ Entrée en vigueur
 20.02.2007
 24.01.2008
 
-01.01.1996
-31.08.1997
-16.05.1998
-01.01.2000
 01.01.2001
 01.01.2002
 01.09.2002
@@ -550,10 +572,18 @@ Entrée en vigueur
 20.02.2007
 01.07.2008
 
+n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d;
+a. : 24 (sous-note)
+18. n.t. : 6/1b
+19. n.t. : 12/1
+20. n.t. : chap. IV du titre II de la 3 e partie;
+
 22.05.2008
+13.06.2008
 19.09.2008
 
 01.01.2009
+17.03.2009
 01.01.2009
 
 11.11.2008
@@ -561,27 +591,6 @@ Entrée en vigueur
 11.11.2008
 
 Modifications :
-1. n.t. : 54-55
-2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE)
-3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE)
-4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997
-5. n.t. : 11
-6. n. : 36A;
-n.t. : chap. IV du titre II de la troisième partie, 36
-7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note)
-8. a. : 46/2
-9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b
-10. a. : titre III de la quatrième partie, 44
-11. n.t. : 21/2, 23/2, 24/1-2, 29/1
-12. n.t. : 36A/3b; a. : 36A/3c
-13. n. : 46/2
-14. n.t. : 4/1b, 6/1b
-15. n.: 50/3; n.t. : 50/1-2
-16. n.t. : rectification selon 7C/1, B 2 05 (19/3b)
-17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b;
-n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d;
-a. : 24 (sous-note)
-18. n.t. : 6/1b
-19. n.t. : chap. IV du titre II de la 3 e partie;
+
 a. : 36A
-20. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
+21. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
