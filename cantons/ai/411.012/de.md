@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2009-02-11"
-source: "https://www.lexfind.ch/tolv/3240/de"
+version: "2009-03-18"
+source: "https://www.lexfind.ch/tolv/3242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 1
 
 411.012
@@ -55,13 +55,14 @@ Inhaber* der elterlichen Sorge, melden die für den Besuch der Einführungsklass
 vorgesehenen Kinder spätestens bis Ende März beim Schulrat an.
 
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
-28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008 und 11. Februar 2009
+28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
+2009 und 18. März 2009.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verfahren zur
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -129,7 +130,7 @@ Am Anfang der ersten Einführungsklasse werden zusätzliche Programme zur indivi
 Gegen Ende der zweiten Einführungsklasse wird ein Übungsprogramm zur Vorbereitung auf den Übertritt in eine zweite Klasse durchgeführt. Es wird auf vermehrte
 Selbständigkeit und raschere Arbeitsweise geachtet.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 3
 
 411.012
@@ -188,7 +189,7 @@ Testergebnisse mit der Begründung für den Antrag auf die Einweisung in die Vor
 Verfahren zur
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -257,7 +258,7 @@ Die Inhaber der elterlichen Sorge oder die Kindergärtnerin, letztere nach Orien
 Die Lehrkraft hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen
 Sorge, beim Schulrat ein Kind zur Einteilung in die Kleinklasse anzumelden.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 5
 
 411.012
@@ -321,7 +322,7 @@ Schulgemeinde Oberegg eine Integrative Schulungsform führt.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -368,7 +369,7 @@ Veränderungen in der Stundentafel vorgenommen werden. Grundvoraussetzung ist
 die pädagogische Begründung und die organisatorische Machbarkeit einer solchen
 Massnahme.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 7
 
 411.012
@@ -444,7 +445,7 @@ den Erziehungsauftrag von Art. 2 Abs. 3 SchG nicht erfüllen.
 
 Entzug der Bewilligung
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -511,7 +512,7 @@ zur Verfügung zu halten.
 
 Diese Schulen unterstehen der ordentlichen Aufsicht durch die Behörden.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 9
 
 411.012
@@ -566,7 +567,7 @@ Die institutionelle Lehrerfortbildung der Innerrhoder Lehrkräfte geschieht in Z
 
 Koordination
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -630,7 +631,7 @@ ist unter Beilage des Budgets eine Bewilligung der Landesschulkommission einzuho
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006.
 2 Angefügt (Abs. 4) durch LdsKB vom 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 11
 
 411.012
@@ -693,7 +694,7 @@ a) erfüllte Fortbildungspflicht;
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -754,7 +755,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 13
 
 411.012
@@ -806,7 +807,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -869,7 +870,7 @@ Diese sind von unten nach oben zu erteilen, z.B. 5–6,
 2 = schwach
 1 = sehr schwach
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 15
 
 411.012
@@ -920,7 +921,7 @@ nicht textil
 Bildnerisches Gestalten (3. Klasse *)
 Musik (3. Klasse *)
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -987,7 +988,7 @@ dann repetiert werden, wenn der geforderte Notenschnitt erreicht ist.
 1 Ergänzt (Abs. 2) durch LdsKB vom 7. Dezember 2005. Abgeändert (Abs. 3) durch LdsKB vom 16.
 Januar 2008.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 17
 
 411.012
@@ -1049,7 +1050,7 @@ Die Zeugnisse sind vom Inhaber der elterlichen Sorge einzusehen und der Lehrkraf
 
 Zeugnis
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1113,7 +1114,7 @@ Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Leh
 mündlich über die Bewertungen und deren Hintergründe und bespricht mit ihnen die
 möglichen Folgerungen.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 19
 
 411.012
@@ -1142,7 +1143,7 @@ und 4 erreichen, steigen provisorisch in die nächste Klasse. Das Provisorium da
 elf Wochen. Nach bedingter Beförderung entscheidet die Lehrkraft aufgrund der erbrachten Leistungen über eine allfällige Rückversetzung. Die Probezeit gilt als bestanden, wenn der Notendurchschnitt 4 erreicht ist.
 4
 
-Der Entscheid ist den Inhabern der elterlichen Sorge am Ende der Probezeit schriftlich, mit Begründung und mit entsprechender Rechtsmittelbelehrung mitzuteiein.
+Der Entscheid ist den Inhabern der elterlichen Sorge am Ende der Probezeit schriftlich, mit Begründung und mit entsprechender Rechtsmittelbelehrung mitzuteilen.
 Art. 591
 In Absprache mit dem Schulamt und den Inhabern der elterlichen Sorge kann die
 Lehrkraft für Schüler in einzelnen Fächern Lernziele festlegen oder vom Unterricht
@@ -1171,7 +1172,7 @@ Zeugnis dem Schüler zuhanden der Inhaber der elterlichen Sorge zu übergeben.
 
 Entlassung
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1237,7 +1238,7 @@ a) Beurteilung durch die abgebenden Lehrkräfte;
 b) Beurteilung durch die aufnehmenden Lehrkräfte während der Probezeit.
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 21
 
 411.012
@@ -1290,7 +1291,7 @@ Die Lehrkräfte der abnehmenden Stufe:
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1345,7 +1346,7 @@ Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende
 Lehrkraft in eine Abteilung mit erhöhten Anforderungen aufgenommen wurde, hat
 eine Probezeit von einem Semester zu absolvieren.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 23
 
 411.012
@@ -1395,7 +1396,7 @@ Fähigkeiten so gerecht zu werden, dass optimale Voraussetzungen für die nachfo
 
 Grundsätzliches
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1455,7 +1456,7 @@ Ein Wechsel in ein tieferes Niveau kann nur bei ungenügenden Leistungen im aktu
 2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 25
 
 411.012
@@ -1517,7 +1518,7 @@ Die Lehrkräfte reichen die Stundenpläne für das neue Schuljahr spätestens bi
 
 Stundenplanabgabe
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1586,7 +1587,7 @@ Lehrmittelverwaltung.
 Folgende Drucksachen werden an Lehrkräfte und Schulbehörden zu Lasten des
 Kantons abgegeben:
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 27
 
 –
@@ -1646,7 +1647,7 @@ Jugendlichen, seine Arbeitsweise und sein Verhalten kennen zu lernen.
 
 Ziel der Schnupperlehre
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1714,7 +1715,7 @@ Die Gestaltung der Schnupperlehre ist grundsätzlich Sache des Lehrbetriebes.
 Der Schüler hat am Schluss einer Schnupperlehre während der Schulzeit dem
 Klassenlehrer einen Bericht oder Beurteilungsbogen abzuliefern.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 29
 
 411.012
@@ -1770,7 +1771,7 @@ Längere Abwesenheiten kann nur der Schulrat unter Bekanntgabe an die Landesschu
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1829,7 +1830,7 @@ SchG.
 
 Der Schulrat kann die Handhabung des Absenzenwesens seinem Präsidenten, einem andern Mitglied oder einer Kommission gemäss Art. 66 SchG übertragen.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 31
 
 411.012
@@ -1876,7 +1877,7 @@ Einbau von Materialräumen für den Schulunterricht usw.
 
 Umbauten
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -1938,16 +1939,17 @@ Die Kursleiter werden für die Tätigkeit nach folgenden Ansätzen entschädigt:
 Fr. 3.-- pro Lektion und Teilnehmer, maximal Fr. 36.--,
 Fr. 6.-- pro Tag und Teilnehmer, maximal Fr. 72.--,
 Fr. 2.50 pro Tag und Teilnehmer als Lagerentschädigung zusätzlich.
-4
+1 Abgeändert (Abs. 4) durch LdsKB vom 16. April 2008 und 18. März 2009 (Inkrafttreten: 1. August
+2009).
 
-Die Abgeltung pro Kurs beträgt höchstens Fr. 1'500 und kann pauschal erfolgen.
-
-1 Abgeändert (Abs. 4) durch LdsKB vom 16. April 2008.
-
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 33
 
 411.012
+
+4
+
+Die Abgeltung pro Kurs beträgt höchstens Fr. 2'500 und kann pauschal erfolgen.
 
 5
 
@@ -1993,7 +1995,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 411.012
 
@@ -2041,7 +2043,7 @@ Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Auf
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – August 2009
 35
 
 411.012
