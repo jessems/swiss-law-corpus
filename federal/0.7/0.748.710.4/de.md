@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2007-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20071002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20071002-de-pdf-a.pdf"
+version: "2009-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20090319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20090319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 2. Oktober 2007)
+(Stand am 6. Mai 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
@@ -436,7 +436,7 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich am 2. Oktober 20075
+Geltungsbereich am 6. Mai 20095
 Vertragsstaaten
 
 Ratifikation
@@ -453,6 +453,7 @@ Argentinienb
 Armenien* a
 Aserbaidschana
 Australienb
+Bahamas* a
 Bahraina
 Bangladescha
 Barbadosa
@@ -477,16 +478,13 @@ Ecuadora
 El Salvadora
 Eritreaa
 Estlanda
+Fidschia
 Finnlandb
 Frankreichb
 Gambiaa
 Georgiena
-Ghanaa
-Grenadaa
-Griechenlandb
 
-1. Oktober
-2003
+1. Oktober 2003
 19. Juli
 1993
 20. Oktober 2004 B
@@ -501,6 +499,8 @@ Griechenlandb
 2000 B
 26. Juni
 2007 B
+21. Mai
+2008 B
 30. Januar
 1996 B
 16. August
@@ -519,8 +519,7 @@ Griechenlandb
 3. Mai
 2004 B
 19. September 2000 B
-4. Oktober
-2001
+4. Oktober 2001
 8. September 1999
 7. Juli
 2004 B
@@ -541,6 +540,8 @@ Griechenlandb
 2. September 2000
 28. August
 2007
+20. Juli
+2008
 21. Juni
 1998
 15. Oktober
@@ -569,8 +570,7 @@ Griechenlandb
 2001
 17. Juli
 2005
-5. Oktober
-1998
+5. Oktober 1998
 17. Dezember 1998
 11. Juni
 2004 B
@@ -580,6 +580,8 @@ Griechenlandb
 1. Dezember 1994 B
 5. März
 1996 B
+11. Juli
+2008 B
 5. Dezember 2001
 21. Mai
 1997
@@ -587,11 +589,6 @@ Griechenlandb
 2000 B
 25. April
 2000 B
-22. April
-1998
-15. Januar
-2002 B
-30. Oktober 1995
 
 1. Juli
 1997
@@ -609,6 +606,7 @@ Griechenlandb
 1998
 21. Juni
 1998
+10. September 2008
 3. Februar
 2002
 21. Juni
@@ -617,19 +615,13 @@ Griechenlandb
 2000
 24. Juni
 2000
-21. Juni
-1998
-16. März
-2002
-21. Juni
-1998
 
 5
 
 10
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.748.710.4
 
@@ -642,8 +634,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ghanaa
+Grenadaa
+Griechenlandb
 Guatemalaa
 Guineaa
+Guyanaa
 Honduras* a
 Indien* b
 Irlanda
@@ -671,6 +667,7 @@ Liechtensteina
 Litauena
 Luxemburga
 Madagaskara
+Malaysia* a
 Maledivena
 Malia
 Maltaa
@@ -682,15 +679,16 @@ Moldaua
 Monacoa
 Mongoleia
 Mosambik* a
-Myanmar* a
-Naurua
-Neuseelanda e
-Nicaraguaa
-Niederlandea
 
+22. April
+1998
+15. Januar
+2002 B
+30. Oktober 1995
 26. November 1997 B
 23. Januar
 2004
+13. Dezember 2007 B
 18. Februar
 2004
 16. November 1999 B
@@ -731,6 +729,7 @@ Niederlandea
 21. November 1996 B
 6. November 2006 B
 23. Dezember 2003
+27. November 2007 B
 22. März
 1999 B
 28. September 2000
@@ -748,19 +747,19 @@ Niederlandea
 22. September 1999 B
 15. März
 2006 B
-1. September 2004 B
-3. April
-2006 B
-19. Dezember 2003
-10. Januar
-2006
-4. Mai
-1998
 
+21. Juni
+1998
+16. März
+2002
+21. Juni
+1998
 21. Juni
 1998
 23. März
 2004
+11. Februar
+2008
 18. April
 2004
 15. Januar
@@ -809,6 +808,8 @@ Niederlandea
 2007
 21. Februar
 2004
+26. Januar
+2008
 21. Mai
 1999
 27. November 2000
@@ -828,16 +829,6 @@ Niederlandea
 21. November 1999
 14. Mai
 2006
-31. Oktober
-2004
-2. Juni
-2006
-17. Februar
-2004
-11. März
-2006
-3. Juli
-1998
 11
 
 0.748.710.4
@@ -851,6 +842,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Myanmar* a
+Naurua
+Neuseelanda e
+Nicaraguaa
+Niederlandea
+Nigera
 Nigeriaa
 Norwegenb
 Omana
@@ -890,13 +887,17 @@ Togoa
 Tongaa
 Trinidad und Tobagoa
 Tschechische Republikb
-Tunesiena
-Türkei*
-Turkmenistana
-Ugandaa
-Ukrainea
-Ungarna
 
+1. September 2004 B
+3. April
+2006 B
+19. Dezember 2003
+10. Januar
+2006
+4. Mai
+1998
+6. März
+2009 B
 10. Mai
 2002 B
 9. Juli
@@ -963,18 +964,19 @@ Ungarna
 2001 B
 25. März
 1993 N
-28. Mai
-1997 B
-14. Dezember 1994
-14. Januar
-2005 B
-2. Juli
-2004 B
-18. März
-1999
-11. Januar
-1994
 
+31. Oktober
+2004
+2. Juni
+2006
+17. Februar
+2004
+11. März
+2006
+3. Juli
+1998
+6. Mai
+2009
 9. Juli
 2002
 21. Juni
@@ -1043,18 +1045,6 @@ Ungarna
 2001
 21. Juni
 1998
-21. Juni
-1998
-21. Juni
-1998
-16. März
-2005
-31. August
-2004
-17. Mai
-1999
-21. Juni
-1998
 
 12
 
@@ -1069,6 +1059,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tunesiena
+Türkei*
+Turkmenistana
+Ugandaa
+Ukrainea
+Ungarna
 Uruguaya
 Usbekistana
 Vanuatua
@@ -1084,6 +1080,17 @@ Kaimaninseln
 Montserrat
 Zyperna
 
+28. Mai
+1997 B
+14. Dezember 1994
+14. Januar
+2005 B
+2. Juli
+2004 B
+18. März
+1999
+11. Januar
+1994
 14. Juni
 2001 B
 9. Juni
@@ -1110,6 +1117,18 @@ Zyperna
 1999
 20. September 2002 B
 
+21. Juni
+1998
+21. Juni
+1998
+16. März
+2005
+31. August
+2004
+17. Mai
+1999
+21. Juni
+1998
 13. August
 2001
 8. August
