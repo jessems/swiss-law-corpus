@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "2007-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20071002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20071002-fr-pdf-a.pdf"
+version: "2009-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20090319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20090319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 3 avril 1995
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 2 octobre 2007)
+(Etat le 6 mai 2009)
 
 Les Etats parties à la présente Convention,
 conscients des incidences des actes de terrorisme sur la sécurité dans le monde,
@@ -320,12 +320,6 @@ rédigés dans les langues française, anglaise, espagnole, russe et arabe.
 
 (Suivent les signatures)
 
-7
-
-0.748.710.4
-
-Aviation
-
 Annexe technique
 1re Partie
 
@@ -334,8 +328,7 @@ Description des explosifs
 I. Les explosifs visés au par. 1 de l’art. 1 de la présente Convention sont ceux qui:
 a)
 
-sont composés d’un ou plusieurs explosifs puissants qui, dans leur forme
-pure, ont une pression de vapeur de moins de 10–4 Pa à la température de
+sont composés d’un ou plusieurs explosifs puissants qui, dans leur forme pure, ont une pression de vapeur de moins de 10–4 Pa à la température de
 25 °C,
 
 b)
@@ -357,6 +350,12 @@ sont fabriqués, ou détenus, en quantité limitée pour laboratoire uniquement
 aux fins de travaux dûment autorisés de recherche, de développement ou
 d’essais d’explosifs nouveaux ou modifiés;
 
+7
+
+0.748.710.4
+
+Aviation
+
 b)
 
 sont fabriqués, ou détenus, en quantité limitée pour laboratoire uniquement
@@ -369,15 +368,12 @@ des fins dûment autorisées de sciences judiciaires, ou
 
 d)
 
-sont destinés à être incorporés ou sont incorporés en tant que partie intégrante dans des engins militaires dûment autorisés, sur le territoire de l’Etat
-de fabrication, dans les trois ans qui suivent l’entrée en vigueur de la présente Convention à l’égard dudit Etat. Les engins ainsi produits pendant
-cette période de trois ans sont considérés être des engins militaires dûment
-autorisés aux termes du par. 4 de l’art. IV de la présente Convention.
+sont destinés à être incorporés ou sont incorporés en tant que partie intégrante dans des engins militaires dûment autorisés, sur le territoire de l’Etat de
+fabrication, dans les trois ans qui suivent l’entrée en vigueur de la présente
+Convention à l’égard dudit Etat. Les engins ainsi produits pendant cette période de trois ans sont considérés être des engins militaires dûment autorisés
+aux termes du par. 4 de l’art. IV de la présente Convention.
 
 III. Dans la présente partie:
-
-8
-
 –
 
 par l’expression «dûment autorisé(e)s» employée aux al. a), b) et c) du
@@ -388,11 +384,7 @@ par. II, il faut entendre permis(es) par les dispositions législatives et régl
 l’expression «explosifs puissants» s’entend notamment de la cyclotétraméthylène-tétranitramine (octogène, HMX), du tétranitrate de pentaérythritol
 (penthrite, PETN) et de la cyclotriméthylènetrinitramine (hexogène, RDX).
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
-
 2e Partie
-
-0.748.710.4
 
 Agents de détection
 
@@ -449,16 +441,16 @@ C7H7NO2
 
 0,5 % en masse
 
-Tout explosif qui, de par sa composition naturelle, contient un des agents de détection désignés à une concentration égale ou supérieure à la concentration minimale
-requise, est considéré comme étant marqué.
+8
 
-9
+Marquage des explosifs plastiques et en feuilles aux fins de détection
 
 0.748.710.4
 
-Aviation
+Tout explosif qui, de par sa composition naturelle, contient un des agents de détection désignés à une concentration égale ou supérieure à la concentration minimale
+requise, est considéré comme étant marqué.
 
-Champ d’application le 2 octobre 20074
+Champ d’application le 6 mai 20094
 Etats parties
 
 Ratification
@@ -476,6 +468,7 @@ Arménie* a
 Australieb
 Autricheb
 Azerbaïdjana
+Bahamas* a
 Bahreïna
 Bangladesha
 Barbadea
@@ -497,13 +490,6 @@ Chine
 Hong Konga c
 Chyprea
 Corée (Sud)* b
-Costa Ricaa
-Croatiea
-Cuba*a
-Danemarka d
-Djiboutia
-Egyptea
-El Salvadora
 
 1er octobre
 1er décembre
@@ -517,6 +503,7 @@ El Salvadora
 26 juin
 31 mai
 4 juillet
+21 mai
 30 janvier
 16 août
 12 septembre
@@ -535,6 +522,10 @@ El Salvadora
 4 novembre
 2 août
 
+4
+
+Entrée en vigueur
+
 2003
 1999 A
 2004 A
@@ -547,6 +538,7 @@ El Salvadora
 2007 A
 1999
 2000 A
+2008 A
 1996 A
 2005 A
 2002 A
@@ -577,6 +569,7 @@ El Salvadora
 28 août
 30 juillet
 2 septembre
+20 juillet
 21 juin
 15 octobre
 11 novembre
@@ -607,6 +600,7 @@ El Salvadora
 2007
 1999
 2000
+2008
 1998
 2005
 2002
@@ -626,71 +620,47 @@ El Salvadora
 2000
 
 22 mars
-20 septembre
-2 janvier
-17 juillet
-24 février
-30 novembre
-5 octobre
-11 juin
-19 juillet
-18 février
-
 2001
-2002 A
+20 septembre 2002 A
+2 janvier
 2002
-2005
-2005 A
-2001 A
-1998
-2004 A
-1993
-2000 A
 
 1er juillet
 19 novembre
 3 mars
-10 septembre
-25 avril
-29 janvier
-4 décembre
-10 août
-21 juin
-18 avril
 
 1997
 2002
 2002
-2005
-2005
-2002
-1998
-2004
-1998
-2000
-
-4
-
-10
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+9
+
+0.748.710.4
+
+Aviation
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Costa Ricaa
+Croatiea
+Cuba*a
+Danemarka d
+Djiboutia
+Egyptea
+El Salvadora
 Emirats arabes unisa
 Equateura
 Erythréea
 Espagneb
 Estoniea
 Etats-Unisb
+Fidjia
 Finlandeb
 Franceb
 Gambiea
@@ -700,6 +670,7 @@ Grèceb
 Grenadea
 Guatemalaa
 Guinéea
+Guyanaa
 Honduras* a
 Hongriea
 Iles Marshalla
@@ -721,22 +692,21 @@ Liechtensteina
 Lituaniea
 Luxembourga
 Macédoinea
-Madagascara
-Maldivesa
-Malia
-Maltea
-Maroca
-Mexiquea
-Moldovaa
-Monacoa
-Mongoliea
 
+17 juillet
+24 février
+30 novembre
+5 octobre
+11 juin
+19 juillet
+18 février
 21 décembre
 15 décembre
 1er décembre
 31 mai
 5 mars
 9 avril
+11 juillet
 5 décembre
 21 mai
 20 juin
@@ -746,6 +716,7 @@ Mongoliea
 15 janvier
 26 novembre
 23 janvier
+13 décembre
 18 février
 11 janvier
 6 février
@@ -767,26 +738,25 @@ Mongoliea
 21 novembre
 6 novembre
 21 septembre
-23 décembre
-22 mars
-28 septembre
-15 novembre
-26 mai
-9 avril
-1er décembre
-14 mai
-22 septembre
 
-0.748.710.4
+10
 
 Entrée en vigueur
 
+2005
+2005 A
+2001 A
+1998
+2004 A
+1993
+2000 A
 1992 A
 1995
 1994 A
 1994
 1996 A
 1997
+2008 A
 2001
 1997
 2000 A
@@ -796,6 +766,7 @@ Entrée en vigueur
 2002 A
 1997 A
 2004
+2007 A
 2004
 1994
 2003 A
@@ -817,22 +788,21 @@ Entrée en vigueur
 1996 A
 2006 A
 1998 A
-2003
-1999 A
-2000
-1994 A
-1999 A
-1992
-1997 A
-1998 A
-1999 A
 
+10 septembre
+25 avril
+29 janvier
+4 décembre
+10 août
+21 juin
+18 avril
 21 juin
 21 juin
 21 juin
 21 juin
 21 juin
 21 juin
+10 septembre
 3 février
 21 juin
 19 août
@@ -842,6 +812,7 @@ Entrée en vigueur
 16 mars
 21 juin
 23 mars
+11 février
 18 avril
 21 juin
 7 avril
@@ -863,22 +834,21 @@ Entrée en vigueur
 21 juin
 5 janvier
 20 novembre
-21 février
-21 mai
-27 novembre
-21 juin
-25 juillet
-21 juin
-21 juin
-13 juillet
-21 novembre
 
+2005
+2005
+2002
+1998
+2004
+1998
+2000
 1998
 1998
 1998
 1998
 1998
 1998
+2008
 2002
 1998
 2000
@@ -888,6 +858,7 @@ Entrée en vigueur
 2002
 1998
 2004
+2008
 2004
 1998
 2003
@@ -909,20 +880,10 @@ Entrée en vigueur
 1998
 2007
 1998
-2004
-1999
-2000
-1998
-1999
-1998
-1998
-1998
-1999
-11
+
+Marquage des explosifs plastiques et en feuilles aux fins de détection
 
 0.748.710.4
-
-Aviation
 
 Etats parties
 
@@ -931,10 +892,21 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Madagascara
+Malaisie* a
+Maldivesa
+Malia
+Maltea
+Maroca
+Mexiquea
+Moldovaa
+Monacoa
+Mongoliea
 Mozambique* a
 Myanmar* a
 Naurua
 Nicaraguaa
+Nigera
 Nigériaa
 Norvègeb
 Nouvelle-Zélandea e
@@ -965,18 +937,21 @@ Saint-Kitts-et-Nevisa
 Samoaa
 Sénégala
 Serbiea
-Seychellesa
-Singapoura
-Slovaquieb
-Slovéniea
-Soudana
-Sri Lankaa
-Suèdeb
-Suissea
-Surinamea
-Swazilanda
-Syrie*a
 
+23 décembre 2003
+27 novembre 2007 A
+22 mars
+1999 A
+28 septembre 2000
+15 novembre 1994 A
+26 mai
+1999 A
+9 avril
+1992
+1er décembre 1997 A
+14 mai
+1998 A
+22 septembre 1999 A
 15 mars
 2006 A
 1er septembre 2004 A
@@ -984,6 +959,8 @@ Syrie*a
 2006 A
 10 janvier
 2006
+6 mars
+2009 A
 10 mai
 2002 A
 9 juillet
@@ -1035,32 +1012,22 @@ Syrie*a
 2004
 22 juin
 2006 A
-14 août
-2003 A
-20 janvier
-2003 A
-20 mars
-1995 S
-5 juin
-2000 A
-25 mai
-2000 A
-11 octobre
-2001 A
-5 avril
-2007
-3 avril
-1995
-27 mars
-2003 A
-13 mai
-2003 A
-29 septembre 2004
 
+21 février
+26 janvier
+21 mai
+27 novembre
+21 juin
+25 juillet
+21 juin
+21 juin
+13 juillet
+21 novembre
 14 mai
 31 octobre
 2 juin
 11 mars
+6 mai
 9 juillet
 21 juin
 17 février
@@ -1091,24 +1058,22 @@ Syrie*a
 7 septembre
 11 avril
 21 août
-13 octobre
-21 mars
-21 juin
-4 août
-24 juillet
-10 décembre
-4 juin
-21 juin
-26 mai
-12 juillet
-28 novembre
 
-12
-
+2004
+2008
+1999
+2000
+1998
+1999
+1998
+1998
+1998
+1999
 2006
 2004
 2006
 2006
+2009
 2002
 1998
 2004
@@ -1139,25 +1104,28 @@ Syrie*a
 1998
 2004
 2006
-2003
-2003
-1998
-2000
-2000
-2001
-2007
-1998
-2003
-2003
-2004
+11
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+0.748.710.4
+
+Aviation
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Seychellesa
+Singapoura
+Slovaquieb
+Slovéniea
+Soudana
+Sri Lankaa
+Suèdeb
+Suissea
+Surinamea
+Swazilanda
+Syrie*a
 Tadjikistana
 Tanzaniea
 Thaïlande* a
@@ -1173,6 +1141,17 @@ Vanuatua
 Yémen* a
 Zambieb
 
+14 août
+20 janvier
+20 mars
+5 juin
+25 mai
+11 octobre
+5 avril
+3 avril
+27 mars
+13 mai
+29 septembre
 18 juillet
 11 février
 25 janvier
@@ -1197,10 +1176,21 @@ c
 d
 e
 
-0.748.710.4
+12
 
 Entrée en vigueur
 
+2003 A
+2003 A
+1995 S
+2000 A
+2000 A
+2001 A
+2007
+1995
+2003 A
+2003 A
+2004
 2006 A
 2003 A
 2006 A
@@ -1216,6 +1206,17 @@ Entrée en vigueur
 2007 A
 1995 A
 
+13 octobre
+21 mars
+21 juin
+4 août
+24 juillet
+10 décembre
+4 juin
+21 juin
+26 mai
+12 juillet
+28 novembre
 16 septembre
 12 avril
 26 mars
@@ -1231,6 +1232,17 @@ Entrée en vigueur
 2 septembre
 21 juin
 
+2003
+2003
+1998
+2000
+2000
+2001
+2007
+1998
+2003
+2003
+2004
 2006
 2003
 2006
@@ -1249,8 +1261,9 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site internet de l’Organisation de l’aviation civile
-internationale (OACI): http://www.icao.int ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+internationale (OACI): http://www.icao.int/icao/fr/leb/treaty_f.htm ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il n’est
 pas un Etat producteur.
 Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il est
@@ -1260,11 +1273,3 @@ convention est applicable à la Région administrative spéciale (RAS) de Hong K
 partir du 1er juillet 1997.
 La Convention n'est pas applicable aux Iles Féroé.
 La Convention n'est pas applicable aux Tokélaou.
-
-13
-
-0.748.710.4
-
-14
-
-Aviation

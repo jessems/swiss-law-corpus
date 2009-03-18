@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.)"
 lang: "it"
-version: "2007-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20071002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20071002-it-pdf-a.pdf"
+version: "2009-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20090319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20090319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995
 Entrata in vigore per la Svizzera il 21 giugno 1998
 
-(Stato 2 ottobre 2007)
+(Stato 6 maggio 2009)
 
 Gli Stati contraenti alla presente Convenzione,
 consapevoli delle incidenze degli atti di terrorismo sulla sicurezza nel mondo,
@@ -456,24 +456,375 @@ Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
 0.748.710.4
 
-Campo d’applicazione il 2 ottobre 20075
+Campo d'applicazione il 19 marzo 2009
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione
-di successione (S)
+
+Afghanistana
+Andorra* a
+Armenia* a
+Australiab
+Bangladesha
+Barbadosa
+Belgioa
+Benina
+Bhutana
+Boliviaa
+Bosnia e Erzegovinab
+Burkina Fasoa
+Capo Verdea
+Ciproa
+Corea (Sud)* b
+Costa Ricaa
+Croaziaa
+Danimarcaa c
+Filippinea
+Giamaicaa
+Gibutia
+Grenadaa
+Guineaa
+Honduras* a
+Irlandaa
+Islandaa
+Isole Marshalla
+Italiaa
+Kenyaa
+Libiaa
+Liechtensteina
+Lussemburgoa
+Madagascara
+Mozambico* a
+Myanmar* a
+Naurua
+Nicaraguaa
+Nigeriaa
+Nuova Zelandaa d
+Perù*
+Poloniab
+Portogalloa
+
+1° ottobre
+17 maggio
+22 luglio
+26 giugno
+16 agosto
+12 settembre
+16 aprile
+30 marzo
+26 agosto
+1° febbraio
+3 maggio
+7 luglio
+4 novembre
+20 settembre
+2 gennaio
+17 luglio
+24 febbraio
+5 ottobre
+17 dicembre
+18 agosto
+11 giugno
+15 gennaio
+23 gennaio
+18 febbraio
+15 luglio
+24 maggio
+6 febbraio
+26 settembre
+22 ottobre
+10 ottobre
+4 dicembre
+6 novembre
+23 dicembre
+15 marzo
+1° settembre
+3 aprile
+10 gennaio
+10 maggio
+19 dicembre
+7 febbraio
+26 settembre
+9 ottobre
+
+Entrata in vigore
+
+2003
+2006 A
+2005 A
+2007 A
+2005 A
+2002 A
+2007
+2004 A
+2005 A
+2002
+2004 A
+2004 A
+2002 A
+2002 A
+2002
+2005
+2005 A
+1998
+2003
+2005 A
+2004 A
+2002 A
+2004
+2004
+2003 A
+2002 A
+2003 A
+2002 A
+2002 A
+2002 A
+2002 A
+2006 A
+2003
+2006 A
+2004 A
+2006 A
+2006
+2002 A
+2003
+1996
+2006 A
+2002 A
+
+30 novembre
+16 luglio
+20 settembre
+28 agosto
+15 ottobre
+11 novembre
+15 giugno
+29 maggio
+25 ottobre
+2 aprile
+2 luglio
+5 settembre
+3 gennaio
+19 novembre
+3 marzo
+10 settembre
+25 aprile
+4 dicembre
+15 febbraio
+17 ottobre
+10 agosto
+16 marzo
+23 marzo
+18 aprile
+13 settembre
+23 luglio
+7 aprile
+25 novembre
+21 dicembre
+9 dicembre
+2 febbraio
+5 gennaio
+21 febbraio
+14 maggio
+31 ottobre
+2 giugno
+11 marzo
+9 luglio
+17 febbraio
+21 giugno
+25 novembre
+8 dicembre
+
+2003
+2006
+2005
+2007
+2005
+2002
+2007
+2004
+2005
+2002
+2004
+2004
+2003
+2002
+2002
+2005
+2005
+1998
+2004
+2005
+2004
+2002
+2004
+2004
+2003
+2002
+2003
+2002
+2002
+2002
+2003
+2007
+2004
+2006
+2004
+2006
+2006
+2002
+2004
+1998
+2006
+2002
+
+11
+
+0.748.710.4
+
+Aviazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Isole Vergini britanniche
+Russiab
+Saint Kitts e Nevisa
+Seicellea
+Senegala
+Serbiaa
+Singaporea
+Surinamea
+Sveziab
+Swazilanda
+Tagikistana
+Tanzaniaa
+Thailandia* a
+Togoa
+Tongaa
+Turkmenistana
+Ugandaa
+Vanuatua
+Yemen* a
+
+27 novembre
+19 settembre
+9 maggio
+14 agosto
+11 febbraio
+22 giugno
+20 gennaio
+27 marzo
+5 aprile
+13 maggio
+18 luglio
+11 febbraio
+25 gennaio
+22 luglio
+10 dicembre
+14 gennaio
+2 luglio
+25 gennaio
+4 luglio
+
+*
+
+a
+
+Entrata in vigore
+
+2000
+2007
+2002 A
+2003 A
+2004
+2006 A
+2003 A
+2003 A
+2007
+2003 A
+2006 A
+2003 A
+2006 A
+2003
+2002 A
+2005 A
+2004 A
+2006 A
+2007 A
+
+26 gennaio
+18 novembre
+8 luglio
+13 ottobre
+11 aprile
+21 agosto
+21 marzo
+26 maggio
+4 giugno
+12 luglio
+16 settembre
+12 aprile
+26 marzo
+20 settembre
+8 febbraio
+16 marzo
+31 agosto
+26 marzo
+2 settembre
+
+2001
+2007
+2002
+2003
+2004
+2006
+2003
+2003
+2007
+2003
+2006
+2003
+2006
+2003
+2003
+2005
+2004
+2006
+2007
+
+Riserve e dichiarazioni vedi qui appresso
+
+Conformemente al par. 2 dell'art.XIII della Convenzione, questo Stato Parte dichiara di non
+essere uno Stato produttore.
+b Conformemente al par. 2 dell'art. XIII della Convenzione, questo Stato Parte dichiara di
+essere uno Stato produttore.
+c La Convenzione non vale per le Isole Faeröer.
+d La convenzione non vale per Tokelau.
+
+12
+
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+
+0.748.710.4
+
+Campo d'applicazione il 6 maggio 20095
+Stati partecipanti
 
 Afghanistana
 Albaniaa
-Algeria*a
+Algeria* a
 Andorra* a
-Arabia Saudita*a
+Arabia Saudita* a
 Argentinab
 Armenia* a
 Australiab
 Austriab
 Azerbaigiana
+Bahamas* a
 Bahreina
 Bangladesha
 Barbadosa
@@ -490,6 +841,7 @@ Burkina Fasoa
 Cameruna
 Canadab
 Capo Verdea
+Ceca, Repubblicab
 Cilea
 Cina
 Hong Konga c
@@ -497,12 +849,18 @@ Ciproa
 Corea (Sud)* b
 Costa Ricaa
 Croaziaa
-Cuba*a
+Cuba* a
 Danimarcaa d
 Ecuadora
 Egittoa
-El Salvadora
-Emirati Arabi Unitia
+5
+
+Ratifica
+Adesione (A)
+Dichiarazione
+di successione (S)
+
+Entrata in vigore
 
 1° ottobre
 20 ottobre
@@ -514,6 +872,7 @@ Emirati Arabi Unitia
 26 giugno
 31 maggio
 4 luglio
+21 maggio
 30 gennaio
 16 agosto
 12 settembre
@@ -530,6 +889,7 @@ Emirati Arabi Unitia
 3 giugno
 29 novembre
 4 novembre
+25 marzo
 2 agosto
 
 2003
@@ -542,6 +902,7 @@ Emirati Arabi Unitia
 2007 A
 1999
 2000 A
+2008 A
 1996 A
 2005 A
 2002 A
@@ -558,6 +919,7 @@ Emirati Arabi Unitia
 1998 A
 1996
 2002 A
+1993 S
 2000
 
 30 novembre
@@ -570,6 +932,7 @@ Emirati Arabi Unitia
 28 agosto
 30 luglio
 2 settembre
+20 luglio
 21 giugno
 15 ottobre
 11 novembre
@@ -586,6 +949,7 @@ Emirati Arabi Unitia
 2 agosto
 21 giugno
 3 gennaio
+21 giugno
 1° ottobre
 
 2003
@@ -598,6 +962,7 @@ Emirati Arabi Unitia
 2007
 1999
 2000
+2008
 1998
 2005
 2002
@@ -614,6 +979,7 @@ Emirati Arabi Unitia
 1998
 1998
 2003
+1998
 2000
 
 22 marzo
@@ -625,8 +991,6 @@ Emirati Arabi Unitia
 5 ottobre
 15 dicembre
 19 luglio
-18 febbraio
-21 dicembre
 
 2001
 2002 A
@@ -637,8 +1001,6 @@ Emirati Arabi Unitia
 1998
 1995
 1993
-2000 A
-1992 A
 
 1° luglio
 19 novembre
@@ -648,8 +1010,6 @@ Emirati Arabi Unitia
 29 gennaio
 4 dicembre
 21 giugno
-21 giugno
-18 aprile
 21 giugno
 
 1997
@@ -661,31 +1021,30 @@ Emirati Arabi Unitia
 1998
 1998
 1998
-2000
-1998
-
-5
-
-Entrata in vigore
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
-11
+13
 
 0.748.710.4
 
 Aviazione
-
-Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione
 di successione (S)
 
+Entrata in vigore
+
+Stati partecipanti
+
+El Salvadora
+Emirati Arabi Unitia
 Eritreaa
 Estoniaa
+Figia
 Filippinea
 Finlandiab
 Franciab
@@ -701,10 +1060,12 @@ Greciab
 Grenadaa
 Guatemalaa
 Guineaa
+Guyanaa
 Honduras* a
 India* b
 Irlandaa
 Islandaa
+Isole Marshalla
 Italiaa
 Kazachistana
 Kenyaa
@@ -718,113 +1079,84 @@ Lituaniaa
 Lussemburgoa
 Macedoniaa
 Madagascara
+Malaysia* a
 Maldivea
 Malia
 Maltaa
 Maroccoa
-Marshall, Isolea
-Messicoa
-Moldaviaa
-Monacoa
-Mongoliaa
-Mozambico* a
 
-1° dicembre
+18 febbraio 2000 A
+21 dicembre 1992 A
+1° dicembre 1994 A
 5 marzo
-17 dicembre
-5 dicembre
+1996 A
+11 luglio
+2008 A
+17 dicembre 2003
+5 dicembre 2001
 21 maggio
+1997
 20 giugno
+2000 A
 25 aprile
-17 dicembre
+2000 A
+17 dicembre 1998
 22 aprile
+1998
 18 agosto
-26 settembre
-11 giugno
-23 maggio
-30 ottobre
-15 gennaio
-26 novembre
-23 gennaio
-18 febbraio
-16 novembre
-15 luglio
-24 maggio
-26 settembre
-18 maggio
-22 ottobre
-14 luglio
-18 marzo
-17 agosto
-26 novembre
-10 ottobre
-4 dicembre
-21 novembre
-6 novembre
-21 settembre
-23 dicembre
-22 marzo
-28 settembre
-15 novembre
-26 maggio
-6 febbraio
-9 aprile
-1° dicembre
-14 maggio
-22 settembre
-15 marzo
-
-12
-
-Entrata in vigore
-
-1994 A
-1996 A
-2003
-2001
-1997
-2000 A
-2000 A
-1998
-1998
 2005 A
-1997 A
+26 settembre 1997 A
+11 giugno
 2004 A
+23 maggio
 1996
+30 ottobre
 1995
+15 gennaio
 2002 A
-1997 A
+26 novembre 1997 A
+23 gennaio
 2004
-2004
-1999 A
+13 dicembre 2007 A
+18 febbraio 2004
+16 novembre 1999 A
+15 luglio
 2003 A
+24 maggio
 2002 A
-2002 A
+6 febbraio 2003 A
+26 settembre 2002 A
+18 maggio
 1995 A
+22 ottobre
 2002 A
+14 luglio
 2000 A
+18 marzo
 1996
+17 agosto
 1999 A
-1997
+26 novembre 1997
+10 ottobre
 2002 A
-2002 A
-1996 A
-2006 A
-1998 A
-2003
+4 dicembre 2002 A
+21 novembre 1996 A
+6 novembre 2006 A
+21 settembre 1998 A
+23 dicembre 2003
+27 novembre 2007 A
+22 marzo
 1999 A
-2000
-1994 A
+28 settembre 2000
+15 novembre 1994 A
+26 maggio
 1999 A
-2003 A
-1992
-1997 A
-1998 A
-1999 A
-2006 A
 
+18 aprile
 21 giugno
 21 giugno
+21 giugno
+10 settembre
 15 febbraio
 3 febbraio
 21 giugno
@@ -840,10 +1172,12 @@ Entrata in vigore
 16 marzo
 21 giugno
 23 marzo
+11 febbraio
 18 aprile
 15 gennaio
 13 settembre
 23 luglio
+7 aprile
 25 novembre
 21 giugno
 21 dicembre
@@ -857,19 +1191,19 @@ Entrata in vigore
 5 gennaio
 20 novembre
 21 febbraio
+26 gennaio
 21 maggio
 27 novembre
 21 giugno
 25 luglio
-7 aprile
-21 giugno
-21 giugno
-13 luglio
-21 novembre
-14 maggio
 
+14
+
+2000
 1998
 1998
+1998
+2008
 2004
 2002
 1998
@@ -885,10 +1219,12 @@ Entrata in vigore
 2002
 1998
 2004
+2008
 2004
 2000
 2003
 2002
+2003
 2002
 1998
 2002
@@ -902,29 +1238,34 @@ Entrata in vigore
 2007
 1998
 2004
+2008
 1999
 2000
 1998
 1999
-2003
-1998
-1998
-1998
-1999
-2006
 
 Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
-Stati partecipanti
+0.748.710.4
 
 Ratifica
 Adesione (A)
 Dichiarazione
 di successione (S)
 
+Entrata in vigore
+
+Stati partecipanti
+
+Messicoa
+Moldovaa
+Monacoa
+Mongoliaa
+Mozambico* a
 Myanmar* a
 Naurua
 Nicaraguaa
+Nigera
 Nigeriaa
 Norvegiab
 Nuova Zelandaa e
@@ -945,7 +1286,6 @@ Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
-Repubblica Cecab
 Romaniaa
 Russiab
 Saint Kitts e Nevisa
@@ -961,109 +1301,90 @@ Spagnab
 Sri Lankaa
 Stati Unitib
 Sudafricab
-Sudana
-Surinamea
-Sveziab
-Svizzerab
-Swazilanda
 
-1° settembre
-3 aprile
-10 gennaio
-10 maggio
-9 luglio
-19 dicembre
-13 dicembre
-4 maggio
-30 novembre
-21 aprile
-15 ottobre
-7 febbraio
-26 settembre
-9 ottobre
-9 novembre
-28 aprile
-31 agosto
-31 agosto
-31 agosto
-31 agosto
-27 novembre
-31 agosto
-31 agosto
-25 marzo
-21 settembre
-19 settembre
-9 maggio
-9 luglio
-14 agosto
-11 febbraio
-22 giugno
-20 gennaio
-29 settembre
-20 marzo
-5 giugno
-31 maggio
-11 ottobre
 9 aprile
-1° dicembre
-25 maggio
-27 marzo
-5 aprile
-3 aprile
-13 maggio
-
-0.748.710.4
-
-Entrata in vigore
-
-2004 A
-2006 A
-2006
-2002 A
 1992
-2003
-2001 A
+1° dicembre 1997 A
+14 maggio
+1998 A
+22 settembre 1999 A
+15 marzo
+2006 A
+1° settembre 2004 A
+3 aprile
+2006 A
+10 gennaio
+2006
+6 marzo
+2009 A
+10 maggio
+2002 A
+9 luglio
+1992
+19 dicembre 2003
+13 dicembre 2001 A
+4 maggio
 1998
-2001 A
+30 novembre 2001 A
+21 aprile
 1996 A
+15 ottobre
 2004 A
-1996
-2006 A
+7 febbraio 1996
+26 settembre 2006 A
+9 ottobre
 2002 A
-1998 A
+9 novembre 1998 A
+28 aprile
 1997
+31 agosto
 1999
+31 agosto
 1999
+31 agosto
 1999
+31 agosto
 1999
-2000
+27 novembre 2000
+31 agosto
 1999
+31 agosto
 1999
-1993 S
-1998 A
-2007
+21 settembre 1998 A
+19 settembre 2007
+9 maggio
 2002 A
+9 luglio
 1998 A
+14 agosto
 2003 A
-2004
+11 febbraio 2004
+22 giugno
 2006 A
+20 gennaio
 2003 A
-2004 A
+29 settembre 2004 A
+20 marzo
 1995 S
+5 giugno
 2000 A
+31 maggio
 1994
+11 ottobre
 2001 A
+9 aprile
 1997
-1999 A
-2000 A
-2003 A
-2007
-1995
-2003 A
+1° dicembre 1999 A
 
+21 giugno
+21 giugno
+13 luglio
+21 novembre
+14 maggio
 31 ottobre
 2 giugno
 11 marzo
+6 maggio
 9 luglio
 21 giugno
 17 febbraio
@@ -1084,7 +1405,6 @@ Entrata in vigore
 26 gennaio
 30 ottobre
 30 ottobre
-21 giugno
 20 novembre
 18 novembre
 8 luglio
@@ -1100,15 +1420,16 @@ Entrata in vigore
 10 dicembre
 21 giugno
 30 gennaio
-24 luglio
-26 maggio
-4 giugno
-21 giugno
-12 luglio
 
+1998
+1998
+1998
+1999
+2006
 2004
 2006
 2006
+2009
 2002
 1998
 2004
@@ -1130,7 +1451,6 @@ Entrata in vigore
 1999
 1999
 1998
-1998
 2007
 2002
 1998
@@ -1145,12 +1465,7 @@ Entrata in vigore
 2001
 1998
 2000
-2000
-2003
-2007
-1998
-2003
-13
+15
 
 0.748.710.4
 
@@ -1163,6 +1478,11 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Sudana
+Surinamea
+Sveziab
+Svizzerab
+Swazilanda
 Tagikistana
 Tanzaniaa
 Thailandia* a
@@ -1181,6 +1501,11 @@ Vanuatua
 Yemen* a
 Zambiaa
 
+25 maggio
+27 marzo
+5 aprile
+3 aprile
+13 maggio
 18 luglio
 11 febbraio
 25 gennaio
@@ -1208,10 +1533,15 @@ c
 d
 e
 
-14
+16
 
 Entrata in vigore
 
+2000 A
+2003 A
+2007
+1995
+2003 A
 2006 A
 2003 A
 2006 A
@@ -1230,6 +1560,11 @@ Entrata in vigore
 2007 A
 1995 A
 
+24 luglio
+26 maggio
+4 giugno
+21 giugno
+12 luglio
 16 settembre
 12 aprile
 26 marzo
@@ -1248,6 +1583,11 @@ Entrata in vigore
 2 settembre
 21 giugno
 
+2000
+2003
+2007
+1998
+2003
 2006
 2003
 2006
@@ -1266,12 +1606,11 @@ Entrata in vigore
 2007
 1998
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo in inglese può essere consultato sul sito Internet dell’Organizzazione
-dell’aviazione civile internazionale: http://www.icao.int/icao/fr/leb/treaty_f.htm oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Riserve e dichiarazioni
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/icao/fr/leb/treaty_f.htm oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Conformemente al par. 2 dell’art. XIII della Convenzione questo Stato Parte dichiara di
 non essere uno Stato produttore.
 Conformemente al par. 2 dell’art. XIII della Convenzione questo Stato Parte dichiara di
