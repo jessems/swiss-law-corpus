@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.510"
 title: "Verordnung über die Gebühren der kantonalen Verwaltung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/5509/de"
+version: "2009-03-23"
+source: "https://www.lexfind.ch/tolv/5510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1466"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -18,7 +18,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 Verordnung
 über die Gebühren der kantonalen Verwaltung
 (GebV)
-vom 25. Juni 2007
+vom 25. Juni 20071
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
@@ -70,10 +70,6 @@ bis 6000.–
 bis 2000.–
 bis 2000.–
 
-60.–
-
-bis 3000.–
-
 Standeskommission
 - Entlassung aus dem Schweizerbürger- und Landrecht
 - Entlassung aus dem Landrecht (durch Erwerb eines Kantonsbürgerrechtes)
@@ -88,19 +84,23 @@ Grundwasser über die Kantonsgrenze
 - Bewilligung einer Lotterie oder Tombola, 2 % der
 Lossumme
 - Ausnahmebewilligung nach Art. 64 Baugesetz
-- Bewilligung oder Verfügung im Interesse eines
-Privaten, für welche nicht eine anderweitige Gebühr festgesetzt ist
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+1 Mit Revision vom 23. März 2009.
+
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
 2
 
+- Bewilligung oder Verfügung im Interesse eines
+Privaten, für welche nicht eine anderweitige Gebühr festgesetzt ist
 - Rekursentscheid
 
 60.–
+60.–
 
+bis 3000.–
 bis 5000.–
 
 zuzüglich allfällige
@@ -126,8 +126,8 @@ Departement und Amtsstellen allgemein
 - Entscheide, Verfügungen, Bewilligungen
 60.– bis 5000.–
 - Durchführung von Sachabklärungen, Umweltverträglichkeitsprüfungen, Augenscheinen, Erstellung von Gutachten, Expertisen, Umweltverträglichkeitsberichten und dgl. durch Amtsstellen oder
-deren Beauftragte
 nach Aufwand
+deren Beauftragte
 
 2120
 
@@ -169,25 +169,20 @@ nach Aufwand
 22
 
 Erziehungsdepartement
-Fachkommission Denkmalpflege
 
-30.–
-
-bis 500.–
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
 3
 
+Fachkommission Denkmalpflege
+
 23
 
-Finanzdepartement
-- Mahnung, wobei vorerst eine gebührenfreie Zahlungserinnerung zugestellt wird
-- Anhebung der Betreibung (Art. 163 StG)
-Begehren um Rechtsöffnung, dem der Richter
-entspricht
+30.–
+
+bis 500.–
 
 30.–
 20.–
@@ -197,6 +192,12 @@ bis 200.–
 60.–
 
 bis 500.–
+
+Finanzdepartement
+- Mahnung, wobei vorerst eine gebührenfreie Zahlungserinnerung zugestellt wird
+- Anhebung der Betreibung (Art. 163 StG)
+Begehren um Rechtsöffnung, dem der Richter
+entspricht
 
 2310
 
@@ -212,8 +213,8 @@ gebührenfrei
 1.–
 - Allgemeine Auskünfte für private Zwecke, wenn
 der Aufwand über das normale Mass hinausgeht
-(wird erst bei einem Zeitaufwand ab 20 Min. berechnet)
-nach Aufwand
+(wird erst bei einem Zeitaufwand ab 20 Min. benach Aufwand
+rechnet)
 - Mahngebühr bei Zahlungsverzug (Art. 160 StG
 und Art. 53 StVO)
 30.–
@@ -241,7 +242,7 @@ Minimalgebühr
 
 60.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -249,13 +250,13 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 - Nachschätzungen von Um- oder Erweiterungsbauten oder Neuschätzung auf Begehren des Eigentümers (Die Gebühr beträgt 1 ‰ der Differenz
 bis Fr. 700'000.– zuzüglich 0,2 ‰ des darüberliegenden Betrages. Für eingereichte kubische Berechnungen sowie Bauabrechnungen kann von
-der Gebühr 20 % abgezogen werden.)
 60.– bis 1000.–
+der Gebühr 20 % abgezogen werden.)
 - Für eine bestehende Schätzung, für welche die in
 Lemma 1 und 2 aufgeführten Gründe nicht zutreffen, aber von Amtes wegen infolge veränderter
 Baukosten und Geldwertverhältnisse usw. neu
-überprüft wird, entfallen die Gebühren.
 10.– bis 300.–
+überprüft wird, entfallen die Gebühren.
 - Schriftliche Auskunft oder Auszug aus dem
 Schätzungskataster
 10.– bis 30.–
@@ -309,7 +310,7 @@ bis 1000.–
 
 bis 500.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -379,7 +380,7 @@ die Entschädigung aus der Staatskasse entrichtet.
 Im Todesfalle werden die Entschädigungen und Barauslagen zu Lasten des Nachlasses erhoben. Ein
 allfälliger Fehlbetrag geht zu Lasten des Staates.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -401,8 +402,8 @@ einer Praxis
 200.– bis 1000.–
 - Bewilligung für die Ausübung von anderen Berufen im Gesundheitswesen (die Inspektion von
 Räumlichkeiten und Einrichtungen wird separat in
-Rechnung gestellt)
 200.– bis 1000.–
+Rechnung gestellt)
 - Bewilligung für die Herstellung von (Tier-)Arzneimitteln
 200.–
 bis 2000.–
@@ -423,8 +424,8 @@ Apotheken, Drogerien und anderen Detailhandelsbetrieben, die (Tier-)Arzneimittel
 200.– bis 1000.–
 - ohne wesentliche Beanstandungen
 - ausserordentliche Inspektion, mit wesentlichen
-Beanstandungen oder Nachinspektion
 nach Aufwand
+Beanstandungen oder Nachinspektion
 - Prüfung und Bewilligung der Schmerzausschaltung durch das Veterinäramt
 150.– bis 250.–
 - Bewilligung für den Betrieb einer Einrichtung der
@@ -436,7 +437,7 @@ Gesundheitswesen
 - Abweisungen von Bewilligungen
 250.– bis 1000.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -469,7 +470,7 @@ wurde
 Bewilligung ausserkantonale Gesuche, pro Standort
 20.–
 
-2532
+25321
 
 Verwaltungspolizei
 - Reisendenbewilligung
@@ -490,14 +491,13 @@ Einwohnerkontrolle
 Verlängerung für ein weiteres Jahr
 - Wohnsitzbescheinigung
 - Anmeldung zur zivilrechtlichen Wohnsitznahme
-pro erwachsene Person (Schweizer * /Ausländer)
+pro erwachsene Person (Schweizer*/Ausländer)
 pro Kind (bis vollendetes 18. Altersjahr)
 - Anmeldung für Wochenaufenthalter / Grenzgänger für ein Jahr
 Verlängerung für ein weiteres Jahr
 - Zivilstandsänderung, Adressänderung, Umregistrierung
 - Adressauskünfte, Überprüfen der Personalien
 Bestätigungen
-Passbüro
 
 15.–
 10.–
@@ -510,14 +510,16 @@ Passbüro
 1.– bis 8.–
 pro Adresse
 
+1 Abgeändert durch Ausländerverordnung vom 23. März 2009.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
 8
 
+Passbüro
 - Reisepass
 - biometrischer Reisepass
 - provisorischer Reisepass
@@ -558,14 +560,10 @@ ressänderung
 20.– bis 70.–
 - Erteilung von Auskünften (schriftlich)
 10.– bis 70.–
-- Grenzkarte im kleinen Grenzverkehr
-30.– bis 100.–
-Verlängerung
-20.– bis 80.–
 - Erlass einer Verfügung
 60.– bis 1000.–
-- Bussenentscheide/Verwarnungen
-bis 2000.–
+- Verwarnungen
+bis 250.–
 Arbeitsbewilligung
 - Jahresaufenthalter (pro Einheit)
 - Praktikanten, Au-pairs, andere Kurzaufenthalter
@@ -594,7 +592,7 @@ bis 70.–
 70.– + eidg. Tarif
 300.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -661,8 +659,8 @@ Für jede weitere Tanksäule wird ein Zuschlag von
 - Durchlaufzähler mit grossen Durchflussleistungen nach Aufwand
 - Weitere Auslagen im Sinne von Art. 6 Abs. 4 der
 Verordnung über die Eich- und Kontrollgebühren
-im Messwesen vom 23. November 2005 (Eichgebührenverordnung)
-nach Aufwand
+im Messwesen vom 23. November 2005 (Eichgenach Aufwand
+bührenverordnung)
 2540
 
 Kantonspolizei
@@ -679,7 +677,7 @@ Fahrzeuge, auswärtige Dienste, Gewahrsam
 4.–, mind. 60.–
 nach Aufwand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -766,7 +764,7 @@ nach Aufwand
 500.–
 nach Aufwand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -846,7 +844,7 @@ Staatsanwaltschaft und Jugendanwaltschaft
 bis 250.–
 bis 250.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -935,7 +933,7 @@ nach Aufwand
 
 bis 500.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -955,8 +953,8 @@ Veterinärwesen
 - für Inspektionen, Kontrollen, Probenahmen,
 Abnahme von Prüfungen, Expertisen, Berichte,
 Verfügungen, Genehmigungen, Bewilligungen,
-Zeugnisse und andere Verrichtungen
 130.– pro Stunde
+Zeugnisse und andere Verrichtungen
 - tierärztliche Abklärungen im Sinne von Art. 10
 und 13 des Hundegesetzes
 140.– pro Stunde
@@ -975,8 +973,8 @@ Kanton
 - Wegentschädigung, mit Auto, je Kilometer (ausserhalb des Kantons)
 2.–
 - Schreibgrundgebühr für Bewilligungen, Verfügungen, Verwarnungen, Ermahnungen und andere
-schriftliche Bescheinigungen (inkl. geringe Abklärungen)
-60.–
+schriftliche Bescheinigungen (inkl. geringe Abklä60.–
+rungen)
 - Unterzeichnung von Zeugnissen und Beglaubigungen
 20.–
 - Mahngebühr für ausstehende Viehhandelskontrollen
@@ -1014,7 +1012,7 @@ Fr. 3'000.–)
 
 bis 500.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1073,7 +1071,7 @@ keine Gebühr
 150.–
 nach Aufwand
 nach Aufwand
-1.– pro Seite *
+1.– pro Seite*
 5.– pro Seite
 200.– bis 2000.–
 
@@ -1115,7 +1113,7 @@ Arbeitsaufwandes
 
 bis 250.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1176,7 +1174,7 @@ bis 500.–
 
 bis 5000.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1252,7 +1250,7 @@ gebührenfrei
 
 10.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1358,7 +1356,7 @@ Grundstücken
 bis 2000.–
 bis 600.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1430,7 +1428,7 @@ Nachlassaktiven
 mind. aber 750.–
 75.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1527,7 +1525,7 @@ max.
 2000.–
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 
 172.510
 
@@ -1607,7 +1605,7 @@ die anbegehrte Amtshandlung unterbleiben. Ein Kostenvorschuss ist insbesondere z
 eines Kostenvorschusses im Einsprache- und Rekursverfahren ist ausgeschlossen.
 3. Die Zustellungskosten sind in den Gebühren nicht enthalten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2009
 21
 
 172.510
