@@ -4,8 +4,8 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sechstes Zusatzprotokoll vom 5. März 1996 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2006-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20060421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20060421-de-pdf-a.pdf"
+version: "2009-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20090323/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20090323-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Strassburg am 5. März 1996
 Von der Schweiz unterzeichnet am 27. August 19982
 In Kraft getreten für die Schweiz am 1. November 1998
 
-(Stand am 30. Mai 2006)
+(Stand am 23. März 2009)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 im Hinblick auf die am 4. November 19503 in Rom unterzeichnete Konvention zum
@@ -41,6 +41,7 @@ ist, um den Richtern des Gerichtshofs Vorrechte und Immunitäten zu gewähren,
 haben Folgendes vereinbart:
 
 AS 2000 1650
+1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
 Ausgabe dieser Sammlung.
 2
@@ -57,7 +58,6 @@ SR 0.192.110.32
 SR 0.192.110.34
 8
 SR 0.192.110.35
-1
 
 1
 
@@ -81,7 +81,8 @@ die von ihnen in Ausübung ihres Amtes vorgenommenen Handlungen gewährt.
 Art. 4
 Die Vorrechte und Immunitäten werden den Richtern nicht zu ihrem persönlichen
 Vorteil gewährt, sondern um die unabhängige Ausübung ihres Amtes zu gewährleisten. Nur das Plenum des Gerichtshofs ist befugt, die Immunität von Richtern aufzuheben; es hat nicht nur das Recht, sondern auch die Pflicht, die Immunität eines
-Richters in allen Fällen aufzuheben, in denen sie nach Auffassung des Plenums verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne Beeinträchtigung des Zwecks, für den sie gewährt wird, aufgehoben werden kann.
+Richters in allen Fällen aufzuheben, in denen sie nach Auffassung des Plenums verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne
+Beeinträchtigung des Zwecks, für den sie gewährt wird, aufgehoben werden kann.
 Art. 5
 (1) Die Artikel 1, 3 und 4 finden Anwendung auf den Kanzler des Gerichtshofs und
 auf einen stellvertretenden Kanzler, der den Vertragsstaaten der Konvention förmlich
@@ -96,15 +97,16 @@ Kanzlers aufzuheben; es hat nicht nur das Recht, sondern auch die Pflicht, diese
 Immunität in allen Fällen aufzuheben, in denen sie nach Auffassung des Plenums
 verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne
 Beeinträchtigung des Zwecks, für den sie gewährt wird, aufgehoben werden kann.
-(4) Der Generalsekretär des Europarats ist befugt, mit Zustimmung des Präsidenten
-des Gerichtshofs die Immunität anderer Mitarbeiter der Kanzlei nach Artikel 19 des
 
 2
 
-Vorrechte und Immunitäten des Europarates Sechstes Zusatzprotokoll
+Vorrechte und Immunitäten des Europarates.
+Sechstes Zusatzprotokoll
 
 0.192.110.36
 
+(4) Der Generalsekretär des Europarats ist befugt, mit Zustimmung des Präsidenten
+des Gerichtshofs die Immunität anderer Mitarbeiter der Kanzlei nach Artikel 19 des
 Allgemeinen Abkommens und unter gebührender Berücksichtigung der in Absatz 3
 genannten Erwägungen aufzuheben.
 Art. 6
@@ -128,8 +130,8 @@ unterzeichnen und später ratifizieren, annehmen oder genehmigen.
 Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 Art. 8
 (1) Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem drei Vertragsparteien des Allgemeinen Abkommens nach Artikel 7 ihre Zustimmung ausgedrückt haben, durch das
-Protokoll gebunden zu sein, beziehungsweise an dem Tag, an dem das Protokoll Nr.
-11 zur Konvention in Kraft tritt, je nachdem, welcher Zeitpunkt der spätere ist.
+Protokoll gebunden zu sein, beziehungsweise an dem Tag, an dem das Protokoll
+Nr. 11 zur Konvention in Kraft tritt, je nachdem, welcher Zeitpunkt der spätere ist.
 (2) Für jeden Vertragsstaat des Allgemeinen Abkommens, der dieses Protokoll später
 ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder es
 ratifiziert, annimmt oder genehmigt, tritt es einen Monat nach dem Tag der Unterzeichnung beziehungsweise nach dem Tag der Hinterlegung der Ratifikations-,
@@ -138,7 +140,6 @@ Art. 9
 (1) Jeder Staat kann bei der Unterzeichnung ohne Vorbehalt der Ratifikation, bei der
 Ratifikation oder jederzeit danach durch eine an den Generalsekretär des Europarats
 gerichtete Notifikation erklären, dass dieses Protokoll auf alle oder einzelne Hoheitsgebiete Anwendung findet, für deren internationale Beziehungen er verantwortlich ist und in denen die Konvention und die Protokolle dazu Anwendung finden.
-
 3
 
 0.192.110.36
@@ -176,16 +177,16 @@ Geschehen zu Strassburg am 5. März 1996 in englischer und französischer Sprach
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv
 des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen
 Mitgliedstaaten des Europarats beglaubigte Abschriften.
-
 (Es folgen die Unterschriften)
 
 4
 
-Vorrechte und Immunitäten des Europarates Sechstes Zusatzprotokoll
+Vorrechte und Immunitäten des Europarates.
+Sechstes Zusatzprotokoll
 
 0.192.110.36
 
-Geltungsbereich am 21. April 20069
+Geltungsbereich am 23. März 20099
 Vertragsstaaten
 
 Ratifikation
@@ -198,6 +199,7 @@ Albanien
 Andorra
 Armenien
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark
 Deutschland
@@ -218,6 +220,7 @@ Malta
 Mazedonien
 Moldau*
 Monaco
+Montenegro
 Niederlande*
 Aruba
 Niederländische Antillen
@@ -228,10 +231,8 @@ Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
-Slowenien
-Spanien
 
 4. Juni
 1998 U
@@ -240,6 +241,8 @@ Spanien
 2002
 29. Juni
 2000
+30. Juni
+2008
 31. Mai
 2001
 28. August
@@ -273,6 +276,7 @@ Spanien
 27. Juni
 2001
 30. November 2005
+17. September 2008 U
 21. Januar
 1997
 21. Januar
@@ -296,9 +300,6 @@ Spanien
 26. April
 2005
 24. November 1999
-29. November 2001
-21. Januar
-1999
 
 1. November 1998
 25. Dezember 1998
@@ -306,6 +307,8 @@ Spanien
 2002
 30. Juli
 2000
+31. Juli
+2008
 1. Juli
 2001
 1. November 1998
@@ -334,6 +337,8 @@ Spanien
 28. Juli
 2001
 31. Dezember 2005
+18. Oktober
+2008
 1. November 1998
 1. November 1998
 1. November 1998
@@ -350,14 +355,11 @@ Spanien
 27. Mai
 2005
 25. Dezember 1999
-30. Dezember 2001
-22. Februar
-1999
 
 9
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -373,14 +375,19 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Slowenien
+Spanien
 Tschechische Republik
 Türkei
 Ukraine
 Ungarn
 Vereinigtes Königreich
-Insel Man*
+Insel Man
 Zypern
 
+29. November 2001
+21. Januar
+1999
 24. Juni
 1998
 17. September 2003
@@ -393,6 +400,9 @@ Zypern
 9. Februar
 2000
 
+30. Dezember 2001
+22. Februar
+1999
 1. November 1998
 18. Oktober
 2003
