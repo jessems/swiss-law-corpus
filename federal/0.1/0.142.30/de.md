@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/443_461_469"
 title: "Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge (mit Anhang)"
 short: "FK"
 lang: "de"
-version: "2006-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/443_461_469/20060222/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-443_461_469-20060222-de-pdf-a.pdf"
+version: "2009-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/443_461_469/20090323/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-443_461_469-20090323-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19542
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1955
 In Kraft getreten für die Schweiz am 21. April 1955
 
-(Stand am 2. Mai 2006)
+(Stand am 23. März 2009)
 
 Präambel
 In der Erwägung, dass die Charta der Vereinten Nationen3 und die am 10. Dezember
@@ -77,38 +77,37 @@ Hindernis, um einer Person, die die Bedingungen von Ziffer 2 dieses Abschnittes 
 2.
 
 die sich auf Grund von Ereignissen, die vor dem 1. Januar 1951 eingetreten
-sind, und aus begründeter Furcht vor Verfolgung wegen ihrer Rasse, Religion, Staatszugehörigkeit, Zugehörigkeit zu einer bestimmten sozialen Gruppe
-oder wegen ihrer politischen Überzeugung ausserhalb ihres Heimatlandes
-befindet und dessen Schutz nicht beanspruchen kann oder wegen dieser Befürchtungen nicht beanspruchen will; oder die sich als Staatenlose infolge
-solcher Ereignisse ausserhalb ihres Wohnsitzstaates befindet und dorthin
-nicht zurückkehren kann oder wegen der erwähnten Befürchtungen nicht zurückkehren will.
+sind, und aus begründeter Furcht vor Verfolgung wegen ihrer Rasse, Religion, Staatszugehörigkeit, Zugehörigkeit zu einer bestimmten sozialen
+Gruppe oder wegen ihrer politischen Überzeugung ausserhalb ihres Heimatlandes befindet und dessen Schutz nicht beanspruchen kann oder wegen dieser Befürchtungen nicht beanspruchen will; oder die sich als Staatenlose infolge solcher Ereignisse ausserhalb ihres Wohnsitzstaates befindet und
+dorthin nicht zurückkehren kann oder wegen der erwähnten Befürchtungen
+nicht zurückkehren will.
 
 Wenn jemand mehr als eine Staatsangehörigkeit besitzt, wird als Heimatstaat jedes
 Land betrachtet, dessen Staatsangehörigkeit er besitzt. Wer nicht aus einem stichhaltigen, auf begründeter Furcht beruhenden Grunde den Schutz eines der Staaten,
 dessen Staatsangehörigkeit er besitzt, ablehnt, gilt nicht als des Schutzes seines
 Heimatstaates beraubt.
-B. 1.
-
-Im Sinne dieses Abkommens sind unter den im Artikel 1, Abschnitt A enthaltenen Worten «Ereignisse, die vor dem 1. Januar 1951 eingetreten sind»,
+B. 1. Im Sinne dieses Abkommens sind unter den im Artikel 1, Abschnitt A enthaltenen Worten «Ereignisse, die vor dem 1. Januar 1951 eingetreten sind»,
 zu verstehen:
 a) «Ereignisse, die vor dem 1. Januar 1951 in Europa eingetreten sind»
 oder
 b) «Ereignisse, die vor dem 1. Januar 1951 in Europa oder anderswo eingetreten sind».
 Jeder vertragsschliessende Staat hat im Zeitpunkt der Unterzeichnung, der
-Ratifikation oder des Beitritts eine Erklärung darüber abzugeben, welche Bedeutung er dem Ausdruck mit Bezug auf seine aus diesem Abkommen übernommenen Verpflichtungen zu geben beabsichtigt.
-
-2.
+Ratifikation oder des Beitritts eine Erklärung darüber abzugeben, welche
+Bedeutung er dem Ausdruck mit Bezug auf seine aus diesem Abkommen
+übernommenen Verpflichtungen zu geben beabsichtigt.
 
 2
 
-Jeder vertragsschliessende Staat, der die Alternative unter Buchstabe a angenommen hat, kann jederzeit durch Mitteilung an den Generalsekretär der
-
 Abkommen
+
+2.
 
 0.142.30
 
+Jeder vertragsschliessende Staat, der die Alternative unter Buchstabe a angenommen hat, kann jederzeit durch Mitteilung an den Generalsekretär der
 Vereinten Nationen seine Verpflichtungen durch Annahme der Alternative
 gemäss Buchstabe b erweitern.
+
 C. Eine Person, auf die die Bestimmungen des Abschnittes A zutreffen, fällt nicht
 mehr unter dieses Abkommen,
 1.
@@ -143,8 +142,10 @@ wenn sie staatenlos und nach Wegfall der Umstände, auf Grund deren sie als
 Flüchtling anerkannt worden ist, in der Lage ist, in das Land ihres früheren
 Wohnsitzes zurückzukehren;
 
-Diese Bestimmungen sind jedoch nicht auf die in Ziffer 1 des Abschnitts A erwähnten Flüchtlinge anwendbar, die die Rückkehr in das Land ihres früheren Wohnsitzes aus triftigen Gründen, die auf frühere Verfolgungen zurückgehen, ablehnen.
-D. Dieses Abkommen ist nicht anwendbar auf Personen, die zurzeit durch eine andere Organisation oder Institution der Vereinten Nationen als den Hochkommissär
+Diese Bestimmungen sind jedoch nicht auf die in Ziffer 1 des Abschnitts A erwähnten Flüchtlinge anwendbar, die die Rückkehr in das Land ihres früheren Wohnsitzes
+aus triftigen Gründen, die auf frühere Verfolgungen zurückgehen, ablehnen.
+D. Dieses Abkommen ist nicht anwendbar auf Personen, die zurzeit durch eine
+andere Organisation oder Institution der Vereinten Nationen als den Hochkommissär
 der Vereinten Nationen für Flüchtlinge Schutz oder Hilfe erhalten.
 Wenn dieser Schutz oder diese Hilfe aus irgendeinem Grunde wegfallen, ohne dass
 die Stellung dieser Personen durch entsprechende Beschlüsse der Generalversammlung der Vereinten Nationen endgültig geregelt worden wäre, geniessen sie alle
@@ -154,17 +155,18 @@ der zuständigen Behörden des Wohnsitzstaates im Besitze aller Rechte und Pflic
 von Staatsangehörigen des Landes stehen.
 F. Die Bestimmungen dieses Abkommens sind nicht anwendbar auf Personen, für
 die ernsthafte Gründe für den Verdacht bestehen:
-a)
-
-dass sie ein Verbrechen gegen den Frieden, ein Kriegsverbrechen oder ein
-Verbrechen gegen die Menschlichkeit im Sinne der internationalen Vertragswerke begangen haben, die Bestimmungen zur Verhinderung solcher
-Verbrechen enthalten;
 
 3
 
 0.142.30
 
 Flüchtlinge
+
+a)
+
+dass sie ein Verbrechen gegen den Frieden, ein Kriegsverbrechen oder ein
+Verbrechen gegen die Menschlichkeit im Sinne der internationalen Vertragswerke begangen haben, die Bestimmungen zur Verhinderung solcher
+Verbrechen enthalten;
 
 b)
 
@@ -216,9 +218,7 @@ Art. 7
 Befreiung vom Erfordernis der Gegenseitigkeit
 
 1. Unter Vorbehalt günstigerer Bestimmungen dieses Abkommens hat jeder vertragsschliessende Staat den Flüchtlingen die Behandlung zuteil werden zu lassen, die
-er Ausländern im allgemeinen gewährt.
-2. Nach dreijährigem Aufenthalt sind die Flüchtlinge in den vertragsschliessenden
-Staaten von der Gegenseitigkeit in Bezug auf die gesetzlichen Bestimmungen befreit.
+er Ausländern im Allgemeinen gewährt.
 
 4
 
@@ -226,6 +226,8 @@ Staaten von der Gegenseitigkeit in Bezug auf die gesetzlichen Bestimmungen befre
 
 Abkommen
 
+2. Nach dreijährigem Aufenthalt sind die Flüchtlinge in den vertragsschliessenden
+Staaten von der Gegenseitigkeit in Bezug auf die gesetzlichen Bestimmungen befreit.
 3. Die vertragsschliessenden Staaten haben den Flüchtlingen die Rechte und Vergünstigungen, die ihnen ohne Rücksicht auf Gegenseitigkeit schon beim Inkrafttreten dieses Abkommens zukamen, weiterhin zu gewähren.
 4. Die vertragsschliessenden Staaten werden wohlwollend die Möglichkeit in Betracht ziehen, den Flüchtlingen bei fehlender Gegenseitigkeit weitergehende Rechte
 und Vergünstigungen als die zu gewähren, auf die sie gemäss den Ziffern 2 und 3
@@ -282,12 +284,10 @@ Personenrechtliche Stellung
 1. Die personenrechtliche Stellung eines Flüchtlings bestimmt sich nach dem Gesetz
 seines Wohnsitzlandes oder, wenn er keinen Wohnsitz hat, nach dem Gesetz des
 Aufenthaltslandes.
-2. Rechte, die ein Flüchtling vorher erworben hat und die auf seiner personenrechtlichen Stellung beruhen, insbesondere solche Rechte, die sich aus der Eheschliessung
-ergeben, sind von den vertragsschliessenden Staaten zu achten, vorausgesetzt, dass
-die in der Gesetzgebung dieses Staates allfällig vorgesehenen Formalitäten erfüllt
-sind; Voraussetzung ist ferner, dass es sich um Rechte handelt, die von diesem Staat
-auch dann anerkannt worden wären, wenn die fragliche Person nicht Flüchtling
-geworden wäre.
+2. Rechte, die ein Flüchtling vorher erworben hat und die auf seiner personenrechtlichen Stellung beruhen, insbesondere solche Rechte, die sich aus der Eheschliessung ergeben, sind von den vertragsschliessenden Staaten zu achten, vorausgesetzt,
+dass die in der Gesetzgebung dieses Staates allfällig vorgesehenen Formalitäten
+erfüllt sind; Voraussetzung ist ferner, dass es sich um Rechte handelt, die von diesem Staat auch dann anerkannt worden wären, wenn die fragliche Person nicht
+Flüchtling geworden wäre.
 Art. 13
 
 Bewegliches und unbewegliches Eigentum
@@ -328,8 +328,9 @@ Zutritt zu den Gerichten
 
 1. Flüchtlinge haben auf dem Gebiete der vertragsschliessenden Staaten freien
 Zutritt zu den Gerichten.
-2. Flüchtlingen wird im Wohnsitzstaat hinsichtlich der Zulassung vor Gericht, einschliesslich des Armenrechts und der Befreiung von der cautio judicatum solvi, die
-gleiche Behandlung zuteil wie den Angehörigen dieses Staates.
+2. Flüchtlingen wird im Wohnsitzstaat hinsichtlich der Zulassung vor Gericht,
+einschliesslich des Armenrechts und der Befreiung von der cautio judicatum solvi,
+die gleiche Behandlung zuteil wie den Angehörigen dieses Staates.
 3. In den vertragsschliessenden Staaten, in denen ein Flüchtling nicht seinen ordentlichen Aufenthalt hat, geniesst er mit Bezug auf die in Ziffer 2 erwähnten Rechte die
 gleiche Behandlung wie ein Angehöriger des Landes, in dem er seinen ordentlichen
 Aufenthalt hat.
@@ -345,8 +346,8 @@ Behandlung, die sie unter denselben Umständen Angehörigen eines fremden Landes
 zubilligen.
 2. Auf jeden Fall finden einschränkende Massnahmen gegen Ausländer oder gegen
 die Anstellung von Ausländern zum Schutze des einheimischen Arbeitsmarktes auf
-Flüchtlinge keine Anwendung, die bereits im Zeitpunkt des Inkrafttretens dieses Abkommens durch den betreffenden vertragsschliessenden Staat davon ausgenommen
-waren oder eine der nachstehenden Bedingungen erfüllen:
+Flüchtlinge keine Anwendung, die bereits im Zeitpunkt des Inkrafttretens dieses
+Abkommens durch den betreffenden vertragsschliessenden Staat davon ausgenommen waren oder eine der nachstehenden Bedingungen erfüllen:
 a)
 
 sich schon drei Jahre im Land aufhalten;
@@ -360,10 +361,8 @@ c)
 
 ein oder mehrere Kinder haben, die die Staatsangehörigkeit des Aufenthaltsstaates besitzen.
 
-3. Die vertragsschliessenden Staaten prüfen wohlwollend, ob Massnahmen getroffen
-werden können, um die Rechte aller Flüchtlinge in Bezug auf den Stellenantritt den
-eigenen Staatsangehörigen möglichst anzugleichen, insbesondere der Flüchtlinge,
-die auf Grund eines Anwerbungsprogramms für Arbeitskräfte oder eines Einwanderungsplanes in ihr Gebiet gekommen sind.
+3. Die vertragsschliessenden Staaten prüfen wohlwollend, ob Massnahmen getroffen werden können, um die Rechte aller Flüchtlinge in Bezug auf den Stellenantritt
+den eigenen Staatsangehörigen möglichst anzugleichen, insbesondere der Flüchtlinge, die auf Grund eines Anwerbungsprogramms für Arbeitskräfte oder eines Einwanderungsplanes in ihr Gebiet gekommen sind.
 
 7
 
@@ -374,8 +373,8 @@ Flüchtlinge
 
 Selbständige Erwerbstätigkeit
 
-Die vertragsschliessenden Staaten gewähren den Flüchtlingen, die sich ordnungsgemäss auf ihrem Gebiet aufhalten, in Bezug auf die selbständige Erwerbstätigkeit in
-der Landwirtschaft, Industrie, im Gewerbe und Handel sowie die Gründung von
+Die vertragsschliessenden Staaten gewähren den Flüchtlingen, die sich ordnungsgemäss auf ihrem Gebiet aufhalten, in Bezug auf die selbständige Erwerbstätigkeit
+in der Landwirtschaft, Industrie, im Gewerbe und Handel sowie die Gründung von
 Handels- oder Industriefirmen eine möglichst günstige Behandlung, die jedenfalls
 nicht ungünstiger sein darf als die unter den gleichen Umständen Ausländern im
 allgemeinen gewährte Behandlung.
@@ -383,11 +382,12 @@ Art. 19
 
 Freie Berufe
 
-1. Jeder vertragsschliessende Staat sichert den Flüchtlingen, die sich rechtmässig auf
-seinem Gebiet aufhalten, die Diplome besitzen, welche von den zuständigen Behörden dieses Staates anerkannt werden, und die einen freien Beruf ausüben wollen,
-eine möglichst günstige Behandlung zu; sie darf jedenfalls nicht ungünstiger sein als
-die, welche unter den gleichen Umständen Ausländern im allgemeinen gewährt
-wird.
+1. Jeder vertragsschliessende Staat sichert den Flüchtlingen, die sich rechtmässig
+auf seinem Gebiet aufhalten, die Diplome besitzen, welche von den zuständigen
+Behörden dieses Staates anerkannt werden, und die einen freien Beruf ausüben
+wollen, eine möglichst günstige Behandlung zu; sie darf jedenfalls nicht ungünstiger
+sein als die, welche unter den gleichen Umständen Ausländern im allgemeinen
+gewährt wird.
 2. Die vertragsschliessenden Staaten tun, entsprechend ihren Gesetzen und Verfassungen, alles in ihrer Macht Liegende, um die Ansiedlung solcher Flüchtlinge in
 Gebieten ausserhalb des Mutterlandes zu sichern, für deren internationale Beziehungen sie verantwortlich sind.
 
@@ -406,7 +406,7 @@ Unterkunft
 Mit Bezug auf die Unterkunft haben die vertragsschliessenden Staaten, soweit diese
 Frage durch Gesetze und Verordnungen geregelt ist oder unter der Kontrolle der
 öffentlichen Behörden steht, den Flüchtlingen, die sich rechtmässig auf ihrem Gebiet
-aufhalten, eine möglichst günstige Behandlung zuteil werden zu lassen. Diese Behandlung darf auf alle Fälle nicht ungünstiger sein, als sie unter den gleichen Umständen Ausländern im allgemeinen gewährt wird.
+aufhalten, eine möglichst günstige Behandlung zuteil werden zu lassen. Diese Behandlung darf auf alle Fälle nicht ungünstiger sein, als sie unter den gleichen Umständen Ausländern im Allgemeinen gewährt wird.
 Art. 22
 
 Öffentlicher Unterricht
@@ -442,9 +442,7 @@ Bezug auf:
 a)
 
 Entlöhnung mit Einschluss der Familienzulagen, die Bestandteil des Lohnes
-sind, Arbeitszeit, Überstunden, bezahlte Ferien, Beschränkungen bei Heimarbeit, Mindestalter für Arbeitnehmer, Lehrzeit und Berufsausbildung, Arbeit der Frauen und Jugendlichen, Vorteile aus Gesamtarbeitsverträgen,
-soweit diese Bedingungen durch die Gesetzgebung geregelt sind oder zur
-Zuständigkeit der Verwaltungsbehörden gehören;
+sind, Arbeitszeit, Überstunden, bezahlte Ferien, Beschränkungen bei Heimarbeit, Mindestalter für Arbeitnehmer, Lehrzeit und Berufsausbildung, Arbeit der Frauen und Jugendlichen, Vorteile aus Gesamtarbeitsverträgen, soweit diese Bedingungen durch die Gesetzgebung geregelt sind oder zur Zuständigkeit der Verwaltungsbehörden gehören;
 
 b)
 
@@ -487,9 +485,10 @@ Verwaltungshilfe
 vertragsschliessenden Staaten, auf deren Gebiet er sich aufhält, dafür zu sorgen, dass
 ihm die Beihilfe entweder durch die eigenen Behörden oder eine internationale
 Behörde gewährt wird.
-2. Die in Ziffer 1 erwähnten Behörden werden den Flüchtlingen die Dokumente oder
-Bescheinigungen ausstellen oder unter ihrer Aufsicht ausstellen lassen, die normalerweise einem Ausländer durch seine heimatlichen Behörden oder durch deren
-Vermittlung ausgestellt werden.
+2. Die in Ziffer 1 erwähnten Behörden werden den Flüchtlingen die Dokumente
+oder Bescheinigungen ausstellen oder unter ihrer Aufsicht ausstellen lassen, die
+normalerweise einem Ausländer durch seine heimatlichen Behörden oder durch
+deren Vermittlung ausgestellt werden.
 3. Die in dieser Weise ausgestellten Dokumente oder Bescheinigungen ersetzen die
 amtlichen Urkunden, die Ausländern durch die Behörden ihres Landes oder durch
 deren Vermittlung ausgestellt werden; sie gelten als rechtmässig bis zum Beweise
@@ -530,9 +529,8 @@ diesem Abkommen finden auf diese Dokumente Anwendung. Die vertragsschliessenden 
 auf ihrem Gebiet ausstellen; sie werden den Fällen von Flüchtlingen besondere
 Aufmerksamkeit schenken, die sich auf ihrem Gebiet aufhalten und nicht in der
 Lage sind, von dem Lande, wo sie ihren ordentlichen Aufenthalt haben, einen Reiseausweis zu erlangen.
-2. Die Reiseausweise, die Flüchtlingen auf Grund früherer internationaler Vereinbarungen von den Parteien dieser Vereinbarungen ausgestellt worden sind, werden von
-den vertragsschliessenden Staaten dieses Abkommens anerkannt und so behandelt,
-als wären sie den Flüchtlingen auf Grund dieses Artikels ausgestellt worden.
+2. Die Reiseausweise, die Flüchtlingen auf Grund früherer internationaler Vereinbarungen von den Parteien dieser Vereinbarungen ausgestellt worden sind, werden
+von den vertragsschliessenden Staaten dieses Abkommens anerkannt und so behandelt, als wären sie den Flüchtlingen auf Grund dieses Artikels ausgestellt worden.
 Art. 29
 
 Steuern und Abgaben
@@ -549,9 +547,10 @@ Vermögenstransfer
 Gesetze und Verordnungen, Vermögenswerte, die sie auf sein Staatsgebiet gebracht
 haben, in das Gebiet eines anderen Landes überzuführen, in dem sie zur Ansiedlung
 zugelassen worden sind.
-2. Jeder vertragsschliessende Staat prüft wohlwollend die Gesuche von Flüchtlingen,
-die um die Ermächtigung nachsuchen, alle andern Vermögenswerte, die zur Ansiedlung in einem anderen Land erforderlich sind, gleichgültig wo sie liegen, in ein
-anderes Land zu überführen, in dem sie zur Ansiedlung aufgenommen worden sind.
+2. Jeder vertragsschliessende Staat prüft wohlwollend die Gesuche von Flüchtlingen, die um die Ermächtigung nachsuchen, alle andern Vermögenswerte, die zur
+Ansiedlung in einem anderen Land erforderlich sind, gleichgültig wo sie liegen, in
+ein anderes Land zu überführen, in dem sie zur Ansiedlung aufgenommen worden
+sind.
 Art. 31
 
 Flüchtlinge, die sich unrechtmässig im Aufnahmeland aufhalten
@@ -559,27 +558,30 @@ Flüchtlinge, die sich unrechtmässig im Aufnahmeland aufhalten
 1. Die vertragsschliessenden Staaten ergreifen wegen illegaler Einreise oder unrechtmässigen Aufenthalts keine Strafmassnahmen gegen Flüchtlinge, die unmittelbar aus einem Gebiet kommen, wo ihr Leben oder ihre Freiheit im Sinne von Artikel
 1 bedroht war und sofern sie sich unverzüglich den Behörden stellen und triftige
 Gründe für ihre illegale Einreise oder Anwesenheit darlegen.
-2. Die vertragsschliessenden Staaten schränken die Bewegungsfreiheit dieser Flüchtlinge nur soweit notwendig ein. Solche Beschränkungen sollen nur solange bestehen,
-bis die Rechtsstellung der Flüchtlinge im Aufnahmeland geregelt ist oder bis sie die
-Einreiseerlaubnis in ein anderes Land erhalten haben. Die vertragsschliessenden Staaten gewähren solchen Flüchtlingen eine angemessene Frist und alle erforderlichen
-Erleichterungen, damit sie die Einreisebewilligung in ein anderes Land erhalten.
+2. Die vertragsschliessenden Staaten schränken die Bewegungsfreiheit dieser
+Flüchtlinge nur soweit notwendig ein. Solche Beschränkungen sollen nur solange
+bestehen, bis die Rechtsstellung der Flüchtlinge im Aufnahmeland geregelt ist oder
+bis sie die Einreiseerlaubnis in ein anderes Land erhalten haben. Die vertragsschliessenden Staaten gewähren solchen Flüchtlingen eine angemessene Frist und alle
 
 11
 
 0.142.30
-Art. 32
 
 Flüchtlinge
+
+erforderlichen Erleichterungen, damit sie die Einreisebewilligung in ein anderes
+Land erhalten.
+Art. 32
 
 Ausweisung
 
 1. Die vertragsschliessenden Staaten weisen einen Flüchtling, der sich rechtmässig
 auf ihrem Gebiet aufhält, nur aus Gründen der Staatssicherheit oder der öffentlichen
 Ordnung aus.
-2. Die Ausweisung eines Flüchtlings kann nur auf Grund eines Entscheides, der nach
-dem gesetzlich vorgeschriebenen Verfahren getroffen wurde, durchgeführt werden.
-Soweit nicht zwingende Gründe der Staatssicherheit entgegenstehen, muss dem
-Flüchtling erlaubt werden, Beweise zu seiner Entlastung beizubringen, Rekurs
+2. Die Ausweisung eines Flüchtlings kann nur auf Grund eines Entscheides, der
+nach dem gesetzlich vorgeschriebenen Verfahren getroffen wurde, durchgeführt
+werden. Soweit nicht zwingende Gründe der Staatssicherheit entgegenstehen, muss
+dem Flüchtling erlaubt werden, Beweise zu seiner Entlastung beizubringen, Rekurs
 einzureichen und sich dabei vor einer zuständigen Behörde oder vor einer oder
 mehreren von der zuständigen Behörde bezeichneten Personen vertreten zu lassen.
 3. Die vertragsschliessenden Staaten räumen einem ausgewiesenen Flüchtling eine
@@ -606,6 +608,12 @@ Die vertragsschliessenden Staaten erleichtern soweit als möglich die Assimilier
 und Einbürgerung der Flüchtlinge. Sie bemühen sich insbesondere, das Einbürgerungsverfahren zu beschleunigen und die Kosten des Verfahrens nach Möglichkeit
 herabzusetzen.
 
+12
+
+0.142.30
+
+Abkommen
+
 Kapitel VI
 Durchführungs- und Übergangsbestimmungen
 Art. 35
@@ -616,13 +624,6 @@ mit den Vereinten Nationen
 1. Die vertragsschliessenden Staaten verpflichten sich, mit dem Hochkommissariat
 der Vereinten Nationen für Flüchtlinge oder mit jeder anderen Institution, die ihm
 nachfolgen könnte, bei der Ausübung ihrer Befugnisse zusammenzuarbeiten und im
-
-12
-
-0.142.30
-
-Abkommen
-
 besondern ihre Aufgabe zu erleichtern, die Durchführung dieses Abkommens zu
 überwachen.
 2. Um dem Hochkommissariat oder jeder andern ihm allenfalls nachfolgenden
@@ -660,6 +661,17 @@ und 30. Juli 1935, sowie die Abkommen vom 28. Oktober 1933, 10. Februar 1938,
 das Protokoll vom 14. September 1939 und das Übereinkommen vom 15. Oktober
 19464.
 
+4
+
+[BS 11 786]. An den andern in diesem Art. erwähnten Abk. war die Schweiz nicht
+beteiligt.
+
+13
+
+0.142.30
+
+Flüchtlinge
+
 Kapitel VII
 Schlussbestimmungen
 Art. 38
@@ -677,17 +689,6 @@ Unterzeichnung, Ratifikation und Beitritt
 1. Dieses Abkommen liegt am 28. Juli 1951 in Genf zur Unterzeichnung auf und
 wird nachher beim Generalsekretär der Vereinten Nationen hinterlegt. Es kann vom
 28. Juli bis zum 31. August 1951 am europäischen Sitz der Vereinten Nationen und
-4
-
-[BS 11 786]. An den andern in diesem Art. erwähnten Abk. war die Schweiz nicht
-beteiligt.
-
-13
-
-0.142.30
-
-Flüchtlinge
-
 sodann erneut vom 17. September 1951 bis zum 31. Dezember 1952 am Sitz der
 Organisation der Vereinten Nationen unterzeichnet werden.
 2. Dieses Abkommen kann von allen Mitgliedstaaten der Organisation der Vereinten
@@ -713,14 +714,18 @@ Zeitpunkt der Unterzeichnung, Ratifikation oder dem Beitritt nicht erstreckt, di
 Möglichkeit von Massnahmen zur Ausdehnung der Gültigkeit des Abkommens
 prüfen, unter dem Vorbehalt der Zustimmung der Regierungen dieser Gebiete, falls
 dies verfassungsmässig erforderlich ist.
+
+14
+
+0.142.30
+
+Abkommen
+
 Art. 41
 
 Bundesstaatsklausel
 
 Bei Bundesstaaten oder solchen Staaten, die nicht Einheitsstaaten sind, finden nachstehende Bestimmungen Anwendung:
-
-14
-
 a.
 
 Mit Bezug auf die Artikel dieses Abkommens, deren Durchführung in die
@@ -734,18 +739,15 @@ Gesetzgebung jedes der Gliedstaaten, Provinzen oder Kantone fällt, die nach
 der Bundesverfassung nicht verpflichtet sind, gesetzliche Massnahmen zu
 ergreifen, wird die Bundesregierung so bald als möglich und in empfehlendem Sinne den zuständigen Behörden der Gliedstaaten, Provinzen oder Kantone zur Kenntnis bringen;
 
-0.142.30
-
-Abkommen
-
 c.
-
-Art. 42
 
 ein Bundesstaat, der Vertragspartner dieses Abkommens ist, wird auf das
 ihm vom Generalsekretär der Vereinten Nationen übermittelte Begehren jedes anderen vertragsschliessenden Staates eine Darstellung über die im Bund
 oder seinen Gliedstaaten geltenden gesetzlichen Bestimmungen und der Praxis in Bezug auf irgendeine Bestimmung des Abkommens geben; darin soll
 dargelegt werden, inwieweit diese Bestimmung durch einen gesetzgeberischen Akt oder eine andere Massnahme Wirksamkeit erhalten hat.
+
+Art. 42
+
 Vorbehalte
 
 1. Im Zeitpunkt der Unterzeichnung, der Ratifikation oder des Beitritts kann jeder
@@ -756,10 +758,10 @@ Art. 43
 
 Inkrafttreten
 
-1. Dieses Abkommen tritt am neunzigsten Tage nach dem Tage der Hinterlegung der
-sechsten Ratifikations- oder Beitrittsurkunde in Kraft.
-2. Für jeden Staat, der das Abkommen nach Hinterlegung der sechsten Ratifikationsoder Beitrittsurkunde ratifiziert oder ihm beitritt, tritt das Abkommen am neunzigsten Tag nach dem Tag der Hinterlegung der Ratifikations- oder Beitrittsurkunde
-dieses Staates in Kraft.
+1. Dieses Abkommen tritt am neunzigsten Tage nach dem Tage der Hinterlegung
+der sechsten Ratifikations- oder Beitrittsurkunde in Kraft.
+2. Für jeden Staat, der das Abkommen nach Hinterlegung der sechsten Ratifikations- oder Beitrittsurkunde ratifiziert oder ihm beitritt, tritt das Abkommen am
+neunzigsten Tag nach dem Tag der Hinterlegung der Ratifikations- oder Beitrittsurkunde dieses Staates in Kraft.
 Art. 44
 
 Kündigung
@@ -767,6 +769,12 @@ Kündigung
 1. Die vertragsschliessenden Staaten können das Abkommen jederzeit durch schriftliche Mitteilung an den Generalsekretär der Vereinten Nationen kündigen.
 2. Die Kündigung wird für den betreffenden Staat ein Jahr nach dem Eingang der
 Mitteilung beim Generalsekretär der Vereinten Nationen wirksam.
+15
+
+0.142.30
+
+Flüchtlinge
+
 3. Jeder Staat, der eine Erklärung oder Mitteilung gemäss Artikel 40 gemacht hat,
 kann jederzeit später dem Generalsekretär der Vereinten Nationen mitteilen, dass
 das Abkommen für das bezeichnete Gebiet keine Wirksamkeit mehr hat. Das Abkommen tritt alsdann für dieses Gebiet ein Jahr nach dem Eingang der Mitteilung
@@ -779,13 +787,7 @@ Revision
 den Generalsekretär der Vereinten Nationen die Revision dieses Abkommens verlangen.
 2. Die Generalversammlung der Vereinten Nationen wird gegebenenfalls die im
 Hinblick auf dieses Gesuch zu treffenden Massnahmen beantragen.
-
-15
-
-0.142.30
 Art. 46
-
-Flüchtlinge
 
 Mitteilungen durch den Generalsekretär der Vereinten Nationen
 
@@ -825,26 +827,20 @@ einzigen Exemplar, dessen englischer und französischer Text gleicherweise authe
 genannten Nichtmitgliedstaaten werden beglaubigte Abschriften übermittelt.
 (Es folgen die Unterschriften)
 
+16
+
+Abkommen
+
+0.142.30
 Anhang
+
 Paragraph 1
-1. Der in Artikel 28 dieses Abkommens erwähnte Reiseausweis hat dem beigefügten
-Muster5 zu entsprechen.
+1. Der in Artikel 28 dieses Abkommens erwähnte Reiseausweis hat dem beigefügten Muster5 zu entsprechen.
 2. Der Ausweis ist mindestens in zwei Sprachen abzufassen, von denen eine die
 englische oder französische Sprache sein muss.
 Paragraph 2
 Vorbehältlich der Vorschriften des Ausstellungslandes können Kinder in den Ausweis eines Elternteiles oder ausnahmsweise eines anderen erwachsenen Flüchtlings
 aufgenommen werden.
-
-5
-
-16
-
-In der AS nicht veröffentlicht.
-
-Abkommen
-
-0.142.30
-
 Paragraph 3
 Die für die Ausstellung des Ausweises erhobenen Gebühren dürfen den niedrigsten
 Ansatz, der für heimatliche Pässe gilt, nicht übersteigen.
@@ -866,6 +862,17 @@ nicht mehr rechtmässig auf ihrem Gebiet aufhalten und die vom Land ihres rechtm
 erneuert oder verlängert werden kann.
 Paragraph 7
 Die vertragsschliessenden Staaten werden die gemäss Artikel 28 dieser Vereinbarung abgegebenen Ausweise anerkennen.
+
+5
+
+In der AS nicht veröffentlicht.
+
+17
+
+0.142.30
+
+Flüchtlinge
+
 Paragraph 8
 Die zuständigen Behörden des Landes, in das der Flüchtling reisen will, werden in
 seinen Reiseausweis ein Visum eintragen, wenn dies notwendig ist, und sie bereit
@@ -878,13 +885,6 @@ würden.
 Paragraph 10
 Die Gebühren für die Erteilung von Aus-, Ein- oder Durchreisevisa dürfen den für
 Visa in ausländischen Pässen vorgesehenen niedrigsten Ansatz nicht übersteigen.
-
-17
-
-0.142.30
-
-Flüchtlinge
-
 Paragraph 11
 Wenn ein Flüchtling sich rechtmässig auf dem Gebiet eines andern vertragsschliessenden Staates niederlässt, ist es Sache der zuständigen Behörden dieses Gebietes,
 ihm gemäss Artikel 28 einen neuen Reiseausweis abzugeben; der Flüchtling kann sie
@@ -900,14 +900,20 @@ jederzeit während der Gültigkeitsdauer des Ausweises in sein Gebiet zurückzuk
 2. Unter Vorbehalt von Ziffer 1 kann jeder vertragsschliessende Staat verlangen,
 dass sich der Inhaber des Ausweises allen Formalitäten unterwirft, die in Bezug auf
 Ausreise oder Rückkehr in das Land vorgeschrieben werden können.
-3. Die vertragsschliessenden Staaten behalten sich das Recht vor, in Ausnahmefällen
-oder wenn die Aufenthaltsbewilligung eines Flüchtlings für eine bestimmte Zeit
+3. Die vertragsschliessenden Staaten behalten sich das Recht vor, in Ausnahmefällen oder wenn die Aufenthaltsbewilligung eines Flüchtlings für eine bestimmte Zeit
 gültig ist, die Frist zur Rückkehr bei der Ausstellung des Ausweises zu beschränken;
 diese Frist darf aber nicht weniger als drei Monate betragen.
 Paragraph 14
 Die Bestimmungen dieses Anhanges, mit Ausnahme von Paragraph 13, berühren in
 keiner Weise die Gesetze und Verordnungen, die auf dem Gebiet der vertragsschliessenden Staaten die Bedingungen für die Zulassung, die Durchreise, den
 Aufenthalt, die Niederlassung und die Ausreise regeln.
+
+18
+
+Abkommen
+
+0.142.30
+
 Paragraph 15
 Weder die Abgabe des Ausweises noch die eingetragenen Vermerke bestimmen oder
 berühren den Status des Inhabers, insbesondere was die Staatszugehörigkeit anbelangt.
@@ -915,61 +921,59 @@ Paragraph 16
 Die Ausstellung des Ausweises gibt dem Inhaber keinen Anspruch auf diplomatischen oder konsularischen Schutz des Staates, der den Ausweis abgegeben hat, und
 überträgt dessen Vertretern keine Schutzbefugnisse.
 
-18
+19
 
 0.142.30
 
-Abkommen
+Flüchtlinge
 
-Geltungsbereich am 22. Februar 20066
+Geltungsbereich am 23. März 20096
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Afghanistan* a
-Ägypten* a
-Albaniena
-Algeriena
-Angola* a
-Antigua und Barbudaa
-Äquatorialguineaa
-Argentiniena
-Armeniena
-Aserbaidschana
-Äthiopien* a
-Australiena
-Nauru
+Afghanistan*
+Ägypten*
+Albanien
+Algerien
+Angola*
+Antigua und Barbuda
+Äquatorialguinea
+Argentinien
+Armenien
+Aserbaidschan
+Äthiopien*
+Australien
 Norfolk-Insel
-Papua-Neuguinea
-Bahamas* a
-Belarusa
-Belgien* ** a
-Belizea
-Benina
-Boliviena
-Bosnien und Herzegowinaa
-Botsuana* a
-Brasilien* a
-Bulgariena
-Burkina Fasoa
-Burundia
-Chile* a
-China* a
-Macaua b
-Costa Ricaa
-Côte d'Ivoirea
-Dänemark* a
+Bahamas*
+Belarus
+Belgien* **
+Belize
+Benin
+Bolivien
+Bosnien und Herzegowina
+Botsuana*
+Brasilien*
+Bulgarien
+Burkina Faso
+Burundi
+Chile*
+China*
+Macau a
+Costa Rica
+Côte d’Ivoire
+Dänemark*
 Grönland*
-Deutschland* ** a
-Dominicaa
-Dominikanische Republika
-Dschibutia
-Ecuador* a
+Deutschland* **
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador*
+El Salvador
 
 30. August
 2005 B
@@ -994,10 +998,6 @@ Ecuador* a
 1954 B
 22. Januar
 1954 B
-22. Januar
-1954 B
-22. Januar
-1954
 15. September 1993 B
 23. August
 2001 B
@@ -1037,6 +1037,8 @@ Ecuador* a
 1977 N
 17. August
 1955 B
+28. April
+1983 B
 
 28. November 2005
 20. August
@@ -1057,10 +1059,6 @@ Ecuador* a
 8. Februar
 1970
 22. April
-1954
-22. Januar
-1954
-22. Januar
 1954
 22. Januar
 1954
@@ -1104,87 +1102,82 @@ Ecuador* a
 27. Juni
 1977
 15. November 1955
+27. Juli
+1983
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+20
 
-19
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/vertraege).
 
 0.142.30
 
-Flüchtlinge
+Abkommen
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-El Salvador a
-Estland* a
-Fidschi* a
-Finnland* a
-Frankreich* ** a
+Estland*
+Fidschi*
+Finnland*
+Frankreich* **
 Kolonien, Protektorate und Gebiete, die vom französischen,
 für die Kolonien zuständigen
 Ministerium abhängen
-Gabuna
-Gambia* a
-Georgien* a
-Ghanaa
-Griechenland* a
-Guatemala* a
-Guineaa
-Guinea-Bissaua
-Haitia
-Heiliger Stuhl* a
-Honduras* a
-Iran* a
-Irland* a
-Islanda
-Israel* a
-Italien** a
-Jamaika* a
-Japana
-Jemena
+Gabun
+Gambia*
+Georgien*
+Ghana
+Griechenland*
+Guatemala
+Guinea
+Guinea-Bissau
+Haiti
+Heiliger Stuhl*
+Honduras*
+Iran*
+Irland*
+Island
+Israel*
+Italien**
+Jamaika*
+Japan
+Jemen
 Kambodscha
-Kameruna
-Kanada* a
-Kasachstana
-Keniaa
-Kirgisistana
-Kolumbiena
-Kongo (Brazzaville)a
-Kongo (Kinshasa)a
-Korea (Süd-)* a
-Kroatiena
-Lesothoa
-Lettland* a
-Liberiaa
-Liechtenstein* a
-Litauena
+Kamerun
+Kanada*
+Kasachstan
+Kenia
+Kirgisistan
+Kolumbien
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)*
+Kroatien
+Lesotho
+Lettland*
+Liberia
+Liechtenstein*
+Litauen
+Luxemburg* **
 
-28. April
 10. April
 12. Juni
 10. Oktober
 23. Juni
 
-20
-
 Inkrafttreten
 
-1983 B
 1997 B
 1972 N
 1968 B
 1954
 
-27. Juli
-1983
 9. Juli
 1997
 10. Oktober
@@ -1257,6 +1250,8 @@ Inkrafttreten
 1957
 28. April
 1997 B
+23. Juli
+1953
 
 23. Juni
 1954
@@ -1325,67 +1320,67 @@ Inkrafttreten
 1957
 27. Juli
 1997
+22. April
+1954
+21
 
 0.142.30
 
-Abkommen
+Flüchtlinge
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Luxemburg* ** a
-Madagaskar* a
-Malawi* a
-Malia
-Maltaa
-Marokkoa
-Mauretaniena
-Mazedoniena
-Mexiko* a
-Moldau* a
-Monaco* a
-Mosambik* a
-Namibia* a
-Neuseeland* a
-Nicaraguaa
-Niederlande* ** a
-Nigera
-Nigeriaa
-Norwegen* a
-Österreich* a
-Panamaa
-Papua-Neuguinea* a
-Paraguaya
-Perua
-Philippinena
-Polen* a
-Portugal* a
-Ruanda* a
-Rumäniena
-Russlanda
-St. Kitts und Nevisa
-St. Vincent und die Grenadinena
-Salomoninselna
-Sambia* a
-Samoaa
-São Tomé und Príncipea
-Schweden* a
-Schweiza
-Senegala
-Serbien und Montenegroa
-Seychellena
-Sierra Leone* a
-Simbabwe* a
-Slowakeia
+Madagaskar*
+Malawi*
+Mali
+Malta
+Marokko
+Mauretanien
+Mazedonien
+Mexiko*
+Moldau*
+Monaco*
+Montenegro
+Mosambik*
+Namibia*
+Neuseeland*
+Nicaragua
+Niederlande* **
+Niger
+Nigeria
+Norwegen*
+Österreich*
+Panama
+Papua-Neuguinea*
+Paraguay
+Peru
+Philippinen
+Polen*
+Portugal*
+Ruanda*
+Rumänien
+Russland
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia*
+Samoa
+São Tomé und Príncipe
+Schweden*
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone*
+Simbabwe*
+Slowakei
 
-23. Juli
-1953
 18. Dezember 1967 B
 10. Dezember 1987 B
 2. Februar
@@ -1403,6 +1398,8 @@ Slowakeia
 2002 B
 18. Mai
 1954 B
+10. Oktober
+2006 N
 16. Dezember 1983 B
 17. Februar
 1995 B
@@ -1462,8 +1459,6 @@ Slowakeia
 4. Februar
 1993 N
 
-22. April
-1954
 17. März
 1968
 9. März
@@ -1474,12 +1469,14 @@ Slowakeia
 1956
 3. August
 1987
-17. September 1991
+17. November 1991
 5. September 2000
 1. Mai
 2002
 16. August
 1954
+3. Juni
+2006
 15. März
 1984
 18. Mai
@@ -1541,44 +1538,44 @@ Slowakeia
 23. November 1981
 1. Januar
 1993
-21
+
+22
 
 0.142.30
 
-Flüchtlinge
+Abkommen
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Sloweniena
-Somaliaa
-Spanien* a
-Südafrikaa
-Sudan* a
-Surinamea
-Swasilanda
-Tadschikistana
-Tansaniaa
-Timor-Leste* a
-Togoa
-Trinidad und Tobagoa
-Tschada
-Tschechische Republika
-Tunesiena
-Türkei* a
-Turkmenistana
-Tuvalu* a
-Uganda* a
+Slowenien
+Somalia
+Spanien*
+Südafrika
+Sudan*
+Suriname
+Swasiland
+Tadschikistan
+Tansania
+Timor-Leste*
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei*
+Turkmenistan
+Tuvalu*
+Uganda*
 Ukraine*
-Ungarna
-Uruguaya
-Vereinigtes Königreich* a
+Ungarn
+Uruguay
+Vereinigtes Königreich*
 Falklandinseln*
 Insel Man*
 Kanalinseln*
@@ -1586,8 +1583,8 @@ Montserrat
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)*
-Zentralafrikanische Republika
-Zypern* a
+Zentralafrikanische Republik
+Zypern*
 
 6. Juli
 1992 N
@@ -1700,9 +1697,6 @@ Zypern* a
 **
 
 a
-b
-
-22
 
 1956
 1960
@@ -1716,13 +1710,14 @@ wurden, werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Erklärung nach Artikel 1 Buchstabe B siehe hiernach.
 Auf Grund einer Erklärung der Volksrepublik China vom 13. April 1987 ist das Prot. seit
 dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
-Abkommen
+23
 
 0.142.30
+
+Flüchtlinge
 
 Erklärungen, die nach Artikel 1 Buchstabe B des Abkommens
 abgegeben wurden.
@@ -1739,117 +1734,45 @@ Türkei
 b.
 
 «Ereignisse, die vor dem 1. Januar 1951 in Europa oder anderswo eingetreten sind»:
-Paraguay
-Guinea
 Ägypten
-Peru
-Guinea-Bissau
 Afghanistan
-Philippinen
-Haiti
 Albanien
-Polen
-Heiliger Stuhl
 Algerien
-Portugal
-Honduras
 Angola
-Rumänien
-Iran
 Antigua und Barbuda
-Russland
-Irland
 Äquatorialguinea
-Ruanda
-Island
 Argentinien
-Salomon-Inseln
-Israel
 Armenien
-Sambia
-Italien
 Aserbaidschan
-Samoa
-Jamaika
 Äthiopien
-Sao Tomé und Principe
-Japan
 Australien
-Schweden
-Jemen
 Bahamas
-Schweiz
-Kamerun
 Belarus
-Senegal
-Kanada
 Belgien
-Serbien und Montenegro
-Kasachstan
 Belize
-Seychellen
-Kenia
 Benin
-Sierra Leone
-Kirgisistan
 Bolivien
-Simbabwe
-Kolumbien
 Bosnien und
-Slowakei
-Kongo (Kinshasa)
 Herzegowina
-Slowenien
-Korea (Süd-)
 Botswana
-Somalia
-Kroatien
 Brasilien
-Spanien
-Lesotho
 Bulgarien
-St. Kitts und Nevis
-Lettland
 Burkina Faso
-St. Vincent und die
-Liberia
 Burundi
-Grenadinen
-Liechtenstein
 Chile
-Südafrika
-Litauen
 China
-Sudan
-Luxemburg
-China- Macau
-Suriname
-Malawi
+China-Macau
 Costa Rica
-Swasiland
-Mali
 Côte d’Ivoire
-Tadschikistan
-Malta
 Dänemark
-Tansania
-Marokko
 Deutschland
-Timor-Leste
-Mauretanien
 Dominica
-Togo
-Mazedonien
 Dominikanische
-Trinidad und Tobago
-Mexiko
 Republik
-Tschad
-Moldova
 Dschibuti
-23
 
-0.142.30
+24
+
 Ecuador
 El Salvador
 Estland
@@ -1862,11 +1785,44 @@ Georgien
 Ghana
 Griechenland
 Guatemala
+Guinea
+Guinea-Bissau
+Haiti
+Heiliger Stuhl
+Honduras
+Iran
+Irland
+Island
+Israel
+Italien
+Jamaika
+Japan
+Jemen
+Kamerun
+Kanada
+Kasachstan
+Kenia
+Kirgisistan
+Kolumbien
+Kongo (Kinshasa)
+Korea (Süd-)
+Kroatien
+Lesotho
+Lettland
 
-24
-
-Flüchtlinge
-
+Liberia
+Liechtenstein
+Litauen
+Luxemburg
+Malawi
+Mali
+Malta
+Marokko
+Mauretanien
+Mazedonien
+Mexiko
+Moldau
+Montenegro
 Mosambik
 Namibia
 Neuseeland
@@ -1878,6 +1834,48 @@ Norwegen
 Österreich
 Panama
 Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
+Ruanda
+Salomon-Inseln
+Sambia
+Samoa
+Sao Tomé und Principe
+
+0.142.30
+
+Abkommen
+
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Somalia
+Spanien
+St. Kitts und Nevis
+
+St. Vincent und
+die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Tadschikistan
+Tansania
+Timor-Leste
+Togo
+Trinidad und Tobago
+Tschad
 
 Tschechische Republik
 Tunesien
@@ -1890,3 +1888,11 @@ Vereinigtes Königreich
 Zentralafrikanische
 Republik
 Zypern
+
+25
+
+0.142.30
+
+26
+
+Flüchtlinge
