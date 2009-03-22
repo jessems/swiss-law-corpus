@@ -1,143 +1,110 @@
 ---
 jurisdiction: "AI"
 number: "142.110"
-title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
+title: "Vollzugsverordnung zum Bundesgesetz über Ausländerinnen und Ausländer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/5386/de"
+version: "2009-03-23"
+source: "https://ai.clex.ch/api/de/texts_of_law/142.110/versions/1636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1442"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-1
-
 142.110
 
-Verordnung über Aufenthalt
-und Niederlassung der Ausländer
-vom 25. November 1996 1
+Vollzugsverordnung zum Bundesgesetz über Ausländerinnen und Ausländer
+
+(Ausländerverordnung, AusV)
+
+vom 23.03.2009 (Stand 23.03.2009)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 25 Abs. 3 sowie Art. 1 der Schlussbestimmungen des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931
-(ANAG) und den dazugehörenden Verordnungen sowie Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+
+gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG) sowie Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Organisation und Zuständigkeit
-Art. 1
-1
+# I. Organisation und Zuständigkeit
 
-Die Aufsicht über den Vollzug der Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer * obliegt der Standeskommission.
+###### Art. 1 Standeskommission
 
-Standeskommission
+<sup>1</sup> Die Aufsicht über den Vollzug der Bundesgesetzgebung über die Ausländer[^1] obliegt der Standeskommission.
 
-2
+<sup>2</sup> Sie erlässt ergänzende Vorschriften.
 
-Sie erlässt weitere ergänzende Vorschriften, soweit nicht eine andere Behörde
-hierzu zuständig ist.
-Art. 2
-Für den Vollzug der Bundesgesetzgebung über Aufenthalt und Niederlassung der
-Ausländer ist das Justiz-, Polizei- und Militärdepartement (nachfolgend Departement
-genannt) zuständig.
+<sup>3</sup> Sie kann allfällige sich aus den Schengen-Assoziierungsabkommen ergebende Anpassungen vornehmen.
 
-Departement
+###### Art. 2 Departement
 
-Art. 3
-1
+<sup>1</sup> Für den Vollzug der Bundesgesetzgebung über die Ausländer ist das Justiz-, Polizei- und Militärdepartement (im Folgenden Departement) zuständig.
 
-Zuständige kantonale Behörde gemäss Art. 15 des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer (ANAG) ist das Amt für Ausländerfragen.
-2
+###### Art. 3 Amt für Ausländerfragen
 
-Sie erledigt alle fremdenpolizeilichen Aufgaben (inkl. Anordnung der Zwangsmassnahmen), die keiner andern Behörde übertragen sind.
-3
+<sup>1</sup> Zuständige kantonale Behörde im Sinne des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG) und der Ausführungsverordnungen ist das Amt für Ausländerfragen, soweit nicht eine andere Behörde dafür bestimmt ist.
 
-Es kann die Hilfe der Kantonspolizei in Anspruch nehmen, namentlich beim Vollzug
-der Zwangsmassnahmen.
+<sup>2</sup> Es erledigt alle fremdenpolizeilichen Aufgaben, einschliesslich die Anordnung von Zwangsmassnahmen, soweit sie keiner anderen Behörde übertragen sind.
 
-1 Mit Revision vom 23. Juni 2003 und 20. November 2006.
-2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
-* Der Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>3</sup> Es kann die Hilfe der Kantonspolizei in Anspruch nehmen, namentlich beim Vollzug der Zwangsmassnahmen.
 
-Amt für Ausländerfragen
+###### Art. 4 Einzelrichter
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+<sup>1</sup> Richterliche Behörde im Sinne des AuG ist der Bezirksgerichtspräsident. Die Grundsätze der kantonal anzuwendenden Strafprozessordnung gelten sinngemäss.
 
-142.110
+# II. Ergänzende Bestimmungen
 
-2
+###### Art. 5 Sicherheitsleistung
 
-Art. 4
-Einzelrichter
+<sup>1</sup> Das Amt für Ausländerfragen kann von Personen ohne anerkannte und gültige Ausweispapiere Sicherheit für die öffentlich-rechtlichen Ansprüche und für die Erfüllung auferlegter Bedingungen verlangen.
 
-Richterliche Behörde im Sinne des Bundesgesetzes über Zwangsmassnahmen im
-Ausländerrecht ist der Einzelrichter gemäss Art. 7 Abs. 2 der kantonalen Strafprozessordnung. Er wendet dabei die Grundsätze der kantonalen Strafprozessordnung
-an.
-II. Ergänzende Bestimmungen
+###### Art. 6 Ausweise und Reisepapiere
 
-Art. 5
-Sicherheitsleistung
+<sup>1</sup> Die Einziehung und Sicherstellung von Ausweisen und Reisepapieren können durch die Kantonspolizei oder das Amt für Ausländerfragen erfolgen.
 
-Das Amt für Ausländerfragen kann von Personen ohne anerkannte und gültige
-Ausweispapiere Sicherheit für die öffentlich-rechtlichen Ansprüche und für die Erfüllung auferlegter Bedingungen verlangen.
-Art. 6
+###### Art. 7 Meldepflicht
 
-Meldepflicht
+<sup>1</sup> Die Meldefrist für Orts- und Wohnungswechsel innerhalb des Kantons beträgt 14 Tage.
 
-Die Meldefrist für Orts- und Wohnungswechsel innerhalb des Kantons beträgt
-8 Tage.
-Art. 7
+###### Art. 8 Gebühren
 
-Meldepflicht der
-Behörden
+<sup>1</sup> Die Gebühren richten sich ergänzend zu den bundesrechtlichen Vorschriften nach den kantonalen Vorschriften über die Gebühren der Verwaltung und der Rechtspflege.
 
-Die Kantonspolizei, Verwaltungs- und Gerichtsbehörden sind verpflichtet, Entscheide, Urteile und sämtliche Tatsachen dem kantonalen Amt für Ausländerfragen mitzuteilen, nach denen die Anwesenheit einer ausländischen Person als unerwünscht
-erscheint oder den fremdenpolizeilichen Vorschriften zuwiderläuft.
-Art. 8
+# III. Schlussbestimmungen
 
-Gebühren
+###### Art. 9 Strafverfolgung
 
-Die Gebühren richten sich nach den bundesrechtlichen Vorschriften sowie nach der
-Verordnung betreffend die Gebühren der kantonalen Verwaltung und der Rechtspflege.
-III. Rechtspflege
-Art. 9 1
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieser Verordnung, weiterer gestützt auf diese erlassener Bestimmungen sowie gegen die gestützt auf dieselben erlassenen Verfügungen werden mit Busse bestraft.
 
-Strafverfolgung/
-Verzeigung
+<sup>2</sup> Das Amt für Ausländerfragen kann gebührenpflichtige Verwarnungen erlassen.
 
-1
+<sup>3</sup> Die Strafverfolgung bei Widerhandlungen nach Abs. 1 und gegen die Ausländergesetzgebung des Bundes richtet sich nach den Bestimmungen der kantonal anzuwendenden Strafprozessordnung.
 
-Widerhandlungen gegen Vorschriften dieser Verordnung, weiterer gestützt auf diese erlassener Bestimmungen sowie gegen die gestützt auf dieselben erlassenen
-Verfügungen werden mit Busse bestraft.
-2
+###### Art. 10 Änderung bestehenden Rechts
 
-Vorbehalten bleiben die Strafbestimmungen des Bundes, insbesondere Art. 23 und
-23a ANAG.
+<sup>1</sup> Die Verordnung über die Gebühren der kantonalen Verwaltung vom 25. Juni 2007 (GebV) wird geändert:
 
-1 Abgeändert Abs. 1 durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+- 1. Kapitel I, Ziff. 2532 Verwaltungspolizei, Alinea "Grenzkarte im kleinen Grenzverkehr 20.-- bis 100.--" wird aufgehoben.
+- 2. Kapitel I, Ziff. 2532 Verwaltungspolizei, Alinea "Verlängerung 20.-- bis 80.--" wird aufgehoben.
+- 3. Kapitel I, Ziff. 2532 Verwaltungspolizei, Alinea "Bussenentscheide/Verwarnungen bis 2000.--" wird ersetzt durch "Verwarnungen bis 250.--"
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-3
+###### Art. 11 Aufhebung bisherigen Rechts
 
-142.110
+<sup>1</sup> Die Verordnung über Aufenthalt und Niederlassung der Ausländer vom 25. November 1996 wird aufgehoben.
 
-3
+###### Art. 12 Inkrafttreten
 
-Die Strafverfolgung richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
-4
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Zur Beurteilung von geringfügigen Widerhandlungen gemäss Art. 23 Abs. 6 ANAG
-ist das Amt für Ausländerfragen zuständig. Es kann Bussen-Entscheide bis Fr.
-2000.- und gebührenpflichtige Verwarnungen aussprechen.
-Art. 10 1
+cGS -
 
-IV. Schlussbestimmung
+# Änderungstabelle – Nach Beschluss
 
-Art. 11 2
-Art. 12
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft. 3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 23.03.2009 | 23.03.2009 | Erlass | Erstfassung | - |
 
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
-2 Aufgehoben durch GrRB vom 23. Juni 2003.
-3 Abschnitt V aufgehoben durch GrRB vom 23. Juni 2003.
+# Änderungstabelle – Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 23.03.2009 | 23.03.2009 | Erstfassung | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
