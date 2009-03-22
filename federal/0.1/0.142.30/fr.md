@@ -4,8 +4,8 @@ sr: "0.142.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/443_461_469"
 title: "Convention du 28 juillet 1951 relative au statut des réfugiés (avec annexe)"
 lang: "fr"
-version: "2006-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/443_461_469/20060222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-443_461_469-20060222-fr-pdf-a.pdf"
+version: "2009-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/443_461_469/20090323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-443_461_469-20090323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19541
 Instrument de ratification déposé par la Suisse le 21 janvier 1955
 Entrée en vigueur pour la Suisse le 21 avril 1955
 
-(Etat le 2 mai 2006)
+(Etat le 23
+
+mars 2009)
 
 Préambule
 Les Hautes Parties Contractantes,
@@ -30,7 +32,8 @@ ce principe que les êtres humains, sans distinction, doivent jouir des droits d
 l’homme et des libertés fondamentales,
 Considérant que l’Organisation des Nations Unies a, à plusieurs reprises, manifesté
 la profonde sollicitude qu’elle éprouve pour les réfugiés et qu’elle s’est préoccupée
-d’assurer à ceux-ci l’exercice le plus large possible des droits de l’homme et des libertés fondamentales,
+d’assurer à ceux-ci l’exercice le plus large possible des droits de l’homme et des
+libertés fondamentales,
 Considérant qu’il est désirable de réviser et de codifier les accords internationaux
 antérieurs relatifs au statut des réfugiés et d’étendre l’application de ces instruments
 et la protection qu’ils constituent pour les réfugiés au moyen d’un nouvel accord,
@@ -47,11 +50,10 @@ Commissaire,
 Sont convenues des dispositions ci-après:
 
 RO 1955 461; FF 1954 II 49
-RO 1955 459
-RS 0.120
-
 1
+RO 1955 459
 2
+RS 0.120
 
 1
 
@@ -68,19 +70,21 @@ Définition du terme «réfugié»
 A. Aux fins de la présente Convention, le terme «réfugié» s’appliquera à toute personne:
 1.
 
-Qui a été considérée comme réfugiée en application des Arrangements du 12
-mai 1926 et du 30 juin 1928, ou en application des Conventions du 28 octobre 1933 et du 10 février 1938 et du Protocole du 14 septembre 1939, ou encore en application de la Constitution de l’Organisation internationale pour
-les réfugiés;
+Qui a été considérée comme réfugiée en application des Arrangements du
+12 mai 1926 et du 30 juin 1928, ou en application des Conventions du 28 octobre 1933 et du 10 février 1938 et du Protocole du 14 septembre 1939, ou
+encore en application de la Constitution de l’Organisation internationale
+pour les réfugiés;
 Les décisions de non-élégibilité prises par l’Organisation internationale pour
 les réfugiés pendant la durée de son mandat ne font pas obstacle à ce que la
-qualité de réfugié soit accordée à des personnes qui remplissent les conditions prévues au paragraphe 2 de la présente section;
+qualité de réfugié soit accordée à des personnes qui remplissent les conditions prévues au par. 2 de la présente section;
 
 2.
 
 Qui, par suite d’événements survenus avant le premier janvier 1951 et craignant avec raison d’être persécutée du fait de sa race, de sa religion, de sa
 nationalité, de son appartenance à un certain groupe social ou de ses opinions politiques, se trouve hors du pays dont elle a la nationalité et qui ne
 peut ou, du fait de cette crainte, ne veut se réclamer de la protection de ce
-pays; ou qui, si elle n’a pas de nationalité et se trouve hors du pays dans lequel elle avait sa résidence habituelle à la suite de tels événements, ne peut
+pays; ou qui, si elle n’a pas de nationalité et se trouve hors du pays dans
+lequel elle avait sa résidence habituelle à la suite de tels événements, ne peut
 ou, en raison de ladite crainte, ne veut y retourner.
 
 Dans le cas d’une personne qui a plus d’une nationalité, l’expression «du pays dont
@@ -89,7 +93,7 @@ sera pas considérée comme privée de la protection du pays dont elle a la nati
 toute personne qui, sans raison valable fondée sur une crainte justifiée, ne s’est pas
 réclamée de la protection de l’un des pays dont elle a la nationalité.
 B. 1. Aux fins de la présente Convention, les mots «événements survenus avant le
-premier janvier 1951» figurant à l’article 1, section A, pourront être compris
+premier janvier 1951» figurant à l’art. 1, section A, pourront être compris
 dans le sens de soit
 a) «événements survenus avant le premier janvier 1951 en Europe»; soit
 b) «événements survenus avant le premier janvier 1951 en Europe ou ailleurs»;
@@ -98,16 +102,16 @@ donner à cette expression au point de vue des obligations assumées par
 lui en vertu de la présente Convention.
 2.
 
-2
+Tout Etat Contractant qui a adopté la formule a pourra à tout moment étendre ses obligations en adoptant la formule b par notification adressée au
+Secrétaire général des Nations Unies.
 
-Tout Etat Contractant qui a adopté la formule a pourra à tout moment étendre ses obligations en adoptant la formule b par notification adressée au Secrétaire général des Nations Unies.
+C. Cette Convention cessera, dans les cas ci-après, d’être applicable à toute personne visée par les dispositions de la section A ci-dessus:
+2
 
 Convention
 
 0.142.30
 
-C. Cette Convention cessera, dans les cas ci-après, d’être applicable à toute personne
-visée par les dispositions de la section A ci-dessus:
 1.
 
 Si elle s’est volontairement réclamée à nouveau de la protection du pays
@@ -133,7 +137,8 @@ Si, les circonstances à la suite desquelles elle a été reconnue comme réfugi
 ayant cessé d’exister, elle ne peut plus continuer à refuser de se réclamer de
 la protection du pays dont elle a la nationalité;
 Etant entendu, toutefois, que les dispositions du présent paragraphe ne
-s’appliqueront pas à tout réfugié visé au paragraphe 1 de la section A du présent article qui peut invoquer, pour refuser de se réclamer de la protection du
+s’appliqueront pas à tout réfugié visé au par. 1 de la section A du présent
+article qui peut invoquer, pour refuser de se réclamer de la protection du
 pays dont il a la nationalité, des raisons impérieuses tenant à des persécutions antérieures;
 
 6.
@@ -143,28 +148,31 @@ la suite desquelles elle a été reconnues comme réfugiée ayant cessé
 d’exister, elle est en mesure de retourner dans le pays dans lequel elle avait
 sa résidence habituelle;
 Etant entendu, toutefois, que les dispositions du présent paragraphe ne
-s’appliqueront pas à tout réfugié visé au paragraphe 1 de la section A du présent article qui peut invoquer, pour refuser de retourner dans le pays dans lequel il avait sa résidence habituelle, des raisons impérieuses tenant à des persécutions antérieures.
+s’appliqueront pas à tout réfugié visé au par. 1 de la section A du présent
+article qui peut invoquer, pour refuser de retourner dans le pays dans lequel
+il avait sa résidence habituelle, des raisons impérieuses tenant à des persécutions antérieures.
 
 D. Cette Convention ne sera pas applicable aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre que le Haut Commissaire des Nations Unies pour les
 réfugiés.
 Lorsque cette protection ou cette assistance aura cessé pour une raison quelconque,
-sans que le sort de ces personnes ait été définitivement réglé, conformément aux résolutions y relatives adoptées par l’Assemblée générale des Nations Unies, ces personnes bénéficieront de plein droit du régime de cette Convention.
+sans que le sort de ces personnes ait été définitivement réglé, conformément aux
+résolutions y relatives adoptées par l’Assemblée générale des Nations Unies, ces
+personnes bénéficieront de plein droit du régime de cette Convention.
 E. Cette Convention ne sera pas applicable à une personne considérée par les autorités compétentes du pays dans lequel cette personne a établi sa résidence comme
 ayant les droits et les obligations attachés à la possession de la nationalité de ce
 pays.
+F. Les dispositions de cette Convention ne seront pas applicables aux personnes
+dont on aura des raisons sérieuses de penser:
+a)
+
+qu’elles ont commis un crime contre la paix, un crime de guerre ou un crime
+contre l’humanité, au sens des instruments internationaux élaborés pour prévoir des dispositions relatives à ces crimes;
 
 3
 
 0.142.30
 
 Réfugiés
-
-F. Les dispositions de cette Convention ne seront pas applicables aux personnes dont
-on aura des raisons sérieuses de penser:
-a)
-
-qu’elles ont commis un crime contre la paix, un crime de guerre ou un crime
-contre l’humanité, au sens des instruments internationaux élaborés pour prévoir des dispositions relatives à ces crimes;
 
 b)
 
@@ -214,24 +222,24 @@ Art. 7
 Dispense de réciprocité
 
 1. Sous réserve des dispositions plus favorables prévues par cette Convention, tout
-Etat Contractant accordera aux réfugiés le régime qu’il accorde aux étrangers en général.
+Etat Contractant accordera aux réfugiés le régime qu’il accorde aux étrangers en
+général.
+2. Après un délai de résidence de trois ans, tous les réfugiés bénéficieront, sur le territoire des Etats Contractants, de la dispense de réciprocité législative.
+3. Tout Etat Contractant continuera à accorder aux réfugiés les droits et avantages
+auxquels ils pouvaient déjà prétendre, en l’absence de réciprocité, à la date d’entrée
+en vigueur de cette Convention pour ledit Etat.
 4
 
 0.142.30
 
 Convention
 
-2. Après un délai de résidence de trois ans, tous les réfugiés bénéficieront, sur le territoire des Etats Contractants, de la dispense de réciprocité législative.
-3. Tout Etat Contractant continuera à accorder aux réfugiés les droits et avantages
-auxquels ils pouvaient déjà prétendre, en l’absence de réciprocité, à la date d’entrée
-en vigueur de cette Convention pour ledit Etat.
 4. Les Etats Contractants envisageront avec bienveillance la possibilité d’accorder
-aux réfugiés, en l’absence de réciprocité, des droits et des avantages outre ceux auxquels ils peuvent prétendre en vertu des paragraphes 2 et 3 ainsi que la possibilité de
-faire bénéficier de la dispense de réciprocité des réfugiés qui ne remplissent pas les
-conditions visées aux paragraphes 2 et 3.
-5. Les dispositions des paragraphes 2 et 3 ci-dessus s’appliquent aussi bien aux
-droits et avantages visés aux articles 13, 18, 19, 21 et 22 de cette Convention qu’aux
-droits et avantages qui ne sont pas prévus par elle.
+aux réfugiés, en l’absence de réciprocité, des droits et des avantages outre ceux auxquels ils peuvent prétendre en vertu des par. 2 et 3 ainsi que la possibilité de faire
+bénéficier de la dispense de réciprocité des réfugiés qui ne remplissent pas les conditions visées aux par. 2 et 3.
+5. Les dispositions des par. 2 et 3 ci-dessus s’appliquent aussi bien aux droits et
+avantages visés aux art. 13, 18, 19, 21 et 22 de cette Convention qu’aux droits et
+avantages qui ne sont pas prévus par elle.
 Art. 8
 
 Dispense de mesures exceptionnelles
@@ -246,7 +254,8 @@ Art 9
 Mesures provisoires
 
 Aucune des dispositions de la présente Convention n’a pour effet d’empêcher un
-Etat Contractant, en temps de guerre ou dans d’autres circonstances graves et exceptionnelles, de prendre provisoirement, à l’égard d’une personne déterminée, les mesures que cet Etat estime indispensables à la sécurité nationale, en attendant qu’il
+Etat Contractant, en temps de guerre ou dans d’autres circonstances graves et exceptionnelles, de prendre provisoirement, à l’égard d’une personne déterminée, les
+mesures que cet Etat estime indispensables à la sécurité nationale, en attendant qu’il
 soit établi par ledit Etat Contractant que cette personne est effectivement un réfugié
 et que le maintien desdites mesures est nécessaire à son égard dans l’intérêt de sa
 sécurité nationale.
@@ -254,17 +263,13 @@ Art. 10
 
 Continuité de résidence
 
-1. Lorsqu’un réfugié a été déporté au cours de la deuxième guerre mondiale et transporté sur le territoire de l’un des Etats Contractants et y réside, la durée de ce séjour
-forcé comptera comme résidence régulière sur ce territoire.
+1. Lorsqu’un réfugié a été déporté au cours de la deuxième guerre mondiale et
+transporté sur le territoire de l’un des Etats Contractants et y réside, la durée de ce
+séjour forcé comptera comme résidence régulière sur ce territoire.
 2. Lorsqu’un réfugié a été déporté du territoire d’un Etat Contractant au cours de la
-deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette déportation seront considérées, à toutes les fins pour lesquelles une résidence ininterrompue est nécessaire, comme ne constituant qu’une seule période ininterrompue.
-
-5
-
-0.142.30
+deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
+déportation seront considérées, à toutes les fins pour lesquelles une résidence ininterrompue est nécessaire, comme ne constituant qu’une seule période ininterrompue.
 Art. 11
-
-Réfugiés
 
 Gens de mer réfugiés
 
@@ -272,6 +277,12 @@ Dans le cas de réfugiés régulièrement employés comme membres de l’équipa
 bord d’un navire battant pavillon d’un Etat Contractant, cet Etat examinera avec
 bienveillance la possibilité d’autoriser lesdits réfugiés à s’établir sur son territoire et
 de leur délivrer des titres de voyage ou de les admettre à titre temporaire sur son territoire, afin, notamment, de faciliter leur établissement dans un autre pays.
+
+5
+
+0.142.30
+
+Réfugiés
 
 Chapitre II
 Condition juridique
@@ -281,9 +292,9 @@ Statut personnel
 
 1. Le statut personnel de tout réfugié sera régi par la loi du pays de son domicile ou,
 à défaut de domicile, par la loi du pays de sa résidence.
-2. Les droits, précédemment acquis par le réfugié et découlant du statut personnel, et
-notamment ceux qui résultent du mariage, seront respectés par tout Etat Contractant,
-sous réserve, le cas échéant, de l’accomplissement des formalités prévues par la législation dudit Etat, étant entendu, toutefois, que le droit en cause doit être de ceux
+2. Les droits, précédemment acquis par le réfugié et découlant du statut personnel,
+et notamment ceux qui résultent du mariage, seront respectés par tout Etat Contractant, sous réserve, le cas échéant, de l’accomplissement des formalités prévues par la
+législation dudit Etat, étant entendu, toutefois, que le droit en cause doit être de ceux
 qui auraient été reconnus par la législation dudit Etat si l’intéressé n’était devenu un
 réfugié.
 Art. 13
@@ -310,23 +321,24 @@ Les Etats Contractants accorderont aux réfugiés qui résident régulièrement 
 territoire, en ce qui concerne les associations à but non politique et non lucratif et les
 syndicats professionnels, le traitement le plus favorable accordé aux ressortissants
 d’un pays étranger, dans les mêmes circonstances.
+Art. 16
+
+Droit d’ester en justice
+
+1. Tout réfugié aura, sur le territoire des Etats Contractants, libre et facile accès
+devant les tribunaux.
+2. Dans l’Etat Contractant où il a sa résidence habituelle, tout réfugié jouira du
+même traitement qu’un ressortissant en ce qui concerne l’accès aux tribunaux, y
+compris l’assistance judiciaire et l’exemption de la caution judicatum solvi.
+
 6
 
 0.142.30
 
 Convention
 
-Art. 16
-
-Droit d’ester en justice
-
-1. Tout réfugié aura, sur le territoire des Etats Contractants, libre et facile accès devant les tribunaux.
-2. Dans l’Etat Contractant où il a sa résidence habituelle, tout réfugié jouira du
-même traitement qu’un ressortissant en ce qui concerne l’accès aux tribunaux, y
-compris l’assistance judiciaire et l’exemption de la caution judicatum solvi.
 3. Dans les Etats Contractants autres que celui où il a sa résidence habituelle, et en
-ce qui concerne les questions visées au paragraphe 2, tout réfugié jouira du même
-traitement qu’un national du pays dans lequel il a sa résidence habituelle.
+ce qui concerne les questions visées au par. 2, tout réfugié jouira du même traitement qu’un national du pays dans lequel il a sa résidence habituelle.
 
 Chapitre III
 Emplois lucratifs
@@ -366,17 +378,18 @@ Les Etats Contractants accorderont aux réfugiés se trouvant régulièrement su
 territoire le traitement aussi favorable que possible et en tout cas un traitement non
 moins favorable que celui accordé dans les mêmes circonstances aux étrangers en
 général, en ce qui concerne l’exercice d’une profession non salariée dans l’agriculture, l’industrie, l’artisanat et le commerce, ainsi que la création de sociétés commerciales et industrielles.
-7
-
-0.142.30
 Art. 19
-
-Réfugiés
 
 Professions libérales
 
 1. Tout Etat Contractant accordera aux réfugiés résidant régulièrement sur leur territoire, qui sont titulaires de diplômes reconnus par les autorités compétentes dudit
 Etat et qui sont désireux d’exercer une profession libérale, un traitement aussi favorable que possible et en tout cas un traitement non moins favorable que celui accordé, dans les mêmes circonstances, aux étrangers en général.
+7
+
+0.142.30
+
+Réfugiés
+
 2. Les Etats Contractants feront tout ce qui est en leur pouvoir, conformément à leur
 lois et constitutions, pour assurer l’installation de tels réfugiés dans les territoires,
 autres que le territoire métropolitain, dont ils assument la responsabilité des relations
@@ -416,6 +429,12 @@ Assistance publique
 
 Les Etats Contractants accorderont aux réfugiés résidant régulièrement sur leur territoire le même traitement en matière d’assistance et de secours publics qu’à leurs
 nationaux.
+Art. 24
+
+Législation du travail et sécurité sociale
+
+1. Les Etats Contractants accorderont aux réfugiés résidant régulièrement sur leur
+territoire le même traitement qu’aux nationaux en ce qui concerne les matières suivantes:
 
 8
 
@@ -423,16 +442,13 @@ nationaux.
 
 Convention
 
-Art. 24
-
-Législation du travail et sécurité sociale
-
-1. Les Etats Contractants accorderont aux réfugiés résidant régulièrement sur leur
-territoire le même traitement qu’aux nationaux en ce qui concerne les matières suivantes:
 a)
 
-Dans la mesure où ces questions sont réglementées par la législation ou dépendent des autorités administratives: la rémunération, y compris les allocations familiales lorsque ces allocations font partie de la rémunération, la durée du travail, les heures supplémentaires, les congés payés, les restrictions
-au travail à domicile, l’âge d’admission à l’emploi, l’apprentissage et la formation professionnelle, le travail des femmes et des adolescents et la jouissance des avantages offerts par les conventions collectives;
+Dans la mesure où ces questions sont réglementées par la législation ou
+dépendent des autorités administratives: la rémunération, y compris les allocations familiales lorsque ces allocations font partie de la rémunération, la
+durée du travail, les heures supplémentaires, les congés payés, les restrictions au travail à domicile, l’âge d’admission à l’emploi, l’apprentissage et la
+formation professionnelle, le travail des femmes et des adolescents et la
+jouissance des avantages offerts par les conventions collectives;
 
 b)
 
@@ -469,20 +485,21 @@ Aide administrative
 1. Lorsque l’exercice d’un droit par un réfugié nécessiterait normalement le concours d’autorités étrangères auxquelles il ne peut recourir, les Etats Contractants sur
 le territoire desquels il réside veilleront à ce que ce concours lui soit fourni soit par
 leurs propres autorités, soit par une autorité internationale.
+2. La ou les autorités visées au par. 1 délivreront ou feront délivrer, sous leur
+contrôle, aux réfugiés, les documents ou certificats qui normalement seraient délivrés à un étranger par ses autorités nationales ou par leur intermédiaire.
+
 9
 
 0.142.30
 
 Réfugiés
 
-2. La ou les autorités visées au paragraphe 1 délivreront ou feront délivrer, sous leur
-contrôle, aux réfugiés, les documents ou certificats qui normalement seraient délivrés à un étranger par ses autorités nationales ou par leur intermédiaire.
 3. Les documents ou certificats ainsi délivrés remplaceront les actes officiels délivrés à des étrangers par leurs autorités nationales ou par leur intermédiaire, et feront
 foi jusqu’à preuve du contraire.
 4. Sous réserve des exceptions qui pourraient être admises en faveur des indigents,
 les services mentionnés dans le présent article pourront être rétribués; mais ces rétributions seront modérées et en rapport avec les perceptions opérées sur les nationaux
 à l’occasion de services analogues.
-5. Les dispositions de cet article n’affectent en rien les articles 27 et 28.
+5. Les dispositions de cet article n’affectent en rien les art. 27 et 28.
 Art. 26
 
 Liberté de circulation
@@ -503,7 +520,8 @@ Titres de voyage
 1. Les Etats Contractants délivreront aux réfugiés résidant régulièrement sur leur
 territoire des titres de voyage destinés à leur permettre de voyager hors de ce territoire à moins que des raisons impérieuses de sécurité nationale ou d’ordre public ne
 s’y opposent; les dispositions de l’Annexe à cette Convention s’appliqueront à ces
-documents. Les Etats Contractants pourront délivrer un tel titre de voyage à tout autre réfugié se trouvant sur leur territoire; ils accorderont une attention particulière
+documents. Les Etats Contractants pourront délivrer un tel titre de voyage à tout
+autre réfugié se trouvant sur leur territoire; ils accorderont une attention particulière
 aux cas de réfugiés se trouvant sur leur territoire et qui ne sont pas en mesure
 d’obtenir un titre de voyage du pays de leur résidence régulière.
 2. Les documents de voyage délivrés aux termes d’accords internationaux antérieurs
@@ -519,6 +537,7 @@ qui seront perçus sur leurs nationaux dans des situations analogues.
 2. Les dispositions du paragraphe précédent ne s’opposent pas à l’application aux
 réfugiés des dispositions des lois et règlements concernant les taxes afférentes à la
 délivrance aux étrangers de documents administratifs, pièces d’identité y comprises.
+
 10
 
 0.142.30
@@ -539,7 +558,9 @@ Art. 31
 Réfugiés en situation irrégulière dans le pays d’accueil
 
 1. Les Etats Contractants n’appliqueront pas de sanctions pénales, du fait de leur
-entrée ou de leur séjour irréguliers, aux réfugiés qui, arrivant directement du territoire où leur vie ou leur liberté était menacée au sens prévu par l’article premier, entrent ou se trouvent sur leur territoire sans autorisation, sous la réserve qu’ils se présentent sans délai aux autorités et leur exposent des raisons reconnues valables de
+entrée ou de leur séjour irréguliers, aux réfugiés qui, arrivant directement du territoire où leur vie ou leur liberté était menacée au sens prévu par l’article premier,
+entrent ou se trouvent sur leur territoire sans autorisation, sous la réserve qu’ils se
+présentent sans délai aux autorités et leur exposent des raisons reconnues valables de
 leur entrée ou présence irrégulières.
 2. Les Etats Contractants n’appliqueront aux déplacements de ces réfugiés d’autres
 restrictions que celles qui sont nécessaires; ces restrictions seront appliquées seulement en attendant que le statut de ces réfugiés dans le pays d’accueil ait été régularisé ou qu’ils aient réussi à se faire admettre dans un autre pays. En vue de cette dernière admission les Etats Contractants accorderont à ces réfugiés un délai raisonnable ainsi que toutes facilités nécessaires.
@@ -572,8 +593,10 @@ un certain groupe social ou de ses opinions politiques.
 
 Réfugiés
 
-2. Le bénéfice de la présente disposition ne pourra toutefois être invoqué par un réfugié qu’il y aura des raisons sérieuses de considérer comme un danger pour la sécurité du pays où il se trouve ou qui, ayant été l’objet d’une condamnation définitive
-pour un crime ou délit particulièrement grave, constitue une menace pour la communauté dudit pays.
+2. Le bénéfice de la présente disposition ne pourra toutefois être invoqué par un
+réfugié qu’il y aura des raisons sérieuses de considérer comme un danger pour la
+sécurité du pays où il se trouve ou qui, ayant été l’objet d’une condamnation définitive pour un crime ou délit particulièrement grave, constitue une menace pour la
+communauté dudit pays.
 Art. 34
 
 Naturalisation
@@ -589,12 +612,13 @@ Art. 35
 
 Coopération des autorités nationales avec les Nations Unies
 
-1. Les Etats Contractants s’engagent à coopérer avec le Haut Commissariat des Nations Unies pour les réfugiés, ou toute autre institution des Nations Unies qui lui
+1. Les Etats Contractants s’engagent à coopérer avec le Haut Commissariat des
+Nations Unies pour les réfugiés, ou toute autre institution des Nations Unies qui lui
 succéderait, dans l’exercice de ses fonctions et en particulier à faciliter sa tâche de
 surveillance de l’application des dispositions de cette Convention.
 2. Afin de permettre au Haut Commissariat ou à toute autre institution des Nations
-Unies qui lui succéderait de présenter des rapports aux organes compétents des Nations Unies, les Etats Contractants s’engagent à leur fournir dans la forme appropriée
-les informations et les données statistiques demandées relatives:
+Unies qui lui succéderait de présenter des rapports aux organes compétents des
+Nations Unies, les Etats Contractants s’engagent à leur fournir dans la forme appropriée les informations et les données statistiques demandées relatives:
 a)
 
 au statut des réfugiés,
@@ -615,22 +639,23 @@ Renseignements portant sur les lois et règlements nationaux
 Les Etats Contractants communiqueront au Secrétaire général des Nations Unies le
 texte des lois et des règlements qu’ils pourront promulguer pour assurer l’application
 de cette Convention.
-
-12
-
-0.142.30
-
-Convention
-
 Art. 37
 
 Relations avec les conventions antérieures
 
-Sans préjudice des dispositions du paragraphe 2 de l’article 28, cette Convention
-remplace, entre les Parties à la Convention, les accords des 5 juillet 1922, 31 mai
-1924, 12 mai 1926, 30 juin 1928 et 30 juillet 1935, ainsi que les Conventions des
-28 octobre 1933, 10 février 1938, le Protocole du 14 septembre 1939 et l’Accord du
-15 octobre 19463.
+Sans préjudice des dispositions du par. 2 de l’art. 28, cette Convention remplace,
+entre les Parties à la Convention, les accords des 5 juillet 1922, 31 mai 1924, 12 mai
+1926, 30 juin 1928 et 30 juillet 1935, ainsi que les Conventions des 28 octobre 1933,
+10 février 1938, le Protocole du 14 septembre 1939 et l’Accord du 15 octobre 19463.
+3
+
+12
+
+[RS 11 734]. La Suisse ne participait pas aux autres actes mentionnés dans cet article.
+
+0.142.30
+
+Convention
 
 Chapitre VII
 Clauses finales
@@ -654,29 +679,21 @@ du 17 septembre 1951 au 31 décembre 1952.
 l’Organisation des Nations Unies ainsi que de tout autre Etat non membre invité à la
 Conférence de plénipotentiaires sur le statut des réfugiés et des apatrides ou de tout
 Etat auquel l’Assemblée générale aura adressé une invitation à signer. Elle devra
-être ratifiée et les instruments de ratification seront déposés auprès du Secrétaire général des Nations Unies.
-3. Les Etats visés au paragraphe 2 du présent article pourront adhérer à cette Convention à dater du 28 juillet 1951. L’adhésion se fera par le dépôt d’un instrument
-d’adhésion auprès du Secrétaire général des Nations Unies.
+être ratifiée et les instruments de ratification seront déposés auprès du Secrétaire
+général des Nations Unies.
+3. Les Etats visés au par. 2 du présent article pourront adhérer à cette Convention à
+dater du 28 juillet 1951. L’adhésion se fera par le dépôt d’un instrument d’adhésion
+auprès du Secrétaire général des Nations Unies.
 Art. 40
 
 Clause d’application territoriale
 
-1. Tout Etat pourra, au moment de la signature, ratification ou adhésion, déclarer que
-cette Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan
-international, ou à l’un ou plusieurs d’entre eux. Une telle déclaration produira ses
-effets au moment de l’entrée en vigueur de la Convention pour ledit Etat.
-
-3
-
-[RS 11 734]. La Suisse ne participait pas aux autres actes mentionnés dans cet article.
-
-13
-
-0.142.30
-
-Réfugiés
-
-2. A tout moment ultérieur cette extension se fera par notification adressée au Secrétaire général des Nations Unies et produira ses effets à partir du quatre-vingtdixième jour qui suivra la date à laquelle le Secrétaire général des Nations Unies
+1. Tout Etat pourra, au moment de la signature, ratification ou adhésion, déclarer
+que cette Convention s’étendra à l’ensemble des territoires qu’il représente sur le
+plan international, ou à l’un ou plusieurs d’entre eux. Une telle déclaration produira
+ses effets au moment de l’entrée en vigueur de la Convention pour ledit Etat.
+2. A tout moment ultérieur cette extension se fera par notification adressée au
+Secrétaire général des Nations Unies et produira ses effets à partir du quatre-vingtdixième jour qui suivra la date à laquelle le Secrétaire général des Nations Unies
 aura reçu la notification ou à la date d’entrée en vigueur de la Convention pour ledit
 Etat si cette dernière date est postérieure.
 3. En ce qui concerne les territoires auxquels cette Convention ne s’appliquerait pas
@@ -685,7 +702,13 @@ possibilité de prendre aussitôt que possible toutes mesures nécessaires afin 
 à l’application de cette Convention auxdits territoires sous réserve, le cas échéant, de
 l’assentiment des gouvernements de ces territoires qui serait requis pour des raisons
 constitutionnelles.
+
+13
+
+0.142.30
 Art. 41
+
+Réfugiés
 
 Clause fédérale
 
@@ -720,27 +743,21 @@ Art. 42
 Réserves
 
 1. Au moment de la signature, de la ratification ou de l’adhésion, tout Etat pourra
-formuler des réserves aux articles de la Convention autres que les articles 1, 3, 4,
-16 (1), 33, 36 à 46 inclus.
-2. Tout Etat Contractant ayant formulé une réserve conformément au paragraphe 1
-de cet article pourra à tout moment la retirer par une communication à cet effet
-adressée au Secrétaire général des Nations Unies.
-
-14
-
-0.142.30
-
-Convention
-
+formuler des réserves aux articles de la Convention autres que les art. 1, 3, 4, 16 (1),
+33, 36 à 46 inclus.
+2. Tout Etat Contractant ayant formulé une réserve conformément au par. 1 de cet
+article pourra à tout moment la retirer par une communication à cet effet adressée au
+Secrétaire général des Nations Unies.
 Art. 43
 
 Entrée en vigueur
 
 1. Cette Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra la
 date du dépôt du sixième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt
-du sixième instrument de ratification ou d’adhésion, elle entrera en vigueur le quatre-vingt-dixième jour qui suivra la date du dépôt par cet Etat de son instrument de
-ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le
+dépôt du sixième instrument de ratification ou d’adhésion, elle entrera en vigueur le
+quatre-vingt-dixième jour qui suivra la date du dépôt par cet Etat de son instrument
+de ratification ou d’adhésion.
 Art. 44
 
 Dénonciation
@@ -748,8 +765,15 @@ Dénonciation
 1. Tout Etat Contractant pourra dénoncer la Convention à tout moment par notification adressée au Secrétaire général des Nations Unies.
 2. La dénonciation prendra effet pour l’Etat intéressé un an après la date à laquelle
 elle aura été reçue par le Secrétaire général des Nations Unies.
-3. Tout Etat qui a fait une déclaration ou une notification conformément à l’article
-40 pourra notifier ultérieurement au Secrétaire général des Nations Unies que la
+
+14
+
+0.142.30
+
+Convention
+
+3. Tout Etat qui a fait une déclaration ou une notification conformément à l’art. 40
+pourra notifier ultérieurement au Secrétaire général des Nations Unies que la
 Convention cessera de s’appliquer à tout territoire désigné dans la notification. La
 Convention cessera alors de s’appliquer au territoire en question un an après la date
 à laquelle le Secrétaire général aura reçu cette notification.
@@ -759,41 +783,50 @@ Revision
 
 1. Tout Etat Contractant pourra en tout temps, par voie de notification adressée au
 Secrétaire général des Nations Unies, demander la revision de cette Convention.
-2. L’Assemblée générale des Nations Unies recommandera les mesures à prendre, le
-cas échéant, au sujet de cette demande.
+2. L’Assemblée générale des Nations Unies recommandera les mesures à prendre,
+le cas échéant, au sujet de cette demande.
 Art. 46
 
 Notifications par le Secrétaire général des Nations Unies
 
-Le Secrétaire général des Nations Unies notifiera à tous les Etats Membres des Nations Unies et aux Etats non membres visés à l’article 39:
+Le Secrétaire général des Nations Unies notifiera à tous les Etats Membres des
+Nations Unies et aux Etats non membres visés à l’art. 39:
 a)
 
 les déclarations et les notifications visées à la section B de l’article premier;
 
 b)
 
-les signatures, ratifications et adhésions visées à l’article 39;
+les signatures, ratifications et adhésions visées à l’art. 39;
 
 c)
 
-les déclarations et les notifications visées à l’article 40;
+les déclarations et les notifications visées à l’art. 40;
 
 d)
 
-les réserves formulées ou retirées visées à l’article 42;
+les réserves formulées ou retirées visées à l’art. 42;
 
 e)
 
 la date à laquelle cette Convention entrera en vigueur, en application de
-l’article 43;
+l’art. 43;
 
 f)
 
-les dénonciations et les notifications visées à l’article 44;
+les dénonciations et les notifications visées à l’art. 44;
 
 g)
 
-les demandes de revision visées à l’article 45.
+les demandes de revision visées à l’art. 45.
+
+En foi de quoi, les soussignés, dûment autorisés, ont signé, au nom de leurs Gouvernements respectifs, la présente Convention,
+Fait à Genève, le 28 juillet mil neuf cent cinquante et un, en un seul exemplaire dont
+les textes anglais et français font également foi et qui sera déposé dans les archives
+de l’Organisation des Nations Unies et dont les copies certifiées conformes seront
+remises à tous les Etats Membres des Nations Unies et aux Etats non membres visés
+à l’art. 39.
+(Suivent les signatures)
 
 15
 
@@ -801,52 +834,84 @@ les demandes de revision visées à l’article 45.
 
 Réfugiés
 
-En foi de quoi, les soussignés, dûment autorisés, ont signé, au nom de leurs Gouvernements respectifs, la présente Convention,
-Fait à Genève, le 28 juillet mil neuf cent cinquante et un, en un seul exemplaire dont
-les textes anglais et français font également foi et qui sera déposé dans les archives
-de l’Organisation des Nations Unies et dont les copies certifiées conformes seront
-remises à tous les Etats Membres des Nations Unies et aux Etats non membres visés
-à l’article 39.
-(Suivent les signatures)
-
-16
-
-Convention
-
-0.142.30
 Annexe
-
-Paragraphe 1
-1. Le titre de voyage visé par l’article 28 de cette Convention sera conforme au modèle joint en annexe4.
-2. Ce titre sera rédigé en deux langues au moins: l’une des deux sera la langue anglaise ou la langue française.
-Paragraphe 2
+Par. 1
+1. Le titre de voyage visé par l’art. 28 de cette Convention sera conforme au modèle
+joint en annexe4.
+2. Ce titre sera rédigé en deux langues au moins: l’une des deux sera la langue
+anglaise ou la langue française.
+Par. 2
 Sous réserve des règlements du pays de délivrance, les enfants pourront être mentionnés dans le titre d’un parent, ou, dans des circonstances exceptionnelles, d’un
 autre réfugié adulte.
-Paragraphe 3
+Par. 3
 Les droits à percevoir pour la délivrance du titre ne dépasseront pas le tarif le plus
 bas appliqué aux passeports nationaux.
-Paragraphe 4
+Par. 4
 Sous réserve de cas spéciaux ou exceptionnels, le titre sera délivré pour le plus grand
 nombre possible de pays.
-Paragraphe 5
+Par. 5
 La durée de validité du titre sera d’une année ou de deux années, au choix de l’autorité qui le délivre.
-Paragraphe 6
+Par. 6
 1. Le renouvellement ou la prolongation de validité du titre est du ressort de
 l’autorité qui l’a délivré, aussi longtemps que le titulaire ne s’est pas établi régulièrement dans un autre territoire et réside régulièrement sur le territoire de ladite autorité. L’établissement d’un nouveau titre est, dans les mêmes conditions, du ressort de
 l’autorité qui a délivré l’ancien titre.
 2. Les représentants diplomatiques ou consulaires, spécialement habilités à cet effet,
 auront qualité pour prolonger, pour une période qui ne dépassera pas six mois, la
 validité des titres de voyage délivrés par leurs gouvernements respectifs.
-3. Les Etats Contractants examineront avec bienveillance la possibilité de renouveler
-ou de prolonger la validité des titres de voyage ou d’en délivrer de nouveaux à des
-réfugiés qui ne sont plus des résidents réguliers dans leur territoire dans les cas où
-ces réfugiés ne sont pas en mesure d’obtenir un titre de voyage du pays de leur résidence régulière.
-Paragraphe 7
+3. Les Etats Contractants examineront avec bienveillance la possibilité de renouveler ou de prolonger la validité des titres de voyage ou d’en délivrer de nouveaux à
+des réfugiés qui ne sont plus des résidents réguliers dans leur territoire dans les cas
+où ces réfugiés ne sont pas en mesure d’obtenir un titre de voyage du pays de leur
+résidence régulière.
+Par. 7
 Les Etats Contractants reconnaîtront la validité des titres délivrés conformément aux
-dispositions de l’article 28 de cette Convention.
+dispositions de l’art. 28 de cette Convention.
 4
 
+16
+
 Ce modèle n’a pas été publié au RO.
+
+Convention
+
+0.142.30
+
+Par. 8
+Les autorités compétentes du pays dans lequel le réfugié désire se rendre apposeront,
+si elles sont disposées à l’admettre, un visa sur le titre dont il est détenteur, si un tel
+visa est nécessaire.
+Par. 9
+1. Les Etats Contractants s’engagent à délivrer des visas de transit aux réfugiés
+ayant obtenu le visa d’un territoire de destination finale.
+2. La délivrance de ce visa pourra être refusée pour les motifs pouvant justifier le
+refus de visa à tout étranger.
+Par. 10
+Les droits afférents à la délivrance de visas de sortie, d’admission ou de transit ne
+dépasseront pas le tarif le plus bas appliqué aux visas de passeports étrangers.
+Par. 11
+Dans le cas d’un réfugié changeant de résidence et s’établissant régulièrement dans
+le territoire d’un autre Etat Contractant, la responsabilité de délivrer un nouveau titre
+incombera désormais, aux termes et aux conditions de l’art. 28, à l’autorité compétente dudit territoire, à laquelle le réfugié aura le droit de présenter sa demande.
+Par. 12
+L’autorité qui délivre un nouveau titre est tenue de retirer l’ancien titre et d’en faire
+retour au pays qui l’a délivré si l’ancien document spécifie qu’il doit être retourné au
+pays qui l’a délivré; en cas contraire, l’autorité qui délivre le titre nouveau retirera et
+annulera l’ancien.
+Par. 13
+1. Chacun des Etats Contractants s’engage à permettre au titulaire d’un titre de
+voyage qui lui aura été délivré par ledit Etat en application de l’art. 28 de cette
+Convention, de revenir sur son territoire à n’importe quel moment pendant la
+période de validité de ce titre.
+2. Sous réserve des dispositions de l’alinéa précédent, un Etat Contractant peut exiger que le titulaire de ce titre se soumette à toutes les formalités qui peuvent être
+imposées à ceux qui sortent du pays ou à ceux qui y rentrent.
+3. Les Etats Contractants se réservent la faculté, dans des cas exceptionnels, ou dans
+les cas où le permis de séjour du réfugié est valable pour une période déterminée, de
+limiter, au moment de la délivrance dudit titre, la période pendant laquelle le réfugié
+pourra rentrer, cette période ne pouvant être inférieure à trois mois.
+Par. 14
+Sous la seule réserve des stipulations du par. 13, les dispositions de la présente
+annexe n’affectent en rien les lois et règlements régissant, dans les territoires des
+Etats Contractants, les conditions d’admission, de transit, de séjour, d’établissement
+et de sortie.
 
 17
 
@@ -854,60 +919,20 @@ Ce modèle n’a pas été publié au RO.
 
 Réfugiés
 
-Paragraphe 8
-Les autorités compétentes du pays dans lequel le réfugié désire se rendre apposeront,
-si elles sont disposées à l’admettre, un visa sur le titre dont il est détenteur, si un tel
-visa est nécessaire.
-Paragraphe 9
-1. Les Etats Contractants s’engagent à délivrer des visas de transit aux réfugiés ayant
-obtenu le visa d’un territoire de destination finale.
-2. La délivrance de ce visa pourra être refusée pour les motifs pouvant justifier le
-refus de visa à tout étranger.
-Paragraphe 10
-Les droits afférents à la délivrance de visas de sortie, d’admission ou de transit ne
-dépasseront pas le tarif le plus bas appliqué aux visas de passeports étrangers.
-Paragraphe 11
-Dans le cas d’un réfugié changeant de résidence et s’établissant régulièrement dans
-le territoire d’un autre Etat Contractant, la responsabilité de délivrer un nouveau titre
-incombera désormais, aux termes et aux conditions de l’article 28, à l’autorité compétente dudit territoire, à laquelle le réfugié aura le droit de présenter sa demande.
-Paragraphe 12
-L’autorité qui délivre un nouveau titre est tenue de retirer l’ancien titre et d’en faire
-retour au pays qui l’a délivré si l’ancien document spécifie qu’il doit être retourné au
-pays qui l’a délivré; en cas contraire, l’autorité qui délivre le titre nouveau retirera et
-annulera l’ancien.
-Paragraphe 13
-1. Chacun des Etats Contractants s’engage à permettre au titulaire d’un titre de
-voyage qui lui aura été délivré par ledit Etat en application de l’article 28 de cette
-Convention, de revenir sur son territoire à n’importe quel moment pendant la période de validité de ce titre.
-2. Sous réserve des dispositions de l’alinéa précédent, un Etat Contractant peut exiger que le titulaire de ce titre se soumette à toutes les formalités qui peuvent être imposées à ceux qui sortent du pays ou à ceux qui y rentrent.
-3. Les Etats Contractants se réservent la faculté, dans des cas exceptionnels, ou dans
-les cas où le permis de séjour du réfugié est valable pour une période déterminée, de
-limiter, au moment de la délivrance dudit titre, la période pendant laquelle le réfugié
-pourra rentrer, cette période ne pouvant être inférieure à trois mois.
-Paragraphe 14
-Sous la seule réserve des stipulations du paragraphe 13, les dispositions de la présente annexe n’affectent en rien les lois et règlements régissant, dans les territoires
-des Etats Contractants, les conditions d’admission, de transit, de séjour, d’établissement et de sortie.
-
-18
-
-Convention
-
-0.142.30
-
-Paragraphe 15
+Par. 15
 La délivrance du titre, pas plus que les mentions y apposées, ne déterminent ni
 n’affectent le statut du détenteur, notamment en ce qui concerne la nationalité.
-Paragraphe 16
+Par. 16
 La délivrance du titre ne donne au détenteur aucun droit à la protection des représentants diplomatiques et consulaires du pays de délivrance, et ne confère pas à ces
 représentants un droit de protection.
 
-19
+18
 
 0.142.30
 
-Réfugiés
+Convention
 
-Champ d'application le 22 février 20065
+Champ d’application le 23 mars 20095
 Etats parties
 
 Ratification
@@ -915,108 +940,129 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Afghanistan* a
-Afrique du Suda
-Albanie a
-Algérie a
-Allemagne* ** a
-Angola* a
-Antigua-et-Barbudaa
-Argentine a
-Arméniea
-Australie a
+Afghanistan*
+Afrique du Sud
+Albanie
+Algérie
+Allemagne* **
+Angola*
+Antigua-et-Barbuda
+Argentine
+Arménie
+Australie
 Ile Norfolk
-Nauru
-Papouasie-Nouvelle-Guinée
-Autriche* a
+Autriche*
 Azerbaïdjan
-Bahamas* a
-Bélarusa
-Belgique* ** a
-Belize a
-Bénin a
-Bolivie* a
-Bosnie et Herzégovinea
-Botswana* a
-Brésil* a
-Bulgariea
-Burkina Faso a
-Burundi a
+Bahamas*
+Bélarus
+Belgique* **
+Belize
+Bénin
+Bolivie*
+Bosnie et Herzégovine
+Botswana*
+Brésil*
+Bulgarie
+Burkina Faso
+Burundi
 Cambodge
-Cameroun a
-Canada* a
+Cameroun
+Canada*
 Chili* a
-Chine* a
-Macaoa b
-Chypre* a
-Colombie a
-Congo (Brazzaville) a
+Chine*
+Macaoa
+Chypre*
+Colombie
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)*
+Costa Rica
+Côte d’Ivoire
+Croatie
 
 30 août
-2005 A
 12 janvier
-1996 A
 18 août
-1992 A
 21 février
-1963
-1er décembre 1953
+1er décembre
 23 juin
-1981 A
-7 septembre 1995 A
-15 novembre 1961 A
+7 septembre
+15 novembre
 6 juillet
-1993 A
 22 janvier
-1954 A
 22 janvier
-1954 A
-22 janvier
-1954 A
-22 janvier
-1954 A
-1er novembre 1954
+1er novembre
 12 février
-1993 A
-15 septembre 1993 A
+15 septembre
 23 août
-2001 A
 22 juillet
-1953
 27 juin
-1990 A
 4 avril
-1962
 9 février
-1982 A
-1er septembre 1993 S
+1er septembre
 6 janvier
-1969 A
-16 novembre 1960
+16 novembre
 12 mai
-1993 A
 18 juin
-1980 A
 19 juillet
-1963 A
 15 octobre
-1992 A
 23 octobre
-1961
 4 juin
-1969 A
 28 janvier
-1972 A
-24 septembre 1982 A
-3 décembre 1999
+24 septembre
+3 décembre
 16 mai
-1963
 10 octobre
-1961
 15 octobre
+19 juillet
+3 décembre
+28 mars
+8 décembre
+12 octobre
+
+5
+
+Entrée en vigueur
+
+2005 A
+1996 A
+1992 A
+1963
+1953
+1981 A
+1995 A
+1961 A
+1993 A
+1954 A
+1954 A
+1954
+1993 A
+1993 A
+2001 A
+1953
+1990 A
 1962
+1982 A
+1993 S
+1969 A
+1960
+1993 A
+1980 A
+1963 A
+1992 A
+1961
+1969 A
+1972 A
+1982 A
+1999
+1963
+1961
+1962
+1965 A
+1992 A
+1978 A
+1961
+1992 S
 
 28 novembre
 11 avril
@@ -1028,8 +1074,6 @@ Congo (Brazzaville) a
 13 février
 4 octobre
 22 avril
-22 janvier
-22 janvier
 22 janvier
 31 janvier
 13 mai
@@ -1054,10 +1098,11 @@ Congo (Brazzaville) a
 16 août
 8 janvier
 15 août
-
-5
-
-20
+17 octobre
+3 mars
+26 juin
+7 août
+8 octobre
 
 2005
 1996
@@ -1068,8 +1113,6 @@ Congo (Brazzaville) a
 1995
 1962
 1993
-1954
-1954
 1954
 1954
 1955
@@ -1095,107 +1138,117 @@ Congo (Brazzaville) a
 1960
 1962
 1960
+1965
+1993
+1978
+1960
+1991
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
+
+19
 
 0.142.30
 
-Convention
-
 Etats parties
+
+Réfugiés
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Congo (Kinshasa) a
-19 juillet
-Corée (Sud)* a
-3 décembre
-Costa Rica a
-28 mars
-8 décembre
-Côte d'Ivoire a
-Croatie a
-12 octobre
-Danemark* a
-4 décembre
+Danemark*
 4 décembre
 Groenland*
-Djibouti a
+4 décembre
+Djibouti
 9 août
-Dominiquea
+Dominique
 17 février
 22 mai
-Egypte* a
-El Salvador a
+Egypte*
+El Salvador
 28 avril
-Equateur* a
 17 août
+Equateur*
+Espagne*
 14 août
-Espagne* a
-Estonie* a
+Estonie*
 10 avril
-Ethiopie* a
+Ethiopie*
 10 novembre
+Fidji*
 12 juin
-Fidji* a
-Finlande* a
+Finlande*
 10 octobre
-France* ** a
 23 juin
+France* **
 Colonies, pays de protectorat et
 territoires relevant du ministère
 français des colonies
 23 juin
-Gabon a
+Gabon
 27 avril
-Gambie* a
+Gambie*
 7 septembre
-Géorgie* a
 9 août
-Ghana a
+Géorgie*
+Ghana
 18 mars
-Grèce* a
+Grèce*
 5 avril
-Guatemala* a
+Guatemala
 22 septembre
-Guinée a
+Guinée
 28 décembre
-Guinée équatoriale a
+Guinée équatoriale
 7 février
-Guinée-Bissau a
+Guinée-Bissau
 11 février
-Haïti a
+Haïti
 25 septembre
-Honduras* a
+Honduras*
 23 mars
-Hongriea
+Hongrie
 14 mars
-Iran* a
+Iran*
 28 juillet
-Irlande* a
+Irlande*
 29 novembre
-Islande a
+Islande
 30 novembre
+Israël*
 1er octobre
-Israël* a
-Italie ** a
+Italie**
 15 novembre
-Jamaïque* a
+Jamaïque*
 30 juillet
-Japon a
+Japon
 3 octobre
+Kazakhstan
+15 janvier
+Kenya
+16 mai
+Kirghizistan
+8 octobre
+Lesotho
+14 mai
+Lettonie*
+31 juillet
+Libéria
+15 octobre
+Liechtenstein*
+8 mars
+Lituanie
+28 avril
+
+20
 
 Entrée en vigueur
 
-1965 A
-1992 A
-1978 A
-1961
-1992 S
 1952
 1952 A
 1977 S
@@ -1210,11 +1263,6 @@ Entrée en vigueur
 1968 A
 1954
 
-17 octobre
-3 mars
-26 juin
-7 août
-8 octobre
 22 avril
 4 décembre
 27 juin
@@ -1229,11 +1277,6 @@ Entrée en vigueur
 8 janvier
 21 septembre
 
-1965
-1993
-1978
-1960
-1991
 1954
 1952
 1977
@@ -1268,6 +1311,14 @@ Entrée en vigueur
 1954
 1964
 1981 A
+1999 A
+1966 A
+1996 A
+1981 A
+1997 A
+1964 A
+1957
+1997 A
 
 23 juin
 26 juillet
@@ -1289,6 +1340,14 @@ Entrée en vigueur
 13 février
 6 août
 1er janvier
+15 avril
+14 août
+6 janvier
+12 août
+29 octobre
+13 janvier
+6 juin
+27 juillet
 
 1954
 1964
@@ -1310,12 +1369,18 @@ Entrée en vigueur
 1955
 1962
 1982
-
-21
+1999
+1966
+1997
+1981
+1997
+1965
+1957
+1997
 
 0.142.30
 
-Réfugiés
+Convention
 
 Etats parties
 
@@ -1324,54 +1389,52 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Kazakhstana
-Kenya a
-Kirghizistana
-Lesotho a
-Lettonie* a
-Libéria a
-Liechtenstein* a
-Lituanie a
-Luxembourg* ** a
-Macédoinea
-Madagascar* a
-Malawi* a
-Mali a
-Maltea
-Maroc a
-Mauritanie a
-Mexique* a
-Moldova* a
-Monaco* a
-Mozambique* a
-Namibie* a
-Nicaragua a
-Niger a
-Nigéria a
-Norvège* a
-Nouvelle-Zélande* a
-Ouganda* a
-Panama a
-Papouasie-Nouvelle-Guinée* a
-Paraguay a
-Pays-Bas* ** a
-Pérou a
-Philippines a
-Pologne* a
-Portugal* a
-République centrafricaine a
-République dominicaine a
-République tchèquea
-Roumanie a
+Entrée en vigueur
 
-15 janvier
-16 mai
-8 octobre
-14 mai
-31 juillet
-15 octobre
-8 mars
-28 avril
+Luxembourg* **
+Macédoine
+Madagascar*
+Malawi*
+Mali
+Malte
+Maroc
+Mauritanie
+Mexique*
+Moldova*
+Monaco*
+Monténégro
+Mozambique*
+Namibie*
+Nicaragua
+Niger
+Nigéria
+Norvège*
+Nouvelle-Zélande*
+Ouganda*
+Panama
+Papouasie-Nouvelle-Guinée*
+Paraguay
+Pays-Bas* **
+Pérou
+Philippines
+Pologne*
+Portugal*
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni*
+Ile de Man*
+Iles de la Manche*
+Iles Falkland*
+Montserrat
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)*
+Russiea
+Rwanda*
+Saint-Kitts-et-Nevis
+
 23 juillet
 18 janvier
 18 décembre
@@ -1383,6 +1446,7 @@ Roumanie a
 7 juin
 31 janvier
 18 mai
+10 octobre
 16 décembre
 17 février
 28 mars
@@ -1403,19 +1467,12 @@ Roumanie a
 4 janvier
 11 mai
 7 août
+11 mars
+11 mars
+11 mars
+25 octobre
+4 septembre
 
-22
-
-Entrée en vigueur
-
-1999 A
-1966 A
-1996 A
-1981 A
-1997 A
-1964 A
-1957
-1997 A
 1953
 1994 S
 1967 A
@@ -1427,6 +1484,7 @@ Entrée en vigueur
 2000 A
 2002 A
 1954 A
+2006 S
 1983 A
 1995 A
 1980 A
@@ -1447,17 +1505,14 @@ Entrée en vigueur
 1978 A
 1993 S
 1991 A
+1954
+1954 A
+1954 A
+1956 A
+1968 A
 
-15 avril
-14 août
-6 janvier
-12 août
-29 octobre
-13 janvier
-6 juin
-27 juillet
 22 avril
-17 septembre
+17 novembre
 17 mars
 9 mars
 22 septembre
@@ -1467,6 +1522,7 @@ Entrée en vigueur
 5 septembre
 1er mai
 16 août
+3 juin
 15 mars
 18 mai
 26 juin
@@ -1487,15 +1543,12 @@ Entrée en vigueur
 4 avril
 1er janvier
 5 novembre
+9 juin
+11 mars
+11 mars
+25 octobre
+4 septembre
 
-1999
-1966
-1997
-1981
-1997
-1965
-1957
-1997
 1954
 1991
 1968
@@ -1507,6 +1560,7 @@ Entrée en vigueur
 2000
 2002
 1954
+2006
 1984
 1995
 1980
@@ -1527,78 +1581,6 @@ Entrée en vigueur
 1978
 1993
 1991
-
-0.142.30
-
-Convention
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
-Royaume-Uni* a
-Ile de Man*
-Iles de la Manche*
-Iles Falkland*
-Montserrat
-Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)*
-Russie a
-Rwanda* a
-Saint-Kitts-et-Nevisa
-Saint-Siège* a
-Saint-Vincent-et-les Grenadinesa
-Salomon, Ilesa
-Samoa a
-Sao Tomé-et-Principe a
-Sénégal a
-Serbie et Monténegroa
-Seychelles a
-Sierra Leone* a
-Slovaquie a
-Slovénie a
-Somalie a
-Soudan* a
-Suède* a
-Suisse* a
-Suriname a
-Swazilanda
-Tadjikistana
-Tanzanie a
-Tchad a
-Timor-Leste* a
-Togo a
-Trinité-et-Tobagoa
-Tunisie a
-Turkménistana
-Turquie* a
-Tuvalu* a
-Ukraine*
-
-11 mars
-11 mars
-11 mars
-25 octobre
-4 septembre
-
-1954
-1954 A
-1954 A
-1956 A
-1968 A
-
-9 juin
-11 mars
-11 mars
-25 octobre
-4 septembre
-
 1954
 1954
 1954
@@ -1609,6 +1591,68 @@ Ukraine*
 2 février
 3 janvier
 1er février
+
+1956 A
+1993 A
+1980 A
+2002 A
+
+25 octobre
+3 mai
+2 avril
+2 mai
+
+1956
+1993
+1980
+2002
+
+21
+
+0.142.30
+
+Réfugiés
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone*
+Slovaquie
+Slovénie
+Somalie
+Soudan*
+Suède*
+Suisse*
+Suriname
+Swaziland
+Tadjikistan
+Tanzanie
+Tchad
+Timor-Leste*
+Togo
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie*
+Tuvalu*
+Ukraine*
+Uruguay
+Yémen
+Zambie*
+Zimbabwe*
+
 15 mars
 3 novembre
 28 février
@@ -1637,11 +1681,20 @@ Ukraine*
 30 mars
 7 mars
 10 juin
+22 septembre
+18 janvier
+24 septembre
+25 août
 
-1956 A
-1993 A
-1980 A
-2002 A
+*
+**
+
+a
+
+22
+
+Entrée en vigueur
+
 1956
 1993 A
 1995 A
@@ -1670,11 +1723,11 @@ Ukraine*
 1962
 1986 S
 2002 A
+1970 A
+1980 A
+1969
+1981 A
 
-25 octobre
-3 mai
-2 avril
-2 mai
 13 juin
 1er février
 29 mai
@@ -1703,11 +1756,11 @@ Ukraine*
 28 juin
 1er octobre
 8 septembre
+21 décembre
+17 avril
+24 octobre
+23 novembre
 
-1956
-1993
-1980
-2002
 1956
 1994
 1995
@@ -1736,65 +1789,31 @@ Ukraine*
 1962
 1978
 2002
-
-23
-
-0.142.30
-
-Réfugiés
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Uruguay a
-Yémen a
-Zambie* a
-Zimbabwe* a
-
-22 septembre
-18 janvier
-24 septembre
-25 août
-
-Entrée en vigueur
-
-1970 A
-1980 A
-1969
-1981 A
-
-21 décembre
-17 avril
-24 octobre
-23 novembre
-
 1970
 1980
 1964
 1981
 
-* Réserves et déclarations.
-** Objections.
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes originaux
+peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE, Section
+des traités internationaux, 3003 Berne.
+Du 17 avril 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 3 déc. 1999, la Convention est également
+applicable à la RAS Macao à partir du 20 déc. 1999.
 
-Les réserves, déclarations et objections, à l'exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes originaux peuvent être consultés sous: www.untreaty.un.org/ ou
-obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
-a Déclaration selon l'art. 1 let. B, voir ci-après.
-b Du 17 avril 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d'une
-déclaration d'extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue
-une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de
-la déclaration chinoise du 3 déc. 1999, la Convention est également applicable à la RAS
-Macao à partir du 20 déc. 1999.
+0.142.30
 
-Déclarations faites conformément à la lettre B de l’article 1
+Convention
+
+Déclarations faites conformément à la lettre B de l’art. 1
 de la Convention
 Les mots «événements survenus avant le 1er janvier 1951» seront compris dans le
 sens:
-a)
+a.
 
 «Evénements survenus avant le 1er janvier 1951 en Europe » par:
 Congo
@@ -1802,10 +1821,9 @@ Madagascar
 Monaco
 Turquie
 
-b)
+b.
 
 «Evénements survenus avant le 1er janvier 1951 en Europe et ailleurs» par:
-
 Afghanistan
 Afrique du Sud
 Albanie
@@ -1822,12 +1840,9 @@ Bahamas
 Bélarus
 Belgique
 Belize
-24
-
 Bénin
 Bolivie
-Bosnie et
-Herzégovine
+Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
@@ -1840,13 +1855,13 @@ Chine
 Chine-Macao
 Congo (Kinshasa)
 Chypre
-
 Colombie
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Danemark
+
 Djibouti
 Dominique
 Egypte
@@ -1857,11 +1872,6 @@ Estonie
 Ethiopie
 Fidji
 Finlande
-
-0.142.30
-
-Convention
-
 France
 Gabon
 Gambie
@@ -1889,17 +1899,18 @@ Lesotho
 Lettonie
 Libéria
 Liechtenstein
+
 Lituanie
 Luxembourg
 Macédoine
 Malawi
 Mali
-
 Malte
 Maroc
 Mauritanie
 Mexique
 Moldova
+Monténégro
 Mozambique
 Namibie
 Nicaragua
@@ -1925,8 +1936,10 @@ Roumanie
 Royaume-Uni
 Russie
 Rwanda
-Saint-Kitts-et-Nevis
+23
 
+0.142.30
+Saint-Kitts-et-Nevis
 Saint-Siège
 Saint-Vincent-etles Grenadines
 Salomons, Iles
@@ -1936,7 +1949,12 @@ Principe
 Slovaquie
 Slovénie
 Sénégal
-Serbie et Monténegro
+
+24
+
+Réfugiés
+
+Serbie
 Seychelles
 Sierra Leone
 Somalie
@@ -1947,6 +1965,7 @@ Suriname
 Swaziland
 Tadjikistan
 Tanzanie
+
 Tchad
 Timor-Leste
 Togo
@@ -1958,11 +1977,3 @@ Uruguay
 Yémen
 Zambie
 Zimbabwe
-
-25
-
-0.142.30
-
-26
-
-Réfugiés

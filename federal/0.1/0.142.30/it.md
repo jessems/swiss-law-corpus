@@ -4,14 +4,13 @@ sr: "0.142.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/443_461_469"
 title: "Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (con. All.)"
 lang: "it"
-version: "2006-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/443_461_469/20060222/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-443_461_469-20060222-it-pdf-a.pdf"
+version: "2009-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/443_461_469/20090323/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-443_461_469-20090323-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.142.30
+Traduzione1
 
 Convenzione
 sullo statuto dei rifugiati
@@ -19,17 +18,18 @@ Conchiusa a Ginevra il 28 luglio 1951
 Approvata dall’Assemblea federale il 14 dicembre 19542
 Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1955
 Entrata in vigore per la Svizzera il 21 aprile 1955
-
-(Stato 2 maggio 2006)
+(Stato 23 marzo 2009)
 
 Preambolo
 Le Alte Parti Contraenti,
 considerando che la Carta delle Nazioni Unite3 e la Dichiarazione universale dei
-diritti dell’uomo approvata il 10 dicembre 1948 dall’Assemblea generale hanno affermato il principio che gli uomini, senza distinzioni, devono godere dei diritti dell’
-uomo e delle libertà fondamentali,
+diritti dell’uomo approvata il 10 dicembre 1948 dall’Assemblea generale hanno
+affermato il principio che gli uomini, senza distinzioni, devono godere dei diritti
+dell’ uomo e delle libertà fondamentali,
 considerando che l’Organizzazione delle Nazioni Unite ha più volte manifestato il
 suo profondo interessamento per i rifugiati e che essa si è preoccupata di garantire
-loro l’esercizio dei diritti dell’uomo e delle libertà fondamentali nella maggiore misura possibile,
+loro l’esercizio dei diritti dell’uomo e delle libertà fondamentali nella maggiore
+misura possibile,
 considerando che è desiderabile rivedere e codificare gli accordi internazionali anteriori sullo statuto dei rifugiati ed estendere l’applicazione di tali accordi e la protezione in essi prevista mediante un nuovo accordo,
 considerando che dalla concessione del diritto d’asilo possano risultare oneri eccezionalmente gravi per determinati paesi e che una soluzione soddisfacente dei problemi di cui l’Organizzazione delle Nazioni Unite ha riconosciuto l’importanza e il
 carattere internazionali non può essere conseguita senza solidarietà internazionale,
@@ -66,8 +66,8 @@ A. Ai fini della presente Convenzione, il termine di «rifugiato» è applicabil
 1.
 
 a chiunque sia stato considerato come rifugiato in applicazione degli accordi
-del 12 maggio 1926 e del 30 giugno 1928, oppure in applicazione delle convenzioni del 28 ottobre 1933 e del 10 febbraio 1938 e del protocollo del 14
-settembre 1939, o infine in applicazione della Costituzione dell’Organizzazione internazionale per i rifugiati;
+del 12 maggio 1926 e del 30 giugno 1928, oppure in applicazione delle convenzioni del 28 ottobre 1933 e del 10 febbraio 1938 e del protocollo del
+14 settembre 1939, o infine in applicazione della Costituzione dell’Organizzazione internazionale per i rifugiati;
 le decisioni prese circa il riconoscimento della qualità dì rifugiato dell’Organizzazione internazionale per i rifugiati durante lo svolgimento del suo mandato non impediscono il riconoscimento di tale qualità a persone che adempiono le condizioni previste nel paragrafo 2 del presente articolo;
 
 2.
@@ -84,9 +84,7 @@ possiedono la cittadinanza le persone che, senza motivi validi fondati su un
 timore giustificato, rifiutano la protezione di uno Stato di cui posseggono la
 cittadinanza.
 
-B. 1.
-
-Agli effetti della presente Convenzione, possono essere considerati «avvenimenti anteriori al 1° gennaio 1951» nel senso dell’articolo 1, sezione A:
+B. 1. Agli effetti della presente Convenzione, possono essere considerati «avvenimenti anteriori al 1° gennaio 1951» nel senso dell’articolo 1, sezione A:
 a) «avvenimenti accaduti anteriormente al 1° gennaio 1951 in Europa»;
 b) «avvenimenti accaduti anteriormente al 1° gennaio 1951 in Europa o
 altrove».
@@ -94,7 +92,6 @@ Ciascuno Stato Contraente, all’atto della firma, della ratificazione o
 dell’accessione, farà una dichiarazione circa l’estensione che esso intende
 attribuire a tale espressione per quanto riguarda gli obblighi da esso assunti
 in virtù della presente Convenzione.
-
 2.
 
 2
@@ -104,9 +101,9 @@ lettera a può in ogni tempo estendere i suoi obblighi pronunciandosi per la
 definizione della lettera b mediante notificazione al Segretario generale delle
 Nazioni Unite.
 
-Convenzione
-
 0.142.30
+
+Conv.
 
 C. Una persona, cui sono applicabili le disposizioni della sezione A, non fruisce più
 della presente Convenzione:
@@ -133,7 +130,9 @@ o in cui non si era più recata per timore d’essere perseguitata; o
 
 se, cessate le circostanze in base alle quali è stata riconosciuta come rifugiato, essa non può continuare a rifiutare di domandare la protezione dello
 Stato di cui ha la cittadinanza.
-Tuttavia, queste disposizioni non sono applicabili ai rifugiati indicati nel paragrafo 1 della sezione A del presente articolo, che possono far valere, per rifiutare la protezione dello Stato di cui possiedono la cittadinanza, motivi
+Tuttavia, queste disposizioni non sono applicabili ai rifugiati indicati nel
+paragrafo 1 della sezione A del presente articolo, che possono far valere, per
+rifiutare la protezione dello Stato di cui possiedono la cittadinanza, motivi
 gravi fondati su persecuzioni anteriori;
 
 6.
@@ -141,7 +140,9 @@ gravi fondati su persecuzioni anteriori;
 trattandosi di un apolide, se, cessate le circostanze in base alle quali è stato
 riconosciuto come apolide, egli è in grado di ritornare nello Stato dei suo
 domicilio precedente.
-Tuttavia, queste disposizioni non sono applicabili ai rifugiati indicati nel paragrafo 1 della sezione A del presente articolo, che possono far valere, per rifiutare di ritornare nello Stato dei loro domicilio precedente, motivi gravi
+Tuttavia, queste disposizioni non sono applicabili ai rifugiati indicati nel
+paragrafo 1 della sezione A del presente articolo, che possono far valere, per
+rifiutare di ritornare nello Stato dei loro domicilio precedente, motivi gravi
 fondati su persecuzioni anteriori.
 
 D. La presente Convenzione non è applicabile alle persone che fruiscono attualmente della protezione o dell’assistenza di un’organizzazione o di un’istituzione
@@ -225,7 +226,7 @@ tra quelli cui possono pretendere in virtù dei paragrafi 2 e 3, come pure la po
 
 0.142.30
 
-Convenzione
+Conv.
 
 di estendere l’esenzione dalla condizione della reciprocità a rifugiati che non adempiono le condizioni previste nei paragrafi 2 e 3.
 5. Le disposizioni dei paragrafi 2 e 3 del presente articolo sono applicabili tanto ai
@@ -322,7 +323,7 @@ tribunali.
 
 0.142.30
 
-Convenzione
+Conv.
 
 il diritto di adire i tribunali, comprese l’assistenza giudiziaria e l’esenzione dalla
 cautio judicatum solvi.
@@ -348,8 +349,8 @@ risiedere da tre anni nel paese;
 
 b)
 
-avere per coniuge una persona che possegga la cittadinanza dello Stato di residenza. Un rifugiato non può far valere tale disposizione se ha abbandonato
-il suo coniuge;
+avere per coniuge una persona che possegga la cittadinanza dello Stato di
+residenza. Un rifugiato non può far valere tale disposizione se ha abbandonato il suo coniuge;
 
 c)
 
@@ -417,7 +418,8 @@ Art. 23
 
 Assistenza pubblica
 
-In materia di assistenza e di soccorsi pubblici, gli Stati Contraenti concedono ai rifugiati che risiedono regolarmente sul loro territorio lo stesso trattamento concesso
+In materia di assistenza e di soccorsi pubblici, gli Stati Contraenti concedono ai
+rifugiati che risiedono regolarmente sul loro territorio lo stesso trattamento concesso
 ai loro cittadini.
 Art. 24
 
@@ -428,9 +430,9 @@ territorio lo stesso trattamento concesso ai loro cittadini, per ciò che concer
 
 8
 
-0.142.30
+Conv.
 
-Convenzione
+0.142.30
 
 a)
 
@@ -453,10 +455,13 @@ Stato di residenza e riguardanti le prestazioni o le prestazioni parziali
 pagabili esclusivamente con fondi pubblici, come pure gli assegni pagati alle persone che non adempiono le condizioni per la concessione di
 una rendita ordinaria.
 
-2. I diritti a prestazioni derivanti dalla morte di un rifugiato in seguito a un infortunio del lavoro o a una malattia professionale non sono lesi dal fatto che l’avente diritto risiede fuori del territorio dello Stato Contraente.
+2. I diritti a prestazioni derivanti dalla morte di un rifugiato in seguito a un infortunio del lavoro o a una malattia professionale non sono lesi dal fatto che l’avente
+diritto risiede fuori del territorio dello Stato Contraente.
 3. Gli Stati Contraenti estenderanno ai rifugiati i vantaggi degli accordi conchiusi o
 che dovessero conchiudere tra di loro, concernenti la conservazione dei diritti acquisiti o delle aspettative in materia di sicurezza sociale, sempreché i rifugiati adempiano le condizioni previste per i cittadini dei Paesi firmatari di siffatti accordi.
-4. Gli Stati Contraenti esaminano con benevolenza la possibilità di estendere ai rifugiati, entro i limiti del possibile, i vantaggi di accordi analoghi in vigore o che fossero un giorno in vigore tra questi Stati Contraenti e Stati non contraenti.
+4. Gli Stati Contraenti esaminano con benevolenza la possibilità di estendere ai
+rifugiati, entro i limiti del possibile, i vantaggi di accordi analoghi in vigore o che
+fossero un giorno in vigore tra questi Stati Contraenti e Stati non contraenti.
 
 Capo V
 Provvedimenti amministrativi
@@ -522,7 +527,7 @@ di documenti amministrativi, compresi i documenti d’identità.
 
 0.142.30
 
-Convenzione
+Conv.
 
 Art. 30
 
@@ -563,8 +568,6 @@ Divieto d’espulsione e di rinvio al confine
 1. Nessuno Stato Contraente espellerà o respingerà, in qualsiasi modo, un rifugiato
 verso i confini di territori in cui la sua vita o la sua libertà sarebbero minacciate a
 motivo della sua razza, della sua religione, della sua cittadinanza, della sua appartenenza a un gruppo sociale o delle sue opinioni politiche.
-2. La presente disposizione non può tuttavia essere fatta valere da un rifugiato se per
-motivi seri egli debba essere considerato un pericolo per la sicurezza del paese in cui
 
 11
 
@@ -572,6 +575,8 @@ motivi seri egli debba essere considerato un pericolo per la sicurezza del paese
 
 Rifugiati
 
+2. La presente disposizione non può tuttavia essere fatta valere da un rifugiato se per
+motivi seri egli debba essere considerato un pericolo per la sicurezza del paese in cui
 risiede oppure costituisca, a causa di una condanna definitiva per un crimine o un
 delitto particolarmente grave, una minaccia per la collettività di detto paese.
 Art. 34
@@ -587,11 +592,14 @@ Art. 35
 
 Cooperazione delle autorità nazionali con le Nazioni Unite
 
-1. Gli Stati Contraenti s’impegnano a cooperare con l’Alto Commissario delle Nazioni Unite per i rifugiati, o con qualsiasi altra istituzione delle Nazioni Unite che dovesse succedergli, nell’esercizio delle sue funzioni e a facilitare in particolare il suo
-compito di sorveglianza sull’applicazione delle disposizioni della presente Convenzione.
+1. Gli Stati Contraenti s’impegnano a cooperare con l’Alto Commissario delle Nazioni Unite per i rifugiati, o con qualsiasi altra istituzione delle Nazioni Unite che
+dovesse succedergli, nell’esercizio delle sue funzioni e a facilitare in particolare il
+suo compito di sorveglianza sull’applicazione delle disposizioni della presente
+Convenzione.
 2. Allo scopo di permettere all’Alto Commissario o a qualsiasi altra istituzione delle
 Nazioni Unite che dovesse succedergli di presentare rapporti agli organi competenti
-delle Nazioni Unite, gli Stati Contraenti s’impegnano a fornire loro, nella forma appropriata, le informazioni e le indicazioni statistiche richieste circa:
+delle Nazioni Unite, gli Stati Contraenti s’impegnano a fornire loro, nella forma
+appropriata, le informazioni e le indicazioni statistiche richieste circa:
 a)
 
 lo statuto dei rifugiati;
@@ -619,16 +627,15 @@ Rapporto con le convenzioni anteriori
 Salve restando le disposizioni del paragrafo 2 dell’articolo 28, la presente Convenzione sostituisce, tra gli Stati Contraenti, gli accordi del 5 luglio 1922, del 31 maggio
 1924, del 12 maggio 1926, del 30 giugno 1928 e dei 30 luglio 1935, come pure le
 Convenzioni del 28 ottobre 1933 e del 10 febbraio 1938, il Protocollo del 14 settembre 1939 e l’Accordo del 15 ottobre 19464.
-
 4
 
 12
 
-[CS 11 749]. La Svizzera non partecipava agli altri atti menzionati in questo articolo.
+[CS 11 749]. La Svizzera non partecipava agli altri atti menzionati in questo art.
 
 0.142.30
 
-Convenzione
+Conv.
 
 Capo VII
 Disposizioni finali
@@ -646,8 +653,9 @@ Firma, ratificazione e accessione
 
 1. La presente Convenzione sarà aperta alla firma a Ginevra il 28 luglio 1951 e,
 dopo tale data, sarà depositata presso il Segretario generale delle Nazioni Unite. Essa
-potrà essere firmata presso l’Ufficio europeo delle Nazioni Unite dal 28 luglio al 31
-agosto 1951, e potrà in seguito nuovamente essere firmata alla Sede dell’Organizzazione delle Nazioni Unite dal 17 settembre 1951 al 31 dicembre 1952.
+potrà essere firmata presso l’Ufficio europeo delle Nazioni Unite dal 28 luglio al
+31 agosto 1951, e potrà in seguito nuovamente essere firmata alla Sede
+dell’Organizzazione delle Nazioni Unite dal 17 settembre 1951 al 31 dicembre 1952.
 2. La presente Convenzione può essere firmata da tutti gli Stati Membri dell’Organizzazione delle Nazioni Unite, come pure da ogni altro Stato non membro invitato
 alla Conferenza di plenipotenziari sullo statuto dei rifugiati e degli apolidi, o da
 qualsiasi Stato che l’Assemblea generale abbia invitato a firmare. Essa dev’essere
@@ -661,7 +669,8 @@ Campo d’applicazione territoriale
 1. Ogni Stato può, all’atto della firma, della ratificazione e dell’accessione, dichiarare che la presente Convenzione sarà applicabile a tutti i territori che esso rappresenta in campo internazionale, oppure a uno o più territori siffatti. Tale dichiarazione
 ha effetto a contare dall’entrata in vigore della Convenzione per detto Stato.
 2. In seguito, l’estensione dell’applicazione può avvenire in ogni tempo mediante
-notificazione al Segretario generale delle Nazioni Unite; essa avrà effetto dopo novanta giorni a contare dalla data in cui il Segretario generale delle Nazioni Unite
+notificazione al Segretario generale delle Nazioni Unite; essa avrà effetto dopo
+novanta giorni a contare dalla data in cui il Segretario generale delle Nazioni Unite
 avrà ricevuto la notificazione oppure alla data d’entrata in vigore della Convenzione
 per detto Stato se quest’ultima data è posteriore.
 3. Per ciò che concerne i territori ai quali la presente Convenzione non sarà applicabile alla data della firma, della ratificazione o dell’accessione, ogni Stato interessato esaminerà la possibilità di prendere il più presto possibile le misure necessarie
@@ -693,19 +702,19 @@ favorevole, alle autorità competenti degli Stati, delle province o dei cantoni;
 c)
 
 uno Stato federativo che è Parte della presente Convenzione, comunica, a
-domanda di qualsiasi altro Stato Contraente trasmessagli dal Segretario generale delle Nazioni Unite, un’esposizione della legislazione e della prassi in
-vigore nella Federazione e nei suoi singoli Stati per ciò che concerne l’una o
-l’altra disposizione della Convenzione; nell’esposizione dev’essere indicato
-in quale misura la disposizione di cui si tratta sia stata eseguita in virtù di un
-atto legislativo o in altro modo.
+domanda di qualsiasi altro Stato Contraente trasmessagli dal Segretario
+generale delle Nazioni Unite, un’esposizione della legislazione e della prassi
+in vigore nella Federazione e nei suoi singoli Stati per ciò che concerne l’una
+o l’altra disposizione della Convenzione; nell’esposizione dev’essere indicato in quale misura la disposizione di cui si tratta sia stata eseguita in virtù di
+un atto legislativo o in altro modo.
 
 Art. 42
 
 Riserve
 
 1. All’atto della firma, della ratificazione o dell’accessione, ciascuno Stato può fare
-riserve circa gli articoli della presente Convenzione, eccettuati gli articoli 1, 3, 4, 16
-(1), 33, 36 a 44 compreso.
+riserve circa gli articoli della presente Convenzione, eccettuati gli articoli 1, 3, 4,
+16 (1), 33, 36 a 44 compreso.
 2. Ciascuno Stato Contraente che abbia fatto una riserva conformemente al paragrafo 1 del presente articolo può in ogni tempo ritirarla mediante notificazione
 scritta al Segretario generale delle Nazioni Unite.
 Art. 43
@@ -730,7 +739,7 @@ ricevuta dal Segretario generale delle Nazioni Unite.
 
 0.142.30
 
-Convenzione
+Conv.
 
 3. Ciascuno Stato che ha fatto una dichiarazione o una notificazione conformemente
 all’articolo 40 può comunicare successivamente al Segretario generale delle Nazioni
@@ -832,7 +841,7 @@ disposizioni dell’articolo 28 della presente Convenzione.
 
 Non pubblicato nella RU.
 
-Convenzione
+Conv.
 
 0.142.30
 
@@ -888,9 +897,9 @@ questi rappresentanti un diritto di protezione.
 
 0.142.30
 
-Convenzione
+Conv.
 
-Campo d'applicazione il 22 febbraio 2006
+Campo d'applicazione il 23 marzo 20096
 Stati partecipanti
 
 Ratifica
@@ -900,48 +909,45 @@ successione (S)
 
 Entrata in vigore
 
-Afghanistan* a
-Albaniaa
-Algeriaa
-Angola* a
-Antigua e Barbudaa
-Argentinaa
-Armeniaa
-Australiaa
+Afghanistan
+Albania
+Algeria
+Angola*
+Antigua e Barbuda
+Argentina
+Armenia
+Australia
 Isola di Norfolk
-Nauru
-Papua-Nuova Guinea
-Austria* a
-Azerbaigiana
-Bahamas* a
-Belarusa
-Belgio* ** a
-Belizea
-Benina
-Boliviaa
-Bosnia e Erzegovinaa
-Botswana* a
-Brasile* a
-Bulgariaa
-Burkina Fasoa
-Burundia
+Austria*
+Azerbaigian
+Bahamas*
+Belarus
+Belgio* **
+Belize
+Benin
+Bolivia
+Bosnia e Erzegovina
+Botswana*
+Brasile*
+Bulgaria
+Burkina Faso
+Burundi
 Cambogia
-Cameruna
-Canada* a
-Ciada
-Cile* a
-Cina* a
-Macaoa b
-Cipro* a
-Colombiaa
-Congo (Brazzaville) a
-Congo (Kinshasa) a
-Corea (Sud)* a
-Costa Ricaa
-Côte d'Ivoirea
-Croaziaa
-Danimarca* a
-Groenlandia*
+Camerun
+Canada*
+Ceca, Repubblica
+Ciad
+Cile*
+Cina*
+Macaoa
+Cipro*
+Colombia
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)*
+Costa Rica
+Côte d'Ivoire
+Croazia
 
 30 agosto
 2005 A
@@ -955,10 +961,6 @@ Groenlandia*
 15 novembre 1961 A
 6 luglio
 1993 A
-22 gennaio
-1954 A
-22 gennaio
-1954 A
 22 gennaio
 1954 A
 22 gennaio
@@ -993,6 +995,8 @@ Groenlandia*
 1961
 4 giugno
 1969 A
+11 maggio
+1993 S
 19 agosto
 1981 A
 28 gennaio
@@ -1013,8 +1017,6 @@ Groenlandia*
 8 dicembre 1961
 12 ottobre
 1992 S
-4 dicembre 1952
-4 dicembre 1952 A
 
 28 novembre
 16 novembre
@@ -1024,8 +1026,6 @@ Groenlandia*
 13 febbraio
 4 ottobre
 22 aprile
-22 gennaio
-22 gennaio
 22 gennaio
 31 gennaio
 13 maggio
@@ -1044,6 +1044,7 @@ Groenlandia*
 13 gennaio
 1° gennaio
 2 settembre
+1° gennaio
 17 novembre
 27 aprile
 23 dicembre
@@ -1056,8 +1057,8 @@ Groenlandia*
 26 giugno
 7 agosto
 8 ottobre
-22 aprile
-4 dicembre
+
+6
 
 2005
 1992
@@ -1066,8 +1067,6 @@ Groenlandia*
 1995
 1962
 1993
-1954
-1954
 1954
 1954
 1955
@@ -1087,6 +1086,7 @@ Groenlandia*
 1993
 1960
 1969
+1993
 1981
 1972
 1982
@@ -1099,111 +1099,86 @@ Groenlandia*
 1978
 1960
 1991
-1954
-1952
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 19
 
 0.142.30
 
-Stati partecipanti
-
 Rifugiati
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Dominicaa
+Danimarca*
+Groenlandia*
+Dominica
+Dominicana, Repubblica
+Ecuador*
+Egitto*
+El Salvador
+Estonia*
+Etiopia*
+Figi*
+Filippine
+Finlandia*
+Francia* **
+Colonie, i paesi protetti e i
+territori dipendenti dal
+Ministero francese delle
+colonie
+Gabon
+Gambia*
+Georgia*
+Germania**
+Ghana
+Giamaica*
+Giappone
+Gibuti
+Gregia*
+Guatemala
+Guinea
+Guinea equatoriale
+Guinea-Bissau
+Haiti
+Honduras*
+Iran*
+Irlanda*
+Islanda
+Israele*
+Italia**
+Kazakstan
+Kenya
+Kirghizistan
+Lesotho
+Lettonia*
+Liberia
+Liechtenstein*
+
+4 dicembre
+4 dicembre
 17 febbraio
-Ecuador* a
+4 gennaio
 17 agosto
-Egitto* a
 22 maggio
 28 aprile
-El Salvadora
-Estonia* a
 10 aprile
-Etiopia* a
 10 novembre
 12 giugno
-Figi* a
-Filippine* a
 22 luglio
-Finlandia* a
 10 ottobre
 23 giugno
-Francia* ** a
-Colonie, i paesi protetti e i territori dipendenti dal Ministero
-francese delle colonie
-23 giugno
-Gabona
-27 aprile
-Gambia* a
-7 settembre
-9 agosto
-Georgia* a
-Germania* ** a
-1° dicembre
-Ghanaa
-18 marzo
-30 luglio
-Giamaica* a
-Giapponea
-3 ottobre
-Gibutia
-9 agosto
-5 aprile
-Grecia* a
-Guatemala* a
-22 settembre
-Guineaa
-28 dicembre
-Guinea equatorialea
-7 febbraio
-Guinea-Bissaua
-11 febbraio
-Haitia
-25 settembre
-Honduras* a
-23 marzo
-Iran* a
-28 luglio
-Irlanda* a
-29 novembre
-Islandaa
-30 novembre
-Israele* a
-1° ottobre
-Italia** a
-15 novembre
-Kazakstana
-15 gennaio
-Kenyaa
-16 maggio
-Kirghizistana
-8 ottobre
-14 maggio
-Lesothoa
-Lettonia* a
-31 luglio
-Liberiaa
-15 ottobre
-Liechtenstein* a
-8 marzo
-Lituaniaa
-28 aprile
-Lussemburgo* ** a
-23 luglio
-Macedoniaa
-18 gennaio
-Madagascar* a
-18 dicembre
-20
 
-Entrata in vigore
-
+1952
+1952 A
 1994 A
+1978 A
 1955 A
 1981 A
 1983 A
@@ -1214,7 +1189,10 @@ Entrata in vigore
 1968 A
 1954
 
+22 aprile
+4 dicembre
 18 maggio
+4 aprile
 15 novembre
 20 agosto
 27 luglio
@@ -1225,7 +1203,10 @@ Entrata in vigore
 8 gennaio
 21 settembre
 
+1954
+1952
 1994
+1978
 1955
 1981
 1983
@@ -1235,6 +1216,35 @@ Entrata in vigore
 1981
 1969
 1954
+
+23 giugno
+27 aprile
+7 settembre
+9 agosto
+1° dicembre
+18 marzo
+30 luglio
+3 ottobre
+9 agosto
+5 aprile
+22 settembre
+28 dicembre
+7 febbraio
+11 febbraio
+25 settembre
+23 marzo
+28 luglio
+29 novembre
+30 novembre
+1° ottobre
+15 novembre
+15 gennaio
+16 maggio
+8 ottobre
+14 maggio
+31 luglio
+15 ottobre
+8 marzo
 
 1954 A
 1964 A
@@ -1264,10 +1274,6 @@ Entrata in vigore
 1997 A
 1964 A
 1957
-1997 A
-1953
-1994 S
-1967 A
 
 23 giugno
 26 luglio
@@ -1297,10 +1303,6 @@ Entrata in vigore
 29 ottobre
 13 gennaio
 6 giugno
-27 luglio
-22 aprile
-17 settembre
-17 marzo
 
 1954
 1964
@@ -1330,14 +1332,14 @@ Entrata in vigore
 1997
 1965
 1957
-1997
-1954
-1991
-1968
+
+20
+
+Entrata in vigore
 
 0.142.30
 
-Convenzione
+Conv.
 
 Stati partecipanti
 
@@ -1346,95 +1348,90 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Malawi* a
-10 dicembre
-Malia
-2 febbraio
-Maltaa
-17 giugno
-7 novembre
-Maroccoa
-Mauritaniaa
-5 maggio
-Messico* a
-7 giugno
-31 gennaio
-Moldova* a
-Monaco* a
-18 maggio
-Mozambico* a
-16 dicembre
-17 febbraio
-Namibia* a
-Nicaraguaa
-28 marzo
-Nigera
-25 agosto
-23 ottobre
-Nigeriaa
-Norvegia* a
-23 marzo
-Nuova Zelanda* a
-30 giugno
-3 maggio
-Paesi Bassi* ** a
-Panamaa
-2 agosto
-Papua Nuova Guinea* a
-17 luglio
-1° aprile
-Paraguaya
-Perùa
-21 dicembre
-Polonia* a
-27 settembre
-22 dicembre
-Portogallo* a
-Regno Unito* a
-11 marzo
-Isola di Man*
-11 marzo
-Isole del Canale*
-11 marzo
-Isole Falkland*
-25 ottobre
-Montserrat
-4 settembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
-25 ottobre
-Rep. Centrafricanaa
-4 settembre
-Repubblica Cecaa
-11 maggio
-Repubblica Dominicanaa
-4 gennaio
-Romaniaa
-7 agosto
-Ruanda* a
-3 gennaio
-Russiaa
-2 febbraio
-Saint Kitts e Nevisa
-1° febbraio
-3 novembre
-Saint Vincent e Grenadinea
-Salomone, Isolea
-28 febbraio
-Samoa
-21 settembre
-Santa Sede* a
-15 marzo
-São Tomé e Príncipea
-1° febbraio
-Seicellea
-23 aprile
-Senegala
-2 maggio
-Serbia e Montenegroa
-12 marzo
-
 Entrata in vigore
 
+Lituania*
+Lussemburgo* **
+Macedonia
+Madagascar*
+Malawi*
+Mali
+Malta
+Marocco
+Mauritania
+Messico*
+Moldova*
+Monaco*
+Montenegro
+Mozambico*
+Namibia*
+Nicaragua
+Niger
+Nigeria
+Norvegia*
+Nuova Zelanda*
+Paesi Bassi* **
+Panama
+Papua Nuova Guinea*
+Paraguay
+Perù
+Polonia*
+Portogallo*
+Regno Unito*
+Isola di Man*
+Isole Falkland*
+Isole del Canale*
+Montserrat
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)*
+Rep. Centrafricana
+Romania
+Ruanda*
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+Santa Sede*
+
+28 aprile
+23 luglio
+18 gennaio
+18 dicembre
+10 dicembre
+2 febbraio
+17 giugno
+7 novembre
+5 maggio
+7 giugno
+31 gennaio
+18 maggio
+10 ottobre
+16 dicembre
+17 febbraio
+28 marzo
+25 agosto
+23 ottobre
+23 marzo
+30 giugno
+3 maggio
+2 agosto
+17 luglio
+1° aprile
+21 dicembre
+27 settembre
+22 dicembre
+11 marzo
+11 marzo
+25 ottobre
+11 marzo
+4 settembre
+
+1997 A
+1953
+1994 S
+1967 A
 1987 A
 1973
 1971 A
@@ -1443,6 +1440,7 @@ Entrata in vigore
 2000 A
 2002 A
 1954 A
+2006 S
 1983 A
 1995 A
 1980 A
@@ -1459,10 +1457,14 @@ Entrata in vigore
 1960 A
 1954
 1954 A
-1954 A
 1956 A
+1954 A
 1968 A
 
+27 luglio
+22 aprile
+17 settembre
+17 marzo
 9 marzo
 22 settembre
 15 settembre
@@ -1471,6 +1473,7 @@ Entrata in vigore
 5 settembre
 1° maggio
 16 agosto
+3 giugno
 15 marzo
 18 maggio
 26 giugno
@@ -1487,10 +1490,14 @@ Entrata in vigore
 22 marzo
 9 giugno
 11 marzo
-11 marzo
 25 ottobre
+11 marzo
 4 settembre
 
+1997
+1954
+1991
+1968
 1988
 1960
 1971
@@ -1499,6 +1506,7 @@ Entrata in vigore
 2000
 2002
 1954
+1984
 1984
 1995
 1980
@@ -1515,14 +1523,23 @@ Entrata in vigore
 1961
 1954
 1954
-1954
 1956
+1954
 1968
+
+25 ottobre
+4 settembre
+7 agosto
+3 gennaio
+2 febbraio
+1° febbraio
+3 novembre
+28 febbraio
+21 settembre
+15 marzo
 
 1956 A
 1962
-1993 S
-1978 A
 1991 A
 1980 A
 1993 A
@@ -1531,15 +1548,9 @@ Entrata in vigore
 1995 A
 1988 A
 1956
-1978 A
-1980 A
-1963
-2001 S
 
 25 ottobre
 13 agosto
-1° gennaio
-4 aprile
 5 novembre
 2 aprile
 3 maggio
@@ -1548,15 +1559,9 @@ Entrata in vigore
 29 maggio
 20 dicembre
 13 giugno
-2 maggio
-22 luglio
-20 giugno
-27 aprile
 
 1956
 1960
-1993
-1978
 1991
 1980
 1993
@@ -1565,10 +1570,6 @@ Entrata in vigore
 1995
 1988
 1956
-1978
-1980
-1960
-1992
 21
 
 0.142.30
@@ -1582,34 +1583,42 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Sierra Leone* a
-Slovacchiaa
-Sloveniaa
-Somaliaa
-Spagna* a
-Sudafricaa
-Sudan* a
-Surinamea
-Svezia* a
-Svizzeraa
-Swazilanda
-Tagikistana
-Tanzaniaa
-Timor-Leste* a
-Togoa
-Trinidad e Tobagoa
-Tunisiaa
-Turchia* a
-Turkmenistana
-Tuvalu* a
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone*
+Slovacchia
+Slovenia
+Somalia*
+Spagna*
+Sudafrica
+Sudan*
+Suriname
+Svezia*
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Timor-Leste*
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia*
+Turkmenistan
+Tuvalu*
 Ucraina*
-Uganda* a
-Ungheriaa
+Uganda*
+Ungheria
 Uruguay
-Yemena
-Zambia* a
-Zimbabwe* a
+Yemen
+Zambia*
+Zimbabwe*
 
+1° febbraio
+23 aprile
+2 maggio
+12 marzo
 22 maggio
 4 febbraio
 6 luglio
@@ -1642,6 +1651,10 @@ Zimbabwe* a
 
 Entrata in vigore
 
+1978 A
+1980 A
+1963
+2001 S
 1981 A
 1993 S
 1992 S
@@ -1670,6 +1683,10 @@ Entrata in vigore
 1969
 1981 A
 
+2 maggio
+22 luglio
+20 giugno
+27 aprile
 20 agosto
 1° gennaio
 25 giugno
@@ -1698,6 +1715,10 @@ Entrata in vigore
 24 ottobre
 23 novembre
 
+1978
+1980
+1960
+1992
 1981
 1993
 1991
@@ -1730,14 +1751,10 @@ Riserve e dichiarazioni.
 
 ** Obiezioni.
 
-Le riserve, dichiarazioni ed obiezioni, nonché le riserve e dichiarazioni fatte in occasione
-dell’estensione dell’applicazione territoriale della Convenzione non sono pubblicate nella
-RU, ad eccezione di quelle della Svizzera. I testi francesi e inglesi possono essere
-consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna
-a Dichiarazione secondo l'art. 1 lettera B, vedi qui appresso.
-b Dal 17 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
+Le riserve dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione
+trattati internazionali, 3003 Berna.
+a Dal 17 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
 20 dic. 1999.
@@ -1746,7 +1763,7 @@ dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Mac
 
 0.142.30
 
-Convenzione
+Conv.
 
 Dichiarazioni fatte secondo l’articolo 1 lettera B della Convenzione
 L’espressione «avvenimenti anteriori al 1° gennaio 1951» sarà interpretata come
@@ -1754,294 +1771,165 @@ segue:
 a)
 
 «Avvenimenti accaduti anteriormente al 1° gennaio 1951 in Europa» da:
-
 Congo
+Turchia
+
+b)
 
 Madagascar
 
 Monaco
 
-Turchia
-b)
-
 «Avvenimenti accaduti anteriormente al 1° gennaio 1951 in Europa o
 altrove» da:
-
 Afghanistan
 Albania
-
-Ceca, Repubblica
-
-Gabon
-
-Centrafricana, Rep.
-
-Gambia
-
 Algeria
-
-Ciad
-
-Georgia
-
 Angola
-
-Cile
-
-Germania
-
 Antigua e Barbuda
-
-Cina
-
-Ghana
-
 Argentina
-
-Cina-Macao
-
-Giamaica
-
 Armenia
-
-Cipro
-
-Giappone
-
 Australia
-
-Colombia
-
-Gibuti
-
 Austria
-
-Congo (Kinshasa)
-
-Grecia
-
 Azerbaigian
-
-Corea del Sud
-
-Guatemala
-
 Bahamas
-
-Costa d’Avorio
-
-Guinea
-
 Bielorussia
-
-Costa Rica
-
-Guinea-Bissau
-
 Belgio
-
-Croazia
-
-Guinea Equatoriale
-
 Belize
-
-Danimarca
-
-Haiti
-
 Benin
-
-Dominica
-
-Honduras
-
 Bolivia
-
-Dominicana, Rep.
-
-Iran
-
 Bosnia ed Erzegovina
-
-Ecuador
-
-Irlanda
-
-Egitto
-
-Islanda
-
-El Salvador
-
-Israele
-
-Estonia
-
-Italia
-
-Burkina Faso
-
-Etiopia
-Figi
-
-Kazakstan
-
-Burundi
-
-Filippine
-
-Camerun
-
-Kirghizistan
-
-Finlandia
-
-Canada
-
-Lesotho
-
-Francia
-
-Lettonia
-
 Botswana
 Brasile
 Bulgaria
+Burkina Faso
+Burundi
+Camerun
+Canada
+Ceca, Repubblica
+Centrafricana, Rep.
+Ciad
+Cile
+Cina
+Cina-Macao
+Cipro
+Colombia
+Congo (Kinshasa)
+Corea del Sud
+Costa d’Avorio
+Costa Rica
+Croazia
 
+Danimarca
+Dominica
+Dominicana, Rep.
+Ecuador
+Egitto
+El Salvador
+Estonia
+Etiopia
+Figi
+Filippine
+Finlandia
+Francia
+Gabon
+Gambia
+Georgia
+Germania
+Ghana
+Giamaica
+Giappone
+Gibuti
+Grecia
+Guatemala
+Guinea
+Guinea-Bissau
+Guinea Equatoriale
+Haiti
+Honduras
+Iran
+Irlanda
+Islanda
+Israele
+Italia
+Kazakstan
 Kenya
+Kirghizistan
+Lesotho
+Lettonia
 
+Liberia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Malawi
+Mali
+Malta
+Marocco
+Mauritania
+Messico
+Moldova
+Montenegro
+Mozambico
+Namibia
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda
+Paesi Bassi
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Regno Unito
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Vincent e
+Grenadine
+Salomon, Isole
+Samoa
+Santa Sede
 23
 
 0.142.30
-
-Rifugiati
-
-Liberia
-
-Paraguay
-
-Spagna
-
-Liechtenstein
-
-Perù
-
-Sudafrica
-
-Lituania
-
-Polonia
-
-Sudan
-
-Lussemburgo
-
-Portogallo
-
-Suriname
-
-Macedonia
-
-Regno Unito
-
-Svezia
-
-Malawi
-
-Romania
-
-Svizzera
-
-Mali
-Malta
-
-Ruanda
-
-Swaziland
-
-Russia
-
-Tagikistan
-
-Marocco
-
-Saint Kitts e Nevis
-
-Tanzania
-
-Mauritania
-
-Saint Vincent e
-
-Timor Est
-
-Messico
-
-Grenadine
-
-Togo
-
-Moldova
-
-Salomon, Isole
-
-Trinidad e Tobago
-
-Mozambico
-
-Samoa
-
-Tunisia
-
-Namibia
-
-Santa Sede
-
-Turkmenistan
-
-Nicaragua
-
 Sao Tomé e Príncipe
-
-Tuvalu
-
-Niger
-
 Seicelle
-
-Uganda
-
-Nigeria
-
 Senegal
-Serbia e Montenegro
-
-Ungheria
-
-Norvegia
-Nuova Zelanda
-
+Serbia
 Sierra Leone
-
-Yemen
-
-Paesi Bassi
-
 Slovacchia
-
-Zambia
-
-Panama
-
 Slovenia
-
-Zimbabwe
-
-Papua Nuova Guinea
-
 Somalia
+Spagna
+Sudafrica
 
 24
 
+Rifugiati
+
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Timor Est
+Togo
+Trinidad e Tobago
+
+Tunisia
+Turkmenistan
+Tuvalu
+Uganda
+Ungheria
 Uruguay
+Yemen
+Zambia
+Zimbabwe
