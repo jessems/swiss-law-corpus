@@ -3,118 +3,102 @@ jurisdiction: "AI"
 number: "142.210"
 title: "Verordnung über das Asylwesen"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/190901/de"
+version: "2009-03-23"
+source: "https://ai.clex.ch/api/de/texts_of_law/142.210/versions/1511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/851"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-1
+142.210
 
-115
+Verordnung über das Asylwesen
 
-Verordnung
-über das Asylwesen
-vom 20.Juni 19941
-Der Grosse Rat des Kantons Appenzell I. Rh.
-gestützt auf die eidgenössische Asylgesetzgebung und auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+(AsylV)
+
+vom 23.03.2009 (Stand 23.03.2009)
+
+Der Grosse Rat des Kantons Appenzell I. Rh.,
+
+gestützt auf die eidgenössische Asylgesetzgebung, Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG) sowie auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-l. Zweck
-Art. 1
-Diese Verordnung regelt die Zuständigkeiten und den Vollzug des Asylwesens im
-Kanton Appenzell I.Rh.
-II. Behörden
-Art. 2
-1
 
-Die Standeskommission ist zuständig für die Schaffung von kantonalen Aufnahmezentren.
-2
+###### Art. 1 Zweck
 
-Sind die kantonalen Unterbringungsmöglichkeiten ausgeschöpft, kann die Standeskommission die Verteilung von Asylbewerbern auf die Bezirke veranlassen. Die Zuweisungen an die Bezirke erfolgen im Verhältnis ihrer Wohnbevölkerung gemäss
-letzter eidgenössischer Volkszählung. Asylbewerber in den kantonalen Zentren
-werden dabei nicht mitberücksichtigt.
-3
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten und den Vollzug des Asylwesens im Kanton Appenzell I.Rh.
 
-Die Standeskommission kann zur Betreuung der Asylbewerber und Flüchtlinge Verträge mit Hilfswerken oder anderen Institutionen abschliessen.
-4
+###### Art. 2 Standeskommission
 
-Sie wählt eine Asylkommission.
+<sup>1</sup> Die Standeskommission übt die Oberaufsicht über das Asylwesen aus.
 
-5
+<sup>2</sup> Sie ist zuständig für folgende Aufgaben:
 
-Sie erlässt Weisungen über die Unterbringung und Betreuung von schutzsuchenden Ausländern in ausserordentlichen Lagen.
-6
+- a) Sie kann die Schaffung von kantonalen Zentren und Unterkünften anordnen;
+- b) sie kann die Verteilung weiterer Asylbewerber[^1] an die Bezirke veranlassen, wenn die kantonalen Unterbringungsmöglichkeiten ausgeschöpft sind; die Zuweisungen erfolgen im Verhältnis der Wohnbevölkerung in den Bezirken gemäss letzter eidgenössischer Volkszählung;
+- c) sie kann zur Betreuung der Asylbewerber und Flüchtlinge Verträge mit Hilfswerken oder anderen Institutionen abschliessen;
+- d) sie regelt die Unterbringung und Betreuung von schutzsuchenden Ausländern in ausserordentlichen Lagen;
+- e) sie wählt eine Asylkommission.
+- f) sie kann in Einzelfällen kantonale Rückkehrhilfebeiträge gewähren;
+- g) sie befindet über humanitäre Aufenthaltsgesuche.
 
-Sie erteilt humanitäre Aufenthaltsbewilligungen.
+###### Art. 3 Justiz-, Polizei- und Militärdepartement
 
-1 Mit Revision vom 23. Juni 2003.
-2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
+<sup>1</sup> Das Justiz-, Polizei- und Militärdepartement ist unter Vorbehalt von Art. 4 und 5 zuständig für den Vollzug der Asylgesetzgebung.
 
-Standeskommission
+<sup>2</sup> Die unmittelbare Führung des Asylverfahrens obliegt dem Amt für Ausländerfragen. Der Auftrag umfasst insbesondere folgende Belange:
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+- a) Meldestelle für zugewiesene Asylpersonen;
+- b) Organisation und Durchführung der Rückkehrhilfe;
+- c) Antragstellung für kantonale Rückkehrhilfe;
+- d) Führung des Verfahrens für humanitäre Aufnahme;
+- e) Vollzug der Asylentscheide.
 
-115
+###### Art. 4 Gesundheits- und Sozialdepartement
 
-2
+<sup>1</sup> Das Gesundheits- und Sozialdepartement vollzieht die Vorschriften der Asylgesetzgebung in den Bereichen Unterbringung, Betreuung und materielle Hilfe.
 
-Art. 31
-Justiz-, Polizeiund Militärdepartement
+<sup>2</sup> Es ist verantwortlich für den Betrieb der Zentren und Unterkünfte des Kantons.
 
-Das Justiz-, Polizei- und Militärdepartement vollzieht das Asylgesetz in polizeilichen
-Belangen.
-Art. 42
+<sup>3</sup> Es kann Einschränkungen in der Wahl der Versicherer und Leistungserbringer nach Art. 82a Abs. 2 bis 4 des Asylgesetzes anordnen.
 
-Gesundheitsund Sozialdepartement
+###### Art. 5 Asylkommission
 
-Das Gesundheits- und Sozialdepartement ist zuständig für die Unterbringung und
-Betreuung von Asylbewerbern und Schutzsuchenden.
-Art. 5
+<sup>1</sup> Die Asylkommission koordiniert die Tätigkeiten der zuständigen Amtsstellen und kann hierzu Weisungen erlassen.
 
-Asylkommission
+<sup>2</sup> Sie bereitet Geschäfte nach Art. 2 Abs. 2 lit. a bis d vor und stellt Antrag.
 
-1
+<sup>3</sup> Sie bezeichnet eine Person als kantonalen Asylkoordinator und legt dessen Pflichtenheft fest.
 
-Die Asylkommission koordiniert die Tätigkeiten der zuständigen Amtsstellen und
-kann hiezu Weisungen erlassen.
-2
+###### Art. 6 Nothilfe
 
-Sie bereitet Geschäfte vor, welche in die Kompetenz der Standeskommission fallen
-und stellt Antrag.
-3
+<sup>1</sup> Wo das Bundesrecht eine Einschränkung der Unterstützung auf die Nothilfe kennt, wird lediglich diese ausgerichtet. Sie besteht in der Regel aus Sachleistungen, ausnahmsweise aus Geldleistungen.
 
-Sie bezeichnet eine Person als kantonalen Asylkoordinator und legt dessen Pflichtenheft fest.
-III. Finanzierung
-Art. 6
-Kostentragung
+<sup>2</sup> Die Standeskommission kann die Nothilfe näher regeln.
 
-Die vom Bund nicht übernommenen Kosten für die Betreuung und Fürsorge von
-Asylbewerbern und Schutzsuchenden werden vom Kanton getragen.
-IV. Rechtsmittel
-Art. 73
-V. Schlussbestimmungen
-Art. 8
+###### Art. 7 Kosten
 
-Ergänzendes
-Recht
+<sup>1</sup> Die vom Bund nicht übernommenen Kosten für die Betreuung und Fürsorge von Asylbewerbern und Schutzsuchenden werden vom Kanton getragen. Vorbehalten bleibt die Rückerstattungspflicht für Sozialhilfe-, Ausreise- und Vollzugskosten sowie die Vermögenswertabnahme nach Art. 85 ff. des Asylgesetzes.
 
-Sofern Bundes- und kantonales Recht oder diese Verordnung nicht etwas anderes
-bestimmen, gelten für Asylbewerber und für die schutzsuchenden Ausländer die
-Bestimmungen des Ausländergesetzes (ANAG) sowie das Gesetz über die Zuständigkeit der Unterstützung Bedürftiger (ZUG).
+###### Art. 8 Aufhebung bisherigen Rechts
 
-1 Abgeändert durch GrRB vom 23. Juni 2003.
-2 Abgeändert durch GrRB vom 23. Juni 2003.
-3 Aufgehoben durch GrRB vom 23. Juni 2003.
+<sup>1</sup> Die Verordnung über das Asylwesen vom 20. Juni 1994 wird aufgehoben.
 
-Gesetzessammlung Appenzell I. Rh. – Aktualisierung
-3
+###### Art. 9 Inkrafttreten
 
-115
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Art. 91
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+cGS -
 
-1 Aufgehoben (zweiter Satz) durch GrRB vom 23. Juni 2003.
+# Änderungstabelle – Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 23.03.2009 | 23.03.2009 | Erlass | Erstfassung | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 23.03.2009 | 23.03.2009 | Erstfassung | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
