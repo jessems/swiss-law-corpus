@@ -1,63 +1,74 @@
 ---
 jurisdiction: "JU"
 number: "901.51"
-title: "Arrêté instituant un \"Prix du Gouvernement de la République et Canton du Jura en faveur de I’innovation\""
+title: "Arrêté instituant un \"Prix du Gouvernement de la République et Canton du Jura en faveur de l'innovation et de l'excellence\""
 lang: "fr"
-version: "1986-05-06"
-source: "https://www.lexfind.ch/tolv/48617/fr"
+version: "2009-03-24"
+source: "https://www.lexfind.ch/tolv/48620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9174"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-901.51
+Arrêté instituant un "Prix du Gouvernement de la République et Canton du Jura en faveur de l'innovation et de l'excellence"
 
-Arrêté
-instituant un "Prix du Gouvernement de la République et
-Canton du Jura en faveur de I’innovation"
-du 6 mai 1986
+du 24 mars 2009
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles premier, alinéa 1, et 5, alinéa 3bis, lettre b, de la loi du 26
-octobre 1978 sur le développement de l'économie cantonale1),
+
+vu les articles premier, alinéa 1, et 5, alinéa 2, lettre d, de la loi du 26 octobre 1978 sur le développement de l'économie cantonale[^1],
+
+vu les articles premier et 2 de la loi du 20 juin 2001 sur le développement rural[^2],
+
 arrête :
-Article premier Il est institué un "Prix du Gouvernement de la
-République et Canton du Jura en faveur de l'innovation".
-Art. 2 1 Ce prix est destiné à récompenser l'auteur (personne, groupe de
-personnes, institution ou entreprise) d'une innovation relative à un
-produit nouveau ou à une nouvelle technique de production ou de
-gestion.
-2
 
-Il pourra également être octroyé à une entreprise qui s'est signalée par
-son souci permanent de se situer à l'avant-garde du progrès technique.
-Art. 3 Le "Prix" s'élève à 10'000 francs et sera, en principe, attribué tous
-les quatre ans.
-Art. 4
-Ce montant est imputable au budget du délégué au
-développement économique.
-Art. 5 En règle générale, le bénéficiaire du "Prix" doit être domicilié dans
-la République et Canton du Jura et son innovation doit contribuer au
-développement de l'économie jurassienne.
-Art. 6 1 Le "Prix" est octroyé par le Gouvernement sur proposition du
-Département de l'Economie publique.
-2
+###### Article premier .
 
-Un appel d'offres peut préalablement être organisé.
+Il est institué un "Prix du Gouvernement de la République et Canton du Jura en faveur de l'innovation et de l'excellence" (ci-après : "Prix").
 
-1
+###### Art. 2
 
-901.51
+<sup>1</sup> Le "Prix" peut être attribué à une personne, un groupe de personnes, une société ou une entreprise.
 
-Art. 7 Le présent arrêté entre en vigueur immédiatement.
-Delémont, le 6 mai 1986
+<sup>2</sup> Il est octroyé en principe en alternance à un récipiendaire provenant du secteur primaire ou des secteurs secondaire et tertiaire.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier Joseph Boinay
+###### Art. 3
 
-1)
+<sup>1</sup> Le "Prix" est destiné à récompenser l'auteur :
 
-RSJU 901.1
+- a) d'une gestion particulièrement efficace d'une entreprise;
+- b) d'une innovation relative à un produit ou à une technique de production ou de gestion.
 
-2
+<sup>2</sup> Il peut également être octroyé à une entreprise qui se signale par son souci permanent de se situer à l'avant-garde du progrès technique et du développement durable.
+
+###### Art. 4
+
+Le "Prix" s'élève à 10 000 francs et sera, en principe, attribué tous les deux ans.
+
+###### Art. 5
+
+Ce montant est imputable, suivant la provenance du récipiendaire, au budget du Service de l'économie ou à celui du Service de l'économie rurale.
+
+###### Art. 6
+
+En règle générale, le bénéficiaire du "Prix" doit être domicilié dans la République et Canton du Jura et son action doit contribuer au développement de l'économie jurassienne.
+
+###### Art. 7
+
+<sup>1</sup> Le "Prix" est octroyé par le Gouvernement sur proposition du Département de l'Economie.
+
+<sup>2</sup> Un appel d'offres peut préalablement être organisé.
+
+###### Art. 8
+
+L'arrêté du 6 mai 1986 instituant un "Prix du Gouvernement de la République et Canton du Jura en faveur de l'innovation" est abrogé.
+
+###### Art. 9
+
+Le présent arrêté entre en vigueur immédiatement.
+
+Delémont, le 24 mars 2009
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Michel Probst Le chancelier : Sigismond Jacquod
+
+[^1]: RSJU 901.1
+[^2]: RSJU 910.1
