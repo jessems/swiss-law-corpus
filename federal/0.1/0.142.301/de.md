@@ -4,8 +4,8 @@ sr: "0.142.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148"
 title: "Protokoll vom 31. Januar 1967 über die Rechtsstellung der Flüchtlinge"
 lang: "de"
-version: "2006-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20060223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20060223-de-pdf-a.pdf"
+version: "2009-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20090330/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20090330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19682
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Mai 1968
 In Kraft getreten für die Schweiz am 20. Mai 1968
 
-(Stand am 9. Mai 2006)
+(Stand am 30. März 2009)
 
 Die Vertragsparteien dieses Protokolls
 in der Erwägung, dass das am 28. Juli 19513 in Genf unterzeichnete Abkommen über
@@ -187,6 +187,7 @@ englischer, französischer, russischer und spanischer Text gleicherweise verbind
 ist, wird in den Archiven des Sekretariates der Vereinten Nationen hinterlegt. Der
 Generalsekretär wird allen Mitgliedstaaten der Vereinten Nationen sowie den übrigen
 in Artikel V genannten Staaten eine beglaubigte Abschrift übermitteln.
+(Es folgen die Unterschriften)
 
 4
 
@@ -194,13 +195,12 @@ in Artikel V genannten Staaten eine beglaubigte Abschrift übermitteln.
 
 Protokoll
 
-Geltungsbereich am 23. Februar 20064
+Geltungsbereich am 30. März 20094
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -232,7 +232,7 @@ Chile
 China*
 Macau* a
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland* **
 Dominica
@@ -386,7 +386,7 @@ Finnland*
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -398,8 +398,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -409,7 +408,7 @@ Gambia
 Georgien
 Ghana*
 Griechenland
-Guatemala*
+Guatemala
 Guinea
 Guinea-Bissau
 Haiti
@@ -607,7 +606,7 @@ Mazedonien
 1971
 5. Mai
 1987
-17. September 1991
+17. November 1991
 
 6
 
@@ -619,15 +618,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Mexiko
 Moldau
+Montenegro
 Mosambik
-Namibia
 Neuseeland
 Nicaragua
 Niederlande* **
@@ -654,7 +652,7 @@ São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -673,10 +671,10 @@ Tansania*
 2000 B
 31. Januar
 2002 B
+10. Oktober
+2006 N
 1. Mai
 1989 B
-17. Februar
-1995 B
 6. August
 1973
 28. März
@@ -751,10 +749,10 @@ Tansania*
 2000
 31. Januar
 2002
+3. Juni
+2006
 1. Mai
 1989
-17. Februar
-1995
 6. August
 1973
 28. März
@@ -834,8 +832,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -848,7 +845,7 @@ Tunesien
 Türkei*
 Turkmenistan
 Tuvalu
-Uganda
+Uganda*
 Ukraine
 Ungarn
 Uruguay
@@ -928,7 +925,6 @@ Zypern
 
 a
 b
-*
 
 8
 

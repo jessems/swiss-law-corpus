@@ -4,14 +4,13 @@ sr: "0.142.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148"
 title: "Protocollo del 31 gennaio 1967 sullo statuto dei rifugiati"
 lang: "it"
-version: "2006-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20060223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20060223-it-pdf-a.pdf"
+version: "2009-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20090330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20090330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione dai testi originali francese e inglese1
-
 0.142.301
+Traduzione dai testi originali francese e inglese1
 
 Protocollo
 sullo statuto dei rifugiati
@@ -20,7 +19,7 @@ Approvato dall’Assemblea federale il 4 marzo 19682
 Istrumento d’adesione depositato dalla Svizzera il 20 maggio 1968
 Entrato in vigore per la Svizzera il 20 maggio 1968
 
-(Stato 9 maggio 2006)
+(Stato 30 marzo 2009)
 
 Gli Stati partecipanti al presente Protocollo,
 considerando che la Convenzione sullo statuto dei rifugiati, firmata a Ginevra il
@@ -28,8 +27,8 @@ considerando che la Convenzione sullo statuto dei rifugiati, firmata a Ginevra i
 persone rifugiatesi a cagione di avvenimenti anteriori al 1° gennaio 1951,
 considerando che dopo l’approvazione della Convenzione sono apparse nuove
 categorie di rifugiati, le quali pertanto possono essere escluse dalla Convenzione,
-considerando l’opportunità di applicare il medesimo statuto a tutti i rifugiati compresi nella definizione espressa dalla Convenzione, senza tener conto della data
-limite del 1° gennaio 1951,
+considerando l’opportunità di applicare il medesimo statuto a tutti i rifugiati compresi nella definizione espressa dalla Convenzione, senza tener conto della data limite
+del 1° gennaio 1951,
 hanno convenuto quanto segue:
 Art. I
 
@@ -82,7 +81,8 @@ l’esecuzione del presente Protocollo;
 
 c.
 
-le leggi, i regolamenti e i decreti, concernenti i rifugiati, già vigenti o che entreranno in vigore.
+le leggi, i regolamenti e i decreti, concernenti i rifugiati, già vigenti o che
+entreranno in vigore.
 
 Art. III
 
@@ -106,8 +106,7 @@ Il presente Protocollo è aperto all’adesione degli Stati partecipanti alla Co
 e di qualsiasi altro Stato, Membro dell’Organizzazione delle Nazioni Unite o di una
 sua istituzione specializzata, oppure di ogni Stato cui l’Assemblea generale ha
 trasmesso un invito d’adesione al presente Protocollo. L’adesione avviene mediante
-il deposito del pertinente strumento presso il Segretario generale
-dell’Organizzazione delle Nazioni Unite.
+il deposito del pertinente strumento presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. VI
 
 Clausola federale
@@ -121,9 +120,9 @@ per quanto concerne gli articoli della Convenzione, applicabili giusta il paragr
 potere legislativo federale, gli obblighi del governo federale sono identici a
 quelli degli Stati partecipanti che non sono Stati federativi;
 
-0.142.301
+Prot.
 
-Protocollo
+0.142.301
 
 b.
 
@@ -136,11 +135,11 @@ Stati, delle province o dei cantoni;
 c.
 
 uno Stato federativo partecipante al presente Protocollo deve comunicare, a
-richiesta di qualsiasi altro Stato partecipante, trasmessagli dal Segretario generale dell’Organizzazione delle Nazioni Unite, un esposto della legislazione
-e della prassi vigente nella federazione e nelle regioni che la costituiscono,
-per quanto concerne l’una o l’altra disposizione della Convenzione, applicabile giusta il paragrafo 1 dell’articolo I dei presente Protocollo; nell’esposto,
-va parimente indicato in quale misura tale disposizione sia stata eseguita
-mediante un atto legislativo o in altro modo.
+richiesta di qualsiasi altro Stato partecipante, trasmessagli dal Segretario
+generale dell’Organizzazione delle Nazioni Unite, un esposto della legislazione e della prassi vigente nella federazione e nelle regioni che la costituiscono, per quanto concerne l’una o l’altra disposizione della Convenzione,
+applicabile giusta il paragrafo 1 dell’articolo I dei presente Protocollo;
+nell’esposto, va parimente indicato in quale misura tale disposizione sia stata
+eseguita mediante un atto legislativo o in altro modo.
 
 Art. VII
 
@@ -203,14 +202,15 @@ Segretario generale dell’Organizzazione delle Nazioni Unite, sarà depositato 
 gli archivi della Segreteria dell’Organizzazione. Il Segretario generale trasmetterà
 una copia certificata conforme a tutti gli Stati Membri dell’Organizzazione delle
 Nazioni Unite e agli altri Stati indicati nell’articolo V.
+(Seguono le firme)
 
 4
 
 0.142.301
 
-Protocollo
+Prot.
 
-Campo d'applicazione il 23 febbraio 20064
+Campo d'applicazione il 30 marzo 20094
 Stati partecipanti
 
 Ratifica
@@ -244,19 +244,19 @@ Cambogia
 Camerun
 Canada
 Capo Verde*
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
 Macao* a
 Cipro
+Città del Vaticano
 Colombia
 Congo (Brazzaville)*
 Congo (Kinshasa)
 Corea (Sud)*
 Costa Rica
 Côte d'Ivoire
-Croazia
-Danimarca
 
 30 agosto
 18 agosto
@@ -284,19 +284,19 @@ Danimarca
 19 settembre
 4 giugno
 9 luglio
+11 maggio
 19 agosto
 27 aprile
 24 settembre
 3 dicembre
 9 luglio
+8 giugno
 4 marzo
 10 luglio
 13 gennaio
 3 dicembre
 28 marzo
 16 febbraio
-12 ottobre
-29 gennaio
 
 4
 
@@ -328,19 +328,19 @@ Entrata in vigore
 1967
 1969
 1987 A
+1993 S
 1981 A
 1972
 1982 A
 1999
 1968
+1967
 1980 A
 1970
 1975
 1992 A
 1978
 1970
-1992 S
-1968
 
 30 agosto
 18 agosto
@@ -368,19 +368,19 @@ Entrata in vigore
 4 ottobre
 4 giugno
 9 luglio
+1° gennaio
 19 agosto
 27 aprile
 24 settembre
 20 dicembre
 9 luglio
+4 ottobre
 4 marzo
 10 luglio
 13 gennaio
 3 dicembre
 28 marzo
 16 febbraio
-8 ottobre
-29 gennaio
 
 2005
 1992
@@ -408,22 +408,22 @@ Entrata in vigore
 1967
 1969
 1987
+1993
 1981
 1972
 1982
 1999
 1968
+1967
 1980
 1970
 1975
 1992
 1978
 1970
-1991
-1968
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
@@ -438,12 +438,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Croazia
+Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador*
 Estonia
-Etiopia*
+Etiopia* **
 Figi
 Filippine
 Finlandia*
@@ -451,13 +454,13 @@ Francia**
 Gabon
 Gambia
 Georgia
-Germania* **
+Germania**
 Ghana*
 Giamaica*
 Giappone
 Gibuti
 Grecia
-Guatemala*
+Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
@@ -476,14 +479,14 @@ Lettonia*
 Liberia
 Liechtenstein
 Lituania
-Lussemburgo**
+Lussemburgo* **
 Macedonia
 Malawi*
-Mali
-Malta
-Marocco
 
+12 ottobre
+29 gennaio
 17 febbraio
+4 gennaio
 6 marzo
 22 maggio
 28 aprile
@@ -524,15 +527,15 @@ Marocco
 22 aprile
 18 gennaio
 10 dicembre
-2 febbraio
-15 settembre
-20 aprile
 
 6
 
 Entrata in vigore
 
+1992 S
+1968
 1994 A
+1978
 1969
 1981 A
 1983
@@ -573,11 +576,11 @@ Entrata in vigore
 1971
 1994 S
 1987 A
-1973
-1971
-1971
 
+8 ottobre
+29 gennaio
 17 febbraio
+4 gennaio
 6 marzo
 22 maggio
 28 aprile
@@ -618,11 +621,11 @@ Entrata in vigore
 22 aprile
 17 settembre
 10 dicembre
-2 febbraio
-15 settembre
-20 aprile
 
+1991
+1968
 1994
+1978
 1969
 1981
 1983
@@ -663,13 +666,10 @@ Entrata in vigore
 1971
 1991
 1987
-1973
-1971
-1971
 
 0.142.301
 
-Protocollo
+Prot.
 
 Stati partecipanti
 
@@ -680,11 +680,14 @@ successione (S)
 
 Entrata in vigore
 
+Mali
+Malta*
+Marocco
 Mauritania
 Messico
 Moldova
+Montenegro
 Mozambico
-Namibia
 Nicaragua
 Niger
 Nigeria
@@ -701,19 +704,16 @@ Portogallo*
 Regno Unito*
 Jersey
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda*
 Russia
 Saint Vincent e Grenadine*
 Salomone, Isole
 Samoa
-Santa Sede
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Slovacchia
 Slovenia
@@ -725,16 +725,21 @@ Sudan
 Suriname
 Svezia
 
+2 febbraio
+1973
+15 settembre 1971
+20 aprile
+1971
 5 maggio
 1987 A
 7 giugno
 2000 A
 31 gennaio
 2002 A
+10 ottobre
+2006 S
 1° maggio
 1989 A
-17 febbraio
-1995 A
 28 marzo
 1980
 2 febbraio
@@ -761,10 +766,6 @@ Svezia
 1996
 30 agosto
 1967
-11 maggio
-1993 S
-4 gennaio
-1978
 7 agosto
 1991 A
 3 gennaio
@@ -775,15 +776,13 @@ Svezia
 12 aprile
 1995 A
 29 novembre 1994 A
-8 giugno
-1967
 1° febbraio 1978
 23 aprile
 1980
 3 ottobre
 1967
-12 marzo
-2001 S
+8 giugno
+1967
 22 maggio
 1981 A
 4 febbraio
@@ -803,16 +802,21 @@ Svezia
 4 ottobre
 1967
 
+2 febbraio
+1973
+15 settembre 1971
+20 aprile
+1971
 5 maggio
 1987
 7 giugno
 2000
 31 gennaio
 2002
+3 giugno
+2006
 1° maggio
 1989
-17 febbraio
-1995
 28 marzo
 1980
 2 febbraio
@@ -839,9 +843,6 @@ Svezia
 1996
 4 ottobre
 1967
-1° gennaio 1993
-4 gennaio
-1978
 7 agosto
 1991
 3 gennaio
@@ -852,15 +853,13 @@ Svezia
 12 aprile
 1995
 29 novembre 1994
-4 ottobre
-1967
 1° febbraio 1978
 23 aprile
 1980
 4 ottobre
 1967
-27 aprile
-1992
+4 ottobre
+1967
 22 maggio
 1981
 1° gennaio 1993
@@ -903,7 +902,7 @@ Turchia*
 Turkmenistan
 Tuvalu
 Ucraina
-Uganda
+Uganda*
 Ungheria
 Uruguay
 Venezuela*
@@ -930,14 +929,6 @@ Zimbabwe
 18 gennaio
 24 settembre
 25 agosto
-
-*
-**
-
-a
-b
-
-8
 
 Entrata in vigore
 
@@ -1001,14 +992,16 @@ Entrata in vigore
 1969
 1981
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, come anche le riserve e dichiarazioni fatte durante
-l’estensione dell’applicazione territoriale del Prot. non sono pubblicate nella RU. I testi
-francesi e inglesi possono essere consultati sul sito internet dell’ Organizzazione delle
-Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+a
 In base ad una dichiarazione della Repubblica Popolare Cinese del 13 apr. 1987, le Prot. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
-sulle relazioni di diritto costituzionale interne al Regno
+b
+Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
+unicamente sulle relazioni di diritto costituzionale interne al Regno
+
+8
