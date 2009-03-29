@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT)"
 short: "PCT"
 lang: "it"
-version: "2007-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20070306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20070306-it-pdf-a.pdf"
+version: "2009-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20090330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20090330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 29 novembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977
 Entrato in vigore per la Svizzera il 24 gennaio 1978
 
-(Stato 18 marzo 2007)
+(Stato 6 giugno 2009)
 
 Gli Stati contraenti,
 Desiderosi di contribuire allo sviluppo della scienza e della tecnica,
@@ -102,38 +102,33 @@ ix) ogni riferimento a un «brevetto» va inteso quale riferimento ai brevetti
 nazionali e regionali;
 x)
 
-ogni riferimento alla «legislazione nazionale» va inteso come riferimento
-alla legislazione nazionale di uno Stato contraente oppure, qualora si tratti di
-una domanda regionale o di un brevetto regionale, al trattato che prevede il
-deposito di domande regionali o il rilascio di brevetti regionali;
-
-xi) si intende per «data di priorità» per il computo dei termini:
 3
 4
 
 2
 
+ogni riferimento alla «legislazione nazionale» va inteso come riferimento
+alla legislazione nazionale di uno Stato contraente oppure, qualora si tratti di
+una domanda regionale o di un brevetto regionale, al trattato che prevede il
+deposito di domande regionali o il rilascio di brevetti regionali;
+
 RS 0.232.01/.04
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
-
-a)
-b)
-c)
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
-quando la domanda internazionale comprende una rivendicazione di
+xi) si intende per «data di priorità» per il computo dei termini:
+a) quando la domanda internazionale comprende una rivendicazione di
 priorità secondo l’articolo 8, la data del deposito della domanda la cui
 priorità è rivendicata;
-quando la domanda internazionale comprende più rivendicazioni di
+b) quando la domanda internazionale comprende più rivendicazioni di
 priorità secondo l’articolo 8, la data del deposito della domanda più
 vecchia la cui priorità è rivendicata;
-quando la domanda internazionale non comporta alcuna rivendicazione
+c) quando la domanda internazionale non comporta alcuna rivendicazione
 di priorità secondo l’articolo 8, la data del deposito internazionale di
 questa domanda;
-
 xii) si deve intendere per «ufficio nazionale» l’amministrazione governativa di
 uno Stato contraente incaricata di rilasciare dei brevetti; ogni riferimento a
 un «ufficio nazionale» va pure inteso quale riferimento a ogni amministrazione intergovernativa incaricata da più Stati di rilasciare dei brevetti regionali, a condizione che uno almeno di questi Stati sia uno Stato contraente e
@@ -198,39 +193,35 @@ al presente trattato;
 ii)
 
 la designazione dello o degli Stati contraenti nei quali la protezione
-dell’invenzione è domandata in base alla domanda internazionale («Stati designati»); se il depositante può o desidera ottenere, per ogni Stato designato,
-un brevetto regionale in luogo di un brevetto nazionale, egli deve precisarlo
-nella richiesta; se il depositante non può, per via di un trattato relativo a un
-brevetto regionale, , limitare la sua domanda ad alcuni degli Stati che fanno
-parte di questo trattato, la designazione di uno di questi Stati, unitamente
-all’indicazione del desiderio di ottenere un brevetto regionale, equivale a una
-designazione di tutti questi Stati; se, secondo la legislazione nazionale dello
-Stato designato, la designazione di questo Stato ha gli effetti di una domanda
-regionale, questa designazione vale anche come indicazione del desiderio di
-ottenere un brevetto regionale;
+dell’invenzione è domandata in base alla domanda internazionale («Stati
+designati»); se il depositante può o desidera ottenere, per ogni Stato designato, un brevetto regionale in luogo di un brevetto nazionale, egli deve precisarlo nella richiesta; se il depositante non può, per via di un trattato relativo a
+un brevetto regionale, , limitare la sua domanda ad alcuni degli Stati che
+fanno parte di questo trattato, la designazione di uno di questi Stati, unitamente all’indicazione del desiderio di ottenere un brevetto regionale, equivale a una designazione di tutti questi Stati; se, secondo la legislazione nazionale dello Stato designato, la designazione di questo Stato ha gli effetti di
+una domanda regionale, questa designazione vale anche come indicazione
+del desiderio di ottenere un brevetto regionale;
 
 iii) il nome e gli altri dati prescritti relativi al depositante e al mandatario (se vi
 sia);
 iv) il titolo dell’invenzione;
-v)
 
 5
 
 4
 
-il nome dell’inventore e gli altri dati prescritti che lo concernono, nel caso in
-cui la legislazione di almeno uno degli Stati designati esiga che tali indica-
-
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
+
+v)
 
 0.232.141.1
 
-zioni siano fornite all’atto del deposito di una domanda nazionale; negli altri
+il nome dell’inventore e gli altri dati prescritti che lo concernono, nel caso in
+cui la legislazione di almeno uno degli Stati designati esiga che tali indicazioni siano fornite all’atto del deposito di una domanda nazionale; negli altri
 casi, queste indicazioni possono figurare sia nella richiesta, sia in comunicazioni singole indirizzate a ciascun ufficio designato la cui legislazione
 nazionale esiga queste indicazioni ma permetta che esse siano fornite dopo il
 deposito della domanda nazionale.
+
 2) Per ogni designazione vanno versate, nel termine prescritto, le tasse prescritte.
 3) Se il depositante non domanda altri titoli di protezione previsti dall’articolo 43, la
 designazione significa che la protezione domandata consiste nel rilascio di un brevetto da parte dello Stato designato o per questo Stato. L’articolo 2.ii) non è applicabile ai fini del presente paragrafo.
@@ -335,7 +326,7 @@ RS 0.232.01/.04
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -462,7 +453,7 @@ sono state versate nel termine prescritto o che la tassa prescritta dall’artic
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 b)
 
@@ -475,7 +466,8 @@ stata versata nel termine prescritto è considerata come ritirata e l’ufficio
 ricevente lo dichiara.
 
 4) Se, dopo aver riconosciuto alla domanda internazionale una data di deposito
-internazionale, l’ufficio ricevente costata, entro il termine prescritto, che una qualsiasi delle condizioni elencate nei punti i) a iii) dell’articolo 11. 1) non era soddisfatta a tale data, questa domanda è considerata come ritirata e l’ufficio lo dichiara.
+internazionale, l’ufficio ricevente costata, entro il termine prescritto, che una qualsiasi delle condizioni elencate nei punti i) a iii) dell’articolo 11. 1) non era soddisfatta
+a tale data, questa domanda è considerata come ritirata e l’ufficio lo dichiara.
 Art. 15
 
 Ricerca internazionale
@@ -580,7 +572,7 @@ l’Ufficio internazionale conclude, conformemente al presente trattato e al reg
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 2) a)
 
@@ -691,12 +683,13 @@ Pubblicazione internazionale
 12
 
 Fatte salve le eccezioni previste nel comma b) e nell’articolo 64.3), la pubblicazione internazionale della domanda internazionale avviene in breve
-termine dopo la scadenza di un termine di diciotto mesi a decorrere dalla data di priorità di tale domanda.
+termine dopo la scadenza di un termine di diciotto mesi a decorrere dalla
+data di priorità di tale domanda.
 
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 b)
 
@@ -819,7 +812,7 @@ giustificati ai sensi del presente trattato e dei regolamento d’esecuzione24; 
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -855,7 +848,8 @@ se il depositante è una persona giuridica, l’indicazione del nome di un dirig
 ii)
 
 la presentazione di documenti, che non appartengono alla domanda internazionale, ma che costituiscono la prova di citazioni o dichiarazioni che
-figurino in detta domanda, ivi compresa la conferma della domanda internazionale mediante la firma del depositante, quando la domanda sia stata firmata, all’atto del deposito, dal suo rappresentante o dal suo mandatario.
+figurino in detta domanda, ivi compresa la conferma della domanda internazionale mediante la firma del depositante, quando la domanda sia stata
+firmata, all’atto del deposito, dal suo rappresentante o dal suo mandatario.
 
 3) Se, nei riguardi di uno Stato designato, il depositante non ha veste, secondo la
 legislazione nazionale di questo Stato, per depositare una domanda nazionale non
@@ -916,7 +910,7 @@ modificazioni devono essere fatte nella lingua della traduzione.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 Art. 29
 
@@ -938,9 +932,8 @@ ii)
 una traduzione in quest’ultima lingua è messa a disposizione del pubblico
 per visione, conformemente alla legislazione nazionale; o
 
-iii) una traduzione in quest’ultima lingua è trasmessa dal depositante
-all’utilizzatore non autorizzato, – effettivo o eventuale –, dell’invenzione che
-forma l’oggetto della domanda internazionale; o
+iii) una traduzione in quest’ultima lingua è trasmessa dal depositante all’utilizzatore non autorizzato, – effettivo o eventuale –, dell’invenzione che forma
+l’oggetto della domanda internazionale; o
 iv) due atti previsti ai punti i) e iii) o i due atti previsti ai punti ii) e iii) sono stati
 effettuati.
 3) La legislazione nazionale di ogni Stato designato può prevedere che quando la
@@ -1024,7 +1017,8 @@ richiesta di esame preliminare internazionale.
 
 b)
 
-L’Assemblea può decidere di permettere alle persone autorizzate a depositare domande internazionali di presentare richieste di esame preliminare internazionale anche se sono domiciliate in uno Stato non contraente o non
+L’Assemblea può decidere di permettere alle persone autorizzate a depositare domande internazionali di presentare richieste di esame preliminare
+internazionale anche se sono domiciliate in uno Stato non contraente o non
 vincolato dal capitolo Il o hanno la nazionalità di tale Stato.
 
 28
@@ -1033,7 +1027,7 @@ vincolato dal capitolo Il o hanno la nazionalità di tale Stato.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -1154,7 +1148,7 @@ Il depositante può rispondere al parere scritto.
 RS 0.232.01/.04
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -1206,14 +1200,15 @@ per talune rivendicazioni o in relazione a talune rivendicazioni, le disposizion
 Rapporto di esame preliminare internazionale
 
 1) Il rapporto di esame preliminare internazionale è redatto entro il termine prescritto e nella forma prescritta.
-2) Il rapporto di esame preliminare internazionale non contiene dichiarazione alcuna
-circa la questione di sapere se l’invenzione, per la quale la protezione è richiesta, è o
+
 21
 
 0.232.141.1
 
 Proprietà industriale
 
+2) Il rapporto di esame preliminare internazionale non contiene dichiarazione alcuna
+circa la questione di sapere se l’invenzione, per la quale la protezione è richiesta, è o
 sembra essere brevettabile o no nei riguardi di una qualsiasi legislazione nazionale.
 Esso dichiara, fatto salvo il paragrafo 3, relativamente a ogni rivendicazione, se
 questa rivendicazione sembra soddisfare i criteri di novità, di attività inventiva (non
@@ -1275,7 +1270,7 @@ rapporto di ricerca internazionale.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 Art. 37
 
@@ -1384,7 +1379,7 @@ d’esecuzione34.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 Art. 42
 
@@ -1510,7 +1505,7 @@ hanno il diritto di esercitare, per quanto concerne questa domanda, presso l’U
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -1628,7 +1623,7 @@ iii) impartisce all’Ufficio internazionale le direttive concernenti la prepara
 
 28
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -1758,7 +1753,7 @@ Originaria lett. c).
 Modificato il 3 mag. 1984 (RU 1984 566).
 Abrogata il 3 mag. 1984 (RU 1984 566).
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -1899,7 +1894,7 @@ ricerca internazionale e più amministrazioni incaricate dell’esame preliminar
 quanto più possibile uniformi e che i loro rapporti abbiano uniformemente il
 più alto livello qualitativo possibile;
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -2026,7 +2021,7 @@ l’Organizzazione deve prevedere che, ove il fondo di cassa si riveli insuffi-
 
 34
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 0.232.141.1
 
@@ -2152,7 +2147,7 @@ sei mesi prima che vengano sottoposte all’esame dell’Assemblea.
 RS 0.232.141.11
 RS 0.193.501
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 2) a)
 b)
@@ -2280,7 +2275,7 @@ consegna di una copia della domanda internazionale e di una traduzione
 RS 0.232.141.11
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 ii)
 
@@ -2399,7 +2394,7 @@ periodo.
 
 RS 0.232.141.11
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
 Art. 67
 
@@ -2477,9 +2472,9 @@ Fatto a Washington il diciannove giugno millenovecentosettanta.
 
 0.232.141.1
 
-Cooperazione in materia di brevetti – Trattato
+Cooperazione in materia di brevetti. Trattato
 
-Campo d’applicazione il 18 marzo 200756
+Campo d'applicazione il 6 giugno 200956
 Stati partecipanti
 
 Ratifica
@@ -2489,6 +2484,7 @@ successione (S)
 
 Albania
 Algeria*
+Angola
 Antigua e Barbuda
 Armenia*
 Australia
@@ -2509,8 +2505,9 @@ Camerun
 Canada
 Ceca, Repubblica
 Ciad
-Cina
+Cinaa
 Hong Kong
+Cile*
 Cipro
 Colombia
 Comore
@@ -2518,15 +2515,16 @@ Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
-Côte d’Ivoire
 Danimarca
 Dominica
-Ecuador
+Dominicana, Repubblica
 
 4 luglio
 8 dicembre
+27 settembre
 17 dicembre
 17 maggio
 31 dicembre
@@ -2547,28 +2545,10 @@ Ecuador
 2 ottobre
 18 dicembre
 12 febbraio
-1° ottobre
-6 giugno
-1° gennaio
-29 novembre
-3 gennaio
-8 agosto
-8 aprile
-10 maggio
-3 maggio
-1° aprile
-16 aprile
-31 gennaio
-1° settembre
-7 maggio
-7 febbraio
-
-56
-
-Entrata in vigore
 
 1995 A
 1999
+2007 A
 1999 A
 1994 S
 1979 A
@@ -2589,24 +2569,10 @@ Entrata in vigore
 1989
 1992 S
 1974 A
-1993 A
-1997
-1998 A
-2000 A
-2000 A
-1977 A
-1980 A
-1984 A
-1999 A
-1998 A
-1996 A
-1991
-1978
-1999 A
-2001 A
 
 4 ottobre
 8 marzo
+27 dicembre
 17 marzo
 25 dicembre
 31 marzo
@@ -2627,24 +2593,10 @@ Entrata in vigore
 2 gennaio
 1° gennaio
 24 gennaio
-1° gennaio
-1° luglio
-1° aprile
-28 febbraio
-3 aprile
-24 gennaio
-8 luglio
-10 agosto
-3 agosto
-1° luglio
-16 luglio
-30 aprile
-1° dicembre
-7 agosto
-7 maggio
 
 1995
 2000
+2007
 2000
 1991
 1980
@@ -2665,8 +2617,57 @@ Entrata in vigore
 1990
 1993
 1978
-1994
+
+6 giugno
+2 marzo
+1° gennaio
+29 novembre
+3 gennaio
+8 agosto
+8 aprile
+10 maggio
+3 maggio
+31 gennaio
+1° aprile
+16 aprile
+1° settembre
+7 maggio
+28 febbraio
+
 1997
+2009 A
+1998 A
+2000 A
+2005 A
+1977 A
+1980 A
+1984 A
+1999 A
+1991
+1998 A
+1996 A
+1978
+1999 A
+2007 A
+
+1° luglio
+2 giugno
+1° aprile
+28 febbraio
+3 aprile
+24 gennaio
+8 luglio
+10 agosto
+3 agosto
+30 aprile
+1° luglio
+16 luglio
+1° dicembre
+7 agosto
+28 maggio
+
+1997
+2009
 1998
 2001
 2005
@@ -2674,15 +2675,19 @@ Entrata in vigore
 1980
 1984
 1999
+1991
 1998
 1996
-1991
 1978
 1999
-2001
+2007
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+56
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 43
 
@@ -2697,6 +2702,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
@@ -2704,8 +2710,8 @@ Estonia
 Filippine
 Finlandia*
 Francia*
-Dipartimenti e territori
-d’oltra mare*
+Dipartimenti e territori d'oltra
+mare*
 Gabon
 Gambia
 Georgia*
@@ -2739,7 +2745,9 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
+Malaysia*
 
+7 febbraio
 6 giugno
 17 maggio
 10 dicembre
@@ -2748,6 +2756,7 @@ Malawi
 1° luglio
 25 novembre
 
+2001 A
 2003
 2006 A
 1998 A
@@ -2756,6 +2765,7 @@ Malawi
 1980
 1977
 
+7 maggio
 6 settembre
 17 agosto
 10 marzo
@@ -2764,6 +2774,7 @@ Malawi
 1° ottobre
 25 febbraio
 
+2001
 2003
 2006
 1999
@@ -2781,7 +2792,7 @@ Malawi
 1° luglio
 9 luglio
 22 giugno
-14 luglio
+14 giugno
 27 febbraio
 17 aprile
 12 settembre
@@ -2805,6 +2816,7 @@ Malawi
 31 gennaio
 10 maggio
 27 marzo
+16 maggio
 16 maggio
 
 1977
@@ -2841,6 +2853,7 @@ Malawi
 1995 A
 1972
 1972 A
+2006 A
 
 25 febbraio
 24 gennaio
@@ -2876,6 +2889,7 @@ Malawi
 10 agosto
 24 gennaio
 24 gennaio
+16 agosto
 
 1978
 1978
@@ -2911,14 +2925,15 @@ Malawi
 1995
 1978
 1978
+2006
 
 44
 
 Entrata in vigore
 
-0.232.141.1
+Cooperazione in materia di brevetti. Trattato
 
-Cooperazione in materia di brevetti – Trattato
+0.232.141.1
 
 Stati partecipanti
 
@@ -2929,7 +2944,6 @@ successione (S)
 
 Entrata in vigore
 
-Malaysia*
 Mali
 Malta*
 Marocco
@@ -2951,6 +2965,7 @@ Paesi Bassi
 Antille olandesi
 Aruba
 Papua Nuova Guinea
+Perù
 Polonia*
 Portogallo
 Regno Unito*
@@ -2962,6 +2977,7 @@ Saint Kitts e Nevis
 Saint Lucia*
 Saint Vincent e Grenadine
 San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -2971,94 +2987,50 @@ Siria
 Slovacchia
 Slovenia
 Spagna
+Sri Lanka
 
-16 maggio
 19 luglio
-1° dicembre
-8 luglio
-13 gennaio
-1° ottobre
-14 febbraio
-22 marzo
-27 febbraio
-1° novembre
-18 febbraio
-1° ottobre
-6 dicembre
-21 dicembre
-8 febbraio
-1° ottobre
-1° settembre
-26 luglio
-10 aprile
-10 aprile
-
-2006 A
 1984 A
-2006 A
+1° dicembre 2006 A
+8 luglio
 1999 A
+13 gennaio
 1983 A
+1° ottobre
 1994 A
+14 febbraio
 1994 S
+22 marzo
 1979
+27 febbraio
 1991 A
-1996 A
+1° novembre 1996 A
+18 febbraio
 2000 A
+1° ottobre
 2003 A
-2002 A
-1992 A
+6 dicembre 2002 A
+21 dicembre 1992 A
+8 febbraio
 2005 A
+1° ottobre
 1979
-1992 A
+1° settembre 1992 A
+26 luglio
 2001 A
+10 aprile
 1979
+10 aprile
 1979
-
+23 dicembre 1985
 14 marzo
-25 settembre
-24 agosto
-24 ottobre
-27 luglio
-15 settembre
-23 aprile
-29 dicembre
-27 luglio
-30 maggio
-6 maggio
-14 settembre
-7 agosto
-8 marzo
-1° novembre
-17 marzo
-23 novembre
-26 marzo
-30 dicembre
-1° dicembre
-16 agosto
-
 2003 A
-1990 A
+6 marzo
+2009 A
+25 settembre 1990 A
+24 agosto
 1992 A
-1977
-1983
-1971 A
-1979
-1977
-2005 A
-1996 A
-2002 A
-2004 A
-2002 A
-1972
-1996
-1997 A
-1994 A
-2003
-1992 S
-1993 A
-1989 A
 
-16 agosto
 19 ottobre
 1° marzo
 8 ottobre
@@ -3080,28 +3052,10 @@ Spagna
 10 luglio
 1° gennaio
 14 giugno
+6 giugno
 25 dicembre
 24 novembre
-24 gennaio
-29 ottobre
-24 gennaio
-23 luglio
-29 marzo
-27 ottobre
-30 agosto
-6 agosto
-14 dicembre
-7 novembre
-24 gennaio
-1° febbraio
-17 giugno
-23 febbraio
-26 giugno
-1° gennaio
-1° marzo
-16 novembre
 
-2006
 1984
 2007
 1999
@@ -3123,9 +3077,61 @@ Spagna
 1979
 1986
 2003
+2009
 1990
 1992
-1978
+
+27 luglio
+1983
+15 settembre 1971 A
+23 aprile
+1979
+29 dicembre 1977
+27 luglio
+2005 A
+30 maggio
+1996 A
+6 maggio
+2002 A
+14 settembre 2004 A
+3 aprile
+2008 A
+7 agosto
+2002 A
+8 marzo
+1972
+1° novembre 1996
+17 marzo
+1997 A
+23 novembre 1994 A
+26 marzo
+2003
+30 dicembre 1992 S
+1° dicembre 1993 A
+16 agosto
+1989 A
+26 novembre 1981 A
+
+29 ottobre
+24 gennaio
+23 luglio
+29 marzo
+27 ottobre
+30 agosto
+6 agosto
+14 dicembre
+3 luglio
+7 novembre
+24 gennaio
+1° febbraio
+17 giugno
+23 febbraio
+26 giugno
+1° gennaio
+1° marzo
+16 novembre
+26 febbraio
+
 1983
 1978
 1979
@@ -3134,6 +3140,7 @@ Spagna
 1996
 2002
 2004
+2008
 2002
 1978
 1997
@@ -3143,72 +3150,76 @@ Spagna
 1993
 1994
 1989
-
+1982
 45
 
 0.232.141.1
 
-Proprietà industriale
-
 Stati partecipanti
+
+Proprietà industriale
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Sri Lanka
-Stati Uniti* **
+Stati Uniti*
+26 novembre
+Tutti i territori di cui gli Stati
+Uniti garantiscono le relazioni
+internazionali
+26 novembre
 Sudafrica*
-Sudan
-Svezia*
-Svizzera
-Swaziland
-Tagikistan*
-Tanzania
-Togo
-Trinidad e Tobago
-Tunisia*
-Turchia
-Turkmenistan*
-Ucraina*
-Uganda
-Ungheria*
-Uzbekistan*
-Vietnam
-Zambia
-Zimbabwe
-
-26 novembre
-26 novembre
 16 dicembre
+Sudan
 16 gennaio
+Svezia*
 17 febbraio
+Svizzera
 14 settembre
+Swaziland
 20 giugno
+Tagikistan*
 14 febbraio
+Tanzania
 14 giugno
+Togo
 28 gennaio
+Trinidad e Tobago
 10 dicembre
+Tunisia*
 10 settembre
+Turchia
 1° ottobre
+Turkmenistan*
 1° marzo
+Ucraina*
 21 settembre
+Uganda
 9 novembre
+Ungheria*
 27 marzo
+Uzbekistan*
 18 agosto
+Vietnam
 10 dicembre
+Zambia
 15 agosto
+Zimbabwe
 11 marzo
-
 *
-**
 
 46
 
 Entrata in vigore
 
-1981 A
+1975
+
+24 gennaio
+
+1978
+
 1975
 1998 A
 1984 A
@@ -3230,7 +3241,6 @@ Entrata in vigore
 2001 A
 1997 A
 
-26 febbraio
 24 gennaio
 16 marzo
 16 aprile
@@ -3252,7 +3262,6 @@ Entrata in vigore
 15 novembre
 11 giugno
 
-1982
 1978
 1999
 1984
@@ -3275,7 +3284,8 @@ Entrata in vigore
 1997
 
 Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
