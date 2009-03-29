@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Trattato OMPI del 20 dicembre 1996 sul diritto d'autore (WCT) (con dich.)"
 short: "WCT"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20080701-it-pdf-a.pdf"
+version: "2009-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20090330/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20090330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 1° luglio 2008)
+(Stato 5 giugno 2009)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
@@ -82,8 +82,9 @@ Art. 4
 
 Programmi per elaboratore
 
-I programmi per elaboratore sono protetti in quanto opere letterarie ai sensi dell’articolo 2 della Convenzione di Berna. Tale protezione si applica a qualsiasi modo o
-forma di espressione di un programma per elaboratore.
+I programmi per elaboratore sono protetti in quanto opere letterarie ai sensi
+dell’articolo 2 della Convenzione di Berna. Tale protezione si applica a qualsiasi
+modo o forma di espressione di un programma per elaboratore.
 Art. 5
 
 Compilazione di dati (banche dati)
@@ -201,8 +202,8 @@ diritti senza previo consenso;
 
 ii.
 
-distribuire, importare a fini di distribuzione, diffondere o comunicare al pubblico, senza previo consenso, opere o copie di opere ben sapendo che sono
-state sottratte o alterate informazioni elettroniche sulla gestione dei diritti
+distribuire, importare a fini di distribuzione, diffondere o comunicare al
+pubblico, senza previo consenso, opere o copie di opere ben sapendo che sono state sottratte o alterate informazioni elettroniche sulla gestione dei diritti
 senza previo consenso.
 
 2. Ai sensi del presente articolo, per «informazioni sulla gestione dei diritti»
@@ -339,8 +340,8 @@ strumento presso il direttore generale dell’OMPI;
 
 iii. la Comunità europea, allo scadere di tre mesi dalla data di deposito del suo
 strumento di ratifica o di adesione, ove detto strumento sia stato depositato
-dopo l’entrata in vigore del trattato a norma dell’articolo 20, ovvero allo scadere di tre mesi dalla data di entrata in vigore del trattato, ove lo strumento
-sia stato depositato prima di tale data;
+dopo l’entrata in vigore del trattato a norma dell’articolo 20, ovvero allo
+scadere di tre mesi dalla data di entrata in vigore del trattato, ove lo strumento sia stato depositato prima di tale data;
 iv. qualunque altra organizzazione intergovernativa che sia ammessa a diventare parte del presente trattato, allo scadere di tre mesi dalla data di deposito
 del suo strumento di ratifica o di adesione.
 Art. 22
@@ -379,12 +380,6 @@ Organo depositario
 Depositario del presente trattato è il direttore generale dell’OMPI.
 (Seguono le firme)
 
-7
-
-0.231.151
-
-Diritto d’autore
-
 Dichiarazioni concordate
 In merito all’art. 1 par. 4
 Il diritto di riproduzione sancito dall’articolo 9 della Convenzione di Berna e le
@@ -406,6 +401,13 @@ Infine, resta inteso che l’espressione «autori appartenenti a uno dei Paesi
 dell’Unione» di cui agli articoli da 3 a 6 della Convenzione di Berna in quanto
 applicabili al presente trattato va riferita, nel caso di un’organizzazione intergovernativa che è Parte contraente del trattato stesso, agli autori di uno degli Stati membri
 di tale organizzazione.
+
+7
+
+0.231.151
+
+Diritto d’autore
+
 In merito all’art. 4
 L’oggetto della protezione per quanto riguarda i programmi per elaboratore di cui
 all’articolo 4, in combinato disposto con l’articolo 2 del presente trattato, corrisponde all’articolo 2 della Convenzione di Berna e alle pertinenti disposizioni dell’accordo TRIPS4.
@@ -414,16 +416,6 @@ L’oggetto della protezione per quanto riguarda la compilazione di dati (banche
 di cui all’articolo 5, in combinato disposto con l’articolo 2 del presente trattato,
 corrisponde all’articolo 2 della Convenzione di Berna e alle pertinenti disposizioni
 dell’accordo TRIPS.
-
-4
-
-8
-
-RS 0.632.20, All. 1C
-
-Trattato OMPI
-
-0.231.151
 
 In merito agli art. 6 e 7
 Per «copie» e «opere originali o copia delle stesse», in quanto oggetto del diritto di
@@ -443,6 +435,16 @@ paragrafo 2 della Convenzione di Berna.
 In merito all’art. 10
 Resta inteso che l’articolo 10 dà facoltà alle Parti contraenti di inserire ed estendere
 nei modi appropriati nell’ambiente digitale le limitazioni e eccezioni di diritto interno ritenute accettabili ai sensi della Convenzione di Berna. Parimenti, l’articolo 10
+4
+
+8
+
+RS 0.632.20, All. 1C
+
+Trattato OMPI
+
+0.231.151
+
 va inteso nel senso che consente alle Parti contraenti di contemplare nuove limitazioni e eccezioni adeguate al settore delle reti digitali.
 Resta altresì inteso che l’articolo 10 paragrafo 2 non riduce né amplia l’ambito di
 applicazione delle limitazioni e eccezioni contemplate dalla Convenzione di Berna.
@@ -460,7 +462,7 @@ trattato.
 
 Diritto d’autore
 
-Campo d’applicazione il 23 maggio 2008
+Campo d'applicazione il 5 giugno 20095
 Stati partecipanti
 
 Ratifica
@@ -472,19 +474,22 @@ Armenia
 Australia
 Azerbaigian
 Bahrein
+Belarus
 Belgio
 Benin
-Bielorussia
 Botswana
 Bulgaria
 Burkina Faso
+Ceca, Repubblica
 Cile
 Cinaa
+Hong Kong
 Cipro
 Colombia
-Corea del Sud
+Corea (Sud)
 Costa Rica
 Croazia
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -499,16 +504,10 @@ Guatemala
 Guinea
 Honduras
 Indonesia
-Kazakistan
+Kazakstan
 Kirghizistan
 Lettonia
 Liechtenstein
-Lituania
-Macedonia
-Mali
-Messico
-Moldova
-Mongolia
 
 6 maggio
 19 novembre
@@ -516,19 +515,22 @@ Mongolia
 26 aprile
 11 gennaio
 15 settembre
+15 luglio
 30 maggio
 16 gennaio
-15 luglio
 27 ottobre
 29 marzo
 19 luglio
+10 ottobre
 11 aprile
 9 marzo
+23 settembre
 4 agosto
 29 novembre
 24 marzo
 23 maggio
 3 luglio
+10 ottobre
 21 giugno
 20 ottobre
 14 aprile
@@ -547,12 +549,8 @@ Mongolia
 10 settembre
 22 marzo
 30 gennaio
-18 giugno
-4 novembre
-24 gennaio
-18 maggio
-13 marzo
-25 luglio
+
+5
 
 10
 
@@ -564,19 +562,22 @@ Entrata in vigore
 2007 A
 2006 A
 2005 A
+1998
 2006
 2006 A
-1998
 2004 A
 2001 A
 1999
+2001 A
 2001
 2007 A
+2008
 2003 A
 2000
 2004 A
 2000
 2000
+2005 A
 2000
 1998 A
 2004 A
@@ -595,12 +596,6 @@ Entrata in vigore
 1998
 2000 A
 2007 A
-2001 A
-2003 A
-2002 A
-2000
-1998
-2002
 
 6 agosto
 6 marzo
@@ -608,19 +603,22 @@ Entrata in vigore
 26 luglio
 11 aprile
 15 dicembre
+6 marzo
 30 agosto
 16 aprile
-6 marzo
 27 gennaio
 6 marzo
 6 marzo
 6 marzo
+6 marzo
 9 giugno
+1° gennaio
 4 novembre
 6 marzo
 24 giugno
 6 marzo
 6 marzo
+10 gennaio
 6 marzo
 6 marzo
 14 luglio
@@ -639,12 +637,9 @@ Entrata in vigore
 6 marzo
 6 marzo
 30 aprile
-6 marzo
-4 febbraio
-24 aprile
-6 marzo
-6 marzo
-25 ottobre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 2005
 2002
@@ -652,19 +647,22 @@ Entrata in vigore
 2007
 2006
 2005
-2006
-2006
 2002
+2006
+2006
 2005
 2002
 2002
 2002
+2002
 2007
+2008
 2003
 2002
 2004
 2002
 2002
+2006
 2002
 2002
 2004
@@ -683,12 +681,6 @@ Entrata in vigore
 2002
 2002
 2007
-2002
-2004
-2002
-2002
-2002
-2002
 
 0.231.151
 
@@ -699,6 +691,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lituania
+Macedonia
+Mali
+Messico
+Moldova
+Mongolia
 Montenegro
 Nicaragua
 Oman
@@ -707,21 +705,30 @@ Paraguay
 Perù
 Polonia
 Qatar
-Repubblica Ceca
-Repubblica Dominicana
 Romania
-Santa Lucia
+Russia
+Saint Lucia
 Senegal
 Serbia
 Singapore
 Slovacchia
 Slovenia
-Stati Uniti d’America
+Stati Uniti
 Svizzera
+Tagikistan
 Togo
+Trinidad e Tobago
+Turchia
 Ucraina
 Ungheria
+Uruguay
 
+18 giugno
+4 novembre
+24 gennaio
+18 maggio
+13 marzo
+25 luglio
 13 marzo
 6 dicembre
 20 giugno
@@ -730,9 +737,8 @@ Ungheria
 30 luglio
 23 dicembre
 28 luglio
-10 ottobre
-10 ottobre
 1° febbraio
+5 novembre
 24 novembre
 18 febbraio
 13 marzo
@@ -741,14 +747,24 @@ Ungheria
 19 novembre
 14 settembre
 31 marzo
+5 gennaio
 21 febbraio
+28 agosto
+28 agosto
 29 novembre
 27 novembre
+5 marzo
 
 a
 
 Entrata in vigore
 
+2001 A
+2003 A
+2002 A
+2000
+1998
+2002
 2003 A
 2002 A
 2005 A
@@ -757,9 +773,8 @@ Entrata in vigore
 2001 A
 2003 A
 2005 A
-2001 A
-2005 A
 2001
+2008 A
 1999 A
 2002
 2003 A
@@ -768,10 +783,20 @@ Entrata in vigore
 1999
 1999
 2008
+2009 A
 2003
+2008 A
+2008 A
 2001 A
 1998
+2009
 
+6 marzo
+4 febbraio
+24 aprile
+6 marzo
+6 marzo
+25 ottobre
 3 giugno
 6 marzo
 20 settembre
@@ -781,8 +806,7 @@ Entrata in vigore
 23 marzo
 28 ottobre
 6 marzo
-10 gennaio
-6 marzo
+5 febbraio
 6 marzo
 18 maggio
 13 giugno
@@ -791,10 +815,20 @@ Entrata in vigore
 6 marzo
 6 marzo
 1° luglio
+5 aprile
 21 maggio
+28 novembre
+28 novembre
 6 marzo
 6 marzo
+5 giugno
 
+2002
+2004
+2002
+2002
+2002
+2002
 2006
 2003
 2005
@@ -804,8 +838,7 @@ Entrata in vigore
 2004
 2005
 2002
-2006
-2002
+2009
 2002
 2002
 2003
@@ -814,11 +847,15 @@ Entrata in vigore
 2002
 2002
 2008
+2009
 2003
+2008
+2008
 2002
 2002
+2009
 
-Il trattato non si applica a Hong Kong e Macao.
+Il trattato non s'applica a Macao.
 
 11
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Traité de l'OMPI du 20 décembre 1996 sur le droit d'auteur (WCT) (avec décl.)"
 short: "WCT"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20080701-fr-pdf-a.pdf"
+version: "2009-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20090330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20090330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 1er juillet 2008)
+(Etat le 5
+
+juin 2009)
 
 Les Parties contractantes,
 Désireuses de développer et d’assurer la protection des droits des auteurs sur leurs
@@ -391,12 +393,6 @@ Dépositaire
 Le directeur général de l’OMPI est le dépositaire du présent traité.
 (Suivent les signatures)
 
-7
-
-0.231.151
-
-Droit d’auteur
-
 Déclarations communes
 Concernant l’art. 1, al. 4
 Le droit de reproduction énoncé à l’art. 9 de la Convention de Berne et les exceptions dont il peut être assorti s’appliquent pleinement dans l’environnement numérique, en particulier à l’utilisation des œuvres sous forme numérique. Il est entendu
@@ -412,6 +408,13 @@ aux art. 2, al. 8, art. 2bis, al. 2, et art. 3, 4 et 5 de la Convention de Berne
 Convention de Berne et le présent traité. Enfin, il est entendu que dans les art. 3 à 6
 de la convention les mots «ressortissant à l’un des pays de l’Union» désignent,
 lorsque ces articles sont appliqués au présent traité, en ce qui concerne une organisation intergouvernementale qui est Partie contractante du présent traité, un ressortissant d’un des pays qui est membre de cette organisation.
+
+7
+
+0.231.151
+
+Droit d’auteur
+
 Concernant l’art. 4
 L’étendue de la protection prévue pour les programmes d’ordinateur au titre de
 l’art. 4 du présent traité, compte tenu de l’art. 2, est compatible avec l’art. 2 de la
@@ -424,16 +427,6 @@ l’Accord sur les ADPIC.
 Concernant les art. 6 et 7
 Aux fins de ces articles, les expressions «exemplaires» et «original et exemplaires»,
 dans le contexte du droit de distribution et du droit de location prévus par ces articles, désignent exclusivement les exemplaires fixés qui peuvent être mis en circulation en tant qu’objets tangibles.
-3
-
-8
-
-RS 0.632.20, Annexe 1C
-
-Droit d’auteur. Tr de l’OMPI
-
-0.231.151
-
 Concernant l’art. 7
 Il est entendu que l’obligation prévue à l’art. 7, al. 1 ne consiste pas à exiger d’une
 Partie contractante qu’elle prévoie un droit exclusif de location commerciale pour
@@ -453,6 +446,16 @@ concevoir de nouvelles exceptions et limitations qui soient appropriées dans
 l’environnement des réseaux numériques.
 Il est aussi entendu que l’art. 10, al. 2 ne réduit ni n’étend le champ d’application des
 limitations et exceptions permises par la Convention de Berne.
+3
+
+8
+
+RS 0.632.20, Annexe 1C
+
+Droit d’auteur. Tr de l’OMPI
+
+0.231.151
+
 Concernant l’art. 12
 Il est entendu que l’expression «atteinte à un droit prévu par le présent traité ou la
 Convention de Berne» vise aussi bien les droits exclusifs que les droits à rémunération.
@@ -468,7 +471,7 @@ jouissance des droits reconnus par le présent traité.
 
 Droit d’auteur
 
-Champ d’application le 23 mai 2008
+Champ d’application le 5 juin 20094
 Etats parties
 
 Ratification
@@ -488,6 +491,7 @@ Bulgarie
 Burkina Faso
 Chili
 Chinea
+Hong Kong
 Chypre
 Colombie
 Corée (Sud)
@@ -513,10 +517,6 @@ Kirghizistan
 Lettonie
 Liechtenstein
 Lituanie
-Macédoine
-Mali
-Mexique
-Moldova
 
 6 mai
 19 novembre
@@ -532,6 +532,7 @@ Moldova
 19 juillet
 11 avril
 9 mars
+23 septembre
 4 août
 29 novembre
 24 mars
@@ -557,10 +558,8 @@ Moldova
 22 mars
 30 janvier
 18 juin
-4 novembre
-24 janvier
-18 mai
-13 mars
+
+4
 
 10
 
@@ -580,6 +579,7 @@ Entrée en vigueur
 1999
 2001
 2007 A
+2008
 2003 A
 2000
 2004 A
@@ -605,10 +605,6 @@ Entrée en vigueur
 2000 A
 2007 A
 2001 A
-2003 A
-2002 A
-2000
-1998
 
 6 août
 6 mars
@@ -624,6 +620,7 @@ Entrée en vigueur
 6 mars
 6 mars
 9 juin
+1er octobre
 4 novembre
 6 mars
 24 juin
@@ -649,10 +646,6 @@ Entrée en vigueur
 6 mars
 30 avril
 6 mars
-4 février
-24 avril
-6 mars
-6 mars
 
 2005
 2002
@@ -668,6 +661,7 @@ Entrée en vigueur
 2002
 2002
 2007
+2008
 2003
 2002
 2004
@@ -693,10 +687,9 @@ Entrée en vigueur
 2002
 2007
 2002
-2004
-2002
-2002
-2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.231.151
 
@@ -707,6 +700,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macédoine
+Mali
+Mexique
+Moldova
 Mongolie
 Monténégro
 Nicaragua
@@ -720,6 +717,7 @@ Qatar
 République dominicaine
 République tchèque
 Roumanie
+Russie
 Sainte-Lucie
 Sénégal
 Serbie
@@ -727,9 +725,17 @@ Singapour
 Slovaquie
 Slovénie
 Suisse
+Tadjikistan
 Togo
+Trinité-et-Tobago
+Turquie
 Ukraine
+Uruguay
 
+4 novembre
+24 janvier
+18 mai
+13 mars
 25 juillet
 13 mars
 6 décembre
@@ -743,6 +749,7 @@ Ukraine
 10 octobre
 10 octobre
 1er février
+5 novembre
 24 novembre
 18 février
 13 mars
@@ -750,13 +757,21 @@ Ukraine
 14 janvier
 19 novembre
 31 mars
+5 janvier
 21 février
+28 août
+28 août
 29 novembre
+5 mars
 
 a
 
 Entrée en vigueur
 
+2003 A
+2002 A
+2000
+1998
 2002
 2003 A
 2002 A
@@ -770,6 +785,7 @@ Entrée en vigueur
 2005 A
 2001 A
 2001
+2008 A
 1999 A
 2002
 2003 A
@@ -777,9 +793,17 @@ Entrée en vigueur
 2000
 1999
 2008
+2009 A
 2003
+2008 A
+2008 A
 2001 A
+2009
 
+4 février
+24 avril
+6 mars
+6 mars
 25 octobre
 3 juin
 6 mars
@@ -793,6 +817,7 @@ Entrée en vigueur
 10 janvier
 6 mars
 6 mars
+5 février
 6 mars
 18 mai
 13 juin
@@ -800,9 +825,17 @@ Entrée en vigueur
 6 mars
 6 mars
 1er juillet
+5 avril
 21 mai
+28 novembre
+28 novembre
 6 mars
+5 juin
 
+2004
+2002
+2002
+2002
 2002
 2006
 2003
@@ -816,6 +849,7 @@ Entrée en vigueur
 2006
 2002
 2002
+2009
 2002
 2002
 2003
@@ -823,10 +857,14 @@ Entrée en vigueur
 2002
 2002
 2008
+2009
 2003
+2008
+2008
 2002
+2009
 
-Le traité ne s’applique pas à Hong Kong et Macao.
+Le traité ne s’applique pas à Macao.
 
 11
 
