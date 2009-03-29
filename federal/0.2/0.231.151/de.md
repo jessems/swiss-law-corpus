@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20080701-de-pdf-a.pdf"
+version: "2009-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20090330/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20090330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 1. Juli 2008)
+(Stand am 5. Juni 2009)
 
 Die Vertragsparteien,
 in dem Wunsch, den Schutz der Rechte der Urheber an ihren Werken der Literatur
@@ -32,8 +32,7 @@ die Auslegung bestehender Vorschriften zu präzisieren, damit für die durch wir
 angemessene Lösungen gefunden werden können,
 im Hinblick auf die tiefgreifenden Auswirkungen der Entwicklung und Annäherung
 der Informations- und Kommunikationstechnologien auf die Erschaffung und Nutzung von Werken der Literatur und Kunst,
-unter Betonung der herausragenden Bedeutung des Urheberrechtsschutzes als
-Anreiz für das literarische und künstlerische Schaffen,
+unter Betonung der herausragenden Bedeutung des Urheberrechtsschutzes als Anreiz für das literarische und künstlerische Schaffen,
 in Erkenntnis der Notwendigkeit, ein Gleichgewicht zwischen den Rechten der
 Urheber und dem umfassenderen öffentlichen Interesse, insbesondere Bildung,
 Forschung und Zugang zu Informationen, zu wahren, wie dies in der Berner Übereinkunft zum Ausdruck kommt,
@@ -46,11 +45,11 @@ Verhältnis zur Berner Übereinkunft
 Übereinkunft zum Schutz von Werken der Literatur und Kunst3 in Bezug auf Vertragsparteien, die Länder des durch diese Übereinkunft geschaffenen Verbands sind.
 Dieser Vertrag steht weder in Verbindung mit anderen Verträgen als der Berner
 Übereinkunft, noch berührt er Rechte oder Pflichten aus anderen Verträgen.
-2. Die zwischen den Vertragsparteien bestehenden Pflichten aus der Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst werden durch diesen
-Vertrag nicht beeinträchtigt.
+
 AS 2008 2503; BBL 2006 3389
 1
-Übersetzung des französischen Originaltextes (RO 2008 2503).
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. a des BB vom 5. Okt. 2007 (AS 2008 2497).
 3
@@ -62,6 +61,8 @@ SR 0.231.15
 
 Urheberrecht
 
+2. Die zwischen den Vertragsparteien bestehenden Pflichten aus der Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst werden durch diesen
+Vertrag nicht beeinträchtigt.
 3. Berner Übereinkunft bezeichnet im Folgenden die Pariser Fassung der Berner
 Übereinkunft zum Schutz von Werken der Literatur und Kunst vom 24. Juli 1971.
 4. Die Vertragsparteien kommen den Artikeln 1–21 und dem Anhang der Berner
@@ -103,7 +104,14 @@ werden.
 2. Dieser Vertrag berührt nicht die Freiheit der Vertragsparteien, gegebenenfalls zu
 bestimmen, unter welchen Voraussetzungen sich das Recht nach Absatz 1 nach dem
 ersten mit Erlaubnis des Urhebers erfolgten Verkaufs des Originals oder eines Vervielfältigungsstücks oder der ersten sonstigen Eigentumsübertragung erschöpft.
+
+2
+
+WIPO-Urheberrechtsvertrag
+
 Art. 7
+
+0.231.151
 
 Vermietrecht
 
@@ -117,12 +125,6 @@ ii.
 Filmwerken; und
 
 iii. auf Tonträgern aufgenommenen Werken, wie sie im Recht der Vertragsparteien definiert sind,
-2
-
-WIPO-Urheberrechtsvertrag
-
-0.231.151
-
 haben das ausschliessliche Recht, die gewerbsmässige Vermietung der Originale
 oder Vervielfältigungsstücke ihrer Werke an die Öffentlichkeit zu erlauben.
 2. Absatz 1 findet keine Anwendung:
@@ -167,16 +169,16 @@ Urhebern von Werken der Literatur und Kunst nach diesem Vertrag gewährten
 Rechte Beschränkungen oder Ausnahmen in bestimmten Sonderfällen vorsehen, die
 weder die normale Verwertung der Werke beeinträchtigen, noch die berechtigten
 Interessen der Urheber unzumutbar verletzen.
-2. Bei der Anwendung der Berner Übereinkunft begrenzen die Vertragsparteien in
-Bezug auf die darin vorgesehenen Rechte Beschränkungen oder Ausnahmen auf
-bestimmte Sonderfälle, die weder die normale Verwertung der Werke beeinträchtigen, noch die berechtigten Interessen der Urheber unzumutbar verletzen.
-
 3
 
 0.231.151
-Art. 11
 
 Urheberrecht
+
+2. Bei der Anwendung der Berner Übereinkunft begrenzen die Vertragsparteien in
+Bezug auf die darin vorgesehenen Rechte Beschränkungen oder Ausnahmen auf
+bestimmte Sonderfälle, die weder die normale Verwertung der Werke beeinträchtigen, noch die berechtigten Interessen der Urheber unzumutbar verletzen.
+Art. 11
 
 Pflichten in Bezug auf technische Vorkehrungen
 
@@ -193,8 +195,7 @@ der Rechte
 
 1. Die Vertragsparteien sehen hinreichende und wirksame Rechtsbehelfe gegen
 Personen vor, die wissentlich eine der nachstehenden Handlungen vornehmen,
-obwohl ihnen bekannt ist oder in Bezug auf zivilrechtliche Rechtsbehelfe den
-Umständen nach bekannt sein muss, dass diese Handlung die Verletzung eines unter
+obwohl ihnen bekannt ist oder in Bezug auf zivilrechtliche Rechtsbehelfe den Umständen nach bekannt sein muss, dass diese Handlung die Verletzung eines unter
 diesen Vertrag oder die Berner Übereinkunft fallenden Rechts herbeiführen, ermöglichen, erleichtern oder verbergen wird:
 i.
 
@@ -226,18 +227,18 @@ Rechtsdurchsetzung
 
 1. Die Vertragsparteien verpflichten sich, in Übereinstimmung mit ihren Rechtsordnungen die notwendigen Massnahmen zu ergreifen, um die Anwendung dieses
 Vertrags sicherzustellen.
-2. Die Vertragsparteien stellen sicher, dass in ihren Rechtsordnungen Verfahren zur
-Rechtsdurchsetzung verfügbar sind, um ein wirksames Vorgehen gegen jede Verletzung von unter diesen Vertrag fallenden Rechten zu ermöglichen, einschliesslich
-Eilverfahren zur Verhinderung von Verletzungshandlungen und Rechtsbehelfen zur
-Abschreckung von weiteren Verletzungshandlungen.
 4
 
 WIPO-Urheberrechtsvertrag
 
+0.231.151
+
+2. Die Vertragsparteien stellen sicher, dass in ihren Rechtsordnungen Verfahren zur
+Rechtsdurchsetzung verfügbar sind, um ein wirksames Vorgehen gegen jede Verletzung von unter diesen Vertrag fallenden Rechten zu ermöglichen, einschliesslich
+Eilverfahren zur Verhinderung von Verletzungshandlungen und Rechtsbehelfen zur
+Abschreckung von weiteren Verletzungshandlungen.
 Art. 15
 1. a.
-
-0.231.151
 
 Die Versammlung
 Die Vertragsparteien haben eine Versammlung.
@@ -249,11 +250,9 @@ Jede Vertragspartei wird durch einen Delegierten vertreten, der von Stellvertret
 c.
 
 Die Kosten jeder Delegation werden von der Vertragspartei getragen, die sie
-entsandt hat. Die Versammlung kann die Weltorganisation für geistiges
-Eigentum (im folgenden als «WIPO» bezeichnet) um finanzielle Unterstützung bitten, um die Teilnahme von Delegationen von Vertragsparteien zu
-erleichtern, die nach der bestehenden Übung der Generalversammlung der
-Vereinten Nationen als Entwicklungsländer angesehen werden oder die
-Länder im Übergang zur Marktwirtschaft sind.
+entsandt hat. Die Versammlung kann die Weltorganisation für geistiges Eigentum (im folgenden als «WIPO» bezeichnet) um finanzielle Unterstützung
+bitten, um die Teilnahme von Delegationen von Vertragsparteien zu erleichtern, die nach der bestehenden Übung der Generalversammlung der Vereinten Nationen als Entwicklungsländer angesehen werden oder die Länder im
+Übergang zur Marktwirtschaft sind.
 
 2. a.
 
@@ -262,8 +261,7 @@ sowie die Anwendung und Durchführung dieses Vertrags betreffen.
 
 b.
 
-Die Versammlung nimmt in Bezug auf die Zulassung bestimmter zwischenstaatlicher Organisationen als Vertragspartei die ihr nach Artikel 17
-Absatz 2 übertragene Aufgabe wahr.
+Die Versammlung nimmt in Bezug auf die Zulassung bestimmter zwischenstaatlicher Organisationen als Vertragspartei die ihr nach Artikel 17 Absatz 2 übertragene Aufgabe wahr.
 
 c.
 
@@ -277,10 +275,7 @@ nur in ihrem Namen ab.
 
 b.
 
-Eine Vertragspartei, die eine zwischenstaatliche Organisation ist, kann
-anstelle ihrer Mitgliedstaaten an der Abstimmung teilnehmen und verfügt
-hierzu über eine Anzahl von Stimmen, die der Anzahl ihrer Mitgliedstaaten
-entspricht, die Vertragspartei dieses Vertrags sind. Eine zwischenstaatliche
+Eine Vertragspartei, die eine zwischenstaatliche Organisation ist, kann anstelle ihrer Mitgliedstaaten an der Abstimmung teilnehmen und verfügt hierzu über eine Anzahl von Stimmen, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragspartei dieses Vertrags sind. Eine zwischenstaatliche
 Organisation kann nicht an der Abstimmung teilnehmen, wenn einer ihrer
 Mitgliedstaaten sein Stimmrecht ausübt und umgekehrt.
 
@@ -288,19 +283,19 @@ Mitgliedstaaten sein Stimmrecht ausübt und umgekehrt.
 alle zwei Jahre einmal zu einer ordentlichen Tagung zusammen.
 5. Die Versammlung gibt sich eine Geschäftsordnung, in der unter anderem die
 Einberufung ausserordentlicher Tagungen, die Voraussetzungen für die Beschlussfähigkeit und vorbehaltlich der Bestimmungen dieses Vertrags die Mehrheitserfordernisse für die verschiedenen Arten von Beschlüssen geregelt sind.
+
+5
+
+0.231.151
 Art. 16
+
+Urheberrecht
 
 Das Internationale Büro
 
 Das Internationale Büro der WIPO nimmt die Verwaltungsaufgaben im Rahmen
 dieses Vertrags wahr.
-
-5
-
-0.231.151
 Art. 17
-
-Urheberrecht
 
 Qualifikation als Vertragspartei
 
@@ -346,19 +341,18 @@ Monate nach Inkrafttreten dieses Vertrags, wenn die Urkunde vor Inkrafttreten de
 iv. jede andere zwischenstaatliche Organisation, die als Vertragspartei dieses
 Vertrags zugelassen wird, nach Ablauf von drei Monaten nach Hinterlegung
 ihrer Beitrittsurkunde.
-Art. 22
-
-Vorbehalte
-
-Vorbehalte zu diesem Vertrag sind nicht zulässig.
-
 6
 
 WIPO-Urheberrechtsvertrag
 
-Art. 23
+Art. 22
 
 0.231.151
+
+Vorbehalte
+
+Vorbehalte zu diesem Vertrag sind nicht zulässig.
+Art. 23
 
 Kündigung des Vertrags
 
@@ -426,9 +420,9 @@ körperliche Gegenstände in Verkehr gebracht werden können.
 
 SR 0.632.20, Anhang 1C
 
-WIPO-Urheberrechtsvertrag
-
 0.231.151
+
+WIPO-Urheberrechtsvertrag
 
 Zu Art. 7
 Artikel 7 Absatz 1 verpflichtet die Vertragsparteien nicht, Urhebern, denen nach
@@ -458,13 +452,7 @@ der Berner Übereinkunft oder diesem Vertrag nicht zulässig sind und den freien
 Warenverkehr unterbinden oder den Genuss von Rechten verhindern, die dieser
 Vertrag gewährleistet.
 
-9
-
-0.231.151
-
-Urheberrecht
-
-Geltungsbereich am 23. Mai 2008
+Geltungsbereich am 5. Juni 20095
 Vertragsstaaten
 
 Ratifikation
@@ -474,6 +462,35 @@ Inkrafttreten
 
 Albanien
 Argentinien
+
+6. Mai
+2005 B
+19. November 1999
+
+6. August
+6. März
+
+5
+
+2005
+2002
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+9
+
+0.231.151
+
+Urheberrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
 Armenien
 Aserbaidschan
 Australien
@@ -486,6 +503,7 @@ Bulgarien
 Burkina Faso
 Chile
 Chinaa
+Hongkong
 Costa Rica
 Dominikanische Republik
 Ecuador
@@ -515,10 +533,10 @@ Mexiko
 Moldau
 Mongolei
 Montenegro
+Nicaragua
+Oman
+Panama
 
-6. Mai
-2005 B
-19. November 1999
 6. Dezember 2004 B
 11. Januar
 2006 B
@@ -541,6 +559,7 @@ Montenegro
 2001
 9. März
 2007 B
+23. September 2008
 23. Mai
 2000
 10. Oktober
@@ -594,11 +613,12 @@ Montenegro
 2002
 13. März
 2003 B
+6. Dezember 2002 B
+20. Juni
+2005 B
+17. März
+1999
 
-6. August
-2005
-6. März
-2002
 6. März
 2005
 11. April
@@ -622,6 +642,8 @@ Montenegro
 2002
 9. Juni
 2007
+1. Oktober
+2008
 6. März
 2002
 10. Januar
@@ -678,6 +700,11 @@ Montenegro
 2002
 3. Juni
 2006
+6. März
+2003
+20. September 2005
+6. März
+2002
 
 10
 
@@ -692,14 +719,12 @@ Beitritt (B)
 
 Inkrafttreten
 
-Nicaragua
-Oman
-Panama
 Paraguay
 Peru
 Philippinen
 Polen
 Rumänien
+Russland
 Schweiz
 Senegal
 Serbien
@@ -707,19 +732,18 @@ Singapur
 Slowakei
 Slowenien
 St. Lucia
+Tadschikistan
 Togo
+Trinidad und Tobago
 Tschechische Republik
+Türkei
 Ukraine
 Ungarn
+Uruguay
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Zypern
 
-6. Dezember 2002 B
-20. Juni
-2005 B
-17. März
-1999
 29. November 2000 B
 30. Juli
 2001 B
@@ -728,6 +752,7 @@ Zypern
 23. Dezember 2003 B
 1. Februar
 2001
+5. November 2008 B
 31. März
 2008
 18. Februar
@@ -740,23 +765,26 @@ Zypern
 2000
 19. November 1999
 24. November 1999 B
+5. Januar
+2009 B
 21. Februar
 2003
+28. August
+2008 B
 10. Oktober
 2001 B
+28. August
+2008 B
 29. November 2001 B
 27. November 1998
+5. März
+2009
 14. April
 2004 B
 14. September 1999
 4. August
 2003 B
 
-6. März
-2003
-20. September 2005
-6. März
-2002
 6. März
 2002
 6. März
@@ -767,6 +795,8 @@ Zypern
 2004
 6. März
 2002
+5. Februar
+2009
 1. Juli
 2008
 18. Mai
@@ -781,14 +811,20 @@ Zypern
 2002
 6. März
 2002
+5. April
+2009
 21. Mai
 2003
+28. November 2008
+6. März
+2002
+28. November 2008
 6. März
 2002
 6. März
 2002
-6. März
-2002
+5. Juni
+2009
 14. Juli
 2004
 6. März
@@ -797,7 +833,7 @@ Zypern
 
 a
 
-Dieser Vertag gilt nicht für Hongkong und Macau.
+Dieser Vertag gilt nicht für Macau.
 
 11
 
