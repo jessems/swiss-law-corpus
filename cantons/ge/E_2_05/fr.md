@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171569/fr"
+version: "2009-03-31"
+source: "https://www.lexfind.ch/tolv/171570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -610,6 +610,9 @@ La fonction de juge de paix est incompatible avec celle de membre de la fondatio
 Art. 65(106)
 Les articles 60C et 63 ne sont pas applicables aux fonctions de juge à la Cour de cassation, président du Tribunal des conflits, juge assesseur, juge suppléant et membre des
 Tribunaux des prud’hommes.
+Art. 65A(147)
+La fonction de juge suppléant est incompatible avec l’exercice d’une activité lucrative salariée, à l’exception des personnes portant le titre de professeur à la faculté de droit de
+l’Université de Genève et des avocats.
 Art. 66(84)
 1 Les incompatibilités avec la fonction de notaire et l’exercice de la profession d’avocat sont réglées par les lois régissant ces professions. (106)
 2 Le notaire qui accepte les fonctions de procureur général, de procureur, de substitut ou de juge peut reprendre son état de notaire, dès qu’il a quitté ses nouvelles fonctions. (94)
@@ -623,11 +626,11 @@ Art. 69(134)
 En cas d’empêchement ou de récusation, les présidents et vice-présidents de la Cour de cassation, de la Cour de justice et du Tribunal de première instance sont remplacés par un
 autre juge de leur juridiction, en respectant en règle générale le rang d’ancienneté fixé par l’article 67.
 Art. 70
+
 Si, pour cause d’empêchement ou de récusation, les juges d’un tribunal sont réduits au-dessous du nombre requis pour juger, les suppléants sont appelés à tour de rôle pour
 compléter ce nombre, les juges assesseurs sont remplacés de même par leurs suppléants, le tout sauf ce qui a été dit à l’article 51 concernant les juges à la Cour de cassation.
 Art. 71
 Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
-
 Art. 72
 1 Les juges et suppléants ne peuvent s’absenter du canton sans en prévenir le président du tribunal auquel ils appartiennent, les substituts et procureurs sans en prévenir le procureur
 général et obtenir leur permission, si l’absence doit durer plus de huit jours. (97)
@@ -710,10 +713,10 @@ Art. 75D(111)
 Le secrétaire général assure l’exécution des décisions de la commission de gestion.
 Art. 76(106)
 Les présidents sont chargés d’exercer les tâches qui leur sont confiées par la loi, notamment de convoquer les tribunaux, de les tenir en activité et de veiller à ce que tous les membres
+
 remplissent leurs fonctions avec exactitude et avec la dignité qui convient à leur caractère.
 Art. 77(94)
 Le procureur général exerce sur les procureurs et les substituts, le président du Collège des juges d’instruction sur ses collègues, la même surveillance que celle prévue à l’article 76.
-
 Art. 78
 1 Il est fait par chaque tribunal un règlement particulier sur les jours et les heures de ces audiences ordinaires, sur l’ordre de service des juges, sur la distribution des affaires et sur les
 conditions auxquelles ses membres peuvent accepter des arbitrages.(64)
@@ -790,11 +793,11 @@ Art. 95
 En matière civile, sauf lorsqu’il s’agit de question d’état, un juge récusable peut demeurer juge si toutes les parties en cause sont capables de contracter par elles-mêmes et si, avant le
 jugement rendu sur la récusation, elles le requièrent en personne ou par un fondé de pouvoir spécial. Le jugement fait mention expresse de la réquisition des parties.
 Art. 96
+
 1 Si les faits, sur lesquels est fondée la récusation, sont antérieurs à l’instance, les parties doivent la proposer d’entrée de cause et avant de prendre les conclusions.
 2 Si les faits n’ont eu lieu que depuis l’instance, les parties doivent proposer la récusation dès qu’elles en ont acquis la connaissance.
 Art. 97
 Dans tous les cas la récusation est non recevable :
-
 a) s’il a été procédé devant le juge, postérieurement à la connaissance acquise par les parties des faits sur lesquels elles fondent la récusation;
 b) si elle n’a pas été proposée avant la prononciation du jugement de la cause.
 Art. 98(49)
@@ -869,12 +872,12 @@ de surveillance des offices des poursuites et des faillites ont chacun leur gref
 2 Les greffiers ont sous leurs ordres et sous leur direction les commis assermentés et les autres employés du greffe.
 Art. 113 (111)
 Art. 114
+
 Avant d’entrer en fonctions, chaque greffier prête devant la commission de gestion le serment suivant : (97)
 « Je jure ou je promets solennellement : (16)
 d’être fidèle à la République et canton de Genève et d’obéir au tribunal auquel je suis attaché;
 de rédiger fidèlement les jugements et les autres actes qui me sont confiés;
 d’expédier promptement et sans préférence à chaque partie les pièces qui devront lui être délivrées;
-
 de conserver soigneusement les registres et les pièces remis à ma garde;
 de ne rien exiger au-delà de ce qui est porté dans le tarif des émoluments de mon office;
 de me conformer scrupuleusement et avec exactitude à tout ce qui est prescrit par la loi et les règlements, relativement à mes fonctions;
@@ -947,13 +950,13 @@ retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’a
 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères volontaires ou par autorité de justice.
 4 Ils peuvent être appelés à suppléer les huissiers du Parquet ou ceux de l’office des poursuites et de l’office des faillites.
 Art. 148 (25) Obligation de procéder personnellement
+
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
 Exceptions
 
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président.
 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé
 par le département des institutions (131) sur le vu d’un certificat délivré par le procureur général.
-
 Art. 149 (25) Commission de surveillance
 Composition
 
@@ -1028,12 +1031,12 @@ Art. 158 (113) Serment
 Avant d’entrer en fonction, le médiateur pénal prête devant le Conseil d’Etat le serment suivant :
 « Je jure ou je promets solennellement :
 d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité,
+
 de sauvegarder l’indépendance inhérente à ma mission,
 de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée,
 de veiller à ce que les personnes en litige concluent une entente libre et réfléchie,
 de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée,
 de préserver le caractère secret de la médiation. »
-
 Art. 159 (113) Indépendance et impartialité
 1 Le médiateur pénal exerce ses fonctions en toute indépendance et impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à
 une entente qui ne serait pas librement consentie.
@@ -1113,11 +1116,11 @@ b) le blâme;
 c) l'amende jusqu'à 10 000 F;
 d) la radiation provisoire pour un an au plus;
 e) la radiation définitive.
+
 Art. 161I(128) Radiation
 Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lettres d ou e, sont également radiés du tableau les médiateurs et les institutions de médiation qui ne remplissent
 plus les condition requises par les articles 156, 158 à 160, 161A et 161C à 161E.
 Art. 161J(128) Prescription
-
 La prescription de la poursuite disciplinaire et celle de la sanction est de cinq ans.
 Art. 161K(128) Règlement d'exécution
 Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'exécution du présent titre.
@@ -1744,7 +1747,10 @@ a. : 2/1, 2/2, 2/3
 n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a;
 a. : 56B/4, 149D/4
 146. n.t. : 56D
+147. n. : 65A
 
 09.10.2008
+23.01.2009
 
 13.12.2008
+31.03.2009
