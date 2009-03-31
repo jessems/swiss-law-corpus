@@ -1,601 +1,900 @@
 ---
 jurisdiction: "BL"
 number: "913.11"
-title: "Verordnung über die Abgabe von Heilmitteln"
+title: "Verordnung über den Verkehr mit Arzneimitteln"
 lang: "de"
-version: "1997-04-01"
-source: "https://www.lexfind.ch/tolv/13894/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/13895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3358"
 format: "pdf"
 ---
 
+> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
 1
 
-913.11
+Erlasstitel
 
 Verordnung
-über die Abgabe von Heilmitteln (Apothekenverordnung)
-Vom 25. Februar 1997
+über den Verkehr mit Arzneimitteln (Arzneimittelverordnung)
 
-2
+Verordnung
+über den Verkehr mit Arzneimitteln
+(Arzneimittelverordnung)
+
+SGS-Nr.
 
 913.11
 
-2
+GS-Nr.
 
-Die Baubewilligungsbehörden stellen der Direktion die Baugesuche für Apotheken und für Heilmittelabgabestellen zum Mitbericht zu.
-§3
-Inspektionen
-1
-Die Aufsichtsorgane führen periodisch oder nach Bedarf Inspektionen bei den
-Apotheken und den Heilmittlabgabestellen durch.
-2
-Für Bedarfs- und Nachinspektionen werden Gebühren bis 1000 Fr. erhoben.
-Gemeinnützigen Institutionen kann die Gebühr erlassen werden.
+36.0999
 
-GS 32.762
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Erlass-Datum
 
+17. März 2009
+
+In Kraft seit
+
+1. April 2009
+
+Inkrafttreten der
+letzten Änderung
+
+--
+
+913.11
+
+Vom 17. März 2009
+GS 36.0999
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 56 des Gesundheitsgesetzes vom 21. Februar 2008 1 , beschliesst:
 A.
 
 Allgemeine Bestimmungen
 
 §1
 Geltungsbereich
-1
-Diese Verordnung regelt:
-a. die Lagerung und die Abgabe von Heilmitteln;
-b. die Ausführung von Heilmittelrezepten;
-c. die Herstellung von pharmazeutischen Hausspezialitäten und von übrigen
-Heilmitteln;
-d. die Lagerung und die Abgabe von Betäubungsmitteln;
-e. die Führung und den Betrieb der Apotheken und der Heilmittelabgabestellen;
-f. die Räumlichkeiten, die Einrichtung und die Ausstattung der Apotheken und
-der Heilmittelabgabestellen.
+Diese Verordnung regelt den Verkehr mit Arznei- und Betäubungsmitteln sowie
+den Vollzug der Arzneimittelgesetzgebung des Bundes und des Kantons.
 2
+Sie regelt insbesondere:
+a. die Lagerung von Arznei- und Betäubungsmitteln;
+b. die Ausführung von ärztlichen Rezepten;
+c. die Herstellung von Arznei- und Betäubungsmitteln;
+d. das Inverkehrbringen von Arznei- und Betäubungsmitteln;
+e. die Führung, den Betrieb und die Räumlichkeiten sowie die Ausrüstung von
+Apotheken und anderen Arzneimittelabgabestellen.
+
+1
+
+3
+
 Sie gilt für:
 a. die öffentlichen Apotheken;
-b. die Apotheken der selbstdispensierenden Ärzte und Ärztinnen, Zahnärzte
-und Zahnärztinnen sowie Tierärzte und Tierärztinnen (Arztapotheken);
-c. die Apotheken öffentlicher und privater Heilanstalten (Spitalapotheken);
-d. die Apotheken der Alters- und Pflegeheime (Heimapotheken);
-e. die Heilmittelabgabestellen der Drogerien;
-f. die Heilmittelabgabestellen der Naturärzte und Naturärztinnen.
+b. die Praxisapotheken der Ärztinnen und Ärzte, Chiropraktorinnen und Chiropraktoren, Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte;
+c. die Hausapotheken in öffentlichen und privaten Spitälern, Kliniken, Heimen
+und anderen Betrieben;
+d. die Drogerien;
+e. die Praxisapotheken in der Komplementärmedizin.
 §2
 Aufsicht
-1
-Die Apotheken und Heilmittelabgabestellen unterstehen der Aufsicht der
-Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion). Sie übt die Aufsicht
-durch den Kantonsapotheker oder die Kantonsapothekerin oder durch deren
-Stellvertretung aus.
-59 - 1.9.1997
+Die Apotheken und weiteren Arzneimittelabgabestellen unterstehen der Aufsicht
+der Volkswirtschafts- und Gesundheitsdirektion (kurz: Direktion).
 
+1
+
+1
+
+GS 36.808, SGS 901
+
+83 - 1.9.2009
+
+2
+
+913.11
+
+2
+
+Die Direktion übt die Aufsicht durch folgende Gesundheitsdienste aus:
+a. durch den Kantonsveterinärdienst im Bereich der Tierarzneimittel;
+b. durch den Kantonsapothekerdienst im übrigen Geltungsbereich dieser Verordnung.
+§3
+Inspektionen
+1
+Die Aufsichtsorgane führen periodisch oder nach Bedarf Inspektionen bei den
+Apotheken und den weiteren Arzneimittelabgabestellen durch.
+2
+Für die Inspektionen werden Gebühren gemäss Gebührenordnung erhoben.
 §4
-Herstellung von Heilmitteln
-Als Herstellung von Heilmitteln gilt die Herstellung gemäss Artikel 8 des Regulativs vom 25. Mai 19721 über die Ausführung der Interkantonalen Vereinbarung
-über die Kontrolle der Heilmittel und umfasst insbesondere auch das Um- und
-Abfüllen von Heilmitteln.
-§5
-Lagerung der Heilmittel
-1
-Die Heilmittel sind separat und unter Verschluss zu lagern.
-2
-Heilmittel, die kühl zu lagern sind, sind in einem abschliessbaren Kühlschrank
-oder in einem Kühlschrank, der in einem abschliessbaren Raum steht, zu lagern.
-§6
-Verbotene Heilmittelabgabe
-Heilmittel dürfen nicht an Personen abgegeben werden, bei denen dringender
-Verdacht auf missbräuchliche Verwendung des Heilmittels besteht.
-§7
-Betäubungsmittel
-1
-Betäubungsmittel sind diejenigen gemäss der Bundesgesetzgebung2 über die
-Betäubungsmittel.
-2
-Betäubungsmittel, die gemäss Bundesrecht unter Verschluss zu lagern sind,
-müssen durch eine Alarmanlage gesichert sein oder in einem Tresor gelagert
-werden. Der Tresor muss mindestens 300 kg schwer sein oder fünfseitig ummauert oder im Boden verankert sein.
-3
-Für die folgenden Fälle darf unter Verschluss ein kleiner Vorrat an Betäubungsmitteln ohne Sicherung durch eine Alarmanlage oder ausserhalb eines Tresors
-aufbewahrt werden:
-a. für Notfälle,
-b. für die Behandlung von Patienten mit chronischen Schmerzen,
-c. für die Behandlung von Suchtpatienten.
-1
-2
 
-Systematische Erlassammlung IKV / IKS Nr. 110.1
-BG vom 3. Oktober 1951 über die Betäubungsmittel, SR 812.121; V vom 29. Mai 1996 über die Betäubungsmittel und die
-psychotropen Stoffe, SR 812.121.1
+Bewilligung zur Herstellung von Arzneimitteln in kleinen
+Mengen
+1
+Eine Bewilligung zur Herstellung von Arzneimitteln in kleinen Mengen wird
+öffentlichen Apotheken, Spitalapotheken, Drogerien oder anderen Betrieben
+erteilt, welche die Bewilligungsvoraussetzungen gemäss § 50 des Gesundheitsgesetzes 1 erfüllen.
+2
+Die Bewilligung lautet auf die fachtechnisch verantwortliche Person und auf den
+bezeichneten Betrieb. Sie wird im Anschluss an eine erfolgreiche Inspektion der
+betrieblichen und personellen Voraussetzungen erteilt.
+3
+Die fachtechnisch verantwortliche Person muss eine ausreichende pharmazeutische Ausbildung (in der Regel eidgenössisches Diplom als Apothekerin oder
+Apotheker oder höhere eidgenössische Fachprüfung für Drogistinnen und Drogisten) sowie Erfahrung in der Herstellung von Arzneimitteln nachweisen. Sie
+oder ihre Stellvertretung hat alle Herstellungstätigkeiten persönlich zu überwachen.
+4
+Bei einem Wechsel der fachtechnisch verantwortlichen Person oder einer
+örtlichen Verlegung des Betriebs verliert die Bewilligung ihre Gültigkeit.
+5
+W esentliche Umbauten sind der Direktion anzuzeigen.
+6
+Bewilligungsbehörde ist die Direktion. Vorbehalten bleibt die Zuständigkeit des
+eidgenössischen Heilmittelinstituts oder anderer Bundesbehörden.
+§5
+Lagerung der Arzneimittel
+1
+Die Arzneimittel sind separat und in abschliessbaren Schränken oder Räumen
+zu lagern.
+2
+Die Lagerbereiche müssen ausreichend gross sein, um eine übersichtliche
+Lagerung zu ermöglichen, und so angelegt und ausgerüstet sein, dass die
+vorgeschriebenen Lagerbedingungen, insbesondere die Lagertemperatur, jederzeit eingehalten werden können.
 
 3
 
 913.11
 
-4
-
-Über die Ein- und Ausgänge von Betäubungsmitteln sowie über deren aktuellen
-Bestand ist gemäss Bundesrecht Buch zu führen.
-5
-Verfallene oder nicht mehr verwendete Betäubungsmittel sind gemäss dem
-Reglement vom 15. September 19951 über die Vernichtung von Betäubungsmitteln zu vernichten.
-
+§6
+Qualitätssicherung
+1
+Alle wesentlichen Vorgänge im Umgang mit Arzneimitteln sind im Rahmen
+eines Qualitätssicherungssystems zu regeln.
 2
-
+Die Umsetzung der qualitätssichernden Verfahren und Massnahmen ist in
+geeigneter W eise zu dokumentieren.
+§7
+Beschränkungen des Verkehrs mit Arzneimitteln
+Arzneimittel dürfen zur Weitergabe, Verarbeitung, Prüfung oder berufsmässigen
+Anwendung nur an die dazu berechtigten Personen, Firmen oder Institutionen
+abgegeben bzw. geliefert werden.
+2
+Das Ausführen von ärztlichen Arzneimittelverschreibungen ist nur Apotheken
+mit kantonaler Bewilligung erlaubt.
+3
+Die Abgabe von Arzneimitteln an Personen, von denen der Abgeber weiss oder
+annehmen muss, dass diese sie missbräuchlich verwenden, ist verboten.
 4
+Personen und Betriebe dürfen keine Arzneimittel lagern oder herstellen, zu
+deren Abgabe, Verarbeitung oder Verwendung sie nicht befugt sind.
+5
+Arzneimittelbetriebe dürfen keine Bestellungen von Arzneimitteln, die sie dem
+Besteller nicht selbst abzugeben befugt sind, vermitteln.
+6
+Arzneimittel, für die eine Beratung durch eine Fachperson vorgeschrieben ist,
+dürfen nicht zur Selbstbedienung angeboten werden.
+1
+
+§8
+Betäubungsmittel
+Betäubungsmittel, die gemäss Bundesgesetzgebung unter Verschluss zu
+lagern sind, müssen durch eine Alarmanlage gesichert sein oder in einem Tresor
+gelagert werden.
+2
+In begründeten Fällen darf ein kleiner Vorrat ausserhalb eines Tresors und
+ohne Sicherung durch eine Alarmanlage separat und unter Verschluss aufbewahrt werden.
+3
+Über die Ein- und Ausgänge von Betäubungsmitteln sowie über deren aktuellen
+Bestand ist gemäss Bundesgesetzgebung Buch zu führen.
+4
+Verfallene oder nicht mehr verwendete Betäubungsmittel sind gemäss bundesrechtlichen Vorschriften zu entsorgen.
+
+1
 
 B.
 I.
 
 Öffentliche Apotheken
-Führung
+Bewilligung
 
-§8
-Persönliche Führung
-1
-Der leitende Apotheker oder die leitende Apothekerin ist verpflichtet, während
-der Öffnungszeiten sowie während des Notfalldienstes persönlich anwesend zu
-sein oder eine Stellvertretung einzusetzen. Der Stellvertreter oder die Stellvertreterin muss im Besitz der Stellvertreter-Bewilligung sein.
-2
-Er oder sie meldet der Direktion jährlich alle in der Apotheke beschäftigten
-Apotheker und Apothekerinnen.
-3
-Sofern der leitende Apotheker oder die leitende Apothekerin nicht Eigentümer
-bzw. Eigentümerin der Apotheke ist, muss er bzw. sie sich die fachliche und
-betriebliche Unabhängigkeit vertraglich zusichern lassen. Der Vertrag ist der
-Direktion zur Genehmigung einzureichen.
 §9
-Stellvertreter-Bewilligungen
-Die Stellvertreter-Bewilligung kann an Personen erteilt werden, die im Besitz des
-eidgenössischen Apothekerdiploms oder eines gleichwertigen ausländischen
-Diploms sind (Diplom-Stellvertretung). Die Bewilligung ist für alle Apotheken im
-Kanton gültig und ist in der Regel unbefristet.
-2
-Die Stellvertreter-Bewilligung kann in begründeten Fällen an Personen erteilt
-werden, die im Besitz des eidgenössischen Assistentendiploms sind (AssistentenStellvertretung). Die Bewilligung ist nur für die bezeichnete Apotheke gültig und
-ist in der Regel auf drei Jahre befristet.
-3
-Bewilligungsbehörde ist die Direktion.
+Betriebsbewilligung
+Die Bewilligung zum Betrieb einer öffentlichen Apotheke lautet auf die fachtechnisch verantwortliche Person und auf die bezeichnete Apotheke. Sie wird im
+
 1
 
-II.
-
-Betrieb
-
-§ 10
-Anschrift und Funktionsbezeichnung
-1
-Der Name des leitenden Apothekers oder der leitenden Apothekerin sowie die
-erforderlichen Angaben über den Notfalldienst müssen für das Publikum gut
-sichtbar ausserhalb der Apotheke angeschrieben sein.
 1
 
-GS 32.249, SGS 953.111
+GS 36.808, SGS 901
 
-59 - 1.9.1997
+83 - 1.9.2009
+
+4
 
 913.11
 
-Das Apothekenpersonal mit Publikumskontakt trägt Schildchen mit der Funktionsbezeichnung.
-§ 11
-Arbeiten des Apothekenpersonals
-1
-Der leitende Apotheker oder die leitende Apothekerin darf das Apothekenpersonal nur entsprechend der individuellen Ausbildung und Kenntnisse einsetzen und
-hat es zu beaufsichtigen.
+5
+
+Anschluss an eine erfolgreiche Inspektion der betrieblichen und personellen
+Voraussetzungen erteilt.
 2
-Der Apotheker oder die Apothekerin nimmt die folgenden Arbeiten selber vor
-oder überwacht deren Ausführung direkt:
+Bei einem Wechsel der fachtechnisch verantwortlichen Person oder einer
+örtlichen Verlegung des Betriebs verliert die Bewilligung ihre Gültigkeit.
+3
+W esentliche Umbauten sind der Direktion anzuzeigen.
+
+2
+
+II. Führung
+§ 10
+Führung durch eine fachtechnisch verantwortliche Person
+1
+Eine öffentliche Apotheke muss von einer fachtechnisch verantwortlichen
+Person geführt werden, welche im Besitz einer Bewilligung zur selbständigen
+Berufsausübung als Apothekerin oder Apotheker ist.
+2
+Die fachtechnisch verantwortliche Person muss die Apotheke hauptberuflich
+führen und während mindestens 50% der Öffnungszeiten persönlich anwesend
+sein. Sie ist verantwortlich für den fachgerechten und gesetzeskonformen Betrieb
+der Apotheke.
+3
+Die fachtechnisch verantwortliche Person meldet der Direktion auf Verlangen
+alle in der Apotheke beschäftigten Apothekerinnen und Apotheker.
+4
+Sofern die fachtechnisch verantwortliche Person nicht Eigentümerin oder
+Eigentümer der Apotheke ist, muss sie oder er sich die fachliche und betriebliche
+Unabhängigkeit vertraglich zusichern lassen. Der Vertrag ist der Direktion zur
+Genehmigung einzureichen.
+§ 11
+Stellvertreterinnen und Stellvertreter
+W ährend einer zeitlich begrenzten Abwesenheit der fachtechnisch verantwortlichen Person kann die Führung der Apotheke einer Stellvertreterin oder einem
+Stellvertreter übertragen werden.
+2
+Die Stellvertreterin oder der Stellvertreter muss im Besitz einer Bewilligung zur
+selbständigen Berufsausübung als Apothekerin oder Apotheker oder einer
+Bewilligung als Stellvertreterin oder Stellvertreter sein.
+
+1
+
+III. Betrieb
+
+Das Apothekenpersonal mit Publikumskontakt trägt Schildchen mit Name und
+Funktionsbezeichnung.
+
+§ 13
+Arbeiten des Apothekenpersonals und Aufsichtspflicht
+Die fachtechnisch verantwortliche Person darf das Apothekenpersonal nur
+entsprechend der individuellen Ausbildung und Kenntnisse einsetzen und hat es
+zu beaufsichtigen.
+2
+Die Verantwortung für die Erstellung, Umsetzung und Pflege des Qualitätssicherungssystems obliegt in jedem Fall der fachtechnisch verantwortlichen
+Person.
+3
+Falls es die W ahrnehmung der Aufsichtspflicht aufgrund betrieblicher oder
+personeller Umstände erfordert, muss mehr als eine Apothekerin oder ein Apotheker im Betrieb anwesend sein.
+4
+Folgende Arbeiten sind immer von einer Apothekerin oder einem Apotheker mit
+eidgenössischem oder eidgenössisch anerkanntem Diplom persönlich auszuführen oder direkt zu überwachen:
 a. die Ausführung ärztlicher Rezepte;
-b. die Herstellung von Heilmitteln;
+b. die Herstellung von Arzneimitteln;
 c. die pharmazeutische Beratung des Publikums oder der Ärzte und Ärztinnen;
-d. die Abgabe rezeptpflichtiger und apothekenpflichtiger Heilmittel an das
+d. die Abgabe rezeptpflichtiger und apothekenpflichtiger Arzneimittel an das
 Publikum;
 e. die analytisch-chemischen, die klinisch-chemischen und die mikroskopischen
 Untersuchungen und Arbeiten;
 f. die Betäubungsmittelkontrolle.
-§ 12
-Einrichtung und Ausstattung
 1
-Die Apotheke muss so eingerichtet sein, dass die fachgerechte Herstellung,
-Prüfung, Lagerung und Abgabe der Heilmittel gemäss den Vorschriften der
-Pharmakopöe sowie gemäss den anerkannten Fabrikationsgrundsätzen gewährleistet ist.
-2
-Sie muss mit den erforderlichen Geräten, den massgebenden Rechtsgrundlagen sowie mit der notwendigen Fachliteratur ausgestattet sein. Der Kantonsapotheker oder die Kantonsapothekerin bestimmt die notwendige Fachliteratur.
-§ 13
+
+§ 14
 Räumlichkeiten
 1
-Die Apotheke muss mindestens folgende, geeignete und zweckmässig eingerichtete Apotheken-Räume haben:
-a. einen dem Publikum direkt zugänglichen Raum für die Abgabe der Heilmittel,
-b. einen Bereich für die pharmazeutischen Arbeiten,
+Eine öffentliche Apotheke muss mindestens über folgende, geeignete und
+zweckmässig eingerichtete Räume verfügen:
+a. einen dem Publikum direkt zugänglichen Raum für die Abgabe der Arzneimittel;
+b. einen hinreichend abgegrenzten Bereich für die pharmazeutischen und
+analytischen Arbeiten;
 c. einen feuersicheren Raum oder Schrankraum;
 d. Lagerräume, soweit erforderlich.
 2
-Die Apotheken-Räume müssen von den übrigen Räumen abgetrennt und
-unabhängig von diesen verschliessbar sein.
-3
-Die Räume müssen so zueinander liegen, dass der leitende Apotheker oder die
-leitende Apothekerin der Aufsichtspflicht über das Apothekenpersonal unmittelbar
-und ungehindert nachkommen kann.
 
-5
+§ 12
+Anschrift und Funktionsbezeichnung
+1
+Jede Apotheke ist als solche zu bezeichnen. Der Name der fachtechnisch
+verantwortlichen Apothekerin oder des fachtechnisch verantwortlichen Apothekers sowie die erforderlichen Angaben über den Notfalldienst müssen für das
+Publikum gut sichtbar ausserhalb der Apotheke angeschrieben sein.
 
 913.11
 
-III. Heilmittel und Rezept
-§ 14
-Obligatorisches Heilmittelsortiment
-Die Apotheken müssen die für die Notfälle erforderlichen Heilmittel führen.
-§ 15
-Prüfung der Rezepte
-Vor der Ausführung eines Rezepts muss der Apotheker oder die Apothekerin
-prüfen:
-a. die Berechtigung des Kunden oder der Kundin zum Bezug des Heilmittels;
-b. die Ausstellung des Rezepts durch einen Arzt oder eine Ärztin, durch einen
-Zahnarzt oder eine Zahnärztin oder durch einen Tierarzt oder eine Tierärztin
-(kurz: verordnende Person);
-c. die Berechtigung der verordnenden Person;
-d. die Originalunterschrift auf dem Rezept;
-e. die verordnete Dosierung im Vergleich zur gebräuchlichen;
-f. allfällige schwerwiegende Interaktionen mit anderen, gleichzeitig verabreichten Heilmitteln.
-§ 16
-Irrtum im Rezept
-1
-Vermutet der Apotheker oder die Apothekerin im Rezept einen Irrtum, so klärt er
-bzw. sie den Sachverhalt bei der verordnenden Person ab.
-2
-In dringenden Fällen darf der Apotheker oder die Apothekerin den Irrtum korrigieren und ein geeignetes Heilmittel in minimaler Menge abgeben. Die verordnende Person ist so schnell als möglich zu informieren.
-§ 17
-Gefälschtes oder verfälschtes Rezept
-1
-Gefälschte Rezepte dürfen nicht ausgeführt werden.
-2
-Erkennt der Apotheker oder die Apothekerin eine Verfälschung des Rezeptes,
-so klärt er bzw. sie den richtigen Rezeptinhalt bei der verordnenden Person ab.
-In dringenden Fällen darf der Apotheker oder die Apothekerin eine minimale
-Menge des Heilmittels abgeben.
-§ 18
-Fehlendes Rezept
-Im Notfall und bei Unmöglichkeit der Erlangung eines Rezepts darf der Apotheker
-oder die Apothekerin ein rezeptpflichtiges Heilmittel ausnahmsweise ohne Rezept
-abgegeben.
-§ 19
-Analoge Rezeptausführung (Substituierung)
-1
-Ist ein rezeptiertes Heilmittel nicht vorrätig, holt der Apotheker oder die Apothekerin bei der verordnenden Person die Einwilligung zur Abgabe eines analogen
-Heilmittels ein.
-59 - 1.9.1997
+Die Räume müssen so zueinander liegen, dass die verantwortliche Apothekerin
+oder der verantwortliche Apotheker gemäss § 13 der Aufsichtspflicht über das
+Apothekenpersonal und den Betrieb unmittelbar und ungehindert nachkommen
+kann.
+3
+Die Räume dürfen nicht in zweckfremder W eise genutzt werden und dürfen
+Unbefugten nicht zugänglich sein.
+
+83 - 1.9.2009
 
 6
 
 913.11
 
+§ 15
+Ausrüstung
+1
+Die Apotheke muss so eingerichtet und mit den erforderlichen Geräten ausgestattet sein, dass die fachgerechte Herstellung, Prüfung, Lagerung und Abgabe
+der Arzneimittel gemäss den Vorschriften der Pharmakopöe sowie gemäss den
+anerkannten Fabrikationsgrundsätzen gewährleistet ist.
 2
+Die massgebenden Rechtsgrundlagen und die notwendige Fachliteratur müssen verfügbar sein. Der Kantonsapotheker oder die Kantonsapothekerin bestimmt die notwendige Fachliteratur.
 
-In dringenden Fällen darf der Apotheker oder die Apothekerin ein analoges
-Heilmittel ohne vorgängige Einwilligung der verordnenden Person abgeben.
-Diese ist so schnell als möglich zu informieren.
-§ 20
-Abgabe und Kennzeichnung der Heilmittel
+IV. Arzneimittel und Rezept
+§ 16
+Obligatorisches Arzneimittelsortiment
+Die Apotheken müssen die für die Notfälle erforderlichen Arzneimittel führen.
+§ 17
+Prüfung der Rezepte
+Vor der Ausführung eines Rezepts muss die Apothekerin oder der Apotheker
+prüfen:
+a. die Berechtigung der Kundin oder des Kunden zum Bezug des Arzneimittels;
+b. die Ausstellung des Rezepts durch eine Ärztin oder einen Arzt, eine Chiropraktorin oder einen Chiropraktor, eine Zahnärztin oder einen Zahnarzt oder
+durch eine Tierärztin oder einen Tierarzt (kurz: verordnende Person);
+c. die Berechtigung der verordnenden Person;
+d. die Originalunterschrift auf dem Rezept;
+e. die verordnete Dosierung im Vergleich zur gebräuchlichen;
+f. allfällige schwerwiegende Interaktionen mit anderen, gleichzeitig verabreichten Arzneimitteln.
+§ 18
+Irrtum im Rezept
 1
-Heilmittel, die in der Apotheke hergestellt wurden, sind für die Abgabe mit
-folgenden Angaben zu kennzeichnen:
-a. Bezeichnung des Wirkstoffes und dessen Dosierung,
-b. Namen des Patienten oder der Patientin bzw. Bezeichnung des Tieres sowie
-Namen des Tierhalters oder der Tierhalterin im Falle eines rezeptierten
-Heilmittels,
-c. Gebrauchsanweisung,
-d. allfällige Warnhinweise,
-e. allfällige Lagerungsvorschriften,
-f. Verfalldatum,
-g. Datum der Abgabe,
-h. Identifikationsnummer,
-i. Namen und Adresse der Apotheke.
+Vermutet die Apothekerin oder der Apotheker im Rezept einen Irrtum, so klärt
+sie bzw. er den Sachverhalt bei der verordnenden Person ab.
 2
-Heilmittel, die industriell gefertigt sind (pharmazeutische Spezialiäten), sind in
-der Originalverpackung abzugeben. Ärztlich verordnete Heilmittel sind mit den
-Angaben gemäss Absatz 1 Buchstaben b, c, g und i zu kennzeichnen.
-3
-Auf Anordnung der verordnenden Person werden industriell gefertigte Heilmittel
-ohne Verpackung (sine confectione) oder ohne Verpackungsbeilage (sine prospectu) abgegeben. In diesem Fall sind sie mit den Angaben gemäss Absatz 1
-Buchstaben b–i zu kennzeichnen.
-§ 21
-Ausgeführte Rezepte
-Die Abgabe des Heilmittels ist auf dem Rezept mit der Unterschrift, dem Stempel
-der Apotheke, dem Datum sowie der Angabe der abgegebenen Menge zu verzeichnen.
-§ 22
-Rezeptkopien
-Kopien von Rezepten sind als solche zu kennzeichnen und zu beglaubigen.
-§ 23
-Buchführung über Heilmittelabgabe und -prüfung
+In dringenden Fällen darf die Apothekerin oder der Apotheker den Irrtum korrigieren und ein geeignetes Arzneimittel in minimaler Menge abgeben. Die
+verordnende Person ist so schnell als möglich zu informieren.
+§ 19
+Gefälschtes oder verfälschtes Rezept
+Gefälschte Rezepte dürfen nicht ausgeführt werden. Verdächtige Rezepte sind
+in der Apotheke zurückzubehalten. Die Direktion ist so rasch als möglich zu
+informieren.
+2
+Erkennt die Apothekerin oder der Apotheker die Verfälschung eines Rezeptes,
 1
-Es ist Buch zu führen über die Abgabe von Heilmitteln,
-a. die auf Rezept hin zubereitet wurden;
-b. die ohne Verpackung oder ohne Verpackungsbeilage abgegeben wurden,
-c. die von der Direktion speziell bezeichnet sind.
 
 7
 
 913.11
 
+so klärt sie oder er den richtigen Rezeptinhalt bei der verordnenden Person ab.
+Ist dies nicht sofort möglich, darf in dringenden Fällen eine minimale Menge des
+Arzneimittels abgegeben werden. Die verordnende Person ist in diesem Fall
+nachträglich zu informieren.
+§ 20
+Fehlendes Rezept
+In begründeten Fällen darf die Apothekerin oder der Apotheker ein rezeptpflichtiges Arzneimittel ausnahmsweise ohne Rezept abgeben. Die Abgabe ist wie folgt
+zu dokumentieren:
+a. Bezeichnung des Arzneimittels;
+b. Name der Patientin oder des Patienten;
+c. Abgabemenge;
+d. Dosierung und Gebrauchsanweisung:
+e. Abgabegrund;
+f. Datum der Abgabe.
+§ 21
+Analoge Rezeptausführung, Substitution
+1
+Ist ein rezeptiertes Arzneimittel nicht vorrätig, holt der Apotheker oder die
+Apothekerin bei der verordnenden Person die Einwilligung zur Abgabe eines
+analogen Arzneimittels ein. In Notfällen darf ein analoges Arzneimittel auch ohne
+vorherige Einwilligung der verordnenden Person abgegeben werden.
+2
+Vorbehalten bleibt die Substitution von Originalpräparaten durch Generika nach
+der Krankenversicherungsgesetzgebung.
+3
+In jedem Fall ist die verordnende Person über das abgegebene Präparat zu
+informieren.
+§ 22
+Kennzeichnung und Abgabe der Arzneimittel
+1
+Für die Kennzeichnung der Arzneimittel und die Beschriftung der Behältnisse
+gelten die Vorschriften der Pharmakopöe.
+2
+Arzneimittel, die in der Apotheke oder in deren Auftrag hergestellt wurden, sind
+für die Abgabe mit folgenden Angaben zu kennzeichnen:
+a. W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
+b. Name der Patientin oder des Patienten oder Bezeichnung des Tieres sowie
+Name der Tierhalterin oder des Tierhalters im Falle eines rezeptierten Arzneimittels;
+c. Gebrauchsanweisung;
+d. allfällige Warnhinweise;
+e. allfällige Lagerungsvorschriften;
+f. Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
+g. Datum der Abgabe;
+83 - 1.9.2009
+
 8
 
-Die Buchführung über die Heilmittelabgabe enthält:
-a. Name des Patienten oder der Patientin bzw. Bezeichnung des Tieres sowie
-Namen des Tierhalters oder der Tierhalterin,
-b. Name der verordnenden Person,
-c. Art und Menge des abgegebenen Heilmittels,
-d. genaue und vollständige Zusammensetzung im Falle von Absatz 1 Buchstabe a,
-e. Verfalldatum,
-f. Datum der Abgabe,
-g. Identifikationsnummer.
-3
-Über die Prüfung von Heilmitteln, Arzneistoffen und Chemikalien ist Buch zu
-führen.
-
-2
-
-2
-
-C.
-
-Arztapotheke
-
-§ 24
-Führung der Arztapotheke
-1
-Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen dürfen im Rahmen von § 18 des Gesundheitsgesetzes vom 10. Dezember 19731 Heilmittel an ihre Patienten und Patientinnen bzw. an die Halter und
-Halterinnen kranker Tiere abgeben.
-2
-Folgende Arbeiten müssen persönlich oder unter direkter Aufsicht vorgenommen werden:
-a. die Abgabe des Heilmittels,
-b. die Führung der Arztapotheke,
-c. die Bestimmung des Heilmittelsortiments,
-d. die Lagerkonzeption,
-e. die Betäubungsmittelkontrolle.
-3
-Die Direktion erhebt, wer eine Arztapotheke führt und wer darauf verzichtet.
-§ 25
-Lagerung der Heilmittel
-Die Arztapotheke muss so eingerichtet sein, dass die fachgerechte Lagerung und
-Abgabe der Heilmittel gemäss den Vorschriften der Pharmakopöe gewährleistet
-ist.
-§ 26
-Abgabe und Kennzeichnung der Heilmittel
-1
-Heilmittel dürfen nur in der Originalverpackung und gekennzeichnet abgegeben
-werden.
-
-1
-
-GS 25.379, SGS 901
-
-59 - 1.9.1997
-
 913.11
 
-Sie sind mit folgenden Angaben zu kennzeichnen:
-a. Namen des Patienten oder der Patientin bzw. Bezeichnung des Tieres sowie
-Namen des Tierhalters oder der Tierhalterin,
-b. Gebrauchsanweisung,
-c. Datum der Abgabe,
-d. Namen und Adresse des Arztes oder der Ärztin, des Zahnarztes oder der
-Zahnärztin oder des Tierarztes oder der Tierärztin.
-3
-Aus therapeutischen Gründen dürfen Heilmittel ohne Verpackung (sine confectione) oder ohne Verpackungsbeilage (sine prospectu) abgegeben werden. In
-diesem Fall sind sie zusätzlich mit allfälligen Warnhinweisen, mit allfälligen
-Lagerungsvorschriften, mit dem Verfalldatum und mit der Identifikationsnummer
-zu kennzeichnen.
-
-D.
-
-Spitalapotheken und Heimapotheken
-
-§ 27
-Führung
-1
-Spitalapotheken und Heimapotheken sind durch einen Apotheker oder eine
-Apothekerin zu führen.
-2
-Der Apotheker oder die Apothekerin muss sich die fachliche und betriebliche
-Unabhängigkeit vertraglich zusichern lassen. Der Vertrag ist der Direktion zur
-Genehmigung einzureichen.
-§ 28
-Vorschriften der öffentlichen Apotheke
-Für die Spital- und die Heimapotheken gelten mit Ausnahme der §§ 8–10 und 13
-Absatz 1 Buchstabe a die Bestimmungen über die öffentlichen Apotheken.
-
-E.
-
-Heilmittelabgabestellen der Drogerien und der Naturärzte und
-Naturärztinnen
-
-§ 29
-Heilmittelabgabe
-1
-Drogerien dürfen folgende Heilmittel herstellen und abgeben:
-a. Heilmittel der Listen D und E der Interkantonalen Kontrollstelle für Heilmittel
-(kurz:IKS);
-b. nicht-registrierungspflichtige Heilmittel, die von der IKS zur Selbstmedikation
-freigegeben sind.
-2
-Naturärzte und Naturärztinnen dürfen folgende Heilmittel herstellen, anwenden
-und abgeben:
-a. Phytotherapeutika und Homöopathika der Listen D und E der IKS;
-b. nicht-registrierungspflichtige Heilmittel, die von der IKS zur Selbstmedikation
-freigegeben sind.
+h. Identifikationsnummer;
+i. Name und Adresse der Apotheke;
+j. Abgabemenge.
 
 9
+C.
 
 913.11
+Praxisapotheken der Ärztinnen und Ärzte, Chiropraktorinnen und
+Chiropraktoren, Zahnärztinnen und Zahnärzte sowie Tierärztinnen
+und Tierärzte
+
+3
+
+Arzneimittel, die industriell gefertigt sind (pharmazeutische Spezialitäten), sind
+in der Originalverpackung abzugeben. Ärztlich verordnete Arzneimittel sind mit
+den Angaben gemäss Absatz 2 Buchstaben b, c, g und i zu kennzeichnen.
+4
+Auf Anordnung der verordnenden Person können industriell gefertigte Arzneimittel ohne Verpackung (sine confectione) oder ohne Verpackungsbeilage (sine
+prospectu) abgegeben werden. In diesem Fall sind sie mit den Angaben gemäss
+Absatz 1 Buchstaben b-i zu kennzeichnen.
+§ 23
+Ausgeführte Rezepte
+Die Abgabe des Arzneimittels ist auf dem Rezept mit der Unterschrift, dem
+Stempel der Apotheke, dem Datum sowie der Angabe der abgegebenen Menge
+zu verzeichnen.
+
+§ 26
+Betriebsbewilligung
+1
+Die Bewilligung zum Betrieb einer Praxisapotheke lautet auf den Namen der
+Inhaberin oder des Inhabers der Berufsausübungsbewilligung und auf die bezeichneten Praxisräumlichkeiten. Sie wird im Anschluss an eine erfolgreiche
+Inspektion der betrieblichen und personellen Voraussetzungen erteilt
+2
+Bei Aufgabe, Übergabe oder örtlichen Verlegung der Praxis verliert die Bewilligung ihre Gültigkeit.
+3
+W esentliche Umbauten sind der Direktion anzuzeigen.
+
+§ 27
+Führung der Praxisapotheke
+Inhaberinnen und Inhaber einer Bewilligung zum Betrieb einer Praxisapotheke
+sind berechtigt, im Rahmen von § 54 des Gesundheitsgesetzes1 in der Schweiz
+zugelassene oder rechtmässig eingeführte Arzneimittel zu lagern und an ihre
+Patientinnen und Patienten oder an die Halterinnen und Halter kranker Tiere
+abzugeben.
+2
+Vor der Abgabe von Arzneimitteln aus der Praxisapotheke muss sich die Bewilligungsinhaberin oder der Bewilligungsinhaber durch ausdrückliche Nachfrage
+erkundigen, ob dies dem W unsch der Patientin oder des Patienten entspricht,
+oder ob sie oder er ein Rezept wünscht.
+3
+Die Abgabe von Arzneimitteln an stationäre Patientinnen und Patienten von
+Institutionen gemäss § 55 Absatz 2 des Gesundheitsgesetzes 2 ist gestattet,
+wenn diese ihre Medikation selber organisieren und die Verantwortung für Aufbewahrung und Anwendung der Arzneimittel selber übernehmen können.
+4
+Folgende Arbeiten müssen durch eine Medizinalperson persönlich oder unter
+deren direkter Aufsicht ausgeführt werden:
+a. die Abgabe des Arzneimittels;
+b. die Bestimmung des Arzneimittelsortiments;
+c. die Lagerkonzeption;
+d. die Betäubungsmittelkontrolle;
+e. die Erstellung, Umsetzung und Pflege des Qualitätssicherungssystems.
+
+1
+
+§ 24
+Rezeptkopien
+Kopien von Rezepten sind deutlich als solche zu kennzeichnen.
+§ 25
+Aufzeichnungen
+1
+Es ist Buch zu führen über die Abgabe von Arzneimitteln,
+a. die auf Rezept hin abgegeben oder zubereitet wurden;
+b. die ohne ärztliche Verschreibung speziell für eine Patientin oder einen Patienten hergestellt wurden;
+c. die ohne Verpackung oder ohne Verpackungsbeilage abgegeben wurden;
+d. die gemäss Art. 36 der Arzneimittel-Bewilligungsverordnung eingeführt wurden;
+e. die von der Direktion speziell bezeichnet sind.
+2
+
+Die Buchführung enthält:
+a. Name der Patientin oder des Patienten bzw. Bezeichnung des Tieres sowie
+Name der Tierhalterin oder des Tierhalters;
+b. Name der verordnenden Person ausser im Falle von Absatz 1 Bst. c;
+c. Art und Menge des abgegebenen Arzneimittels;
+d. Datum der Abgabe;
+e. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit.
+3
+Über alle in der Apotheke oder in deren Auftrag hergestellten Arzneimittel sowie
+über die Prüfung und Freigabe von Arzneimitteln und Ausgangsstoffen sind die
+Aufzeichnungen gemäss den Bestimmungen der Pharmakopöe zu machen.
+
+5
+
+Die Abgabe von Arzneimitteln ist nicht gestattet, wenn keine Medizinalperson in
+der Praxis anwesend ist.
+
+1
+2
+
+GS 36.808, SGS 901
+GS 36.808, SGS 901
+
+83 - 1.9.2009
 
 10
 
-Heilmittel, die industriell gefertigt sind (pharmazeutische Spezialitäten), sind in
-der Originalverpackung abzugeben.
-
-F.
-
-3
-
-§ 30
-Kennzeichnung und Buchführung
-1
-Heilmittel, die selber hergestellt wurden, sind für die Abgabe mit folgenden
-Angaben zu kennzeichnen:
-a. Bezeichnung des Wirkstoffes und dessen Dosierung,
-b. Gebrauchsanweisung,
-c. allfällige Warnhinweise,
-d. allfällige Lagerungsvorschriften,
-e. Verfalldatum,
-f. Datum der Abgabe,
-g. Identifikationsnummer,
-h. Namen und Adresse der Drogerie bzw. des Naturarztes oder der Naturärztin.
-2
-Wird das Heilmittel speziell für einen Kunden hergestellt, ist es zusätzlich mit
-dem Namen des Patienten oder der Patientin bzw. mit der Bezeichnung des
-Tieres sowie dem Namen des Tierhalters oder der Tierhalterin zu kennzeichnen.
-3
-Über die Abgabe der Heilmittel gemäss Absatz 2 ist Buch zu führen. Die Buchführung enthält:
-a. Name des Patienten oder der Patientin bzw. Bezeichnung des Tieres sowie
-Namen des Tierhalters oder der Tierhalterin,
-b. Art und Menge des abgegebenen Heilmittels,
-c. genaue und vollständige Zusammensetzung des Heilmittels,
-d. Verfalldatum,
-e. Datum der Abgabe,
-f. Identifikationsnummer.
-§ 31
-Führung und Betrieb der Heilmittelabgabestelle
-1
-Der diplomierte Drogist oder die diplomierte Drogistin bzw. der Naturarzt oder
-die Naturärztin ist für die Führung und den fachgerechten Betrieb der Heilmittelabgabestelle verantwortlich.
-2
-Für die Einrichtung und die Ausstattung der Heilmittelabgabestellen gilt § 12.
-Zusätzlich gilt für die Räumlichkeiten der Drogerien § 13.
-
-Pharmazeutische Hausspezialitäten
-
-§ 32
-Definition
-Als pharmazeutische Hausspezialitäten gelten die Hausspezialitäten gemäss
-Artikel 3 des Regulativs vom 25. Mai 19721 über die Ausführung der Interkantonalen Vereinbarung über die Kontrolle der Heilmittel.
-§ 33
-Abgabeberechtigte
-1
-Pharmazeutische Hausspezialitäten dürfen nur von den öffentlichen Apotheken
-sowie von den Drogerien hergestellt und abgegeben werden.
-2
-Die Drogerien dürfen nur diejenigen pharmazeutischen Hausspezialitäten
-herstellen und abgeben, die Stoffe und Stoffgemische enthalten, die zum Verkauf
-in Drogerien zugelassen sind.
-§ 34
-Bewilligung der Herstellungsvorschrift
-1
-Die Herstellungsvorschrift einer pharmazeutischen Hausspezialität bedarf der
-Bewilligung der Direktion.
-2
-Das Bewilligungsgesuch muss enthalten:
-a. den Namen der pharmazeutischen Hauspezialität,
-b. den vorgesehenen Anwendungsbereich,
-c. die qualitative und quantitative Zusammensetzung,
-d. die genauen Herstellungsschritte,
-e. den Text der Kennzeichnung.
-§ 35
-Herstellung
-1
-Die Herstellung und die Verpackung einer pharmazeutischen Hausspezialität
-hat aufgrund der bewilligten Herstellungsvorschrift zu erfolgen.
-2
-Die Identität und die Reinheit der Ausgangsstoffe und der Endprodukte sind zu
-dokumentieren.
-3
-Der Apotheker oder die Apothekerin bzw. der diplomierte Drogist oder die
-diplomierte Drogistin hat die Herstellung persönlich zu überwachen.
-§ 36
-Aufzeichnung
-1
-Der Herstellungsablauf einer pharmazeutischen Hausspezialität ist aufzuzeichnen.
-2
-Die Aufzeichnungen enthalten:
-a. Datum der Herstellung,
-b. Ansatzgrösse und Chargennummer,
-1
-
-59 - 1.9.1997
-
 913.11
 
-Systematische Erlassammlung der IKV / IKS Nr. 110.1
+§ 28
+Räumlichkeiten und Ausrüstung
+Für die Räumlichkeiten und die Ausrüstung gelten § 14 Absätze 2 und 3 sowie
+§ 15 sinngemäss.
+§ 29
+Obligatorisches Arzneimittelsortiment
+Die Praxisapotheken müssen die für die Notfälle erforderlichen Arzneimittel
+führen.
+§ 30
+Kennzeichnung
+Arzneimittel dürfen nur in der Originalverpackung und gekennzeichnet abgegeben werden.
+2
+Sie sind mit folgenden Angaben zu kennzeichnen:
+a. Name der Patientin oder des Patienten oder Bezeichnung des Tieres sowie
+Name der Tierhalterin oder des Tierhalters;
+b. Gebrauchsanweisung;
+c. Datum der Abgabe;
+d. Name und Adresse der Bewilligungsinhaberin oder des Bewilligungsinhabers.
+
+1
 
 11
 
 913.11
 
-c. Bezeichnung, Chargennummer und Menge der Ausgangsstoffe,
-d. Ergebnis der Prüfung der Ausgangsstoffe,
-e. Angaben über die durchgeführten Prozess-Kontrollen,
-f. Ergebnis der Prüfung des Endprodukts,
-g. Ausbeute,
-h. Unterschrift der freigebenden Person,
-i. Datum der Freigabe.
-3
-Die Aufzeichnungen sind während eines Jahres über das Verfalldatum hinaus,
-mindestens aber während fünf Jahren aufzubewahren.
-§ 37
-Abgabe und Kennzeichnung
-Pharmazeutische Hausspezialitäten sind für die Abgabe mit folgenden Angaben
-zu kennzeichnen:
-a. Name und Anwendungsbereich der pharmazeutischen Hausspezialität,
-b. Wirksstoffe und deren Dosierung sowie Hilfsstoffe gemäss IKS,
-c. Gebrauchsanweisung,
-d. allfällige Warnhinweise,
-e. allfällige Lagerungsvorschriften,
-f. Verfalldatum,
-g. Identifikationsnummer,
-h. Namen und Adresse des Herstellers oder der Herstellerin.
-
-G.
-
-Schlussbestimmungen
-
-§ 38
-Änderung bisherigen Rechts
-Die Regierungsratsverordnung vom 26. Oktober 19761 über die Stellvertreter und
-Assistenten der Medizinalpersonen wird wie folgt geändert:
-...2
-§ 39
-Aufhebung bisherigen Rechts, Zeitpunkte
+§ 33
+Fachtechnische Verantwortung
 1
-Die Apothekenverordnung vom 5. Juli 1988 wird per 31. März 1997 3 aufgehoben.
+Die fachtechnisch verantwortliche Person ist verantwortlich für die Führung und
+den fachgerechten und gesetzeskonformen Betrieb der Hausapotheke und der
+vorhandenen dezentralen Arzneimittellager. Sie muss sich die fachliche und
+betriebliche Unabhängigkeit vertraglich zusichern lassen. Der Vertrag ist der
+Direktion zur Genehmigung einzureichen.
 2
-Das Reglement vom 31. Januar 19804 über die Abgabe von Heilmitteln der Verkaufskategorie C durch Drogerien wird per 31. Dezember 2000 aufgehoben.
-
-1
-2
+Die fachtechnische Verantwortung für die Führung einer Spital- oder Heimapotheke muss durch eine Apothekerin oder einen Apotheker mit kantonaler
+Berufsausübungsbewilligung wahrgenommen werden.
 3
+Für die fachliche Qualifikation zur verantwortlichen Führung von Hausapotheken anderer Betriebe gelten die Bestimmungen der eidgenössischen Heilmittelgesetzgebung betreffend die Abgabekompetenzen und -kategorien von Arzneimitteln.
+§ 34
+Anwendbarkeit der Bestimmungen über öffentlichen Apotheken
+Für die Hausapotheken gelten mit Ausnahme der §§ 9 - 12 und 14 Absatz 1
+Buchstabe a die Bestimmungen über die öffentlichen Apotheken.
+
+3
+
+Aus therapeutischen Gründen dürfen Arzneimittel ohne Verpackung (sine
+confectione) oder ohne Verpackungsbeilage (sine prospectu) abgegeben werden. In diesem Fall sind sie zusätzlich mit allfälligen W arnhinweisen, mit allfälligen Lagerungsvorschriften, mit dem Verfalldatum und mit der Chargennummer
+zu kennzeichnen.
+§ 31
+Aufzeichnungen
+Über die Abgabe von Arzneimitteln ist soweit zutreffend gemäss § 25 Buch zu
+führen.
+
+D.
+
+Hausapotheken in öffentlichen und privaten Spitälern, Heimen und
+anderen Betrieben
+
+§ 32
+Betriebsbewilligung
+1
+Die Bewilligung zum Betrieb einer Hausapotheke in öffentlichen und privaten
+Spitälern, Heimen und anderen Betrieben lautet auf den Namen der fachtechnisch verantwortlichen Person und auf den bezeichneten Betrieb. Sie wird im
+Anschluss an eine erfolgreiche Inspektion der betrieblichen und personellen
+Voraussetzungen erteilt.
+2
+Bei einem Wechsel der fachtechnisch verantwortlichen Person oder einer
+örtlichen Verlegung des Betriebs verliert die Bewilligung ihre Gültigkeit.
+3
+W esentliche Umbauten sind der Direktion anzuzeigen.
+
+E.
+
+Drogerien
+
+§ 35
+Betriebsbewilligung
+1
+Eine Bewilligung zum Betrieb einer Drogerie wird erteilt, wenn die Voraussetzungen gemäss § 50 des Gesundheitsgesetzes 1 sind.
+2
+Die Bewilligung lautet auf die fachtechnisch verantwortliche Person und auf die
+bezeichnete Drogerie. Sie wird im Anschluss an eine erfolgreiche Inspektion der
+betrieblichen und personellen Voraussetzungen erteilt.
+3
+Bei einem W echsel der fachtechnisch verantwortlichen Person oder einer
+örtlichen Verlegung des Betriebs verliert die Bewilligung ihre Gültigkeit.
 4
+W esentliche Umbauten sind der Direktion anzuzeigen.
+§ 36
+Führung durch eine fachtechnisch verantwortliche Person
+Eine Drogerie muss von einer fachtechnisch verantwortlichen Person geführt
+werden, welche im Besitz einer Bewilligung zur selbständigen Berufsausübung
+als Drogistin oder Drogist ist.
+2
+Die fachtechnisch verantwortliche Person muss die Drogerie hauptberuflich
+führen und während mindestens 50% der Öffnungszeiten persönlich anwesend
+sein. Sie ist verantwortlich für den fachgerechten und gesetzeskonformen Betrieb
+der Drogerie.
 
-GS 26.204, SGS 915
-GS 32.772
-GS 29.639, SGS 913.11
-GS 27.410, SGS 951.111
+1
 
-59 - 1.9.1997
+1
+
+GS 36.808, SGS 901
+
+83 - 1.9.2009
 
 12
 
 913.11
 
-§ 40
-Übergangsbestimmungen
+13
+
+§ 37
+Stellvertreterinnen und Stellvertreter
 1
-Heilmittel, die kühl zu lagern sind, dürfen noch während 10 Jahren seit Inkrafttreten dieser Verordnung in bestehenden, unverschliessbaren Kühlschränken
-aufbewahrt werden.
+W ährend einer zeitlich begrenzten Abwesenheit der fachtechnisch verantwortlichen Person kann die Führung der Drogerie einer Stellvertreterin oder einem
+Stellvertreter übertragen werden.
 2
-Die nach altem Recht ausgestellten Stellvertreter-Bewilligungen behalten ihre
-Gültigkeit bis zum jeweiligen Fristablauf.
+Die Stellvertreterin oder der Stellvertreter muss im Besitz einer Bewilligung zur
+selbständigen Berufsausübung als Drogistin oder Drogist oder einer Bewilligung
+als Stellvertreterin oder Stellvertreter sein.
+
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+
+§ 38
+Anschrift und Funktionsbezeichnung
+1
+Jede Drogerie ist als solche zu bezeichnen. W er keine Drogeriebewilligung
+besitzt, darf weder die Bezeichnung Drogerie noch sonst eine Bezeichnung
+gebrauchen, die den Besitz einer Drogeriebewilligung vortäuschen könnte.
+2
+Das Drogeriepersonal mit Publikumskontakt trägt Schildchen mit Name und
+Funktionsbezeichnung.
+§ 39
+Aufsichtspflicht
+Die fachtechnisch verantwortliche Person darf das Drogeriepersonal nur entsprechend der individuellen Ausbildung und Kenntnisse einsetzen und hat es zu
+beaufsichtigen.
+2
+Die Verantwortung für die Erstellung, Umsetzung und Pflege des Qualitätssicherungssystems obliegt in jedem Fall der fachtechnisch verantwortlichen
+Person.
 3
-Innerhalb eines Jahres seit Inkrafttreten dieser Verordnung muss um die Bewilligung der Herstellungsvorschrift für die bisher abgegebenen pharmazeutischen
-Hausspezialitäten nachgesucht werden.
+Folgende Arbeiten sind von der fachtechnisch verantwortlichen Person oder
+deren Stellvertretung persönlich auszuführen oder direkt zu überwachen:
+a. die Abgabe von Arzneimitteln;
+b. die Herstellung von Arzneimitteln;
+c. die Qualitätskontrolle von Arzneimitteln.
+
+1
+
+§ 40
+Räumlichkeiten und Ausrüstung
+Für die Räumlichkeiten und die Ausrüstung der Drogerien gelten die Bestimmungen über die öffentlichen Apotheken. Die Direktion kann weniger hohe Anforderungen festlegen, wenn eine Drogerie auf jegliche Herstellung von Arzneimitteln
+verzichtet.
+
+913.11
+W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
+Gebrauchsanweisung;
+allfällige Warnhinweise;
+allfällige Lagerungsvorschriften;
+Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
+Datum der Abgabe;
+Identifikationsnummer;
+Name und Adresse der Abgabestelle;
+Abgabemenge.
+
+3
+
+W ird das Arzneimittel speziell für eine Patientin oder einen Patienten hergestellt, ist es zusätzlich mit dem Namen der Patientin oder des Patienten zu
+beschriften.
+4
+Arzneimittel, die industriell gefertigt sind (pharmazeutische Spezialitäten), sind
+in der Originalverpackung abzugeben.
+§ 42
+Aufzeichnungen
+Über alle in der Drogerie oder in deren Auftrag hergestellten Arzneimittel sowie
+über die Prüfung und Freigabe von Arzneimitteln und Ausgangsstoffen sind die
+Aufzeichnungen gemäss den Bestimmungen der Pharmakopöe zu machen.
+2
+Über die Abgabe von Arzneimitteln, die speziell für eine Patientin oder einen
+Patienten hergestellt wurden, sind zusätzlich folgende Aufzeichnungen zu machen:
+a. Name der Patientin oder des Patienten;
+b. Art und Menge des abgegebenen Arzneimittels;
+c. Datum der Abgabe;
+d. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit.
+
+1
+
+F.
+
+Praxisapotheken in der Komplementärmedizin
+
+§ 43
+Betriebsbewilligung
+Die Bewilligung zum Betrieb einer Praxisapotheke wird an Personen mit Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit erteilt, welche
+nach der entsprechenden Verordnung zur Abgabe von Heilmitteln berechtigt
+sind.
+2
+Die Bewilligung lautet auf den Namen der Inhaberin oder des Inhabers der
+Berufsausübungsbewilligung und auf die bezeichneten Praxisräumlichkeiten. Sie
+wird im Anschluss an eine erfolgreiche Inspektion der betrieblichen und personellen Voraussetzungen erteilt.
+
+1
+
 § 41
+Kennzeichnung und Abgabe
+1
+Für die Kennzeichnung der Arzneimittel und die Beschriftung der Behältnisse
+gelten die Vorschriften der Pharmakopöe.
+2
+Arzneimittel, die in der Drogerie oder in deren Auftrag hergestellt wurden, sind
+für die Abgabe mit folgenden Angaben zu kennzeichnen:
+
+83 - 1.9.2009
+
+14
+
+913.11
+
+15
+
+913.11
+
+3
+
+Bei Aufgabe, Übergabe oder örtlichen Verlegung der Praxis verliert die Bewilligung ihre Gültigkeit.
+4
+W esentliche Umbauten sind der Direktion anzuzeigen.
+
+e. Identifikationsnummer;
+f. Abgabemenge.
+
+§ 44
+Führung der Praxisapotheke und Befugnisse
+1
+Personen mit Bewilligung zum Betrieb einer Praxisapotheke in der Komplementärmedizin sind im Rahmen des Bundesrechts befugt, zugelassene, nicht apothekenpflichtige phytotherapeutische und komplementärmedizinische Arzneimittel,
+für deren Anwendung sie über eine anerkannte Ausbildung verfügen, oder nicht
+zulassungspflichtige verwendungsfertige Präparate vorrätig zu halten, anzuwenden und abzugeben.
+2
+Folgende Arbeiten müssen persönlich oder unter direkter Aufsicht der Bewilligungsinhaberin oder des Bewilligungsinhabers ausgeführt werden:
+a. die Abgabe von Arzneimitteln;
+b. die Bestimmung des Arzneimittelsortiments;
+c. die Lagerkonzeption;
+d. die Erstellung, Umsetzung und Pflege des Qualitätssicherungssystems.
+
+1
+
+§ 45
+Räumlichkeiten und Ausrüstung
+Für die Räumlichkeiten und die Ausrüstung gelten § 14 Absätze 2 und 3 sowie §
+15 sinngemäss.
+§ 46
+Kennzeichnung und Abgabe
+1
+Für die Kennzeichnung der Arzneimittel und die Beschriftung der Behältnisse
+gelten die Vorschriften der Pharmakopöe.
+2
+Arzneimittel, die industriell gefertigt sind (pharmazeutische Spezialitäten),
+dürfen nur in der Originalverpackung und gekennzeichnet abgegeben werden.
+3
+Sie sind mit folgenden Angaben zu kennzeichnen:
+a. Name der Patientin oder des Patienten;
+b. Gebrauchsanweisung;
+c. Datum der Abgabe;
+d. Name und Adresse der Bewilligungsinhaberin oder des Bewilligungsinhabers.
+4
+
+Arzneimittel, die im Auftrag der Bewilligungsinhaberin oder des Bewilligungsinhabers hergestellt wurden, sind für die Abgabe zusätzlich mit folgenden Angaben zu versehen:
+a. W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
+b. allfällige Warnhinweise;
+c. allfällige Lagerungsvorschriften;
+d. Verfalldatum, allfällige Aufbrauchfrist nach Öffnung;
+
+§ 47
+Aufzeichnungen
+Über die im Auftrag der Bewilligungsinhaberin oder des Bewilligungsinhabers
+hergestellten Arzneimittel sowie über die Prüfung und Freigabe von Arzneimitteln
+und Ausgangsstoffen sind die Aufzeichnungen gemäss den Bestimmungen der
+Pharmakopöe zu machen.
+2
+Über die Abgabe von Arzneimitteln, die speziell für eine Patientin oder einen
+Patienten hergestellt wurden, sind zusätzlich folgende Aufzeichnungen zu machen:
+a. Name der Patientin oder des Patienten;
+b. Art und Menge des abgegebenen Arzneimittels;
+c. Datum der Abgabe;
+d. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit.
+G.
+
+Herstellung von Arzneimitteln nach eigener Formel
+
+§ 48
+Berechtigung zur Herstellung und Abgabe
+Arzneimittel nach eigener Formel dürfen von den öffentlichen Apotheken, den
+Spitalapotheken, den Drogerien und anderen Betrieben, die über eine Herstellungsbewilligung gemäss § 4 verfügen im Rahmen der Bestimmungen des
+Bundesrechts hergestellt und an die eigene Kundschaft abgegeben werden.
+2
+Zusammensetzung und Heilanpreisungen von Arzneimitteln nach eigener
+Formel sind gemäss Artikel 26 Absatz 1 des Heilmittelgesetzes 1 zu begründen.
+Die Verantwortung für das Produkt übernimmt in jedem Fall die Inverkehrbringerin.
+1
+
+§ 49
+Aufzeichnungen und Rückstellmuster
+Die Inhaberin der Formel eines nach Artikel 9 Absatz 2 Buchstabe c des Heilmittelgesetzes2 hergestellten Arzneimittels dokumentiert die Entwicklung sowie
+die Ausarbeitung der Herstellungs- und Prüfverfahren.
+2
+Für die Aufzeichnungen und Rückstellmuster gelten die Bestimmungen der
+Pharmakopöe.
+
+1
+
+§ 50
+Kennzeichnung und Abgabe
+Für die Kennzeichnung und die Beschriftung der Behältnisse gelten die Vorschriften der Pharmakopöe.
+
+1
+
+1
+2
+
+SR 812.21
+SR 812.21
+
+83 - 1.9.2009
+
+16
+
+913.11
+
+2
+
+Arzneimittel nach eigener Formel sind für die Abgabe mit folgenden Angaben
+zu kennzeichnen:
+a. Bezeichnung und Anwendungsbereich;
+b. W irkstoffe und Dosierung sowie deklarationspflichtige Hilfsstoffe;
+c. Gebrauchsanweisung;
+d. allfällige Warnhinweise;
+e. allfällige Lagerungsvorschriften;
+f. Verfalldatum; allfällige Aufbrauchfrist nach Öffnung;
+g. Identifikationsnummer zur Gewährleistung der Rückverfolgbarkeit;
+h. Name und Adresse der Abgabestelle;
+i. Abgabemenge.
+
+§ 51
+Meldepflicht
+Die Betriebe melden der Direktion auf Verlangen die gemäss Artikel 9 Absatz 2
+Buchstabe c des Heilmittelgesetzes 1 hergestellten Arzneimittel.
+2
+Auf Verlangen sind dem Kantonsapotheker oder der Kantonsapothekerin die
+Aufzeichnungen und Rückstellmuster unverzüglich zur Prüfung zur Verfügung zu
+stellen.
+
+1
+
+H.
+
+Schlussbestimmungen
+
+§ 52
+Aufhebung bisherigen Rechts
+Die Verordnung vom 25. Februar 19972 über die Abgabe von Heilmitteln (Apothekenverordnung) wird aufgehoben.
+§ 53
 Inkrafttreten
-Diese Verordnung tritt am 1. April 1997 in Kraft.
+Diese Verordnung tritt am 1. April 2009 in Kraft.
+
+1
+2
+
+SR 812.21
+GS 32.762, SGS 913.11
