@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/86393/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/86398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Vertretung
 1) Fassung gemäss RRV vom 20. Dezember 1994.
 2) 611.1
 
-1/2008
+2/2009
 
 1
 
@@ -104,7 +104,7 @@ kantonalen Anstalten unterliegen, ist der Regierungsrat zuständig.
 
 2
 
-1/2008
+2/2009
 
 Finanzhaushalt - RRV
 
@@ -135,8 +135,8 @@ Bruttoverbuchung
 
 § 10
 Aufwendungen und Erträge sind in der Regel in dem Zeitpunkt zu verbuchen, in welchem sie geschuldet sind.
-1)2 Die Zuständigkeit für Forderungserlasse liegt beim Departement für
-Finanzen und Soziales. Beträge bis Fr. 200.– können von den zuständigen
+2)2 Die Zuständigkeit für Forderungserlasse liegt beim Departement für
+Finanzen und Soziales. Beträge bis Fr. 500.– können von den zuständigen
 Ämtern und Anstalten erlassen werden. Mit dem Forderungserlass erlischt
 die Forderung und sie ist gleichzeitig abzuschreiben.
 1)3 Die Kompetenz, Forderungen abzuschreiben, liegt beim in der Sache
@@ -157,7 +157,11 @@ Investitionsrechnung
 
 2002.
 
-1/2008
+2) Fassung gemäss RRV vom 10. März 2009, in Kraft gesetzt auf den 1. April
+
+2009.
+
+2/2009
 
 3
 
@@ -220,7 +224,7 @@ und Globalbudget.
 
 4
 
-1/2008
+2/2009
 
 Finanzhaushalt - RRV
 
@@ -278,7 +282,7 @@ Teilzahlungen
 
 2) Eingefügt durch RRV vom 1. Juli 1997.
 
-1/2008
+2/2009
 
 5
 
@@ -333,7 +337,7 @@ Visumsberechtigte sind die sachlich Verantwortlichen.
 
 6
 
-1/2008
+2/2009
 
 Finanzhaushalt - RRV
 
@@ -381,7 +385,7 @@ gemäss Entscheid
 2) Jetzt Generalsekretär.
 3) Eingefügt durch RRV vom 20. Dezember 1994.
 
-1/2008
+2/2009
 
 7
 
@@ -443,7 +447,7 @@ nuar 2008.
 
 8
 
-1/2008
+2/2009
 
 Finanzhaushalt - RRV
 
@@ -499,7 +503,7 @@ Beanstandungen
 
 2002.
 
-1/2008
+2/2009
 
 9
 
@@ -531,4 +535,4 @@ Diese Verordnung tritt am 1. Juni 1992 in Kraft.
 
 10
 
-1/2008
+2/2009
