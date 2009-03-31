@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Verordnung des WBFvom 15. April 2004 über Geldleistungen zugunsten zivildienstleistender Personen"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20070901-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zivildienstleistender Personen
 
 824.11
 
-vom 15. April 2004 (Stand am 1. September 2007)
+vom 15. April 2004 (Stand am 1. April 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 65 Absatz 1 der Zivildienstverordnung
@@ -83,12 +83,10 @@ SR 824.0
 
 Arbeitsleistung im öffentlichen Interesse
 
-3 An Anhörungstagen, an denen eine gesuchstellende Person an einer Einführung in
+3 An eintägigen Einführungstagen der Vollzugsstelle für den Zivildienst trägt die
 
-die Belange des Zivildienstes teilnimmt, und an eintägigen Einführungstagen der
-Vollzugsstelle für den Zivildienst trägt diese die Kosten des Mittagessens. Sie
-bezahlt der gesuchstellenden beziehungsweise zivildienstleistenden Person an den
-genannten Tagen keine weitere Verpflegung.
+Vollzugsstelle die Kosten des Mittagessens. Die weitere Verpflegung an diesen
+Tagen wird der zivildienstleistenden Person nicht bezahlt.3
 Art. 4
 
 Benützung der Privatunterkunft
@@ -110,7 +108,7 @@ pro Tag mal Anzahl anrechenbare Tage des Zivildiensteinsatzes).
 die unumgängliche Benützung des privaten Motorfahrzeugs bezahlt der
 Einsatzbetrieb der zivildienstleistenden Person eine Kilometerentschädigung von
 50 Rappen.
-Art. 63
+Art. 64
 
 Ansätze im Zusammenhang mit Auslandeinsätzen
 (Art. 29 Abs. 1 Bst. f ZDG, Art. 65 und 68 ZDV)
@@ -134,9 +132,12 @@ das Morgenessen 2, für Mittag- und Nachtessen je 4 Franken).
 betriebs, die für ihre Verpflegung und ihre Spesen ganz oder teilweise selbst aufkommen, und mit unbezahlten Freiwilligen ist nicht erlaubt.
 
 3
+4
 
 2
 
+Fassung gemäss Ziff. I der V des EVD vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1127).
 Fassung gemäss Ziff. 1 der V des EVD vom 2. Aug. 2007 (AS 2007 3783).
 
 Geldleistungen zugunsten zivildienstleistender Personen
@@ -147,7 +148,7 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 15. Juli 19924 über den Vollzug der Arbeitsleistung
+Die Verordnung des EVD vom 15. Juli 19925 über den Vollzug der Arbeitsleistung
 infolge Militärdienstverweigerung wird aufgehoben.
 Art. 8
 
@@ -155,7 +156,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 
-4
+5
 
 [AS 1992 1537]
 
