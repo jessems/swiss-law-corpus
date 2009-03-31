@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/50822/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/50826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -436,8 +436,6 @@ b)
 
 c)
 
-d)
-
 Justiz
 –
 
@@ -469,9 +467,14 @@ Einbürgerungen
 
 Zivilstandswesen
 
-Anwalts- und Notariatswesen
+–
 
+8 Unentgeltliche Rechtspflege (Stellungnahme in zivilrechtlichen Verfahren)
+
+d)
 B.
+
+Anwalts- und Notariatswesen
 
 Sicherheit
 a)
@@ -601,6 +604,7 @@ Gesundheit
 a)
 
 Alters- und Pflegeheime
+
 –
 
 Beiträge
@@ -737,11 +741,11 @@ a)
 
 Kultur und Sprachförderung
 
+C.
+
 b)
 
 Archäologie und Denkmalpflege
-
-C.
 
 c)
 
@@ -793,8 +797,6 @@ Finanzverwaltung
 
 d)
 
-B.
-
 –
 
 Finanz- und Rechnungswesen
@@ -839,6 +841,14 @@ Gesetzgebung (allgemeine Steuern)
 
 Gemeindesteuern
 
+–
+
+9 Unentgeltliche Rechtspflege (Verpflichtung zur Rückforderung in verwaltungs-, zivil- und
+
+strafrechtlichen Verfahren)
+
+B.
+
 g)
 
 Informatik
@@ -863,12 +873,8 @@ BAU-, VERKEHRS- UND FORSTDEPARTEMENT
 A.
 
 Bau
+
 a)
-
-Strassenbau und -unterhalt
-–
-
-Projektierung
 
 B.
 
@@ -879,6 +885,11 @@ D.
 E.
 
 6.
+
+Strassenbau und -unterhalt
+–
+
+Projektierung
 
 –
 
@@ -914,7 +925,7 @@ Wasserkraftnutzung
 
 b)
 
-Energienutzung und -beratung 8
+Energienutzung und -beratung 10
 
 c)
 
@@ -1035,7 +1046,7 @@ Gliederung der Departemente und der Standeskanzlei
 
 DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND SOZIALES
 
-Das Departement für Volkswirtschaft und Soziales gliedert 9 sich wie folgt:
+Das Departement für Volkswirtschaft und Soziales gliedert 11 sich wie folgt:
 a)
 
 Departementssekretariat
@@ -1081,7 +1092,7 @@ Sozialversicherungsanstalt
 
 DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND GESUNDHEIT
 
-Das Departement für Justiz, Sicherheit und Gesundheit gliedert 10 sich wie folgt:
+Das Departement für Justiz, Sicherheit und Gesundheit gliedert 12 sich wie folgt:
 a)
 
 Departementssekretariat
@@ -1127,7 +1138,7 @@ Gebäudeversicherungsanstalt
 
 ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
 
-Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert 11 sich wie folgt:
+Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert 13 sich wie folgt:
 a)
 
 Departementsdienste (inkl. Stabsstelle für Chancengleichheit von Frau und Mann)
@@ -1163,13 +1174,13 @@ Pädagogische Hochschule
 
 c)
 
-12 Hochschule für Technik und Wirtschaft
+14 Hochschule für Technik und Wirtschaft
 
 4.
 
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 
-Das Departement für Finanzen und Gemeinden gliedert 13 sich wie folgt:
+Das Departement für Finanzen und Gemeinden gliedert 15 sich wie folgt:
 a)
 
 Departementssekretariat
@@ -1211,7 +1222,7 @@ Kantonale Pensionskasse
 
 BAU-, VERKEHRS- UND FORSTDEPARTEMENT
 
-Das Bau-, Verkehrs- und Forstdepartement gliedert 14 sich wie folgt:
+Das Bau-, Verkehrs- und Forstdepartement gliedert 16 sich wie folgt:
 a)
 
 Departementssekretariat
@@ -1256,7 +1267,7 @@ Allgemeine Dienste
 
 c)
 
-15 Sekretariat Kanzleidirektion
+17 Sekretariat Kanzleidirektion
 
 d)
 
@@ -1298,15 +1309,15 @@ BR 170.300
 
 8
 
-Neue Bezeichnung "Energieeffizienz", vgl. RB-Nr. 630 vom 22. Mai 2007
+Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April 2009 in Kraft getreten.
 
 9
 
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April 2009 in Kraft getreten.
 
 10
 
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+Neue Bezeichnung "Energieeffizienz", vgl. RB-Nr. 630 vom 22. Mai 2007
 
 11
 
@@ -1314,7 +1325,7 @@ Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
 12
 
-Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
 13
 
@@ -1322,8 +1333,16 @@ Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
 14
 
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
 15
+
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+16
+
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+17
 
 Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
