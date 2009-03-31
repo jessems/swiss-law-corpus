@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090101-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2009)
+vom 9. November 2001 (Stand am 1. April 2009)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -33,8 +33,9 @@ a.
 
 Pharmacopoea Europaea, 6. Ausgabe (Ph. Eur. 6), vom März 20067, Nachtrag 6.1 zur Pharmacopoea Europaea vom März 20077, Nachtrag 6.2 zur
 Pharmacopoea Europaea vom März 20077, dringliche Änderung der Monographien Heparinum calcicum und Heparinum natricum zur Pharmacopoea
-Europaea vom Juli 20088 und Nachtrag 6.3 zur Pharmacopoea Europaea
-vom März 20077;
+Europaea vom Juli 20088, Nachtrag 6.3 zur Pharmacopoea Europaea vom
+März 20077 und Nachtrag 6.4 zur Pharmacopoea Europaea vom März
+20087;
 
 AS 2001 3008
 1
@@ -50,17 +51,17 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
 6
-Fassung gemäss Ziff. I der V des Instituts vom 5. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4375).
+Fassung gemäss Ziff. I der V des Instituts vom 13. Febr. 2009, in Kraft seit 1. April 2009
+(AS 2009 837).
 7
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
 kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen
 Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können
 einzelne Texte in deutscher Sprache als Druckfahnen bei der Abteilung Pharmakopöe der
-Swissmedic, dem Schweizerischen Heilmittelinstitut, bezogen werden.
+Swissmedic, des Schweizerischen Heilmittelinstituts, bezogen werden.
 8
 Der volle Wortlaut kann bei der Abteilung Pharmakopöe der Swissmedic,
-dem Schwei-zerischen Heilmittelinstitut bezogen oder auf der Internetadresse
+des Schweizerischen Heilmittelinstituts, bezogen oder unter der Internetadresse
 http://www.swissmedic.ch abgerufen werden.
 
 1
@@ -120,8 +121,7 @@ Gesundheit und Soziale Sicherheit12;
 b.
 
 Aus Frankreich: Pharmacopée Française, 10e édition (Ph.F) in der Fassung
-vom Oktober 2005, Edition Collection Afssaps; Teil «Monographies de
-souches pour préparations homéopathiques»13;
+vom Oktober 2005, Edition Collection Afssaps; Teil «Monographies de souches pour préparations homéopathiques»13;
 
 c.
 

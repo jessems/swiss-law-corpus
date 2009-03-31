@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090101-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° gennaio 2009)
+del 9 novembre 2001 (Stato 1° aprile 2009)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -33,8 +33,11 @@ Farmacopea
 Per farmacopea si intendono le seguenti edizioni:
 a.
 
-Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067, il supplemento 6.1 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.2 alla Pharmacopoea Europaea del marzo 20077, la modifica urgente delle monografie Heparinum calcicum e Heparinum natricum alla
-Pharmacopoea Europaea del luglio 20088 e il supplemento 6.3 alla Pharmacopoea Europaea del marzo 20077;
+Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067, il
+supplemento 6.1 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.2 alla Pharmacopoea Europaea del marzo 20077, la modifica
+urgente delle monografie Heparinum calcicum e Heparinum natricum alla
+Pharmacopoea Europaea del luglio 20088, il supplemento 6.3 alla Pharmacopoea Europaea del marzo 20077 e il supplemento 6.4 alla Pharmacopoea
+Europaea del marzo 20087;
 
 RU 2001 3008
 1
@@ -50,8 +53,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
 6
-Nuovo testo giusta il n. I dell’O dell’Istituto del 5 set. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4375).
+Nuovo testo giusta il n. I dell’O dell’Istituto del 13 feb. 2009, in vigore dal 1° apr. 2009
+(RU 2009 837).
 7
 Edita in versione originale dal Consiglio d’Europa. L’edizione originale francese può
 essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
@@ -61,7 +64,7 @@ in lingua tedesca sono ottenibili presso la divisione della Farmacopea di Swissm
 Istituto svizzero per gli agenti terapeutici.
 8
 I testi integrali possono essere ottenuti presso la divisione della Farmacopea di
-Swissmedic, Istituto svizzero per gli agenti terapeutici, o consultati all'indirizzo Internet
+Swissmedic, Istituto svizzero per gli agenti terapeutici, o consultati all’indirizzo Internet
 http://www.swissmedic.ch.
 
 1
