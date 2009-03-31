@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20081001-fr-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20090401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’importation d’animaux de compagnie
 (OIAC)
-du 18 avril 2007 (Etat le 1er octobre 2008)
+du 18 avril 2007 (Etat le 1er avril 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -320,10 +320,10 @@ Chiens, chats et furets provenant d’Etats membres
 de l’Union européenne ou d’autres Etats européens
 qui utilisent le passeport pour animal de compagnie
 
-1 Les chiens, les chats et les furets provenant d’Etats membres de l’Union euro-
+1 Les chiens, les chats et les furets provenant d’Etats membres de l’Union européen-
 
-péenne ou d’Etats visés à l’art. 1, let. b, doivent être accompagnés d’un passeport
-pour animal de compagnie.
+ne ou d’Etats visés à l’art. 1, let. b, doivent être accompagnés d’un passeport pour
+animal de compagnie.
 2 Les animaux doivent avoir été vaccinés contre la rage conformément à l’art. 12. La
 
 vaccination doit être inscrite dans le passeport pour animal de compagnie.
@@ -553,7 +553,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2007.
 Importation d’animaux de compagnie
 
 916.443.14
-Annexe 1
+Annexe 122
 (art. 1, al. 2)
 
 Liste des Etats
@@ -566,6 +566,7 @@ Groenland
 Guyane française, Guadeloupe, Martinique et Réunion
 b. Autres Etats européens utilisant le passeport pour animal de compagnie
 Andorre
+Croatie
 Islande
 Monaco
 Norvège
@@ -585,22 +586,26 @@ Bermudes
 Bosnie et Herzégovine
 Canada
 Chili
-Croatie
-Émirats arabes unis
-États-Unis d’Amérique (y compris Guam)
-Fédération de Russie
+Emirats arabes unis
+Etats-Unis (y compris Guam)
 Hong-Kong
-Île de l’Ascension
-Îles Cayman
-Îles Fidji
-Îles Malouines
-Îles Vierges britanniques
-Îles Wallis-et-Futuna
-Jamaïque
+Ile de l’Ascension
+Iles Cayman
+Iles Fidji
+Iles Malouines
+Iles Vierges britanniques
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 fév. 2009, en vigueur depuis le
+1er avril 2009 (RO 2009 1037).
+
 9
 
 916.443.14
+Iles Wallis-et-Futuna
+Jamaïque
 Japon
+Malaisie
 Maurice
 Mayotte
 Mexique
@@ -608,6 +613,7 @@ Montserrat
 Nouvelle-Calédonie
 Nouvelle-Zélande
 Polynésie française
+Russie
 Saint-Kitts-et-Nevis
 Sainte-Hélène
 Saint-Pierre-et-Miquelon
@@ -624,7 +630,7 @@ Agriculture
 Importation d’animaux de compagnie
 
 916.443.14
-Annexe 222
+Annexe 223
 (art. 3, al. 2)
 
 Liste des animaux de compagnie
@@ -650,8 +656,8 @@ les rongeurs,
 
 6.
 
-les oiseaux, excepté les volailles au sens des directives 90/539/CEE23 et
-92/65/CEE24,
+les oiseaux, excepté les volailles au sens des directives 90/539/CEE24 et
+92/65/CEE25,
 
 7.
 
@@ -667,10 +673,10 @@ les poissons d’ornement,
 
 10. les invertébrés, excepté les abeilles et les crustacés.
 
-22
 23
-
 24
+
+25
 
 Mise à jour par le ch. II de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4191).

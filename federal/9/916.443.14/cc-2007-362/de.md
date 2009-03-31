@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20081001-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.443.14
 
 (EHtV)
-vom 18. April 2007 (Stand am 1. Oktober 2008)
+vom 18. April 2007 (Stand am 1. April 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661,
@@ -200,7 +200,7 @@ Veterinärbescheinigung
 1 Die Veterinärbescheinigung ist ein Dokument, das für Hunde, Katzen und Frett-
 
 chen aus Ländern nach Artikel 1 Absatz 1 Buchstaben c und d ausgestellt wird. Sie
-muss den Bestimmungen der Entscheidung 2004/824/EG 13entsprechen.
+muss den Bestimmungen der Entscheidung 2004/824/EG13entsprechen.
 
 10
 
@@ -383,15 +383,14 @@ müssen von einer Veterinärbescheinigung begleitet sein.
 a.
 
 die Tollwutimpfung mit einem inaktivierten Impfstoff durchgeführt worden
-ist, der in Einklang mit dem Handbuch des Internationalen Tierseuchenamtes mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen für
-Landtiere16 hergestellt wurde; und
+ist, der in Einklang mit dem Handbuch des Internationalen Tierseuchenamtes mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen
+für Landtiere16 hergestellt wurde; und
 
 b.
 
-eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium
-durchgeführt worden ist, das von der Kommission der Europäischen
-Gemeinschaft anerkannt ist; das BVET publiziert eine Liste der anerkannten
-Laboratorien im Internet17.
+eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium durchgeführt worden ist, das von der Kommission der Europäischen Gemeinschaft
+anerkannt ist; das BVET publiziert eine Liste der anerkannten Laboratorien
+im Internet17.
 
 3 Die Titrierung muss auf der Grundlage neutralisierender Antikörper von mindes-
 
@@ -407,11 +406,9 @@ Europäischen Union verlassen hat.18
 Buchstabe b nicht wiederholt werden.
 6 Keine Veterinärbescheinigung ist erforderlich für Hunde, Katzen und Frettchen:
 
-a.19 die aus dem Einfuhrgebiet oder aus Staaten nach Artikel 1 Absatz 1
-Buchstaben a und b stammen;
-b.20 bei denen die Tollwutimpfung und die Titrierung nach Absatz 3 im
-Einfuhrgebiet oder einem Staat nach Artikel 1 Absatz 1 Buchstaben a und b
-erfolgt sind; und
+a.19 die aus dem Einfuhrgebiet oder aus Staaten nach Artikel 1 Absatz 1 Buchstaben a und b stammen;
+b.20 bei denen die Tollwutimpfung und die Titrierung nach Absatz 3 im Einfuhrgebiet oder einem Staat nach Artikel 1 Absatz 1 Buchstaben a und b erfolgt
+sind; und
 
 15
 16
@@ -462,7 +459,7 @@ Einfuhr von Heimtieren, die nach Mitgliedstaaten
 der Europäischen Union verbracht werden
 Art. 18
 Für die Einfuhr von Heimtieren, die anschliessend nach Mitgliedstaaten der Europäischen Union mit zusätzlichen Einfuhrbeschränkungen wegen der Tollwut verbracht werden, gelten die Bestimmungen der Artikel 6 und 16 der Verordnung (EG)
-Nr. 998/2003 21.
+Nr. 998/200321.
 
 5. Abschnitt: Kontrollen und Massnahmen
 Art. 19
@@ -533,7 +530,7 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 Einfuhr von Heimtieren
 
 916.443.14
-Anhang 1
+Anhang 122
 (Art. 1 Abs. 2)
 
 Liste der Staaten
@@ -547,6 +544,7 @@ Grönland
 b. Weitere europäische Staaten, die den Heimtierpass verwenden
 Andorra
 Island
+Kroatien
 Monaco
 Norwegen
 San Marino
@@ -565,25 +563,31 @@ Bosnien und Herzegowina
 Britische Jungferninseln
 Chile
 Falklandinseln
-Fidschi
+Fidschi-Inseln
 Französisch-Polynesien
 Hongkong
 Jamaika
 Japan
 Kaimaninseln
 Kanada
-Kroatien
+
+22
+
+Fassung gemäss Ziff. I der V des EVD vom 23. Febr. 2009, in Kraft seit 1. April 2009
+(AS 2009 1037).
+
+9
+
+916.443.14
+Malaysia
 Mauritius
 Mayotte
 Mexiko
 Montserrat
-9
-
-916.443.14
 Neukaledonien
 Neuseeland
 Niederländische Antillen
-Russische Föderation
+Russland
 Singapur
 St. Helena
 St. Kitts und Nevis
@@ -593,7 +597,7 @@ Taiwan
 Trinidad und Tobago
 Vanuatu
 Vereinigte Arabische Emirate
-Vereinigte Staaten von Amerika (einschließlich Guam)
+Vereinigte Staaten (einschliesslich Guam)
 Wallis und Futuna
 
 10
@@ -603,7 +607,7 @@ Landwirtschaft
 Einfuhr von Heimtieren
 
 916.443.14
-Anhang 222
+Anhang 223
 (Art. 3 Abs. 2)
 
 Liste der Heimtiere
@@ -629,8 +633,8 @@ Nagetiere,
 
 6.
 
-Vögel, ausgenommen Geflügel im Sinne der Richtlinie 90/539/EWG23 und
-der Richtlinie 92/65/EWG24,
+Vögel, ausgenommen Geflügel im Sinne der Richtlinie 90/539/EWG24 und
+der Richtlinie 92/65/EWG25,
 
 7.
 
@@ -646,10 +650,10 @@ Zierfische,
 
 10. wirbellose Tiere, ausgenommen Bienen und Krustentiere.
 
-22
 23
-
 24
+
+25
 
 Bereinigt gemäss Ziff. II der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4191).

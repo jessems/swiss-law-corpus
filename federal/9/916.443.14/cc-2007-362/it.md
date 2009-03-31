@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20081001-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 1° ottobre 2008)
+del 18 aprile 2007 (Stato 1° aprile 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -157,11 +157,9 @@ Importazione di animali da compagnia
 
 2 Gli animali importati illegalmente attraverso un altro aeroporto sono respinti dalle
 
-autorità doganali. Qualora il respingimento immediato non fosse possibile, l’Amministrazione delle dogane comunica all’Ufficio federale di veterinaria (UFV) l’arrivo
-degli animali e li trattiene fino a che l’UFV non dispone il loro trasferimento, nel
-rispetto di determinate condizioni di sicurezza, a un posto d’ispezione frontaliero
-riconosciuto. Se del caso, il servizio veterinario di confine prende i provvedimenti di
-cui all’articolo 22.
+autorità doganali. Qualora il respingimento immediato non fosse possibile,
+l’Amministrazione delle dogane comunica all’Ufficio federale di veterinaria (UFV)
+l’arrivo degli animali e li trattiene fino a che l’UFV non dispone il loro trasferimento, nel rispetto di determinate condizioni di sicurezza, a un posto d’ispezione frontaliero riconosciuto. Se del caso, il servizio veterinario di confine prende i provvedimenti di cui all’articolo 22.
 
 Sezione 2: Importazione di cani, gatti e furetti
 Art. 8
@@ -281,8 +279,8 @@ cante.
 
 4
 
-Decisione della 2004/824/CE Commissione, del 1° dic. 2004, che stabilisce un modello
-di certificato sanitario per i movimenti a carattere non commerciale di cani, gatti e furetti
+Decisione della 2004/824/CE Commissione, del 1° dic. 2004, che stabilisce un modello di
+certificato sanitario per i movimenti a carattere non commerciale di cani, gatti e furetti
 provenienti da Paesi terzi e introdotti nella Comunità, GU L 358 del 03 dic. 2004, pag. 12.
 
 Importazione di animali da compagnia
@@ -420,15 +418,15 @@ c.
 la cui vaccinazione e titolazione sono iscritte nel passaporto per animali da
 compagnia o sono specificamente attestate.
 
-Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
 http://www.oie.int/fr/normes/mmanual/ancien_manuel/a_00042.htm
 http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
-Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
-Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
-Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
 
 Importazione di animali da compagnia
@@ -526,25 +524,26 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 Importazione di animali da compagnia
 
 916.443.14
-Allegato 1
+Allegato 122
 (art. 1 cpv. 2)
 
 Lista degli Stati
 a. Tutti gli Stati membri dell’Unione europea, inclusi:
 Azzorre e Madeira
 Baleari, Isole Canarie, Ceuta e Melilla
+Faeröer
 Gibilterra
 Groenlandia
 Guyana Francese, Guadalupa, Martinica e Riunione
-Isole Faeröer
 b. Altri Stati europei che utilizzano il passaporto per animali da compagnia
 Andorra
+Città del Vaticano
+Croazia
 Islanda
 Monaco
 Norvegia
 San Marino
-Città del Vaticano
-c. Altri Stati con una situazione epizooziologica favorevole riguardo alla rabbia
+c. Altri Stati con situazione epizooziologica favorevole riguardo alla rabbia
 Antigua e Barbuda
 Antille Olandesi
 Argentina
@@ -558,30 +557,35 @@ Bermuda
 Bosnia ed Erzegovina
 Canada
 Cile
-Croazia
 Emirati Arabi Uniti
-Figi
 Giamaica
 Giappone
 Hong Kong
 Isole Cayman
 Isole Falkland
+Isole Figi
 Isole Vergini britanniche
-Maurizio
-Mayotte
-Messico
+22
+
+Nuovo testo giusta il I dell’O del DFE del 23 feb. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1037).
+
 9
 
 916.443.14
+Polinesia Francese
+Malaysia
+Mauritius
+Mayotte
+Messico
 Montserrat
 Nuova Caledonia
 Nuova Zelanda
-Polinesia Francese
 Russia
+Sant’Elena
 Saint Kitts e Nevis
 Saint Pierre e Miquelon
 Saint Vincent e Grenadine
-Sant’Elena
 Singapore
 Stati Uniti d’America (incluso Guam)
 Taiwan
@@ -596,7 +600,7 @@ Agricoltura
 Importazione di animali da compagnia
 
 916.443.14
-Allegato 222
+Allegato 223
 (art. 3 cpv. 2)
 
 Lista degli animali da compagnia
@@ -622,8 +626,8 @@ roditori,
 
 6.
 
-uccelli, a eccezione del pollame ai sensi della direttiva 90/539/CEE23 e della
-direttiva 92/65/CEE24,
+uccelli, a eccezione del pollame ai sensi della direttiva 90/539/CEE24 e della
+direttiva 92/65/CEE25,
 
 7.
 
@@ -639,12 +643,13 @@ pesci d’acquario,
 
 10. animali invertebrati, a eccezione di api e crostacei.
 
-22
 23
-
 24
 
-Aggiornato dal n. II dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4191).
+25
+
+Aggiornato dal n. II dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4191).
 Direttiva 90/539/CEE del Consiglio, del 15 ott. 1990, relativa alle norme di polizia
 sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi terzi
 di pollame e uova da cova, GU L 303 del 31.10.1990. pp. 6–28.
