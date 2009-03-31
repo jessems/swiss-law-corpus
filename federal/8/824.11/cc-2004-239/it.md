@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordinanza del DEFR del 15 aprile 2004 sulle prestazioni in denaro a favore delle persone che prestano servizio civile"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20070901-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle persone che prestano servizio civile
 
 824.11
 
-del 15 aprile 2004 (Stato 1° settembre 2007)
+del 15 aprile 2004 (Stato 1° aprile 2009)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19961 sul servizio
@@ -84,12 +84,10 @@ RS 824.0
 
 Prestazione di lavoro di pubblico interesse
 
-3 Per i giorni d’audizione durante i quali un richiedente partecipa a un’introduzione
+3 Per i corsi d’introduzione di un giorno predisposti dall’organo d’esecuzione del
 
-al servizio civile e per i corsi d’introduzione di un giorno predisposti dall’organo
-d’esecuzione del servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per
-questi giorni l’organo d’esecuzione non versa al richiedente o alla persona che presta
-servizio nessun’altra indennità per il vitto.
+servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per questi giorni esso
+non versa alla persona che presta servizio civile altre indennità per il vitto.3
 Art. 4
 
 Utilizzazione dell’alloggio privato
@@ -110,7 +108,7 @@ d’impiego rimborsa le spese in proporzione al costo dell’abbonamento (costo 
 
 privato per spostarsi, l’istituto d’impiego le versa un’indennità chilometrica di
 50 centesimi.
-Art. 63
+Art. 64
 
 Importi relativi agli impieghi all’estero
 (art. 29 cpv. 1 lett. f LSC, art. 65 e 68 OSCi)
@@ -135,9 +133,12 @@ tari che operano al suo interno e che si assumono parzialmente o totalmente i co
 vitto e altre spese, come anche ai volontari che non ricevono alcuna indennità.
 
 3
+4
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1127).
 Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3783).
 
 Prestazioni in denaro a favore delle persone che prestano servizio civile
@@ -148,7 +149,7 @@ Art. 7
 
 Diritto vigente: abrogazione
 
-L’ordinanza del DFE del 15 luglio 19924 sull’esecuzione della prestazione di lavoro
+L’ordinanza del DFE del 15 luglio 19925 sull’esecuzione della prestazione di lavoro
 degli obiettori di coscienza (OPL-DFE) è abrogata.
 Art. 8
 
@@ -156,7 +157,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-4
+5
 
 [RU 1992 1537]
 

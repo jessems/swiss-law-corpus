@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20070901-fr-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20090401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des personnes effectuant le service civil
 
 824.11
 
-du 15 avril 2004 (Etat le 1er septembre 2007)
+du 15 avril 2004 (Etat le 1er avril 2009)
 
 Le Département fédéral de l’économie,
 vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)1,
@@ -84,12 +84,10 @@ RS 824.0
 
 Travail d'intérêt général
 
-3 L’organe d’exécution du service civil prend en charge les frais du repas de midi le
+3 Les jours où ont lieu des cours d’introduction d’un jour, l’organe d’exécution du
 
-jour d’audition où un requérant participe au cours d’introduction au service civil; il
-prend aussi en charge les frais du repas de midi le jour où une personne en service
-participe au cours d’introduction d’un jour organisé par lui. Il ne verse pas d’autres
-indemnités de repas au requérant ou à la personne en service ces jours-là.
+service civil prend en charge les frais du repas de midi. Il ne verse pas d’autres
+indemnités de repas à la personne en service ces jours-là.3
 Art. 4
 
 Utilisation du logement privé
@@ -110,7 +108,7 @@ jours de service pris en compte de l’affectation au service civil).
 2 Si la personne en service doit utiliser son véhicule à moteur pour se déplacer,
 l’établissement d’affectation lui verse une indemnité kilométrique de 50 centimes.
 
-Art. 63
+Art. 64
 
 Taux en corrélation avec des affectations à l’étranger
 (art. 29, al. 1, let. f, LSC, et art. 65 et 68 OSCi)
@@ -134,9 +132,12 @@ partiellement ou totalement ses frais de nourriture et autres dépenses ou encor
 volontaire ne recevant aucune indemnisation.
 
 3
+4
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du DFE du 6 mars 2009, en vigueur depuis le
+1er avril 2009 (RO 2009 1127).
 Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3783).
 
 Prestations en espèces en faveur des personnes effectuant le service civil
@@ -148,14 +149,14 @@ Art. 7
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 15 juillet 1992 sur l’exécution de l’astreinte au travail
-pour les objecteurs de conscience4 est abrogée.
+pour les objecteurs de conscience5 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-4
+5
 
 [RO 1992 1537]
 
