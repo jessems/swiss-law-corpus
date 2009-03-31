@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170857/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/170860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -338,9 +338,7 @@ a) entre parents en ligne directe au premier degré, entre époux lorsqu’il ex
 
 1,50% de
 
-501
-
-à
+501 à
 
 2 000 F
 
@@ -349,6 +347,8 @@ a) entre parents en ligne directe au premier degré, entre époux lorsqu’il ex
 2,50% de
 
 2 001 à
+
+5 000 F
 
 à
 
@@ -392,9 +392,7 @@ a) entre parents en ligne directe au premier degré, entre époux lorsqu’il ex
 
 à
 
-6,00% de 1 000 001à
-
-5 000 F
+6,00% de 1 000 001
 
 et au-dessus
 
@@ -1478,7 +1476,8 @@ intéressées, comme associées, participantes ou commanditaires;
 c) sur le revenu des professions, fonctions ou emplois qu’elles exercent dans la commune;
 Personnes morales
 
-B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital : (101)
+B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital, sans qu’il soit tenu compte de la réduction de l’impôt sur le capital selon l’article 36A de la loi sur l’imposition des
+personnes morales, du 23 septembre 1994 :(229)
 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une
 autre commune et sous réserve de la répartition prévue à l’article 295A,
 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune,
@@ -1493,7 +1492,8 @@ soumis à ces impôts d’une manière et à un taux uniformes.
 deux genres d’impôts.
 Art. 295 (101) Fonds de péréquation intercommunale
 1 Il est constitué un fonds de péréquation financière intercommunale géré par le département.
-2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice et le capital des personnes morales.
+2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice et le capital des personnes morales, sans qu’il soit tenu compte de la
+réduction de l’impôt sur le capital selon l’article 36A de la loi sur l’imposition des personnes morales, du 23 septembre 1994.(229)
 3 Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne pondérée, arrondie au demi-centime inférieur, de l’ensemble des
 centimes additionnels personnes morales perçus par les communes l’année précédente.
 4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges qu’elles doivent assumer et de leur capacité financière.
@@ -1531,9 +1531,9 @@ Art. 299 Répartition par le canton
 Art. 300 Perception par le canton
 1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle des impôts cantonaux auxquels ils sont afférents.
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui revenant.
+
 Art. 300A(168) Informations
 Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur budget prévisionnel, notamment la production de l’impôt par tranches de
-
 revenus.
 
 Titre III(90) Taxe professionnelle communale
@@ -1622,7 +1622,6 @@ Intensité de rendement
 
 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la
 moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré.
-
 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération
 les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable.
 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification.
@@ -1713,8 +1712,8 @@ b) dans les autres communes, 1 membre est nommé par le Conseil d’Etat, 1 par 
 6 Les membres sont nommés aussitôt après l’élection du conseil municipal. Ils désignent leur président et leur secrétaire lors de leur première séance.
 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d’un autre n’est élu que pour la période pendant laquelle le membre qu’il remplace devait
 exercer ses fonctions.
-Art. 313 (150) Secret fiscal et devoirs de fonction
 
+Art. 313 (150) Secret fiscal et devoirs de fonction
 1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder
 le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance.
 2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et
@@ -1786,9 +1785,9 @@ Titre VI Perception(225)
 [Art. 368, 369] (210)
 Art. 370 Répartition aux communes et frais à leur charge
 1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre celles-ci et l’Etat par le département conformément à la loi.
+
 2 Les communes participent aux frais de perception jusqu’à concurrence de 3% du montant perçu chaque année. (108)
 3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier 2008 au 31 décembre 2009, à concurrence de 4,5% du montant perçu
-
 chaque année. Durant la même période, le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement communal; ce dernier en est
 crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
 [Art. 371, 371A, 371B] (225)
@@ -1870,9 +1869,9 @@ c) 100 F dès le troisième chien. (220)
 2 L’impôt est dû dès le trimestre dans lequel le chien atteint l’âge de 6 mois.
 3 Pour toute marque rendue dans le courant de l’exercice, il est accordé sur présentation du reçu un remboursement correspondant aux trimestres restant à courir, tout trimestre
 entamé restant dû.
+
 4 Les propriétaires, possesseurs ou gardiens de chiens sont responsables du paiement de l’impôt.
 5 Les chiens d’aveugles sont exonérés de l’impôt.
-
 6 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l’Etat.
 7 L'Etat peut déléguer la perception de l'impôt aux communes. (220)
 Art. 392 Marque de contrôle
@@ -1956,15 +1955,15 @@ Art. 408 (159) Assurance collective
 Le Conseil d’Etat est chargé de conclure l’assurance collective prévue à l’article 35 de l’ordonnance du Conseil fédéral sur l’assurance des véhicules, du 20 novembre 1959.
 Art. 409 (225) Autres dispositions applicables
 Les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure
+
 fiscale, du 4 octobre 2001 (articles 4, 11 et 12, 22, 39 à 54, 59 à 61, 69, 75, 77 à 79), sont applicables directement ou par analogie à l'impôt sur les cyclomoteurs, sauf dérogations
 prévues par le présent titre.
-
 Art. 410 (60)
 
 Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
 Chapitre I Principe
-Art. 411 Assiette
-Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui utilisent la voie publique.
+Art. 411 (228) Assiette
+Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
 Art. 412 (166)
 Art. 413 Débiteur
 L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
@@ -2087,7 +2086,6 @@ b) plus de 3 500 kg 153 F (95)
 
 Art. 421 (95) Taxis, ambulances
 L’impôt sur les taxis et les ambulances est de 128 F.
-
 Art. 422 (95) Remorques
 1 Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à raison de 35 F par tranche ou fraction de tranche de 500 kg. (209)
 2 Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à raison de 10 F par tranche ou fraction de tranche de 500 kg. (209)
@@ -2104,10 +2102,9 @@ Art. 424 Dégrèvement
 Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des automobiles et de la navigation (227), l’impôt cesse d’être dû et le montant correspondant à la période
 non courue est restitué au détenteur.
 Art. 425 Divisibilité
-1 L’impôt dont le montant annuel est égal ou supérieur à 18 F est divisible à raison de 1 /360 par jour. Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle,
-l’impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30
-jours.
-2 L’impôt dont le montant annuel est inférieur à 18 F est divisible à raison de ½ par semestre.
+1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur
+au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
+2 (228)
 3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 Art. 426 (209) Exonération
 1 Sont exonérés de l’impôt les véhicules immatriculés au nom de la Confédération et de l’Etat.
@@ -2125,7 +2122,8 @@ Art. 429 (209) Non-paiement de l’impôt
 5% est dû dès l’échéance du rappel.
 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait des plaques et, au besoin, les fait saisir par la
 police, sans préjudice des sanctions pénales prévues par la loi.
-3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
+11 avril 1889.
 Art. 430 (209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la
@@ -2138,14 +2136,17 @@ Art. 431 Dispositions d’exécution
 
 Titre VII(115) Impôt sur les bateaux
 Chapitre I(115) Principe
-Art. 432 (115) Assiette
-Il est perçu un impôt annuel sur les bateaux immatriculés dans le canton de Genève.
+Art. 432 (228) Assiette
+Il est perçu un impôt annuel sur les bateaux qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
 Art. 433 (115) Débiteur
 L’impôt est dû par le détenteur du bateau.
 Art. 433A(115) Paiement de l’impôt
-1 L’impôt doit être versé avant le 31 mars et n’est pas fractionnable.
-2 Lorsque le permis de navigation n’est pas restitué à l’autorité avant cette date, l’impôt est dû pour l’année entière.
-3 Le permis de navigation n’est délivré que si l’impôt est payé.
+1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228)
+2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année
+suivante.(228)
+3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur. Le montant
+remboursé est calculé dès le premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur au montant dû pour 30 jours. Les montants
+inférieurs à 10 F ne sont pas remboursés. (228)
 4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
 Art. 433B(209) Perception
 Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
@@ -2163,14 +2164,12 @@ b) bateau à moteur (hors-bord ou fixe) :
 35 F
 
 2° en sus par kW ou fraction de kW
+c) bateau à voile jusqu’à 15 m 2 de surface vélique
 
 6F
-
-c) bateau à voile jusqu’à 15 m 2 de surface vélique
-d) bateau à voile de plus de 15 m 2 de surface vélique :
-
 35 F
 
+d) bateau à voile de plus de 15 m 2 de surface vélique :
 1° jusqu’à 5 mètres de longueur
 
 50 F
@@ -2208,9 +2207,9 @@ Art. 436 (209) Non-paiement de l’impôt
 5% est dû dès l’échéance du rappel.
 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des automobiles et de la navigation (227) prononce le retrait du permis de navigation et, au besoin, le fait
 saisir par la police, sans préjudice des sanctions pénales prévues par la loi.
-3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-Art. 437 (115) Remboursement de l’impôt
-Dans le cas de force majeure, l’impôt peut être remboursé pour la période non utilisée.
+3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
+11 avril 1889.
+Art. 437 (228)
 Art. 437A(209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la
@@ -2228,7 +2227,7 @@ Art. 443 Principe
 1 Il est institué une taxe dite « droit des pauvres » dont le produit, sous déduction des frais de perception et de contrôle, est versé à raison de :
 a) 70% à l’Hospice général; (130)
 b) 30% à l’Etat, pour être affecté à des activités et à des entreprises en faveur de la santé publique et du bien-être social;
-2 Toute allocation prise sur la part attribuée à l’Etat doit faire l’objet d’une loi si elle atteint ou dépasse la somme de 10 000 F pour la même oeuvre et dans la même année. (56)
+2 Toute allocation prise sur la part attribuée à l’Etat doit faire l’objet d’une loi si elle atteint ou dépasse la somme de 10 000 F pour la même œuvre et dans la même année. (56)
 Art. 444 Objet et perception
 1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215)
 2 Elle est perçue par l’entreprise ou les organisateurs responsables pour le compte de l’Etat; elle est immédiatement exigible.
@@ -2256,11 +2255,11 @@ renseignements incomplets ou inexacts, seront punis de l'amende.
 éludés.
 Art. 451 (218)
 Art. 452 (159) Mesures administratives
+
 Indépendamment des sanctions pénales ci-dessus, le département de l'économie et de la santé (216) peut ordonner la fermeture temporaire ou définitive de tout établissement qui
 refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département de l'économie et de la santé(216) dans le délai fixé, ou qui a contrevenu à réitérées
 reprises aux dispositions du présent titre ou de ses règlements d’exécution.
 Art. 453 (159)
-
 Art. 454 (208)
 
 Titre X Taxes sur les compagnies d’assurance contre l’incendie
@@ -2666,10 +2665,9 @@ n.t. : 347/2 premier paragraphe, 347/3
 147. n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2
 148. n. : 21/u
 149. n.t. : 21A/a, 347/2 premier paragraphe
-150. n. : 303A, 307A-307B, 308B-308C, 310A-310D, 318A-318C, 347/2f;
-n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3;
-n. : 308A
-
+150. n. : 308A;
+n. : 303A, 307A-307B, 308B-308C, 310A-310D, 318A-318C, 347/2f;
+n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 151. n.t. : 33A/1-2
 152. n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a
 153. n.t. : 347/2 premier paragraphe, 347/2a-g, 347/3
@@ -2705,6 +2703,9 @@ a. : 401, 412
 170. n.t. : 4, 4A
 171. n. : titre XI de la quatrième partie, 458
 172. n.t. : 347/2 phr. 3
+173. n.t. : 21/e
+174. n.t. : 16/2e, 21/f, 31A/1
+175. n.t. : 353/1
 
 21.02.1975 01.03.1975
 08.10.1976 20.11.1976
@@ -2761,9 +2762,8 @@ a. : 401, 412
 09.11.1984 01.01.1985
 14.03.1985 01.01.1986
 21.06.1985 01.09.1985
-21.06.1985 01.01.1986
-
-01.01.1985
+21.06.1985 01.01.1985
+01.01.1986
 20.09.1985 01.01.1986
 01.11.1985 01.01.1986
 20.06.1986 02.03.1987
@@ -2789,10 +2789,10 @@ a. : 401, 412
 28.11.1991 01.01.1992
 19.12.1991 01.01.1992
 18.09.1992 01.01.1993
+02.10.1992 01.01.1993
+15.10.1992 01.01.1993
+15.10.1992 01.01.1994
 
-173. n.t. : 21/e
-174. n.t. : 16/2e, 21/f, 31A/1
-175. n.t. : 353/1
 176. n. : 33A
 177. n. : 10B
 178. n.t. : 347/2 premier paragraphe, 347/2i, 347/3
@@ -2822,6 +2822,15 @@ annexe A (art. 32A), annexe B (art. 32B), annexe C (art. 33);
 n.t. : 31A, 32, 32A-32B, 33
 192. n.t. : 347/2 premier paragraphe, 347/3, 354/3;
 n. : 347/2j-k
+
+18.12.1992 01.01.1993
+14.01.1993 13.03.1993
+11.03.1993 01.07.1993
+29.04.1993 01.01.1994
+24.06.1993 01.01.1994
+24.06.1993 01.01.1994
+16.09.1993 01.01.1994
+
 193. n. : 457/d; n.t. : 87/2, 91A, 457/b-c
 194. n.t. : 50/1b
 195. n. : 347/2l;
@@ -2867,21 +2876,19 @@ a. : 134/3, 451
 223. n.t. : 289
 224. n.t. : 76/1
 225. n.t. :76/5, 86A/1, 86A/4, 310/3a, 317/4 318C, titre VI de la 3 e partie, 372/2, 409;
+
+16.12.1994 01.01.1995
+14.12.1995 01.01.1996
+01.03.1996 01.01.1997
+
 a. : 86A/5, 261/4, 265/2, 350, 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A, 371, 371A, 371B
 226. n.t. : 303/2, 310C, 315, 316, 430/2, 437A/2;
 a. : 219/2
 227. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
+228. n.t. : 411, 425/1 phr. 1, 432, 433A/1, 433A/2, 433A/3;
+a. : 425/2, 437
+229. n.t. : 293/B phr. 1, 295/2
 
-02.10.1992 01.01.1993
-15.10.1992 01.01.1993
-15.10.1992 01.01.1994
-18.12.1992 01.01.1993
-14.01.1993 13.03.1993
-11.03.1993 01.07.1993
-29.04.1993 01.01.1994
-24.06.1993 01.01.1994
-24.06.1993 01.01.1994
-16.09.1993 01.01.1994
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
 
@@ -2896,9 +2903,7 @@ a. : 219/2
 23.09.1994 01.01.1995
 
 18.11.1994 04.03.1995
-16.12.1994 01.01.1995
-14.12.1995 01.01.1996
-01.03.1996 01.01.1997
+
 01.03.1996 01.01.1997
 29.05.1997 01.01.1998
 18.12.1997 07.02.1998
@@ -2935,3 +2940,5 @@ a. : 219/2
 26.06.2008 01.01.2009
 18.09.2008 01.01.2009
 11.11.2008 11.11.2008
+08.02.2009 01.04.2009
+27.09.2009 01.01.2009
