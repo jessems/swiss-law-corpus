@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136"
 title: "Verordnung vom 22. Mai 1996 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes auf Dritte (ZDUeV)"
 short: "ZDUeV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20070101-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Zivildienstes auf Dritte
 824.091
 
 (ZDUeV)
-vom 22. Mai 1996 (Stand am 5. Dezember 2006)
+vom 22. Mai 1996 (Stand am 1. April 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 79 des Zivildienstgesetzes vom 6. Oktober 19951 (ZDG),
@@ -41,14 +41,14 @@ Vollzugsaufgaben, die nicht übertragbar sind
 Die Vollzugsstelle darf folgende Aufgaben nicht übertragen:
 a.
 
-...2
+…2
 
 b.
 
 Verfügungen betreffend Befreiung vom sowie Entlassung und Ausschluss
 aus dem Zivildienst (Art. 11–13 ZDG);
 
-c.–d. ... 3
+c.–d. …3
 e.4 Entscheide über die Durchführung von Einführungskursen der Vollzugsstelle, von einsatzspezifischen Ausbildungskursen sowie über die Verbindlichkeit von Lehrplänen;
 f.
 
@@ -87,7 +87,8 @@ ihren Sitz in der Schweiz haben;
 
 b.
 
-in fachlicher und organisatorischer Hinsicht einen seriösen Vollzug des Zivildienstes gewährleisten;
+in fachlicher und organisatorischer Hinsicht einen seriösen Vollzug des
+Zivildienstes gewährleisten;
 
 c.
 
@@ -102,7 +103,7 @@ e.
 den Nachweis erbringen, dass sie eine Haftpflichtversicherung abgeschlossen haben, die ihre gesetzliche Haftpflicht aufgrund der ihnen übertragenen
 Aufgaben angemessen abdeckt.
 
-2 ... 5
+2 …5
 
 Art. 5
 
@@ -117,7 +118,7 @@ einer festen, in der Regel mehrjährigen Laufzeit ab.
 
 besondere Art und Umfang der auf die Vollzugsbeauftragten übertragenen Aufgaben
 sowie das Kontroll- und Berichtswesen.
-3 ... 6
+3 …6
 
 Art. 6
 
@@ -129,7 +130,7 @@ beauftragten Jahresverträge ab.
 2 Der Jahresvertrag enthält insbesondere die detaillierte Umschreibung der von den
 
 Vollzugsbeauftragten zu erbringenden Leistungen sowie die Entschädigungsregelung.
-3 ... 7
+3 …7
 4 Beträgt die Laufzeit des vertraglichen Verhältnisses nur ein Jahr oder weniger, so
 
 schliesst die Vollzugsstelle mit den Vollzugsbeauftragten anstelle eines Rahmenund eines Jahresvertrags einen einzigen Vertrag ab.
@@ -159,7 +160,7 @@ Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4855).
 
 19688.
 3 Die Vollzugsstelle erhält eine Kopie jeder Verfügung.
-4 ...9
+4 …9
 
 Art. 8
 
@@ -176,9 +177,9 @@ Art. 9
 
 Entschädigung der Vollzugsbeauftragten
 
-1 Die Vollzugsstelle entschädigt die Vollzugsbeauftragten für die Erfüllung ihrer
+1 Die Vollzugsstelle entschädigt die Vollzugsbeauftragten mit Pauschalbeträgen oder
 
-vertraglichen Verpflichtungen mit Pauschalbeträgen.
+sie entlöhnt sie nach Massgabe der geleisteten Arbeit (Akkordlohn).10
 2 Sie stellt den Vollzugsbeauftragten kostenlos die zivildienstspezifischen Vollzugs-
 
 instrumente und Vollzugsmittel zur Verfügung, die sie selbst verwendet.
@@ -196,16 +197,11 @@ Haftung
 
 1 Auf Schäden, welche die Vollzugsbeauftragten sowie ihre Organe und Angestell-
 
-ten in Ausübung ihrer amtlichen Tätigkeit verursachen, ist das Verantwortlichkeitsgesetz vom 14. März 195810 anwendbar.
+ten in Ausübung ihrer amtlichen Tätigkeit verursachen, ist das Verantwortlichkeitsgesetz vom 14. März 195811 anwendbar.
 2 Geschädigte melden ihre Ansprüche der Vollzugsstelle zuhanden des Eidgenössi-
 
 schen Finanzdepartementes.
-Art. 12
 
-Schlichtung von Differenzen
-
-Das Eidgenössische Volkswirtschaftsdepartement entscheidet Differenzen zwischen
-den Vertragsparteien auf Antrag einer Partei mittels Verfügung. ...11
 8
 9
 
@@ -216,20 +212,31 @@ SR 172.021
 Aufgehoben durch Ziff. II 89 der V vom 8. Nov. 2006 über die Anpassung von
 Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1117).
 SR 170.32
-Zweiter Satz aufgehoben durch Ziff. II 89 der V vom 8. Nov. 2006 über die Anpassung
-von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung
-seit 1. Jan. 2007 (AS 2006 4705).
 
 3
 
 824.091
-Art. 13
+Art. 12
 
 Arbeitsleistung im öffentlichen Interesse
+
+Schlichtung von Differenzen
+
+Das Eidgenössische Volkswirtschaftsdepartement entscheidet Differenzen zwischen
+den Vertragsparteien auf Antrag einer Partei mittels Verfügung. …12
+Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 1996 in Kraft.
 
+12
+
 4
+
+Zweiter Satz aufgehoben durch Ziff. II 89 der V vom 8. Nov. 2006 über die Anpassung
+von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung
+seit 1. Jan. 2007 (AS 2006 4705).
