@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "fr"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/29595/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/29597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
 format: "pdf"
 ---
@@ -29,18 +29,14 @@ Art. 1
 Animaux assurés auprès de Sanima
 Les primes d’élimination dues par les détenteurs d’animaux assurés
 obligatoirement auprès de Sanima sont fixées comme il suit :
-a) Espèce bovine
 Fr./animal
-– animaux d’élevage et de rente jusqu’à 4 mois
+a) Espèce bovine
+– animaux jusqu’à 4 mois
 2.–
-– animaux d’élevage et de rente de 4 mois à 2 ans
+– animaux de 4 mois à 2 ans
 3.–
-– animaux d’élevage et de rente de 2 ans et plus
+– animaux de 2 ans et plus
 4.60
-– veaux à l’engrais
-3.30
-– gros bétail à l’engrais
-3.–
 b) Espèce chevaline
 – tous les animaux
 4.50
@@ -51,12 +47,15 @@ c) Espèce porcine
 1.–
 – autres porcs
 1.–
+d) Espèces caprine et ovine
+– tous les animaux
+1.–
 1
 
 Elimination des déchets animaux, primes et taxes – O
 
-d) Espèces caprine et ovine
-– tous les animaux
+914.10.66
+
 e) Volaille
 – dindes de tout âge
 – poulettes, jeunes coqs et poussins
@@ -67,9 +66,6 @@ e) Volaille
 • race standard
 • race à croissance lente
 
-914.10.66
-
-1.–
 –.06
 –.015
 –.03
@@ -89,11 +85,14 @@ déchets animaux livrés aux centres collecteurs.
 Fr./kg
 2 La taxe d’élimination s’élève à
 
+Art. 3
+
 –.60
 
-Art. 3
 Déchets d’abattage
+
 1 La taxe d’élimination des déchets d’abattage et des os (également ceux
+
 qui proviennent d’abattages d’urgence) est calculée sur la base du poids
 effectif livré aux centres collecteurs.
 Fr./kg
@@ -107,19 +106,21 @@ Aucune taxe d’élimination n’est due pour les cadavres par les détenteurs
 de chiens ou d’autres petits animaux de compagnie ni pour les animaux
 sauvages indigènes.
 Art. 5
+
 Déchets animaux provenant d’un autre canton
+
 1 Pour tous les déchets provenant d’un autre canton, la taxe d’élimination
+
 est calculée sur la base du poids effectif livré aux centres collecteurs.
+Fr./kg
+2 La taxe d’élimination s’élève à
+
+–.80
 2
 
 Elimination des déchets animaux, primes et taxes – O
 
 914.10.66
-Fr./kg
-
-2 La taxe d’élimination s’élève à
-
-–.80
 
 Art. 6
 Abrogation
