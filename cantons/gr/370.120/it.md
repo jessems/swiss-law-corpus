@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.120"
 title: "Verordnung über die Kosten in Verwaltungsverfahren"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51094/it"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51102/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9676"
 format: "pdf"
 ---
@@ -61,8 +61,8 @@ a)
 b)
 c)
 
-per procedure dinanzi ad uffici e unità organizzative
-equivalenti a
+per procedure dinanzi ad uffici e unità
+organizzative equivalenti a
 
 fr. 50.– fino a 2 500.–
 
@@ -72,9 +72,7 @@ organizzative equivalenti a
 fr. 100.– fino a 5 000.–
 
 per procedure dinanzi al Governo e ad autorità
-assoggettate alla vigilanza del Gran Consiglio a
-
-fr. 100.– fino a 7 500.–
+assoggettate alla vigilanza del Gran Consiglio a fr. 100.– fino a 7 500.–
 
 3 In caso di ricorsi amministrativi e di vigilanza la tassa di Stato ammonta:
 
@@ -88,8 +86,7 @@ b)
 
 per procedure dinanzi al Governo a
 
-fr. 300.– fino a
-10 000.–
+fr. 300.– fino a 10 000.–
 
 4 Per i ricorsi di pianificazione secondo il diritto cantonale sulla pianificazione territoriale la tassa di Stato varia tra 300 e
 
@@ -222,7 +219,6 @@ Calcolo
 
 riscossa una tassa di cancelleria massima di 150 franchi.
 2 In una procedura pendente la visione degli atti presso l'autorità è di regola gratuita.
-
 3 Per la produzione di fotocopie viene fatturato un franco per fotocopia. Se gli atti procedurali esistono solo in forma
 
 elettronica, la stampa dei documenti è gratuita.
@@ -306,9 +302,10 @@ Calcolo
 
 Esse comprendono le spese necessarie della parte autorizzata provocate dalla procedura e le spese di quest'ultima per
 la rappresentanza professionale.
-2 L'indennità per la rappresentanza professionale si conforma all'onorario raccomandato dalla Federazione grigionese
+2
 
-degli avvocati. Non vengono concessi supplementi.
+5 L'indennità per la rappresentanza professionale si conforma alla legislazione sugli avvocati.
+
 3 Se non viene inoltrata una nota d'onorario che permette una verifica globale delle spese, l'indennità viene stabilita
 
 d'ufficio.
@@ -324,15 +321,16 @@ Abrogazione di atti normativi
 
 a)
 
-Tariffa del Tribunale amministrativo del 25 agosto 1980 5 ;
+Tariffa del Tribunale amministrativo del 25 agosto 1980 6 ;
 
 b)
 
-Ordinanza concernente le spese di procedura nelle pratiche amministrative e costituzionali del 18 ottobre 1982 6 .
+Ordinanza concernente le spese di procedura nelle pratiche amministrative e costituzionali del 18 ottobre 1982 7 .
 
 2 Se atti normativi vigenti rinviano a disposizioni che vengono sostituite dalla presente ordinanza, vengono applicate le
 
 prescrizioni corrispondenti della presente ordinanza.
+
 Art.
 
 18
@@ -343,7 +341,13 @@ I seguenti atti normativi sono modificati come segue:
 1.
 
 Ordinanza sul notariato del 26 aprile 2005 (CSC 210.350)
-Art. 21a Tasse per atti d'ufficio e decisioni
+
+Art.
+
+21a
+
+Tasse per atti d'ufficio e decisioni
+
 1 Per quanto la presente ordinanza non contenga una regolamentazione delle tasse, le spese di procedura per atti
 
 ufficiali e decisioni della Commissione notarile si conformano alle disposizioni generali vigenti per le autorità
@@ -353,7 +357,11 @@ amministrative cantonali.
 2.
 
 Ordinanza sugli avvocati del 20 giugno 2006 (CSC 310.200)
-Art. 9 cpv. 3
+
+Art.
+
+9 cpv. 3
+
 3 Le spese di procedura per altri atti ufficiali e decisioni della Commissione di vigilanza si conformano alle disposizioni
 
 generali vigenti per le autorità amministrative cantonali. L'importo massimo delle tasse si conforma alla legge sugli
@@ -361,7 +369,10 @@ avvocati.
 3.
 
 Tariffa delle procedure giudiziarie civili del 9 dicembre 1985 (CSC 320.075)
-Art. 8 cpv. 1
+
+Art.
+
+8 cpv. 1
 
 1 Le tasse di scrittura per ogni pagina iniziata ammontano
 
@@ -371,10 +382,9 @@ b)
 
 4.
 
-per la compilazione di decisioni, per il verbale
-del trattamento, per disposizioni, nonché per la
-corrispondenza relativa al processo e le
-citazioni a
+per la compilazione di decisioni, per il verbale del
+trattamento, per disposizioni, nonché per la
+corrispondenza relativa al processo e le citazioni a
 
 fr. 16.–
 
@@ -384,24 +394,31 @@ procedura a
 fr. 1.–
 
 Ordinanza sulle tasse in campo sanitario del 1° dicembre 1998 (CSC 500.100)
-Art. 17 cpv. 1
-1 Le spese di procedura per le autorizzazioni non esplicitamente elencate negli articoli da 1 a 12, per decisioni, controlli
 
-e altre mansioni quali la revoca di un'autorizzazione e ammonimenti si conformano alla legislazione sulla giustizia
+Art.
+
+17 cpv. 1
+
+1 Le spese di procedura per le autorizzazioni non esplicitamente elencate negli articoli da 1 a 12, per decisioni, controlli e
+
+altre mansioni quali la revoca di un'autorizzazione e ammonimenti si conformano alla legislazione sulla giustizia
 amministrativa.
 5.
 
 Ordinanza relativa alla legge sulla gestione finanziaria del 14 dicembre 2004 (CSC 710.110)
-Art. 39
-Per operazioni di scarso dispendio non vengono riscosse tasse.
 
+Art.
+
+39
+
+Per operazioni di scarso dispendio non vengono riscosse tasse.
 Art.
 
 19
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore 7 contemporaneamente alla legge sulla giustizia amministrativa del 31 agosto
+La presente ordinanza entra in vigore 8 contemporaneamente alla legge sulla giustizia amministrativa del 31 agosto
 2006.
 Note finali
 1
@@ -422,12 +439,16 @@ CSC 370.100
 
 5
 
-AGS 1980, 693 e AGS 1997, 4023; CSC 173.310
+Testo giusta art. 8 n. 3 dell'ordinanza sull'onorario degli avvocati; CSC 310.250; entrata in vigore il 1° aprile 2009
 
 6
 
-AGS 1982, 1029; AGS 1989, 2186 e AGS 1997; CSC 370.600
+AGS 1980, 693 e AGS 1997, 4023; CSC 173.310
 
 7
+
+AGS 1982, 1029; AGS 1989, 2186 e AGS 1997; CSC 370.600
+
+8
 
 1° gennaio 2007

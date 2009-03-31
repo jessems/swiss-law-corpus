@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.120"
 title: "Verordnung über die Kosten in Verwaltungsverfahren"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51094/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9676"
 format: "pdf"
 ---
@@ -66,13 +66,13 @@ Organisationseinheiten
 
 Fr. 50.– bis 2 500.–
 
-für Verfahren vor Departementen und
-gleichgestellten Organisationseinheiten
+für Verfahren vor Departementen und gleichgestellten
+Organisationseinheiten
 
 Fr. 100.– bis 5 000.–
 
-für Verfahren vor der Regierung und vom
-Grossen Rat beaufsichtigten Behörden
+für Verfahren vor der Regierung und vom Grossen Rat
+beaufsichtigten Behörden
 
 Fr. 100.– bis 7 500.–
 
@@ -302,9 +302,10 @@ Bemessung
 
 durch das Verfahren verursachten notwendigen Auslagen der berechtigten Partei und deren Kosten für die
 berufsmässige Vertretung.
-2 Die Entschädigung für die berufsmässige Vertretung richtet sich nach dem vom Bündnerischen Anwaltsverband
+2
 
-empfohlenen Honoraransatz. Zuschläge werden keine gewährt.
+5 Die Entschädigung für die berufsmässige Vertretung richtet sich nach der Anwaltsgesetzgebung.
+
 3 Wird keine Honorarnote eingereicht, die eine umfassende Überprüfung der Aufwendungen erlaubt, wird die
 
 Entschädigung nach Ermessen festgesetzt.
@@ -320,11 +321,11 @@ Aufhebung von Erlassen
 
 a)
 
-Gebührenverordnung für das Verwaltungsgericht vom 25. August 1980 5 ;
+Gebührenverordnung für das Verwaltungsgericht vom 25. August 1980 6 ;
 
 b)
 
-Verordnung über Verfahrenskosten in Verwaltungs- und Verfassungssachen vom 18. Oktober 1982 6 .
+Verordnung über Verfahrenskosten in Verwaltungs- und Verfassungssachen vom 18. Oktober 1982 7 .
 
 2 Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung ersetzt werden, finden die
 
@@ -377,17 +378,16 @@ Art.
 
 a)
 
+b)
+4.
+
 für die Originalausfertigung von Entscheidungen, für das
 Verhandlungsprotokoll, für Verfügungen sowie für
 Prozesskorrespondenz und Vorladungen
+
 Fr. 16.–
 
-b)
-
-für jede im Rahmen des Verfahrens hergestellte
-Fotokopie
-
-4.
+für jede im Rahmen des Verfahrens hergestellte Fotokopie
 
 Fr. 1.–
 
@@ -416,7 +416,7 @@ Art.
 
 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Verwaltungsrechtspflegegesetz vom 31. August 2006 in Kraft 7 .
+Diese Verordnung tritt zusammen mit dem Verwaltungsrechtspflegegesetz vom 31. August 2006 in Kraft 8 .
 Endnoten
 1
 
@@ -436,12 +436,16 @@ BR 370.100
 
 5
 
-AGS 1980, 693 und AGS 1997, 4023; BR 173.310
+Fassung gemäss Art. 8 Ziff. 3 Honorarverordnung; BR 310.250; am 1. April 2009 in Kraft getreten.
 
 6
 
-AGS 1982, 1029; AGS 1989, 2186 und AGS 1997, 4022; BR 370.600
+AGS 1980, 693 und AGS 1997, 4023; BR 173.310
 
 7
+
+AGS 1982, 1029; AGS 1989, 2186 und AGS 1997, 4022; BR 370.600
+
+8
 
 1. Januar 2007

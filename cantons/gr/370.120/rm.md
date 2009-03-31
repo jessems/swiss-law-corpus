@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.120"
 title: "Verordnung über die Kosten in Verwaltungsverfahren"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51094/rm"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51102/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9676"
 format: "pdf"
 ---
@@ -312,9 +312,11 @@ Calculaziun
 
 cumpiglia las expensas necessarias da la partida autorisada, las qualas èn vegnidas chaschunadas tras la procedura,
 sco er ils custs da la partida autorisada per la represchentanza professiunala.
-2 L'indemnisaziun per la represchentanza professiunala sa drizza tenor la tariffa d'onurari che vegn recumandada da la
+2
 
-federaziun grischuna d'advocatas e d'advocats. I na vegnan concedids nagins supplements.
+5 L'indemnisaziun per la represchentanza professiunala sa drizza tenor la legislaziun davart las advocatas e davart ils
+
+advocats.
 3 Sch'i na vegn betg inoltrà in quint d'onurari che permetta da controllar las expensas en moda cumplessiva, vegn
 
 l'indemnisaziun fixada tenor appreziar.
@@ -330,11 +332,11 @@ Aboliziun da relaschs
 
 a)
 
-ordinaziun davart las taxas per la dretgira administrativa dals 25 d'avust 1980 5 ;
+ordinaziun davart las taxas per la dretgira administrativa dals 25 d'avust 1980 6 ;
 
 b)
 
-ordinaziun davart ils custs da la procedura en fatgs administrativs e constituziunals dals 18 d'october 1982 6 .
+ordinaziun davart ils custs da la procedura en fatgs administrativs e constituziunals dals 18 d'october 1982 7 .
 
 2 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa ordinaziun, vegnan applitgadas las
 
@@ -349,63 +351,70 @@ Ils relaschs qua sutvart vegnan midads sco suonda:
 1.
 
 Ordinaziun davart il notariat dals 26 d'avrigl 2005 (DG 210.350)
-Art. 21a Taxas per acts uffizials e per disposiziuns
-1 Sche questa ordinaziun na cuntegna naginas regulaziuns da taxas, sa drizzan ils custs da procedura per acts
 
-uffizials e per disposiziuns da la cumissiun da notariat tenor las disposiziuns generalas che valan per las
-autoritads administrativas chantunalas.
+Art. 21a
+
+Taxas per acts uffizials e per disposiziuns
+
+1 Sche questa ordinaziun na cuntegna naginas regulaziuns da taxas, sa drizzan ils custs da procedura per acts uffizials e
+
+per disposiziuns da la cumissiun da notariat tenor las disposiziuns generalas che valan per las autoritads administrativas
+chantunalas.
 2 L'import maximal da las taxas sa drizza tenor la lescha davart il notariat.
 
 2.
 
 Ordinaziun davart las advocatas ed ils advocats dals 20 da zercladur 2006 (DG 310.200)
+
 Art. 9 al. 3
 3 Per auters acts uffizials e per autras disposiziuns da la cumissiun da surveglianza sa drizzan ils custs da procedura
 
-tenor las disposiziuns generalas che valan per las autoritads administrativas chantunalas. L'import maximal da las
-taxas sa drizza tenor la lescha davart las advocatas ed ils advocats.
+tenor las disposiziuns generalas che valan per las autoritads administrativas chantunalas. L'import maximal da las taxas
+sa drizza tenor la lescha davart las advocatas ed ils advocats.
 3.
 
 Tariffa da custs en la procedura civila dals 9 da december 1985 (DG 320.075)
+
 Art. 8 al. 1
 1 Las taxas per scrittiras importan per mintga pagina cumenzada:
 
-4.
-
 a)
-
-per l'exemplar original da decisiuns, per il
-protocol da las tractativas, per disposiziuns sco
-er per la correspundenza processuala e per
-citaziuns
-fr. 16.–
 
 b)
 
-per mintga fotocopia che vegn fatga en il rom
-da la procedura
+4.
+
+per l'exemplar original da decisiuns, per il protocol da
+las tractativas, per disposiziuns sco er per la
+correspundenza processuala e per citaziuns
+
+fr. 16.–
+
+per mintga fotocopia che vegn fatga en il rom da la
+procedura
 
 fr. 1.–
 
 Ordinaziun davart las taxas per il sectur da sanadad dal 1. da december 1998 (DG 500.100)
-Art. 17 al. 1
-1 Per las permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin 12, per disposiziuns, per controllas
 
-sco er per autras lavurs, sco retratgas da la permissiun ed admoniziuns, sa drizzan ils custs da procedura tenor la
-legislaziun davart la giurisdicziun administrativa.
+Art. 17 al. 1
+1 Per las permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin 12, per disposiziuns, per controllas sco
+
+er per autras lavurs, sco retratgas da la permissiun ed admoniziuns, sa drizzan ils custs da procedura tenor la legislaziun
+davart la giurisdicziun administrativa.
 5.
 
 Ordinaziun tar la lescha davart las finanzas dals 14 da december 2004 (DG 710.110)
+
 Art. 39
 Per incumbensas che dovran pauca lavur na vegnan incassadas naginas taxas.
-
 Art.
 
 19
 
 Entrada en vigur
 
-Questa ordinaziun entra en vigur ensemen cun la lescha davart la giurisdicziun administrativa dals 31 d'avust 2006 7 .
+Questa ordinaziun entra en vigur ensemen cun la lescha davart la giurisdicziun administrativa dals 31 d'avust 2006 8 .
 annotaziun finala
 1
 
@@ -425,12 +434,16 @@ DG 370.100
 
 5
 
-CUL 1980, 693 e CUL 1997, 4023; DG 173.310
+versiun tenor l'art. 8 cifra 3 da l'ordinaziun d'onurari, DG 310.250; entrà en vigur il 1. d'avrigl 2009
 
 6
 
-CUL 1982, 1029, CUL 1989, 2186 e CUL 1997, 4022; DG 370.600
+CUL 1980, 693 e CUL 1997, 4023; DG 173.310
 
 7
+
+CUL 1982, 1029, CUL 1989, 2186 e CUL 1997, 4022; DG 370.600
+
+8
 
 1. da schaner 2007
