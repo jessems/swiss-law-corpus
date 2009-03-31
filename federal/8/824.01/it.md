@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordinanza dell'11 settembre 1996 sul servizio civile (OSCi)"
 short: "OSCi"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20090101-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio civile
 824.01
 
 (OSCi)
-dell’11 settembre 1996 (Stato 1° gennaio 2009)
+dell’11 settembre 1996 (Stato 1° aprile 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 79 capoverso 1 della legge federale del 6 ottobre 19951
@@ -40,7 +40,7 @@ Autorità competenti
 
 cuzione del servizio civile in seno alla Segreteria generale del Dipartimento federale
 dell’economia (organo d’esecuzione).7
-2 ...8
+2 …8
 
 Art. 29
 
@@ -144,9 +144,9 @@ Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-Servizio civile – O
-
 824.01
+
+Servizio civile. O
 
 2 La persona soggetta al servizio civile non può svolgere nell’istituto d’impiego
 
@@ -245,6 +245,18 @@ dell’ordinanza del 7 dicembre 199822 sui miglioramenti strutturali (OMSt).23
 3 Le aziende agricole che eseguono progetti di cui al capoverso 2 possono essere
 
 riconosciute quali istituti d’impiego, se adempiono i requisiti seguenti:
+
+21
+22
+23
+24
+25
+26
+27
+28
+
+4
+
 a.
 
 i gestori hanno diritto ai contributi secondo l’articolo 2 OPD24 e i pagamenti
@@ -259,7 +271,9 @@ applica all’intera comunità e non ai singoli membri;
 c.
 
 il reddito imponibile dei gestori ai sensi della legge federale del 14 dicembre
-199025 sull’imposta federale diretta è inferiore a 50 000 franchi. Sono determinanti i redditi degli ultimi due anni fiscali oggetto di una tassazione definitiva passata in giudicato prima della presentazione della domanda. Se
+199025 sull’imposta federale diretta è inferiore a 50 000 franchi. Sono
+determinanti i redditi degli ultimi due anni fiscali oggetto di una tassazione
+definitiva passata in giudicato prima della presentazione della domanda. Se
 risalgono a più di quattro anni, occorre basarsi sulla tassazione provvisoria.
 Quando quest’ultima è passata in giudicato, si procede alla verifica del riconoscimento quale istituto d’impiego;
 
@@ -280,25 +294,6 @@ d’estivazione sono riconosciute secondo l’articolo 29a OTerm e i gestori
 ricevono contributi d’estivazione secondo l’ordinanza del 29 marzo 200027
 sui contributi d’estivazione.28
 
-Art. 7
-
-Collaborazione nella produzione agricola
-(art. 4 cpv. 2 LSC)
-
-1 Nel quadro dei progetti destinati a migliorare l’infrastruttura è ammessa la collabo-
-
-razione nella produzione agricola da parte delle persone che prestano servizio civile.
-21
-22
-23
-24
-25
-26
-27
-28
-
-4
-
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 RS 913.1
 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
@@ -306,21 +301,61 @@ Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 200
 RS 910.13
 RS 642.11
 RS 910.91
-RS 910.133
+[RU 2000 1105, 2002 1140, 2005 2695 n. II 17. RU 2007 6139 art. 29]. Vedi ora l’O del
+14 nov. 2007 (RS 910.133).
 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
 
-Servizio civile – O
-
 824.01
 
-2 Nel quadro dei progetti destinati a sostenere prestazioni ecologiche e dei progetti di
+Servizio civile. O
 
-sostegno all’economia forestale, tale collaborazione è ammessa solo a titolo eccezionale, in particolare per ovviare a un sovraccarico temporaneo di lavoro a cui deve far
-fronte l’azienda agricola o in occasione di un’interruzione temporanea dei lavori
-sulle superfici di compensazione ecologica o nella foresta, dovuta a fattori metereologici.29
+Art. 729
 
-Sezione 3:30 Programmi prioritari, impieghi speciali, aiuto in caso di
+Collaborazione nella produzione agricola e dell’economia forestale
+(art. 4 cpv. 2 e 2bis LSC)
+
+1 Nella produzione agricola la collaborazione da parte delle persone che prestano
+
+servizio civile è ammessa:
+a.
+
+nel quadro dei progetti destinati a migliorare l’infrastruttura;
+
+b.
+
+nel quadro dei progetti destinati a sostenere prestazioni ecologiche e dei progetti di sostegno all’economia forestale:
+1. se le persone che prestano servizio civile sono state convocate d’ufficio
+secondo l’articolo 31a capoverso 4;
+2. per ovviare a un sovraccarico temporaneo di lavoro a cui deve far fronte
+l’azienda agricola o durante un’interruzione dei lavori sulle superfici di
+compensazione ecologica o nella foresta, dovuta a fattori meteorologici.
+
+2 Nella produzione nell’ambito dell’economia forestale è ammessa la collaborazione
+
+da parte delle persone che prestano servizio civile che sono state convocate d’ufficio
+secondo l’articolo 31a capoverso 4.
+Art. 7a30
+
+Attività pericolose nell’agricoltura e nell’economia forestale
+(art. 4 cpv. 2 e 2bis LSC)
+
+1 In
+
+caso di impieghi nell’agricoltura e nell’economia forestale, le persone che
+prestano servizio civile possono guidare veicoli nonché utilizzare installazioni e
+apparecchi pericolosi se sono state istruite in precedenza a tale scopo e se indossano
+l’equipaggiamento di protezione richiesto.
+
+2 In particolare esse non possono essere impiegate, senza una formazione professio-
+
+nale, in lavori di esbosco nonché in lavori di abbattimento e di depezzatura effettuati
+con una motosega.
+3 All’inizio del periodo d’impiego, l’istituto d’impiego controlla le capacità della
+
+persona che presta servizio civile e sorveglia le sue attività nella fase d’introduzione.
+
+Sezione 3:31 Programmi prioritari, impieghi speciali, aiuto in caso di
 catastrofe e di situazioni d’emergenza
 Art. 8
 
@@ -331,6 +366,22 @@ L’organo d’esecuzione determina, secondo i criteri seguenti, in quali ambiti
 essere concentrati gli effetti degli impieghi del servizio civile e in quali tematiche,
 categorie di istituti d’impiego e mansionari le persone soggette al servizio civile
 devono essere anzitutto attive:
+29
+30
+31
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+Introdotto dal n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+5
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 a.
 
 gli organi federali specializzati e le associazioni professionali confermano la
@@ -368,19 +419,6 @@ al servizio civile.
 
 grammi prioritari sotto il profilo del contenuto se nei programmi prioritari non vi
 sono sufficienti possibilità d’impiego.
-
-29
-30
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-5
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 Art. 8b
 
 Impieghi speciali
@@ -398,6 +436,9 @@ al sostegno di manifestazioni importanti per la Confederazione e ai lavori di ri
 4 L’organo d’esecuzione può convocare a impieghi speciali, in particolare, le perso-
 
 ne soggette al servizio civile:
+
+6
+
 a.
 
 che rischiano di non poter adempiere il loro obbligo di prestare servizio civile prima del raggiungimento del limite d’età;
@@ -410,6 +451,10 @@ c.
 
 il cui periodo d’impiego di lunga durata è di durata pari o inferiore a quella
 dell’impiego speciale.
+
+824.01
+
+Servizio civile. O
 
 Art. 8c
 
@@ -442,16 +487,9 @@ L’organo d’esecuzione quale istituto d’impiego
 
 1 L’organo
 
-d’impiego:
-
-6
-
 d’esecuzione può assumere i diritti e gli obblighi di un istituto
 
-Servizio civile – O
-
-824.01
-
+d’impiego:
 a.
 
 in caso di impieghi speciali urgenti o se non vi è alcun ente atto ad assumere
@@ -463,7 +501,7 @@ in caso di impieghi per l’aiuto in caso di catastrofe e di situazioni
 d’emergenza che durano al massimo 33 giorni e che non possono essere
 effettuati in un istituto d’impiego riconosciuto;
 
-c.31 in caso di impieghi ordinati d’ufficio secondo l’articolo 31a capoverso 4,
+c.32 in caso di impieghi ordinati d’ufficio secondo l’articolo 31a capoverso 4,
 effettuati nell’ambito di un programma prioritario.
 2 L’organo d’esecuzione può delegare l’esercizio del diritto di impartire istruzioni e
 
@@ -479,6 +517,17 @@ spese supplementari causate dagli impieghi.
 2 L’organo d’esecuzione può rinunciare a fatturare le spese parzialmente o intera-
 
 mente. Esso considera:
+
+32
+
+Introdotta dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+
+7
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 a.
 
 gli introiti dei beneficiari in relazione con la manifestazione (in particolare i
@@ -504,7 +553,7 @@ e.
 le prestazioni dei beneficiari nei confronti di chi presta servizio civile.
 
 Sezione 4: Incidenza sul mercato del lavoro
-Art. 932
+Art. 933
 (art. 6 LSC)
 1 L’organo d’esecuzione determina nella decisione di riconoscimento il numero mas-
 
@@ -512,19 +561,7 @@ simo delle persone che prestano servizio civile ammesse a essere occupate simult
 massimi stabiliti nell’Appendice 1.
 2 L’organo d’esecuzione non applica l’Appendice 1 quando l’istituto d’impiego rea-
 
-lizza un progetto concepito specialmente per l’impiego di persone che prestano ser31
-32
-
-Introdotta dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-7
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
-vizio civile, quando l’istituto d’impiego avvia la propria attività in un ambito nel
+lizza un progetto concepito specialmente per l’impiego di persone che prestano servizio civile, quando l’istituto d’impiego avvia la propria attività in un ambito nel
 quale non esistevano ancora posti di lavoro, quando precedentemente per tale attività
 impiegava solo volontari o quando i periodi d’impiego sono effettuati all’estero.
 3 L’organo d’esecuzione può derogare all’Appendice 1 nel caso dei programmi prio-
@@ -535,13 +572,25 @@ situazioni d’emergenza.
 
 ce 1, può essere superato di una persona se questa è convocata d’ufficio secondo
 l’articolo 31a capoverso 4 e se l’istituto d’impiego garantisce l’assistenza a tutte le
-persone che prestano servizio civile.33
+persone che prestano servizio civile.34
+
+33
+34
+
+8
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+
+824.01
+
+Servizio civile. O
 
 Sezione 5: Impieghi all’estero
-Art. 1034
+Art. 1035
 
 Formazione professionale o esperienza specifica
-(art. 7 cpv. 1 LSC)
+(art. 7 cpv. 1 e 19 cpv. 2 LSC)36
 
 Per periodi d’impiego all’estero, l’organo d’esecuzione convoca soltanto le persone
 soggette al servizio civile che:
@@ -560,17 +609,10 @@ Art. 11
 Esame dei progetti
 (art. 7 cpv. 3 LSC)
 
-1 L’organo
-
-d’esecuzione sottopone i progetti d’impiego all’estero all’esame di
+1 L’organo d’esecuzione sottopone i progetti d’impiego all’estero all’esame di
 organi ufficiali svizzeri competenti nella materia di cui si tratta e, ove occorra, di
 ulteriori istituzioni specializzate.
 2 Tali organi e istituzioni devono in particolare riferire se:
-
-33
-34
-
-8
 
 a.
 
@@ -590,14 +632,7 @@ d.
 
 esistono sul posto possibilità di controllare gli impieghi.
 
-Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
 Art. 12
-
-824.01
 
 Obblighi particolari dell’istituto d’impiego
 (art. 7 cpv. 3 e art. 39 LSC)
@@ -608,14 +643,31 @@ procura i documenti di viaggio necessari all’impiego all’estero.
 2 L’istituto d’impiego prende a proprio carico le spese di viaggio e di trasporto dei
 
 bagagli a partire dalla frontiera svizzera, anche se il viaggio di andata o di ritorno ha
-luogo all’infuori del periodo d’impiego.35
+luogo all’infuori del periodo d’impiego.37
 3 L’organo d’esecuzione può obbligare l’istituto d’impiego a elaborare un disposi-
 
-tivo di sicurezza e a concordarlo con esso.36
+tivo di sicurezza e a concordarlo con esso.38
+35
+36
+37
+38
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+9
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 4 L’istituto d’impiego informa senza indugio l’organo d’esecuzione sull’aggrava-
 
-mento della situazione in materia di sicurezza e sull’infortunio, la malattia e l’evacuazione di chi presta servizio civile.37
-Art. 1338
+mento della situazione in materia di sicurezza e sull’infortunio, la malattia e l’evacuazione di chi presta servizio civile.39
+Art. 1340
 
 Fine del periodo d’impiego all’estero
 (art. 7 cpv. 3 LSC)
@@ -632,8 +684,8 @@ L’organo d’esecuzione computa i periodi d’impiego effettuati all’estero 
 del servizio civile ordinario nello stesso modo con cui computa i periodi d’impiego
 effettuati in Svizzera.
 
-Capitolo 3: Prolungamento e fine del servizio civile39
-Art. 1540
+Capitolo 3: Prolungamento e fine del servizio civile41
+Art. 1542
 
 Prolungamento del servizio civile e licenziamento posticipato
 (art. 8 cpv. 2 e 11 cpv. 2bis LSC)
@@ -645,34 +697,13 @@ con l’organo d’esecuzione secondo l’articolo 11 capoverso 2bis LSC solo se
 2 Essa può revocare il suo consenso a effettuare un impiego all’estero, ma non il suo
 
 consenso al licenziamento posticipato dal servizio civile.
-
-35
-36
-37
-38
-39
-40
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-9
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 3 Essa può revocare in qualsiasi momento il suo consenso a effettuare giorni supple-
 
 mentari di servizio civile secondo l’articolo 8 capoverso 2 LSC.
 4 L’organo d’esecuzione licenzia dal servizio civile una persona assoggettata secon-
 
 do il capoverso 1 il più tardi alla fine dell’anno in cui ha compiuto 46 anni.
-Art. 1641
+Art. 1643
 
 Licenziamento ed esclusione
 (art. 11 e 12 LSC)
@@ -681,19 +712,39 @@ Licenziamento ed esclusione
 
 assoggettate e la loro esclusione dal servizio.
 2 Il licenziamento e l’esclusione permanente sono definitivi.
+
+39
+40
+41
+42
+43
+
+10
+
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
+
 3 Le persone soggette al servizio civile che nel servizio militare ricoprivano il grado
 
 di sottufficiali superiori o di ufficiali subalterni sono licenziate dal servizio civile
 alla fine dell’anno in cui hanno compiuto 36 anni.
-Art. 1742
-Art. 1843
+Art. 1744
+Art. 1845
 
 Incapacità al lavoro
 (art. 11 cpv. 3 lett. a e 33 LSC)
 
 1 L’organo d’esecuzione può far esaminare la persona soggetta al servizio civile da
 
-un medico di propria fiducia allo scopo di valutare la sua capacità al lavoro.
+un medico di propria fiducia allo scopo di valutare la sua capacità al lavoro. Il medico di fiducia può essere un medico dell’ufficio competente del Servizio sanitario
+dell’esercito.46
 2 Il medico di fiducia comunica all’organo d’esecuzione il grado di incapacità al
 
 lavoro della persona soggetta al servizio civile e le misure che ritiene necessarie.
@@ -706,22 +757,7 @@ invalidità di almeno il 70 per cento. In questi casi, l’organo d’esecuzione
 na soggetta al servizio civile che soffre di una malattia grave con decorso evolutivo
 o con manifestazioni periodiche che comportano ripetutamente periodi di incapacità
 al lavoro. Esso consulta un medico di fiducia.
-
-41
-42
-43
-
-10
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
 Art. 19
-
-824.01
 
 Reincorporazione nell’esercito
 (art. 11 cpv. 3 lett. b e art. 18 LSC, art. 81 cpv. 3 CPM)
@@ -738,26 +774,49 @@ ove la decisione di ammissione al servizio civile sia stata revocata.
 
 2 La domanda di reincorporazione deve essere presentata all’organo d’esecuzione.
 
-Alla domanda va allegato il libretto di servizio.44
+Alla domanda va allegato il libretto di servizio.47
 3 L’organo d’esecuzione trasmette gli atti pertinenti allo Stato maggiore di condotta
 
-dell’esercito. Quest’ultimo decide sulla reincorporazione nell’esercito.45
+dell’esercito. Quest’ultimo decide sulla reincorporazione nell’esercito.48
 4 Lo Stato maggiore di condotta comunica la propria decisione all’organo d’esecu-
 
-zione.46
+zione.49
+
+44
+45
+46
+47
+48
+49
+
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+11
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 5 L’organo d’esecuzione trasmette gli atti pertinenti all’Ufficio dell’uditore in capo
 
 dell’esercito se la domanda di reincorporazione è presentata da una persona astretta
-a una prestazione di lavoro di pubblico interesse ed esclusa dall’esercito.47
+a una prestazione di lavoro di pubblico interesse ed esclusa dall’esercito.50
 
 Capitolo 4: Esonero dal servizio
-Art. 2048
+Art. 2051
 
 Diritto applicabile
 (art. 13 LSC)
 
 L’organo d’esecuzione applica gli articoli 73 a 79 dell’ordinanza del 19 novembre
-200349 concernente l’obbligo di prestare servizio militare (OOPSM), con le eccezioni seguenti:
+200352 concernente l’obbligo di prestare servizio militare (OOPSM), con le eccezioni seguenti:
 a.
 
 le competenze dello Stato maggiore di condotta dell’esercito (art. 73–75
@@ -775,33 +834,9 @@ Art. 21
 Esonero dal servizio dopo l’adempimento della scuola reclute
 (art. 13 LSC)
 
-Le persone menzionate nell’articolo 18 capoverso 1 lettere c a i della LM sono esonerate dal servizio civile dopo aver prestato servizio civile per una durata corrispon-
-
-44
-45
-46
-47
-48
-49
-
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-RS 512.21
-
-11
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
-dente a 1,5 volte la durata della scuola reclute che avrebbero dovuto adempiere. È
+Le persone menzionate nell’articolo 18 capoverso 1 lettere c a i della LM sono esonerate dal servizio civile dopo aver prestato servizio civile per una durata corrispondente a 1,5 volte la durata della scuola reclute che avrebbero dovuto adempiere. È
 preso in considerazione l’adempimento parziale della scuola reclute.
-Art. 2250
+Art. 2253
 
 Prestazione del servizio civile al termine dell’esonero
 (art. 13 LSC)
@@ -813,11 +848,162 @@ rata deve ancora prestare è ridotto di un decimo per ogni anno d’esonero.
 
 dente.
 
-Capitolo 5:51 ...
-Art. 23 a 28
+50
+51
+52
+53
+
+12
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+RS 512.21
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
+
+Capitolo 5:54 Ammissione al servizio civile
+Art. 23
+
+Presentazione di una domanda
+(art. 16a cpv. 2 e 16b cpv. 3 LSC)
+
+1 La domanda di ammissione al servizio civile deve essere presentata utilizzando il
+
+modulo ufficiale.
+2 Nella domanda occorre indicare il cognome, il nome, l’indirizzo completo, la data
+
+di nascita e il numero di assicurato AVS e apporre il luogo, la data e la firma. Alla
+domanda va allegata una fotocopia della carta d’identità o del passaporto.
+3 L’organo d’esecuzione può mettere a disposizione per via elettronica i moduli di
+
+domanda e le maschere di immissione.
+4 Le domande possono essere presentate per via elettronica. La presentazione elet-
+
+tronica deve essere confermata da una firma originale. Il momento della consegna di
+questa conferma presso un ufficio postale è considerato il momento della presentazione della domanda.
+Art. 24
+
+Effetto della presentazione di una domanda
+(art. 17 cpv. 1 e 2 LSC)
+
+1 Chi presenta una domanda di ammissione al servizio civile è prosciolto dal tiro
+
+obbligatorio fintanto che sulla domanda non sia stata presa una decisione passata in
+giudicato.
+2 Le seguenti persone che presentano una domanda di ammissione al servizio civile
+
+prima dell’entrata in servizio non sono più tenute a entrare in servizio:
+a.
+
+gli Svizzeri all’estero convocati a prestare servizio attivo;
+
+b.
+
+le persone la cui domanda di prestare servizio militare non armato è stata
+respinta mediante una decisione passata in giudicato meno di tre mesi prima
+del successivo servizio militare.
+
+Art. 25
+
+Domande di persone che rifiutano il reclutamento
+(art. 17 cpv. 1bis LSC)
+
+Se un reclutando che ha presentato una domanda di ammissione al servizio civile
+rifiuta il reclutamento, l’organo d’esecuzione presenta una domanda di apprezzamento medico da parte di una Commissione per la visita sanitaria secondo l’articolo 6 dell’ordinanza del 24 novembre 200455 concernente l’apprezzamento medico
+dell’idoneità al servizio e dell’idoneità a prestare servizio.
+
+54
+55
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+RS 511.12
+
+13
+
+824.01
+Art. 26
+
+Prestazione di lavoro di pubblico interesse
+
+Domande trattate prioritariamente
+(art. 17 cpv. 2 LSC)
+
+L’organo d’esecuzione tratta prioritariamente le domande che:
+a.
+
+sono presentate durante un servizio militare della durata di almeno quattro
+settimane;
+
+b.
+
+sono presentate da Svizzeri all’estero dopo l’entrata in servizio.
+
+Art. 27
+
+Calcolo della durata del servizio civile ordinario
+(art. 8 cpv. 1 LSC)
+
+1 Per calcolare la durata del servizio civile ordinario, l’organo d’esecuzione riprende
+
+i dati del sistema di gestione del personale dell’esercito relativi alla durata complessiva dei servizi d’istruzione non ancora prestati ai sensi della legislazione militare.
+2 L’organo d’esecuzione non tiene conto dell’aumento del numero dei giorni di
+
+servizio militare da compiere in seguito alla scelta del modello di servizio in ferma
+continuata.
+3 Esso tiene conto delle modifiche della durata complessiva dei servizi d’istruzione
+
+previsti dalla legislazione militare.
+4 Per le persone che in precedenza sono state ufficiali specialisti, la durata comples-
+
+siva dei servizi d’istruzione non ancora prestati è moltiplicata per i fattori seguenti:
+a.
+
+meno di 160 giorni di servizio militare prestati: 1,5
+
+b.
+
+da 160 a 189 giorni di servizio militare prestati: 1,4
+
+c.
+
+da 190 a 219 giorni di servizio militare prestati: 1,3
+
+d.
+
+da 220 a 249 giorni di servizio militare prestati: 1,2
+
+e.
+
+da 250 o più giorni di servizio militare prestati: 1,1
+
+5 Per le persone che in precedenza sono state sottufficiali o ufficiali e che non hanno
+
+prestato almeno la metà del servizio pratico per l’ottenimento del loro grado, la
+durata complessiva dei servizi d’istruzione non ancora prestati è moltiplicata per 1,2.
+6
+
+A partire da cinque decimi, la durata è arrotondata al giorno intero successivo.
+
+Art. 28
+
+Decisione
+(art. 18 LSC)
+
+L’organo d’esecuzione può firmare le proprie decisioni con firme apposte da macchine.
+
+14
+
+824.01
+
+Servizio civile. O
 
 Capitolo 6: Prestazione del servizio civile
-Sezione 1:52 Nozioni
+Sezione 1:56 Nozioni
 Art. 29
 
 Impiego
@@ -849,30 +1035,21 @@ Periodo d’impiego a titolo di prova
 Il periodo d’impiego a titolo di prova serve a verificare in maniera approfondita
 l’attitudine di una persona soggetta al servizio civile per un impiego determinato.
 
-50
-51
-52
-
-12
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogato dal n. 2 dell’all. all’O del 5 dic. 2003 sulla procedura d’ammissione al servizio
-civile (RS 824.016).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
-824.01
-
 Sezione 2: Preparazione degli impieghi
-Art. 3053
-Art. 3154
+Art. 3057
+Art. 3158
 
 Dati sulla persona soggetta al servizio civile
-(art. 19 LSC)
+(art. 19 e 80 cpv. 1bis lett. c LSC)59
 
 L’organo d’esecuzione può procurarsi dalla persona soggetta al servizio civile dati
 supplementari concernenti in particolare:
+
+56
+57
+58
+59
+
 a.
 
 le sue attitudini e preferenze;
@@ -885,6 +1062,18 @@ c.
 
 i luoghi, gli istituti d’impiego e le date possibili;
 
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+
+15
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 d.
 
 la formazione e il perfezionamento effettuati e pianificati;
@@ -893,7 +1082,7 @@ e.
 
 la professione.
 
-Art. 31a55
+Art. 31a60
 
 Ricerca di possibilità d’impiego
 (art. 19 LSC)
@@ -901,45 +1090,20 @@ Ricerca di possibilità d’impiego
 1 La persona soggetta al servizio civile cerca gli istituti d’impiego e concorda con
 
 essi i periodi d’impiego. Sono fatti salvi gli articoli 8a capoverso 2, 8b capoverso 3 e
-8c capoverso 3.56
-2 L’organo d’esecuzione fornisce alla persona soggetta al servizio civile le informazioni di cui necessita per la ricerca e, su domanda, la assiste.57
-3 ...58
+8c capoverso 3.61
+2 L’organo d’esecuzione fornisce alla persona soggetta al servizio civile le informazioni di cui necessita per la ricerca e, su domanda, la assiste.62
+3 …63
 4 Se i risultati della ricerca non consentono di emettere una convocazione, l’organo
 
 d’esecuzione stesso determina in una convocazione dove e quando è compiuto il
 periodo d’impiego (convocazione d’ufficio). Esso tiene conto dell’attitudine della
-persona soggetta al servizio civile e degli interessi di un’esecuzione corretta. L’organo d’esecuzione può derogare all’articolo 39a se non vi sono istituti d’impiego a
-disposizione.59
+persona soggetta al servizio civile e degli interessi di un’esecuzione corretta.
+L’organo d’esecuzione può derogare all’articolo 39a se non vi sono istituti
+d’impiego a disposizione.64
 5 L’organo d’esecuzione concorda i periodi d’impiego di cui al capoverso 4 con gli
 
-istituti d’impiego previsti e concede alla persona soggetta al servizio civile la possibilità di esprimere il proprio parere.60
-
-53
-54
-55
-56
-57
-58
-59
-60
-
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-13
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
-Art. 3261
+istituti d’impiego previsti e concede alla persona soggetta al servizio civile la possibilità di esprimere il proprio parere.65
+Art. 3266
 
 Collaborazione con l’istituto d’impiego
 (art. 19 LSC)
@@ -952,12 +1116,46 @@ con la persona soggetta al servizio civile.
 d’impiego può rifiutare una persona soggetta al servizio civile non
 
 idonea.
+Art. 32a67
+
+Valutazione dell’idoneità
+(art. 19 cpv. 2 LSC)
+
+L’organo d’esecuzione basa la valutazione dell’idoneità di una persona soggetta al
+servizio civile a un periodo d’impiego in particolare sul risultato dell’accordo con
+l’istituto d’impiego e sul fatto che la persona in questione soddisfi le esigenze particolari che l’impiego le richiede conformemente al mansionario.
+
+60
+61
+62
+63
+64
+65
+66
+67
+
+16
+
+Introdotto dal n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+
+824.01
+
+Servizio civile. O
+
 Art. 33
 
 Periodi d’impiego a titolo di prova
 (art. 19 LSC)
 
-1 ...62
+1 …68
 2 L’organo
 
 d’esecuzione può autorizzare un impiego a titolo di prova di cinque
@@ -971,11 +1169,11 @@ b.
 
 il collocamento della persona soggetta al servizio civile comporti difficoltà.
 
-Art. 3463
+Art. 3469
 
 Sezione 3:
 Durata minima e successione nel tempo dei singoli impieghi
-Art. 3564
+Art. 3570
 
 Principi
 (art. 20 LSC)
@@ -984,7 +1182,7 @@ Principi
 
 modo tale da aver effettuato la totalità dei giorni di servizio civile ordinario, decisi
 secondo l’articolo 8 LSC, prima del licenziamento dal servizio civile. Rimane salvo
-l’articolo 118quater.65
+l’articolo 118quater.71
 2 L’organo d’esecuzione convoca di conseguenza la persona soggetta al servizio
 
 civile.
@@ -994,28 +1192,8 @@ che, di regola, l’impiego inizi un lunedì e finisca un venerdì.
 4 La prestazione del servizio civile a tempo parziale è esclusa. È fatto salvo l’artico-
 
 lo 53 capoverso 5.
-
-61
-62
-63
-64
-65
-
-14
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogato dal n. I dell’O del 28 set. 1998 (RU 1998 2519).
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3461).
-
-Servizio civile – O
-
-824.01
-
-Art. 3666
-Art. 3767
+Art. 3672
+Art. 3773
 
 Periodo d’impiego di lunga durata
 (art. 20 LSC)
@@ -1024,10 +1202,31 @@ Periodo d’impiego di lunga durata
 
 o supera 340 giorni compie un periodo d’impiego di lunga durata di almeno
 180 giorni.
+68
+69
+70
+71
+72
+73
+
+Abrogato dal n. I dell’O del 28 set. 1998 (RU 1998 2519).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3461).
+Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+17
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 2 La persona soggetta al servizio civile il cui servizio civile ordinario comprende
 
 meno di 340 giorni e che non ha adempiuto la scuola reclute compie un periodo
-d’impiego di lunga durata di almeno la metà dei giorni di servizio civile da prestare.68
+d’impiego di lunga durata di almeno la metà dei giorni di servizio civile da prestare.74
 3 La persona soggetta al servizio civile può compiere il periodo d’impiego di lunga
 
 durata in due parti sull’arco di due anni civili.
@@ -1038,28 +1237,28 @@ due parti.
 5 La persona soggetta al servizio civile che, nell’ambito di un periodo d’impiego di
 
 lunga durata, presta servizio per 90 o più giorni è impiegata primariamente in un
-programma prioritario, all’estero o presso l’organo d’esecuzione.69
+programma prioritario, all’estero o presso l’organo d’esecuzione.75
 6 In caso di periodi d’impiego di lunga durata nell’ambito della protezione dell’am-
 
 biente e della natura o della cura del paesaggio, l’organo d’esecuzione può autorizzare un cambiamento dell’istituto d’impiego se la durata del periodo d’impiego è
 limitata per motivi stagionali o legati al volume di lavoro.
-7 ...70
+7 …76
 
-Art. 3871
+Art. 3877
 
-Durata minima72
+Durata minima78
 (art. 20 LSC)
 
 1 La durata minima di un periodo d’impiego è di 26 giorni.
 2 I periodi d’impiego seguenti possono essere più brevi:
 
-66
-67
-68
-69
-70
-71
-72
+74
+75
+76
+77
+78
+
+18
 
 a.
 
@@ -1072,23 +1271,6 @@ periodi d’impiego a titolo di prova;
 c.
 
 impieghi per l’aiuto in caso di catastrofe e di situazioni d’emergenza;
-
-Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3461).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Abrogato dal n. I dell’O del 27 giu. 2007, con effetto dal 1° ago. 2007 (RU 2007 3461).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-
-15
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
 
 d.
 
@@ -1106,8 +1288,21 @@ g.
 
 l’ultimo periodo d’impiego.
 
-Art. 38a73
-Art. 3974
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3461).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Abrogato dal n. I dell’O del 27 giu. 2007, con effetto dal 1° ago. 2007 (RU 2007 3461).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+
+824.01
+
+Servizio civile. O
+
+Art. 38a79
+Art. 3980
 
 Inizio del primo impiego
 (art. 21 LSC)
@@ -1116,7 +1311,7 @@ La persona soggetta al servizio civile inizia il suo primo periodo d’impiego d
 scadenza del termine stabilito nell’articolo 21 LSC qualora l’organo d’esecuzione:
 a.
 
-... 75
+... 81
 
 b.
 
@@ -1126,7 +1321,7 @@ c.
 
 non possa impiegarla in un istituto d’impiego appropriato.
 
-Art. 39a76
+Art. 39a82
 
 Successione dei periodi d’impiego
 (art. 20 LSC)
@@ -1154,18 +1349,24 @@ dell’anno in cui compie 27 anni.
 3 La persona soggetta al servizio civile che ha già compiuto 26 anni nel momento in
 
 cui la sua decisione di ammissione passa in giudicato:
+
+79
+80
+81
+82
+
 a.
-
-73
-74
-75
-76
-
-16
 
 presta, durante l’anno successivo a quello in cui la decisione di ammissione
 che la concerne passa in giudicato, almeno un numero di giorni di servizio
 civile tale che, nel corso degli anni successivi, le restano in media 26 giorni
+di servizio al massimo da prestare ogni anno fino al raggiungimento del
+limite d’età ordinario previsto all’articolo 11 LSC;
+
+b.
+
+conclude il periodo d’impiego di lunga durata (art. 37) al più tardi nel corso
+dell’anno successivo a quello in cui la decisione di ammissione che la concerne è passata in giudicato.
 
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. I dell’O del
 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
@@ -1174,16 +1375,11 @@ Abrogata dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 20
 Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
 
-Servizio civile – O
+19
 
 824.01
 
-di servizio al massimo da prestare ogni anno fino al raggiungimento del
-limite d’età ordinario previsto all’articolo 11 LSC;
-b.
-
-conclude il periodo d’impiego di lunga durata (art. 37) al più tardi nel corso
-dell’anno successivo a quello in cui la decisione di ammissione che la concerne è passata in giudicato.
+Prestazione di lavoro di pubblico interesse
 
 4 La persona soggetta al servizio civile che ha compiuto 26 anni presta, nel corso
 
@@ -1191,15 +1387,16 @@ dell’anno successivo al ritorno da un congedo all’estero o successivo al ter
 dell’esonero dal servizio, almeno un numero di giorni di servizio civile tale che, nel
 corso degli anni successivi, le restano in media 26 giorni di servizio al massimo da
 prestare ogni anno fino al raggiungimento del limite d’età ordinario.
-5 Se la persona soggetta al servizio civile non coopera in misura sufficiente all’a-
+5 Se
 
-dempimento degli obblighi previsti ai capoversi 2 a 4, l’organo d’esecuzione la
+la persona soggetta al servizio civile non coopera in misura sufficiente
+all’adempimento degli obblighi previsti ai capoversi 2 a 4, l’organo d’esecuzione la
 convoca d’ufficio (art. 31a cpv. 4) a un periodo d’impiego che comprende un numero di giorni di servizio civile tale che, nel corso degli anni successivi, le restano in
 media 26 giorni di servizio al massimo da prestare ogni anno fino al raggiungimento
 del limite d’età ordinario.
 
 Sezione 4: Convocazione e tessera d’identità del servizio civile
-Art. 4077
+Art. 4083
 
 Convocazione
 (art. 22 cpv. 1 LSC)
@@ -1221,18 +1418,7 @@ ché per le visite mediche fa stato un termine di convocazione di 10 giorni.
 5 L’organo d’esecuzione non convoca la persona soggetta al servizio civile a un pe-
 
 riodo d’impiego che avrebbe luogo nei tre mesi che precedono un esame importante.
-
-77
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-17
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
-Art. 40a78
+Art. 40a84
 
 Convocazione a impieghi speciali e a impieghi per l’aiuto in caso
 di catastrofe e di situazioni d’emergenza
@@ -1244,7 +1430,22 @@ d’esecuzione può convocare la persona soggetta al servizio civile a
 impieghi speciali e a impieghi per l’aiuto in caso di catastrofe e di situazioni d’emergenza non appena la decisione concernente l’ammissione al servizio civile è passata
 in giudicato.
 
-2 ...79
+2 …85
+
+83
+84
+85
+
+20
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+
+824.01
+
+Servizio civile. O
+
 3 Il termine di convocazione è di:
 
 a.
@@ -1261,7 +1462,7 @@ impieghi di durata più lunga.
 4 L’organo d’esecuzione conferma senza indugio per lettera le convocazioni emesse
 per telefono, fax o posta elettronica.
 
-Art. 40b80
+Art. 40b86
 
 Decisione di trasferimento
 (art. 7a, 21 e 22 cpv. 3 LSC)
@@ -1289,32 +1490,29 @@ l’impiego iniziale debba essere effettuato o proseguito.
 
 sono far valere alcuna pretesa risarcitoria se l’impiego iniziale non è effettuato o
 proseguito.
-
-78
-79
-80
-
-18
-
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
-824.01
-
 7 L’organo d’esecuzione conferma senza indugio per lettera le convocazioni emesse
 per telefono, fax o posta elettronica.
 
-Art. 4181
+Art. 4187
 
 Assenza di convocazione
 (art. 22 cpv. 2 LSC)
 
 La persona soggetta al servizio civile che non abbia ancora ricevuto una convocazione 14 giorni prima dell’inizio del periodo d’impiego pianificato ne informa
 immediatamente l’organo d’esecuzione.
+
+86
+87
+
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+21
+
+824.01
 Art. 42
+
+Prestazione di lavoro di pubblico interesse
 
 Tessera d’identità del servizio civile
 (art. 22 cpv. 1 LSC)
@@ -1333,12 +1531,12 @@ Art. 43
 
 1 L’organo d’esecuzione esamina, d’ufficio o su richiesta scritta di chi presta servi-
 
-zio civile o di un istituto d’impiego, se un periodo d’impiego debba essere interrotto.82
+zio civile o di un istituto d’impiego, se un periodo d’impiego debba essere interrotto.88
 2 L’organo d’esecuzione può decidere l’interruzione di un periodo d’impiego in
 
 corso per trasferire la persona che presta servizio civile in un impiego per l’aiuto in
 caso di catastrofe e di situazioni d’emergenza, un impiego speciale o un impiego nel
-servizio di picchetto.83
+servizio di picchetto.89
 3 Nell’interrompere il periodo d’impiego, l’organo d’esecuzione decide la data in cui
 
 l’interruzione diviene effettiva. Può decidere che l’interruzione retroagisca al
@@ -1350,44 +1548,40 @@ civile, l’organo d’esecuzione le procura subito un nuovo impiego, salvo che 
 dell’interruzione di un periodo d’impiego a titolo di prova.
 4bis In caso di interruzione di un periodo d’impiego di lunga durata o di una parte di
 esso, la persona soggetta al servizio civile effettua i giorni restanti nel corso dei due
-anni civili durante i quali il periodo d’impiego di lunga durata deve essere effettuato.84
+anni civili durante i quali il periodo d’impiego di lunga durata deve essere effettuato.90
+5 La persona soggetta al servizio civile, l’istituto d’impiego e i terzi non possono far
+valere alcuna pretesa risarcitoria fondata sull’interruzione del periodo d’impiego.
 
-81
-82
-83
-84
+88
+89
+90
 
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+22
+
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-19
-
 824.01
 
-Prestazione di lavoro di pubblico interesse
-
-5 La persona soggetta al servizio civile, l’istituto d’impiego e i terzi non possono far
-valere alcuna pretesa risarcitoria fondata sull’interruzione del periodo d’impiego.
+Servizio civile. O
 
 Sezione 6: Differimento del servizio
-Art. 4485
+Art. 4491
 
 Presentazione di una domanda
 (art. 24 LSC)
 
 1 Occorre presentare una domanda di differimento del servizio se non si può adem-
 
-piere un obbligo legale o una convocazione.86
+piere un obbligo legale o una convocazione.92
 2 La persona soggetta al servizio civile e l’istituto d’impiego presentano per scritto
-
 all’organo d’esecuzione la domanda di differimento del servizio.
 3 Le domande devono essere motivate e contenere i mezzi di prova necessari come
 
 pure l’indicazione del lasso di tempo in cui il periodo d’impiego in questione
 dovrebbe avere luogo.
-Art. 4587
+Art. 4593
 
 Effetti della domanda
 (art. 24 LSC)
@@ -1402,13 +1596,13 @@ Motivi
 1 L’organo d’esecuzione può ordinare d’ufficio un differimento del servizio, in parti-
 
 colare quando:
-a.88 l’impiego previsto risulta ineffettuabile o la convocazione non può essere
+a.94 l’impiego previsto risulta ineffettuabile o la convocazione non può essere
 adempiuta;
 b.
 
 la persona soggetta al servizio civile è convocata a un impiego per l’aiuto in
 caso di catastrofe e di situazioni d’emergenza, a un impiego speciale o a un
-impiego nel servizio di picchetto.89
+impiego nel servizio di picchetto.95
 
 2 Esso
 
@@ -1417,29 +1611,14 @@ d’impiego ove sia fondata su motivi gravi.
 
 3 Esso può accogliere la domanda di differimento presentata da una persona soggetta
 
-al servizio civile, in particolare quando questa:90
-85
-86
-87
-88
-89
-90
+al servizio civile, in particolare quando questa:96
 
-20
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
-824.01
+91
+92
+93
+94
+95
+96
 
 a.
 
@@ -1449,6 +1628,22 @@ mesi successivi;
 b.
 
 segua una formazione scolastica o professionale la cui interruzione ne comporterebbe un pregiudizio eccessivo;
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+23
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
 
 c.
 
@@ -1460,10 +1655,10 @@ per ragioni di salute, non sia temporaneamente in grado di adempiere il
 periodo d’impiego previsto; l’organo d’esecuzione può ordinare al proposito
 un esame da parte di un medico di fiducia;
 
-e.91 rende credibile il fatto che, in caso di rifiuto della domanda, essa, i suoi
+e.97 rende credibile il fatto che, in caso di rifiuto della domanda, essa, i suoi
 parenti stretti o il suo datore di lavoro verrebbero a trovarsi in una situazione
 estremamente grave.
-4 ...92
+4 …98
 
 5 L’organo d’esecuzione respinge una domanda, segnatamente:
 
@@ -1472,9 +1667,9 @@ a.
 quando, mediante la concessione di un congedo, si può tenere conto in
 ampia misura delle richieste della persona soggetta al servizio civile; oppure
 
-b.93 quando non vi è la garanzia che la persona soggetta al servizio civile compia
-la durata complessiva del servizio civile ordinario prima del suo licenziamento dal servizio.94
-Art. 46a95
+b.99 quando non vi è la garanzia che la persona soggetta al servizio civile compia
+la durata complessiva del servizio civile ordinario prima del suo licenziamento dal servizio.100
+Art. 46a101
 
 Impieghi all’estero pianificati
 (art. 7, 11 cpv. 2bis e 24 LSC)
@@ -1488,30 +1683,8 @@ del limite d’età per il licenziamento dall’obbligo del sevizio civile.
 
 al servizio civile. Se tale persona rinuncia alla propria intenzione, l’organo
 d’esecuzione revoca il differimento del servizio e la persona interessata adempie il
-proprio obbligo di prestare servizio civile secondo l’articolo 39a.96
-
-91
-92
-93
-94
-95
-96
-
-Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Nuovo testo giusta il n. I dell’O
-del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-
-21
-
-824.01
-Art. 4797
-
-Prestazione di lavoro di pubblico interesse
+proprio obbligo di prestare servizio civile secondo l’articolo 39a.102
+Art. 47103
 
 Conseguenze della decisione
 (art. 24 LSC)
@@ -1524,10 +1697,34 @@ allegati all’organo d’esecuzione.
 
 sione con cui accoglie la domanda di differimento. Esso non è vincolato ai termini di
 cui all’articolo 22 LSC.
+97
+98
+99
+100
+101
+102
+103
+
+24
+
+Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Nuovo testo giusta il n. I dell’O
+del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
+
 3 Nella
 
 decisione con cui accoglie la domanda di differimento, l’organo d’esecuzione stabilisce quando i giorni di servizio del periodo d’impiego differito devono
-essere recuperati.98
+essere recuperati.104
 
 4 La persona soggetta al servizio civile, l’istituto d’impiego e i terzi non possono far
 
@@ -1544,7 +1741,7 @@ Domanda
 dodici mesi senza interruzione o che, domiciliata in Svizzera, appartiene all’equipaggio di una nave d’alto mare o di un battello del Reno, deve chiedere un’autorizzazione di congedo per l’estero.
 2 Essa presenta per scritto la sua domanda di congedo all’organo d’esecuzione con
 
-sufficiente anticipo rispetto alla partenza. L’organo d’esecuzione può esigere ulteriori documenti.99
+sufficiente anticipo rispetto alla partenza. L’organo d’esecuzione può esigere ulteriori documenti.105
 3 Il servizio civile prestato all’estero (art. 7 LSC) non rende necessario un congedo ai
 
 sensi del capoverso 1.
@@ -1552,44 +1749,41 @@ sensi del capoverso 1.
 
 ma lavora o assolve una formazione in Svizzera non necessita di un congedo per
 l’estero. Essa comunica all’organo d’esecuzione il suo luogo di lavoro o di formazione in Svizzera, come pure i relativi cambiamenti o la cessazione di tale sua attività. Quando termina la sua attività in Svizzera, deve presentare una domanda di
-congedo per l’estero.100
+congedo per l’estero.106
 5 La persona soggetta al servizio civile che si sia recata all’estero senza un congedo e
 
 intenda rimanervi più di dodici mesi presenta all’organo d’esecuzione una domanda
-97
-98
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-99
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-100 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-22
-
-Servizio civile – O
-
-824.01
-
 perché le sia accordata retroattivamente un’autorizzazione di congedo. Fino alla
 notifica dell’autorizzazione, il congedo chiesto retroattivamente è considerato come
 non accordato.
+
+104
+
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+105 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+106 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+25
+
+824.01
 Art. 49
+
+Prestazione di lavoro di pubblico interesse
 
 Autorizzazione
 (art. 24 LSC)
 
 1 Il congedo per l’estero è accordato se la persona soggetta al servizio civile ha
 
-adempiuto gli obblighi impostile dalla legge federale del 12 giugno 1959101 sulla
-tassa d’esenzione dall’obbligo militare (LTEO).102
+adempiuto gli obblighi impostile dalla legge federale del 12 giugno 1959107 sulla
+tassa d’esenzione dall’obbligo militare (LTEO).108
 2 Alla persona soggetta al servizio civile, convocata per un periodo d’impiego, il
 
 congedo per l’estero è di regola accordato solo quando tale periodo d’impiego è
 stato adempiuto o l’organo d’esecuzione ha accolto una domanda di differimento del
-servizio.103
+servizio.109
 3 L’organo d’esecuzione può limitare la durata del congedo per l’estero e notificare
 
 insieme con l’autorizzazione del congedo la convocazione per il prossimo periodo
@@ -1608,41 +1802,41 @@ scuola reclute.
 6 L’organo d’esecuzione informa la persona in questione in merito agli obblighi
 
 inerenti al congedo per l’estero e comunica, ove occorra, l’autorizzazione del congedo per l’estero alle autorità competenti in materia di tassa d’esenzione del Cantone
-di domicilio.104
+di domicilio.110
 Art. 50
 
 Obblighi di comunicazione
-(art. 32 LSC)105
+(art. 32 LSC)111
 
 1 La persona soggetta al servizio civile avvisa l’organo d’esecuzione qualora rinunci
 
 al congedo per l’estero o intenda prenderlo più tardi. L’organo d’esecuzione annulla
 il congedo per l’estero ove esso non sia preso entro due mesi dall’inizio del congedo
-autorizzato.106
-101
-102
-103
-104
+autorizzato.112
+2 La persona soggetta al servizio civile che si trova in congedo all’estero comunica
+
+all’organo d’esecuzione il suo domicilio all’estero o, in quanto non abbia un domicilio all’estero, un recapito in Svizzera per le notificazioni, come pure ogni cambiamento di domicilio.
+107
+108
+109
+110
 
 RS 661
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
-105 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+111 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
-106 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+112 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
 
-23
+26
 
 824.01
 
-Prestazione di lavoro di pubblico interesse
+Servizio civile. O
 
-2 La persona soggetta al servizio civile che si trova in congedo all’estero comunica
-
-all’organo d’esecuzione il suo domicilio all’estero o, in quanto non abbia un domicilio all’estero, un recapito in Svizzera per le notificazioni, come pure ogni cambiamento di domicilio.
 Art. 51
 
 Rientro in Svizzera
@@ -1651,11 +1845,11 @@ Rientro in Svizzera
 1 Entro
 
 quattordici giorni la persona soggetta al servizio civile avvisa l’organo
-d’esecuzione di aver preso domicilio in Svizzera.107
+d’esecuzione di aver preso domicilio in Svizzera.113
 
 2 L’organo d’esecuzione annulla il congedo per l’estero. Ne informa, ove occorra, le
 
-autorità competenti in materia di tassa d’esenzione del Cantone di ultimo domicilio.108
+autorità competenti in materia di tassa d’esenzione del Cantone di ultimo domicilio.114
 3 Al suo rientro, la persona soggetta al servizio civile effettua la totalità dei giorni di
 
 servizio civile ordinario non prestato. Se il soggiorno all’estero è durato più di sei
@@ -1663,7 +1857,7 @@ anni, il numero complessivo dei giorni di servizio non prestato è ridotto di un
 4 La persona soggetta al servizio civile che ha ottenuto un congedo per l’estero e
 
 dimora temporaneamente in Svizzera non è tenuta ad annunciarsi e la sua autorizzazione di congedo per l’estero non è annullata se la durata del suo soggiorno in Svizzera non eccede tre mesi. In casi motivati, l’organo d’esecuzione può, su domanda,
-prorogare tale termine fino a sei mesi. Esso comunica la proroga alle autorità competenti in materia di tassa d’esenzione del Cantone di ultimo domicilio.109
+prorogare tale termine fino a sei mesi. Esso comunica la proroga alle autorità competenti in materia di tassa d’esenzione del Cantone di ultimo domicilio.115
 
 Sezione 8:
 Servizio civile ordinario delle persone residenti all’estero
@@ -1674,9 +1868,6 @@ non è tenuta a prestare servizio civile ordinario in Svizzera.
 2 Sono invece tenute a prestare servizio civile ordinario le persone soggette al servi-
 
 zio civile che:
-
-107
-
 a.
 
 sono frontaliere (art. 48 cpv. 4); o
@@ -1684,17 +1875,6 @@ sono frontaliere (art. 48 cpv. 4); o
 b.
 
 risiedono all’estero senza il prescritto congedo (art. 48 cpv. 5).
-
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-108 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-109 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-24
-
-Servizio civile – O
-
-824.01
 
 Sezione 9: Computo del servizio civile
 Art. 53
@@ -1706,10 +1886,22 @@ Giorni di servizio computabili
 
 a.
 
-l’audizione personale secondo l’articolo 18a LSC, sempreché non abbia
-luogo nell’ambito del reclutamento militare;
+…116
 
+113
+
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+114 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+115 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+116 Abrogata dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+
+27
+
+824.01
 b.
+
+Prestazione di lavoro di pubblico interesse
 
 i giorni dei corsi d’introduzione e di formazione come pure i giorni non
 lavorativi accordati normalmente dagli organizzatori del corso;
@@ -1735,7 +1927,9 @@ i giorni di viaggio all’inizio e alla fine del periodo d’impiego;
 
 g.
 
-i giorni di lavoro durante i quali la persona che presta servizio civile sia temporaneamente incapace di lavorare secondo l’articolo 54 per causa di malattia o di infortunio;
+i giorni di lavoro durante i quali la persona che presta servizio civile sia
+temporaneamente incapace di lavorare secondo l’articolo 54 per causa di
+malattia o di infortunio;
 
 h.
 
@@ -1748,7 +1942,7 @@ da malattia o infortunio;
 
 j.
 
-i giorni di vacanza secondo l’articolo 72.110
+i giorni di vacanza secondo l’articolo 72.117
 
 2 L’organo d’esecuzione computa queste prestazioni solo se sono state effettuate nel
 
@@ -1758,25 +1952,12 @@ stata convocata.
 
 duo sia inferiore a 26 giorni, l’organo d’esecuzione computa al massimo il numero
 di giorni non lavorativi indicato nell’Appendice 2 numero 1, indipendentemente dal
-fatto che i giorni festivi non lavorativi siano caduti durante il periodo d’impiego.111
+fatto che i giorni festivi non lavorativi siano caduti durante il periodo d’impiego.118
 4 Il computo dei giorni di servizio ha luogo per giorni interi.
 5 Se la persona che presta servizio civile segue, in virtù di una convocazione dell’or-
 
 gano d’esecuzione, un corso introduttivo che ha luogo per ore, ma non partecipa a
 un impiego del servizio civile al di fuori delle ore del corso, l’organo d’esecuzione
-
-110
-111
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-25
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 computa, ai fini dell’adempimento del servizio civile, un giorno per ogni otto ore di
 corso seguite.
 Art. 54
@@ -1787,9 +1968,22 @@ Giorni computabili d’assenza per malattia o infortunio
 1 Per 30 giorni d’impiego, l’organo d’esecuzione computa quali giorni di servizio
 
 civile adempiuto non oltre sei giorni di assenza dovuta a malattia o infortunio.
+
+117
+118
+
+28
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
+
 2 Per periodi d’impiego più brevi e per frazioni inferiori a 30 giorni, l’organo d’ese-
 
-cuzione computa al massimo il numero di giorni di assenza indicato nell’Appendice 2 numero 2.112
+cuzione computa al massimo il numero di giorni di assenza indicato nell’Appendice 2 numero 2.119
 3 I giorni in cui la persona che presta servizio civile è solo parzialmente capace di
 lavorare non valgono quali giorni di assenza.
 
@@ -1813,15 +2007,13 @@ Giorni di servizio non computabili
 
 1 Non sono computabili come servizio civile adempiuto:
 
-112
-113
-114
-
-26
+119
+120
+121
 
 a.
 
-...113
+…120
 
 b.
 
@@ -1837,24 +2029,17 @@ i giorni di lavoro e i giorni d’introduzione durante i quali la persona che pr
 
 e.
 
-...114
+…121
 
 f.
 
-i giorni di lavoro e i giorni d’introduzione nei quali la persona che presta servizio civile sia assente in modo ingiustificato;
+i giorni di lavoro e i giorni d’introduzione nei quali la persona che presta
+servizio civile sia assente in modo ingiustificato;
 
 g.
 
 i giorni durante i quali il periodo d’impiego è interrotto da un procedimento
 disciplinare conclusosi con la pronuncia di un provvedimento disciplinare;
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogata dal n. I dell’O del 28 set. 1998 (RU 1998 2519).
-
-Servizio civile – O
-
-824.01
 
 h.
 
@@ -1872,7 +2057,16 @@ k.
 la partecipazione ad atti d’istruzione concernenti un procedimento disciplinare o un caso di responsabilità civile, che abbiano luogo fuori di un periodo
 d’impiego;
 
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogata dal n. I dell’O del 28 set. 1998 (RU 1998 2519).
+
+29
+
+824.01
 l.
+
+Prestazione di lavoro di pubblico interesse
 
 le visite mediche intervenute su convocazione dell’organo d’esecuzione
 fuori di un periodo d’impiego.
@@ -1882,7 +2076,7 @@ fuori di un periodo d’impiego.
 mente incapace di lavorare a causa di malattia o infortunio, l’organo d’esecuzione
 computa come servizio civile adempiuto i giorni d’incapacità al lavoro nel quadro
 dei giorni d’assenza ai sensi dell’articolo 54.
-Art. 56a115
+Art. 56a122
 
 Vacanze aziendali
 (art. 24 LSC)
@@ -1902,7 +2096,7 @@ civile può esigere nel termine di 30 giorni una decisione impugnabile con ricor
 Sezione 10: Libretto di servizio
 Art. 58
 
-(art. 24 e 79 cpv. 1 LSC)116
+(art. 24 e 79 cpv. 1 LSC)123
 
 1 L’organo
 
@@ -1912,36 +2106,42 @@ libretto di servizio.
 2 In caso di divergenza tra i dati iscritti nel libretto di servizio e quelli del sistema di
 
 informazione del servizio civile (ZIVI+), fanno fede, in linea di principio, quelli del
-sistema di informazione del servizio civile.117
-
-115
-
-Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
-dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-116 Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998
-(RU 1998 2519).
-117 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-27
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
+sistema di informazione del servizio civile.124
 3 Se la persona soggetta al servizio civile perde il libretto di servizio, l’organo
 
 d’esecuzione ordina un duplicato presso lo Stato maggiore di condotta dell’esercito.
-La persona soggetta al servizio civile ne assume le spese.118
+La persona soggetta al servizio civile ne assume le spese.125
 4 Le spese ammontano al massimo a 300 franchi. Gli organi competenti possono
 
-rinunciare alla fatturazione.119
+rinunciare alla fatturazione.126
+
+122
+123
+124
+125
+126
+
+30
+
+Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
+dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998
+(RU 1998 2519).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
+dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
 
 Capitolo 7: Statuto della persona soggetta al servizio civile
 Sezione 1: Diritti e doveri in generale
 Art. 59
 
 Consulenza e assistenza
-(art. 26 cpv. 2 LSC)
+(art. 26 cpv. 2 LSC e 13 LAS)127
 
 1 Se così richiesto, l’organo d’esecuzione assiste e consiglia nei loro contatti con gli
 
@@ -1952,59 +2152,19 @@ in cerca di aiuto.
 giuridiche relative all’adempimento del servizio civile.
 3 Ove occorra, visita le persone che prestano servizio civile nel luogo in cui com-
 
-piono il periodo d’impiego.120
-Art. 59a121
+piono il periodo d’impiego.128
+4 Le
 
-Anticipo di prestazioni in denaro
-(art. 26 cpv. 1 LSC)
+autorità d’assistenza sociale del Cantone di dimora sono competenti per la
+consulenza e il sostegno sociale di una persona che presta servizio civile ed effettua
+il suo periodo d’impiego fuori del Cantone di domicilio quando essa, per presentarsi
+alle autorità d’assistenza sociale di quest’ultimo Cantone, sarebbe presumibilmente
+assente dall’istituto d’impiego per più di una giornata di lavoro.129
 
-1 La Confederazione versa alla persona che presta servizio civile le prestazioni in
-
-denaro di cui all’articolo 29 LSC che l’istituto d’impiego non può più fornire, poiché
-esso è diventato insolvente.
-2 Le
-
-pretese della persona che presta servizio civile nei confronti dell’istituto
-d’impiego sono trasferite alla Confederazione, nella misura in cui quest’ultima abbia
-fornito tali prestazioni secondo il capoverso 1.
-Art. 60
-
-Prestazioni assistenziali
-(art. 26 cpv. 4 e 5 LSC, art. 13 LAS)
-
-1 Le autorità assistenziali del Cantone di dimora sono competenti per la consulenza e
-
-il sostegno sociale di una persona che presta servizio civile ed effettua il suo impiego fuori del Cantone di domicilio, quando sia da presumere che per presentarsi alle
-autorità assistenziali di quest’ultimo Cantone essa dovrebbe rimanere assente
-dall’istituto d’impiego per più di una giornata di lavoro.
-2 La Confederazione subentra nel diritto dell’autorità di assistenza di esigere il rimborso da parte della persona assistita.
-
-118
-
-Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
-dell’O del 5 dic. 2003 (RU 2003 5215).
-119 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-120 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-121 Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-
-28
-
-Servizio civile – O
-
-824.01
-
-3 L’autorità d’assistenza competente comunica all’organo d’esecuzione se le condi-
-
-zioni di rimborso previste dall’articolo 26 capoverso 5 LSC sono adempiute.
-4 L’organo d’esecuzione esige il rimborso mediante decisione formale. Può rinun-
-
-ciarvi per gli importi inferiori a 1000 franchi, se l’onere amministrativo è sproporzionato.122
-5 Il diritto della Confederazione di esigere il rimborso comporta un interesse del
-
-5 per cento a decorrere dal trentunesimo giorno dopo la scadenza. Si prescrive in
-cinque anni dal versamento dell’ultima prestazione assistenziale.
-Art. 60a123
-Art. 61124
+Art. 59a130
+Art. 60131
+Art. 60a132
+Art. 61133
 
 Propaganda politica e proselitismo religioso
 (art. 27 LSC)
@@ -2012,7 +2172,32 @@ Propaganda politica e proselitismo religioso
 La persona che presta servizio civile deve astenersi da qualsiasi forma di propaganda
 politica o ideologica e di proselitismo religioso durante le ore di lavoro come pure
 nei locali dell’istituto d’impiego e negli alloggi comuni.
+
+127
+128
+129
+130
+131
+132
+133
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+Introdotto dal n. I dell’O del 27 giu. 2007 (RU 2007 3461). Abrogato dal n. I dell’O del
+6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Abrogato dal n. I dell’O
+del 27 nov. 2000 (RU 2000 3083).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+31
+
+824.01
 Art. 62
+
+Prestazione di lavoro di pubblico interesse
 
 Obblighi particolari derivanti da impieghi collettivi
 (art. 27 cpv. 5 LSC)
@@ -2037,21 +2222,7 @@ Considerazione di obblighi religiosi
 Nel fissare il tempo di lavoro e di riposo, l’istituto d’impiego tiene conto degli
 obblighi religiosi della persona che presta servizio civile, al pari di quanto fa per i
 propri lavoratori.
-
-122
-123
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Abrogato dal n. I dell’O
-del 27 nov. 2000 (RU 2000 3083).
-124 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-29
-
-824.01
 Art. 64
-
-Prestazione di lavoro di pubblico interesse
 
 Compensazione delle ore supplementari
 (art. 28 cpv. 4 LSC)
@@ -2073,12 +2244,23 @@ Prestazioni a favore di chi presta servizio civile; in generale
 
 1 Il Dipartimento federale dell’economia determina le prestazioni in denaro previste
 
-dall’articolo 29 LSC.125
+dall’articolo 29 LSC.134
 2 La persona che presta servizio civile e non accetta le prestazioni in natura offerte
 
 dall’istituto d’impiego non può esigere prestazioni in denaro corrispondenti, salvo in
 casi in cui non possa essere ragionevolmente preteso che essa accetti le prestazioni
 in natura. Rimane salvo l’articolo 66.
+
+134
+
+32
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
+
 Art. 66
 
 Alloggio
@@ -2103,34 +2285,20 @@ finanziaria stabilita nell’articolo 29 capoverso 2 LSC.
 Art. 67
 
 Indennità per spese di trasferta
-(art. 29 cpv. 1 lett. e LSC)126
+(art. 29 cpv. 1 lett. e LSC)135
 
 1 Chi presta servizio civile ha diritto al rimborso da parte dell’istituto d’impiego
 
 delle spese effettive e comprovate, incorse per l’utilizzazione dei mezzi di trasporto
 pubblici.
 1bis Se la persona che presta servizio civile utilizza un abbonamento privato, l’istituto
-d’impiego si accolla i costi che dovrebbe assumersi ai sensi del capoverso 1.127
-125
-126
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-127 Introdotto dal n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
-
-30
-
-Servizio civile – O
-
-824.01
-
+d’impiego si accolla i costi che dovrebbe assumersi ai sensi del capoverso 1.136
 2 La persona che presta servizio civile e utilizza il proprio veicolo privato quando si
 
 può ragionevolmente pretendere che utilizzi i mezzi di trasporto pubblici non ha
 diritto a un’indennità di trasferta. Si ritiene che l’utilizzazione dei mezzi di trasporto
 pubblici possa essere ragionevolmente pretesa quando il tragitto quotidiano fino al
-luogo di lavoro (andata e ritorno) non ecceda tre ore.128
+luogo di lavoro (andata e ritorno) non ecceda tre ore.137
 3 Se l’utilizzazione di un veicolo per l’intero tragitto o per una parte di esso è indi-
 
 spensabile, chi presta servizio civile ha diritto a un’indennità nei confronti dell’istituto d’impiego. L’organo di esecuzione ne determina l’ammontare.
@@ -2146,23 +2314,36 @@ Spese supplementari relative al servizio civile prestato all’estero
 
 In caso di impiego all’estero, l’istituto d’impiego assume a proprio carico i costi
 connessi necessariamente con l’adempimento dei compiti come pure quelli usualmente rimborsati ai propri lavoratori. L’organo d’esecuzione regola i particolari.
+
+135
+
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+136 Introdotto dal n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
+137 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+33
+
+824.01
 Art. 69
 
-Esclusione di altre prestazioni129
+Prestazione di lavoro di pubblico interesse
+
+Esclusione di altre prestazioni138
 (art. 29 LSC)
 
 1 È nullo ogni accordo tra l’istituto d’impiego e chi presta servizio civile che prevede
 
-un’estensione o una riduzione delle prestazioni di cui all’articolo 29 LSC.130
+un’estensione o una riduzione delle prestazioni di cui all’articolo 29 LSC.139
 2 L’istituto d’impiego non è autorizzato a fornire a chi presta servizio civile né a per-
 
 sone a lui vicine prestazioni di valore pecuniario eccedenti il quadro dell’articolo 29
 LSC, a meno che si tratti di prestazioni in denaro che sostituiscono prestazioni in
-natura non accettate (art. 65 cpv. 2).131
+natura non accettate (art. 65 cpv. 2).140
 3 La
 
 persona che presta servizio civile rimborsa all’istituto d’impiego, a norma
-dell’articolo 64 del Codice delle obbligazioni132, le prestazioni che le sono state versate in violazione del capoverso 2.
+dell’articolo 64 del Codice delle obbligazioni141, le prestazioni che le sono state versate in violazione del capoverso 2.
 4 Le
 
 prestazioni in denaro che chi presta servizio civile ha versato all’istituto
@@ -2170,29 +2351,7 @@ d’impiego sotto forma di doni o di prestazioni analoghe durante un periodo
 d’impiego devono essergli rimborsate completamente. È nulla qualsiasi promessa di
 doni o di prestazioni analoghe fatta dalla persona che presta servizio civile
 all’istituto d’impiego nell’ambito della pianificazione dei suoi periodi d’impiego o
-durante un periodo d’impiego.133
-
-128
-129
-130
-131
-132
-133
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3461).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3461).
-Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
-RS 220
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-
-31
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
+durante un periodo d’impiego.142
 
 Art. 70
 
@@ -2206,13 +2365,40 @@ piego o dall’organo d’esecuzione nella sua convocazione.
 2 Chi presta servizio civile presenta la domanda di congedo per scritto e le acclude
 
 gli eventuali mezzi di prova.
-3 ...134
+3 …143
 4 Non è più autorizzata a prendere o a continuare un congedo quando ne sia venuto
 
-meno il motivo.135
+meno il motivo.144
 5 L’istituto d’impiego acclude alla comunicazione dei giorni di servizio destinata
 
-all’organo d’esecuzione la domanda di congedo approvata.136
+all’organo d’esecuzione la domanda di congedo approvata.145
+
+138
+139
+140
+141
+142
+143
+144
+145
+
+34
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3461).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3461).
+Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
+RS 220
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
+Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
+Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
+
+824.01
+
+Servizio civile. O
+
 Art. 71
 
 b. direttive per la decisione
@@ -2233,12 +2419,12 @@ c.
 
 nascita di un figlio;
 
-d.137 esame di formazione professionale da sostenere che non possa essere differito.
+d.146 esame di formazione professionale da sostenere che non possa essere differito.
 2 Esso accorda inoltre un giorno di congedo al massimo per:
 
 a.
 
-...138
+…147
 
 b.
 
@@ -2258,31 +2444,11 @@ a.
 per pratiche urgenti che la persona che presta servizio civile non è in grado
 di svolgere durante il tempo libero o nel quadro dell’orario libero;
 
-b.139 per altri scopi importanti, ove il rigetto della domanda comporterebbe per il
+b.148 per altri scopi importanti, ove il rigetto della domanda comporterebbe per il
 richiedente o per il suo datore di lavoro difficoltà eccessive.
-134
-135
-136
-137
-138
-139
-
-32
-
-Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
-Nuovo testo giusta il n. I dell’O del 28 set. 1998, in vigore dal 1° nov. 1998 (RU 1998 2519).
-Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
-824.01
-
 4 Se vuole accordare un congedo più lungo, l’istituto d’impiego chiede all’organo
 
-d’esecuzione l’autorizzazione ad accordarlo.140
+d’esecuzione l’autorizzazione ad accordarlo.149
 5 In quanto le condizioni aziendali lo consentano, l’istituto d’impiego può accordare
 
 alla persona che presta servizio un congedo per la formazione o il perfezionamento
@@ -2296,17 +2462,37 @@ Giorni di vacanza
 1 In un periodo d’impiego ininterrotto di almeno 180 giorni, la persona che presta
 
 servizio civile ha diritto a otto giorni di vacanza per i primi sei mesi e ad altri due
-giorni di vacanza per ogni mese supplementare.141
-2 ...142
+giorni di vacanza per ogni mese supplementare.150
+2 …151
+146
+147
+148
+149
+150
+151
+
+Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+
+35
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 3 I giorni di vacanza non presi decadono senza dar luogo a indennità.
 
 4 La persona che presta servizio civile che compie un periodo d’impiego ininterrotto
 
-in più istituti d’impiego riceve i giorni di vacanza proporzionatamente per ogni istituto d’impiego.143
+in più istituti d’impiego riceve i giorni di vacanza proporzionatamente per ogni istituto d’impiego.152
 5 Se una persona soggetta al servizio civile vuole prolungare un impiego di una
 
 durata inferiore a 180 giorni in modo tale da avere diritto di ricevere giorni di vacanza e se, contemporaneamente, vuole cambiare istituto d’impiego, l’organo d’esecuzione accorda il prolungamento solo se gli istituti d’impiego si accordano sulla
-ripartizione dei giorni di vacanza.144
+ripartizione dei giorni di vacanza.153
 Art. 73
 
 Vacanze aziendali
@@ -2321,25 +2507,6 @@ rompe il periodo d’impiego. L’interruzione prevedibile è menzionata nella c
 3 L’organo d’esecuzione può convocare una persona soggetta al servizio civile per
 
 un periodo d’impiego che dovrà essere probabilmente interrotto a causa delle vacanze aziendali solo con il consenso di tale persona.
-
-140
-141
-142
-143
-144
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-33
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 Art. 74
 
 Certificato di lavoro
@@ -2347,12 +2514,12 @@ Certificato di lavoro
 
 1 L’istituto d’impiego rilascia un certificato di lavoro se il periodo d’impiego è
 
-durato almeno 26 giorni.145
+durato almeno 26 giorni.154
 2 Esso ne trasmette una copia all’organo d’esecuzione.
 
 Sezione 3:
 Obblighi nei confronti delle autorità e dell’istituto d’impiego
-Art. 75146
+Art. 75155
 
 Obbligo di notificazione
 a. dati destinati al controllo
@@ -2361,6 +2528,14 @@ a. dati destinati al controllo
 1 La persona soggetta al servizio civile notifica senza indugio all’organo d’esecu-
 
 zione, in particolare:
+
+152
+153
+154
+155
+
+36
+
 a.
 
 il cambiamento di indirizzo del domicilio e del luogo di soggiorno;
@@ -2369,12 +2544,21 @@ b.
 
 la modifica dei suoi dati personali;
 
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+824.01
+
+Servizio civile. O
+
 c.
 
 la sua professione ed eventuali cambiamenti della stessa;
 
-d.147. ...
-2 ...148
+d.156. …
+2 …157
 3 Le persone soggette al servizio civile che non sono raggiungibili per più di sei mesi
 
 all’indirizzo notificato comunicano all’organo d’esecuzione un recapito in Svizzera.
@@ -2397,29 +2581,13 @@ Essa acclude alla notificazione un certificato medico.
 3 Se la limitazione della capacità al lavoro dura più di un giorno, la persona che pre-
 
 sta servizio civile si procura un certificato medico, che presenta all’istituto d’impiego entro tre giorni. La scelta del medico è libera.
-145
-146
-147
-148
-
-34
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogata dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-
-Servizio civile – O
-
-824.01
-
 4 L’istituto d’impiego avvisa senza indugio l’organo d’esecuzione se la durata preve-
 
-dibile dell’incapacità al lavoro eccede cinque giorni.149
+dibile dell’incapacità al lavoro eccede cinque giorni.158
 5 Esso acclude il certificato medico alla prossima comunicazione dei giorni di servi-
 
 zio destinata all’organo d’esecuzione.
-Art. 76a150
+Art. 76a159
 
 c. pregiudizio alla salute delle persone soggette al servizio civile
 (art. 32 LSC)
@@ -2427,7 +2595,7 @@ c. pregiudizio alla salute delle persone soggette al servizio civile
 All’inizio di ogni periodo d’impiego, la persona soggetta al servizio civile notifica
 all’organo d’esecuzione qualsiasi pregiudizio alla sua salute e alla sua capacità al
 lavoro. Essa acclude alla notificazione un certificato medico.
-Art. 77151
+Art. 77160
 
 Obbligo d’informazione
 (art. 32 LSC)
@@ -2436,12 +2604,30 @@ Obbligo d’informazione
 
 getta al servizio civile comunica all’istituto d’impiego i motivi di coscienza che
 potrebbero influenzare l’impostazione dell’impiego.
+156
+157
+158
+159
+
+Abrogata dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
+dell’O del 5 dic. 2003 (RU 2003 5215).
+160 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+37
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 2 La persona soggetta al servizio civile collabora ai rilevamenti statistici dell’organo
 
 d’esecuzione, come pure alle misure di controllo dell’efficienza, della qualità e dei
 risultati.
 
-Sezione 4:152 Introduzione e formazione
+Sezione 4:161 Introduzione e formazione
 Art. 77a
 
 Corsi d’introduzione predisposti dall’organo d’esecuzione
@@ -2454,31 +2640,15 @@ l’esecuzione del servizio civile.
 2 l’organo d’esecuzione può trasmettere altri contenuti che abbiano un legame stretto
 
 con il servizio civile e siano necessari nell’esecuzione dello stesso.
-3 L’organo d’esecuzione può trasmettere le conoscenze necessarie secondo il capo-
+3 …162
 
-verso 1, anziché in un corso, anche nell’ambito dell’audizione personale del richiedente.
 Art. 78
 
 Introduzione da parte dell’istituto d’impiego
 (art. 36 cpv. 2 LSC)
 
 L’istituto d’impiego trasmette alla persona che presta servizio civile, fondandosi su
-un programma d’introduzione, le conoscenze di base pratiche e le capacità necessa149
-150
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 28 set. 1998 (RU 1998 2519). Nuovo testo giusta il n. I
-dell’O del 5 dic. 2003 (RU 2003 5215).
-151 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-152 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-35
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
-rie per svolgere correttamente, in maniera economica e senza causare danni l’attività
+un programma d’introduzione, le conoscenze di base pratiche e le capacità necessarie per svolgere correttamente, in maniera economica e senza causare danni l’attività
 prevista nella convocazione.
 Art. 79
 
@@ -2501,70 +2671,148 @@ incorse.
 4 L’organo d’esecuzione può subordinare a oneri e condizioni la sua garanzia per le
 
 spese.
-Art. 80
 
-Corso di formazione per compiti di cura
-(art. 29 cpv. 3, 36 cpv. 3 e 37 cpv. 1 LSC)
+161
+162
 
-1 La persona soggetta al servizio civile segue un corso di formazione se almeno il
+38
 
-30 per cento dei suoi compiti secondo il mansionario consiste in cure infermieristiche.
-2 Chi organizza un corso secondo il capoverso 1 si attiene a un programma d’inse-
-
-gnamento approvato dall’organo d’esecuzione. Quest’ultimo controlla se gli scopi
-vengono conseguiti.
-3 La persona soggetta al servizio civile inizia il suo periodo d’impiego entro il termine di sei mesi dalla fine del corso di formazione. Eccezionalmente, può seguire il
-corso di formazione durante le prime quattro settimane dell’impiego, sempreché
-l’istituto d’impiego sia d’accordo.
-4 Una persona soggetta al servizio civile che segue un corso di base della Croce
-
-Rossa Svizzera quale assistente di cura effettua in seguito un impiego che comporta
-compiti di cura della durata di almeno 180 giorni.
-5 La persona soggetta al servizio civile che ha appreso o esercita una professione che
-
-comporta compiti di cura o che ha assolto la scuola reclute quale soldato sanitario
-non è tenuta a seguire un corso di formazione corrispondente.
-6 Oltre alle prestazioni di cui all’articolo 29 LSC, le spese dei corsi sono rimborsate
-
-al massimo in ragione di 2500 franchi per ogni partecipante.
-
-36
-
-Servizio civile – O
-
-Art. 81
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
 
 824.01
 
-Altri corsi di formazione
-(art. 29 cpv. 3, 36 cpv. 4 e 37 cpv. 1 LSC)
+Servizio civile. O
 
-1 Ove occorra, l’organo d’esecuzione organizza altri corsi di formazione specifici in
+Art. 80163
 
-funzione dell’impiego, in particolare in relazione con gli impieghi nel quadro di programmi prioritari o dell’aiuto in caso di catastrofe e di situazioni d’emergenza. Tali
-corsi non dispensano l’istituto d’impiego dall’obbligo di cui all’articolo 78.
-2 L’organo d’esecuzione può organizzare corsi di formazione specifici in funzione
+Corsi di formazione predisposti dall’organo d’esecuzione
+(art. 36 cpv. 4 e 37 cpv. 1 LSC)
 
-dell’impiego quando siano di migliore qualità o meno onerosi dei corsi d’introduzione degli istituti d’impiego o quando un numero consistente di persone che
-prestano servizio civile non potrebbe ricevere da essi l’introduzione necessaria, data
-l’insufficienza dei mezzi a disposizione di tali istituti.
-3I
+1 L’organo
+
+d’esecuzione organizza corsi di formazione specifici in funzione
+dell’impiego sui temi seguenti:
+a.
+
+assistenza a persone disabili;
+
+b.
+
+assistenza a persone anziane;
+
+c.
+
+assistenza a bambini e giovani;
+
+d.
+
+cure sanitarie e assistenza ai malati;
+
+e.
+
+protezione dell’ambiente e della natura;
+
+f.
+
+gestione non violenta dei conflitti;
+
+g.
+
+maneggio di motoseghe in caso di impieghi nell’agricoltura e nell’economia
+forestale.
+
+2 L’organo d’esecuzione può organizzare altri corsi di formazione:
+
+a.
+
+se essi sono di migliore qualità o meno onerosi dei corsi d’introduzione degli
+istituti d’impiego;
+
+b.
+
+se un numero consistente di persone che prestano servizio civile non può
+ricevere dagli istituti d’impiego l’introduzione necessaria a causa dell’insufficienza dei mezzi a disposizione di tali istituti;
+
+c.
+
+per l’aiuto in caso di catastrofe e di situazioni d’emergenza.
+
+3 L’organo d’esecuzione può incaricare terzi di organizzare i corsi di formazione e
+
+può consultare specialisti esterni. Inoltre approva il programma d’insegnamento e
+controlla se gli obiettivi sono stati raggiunti.
+4 I corsi di formazione predisposti dall’organo d’esecuzione non dispensano l’istituto
+
+d’impiego dall’obbligo d’introduzione di cui all’articolo 78.
+5 La Confederazione paga i costi dei corsi fino a 3000 franchi per ogni partecipante e
+
+per ogni corso.
+Art. 81164
+
+Corso di formazione per compiti di cura
+(art. 36 cpv. 3 LSC)
+
+1 Una persona soggetta al servizio civile segue un corso di formazione per compiti di
+
+cura se almeno il 30 per cento dei suoi compiti secondo il mansionario consiste in
+cure infermieristiche.
+2 Inizia il suo periodo d’impiego entro il termine di sei mesi dalla fine del corso di
+
+formazione.
+3 Il corso di formazione può essere seguito eccezionalmente durante le prime quattro
+
+settimane dell’impiego, sempreché l’istituto d’impiego sia d’accordo.
+163
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+164 Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+
+39
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
+4 Una persona soggetta al servizio civile non è tenuta a seguire un corso di forma-
+
+zione per compiti di cura, se:
+a.
+
+ha appreso o esercita una professione che comporta compiti di cura;
+
+b.
+
+ha assolto la scuola reclute quale soldato sanitario.
+
+Art. 81a165
+
+Durata dei corsi di formazione e dei periodi d’impiego successivi
+(art. 36 cpv. 3 e 4 LSC)
+
+1I
 
 corsi di formazione specifici in funzione dell’impiego durano al massimo
-15 giorni. Per l’introduzione ad attività con compiti di cura, l’organo d’esecuzione
-può approvare, nel caso specifico, una durata più lunga.
+15 giorni. Per i corsi di formazione per compiti di cura l’organo d’esecuzione può
+approvare, nel caso specifico, una durata più lunga.
 
-4 Una persona soggetta al servizio civile che segue un corso di formazione specifico
+2 Se un corso di formazione specifico in funzione dell’impiego dura al massimo
 
-in funzione dell’impiego effettua in seguito un periodo d’impiego che dura almeno
-dieci volte più del corso. L’organo d’esecuzione può ammettere periodi d’impiego
-più brevi nel quadro dell’aiuto in caso di catastrofe e di situazioni d’emergenza.
-5 L’articolo 80 capoverso 3 si applica per analogia. Costituiscono un’eccezione gli
+quattro giorni, la persona soggetta al servizio civile effettua in seguito periodi
+d’impiego nel rispettivo settore d’impiego che durano complessivamente almeno
+dieci volte più del corso.
+3 Se un corso di formazione dura al minimo cinque giorni, la persona soggetta al
+servizio civile effettua in seguito periodi d’impiego nel rispettivo settore d’impiego
+che durano complessivamente almeno 50 giorni.
+4 Se una persona soggetta al servizio civile segue un corso di base della Croce Rossa
 
-impieghi per l’aiuto in caso di catastrofe e di situazioni d’emergenza.
-6 Oltre alle prestazioni di cui all’articolo 29 LSC, le spese dei corsi sono rimborsate
+Svizzera quale assistente di cura, i periodi d’impiego che comportano compiti di
+cura durano complessivamente almeno 120 giorni.
+5 L’organo d’esecuzione può ammettere periodi d’impiego più brevi nel quadro
 
-al massimo in ragione di 2500 franchi per ogni partecipante.
+dell’aiuto in caso di catastrofe e di situazioni d’emergenza.
 Art. 82
 
 Spese per l’elaborazione dei programmi
@@ -2579,6 +2827,16 @@ d’esecuzione.
 dagli istituti d’impiego o per i corsi di formazione specifici in funzione dell’impiego.
 La Confederazione ne assume le spese.
 
+165
+
+40
+
+Introdotto dal n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+
+824.01
+
+Servizio civile. O
+
 Sezione 5: Spese di viaggio e di trasporto dei bagagli
 Art. 83
 
@@ -2588,27 +2846,20 @@ Viaggi non a carico della persona soggetta al servizio civile
 1 La persona soggetta al servizio civile, quando dà seguito a una convocazione e
 
 quando è licenziata dal servizio, viaggia dal domicilio o dal luogo di soggiorno a
-
-37
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 quello d’impiego e viceversa senza dover sopportare le spese relative se si serve dei
-mezzi di trasporto pubblici.153
-2 ...154
+mezzi di trasporto pubblici.166
+2 …167
 3 La persona che presta servizio civile e non utilizza il suo alloggio privato durante il
 
 periodo d’impiego ha inoltre diritto una volta alla settimana a un viaggio gratuito
-con i mezzi di trasporto pubblici dal luogo d’impiego al domicilio o al luogo di soggiorno e viceversa.155
+con i mezzi di trasporto pubblici dal luogo d’impiego al domicilio o al luogo di soggiorno e viceversa.168
 4 L’organo d’esecuzione stabilisce il numero dei viaggi secondo il capoverso 3 in
-proporzione alla durata dell’impiego.156
+proporzione alla durata dell’impiego.169
 
 5 La persona che presta servizio civile riceve, su richiesta, i titoli di trasporto neces-
 
-sari.157
-Art. 84158
+sari.170
+Art. 84171
 
 Notificazione e conteggio
 (art. 39 LSC)
@@ -2619,7 +2870,7 @@ zio civile i viaggi da esse effettuati secondo l’articolo 83.
 2 La Confederazione rimborsa alle imprese dei trasporti pubblici le spese di tali
 
 viaggi. È applicata una tariffa ridotta.
-Art. 85159
+Art. 85172
 
 Viaggi a tariffa ridotta
 (art. 39 LSC)
@@ -2634,61 +2885,48 @@ Spese per il trasporto dei bagagli
 1 La persona soggetta al servizio civile paga direttamente le spese del trasporto dei
 
 bagagli quando dà seguito a una convocazione e quando è licenziata dal servizio.
-2 L’organo d’esecuzione rimborsa alla persona soggetta al servizio civile, dietro pre-
-
-sentazione delle ricevute, le spese di tali trasporti effettuati mediante mezzi di trasporto pubblici, se detti trasporti erano necessari. Esso non assume a proprio carico
-le spese di trasloco.160
-
-153
-154
-155
-156
-157
-158
-159
-160
-
-38
+166
+167
+168
+169
 
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Abrogato dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
-Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+170 Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+171 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+172 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-Servizio civile – O
+41
 
 824.01
 
-Sezione 6:161 Equipaggiamento a scopo d’identificazione
-Art. 86a
+Prestazione di lavoro di pubblico interesse
 
-Identificazione delle persone che prestano servizio civile
-(art. 15a LSC)
+2 L’organo d’esecuzione rimborsa alla persona soggetta al servizio civile, dietro pre-
 
-1 L’organo d’esecuzione può consegnare alle persone soggette al servizio civile, a
-scopo d’identificazione quali persone che prestano servizio civile, equipaggiamenti
-o vestiti adeguati.
-2 Il Dipartimento disciplina i particolari, segnatamente:
+sentazione delle ricevute, le spese di tali trasporti effettuati mediante mezzi di trasporto pubblici, se detti trasporti erano necessari. Esso non assume a proprio carico
+le spese di trasloco.173
 
-a.
+Sezione 6:174 Equipaggiamento a scopo d’identificazione
+Art. 86a175
+(art. 40a LSC)
+1 L’organo d’esecuzione stabilisce quali equipaggiamenti possono essere consegnati
 
-designa gli oggetti che sono consegnati loro in prestito;
+alla persona che presta servizio civile, a scopo d’identificazione, gratuitamente in
+proprietà.
+2 L’entità degli equipaggiamenti consegnati gratuitamente dipende dal numero di
 
-b.
+giorni di servizio civile che restano da prestare.
+3 Equipaggiamenti supplementari possono essere consegnati alle persone soggette al
 
-designa gli oggetti che sono consegnati loro gratuitamente in proprietà;
+servizio civile dietro pagamento di un emolumento.
+4 L’organo d’esecuzione emana istruzioni concernenti l’utilizzazione e il trattamento
 
-c.
-
-disciplina la vendita di oggetti alla persona che presta servizio o agli istituti
-d’impiego.
-
+degli equipaggiamenti.
 Art. 86b
 
 Identificazione degli istituti d’impiego e degli impieghi di gruppo
@@ -2702,7 +2940,7 @@ scritti adeguati.
 
 identificati quali impieghi di servizio civile.
 
-Capitolo 8:162 Procedura per il riconoscimento quale istituto d’impiego
+Capitolo 8:176 Procedura per il riconoscimento quale istituto d’impiego
 Art. 87
 
 Domanda
@@ -2711,10 +2949,24 @@ Domanda
 1 Nella sua domanda, l’istituto richiedente deve dimostrare di adempiere le condi-
 
 zioni di cui agli articoli 2 a 6 LSC.
-2 Inoltre, l’istituto richiedente acclude alla domanda la documentazione seguente:
 
-161
-162
+173
+174
+175
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+176 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+42
+
+824.01
+
+Servizio civile. O
+
+2 Inoltre, l’istituto richiedente acclude alla domanda la documentazione seguente:
 
 a.
 
@@ -2738,15 +2990,6 @@ e.
 una prova della sua utilità pubblica; l’organo d’esecuzione può esentare da
 tale prova le istituzioni di diritto pubblico.
 
-Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-39
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 3 Le aziende agricole non sono tenute a presentare i documenti di cui al capoverso 2
 lettere a, b ed e. Esse comprovano di adempiere le condizioni di cui all’articolo 5
 o 6.
@@ -2757,9 +3000,24 @@ delle autorità locali o dell’organo di condotta competente. La conferma conti
 particolare indicazioni sul danno verificatosi e sul coordinamento tra l’impiego del
 servizio civile e di altri mezzi destinati a eliminare i danni nonché una stima delle
 spese.
-5 L’istituto richiedente illustra il tipo d’introduzione di cui hanno bisogno le persone
+5 L’istituto richiedente illustra:
 
-che prestano servizio civile e spiega in che modo possa coprire tale bisogno d’introduzione.
+a.
+
+il tipo d’introduzione di cui hanno bisogno le persone che prestano servizio
+civile e il modo in cui esso può coprire tale bisogno d’introduzione;
+
+b.
+
+quali impieghi richiedono esigenze particolari per quanto concerne la buona
+reputazione delle persone soggette al servizio civile;
+
+c.
+
+quali esigenze particolari richieste alla persona che presta servizio civile
+dall’impiego secondo il mansionario devono essere verificate dall’organo
+d’esecuzione.177
+
 6 L’istituto richiedente dichiara, quale istituto d’impiego, di volere rispettare i diritti
 
 e gli obblighi secondo la LSC e le sue ordinanze d’esecuzione.
@@ -2770,10 +3028,23 @@ Art. 87a
 Domanda presentata per via elettronica
 (art. 41 cpv. 1 LSC)
 
-1 L’istituto richiedente può presentare la sua domanda di riconoscimento quale isti-
+1 L’istituto richiedente può presentare per via elettronica la sua domanda di riconoscimento quale istituto d’impiego. Conferma la presentazione della stessa inviando
+successivamente una dichiarazione originale, firmata a mano, secondo l’articolo 87
+capoverso 6.178
 
-tuto d’impiego mediante trasmissione elettronica dei dati. Esso conferma la presentazione della domanda inviando successivamente una dichiarazione originale firmata
-di proprio pugno secondo l’articolo 87 capoverso 5.
+177
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+178 Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+
+43
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 2 Le proposte di modifica del riconoscimento non necessitano della dichiarazione di
 
 cui al capoverso 1.
@@ -2799,8 +3070,6 @@ Riconoscimento
 
 1 La decisione di riconoscimento contiene in particolare:
 
-40
-
 a.
 
 mansionari precisi con indicazione dei requisiti;
@@ -2808,10 +3077,6 @@ mansionari precisi con indicazione dei requisiti;
 b.
 
 il numero dei posti di lavoro autorizzati per ciascun mansionario;
-
-Servizio civile – O
-
-824.01
 
 c.
 
@@ -2852,13 +3117,19 @@ Verifica della decisione di riconoscimento
 1 L’organo d’esecuzione può verificare in qualsiasi momento la conformità della
 
 decisione di riconoscimento alle condizioni legali.
+44
+
+824.01
+
+Servizio civile. O
+
 2 L’organo d’esecuzione può esigere documenti e informazioni dall’istituto d’im-
 
 piego.
 Art. 92
 
 Adeguamento e revoca della decisione di riconoscimento
-(art. 23 cpv. 1 e 43 cpv. 4 LSC)163
+(art. 23 cpv. 1 e 43 cpv. 4 LSC)179
 
 1 L’organo d’esecuzione può adeguare la decisione di riconoscimento se l’istituto
 
@@ -2871,18 +3142,6 @@ al pagamento di tributi secondo l’articolo 46 LSC.
 
 consecutivi, nell’istituto d’impiego non hanno avuto luogo impieghi o vi hanno
 avuto luogo soltanto impieghi a titolo di prova.
-
-163
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3461).
-
-41
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
 4 L’organo
 
 d’esecuzione revoca la decisione di riconoscimento se l’istituto
@@ -2898,14 +3157,14 @@ viola ripetutamente singoli obblighi imposti dalla legge o dalle relative ordina
 
 c.
 
-non garantisce più, per altri motivi, l’esecuzione normale del servizio civile.164
+non garantisce più, per altri motivi, l’esecuzione normale del servizio civile.180
 
 4bis Se l’organo d’esecuzione viene a conoscenza di circostanze che potrebbero
 causare la revoca del riconoscimento, esso può revocare le convocazioni a impieghi
-già ordinate, ma la cui entrata in servizio non ha ancora avuto luogo.165
+già ordinate, ma la cui entrata in servizio non ha ancora avuto luogo.181
 4ter L’organo d’esecuzione procura immediatamente un nuovo impiego alla persona
 
-soggetta al servizio civile interessata da una revoca della convocazione.166
+soggetta al servizio civile interessata da una revoca della convocazione.182
 5 La revoca è decisa per una data in cui tutti i periodi d’impiego in corso siano termi-
 
 nati.
@@ -2916,11 +3175,30 @@ te preposta al mercato del lavoro e ad altri enti specializzati.
 
 verso 4 lettere b o c può presentare una nuova domanda di riconoscimento quale
 istituto d’impiego al più presto cinque anni dopo che la decisione di revoca è passata
-in giudicato.167
+in giudicato.183
+179
+180
+181
+182
+183
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3461).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3461).
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
+
+45
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
 
 Capitolo 9: Statuto dell’istituto d’impiego
 Sezione 1: Rapporti con le autorità
-Art. 93168
+Art. 93184
 
 Ispezioni nell’istituto d’impiego
 (art. 44 LSC)
@@ -2929,27 +3207,7 @@ Ispezioni nell’istituto d’impiego
 2 L’organo d’esecuzione comunica i risultati agli interessati in funzione del loro
 
 coinvolgimento.
-
-164
-165
-166
-167
-168
-
-42
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3461).
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
 Art. 94
-
-824.01
 
 Obbligo d’informare; notificazione dei giorni di servizio effettuati
 (art. 45 LSC)
@@ -2959,41 +3217,55 @@ Obbligo d’informare; notificazione dei giorni di servizio effettuati
 tutte le informazioni utili relative al servizio civile e gli consegna i documenti necessari. Gli comunica senza indugio avvenimenti particolari importanti.
 2 L’istituto d’impiego invia all’organo d’esecuzione, entro cinque giorni dalla fine
 
-del periodo di conteggio, la notificazione dei giorni di servizio.169
-Art. 95170
+del periodo di conteggio, la notificazione dei giorni di servizio.185
+Art. 95186
 
 Ammontare dei tributi dell’istituto d’impiego
 (art. 46 cpv. 1 LSC)
 
-1 L’organo
+1 Il tributo di un istituto d’impiego segue la tariffa progressiva secondo l’Appendice
 
-d’esecuzione stabilisce nella convocazione l’ammontare dei tributi
-secondo l’Appendice 2a.171
+2a. Il calcolo si basa sul relativo importo giornaliero secondo l’Appendice 2a applicabile all’inizio di un periodo di notifica.
+2 Durante i primi 26 giorni del periodo d’impiego, l’istituto d’impiego deve soltanto
 
-2 L’ammontare del tributo è pari al massimo al 25 per cento del salario lordo usuale
-
-nel luogo e nella professione che l’istituto d’impiego dovrebbe versare a un lavoratore per un’attività paragonabile, ma almeno a otto franchi per ogni giorno computabile. L’ammontare dei tributi secondo l’Appendice 2a è adeguato all’evoluzione dei
-salari non appena l’indice dei costi salariali aumenta di 5 punti base (base: 1.1.2004
-= 100 per cento).
-3 Durante i primi 26 giorni dell’impiego, l’istituto d’impiego deve la metà dei tributi.
-
-Art. 96172
+la metà dei tributi.
+Art. 96187
 
 Rinuncia alla riscossione di tributi
-(art. 46 cpv. 2 e 3 LSC)
+(art. 46 cpv. 1bis, 2 e 3 LSC)188
 
 1 L’organo d’esecuzione può rinunciare, integralmente o in parte, a riscuotere i tri-
 
 buti:
+
+184
+185
+186
+
 a.
 
 se, in un settore d’attività in una regione, l’offerta di posti di lavoro autorizzati copre meno del 50 per cento della domanda di possibilità d’impiego corrispondenti;
 
 b.
 
-... 173
+…189
 
-c.174 se ha proceduto a una convocazione d’ufficio, in casi motivati (art. 31a
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+187 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+188 Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+189 Abrogata dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
+
+46
+
+824.01
+
+Servizio civile. O
+
+c.190 se ha proceduto a una convocazione d’ufficio, in casi motivati (art. 31a
 cpv. 4).
 2 L’organo d’esecuzione prescinde dalla riscossione di tributi:
 
@@ -3006,29 +3278,11 @@ b.
 in caso di impieghi per i quali l’istituto d’impiego riceve aiuti finanziari in
 virtù dell’articolo 47 LSC;
 
-169
-170
-171
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-172 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-173 Abrogata dal n. I dell’O del 15 ott. 2008, con efetto dal 1° gen. 2009 (RU 2008 4877).
-174 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-
-43
-
-824.01
-
-Prestazione di lavoro di pubblico interesse
-
-c.175 se l’istituto d’impiego è un’azienda agricola privata o un’azienda
+c.191 se l’istituto d’impiego è un’azienda agricola privata o un’azienda
 d’estivazione il cui reddito non supera i 25 000 franchi annui;
-d.176 se si tratta di un impiego per l’aiuto in caso di catastrofe e di situazioni
-d’emergenza.
+d.192 se si tratta di un impiego per l’aiuto in caso di catastrofe e di situazioni
+d’emergenza;
+e.193 se l’istituto d’impiego è un ente della Confederazione.
 3 L’organo d’esecuzione riscuote tuttavia i tributi:
 
 a.
@@ -3038,13 +3292,13 @@ cui reddito individuale non supera i 25 000 franchi annui;
 
 b.
 
-se si tratta di aziende d’estivazione formate da diversi gestori privati indipendenti.177
+se si tratta di aziende d’estivazione formate da diversi gestori privati indipendenti.194
 
 4 Per calcolare il reddito di cui al capoverso 2 lettera c e al capoverso 3 lettera a,
 
 l’organo d’esecuzione si basa sul reddito imponibile tassato secondo i principi
 dell’imposta federale diretta e maggiorato di 500 franchi per ogni 10 000 franchi di
-sostanza imponibile secondo l’ultima tassazione definitiva.178
+sostanza imponibile secondo l’ultima tassazione definitiva.195
 Art. 97
 
 Aiuto finanziario a favore dell’istituto d’impiego
@@ -3054,11 +3308,36 @@ Aiuto finanziario a favore dell’istituto d’impiego
 
 tiene lavori nel settore d’attività «protezione dell’ambiente e della natura, cura del
 paesaggio» e alla cui realizzazione l’organo d’esecuzione è particolarmente interessato, se l’istituto d’impiego, malgrado comprovati sforzi di risparmio, non è in grado
-di garantirne integralmente il finanziamento, risultandone così pregiudicata l’attuabilità.179
+di garantirne integralmente il finanziamento, risultandone così pregiudicata l’attuabilità.196
 2 L’istituto d’impiego presenta la domanda all’organo d’esecuzione con un anticipo
 
 sufficiente rispetto all’inizio del progetto. La domanda è fatta in due esemplari e
 contiene in particolare le indicazioni seguenti:
+
+190
+191
+192
+193
+194
+195
+196
+
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4877).
+Introdotta dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+Introdotta dal n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+
+47
+
+824.01
+
+Prestazione di lavoro di pubblico interesse
+
 a.
 
 una descrizione completa del progetto;
@@ -3072,32 +3351,8 @@ c.
 la dimostrazione che sono state prese tutte le misure ragionevoli per limitare
 i costi;
 
-d.180 la prova che sono state valutate ed esaurite tutte le altre fonti di finanziamento;
-e.181 un piano di finanziamento completo che informi anche sul fabbisogno finanziario ancora scoperto.
-
-175
-176
-177
-178
-179
-180
-181
-
-44
-
-Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4877).
-Introdotta dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-
-Servizio civile – O
-
-824.01
-
+d.197 la prova che sono state valutate ed esaurite tutte le altre fonti di finanziamento;
+e.198 un piano di finanziamento completo che informi anche sul fabbisogno finanziario ancora scoperto.
 3 L’organo d’esecuzione sottopone per parere la domanda al servizio competente
 
 della Confederazione o del Cantone interessato. Tale servizio valuta, all’attenzione
@@ -3111,12 +3366,75 @@ prestano servizio civile.
 5 Il contributo federale è determinato sulla base del preventivo approvato del pro-
 
 getto, in forma forfettaria per giorno di servizio e fissando un importo massimo dei
-costi. L’aiuto finanziario non deve eccedere la metà dei costi preventivati computabili del progetto. Non sono computabili i costi del progetto sorti prima della presentazione della domanda.182
-6 Il pagamento avviene sulla base dei giorni di servizio prestati.183
+costi. L’aiuto finanziario non deve eccedere la metà dei costi preventivati computabili del progetto. Non sono computabili i costi del progetto sorti prima della presentazione della domanda.199
+6 Il pagamento avviene sulla base dei giorni di servizio prestati.200
 7 L’istituto d’impiego riferisce regolarmente all’organo d’esecuzione in merito allo
 
-svolgimento del progetto.184
-Art. 98185
+svolgimento del progetto.201
+Art. 97a202
+
+Materiale in prestito per l’identificazione degli istituti d’impiego
+(art. 40a LSC)
+
+1 L’organo d’esecuzione può dare in prestito a tutti gli istituti d’impiego targhe
+
+segnaletiche a scopo d’identificazione.
+2 Esso può dare in prestito agli istituti d’impiego, a scopo d’identificazione in caso
+
+di impieghi di gruppo, il seguente materiale:
+
+197
+198
+199
+200
+201
+202
+
+48
+
+a.
+
+vestiti impermeabili;
+
+b.
+
+colonne informative;
+
+c.
+
+altri oggetti adeguati per identificare gli istituti d’impiego.
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Introdotto dal n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
+
+824.01
+
+Servizio civile. O
+
+3 L’istituto
+
+d’impiego assume i costi risultanti dall’apposizione di informazioni
+relative all’istituto d’impiego sulle targhe segnaletiche e sulle colonne informative.
+
+4 Il materiale dato in prestito rimane di proprietà della Confederazione. Gli istituti
+
+d’impiego provvedono alla sua manutenzione. Se necessario, l’organo d’esecuzione
+può fornire il materiale sostitutivo.
+5 Gli istituti d’impiego danno in prestito alle persone che prestano servizio civile i
+
+vestiti impermeabili e li ritirano alla fine del periodo d’impiego.
+6 Gli istituti d’impiego e le persone che prestano servizio civile possono utilizzare il
+
+materiale in prestito soltanto per attività svolte nell’ambito del servizio civile e non
+possono venderlo né darlo in pegno.
+7 L’organo d’esecuzione emana istruzioni concernenti la restituzione del materiale
+
+dato in prestito.
+Art. 98203
 
 Enti della Confederazione quali istituti d’impiego
 (art. 44–47 LSC)
@@ -3135,45 +3453,43 @@ Delega a terzi del diritto d’impartire istruzioni
 (art. 49 cpv. 2 lett. b LSC)
 
 1 La delega a terzi del diritto d’impartire istruzioni è consentita solo se l’impiego a
-favore di terzi della persona che presta servizio civile è previsto nel mansionario.186
+favore di terzi della persona che presta servizio civile è previsto nel mansionario.204
 2 L’istituto d’impiego limita il diritto delegato d’impartire istruzioni nel tempo, nello
 
 spazio e nella materia e per quanto concerne i terzi beneficiari. Non è consentita una
-cessione integrale a terzi del diritto d’impartire istruzioni.187
+cessione integrale a terzi del diritto d’impartire istruzioni.205
 3 La delega del diritto d’impartire istruzioni non dispensa l’istituto d’impiego dai
 propri obblighi.
 
-182
-183
-184
-185
-186
-187
+4 L’istituto d’impiego è responsabile del modo con cui i terzi fanno uso del diritto
+
+d’impartire istruzioni, come pure dei loro atti e omissioni nei confronti di chi presta
+servizio civile.206
+5 L’istituto d’impiego informa la persona che presta servizio civile circa il diritto di
+
+terzi d’impartirle istruzioni.207
+203
+204
+205
+206
+207
 
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-45
+49
 
 824.01
 
 Prestazione di lavoro di pubblico interesse
 
-4 L’istituto d’impiego è responsabile del modo con cui i terzi fanno uso del diritto
-
-d’impartire istruzioni, come pure dei loro atti e omissioni nei confronti di chi presta
-servizio civile.188
-5 L’istituto d’impiego informa la persona che presta servizio civile circa il diritto di
-
-terzi d’impartirle istruzioni.189
 6 I terzi cui è stato delegato il diritto d’impartire istruzioni non possono subdelegare
 
-tale diritto ad altre persone o istituzioni.190
-Art. 99a191
+tale diritto ad altre persone o istituzioni.208
+Art. 99a209
 
 Diritto d’impartire istruzioni in caso d’impieghi di gruppo
 (art. 27 cpv. 5 e 49 LSC)
@@ -3193,7 +3509,7 @@ Cessione di diritti e obblighi
 
 senta all’organo d’esecuzione una domanda che, per ognuno degli istituti interessati,
 adempia i requisiti di cui all’articolo 87 capoversi 2 e 4.
-1bis L’organo d’esecuzione può sottoporre la domanda, per parere, all’autorità cantonale competente preposta al mercato del lavoro e ad altri enti specializzati.192
+1bis L’organo d’esecuzione può sottoporre la domanda, per parere, all’autorità cantonale competente preposta al mercato del lavoro e ad altri enti specializzati.210
 2 L’organo d’esecuzione decide sulla domanda nel quadro della procedura di ricono-
 
 scimento, nella convocazione o con decisione separata.
@@ -3207,10 +3523,10 @@ b.
 
 agli istituti interessati;
 
-c.193 agli enti secondo il capoverso 1bis che hanno espresso un parere.
+c.211 agli enti secondo il capoverso 1bis che hanno espresso un parere.
 d.
 
-...194
+…212
 
 4 L’accordo dell’organo d’esecuzione non vale come riconoscimento degli istituti
 
@@ -3221,31 +3537,27 @@ d’impiego rimane l’interlocutore dell’organo d’esecuzione. Esso è
 responsabile del rispetto dei diritti e degli obblighi da parte degli istituti beneficiari,
 come pure dei loro atti e omissioni nei confronti di chi presta servizio civile.
 
-188
-189
-190
-191
-192
-193
-194
+6 L’istituto che ha beneficiato della cessione dei diritti e degli obblighi non è auto-
 
-46
+rizzato a subdelegarli ad altri istituti.
 
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+208
+209
+210
+211
+212
+
+50
+
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-Servizio civile – O
-
 824.01
 
-6 L’istituto che ha beneficiato della cessione dei diritti e degli obblighi non è auto-
-
-rizzato a subdelegarli ad altri istituti.
+Servizio civile. O
 
 Capitolo 10:
 Disposizioni sulla responsabilità civile e disposizioni penali
@@ -3262,23 +3574,23 @@ Frode per eludere il servizio civile
 
 1 La persona soggetta al servizio civile che, allo scopo di sottrarre se stessa o altri in
 modo durevole o temporaneo all’adempimento del servizio civile, usa mezzi destinati a trarre in inganno l’organo d’esecuzione o un’altra autorità, è punita con la
-multa.195
+multa.213
 2 In casi di poca gravità l’infrazione è punita in via disciplinare.
 
 Capitolo 11: Prestazione di lavoro per rifiuto del servizio (art. 81 CPM)
-Art. 103196
+Art. 103214
 
 Termine per l’esecuzione della prestazione di lavoro
 (art. 11 LSC, art. 81 cpv. 3–5 CPM)
 
-1 Le persone astrette al lavoro effettuano un periodo d’impiego all’anno.197
+1 Le persone astrette al lavoro effettuano un periodo d’impiego all’anno.215
 2 Le persone astrette al lavoro che sono state escluse dall’esercito effettuano la loro
 prestazione di lavoro prima della prescrizione della pena di cui all’articolo 57 CPM.
 3 Le persone astrette al lavoro che non sono state escluse dall’esercito effettuano la
 
 loro prestazione di lavoro nel termine di tre anni da quando la sentenza del tribunale
 militare è passata in giudicato.
-Art. 104198
+Art. 104216
 
 Disposizioni della LSC non applicabili alla prestazione di lavoro
 (art. 81 cpv. 5 CPM)
@@ -3286,16 +3598,16 @@ Disposizioni della LSC non applicabili alla prestazione di lavoro
 L’articolo 9 lettera e e gli articoli 10 a 14 LSC non si applicano alle persone astrette
 al lavoro.
 
-195
+213
 
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-196 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-197 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+214 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+215 Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4877).
-198 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+216 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-47
+51
 
 824.01
 Art. 105
@@ -3314,7 +3626,7 @@ lavoro delle persone astrette al lavoro soggette al servizio di protezione civil
 
 astretta al lavoro non sia convocata al servizio di protezione civile durante i periodi
 d’impiego nell’ambito della prestazione di lavoro.
-Art. 106199
+Art. 106217
 
 Informazione delle autorità militari di controllo
 (art. 81 cpv. 5 CPM)
@@ -3329,7 +3641,7 @@ non escluse dall’esercito.
 lavoro non sia convocata in servizio militare durante i periodi d’impiego nell’ambito
 della prestazione di lavoro.
 
-Art. 107200
+Art. 107218
 
 Licenziamento dal servizio dopo l’adempimento della prestazione
 di lavoro
@@ -3345,14 +3657,14 @@ Violazione degli obblighi di servizio
 
 1 Le violazioni degli obblighi di servizio da parte di una persona astretta al lavoro
 
-sono giudicate secondo gli articoli 72 a 78 LSC.201
+sono giudicate secondo gli articoli 72 a 78 LSC.219
 2 Il giudice può escludere la persona colpevole dalla prestazione di lavoro.
 
-199
-200
-201
+217
+218
+219
 
-48
+52
 
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
@@ -3360,7 +3672,7 @@ Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
 824.01
 
-Servizio civile – O
+Servizio civile. O
 
 Capitolo 12: Esecuzione
 Art. 109
@@ -3373,7 +3685,7 @@ Mezzi ausiliari
 servizio civile.
 2 Può sottoscrivere le proprie decisioni con firme riprodotte meccanicamente.
 
-Art. 110202
+Art. 110220
 Art. 111
 
 Autorizzazione di regolamentazioni sperimentali
@@ -3387,30 +3699,30 @@ a.
 
 estensione dell’ambito di applicazione degli impieghi a titolo di prova (art. 33);
 
-b.203 prolungamento
+b.221 prolungamento
 
 e riduzione della durata minima dei periodi d’impiego
 
 (art. 37 e 38);
-c.204 estensione delle possibilità di effettuare periodi d’impiego di durata inferiore ai
+c.222 estensione delle possibilità di effettuare periodi d’impiego di durata inferiore ai
 26 giorni (art. 38);
-d.205 possibilità di suddividere ulteriormente il periodo d’impiego di lunga durata
+d.223 possibilità di suddividere ulteriormente il periodo d’impiego di lunga durata
 (art. 37);
-e.206 estensione dei motivi di congedo e della durata del congedo (art. 71);
-f.207 sperimentazione di possibilità alternative di tenere i dati destinati al controllo secondo l’articolo 75.
+e.224 estensione dei motivi di congedo e della durata del congedo (art. 71);
+f.225 sperimentazione di possibilità alternative di tenere i dati destinati al controllo secondo l’articolo 75.
 g.
 
-.. 208
+…226
 
 2 Esso delimita la durata delle regolamentazioni sperimentali.
 
-202
-203
-204
-205
-206
-207
-208
+220
+221
+222
+223
+224
+225
+226
 
 Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
@@ -3420,15 +3732,15 @@ Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 5215).
 
-49
+53
 
 824.01
-Art. 111a209
+Art. 111a227
 
 Prestazione di lavoro di pubblico interesse
 
 Ammonizione
-(art. 79 LSC, art. 4 della LF del 4 ott. 1974210 a sostegno di provvedimenti per
+(art. 79 LSC, art. 4 della LF del 4 ott. 1974228 a sostegno di provvedimenti per
 migliorare le finanze federali)
 
 1 L’organo d’esecuzione ammonisce per scritto le persone e istituzioni che, dopo un
@@ -3437,29 +3749,26 @@ sollecito scritto, non hanno onorato i loro debiti pecuniari nei suoi confronti 
 termine suppletorio loro prescritto.
 2 Chi è stato ammonito deve all’organo d’esecuzione una tassa di 50 franchi.
 
-Art. 111b211
+Art. 111b229
 
-Tassa per le convocazioni d’ufficio212
+Tassa per le convocazioni d’ufficio230
 (art. 46a LOGA)
 
 1 Per l’emanazione di una convocazione d’ufficio (art. 31a cpv. 4) l’organo d’ese-
 
-cuzione riscuote una tassa.213
+cuzione riscuote una tassa.231
 2 La tassa è calcolata in funzione del dispendio di tempo; tuttavia, essa non può
 
 eccedere i 400 franchi. Per ogni ora impiegata è fatturato un importo di 70 franchi.
-Art. 111c214
+Art. 111c232
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 (art. 46a LOGA)
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004215 sugli emolumenti (OgeEm).
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004233 sugli emolumenti (OgeEm).
 
-Capitolo 13:216 Disposizioni transitorie
-Art. 112 a 117
-Abrogati
-Art. 118 e 118bis 217
-Art. 118ter
+Capitolo 13: Disposizioni transitorie
+Art. 112234
 
 Persone condannate a una prestazione di lavoro
 (art. 83 cpv. 3 LSC)
@@ -3467,17 +3776,18 @@ Persone condannate a una prestazione di lavoro
 1 Le persone condannate a una prestazione di lavoro la forniscono in modo completo
 
 anche se hanno superato il limite d’età di cui all’articolo 11 capoverso 2 LSC.
-209
-210
-211
-212
-213
-214
-215
-216
-217
+2 Si applica l’articolo 103.
 
-50
+227
+228
+229
+230
+231
+232
+233
+234
+
+54
 
 Introdotto dal n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3083).
 RS 611.010
@@ -3488,20 +3798,16 @@ Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 200
 (RU 2008 4877).
 Introdotto n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2687).
 RS 172.041.1
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
-Abrogati dal n. IV 41 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
 
 824.01
 
-Servizio civile – O
+Servizio civile. O
 
-2 Si applica l’articolo 103.
+Art. 113235
 
-Art. 118quater218
-
-Impieghi di servizio civile di persone che hanno almeno
-trent’anni
+Impieghi di servizio civile di persone che hanno almeno trent’anni
 (art. 20 LSC)
 
 1 L’organo d’esecuzione può autorizzare una persona soggetta al servizio civile, su
@@ -3536,13 +3842,17 @@ suo datore di lavoro.
 d’esecuzione al più tardi entro il 31 dicembre 2007.
 3 L’articolo 46 capoverso 5 lettera b si applica per analogia.
 
-Art. 118quinquies219 Disposizione transitoria relativa alla modifica del 15 ottobre 2008
-1 Chiunque, prima del 1° gennaio 2009, è stato ammesso al servizio civile mediante
+Art. 114236
 
-una decisione passata in giudicato e ha compiuto 26 anni presta entro la fine del
+Disposizione transitoria relativa alla modifica del 15 ottobre 2008
+
+1 Chiunque è stato ammesso al servizio civile mediante una decisione passata in
+
+giudicato e ha compiuto 26 anni prima del 1° gennaio 2009 effettua entro la fine del
 2010 almeno un numero di giorni di servizio civile tale che, nel corso degli anni
-successivi, gli restano in media 26 giorni di servizio al massimo da prestare ogni
-anno fino al raggiungimento del limite d’età ordinario previsto all’articolo 11 LSC.
+successivi, gli restano in media ancora 26 giorni di servizio al massimo da prestare
+ogni anno fino al raggiungimento del limite d’età ordinario previsto all’articolo 11
+LSC.
 2 Le convocazioni e le pianificazioni dei periodi d’impiego decise prima del
 1° gennaio 2009 rimangono valide. Se una pianificazione dei periodi d’impiego non
 può essere attuata, occorre presentare una domanda di differimento del servizio. La
@@ -3550,20 +3860,80 @@ pianificazione dei periodi d’impiego è valida fintantoché il differimento de
 non è stato autorizzato.
 3 Il riconoscimento di istituti d’impiego attivi nel settore dell’agricoltura è valido
 
-fino alla scadenza della decisione di riconoscimento, dei contingenti accordati o dei
-mansionari.
+fino alla scadenza della durata di validità limitata della decisione di riconoscimento,
+dei contingenti accordati o dei mansionari.
 
-218
-219
+235
 
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3461).
-Introdotto dal n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+236 Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
 
-51
+55
 
 824.01
 
 Prestazione di lavoro di pubblico interesse
+
+Art. 115237
+
+Disposizioni transitorie relative alla modifica del 6 marzo 2009
+
+1 Gli istituti d’impiego che sono stati riconosciuti prima del 1° aprile 2009 notificano
+
+all’organo d’esecuzione entro il 30 giugno 2010:
+a.
+
+quali impieghi richiedono esigenze particolari per quanto concerne la buona
+reputazione di una persona soggetta al servizio civile;
+
+b.
+
+quali esigenze particolari richieste alla persona che presta servizio civile
+dall’impiego secondo il mansionario devono essere verificate dall’organo
+d’esecuzione.
+
+2 Se nella decisione di riconoscimento di un istituto d’impiego la categoria secondo
+l’Appendice 2a deve essere adeguata, l’istituto d’impiego paga il tributo fissato in
+base alla categoria stabilita in precedenza fino al passaggio in giudicato della modifica.
+
+Art. 116 e 117 238
+Art. 118 239
+Art. 118bis 240
+Art. 118ter 241
+Art. 118quater 242
+Art. 118quinquies 243
+
+237
+238
+239
+240
+
+241
+242
+243
+
+56
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1101).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 5215).
+Abrogato dal n. IV 41 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. IV 41 dell’O
+del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto
+dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5215). Abrogato dal n. I dell’O del
+6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+Introdotto dal n. I dell’O del 27 giu. 2007 (RU 2007 3461). Abrogato dal n. I dell’O del
+6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+Introdotto dal n. I dell’O del 15 ott. 2008 (RU 2008 4877). Abrogato dal n. I dell’O del
+6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1101).
+
+824.01
+
+Servizio civile. O
 
 Capitolo 14: Entrata in vigore
 Art. 119
@@ -3575,13 +3945,13 @@ art. 84 LSC)
 
 volta all’anno d’esenzione 1997.
 
-52
+57
 
 824.01
 
-Servizio civile – O
+Prestazione di lavoro di pubblico interesse
 
-Appendice 1220
+Appendice 1244
 (art. 9 cpv. 1 e 3)
 
 Numero massimo di persone che prestano servizio civile
@@ -3674,17 +4044,17 @@ Negli istituti con più di 50 collaboratori, il numero massimo di persone che pr
 servizio civile è inoltre determinato per ciascun settore dell’istituto d’impiego. In
 tale contesto si applicano le regole valide per l’istituto d’impiego come insieme.
 
-220
+244
+
+58
 
 Nuovo testo giusta il n. III cpv. 1 dell’O del 5 dic. 2003 (RU 2003 5215).
 
-53
-
 824.01
 
-Prestazione di lavoro di pubblico interesse
+Servizio civile. O
 
-Appendice 2221
+Appendice 2245
 (art. 53 cpv. 3 e 54 cpv. 2)
 
 Computo dei giorni non lavorativi (art. 53 cpv. 3) e dei giorni
@@ -3693,9 +4063,7 @@ d’assenza dovuta a malattia o infortunio (art. 54 cpv. 2)
 
 2.
 
-221
-
-54
+245
 
 Totale dei giorni da effettuare
 (durata complessiva o residua):
@@ -3775,18 +4143,25 @@ Giorni d’assenza computabili
 Nuovo testo giusta il n. III cpv. 1 dell’O del 5 dic. 2003 (RU 2003 5215). Aggiornato dal
 n. II dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 4877).
 
+59
+
 824.01
 
-Servizio civile – O
+Prestazione di lavoro di pubblico interesse
 
-Appendice 2a222
-(art. 95 cpv. 1 e 2)
+Appendice 2a246
+(art. 95 cpv. 1)
 
 Ammontare dei tributi in funzione del salario lordo
 Categoria
 
 Salario lordo paragonabile,
-in franchi svizzeri
+in franchi *
+
+Tributo in %
+
+Importo giornaliero
+in franchi **
 
 1
 2
@@ -3803,21 +4178,19 @@ in franchi svizzeri
 13
 
 da
-0 a 2499.–
-da 2500.– a 2999.–
-da 3000.– a 3499.–
-da 3500.– a 3999.–
-da 4000.– a 4499.–
-da 4500.– a 4999.–
-da 5000.– a 5499.–
-da 5500.– a 5999.–
-da 6000.– a 6499.–
-da 6500.– a 6999.–
-da 7000.– a 7499.–
-da 7500.– a 7999.–
-da 8000.– a 8499.–
-
-Tributo in %
+0 a 2624.–
+da 2625.– a 3149.–
+da 3150.– a 3674.–
+da 3675.– a 4199.–
+da 4200.– a 4724.–
+da 4725.– a 5249.–
+da 5250.– a 5774.–
+da 5775.– a 6299.–
+da 6300.– a 6824.–
+da 6825.– a 7349.–
+da 7350.– a 7874.–
+da 7875.– a 8399.–
+da 8400.–
 
 12
 12
@@ -3830,99 +4203,82 @@ Tributo in %
 25
 25
 25
-25
 
-Importo giornaliero
-in franchi svizzeri*
-
-Importo mensile
-in franchi svizzeri
-
-8.00
-10.00
-12.00
-15.15
-20.00
-25.50
-31.65
-38.50
-46.00
-54.10
-58.25
-62.50
-66.65
-
-240.00
-300.00
-360.00
-454.50
-600.00
-765.00
-949.50
-1155.00
-1380.00
-1623.00
-1747.50
-1875.00
-1999.50
+8.40
+10.50
+12.60
+15.90
+21.00
+26.75
+33.25
+40.40
+48.30
+56.85
+61.25
+65.60
+70.00
 
 *
+**
 
-Il tributo per giorno di servizio è calcolato moltiplicando il salario lordo mensile
-paragonabile per la percentuale del tributo e dividendo il prodotto per 30 giorni
+246
 
-222
+60
 
-Introdotta dal n. III cpv. 2 dell’O del 5 dic. 2003 (RU 2003 5215).
+Salario lordo usuale nel luogo e nella professione che l’istituto d’impiego dovrebbe versare a un lavoratore per un’attività paragonabile.
+Il tributo per giorno di servizio (importo giornaliero) è calcolato moltiplicando il salario lordo mensile paragonabile per la percentuale del
+tributo e dividendo il prodotto per 30 giorni. All’interno di ogni categoria vale un importo giornaliero uniforme che è calcolato sulla base del
+salario più basso della rispettiva categoria.
 
-55
+Introdotta dal n. III cpv. 2 dell’O del 5 dic. 2003 (RU 2003 5215). Nuovo testo giusta il
+n. II dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1101).
 
 824.01
 
-Prestazione di lavoro di pubblico interesse
+Servizio civile. O
 
 Appendice 3
 
 Abrogazione e modifica del diritto vigente
-1. L’ordinanza del 1° luglio 1992223 concernente la prestazione di lavoro
+1. L’ordinanza del 1° luglio 1992247 concernente la prestazione di lavoro
 degli obiettori di coscienza (OPL) è abrogata.
-2. Ordinanza del 9 maggio 1979224 sui compiti dei dipartimenti,
+2. Ordinanza del 9 maggio 1979248 sui compiti dei dipartimenti,
 dei gruppi e degli uffici
 Art. 13 n. 3 lett. l
-...
+…
 
-3. Ordinanza RIPOL del 19 giugno 1995225
+3. Ordinanza RIPOL del 19 giugno 1995249
 Art. 3 cpv. 1 lett. g e h
-...
+…
 
-4. Ordinanza del 24 novembre 1993226 concernente l’apprezzamento
+4. Ordinanza del 24 novembre 1993250 concernente l’apprezzamento
 medico dell’idoneità al servizio e dell’idoneità a prestare servizio
 (OAMIS)
 Art. 18 cpv. 3bis
 
-5. Ordinanza del 30 agosto 1995227 sulla tassa d’esenzione dal servizio
+5. Ordinanza del 30 agosto 1995251 sulla tassa d’esenzione dal servizio
 militare (OTEM)
 Titolo:
-...
-223
-224
+…
+247
+248
 
 [RU 1992 1516, 1994 3094, 1996 1477]
 [RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611,
 1992 2 art. 2 lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2,
 2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1.
 RU 2001 267 art. 32 lett. a].
-225 [RU 1995 3641, 1996 2685, 2000 2951, 2002 3151, 2004 4813, 2006 937. RU 2008 5013
+249 [RU 1995 3641, 1996 2685, 2000 2951, 2002 3151, 2004 4813, 2006 937. RU 2008 5013
 art. 24]
-226 [RU 1993 3306, 1994 2646 art. 74. RU 1998 2656 art. 55]
-227 RS 661.1. Ora: l’O sulla tassa d’esenzione dall’obbligo militare (OTEO). Le modifiche
+250 [RU 1993 3306, 1994 2646 art. 74. RU 1998 2656 art. 55]
+251 RS 661.1. Ora: l’O sulla tassa d’esenzione dall’obbligo militare (OTEO). Le modifiche
 qui appresso sono state inserite nell’O menzionata.
 
-56
-
-Servizio civile – O
+61
 
 824.01
+
+Prestazione di lavoro di pubblico interesse
 
 Nell’ingresso il termine «tassa d’esenzione dal servizio militare» è sostituito da
 «tassa d’esenzione dall’obbligo militare».
@@ -3938,57 +4294,63 @@ Negli articoli 15 capoverso 2 e 17 capoversi 1, 2 e 4 il termine «militari»è 
 da «militari e del servizio civile».
 Nell’articolo 47 capoverso 1 il termine «tasse» è sostituito da «emolumenti».
 Art. 15 periodo introduttivo, nonché cpv. 1 lett. d ed e
-...
+…
 Art. 54 cpv. 2 secondo periodo
-...
+…
 
-6. Ordinanza del 26 gennaio 1972228 concernente la legge sulla durata
+6. Ordinanza del 26 gennaio 1972252 concernente la legge sulla durata
 del lavoro (OLDL)
 Art. 14 cpv. 6 frase introduttiva
-...
+…
 Art. 23 lett. a
-...
+…
 
-228
+252
 
-RS 822.211. Le modifiche qui appresso sono state inserite nell’O menzionata.
+62
 
-57
+RS 822.211. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+Servizio civile. O
 
 824.01
 
-Prestazione di lavoro di pubblico interesse
-
-7. Ordinanza del 20 dicembre 1982229 sull’assicurazione contro gli
+7. Ordinanza del 20 dicembre 1982253 sull’assicurazione contro gli
 infortuni (OAINF)
 Art. 1 lett. d
 Abrogata
 Art. 23 cpv. 1
-...
+…
 Art. 24 cpv. 1
-...
+…
 
-8. Ordinanza del 10 novembre 1993230 sull’assicurazione militare
+8. Ordinanza del 10 novembre 1993254 sull’assicurazione militare
 (OAM)
 Art. 7a
-...
+…
 Art. 10 cpv. 2 e 4 primo periodo
-...
+…
 
-9. Ordinanza del 24 dicembre 1959231 sulle indennità per perdita di
+9. Ordinanza del 24 dicembre 1959255 sulle indennità per perdita di
 guadagno (OIPG)
 Art. 14 cpv. 4 e 5
 Art. 15 cpv. 1bis
-...
+…
 
-229
-230
-231
+253
+254
+255
 
-58
-
-RS 832.202. Le modifiche qui appresso sono state inserite nell’O menzionata.
-RS 833.11. Le modifiche qui appresso sono state inserite nell’O menzionata.
+RS 832.202. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 833.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 [RU 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1999 1854, 2002 723 appendice 2 n. 8
 3350, 3942, 2003 5215 n. II, 2004 4377. RU 2005 1251 art. 44 lett. a].
+
+63
+
+824.01
+
+64
+
+Prestazione di lavoro di pubblico interesse
