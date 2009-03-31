@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090101-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 1° gennaio 2009)
+del 25 settembre 1952 (Stato 1° aprile 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -715,7 +715,7 @@ Organi e disposizioni applicabili
 1 La presente legge è applicata dagli organi dell’assicurazione vecchiaia e superstiti
 
 con la collaborazione dei contabili degli stati maggiori e delle unità militari. Per la
-
+protezione civile l’applicazione avviene con la collaborazione dei contabili degli
 56
 57
 58
@@ -746,8 +746,8 @@ RS 836.1
 
 LF
 
-protezione civile l’applicazione avviene con la collaborazione dei contabili degli
-organi di protezione.64
+organi di protezione; per il servizio civile con la collaborazione dell’organo
+d’esecuzione del servizio civile e degli istituti d’impiego.64
 2 Per quanto la presente legge non disponga altrimenti, si applicano per analogia le
 
 disposizioni della legge sull’AVS65 concernenti i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle
@@ -772,6 +772,7 @@ indennità per perdita di guadagno 72 . È applicabile l’articolo 69 della leg
 sull’AVS73.
 
 64
+
 65
 66
 67
@@ -784,7 +785,8 @@ sull’AVS73.
 73
 
 Per. introdotto dall’art. 93 della LF del 23 mar. 1962 sulla protezione civile, in vigore dal
-1° gen. 1963 (RS 520.1).
+1° gen. 1963 [RU 1962 1131]. Nuovo testo giusta il n. II 2 della LF del 3 ott. 2008, in vigore
+dal 1° apr. 2009 (RU 2009 1093 1100; FF 2008 2255).
 RS 831.10
 RS 830.1
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal

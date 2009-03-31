@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090101-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. Januar 2009)
+vom 25. September 1952 (Stand am 1. April 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -705,9 +705,8 @@ d.
 gegebenenfalls an die Arbeitslosenversicherung.60
 
 1bis Die Beiträge sind je zur Hälfte von den Leistungsberechtigten und vom Ausgleichsfonds der Erwerbsersatzordnung zu tragen. Der Ausgleichsfonds vergütet
-überdies den Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel
-18 Absatz 1 des Bundesgesetzes vom 20. Juni 195261 über die Familienzulagen in
-der Landwirtschaft.62
+überdies den Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18 Absatz 1 des Bundesgesetzes vom 20. Juni 195261 über die Familienzulagen
+in der Landwirtschaft.62
 2 Der Bundesrat regelt die Einzelheiten und das Verfahren. Er kann bestimmte Per-
 
 sonengruppen von der Beitragspflicht ausnehmen und vorsehen, dass für kurze
@@ -762,8 +761,7 @@ Organe und anwendbare Bestimmungen
 
 1 Die Durchführung der Erwerbsersatzordnung erfolgt durch die Organe der Alters-
 
-und Hinterlassenenversicherung unter Mitwirkung der Rechnungsführer der militärischen Stäbe und Einheiten. Für den Zivilschutz erfolgt die Durchführung unter
-Mitwirkung der Rechnungsführer der Schutzorganisationen.67
+und Hinterlassenenversicherung unter Mitwirkung der Rechnungsführer der militärischen Stäbe und Einheiten. …67
 2 Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten sinngemäss die Vor-
 
 schriften des AHVG68 über die Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Zentrale Ausgleichsstelle und die Versichertennummer. Die
@@ -785,6 +783,7 @@ werden. Artikel 69 des AHVG75 findet Anwendung.
 65
 66
 67
+
 68
 69
 70
@@ -797,8 +796,9 @@ werden. Artikel 69 des AHVG75 findet Anwendung.
 
 SR 831.10
 SR 836.1
-Satz 2 eingefügt durch Art. 93 des BG vom 23. März 1962 über den Zivilschutz, in Kraft
-seit 1. Jan. 1963 [AS 1962 1089].
+Zweiter Satz eingefügt durch Art. 93 des BG vom 23. März 1962 über den Zivilschutz
+[AS 1962 1089]. Aufgehoben durch Ziff. II 2 des BG vom 3. Okt. 2008, mit Wirkung seit
+1. April 2009 (AS 2009 1093).
 SR 831.10
 SR 830.1
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
@@ -1024,7 +1024,9 @@ Bundesgesetz
 
 b.104 das Übereinkommen vom 4. Januar 1960105 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
+Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
+angepassten Fassung.
 2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
@@ -1133,8 +1135,8 @@ Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvert
 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
 Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
 SR 832.20 Anhang Ziff. 3. Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur
-formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437
-3452; BBl 2007 6121).
+formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008
+(AS 2008 3437 3452; BBl 2007 6121).
 AS 2005 1429; BBl 2002 7522, 2003 1112 2923
 
 Bundesgesetz
@@ -1151,9 +1153,7 @@ die Anspruchsdauer, die nach Artikel 16d zu diesem Zeitpunkt noch nicht abgelauf
 hen, fallen beim Inkrafttreten der Regelung über die Mutterschaftsentschädigung in
 diesem Gesetz dahin. Über diesen Zeitpunkt hinaus vorausbezahlte Prämien werden
 zurückerstattet.
-2 Der Taggeldanspruch für eine Niederkunft, die vorher erfolgt ist, bleibt vorbehal-
-
-ten.
+2 Der Taggeldanspruch für eine Niederkunft, die vorher erfolgt ist, bleibt vorbehalten.
 
 17
 

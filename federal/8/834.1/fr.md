@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090101-fr-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er janvier 2009)
+du 25 septembre 1952 (Etat le 1er avril 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -174,8 +174,7 @@ Allocation d’exploitation
 
 salariée un revenu supérieur à celui de leur activité indépendante, les personnes qui
 font du service et qui dirigent une entreprise en qualité de propriétaires, de fermiers
-ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise
-comme associés d’une société en nom collectif, associés indéfiniment responsables
+ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise comme associés d’une société en nom collectif, associés indéfiniment responsables
 d’une société en commandite ou membres d’une autre communauté de personnes
 visant un but lucratif et ne possédant pas la personnalité juridique.
 21
@@ -737,8 +736,9 @@ Organes et dispositions applicables
 
 1 L’application de la présente loi incombe aux organes de l’assurance-vieillesse et
 
-survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes
-de protection.65
+survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes de
+protection; pour le service civil, en collaboration avec l’organe d’exécution du
+service civil et les établissements d’affectation.65
 2 A moins que la présente loi n’en dispose autrement, les dispositions de la LAVS66
 concernant les employeurs, les caisses de compensation, le règlement des comptes et
 des paiements, la comptabilité, la révision des caisses et le contrôle des employeurs,
@@ -759,6 +759,7 @@ leurs affiliés (employeurs, personnes exerçant une activité lucrative indépe
 personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain73, peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS74 est applicable.
 
 65
+
 66
 67
 68
@@ -770,8 +771,9 @@ personnes n’exerçant aucune activité lucrative) des contributions aux frais 
 73
 74
 
-Deuxième phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile,
-en vigueur depuis le 1er janv. 1963 [RO 1962 1127].
+Phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile
+[RO 1962 1127]. Nouvelle teneur selon le ch. II 2 de la LF du 3 oct. 2008, en vigueur
+depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
 RS 831.10
 RS 830.1
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
@@ -995,8 +997,7 @@ vigueur selon l’accord sur la libre circulation des personnes
 
 Loi fédérale
 
-b.103 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange104 dans la version de l’Accord du 21 juin 2001 amendant la
+b.103 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange104 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -1004,9 +1005,10 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Chapitre 6105 Dispositions finales et transitoires
+Chapitre 6105
 Art. 29106
 
+Dispositions finales et transitoires
 Dispositions applicables
 
 Les dispositions de la LAVS107 concernant le traitement de données personnelles,
