@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d'organisation du Département de la justice, de la sécurité et des finances"
 lang: "fr"
-version: "2008-08-15"
-source: "https://www.lexfind.ch/tolv/56305/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/56306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'organisation du Département de la justice,
 de la sécurité et des finances
 
 Etat au
-15 août 2008
+er
+1 avril 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -57,7 +58,9 @@ b) le service de la justice
 des autorités régionales de conciliation;
 – l'office cantonal de la population;
 – le bureau des créances judiciaires;
-FO 2006 No 15
+o
+
+FO 2006 N 15
 1)
 RSN 152.100
 2)
@@ -65,24 +68,19 @@ RSN 152.100.0
 3)
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 4)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 13 août 2008 (FO 2008 N°
-39)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) , A du 13 août 2008 (FO 2008 N° 39)
+et A du 9 mars 2009 (FO 2009 N° 10)
 
 1
 
 152.100.01
 – le bureau des frais de justice;
 c) le service pénitentiaire
-–
-–
-–
-–
-
-l'office d'application des peines;
-la prison de la Chaux-de-Fonds;
-l’établissement d'exécution des peines de Bellevue;
-l’établissement d'exécution des peines de La Ronde;
-
+– l’office d’application des peines et mesures;
+– les établissements pénitentiaires des Montagnes neuchâteloises, soit
+l’établissement de détention La Promenade et l’établissement
+d’exécution des peines La Ronde;
+– l’établissement d’exécution des peines de Bellevue.
 d) le service de la probation
 e) la police cantonale
 – la gendarmerie;
@@ -125,20 +123,16 @@ l'office de perception;
 m) le service des communes
 n) l'administration de la Caisse de pensions de l'Etat
 o) le service de la gérance des immeubles.
+
+2
+
+152.100.01
 Conduite des
 opérations
 
 Art. 35) 1Les cheffes ou les chefs de service se réunissent une fois par mois
 dans un colloque présidé en principe par la cheffe ou le chef de département.
 Ces colloques sont organisés par domaine et composés comme suit:
-5)
-
-2
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 13 août 2008 (FO 2008 N°
-39)
-
-152.100.01
 a) Justice:
 –
 –
@@ -198,7 +192,6 @@ Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information, conformément à
 l'arrêté fixant les attributions et l'organisation des départements et de la
 chancellerie d'Etat, du 25 mai 2005.
-
 2
 
 Le secrétariat général a notamment pour tâches:
@@ -212,6 +205,15 @@ e) de coordonner et de contrôler les procédures financières;
 f) d'assumer les tâches lui incombant pour le département, en matière de
 ressources humaines;
 g) de veiller à la communication et à l'information interne et externe.
+
+5)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 13 août 2008 (FO 2008 N°
+39)
+
+3
+
+152.100.01
 Office
 d'organisation
 
@@ -233,9 +235,6 @@ services de l'administration cantonale.
 
 Il est chargé notamment:
 
-3
-
-152.100.01
 a) d'aider les unités administratives à améliorer leur efficience et leur efficacité;
 b) de soutenir les unités administratives dans leur organisation et leur gestion;
 c) de veiller à optimaliser
@@ -286,6 +285,7 @@ Le service de la justice assure les relations avec le pouvoir judiciaire.
 Il supervise et coordonne la gestion financière, administrative et des
 ressources humaines des greffes des tribunaux, du ministère public, des juges
 d'instruction et des autorités régionales de conciliation.
+
 3
 
 Il exécute par délégation les tâches confiées au département:
@@ -315,14 +315,7 @@ Art. 87)
 Le service pénitentiaire a pour tâches:
 
 a) de mettre en œuvre la politique pénitentiaire cantonale en collaboration
-avec les autorités judiciaires et administratives compétentes, fédérales et
-cantonales, et les services concernés de l'administration cantonale;
-b) d'assurer l'exécution des peines prononcées par les autorités judiciaires
-neuchâteloises et concordataires, ainsi que des peines déléguées;
-c) d'administrer les établissements de détention cantonaux.
-2
-
-Il assume le secrétariat de la commission de dangerosité.
+avec les autorités judiciaires et administratives compétentes, fédérales,
 
 6)
 7)
@@ -330,15 +323,37 @@ Il assume le secrétariat de la commission de dangerosité.
 4
 
 Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 9 mars 2009 (FO 2009 N° 10)
 
 152.100.01
+concordataires et cantonales, et les services concernés de l'administration
+cantonale;
+b) d’assurer l’exécution de la détention avant jugement (détention préventive)
+des personnes prévenues adultes prononcées par les magistrats
+neuchâtelois, ainsi que sur délégation des autorités concordataires, nonconcordataires ou fédérales;
+c) d'assurer l'application et l'exécution des peines et mesures privatives de
+liberté des personnes adultes, à l'exception des mesures selon l'article 60
+CPS, prononcées par les autorités judiciaires neuchâteloises, ainsi que sur
+délégation des autorités concordataires, non-concordataires ou fédérales;
+d) d'administrer les établissements pénitentiaires cantonaux.
+2
+
+Il assume le secrétariat de la commission de dangerosité.
+
 Service de
 probation
 
-Art. 98) Le service de probation exerce l'assistance de probation dans les cas
-où il est prévu par le code pénal suisse. Il assure en outre les prestations
-sociales et d'encadrement psychosocial en milieu pénitentiaire.
+Art. 98) Le service de probation exerce, en matière de probation, toutes les
+tâches prévues par le droit fédéral et le droit cantonal, en particulier:
+a) il garantit l’application de l’assistance de probation et le contrôle des règles
+de conduite ordonnées par une autorité judiciaire ou administrative;
+b) il assure, par une assistance continue, l’encadrement psychosocial des
+personnes inscrites dans un processus pénal, prévenues, détenues,
+libérées sous mandat en vue de leur réinsertion sociale et professionnelle;
+c) il veille à prévenir la commission de nouveaux délits;
+d) il assure l’exécution des mesures ambulatoires, à l’exception des cas
+prévus par l’article 60 CPS, à moins que le juge ne prononce une mesure
+d’assistance de probation.
 
 Police cantonale
 
@@ -359,6 +374,26 @@ et cantonales;
 b) en matière militaire:
 1. de la loi fédérale sur l'armée et l'administration militaire (LAAM), du
 3 février 199514);
+
+8)
+
+Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+10)
+RSN 561.1
+11)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+12)
+RS 520.1
+13)
+RSN 861.10
+14)
+RS 510.10
+9)
+
+5
+
+152.100.01
 2. de la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO),
 du 12 juin 195915), et de ses dispositions d'application fédérales et
 cantonales.
@@ -377,6 +412,7 @@ Il assume la mise en œuvre de l'organisation des secours lors de catastrophe
 en temps de paix, en application du règlement d'exécution de la loi
 d'application de la législation fédérale sur la protection de la population et sur
 la protection civile, du 25 mai 200516).
+
 Etablissements et
 installations
 militaires du
@@ -390,32 +426,6 @@ Service financier
 Art. 13 1Le service financier exécute la politique financière définie par le
 Grand Conseil et le Conseil d'Etat. Il est chargé de la préparation et du suivi de
 la planification financière, du budget et des comptes.
-
-8)
-
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-10)
-RSN 561.1
-11)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-12)
-RS 520.1
-13)
-RSN 861.10
-14)
-RS 510.10
-15)
-RS 661
-16)
-RSN 521.10
-17)
-Abrogé par A du 13 août 2008 (FO 2008 N° 39)
-9)
-
-5
-
-152.100.01
 2
 
 Il veille à l'application des principes de la gestion financière contenus dans la
@@ -440,20 +450,39 @@ c) l'impôt sur les successions et les donations entre vifs.
 Il est responsable du contrôle des demandes de restitution de l'impôt anticipé
 fédéral des personnes physiques et de l'application des traités internationaux
 pour éviter les doubles impositions.
+
 3
 
 Il procède également à l'évaluation des titres non cotés en bourse pour l'impôt
 sur la fortune et à l'estimation cadastrale des immeubles.
+
 4
 
 Dans le cadre de ses attributions, il est chargé de procéder aux investigations
 et enquêtes fiscales permettant d'assurer des taxations conformes à la loi,
 d'établir les rappels d'impôts, d'infliger les amendes pour soustractions fiscales
 et de dénoncer les actes délictueux au ministère public.
+
 5
 
 Il collabore, en matière fiscale, avec les parlementaires fédéraux, cantonaux
 et communaux.
+
+15)
+
+RS 661
+RSN 521.10
+17)
+Abrogé par A du 13 août 2008 (FO 2008 N° 39)
+18)
+RSN 601
+19)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+16)
+
+6
+
+152.100.01
 Service juridique
 
 Art. 1520) 1Le service juridique a pour tâches de traiter l'ensemble des
@@ -478,6 +507,7 @@ Son organisation fait l'objet d'un règlement spécial.
 Le service juridique assure l'organisation du Recueil systématique de la
 législation neuchâteloise et sa publication; il promeut la diffusion de la
 législation cantonale.
+
 Service des
 ressources
 humaines
@@ -489,17 +519,6 @@ et les adaptations nécessaires.
 
 Il comprend l'office de la formation continue.
 
-18)
-
-RSN 601
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-20)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-19)
-
-6
-
-152.100.01
 3
 
 Ses attributions et son organisation font l'objet d'un règlement spécial.
@@ -530,12 +549,25 @@ h) de gérer les bases de données relatives aux personnes et entreprises utiles
 à l'ensemble de l'administration;
 i) de contrôler l'application formelle de la loi cantonale sur la protection de la
 personnalité (LCPP), du 14 décembre 198222);
+
+20)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+22)
+RSN 150.30
+21)
+
+7
+
+152.100.01
 j) de gérer le réseau téléphonique de l'Etat et, en collaboration avec le service
 des bâtiments, le câblage des bâtiments.
 3
 
 Il collabore, en matière informatique, avec les partenaires fédéraux,
 cantonaux et communaux.
+
 Administration de
 la Caisse de
 pensions de l'Etat
@@ -568,25 +600,17 @@ b) la légalité des règlements de ces collectivités.
 
 Il gère la péréquation financière intercommunale et propose les aides
 financières octroyées par le fonds d'aide aux communes.
+
 3
 
 Il apporte un soutien technique aux collaborations intercommunales et aux
 fusions de communes.
-21)
 
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-RSN 150.30
-23)
-RSN 152.551
-22)
-
-7
-
-152.100.01
 4
 
 Il exerce en outre des tâches d'information, de conseil et de soutien aux
 communes, en matière juridique, financière et comptable.
+
 Dispositions
 d'exécution
 
@@ -613,10 +637,12 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-24)
+23)
+
+RSN 152.551
+FO 2002 N° 40
 25)
+FO 2000 N° 97
+24)
 
 8
-
-FO 2002 N° 40
-FO 2000 N° 97
