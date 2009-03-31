@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/50822/it"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/50826/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -212,8 +212,7 @@ Art.
 Disposizioni finali
 17
 
-Abrogazione del
-diritto previgente
+Abrogazione del diritto previgente
 
 I seguenti atti normativi vengono abrogati:
 a)
@@ -223,8 +222,8 @@ Decreto concernente l'assegnazione dei settori specifici ai dipartimenti del 15 
 b)
 
 Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici del 31 gennaio
-
 1995 4 .
+
 Art.
 
 18
@@ -239,7 +238,8 @@ Art.
 Entrata in vigore
 
 La presente ordinanza entra in vigore 6 insieme alla legge sull'organizzazione del Governo e dell'Amministrazione 7 .
-Appendice 1 (art. 10 e 11)
+Appendice 1
+(art. 10 e 11)
 Settori di competenza e articolazione dei Dipartimenti
 I.
 
@@ -472,15 +472,19 @@ naturalizzazioni
 
 stato civile
 
+–
+
+8 gratuito patrocinio (presa di posizione in procedure civili)
+
 Avvocatura e notariato
 
 Sicurezza
-a)
 
-Polizia cantonale
+a)
 
 b)
 
+Polizia cantonale
 –
 
 compiti generali di polizia
@@ -602,8 +606,6 @@ Stati maggiori comunali di direzione
 Sanità
 a)
 
-b)
-
 Case per anziani e di cura
 –
 
@@ -612,6 +614,8 @@ sussidi
 –
 
 pianificazione
+
+b)
 
 Sepolture
 
@@ -748,10 +752,9 @@ c)
 Archivio di Stato e Biblioteca cantonale
 
 d)
+C.
 
 Musei cantonali
-
-C.
 
 Protezione dell'ambiente
 a)
@@ -841,6 +844,10 @@ legislazione (imposte generali)
 
 imposte comunali
 
+–
+
+9 gratuito patrocinio (obbligo di rimborso in procedure amministrative, civili e penali)
+
 g)
 
 Informatica
@@ -872,16 +879,6 @@ Costruzione e manutenzione strade
 
 progettazione
 
-–
-
-manutenzione delle strade
-
-–
-
-direzione generale dei lavori
-
-–
-
 B.
 
 C.
@@ -891,6 +888,16 @@ D.
 E.
 
 6.
+
+–
+
+manutenzione delle strade
+
+–
+
+direzione generale dei lavori
+
+–
 
 acquisto terreni e amministrazione
 
@@ -916,7 +923,7 @@ Sfruttamento della forza idrica
 
 b)
 
-Sfruttamento dell'energia e consulenza energetica 8
+Sfruttamento dell'energia e consulenza energetica 10
 
 c)
 
@@ -1037,7 +1044,7 @@ Articolazione dei Dipartimenti e della Cancelleria dello Stato
 
 DIPARTIMENTO DELL'ECONOMIA PUBBLICA E SOCIALITà
 
-Il Dipartimento dell'economia pubblica e socialità si articola 9 come segue:
+Il Dipartimento dell'economia pubblica e socialità si articola 11 come segue:
 a)
 
 Segretariato del Dipartimento
@@ -1083,7 +1090,7 @@ Istituto delle assicurazioni sociali
 
 DIPARTIMENTO DI GIUSTIZIA, SICUREZZA E SANITà
 
-Il Dipartimento di giustizia, sicurezza e sanità si articola 10 come segue:
+Il Dipartimento di giustizia, sicurezza e sanità si articola 12 come segue:
 a)
 
 Segretariato del Dipartimento
@@ -1129,8 +1136,7 @@ Assicurazione fabbricati
 
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E PROTEZIONE DELL'AMBIENTE
 
-Il Dipartimento dell'educazione, cultura e protezione dell'ambiente 11 si articola come segue:
-
+Il Dipartimento dell'educazione, cultura e protezione dell'ambiente 13 si articola come segue:
 a)
 
 Servizi dipartimentali (incl. Ufficio di coordinamento per le pari opportunità)
@@ -1166,13 +1172,13 @@ Alta scuola pedagogica
 
 c)
 
-12 Scuola universitaria per la tecnica e l'economia
+14 Scuola universitaria per la tecnica e l'economia
 
 4.
 
 DIPARTIMENTO DELLE FINANZE E DEI COMUNI
 
-Il Dipartimento delle finanze e dei comuni si articola 13 come segue:
+Il Dipartimento delle finanze e dei comuni si articola 15 come segue:
 a)
 
 Segretariato del Dipartimento
@@ -1214,7 +1220,7 @@ Cassa cantonale pensioni
 
 DIPARTIMENTO COSTRUZIONI, TRASPORTI E FORESTE
 
-Il Dipartimento costruzioni, trasporti e foreste si articola 14 come segue:
+Il Dipartimento costruzioni, trasporti e foreste si articola 16 come segue:
 a)
 
 Segretariato del Dipartimento
@@ -1259,7 +1265,7 @@ Servizi generali
 
 c)
 
-15 Segreteria Direzione della Cancelleria
+17 Segreteria Direzione della Cancelleria
 
 d)
 
@@ -1301,15 +1307,15 @@ CSC 170.300
 
 8
 
-Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 mag. 2007
+Introduzione giusta art. 8 n. 1 dell'ordinanza sull'onorario degli avvocati; CSC 310.250; entrata in vigore il 1° aprile 2009
 
 9
 
-Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+Introduzione giusta art. 8 n. 1 dell'ordinanza sull'onorario degli avvocati; CSC 310.250; entrata in vigore il 1° aprile 2009
 
 10
 
-Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 mag. 2007
 
 11
 
@@ -1317,7 +1323,7 @@ Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
 12
 
-Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
 13
 
@@ -1325,8 +1331,16 @@ Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
 14
 
-Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
 15
+
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+16
+
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+17
 
 Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
