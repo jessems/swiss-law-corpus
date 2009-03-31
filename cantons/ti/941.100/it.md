@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/111093/it"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/111103/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -27,56 +27,56 @@ facilitarne la gestione, per rispondere ai bisogni di svago e di ricreazione deg
 popolazione residente.
 2Essa mira in particolare ad aumentare la capacità concorrenziale del Ticino tramite la
 promozione coordinata ed il sostegno alla realizzazione di prestazioni e prodotti di qualità.
-3Le autorità e gli enti competenti per l’ applicazione della presente legge promuovono il
+3Le autorità e gli enti competenti per l’applicazione della presente legge promuovono il
 turismo su tutto il territorio cantonale, valorizzando le peculiarità regionali ed assicurando agli
 ospiti e alla popolazione la necessaria informazione ed assistenza.
 TITOLO II
 Capitolo primo
 Competenze
 In generale
-1L’ applicazione della presente legge è di competenza:
+1L’applicazione della presente legge è di competenza:
 Art. 2
 a) del Consiglio di Stato;
-b) dell’ Ente ticinese per il turismo (detto in seguito ETT);
+b) dell’Ente ticinese per il turismo (detto in seguito ETT);
 c) degli Enti turistici locali (detti in seguito ETL).
-2Il Consiglio di Stato, l’ ETT e gli ETL possono avvalersi della collaborazione di altri enti e
+2Il Consiglio di Stato, l’ETT e gli ETL possono avvalersi della collaborazione di altri enti e
 associazioni privati e pubblici.
 Stato
 Art. 3
 Il Consiglio di Stato ha i seguenti compiti:
 a)
-approva e sostiene la politica turistica cantonale, deﬁnita dall’ ETT in collaborazione con
+approva e sostiene la politica turistica cantonale, deﬁnita dall’ETT in collaborazione con
 gli ETL e gli operatori turistici, e ne segue regolarmente lo sviluppo;
 b)
 coordina la politica turistica con le altre politiche settoriali e le attività degli altri enti di
 diritto pubblico in questo settore;
 c) stabilisce il ﬁnanziamento adeguato per il sostegno pubblico alla realizzazione di progetti
-destinati a migliorare l’ offerta turistica, nonché alle attività di promozione del turismo;
+destinati a migliorare l’offerta turistica, nonché alle attività di promozione del turismo;
 d) sottopone al Gran Consiglio, ogni quattro anni, la richiesta del credito quadro destinato a
-sussidiare gli investimenti e, annualmente, un rendiconto relativo all’ utilizzazione degli
+sussidiare gli investimenti e, annualmente, un rendiconto relativo all’utilizzazione degli
 aiuti finanziari stanziati;
 e)
 concede gli aiuti ﬁnanziari ai sensi della presente legge, tenuto conto della politica
-turistica cantonale e del preavviso dell’ ETT;
+turistica cantonale e del preavviso dell’ETT;
 f)
-ﬁssa le tasse per il turismo e, su richiesta dell’ ETT, le adegua all’ indice nazionale dei
+ﬁssa le tasse per il turismo e, su richiesta dell’ETT, le adegua all’indice nazionale dei
 prezzi al consumo;
 g)
-stimola e sostiene la sensibilizzazione della popolazione ticinese sull’ importanza del
+stimola e sostiene la sensibilizzazione della popolazione ticinese sull’importanza del
 turismo;
 h)
 provvede alla formazione ed al perfezionamento professionale in collaborazione con le
-associazioni di categoria e l’ ETT;
+associazioni di categoria e l’ETT;
 i)
 ﬁssa il comprensorio degli ETL riconosciuti, stimola la collaborazione attiva fra di essi e
-con l’ ETT, provvede su domanda o d’ ufficio alla loro fusione;
+con l’ETT, provvede su domanda o d’ufficio alla loro fusione;
 l)
-esercita la vigilanza sulla riscossione e sull’ impiego delle tasse per il turismo da parte
-dell’ ETT e degli ETL.
+esercita la vigilanza sulla riscossione e sull’impiego delle tasse per il turismo da parte
+dell’ETT e degli ETL.
 Ente ticinese per il turismo (ETT)
 1
 
-1L’ ETT promuove il turismo e provvede al coordinamento delle attività turistiche
+1L’ETT promuove il turismo e provvede al coordinamento delle attività turistiche
 Art. 4
 nel Cantone.
 2Esso ha inoltre i seguenti compiti:
@@ -87,9 +87,9 @@ c)
 deﬁnire ed attuare la strategia marketing del turismo ticinese, in collaborazione con gli
 ETL;
 d)
-stimolare e coordinare l’ oﬀerta turistica in base a criteri di qualità, tenuto conto delle
-tendenze del mercato e d’ intesa con le associazioni di categoria;
-e) elaborare all’ indirizzo del Consiglio di Stato le richieste di concessione degli aiuti pubblici
+stimolare e coordinare l’oﬀerta turistica in base a criteri di qualità, tenuto conto delle
+tendenze del mercato e d’intesa con le associazioni di categoria;
+e) elaborare all’indirizzo del Consiglio di Stato le richieste di concessione degli aiuti pubblici
 e formulare i relativi preavvisi tenendo conto del parere degli ETL interessati;
 f)
 gestire gli aiuti concessi dal Consiglio di Stato e informarlo regolarmente sulla situazione
@@ -108,19 +108,17 @@ istituire e/o partecipare come socio a società private o pubbliche di vendita o
 scopi turistici.
 
 Enti turistici locali (ETL)
-1Gli ETL provvedono all’ informazione e all’ assistenza al turista nonché all’
+1Gli ETL provvedono all’informazione e all’assistenza al turista nonché
 Art. 5
-animazione dell’ offerta turistica nel loro comprensorio.
+all’animazione dell’offerta turistica nel loro comprensorio.
 2Essi hanno inoltre i seguenti compiti:
 a)
 elaborare le strategie di sviluppo turistico e di qualità del prodotto per il proprio
 comprensorio, tenendo conto della politica turistica cantonale;
-b)
-creare e migliorare le infrastrutture ed i servizi d’ interesse turistico nel loro
-comprensorio;
+b) creare e migliorare le infrastrutture ed i servizi d’interesse turistico nel loro comprensorio;
 c)
 partecipare alla deﬁnizione ed alla attuazione della strategia marketing del turismo
-ticinese, in collaborazione con l’ ETT;
+ticinese, in collaborazione con l’ETT;
 d)
 curare la rete dei sentieri come previsto dalla Legge sui percorsi pedonali ed i sentieri
 escursionistici;
@@ -128,8 +126,8 @@ e)
 curare i rapporti istituzionali con i comuni e raﬀorzare gli interessi del turismo nel loro
 comprensorio;
 f)
-incassare la tassa di soggiorno, la tassa di promozione sull’ alloggio ed il contributo
-comunale ed assicurare il versamento all’ ETT della sua quota parte come ad art. 11;
+incassare la tassa di soggiorno, la tassa di promozione sull’alloggio ed il contributo
+comunale ed assicurare il versamento all’ETT della sua quota parte come ad art. 11;
 g)
 istituire e/o partecipare come soci a società private o pubbliche di vendita o aventi altri
 scopi turistici.
@@ -137,42 +135,42 @@ Capitolo secondo
 Enti turistici
 A. Natura giuridica
 In generale
-1L’ ETT e gli ETL sono corporazioni di diritto pubblico alle quali possono aderire
+1L’ETT e gli ETL sono corporazioni di diritto pubblico alle quali possono aderire
 Art. 6
 persone fisiche e giuridiche di diritto privato e pubblico.
 2Ogni socio è tenuto al pagamento di una quota annua, il cui importo è ﬁssato dagli statuti
 degli enti.
-3Gli statuti degli enti sono sottoposti all’ approvazione del Consiglio di Stato.
+3Gli statuti degli enti sono sottoposti all’approvazione del Consiglio di Stato.
 B. Organizzazione
 Organi
 Art. 7
 Gli organi degli enti sono:
-a) l’ assemblea generale;
+a) l’assemblea generale;
 b) il consiglio di amministrazione;
 c) la direzione;
-d) l’ ufficio esterno di revisione o la commissione interna di revisione dei conti.
+d) l’ufficio esterno di revisione o la commissione interna di revisione dei conti.
 ETT
-1Il Cantone e gli ETL sono membri di diritto dell’ ETT.
+1Il Cantone e gli ETL sono membri di diritto dell’ETT.
 Art. 8
-2Nell’ assemblea ogni socio ha diritto almeno ad 1 voto. Un secondo voto è attribuito ai soci
-
+2Nell’assemblea ogni socio ha diritto almeno ad 1 voto. Un secondo voto è attribuito ai soci
 che pagano, giusta la presente legge o volontariamente, un ulteriore contributo determinato
-dallo statuto dell’ ETT.
+
+dallo statuto dell’ETT.
 3Il consiglio di amministrazione si compone di 15 membri di cui 7 nominati dal Consiglio di
 Stato.
-4La sede dell’ ETT è Bellinzona.
+4La sede dell’ETT è Bellinzona.
 ETL
 1I Comuni sono membri di diritto degli ETL.
 Art. 9
-2Nell’ assemblea ogni socio ha diritto ad 1 voto.
+2Nell’assemblea ogni socio ha diritto ad 1 voto.
 3Il numero dei membri del consiglio di amministrazione può variare da un minimo di 5 ad un
 massimo di 15.
 4Ogni ETL stabilisce la propria sede e deve avere un ufficio permanente.
 
 Funzionamento e competenze
-1Gli ETL tengono la contabilità seguendo il piano contabile definito dall’ ETT.
+1Gli ETL tengono la contabilità seguendo il piano contabile definito dall’ETT.
 Art. 10
-2Negli enti turistici i rapporti d’ impiego sono regolati dal diritto privato.
+2Negli enti turistici i rapporti d’impiego sono regolati dal diritto privato.
 3I consiglieri di amministrazione degli enti turistici possono rimanere in carica per un periodo
 massimo di 12 anni, ma in ogni caso non oltre i 70 anni di età.
 4Per il resto, il funzionamento e le competenze degli enti sono stabiliti dal regolamento.
@@ -181,18 +179,20 @@ Capitolo primo
 Finanziamento
 A. Enti turistici
 ETT
-Art. 11[1]
-L’ ETT è finanziato:
+[1]
+Art. 11
+L’ETT è finanziato:
 a) con il contributo ricorrente dello Stato;
 b) con il 70% della tassa di promozione incassata presso i datori di alloggio;
 c)
 con la tassa di promozione incassata presso gli esercizi pubblici senza alloggio ed i
 beneficiari di sussidi cantonali;
 d) con la quota parte della tassa cantonale prelevata secondo gli art. 43 della Legge federale
-sul gioco d’ azzardo e sulle case da gioco del 18 dicembre 1998 e art. 12 della Legge di
+sul gioco d’azzardo e sulle case da gioco del 18 dicembre 1998 e art. 12 della Legge di
 applicazione della Legge federale sul commercio ambulante e della Legge federale sul
-gioco d’ azzardo e sulle case da gioco. L’ importo è pari allo 0,9% del prodotto lordo dei
-giochi.[2]
+gioco d’azzardo e sulle case da gioco. L’importo è pari allo 0,9% del prodotto lordo dei
+[2]
+giochi.
 e) con le quote dei soci e gli eventuali contributi volontari;
 f)
 con i proventi delle partecipazioni a società commerciali aventi scopi turistici;
@@ -204,32 +204,33 @@ a) con la tassa di soggiorno;
 b) con il 20% della tassa di promozione incassata presso i datori di alloggio;
 c) con i contributi comunali per il turismo;
 d) con le quote dei soci e gli eventuali contributi volontari;
-e) con il contributo annuo dello Stato giusta l’ art. 14 della Legge sui percorsi pedonali ed i
+e)
+con il contributo annuo dello Stato giusta l’art. 14 della Legge sui percorsi pedonali ed i
 sentieri escursionistici;
 f)
 con i proventi delle partecipazioni a società commerciali aventi scopi turistici;
 g) con la fatturazione a terzi di prestazioni che esulano da quelle ordinarie.
 Fondo di funzionamento
-1L’ ETT costituisce e gestisce un fondo di funzionamento a cui possono attingere
+1L’ETT costituisce e gestisce un fondo di funzionamento a cui possono attingere gli
 Art. 13
-gli ETL che non dispongono dei mezzi ﬁnanziari suﬃcienti per svolgere i compiti previsti dall’
-art. 5.
+ETL che non dispongono dei mezzi ﬁnanziari suﬃcienti per svolgere i compiti previsti dall’art.
+5.
 2Questo fondo è alimentato da un prelevamento pari al 10% della tassa di promozione
 incassata presso i datori di alloggio.
 3Gli ETL possono ricorrere al fondo soltanto per far fronte a bisogni reali corrispondenti agli
 obiettivi della politica turistica cantonale e debitamente comprovati.
-4L’ eventuale saldo del fondo è destinato al ﬁnanziamento di attività promozionali a favore del
+4L’eventuale saldo del fondo è destinato al ﬁnanziamento di attività promozionali a favore del
 turismo in Ticino.
 B. Tasse per il turismo
 In generale
 1
 
-1Sull’ insieme del territorio cantonale vengono prelevate le seguenti tasse:
+1Sull’insieme del territorio cantonale vengono prelevate le seguenti tasse:
 Art. 14
 a) la tassa di soggiorno;
 b) la tassa di promozione;
 c) il contributo comunale per il turismo.
-2Le modalità di addebitamento e di riscossione delle tasse, l’ elenco delle diverse categorie di
+2Le modalità di addebitamento e di riscossione delle tasse, l’elenco delle diverse categorie di
 alloggio che vi sono assoggettate e gli importi ﬁssi per categoria sono stabiliti dal
 regolamento.
 
@@ -237,7 +238,7 @@ Tassa di soggiorno
 a. destinazione
 1La tassa di soggiorno è destinata esclusivamente al ﬁnanziamento delle
 Art. 15
-infrastrutture turistiche, dell’ assistenza al turista, dell’ informazione e dell’ animazione.
+infrastrutture turistiche, dell’assistenza al turista, dell’informazione e dell’animazione.
 b. assoggettamento
 2Sono soggette al pagamento della tassa di soggiorno tutte le persone che pernottano in un
 Comune che non è quello del domicilio ai sensi del Codice civile svizzero, come ospiti in
@@ -246,10 +247,10 @@ campeggi, alloggi collettivi, capanne, appartamenti e case di vacanza privati, �
 ed altri stabilimenti o veicoli analoghi.
 c. incasso
 3I datori di alloggio e i proprietari di appartamenti e case di vacanza date in locazione sono
-responsabili dell’ incasso della tassa di soggiorno e del suo riversamento all’ ETL.
+responsabili dell’incasso della tassa di soggiorno e del suo riversamento all’ETL.
 d. aliquote per pernottamento
-4L’ importo della tassa di soggiorno, diﬀerenziato in funzione delle categorie di alloggio, è di
-fr. 0.25 al minimo e di fr. 2.50 al massimo per pernottamento.
+4L’importo della tassa di soggiorno, diﬀerenziato in funzione delle categorie di alloggio, è di fr.
+0.25 al minimo e di fr. 2.50 al massimo per pernottamento.
 e. esenzioni
 1Sono esenti dal pagamento della tassa di soggiorno:
 Art. 16
@@ -258,7 +259,7 @@ b)
 le persone che pernottano gratuitamente presso familiari non assoggettati alla tassa di
 soggiorno;
 c) gli allievi e gli studenti che frequentano istituti scolastici privati riconosciuti dallo Stato ai
-sensi della legislazione scolastica e professionale e della Legge sull’ Università della
+sensi della legislazione scolastica e professionale e della Legge sull’Università della
 Svizzera italiana e sulla Scuola universitaria professionale della Svizzera italiana, durante
 il periodo scolastico;
 d)
@@ -267,19 +268,19 @@ legislazione sociale e sanitaria;
 e) le persone che beneﬁciano di un permesso di soggiorno in un comune che non è quello di
 domicilio;
 f)
-i membri dell’ esercito, della protezione civile o di altri organismi simili quando sono in
+i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in
 servizio comandato;
 g) i lavoratori stagionali nella località dove pernottano esclusivamente per ragioni di lavoro;
 h) il personale addetto ai lavori pubblici o privati quando pernotta in dormitori di cantiere.
-2L’ ETT, sentito il preavviso degli ETL interessati, può inoltre accordare l’ esenzione in casi
-particolari, quando risulta evidente che il motivo del soggiorno dell’ ospite non è
+2L’ETT, sentito il preavviso degli ETL interessati, può inoltre accordare l’esenzione in casi
+particolari, quando risulta evidente che il motivo del soggiorno dell’ospite non è
 preminentemente turistico.
 f. importo annuale fisso e obbligatorio
 per appartamenti e case di vacanza
 1I proprietari di appartamenti o di case di vacanza, così come i membri delle loro
 Art. 17
 famiglie, pagano una tassa di soggiorno nella forma di un importo annuale ﬁsso. Questo
-importo è compreso fra fr. 15.-- e fr. 100.-- per letto, a secondo dell’ oﬀerta turistica esistente
+importo è compreso fra fr. 15.-- e fr. 100.-- per letto, a secondo dell’oﬀerta turistica esistente
 nel comprensorio dell’ ETL dove è ubicato la residenza.
 2Al pagamento dell’ importo annuale ﬁsso sono pure tenuti gli ospiti che hanno in usufrutto o
 che affittano appartamenti o case di vacanza per un periodo superiore a 3 mesi.
@@ -290,21 +291,26 @@ Art. 18
 turistica.
 b. assoggettamento
 2Sono soggetti al pagamento della tassa tutti i datori di alloggio, gli esercizi pubblici senza
-alloggio ed i beneficiari di sussidi cantonali giusta la presente legge.[3]
+[3]
+alloggio ed i beneficiari di sussidi cantonali giusta la presente legge.
 c. aliquote per pernottamento
+1
+
 1L’ importo della tassa, diﬀerenziato in funzione delle categorie di alloggio, è di fr.
 Art. 19
-
 0.20 al minimo e di fr. 2.-- al massimo per pernottamento.
 d. aliquote per gli esercizi pubblici
 2Il 45% dell’ importo annuo della patente o del permesso pagato dagli esercizi pubblici senza
 alloggio, dai grotti e dai canvetti, giusta la legislazione cantonale sugli esercizi pubblici, è
-destinato alla promozione turistica.[4]
+[4]
+destinato alla promozione turistica.
 e. aliquote per i beneficiari di sussidi
 3I beneﬁciari di sussidi cantonali possono essere assoggettati ad una tassa annuale di fr. 300.- al minimo e di fr. 3’000.-- al massimo, per una durata non superiore a 30 anni, calcolata in
 funzione del tipo di attività sussidiata. I parametri dell’ assoggettamento, la durata e le
 relative tasse sono stabilite dal regolamento.
-4...[5]
+[5]
+4...
+
 Contributo comunale
 a. destinazione
 1Il Contributo comunale è destinato al finanziamento delle attività degli ETL.
@@ -338,6 +344,12 @@ Piano finanziario degli investimenti.
 4I sussidi per le attività di cui al cpv. 1, il contributo ricorrente dello Stato per l’ ETT di cui all’
 art. 11 e gli incentivi ﬁnanziari per agevolare le fusioni tra ETL di cui all’ art. 36 sono
 determinati annualmente in sede di preventivo.
+5Il Consiglio di Stato determina la data entro la quale sono da inoltrare le richieste di
+[6]
+sussidio.
+6Le richieste di sussidio sono valutate singolarmente ed in seguito complessivamente in base
+[7]
+ad un ordine di priorità.
 Forma del sussidio
 Art. 23
 Lo Stato può concedere sussidi nelle seguenti forme:
@@ -351,15 +363,19 @@ Nella decisione di concessione dei sussidi debbono essere presi in considerazion
 a) la concordanza del progetto con gli obiettivi della politica turistica cantonale;
 b) l’ importanza del progetto per il turismo ticinese;
 c) le prospettive di redditività economica;
-d) il piano di finanziamento;
-e) i tempi e i metodi di realizzazione;
+
+d)
+e)
 f)
+
+il piano di finanziamento;
+i tempi e i metodi di realizzazione;
 il preavviso dell’ ETT.
+
 Importo computabile
 Art. 25
 Per il calcolo dei sussidi sono computate le spese indispensabili alla realizzazione
 economica e razionale del progetto, sulla base dei preventivi accertati e approvati dai servizi
-
 competenti.
 Prestazioni pecuniarie non rimborsabili
 a. contributo a fondo perso
@@ -417,14 +433,15 @@ del sussidio.
 dell’ art. 836 del Codice civile svizzero. Esso è di rango prevalente agli altri pegni immobiliari
 e, per la sua validità, non necessita di iscrizione a registro fondiario.
 Art. 35
+
 Per il resto sono applicabili le disposizioni di cui al Capitolo III della Legge sui
+
 sussidi cantonali del 22 giugno 1994.
 Capitolo secondo
 Contributo alla fusione
 Art. 36
 Lo Stato può agevolare la fusione tra ETL attraverso la concessione di incentivi
 finanziari secondo le modalità stabilite dal regolamento.
-
 TITOLO V
 Capitolo primo
 Disposizioni penali, esecutive e rimedi di diritto
@@ -454,13 +471,26 @@ Entrata in vigore
 1Trascorsi i termini per l’ esercizio del diritto di referendum, la presente legge è
 Art. 41
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.[6]
+[8]
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.
 Pubblicata nel BU 1999, 323.
 
-[1] Art. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
-[2] Lett. modiﬁcata dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66; precedente modiﬁca:
+[1]
+[2]
+
+Art. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
+
+Lett. modiﬁcata dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66; precedente modiﬁca:
 BU 2003, 140.
-[3] Cpv. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
-[4] Cpv. modificato dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66.
-[5] Cpv. abrogato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
-[6] Entrata in vigore: 1° gennaio 2000 - BU 1999, 330.
+[3]
+Cpv. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
+[4]
+Cpv. modificato dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66.
+[5]
+Cpv. abrogato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
+[6]
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
+[7]
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
+[8]
+Entrata in vigore: 1° gennaio 2000 - BU 1999, 330.
