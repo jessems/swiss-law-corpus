@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/128400/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/128401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -27,8 +27,7 @@ a. die Steuerung von staatlichen Leistungen und Finanzen (Controlling),
 b. die Ausgaben und ihre Bewilligung,
 c. die Rechnungslegung.
 2 Es gilt für den Regierungsrat, die kantonale Verwaltung und,
-soweit dies andere Gesetze vorsehen, andere Behörden sowie für
-Organisationen des kantonalen öffentlichen Rechts.
+soweit dies andere Gesetze vorsehen, andere Behörden und Organisationen des kantonalen öffentlichen Rechts.14
 § 2.12 1 Verfassung und Gesetz binden die staatlichen Organe bei Allgemeine
 der Steuerung von Leistungen und Finanzen. Diese erfolgt nach den Grundsätze
 a. Grundsätze
@@ -46,7 +45,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 1
 
@@ -149,7 +148,7 @@ zweckmässig und mit verhältnismässigem Aufwand möglich ist,
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 3
 
@@ -244,7 +243,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen
 hätte.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 5
 
@@ -320,7 +319,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 7
 
@@ -411,7 +410,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 9
 
@@ -504,7 +503,7 @@ werte, auf der Passivseite die Verpflichtungen und das Eigenkapital.
 2 Die Vermögenswerte werden gegliedert in Finanz- und Verwaltungsvermögen. Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können. Das Verwaltungsvermögen umfasst
 jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 11
 
@@ -586,7 +585,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 13
 
@@ -599,8 +598,8 @@ Regierungsrat
 
 § 58.12 1 Der Regierungsrat entscheidet insbesondere über:
 a. den Erwerb und die Veräusserung von Grundstücken im Finanzvermögen,
-b. die Zweckänderung von Verwaltungsvermögen, sofern damit
-keine baulichen Massnahmen verknüpft sind,
+b. die Zweckänderung von Verwaltungsvermögen, sofern damit keine
+baulichen Massnahmen verknüpft sind,
 c. die Umwandlung nicht mehr benötigten Verwaltungsvermögens in
 Finanzvermögen,
 d. die Aufnahme von Mitteln.
@@ -618,29 +617,33 @@ c. die vorschriftsgemässe Belegerstellung, Belegarchivierung und
 Inventarführung, soweit keine andere Stelle damit beauftragt ist,
 d. Bereitstellung der Unterlagen und Abrechnungen für die Rechnungslegung.
 
-Für die Finanzen zuständige
-Direktion
+Einzelne
+Direktionen
 
-§ 60.12 Die für die Finanzen zuständige Direktion ist insbesondere verantwortlich für:
+§ 60.12 1 Die für die Finanzen zuständige Direktion ist insbesondere verantwortlich für:
 a. die Organisation des Rechnungswesens,
 b. den Erlass von Richtlinien und Weisungen über die Rechnungslegung,
 c. die sichere und zinsgünstige Anlage sowie die Verwaltung des
 Finanzvermögens,
 d. die Erstellung der Staatsfinanzstatistik.
+2 Die Grundstücke des Strassenfonds werden von der für diesen
+verantwortlichen Direktion verwaltet, die übrigen Grundstücke des
+Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.13
 
 F. Schlussbestimmungen
 Lotteriefonds
 
 § 61.12 1 Der Kanton führt einen Fonds für wohltätige und gemeinnützige Zwecke.
-2 Der Fonds wird aus Erträgen der Genossenschaft Interkantonale
-Landeslotterie gespiesen.
-3 Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
 
 14
 
 Gesetz über Controlling und Rechnungslegung (CRG)
 
 611
+
+2 Der Fonds wird aus Erträgen der Genossenschaft Interkantonale
+Landeslotterie gespiesen.
+3 Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
 
 § 62.12 1 Der Kanton führt einen Sportfonds.
 Sportfonds
@@ -663,6 +666,25 @@ d.12 Das Verwaltungsrechtspflegegesetz vom 24. Mai 19597: . . .11
 e.12 Das Gerichtsverfassungsgesetz vom 13. Juni 19768: . . .11
 f.12 Das Finanzkontrollgesetz vom 30. Oktober 20009: . . .11
 
+Übergangsbestimmungen zum Inkraftsetzungsbeschluss
+vom 12. März 2008 (OS 63, 134)
+Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008,
+für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
+2008 durch den Kantonsrat weiter.
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
+entfernt.
+1. 4. 09 - 64
+
+15
+
+611
+
+Gesetz über Controlling und Rechnungslegung (CRG)
+
+Übergangsbestimmung zur Änderung vom 24. November 2008
+(OS 64, 111)
+Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.
+
 1
 
 OS 62, 354.
@@ -679,22 +701,10 @@ ABl 2004, 89.
 gesetzt auf 1. April 2008 (OS 63, 134).
 11 Text siehe OS 62, 354.
 12 Inkrafttreten: 1. April 2008 (OS 63, 134).
+13 Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
+Kraft seit 1. April 2009.
+14 Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
+Kraft seit 1. April 2009.
 2
-
-1. 4. 08 - 60
-
-15
-
-611
-
-Gesetz über Controlling und Rechnungslegung (CRG)
-
-Übergangsbestimmungen
-zum Inkraftsetzungsbeschluss vom 12. März 2008 (OS 63, 134)
-Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008,
-für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
-2008 durch den Kantonsrat weiter.
-Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
-entfernt.
 
 16
