@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Verordnung vom 30. Juni 2004 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20081205-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung
 
 824.095
 
-vom 30. Juni 2004 (Stand am 5. Dezember 2008)
+vom 30. Juni 2004 (Stand am 1. April 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 80 Absatz 4 und 80a Absatz 4 des Zivildienstgesetzes
-vom 6. Oktober 19951 (ZDG),
+gestützt auf Artikel 80 Absatz 4 des Zivildienstgesetzes vom 6. Oktober 19951
+(ZDG),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -62,13 +62,12 @@ d.
 
 die Durchführung von Inspektionen und Wirkungskontrollen in Einsatzbetrieben;
 
-e.
-
-die Vorbereitung, Durchführung, Finanzierung und Kontrolle von Einführungs- und Ausbildungskursen für zivildienst- und arbeitspflichtige Personen;
-
 AS 2004 3633
 1
 SR 824.0
+2
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1119).
 
 1
 
@@ -76,14 +75,16 @@ SR 824.0
 
 Arbeitsleistung im öffentlichen Interesse
 
+e.
+
+die Vorbereitung, Durchführung, Finanzierung und Kontrolle von Einführungs- und Ausbildungskursen für zivildienst- und arbeitspflichtige Personen;
+
 f.
 
 die Durchführung von Disziplinarverfahren und die Bearbeitung von Schadenersatzbegehren;
 
-g.
-
-die Bearbeitung von Beratungs- und Unterstützungsbegehren zivildienstund arbeitspflichtiger Personen sowie die Rückforderung von Fürsorgeleistungen;
-
+g.3 die Bearbeitung von Beratungsbegehren zivildienst- und arbeitspflichtiger
+Personen;
 h.
 
 die Erhebung von Abgaben von den Einsatzbetrieben und die Gewährung
@@ -93,10 +94,9 @@ i.
 
 die Mitwirkung in Beschwerdeverfahren;
 
-j.2
+j.
 
-die Mitgliederverwaltung der Zulassungskommission, die Disposition der
-Anhörungen und die administrative Unterstützung der Kommissionsarbeiten;
+…4
 
 k.
 
@@ -117,7 +117,7 @@ die Authentifizierung der Benützer eines Extranets;
 
 p.
 
-die gesicherte Kommunikation mit den Mitgliedern der Zulassungskommission.
+…5.
 
 Art. 4
 
@@ -132,7 +132,9 @@ Herkunft der Daten
 
 Die Daten für den Vollzug des Zivildienstes stammen von:
 
-2
+3
+4
+5
 
 2
 
@@ -144,24 +146,30 @@ b.
 
 den Institutionen, die ein Gesuch um Anerkennung als Einsatzbetrieb stellen;
 
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1119).
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+
+Informationssystem des Zivildienstes
+
 c.
 
 den Ausbildungsbetrieben;
 
-Fassung gemäss Ziff. II 9 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
-von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+d.
 
-Informationssystem des Zivildienstes
+…6
 
-824.095
-
-d.3 den Mitgliedern der Zulassungskommission;
 e.
 
 den Datenempfängern nach den Artikeln 7 und 8.
 
 Art. 6
+
+824.095
 
 Inhalt von ZIVI+
 
@@ -185,14 +193,13 @@ Einsätze sowie Einführungs- und Ausbildungskurse;
 
 e.
 
-den Inhalt des Dienstbüchleins;
+…7
 
 f.
 
 Disziplinar- und Beschwerdeverfahren;
 
-g.4 Mitglieder der Zulassungskommission;
-h.5 Sitzungen der Zulassungskommission;
+g. und h. …8
 i.
 
 Ergebnisse von Inspektionen und Wirkungskontrollen.
@@ -200,226 +207,72 @@ Ergebnisse von Inspektionen und Wirkungskontrollen.
 2 Die in ZIVI+ zu bearbeitenden besonders schützenswerten Personendaten sowie
 
 die Berechtigungen des Zugriffs und der Datenbearbeitung sind im Anhang festgelegt.
-Art. 7
+Art. 79
 
 Bekanntgabe von Personendaten
 
-Die Vollzugsstelle gibt nachstehenden Stellen Personendaten zu folgenden Zwecken
+Die Vollzugsstelle gibt folgenden Stellen zu folgenden Zwecken Personendaten
 bekannt:
 
-3
-
-4
-
-5
+6
+7
+8
+9
 
 a.
 
-den Einsatzbetrieben zur Beschäftigung von zivildienst- bzw. arbeitspflichtigen Personen;
+den SBB: zur Abrechnung der Fahrten von zivildienstleistenden Personen in
+öffentlichen Verkehrsmitteln;
 
 b.
 
-den Ausbildungsinstitutionen zur Durchführung von Einführungs- und Ausbildungskursen;
+sachkundigen schweizerischen Amtsstellen und allenfalls weiteren spezialisierten Institutionen: zur Begutachtung von Projekten betreffend Einsätze im
+Ausland oder in der Landwirtschaft;
 
 c.
 
-den Vollzugsbeauftragten zur Erfüllung der ihnen übertragenen Vollzugsaufgaben, soweit sie keinen direkten Zugriff auf ZIVI+ haben;
+den zivildienstpflichtigen Personen und den Einsatzbetrieben: zur Vorbereitung von Einsätzen mit Hilfe des Einsatzinformationssystems;
 
 d.
 
-den Vertrauensärzten und -ärztinnen zur Abklärung der Arbeitsfähigkeit;
+den Beratungsstellen für den Zivildienst: zur Unterstützung der Suche nach
+Einsatzmöglichkeiten mit Hilfe des Einsatzinformationssystems;
 
-e.
-
-der JMed (Sanität) zur Abklärung der Militärdiensttauglichkeit von Personen, die ein Gesuch um Zulassung zum Zivildienst gestellt haben;
-
-Fassung gemäss Ziff. II 9 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
-von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-Fassung gemäss Ziff. II 9 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
-von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-Fassung gemäss Ziff. II 9 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
-von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1119).
 
 3
 
 824.095
+e.
 
 Arbeitsleistung im öffentlichen Interesse
 
-f.
+den Arbeitgebern von zivildienstleistenden Personen: zur Feststellung der
+Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts10.
 
-dem Führungsstab der Armee zur Bekanntgabe der Anzahl nicht geleisteter
-Militärdiensttage und zur Nachführung des Personal-Informations-Systems
-der Armee (PISA);
-
-g.
-
-dem Führungsstab der Armee oder dem Oberauditorat zur Behandlung von
-Gesuchen um Wiedereinteilung in die Armee;
-
-h.
-
-den Militärgerichtsbehörden zur Berücksichtigung in einem hängigen Militärgerichtsverfahren wegen Militärdienstverweigerung und zur Kontrollführung über den Abschluss der Arbeitsleistung;
-
-i.
-
-der zuständigen Militärbehörde zur Kontrollführung über die erbrachten
-bzw. noch nicht erbrachten Arbeitsleistungen und zur zeitlichen Koordination von Aufgeboten an arbeitspflichtige Personen, die nicht aus der Armee
-ausgeschlossen worden sind;
-
-j.
-
-den Rekrutierungszentren der Armee und den zuständigen kantonalen Aufgebotsstellen zur Koordination von Rekrutierung und Behandlung des Zulassungsgesuchs zum Zivildienst und zur Zuteilung von Stellungspflichtigen,
-deren Gesuch um Zulassung zum Zivildienst abgewiesen wurde, in eine militärische Funktion;
-
-k.
-
-den Strafjustizbehörden im Einzelfall zur Beurteilung von Widerhandlungen
-gegen das ZDG;
-
-l.6
-
-dem Bundesamt für Polizei (fedpol) zur Aufnahme ins automatisierte Polizeifahndungssystem (RIPOL) zwecks Adressermittlung von zivildienst- und
-arbeitspflichtigen Personen unbekannten Aufenthalts und zur Revokation der
-Ausschreibung nach erfolgter Adressermittlung;
-
-m. dem Eidgenössischen Finanzdepartement, der Schweizerischen Post, der
-SBB und dem ETH-Rat zur Behandlung von Schadenersatzbegehren;
-
-6
-
-4
-
-n.
-
-den SBB zur Abrechnung der Fahrten von zivildienstleistenden Personen in
-öffentlichen Verkehrsmitteln;
-
-o.
-
-sachkundigen schweizerischen Amtsstellen und allenfalls weiteren spezialisierten Institutionen zur Begutachtung von Projekten bezüglich Einsätzen im
-Ausland oder in der Landwirtschaft;
-
-p.
-
-den kantonalen Arbeitsmarktbehörden zur Stellungnahme zu Anerkennungsgesuchen von Einsatzbetrieben;
-
-q.
-
-den Mitgliedern der Zulassungskommission für die Durchführung des Zulassungsverfahrens, soweit sie keinen direkten Zugriff auf ZIVI+ haben;
-
-r.
-
-den Zivilschutzstellen der Wohngemeinden zur zeitlichen Koordination von
-Aufgeboten für arbeitspflichtige Personen und zur Einteilung von aus der
-Arbeitsleistung entlassenen Personen;
-
-s.
-
-den kantonalen Behörden für die Wehrpflichtersatzabgabe zur Veranlagung
-und zur Rückerstattung der Wehrpflichtersatzabgabe;
-Fassung gemäss Ziff. I 19 der V vom 15. Okt. 2008 über die Anpassungen an das
-Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
-5. Dez. 2008 (AS 2008 4943).
-
-Informationssystem des Zivildienstes
-
-824.095
-
-t.
-
-den zuständigen kantonalen oder kommunalen Fürsorgebehörden zur Unterstützung von zivildienst- und arbeitspflichtigen Personen;
-
-u.
-
-den Betreibungs- und Konkursämtern zur Feststellung des Rechtsstillstandes
-und der Unpfändbarkeit von Vermögenswerten;
-
-v.
-
-den zivildienstpflichtigen Personen und den Einsatzbetrieben zur Vorbereitung von Einsätzen mit Hilfe des Einsatzinformationssystems;
-
-w.
-
-den Beratungsstellen für den Zivildienst zur Unterstützung der Suche nach
-Einsatzmöglichkeiten mit Hilfe des Einsatzinformationssystems;
-
-x.
-
-den Arbeitgebern von zivildienstleistenden Personen zur Feststellung der
-Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts7;
-
-y.
-
-…8
-
-Art. 8
-
-Bekanntgabe von Personendaten durch Abrufverfahren
-
-Direkten (online) Zugriff auf ZIVI+ erhalten:
-a.
-
-die Militärversicherung zur Bearbeitung von Versicherungsfällen;
-
-b.
-
-Vollzugsbeauftragte nach Massgabe der in der Verordnung vom 22. Mai
-19969 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes
-auf Dritte vorgesehenen Verträge;
-
-c.
-
-der Rechtsdienst des Eidgenössischen Volkswirtschaftsdepartementes zur
-Prüfung der Ausübung seines Beschwerderechts;
-
-d.
-
-die Mitglieder der Zulassungskommission zur Erfüllung ihrer Aufgaben
-nach Massgabe der Verordnung vom 5. Dezember 200310 über die Kommissionen des Zivildienstes.
-
-Art. 9
-
-Bekanntgabe von Personendaten im Einzelfall
-
-Die Vollzugsstelle gibt anderen Stellen auf Anfrage und im Einzelfall nur die für die
-Erfüllung ihrer gesetzlichen Aufgaben unentbehrlichen Personendaten bekannt.
+Art. 8 und 911
 Art. 10
 
 Aufsicht und Koordination
 
 1 Die Vollzugsstelle übt die Aufsicht aus über:
 
-7
-8
-
-9
-10
-
 a.
 
-die Bearbeitung der Personendaten im Sinne dieser Verordnung und des Betriebsreglements;
+die Bearbeitung der Personendaten im Sinne dieser Verordnung und des
+Betriebsreglements;
 
 b.
 
 die Einhaltung des Datenschutzes und der Datensicherheit durch die privaten
 Personen und Institutionen, welche an ZIVI+ beteiligt sind.
-
-SR 220
-Aufgehoben durch Ziff. II 9 der V vom 12. Sept. 2007 über die Aufhebung und
-Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-SR 824.091
-SR 824.013
-
-5
-
-824.095
-
-Arbeitsleistung im öffentlichen Interesse
 
 2 Sie koordiniert ihre Tätigkeiten mit den an ZIVI+ beteiligten Behörden des Bundes
 
@@ -447,8 +300,26 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach den Artikeln 8–12 der Verordnung vom
 
-14. Juni 199311 zum Bundesgesetz über den Datenschutz, nach den Artikeln 8 und 9
-der Verordnung vom 26. September 200312 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
+14. Juni 199312 zum Bundesgesetz über den Datenschutz, nach den Artikeln 8 und 9
+der Verordnung vom 26. September 200313 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
+
+10
+11
+12
+13
+
+4
+
+SR 220
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+SR 235.11
+SR 172.010.58
+
+Informationssystem des Zivildienstes
+
+824.095
+
 2 Die berechtigten Behörden und privaten Personen und Institutionen treffen die
 
 nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen
@@ -466,24 +337,10 @@ Art. 13
 
 Auskunfts- und Berichtigungsrechte
 
-Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, sind bei der Vollzugsstelle geltend zu machen und richten sich nach
-den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 199213 über den Datenschutz
-(DSG) und nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196814.
-11
-12
-13
-14
-
-6
-
-SR 235.11
-SR 172.010.58
-SR 235.1
-SR 172.021
-
-Informationssystem des Zivildienstes
-
-824.095
+Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
+Löschungsrecht, sind bei der Vollzugsstelle geltend zu machen und richten sich nach
+den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 199214 über den Datenschutz
+(DSG) und nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196815.
 
 4. Abschnitt: Aufbewahrung, Archivierung, Statistik
 Art. 14
@@ -507,13 +364,12 @@ die Daten über Ausbildungsinstitutionen nach ihrem letzten Einführungsoder Aus
 
 d.
 
-die Daten über Kommissionsmitglieder nach ihrem Ausscheiden aus der
-Kommission.
+…16.
 
 2 Nach
 
 Ablauf der Aufbewahrungsdauer werden alle Daten gemäss Artikel 21
-DSG15 von der Vollzugsstelle dem Bundesarchiv abgeliefert, anonymisiert oder
+DSG17 von der Vollzugsstelle dem Bundesarchiv abgeliefert, anonymisiert oder
 vernichtet.
 3 Die dem Bundesarchiv abgelieferten Daten werden in ZIVI+ vernichtet.
 
@@ -523,6 +379,22 @@ Statistik
 
 Die Vollzugsstelle gibt dem Bundesamt für Statistik die Daten bekannt, die es für
 seine Aufgabenerfüllung benötigt.
+14
+15
+16
+17
+
+SR 235.1
+SR 172.021
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1119).
+SR 235.1
+
+5
+
+824.095
+
+Arbeitsleistung im öffentlichen Interesse
 
 5. Abschnitt: Finanzierung
 Art. 16
@@ -530,8 +402,7 @@ Art. 16
 
 Bund finanziert Entwicklung und Betrieb des Informationssystems ZIVI+
 sowie die Erschliessung und den Betrieb der Datenleitungen zu den direkt (online)
-an ZIVI+ angeschlossenen Stellen. Davon ausgenommen sind Erschliessung und
-Betrieb der Datenleitungen zu den Mitgliedern der Zulassungskommission.
+an ZIVI+ angeschlossenen Stellen und Personen.18
 
 2 Die an ZIVI+ direkt angeschlossenen Stellen und Personen übernehmen die Kosten
 
@@ -539,600 +410,408 @@ für die Anschaffung und den Betrieb ihrer Geräte und für die benötigte Softw
 Die Vollzugsstelle legt die Bedingungen fest, welche diese Geräte und die Software
 erfüllen müssen.
 
-15
-
-SR 235.1
-
-7
-
-824.095
-
-Arbeitsleistung im öffentlichen Interesse
-
 6. Abschnitt: Schlussbestimmungen
 Art. 17
-1 Die Verordnung vom 14. August 199616.über das Informationssystem des Zivildienstes wird aufgehoben.
+1 Die Verordnung vom 14. August 199619.über das Informationssystem des Zivildienstes wird aufgehoben.
 2 Diese Verordnung tritt am 1. September 2004 in Kraft.
 
-16
+Übergangsbestimmung zur Änderung vom 6. März 200920
+Bis zum 31. Dezember 2010 werden aus ZIVI+ entfernt:
 
-8
-
-[AS 1996 2461, 1997 2779 Ziff. II 57, 1998 2530]
-
-9
-
-17
-
-1 = Mitarbeiter/-in Zulassungen
-2 = Mitarbeiter/-in Einsätze
-3 = Mitarbeiter/-in Zulassungen und Einsätze
-4 = Mitarbeiter/-in Inspektion
-5 = Mitarbeiter/-in Infrastruktur
-6 = Fachadministration Einsätze
-7 = Fachadministration Zulassungen
-8 = Leiter/-in Regionalzentrum
-9 = Geschäftsleitung Vollzugsstelle
-
-824.095
-
-10 = Rechtsdienst Vollzugsstelle
-11 = Disposition Anhörungen
-12 = Spezialeinsätzemanager
-13 = Zulassungskommission
-14 = Rechtsdienst EVD
-15 = Kantonale Behörden für Wehrpflichtersatzabgabe/Eidg. Steuerverwaltung
-16 = Militärversicherung
-
-Anhang17
-(Art. 6 Abs. 2)
-
-Bereinigt gemäss Ziff. II 90 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege
-(AS 2006 4705) und Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der
-ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-
-Beteiligte Organe:
-
-A = Abfrage
-B = Bearbeiten (Ersteintragen und Mutieren)
-
-Personendaten im ZIVI+: Benützer und Berechtigung zur Bearbeitung
-
-Informationssystem des Zivildienstes
-
-1
-
-Zivilstand
-
-Heimatkanton
-
-AHV-Nummer
+18
+19
+20
 
 6
 
+a.
+
+die Begründungen der Zulassungsgesuche;
+
+b.
+
+die Akten der persönlichen Anhörungen;
+
+c.
+
+die Begründungen der Zulassungsentscheide;
+
+d.
+
+die Eintragungen betreffend Strafregister.
+
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1119).
+[AS 1996 2461, 1997 2779 Ziff. II 57, 1998 2530]
+AS 2009 1119
+
 7
+
+21
+
+2
+3
+4
+5
+
+1
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+
+2
+
+B
+B
+B
+B
+
+A
+
+3
+
+B
+B
+B
+B
+
+A
+
+4
+
+B
+B
+B
+B
+
+A
+
+5
+
+A
+A
+A
+A
+
+A
+
+6
+
+A
+A
+A
+A
+
+A
+
+7
+
+Fassung gemäss Ziff. II der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1119).
+
+System-Nummer der gesuchstellenden/zivildienstpflichtigen
+Person
+Name
+Vorname
+Adresse
+Geburtsdatum
+
+1
+
+Anhang21
+(Art. 6 Abs. 2)
+
+824.095
+
+A
+A
+A
+A
+
+A
 
 8
 
+B
+B
+B
+B
+
+A
+
 9
 
-B
+A
+A
+A
+A
 
-B
+A
 
-B
+A
+A
+A
+A
 
-B
+A
 
-B
+10 11
 
-B
-B
-B
-B
+7 = Geschäftsleitung Vollzugsstelle
+8 = Rechtsdienst Vollzugsstelle
+9 = Manager/-in Spezialeinsätze
+10 = Kantonale Behörden für Wehrpflichtersatzabgabe/Eidg. Steuerverwaltung
+11 = Militärversicherung
 
-13 Tauglichkeit
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
-14 Letzter Militärischer Grad der zivildienstpflichtigen Person
+1 = Mitarbeiter/-in Zulassung und Einsätze
+2 = Mitarbeiter/-in Inspektion
+3 = Mitarbeiter/-in Infrastruktur
+4 = Prozessverantwortung Einsätze
+5 = Prozessverantwortung Zulassung
+6 = Leiter/-in Regionalzentrum
 
-15 Eintrag im Strafregister ja/nein, Datum Eintrag
+1. Personalien gesuchstellende/zivildienstpflichtige Person
 
-16 Mitglieder einer Glaubensgemeinschaft
+Daten
 
-10
+Benützer/-in:
 
-B
+Personendaten im ZIVI+: Benützer/-innen und Berechtigung zur Abfrage und Bearbeitung
 
-12 Zuständigkeit des Regionalzentrums resp. der Zentralstelle
+Informationssystem des Zivildienstes
+
+8
+
+12 Zuständigkeit des Regionalzentrums bzw. der Zentralstelle
 für die gesuchstellende/zivildienstpflichtige Person
+13 Tauglichkeit
+14 Letzter militärischer Grad der zivildienstpflichtigen Person
+15 Geleistete und noch zu leistende Militärdiensttage sowie
+EO-Abrechnungskategorie
+16 Vollständige Unterlagen bei Gesuchseingang
+17 Status bei der Zulassung: militärdienstpflichtige/stellungspflichtige Person
+18 Wiedererwägungen wegen Nichteintreten bzw. Ablehnung
+des Gesuchs
+19 Fragebogen betreffend Zulassungsverfahren
+20 Eingangsdatum des Zulassungsgesuchs und nachgereichter
+Unterlagen
 
 2. Zulassungsverfahren
 
-B
-
-Titel
-
-5
-
-B
-
-11 Notizfeld für Kontaktinfos
-
-Geburtsdatum
-
-4
-
-B
-
-B
-
-B
-
-Adresse
-
-3
-
-A
-
+6 Titel
+7 Zivilstand
+8 Heimatkanton
+9 AHV-Versichertennummer
 10 Berufliche Tätigkeiten
-
-Name
-
-Vorname
-
-2
-
-System-Nummer des Gesuchstellers/der zivildienstpflichtigen
-Person
-
-1
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-2
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-3
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-4
-
-Beteiligte Organe
-
-1. Personaliensatz Gesuchsteller/Zivildienstpflichtige Person
+11 Notizfeld für Kontaktinformationen
 
 Daten
 
 Arbeitsleistung im öffentlichen Interesse
 
 B
+B
 
+B
+B
+
+B
+B
 B
 
 B
 
 B
-
+B
 B
 
 B
 
 B
-
 B
-
 B
-
 B
-
 B
-
 B
-
-B
-
-A
 
 5
 
 B
 
 B
-
+B
 B
 
 B
 
 B
+B
+B
+B
+B
+B
 
+4
+
+B
+B
+
+A
+A
+A
+
+B
+B
 B
 
 B
 
 B
-
+B
+B
+B
+B
 B
 
-B
+3
 
 B
-
-B
-
 B
 
 A
 
+A
+A
+A
+A
+A
+A
+
+2
+
+B
+
+B
+B
+B
+B
+B
+B
+
+1
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
 6
 
-B
+A
+A
 
-B
+A
 
-B
+A
+A
 
-B
+A
+A
+A
 
-B
+A
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
+A
+A
+A
+A
+A
 A
 
 7
 
 A
-
 A
 
 A
 
 A
+A
 
+A
+A
 A
 
 A
 
 A
-
 A
-
 A
-
 A
-
 A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 8
 
-A
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
 A
-
+A
 A
 
-A
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
+B
+B
+B
+B
+B
 
 9
 
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
-
 A
-
 A
-
 A
 
 A
@@ -1140,251 +819,200 @@ A
 A
 
 A
-
 A
-
 A
-
 A
-
 A
-
 A
 
-10 11 12 13 14 15 16
+10 11
 
 824.095
 
-B
-B
+1
 
-B
-B
-B
-B
-B
+9
 
-A
-B
-
-21 Fragebogen betreffend Zulassungsverfahren
-22 Eingangsdatum des Zulassungsgesuchs und nachgereichter
-Unterlagen
-
-23 Involvierung Militärjustiz
-
-24 Bemerkungen zum Zulassungsgesuch
-
-25 Bemerkungen zur Gesuchsistierung inkl. Zeitraum der Sistierung B
-B
-
-20 Wiedererwägungen wegen Nichteintreten bzw. Ablehnung
-des Gesuchs
-
-26 Entscheid über Zulassungsgesuch
-
-27 Entscheid betreffend Absenzen Anhörungen
-
-28 Dossier des Gesuchstellers mit sämtlichen Dokumenten des
-Zulassungsverfahrens
-
-11
-
-B
-
-B
-
-B
-
-31 Für die Einträge verantwortliche/r Mitarbeiter/in
-
-32 Status Durchdiener
-
-B
-A
-
-B
-
-30 Dienstart der pflichtigen Person: Zivildienstpflichtige Person,
-B
+27 Ausbildung der zivildienstpflichtigen Person
+28 Dienstart der pflichtigen Person: zivildienstpflichtige Person,
 zivildienstpflichtige Person aus Arbeitsleistung, Arbeitsleistung
-oder UO-Verweigerer
-
-29 Ausbildung der zivildienstpflichtigen Person
+oder Verweigerung der Unteroffiziersschule
+29 Für die Einträge verantwortliche/r Mitarbeiter/-in
+30 Status Durchdiener/-in
+31 Leistung zusätzlicher freiwilliger Diensttage
+32 Dienstbefreiung nach Art. 13 ZDG
+33 Passfoto für Ausweise und SBB-Fahrkarten der
+zivildienstpflichtigen Person
+34 Bemerkungen zur zivildienstpflichtigen Person
+35 Neubeurteilung der Arbeitsfähigkeit
+36 Bemerkungen zur Arbeitsfähigkeit
 
 3. Einsätze
-
-B
-
-B
-
-19 Status bei der Zulassung: Militärdienstpflichtiger,
-Stellungspflichtiger, Mitglied Religionsgemeinschaft.
-
-B
-
-B
-
-B
-
-B
-
-B
-
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 
 B
-
 B
 B
-
+B
+B
+B
+B
+B
+B
 B
 
-B
-
-B
-
-B
-
-B
-
-3
-
-18 Sistierungsbemerkungen
+A
 
 2
 
+A
+
+A
+
+A
+
+A
+A
+
+3
+
+B
+B
 B
 
-1
+B
+B
+B
+B
+B
 
-A
+B
+B
 
-A
-
-A
-
-A
+B
 
 4
 
-Beteiligte Organe
+B
 
-17 Vollständige Unterlagen bei Gesuchseingang
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+5
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+6
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+7
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+8
+
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
+
+21 Involvierung Militärjustiz
+B
+B
+22 Bemerkungen zum Zulassungsgesuch
+23 Bemerkungen zur Gesuchsistierung inkl. Zeitraum der Sistierung B
+24 Entscheid über Zulassungsgesuch
+B
+25 Zu leistende Zivildiensttage
+B
+26 Dossier der gesuchstellenden Person mit sämtlichen Dokumenten B
+des Zulassungsverfahrens
 
 Daten
 
 Informationssystem des Zivildienstes
 
-A
-
-A
-
-A
-
-5
-
 B
-
 B
-
-B
-
-B
-
-6
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
 B
 
 B
 B
-
+B
+B
 B
 
 B
-
-B
-
-B
-
-7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-8
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
 A
 
 A
@@ -1392,1094 +1020,468 @@ A
 9
 
 A
-
 A
 
 A
-
+A
+A
 A
 
 A
-
-B
-
-A
-
-A
-
-A
-
 A
 
 A
 A
 
 A
-
+A
 A
 
 A
-
 A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13 14 15 16
+10 11
 
 824.095
 
-A
-B
-B
-
-42 Disziplinarverfahren mit Entscheid
-
-43 Grund für Entlassung aus der Zivildienstpflicht
-
-44 Dossier mit sämtlichen Dokumenten der zivildienstpflichtigen
-Person ohne Zulassungsdokumente
-
-B
-A
-B
-B
-
-46 Adresse
-
-47 Ansprechperson
-
-48 System-Nummer
-
-49 Tätigkeitsbereich des Einsatzbetriebs nach Art. 4 ZDG
-
-50 Auflistung der Pflichtenhefte mit deren Tätigkeiten
-
-12
-
-B
-B
+10
 
 45 Name
+46 Adresse
+47 Ansprechperson
+48 System-Nummer
+49 Tätigkeitsbereich des Einsatzbetriebs nach Art. 4 ZDG
+50 Auflistung der Pflichtenhefte mit deren Tätigkeiten
+51 Besondere Anforderungen an den Leumund einer zivildienstpflichtigen Person
 
 4. Gesuchstellende Institutionen/Einsatzbetriebe
 
-B
-
+37 Vertrauensärztliche Untersuchung
+38 Ergebnis der Überprüfung des Leumunds der zivildienstpflichtigen Person
+39 Aufgebote
+40 Geplante und geleistete Zivildiensttage
 41 Urlaubsgrund
-
-B
-
-38 Bemerkungen zur Diensttauglichkeit
-B
-
-B
-
-37 Neubeurteilung der Diensttauglichkeit
-
-B
-
-B
-
-36 Bemerkungen zur zivildienstpflichtigen Person
-
-40 Zwangsaufgebot
-
-B
-
-35 Passfoto für Ausweise und SBB-Fahrkarten der zivildienstpflichtigen Person
-
-39 Vertrauensärztliche Untersuchung
-
-B
-
-34 Dienstbefreiung nach Artikel 13 ZDG
-
-2
-B
-
-1
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-4
-
-Beteiligte Organe
-
-33 Leistung zusätzlicher freiwilliger Diensttage
+42 Disziplinar- und Strafverfahren
+43 Entlassung aus der Zivildienstpflicht und deren Grund
+44 Dossier mit sämtlichen Dokumenten der zivildienstpflichtigen
+Person ohne Zulassungsdokumente
 
 Daten
 
 Arbeitsleistung im öffentlichen Interesse
 
 A
+A
+A
+A
+A
+A
+A
 
 A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+B
+
+B
+B
+B
+A
+B
+B
+B
+
+A
+A
+
+2
+
+B
+B
+
+1
+
+A
+
+A
+
+3
+
+B
+B
+B
+A
+B
+B
+B
+
+B
+B
+B
+A
+B
+B
+
+B
+A
+
+4
 
 5
 
-B
-
-B
-
+A
+A
+A
+A
+A
+A
 A
 
+A
 B
-
-B
-
-B
-
-B
-
-B
-
+A
+A
+A
 A
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+A
+A
 
 6
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
 
 7
 
 A
-
+A
+A
+A
+A
+A
 A
 
 A
-
+A
+A
+B
+A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 8
 
-A
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
+B
+B
+B
 A
+B
+B
+B
 
+B
+B
+B
 A
+B
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
+B
 
 9
 
 A
 
 A
+A
 
+A
+A
 A
 
 A
 
 A
 
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13 14 15 16
+10 11
 
 824.095
 
-2
+11
 
-58 Zuständigkeit des Regionalzentrums bzw. Zentralstelle für den
-Einsatzbetrieb
-
-B
-B
-B
-
-63 Anfechtungsgegenstand der Beschwerde
-
-64 Dispositiv des angefochtenen Entscheids
-
-65 Verfügende Institution des angefochtenen Entscheids
-
-66 Stellungnahme Vollzugsstelle
-
-13
-
-B
-B
-
-62 Beschwerdeführer (ZDP oder Rechtsdienst EVD)
+62 Eingang und Anfechtungsgegenstand der Beschwerde
+63 Vernehmlassung
+64 Entscheid des Bundesverwaltungsgerichts
 
 5.1 Beschwerdeverfahren Zulassungen
 
 5. Beschwerdeverfahren
 
-B
-
-B
-
-57 Dossier des Einsatzbetriebes mit sämtlichen Dokumenten
-
+52 Interne Daten: Rechtsform, Rating, Finanzhilfe, Überprüfungen,
+Status, Beschreibung, Verfügungsadressat/-in
+53 Daten für die Gesuchsbehandlung
+54 Fragebogen
+55 Abgabepflicht
+56 Anerkennungsentscheid
+57 Gesuchsdaten für die Finanzhilfe
+58 Zuständigkeit des Regionalzentrums bzw. der Zentralstelle
+für den Einsatzbetrieb
+59 Inspektionsdaten
+60 Inhalt des Fragebogens zur Kundenzufriedenheit
 61 Dossier mit sämtlichen Dokumenten den Einsatzbetrieb
 betreffend
-
-B
-
-56 Gesuchsdaten für die Finanzhilfe
-
-B
-
-B
-
-55 Anerkennungsentscheid
-
-B
-
-B
-
-54 Abgabepflicht
-
-60 Inhalt des Fragebogens zur Kundenzufriedenheit
-
-B
-
-53 Fragebogen
-
-59 Inspektionsdaten
-
-B
-B
-
-52 Daten für die Gesuchsbehandlung
-
-B
-
-1
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-4
-
-Beteiligte Organe
-
-51 Interne Daten: Rechtsform, Rating, Finanzhilfe, Überprüfungen,
-Status, Beschreibung, Verfügungsadressat
 
 Daten
 
 Informationssystem des Zivildienstes
 
-5
-
+A
+A
+A
+A
+A
+A
 B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-6
-
-B
-
-B
-
-B
-
-B
-
-B
-
-7
-
 A
-
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-8
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13 14 15 16
-A
-
-824.095
-
-B
-
-68 Entscheid des Bundesverwaltungsgerichts
-
-73 Stellungnahme Vollzugsstelle
-
-74 Entscheid des Bundesverwaltungsgerichts
 
 B
 B
 B
 B
 B
-
-76 Adressdaten der Kommissionsmitglieder
-
-77 Kommissionszugehörigkeit (Zulassung)
-
-78 Sitzung Zulassungskommission
-
-79 Kommissionsentscheid
-
-80 Bemerkungen zur Verschiebung der Anhörung
-
-14
-
 B
-
-75 Zuständigkeit des Regionalzentrums für die Mitglieder der
-Zulassungskommission
+B
+B
 B
 
 B
 B
-
-72 Verfügende Institution des angefochtenen Entscheids
-
-6. Kommissionen
-
-B
 B
 
-71 Dispositiv des angefochtenen Entscheids
-
-B
-B
-
-70 Anfechtungsgegenstand der Beschwerde
+A
 
 2
-
-69 Beschwerdeführer (ZDP oder EIB)
-
-5.2 Beschwerdeverfahren Einsätze und Anerkennungen
 
 B
 
 1
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 3
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
 
 4
 
-Beteiligte Organe
-
-67 Stellungnahme Zulassungskommission
-
-Daten
-
-Arbeitsleistung im öffentlichen Interesse
+B
+B
+B
 
 5
 
-B
+A
+A
+A
 
-B
+A
+A
+A
 
-B
+A
+A
+A
+A
+A
+A
 
-B
-
-B
-
-B
-
-B
+A
 
 6
 
-B
+A
+A
+A
 
-B
+A
+A
+A
 
-B
-
-B
-
-B
-
-B
-
-B
+A
+A
+A
+A
+A
+A
 
 A
 
 7
 
 A
-
+A
 A
 
 A
-
+A
 A
 
 A
-
 A
-
 A
-
 A
-
 A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 8
 
-A
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
-A
+B
+B
+B
 
-A
+B
+B
+B
+B
+B
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 9
 
+10 11
+
+824.095
+
+1
+
+12
+
+2
+
+3
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+6
+
+A
+
+5
+
+B
+
+4
+
+A
+A
+A
 A
 
 A
 
+7
+
+A
+A
+A
 A
 
 A
 
-A
+8
 
-A
+Berechtigung der Benützer/-innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag und Mutation)
 
-A
+65 Beschwerdeführer/-in (zivildienstpflichtige Person, Einsatzbetrieb B
+oder kantonale Arbeitsmarktbehörde)
+66 Anfechtungsgegenstand der Beschwerde
+B
+67 Verfügende Institution des angefochtenen Entscheids
+B
+68 Vernehmlassung
+B
+69 Entscheid des Bundesverwaltungsgerichts
+B
 
-A
+5.2 Beschwerdeverfahren Einsätze und Anerkennungen
 
-A
+Daten
 
-A
+Arbeitsleistung im öffentlichen Interesse
 
-A
-
-A
-
-A
-
-A
-
+B
+B
+B
 B
 
 B
 
-B
+9
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13 14 15 16
+10 11
 
 824.095
