@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Règlement de visite des bateaux du Rhin du 18 mai 1994"
 short: "RVBR"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20090101-fr-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20090401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Règlement de visite des bateaux du Rhin1
 
 747.224.131
 
-du 18 mai 1994 (Etat le 1er janvier 2009)
+du 18 mai 1994 (Etat le 1er avril 2009)
 
 Entré en vigueur le 1er janvier 1995
 
@@ -23,9 +23,9 @@ Entré en vigueur le 1er janvier 1995
 N’étant pas publiés au RO, ce règlement et ses modifications ne figurent pas dans le
 présent recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des
 publications fédérales, 3003 Berne (voir RS 747.224.131.1 art. 1; RO 1995 3938,
-1996 3435, 1997 676 922, 1998 1475, 2000 2211 2213, 2001 2449 2481, 2002 3074
-3075 3077, 2003 381, 2004 1365 2969, 2005 4689, 2006 77 85 3045, 2007 287 289 293
-3455 3457, 2008 705 707 709 1633, 4085, 4341 6003).
+1996 3435, 1997 676 922, 1998 1475, 2000 2211 2213, 2001 2449 2481,
+2002 3074 3075 3077, 2003 381, 2004 1365 2969, 2005 4689, 2006 77 85 3045,
+2007 287 289 293 3455 3457, 2008 705 707 709 1633 4085 4087 4341 6003).
 
 1
 
