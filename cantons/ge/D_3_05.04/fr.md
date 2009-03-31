@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/177257/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/177260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -293,184 +293,133 @@ pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
 Art. 11C(215) Taux de la part privilégiée
 La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2009 :
-1.
+1. Aire-la-Ville
 
-80% 24.
-
-2.
+80% 24. Gy
 
 55%
 
-20% 25.
-Anières
+2. Anières
 
-3.
+20% 25. Hermance
 
 68%
-Hermance
 
-80% 26.
-Avully
+3. Avully
+
+80% 26. Jussy
 
 71%
-Jussy
 
-4.
+4. Avusy
 
-80% 27.
-Avusy
+80% 27. Laconnex
 
 77%
-Laconnex
 
-5.
+5. Bardonnex
 
-77% 28.
-Bardonnex
-
-6.
+77% 28. Lancy
 
 63%
-Lancy
 
-68% 29.
-Bellevue
+6. Bellevue
 
-7.
+68% 29. Meinier
 
 65%
-Meinier
 
-78% 30.
-Bernex
+7. Bernex
+
+78% 30. Meyrin
 
 38%
-Meyrin
 
-8.
+8. Carouge
 
-29% 31.
-Carouge
-
-9.
+29% 31. Onex
 
 80%
-Onex
 
-58% 32.
-Cartigny
+9. Cartigny
 
-10.
+58% 32. Perly-Certoux
 
 63%
-Perly-Certoux
 
-20% 33.
-Céligny
+10. Céligny
 
-11.
+20% 33. Plan-les-Ouates
 
 29%
-Plan-les-Ouates
 
-80% 34.
-Chancy
+11. Chancy
 
-12.
+80% 34. Pregny-Chambésy 26%
 
-26%
-Pregny-Chambésy
-
-27% 35.
-Chêne-Bougeries
-
-13.
+12. Chêne-Bougeries 27% 35. Presinge
 
 28%
-Presinge
 
-70% 36.
-Chêne-Bourg
+13. Chêne-Bourg
 
-14.
+70% 36. Puplinge
 
 74%
-Puplinge
 
-57% 37.
-Choulex
+14. Choulex
 
-15.
+57% 37. Russin
 
 80%
-Russin
 
-79% 38.
-Collex-Bossy
+15. Collex-Bossy
 
-16.
+79% 38. Satigny
 
 25%
-Satigny
 
-20% 39.
-Collonge-Bellerive
-
-17.
+16. Collonge-Bellerive 20% 39. Soral
 
 75%
-Soral
 
-20% 40.
-Cologny
+17. Cologny
 
-18.
+20% 40. Thônex
 
 56%
-Thônex
 
-80% 41.
-Confignon
+18. Confignon
 
-19.
+80% 41. Troinex
 
 43%
-Troinex
 
-28% 42.
-Corsier
+19. Corsier
+
+28% 42. Vandoeuvres
 
 20%
-Vandoeuvres
 
-20.
+20. Dardagny
 
-73% 43.
-Dardagny
-
-21.
+73% 43. Vernier
 
 80%
-Vernier
 
-26% 44.
-Genève
+21. Genève
 
-22.
+26% 44. Versoix
 
 80%
-Versoix
 
-20% 45.
-Genthod
+22. Genthod
 
-23.
+20% 45. Veyrier
 
 54%
-Veyrier
 
-44%
-Grand-Saconnex
+23. Grand-Saconnex 44%
 
 Art. 12(215) Péréquation centimes additionnels 2009
 Le nombre de centimes additionnels à percevoir en 2009 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
@@ -626,13 +575,13 @@ c) ambulances
 
 1,5(203)
 
-33. (107)
+33. (108)
 34. Carrosseries
 
 1,0(213)
 
-35. (107)
-36. (107)
+35. (108)
+36. (108)
 37. Chauffage et climatisation
 
 0,7(207)
@@ -671,7 +620,7 @@ c) ambulances
 
 3,2(213)
 
-48. (107)
+48. (108)
 49. Coutelleries, articles de ménage
 
 0,3(207)
@@ -692,7 +641,7 @@ c) ambulances
 
 1,0(203)
 
-54. (107)
+54. (108)
 55. Denrées coloniales, produits exotiques et matières premières (commerce de gros)
 
 0,2(176)
@@ -707,7 +656,7 @@ c) ambulances
 
 1,4(183)
 
-60. (107)
+60. (108)
 61. Ecoles privées
 
 1,3(189)
@@ -779,8 +728,8 @@ b) gros
 
 0,2(203)
 
-74. (107)
-75. (107)
+74. (108)
+75. (108)
 76. Habillement
 a) détail
 
@@ -838,10 +787,7 @@ b) fabrication et gros
 
 0,8(186)
 
-92.
-
-(213)
-
+92. (213)
 93. Location mobilière et de matériel de transport
 
 3,5(210)
@@ -897,9 +843,8 @@ b) conseil, analyse et programmation
 1,0(216)
 1,0(216)
 
-106. (107)
+106. (108)
 107. (213)
-
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
 0,5(216)
@@ -934,7 +879,7 @@ b) conseil, analyse et programmation
 
 1,7(213)
 
-118. (107)
+118. (108)
 119. Peintres en lettres et étalagistes
 
 1,2(210)
@@ -1029,7 +974,7 @@ c) dessinateurs, graphistes, maquettistes
 
 1,9(216)
 
-141. (107)
+141. (108)
 142. (114)
 143. Renseignements, conseils commerciaux
 et autres services
@@ -1072,10 +1017,7 @@ b) société de base
 0,5(216)
 
 152. (114)
-153.
-
-Tabac (grossistes et manufactures)
-
+153. Tabac (grossistes et manufactures)
 154. Kiosques, tabacs-journaux
 155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de revêtements de sols
 
@@ -1101,7 +1043,7 @@ b) s/commissions et honoraires
 1,2(205)
 0,2(205)
 
-161. (107)
+161. (108)
 162. Transports aériens
 
 0,1(205)
@@ -1127,7 +1069,7 @@ c) transporteurs divers
 
 1,0(216)
 
-166. (107)
+166. (108)
 167. (114)
 168. (213)
 169. Vitrerie, miroiterie et encadrements
@@ -1135,11 +1077,11 @@ c) transporteurs divers
 1,4(216)
 
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
-particulier.(107)
-3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de 5,5‰. (107)
+particulier.(108)
+3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de 5,5‰. (108)
 4 Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même groupe professionnel. Lorsqu’une fabrique vend au détail une partie de sa
-production, cette part est taxée au taux des ventes au détail si un tel taux est prévu.(107)
-5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation ou de leur revente. (107)
+production, cette part est taxée au taux des ventes au détail si un tel taux est prévu.(108)
+5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation ou de leur revente. (108)
 6 Les intérêts des placements effectués par les entreprises qui n’ont pas une vocation financière sont imposés selon le coefficient applicable aux « intérêts actifs ». (164)
 Art. 12B(119) Intensité de rendement
 Lors de la détermination de l’intensité de rendement au sens de l’article 307B, alinéa 4, de la loi, les principes suivants sont appliqués :
@@ -1162,7 +1104,7 @@ La commission permanente visée à l’article 307B, alinéa 8, de la loi est co
 a) le conseiller administratif chargé des finances de la Ville de Genève qui la préside, lequel peut se faire représenter par une personne de son choix; (213)
 b) le chef du service de la taxe professionnelle communale de la Ville de Genève qui en est le secrétaire;
 c) l’adjoint à la direction du service de la taxe professionnelle communale de la Ville de Genève;
-d) un membre représentant le département des finances; (167)
+d) un membre représentant le département des finances (166);
 e) un membre délégué par l’Association des communes genevoises;
 f) 3 représentants des milieux économiques.
 Art. 13A(119)
@@ -1170,7 +1112,7 @@ Les membres de la commission reçoivent pour les séances auxquelles ils ont ass
 
 3e partie(64) Perception(217)
 Chapitre I(217)
-Art. 14(166) Frais, émoluments, prix des documents
+Art. 14(167) Frais, émoluments, prix des documents
 Les frais, les émoluments et le prix des documents perçus par l’administration fiscale cantonale sont fixés comme suit :
 1. Frais
 a) enregistrement de prolongations de délais pour le retour de déclaration :
@@ -1309,12 +1251,12 @@ indigents, sont exemptées de la taxe personnelle conformément à l’article 3
 Art. 27 Chômeurs
 1 Les contribuables qui ont chômé plus de six mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
 demander l’exonération de la taxe personnelle pour ladite année.
-2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (167) dans les trente jours qui suivent la fin de la période de six mois de
+2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les trente jours qui suivent la fin de la période de six mois de
 chômage.
 3 La présente disposition ne dispense pas les contribuables, au bénéfice d’un permis de séjour, qui sont en cours de période de chômage inférieure à six mois, de l’obligation de payer
 la taxe personnelle lors du renouvellement du permis.
 4 Dans ce cas, si la période de chômage se prolonge au-delà de six mois, il en est tenu compte lors du renouvellement du permis l’année suivante; les dispenses de paiement sont
-accordées par le département des finances.(167)
+accordées par le département des finances(166).
 
 Chapitre II Impôt sur les chiens
 Art. 27A(211) Lieu de paiement de l'impôt
@@ -1346,8 +1288,8 @@ Le département des institutions (208), soit pour lui l’office cantonal des au
 moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
-a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3
-b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 kW/cm 3
+a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
+b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 kW/cm 3 .
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
@@ -1372,55 +1314,38 @@ Art. 36(2) Ambulances
 2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des automobiles et de la navigation (214) une
 attestation signée du médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que
 l’on peut exiger d’une ambulance.
-Art. 37(193) Plaques professionnelles et plaques d’essai
+Art. 37(193) Plaques professionnelles(218)
 1 Les détenteurs de plaques professionnelles paient un impôt annuel de :
 a) 100 F pour les motocycles, y compris les motocycles légers;
 b) 50 F pour les motocycles légers seulement;
 c) 100 F pour les tracteurs agricoles et les véhicules agricoles;
 d) 430 F pour les autres véhicules à moteur;
 e) 130 F pour les remorques et semi-remorques.
-2 Les détenteurs de plaques d’essai paient un impôt annuel de :
-a) 50 F pour les motocycles, y compris les motocycles légers;
-b) 25 F pour les motocycles légers seulement;
-c) 50 F pour les tracteurs agricoles et les véhicules agricoles;
-d) 200 F pour les autres véhicules à moteur;
-e) 50 F pour les remorques et semi-remorques.
-3 Les articles 413, 423, 424, 425, 429, 430 et 430A de la loi sont applicables aux impôts prévus par le présent article.
+2 Les articles 413, 423, 424, 425, 429, 430 et 430A de la loi sont applicables aux impôts prévus par le présent article. (218)
 Art. 38(46)
 Art. 39(2) Barème applicable
 Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 
 Chapitre IIIA(90) Impôt sur les bateaux
-Art. 40(90) Immatriculation
-Sont imposables tous les bateaux pourvus des signes distinctifs attribués par le département des institutions (208), en application de l’article 16 de l’ordonnance sur la navigation dans
-les eaux suisses, du 8 novembre 1978 (ci-après : l’ordonnance).
-Art. 41(90) Taxation, perception et paiement de l’impôt
-1 Le département des institutions (208) est compétent pour fixer l’impôt dû pour chaque bateau.
-2 Il est chargé de sa perception.
-3 L’impôt est prélevé chaque année pour la période du 1 er avril au 31 mars de l’année suivante. Il doit être payé avant le 31 mars ou lors de la délivrance du permis de navigation et de
-l’attribution des signes distinctifs.
-4 Les bateaux immatriculés durant le premier trimestre d’une année civile ne sont pas assujettis à l’impôt de l’année précédente. (148)
+Art. 40(218) Délégation de compétence
+Le département des institutions, soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
+Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
 suivante : 1 kW = 1,36 CV. Lorsque la puissance en kW n’est pas connue, la puissance déterminante est la puissance en chevaux fixée par le constructeur ou un service de
 contrôle.(136)
 2 L’imposition d’un bateau à moteur qui peut être muni de plusieurs moteurs de puissances différentes est calculée sur la base du moteur qui a le plus de puissance.
 3 L’imposition d’un bateau à moteur équipé de plusieurs moteurs fonctionnant simultanément est calculée en additionnant la puissance de chaque moteur.
-4 La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance.
+4 La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978. (218)
 5 Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
 6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 Art. 43(193) Non-paiement de l’impôt
 1 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
-
-Art. 44(90) Changement de domicile
-Les détenteurs de bateaux ont l’obligation d’annoncer au département des institutions (208) dans un délai de 15 jours, tout changement de domicile ou de lieu de stationnement du
-bateau.
-Art. 45(90) Modification du bateau
-Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, au département des institutions. (208)
-Art. 45A(193) Délégation de compétence
-Toutes les opérations qui incombent au département des institutions (208) en vertu des articles 432 à 437C de la loi ainsi qu’en vertu des articles 40 à 45 du présent règlement sont
-effectuées par l’office cantonal des automobiles et de la navigation(214).
+Art. 44(218)
+Art. 45(218) Modification du bateau
+Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l'office cantonal des automobiles et de la navigation.
+Art. 45A(218)
 
 Chapitre IV(125)
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
@@ -1775,11 +1700,11 @@ n.t. : 11C, 12
 (9B-9D)
 105. n.t. : 5A
 106. n.t. : 2/2
-107. n. : 13A;
+107. n.t. : 12A/1 (n° : 163)
+108. n. : 13A;
 n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19, 21-25, 27, 30, 37-38, 40, 44-45, 50, 52, 58, 62, 63a-b, 64, 67-68, 70-71, 76,
 78-79, 81, 85-86, 127), 12A/2-5, 13;
 a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 161, 166), 12A/6-12, 12B-12C
-108. n.t. : 12A/1 (n° : 163)
 109. a. : 11
 110. n. : 5C
 111. n.t. : 5A
@@ -1859,17 +1784,17 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 1
 16.10.1985
 06.11.1985
 22.01.1986
-
-01.01.1986
-01.01.1986
-01.01.1986
-
 22.01.1986
+
+01.01.1986
+01.01.1986
+01.01.1985
+01.01.1986
+
 21.05.1986
 09.07.1986
 06.10.1986
 
-01.01.1985
 01.01.1986
 17.07.1986
 01.01.1987
@@ -2067,8 +1992,8 @@ a. : 12A/1 (n° : 149)
 n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27, 29-30, 37-38, 40, 44, 49, 51-52, 58,
 62-64, 66, 70-71, 76-79)
 165. n.t. : 2/2
-166. n.t. : 14
-167. n.t. : dénomination du département (13/d, 19/1, 27/2, 27/4, 30/2, 40, 41/1, 44-45, 45A-45B)
+166. n.t. : dénomination du département (13/d, 19/1, 27/2, 27/4, 30/2, 40, 41/1, 44-45, 45A-45B)
+167. n.t. : 14
 168. n.t. : 11C, 12
 169. n.t. : 12A/1 (n° : 89-91, 92a, 93-96, 97b, 98-102, 111, 113-115, 117, 119-120, 122, 123a-c, 124-127, 129, 131a, 132, 134-136, 138-140, 151, 153b-c, 163b,
 165, 168)
@@ -2150,8 +2075,8 @@ a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129,
 02.11.1994
 
 01.01.1994
-01.01.1994
 01.01.1993
+01.01.1994
 01.01.1995
 01.01.1995
 
@@ -2271,4 +2196,10 @@ a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129,
 01.01.2009
 01.01.2009
 
+01.04.2009
+
+01.04.2009
+
 a. : chap. I de la 3 e partie, chap. II de la 3 e partie, 15, 16, 17, 18, 19, 20, 21, 22, 23
+218. n.t. : 37 (note), 40, 42/4, 45;
+a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
