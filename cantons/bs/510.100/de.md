@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/14294/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/14296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Das Nähere wird durch den Regierungsrat in einer Verordnung festgelegt.
 Titel: Abkürzung redaktionell ergänzt.
 
 1
-1. 10. 2007 77
+1. 7. 2009 82
 
 510.100
 
@@ -131,7 +131,7 @@ Amts- und Rechtshilfe
 richten sich nach der Bundesgesetzgebung sowie den Prozessordnungen.
 
 3
-1. 10. 2007 77
+1. 7. 2009 82
 
 510.100
 
@@ -214,7 +214,7 @@ Teilbereich aus (z. B. Verkehrsdienst). Sie legen ein Gelübde ab.
 Zivilpersonal kann überall dort eingesetzt werden, wo keine polizeiliche Ausbildung notwendig ist bzw. keine polizeilichen Vollzugsmassnahmen anzuordnen oder auszuführen sind.
 
 5
-1. 10. 2007 77
+1. 7. 2009 82
 
 510.100
 
@@ -288,7 +288,7 @@ bewaffnet.
 Die Polizeidienstangestellten leisten den Dienst uniformiert und unbewaffnet.
 
 7
-1. 10. 2007 77
+1. 7. 2009 82
 
 510.100
 
@@ -356,7 +356,7 @@ Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams anzugeben. Nach 
 oder der erforderlichen Obhut zuzuführen.
 
 9
-1. 10. 2007 77
+1. 7. 2009 82
 
 510.100
 
@@ -440,7 +440,7 @@ oder dem Inhaber der elterlichen Sorge7) oder der zuständigen Behörde zuzufüh
 6)
 
 11
-1. 10. 2007 77
+1. 7. 2009 82
 
 510.100
 
@@ -489,6 +489,39 @@ Ort wegweisen oder fernhalten, wenn sie
 1. ernsthaft und unmittelbar gefährdet sind;
 2. Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
 3. die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen hindern.
+Befristeter Platzverweis
+§ 42a.8) Die Kantonspolizei kann eine Person von einem bestimmten
+öffentlichen Ort für höchstens 72 Stunden wegweisen, wenn diese Person
+1. Dritte gefährdet oder Dritten mit einer ernsthaften Gefährdung
+droht;
+2. durch ihr Verhalten die unmittelbare Gefahr einer gewalttätigen
+Auseinandersetzung schafft.
+2
+Die betroffene Person kann formlos innert 10 Tagen den Erlass einer
+Verfügung verlangen.
+3
+In schwerwiegenden Fällen, namentlich wenn eine Person
+1. Dritte in ihrer körperlichen Integrität verletzt;
+2. gefährliche Gegenstände oder Waffen mit sich führt;
+3. an einer gewalttätigen Auseinandersetzung aktiv teilnimmt
+sowie bei wiederholter Wegweisung oder im Falle der Missachtung
+einer Wegweisung kann die Kantonspolizei das Verbot unter Androhung der Straffolgen gemäss Art. 292 des Schweizerischen Strafgesetzbuches für höchstens einen Monat verfügen. In der Verfügung sind insbesondere der Ort, von welchem eine Person weggewiesen wird, die
+Dauer und die Gründe der Wegweisung anzugeben.
+4
+Die Polizei informiert die weggewiesene Person über adäquate Beratungsstellen.
+
+8)
+
+§ 42 a beigefügt durch GRB vom 15. 10. 2008 (wirksam seit 1. 4. 2009; Ratschlag
+Nr. 08.0568.01, Kommissionsbericht Nr. 08.0568.02).
+
+13
+1. 7. 2009 82
+
+510.100
+
+Polizei
+
 Ausschreibung
 § 43. Die Kantonspolizei schreibt – gegebenenfalls gestützt auf eine
 Verfügung einer dafür zuständigen Behörde – eine Person zur polizeilichen Fahndung aus, deren Aufenthaltsort nicht bekannt ist, wenn
@@ -520,14 +553,6 @@ die von Gesetzes wegen sichergestellt werden dürfen;
 erforderlich ist.
 2
 Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei denn, sie ertrage keinen Aufschub.
-
-13
-1. 10. 2007 77
-
-510.100
-
-Polizei
-
 Unmittelbarer Zwang
 § 46. Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben und im
 Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen anwenden und geeignete Hilfsmittel einsetzen.
@@ -535,6 +560,13 @@ Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen
 Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren
 Zwangs vorher anzudrohen. Die Androhung hat so rechtzeitig zu erfolgen, dass die betroffenen Personen noch von sich aus den polizeilichen
 Anordnungen nachkommen können.
+
+14
+
+Polizeigesetz
+
+510.100
+
 Fesselung
 § 47. Eine Person, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten wird, darf mit Fesseln gesichert werden, wenn
 der Verdacht besteht, dass sie
@@ -567,16 +599,17 @@ Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zw
 3
 Ein Warnschuss darf nur abgegeben werden, sofern die Umstände
 die Wirkung eines Warnrufes vereiteln.
-
-14
-
-Polizeigesetz
-
-510.100
-
 Hilfeleistung
 § 49. Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit
 es nötig ist und die Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
+
+15
+1. 7. 2009 82
+
+510.100
+
+Polizei
+
 Durchsuchung von Sachen
 § 50. Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 1. sie sich im Gewahrsam einer Person befinden, die gemäss § 45
@@ -611,12 +644,11 @@ Voraussetzungen der Sicherstellung
 Besitzer vor Verlust oder Beschädigung der Sache zu schützen;
 4. wenn anzunehmen ist, dass sie von einer strafbaren Handlung herstammt, zu einer strafbaren Handlung gedient hat oder dazu dienen könnte.
 
-15
-1. 10. 2007 77
+16
+
+Polizeigesetz
 
 510.100
-
-Polizei
 
 Durchführung der Sicherstellung
 § 53. Der betroffenen Person wird der Grund der Sicherstellung mitgeteilt.
@@ -657,11 +689,12 @@ von den gemäss § 10 verantwortlichen Personen zu erstatten.
 Die Herausgabe der Sache oder des Erlöses kann von der Zahlung
 der Kosten abhängig gemacht werden. Wird die Bezahlung nach erfolgloser Ansetzung einer angemessenen Frist verweigert, kann eine Verwertung erfolgen.
 
-16
-
-Polizeigesetz
+17
+1. 7. 2009 82
 
 510.100
+
+Polizei
 
 vi. umgang mit personenbezogenen informationen und daten
 A. Polizeiliche Daten
@@ -696,12 +729,11 @@ B. Polizeiliche Berichte zur Person
 Grundsatz
 § 60. Verwaltungsbehörden erheben die zur Erfüllung ihrer Aufgaben notwendigen Personaldaten selber.
 
-17
-1. 10. 2007 77
+18
+
+Polizeigesetz
 
 510.100
-
-Polizei
 
 Polizeilicher Informationsbericht
 § 61. Die Kantonspolizei erstellt personenbezogene Informationsberichte für Verwaltungszwecke, wenn die anfordernden zivilen oder militärischen Stellen diese
@@ -746,11 +778,12 @@ Stellung zu bezeichnen, welche die Voraussetzungen zur Bewilligungserteilung erf
 Die Bewilligung setzt den Nachweis einer Haftpflichtversicherung
 voraus. Der Regierungsrat bestimmt deren Mindestanforderungen.
 
-18
-
-Polizeigesetz
+19
+1. 7. 2009 82
 
 510.100
+
+Polizei
 
 Zusammenarbeit mit der Kantonspolizei
 § 64. Überschneidet sich die Tätigkeit mit Aufgaben der Kantonspolizei, sind die Bewilligungsinhaberinnen und -inhaber und ihre Angestellten verpflichtet,
@@ -790,12 +823,11 @@ Der Regierungsrat legt auf dem Verordnungswege fest,
 3. die Massnahmen bei einer Häufung von Fehlalarmen;
 4. die Gebühren.
 
-19
-1. 10. 2007 77
+20
+
+Polizeigesetz
 
 510.100
-
-Polizei
 
 Übertragung von polizeilichen Aufgaben
 § 68. Der Regierungsrat kann polizeiliche Aufgaben durch Vertrag
@@ -830,11 +862,12 @@ der Verursacherin oder dem Verursacher in Rechnung zu stellen.
 4
 Der Regierungsrat regelt in einer Verordnung das Nähere.
 
-20
-
-Polizeigesetz
+21
+1. 7. 2009 82
 
 510.100
+
+Polizei
 
 ix. übergangs- und schlussbestimmungen
 Ausführungsbestimmungen
@@ -849,11 +882,10 @@ Strafbestimmungen zu diesem Gesetz.
 Inkrafttreten dieses Gesetzes die erforderliche Bewilligung nachzuweisen.
 Inkrafttreten
 § 75. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
-und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.8)
+und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.9)
 
-8)
+9)
 
 §§ 1–32, 34–37 und 38–75 wirksam seit 1. 7 1997, § 33 wirksam seit 1. 7. 1999.
 
-21
-1. 10. 2007 77
+22
