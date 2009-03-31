@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/48731/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/48734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -1668,11 +1668,17 @@ toute autre attribution conférée par la législation.
 Etat-major
 
 Art. 12442) 1 La police cantonale dispose d'un état-major composé :
-a) du commandant de la police cantonale;
-b) du chef de la gendarmerie territoriale, de son adjoint et du chef de la
-section opérations-circulation;
-c) du chef de la police judiciaire et de son remplaçant.
+a)
+b)
+c)
+d)61)
 2
+
+du commandant de la police cantonale;
+du chef de la gendarmerie territoriale, de son adjoint et du chef de la
+section opérations-circulation;
+du chef de la police judiciaire et de son remplaçant;
+du chef de la Section de la protection de la population et de la sécurité.
 
 L'état-major a les attributions suivantes :
 
@@ -1756,6 +1762,15 @@ Section
 opérationscirculation
 
 Art. 12842) La section opérations-circulation a les attributions suivantes :
+
+Section de la
+protection de la
+population et de
+la sécurité
+
+Art. 12943)61) 1 La Section de la protection de la population et de la sécurité
+est rattachée administrativement à la police cantonale.
+
 a) gestion du central d'engagement et de télécommunications;
 b) élaboration de projets liés aux transmissions;
 c) coordination des différents services d'intervention cantonaux et
@@ -1770,9 +1785,42 @@ i) éducation routière;
 j) formation de son personnel;
 k) toute autre attribution conférée par la législation ou par le commandant de
 la police cantonale.
-Art. 12943)
-SECTION 6 : Office des véhicules
 
+2
+
+Elle a les attributions suivantes :
+
+1. protection de la population :
+a) maintien de l'état de préparation à l'alarme;
+b) secours en cas de catastrophe.
+2. protection civile :
+a) incorporation et instruction des personnes astreintes à servir;
+b) décisions sur les cas d'exemption de servir;
+c) contrôle des moyens de la protection civile des organisations régionales;
+d) acquisition de l'équipement et du matériel nécessaires au Canton, tenue
+de l'inventaire, contrôle de l'entreposage et de l'entretien, remise aux
+communes en cas de besoin;
+e) contrôle de l'entreposage, de la gestion, de l'entretien et de la distribution
+de matériel fédéral confié au Canton;
+f) décisions relatives à l'obligation ou à la libération de l'obligation de
+construire des abris; gestion de la réalisation des constructions de
+protection civile, contrôle de leur entretien et de leur usage adéquat;
+g) tenue de l'état des comptes des contributions de remplacement.
+32
+
+172.111
+3. affaires militaires :
+a) traitement des affaires concernant la condition militaire des personnes
+astreintes au service : convocations et dispenses, recrutement, tâches
+ressortissant à la répression des infractions;
+b) commandement d'arrondissement;
+c) administration de la taxe d'exemption de l'obligation de servir;
+d) toute autre attribution conférée par la législation.
+3
+
+Elle a son siège à Alle.
+
+SECTION 6 : Office des véhicules
 Attributions
 
 Art. 130 L'Office des véhicules a les attributions suivantes :
@@ -1790,10 +1838,8 @@ g) contrôle de l'activité des moniteurs de conduite et des experts aux
 examens;
 h) délivrance et retrait des permis de conduire;
 i) comptabilité de l'Office des véhicules;
-32
-
-172.111
 j) toute autre attribution conférée par la législation.
+
 Siège et
 rattachement
 
@@ -1802,85 +1848,14 @@ Art. 131 1 L'Office des véhicules a son siège à Glovelier.
 
 Il est rattaché au même département que la police cantonale.
 
-SECTION 7 : Service de la sécurité et de la protection17)
-Compétences du
-Gouvernement
-
-Art. 132 Les nominations, promotions militaires et autres mesures relatives
-au service militaire sont de la compétence du Gouvernement.
-
-Subdivisions
-
-Art. 13317) Au Service de la sécurité et de la protection sont rattachés :
-a) l'Arsenal cantonal;
-b) le Bureau de la protection civile.
-
-Attributions
-
-Art. 13417) Le Service de la sécurité et de la protection a les attributions
-suivantes :
-1. affaires militaires :
-a) traitement des affaires concernant la condition militaire des personnes
-astreintes au service : contrôle des troupes cantonales et fédérales,
-convocations et dispenses, recrutement, tâches ressortissant à la
-répression des infractions;
-b) préparation de la mobilisation de guerre conformément aux prescriptions
-fédérales;
-c) commandement d'arrondissement;
-d) administration de la taxe militaire;
-e) secours en cas de catastrophe;
-f) toute autre attribution conférée par la législation.
-2. protection civile :
-a) affectation et instruction des personnes astreintes à servir;
-b) décisions sur les cas d'exemption de servir;
-c) contrôle des moyens de la protection civile dans les communes;
-d) acquisition de l'équipement et du matériel nécessaires au Canton, tenue
-de l'inventaire, contrôle de l'entreposage et de l'entretien, remise aux
-communes en cas de besoin;
-e) contrôle de l'entreposage, de la gestion, de l'entretien et de la distribution
-de matériel fédéral confié au Canton;
-f) décisions relatives à l'obligation ou à la libération de l'obligation de
-construire des abris; gestion de la réalisation des constructions de
-protection civile, contrôle de leur entretien et de leur usage adéquat;
+SECTION 7 : …62)
+Art. 132 à 13962)
 
 33
 
 172.111
-g) tenue de l'état des comptes des contributions de remplacement;
-h) maintien de l'état de préparation à l'alarme.
-Siège
 
-Art. 134a25) L'Office de la sécurité et de la protection a son siège à Alle.
-
-Arsenal cantonal
-
-Art. 135 L'Arsenal cantonal exerce notamment les activités suivantes :
-a)
-fourniture de l'équipement aux troupes cantonales;
-b)17) entretien du matériel de la protection civile et de l'Office des sports.
-
-Siège
-
-Art. 136 L'Arsenal cantonal a son siège à Alle.
-
-Bureau de la
-protection civile
-
-Art. 13717) Le Bureau de la protection civile assume des tâches d'instruction
-et de gestion sous la responsabilité du Service de la sécurité et de la
-protection.
-
-Siège
-
-Art. 138 Le Bureau de la protection civile a son siège dans le district de
-Porrentruy.
-
-Commission
-
-Art. 13917) La commission sanitaire de la protection civile est adjointe au
-Service de la sécurité et de la protection.
 SECTION 8 : Service des communes
-
 Département
 
 Art. 140 Le chef du département auquel le Service des communes est
@@ -1891,28 +1866,22 @@ Attributions
 Art. 141 Le Service des communes a les attributions suivantes :
 a)
 b)
-c)
-
-d)18)
-
-e)
 
 surveillance des communes et des syndicats de communes;
 approbation, d'entente avec les services et offices concernés, des
 règlements communaux, à l'exception des règlements d'organisation;
+c)
 approbation, d'entente avec la Trésorerie générale, des décisions
 relatives aux emprunts non exclusivement destinés au remboursement
 ou au renouvellement de dettes d'emprunts existantes, ainsi que des
 décisions relatives aux cautionnements et sûretés analogues fournis par
 les communes à des entreprises et à des œuvres d'utilité publique;
-approbation du changement de destination de fondations relevant de la
+d)18) approbation du changement de destination de fondations relevant de la
 commune et dont l'affectation est fixée dans un acte constitutif au sens
 de l'article 28 de la loi sur les communes;
+e)
 examen et contrôle des comptabilités et des situations de caisse des
 communes en collaboration avec le Contrôle des finances;
-34
-
-172.111
 f) conseils et cours de formation à l'intention des édiles communaux;
 g) surveillance des registres des électeurs tenus par les communes, ainsi
 que des mesures prises par celles-ci en matière d'élections et de votes
@@ -1935,6 +1904,10 @@ enfants dont la mère exerce une activité professionnelle.
 2
 
 Il accomplit toute autre tâche qui lui est conférée par la législation.
+
+34
+
+172.111
 
 Commission
 féminine
@@ -1963,9 +1936,6 @@ Département
 
 Art. 147 Le chef du département auquel est rattaché le Service du personnel
 est responsable de la politique du personnel de l'Etat.
-35
-
-172.111
 
 Attributions
 
@@ -1987,6 +1957,10 @@ f) relations avec la commission du personnel de l'administration jurassienne;
 g) exercice du droit récursoire de l'Etat en matière de paiement de
 traitements en cas d'accidents;
 h) toute autre attribution conférée par la législation.
+
+35
+
+172.111
 
 Commission
 
@@ -2010,12 +1984,8 @@ c) coordination de la politique et des activités du Gouvernement et de
 l'administration en matière de relations extérieures;
 d) toute autre attribution liée à la coopération et aux relations extérieures ou
 conférées par la législation.
-
-36
-
-172.111
-
 CHAPITRE X : Dispositions finales
+
 Pouvoir
 d'organisation du
 Gouvernement
@@ -2032,6 +2002,7 @@ Le Gouvernement, les chefs de département, le chancelier, les chefs de
 service et d'office peuvent édicter, sous la forme de circulaires, des
 prescriptions de détail portant en particulier sur l'organisation et la gestion
 administratives.
+
 Modification des
 appellations
 
@@ -2046,6 +2017,10 @@ Santé et des Affaires sociales en tant que la désignation concerne le
 domaine de la santé;
 b) le Département de l'Economie publique devient le Département de
 l'Economie;
+
+36
+
+172.111
 c) le Département de l'Education et des Affaires sociales devient le
 Département de l'Education en tant que la désignation concerne l'école, le
 sport, le patrimoine et la culture, et le Département de la Santé et des
@@ -2057,19 +2032,7 @@ contributions.
 
 Pour les renvois non réglés par le présent article, l'appellation se fera en
 fonction du rattachement départemental du domaine concerné.
-Implantation
-définitive du
-Service du
-registre foncier et
-du registre du
-commerce
-
 Art. 153a19)
-
-37
-
-172.111
-
 Abrogation du
 droit en vigueur
 
@@ -2091,18 +2054,25 @@ La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
 
 1)
+2)
+3
+
+4)
+5)
 
 RSJU 172.11
 RSJU 175.1
-3
 Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1er juillet
 1992
-4)
 Abrogés par le ch. III du décret du 20 mai 1992, en vigueur depuis le 1er juillet 1992
-5)
 Nouvelle teneur selon le ch. II de la loi du 21 octobre 1998 sur le tourisme, en vigueur
 depuis le 1er janvier 1999
+
+37
+
+172.111
 6)
+
 Abrogé par l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation professionnelle
 en agriculture et en économie familiale, en vigueur depuis le 1er janvier 1998 (RSJU
 915.11)
@@ -2129,13 +2099,7 @@ Titre introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis 
 2000
 14)
 Abrogé par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000
-2)
-
-38
-
-172.111
 15)
-
 Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
 en vigueur depuis le 1er janvier 1996
 16)
@@ -2192,7 +2156,12 @@ civil, en vigueur depuis le 1er janvier 2003
 35)
 Nouvelle teneur selon l'art. 23 du décret du 25 avril 2001 sur le service de l'état civil, en
 vigueur depuis le 1er janvier 2003
+
+38
+
+172.111
 36)
+
 Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
 en vigueur depuis le 1er janvier 1996. Nouvelle teneur selon l'art. 23 du décret du 25 avril
 2001 sur le service de l'état civil, en vigueur depuis le 1er janvier 2003. Nouvelle teneur
@@ -2221,13 +2190,7 @@ Abrogé par le ch. l du décret du 4 décembre 2002, en vigueur depuis le 1er ja
 Nouvelle teneur selon l'article 22 de la loi du 24 mai 2006 sur l'organisation de
 l'enseignement et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis
 le 1er septembre 2006 (RSJU 412.01)
-
-39
-
-172.111
-
 45)
-
 Abrogé(e)(s) par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement et
 de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
 2006 (RSJU 412.01)
@@ -2274,109 +2237,113 @@ Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis
 1er janvier 2008
 60)
 Nouvelle teneur selon le ch. I du décret du 21 mai 2008, en vigueur depuis le 1er août 2008
+61)
+Introduit(e) par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er avril 2009
+62)
+Abrogé(e)s par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er avril 2009
 
-40
+39
 
 172.111
 
 TABLE DES MATIERES
 Article
 CHAPITRE PREMIER : Délibérations du Gouvernement
-Séances et convocations............................................................................................... 1
+Séances et convocations ............................................................................................... 1
 Publicité ......................................................................................................................... 2
-Préparation et présidence des séances......................................................................... 3
+Préparation et présidence des séances ......................................................................... 3
 Autres participants ......................................................................................................... 4
-Quorum.......................................................................................................................... 5
-Procédure de vote ......................................................................................................... 6
-Majorité.......................................................................................................................... 7
-Procédures spéciales .................................................................................................... 8
-Procès-verbal................................................................................................................. 9
-Signature ..................................................................................................................... 10
-Règlement du Gouvernement...................................................................................... 11
-Réserve du Code de procédure administrative............................................................ 12
+Quorum .......................................................................................................................... 5
+Procédure de vote.......................................................................................................... 6
+Majorité .......................................................................................................................... 7
+Procédures spéciales..................................................................................................... 8
+Procès-verbal ................................................................................................................. 9
+Signature...................................................................................................................... 10
+Règlement du Gouvernement ...................................................................................... 11
+Réserve du Code de procédure administrative ............................................................ 12
 CHAPITRE II : Organisation de l'administration cantonale
-Organisation générale ................................................................................................. 13
-Siège ........................................................................................................................... 14
-Secrétariat ................................................................................................................... 15
-Départements .............................................................................................................. 16
+Organisation générale.................................................................................................. 13
+Siège............................................................................................................................ 14
+Secrétariat.................................................................................................................... 15
+Départements............................................................................................................... 16
 CHAPITRE III : Département de la Santé et des Affaires sociales
 SECTION 1 : Dispositions générales
-Attributions du Gouvernement ..................................................................................... 17
-Attributions du chef du Département ........................................................................... 18
-Unités administratives.................................................................................................. 19
+Attributions du Gouvernement...................................................................................... 17
+Attributions du chef du Département............................................................................ 18
+Unités administratives .................................................................................................. 19
 SECTION 2 : Service de la santé
-Attributions................................................................................................................... 20
-Médecin cantonal......................................................................................................... 21
+Attributions ................................................................................................................... 20
+Médecin cantonal ......................................................................................................... 21
 Pharmacien cantonal ................................................................................................... 22
-Chimiste cantonal ........................................................................................................ 23
-Administrateur des unités de soins psychiatriques ...................................................... 24
-Conseil de la santé publique........................................................................................ 27
+Chimiste cantonal......................................................................................................... 23
+Administrateur des unités de soins psychiatriques....................................................... 24
+Conseil de la santé publique ........................................................................................ 27
 Commission ................................................................................................................. 28
 
-41
+40
 
 172.111
 Article
 SECTION 3 : Service de l'aide sociale
-Attributions ................................................................................................................... 29
+Attributions................................................................................................................... 29
 Commission ................................................................................................................. 30
 SECTION 4 : Office des assurances sociales
-Attributions ................................................................................................................... 31
-Siège............................................................................................................................ 32
-Commissions......................................................................................................... ……33
+Attributions................................................................................................................... 31
+Siège ........................................................................................................................... 32
+Commissions ........................................................................................................ ……33
 CHAPITRE IV : Département de l'Economie
 SECTION 1 : Dispositions générales
-Attributions du Gouvernement...................................................................................... 34
-Attributions du chef du Département............................................................................ 35
-Unités administratives .................................................................................................. 36
+Attributions du Gouvernement ..................................................................................... 34
+Attributions du chef du Département ........................................................................... 35
+Unités administratives.................................................................................................. 36
 SECTION 2 : Service de l'économie
-Attributions ................................................................................................................... 37
+Attributions................................................................................................................... 37
 Commission ................................................................................................................. 38
-Bureau du développement économique....................................................................... 39
+Bureau du développement économique ...................................................................... 39
 SECTION 3 : Service des arts et métiers et du travail
-Attributions ................................................................................................................... 40
-Commissions................................................................................................................ 41
+Attributions................................................................................................................... 40
+Commissions ............................................................................................................... 41
 SECTION 4 : Service de la formation professionnelle
 (articles 42 et 43 abrogés)
 SECTION 5 : Service de l'économie rurale
-Attributions ................................................................................................................... 44
-Commissions................................................................................................................ 45
+Attributions................................................................................................................... 44
+Commissions ............................................................................................................... 45
 (articles 46 à 48 abrogés)
 
-42
+41
 
 172.111
 
 Article
 SECTION 6 : Service vétérinaire
-Attributions................................................................................................................... 49
+Attributions ................................................................................................................... 49
 CHAPITRE V : Département de l'Environnement et de l'Equipement
 SECTION 1 : Dispositions générales
-Attributions du Gouvernement ..................................................................................... 50
-Attributions du chef du Département ........................................................................... 51
-Unités administratives.................................................................................................. 52
+Attributions du Gouvernement...................................................................................... 50
+Attributions du chef du Département............................................................................ 51
+Unités administratives .................................................................................................. 52
 SECTION 2 : Service de l'aménagement du territoire
-Attributions................................................................................................................... 53
-Section des permis de construire............................................................................... 53a
+Attributions ................................................................................................................... 53
+Section des permis de construire ............................................................................... 53a
 Commission ................................................................................................................. 54
 SECTION 3 : Office de l'environnement
-Attributions................................................................................................................... 55
+Attributions ................................................................................................................... 55
 (article 56 abrogé)
-Commissions ............................................................................................................... 57
+Commissions................................................................................................................ 57
 SECTION 4 : … (titre abrogé)
 (article 58 abrogé)
-Arrondissement forestier.............................................................................................. 59
-Sièges.......................................................................................................................... 60
+Arrondissement forestier .............................................................................................. 59
+Sièges .......................................................................................................................... 60
 SECTION 5 : Service des ponts et chaussées
-Attributions................................................................................................................... 61
-Organisation régionale................................................................................................. 62
+Attributions ................................................................................................................... 61
+Organisation régionale ................................................................................................. 62
 SECTION 6 : Service des constructions et des domaines
-Attributions................................................................................................................... 63
-Section des permis de construire................................................................................. 64
+Attributions ................................................................................................................... 63
+Section des permis de construire ................................................................................. 64
 SECTION 7 : Service des transports et de l'énergie
-Attributions................................................................................................................... 65
+Attributions ................................................................................................................... 65
 
-43
+42
 
 172.111
 
@@ -2384,35 +2351,35 @@ Article
 CHAPITRE VI : Département de la Formation, de la Culture et des Sports
 SECTION 1 : Dispositions générales
 Attribution du Gouvernement ....................................................................................... 66
-Attributions du chef du Département............................................................................ 67
-Unités administratives .................................................................................................. 68
-Conseil scolaire.......................................................................................................... 68a
+Attributions du chef du Département ........................................................................... 67
+Unités administratives.................................................................................................. 68
+Conseil scolaire ......................................................................................................... 68a
 Conseil de la formation .............................................................................................. 68b
 SECTION 2 : Service de l'enseignement de la préscolarité et de la scolarité obligatoire
-Attributions ................................................................................................................... 69
-Commissions................................................................................................................ 70
+Attributions................................................................................................................... 69
+Commissions ............................................................................................................... 70
 SECTION 2BIS : Service de la formation des niveaux secondaire ll et tertiaire
-Attributions ................................................................................................................... 71
-Section des bourses..................................................................................................... 72
-Commissions.............................................................................................................. 72a
+Attributions................................................................................................................... 71
+Section des bourses .................................................................................................... 72
+Commissions ............................................................................................................. 72a
 SECTION 2TER : Centre jurassien d'enseignement et de formation
-Attributions ................................................................................................................. 72b
-Siège.......................................................................................................................... 72c
-Commissions.............................................................................................................. 72d
+Attributions................................................................................................................. 72b
+Siège ..........................................................................................................................72c
+Commissions ............................................................................................................. 72d
 SECTION 3 : Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire
-Attributions ................................................................................................................... 73
-Siège ......................................................................................................................... 73a
+Attributions................................................................................................................... 73
+Siège ........................................................................................................................ 73a
 Commission .............................................................................................................. 73b
 SECTION 4 : Office de la culture
-Attributions ................................................................................................................... 74
-Siège............................................................................................................................ 75
-Commissions................................................................................................................ 76
+Attributions................................................................................................................... 74
+Siège ........................................................................................................................... 75
+Commissions ............................................................................................................... 76
 SECTION 5 : Office des sports
-Attributions ................................................................................................................... 77
-Siège............................................................................................................................ 78
-Commissions................................................................................................................ 79
-44
+Attributions................................................................................................................... 77
+Siège ........................................................................................................................... 78
+Commissions ............................................................................................................... 79
+43
 
 172.111
 Article
@@ -2420,34 +2387,34 @@ SECTION 6 : Délégué aux affaires culturelles
 (articles 80 et 81 abrogés)
 CHAPITRE VII : Département des Finances
 SECTION 1 : Dispositions générales
-Attributions du Gouvernement ..................................................................................... 82
-Attributions du chef du Département ........................................................................... 83
-Unités administratives.................................................................................................. 84
+Attributions du Gouvernement...................................................................................... 82
+Attributions du chef du Département............................................................................ 83
+Unités administratives .................................................................................................. 84
 SECTION 2 : Trésorerie générale
-Attributions................................................................................................................... 85
+Attributions ................................................................................................................... 85
 SECTION 3 : Service des contributions
-Subdivisions................................................................................................................. 87
-Attributions................................................................................................................... 88
-Commissions ............................................................................................................... 89
-Section des personnes physiques ............................................................................... 90
-Bureau des personnes morales et des autres impôts.................................................. 91
-Siège ........................................................................................................................... 92
-Section de gestion et de coordination.......................................................................... 93
-Recettes et Administrations de district......................................................................... 94
+Subdivisions ................................................................................................................. 87
+Attributions ................................................................................................................... 88
+Commissions................................................................................................................ 89
+Section des personnes physiques................................................................................ 90
+Bureau des personnes morales et des autres impôts .................................................. 91
+Siège............................................................................................................................ 92
+Section de gestion et de coordination .......................................................................... 93
+Recettes et Administrations de district ......................................................................... 94
 SECTION 4 : Contrôle des finances
-Statut ........................................................................................................................... 95
+Statut............................................................................................................................ 95
 Surveillance ................................................................................................................. 96
-Attributions................................................................................................................... 97
-Liaison avec la commission parlementaire de gestion et des finances........................ 98
+Attributions ................................................................................................................... 97
+Liaison avec la commission parlementaire de gestion et des finances ........................ 98
 CHAPITRE VIII : Chancellerie d'Etat
 SECTION 1 : Dispositions générales
-Attributions du Gouvernement et du président............................................................. 99
-Unités administratives................................................................................................ 100
+Attributions du Gouvernement et du président ............................................................. 99
+Unités administratives ................................................................................................ 100
 SECTION 2 : Chancellerie proprement dite
-Attributions................................................................................................................. 101
-Conseil consultatif des Jurassiens de l'extérieur ....................................................... 102
+Attributions ................................................................................................................. 101
+Conseil consultatif des Jurassiens de l'extérieur........................................................ 102
 
-45
+44
 
 172.111
 Article
@@ -2455,31 +2422,31 @@ SECTION 3 : Secrétariat du Parlement
 (article 103 abrogé)
 
 SECTION 4 : Economat cantonal
-Attributions ................................................................................................................. 104
+Attributions................................................................................................................. 104
 SECTION 5 : Service de l'information et de la documentation
-Attributions ................................................................................................................. 105
+Attributions................................................................................................................. 105
 SECTION 6 : Bureau de la statistique
 (article 106 abrogé)
 SECTION 7 : Délégué à l'information et aux relations publiques
 (article 107 abrogé)
 CHAPITRE IX : Services mobiles
 SECTION 1 : Service juridique
-Attributions ................................................................................................................. 108
+Attributions................................................................................................................. 108
 Commission ............................................................................................................... 109
 Service de renseignements juridiques ....................................................................... 110
 SECTION 2 : Service de l'inspection et de l'exécution des peines
 (articles 111 à 113 abrogés)
 SECTION 2 bis : Service du registre foncier et du registre du commerce
-Organisation............................................................................................................... 114
-Attributions ................................................................................................................. 115
+Organisation .............................................................................................................. 114
+Attributions................................................................................................................. 115
 SECTION 3 : Office des poursuites et faillites
-Office des poursuites et faillites.................................................................................. 117
-Registre de l'engagement du bétail et des pactes de réserve de propriété................ 118
+Office des poursuites et faillites ................................................................................. 117
+Registre de l'engagement du bétail et des pactes de réserve de propriété ............... 118
 SECTION 4 : Service de l'état civil et des habitants
-Service de la population............................................................................................. 119
+Service de la population ............................................................................................ 119
 Office de l'état civil du Jura ........................................................................................ 120
 
-46
+45
 
 172.111
 
@@ -2487,51 +2454,44 @@ Article
 SECTION 5 : Police cantonale
 Compétences du Gouvernement ............................................................................... 121
 Sections ..................................................................................................................... 122
-Attributions................................................................................................................. 123
+Attributions ................................................................................................................. 123
 Etat-major .................................................................................................................. 124
-Commandement ........................................................................................................ 125
-Police judiciaire.......................................................................................................... 126
-Gendarmerie territoriale............................................................................................. 127
-Section opérations-circulation.................................................................................... 128
+Commandement......................................................................................................... 125
+Police judiciaire .......................................................................................................... 126
+Gendarmerie territoriale ............................................................................................. 127
+Section opérations-circulation .................................................................................... 128
+Section de la protection de la population et de la sécurité ......................................... 129
 SECTION 6 : Office des véhicules
-Attributions................................................................................................................. 130
-Siège et rattachement................................................................................................ 131
+Attributions ................................................................................................................. 130
+Siège et rattachement ................................................................................................ 131
 SECTION 7 : Service de la sécurité et de la protection
-Compétences du Gouvernement ............................................................................... 132
-Subdivisions............................................................................................................... 133
-Attributions................................................................................................................. 134
-Siège ....................................................................................................................... 134a
-Arsenal cantonal ........................................................................................................ 135
-Siège ......................................................................................................................... 136
-Bureau de la protection civile..................................................................................... 137
-Siège ......................................................................................................................... 138
-Commission ............................................................................................................... 139
+(articles 132 à 139 abrogés)
 SECTION 8 : Service des communes
 Département .............................................................................................................. 140
-Attributions................................................................................................................. 141
+Attributions ................................................................................................................. 141
 Commission ............................................................................................................... 142
 SECTION 9 : Bureau de la condition féminine
-Attributions................................................................................................................. 143
-Commission féminine ................................................................................................ 144
-Siège ......................................................................................................................... 145
+Attributions ................................................................................................................. 143
+Commission féminine................................................................................................. 144
+Siège.......................................................................................................................... 145
 SECTION 10 : Service de l'informatique
-Attributions................................................................................................................. 146
+Attributions ................................................................................................................. 146
 
-47
+46
 
 172.111
 Article
 SECTION 11 : Service du personnel
 Département .............................................................................................................. 147
-Attributions ................................................................................................................. 148
+Attributions................................................................................................................. 148
 Commission ............................................................................................................... 149
 SECTION 12 : Service de la coopération
 Compétences du Gouvernement ............................................................................... 150
-Attributions ................................................................................................................. 151
+Attributions................................................................................................................. 151
 CHAPITRE X : Dispositions finales
-Pouvoir d'organisation du Gouvernement et de l'administration................................. 152
-Modification des appellations ..................................................................................... 153
-Abrogation du droit en vigueur ................................................................................... 154
-Entrée en vigueur....................................................................................................... 155
+Pouvoir d'organisation du Gouvernement et de l'administration ................................ 152
+Modification des appellations..................................................................................... 153
+Abrogation du droit en vigueur................................................................................... 154
+Entrée en vigueur ...................................................................................................... 155
 
-48
+47
