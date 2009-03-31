@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136"
 title: "Ordinanza del 22 maggio 1996 sulla delega a terzi di compiti esecutivi del servizio civile (Ordinanza sulla delega, ODSC)"
 short: "ODSC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20070101-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del servizio civile
 824.091
 
 (Ordinanza sulla delega, ODSC)
-del 22 maggio 1996 (Stato 5 dicembre 2006)
+del 22 maggio 1996 (Stato 1° aprile 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 79 della legge del 6 ottobre 19951 sul servizio civile (LSC),
@@ -42,14 +42,14 @@ Compiti esecutivi che non possono essere delegati
 L’organo d’esecuzione non può delegare a terzi i compiti seguenti:
 a.
 
-...2
+…2
 
 b.
 
 decisioni in merito all’esenzione, nonché al licenziamento e all’esclusione
 dal servizio civile (art. 11–13 LSC);
 
-c. e d. ... 3
+c. e d. …3
 e.4 decisioni in merito allo svolgimento di corsi d’introduzione dell’organo
 d’esecuzione e di corsi di formazione concernenti gli impieghi specifici nonché in merito all’obbligatorietà dei programmi d’insegnamento;
 f.
@@ -58,7 +58,8 @@ la decisione in merito a provvedimenti disciplinari (art. 68 LSC);
 
 g.
 
-la presentazione di una denuncia alle autorità penali per violazione di un obbligo di servizio ai sensi degli articoli 72 a 76 LSC (art. 78 LSC).
+la presentazione di una denuncia alle autorità penali per violazione di un
+obbligo di servizio ai sensi degli articoli 72 a 76 LSC (art. 78 LSC).
 
 RU 1996 2136
 1
@@ -104,7 +105,7 @@ e.
 provano di aver concluso un’assicurazione che copra adeguatamente la loro
 responsabilità civile in base ai compiti loro affidati.
 
-2 ... 5
+2 …5
 
 Art. 5
 
@@ -116,7 +117,7 @@ minata, di regola per diversi anni.
 2 Il contratto quadro definisce i diritti e gli obblighi di entrambi i contraenti, in
 
 particolare il tipo e il genere dei compiti delegati a terzi, nonché i controlli e i rendiconti.
-3 ... 6
+3 …6
 
 Art. 6
 
@@ -128,7 +129,7 @@ i terzi.
 2 I contratti annui contengono in particolare la descrizione dettagliata delle presta-
 
 zioni che devono fornire i terzi, nonché il disciplinamento delle indennità.
-3 ... 7
+3 …7
 4 Se la durata del rapporto contrattuale non è superiore a un anno, al posto di un
 
 contratto quadro e di un contratto annuo l’organo d’esecuzione conclude con i terzi
@@ -160,7 +161,7 @@ Delega a terzi di compiti esecutivi del servizio civile
 824.091
 
 3 L’organo d’esecuzione riceve una copia di ogni decisione.
-4 ...9
+4 …9
 
 Art. 8
 
@@ -177,9 +178,9 @@ Art. 9
 
 Indennità dei terzi
 
-1 Per l’adempimento degli obblighi contrattuali l’organo d’esecuzione indennizza i
+1 L’organo d’esecuzione indennizza i terzi con importi forfettari o versando loro un
 
-terzi con importi forfettari.
+salario in funzione del lavoro svolto (salario a cottimo).10
 2 Mette gratuitamente a disposizione dei terzi gli strumenti d’esecuzione e i mezzi
 
 ausiliari specifici del servizio civile, utilizzati dall’organo d’esecuzione stesso.
@@ -196,32 +197,35 @@ Responsabilità
 
 1 Ai danni causati dai terzi o dai loro organi e dipendenti nello svolgimento dei
 
-compiti loro affidati si applicano le disposizioni della legge del 14 marzo 195810
+compiti loro affidati si applicano le disposizioni della legge del 14 marzo 195811
 sulla responsabilità.
 2 I danneggiati notificano le loro richieste all’organo d’esecuzione a destinazione del
 
 Dipartimento federale delle finanze.
-Art. 1211
+Art. 1212
 
 Composizione delle vertenze
 
 A richiesta di una Parte contraente, il Dipartimento federale dell’economia decide in
-merito alle vertenze fra i contraenti. ...12
+merito alle vertenze fra i contraenti. …13
 
 9
 
 10
 11
 12
+13
 
-Abrogato dal n. II 89 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 89 dell’O dell’8 nov. 2006 concernente l’adeguamento di O del CF
+alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007
+(RU 2006 4705).
+Nuovo testo giusta il n. I dell'O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1117).
 RS 170.32
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4855).
-Per. abrogato dal n. II 89 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+Per. abrogato dal n. II 89 dell’O dell’8 nov. 2006 concernente l’adeguamento di O del CF
+alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007
+(RU 2006 4705).
 
 3
 
