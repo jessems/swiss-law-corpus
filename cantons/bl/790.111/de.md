@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/14883/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/14884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -292,5 +292,7 @@ Verordnung über das Naturschutzgebiet "Tannenboden-Allmet", Lampenberg
 GS 36.931 vom 27. Januar 2009
 Verordnung über das Naturschutzgebiet "Dittinger W eide und Dittinger W ald",
 Dittingen
+GS 36.966 vom 10. März 2009
+Verordnung über das Naturschutzgebiet "Bogental-Gleitenberg", Lauwil
 
 83 - 1.9.2009
