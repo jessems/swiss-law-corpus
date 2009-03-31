@@ -1,211 +1,380 @@
 ---
 jurisdiction: "BE"
 number: "916.812"
-title: "Einführungsverordnung zur eidgenössischen Tierschutzgesetzgebung (befristet)"
+title: "Kantonale Tierschutzverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/100699/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/100702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
 
 916.812
-24 avril 1985
+21 janvier 2009
 
-Ordonnance
-portant introduction de la législation fédérale sur la protection des
-animaux (de durée limitée; OiPA)
+Ordonnance cantonale
+sur la protection des animaux (OCPA)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 36 de la loi fédérale du 9 mars 1978 sur la protection des animaux [RS 455],
-sur proposition de la Direction de l'agriculture,
+vu l’article 42 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) [RS 455], ainsi
+que les articles 13, 45 et 51 de la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) [RSB 910.1],
+sur proposition de la Direction de l’économie publique,
 arrête:
-I. Organisation
-Article premier
-Organes
-L'exécution de la législation fédérale sur la protection des animaux incombe:
-1. au Conseil-exécutif;
-2. à la Direction de l'économie publique; [Teneur du 30. 6. 1993]
-3. ... [Abrogé le 18. 10. 1995]
-4. au Service vétérinaire; [Teneur du 30. 6. 1993]
-5. à la Commission cantonale des expériences sur animaux;
-6. à la Commission cantonale pour la protection des animaux; [Teneur du 28. 6. 1989]
-7. aux préfets; [Teneur du 28. 6. 1989]
-8. à l'Inspection cantonale de la chasse; [Anciens alinéas 6 à 9]
-9. aux organes de police du canton et des communes; [Teneur du 17. 10. 2007]
-10. aux vétérinaires d'arrondissement; [Anciens alinéas 6 à 9]
-11. aux inspecteurs des viandes, aux contrôleurs et aux contrôleuses des viandes et à leurs
-suppléants et suppléantes. [Teneur du 23. 10. 1996]
+1. Objet
+Art. 1
+La présente ordonnance règle l’exécution par les autorités cantonales de la législation fédérale sur la
+protection des animaux.
+2. Organes de protection des animaux
 Art. 2
-Exécution par les différents organes
-1. Conseil-exécutif
-1 Le Conseil-exécutif exerce la haute surveillance sur l'exécution de la législation fédérale sur la protection
+Service vétérinaire
+1 Le Service vétérinaire est le service cantonal spécialisé chargé de la protection des animaux au sens de
 
-des animaux.
-2 Il nomme les membres de la Commission cantonale des expériences sur animaux. Il édicte une
+l’article 33 LPA.
+2 Il exécute la législation sur la protection des animaux, pour autant que la législation fédérale ou
 
-ordonnance sur les tâches, l'organisation et le déroulement des affaires de la commission.
+cantonale n’attribue pas cette compétence à d’autres organes.
 Art. 3
-... [Abrogés le 18. 10. 1995]
+Police cantonale
+1 La Police cantonale procède aux enquêtes nécessaires pour éclaircir et poursuivre les infractions à la
+
+législation sur la protection des animaux.
+2 Elle fournit l’entraide administrative et l’assistance à l’exécution nécessaires au Service vétérinaire et
+
+aux autorités auxquelles il fait appel.
 Art. 4
-3. Service vétérinaire [Teneur du 30. 6. 1993]
-1 Le Service vétérinaire [Teneur du 30. 6. 1993] exécute la législation sur la protection des animaux.
-2 Il décide, sur proposition de la Commission des expériences sur animaux, de la nécessité de
-
-l'autorisation et statue sur les demandes de procéder à des expériences sur animaux conformément aux
-articles 60 ss de l'ordonnance fédérale du 27 mai 1981 sur la protection des animaux (OPA [RS 455.1]).
-[Teneur du 18. 10. 1995]
-
+Coordination entre le Service vétérinaire et la Police cantonale
+Le Service vétérinaire et la Police cantonale doivent coordonner leurs activités de façon à garantir la
+protection des animaux ainsi que les conditions optimales pour les enquêtes judiciaires.
+3. Collaboration avec des tiers
 Art. 5
-
-... [Abrogé le 18. 10. 1995]
-Art. 6
-5. Commission de surveillance des expériences sur animaux
-1 La Commission cantonale des expériences sur animaux accomplit les tâches qui lui sont attribuées
-
-conformément au Chapitre IV de la présente ordonnance.
-2 La Commission se compose de 12 membres au plus. En font notamment partie des représentants de la
-
-protection des animaux, des gardiens d'animaux titulaires d'un certificat de capacité, des médecins, des
-vétérinaires, des pharmaciens, des zoologistes et des scientifiques de l'enseignement supérieur et de
-l'industrie réalisant des expériences sur animaux.
-Art. 6a [Introduit le 28. 6. 1989]
-6. Commission pour la protection des animaux
-6.1 Composition, nomination
-1 Le Conseil-exécutif nomme une Commission cantonale pour la protection des animaux. Font partie de
-
-cet organe
+Recours à d’autres autorités par le Service vétérinaire
+Le Service vétérinaire peut faire appel, pour des tâches d’exécution et de contrôle, à d’autres autorités,
+notamment
 a
 
-le vétérinaire cantonal ou la vétérinaire cantonale;
+aux communes,
 
 b
 
-trois représentants des organisations bernoises de protection des animaux;
+aux préfets ou préfètes,
 
 c
 
-un représentant du corps vétérinaire bernois;
+aux organes de la police des épizooties,
 
 d
 
-un représentant des détenteurs d'animaux de rente;
+aux organes chargés du contrôle de la viande et des denrées alimentaires,
 
 e
 
-un représentant des détenteurs d'animaux sauvages ou des commerçants d'animaux, et
+à l’Inspection de la chasse et aux gardes-faune,
 
 f
 
-un spécialiste, avec formation universitaire en éthologie ou biologie du gibier.
+à l’Inspection de la pêche et aux gardes-pêche,
 
-2 Les organisations intéressées peuvent proposer les candidats de leur choix au Conseil-exécutif en vue
+g
 
-de la nomination.
-3 La période de fonction dure quatre ans. Les réélections interviennent à la même date que celles du
+à l’Inspection de la protection de la nature.
 
-personnel de l'Etat.
-Art. 6b [Introduit le 28. 6. 1989]
-6.2 Tâches
-1 La Commission donne son avis ou établit des expertises, à l'intention du Service vétérinaire [Teneur du
+Art. 6
+Recours à des particuliers
+1 Dans le cadre de l’exécution de la législation sur la protection des animaux, la Direction de l’économie
 
-30. 6. 1993],
+publique peut recourir à des personnes ou des organisations appropriées au moyen d’une convention de
+prestations.
+2 Le Service vétérinaire peut recourir à des personnes ou des organisations appropriées de cas en cas.
 
-a
-
-sur les affaires et les questions d'exécution que le Service vétérinaire [Teneur du 30. 6. 1993] lui
-soumet, et
-
-b
-
-sur les questions d'exécution que les membres de la Commission proposent de traiter.
-
-2 Les attributions de la Commission portent sur l'ensemble du domaine de la protection des animaux,
-
-hormis tout ce qui a trait aux expériences sur animaux.
-3 Le Service vétérinaire [Teneur du 30. 6. 1993] peut charger certains membres ou sections de la
-
-Commission d'effectuer des contrôles ou vérifications, ou d'élaborer des expertises.
-4 Le Directeur de l'économie publique [Teneur du 30. 6. 1993] peut soumettre des affaires ou des
-
-questions d'exécution à la Commission, pour prise de position.
-5 Si un membre le demande, l'avis divergent d'une partie minoritaire de la Commission devra également
-
-être consigné dans la prise de position de cet organe.
-Art. 6c [Introduit le 28. 6. 1989]
-6.3 Organisation
-1 La Commission est convoquée
-
-a
-
-par le Service vétérinaire [Teneur du 30. 6. 1993] , chaque fois que les affaires l'exigent ou
-
-b
-
-lorsque trois membres en font la demande.
-
-2 Le vétérinaire cantonal ou la vétérinaire cantonale assume la présidence. Il ou elle peut se faire
-
-représenter par une personne compétente.
-
-3 Le Service vétérinaire [Teneur du 30. 6. 1993] assure le secrétariat de la Commission. Chaque séance
-
-de la Commission doit faire l'objet d'un procès-verbal, où seront également consignées les propositions ou
-interventions de la minorité.
-4 La Commission peut également convoquer des spécialistes à ses séances. Ces experts ne disposent
-
-pas du droit de vote.
-Art. 6d [Introduit le 28. 6. 1989]
-6.4 Rétribution
-1 L'indemnité versée aux membres de la Commission est fixée en fonction des dispositions applicables
-
-aux commissions cantonales.
-2 Le Service vétérinaire [Teneur du 30. 6. 1993] peut verser des indemnités équitables aux membres de la
-
-Commission qu'il a chargés de contrôles, de vérifications ou de tâches spéciales, afin de les dédommager
-de leurs frais supplémentaires.
-Art. 6e [Introduit le 28. 6. 1989]
-7. Préfets
-Les préfets peuvent être chargés par le Service vétérinaire [Teneur du 30. 6. 1993] de tâches d'exécution
-spéciales.
 Art. 7
-Obligation de dénoncer
-Les organes de la police des épizooties et de la chasse doivent dénoncer au Service vétérinaire [Teneur
-du 30. 6. 1993]toutes les infractions à la législation sur la protection des animaux qu'ils auront constatées
-dans l'exercice de leurs fonctions.
+Collaboration avec la Confédération
+Le Conseil-exécutif peut conclure des conventions d’objectifs avec le Conseil fédéral dans certains
+domaines relevant de l’exécution de la législation sur la protection des animaux, selon l’article 37 LPA.
+4. Commissions cantonales
+4.1 Commission cantonale des expériences sur animaux
 Art. 8
-Contrôles
-1. Police
-1 Les organes de la protection des animaux sont assistés par les organes de police du canton et des
+Tâches
+1 La Commission cantonale des expériences sur animaux exécute les tâches qui lui sont attribuées par la
 
-communes [Teneur du 17. 10. 2007] .
-2 La police cantonale contrôle les transports d'animaux en collaborant, le cas échéant, avec d'autres
+législation fédérale sur la protection des animaux.
+2 La Commission ou ses membres contrôlent en outre les établissements qui détiennent des animaux
 
-organes compétents (police des chemins de fer, inspecteurs des viandes p. ex.).
+destinés à l’expérimentation et l’exécution des expériences sur animaux. La Commission propose les
+mesures nécessaires au Service vétérinaire.
 Art. 9
-2. Attributions des organes de contrôle
-1 Les organes de la protection des animaux sont des fonctionnaires de la police judiciaire. Ils ont accès
+Composition
+La Commission compte au maximum douze membres. En font notamment partie:
+a
 
-aux locaux, installations, véhicules, objets et animaux dans la mesure où l'exécution des prescriptions et
-des décisions le requiert, conformément aux dispositions y relatives (art. 25 et 34 de la loi du 9 mars 1978
-sur la protection des animaux (LPA [RS 455]), du code de procédure pénale du canton de Berne du 20 mai
-1928 [Abrogé par Code du 15. 3. 1995 de procédure pénale; RSB 321.1] et du décret du 27 janvier 1920 sur la
-police locale [Abrogé par L du 8. 6. 1997 sur la police; RSB 551.1] .
-2 Les animaux et les objets qui peuvent constituer un moyen de preuve pour l'enquête, doivent être mis
+des représentants ou représentantes des organisations de protection des animaux (au moins
+deux),
 
-en sûreté.
-Ia. Chiens dangereux [Introduit le 23. 5. 2007]
-Art. 9a [Introduit le 23. 5. 2007]
+b
+
+des médecins,
+
+c
+
+des vétérinaires,
+
+d
+
+des pharmaciens ou pharmaciennes,
+
+e
+
+des biologistes,
+
+f
+
+des éthologistes,
+
+g
+
+des scientifiques de l’enseignement supérieur ou de l’industrie réalisant des expériences sur
+animaux.
+
+Art. 10
+Nomination
+Le président ou la présidente, le vice-président ou la viceprésidente et les autres membres de la
+Commission sont nommés pour une durée de quatre ans par le Conseil-exécutif, sur proposition de la
+Direction de l’économie publique.
+Art. 11
+Indemnisation
+1 Les membres de la Commission sont indemnisés pour leurs travaux de séance et leurs déplacements
+
+selon l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
+membres des commissions cantonales [RSB 152.256].
+2 Les membres de la Commission sont indemnisés pour leurs tâches d’exécution et de contrôle en
+
+fonction de la valeur du point.
+3 La valeur du point, fixée à 1 franc 47 centimes, sert de base de calcul. Cette valeur peut être adaptée au
+
+renchérissement par la Direction de l’économie publique, la Commission étant préalablement entendue.
+
+4 Les barèmes suivants sont applicables aux prestations des membres de la Commission:
+
+Prestation
+
+réalisée par
+
+Points
+
+a
+
+Evaluation du degré de
+le président ou la
+gravité; évaluation et
+présidente et le vicerecommandation
+président ou la viceconcernant des demandes présidente
+d’autorisation
+d’expériences sur animaux
+
+110
+par heure
+
+b
+
+Contrôle de l’exécution des tous les membres de la
+expériences sur animaux Commission
+
+200
+par demi-journée
+350
+par journée complète
+
+c
+
+Contrôle des
+établissements qui
+détiennent des animaux
+destinés à
+l’expérimentation
+
+200
+par demi-journée
+350
+par journée complète
+
+d
+
+Clarifications relatives aux tous les membres de la
+demandes d’autorisation
+Commission
+d’expériences sur animaux,
+correspondance, rapports,
+etc.
+
+tous les membres de la
+Commission
+
+90
+par heure
+
+4.2 Commission cantonale pour la protection des animaux
+Art. 12
+Tâches
+1 La Commission cantonale pour la protection des animaux conseille le Service vétérinaire dans les
+
+principales questions d’exécution portant sur l’ensemble du domaine de la protection des animaux, à
+l’exception des expériences sur animaux.
+2 Aussi bien le Service vétérinaire que les membres individuels de la Commission peuvent proposer que
+
+de telles questions d’exécution soient soumises à la discussion.
+Art. 13
+Composition
+1 La Commission compte au maximum douze membres. Ceux-ci sont des représentants ou
+
+représentantes
+a
+
+des organisations de protection des animaux (au moins deux),
+
+b
+
+du corps vétérinaire bernois,
+
+c
+
+des organisations cynologiques,
+
+d
+
+des détenteurs d’animaux de rente,
+
+e
+
+des détenteurs d’animaux sauvages ou des commerçants d’animaux,
+
+f
+
+des domaines de l’éthologie ou de la biologie du gibier,
+
+g
+
+des communes.
+
+2 Le ou la vétérinaire cantonal(e) fait partie d’office de la Commission. Il ou elle peut être représenté(e)
+
+par un collaborateur ou une collaboratrice du Service vétérinaire.
+Art. 14
+Nomination
+1 Le président ou la présidente et les membres de la Commission sont nommés par le Conseil-exécutif
+
+pour une durée de quatre ans, sur proposition de la Direction de l’économie publique.
+2 Les organisations intéressées peuvent proposer des candidats ou des candidates à la Direction de
+
+l’économie publique en vue de la nomination.
+
+Art. 15
+Indemnisation
+Les membres de la Commission sont indemnisés selon l’ordonnance concernant les indemnités
+journalières et de déplacement des membres des commissions cantonales.
+4.3 Dispositions communes
+Art. 16
+Secrétariat
+Le Service vétérinaire assure les secrétariats des commissions.
+Art. 17
+Séances
+1 Le président ou la présidente de la commission convoque les séances aussi souvent que l’exigent les
+
+affaires à traiter.
+2 Le Service vétérinaire peut à tout moment convoquer une séance.
+
+Art. 18
+Sous-commissions, consultation d’experts et d’expertes
+1 Les commissions peuvent déléguer la préparation d’affaires à des sous-commissions spécialisées, à
+
+des membres individuels des commissions ou à leur secrétariat.
+2 Elles peuvent convoquer à leurs séances des experts ou des expertes, ou leur attribuer des mandats
+
+d’expertise en accord avec le Service vétérinaire.
+Art. 19
+Procédure de décision
+1 Les commissions peuvent valablement délibérer si la majorité des membres est présente.
+2 Elles prennent leurs décisions à la majorité simple des suffrages exprimés.
+3 Le président ou la présidente participe aux votes et départage les voix en cas d’égalité.
+
+Art. 20
+Rédaction des procès-verbaux et des rapports
+1 Les commissions rédigent un procès-verbal de chaque séance. Celui-ci comporte au moins les
+
+décisions et les principaux considérants.
+2 Les commissions présentent un rapport d’activité annuel à la Direction de l’économie publique.
+
+5. Droit d’accès, obligations d’informer et communication des données
+5.1 Droit d’accès
+Art. 21
+Le droit d’accès au sens de l’article 39 LPA s’étend aux particuliers dont les services ont été requis, pour
+autant qu’ils se présentent en même temps que l’autorité.
+5.2 Obligation d’informer
+Art. 22
+Organes de police
+1 La Police cantonale et les organes de police des communes, des épizooties et de la chasse, les
+
+organes chargés du contrôle des viandes et des denrées alimentaires, l’Inspection de la protection de la
+nature, ainsi que les organes chargés d’exercer la surveillance dans le domaine de la pêche, annoncent
+au Service vétérinaire les infractions à la législation sur la protection des animaux – à l’exception des
+fautes de peu d’importance – qu’ils auront constatées dans l’exercice de leur fonction.
+2 La Police cantonale et les organes de police des communes annoncent au Service vétérinaire les cas
+
+de détention d’animaux sauvages où il est soupçonné que la sécurité publique n’est pas garantie.
+
+3 Une obligation d’informer plus étendue selon la législation spéciale est réservée.
+
+Art. 23
+Recours à des tiers
+1 Les autorités et les particuliers dont les services ont été requis annoncent au Service vétérinaire les
+
+infractions à la législation sur la protection des animaux qu’ils constatent dans le cadre de leurs tâches.
+2 Pour les personnes ou les organisations dont les services ont été requis en vertu d’une convention de
+
+prestations, cette dernière peut fixer une obligation restreinte d’informer.
+5.3 Communication des données
+Art. 24
+Le Service vétérinaire est habilité à mettre à disposition des autorités ou des particuliers, désignés par
+une convention de prestations ou au cas par cas, les données sur les détenteurs ou détentrices d’animaux
+nécessaires à l’accomplissement de leurs tâches.
+6. Problèmes liés à la législation sur la protection des animaux dans le cadre de détentions
+d’animaux de rente
+Art. 25
+Diagnostic précoce de problèmes liés à la législation sur la protection des animaux
+Le Service vétérinaire met à profit aussi bien la collaboration avec des tiers que les déclarations prescrites
+pour déceler à temps les détentions d’animaux de rente posant problème au sens de la législation sur la
+protection des animaux.
+Art. 26
+Intervention de groupes de suivi
+1 Lorsqu’une détention d’animaux de rente, supposée non conforme aux exigences de la protection des
+
+animaux, est signalée au Service vétérinaire, celui-ci établit les faits nécessaires.
+2 Selon les besoins, il fait appel aux autorités communales, au préfet ou à la préfète, aux experts ou
+
+expertes d’organisations agricoles, aux conseillers ou conseillères de l’Inforama, aux vétérinaires ou à
+d’autres personnes appropriées, et assure la coordination nécessaire au sein de tels groupes de suivi.
+3 L’intervention de groupes de suivi vise l’accompagnement, adapté au cas par cas, du détenteur ou de la
+
+détentrice d’animaux, afin de garantir rapidement et durablement une détention des animaux de rente
+respectant à nouveau les prescriptions sur la protection des animaux.
+4 Les dispositions de droit fédéral régissant l’intervention des autorités sont réservées.
+
+7. Chiens
+7.1 Mesures
+Art. 27
 Obligation d’annoncer et d’informer
-1 L’obligation d’annoncer selon l’article 34a, alinéa 1 de l’ordonnance du 27 mai 1981 sur la protection des
+1 L’obligation d’annoncer selon l’article 78, alinéa1 de l’ordonnance fédérale du 23 avril 2008 sur la
 
-animaux (OPAn) [RS 455.1] est aussi valable pour les organes de police du canton et des communes.
-2 Le Service vétérinaire et les communes s’informent mutuellement de leurs décisions concernant des
+protection des animaux (OPAn) [RS 455.1] est aussi valable pour la Police cantonale et les organes de
+police des communes.
+2 Le Service vétérinaire et les communes s’informent mutuellement de leurs décisions concernant les
 
 chiens dangereux.
-Art. 9b [Introduit le 23. 5. 2007]
+Art. 28
+Droit d’informer
+Le Service vétérinaire est habilité à communiquer ses décisions et celles des communes sur demande
+aux services compétents des autres cantons.
+Art. 29
 Mesures en particulier
 
-1 En vertu de l’article 34b OPAn [RS 455.1], le Service vétérinaire ordonne en particulier les mesures
+1 En vertu de l’article 79, alinéa 3 OPAn, le Service vétérinaire ordonne en particulier les mesures
 
 suivantes:
 a
@@ -263,137 +432,114 @@ faire euthanasier le chien.
 
 2 Les mesures peuvent être ordonnées à titre préventif.
 
-Art. 9c [Introduit le 23. 5. 2007]
-Coordination
-Les communes voisines coordonnent leurs prescriptions concernant l’obligation de tenir les chiens en
+Art. 30
+Coordination de l’obligation de tenir les chiens en laisse au niveau communal
+1 Les communes voisines coordonnent leurs prescriptions concernant l’obligation de tenir les chiens en
+
 laisse dans les zones de délassement intercommunales et le long des eaux.
-Art. 9d [Introduit le 23. 5. 2007]
+2 Elles communiquent leurs prescriptions au Service vétérinaire.
+
+Art. 31
 Coûts
 Les coûts pour les enquêtes ou les mesures ordonnées par le Service vétérinaire sont à la charge du
-détenteur ou de la détentrice du chien.
-II. Formation de chiens de chasse
-Art. 10
-Le Service vétérinaire [Teneur du 30. 6. 1993] agrée, d'entente avec l'Inspection cantonale de la chasse,
-les terriers artificiels (art. 33, 1er et 2e al. OPA [RS 455.1]).Il peut limiter le nombre des terriers et celui des
-manifestations (art. 33, 3e al. OPA).
-III. Commerce d'animaux et publicité au moyen d'animaux; détention d'animaux sauvages
-Art. 11
-Autorisations
-Le Service vétérinaire [Teneur du 30. 6. 1993] accorde les autorisations
-a
+détenteur ou de la détentrice de chien.
+7.2 Formation
+Art. 32
+Détenteurs et détentrices de chiens
+Les détenteurs et détentrices de chien doivent, sur demande, fournir les preuves des compétences
+requises ou démontrer qu’ils en sont dispensés.
+Art. 33
+Chiens de chasse
+Le Service vétérinaire agrée, d’entente avec l’Inspection de la chasse, les terriers artificiels pour le
+dressage et les examens de chiens de terrier.
+8. Animaux sauvages
+8.1 Autorisations de détention d’animaux sauvages
+Art. 34
+Dossiers de requête
+1 Le Service vétérinaire examine les demandes d’autorisation de détention d’animaux sauvages
 
-de détenir professionnellement ou non des animaux sauvages; s'il s'agit d'animaux protégés et
-d'animaux dont la chasse est autorisée, il décide d'entente avec l'Inspection cantonale de la
-chasse;
+également sous l’angle de la sécurité publique.
 
-b
+2 Le requérant ou la requérante doit prouver qu’il ou elle peut garantir une détention d’animaux sauvages
 
-de pratiquer le commerce d'animaux et de faire de la publicité au moyen d'animaux;
+sans danger pour les tiers.
+3 Le Service vétérinaire peut exiger du requérant ou de la requérante tous les documents nécessaires à
 
-c
+une évaluation, ainsi qu’une attestation de domicile et des extraits du casier judiciaire et du registre des
+poursuites. Si nécessaire, il peut demander à la commune de domicile du requérant ou de la requérante
+une attestation de capacité civile.
+4 Le requérant ou la requérante doit prouver qu’une assurance responsabilité civile englobant le risque
 
-de faire le commerce des singes, des lémuriens et des félins sauvages aux jardins et parcs
-zoologiques.
+inhérent à la détention de l’animal a été contractée.
+Art. 35
+Autorisation
+1 Le Service vétérinaire peut assortir l’octroi de l’autorisation de charges appropriées relevant de la police
 
-Art. 12
+de sécurité.
+2 Il communique les autorisations de détention d’animaux sauvages dangereux, notamment de serpents
 
-Registre de contrôle de l'effectif des animaux
-1 Un registre de contrôle de l'effectif des animaux doit être tenu pour la détention d'animaux subordonnée
+venimeux et de fauves, à la commune de domicile du ou de la titulaire de l’autorisation.
+Art. 36
+Coordination
+1 Le Service vétérinaire statue, sur proposition de l’Inspection de la chasse, sur les autorisations
 
-à l'octroi d'une autorisation.
-2 Le Service vétérinaire [Teneur du 30. 6. 1993] édicte des instructions à cet égard.
+concernant la détention d’animaux sauvages indigènes ou allogènes.
+2 Les Inspections de la chasse, de la pêche et de la protection de la nature consultent le Service
 
-Art. 13
-Surveillance
-1 Le Service vétérinaire [Teneur du 30. 6. 1993] fait contrôler les commerces d'animaux au bénéfice d'une
+vétérinaire pour des questions de protection des animaux, lorsque l’autorisation de détention d’un animal
+doit être soumise à une législation spéciale autre que la législation sur la protection des animaux.
+8.2 Poissons et écrevisses
+Art. 37
+Exploitations de pêche à la ligne
+1 Les exploitations de pêche à la ligne soumises à autorisation doivent démontrer que les pêcheurs et
 
-autorisation tous les deux ans au moins, et les établissements détenant des animaux sauvages à titre
-professionnel une fois par an au moins.
-2 Il peut confier l'exécution de cette tâche aux vétérinaires d'arrondissement ou aux autorités de police.
+pêcheuses à la ligne sont encadrés à tout moment par des personnes spécialisées.
+2 Les personnes responsables de l’encadrement doivent être titulaires d’une attestation de compétences
 
-L'inspection cantonale de la chasse et les gardes-chasse qui lui sont subordonnés assistent le Service
-vétérinaire [Teneur du 30. 6. 1993] dans l'exécution de cette tâche.
-IV. Expériences sur animaux
-Art. 14
-Annonce, contrôles
-1 Toutes les expériences sur animaux doivent être annoncées sur formule officielle à la Direction de
+au sens de l’article 5a de l’ordonnance fédérale du 24 novembre 1993 relative à la loi fédérale sur la pêche
+(OLFP) [RS 923.01] ou au sens de l’article 198 OPAn, et être au bénéfice de trois ans d’expérience de
+pêche à la ligne.
+3 L’exploitant ou l’exploitante doit remettre aux pêcheurs et pêcheuses à la ligne une fiche d’information
 
-l'économie publique [Teneur du 18. 10. 1995] . Celle-ci transmet les demandes à la Commission des
-expériences sur animaux pour qu'elle les examine et qu'elle formule une proposition.
-2 La Commission édicte des instructions sur les contrôles de l'effectif des animaux.
+décrivant les principaux aspects d’une pratique de la pêche respectant la protection des animaux.
+Art. 38
+Protection des animaux lors de la capture des poissons
+Les dérogations à l’interdiction d’utiliser des poissons indigènes vivants comme appâts et de pêcher avec
+des hameçons munis d’un ardillon sont régies par la législation sur la pêche.
+Art. 39
+Professions de la pêche
+L’Inspection de la pêche décide quelles formations et quelle expérience pratique sont équivalentes aux
+formations sanctionnées par le brevet fédéral.
+9. Voies de droit
+Art. 40
+1 Les décisions rendues sur la base de la présente ordonnance peuvent faire l’objet d’un recours à la
 
-Art. 15
-Commission
-1. Tâches
-1 La Commission ou les délégations désignées par son président contrôlent régulièrement, une fois par
+Direction de l’économie publique.
+2 La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)
 
-an au moins, les établissements où sont détenus des animaux d'expérience ou bien où des expériences
-sur animaux sont pratiquées. La Commission propose à la Direction de l'économie publique [Teneur du 18.
-10. 1995] les mesures qu'elle considère être nécessaires.
-2 Elle présente chaque année un rapport d'activité à la Direction de l'économie publique [Teneur du 18. 10.
+[RSB 155.21].
 
-1995].
+Art. 41
 
-Art. 16
-2. Devoir de discrétion
-Les membres de la Commission sont tenus à l'égard des tiers à un devoir de discrétion pour les affaires
-dont ils ont connaissance dans l'exercice des tâches qui leur sont déléguées. L'autorisation de témoigner
-leur est accordée par la Direction de l'économie publique [Teneur du 18. 10. 1995] .
-V. Cautions et émoluments
-Art. 17
-Cautions
-1 L'autorisation de détenir des animaux sauvages à titre professionnel et de faire le commerce d'animaux
-
-prévoit le versement d'une caution appropriée.
-2 La caution est affectée au paiement d'indemnités pour des dommages causés à des personnes ou à des
-
-choses, ainsi qu'au paiement de frais administratifs qui ne sont pas couverts d'une autre manière.
-Art. 18
-... [Abrogé le 22. 2. 1995]
-VI. Voies de recours
-Art. 19 [Teneur du 29. 10. 2008]
-Les décisions du Service vétérinaire sont susceptibles de recours devant la Direction de l’économie
-publique.
-
-VII. Dispositions finales
-Art. 20
-Entrée en vigueur, limitation de la validité et abrogation d'un texte législatif
-1 La présente ordonnance entre en vigueur le 11 juillet 1985. Sa validité est limitée jusqu'à l'entrée en
-
-vigueur d'une loi correspondante. [Teneur du 9. 6. 1993]
-2 L'ordonnance du 24 juin 1941 concernant les expériences scientifiques pratiquées sur des animaux est
-
-abrogée.
-Berne, 24 avril 1985
+Modification d’un acte législatif
+L’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les
+émoluments; OEmo) [RSB 154.21] est modifiée comme suit:
+Art. 42
+Abrogation d’actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. ordonnance du 24 avril 1985 portant introduction de la législation fédérale sur la protection des
+animaux (de durée limitée; OiPA) (RSB 916.812),
+2. ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux
+(RSB 916.813),
+3. ACE no 3858 du 2 septembre 1987 concernant la Commission des expériences sur animaux;
+indemnisation.
+Art. 43
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er avril 2009.
+Berne, le 21 janvier 2009
 Au nom du Conseil-exécutif,
-le président: Krähenbühl
+le vice-président: Käser
 le chancelier: Nuspliger
-Approuvée par le Conseil fédéral le 21 juin 1985
 Appendice
-24.4.1985 Oi
-BL 1985/172; en vigueur dès le 11. 7. 1985
-Modifications
-23.3.1988 Oi
-BL 1988/74; en vigueur dès le 23. 3. 1988
-28.6.1989 Oi
-BL 1989/346; en vigueur dès le 1. 7. 1989
-2.12.1992 Oi
-BL 1992/461; en vigueur dès le 31. 12. 1992
-9.6.1993 Oi
-BL 1993/424; en vigueur dès le 1. 7. 1993
-30.6.1993 Oi
-BL 1993/504; en vigueur dès le 1. 1. 1993
-22.2.1995 O
-ROB 95–24 (art. 37); O fixant les émoluments de l'administration cantonale; en vigueur dès le 1. 5. 1995
-18.10.1995 O
-ROB 95–93 (art. 13); O sur l'organisation et les tâches de la Direction de l'économie publique; en vigueur
-dès le 1. 1. 1996
-23.10.1996 O
-ROB 96–96 (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1. 1997
-23.5.2007 Oi
-ROB 07–68; en vigueur dès le 1. 8. 2007
-17.10.2007 O
-ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
-29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
-administratives; en vigueur dès le 1. 1. 2009
+21.1.2009 O
+ROB 09–19; en vigueur dès le 1. 4. 2009
