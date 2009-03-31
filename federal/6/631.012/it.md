@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090201-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° febbraio 2009)
+del 4 aprile 2007 (Stato 1° aprile 2009)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -755,9 +755,10 @@ Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD d
 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF del 30 giu. 2008 (RU 2008
 3157), della DGD dei 30 giu. 2008 (RU 2008 3219), 28 lug. 2008 (RU 2008 3677),
 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
-5161), 26 nov. 2008 (RU 2008 5991), dai n. I delle O del DFF del 19 dic. 2008 (RU 2009
-87), della DFG del 23 dic. 2008 (RU 2009 89) e del 30 gen. 2009, in vigore dal
-1° feb. 2009 (RU 2009 579).
+5161), 26 nov. 2008 (RU 2008 5991), dai n. I delle O del DFF del 19 dic. 2008
+(RU 2009 87), della DFG del 23 dic. 2008 (RU 2009 89,) del 30 gen. 2009 (RU 2009
+579), del 27 feb. 2009 (RU 2009 1021) e del 25 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1507).
 RS 632.10 all.
 
 631.012
@@ -952,11 +953,6 @@ all’impegno circa l’uso.
 
 Impiego
 
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
 per la produzione di
 fiori da recidere
 mediante forzatura
@@ -967,6 +963,14 @@ confettura
 per la fabbricazione di
 liquori
 
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
+––.10
+2.—
+3.—
 ––.10
 
 per la fabbricazione di
@@ -1000,10 +1004,6 @@ per la fabbricazione di
 boulgour
 
 11.—
-
-2.—
-3.—
-––.10
 
 3.—
 
@@ -1127,7 +1127,7 @@ foraggiamento
 2.—
 1.85
 —.50
-6.––
+7.––
 
 —.60
 
@@ -1189,20 +1189,6 @@ alcol o per usi tecnici
 
 48.—
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-40.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-10.—
-
 1008.
 
 1008.
@@ -1254,6 +1240,15 @@ o di triticale
 
 14
 
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
 Dazio dii
 favore
 Fr. / 100 kg
@@ -1261,9 +1256,9 @@ peso lordo
 
 6. —
 
-8.––
+9.––
 
-7.50
+7.––
 
 20.—
 20.—
@@ -1275,7 +1270,8 @@ peso lordo
 4.50
 
 40.—
-
+40.—
+10.—
 10.—
 
 631.012
@@ -1335,6 +1331,8 @@ umana, senza residui
 per il foraggiamento
 per usi tecnici
 
+4.50
+
 10.—
 
 per usi tecnici
@@ -1347,6 +1345,11 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 per usi tecnici
+
+10.—
+
+4.50
+10.—
 
 10.—
 
@@ -1377,12 +1380,6 @@ per la fabbricazione di
 prodotti finiti di avena
 per l’alimentazione
 umana
-
-4.50
-4.50
-10.—
-
-10.—
 
 10.—
 10.—
@@ -1464,10 +1461,9 @@ foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
+per la fabbricazione di
+derrate alimentari, con
+residui per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1492,7 +1488,7 @@ per il foraggiamento
 4.50
 
 10.—
-15.––
+14.40
 
 10.—
 10.—
@@ -1779,6 +1775,7 @@ animali
 per usi tecnici
 
 1.—
+1.––
 
 per usi tecnici
 
@@ -1787,8 +1784,6 @@ per usi tecnici
 per raffinazione successiva e poi fabbricazione
 di grassi ed oli
 commestibili
-
-1.––
 
 1.––
 
@@ -1824,8 +1819,8 @@ decolorazione,
 deodorizzazione)
 1507.
 Frazioni dell’olio di soia, non modificate per la fabbricazione
-90 18 chimicamente, aventi un punto di
 di grassi o di oli
+90 18 chimicamente, aventi un punto di
 90 19 fusione più elevato di quello dell’olio di commestibili
 soia,
 raffinati
@@ -1840,12 +1835,12 @@ vendita al minuto, non basta.
 1507/
 Grassi e oli vegetali
 per la fabbricazione di
-1515
 prodotti della voce di
+1515
 tariffa 2103.9000
 1508.
-Olio di arachide e sue frazioni, anche
 per usi tecnici
+Olio di arachide e sue frazioni, anche
 10 90 raffinati, ma non modificati
 90 18 chimicamente
 90 19
@@ -2294,8 +2289,8 @@ travaso – dopo la rifusione – in recipienti
 più piccoli o in determinate forme per la
 vendita al minuto, non basta.
 1514.
-Oli di colza, di ravizzone o di senape,
 per usi technici
+Oli di colza, di ravizzone o di senape,
 11 90 e loro frazioni, anche raffinati, ma non
 19 91 modificati chimicamente
 19 99
@@ -2316,8 +2311,8 @@ desacidificazione,
 decolorazione,
 deodorizzazione)
 1515.
-Altri grassi e oli vegetali (compreso
 per usi tecnici
+Altri grassi e oli vegetali (compreso
 11 90 l’olio di ioioba) e loro frazioni, fissi,
 19 91 anche raffinati, ma non modificati
 19 99 chimicamente
@@ -2671,11 +2666,6 @@ zuccheri o di altri dolcificanti
 
 Impiego
 
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
 per l’ulteriore lavorazione e condizionamento in recipienti
 ermeticamente chiusi di
 5 kg o meno, nonché
@@ -2693,7 +2683,18 @@ per l’ulteriore
 lavorazione industriale
 per l’ulteriore lavorazione industriale
 
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
 esenti
+
+esenti
+4.50
+
+3.—
+––.10
 
 per la fabbricazione di
 prodotti della voce di
@@ -2721,12 +2722,6 @@ prodotti della voce di
 tariffa 2007
 
 15.—
-
-esenti
-4.50
-
-3.—
-––.10
 
 ––.10
 
@@ -3116,6 +3111,11 @@ o di display
 
 ––.10
 
+—.10
+
+––.10
+––.10
+
 per la fabbricazione
 di cartone di imballaggi
 o di display
@@ -3128,11 +3128,6 @@ sigarette, cosiddetti
 «hinge lid (HL)»
 
 6.—
-
-—.10
-
-––.10
-––.10
 
 631.012
 
@@ -3330,9 +3325,6 @@ e cinghie
 per l’avvolgimento a
 spirale
 
-––.50
-10.—
-
 per la fabbricazione di
 corde, cordoncini, nastri
 e cinghie
@@ -3340,6 +3332,10 @@ per la torcitura o la
 tessitura
 
 ––.50
+10.—
+
+––.50
+55.—
 
 per la torcitura o la
 tessitura
@@ -3361,8 +3357,6 @@ corde, cordoncini, nastri
 e cinghie
 
 30.—
-
-55.—
 
 10.—
 
@@ -3417,8 +3411,8 @@ Tessuti di fibre sintetiche discontinue,
 Tessuti di fibre sintetiche discontinue,
 greggi imbianchiti o tinti, di un peso
 per m2
-5513.
 – non eccedente 170 g
+5513.
 11 00/
 29 00
 5514.
@@ -3597,12 +3591,10 @@ per la fusione e per il
 recupero dei metalli
 preziosi
 
-8.––
-
 5. —
 
 27.—
-
+8.––
 8.––
 8.––
 

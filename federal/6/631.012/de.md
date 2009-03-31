@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090201-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Februar 2009)
+vom 4. April 2007 (Stand am 1. April 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -735,16 +735,18 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
-(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
-2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
-2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
-2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
-vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
-vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
-vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
-2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
-5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V des OZD vom 23. Dez.
-2008 (AS 2009 89) und vom 30. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 579).
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom
+24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom
+27 Sept. 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom
+31. Okt. 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der
+OZD vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des
+EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
+(AS 2008 3219), vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008
+4147), vom 30. Sept. 2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom
+26. Nov. 2008 (AS 2008 5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V
+der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom
+27. Febr. 2009 (AS 2009 1021) und vom 25. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1507).
 SR 632.10 Anhang
 
 631.012
@@ -768,6 +770,7 @@ Länge von weniger als 20 cm
 0404.
 Molke in Pulverform, demineralisiert
 10 00
+
 0405.
 0407.
 0407.
@@ -1109,7 +1112,7 @@ Futtermittelanfall
 2.—
 1.85
 —.50
-6.––
+7.––
 ––.60
 4.50
 frei
@@ -1174,8 +1177,8 @@ zur Teigwarenfabrikation
 11 19 – – Hartweizengriess
 zu technischen
 Zwecken
-11 99 – – andere
 zu technischen
+11 99 – – andere
 Zwecken
 13 90 – – von Mais
 zur menschlichen
@@ -1186,8 +1189,8 @@ zur Alkoholgewinnung
 oder zu technischen
 Zwecken
 – – von anderem Getreide
-19 19 – – – von Roggen, Mengkorn oder
 zur menschlichen
+19 19 – – – von Roggen, Mengkorn oder
 Triticale
 Ernährung ohne
 Futtermittelanfall
@@ -1209,16 +1212,13 @@ Futtermittelanfall
 19 39 – – – von Reis
 zu technischen
 Zwecken
-19 99 – – – von anderem Getreide
-zur menschlichen
-Ernährung ohne
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-8.––
-7.50
+9.––
+7.––
 20.—
 20.—
 20.—
@@ -1235,7 +1235,6 @@ brutto
 10.—
 4.50
 4.50
-10.—
 
 631.012
 
@@ -1245,6 +1244,7 @@ Tarifnummer
 
 Warenbezeichnung
 
+19 99 – – – von anderem Getreide
 19 99 – – – von anderem Getreide
 – Agglomerate in Form von Pellets
 20 19 – – von Weizen
@@ -1256,9 +1256,18 @@ Triticale
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zur menschlichen
+Ernährung ohne
 Futtermittelanfall
 zu technischen
 Zwecken
+
+10.—
+
 zu technischen
 Zwecken
 zu technischen
@@ -1269,13 +1278,15 @@ Futtermittelanfall
 zu technischen
 Zwecken
 
+40.—
+
 Getreidekörner, anders bearbeitet (z. B.
 geschält, gequetscht, in Flocken, gerollt,
 geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken oder
 gemahlen
 – Körner, gequetscht oder in Flocken
-12 90 – – von Hafer
 zur menschlichen
+12 90 – – von Hafer
 Ernährung ohne
 Futtermittelanfall
 – – von anderem Getreide
@@ -1293,8 +1304,8 @@ Zwecken
 – Anders bearbeitete Getreidekörner
 (z.B. geschält, gerollt, geschnitten
 oder geschrotet)
-22 20 – – von Hafer
 zur menschlichen
+22 20 – – von Hafer
 Ernährung ohne
 Futtermittelanfall
 22 20 – – von Hafer
@@ -1306,18 +1317,9 @@ ungeschälte Körner enthaltend
 fertigen Haferprodukten
 für die menschliche
 Ernährung
-23 90 – – von Mais
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 10.—
 
-40.—
 40.—
 10.—
 10.—
@@ -1332,8 +1334,6 @@ brutto
 12.60
 —.60
 
-10.—
-
 15
 
 631.012
@@ -1344,6 +1344,7 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
+23 90 – – von Mais
 23 90 – – Maisgrütze, d. h. grob gebrochene
 (geschrotete) Maiskörner, entkeimt
 und geschält
@@ -1379,10 +1380,13 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 zur Herstellung von
 Cornflakes
 
-4.50
+10.—
 
 zu technischen
 Zwecken
@@ -1422,19 +1426,19 @@ Ernährung
 zu technischen
 Zwecken
 
-1.—
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
+4.50
 
 40.—
-
+1.—
 10.—
-15.—
+14.40
 10.—
 10.—
 10.—
@@ -3271,7 +3275,6 @@ Synthetische Monofile in Längen von
 11 00/ höchstens 1,5 m, auch in Bündeln mit
 19 00 anderen Fasern gemischt
 5404.
-
 5407.
 
 90 00
@@ -3378,8 +3381,8 @@ Gewebe aus synthetischen Kurzfasern,
 Gewebe aus synthetischen Kurzfasern,
 roh, gebleicht oder gefärbt, mit einem
 Quadratmetergewicht von
-5513.
 – nicht mehr als 170 g
+5513.
 11 00/
 29 00
 5514.
