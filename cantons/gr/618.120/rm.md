@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.120"
 title: "Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung"
 lang: "rm"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/51282/rm"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51285/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9727"
 format: "pdf"
 ---
@@ -69,27 +69,27 @@ Il basegn fundamental per ils custs da viver d'ina famiglia vegn calculà tenor 
 commembers da famiglia ed importa per:
 1 persuna
 
-fr. 989.–
+fr. 1 013.–
 
 2 persunas
 
-fr. 1 514.–
+fr. 1 550.–
 
 3 persunas
 
-fr. 1 840.–
+fr. 1 884.–
 
 4 persunas
 
-fr. 2 116.–
+fr. 2 167.–
 
 5 persunas
 
-fr. 2 393.–
+fr. 2 450.–
 
 per mintga ulteriura persuna
 
-fr. 277.–
+fr. 284.–
 
 Art.
 
@@ -101,27 +101,27 @@ Per finanziar ils custs che surpassan il basegn fundamental vegn fixà in basegn
 dumber da commembras e da commembers da famiglia e che importa per:
 1 persuna
 
-fr. 235.–
+fr. 241.–
 
 2 persunas
 
-fr. 441.–
+fr. 425.–
 
 3 persunas
 
-fr. 595.–
+fr. 609.–
 
 4 persunas
 
-fr. 749.–
+fr. 767.–
 
 5 persunas
 
-fr. 853.–
+fr. 873.–
 
 per mintga ulteriura persuna
 
-fr. 103.–
+fr. 105.–
 
 Art.
 
@@ -203,8 +203,8 @@ CS 823.21
 
 4
 
-versiun tenor CR 11 da mars 2008; entrà en vigur il 11 d'avrigl 2008
+versiun tenor CR dals 24 da mars 2009; entrà en vigur il 1. d'avrigl 2009
 
 5
 
-versiun tenor CR dals 11 da mars 2008; entrà en vigur il 1. d'avrigl 2008
+versiun tenor CR dals 24 da mars 2009; entrà en vigur il 1. d'avrigl 2009

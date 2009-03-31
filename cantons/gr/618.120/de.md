@@ -3,13 +3,13 @@ jurisdiction: "GR"
 number: "618.120"
 title: "Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/51282/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9727"
 format: "pdf"
 ---
 
-618.120 Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung
+618.120 Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung
 (ABzGVVzAAG)
 Gestützt auf Art. 38 der Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes 1 sowie auf Art. 45
 Abs. 1 der Kantonsverfassung 2
@@ -69,27 +69,27 @@ Der Grundbedarf für den Lebensunterhalt einer Familie wird nach der Anzahl Fami
 für:
 1 Person
 
-Fr. 989.–
+Fr. 1'013.–
 
 2 Personen
 
-Fr. 1 514.–
+Fr. 1'550.–
 
 3 Personen
 
-Fr. 1 840.–
+Fr. 1'884.–
 
 4 Personen
 
-Fr. 2 116.–
+Fr. 2'167.–
 
 5 Personen
 
-Fr. 2 393.–
+Fr. 2'450.–
 
 pro weitere Person
 
-Fr. 277.–
+Fr. 284.–
 
 Art.
 
@@ -101,27 +101,27 @@ Zur Bestreitung der über den Grundbedarf hinaus anfallenden Kosten wird gemesse
 ein Ergänzungsbedarf festgelegt für:
 1 Person
 
-Fr. 235.–
+Fr. 241.–
 
 2 Personen
 
-Fr. 441.–
+Fr. 452.–
 
 3 Personen
 
-Fr. 595.–
+Fr. 609.–
 
 4 Personen
 
-Fr. 749.–
+Fr. 767.–
 
 5 Personen
 
-Fr. 853.–
+Fr. 873.–
 
 pro weitere Person
 
-Fr. 103.–
+Fr. 105.–
 
 Art.
 
@@ -201,8 +201,8 @@ SR 823.21
 
 4
 
-Fassung gemäss RB vom 11. März 2008; am 1. April 2008 in Kraft getreten.
+Fassung gemäss RB vom 24. März 2009; am 1. April 2009 in Kraft getreten.
 
 5
 
-Fassung gemäss RB vom 11. März 2008; am 1. April 2008 in Kraft getreten.
+Fassung gemäss RB vom 24. März 2009; am 1. April 2009 in Kraft getreten.

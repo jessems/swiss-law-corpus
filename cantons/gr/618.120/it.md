@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.120"
 title: "Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung"
 lang: "it"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/51282/it"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51285/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9727"
 format: "pdf"
 ---
@@ -68,27 +68,27 @@ Forfait
 Il forfait per il sostentamento di una famiglia viene calcolato in base al numero dei membri della famiglia e ammonta per:
 1 persona
 
-fr. 989.–
+fr. 1 013.–
 
 2 persone
 
-fr. 1 514.–
+fr. 1 550.–
 
 3 persone
 
-fr. 1 840.–
+fr. 1 848.–
 
 4 persone
 
-fr. 2 116.–
+fr. 2 167.–
 
 5 persone
 
-fr. 2 393.–
+fr. 2 450.–
 
 per ogni persona supplementare
 
-fr. 277.–
+fr. 284.–
 
 Art.
 
@@ -100,27 +100,27 @@ Per far fronte alle spese che si presentano oltre al forfait, in base al numero 
 fabbisogno complementare per:
 1 persona
 
-fr. 235.–
+fr. 241.–
 
 2 persone
 
-fr. 441.–
+fr. 452.–
 
 3 persone
 
-fr. 595.–
+fr. 609.–
 
 4 persone
 
-fr. 749.–
+fr. 767.–
 
 5 persone
 
-fr. 853.–
+fr. 873.–
 
 per ogni persona supplementare
 
-fr. 103.–
+fr. 105.–
 
 Art.
 
@@ -200,8 +200,8 @@ RS 823.21
 
 4
 
-Testo giusta DG dell'11 mar. 2008; entrato in vigore il 1° apr. 2008
+Testo giusta DG del 24 mar. 2008; entrato in vigore il 1° apr. 2009
 
 5
 
-Testo giusta DG dell'11 mar. 2008; entrato in vigore il 1° apr. 2008
+Testo giusta DG del 24 mar. 2008; entrato in vigore il 1° apr. 2009
