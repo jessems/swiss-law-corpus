@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/29595/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/29597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
 format: "pdf"
 ---
@@ -29,18 +29,14 @@ Art. 1
 Bei der Sanima versicherte Tiere
 Die Entsorgungsprämien der Halter von Tieren, die obligatorisch bei der
 Sanima versichert sind, werden wie folgt festgesetzt:
-a) Rindviehgattung
 Fr./Tier
-– Zucht- und Nutzvieh bis 4 Monate
+a) Rindviehgattung
+– Tiere bis 4 Monate
 2.–
-– Zucht- und Nutzvieh, 4 Monate–2 Jahre
+– Tiere von 4 Monaten bis 2 Jahren
 3.–
-– Zucht- und Nutzvieh über 2 Jahre
+– Tiere von 2 Jahren und mehr
 4.60
-– Mastkälber
-3.30
-– grosses Mastvieh
-3.–
 b) Pferdegattung
 – alle Tiere
 4.50
@@ -51,12 +47,15 @@ c) Schweinegattung
 1.–
 – alle anderen Schweine
 1.–
+d) Ziegen- und Schafgattung
+– alle Tiere
+1.–
 1
+
+914.10.66
 
 Entsorgung tierischer Abfälle, Prämien und Gebühren – V
 
-d) Ziegen- und Schafgattung
-– alle Tiere
 e) Geflügel
 – Truthühner jeden Alters
 – Junghennen, Junghähne und Küken
@@ -67,9 +66,6 @@ e) Geflügel
 • Standardrasse
 • langsam wachsende Rasse
 
-914.10.66
-
-1.–
 –.06
 –.015
 –.03
@@ -93,9 +89,12 @@ Fr./kg
 
 Art. 3
 Schlachtabfälle
-1 Die Entsorgungsgebühr für Schlachtabfälle und Knochen (ebenfalls
+Die Entsorgungsgebühr für Schlachtabfälle und Knochen (ebenfalls
 diejenigen von Notschlachtungen) wird nach dem tatsächlichen Gewicht
 der in die Sammelstellen gelieferten Abfälle berechnet.
+
+1
+
 Fr./kg
 2 Die Entsorgungsgebühr beträgt
 
@@ -106,21 +105,30 @@ Gebührenbefreiung
 Für die Entsorgung von Kadavern von Hunden oder anderen kleinen
 Haustieren und einheimischer wild lebender Tiere wird von den Haltern
 keine Entsorgungsgebühr erhoben.
+Art. 5
+
+Tierische Abfälle aus einem anderen Kanton
+
+1 Bei allen Abfällen, die aus einem anderen Kanton stammen, wird die
+
+Entsorgungsgebühr nach dem tatsächlichen
+Sammelstellen gelieferten Abfälle berechnet.
+
+Gewicht
+
+der
+
+in
+
+die
+Fr./kg
 
 2
 
 Entsorgung tierischer Abfälle, Prämien und Gebühren – V
-
-914.10.66
-
-Art. 5
-Tierische Abfälle aus einem anderen Kanton
-1 Bei allen Abfällen, die aus einem anderen Kanton stammen, wird die
-Entsorgungsgebühr nach dem tatsächlichen Gewicht der in die
-Sammelstellen gelieferten Abfälle berechnet.
-Fr./kg
 2 Die Entsorgungsgebühr beträgt
 
+914.10.66
 –.80
 
 Art. 6
