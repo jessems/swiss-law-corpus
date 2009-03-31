@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20081205-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ sul sistema d’informazione del servizio civile
 
 824.095
 
-del 30 giugno 2004 (Stato 5 dicembre 2008)
+del 30 giugno 2004 (Stato 1° aprile 2009)
 
 Il Consiglio federale svizzero,
-visti gli articoli 80 capoverso 4 e 80a capoverso 4 della legge del 6 ottobre 19951
-sul servizio civile (LSC),
+visto l’articolo 80 capoverso 4 della legge del 6 ottobre 19951 sul servizio civile
+(LSC),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -68,23 +68,22 @@ la preparazione, l’esecuzione, il finanziamento e il controllo dei corsi d’i
 RU 2004 3633
 1
 RS 824.0
+2
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1119).
 
 1
 
 824.095
+f.
 
 Prestazione di lavoro di pubblico interesse
-
-f.
 
 l’esecuzione delle procedure disciplinari e la trattazione delle domande di
 risarcimento dei danni;
 
-g.
-
-la trattazione delle domande di consulenza e di assistenza delle persone soggette all’obbligo di prestare servizio civile e astrette al lavoro nonché la
-richiesta di rimborso delle prestazioni di assistenza sociale;
-
+g.3 la trattazione delle domande di consulenza delle persone soggette all’obbligo
+di prestare servizio civile e astrette al lavoro;
 h.
 
 la riscossione dei tributi dagli istituti d’impiego e la concessione di aiuti
@@ -94,10 +93,9 @@ i.
 
 la partecipazione alle procedure di ricorso;
 
-j.2
+j.
 
-la gestione di membri delle commissioni d’ammissione, la pianificazione
-delle audizioni e il sostegno amministrativo ai lavori delle commissioni;
+…4
 
 k.
 
@@ -119,7 +117,7 @@ l’autenticazione degli utenti di un Extranet;
 
 p.
 
-la comunicazione sicura con i membri della commissione d’ammissione.
+…5
 
 Art. 4
 
@@ -136,7 +134,10 @@ Provenienza dei dati
 
 I dati trattati nell’ambito dell’esecuzione del servizio civile provengono:
 
-2
+3
+4
+5
+6
 
 2
 
@@ -154,20 +155,25 @@ c.
 
 dagli istituti d’istruzione;
 
-Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
-l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
-extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+d.
 
-Sistema d’informazione del servizio civile
+…6
 
-824.095
-
-d.3 dai membri delle commissioni d’ammissione;
 e.
 
 dai destinatari dei dati secondo gli articoli 7 e 8.
 
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1119).
+Abrogata dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+Abrogata dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+Abrogata dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+
+Sistema d’informazione del servizio civile
+
 Art. 6
+
+824.095
 
 Contenuto del sistema ZIVI+
 
@@ -193,14 +199,13 @@ i periodi d’impiego e i corsi d’introduzione e d’istruzione;
 
 e.
 
-il contenuto del libretto di servizio;
+…7
 
 f.
 
 le procedure disciplinari e di ricorso;
 
-g.4 i membri delle commissioni d’ammissione;
-h.5 le sedute delle commissioni d’ammissione;
+g. e h. …8
 i.
 
 i risultati delle ispezioni e dei controlli di efficacia.
@@ -209,46 +214,51 @@ i risultati delle ispezioni e dei controlli di efficacia.
 
 ma ZIVI+ nonché i diritti di accesso e di trattamento dei dati sono definiti
 nell’allegato.
-Art. 7
+Art. 79
 
 Comunicazione di dati personali
 
 L’organo d’esecuzione comunica dati personali ai seguenti organi per gli scopi
 sottoelencati:
 
-3
-
-4
-
-5
+7
+8
+9
+10
 
 a.
 
-agli istituti d’impiego, per l’occupazione di persone soggette all’obbligo di
-prestare servizio civile e astrette al lavoro;
+alle FFS, per il conteggio dei tragitti effettuati con i trasporti pubblici dalle
+presone che prestano servizio civile;
 
 b.
 
-agli istituti d’istruzione, per l’esecuzione dei corsi d’introduzione e d’istruzione;
+ai servizi pubblici svizzeri qualificati e, all’occorrenza, ad altre istituzioni
+specializzate, per l’esame di programmi relativi a impieghi all’estero o
+nell’agricoltura;
 
 c.
 
-agli incaricati d’esecuzione che non hanno accesso diretto al sistema ZIVI+,
-per l’adempimento dei loro compiti;
+alle persone soggette all’obbligo di prestare servizio civile e agli istituti
+d’impiego, per la preparazione dei periodi d’impiego con l’ausilio del sistema d’informazione relativo agli impieghi;
 
 d.
 
-ai medici di fiducia, per l’accertamento della capacità lavorativa;
+agli uffici di consulenza del servizio civile, per sostenerli nella ricerca di
+possibilità d’impiego con l’ausilio del sistema d’informazione relativo agli
+impieghi;
 
-Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
-l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
-extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
-Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
-l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
-extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
-Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
-l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
-extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+e.
+
+ai datori di lavoro delle persone che prestano servizio civile, per constatare
+l’impossibilità di disdire il contratto di lavoro durante i periodi di cui
+all’articolo 336c capoverso 1 lettera a del Codice delle obbligazioni10.
+
+Abrogata dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+Abrogate dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1119).
+RS 220
 
 3
 
@@ -256,178 +266,14 @@ extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
 
 Prestazione di lavoro di pubblico interesse
 
-e.
-
-al Gruppo della sanità (JMed), per l’accertamento dell’idoneità al servizio
-militare delle persone richiedenti l’ammissione al servizio civile;
-
-f.
-
-allo Stato maggiore di condotta dell’esercito, per la comunicazione del
-numero di giorni di servizio militare non prestati e per l’aggiornamento del
-sistema di gestione del personale dell’esercito (PISA);
-
-g.
-
-allo Stato maggiore di condotta dell’esercito o all’Ufficio dell’uditore in
-capo, per la trattazione di domande di reincorporazione nell’esercito;
-
-h.
-
-alla giustizia militare, affinché ne tenga conto in procedimenti pendenti per
-rifiuto del servizio e per il controllo del compimento della prestazione di
-lavoro;
-
-i.
-
-alle autorità militari competenti, per il controllo delle prestazioni di lavoro
-effettuate o non effettuate e per il coordinamento cronologico delle convocazioni delle persone astrette al lavoro che non sono state escluse dall’esercito;
-
-j.
-
-ai centri di reclutamento dell’esercito e ai servizi cantonali competenti, per
-le convocazioni, per il coordinamento del reclutamento e la trattazione della
-domanda d’ammissione al servizio civile e per l’incorporazione in una funzione militare dei reclutandi, la cui domanda d’ammissione al servizio civile
-è stata rifiutata;
-
-k.
-
-alla giustizia penale, per la trattazione di singoli casi d’infrazione alla LSC;
-
-l.6
-
-all’Ufficio federale di polizia (fedpol), per l’iscrizione nel sistema di ricerca
-informatizzato di polizia (RIPOL) allo scopo di cercare l’indirizzo di persone soggette all’obbligo di prestare servizio civile e astrette al lavoro di cui
-non si conosce la dimora e per la revoca della segnalazione una volta accertato l’indirizzo;
-
-m. al Dipartimento federale delle finanze, alla Posta Svizzera, alle FFS e al
-Consiglio dei PF, per la trattazione di domande di risarcimento dei danni;
-
-6
-
-4
-
-n.
-
-alle FFS, per il conteggio dei tragitti effettuati con i trasporti pubblici dalle
-persone che prestano servizio civile;
-
-o.
-
-ai servizi pubblici svizzeri qualificati e, all’occorrenza, ad altre istituzioni
-specializzate, per l’esame di programmi relativi a impieghi all’estero o
-nell’agricoltura;
-
-p.
-
-alle autorità cantonali responsabili del mercato del lavoro, per il parere sulle
-domande di riconoscimento degli istituti d’impiego;
-
-q.
-
-ai membri della commissione d’ammissione, per l’esecuzione della procedura d’ammissione se non hanno un accesso diretto al sistema ZIVI+;
-
-r.
-
-agli uffici della protezione civile dei Comuni di domicilio, per il coordinamento cronologico delle convocazioni di persone astrette al lavoro e per
-l’incorporazione delle persone prosciolte dall’obbligo di prestare lavoro;
-
-Nuovo testo giusta il n. I 19 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-
-Sistema d’informazione del servizio civile
-
-824.095
-
-s.
-
-alle autorità cantonali della tassa d’esenzione dall’obbligo militare, per la
-determinazione e il rimborso della medesima;
-
-t.
-
-alle autorità cantonali e comunali competenti, per l’assistenza alle persone
-soggette all’obbligo di prestare servizio civile e astrette al lavoro;
-
-u.
-
-agli uffici di esecuzione e fallimento, per l’accertamento della sospensione
-degli atti esecutivi e dell’impignorabilità dei valori patrimoniali;
-
-v.
-
-alle persone soggette all’obbligo di prestare servizio civile e agli istituti
-d’impiego, per la preparazione dei periodi d’impiego con l’ausilio del sistema d’informazione relativo agli impieghi;
-
-w.
-
-agli uffici di consulenza del servizio civile, per sostenerli nella ricerca di
-possibilità d’impiego con l’ausilio del sistema d’informazione relativo agli
-impieghi;
-
-x.
-
-ai datori di lavoro delle persone che prestano servizio civile, per constatare
-l’impossibilità di disdire il contratto di lavoro durante i periodi di cui
-all’articolo 336c capoverso 1 lettera a del Codice delle obbligazioni7;
-
-y.
-
-...8
-
-Art. 8
-
-Comunicazione di dati personali mediante procedura di richiamo
-
-Sono collegati direttamente (online) al sistema ZIVI+:
-a.
-
-l’assicurazione militare, per il trattamento di casi assicurativi;
-
-b.
-
-gli incaricati d’esecuzione, in conformità ai contratti previsti dall’ordinanza
-del 22 maggio 19969 sulla delega a terzi di compiti esecutivi del servizio
-civile;
-
-c.
-
-il servizio giuridico del Dipartimento federale dell’economia, per l’esercizio
-del suo diritto di ricorso;
-
-d.
-
-i membri della commissione d’ammissione, per l’adempimento dei loro
-compiti conformemente all’ordinanza 5 dicembre 200310 sulle commissioni
-del servizio civile.
-
+Art. 8 e 911
 Art. 9
 
 Comunicazione di dati personali in casi particolari
 
 In casi particolari e su richiesta, l’organo d’esecuzione comunica ad altri organi soltanto i dati di cui questi ultimi necessitano assolutamente per adempiere i propri
 compiti legali.
-
-7
-8
-
-9
-10
-
-RS 220
-Abrogata dal n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
-di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
-effetto dal 1° gen. 2008 (RU 2007 4525).
-RS 824.091
-RS 824.013
-
-5
-
-824.095
 Art. 10
-
-Prestazione di lavoro di pubblico interesse
 
 Sorveglianza e coordinamento
 
@@ -467,8 +313,23 @@ Sicurezza dei dati
 
 1 La sicurezza dei dati si fonda sugli articoli 8–12 dell’ordinanza del 14 giugno
 
-199311 sulla protezione dei dati, sugli articoli 8 e 9 dell’ordinanza del 26 settembre
-200312 concernente l’informatica e la telecomunicazione nell’Amministrazione federale (OIAF) e sulle raccomandazioni dell’Organo strategia informatica della Confederazione.
+199312 sulla protezione dei dati, sugli articoli 8 e 9 dell’ordinanza del 26 settembre
+200313 concernente l’informatica e la telecomunicazione nell’Amministrazione federale (OIAF) e sulle raccomandazioni dell’Organo strategia informatica della Confederazione.
+
+11
+12
+13
+
+4
+
+Abrogati dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+RS 235.11
+RS 172.010.58
+
+Sistema d’informazione del servizio civile
+
+824.095
+
 2 Le autorità, i privati e le istituzioni autorizzati adottano i provvedimenti organizza-
 
 tivi e tecnici necessari secondo le disposizioni in materia di protezione dei dati affinché i loro dati personali siano protetti dalla perdita e da qualsiasi trattamento, consultazione o sottrazione non autorizzato.
@@ -481,27 +342,14 @@ nonché le disposizioni necessarie sul controllo del trattamento dei dati.
 del trattamento dei dati, l’organo d’esecuzione provvede affinché
 siano automaticamente aggiornati i nomi degli utenti, le operazioni da essi compiute
 e la data in cui sono state effettuate.
-
-11
-12
-
-6
-
-RS 235.11
-RS 172.010.58
-
-Sistema d’informazione del servizio civile
-
 Art. 13
-
-824.095
 
 Diritto d’informazione e diritto di rettifica
 
 Le persone interessate devono far valere i propri diritti, in particolare i diritti
 d’informazione, di rettifica e di cancellazione, presso l’organo d’esecuzione in virtù
-degli articoli 5 e 8 della legge federale del 19 giugno 199213 sulla protezione dei dati
-(LPD) e della legge federale del 20 dicembre 196814 sulla procedura amministrativa.
+degli articoli 5 e 8 della legge federale del 19 giugno 199214 sulla protezione dei dati
+(LPD) e della legge federale del 20 dicembre 196815 sulla procedura amministrativa.
 
 Sezione 4: Conservazione, archiviazione e statistica
 Art. 14
@@ -525,12 +373,11 @@ gli istituti d’istruzione, dopo il loro ultimo corso d’introduzione o d’is
 
 d.
 
-i membri delle commissioni d’ammissione e di riconoscimento, dopo la fine
-del loro ultimo mandato.
+…16
 
 2 Scaduto il temine di conservazione, l’organo d’esecuzione trasmette all’Archivio
 
-federale, rende anonimi o distrugge tutti i dati conformemente all’articolo 21 LPD15.
+federale, rende anonimi o distrugge tutti i dati conformemente all’articolo 21 LPD17.
 3 I dati trasmessi all’Archivio federale sono distrutti nel sistema ZIVI+.
 
 Art. 15
@@ -539,42 +386,68 @@ Statistica
 
 L’organo d’esecuzione comunica all’Ufficio federale di statistica i dati di cui necessita per lo svolgimento dei suoi compiti.
 
+14
+15
+16
+17
+
+RS 235.1
+RS 172.021
+Abrogata dal n. I dell’O del 6 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1119).
+RS 235.1
+
+5
+
+824.095
+
+Prestazione di lavoro di pubblico interesse
+
 Sezione 5: Finanziamento
 Art. 16
 1 La Confederazione finanzia lo sviluppo e la gestione del sistema d’informazione
 
 ZIVI+ nonché l’allacciamento e la gestione delle linee di trasmissione dei dati fino
-agli organi collegati direttamente (online) al sistema ZIVI+. Sono eccettuati
-l’allacciamento e la gestione delle linee di dati accessibili ai membri della commissione d’ammissione.
+agli organi e alle persone collegati direttamente (online) al sistema ZIVI+.18
 2 Gli organi e le persone collegati direttamente al sistema ZIVI+ assumono i costi di
 
 acquisto e di gestione dei loro apparecchi e dei software necessari. L’organo
 d’esecuzione fissa le condizioni che tali apparecchi e i software devono adempiere.
-13
-14
-15
-
-RS 235.1
-RS 172.021
-RS 235.1
-
-7
-
-824.095
-
-Prestazione di lavoro di pubblico interesse
 
 Sezione 6: Disposizioni finali
 Art. 17
-1 L’ordinanza del 14 agosto 199616 sul sistema d’informazione del servizio civile è
+1 L’ordinanza del 14 agosto 199619 sul sistema d’informazione del servizio civile è
 abrogata.
 2 La presente ordinanza entra in vigore il 1° settembre 2004.
 
-16
+Disposizione transitoria della modifica del 6 marzo 200920
+Entro il 31 dicembre 2010 vengono tolti da ZIVI+:
 
-8
+18
+19
+20
 
+6
+
+a.
+
+le motivazioni delle domande d’ammissione;
+
+b.
+
+gli atti delle audizioni personali;
+
+c.
+
+le motivazioni delle decisioni d’ammissione;
+
+d.
+
+le iscrizioni concernenti il casellario giudiziale.
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1119).
 [RU 1996 2461, 1997 2779 II 57, 1998 2530]
+RU 2009 1119
 
 1
 
@@ -584,292 +457,441 @@ abrogata.
 
 4
 
-Organi interessati
-
-1 = Collaboratori delle ammissioni
-2 = Collaboratori degli impieghi
-3 = Collaboratori delle ammissioni e degli impieghi
-4 = Collaboratori delle ispezioni
-5 = Collaboratori dell’infrastruttura
-6 = Amministrazione specializzata degli impieghi
-7 = Amministrazione specializzata delle ammissioni
-8 = Direttore del centro regionale
-9 = Direzione dell’organo d’esecuzione
-
 5
 
 6
 
 7
 
-9
-
-17
-
-1
-
 8
 
 9
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13
-
-A
-
-A
-
-14 15
-
-16 = Assicurazione militare
-
-A
-
-16
-
-Aggiornato dal n. II 90 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione
-giudiziaria federale (RU 2006 4705) e dal n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento di ordinanze nell’ambito del riordinamento
-delle commissioni extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
-
-Numero di sistema del richiedente/della persona soggetta
-all’obbligo di prestare servizio civile
-
-Allegato17
-(art. 6 cpv. 2)
-
-824.095
-
-10 = Servizio giuridico dell’organo d’esecuzione
-11 = Pianificazione delle audizioni
-12 = Responsabile degli impieghi speciali
-13 = Commissione d’ammissione
-14 = Servizio giuridico del DFE
-15 = Autorità cantonali della tassa d’esenzione dall’obbligo
-militare/ Amministrazione federale delle contribuzioni
-
-1. Dati personali del richiedente/ della persona soggetta all’obbligo di prestare servizio civile
-
-Dati
-
-Organi interessati:
-
+Diritto degli utenti
 A = consultazione
 B = trattamento (iscrizione iniziale e mutazione)
 
-Dati personali nel sistema ZIVI+: utenti e diritto di trattamento
+7
+
+21
+
+2
+3
+4
+5
+6
+
+1
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+B
+B
+B
+B
+B
+
+A
+B
+B
+B
+B
+B
+
+A
+B
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+Nuovo testo giusta il n. II dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1119).
+
+Numero di sistema del richiedente/della persona soggetta
+all’obbligo di prestare servizio civile
+Cognome
+Nome
+Indirizzo
+Data di nascita
+Titolo
+
+A
+A
+A
+A
+A
+
+A
+
+B
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+10 11
+
+824.095
+Allegato21
+(art. 6 cpv. 2)
+
+1 = Collaboratori delle ammissioni e degli impieghi 7 = Direzione dell’organo d’esecuzione
+8 = Servizio giuridico dell’organo d’esecuzione
+2 = Collaboratori delle ispezioni
+3 = Collaboratori dell’infrastruttura
+9 = Responsabile degli impieghi speciali
+4 = Responsabile dei processi degli impieghi
+10 = Autorità cantonali della tassa d’esenzione dall’obbligo militare /
+10 = Amministrazione federale delle contribuzioni
+5 = Responsabile dei processi delle ammissioni
+11 = Assicurazione militare
+6 = Direttore del centro regionale
+
+1. Dati personali del richiedente/della persona soggetta all’obbligo di prestare servizio civile
+
+Dati
+
+Utenti:
+
+Dati personali nel sistema ZIVI+: utenti e diritto di consultazione e di trattamento
 
 Sistema d’informazione del servizio civile
 
-B
-
-B
+Stato civile
 B
 B
 B
-B
-B
-
-13 Idoneità
-
-14 Ultimo grado militare ottenuto dalla persona soggetta
-all’obbligo di prestare servizio civile
-
-15 Iscrizione nel casellario giudiziale sì/no, data dell’iscrizione
-
-16 Membri di una comunità religiosa
-
-17 Documentazione completa alla ricezione della domanda
-
-18 Osservazioni relative alla sospensione
-
-10
-
-B
-
-12 Competenza del centro regionale o dell’organo centrale per il
-richiedente/ la persona soggetta all’obbligo di prestare servizio
-civile
-
-2. Procedura d’ammissione
-
-B
-
-B
-B
-
-Numero AVS
-
-9
-
-11 Campo annotazioni per informazioni e contatti
-
-Cantone d’origine
-
-8
-
-B
-
-B
-
-B
-
-B
-
 B
 
 B
 
 1
 
+8
+
+B
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+
+3
+
 A
 
 A
+A
+A
+A
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+A
 
 2
 
 B
 
 B
-
 B
 
 B
 
 B
-
+B
+B
 B
 
 B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 4
 
-Organi interessati
+A
+A
+A
+A
+A
+A
 
-10 Attività professionali
+B
+B
+B
+B
+B
 
-Titolo
+A
+A
 
-Data di nascita
+A
 
-5
+A
+A
+A
+A
 
-Stato civile
-
-Indirizzo
-
-4
-
-7
-
-Nome
-
-3
+A
 
 6
 
-Cognome
+B
 
-2
+B
+B
+
+B
+
+B
+B
+B
+B
+
+B
+
+5
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+7
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+8
+
+A
+
+A
+A
+
+B
+
+B
+B
+B
+B
+
+B
+
+9
+
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
+
+12 Competenza del centro regionale o dell’organo centrale per il
+B
+richiedente/la persona soggetta all’obbligo di prestare servizio
+civile
+13 Idoneità
+B
+14 Ultimo grado militare ottenuto dalla persona soggetta all’obbligo B
+di prestare servizio civile
+15 Giorni di servizio militare prestati e ancora da compiere nonché B
+categoria di conteggio IPG
+16 Documentazione completa alla ricezione della domanda
+B
+17 Status al momento dell’ammissione: persona soggetta all’obbligo B
+di prestare servizio civile/persona soggetta all’obbligo di leva
+18 Riconsiderazione di una non entrata in materia o di un rigetto
+B
+della domanda
+19 Questionario concernente la procedura d’ammissione
+B
+B
+20 Data della ricezione della domanda d’ammissione e della
+documentazione complementare
+
+2. Procedura d’ammissione
+
+8 Cantone d’origine
+9 Numero di assicurato AVS
+10 Attività professionali
+11 Campo annotazioni per informazioni e contatti
+
+7
 
 Dati
 
 Prestazione di lavoro di pubblico interesse
 
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+10 11
+
+824.095
+
+9
+
+35 Riesame della capacità al lavoro
+
+B
+
+27 Istruzione della persona soggetta all’obbligo di prestare servizio B
+civile
+28 Tipo di servizio: persona soggetta all’obbligo di prestare servizio B
+civile, persona soggetta all’obbligo di prestare servizio civile
+perché astretta al lavoro, persona astretta al lavoro o rifiuto del
+servizio d’avanzamento alla scuola sottufficiali
+29 Collaboratore responsabile delle iscrizioni
+B
+30 Status dei militari in ferma continuata
+B
+31 Numero di giorni supplementari di servizio prestati
+B
+volontariamente
+32 Esonero dal servizio ai sensi dell’art. 13 LSC
+B
+33 Foto formato passaporto per carta d’identità e biglietti FFS della B
+persona soggetta all’obbligo di prestare servizio civile
+
+3. Impieghi
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+B
+
+B
+B
+
+B
+B
 B
 
 B
@@ -882,90 +904,95 @@ B
 
 B
 
-B
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
 
 B
 
-B
-
-B
-
-B
-
-B
-
-B
-
-5
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+A
 
 6
 
 B
-
+B
 B
 
-B
+A
+
+5
+
+A
+A
+
+4
 
 B
-
 B
 
+3
+
+22 Osservazioni in merito alla domanda d’ammissione
+B
+23 Osservazioni sulla sospensione della domanda, incluso il periodo B
+di sospensione
+24 Decisione relativa alla domanda d’ammissione
+B
+25 Giorni di servizio civile da prestare
+B
+B
+26 Incartamento del richiedente con la documentazione completa
+della procedura d’ammissione
+
+2
 B
 
-B
+1
 
-B
+A
 
-B
+A
+A
 
-B
+A
+A
+A
 
-B
+A
 
-B
+A
 
-B
+A
+A
+A
 
-B
+A
+A
 
-B
-
-B
-
-B
+A
 
 7
 
 A
 
 A
+A
 
+A
+A
 A
 
 A
@@ -973,1547 +1000,527 @@ A
 A
 
 A
-
+A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 8
 
-A
+B
+
+B
+B
+
+B
+B
+B
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 A
 
 9
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
 
 B
 
+21 Coinvolgimento della giustizia militare
+
+Dati
+
+Sistema d’informazione del servizio civile
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+10 11
+
+824.095
+
+10
+
+45 Nome
+46 Indirizzo
+47 Persona di contatto
+48 Numero di sistema
+49 Ambito d’attività dell’istituto d’impiego secondo l’art. 4 LSC
+50 Elenco dei mansionari e delle rispettive attività
+51 Esigenze particolari poste a una persona soggetta all’obbligo di
+prestare servizio civile per quanto concerne la buona reputazione
+
+4. Istituti richiedenti/istituti d’impiego
+
+36 Osservazioni sulla capacità al lavoro
+37 Visita effettuata dal medico di fiducia
+38 Risultato della verifica della buona reputazione della persona
+soggetta all’obbligo di prestare servizio civile
+39 Convocazioni
+40 Giorni di servizio civile previsti e prestati
+41 Motivo del congedo
+42 Procedimento disciplinare e procedura penale
+43 Esonero dall’obbligo di prestare servizio civile e relativo motivo
+44 Incartamento con la documentazione completa della persona
+soggetta all’obbligo di prestare servizio civile, esclusa la
+documentazione per l’ammissione
+
+Dati
+
+Prestazione di lavoro di pubblico interesse
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
 B
 
 B
-
 B
-
 B
-
+A
 B
-
 B
-
-B
-
-B
-
-B
-
 B
 
 A
+A
+A
+
+2
+
+B
+B
+B
+
+1
 
 A
 
 A
 
+3
+
+B
+B
+B
+A
+B
+B
+B
+
+B
+B
+B
+A
+B
+B
+
+B
+B
+A
+
+4
+
+5
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+B
+A
+A
+A
+A
+
+A
+A
+A
+
+6
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+7
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+B
+A
+A
+
+A
+A
+A
+
+8
+
+B
+B
+B
+A
+B
+B
+B
+
+B
+B
+B
+A
+B
+B
+
+B
+B
+B
+
+9
+
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
+
+A
+
+A
 A
 
 A
 
 A
-
+A
 A
 
 A
 
 A
-
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-14 15
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-16
+10 11
 
 824.095
 
 11
 
-B
-
-B
-
-31 Collaboratore responsabile delle iscrizioni
-
-B
-
-A
-
-30 Tipo di servizio della persona soggetta a prestare servizio civile, B
-della persona soggetta a prestare servizio civile astretta al lavoro,
-della persona astretta al lavoro o della persona che ha rifiutato il
-servizio d’avanzamento di sottufficiale
-
-32 Status dei militari in ferma continuata
-
-B
-
-29 Istruzione della persona soggetta all’obbligo di prestare servizio B
-civile
-
-3. Impieghi
-
-B
-
-28 Incartamento del richiedente con la documentazione completa
-della procedura d’ammissione
-
-B
-
-B
-A
-
-25 Osservazioni sulla sospensione della domanda, incluso il periodo B
-di sospensione
-
-27 Decisione relativa alle assenze alle audizioni
-
-B
-
-24 Osservazioni in merito alla domanda d’ammissione
-
-26 Decisione relativa alla domanda d’ammissione
-
-B
-
-B
-B
-
-23 Coinvolgimento della giustizia militare
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-B
-
-B
-
-B
-
-3
-
-22 Data della ricezione della domanda d’ammissione e della
-documentazione complementare
-
-B
-
-20 Riconsiderazione di una non entrata in materia o di un rigetto
-della domanda
-
-2
-
-21 Questionario concernente la procedura d’ammissione
-
-B
-
-1
-
-A
-
-A
-
-A
-
-A
-
-4
-
-Organi interessati
-
-19 Status al momento dell’ammissione: soggetto all’obbligo di
-prestare servizio militare, reclutando, membro di una comunità
-religiosa
-
-Dati
-
-Sistema d’informazione del servizio civile
-
-A
-
-A
-
-A
-
-5
-
-B
-
-B
-
-B
-
-B
-
-6
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-8
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-14 15
-
-A
-
-A
-
-A
-
-16
-
-824.095
-
-2
-
-B
-B
-A
-B
-
-46 Indirizzo
-
-47 Persona di contatto
-
-48 Numero di sistema
-
-49 Ambito d’attività dell’istituto d’impiego secondo l’art. 4 LSC
-
-12
-
-B
-
-45 Nome
-
-4. Istituti richiedenti/istituti d’impiego
-
-B
-
-44 Incartamento con la documentazione completa della persona
-soggetta all’obbligo di prestare servizio civile, esclusa la
-documentazione per l’ammissione
-
-B
-
-41 Motivo del congedo
-A
-
-B
-
-40 Convocazione d’ufficio
-
-B
-
-B
-
-39 Visita effettuata dal medico di fiducia
-
-43 Motivo dell’esonero dall’obbligo di prestare servizio civile
-
-B
-
-38 Osservazioni sull’idoneità al servizio militare
-
-42 Procedura disciplinare con decisione
-
-B
-B
-
-37 Riesame dell’idoneità al servizio militare
-
-35 Foto formato passaporto per carta d’identità e biglietti FFS
-della persona soggetta all’obbligo di prestare servizio civile
-
-36 Osservazioni sulla persona soggetta a prestare servizio civile
-
-B
-B
-
-34 Esonero dal servizio ai sensi dell’art. 13 LSC
-
-B
-
-1
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-4
-
-B A
-
-A A
-
-B A
-
-B A
-
-B A
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-
-Organi interessati
-
-33 Numero di giorni supplementari di servizio prestati
-volontariamente
-
-Dati
-
-Prestazione di lavoro di pubblico interesse
-
-A
-
-A
-
-5
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-6
-
-7
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-8
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-10 11 12 13
-
-A
-
-A
-
-14 15
-
-16
-
-A
-
-A
-
-A
-
-A
-
-A
-
-824.095
-
-B
-B
-
-57 Incartamento dell’istituto d’impiego con la documentazione
-completa
-
-58 Competenza del centro regionale o dell’organo centrale per
-l’istituto d’impiego
-
-B
-B
-B
-
-63 Oggetto d’impugnazione del ricorso
-
-64 Dispositivo della decisione impugnata
-
-65 Istituto che ha preso la decisione impugnata
-
-13
-
-B
-
-62 Ricorrente (persona soggetta all’obbligo di prestare servizio
-civile oppure servizio giuridico del DFE)
+62 Presentazione e oggetto d’impugnazione del ricorso
+63 Consultazione
+64 Decisione del Tribunale amministrativo federale
 
 5.1 Procedura di ricorso in materia d’ammissione
 
 5. Procedura di ricorso
 
-B
-
-B
-
-56 Dati per la domanda di aiuto finanziario
-
+52 Dati interni: forma giuridica, valutazione finanziaria, aiuto
+finanziario, verifiche, status, descrizione, destinatario della
+decisione
+53 Dati necessari per il trattamento della domanda
+54 Questionario
+55 Obbligo di pagare i tributi
+56 Decisione di riconoscimento
+57 Dati per la domanda di aiuto finanziario
+58 Competenza del centro regionale o dell’organo centrale per
+l’istituto d’impiego
+59 Dati concernenti le ispezioni
+60 Contenuto del questionario sulla soddisfazione del cliente
 61 Incartamento con la documentazione completa concernente
 l’istituto d’impiego
-
-B
-
-55 Decisione di riconoscimento
-
-B
-
-B
-
-54 Assoggettamento alla tassa
-
-B
-
-B
-
-53 Questionario
-
-60 Contenuto del questionario sulla soddisfazione del cliente
-
-B
-
-52 Dati necessari per il trattamento della domanda
-
-59 Dati concernenti le ispezioni
-
-B
-
-51 Dati interni: forma giuridica, valutazione finanziaria,
-aiuto finanziario, verifiche, status, descrizione, destinatario della
-decisione
-
-2
-B
-
-1
-
-4
-
-B
-
-B
-
-B
-
-B
-
-B A
-
-B A
-
-B B
-
-B A
-
-B A
-
-B A
-
-B A
-
-B A
-
-B A
-
-B A
-
-B A
-
-B A
-
-3
-
-Organi interessati
-
-50 Elenco dei capitolati d’onere e delle rispettive attività
 
 Dati
 
 Sistema d’informazione del servizio civile
 
-5
-
-6
-
+A
+A
+A
+A
+A
+A
 B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-7
-
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-8
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 B
-
+B
+B
+B
+B
+B
+B
+B
 B
 
 B
-
 B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 B
 
 A
-
-A
-
-A
-
-A
-
-10 11 12 13
-A
-
-A
-
-A
-
-A
-
-A
-
-14 15
-
-16
-
-824.095
-
-B
-B
-
-67 Parere della commissione d’ammissione
-
-68 Decisione del Tribunale amministrativo federale
 
 2
-
-B
-B
-B
-B
-
-71 Dispositivo della decisione impugnata
-
-72 Istituto che ha preso la decisione impugnata
-
-73 Parere dell’organo d’esecuzione
-
-74 Decisione del Tribunale amministrativo federale
-
-B
-B
-B
-B
-
-77 Appartenenza alla commissione (ammissione)
-
-78 Seduta della commissione d’ammissione
-
-79 Decisione della commissione
-
-80 Osservazioni in merito al rinvio dell’audizione
-
-14
-
-B
-
-B
-
-76 Indirizzi dei membri delle commissioni
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-
-75 Competenza del centro regionale per i membri della commissione B
-d’ammissione
-B
-
-B
-
-70 Oggetto d’impugnazione del ricorso
-
-6. Commissioni
-
-B
-
-69 Ricorrente (persona soggetta all’obbligo di prestare servizio
-civile oppure istituto d’impiego)
-
-5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
 
 B
 
 1
 
+3
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+
 4
 
-Organi interessati
-
-66 Parere dell’organo d’esecuzione
-
-Dati
-
-Prestazione di lavoro di pubblico interesse
+B
+B
+B
 
 5
 
-B
+A
+A
+A
 
-B
+A
+A
+A
 
-B
-
-B
-
-B
-
-B
-
-B
-
-6
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+A
+A
+A
+A
+A
+A
 
 A
 
-B
+6
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
 
 7
 
 A
-
+A
 A
 
 A
-
+A
 A
 
 A
-
 A
-
 A
-
 A
-
 A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 8
 
-A
+B
+B
+B
 
-A
+B
+B
+B
+B
+B
+B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 9
 
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
+
+10 11
+
+824.095
+
+12
+
+65 Ricorrente (persona soggetta all’obbligo di prestare servizio
+civile, istituto d’impiego o autorità cantonale preposta al mercato
+del lavoro)
+66 Oggetto d’impugnazione del ricorso
+67 Istituto che ha preso la decisione impugnata
+68 Consultazione
+69 Decisione del Tribunale amministrativo federale
+
+5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
+
+Dati
+
+Prestazione di lavoro di pubblico interesse
+
+B
+B
+B
+B
+
+4
+
+B
+B
+B
+B
+
+3
+
+B
+
+2
+
+B
+
+1
+
+5
+
+A
+A
+A
 A
 
 A
 
+6
+
+A
+A
+A
 A
 
 A
 
+7
+
+A
+A
+A
 A
 
 A
 
-A
+8
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
+B
+B
+B
 B
 
 B
 
-B
+9
 
-B
+Diritto degli utenti
+A = consultazione
+B = trattamento (iscrizione iniziale e mutazione)
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-14 15
-
-16
+10 11
 
 824.095
