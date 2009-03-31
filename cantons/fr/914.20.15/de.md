@@ -3,64 +3,56 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/26946/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/26947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
 Verordnung
-vom 1. Mai 2007
+vom 31. März 2009
 
 über die Prämien der Sanima und die Höchstbeträge des
 Schätzungswerts der versicherten Tiergattungen für die
-jährliche Versicherungsperiode 1)
-1) Gemäss
-
-der Verordnung vom 8. April 2008 (ASF 2008_040) bleiben die
-Prämien für die Versicherungsperiode 2008/09 unverändert.
+jährliche Versicherungsperiode
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom
-13. Februar 2003 über die Nutztierversicherung (NTVG);
+gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom 13.
+Februar 2003 über die Nutztierversicherung (NTVG);
 gestützt auf die Ausführungsverordnung vom 3. November 2003 zum
 Gesetz über die Nutztierversicherung (NTVV);
 gestützt auf die interkantonale Übereinkunft vom 13. September 1943 über
 den Viehhandel (Viehhandelskonkordat);
 gestützt auf die Stellungnahme der Verwaltungskommission der
-Nutztierversicherungsanstalt (Sanima) vom 14. Februar 2007;
+Nutztierversicherungsanstalt (Sanima) vom 18. Februar 2009;
 auf Antrag der Direktion der Institutionen und der Land- und
 Forstwirtschaft,
 
 beschliesst:
 Art. 1
 
-Prämien für die verschiedenen Tiergattungen
-(Art. 26 Abs. 6 NTVG)
+Prämien für die verschiedenen Tiergattungen (Art. 26 Abs. 6
+NTVG)
 Die jährlichen Versicherungsprämien werden wie folgt festgesetzt:
-a) Rindviehgattung
-– Zucht- und Nutzvieh bis 4 Monate
-– Zucht- und Nutzvieh, 4 Monate–2 Jahre
-– Zucht- und Nutzvieh über 2 Jahre
-– Mastkälber
-– grosses Mastvieh
-
 Fr./Tier
-
+a) Rindviehgattung
+– Tiere bis 4 Monate
 4.50
+– Tiere von 4 Monaten bis 2 Jahren
 5.50
+– Tiere von 2 Jahren und mehr
 7.50
+b) Pferdegattung
+– alle Tiere
 2.–
-3.–
+c) Schweinegattung
+– Mutterschweine (einschliesslich Saugferkel)
+2.–
 1
 
 Prämien der Sanima – V
 
-b) Pferdegattung
-– alle Tiere
-c) Schweinegattung
-– Mutterschweine (einschliesslich Saugferkel)
 – abgesetzte Ferkel (9–25 kg)
 – alle anderen Schweine
 d) Ziegen- und Schafgattung
@@ -74,12 +66,9 @@ e) Geflügel
 – Mastpoulets jeden Alters
 
 914.20.15
-
-2.–
-2.–
 –.60
 –.80
-1.50
+1.80
 –.14
 –.038
 –.10
@@ -93,7 +82,7 @@ Fr./Volk
 
 g) Bienen
 
-2.–
+2.20
 
 Art. 2
 Prämien der Viehhändler (Art. 27 NTVG)
@@ -115,29 +104,27 @@ oder jeden umgesetzten Esel
 – für jedes umgesetzte Stück Kleinvieh (Kälber
 unter 3 Monaten, Schafe, Ziegen, Zuchtund Mastschweine)
 –.40
+– für jedes umgesetzte Ferkel oder Faselschwein
+–.20
+2 Der Betrag dieser Prämien wird von der Direktion der Institutionen und
+der Land- und Forstwirtschaft festgelegt und bei der Aushändigung des
+Viehhandelspatents einkassiert.
+
 2
 
 Prämien der Sanima – V
 
-–
-
-für jedes umgesetzte Ferkel oder Faselschwein
-
 914.20.15
-–.20
 
-2 Der Betrag dieser Prämien wird von der Direktion der Institutionen und
-
-der Land- und Forstwirtschaft festgelegt und bei der Aushändigung des
-Viehhandelspatents einkassiert.
 3 Die Prämien für den üblichen Viehbestand der Viehhändler werden von
+
 der Sanima gemäss Artikel 1 einkassiert.
 Art. 3
 
 Prämie der lokalen Kassen für die Rückversicherung bei der
 Sanima (Art. 26 Abs. 4 NTVG)
 Die Prämie der lokalen Kassen, die bei der Sanima gegen das Risiko von
-ungeniessbarem Fleisch rückversichert sind, beträgt 5 Franken pro
+ungeniessbarem Fleisch rückversichert sind, beträgt 5.50 Franken pro
 versichertes Tier.
 Art. 4
 
@@ -182,16 +169,11 @@ i) Fische aus Fischzuchten
 
 Art. 5
 Aufhebung bisherigen Rechts
-Die Verordnung vom 12. April 2005 über die Prämien der Sanima für die
-Versicherungsperiode 2005/06 und die Höchstschätzung der versicherten
-Tiergattungen (SGF 914.20.15) wird aufgehoben.
+Die Verordnung vom 1. Mai 2007 über die Prämien der Sanima und die
+Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die
+jährliche Versicherungsperiode (SGF 914.20.15) wird aufgehoben.
 Art. 6
 Inkrafttreten
-Diese Verordnung tritt am 1. Mai 2007 in Kraft.
+Diese Verordnung tritt am 1. April 2009 in Kraft.
+
 3
-
-Prämien der Sanima – V
-
-914.20.15
-
-4
