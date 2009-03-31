@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/131b7cec-4b47-4de8-bc4e-f8236ca1eda9/html"
+version: "2009-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a2e1fdf4-4311-48bc-bac2-5e609177cb84/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -190,7 +190,7 @@ arrête
 
 ###### Art. 20[^12]
 
-<sup>1</sup> La seconde Chambre des recours statue sur les recours formés dans les affaires de droit de la famille, de dévolution des successions (art. 519 à 586 CPC), d'expropriation et de droit de réponse et de rectification.
+<sup>1</sup> La seconde Chambre des recours statue sur les recours formés dans les affaires de droit de la famille, de dévolution des successions (art. 519 à 586 CPC), d'expropriation, de droit de réponse et de rectification, ainsi que de modération des notes d'honoraires d'avocats, de notaires et d'agents d'affaires brevetés.
 
 <sup>2</sup> Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en matière de :
 
