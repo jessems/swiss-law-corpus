@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.941"
 title: "Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/105632/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/105644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20160"
 format: "pdf"
 ---
@@ -16,9 +16,14 @@ Verordnung
 über die Entschädigungsansätze für Verrichtungen der Tierärzte
 (ETV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 36 Absatz 1 des Tierschutzgesetzes [SR 455] (TSchG) sowie Artikel 3 Absatz 2 des
-Gesetzes vom 20. Januar 1994 über die Tierseuchenkasse [Aufgehoben durch Kantonales
-Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1],
+gestützt auf die Artikel 59 Absatz 1 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966 (TSG [SR
+916.40]), Artikel 32 Absatz 1 und Artikel 295 Absatz 2 der eidgenössischen Tierseuchenverordnung vom
+27. Juni 1995 (TSV [SR 916.401]), Artikel 40 Absatz 4 der eidgenössischen Verordnung vom 23. Juni 2004
+über die Entsorgung von tierischen Nebenprodukten (VTNP [SR 916.441.22]), Artikel 36 Absatz 1 des
+Gesetzes vom 18. Juni 2003 über die Abfälle (Abfallgesetz, AbfG [BSG 822.1]) sowie Artikel 12 Absatz 3
+und Artikel 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG [BSG 910.1]), [Ingress
+Fassung vom 14. 1. 2009]
+
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 Art. 1
@@ -37,13 +42,13 @@ Bernischer Tierärzte festgelegt.
 Art. 3
 Tarife
 Für die tierärztlichen Verrichtungen gelten folgende Tarife:
-1. [Fassung vom 3. 11. 1999]
+1.
 
 Zeit- und Wegentschädigungen
-der amtlichen Tierärztinnen und
-Tierärzte
 
 Taxpunkte
+
+[Titel Fassung vom 14. 1. 2009]
 
 1.1. [Fassung vom 3. 11. 1999]
 
@@ -57,32 +62,25 @@ Kilometer
 
 0,6
 
-2. [Fassung vom 3. 11. 1999]
-
-Verrichtungen der
-Kontrolltierärztinnen und -tierärzte
-
-2.1. [Fassungvom 3. 11. 1999]
+1.3. [Eingefügt am 14. 1. 2009]
 
 Einzelverrichtung
-–Tuberkulose
 
 21
-42
 
-2.1.1. [Fassung vom 3. 11. 1999] Marschzeit pro Stunde zusätzlich 100
-2.2. [Fassung vom 3. 11. 1999]
+1.4. [Eingefügt am 14. 1. 2009]
 
-Reihenverrichtungen
-– Tuberkulose
+Marschzeit pro Stunde zusätzlich 100
 
-16
-32
+2. bis 2.2.
+
+... [Aufgehoben am 14. 1. 2009]
 
 3. [Fassung vom 3. 11. 1999]
 
-Amtliche Tätigkeiten,
-Instruktionskurse
+Amtliche Tätigkeiten im Auftrag
+des Veterinärdienstes [Titel
+Fassung vom 14. 1. 2009]
 
 3.1.
 
@@ -122,45 +120,43 @@ nach Aufwand
 
 6.
 
-Spezielle Verrichtungen
+Spezielle Verrichtungen [Ziffer 6
+Fassung vom 14. 1. 2009]
 
 6.1.
 
-Blutentnahme
-
 6.2.
 
+Blutentnahme
 –
 
-erstes Tier
+bis 50 Tiere, pro Tier
 
-–
-
-jedes weitere
-
-–
-
-Zuchtstier
+8
 
 –
 
-in Schlachtbetrieben
+ab 51 Tiere, pro Tier
+
+6
+
+–
+
+Zuchtstiere ab 18 Monaten
+
+12
 
 Einzelmilchprobe
 –
 
 erstes Tier
 
+5
+
 –
 
 jedes weitere
 
-11
-6
-12
-6
-
-5
 4
 
 6.3.
@@ -177,67 +173,72 @@ Tank- oder Kannenmilchprobe
 
 6.5.
 
+Reihenverrichtungen
+
+16
+
+6.6.
+
+Ohrstanzproben BVD
+
+8
+
+6.7.
+
+Geschabsel/Hautbiopsie
+
+6
+
+6.8.
+
 Nachgeburtsentnahme
 
 11
 
-6.6.
+6.9.
 
 Kotentnahme/Tupferproben
-
-6
-5
-10
-10
-
 –
 
 erstes Tier
+
+6
 
 –
 
 jedes weitere
 
+5
+
 –
 
 Sammelkotproben
+
+10
 
 –
 
 Schlepptupfer
 
-6.7.
+10
+
+6.10.
 
 Tuberkulinisierung inkl. Kontrolle 7
 
-6.8.
+6.11.
 
 Injektion
 
 3
 
-6.9.
+6.12.
 
 Sektion
 
 25–70
 
-6.10.
-
-Sektionsbericht
-
-6
-nach Aufwand
-
-–
-
-Formular
-
-–
-
-ausführlich
-
-6.11. [Eingefügt am 3. 11. 1999]
+6.13.
 
 Euthanasie Grosstiere
 
@@ -269,3 +270,5 @@ BAG 94–87, in Kraft am 1. 1. 1994
 Kantonale Tierseuchenverordnung, BAG 99–96 (Art. 33), in Kraft am 1. 1. 2000
 23.5.2007 EV
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
+14.1.2009 V
+Kantonale Tierseuchenverordnung, BAG 09–17 (II.), in Kraft am 1. 4. 2009
