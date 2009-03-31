@@ -1,149 +1,245 @@
 ---
 jurisdiction: "UR"
 number: "70.1131"
-title: "REGLEMENT über die Aufnahme in die Berufsvorbereitungsschule"
+title: "REGLEMENT über die Berufsvorbereitungsschule"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/88506/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/88509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17915"
 format: "pdf"
 ---
 
 70.1131
 REGLEMENT
-über die Aufnahme in die Berufsvorbereitungsschule
-(vom 4. Februar 2004 1 ; Stand am 1. Januar 2007)
+über die Berufsvorbereitungsschule
+(vom 3. März 2009 1 ; Stand am 1. April 2009)
 
-Der Erziehungsrat des Kantons Uri,
-gestützt auf Artikel 11b der Verordnung vom 14. November 1990 über das
-berufliche Bildungswesen (VBB) 2 ,
+Der Regierungsrat des Kantons Uri,
+gestützt auf Artikel 6 Absatz 4 der Verordnung über die Berufs- und Weiterbildung (BWV) 2 ,
 beschliesst:
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Artikel 1
-
-Grundsatz
-
-1 Die
-
-Berufsvorbereitungsschule (BVS) ist ein 10. Schuljahr. Sie wird als
-Teilschule der Kantonalen Berufsschule Uri geführt.
-2 Die BVS verfolgt die Ziele nach Artikel 16 des Schulgesetzes 3 .
-Artikel 2
 
 Gegenstand
 
-Dieses Reglement regelt die Voraussetzungen für die Aufnahme und das
-Aufnahmeverfahren in die BVS an der Kantonalen Berufsschule Uri.
+1 Dieses Reglement regelt das Angebot, die Organisation und das Aufnah-
+
+meverfahren der Berufsvorbereitungsschule (BVS).
+Artikel 2
+
+Ziele der BVS
+
+Die BVS verfolgt die Ziele nach Artikel 6 Absatz 2 der BWV.
+2. Abschnitt:
+
+Angebot
+
 Artikel 3
+1 Die BVS bietet bei entsprechendem Bedarf folgende Angebote an:
 
-Aufnahmebeschränkung
-
-1 Die Aufnahme in die BVS erfolgt im Rahmen der verfügbaren Studienplät-
-
-ze. Es besteht kein Rechtsanspruch auf eine Aufnahme in die BVS.
-beschränkter Studienplatzzahl kann die Aufnahmekommission Aufnahmebeschränkungen erlassen. Sie berücksichtigt dabei namentlich die
-Zumutbarkeit und Angemessenheit einer anderen Lösung und die Wahrscheinlichkeit, dass eine andere Lösung gefunden werden kann.
-
-2 Bei
-
-Artikel 4
-
-Aufnahmekommission
-
-1 Der
-
-Erziehungsrat wählt eine Aufnahmekommission aus höchstens fünf
-Mitgliedern. Sie setzt sich aus einer Vertretung der Kantonalen Berufsschule
-Uri, der Oberstufe und der Berufs- und Studienberatung zusammen.
-2 Die Aufnahmekommission ist zuständig für die Planung und Durchführung
-des Aufnahmeverfahrens. Sie entscheidet über die Aufnahme in die BVS.
+a) ein schulisches Angebot mit wöchentlich vier Schultagen und einem Tag
+Praktikum;
+b) ein kombiniertes Angebot mit wöchentlich einem bis zwei Schultagen
+und drei bis vier Tagen Praktikum.
+2 Das schulische Angebot richtet sich an Schülerinnen und Schüler im mittleren bis oberen Leistungsbereich mit hoher Motivation für den Besuch einer
+Schule.
+3 Das kombinierte Angebot richtet sich an Schülerinnen und Schüler im unteren Leistungsbereich mit eher tieferer Motivation für den Besuch eines
+vorwiegend schulischen Unterrichts.
+4 Die BVS dauert ein Jahr.
 ___________
 1
 2
-3
 
-AB vom 20. Februar 2004
-RB 70.1112
-RB 10.1111
+AB vom 20. März 2009
+RB 70.1103
 
 1
 
 70.1131
+Artikel 4
+
+Schulgelder
+
+1 Die
+
+Schülerinnen und Schüler haben ein jährliches Schulgeld von
+500 Franken zu entrichten.
+2 Für Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons Uri
+wird zusätzlich der entsprechende Betrag gemäss interkantonaler Vereinbarung dem Wohnortskanton in Rechnung gestellt. Übernimmt der Wohnortskanton diese Kosten nicht, sind sie von der Schülerin oder dem Schüler zu
+tragen.
+3 Die Schülerinnen und Schüler tragen die übrigen Kosten wie jene für
+Lehrmittel, für Schulmaterialien, für Exkursionen und für Reisespesen.
+3. Abschnitt:
+
+Organisation
+
 Artikel 5
+
+Schulträger
+
+Schulträger ist die Berufsfachschule Uri. Soweit dieses Reglement nichts
+anderes bestimmt, gelten die Bestimmungen über die Berufsfachschule
+sinngemäss auch für die BVS.
+Artikel 6
+
+Lehrpersonen
+
+Die Lehrpersonen verfügen in der Regel über ein Lehrdiplom für die Sekundarstufe I.
+Artikel 7
+
+Amt für Berufsbildung und Mittelschulen
+
+Das Amt für Berufsbildung und Mittelschulen übt die Aufsicht über die BVS
+aus.
+Artikel 8
+
+Schulkommission
+
+Die Schulkommission regelt die organisatorische Eingliederung der BVS in
+die Berufsfachschule. Sie wählt die Leitung der BVS und übernimmt weitere
+Aufgaben, die ihr in diesem Reglement zugewiesen werden.
+Artikel 9
+1 Die
+
+Aufnahmekommission
+
+Bildungs- und Kulturdirektion wählt eine Aufnahmekommission aus
+höchstens acht Mitgliedern. Sie setzt sich aus einer Vertretung der Kantonalen Berufsfachschule Uri, der Oberstufe und der Berufs-, Studien- und Laufbahnberatung zusammen. Das Präsidium führt ein Mitglied der Schulkommission.
+2 Die Aufnahmekommission ist zuständig für die Planung und Durchführung
+des Aufnahmeverfahrens. Sie entscheidet über die Aufnahme und Zuweisung zu einem Angebot.
+2
+
+70.1131
+4. Abschnitt:
+
+Aufnahme
+
+Artikel 10
+
+Aufnahmebeschränkung
+
+Reicht die vorhandene Studienplatzzahl nicht aus, erlässt die Aufnahmekommission Aufnahmebeschränkungen. Sie berücksichtigt dabei namentlich
+die Zumutbarkeit und Angemessenheit einer anderen Lösung und die
+Wahrscheinlichkeit, dass eine andere Lösung gefunden werden kann.
+Artikel 11
 
 Aufnahmegesuch
 
 1 Das Gesuch um Aufnahme in die BVS ist an die Aufnahmekommission zu
 
 richten.
-2 Es ist fristgerecht mit dem ordentlichen Formular einzureichen. Beizulegen
+2 Es ist fristgerecht mit dem Formular einzureichen, das die Aufnahmekom-
 
-sind:
+mission zur Verfügung stellt. Beizulegen sind:
 a) ein persönliches Bewerbungsschreiben, in dem die Bewerberin oder der
-Bewerber darlegt, dass sie oder er die Voraussetzungen für die Aufnahme nach Artikel 6 Buchstabe b bis d erfüllt;
+Bewerber darlegt, dass sie oder er die Voraussetzungen für die Aufnahme nach Artikel 12 erfüllt;
 b) ein Lebenslauf;
-c) Zeugniskopien der 1. und 2. Klasse sowie des 1. Semesters der
-3. Klasse der besuchten Oberstufe.
-Artikel 6
+c) Zeugniskopien der 1. und 2. Klasse sowie des 1. Semesters der 3. Klasse der besuchten Oberstufe.
+Artikel 12
 
 Voraussetzungen für die Aufnahme
 
-Voraussetzungen für die Aufnahme sind:
-a) die erfüllte Promotion in der 3. Klasse des Gymnasiums, der Sekundaroder Realschule, der kooperativen oder integrierten Oberstufe mit Niveau A oder B;
-b) dass der Besuch der BVS sinnvoll und notwendig ist;
-c) dass sich die Bewerberin oder der Bewerber aktiv mit der Berufswahl
-auseinandergesetzt hat;
-d) die Lernbereitschaft und der Lernwille der Bewerberin oder des Bewerbers für den Besuch der BVS.
-Artikel 7
+1 Für das schulische Angebot ist vorausgesetzt, dass die Bewerberin oder
+
+der Bewerber:
+a) die Promotion in der 3. Klasse des Gymnasiums und der 3. Oberstufe
+erfüllt;
+b) den Nachweis über einen Praktikumsplatz erbringt.
+2 Zudem wird für die Aufnahme vorausgesetzt, dass:
+a) der Besuch der BVS sinnvoll oder notwendig ist;
+b) die Bewerberin oder der Bewerber sich aktiv mit der Berufswahl auseinandergesetzt hat und ein realistisches Berufsziel verfolgt;
+c) die Lernbereitschaft und die Motivation der Bewerberin oder des Bewerbers für den Besuch der BVS vorliegen.
+Artikel 13
 
 Aufnahmegespräch
 
-Bestehen aufgrund des eingereichten Aufnahmegesuches Zweifel darüber,
-ob die Voraussetzungen für die Aufnahme nach Artikel 6 Buchstabe b bis d
-erfüllt sind, führt die Aufnahmekommission mit der Bewerberin oder dem
-Bewerber ein Aufnahmegespräch durch.
-Artikel 8
+Die Aufnahmekommission führt in der Regel mit der Bewerberin oder dem
+Bewerber ein Aufnahmegespräch.
+Artikel 14
 
 Bericht der abgebenden Schule
 
 Die Aufnahmekommission kann bei der abgebenden Schule eine Beurteilung der Bewerberin oder des Bewerbers einholen.
-Artikel 9
+3
+
+70.1131
+Artikel 15
 
 Aufnahmeentscheid
 
-Die Aufnahmekommission entscheidet gestützt auf das Aufnahmegesuch,
-das allenfalls durchgeführte Aufnahmegespräch und den allenfalls eingeholten Bericht der abgebenden Schule über die Aufnahme in die BVS. Artikel 3
-bleibt vorbehalten.
+1 Die Aufnahmekommission entscheidet gestützt auf das Aufnahmegesuch,
 
-2
+das allenfalls durchgeführte Aufnahmegespräch und den allenfalls eingeholten Bericht der abgebenden Schule über die Aufnahme in die BVS und die
+Zuweisung zu einem Angebot. Artikel 6 Absatz 3 BWV bleibt vorbehalten.
+2 Der Aufnahmeentscheid kann mit Auflagen und Bedingungen verbunden
+werden.
+5. Abschnitt:
 
-70.1131
-Artikel 10
+Unterricht
+
+Artikel 16
+
+Unterrichtsfächer
+
+1 Die Unterrichtsfächer und die Unterrichtsanteile der einzelnen Fächer rich-
+
+ten sich nach dem Rahmenlehrplan Brückenangebote Zentralschweiz.
+2 In diesem Rahmen bestimmt die Schulkommission die Unterrichtsfächer
+
+und die Anzahl der Wochenlektionen.
+Artikel 17
+
+Praktikum
+
+Das Praktikum dauert in der Regel ein Jahr. Ein Wechsel des Praktikumsbetriebs ist aus wichtigen Gründen möglich. Die Leitung der BVS entscheidet über einen Wechsel.
+Artikel 18
+
+Vertrag
+
+1 Die Schule schliesst mit der Schülerin oder dem Schüler einen Vertrag
+
+über den Besuch des Unterrichts ab.
+2 Der Praktikumsbetrieb schliesst mit der Schülerin oder dem Schüler einen
+
+Vertrag über das Praktikum ab. Der Vertrag bedarf im kombinierten Angebot
+der Genehmigung durch das Amt für Berufsbildung und Mittelschulen.
+6. Abschnitt:
+
+Rechtsschutz
+
+Artikel 19
 
 Rechtsmittel
 
 1 Die
 
-Entscheide der Aufnahmekommission können mit Verwaltungsbeschwerde beim Erziehungsrat angefochten werden.
-2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 4 .
-Artikel 11
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 13. Juni 1984 über die Aufnahmebedingungen für die
-Weiterbildungsschule an der kantonalen Mittelschule Uri wird aufgehoben.
-Artikel 12
-
-Inkrafttreten
-
-Das Reglement tritt am 1. Januar 2004 in Kraft.
-
-Im Namen des Erziehungsrates
-Der Präsident: Josef Arnold
-Der Sekretär: Dr. Peter Horat
-
+Entscheide der Aufnahmekommission können mit Verwaltungsbeschwerde bei der Bildungs- und Kulturdirektion angefochten werden.
+2 Gegen die Beschwerdeentscheide der Bildungs- und Kulturdirektion kann
+beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
+3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 3 .
 ___________
-4
+3
 
 RB 2.2345
 
-3
+4
+
+70.1131
+7. Abschnitt:
+
+Schlussbestimmungen
+
+Artikel 20
+
+Inkrafttreten
+
+Dieses Reglement tritt am 1. April 2009 in Kraft.
+
+Im Namen des Regierungsrates
+Der Landammann: Isidor Baumann
+Der Kanzleidirektor: Dr. Peter Huber
+
+5
