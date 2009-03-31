@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20080101-fr-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er janvier 2008)
+du 31 août 1983 (Etat le 1er avril 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -33,6 +33,12 @@ du travail
 Art. 1
 Sont réputées mesures collectives relatives au marché du travail au sens de l’art. 1,
 al. 3, LACI:
+
+1
+2
+3
+4
+
 a.
 
 les mesures de formation collectives (art. 60, al. 1, LACI);
@@ -47,15 +53,10 @@ les mesures collectives spécifiques que les cantons ou l’organe de compensati
 l’assurance-chômage en faveur des personnes au chômage ou menacées de
 chômage.
 
-RO 1983 1205
-1
 RS 830.1
-2
 RS 837.0
-3
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3945).
-4
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
 (RO 2003 1828).
 
@@ -369,7 +370,7 @@ f.
 
 journaliste.
 
-2 ...19
+2 …19
 
 Art. 920
 
@@ -707,7 +708,7 @@ Aptitude au placement des travailleurs à domicile et des travailleurs
 temporaires43
 (art. 15, al. 1, LACI)
 
-1 ...44
+1 …44
 2 Les assurés qui étaient occupés comme travailleurs à domicile avant de tomber au
 
 chômage ne sont réputés aptes au placement que s’ils sont disposés à accepter également du travail hors de leur domicile, à moins qu’ils ne prouvent ne pas être en
@@ -784,7 +785,7 @@ d.
 
 ne prend pas, par sa propre faute, un emploi qui lui a été assigné.
 
-2 ... .49 S’il y a motif à suspension, il prononce la suspension par voie de décision.
+2 … .49 S’il y a motif à suspension, il prononce la suspension par voie de décision.
 3 Il transmet un double de sa décision à la caisse et à l’office concerné.
 
 Art. 1750
@@ -930,7 +931,7 @@ certificat d’assurance valable.
 
 tion en matière de placement et de marché du travail (PLASTA) et remet à l’assuré
 la copie destinée à la caisse.
-4 ...62
+4 …62
 
 Art. 20a63
 
@@ -1355,7 +1356,7 @@ tout autre document exigé par la caisse pour juger de son droit à l’indemnit
 
 d.
 
-...97.98
+…97.98
 
 3 Au besoin, la caisse impartit à l’assuré un délai convenable pour compléter les
 
@@ -1902,7 +1903,7 @@ droit à 120 indemnités journalières supplémentaires.
 
 du versement de la rente AVS. Lorsque l’assuré a épuisé son droit maximum à
 l’indemnité, un nouveau délai-cadre d’indemnisation est ouvert si l’assuré a accompli, durant l’intégralité du dernier délai-cadre d’indemnisation, une période de cotisation suffisante et s’il remplit toutes les autres conditions.157
-3 ...158
+3 …158
 
 Art. 41c159
 
@@ -2059,7 +2060,7 @@ a refusé un emploi convenable de durée indéterminée au profit d’un contrat
 de travail dont il savait ou aurait dû savoir qu’il ne serait que de courte
 durée.
 
-2 ...173
+2 …173
 
 Art. 45
 
@@ -2087,7 +2088,7 @@ propre faute ou lorsqu’il ne s’est pas suffisamment efforcé de trouver un t
 
 b.
 
-...175
+…175
 
 Abrogé par le ch. I de l’O du 28 août 1991 (RO 1991 2132).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
@@ -2184,7 +2185,7 @@ précédents sont déduites de leur perte de travail.
 par les travailleurs avant une nouvelle réduction de l’horaire de travail, mais pendant
 les douze derniers mois au plus, sont déduites de leur perte de travail.
 Art. 46a
-...
+…
 Art. 46b180
 
 Perte de travail contrôlable
@@ -2323,15 +2324,8 @@ trois jours d’attente dès la 7e période de décompte.
 
 3 Lorsque le Conseil fédéral prolonge la durée maximale de l’indemnisation (art. 35,
 
-al. 2, LACI, et 57b184 OACI), on déduit de la perte de travail à prendre en considération, pour chaque période de décompte:
-a.
-
-un jour d’attente pour les six premières périodes de décompte;
-
-b.
-
-deux jours d’attente dès la 7e période de décompte.185
-
+al. 2, LACI, et 57b OACI), on déduit de la perte de travail à prendre en considération
+un jour d’attente pour chaque période de décompte.184
 Art. 51
 
 Pertes de travail consécutives à des mesures prises par les autorités
@@ -2368,14 +2362,14 @@ des dégâts causés par les forces de la nature.
 3 La perte de travail n’est pas prise en considération lorsque les mesures des autori-
 
 tés sont consécutives à des circonstances dont l’employeur est responsable.
-4 La perte de travail causée par un dommage n’est pas prise en considération tant
 
-qu’elle est couverte par une assurance privée. Si l’employeur ne s’est pas assuré con183
+183
 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
-184 La validité de cet article est échue.
-185 Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491).
+184 Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
+ch. I de l'O du 11 fév. 2009, en vigueur du 1er avril 2009 au 31 mars 2011
+(RO 2009 1027).
 
 34
 
@@ -2383,10 +2377,12 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 
 OACI
 
-tre une telle perte de travail, bien que cela eût été possible, la perte de travail n’est
+4 La perte de travail causée par un dommage n’est pas prise en considération tant
+qu’elle est couverte par une assurance privée. Si l’employeur ne s’est pas assuré contre une telle perte de travail, bien que cela eût été possible, la perte de travail n’est
 prise en considération qu’à l’expiration du délai de résiliation applicable au contrat
 de travail individuel.
-Art. 51a186
+
+Art. 51a185
 
 Perte de travail due à une baisse de la clientèle imputable
 aux conditions météorologiques
@@ -2425,7 +2421,7 @@ Secteur d’exploitation
 1 Un secteur d’exploitation est assimilé à une entreprise lorsqu’il constitue une entité
 organique, munie de ses propres ressources en personnel et en équipements et qui:
 
-186
+185
 
 a.
 
@@ -2487,8 +2483,8 @@ d’entreprise.
 
 accorder des dérogations, à condition que des circonstances particulières permettent
 d’exclure tout abus. L’employeur doit présenter sa requête à l’autorité cantonale, qui
-la transmettra au SECO avec son préavis.187
-Art. 54a188
+la transmettra au SECO avec son préavis.186
+Art. 54a187
 
 Fluctuations saisonnières de l’emploi
 (art. 33, al. 1, let. b, et 3, LACI)
@@ -2503,11 +2499,11 @@ les travailleurs à domicile
 
 L’indemnité en cas de réduction de l’horaire de travail pour les travailleurs à domicile se calcule d’après le salaire moyen de la période de référence (art. 48, al. 2).
 
-187
+186
 
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
-188 Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+187 Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 
 36
@@ -2539,7 +2535,7 @@ considérables
 Lorsque le salaire du dernier mois de cotisation s’écarte d’au moins 10 % du salaire
 moyen des trois derniers mois, l’indemnité en cas de réduction de l’horaire de travail
 est calculée sur la base de ce salaire moyen.
-Art. 57a189
+Art. 57a188
 
 Perte de travail maximale
 (art. 35, al. 1bis, LACI)
@@ -2549,6 +2545,13 @@ Perte de travail maximale
 normal de travail durant plus de quatre périodes de décompte consécutives ou isolées, seules les quatre premières périodes de décompte donnent droit à l’indemnité.
 2 L’horaire normal de travail de l’entreprise est déterminé conformément à l’art. 46.
 
+Art. 57b189
+
+Durée maximale de l’indemnisation
+(art. 35, al. 2, LACI)
+
+La durée maximale de l’indemnisation en cas de réduction de l’horaire de travail est
+prolongée de six périodes de décomptes.
 Art. 58
 
 Délai de préavis
@@ -2562,15 +2565,12 @@ ment de trois jours lorsque l’employeur prouve que la réduction de l’horair
 journalière des commandes et qu’il n’est pas possible de travailler pour constituer un
 stock, la réduction de l’horaire de travail peut être encore annoncée immédiatement
 avant qu’elle ne commence, au besoin, par téléphone. L’employeur est tenu de confirmer immédiatement par écrit la communication téléphonique.
-3 Il en va de même des autres cas dans lesquels l’employeur a été empêché de donner le préavis dans le délai imparti.
-4 Lorsqu’un employeur a annoncé tardivement et sans excuse valable la réduction de
-
-son horaire de travail, la perte de travail n’est prise en considération qu’à partir du
-moment où le délai imparti pour le préavis s’est écoulé.
-
+188
 189
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
+Introduit pa le ch. I de l'O du 11 fév. 2009, en vigueur du 1er avril 2009 au 31 mars 2011
+(RO 2009 1027).
 
 37
 
@@ -2578,6 +2578,11 @@ Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
 
 Assurance-chômage
 
+3 Il en va de même des autres cas dans lesquels l’employeur a été empêché de donner le préavis dans le délai imparti.
+4 Lorsqu’un employeur a annoncé tardivement et sans excuse valable la réduction de
+
+son horaire de travail, la perte de travail n’est prise en considération qu’à partir du
+moment où le délai imparti pour le préavis s’est écoulé.
 Art. 59
 
 Documents à remettre
@@ -2637,10 +2642,6 @@ l’horaire de travail auprès d’une autre caisse que s’il remplit l’une d
 cienne caisse n’est pas en mesure de régler le cas d’indemnisation conformément
 aux prescriptions ou qu’elle a commis de graves erreurs dans le règlement d’un cas
 d’indemnisation précédent.
-5 Sur demande de la nouvelle caisse, l’ancienne caisse lui fournit toutes les indica-
-
-tions nécessaires, notamment le nombre de périodes de décompte pour lesquelles des
-prestations ont été versées.
 
 38
 
@@ -2648,6 +2649,10 @@ prestations ont été versées.
 
 OACI
 
+5 Sur demande de la nouvelle caisse, l’ancienne caisse lui fournit toutes les indica-
+
+tions nécessaires, notamment le nombre de périodes de décompte pour lesquelles des
+prestations ont été versées.
 Art. 61
 
 Exercice du droit à l’indemnité
@@ -2752,7 +2757,7 @@ transport de matériaux d’excavation et de construction vers ou à partir des
 chantiers ou au transport de matériaux provenant de lieux d’extraction de
 sable et de gravier;
 i.194 scierie.
-2 ...195
+2 …195
 3 De surcroît, l’indemnité en cas d’intempéries peut être versée aux seules exploita-
 
 tions viticoles, plantations et exploitations fruitières ou maraîchères, lorsque les travaux saisonniers ne peuvent pas s’effectuer normalement en raison d’une sécheresse
@@ -2766,7 +2771,7 @@ Perte de travail à prendre en considération
 
 ou lorsqu’elle atteint au minimum 50 pour cent, mais moins de 100 pour cent d’un
 jour entier de travail.197
-2 ...198
+2 …198
 
 192
 193
@@ -2839,7 +2844,8 @@ Délai d’attente
 
 1 Pour déterminer le délai d’attente, il faut ajouter les périodes de décompte ayant
 
-donné lieu à une indemnisation pour cause de réduction de l’horaire de travail à celles ayant donné lieu à une indemnisation pour cause d’intempéries.
+donné lieu à une indemnisation pour cause de réduction de l’horaire de travail à
+celles ayant donné lieu à une indemnisation pour cause d’intempéries.
 
 199
 
@@ -3493,7 +3499,7 @@ Les bourses de formation allouées à l’assuré sont imputées sur l’allocat
 
 il commence sa formation, ce délai-cadre est prolongé jusqu’au terme de la formation pour laquelle l’allocation a été octroyée. S’il interrompt sa formation ou s’il
 l’achève, la prolongation du délai-cadre cesse à la fin de la période de contrôle suivante.237
-6 ...238
+6 …238
 7 Les demandes d’allocations de formation doivent être présentées par l’assuré à
 
 l’autorité cantonale huit semaines avant le début de la formation.
@@ -3813,7 +3819,7 @@ L’organisateur de la mesure d’emploi fournit à l’assuré, au plus tard le
 ouvrable du mois suivant, une attestation à l’intention de la caisse de chômage qui
 mentionne le nombre de jours pendant lesquels l’assuré a effectivement été occupé
 ainsi que ses absences éventuelles. 262
-2 et 3 ... 263
+2 et 3 …263
 
 Art. 96a264
 
@@ -4155,7 +4161,7 @@ le contrôle des paiements et les contrôles auprès des employeurs (art. 110);
 
 d.287 le contrôle de la manière dont les autorités compétentes exécutent la loi.
 2 L’organe de compensation peut confier ces tâches à un bureau fiduciaire.
-3 ...288
+3 …288
 
 Art. 109a289
 
@@ -4407,9 +4413,9 @@ caisse a eu connaissance de l’inexigibilité du remboursement.
 
 tructions de l’organe de compensation, la caisse n’a pas exigé du destinataire qu’il
 rembourse les prestations indues.310
-4 L’art. 114 ainsi que les al. 1 et 2 s’appliquent par analogie lorsque la caisse ré-
+4 L’art. 114 ainsi que les al. 1 et 2 s’appliquent par analogie lorsque la caisse
 
-clame d’elle-même le remboursement d’un versement erroné.
+réclame d’elle-même le remboursement d’un versement erroné.
 Art. 115a311
 Les art. 109 à 115 s’appliquent par analogie aux cantons s’agissant de leurs autorités
 compétentes.
@@ -5051,7 +5057,7 @@ détruisent les données devenues inutiles.
 3 La personne concernée peut exiger, de surcroît, qu’une rectification, un complé-
 
 ment ou une destruction de données soit également communiqué aux services auxquels lesdites données avaient été transmises.
-4 ...344
+4 …344
 5 Lorsque
 
 plusieurs organes d’exécution participent à un système d’information
@@ -5164,7 +5170,7 @@ les décisions de suspension en vertu de l’art. 30, al. 4, LACI;
 
 d.
 
-...352
+…352
 
 e.
 
