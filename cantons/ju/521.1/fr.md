@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "521.1"
 title: "Loi sur la protection de la population et la protection civile"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/46619/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/46620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8752"
 format: "pdf"
 ---
@@ -62,9 +62,9 @@ Art. 5 1 Le Gouvernement exerce la haute surveillance sur l'organisation de la
 protection de la population dans le canton.
 
 a) le Gouvernement;
-b) le département auquel est rattaché l'Office de la sécurité et de la
-protection;
-c) l'Office de la sécurité et de la protection;
+b) le département auquel est rattachée la Section de la protection de la
+population et de la sécurité9);
+c) la Section de la protection de la population et de la sécurité;
 d) les organes de conduite, à savoir :
 l'état-major cantonal de conduite (EMCC);
 l'organisation en cas de catastrophe (ORCA);
@@ -94,16 +94,17 @@ b) approuver l’organisation de la protection de la population;
 c) décider la mise sur pied de l’EMCC.
 2. Département
 
-Art. 6 Le département auquel est rattaché l'Office de la sécurité et de la
-protection est l'autorité de surveillance en matière de protection de la
-population.
+Art. 6 Le département auquel est rattachée la Section de la protection de la
+population et de la sécurité est l'autorité de surveillance en matière de
+protection de la population.
 
-3. Office de la
-sécurité et de la
-protection
+3. Section de la
+protection de la
+population et de
+la sécurité
 
-Art. 7 1 L'Office de la sécurité et de la protection est l'organe permanent en
-matière de protection de la population.
+Art. 7 1 La Section de la protection de la population et de la sécurité est
+l'organe permanent en matière de protection de la population.
 
 2
 
@@ -203,20 +204,20 @@ Art. 13 1 La permanence de la conduite est assurée en tout temps.
 2
 
 En cas d'urgence et lorsque les autorités compétentes ne peuvent être
-atteintes, l'Office de la sécurité et de la protection ou, à défaut, la direction de
-l'EMCC, prend les mesures provisoires commandées par les circonstances.
+atteintes, la Section de la protection de la population et de la sécurité ou, à
+défaut, la direction de l'EMCC, prend les mesures provisoires commandées
+par les circonstances.
 
 Tâches
 
-Art. 14 L'Office de la sécurité et de la protection veille à ce que les tâches
-suivantes soient accomplies, notamment :
+Art. 14 La Section de la protection de la population et de la sécurité veille à
+ce que les tâches suivantes soient accomplies, notamment :
 a) donner l’alerte et transmettre l’alarme à la population;
 b) protéger, sauver et prêter assistance à la population;
 c) soigner et assister les personnes blessées ou malades;
 d) accueillir et prendre en charge les personnes sans-abri ou en quête de
 protection;
 e) informer les autorités et la population;
-
 4
 
 521.1
@@ -319,20 +320,21 @@ nécessitant la mise sur pied des organes de la protection de la population
 peuvent être tenus de supporter tout ou partie des frais d'intervention.
 2
 
+La Section de la protection de la population et de la sécurité fixe ces frais
+par voie de décision.
+
 Frais
 d'intervention
-
-L'Office de la sécurité et de la protection fixe ces frais par voie de décision.
 
 Art. 25 1 Sous réserve de la législation spéciale qui lui est applicable, chaque
 organisation partenaire supporte ses frais d'intervention.
 2
 
-Sur proposition du département auquel est rattaché l'Office de la sécurité et
-de la protection, le Gouvernement décide de la répartition entre le Canton et
-les communes des autres frais consécutifs à une intervention, le recours aux
-services de tiers, la location ou la réquisition de matériel et de moyens
-d'intervention et les indemnités à verser.
+Sur proposition du département auquel est rattachée la Section de la
+protection de la population et de la sécurité, le Gouvernement décide de la
+répartition entre le Canton et les communes des autres frais consécutifs à une
+intervention, le recours aux services de tiers, la location ou la réquisition de
+matériel et de moyens d'intervention et les indemnités à verser.
 
 6
 
@@ -345,9 +347,9 @@ protection civile
 
 Art. 26 Les organes de la protection civile sont :
 a) le Gouvernement;
-b) le département auquel est rattaché l'Office de la sécurité et de la
-protection;
-c) l'Office de la sécurité et de la protection;
+b) le département auquel est rattachée la Section de la protection de la
+population et de la sécurité;
+c) la Section de la protection de la population et de la sécurité;
 d) les autorités régionales de surveillance;
 e) les organisations régionales de la protection civile (ci-après : "OPC");
 f) les communes.
@@ -377,8 +379,9 @@ g) régler l'utilisation et la gestion des contributions de remplacement (art. 4
 al. 5, LPPCi et 22, al. 2, OPCi).
 2. Département
 
-Art. 28 1 Le département auquel est rattaché l'Office de la sécurité et de la
-protection est l'autorité de surveillance en matière de protection civile.
+Art. 28 1 Le département auquel est rattachée la Section de la protection de
+la population et de la sécurité est l'autorité de surveillance en matière de
+protection civile.
 2
 
 Il exerce en particulier les tâches suivantes :
@@ -391,15 +394,16 @@ c) ratifier la nomination des commandants des OPC et de leurs remplaçants.
 
 521.1
 
-3. Office de la
-sécurité et de la
-protection
+3. Section de la
+protection de la
+population et de
+la sécurité
 
-Art. 29 1 L'Office de la sécurité et de la protection est chargé de l'application
-de la législation sur la protection civile.
+Art. 29 1 La Section de la protection de la population et de la sécurité est
+chargée de l'application de la législation sur la protection civile.
 2
 
-Il exerce toutes les tâches qui ne sont pas attribuées à un autre organe.
+Elle exerce toutes les tâches qui ne sont pas attribuées à un autre organe.
 
 3
 
@@ -487,8 +491,8 @@ g) engagements au profit de la collectivité.
 2
 
 Elles assurent la conduite des cours d'instruction, de perfectionnement et de
-répétition, conformément aux directives de l'Office de la sécurité et de la
-protection.
+répétition, conformément aux directives de la Section de la protection de la
+population et de la sécurité.
 6. Communes
 
 Art. 32 1 Dans le cadre de la protection civile, les communes exercent les
@@ -503,8 +507,8 @@ de commandement, les postes d'attente et les centres sanitaires protégés
 521.1
 c) elles contrôlent la construction, l'équipement et l'entretien des abris privés
 (art. 28, al. 1, OPCi);
-d) elles perçoivent les contributions de remplacement fixées par l'Office de la
-sécurité et de la protection et en assurent la gestion;
+d) elles perçoivent les contributions de remplacement fixées par la Section de
+la protection de la population et de la sécurité et en assurent la gestion;
 e) elles attribuent les places protégées;
 f) elles transmettent à l'autorité compétente les demandes relatives à la
 construction d'abris et à la libération d'en construire;
@@ -636,8 +640,8 @@ couverts par les subventions fédérales.
 2
 
 Le taux de subvention maximum est de 50 %. Il est fixé par le département
-auquel est rattaché l'Office de la sécurité et de la protection en tenant compte
-de l'indice des ressources de chaque commune.
+auquel est rattachée la Section de la protection de la population et de la
+sécurité en tenant compte de l'indice des ressources de chaque commune.
 
 3
 
@@ -669,8 +673,8 @@ la protection civile demeure réservé (art. 67 LPPCi).
 2
 
 Les indemnités au sens de l'article 64 de la loi fédérale sur la protection de la
-population et sur la protection civile sont fixées par l'Office de la sécurité et de
-la protection par voie de décision.
+population et sur la protection civile sont fixées par la Section de la protection
+de la population et de la sécurité par voie de décision.
 
 Dispositions
 pénales
@@ -685,10 +689,10 @@ d'exécution ou aux décisions fondées sur elles.
 
 2
 
-En cas d'infraction aux dispositions fédérales ou cantonales, l'Office de la
-sécurité et de la protection peut, dans les cas de peu de gravité ou lorsque
-l'auteur a agi par négligence, renoncer à dénoncer l'infraction et donner un
-avertissement à la personne fautive.
+En cas d'infraction aux dispositions fédérales ou cantonales, la Section de la
+protection de la population et de la sécurité peut, dans les cas de peu de
+gravité ou lorsque l'auteur a agi par négligence, renoncer à dénoncer
+l'infraction et donner un avertissement à la personne fautive.
 TITRE CINQUIEME : Dispositions finales
 Abrogation
 
@@ -727,6 +731,7 @@ Le vice-chancelier : Jean-Claude Montavon
 6)
 7)
 8)
+9)
 
 RS 520.1
 RS 520.11
@@ -736,5 +741,13 @@ RS 520.12
 RSJU 651
 RSJU 175.1
 1er mars 2007
+Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+Gouvernement et de l'administration cantonale du 19 décembre 2008, en vigueur depuis
+le 1er avril 2009 (RSJU 172.111). Il a été tenu compte de cette modification dans toute la
+présente loi.
 
 13
+
+521.1
+
+14
