@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/611-060.html"
+version: "2009-04-01"
+source: "https://zh.odat.ch/cc/611-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ beschliesst:
 - b. die Ausgaben und ihre Bewilligung,
 - c. die Rechnungslegung.
 
-<sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden sowie für Organisationen des kantonalen öffentlichen Rechts.
+<sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden und Organisationen des kantonalen öffentlichen Rechts.[^4]
 
 ###### § 2[^3] Allgemeine Grundsätze – a. Grundsätze beim Controlling
 
@@ -130,7 +130,7 @@ Direktionen, Staatskanzlei und nachgeordnete Verwaltungseinheiten führen ein st
 
 <sup>1</sup> Der Regierungsrat beschliesst den KEF und leitet ihn dem Kantonsrat zur Kenntnisnahme zu.[^3]
 
-<sup>2</sup> Der Kantonsrat kann zum KEF Erklärungen beschliessen. Der Regierungsrat setzt sie im nächsten KEF um. Kann oder will er eine Erklärung nicht umsetzen, so begründet er dies schriftlich zuhanden des Kantonsrates innert dreier Monate nach dessen Beschluss.[^4]
+<sup>2</sup> Der Kantonsrat kann zum KEF Erklärungen beschliessen. Der Regierungsrat setzt sie im nächsten KEF um. Kann oder will er eine Erklärung nicht umsetzen, so begründet er dies schriftlich zuhanden des Kantonsrates innert dreier Monate nach dessen Beschluss.[^5]
 
 ## III. Budget
 
@@ -529,14 +529,16 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 - c. die vorschriftsgemässe Belegerstellung, Belegarchivierung und Inventarführung, soweit keine andere Stelle damit beauftragt ist,
 - d. Bereitstellung der Unterlagen und Abrechnungen für die Rechnungslegung.
 
-###### § 60[^3] Für die Finanzen zuständige Direktion
+###### § 60[^3] Einzelne Direktionen
 
-Die für die Finanzen zuständige Direktion ist insbesondere verantwortlich für:
+<sup>1</sup> Die für die Finanzen zuständige Direktion ist insbesondere verantwortlich für:
 
 - a. die Organisation des Rechnungswesens,
 - b. den Erlass von Richtlinien und Weisungen über die Rechnungslegung,
 - c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
 - d. die Erstellung der Staatsfinanzstatistik.
+
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^6]
 
 # F. Schlussbestimmungen
 
@@ -568,32 +570,38 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^5]: . . .[^6]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^7]: . . .[^6]
-- c. [^8] Das Kantonsratsgesetz vom 5. April 1981[^9]: . . .[^6]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^10]: . . .[^6]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^11]: . . .[^6]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^12]: . . .[^6]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^7]: . . .[^8]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^9]: . . .[^8]
+- c. [^10] Das Kantonsratsgesetz vom 5. April 1981[^11]: . . .[^8]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12]: . . .[^8]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^13]: . . .[^8]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^14]: . . .[^8]
 
-# Übergangsbestimmungen
+# Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
-zum Inkraftsetzungsbeschluss vom 12. März 2008 (
-
-OS 63, 134)
+(OS 63, 134)
 
 Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
 
 Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
 
+# Übergangsbestimmung zur Änderung vom 24. November 2008
+
+(OS 64, 111)
+
+Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.
+
 [^1]: OS 62, 354.
 [^2]: ABl 2004, 89.
 [^3]: Inkrafttreten: 1. April 2008 (OS 63, 134).
-[^4]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
-[^5]: LS 131.1.
-[^6]: Text siehe OS 62, 354.
-[^7]: LS 132.2.
-[^8]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^9]: LS 171.1.
-[^10]: LS 175.2.
-[^11]: LS 211.1.
-[^12]: LS 614.
+[^4]: Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^5]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
+[^6]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^7]: LS 131.1.
+[^8]: Text siehe OS 62, 354.
+[^9]: LS 132.2.
+[^10]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^11]: LS 171.1.
+[^12]: LS 175.2.
+[^13]: LS 211.1.
+[^14]: LS 614.
