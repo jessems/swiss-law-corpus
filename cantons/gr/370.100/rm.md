@@ -3,42 +3,69 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "rm"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/51037/rm"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/51043/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
 
-370.100 Lescha davart la giurisdicziun administrativa (LGA)
+370.100
+
+Lescha davart la giurisdicziun administrativa
+(LGA)
 dals 31 d'avust 2006
-Il cussegl grond dal chantun Grischun 1 ,
-sa basond sin l'art. 31 da la constituziun chantunala 2 ,
-suenter avair gì invista da la missiva da la regenza dals 30 da matg 2006 3 ,
+Il cussegl grond dal chantun Grischun 1),
+sa basond sin l'art. 31 da la constituziun chantunala 2),
+suenter avair gì invista da la missiva da la regenza dals 30 da matg
+2006 3),
 concluda:
+
 I.
-Art.
 
 Champ d'applicaziun
+
+Art. 1
+1
+Questa lescha vala per la procedura en fatgs administrativs e constituziu- Autoritads
+chantunalas
+nals davant autoritads administrativas e giudizialas chantunalas.
+2
+Disposiziuns spezialas en auters relaschs restan resalvadas.
+3
+Persunas privatas han il medem status sco in'autoritad administrativa,
+uschenavant ch'ellas decidan ademplind las incumbensas publicas che vegnan delegadas ad ellas dal chantun.
+Art. 2
+Per la procedura administrativa davant autoritads cirquitalas e communa- Autoritads
+e
+las vegnan applitgads ils princips generals da procedura sco er las disposi- cirquitalas
+communalas
+ziuns davart l'interpretaziun, davart la rectificaziun, davart la revisiun sco
+er davart l'execuziun.
+
+1) PCG 2006/2007, 205
+2) DG 110.100
+3) pagina 457
+
+1-7-2009
+
 1
 
-Autoritads chantunalas
+370.100
 
-1 Questa lescha vala per la procedura en fatgs administrativs e constituziunals davant autoritads administrativas e
+Cumond
+d'acceleraziun
 
-giudizialas chantunalas.
-2 Disposiziuns spezialas en auters relaschs restan resalvadas.
-3 Persunas privatas han il medem status sco in'autoritad administrativa, uschenavant ch'ellas decidan ademplind las
+Cumpetenza
 
-incumbensas publicas che vegnan delegadas ad ellas dal chantun.
-Art.
+Ordinaziuns proceduralas e mesiras preventivas
+
+Unir e separar
+proceduras
 
 2
 
-Autoritads cirquitalas e communalas
+Lescha davart la giurisdicziun administrativa (LGA)
 
-Per la procedura administrativa davant autoritads cirquitalas e communalas vegnan applitgads ils princips generals da
-procedura sco er las disposiziuns davart l'interpretaziun, davart la rectificaziun, davart la revisiun sco er davart
-l'execuziun.
 II.
 
 Princips generals da procedura
@@ -51,398 +78,346 @@ A.
 
 Direcziun da la procedura
 
-Art.
-
+Art. 3
+Las autoritads tractan en moda speditiva las proceduras ch'èn vegnidas introducidas tar ellas e procuran senza retardar che quellas vegnian liquidadas.
+Art. 4
+1
+La lescha fixescha la cumpetenza da las autoritads. Cunvegnas divergentas da las partidas n'èn betg valaivlas.
+2
+Las autoritads examineschan d'uffizi lur cumpetenza.
 3
-
-Cumond d'acceleraziun
-
-Las autoritads tractan en moda speditiva las proceduras ch'èn vegnidas introducidas tar ellas e procuran senza retardar
-che quellas vegnian liquidadas.
-Art.
-
+Sch'ina autoritad snega sia cumpetenza, trametta ella la chaussa a l'autoritad ch'ella considerescha sco cumpetenta, e quai cun infurmar las partidas.
 4
+Sche pliras autoritads na pon betg sa cunvegnir davart lur cumpetenza,
+decida l'autoritad superiura communabla. Sch'ina tala manca, decida l'autoritad da conflicts.
+Art. 5
+Per la durada da la procedura relascha l'autoritad – d'uffizi u sin dumonda – las ordinaziuns proceduralas e las mesiras preventivas necessarias per
+proteger ils dretgs ed ils interess dispitaivels da las persunas participadas.
+2
+En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar
+il parsura ubain tar ina commembra u tar in commember ch'ella u ch'el ha
+designà.
+1
 
-Cumpetenza
-
-1 La lescha fixescha la cumpetenza da las autoritads. Cunvegnas divergentas da las partidas n'èn betg valaivlas.
-2 Las autoritads examineschan d'uffizi lur cumpetenza.
-3 Sch'ina autoritad snega sia cumpetenza, trametta ella la chaussa a l'autoritad ch'ella considerescha sco cumpetenta, e
-
-quai cun infurmar las partidas.
-4 Sche pliras autoritads na pon betg sa cunvegnir davart lur cumpetenza, decida l'autoritad superiura communabla.
-
-Sch'ina tala manca, decida l'autoritad da conflicts.
-Art.
-
-5
-
-Ordinaziuns proceduralas e mesiras preventivas
-
-1 Per la durada da la procedura relascha l'autoritad – d'uffizi u sin dumonda – las ordinaziuns proceduralas e las mesiras
-
-preventivas necessarias per proteger ils dretgs ed ils interess dispitaivels da las persunas participadas.
-2 En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar il parsura ubain tar ina commembra u tar in
-
-commember ch'ella u ch'el ha designà.
-Art.
-
-6
-
-Unir e separar proceduras
-
+Art. 6
 En l'interess d'ina liquidaziun cunvegnenta po l'autoritad – tras ina disposiziun procedurala:
-a)
+a) unir las proceduras en cas che inoltraziuns davart il medem object èn
+vegnidas fatgas separadamain;
+b) separar la procedura en cas d'inoltraziuns ch'èn vegnidas fatgas communablamain da differentas partidas u en cas d'inoltraziuns davart
+differents objects.
 
-unir las proceduras en cas che inoltraziuns davart il medem object èn vegnidas fatgas separadamain;
+1-7-2009
 
-b)
-
-separar la procedura en cas d'inoltraziuns ch'èn vegnidas fatgas communablamain da differentas partidas u en cas
-d'inoltraziuns davart differents objects.
+Lescha davart la giurisdicziun administrativa (LGA)
 
 B.
 
+370.100
+
 Termins
 
-Art.
+Art. 7
+1
+Termins che vegnan iniziads tras ina communicaziun, tras ina publica- Calculaziun
+ziun uffiziala u tras l'entrada d'in eveniment, cumenzan il di suenter.
+2
+Sche l'ultim di dal termin è ina sonda, ina dumengia u in firà uffizial,
+scada il termin l'emprim lavurdi suandant.
+3
+Indicaziuns faussas davart il termin en ina decisiun na dastgan avair nagins dischavantatgs per la partida pertutgada.
+Art. 8
+1
+Inoltraziuns ston vegnir surdadas il pli tard l'ultim di dal termin ad in uf- Observaziun
+fizi da posta svizzer, ad ina represchentanza diplomatica u consulara svizra u entaifer las uras da biro a l'autoritad cumpetenta.
+2
+Il termin vala er sco observà, sch'ina inoltraziun è vegnida fatga a temp
+tar in'autoritad betg cumpetenta.
+3
+In pajament a l'autoritad è succedì a temp, sche:
+a) l'import è vegnì surdà ad in uffizi da posta svizzer entaifer il termin; u
+b) l'incumbensa da pajament è vegnida surdada entaifer il termin a la
+banca u ad in uffizi da posta svizzer per metter a quint immediatamain ad in conto en Svizra e l'import è vegnì bunifitgà a l'autoritad
+entaifer il termin da banca usità.
+Art. 9
+1
+Termins per meds legals sco er termins che vegnan designads en la le- Prolungaziun
+scha u tar la fixaziun expressivamain sco peremtorics, na pon betg vegnir
+prolungads.
+2
+Auters termins pon per regla vegnir prolungads ina giada, sche motivs
+suffizients èn avant maun. La dumonda sto vegnir fatga avant la scadenza
+dal termin.
+Art. 10
+1
+Termins negligids pon vegnir restabilids mo, sche la partida po cumpro- Restabiliment
+var ch'i na saja betg stà pussaivel per ella u per sia represchentanta u per
+ses represchentant d'observar il termin pervia d'in impediment, dal qual
+els n'èn betg la culpa.
+2
+La dumonda da restabiliment sto vegnir inoltrada entaifer 10 dis suenter
+la scadenza da l'impediment.
 
-7
+1-7-2009
 
-Calculaziun
+3
 
-1 Termins che vegnan iniziads tras ina communicaziun, tras ina publicaziun uffiziala u tras l'entrada d'in eveniment,
+370.100
 
-cumenzan il di suenter.
-2 Sche l'ultim di dal termin è ina sonda, ina dumengia u in firà uffizial, scada il termin l'emprim lavurdi suandant.
-3 Indicaziuns faussas davart il termin en ina decisiun na dastgan avair nagins dischavantatgs per la partida pertutgada.
-
-Art.
-
-8
-
-Observaziun
-
-1 Inoltraziuns ston vegnir surdadas il pli tard l'ultim di dal termin ad in uffizi da posta svizzer, ad ina represchentanza
-
-diplomatica u consulara svizra u entaifer las uras da biro a l'autoritad cumpetenta.
-2 Il termin vala er sco observà, sch'ina inoltraziun è vegnida fatga a temp tar in'autoritad betg cumpetenta.
-3 In pajament a l'autoritad è succedì a temp, sche:
-
-a)
-
-l'import è vegnì surdà ad in uffizi da posta svizzer entaifer il termin; u
-
-b)
-
-l'incumbensa da pajament è vegnida surdada entaifer il termin a la banca u ad in uffizi da posta svizzer per metter a
-quint immediatamain ad in conto en Svizra e l'import è vegnì bunifitgà a l'autoritad entaifer il termin da banca
-usità.
-
-Art.
-
-9
-
-Prolungaziun
-
-1 Termins per meds legals sco er termins che vegnan designads en la lescha u tar la fixaziun expressivamain sco
-
-peremtorics, na pon betg vegnir prolungads.
-2 Auters termins pon per regla vegnir prolungads ina giada, sche motivs suffizients èn avant maun. La dumonda sto
-
-vegnir fatga avant la scadenza dal termin.
-Art.
-
-10
-
-Restabiliment
-
-1 Termins negligids pon vegnir restabilids mo, sche la partida po cumprovar ch'i na saja betg stà pussaivel per ella u per
-
-sia represchentanta u per ses represchentant d'observar il termin pervia d'in impediment, dal qual els n'èn betg la culpa.
-2 La dumonda da restabiliment sto vegnir inoltrada entaifer 10 dis suenter la scadenza da l'impediment.
+Lescha davart la giurisdicziun administrativa (LGA)
 
 2.
-
-ERUIR ILS FATGS
-
-Art.
-
-11
-
 Princip d'inquisiziun ed obligaziun da cooperar
 
-1 Ils fatgs ston vegnir eruids d'uffizi.
-2 Las persunas ch'èn participadas a la procedura èn obligadas da cooperar a la constataziun dals fatgs.
-3 L'autoritad retschertga las cumprovas necessarias; en quest connex n'è ella betg liada vi da pretensiuns per eruir ils
+Meds da
+cumprova
 
-fatgs.
-Art.
-
-12
-
-Meds da cumprova
-
-1 Sco meds da cumprova servan a l'autoritad – ultra da las enconuschientschas da sias commembras e da ses
-
-commembers – spezialmain:
-a)
-
-actas uffizialas;
-
-b)
-
-documents;
-
-c)
-
-rapports uffizials;
-
-d)
-
-interrogaziuns e communicaziuns da persunas participadas e d'infurmaturas e d'infurmaturs;
-
-e)
-
-inspecziuns al lieu;
-
-f)
-
-expertisas.
-
-2 Sche quests meds da cumprova na bastan betg per sclerir ils fatgs, pon las autoritads interrogar d'uffizi u sin proposta
-
-perditgas. Questa prescripziun na vala betg per autoritads communalas.
-3 Las prescripziuns da la procedura civila davart la cumprova da perditgas e davart il dretg da refusa vegnan applitgadas
-
-confurm al senn.
-Art.
-
-13
-
-Obligaziun d'ediziun ed obligaziun da dar infurmaziuns
-
-1 Autoritads e persunas privatas èn obligadas d'edir documents ed actas sco er da dar infurmaziuns.
-2 Las autoritads n'èn betg obligadas d'edir e da dar infurmaziuns, sche interess publics impurtants u sche interess privats
-
-degns da vegnir protegids vegnissan periclitads tras quai.
-3 Persunas privatas n'èn betg obligadas d'edir e da dar infurmaziuns, sch'ellas han – tenor las prescripziuns da la
-
-procedura civila – in dretg da refusar da dar perditga.
-4 Las prescripziuns da la procedura civila davart la cumprova tras documents e davart il dretg da refusa vegnan
-
-applitgadas confurm al senn.
-Art.
-
-14
+Obligaziun
+d'ediziun ed
+obligaziun da dar
+infurmaziuns
 
 Secretezza
 
-Sch'i vegnan periclitads – cun retschertgar meds da cumprova – interess publics impurtants u interess privats ch'èn
-degns da vegnir protegids, ordinescha l'autoritad las mesiras da protecziun necessarias.
+4
+
+ERUIR ILS FATGS
+
+Art. 11
+1
+Ils fatgs ston vegnir eruids d'uffizi.
+2
+Las persunas ch'èn participadas a la procedura èn obligadas da cooperar
+a la constataziun dals fatgs.
+3
+L'autoritad retschertga las cumprovas necessarias; en quest connex n'è
+ella betg liada vi da pretensiuns per eruir ils fatgs.
+Art. 12
+Sco meds da cumprova servan a l'autoritad – ultra da las enconuschientschas da sias commembras e da ses commembers – spezialmain:
+a) actas uffizialas;
+b) documents;
+c) rapports uffizials;
+d) interrogaziuns e communicaziuns da persunas participadas e d'infurmaturas e d'infurmaturs;
+e) inspecziuns al lieu;
+f) expertisas.
+2
+Sche quests meds da cumprova na bastan betg per sclerir ils fatgs, pon
+las autoritads interrogar d'uffizi u sin proposta perditgas. Questa prescripziun na vala betg per autoritads communalas.
+3
+Las prescripziuns da la procedura civila davart la cumprova da perditgas
+e davart il dretg da refusa vegnan applitgadas confurm al senn.
+1
+
+Art. 13
+1
+Autoritads e persunas privatas èn obligadas d'edir documents ed actas
+sco er da dar infurmaziuns.
+2
+Las autoritads n'èn betg obligadas d'edir e da dar infurmaziuns, sche
+interess publics impurtants u sche interess privats degns da vegnir
+protegids vegnissan periclitads tras quai.
+3
+Persunas privatas n'èn betg obligadas d'edir e da dar infurmaziuns,
+sch'ellas han – tenor las prescripziuns da la procedura civila – in dretg da
+refusar da dar perditga.
+4
+Las prescripziuns da la procedura civila davart la cumprova tras documents e davart il dretg da refusa vegnan applitgadas confurm al senn.
+Art. 14
+Sch'i vegnan periclitads – cun retschertgar meds da cumprova – interess
+publics impurtants u interess privats ch'èn degns da vegnir protegids, ordinescha l'autoritad las mesiras da protecziun necessarias.
+
+1-7-2009
+
+Lescha davart la giurisdicziun administrativa (LGA)
 
 3.
-Art.
+
+370.100
 
 DRETGS ED OBLIGAZIUNS DA LAS PERSUNAS PARTICIPADAS
-15
 
-Represchentanza
+Art. 15
+1
+En la procedura davant autoritads administrativas pon las persunas parti- Represchentanza
+cipadas sa laschar represchentar tras ina persuna ch'è abla d'agir.
+2
+Sin dumonda da l'autoritad sto la represchentanta u il represchentant sa
+legitimar davart sia autorisaziun da represchentanza cun in plainpudair en
+scrit.
+3
+En la procedura davant autoritads giudizialas sa drizza la represchentanza tenor las disposiziuns da la lescha chantunala davart las advocatas ed
+ils advocats.
+Art. 16
+1
+A las persunas pertutgadas d'ina decisiun sto l'autoritad dar la pussaivla- Attenziun
+giuridica
+dad da prender posiziun en scrit u a bucca.
+2
+Ella po spezialmain desister da quai, sch'igl è necessari d'agir immediatamain.
+Art. 17
+1
+Las persunas ch'èn participadas a la procedura han il dretg da prender in- Invista da las
+actas
+vista da las actas.
+2
+L'invista po vegnir refusada per proteger interess publics impurtants u
+interess privats degns da vegnir protegids. Ina tala refusa sto vegnir motivada.
+3
+Sch'i vegn – per il dischavantatg d'ina partida – sa basà sin actas, da las
+qualas ella na po betg prender invista, la sto il cuntegn engrevgiant vegnir
+communitgà e la sto vegnir dada la pussaivladad da prender posiziun e da
+far propostas da cumprova.
+Art. 18
+1
+Las persunas ch'èn participadas a la procedura sco er lur Disciplina durant
+represchentantas e lur represchentants ston sa cumportar da buna maniera la procedura
+envers las autoritads ed in envers l'auter e ston evitar mintga tendenza
+intenziunala da sa dispitar e mintga entardament.
+2
+Sche la procedura vegn introducida u manada da levsenn sco er sch'il
+bun cumportament envers las autoritads u envers las persunas cunparticipadas vegn violà grevamain, chastia l'autoritad che decida sezza en chaussa, e quai cun ina reprimanda u cun ina multa disciplinara fin a 1 000
+francs.
 
-1 En la procedura davant autoritads administrativas pon las persunas participadas sa laschar represchentar tras ina
+1-7-2009
 
-persuna ch'è abla d'agir.
-2 Sin dumonda da l'autoritad sto la represchentanta u il represchentant sa legitimar davart sia autorisaziun da
+5
 
-represchentanza cun in plainpudair en scrit.
-3 En la procedura davant autoritads giudizialas sa drizza la represchentanza tenor las disposiziuns da la lescha
+370.100
 
-chantunala davart las advocatas ed ils advocats.
-Art.
-
-16
-
-Attenziun giuridica
-
-1 A las persunas pertutgadas d'ina decisiun sto l'autoritad dar la pussaivladad da prender posiziun en scrit u a bucca.
-2 Ella po spezialmain desister da quai, sch'igl è necessari d'agir immediatamain.
-
-Art.
-
-17
-
-Invista da las actas
-
-1 Las persunas ch'èn participadas a la procedura han il dretg da prender invista da las actas.
-2 L'invista po vegnir refusada per proteger interess publics impurtants u interess privats degns da vegnir protegids. Ina
-
-tala refusa sto vegnir motivada.
-3 Sch'i vegn – per il dischavantatg d'ina partida – sa basà sin actas, da las qualas ella na po betg prender invista, la sto il
-
-cuntegn engrevgiant vegnir communitgà e la sto vegnir dada la pussaivladad da prender posiziun e da far propostas da
-cumprova.
-Art.
-
-18
-
-Disciplina durant la procedura
-
-1 Las persunas ch'èn participadas a la procedura sco er lur represchentantas e lur represchentants ston sa cumportar da
-
-buna maniera envers las autoritads ed in envers l'auter e ston evitar mintga tendenza intenziunala da sa dispitar e
-mintga entardament.
-2 Sche la procedura vegn introducida u manada da levsenn sco er sch'il bun cumportament envers las autoritads u
-
-envers las persunas cunparticipadas vegn violà grevamain, chastia l'autoritad che decida sezza en chaussa, e quai cun
-ina reprimanda u cun ina multa disciplinara fin a 1 000 francs.
+Lescha davart la giurisdicziun administrativa (LGA)
 
 4.
-Art.
-
-LIQUIDAZIUN
-19
-
 Enclegientscha
-
-Per liquidar cumplettamain u parzialmain la procedura pon las partidas far in'enclegientscha, uschenavant ch'ellas
-disponan da l'object da dispita u d'ina libertad da decider.
-Art.
-
-20
 
 Stritgada
 
-1 Sche l'interess giuridicamain relevant per relaschar ina decisiun en chaussa scada en il decurs da la procedura,
+Valitaziun da las
+cumprovas
 
-spezialmain pervia da la retratga da las dumondas, pervia da la revocaziun da la decisiun contestada u pervia d'ina
-enclegientscha, stritga l'autoritad la procedura sco liquidada.
-2 En la disposiziun da stritgada decida l'autoritad davart l'adossament dals custs uffizials ed extrauffizials, sche las
+Cuntegn da la
+decisiun
 
-partidas na sa cunvegnan betg en quest reguard.
-3 La retratga, la renconuschientscha e l'enclegientscha vegnan integradas en la disposiziun da stritgada e survegnan
+Communicaziun
+da la decisiun
 
-uschia l'effect d'ina decisiun legalmain valaivla.
-Art.
+6
 
-21
+LIQUIDAZIUN
 
-Valitaziun da las cumprovas
-
+Art. 19
+Per liquidar cumplettamain u parzialmain la procedura pon las partidas far
+in'enclegientscha, uschenavant ch'ellas disponan da l'object da dispita u
+d'ina libertad da decider.
+Art. 20
+1
+Sche l'interess giuridicamain relevant per relaschar ina decisiun en
+chaussa scada en il decurs da la procedura, spezialmain pervia da la retratga da las dumondas, pervia da la revocaziun da la decisiun contestada
+u pervia d'ina enclegientscha, stritga l'autoritad la procedura sco liquidada.
+2
+En la disposiziun da stritgada decida l'autoritad davart l'adossament dals
+custs uffizials ed extrauffizials, sche las partidas na sa cunvegnan betg en
+quest reguard.
+3
+La retratga, la renconuschientscha e l'enclegientscha vegnan integradas
+en la disposiziun da stritgada e survegnan uschia l'effect d'ina decisiun legalmain valaivla.
+Art. 21
 L'autoritad è libra en quai che concerna la valitaziun da las cumprovas.
-Art.
+Art. 22
+1
+Decisiuns ston vegnir motivadas e ston cuntegnair in dispositiv cun la
+sentenzia, cun la regulaziun dals custs sco er cun l'indicaziun davart la
+pussaivladad e davart il termin da far recurs en moda ordinaria.
+2
+Sche l'indicaziun dals meds legals n'ha betg gì lieu, èsi admissibel da recurrer entaifer 2 mais dapi la communicaziun da la decisiun.
+Art. 23
+Decisiuns ston vegnir communitgadas en scrit a las partidas ed – uschenavant che quai è prescrit tras la lescha – a terzas persunas.
+2
+Partidas che sa preschentan communablamain pon vegnir obligadas da
+l'autoritad da designar in'adressa da consegna communabla.
+3
+Sch'ina partida n'abita betg en Svizra, po l'autoritad l'obligar da designar
+ina persuna che ha il dretg da retschaiver la consegna en Svizra.
+4
+Ina decisiun po vegnir communitgada tras ina publicaziun uffiziala, sche:
+a) ella na po betg vegnir consegnada;
+b) ella sa drizza ad in circul da persunas indefinì;
+c) ina partida na suonda betg l'intimaziun tenor ils alineas 2 u 3;
+d) quai è previs tras la lescha.
+1
 
-22
+1-7-2009
 
-Cuntegn da la decisiun
+Lescha davart la giurisdicziun administrativa (LGA)
 
-1 Decisiuns ston vegnir motivadas e ston cuntegnair in dispositiv cun la sentenzia, cun la regulaziun dals custs sco er
+370.100
 
-cun l'indicaziun davart la pussaivladad e davart il termin da far recurs en moda ordinaria.
-2 Sche l'indicaziun dals meds legals n'ha betg gì lieu, èsi admissibel da recurrer entaifer 2 mais dapi la communicaziun
-
-da la decisiun.
-Art.
-
-23
-
-Communicaziun da la decisiun
-
-1 Decisiuns ston vegnir communitgadas en scrit a las partidas ed – uschenavant che quai è prescrit tras la lescha – a
-
-terzas persunas.
-2 Partidas che sa preschentan communablamain pon vegnir obligadas da l'autoritad da designar in'adressa da consegna
-
-communabla.
-3 Sch'ina partida n'abita betg en Svizra, po l'autoritad l'obligar da designar ina persuna che ha il dretg da retschaiver la
-
-consegna en Svizra.
-4 Ina decisiun po vegnir communitgada tras ina publicaziun uffiziala, sche:
-
-a)
-
-ella na po betg vegnir consegnada;
-
-b)
-
-ella sa drizza ad in circul da persunas indefinì;
-
-c)
-
-ina partida na suonda betg l'intimaziun tenor ils alineas 2 u 3;
-
-d)
-
-quai è previs tras la lescha.
-
-Art.
-
-24
-
-Reponderaziun
-
-1 Ina partida po dumandar l'autoritad administrativa da reponderar ina disposiziun.
-2 L'autoritad administrativa è mo obligada da reponderar sia decisiun, sch'ils motivs per ina revocaziun vegnan fatgs
-
-valair vardaivlamain.
-3 Dumondas da reponderaziun n'impedeschan betg il curs dals termins.
-
-Art.
-
-25
-
-Revocaziun
-
-1 D'uffizi u sin dumonda po l'autoritad administrativa midar u abolir ina decisiun legalmain valaivla, sche:
-
-a)
-
-la situaziun dals fatgs u dal dretg è sa midada en cumparegliaziun cun la basa da decisiun oriunda; e
-
-b)
-
-interess publics u privats predominants na s'opponan betg a la revocaziun.
-
-2 Tgi che ha prendì da buna fai mesiras, sa fidond d'ina decisiun, e che subescha senza culpa in donn tras la revocaziun,
-
-ha il dretg d'ina indemnisaziun.
-3 Regulaziuns da revocaziun da la legislaziun speziala e la revisiun restan resalvadas.
+Art. 24
+1
+Ina partida po dumandar l'autoritad administrativa da reponderar ina di- Reponderaziun
+sposiziun.
+2
+L'autoritad administrativa è mo obligada da reponderar sia decisiun,
+sch'ils motivs per ina revocaziun vegnan fatgs valair vardaivlamain.
+3
+Dumondas da reponderaziun n'impedeschan betg il curs dals termins.
+Art. 25
+1
+D'uffizi u sin dumonda po l'autoritad administrativa midar u abolir ina Revocaziun
+decisiun legalmain valaivla, sche:
+a) la situaziun dals fatgs u dal dretg è sa midada en cumparegliaziun cun
+la basa da decisiun oriunda; e
+b) interess publics u privats predominants na s'opponan betg a la revocaziun.
+2
+Tgi che ha prendì da buna fai mesiras, sa fidond d'ina decisiun, e che subescha senza culpa in donn tras la revocaziun, ha il dretg d'ina indemnisaziun.
+3
+Regulaziuns da revocaziun da la legislaziun speziala e la revisiun restan
+resalvadas.
 
 III.
 
 Procedura davant autoritads administrativas chantunalas
 
 1.
-Art.
 
 PROCEDURA D'EMPRIMA INSTANZA
-26
 
+Art. 26
+1
 Decisiun
+L'autoritad administrativa cumpetenta relascha ina decisiun:
+a) d'uffizi, sche quai è prescrit tras la lescha u sche quai è cunvegnent
+per reglar ina relaziun giuridica;
+b) sin dumonda d'ina partida, sche quella ha in interess degn da vegnir
+protegì vi da la decisiun.
+2
+Sch'i vegn pretendida ina decisiun e sche l'autoritad è da l'avis che las
+premissas per ina tala na sajan betg avant maun, relascha ella ina decisiun
+da betg entrar en chaussa. La decisiun da betg entrar en chaussa è contestabla sco ina disposiziun.
+Art. 27
+1
+La protesta oblighescha l'autoritad administrativa d'examinar cumplessi- Protesta
+vamain sia decisiun contestada e da decider anc ina giada en chaussa.
+2
+La protesta è admissibla en quels cas ch'èn previs dal dretg federal e
+chantunal.
 
-1 L'autoritad administrativa cumpetenta relascha ina decisiun:
+1-7-2009
 
-a)
+7
 
-d'uffizi, sche quai è prescrit tras la lescha u sche quai è cunvegnent per reglar ina relaziun giuridica;
+370.100
 
-b)
+Admissibladad
 
-sin dumonda d'ina partida, sche quella ha in interess degn da vegnir protegì vi da la decisiun.
+Contestaziun da
+decisiuns intermediaras
 
-2 Sch'i vegn pretendida ina decisiun e sche l'autoritad è da l'avis che las premissas per ina tala na sajan betg avant
+Legitimaziun
 
-maun, relascha ella ina decisiun da betg entrar en chaussa. La decisiun da betg entrar en chaussa è contestabla sco ina
-disposiziun.
-Art.
+Motivs da recurs
 
-27
+8
 
-Protesta
-
-1 La protesta oblighescha l'autoritad administrativa d'examinar cumplessivamain sia decisiun contestada e da decider
-
-anc ina giada en chaussa.
-2 La protesta è admissibla en quels cas ch'èn previs dal dretg federal e chantunal.
+Lescha davart la giurisdicziun administrativa (LGA)
 
 2.
 
@@ -452,146 +427,131 @@ A.
 
 Premissas
 
-Art.
+Art. 28
+1
+Cunter decisiuns d'in post da servetsch u d'instituts dependents da dretg
+public chantunal po vegnir fatg recurs administrativ tar il departament superiur.
+2
+Il recurs administrativ è exclus, sch'i dat – tenor la lescha – la pussaivladad da far protesta u da far directamain recurs tar la dretgira administrativa.
+3
+Cunter decisiuns dals departaments e da la chanzlia chantunala po vegnir
+fatg recurs administrativ tar la regenza, sche la lescha prevesa expressivamain quai.
+4
+Sco decisiuns valan er la snegaziun da dretg e la retardada da dretg sco
+er acts reals che intervegnan en dretgs ed en obligaziuns da persunas.
+Art. 29
+Ordinaziuns proceduralas e mesiras preventivas sco er autras decisiuns
+intermediaras èn mo contestablas, sch'ellas:
+a) han in dischavantatg per la partida pertutgada, il qual na sa lascha
+previsiblamain betg pli eliminar pli tard; u
+b) vegnan relaschadas expressivamain sco contestablas en moda independenta, en cas che la procedura sa lascha eventualmain simplifitgar
+tras quai.
+2
+En la procedura davant autoritads colleghialas pon ordinaziuns proceduralas e mesiras preventivas – cun resalva da l'alinea 1 – vegnir contestadas
+tar quellas.
+1
 
-28
+Art. 30
+La legitimaziun da far recurs ha quella persuna ch'è pertutgada da la decisiun contestada e che fa valair in interess degn da vegnir protegì per abolir
+u per midar la decisiun u ch'è autorisada da far recurs tras ina prescripziun
+speziala.
+Art. 31
+1
+Cun il recurs pon vegnir fatgas valair:
+a) mancanzas da la procedura;
+b) mancanzas da la decisiun contestada, spezialmain l'applicaziun incorrecta dal dretg e la constataziun incorrecta dals fatgs sco er il diever
+inadmissibel dal liber appreziar.
 
-Admissibladad
+1-7-2009
 
-1 Cunter decisiuns d'in post da servetsch u d'instituts dependents da dretg public chantunal po vegnir fatg recurs
+Lescha davart la giurisdicziun administrativa (LGA)
 
-administrativ tar il departament superiur.
-2 Il recurs administrativ è exclus, sch'i dat – tenor la lescha – la pussaivladad da far protesta u da far directamain recurs
+370.100
 
-tar la dretgira administrativa.
-3 Cunter decisiuns dals departaments e da la chanzlia chantunala po vegnir fatg recurs administrativ tar la regenza, sche
+Novas pretensiuns da fatgs e novas propostas da cumprova èn admissiblas.
+2
 
-la lescha prevesa expressivamain quai.
-4 Sco decisiuns valan er la snegaziun da dretg e la retardada da dretg sco er acts reals che intervegnan en dretgs ed en
-
-obligaziuns da persunas.
-Art.
-
-29
-
-Contestaziun da decisiuns intermediaras
-
-1 Ordinaziuns proceduralas e mesiras preventivas sco er autras decisiuns intermediaras èn mo contestablas, sch'ellas:
-
-a)
-
-han in dischavantatg per la partida pertutgada, il qual na sa lascha previsiblamain betg pli eliminar pli tard; u
-
-b)
-
-vegnan relaschadas expressivamain sco contestablas en moda independenta, en cas che la procedura sa lascha
-eventualmain simplifitgar tras quai.
-
-2 En la procedura davant autoritads colleghialas pon ordinaziuns proceduralas e mesiras preventivas – cun resalva da
-
-l'alinea 1 – vegnir contestadas tar quellas.
-Art.
-
-30
-
-Legitimaziun
-
-La legitimaziun da far recurs ha quella persuna ch'è pertutgada da la decisiun contestada e che fa valair in interess degn
-da vegnir protegì per abolir u per midar la decisiun u ch'è autorisada da far recurs tras ina prescripziun speziala.
-Art.
-
-31
-
-Motivs da recurs
-
-1 Cun il recurs pon vegnir fatgas valair:
-
-a)
-
-mancanzas da la procedura;
-
-b)
-
-mancanzas da la decisiun contestada, spezialmain l'applicaziun incorrecta dal dretg e la constataziun incorrecta
-dals fatgs sco er il diever inadmissibel dal liber appreziar.
-
-2 Novas pretensiuns da fatgs e novas propostas da cumprova èn admissiblas.
-
-Art.
-
-32
-
-Termin
-
-1 Il recurs sto vegnir inoltrà en scrit a l'instanza da recurs entaifer 30 dis dapi la communicaziun da la decisiun
-
-contestada.
-2 Il termin per contestar ordinaziuns proceduralas e mesiras preventivas importa 10 dis.
+Art. 32
+1
+Il recurs sto vegnir inoltrà en scrit a l'instanza da recurs entaifer 30 dis Termin
+dapi la communicaziun da la decisiun contestada.
+2
+Il termin per contestar ordinaziuns proceduralas e mesiras preventivas
+importa 10 dis.
 
 B.
-Art.
 
 Procedura
-33
 
-Scrittiras giuridicas
-
-1 Scrittiras giuridicas ston vegnir redigidas en ina lingua uffiziala e ston cuntegnair ina proposta ed ina motivaziun.
-2 Ellas ston vegnir suttascrittas ed inoltradas en dus exemplars cun agiuntar ils meds da cumprova disponibels e la
-
-decisiun contestada.
-3 Sch'ina inoltraziun na satisfa betg a las pretensiuns legalas u sch'ella è redigida en ina furma incunvegnenta, sch'ella
-
-n'è betg legibla u sch'ella è senza basegn memia voluminusa, vegn fixà in termin adequat per rectifitgar la mancanza, e
-quai cun smanatschar ch'i na vegnia uschiglio betg entrà en l'inoltraziun.
-Art.
-
-34
-
+Art. 33
+1
+Scrittiras giuridicas ston vegnir redigidas en ina lingua uffiziala e ston Scrittiras
+giuridicas
+cuntegnair ina proposta ed ina motivaziun.
+2
+Ellas ston vegnir suttascrittas ed inoltradas en dus exemplars cun agiuntar ils meds da cumprova disponibels e la decisiun contestada.
+3
+Sch'ina inoltraziun na satisfa betg a las pretensiuns legalas u sch'ella è
+redigida en ina furma incunvegnenta, sch'ella n'è betg legibla u sch'ella è
+senza basegn memia voluminusa, vegn fixà in termin adequat per rectifitgar la mancanza, e quai cun smanatschar ch'i na vegnia uschiglio betg entrà en l'inoltraziun.
+Art. 34
 Effect suspensiv
+Il recurs n'ha betg in effect suspensiv.
+2
+Sin dumonda u d'uffizi po l'autoritad dar in effect suspensiv al recurs en
+il cas singul.
+3
+En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar
+il parsura ubain tar ina commembra u tar in commember ch'ella u ch'el ha
+designà.
+1
 
-1 Il recurs n'ha betg in effect suspensiv.
-2 Sin dumonda u d'uffizi po l'autoritad dar in effect suspensiv al recurs en il cas singul.
-3 En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar il parsura ubain tar ina commembra u tar in
+Art. 35
+1
+Autoritads sco er emploiadas ed emploiads ch'eran participads vi da la Instrucziun
+reussida da la decisiun contestada na dastgan betg cooperar tar l'instrucziun dal recurs.
+2
+Recurs tar la regenza vegnan instruids d'in departament. D'uffizi u sin
+dumonda prenda quest departament las decisiuns preventivas e proceduralas necessarias.
+Art. 36
+1
+Il recurs vegn tramess a l'instanza precedenta ed ad eventualas ulteriuras Correspundenza
+persunas pertutgadas cun fixar in termin adequat per dar resposta en scrit.
 
-commember ch'ella u ch'el ha designà.
-Art.
+1-7-2009
 
-35
+9
 
-Instrucziun
+370.100
 
-1 Autoritads sco er emploiadas ed emploiads ch'eran participads vi da la reussida da la decisiun contestada na dastgan
+Lescha davart la giurisdicziun administrativa (LGA)
+I po vegnir desistì d'ina correspundenza, sch'il recurs è evidentamain inadmissibel u nunmotivà.
+3
+En cas da basegn po vegnir ordinada in'ulteriura correspundenza.
+2
 
-betg cooperar tar l'instrucziun dal recurs.
-2 Recurs tar la regenza vegnan instruids d'in departament. D'uffizi u sin dumonda prenda quest departament las
+Decisiun da
+recurs
 
-decisiuns preventivas e proceduralas necessarias.
-Art.
+Scrittiras
+giuridicas
 
-36
+Vacanzas da
+dretgira
 
-Correspundenza
+10
 
-1 Il recurs vegn tramess a l'instanza precedenta ed ad eventualas ulteriuras persunas pertutgadas cun fixar in termin
+Art. 37
+1
+Sche l'instanza da recurs entra en la chaussa, decida ella sezza davart la
+chaussa u returna quella cun ordinaziuns liantas a l'instanza precedenta
+per prender ina nova decisiun.
+2
+L'instanza da recurs po midar la decisiun contestada a favur u a disfavur
+da la partida recurrenta. Sch'ella ha l'intenziun da decider a disfavur da la
+partida recurrenta, sto ella l'emprim dar la pussaivladad a las partidas da
+prender posiziun sco er da retrair il recurs.
 
-adequat per dar resposta en scrit.
-2 I po vegnir desistì d'ina correspundenza, sch'il recurs è evidentamain inadmissibel u nunmotivà.
-3 En cas da basegn po vegnir ordinada in'ulteriura correspundenza.
-
-Art.
-
-37
-
-Decisiun da recurs
-
-1 Sche l'instanza da recurs entra en la chaussa, decida ella sezza davart la chaussa u returna quella cun ordinaziuns
-
-liantas a l'instanza precedenta per prender ina nova decisiun.
-2 L'instanza da recurs po midar la decisiun contestada a favur u a disfavur da la partida recurrenta. Sch'ella ha l'intenziun
-
-da decider a disfavur da la partida recurrenta, sto ella l'emprim dar la pussaivladad a las partidas da prender posiziun
-sco er da retrair il recurs.
 IV.
 
 Procedura davant la dretgira administrativa
@@ -604,167 +564,139 @@ A.
 
 Prescripziuns formalas e direcziun da la procedura
 
-Art.
+Art. 38
+1
+Scrittiras giuridicas ston vegnir redigidas en ina lingua uffiziala e ston
+cuntegnair la pretensiun da dretg, ils fatgs ed ina motivaziun.
+2
+Ellas ston vegnir suttascrittas ed inoltradas en dus exemplars cun agiuntar ils meds da cumprova disponibels e la decisiun contestada. Ulteriurs
+meds da cumprova ston vegnir designads exactamain.
+3
+Sch'ina inoltraziun na satisfa betg a las pretensiuns legalas u sch'ella è
+redigida en ina furma incunvegnenta, sch'ella n'è betg legibla u sch'ella è
+senza basegn memia voluminusa, vegn fixà in termin adequat per rectifitgar la mancanza, e quai cun smanatschar ch'i na vegnia uschiglio betg entrà en l'inoltraziun.
+Art. 39
+Ils termins legals ed ils termins fixads da las dretgiras èn suspendids:
+a) dal 7avel di avant Pasca fin e cun il 7avel di suenter Pasca;
+b) dals 15 da fanadur fin e cun ils 15 d'avust;
+c) dals 18 da december fin e cun ils 2 da schaner.
+2
+Exceptadas da quai èn proceduras:
+a) che vegnan decleradas sco urgentas tras ina disposiziun speziala da la
+derschadra u dal derschader d'instrucziun;
+b) per las qualas igl exista ina regulaziun legala divergenta.
+1
 
-38
+1-7-2009
 
-Scrittiras giuridicas
+Lescha davart la giurisdicziun administrativa (LGA)
 
-1 Scrittiras giuridicas ston vegnir redigidas en ina lingua uffiziala e ston cuntegnair la pretensiun da dretg, ils fatgs ed ina
+370.100
 
-motivaziun.
-2 Ellas ston vegnir suttascrittas ed inoltradas en dus exemplars cun agiuntar ils meds da cumprova disponibels e la
+Art. 40
+1
+D'uffizi u sin dumonda envida la derschadra u il derschader d'instrucziun Invitaziun
+terzas persunas da sa participar a la procedura, sche quellas vegnan pertutgadas tras la decisiun en lur interess degns da vegnir protegids.
+2
+Sch'ina persuna envidada sa participescha a la procedura, ha ella ils medems dretgs sco las partidas principalas. Ad ella pon er vegnir adossads
+tscherts custs.
+3
+Tras l'invitaziun daventa la decisiun er lianta per las persunas envidadas.
+Art. 41
+En mintga stadi da la procedura po la derschadra u il derschader d'instruc- Audienza da
+e da
+ziun far in'audienza da referentas e da referents, en la quala i vegn tscher- referentas
+referents
+tgà che las partidas sa cunvegnian cumplainamain u parzialmain davart la
+chaussa dispitaivla u davart l'ulteriura procedura.
+Art. 42
+Disposiziuns preventivas e proceduralas pon vegnir contestadas tar la dre- Recurs da process
+tgira administrativa entaifer 10 dis.
 
-decisiun contestada. Ulteriurs meds da cumprova ston vegnir designads exactamain.
-3 Sch'ina inoltraziun na satisfa betg a las pretensiuns legalas u sch'ella è redigida en ina furma incunvegnenta, sch'ella
-
-n'è betg legibla u sch'ella è senza basegn memia voluminusa, vegn fixà in termin adequat per rectifitgar la mancanza, e
-
-quai cun smanatschar ch'i na vegnia uschiglio betg entrà en l'inoltraziun.
-Art.
-
-39
-
-Vacanzas da dretgira
-
-1 Ils termins legals ed ils termins fixads da las dretgiras èn suspendids:
-
-a)
-
-dal 7avel di avant Pasca fin e cun il 7avel di suenter Pasca;
-
-b)
-
-dals 15 da fanadur fin e cun ils 15 d'avust;
-
-c)
-
-dals 18 da december fin e cun ils 2 da schaner.
-
-2 Exceptadas da quai èn proceduras:
-
-a)
-
-che vegnan decleradas sco urgentas tras ina disposiziun speziala da la derschadra u dal derschader d'instrucziun;
-
-b)
-
-per las qualas igl exista ina regulaziun legala divergenta.
-
-Art.
-
-40
-
-Invitaziun
-
-1 D'uffizi u sin dumonda envida la derschadra u il derschader d'instrucziun terzas persunas da sa participar a la
-
-procedura, sche quellas vegnan pertutgadas tras la decisiun en lur interess degns da vegnir protegids.
-2 Sch'ina persuna envidada sa participescha a la procedura, ha ella ils medems dretgs sco las partidas principalas. Ad
-
-ella pon er vegnir adossads tscherts custs.
-3 Tras l'invitaziun daventa la decisiun er lianta per las persunas envidadas.
-
-Art.
-
-41
-
-Audienza da referentas e da referents
-
-En mintga stadi da la procedura po la derschadra u il derschader d'instrucziun far in'audienza da referentas e da
-referents, en la quala i vegn tschertgà che las partidas sa cunvegnian cumplainamain u parzialmain davart la chaussa
-dispitaivla u davart l'ulteriura procedura.
-Art.
-
-42
-
-Recurs da process
-
-Disposiziuns preventivas e proceduralas pon vegnir contestadas tar la dretgira administrativa entaifer 10 dis.
 B.
-Art.
 
 Tractativa giudiziala e sentenzia
-43
 
-Occupaziun
+Art. 43
+1
+La grondezza dal collegi giuditgant sa drizza tenor la lescha davart l'or- Occupaziun
+ganisaziun giudiziala 1).
+2
+La dretgira administrativa decida en tschintg davart:
+a) recurs cunter decisiuns da la regenza u dal cussegl grond;
+b) recurs cunter relaschs legislativs.
+3
+Ella decida en cumpetenza da derschadra singula respectivamain da derschader singul, sche la valur en dispita na surpassa betg 5 000 francs e
+sch'i na ston betg vegnir giuditgadas dumondas giuridicas d'impurtanza
+fundamentala. L'alinea 2 resta resalvà.
+Art. 44
+La dretgira administrativa tira per regla sia sentenzia senza tractativa giu- Sentenzia
+diziala e sin basa da las actas.
+Art. 45
+1
+D'uffizi u sin dumonda po la parsura u il parsura ordinar ina tractativa Tractativa
+giudiziala
+giudiziala, a la quala las partidas e las persunas citadas prendan part.
 
-1 La grondezza dal collegi giuditgant sa drizza tenor la lescha davart l'organisaziun giudiziala 4 .
-2 La dretgira administrativa decida en tschintg davart:
+1) DG 173.000
 
-a)
+1-7-2009
 
-recurs cunter decisiuns da la regenza u dal cussegl grond;
+11
 
-b)
+370.100
 
-recurs cunter relaschs legislativs.
+Lescha davart la giurisdicziun administrativa (LGA)
+La citaziun a la tractativa giudiziala sto vegnir colliada cun il renviament
+ch'ins supponia – en cas d'absenza – ch'i vegnia desistì da preschentar a
+bucca l'atgna posiziun.
+3
+La parsura u il parsura po obligar las partidas, las perditgas u las expertas
+ed ils experts da cumparair persunalmain.
+2
 
-3 Ella decida en cumpetenza da derschadra singula respectivamain da derschader singul, sche la valur en dispita na
-
-surpassa betg 5 000 francs e sch'i na ston betg vegnir giuditgadas dumondas giuridicas d'impurtanza fundamentala.
-L'alinea 2 resta resalvà.
-Art.
-
-44
-
-Sentenzia
-
-La dretgira administrativa tira per regla sia sentenzia senza tractativa giudiziala e sin basa da las actas.
-Art.
-
-45
-
-Tractativa giudiziala
-
-1 D'uffizi u sin dumonda po la parsura u il parsura ordinar ina tractativa giudiziala, a la quala las partidas e las persunas
-
-citadas prendan part.
-2 La citaziun a la tractativa giudiziala sto vegnir colliada cun il renviament ch'ins supponia – en cas d'absenza – ch'i
-
-vegnia desistì da preschentar a bucca l'atgna posiziun.
-3 La parsura u il parsura po obligar las partidas, las perditgas u las expertas ed ils experts da cumparair persunalmain.
-
-Art.
-
-46
-
-Andament da la tractativa giudiziala
-
-1 La parsura u il parsura maina la tractativa giudiziala.
-
-2 A chaschun da la tractativa giudiziala vegn tractada la chaussa dispitaivla en reguard giuridic ed effectiv ensemen cun
-
-las persunas participadas. Mintga commembra e mintga commember dal collegi giuditgant po tschentar dumondas a las
-persunas participadas.
-Art.
-
-47
+Andament da la
+tractativa giudiziala
 
 Dumondas preliminaras e sentenzia parziala
 
-1 La dretgira administrativa è er cumpetenta da respunder las dumondas preliminaras ch'èn indispensablas per giuditgar
+Renunzia ad ina
+motivaziun da la
+sentenzia
 
-la chaussa principala.
-2 Ella po suspender la procedura, fin che l'instanza ch'è per ordinari cumpetenta ha decidì la dumonda preliminara.
-3 Sch'ina part da l'object da dispita è madir per la decisiun, po la dretgira relaschar ina sentenzia parziala.
+Admissibladad
 
-Art.
+12
 
-48
+Art. 46
+1
+La parsura u il parsura maina la tractativa giudiziala.
+2
+A chaschun da la tractativa giudiziala vegn tractada la chaussa dispitaivla
+en reguard giuridic ed effectiv ensemen cun las persunas participadas.
+Mintga commembra e mintga commember dal collegi giuditgant po
+tschentar dumondas a las persunas participadas.
+Art. 47
+La dretgira administrativa è er cumpetenta da respunder las dumondas
+preliminaras ch'èn indispensablas per giuditgar la chaussa principala.
+2
+Ella po suspender la procedura, fin che l'instanza ch'è per ordinari cumpetenta ha decidì la dumonda preliminara.
+3
+Sch'ina part da l'object da dispita è madir per la decisiun, po la dretgira
+relaschar ina sentenzia parziala.
+1
 
-Renunzia ad ina motivaziun da la sentenzia
-
-1 La dretgira administrativa po communitgar ina sentenzia en il dispositiv, e quai senza motivaziun u cun ina motivaziun
-
-curta. Mintga partida po pretender en scrit entaifer 30 dis dapi la communicaziun ina sentenzia motivada cumplettamain.
-Sche ni l'ina ni l'autra partida na pretenda ina motivaziun entaifer quest termin, entra la sentenzia en vigur legala.
-2 Las partidas ston vegnir fatgas attentas a la pussaivladad da laschar motivar la sentenzia ed a las consequenzas
-
-giuridicas.
-3 Sch'ina partida pretenda ina motivaziun, vegn la decisiun motivada en scrit e communitgada a las partidas cun in
-
-exemplar cumplet. Ils termins per ils meds legals cumenzan cun questa consegna.
+Art. 48
+1
+La dretgira administrativa po communitgar ina sentenzia en il dispositiv,
+e quai senza motivaziun u cun ina motivaziun curta. Mintga partida po
+pretender en scrit entaifer 30 dis dapi la communicaziun ina sentenzia motivada cumplettamain. Sche ni l'ina ni l'autra partida na pretenda ina motivaziun entaifer quest termin, entra la sentenzia en vigur legala.
+2
+Las partidas ston vegnir fatgas attentas a la pussaivladad da laschar motivar la sentenzia ed a las consequenzas giuridicas.
+3
+Sch'ina partida pretenda ina motivaziun, vegn la decisiun motivada en
+scrit e communitgada a las partidas cun in exemplar cumplet. Ils termins
+per ils meds legals cumenzan cun questa consegna.
 
 2.
 
@@ -774,354 +706,301 @@ A.
 
 Premissas
 
-Art.
+Art. 49
+1
+La dretgira administrativa giuditgescha recurs cunter:
+a) decisiuns da vischnancas, d'autras corporaziuns e d'instituts autonoms
+da dretg chantunal, uschenavant che quellas decisiuns na pon betg ve-
 
-49
+1-7-2009
 
-Admissibladad
+Lescha davart la giurisdicziun administrativa (LGA)
 
-1 La dretgira administrativa giuditgescha recurs cunter:
+370.100
 
-a)
+gnir contestadas tar in'autra instanza u n'èn betg definitivas tenor il
+dretg chantunal u federal;
+b) decisiuns da posts da servetsch da l'administraziun chantunala e d'instituts dependents da dretg chantunal, uschenavant ch'il dretg chantunal prevesa il recurs direct;
+c) decisiuns dals departaments chantunals, uschenavant che quellas decisiuns n'èn betg definitivas tenor il dretg chantunal u federal u na
+pon betg vegnir contestadas tar in'autra instanza;
+d) decisiuns da la regenza davart dispitas da dretg public, uschenavant
+che quellas decisiuns n'èn betg definitivas tenor il dretg chantunal u
+federal;
+e) decisiuns che na pon – cuntrari a las prescripziuns generalas da cumpetenza – betg vegnir examinadas da la regenza pervia d'implitgadadad u pervia d'auters motivs;
+f) decisiuns da baselgias chantunalas renconuschidas e da lur cuminsbaselgia, uschenavant ch'i vegn fatga valair ina violaziun dal dretg relaschà dal stadi, sco er dispitas da dretg administrativ ch'èn vegnidas
+assegnadas da las baselgias chantunalas a la dretgira administrativa
+per las laschar giuditgar;
+g) decisiuns d'autras autoritads, uschenavant che quai è previs tras la lescha.
+2
+Sco dretgira chantunala d'assicuranzas giuditgescha ella recurs cunter:
+a) decisiuns da protesta e disposiziuns en chaussas d'assicuranza sociala
+ch'èn – tenor il dretg federal – suttamessas al recurs;
+b) decisiuns da protesta e disposiziuns en il sectur da l'assicuranza da
+persunas malsaunas e da la reducziun da las premias ch'èn – tenor il
+dretg chantunal – suttamessas al recurs;
+c) decisiuns da protesta, disposiziuns e decisiuns en il sectur dals supplements da famiglia ch'èn – tenor il dretg chantunal – suttamessas al
+recurs.
+3
+Sco decisiuns valan er la snegaziun da dretg e la retardada da dretg sco
+er acts reals che intervegnan en dretgs ed en obligaziuns da persunas.
+4
+Ordinaziuns proceduralas e mesiras preventivas sco er autras decisiuns
+intermediaras èn mo contestablas, sch'ellas:
+a) han in dischavantatg per la partida pertutgada, il qual na sa lascha
+previsiblamain betg pli eliminar pli tard; u
+b) vegnan relaschadas expressivamain sco contestablas en moda independenta, en cas che la procedura sa lascha eventualmain simplifitgar
+tras quai.
+Art. 50
+La legitimaziun da far recurs ha quella persuna ch'è pertutgada da la deci- Legitimaziun
+siun contestada e che fa valair in interess degn da vegnir protegì per abolir
 
-decisiuns da vischnancas, d'autras corporaziuns e d'instituts autonoms da dretg chantunal, uschenavant che
-quellas decisiuns na pon betg vegnir contestadas tar in'autra instanza u n'èn betg definitivas tenor il dretg
-chantunal u federal;
+1-7-2009
 
-b)
+13
 
-decisiuns da posts da servetsch da l'administraziun chantunala e d'instituts dependents da dretg chantunal,
-uschenavant ch'il dretg chantunal prevesa il recurs direct;
+370.100
 
-c)
+Lescha davart la giurisdicziun administrativa (LGA)
+u per midar la decisiun u ch'è autorisada da far recurs tras ina prescripziun
+speziala.
 
-decisiuns dals departaments chantunals, uschenavant che quellas decisiuns n'èn betg definitivas tenor il dretg
-chantunal u federal u na pon betg vegnir contestadas tar in'autra instanza;
-
-d)
-
-decisiuns da la regenza davart dispitas da dretg public, uschenavant che quellas decisiuns n'èn betg definitivas
-tenor il dretg chantunal u federal;
-
-e)
-
-decisiuns che na pon – cuntrari a las prescripziuns generalas da cumpetenza – betg vegnir examinadas da la
-regenza pervia d'implitgadadad u pervia d'auters motivs;
-
-f)
-
-decisiuns da baselgias chantunalas renconuschidas e da lur cumins-baselgia, uschenavant ch'i vegn fatga valair ina
-violaziun dal dretg relaschà dal stadi, sco er dispitas da dretg administrativ ch'èn vegnidas assegnadas da las
-baselgias chantunalas a la dretgira administrativa per las laschar giuditgar;
-
-g)
-
-decisiuns d'autras autoritads, uschenavant che quai è previs tras la lescha.
-
-2 Sco dretgira chantunala d'assicuranzas giuditgescha ella recurs cunter:
-
-a)
-
-decisiuns da protesta e disposiziuns en chaussas d'assicuranza sociala ch'èn – tenor il dretg federal – suttamessas
-al recurs;
-
-b)
-
-decisiuns da protesta e disposiziuns en il sectur da l'assicuranza da persunas malsaunas e da la reducziun da las
-premias ch'èn – tenor il dretg chantunal – suttamessas al recurs;
-
-c)
-
-decisiuns da protesta, disposiziuns e decisiuns en il sectur dals supplements da famiglia ch'èn – tenor il dretg
-chantunal – suttamessas al recurs.
-
-3 Sco decisiuns valan er la snegaziun da dretg e la retardada da dretg sco er acts reals che intervegnan en dretgs ed en
-
-obligaziuns da persunas.
-
-4 Ordinaziuns proceduralas e mesiras preventivas sco er autras decisiuns intermediaras èn mo contestablas, sch'ellas:
-
-a)
-
-han in dischavantatg per la partida pertutgada, il qual na sa lascha previsiblamain betg pli eliminar pli tard; u
-
-b)
-
-vegnan relaschadas expressivamain sco contestablas en moda independenta, en cas che la procedura sa lascha
-eventualmain simplifitgar tras quai.
-
-Art.
-
-50
-
-Legitimaziun
-
-La legitimaziun da far recurs ha quella persuna ch'è pertutgada da la decisiun contestada e che fa valair in interess degn
-da vegnir protegì per abolir u per midar la decisiun u ch'è autorisada da far recurs tras ina prescripziun speziala.
-Art.
-
-51
-
-Motivs da recurs e pretensiuns da dretg
-
-1 Cun il recurs pon vegnir fatgas valair:
-
-a)
-
-violaziuns da dretg, inclusiv il surpassament u l'abus dal liber appreziar;
-
-b)
-
-constataziun faussa u incumpletta dals fatgs ch'èn giuridicamain relevants.
-
-2 Las partidas na pon betg extender pretensiuns da dretg ch'ellas han fatg en la procedura da l'instanza precedenta.
-3 Novas pretensiuns da fatgs e novas propostas da cumprova èn admissiblas.
-
-Art.
-
-52
+Motivs da recurs
+e pretensiuns da
+dretg
 
 Termin
 
-1 Il recurs sto vegnir inoltrà en scrit tar la dretgira administrativa entaifer 30 dis dapi la communicaziun da la decisiun
+Art. 51
+1
+Cun il recurs pon vegnir fatgas valair:
+a) violaziuns da dretg, inclusiv il surpassament u l'abus dal liber appreziar;
+b) constataziun faussa u incumpletta dals fatgs ch'èn giuridicamain relevants.
+2
+Las partidas na pon betg extender pretensiuns da dretg ch'ellas han fatg
+en la procedura da l'instanza precedenta.
+3
+Novas pretensiuns da fatgs e novas propostas da cumprova èn admissiblas.
+Art. 52
+Il recurs sto vegnir inoltrà en scrit tar la dretgira administrativa entaifer
+30 dis dapi la communicaziun da la decisiun contestada.
+2
+Il termin per contestar ordinaziuns proceduralas e mesiras preventivas
+importa 10 dis.
+3
+Per commembras e per commembers d'ina corporaziun che han il dretg
+da votar vala – en cas che la radunanza prenda in conclus – il di dal conclus sco di da l'enconuschientscha.
+1
 
-contestada.
-2 Il termin per contestar ordinaziuns proceduralas e mesiras preventivas importa 10 dis.
-3 Per commembras e per commembers d'ina corporaziun che han il dretg da votar vala – en cas che la radunanza
-
-prenda in conclus – il di dal conclus sco di da l'enconuschientscha.
 B.
-Art.
-
-Procedura
-53
-
 Effect suspensiv
-
-1 Il recurs n'ha betg in effect suspensiv.
-2 Sin dumonda u d'uffizi po la derschadra u il derschader d'instrucziun dar in effect suspensiv al recurs en il cas singul.
-
-Art.
-
-54
 
 Correspundenza
 
-1 Il recurs vegn tramess a la cuntrapartida ed ad eventualas ulteriuras persunas pertutgadas cun fixar in termin adequat
-
-per dar resposta en scrit.
-2 I po vegnir desistì d'ina correspundenza, sch'il recurs è evidentamain inadmissibel u nunmotivà.
-3 En cas da basegn po vegnir ordinada in'ulteriura correspundenza.
-
-Art.
-
-55
-
 Midada tras l'instanza precedenta
 
-1 L'instanza precedenta po midar la decisiun contestada fin il mument da la sentenzia en il senn da las propostas da la
+14
 
-partida recurrenta.
-2 La decisiun midada sto vegnir communitgada a la dretgira administrativa.
-3 La dretgira administrativa sto tractar il recurs mo, sche quel n'ha betg pers ses object tras la decisiun midada.
+Procedura
 
-Art.
+Art. 53
+1
+Il recurs n'ha betg in effect suspensiv.
+2
+Sin dumonda u d'uffizi po la derschadra u il derschader d'instrucziun dar
+in effect suspensiv al recurs en il cas singul.
+Art. 54
+1
+Il recurs vegn tramess a la cuntrapartida ed ad eventualas ulteriuras persunas pertutgadas cun fixar in termin adequat per dar resposta en scrit.
+2
+I po vegnir desistì d'ina correspundenza, sch'il recurs è evidentamain inadmissibel u nunmotivà.
+3
+En cas da basegn po vegnir ordinada in'ulteriura correspundenza.
+Art. 55
+1
+L'instanza precedenta po midar la decisiun contestada fin il mument da
+la sentenzia en il senn da las propostas da la partida recurrenta.
+2
+La decisiun midada sto vegnir communitgada a la dretgira administrativa.
+1-7-2009
 
-56
+Lescha davart la giurisdicziun administrativa (LGA)
 
-Autorisaziun da decider
+370.100
 
-1 Cun resalva da disposiziuns legalas divergentas è la dretgira administrativa liada vi da las propostas da las partidas.
-2 Sche la dretgira administrativa n'è betg liada vi da las propostas da las partidas, po ella midar ina decisiun a disfavur da
+3
+La dretgira administrativa sto tractar il recurs mo, sche quel n'ha betg
+pers ses object tras la decisiun midada.
 
-la partida recurrenta u conceder a quella dapli che quai ch'ella ha pretendì. En quest cas sto ella l'emprim dar la
-pussaivladad a las partidas da prender posiziun sco er da retrair il recurs.
-3 Sche la dretgira administrativa abolescha la decisiun contestada, decida ella sezza u returna la chaussa per laschar
-
-decider da nov.
+Art. 56
+1
+Cun resalva da disposiziuns legalas divergentas è la dretgira administra- Autorisaziun da
+decider
+tiva liada vi da las propostas da las partidas.
+2
+Sche la dretgira administrativa n'è betg liada vi da las propostas da las
+partidas, po ella midar ina decisiun a disfavur da la partida recurrenta u
+conceder a quella dapli che quai ch'ella ha pretendì. En quest cas sto ella
+l'emprim dar la pussaivladad a las partidas da prender posiziun sco er da
+retrair il recurs.
+3
+Sche la dretgira administrativa abolescha la decisiun contestada, decida
+ella sezza u returna la chaussa per laschar decider da nov.
 
 3.
-Art.
 
 RECURS CONSTITUZIUNAL
-57
 
-Admissibladad
+Art. 57
+1
+Sco dretgira constituziunala giuditgescha la dretgira administrativa re- Admissibladad
+curs cunter:
+a) relaschs legislativs;
+b) intervenziuns en il dretg da votar sco er en elecziuns ed en votaziuns;
+c) decisiuns definitivas da vischnancas, d'autras corporaziuns e d'instituts autonoms da dretg chantunal sco er dal cussegl grond, da la regenza e dals departaments chantunals en dispitas da dretg public.
+2
+Sch'in relasch legislativ è suttamess a l'approvaziun da la regenza u d'in
+departament, è admissibel il recurs constituziunal cunter il relasch pir
+suenter la communicaziun dal conclus d'approvaziun.
+3
+Il recurs constituziunal è exclus, sch'i dat in auter med legal chantunal.
+Art. 58
+1
+La legitimaziun da far recurs cunter relaschs legislativs ha quella persuna Legitimaziun
+che pudess vegnir pertutgada il proxim temp en ses interess degns da vegnir protegids tras l'applicaziun da la prescripziun contestada.
+2
+La legitimaziun da far recurs cunter intervenziuns en il dretg da votar sco
+er cunter elecziuns e cunter votaziuns ha quella persuna che ha il dretg da
+votar en il circul d'elecziun u da votaziun respectiv.
+3
+La legitimaziun da far recurs pervia da violaziun da sia autonomia ha mo
+la corporaziun respectiva.
+4
+La legitimaziun da far recurs ha dal rest quella persuna ch'è pertutgada
+dal relasch contestà u da la decisiun contestada e che ha in interess degn
+da vegnir protegì per abolir u per midar il relasch u la decisiun.
 
-1 Sco dretgira constituziunala giuditgescha la dretgira administrativa recurs cunter:
+1-7-2009
 
-a)
+15
 
-relaschs legislativs;
-
-b)
-
-intervenziuns en il dretg da votar sco er en elecziuns ed en votaziuns;
-
-c)
-
-decisiuns definitivas da vischnancas, d'autras corporaziuns e d'instituts autonoms da dretg chantunal sco er dal
-cussegl grond, da la regenza e dals departaments chantunals en dispitas da dretg public.
-
-2 Sch'in relasch legislativ è suttamess a l'approvaziun da la regenza u d'in departament, è admissibel il recurs
-
-constituziunal cunter il relasch pir suenter la communicaziun dal conclus d'approvaziun.
-3 Il recurs constituziunal è exclus, sch'i dat in auter med legal chantunal.
-
-Art.
-
-58
-
-Legitimaziun
-
-1 La legitimaziun da far recurs cunter relaschs legislativs ha quella persuna che pudess vegnir pertutgada il proxim temp
-
-en ses interess degns da vegnir protegids tras l'applicaziun da la prescripziun contestada.
-2 La legitimaziun da far recurs cunter intervenziuns en il dretg da votar sco er cunter elecziuns e cunter votaziuns ha
-
-quella persuna che ha il dretg da votar en il circul d'elecziun u da votaziun respectiv.
-3 La legitimaziun da far recurs pervia da violaziun da sia autonomia ha mo la corporaziun respectiva.
-4 La legitimaziun da far recurs ha dal rest quella persuna ch'è pertutgada dal relasch contestà u da la decisiun
-
-contestada e che ha in interess degn da vegnir protegì per abolir u per midar il relasch u la decisiun.
-Art.
-
-59
+370.100
 
 Motivs da recurs
 
+Lescha davart la giurisdicziun administrativa (LGA)
+
+Art. 59
 Cun il recurs pon vegnir fatgas valair:
-a)
-
-violaziuns da dretgs constituziunals e politics sco er dal princip da la precedenza dal dretg surordinà;
-
-b)
-
-violaziuns da l'autonomia da las vischnancas, dals circuls e d'autras corporaziuns da dretg public sco er da las
-baselgias chantunalas.
-
-Art.
-
-60
+a) violaziuns da dretgs constituziunals e politics sco er dal princip da la
+precedenza dal dretg surordinà;
+b) violaziuns da l'autonomia da las vischnancas, dals circuls e d'autras
+corporaziuns da dretg public sco er da las baselgias chantunalas.
+Art. 60
+Il recurs sto vegnir inoltrà en scrit tar la dretgira administrativa entaifer
+30 dis dapi la communicaziun da la decisiun contestada u dapi la publicaziun uffiziala.
+2
+En cas da recurs cunter intervenziuns en il dretg da votar sco er cunter
+elecziuns e cunter votaziuns importa il termin 10 dis dapi:
+a) la communicaziun da la decisiun da recurs; u
+b) la scuverta dal motiv da recurs, il pli tard dentant suenter la publicaziun uffiziala dal resultat d'ina elecziun u d'ina votaziun.
+3
+Per commembras e per commembers d'ina corporaziun che han il dretg
+da votar vala – en cas che la radunanza prenda in conclus – il di dal conclus sco di da l'enconuschientscha. Sch'i succeda ina publicaziun uffiziala,
+è quella decisiva per il cumenzament dal termin.
 
 Termin
 
-1 Il recurs sto vegnir inoltrà en scrit tar la dretgira administrativa entaifer 30 dis dapi la communicaziun da la decisiun
-
-contestada u dapi la publicaziun uffiziala.
-2 En cas da recurs cunter intervenziuns en il dretg da votar sco er cunter elecziuns e cunter votaziuns importa il termin
-
-10 dis dapi:
-a)
-
-la communicaziun da la decisiun da recurs; u
-
-b)
-
-la scuverta dal motiv da recurs, il pli tard dentant suenter la publicaziun uffiziala dal resultat d'ina elecziun u d'ina
-votaziun.
-
-3 Per commembras e per commembers d'ina corporaziun che han il dretg da votar vala – en cas che la radunanza
-
-prenda in conclus – il di dal conclus sco di da l'enconuschientscha. Sch'i succeda ina publicaziun uffiziala, è quella
-decisiva per il cumenzament dal termin.
-Art.
-
-61
+1
 
 Sentenzia
 
-1 La dretgira administrativa abolescha il relasch contestà u la decisiun contestada, sche tal u sche tala cuntrafa a la
-
-constituziun u a la lescha.
-2 A medem temp ordinescha ella che questa decisiun vegnia publitgada adequatamain.
-3 Uschenavant ch'ina violaziun da la constituziun na po betg vegnir abolida autramain, relascha la dretgira administrativa
-
-las ordinaziuns necessarias.
-Art.
-
-62
+1
 
 Dretg subsidiar
 
-Uschenavant che questa part na cuntegna naginas prescripziuns, vegnan applitgadas las disposiziuns davart la
-procedura da recurs davant la dretgira administrativa.
+Art. 61
+La dretgira administrativa abolescha il relasch contestà u la decisiun contestada, sche tal u sche tala cuntrafa a la constituziun u a la lescha.
+2
+A medem temp ordinescha ella che questa decisiun vegnia publitgada
+adequatamain.
+3
+Uschenavant ch'ina violaziun da la constituziun na po betg vegnir abolida autramain, relascha la dretgira administrativa las ordinaziuns necessarias.
+Art. 62
+Uschenavant che questa part na cuntegna naginas prescripziuns, vegnan
+applitgadas las disposiziuns davart la procedura da recurs davant la dretgira administrativa.
 
 4.
-Art.
-
-PLANT DA DRETG ADMINISTRATIV
-63
-
 Admissibladad
 
-1 La dretgira administrativa giuditgescha en la procedura da plant:
+16
 
-a)
+PLANT DA DRETG ADMINISTRATIV
 
-dispitas da dretg public ed administrativ tranter corporaziuns ed instituts da dretg public che han la medema
-posiziun in envers l'auter;
+Art. 63
+1
+La dretgira administrativa giuditgescha en la procedura da plant:
+a) dispitas da dretg public ed administrativ tranter corporaziuns ed instituts da dretg public che han la medema posiziun in envers l'auter;
+b) dispitas pervia da contracts da dretg public;
+1-7-2009
 
-b)
+Lescha davart la giurisdicziun administrativa (LGA)
 
-dispitas pervia da contracts da dretg public;
+370.100
+
+1)pretensiuns d'indemnisaziun che resultan da la lescha davart la responsabladad dal stadi;
+d) 2)pretensiuns d'indemnisaziun che resultan dad acts legitims da corporaziuns e d'instituts da dretg public, uschenavant ch'igl exista ina
+basa legala respectiva ed uschenavant che naginas autras autoritads
+n'èn determinadas;
+e) pretensiuns da dretg patrimonial or d'ina relaziun da servetsch publica, uschenavant che naginas autras autoritads n'èn determinadas;
+f) dispitas da dretg public ed administrativ ch'èn vegnidas assegnadas
+tenor ina prescripziun speziala a la dretgira administrativa per las laschar giuditgar;
+g) dispitas, a las qualas las baselgias chantunalas renconuschidas u lur
+cumins-baselgia èn participads, uschenavant che quellas èn assegnadas da las baselgias chantunalas a la dretgira administrativa u uschenavant ch'il dretg relaschà dal stadi vegn appellà.
+2
+Sco dretgira d'assicuranzas giuditgescha ella en la procedura da plant:
+a) dispitas en il senn da l'artitgel 73 da la lescha federala davart la
+prevenziun professiunala per vegliadetgna, survivents ed invaliditad
+(LPP) 3);
+b) dispitas en il senn da l'artitgel 47 da la lescha davart la surveglianza
+da las assicuranzas (LSA) 4).
 
 c)
 
-5 pretensiuns d'indemnisaziun che resultan da la lescha davart la responsabladad dal stadi;
-
-d)
-
-6 pretensiuns d'indemnisaziun che resultan dad acts legitims da corporaziuns e d'instituts da dretg public,
-
-uschenavant ch'igl exista ina basa legala respectiva ed uschenavant che naginas autras autoritads n'èn
-determinadas;
-e)
-
-pretensiuns da dretg patrimonial or d'ina relaziun da servetsch publica, uschenavant che naginas autras autoritads
-n'èn determinadas;
-
-f)
-
-dispitas da dretg public ed administrativ ch'èn vegnidas assegnadas tenor ina prescripziun speziala a la dretgira
-administrativa per las laschar giuditgar;
-
-g)
-
-dispitas, a las qualas las baselgias chantunalas renconuschidas u lur cumins-baselgia èn participads, uschenavant
-che quellas èn assegnadas da las baselgias chantunalas a la dretgira administrativa u uschenavant ch'il dretg
-relaschà dal stadi vegn appellà.
-
-2 Sco dretgira d'assicuranzas giuditgescha ella en la procedura da plant:
-
-a)
-
-dispitas en il senn da l'artitgel 73 da la lescha federala davart la prevenziun professiunala per vegliadetgna,
-survivents ed invaliditad (LPP) 7 ;
-
-b)
-
-dispitas en il senn da l'artitgel 47 da la lescha davart la surveglianza da las assicuranzas (LSA) 8 .
-
-Art.
-
-64
+Art. 64
+Il plant daventa pendent tras l'inoltraziun tar la dretgira administrativa.
 
 Litispendenza
 
-Il plant daventa pendent tras l'inoltraziun tar la dretgira administrativa.
-Art.
+Art. 65
+1
+Uschenavant che questa part na cuntegna naginas prescripziuns, vegnan Dretg subsidiar
+applitgadas las disposiziuns davart la procedura da recurs davant la dretgira administrativa.
+2
+Sch'i na pon vegnir prendidas naginas prescripziuns or da questa lescha,
+vegnan applitgadas las disposiziuns che valan per la procedura civila confurm al senn.
 
-65
+1) integraziun tenor l'art. 17 cifra 3 da la lescha davart la responsabladad dal stadi,
 
-Dretg subsidiar
+DG 170.050; entrà en vigur il 1. da matg 2007
+2) nova numeraziun da las lit. d – g tenor l'art. 17 cifra 3 da la lescha davart la re-
 
-1 Uschenavant che questa part na cuntegna naginas prescripziuns, vegnan applitgadas las disposiziuns davart la
+sponsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg 2007
+3) CS 831.40
+4) CS 961.01
 
-procedura da recurs davant la dretgira administrativa.
-2 Sch'i na pon vegnir prendidas naginas prescripziuns or da questa lescha, vegnan applitgadas las disposiziuns che
+1-7-2009
 
-valan per la procedura civila confurm al senn.
+17
+
+370.100
+
+Interpretaziun e
+rectificaziun
+
+Revisiun
+
+Lescha davart la giurisdicziun administrativa (LGA)
+
 V.
 
 Meds legals extraordinaris e meds giuridics
@@ -1130,95 +1009,70 @@ Meds legals extraordinaris e meds giuridics
 
 INTERPRETAZIUN, RECTIFICAZIUN E REVISIUN
 
-Art.
-
-66
-
-Interpretaziun e rectificaziun
-
-1 Sche la decisiun cuntegna intschertezzas u cuntradicziuns en il dispositiv u en relaziun cun consideraziuns decisivas
-
-tar il dispositiv, pon las partidas pretender ina interpretaziun.
-2 Sche la decisiun cuntegna sbagls da redacziun u da calculaziun che han consequenzas en il dispositiv, pon las
-
-partidas pretender che quels vegnian rectifitgads. L'autoritad po rectifitgar d'uffizi tals sbagls.
-3 Davart dumondas d'interpretaziun e da rectificaziun decida l'autoritad sin basa d'ina correspundenza simpla.
-
-Art.
-
-67
-
-Revisiun
-
-1 L'autoritad che ha decidì sco ultima reveda d'uffizi u sin dumonda decisiuns legalmain valaivlas, sche:
-
-a)
-
-la partida ha scuvrì posteriuramain fatgs u meds da cumprova relevants che n'han betg pudì vegnir appurtads a
-temp;
-
-b)
-
-la decisiun era vegnida influenzada tras in crim u tras in delict;
-
-c)
-
-ina dumonda preliminara da dretg civil u penal, ch'era vegnida giuditgada da l'autoritad, è vegnida giuditgada
-autramain da la dretgira civila u penala cumpetenta;
-
-d)
-
-l'autoritad n'ha – per sbagl – betg valità fatgs relevants ch'èn cuntegnids en las actas;
-
-e)
-
-singuls puncts da la pretensiun da dretg n'èn betg vegnids giuditgads.
-
-2 Ina dumonda da revisiun sto vegnir inoltrada tar l'ultima instanza, e quai entaifer 90 dis dapi l'enconuschientscha dal
-
-motiv da revisiun. L'ultima instanza po conceder in effect suspensiv a la dumonda.
-3 Suenter la scadenza da 10 onns dapi la communicaziun da la decisiun è admissibla ina dumonda da revisiun mo pli sin
-
-basa da l'alinea 1 litera b.
+Art. 66
+1
+Sche la decisiun cuntegna intschertezzas u cuntradicziuns en il dispositiv
+u en relaziun cun consideraziuns decisivas tar il dispositiv, pon las partidas pretender ina interpretaziun.
+2
+Sche la decisiun cuntegna sbagls da redacziun u da calculaziun che han
+consequenzas en il dispositiv, pon las partidas pretender che quels vegnian
+rectifitgads. L'autoritad po rectifitgar d'uffizi tals sbagls.
+3
+Davart dumondas d'interpretaziun e da rectificaziun decida l'autoritad sin
+basa d'ina correspundenza simpla.
+Art. 67
+L'autoritad che ha decidì sco ultima reveda d'uffizi u sin dumonda decisiuns legalmain valaivlas, sche:
+a) la partida ha scuvrì posteriuramain fatgs u meds da cumprova relevants che n'han betg pudì vegnir appurtads a temp;
+b) la decisiun era vegnida influenzada tras in crim u tras in delict;
+c) ina dumonda preliminara da dretg civil u penal, ch'era vegnida giuditgada da l'autoritad, è vegnida giuditgada autramain da la dretgira civila u penala cumpetenta;
+d) l'autoritad n'ha – per sbagl – betg valità fatgs relevants ch'èn cuntegnids en las actas;
+e) singuls puncts da la pretensiun da dretg n'èn betg vegnids giuditgads.
+2
+Ina dumonda da revisiun sto vegnir inoltrada tar l'ultima instanza, e quai
+entaifer 90 dis dapi l'enconuschientscha dal motiv da revisiun. L'ultima instanza po conceder in effect suspensiv a la dumonda.
+3
+Suenter la scadenza da 10 onns dapi la communicaziun da la decisiun è
+admissibla ina dumonda da revisiun mo pli sin basa da l'alinea 1 litera b.
+1
 
 2.
-Art.
-
-RECURS DA SURVEGLIANZA
-68
-
 Object
 
-1 L'object dal recurs da surveglianza pon esser acts u omissiuns d'autoritads administrativas sco er da corporaziuns e
+18
 
-d'instituts da dretg public chantunal ch'èn suttamess a la surveglianza da la regenza.
-2 Il recurs è mo admissibel, sche la violaziun da dretg che vegn pretendida na po betg vegnir contestada tras in med
+RECURS DA SURVEGLIANZA
 
-legal u tras in plant tar la dretgira administrativa u tar la regenza.
-Art.
+Art. 68
+1
+L'object dal recurs da surveglianza pon esser acts u omissiuns d'autoritads administrativas sco er da corporaziuns e d'instituts da dretg public
+chantunal ch'èn suttamess a la surveglianza da la regenza.
+2
+Il recurs è mo admissibel, sche la violaziun da dretg che vegn pretendida
+na po betg vegnir contestada tras in med legal u tras in plant tar la dretgira
+administrativa u tar la regenza.
 
-69
+1-7-2009
+
+Lescha davart la giurisdicziun administrativa (LGA)
+
+370.100
+
+Art. 69
+In interess spezial n'è betg necessari per far recurs.
 
 Legitimaziun
 
-In interess spezial n'è betg necessari per far recurs.
-Art.
-
-70
+Art. 70
+Il recurs n'è betg lià vi d'in termin.
 
 Termin
 
-Il recurs n'è betg lià vi d'in termin.
-Art.
-
-71
-
-Decisiun
-
-1 En sia decisiun s'exprima l'autoritad da surveglianza, sche e quant enavant ch'i duain vegnir ordinadas mesiras dal
-
-dretg da surveglianza.
-2 La decisiun da l'autoritad da surveglianza è definitiva.
+Art. 71
+1
+En sia decisiun s'exprima l'autoritad da surveglianza, sche e quant ena- Decisiun
+vant ch'i duain vegnir ordinadas mesiras dal dretg da surveglianza.
+2
+La decisiun da l'autoritad da surveglianza è definitiva.
 
 VI.
 
@@ -1228,375 +1082,327 @@ Custs ed indemnisaziun da las partidas
 
 CUSTS
 
-Art.
+Art. 72
+1
+A las partidas pon vegnir adossads ils custs per proceduras ch'ellas han Obligaziun da
+ils custs
+pretendì u chaschunà, nun che la procedura saja gratuita sin basa da pre- surpigliar
+en general
+scripziuns spezialas.
+2
+Sche pliras persunas participadas han pretendì u chaschunà
+communablamain ina procedura, stattan ellas bunas per ils custs en moda
+solidara, uschenavant che l'autoritad na decida nagut auter.
+3
+La regulaziun dals custs vegn fatga da l'autoritad ch'è cumpetenta en la
+chaussa principala.
+Art. 73
+1
+En la procedura da meds legals e da plant sto per regla la partida per- Obligaziun da
+surpigliar ils custs
+denta surpigliar ils custs.
+en la procedura
+2
+Pliras partidas surpiglian lur custs en parts egualas, uschenavant che l'au- da meds legals e
+da plant
+toritad na decida nagut auter.
+3
+En cas ch'ina decisiun vegn abolida, po l'autoritad da meds legals decider
+davart l'adossaziun dals custs da la procedura davant l'instanza precedenta.
+Art. 74
+1
+L'autoritad po pretender da la partida petenta, recurrenta u accusanta da Pajament anticipà
+dals custs
+pajar anticipadamain ils custs.
+2
+I sto vegnir fixà in termin adequat per la partida per pajar anticipadamain
+ils custs.
+3
+Sche la partida na paja betg anticipadamain ils custs entaifer il termin
+fixà malgrà la smanatscha da las consequenzas da negligientscha, na sto
+betg vegnir entrà en sia dumonda.
+1-7-2009
 
-72
+19
 
-Obligaziun da surpigliar ils custs en general
+370.100
 
-1 A las partidas pon vegnir adossads ils custs per proceduras ch'ellas han pretendì u chaschunà, nun che la procedura
+Calculaziun dals
+custs
 
-saja gratuita sin basa da prescripziuns spezialas.
-2 Sche pliras persunas participadas han pretendì u chaschunà communablamain ina procedura, stattan ellas bunas per
+Giurisdicziun
+gratuita
 
-ils custs en moda solidara, uschenavant che l'autoritad na decida nagut auter.
-3 La regulaziun dals custs vegn fatga da l'autoritad ch'è cumpetenta en la chaussa principala.
+Lescha davart la giurisdicziun administrativa (LGA)
 
-Art.
-
-73
-
-Obligaziun da surpigliar ils custs en la procedura da meds legals e da plant
-
-1 En la procedura da meds legals e da plant sto per regla la partida perdenta surpigliar ils custs.
-2 Pliras partidas surpiglian lur custs en parts egualas, uschenavant che l'autoritad na decida nagut auter.
-3 En cas ch'ina decisiun vegn abolida, po l'autoritad da meds legals decider davart l'adossaziun dals custs da la
-
-procedura davant l'instanza precedenta.
-Art.
-
-74
-
-Pajament anticipà dals custs
-
-1 L'autoritad po pretender da la partida petenta, recurrenta u accusanta da pajar anticipadamain ils custs.
-2 I sto vegnir fixà in termin adequat per la partida per pajar anticipadamain ils custs.
-
-3 Sche la partida na paja betg anticipadamain ils custs entaifer il termin fixà malgrà la smanatscha da las consequenzas
-
-da negligientscha, na sto betg vegnir entrà en sia dumonda.
-Art.
-
-75
-
-Calculaziun dals custs
-
-1 Ils custs da procedura sa cumponan da:
-
-a)
-
-la taxa dal stadi che vegn incassada per far diever d'ina autoritad;
-
-b)
-
-las taxas per emetter e per communitgar la decisiun;
-
-c)
-
+Art. 75
+1
+Ils custs da procedura sa cumponan da:
+a) la taxa dal stadi che vegn incassada per far diever d'ina autoritad;
+b) las taxas per emetter e per communitgar la decisiun;
+c) las expensas en daner blut.
+2
+La taxa dal stadi importa maximalmain 20 000 francs. Ella sa drizza tenor la dimensiun e la difficultad da la chaussa sco er tenor l'interess e la
+capacitad economica da las persunas ch'èn obligadas da surpigliar ils
+custs. En proceduras davant la dretgira administrativa che chaschunan
+custs spezialmain gronds s'augmenta il rom da las taxas a 100 000 francs.
+Sch'i vegn desistì d'ina sentenzia motivada cumplettamain, vegn reducida
+adequatamain la taxa dal stadi.
+3
+Per proceduras davant autoritads administrativas chantunalas regla la regenza tras in'ordinaziun 1) las tariffas per la taxa dal stadi, l'autezza da las
+taxas per emetter e per communitgar la decisiun sco er l'indemnisaziun da
 las expensas en daner blut.
+4
+Per proceduras davant la dretgira administrativa regla la dretgira administrativa tras in'ordinaziun l'autezza da las taxas per emetter e per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut 2).
+Art. 76
+Tras ina disposiziun procedurala u tras la decisiun en la chaussa principala d'ina partida che na dispona betg dals meds finanzials necessaris po
+l'autoritad permetter sin dumonda la procedura gratuita, sche sia dispita
+giuridica n'è betg evidentamain intenziunala u invana da bel principi.
+2
+La permissiun liberescha da tut ils custs e da tut las taxas da l'autoritad.
+Resalvadas restan las disposiziuns davart la restituziun.
+3 3)
+Nua che las relaziuns giustifitgeschan quai, procura l'autoritad sin
+agens custs per in'advocata u per in advocat. L'indemnisaziun sa drizza tenor la legislaziun davart las advocatas ed ils advocats.
+4
+Sche las premissas scadan en il decurs da la procedura, po l'autoritad retrair la permissiun.
+1
 
-2 La taxa dal stadi importa maximalmain 20 000 francs. Ella sa drizza tenor la dimensiun e la difficultad da la chaussa
+1) DG 370.120
+2) DG 370.110
+3) integraziun tenor l'art. 20 cifra 6 da la lescha davart las advocatas ed ils advo-
 
-sco er tenor l'interess e la capacitad economica da las persunas ch'èn obligadas da surpigliar ils custs. En proceduras
-davant la dretgira administrativa che chaschunan custs spezialmain gronds s'augmenta il rom da las taxas a 100 000
-francs. Sch'i vegn desistì d'ina sentenzia motivada cumplettamain, vegn reducida adequatamain la taxa dal stadi.
-3 Per proceduras davant autoritads administrativas chantunalas regla la regenza tras in'ordinaziun 9 las tariffas per la
+cats, DG 310.100; entrà en vigur il 1. d'avrigl 2009
 
-taxa dal stadi, l'autezza da las taxas per emetter e per communitgar la decisiun sco er l'indemnisaziun da las expensas
-en daner blut.
-4 Per proceduras davant la dretgira administrativa regla la dretgira administrativa tras in'ordinaziun l'autezza da las taxas
+20
 
-per emetter e per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut 10 .
-Art.
+1-7-2009
 
-76
+Lescha davart la giurisdicziun administrativa (LGA)
 
-Giurisdicziun gratuita
+370.100
 
-1 Tras ina disposiziun procedurala u tras la decisiun en la chaussa principala d'ina partida che na dispona betg dals
-
-meds finanzials necessaris po l'autoritad permetter sin dumonda la procedura gratuita, sche sia dispita giuridica n'è betg
-evidentamain intenziunala u invana da bel principi.
-2 La permissiun liberescha da tut ils custs e da tut las taxas da l'autoritad. Resalvadas restan las disposiziuns davart la
-
-restituziun.
-3 Nua che las relaziuns giustifitgeschan quai, procura l'autoritad sin agens custs per in'advocata u per in advocat.
-
-L'indemnisaziun importa 75 pertschient da la tariffa d'onurari recumandada da la federaziun grischuna d'advocatas e
-d'advocats.
-4 Sche las premissas scadan en il decurs da la procedura, po l'autoritad retrair la permissiun.
-
-Art.
-
-77
-
-Restituziun da custs relaschads
-
-1 Sch'ina partida fa in process gratuit, sto ella restituir ils custs relaschads ed ils custs da la represchentanza legala, sche
-
-sias relaziuns d'entrada e da facultad èn sa meglieradas e sch'ella è en cas da far quai.
-2 Davart l'obligaziun da restituziun decida l'uffizi che vegn designà da la regenza.
+Art. 77 1)
+1
+Sch'ina partida fa in process gratuit, sto ella restituir ils custs relaschads Restituziun da
+ed ils custs da la represchentanza legala, sche sias relaziuns d'entrada e da custs relaschads
+facultad èn sa meglieradas e sch'ella è en cas da far quai. Il dretg dal chantun sin ina restituziun surannescha suenter 10 onns dapi che la decisiun è
+entrada en vigur.
+2
+Davart l'obligaziun da restituziun decida l'uffizi che vegn designà da la
+regenza. Cunter sia decisiun poi vegnir fatg recurs tar la dretgira administrativa.
+3
+Tras la procedura d'invista renda l'administraziun da taglia accessiblas
+las datas necessarias a l'uffizi ch'è cumpetent per far valair ils dretgs da
+restituziun. En las vischnancas ha il post ch'è cumpetent per las
+restituziuns il dretg da prender invista da las datas necessarias sur l'uffizi
+da taglia.
 
 2.
-Art.
 
 INDEMNISAZIUN DA PARTIDA
-78
 
-Dretg e grevezza
-
-1 La partida perdenta vegn per regla obligada da restituir a la partida gudagnanta tut ils custs necessaris ch'èn vegnids
-
-chaschunads tras la dispita giuridica.
-2 Sche la confederaziun, sch'il chantun, sche las vischnancas e sche las organisaziuns ch'èn incaricadas cun
-
-incumbensas da dretg public gudognan en lur champ d'activitad uffizial, na vegnan per regla concedidas naginas
+Art. 78
+1 2)
+En la procedura da meds legals u da plant vegn per regla obligada la Dretg e grevezza
+partida perdenta da restituir a la partida gudagnanta ils custs necessaris
+ch'èn vegnids chaschunads tras la dispita giuridica.
+2
+Sche la confederaziun, sch'il chantun, sche las vischnancas e sche las organisaziuns ch'èn incaricadas cun incumbensas da dretg public gudognan
+en lur champ d'activitad uffizial, na vegnan per regla concedidas naginas
 indemnisaziuns da las partidas ad ellas respectivamain ad el.
+
 VII.
 
 Execuziun
 
-Art.
+Art. 79
+1
+Decisiuns pon vegnir exequidas, uschespert ch'in med legal ordinari n'è Executabilitad
+betg pli admissibel u sch'il med legal n'ha betg in effect suspensiv.
+2
+Sco decisiuns legalmain valaivlas pon vegnir exequidas:
+a) enclegientschas fatgas davant in'autoritad u approvadas da tala;
+b) decisiuns da stritgada;
+c) disposiziuns preventivas e proceduralas.
 
-79
+1) versiun dals al. 1 e 2 sco er integraziun da l'al. 3 tenor l'art. 20 cifra 6 da la
 
-Executabilitad
+lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il
+1. d'avrigl 2009
+2) versiun tenor l'art. 20 cifra 6 da la lescha davart las advocatas ed ils advocats,
+DG 310.100; entrà en vigur il 1. d'avrigl 2009
+1-7-2009
 
-1 Decisiuns pon vegnir exequidas, uschespert ch'in med legal ordinari n'è betg pli admissibel u sch'il med legal n'ha betg
+21
 
-in effect suspensiv.
-2 Sco decisiuns legalmain valaivlas pon vegnir exequidas:
-
-a)
-
-enclegientschas fatgas davant in'autoritad u approvadas da tala;
-
-b)
-
-decisiuns da stritgada;
-
-c)
-
-disposiziuns preventivas e proceduralas.
-
-Art.
-
-80
+370.100
 
 Cumpetenza
 
-1 Las autoritads administrativas exequeschan sezzas lur decisiuns. Ellas pon delegar l'execuziun ad in'autoritad
+Meds da sforz e
+smanatscha da
+sforz
 
-subordinada.
-2 L'execuziun d'ina decisiun da recurs è chaussa da quella autoritad che ha decidì en emprima instanza. Sche quella
+Lescha davart la giurisdicziun administrativa (LGA)
 
-n'ademplescha betg u betg correctamain sia obligaziun, po vegnir fatg diever da l'agid da l'instanza da meds legals.
-3 L'execuziun da las mesiras disponidas u ordinadas da la dretgira administrativa è chaussa dal departament ch'è
+Art. 80
+1
+Las autoritads administrativas exequeschan sezzas lur decisiuns. Ellas
+pon delegar l'execuziun ad in'autoritad subordinada.
+2
+L'execuziun d'ina decisiun da recurs è chaussa da quella autoritad che ha
+decidì en emprima instanza. Sche quella n'ademplescha betg u betg correctamain sia obligaziun, po vegnir fatg diever da l'agid da l'instanza da
+meds legals.
+3
+L'execuziun da las mesiras disponidas u ordinadas da la dretgira administrativa è chaussa dal departament ch'è cumpetent per la giustia.
+4
+Resalvadas restan disposiziuns divergentas d'auters relaschs.
+Art. 81
+1
+Decisiuns vegnan exequidas tras:
+a) la scussiun tenor la lescha federala davart scussiun e concurs 1), sche
+las decisiuns prevesan in pajament u ina prestaziun da garanzia;
+b) in'execuziun d'uffizi sin donn e cust da las persunas obligadas, e quai
+cun fixar ils custs tras ina decisiun speziala;
+c) in sforz direct cunter la persuna obligada u vi da sias chaussas.
+2
+La persecuziun penala d'ina persuna obligada resta resalvada, uschenavant che quai è previs en la lescha u uschenavant che quai è vegnì smanatschà da l'autoritad tenor l'artitgel 292 dal cudesch penal svizzer 2).
+3
+Avant che l'autoritad ordinescha in'execuziun d'uffizi u in sforz direct,
+sto vegnir fixà per la persuna obligada in termin adequat per ademplir
+l'obligaziun, e quai cun renviar expressivamain a las consequenzas en cas
+da refusa. I po mo vegnir desistì da fixar quest termin, sch'in privel
+smanatscha.
+4
+L'autoritad na dastga betg far diever d'in med da sforz pli ferm che quai
+che las relaziuns pretendan.
 
-cumpetent per la giustia.
-4 Resalvadas restan disposiziuns divergentas d'auters relaschs.
+VIII. Disposiziuns finalas
+Aboliziun
+da relaschs
 
-Art.
+Art. 82
+1
+Cun l'entrada en vigur da questa lescha vegnan abolids ils suandants relaschs:
+a) lescha davart la giurisdicziun administrativa en il chantun Grischun
+dals 9 d'avrigl 1967 3);
 
-81
+1) CS 281.1
+2) CS 311
+3) CUL 1967, 339; CUL 1985, 1569; CUL 1995, 3407 e CUL 2006, FUC 2006
 
-Meds da sforz e smanatscha da sforz
+689; DG 370.100
 
-1 Decisiuns vegnan exequidas tras:
+22
 
-a)
+1-7-2009
 
-la scussiun tenor la lescha federala davart scussiun e concurs 11 , sche las decisiuns prevesan in pajament u ina
-prestaziun da garanzia;
+Lescha davart la giurisdicziun administrativa (LGA)
 
-b)
-
-in'execuziun d'uffizi sin donn e cust da las persunas obligadas, e quai cun fixar ils custs tras ina decisiun speziala;
-
-c)
-
-in sforz direct cunter la persuna obligada u vi da sias chaussas.
-
-2 La persecuziun penala d'ina persuna obligada resta resalvada, uschenavant che quai è previs en la lescha u
-
-uschenavant che quai è vegnì smanatschà da l'autoritad tenor l'artitgel 292 dal cudesch penal svizzer 12 .
-3 Avant che l'autoritad ordinescha in'execuziun d'uffizi u in sforz direct, sto vegnir fixà per la persuna obligada in termin
-
-adequat per ademplir l'obligaziun, e quai cun renviar expressivamain a las consequenzas en cas da refusa. I po mo
-vegnir desistì da fixar quest termin, sch'in privel smanatscha.
-4 L'autoritad na dastga betg far diever d'in med da sforz pli ferm che quai che las relaziuns pretendan.
-
-VIII.
-
-Disposiziuns finalas
-
-Art.
-
-82
-
-Aboliziun da relaschs
-
-1 Cun l'entrada en vigur da questa lescha vegnan abolids ils suandants relaschs:
-
-a)
-
-lescha davart la giurisdicziun administrativa en il chantun Grischun dals 9 d'avrigl 1967 13 ;
-
-b)
-
-lescha davart la procedura en fatgs administrativs e constituziunals dals 3 d'october 1982 14 .
-
-2 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa lescha, vegnan applitgadas las
-
-disposiziuns correspundentas da questa lescha.
-Art.
-
-83
-
-Midada dal dretg vertent
-
-1 La midada da leschas vegn reglada en l'agiunta 15 .
-2 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da l'artitgel 32 alinea 1 da la constituziun
-
-chantunala 16 e cuntrafan a questa lescha areguard la terminologia, areguard il termin per meds legals u areguard la
-garanzia da la via giudiziala, las po il cussegl grond adattar a questa lescha tras in'ordinaziun.
-Art.
-
-84
-
-Valaivladad limitada dal dretg vertent
-
-Uschenavant che las disposiziuns da questa lescha davart ils custs na pon betg vegnir applitgadas, valan vinavant ils
-suandants artitgels da la lescha davart la procedura en fatgs administrativs e constituziunals dals 3 d'october 1982, fin
-che disposiziuns legalas correspundentas entran en vigur:
-1.
-
-Art. 36:
-1 Las autoritads pon adossar a las persunas participadas ils custs per lur acts uffizials.
-2 Sche pliras persunas participadas han pretendì u chaschunà communablamain in act uffizial, stattan ellas bunas per
-
-ils custs en moda solidara, uschenavant che l'autoritad na decida nagut auter.
-
-3 Ils custs sa dividan en:
-
-2.
-
-a)
-
-la taxa dal stadi che vegn incassada per far diever d'ina autoritad;
+370.100
 
 b)
 
-las expensas da la chanzlia per emissiuns e per communicaziuns ch'èn colliadas cun acts uffizials;
+lescha davart la procedura en fatgs administrativs e constituziunals
+dals 3 d'october 1982 1).
+2
+Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas
+tras questa lescha, vegnan applitgadas las disposiziuns correspundentas da
+questa lescha.
+Art. 83
+1
+Midada dal dretg
+La midada da leschas vegn reglada en l'agiunta 2).
+vertent
+2
+Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas
+da l'artitgel 32 alinea 1 da la constituziun chantunala 3) e cuntrafan a questa lescha areguard la terminologia, areguard il termin per meds legals u
+areguard la garanzia da la via giudiziala, las po il cussegl grond adattar a
+questa lescha tras in'ordinaziun.
+Art. 84
+Uschenavant che las disposiziuns da questa lescha davart ils custs na pon Valaivladad limidal dretg
+betg vegnir applitgadas, valan vinavant ils suandants artitgels da la lescha tada
+vertent
+davart la procedura en fatgs administrativs e constituziunals dals 3 d'october 1982, fin che disposiziuns legalas correspundentas entran en vigur:
+1. Art. 36:
+1
+Las autoritads pon adossar a las persunas participadas ils custs per
+lur acts uffizials.
+2
+Sche pliras persunas participadas han pretendì u chaschunà communablamain in act uffizial, stattan ellas bunas per ils custs en moda solidara, uschenavant che l'autoritad na decida nagut auter.
+3
+Ils custs sa dividan en:
+a) la taxa dal stadi che vegn incassada per far diever d'ina autoritad;
+b) las expensas da la chanzlia per emissiuns e per communicaziuns
+ch'èn colliadas cun acts uffizials;
+c) las expensas en daner blut che cumpiglian cunzunt ils custs da
+translaziuns, ils onuraris d'expertas e d'experts ed autras expensas
+che vegnan chaschunadas tras la procedura.
+2. Art. 40:
+1
+Il rom per la taxa dal stadi sa chatta tranter 10 francs e 20 000 francs.
+L'autezza da las taxas per emissiuns e per communicaziuns sco er l'indemnisaziun da las expensas en daner blut vegnan regladas da la regenza en l'ordinaziun.
+1) CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
+2) l'agiunta n'è betg publitgada en il DG; vesair CUL 2006, FUC 2006 3308 ss.
+3) DG 110.100
 
-c)
+1-7-2009
 
-las expensas en daner blut che cumpiglian cunzunt ils custs da translaziuns, ils onuraris d'expertas e
-d'experts ed autras expensas che vegnan chaschunadas tras la procedura.
+23
 
-Art. 40:
-1 Il rom per la taxa dal stadi sa chatta tranter 10 francs e 20 000 francs. L'autezza da las taxas per emissiuns e per
+370.100
 
-communicaziuns sco er l'indemnisaziun da las expensas en daner blut vegnan regladas da la regenza en
-l'ordinaziun.
-2 Entaifer il rom da las taxas sto la taxa dal stadi vegnir calculada tenor la dimensiun e tenor la difficultad da la
-
-chaussa sco er tenor l'interess e tenor la capacitad economica da la persuna ch'è obligada da surpigliar ils custs.
-Art.
-
-85
+Lescha davart la giurisdicziun administrativa (LGA)
+Entaifer il rom da las taxas sto la taxa dal stadi vegnir calculada
+tenor la dimensiun e tenor la difficultad da la chaussa sco er tenor
+l'interess e tenor la capacitad economica da la persuna ch'è obligada
+da surpigliar ils custs.
+2
 
 Dretg transitoric
 
-1 Proceduras pendentas il mument da l'entrada en vigur da questa lescha vegnan manadas a fin da l'instanza respectiva
+Referendum ed
+entrada en vigur
 
-tenor il dretg vertent.
-2 La contestabladad e la procedura da meds legals sa drizzan tenor il dretg nov, sch'il termin per meds legals n'è anc
-
-betg scadì il mument da l'entrada en vigur dal dretg nov.
-3 Il termin per contestar relaschs legislativs cumenza cun l'entrada en vigur da questa lescha.
-
-Art.
-
-86
-
-Referendum ed entrada en vigur
-
-1 Questa lescha è suttamessa al referendum facultativ 17 .
-2 La regenza fixescha il termin da l'entrada en vigur 18 .
-3
-
-19 L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la constituziun chantunala dals 31 d'avust
-
-2006 è vegnida acceptada. Sch'ella vegn refusada, survegn la disposiziun la suandanta formulaziun: Per proceduras
-davant la dretgira administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e per communitgar
-la decisiun sco er l'indemnisaziun da las expensas en daner blut.
-annotaziun finala
+Art. 85
 1
-
-PCG 2006/2007, 205
-
+Proceduras pendentas il mument da l'entrada en vigur da questa lescha
+vegnan manadas a fin da l'instanza respectiva tenor il dretg vertent.
 2
-
-DG 110.100
-
+La contestabladad e la procedura da meds legals sa drizzan tenor il dretg
+nov, sch'il termin per meds legals n'è anc betg scadì il mument da l'entrada
+en vigur dal dretg nov.
 3
+Il termin per contestar relaschs legislativs cumenza cun l'entrada en
+vigur da questa lescha.
+4 1)
+La surannaziun dals process gratuits ch'èn vegnids concedids avant che
+la revisiun parziala da la lescha davart las advocatas ed ils advocats dals
+21 d'october 2008 è entrada en vigur, cumenza cur che questa lescha entra
+en vigur.
+Art. 86
+1
+Questa lescha è suttamessa al referendum facultativ 2).
+2
+La regenza fixescha il termin da l'entrada en vigur 3).
+3 4)
+L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la
+constituziun chantunala dals 31 d'avust 2006 è vegnida acceptada. Sch'ella
+vegn refusada, survegn la disposiziun la suandanta formulaziun: Per proceduras davant la dretgira administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e per communitgar la decisiun sco
+er l'indemnisaziun da las expensas en daner blut.
 
-pagina 457
+1) integraziun tenor l'art. 20 cifra 6 da la lescha davart las advocatas ed ils advo-
 
-4
+cats, DG 310.100; entrà en vigur il 1. d'avrigl 2009
+2) il termin da referendum è scadì ils 13 da december 2006; entaifer quest termin
 
-DG 173.000
+n'èn vegnids inoltrads nagins referendums
+3) messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
+4) la revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 è vegnida
 
-5
+acceptada dal pievel ils 26 da november 2006
 
-integraziun tenor l'art. 17 cifra 3 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
-2007
+24
 
-6
-
-nova numeraziun da las lit. d – g tenor l'art. 17 cifra 3 da la lescha davart la responsabladad dal stadi, DG170.050; entrà
-en vigur il 1. da matg 2007
-
-7
-
-CS 831.40
-
-8
-
-CS 961.01
-
-9
-
-DG 370.120
-
-10
-
-DG 370.110
-
-11
-
-CS 281.1
-
-12
-
-CS 311
-
-13
-
-CUL 1967, 339; CUL 1985, 1569; CUL 1995, 3407 e CUL 2006, FUC 2006 689; DG 370.100
-
-14
-
-CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
-
-15
-
-l'agiunta n'è betg publitgada en il DG; vesair CUL 2006, FUC 2006 3308 ss.
-
-16
-
-DG 110.100
-
-17
-
-il termin da referendum è scadì ils 13 da december 2006 senza ch'el saja vegnì duvrà
-
-18
-
-messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
-
-19
-
-la revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 è vegnida acceptada dal pievel ils 26 da
-november 2006
+1-7-2009
