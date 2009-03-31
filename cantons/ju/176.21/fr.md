@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46953/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/46955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -2971,7 +2971,10 @@ Prolongation d'un permis limité
 Fr.
 1.16.
 
-1.17.34)
+1.16a.38)
+1.16b.
+
+1.17.
 
 1.18.
 
@@ -2983,9 +2986,9 @@ Fr.
 
 1.22.
 
-1.23.
+38)
 
-1.24.
+34)
 
 Remise ou échange de plaques
 blanches, vertes, bleues, brunes,
@@ -2993,6 +2996,10 @@ temporaires, CD, de plaques
 échues pour collections :
 la paire
 la pièce
+Attribution de numéros d'immatriculation sur demande du détenteur
+Attribution de numéros d'immatriculation par voie d'enchères :
+montant de l'enchère, mais au
+minimum
 Dépôt de plaques par le détenteur,
 restitution de plaques étrangères :
 une plaque
@@ -3023,16 +3030,10 @@ Mesure de bruit, de l'opacité des
 fumées Diesel et contrôle des gaz
 d'échappement, par objet et selon
 temps consacré
-Essais divers de freinage,
-d'accélération, de démarrage, etc.,
-effectués sur route ou sur banc
-d'essai, selon catégorie du véhicule
-et temps consacré
-Etalonnage du tachymètre, selon
-catégorie, temps consacré et
-appareillage utilisé
 
-40.30.-
+40.30.200.-
+
+200.-
 
 28.49.-
 
@@ -3052,6 +3053,22 @@ appareillage utilisé
 
 500.-
 
+33
+
+176.21
+1.23.
+
+1.24.
+
+Essais divers de freinage,
+d'accélération, de démarrage, etc.,
+effectués sur route ou sur banc
+d'essai, selon catégorie du véhicule
+et temps consacré
+Etalonnage du tachymètre, selon
+catégorie, temps consacré et
+appareillage utilisé
+
 30.- à
 
 500.-
@@ -3060,7 +3077,7 @@ appareillage utilisé
 
 50.-
 
-33
+34
 
 176.21
 
@@ -3234,7 +3251,7 @@ par type)
 
 27.-
 
-34
+35
 
 176.21
 Fr.
@@ -3321,7 +3338,7 @@ conducteurs de camions
 
 60.-
 
-35
+36
 
 176.21
 Fr.
@@ -3401,7 +3418,7 @@ B, B1
 
 463.-
 
-36
+37
 
 176.21
 Fr.
@@ -3471,7 +3488,7 @@ B, B1, C1, D, D1
 
 658.-
 
-37
+38
 
 176.21
 Fr.
@@ -3536,7 +3553,7 @@ transport professionnel de personnes
 
 295.268.279.-
 
-38
+39
 
 176.21
 Fr.
@@ -3599,7 +3616,7 @@ s'acquitteront des émoluments selon chiffre
 
 101.152.202.-
 
-39
+40
 
 176.21
 Fr.
@@ -3655,7 +3672,7 @@ utilisées
 
 500.-
 
-40
+41
 
 176.21
 
@@ -3754,7 +3771,7 @@ a) bateaux à moteur et
 
 100.-
 
-41
+42
 
 176.21
 
@@ -3833,7 +3850,7 @@ d'acceptation de la demande.
 
 100.50.-
 
-42
+43
 
 176.21
 Fr.
@@ -3895,7 +3912,7 @@ au-dessus de 1 000 cm2
 
 500.70.100.70.100.-
 
-43
+44
 
 176.21
 Fr.
@@ -3956,7 +3973,7 @@ l'émolument est augmenté de Fr. 20.par intervention supplémentaire.
 
 300.- à 10 000.-
 
-44
+45
 
 176.21
 Fr.
@@ -4013,7 +4030,7 @@ OCR, par véhicule ou train routier
 
 120.-
 
-45
+46
 
 176.21
 Fr.
@@ -4084,7 +4101,7 @@ rejet)
 
 500.-
 
-46
+47
 
 176.21
 Fr.
@@ -4130,7 +4147,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le premier vice-président : Jean-François Roth
 Le secrétaire : Jean-Claude Montavon
 
-47
+48
 
 176.21
 1)
@@ -4224,7 +4241,7 @@ service, l'utilisation et le renouvellement de certains équipements médicaux
 33)
 RSJU 810.06
 
-48
+49
 
 176.21
 34)
@@ -4241,5 +4258,8 @@ Abrogé par le ch. l du décret du 16 décembre 2005, en vigueur depuis le 1er j
 Abrogé(s) par le ch. lX de l'annexe à la loi du 22 novembre 2006 portant application
 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
 211.2), en vigueur depuis le 1er janvier 2007
+38)
+Introduit par le ch. l du décret du 19 décembre 2008, en vigueur depuis le 1er avril
+2009
 
-49
+50
