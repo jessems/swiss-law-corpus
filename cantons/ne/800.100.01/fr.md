@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2006-09-27"
-source: "https://www.lexfind.ch/tolv/57503/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/57504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -17,9 +17,11 @@ août
 Règlement
 sur l'autorisation d'exploitation
 et la surveillance des institutions
+§
 
 Etat au
-27 septembre 2006
+er
+1 avril 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -42,6 +44,7 @@ le cadre de leur surveillance par l'Etat.
 
 Il vise à protéger la santé des patient-e-s et de la population ainsi qu’à garantir
 des soins appropriés de qualité.
+
 Autorités
 compétentes
 
@@ -52,10 +55,12 @@ des institutions au sens de l'article 81 de la loi de santé.
 2
 
 Pour l'exécution de ses tâches, il dispose du service de la santé publique (ciaprès: le service) qui peut faire appel à des experts.
+
 3
 
 Sur décision du Conseil d'Etat, le département peut déléguer, de cas en cas,
 cette compétence à un autre département.
+
 Catégories
 d'institutions
 
@@ -64,7 +69,9 @@ d'accueil (ci-après: les institutions) se répartissent dans les catégories
 suivantes:
 a) les services de prévention et de conseil;
 b) les services d'aide et de soins à domicile et les centres régionaux de santé;
-FO 2002 No 63
+o
+
+§FO 2002 N 63
 1)
 RS 832.10
 2)
@@ -96,20 +103,22 @@ visée à l'article 3, sont soumises à autorisation du département.
 En cas d'extension ou de transformation d'une institution déjà autorisée, le
 département doit être informé à l'avance de manière à s'assurer que les
 conditions d'octroi de l'autorisation sont toujours remplies.
+
 3
 
 En cas de changement de la personne responsable, le département doit être
 informé à l'avance de manière à ce que les conditions d'octroi de l'autorisation
 figurant à l'article 5, lettre a, soient remplies.
+
 Conditions de
 l'octroi
 
-Art. 5 1L'autorisation est délivrée à l'institution qui, en fonction de sa mission
+Art. 55) 1L'autorisation est délivrée à l'institution qui, en fonction de sa mission
 et des prestations qu'elle offre, démontre que:
 a) elle est dirigée par une ou des personnes de moins de 65 ans dans les
 institutions reconnues d'utilité publique, respectivement de 70 ans au plus
 dans les institutions privées, qui possèdent la formation ou les titres
-nécessaires. L'article 56 de la loi de santé s'applique par analogie;
+nécessaires. L'article 56a de la loi de santé s'applique par analogie;
 b) son organisation est adéquate et respecte les droits des patients au sens de
 la loi de santé;
 c) elle dispose du personnel qualifié en nombre suffisant;
@@ -123,12 +132,21 @@ francs par cas.
 
 Dans le cas où une institution est exploitée en raison individuelle,
 l'autorisation est attribuée nommément à son directeur ou à sa directrice.
+
 3
 
 L'institution s'engage à fournir les données requises à l'élaboration des
 statistiques fédérales et cantonales ainsi que toutes autres données
 nécessaires à la politique de santé publique. Les dispositions de la loi fédérale
 sur la protection des données demeurent réservées.
+
+5)
+
+2
+
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+
+800.100.01
 Directives, normes Art. 6 1Les directives des associations professionnelles et les normes de
 de qualité
 qualité reconnues selon les catégories d'institutions sont applicables.
@@ -140,9 +158,6 @@ plaintes
 
 département.
 
-2
-
-800.100.01
 CHAPITRE 2
 Procédure
 Demande
@@ -180,6 +195,7 @@ l'institution.
 
 Le service peut requérir d'autres documents ou renseignements nécessaires
 à l'instruction du dossier en fonction des caractéristiques de chaque institution.
+
 Décision
 
 Art. 10 L'autorisation d'exploitation est délivrée par le département sur
@@ -204,6 +220,9 @@ délivrée à titre provisoire.
 
 Les dispositions spécifiques par catégorie d'institutions sont réservées.
 
+3
+
+800.100.01
 Durée et
 renouvellement
 
@@ -218,9 +237,6 @@ L'autorisation est octroyée en principe pour cinq ans.
 Elle est renouvelée pour autant que les conditions de son octroi soient
 toujours remplies.
 
-3
-
-800.100.01
 CHAPITRE 4
 Devoir d'information de l'institution à l'égard des bénéficiaires
 Information
@@ -235,6 +251,7 @@ que de la procédure interne de gestion des plaintes.
 Elles ont également l'obligation de préciser les limitations de l'hébergement et
 des conditions financières, ainsi que les éventuelles particularités de la prise
 en charge s'agissant des soins et des traitements médicaux prodigués.
+
 3
 
 L'information en cas d'admission en urgence est réservée.
@@ -261,6 +278,7 @@ l'institution, aux dossiers du personnel et des patient-e-s, résidant-e-s ou
 bénéficiaires, sous réserve des dispositions fédérales et cantonales sur la
 protection des données. Il peut entendre le personnel ainsi que les patient-e-s,
 résidant-e-s ou bénéficiaires.
+
 3
 
 Si la présence de la direction est requise lors de l'inspection, le service l'en
@@ -283,6 +301,10 @@ d) si la sécurité des patient-e-s, résidant-e-s ou bénéficiaires n'est plus
 garantie;
 e) si les droits du ou de la patient-e, résidant-e ou bénéficiaire ne sont pas
 respectés;
+
+4
+
+800.100.01
 f) en cas de manquements graves ou répétés dans l’organisation ou la
 gestion de l’institution, qui en compromettent la mission.
 2
@@ -290,19 +312,18 @@ gestion de l’institution, qui en compromettent la mission.
 Si la ou les personnes responsables ne remédient pas à la situation aux
 conditions et dans les délais fixés par le département, l’autorisation est retirée.
 
-4
-
-800.100.01
 3
 
 Dans les cas particulièrement graves, le département ordonne sans délai le
 retrait de l'autorisation et la fermeture immédiate de l'institution.
+
 4
 
 Lorsque le retrait de l’autorisation entraîne le transfert de patient-e-s ou de
 résidant-e-s dans d’autres institutions, le département peut en assurer
 l’organisation, les frais pouvant être mis à la charge de la ou des personnes
 responsables.
+
 Décision
 
 Art. 17 1Les limitations ou les retraits de l'autorisation font l'objet d'une
@@ -354,13 +375,14 @@ d) les horaires d’intervention.
 Le service doit être constitué d’au moins trois personnes et disposer de locaux
 adéquats et équipés, en termes de réception, de stockage de matériel, de
 travail et de rencontre.
-Forme juridique
-
-Art. 21 L'exploitation en raison individuelle n'est pas admise.
 
 5
 
 800.100.01
+Forme juridique
+
+Art. 21 L'exploitation en raison individuelle n'est pas admise.
+
 Conditions
 supplémentaires
 pour les services
@@ -395,11 +417,9 @@ Les soins de base délégués et les autres prestations au sens de l'article 19 
 présent règlement sont effectués par du personnel disposant des qualifications
 requises à cet effet.
 Evaluation;
-Art. 24
-méthode reconnue
+Art. 24 Les services d'aide et de soins à domicile appliquent la méthode
+méthode reconnue d’évaluation des besoins et d’allocation des ressources reconnue par le
 
-Les services d'aide et de soins à domicile appliquent la méthode
-d’évaluation des besoins et d’allocation des ressources reconnue par le
 canton.
 
 Section 3: Centres régionaux de santé
@@ -415,7 +435,7 @@ de protection de la grossesse.
 Forme juridique
 
 Art. 26 Les centres régionaux de santé sont organisés sous la forme juridique
-de la fondation au sens des articles 80 et suivants du code civil5).
+de la fondation au sens des articles 80 et suivants du code civil6).
 
 Organisation
 
@@ -437,21 +457,22 @@ Sont considérés comme structures d'hébergement:
 
 a) les foyers de jour;
 b) les familles d'accueil;
-c) les appartements protégés;
-d) les homes;
-e) les homes médicalisés.
-5)
+6)
 
 6
 
 RS 210
 
 800.100.01
+c) les appartements protégés;
+d) les homes;
+e) les homes médicalisés.
 3
 
 Les établissements spécialisés prenant en charge des personnes sujettes à
 des conduites addictives et tributaires de soins sont soumis à l'arrêté
-spécifique sur la surveillance des institutions, du 16 août 19996).
+spécifique sur la surveillance des institutions, du 16 août 19997).
+
 Foyers de jour
 
 Art. 29 1Les foyers de jour sont des structures qui accueillent des personnes
@@ -461,10 +482,12 @@ animation, voire des soins.
 
 Le ou la titulaire de l'autorisation doit justifier d'une formation en ergothérapie,
 en animation socio-culturelle ou dans le domaine médico-social.
+
 3
 
 La dotation en personnel d'encadrement et d'animation doit être au moins de
 0,25 employé-e par journée de personne accueillie.
+
 Familles d'accueil
 
 Art. 30 1Les familles d'accueil sont des personnes ou familles qui accueillent
@@ -474,6 +497,7 @@ prestataires de soins au sens de la LAMal.
 
 Dans les familles d'accueil, la dotation en personnel doit être au moins de
 0,30 employé-e par personne hébergée.
+
 Appartements
 protégés
 
@@ -481,7 +505,7 @@ Art. 31 1Les appartements protégés sont des immeubles ou parties
 d'immeubles spécialement aménagés pour loger des personnes ayant besoin
 d'une aide médico-sociale et respectant les normes applicables selon la loi
 fédérale encourageant la construction et l'accession à la propriété de
-logements, du 4 octobre 19747), et ses ordonnances d'exécution.
+logements, du 4 octobre 19748), et ses ordonnances d'exécution.
 2
 
 Les organisations qui gèrent de tels appartements garantissent et
@@ -501,6 +525,7 @@ d'installations médicales.
 Ils sont reconnus en qualité de prestataires de soins qui peuvent accueillir
 plus de quatre résidant-e-s semi-dépendant-e-s (degrés 1 à 5 de la Méthode
 "Planification informatisée des soins infirmiers requis" (PLAISIR)).
+
 Homes
 médicalisés
 
@@ -512,13 +537,9 @@ surveillance ou des soins mais non une hospitalisation.
 
 Leur équipement se compose de mobilier et d'installations sanitaires et
 thérapeutiques adaptés à leur mission.
-3
 
-Ils sont reconnus en qualité de prestataires de soins qui peuvent accueillir
-plus de quatre résidant-e-s dépendant-e-s (degrés PLAISIR 1 à 8).
-
-6)
 7)
+8)
 
 RSN 802.6
 RS 843
@@ -526,6 +547,11 @@ RS 843
 7
 
 800.100.01
+3
+
+Ils sont reconnus en qualité de prestataires de soins qui peuvent accueillir
+plus de quatre résidant-e-s dépendant-e-s (degrés PLAISIR 1 à 8).
+
 Méthode PLAISIR
 
 Art. 34 On entend par "Planification informatisée des soins infirmiers requis"
@@ -545,11 +571,12 @@ autant qu'ils appliquent la méthode PLAISIR.
 
 Restent réservées les conditions d'octroi de l'autorisation de tenir une
 pharmacie privée.
+
 b) pour les
 personnes
 responsables
 
-Art. 368) 1La personne responsable de la gestion de l'institution au sens de
+Art. 369) 1La personne responsable de la gestion de l'institution au sens de
 l’article 5, lettre a, du présent règlement doit:
 a) être au bénéfice d’un des titres suivants:
 – diplôme sanctionnant des formations aux professions sociales ou de la
@@ -573,7 +600,7 @@ Changement de
 personne
 responsable
 
-Art. 379) 1En dérogation à l’article 36, alinéa 1, du présent règlement, en cas
+Art. 3710) 1En dérogation à l’article 36, alinéa 1, du présent règlement, en cas
 de changement de personne responsable de l’institution, le département peut,
 à titre provisoire pour une durée de 5 ans au plus, non renouvelable,
 reconnaître comme nouveau responsable une personne qui est admise à la
@@ -583,22 +610,20 @@ formation de direction d’institutions éducatives, sociales et médico-sociale
 En cas de non-obtention du diplôme ou du certificat postgrade HES de
 direction d’institutions éducatives, sociales et médico-sociales, l’autorisation
 provisoire devient caduque.
-Personnel
 
-Art. 3810) 1La dotation minimale en personnel doit être la suivante dans les
-homes et les homes médicalisés:
-
-8)
-
-Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
-Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
-10)
-Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
 9)
+10)
 
 8
 
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+
 800.100.01
+Personnel
+
+Art. 3811) 1La dotation minimale en personnel doit être la suivante dans les
+homes et les homes médicalisés:
 a) personnel socio-hôtelier et d’administration, direction et personnel
 spécifiquement dévolu à l’animation compris: 0,25 poste par personne
 hébergée;
@@ -620,10 +645,12 @@ Dans les homes médicalisés, une présence en personnel infirmier diplômé
 d’au moins 8 heures par jour doit être assurée entre 7h00 et 20h00. Le reste
 du temps doit être couvert par un piquet. La personne de piquet doit être
 atteignable en tout temps et en mesure d’intervenir dans les 30 minutes.
+
 4
 
 Une présence constante de personnel soignant 24 heures sur 24 et 7 jours
 sur 7 est exigée.
+
 Nombre de
 résidant-e-s:
 surfaces et
@@ -657,14 +684,19 @@ a) un lavabo par chambre;
 b) un vidoir par unité de soins ou par étage dans les homes médicalisés;
 c) un bureau par unité de soins pouvant également tenir lieu de pharmacie
 dans les homes et les homes médicalisés;
+
+11)
+
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+
+9
+
+800.100.01
 d) un ascenseur accessible aux fauteuils roulants et aux brancards de
 dimensions minimales de 1,10 x 2,10 m pour les homes médicalisés.
 L'ascenseur doit être pourvu de portes automatiques internes et externes;
 e) un système d'appel du personnel, fixe dans les chambres ou mobile pour
 chaque résidant-e, et installé dans tous les sanitaires de l'établissement;
-9
-
-800.100.01
 f) des moyens de séparation visant à préserver l'intimité des personnes
 hébergées dans les chambres à deux lits;
 g) des locaux communs en nombre adéquat et suffisamment diversifiés.
@@ -672,12 +704,14 @@ g) des locaux communs en nombre adéquat et suffisamment diversifiés.
 
 L'organisation des locaux et des circulations doit respecter les règles émises
 par les services compétents dans le domaine de l'hygiène.
+
 3
 
 Les barrières architecturales limitant les déplacements des personnes
 handicapées ne sont pas admises dans les homes médicalisés; elles sont à
 éviter dans les homes. Les normes SN 521.500 éditées par l'Association
 suisse des invalides sont applicables.
+
 Dispositions
 particulières
 
@@ -711,20 +745,20 @@ Section 1: Définitions
 Hôpitaux et
 cliniques
 
+10
+
 Art. 43 Les hôpitaux et cliniques ainsi que les centres de soins et de
 réadaptation sont des institutions qui accueillent et traitent des personnes dont
 l’état de santé physique, psychique ou mentale nécessite des soins aigus ou
 de réadaptation de nature médicale; ils se répartissent dans les catégories
 suivantes:
+
+800.100.01
 a) soins physiques aigus;
 b) soins psychiatriques;
 c) transition dans le domaine des soins physiques (centres de soins et de
 réadaptation - CSR);
 d) transition dans le domaine des soins psychiatriques;
-
-10
-
-800.100.01
 e) soins palliatifs.
 Service de garde
 ou de piquet
@@ -762,6 +796,7 @@ la pertinence et de la qualité des soins fournis aux patients.
 
 Les directions médicales et des soins infirmiers sont subordonnées à la
 direction générale de l'institution.
+
 3
 
 La personne responsable des soins infirmiers doit justifier d'une activité de
@@ -785,18 +820,20 @@ Art. 49 1La surface brute par lit ne doit pas être inférieure à 40 m2. Celle-
 est constituée de la surface hors tout du ou des bâtiments de l'institution, y
 compris les éléments de la construction, les circulations horizontales et
 verticales ainsi que les locaux techniques.
+
+11
+
+800.100.01
 2
 
 Dans les combles ou sous-pentes, la surface n'est comptée qu'à partir d'une
 hauteur de 1,50 m; les vides d'escaliers ou vides entre étages ne sont déduits
 que s'ils sont importants.
+
 3
 
 Ne sont pas comprises dans la surface brute:
 
-11
-
-800.100.01
 a) les surfaces non chauffées (balcons, couloirs de liaison ou escaliers
 extérieurs, passages couverts, combles ou abris non utilisables ou
 difficilement accessibles, vides techniques);
@@ -813,11 +850,13 @@ par l'Association suisse des invalides sont applicables.
 
 Les couloirs destinés à la circulation des patients ne doivent pas être d’une
 largeur inférieure à 1,60 m.
+
 3
 
 Le nombre d’ascenseurs et de monte-lits exigé dépend du nombre d’étages et
 du nombre de lits par étage. Ils doivent être pourvus de portes automatiques
 internes et externes.
+
 Circulation du
 matériel
 
@@ -852,29 +891,26 @@ Chambres
 
 Art. 54 1Les surfaces des chambres, WC et locaux sanitaires non compris, ne
 doivent pas être inférieures aux normes suivantes:
-–
-–
-–
-–
-2
+– chambre à 1 lit ...............................................................
+– chambre à 2 lits ..............................................................
+– chambre à 3 lits ..............................................................
 
-chambre à 1 lit .................................................................
-chambre à 2 lits ...............................................................
-chambre à 3 lits ...............................................................
-chambre à 4 lits ...............................................................
+12
 
 12 m2
 19 m2
 26 m2
+
+800.100.01
+– chambre à 4 lits ..............................................................
+
 33 m2
+
+2
 
 Chaque chambre doit disposer d’un lavabo et, par lit, d’une table de nuit et
 d’une armoire. Son agencement doit permettre de respecter l’intimité des
 personnes hospitalisées.
-
-12
-
-800.100.01
 3
 
 Dans les hôpitaux et les cliniques pour soins physiques ainsi que les CSR,
@@ -884,6 +920,7 @@ gaz médicaux.
 
 Les installations doivent correspondre aux normes de l'Association suisse
 pour la technique du soudage (ASS).
+
 5
 
 Les hôpitaux et les cliniques pour soins physiques doivent prévoir un dispositif
@@ -938,6 +975,9 @@ f) immunologie;
 g) microbiologie;
 h) parasitologie;
 i) radiologie.
+13
+
+800.100.01
 Laboratoires
 d’analyses
 médicales
@@ -945,10 +985,6 @@ médicales
 Art. 59 1Les laboratoires d’analyses médicales sont des institutions
 parahospitalières qui fournissent des prestations au sens de l'article 58, alinéa
 2, lettres b à g. Ils se répartissent dans les catégories suivantes:
-
-13
-
-800.100.01
 a) les laboratoires de cabinets médicaux;
 b) les laboratoires de pharmacie d’officine;
 c) les laboratoires de groupe;
@@ -970,6 +1006,7 @@ prestations au sens de l'article 58, alinéa 2, lettre a, du présent règlement
 
 Les instituts de radiologie sont des institutions qui fournissent des prestations
 au sens de l'article 58, alinéa 2, lettre h, du présent règlement.
+
 Laboratoires de
 cabinets
 médicaux, de
@@ -992,6 +1029,7 @@ Un laboratoire de groupe exploité par plus de cinq médecins praticiens doit
 être placé sous la supervision d'un spécialiste au bénéfice du titre FAMH ou
 d'un autre titre reconnu et jugé équivalent. Il ne peut fournir des prestations à
 des tiers ne faisant pas partie du groupe.
+
 Laboratoires
 d’hôpitaux et
 laboratoires
@@ -1012,6 +1050,7 @@ peuvent être placés sous la responsabilité d’un-e laborantin-e médical-e,
 supervisé-e par un-e chef-fe de laboratoire titulaire d'un titre FAMH. Cette
 personne responsable ne peut pas superviser plus de cinq laboratoires
 d’hôpitaux.
+
 Laboratoires
 privés
 
@@ -1046,16 +1085,17 @@ Voies de droit
 
 Art. 66 Sous réserve des dispositions particulières prévues par la loi de
 santé, la procédure et les voies de droit sont régies par loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197911).
+la juridiction administratives (LPJA), du 27 juin 197912).
 
 Dispositions
-pénales et
+pénales, mesures
+administratives et
 mesures
-administratives
+disciplinaires
 
-Art. 67 Les dispositions pénales ainsi que les mesures administratives
-prévues aux articles 122 et 123 de la loi de santé sont applicables au présent
-règlement.
+Art. 6713) Les dispositions pénales, les mesures administratives ainsi que les
+mesures disciplinaires prévues aux articles 122, 123 et 123b de la loi de santé
+sont applicables au présent règlement.
 
 TITRE V
 Dispositions d'exécution, transitoires et finales
@@ -1069,18 +1109,20 @@ nouvelles exigences.
 
 Sous réserve des dispositions particulières, les institutions de santé existantes
 ont un délai de trois ans pour s’adapter aux exigences du présent règlement.
+
 3
 
 Pendant cette période transitoire, le département décide, au besoin, des
 modalités particulières d’autorisation d’exploitation.
+
 Abrogation
 
 Art. 69 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement provisoire sur les hôpitaux, cliniques et établissements
-spécialisés dans le canton de Neuchâtel, du 3 juillet 199612);
+spécialisés dans le canton de Neuchâtel, du 3 juillet 199614);
 b) l'arrêté concernant la surveillance des structures d'hébergement et d'accueil
 de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
-200013).
+200015).
 
 Entrée en vigueur
 et publication
@@ -1096,12 +1138,14 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11)
+12)
 
 RSN 152.130
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+14)
 FO 1996 N° 51
-13)
+15)
 FO 2000 N° 4
-12)
+13)
 
 15
