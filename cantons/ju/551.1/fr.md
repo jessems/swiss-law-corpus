@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.1"
 title: "Loi sur la police cantonale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50499/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/50501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9547"
 format: "pdf"
 ---
@@ -177,11 +177,14 @@ l'informatique.
 Etat-major
 
 Art. 12 L'état-major de la police cantonale comprend :
-a) le commandant de la police cantonale;
-b) le chef de la gendarmerie territoriale, l'adjoint de celui-ci et le chef de la
-section des opérations et de la circulation;
-c) le chef de la police judiciaire et le remplaçant de celui-ci.
+a)
+b)
 
+le commandant de la police cantonale;
+le chef de la gendarmerie territoriale, l'adjoint de celui-ci et le chef de la
+section des opérations et de la circulation;
+c) le chef de la police judiciaire et le remplaçant de celui-ci;
+d)7) le chef de la Section de la protection de la population et de la sécurité.
 Officiers de
 police
 
@@ -195,8 +198,9 @@ Les officiers de la police judiciaire ont le grade de commissaire, selon la
 répartition fixée dans une ordonnance du Gouvernement.
 3
 
-Le commandant et le chef de la police judiciaire sont, de par leur fonction,
-officiers de la police cantonale.
+Le commandant de la police cantonale, le chef de la police judiciaire et le
+chef de la Section de la protection de la population et de la sécurité sont, de
+par leur fonction, officiers de la police cantonale.8)
 4
 
 Le Code de procédure pénale de la République et Canton du Jura2) fixe
@@ -224,7 +228,6 @@ Mission
 
 Art. 16 1 La gendarmerie territoriale veille au maintien de la sécurité et de
 l'ordre publics.
-
 4
 
 551.1
@@ -537,12 +540,18 @@ Le vice-chancelier : Jean-Claude Montavon
 5)
 6)
 
+7)
+8)
+
 RSJU 101
 RSJU 321.1
-RSJU 173.11.3
+RSJU 173.111.3
 RSJU 173.11
 1er janvier 2005
 Nouvelle teneur selon le ch. Xlll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+Introduite par le ch. I de la loi du 19 décembre 2008, en vigueur depuis le 1er avril 2009
+Nouvelle teneur selon le ch. I de la loi du 19 décembre 2008, en vigueur depuis le
+1er avril 2009
 
 10
