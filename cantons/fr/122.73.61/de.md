@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20720/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/20722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
 format: "pdf"
 ---
@@ -24,21 +24,34 @@ auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
+
 Stiftung des Sozialfonds
-Der Sozialfonds ist eine öffentlich-rechtliche Stiftung, für die der
-Vorbehalt von Artikel 59 des Schweizerischen Zivilgesetzbuches zur
-Anwendung gelangt.
+
+Der Sozialfonds ist eine öffentlich-rechtliche Stiftung, für die der Vorbehalt
+von Artikel 59 des Schweizerischen Zivilgesetzbuches zur Anwendung
+gelangt.
 Art. 2
+
 Öffnung und Äufnung des Stiftungsfonds
+
 1 Der Stiftungsfonds wird mit dem im Zeitpunkt des Inkrafttretens dieses
+
 Reglementes vorhandenen Guthaben des Sozialfonds eröffnet.
 2 Er wird vom Staat entsprechend dem Bedarf und den Möglichkeiten des
+
 Budgets geäufnet.
-3 Die Guthaben des Stiftungsfonds sind bei der Finanzverwaltung
+Die Guthaben des Stiftungsfonds sind bei der Finanzverwaltung
 hinterlegt.
+
+3
+
 Art. 3
+
 Zweck
-1 Die Stiftung bezweckt, einem Mitarbeiter, der sich vorübergehend in
+
+1
+
+Die Stiftung bezweckt, einem Mitarbeiter, der sich vorübergehend in
 finanziellen Schwierigkeiten befindet, materielle Hilfe zu gewähren, die es
 ihm ermöglicht, für seinen notwendigen Unterhalt und den Unterhalt seiner
 Familie aufzukommen.
@@ -63,10 +76,14 @@ Verwaltungsperiode ernannt. Sie können wiedergewählt werden. Der
 Vertreter des Personals wird auf Vorschlag der Vereinigung der
 Personalverbände des Staates ernannt.
 Art. 5
+
 b) Aufgaben
+
 1 Der Vorstand wird mit der Führung des Sozialfonds beauftragt.
 2 Er überwacht die allgemeine Anwendung dieses Reglementes.
-3 Wenn nötig schlägt er dem Staatsrat Änderungen der in diesem
+3
+
+Wenn nötig schlägt er dem Staatsrat Änderungen der in diesem
 Reglement erwähnten Beträge vor.
 4 Der Vorstand tritt mindestens einmal im Jahr zusammen.
 Art. 6
@@ -74,31 +91,36 @@ Art. 6
 Art der Hilfe
 a) Darlehen
 1 Die Stiftung erteilt ihre Hilfe in Form von Darlehen.
-2 In der Regel können die Darlehen 6000 Franken nicht übersteigen. Sie
+2 In der Regel können die Darlehen 10 000 Franken nicht übersteigen. Sie
 müssen nicht verzinst werden.
 3 Ausnahmsweise kann die Stiftung unter Berücksichtigung der materiellen
-Lage des Mitarbeiters Darlehen bis zu 15 000 Franken gewähren. In
-diesem Fall ist der Betrag, der 6000 Franken übersteigt, mit 3 % Zins
+Lage des Mitarbeiters Darlehen bis zu 25 000 Franken gewähren. In diesem
+Fall ist der Betrag, der 10 000 Franken übersteigt, mit 3 % Zins
 zurückzuzahlen.
 4 Wenn die Umstände es rechtfertigen, kann der Vorstand vom
 Darlehensnehmer die üblichen Sicherheitsgarantien verlangen (Bürgschaft,
 Versicherungspolice usw.).
-
 Art. 7
+
 b) Rückzahlung
+
 1 Die Rückzahlung erfolgt in der Regel durch monatliche Rückbehalte auf
+
 dem Gehalt des Mitarbeiters.
 2 Die Rückzahlungsfrist wird bei der Gewährung des Darlehens festgesetzt.
+
 Sie beträgt in der Regel höchstens vier Jahre.
 
 2
 
 Sozialfonds – R
 
+Art. 8
+
 122.73.61
 
-Art. 8
 c) Schenkung
+
 Befindet sich der Mitarbeiter ohne eigenes Verschulden in einer besonders
 schwierigen finanziellen Lage, so kann ausnahmsweise auf die
 Rückerstattung des Schuldensaldos verzichtet werden, sofern das Darlehen
@@ -122,10 +144,13 @@ für Personal und Organisation.
 2 Das Gesuch muss begründet sein und alle für die Beschlussfassung
 notwendigen Belege enthalten: die zu deckende Ausgabe, den Betrag des
 gewünschten Darlehens, allfällige Sicherheiten.
-
 Art. 11
+
 b) Prüfung und Stellungnahme
-1 Für die Prüfung der Anträge kann der Vorstand eine spezialisierte
+
+1
+
+Für die Prüfung der Anträge kann der Vorstand eine spezialisierte
 Schuldenberatungsstelle beiziehen. Die Kosten für die von dieser Stelle
 durchgeführten Analysen werden dem Fonds in Rechnung gestellt.
 2 Der Vorsteher des Amtes für Personal und Organisation gibt dem
@@ -137,15 +162,18 @@ Schuldenberatungsstelle durchgeführte Analyse.
 3 Der Entscheid wird dem Gesuchsteller spätestens innerhalb von dreissig
 Tagen nach Erhalt des hinlänglich begründeten Gesuchs mitgeteilt.
 Art. 12
+
 c) Beschlussform
+
 1 Der Entscheid wird dem Gesuchsteller schriftlich mitgeteilt.
+2 Wird das Gesuch abgelehnt, so ist der Entscheid kurz zu begründen.
+
 3
 
 Sozialfonds – R
 
 122.73.61
 
-2 Wird das Gesuch abgelehnt, so ist der Entscheid kurz zu begründen.
 3…
 
 Art. 13
