@@ -3,59 +3,60 @@ jurisdiction: "BE"
 number: "412.11"
 title: "Grossratsbeschluss betreffend die Festsetzung der Pfarrstellen für die bernischen Landeskirchen"
 lang: "fr"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/118252/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/118255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21480"
 format: "pdf"
 ---
 
 412.11
-16 janvier 1996
+28 janvier 2009
 
 Arrêté du Grand Conseil
-concernant la fixation des postes d'ecclésiastiques des Eglises
+concernant la fixation des postes d’ecclésiastiques des Eglises
 nationales bernoises
 Le Grand Conseil du canton de Berne,
-vu l'article 19, 1 er alinéa de la loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11] ,
+vu l’article 19, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11],
 sur proposition du Conseil-exécutif,
 arrête:
-Article premier
-Le nombre de postes d'ecclésiastiques ordinaires des Eglises nationales bernoises rémunérés par le
+
+Art. 1
+Postes d’ecclésiastiques
+Le nombre de postes d’ecclésiastiques ordinaires des Eglises nationales bernoises rémunérés par le
 canton est fixé comme suit:
 1.
 
 Eglise réformée évangélique
 
-39 130 pour cent,
+36 480 pour cent de postes
+d’ecclésiastiques
 
 2.
 
 Eglise catholique romaine
 
-4 700 pour cent,
+7 750 pour cent de postes
+d’ecclésiastiques et
+d’ecclésiastiques auxiliaires
 
 3.
 
 Eglise catholique chrétienne
 
-300 pour cent.
+280 pour cent de postes
+d’ecclésiastiques
 
 Art. 2
-L'Eglise catholique romaine dispose en outre de postes d'eccléciastiques auxiliaires à raison de 3400 pour
-cent.
+Abrogation d’un acte législatif
+L’arrêté du Grand Conseil du 16 janvier 1996 concernant la fixation des postes d’ecclésiastiques des
+Eglises nationales bernoises (RSB 412.11) est abrogé.
 Art. 3
-1 270 pour cent sont consacrés à l'aumônerie dans le cadre de la privation de liberté.
-2 En accord avec le service compétent de la Direction de la justice, des affaires communales et des
-
-affaires ecclésiastiques et les Eglises nationales, la Direction de la police et des affaires militaires gère la
-part des postes affectés à l'exécution des peines.
-Art. 4
-Le présent arrêté entre en vigueur en même temps que la révision de la loi sur l'organisation des cultes
-(intitulée à compter de cette date «loi sur les Eglises nationales bernoises [1. 7. 1996] »).
-Berne, 16 janvier 1996
+Entrée en vigueur
+Le présent arrêté du Grand Conseil entre en vigueur le 1er avril 2009.
+Berne, le 28 janvier 2009
 Au nom du Grand Conseil,
-le président: Emmenegger
+la présidente: Loosli-Amstutz
 le vice-chancelier: Krähenbühl
 Appendice
-Modifications
-16. 1. 1996 A ROB 96-28; en vigueur dès le 1. 7. 1996
+28.1.2009 AGC
+ROB 09–21; en vigueur dès le 1. 4. 2009
