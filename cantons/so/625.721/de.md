@@ -3,111 +3,95 @@ jurisdiction: "SO"
 number: "625.721"
 title: "Übereinkunft über die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet"
 lang: "de"
-version: "1977-01-01"
-source: "https://www.lexfind.ch/tolv/262241/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/262243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15869"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-625.721
-Übereinkunft über die Ausübung der
-Fischerei in der Aare, soweit diese die
-Grenze zwischen den Kantonen Aargau
-und Solothurn bildet
-Vom 9. August 1976 (Stand 1. Januar 1977)
+Übereinkunft über die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet
 
-Zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat
-des Kantons Solothurn
-ist gestützt auf Artikel 4 des Bundesgesetzes über die Fischerei vom 14. Dezember 1973
+Vom 16. Dezember 2008 (Stand 1. April 2009)
+
+Zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Solothurn ist
+
+gestützt auf Artikel 24 des Bundesgesetzes über die Fischerei vom 21. Juni 1991, § 20 des aargauischen Fischereigesetzes vom 15. Mai 1862 und § 21 des solothurnischen Fischereigesetzes vom 12. März 2008
+
 folgende Übereinkunft getroffen worden:
-§ 1
-1
-Als Grenze für die beidseitige Ausübung der Fischerei gilt überall die Mitte des Flussbettes (politische Grenze).
-§ 2
-1
-Während des Monates Januar ist der Gebrauch der Angel zum Fischfang
-verboten.
-2
-Im Staugebiet des Kraftwerkes Ruppoldingen, vom Stauwehr an aufwärts
-bis zur Höhe der Gemeindegrenze Boningen/Fulenbach (linkes Aareufer)
-und 300 m oberhalb der Gemeindegrenze Rothrist/Murgenthal (rechtes
-Aareufer), darf die Angelfischerei auf die nicht geschonten Fischarten während des ganzen Jahres ausgeübt werden.
-3
-Sofern diese Vereinbarung nichts Besonderes festlegt, gelten für den
-Fischfang im aargauischen Teil des Grenzgewässers die aargauischen Fischereivorschriften und im solothurnischen Teil des Grenzgewässers die solothurnischen Fischereivorschriften.
-§ 3
-1
-Für die nachgenannten Fischarten gelten folgende Schonzeiten und Mindestmasse:
-a)
 
-Schonzeiten
-für Forellen
-für Äschen
-für Hechte
-für Zander
+# 1. Geltungsbereich
 
-vom 01. Oktober - 15. März
-vom 01. Januar - 30. April
-vom 01. Februar - 30. April
-vom 01. April - 31. Mai
+###### Art. 1
 
-b)
+<sup>1</sup> Diese Vereinbarung regelt die Ausübung der Fischerei in der Aare, soweit sie die Grenze zwischen den Kantonen Aargau und Solothurn bildet.
 
-Mindestmasse
-Aal
+# 2. Ausübung der Fischerei
 
-50 cm
+###### Art. 2
 
-Hecht
+<sup>1</sup> Die Ausübung der Fischerei in der Aare von der Kantonsgrenze AG / BE abwärts bis zur Mündung des Mittibachs bei der Friedau in Murgenthal steht den Berechtigten beider Kantone gleichermassen offen. Für die übrige Grenzstrecke der Aare im Bereich des privaten Fischereirechts der Ortsbürgergemeinde Aarburg gilt die Mitte des Flussbetts (politische Grenze) als Grenze für die beidseitige Ausübung der Fischerei.
 
-45 cm
-**
+###### Art. 3
 
-1
+<sup>1</sup> Für die nachgenannten Fischarten gelten folgende Fangmindestmasse und Schonzeiten:
 
-625.721
-Mindestmasse
-Äsche
-Forelle
+| Fischart | Fangmindestmass | Schonzeit |
+|---|---|---|
+| Bachforelle | 28 cm | 01.10. - 15.03. |
+| Äsche | 36 cm | 01.01. - 15.05. |
+| Hecht | 45 cm | 01.03. - 30.04. |
+| Flussbarsch (Egli) | kein | keine |
 
-30 cm
-28 cm
+###### Art. 4
 
-Zander
-Barsch
+<sup>1</sup> Für die nachgenannten Fischarten gelten folgende Fangzahlbeschränkungen:
 
-40 cm
-15 cm
+| Fischart | Stücke pro Tag |
+|---|---|
+| Forellen | 6 |
+| Äsche | 2 |
+| Hecht | 5 |
 
-Als Mass gilt die Distanz von der Kopfspitze bis zum Schwanzende
-(Schwanzspitze).
-c)
-Fangzahlbeschränkung
-Pro Tag dürfen nicht mehr als insgesamt 8 Edelfische (Forellen, Regenbogenforellen, Äsche) und nicht mehr als 6 Hechte gefangen werden.
-2
+###### Art. 5
 
-§ 4
-1
-In den Monaten März und April dürfen nur die Eigentümer und Pächter
-von Fischenzrechten und die Inhaber von Gast- und Gehilfenkarten die
-Angelfischerei auf die nicht geschonten Fischarten betreiben.
-§ 5
-1
-Der Fischfang mit Netzen und Reusen oder dem Elektrofanggerät während der gesetzlichen Schonzeiten zur Gewinnung des für die künstliche
-Fischzucht erforderlichen Brutmaterials sowie die Veräusserung der Fische
-während der Schonzeit können von den kantonalen Fischereiaufsichtsbehörden nach Massgabe der bundesgesetzlichen Vorschriften bewilligt werden.
-2
-Die von den kantonalen Fischereiaufsichtsbehörden erteilten Fangbewilligungen sind gegenseitig zuzustellen.
-§ 6
-1
-Zuwiderhandlungen gegen die Vorschriften dieser Übereinkunft werden
-nach den Strafbestimmungen des Bundesgesetzes über die Fischerei oder
-der kantonalen Fischereigesetzgebung bestraft.
-§ 7
-1
-Diese Übereinkunft tritt nach erfolgter Genehmigung durch den Bundesrat ab 1. Januar 1977 in Kraft. Sie kann von beiden Kantonen jederzeit unter Einhaltung einer Kündigungsfrist von mindestens 6 Monaten auf das
-Ende eines Kalenderjahres gekündigt werden.
+<sup>1</sup> Für Fischereiberechtigte beider Kantone bestehen für die Fischereiausübung keine jahres- und tageszeitlichen Beschränkungen.
 
-Vom Schweizerischen Bundesrat am 26. Oktober 1976 genehmigt
+<sup>2</sup> Für Freianglerinnen und Freiangler des Kantons Aargau und für Mitanglerinnen und Mitangler des Kantons Solothurn gelten nur die Bestimmungen der Artikel 1 – 4, 7 sowie 9 dieser Übereinkunft.
 
-2
+###### Art. 6
+
+<sup>1</sup> Im Stau von Ruppoldingen, vom Stauwehr bis zur militärischen Übersetzstelle in Boningen, darf die Hegene mit höchstens fünf Ködern verwendet werden. Wer im Besitz eines Sachkunde-Nachweises ist, darf für die Hegenenfischerei im Stausee Angelhaken mit Widerhaken verwenden.
+
+<sup>2</sup> Ansonsten dürfen gleichzeitig nur zwei Angelgeräte mit je höchstens zwei Ködern verwendet werden.
+
+<sup>3</sup> Angelgeräte sind bei der Fischereiausübung dauernd zu beaufsichtigen.
+
+<sup>4</sup> Es dürfen mit Ausnahme lebender Köderfische alle natürlichen oder künst-lichen Köder verwendet werden.
+
+###### Art. 7
+
+<sup>1</sup> Sofern diese Vereinbarung nichts Besonderes festlegt, gelten für den Fischfang im aargauischen Teil des Grenzgewässers die aargauischen Fischereivorschriften und im solothurnischen Teil des Grenzgewässers die solothurnischen Fischereivorschriften.
+
+# 3. Bewirtschaftungsmassnahmen
+
+###### Art. 8
+
+<sup>1</sup> Die Fischereiverwaltungen beider Kantone können gemeinsam Bewirtschaftungsmassnahmen festlegen.
+
+# 4. Strafbestimmungen
+
+###### Art. 9
+
+<sup>1</sup> Zuwiderhandlungen gegen die Vorschriften dieser Übereinkunft werden nach den Strafbestimmungen des Bundesgesetzes über die Fischerei und der kantonalen Fischereigesetzgebungen bestraft.
+
+# 5. Schlussbestimmungen
+
+###### Art. 10
+
+<sup>1</sup> Diese Übereinkunft tritt unter Vorbehalt der Genehmigung durch den Bund am 1. April 2009 in Kraft. Sie kann von beiden Kantonen jederzeit unter Einhaltung einer Kündigungsfrist von mindestens 6 Monaten auf das Ende eines Kalenderjahres durch schriftliche Erklärung gekündigt werden.
+
+###### Art. 11
+
+<sup>1</sup> Die Übereinkunft betreffend die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet, vom 9. / 17. August 1976 wird aufgehoben.
+
+RRB Nr. 2008/2309 vom 16. Dezember 2008. Vom Bundesrat genehmigt am 18. Februar 2009. Publiziert im Amtsblatt vom 3. Juli 2009.
