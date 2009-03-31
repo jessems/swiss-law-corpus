@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.50"
 title: "Arrêté concernant le pacage"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/53827/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/53829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10122"
 format: "pdf"
 ---
@@ -16,6 +16,11 @@ mars
 
 Arrêté
 concernant le pacage
+§
+
+Etat au
+er
+1 avril 2009
 
 Le Département de l'économie de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les épizooties (LFE), du 1er juillet 19661), et son
@@ -38,11 +43,13 @@ pâturer sur le territoire cantonal aux conditions du présent arrêté.
 Pendant les 20 jours précédant la montée à l'alpage, aucun animal ne doit
 être introduit dans les troupeaux qui mettront du bétail en estivage
 (quarantaine).
+
 3
 
 Les responsables des exploitations d'estivage sont tenus d'aviser les
 inspecteurs du bétail de districts de la montée des animaux, au plus tard cinq
 jours avant celle-ci.
+
 Registre des
 animaux
 
@@ -63,12 +70,15 @@ permanente au moyen de marques auriculaires.
 Les animaux qui naissent en estivage doivent être identifiés au moyen des
 marques auriculaires officielles de leur exploitation de provenance, avant de
 quitter l'estivage.
+
 3
 
 Au surplus, les directives concernant l'identification des animaux à onglons de
 l'Office vétérinaire fédéral sont applicables.
 
-FO 2008 No 18
+o
+
+FO 2008 N 18
 1)
 RS 916.40
 2)
@@ -89,6 +99,7 @@ document est remis au responsable de l'estivage.
 Le responsable de l'exploitation d'estivage établira de nouveaux documents
 d'accompagnement pour le retour du bétail en fin d'estivage, de même que
 pour tout animal à onglons quittant l'alpage en cours d'estivage.
+
 Annonces BDTA
 
 Art. 5 1Chaque exploitation d’estivage doit être identifiée au moyen d’un
@@ -99,6 +110,7 @@ Tous les mouvements d’animaux de l’espèce bovine doivent être notifiés à
 banque de données sur le trafic des animaux (BDTA). Les informations de
 celle-ci concernant les divers types et possibilités de notification doivent être
 prises en considération.
+
 Archivage
 
 Art. 6 1Les documents suivants seront conservés à l’alpage pendant toute la
@@ -191,6 +203,7 @@ rapport pour chaque pâturage contrôlé au moyen du formulaire spécial.
 Ce rapport doit être envoyé immédiatement si des mesures sanitaires doivent
 être prises par le vétérinaire cantonal ou, au plus tard, dans les trente jours qui
 suivent la montée si tout paraît en ordre.
+
 Indemnisation
 
 Art. 14 Les responsables d’estivage indemnisent les inspecteurs du bétail
@@ -230,15 +243,18 @@ RSN 916.421.31
 Le responsable de l'exploitation d'estivage ou son personnel doit avertir sans
 retard le propriétaire de l'animal et un vétérinaire, qui procédera aux
 prélèvements requis.
+
 3
 
 L'animal est maintenu à l'isolement jusqu'à ce que soient connus les résultats
 du laboratoire.
+
 4
 
 Le fœtus et les enveloppes fœtales doivent être soigneusement gardés à
 l'écart jusqu'au prélèvement aux fins d'examen. Ils doivent ensuite être
 éliminés de manière non dommageable.
+
 IBR-IPV
 
 Art. 18 1Chaque cas d'avortement doit être considéré comme suspect et
@@ -251,6 +267,7 @@ du troupeau et maintenus en isolement jusqu'à connaissance du résultat des
 examens ordonnés par le vétérinaire. Si les analyses révèlent que l'animal est
 contagieux, le vétérinaire cantonal appliquera les mesures prévues dans
 l'ordonnance sur les épizooties (OFE), du 27 juin 1995.
+
 Hypodermose
 
 Art. 19 1Les bovins atteints d'hypodermose (varron) sont interdits d'estivage
@@ -259,15 +276,60 @@ dans le canton.
 
 Les bovins porteurs de signes visibles d’hypodermose sont immédiatement
 exclus de l’estivage et annoncés au vétérinaire cantonal.
+Maladie de la
+langue bleue
+
+Art. 19a5) Seuls les bovins et les moutons correctement vaccinés contre la
+maladie de la langue bleue peuvent monter en estivage. Exception est faite
+pour les jeunes animaux qui étaient âgés de moins de trois mois lors de la
+vaccination dans leur exploitation d'origine, qui peuvent être estivés sans avoir
+été vaccinés.
+
+Diarrhée virale
+bovine (BVD)
+
+Art. 19b6) 1Seuls les bovins testés négatifs à l'égard de la BVD peuvent être
+déplacés sur des estivages dans lesquels des bovins de différentes unités
+d'élevage sont détenus.
+2
+
+Tous les veaux nouveau-nés et tous les avortements découverts sur les
+estivages doivent être examinés à l'égard de la BVD.
+3
+
+L'estivage de bovins en gestation placés en interdiction de déplacement est
+autorisé pour autant que le responsable d'estivage ait averti par écrit le
+vétérinaire cantonal jusqu'au 15 avril 2009 qu'il acceptait de tels animaux. Le
+responsable d'estivage doit en outre informer au préalable et de manière
+appropriée tous les propriétaires d'animaux du risque plus élevé que leurs
+animaux encourent. Les animaux en gestation placés en interdiction de
+déplacement doivent être munis d'un document d'accompagnement rouge
+rédigé par un vétérinaire indiquant les dates d'insémination ou de saillie; ils ne
+peuvent quitter l'estivage que pour retourner dans leur exploitation d'origine.
+
 Gale
 
 Art. 20 1Les moutons estivés doivent avoir été soumis à un traitement
 acaricide avant l'estivage.
+
+5)
+6)
+
+4
+
+er
+
+Introduit par A du 1 avril 2009 (FO 2009 N° 14)
+er
+Introduit par A du 1 avril 2009 (FO 2009 N° 14)
+
+916.421.50
 2
 
 Ce traitement sera attesté par une déclaration écrite du détenteur, qui sera
 conservée par le responsable de l'exploitation d'estivage avec les documents
 d'accompagnement.
+
 3
 
 Le vétérinaire cantonal peut prescrire le traitement à appliquer.
@@ -288,12 +350,9 @@ CHAPITRE 4
 Dispositions d'exécution et finales
 Infractions
 
-4
-
 Art. 23 Les infractions aux dispositions du présent arrêté seront poursuivies
 conformément à la loi fédérale sur les épizooties (LFE), du 1er juillet 1966.
 
-916.421.50
 Mesures
 d'urgence
 
@@ -302,7 +361,7 @@ qu'il jugera utiles en vue de l'exécution du présent arrêté.
 
 Abrogation
 
-Art. 25 L'arrêté concernant le pacage, du 13 janvier 20005), est abrogé.
+Art. 25 L'arrêté concernant le pacage, du 13 janvier 20007), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -318,7 +377,7 @@ Le présent arrêté entre en vigueur le 1er mars 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+7)
 
 FO 2000 N° 6
 
