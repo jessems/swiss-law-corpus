@@ -1,156 +1,123 @@
 ---
 jurisdiction: "BL"
 number: "143.51"
-title: "Verordnung über die Gebühren der Volkswirtschafts- und Sanitätsdirektion im Gesundheitsbereich"
+title: "Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/12721/de"
+version: "2009-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.51/versions/462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3152"
-format: "pdf"
+format: "lexwork"
 ---
 
 143.51
 
-1
+Verordnung<br>über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich
 
-Verordnung
-über die Gebühren der Volkswirtschafts- und
-Sanitätsdirektion im Gesundheitsbereich
+Vom 17.03.2009 (Stand 01.04.2009)
 
-b.
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 der Kantonsverfassung vom 17. Mai 1984[^1] und auf § 83 des Gesundheitsgesetzes vom 21. Februar 2008[^2] beschliesst:
 
-§4
-Heilmittelgesetzgebung
-Die Gebühr beträgt für die Bewilligung
-a. zur Herstellung von und zum Grosshandel mit Arzneimitteln
-b. zum Grosshandel mit Arzneimitteln
-c. zur Herstellung von Arzneimitteln
+###### § 1 Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt die Kanzlei-, Prüfungs-, Inspektions- und Bewilligungsgebühren, welche die Volkswirtschafts- und Gesundheitsdirektion (Direktion) im Gesundheitsbereich erhebt.
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 59 des Gesundheitsgesetzes vom 10. Dezember 19731 , beschliesst:
-§1
-Allgemeines
-Die Volkswirtschafts- und Sanitätsdirektion erhebt Kanzlei-, Prüfungs-, Inspektions- und Bewilligungsgebühren im Gesundheitsbereich gemäss den in § 24
-des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 2 festgelegten Grundsätzen.
-§2
-Berufsbewilligungen
-Die Gebühr beträgt für die Bewilligung
-a. zur selbständigen Berufsausübung als Medizinalperson, Chi200 Fr.
-ropraktor oder Chiropraktorin
-b. zur Berufsausübung als stellvertretende oder assistierende
-50–150 Fr.
-Medizinalperson
-c. zur selbständigen Berufsausübung als nichtärztlicher Psy300–500 Fr.
-chotherapeut oder nichtärztliche Psychotherapeutin, inbegriffen die Prüfung des Gesuches durch die Fachkommission
-d. zur selbständigen Ausübung des Naturärzteberufes (ohne
-150 Fr.
-Prüfungsgebühr), weiterer Heilberufe und des Drogistenberufes
+###### § 2 Berufsausübungsbewilligungen
 
-GS 25.379, SGS 901
-GS 28.436, SGS 140
+<sup>1</sup> Die Gebühr beträgt für die Bewilligung
 
-60 - 1.1.1998
+- a. zur selbständigen Ausübung eines universitären Medizinalberufes: 250 Fr.
+- b. zur Berufsausübung als Stellvertreterin oder Stellvertreter oder als Assistentin oder Assistent: 50-150 Fr.
+- c. zur selbständigen psychotherapeutischen Tätigkeit, inbegriffen die Prüfung des Gesuches durch die Fachkommission: 300-500 Fr.
+- d. zur selbständigen komplementärmedizinischen Tätigkeit (ohne Prüfungsgebühr): 150 Fr.
+- e. zur Ausübung eines anderen nach dem Gesundheitsgesetz bewilligungspflichtigen Berufes: 150 Fr.
 
-50 Fr.
+<sup>2</sup> Muss eine Gesuchstellerin oder ein Gesuchsteller im Rahmen des Bewilligungsverfahrens begutachtet werden, können ihr oder ihm zusätzlich zur Bewilligungsgebühr gemäss Absatz 1 die entsprechenden Kosten ganz oder teilweise auferlegt werden.
 
-Für Bewilligungen und Genehmigungen gemäss der Eidgenössischen Fleischschauverordnung vom 11. Oktober 1957 1 betragen die Gebühren 20–400 Fr.
+<sup>3</sup> Für Bewilligungen, die aufgrund des Binnenmarktgesetzes [^3] ausgestellt werden, wird lediglich eine Schreibgebühr von 50 Fr. erhoben.
 
-GS 31.876
+###### § 3 Institutionen im Gesundheitsbereich
 
-1
-2
+<sup>1</sup> Die Gebühr für die Betriebsbewilligung für Spitex-Organisationen, Geburtshäuser, medizinische Loboratorien und Blutspendedienste, nach dem Fortpflanzungsmedizingesetz[^4] bewilligungspflichtige Institutionen sowie Krankentransport- und Rettungsunternehmen setzt sich wie folgt zusammen:
 
-zum Betrieb eines Verpflegungsautomaten / einer Wasseraufbereitungsanlage
+- a. Gebühr für Bewilligungserteilung: 200 Fr.
+- b. Gebühr für ordentliche Inspektionen bei der Bewilligungserteilung sowie für ausserordentliche Inspektionen, nach Aufwand: 200-1000 Fr.
 
-2
+<sup>2</sup> Verfügt die Institution über eine anerkannte Zertifizierung oder kann sich über die von einer unabhängigen Stelle überprüfte Einhaltung gesamtschweizerisch gültiger Standards ausweisen, kann die Gebühr gemäss Absatz 1 Buchstabe b bei ordentlichen Inspektionen reduziert oder erlassen werden.
 
-Vom 13. Dezember 1994
+###### § 4 Heilmittelgesetzgebung
 
-§3
-Lebensmittelgesetzgebung
-1
-Die Gebühr beträgt für die Bewilligung
-a. zur Ausübung des Weinhandels
+<sup>1</sup> Die Gebühr für die Betriebsbewilligung für öffentliche Apotheken, Praxisapotheken, Spitalapotheken, Heimapotheken und Drogerien setzt sich wie folgt zusammen:
 
-143.51
+- a. Gebühr für Bewilligungserteilung: 200 Fr.
+- b. Gebühr für ordentliche Inspektionen bei der Bewilligungserteilung sowie für ausserordentliche Inspektionen, nach Aufwand: 200-1000 Fr.
 
-2
+<sup>2</sup> Die Gebühr nach Absatz 1 umfasst insbesondere
 
-200 Fr.
+- a. bei öffentlichen Apotheken, Spitalapotheken und Praxisapotheken von Ärztinnen und Ärzten sowie von Tierärztinnen und Tierärzten die Bewilligung für den Verkehr mit Betäubungsmitteln;
+- b. bei öffentlichen Apotheken und Drogerien die Bewilligung für die Herstellung von Arzneimitteln.
 
-400 Fr.
-300 Fr.
-300 Fr.
+###### § 5 Betäubungsmittelgesetzgebung
 
-2 2
+<sup>1</sup> Die Gebühr für die Bewilligung zur Herstellung und Verarbeitung sowie zum Handel mit Betäubungsmitteln setzt sich wie folgt zusammen:
 
-Für das Erstellen von Exportzertifikaten beträgt die Gebühr
-für die erste Seite
-50 Fr.
-und für jede weitere Seite
-20 Fr.
-maximal jedoch pro Zertifikat
-100 Fr.
-für geforderte und erbrachte Expressleistungen
-Zuschlag 100%
-3 3
+- a. Gebühr für Bewilligungserteilung: 200 Fr.
+- b. Gebühr für ordentliche Inspektionen bei der Bewilligungserteilung sowie für ausserordentliche Inspektionen, nach Aufwand: 100-1000 Fr.
 
-Für die Prüfung von Exportzertifikaten beträgt die Grundgebühr
-je Zertifikat
-30 Fr.
-und für jede einzelne Unterschrift
-10 Fr.
-für geforderte und erbrachte Expressleistungen
-Zuschlag 100%
-§ 54
-§6
-Betäubungsmittelgesetzgebung
-1
-Die Gebühr für die Bewilligung zur Herstellung und Verarbeitung sowie zum
-Handel mit Betäubungsmitteln beträgt 300 Fr.
-2
-Für die Erneuerung der Bewilligung (Absatz 1) wird eine Gebühr erhoben von
-200 Fr.
-3
-Für ausserordentliche Kontrollen wird die Gebühr nach Zeitaufwand festgesetzt.
-§7
-Begräbniswesen
-Die Gebühr beträgt für die Bewilligung zur Exhumierung einer Leiche oder zum
-Ausgraben einer Aschenurne 50 Fr.
-2
-Für das Ausstellen eines Leichenpasss wird eine Gebühr von 20 Fr. erhoben.
+<sup>2</sup> Die Gebühr für den Versand eines Rezeptblocks für Betäubungsmittel beträgt 15. Fr.
 
-1
+###### § 6 Begräbniswesen
 
-§8
-1
-2
-3
-4
+<sup>1</sup> Für die Bewilligung zur Exhumierung einer Leiche oder zum Ausgraben einer Aschenurne kann eine Gebühr von bis zu 200 Fr. erhoben werden.
 
-Verschiedenes
+<sup>2</sup> Für das Ausstellen eines Leichenpasses wird eine Gebühr von 20 Fr. erhoben.
 
-SR 817.191
-Fassung vom 21. Februar 1995 (GS 32.37), in Kraft seit 1. März 1995.
-Fassung vom 21. Februar 1995 (GS 32.37), in Kraft seit 1. März 1995.
-Aufgehoben am 2. Dezember 1997 (GS 32.980), mit Wirkung ab 1. Januar 1998.
+###### § 7 Krankenversicherungsgesetzgebung
 
-143.51
+<sup>1</sup> Die Gebühren für Kostengutsprachen für ausserkantonale Spitalaufenthalte aus medizinischen Gründen betragen:
 
-3
+- a. Bearbeitung eines vollständigen Gesuchs: unentgeltlich
+- b. Bearbeitung eines Gesuchs, das ausserordentlichen Aufwand verursacht: 50-200 Fr.
+- c. Ablehnung mit ausführlicher Begründung: 200-600 Fr.
 
-Die Bewilligungs- und Kanzleigebühr für weitere amtliche Tätigkeiten, welche in
-dieser Verordnung nicht namentlich aufgeführt sind, beträgt 20–500 Fr.
-§9
-Aufhebung bisherigen Rechts, Inkrafttreten
-1
-Die Regierungsratsverordnung vom 29. Juni 1982 1 über die Gebühren der Sanitätsdirektion wird aufgehoben.
-2
-Diese Verordnung tritt am 1. Januar 1995 in Kraft.
+<sup>2</sup> Die Gebühren für Befreiungen von der Krankenversicherungspflicht in der Schweiz betragen:
 
-1
+- a. Bearbeitung eines vollständigen Gesuchs: unentgeltlich
+- b. Ablehnung mit ausführlicher Begründung: 100-400 Fr.
 
-GS 28.118
+###### § 8 Mutationen und Verlängerungen von Bewilligungen
 
-60 - 1.1.1998
+<sup>1</sup> Für die Bearbeitung von Mutationen bei bestehenden Bewilligungen wird eine Schreibgebühr von 50-100 Fr. erhoben.
+
+<sup>2</sup> Für die Bearbeitung von Mutationen, die nicht ordnungsgemäss gemeldet wurden, kann zusätzlich zur Gebühr gemäss Absatz 1 eine Bearbeitungsgebühr von bis zu 100 Fr. erhoben werden.
+
+<sup>3</sup> Für die Verlängerung einer befristeten Bewilligung ohne Mutation beträgt die Gebühr in der Regel die Hälfte der Gebühr für die erstmalige Erteilung der entsprechenden Bewilligung. Ist die Verlängerung mit einer Inspektion verbunden, kann dafür eine zusätzliche Gebühr nach den entsprechenden Ansätzen erhoben werden.
+
+###### § 9 Verschiedenes
+
+<sup>1</sup> Die Bewilligungs- und Kanzleigebühr für weitere amtliche Tätigkeiten, welche in dieser Verordnung nicht namentlich aufgeführt sind, beträgt 20-500 Fr.
+
+###### § 10 Aufhebung bisherigen Rechts, Inkrafttreten
+
+<sup>1</sup> Die Verordnung vom 13. Dezember 1994[^5] über die Gebühren der Volkswirtschafts- und Sanitätsdirektion wird aufgehoben.
+
+<sup>2</sup> Diese Verordnung tritt am 1. April 2009 in Kraft.
+
+GS 36.0984
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 17.03.2009 | 01.04.2009 | Erlass | Erstfassung | GS 36.0984 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 17.03.2009 | 01.04.2009 | Erstfassung | GS 36.0984 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: GS 36.808, SGS 901
+[^3]: SR 943.02
+[^4]: SR 810.11
+[^5]: GS 31.876, SGS 143.51
