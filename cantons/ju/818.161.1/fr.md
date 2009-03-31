@@ -3,148 +3,101 @@ jurisdiction: "JU"
 number: "818.161.1"
 title: "Ordonnance concernant les vaccins et vaccinations"
 lang: "fr"
-version: "1997-03-15"
-source: "https://www.lexfind.ch/tolv/49980/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/49984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9441"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-818.161.1
+Ordonnance concernant les vaccins et vaccinations
 
-Ordonnance
-concernant les vaccins et vaccinations
 du 4 mars 1997
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 4, 5, 8, 9, 10 et 11 de la loi sanitaire du 14 décembre 19901),
+
+vu les articles 4, 5, 8, 9, 10 et 11 de la loi sanitaire du 14 décembre 1990[^1],
+
 arrête :
 
-SECTION 1 : Généralités
-Champ
-d'application
+# SECTION 1 : Généralités
 
-Article premier La présente ordonnance règle la prise en charge des frais de
-vaccins et de vaccinations par l'Etat.
+###### Article premier Champ d'application
 
-Terminologie
+La présente ordonnance règle la prise en charge des frais de vaccins et de vaccinations par l'Etat.
 
-Art. 2 Les termes qui désignent des personnes comprennent indistinctement
-des femmes et des hommes.
+###### Art. 2 Terminologie
 
-Prise en charge
-des frais
+Les termes qui désignent des personnes comprennent indistinctement des femmes et des hommes.
 
-Art. 3 1 L'Etat participe à la prise en charge des frais de vaccins et de
-vaccinations dans la mesure où ceux-ci ne sont pas pris en charge par un
-assureur.
-2
+###### Art. 3 Prise en charge des frais
 
-Pour des raisons de santé publique, l'Etat peut déroger à ce principe afin
-d'augmenter la couverture vaccinale d'une population donnée, en particulier
-dans le domaine de la médecine scolaire.
-Conformité
+<sup>1</sup> L'Etat participe à la prise en charge des frais de vaccins et de vaccinations dans la mesure où ceux-ci ne sont pas pris en charge par un assureur.
 
-Art. 4 Seuls les vaccins et vaccinations effectués conformément aux
-directives du médecin cantonal sont pris en charge par l'Etat.
-SECTION 2 : Médecine scolaire
+<sup>2</sup> Pour des raisons de santé publique, l'Etat peut déroger à ce principe afin d'augmenter la couverture vaccinale d'une population donnée, en particulier dans le domaine de la médecine scolaire.
 
-Organisation des
-vaccinations
+###### Art. 4 Conformité
 
-Art. 5 1 Le médecin cantonal établit des directives pour la prise en charge
-des vaccins et vaccinations dans le cadre de la médecine scolaire. Ces
-directives préciseront entre autres l'organisation de la médecine scolaire et le
-plan de vaccination.
-2
+Seuls les vaccins et vaccinations effectués conformément aux directives du médecin cantonal sont pris en charge par l'Etat.
 
-Le financement de la vaccination scolaire est assuré par le Fonds de
-prévention du Service de la santé.
+# SECTION 2 : Service de santé scolaire[^2]
 
-1
+###### Art. 5[^3] Organisation des vaccinations
 
-818.161.1
-3
+<sup>1</sup> Le médecin cantonal établit des directives pour la prise en charge des vaccins et vaccinations dans le cadre du service de santé scolaire. Ces directives préciseront entre autres l'organisation de la vaccination scolaire et le plan de vaccination.
 
-Une convention passée entre le médecin cantonal et les assureurs
-détermine le mode de facturation et la contribution des assureurs. Celle-ci est
-versée sur le Fonds de prévention.
-Infirmier scolaire
+<sup>2</sup> Le financement de la vaccination scolaire est assuré par le Service de la santé.
 
-Art. 6 1 Le médecin cantonal peut déléguer la tâche de vaccination en milieu
-scolaire à une infirmière autorisée à pratiquer sur le territoire de la République
-et Canton du Jura.
-2
+<sup>3</sup> Une convention passée entre le médecin cantonal et les assureurs détermine le mode de facturation et la contribution des assureurs. Celle-ci est versée au Service de la santé.
 
-L'infirmière scolaire est placée sous la surveillance du Service de la santé et
-sous la responsabilité médicale du médecin cantonal.
-Liste des vaccins
+###### Art. 6 Délégation
 
-Art. 7 1 Le médecin cantonal établit la liste des vaccins pris en charge dans le
-cadre de la médecine scolaire.
-2
+<sup>1</sup> Le Service de la santé peut déléguer la tâche des vaccinations scolaires à une institution œuvrant dans le domaine de la santé publique, par exemple la Ligue pulmonaire jurassienne.[^3]
 
-Les recommandations de l'Office fédéral de la santé publique servent de
-référence dans l'établissement de cette liste.
-SECTION 3 : Vaccinations et vaccins pris en charge par l'Etat
-Rage
+<sup>2</sup> L'infirmière scolaire est placée sous la surveillance du Service de la santé et sous la responsabilité médicale du médecin cantonal.
 
-Art. 8 1 L'Etat paie la vaccination et la recherche des anticorps contre la rage
-pour les gardes-chasse et leurs aides, les gardes-pêche et leurs aides, les
-agents de police du Canton et des communes, les vétérinaires et leurs
-auxiliaires, le personnel des abattoirs publics et les inséminateurs.
-2
+###### Art. 7 Liste des vaccins
 
-Le médecin cantonal précise l'application de cette disposition par voie de
-directives.
-Hépatite B
+<sup>1</sup> Le médecin cantonal établit la liste des vaccins pris en charge dans le cadre de la vaccination scolaire.[^3]
 
-Art. 9 1 En application de l'ordonnance fédérale sur la prévention des
-accidents et des maladies professionnelles2), l'Etat paie le vaccin et les frais
-destinés à déterminer la concentration des anticorps anti-HBS au personnel
-de l'Etat en contact fréquent avec du sang, des objets potentiellement
-contaminés par des liquides biologiques ou des consommateurs de drogue.
-2
+<sup>2</sup> Les recommandations de l'Office fédéral de la santé publique servent de référence dans l'établissement de cette liste.
 
-Le médecin cantonal édicte des directives en vue de l'application de cette
-disposition. Elles préciseront les personnes de l'Etat concernées par la
-vaccination contre l'hépatite B.
-3
+# SECTION 3 : Vaccinations et vaccins pris en charge par l'Etat
 
-Les recommandations de l'Office fédéral de la santé publique servent de
-référence lors de l'établissement de la liste du personnel de l'Etat concerné et
-de l'élaboration des directives d'application.
+###### Art. 8[^3] Rage
 
-2
+<sup>1</sup> L'Etat paie la vaccination et la recherche des anticorps contre la rage pour les personnes exposées au virus de cette maladie, notamment dans le cadre de leur activité professionnelle.
 
-818.161.1
+<sup>2</sup> Le médecin cantonal édicte des directives en vue de l'application de cette disposition. Elles préciseront les personnes concernées par la vaccination contre la rage.
 
-Tuberculose et
-poliomyélite
+<sup>3</sup> Les recommandations de l'Office fédéral de la santé publique servent de référence lors de l'établissement de la liste des personnes concernées et de l'élaboration des directives d'application.
 
-Art. 10 La législation concernant la vaccination contre la tuberculose et la
-poliomyélite demeure réservée.
-SECTION 4 : Dispositions finales
+###### Art. 9 Hépatite B
 
-Abrogation
+<sup>1</sup> En application de l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles[^4], l'Etat paie le vaccin et les frais destinés à déterminer la concentration des anticorps anti-HBS au personnel de l'Etat en contact fréquent avec du sang, des objets potentiellement contaminés par des liquides biologiques ou des consommateurs de drogue.
 
-Art. 11 L'ordonnance du 16 juin 1987 concernant les vaccins et vaccinations
-gratuits est abrogée.
+<sup>2</sup> Le médecin cantonal édicte des directives en vue de l'application de cette disposition. Elles préciseront les personnes de l'Etat concernées par la vaccination contre l'hépatite B.
 
-Entrée en
-vigueur
+<sup>3</sup> Les recommandations de l'Office fédéral de la santé publique servent de référence lors de l'établissement de la liste du personnel de l'Etat concerné et de l'élaboration des directives d'application.
 
-Art. 12 La présente ordonnance entre en vigueur le 15 mars 1997.
+###### Art. 10 Tuberculose et poliomyélite
+
+La législation concernant la vaccination contre la tuberculose et la poliomyélite demeure réservée.
+
+# SECTION 4 : Dispositions finales
+
+###### Art. 11 Abrogation
+
+L'ordonnance du 16 juin 1987 concernant les vaccins et vaccinations gratuits est abrogée.
+
+###### Art. 12 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 15 mars 1997.
+
 Delémont, le 4 mars 1997
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Anita Rion
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Anita Rion Le chancelier : Sigismond Jacquod
 
-1)
-2)
-
-RSJU 810.01
-RS 832.30
-
-3
+[^1]: RSJU 810.01
+[^2]: Nouvelle teneur du titre selon le ch. I de l'ordonnance du 24 février 2009, en vigueur depuis le 1er avril 2009
+[^3]: Nouvelle teneur selon le ch. I de l'ordonnance du 24 février 2009, en vigueur depuis le 1er avril 2009
+[^4]: RS 832.30
