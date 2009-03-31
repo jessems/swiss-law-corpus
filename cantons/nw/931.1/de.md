@@ -3,34 +3,44 @@ jurisdiction: "NW"
 number: "931.1"
 title: "Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "1999-08-01"
-source: "https://www.lexfind.ch/tolv/63008/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/63012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11982"
 format: "pdf"
 ---
 
-931.1 Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und
-Munition (Kantonale Waffenverordnung)
-vom 6. Juli 1999 1
+931.1 Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition
+(Kantonale Waffenverordnung)
+vom 06. Juli 1999 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 38 des Bundesgesetzes vom 20. Juni 1997 über
 Waffen, Waffenzubehör und Munition (WG) 2 ,
 beschliesst:
+Zuständige kantonale Behörde 5
+
 § 1
 
-Zuständige kantonale Behörde
-
-1
-
-Zuständige kantonale Behörde ist die Kantonspolizei.
-
-2
-
-Ihr obliegt insbesondere:
+1 Die Kantonspolizei vollzieht alle dem Kanton gemäss der Waffengesetzgebung zufallenden Aufgaben, soweit diese
+nicht einer andern Instanz übertragen sind, und ist insbesondere zuständig für:
 
 1.
 
-die Erteilung und der Entzug von Bewilligungen;
+die Erteilung und den Entzug von Bewilligungen wie:
+a)
+
+den Waffenerwerbsschein;
+
+b)
+
+die Waffentragbewilligung;
+
+c)
+
+die Waffenhandelsbewilligung;
+
+d)
+
+den Europäischen Feuerwaffenpass;
 
 2.
 
@@ -45,13 +55,18 @@ Munitionszubehör;
 
 4.
 
+die Entgegennahme von Waffen im Sinne von Art. 31a WG 2 ;
+
+5.
+
 die Durchführung von Prüfungen für Waffenhandels- und Waffentragbewilligungen.
+2 Sie ist die Meldestelle gemäss Art. 31b WG 2 .
+
+Gebühren 5
 
 § 2
 
-Gebühren
-
-Die Gebühren richten sich nach dem Bundesrecht und der Verwaltungsrechtspflegegesetzgebung 3 .
+Die Gebühren richten sich nach dem Bundesrecht.
 § 3
 
 Rechtsschutz
@@ -66,16 +81,32 @@ Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werde
 Änderung bisherigen Rechts
 
 § 10 Abs. 2 Ziff. 13 der kantonalen Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen
-(Polizeiverordnung) 4 und Nr. 5.1 - 5.4 des Anhanges zur kantonalen Verordnung vom 20. Mai 1987 über die amtlichen
-Kosten der kantonalen Verwaltung (Verwaltungsgebührenverordnung) 5 werden aufgehoben.
+(Polizeiverordnung) 3 und Nr. 5.1–5.4 des Anhanges zur kantonalen Verordnung vom 20. Mai 1987 über die amtlichen
+Kosten der kantonalen Verwaltung (Verwaltungsgebührenverordnung) 4 werden aufgehoben.
 § 5
 
 Inkrafttreten
 
+1 Diese Verordnung tritt am 1. August 1999 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+
+Endnoten
 1
 
-Diese Verordnung tritt am 1. August 1999 in Kraft.
+A 1999, 1019
 
 2
 
-Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+SR 514.54
+
+3
+
+NG 911.11
+
+4
+
+NG 265.11
+
+5
+
+Fassung gemäss Regierungsratsbeschluss vom 17. März 2009, A 2009, 439; in Kraft seit 1. April 2009
