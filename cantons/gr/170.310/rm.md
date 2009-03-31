@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/50822/rm"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/50826/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ Art.
 
 1
 
-Lieu e di
-da las sesidas
+Lieu e di da las sesidas
 
 Las sesidas han lieu per regla il mardi en la chasa grischa a Cuira.
 Art.
@@ -60,8 +59,7 @@ Art.
 
 5
 
-Exposiziun
-da las actas
+Exposiziun da las actas
 
 Las actas da sesida vegnan exponidas en la chasa grischa per prender invista. Propostas e documents centrals ston
 ultra da quai star a disposiziun en furma electronica.
@@ -110,6 +108,7 @@ regenza e da la chanceliera u dal chancelier.
 3 Per la reproducziun electronica u mecanica dal conclus po la suttascripziun succeder cun in model electronic u cun in
 
 bul da facsimile, sche la suttascripziun a maun n'è betg prescritta stringentamain.
+
 II.
 Art.
 
@@ -210,22 +209,20 @@ Art.
 
 16
 
-2. disposiziuns
-en massa
+2. disposiziuns en massa
 
 Disposiziuns che vegnan relaschadas en in grond dumber sin via electronica u mecanica pon vegnir suttascrittas cun in
 bul da facsimile u cun in model electronic ubain na ston avair nagina suttascripziun.
 III.
-
-Disposiziuns finalas
-
 Art.
 
+Disposiziuns finalas
 17
 
 Aboliziun dal dretg vertent
 
 Ils suandants relaschs vegnan abolids:
+
 a)
 
 conclus davart l'assegnaziun da secturs specifics als departaments dals 15 da december 1986 3 ;
@@ -249,7 +246,8 @@ Art.
 Entrada en vigur
 
 Questa ordinaziun entra en vigur 6 ensemen cun lescha davart l'organisaziun da la regenza e da l'administraziun 7 .
-Agiunta 1 (art.10 ed 11)
+Agiunta 1
+(art.10 ed 11)
 Champs d'incumbensa e structuraziun dals departaments
 I.
 
@@ -275,6 +273,8 @@ c)
 d)
 
 e)
+
+f)
 
 –
 
@@ -343,13 +343,12 @@ concepts da svilup
 
 marketing dal lieu
 
-f)
+politica regiunala
 
 g)
 
 B.
 
-politica regiunala
 –
 
 mesiras da promoziun
@@ -475,6 +474,10 @@ dretg da burgais e dretg civil
 natiralisaziuns
 
 –
+
+stadi civil
+
+–
 d)
 B.
 
@@ -580,7 +583,7 @@ l)
 
 C.
 
-stadi civil
+8 giurisdicziun gratuita (posiziun en proceduras da dretg civil)
 
 commando cirquital
 
@@ -806,6 +809,8 @@ d)
 
 B.
 
+5.
+
 –
 
 finanzas e contabilitad
@@ -850,6 +855,10 @@ legislaziun (taglias generalas)
 
 taglias communalas
 
+–
+
+9 giurisdicziun gratuita (obligaziun da restituziun en proceduras da dretg administrativ, civil e penal)
+
 g)
 
 informatica
@@ -867,14 +876,11 @@ b)
 
 gulivaziun da finanzas intercommunala
 
-5.
-
 DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
 
 A.
 
 Construcziun
-
 a)
 
 B.
@@ -926,7 +932,7 @@ utilisaziun da la forza idraulica
 
 b)
 
-utilisaziun d'energia e cussegliaziun davart l'energia 8
+utilisaziun d'energia e cussegliaziun davart l'energia 10
 
 c)
 
@@ -1047,7 +1053,7 @@ Structuraziun dals departaments e da la chanzlia chantunala
 
 DEPARTAMENT D'ECONOMIA PUBLICA E FATGS SOCIALS
 
-Il departament d'economia publica e fatgs socials è structurà sco suonda 9 :
+Il departament d'economia publica e fatgs socials è structurà sco suonda 11 :
 a)
 
 secretariat dal departament
@@ -1093,7 +1099,7 @@ l'institut d'assicuranza sociala
 
 DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
 
-Il departament da giustia, segirezza e sanadad è structurà sco suonda 10 :
+Il departament da giustia, segirezza e sanadad è structurà sco suonda 12 :
 a)
 
 secretariat dal departament
@@ -1127,6 +1133,7 @@ h)
 procura publica
 
 Al departament da giustia, segirezza e sanadad èn attribuids:
+
 a)
 
 ils servetschs psichiatrics dal Grischun
@@ -1139,7 +1146,7 @@ l'institut d'assicuranza d'edifizis
 
 DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
 
-Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda 11 :
+Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda 13 :
 a)
 
 servetschs dal departament (incl. post da stab per l'egualitad da las schanzas)
@@ -1175,13 +1182,13 @@ la scola auta da pedagogia
 
 c)
 
-12 la scola auta da tecnica ed economia
+14 la scola auta da tecnica ed economia
 
 4.
 
 DEPARTAMENT DA FINANZAS E VISCHNANCAS
 
-Il departament da finanzas e vischnancas è structurà sco suonda 13 :
+Il departament da finanzas e vischnancas è structurà sco suonda 15 :
 a)
 
 secretariat dal departament
@@ -1223,7 +1230,7 @@ la cassa da pensiun chantunala
 
 DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
 
-Il departament da construcziun, traffic e selvicultura è structurà sco suonda 14 :
+Il departament da construcziun, traffic e selvicultura è structurà sco suonda 16 :
 a)
 
 secretariat dal departament
@@ -1268,7 +1275,7 @@ servetschs generals
 
 c)
 
-15 secretariat da la direcziun da la chanzlia
+17 secretariat da la direcziun da la chanzlia
 
 d)
 
@@ -1310,15 +1317,15 @@ DG 170.300
 
 8
 
-nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
+integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en vigur il 1. d'avrigl 2009
 
 9
 
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en vigur il 1. d'avrigl 2009
 
 10
 
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
 
 11
 
@@ -1326,7 +1333,7 @@ successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 200
 
 12
 
-versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
 
 13
 
@@ -1334,8 +1341,16 @@ successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 200
 
 14
 
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
 
 15
+
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+16
+
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+17
 
 versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
