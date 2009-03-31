@@ -4,14 +4,13 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convenzione di Berna per la protezione delle opere letterarie e artistiche, riveduta a Parigi il 24 luglio 1971 (con annesso)"
 lang: "it"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20051101-it-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20090401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Testo ufficiale italiano1
-
 0.231.15
+Testo ufficiale italiano1
 
 Convenzione di Berna
 per la protezione delle opere letterarie
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Istrumento di ratificazione depositato dalla Svizzera il 25 giugno 1993
 Entrata in vigore per la Svizzera il 25 settembre 1993
 
-(Stato 28 febbraio 2006)
+(Stato 1° aprile 2009)
 
 I Paesi dell’Unione,
 parimenti animati dal desiderio di proteggere nel modo più efficace ed uniforme
@@ -48,7 +47,7 @@ plastici relativi alla geografia, alla topografia, all’architettura o alle sci
 
 RU 1993 2659; FF 1989 III 413
 1
-Stabilito in virtù dell’articolo 37 paragrafo 1 lettera b).
+Stabilito in virtù dell’art. 37 par. 1 lett. b).
 2
 Art. 1 cpv. 1 lett. a del DF del 4 giu. 1992 (RU 1993 2634).
 3
@@ -540,10 +539,10 @@ Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 L’Assemblea:
 i) tratta tutte le questioni concernenti il mantenimento e lo sviluppo
 dell’Unione e l’applicazione della presente Convenzione;
-ii) impartisce all’ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione mondiale della Proprietà Intellettuale7 (denominata in seguito «Organizzazione») le direttive
-concernenti la preparazione delle conferenze di revisione, tenuto debito
-conto delle osservazioni dei Paesi dell’Unione che non sono vincolati
-dagli articoli 22 a 26;
+ii) impartisce all’ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione mondiale della Proprietà Intellettuale7 (denominata in seguito «Organizzazione») le direttive concernenti
+la preparazione delle conferenze di revisione, tenuto debito conto delle
+osservazioni dei Paesi dell’Unione che non sono vincolati dagli articoli
+22 a 26;
 iii) esamina e approva le relazioni e le attività del Direttore Generale
 dell’Organizzazione relative all’Unione e gli impartisce le necessarie
 direttive sulle questioni che sono di competenza dell’Unione;
@@ -1043,30 +1042,29 @@ che non sia vincolato dagli articoli 22 a 38 dell’Atto di Stoccolma11 della pr
 Convenzione vale, al solo scopo di poter applicare l’articolo 14.2) della Convenzione istitutiva dell’Organizzazione12, ratifica dell’Atto di Stoccolma o adesione a
 quest’Atto con la limitazione prevista dall’articolo 28. 1)b)i) di tale Atto.
 Art. 30
-1) Con riserva delle eccezioni permesse dall’alinea 2) del presente articolo,
-dall’articolo 28.1b), dall’articolo 33.2), come pure dall’Annesso, la ratifica o
-l’adesione implica, di pieno diritto, l’accessione a tutte le clausole e a tutti i benefici
-riconosciuti nella presente Convenzione.
+1) Con riserva delle eccezioni permesse dall’alinea 2) del presente articolo, dall’articolo 28.1b), dall’articolo 33.2), come pure dall’Annesso, la ratifica o l’adesione
+implica, di pieno diritto, l’accessione a tutte le clausole e a tutti i benefici riconosciuti nella presente Convenzione.
 2) a)
 
 Ciascun Paese dell’Unione, ratificando il presente Atto o aderendovi, può,
 con riserva dell’articolo V.2) dell’Annesso, conservare il beneficio delle
 riserve anteriormente formulate, a condizione che faccia una dichiarazione in
-tal senso depositando il suo strumento di ratifica o di adesione. b) Qualsiasi
-Paese estraneo all’Unione può dichiarare, aderendo alla presente Convenzione e con riserva dell’articolo V.2) dell’Annesso, che esso intende sostituire,
-almeno provvisoriamente, all’articolo 8 del presente Atto, concernente il
-diritto di traduzione, le disposizioni dell’articolo 5 della Convenzione di
-Berna del 188613 completata a Parigi nel 1896, fermo restando che tali
+tal senso depositando il suo strumento di ratifica o di adesione.
+
+b)
+
+Qualsiasi Paese estraneo all’Unione può dichiarare, aderendo alla presente
+Convenzione e con riserva dell’articolo V.2) dell’Annesso, che esso intende
+sostituire, almeno provvisoriamente, all’articolo 8 del presente Atto, concernente il diritto di traduzione, le disposizioni dell’articolo 5 della Convenzione di Berna del 188613 completata a Parigi nel 1896, fermo restando che tali
 disposizioni non riguardano se non la traduzione in una lingua di uso generale in questo Paese. Con riserva dell’articolo 1.6)b) dell’Annesso, ciascun
 Paese ha la facoltà, per quanto concerne il diritto di traduzione delle opere il
-cui Paese di origine fa uso di tale riserva, di applicare una protezione equivalente a quella accordata da quest’ultimo Paese. c) Ciascun Paese può ritirare
-queste riserve in qualsivoglia momento, mediante notificazione al Direttore
-Generale.
+cui Paese di origine fa uso di tale riserva, di applicare una protezione equivalente a quella accordata da quest’ultimo Paese.
 
-Art. 31
-1) Ciascun Paese può dichiarare nel suo strumento di ratifica o di adesione, o notificare per iscritto al Direttore Generale in qualsiasi ulteriore momento, che la presente
-Convenzione è applicabile a tutti o a parte dei territori, designati nella dichiarazione
-o nella notificazione, dei quali esso cura le relazioni con l’estero.
+c)
+
+Ciascun Paese può ritirare queste riserve in qualsivoglia momento, mediante
+notificazione al Direttore Generale.
+
 10
 11
 12
@@ -1083,6 +1081,10 @@ Conv. di Berna riveduta a Parigi
 
 0.231.15
 
+Art. 31
+1) Ciascun Paese può dichiarare nel suo strumento di ratifica o di adesione, o notificare per iscritto al Direttore Generale in qualsiasi ulteriore momento, che la presente
+Convenzione è applicabile a tutti o a parte dei territori, designati nella dichiarazione
+o nella notificazione, dei quali esso cura le relazioni con l’estero.
 2) Ogni Paese che ha fatto una tale dichiarazione o ha effettuato una tale notificazione può, in qualsivoglia momento, notificare al Direttore Generale che la presente
 Convenzione cessa di essere applicabile a tutti o a parte dei predetti territori.
 3) a)
@@ -1124,10 +1126,6 @@ dall’Annesso possono applicare le disposizioni dell’Annesso che riguardano l
 facoltà di cui hanno invocato il beneficio nei loro rapporti con gli altri Paesi
 dell’Unione i quali non siano vincolati dal presente Atto, a condizione che questi
 ultimi Paesi abbiano accettato questa applicazione.
-Art. 33
-1) Ogni controversia tra due o più Paesi dell’Unione relativa all’interpretazione o
-all’applicazione della presente Convenzione che non sia stata composta mediante
-negoziati, potrà venir deferita da uno qualunque dei Paesi interessati alla Corte
 14
 15
 
@@ -1140,6 +1138,10 @@ RS 0.231.12/.14
 
 Proprietà intellettuale
 
+Art. 33
+1) Ogni controversia tra due o più Paesi dell’Unione relativa all’interpretazione o
+all’applicazione della presente Convenzione che non sia stata composta mediante
+negoziati, potrà venir deferita da uno qualunque dei Paesi interessati alla Corte
 internazionale di Giustizia mediante una richiesta conforme agli Statuti della Corte,
 a meno che i Paesi interessati non concordino altro modo per dirimerla. L’Ufficio
 internazionale dovrà, ad opera del Paese attore, essere informato del deferimento
@@ -1169,12 +1171,7 @@ avrà ricevuto la notificazione.
 prima del decorso di un periodo di cinque anni a partire dalla data in cui il Paese è
 divenuto membro dell’Unione.
 Art. 36
-1) Ogni Paese parte della presente Convenzione s’impegna ad adottare, conformemente alla propria costituzione, i provvedimenti necessari per assicurare
-l’applicazione della Convenzione stessa.
-2) Resta inteso che, dal momento in cui diviene parte della presente Convenzione,
-un Paese deve essere in grado, giusta la propria legislazione interna, di attuare le
-disposizioni della presente Convenzione.
-
+1) Ogni Paese parte della presente Convenzione s’impegna ad adottare, conformemente alla propria costituzione, i provvedimenti necessari per assicurare l’applicazione della Convenzione stessa.
 16
 
 22
@@ -1185,6 +1182,9 @@ Conv. di Berna riveduta a Parigi
 
 0.231.15
 
+2) Resta inteso che, dal momento in cui diviene parte della presente Convenzione,
+un Paese deve essere in grado, giusta la propria legislazione interna, di attuare le
+disposizioni della presente Convenzione.
 Art. 37
 1) a)
 
@@ -1222,9 +1222,6 @@ suddetti articoli come se fossero vincolati dagli stessi. Ogni Paese che intenda
 membri dell’Assemblea fino allo scadere del detto periodo.
 2) Fintanto che tutti i Paesi dell’Unione non siano divenuti membri dell’Organizzazione, l’Ufficio internazionale dell’Organizzazione funge ugualmente da Ufficio
 dell’Unione e il suo Direttore Generale da Direttore di questo Ufficio.
-3) Allorché tutti i Paesi dell’Unione saranno divenuti membri dell’Organizzazione, i
-diritti, gli obblighi e i beni dell’Ufficio dell’Unione saranno trasferiti all’Ufficio
-internazionale dell’Organizzazione.
 
 17
 
@@ -1236,7 +1233,17 @@ RS 0.231.14
 
 Proprietà intellettuale
 
+3) Allorché tutti i Paesi dell’Unione saranno divenuti membri dell’Organizzazione, i
+diritti, gli obblighi e i beni dell’Ufficio dell’Unione saranno trasferiti all’Ufficio
+internazionale dell’Organizzazione.
+
+24
+
+Conv. di Berna riveduta a Parigi
+
+0.231.15
 Annesso
+
 Art. I
 1) Ogni Paese considerato, secondo la prassi dell’Assemblea generale delle Nazioni
 Unite, quale Paese in via di sviluppo, che ratifichi il presente Atto, di cui il presente
@@ -1280,11 +1287,11 @@ potranno continuare ad essere messi in circolazione fino al loro esaurimento.
 1), può, riguardo a questo territorio, fare la dichiarazione prevista all’alinea 1) e la
 notificazione di rinnovo prevista all’alinea 2). Finché tale dichiarazione o notifica-
 
-24
-
-Conv. di Berna riveduta a Parigi
+25
 
 0.231.15
+
+Proprietà intellettuale
 
 zione sarà valida, le disposizioni del presente Annesso si applicheranno al territorio
 riguardo al quale essa è stata fatta.
@@ -1343,11 +1350,11 @@ Ogni licenza contemplata nel presente articolo non potrà essere accordata
 prima della scadenza di un termine supplementare di sei mesi, nel caso in cui
 essa può essere ottenuta alla scadenza di un periodo di tre anni, e di nove
 
-25
+26
+
+Conv. di Berna riveduta a Parigi
 
 0.231.15
-
-Proprietà intellettuale
 
 mesi, nel caso in cui essa può essere ottenuta alla scadenza di un periodo di
 un anno:
@@ -1379,8 +1386,6 @@ essere accordata solo se le condizioni dell’articolo III sono ugualmente ademp
 l’autore abbia ritirato dalla circolazione tutti gli esemplari della sua opera.
 9) a)
 
-26
-
 Una licenza per fare la traduzione di un’opera che è stata pubblicata sotto
 forma stampata o sotto ogni altra forma analoga di riproduzione può anche
 essere accordata a qualunque organismo di radiodiffusione avente la sua
@@ -1395,10 +1400,11 @@ nelle emissioni effettuate lecitamente e destinate ai beneficiari sul territorio
 tali emissioni;
 iv) tutte le utilizzazioni fatte della traduzione non hanno alcun carattere
 lucrativo.
-
-Conv. di Berna riveduta a Parigi
+27
 
 0.231.15
+
+Proprietà intellettuale
 
 b)
 
@@ -1448,11 +1454,11 @@ bisogni del grande pubblico, o dell’insegnamento scolastico e universitario,
 ad un prezzo paragonabile a quello che è richiesto nel detto Paese per opere
 analoghe.
 
-27
+28
+
+Conv. di Berna riveduta a Parigi
 
 0.231.15
-
-Proprietà intellettuale
 
 3) Il periodo a cui si riferisce l’alinea 2)a)i) è di cinque anni. Tuttavia,
 i)
@@ -1514,22 +1520,20 @@ rispettivamente, della lingua e del contenuto dell’edizione pubblicata in virt
 licenza. La messa in circolazione di tutti gli esemplari già prodotti prima della scadenza della licenza potrà continuare fino al loro esaurimento.
 7) a)
 
-28
-
 Con riserva delle disposizioni del comma b), le opere a cui si applica il
 presente articolo sono solo le opere pubblicate sotto forma stampata o sotto
 ogni altra forma analoga di riproduzione.
 
-Conv. di Berna riveduta a Parigi
-
-b)
+29
 
 0.231.15
+b)
+
+Proprietà intellettuale
 
 Il presente articolo si applica del pari alla riproduzione audio-visiva di fissazioni lecite audio-visive quando costituiscano o incorporino opere protette,
 come pure alla traduzione del testo che le accompagna in una lingua di uso
-generale nel Paese in cui la licenza è richiesta, sempre che le fissazioni
-audio-visive di cui si tratta siano state concepite e pubblicate ai soli fini
+generale nel Paese in cui la licenza è richiesta, sempre che le fissazioni audio-visive di cui si tratta siano state concepite e pubblicate ai soli fini
 dell’uso scolastico e universitario.
 
 Art. IV
@@ -1576,11 +1580,11 @@ a un altro Paese, un tale invio non si considera, ai fini del comma a), come
 esportazione se sono soddisfatte tutte le condizioni seguenti:
 i) i destinatari sono dei privati cittadini del Paese la cui autorità competente ha concesso la licenza, o organizzazioni raggruppanti tali cittadini;
 
-29
+30
+
+Conv. di Berna riveduta a Parigi
 
 0.231.15
-
-Proprietà intellettuale
 
 ii)
 
@@ -1618,8 +1622,8 @@ prevista dall’articolo II può, al momento della ratifica del presente Atto o
 della sua adesione, invece di fare una tale dichiarazione,
 i) fare, se è un Paese a cui si applica l’articolo 30.2)a), una dichiarazione
 ai termini di tale disposizione per quanto riguarda il diritto di traduzione;
-ii) fare, se è un Paese a cui non si applica 30.2a), e anche se non è un Paese estraneo all’Unione, una dichiarazione come previsto dall’articolo
-30.2)b), prima frase.
+ii) fare, se è un Paese a cui non si applica 30.2a), e anche se non è un
+Paese estraneo all’Unione, una dichiarazione come previsto dall’articolo 30.2)b), prima frase.
 
 b)
 
@@ -1627,13 +1631,12 @@ Nel caso di un Paese che abbia cessato di essere considerato Paese in via di
 sviluppo, come è contemplato nell’articolo I.1), una dichiarazione conforme
 al presente alinea resta valida fino alla data in cui scade il termine applicabile ai sensi dell’articolo I.3).
 
-30
-
-Conv. di Berna riveduta a Parigi
-
-c)
+31
 
 0.231.15
+c)
+
+Proprietà intellettuale
 
 Ogni Paese che ha fatto una dichiarazione in conformità al presente alinea
 non può invocare ulteriormente il beneficio della facoltà prevista dall’articolo Il, anche se ritira la detta dichiarazione.
@@ -1671,13 +1674,13 @@ In fede di che, i sottoscritti, a tal fine autorizzati, hanno firmato il present
 Fatto a Parigi, il 24 luglio 197 1.
 (Seguono le firme)
 
-31
+32
 
 0.231.15
 
-Proprietà intellettuale
+Conv. di Berna riveduta a Parigi
 
-Campo d'applicazione il 1° novembre 2005
+Campo d'applicazione il 1° aprile 200918
 Stati partecipanti
 
 Ratifica
@@ -1685,27 +1688,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Albania
 Algeria*
 Andorra
 Antigua e Barbuda
 Arabia Saudita
-Argentina
-
-2 dicembre
-19 gennaio
-2 marzo
-17 dicembre
-11 dicembre
-8 luglio
-
-1993 A
-1998 A
-2004 A
-1999 A
-2003 A
-1980 A
-
+Argentinaa b
 Armenia
 Australia
 Austria
@@ -1723,54 +1713,13 @@ Bolivia
 Bosnia e Erzegovina*
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
-Camerun
-
-19 luglio
-28 novembre
-19 maggio
-4 marzo
-4 ottobre
-29 novembre
-4 febbraio
-16 marzo
-12 settembre
-29 giugno
-17 marzo
-9 dicembre
-25 agosto
-4 agosto
-2 giugno
-15 gennaio
-14 gennaio
-30 agosto
-20 ottobre
-3 agosto
-
-2000 A
-1977 A
-1982
-1999 A
-1976 A
-1996 A
-1999 A
-1983 A
-1997 A
-1999
-2000 A
-1974 A
-2004 A
-1993 A
-1993 S
-1998 A
-1975
-1974
-1975 A
-1973
-
+Cameruna b
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
 Hong Kong
@@ -1779,13 +1728,59 @@ Cipro*
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)*
 
+2 dicembre 1993 A
+19 gennaio
+1998 A
+2 marzo
+2004 A
+17 dicembre 1999 A
+11 dicembre 2003 A
+8 luglio
+1980 A
+19 luglio
+2000 A
+28 novembre 1977 A
+19 maggio
+1982
+4 marzo
+1999 A
+4 ottobre
+1976 A
+29 novembre 1996 A
+4 febbraio
+1999 A
+16 marzo
+1983 A
+12 settembre 1997 A
+29 giugno
+1999
+17 marzo
+2000 A
+9 dicembre 1974 A
+25 agosto
+2004 A
+4 agosto
+1993 A
+2 giugno
+1993 S
+15 gennaio
+1998 A
+14 gennaio
+1975
+30 maggio
+2006 A
+30 agosto
+1974
+20 ottobre
+1975 A
+3 agosto
+1973
 26 marzo
 1998 A
 7 aprile
 1997 A
+18 dicembre 1992 S
 25 marzo
 1975 A
 10 luglio
@@ -1799,14 +1794,6 @@ Corea (Nord)*
 17 gennaio
 2005 A
 2 settembre 1975
-28 ottobre
-1974 A
-28 gennaio
-2003 A
-
-32
-
-Entrata in vigore
 
 6 marzo
 19 aprile
@@ -1814,7 +1801,6 @@ Entrata in vigore
 17 marzo
 11 marzo
 8 ottobre
-19 febbraio
 19 ottobre
 1° marzo
 21 agosto
@@ -1832,12 +1818,13 @@ Entrata in vigore
 1° marzo
 15 aprile
 20 aprile
+30 agosto
 4 dicembre
 24 gennaio
 10 novembre
-10 ottobre
 26 giugno
 7 luglio
+1° gennaio
 10 luglio
 15 ottobre
 1° luglio
@@ -1846,16 +1833,15 @@ Entrata in vigore
 7 marzo
 17 aprile
 5 dicembre
-31 gennaio
-28 aprile
+
+18
 
 1994
 1998
 2004
 2000
 2004
-1980a
-2000b
+1980
 2000
 1978
 1982
@@ -1873,12 +1859,13 @@ Entrata in vigore
 1992
 1998
 1975
+2006
 1974
 1976
-1973a
-1974b
+1973
 1998
 1997
+1993
 1975
 1992
 1997
@@ -1887,12 +1874,15 @@ Entrata in vigore
 1988
 2005
 1975
-1975
-2003
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
+
+33
 
 0.231.15
 
-Conv. di Berna riveduta a Parigi
+Proprietà intellettuale
 
 Stati partecipanti
 
@@ -1901,77 +1891,28 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
-
-21 maggio
-3 marzo
-1° febbraio
-
-1996 A
-1978 A
-1974
-
+Côte d'Ivoirea b
 Croazia
 Cuba*
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
 Emirati Arabi Uniti*
 Estonia
-Filippine*
-
-28 luglio
-20 novembre
-30 marzo
-7 maggio
-8 luglio
-2 marzo
-18 novembre
-14 aprile
-26 luglio
-14 aprile
-
-1992 S
-1996 A
-1979
-1999 A
-1991 A
-1977 A
-1993 A
-2004 A
-1994 A
-1980 A
-
+Filippine* a b
 Finlandia
-Francia
-
-25 luglio
-11 settembre
-
-1986
-1972
-
+Franciaa b
 Gabon
 Gambia
 Georgia
-Germania**
-
-6 marzo
-7 dicembre
-16 febbraio
-18 ottobre
-
-1975
-1992 A
-1995 A
-1973
-
+Germania** a b
 Ghana
 Giamaica
 Giappone
@@ -1986,8 +1927,37 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-India*
+India* a b
+Indonesia*
+Irlanda
+Islandaa b
+Israele*
+Italia
+Kazakstan
+Kenya
 
+28 ottobre
+28 gennaio
+21 maggio
+3 marzo
+1° febbraio
+28 luglio
+20 novembre
+30 marzo
+7 maggio
+24 settembre
+8 luglio
+2 marzo
+18 novembre
+14 aprile
+26 luglio
+14 aprile
+25 luglio
+11 settembre
+6 marzo
+7 dicembre
+16 febbraio
+18 ottobre
 11 luglio
 28 settembre
 20 gennaio
@@ -2003,7 +1973,40 @@ India*
 11 ottobre
 24 ottobre
 7 ottobre
+5 giugno
+2 dicembre
+28 settembre
+24 settembre
+13 agosto
+12 gennaio
+11 marzo
 
+34
+
+Entrata in vigore
+
+1974 A
+2003 A
+1996 A
+1978 A
+1974
+1992 S
+1996 A
+1979
+1999 A
+1997 A
+1991 A
+1977 A
+1993 A
+2004 A
+1994 A
+1980 A
+1986
+1972
+1975
+1992 A
+1995 A
+1973
 1991 A
 1993 A
 1975
@@ -2019,51 +2022,47 @@ India*
 1995 A
 1989 A
 1974
-
-Indonesia*
-Irlanda
-Islanda
-
-5 giugno
-2 dicembre
-28 settembre
-
 1997 A
 2004 A
 1984 A
+2003
+1979
+1999 A
+1993 A
 
+31 gennaio
+1975
+28 aprile
+2003
 21 agosto
 1996
 10 giugno
 1978
 4 maggio
-1974a
-10 ottobre
-1974b
+1974
 8 ottobre
 1991
-20 febbraio 1997
+20 febbraio
+1997
 30 giugno
 1979
 7 agosto
 1999
+24 dicembre 1997
 9 ottobre
 1991
 7 giugno
 1977
-19 febbraio 1994
+19 febbraio
+1994
 14 luglio
 2004
 26 ottobre
 1994
 16 luglio
-1980a
-18 giugno
-1997b
+1980
 1° novembre 1986
-15 dicembre 1972a
-10 ottobre
-1974b
+15 dicembre 1972
 10 giugno
 1975
 7 marzo
@@ -2071,9 +2070,7 @@ Islanda
 16 maggio
 1995
 22 gennaio
-1974a
-10 ottobre
-1974b
+1974
 11 ottobre
 1991
 1° gennaio 1994
@@ -2100,21 +2097,21 @@ Islanda
 25 gennaio
 1990
 10 gennaio
-1975a
-6 maggio
-1984b
+1975
 5 settembre 1997
 2 marzo
 2005
-28 dicembre 1984a
-25 agosto
-1999b
-
-33
+28 dicembre 1984
+1° gennaio 2004
+14 novembre 1979
+12 aprile
+1999
+11 giugno
+1993
 
 0.231.15
 
-Proprietà intellettuale
+Conv. di Berna riveduta a Parigi
 
 Stati partecipanti
 
@@ -2123,10 +2120,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Israele*
-Italia
-Kazakstan
-Kenya
 Kirghizistan
 Lesotho*
 Lettonia
@@ -2148,17 +2141,30 @@ Micronesia
 Moldova
 Monaco
 Mongolia*
+Montenegro
 Namibia
 Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia*
+Norvegia* a b
+Oman*
+Paesi Bassi* a b
+Panama
+Paraguay
+Perù
+Poloniaa b
+Portogallo*
+Qatar
+Regno Unito*
+Isola di Man
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia*
 
-24 settembre
-13 agosto
-12 gennaio
-11 marzo
 8 aprile
 27 giugno
 11 maggio
@@ -2180,17 +2186,32 @@ Norvegia*
 1° agosto
 5 agosto
 12 dicembre
+14 giugno
 21 settembre
 11 ottobre
 23 maggio
 18 febbraio
 10 giugno
 8 marzo
+14 aprile
+9 ottobre
+8 marzo
+9 settembre
+20 maggio
+1° maggio
+10 ottobre
+5 aprile
+29 settembre
+13 dicembre
+31 maggio
+9 giugno
+3 novembre
+9 dicembre
+3 gennaio
+21 maggio
 
-2003
-1979
-1999 A
-1993 A
+Entrata in vigore
+
 1999 A
 1989 A
 1995 A
@@ -2212,54 +2233,30 @@ Norvegia*
 1995 A
 1974
 1997 A
+2001
 1993 A
 2005 A
 2000 A
 1975 A
 1993 A
 1974
-
-Oman*
-Paesi Bassi*
-
-14 aprile
-9 ottobre
-
 1999 A
 1974
-
-Panama
-Paraguay
-Perù
-Polonia
-
-8 marzo
-9 settembre
-20 maggio
-1° maggio
-
 1996 A
 1991 A
 1988 A
 1990 A
-
-Portogallo*
-Qatar
-
-10 ottobre
-5 aprile
-
 1978 A
 2000 A
+1989
+1995
+1977 A
+1998
+1983 A
+1994 A
+1995 A
+1993 A
 
-34
-
-Entrata in vigore
-
-1° gennaio
-14 novembre
-12 aprile
-11 giugno
 8 luglio
 28 settembre
 11 agosto
@@ -2281,28 +2278,30 @@ Entrata in vigore
 2 novembre
 23 novembre
 12 marzo
+3 giugno
 24 dicembre
 11 gennaio
 23 agosto
 21 maggio
 14 settembre
 13 giugno
-11 ottobre
 14 luglio
 10 gennaio
-30 gennaio
 8 giugno
 2 gennaio
 20 agosto
 4 agosto
-22 ottobre
 12 gennaio
 5 luglio
+2 gennaio
+18 marzo
+3 settembre
+9 settembre
+1° marzo
+13 marzo
+9 aprile
+24 agosto
 
-2004
-1979
-1999
-1993
 1999
 1989
 1995
@@ -2324,249 +2323,29 @@ Entrata in vigore
 1995
 1974
 1998
+2006
 1993
 2006
 2000
 1975
 1993
-1974a
-1995b
+1974
 1999
-1975a
-1986b
+1975
 1996
 1992
 1988
-1990a
-1994b
+1990
 1979
 2000
-
-0.231.15
-
-Conv. di Berna riveduta a Parigi
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Entrata in vigore
-
-Regno Unito*
-Isola di Man
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia*
-Saint Vincent e Grenadine
-Santa Sede
-Senegal
-Serbia e Montenegro*
-Singapore*
-Siria*
-Slovacchia
-Slovenia*
-Spagna
-
-29 settembre
-13 dicembre
-31 maggio
-18 dicembre
-24 settembre
-9 giugno
-3 novembre
-9 dicembre
-3 gennaio
-21 maggio
-29 maggio
-20 gennaio
-2 maggio
-14 giugno
-21 settembre
-11 marzo
-30 dicembre
-12 giugno
-14 novembre
-
-1989
-1995
-1977 A
-1992 S
-1997 A
-1998
-1983 A
-1994 A
-1995 A
-1993 A
-1995 A
-1975
-1975
-2001 S
-1998 A
-2004 A
-1992 S
-1992 S
-1973
-
-Sri Lanka
-
-20 giugno
-
-1978 A
-
-Stati Uniti
-Sudafrica* a
-Sudan*
-Suriname
-Svezia
-
-16 novembre
-23 dicembre
-28 settembre
-16 novembre
-14 giugno
-
-1988 A
-1974
-2000 A
-1976 A
-1973
-
-Svizzera
-Swaziland
-Tagikistan
-Tanzania*
-Thailandia*
-
-25 giugno
-14 settembre
-9 dicembre
-25 aprile
-29 settembre
-
-1993
-1998 A
-1999 A
-1994 A
-1980 A
-
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchia*
-Ucraina
-Ungheria
-
-28 gennaio
-14 marzo
-16 maggio
-14 maggio
-1° ottobre
-25 luglio
-11 settembre
-
-1975 A
-2001 A
-1988 A
-1975
-1995 A
-1995 A
-1972
-
-2 gennaio
-18 marzo
-3 settembre
-1° gennaio
-24 dicembre
-9 settembre
-1° marzo
-13 marzo
-9 aprile
-24 agosto
-29 agosto
-24 aprile
-12 agosto
-27 aprile
-21 dicembre
-11 giugno
-1° gennaio
-25 giugno
-19 febbraio
-10 ottobre
-23 settembre
-27 dicembre
-1° marzo
-24 marzo
-28 dicembre
-23 febbraio
-20 settembre
-10 ottobre
-25 settembre
-14 dicembre
-9 marzo
-25 luglio
-29 dicembre
-2 settembre
-30 aprile
-14 giugno
-16 agosto
-16 agosto
-1° gennaio
-25 ottobre
-15 dicembre
-10 ottobre
-
 1990
 1996
 1977
-1993
-1997
 1998
 1984
 1995
 1995
 1993
-1995
-1975
-1975
-1992
-1998
-2004
-1993
-1991
-1974a
-1974b
-1978a
-2005b
-1989
-1975
-2000
-1977
-1973a
-1974b
-1993
-1998
-2000
-1994
-1980a
-1995b
-1975
-2001
-1988
-1975
-1996
-1995
-1972a
-1974b
-
 35
 
 0.231.15
@@ -2580,55 +2359,196 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Vincent e Grenadine
+Samoa*
+Santa Sede
+Senegal
+Serbia*
+Singapore*
+Siria*
+Slovacchia
+Slovenia*
+Spagnaa b
+Sri Lanka* a b
+Stati Uniti
+Sudafrica* a
+Sudan*
+Suriname
+Sveziaa b
+Svizzera
+Swaziland
+Tagikistan
+Tanzania*
+Thailandia* a b
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
+Turchia*
+Ucraina
+Ungheriaa b
 Uruguay
 Uzbekistan*
 Venezuela*
 Vietnam*
+Yemen*
 Zambia
 Zimbabwea
 
+29 maggio
+21 aprile
+20 gennaio
+2 maggio
+14 giugno
+21 settembre
+11 marzo
+30 dicembre
+12 giugno
+14 novembre
+20 giugno
+16 novembre
+23 dicembre
+28 settembre
+16 novembre
+14 giugno
+25 giugno
+14 settembre
+9 dicembre
+25 aprile
+29 settembre
+28 gennaio
+14 marzo
+16 maggio
+14 maggio
+1° ottobre
+25 luglio
+11 settembre
 21 settembre
 19 gennaio
 20 settembre
 26 giugno
+14 aprile
 13 settembre
 29 settembre
 
 *
-**
-
-a
-b
-
-36
 
 Entrata in vigore
 
+1995 A
+2006 A
+1975
+1975
+2001 S
+1998 A
+2004 A
+1992 S
+1992 S
+1973
+1978 A
+1988 A
+1974
+2000 A
+1976 A
+1973
+1993
+1998 A
+1999 A
+1994 A
+1980 A
+1975 A
+2001 A
+1988 A
+1975
+1995 A
+1995 A
+1972
 1979
 2005 A
 1982 A
 2004 A
+2008 A
 1991 A
 1981 A
 
+29 agosto
+21 luglio
+24 aprile
+12 agosto
+27 aprile
+21 dicembre
+11 giugno
+1° gennaio
+25 giugno
+19 febbraio
+23 settembre
+1° marzo
+24 marzo
+28 dicembre
+23 febbraio
+20 settembre
+25 settembre
+14 dicembre
+9 marzo
+25 luglio
+29 dicembre
+30 aprile
+14 giugno
+16 agosto
+16 agosto
+1° gennaio
+25 ottobre
+15 dicembre
 28 dicembre
 19 aprile
 30 dicembre
 26 ottobre
+14 luglio
 2 gennaio
 30 dicembre
 
+1995
+2006
+1975
+1975
+1992
+1998
+2004
+1993
+1991
+1974
+1978
+1989
+1975
+2000
+1977
+1973
+1993
+1998
+2000
+1994
+1980
+1975
+2001
+1988
+1975
+1996
+1995
+1972
 1979
 2005
 1982
 2004
+2008
 1992
 1981
 
 Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese si possono consultare sul sito internet dell’Organizzazione mondiale della proprietà intellettuale: www.ompi.org/treaties/index-fr.html od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La ratifica o l’adesione è applicabile agli art. 22–38.
-La ratifica o l’adesione è applicabile agli art. 1–21.
+
+** Obiezioni.
+
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+a La ratificazione o l'adesione è applicabile agli art. 22–38.
+b La ratificazione o l'adesione è applicabile agli art. 1–21.
+
+36
