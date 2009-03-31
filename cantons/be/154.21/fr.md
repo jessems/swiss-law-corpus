@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/124582/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/124585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -1373,134 +1373,35 @@ Service vétérinaire [Chiffre 3
 
 50
 
-selon teneur du 21. 10. 1998]
+selon teneur du 21. 1. 2009]
 
 3.1
 
-Protection des animaux
+Protection et détention
+d’animaux
 
 3.1.1
 
-Contrôle de la détention
-d'animaux sans suites écrites
+Pour les autorisations, décisions,
+contrôles et prestations spéciales
+relevant du domaine
+d’application de la législation
+fédérale sur la protection des
+animaux, les émoluments sont
+prélevés dans le cadre autorisé
+par la législation fédérale.
 
-3.1.2
+3.1.2 à 3.1.11 [Abrogés le 21. 1.
 
-Contrôle de la détention
-d'animaux avec suites écrites
+...
 
-a
-
-sans contrôle
-supplémentaire
-
-100 à 300
-
-b
-
-avec 1 contrôle
-supplémentaire
-
-100 à 400
-
-c
-
-avec 2 contrôles
-supplémentaires ou plus
-
-200 à 1000
-
-gratuit
-
-3.1.3
-
-Corapports concernant la
-50 à 200
-transformation ou la construction
-de bâtiments
-
-3.1.4
-
-Contrôle des exploitations ayant 50 par heure
-présenté une demande de
-contributions fédérales ou
-cantonales pour animaux de
-rente, pour le temps de visite, le
-déplacement et le travail
-administratif
-
-3.1.5
-
-Etude d'expériences sur animaux 50
-devant être déclarées
-
-3.1.6
-
-Autorisations de pratiquer des
-expériences sur animaux
-
-300
-
-3.1.7
-
-Autorisations pour garde
-d'animaux sauvages
-
-30 à 100
-
-Contrôles
-
-selon le temps requis
-
-Autorisations pour expositions
-
-30 à 50
-
-3.1.8
-
-3.1.9
-
-b
-
-Contrôles
-
-3.1.10 [Teneur du 25. 10. 2000]
-
-a
-
-Autorisations pour le
-commerce de bétail
-professionnel
-
-100 à 400
-
-selon le temps requis
-Octroi d'une dérogation à
-l'obligation de sortir le bétail de
-l'étable en hiver
-a
-
-avec visite sur le terrain
-
-b
-
-sans visite sur le terrain
-
-3.1.11 [Introduit le 25. 10. 2000]
-
-Vérification de plans de
-construction
+2009]
 
 3.1.12 [Introduit le 23. 5. 2007]
 
 Emoluments pour les enquêtes
 et les mesures concernant des
 chiens dangereux
-
-90
-45
-50 à 250
-
 a
 
 Prise de mesures
@@ -1553,6 +1454,8 @@ Autorisation pour les déchets
 100
 animaux destinés aux carnivores
 
+200
+
 3.4.3
 
 Autorisation pour les troupeaux
@@ -1592,8 +1495,6 @@ dans le cadre du contrôle du
 trafic d'animaux et des contrôles
 effectués par les vétérinaires
 officiels
-
-200
 
 3.4.8 [Introduit le 23. 10. 2002]
 
@@ -1684,17 +1585,17 @@ d'engraissement comptant
 de 11 à 49 places, forfait
 de
 
-40
-
-12
-50
-
 d
 
 exploitation
 d'engraissement comptant
 50 places ou plus, forfait
 de
+
+40
+
+12
+50
 
 70
 
@@ -1788,9 +1689,10 @@ qu'autres expertises dans des
 affaires de bail à ferme (selon
 rapport des experts-conseils)
 
+4.5 à 4.8 [Abrogés le 24. 10. 2001] ...
+
 selon le temps requis
 
-4.5 à 4.8 [Abrogés le 24. 10. 2001] ...
 4.9 [Teneur du 19. 10. 2005]
 
 Corapports pour des projets de
@@ -1804,9 +1706,10 @@ agricole
 6.
 
 Améliorations structurelles
-[Teneur du 20. 10. 2004]
 
 50 à 250
+
+[Teneur du 20. 10. 2004]
 
 6.1
 
@@ -1929,7 +1832,6 @@ formation, par leçon/heure
 Les taxes de cours peuvent être
 augmentées jusqu'à 30 points
 par leçon/heure,
-
 a
 
 lorsqu'il est fait appel à
@@ -1998,8 +1900,8 @@ agriculteurs et agricultrices est
 d'intérêt essentiellement privé, le
 tarif horaire peut être majoré
 jusqu’à
-
 Points
+
 10.
 
 Pêche [Teneur du 20. 10. 2004]
@@ -2096,6 +1998,14 @@ Prises de position concernant les
 interventions techniques dans les
 eaux
 
+40 à 200
+
+40 à 200
+
+20 à 80
+
+30
+
 10.5.1
 
 Petites interventions
@@ -2130,14 +2040,6 @@ piscicoles
 Pour travaux causés ou
 commandés par des tiers
 
-40 à 200
-
-40 à 200
-
-20 à 80
-
-30
-
 selon le temps requis
 
 10.6.2
@@ -2146,6 +2048,8 @@ Gestion d'eaux piscicoles
 cantonales par la surveillance
 cantonale de la pêche à la
 demande de tiers
+
+10 à 15 par heure
 
 10.7
 
@@ -2175,17 +2079,23 @@ Documents
 Etablissement d'un duplicata de
 patente en cas de perte
 
+30
+
+10.9.2 [Introduit le 21. 1. 2009]
+
+Etablissement de doubles
+d’attestations de compétences
+perdues
+
+20
+
 10.10 [Introduit le 21. 10. 1998]
 
 Information
 
 10.10.1 [Introduit le 21. 10. 1998] Visites guidées, conférences
 
-10 à 15 par heure
-
 50 à 500
-
-30
 
 50 à 200
 
@@ -2232,6 +2142,10 @@ blessés lors de la chasse
 
 50
 
+50
+
+50
+
 11.7
 
 Autorisation pour des
@@ -2261,10 +2175,6 @@ la protection du gibier et la
 sauvegarde du milieu naturel
 (jusqu'à 6 h de travail/visite sur le
 terrain)
-
-50
-
-50
 
 11.11
 
@@ -2347,6 +2257,12 @@ a
 
 champignons
 
+200 à 1000
+
+150 à 750
+
+100
+
 b
 
 mousses, fruits, herbes
@@ -2356,11 +2272,6 @@ c
 
 Racines de gentianes
 
-200 à 1000
-
-150 à 750
-
-100
 100
 
 100
@@ -2390,8 +2301,6 @@ l'environnement
 
 Vérifications/contrôle
 Ordonnance sur les substances
-
-200 à 1000
 
 12.3
 
@@ -2429,6 +2338,8 @@ Autres travaux
 12.4.1
 
 Rapports étendus, etc.
+
+200 à 1000
 
 100
 
@@ -2513,8 +2424,6 @@ préjudiciables
 1.11 [Abrogé le 25. 10. 2000]
 
 ...
-
-20 à 1000
 
 1.12 [Teneur du 20. 10. 2004]
 
@@ -2611,6 +2520,10 @@ forestiers spéciaux ainsi que de
 récapitulations (prestations SIG
 comprises)
 
+20 à 1000
+
+gratuit
+
 a
 
 Frais de traitement
@@ -2627,20 +2540,18 @@ a
 Taxe de prêt pour deux
 photos et par mois
 
+b
+
+Frais de traitement
+
+3.7
+
 10 à 200
 selon le temps requis
 
 Prêt et remise de photos
 aériennes
 5 à 20
-
-gratuit
-
-b
-
-Frais de traitement
-
-3.7
 
 10 à 200
 Divers
@@ -2745,6 +2656,8 @@ préliminaire)
 Décision de remboursement de
 contributions cantonales
 
+gratuit
+
 50 à 200
 
 6.4
@@ -2773,8 +2686,6 @@ Décision de remboursement de
 bénéfices provenant de ventes
 lors de remaniements parcellaires
 forestiers
-
-gratuit
 
 6.8
 
@@ -2881,6 +2792,7 @@ Emoluments de l'Office de l'économie bernoise (beco)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
+
 Points
 1.
 
@@ -2893,11 +2805,11 @@ Approbations d’installations et de selon le temps requis
 plans, autorisations d’exploiter et
 autorisations de réservoirs sous
 pression
-
 La contribution de la Commission
 fédérale de coordination pour la
 sécurité du travail (CFST) sera
 déduite des émoluments.
+
 1.2
 
 Prises de position et corapports à selon le temps requis
@@ -2995,6 +2907,10 @@ indépendante
 
 300
 
+300 à 500
+
+100
+
 3.2
 
 Autorisation d’exploiter pour
@@ -3010,10 +2926,6 @@ six danseuses de cabaret
 
 Etablissements occupant sept
 danseuses de cabaret ou plus
-
-300 à 500
-
-100
 
 720
 
@@ -3127,6 +3039,8 @@ Contrôles de réception, contrôles selon le temps requis
 de fonctionnement et contrôles
 périodiques
 
+gratuit
+
 6.2
 
 Rapports techniques, prises de
@@ -3147,8 +3061,6 @@ Mesures
 6.4.1
 
 Exécution de la mesure
-
-gratuit
 
 selon le temps requis
 
@@ -3283,6 +3195,10 @@ Pesée de bétail, par animal
 Taux de débours selon le droit
 fédéral sur l’étalonnage
 
+selon le temps requis
+
+40
+
 8.4.1
 
 Indemnité pour véhicule, par km
@@ -3299,10 +3215,6 @@ remorque, par km
 8.4.3
 
 Transport d’appareils
-
-selon le temps requis
-
-40
 
 8.4.3.1
 
@@ -3428,6 +3340,10 @@ d'acquisition de CHF 10
 
 25
 
+2.2
+
+2.3
+
 b
 
 Véhicules de secours
@@ -3437,10 +3353,6 @@ d'acquisition de CHF 100
 001.- à 250 000.--
 
 50
-
-2.2
-
-2.3
 
 c
 
@@ -3718,6 +3630,41 @@ domaine des médicaments
 Autorisation délivrée dans le
 domaine des stupéfiants
 
+3.7 [Introduit le 26. 11.
+
+Inspections
+
+300 à 600
+
+2008]
+
+3.7.1
+
+Inspections ordinaires
+a
+
+300 à 600
+
+Pharmacies publiques
+b
+
+selon le temps requis
+
+Pharmacies d'hôpitaux
+c
+
+300 à 400
+
+Pharmacies privées
+d
+
+200 à 400
+
+Drogueries
+3.7.2
+
+Inspections extraordinaires
+
 4.
 
 Office des hôpitaux
@@ -3749,6 +3696,10 @@ des toxicomanes
 
 2004]
 
+selon le temps requis
+
+200 à 2000
+
 5.3 [Teneur du 20. 10.
 2004]
 
@@ -3756,10 +3707,6 @@ des toxicomanes
 2004]
 
 6.
-
-300 à 600
-
-200 à 2000
 
 Renseignements fournis aux gratuit
 autorités sociales, aux
@@ -3855,11 +3802,10 @@ jusqu’à 100 hl de vin encavé
 6.6.3 [Introduit le 25. 5. Exploitations atteignant plus
 2005]
 de 100 hl de vin encavé
-
-150 à 600
-
 6.7 [Introduit le 25. 5.
 2005]
+
+150 à 600
 
 Emolument de contrôle pour
 le contrôle du commerce des
@@ -3977,8 +3923,6 @@ octroi.
 Révocation et retrait
 d'autorisations
 
-selon le temps requis
-
 9.4
 
 Les émoluments perçus pour
@@ -3989,6 +3933,8 @@ de l'établissement inspecté.
 Ils sont fonction du temps et
 du travail investis et peuvent
 être forfaitaires.
+
+selon le temps requis
 
 Annexe IV A
 Emoluments de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (à
@@ -4050,6 +3996,10 @@ législatif communal effectué à la
 demande de la commune (art.
 55, al. 2 LCo)
 
+200 à 2000
+
+selon le temps requis
+
 2.6
 
 Prestations de service fournies à selon le temps requis
@@ -4067,10 +4017,6 @@ téméraires (art. 61, al. 4 LC [RSB
 721.0]) dans le cadre de
 procédures relatives aux plans
 d’affectation
-
-200 à 2000
-
-selon le temps requis
 
 2.8
 
@@ -4260,6 +4206,8 @@ d'adoptions
 Emoluments de l'Office des
 assurances sociales et de la
 surveillance des fondations
+[Chiffre 4 selon teneur du 20. 10.
+1999]
 
 selon le temps requis, 100 au
 minimum
@@ -4267,9 +4215,6 @@ minimum
 350 à 800
 
 300 à 500
-
-[Chiffre 4 selon teneur du 20. 10.
-1999]
 
 4.1
 
@@ -4307,10 +4252,11 @@ règlements
 
 4.1.5
 
-4.1.6
-
 Examen préalable de statuts et
 de règlements
+
+4.1.6
+
 –
 
 le premier examen
@@ -4378,6 +4324,8 @@ francs
 
 700
 
+4.1.8
+
 ne dépassant pas 5 000 000
 francs
 
@@ -4403,8 +4351,6 @@ L'émolument de base annuel se
 monte au maximum à
 
 3000
-
-4.1.8
 
 Supplément à l'émolument de
 base annuel prélevé auprès des
@@ -4508,7 +4454,6 @@ Reconnaissance en tant
 qu'organe de contrôle ou expert
 en matière de prévoyance
 professionnelle
-
 –
 
 pour la première fondation
@@ -4599,6 +4544,8 @@ supplétive
 
 Allocations familiales
 
+200
+
 4.3.1
 
 Reconnaissance d’une caisse de 500 à 1000
@@ -4621,13 +4568,13 @@ statuts
 
 200 à 1000
 
-200
-
 4.3.4
 
 Examen et approbation de
 règlements et de modifications
 de règlements
+
+100 à 1000
 
 4.3.5
 
@@ -4649,8 +4596,6 @@ les examens préalables
 suivants sont facturés à la
 moitié du tarif prévu au
 chiffre 4.3.2 ou 4.3.3.
-
-100 à 1000
 
 Emolument de base annuel pour
 l’exercice de la surveillance sur
@@ -5011,15 +4956,13 @@ la même personne morale,
 société en nom collectif ou
 société en commandite, le
 supplément est de
-
-20
-
 S’il y a lieu d’inscrire
 simultanément un changement
 de raison sociale ou de nom et
 un changement de siège,
 l’émolument n’est perçu qu’une
 seule fois.
+
 3.1.4
 
 La mise à jour du changement de
@@ -5031,6 +4974,9 @@ soumises à émolument.
 3.2
 
 Servitudes et charges foncières
+
+20
+
 L’émolument perçu pour
 l’inscription ou la modification
 d’une servitude ou d’une charge
@@ -5106,12 +5052,12 @@ gage immobilier (répartition,
 extension, dégrèvement,
 changement de case
 hypothécaire, etc.) est de
+
 Si plusieurs modifications
 concernant un droit de gage sont
 demandées simultanément sur la
 base du même acte, l’émolument
 ne sera perçu qu’une seule fois.
-
 3.3.4
 
 L’émolument perçu pour des
@@ -5199,7 +5145,6 @@ L’émolument perçu pour des
 extraits ou extraits partiels non
 légalisés du grand livre est, pour
 le premier immeuble, de
-
 Si des extraits sont commandés
 simultanément pour plusieurs
 immeubles, l’émolument perçu
@@ -5372,9 +5317,10 @@ Secrétariat général
 2003]
 
 1.4 à 1.4.4 [Abrogés le 17. 9.
-2003]
 
 ...
+
+2003]
 
 1.5 [Abrogé le 20. 12. 1995]
 
@@ -5471,14 +5417,6 @@ Traitement d’une requête en
 changement de nom (art. 30, al.
 1 CC [RS 210])
 
-3.1.2.2
-
-Communication de données
-personnelles aux autorités de la
-commune d’origine (art. 49, al. 1
-OEC [RS 211.112.2] et art. 21, al.
-1 OCEC [RSB 212.121])
-
 15
 
 300
@@ -5489,6 +5427,13 @@ OEC [RS 211.112.2] et art. 21, al.
 
 100 à 1000
 
+3.1.2.2
+
+Communication de données
+personnelles aux autorités de la
+commune d’origine (art. 49, al. 1
+OEC [RS 211.112.2] et art. 21, al.
+1 OCEC [RSB 212.121])
 a
 
 sur demande, dans un cas
@@ -5728,6 +5673,7 @@ permanentes, par installation
 
 Annexe V B [Teneur du 22. 1. 2003]
 Tarif des émoluments de l'Office de la circulation routière et de la navigation (OCRN)
+
 Les émoluments suivants sont exprimés en francs.
 CHF
 1.
@@ -5861,12 +5807,11 @@ a
 
 véhicules agricoles
 
-60.– à 300.–
-
 b
 
 véhicules industriels
 
+60.– à 300.–
 120.– à 600.–
 
 1.8.4
@@ -5980,7 +5925,6 @@ de gaz d'échappement et de bruit
 Autres expertises de véhicules
 ne figurant pas explicitement
 dans le présent tarif
-
 a
 
 exigeant une activité
@@ -6085,6 +6029,11 @@ tarif selon l'émolument applicable
 délai expressément notifié sur la à l'examen concerné
 convocation
 
+20.– à 100.–
+
+tarif selon l'émolument applicable
+à l'examen concerné
+
 1.13.3 [Teneur du 20. 8. 2008]
 
 Réception de l’avis annonçant
@@ -6096,14 +6045,6 @@ convocation
 2.
 
 Surveillance
-
-20.– à 100.–
-
-tarif selon l'émolument applicable
-à l'examen concerné
-
-tarif selon l'émolument applicable
-au contrôle concerné
 
 2.1
 
@@ -6158,6 +6099,9 @@ monitrices de conduite
 3.1.1
 
 Traitement d'une demande
+
+3.1.2
+
 a
 
 en vue d'obtenir un permis
@@ -6190,6 +6134,15 @@ l'examen de contrôle des
 moniteurs ou monitrices de
 conduite
 
+Etablissement, échange ou
+prolongation de la durée de
+validité d'un permis d'élève
+conducteur ou conductrice ou
+d'un permis de conduire
+
+tarif selon l'émolument applicable
+au contrôle concerné
+
 20.– à 100.–
 
 20.– à 60.–
@@ -6197,14 +6150,6 @@ conduite
 120.– à 300.–
 
 120.– à 300.–
-
-3.1.2
-
-Etablissement, échange ou
-prolongation de la durée de
-validité d'un permis d'élève
-conducteur ou conductrice ou
-d'un permis de conduire
 
 20.– à 100.–
 
@@ -6303,6 +6248,8 @@ d'autorisations, prolongation de
 la durée de validité d'un permis à
 terme
 
+20.– à 100.–
+
 3.2.4
 
 Validation d'un permis annulé
@@ -6314,8 +6261,6 @@ Validation d'un permis annulé
 Echange d'un permis valable
 
 20.– à 60.–
-
-20.– à 100.–
 
 3.2.6
 
@@ -6609,6 +6554,8 @@ la durée de validité
 
 3.3.5
 
+3.3.6
+
 e
 
 autorisations de longue
@@ -6686,27 +6633,23 @@ c
 exigeant une grande
 activité administrative
 
-50.– à 250.–
-
-200.– à 1000.–
-
-500.– à 2000.–
-
-3.3.6
-
 Autorisations d'utiliser des
 véhicules agricoles pour les
 collectes de vieux matériaux et
 de vieux papiers organisées par
 les écoles
 
+50.– à 250.–
+
+200.– à 1000.–
+
+500.– à 2000.–
+
 gratuit
 
 3.3.7
 
 Courses d'essai
-
-200.– à 1000.–
 
 3.4
 
@@ -6727,6 +6670,8 @@ une seule plaque
 b
 
 un jeu de plaques
+
+200.– à 1000.–
 
 10.– à 50.–
 20.– à 100.–
@@ -10579,3 +10524,7 @@ ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+26.11.2008 O
+ROB 09–2; en vigueur dès le 1. 2. 2009
+21.1.2009 O
+ROB 09–19 (art. 41); O cantonale sur la protection des animaux (OCPA); en vigueur dès le 1. 4. 2009
