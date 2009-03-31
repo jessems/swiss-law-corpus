@@ -3,438 +3,481 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48588/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/48595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
 
-310.100 Anwaltsgesetz
+310.100
+
+Anwaltsgesetz
 vom 14. Februar 2006
 Der Grosse Rat des Kantons Graubünden,
-gestützt auf Art. 31 der Kantonsverfassung , 1
-nach Einsicht in die Botschaft der Regierung vom 25. Oktober 2005, 2
+gestützt auf Art. 31 der Kantonsverfassung, 1)
+nach Einsicht in die Botschaft der Regierung vom 25. Oktober 2005, 2)
 beschliesst:
+
 I.
-Art.
 
 Gegenstand und Geltungsbereich
+
+Art. 1
+Dieses Gesetz regelt die Vertretung von Parteien vor den Gerichten und Gegenstand
+den Strafuntersuchungsbehörden des Kantons Graubünden, den Erwerb
+des Anwaltspatents, die Aufsicht über die Tätigkeit der Anwältinnen und
+Anwälte, unabhängig von deren Eintragung im Anwaltsregister, und vollzieht die Bestimmungen des Bundesgesetzes über die Freizügigkeit der
+Anwältinnen und Anwälte (BGFA) 3) vom 23. Juni 2000.
+Art. 2
+Jede handlungsfähige Person kann ihre Rechtsstreitigkeiten vor den Be- Grundsatz
+hörden und Gerichten des Kantons Graubünden selbst führen. Abweichende Regelungen in den Verfahrensgesetzen bleiben vorbehalten.
+Art. 3
+1
+Wer als Rechtsvertreterin oder Rechtsvertreter vor Gericht, vor der Vertretung im
+Kreispräsidentin als Vermittlerin oder dem Kreispräsidenten als Vermittler Allgemeinen,
+Anwaltsmonopol
+oder in Strafuntersuchungsverfahren auftritt, muss im kantonalen Anwalts4)
+register eingetragen sein oder Freizügigkeit nach dem BGFA geniessen.
+2
+Die Vertretung in Steuer- und Sozialversicherungsstreitsachen sowie vor
+der Einzelrichterin oder dem Einzelrichter in Schuldbetreibungs- und
+Konkurssachen ist davon ausgenommen.
+
+1) BR 110.100
+2) Seite 1307
+3) SR 935.61
+4) SR 935.61
+
+1.07.2009
+
 1
 
-Gegenstand
-
-Dieses Gesetz regelt die Vertretung von Parteien vor den Gerichten und den Strafuntersuchungsbehörden des Kantons
-Graubünden, den Erwerb des Anwaltspatents, die Aufsicht über die Tätigkeit der Anwältinnen und Anwälte, unabhängig
-von deren Eintragung im Anwaltsregister, und vollzieht die Bestimmungen des Bundesgesetzes über die Freizügigkeit
-der Anwältinnen und Anwälte (BGFA) 3 vom 23. Juni 2000.
-Art.
-
-2
-
-Grundsatz
-
-Jede handlungsfähige Person kann ihre Rechtsstreitigkeiten vor den Behörden und Gerichten des Kantons Graubünden
-selbst führen. Abweichende Regelungen in den Verfahrensgesetzen bleiben vorbehalten.
-Art.
-
-3
-
-Vertretung im Allgemeinen, Anwaltsmonopol
-
-1 Wer als Rechtsvertreterin oder Rechtsvertreter vor Gericht, vor der Kreispräsidentin als Vermittlerin oder dem
-
-Kreispräsidenten als Vermittler oder in Strafuntersuchungsverfahren auftritt, muss im kantonalen Anwaltsregister
-eingetragen sein oder Freizügigkeit nach dem BGFA 4 geniessen.
-2 Die Vertretung in Steuer- und Sozialversicherungsstreitsachen sowie vor der Einzelrichterin oder dem Einzelrichter in
-
-Schuldbetreibungs- und Konkurssachen ist davon ausgenommen.
-Art.
-
-4
+310.100
 
 Ausnahmen
 
-Auf begründetes Gesuch kann die Kreispräsidentin als Vermittlerin oder der Kreispräsident als Vermittler, die
-Einzelrichterin oder der Einzelrichter, die Gerichtspräsidentin oder der Gerichtspräsident oder das zuständige Organ der
-Strafuntersuchung auch Personen, die nicht im Anwaltsregister eingetragen sind oder keine Freizügigkeit nach dem
-BGFA 5 geniessen, im Einzelfall zur Vertretung vor Gericht oder in Strafuntersuchungsverfahren ermächtigen.
+Anwaltsgesetz
+
+Art. 4
+Auf begründetes Gesuch kann die Kreispräsidentin als Vermittlerin oder
+der Kreispräsident als Vermittler, die Einzelrichterin oder der Einzelrichter, die Gerichtspräsidentin oder der Gerichtspräsident oder das zuständige
+Organ der Strafuntersuchung auch Personen, die nicht im Anwaltsregister
+eingetragen sind oder keine Freizügigkeit nach dem BGFA 1) geniessen,
+im Einzelfall zur Vertretung vor Gericht oder in Strafuntersuchungsverfahren ermächtigen.
+
 II.
-
-Aufsicht
-
-Art.
-
-5
-
 Aufsichtskommission
 1. Wahl, Zusammensetzung, Entschädigung
 
-1 Kantonsgericht und Verwaltungsgericht wählen gemeinsam für eine Amtsdauer von vier Jahren eine
-
-Aufsichtskommission von fünf Mitgliedern und drei Stellvertretenden.
-2 Der Aufsichtskommission gehören in der Regel zwei im Register des Kantons Graubünden eingetragene Anwältinnen
-
-oder Anwälte und je ein Mitglied des Kantons- und des Verwaltungsgerichts an.
-3 Sämtliche Mitglieder und Stellvertretenden müssen im Besitz des Anwaltspatents sein.
-4 Die Aufsichtskommission konstituiert sich selbst. Sie kann ein Sekretariat und ein Aktuariat bestellen.
-5 Die Regierung legt die Arbeitsentschädigungen und Spesenvergütungen der Mitglieder der Aufsichtskommission fest.
-
-Art.
-
-6
-
 2. Aufgaben
 
-1 Die Aufsichtskommission ist die Aufsichtsbehörde über die Anwältinnen und Anwälte.
-2 Insbesondere hat sie folgende Aufgaben:
+Aufsicht
 
-a)
+Art. 5
+1
+Kantonsgericht und Verwaltungsgericht wählen gemeinsam für eine
+Amtsdauer von vier Jahren eine Aufsichtskommission von fünf Mitgliedern und drei Stellvertretenden.
+2
+Der Aufsichtskommission gehören in der Regel zwei im Register des
+Kantons Graubünden eingetragene Anwältinnen oder Anwälte und je ein
+Mitglied des Kantons- und des Verwaltungsgerichts an.
+3
+Sämtliche Mitglieder und Stellvertretenden müssen im Besitz des Anwaltspatents sein.
+4
+Die Aufsichtskommission konstituiert sich selbst. Sie kann ein Sekretariat und ein Aktuariat bestellen.
+5
+Die Regierung legt die Arbeitsentschädigungen und Spesenvergütungen
+der Mitglieder der Aufsichtskommission fest.
+Art. 6
+Die Aufsichtskommission ist die Aufsichtsbehörde über die Anwältinnen
+und Anwälte.
+2
+Insbesondere hat sie folgende Aufgaben:
+a) Sie überwacht die Tätigkeit der Anwältinnen und Anwälte und übt
+das Disziplinarrecht aus;
+b) Sie führt das Anwaltsregister und die öffentliche Liste der Angehörigen von Mitgliedstaaten der EU oder EFTA;
+c) Sie entscheidet über die Zulassung zur Anwaltsprüfung, führt die Anwaltsprüfungen durch und erteilt das Anwaltspatent und die Praktikumsbewilligung;
+d) Sie entscheidet über die Entbindung vom Berufsgeheimnis;
+e) Sie ist mit dem Vollzug des BGFA 2) betraut, soweit dieses Gesetz
+nicht ausdrücklich eine andere Instanz für zuständig erklärt.
+1
 
-Sie überwacht die Tätigkeit der Anwältinnen und Anwälte und übt das Disziplinarrecht aus;
+1) SR 935.61
+2) SR 935.61
 
-b)
+2
 
-Sie führt das Anwaltsregister und die öffentliche Liste der Angehörigen von Mitgliedstaaten der EU oder EFTA;
+1.07.2009
 
-c)
+310.100
 
-Sie entscheidet über die Zulassung zur Anwaltsprüfung, führt die Anwaltsprüfungen durch und erteilt das
+Anwaltsgesetz
 
-Anwaltspatent und die Praktikumsbewilligung;
-d)
+3
 
-Sie entscheidet über die Entbindung vom Berufsgeheimnis;
+Die Aufsichtskommission erstattet dem Grossen Rat jährlich Bericht.
 
-e)
+Art. 7 1)
+1
+Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Verfahren,
+Rechtsmittel
+Verwaltungsrechtspflegegesetz 2) sinngemäss.
+2
+Entscheide der Aufsichtskommission können mit Beschwerde an das
+Verwaltungsgericht weitergezogen werden. Ausgenommen sind Entscheide über die Bewertung der Anwaltsprüfung.
 
-Sie ist mit dem Vollzug des BGFA 6 betraut, soweit dieses Gesetz nicht ausdrücklich eine andere Instanz für
-zuständig erklärt.
-
-3 Die Aufsichtskommission erstattet dem Grossen Rat jährlich Bericht.
-
-Art.
-
-7 7
-
-Verfahren, Rechtsmittel
-
-1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Verwaltungsrechtspflegegesetz 8 sinngemäss.
-2 Entscheide der Aufsichtskommission können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
-
-Ausgenommen sind Entscheide über die Bewertung der Anwaltsprüfung.
 III.
-Art.
 
 Das Anwaltspatent
-8
 
-Praktikumsbewilligung
+Art. 8
+1
+Rechtspraktikantinnen und -praktikanten, welche die Voraussetzungen Praktikumsim Sinne von Artikel 10 litera a und b dieses Gesetzes erfüllen und unter bewilligung
+Aufsicht einer im Anwaltsregister eingetragenen Anwältin oder eines im
+Anwaltsregister eingetragenen Anwaltes stehen, kann nach zweimonatiger
+Praxis eine Bewilligung für das Auftreten vor Gericht, vor der Kreispräsidentin als Vermittlerin oder dem Kreispräsidenten als Vermittler oder in
+Strafuntersuchungsverfahren erteilt werden.
+2
+Die Praktikumsbewilligung wird für drei Jahre erteilt. Sie kann aus
+wichtigen Gründen um maximal zwei Jahre verlängert werden.
+3
+Die Bewilligung kann verweigert oder entzogen werden, wenn die Anwältin oder der Anwalt oder die zuzulassende Person in schwerer Weise
+gegen die Berufsregeln verstossen hat.
+Art. 9
+1
+Durch die Anwaltsprüfung soll sich die Bewerberin oder der Bewerber Prüfung
+über die für den Anwaltsberuf erforderlichen theoretischen und praktischen Kenntnisse ausweisen.
+2
+Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
+Sie ist praxisbezogen auf das eidgenössische und kantonale Recht zu gestalten.
+3
+Die Anwaltsprüfung kann zweimal wiederholt werden. Prüfungsversuche
+in anderen Kantonen werden mitgezählt.
+Art. 10
+Die Aufsichtskommission lässt Personen zur Prüfung zu, welche
 
-1 Rechtspraktikantinnen und -praktikanten, welche die Voraussetzungen im Sinne von Artikel 10 litera a und b dieses
-
-Gesetzes erfüllen und unter Aufsicht einer im Anwaltsregister eingetragenen Anwältin oder eines im Anwaltsregister
-eingetragenen Anwaltes stehen, kann nach zweimonatiger Praxis eine Bewilligung für das Auftreten vor Gericht, vor der
-Kreispräsidentin als Vermittlerin oder dem Kreispräsidenten als Vermittler oder in Strafuntersuchungsverfahren erteilt
-werden.
-2 Die Praktikumsbewilligung wird für drei Jahre erteilt. Sie kann aus wichtigen Gründen um maximal zwei Jahre
-
-verlängert werden.
-3 Die Bewilligung kann verweigert oder entzogen werden, wenn die Anwältin oder der Anwalt oder die zuzulassende
-
-Person in schwerer Weise gegen die Berufsregeln verstossen hat.
-Art.
-
-9
-
-Prüfung
-
-1 Durch die Anwaltsprüfung soll sich die Bewerberin oder der Bewerber über die für den Anwaltsberuf erforderlichen
-
-theoretischen und praktischen Kenntnisse ausweisen.
-2 Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie ist praxisbezogen auf das eidgenössische
-
-und kantonale Recht zu gestalten.
-3 Die Anwaltsprüfung kann zweimal wiederholt werden. Prüfungsversuche in anderen Kantonen werden mitgezählt.
-
-Art.
-
-10
+1) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 Voraussetzungen
 
-Die Aufsichtskommission lässt Personen zur Prüfung zu, welche
+(VRG),
+
+AGS 2006, KA 3313, am 1. Januar 2007 in Kraft getreten.
+2) BR 370.100
+1.07.2009
+
+3
+
+310.100
+
+Anwaltsgesetz
 a)
-
-das schweizerische Bürgerrecht oder die schweizerische Niederlassungsbewilligung besitzen;
-
 b)
-
-die zu diesem Zeitpunkt erfüllbaren fachlichen und persönlichen Voraussetzungen gemäss BGFA 9 nachweisen
-und
-
 c)
 
-ein mindestens einjähriges Anwaltspraktikum unter Aufsicht einer Anwältin oder eines Anwaltes im Kanton
-Graubünden absolviert haben.
+Anwaltspatent,
+Berufsbezeichnung
 
-Art.
+Art. 11
+Die Aufsichtskommission erteilt Personen, die die Anwaltsprüfung bestanden haben, das Anwaltspatent. Diese sind befugt, die Berufsbezeichnung
+„Rechtsanwältin“/„Rechtsanwalt“, „Avvocato“ oder „Advocata“/„Advocat“ zu verwenden.
 
-11
-
-Anwaltspatent, Berufsbezeichnung
-
-Die Aufsichtskommission erteilt Personen, die die Anwaltsprüfung bestanden haben, das Anwaltspatent. Diese sind
-befugt, die Berufsbezeichnung "Rechtsanwältin"/"Rechtsanwalt", "Avvocato" oder "Advocata"/"Advocat" zu verwenden.
 IV.
-Art.
-
-Kantonales Anwaltsregister
-12
-
 Eintragung
 
-1 Die Eintragung ins kantonale Anwaltsregister erfolgt, wenn die Anwältin oder der Anwalt
+Kantonales Anwaltsregister
 
-a)
+Art. 12
+1
+Die Eintragung ins kantonale Anwaltsregister erfolgt, wenn die Anwältin
+oder der Anwalt
+a) das Vorhandensein der fachlichen und persönlichen Voraussetzungen
+gemäss BGFA 2) nachweist;
+b) das Bestehen einer Haftpflichtversicherung mit einer Deckung von
+mindestens einer Million Franken nachweist und
+c) im Kanton Graubünden ein Anwaltsbüro betreibt oder über eine Geschäftsadresse verfügt.
+2
+Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen dürfen im Zeitpunkt der Einreichung an die Aufsichtskommission
+nicht älter als drei Monate sein.
 
-das Vorhandensein der fachlichen und persönlichen Voraussetzungen gemäss BGFA 10 nachweist;
-
-b)
-
-das Bestehen einer Haftpflichtversicherung mit einer Deckung von mindestens einer Million Franken nachweist und
-
-c)
-
-im Kanton Graubünden ein Anwaltsbüro betreibt oder über eine Geschäftsadresse verfügt.
-
-2 Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen dürfen im Zeitpunkt der Einreichung an
-
-die Aufsichtskommission nicht älter als drei Monate sein.
 V.
-Art.
-
-Berufsregeln und Disziplinaraufsicht
-13
-
 Geltung
 
-1 Für Anwältinnen und Anwälte gelten hinsichtlich der anwaltlichen Tätigkeit unabhängig von ihrer Eintragung im
+das schweizerische Bürgerrecht oder die schweizerische Niederlassungsbewilligung besitzen;
+die zu diesem Zeitpunkt erfüllbaren fachlichen und persönlichen Voraussetzungen gemäss BGFA 1) nachweisen und
+ein mindestens einjähriges Anwaltspraktikum unter Aufsicht einer
+Anwältin oder eines Anwaltes im Kanton Graubünden absolviert haben.
 
-Anwaltsregister die Bestimmungen des BGFA 11 über die Berufsregeln und das Berufsgeheimnis. Sie unterstehen
-ebenfalls unabhängig von ihrer Eintragung der Aufsicht und der Disziplinargewalt der Aufsichtskommission.
-2 Eine anwaltliche Tätigkeit übt aus, wer über ein Anwaltspatent verfügt und Personen vor Gericht, anderen Behörden
+Berufsregeln und Disziplinaraufsicht
 
-oder Dritten vertritt oder in Rechtsfragen berät und dabei unter der Berufsbezeichnung "Rechtsanwältin" oder
-"Rechtsanwalt", "Avvocato", "Advocata" oder "Advocat" oder einer gleichbedeutenden Bezeichnung auftritt.
-Art.
+Art. 13
+1
+Für Anwältinnen und Anwälte gelten hinsichtlich der anwaltlichen Tätigkeit unabhängig von ihrer Eintragung im Anwaltsregister die Bestimmungen des BGFA 3) über die Berufsregeln und das Berufsgeheimnis. Sie
+unterstehen ebenfalls unabhängig von ihrer Eintragung der Aufsicht und
+der Disziplinargewalt der Aufsichtskommission.
+2
+Eine anwaltliche Tätigkeit übt aus, wer über ein Anwaltspatent verfügt
+und Personen vor Gericht, anderen Behörden oder Dritten vertritt oder in
+1) SR 935.61
+2) SR 935.61
+3) SR 935.61
 
-14
+4
 
-Disziplinarverfahren
+1.07.2009
 
-1 Die Aufsichtskommission leitet das Disziplinarverfahren von Amtes wegen oder auf Anzeige hin ein. In Bagatellfällen
+Anwaltsgesetz
 
-kann sie von der Eröffnung eines Verfahrens absehen.
-2 Betroffene erhalten vor Erlass des Disziplinarentscheides Einsicht in die Akten und Gelegenheit zur Stellungnahme. Sie
+310.100
 
-können Ergänzungen der Erhebungen beantragen.
-3 Der Disziplinarentscheid wird unter Angabe des Tatbestandes und der Erwägungen schriftlich eröffnet.
+Rechtsfragen berät und dabei unter der Berufsbezeichnung „Rechtsanwältin“ oder „Rechtsanwalt“, „Avvocato“, „Advocata“ oder „Advocat“ oder
+einer gleichbedeutenden Bezeichnung auftritt.
+Art. 14
+1
+Die Aufsichtskommission leitet das Disziplinarverfahren von Amtes we- Disziplinargen oder auf Anzeige hin ein. In Bagatellfällen kann sie von der Eröffnung verfahren
+eines Verfahrens absehen.
+2
+Betroffene erhalten vor Erlass des Disziplinarentscheides Einsicht in die
+Akten und Gelegenheit zur Stellungnahme. Sie können Ergänzungen der
+Erhebungen beantragen.
+3
+Der Disziplinarentscheid wird unter Angabe des Tatbestandes und der
+Erwägungen schriftlich eröffnet.
+Art. 15
+Wer ohne Eintrag in einem kantonalen Register berufsmässig Dritte vor Unbefugte
+Gericht vertritt oder gegenüber der Öffentlichkeit, ohne im Besitz eines Berufsausübung
+und unbefugtes
+Anwaltspatentes zu sein, die Bezeichnung „Rechtsanwältin“ oder Verwenden des
+„Rechtsanwalt“, „Avvocato“, „Advocata“ oder „Advocat“ gebraucht, wird Titels
+von der Aufsichtskommission mit Busse bis 5 000 Franken bestraft.
 
-Art.
-
-15
-
-Unbefugte Berufsausübung und unbefugtes Verwenden des Titels
-
-Wer ohne Eintrag in einem kantonalen Register berufsmässig Dritte vor Gericht vertritt oder gegenüber der Öffentlichkeit,
-ohne im Besitz eines Anwaltspatentes zu sein, die Bezeichnung "Rechtsanwältin" oder "Rechtsanwalt", "Avvocato",
-"Advocata" oder "Advocat" gebraucht, wird von der Aufsichtskommission mit Busse bis 5 000 Franken bestraft.
 VI.
 
 Honorar
 
-Art.
+Art. 16
+1
+Das Honorar der Anwältin oder des Anwaltes richtet sich nach der mit Honorar,
+Entschädigung
+der Klientschaft getroffenen Vereinbarung.
+2 1)
+Bei amtlichen Verteidigungen und unentgeltlichen Rechtsvertretungen
+setzt die mit der Sache befasste Instanz die Entschädigung der Anwältin
+oder des Anwaltes nach dem für eine sachgerechte Prozessführung notwendigen Zeitaufwand fest.
+Art. 16a 2)
+1
+Der Anspruch auf Parteientschädigung richtet sich nach der Gesetzge- Parteientschädigung
+bung über die Zivil-, die Straf- und die Verwaltungsrechtspflege.
+2
+Die Parteientschädigung für die Kosten der anwaltlichen Vertretung in
+Verfahren vor Gerichts- und kantonalen Verwaltungsbehörden bemisst
+1) Fassung gemäss GRB vom 21. Oktober 2008; B vom 24. Juni 2008, 191; GRP
 
-16
+2008/2009, 233; die Referendumsfrist ist am 28. Januar 2009 unbenutzt abgelaufen; Mit RB vom 17. März 2009 auf den 1. April 2009 in Kraft gesetzt.
+2) Einfügung gemäss GRB vom 21. Oktober 2008; B vom 24. Juni 2008, 191;
+GRP 2008/2009, 233; die Referendumsfrist ist am 28. Januar 2009 unbenutzt
+abgelaufen; Mit RB vom 17. März 2009 auf den 1. April 2009 in Kraft gesetzt.
+1.07.2009
 
-Honorar, Entschädigung
+5
 
-1 Das Honorar der Anwältin oder des Anwaltes richtet sich nach der mit der Klientschaft getroffenen Vereinbarung.
-2 Bei amtlichen Verteidigungen und unentgeltlichen Rechtsvertretungen setzt die mit der Sache befasste Instanz die
+310.100
 
-Entschädigung der Anwältin oder des Anwaltes fest.
+Anwaltsgesetz
+sich nach dem für eine sachgerechte Prozessführung notwendigen Zeitaufwand sowie der Schwierigkeit und der Bedeutung der Sache.
+
 VII.
 
-Anwältinnen und Anwälte aus den Mitgliedstaaten der EU und EFTA
+Eintragung in das
+kantonale
+Anwaltsregister
 
-Art.
+Anwältinnen und Anwälte aus den Mitgliedstaaten der
+EU und EFTA
 
-17
+Art. 17
+Die Aufsichtskommission bestimmt im Einzelfall den Inhalt der Eignungsprüfung gemäss BGFA 1) und des Gesprächs zur Prüfung der
+beruflichen Fähigkeiten gemäss BGFA. Die Bestimmungen des
+Prüfungsreglementes gelten sinngemäss.
 
-Eintragung in das kantonale Anwaltsregister
-
-Die Aufsichtskommission bestimmt im Einzelfall den Inhalt der Eignungsprüfung gemäss BGFA 12 und des Gesprächs
-zur Prüfung der beruflichen Fähigkeiten gemäss BGFA. Die Bestimmungen des Prüfungsreglementes gelten
-sinngemäss.
-VIII.
-
+VIII. Gebühren
 Gebühren
 
-Art.
+Art. 18
+1
+Die Regierung setzt die Gebühren für die gestützt auf die Anwaltsgesetzgebung erbrachten Amtshandlungen, Verfügungen und Leistungen insbesondere für die Prüfung, die Ausfertigung des Anwaltspatents, die Eintragung und Löschung im Anwaltsregister und in der Liste der Angehörigen
+der Mitgliedstaaten der EU und EFTA sowie für einen Praktikumsausweis
+und für eine Disziplinarbescheinigung fest.
+2
+Sie betragen maximal 5 000 Franken, bemessen sich nach Umfang und
+Schwierigkeit der Sache und sind von den Leistungsempfängerinnen oder
+Leistungsempfängern oder den Betroffenen zu tragen. In Verfahren, die
+einen besonders grossen Aufwand verursachen, erhöht sich der Gebührenrahmen auf 20 000 Franken.
 
-18
-
-Gebühren
-
-1 Die Regierung setzt die Gebühren für die gestützt auf die Anwaltsgesetzgebung erbrachten Amtshandlungen,
-
-Verfügungen und Leistungen insbesondere für die Prüfung, die Ausfertigung des Anwaltspatents, die Eintragung und
-Löschung im Anwaltsregister und in der Liste der Angehörigen der Mitgliedstaaten der EU und EFTA sowie für einen
-Praktikumsausweis und für eine Disziplinarbescheinigung fest.
-2 Sie betragen maximal 5 000 Franken, bemessen sich nach Umfang und Schwierigkeit der Sache und sind von den
-
-Leistungsempfängerinnen oder Leistungsempfängern oder den Betroffenen zu tragen. In Verfahren, die einen besonders
-grossen Aufwand verursachen, erhöht sich der Gebührenrahmen auf 20 000 Franken.
 IX.
-Art.
-
-Schlussbestimmungen
-19
-
 Ausführungserlasse
 
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen und auf Antrag der Aufsichtskommission ein
-Prüfungsreglement.
+Schlussbestimmungen
+
+Art. 19 2)
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen und
+auf Antrag der Aufsichtskommission ein Prüfungsreglement. Sie regelt die
+Einzelheiten der Parteientschädigung sowie das Honorar für die unentgeltliche Rechtsvertretung und die amtliche Verteidigung.
+
+1) SR 935.61
+2) Fassung gemäss GRB vom 21. Oktober 2008; B vom 24 Juni
+
+2008, 191; GRP
+2008/2009, 233; die Referendumsfrist ist am 28. Januar 2009 unbenutzt abgelaufen; Mit RB vom 17. März 2009 auf den 1. April 2009 in Kraft gesetzt.
+
+6
+
+1.07.2009
+
+Anwaltsgesetz
+
 Art.
 
 20
-
-Änderung bisherigen Rechts
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
 1.
 
+310.100
+
+Änderung bisherigen Rechts
+
 Gerichtsverfassungsgesetz
 
 Art. 36 bis 41
 Aufgehoben
-Zivilprozessordnung des Kantons Graubünden 13
 
 2.
 
+Zivilprozessordnung des Kantons Graubünden 1)
+
 Art. 23
 Aufgehoben
-Gesetz über die Strafrechtspflege 14
+Art. 45 Abs. 3 2)
+3
+Die Steuerverwaltung macht dem für die Geltendmachung der
+Erstattungsansprüche zuständigen Amt die notwendigen Daten mittels
+Abrufverfahren zugänglich. In den Gemeinden ist das für die Rückerstattung zuständige Amt berechtigt, die notwendigen Daten über das Steueramt einzusehen.
 
 3.
+
+Gesetz über die Strafrechtspflege 3)
 
 Art. 76a Abs. 3
 Aufgehoben
 Art. 102 Abs. 2
-Als amtliche Verteidiger können nur Anwältinnen oder Anwälte, welche im kantonalen Anwaltsregister eingetragen sind
-oder Freizügigkeit nach dem BGFA geniessen sowie deren Rechtspraktikantinnen und Rechtspraktikanten bestellt
-werden. Die freigewählten Verteidiger müssen handlungsfähig sein, in bürgerlichen Ehren und Rechten stehen und
-einen guten Leumund geniessen.
+Als amtliche Verteidiger können nur Anwältinnen oder Anwälte, welche
+im kantonalen Anwaltsregister eingetragen sind oder Freizügigkeit nach
+dem BGFA geniessen sowie deren Rechtspraktikantinnen und
+Rechtspraktikanten bestellt werden. Die freigewählten Verteidiger müssen
+handlungsfähig sein, in bürgerlichen Ehren und Rechten stehen und einen
+guten Leumund geniessen.
 Art. 129 Abs. 1 Satz 2
 Aufgehoben
-Art. 167 Abs. 1 Satz 2
-Aufgehoben
-Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden 15
+1) BR 320.000
+2) Einfügung gemäss GRB vom 21. Oktober 2008; B vom 24 Juni
 
-4.
-
-Art. 22
-Aufgehoben
-Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen 16
-
-5.
-
-Art. 13
-Aufgehoben
-Art.
-
-21
-
-Übergangsbestimmung
-
-Auf vor In-Kraft-Treten dieses Gesetzes hängige Verfahren vor der Aufsichtskommission ist neues Recht anzuwenden.
-Davon ausgenommen sind Disziplinarverfahren, soweit das alte Recht für die Betroffenen günstiger ist.
-Art.
-
-22
-
-Referendum, In-Kraft-Treten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 17 dieses Gesetzes.
-
-Endnoten
-1
-
-BR 110.100
-
-2
-
-Seite 1307
-
-3
-
-SR 935.61
-
-4
-
-SR 935.61
-
-5
-
-SR 935.61
-
-6
-
-SR 935.61
+2008, 191;
+GRP 2008/2009, 233; die Referendumsfrist ist am 28. Januar 2009 unbenutzt
+abgelaufen; Mit RB vom 17. März 2009 auf den 1. April 2009 in Kraft gesetzt.
+3) BR 350.000
+1.07.2009
 
 7
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar 2007
-in Kraft getreten.
+310.100
+
+Anwaltsgesetz
+
+Art. 167 Abs. 1 Satz 2
+Aufgehoben
+
+4.
+
+Gesetz über die Verwaltungsgerichtsbarkeit im Kanton
+Graubünden 1)
+
+Art. 22
+Aufgehoben
+
+5.
+
+Gesetz über das Verfahren in Verwaltungs- und
+Verfassungssachen 2)
+
+Art. 13
+Aufgehoben
+
+6.
+
+Gesetz über die Verwaltungsrechtspflege 3)
+
+Art. 76 Abs. 3
+3
+Wo es die Verhältnisse rechtfertigen, bestellt die Behörde auf ihre Kosten
+eine Anwältin oder einen Anwalt. Die Entschädigung richtet sich nach der
+Anwaltsgesetzgebung.
+Art. 77
+1
+Prozessiert eine Partei unentgeltlich, hat sie das Erlassene und die Kosten der Rechtsvertretung zu erstatten, wenn sich ihre Einkommens- oder
+Vermögensverhältnisse gebessert haben und sie hierzu in der Lage ist. Der
+Anspruch des Kantons auf Rückerstattung verjährt in zehn Jahren nach
+Rechtskraft des Entscheides.
+2
+Über die Verpflichtung zur Rückerstattung entscheidet das von der
+Regierung bezeichnete Amt. Dessen Entscheid kann mit Beschwerde beim
+Verwaltungsgericht angefochten werden.
+3
+Die Steuerverwaltung macht dem für die Geltendmachung der Erstattungsansprüche zuständigen Amt die notwendigen Daten mittels
+Abrufverfahren zugänglich. In den Gemeinden ist die für die Rückerstat-
+
+1) BR 370.100
+2) BR 370.500
+3) BR 370.100; Einfügung gemäss GRB vom 21. Oktober 2008; B vom 24 Juni
+
+2008, 191; GRP 2008/2009, 233; die Referendumsfrist ist am 28. Januar 2009
+unbenutzt abgelaufen; Mit RB vom 17. März 2009 auf den 1. April 2009 in
+Kraft gesetzt.
 
 8
 
-BR 370.100
+1.07.2009
+
+Anwaltsgesetz
+
+310.100
+
+tung zuständige Stelle berechtigt, die notwendigen Daten über das Steueramt einzusehen.
+Art. 78 Abs. 1
+1
+Im Rechtsmittel- oder Klageverfahren wird die unterliegende Partei in
+der Regel verpflichtet, der obsiegenden Partei die durch den Rechtsstreit
+verursachten notwendigen Kosten zu ersetzen.
+Art. 85 Abs. 4
+4
+Die Verjährung der vor Inkrafttreten der Teilrevision des Anwaltsgesetzes
+vom 21. Oktober 2008 gewährten unentgeltlichen Prozessführungen beginnt mit dem Inkrafttreten dieses Gesetzes zu laufen.
+
+Art. 21
+Auf vor In-Kraft-Treten dieses Gesetzes hängige Verfahren vor der Auf- Übergangsbesichtskommission ist neues Recht anzuwenden. Davon ausgenommen sind stimmung
+Disziplinarverfahren, soweit das alte Recht für die Betroffenen günstiger
+ist.
+Art. 22
+1
+Referendum, InDieses Gesetz untersteht dem fakultativen Referendum.
+Kraft-Treten
+2
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 1) dieses Gesetzes.
+
+1) Die Referendumsfrist ist am 24. Mai 2006 abgelaufen. Mit RB vom 20. Juni
+
+2006 auf den 1. Juli 2006 in Kraft gesetzt.
+1.07.2009
 
 9
-
-SR 935.61
-
-10
-
-SR 935.61
-
-11
-
-SR 935.61
-
-12
-
-SR 935.61
-
-13
-
-BR 320.000
-
-14
-
-BR 350.000
-
-15
-
-BR 370.100
-
-16
-
-BR 370.500
-
-17
-
-Die Referendumsfrist ist am 24. Mai 2006 abgelaufen. Mit RB vom 20. Juni 2006 auf den 1. Juli 2006 in Kraft gesetzt.
