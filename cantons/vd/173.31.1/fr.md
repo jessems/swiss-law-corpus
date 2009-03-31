@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/100363/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/100377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2009 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.04.2009 (en vigueur)
 
 RÈGLEMENT
 organique du Tribunal cantonal
@@ -100,15 +100,15 @@ Art. 5
 Composition
 1
 La Cour administrative est composée du président et du vice-président du Tribunal cantonal, ainsi que d'un membre.
-2
-
-En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre
-juge, dans l'ordre d'élection.
 
 173.31.1
 
 R. organique du Tribunal cantonal
 
+2
+
+En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre
+juge, dans l'ordre d'élection.
 Art. 6
 Attributions juridictionnelles 2
 1
@@ -211,13 +211,16 @@ cause importante ou de principe.
 
 Sont réservés les articles 27 et suivants.
 
+Tribunal cantonal et Tribunal administratif
+
+173.31.1
+
 Cursus 2
 a) Présidents et vice-présidents de cour ou de section
 1
 Les membres de chaque cour ou section nomment leurs président et vice-président.
 Art. 13
 
-Tribunal cantonal et Tribunal administratif
 2
 
 Pour être nommé, un président doit avoir auparavant fonctionné comme membre de la cour ou de la section.
@@ -229,8 +232,6 @@ Les charges de président et de vice-président prennent fin en principe après 
 4
 
 Après avoir terminé sa présidence, le juge qui l'a assumée reprend place dans la cour ou la section.
-
-173.31.1
 
 5
 
@@ -296,11 +297,12 @@ ferme, et de droits réels ;
 en matière d'arbitrage, y compris les recours pour retard injustifié du tribunal arbitral (art. 17 du concordat sur
 l'arbitrage A).
 
-Art. 20
+Art. 20 3
 1
 
 La seconde Chambre des recours statue sur les recours formés dans les affaires de droit de la famille, de dévolution des
-successions (art. 519 à 586 CPC A), d'expropriation et de droit de réponse et de rectification.
+successions (art. 519 à 586 CPC A), d'expropriation, de droit de réponse et de rectification, ainsi que de modération des
+notes d'honoraires d'avocats, de notaires et d'agents d'affaires brevetés.
 2
 
 Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en matière de :
@@ -318,6 +320,11 @@ Art. 21
 
 Un juge qui a siégé dans une affaire comme président ou membre de la Cour civile ne peut être appelé à juger un recours
 porté, dans la même affaire, devant la Chambre des recours.
+
+173.31.1
+
+R. organique du Tribunal cantonal
+
 Art. 22
 Chambre des tutelles 1
 1
@@ -326,11 +333,6 @@ La Chambre des tutelles est l'autorité de surveillance et de recours en matièr
 
 Par son président, elle sert d'intermédiaire pour les communications entre les autorités tutélaires du canton et celles de
 l'étranger.
-
-173.31.1
-
-R. organique du Tribunal cantonal
-
 Art. 23
 Cour civile
 1
@@ -423,22 +425,17 @@ La cour appelée à statuer est composée conformément à l'article 33.
 
 La composition de la cour est communiquée aux parties avant l'audience ou à la clôture de l'instruction.
 
-Art. 33
-Composition de la cour
-1
-La Cour de droit administratif et public siège à trois juges :
-a.
-b.
-
-lorsqu'elle statue sur un recours incident ;
-lorsqu'elle est appelée à trancher essentiellement des questions juridiques complexes.
-
 Tribunal cantonal et Tribunal administratif
 
 173.31.1
 
+Art. 33
+Composition de la cour
+1
+La Cour de droit administratif et public siège à trois juges :
+a. lorsqu'elle statue sur un recours incident ;
+b. lorsqu'elle est appelée à trancher essentiellement des questions juridiques complexes.
 2
-
 Elle statue à deux juges et un assesseur ou un juge et deux assesseurs dans les autres cas. Le choix entre ces deux types de
 composition tient compte des critères suivants :
 a. nécessité de connaissances techniques spécifiques ;
@@ -527,6 +524,10 @@ Art. 41
 
 Le président de la Cour civile préside les commissions d'examens d'avocat.
 
+173.31.1
+
+R. organique du Tribunal cantonal
+
 2
 
 Le président de la Cour des poursuites et faillites préside les commissions d'examens d'agents d'affaires brevetés et des
@@ -535,10 +536,7 @@ préposés des offices de poursuites et faillites.
 
 Ils peuvent se faire remplacer par un autre juge cantonal de la même section.
 
-173.31.1
 SECTION VI
-
-R. organique du Tribunal cantonal
 
 GREFFE
 
@@ -630,6 +628,10 @@ Le juge qui préside exerce la police de l'audience, à l'intérieur de la salle
 
 Il peut retirer la parole à l'avocat, à la partie ou au mandataire de celle-ci et, au besoin, faire évacuer la salle.
 
+Tribunal cantonal et Tribunal administratif
+
+173.31.1
+
 Art. 52
 1
 
@@ -638,10 +640,6 @@ cause principale ou incidente.
 2
 
 Toutefois, la cour peut accorder la parole une seconde fois.
-
-Tribunal cantonal et Tribunal administratif
-
-173.31.1
 
 3
 
@@ -728,18 +726,20 @@ Art. 66
 Mode de nomination
 1
 Les nominations ont lieu au scrutin secret et à la majorité absolue des suffrages.
+
+173.31.1
 2
-3
+
+R. organique du Tribunal cantonal
 
 Pour déterminer la majorité absolue, les bulletins blancs sont comptés.
+
+3
 
 Si, après deux tours de scrutin, il n'y a pas de majorité absolue, la Cour plénière surseoit à la nomination et procède selon
 l'article 25, alinéa 2 LOJV A.
 
-173.31.1
 SECTION IV
-
-R. organique du Tribunal cantonal
 
 COURS ET SECTIONS
 
@@ -826,7 +826,11 @@ Cour de droit administratif et public et Cour des assurances sociales 2
 La Cour de droit administratif et public et la Cour des assurances sociales siègent en audience publique si le juge
 instructeur a fixé des débats (art. 97 LPA-VD A). Elles délibèrent à huis clos.
 
+Tribunal cantonal et Tribunal administratif
+
 SECTION V
+
+173.31.1
 
 JUGEMENTS ET ARRÊTS
 
@@ -835,7 +839,6 @@ Art. 78
 
 Les jugements ou arrêts sont rédigés en règle générale par un greffier.
 
-Tribunal cantonal et Tribunal administratif
 2
 
 Ils mentionnent en tête la composition de la cour ou de la section.
@@ -843,8 +846,6 @@ Ils mentionnent en tête la composition de la cour ou de la section.
 3
 
 Après approbation de leur rédaction, ils sont signés par le président et le cas échéant par le greffier.
-
-173.31.1
 
 4
 
@@ -867,7 +868,9 @@ Art. 80
 Les procès-verbaux et jugements ou arrêts sont classés en onglets ou registres.
 
 Chapitre III
-Art. 81 2
+Art. 81
+
+2
 
 Disposition transitoire
 
@@ -891,7 +894,7 @@ Tableau des modifications ( ROTC )
 173.31.1
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.04.2009
 
 Règlement organique du Tribunal cantonal (ROTC )
 
@@ -932,7 +935,7 @@ Modification
 
 (RA/FAO 16.12.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -973,14 +976,14 @@ Abrogation
 
 (RA/FAO 24.03.2009)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.04.2009
 
@@ -994,12 +997,37 @@ Art.
 Alinéa(s)
 1
 
+173.31.1-04
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 29.05.2009)
+
+historique
+
+ev le 01.07.2009
+
+(RA/FAO 29.05.2009)
+
+bloc le 05.05.2009
+Actes liés
+Art.
+22
+
+Alinéa(s)
+1bis
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
 
 173.31.1
 
