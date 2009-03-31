@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20070201-de-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20090401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Volkswirtschaftsdepartement
 (OV–EVD)
-vom 14. Juni 1999 (Stand am 1. Februar 2007)
+vom 14. Juni 1999 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -112,7 +112,8 @@ als Mitglied des Bundesrates und Chef oder Chefin des Departements.
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
+Departementsstufe.
 
 c.
 
@@ -125,7 +126,8 @@ Es stellt Logistikdienste bereit.
 
 e.
 
-Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf Departementsstufe.
+Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf
+Departementsstufe.
 
 2 Dem Generalsekretariat unterstellt sind das Büro für Konsumentenfragen (Art. 12)
 
@@ -193,7 +195,8 @@ Es gestaltet das öffentliche Arbeitnehmerschutzrecht sowie die Rahmenbedingunge
 
 i.
 
-Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes Ersatzeinkommen für Arbeitslose.
+Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes
+Ersatzeinkommen für Arbeitslose.
 
 j.
 
@@ -202,7 +205,8 @@ Es unterstützt die Sozialpartnerschaft.
 k.3
 
 Es betreibt die Schweizerische Akkreditierungsstelle (SAS), die private und
-öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach international anerkannten Anforderungen akkreditiert.
+öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach
+international anerkannten Anforderungen akkreditiert.
 
 l.4
 
@@ -242,7 +246,8 @@ zuständigen Organisationen insbesondere folgende Ziele:
 a.
 
 Im Bereich der Berufsbildung sichert und stärkt es Qualität und Attraktivität
-der Berufsbildung entsprechend den sich wandelnden Bedürfnissen des Arbeitsmarktes nach Fachkräften.
+der Berufsbildung entsprechend den sich wandelnden Bedürfnissen des
+Arbeitsmarktes nach Fachkräften.
 
 b.
 
@@ -302,8 +307,10 @@ für den Agrarsektor.
 
 a.
 
-Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der
-natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur dezentralen Besiedlung des Landes.
+Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur
+sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung
+der natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur
+dezentralen Besiedlung des Landes.
 
 b.
 
@@ -319,17 +326,18 @@ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der
 nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben werden
 durch besondere Erlasse9 geregelt.
 
-4 Dem
+4 Dem BLW ist das Schweizerische Nationalgestüt10 in Avenches unterstellt. Dieses
 
-BLW ist das Eidgenössische Gestüt Avenches unterstellt. Dieses ist das
-Kompetenzzentrum des Bundes zur Unterstützung einer konkurrenzfähigen bäuerlichen Pferdezucht, die im Einklang steht mit dem Prinzip der nachhaltigen Entwicklung. Seine Organisation und seine Aufgaben werden durch besondere Erlasse10
-geregelt.
+ist das Kompetenzzentrum des Bundes zur Unterstützung einer konkurrenzfähigen
+bäuerlichen Pferdezucht, die im Einklang steht mit dem Prinzip der nachhaltigen
+Entwicklung. Seine Organisation und seine Aufgaben werden durch besondere
+Erlasse11 geregelt.
 5 Das BLW führt das Sekretariat des nationalen Komitees der Ernährungs- und
 
 Landwirtschaftsorganisation der Vereinten Nationen (FAO-Komitee).
 6 Im Bereich des geistigen Eigentums nimmt das BLW die Aufgaben nach dem Sor-
 
-tenschutzgesetz vom 20. März 197511 wahr.
+tenschutzgesetz vom 20. März 197512 wahr.
 Art. 8
 
 Bundesamt für Veterinärwesen
@@ -338,18 +346,18 @@ Bundesamt für Veterinärwesen
 
 des für die Bereiche Tiergesundheit, Tierschutz und Artenschutz im internationalen
 Handel.
-2 Das BVET verfolgt, gestützt auf die wissenschaftlichen Grundlagen, insbesondere
-
-folgende Ziele:
 
 9
 10
 11
+12
 
 Art. 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
 V vom 9. Juni 2006 über die landwirtschaftliche Forschung (SR 915.7).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Art. 147 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-Art. 14 der Tierzuchtverordnung vom 7. Dez. 1998 (SR 916.310).
+Art. 18 der Tierzuchtverordnung vom 14. Nov. 2007 (SR 916.310).
 SR 232.16
 
 5
@@ -358,6 +366,9 @@ SR 232.16
 
 Bundeskanzlei und eidgenössische Departemente
 
+2 Das BVET verfolgt, gestützt auf die wissenschaftlichen Grundlagen, insbesondere
+
+folgende Ziele:
 a.
 
 Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere
@@ -376,18 +387,20 @@ d.
 
 Es fördert die Öffnung der Märkte für Tiere und tierische Produkte.
 
-3 Dem BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und Im-
+3 Dem
 
-munprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im
-Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung
-gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
+BVET ist als Forschungsanstalt das Institut für Viruskrankheiten und
+Immunprophylaxe (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes
+im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von
 Impfstoffen für Tiere.
+
 4 Das BVET nimmt im Bereich der Lebensmittelgesetzgebung die Aufgaben im
 
 Zusammenhang mit der Mast, der Schlachtung und der Fleischgewinnung wahr,
 kontrolliert die Ein-, Durch- und Ausfuhr von Fleisch und Fleischerzeugnissen und
 sorgt für die Sicherung der Qualität der Milch und anderer Lebensmittel tierischer
-Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für Gesundheit (BAG) des EDI.
+Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für
+Gesundheit (BAG) des EDI.
 Art. 9
 
 Bundesamt für wirtschaftliche Landesversorgung
@@ -398,10 +411,15 @@ zentrum des Bundes für Massnahmen zur Überwindung von Störungen der Versorgun
 2 Das BWL verfolgt in Zusammenarbeit mit der Wirtschaft insbesondere folgende
 
 Ziele:
+
+6
+
 a.
 
 Es mindert die Risiken von Störungen der Versorgung mit lebenswichtigen
-Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der Kantone.
+Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine
+jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der
+Kantone.
 
 b.
 
@@ -414,24 +432,15 @@ c.
 Es strebt bei der Versorgungssicherung eine internationale Zusammenarbeit
 und Solidarität an.
 
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
+
+172.216.1
+
 3 Die
 
 Organisation der wirtschaftlichen Landesversorgung wird durch besondere
-Erlasse geregelt12.
-
-12
-
-6
-
-Art. 53 des Landesversorgungsgesetzes vom 8. Okt. 1982 (SR 531).
-V vom 6. Juli 1983 über Organisation und Aufgaben der wirtschaftlichen
-Landesversorgung (SR 531.11).
-
-Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
-
+Erlasse geregelt13.
 Art. 10
-
-172.216.1
 
 Bundesamt für Wohnungswesen
 
@@ -443,7 +452,8 @@ Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben.
 
 a.
 
-Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
+Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den
+genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
 
 b.
 
@@ -460,7 +470,7 @@ Es fördert paritätische Vertragsbeziehungen zwischen Vermietern und Mietern, n
 
 3 Das BWO erfüllt die mietrechtlichen Aufgaben gestützt auf Artikel 34septies der
 
-Bundesverfassung13; im Übrigen ist das Mietrecht Sache des EJPD.
+Bundesverfassung14; im Übrigen ist das Mietrecht Sache des EJPD.
 
 3. Abschnitt:
 Weitere Verwaltungseinheiten der zentralen Bundesverwaltung
@@ -474,10 +484,29 @@ der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 2 Ziele der Preisüberwachungen sind die Verhinderung und Beseitigung von miss-
 
 bräuchlichen Preisen sowie die Schaffung von Transparenz.
-3 Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlas-
+3 Organisation
 
-se14 geregelt.
+und Aufgaben der Preisüberwachung werden durch besondere
+Erlasse15 geregelt.
+
+13
+
+14
+15
+
+Art. 53 des Landesversorgungsgesetzes vom 8. Okt. 1982 (SR 531).
+V vom 6. Juli 1983 über Organisation und Aufgaben der wirtschaftlichen
+Landesversorgung (SR 531.11).
+[BS 1 3; AS 1987 282]. Siehe heute: Art. 109 der Bundesverfassung vom 18. April 1999
+(SR 101).
+Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
+
+7
+
+172.216.1
 Art. 12
+
+Bundeskanzlei und eidgenössische Departemente
 
 Das Büro für Konsumentenfragen
 
@@ -487,23 +516,9 @@ Belange der Konsumentinnen und Konsumenten im Rahmen der allgemeinen Wirtschafts
 2 Organisation
 
 und Aufgaben des Büros für Konsumentenfragen werden durch
-besondere Erlasse15 geregelt.
+besondere Erlasse16 geregelt.
 
-13
-14
-15
-
-[BS 1 3; AS 1987 282]. Siehe heute: Art. 109 der Bundesverfassung vom 18. April 1999
-(SR 101).
-Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
-Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
-
-7
-
-172.216.1
 Art. 13
-
-Bundeskanzlei und eidgenössische Departemente
 
 Das Integrationsbüro
 
@@ -539,62 +554,47 @@ e.
 Es informiert über die schweizerische Integrationspolitik, die europäische
 Integration im Allgemeinen und das Europarecht.
 
-Art. 1416
+Art. 1417
 
-Die Vollzugsstelle und die Zulassungskommission
-für den Zivildienst
+Vollzugsstelle für den Zivildienst
 
 1 Die Vollzugsstelle für den Zivildienst (Vollzugsstelle) ist das Kompetenzzentrum
 
-des Bundes für den Zivildienst. Sie sorgt für die effiziente Organisation der Einsätze
-der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen
-Nutzens des Zivildienstes.
-2 Die Vollzugsstelle nimmt insbesondere folgende Aufgaben wahr:
-
-a.
-
-Sie nimmt Zulassungsgesuche entgegen, führt die Instruktionsverfahren
-durch und organisiert die persönlichen Anhörungen der gesuchstellenden
-Personen.
-
-b.
-
-Sie unterstützt die Zulassungskommission in ihrer Aufgabenerfüllung.
-
-c.
-
-Sie anerkennt Einsatzbetriebe.
-
-d.
-
-Sie setzt die zivildienstpflichtigen Personen ein.
-
-3 Die Zulassungskommission für den Zivildienst (Zulassungskommission) führt die
-
-persönlichen Anhörungen der gesuchstellenden Personen durch und entscheidet die
-Zulassungsgesuche. Sie gewährleistet eine rasche, sachgerechte Behandlung der
-Gesuche.
+des Bundes für den Zivildienst. Sie sorgt für eine rasche Behandlung der Gesuche
+um Zulassung zum Zivildienst, die effiziente Organisation der Einsätze der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen Nutzens
+des Zivildienstes.
 
 16
+17
 
 8
 
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4537).
+Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1071).
 
 Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 172.216.1
 
-4 Das
+2 Die Vollzugsstelle nimmt insbesondere folgende Aufgaben wahr:
 
-Departement ernennt die Zulassungskommission. Es kann ihr Weisungen
-erteilen. Weisungen betreffend die Entscheidung eines Einzelfalles sind jedoch
-ausgeschlossen.
+a.
 
-5 Organisation
+Sie entscheidet über die Zulassung von Personen zum Zivildienst.
 
-und Aufgaben der Vollzugsstelle und der Zulassungskommission
-werden durch besondere Erlasse geregelt.
+b.
+
+Sie anerkennt Einsatzbetriebe.
+
+c.
+
+Sie setzt die zivildienstpflichtigen Personen ein.
+
+3 Die
+
+Organisation und die genauen Aufgaben der Vollzugsstelle werden durch
+besondere Erlasse geregelt.
 
 3. Kapitel: Einheiten der dezentralen Bundesverwaltung
 Art. 15
@@ -603,7 +603,7 @@ Die Wettbewerbskommission
 
 1 Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenz-
 
-zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes17.
+zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes18.
 2 Die WEKO verfolgt insbesondere folgende Ziele:
 
 a.
@@ -617,31 +617,32 @@ Sie fördert den diskriminierungsfreien Zugang zum Binnenmarkt Schweiz.
 2bis Die WEKO ist in ihrem Zuständigkeitsbereich zur Einreichung von Verwal-
 
 tungsgerichtsbeschwerden befugt (Art. 103 Bst. b Bundesrechtspflegegesetz vom
-16. Dez. 194318).19
-3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse20 geregelt.
+16. Dez. 194319).20
+3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse21 geregelt.
 
-17
 18
-
 19
+
 20
+21
 
 Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
 Kartellgesetz vom 6. Okt. 1995 (SR 251).
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
-II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
-288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
 Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art.
-11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003
-2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985
-Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art.
-131. Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
+AS 2006 1205 Art. 131. Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom
+17. Juni 2005 (SR 173.110).
 Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067).
 Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
 Kartellgesetz vom 6. Okt. 1995 (SR 251).
@@ -650,7 +651,7 @@ Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
 9
 
 172.216.1
-Art. 15a21
+Art. 15a22
 
 Bundeskanzlei und eidgenössische Departemente
 
@@ -661,13 +662,13 @@ Eidgenössisches Hochschulinstitut für Berufsbildung
 Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
 2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
 
-ordnung vom 14. September 200522 geregelt.
-Art. 15b23
+ordnung vom 14. September 200523 geregelt.
+Art. 15b24
 
 Die Schweizerische Exportrisikoversicherung
 
 Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV)
-sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200524 geregelt.
+sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200525 geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 16
@@ -683,27 +684,27 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-der Bundesratsbeschluss vom 15. Januar 194625 über die Organisation des
+der Bundesratsbeschluss vom 15. Januar 194626 über die Organisation des
 Bundesamtes für Industrie, Gewerbe und Arbeit;
 
 b.
 
-die Verordnung vom 1. Juli 199226 über das Institut für Viruskrankheiten
+die Verordnung vom 1. Juli 199227 über das Institut für Viruskrankheiten
 und Immunprophylaxe.
 
-2 Die Verordnung vom 9. Mai 197927 über die Aufgaben der Departemente, Grup-
+2 Die Verordnung vom 9. Mai 197928 über die Aufgaben der Departemente, Grup-
 
 pen und Ämter wird wie folgt geändert:
 7. Abschnitt (Art. 12 und 13)
 Aufgehoben
 
-21
 22
 23
 24
 25
 26
 27
+28
 
 10
 
@@ -724,7 +725,7 @@ Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 172.216.1
 
-3 Die Delegationsverordnung vom 28. März 199028 wird wie folgt geändert:
+3 Die Delegationsverordnung vom 28. März 199029 wird wie folgt geändert:
 
 6. Abschnitt (Art. 20 und 21)
 Aufgehoben
@@ -737,7 +738,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-28
+29
 
 [AS 1990 606, 1996 2239, 1998 660, 1999 913, 2000 243 Anhang Ziff. 4 291 Anhang
 Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
@@ -749,9 +750,9 @@ Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c
 Bundeskanzlei und eidgenössische Departemente
 
 Beilage
-...29
+…30
 
-29
+30
 
 12
 
