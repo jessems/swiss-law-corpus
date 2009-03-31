@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090101-fr-pdf-a.pdf"
+version: "2009-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er janvier 2009)
+du 9 novembre 2001 (Etat le 1er avril 2009)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -34,8 +34,8 @@ Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
 Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, supplément
-6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la Pharmacopoea Europaea de mars 20077, la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea Europaea de juillet 20088 et supplément 6.3 à la Pharmacopoea Europaea de mars
-20077;
+6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la Pharmacopoea Europaea de mars 20077, la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea Europaea de juillet 20088, supplément 6.3 à la Pharmacopoea Europaea de mars
+20077 et supplément 6.4 à la Pharmacopoea Europaea de mars 20087;
 
 RO 2001 3008
 1
@@ -53,8 +53,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
 6
-Nouvelle teneur selon le ch. I de l’O de l’institut du 7 juillet 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3229).
+Nouvelle teneur selon le ch. I de l’O de l’institut du 13 fév. 2009, en vigueur depuis le
+1er avril 2009 (RO 2009 837).
 7
 Original publié par le Conseil de l’Europe. On peut obtenir l’édition originale française
 à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par l’O du
