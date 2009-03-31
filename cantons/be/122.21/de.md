@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129452/de"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/129454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -216,12 +216,15 @@ a Anordnung [Fassung vom 24. 1. 2007]
 
 zustehenden Rechte zu unterrichten. Er ist insbesondere auf das Recht hinzuweisen, einen
 Rechtsbeistand beizuziehen.
-Art. 18b [Fassung vom 27. 5. 1998]
+Art. 18b [Fassung vom 18. 3. 2009]
 b Zuständige richterliche Behörde
-Zuständige richterliche Behörde gemäss Artikel 3a Absatz 5, Artikel 13b Absatz 2, Artikel 13c Absätze 2,
-3 und 4 sowie Artikel 13g Absätze 2 und 4 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und
-Niederlassung (ANAG [SR 142.20]) ist das Haftgericht der Untersuchungsregion Bern-Mittelland. [Fassung
-vom 24. 1. 2007] Das Haftgericht entscheidet kantonal letztinstanzlich. [Fassung vom 29. 10. 2008]
+1 Zuständige richterliche Behörde gemäss Artikel 73 und 75 bis 82 des Bundesgesetzes vom 16.
+
+Dezember 2005 über die Ausländerinnen und Ausländer (AuG [SR 142.20]) ist das Haftgericht der
+Untersuchungsregion Bern-Mittelland.
+2 Der Rechtsschutz gegen seine Entscheide richtet sich nach der Verordnung vom 18. März 2009 über die
+
+richterliche Überprüfung von Zwangsmassnahmen im Ausländerrecht [BSG 122.23].
 Art. 18c [Eingefügt am 21. 12. 1994]
 2. Eingrenzung und Ausgrenzung, Beschwerdeinstanz
 1 Zuständige kantonale richterliche Behörde gemäss Artikel 13e Absatz 3 ANAG [SR 142.20] ist das
@@ -230,21 +233,18 @@ Verwaltungsgericht des Kantons Bern.
 2 Für das Verfahren gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
 Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 29. 10. 2008]
-Art. 18d [Fassung vom 23. 10. 1996]
+Art. 18d [Fassung vom 18. 3. 2009]
 3. Durchsuchung von Wohnungen und anderer Räume
-Zuständige richterliche Behörde gemäss Artikel 14 Absatz 4 ANAG [SR 142.20] ist das Haftgericht der
-Untersuchungsregion, in welcher sich die zu durchsuchende Wohnung oder die zu durchsuchenden
-Räume befinden.
+Zuständige richterliche Behörde gemäss Artikel 70 AuG ist das Haftgericht der Untersuchungsregion
+Bern-Mittelland. Der Rechtsschutz gegen seine Entscheide richtet sich nach der AuZMV.
 Art. 19 [Fassung vom 16. 12. 1998]
-Rechtspflege [Fassung vom 16. 12. 1998]
+Rechtspflege
 1 Verfügungen, die gestützt auf diese Verordnung erlassen worden sind, können mit Beschwerde bei der
 
 Polizei- und Militärdirektion angefochten werden.
-2 Ausgenommen von der Beschwerde [Fassung vom 29. 10. 2008] sind Verfügungen betreffend die
+2 Ausgenommen von der Beschwerde sind Verfügungen und Entscheide gemäss Artikel 70 und 73 bis 82
 
-Anordnung der Ausschaffung, Vorbereitungs- oder Ausschaffungshaft (Art. 13a und 13b Abs. 1 ANAG)
-[SR 142.20] und der Festnahme gemäss Artikel 47 Absatz 2bis des Asylgesetzes vom 5. Oktober 1979
-[SR 142.31] sowie Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG).
+AuG. [Fassung vom 18. 3. 2009]
 3 Beschwerdeentscheide der Polizei- und Militärdirektion können gemäss den Bestimmungen des VRPG
 
 [Fassung vom 29. 10. 2008] angefochten werden.
@@ -254,8 +254,8 @@ Personenstand [Fassung vom 20. 12. 2000] im erstinstanzlichen Beschwerdeverfahre
 Art. 19a
 ... [Aufgehoben am 21. 12. 1994]
 Art. 20
-
 ... [Aufgehoben am 4. 11. 1998]
+
 Art. 21 [Fassung vom 10. 6. 1992]
 Legitimation und Kostenvorschuss [Fassung vom 4. 11. 1998]
 1 Die Beschwerdebefugnis richtet sich nach den Vorschriften des Gesetzes über die
@@ -301,9 +301,9 @@ Anhang
 GS 1972/252, in Kraft am 6. 9. 1972
 Änderungen
 6.4.1988 V
-
 GS 1988/77, in Kraft am 4. 6. 1988
 10.6.1992 V
+
 GS 1992/159, in Kraft am 5. 9. 1992
 Übergangsbestimmungen (Ziff. II):
 1. Für Beschwerdeentscheide der Polizeidirektion, die vor dem Inkrafttreten der vorliegenden
@@ -346,3 +346,6 @@ BAG 07–122, in Kraft am 1. 1. 2008
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+18.3.2009 V
+über die richterliche Überprüfung von Zwangsmassnahmen im Ausländerrecht, BAG 09–36 (Art. 5), in
+Kraft am 1. 4. 2009

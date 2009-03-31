@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/129452/fr"
+version: "2009-04-01"
+source: "https://www.lexfind.ch/tolv/129454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -213,12 +213,15 @@ a Ordre de détention [Teneur du 24. 1. 2007]
 2 Le ressortissant étranger est informé des motifs de sa détention et de ses droits dans une langue qu'il
 
 comprend. Il lui est en particulier indiqué qu'il a le droit d'être assisté par un conseil juridique.
-Art. 18b [Teneur du 27. 5. 1998]
+Art. 18b [Teneur du 18. 3. 2009]
 b Autorité judiciaire compétente
-L'autorité judiciaire compétente au sens des articles 3a, alinéa 5, 13b, alinéa 2, 13c, alinéas 2, 3 et 4,
-ainsi que 13g, alinéas 2 et 4 [Teneur du 24. 1. 2007] de la loi fédérale du 26 mars 1931 sur le séjour et
-l'établissement des étrangers (LSEE) [RS 142.20] est le juge de l'arrestation de la région d'instruction
-Berne-Mittelland. Le juge de l'arrestation statue en dernière instance cantonale. [Teneur du 29. 10. 2008]
+1 L’autorité judiciaire compétente pour les dispositions des articles 73 et 75 à 82 de la loi fédérale du 16
+
+décembre 2005 sur les étrangers (LEtr) [RS 142.20] est le juge de l’arrestation de la région d’instruction
+Berne-Mittelland.
+2 Les voies de droit contre ses décisions sont régies par l’ordonnance du 18 mars 2009 sur le contrôle
+
+judiciaire des mesures de contrainte dans le droit des étrangers (OCMC) [RSB 122.23].
 Art. 18c [Introduit le 21. 12. 1994]
 2. Assignation d'un lieu de séjour et interdiction de pénétrer dans une région déterminée; instance de
 recours
@@ -229,22 +232,18 @@ Tribunal administratif du canton de Berne.
 
 155.21] sont applicables à la procédure. [Teneur du 29. 10. 2008]
 
-Art. 18d [Teneur du 23. 10. 1996]
+Art. 18d [Teneur du 18. 3. 2009]
 3. Perquisition d'un appartement ou d'autres locaux
-L'autorité judiciaire compétente au sens de l'article 14, 4e alinéa LSEE [RS 142.20] est le juge de
-l'arrestation de la région d'instruction dans laquelle se trouvent l'appartement ou les locaux à
-perquisitionner.
+L’autorité judiciaire compétente pour les dispositions de l’article 70 LEtr est le juge de l’arrestation de la
+région d’instruction Berne-Mittelland. Les voies de droit contre ses décisions sont régies par l’OCMC.
 Art. 19 [Teneur du 16. 12. 1998]
 Voies de droit
 1 Recours peut être formé auprès de la Direction de la police et des affaires militaires contre les décisions
 
 fondées sur la présente ordonnance.
-2 Les décisions concernant un ordre de refoulement, une détention en phase préparatoire ou en vue du
+2 Les décisions concernant les dispositions des articles 70 et 73 à 82 LEtr ne peuvent pas faire l’objet d’un
 
-refoulement (art. 13a et 13b, 1er al. LSEE) [RS 142.20], une arrestation provisoire en vertu de l'article 47,
-alinéa 2bis de la loi du 5 octobre 1979 sur l'asile [RS 142.31] ainsi qu'une prolongation de la détention en
-vue du refoulement (art. 13b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours [Teneur du 29. 10.
-2008].
+recours. [Teneur du 18. 3. 2009]
 3 Recours peut être formé contre les décisions sur recours de la Direction de la police et des affaires
 
 militaires conformément aux dispositions de la loi sur la procédure et la juridiction administratives [RSB
@@ -256,9 +255,9 @@ instance.
 Art. 19a
 ... [Abrogé le 21. 12. 1994]
 Art. 20
-
 ... [Abrogé le 4. 11. 1998]
 Art. 21 [Teneur du 10. 6. 1992]
+
 Légitimation et avance de frais [Teneur du 4. 11. 1998]
 1 La qualité pour recourir est déterminée d'après les prescriptions de la loi sur la procédure et la juridiction
 
@@ -303,10 +302,10 @@ BL 1972/252; en vigueur dès le 6. 9. 1972
 Modifications
 6.4.1988 O
 BL 1988/77; en vigueur dès le 4. 6. 1988
-
 10.6.1992 O
 BL 1992/164; en vigueur dès le 5. 9. 1992
 Dispositions transitoires (ch. II)
+
 1. Les voies de droit de l'ancien droit restent applicables aux décisions sur recours de la Direction
 de la police qui sont notifiées avant l'entrée en vigueur de la présente modification.
 2. Les recours pendants devant le Conseil-exécutif lors de l'entrée en vigueur de la présente
@@ -350,3 +349,6 @@ ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en 
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+18.3.2009 O
+ROB 09–36 (art. 5); O sur le contrôle judiciaire des mesures de contrainte dans le droit des étrangers
+(OCMC); en vigueur dès le 1. 4. 2009
