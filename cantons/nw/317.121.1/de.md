@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.121.1"
 title: "Verordnung über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/66104/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/66106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12819"
 format: "pdf"
 ---
@@ -168,15 +168,11 @@ Beschwerden
 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach Art. 24 des Konkordats über die
 Pädagogische Hochschule Zentralschweiz schriftlich und begründet Beschwerde beim zuständigen Departement des
 Kantons Luzern geführt werden.
-2 Die Beschwerdefrist beträgt 20 Tage.
+2 Die Beschwerdefrist beträgt 30 Tage. 2
 
 IV.
 
 SCHLUSSBESTIMMUNGEN
-
-Art. 13
-
-Inkrafttreten
 
 Art. 13
 
@@ -187,3 +183,7 @@ Endnoten
 1
 
 A 2002, 1119
+
+2
+
+Fassung gemäss Beschluss des Konkordatsrats vom 2. April 2009, A 2009, 1233
