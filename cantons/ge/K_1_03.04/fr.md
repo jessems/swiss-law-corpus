@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/178776/fr"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/178777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
@@ -34,43 +34,63 @@ autorisation de pratiquer une profession de la santé :
 profession médicale, à l'exception des pharmaciens
 
 2°
+
 500 F
 autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens et des préparateurs en pharmacie
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
+
 3°
-160
-F(1)
-modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites)
+
+100 à
+400 F
+(4)
+modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
+
+4°
+
+50 F(4)
+professionnel déjà autorisé dans un autre canton
+
+5°
+
+50 F(4)
+annonce pour exercer moins de 90 jours par an
+
 b)
 autorisation d'exploiter une institution de santé :
 1°
+
 1 650 F
 toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'opticien et laboratoires d'analyses médicales
+
 2°
 
 550 F
 organisation d'aide et de soins à domicile
 
 3°
+
 200 à
-500
-F(1)
+500 F (1)
 modification d'autorisation d'exploiter toute institution de santé (selon nature de la modification)
+
 c)
 procréation médicalement assistée :
-1°
-
-pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la cession
+1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la cession
 de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée (ci-après : le règlement)
 
 400 F
 
 2°
+
 400 F
 pour la délivrance de l'autorisation d'exploiter un laboratoire au sens de l'article 5 du règlement précité
+
 3°
+
 200 F
 pour la modification de l'autorisation délivrée au laboratoire précité
+
 d)
 
 100 à
@@ -101,28 +121,26 @@ inspections d'ambulances :
 par heure d'inspection et par inspecteur
 Les frais découlant de l'inspection menée par un expert seront directement facturés aux intéressés.
 h)
+
 10 F
 authentification d'un certificat international de vaccination, certificat sanitaire
+
 i)
+
 150 F
 pièces délivrées en vertu des dispositions légales tant fédérales que cantonales sur l'exhumation et le transport des cadavres
 
 j)
 
-autorisation pour accomplir dans le canton de Genève un stage de chiropraticien (article 6, alinéa 1, lettre d, et alinéa 4 du règlement concernant les examens pour la
-profession de chiropraticien)
-
-400
-F(1)
+400 F (4)
+attestation d'inscription (pratique complémentaire, technicien-dentiste)
 
 k)
-400
-F(2)
-attestation d'inscription (pratique complémentaire, technicien-dentiste)
-l)
-40 F(1)
+
+40 F(4)
 carnet à souches d'ordonnances pour stupéfiants (par série de 5 pièces à la fois), le carnet
-m)
+
+l)
 émoluments divers :
 1°
 
@@ -132,23 +150,24 @@ attestations diverses, par document
 2°
 copie de documents :
 2F
-- par photocopie de page ou fraction de page
-- à partir de la 11 e page, par page
+– par photocopie de page ou fraction de page
+– à partir de la 11 e page, par page
 3°
 
 1F
 30 F
 
 taxe d'urgence
+
 4°
 taxes administratives pour frais de rappel :
-- 1 er rappel
-- 2 e rappel
+– 1er rappel
+– 2e rappel
 
 15 F
-25 F
+25 F(4)
 
-n) autorisation de pratiquer des expériences sur animaux vivants, y compris les renouvellements et les prolongations :
+m) autorisation de pratiquer des expériences sur animaux vivants, y compris les renouvellements et les prolongations :
 facturation en fonction du temps consacré à la prestation selon le barême suivant :
 1°
 
@@ -160,7 +179,7 @@ intervention d'un vétérinaire
 80 F
 travaux de secrétariat
 
-3° expertises extérieures : à charge du requérant de l'autorisation (3)
+3° expertises extérieures : à charge du requérant de l'autorisation (4)
 
 Art. 2 Service du pharmacien cantonal
 1 Le département de l'économie et de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
@@ -172,21 +191,40 @@ autorisation de pratiquer une profession de la santé :
 pharmacien
 
 2°
+
 500 F
 assistant-pharmacien, droguiste, opticien, préparateur en pharmacie
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
+
 3°
-160 F (1)
-modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites)
+
+100 à 400 F
+(4)
+modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
+
+4°
+
+50 F(4)
+professionnel déjà autorisé dans un autre canton
+
+5°
+
+50 F(4)
+annonce pour exercer moins de 90 jours par an
+
 b)
 autorisation d'exploiter une institution de santé :
 1°
+
 1 500 F
 pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales
+
 2°
-200 à 500
-F(1)
+
+200 à
+500 F (1)
 modification de l'autorisation d'exploiter précitée (selon nature de la modification)
+
 c)
 autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
 1°
@@ -211,21 +249,21 @@ autorisation relative à l'utilisation de fluides frigorigènes dans les install
 
 e)
 médicaments, sang et produits sanguins :
-1°
-
-pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
+1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
 règlement sur les produits thérapeutiques du 22 août 2006
+2°
 
 200 F
-
-2°
 100 F (2)
+
 pour le renouvellement ou la modification de l'autorisation précitée
 f)
 assistance pharmaceutique dans un établissement médical ou médico-social :
 1°
+
 350 F (1)
 pour la délivrance de l'autorisation d'assistance pharmaceutique
+
 2°
 
 100 F (2)
@@ -248,12 +286,17 @@ spécialités de comptoir :
 
 100 F
 pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant un principe actif
+
 2°
+
 150 F
 pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant plusieurs principes actifs
+
 3°
+
 75 F(2)
 pour le renouvellement ou la modification des autorisations précitées
+
 i)
 inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1°
@@ -263,7 +306,7 @@ par heure d'inspection et par inspecteur
 
 2°
 
-200 F (2)
+250 F (4)
 par heure de préparation et de rédaction du rapport
 
 j)
@@ -272,11 +315,15 @@ inspections diverses :
 par heure d'inspection et par inspecteur
 k)
 inspection effectuée en raison d'une infraction à la législation :
-250 F (2)
 par heure d'inspection et par inspecteur
+
+250 F (2)
+
 l)
+
 200 F (2)
 tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
+
 m)
 émoluments divers :
 1°
@@ -287,8 +334,8 @@ attestations diverses, par document
 2°
 copie de documents :
 2F
-- par photocopie de page ou fraction de page
-- à partir de la 11 e page, par page
+– par photocopie de page ou fraction de page
+– à partir de la 11 e page, par page
 3°
 
 1F
@@ -297,8 +344,8 @@ copie de documents :
 taxe d'urgence
 4°
 taxes administratives pour frais de rappel :
-- 1 er rappel
-- 2 e rappel
+– 1er rappel
+– 2e rappel
 
 15 F
 25 F(2)
@@ -320,7 +367,7 @@ effectifs du contrôle) :
 
 12 F
 
-3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d'élevage à onglons)
+3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d’élevage à onglons)
 
 8F
 
@@ -348,7 +395,6 @@ d) abattoirs :
 l'autorisation d'exploitation des abattoirs est soumise à un émolument fixé en fonction du temps consacré à l'examen des plans (approbation) et aux contrôles des
 installations
 e) analyses et expertises effectuées à la demande de tiers :
-
 1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse pour le contrôle officiel et le barème
 horaire (lettre g)
 2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré aux analyses et
@@ -383,11 +429,11 @@ au déplacement, est facturé selon le barème horaire suivant :
 
 200 F
 
-2° intervention d'un chef de section ou d'un vétérinaire
+2° intervention d’un chef de section ou d'un vétérinaire
 
 160 F
 
-3° intervention d'un chimiste
+3° intervention d’un chimiste
 
 135 F
 
@@ -395,7 +441,7 @@ au déplacement, est facturé selon le barème horaire suivant :
 
 110 F
 
-5° intervention d'un technicien ou d'un laborant
+5° intervention d’un technicien ou d’un laborant
 
 90 F
 
@@ -418,11 +464,11 @@ i) émoluments divers :
 30 F
 
 2° copie de documents :
-- par photocopie de page ou fraction de page
+– par photocopie de page ou fraction de page
 
 2F
 
-- à partir de la 11 e page, par page
+– à partir de la 11 e page, par page
 
 1F
 
@@ -431,11 +477,11 @@ i) émoluments divers :
 30 F
 
 4° taxes administratives pour frais de rappel :
-- 1 er rappel
+– 1er rappel
 
 15 F
 
-- 2 e rappel
+– 2e rappel
 
 25 F
 
@@ -475,17 +521,18 @@ Entrée en vigueur
 
 13.12.2006
 27.06.2007
+10.12.2007
+25.03.2009
 
 01.01.2007
 05.07.2007
-
-10.12.2007
-
 01.01.2008
+02.04.2009
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
-2. n. : (d. : 2/1c-k
+2. n. : (d. : 2/1c-k >> 2/1e-m) 2/1c, 2/1d
 3. n. : 1/n; n.t. : 3, 5
-
-2/1e-m) 2/1c, 2/1d
+4. n. : 1/a 4°, 1/a 5°, 2/1a 4°, 2/1a 5°;
+n.t. : 1/a 3°, 2/1a 3°, 2/1i 2°;
+a. : 1/j ( d. : 1/k-n >> 1/j-m)
