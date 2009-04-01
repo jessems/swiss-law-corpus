@@ -4,14 +4,13 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convenzione internazionale del 26 ottobre 1961 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione"
 lang: "it"
-version: "2006-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20060421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20060421-it-pdf-a.pdf"
+version: "2009-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20090402/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20090402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Testo ufficiale italiano1
-
 0.231.171
+Testo ufficiale italiano1
 
 Convenzione internazionale
 sulla protezione degli artisti interpreti
@@ -22,7 +21,7 @@ Appprovata dall’Assemblea federale il 4 giugno 19922
 Strumento di adesione depositato dalla Svizzera il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 30 maggio 2006)
+(Stato 17 giugno 2009)
 
 Gli Stati contraenti,
 animati dal desiderio di proteggere i diritti degli artisti interpreti o esecutori, dei
@@ -80,8 +79,7 @@ un’esecuzione o di altri suoni;
 
 c)
 
-«produttore di fonogrammi», la persona fisica o giuridica che, per prima,
-fissa i suoni di un’esecuzione od altri suoni;
+«produttore di fonogrammi», la persona fisica o giuridica che, per prima, fissa i suoni di un’esecuzione od altri suoni;
 
 d)
 
@@ -176,7 +174,8 @@ o esecutori dovrà consentire di porre ostacolo:
 a)
 
 alla radiodiffusione e alla comunicazione al pubblico della loro esecuzione
-senza il loro consenso, salvo quando l’esecuzione utilizzata per la radiodiffusione o la comunicazione al pubblico sia già essa stessa un’esecuzione radiodiffusa o sia fatta con l’impiego di una fissazione;
+senza il loro consenso, salvo quando l’esecuzione utilizzata per la radiodiffusione o la comunicazione al pubblico sia già essa stessa un’esecuzione
+radiodiffusa o sia fatta con l’impiego di una fissazione;
 
 b)
 
@@ -200,13 +199,17 @@ iii) quando la prima fissazione sia stata fatta a norma delle disposizioni
 dell’articolo 15 e sia stata riprodotta a fini diversi da quelli previsti da
 tali disposizioni.
 2. (1) Spetta alla legislazione nazionale dello Stato contraente nel territorio del
-quale la protezione è richiesta di provvedere alla protezione contro la reemissione, la
-fissazione a fini di radiodiffusione e la riproduzione di tale fissazione a fini di radiodiffusione, quando l’artista interprete o esecutore abbia permesso la radiodiffusione.
+quale la protezione è richiesta di provvedere alla protezione contro la
+reemissione, la fissazione a fini di radiodiffusione e la riproduzione di tale
+fissazione a fini di radiodiffusione, quando l’artista interprete o esecutore
+abbia permesso la radiodiffusione.
 (2) Le modalità di utilizzazione da parte degli organismi di radiodiffusione delle
-fissazioni fatte ai fini delle emissioni radiodiffuse saranno regolate dalla legislazione
-nazionale dello Stato contraente nel territorio del quale la protezione è richiesta.
-(3) Tuttavia la legislazione nazionale, nei casi previsti ai commi (1) e (2) del presente paragrafo, non potrà avere l’effetto di privare gli artisti interpreti o esecutori della
-capacità di regolare, in via contrattuale, i loro rapporti con gli organismi di radiodiffusione.
+fissazioni fatte ai fini delle emissioni radiodiffuse saranno regolate dalla
+legislazione nazionale dello Stato contraente nel territorio del quale la protezione è richiesta.
+(3) Tuttavia la legislazione nazionale, nei casi previsti ai commi (1) e (2) del
+presente paragrafo, non potrà avere l’effetto di privare gli artisti interpreti o
+esecutori della capacità di regolare, in via contrattuale, i loro rapporti con gli
+organismi di radiodiffusione.
 Art. 8
 Ogni Stato contraente può, con la propria legislazione nazionale, determinare le
 modalità secondo le quali gli artisti interpreti o esecutori saranno rappresentati, per
@@ -225,8 +228,6 @@ l’involucro che lo contiene, portano una menzione costituita dal simbolo (P) a
 da mostrare chiaramente che la protezione è riservata. Inoltre, se gli esemplari o il
 loro involucro non permettono di identificare il produttore del fonogramma o il
 titolare della licenza accordata dal produttore (mediante il nome, il marchio od ogni
-altra adeguata indicazione), la menzione dovrà comprendere egualmente il nome del
-titolare dei diritti del produttore del fonogramma. Infine, se gli esemplari o il loro
 4
 
 Protezione degli artisti interpreti o esecutori, dei produttori
@@ -234,6 +235,8 @@ di fonogrammi e degli organismi di radiodiffusione
 
 0.231.171
 
+altra adeguata indicazione), la menzione dovrà comprendere egualmente il nome del
+titolare dei diritti del produttore del fonogramma. Infine, se gli esemplari o il loro
 involucro non permettono di identificare i principali interpreti o esecutori, la menzione dovrà comprendere egualmente il nome della persona che, nel Paese in cui ha
 avuto luogo la fissazione, è titolare dei diritti dei predetti artisti.
 Art. 12
@@ -256,8 +259,7 @@ c)
 la riproduzione:
 i) delle fissazioni, fatte senza il loro consenso, delle loro emissioni;
 ii) delle fissazioni delle loro emissioni fatte a norma delle disposizioni
-dell’articolo 15 e riprodotte a fini diversi da quelli previsti nelle
-predette disposizioni;
+dell’articolo 15 e riprodotte a fini diversi da quelli previsti nelle predette disposizioni;
 
 d)
 
@@ -333,8 +335,7 @@ iii) che non applicherà le disposizioni di tale articolo per quanto riguarda i
 fonogrammi il cui produttore non sia cittadino di uno Stato contraente;
 iv) che per quanto concerne i fonogrammi il cui produttore sia cittadino di
 un altro Stato contraente, limiterà l’estensione e la durata della protezione prevista in tale articolo a quelle relative alla protezione che
-quest’ultimo Stato contraente accorda ai fonogrammi fissati per la
-prima volta dal cittadino dello Stato autore della dichiarazione; tuttavia,
+quest’ultimo Stato contraente accorda ai fonogrammi fissati per la prima volta dal cittadino dello Stato autore della dichiarazione; tuttavia,
 quando lo Stato contraente del quale il produttore è cittadino non accorda la protezione allo stesso beneficiario o agli stessi beneficiari cui la
 protezione è accordata dallo Stato contraente autore della dichiarazione,
 questo fatto non pregiudicherà in alcun modo l’estensione della protezione stessa;
@@ -439,7 +440,9 @@ nazionale, di applicare le disposizioni della presente convenzione.
 Art. 27
 1. Ciascuno Stato potrà, all’atto della ratifica, dell’accettazione o dell’adesione, o in
 qualsiasi altro ulteriore momento, dichiarare, mediante notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite, che la presente convenzione
-si estenderà a tutti o ad uno qualsiasi dei territori di cui esso curi le relazioni internazionali, a condizione che la convenzione universale sul diritto d’autore5 o la convenzione internazionale per la protezione delle opere letterarie ed artistiche6 sia applicabile a tali territori. Tale notifica produrrà effetto tre mesi dopo la data del suo
+si estenderà a tutti o ad uno qualsiasi dei territori di cui esso curi le relazioni internazionali, a condizione che la convenzione universale sul diritto d’autore5 o la
+convenzione internazionale per la protezione delle opere letterarie ed artistiche6 sia
+applicabile a tali territori. Tale notifica produrrà effetto tre mesi dopo la data del suo
 ricevimento.
 2. Le dichiarazioni e le notifiche previste all’articolo 5 paragrafo 3, all’articolo 6
 paragrafo 2, all’articolo 16 paragrafo 1, all’articolo 17 o all’articolo 18, possono
@@ -455,7 +458,6 @@ dalla data in cui la convenzione è entrata in vigore nei riguardi di detto Stat
 4. Ciascuno degli Stati contraenti cesserà di partecipare alla presente convenzione
 dal momento in cui esso non sarà né parte della convenzione universale sul diritto
 d’autore7 né membro dell’Unione internazionale per la protezione delle opere letterarie ed artistiche.
-5. La presente convenzione cessa di essere applicabile a ciascuno dei territori considerati all’articolo 27 dal momento in cui né la convenzione universale sul diritto
 
 5
 6
@@ -471,6 +473,7 @@ RS 0.231.0/.01
 
 Diritti d’autore
 
+5. La presente convenzione cessa di essere applicabile a ciascuno dei territori considerati all’articolo 27 dal momento in cui né la convenzione universale sul diritto
 d’autore, né la convenzione internazionale per la protezione delle opere letterarie ed
 artistiche8, potranno essere ulteriormente applicate a tale territorio.
 Art. 29
@@ -480,8 +483,8 @@ conferenza allo scopo di revisionare la convenzione. Il Segretario notificherà 
 richiesta a tutti gli Stati contraenti. Se, entro il termine di sei mesi dalla data della
 notifica indirizzata dal Segretario generale dell’Organizzazione delle Nazioni Unite,
 almeno la metà degli Stati contraenti esprimerà il proprio assenso alla richiesta
-stessa, il Segretario generale ne informerà il Direttore generale dell’Ufficio internazionale dei lavoro, il Direttore generale dell’Organizzazione delle Nazioni Unite per
-l’educazione, la scienza e la cultura e il Direttore dell’Ufficio dell’Unione internazionale per la protezione delle opere letterarie ed artistiche, i quali convocheranno
+stessa, il Segretario generale ne informerà il Direttore generale dell’Ufficio internazionale dei lavoro, il Direttore generale dell’Organizzazione delle Nazioni Unite
+per l’educazione, la scienza e la cultura e il Direttore dell’Ufficio dell’Unione internazionale per la protezione delle opere letterarie ed artistiche, i quali convocheranno
 una conferenza di revisione in collaborazione con il Comitato intergovernativo
 previsto all’articolo 32.
 2. Ogni revisione della presente convenzione dovrà essere adottata con la maggioranza dei due terzi degli Stati presenti alla Conferenza di revisione a condizione che
@@ -505,10 +508,7 @@ Qualsiasi controversia tra due o più Stati contraenti concernente l’interpret
 l’applicazione della presente convenzione, che non sarà regolata per mezzo di negoziati, sarà, a richiesta di una delle parti in causa, portata per la sua decisione dinanzi
 alla Corte internazionale di giustizia, a meno che gli Stati in causa convengano su un
 diverso modo per regolarla.
-Art. 31
-Senza pregiudizio delle disposizioni dell’articolo 5 paragrafo 3, dell’articolo 6
-paragrafo 2, dell’articolo 16 paragrafo 1 e dell’articolo 17, non è ammessa alcuna
-riserva alla presente convenzione.
+
 8
 
 10
@@ -520,6 +520,10 @@ di fonogrammi e degli organismi di radiodiffusione
 
 0.231.171
 
+Art. 31
+Senza pregiudizio delle disposizioni dell’articolo 5 paragrafo 3, dell’articolo 6
+paragrafo 2, dell’articolo 16 paragrafo 1 e dell’articolo 17, non è ammessa alcuna
+riserva alla presente convenzione.
 Art. 32
 1. È istituito un Comitato intergovernativo con il compito:
 a)
@@ -556,10 +560,6 @@ dell’Ufficio internazionale del lavoro, dell’Organizzazione delle Nazioni Un
 l’educazione, la scienza e la cultura e dell’Ufficio dell’Unione internazionale per la
 protezione delle opere letterarie ed artistiche.
 7. Le spese dei membri del Comitato saranno a carico dei rispettivi Governi.
-Art. 33
-1. La presente convenzione è redatta in lingua francese, inglese e spagnola, i tre testi
-facenti ugualmente fede.
-2. Saranno inoltre redatti i testi ufficiali della presente convenzione in lingua tedesca, italiana e portoghese.
 
 11
 
@@ -567,6 +567,10 @@ facenti ugualmente fede.
 
 Diritti d’autore
 
+Art. 33
+1. La presente convenzione è redatta in lingua francese, inglese e spagnola, i tre testi
+facenti ugualmente fede.
+2. Saranno inoltre redatti i testi ufficiali della presente convenzione in lingua tedesca, italiana e portoghese.
 Art. 34
 1. Il Segretario generale dell’Organizzazione delle Nazioni Unite informerà gli Stati
 invitati alla Conferenza indicata all’articolo 23 e ciascuno degli Stati membri
@@ -616,7 +620,7 @@ opere letterarie ed artistiche.
 Protezione degli artisti interpreti o esecutori, dei produttori
 di fonogrammi e degli organismi di radiodiffusione
 
-Campo d'applicazione il 21 aprile 20069
+Campo d'applicazione il 17 giugno 20099
 Stati partecipanti
 
 Ratifica
@@ -625,6 +629,7 @@ Dichiarazione di
 successione (S)
 
 Albania
+Algeria*
 Andorra
 Argentina
 Armenia
@@ -636,18 +641,23 @@ Barbados
 Belarus*
 Belgio*
 Bolivia
+Bosnia e Erzegovina
 Brasile
 Bulgaria*
 Burkina Faso
 Canada*
 Capo Verde
+Ceca, Repubblica*
 Cile
+Cipro
 Colombia
 Congo (Brazzaville)*
+Corea (Sud)*
 Costa Rica
 Croazia*
 Danimarca*
 Dominica
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -656,14 +666,9 @@ Figi*
 Filippine
 Finlandia*
 Francia*
-Georgia
-Germania*
-Giamaica
-Giappone*
-Grecia
-Guatemala
 
 1° giugno
+22 gennaio
 25 febbraio
 2 dicembre
 31 ottobre
@@ -675,18 +680,23 @@ Guatemala
 27 febbraio
 2 luglio
 24 agosto
+19 febbraio
 29 giugno
 31 maggio
 14 ottobre
 4 marzo
 3 aprile
+30 settembre
 5 giugno
+17 marzo
 17 giugno
 29 giugno
+18 dicembre
 9 giugno
 20 gennaio
 23 giugno
 9 agosto
+27 ottobre
 19 dicembre
 29 marzo
 14 ottobre
@@ -695,18 +705,13 @@ Guatemala
 25 giugno
 21 luglio
 3 aprile
-14 maggio
-21 luglio
-27 ottobre
-26 luglio
-6 ottobre
-14 ottobre
 
 9
 
 Entrata in vigore
 
 2000 A
+2007 A
 2004 A
 1991
 2002 A
@@ -718,18 +723,23 @@ Entrata in vigore
 2003 A
 1999
 1993 A
+2009
 1965
 1995 A
 1987 A
 1998 A
 1997 A
+1993 S
 1974
+2009 A
 1976 A
 1962 A
+2008 A
 1971 A
 2000 A
 1965
 1999 A
+1986 A
 1963
 1979 A
 2004 A
@@ -738,14 +748,9 @@ Entrata in vigore
 1984 A
 1983
 1987
-2004 A
-1966
-1993 A
-1989 A
-1992 A
-1976 A
 
 1° settembre
+22 aprile
 25 maggio
 2 marzo
 31 gennaio
@@ -757,18 +762,23 @@ Entrata in vigore
 27 maggio
 2 ottobre
 24 novembre
+19 maggio
 29 settembre
 31 agosto
 14 gennaio
 4 giugno
 3 luglio
+1° gennaio
 5 settembre
+17 giugno
 17 settembre
 18 maggio
+18 marzo
 9 settembre
 20 aprile
 23 settembre
 9 novembre
+27 gennaio
 18 maggio
 29 giugno
 14 gennaio
@@ -777,14 +787,9 @@ Entrata in vigore
 25 settembre
 21 ottobre
 3 luglio
-14 agosto
-21 ottobre
-27 gennaio
-26 ottobre
-6 gennaio
-14 gennaio
 
 2000
+2007
 2004
 1992
 2003
@@ -796,18 +801,23 @@ Entrata in vigore
 2003
 1999
 1993
+2009
 1965
 1995
 1988
 1998
 1997
+1993
 1974
+2009
 1976
 1964
+2009
 1971
 2000
 1965
 1999
+1987
 1964
 1979
 2005
@@ -816,15 +826,9 @@ Entrata in vigore
 1984
 1983
 1987
-2004
-1966
-1994
-1989
-1993
-1977
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 13
 
@@ -839,6 +843,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Georgia
+Germania*
+Giamaica
+Giappone*
+Grecia
+Guatemala
 Honduras
 Irlanda*
 Islanda*
@@ -856,6 +866,7 @@ Macedonia*
 Messico
 Moldova*
 Monaco*
+Montenegro
 Nicaragua
 Niger*
 Nigeria*
@@ -869,21 +880,20 @@ Portogallo
 Regno Unito*
 Bermuda*
 Gibilterra*
-Isola di Man
-Repubblica Ceca*
-Repubblica Dominicana
+Isola di Man*
 Romania*
 Russia*
 Saint Lucia*
-Serbia e Montenegro
-Siria
+Serbia
+Siria*
 Slovacchia*
-Slovenia*
-Spagna*
-Svezia*
-Svizzera*
-Togo
 
+14 maggio
+21 luglio
+27 ottobre
+26 luglio
+6 ottobre
+14 ottobre
 16 novembre
 19 giugno
 15 marzo
@@ -901,6 +911,7 @@ Togo
 17 febbraio
 5 settembre
 6 settembre
+23 ottobre
 10 maggio
 5 aprile
 29 luglio
@@ -911,28 +922,27 @@ Togo
 7 maggio
 13 marzo
 17 aprile
-30 ottobre
+30 marzo
 10 marzo
 20 dicembre
 28 aprile
-30 settembre
-27 ottobre
 22 luglio
 26 febbraio
 17 maggio
 10 marzo
 13 febbraio
 28 maggio
-9 luglio
-14 agosto
-13 luglio
-24 giugno
-10 marzo
 
 14
 
 Entrata in vigore
 
+2004 A
+1966
+1993 A
+1989 A
+1992 A
+1976 A
 1989 A
 1979
 1994
@@ -950,6 +960,7 @@ Entrata in vigore
 1964
 1995 A
 1985
+2006 S
 2000 A
 1963 A
 1993 A
@@ -964,20 +975,19 @@ Entrata in vigore
 1970
 1966
 1999
-1993 S
-1986 A
 1998 A
 2003 A
 1996 A
 2003
 2006 A
 1993 S
-1996 A
-1991
-1962
-1993 A
-2003 A
 
+14 agosto
+21 ottobre
+27 gennaio
+26 ottobre
+6 gennaio
+14 gennaio
 16 febbraio
 19 settembre
 15 giugno
@@ -995,6 +1005,7 @@ Entrata in vigore
 18 maggio
 5 dicembre
 6 dicembre
+3 giugno
 10 agosto
 18 maggio
 29 ottobre
@@ -1009,20 +1020,19 @@ Entrata in vigore
 10 giugno
 20 marzo
 28 luglio
-1° gennaio
-27 gennaio
 22 ottobre
 26 maggio
 17 agosto
 10 giugno
 13 maggio
 1° gennaio
-9 ottobre
-14 novembre
-18 maggio
-24 settembre
-10 giugno
 
+2004
+1966
+1994
+1989
+1993
+1977
 1990
 1979
 1994
@@ -1040,6 +1050,7 @@ Entrata in vigore
 1964
 1995
 1985
+2006
 2000
 1964
 1993
@@ -1054,19 +1065,12 @@ Entrata in vigore
 1970
 1967
 1999
-1993
-1987
 1998
 2003
 1996
 2003
 2006
 1993
-1996
-1991
-1964
-1993
-2003
 
 0.231.171
 
@@ -1080,48 +1084,82 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Slovenia*
+Spagna*
+Svezia*
+Svizzera*
+Tagikistan
+Togo
 Turchia
 Ucraina
 Ungheria
 Uruguay
 Venezuela
+Vietnam*
 
+9 luglio
+14 agosto
+13 luglio
+24 giugno
+19 febbraio
+10 marzo
 8 gennaio
 12 marzo
 10 novembre
 4 aprile
 30 ottobre
+1° dicembre
 
 *
 
 Entrata in vigore
 
+1996 A
+1991
+1962
+1993 A
+2008 A
+2003 A
 2004 A
 2002 A
 1994
 1977 A
 1995 A
+2006 A
 
+9 ottobre
+14 novembre
+18 maggio
+24 settembre
+19 maggio
+10 giugno
 8 aprile
 12 giugno
 10 febbraio
 4 luglio
 30 gennaio
+1° marzo
 
+1996
+1991
+1964
+1993
+2008
+2003
 2004
 2002
 1995
 1977
 1996
+2007
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francese e inglese si possono consultare sul sito internet
-dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/
-od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-Dichiarazione
+Riserve e dichiarazioni
 Svizzera
 Art. 5
 Il Governo svizzero dichiara, conformemente all’articolo 5 paragrafo 3 della convenzione, che il criterio della prima fissazione non è applicabile quale condizione
