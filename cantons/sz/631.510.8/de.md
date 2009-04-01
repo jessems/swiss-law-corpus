@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.8"
 title: "Verordnung über Weiterbildung und Zusatzausbildungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/84152/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/84155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17041"
 format: "pdf"
 ---
@@ -12,29 +12,21 @@ format: "pdf"
 631.510.8
 Verordnung über Weiterbildung und Zusatzausbildungen an der Pädagogischen
 Hochschule Zentralschweiz
-1
-(PHZ-Verordnung Weiterbildung – Zusatzausbildungen)
+(PHZ-Verordnung Weiterbildung – Zusatzausbildungen) 1
 (Vom 2. September 2005)
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Art. 11 Abs.1 des Konkordats über die Pädagogische Hochschule
-2
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 sowie auf Art. 2
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20002 sowie auf Art. 2
 Abs. 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut)
-3
-vom 13. September 2002,
+vom 13. September 2002,3
 
 beschliesst:
 
 I. Allgemeine Bestimmungen
-
-Art. 1
-
-4
+Art. 1 4
 
 Grundsätze
-
-1
 
 Die Weiterbildungsangebote an der PHZ ermöglichen Lehrpersonen, ihre Fach-,
 Methoden, Selbst- und Sozialkompetenz zu vertiefen, zu erweitern oder sich
@@ -44,7 +36,8 @@ Die PHZ bietet spezifische Weiterbildungsangebote zur Berufseinführung an.
 Die Berufseinführung festigt die Inhalte der Grundausbildung und gewährleistet
 den Übergang von der Ausbildung in die Praxis.
 3
-Zusatzausbildungen bauen auf einer abgeschlossenen pädagogischen Ausbildung oder einem gleichwertigen Hochschulabschluss auf.
+Zusatzausbildungen bauen auf einer abgeschlossenen pädagogischen Ausbildung oder einem gleichwertigen Hochschulabschluss auf. Art. 15 Abs. 3 Bst. c
+wird vorbehalten.
 4
 Ausbildungen mit dem Ziel einer Ausweitung der Unterrichtsberechtigung nach
 Fächern und Stufen sind gemäss Artikel 1 des PHZ- Statuts dem Kompetenzbereich Ausbildung zugewiesen und stellen keine Zusatzausbildungen gemäss
@@ -56,20 +49,21 @@ werden.
 Lehrpersonen von kantonal anerkannten Privatschulen haben grundsätzlich
 Zugang zur Weiterbildung und zu Zusatzausbildungen der PHZ. Näheres wird im
 Leistungsauftrag des Konkordatsrats an die PHZ-Direktion geregelt.
+1
 
 Art. 2
 
 Organisation des Kompetenzbereichs
 
 1
-
 Die Teilschulen der PHZ führen Organisationseinheiten für den Kompetenzbereich Weiterbildung/Zusatzausbildungen. Diese unterstehen den Rektorinnen
 und Rektoren der Teilschulen.
 2
 Der Einbezug der regionalen und kantonalen Anliegen und Vorgaben sowie die
 Aufnahmebedingungen in die Veranstaltungen werden im Leistungsauftrag des
 Konkordatsrats an die PHZ-Direktion geregelt.
-SRSZ 1.2.2008
+
+SRSZ 1.2.2010
 
 1
 
@@ -79,7 +73,6 @@ Art. 3
 Entwicklung von Angeboten
 
 1
-
 Die Angebote an Weiterbildung und an Zusatzausbildungen werden entwickelt
 und realisiert:
 a) auf Initiative der Direktionskonferenz PHZ,
@@ -90,26 +83,24 @@ Kantone, Gemeinden, weiterer Schulträger, Einzelschulen und weiterer Institutio
 Die von der PHZ oder einer ihrer Teilschulen im Rahmen von Absatz 1 litera c
 erbrachten Leistungen müssen von den Auftraggebern finanziell abgegolten
 werden.
+
 Art. 4
 
 Organisation von Angeboten
 
 1
-
 Weiterbildungs- und Zusatzangebote werden von den Teilschulen der PHZ, den
 von der Direktionskonferenz PHZ oder von den Teilschulen beauftragten Institutionen oder von den Teilschulen in gemeinsamer Trägerschaft mit anderen Institutionen organisiert und durchgeführt.
 2
 Die Koordinationskonferenz Weiterbildung/Zusatzausbildungen sorgt in Absprache mit der Direktionskonferenz PHZ unter Berücksichtigung des Wohnorts der
 Teilnehmenden für eine günstige örtliche Durchführung von Veranstaltungen in
 den Konkordatskantonen.
-Art. 5
 
-5
+Art. 5 5
 
 Beschränkte Platzzahl
 
 1
-
 Bei beschränkter Platzzahl haben Teilnehmerinnen und Teilnehmer aus den
 Konkordatskantonen Vorrang. Abs. 3 wird vorbehalten.
 2
@@ -117,6 +108,7 @@ Die Direktionskonferenz PHZ legt entsprechende Auswahlkriterien fest.
 3
 Bei Zusatzausbildungen, die nicht gestützt auf Artikel 30 von den Konkordatskantonen finanziert oder mitfinanziert werden, finden die Absätze 1 und 2 keine
 Anwendung.
+
 Art. 6
 
 Studierende der PHZ
@@ -124,14 +116,12 @@ Studierende der PHZ
 Studierende der Diplomausbildungsgänge der PHZ können, soweit hinsichtlich
 des Platzangebots möglich, bestimmte Veranstaltungen des Kompetenzbereichs
 Weiterbildung/Zusatzausbildungen besuchen.
-
 II. Organe
 Art. 7
 
 Direktionskonferenz PHZ
 
 Die Steuerung des Kompetenzbereichs Weiterbildung/Zusatzausbildungen obliegt im Rahmen des Leistungsauftrags des Konkordatsrats der Direktionskonferenz PHZ in Zusammenarbeit mit der Koordinationskonferenz Weiterbildung/Zusatzausbildungen.
-
 2
 
 631.510.8
@@ -167,37 +157,34 @@ Expertinnen und Experten Zusatzausbildung
 
 Die Expertinnen und Experten wirken bei den Abschlussprüfungen in Zusatzausbildungen mit. Insbesondere überwachen sie den ordnungsgemässen Verlauf der
 mündlichen Prüfungen.
-III. Weiterbildung
-Art. 12
 
-6
+III. Weiterbildung
+Art. 12 6
 
 Zulassungsvoraussetzungen
 
 1
-
 In ein Angebot der Weiterbildung gemäss Art. 1 Abs. 1 und 2 wird aufgenommen, wer über eine abgeschlossene anerkannte Ausbildung als Lehrperson verfügt.
 2
 Über Ausnahmen entscheiden die Organisationseinheiten der Teilschulen.
+
+SRSZ 1.2.2010
+
+3
+
+631.510.8
 Art. 13
 
 Teilnahmebescheinigung
 
 Die Teilnahme an einem Weiterbildungsangebot kann bescheinigt werden.
-SRSZ 1.2.2008
 
-3
-
-631.510.8
 IV. Zusatzausbildungen
-1. Allgemeine Bestimmungen
-Art. 14
 
-7
+1. Allgemeine Bestimmungen
+Art. 14 7
 
 Grundsatz
-
-1
 
 Die Zusatzausbildungen an der PHZ sind in der Regel
 a) Master of Advanced Studies (MAS),
@@ -207,40 +194,39 @@ c) Certificate of Advanced Studies (CAS).
 Sie werden in der Regel in modularer Form angeboten.
 3
 Die Direktionskonferenz PHZ erlässt Weisungen, die unter Berücksichtigung
-des Reglements der EDK über die Anerkennung der Abschlüsse von Zusatzaus8
-bildungen für den Lehrberuf Grundsätze und Minimalanforderungen für die Angebote von Zusatzausbildungen an den Teilschulen festlegen. Die Weisungen
+des Reglements der EDK über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf8 Grundsätze und Minimalanforderungen für die Angebote von Zusatzausbildungen an den Teilschulen festlegen. Die Weisungen
 werden vom Konkordatsrat genehmigt. Sie sind verbindlich.
-Art. 15
+1
+
+Art. 15 9
 
 Zulassungsvoraussetzungen
 
 1
-
 Voraussetzungen für die Aufnahme in eine Zusatzausbildung sind:
 a) der Abschluss einer Grundausbildung als Lehrperson und
 b) mindestens zwei Jahre Berufserfahrung nach Abschluss der Grundausbildung.
 2
 Die Direktionskonferenz PHZ kann in Anwendung der massgebenden Profile
-9
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)
+der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)10
 zusätzliche ausbildungsorientierte Zulassungsvoraussetzungen festlegen.
 3
-In begründeten Fällen, insbesondere, wenn die Zusatzausbildung nicht auf
-unterrichtsbezogene Fächer ausgerichtet ist und es sich zudem nicht um eine
-Zusatzausbildung gemäss dem Reglement der EDK über die Anerkennung der
-10
-Abschlüsse von Zusatzausbildungen für den Lehrberuf handelt, kann von den
-Voraussetzungen gemäss Abs.1 abgewichen werden. Zwingende Voraussetzung
-in solchen Fällen ist:
-a) ein Hochschulabschluss beziehungsweise eine als gleichwertig beurteilte
-Qualifikation oder
-b) ein von der EDK anerkanntes Lehrdiplom.
+In begründeten Fällen, insbesondere wenn die Zusatzausbildung nicht auf
+unterrichtsbezogene Fächer der Volksschule ausgerichtet ist und es sich zudem
+nicht um eine Zusatzausbildung gemäss dem Reglement der EDK über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf handelt,
+kann von den Voraussetzungen gemäss Abs. 1 abgewichen werden. Zwingende
+Voraussetzung in solchen Fällen ist:
+a) ein Hochschulabschluss,
+b) ein von der EDK anerkanntes Lehrdiplom oder
+c) der Nachweis der Befähigung zur Teilnahme im Rahmen eines standardisierten Qualifikationsverfahrens.
 4
 Über die Aufnahme von Teilnehmerinnen und Teilnehmern entscheidet die
 Studienleitung.
-Art. 16
 
-11
+4
+
+631.510.8
+Art. 16 11
 
 Leistungsbewertungen
 
@@ -250,10 +236,6 @@ Art. 17
 Präsenzpflicht
 
 Die Studienleitung legt die Präsenzpflicht fest.
-
-4
-
-631.510.8
 Art. 18
 
 Qualifikationsschritte
@@ -261,24 +243,16 @@ Qualifikationsschritte
 Im Rahmen der Qualifikationsschritte weisen die Studierenden nach, dass sie
 den Unterrichtsstoff verstehen und in die Praxis umsetzen können. Qualifikationsschritte sind Prüfungen, Fallstudien, kleinere schriftliche Arbeiten oder
 andere Leistungsnachweise.
-Art. 19
-
-12
+Art. 19 12
 
 Wiederholung
 
 Die Qualifikationsschritte und die Abschlussarbeit können bei Nichtbestehen je
 einmal wiederholt werden. Bei der Abschlussarbeit kann an Stelle der Wiederholung eine einmalige Nachbesserung verlangt werden.
-
-2. Diplome und Titel
-bis 14
-
-13
+2. Diplome und Titel 13
+Art. 19bis 14
 
 Urkunde und Urkundenzusatz
-
-Art. 19
-1
 
 Die Absolventinnen und Absolventen eines MAS, DAS oder CAS erhalten
 a) eine Urkunde sowie
@@ -292,26 +266,24 @@ wird von der von der Rektorin oder dem Rektor der Teilschule und den zuständige
 3
 Der Urkundenzusatz ist eine standardisierte Erläuterung des Studienabschlusses und enthält die für das Weiterbildungsprogramm anrechenbaren Module. Er
 wird von der Studienleitung ausgestellt.
-ter 15
+1
 
-Art. 19
+Art. 19ter 15
 
 Titel
 
 Die verliehenen Titel lauten
 a) für ein MAS: „Master of Advanced Studies Pädagogische Hochschule Zentralschweiz in [Bezeichnung der Richtung]“ (Abkürzung: MAS PHZ)
-b) für ein DAS: „Diploma of Advanced Studies Pädagogische Hochschule Zentralschweiz in [Bezeichnung der Richtung]“ (Abkürzung: DAS PHZ)
-c) für ein CAS: „Certificate of Advanced Studies Pädagogische Hochschule
-Zentralschweiz in [Bezeichnung der Richtung]“ (Abkürzung: CAS PHZ)
-Art. 20 – 28
-
-16
-
-SRSZ 1.2.2008
+SRSZ 1.2.2010
 
 5
 
 631.510.8
+b) für ein DAS: „Diploma of Advanced Studies Pädagogische Hochschule Zentralschweiz in [Bezeichnung der Richtung]“ (Abkürzung: DAS PHZ)
+c) für ein CAS: „Certificate of Advanced Studies Pädagogische Hochschule
+Zentralschweiz in [Bezeichnung der Richtung]“ (Abkürzung: CAS PHZ)
+Art. 20 – 28 16
+
 V. Finanzielles
 Art. 29
 
@@ -323,14 +295,13 @@ Art. 30
 
 Zusatzausbildungen
 
-1
-
 Nachdiplomstudien und Nachdiplomkurse sind von den Teilnehmenden zu
 finanzieren. Sie sind kostendeckend auf Grund einer Vollkostenrechnung anzubieten. Die Kantone oder Gemeinden können die Übernahme eines Finanzierungsanteils für im Kanton beziehungsweise in der Gemeinde angestellte Lehrpersonen beschliessen.
 2
 Der Konkordatsrat bestimmt, bei welchen Zusatzausbildungen die Finanzierung
 über eine Kostenabgeltungspauschale gemäss Art. 21 Absatz 1 PHZ-Konkordat
 erfolgt.
+1
 
 VI. Schlussbestimmungen
 Art. 31
@@ -339,66 +310,59 @@ Evaluation
 
 Die Angebote an Weiterbildung und an Zusatzausbildungen der PHZ werden
 systematisch evaluiert.
-Art. 32
-
-17
+Art. 32 17
 
 Integration bestehender Weiterbildungs- und Zusatzausbildungsangebote
 
 1
-
 Weiterbildungs- und Zusatzausbildungsangebote im Interesse der Konkordatskantone werden bis spätestens 1. Januar 2009 in die PHZ integriert.
+2
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt
 kantonal luzernisches Recht. Die Finanzierung erfolgt gemäss Regionalem
 Schulabkommen Zentralschweiz (RSZ) beziehungsweise Regionalem Schulabkommen NWEDK (RSA).
 
-2
+6
 
+631.510.8
 Art. 33
-1
 
 Übergangsbestimmung
 
 Kantonale Organisationseinheiten unterstehen bis zur Integration ins Statut
 und bis zu ihrem Einbau in die PHZ den rechtlichen und finanziellen Bestimmungen ihres Standortkantons. Sie können innerhalb des Leistungsauftrags des
 Konkordatsrats regionale Aufgaben der Weiterbildung/Zusatzausbildungen übernehmen.
-
-6
-
-631.510.8
 2
-
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt
 kantonal luzernisches Recht. Die Finanzierung erfolgt gemäss Regionalem
 Schulabkommen Zentralschweiz (RSZ) beziehungsweise Regionalem Schulabkommen NWEDK (RSA). Der Konkordatsrat bestimmt den Zeitpunkt, ab
 welchem diese Verordnung auch für die heilpädagogischen Zusatzausbildungen
 gilt.
-Art. 34
+1
+
+Art. 34 18
 
 Rechtsmittel
-
-1
 
 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern
 vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
-Die Beschwerdefrist beträgt 20 Tage.
+Die Beschwerdefrist beträgt 30 Tage.
+1
 
 Art. 35
 
 Inkrafttreten
-18
 
-Die Verordnung tritt am 1. Januar 2006 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 2006 in Kraft.19 Sie ist zu veröffentlichen.
 1
 
-GS 21-33 mit Änderung vom 4. Juli 2007 (GS 21-138).
+GS 21-33 mit Änderungen vom 4. Juli 2007 (GS 21-138) und 2. April 2009 (GS 22-64).
 SRSZ 631.510.1.
 3
 SRSZ 631.510.2.
 4
-Abs. 3 und 4 in der Fassung vom 4. Juli 2007.
+Abs. 3 in der Fassung vom 2. April 2009 und Abs. 4 in der Fassung vom 4. Juli 2007.
 5
 Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 4. Juli 2007.
 6
@@ -408,7 +372,7 @@ Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 4. Juli 2007.
 8
 Reglement über die Anerkennung von Zusatzausbildungen für den Lehrberuf der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2004.
 9
-Reglement über die Anerkennung von Zusatzausbildungen für den Lehrberuf der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2004.
+Abs. 3 in der Fassung vom 2. April 2009.
 10
 Reglement über die Anerkennung von Zusatzausbildungen für den Lehrberuf der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2004.
 11
@@ -426,10 +390,12 @@ Aufgehoben am 4. Juli 2007.
 17
 Abs. 2 neu eingefügt am 4. Juli 2007.
 18
-Abl 2005 1567. Die Änderung vom 4. Juli 2007 ist am 1. August 2007 (Abl 2007 1404) in
-Kraft getreten.
+Abs. 2 in der Fassung vom 2. April 2009.
+19
+Abl 2005 1567. Inkrafttreten der Änderungen: vom 4. Juli 2007 am 1. August 2007 (Abl
+2007 1404) und vom 2. April 2009 am 2. April 2009 (Abl 2009 1144).
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2010
 
 7
