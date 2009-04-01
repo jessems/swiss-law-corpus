@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.338"
 title: "Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2005-09-02"
-source: "https://www.lexfind.ch/tolv/67225/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/67228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13100"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ Verordnung
 über Forschung, Entwicklung und Dienstleistungen
 an der Pädagogischen Hochschule Zentralschweiz
 (PHZ-Verordnung Forschung - Entwicklung Dienstleistungen)
-vom 2. September 20051
+vom 2. September 2005 1
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Artikel 15 des Konkordats über die Pädagogische Hochschule
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20002 und Artikel 3
-Absatz 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZStatut) vom 13. September 20023,
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 2 und Artikel 3
+Absatz 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZStatut) vom 13. September 2002 3,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -165,15 +165,16 @@ Steuerung
 Die Kompetenzbereiche F+E+DL an den Teilschulen arbeiten auf der
 Grundlage eines Leistungsauftrags des Konkordatsrats für regionale
 Vorhaben und allfälliger kantonaler Aufträge in Teilautonomie.
+
 2
 Die einzelnen Kantone können den Teilschulen Aufträge und Projekte für
 F+E+DL erteilen.
 3
+
 Die mit F+E+DL betrauten Stellen erarbeiten einen jährlichen
 Tätigkeitsbericht zuhanden des Rektorats der Teilschule und der Direktion
 der PHZ. Die Tätigkeiten werden regelmässig einer Qualitätsevaluation
 unterzogen.
-
 Art. 10
 
 Koordination
@@ -298,9 +299,9 @@ thematischen Schwerpunkten zusammenhängen und
 f. der Förderung der wissenschaftlichen Qualifikation ihrer Mitarbeiterinnen
 und Mitarbeiter.
 2
+
 Zur Erfüllung der Aufgaben können die Institute Verträge mit Dritten
 abschliessen.
-
 Art. 18
 1
 
@@ -391,6 +392,7 @@ F+E+DL der PHZ tätig zu sein.
 
 Die Qualifikationsprofile für das Personal der Institute richtet sich nach den
 im Konzept Forschung und Entwicklung geregelten Grundsätzen.
+
 Art. 23
 
 Private Leistungen
@@ -403,6 +405,7 @@ Mitarbeitende bei der PHZ oder einer Teilschule über kein Anstellungspensum von
 in Konkurrenz zu entsprechenden Angeboten der PHZ oder einer Teilschule
 stehen.
 2
+
 Mitarbeitende der PHZ mit einem Pensum grösser als 50 % müssen
 Anfragen für private Leistungen im pädagogischen Kompetenzbereich der
 oder dem Dienstleistungsverantwortlichen der Teilschule melden. Die
@@ -421,7 +424,7 @@ den Vorschriften des Gesetzes über die Verwaltungsrechtpflege des
 Kantons Luzern (VRG) vom 3. Juli 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
 
-Die Beschwerdefrist beträgt zwanzig Tage.
+Die Beschwerdefrist beträgt 30 Tage. 4
 
 Art. 25
 
@@ -442,9 +445,14 @@ der Pädagogischen Hochschule Zentralschweiz (PHZ-Institutsreglement)
 vom 2. April 2004 wird aufgehoben.
 
 1
+
 2
 3
+4
 
-ABl 2005, 1121
+ABl 2005, 1121; geändert durch Beschluss betreffend die Änderung der
+Beschwerdefristen im Vollzugsrecht des PHZ-Konkordats vom 2. April 2009, in Kraft
+seit 2. April 2009 (ABl 2009, 782)
 GDB 415.33
 GDB 415.332
+Geändert durch Beschluss des Konkordatsrats vom 2. April 2009
