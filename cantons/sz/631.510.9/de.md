@@ -3,30 +3,25 @@ jurisdiction: "SZ"
 number: "631.510.9"
 title: "Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2005-09-02"
-source: "https://www.lexfind.ch/tolv/84139/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/84141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17038"
 format: "pdf"
 ---
 
 631.510.9
 Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz
-1
-(PHZ-Verordnung Forschung – Entwicklung – Dienstleistungen)
+(PHZ-Verordnung Forschung – Entwicklung – Dienstleistungen) 1
 (Vom 2. September 2005)
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
-gestützt auf Art. 15 des Konkordats über die Pädagogische Hochschule Zentral2
-schweiz (PHZ-Konkordat) vom 15. Dezember 2000 und Art. 3 Abs. 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom 13. Sep3
-tember 2002,
+gestützt auf Art. 15 des Konkordats über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20002 und Art. 3 Abs. 2 des Statuts der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom 13. September 2002,3
 
 beschliesst:
 I. Allgemeine Bestimmungen
 Art. 1
 
 Grundsatz
-
-1
 
 Der Kompetenzbereich Forschung/Entwicklung/Dienstleistungen (F+E+DL) der
 Pädagogischen Hochschule Zentralschweiz (PHZ) umfasst die Schaffung von
@@ -39,6 +34,7 @@ daraus gewonnenen Erkenntnisse werden in der Lehre der PHZ berücksichtigt.
 Der Bereich Dienstleistungen (DL) innerhalb des Kompetenzbereichs F+E+DL
 umfasst die Nutzbarmachung von geschaffenem und vermitteltem Wissen gegen
 aussen und gegen innen.
+1
 
 A. Forschung und Entwicklung
 Art. 2
@@ -55,7 +51,7 @@ die Kenntnisse und Methoden der pädagogischen Forschung,
 c) orientiert sich an internationalen Qualitätsanforderungen und trägt damit wesentlich zur Profilierung der PHZ und des Hochschulstandorts Zentralschweiz bei,
 d) trägt zur Steigerung der Wettbewerbsfähigkeit der PHZ als Ganzes sowie der
 drei Teilschulen bei.
-SRSZ 1.2.2006
+SRSZ 1.2.2010
 
 1
 
@@ -72,13 +68,13 @@ d) System Schule,
 e) Professionalität von Lehrpersonen (Berufsauftrag, Expertenwissen und Situationskompetenz),
 f) internationale Zusammenarbeit in Bildungsfragen und
 g) Heilpädagogik; Pädagogik der Vielfalt.
+
 B. Dienstleistungen
 Art. 4
 
 Ziele
 
 1
-
 Der Kompetenzbereich DL erfüllt eine Vermittlerfunktion, indem er
 a) die Nutzbarmachung des geschaffenen und des vermittelten Wissens gegen
 aussen gewährleistet und es somit auch externen Instanzen ermöglicht, Erkenntnisse und Kompetenzen der PHZ zu nutzen,
@@ -88,6 +84,7 @@ gewährleistet.
 Die Erfüllung der Ziele des Kompetenzbereichs DL wird insbesondere mit den
 Mitteln der Beratung, der Information/Dokumentation und der Organisation von
 Veranstaltungen angestrebt.
+
 Art. 5
 
 Thematische Ausrichtung
@@ -100,24 +97,26 @@ c) Bibliothekspädagogik und Leseförderung,
 d) Medienpädagogik und neue Medien,
 e) Gesundheitserziehung und
 f) pädagogisch/didaktisch/organisatorische Beratung.
+
 II. Organisation
 Art. 6
 1
+2
+
+2
 
 Grundsatz
 
 Jede Teilschule der PHZ führt einen Kompetenzbereich für F+E+DL.
 Der Kompetenzbereich F+E+DL wird regional koordiniert und abgestimmt.
-3
+
+631.510.9
 Die PHZ und ihre Teilschulen können für die Leistungserbringung in den Kompetenzbereichen F+E+DL
 a) Institute für Forschung und Entwicklung führen,
 b) sich an Instituten beteiligen und
 c) Organisationseinheiten für Dienstleistungen führen.
-2
+3
 
-2
-
-631.510.9
 Art. 7
 
 Organisationseinheiten
@@ -133,7 +132,6 @@ Art. 9
 Steuerung
 
 1
-
 Die Kompetenzbereiche F+E+DL an den Teilschulen arbeiten auf der Grundlage eines Leistungsauftrags des Konkordatsrats für regionale Vorhaben und allfälliger kantonaler Aufträge in Teilautonomie.
 2
 Die einzelnen Kantone können den Teilschulen Aufträge und Projekte für
@@ -141,12 +139,12 @@ F+E+DL erteilen.
 3
 Die mit F+E+DL betrauten Stellen erarbeiten einen jährlichen Tätigkeitsbericht
 zuhanden des Rektorats der Teilschule und der Direktion der PHZ. Die Tätigkeiten werden regelmässig einer Qualitätsevaluation unterzogen.
+
 Art. 10
 
 Koordination
 
 1
-
 Verantwortlich für die Koordination in den Kompetenzbereichen F+E+DL sind
 a) die Direktionskonferenz PHZ für die Koordination mit regionalen und kantonalen Stellen,
 b) die Koordinationskonferenz F+E+DL für die standortübergreifende Koordination in den Kompetenzbereichen F+E+DL.
@@ -155,6 +153,7 @@ Die Koordination mit regionalen und kantonalen Stellen gemäss Absatz 1 litera
 a erfolgt unter Berücksichtigung der festgelegten Arbeitsteilung zwischen dem
 Regionalsekretariat der Bildungsdirektoren-Konferenz Zentralschweiz und der
 Direktion PHZ.
+
 III. Organe
 Art. 11
 
@@ -164,6 +163,11 @@ Der Konkordatsrat
 a) bestimmt Umfang und Inhalt des regionalen Angebots F+E+DL der PHZ,
 b) erlässt den Leistungsauftrag für F+E+DL an den Teilschulen und
 c) genehmigt auf Antrag der Direktionskonferenz die Errichtung eines Instituts.
+SRSZ 1.2.2010
+
+3
+
+631.510.9
 Art. 12
 
 Rektorat der Teilschule
@@ -173,11 +177,6 @@ a) entscheidet über die Erbringung zusätzlicher Angebote für Kantone oder
 Dritte,
 b) legt den konkreten Leistungsauftrag für die ihm zugehörigen Institute und
 weitere Organisationseinheiten fest und
-SRSZ 1.2.2006
-
-3
-
-631.510.9
 c) genehmigt den Tätigkeitsbericht der Institute und weiterer Organisationseinheiten.
 Art. 13
 
@@ -204,7 +203,6 @@ Art. 15
 Koordinationskonferenz
 
 1
-
 Die Koordinationskonferenz F+E+DL setzt sich zusammen aus der oder dem
 F+E-Verantwortlichen jeder Teilschule, der oder dem DL-Verantwortlichen jeder
 Teilschule sowie einer Mitarbeiterin oder einem Mitarbeiter der Direktion der
@@ -222,21 +220,20 @@ mit Antragsrecht teil,
 b) pflegt mit den kantonalen Bildungsstellen und dem Regionalsekretariat BKZ
 einen kontinuierlichen Informationsaustausch.
 
+4
+
+631.510.9
 IV. Institute für Forschung und Entwicklung
 Art. 16
 
 Grundsatz
 
 Die PHZ und ihre Teilschulen können für die Bearbeitung von Themen im Kompetenzbereich F+E in eigener Trägerschaft Institute für Forschung und Entwicklung errichten und führen.
-4
-
-631.510.9
 Art. 17
 
 Aufgaben
 
 1
-
 Die Aufgaben eines Instituts bestehen insbesondere aus
 a) der Erforschung und der Entwicklung der gewählten thematischen Schwerpunkte und dem Anbieten entsprechender Dienstleistungen,
 b) der Ausführung von Aufträgen der Bildungsregion Zentralschweiz oder einzelner ihrer Kantone,
@@ -250,11 +247,10 @@ f) der Förderung der wissenschaftlichen Qualifikation ihrer Mitarbeiterinnen
 und Mitarbeiter.
 2
 Zur Erfüllung der Aufgaben können die Institute Verträge mit Dritten abschliessen.
+
 Art. 18
 
 Institutsorgane
-
-1
 
 Organe eines Instituts sind die Institutskonferenz und die Institutsleitung.
 Die Institutskonferenz setzt sich aus allen Mitarbeiterinnen und Mitarbeitern
@@ -270,6 +266,14 @@ b) erarbeitet sie zuhanden des Rektorats und der Direktionskonferenz der PHZ
 die Institutsstrategie, überprüft sie periodisch und beantragt allfällige Änderungen,
 c) stimmt sie die Aktivitäten des Instituts mit den übrigen Instituten der PHZ
 ab,
+1
+2
+
+SRSZ 1.2.2010
+
+5
+
+631.510.9
 d) kooperiert sie mit analogen Einrichtungen innerhalb und ausserhalb der
 Zentralschweiz,
 e) erarbeitet sie im Rahmen der Vorgaben das Budget sowie die Jahresrechnung und den Jahresbericht und legt diese dem Rektorat zur Genehmigung
@@ -278,13 +282,6 @@ f) entscheidet sie über die Ausgaben im Rahmen des jährlichen Budgets,
 g) entscheidet sie über Veröffentlichungen des Instituts,
 h) stellt sie die interne und externe Kommunikation sicher,
 i) führt sie die Mitarbeiterinnen und Mitarbeiter und fördert deren Weiterbildung.
-2
-
-SRSZ 1.2.2006
-
-5
-
-631.510.9
 Art. 19
 
 Jahresbericht und Jahresrechnung
@@ -296,8 +293,6 @@ V. Finanzierung
 Art. 20
 
 Institute
-
-1
 
 Die Finanzierung erfolgt aufgrund der Konkordatsbestimmungen über die Verteilung der Mittel für F+E an der PHZ.
 2
@@ -314,6 +309,8 @@ f) Drittmittel.
 3
 Das Finanz- und das Rechnungswesen sowie das Controlling richten sich nach
 den Vorgaben der PHZ.
+1
+
 Art. 21
 
 Dienstleistungen
@@ -326,50 +323,49 @@ Art. 22
 Grundsätze
 
 1
-
 Dozierende der PHZ haben die Möglichkeit, in den Kompetenzbereichen
 F+E+DL der PHZ tätig zu sein.
-2
-Die Qualifikationsprofile für das Personal der Institute richten sich nach den
-im Konzept Forschung und Entwicklung geregelten Grundsätzen.
-Art. 23
-1
-
-Private Leistungen
-
-Private Leistungen von Mitarbeitenden der PHZ im pädagogischen Kompetenzbereich sind im Sinne des Wissenstransfers und der Nutzbarmachung von Knowhow möglich unter der Voraussetzung, dass die oder der Mitarbeitende bei der
-PHZ oder einer Teilschule über kein Anstellungspensum von mehr als 50%
-verfügt. Die private Leistung darf in keinem Fall in Konkurrenz zu entsprechenden Angeboten der PHZ oder einer Teilschule stehen.
 
 6
 
 631.510.9
+Die Qualifikationsprofile für das Personal der Institute richten sich nach den
+im Konzept Forschung und Entwicklung geregelten Grundsätzen.
+
 2
 
+Art. 23
+
+Private Leistungen
+
+1
+Private Leistungen von Mitarbeitenden der PHZ im pädagogischen Kompetenzbereich sind im Sinne des Wissenstransfers und der Nutzbarmachung von Knowhow möglich unter der Voraussetzung, dass die oder der Mitarbeitende bei der
+PHZ oder einer Teilschule über kein Anstellungspensum von mehr als 50%
+verfügt. Die private Leistung darf in keinem Fall in Konkurrenz zu entsprechenden Angeboten der PHZ oder einer Teilschule stehen.
+2
 Mitarbeitende der PHZ mit einem Pensum grösser als 50% müssen Anfragen
 für private Leistungen im pädagogischen Kompetenzbereich der oder dem
 Dienstleistungsverantwortlichen der Teilschule melden. Die entsprechenden
 Dienstleistungen werden in der Folge als Angebot der PHZ erbracht.
 
 VII. Schlussbestimmungen
-Art. 24
+Art. 24 4
 
 Rechtsmittel
 
 1
-
 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern
 (VRG) vom 3. Juli 1972 beim Bildungs- und Kulturdepartement des Kantons
 Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
-Die Beschwerdefrist beträgt zwanzig Tage.
+Die Beschwerdefrist beträgt 30 Tage.
+
 Art. 25
 
 Inkrafttreten
-4
 
-Die Verordnung tritt sofort in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt sofort in Kraft.5 Sie ist zu veröffentlichen.
 Art. 26
 
 Aufheben des Reglements
@@ -378,14 +374,17 @@ Das Reglement über die Institute im Bereich Forschung und Entwicklung an der
 Pädagogischen Hochschule Zentralschweiz (PHZ-Institutsreglement) vom 2. April 2004 wird aufgehoben.
 1
 
-GS 21-34.
+GS 21-34 mit Änderung vom 2. April 2009 (GS 22-65c).
 SRSZ 631.510.1.
 3
 SRSZ 631.510.2.
 4
-2. September 2005 (Abl 2005 1574).
+Abs. 2 in der Fassung vom 2. April 2009.
+5
+2. September 2005 (Abl 2005 1574); Änderung vom 2. April 2009 ist am 2. April 2009 (Abl
+2009 1145) in Kraft getreten.
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2010
 
 7
