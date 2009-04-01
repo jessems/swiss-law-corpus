@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "631.510.3"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/82617/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/82619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16753"
 format: "pdf-layout"
 ---
 
-# Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ-Aufnahemreglement)[^1]
+# Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ-Aufnahmereglement)[^1]
 
 (Vom 16. Mai 2008)
 
@@ -70,7 +70,7 @@ Die Direktorin oder der Direktor entscheidet über die Aufnahme in eine Grundaus
 
 # II. Aufnahmevoraussetzungen
 
-###### Art. 8 Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe und Primarstufe
+###### Art. 8[^2] Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe und Primarstufe
 
 <sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/ Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität, unter Vorbehalt von Abs. 2 ein von der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
 
@@ -85,7 +85,9 @@ Die Direktorin oder der Direktor entscheidet über die Aufnahme in eine Grundaus
 
 werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
 
-###### Art. 9 Aufnahmevoraussetzungen Studiengang Sekundarstufe I
+<sup>3</sup> Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss) voraus. Für die Erweiterungsfächer Französisch, Englisch sowie Ethik und Religion werden auch Lehrpersonen mit einem EDK-anerkannten seminaristischen Lehrdiplom für die Primarstufe zugelassen.
+
+###### Art. 9[^3] Aufnahmevoraussetzungen Studiengang Sekundarstufe I
 
 <sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom für die Primarstufe, den Abschluss einer Fachhochschule oder eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
 
@@ -98,6 +100,8 @@ werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die P
 - - einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
 
 werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen, wenn sie ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 bestehen und damit einen Allgemeinwissensstand auf gymnasialem Maturitätsniveau mittels einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung entsprechen demjenigen der Passerelle von der Berufsmaturität an die universitären Hochschulen.
+
+<sup>3</sup> Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I setzt ein von der EDK anerkanntes Lehrdiplom für die Sekundarstufe I oder ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die Sekundarstufe I voraus.
 
 ###### Art. 10 Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik
 
@@ -198,18 +202,22 @@ Das erweiterte Aufnahmeverfahren beinhaltet
 
 # V. Rechtsmittel
 
-###### Art. 20 Rechtsmittel
+###### Art. 20[^4] Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
 # VI. Schlussbestimmungen
 
 ###### Art. 21 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt auf den 1. Juni 2008 in Kraft. Es ist zu veröffentlichen.
+<sup>1</sup> Dieses Reglement tritt auf den 1. Juni 2008 in Kraft.[^5] Es ist zu veröffentlichen.
 
 <sup>2</sup> Mit dem Inkrafttreten dieses Reglements wird das Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz vom 13. September 2002 aufgehoben.
 
-[^1]: GS 22-10.
+[^1]: GS 22-10 mit Änderung vom 2. April 2009 (GS 22-63).
+[^2]: Abs. 3 neu eingefügt am 2. April 2009.
+[^3]: Abs. 3 neu eingefügt am 2. April 2009.
+[^4]: Abs. 2 in der Fassung vom 2. April 2009.
+[^5]: Änderung vom 2. April 2009 ist am 2. April 2009 (Abl 2009 1143) in Kraft getreten.
