@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.333"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/68875/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/68877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13454"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 Aufnahmereglement
 der Pädagogischen Hochschule Zentralschweiz
 (PHZ-Aufnahmereglement)
-vom 16. Mai 20081
+vom 16. Mai 2008 1
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Artikel 10 des Konkordats über die Pädagogische Hochschule
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20002 sowie auf das
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 2 sowie auf das
 Statut der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom
-13. September 20023,
+13. September 2002 3,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -45,6 +45,7 @@ Aufnahmekommission
 Die Direktionskonferenz setzt eine Aufnahmekommission ein, die sich aus
 Dozierenden der Teilschulen der PHZ und einer angemessenen Vertretung
 der Abgeberschulen zusammensetzt.
+
 2
 
 Die Aufnahmekommission
@@ -144,19 +145,25 @@ die Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes
 Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als
 Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik
 bestehen.
+3
+Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt
+ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (BachelorAbschluss) voraus. Für die Erweiterungsfächer Französisch, Englisch sowie
+Ethik und Religion werden auch Lehrpersonen mit einem EDK anerkannten
+seminaristischen Lehrdiplom für die Primarstufe zugelassen. 4
+
+PHZ-Aufnahmereglement
+
 Art. 9
-1
+
+415.333
 
 Aufnahmevoraussetzungen Studiengang Sekundarstufe I
+
+1
 
 Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I
 setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom
 für die Primarstufe, den Abschluss einer Fachhochschule oder eine
-
-PHZ-Aufnahmereglement
-
-415.333
-
 anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem
 Passerellenreglement der EDK voraus.
 2
@@ -175,6 +182,12 @@ Maturitätsniveau mittels einer Eintrittsprüfung vor Beginn des Studiums
 ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung
 entsprechen demjenigen der Passerelle von der Berufsmaturität an die
 universitären Hochschulen.
+3
+
+Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I
+setzt ein von der EDK anerkanntes Lehrdiplom für die Sekundarstufe I oder
+ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für
+die Sekundarstufe I voraus. 5
 Art. 10
 
 Aufnahmevoraussetzungen Studiengang
@@ -207,7 +220,12 @@ Ausländische Vorbildung
 Die Bewertung von ausländischen Vorbildungen im Hinblick auf die
 Aufnahme in einen Studiengang der PHZ richtet sich nach den
 Empfehlungen der Rektorenkonferenz der Schweizer Universitäten.
+
+PHZ-Aufnahmereglement
+
 Art. 13
+
+415.333
 
 Sprachnachweis
 
@@ -217,10 +235,6 @@ einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird im
 Rahmen des Aufnahmeverfahrens ein Nachweis der Sprachkompetenz in
 Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des
 Europäischen Sprachenportfolios, verlangt.
-
-PHZ-Aufnahmereglement
-
-415.333
 
 III. Erweitertes Aufnahmeverfahren
 Art. 14
@@ -239,7 +253,6 @@ Art. 15
 Beratungs- und Zuweisungsgespräch
 
 1
-
 Im Beratungs- und Zuweisungsgespräch werden die individuellen
 Voraussetzungen der Bewerberinnen und Bewerber an Hand der Anmeldeunterlagen und unter Berücksichtigung des Stufenentscheids besprochen
 sowie Massnahmen zur Ergänzung der Allgemeinbildung geklärt.
@@ -269,11 +282,9 @@ Der Besuch des Vorbereitungskurses und das Ablegen der im Kurs
 verlangten Leistungsnachweise ist in denjenigen Fachbereichen, in denen
 eine Eintrittsprüfung absolviert werden muss, zwingend.
 3
-
 Der Direktor/die Direktorin ist verantwortlich für die Durchführung der
 Vorbereitungskurse.
 4
-
 Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen
 wird, gilt als nicht besucht und kann wiederholt werden. Wird ein
 Vorbereitungskurs zu einem späteren Zeitpunkt abgebrochen, gilt er als
@@ -285,7 +296,11 @@ zurückerstattet.
 
 Ein nicht bestandener Vorbereitungskurs kann nicht wiederholt werden.
 
+PHZ-Aufnahmereglement
+
 Art. 17
+
+415.333
 
 Eintrittsprüfung
 
@@ -299,11 +314,6 @@ Voraussetzungen entspricht.
 Voraussetzungen für die Zulassung zur Eintrittsprüfung sind
 a. der Besuch der notwendigen Module im Vorbereitungskurs und
 b. das Ablegen der verlangten Leistungsnachweise.
-
-PHZ-Aufnahmereglement
-
-415.333
-
 3
 
 Die Eintrittsprüfung umfasst
@@ -321,16 +331,15 @@ Bewegung und Sport.
 
 Die Eintrittsprüfung ist innerhalb eines Jahres zu absolvieren. Vorbehalten
 bleibt die Wiederholung einer nicht bestandenen Teilprüfung.
+
 Art. 18
 
 Bestehen des erweiterten Aufnahmeverfahrens
 
 1
-
 Das erweiterte Aufnahmeverfahren ist bestanden, wenn die Eintrittsprüfung
 mit mindestens genügenden Ergebnissen absolviert wurde.
 2
-
 Die Eintrittsprüfung kann wiederholen, wer in den Fächern gemäss
 Artikel 17 Absatz 3 litera a sowie literae ba und bb maximal zwei Fächer
 beziehungsweise von der Gesamtprüfung maximal drei Fächer nicht
@@ -366,29 +375,29 @@ einem zweistufigen Verfahren:
 – Alle neu eintretenden Studierenden der betroffenen Teilschule werden
 über die Notwendigkeit einer Umteilung informiert und zu einem
 freiwilligen Wechsel aufgefordert.
+
+PHZ-Aufnahmereglement
+
+415.333
+
 – Melden sich nicht genügend Freiwillige, werden jene einer andern
 Teilschule zugeteilt, für die eine Umverteilung verkehrstechnisch
 zumutbar ist.
 
 V. Rechtsmittel
 Art. 20
-1
 
 Rechtsmittel
 
+1
 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
 den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des
-
-PHZ-Aufnahmereglement
-
-415.333
-
 Kantons Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des
 Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt
 werden.
 2
 
-Die Beschwerdefrist beträgt 20 Tage.
+Die Beschwerdefrist beträgt 30 Tage. 6
 
 VI. Schlussbestimmungen
 Art. 21
@@ -401,7 +410,14 @@ veröffentlichen.
 1
 2
 3
+4
+5
+6
 
-ABl 2008, 980
+ABl 2008, 980; geändert durch Nachtrag vom 2. April 2009, in Kraft seit 2. April 2009
+(ABl 2009, 782)
 GDB 415.33
 GDB 415.332
+Eingefügt durch Nachtrag vom 2. April 2009
+Eingefügt durch Nachtrag vom 2. April 2009
+Geändert durch Nachtrag vom 2. April 2009
