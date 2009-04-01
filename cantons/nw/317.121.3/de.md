@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.121.3"
 title: "Verordnung über Weiterbildung und Zusatzausbildungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66082/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/66086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12813"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Sozialkompetenz zu vertiefen, zu erweitern oder sich gezielt Wissen auf einem ne
 der Grundausbildung und gewährleistet den Übergang von der Ausbildung in die Praxis.
 3 Zusatzausbildungen bauen auf einer abgeschlossenen pädagogischen Ausbildung oder einem gleichwertigen
 
-Hochschulabschluss auf. 7
+Hochschulabschluss auf. Artikel 15 Absatz 3 litera c wird vorbehalten. 8
 3 Ausbildungen mit dem Ziel einer Ausweitung der Unterrichtsberechtigung nach Fächern und Stufen sind gemäss
 Artikel 1 des PHZ-Statuts dem Kompetenzbereich Ausbildung zugewiesen und stellen keine Zusatzausbildungen
 gemäss dieser Verordnung dar. 7
@@ -226,18 +226,22 @@ mindestens zwei Jahre Berufserfahrung nach Abschluss der Grundausbildung.
 
 2 Die Direktionskonferenz PHZ kann in Anwendung der massgebenden Profile der Schweizerischen Konferenz der
 kantonalen Erziehungsdirektoren (EDK) 4 zusätzliche ausbildungsorientierte Zulassungsvoraussetzungen festlegen.
-3 In begründeten Fällen, insbesondere, wenn die Zusatzausbildung nicht auf unterrichtsbezogene Fächer ausgerichtet
-ist und es sich zudem nicht um eine Zusatzausbildung gemäss dem Reglement der EDK über die Anerkennung der
-Abschlüsse von Zusatzausbildungen für den Lehrberuf 4 handelt, kann von den Voraussetzungen gemäss Absatz 1
-abgewichen werden. Zwingende Voraussetzung in solchen Fällen ist:
+3 In begründeten Fällen, insbesondere, wenn die Zusatzausbildung nicht auf unterrichtsbezogene Fächer der
+Volksschule ausgerichtet ist und es sich zudem nicht um eine Zusatzausbildung gemäss dem Reglement der EDK über
+die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf 4 handelt, kann von den Voraussetzungen
+gemäss Absatz 1 abgewichen werden. Zwingende Voraussetzung in solchen Fällen ist:
 
 a.
 
-ein Hochschulabschluss beziehungsweise eine als gleichwertig beurteilte Qualifikation oder
+ein Hochschulabschluss,
 
 b.
 
-ein von der EDK anerkanntes Lehrdiplom.
+ein von der EDK anerkanntes Lehrdiplom oder
+
+c.
+
+der Nachweis der Befähigung zur Teilnahme im Rahmen eines standardisierten Qualifikationsverfahrens. 8
 4 Über die Aufnahme von Teilnehmerinnen und Teilnehmern entscheidet die Studienleitung.
 
 Art. 16
@@ -267,7 +271,7 @@ Abschlussarbeit kann an Stelle der Wiederholung eine einmalige Nachbesserung ver
 
 Diplome und Titel 7
 
-Art. 19b is
+Art. 19bis
 
 Urkunde und Urkundenzusatz 7
 
@@ -292,7 +296,7 @@ Weiterbildungsprogramm anrechenbaren Module. Er wird von der Studienleitung ausg
 
 Titel 7
 
-Art. 19t er
+Art. 19ter
 
 Die verliehenen Titel lauten:
 a.
@@ -310,7 +314,7 @@ c.
 für ein CAS: "Certificate of Advanced Studies Pädagogische Hochschule Zentralschweiz in [Bezeichnung der
 Richtung]" (Abkürzung: CAS PHZ).
 
-Art. 20 -28
+Art. 20 –28
 V.
 
 ... 7
@@ -331,8 +335,8 @@ Zusatzausbildungen
 aufgrund einer Vollkostenrechnung anzubieten. Die Kantone oder Gemeinden können die Übernahme eines
 Finanzierungsanteils für im Kanton beziehungsweise in der Gemeinde angestellte Lehrpersonen beschliessen.
 2 Der Konkordatsrat bestimmt, bei welchen Zusatzausbildungen die Finanzierung über eine
-
 Kostenabgeltungspauschale gemäss Art. 21 Absatz 1 PHZ-Konkordat 2 erfolgt.
+
 VI.
 
 SCHLUSSBESTIMMUNGEN
@@ -346,8 +350,8 @@ Art. 32
 
 Integration bestehender Weiterbildungs- und Zusatzausbildungsangebote
 
-Weiterbildungs- und Zusatzausbildungsangebote im Interesse der Kon-kordatskantone werden bis spätestens 1.1.2009
-in die PHZ integriert.
+Weiterbildungs- und Zusatzausbildungsangebote im Interesse der Konkordatskantone werden bis spätestens 1.1.2009 in
+die PHZ integriert.
 Art. 33
 
 Übergangsbestimmung
@@ -366,7 +370,8 @@ Rechtsmittel
 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die
 Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons Luzern
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
-2 Die Beschwerdefrist beträgt 20 Tage.
+
+2 Die Beschwerdefrist beträgt 30 Tage. 8
 
 Art. 35
 
@@ -402,3 +407,7 @@ NG 311.311
 7
 
 Fassung gemäss Konkordatsratsbeschluss vom 4. Juli 2007, A 2007, 1415; in Kraft seit 1. August 2007
+
+8
+
+Fassung gemäss Konkordatsratsbeschluss vom 2. April 2009, A 2009, 1235; in Kraft seit 2. April 2009
