@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.9"
 title: "Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2005-09-02"
-source: "https://www.lexfind.ch/tolv/84139/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/84141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17038"
 format: "pdf-layout"
 ---
@@ -129,8 +129,7 @@ Das Rektorat einer Teilschule
 
 - a) entscheidet über die Erbringung zusätzlicher Angebote für Kantone oder Dritte,
 - b) legt den konkreten Leistungsauftrag für die ihm zugehörigen Institute und weitere Organisationseinheiten fest und
-
-### c) genehmigt den Tätigkeitsbericht der Institute und weiterer Organisationseinheiten.
+- c) genehmigt den Tätigkeitsbericht der Institute und weiterer Organisationseinheiten.
 
 ###### Art. 13 Direktion PHZ
 
@@ -244,21 +243,22 @@ Dienstleistungen werden nach Massgabe der Nutzung finanziert.
 
 # VII. Schlussbestimmungen
 
-###### Art. 24 Rechtsmittel
+###### Art. 24[^4] Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern (VRG) vom 3. Juli 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt zwanzig Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
 ###### Art. 25 Inkrafttreten
 
-Die Verordnung tritt sofort in Kraft.[^4] Sie ist zu veröffentlichen.
+Die Verordnung tritt sofort in Kraft.[^5] Sie ist zu veröffentlichen.
 
 ###### Art. 26 Aufheben des Reglements
 
 Das Reglement über die Institute im Bereich Forschung und Entwicklung an der Pädagogischen Hochschule Zentralschweiz (PHZ-Institutsreglement) vom 2. April 2004 wird aufgehoben.
 
-[^1]: GS 21-34.
+[^1]: GS 21-34 mit Änderung vom 2. April 2009 (GS 22-65c).
 [^2]: SRSZ 631.510.1.
 [^3]: SRSZ 631.510.2.
-[^4]: 2. September 2005 (Abl 2005 1574).
+[^4]: Abs. 2 in der Fassung vom 2. April 2009.
+[^5]: 2. September 2005 (Abl 2005 1574); Änderung vom 2. April 2009 ist am 2. April 2009 (Abl 2009 1145) in Kraft getreten.
