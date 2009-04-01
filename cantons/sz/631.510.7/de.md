@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.7"
 title: "Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2003-09-03"
-source: "https://www.lexfind.ch/tolv/81680/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/81682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16570"
 format: "pdf-layout"
 ---
@@ -88,17 +88,18 @@ Die Studierenden haben sich an die an der jeweiligen Teilschule geltende Hausord
 
 # III. Schlussbestimmungen
 
-###### Art. 9 Rechtsmittel
+###### Art. 9[^4] Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern (VRG) vom 3. Juli 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt zwanzig Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
 ###### Art. 10 Inkrafttreten
 
-Die Verordnung tritt sofort in Kraft.[^4] Sie ist zu veröffentlichen.
+Die Verordnung tritt sofort in Kraft.[^5] Sie ist zu veröffentlichen.
 
-[^1]: Abl 2004 1663.
+[^1]: GS 20-583 mit Änderung vom 2. April 2009 (GS 22-65b).
 [^2]: SRSZ 631.510.1.
 [^3]: SRSZ 631.510.2.
-[^4]: Am 3. September 2003 in Kraft getreten (Abl 2004 1665).
+[^4]: Abs. 2 in der Fassung vom 2. April 2009.
+[^5]: 3. September 2003 (Abl 2004 1665); Änderung vom 2. April 2009 ist am 2. April 2009 (Abl 2009 1145) in Kraft getreten.
