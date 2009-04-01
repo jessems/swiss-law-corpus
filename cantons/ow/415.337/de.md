@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.337"
 title: "Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2004-09-03"
-source: "https://www.lexfind.ch/tolv/65756/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/65758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12742"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Verordnung
 über die Rechte und Pflichten der Studierenden
 der Pädagogischen Hochschule Zentralschweiz
 (PHZ-Studierendenverordnung)
-vom 3. September 20041
+vom 3. September 2004 1
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Artikel 15 des Konkordats über die Pädagogische Hochschule
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20002,
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 2,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -35,7 +35,6 @@ Kategorien:
 a. Studierende der Diplomstudiengänge,
 b. Studierende im Rahmen von Weiterbildungsangeboten und Zusatzausbildungen,
 c. Mobilitätsstudierende.
-
 2
 
 Mobilitätsstudierende sind Personen, die an einer anderen in- oder
@@ -60,29 +59,27 @@ Organisationen von Studierenden
 Die Studierenden einer Teilschule der PHZ können eine Organisation
 bilden, welche die Interessen der Studierenden gegenüber dem Rektorat
 vertritt.
-
 2
-
 Die Beziehung zwischen der Studierendenorganisation und dem Rektorat
 ist in Statuten zu regeln.
-
 3
-
 Die Studierendenorganisationen der Teilschulen bilden eine gemeinsame
 Konferenz.
+
 Art. 4
 
 Information und Mitwirkung der Studierenden
 
 Die Studierenden sind durch ihre Teilschule über Fragen der Aus- und
-Weiterbildung/Zusatzausbildung zu informieren. Sie wirken in den inhalt
+Weiterbildung/Zusatzausbildung zu informieren. Sie wirken in den
+inhaltlichen und lernorganisatorischen Angelegenheiten ihrer Teilschule und
 
 PHZ-Studierendenverordnung
 
 415.337
 
-lichen und lernorganisatorischen Angelegenheiten ihrer Teilschule und bei
-der Weiterentwicklung der Pädagogischen Hochschule Zentralschweiz mit.
+bei der Weiterentwicklung der Pädagogischen Hochschule Zentralschweiz
+mit.
 Art. 5
 
 Räume für Aktivitäten
@@ -102,12 +99,10 @@ Art. 7
 Disziplinarvergehen und Disziplinarmassnahmen
 
 1
-
 Studierende, die gegen die Bestimmungen dieser Verordnung, der
 Hausordnung, der Benutzungsreglemente oder gegen die Anordnungen der
 zuständigen Organe oder der Dozentinnen oder Dozenten verstossen,
 können disziplinarisch bestraft werden.
-
 2
 
 Als Disziplinarvergehen gelten insbesondere:
@@ -141,12 +136,10 @@ c. Ausschluss von einzelnen Veranstaltungen, von Prüfungen oder von der
 Aus- und Weiterbildung,
 d. Androhung des Ausschlusses aus der PHZ,
 e. Ausschluss aus der PHZ.
-
 2
 
 Der oder dem betroffenen Studierenden ist vor Anordnung einer
 Disziplinarmassnahme das rechtliche Gehör zu gewähren.
-
 3
 
 Das Rektorat entscheidet über die Erteilung einer Disziplinarmassnahme
@@ -175,10 +168,9 @@ den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des
 Kantons Luzern (VRG) vom 3. Juli 1972 beim Bildungs- und
 Kulturdepartement des Kantons Luzern schriftlich und begründet
 Verwaltungsbeschwerde geführt werden.
-
 2
 
-Die Beschwerdefrist beträgt zwanzig Tage.
+Die Beschwerdefrist beträgt 30 Tage. 3
 
 Art. 10
 
@@ -187,7 +179,12 @@ Inkrafttreten
 Die Verordnung tritt sofort in Kraft. Sie ist zu veröffentlichen.
 
 1
-2
 
-ABl 2004, 1204
+2
+3
+
+ABl 2004, 1204; geändert durch Beschluss betreffend die Änderung der
+Beschwerdefristen im Vollzugsrecht des PHZ-Konkordats vom 2. April 2009, in Kraft
+seit 2. April 2009 (ABl 2009, 782)
 GDB 415.33
+Geändert durch Beschluss des Konkordatsrats vom 2. April 2009
