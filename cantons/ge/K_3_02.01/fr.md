@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178723/fr"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/178724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -27,33 +27,34 @@ Chapitre I Autorisations de pratiquer des professions de la santé
 Art. 1 Professions de la santé
 En application de l'article 71 de la loi, sont soumis au présent règlement, en qualité de professionnels de la santé (toutes les professions s’entendent indifféremment au masculin ou au
 féminin) :
-a) les personnes qui exercent les professions médicales de médecins, médecins-dentistes, pharmaciens et vétérinaires au sens de la loi fédérale concernant l'exercice des
-professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse, du 19 décembre 1877;(1)
+a) les personnes qui exercent les professions médicales universitaires de médecin, dentiste, chiropraticien, pharmacien et vétérinaire au sens de la loi fédérale sur les
+professions médicales universitaires, du 23 juin 2006;(4)
 b) les autres professionnels de la santé :
-– ambulanciers;
-– assistants dentaires;
-– assistants en médecine dentaire;
-– assistants en podologie;
-– assistants en soins et santé communautaire;
-– assistants médicaux;
-– assistants-pharmaciens;
-– chiropraticiens;
-– diététiciens;
-– droguistes;
-– ergothérapeutes;
-– hygiénistes dentaires;
-– infirmiers;
-– logopédistes;
-– opticiens;
-– ostéopathes;
-– physiothérapeutes;
-– podologues;
-– préparateurs en pharmacie;
-– psychologues;
-– sages-femmes;
-– techniciens ambulanciers;
-– techniciens en radiologie médicale;
-– thérapeutes en psychomotricité.
+– ambulanciers,
+– assistants dentaires,
+– assistants en médecine dentaire,
+– assistants en podologie,
+– assistants en soins et santé communautaire,
+– assistants-médecins,
+– assistants médicaux,
+– assistants-pharmaciens,
+– assistants-vétérinaires,
+– diététiciens,
+– droguistes,
+– ergothérapeutes,
+– hygiénistes dentaires,
+– infirmiers,
+– logopédistes,
+– opticiens,
+– ostéopathes,
+– physiothérapeutes,
+– podologues,
+– préparateurs en pharmacie,
+– psychologues,
+– sages-femmes,
+– techniciens ambulanciers,
+– techniciens en radiologie médicale,
+– thérapeutes en psychomotricité.(4)
 Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, de préparateur en pharmacie, d’opticien, d’assistant-pharmacien et de droguiste;
@@ -62,47 +63,47 @@ b) au médecin cantonal pour les autres professions de la santé.
 d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
 Art. 3 Demande d’autorisation
 1 A l'appui de sa demande, l'intéressé doit produire :
-a) l’ensemble des documents selon l’article 75, alinéa 1, lettres a et b, et alinéa 2, de la loi;
+a) l’ensemble des documents selon l’article 75 de la loi, alinéa 1, lettres a et b; (4)
 b) un extrait du casier judiciaire central datant de moins de six mois au moment du dépôt de la demande;
 c) une autorisation dûment signée, au bénéfice de l’autorité compétente, autorisant celle-ci à requérir des renseignements auprès des autorités sanitaires et des institutions de
 santé d'autres cantons ou de l'étranger;
-d) un curriculum vitae;
-e) une attestation de son assureur responsabilité civile professionnelle, conformément à l'article 85 de la loi.
-2 La législation en matière de séjour et d'établissement des étrangers est réservée.
-3 En cas de doute sur l'état de santé du requérant, l’autorité compétente peut ordonner une expertise médico-légale aux frais de celui-ci.
+d) un curriculum vitae.
+2 Le professionnel de la santé au bénéfice d’une autorisation de pratiquer dans un autre canton doit produire les documents selon l’article 75, alinéas 1, lettre c, et 2, de la loi. L’autorité
+se réserve le droit de demander les pièces selon l’alinéa 1. (4)
+3 La législation en matière de séjour et d'établissement des étrangers est réservée. (4)
+4 En cas de doute sur l'état de santé du requérant, l’autorité compétente peut ordonner une expertise médico-légale aux frais de celui-ci. (4)
+Art. 3A (4) Obligation d’annonce
+1 Les ressortissants étrangers qui, en vertu de traités internationaux, ont le droit d’exercer à titre indépendant, sans autorisation, une profession médicale universitaire en Suisse
+pendant 90 jours au plus par année civile doivent s’annoncer auprès de l’autorité compétente. Ils doivent préciser la nature des activités qu’ils entendent exercer, ainsi que leur lieu de
+travail et les dates prévues, et fournir les attestations exigées par le droit fédéral.
+2 Les titulaires d’une autorisation cantonale ont le droit d’exercer leur profession médicale universitaire à titre indépendant pendant 90 jours au plus par année civile, sous les conditions
+prévues par la loi fédérale sur les professions médicales universitaires, du 23 juin 2006. Ils doivent s’annoncer auprès de l’autorité compétente. Ils doivent préciser la nature des
+activités qu’ils entendent exercer, ainsi que leur lieu de travail et les dates prévues, et fournir un document de l’autorité ayant délivré l’autorisation attestant qu’ils ne font pas l’objet d’une
+procédure disciplinaire.
+3 La procédure d’annonce est soumise à émolument.
 Art. 4 Exclusivité des professions de la santé les unes par rapport aux autres
 1 Les professions de la santé qui ne sont pas exclusives les unes des autres, au sens de l’article 79, alinéa 4, de la loi, peuvent être pratiquées simultanément, pour autant que les
 professionnels qui les exercent maintiennent leurs compétences dans chacune des professions exercées et soient inscrits dans chacun des registres des professions exercées.
 2 Le patient doit être informé du titre auquel le professionnel effectue ses prestations.
-3 Sont exclusives les unes des autres, au sens de l’article 79, alinéa 4 de la loi, les professions de :
-– médecin, à l’exception du médecin qui est également médecin-dentiste;
-– médecin-dentiste;
-– pharmacien;
-– assistant en médecine dentaire;
-– assistant-pharmacien;
-– chiropraticien;
-– droguiste;
-– opticien;
-– préparateur en pharmacie.
 Art. 5 Service de garde
-1 En application de l'article 93 de la loi, les ambulanciers ainsi que les professionnels de la santé exerçant à titre indépendant une des professions suivantes sont astreints à un service
-de garde :
+1 En application de l'article 93 de la loi, les ambulanciers ainsi que les professionnels de la santé exerçant sous leur propre responsabilité une des professions suivantes sont astreints à
+un service de garde :
 – médecin;
-– médecin-dentiste;
+– dentiste;
+– chiropraticien;
 – pharmacien;
+– vétérinaire;
 – infirmier;
-– sage-femme.
+– sage-femme.(4)
 2 Les modalités d’organisation et d’application des services de garde sont soumises, pour approbation, par les associations professionnelles concernées, à la direction générale de la
 santé.
 Art. 6 Formation continue
 1 En application de l’article 86 de la loi, tout professionnel de la santé doit suivre une formation continue en concertation avec son association professionnelle.
 2 Au besoin, la direction générale de la santé peut émettre des directives pour en préciser les modalités.
-Art. 7 Responsabilité civile
-1 Conformément à l’article 85 de la loi, tout professionnel de la santé qui entend exercer à titre indépendant doit être au bénéfice d’une assurance responsabilité civile professionnelle.
-2 La direction générale de la santé définit, par voie de directives, les modalités et la couverture minimale pour chaque profession.
+
+Art. 7 (4)
 
 Chapitre II Locaux, inspection, information
-
 Art. 8 Locaux et équipements professionnels
 Les locaux où pratiquent les professionnels de la santé et les instruments dont ils se servent doivent répondre aux impératifs de l’hygiène ainsi qu’aux exigences de leur profession.
 Art. 9 Droit d’inspection
@@ -151,10 +152,13 @@ Art. 17 Contrôle
 Lorsqu’une publicité contrevient aux règles qui précèdent, l’autorité compétente peut exiger son retrait. Dans ce cas, elle peut faire publier un rectificatif par le contrevenant ou rendre
 publique sa décision aux frais de celui-ci. Elle peut également, et cumulativement, prendre les mesures et sanctions administratives prévues aux articles 126 et suivants de la loi.
 
-Titre II Exercice des professions médicales
+Titre II Exercice des professions médicales universitaires(4)
 Chapitre I Médecins
-Art. 18 Titre
-L’exercice de la profession de médecin est réservé aux titulaires du diplôme fédéral de médecin ou d’un diplôme reconnu en vertu du droit fédéral.
+Art. 18(4) Titre
+1 Toute personne qui veut exercer la profession de médecin à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de médecin et
+du titre postgrade fédéral correspondant ou des titres reconnus en vertu du droit fédéral.
+2 Toute personne qui veut exercer la profession de médecin à titre dépendant, sous la responsabilité d’un médecin visé à l’alinéa 1, doit être titulaire du diplôme fédéral de médecin ou
+d’un titre reconnu en vertu du droit fédéral.
 Art. 19 Droits
 Sous réserve des dispositions de la loi et de ses règlements, seuls les médecins inscrits dans le registre ont le droit :
 a) de traiter toutes les affections humaines;
@@ -164,17 +168,20 @@ d) d’exécuter toute opération chirurgicale;
 e) de pratiquer l’obstétrique;
 f) de pratiquer la médecine préventive.
 
-Chapitre II Médecins-dentistes
-Art. 20 Titre
-L’exercice de la profession de médecin-dentiste est réservé aux titulaires du diplôme fédéral de médecin-dentiste ou d’un diplôme reconnu en vertu du droit fédéral.
+Chapitre II Dentistes(4)
+Art. 20(4) Titre
+Toute personne qui veut exercer la profession de dentiste à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de dentiste ou d'un
+diplôme reconnu en vertu du droit fédéral.
 Art. 21 Droits
-1 Sous réserve des dispositions de la loi et de ses règlements, seuls les médecins-dentistes inscrits ont le droit d’exercer l’art dentaire.
+1 Sous réserve des dispositions de la loi et de ses règlements, seuls les dentistes inscrits ont le droit d'exercer l'art dentaire. (4)
 2 Si le cas d’un patient d’un cabinet dentaire exige que soit pratiquée une anesthésie générale, celle-ci ne peut avoir lieu que sous le contrôle et en présence d’un médecin inscrit au
 registre de sa profession.
 
 Chapitre III Pharmaciens
-Art. 22 Titre
-L’exercice de la profession de pharmacien est réservé aux titulaires du diplôme fédéral de pharmacien ou d’un diplôme reconnu en vertu du droit fédéral.
+Art. 22(4) Titre
+Toute personne qui veut exercer la profession de pharmacien à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de pharmacien
+ou d'un diplôme reconnu en vertu du droit fédéral.
+
 Art. 23 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les pharmaciens inscrits ont le droit d’honorer des ordonnances pour des médicaments. Ils ont, de plus, le droit :
 a) de préparer et de remettre les médicaments au public;
@@ -184,9 +191,45 @@ c) de donner, en cas d’urgence, les soins immédiatement nécessaires.
 Art. 24 Devoirs
 1 Le pharmacien doit user de son autorité pour inciter le patient à prendre toute mesure propre à la sauvegarde de sa santé. Il l’engage notamment à consulter un médecin lorsqu’il a
 connaissance d’un état pathologique ou d’un usage abusif de médicaments.
-
 2 Lorsqu’il estime qu’un patient abuse d’un médicament pouvant engendrer les phénomènes de dépendance physique ou psychique, le pharmacien doit en informer le médecin traitant
 ou, à défaut, le médecin cantonal.
+
+Chapitre IV(4) Vétérinaires
+Art. 24A(4) Titre
+Toute personne qui veut exercer la profession de vétérinaire à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de vétérinaire
+ou d'un diplôme reconnu en vertu du droit fédéral.
+Art. 24B(4) Droits
+Sous réserve des dispositions du présent règlement, seuls les vétérinaires inscrits ont le droit, pour les animaux :
+a) de traiter les maladies et les lésions;
+b) d'utiliser toutes les ressources diagnostiques et thérapeutiques;
+c) de prescrire tous médicaments;
+d) d'exécuter toute opération chirurgicale;
+e) de pratiquer l'obstétrique;
+f) de pratiquer la médecine préventive.
+Art. 24C(4) Devoirs
+Les vétérinaires sont tenus de signaler immédiatement au médecin cantonal tout cas de zoonose qu'ils constatent.
+Art. 24D(4) Institutions pour les soins à donner aux animaux
+1 Conformément à l'article 101 de la loi, aucune institution ayant pour objet le traitement des maladies et lésions des animaux ne peut être créée ou exploitée sans l'autorisation du
+département.
+2 L'établissement doit être placé sous la responsabilité d'un vétérinaire inscrit.
+3 Les dispositions figurant dans le règlement sur les institutions de santé, du 22 août 2006, sont applicables par analogie.
+
+Chapitre V(4) Chiropraticiens
+Art. 24E (4) Titre
+1 Toute personne qui veut exercer la profession de chiropraticien à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de
+chiropraticien et du titre postgrade fédéral correspondant ou des titres reconnus en vertu du droit fédéral.
+2 Toute personne qui veut exercer la profession de chiropraticien à titre dépendant, sous la responsabilité d’un chiropraticien visé à l’alinéa 1, doit être titulaire du diplôme fédéral de
+chiropraticien ou d’un titre reconnu en vertu du droit fédéral.
+Art. 24F(4) Droits
+1 Sous réserve des dispositions de la loi, et dans les limites de la formation dispensée, les chiropraticiens inscrits ont le droit :
+a) de traiter des patients;
+b) de poser un diagnostic;
+c) d'employer des installations de radiologie aux fins d'établir leurs diagnostics et de constater le résultat de leurs traitements, sous réserve des dispositions du droit fédéral;
+d) de prescrire et de procéder aux examens et analyses nécessaires à l'établissement de leurs diagnostics;
+e) de prescrire des traitements de physiothérapie et de masso-kinésithérapie.
+2 Les chiropraticiens inscrits n'ont pas le droit :
+a) d'exécuter un acte chirurgical;
+b) de prescrire des médicaments par ordonnance, à l'exception de ceux autorisés par le droit fédéral.
 
 Titre III Exercice des autres professions de la santé
 Chapitre I Ambulanciers
@@ -196,7 +239,7 @@ compétente.
 2 Les ambulanciers doivent également être en possession d'un permis de conduire des véhicules servant au transport professionnel de personnes, dont ils joignent une copie avec les
 documents prévus à l'article 3.
 Art. 26 Droits
-1 La profession d'ambulancier ne peut être exercée qu'à titre dépendant.
+1 La profession d’ambulancier ne peut être exercée qu’à titre dépendant sous la responsabilité d’un médecin inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les ambulanciers inscrits ont le droit :
 a) de donner professionnellement des soins aux patients malades ou accidentés ainsi qu’aux parturientes;
 b) de transporter des patients par ambulance;
@@ -214,18 +257,28 @@ L’exercice de la profession d’assistant dentaire est réservé aux titulaire
 fédérale compétente.
 Art. 29 Droits
 1 La profession d'assistant dentaire ne peut être exercée qu'à titre dépendant.
-2 Les assistants dentaires inscrits ont le droit d’assister un médecin-dentiste, selon les instructions de ce dernier et sous sa responsabilité, dans des tâches thérapeutiques, techniques
-et administratives.
+2 Les assistants dentaires inscrits ont le droit d’assister un dentiste, selon les instructions de ce dernier et sous sa responsabilité, dans des tâches thérapeutiques, techniques et
+administratives.(4)
+
+Chapitre IIA(4) Assistants-médecins
+Art. 29A(4) Titre
+L'exercice de la profession d'assistant-médecin est réservé aux personnes en possession du master en médecine ou d'un titre jugé équivalent par la commission désignée par la
+direction générale de la santé.
+
+Art. 29B(4) Droits
+1 La profession d'assistant-médecin ne peut être exercée qu’à titre dépendant, sous la responsabilité d'un médecin inscrit au sens de l’article 18, alinéa 1, et dans des établissements
+de formation reconnus.
+2 Dans les limites de leurs compétences, les assistants-médecins sont soumis à toutes les obligations que la loi et le présent règlement imposent aux médecins.
 
 Chapitre III Assistants en médecine dentaire
 Art. 30 Titre
 L'exercice de la profession d'assistant en médecine dentaire est réservé aux personnes en possession du master de médecine dentaire ou d'un titre jugé équivalent par la commission
 désignée par la direction générale de la santé.
 Art. 31 Droits
-1 La profession d'assistant en médecine dentaire ne peut être exercée qu'à titre dépendant dans le cabinet et sous la responsabilité d'un médecin-dentiste inscrit.
+1 La profession d'assistant en médecine dentaire ne peut être exercée qu'à titre dépendant dans le cabinet et sous la responsabilité d'un dentiste inscrit. (4)
 2 Les assistants en médecine dentaire n’ont pas le droit de prescrire des médicaments.
-3 Dans les limites de leurs droits et de leurs compétences, les assistants en médecine dentaire sont soumis à toutes les obligations que la loi et le présent règlement imposent aux
-médecins-dentistes.
+3 Dans les limites de leurs droits et de leurs compétences, les assistants en médecine dentaire peuvent remplacer le dentiste; à ce titre, ils sont soumis à toutes les obligations que la loi
+et le présent règlement imposent aux dentistes. (4)
 
 Chapitre IV Assistants en podologie
 Art. 32 Titre
@@ -247,8 +300,8 @@ Chapitre V Assistants en soins et santé communautaire
 Art. 34 Titre
 L’exercice de la profession d'assistant en soins et santé communautaire est réservé aux titulaires des certificats de capacité d'assistant en soins et santé communautaire délivrés par
 une école suisse ou d'un titre étranger tel que prévu dans l'ordonnance fédérale sur la formation professionnelle, du 19 novembre 2003, et reconnu par l’autorité fédérale compétente.
-Art. 35 Droits
-La profession d'assistant en soins et santé communautaire ne peut être exercée qu'à titre dépendant.
+Art. 35(4) Droits
+La profession d’assistant en soins et santé communautaire ne peut être exercée qu’à titre dépendant sous la responsabilité d’un médecin ou d’un infirmier inscrit.
 
 Chapitre VI Assistants médicaux
 Art. 36 Titre
@@ -266,27 +319,20 @@ ou d'un titre jugé équivalent par la commission désignée par la direction g�
 Art. 39 Droits
 1 La profession d'assistant-pharmacien ne peut être exercée qu'à titre dépendant.
 2 Les assistants-pharmaciens ont le droit d'assister les pharmaciens dans toutes leurs activités sous l'entière responsabilité de ces derniers.
+3 Les assistants-pharmaciens titulaires du master de pharmacien ou d'un titre jugé équivalent par la commission peuvent remplacer le pharmacien responsable; à ce titre, ils sont
+soumis à toutes les obligations imposées aux pharmaciens.(4)
+4 Pour les titulaires de titres jugés équivalents par la commission, il peut être exigé que le droit de remplacement soit précédé d'une expérience professionnelle de quelques mois dans
+une pharmacie.(4)
 
-3 Les assistants-pharmaciens porteurs du diplôme universitaire de pharmacien ou d'un titre jugé équivalent par la commission peuvent remplacer le pharmacien responsable; à ce titre,
-ils sont soumis à toutes les obligations imposées aux pharmaciens.
-
-Chapitre VIII Chiropraticiens
-Art. 40 Titre
-L’exercice de la profession de chiropraticien est réservé aux titulaires des diplômes de chiropraticien délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale
-compétente.
-Art. 41 Droits
-1 Sous réserve des dispositions de la loi, et dans les limites de la formation dispensée conformément à l’article 42, les chiropraticiens inscrits ont le droit :
-a) de traiter des patients;
-b) de poser un diagnostic;
-c) d’employer des installations de radiologie aux fins d’établir leurs diagnostics et de constater le résultat de leurs traitements, sous réserve des dispositions du droit fédéral;
-d) de prescrire et de procéder aux examens et analyses nécessaires à l’établissement de leurs diagnostics;
-e) de prescrire des traitements de physiothérapie et de masso-kinésithérapie.
-2 Les chiropraticiens inscrits n’ont pas le droit :
-a) d’exécuter un acte chirurgical;
-b) de prescrire des médicaments par ordonnance, à l’exception de ceux autorisés par le droit fédéral.
-Art. 42 Formation et examens
-1 Les chiropraticiens inscrits sont autorisés à former des stagiaires en chiropratique.
-2 Le Conseil d’Etat édicte le règlement d’examens après avoir reçu l’avis de la commission d’examens.
+Chapitre VIII Assistants-vétérinaires (4)
+Art. 40(4) Titre
+L'exercice de la profession d'assistant-vétérinaire est réservé aux personnes en possession du master en médecine vétérinaire ou d'un titre jugé équivalent par la commission désignée
+par la direction générale de la santé.
+Art. 41(4) Droits
+1 La profession d'assistant-vétérinaire ne peut être exercée qu’à titre dépendant et sous la responsabilité d'un vétérinaire inscrit.
+2 Dans les limites de leurs compétences, les assistants-vétérinaires peuvent remplacer le vétérinaire; à ce titre, ils sont soumis à toutes les obligations que la loi et le présent règlement
+imposent aux vétérinaires.
+Art. 42(4)
 
 Chapitre IX Diététiciens
 Art. 43 Titre
@@ -295,9 +341,8 @@ Art. 44 Droits
 1 Les diététiciens inscrits ont le droit de prendre en charge d’un point de vue nutritionnel des individus ou des groupes et de contribuer ainsi à la prévention des maladies, à
 l’amélioration de l’état de santé et à l’éducation à la santé.
 2 En cas de prescription médicale, les diététiciens déterminent par leurs propres évaluations les méthodes et moyens de traitement.
-Art. 45 Lieu de pratique
-Les diététiciens inscrits ont le droit de pratiquer leur profession, dans le cabinet d’un médecin, ou dans une institution de santé au sens de l'article 100 de la loi, ainsi qu’à titre
-indépendant.
+Art. 45(4) Lieu de pratique
+Les diététiciens inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
 Chapitre X Droguistes
 Art. 46 Titre
@@ -311,36 +356,40 @@ Art. 48 Titre
 L’exercice de la profession d'ergothérapeute est réservé aux titulaires des diplômes d'ergothérapeute délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale
 compétente.
 Art. 49 Droits
-1 La profession d'ergothérapeute ne peut être exercée à titre indépendant qu'après deux ans de pratique à plein temps à titre dépendant.
+1 Un ergothérapeute ne peut exercer sous sa propre responsabilité qu’après avoir effectué 2 ans de pratique à plein temps sous la responsabilité d’un professionnel de la santé cité à
+l’article 50. (4)
 2 L’ergothérapie a pour finalité le maintien des activités, des rôles, des tâches de l’être humain dans son environnement habituel. L’autorisation de pratiquer dans le canton en qualité
 d’ergothérapeute confère à son titulaire le droit de participer à l’ensemble des mesures de santé et de soins visant à permettre au patient de retrouver ou de conserver une autonomie
 personnelle optimale dans les actes de la vie quotidienne, en stimulant sa capacité à les accomplir et/ou en intégrant des moyens de compensation.
 3 Les ergothérapeutes travaillent en étroite collaboration avec les médecins traitants et fournissent les prestations ergothérapeutiques sur prescription ou ordonnance du médecin.
-Art. 50 Lieu de pratique
-Sont autorisés à exercer à titre dépendant les ergothérapeutes qui pratiquent leur activité dans le cabinet d’un ergothérapeute, dans un cabinet médical ou une institution de santé sous
-la direction d’un ergothérapeute ayant une expérience professionnelle d’au moins deux ans ou un médecin spécialiste dans le domaine concerné.
+Art. 50(4) Lieu de pratique
+Le stage visé à l’article 49, alinéa 1, doit se dérouler dans le cabinet d'un ergothérapeute, dans un cabinet médical ou une institution de santé sous la direction d'un ergothérapeute ayant
+une expérience professionnelle d'au moins 2 ans ou un médecin spécialiste dans le domaine concerné.
 
 Chapitre XII Hygiénistes dentaires
 Art. 51 Titre
 L’exercice de la profession d'hygiéniste dentaire est réservé aux titulaires d’un diplôme d'hygiéniste dentaire ES (école supérieure) délivré par une école suisse ou étrangère, reconnu
 par l’autorité fédérale compétente.
 Art. 52 Droits
-1 La profession d'hygiéniste dentaire ne peut être exercée à titre indépendant qu'après deux ans de pratique à plein temps à titre dépendant.
-2 Sous réserve des dispositions de la loi et de ses règlements, les hygiénistes dentaires ont le droit :
+1 Un hygiéniste dentaire ne peut exercer sous sa propre responsabilité qu’après avoir effectué 2 ans de pratique à plein temps à titre dépendant sous la responsabilité d’un dentiste. (4)
+2 Sous réserve des dispositions de la loi et de ses règlements, les hygiénistes dentaires pratiquant à titre dépendant dans un cabinet de dentiste et sous la responsabilité de celui-ci ont
+le droit :(4)
 a) de recueillir de manière précise les données du patient en procédant à l’anamnèse médicale et à l’examen clinique avant tout traitement;
 b) de procéder au détartrage sus et sous-gingival et au nettoyage des dents;
 c) d’informer le patient sur sa santé buccale et de l’éduquer sur les moyens pour instaurer ou maintenir un équilibre santé;
-d) d’appliquer des fluorures;
+d) de procéder à une fluoration préventive; (4)
 e) de prendre des empreintes et de réaliser des modèles d’études;
 f) de réaliser des tests salivaires ou microbiens;
-g) de procéder à l’élimination sous-gingivale profonde de la plaque et du tartre (deep scaling, lissage des racines, curetage);
-h) de procéder au scellement prophylactique des fissures;
+g) de procéder au polissage et à l'ajustage des marges d'obturations existantes; (4)
+h) de procéder au blanchiment externe au fauteuil; (4)
 i) de procéder à l’élimination de points de suture et aux soins post chirurgicaux;
-j) de procéder au blanchiment externe au fauteuil;
-k) de procéder au polissage et à l’ajustage des marges d’obturations existantes;
-l) de procéder à des examens radiologiques sous la responsabilité d'un médecin-dentiste.
-Art. 53 Employé
-Les hygiénistes dentaires titulaires d’un droit de pratiquer à titre indépendant peuvent employer un ou plusieurs hygiénistes dentaires dépendants.
+j) de procéder au scellement prophylactique des fissures; (4)
+k) de procéder à l'élimination sous-gingivale profonde de la plaque et du tartre (deep scaling, lissage des racines, curetage); (4)
+l) de procéder à des examens radiologiques. (4)
+3 Les hygiénistes dentaires pratiquant à titre indépendant ont le droit d'effectuer les actes cités aux lettres a à h. Ils ne peuvent exécuter les actes cités aux lettres i, j et k que sur
+prescription d'un dentiste.(4)
+Art. 53(4) Employé
+Les hygiénistes dentaires titulaires pratiquant à titre indépendant peuvent employer un ou plusieurs hygiénistes dentaires.
 
 Chapitre XIII Infirmiers
 Art. 54 Titre
@@ -351,12 +400,10 @@ a) de donner professionnellement des soins aux malades;
 b) de contribuer à la prévention des maladies et à l’amélioration de la santé;
 c) de participer à la réinsertion sociale des malades.
 2 Dans l’exécution des mesures diagnostiques et leur interprétation, ainsi que dans l’exécution des traitements médicaux, les infirmiers doivent se conformer aux directives et
-
 prescriptions du médecin traitant.
 3 Les infirmiers n’ont pas le droit de modifier de leur propre initiative le traitement des patients. Les cas d’extrême urgence et l’assistance à personne en danger sont réservés.
-Art. 56 Lieu de pratique
-Les infirmiers inscrits ont le droit de pratiquer leur profession, dans le cabinet d’un médecin, ou dans une institution de santé au sens de l'article 100 de la loi, ainsi qu’à titre
-indépendant.
+Art. 56(4) Lieu de pratique
+Les infirmiers inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
 Chapitre XIV Logopédistes
 Art. 57 Titre
@@ -368,9 +415,8 @@ a) d’examiner, d’évaluer et de traiter des patients atteints dans leurs cap
 sphère ORL;
 b) de prévenir ou atténuer les conséquences handicapantes de ces troubles, tant sur le plan personnel et social que scolaire et professionnel.
 2 Dans l’exécution des traitements prescrits par les médecins traitants, les logopédistes se conforment aux directives et prescriptions de ces derniers.
-Art. 59 Lieu de pratique
-Les logopédistes inscrits ont le droit de pratiquer leur profession, dans le cabinet d’un médecin, ou dans une institution de santé au sens de l'article 100 de la loi, ainsi qu’à titre
-indépendant.
+Art. 59(4) Lieu de pratique
+Les logopédistes inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
 Chapitre XV Opticiens
 Art. 60 Titre
@@ -378,6 +424,7 @@ L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu par l'autorité fédérale;
 b) pour les opticiens du groupe b, aux titulaires du certificat fédéral de capacité d'opticien ou d'un titre étranger reconnu par l'autorité fédérale.
 Art. 61 Droits
+
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les opticiens du groupe a ont le droit :
 a) de procéder aux examens subjectifs et objectifs de la vue, ainsi que d'effectuer les tests visuels pour les permis de conduire et de navigation;
 b) de procéder à l'adaptation et à la remise des lentilles de contact;
@@ -396,25 +443,22 @@ Art. 62 Devoirs
 Lorsqu’ils soupçonnent ou constatent la présence de symptômes ou de signes de pathologie oculaire, les opticiens doivent diriger leurs clients vers un médecin ophtalmologue.
 
 Chapitre XVI Ostéopathes
-Art. 63 Titre
-L’exercice de la profession d’ostéopathe est réservé aux titulaires des diplômes d’ostéopathe délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale compétente et
-en tenant compte des préavis émis par l’organisme désigné par la Conférence romande des affaires sanitaires et sociales.
-Art. 64 Droits
-1 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les ostéopathes inscrits ont le droit :
-a) de diagnostiquer des troubles fonctionnels qui proviennent des modifications réversibles des structures formant l’organisme;
-b) de traiter des états tissulaires se traduisant par des restrictions de mobilité et par des dysfonctions de l’organisme, en effectuant des techniques et des manipulations
-ostéopathiques;
-c) de prendre des mesures prophylactiques.
-2 Les ostéopathes n’ont pas le droit :
-a) de prescrire, d’administrer ou de remettre des médicaments;
-b) de pratiquer des actes de radiologie.
+Art. 63(4) Titre
+1 Toute personne qui veut exercer la profession d’ostéopathe à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme intercantonal délivré
+par la Conférence suisse des directrices et directeurs cantonaux de la santé.
+2 Toute personne effectuant son stage pratique dans le but de se présenter à la seconde partie de l’examen intercantonal travaille sous la supervision d’un ostéopathe autorisé selon
+l’alinéa 1.
+Art. 64(4) Droits
+Les ostéopathes inscrits ont le droit d’exercer leur profession dans les limites de leurs compétences décrites dans le règlement concernant l’examen intercantonal pour ostéopathes en
+Suisse, adopté par la Conférence suisse des directrices et directeurs cantonaux de la santé le 23 novembre 2006.
 
 Chapitre XVII Physiothérapeutes
 Art. 65 Titre
 L’exercice de la profession de physiothérapeute est réservé aux titulaires des diplômes de physiothérapeute délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale
 compétente.
 Art. 66 Droits
-1 La profession de physiothérapeute ne peut être exercée à titre indépendant qu'après deux ans de pratique à plein temps à titre dépendant.
+1 Un physiothérapeute ne peut exercer sous sa propre responsabilité qu’après avoir effectué 2 ans de pratique à plein temps sous la responsabilité d’un physiothérapeute pouvant
+exercer sous sa propre responsabilité.(4)
 2 Sous réserve des dispositions de la loi et de ses règlements et dans les limites des compétences attestées par leur diplôme, les physiothérapeutes inscrits ont le droit :
 a) d’établir un diagnostic physiothérapeutique concernant des déficiences, incapacités fonctionnelles et défauts de participation consécutifs ou non à des maladies ou accidents;
 b) de traiter les causes et manifestations de ces troubles fonctionnels. Le physiothérapeute met en œuvre son intervention en accord avec l’usager et en assume les
@@ -422,7 +466,7 @@ responsabilités.
 3 Les physiothérapeutes n’ont pas le droit :
 a) de prescrire, d’administrer ou de remettre des médicaments;
 b) de pratiquer des actes de radiologie.
-4 L’activité au domicile des malades est strictement réservée aux physiothérapeutes autorisés à exercer leur profession à titre indépendant.
+4 L'activité au domicile des malades est strictement réservée aux physiothérapeutes autorisés à exercer leur profession sous leur propre responsabilité. (4)
 
 Chapitre XVIII Podologues
 Art. 67 Titre
@@ -439,10 +483,9 @@ f) en donnant au patient les moyens d’une prise en charge personnelle efficace
 
 Chapitre XIX Préparateurs en pharmacie
 Art. 69 Titre
-
 L’exercice de la profession de préparateur en pharmacie est réservé aux titulaires du certificat cantonal de capacité de préparateur en pharmacie.
 Art. 70 Droits
-1 Cette profession ne peut être exercée qu'à titre dépendant.
+1 Cette profession ne peut être exercée qu’à titre dépendant sous la responsabilité d’un pharmacien inscrit. (4)
 2 Les préparateurs en pharmacie ont le droit d'assister les pharmaciens dans l'exécution des ordonnances, la préparation et la remise des médicaments sous l'entière responsabilité de
 ces derniers.
 
@@ -461,22 +504,27 @@ c) de traiter les états de souffrance et les troubles psychiques par des métho
 a) de formuler un diagnostic médical;
 b) de prescrire, d’administrer ou de remettre des médicaments.
 Art. 73 Psychologues spécialisés en psychothérapie
-1 Sont autorisés à exercer à titre dépendant la psychothérapie, les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent, en
-possession d'un diplôme en psychologie, avec un stage d'un an à mi-temps au minimum dans une institution reconnue dans le domaine de la santé, et inscrits à un cursus de formation
-spécialisée dans le domaine de la psychothérapie.
-2 Sont autorisés à exercer à titre indépendant la psychothérapie, les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de travail
+1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
+titre dépendant la psychothérapie sous la responsabilité d’un psychologue spécialisé en psychothérapie inscrit, pour autant :
+a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue dans le domaine de la santé;
+b) qu’ils soient inscrits à un cursus de formation spécialisée dans le domaine de la psychothérapie. (4)
+2 Sont autorisés à exercer à titre indépendant la psychothérapie les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de travail
 personnel ou d’expérience sur soi, de supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
 Art. 74 Psychologues spécialisés en psychologie clinique
-1 Sont autorisés à exercer à titre dépendant la psychologie clinique, les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent, en
-possession d'un diplôme en psychologie, avec un stage d'un an à mi-temps au minimum dans une institution reconnue fournissant des prestations dans le domaine de l'évaluation, de la
-prévention et des soins psychologiques, et inscrits à des modules de formation spécialisés en psychologie clinique.
-2 Sont autorisés à exercer à titre indépendant la psychologie clinique, les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de
+
+1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
+titre dépendant la psychologie clinique sous la responsabilité d’un psychologue spécialisé en psychologie clinique inscrit, pour autant :
+a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue fournissant des prestations dans le domaine de l'évaluation, de la prévention et des
+soins psychologiques;
+b) qu’ils soient inscrits à des modules de formation spécialisés en psychologie clinique. (4)
+2 Sont autorisés à exercer à titre indépendant la psychologie clinique les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de
 supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
 Art. 75 Psychologues spécialisés en neuropsychologie
-1 Sont autorisés à exercer à titre dépendant la neuropsychologie, les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent, en
-possession d'un diplôme en psychologie, avec un stage d'un an à mi-temps au minimum dans une institution reconnue dans le domaine de la neuropsychologie, et inscrits à une
-formation reconnue dans le domaine de la neuropsychologie.
-2 Sont autorisés à exercer à titre indépendant la neuropsychologie, les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de
+1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
+titre dépendant la neuropsychologie sous la responsabilité d’un psychologue spécialisé en neuropsychologie inscrit, pour autant :
+a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue dans le domaine de la neuropsychologie;
+b) qu’ils soient inscrits à une formation reconnue dans le domaine de la neuropsychologie. (4)
+2 Sont autorisés à exercer à titre indépendant la neuropsychologie les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de
 supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
 
 Chapitre XXI Sages-femmes
@@ -520,14 +568,13 @@ Art. 79 Titre
 2 Les techniciens ambulanciers doivent également être en possession d’un permis de conduire des véhicules servant au transport professionnel de personnes dont ils joignent une
 copie avec les documents prévus à l’article 3.
 Art. 80 Droits
-1 La profession de technicien ambulancier ne peut être exercée qu'à titre dépendant.
+1 La profession de technicien ambulancier ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin ou d’un ambulancier inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur certificat, les techniciens ambulanciers inscrits ont le droit :
 a) d’assurer la conduite du véhicule d’intervention sanitaire;
 b) d’assumer de façon autonome la prise en charge de patients en situation stable;
 c) d’intervenir dans la prise en charge de patients, planifiée et réputée non urgente (priorité 3).
 3 En situation complexe et/ou exceptionnelle, ils interviennent en position d’assistance à l’ambulancier diplômé et au médecin pour les soins préhospitaliers.
 4 Les techniciens ambulanciers inscrits sont formés aux mesures de suppléance des fonctions vitales et peuvent appliquer les mesures immédiates pour sauver des vies.
-
 Art. 81 Devoirs
 1 Les techniciens ambulanciers sont tenus de se renseigner systématiquement sur le problème principal du patient au moment de sa prise en charge et d’identifier les signes cliniques
 de péjoration du bénéficiaire au cours de son transport.
@@ -539,7 +586,7 @@ Art. 82 Titre
 L’exercice de la profession de technicien en radiologie médicale est réservé aux titulaires des diplômes de technicien en radiologie médicale délivrés par une école suisse ou étrangère,
 reconnus par l’autorité fédérale compétente.
 Art. 83 Droits
-1 La profession de technicien en radiologie médicale ne peut être exercée qu'à titre dépendant.
+1 La profession de technicien en radiologie médicale ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les techniciens en radiologie médicale inscrits ont le
 droit :
 a) de documenter et de procurer aux médecins les informations nécessaires pour établir un diagnostic (images, acquisition de données anatomophysiologiques diverses);
@@ -552,6 +599,7 @@ Art. 84 Titre
 L’exercice de la profession de thérapeute en psychomotricité est réservé aux titulaires des diplômes de thérapeute en psychomotricité délivrés par une école suisse ou étrangère,
 reconnus par la Conférence des directeurs de l'instruction publique.
 Art. 85 Droits
+
 1 Les thérapeutes en psychomotricité ont le droit :
 a) de mener des actions de sensibilisation, de prévention primaire et secondaire par le dépistage des troubles psychomoteurs;
 b) d’établir un bilan et d’analyser le comportement de la personne en proposant une série d’activités permettant l’observation de ses aptitudes et de ses difficultés;
@@ -561,25 +609,6 @@ e) de proposer des consultations de conseil et de guidance familiale et parental
 2 Les thérapeutes en psychomotricité inscrits n’ont pas le droit de prescrire, d’administrer ou de remettre des médicaments.
 3 Dans l’exécution des traitements prescrits, les thérapeutes en psychomotricité se conforment aux directives et prescriptions du médecin traitant.
 
-Chapitre XXV(1)Vétérinaires
-Art. 85A(1) Titre
-L'exercice de la profession de vétérinaire est réservé aux titulaires du diplôme fédéral ou du diplôme reconnu en vertu du droit fédéral.
-Art. 85B(1) Droits
-Sous réserve des dispositions du présent règlement, seuls les vétérinaires inscrits ont le droit, pour les animaux :
-a) de traiter les maladies et les lésions;
-b) d'utiliser toutes les ressources diagnostiques et thérapeutiques;
-c) de prescrire tous médicaments;
-d) d'exécuter toute opération chirurgicale;
-e) de pratiquer l'obstétrique;
-f) de pratiquer la médecine préventive.
-Art. 85C(1) Devoirs
-Les vétérinaires sont tenus de signaler immédiatement au médecin cantonal tout cas de zoonose qu'ils constatent.
-Art. 85D(1) Institutions pour les soins à donner aux animaux
-1 Conformément à l'article 101 de la loi, aucune institution ayant pour objet le traitement des maladies et lésions des animaux ne peut être créée ou exploitée sans l'autorisation du
-département.
-2 L'établissement doit être placé sous la responsabilité d'un vétérinaire inscrit.
-3 Les dispositions figurant dans le règlement sur les institutions de santé, du 22 août 2006, sont applicables par analogie.
-
 Titre IV Dispositions finales et transitoires
 Art. 86 Clause abrogatoire
 Sont abrogés :
@@ -587,7 +616,8 @@ a) le règlement d’exécution de la loi sur l’exercice des professions de la
 b) le règlement concernant le fonctionnement des permanences médico-chirurgicales et des permanences dentaires, du 9 novembre 1983;
 c) le règlement concernant les hygiénistes dentaires, du 10 décembre 1965;
 d) le règlement concernant la pratique de l’obstétrique par les sages-femmes, du 9 novembre 1983;
-e) le règlement relatif à l’exercice de la profession de droguiste, du 29 avril 1955.
+e) le règlement relatif à l’exercice de la profession de droguiste, du 29 avril 1955;
+f) le règlement concernant les examens pour la profession de chiropraticien, du 19 janvier 1977. (4)
 Art. 87 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2006.
 Art. 88 Dispositions transitoires
@@ -598,37 +628,32 @@ leur formation.
 2 Les opticiens du groupe b qui ont été autorisés par le Conseil d'Etat à procéder à l'examen subjectif de la vue avant le 1 er janvier 1984 demeurent au bénéfice de ce droit. (3)
 3 Les personnes porteuses des titres de pédicure ou de pédicure-podologue peuvent en faire usage durant une période transitoire de dix ans à compter de l'entrée en vigueur du
 présent règlement.(3)
-Art. 89(1) Durée de validité des articles 85A à 85D
-Les articles 85A à 85D ont effet jusqu'à l'entrée en vigueur de la loi régissant la profession de vétérinaire.
 
 RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 K 3 02.01
 
 R sur les professions de la santé
 
-Date d'adoption
-
-Entrée en vigueur
-
-22.08.2006
-
-01.09.2006
-
-13.09.2006
-
-21.09.2006
-
-13.06.2007
-29.09.2008
-
-01.07.2007
-01.01.2009
+22.08.2006 01.09.2006
 
 Modifications :
 1. n. : chap. XXV, 85A, 85B, 85C, 85D, 89;
 n.t. : 1/a
 2. n.t. : 12/1c
 3. a. : 88/2, 88/5 (d. : 88/3-4 >> 88/2-3)
+4. n. : (d. : 3/2-3 >> 3/3-4) 3/2, 3A, chap. IV du titre II, 24A, 24B, 24C, 24D, chap. V du titre II, 24E, 24F, chap. IIA du titre III, 29A, 29B, 39/4, 52/3, 86/f;
+n.t. : 1/a, 1/b, 3/1a, 5/1, titre II, 18, chap. II du titre II, 20, 21/1, 22, 26/1, 29/2, 31/1, 31/3, 35, 39/3, chap. VIII du titre III, 40, 41, 45, 49/1, 50, 52/1, 52/2 phr. 1, 52/2d, 52/2g,
+52/2h, 52/2j, 52/2k, 52/2l, 53, 56, 59, 63, 64, 66/1, 66/4, 70/1, 73/1, 74/1, 75/1, 80/1, 83/1;
+a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
+
+13.09.2006 21.09.2006
+13.06.2007 01.07.2007
+29.09.2008 01.01.2009
+25.03.2009 02.04.2009
