@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "625.315"
 title: "Verordnung über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/84726/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/84730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17179"
 format: "pdf-layout"
 ---
@@ -111,17 +111,18 @@ Voraussetzungen zur Erlangung des Diploms sind die bestandenen Leistungsnachweis
 
 <sup>2</sup> In den folgenden Studienjahren richten sich die Studiengebühren nach der gemäss Art. 12 des Konkordats über die Pädagogische Hochschule zu erlassenden Verordnung.
 
-###### Art. 11 Beschwerden
+###### Art. 12[^2] Beschwerden
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach Art. 24 des Konkordats über die Pädagogische Hochschule Zentralschweiz schriftlich und begründet Beschwerde beim zuständigen Departement des Kantons Luzern geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
 # IV. Schlussbestimmungen
 
 ###### Art. 13 Inkrafttreten
 
-Diese Verordnung tritt auf den 1. Juni 2002 in Kraft.[^2] Sie ist zu veröffentlichen.
+Diese Verordnung tritt auf den 1. Juni 2002 in Kraft.[^3] Sie ist zu veröffentlichen.
 
-[^1]: Abl 2002 1236.
-[^2]: Abl 2002 1238
+[^1]: GS 19-241 mit Änderung vom 2. April 2009 (GS 22-65).
+[^2]: Abs. 2 in der Fassung vom 2. April 2009.
+[^3]: Abl 2002 1238. Änderung vom 2. April 2009 ist am 2. April 2009 (Abl 2009 1145) in Kraft getreten.
