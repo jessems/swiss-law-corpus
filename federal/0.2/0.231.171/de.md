@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Internationales Abkommen vom 26. Oktober 1961 über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen"
 lang: "de"
-version: "2006-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20060421/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20060421-de-pdf-a.pdf"
+version: "2009-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20090402/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20090402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Beitrittsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 30. Mai 2006)
+(Stand am 17. Juni 2009)
 
 Die vertragsschliessenden Staaten,
 von dem Wunsche geleitet, die Rechte der ausübenden Künstler, der Hersteller von
@@ -46,7 +46,9 @@ Tonträger, die in seinem Gebiet erstmals festgelegt oder erstmals veröffentlic
 
 c)
 
-den Sendeunternehmen, die ihren Sitz in seinem Gebiet haben, für die Funksendungen, die von Sendern ausgestrahlt werden, die in seinem Gebiet gelegen sind.
+den Sendeunternehmen, die ihren Sitz in seinem Gebiet haben, für die
+Funksendungen, die von Sendern ausgestrahlt werden, die in seinem Gebiet
+gelegen sind.
 
 2. Die Inländerbehandlung wird nach Massgabe des in diesem Abkommen ausdrücklich gewährleisteten Schutzes und der darin ausdrücklich vorgesehenen Einschränkungen gewährt.
 
@@ -87,8 +89,7 @@ e)
 f)
 
 «Funksendung» die Ausstrahlung von Tönen oder von Bildern und Tönen
-mittels radioelektrischer Wellen zum Zwecke des Empfangs durch die
-Öffentlichkeit;
+mittels radioelektrischer Wellen zum Zwecke des Empfangs durch die Öffentlichkeit;
 
 g)
 
@@ -124,7 +125,8 @@ c)
 
 der Tonträger ist erstmals in einem anderen vertragsschliessenden Staat veröffentlicht worden (Merkmal der Veröffentlichung).
 
-2. Wenn die erste Veröffentlichung in keinem vertragsschliessenden Staat stattgefunden hat, der Tonträger jedoch innerhalb von dreissig Tagen seit der ersten Veröffentlichung auch in einem vertragsschliessenden Staat veröffentlicht worden ist
+2. Wenn die erste Veröffentlichung in keinem vertragsschliessenden Staat stattgefunden hat, der Tonträger jedoch innerhalb von dreissig Tagen seit der ersten
+Veröffentlichung auch in einem vertragsschliessenden Staat veröffentlicht worden
 2
 
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
@@ -132,7 +134,7 @@ und der Sendeunternehmen
 
 0.231.171
 
-(gleichzeitige Veröffentlichung), gilt dieser Tonträger als erstmals in dem vertragsschliessenden Staat veröffentlicht.
+ist (gleichzeitige Veröffentlichung), gilt dieser Tonträger als erstmals in dem vertragsschliessenden Staat veröffentlicht.
 3. Jeder vertragsschliessende Staat kann durch eine beim Generalsekretär der Organisation der Vereinten Nationen hinterlegte Mitteilung erklären, dass er entweder
 das Merkmal der Veröffentlichung oder das Merkmal der Festlegung nicht anwenden wird. Diese Mitteilung kann bei der Ratifikation, der Annahme oder dem Beitritt
 oder in jedem späteren Zeitpunkt hinterlegt werden; im letzten Fall wird sie erst
@@ -331,8 +333,7 @@ b)
 0.231.171
 
 hinsichtlich des Artikels 13, dass er die Bestimmungen des Buchstabens d)
-dieses Artikels nicht anwenden wird; gibt ein vertragsschliessender Staat
-eine solche Erklärung ab, so sind die anderen vertragsschliessenden Staaten
+dieses Artikels nicht anwenden wird; gibt ein vertragsschliessender Staat eine solche Erklärung ab, so sind die anderen vertragsschliessenden Staaten
 nicht verpflichtet, den Sendeunternehmen, die ihren Sitz im Gebiet dieses
 Staates haben, das in Artikel 13 Buchstabe d) vorgesehene Recht zu gewähren.
 
@@ -374,10 +375,12 @@ Art. 22
 Die vertragsschliessenden Staaten behalten sich das Recht vor, untereinander besondere Vereinbarungen zu treffen, soweit diese den ausübenden Künstlern, den Herstellern von Tonträgern oder den Sendeunternehmen weitergehende Rechte verschaffen als diejenigen, die durch dieses Abkommen gewährt werden, oder soweit
 sie andere Bestimmungen enthalten, die nicht im Widerspruch zu diesem Abkommen stehen.
 Art. 23
-Dieses Abkommen wird beim Generalsekretär der Organisation der Vereinten Nationen hinterlegt. Es steht bis zum 30. Juni 1962 den Staaten zur Unterzeichnung
-offen, die zur Diplomatischen Konferenz über den internationalen Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen eingeladen worden sind und die dem Welturheberrechtsabkommen2 angehören oder
-Mitglieder des Internationalen Verbandes zum Schutze von Werken der Literatur
-und der Kunst sind.
+Dieses Abkommen wird beim Generalsekretär der Organisation der Vereinten Nationen hinterlegt. Es steht bis zum 30. Juni 1962 den Staaten zur Unterzeichnung offen,
+die zur Diplomatischen Konferenz über den internationalen Schutz der ausübenden
+Künstler, der Hersteller von Tonträgern und der Sendeunternehmen eingeladen
+worden sind und die dem Welturheberrechtsabkommen2 angehören oder Mitglieder
+des Internationalen Verbandes zum Schutze von Werken der Literatur und der Kunst
+sind.
 Art. 24
 1. Dieses Abkommen soll durch die Unterzeichnerstaaten ratifiziert oder angenommen werden.
 2. Dieses Abkommen steht für die Staaten, die zu der in Artikel 23 bezeichneten
@@ -432,7 +435,6 @@ Gebrauch machen, in dem das Abkommen für diesen Staat in Kraft getreten ist.
 4. Jeder vertragsschliessende Staat hört in dem Zeitpunkt auf, Mitglied dieses Abkommens zu sein, in dem er nicht mehr dem Welturheberrechtsabkommen6 angehört
 und nicht mehr Mitglied des Internationalen Verbandes zum Schutze von Werken
 der Literatur und der Kunst ist.
-5. Dieses Abkommen hört in dem Zeitpunkt auf, auf eines der in Artikel 27 genannten Gebiete anwendbar zu sein, in dem auf dieses Gebiet weder das Welturheber-
 
 4
 5
@@ -448,7 +450,7 @@ SR 0.231.0/.01
 
 Urheberrecht
 
-rechtsabkommen noch die Internationale Übereinkunft zum Schutze von Werken der
+5. Dieses Abkommen hört in dem Zeitpunkt auf, auf eines der in Artikel 27 genannten Gebiete anwendbar zu sein, in dem auf dieses Gebiet weder das Welturheberrechtsabkommen noch die Internationale Übereinkunft zum Schutze von Werken der
 Literatur und der Kunst7 weiterhin anwendbar ist.
 Art. 29
 1. Nachdem dieses Abkommen fünf Jahre lang in Kraft gewesen ist, kann jeder
@@ -480,9 +482,7 @@ Art. 30
 Jede Streitfrage zwischen zwei oder mehreren vertragsschliessenden Staaten über
 die Auslegung oder die Anwendung dieses Abkommens, die nicht auf dem Verhandlungswege geregelt wird, soll auf Antrag einer der streitenden Parteien zur Entscheidung vor den Internationalen Gerichtshof gebracht werden, sofern die beteiligten
 Staaten nicht eine andere Art der Regelung vereinbaren.
-Art. 31
-Unbeschadet der Bestimmungen des Artikels 5 Absatz 3, des Artikels 6 Absatz 2,
-des Artikels 16 Absatz 1 und des Artikels 17 ist kein Vorbehalt zu diesem Abkommen zulässig.
+
 7
 
 10
@@ -494,6 +494,9 @@ und der Sendeunternehmen
 
 0.231.171
 
+Art. 31
+Unbeschadet der Bestimmungen des Artikels 5 Absatz 3, des Artikels 6 Absatz 2,
+des Artikels 16 Absatz 1 und des Artikels 17 ist kein Vorbehalt zu diesem Abkommen zulässig.
 Art. 32
 1. Es wird ein Ausschuss von Regierungsvertretern eingesetzt, der folgende Aufgaben hat:
 a)
@@ -528,16 +531,15 @@ Mitglieder es für zweckmässig hält, werden abwechselnd am Sitz des Internatio
 Werken der Literatur und der Kunst abgehalten.
 7. Die Auslagen der Mitglieder des Ausschusses werden von ihren Regierungen
 getragen.
-Art. 33
-1. Dieses Abkommen wird in englischer, französischer und spanischer Sprache
-abgefasst; diese drei Texte sind in gleicher Weise massgebend.
-
 11
 
 0.231.171
 
 Urheberrecht
 
+Art. 33
+1. Dieses Abkommen wird in englischer, französischer und spanischer Sprache
+abgefasst; diese drei Texte sind in gleicher Weise massgebend.
 2. Ausserdem werden offizielle Texte dieses Abkommens in deutscher, italienischer
 und portugiesischer Sprache abgefasst.
 Art. 34
@@ -579,7 +581,6 @@ Internationalen Arbeitsamtes, an den Generaldirektor der Organisation der Verein
 Nationen für Erziehung, Wissenschaft und Kultur und an den Direktor des Büros des
 Internationalen Verbandes zum Schutze von Werken der Literatur und der Kunst.
 (Es folgen die Unterschriften)
-
 12
 
 0.231.171
@@ -587,14 +588,17 @@ Internationalen Verbandes zum Schutze von Werken der Literatur und der Kunst.
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
 und der Sendeunternehmen
 
-Geltungsbereich am 21. April 20068
+Geltungsbereich am 17. Juni 20098
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
 Albanien
+Algerien*
 Andorra
 Argentinien
 Armenien
@@ -605,6 +609,7 @@ Barbados
 Belarus*
 Belgien*
 Bolivien
+Bosnien und Herzegowina
 Brasilien
 Bulgarien*
 Burkina Faso
@@ -628,173 +633,142 @@ Irland*
 Island*
 Israel*
 Italien*
-Jamaika
-Japan*
-Kanada*
-Kap Verde
 
 1. Juni
+2000 B
+22. Januar
+2007 B
 25. Februar
-2. Dezember
+2004 B
+2. Dezember 1991
 31. Oktober
+2002 B
 8. Juli
+2005 B
 30. Juni
+1992 B
 18. Oktober
+2005 B
 18. Juni
+1983 B
 27. Februar
+2003 B
 2. Juli
+1999
 24. August
+1993 B
+19. Februar
+2009
 29. Juni
+1965
 31. Mai
+1995 B
 14. Oktober
+1987 B
 5. Juni
+1974
 9. Juni
+1971 B
 23. Juni
+1965
 21. Juli
+1966
 9. August
+1999 B
 27. Oktober
-19. Dezember
+1986 B
+19. Dezember 1963
 29. März
+1979 B
 28. Januar
+2000 B
 11. Januar
+1972 B
 21. Juli
+1983
 3. April
+1987
 14. Mai
+2004 B
 6. Oktober
+1992 B
 14. Oktober
-16. November
+1976 B
+16. November 1989 B
 19. Juni
+1979
 15. März
-30. September
+1994
+30. September 2002
 8. Januar
-27. Oktober
-26. Juli
-4. März
-3. April
+1975
+
+1. September 2000
+22. April
+2007
+25. Mai
+2004
+2. März
+1992
+31. Januar
+2003
+8. Oktober
+2005
+30. September 1992
+18. Januar
+2006
+18. September 1983
+27. Mai
+2003
+2. Oktober
+1999
+24. November 1993
+19. Mai
+2009
+29. September 1965
+31. August
+1995
+14. Januar
+1988
+5. September 1974
+9. September 1971
+23. September 1965
+21. Oktober
+1966
+9. November 1999
+27. Januar
+1987
+18. Mai
+1964
+29. Juni
+1979
+28. April
+2000
+11. April
+1972
+21. Oktober
+1983
+3. Juli
+1987
+14. August
+2004
+6. Januar
+1993
+14. Januar
+1977
+16. Februar
+1990
+19. September 1979
+15. Juni
+1994
+30. Dezember 2002
+8. April
+1975
 
 8
 
-In-Kraft-Treten
-
-2000 B
-2004 B
-1991
-2002 B
-2005 B
-1992 B
-2005 B
-1983 B
-2003 B
-1999
-1993 B
-1965
-1995 B
-1987 B
-1974
-1971 B
-1965
-1966
-1999 B
-1986 B
-1963
-1979 B
-2000 B
-1972 B
-1983
-1987
-2004 B
-1992 B
-1976 B
-1989 B
-1979
-1994
-2002
-1975
-1993 B
-1989 B
-1998 B
-1997 B
-
-1. September
-25. Mai
-2. März
-31. Januar
-8. Oktober
-30. September
-18. Januar
-18. September
-27. Mai
-2. Oktober
-24. November
-29. September
-31. August
-14. Januar
-5. September
-9. September
-23. September
-21. Oktober
-9. November
-27. Januar
-18. Mai
-29. Juni
-28. April
-11. April
-21. Oktober
-3. Juli
-14. August
-6. Januar
-14. Januar
-16. Februar
-19. September
-15. Juni
-30. Dezember
-8. April
-27. Januar
-26. Oktober
-4. Juni
-3. Juli
-
-2000
-2004
-1992
-2003
-2005
-1992
-2006
-1983
-2003
-1999
-1993
-1965
-1995
-1988
-1974
-1971
-1965
-1966
-1999
-1987
-1964
-1979
-2000
-1972
-1983
-1987
-2004
-1993
-1977
-1990
-1979
-1994
-2002
-1975
-1994
-1989
-1998
-1997
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -808,9 +782,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Jamaika
+Japan*
+Kanada*
+Kap Verde
 Kirgisistan
 Kolumbien
 Kongo (Brazzaville)*
+Korea (Süd-)*
 Kroatien*
 Lesotho*
 Lettland*
@@ -823,6 +804,7 @@ Mazedonien*
 Mexiko
 Moldau*
 Monaco*
+Montenegro
 Nicaragua
 Niederlande*
 Niger*
@@ -840,202 +822,172 @@ Russland*
 St. Lucia*
 Schweden*
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowakei*
 Slowenien*
 Spanien*
 Syrien
-Togo
-Tschechische Republik*
-Türkei
-Ukraine
-Ungarn
-Uruguay
-Venezuela
 
+27. Oktober
+1993 B
+26. Juli
+1989 B
+4. März
+1998 B
+3. April
+1997 B
 13. Mai
+2003 B
 17. Juni
+1976 B
 29. Juni
+1962 B
+18. Dezember 2008 B
 20. Januar
+2000 B
 26. Oktober
+1989 B
 20. Mai
+1999 B
 12. Mai
-16. September
+1997
+16. September 2005 B
 12. Juli
+1999 B
 22. April
-25. November
-2. Dezember
+1999 B
+25. November 1975 B
+2. Dezember 1997 B
 17. Februar
-5. September
-6. September
+1964
+5. September 1995 B
+6. September 1985
+23. Oktober
+2006 N
 10. Mai
+2000 B
 7. Juli
+1993 B
 5. April
+1963 B
 29. Juli
+1993 B
 10. April
+1978 B
 9. März
+1973
 2. Juni
-26. November
+1983 B
+26. November 1969
 7. Mai
+1985 B
 25. Juni
+1984 B
 13. März
+1997 B
 17. April
+2002 B
 22. Juli
+1998 B
 26. Februar
+2003 B
 17. Mai
+1996 B
 13. Juli
+1962
 24. Juni
+1993 B
 10. März
+2003
 28. Mai
+1993 N
 9. Juli
+1996 B
 14. August
+1991
 13. Februar
-10. März
-30. September
-8. Januar
-12. März
-10. November
-4. April
-30. Oktober
+2006 B
+
+27. Januar
+1994
+26. Oktober
+1989
+4. Juni
+1998
+3. Juli
+1997
+13. August
+2003
+17. September 1976
+18. Mai
+1964
+18. März
+2009
+20. April
+2000
+26. Januar
+1990
+20. August
+1999
+12. August
+1997
+16. Dezember 2005
+12. Oktober
+1999
+22. Juli
+1999
+25. Februar
+1976
+2. März
+1998
+18. Mai
+1964
+5. Dezember 1995
+6. Dezember 1985
+3. Juni
+2006
+10. August
+2000
+7. Oktober
+1993
+18. Mai
+1964
+29. Oktober
+1993
+10. Juli
+1978
+9. Juni
+1973
+2. September 1983
+26. Februar
+1970
+7. August
+1985
+25. September 1984
+13. Juni
+1997
+17. Juli
+2002
+22. Oktober
+1998
+26. Mai
+2003
+17. August
+1996
+18. Mai
+1964
+24. September 1993
+10. Juni
+2003
+1. Januar
+1993
+9. Oktober
+1996
+14. November 1991
+13. Mai
+2006
 
 14
-
-In-Kraft-Treten
-
-2003 B
-1976 B
-1962 B
-2000 B
-1989 B
-1999 B
-1997
-2005 B
-1999 B
-1999 B
-1975 B
-1997 B
-1964
-1995 B
-1985
-2000 B
-1993 B
-1963 B
-1993 B
-1978 B
-1973
-1983 B
-1969
-1985 B
-1984 B
-1997 B
-2002 B
-1998 B
-2003 B
-1996 B
-1962
-1993 B
-2003
-1993 N
-1996 B
-1991
-2006 B
-2003 B
-1993 N
-2004 B
-2002 B
-1994
-1977 B
-1995 B
-
-13. August
-17. September
-18. Mai
-20. April
-26. Januar
-20. August
-12. August
-16. Dezember
-12. Oktober
-22. Juli
-25. Februar
-2. März
-18. Mai
-5. Dezember
-6. Dezember
-10. August
-7. Oktober
-18. Mai
-29. Oktober
-10. Juli
-9. Juni
-2. September
-26. Februar
-7. August
-25. September
-13. Juni
-17. Juli
-22. Oktober
-26. Mai
-17. August
-18. Mai
-24. September
-10. Juni
-1. Januar
-9. Oktober
-14. November
-13. Mai
-10. Juni
-1. Januar
-8. April
-12. Juni
-10. Februar
-4. Juli
-30. Januar
-
-2003
-1976
-1964
-2000
-1990
-1999
-1997
-2005
-1999
-1999
-1976
-1998
-1964
-1995
-1985
-2000
-1993
-1964
-1993
-1978
-1973
-1983
-1970
-1985
-1984
-1997
-2002
-1998
-2003
-1996
-1964
-1993
-2003
-1993
-1996
-1991
-2006
-2003
-1993
-2004
-2002
-1995
-1977
-1996
 
 0.231.171
 
@@ -1048,44 +1000,89 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Togo
+Tadschikistan
+Tschechische Republik*
+Türkei
+Ukraine
+Ungarn
+Uruguay
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Bermudas*
 Gibraltar*
 Insel Man
+Vietnam*
+Zypern
 
-14. Oktober
-30. Oktober
 10. März
-20. Dezember
-28. April
-
-*
-
-In-Kraft-Treten
-
+2003 B
+19. Februar
+2008 B
+30. September 1993 N
+8. Januar
 2004 B
+12. März
+2002 B
+10. November 1994
+4. April
+1977 B
+30. Oktober
+1995 B
+14. Oktober
+2004 B
+30. Oktober
 1963
+10. März
 1970
-1966
+20. Dezember 1966
+28. April
 1999
+1. Dezember 2006 B
+17. März
+2009 B
 
+10. Juni
+19. Mai
+1. Januar
+8. April
+12. Juni
+10. Februar
+4. Juli
+30. Januar
 14. Januar
 18. Mai
 10. Juni
 20. März
 28. Juli
+1. März
+17. Juni
 
+*
+
+2003
+2008
+1993
+2004
+2002
+1995
+1977
+1996
 2005
 1964
 1970
 1967
 1999
+2007
+2009
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Weltorganisation für geistiges Eigentum : http://www.wipo.int/treaties/fr eingesehen
+der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen
 oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
 werden.
 
@@ -1101,14 +1098,14 @@ Artikels 12 nicht anwenden wird für Tonträger, deren Hersteller nicht Angehör
 eines vertragsschliessenden Staates ist.
 Ebenso erklärt die Schweizerische Regierung hinsichtlich der Tonträger, deren
 Hersteller Angehöriger eines anderen vertragsschliessenden Staates ist, dass sie den
-Umfang und die Dauer des in Artikel 12 vorgesehenen Schutzes gemäss den Bestimmungen von Artikel 16 Absatz 1 Buchstabe a Ziffer iv des Abkommens auf den
-Umfang und die Dauer beschränken wird, den dieser Staat den Tonträgern gewährt,
-die erstmals von einem schweizerischen Staatsangehörigen festgelegt worden sind.
-
-15
+Umfang und die Dauer des in Artikel 12 vorgesehenen Schutzes gemäss den Be15
 
 0.231.171
 
-16
-
 Urheberrecht
+
+stimmungen von Artikel 16 Absatz 1 Buchstabe a Ziffer iv des Abkommens auf den
+Umfang und die Dauer beschränken wird, den dieser Staat den Tonträgern gewährt,
+die erstmals von einem schweizerischen Staatsangehörigen festgelegt worden sind.
+
+16
