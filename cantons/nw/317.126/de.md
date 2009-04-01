@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.126"
 title: "Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2005-09-02"
-source: "https://www.lexfind.ch/tolv/66043/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/66046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12800"
 format: "pdf"
 ---
@@ -503,7 +503,7 @@ Rechtsmittel
 1 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die
 Verwaltungsrechtpflege des Kantons Luzern (VRG) vom 3. Juli 1972 beim Bildungs- und Kulturdepartement des Kantons
 Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
-2 Die Beschwerdefrist beträgt zwanzig Tage.
+2 Die Beschwerdefrist beträgt 30 Tage. 4
 
 Art. 25
 
@@ -528,3 +528,7 @@ NG 317.12
 3
 
 NG 317.121
+
+4
+
+Fassung gemäss Beschluss des Konkordatsrats vom 2. April 2009, A 2009, 1233
