@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.122"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/66071/de"
+version: "2009-04-02"
+source: "https://www.lexfind.ch/tolv/66073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12810"
 format: "pdf"
 ---
@@ -138,6 +138,11 @@ Berufserfahrung verfügen,
 werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe zugelassen, sofern sie vor
 Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung
 als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
+3 Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom
+für die Primarstufe (Bachelor-Abschluss) voraus. Für die Erweiterungsfächer Französisch, Englisch sowie Ethik und
+Religion werden auch Lehrpersonen mit einem EDK anerkannten seminaristischen Lehrdiplom für die Primarstufe
+zugelassen. 5
+
 Art. 9
 
 Aufnahmevoraussetzungen Studiengang Sekundarstufe I
@@ -172,12 +177,17 @@ werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen, wenn s
 gemäss Art. 14 bis 18 bestehen und damit einen Allgemeinwissensstand auf gymnasialem Maturitätsniveau mittels
 einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung
 entsprechen demjenigen der Passerelle von der Berufsmaturität an die universitären Hochschulen.
+3 Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I setzt ein von der EDK anerkanntes
+Lehrdiplom für die Sekundarstufe I oder ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die
+Sekundarstufe I voraus. 5
+
 Art. 10
 
 Aufnahmevoraussetzungen Studiengang
 Schulische Heilpädagogik
 
 Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus:
+
 a.
 
 ein anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder Volksschulstufe,
@@ -195,9 +205,9 @@ Bereich und
 d.
 
 das erfolgreiche Durchlaufen eines von der Leiterin oder dem Leiter des Studiengangs durchgeführten
-
 Aufnahmeverfahrens, insbesondere bestehend aus einem Bewerbungsschreiben gemäss den Vorgaben der
 Studiengangleitung und einem Aufnahmegespräch.
+
 Art. 11
 
 Arbeits- und Berufserfahrung
@@ -278,6 +288,7 @@ Vorbereitungskurse
 2 Der Besuch des Vorbereitungskurses und das Ablegen der im Kurs verlangten Leistungsnachweise ist in denjenigen
 Fachbereichen, in denen eine Eintrittsprüfung absolviert werden muss, zwingend.
 3 Der Direktor/die Direktorin ist verantwortlich für die Durchführung der Vorbereitungskurse.
+
 4 Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen wird, gilt als nicht besucht und kann
 wiederholt werden. Wird ein Vorbereitungskurs zu einem späteren Zeitpunkt abgebrochen, gilt er als nicht bestanden
 und kann nicht mehr wiederholt werden. Bei wichtigen Gründen (z. B. Mutterschaft oder Krankheit) kann die Direktorin
@@ -377,7 +388,7 @@ Rechtsmittel
 
 Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 (VRG) 4 beim Bildungsdepartement des Kantons Luzern
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
-2 Die Beschwerdefrist beträgt 20 Tage.
+2 Die Beschwerdefrist beträgt 30 Tage. 5
 
 VI.
 
@@ -407,3 +418,7 @@ NG 317.121
 4
 
 SRL 040
+
+5
+
+Fassung gemäss Beschluss des Konkordatsrats vom 2. April 2009, A 2009, 1245
