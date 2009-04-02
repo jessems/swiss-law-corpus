@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20080701-de-pdf-a.pdf"
+version: "2009-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20090403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20090403-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 1. Juli 2008)
+(Stand am 3. April 2009)
 
 Die Vertragsparteien,
 in dem Wunsch, den Rechtsschutz für ausübende Künstler und Hersteller von Tonträgern in möglichst wirksamer und gleichmässiger Weise fortzuentwickeln und
@@ -49,7 +49,8 @@ ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen
 
 AS 2008 2515; BBl 2006 3389
 1
-Übersetzung des französischen Originaltextes (RO 2008 2515).
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. a des BB vom 5. Okt. 2007 (AS 2008 2497).
 3
@@ -629,7 +630,7 @@ die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt mutatis mutandis
 
 Urheberrecht
 
-Geltungsbereich am 29. Mai 2008
+Geltungsbereich am 3. April 20095
 Vertragsstaaten
 
 Ratifikation
@@ -651,6 +652,7 @@ Bulgarien
 Burkina Faso
 Chile*
 China* a
+Hongkong
 Costa Rica
 Dominikanische Republik
 Ecuador
@@ -668,18 +670,13 @@ Kasachstan
 Katar
 Kirgisistan
 Kolumbien
+Korea (Süd-)*
 Kroatien
 Lettland
 Liechtenstein
 Litauen
 Mali
 Mazedonien*
-Mexiko
-Moldau
-Mongolei
-Montenegro
-Nicaragua
-Oman
 
 17. Mai
 2001 B
@@ -706,6 +703,7 @@ Oman
 2001
 9. März
 2007 B
+23. September 2008
 23. Mai
 2000
 10. Oktober
@@ -737,6 +735,7 @@ Oman
 15. Mai
 2002 B
 29. November 2000
+18. Dezember 2008 B
 3. Juli
 2000
 22. März
@@ -748,16 +747,6 @@ Oman
 22. Oktober
 2001 B
 20. Dezember 2004 B
-17. November 1999
-13. März
-1998
-25. Juli
-2002
-13. März
-2003 B
-6. Dezember 2002 B
-20. Juni
-2005 B
 
 20. Mai
 2002
@@ -786,6 +775,8 @@ Oman
 2002
 9. Juni
 2007
+1. Oktober
+2008
 20. Mai
 2002
 10. Januar
@@ -819,6 +810,8 @@ Oman
 2002
 20. Mai
 2002
+18. März
+2009
 20. Mai
 2002
 20. Mai
@@ -831,19 +824,13 @@ Oman
 2002
 20. März
 2005
-20. Mai
-2002
-20. Mai
-2002
-25. Oktober
-2002
-3. Juni
-2006
-6. März
-2003
-20. September 2005
+
+5
 
 14
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.231.171.1
 
@@ -856,12 +843,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mexiko
+Moldau
+Mongolei
+Montenegro
+Nicaragua
+Oman
 Panama
 Paraguay
 Peru
 Philippinen
 Polen
 Rumänien
+Russland*
 Schweiz*
 Senegal
 Serbien
@@ -870,13 +864,26 @@ Slowakei
 Slowenien
 St. Lucia
 Togo
+Trinidad und Tobago
 Tschechische Republik
+Türkei
 Ukraine
 Ungarn
+Uruguay
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Zypern
 
+17. November 1999
+13. März
+1998
+25. Juli
+2002
+13. März
+2003 B
+6. Dezember 2002 B
+20. Juni
+2005 B
 17. März
 1999
 29. November 2000 B
@@ -888,6 +895,7 @@ Zypern
 2003 B
 1. Februar
 2001
+5. November 2008 B
 31. März
 2008
 18. Februar
@@ -902,15 +910,32 @@ Zypern
 24. November 1999 B
 21. Februar
 2003
+28. August
+2008 B
 10. Oktober
 2001 B
+28. August
+2008 B
 29. November 2001 B
 27. November 1998
+28. Mai
+2008
 9. März
 2005 B
 14. September 1999
 2. September 2005 B
 
+20. Mai
+2002
+20. Mai
+2002
+25. Oktober
+2002
+3. Juni
+2006
+6. März
+2003
+20. September 2005
 20. Mai
 2002
 20. Mai
@@ -923,6 +948,8 @@ Zypern
 2003
 20. Mai
 2002
+5. Februar
+2009
 1. Juli
 2008
 20. Mai
@@ -939,12 +966,16 @@ Zypern
 2002
 21. Mai
 2003
+28. November 2008
+20. Mai
+2002
+28. November 2008
 20. Mai
 2002
 20. Mai
 2002
-20. Mai
-2002
+28. August
+2008
 9. Juni
 2005
 20. Mai
@@ -961,19 +992,18 @@ jener der Schweiz. Die französischen und englischen Texte können auf der Inter
 der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen
 oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
 werden.
-Dieser Vertag gilt nicht für Hongkong und Macau.
-
-Erklärung
-Schweiz
-Die Schweiz notifiziert gemäss Artikel 3 Absatz 3 des Vertrages, dass sie von den
-Möglichkeiten nach Artikel 5 Absatz 3 des Rom-Abkommens macht und anstelle
-des Merkmals der ersten Festlegung das Merkmal der ersten Veröffentlichung
-anwenden wird.
+Dieser Vertag gilt nicht für Macau.
 
 15
 
 0.231.171.1
 
-16
-
 Urheberrecht
+
+Erklärung
+Schweiz
+Die Schweiz notifiziert gemäss Artikel 3 Absatz 3 des Vertrages, dass sie von den
+Möglichkeiten nach Artikel 5 Absatz 3 des Rom-Abkommens macht und anstelle
+des Merkmals der ersten Festlegung das Merkmal der ersten Veröffentlichung anwenden wird.
+
+16

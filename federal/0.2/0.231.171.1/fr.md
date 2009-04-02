@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Traité de l'OMPI du 20 décembre 1996 sur les interprétations et exécutions et les phonogrammes (WPPT) (avec décl.)"
 short: "WPPT"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20080701-fr-pdf-a.pdf"
+version: "2009-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20090403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20090403-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,21 +22,21 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 1er juillet 2008)
+(Etat le 3 avril 2009)
 
 Les Parties contractantes,
-Désireuses de développer et d’assurer la protection des droits des artistes interprètes
+désireuses de développer et d’assurer la protection des droits des artistes interprètes
 ou exécutants et des producteurs de phonogrammes d’une manière aussi efficace et
-uniforme que possible;
-Reconnaissant la nécessité d’instituer de nouvelles règles internationales pour apporter des réponses appropriées aux questions soulevées par l’évolution constatée dans
-les domaines économique, social, culturel et technique;
-Reconnaissant que l’évolution et la convergence des techniques de l’information et
+uniforme que possible,
+reconnaissant la nécessité d’instituer de nouvelles règles internationales pour apporter des réponses appropriées aux questions soulevées par l’évolution constatée dans
+les domaines économique, social, culturel et technique,
+reconnaissant que l’évolution et la convergence des techniques de l’information et
 de la communication ont une incidence considérable sur la production et l’utilisation
-des interprétations ou exécutions et des phonogrammes;
-Reconnaissant la nécessité de maintenir un équilibre entre les droits des artistes
+des interprétations ou exécutions et des phonogrammes,
+reconnaissant la nécessité de maintenir un équilibre entre les droits des artistes
 interprètes ou exécutants et des producteurs de phonogrammes et l’intérêt public
 général, notamment en matière d’enseignement, de recherche et d’accès à l’information,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 
 Chapitre I
 Dispositions générales
@@ -137,8 +137,8 @@ toutes les Parties contractantes dans le cadre du présent traité étaient des 
 contractants au sens de cette convention. En ce qui concerne ces critères de protection, les Parties contractantes appliquent les définitions pertinentes de l’art. 2 du
 présent traité.
 3. Toute Partie contractante qui fait usage de la faculté prévue à l’art. 5, al. 3 de la
-Convention de Rome ou, aux fins de l’art. 5 de cette convention, à son art. 17
-adresse une notification dans les conditions prévues dans ces dispositions au directeur général de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI).
+Convention de Rome ou, aux fins de l’art. 5 de cette convention, à son art. 17 adresse une notification dans les conditions prévues dans ces dispositions au directeur
+général de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI).
 Art. 4
 
 Traitement national
@@ -636,7 +636,7 @@ Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
 
 0.231.171.1
 
-Champ d’application le 29 mai 2008
+Champ d’application le 3 avril 20094
 Etats parties
 
 Ratification
@@ -656,8 +656,10 @@ Bulgarie
 Burkina Faso
 Chili*
 Chine* a
+Hong Kong
 Chypre
 Colombie
+Corée (Sud)*
 Costa Rica
 Croatie
 El Salvador
@@ -680,11 +682,6 @@ Lettonie
 Liechtenstein
 Lituanie
 Macédoine*
-Mali
-Mexique
-Moldova
-Mongolie
-Monténégro
 
 17 mai
 19 novembre
@@ -700,8 +697,10 @@ Monténégro
 19 juillet
 11 avril
 9 mars
+23 septembre
 2 septembre
 29 novembre
+18 décembre
 23 mai
 3 juillet
 20 octobre
@@ -724,11 +723,8 @@ Monténégro
 30 janvier
 26 janvier
 20 décembre
-22 octobre
-17 novembre
-13 mars
-25 juillet
-13 mars
+
+4
 
 Entrée en vigueur
 
@@ -746,8 +742,10 @@ Entrée en vigueur
 1999
 2001
 2007 A
+2008
 2005 A
 2000
+2008 A
 2000
 2000
 1998 A
@@ -770,11 +768,6 @@ Entrée en vigueur
 2007 A
 2001 A
 2004 A
-2001 A
-1999
-1998
-2002
-2003 A
 
 20 mai
 20 mai
@@ -790,8 +783,10 @@ Entrée en vigueur
 20 mai
 20 mai
 9 juin
+1er octobre
 2 décembre
 20 mai
+18 mars
 20 mai
 20 mai
 20 mai
@@ -814,11 +809,6 @@ Entrée en vigueur
 30 avril
 20 mai
 20 mars
-20 mai
-20 mai
-20 mai
-25 octobre
-3 juin
 
 2002
 2002
@@ -834,8 +824,10 @@ Entrée en vigueur
 2002
 2002
 2007
+2008
 2005
 2002
+2009
 2002
 2002
 2002
@@ -858,11 +850,10 @@ Entrée en vigueur
 2007
 2002
 2005
-2002
-2002
-2002
-2002
-2006
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 13
 
 0.231.171.1
@@ -874,6 +865,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mali
+Mexique
+Moldova
+Mongolie
+Monténégro
 Nicaragua
 Oman
 Panama
@@ -885,6 +881,7 @@ Qatar
 République dominicaine
 République tchèque
 Roumanie
+Russie*
 Sainte-Lucie
 Sénégal
 Serbie
@@ -893,8 +890,16 @@ Slovaquie
 Slovénie
 Suisse*
 Togo
+Trinité-et-Tobago
+Turquie
 Ukraine
+Uruguay
 
+22 octobre
+17 novembre
+13 mars
+25 juillet
+13 mars
 6 décembre
 20 juin
 17 mars
@@ -906,6 +911,7 @@ Ukraine
 10 octobre
 10 octobre
 1er février
+5 novembre
 24 novembre
 18 février
 13 mars
@@ -914,7 +920,10 @@ Ukraine
 19 novembre
 31 mars
 21 février
+28 août
+28 août
 29 novembre
+28 mai
 
 *
 
@@ -922,6 +931,11 @@ a
 
 Entrée en vigueur
 
+2001 A
+1999
+1998
+2002
+2003 A
 2002 A
 2005 A
 1999
@@ -933,6 +947,7 @@ Entrée en vigueur
 2005 A
 2001 A
 2001
+2008 A
 1999 A
 2002
 2003 A
@@ -941,8 +956,16 @@ Entrée en vigueur
 1999
 2008
 2003
+2008 A
+2008 A
 2001 A
+2008
 
+20 mai
+20 mai
+20 mai
+25 octobre
+3 juin
 6 mars
 20 septembre
 20 mai
@@ -954,6 +977,7 @@ Entrée en vigueur
 10 janvier
 20 mai
 20 mai
+5 février
 20 mai
 20 mai
 13 juin
@@ -962,8 +986,16 @@ Entrée en vigueur
 20 mai
 1er juillet
 21 mai
+28 novembre
+28 novembre
 20 mai
+28 août
 
+2002
+2002
+2002
+2002
+2006
 2003
 2005
 2002
@@ -975,6 +1007,7 @@ Entrée en vigueur
 2006
 2002
 2002
+2009
 2002
 2002
 2003
@@ -983,20 +1016,22 @@ Entrée en vigueur
 2002
 2008
 2003
+2008
+2008
 2002
+2008
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celle de la
-Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet de l’Organisation mondiale de la propriété intellectuelle :
+Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+de l’Organisation mondiale de la propriété intellectuelle :
 http://www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne
-Le traité ne s’applique pas à Hong Kong et Macao.
+Le traité ne s’applique pas à Macao.
 
-Déclaration
+Réserves et déclarations
 Suisse
 La Suisse notifie, conformément à l’art. 3, par. 3 du traité, qu’elle fait usage de la
 faculté prévue à l’art. 5 al. 3 de la Convention de Rome et rejette le critère de la
 première fixation. Elle appliquera donc le critère de la première publication.
-
 14
