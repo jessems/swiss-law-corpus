@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20080701-it-pdf-a.pdf"
+version: "2009-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20090403/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20090403-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 1° luglio 2008)
+(Stato 3 aprile 2009)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
@@ -155,9 +155,10 @@ Art. 5
 Diritti morali
 
 1. Indipendentemente dai diritti patrimoniali e anche dopo la cessione di detti diritti,
-l’artista interprete o esecutore, per quanto riguarda le esecuzioni dal vivo e le esecuzioni fissate in fonogrammi, conserva il diritto di rivendicare la paternità dell’esecuzione, salvo che l’omissione sia dettata dal modo d’uso dell’esecuzione stessa, e il
-diritto di opporsi a ogni deformazione, mutilazione o altra modificazione che rechi
-pregiudizio alla sua reputazione.
+l’artista interprete o esecutore, per quanto riguarda le esecuzioni dal vivo e le esecuzioni fissate in fonogrammi, conserva il diritto di rivendicare la paternità
+dell’esecuzione, salvo che l’omissione sia dettata dal modo d’uso dell’esecuzione
+stessa, e il diritto di opporsi a ogni deformazione, mutilazione o altra modificazione
+che rechi pregiudizio alla sua reputazione.
 2. I diritti riconosciuti all’artista interprete o esecutore in forza del paragrafo 1 sono,
 dopo la sua morte, mantenuti almeno fino all’estinzione dei diritti patrimoniali ed
 esercitati dalle persone o istituzioni a tal fine legittimate dalla legislazione della
@@ -356,9 +357,11 @@ rimosse o alterate informazioni elettroniche sulla gestione dei diritti.
 
 2. Ai fini del presente articolo, per informazioni sulla gestione dei diritti si intende
 qualunque informazione che identifichi l’artista interprete o esecutore, il produttore
-di fonogrammi, il fonogramma e il titolare di diritti sull’esecuzione o sul fonogramma, ovvero qualunque informazione circa le condizioni di utilizzazione dell’esecuzione o del fonogramma e qualunque numero o codice che racchiuda tali informazioni, qualora anche una sola di queste figuri su un esemplare dell’esecuzione fissata
-o del fonogramma o compaia in una qualche comunicazione o messa a disposizione
-del pubblico a questi relative.
+di fonogrammi, il fonogramma e il titolare di diritti sull’esecuzione o sul fonogramma, ovvero qualunque informazione circa le condizioni di utilizzazione
+dell’esecuzione o del fonogramma e qualunque numero o codice che racchiuda tali
+informazioni, qualora anche una sola di queste figuri su un esemplare
+dell’esecuzione fissata o del fonogramma o compaia in una qualche comunicazione
+o messa a disposizione del pubblico a questi relative.
 Art. 20
 
 Formalità
@@ -609,7 +612,7 @@ gestione dei diritti) del presente trattato.
 
 Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
 
-Campo di applicazione il 29 maggio 2008
+Campo d'applicazione il 3 aprile 20095
 Stati partecipanti
 
 Ratifica
@@ -621,18 +624,22 @@ Armenia
 Australia*
 Azerbaigian
 Bahrein
+Belarus
 Belgio*
 Benin
-Bielorussia
 Botswana
 Bulgaria
 Burkina Faso
+Ceca, Repubblica
 Cile*
 Cina* a
+Hong Kong
 Cipro
 Colombia
+Corea del Sud*
 Costa Rica
 Croazia
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -651,13 +658,6 @@ Kirghizistan
 Lettonia
 Liechtenstein
 Lituania
-Macedonia*
-Mali
-Messico
-Moldova
-Mongolia
-Montenegro
-Nicaragua
 
 17 maggio
 19 novembre
@@ -665,18 +665,22 @@ Nicaragua
 26 aprile
 11 gennaio
 15 settembre
+15 luglio
 30 maggio
 16 gennaio
-15 luglio
 27 ottobre
 29 marzo
 19 luglio
+10 ottobre
 11 aprile
 9 marzo
+23 settembre
 2 settembre
 29 novembre
+18 dicembre
 23 maggio
 3 luglio
+10 ottobre
 21 giugno
 20 ottobre
 9 marzo
@@ -695,13 +699,8 @@ Nicaragua
 22 marzo
 30 gennaio
 26 gennaio
-20 dicembre
-22 ottobre
-17 novembre
-13 marzo
-25 luglio
-13 marzo
-6 dicembre
+
+5
 
 Entrata in vigore
 
@@ -711,18 +710,22 @@ Entrata in vigore
 2007 A
 2006 A
 2005 A
+1998
 2006
 2006 A
-1998
 2004 A
 2001 A
 1999
+2001 A
 2001
 2007 A
+2008
 2005 A
 2000
+2008 A
 2000
 2000
+2005 A
 2000
 1998 A
 2005 A
@@ -741,13 +744,6 @@ Entrata in vigore
 2000 A
 2007 A
 2001 A
-2004 A
-2001 A
-1999
-1998
-2002
-2003 A
-2002 A
 
 20 maggio
 20 maggio
@@ -755,18 +751,22 @@ Entrata in vigore
 26 luglio
 11 aprile
 15 dicembre
+20 maggio
 30 agosto
 16 aprile
-20 maggio
 27 gennaio
 20 maggio
 20 maggio
 20 maggio
+20 maggio
 9 giugno
+1° ottobre
 2 dicembre
 20 maggio
+18 marzo
 20 maggio
 20 maggio
+10 gennaio
 20 maggio
 20 maggio
 9 giugno
@@ -785,13 +785,6 @@ Entrata in vigore
 20 maggio
 30 aprile
 20 maggio
-20 marzo
-20 maggio
-20 maggio
-20 maggio
-25 ottobre
-3 giugno
-6 marzo
 
 2002
 2002
@@ -799,18 +792,22 @@ Entrata in vigore
 2007
 2006
 2005
-2006
-2006
 2002
+2006
+2006
 2005
+2002
 2002
 2002
 2002
 2007
+2008
 2005
 2002
+2009
 2002
 2002
+2006
 2002
 2002
 2005
@@ -829,13 +826,10 @@ Entrata in vigore
 2002
 2007
 2002
-2005
-2002
-2002
-2002
-2002
-2006
-2003
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
+
 13
 
 0.231.171.1
@@ -847,16 +841,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Macedonia*
+Mali
+Messico
+Moldova
+Mongolia
+Montenegro
+Nicaragua
 Oman
 Panama
 Paraguay
 Perù
 Polonia
 Qatar
-Repubblica Ceca
-Repubblica Dominicana
 Romania
-Santa Lucia
+Russia*
+Saint Lucia
 Senegal
 Serbia
 Singapore*
@@ -865,18 +865,27 @@ Slovenia
 Stati Uniti
 Svizzera*
 Togo
+Trinidad e Tobago
+Turchia
 Ucraina
 Ungheria
+Uruguay
 
+20 dicembre
+22 ottobre
+17 novembre
+13 marzo
+25 luglio
+13 marzo
+6 dicembre
 20 giugno
 17 marzo
 29 novembre
 18 aprile
 21 luglio
 28 luglio
-10 ottobre
-10 ottobre
 1° febbraio
+5 novembre
 24 novembre
 18 febbraio
 13 marzo
@@ -886,24 +895,29 @@ Ungheria
 14 settembre
 31 marzo
 21 febbraio
+28 agosto
+28 agosto
 29 novembre
 27 novembre
-
-*
-
-a
+28 maggio
 
 Entrata in vigore
 
+2004 A
+2001 A
+1999
+1998
+2002
+2003 A
+2002 A
 2005 A
 1999
 2000 A
 2002 A
 2003 A
 2005 A
-2001 A
-2005 A
 2001
+2008 A
 1999 A
 2002
 2003 A
@@ -913,9 +927,19 @@ Entrata in vigore
 1999
 2008
 2003
+2008 A
+2008 A
 2001 A
 1998
+2008
 
+20 marzo
+20 maggio
+20 maggio
+20 maggio
+25 ottobre
+3 giugno
+6 marzo
 20 settembre
 20 maggio
 20 maggio
@@ -923,8 +947,7 @@ Entrata in vigore
 21 ottobre
 28 ottobre
 20 maggio
-10 gennaio
-20 maggio
+5 febbraio
 20 maggio
 20 maggio
 13 giugno
@@ -934,9 +957,19 @@ Entrata in vigore
 20 maggio
 1° luglio
 21 maggio
+28 novembre
+28 novembre
 20 maggio
 20 maggio
+28 agosto
 
+2005
+2002
+2002
+2002
+2002
+2006
+2003
 2005
 2002
 2002
@@ -944,8 +977,7 @@ Entrata in vigore
 2003
 2005
 2002
-2006
-2002
+2009
 2002
 2002
 2003
@@ -955,22 +987,38 @@ Entrata in vigore
 2002
 2008
 2003
+2008
+2008
 2002
 2002
+2008
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-I testi in francese e inglese possono essere consultati sul sito Internet dell’Organizzazione
-mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-Il trattato non s’applica ad Hong Kong né a Macao.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
+a Il Trattato non si applica a Macao.
 
-Dichiarazione
+Riserve e dichiarazioni
 Svizzera
 In conformità all’articolo 3 paragrafo 3 del Trattato, la Svizzera notifica la propria
 intenzione di non applicare il criterio della prima fissazione avvalendosi della facoltà
+
+14
+
+Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
+
+0.231.171.1
+
 prevista all’articolo 5 capoverso 3 della Convenzione di Roma. Applicherà invece il
 criterio della prima pubblicazione.
 
-14
+15
+
+0.231.171.1
+
+16
+
+Diritto d'autore
