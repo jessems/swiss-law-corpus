@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle, révisée à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20051122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20051122-fr-pdf-a.pdf"
+version: "2009-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20090407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20090407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Texte original1
 
-Convention d’Union de Paris
+Convention de Paris
 pour la protection de la propriété industrielle
 revisée à Stockholm le 14 juillet 1967
 Conclue à Stockholm le 14 juillet 1967
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 décembre 19692
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entrée en vigueur pour la Suisse le 26 avril 1970
 
-(Etat le 28 février 2006)
+(Etat le 7 avril 2009)
 
 Art. 1
 
@@ -37,7 +37,8 @@ seulement à l’industrie et au commerce proprement dits, mais également au do
 des industries agricoles et extractives et à tous produits fabriqués ou naturels, par
 exemple: vins, grains, feuilles de tabac, fruits, bestiaux, minéraux, eaux minérales,
 bières, fleurs, farines.
-4) Parmi les brevets d’invention sont comprises les diverses espèces de brevets industriels admises par les législations des pays de l’Union, telles que brevets
+4) Parmi les brevets d’invention sont comprises les diverses espèces de brevets
+industriels admises par les législations des pays de l’Union, telles que brevets
 d’importation, brevets de perfectionnement, brevets et certificats d’addition, etc.
 Art. 2
 
@@ -48,8 +49,7 @@ pays de l’Union, en ce qui concerne la protection de la propriété industriel
 avantages que les lois respectives accordent actuellement ou accorderont par la suite
 aux nationaux, le tout sans préjudice des droits spécialement prévus par la présente
 Convention. En conséquence, ils auront la même protection que ceux-ci et le même
-recours légal contre toute atteinte portée à leurs droits, sous réserve de
-l’accomplissement des conditions et formalités imposées aux nationaux.
+recours légal contre toute atteinte portée à leurs droits, sous réserve de l’accomplissement des conditions et formalités imposées aux nationaux.
 2) Toutefois, aucune condition de domicile ou d’établissement dans le pays où la
 protection est réclamée ne peut être exigée des ressortissants de l’Union pour la
 jouissance d’aucun des droits de propriété industrielle.
@@ -84,11 +84,10 @@ Art. 4
 marques, certificats d’auteur d’invention: droit de priorité. –
 G. Brevets: division de la demande]
 
-A. – 1) Celui qui aura régulièrement fait le dépôt d’une demande de brevet
-d’invention, d’un modèle d’utilité, d’un dessin ou modèle industriel, d’une marque
-de fabrique ou de commerce, dans l’un des pays de l’Union, ou son ayant cause,
-jouira, pour effectuer le dépôt dans les autres pays, d’un droit de priorité pendant les
-délais déterminés ci-après.
+A. – 1) Celui qui aura régulièrement fait le dépôt d’une demande de brevet d’invention, d’un modèle d’utilité, d’un dessin ou modèle industriel, d’une marque de
+fabrique ou de commerce, dans l’un des pays de l’Union, ou son ayant cause, jouira,
+pour effectuer le dépôt dans les autres pays, d’un droit de priorité pendant les délais
+déterminés ci-après.
 2) Est reconnu comme donnant naissance au droit de priorité tout dépôt ayant la
 valeur d’un dépôt national régulier, en vertu de la législation nationale de chaque
 pays de l’Union ou de traités bilatéraux ou multilatéraux conclus entre des pays de
@@ -103,7 +102,8 @@ tiers ni aucune possession personnelle. Les droits acquis par des tiers avant le
 la première demande qui sert de base au droit de priorité sont réservés par l’effet de
 la législation intérieure de chaque pays de l’Union.
 C. – 1) Les délais de priorité mentionnés ci-dessus seront de douze mois pour les
-brevets d’invention et les modèles d’utilité, et de six mois pour les dessins ou modèles industriels et pour les marques de fabrique ou de commerce.
+brevets d’invention et les modèles d’utilité, et de six mois pour les dessins ou
+modèles industriels et pour les marques de fabrique ou de commerce.
 2) Ces délais commencent à courir de la date du dépôt de la première demande; le
 jour du dépôt n’est pas compris dans le délai.
 3) Si le dernier jour du délai est un jour férié légal, ou un jour où le Bureau n’est pas
@@ -111,13 +111,13 @@ ouvert pour recevoir le dépôt des demandes dans le pays où la protection est 
 
 2
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 0.232.04
 
 4) Doit être considérée comme première demande dont la date de dépôt sera le point
 de départ du délai de priorité, une demande ultérieure ayant le même objet qu’une
-première demande antérieure au sens de l’alinéa 2) ci-dessus, déposée dans le même
+première demande antérieure au sens de l’al. 2) ci-dessus, déposée dans le même
 pays de l’Union, à la condition que cette demande antérieure, à la date du dépôt de la
 demande ultérieure, ait été retirée, abandonnée, ou refusée, sans avoir été soumise à
 l’inspection publique et sans laisser subsister de droits, et qu’elle n’ait pas encore
@@ -125,25 +125,29 @@ servi de base pour la revendication du droit de priorité. La demande antérieur
 pourra plus alors servir de base pour la revendication du droit de priorité.
 D. – 1) Quiconque voudra se prévaloir de la priorité d’un dépôt antérieur sera tenu
 de faire une déclaration indiquant la date et le pays de ce dépôt. Chaque pays déterminera à quel moment, au plus tard, cette déclaration devra être effectuée.
-2) Ces indications seront mentionnées dans les publications émanant de
-l’Administration compétente, notamment sur les brevets et les descriptions y relatives.
+2) Ces indications seront mentionnées dans les publications émanant de l’Administration compétente, notamment sur les brevets et les descriptions y relatives.
 3) Les pays de l’Union pourront exiger de celui qui fait une déclaration de priorité
 la production d’une copie de la demande (description, dessins, etc.) déposée antérieurement. La copie, certifiée conforme par l’Administration qui aura reçu cette
 demande, sera dispensée de toute légalisation et elle pourra en tout cas être déposée,
-exempte de frais, à n’importe quel moment dans le délai de trois mois à dater du dépôt de la demande ultérieure. On pourra exiger qu’elle soit accompagnée d’un certificat de la date du dépôt émanant de cette Administration et d’une traduction.
+exempte de frais, à n’importe quel moment dans le délai de trois mois à dater du
+dépôt de la demande ultérieure. On pourra exiger qu’elle soit accompagnée d’un
+certificat de la date du dépôt émanant de cette Administration et d’une traduction.
 4) D’autres formalités ne pourront être requises pour la déclaration de priorité au
 moment du dépôt de la demande. Chaque pays de l’Union déterminera les conséquences de l’omission des formalités prévues par le présent Art., sans que ses conséquences puissent excéder la perte du droit de priorité.
 5) Ultérieurement, d’autres justifications pourront être demandées.
-Celui qui se prévaut de la priorité d’un dépôt antérieur sera tenu d’indiquer le numéro de ce dépôt; cette indication sera publiée dans les conditions prévues par
-l’alinéa 2) ci-dessus.
+Celui qui se prévaut de la priorité d’un dépôt antérieur sera tenu d’indiquer le numéro de ce dépôt; cette indication sera publiée dans les conditions prévues par l’al. 2)
+ci-dessus.
 E. – 1) Lorsqu’un dessin ou modèle industriel aura été déposé dans un pays en vertu
 d’un droit de priorité basé sur le dépôt d’un modèle d’utilité, le délai de priorité ne
 sera que celui fixé pour les dessins ou modèles industriels.
 2) En outre, il est permis de déposer dans un pays un modèle d’utilité en vertu d’un
 droit de priorité basé sur le dépôt d’une demande de brevet et inversement.
-F. – Aucun pays de l’Union ne pourra refuser une priorité ou une demande de brevet pour le motif que le déposant revendique des priorités multiples, même provenant de pays différents, ou pour le motif qu’une demande revendiquant une ou plusieurs priorités contient un ou plusieurs éléments qui n’étaient pas compris dans la
-ou les demandes dont la priorité est revendiquée, à la condition, dans les deux cas,
-qu’il y ait unité d’invention, au sens de la loi du pays.
+F. – Aucun pays de l’Union ne pourra refuser une priorité ou une demande de brevet
+pour le motif que le déposant revendique des priorités multiples, même provenant de
+pays différents, ou pour le motif qu’une demande revendiquant une ou plusieurs
+priorités contient un ou plusieurs éléments qui n’étaient pas compris dans la ou les
+demandes dont la priorité est revendiquée, à la condition, dans les deux cas, qu’il y
+ait unité d’invention, au sens de la loi du pays.
 En ce qui concerne les éléments non compris dans la ou les demandes dont la priorité est revendiquée, le dépôt de la demande ultérieure donne naissance à un droit de
 priorité dans les conditions ordinaires.
 
@@ -154,7 +158,8 @@ priorité dans les conditions ordinaires.
 Propriété industrielle
 
 G. – 1) Si l’examen révèle qu’une demande de brevet est complexe, le demandeur
-pourra diviser la demande en un certain nombre de demandes divisionnaires, en conservant comme date de chacune la date de la demande initiale et, s’il y a lieu, le bénéfice du droit de priorité.
+pourra diviser la demande en un certain nombre de demandes divisionnaires, en conservant comme date de chacune la date de la demande initiale et, s’il y a lieu, le
+bénéfice du droit de priorité.
 2) Le demandeur pourra aussi, de sa propre initiative, diviser la demande de brevet,
 en conservant comme date de chaque demande divisionnaire la date de la demande
 initiale et, s’il y a lieu, le bénéfice du droit de priorité. Chaque pays de l’Union aura
@@ -162,12 +167,13 @@ la faculté de déterminer les conditions auxquelles cette division sera autoris
 H. – La priorité ne peut être refusée pour le motif que certains éléments de
 l’invention pour lesquels on revendique la priorité ne figurent pas parmi les revendications formulées dans la demande au pays d’origine, pourvu que l’ensemble des
 pièces de la demande révèle d’une façon précise lesdits éléments.
-1. – 1) Les demandes de certificats d’auteur d’invention, déposées dans un pays où
+I. – 1) Les demandes de certificats d’auteur d’invention, déposées dans un pays où
 les déposants ont le droit de demander à leur choix soit un brevet, soit un certificat
 d’auteur d’invention, donneront naissance au droit de priorité institué par le présent
 article dans les mêmes conditions et avec les mêmes effets que les demandes de brevets d’invention.
 2) Dans un pays où les déposants ont le droit de demander à leur choix soit un brevet, soit un certificat d’auteur d’invention, le demandeur d’un certificat d’auteur
-d’invention bénéficiera, selon les dispositions du présent article applicables aux demandes de brevets, du droit de priorité basé sur le dépôt d’une demande de brevet
+d’invention bénéficiera, selon les dispositions du présent article applicables aux
+demandes de brevets, du droit de priorité basé sur le dépôt d’une demande de brevet
 d’invention, de modèle d’utilité ou de certificat d’auteur d’invention.
 Art. 4bis
 
@@ -193,7 +199,7 @@ L’inventeur a le droit d’être mentionné comme tel dans le brevet.
 
 4
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 Art. 4quater
 
@@ -216,13 +222,15 @@ D. Brevets, modèles d’utilité, marques, dessins et modèles
 industriels: signes et mentions]
 
 A. – 1) L’introduction, par le breveté, dans le pays où le brevet a été délivré,
-d’objets fabriqués dans l’un ou l’autre des pays de l’Union, n’entraînera pas la déchéance.
+d’objets fabriqués dans l’un ou l’autre des pays de l’Union, n’entraînera pas la
+déchéance.
 2) Chacun des pays de l’Union aura la faculté de prendre des mesures législatives
 prévoyant la concession de licences obligatoires, pour prévenir les abus qui pourraient résulter de l’exercice du droit exclusif conféré par le brevet, par exemple faute
 d’exploitation.
 3) La déchéance du brevet ne pourra être prévue que pour le cas où la concession de
-licences obligatoires n’aurait pas suffi pour prévenir ces abus. Aucune action en déchéance ou en révocation d’un brevet ne pourra être introduite avant l’expiration de
-deux années à compter de la concession de la première licence obligatoire.
+licences obligatoires n’aurait pas suffi pour prévenir ces abus. Aucune action en
+déchéance ou en révocation d’un brevet ne pourra être introduite avant l’expiration
+de deux années à compter de la concession de la première licence obligatoire.
 4) Une licence obligatoire ne pourra pas être demandée pour cause de défaut ou
 d’insuffisance d’exploitation avant l’expiration d’un délai de quatre années à compter du dépôt de la demande de brevet, ou de trois années à compter de la délivrance
 du brevet, le délai qui expire le plus tard devant être appliqué; elle sera refusée si le
@@ -276,14 +284,14 @@ moyens de locomotion]
 
 Dans chacun des pays de l’Union ne seront pas considérés comme portant atteinte
 aux droits du breveté:
-1°
+1.
 
 l’emploi, à bord des navires des autres pays de l’Union, des moyens faisant
 l’objet de son brevet dans le corps du navire, dans les machines, agrès, apparaux et autres accessoires, lorsque ces navires pénétreront temporairement ou
 accidentellement dans les eaux du pays, sous réserve que ces moyens y
 soient employés exclusivement pour les besoins du navire;
 
-2°
+2.
 
 l’emploi des moyens faisant l’objet du brevet dans la construction ou le
 fonctionnement des engins de locomotion aérienne ou terrestre des autres
@@ -300,7 +308,7 @@ base du brevet de procédé, à l’égard des produits fabriqués dans le pays 
 
 6
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 0.232.04
 
@@ -326,7 +334,8 @@ Art. 6bis
 soit à la requête de l’intéressé, à refuser ou à invalider l’enregistrement et à interdire
 l’usage d’une marque de fabrique ou de commerce qui constitue la reproduction,
 l’imitation ou la traduction, susceptibles de créer une confusion, d’une marque que
-l’autorité compétente du pays de l’enregistrement ou de l’usage estimera y être notoirement connue comme étant déjà la marque d’une personne admise à bénéficier
+l’autorité compétente du pays de l’enregistrement ou de l’usage estimera y être
+notoirement connue comme étant déjà la marque d’une personne admise à bénéficier
 de la présente Convention et utilisée pour des produits identiques ou similaires. Il en
 sera de même lorsque la partie essentielle de la marque constitue la reproduction
 d’une telle marque notoirement connue ou une imitation susceptible de créer une
@@ -337,41 +346,39 @@ la faculté de prévoir un délai dans lequel l’interdiction d’usage devra �
 3) Il ne sera pas fixé de délai pour réclamer la radiation ou l’interdiction d’usage des
 marques enregistrées ou utilisées de mauvaise foi.
 Art. 6ter
-1) a)
 
 [Marques: interdictions quant aux emblèmes d’Etat, signes officiels
 de contrôle et emblèmes d’organisations intergouvernementales]
 
-Les pays de l’Union conviennent de refuser ou d’invalider l’enregistrement
-et d’interdire, par des mesures appropriées, l’utilisation, à défaut
-d’autorisation des pouvoirs compétents, soit comme marque de fabrique ou
-de commerce, soit comme élément de ces marques, des armoiries, drapeaux
-et autres emblèmes d’Etat des pays de l’Union, signes et poinçons officiels
-de contrôle et de garantie adoptés par eux, ainsi que toute imitation au point
-de vue héraldique.
+1) a)
 
+Les pays de l’Union conviennent de refuser ou d’invalider l’enregistrement
+et d’interdire, par des mesures appropriées, l’utilisation, à défaut d’autorisation des pouvoirs compétents, soit comme marque de fabrique ou de
+commerce, soit comme élément de ces marques, des armoiries, drapeaux et
+autres emblèmes d’Etat des pays de l’Union, signes et poinçons officiels de
+contrôle et de garantie adoptés par eux, ainsi que toute imitation au point de
+vue héraldique.
+
+b)
+
+Les dispositions figurant sous la let. a) ci-dessus s’appliquent également aux
+armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales dont un ou plusieurs pays de
 7
 
 0.232.04
 
 Propriété industrielle
 
-b)
-
-Les dispositions figurant sous la lettre a) ci-dessus s’appliquent également
-aux armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales dont un ou plusieurs pays
-de l’Union sont membres, à l’exception des armoiries, drapeaux et autres
+l’Union sont membres, à l’exception des armoiries, drapeaux et autres
 emblèmes, sigles ou dénominations qui ont déjà fait l’objet d’accords internationaux en vigueur destinés à assurer leur protection.
-
 c)
 
-Aucun pays de l’Union ne pourra être tenu d’appliquer des dispositions figurant sous la lettre b) ci-dessus au détriment des titulaires de droits acquis de
+Aucun pays de l’Union ne pourra être tenu d’appliquer des dispositions figurant sous la let. b) ci-dessus au détriment des titulaires de droits acquis de
 bonne foi avant l’entrée en vigueur, dans ce pays, de la présente Convention.
-Les pays de l’Union ne sont pas tenus d’appliquer lesdites dispositions lorsque l’utilisation ou l’enregistrement visé sous la lettre a) ci-dessus n’est pas
-de nature à suggérer, dans l’esprit du public, un lieu entre l’organisation en
-cause et les armoiries, drapeaux, emblèmes, sigles ou dénominations, ou si
-cette utilisation ou enregistrement n’est vraisemblablement pas de nature à
-abuser le public sur l’existence d’un lieu entre l’utilisateur et l’organisation.
+Les pays de l’Union ne sont pas tenus d’appliquer lesdites dispositions lorsque l’utilisation ou l’enregistrement visé sous la let. a) ci-dessus n’est pas de
+nature à suggérer, dans l’esprit du public, un lieu entre l’organisation en cause et les armoiries, drapeaux, emblèmes, sigles ou dénominations, ou si cette
+utilisation ou enregistrement n’est vraisemblablement pas de nature à abuser
+le public sur l’existence d’un lieu entre l’utilisateur et l’organisation.
 
 2) L’interdiction des signes et poinçons officiels de contrôle et de garantie
 s’appliquera seulement dans les cas où les marques qui les comprendront seront destinées à être utilisées sur des marchandises du même genre ou d’un genre similaire.
@@ -387,47 +394,48 @@ Toutefois, cette notification n’est pas obligatoire en ce qui concerne les dra
 
 b)
 
-Les dispositions figurant sous la lettre b) de l’alinéa 1) du présent article ne
-sont applicables qu’aux armoiries, drapeaux et autres emblèmes, sigles ou
-dénominations des organisations internationales intergouvernementales que
-celles-ci communiqués aux pays de l’Union par l’intermédiaire du Bureau
+Les dispositions figurant sous la let. b) de l’al. 1) du présent article ne sont
+applicables qu’aux armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales que celles-ci communiqués aux pays de l’Union par l’intermédiaire du Bureau
 international.
 
 4) Tout pays de l’Union pourra, dans un délai de douze mois à partir de la réception
 de la notification, transmettre, par l’intermédiaire du Bureau international, au pays
 ou à l’organisation internationale intergouvernementale intéressés, ses objections
 éventuelles.
-5) Pour les drapeaux de l’Etat, les mesures prévues à l’alinéa 1) ci-dessus
-s’appliqueront seulement aux marques enregistrées après le 6 novembre 1925. 6)
-Pour les emblèmes d’Etat autres que les drapeaux, pour les signes et poinçons officiels des pays de l’Union et pour les armoiries, drapeaux et autres emblèmes, sigles
-ou dénominations des organisations internationales intergouvernementales, ces dispositions ne seront applicables qu’aux marques enregistrées plus de deux mois après
-réception de la notification prévue à l’alinéa 3) ci-dessus.
+5) Pour les drapeaux de l’Etat, les mesures prévues à l’al. 1) ci-dessus s’appliqueront seulement aux marques enregistrées après le 6 novembre 1925.
+6) Pour les emblèmes d’Etat autres que les drapeaux, pour les signes et poinçons
+officiels des pays de l’Union et pour les armoiries, drapeaux et autres emblèmes,
+sigles ou dénominations des organisations internationales intergouvernementales,
+ces dispositions ne seront applicables qu’aux marques enregistrées plus de deux
+mois après réception de la notification prévue à l’al. 3) ci-dessus.
+7) En cas de mauvaise foi, les pays auront la faculté de faire radier même les marques enregistrées avant le 6 novembre 1925 et comportant des emblèmes d’Etat,
+signes et poinçons.
 
 8
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 0.232.04
 
-7) En cas de mauvaise foi, les pays auront la faculté de faire radier même les marques enregistrées avant le 6 novembre 1925 et comportant des emblèmes d’Etat, signes et poinçons.
 8) Les nationaux de chaque pays qui seraient autorisés à faire usage des emblèmes
 d’Etat, signes et poinçons de leur pays, pourront les utiliser, même s’il y avait similitude avec ceux d’un autre pays.
 9) Les pays de l’Union s’engagent à interdire l’usage non autorisé, dans le commerce, des armoiries d’Etat des autres pays de l’Union, lorsque cet usage sera de
 nature à induire en erreur sur l’origine des produits.
 10) Les dispositions qui précèdent ne font pas obstacle à l’exercice, par les pays, de
-la faculté de refuser ou d’invalider, par application du chiffre 3 de la lettre B de
-l’article 6quinquies, les marques contenant, sans autorisation, des armoiries, drapeaux
-et autres emblèmes d’Etat, ou des signes et poinçons officiels adoptés par un pays de
-l’Union, ainsi que des signes distinctifs des organisations internationales intergouvernementales mentionnés à l’alinéa 1) ci-dessus.
+la faculté de refuser ou d’invalider, par application du ch. 3 de la let. B de
+l’art. 6quinquies, les marques contenant, sans autorisation, des armoiries, drapeaux et
+autres emblèmes d’Etat, ou des signes et poinçons officiels adoptés par un pays de
+l’Union, ainsi que des signes distinctifs des organisations internationales intergouvernementales mentionnés à l’al. 1) ci-dessus.
 Art. 6quater
 
 [Marques: transfert de la marque]
 
 1) Lorsque, conformément à la législation d’un pays de l’Union, la cession d’une
 marque n’est valable que si elle a lieu en même temps que le transfert de l’entreprise
-ou du fonds de commerce auquel la marque appartient, il suffira, pour que cette validité soit admise, que la partie de l’entreprise ou du fonds de commerce située dans
-ce pays soit transmise au cessionnaire avec le droit exclusif d’y fabriquer ou d’y
-vendre les produits portant la marque cédée.
+ou du fonds de commerce auquel la marque appartient, il suffira, pour que cette
+validité soit admise, que la partie de l’entreprise ou du fonds de commerce située
+dans ce pays soit transmise au cessionnaire avec le droit exclusif d’y fabriquer ou
+d’y vendre les produits portant la marque cédée.
 2) Cette disposition n’impose pas aux pays de l’Union l’obligation de considérer
 comme valable le transfert de toute marque dont l’usage par le cessionnaire serait, en
 fait, de nature à induire le public en erreur, notamment en ce qui concerne la provenance, la nature ou les qualités substantielles des produits auxquels la marque est
@@ -437,10 +445,17 @@ l’Union dans les autres pays de l’Union (clause «telle quelle»)]
 A. – 1) Toute marque de fabrique ou de commerce régulièrement enregistrée dans le
 pays d’origine sera admise au dépôt et protégée telle quelle dans les autres pays de
 l’Union, sous les réserves indiquées au présent article. Ces pays pourront, avant de
-procéder à l’enregistrement définitif, exiger la production d’un certificat
-d’enregistrement au pays d’origine, délivré par l’autorité compétente. Aucune législation ne sera requise pour ce certificat.
-2) Sera considéré comme pays d’origine le pays de l’Union où le déposant a un établissement industriel ou commercial effectif et sérieux, et, s’il n’a pas un tel établissement dans l’Union, le pays de l’Union où il a son domicile, et, s’il n’a pas de domicile dans l’Union, le pays de sa nationalité, au cas où il est ressortissant d’un pays
-de l’Union.
+procéder à l’enregistrement définitif, exiger la production d’un certificat d’enregistrement au pays d’origine, délivré par l’autorité compétente. Aucune législation
+ne sera requise pour ce certificat.
+2) Sera considéré comme pays d’origine le pays de l’Union où le déposant a un établissement industriel ou commercial effectif et sérieux, et, s’il n’a pas un tel établissement dans l’Union, le pays de l’Union où il a son domicile, et, s’il n’a pas de
+domicile dans l’Union, le pays de sa nationalité, au cas où il est ressortissant d’un
+pays de l’Union.
+B. – Les marques de fabrique ou de commerce, visées par le présent article, ne
+pourront être refusées à l’enregistrement ou invalidées que dans les cas suivants:
+1.
+
+lorsqu’elles sont de nature à porter atteinte à des droits acquis par des tiers
+dans le pays où la protection est réclamée;
 
 9
 
@@ -448,14 +463,7 @@ de l’Union.
 
 Propriété industrielle
 
-B. – Les marques de fabrique ou de commerce, visées par le présent article, ne
-pourront être refusées à l’enregistrement ou invalidées que dans les cas suivants:
-1°
-
-lorsqu’elles sont de nature à porter atteinte à des droits acquis par des tiers
-dans le pays où la protection est réclamée;
-
-2°
+2.
 
 lorsqu’elles sont dépourvues de tout caractère distinctif, ou bien composées
 exclusivement de signes ou d’indication pouvant servir, dans le commerce,
@@ -464,14 +472,14 @@ d’origine des produits ou l’époque de production, ou devenus usuels dans le
 langage courant ou les habitudes loyales et constantes du commerce du pays
 où la protection est réclamée;
 
-3°
+3.
 
 lorsqu’elles sont contraires à la morale ou à l’ordre public et notamment de
 nature à tromper le public. Il est entendu qu’une marque ne pourra être considérée comme contraire à l’ordre public pour la seule raison qu’elle n’est
 pas conforme à quelque disposition de la législation sur les marques, sauf le
 cas où cette disposition elle-même concerne l’ordre public.
 
-Est toutefois réservée l’application de l’article 10bis.
+Est toutefois réservée l’application de l’art. 10bis.
 C. – 1) Pour apprécier si la marque est susceptible de protection, on devra tenir
 compte de toutes les circonstances de fait, notamment de la durée de l’usage de la
 marque 2) Ne pourront être refusées dans les autres pays de l’Union les marques de
@@ -484,8 +492,8 @@ E. – Toutefois, en aucun cas, le renouvellement de l’enregistrement d’une 
 dans le pays d’origine n’entraînera l’obligation de renouveler l’enregistrement dans
 les autres pays de l’Union où la marque aura été enregistrée.
 F. – Le bénéfice de la priorité reste acquis aux dépôts de marques effectués dans le
-délai de l’article 4, même lorsque l’enregistrement dans le pays d’origine
-n’intervient qu’après l’expiration de ce délai.
+délai de l’art. 4, même lorsque l’enregistrement dans le pays d’origine n’intervient
+qu’après l’expiration de ce délai.
 Art. 6sexies
 
 [Marques: marques de service]
@@ -501,25 +509,25 @@ du titulaire sans l’autorisation de celui-ci]
 pays de l’Union demande, sans l’autorisation de ce titulaire, l’enregistrement de
 cette marque en son propre nom, dans un ou plusieurs de ces pays, le titulaire aura le
 droit de s’opposer à l’enregistrement demandé ou de réclamer la radiation ou, si la
-
+loi du pays le permet, le transfert à son profit dudit enregistrement, à moins que cet
+agent ou représentant ne justifie de ses agissements.
+2) Le titulaire de la marque aura, sous les réserves de l’al. 1) ci-dessus, le droit de
+s’opposer à l’utilisation de sa marque par son agent ou représentant, s’il n’a pas
+autorisé cette utilisation.
 10
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 0.232.04
 
-loi du pays le permet, le transfert à son profit dudit enregistrement, à moins que cet
-agent ou représentant ne justifie de ses agissements.
-2) Le titulaire de la marque aura, sous les réserves de l’alinéa 1) ci-dessus, le droit
-de s’opposer à l’utilisation de sa marque par son agent ou représentant, s’il n’a pas
-autorisé cette utilisation.
 3) Les législations nationales ont la faculté de prévoir un délai équitable dans lequel
 le titulaire d’une marque devra faire valoir les droits prévus au présent article.
 Art. 7
 
 [Marques: nature du produit portant la marque]
 
-La nature du produit sur lequel la marque de fabrique ou de commerce doit être apposée ne peut, dans aucun cas, faire obstacle à l’enregistrement de la marque.
+La nature du produit sur lequel la marque de fabrique ou de commerce doit être
+apposée ne peut, dans aucun cas, faire obstacle à l’enregistrement de la marque.
 Art. 7bis
 
 [Marques: marques collectives]
@@ -551,6 +559,8 @@ nom commercial, sera saisi à l’importation dans ceux des pays de l’Union da
 lieu, ou dans les pays où aura été importé le produit.
 3) La saisie aura lieu à la requête soit du Ministère public, soit de toute autre autorité compétente, soit d’une partie intéressée, personne physique ou morale, conformément à la législation intérieure de chaque pays.
 4) Les autorités ne seront pas tenues d’effectuer la saisie en cas de transit.
+5) Si la législation d’un pays n’admet pas ’la saisie à l’importation, la saisie sera
+remplacée par la prohibition d’importation ou la saisie à l’intérieur.
 
 11
 
@@ -558,18 +568,18 @@ lieu, ou dans les pays où aura été importé le produit.
 
 Propriété industrielle
 
-5) Si la législation d’un pays n’admet pas ’la saisie à l’importation, la saisie sera
-remplacée par la prohibition d’importation ou la saisie à l’intérieur.
 6) Si la législation d’un pays n’admet ni la saisie à l’importation, ni la prohibition
-d’importation, ni la saisie à l’intérieur, et en attendant que cette législation soit modifiée en conséquence, ces mesures seront remplacées par les actions et moyens que
-la loi de ce pays assurerait en pareil cas aux nationaux.
+d’importation, ni la saisie à l’intérieur, et en attendant que cette législation soit
+modifiée en conséquence, ces mesures seront remplacées par les actions et moyens
+que la loi de ce pays assurerait en pareil cas aux nationaux.
 Art. 10
 
 [Indications fausses: saisie à l’importation, etc., des produits portant
 des indications fausses concernant la provenance des produits ou
 l’identité du producteur, etc.]
 
-1) Les dispositions de l’article précédent seront applicables en cas d’utilisation directe ou indirecte d’une indication fausse concernant la provenance du produit ou
+1) Les dispositions de l’article précédent seront applicables en cas d’utilisation
+directe ou indirecte d’une indication fausse concernant la provenance du produit ou
 l’identité du producteur, fabricant ou commerçant.
 2) Sera en tout cas reconnu comme partie intéressée, que ce soit une personne physique ou morale, tout producteur, fabricant ou commerçant engagé dans la production, la fabrication ou le commerce de ce produit et établi soit dans la localité faussement indiquée comme lieu de provenance, soit dans la région où cette localité est
 située, soit dans le pays faussement indiqué, soit dans le pays où la fausse indication
@@ -582,18 +592,18 @@ Art. 10bis
 2) Constitue un acte de concurrence déloyale tout acte de concurrence contraire aux
 usages honnêtes en matière industrielle ou commerciale.
 3) Notamment devront être interdits:
-1°
+1.
 
 tous faits quelconques de nature à créer une confusion par n’importe quel
 moyen avec l’établissement, les produits ou l’activité industrielle ou commerciale d’un concurrent;
 
-2°
+2.
 
 les allégations fausses, dans l’exercice du commerce, de nature à discréditer
 l’établissement, les produits ou l’activité industrielle ou commerciale d’un
 concurrent;
 
-3°
+3.
 
 les indications ou allégations dont l’usage, dans l’exercice du commerce, est
 susceptible d’induire le public en erreur sur la nature, le mode de fabrication,
@@ -605,20 +615,20 @@ Art. 10ter
 déloyale: recours légaux; droit d’agir en justice]
 
 1) Les pays de l’Union s’engagent à assurer aux ressortissants des autres pays de
-l’Union des recours légaux appropriés pour réprimer efficacement tous les actes visés aux articles 9, 10 et 10bis.
-
-12
-
-Convention d’Union de Paris revisée à Stockholm
-
-0.232.04
-
+l’Union des recours légaux appropriés pour réprimer efficacement tous les actes
+visés aux art. 9, 10 et 10bis.
 2) Ils s’engagent en outre, à prévoir des mesures pour permettre aux syndicats et
 associations représentant les industriels, producteurs ou commerçants intéressés et
 dont l’existence n’est pas contraire aux lois de leur pays, d’agir en justice ou auprès
-des autorités administratives, en vue de la répression des actes prévus par les articles
-9, 10 et 10bis, dans la mesure où la loi du pays dans lequel la protection est réclamée
-le permet aux syndicats et associations de ce pays.
+12
+
+Convention de Paris revisée à Stockholm
+
+0.232.04
+
+des autorités administratives, en vue de la répression des actes prévus par les art. 9,
+10 et 10bis, dans la mesure où la loi du pays dans lequel la protection est réclamée le
+permet aux syndicats et associations de ce pays.
 Art. 11
 
 [Inventions, modèles d’utilité, dessins et modèles industriels,
@@ -630,9 +640,9 @@ protection temporaire aux inventions brevetables, aux modèles d’utilité, aux
 ou modèles industriels ainsi qu’aux marques de fabrique ou de commerce pour les
 produits qui figureront aux expositions internationales officielles ou officiellement
 reconnues organisées sur le territoire de l’un d’eux.
-2) Cette protection temporaire ne prolongera pas les délais de l’article 4. Si, plus
-tard, le droit de priorité est invoqué, l’Administration de chaque pays pourra faire
-partir le délai de la date de l’introduction du produit dans l’exposition.
+2) Cette protection temporaire ne prolongera pas les délais de l’art. 4. Si, plus tard,
+le droit de priorité est invoqué, l’Administration de chaque pays pourra faire partir le
+délai de la date de l’introduction du produit dans l’exposition.
 3) Chaque pays pourra exiger, comme preuve de l’identité de l’objet exposé et de la
 date d’introduction, les pièces justificatives qu’il jugera nécessaires.
 Art. 123
@@ -659,8 +669,8 @@ Art. 13
 
 1) a)
 
-L’Union a une Assemblée composée des pays de l’Union liés par les articles
-13 à 17.
+L’Union a une Assemblée composée des pays de l’Union liés par les art. 13
+à 17.
 
 b)
 
@@ -689,10 +699,11 @@ Propriété industrielle
 
 L’Assemblée:
 i) traite de toutes les questions concernant le maintien et le développement de l’Union et l’application de la présente Convention;
-ii) donne au Bureau international de la Propriété intellectuelle (ci-après dénommé «le Bureau international») visé dans la Convention instituant
+ii) donne au Bureau international de la Propriété intellectuelle (ci-après
+dénommé «le Bureau international») visé dans la Convention instituant
 l’Organisation Mondiale de la Propriété Intellectuelle4 (ci-après dénommée «l’Organisation») des directives concernant la préparation des
 conférences de revision, compte étant dûment tenu des observations des
-pays de l’Union qui ne sont pas liés par les articles 13 à 17;
+pays de l’Union qui ne sont pas liés par les art. 13 à 17;
 iii) examine et approuve les rapports et les activités du Directeur général de
 l’Organisation relatifs à l’Union et lui donne toutes directives utiles
 concernant les questions de la compétence de l’Union;
@@ -705,9 +716,8 @@ vii) adopte le règlement financier de l’Union;
 viii) crée les comités d’experts et groupes de travail qu’elle juge utiles à la
 réalisation des objectifs de l’Union;
 ix) décide quels sont les pays non membres de l’Union et quelles sont les
-organisations intergouvernementales et internationales non gouvernementales qui peuvent être admis à ses réunions en qualité
-d’observateurs;
-x) adopte les modifications des articles 13 à 17;
+organisations intergouvernementales et internationales non gouvernementales qui peuvent être admis à ses réunions en qualité d’observateurs;
+x) adopte les modifications des art. 13 à 17;
 xi) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union;
 xii) s’acquitte de toutes autres tâches qu’implique la présente Convention;
@@ -728,8 +738,8 @@ b)
 
 Des pays de l’Union groupés en vertu d’un arrangement particulier au sein
 d’un office commun ayant pour chacun d’eux le caractère de service national
-spécial de la propriété industrielle visé à l’article 12 peuvent être, au cours
-des discussions, représentés dans leur ensemble par l’un d’eux.
+spécial de la propriété industrielle visé à l’art. 12 peuvent être, au cours des
+discussions, représentés dans leur ensemble par l’un d’eux.
 
 4
 5
@@ -739,7 +749,7 @@ des discussions, représentés dans leur ensemble par l’un d’eux.
 RS 0.230
 Nouvelle teneur, en vigueur depuis le 3 juin 1984 (RO 1984 824).
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 4) a)
 
@@ -760,11 +770,12 @@ toutefois, les décisions de l’Assemblée, à l’exception de celles qui conc
 compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
-pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
+pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste
+acquise.
 
 d)
 
-Sous réserve de dispositions de l’article 17.2), les décisions de l’Assemblée
+Sous réserve de dispositions de l’art. 17.2), les décisions de l’Assemblée
 sont prises à la majorité des deux tiers de votes exprimés.
 
 e)
@@ -773,24 +784,24 @@ L’abstention n’est pas considérée comme un vote.
 
 5) a)
 
-Sous réserve du sous-alinéa b), un délégué ne peut voter qu’au nom d’un seul pays.
+Sous réserve du sous-alinéa b), un délégué ne peut voter qu’au nom d’un
+seul pays.
 
 b)
 
-Les pays de l’Union visés à l’alinéa 3)b) s’efforcent, en règle générale, de se
-faire représenter aux sessions de l’Assemblée par leurs propres délégations.
+Les pays de l’Union visés à l’al. 3)b) s’efforcent, en règle générale, de se faire représenter aux sessions de l’Assemblée par leurs propres délégations.
 Toutefois, si, pour des raisons exceptionnelles, l’un desdits pays ne peut se
 faire représenter par sa propre délégation, il peut donner à la délégation d’un
 autre de ces pays le pouvoir de voter en son nom, étant entendu qu’une délégation ne peut voter par procuration que pour un seul pays. Tout pouvoir à
-cet effet doit faire l’objet d’un acte signé par le chef de l’Etat ou par le ministre compétent.
+cet effet doit faire l’objet d’un acte signé par le chef de l’Etat ou par le
+ministre compétent.
 
 6) Les pays de l’Union qui ne sont pas membres de l’Assemblée sont admis à ses
 réunions en qualité d’observateurs.
 7) a)
 
 L’Assemblée se réunit une fois tous les deux ans6 en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la
-même période et au même lieu que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -817,14 +828,13 @@ Propriété industrielle
 2) a)
 
 Le Comité exécutif est composé des pays élus par l’Assemblée parmi les
-pays membres de celle-ci. En outre, le pays sur le territoire duquel
-l’Organisation a son siège dispose, ex officio, d’un siège au Comité, sous réserve des dispositions de l’article 16.7)b).
+pays membres de celle-ci. En outre, le pays sur le territoire duquel l’Organisation a son siège dispose, ex officio, d’un siège au Comité, sous réserve des
+dispositions de l’art. 16.7)b).
 
 b)
 
 Le Gouvernement de chaque pays membre du Comité exécutif est représenté
-par un délégué, qui peut être assisté de suppléants, de conseillers et
-d’experts.
+par un délégué, qui peut être assisté de suppléants, de conseillers et d’experts.
 
 c)
 
@@ -856,14 +866,14 @@ L’Assemblée réglemente les modalités de l’élection et de la réélection
 
 Le Comité exécutif:
 i) prépare le projet d’ordre du jour de l’Assemblée;
-ii) soumet à l’Assemblée des propositions relatives aux projets de programme et de budget biennal7 de l’Union préparés par le Directeur général;
+ii) soumet à l’Assemblée des propositions relatives aux projets de programme et de budget biennal7 de l’Union préparés par le Directeur
+général;
 iii) …8
 iv) soumet à l’Assemblée, avec les commentaires appropriés, les rapports
 périodiques du Directeur général et les rapports annuels de vérification
 des comptes;
 v) prend toutes mesures utiles en vue de l’exécution du programme de
-l’Union par le Directeur général, conformément aux décisions de
-l’Assemblée et en tenant compte des circonstances survenant entre deux
+l’Union par le Directeur général, conformément aux décisions de l’Assemblée et en tenant compte des circonstances survenant entre deux
 sessions ordinaires de ladite Assemblée;
 
 7
@@ -874,7 +884,7 @@ sessions ordinaires de ladite Assemblée;
 Nouvelle teneur, en vigueur depuis le 3 juin 1984 (RO 1984 824).
 Abrogé (RO 1984 824).
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 0.232.04
 
@@ -942,8 +952,9 @@ l’Union et la représente.
 
 2) Le Bureau international rassemble et publie les informations concernant la protection de la propriété industrielle. Chaque pays de l’Union communique aussitôt
 que possible au Bureau international le texte de toute nouvelle loi ainsi que tous
-textes officiels concernant la protection de la propriété industrielle. Il fournit, en outre, au Bureau international toutes publications de ses services compétents en matière de propriété industrielle qui touchent directement la protection de la propriété
-industrielle et sont jugées par le Bureau international comme présentant un intérêt
+textes officiels concernant la protection de la propriété industrielle. Il fournit, en
+outre, au Bureau international toutes publications de ses services compétents en
+matière de propriété industrielle qui touchent directement la protection de la propriété industrielle et sont jugées par le Bureau international comme présentant un intérêt
 pour ses activités.
 3) Le Bureau international publie un périodique mensuel.
 9
@@ -965,7 +976,7 @@ tout autre comité d’experts ou groupe de travail. Le Directeur général ou u
 du personnel désigné par lui est d’office secrétaire de ces organes.
 7) a)
 
-Le Bureau international, selon les directives de l’Assemblée et en coopération avec le Comité exécutif, prépare les conférences de revision des dispositions de la Convention autres que les articles 13 à 17.
+Le Bureau international, selon les directives de l’Assemblée et en coopération avec le Comité exécutif, prépare les conférences de revision des dispositions de la Convention autres que les art. 13 à 17.
 
 b)
 
@@ -1007,7 +1018,7 @@ v) les loyers, intérêts et autres revenus divers.
 
 18
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 4) a)
 
@@ -1016,18 +1027,27 @@ Convention d’Union de Paris revisée à Stockholm
 Pour déterminer sa part contributive dans le budget, chaque pays de l’Union
 est rangé dans une classe et paie ses contributions annuelles sur la base d’un
 nombre d’unités fixé comme suit:
-Classe I .......................................................................................... 25
-Classe II ......................................................................................... 20
-Classe III ........................................................................................ 15
-Classe IV ....................................................................................... 10
-Classe V ......................................................................................... 5
-Classe VI ....................................................................................... 3
-Classe VII ...................................................................................... 1
+Classe I
+Classe II
+Classe III
+Classe IV
+Classe V
+Classe VI
+Classe VII
+
+25
+20
+15
+10
+5
+3
+1
 
 b)
 
 A moins qu’il ne l’ait fait précédemment, chaque pays indique, au moment
-du dépôt de son instrument de ratification ou d’adhésion, la classe dans laquelle il désire être rangé. Il peut changer de classe. S’il choisit une classe
+du dépôt de son instrument de ratification ou d’adhésion, la classe dans
+laquelle il désire être rangé. Il peut changer de classe. S’il choisit une classe
 inférieure, le pays doit en faire part à l’Assemblée lors d’une de ses sessions
 ordinaires. Un tel changement prend effet au début de l’année civile suivant
 ladite session.
@@ -1057,7 +1077,8 @@ f)
 
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
-5) Le montant des taxes et sommes dues pour des services rendus par le Bureau international au titre de l’Union est fixé par le Directeur général, qui en fait rapport à
+5) Le montant des taxes et sommes dues pour des services rendus par le Bureau
+international au titre de l’Union est fixé par le Directeur général, qui en fait rapport à
 l’Assemblée et au Comité exécutif.
 6) a)
 
@@ -1087,7 +1108,8 @@ de l’Organisation.
 7) a)
 
 L’Accord de siège conclu avec le pays sur le territoire duquel l’Organisation
-a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays
+accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
 entre le pays en cause et l’organisation. Aussi longtemps qu’il est tenu
 d’accorder des avances, ce pays dispose ex officio d’un siège au Comité
 exécutif. b) Le pays visé au sous-alinéa a) et l’Organisation ont chacun le
@@ -1097,17 +1119,17 @@ cours de laquelle elle a été notifiée.
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
 Art. 17
 
-[Modification des articles 13 à 17]
+[Modification des art. 13 à 17]
 
-1) Des propositions de modifications des articles 13, 14, 15, 16 et du présent article
+1) Des propositions de modifications des art. 13, 14, 15, 16 et du présent article
 peuvent être présentées par tout pays membre de l’Assemblée, par le Comité exécutif ou par le Directeur général. Ces propositions sont communiquées par ce dernier
 aux pays membres de l’Assemblée six mois au moins avant d’être soumises à
 l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’alinéa 1) est adoptée par l’Assemblée.
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
 de l’article 13 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation, effectuée
+3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
+réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
 quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
 été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
@@ -1116,18 +1138,17 @@ en deviennent membres à une date ultérieure; toutefois, toute modification qui
 ont notifié leur acceptation de ladite modification.
 Art. 18
 
-[Revision des articles 1 à 12 et 18 à 30]
+[Revision des art. 1 à 12 et 18 à 30]
 
 1) La présente Convention sera soumise à des revisions en vue d’y introduire les
 améliorations de nature à perfectionner le système de l’Union.
 2) A cet effet, des conférences auront lieu, successivement, dans l’un des pays de
 l’Union, entre les délégués desdits pays.
-3) Les modifications des articles 13 à 17 sont régies par les dispositions de l’article
-17.
+3) Les modifications des art. 13 à 17 sont régies par les dispositions de l’art. 17.
 
 20
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 Art. 19
 
@@ -1148,8 +1169,8 @@ sont déposés auprès du Directeur général.
 
 b) Chacun des pays de l’Union peut déclarer, dans son instrument de ratification
 ou d’adhésion, que sa ratification ou son adhésion n’est pas applicable:
-i) aux articles 1 à 12 ou
-ii) aux articles 13 à 17.
+i) aux art. 1 à 12 ou
+ii) aux art. 13 à 17.
 c)
 
 Chacun des pays de l’Union qui, conformément au sous-alinéa b), a exclu
@@ -1160,31 +1181,34 @@ d’articles. Une telle déclaration est déposée auprès du Directeur généra
 
 2) a)
 
-Les articles 1 à 12 entrent en vigueur, a l’égard des dix premiers pays de
-l’Union qui ont déposé des instruments de ratification ou d’adhésion sans
-faire une déclaration comme le permet l’alinéa 1)b)i) trois mois après le dépôt du dixième de ces instruments de ratification ou d’adhésion.
+Les art. 1 à 12 entrent en vigueur, a l’égard des dix premiers pays de l’Union
+qui ont déposé des instruments de ratification ou d’adhésion sans faire une
+déclaration comme le permet l’al. 1)b)i) trois mois après le dépôt du dixième
+de ces instruments de ratification ou d’adhésion.
 
 b)
 
-Les articles 13 à 17 entrent en vigueur, à l’égard des dix premiers pays de
+Les art. 13 à 17 entrent en vigueur, à l’égard des dix premiers pays de
 l’Union qui ont déposé des instruments de ratification ou d’adhésion sans
-faire une déclaration comme le permet l’alinéa 1)b)ii), trois mois après le
-dépôt du dixième de ces instruments de ratification ou d’adhésion.
+faire une déclaration comme le permet l’al. 1)b)ii), trois mois après le dépôt
+du dixième de ces instruments de ratification ou d’adhésion.
 
 c)
 
 Sous réserve de l’entrée en vigueur initiale, conformément aux dispositions
 des sous-alinéas a) et b), de chacun des deux groupes d’articles visés à
-l’alinéa 1)b)i) et ii), et sous réserve des dispositions de l’alinéa 1)b), les articles 1 à 17 entrent en vigueur à l’égard de tout pays de l’Union, autres que
-ceux visés aux sous-alinéas a) et b), qui dépose un instrument de ratification
-ou d’adhésion, ainsi qu’à l’égard de tout pays de l’Union qui dépose une déclaration en application de l’alinéa 1)c), trois mois après la date de la notification, par le Directeur général, d’un tel dépôt, à moins qu’une date postérieure n’ait été indiquée dans l’instrument ou la déclaration déposées. Dans
-ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date
-ainsi indiquée.
+l’al. 1)b)i) et ii), et sous réserve des dispositions de l’al. 1)b), les art. 1 à 17
+entrent en vigueur à l’égard de tout pays de l’Union, autres que ceux visés
+aux sous-alinéas a) et b), qui dépose un instrument de ratification ou
+d’adhésion, ainsi qu’à l’égard de tout pays de l’Union qui dépose une déclaration en application de l’al. 1)c), trois mois après la date de la notification,
+par le Directeur général, d’un tel dépôt, à moins qu’une date postérieure n’ait
+été indiquée dans l’instrument ou la déclaration déposées. Dans ce dernier
+cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 
 3) A l’égard de chaque pays de l’Union qui dépose un instrument de ratification ou
-d’adhésion, les articles 18 à 30 entrent en vigueur à la première date à laquelle l’un
-quelconque des groupes d’articles visés à l’alinéa 1)b) entre en vigueur à l’égard de
-ce pays conformément à l’alinéa 2)a), b), ou c).
+d’adhésion, les art. 18 à 30 entrent en vigueur à la première date à laquelle l’un
+quelconque des groupes d’articles visés à l’al. 1)b) entre en vigueur à l’égard de ce
+pays conformément à l’al. 2)a), b), ou c).
 
 21
 
@@ -1202,16 +1226,16 @@ général.
 
 A l’égard de tout pays étranger à l’Union qui a déposé son instrument
 d’adhésion un mois ou plus avant la date d’entrée en vigueur des dispositions du présent Acte, celui-ci entre en vigueur à la date à laquelle les dispositions sont entrées en vigueur pour la première fois en application de
-l’article 20.2)a) ou b), à moins qu’une date postérieure n’ait été indiquée
-dans l’instrument d’adhésion; toutefois:
-i) si les articles 1 à 12 ne sont pas entrés en vigueur à cette date, un tel
-pays sera lié, durant la période intérimaire avant l’entrée en vigueur de
-ces dispositions, et en remplacement de celles-ci, par les articles 1 à 12
-de l’Acte de Lisbonne10,
-ii) si les articles 13 à 17 ne sont pas entrée en vigueur à cette date, un tel
-pays sera lié, durant la période intérimaire avant l’entrée en vigueur de
-ces dispositions, et en remplacement de celles-ci, par les articles 13 et
-14, 3), 4) et 5) de l’Acte de Lisbonne.
+l’art. 20.2)a) ou b), à moins qu’une date postérieure n’ait été indiquée dans
+l’instrument d’adhésion; toutefois:
+i) si les art. 1 à 12 ne sont pas entrés en vigueur à cette date, un tel pays
+sera lié, durant la période intérimaire avant l’entrée en vigueur de ces
+dispositions, et en remplacement de celles-ci, par les art. 1 à 12 de
+l’Acte de Lisbonne10,
+ii) si les art. 13 à 17 ne sont pas entrée en vigueur à cette date, un tel pays
+sera lié, durant la période intérimaire avant l’entrée en vigueur de ces
+dispositions, et en remplacement de celles-ci, par les art. 13 et 14, 3), 4)
+et 5) de l’Acte de Lisbonne.
 
 Si les pays indiquent une date postérieure dans son instrument d’adhésion, le présent
 Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
@@ -1222,16 +1246,20 @@ d’adhésion à une date postérieure à l’entrée en vigueur d’un seul gro
 d’articles du présent Acte ou à une date qui la précède de moins d’un mois,
 le présent Acte entre en vigueur, sous réserve de ce qui est prévu au sousalinéa a), trois mois après la date à laquelle son adhésion a été notifiée par le
 Directeur général, à moins qu’une date postérieure n 1 ait été indiquée dans
-l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
+l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en
+vigueur à l’égard de ce pays à la date ainsi indiquée.
 
 3) A l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion
 après la date d’entrée en vigueur du présent Acte dans sa totalité, ou moins d’un
-mois avant cette date, le présent Acte entre en vigueur trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
+mois avant cette date, le présent Acte entre en vigueur trois mois après la date à
+laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date
+postérieure n’ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le
+présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 Art. 22
 
 [Effet de la ratification ou de l’adhésion]
 
-Sous réserve des exceptions possibles prévues aux articles 20.1) b) et 28.2), la ratification ou l’adhésion emporte de plein droit accession à toutes les clauses et admission à tous les avantages stipulés par le présent Acte.
+Sous réserve des exceptions possibles prévues aux art. 20.1) b) et 28.2), la ratification ou l’adhésion emporte de plein droit accession à toutes les clauses et admission à tous les avantages stipulés par le présent Acte.
 
 10
 
@@ -1239,7 +1267,7 @@ Sous réserve des exceptions possibles prévues aux articles 20.1) b) et 28.2), 
 
 RS 0.232.03
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 Art. 23
 
@@ -1261,15 +1289,15 @@ tout moment, notifier au Directeur général que la présente Convention cesse d
 applicable à tout ou partie de ces territoires.
 3) a)
 
-Toute déclaration faite en vertu de l’alinéa 1) prend effet à la même date que
-la ratification ou l’adhésion dans l’instrument de laquelle elle a été incluse,
-et toute notification effectuée en vertu de cet alinéa prend effet trois mois
-après sa notification par le Directeur général.
+Toute déclaration faite en vertu de l’al. 1) prend effet à la même date que la
+ratification ou l’adhésion dans l’instrument de laquelle elle a été incluse, et
+toute notification effectuée en vertu de cet alinéa prend effet trois mois après
+sa notification par le Directeur général.
 
 b)
 
-Toute notification effectuée en vertu de l’alinéa 2) prend effet douze mois
-après sa réception par le Directeur général.
+Toute notification effectuée en vertu de l’al. 2) prend effet douze mois après
+sa réception par le Directeur général.
 
 Art. 25
 
@@ -1311,41 +1339,42 @@ Actes de revision subséquents12.
 
 A l’égard des pays auxquels le présent Acte n’est pas applicable, ou n’est
 pas applicable dans sa totalité, mais auxquels l’Acte de Lisbonne du 31 octobre 195813 est applicable, ce dernier reste en vigueur dans sa totalité ou
-dans la mesure où le présent Acte ne le remplace pas en vertu de l’alinéa 1).
+dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
 
 b)
 
-De même, à l’égard des pays auxquels ni le présent Acte, ni les parties de celui-ci, ni l’Acte de Lisbonne ne sont applicables, l’Acte de Londres du 2 juin
-193414 reste en vigueur dans sa totalité, ou dans la mesure où le présent Acte
-ne le remplace pas en vertu de l’alinéa 1).
+De même, à l’égard des pays auxquels ni le présent Acte, ni les parties de
+celui-ci, ni l’Acte de Lisbonne ne sont applicables, l’Acte de Londres du
+2 juin 193414 reste en vigueur dans sa totalité, ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
 
 c)
 
-De même, à l’égard des pays auxquels ni le présent Acte, ni les parties de celui-ci, ni l’Acte de Lisbonne, ni l’Acte de Londres ne sont applicables,
+De même, à l’égard des pays auxquels ni le présent Acte, ni les parties de
+celui-ci, ni l’Acte de Lisbonne, ni l’Acte de Londres ne sont applicables,
 l’Acte de La Haye du 6 novembre 192515 reste en vigueur dans sa totalité,
-ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’alinéa
-1).
+ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
 
 3) Les pays étrangers à l’Union qui deviennent parties au présent Acte l’appliquent
 à l’égard de tout pays de l’Union qui n’est pas partie à cet Acte ou qui, bien qu’y
-étant partie, a fait la déclaration prévue à l’article 20.1)b)i).
+étant partie, a fait la déclaration prévue à l’art. 20.1)b)i).
 Lesdits pays admettent que le pays de l’Union considéré applique dans ses relations
 avec eux les dispositions de l’Acte le plus récent auquel il est partie.
 Art. 28
 
 [Différends]
 
-1) Tout différend entre deux ou plusieurs pays de l’Union concernant
-l’interprétation ou l’application de la présente Convention qui ne sera pas réglé par
-voie de négociation peut être porté par l’un quelconque des pays en cause devant la
-Cour internationale de Justice par voie de requête conforme au Statut de la Cour16, à
-moins que les pays en cause ne conviennent d’un autre mode de règlement. Le Bureau international sera informé par le pays requérant du différend soumis à la Cour;
-il en donnera connaissance aux autres pays de l’Union.
+1) Tout différend entre deux ou plusieurs pays de l’Union concernant l’interprétation ou l’application de la présente Convention qui ne sera pas réglé par voie de
+négociation peut être porté par l’un quelconque des pays en cause devant la Cour
+internationale de Justice par voie de requête conforme au Statut de la Cour16, à
+moins que les pays en cause ne conviennent d’un autre mode de règlement. Le
+Bureau international sera informé par le pays requérant du différend soumis à la
+Cour; il en donnera connaissance aux autres pays de l’Union.
 2) Tout pays peut, au moment où il signe le présent Acte ou dépose son instrument
-de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié par les dispositions de l’alinéa 1). En ce qui concerne tout différend entre un tel pays et tout autre
-pays de l’Union les dispositions de l’alinéa 1) ne sont pas applicables.
-3) Tout pays qui a fait une déclaration conformément aux dispositions de l’alinéa 2)
+de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié par les dispositions de l’al. 1). En ce qui concerne tout différend entre un tel pays et tout autre pays
+de l’Union les dispositions de l’al. 1) ne sont pas applicables.
+3) Tout pays qui a fait une déclaration conformément aux dispositions de l’al. 2)
 peut, à tout moment, la retirer par une notification adressée au Directeur général.
+
 11
 12
 13
@@ -1362,7 +1391,7 @@ RS 0.232.02
 RS 0.232.01
 RS 0.193.501
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 Art. 29
 
@@ -1378,8 +1407,7 @@ posé auprès du Gouvernement de la Suède.
 b)
 
 Des textes officiels sont établis par le Directeur général, après consultation
-des Gouvernements intéressés, dans les langues allemande, anglaise, espagnole, italienne, portugaise et russe, et dans les autres langues que
-l’Assemblée pourra indiquer.
+des Gouvernements intéressés, dans les langues allemande, anglaise, espagnole, italienne, portugaise et russe, et dans les autres langues que l’Assemblée pourra indiquer.
 
 c)
 
@@ -1394,21 +1422,23 @@ pays de l’Union et, sur demande, au Gouvernement de tout autre pays.
 l’Organisation des Nations Unies.
 5) Le Directeur général notifie aux Gouvernements de tous les pays de l’Union les
 signatures, les dépôts d’instruments de ratification ou d’adhésion et de déclarations
-comprises dans ces instruments ou faites en application de l’article 20.1)c), l’entrée
-en vigueur de toutes dispositions du présent Acte, les notifications de dénonciation
-et les notifications faites en application de l’article 24.
+comprises dans ces instruments ou faites en application de l’art. 20.1)c), l’entrée en
+vigueur de toutes dispositions du présent Acte, les notifications de dénonciation et
+les notifications faites en application de l’art. 24.
 Art. 30
 
 [Mesures transitoires]
 
 1) Jusqu’à l’entrée en fonctions du premier Directeur général, les références, dans le
 présent Acte, au Bureau international de l’Organisation ou au Directeur général sont
-considérées comme se rapportant respectivement au Bureau de l’Union ou à son Directeur.
-2) Les pays de l’Union qui ne sont pas liés par les articles 13 à 17 peuvent, pendant
-cinq ans après l’entrée en vigueur de la Convention instituant l’Organisation17, exercer, s’ils le désirent, les droits prévus par les articles 13 à 17 du présent Acte, comme
-s’ils étaient liés par ces articles. Tout pays qui désire exercer lesdits droits dépose à
-cette fin auprès du Directeur général une notification écrite qui prend effet à la date
-de sa réception. De tels pays sont réputés être membres de l’Assemblée jusqu’à
+considérées comme se rapportant respectivement au Bureau de l’Union ou à son
+Directeur.
+2) Les pays de l’Union qui ne sont pas liés par les art. 13 à 17 peuvent, pendant cinq
+ans après l’entrée en vigueur de la Convention instituant l’Organisation17, exercer,
+s’ils le désirent, les droits prévus par les art. 13 à 17 du présent Acte, comme s’ils
+étaient liés par ces articles. Tout pays qui désire exercer lesdits droits dépose à cette
+fin auprès du Directeur général une notification écrite qui prend effet à la date de sa
+réception. De tels pays sont réputés être membres de l’Assemblée jusqu’à
 l’expiration de ladite période.
 3) Aussi longtemps que tous les pays de l’Union ne sont pas devenus membres de
 l’Organisation, le Bureau international de l’Organisation agit également en tant que
@@ -1430,7 +1460,13 @@ Acte.
 Fait à Stockholm, le 14 juillet 1967.
 (Suivent les signatures)
 
-Champ d'application le 22 novembre 2005
+26
+
+0.232.04
+
+Convention de Paris revisée à Stockholm
+
+Champ d'application le 7 avril 200918
 Etats parties
 
 Ratification
@@ -1443,23 +1479,51 @@ Albanie
 Algérie*
 Allemagne
 Andorre
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite
-Argentine
+Argentinea
 Arménie*
-Australie
+Australiea b
+Autriche
+Azerbaïdjan
+Bahamasa
+Bahreïn
+Bangladesh*
+Barbade
+Bélarus*
+Belgique
+Belize
+Bénin
+Bhoutan
+Bolivie
+Bosnie et Herzégovine
+Botswana
+Brésil* a b
+Bulgariec
+Burkina Faso
+Burundi
+Cambodge
+Cameroun
+Canadaa b
+Chili
+Chine*
+Hong Kongd
+Macaoe
+Chypre
+Colombie
 
 23 décembre
 4 juillet
 16 janvier
 19 juin
 2 mars
+27 septembre
 17 décembre
 11 décembre
 8 juillet
 17 mai
 10 mai
-26 juin
 11 mai
 25 septembre
 7 décembre
@@ -1475,29 +1539,20 @@ Australie
 2 juin
 15 janvier
 20 décembre
-24 août
 19 février
 23 mai
+31 mai
+22 juin
+17 janvier
+26 mars
+13 mars
+19 décembre
+6 juin
+30 novembre
+21 décembre
+3 juin
 
-Autriche
-Azerbaïdjan
-Bahamas
-Bahreïn
-Bangladesh*
-Barbade
-Bélarus*
-Belgique
-Belize
-Bénin
-Bhoutan
-Bolivie
-Bosnie et Herzégovine
-Botswana
-Brésil*
-Bulgarie c
-Burkina Faso
-
-26
+18
 
 Entrée en vigueur
 
@@ -1506,12 +1561,12 @@ Entrée en vigueur
 1975
 1970
 2004 A
+2007 A
 1999 A
 2003 A
 1980 A
 1994 S
 1972 A
-1975
 1973
 1995 A
 1976 A
@@ -1527,64 +1582,105 @@ Entrée en vigueur
 1993 S
 1998 A
 1974
-1992
 1970
 1975 A
+1977 A
+1998 A
+1975
+1970 A
+1991 A
+1984 A
+1997
+1999
+1983 A
+1996 A
 
 24 mars
-1975
 4 octobre
-1995
 20 avril
-1975
-19 septembre 1970
+19 septembre
 2 juin
-2004
+27 septembre
 17 mars
-2000
 11 mars
-2004
 8 octobre
-1980a
-25 décembre 1991
+25 décembre
 25 août
-1972a
-27 septembre 1975b
 18 août
-1973
-25 décembre 1995
+25 décembre
 10 mars
-1977a
 29 octobre
-1997
 3 mars
-1991
 12 mars
-1985
-25 décembre 1991
+25 décembre
 12 février
-1975
 17 juin
-2000
 12 mars
-1975
 4 août
-2000
-4 novembre 1993
+4 novembre
 6 mars
-1992
 15 avril
-1998
 24 mars
-1975a
-24 novembre 1992b
 27 mai
+2 septembre
+3 septembre
+22 septembre
+20 avril
+7 juillet
+14 juin
+19 mars
+1er juillet
+20 décembre
+3 avril
+3 septembre
+
+1975
+1995
+1975
 1970
-2 septembre 1975
+2004
+2007
+2000
+2004
+1980
+1991
+1972
+1973
+1995
+1977
+1997
+1991
+1985
+1991
+1975
+2000
+1975
+2000
+1993
+1992
+1998
+1975
+1970
+1975
+1977
+1998
+1975
+1970
+1991
+1985
+1997
+1999
+1984
+1996
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+27
 
 0.232.04
 
-Convention d’Union de Paris revisée à Stockholm
+Propriété industrielle
 
 Etats parties
 
@@ -1593,22 +1689,51 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Burundi
-Cambodge
-Cameroun
-Canada
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
+Costa Rica
+Côte d'Ivoire
+Croatie
+Cuba*
+Danemarkc
+Iles Féroé
+Djibouti
+Dominique
+Egypte*
+El Salvador
+Emirats arabes unis
+Equateur*
+Espagne
+Estonie
+Etats-Unis* a b
+Finlandea b
+France
+Guadeloupe
+Guyana (française)
+Iles de Wallis-et-Futuna
+Martinique
+Nouvelle-Calédonie
+Polynésie française
+Réunion
+Saint-Pierre-et-Miquelon
+Terres australes et antarctiques
+françaises
+Gabon
+Gambie
+Géorgie*
+Ghana
+Grèce
+Grenade
+Guatemala*
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Haïti
 
-31 mai
-22 juin
-17 janvier
-26 mars
-26 février
-13 mars
-19 décembre
-6 juin
-30 novembre
-21 décembre
-3 juin
 3 janvier
 2 septembre
 28 octobre
@@ -1629,9 +1754,9 @@ Canada
 10 janvier
 24 mai
 25 mai
-22 mai
 8 juin
-17 juillet
+2 mai
+2 mai
 2 mai
 2 mai
 2 mai
@@ -1640,54 +1765,6 @@ Canada
 2 mai
 2 mai
 
-Chili
-Chine*
-Hong Kong d
-Macao e
-Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba*
-Danemark
-Iles Féroé
-Djibouti
-Dominique
-Egypte*
-El Salvador
-Emirats arabes unis
-Equateur*
-Espagne
-Estonie
-Etats-Unis*
-Finlande
-France
-Guadeloupe
-Guyana (française)
-Iles de Wallis-et-Futuna
-Martinique
-Nouvelle-Calédonie
-Polynésie française
-
-Entrée en vigueur
-
-1977 A
-1998 A
-1975
-1970 A
-1996
-1991 A
-1984 A
-1997
-1999
-1983 A
-1996 A
 2005 A
 1975 A
 1974 A
@@ -1708,7 +1785,6 @@ Entrée en vigueur
 1972
 1994 A
 1970
-1973
 1970
 1975
 1975
@@ -1718,124 +1794,69 @@ Entrée en vigueur
 1975
 1975
 1975
-
-3 septembre 1977
-22 septembre 1998
-20 avril
 1975
-7 juillet
-1970a
-26 mai
-1996b
-14 juin
-1991
-19 mars
-1985
-1er juillet
-1997
-20 décembre 1999
-3 avril
-1984
-3 septembre 1996
+
 5 avril
-2005
-5 décembre 1975
+5 décembre
 31 janvier
-1975
 10 juin
-1980
 4 mai
-1980
 31 octobre
-1995
 4 mai
-1974
 8 octobre
-1991
 8 avril
-1975
 26 avril
-1970
 6 août
-1971
 13 mai
-2002
 7 août
-1999
 6 mars
-1975
 19 février
-1994
-19 septembre 1996
+19 septembre
 22 juin
-1999
 14 avril
-1972
 24 août
+5 septembre
+15 septembre
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+
+2005
+1975
+1975
+1980
+1980
+1995
+1974
+1991
+1975
+1970
+1971
+2002
+1999
+1975
 1994
-5 septembre 1970a
-25 août
-1974b
-15 septembre 1970a
-21 octobre
-1975b
-12 août
-1975
-12 août
-1975
-12 août
-1975
-12 août
-1975
-12 août
-1975
-12 août
-1975
-12 août
-1975
-
-27
-
-0.232.04
-
-Propriété industrielle
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Réunion
-Saint-Pierre-et-Miquelon
-Terres australes et antarctiques
-françaises
-Gabon
-Gambie
-Géorgie*
-Ghana
-Grèce
-Grenade
-Guatemala*
-Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Haïti
-Honduras
-Hongrie c
-Inde*
-Indonésie*
-
-2 mai
-2 mai
-
+1996
+1999
+1972
+1994
+1970
+1970
 1975
 1975
-
-12 août
-12 août
+1975
+1975
+1975
+1975
+1975
+1975
+1975
 
 2 mai
 6 mars
@@ -1850,31 +1871,6 @@ Indonésie*
 28 mars
 25 juillet
 2 août
-3 novembre
-18 décembre
-7 septembre
-18 septembre
-5 juin
-12 décembre
-21 octobre
-27 mars
-28 septembre
-23 décembre
-30 juillet
-20 janvier
-24 septembre
-20 janvier
-20 juin
-12 avril
-16 février
-5 juillet
-14 février
-8 juillet
-27 juin
-7 juin
-30 septembre
-27 mai
-28 juin
 
 1975
 1975
@@ -1889,123 +1885,42 @@ Indonésie*
 1988 A
 1994 A
 1983 A
-1993 A
-1969
-1998 A
-1979
-1997
-1998
-1975 A
-1968
-1984
-1994
-1969
-1977
-1999 A
-1975
-1975
-1972 A
-1993 S
-1971
-1994 S
-1998 A
-1989 A
-1993 A
-1986 A
-1994 A
-1976 A
 
 12 août
-1975
 10 juin
-1975
 21 janvier
-1992
-25 décembre 1991
-28 septembre 1976
+25 décembre
+28 septembre
 15 juillet
-1976
-22 septembre 1998
+22 septembre
 18 août
-1998
 5 février
-1982
 26 juin
-1997
 28 juin
-1988
 25 octobre
-1994
-3 novembre 1983
-4 février
-1994
-26 avril
-1970
-7 décembre 1998
-20 décembre 1979a
-5 septembre 1997b
-12 mars
-1999
-24 janvier
-1976
-26 avril
-1970
-28 décembre 1984a
-9 avril
-1995b
-26 avril
-1970
-24 avril
-1977
-24 décembre 1999
-24 avril
-1975a
-1er octobre
-1975b
-17 juillet
-1972
-25 décembre 1991
-26 octobre
-1971
-25 décembre 1991
-8 octobre
-1998
-28 septembre 1989
-7 septembre 1993
-30 décembre 1986a
-27 août
-1994
-28 septembre 1976
+3 novembre
 
-Iran*
-Iraq*
-Irlandec
-Islande
-Israëlc
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan*
-Kenya
-Kirghizistan*
-Laos*
-Lesotho*
-Lettonie
-Liban*
-Libéria
-Libye*
+1975
+1975
+1992
+1991
+1976
+1976
+1998
+1998
+1982
+1997
+1988
+1994
+1983
 
 28
 
 Entrée en vigueur
 
-1975
-1975
-
 0.232.04
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 Etats parties
 
@@ -2014,6 +1929,28 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Honduras
+Hongrie* c
+Inde*
+Indonésie* a b
+Iran*
+Iraq*
+Irlandec
+Islandea b
+Israëlc
+Italie
+Jamaïque
+Japona b
+Jordanie
+Kazakhstan*
+Kenya
+Kirghizistan*
+Laos*
+Lesotho*
+Lettonie
+Liban* a
+Libéria
+Libye*
 Liechtenstein
 Lituanie
 Luxembourg
@@ -2022,7 +1959,7 @@ Madagascar
 Malaisie
 Malawi
 Mali
-Malte*
+Malte* a
 Maroc
 Maurice
 Mauritanie
@@ -2030,32 +1967,35 @@ Mexique
 Moldova*
 Monaco
 Mongolie*
+Monténégro
 Mozambique
 Namibie
 Népal
 Nicaragua*
 Niger
-Norvège
-Nouvelle-Zélande
-Iles Cook
-Nioué
-Tokelau
-Oman*
-Ouganda
-Ouzbékistan*
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
 
+3 novembre
+18 décembre
+7 septembre
+18 septembre
+12 décembre
+21 octobre
+27 mars
+28 septembre
+30 juillet
+20 janvier
+24 septembre
+20 janvier
+12 avril
+16 février
+5 juillet
+14 février
+8 juillet
+27 juin
+7 juin
+30 septembre
+27 mai
+28 juin
 21 février
 21 février
 19 décembre
@@ -2072,11 +2012,207 @@ Qatar
 3 juin
 27 juin
 16 janvier
+14 juin
 9 avril
 29 décembre
 22 mars
 3 avril
 6 décembre
+
+Entrée en vigueur
+
+1993 A
+1969
+1998 A
+1979
+1998
+1975 A
+1968
+1984
+1969
+1977
+1999 A
+1975
+1972 A
+1993 S
+1971
+1994 S
+1998 A
+1989 A
+1993 A
+1986 A
+1994 A
+1976 A
+1972
+1994 A
+1974
+1993 S
+1972
+1988 A
+1970 A
+1982 A
+1977 A
+1971
+1976 A
+1976 A
+1976 A
+1993 S
+1975
+1985 A
+2001
+1998 A
+2003 A
+2001 A
+1996 A
+1974
+
+4 février
+26 avril
+7 décembre
+20 décembre
+12 mars
+24 janvier
+26 avril
+28 décembre
+26 avril
+24 avril
+24 décembre
+24 avril
+17 juillet
+25 décembre
+26 octobre
+25 décembre
+8 octobre
+28 septembre
+7 septembre
+30 décembre
+27 août
+28 septembre
+25 mai
+22 mai
+24 mars
+8 septembre
+10 avril
+1er janvier
+25 juin
+1er mars
+12 décembre
+6 août
+24 septembre
+21 septembre
+26 juillet
+25 décembre
+4 octobre
+21 avril
+3 juin
+9 juillet
+1er janvier
+22 juin
+3 juillet
+6 mars
+
+1994
+1970
+1998
+1979
+1999
+1976
+1970
+1984
+1970
+1977
+1999
+1975
+1972
+1991
+1971
+1991
+1998
+1989
+1993
+1986
+1994
+1976
+1972
+1994
+1975
+1991
+1972
+1989
+1970
+1983
+1977
+1971
+1976
+1976
+1976
+1991
+1975
+1985
+2006
+1998
+2004
+2001
+1996
+1975
+29
+
+0.232.04
+
+Propriété industrielle
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Norvège
+Nouvelle-Zélandea
+Iles Cooka
+Niouéa
+Tokelaua
+Oman*
+Ouganda
+Ouzbékistan*
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Philippinesa
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République tchèque
+Roumanie* c
+Royaume-Unic
+Ile de Man
+Russie* c
+Rwanda
+Sainte-Lucie*
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège
+Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
+Sénégalc
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lankaa
+Suèdea b
+Suissec
+
 8 mars
 14 mars
 14 mars
@@ -2097,163 +2233,6 @@ Qatar
 23 décembre
 27 janvier
 5 avril
-
-Entrée en vigueur
-
-1972
-1994 A
-1974
-1993 S
-1972
-1988 A
-1970 A
-1982 A
-1977 A
-1971
-1976 A
-1976 A
-1976 A
-1993 S
-1975
-1985 A
-1998 A
-2003 A
-2001 A
-1996 A
-1974
-1974
-1984 A
-1984 A
-1984 A
-1984 A
-1999 A
-1973 A
-1993 S
-2004 A
-1996 A
-1999 A
-1994 A
-1974
-1974
-1974
-1995 A
-1980
-1974
-1975
-2000 A
-
-25 mai
-1972
-22 mai
-1994
-24 mars
-1975
-8 septembre 1991
-10 avril
-1972
-1er janvier 1989
-25 juin
-1970
-1983
-1er mars
-12 décembre 1977a
-6 août
-1971
-24 septembre 1976
-21 septembre 1976
-26 juillet
-1976
-25 décembre 1991
-4 octobre
-1975
-21 avril
-1985
-9 juillet
-1998
-1er janvier 2004
-22 juin
-2001
-3 juillet
-1996
-6 mars
-1975
-13 juin
-1974
-20 juin
-1984a
-20 juin
-1984a
-20 juin
-1984a
-20 juin
-1984a
-14 juillet
-1999
-20 octobre
-1973
-25 décembre 1991
-22 juillet
-2004
-19 octobre
-1996
-15 juin
-1999
-28 mai
-1994
-10 janvier
-1975
-10 janvier
-1975
-10 janvier
-1975
-11 avril
-1995
-16 juillet
-1980a
-24 mars
-1975
-30 avril
-1975
-5 juillet
-2000
-
-29
-
-0.232.04
-
-Propriété industrielle
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-République centrafricaine
-République tchèque
-Roumanie* c
-Royaume-Uni c
-Ile de Man
-Russie* c
-Rwanda
-Sainte-Lucie*
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Siège
-Saint-Vincent-et-les Grenadines
-Sao Tomé-et-Principe
-Sénégalc
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-
 23 mai
 18 décembre
 28 février
@@ -2277,44 +2256,32 @@ Suède
 16 janvier
 20 juin
 12 août
-7 juillet
 26 janvier
-16 novembre
-13 septembre
-12 février
-14 février
-30 septembre
-26 juin
-28 janvier
-14 mars
-16 mai
-7 janvier
-1er mars
-12 février
-1er novembre
-21 septembre
-21 septembre
-
-Suisse c
-Suriname
-Syrie
-Swaziland
-Tadjikistan*
-Tanzanie
-Tchad
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie*
-Turkménistan*
-Turquie
-Ukraine*
-Uruguay
 
 30
 
 Entrée en vigueur
 
+1974
+1984 A
+1984 A
+1984 A
+1984 A
+1999 A
+1973 A
+1993 S
+2004 A
+1996 A
+1999 A
+1994 A
+1974
+1974
+1974
+1995 A
+1980
+1974
+1975
+2000 A
 1978
 1992 S
 1969
@@ -2339,94 +2306,100 @@ Entrée en vigueur
 1978 A
 1969
 1970
-1970
-1976 S
-2002 A
-1991 A
-1994 S
-1983 A
-1970 A
-1975 A
-2001 A
-1988 A
-1976
-1995 S
-1976 A
-1994
-1992 S
-1979 A
 
-5 septembre 1978
-1er janvier 1993
+13 juin
+20 juin
+20 juin
+20 juin
+20 juin
+14 juillet
+20 octobre
+25 décembre
+22 juillet
+19 octobre
+15 juin
+28 mai
+10 janvier
+10 janvier
+10 janvier
+11 avril
+16 juillet
+24 mars
+30 avril
+5 juillet
+5 septembre
+1er janvier
 26 avril
-1970
 26 avril
-1970
 29 octobre
-1983
 26 avril
-1970
-1984
 1er mars
 9 juin
-1995
 9 avril
-1995
 26 juin
-1991
 24 avril
-1975
 29 août
-1995
 12 mai
-1998
 26 avril
-1970
 27 avril
-1992
-7 novembre 2002
+7 novembre
 17 juin
-1997
 23 février
-1995
-1er janvier 1993
+1er janvier
 25 juin
-1991
 16 avril
+23 septembre
+26 avril
+26 avril
+
+1974
 1984
-23 septembre 1978a
-26 avril
-1970a
-9 octobre
-1970b
-26 avril
-1970
-25 novembre 1975
-13 décembre 2002
-12 mai
+1984
+1984
+1984
+1999
+1973
 1991
-25 décembre 1991
-30 décembre 1983a
-26 septembre 1970
-30 avril
+2004
+1996
+1999
+1994
 1975
-14 juin
-2001
-16 août
-1988
-12 avril
-1976
-25 décembre 1991
-16 mai
-1976a
-1er février
-1995b
-25 décembre 1991
-28 décembre 1979
+1975
+1975
+1995
+1980
+1975
+1975
+2000
+1978
+1993
+1970
+1970
+1983
+1970
+1984
+1995
+1995
+1991
+1975
+1995
+1998
+1970
+1992
+2002
+1997
+1995
+1993
+1991
+1984
+1978
+1970
+1970
 
 0.232.04
 
-Convention d’Union de Paris revisée à Stockholm
+Convention de Paris revisée à Stockholm
 
 Etats parties
 
@@ -2435,17 +2408,50 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suriname
+Swaziland
+Syrie
+Tadjikistan*
+Tanzaniea
+Tchad
+Thaïlande*
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan*
+Turquiea b
+Ukraine*
+Uruguay
 Venezuela
 Vietnam* f
-Zambie
+Yémen*
+Zambiea
 Zimbabwe
 
+16 novembre
+12 février
+13 septembre
+14 février
+30 septembre
+26 juin
+2 mai
+28 janvier
+14 mars
+16 mai
+7 janvier
+1er mars
+12 février
+21 septembre
+21 septembre
 9 juin
 7 avril
+15 novembre
 14 février
 29 septembre
 
 *
+
 a
 b
 c
@@ -2458,152 +2464,95 @@ f
 
 Entrée en vigueur
 
+1976 S
+1991 A
+2002 A
+1994 S
+1983 A
+1970 A
+2008 A
+1975 A
+2001 A
+1988 A
+1976
+1995 S
+1976 A
+1992 S
+1979 A
 1995 A
 1981
+2006 A
 1977 A
 1981 A
 
-12 septembre 1995
+25 novembre
+12 mai
+13 décembre
+25 décembre
+30 décembre
+26 septembre
+2 août
+30 avril
+14 juin
+16 août
+12 avril
+25 décembre
+16 mai
+25 décembre
+28 décembre
+12 septembre
 2 juillet
-1976
+15 février
 14 mai
-1977a
-30 décembre 1981
+30 décembre
 
-Réserves et déclarations, voir ci-après.
-Ratification des art. 13 à 30
-Ratification des art. 1 à 12
-En application de l’art. 20.2)a) de la convention, les art. 1 à 12 sont entrés en vigueur
-pour cet Etat, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de
-ratification ou d’adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième
-instrument de ratification ou d’adhésion), selon qu’il admet ou non la validité de
-l’adhésion de la République démocratique allemande qu’il avait contestée à l’époque.
+1975
+1991
+2002
+1991
+1983
+1970
+2008
+1975
+2001
+1988
+1976
+1991
+1976
+1991
+1979
+1995
+1976
+2007
+1977
+1981
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
+la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Ratification des art. 13 à 30.
+Ratification des art. 1 à 12.
+En application de l'art. 20.2)a)de la convenion, les art. 1 à 12 sont entrés en vigueur pour
+cet Etat, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d'adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument
+de ratification ou d'adhésion), selon qu'il admet ou non la validité de
+l'adhésion de la République démocratique allemande qu'il avait contestée à l'époque.
 Les art. 1 à 13 de la convention sont entrés en vigueur pour cet Etat le 26 avril 1970.
 Du 16 nov. 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-En vertu d'une déclaration de la République populaire de Chine du 30 nov. 1999,
-la Convention est applicable à la Région administrative spéciale (RAS) de Macao
-à partir du 20 déc. 1999.
-Déclaration d’application
+En vertu d'une déclaration de la République populaire de Chine du 30 nov. 1999, la
+Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du
+20 déc. 1999.
+Déclaration d'application.
 
-Réserves et déclarations
-Afrique du Sud
-Le Gouvernement de l’Afrique du Sud déclare que conformément à l’al. 2) de
-l’art. 28 de ladite convention, ne se considère pas lié par les dispositions de l’al. 1)
-de l’art. 28 de la dite convention.
-Algérie
-Même déclaration que l’Afrique de Sud
-Arménie
-Même déclaration que l’Afrique de Sud
-Bangladesh
-Même déclaration que l’Afrique de Sud
-Bélarus
-Le Gouvernement du Bélarus maintient la déclaration de l’URSS concernant
-l’art. 28 al. 2).de la convention à savoir qu’il ne se considère pas lié par les dispositions de l’al. 1) de l’art. 28 de ladite convention.
 31
 
 0.232.04
 
-Propriété industrielle
-
-Brésil
-Même déclaration que l’Afrique de Sud
-Chine
-Du 16 novembre 1977 au 30 juin 1997, la convention était applicable à Hong Kong
-sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS)
-de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin
-1997, la convention est également applicable à la RAS Hong Kong à partir du 1er
-juillet 1997.
-En vertu d’une déclaration de la République populaire de Chine du 30 novembre
-1999, la Convention est applicable à la Région administrative spéciale (RAS) de
-Macao à partir du 20 décembre 1999.
-La République populaire de Chine, y compris la Région administrative spéciale de
-Macao et celle de Hong Kong, ne se considère par liée par l’art. IX de ladite convention.
-Cuba
-Le Gouvernement de la République de Cuba ne se considère pas lié par les dispositions de l’al. 1) de l’art. 28 de la convention en vertu duquel la Cour internationale
-de Justice peut être compétente pour régler tout différent entre deux ou plusieurs
-pays concernant l’interprétation ou l’application de la convention. Cuba soutient que
-pour soumettre un litige à la Cour internationale de Justice le consentement de toutes
-les parties intéressées doit être obtenu dans chaque cas.
-Egypte
-Même déclaration que l’Afrique de Sud
-Equateur
-Même déclaration que l’Afrique de Sud
-Etats-Unis
-Les Etats-Unis d’Amérique ont étendu l’application de ladite convention à tous les
-territoires et possessions des Etats-Unis d’Amérique, y compris le Commmonwealth
-de Porto Rico, avec effet au 25 août 1973.
-Géorgie
-Même déclaration que le Bélarus
-Guatemala
-Même déclaration que l’Afrique de Sud
-Inde
-Même déclaration que l’Afrique de Sud
-
 32
 
-Convention d’Union de Paris revisée à Stockholm
-
-0.232.04
-
-Indonésie
-La République d’Indonésie estime qu’un différent ne saurait être porté devant la
-Cour internationale de Justice sans l’accord de toutes les parties.
-Iran
-Même déclaration que l’Afrique de Sud
-Iraq
-Même déclaration que l’Afrique de Sud
-Kazakhstan
-Même déclaration que le Bélarus
-Kirghizistan
-Même déclaration que le Bélarus
-Laos
-Même déclaration que l’Afrique de Sud
-Lesotho
-Même déclaration que l’Afrique de Sud
-Liban
-Même déclaration que l’Afrique de Sud
-Libye
-Même déclaration que l’Afrique de Sud
-Malte
-Même déclaration que l’Afrique de Sud
-Moldova
-Même déclaration que le Bélarus
-Mongolie
-Même déclaration que l’Afrique de Sud
-Nicaragua
-Même déclaration que l’Afrique de Sud
-Oman
-Même déclaration que l’Afrique de Sud
-
-33
-
-0.232.04
-
 Propriété industrielle
-
-Ouzbékistan
-Même déclaration que le Bélarus
-Roumanie
-Même déclaration que l’Afrique de Sud
-Russie
-Même déclaration que l’Afrique de Sud
-Sainte-Lucie
-Même déclaration que l’Afrique de Sud
-Tadjikistan
-Même déclaration que le Bélarus
-Tunisie
-L’instrument de ratification de la Tunisie contient la réserve suivante concernant
-l’art. 28, al. 2: un différent ne peut être porté devant une Cour internationale de Justice qu’avec l’accord de toutes les parties au différent.
-Turkménistan
-Même déclaration que le Bélarus
-Ukraine
-Même déclaration que le Bélarus
-Vietnam
-Même déclaration que l’Afrique de Sud
-
-34

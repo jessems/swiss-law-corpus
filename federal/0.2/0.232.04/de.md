@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Pariser Übereinkunft vom 20. März 1883 zum Schutz des gewerblichen Eigentums, revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20051122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20051122-de-pdf-a.pdf"
+version: "2009-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20090407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20090407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Amtlicher deutscher Text1 gemäss Artikel 29 Absatz 1) Buchstabe b)
 
 0.232.04
 
-Pariser Verbandsübereinkunft
+Pariser Übereinkunft
 zum Schutz des gewerblichen Eigentums
 revidiert in Stockholm am 14. Juli 1967
 Abgeschlossen in Stockholm am 14. Juli 1967
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 28. Februar 2006)
+(Stand am 7. April 2009)
 
 Art. 1
 
@@ -29,9 +29,7 @@ Art. 1
 
 1) Die Länder, auf die diese Übereinkunft Anwendung findet, bilden einen Verband
 zum Schutz des gewerblichen Eigentums.
-2) Der Schutz des gewerblichen Eigentums hat zum Gegenstand die Erfindungspatente, die Gebrauchsmuster, die gewerblichen Muster oder Modelle, die Fabrik- oder
-Handelsmarken, die Dienstleistungsmarken, den Handelsnamen und die Herkunftsangaben oder Ursprungsbezeichnungen sowie die Unterdrückung des unlauteren
-Wettbewerbs.
+2) Der Schutz des gewerblichen Eigentums hat zum Gegenstand die Erfindungspatente, die Gebrauchsmuster, die gewerblichen Muster oder Modelle, die Fabrikoder Handelsmarken, die Dienstleistungsmarken, den Handelsnamen und die Herkunftsangaben oder Ursprungsbezeichnungen sowie die Unterdrückung des unlauteren Wettbewerbs.
 3) Das gewerbliche Eigentum wird in der weitesten Bedeutung verstanden und
 bezieht sich nicht allein auf Gewerbe und Handel im eigentlichen Sinn des Wortes,
 sondern ebenso auf das Gebiet der Landwirtschaft und der Gewinnung der Bodenschätze und auf alle Fabrikate oder Naturerzeugnisse, zum Beispiel Wein, Getreide,
@@ -51,8 +49,8 @@ den eigenen Staatsangehörigen auferlegt werden.
 AS 1970 620; BBl 1968 II 897
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung. Die Artikel der Verbandsübereinkunft sind mit Überschriften versehen
-worden, um die Benützung des Textes zu erleichtern; der Originaltext enthält keine
+dieser Sammlung. Die Artikel der Übereinkunft sind mit Überschriften versehen worden,
+um die Benützung des Textes zu erleichtern; der Originaltext enthält keine
 Artikelüberschriften.
 2
 Art. 1 Ziff. 2 des BB vom 2. Dez. 1969 (AS 1970 600)
@@ -72,8 +70,8 @@ Schutz beansprucht wird.
 den Gesetzen über das gewerbliche Eigentum erforderlich sind.
 Art. 3
 
-[Gleichstellung gewisser Personengruppen mit den Angehörigen der
-Verbandsländer]
+[Gleichstellung gewisser Personengruppen mit den Angehörigen
+der Verbandsländer]
 
 Den Angehörigen der Verbandsländer sind gleichgestellt die Angehörigen der dem
 Verband nicht angehörenden Länder, die im Hoheitsgebiet eines Verbandslandes
@@ -105,7 +103,7 @@ C. – 1) Die oben erwähnten Prioritätsfristen betragen zwölf Monate für die
 Muster oder Modelle und für die Fabrik- oder Handelsmarken.
 2
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
@@ -150,12 +148,13 @@ Prioritätsfrist massgebend.
 
 Gewerblicher Rechtsschutz
 
-2) Im übrigen ist es zulässig, in einem Land ein Gebrauchsmuster unter Inanspruchnahme eines auf die Hinterlegung einer Patentanmeldung gegründeten Prioritätsrechts zu hinterlegen und umgekehrt.
+2) Im Übrigen ist es zulässig, in einem Land ein Gebrauchsmuster unter Inanspruchnahme eines auf die Hinterlegung einer Patentanmeldung gegründeten Prioritätsrechts zu hinterlegen und umgekehrt.
 F. – Kein Verbandsland darf deswegen die Anerkennung einer Priorität verweigern
 oder eine Patentanmeldung zurückweisen, weil der Anmelder mehrere Prioritäten in
-Anspruch nimmt, selbst wenn sie aus verschiedenen Ländern stammen, oder deswegen, weil eine Anmeldung, für die eine oder mehrere Prioritäten beansprucht werden, ein oder mehrere Merkmale enthält, die in der oder den Anmeldungen, deren
-Priorität beansprucht worden ist, nicht enthalten waren, sofern in beiden Fällen
-Erfindungseinheit im Sinn des Landesgesetzes vorliegt.
+Anspruch nimmt, selbst wenn sie aus verschiedenen Ländern stammen, oder deswegen, weil eine Anmeldung, für die eine oder mehrere Prioritäten beansprucht
+werden, ein oder mehrere Merkmale enthält, die in der oder den Anmeldungen,
+deren Priorität beansprucht worden ist, nicht enthalten waren, sofern in beiden
+Fällen Erfindungseinheit im Sinn des Landesgesetzes vorliegt.
 Hinsichtlich der Merkmale, die in der oder den Anmeldungen, deren Priorität in
 Anspruch genommen worden ist, nicht enthalten sind, lässt die jüngere Anmeldung
 ein Prioritätsrecht unter den allgemeinen Bedingungen entstehen.
@@ -181,14 +180,15 @@ ein Patent oder einen Erfinderschein zu verlangen, geniesst der Anmelder eines
 Erfinderscheins das auf eine Patent-, Gebrauchsmuster- oder Erfinderscheinanmeldung gegründete Prioritätsrecht nach den für Patentanmeldungen geltenden Bestimmungen dieses Artikels.
 Art. 4bis
 
-[Patente: Unabhängigkeit der für dieselbe Erfindung in verschiedenen Ländern erlangten Patente]
+[Patente: Unabhängigkeit der für dieselbe Erfindung
+in verschiedenen Ländern erlangten Patente]
 
 1) Die in den verschiedenen Verbandsländern von Verbandsangehörigen angemeldeten Patente sind unabhängig von den Patenten, die für dieselbe Erfindung in
 anderen Ländern erlangt worden sind, mögen diese Länder dem Verband angehören
 oder nicht.
 4
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
@@ -277,13 +277,14 @@ von Gebühren verfallenen Patente vorzusehen.
 
 6
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 Art. 5ter
 
 0.232.04
 
-[Patente: Freie Einfuhr von in Verkehrsmitteln eingebauten patentierten Gegenständen]
+[Patente: Freie Einfuhr von in Verkehrsmitteln eingebauten
+patentierten Gegenständen]
 
 In keinem der Verbandsländer wird als Eingriff in die Rechte des Patentinhabers
 angesehen:
@@ -291,8 +292,8 @@ angesehen:
 
 der an Bord von Schiffen der anderen Verbandsländer stattfindende
 Gebrauch patentierter Einrichtungen im Schiffskörper, in den Maschinen, im
-Takelwerk, in den Geräten und sonstigem Zubehör, wenn die Schiffe vorübergehend oder zufällig in die Gewässer des Landes gelangen, vorausgesetzt,
-dass diese Einrichtungen dort ausschliesslich für die Bedürfnisse des Schiffes verwendet werden;
+Takelwerk, in den Geräten und sonstigem Zubehör, wenn die Schiffe vorübergehend oder zufällig in die Gewässer des Landes gelangen, vorausgesetzt, dass diese Einrichtungen dort ausschliesslich für die Bedürfnisse des
+Schiffes verwendet werden;
 
 2.
 
@@ -302,7 +303,8 @@ Zubehörs solcher Fahrzeuge, wenn diese vorübergehend oder zufällig in dieses 
 
 Art. 5quater
 
-[Patente: Einfuhr von Erzeugnissen bei Schutz des Herstellungsverfahrens im Einfuhrland]
+[Patente: Einfuhr von Erzeugnissen bei Schutz
+des Herstellungsverfahrens im Einfuhrland]
 
 Wird ein Erzeugnis in ein Verbandsland eingeführt, in dem ein Patent zum Schutz
 eines Verfahrens zur Herstellung dieses Erzeugnisses besteht, so hat der Patentinhaber hinsichtlich des eingeführten Erzeugnisses alle Rechte, die ihm die Rechtsvorschriften des Einfuhrlandes auf Grund des Verfahrenspatents hinsichtlich der im
@@ -311,7 +313,8 @@ Art. 5quinquies [Gewerbliche Muster und Modelle]
 Die gewerblichen Muster und Modelle werden in allen Verbandsländern geschützt.
 Art. 6
 
-[Marken: Eintragungsbedingungen – Unabhängigkeit der in verschiedenen Ländern geschützten identischen Marken]
+[Marken: Eintragungsbedingungen – Unabhängigkeit der in
+verschiedenen Ländern geschützten identischen Marken]
 
 1) Die Bedingungen für die Hinterlegung und Eintragung von Fabrik- oder Handelsmarken werden in jedem Land durch die innerstaatlichen Rechtsvorschriften
 bestimmt.
@@ -347,8 +350,9 @@ Gebrauchs geltend zu machen ist.
 Benutzungshandlungen ist der Antrag auf Löschung dieser Marken oder auf Untersagung ihres Gebrauchs an keine Frist gebunden.
 Art. 6ter
 
-[Marken: Verbot der Eintragung und des Gebrauchs von Hoheitszeichen, amtlichen Prüf- und Gewährzeichen und von Kennzeichen
-zwischenstaatlicher Organisationen]
+[Marken: Verbot der Eintragung und des Gebrauchs von
+Hoheitszeichen, amtlichen Prüf- und Gewährzeichen und von
+Kennzeichen zwischenstaatlicher Organisationen]
 
 1) a)
 
@@ -380,7 +384,7 @@ Publikum den Eindruck einer Verbindung zwischen der betreffenden Organisation un
 
 8
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
@@ -434,8 +438,8 @@ Art. 6quater
 [Marken: Übertragung]
 
 1) Ist nach den Rechtsvorschriften eines Verbandslandes die Übertragung einer
-Marke nur rechtsgültig, wenn gleichzeitig das Unternehmen oder der Geschäftsbetrieb, zu dem die Marke gehört, mit übergeht, so genügt es zur Rechtsgültigkeit der
-Übertragung, dass der in diesem Land befindliche Teil des Unternehmens oder
+Marke nur rechtsgültig, wenn gleichzeitig das Unternehmen oder der Geschäftsbetrieb, zu dem die Marke gehört, mit übergeht, so genügt es zur Rechtsgültigkeit
+der Übertragung, dass der in diesem Land befindliche Teil des Unternehmens oder
 Geschäftsbetriebes mit dem ausschliesslichen Recht, die mit der übertragenden
 Marke versehenen Erzeugnisse dort herzustellen oder zu verkaufen, auf den Erwerber übergeht.
 2) Diese Bestimmung verpflichtet die Verbandsländer nicht, die Übertragung einer
@@ -444,7 +448,8 @@ geeignet wäre, das Publikum irrezuführen, insbesondere was die Herkunft, die
 Beschaffenheit oder die wesentlichen Eigenschaften der Erzeugnisse betrifft, für
 welche die Marke verwendet wird.
 Art. 6quinquies [Marken: Zulassung der in einem Verbandsland eingetragenen
-Marke zum Schutz in den anderen Verbandsländern («telle quelleKlausel»)]
+Marke zum Schutz in den anderen Verbandsländern
+(«telle quelle-Klausel»)]
 A. – 1) Jede im Ursprungsland vorschriftsmässig eingetragene Fabrik- oder Handelsmarke soll so, wie sie ist, unter den Vorbehalten dieses Artikels in den anderen
 Verbandsländern zur Hinterlegung zugelassen und geschützt werden. Diese Länder
 können vor der endgültigen Eintragung die Vorlage einer von der zuständigen Behörde ausgestellten Bescheinigung über die Eintragung im Ursprungsland verlangen.
@@ -469,13 +474,13 @@ Land erworben sind, in dem der Schutz beansprucht wird;
 wenn die Marken jeder Unterscheidungskraft entbehren oder ausschliesslich
 aus Zeichen oder Angaben zusammengesetzt sind, die im Verkehr zur Bezeichnung der Art, der Beschaffenheit, der Menge, der Bestimmung, des
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
 Wertes, des Ursprungsortes der Erzeugnisse oder der Zeit der Erzeugung
-dienen können, oder die im allgemeinen Sprachgebrauch oder in den redlichen und ständigen Verkehrsgepflogenheiten des Landes, in dem der Schutz
-beansprucht wird, üblich sind;
+dienen können, oder die im allgemeinen Sprachgebrauch oder in den redlichen und ständigen Verkehrsgepflogenheiten des Landes, in dem der
+Schutz beansprucht wird, üblich sind;
 3.
 
 wenn die Marken gegen die guten Sitten oder die öffentliche Ordnung verstossen, insbesondere wenn sie geeignet sind, das Publikum zu täuschen. Es
@@ -566,7 +571,7 @@ Person.
 
 12
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
@@ -583,8 +588,8 @@ Art. 10
 [Herkunftsangaben: Beschlagnahme des mit einer falschen
 Herkunftsangabe versehenen Erzeugnisses bei der Einfuhr]
 
-1) Die Bestimmungen des Artikels 9 sind im Fall des unmittelbaren oder mittelbaren Gebrauchs einer falschen Angabe über die Herkunft des Erzeugnisses oder über
-die Identität des Erzeugers, Herstellers oder Händlers anwendbar.
+1) Die Bestimmungen des Artikels 9 sind im Fall des unmittelbaren oder mittelbaren Gebrauchs einer falschen Angabe über die Herkunft des Erzeugnisses oder
+über die Identität des Erzeugers, Herstellers oder Händlers anwendbar.
 2) Als beteiligte Partei, mag sie eine natürliche oder juristische Person sein, ist
 jedenfalls jeder Erzeuger, Hersteller oder Händler anzuerkennen, der sich mit der
 Erzeugung oder Herstellung des Erzeugnisses befasst oder mit ihm handelt und in
@@ -620,12 +625,13 @@ die wesentlichen Eigenschaften, die Brauchbarkeit oder die Menge der Waren irrez
 13
 
 0.232.04
+Art. 10ter
 
 Gewerblicher Rechtsschutz
 
-Art. 10ter
-
-[Marken, Handelsnamen, Herkunftsangaben, Schutz gegen unlauteren Wettbewerb: Rechtsbehelfe – KIagerecht von Vereinigungen]
+[Marken, Handelsnamen, Herkunftsangaben, Schutz gegen
+unlauteren Wettbewerb: Rechtsbehelfe – Klagerecht von
+Vereinigungen]
 
 1) Um alle in den Artikeln 9, 10 und 10bis bezeichneten Handlungen wirksam zu
 unterdrücken, verpflichten sich die Verbandsländer, den Angehörigen der anderen
@@ -649,8 +655,8 @@ Ausstellungen zur Schau gestellt werden, einen zeitweiligen Schutz gewähren.
 2) Dieser zeitweilige Schutz verlängert die Fristen des Artikels 4 nicht. Wird später
 das Prioritätsrecht beansprucht, so kann die Behörde eines jeden Landes die Frist mit
 dem Zeitpunkt beginnen lassen, zu dem das Erzeugnis in die Ausstellung eingebracht worden ist.
-3) Jedes Land kann zum Nachweis der Übereinstimmung des ausgestellten Gegenstandes und des Zeitpunkts der Einbringung die ihm notwendig erscheinenden Belege
-verlangen.
+3) Jedes Land kann zum Nachweis der Übereinstimmung des ausgestellten Gegenstandes und des Zeitpunkts der Einbringung die ihm notwendig erscheinenden
+Belege verlangen.
 Art. 123
 
 [Besonderes nationales Amt für gewerbliches Eigentum]
@@ -664,6 +670,15 @@ wird regelmässig veröffentlichen:
 
 14
 
+In der Schweiz ist das Eidgenössische Institut für geistiges Eigentum die in diesem
+Artikel erwähnte Behörde (Art. 1 der Markenschutzverordnung vom 23. Dez. 1992 –
+SR 232.111 –, Art. 19 des BG vom 5. Okt. 2001 über den Schutz von Design – SR 232.12
+– und Art. 1 der Patentverordnung vom 19. Okt. 1977 – SR 232.141).
+
+In Stockholm revidierte Pariser Übereinkunft
+
+0.232.04
+
 a)
 
 die Namen der Inhaber der erteilten Patente mit einer kurzen Bezeichnung
@@ -673,16 +688,7 @@ b)
 
 die Abbildungen der eingetragenen Marken.
 
-In der Schweiz ist das Eidgenössische Institut für geistiges Eigentum die in diesem
-Artikel erwähnte Behörde (Art. 1 der Markenschutzverordnung vom 23. Dez. 1992 –
-SR 232.111 –, Art. 19 des BG vom 5. Okt. 2001 über den Schutz von Design – SR 232.12
-– und Art. 1 der Patentverordnung vom 19. Okt. 1977 – SR 232.141).
-
-In Stockholm revidierte Pariser Verbandsübereinkunft
-
 Art. 13
-
-0.232.04
 
 [Versammlung des Verbandes]
 
@@ -712,7 +718,8 @@ zur Errichtung der Weltorganisation für geistiges Eigentum4 (im folgenden als �
 für die Vorbereitung der Revisionskonferenzen unter gebührender Berücksichtigung der Stellungnahmen der Verbandsländer, die durch die
 Artikel 13 bis 17 nicht gebunden sind;
 iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der
-Organisation betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbandes fallen;
+Organisation betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbandes
+fallen;
 iv) wählt die Mitglieder des Exekutivausschusses der Versammlung;
 v) prüft und billigt die Berichte und die Tätigkeit ihres Exekutivausschusses und erteilt ihm Weisungen;
 vi) legt das Programm fest, beschliesst den Zweijahres-Haushaltsplan5 des
@@ -723,9 +730,6 @@ Verwirklichung der Ziele des Verbandes für zweckdienlich hält;
 ix) bestimmt, welche Nichtmitgliedländer des Verbandes, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 x) beschliesst Änderungen der Artikel 13 bis 17;
 xi) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des Verbandes geeignet ist;
-xii) nimmt alle anderen Aufgaben wahr, die sich aus dieser Übereinkunft
-ergeben;
-xiii) übt vorbehaltlich ihres Einverständnisses die ihr durch das Übereinkommen zur Errichtung der Organisation übertragenen Rechte aus.
 
 4
 5
@@ -739,6 +743,9 @@ Geänderte Fassung, in Kraft getreten am 3. Juni 1984 (AS 1984 824).
 
 Gewerblicher Rechtsschutz
 
+xii) nimmt alle anderen Aufgaben wahr, die sich aus dieser Übereinkunft
+ergeben;
+xiii) übt vorbehaltlich ihres Einverständnisses die ihr durch das Übereinkommen zur Errichtung der Organisation übertragenen Rechte aus.
 b)
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
@@ -796,17 +803,17 @@ Delegationen vertreten zu lassen. Kann sich jedoch eines dieser Länder aus
 aussergewöhnlichen Gründen nicht durch seine eigene Delegation vertreten
 lassen, so kann es die Delegation eines anderen dieser Länder ermächtigen,
 in seinem Namen abzustimmen; jedoch kann eine Delegation in Vertretung
-nur eines anderen Landes abstimmen. Jede zu diesem Zweck erteilte Vollmacht muss in einer vom Staatsoberhaupt oder zuständigen Minister unterzeichneten Urkunde enthalten sein.
-
-6) Die Verbandsländer, die nicht Mitglied der Versammlung sind, werden zu den
-Sitzungen der Versammlung als Beobachter zugelassen.
+nur eines anderen Landes abstimmen. Jede zu diesem Zweck erteilte Voll-
 
 16
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
+macht muss in einer vom Staatsoberhaupt oder zuständigen Minister unterzeichneten Urkunde enthalten sein.
+6) Die Verbandsländer, die nicht Mitglied der Versammlung sind, werden zu den
+Sitzungen der Versammlung als Beobachter zugelassen.
 7) a)
 
 Die Versammlung tritt nach Einberufung durch den Generaldirektor alle
@@ -859,12 +866,7 @@ c)
 
 Die Versammlung regelt die Einzelheiten der Wahl und der etwaigen Wiederwahl der Mitglieder des Exekutivausschusses.
 
-6) a)
-
 6
-
-Der Exekutivausschuss
-i) bereitet den Entwurf der Tagesordnung der Versammlung vor;
 
 Geänderte Fassung, in Kraft getreten am 3. Juni 1984 (AS 1984 824).
 
@@ -874,11 +876,13 @@ Geänderte Fassung, in Kraft getreten am 3. Juni 1984 (AS 1984 824).
 
 Gewerblicher Rechtsschutz
 
-ii)
+6) a)
 
-unterbreitet der Versammlung Vorschläge zu den vom Generaldirektor
+Der Exekutivausschuss
+i) bereitet den Entwurf der Tagesordnung der Versammlung vor;
+ii) unterbreitet der Versammlung Vorschläge zu den vom Generaldirektor
 vorbereiteten Entwürfen des Programms und des Zweijahres-Haushaltsplans7 des Verbandes;
-iii) ...8
+iii) …8
 iv) unterbreitet der Versammlung mit entsprechenden Bemerkungen die
 periodischen Berichte des Generaldirektors und die jährlichen Berichte
 über die Rechnungsprüfung;
@@ -887,6 +891,7 @@ mit den Beschlüssen der Versammlung und unter Berücksichtigung der
 zwischen zwei ordentlichen Tagungen der Versammlung eintretenden
 Umstände;
 vi) nimmt alle anderen Aufgaben wahr, die ihm im Rahmen dieser Übereinkunft übertragen werden.
+
 b)
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
@@ -937,7 +942,7 @@ dessen Sitzungen als Beobachter zugelassen.
 Geänderte Fassung, in Kraft getreten am 3. Juni 1984 (AS 1984 824).
 Aufgehoben (AS 1984 824).
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 Art. 15
 
@@ -1013,10 +1018,11 @@ Konferenz der Organisation zur Verfügung gestellten Betrag.
 
 c)
 
-Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht ausschliesslich dem Verband, sondern auch einem oder mehreren anderen von
-der Organisation verwalteten Verbände zuzurechnen sind. Der Anteil des
-Verbandes an diesen gemeinsamen Ausgaben entspricht dem Interesse, das
-der Verband an ihnen hat.
+Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht
+ausschliesslich dem Verband, sondern auch einem oder mehreren anderen
+von der Organisation verwalteten Verbände zuzurechnen sind. Der Anteil
+des Verbandes an diesen gemeinsamen Ausgaben entspricht dem Interesse,
+das der Verband an ihnen hat.
 
 2) Der Haushaltsplan des Verbandes wird unter Berücksichtigung der Notwendigkeit seiner Abstimmung mit den Haushaltsplänen der anderen von der Organisation
 verwalteten Verbände aufgestellt.
@@ -1037,13 +1043,15 @@ v)
 
 Mieten, Zinsen und andere verschiedene Einkünfte.
 Jedes Verbandsland wird zur Bestimmung seines Beitrages zum Haushaltsplan in eine Klasse eingestuft und zahlt seine Jahresbeiträge auf der Grundlage einer Zahl von Einheiten, die wie folgt festgesetzt wird:
-Klasse I ........................................................................................
-Klasse II .......................................................................................
-Klasse III ......................................................................................
-Klasse IV .....................................................................................
-Klasse V .......................................................................................
-Klasse VI .....................................................................................
-Klasse VII ....................................................................................
+Klasse I
+Klasse II
+Klasse III
+Klasse IV
+Klasse V
+Klasse VI
+Klasse VII
+
+b)
 
 20
 
@@ -1055,25 +1063,23 @@ Klasse VII .....................................................................
 3
 1
 
-b)
-
 Falls es dies nicht schon früher getan hat, gibt jedes Land gleichzeitig mit
 der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde die Klasse an, in
 die es eingestuft zu werden wünscht. Es kann die Klasse wechseln. Wählt es
 eine niedrigere Klasse, so hat es dies der Versammlung auf einer ihrer ordentlichen Tagungen mitzuteilen. Ein solcher Wechsel wird zu Beginn des
 auf diese Tagung folgenden Kalenderjahres wirksam.
 
+In Stockholm revidierte Pariser Übereinkunft
+
+0.232.04
+
 c)
 
 Der Jahresbeitrag jedes Landes besteht aus einem Betrag, der in demselben
 Verhältnis zu der Summe der Jahresbeiträge aller Länder zum Haushaltsplan
-
-In Stockholm revidierte Pariser Verbandsübereinkunft
-
-0.232.04
-
 des Verbandes steht wie die Zahl der Einheiten der Klasse, in die das Land
 eingestuft ist, zur Summe der Einheiten aller Länder.
+
 d)
 
 Die Beiträge werden am 1. Januar jedes Jahres fällig.
@@ -1179,7 +1185,7 @@ hinterlegt.
 
 22
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
 
@@ -1198,13 +1204,15 @@ Artikeln erstreckt. Eine solche Erklärung wird beim Generaldirektor hinterlegt.
 
 2) a)
 
-Die Artikel 1 bis 12 treten für die ersten zehn Verbandsländer, die Ratifikations- oder Beitrittsurkunden ohne Abgabe einer nach Absatz 1) Buchstabe
-b) Ziffer i) zulässigen Erklärung hinterlegt haben, drei Monate nach Hinterlegung der zehnten solchen Ratifikations- oder Beitrittsurkunde in Kraft.
+Die Artikel 1 bis 12 treten für die ersten zehn Verbandsländer, die Ratifikations- oder Beitrittsurkunden ohne Abgabe einer nach Absatz 1) Buchstabe b) Ziffer i) zulässigen Erklärung hinterlegt haben, drei Monate nach
+Hinterlegung der zehnten solchen Ratifikations- oder Beitrittsurkunde in
+Kraft.
 
 b)
 
-Die Artikel 13 bis 17 treten für die ersten zehn Verbandsländer, die Ratifikations- oder Beitrittsurkunden ohne Abgabe einer nach Absatz 1) Buchstabe
-b) Ziffer ii) zulässigen Erklärung hinterlegt haben, drei Monate nach Hinterlegung der zehnten solchen Ratifikations- oder Beitrittsurkunde in Kraft.
+Die Artikel 13 bis 17 treten für die ersten zehn Verbandsländer, die Ratifikations- oder Beitrittsurkunden ohne Abgabe einer nach Absatz 1) Buchstabe b) Ziffer ii) zulässigen Erklärung hinterlegt haben, drei Monate nach
+Hinterlegung der zehnten solchen Ratifikations- oder Beitrittsurkunde in
+Kraft.
 
 c)
 
@@ -1217,9 +1225,8 @@ Hinterlegung durch den Generaldirektor in Kraft, sofern in der hinterlegten
 Urkunde oder Erklärung nicht ein späterer Zeitpunkt angegeben ist. In diesem Fall tritt diese Fassung der Übereinkunft für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
 
 3) Für jedes Verbandsland, das eine Ratifikations- oder Beitrittsurkunde hinterlegt,
-treten die Artikel 18 bis 30 in Kraft, sobald eine der beiden in Absatz 1) Buchstabe
-b) bezeichneten Gruppen von Artikeln für dieses Land gemäss Absatz 2) Buchstabe
-a), b) oder c) in Kraft tritt.
+treten die Artikel 18 bis 30 in Kraft, sobald eine der beiden in Absatz 1) Buchstabe b) bezeichneten Gruppen von Artikeln für dieses Land gemäss Absatz 2)
+Buchstabe a), b) oder c) in Kraft tritt.
 Art. 21
 
 [Beitritt verbandsfremder Länder – Inkrafttreten]
@@ -1230,21 +1237,16 @@ dadurch Mitglied des Verbandes werden. Die Beitrittsurkunden werden beim General
 dem Zeitpunkt des Inkrafttretens von Bestimmungen dieser Fassung der
 Übereinkunft oder früher hinterlegt hat, tritt diese, sofern nicht ein späterer
 Zeitpunkt in der Beitrittsurkunde angegeben ist, zu dem Zeitpunkt in Kraft,
-zu dem die Bestimmungen gemäss Artikel 20 Absatz 2) Buchstabe a) oder b)
-erstmals in Kraft treten; jedoch ist ein solches Land,
 23
 
 0.232.04
 
 Gewerblicher Rechtsschutz
 
-i)
-
-wenn die Artikel 1 bis 12 zu diesem Zeitpunkt noch nicht in Kraft getreten sind, während der Übergangszeit bis zu ihrem Inkrafttreten an ihrer Stelle durch die Artikel 1 bis 12 der Lissaboner Fassung der Übereinkunft10 gebunden;
-wenn die Artikel 13 bis 17 zu diesem Zeitpunkt noch nicht in Kraft getreten sind, während der Übergangszeit bis zu ihrem Inkrafttreten an ihrer Stelle durch die Artikel 13 und 14 Absätze 3), 4) und 5) der Lissaboner Fassung der Übereinkunft gebunden.
-
-ii)
-
+zu dem die Bestimmungen gemäss Artikel 20 Absatz 2) Buchstabe a) oder b)
+erstmals in Kraft treten; jedoch ist ein solches Land,
+i) wenn die Artikel 1 bis 12 zu diesem Zeitpunkt noch nicht in Kraft getreten sind, während der Übergangszeit bis zu ihrem Inkrafttreten an ihrer Stelle durch die Artikel 1 bis 12 der Lissaboner Fassung der Übereinkunft10 gebunden;
+ii) wenn die Artikel 13 bis 17 zu diesem Zeitpunkt noch nicht in Kraft getreten sind, während der Übergangszeit bis zu ihrem Inkrafttreten an ihrer Stelle durch die Artikel 13 und 14 Absätze 3), 4) und 5) der Lissaboner Fassung der Übereinkunft gebunden.
 Gibt ein Land in seiner Beitrittsurkunde einen späteren Zeitpunkt an, so tritt
 diese Fassung der Übereinkunft für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
 b)
@@ -1257,8 +1259,7 @@ zu dem angegebenen Zeitpunkt in Kraft.
 
 3) Für jedes verbandsfremde Land, das seine Beitrittsurkunde nach dem Inkrafttreten dieser Fassung der Übereinkunft in ihrer Gesamtheit oder weniger als einen
 Monat vor diesem Zeitpunkt hinterlegt hat, tritt diese Fassung der Übereinkunft drei
-Monate nach dem Zeitpunkt der Notifizierung seines Beitritts durch den Generaldirektor in Kraft, sofern nicht ein späterer Zeitpunkt in der Beitrittsurkunde angegeben
-ist. In diesem Fall tritt diese Fassung der Übereinkunft für dieses Land zu dem
+Monate nach dem Zeitpunkt der Notifizierung seines Beitritts durch den Generaldirektor in Kraft, sofern nicht ein späterer Zeitpunkt in der Beitrittsurkunde angegeben ist. In diesem Fall tritt diese Fassung der Übereinkunft für dieses Land zu dem
 angegebenen Zeitpunkt in Kraft.
 Art. 22
 
@@ -1274,23 +1275,24 @@ Art. 23
 
 Nach dem Inkrafttreten dieser Fassung der Übereinkunft in ihrer Gesamtheit kann
 ein Land früheren Fassungen der Übereinkunft nicht mehr beitreten.
-Art. 24
 
-[Hoheitsgebiete]
-
-1) Jedes Land kann in seiner Ratifikations- oder Beitrittsurkunde erklären oder zu
-jedem späteren Zeitpunkt dem Generaldirektor schriftlich notifizieren, dass diese
-Übereinkunft auf alle oder einzelne in der Erklärung oder Notifikation bezeichnete
 10
 
 24
 
 SR 0.232.03
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
+
+Art. 24
 
 0.232.04
 
+[Hoheitsgebiete]
+
+1) Jedes Land kann in seiner Ratifikations- oder Beitrittsurkunde erklären oder zu
+jedem späteren Zeitpunkt dem Generaldirektor schriftlich notifizieren, dass diese
+Übereinkunft auf alle oder einzelne in der Erklärung oder Notifikation bezeichnete
 Hoheitsgebiete anwendbar ist, für deren auswärtige Beziehungen es verantwortlich
 ist.
 2) Jedes Land, das eine solche Erklärung oder eine solche Notifikation abgegeben
@@ -1329,25 +1331,19 @@ wirksam.
 beim Generaldirektor eingegangen ist.
 4) Das in diesem Artikel vorgesehene Kündigungsrecht kann von einem Land nicht
 vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, zu dem es Mitglied des Verbandes geworden ist.
+
+25
+
+0.232.04
 Art. 27
+
+Gewerblicher Rechtsschutz
 
 [Anwendung früherer Fassungen]
 
 1) Diese Fassung der Übereinkunft ersetzt in den Beziehungen zwischen den Ländern, auf die sie anwendbar ist, und in dem Umfang, in dem sie anwendbar ist, die
 Pariser Verbandsübereinkunft vom 20. März 188311 und die folgenden revidierten
 Fassungen dieser Übereinkunft12.
-11
-12
-
-[AS 7 517, 16 358, 19 212; BS 11 965]
-SR 0.232.0l/.03
-
-25
-
-0.232.04
-
-Gewerblicher Rechtsschutz
-
 2) a)
 
 Für die Länder, auf die diese Fassung der Übereinkunft nicht oder nicht in
@@ -1382,11 +1378,9 @@ beigelegt wird, kann von jedem beteiligten Land durch eine Klage, die gemäss de
 Statut des Internationalen Gerichtshofs16 zu erheben ist, vor den Internationalen
 Gerichtshof gebracht werden, sofern die beteiligten Länder nicht eine andere Regelung vereinbaren. Das Land, das die Streitigkeit vor den Internationalen Gerichtshof
 bringt, hat dies dem Internationalen Büro mitzuteilen; dieses setzt die anderen Verbandsländer davon in Kenntnis.
-2) Jedes Land kann gleichzeitig mit der Unterzeichnung dieser Fassung der Übereinkunft oder mit der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass es sich durch Absatz 1) nicht als gebunden betrachtet. Auf Streitigkeiten
-zwischen einem solchen Land und jedem anderen Verbandsland ist Absatz 1) nicht
-anwendbar.
-3) Jedes Land, das eine Erklärung gemäss Absatz 2) abgegeben hat, kann sie jederzeit durch eine an den Generaldirektor gerichtete Notifikation zurückziehen.
 
+11
+12
 13
 14
 15
@@ -1394,16 +1388,22 @@ anwendbar.
 
 26
 
+[AS 7 517, 16 358, 19 212; BS 11 965]
+SR 0.232.0l/.03
 SR 0.232.03
 SR 0.232.02
 SR 0.232.01
 SR 0.193.501
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
-
-Art. 29
+In Stockholm revidierte Pariser Übereinkunft
 
 0.232.04
+
+2) Jedes Land kann gleichzeitig mit der Unterzeichnung dieser Fassung der Übereinkunft oder mit der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass es sich durch Absatz 1) nicht als gebunden betrachtet. Auf Streitigkeiten
+zwischen einem solchen Land und jedem anderen Verbandsland ist Absatz 1) nicht
+anwendbar.
+3) Jedes Land, das eine Erklärung gemäss Absatz 2) abgegeben hat, kann sie jederzeit durch eine an den Generaldirektor gerichtete Notifikation zurückziehen.
+Art. 29
 
 [Unterzeichnung – Sprachen – Wahrnehmung der
 Verwahreraufgaben]
@@ -1446,14 +1446,6 @@ Direktor.
 2) Verbandsländer, die nicht durch die Artikel 13 bis 17 gebunden sind, können,
 wenn sie dies wünschen, während eines Zeitraums von fünf Jahren, gerechnet vom
 Zeitpunkt des Inkrafttretens des Übereinkommens zur Errichtung der Organisation17
-an, die in den Artikeln 13 bis 17 dieser Fassung der Übereinkunft vorgesehenen
-Rechte so ausüben, als wären sie durch diese Artikel gebunden. Jedes Land, das
-diese Rechte auszuüben wünscht, hinterlegt zu diesem Zweck beim Generaldirektor
-eine schriftliche Notifikation, die im Zeitpunkt ihres Eingangs wirksam wird. Solche
-Länder gelten bis zum Ablauf der genannten Frist als Mitglied der Versammlung.
-3) Solange nicht alle Verbandsländer Mitglied der Organisation geworden sind,
-handelt das Internationale Büro der Organisation zugleich als Büro des Verbandes
-und der Generaldirektor als Direktor dieses Büros.
 17
 
 SR 0.230
@@ -1464,6 +1456,14 @@ SR 0.230
 
 Gewerblicher Rechtsschutz
 
+an, die in den Artikeln 13 bis 17 dieser Fassung der Übereinkunft vorgesehenen
+Rechte so ausüben, als wären sie durch diese Artikel gebunden. Jedes Land, das
+diese Rechte auszuüben wünscht, hinterlegt zu diesem Zweck beim Generaldirektor
+eine schriftliche Notifikation, die im Zeitpunkt ihres Eingangs wirksam wird. Solche
+Länder gelten bis zum Ablauf der genannten Frist als Mitglied der Versammlung.
+3) Solange nicht alle Verbandsländer Mitglied der Organisation geworden sind,
+handelt das Internationale Büro der Organisation zugleich als Büro des Verbandes
+und der Generaldirektor als Direktor dieses Büros.
 4) Sobald alle Verbandsländer Mitglied der Organisation geworden sind, gehen die
 Rechte und Verpflichtungen sowie das Vermögen des Büros des Verbandes auf das
 Internationale Büro der Organisation über.
@@ -1476,15 +1476,14 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 0.232.04
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
-Geltungsbereich am 22. November 2005
+Geltungsbereich am 7. April 200918
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1492,12 +1491,13 @@ Inkrafttreten
 Albanien
 Algerien*
 Andorra
+Angola
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien
+Argentiniena
 Armenien*
 Aserbaidschan
-Australien
+Australiena b
 
 3. Dezember 1974 B
 4. Juli
@@ -1506,6 +1506,7 @@ Australien
 1975
 2. März
 2004 B
+27. September 2007 B
 17. Dezember 1999 B
 26. März
 1997 B
@@ -1561,17 +1562,6 @@ Australien
 1970
 6. Mai
 1971
-19. Juni
-1970
-7. Mai
-1999 B
-13. Februar
-2002 B
-22. März
-1999 B
-18. November 1993 B
-24. Mai
-1994 B
 
 6. März
 1975
@@ -1581,19 +1571,20 @@ Australien
 1975
 2. Juni
 2004
+27. September 2007
 17. März
 2000
 26. Juni
 1997
 8. Oktober
-1980a
+1980
 25. Dezember 1991
 25. Dezember 1995
 25. August
-1972a
-27. September 1975b
+1972
+27. September 1975
 10. März
-1977a
+1977
 29. Oktober
 1997
 3. März
@@ -1615,8 +1606,8 @@ Australien
 15. April
 1998
 24. März
-1975a
-24. November 1992b
+1975
+24. November 1992
 27. Mai
 1970
 2. September 1975
@@ -1636,19 +1627,8 @@ Australien
 1970
 6. August
 1971
-19. September 1970
-7. August
-1999
-13. Mai
-2002
-22. Juni
-1999
-19. Februar
-1994
-24. August
-1994
 
-Bahamas
+Bahamasa
 Bahrain
 Bangladesch*
 Barbados
@@ -1660,7 +1640,7 @@ Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
-Brasilien*
+Brasilien* a b
 Bulgarienc
 Burkina Faso
 Burundi
@@ -1669,15 +1649,14 @@ China*
 Hongkongd
 Macaue
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemarkc
 Färöer
-Deutschland
-Dominica
-Dschibuti
-Ecuador*
-El Salvador
-Estland
+
+18
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 29
 
@@ -1689,63 +1668,59 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Finnland
-
-8. Juni
-17. Juli
-2. Mai
-2. Mai
-2. Mai
-
-Frankreich
-Französisch Guyana
-Französisch Polynesien
-Französische Süd- und Antarktisgebiete
-Guadeloupe
-Martinique
-Neukaledonien
-Réunion
-St. Pierre und Miquelon
-Wallis und Futuna
-Gabun
-Gambia
-Georgien*
-Ghana
-Grenada
-Griechenland
-Guatemala*
-Guinea
-Guinea-Bissau
-Guyana
-Haiti
-Heiliger Stuhl
-Honduras
-Indien*
-Indonesien*
-Irak*
-Iran*
-Irlandc
-Island
-Israelc
-Italien
-Jamaika
-Japan
-Jordanien
-Kambodscha
-Kamerun
-Kanada
-
-30
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Deutschland
+Dominica
+Dschibuti
+Ecuador*
+El Salvador
+Estland
+Finnlanda b
+
+19. Juni
 1970
+7. Mai
+1999 B
+13. Februar
+2002 B
+22. März
+1999 B
+18. November 1993 B
+24. Mai
+1994 B
+8. Juni
+1970
+17. Juli
 1975
+2. Mai
 1975
+2. Mai
 1975
+2. Mai
+1975
+
+19. September 1970
+7. August
+1999
+13. Mai
+2002
+22. Juni
+1999
+19. Februar
+1994
+24. August
+1994
+15. September 1970
+21. Oktober
+1975
+12. August
+1975
+12. August
+1975
+12. August
 1975
 
 2. Mai
@@ -1803,30 +1778,7 @@ Inkrafttreten
 20. Januar
 1977
 24. September 1999 B
-20. Januar
-1975
-20. Juni
-1975
-12. April
-1972 B
-22. Juni
-1998 B
-17. Januar
-1975
-26. März
-1970 B
-26. Februar
-1996
 
-15. September 1970a
-21. Oktober
-1975b
-12. August
-1975
-12. August
-1975
-12. August
-1975
 12. August
 1975
 12. August
@@ -1864,92 +1816,88 @@ Inkrafttreten
 4. Februar
 1994
 7. Dezember 1998
-20. Dezember 1979a
-5. September 1997b
+20. Dezember 1979
+5. September 1997
 24. Januar
 1976
 12. März
 1999
 26. April
 1970
-28. Dezember 1984a
+28. Dezember 1984
 9. April
-1995b
+1995
 26. April
 1970
 24. April
 1977
 24. Dezember 1999
-24. April
-1975a
-1. Oktober
-1975b
-17. Juli
-1972
-22. September 1998
-20. April
-1975
-7. Juli
-1970a
-26. Mai
-1996b
+
+Frankreich
+Französisch Guyana
+Französisch Polynesien
+Französische Süd- und
+Antarktisgebiete
+Guadeloupe
+Martinique
+Neukaledonien
+Réunion
+St. Pierre und Miquelon
+Wallis und Futuna
+Gabun
+Gambia
+Georgien*
+Ghana
+Grenada
+Griechenland
+Guatemala*
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Heiliger Stuhl
+Honduras
+Indien*
+Indonesien* a b
+Irak*
+Iran*
+Irlandc
+Islanda b
+Israelc
+Italien
+Jamaika
+
+30
 
 0.232.04
 
-In Stockholm revidierte Pariser Verbandsübereinkunft
+In Stockholm revidierte Pariser Übereinkunft
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kasachstan*
-Katar
-Kenia
-Kirgisistan*
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba*
-Laos*
-Lesotho*
-Lettland
-Libanon*
-Liberia
-Libyen*
-Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Mali
-Malta*
-Marokko
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Moldau*
-Monaco
-Mongolei*
-Mosambik
-Namibia
-Nepal
-Neuseeland
-Cook-Inseln
-Niue
-Tokelau
-Nicaragua*
+Japan a b
 
+20. Januar
+1975
+20. Juni
+1975
+15. November 2006 B
+12. April
+1972 B
+22. Juni
+1998 B
+17. Januar
+1975
+26. März
+1970 B
+26. Februar
+1996
 16. Februar
 1993 N
 5. April
@@ -2013,22 +1961,24 @@ Nicaragua*
 1975
 16. Januar
 1985 B
-9. April
-1998 B
-29. Dezember 2003 B
-22. März
-2001 B
-14. März
-1984 B
-14. März
-1984 B
-14. März
-1984 B
-14. März
-1984 B
-3. April
-1996 B
+14. Juni
+2001
 
+24. April
+1975
+1. Oktober
+1975
+15. Februar
+2007
+17. Juli
+1972
+22. September 1998
+20. April
+1975
+7. Juli
+1970
+26. Mai
+1996
 25. Dezember 1991
 5. Juli
 2000
@@ -2053,7 +2003,7 @@ Nicaragua*
 1998
 28. September 1989
 7. September 1993
-30. Dezember 1986a
+30. Dezember 1986
 27. August
 1994
 28. September 1976
@@ -2071,7 +2021,7 @@ Nicaragua*
 1989
 1. März
 1983
-12. Dezember 1977a
+12. Dezember 1977
 6. August
 1971
 21. September 1976
@@ -2084,22 +2034,49 @@ Nicaragua*
 1975
 21. April
 1985
-9. Juli
-1998
-1. Januar
-2004
-22. Juni
-2001
-20. Juni
-1984a
-20. Juni
-1984a
-20. Juni
-1984a
-20. Juni
-1984a
-3. Juli
-1996
+3. Juni
+2006
+
+Jemen*
+Jordanien
+Kambodscha
+Kamerun
+Kanada a b
+Kasachstan*
+Katar
+Kenia
+Kirgisistan*
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba*
+Laos*
+Lesotho*
+Lettland
+Libanon* a
+Liberia
+Libyen*
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Mali
+Malta* a
+Marokko
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
+Moldau*
+Monaco
+Mongolei*
+Montenegro
 
 31
 
@@ -2111,11 +2088,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mosambik
+Namibia
+Nepal
+Neuseelanda
+Cook-Inselna
+Niuea
+Tokelaua
+Nicaragua*
 Niederlande
 Aruba
 Niederländische Antillen
@@ -2128,7 +2112,7 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
+Philippinena
 Polen
 Portugal
 Ruanda
@@ -2137,12 +2121,27 @@ Russland* c
 St. Kitts und Nevis
 St. Lucia*
 St. Vincent und die Grenadinen
-Sambia
+Sambiaa
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien
-Schweden
+Schwedena b
 
+9. April
+1998 B
+29. Dezember 2003 B
+22. März
+2001 B
+14. März
+1984 B
+14. März
+1984 B
+14. März
+1984 B
+14. März
+1984 B
+3. April
+1996 B
 9. Oktober
 1974
 9. Oktober
@@ -2204,22 +2203,23 @@ Schweden
 29. September 1981 B
 23. November 1994 B
 30. Dezember 1992 N
-12. Juni
-1992 N
-10. Januar
-1972
-20. Juni
-1978 B
-23. Dezember 1974
-16. Januar
-1984 B
-16. November 1976 N
-13. September 2002 B
-12. Februar
-1991 B
-14. Februar
-1994 N
 
+9. Juli
+1998
+1. Januar
+2004
+22. Juni
+2001
+20. Juni
+1984
+20. Juni
+1984
+20. Juni
+1984
+20. Juni
+1984
+3. Juli
+1996
 10. Januar
 1975
 10. Januar
@@ -2245,7 +2245,7 @@ Schweden
 11. April
 1995
 16. Juli
-1980a
+1980
 24. März
 1975
 30. April
@@ -2263,7 +2263,7 @@ Schweden
 29. August
 1995
 14. Mai
-1977a
+1977
 26. Juni
 1991
 12. Mai
@@ -2271,9 +2271,9 @@ Schweden
 11. März
 2004
 26. April
-1970a
+1970
 9. Oktober
-1970b
+1970
 26. April
 1970
 26. April
@@ -2288,63 +2288,67 @@ Schweden
 1995
 1. Januar
 1993
-25. Juni
-1991
-14. April
-1972
-23. September 1978a
-24. März
-1975
-16. April
-1984
-25. November 1975
-13. Dezember 2002
-12. Mai
-1991
-25. Dezember 1991
 
 Schweizc
 Senegalc
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
 Singapur
 Slowakei
+
+32
+
+0.232.04
+
+In Stockholm revidierte Pariser Übereinkunft
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Slowenien
 Spanien
-Sri Lanka
+Sri Lankaa
 Südafrika*
 Sudan
 Suriname
 Syrien
 Swasiland
 Tadschikistan*
-32
-
-0.232.04
-
-In Stockholm revidierte Pariser Verbandsübereinkunft
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Tansania
+Tansaniaa
+Thailand*
 Togo
 Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien*
-Türkei
+Türkeia b
 
+12. Juni
+1992 N
+10. Januar
+1972
+20. Juni
+1978 B
+23. Dezember 1974
+16. Januar
+1984 B
+16. November 1976 N
+13. September 2002 B
+12. Februar
+1991 B
+14. Februar
+1994 N
 30. September 1983 B
+2. Mai
+2008 B
 28. Januar
 1975 B
 14. März
@@ -2386,7 +2390,23 @@ Türkei
 1978
 21. Dezember 1983 B
 
-30. Dezember 1983a
+25. Juni
+1991
+14. April
+1972
+23. September 1978
+24. März
+1975
+16. April
+1984
+25. November 1975
+13. Dezember 2002
+12. Mai
+1991
+25. Dezember 1991
+30. Dezember 1983
+2. August
+2008
 30. April
 1975
 14. Juni
@@ -2399,9 +2419,9 @@ Türkei
 12. April
 1976
 16. Mai
-1976a
+1976
 1. Februar
-1995b
+1995
 25. Dezember 1991
 20. Oktober
 1973
@@ -2412,9 +2432,9 @@ Türkei
 25. Dezember 1991
 12. September 1995
 19. September 1996
-5. September 1970a
+5. September 1970
 25. August
-1974b
+1974
 26. April
 1970
 29. Oktober
@@ -2428,35 +2448,59 @@ Türkei
 Turkmenistan*
 Uganda
 Ukraine*
-Ungarnc
+Ungarn* c
 Uruguay
 Usbekistan*
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staaten*
+Vereinigte Staaten* a b
 Vereinigtes Königreichc
 Insel Man
 Vietnam* f
 Zentralafrikanische Republik
 Zypern
 *
+
 a
 b
 c
+
+Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
+veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte
+können auf der Internet-Seite der Weltorganisation für geistiges Eigentum:
+http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+Ratifikation der Art. 13–30.
+Ratifikation der Art. 1–12.
+In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat
+entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten
+Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der
+Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nach-
+
+33
+
+0.232.04
+
+Vertragsstaaten
 
 d
 
 e
 f
 
-Vorbehalte und Erklärungen siehe hiernach.
-Ratifikation der Art. 13–30.
-Ratifikation der Art. 1–12.
-In Anwendung von Art. 20.2)a) der Verbandsübereinkunft sind die Art. 1–12 für diesen
-Staat entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten
-Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der
-Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nachdem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen
-Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Verbandsübereinkunft sind für diesen Staat am 26. April 1970 in Kraft getreten.
+34
+
+Gewerblicher Rechtsschutz
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+dem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen
+Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Übereinkunft sind für
+diesen Staat am 26. April 1970 in Kraft getreten.
 Vom 16. Nov. 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
@@ -2465,133 +2509,3 @@ Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist 
 Auf Grund einer Erklärung der Volksrepublik China vom 30. Nov. 1999 ist das Übereink.
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 Anwendungserklärung.
-
-33
-
-0.232.04
-
-Gewerblicher Rechtsschutz
-
-Vorbehalte und Erklärungen
-Ägypten
-Die ägyptische Regierung betrachtet sich gemäss Artikel 28 Absatz 2) nicht als
-gebunden durch die Bestimmungen von Artikel 28 Absatz 1).
-Algerien
-Gleicher Vorbehalt wie Ägypten
-Armenien
-Gleicher Vorbehalt wie Ägypten
-Bangladesch
-Gleicher Vorbehalt wie Ägypten
-Belarus
-Die belarussische Regierung erhält die Erklärung betreffend Artikel 28 Absatz 2) der
-Sowjetunion aufrecht, das heisst sie betrachtet sich durch die Bestimmungen des
-Artikels 28 Absatz 1) des Verbandsübereinkunft nicht als gebunden.
-Brasilien
-Gleicher Vorbehalt wie Ägypten
-China
-Die Volksrepublik China, einschliesslich der besonderen Verwaltungsgebiete von
-Macao und Hongkong, betrachtet sich nicht an Artikel 28 Absatz 1) des erwähnten
-Verbandsübereinkunft gebunden.
-Vom 16. November 1977 bis zum 30. Juni 1997 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
-Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR)
-der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997
-ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Auf Grund einer Erklärung der Volksrepublik China vom 30. November 1999 ist das
-Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion
-(SAR) Macau anwendbar.
-Ecuador
-Gleicher Vorbehalt wie Ägypten
-Georgien
-Gleicher Vorbehalt wie Belarus
-Guatemala
-Gleicher Vorbehalt wie Ägypten
-34
-
-In Stockholm revidierte Pariser Verbandsübereinkunft
-
-0.232.04
-
-Indien
-Gleicher Vorbehalt wie Ägypten
-Indonesien
-Die Republik Indonesien ist der Ansicht, dass in jedem Fall die Zustimmung aller an
-einem Streitfall beteiligten Parteien nötig ist, um diesen dem Internationalen Gerichtshof zu unterbreiten.
-Irak
-Gleicher Vorbehalt wie Ägypten
-Iran
-Gleicher Vorbehalt wie Ägypten
-Kasachstan
-Gleicher Vorbehalt wie Belarus
-Kirgisistan
-Gleicher Vorbehalt wie Belarus
-Kuba
-Die Regierung der Republik Kuba betrachtet sich nicht als gebunden durch die
-Bestimmungen von Artikel 28 Absatz 1), laut welchem der Internationale Gerichtshof für die Schlichtung jedes Streitfalls zwischen zwei oder mehreren Staaten zuständig ist. Kuba behauptet, dass in jedem Fall die Zustimmung aller an einem
-Streitfall beteiligten Parteien nötig ist, um diesen dem Internationalen Gerichtshof zu
-unterbreiten.
-Laos
-Gleicher Vorbehalt wie Ägypten
-Lesotho
-Gleicher Vorbehalt wie Ägypten
-Libanon
-Gleicher Vorbehalt wie Ägypten
-Libyen
-Gleicher Vorbehalt wie Ägypten
-Malta
-Gleicher Vorbehalt wie Ägypten
-Moldau
-Gleicher Vorbehalt wie Belarus
-35
-
-0.232.04
-
-Gewerblicher Rechtsschutz
-
-Mongolei
-Gleicher Vorbehalt wie Ägypten
-Nicaragua
-Gleicher Vorbehalt wie Ägypten
-Oman
-Gleicher Vorbehalt wie Ägypten
-Rumänien
-Gleicher Vorbehalt wie Ägypten
-Russland
-Gleicher Vorbehalt wie Ägypten
-St. Lucia
-Gleicher Vorbehalt wie Ägypten
-Südafrika
-Gleicher Vorbehalt wie Ägypten
-Tadschikistan
-Gleicher Vorbehalt wie Belarus
-Tunesien
-Die Ratifikationsurkunde Tunesiens enthält folgenden Vorbehalt zu Artikel 28
-Absatz 1): Ein Streitfall kann nur mit der Zustimmung aller am Streitfall beteiligten
-Parteien dem Internationalen Gerichtshof unterbreitet werden.
-Turkmenistan
-Gleicher Vorbehalt wie Belarus
-Ukraine
-Gleicher Vorbehalt wie Belarus
-Usbekistan
-Gleicher Vorbehalt wie Belarus
-Vereinigte Staaten
-Die Vereinigte Staaten haben die Anwendung dieser Verbandsübereinkunft auf alle
-Gebiete und Besitzungen der Vereinigten Staaten, Commonwealth Porto-Rico
-inbegriffen ausgedehnt mit Wirkung vom 25. August 1973.
-
-36
-
-In Stockholm revidierte Pariser Verbandsübereinkunft
-
-0.232.04
-
-Vietnam
-Gleicher Vorbehalt wie Ägypten
-
-37
-
-0.232.04
-
-38
-
-Gewerblicher Rechtsschutz
