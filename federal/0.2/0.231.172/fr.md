@@ -4,8 +4,8 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convention du 29 octobre 1971 pour la protection des producteurs de phonogrammes contre la reproduction non autorisée de leurs phonogrammes"
 lang: "fr"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20060913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20060913-fr-pdf-a.pdf"
+version: "2009-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20090407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20090407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument de ratification déposé par la Suisse le 24 juin 1993
 Entrée en vigueur pour la Suisse le 30 septembre 1993
 
-(Etat le 24 octobre 2006)
+(Etat le 25 mai 2009)
 
 Les Etats contractants,
 préoccupés par l’expansion croissante de la reproduction non autorisée des phonogrammes et par le tort qui en résulte pour les intérêts des auteurs, des artistes interprètes ou exécutants et des producteurs de phonogrammes;
@@ -85,7 +85,8 @@ fixés pour la première fois, soit de l’année au cours de laquelle le phonog
 été publié pour la première fois.
 Art. 5
 Lorsqu’un Etat contractant exige, en vertu de sa législation nationale, l’accomplissement de formalités à titre de condition de la protection des producteurs de
-phonogrammes, ces exigences seront considérées comme satisfaites si toutes les copies autorisées du phonogramme qui sont distribuées au public ou l’étui les contenant portent une mention constituée par le symbole (P) accompagné de l’indication
+phonogrammes, ces exigences seront considérées comme satisfaites si toutes les
+copies autorisées du phonogramme qui sont distribuées au public ou l’étui les contenant portent une mention constituée par le symbole (P) accompagné de l’indication
 de l’année de la première publication apposée d’une manière montrant de façon nette
 que la protection est réservée; si les copies ou leur étui ne permettent pas d’identifier
 le producteur, son ayant droit ou le titulaire de la licence exclusive (au moyen du
@@ -94,7 +95,8 @@ comprendre également le nom du producteur, de son ayant droit ou du titulaire d
 licence exclusive.
 Art. 6
 Tout Etat contractant qui assure la protection par le moyen du droit d’auteur ou d’un
-autre droit spécifique, ou bien par le moyen de sanctions pénales, peut, dans sa législation nationale, apporter des limitations à la protection des producteurs de phonogrammes, de même nature que celles qui sont admises en matière de protection
+autre droit spécifique, ou bien par le moyen de sanctions pénales, peut, dans sa
+législation nationale, apporter des limitations à la protection des producteurs de phonogrammes, de même nature que celles qui sont admises en matière de protection
 
 2
 
@@ -107,7 +109,8 @@ des auteurs d’œuvres littéraires et artistiques. Toutefois, aucune licence o
 ne pourra être prévue sauf si toutes les conditions suivantes sont remplies:
 a)
 
-la reproduction est destinée à l’usage exclusif de l’enseignement ou de la recherche scientifique;
+la reproduction est destinée à l’usage exclusif de l’enseignement ou de la
+recherche scientifique;
 
 b)
 
@@ -140,8 +143,10 @@ Chaque Etat contractant communique dès que possible au Bureau international le
 texte de toute nouvelle loi ainsi que tous textes officiels concernant cette question.
 2) Le Bureau international fournit à tout Etat contractant, sur sa demande, des renseignements sur les questions relatives à la présente Convention; il procède également à des études et fournit des services destinés à faciliter la protection prévue par
 la Convention.
-3) Le Bureau international exerce les fonctions énumérées aux alinéas 1) et 2) cidessus en collaboration, pour les questions relevant de leurs compétences respectives, avec l’Organisation des Nations Unies pour l’éducation, la science et la culture
-et l’Organisation internationale du Travail.
+3) Le Bureau international exerce les fonctions énumérées aux al. 1) et 2) ci-dessus
+en collaboration, pour les questions relevant de leurs compétences respectives, avec
+l’Organisation des Nations Unies pour l’éducation, la science et la culture et
+l’Organisation internationale du Travail.
 3
 
 0.231.172
@@ -156,8 +161,7 @@ Institutions spécialisées reliées à l’Organisation des Nations Unies ou de
 internationale de l’Energie atomique, ou partie au Statut de la Cour internationale de
 Justice2.
 2) La présente Convention est soumise à la ratification ou à l’acceptation des Etats
-signataires. Elle est ouverte à l’adhésion de tout Etat visé à l’alinéa 1) du présent
-article.
+signataires. Elle est ouverte à l’adhésion de tout Etat visé à l’al. 1) du présent article.
 3) Les instruments de ratification, d’acceptation ou d’adhésion sont déposés auprès
 du Secrétaire général de l’Organisation des Nations Unies.
 4) Il est entendu qu’au moment où un Etat devient lié par la présente Convention, il
@@ -169,17 +173,16 @@ Art. 11
 instrument de ratification, d’acceptation ou d’adhésion.
 2) A l’égard de chaque Etat ratifiant ou acceptant la présente Convention ou y adhérant après le dépôt du cinquième instrument de ratification, d’acceptation ou
 d’adhésion, la présente Convention entre en vigueur trois mois après la date à laquelle le Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle
-informe les Etats, conformément à l’article 13, alinéa 4), du dépôt de son instrument.
+informe les Etats, conformément à l’art. 13, al. 4), du dépôt de son instrument.
 3) Tout Etat peut, au moment de la ratification, de l’acceptation ou de l’adhésion, ou
 à tout moment ultérieur, déclarer par notification adressée au Secrétaire général de
 l’Organisation des Nations Unies que la présente Convention est applicable à
 l’ensemble ou à l’un quelconque des territoires dont il assure les relations internationales. Cette notification prend effet trois mois après la date de sa réception.
-4) Toutefois, l’alinéa précédent ne saurait en aucun cas être interprété comme impliquant la reconnaissance ou l’acceptation tacite, par l’un quelconque des Etats
+4) Toutefois, l’alinéa précédent ne saurait en aucun cas être interprété comme
+impliquant la reconnaissance ou l’acceptation tacite, par l’un quelconque des Etats
 contractants, de la situation de fait de tout territoire auquel la présente Convention
 est rendue applicable par un autre Etat contractant en vertu dudit alinéa.
-Art. 12
-1) Tout Etat contractant a la faculté de dénoncer la présente Convention, soit en son
-nom propre, soit au nom de l’un quelconque ou de l’ensemble des territoires visés à
+
 2
 
 4
@@ -191,9 +194,13 @@ contre la reproduction non autorisée de leurs phonogrammes
 
 0.231.172
 
-l’article 11, alinéa 3), par une notification écrite adressée au Secrétaire général de
+Art. 12
+1) Tout Etat contractant a la faculté de dénoncer la présente Convention, soit en son
+nom propre, soit au nom de l’un quelconque ou de l’ensemble des territoires visés à
+l’art. 11, al. 3), par une notification écrite adressée au Secrétaire général de
 l’Organisation des Nations Unies.
-2) La dénonciation prend effet douze mois après la date à laquelle le Secrétaire général de l’Organisation des Nations Unies a reçu la notification,
+2) La dénonciation prend effet douze mois après la date à laquelle le Secrétaire
+général de l’Organisation des Nations Unies a reçu la notification,
 Art. 13
 1) La présente Convention est signée, en un seul exemplaire, en langue anglaise,
 espagnole, française et russe, les quatre textes faisant également foi.
@@ -216,40 +223,36 @@ la date d’entrée en vigueur de la présente Convention;
 
 d)
 
-toute déclaration notifiée en vertu de l’article 11, alinéa 3);
+toute déclaration notifiée en vertu de l’art. 11, al. 3);
 
 e)
 
 la réception des notifications de dénonciation.
 
 4) Le Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle
-informe les Etats visés à l’article 9, alinéa 1), des notifications reçues en application
-de l’alinéa précédent, ainsi que des déclarations faites en vertu de l’article 7, alinéa
-4). Il notifie également lesdites déclarations au Directeur général de l’Organisation
-des Nations Unies pour l’éducation, la science et la culture et au Directeur général
-du Bureau international du Travail.
-5) Le Secrétaire général de l’Organisation des Nations Unies transmet deux exemplaires certifiés conformes de la présente Convention aux Etats visés à l’article 9,
-alinéa 1).
+informe les Etats visés à l’art. 9, al. 1), des notifications reçues en application de
+l’alinéa précédent, ainsi que des déclarations faites en vertu de l’art. 7, al. 4). Il
+notifie également lesdites déclarations au Directeur général de l’Organisation des
+Nations Unies pour l’éducation, la science et la culture et au Directeur général du
+Bureau international du Travail.
+5) Le Secrétaire général de l’Organisation des Nations Unies transmet deux exemplaires certifiés conformes de la présente Convention aux Etats visés à l’art. 9, al. 1).
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
 Fait à Genève, ce vingt-neuf octobre 1971.
 (Suivent les signatures)
-
 5
 
 0.231.172
 
 Droit d’auteur
 
-Champ d’application le 13 septembre 20063
+Champ d’application le 25 mai 20093
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Allemagne
 Argentine
@@ -259,6 +262,7 @@ Autriche
 Azerbaïdjan
 Barbade
 Bélarus
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burkina Faso
@@ -289,142 +293,165 @@ Inde
 Israël
 
 7 février
-1974
 19 mars
-1973 A
 31 octobre
-2002 A
 12 mars
-1974 A
 6 mai
-1982
 1er juin
-2001 A
 23 mars
-1983 A
 17 janvier
-2003 A
+19 février
 6 août
-1975
 31 mai
-1995 A
 14 octobre
-1987 A
-15 décembre 1976 A
+15 décembre
 5 janvier
-1993 A
 17 juin
-1997
 25 juin
-1993 A
 14 février
-1994
 25 juillet
-1977 A
 1er juillet
-1987 A
 1er mars
-1982 A
 20 janvier
-2000 A
-7 décembre 1976
-15 décembre 1977 A
+7 décembre
+15 décembre
 25 octobre
-1978 A
 4 juin
-1974
 16 mai
-1974
 28 février
-2000 A
-26 novembre 1973
+26 novembre
 15 juin
-1972 A
-18 décembre 1972
-12 septembre 1972
-2 novembre 1993 A
+18 décembre
+12 septembre
+2 novembre
 14 octobre
-1976 A
-16 novembre 1989 A
+16 novembre
 24 février
-1975 A
-1er novembre 1974
+1er novembre
 10 janvier
-1978
-
-18 mai
-1974
-30 juin
-1973
-31 janvier
-2003
-22 juin
-1974
-21 août
-1982
-1er septembre 2001
-29 juillet
-1983
-17 avril
-2003
-28 novembre 1975
-6 septembre 1995
-30 janvier
-1988
-24 mars
-1977
-30 avril
-1993
-1er juillet
-1997
-30 septembre 1993
-16 mai
-1994
-29 novembre 1977
-10 octobre
-1987
-17 juin
-1982
-20 avril
-2000
-24 mars
-1977
-23 avril
-1978
-9 février
-1979
-14 septembre 1974
-24 août
-1974
-28 mai
-2000
-10 mars
-1974
-18 avril
-1973
-18 avril
-1973
-18 avril
-1973
-9 février
-1994
-1er février
-1977
-6 mars
-1990
-28 mai
-1975
-12 février
-1975
-1er mai
-1978
 
 3
 
 6
 
+Entrée en vigueur
+
+1974
+1973 A
+2002 A
+1974 A
+1982
+2001 A
+1983 A
+2003 A
+2009
+1975
+1995 A
+1987 A
+1976 A
+1993 A
+1997
+1993 A
+1994
+1977 A
+1987 A
+1982 A
+2000 A
+1976
+1977 A
+1978 A
+1974
+1974
+2000 A
+1973
+1972 A
+1972
+1972
+1993 A
+1976 A
+1989 A
+1975 A
+1974
+1978
+
+18 mai
+30 juin
+31 janvier
+22 juin
+21 août
+1er septembre
+29 juillet
+17 avril
+25 mai
+28 novembre
+6 septembre
+30 janvier
+24 mars
+30 avril
+1er juillet
+30 septembre
+16 mai
+29 novembre
+10 octobre
+17 juin
+20 avril
+24 mars
+23 avril
+9 février
+14 septembre
+24 août
+28 mai
+10 mars
+18 avril
+18 avril
+18 avril
+9 février
+1er février
+6 mars
+28 mai
+12 février
+1er mai
+
+1974
+1973
+2003
+1974
+1982
+2001
+1983
+2003
+2009
+1975
+1995
+1988
+1977
+1993
+1997
+1993
+1994
+1977
+1987
+1982
+2000
+1977
+1978
+1979
+1974
+1974
+2000
+1974
+1973
+1973
+1973
+1994
+1977
+1990
+1975
+1975
+1978
+
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 Protection des producteurs de phonogrammes
 contre la reproduction non autorisée de leurs phonogrammes
@@ -451,6 +478,7 @@ Macédoine
 Mexique
 Moldova
 Monaco
+Monténégro
 Nicaragua
 Norvège
 Nouvelle-Zélande
@@ -493,6 +521,7 @@ Trinité-et-Tobago
 11 septembre
 17 avril
 21 août
+23 octobre
 10 mai
 10 avril
 3 mai
@@ -539,6 +568,7 @@ Entrée en vigueur
 1973
 2000 A
 1974
+2006 S
 2000
 1978
 1976 A
@@ -581,6 +611,7 @@ Entrée en vigueur
 21 décembre
 17 juillet
 2 décembre
+3 juin
 10 août
 1er août
 13 août
@@ -623,6 +654,7 @@ Entrée en vigueur
 1973
 2000
 1974
+2006
 2000
 1978
 1976
@@ -697,13 +729,13 @@ Réserves et déclarations, voir ci-après.
 Réserves et déclarations
 Chine (Hong Kong)
 Du 4 mars 1975 au 30 juin 1997, la convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
-juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 17 juin 1997,
-la convention est également applicable à la RAS Hong Kong à partir du 1er juillet
-1997.
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
+1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS)
+de la République populaire de Chine. En vertu de la déclaration chinoise du 17 juin
+1997, la convention est également applicable à la RAS Hong Kong à partir du 1er
+juillet 1997.
 Finlande
-La Finlande a déclaré, conformément à l’article 7.4) de la convention, qu’elle appliquera le critère selon lequel elle assure aux producteurs de phonogrammes une protection établie seulement en fonction du lieu de la première fixation au lieu de celui
+La Finlande a déclaré, conformément à l’art. 7.4) de la convention, qu’elle appliquera le critère selon lequel elle assure aux producteurs de phonogrammes une protection établie seulement en fonction du lieu de la première fixation au lieu de celui
 de la nationalité du producteur.
 Italie
 Même déclaration que la Finlande.

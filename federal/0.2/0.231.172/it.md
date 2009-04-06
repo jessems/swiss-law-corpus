@@ -4,14 +4,13 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convenzione del 29 ottobre 1971 per la protezione dei produttori di fonogrammi contro la riproduzione non autorizzata dei loro fonogrammi"
 lang: "it"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20060913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20060913-it-pdf-a.pdf"
+version: "2009-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20090407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20090407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Testo ufficiale italiano1
-
 0.231.172
+Testo ufficiale italiano1
 
 Convenzione
 per la protezione dei produttori di fonogrammi
@@ -22,7 +21,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
 Entrata in vigore per la Svizzera il 30 settembre 1993
 
-(Stato 24 ottobre 2006)
+(Stato 25 maggio 2009)
 
 Gli Stati contraenti,
 preoccupati dell’espansione crescente della riproduzione non autorizzata dei fonogrammi e per il danno che ne risulta per gli interessi degli autori, degli artisti interpreti o esecutori e dei produttori di fonogrammi;
@@ -39,8 +38,7 @@ Art. 1
 Ai fini della presente convenzione, s’intende per:
 a)
 
-«fonogramma», qualsiasi registrazione esclusivamente sonora dei suoni
-provenienti da un’esecuzione o da altri suoni;
+«fonogramma», qualsiasi registrazione esclusivamente sonora dei suoni provenienti da un’esecuzione o da altri suoni;
 
 b)
 
@@ -161,8 +159,8 @@ con l’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la c
 l’Organizzazione internazionale del lavoro.
 Art. 9
 1. La presente convenzione viene depositata presso il Segretario generale
-dell’Organizzazione delle Nazioni Unite. Essa resta aperta fino alla data del 30
-aprile 1972 alla firma di ogni Stato membro dell’Organizzazione delle Nazioni
+dell’Organizzazione delle Nazioni Unite. Essa resta aperta fino alla data del
+30 aprile 1972 alla firma di ogni Stato membro dell’Organizzazione delle Nazioni
 Unite, di una delle Istituzioni specializzate collegate all’Organizzazione delle
 Nazioni Unite o dell’Agenzia internazionale per l’energia atomica, o parte dello
 Statuto della Corte internazionale di giustizia3.
@@ -263,7 +261,7 @@ Fatto a Ginevra il 29 ottobre 197 l.
 
 Protezione dei produttori di fonogrammi
 
-Campo d'applicazione il 13 settembre 20064
+Campo d'applicazione il 25 maggio 20094
 Stati partecipanti
 
 Ratifica
@@ -280,12 +278,14 @@ Austria
 Azerbaigian
 Barbados
 Belarus
+Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
+Ceca, Repubblica
 Cile
-Cina*
-Hong Kong
+Cina
+Hong Konga
 Cipro
 Colombia
 Congo (Kinshasa)
@@ -308,7 +308,6 @@ Guatemala
 Honduras
 India
 Israele
-Italia*
 
 19 marzo
 1973 A
@@ -324,12 +323,15 @@ Italia*
 1983 A
 17 gennaio
 2003 A
+19 febbraio
+2009
 6 agosto
 1975
 31 maggio
 1995 A
 14 ottobre
 1987 A
+30 settembre 1993 S
 15 dicembre 1976 A
 5 gennaio
 1993 A
@@ -372,7 +374,6 @@ Italia*
 1° novembre 1974
 10 gennaio
 1978
-20 dicembre 1976
 
 30 giugno
 31 gennaio
@@ -381,9 +382,11 @@ Italia*
 1° settembre
 29 luglio
 17 aprile
+25 maggio
 28 novembre
 6 settembre
 30 gennaio
+1° gennaio
 24 marzo
 30 aprile
 1° luglio
@@ -409,7 +412,6 @@ Italia*
 6 marzo
 12 febbraio
 1° maggio
-24 marzo
 
 4
 
@@ -420,9 +422,11 @@ Italia*
 2001
 1983
 2003
+2009
 1975
 1995
 1988
+1993
 1977
 1993
 1997
@@ -448,10 +452,9 @@ Italia*
 1990
 1975
 1978
-1977
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -466,6 +469,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Italia*
 Kazakstan
 Kenya
 Kirghizistan
@@ -478,10 +482,11 @@ Macedonia
 Messico
 Moldova
 Monaco
+Montenegro
 Nicaragua
 Norvegia
 Nuova Zelanda
-Paesi Bassi*
+Paesi Bassib
 Panama
 Paraguay
 Perù
@@ -492,7 +497,6 @@ Isola di Man
 Isole Caimane
 Isole Vergini britanniche
 Montserrat
-Repubblica Ceca
 Romania
 Russia
 Saint Lucia
@@ -507,7 +511,9 @@ Svizzera
 Togo
 Trinidad e Tobago
 Ucraina
+Ungheria
 
+20 dicembre
 3 maggio
 6 gennaio
 12 luglio
@@ -520,6 +526,7 @@ Ucraina
 11 settembre
 17 aprile
 21 agosto
+23 ottobre
 10 maggio
 10 aprile
 3 maggio
@@ -534,7 +541,6 @@ Ucraina
 4 dicembre
 4 dicembre
 4 dicembre
-30 settembre
 1° luglio
 9 dicembre
 2 gennaio
@@ -549,11 +555,13 @@ Ucraina
 10 marzo
 27 giugno
 18 novembre
+24 febbraio
 
 8
 
 Entrata in vigore
 
+1976
 2001 A
 1976
 2002 A
@@ -566,6 +574,7 @@ Entrata in vigore
 1973
 2000 A
 1974
+2006 S
 2000
 1978
 1976 A
@@ -580,7 +589,6 @@ Entrata in vigore
 1974
 1974
 1974
-1993 S
 1998 A
 1994 A
 2001 A
@@ -595,7 +603,9 @@ Entrata in vigore
 2003 A
 1988 A
 1999 A
+1975 A
 
+24 marzo
 3 agosto
 21 aprile
 12 ottobre
@@ -608,6 +618,7 @@ Entrata in vigore
 21 dicembre
 17 luglio
 2 dicembre
+3 giugno
 10 agosto
 1° agosto
 13 agosto
@@ -622,7 +633,6 @@ Entrata in vigore
 4 marzo
 4 marzo
 4 marzo
-1° gennaio
 1° ottobre
 13 marzo
 2 aprile
@@ -637,7 +647,9 @@ Entrata in vigore
 10 giugno
 1° ottobre
 18 febbraio
+28 maggio
 
+1977
 2001
 1976
 2002
@@ -650,6 +662,7 @@ Entrata in vigore
 1973
 2000
 1974
+2006
 2000
 1978
 1976
@@ -664,7 +677,6 @@ Entrata in vigore
 1975
 1975
 1975
-1993
 1998
 1995
 2001
@@ -679,6 +691,7 @@ Entrata in vigore
 2003
 1988
 2000
+1975
 
 0.231.172
 
@@ -691,52 +704,48 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Ungheria
 Uruguay
 Venezuela
 Vietnam
 
-24 febbraio
 6 ottobre
 30 luglio
 6 aprile
 
 *
+a
+
+b
 
 Entrata in vigore
 
-1975 A
 1982
 1982 A
 2005 A
 
-28 maggio
 18 gennaio
 18 novembre
 6 luglio
 
-1975
 1983
 1982
 2005
 
 Riserve e dichiarazioni, vedi qui appresso.
+Dal 4 mar. 1975 al 30 giug. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 17 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Al Regno in Europa.
 
-Dichiarazioni
-Cina
-Dal 4 marzo 1975 al 30 giugno 1997, la convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio
-1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
-Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 17 giugno 1997,
-la convenzione è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
+Riserve e dichiarazioni
 Finlandia
 Conformemente all’articolo 7 paragrafo 4 della Convenzione, la Finlandia ha dichiarato che applicherà il criterio secondo cui essa garantirà ai produttori di fonogrammi
 una protezione stabilita soltanto in funzione del luogo della prima registrazione
 invece di quello della nazionalità del produttore.
 Italia
 La stessa dichiarazione della Finlandia.
-Paesi Bassi
-La Convenzione si applica al Regno in Europa.
 
 9
 
