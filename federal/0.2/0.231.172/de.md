@@ -4,8 +4,8 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Übereinkommen vom 29. Oktober 1971 zum Schutz der Hersteller von Tonträgern gegen die unerlaubte Vervielfältigung ihrer Tonträger"
 lang: "de"
-version: "2006-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20060913/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20060913-de-pdf-a.pdf"
+version: "2009-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20090407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20090407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 30. September 1993
 
-(Stand am 24. Oktober 2006)
+(Stand am 25. Mai 2009)
 
 Die Vertragsstaaten,
 in Sorge über die weit verbreitete und zunehmende unerlaubte Vervielfältigung von
@@ -180,8 +180,8 @@ Art. 11
 (2) Für jeden Staat, der dieses Übereinkommen nach Hinterlegung der fünften
 Ratifikations-, Annahme- oder Beitrittsurkunde ratifiziert, annimmt oder ihm beitritt,
 tritt das Übereinkommen drei Monate nach dem Zeitpunkt in Kraft, in dem der
-Generaldirektor der Weltorganisation für geistiges Eigentum die Staaten gemäss Art.
-13 Absatz (4) über die Hinterlegung der Urkunde dieses Staates unterrichtet.
+Generaldirektor der Weltorganisation für geistiges Eigentum die Staaten gemäss
+Art. 13 Absatz (4) über die Hinterlegung der Urkunde dieses Staates unterrichtet.
 (3) Jeder Staat kann bei der Ratifikation, der Annahme oder dem Beitritt oder zu
 jedem späteren Zeitpunkt durch eine an den Generalsekretär der Vereinten Nationen
 gerichtete Notifikation erklären, dass dieses Übereinkommen auf alle oder einzelne
@@ -250,19 +250,20 @@ Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten die
 Übereinkommen unterschrieben.
 Geschehen zu Genf am 29. Oktober 1971.
 (Es folgen die Unterschriften)
-
 5
 
 0.231.172
 
 Urheberrecht
 
-Geltungsbereich am 13. September 20064
+Geltungsbereich am 25. Mai 20094
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Ägypten
 Argentinien
@@ -271,6 +272,7 @@ Aserbaidschan
 Australien
 Barbados
 Belarus
+Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
@@ -302,181 +304,157 @@ Kolumbien
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
-Lettland
-Liberia
 
-15. Dezember
+15. Dezember 1977 B
 19. März
+1973 B
 31. Oktober
+2002 B
 1. Juni
+2001 B
 12. März
+1974 B
 23. März
+1983 B
 17. Januar
+2003 B
+19. Februar
+2009
 6. August
+1975
 31. Mai
+1995 B
 14. Oktober
-15. Dezember
+1987 B
+15. Dezember 1976 B
 5. Januar
+1993 B
 17. Juni
+1997
 1. März
-7. Dezember
+1982 B
+7. Dezember 1976
 7. Februar
+1974
 4. Juni
+1974
 25. Oktober
+1978 B
 28. Februar
+2000 B
 15. Juni
-18. Dezember
-12. September
-2. November
+1972 B
+18. Dezember 1972
+12. September 1972
+2. November 1993 B
 14. Oktober
+1976 B
 4. April
-16. November
-1. November
+1977
+16. November 1989 B
+1. November 1974
 10. Januar
-20. Dezember
+1978
+20. Dezember 1976
 7. Oktober
+1993 B
 19. Juni
+1978
 3. Mai
+2001 B
 6. Januar
+1976
 12. Juli
+2002 B
 14. Februar
+1994
 25. Juli
+1977 B
 1. Juli
+1987 B
 20. Januar
-29. April
-16. September
+2000 B
+
+23. April
+1978
+30. Juni
+1973
+31. Januar
+2003
+1. September 2001
+22. Juni
+1974
+29. Juli
+1983
+17 April
+2003
+25. Mai
+2009
+28. November 1975
+6. September 1995
+30. Januar
+1988
+24. März
+1977
+30. April
+1993
+1. Juli
+1997
+17. Juni
+1982
+24. März
+1977
+18. Mai
+1974
+14. September 1974
+9. Februar
+1979
+28. Mai
+2000
+18. April
+1973
+18. April
+1973
+18. April
+1973
+9. Februar
+1994
+1. Februar
+1977
+18. Juli
+1977
+6. März
+1990
+12. Februar
+1975
+1. Mai
+1978
+24. März
+1977
+11. Januar
+1994
+14. Oktober
+1978
+3. August
+2001
+21. April
+1976
+12. Oktober
+2002
+16. Mai
+1994
+29. November 1977
+10. Oktober
+1987
+20. April
+2000
 
 4
 
 6
 
-In-Kraft-Treten
-
-1977 B
-1973 B
-2002 B
-2001 B
-1974 B
-1983 B
-2003 B
-1975
-1995 B
-1987 B
-1976 B
-1993 B
-1997
-1982 B
-1976
-1974
-1974
-1978 B
-2000 B
-1972 B
-1972
-1972
-1993 B
-1976 B
-1977
-1989 B
-1974
-1978
-1976
-1993 B
-1978
-2001 B
-1976
-2002 B
-1994
-1977 B
-1987 B
-2000 B
-1997 B
-2005 B
-
-23. April
-30. Juni
-31. Januar
-1. September
-22. Juni
-29. Juli
-17 April
-28. November
-6. September
-30. Januar
-24. März
-30. April
-1. Juli
-17. Juni
-24. März
-18. Mai
-14. September
-9. Februar
-28. Mai
-18. April
-18. April
-18. April
-9. Februar
-1. Februar
-18. Juli
-6. März
-12. Februar
-1. Mai
-24. März
-11. Januar
-14. Oktober
-3. August
-21. April
-12. Oktober
-16. Mai
-29. November
-10. Oktober
-20. April
-23. August
-16. Dezember
-
-1978
-1973
-2003
-2001
-1974
-1983
-2003
-1975
-1995
-1988
-1977
-1993
-1997
-1982
-1977
-1974
-1974
-1979
-2000
-1973
-1973
-1973
-1994
-1977
-1977
-1990
-1975
-1978
-1977
-1994
-1978
-2001
-1976
-2002
-1994
-1977
-1987
-2000
-1997
-2005
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
 
 0.231.172
 
@@ -489,6 +467,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Lettland
+Liberia
 Liechtenstein
 Litauen
 Luxemburg
@@ -496,6 +478,7 @@ Mazedonien
 Mexiko
 Moldau
 Monaco
+Montenegro
 Neuseeland
 Nicaragua
 Niederlande*
@@ -528,188 +511,187 @@ Gibraltar
 Insel Man
 Kaimaninseln
 Montserrat
-Vietnam
-Zypern
 
-12. Juli
-27. Oktober
-25. November
-2. Dezember
-11. September
-17. April
-21. August
-3. Mai
-10. Mai
-7. Juli
-10. April
-6. Mai
-20. März
-30. Oktober
-7. Mai
-1. Juli
-9. Dezember
-18. Januar
-24. Juni
-10. März
-28. Mai
-9. Juli
-16. Mai
-2. Januar
-10. März
-27. Juni
-30. September
-18. November
-24. Februar
-6. Oktober
-30. Juli
-26. November
-5. Dezember
-4. Dezember
-4. Dezember
-4. Dezember
-4. Dezember
-4. Dezember
-4. Dezember
-6. April
-25. Juni
-
-*
-
-In-Kraft-Treten
-
-1999
-1999 B
-1975
+29. April
 1997 B
-1973
-2000 B
-1974
-1976 B
-2000
-1993 B
-1978
-1982
-1974
-1978 B
-1985 B
-1998 B
-1994 B
-1973
-1993
-2003
-1993 N
-1996 B
-1974
-2001 B
-2003 B
-1988 B
-1993 N
-1999 B
-1975 B
-1982
-1982 B
-1973
-1972
-1974
-1974
-1974
-1974
-1974
-1974
-2005 B
-1993 B
-
-12. Oktober
-27. Januar
-8. März
-2. März
-21. Dezember
-17. Juli
-2. Dezember
-13. August
-10. August
-12. Oktober
-1. August
-21. August
-29. Juni
-13. Februar
-24. August
-1. Oktober
-13. März
-18. April
-30. September
-10. Juni
-1. Januar
-15. Oktober
-24. August
-2. April
-10. Juni
-1. Oktober
-1. Januar
-18. Februar
-28. Mai
-18. Januar
-18. November
-10. März
-18. April
-4. März
-4. März
-4. März
-4. März
-4. März
-4. März
-6. Juli
-30. September
-
+16. September 2005 B
+12. Juli
 1999
-2000
-1976
-1998
-1973
-2000
+27. Oktober
+1999 B
+25. November 1975
+2. Dezember 1997 B
+11. September 1973
+17. April
+2000 B
+21. August
 1974
-1976
+23. Oktober
+2006 N
+3. Mai
+1976 B
+10. Mai
 2000
-1993
+7. Juli
+1993 B
+10. April
 1978
+6. Mai
 1982
+20. März
 1974
-1979
-1985
-1998
-1995
+30. Oktober
+1978 B
+7. Mai
+1985 B
+1. Juli
+1998 B
+9. Dezember 1994 B
+18. Januar
 1973
+24. Juni
 1993
+10. März
 2003
-1993
-1996
+28. Mai
+1993 N
+9. Juli
+1996 B
+16. Mai
 1974
-2001
-2003
-1988
-1993
-2000
-1975
-1983
+2. Januar
+2001 B
+10. März
+2003 B
+27. Juni
+1988 B
+30. September 1993 N
+18. November 1999 B
+24. Februar
+1975 B
+6. Oktober
 1982
-1974
-1973
-1975
-1975
-1975
-1975
-1975
-1975
-2005
-1993
+30. Juli
+1982 B
+26. November 1973
+5. Dezember 1972
+4. Dezember 1974
+4. Dezember 1974
+4. Dezember 1974
+4. Dezember 1974
+4. Dezember 1974
+4. Dezember 1974
 
-Vorbehalte und Erklärungen siehe hiernach.
+23. August
+1997
+16. Dezember 2005
+12. Oktober
+1999
+27. Januar
+2000
+8. März
+1976
+2. März
+1998
+21. Dezember 1973
+17. Juli
+2000
+2. Dezember 1974
+3. Juni
+2006
+13. August
+1976
+10. August
+2000
+12. Oktober
+1993
+1. August
+1978
+21. August
+1982
+29. Juni
+1974
+13. Februar
+1979
+24. August
+1985
+1. Oktober
+1998
+13. März
+1995
+18. April
+1973
+30. September 1993
+10. Juni
+2003
+1. Januar
+1993
+15. Oktober
+1996
+24. August
+1974
+2. April
+2001
+10. Juni
+2003
+1. Oktober
+1988
+1. Januar
+1993
+18. Februar
+2000
+28. Mai
+1975
+18. Januar
+1983
+18. November 1982
+10. März
+1974
+18. April
+1973
+4. März
+1975
+4. März
+1975
+4. März
+1975
+4. März
+1975
+4. März
+1975
+4. März
+1975
 
 7
 
 0.231.172
 
 Urheberrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vietnam
+Zypern
+
+6. April
+25. Juni
+
+*
+
+Inkrafttreten
+
+2005 B
+1993 B
+
+6. Juli
+2005
+30. September 1993
+
+Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 China
