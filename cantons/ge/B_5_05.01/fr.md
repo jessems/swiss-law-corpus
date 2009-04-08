@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/169599/fr"
+version: "2009-04-09"
+source: "https://www.lexfind.ch/tolv/169601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -262,87 +262,54 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 1 jour (9)
 
-c)
+c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-naissance d’un enfant
+10 jours (17)
 
-5
-jours (4)
+d) décès du conjoint ou partenaire enregistré
 
-d)
+5 jours (9)
 
-dècès du conjoint ou partenaire enregistré
-
-5
-jours (9)
-
-e)
-
-décès d’un ascendant ou d’un descendant au 1 er degré
+e) décès d’un ascendant ou d’un descendant au 1 er degré
 
 5 jours
 
-f)
-
-décès d’un ascendant ou descendant au 2 e degré
+f) décès d’un ascendant ou descendant au 2 e degré
 
 3 jours
 
-g)
+g) décès d'un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
+2 jours (9)
 
-2
+h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
-h)
+1 jour (9)
 
-décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
-
-1
-
-i)
-
-décès d’un frère ou d’une sœur
+i) décès d’un frère ou d’une sœur
 
 2 jours
 
-j)
-
-décès d’un beau-frère ou d’une belle-sœur
+j) décès d’un beau-frère ou d’une belle-sœur
 
 2 jours
 
-k)
-
-décès d’un oncle, d’une tante, d’un neveu, d’une nièce
+k) décès d’un oncle, d’une tante, d’un neveu, d’une nièce
 
 1 jour
 
-l)
-
-décès d’une bru ou d’un gendre
+l) décès d’une bru ou d’un gendre
 
 2 jours
 
-m)
-
-déménagement (une seule fois par an)
+m) déménagement (une seule fois par an)
 
 2 jours
 
-n)
-
-1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
-obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
-
-jours (9)
-jour (9)
-
-6 ans)
-ou
-
-2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
-
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
+obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6
+ans)
+ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu’elle exerce une activité régulière faisant l’objet d’une rétribution
@@ -360,6 +327,8 @@ Art. 34A(4) Congé parental
 être conservée.
 2 A l'expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l'augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
 manière que pour les personnes en activité. (16)
+Art. 34B(17) Congé paternité supplémentaire
+Les membres du personnel ont droit à un congé paternité de 10 jours, supplémentaire à celui prévu à l’article 33, alinéa 1, lettre c, mais sans traitement.
 Art. 35 Congés syndicaux
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du personnel mandatés par les organisations syndicales et
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par ces organisations.
@@ -401,11 +370,11 @@ si l'Etat devait être mis abusivement à contribution en payant le traitement e
 cette période.
 
 Chapitre III Assurances
-
 Art. 42(7)
 Art. 43 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
+
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
 aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
@@ -483,6 +452,7 @@ Chapitre IV Traitement
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
+
 Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
@@ -557,12 +527,12 @@ exerçant une activité régulière faisant l’objet d’une rétribution mensu
 2 Dans ce cas, les articles 41 et 59 s’appliquent.
 
 Chapitre III Assurances
-
 Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
 Chapitre I Dispositions générales
 Art. 66 Dispositions générales
+
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
 professionnelle du 15 juin 2007.(12)
 2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
@@ -633,13 +603,13 @@ Chapitre IV Assurances
 Art. 81(7)
 
 Chapitre V Fin des rapports de service
-
 Art. 82 Résiliation des rapports de service
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
 
 Titre XI Dispositions particulières aux agents spécialisés
+
 Chapitre I Conditions
 Art. 83 Conditions
 Peut être engagée comme agent spécialisé toute personne, définie à l’article 8 de la loi, capable d’exercer ses droits civils.
@@ -769,8 +739,10 @@ vigueur
 01.10.2008
 
 18.12.2008
+01.04.2009
 
 01.01.2009
+09.04.2009
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -799,3 +771,4 @@ n.t. : 9/1, 11/1, 15/2, 15/4, 15/5, 16/2, 16/3, 24/2, 24/4, 29/1, 29/3, 36, 37/1
 85, 86/1, 93;
 a. : 49, 61
 16. n.t. : 34A/2, 37/3
+17. n. : 34B; n.t. : 33/1c
