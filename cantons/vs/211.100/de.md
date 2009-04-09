@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97858/de"
+version: "2009-04-10"
+source: "https://www.lexfind.ch/tolv/97868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 -1-
 
 Allgemeine Ausführungsverordnung
-zum Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch
+zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 vom 4. Oktober 2000
 ______________________________________________________________
 Der Staatsrat des Kantons Wallis
@@ -28,7 +27,7 @@ Art. 1
 Gegenstand
 Die vorliegende Verordnung enthält die Ausführungsbestimmungen zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch über:
 a) die Aufteilung der Zuständigkeiten innerhalb der Verwaltung;
-b) das Zivilstandswesen;
+b) …1
 c) die Aufsicht über die Stiftungen;
 d) die Adoption;
 e) den Auftrag zur Ehe- oder Partnerschaftsvermittlung;
@@ -46,17 +45,20 @@ b) die Vormundschaft;
 c) den Schutz der Minderjährigen;
 d) das Bodenrecht und das bäuerliche Bodenrecht;
 e) den Erwerb von Grundstücken durch Personen im Ausland;
-f) die amtliche Vermessung;
-g) die Pacht;
-h) der Arbeitsvertrag.
+1
+
+Aufgehoben durch Art. 21 der Zivilstandsverordnung vom 21. November 2007. Inkrafttreten am 1. Januar 2008 (GS/VS 2008, 216)
 
 211.100
--2Art. 3
+-2f) die amtliche Vermessung;
+g) die Pacht;
+h) der Arbeitsvertrag.
+Art. 3
 Gleichstellung von Mann und Frau
 Jede in der vorliegenden Verordnung benutzte Bezeichnung einer Person,
 eines Statuts, einer Funktion oder eines Berufes wird für Frau und Mann im
 gleichen Sinne verwendet.
-Art. 41
+Art. 4 2
 Aufteilung der Zuständigkeiten
 1
 Dem Departement für Sicherheit und Institutionen kommen folgende Aufgaben zu:
@@ -85,97 +87,26 @@ zu:
 a) die Durchsetzung der Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten sind,
 wenn die Vollziehung dieser Auflagen im Interesse des Kantons oder mehrerer Bezirke liegt (Art. 482 ZGB, 246 Abs. 2 OR);
 b) die Ermächtigung an Geldinstitute und Genossenschaften zur Annahme der
-Viehverpfändung (Art. 885 ZGB);
+2
+
+Fassung gemäss V vom 13. April 2005. Inkrafttreten am 1. Januar 2006 (GS/VS 2005,
+180)
+
+211.100
+-3Viehverpfändung (Art. 885 ZGB);
 c) die Bewilligung an Lagerhalter zur Ausgabe von Wertpapieren für die gelagerten Waren (Art. 482 OR);
 d) die Anerkennung der Pfrundanstalten und Genehmigung der Aufnahmebedingungen und der Hausordnung (Art. 522 und 524 OR);
 e) die Aussprechung einer Busse gegen denjenigen der in Verletzungen der
 Bestimmungen des Bundesrechts ein Warenpapier ausstellt (Art. 1155 Abs.
-
-211.100
--32 OR).
+2 OR).
+3
 Dem Departement für Gesundheit, Sozialwesen und Energie kommen folgende Aufgaben zu:
 a) das Erstellen von Normalarbeitsverträgen (Art. 359 bis 360 OR);
 b) die Ausdehnung eines Gesamtarbeitsvertrages (Art. 7 Abs. 2 des Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung des Anwendungsbereiches des Gesamtarbeitsvertrages erlaubt).
-3
 
-2. Abschnitt : Zivilstandswesen
-Art. 5
-Zuständige Behörden
-1
-Der Staatsrat:
-a) bezeichnet:
-– das Gebiet, den Sitz und die Anzahl der Zivilstandskreise;
-– das Statut der Zivilstandsbeamten, ihr Dienstverhältnis und die Modalitäten ihrer Ernennung;
-b) ernennt die Zivilstandsbeamten und ihre Stellvertreter.
-2
-Das Departement für Sicherheit und Institutionen, durch die Dienststelle für
-Zivilstandswesen (Dienststelle), übernimmt:
-a) die der Aufsichtsbehörde zustehenden Befugnisse im Bereich des Zivilstandswesens;
-b) die Befugnisse, welche das Bundesprivatrecht aufgrund einer ausdrücklichen Vorschrift des kantonalen Rechts der Aufsichtsbehörde vorbehält.
-3
-Die Dienststelle ist in allen Bereichen zuständig, welche das Gesetz nicht
-einer anderen Behörde zuordnet. Sie teilt ausserdem die ihr gemeldeten Todesfälle der Testamentszentrale mit.
-Art. 6
-Leistungen der Gemeinden
-Die Gemeinden der Zivilstandskreise stellen zu ihren Lasten ein würdiges
-Lokal für die Trauungen und zweckdienliche Räumlichkeiten zur Vornahme
-der übrigen zivilstandsamtlichen Verrichtungen zur Verfügung.
-Art. 7
-Amtssprache
-1
-Die Register werden in den Bezirken Goms, Brig, Visp, Raron und Leuk in
-deutscher Sprache geführt.
-2
-Sie werden in den Bezirken Siders, Sitten, Ering, Gundis, Martinach, Entremont, St-Maurice und Monthey in französischer Sprache geführt.
-Art. 8
-Öffnungszeiten
-1
-Die Amtsbüros sind von Montags bis Freitags, ausgenommen am Samstag
-und den Tagen, die zwischen zwei Feiertage fallen, von 8 bis 12 Uhr und von
-14 bis 18 Uhr geöffnet.
-2
-Der Zivilstandsbeamte kann in besonderen Fällen Ausnahmen beschliessen.
-Gegebenenfalls berechnet er eine höhere Gebühr.
-3
-An Sonn- und Feiertagen dürfen keine Trauungen stattfinden.
-
-211.100
--4Art. 9
-Burgerregister
-1
-Das Familienregister wird vom Zivilstandsbeamten in zwei Exemplaren geführt.
-2
-Das zweite Exemplar ist für die Burgerverwaltung bestimmt und dient ihr als
-Burgerregister. Die Burgerverwaltung ist im gleichen Masse wie der Zivilstandsbeamte an das Berufsgeheimnis gebunden.
-3
-Die Kosten für die Wiederanfertigung der Familienregister und für das Ordnen der alten Belege werden je zur Hälfte von der betreffenden Munizipalund Burgergemeinde getragen.
-4
-Die Burgerverwaltung übergibt dem Zivilstandsbeamten einmal jährlich das
-Registerdoppel zur Nachführung. Wenn Eintragungen im Original des Familienregisters und dem Doppel der Burgerschaft nicht übereinstimmen, ist das
-Original in den Händen des Zivilstandsbeamten massgebend.
-Art. 10
-Bestattungsbewilligung
-1
-Die Bestattungsbewilligung wird von dem Zivilstandsbeamten ausgestellt,
-der den Todesfall eingetragen hat.
-2
-In Ausnahmefällen kann der Gemeindepräsident die Bestattung vor der Anzeige an das Zivilstandsamt bewilligen. Er sorgt dafür, dass die Anzeige sobald als möglich nachgeholt wird.
-Art. 11
-Verfahren und Rechtsmittel
-1
-Das Verfahren vor den Zivilstandsämtern und den kantonalen Behörden wird
-durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-2
-Die Entscheide des Zivilstandsbeamten können mit Verwaltungsbeschwerde
-bei der kantonalen Aufsichtsbehörde angefochten werden.
-3
-Die auf Beschwerde hin erlassenen Entscheide der kantonalen Aufsichtsbehörde können mit einer Verwaltungsgerichtsbeschwerde beim Kantonsgericht
-angefochten werden.
-4
-Gegen die in erster Instanz gefällten Entscheide der kantonalen Aufsichtsbehörde können erhoben werden:
-a) eine Verwaltungsbeschwerde beim Staatsrat;
-b) eine Verwaltungsgerichtsbeschwerde beim Kantonsgericht, sofern die
-Verwaltungsgerichtsbeschwerde beim Bundesgericht zulässig ist.
+2. Abschnitt: Zivilstandswesen
+Art. 5 bis 11
+…3
 
 3. Abschnitt: Aufsicht über die Stiftungen
 Art. 12
@@ -187,9 +118,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch bestimmt.
 2
 Das Verfahren wird durch das Gesetz über das Verwaltungsverfahren und
 die Verwaltungsrechtspflege geregelt.
-
-211.100
--5Art. 13
+Art. 13
 Bezeichnung der zuständigen Behörden
 1
 Bei der Eintragung der Stiftung bezeichnet der Vorsteher des Handelsregisteramtes von Amtes wegen die für die Aufsicht zuständige Behörde und holt
@@ -206,15 +135,19 @@ Art. 14
 Intervention
 1
 Auf Klage oder Anzeige hin interveniert die Aufsichtsbehörde von Amtes
-wegen. Ihre Intervention befreit die Stiftungsorgane nicht von ihrer Verantwortlichkeit.
+wegen. Ihre Intervention befreit die Stiftungsorgane nicht von ihrer Verant3
+
+Aufgehoben durch Art. 21 der Zivilstandsverordnung vom 21. November 2007. Inkrafttreten am 1. Januar 2008 (GS/VS 2008, 216)
+
+211.100
+-4wortlichkeit.
 2
 Zur Klage berechtigt ist derjenige, der ein bestimmtes persönliches Interesse
 an der Kontrolle der Tätigkeit der Stiftungsorgane hat und nicht auf dem Klageweg vor den Zivilrichter gelangen kann. Der Kläger gilt als Partei.
 3
 Jedermann kann der Aufsichtsbehörde zu jeder Zeit Sachverhalte, die eine
 Intervention ihrerseits erfordert, anzeigen.
-Art. 151
-Aufgaben der Aufsichtsbehörde
+Art. 15 4 Aufgaben der Aufsichtsbehörde
 1
 Die Aufsichtsbehörde übernimmt die im Bundeszivilrecht vorgesehenen
 Aufgaben. Sie hat dafür zu sorgen, dass die Stiftungen gemäss dem Gesetz,
@@ -238,10 +171,7 @@ der Stiftung vorzuschlagen;
 i) kann sie die Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen (Art. 83a ZGB);
 j) kann sie unwesentliche Änderungen der Stiftungsurkunde vornehmen (Art.
 86b ZGB).
-
-211.100
--63
-
+3
 Die Intervention der Aufsichtsbehörde befreit die Stiftungsorgane nicht von
 ihrer Verantwortlichkeit.
 Art. 16
@@ -252,7 +182,13 @@ nach Abschluss eines jeden Rechnungsabschlusses die Bilanz, die Gewinnund Verlus
 unterbreiten.
 2
 Unter Beachtung des Verhältnismässigkeitsprinzips verfügt die Aufsichtsbehörde bei der Ausübung ihrer Aufsichtsaufgaben über umfangreiche Befugnisse, insbesondere:
-a) hat sie Zugang zu allen Büchern, Registern, Berichten, Protokollen, Dokumenten und Korrespondenzen der Stiftungen;
+a) hat sie Zugang zu allen Büchern, Registern, Berichten, Protokollen, Do4
+
+Fassung gemäss V vom 13. April 2005. Inkrafttreten am 1. Januar 2006 (GS/VS 2005,
+180)
+
+211.100
+-5kumenten und Korrespondenzen der Stiftungen;
 b) kann sie Untersuchungen und Rechnungsgutachten, gegebenenfalls auf
 Kosten der Stiftungen, vornehmen oder durchführen lassen;
 c) kann sie Weisungen von allgemeinverbindlicher oder besonderer Tragweite an den Stiftungsrat oder die Kontrollorgane erlassen;
@@ -285,10 +221,7 @@ Art. 19
 Untersuchung
 1
 Die Dienststelle prüft von Amtes wegen, ob die gesetzlichen Voraussetzungen der Adoption erfüllt sind.
-
-211.100
--72
-
+2
 Wenn das Adoptionsgesuch nicht aus einem anderen Grund abgewiesen
 werden muss, ist die Dienststelle zuständig für:
 a) die Einregistrierung der Zustimmung eines Elternteils zur Adoption, welche nicht vorgängig der Vormundschaftsbehörde angezeigt wurde (Art.
@@ -301,7 +234,9 @@ Die Dienststelle überträgt die Untersuchung des sozialen Umfeldes an das
 zuständige Amt des mit der Jugend befassten Departements und versichert
 sich, dass der Bericht über alle wesentlichen Umstände orientiert (Art. 268a
 ZGB).
-Art. 20
+
+211.100
+-6Art. 20
 Entscheid
 1
 Die Dienststelle unterbreitet das vollständige Adoptionsdossier, inklusive
@@ -315,8 +250,7 @@ Das Jugendgesetz und das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 
 zum Erlass der Entscheide und Massnahmen, vorgesehen in:
 a) der Verordnung über die Aufnahme von Pflegekindern;
 b) der Verordnung über die Adoptionsvermittlung.
-Art. 222
-Beschwerden
+Art. 22 5 Beschwerden
 1
 Die Entscheide eines Departements im Bereich der Adoption, der Aufnahme
 von Pflegekindern oder der Vermittlertätigkeit unterliegen der Verwaltungsbeschwerde an den Staatsrat.
@@ -335,10 +269,7 @@ Zuständige Behörden
 Die Erteilung, die Ernennung, der Entzug und die Aufhebung der Bewilligung zur berufsmässige Ausübung der Tätigkeit der Ehe- oder Partnerschaftsvermittlung im Sinne der Bundesverordnung untersteht dem Verwaltungs- und
 Rechtsdienst des Departements für Sicherheit und Institutionen (nachfolgend :
 Dienststelle).
-
-211.100
--82
-
+2
 Diese Tätigkeit wird durch die Dienststelle und die Kantonspolizei beaufsichtigt.
 3
 Die Behörde, die im Rahmen ihrer amtlichen Tätigkeit einen Verstoss gegen
@@ -346,7 +277,13 @@ die Bestimmungen des Bundes- oder Kantonsrechts über den Auftrag zur Eheoder zu
 4
 Die Dienststelle ist in allen Bereichen zuständig, welche das Gesetz nicht
 einer anderen Behörde zuordnet.
-Art. 24
+5
+
+Fassung gemäss V vom 11. Oktober 2006. Inkrafttreten am 1. Januar 2007 (GS/VS
+2006, 66)
+
+211.100
+-7Art. 24
 Prüfung des Bewilligungsgesuches
 1
 Das Bewilligungsgesuch muss schriftlich bei der Dienststelle eingereicht
@@ -381,15 +318,15 @@ b) sich verpflichten, die Kaution nur mit Zustimmung der Dienststelle freizugebe
 Der durch die Bundesverordnung festgelegte Mindestbetrag der Kaution
 betrifft eine nebenberuflich, unregelmässig, ohne öffentliche Werbung betriebene Vermittlungstätigkeit in den nahe der Schweiz gelegenen Ländern.
 4
-Damit die Dienststelle den Betrag der Kaution festlegen kann, muss der Gesuchsteller angeben, ob er die Vermittlungstätigkeit haupt- oder nebenberuf-
-
-211.100
--9lich, regelmässig oder unregelmässig, mit oder ohne öffentliche Werbung,
+Damit die Dienststelle den Betrag der Kaution festlegen kann, muss der Gesuchsteller angeben, ob er die Vermittlungstätigkeit haupt- oder nebenberuflich, regelmässig oder unregelmässig, mit oder ohne öffentliche Werbung,
 selbständig oder im Dienst oder Auftrag einer Drittperson, betreiben will.
 Art. 26
 Verfahren
 Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 gilt für alle von der Dienststelle in Anwendung der Bundes- und Kantonsgesetzgebung über den Auftrag zur Ehe- und zur Partnerschaftsvermittlung getroffenen Entscheide.
+
+211.100
+-8-
 
 6. Abschnitt: Handelsregister
 Art. 27
@@ -406,8 +343,9 @@ Martinach, Entremont, St-Maurice und Monthey zuständig.
 Das Handelsregister wird im ersten Kreis in deutscher Sprache und in den
 beiden anderen Kreisen in französischer Sprache geführt.
 3
-Die Amtslokale sind an den Werktagen, ausgenommen am Samstag und den
-zwischen zwei Feiertage fallenden Tagen, von 8 bis 12 Uhr geöffnet.
+Der Vorsteher legt die Öffnungszeiten der Amtslokale nach den Bedürfnissen der Benutzer fest. Die Amtslokale sind für die Öffentlichkeit obligatorisch
+an den Werktagen, ausgenommen am Samstag und an den Feiertagen, von 14
+bis 17 Uhr geöffnet. 6
 Art. 28
 Direktion
 1
@@ -434,15 +372,19 @@ folgenden Bestimmungen entspricht.
 Alle Vorgänge eines Amtes werden in einer speziellen Betriebsbuchhaltung
 verbucht. Der Vorsteher erwirbt den Erlös im Rahmen der durch den Staatsratsbeschluss festgelegten Begrenzung.
 3
-Der Vorsteher hat so viele Mitarbeiter einzustellen, wie es das Arbeitsvolumen erfordert. Der Vorsteher stellt das Personal an und entlohnt es im Rah-
-
-211.100
-- 10 men der durch den Staatsratsbeschluss festgelegten Begrenzung.
+Der Vorsteher hat so viele Mitarbeiter einzustellen, wie es das Arbeitsvolumen erfordert. Der Vorsteher stellt das Personal an und entlohnt es im Rahmen der durch den Staatsratsbeschluss festgelegten Begrenzung.
 4
 Der Vorsteher kann keine andere hauptberufliche Erwerbstätigkeit ausüben.
 Die Ausübung jeder entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung des Staatsrates; diese wird verweigert, wenn die Beschäftigung die
 Amtsführung beeinträchtigt.
-5
+6
+
+Fassung gemäss V vom 1. April 2009. Inkrafttret en am 10. April 2009 (Abl. Nr.
+15/2009)
+
+211.100
+-95
+
 Im Rahmen des Rückgriffs des Kantons, im Sinne von Artikel 14 des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
 Amtsträger, hat der Vorsteher für die fehlerhaften Handlungen seines Mitarbeiters gemäss den Bestimmungen des Obligationenrechts über die Haftung
 des Geschäftsherrn einzustehen. Vorbehalten bleibt die persönliche Haftung
@@ -478,17 +420,22 @@ fest und bestimmt die anzubringenden Korrekturmassnahmen.
 Die Entscheide des kantonalen Finanzinspektorates sind vollstreckbar, sofern
 sie nicht innert 30 Tagen seit ihrer Eröffnung mit Beschwerde an den Staatsrat
 angefochten werden.
-Art. 323
-Kantonale Aufsichtsbehörde
+Art. 32 7 Kantonale Aufsichtsbehörde
 1
 Das für die Sicherheit zuständige Departement ist die für die Aufsicht über
 das Handelsregister im ganzen Kanton zuständige Behörde.
+2
+Es führt alle durch das Bundesgesetz der kantonalen Aufsichtsbehörde übertragenen Aufgaben aus.
+
+7
+
+Fassung gemäss V vom 24. Oktober 2007. Inkrafttreten am 1. Januar 2008 (Abl. Nr.
+44/2007)
 
 211.100
-- 11 2
+- 10 8
 
-Es führt alle durch das Bundesgesetz der kantonalen Aufsichtsbehörde übertragenen Aufgaben aus.
-Art. 333
+Art. 33
 Verfahren
 1
 Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz
@@ -498,7 +445,7 @@ auf Entscheide über Ordnungsbussen nicht anwendbar.
 2
 Die Entscheide der kantonalen Aufsichtsbehörde können bei einem Richter
 des Kantonsgerichtes angefochten werden.
-Art. 33a3 Beschwerde gegen Entscheide des Handelsregisteramtes
+Art. 33a 9 Beschwerde gegen Entscheide des Handelsregisteramtes
 1
 Ein Richter des Kantonsgerichtes entscheidet über Beschwerden gegen Entscheide des Handelsregisteramtes.
 2
@@ -534,11 +481,18 @@ Bundesvorschriften vom Staat bereitgestellt und vom Vorsteher des Betreibungsamt
 2
 Der Vorsteher erhebt eine Gebühr:
 a) für die Eintragungen, Zustellungen, Erstellung der Schriftstücke, Mitteilungen, Auskünfte, öffentliche Bekanntmachungen, Wegentschädigungen
-und Auslagen, in sinngemässer Anwendung der Artikel 7, 9 bis 15 und 42
-der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und
+8
+
+Fassung gemäss V vom 24. Oktober 2007. Inkrafttreten am 1. Januar 2008 (Abl. Nr.
+44/2007)
+9
+Eingefügt durch V vom 24. Oktober 2007. Inkrafttreten am 1. Januar 2008 (Abl. Nr.
+44/2007)
 
 211.100
-- 12 Konkurs;
+- 11 und Auslagen, in sinngemässer Anwendung der Artikel 7, 9 bis 15 und 42
+der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und
+Konkurs;
 b) für die Erteilung von Bewilligungen gemäss dem Gesetz betreffend den
 Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden.
 3
@@ -575,10 +529,10 @@ Aufsicht über die beruflichen Vorsorgeeinrichtungen
 Die Artikel 1 Buchstaben b und c, 2 Buchstaben a bis c, 3 Absatz 2, 13 bis 16
 und 20 bis 23 des Dekretes betreffend die Aufsicht über die Stiftungen und die
 Einrichtungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
-vom 14. November 1988 bestehen in folgender Form weiter:
 
 211.100
-- 13 Neuer Titel:
+- 12 vom 14. November 1988 bestehen in folgender Form weiter:
+Neuer Titel:
 Einführungsgesetz zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 14. November 1988
 Neue Einleitung:
 Eingesehen das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
@@ -588,37 +542,15 @@ auf Antrag des Staatsrates,
 Neue Nummerierung der vorgenannten Artikel: Artikel 1 bis Artikel 11.
 Art. 42
 Inkrafttreten
-Die vorliegende Verordnung tritt nach Genehmigung durch den Bund und
+Die vorliegende Verordnung tritt nach Genehmigung durch den Bund 10 und
 Veröffentlichung im Amtsblatt am 1. Januar 2001 in Kraft.
 So angenommen im Staatsrat zu Sitten, den 4. Oktober 2000
 Der Präsident des Staatsrates: Jean-René Fournier
 Der Staatskanzler: Henri v. Roten
-Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am
-27. Oktober 2000.
-Die Änderungen vom 13. April 2005 wurden am 6. Mai 2005 genehmigt.
-Titel und Änderungen
-Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 4. Oktober 2000
-1
-Änderung vom 13. April 2005: n.W.: Art. 4, 15
-2
-Änderung vom 11. Oktober 2006: n.W.: Art. 22
-3
-Änderung vom 24. Oktober 2007: n.: Art. 33a;
-n.W.: Art. 32, 33
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
+10
 
-In Kraft
-
-GS/VS 2000, 179
-GS/VS 2005, 180
-GS/VS 2006, 66
-
-1.1.2001
-1.1.2006
-1.1.2007
-
-Abl. Nr. 44/2007
-
-1.1.2008
+Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am 27. Oktober
+2000. Die Änderungen vom 13. April 2005 wurden am 6. Mai 2005, diejenigen vom 21.
+November 2007 am 22. Januar 2008 und diejenigen vom 1. April 2009 am 1. Juni 2009
+genehmigt.
