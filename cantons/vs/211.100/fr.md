@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97858/fr"
+version: "2009-04-10"
+source: "https://www.lexfind.ch/tolv/97868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Article premier Objet
 La présente ordonnance énonce les dispositions d’exécution de la loi
 d’application du code civil suisse concernant:
 a) la répartition des compétences au sein de l'administration;
-b) l'état civil;
+b) …1
 c) la surveillance des fondations;
 d) l'adoption;
 e) le mandat en mariage ou en partenariat;
@@ -47,16 +47,19 @@ c) la protection des mineurs;
 d) le droit foncier et le droit foncier rural;
 e) l'acquisition d'immeubles par des personnes à l'étranger;
 f) la mensuration officielle;
-g) le bail à ferme;
-h) le contrat de travail.
+1
+
+Abrogé par l’article 21 de l’ordonnance sur l’état civil du 21 novembre 2007. En vigueur depuis le 1 er janvier 2008 (RO/VS 2008, 209)
 
 211.100
--2Art. 3
+-2g) le bail à ferme;
+h) le contrat de travail.
+Art. 3
 Egalité des sexes
 Toute désignation de personne, de statut, de fonction ou de profession utilisée
 dans la présente ordonnance s'applique indifféremment aux femmes et aux
 hommes.
-Art. 41
+Art. 4 2
 Répartition des compétences
 1
 Relèvent du département de la sécurité et des institutions les attributions
@@ -89,99 +92,26 @@ ou plusieurs districts (art. 482 CCS, 246 al. 2 CO);
 b) autoriser les établissements de crédit et des sociétés coopératives à pratiquer l'hypothèque sur le bétail (art. 885 CCS);
 c) autoriser les entrepositaires à émettre des papiers-valeurs pour les marchandises entreposées (art. 482 CO);
 d) reconnaître les asiles d'entretien viager et approuver leurs conditions d'admission et leurs règlements d'ordre intérieur (art. 522 et 524 CO);
-e) prononcer l'amende à l'encontre de celui qui émet un titre représentatif de
+
+2
+
+Nouvelle teneur selon l’O du 13 avril 2005. En vigueur depuis le 1er janvier 2006
+(RO/VS 2005, 175)
+
+211.100
+-3e) prononcer l'amende à l'encontre de celui qui émet un titre représentatif de
 marchandises en violation des dispositions du droit fédéral (art. 1155 al. 2
 CO).
 3
-Relèvent du département de la santé, des affaires sociales et de l'énergie :
+Relèvent du département de la santé, des affaires sociales et de l'énergi e:
 a) établir des contrats-types de travail (art. 359 à 360 CO);
-
-211.100
--3b) étendre une convention collective de travail (art. 7 al. 2 de la loi fédérale
+b) étendre une convention collective de travail (art. 7 al. 2 de la loi fédérale
 du 28 septembre 1956 permettant d'étendre le champ d'application de la
 convention collective de travail).
 
 Section 2: Etat civil
-Art. 5
-Autorités compétentes
-1
-Le Conseil d'Etat:
-a) arrête:
-– le territoire, le siège et le nombre d'arrondissements de l'état civil;
-– le statut des officiers de l'état civil, leurs rapports de service et les modalités de leur nomination;
-b) nomme les officiers de l'état civil et leurs suppléants.
-2
-Le département de la sécurité et des institutions, qui agit par l'intermédiaire
-du service cantonal de l'état civil (service), exerce:
-a) les attributions conférées à l'autorité de surveillance en matière d'état civil;
-b) les compétences que le droit privé fédéral réserve à l'autorité de surveillance en vertu d'une disposition expresse du droit cantonal.
-3
-Le service exerce toutes les compétences que la loi n'attribue pas à une autre
-autorité; en outre, il communique à la centrale des testaments les décès portés
-à sa connaissance.
-Art. 6
-Prestations des communes
-Les communes de siège des arrondissements de l'état civil fournissent à leurs
-frais un local convenable pour la célébration des mariages et des locaux appropriés pour les autres opérations.
-Art. 7
-Langue officielle
-1
-Les registres sont tenus en langue allemande dans les districts de Conches,
-Brigue, Viège, Rarogne et Loèche.
-2
-Ils sont tenus en langue française dans les districts de Sierre, Sion, Hérens,
-Conthey, Martigny, Entremont, St-Maurice et Monthey.
-Art. 8
-Heures d'ouverture
-1
-Les bureaux de l'office sont ouverts au public, du lundi au vendredi, en principe de 8 heures à 12 heures et de 14 heures à 18 heures, sauf le samedi et les
-jours tombant entre deux jours fériés.
-2
-L'officier de l'état civil peut, dans des cas particuliers, décider des dérogations; le cas échéant, il perçoit un émolument majoré.
-3
-Aucun mariage ne peut être célébré le dimanche et les jours fériés.
-Art. 9
-Registre des bourgeois
-1
-Le registre des familles est tenu par l'officier de l'état civil en double exemplaire.
-2
-Le second exemplaire est destiné à l'autorité bourgeoisiale et tient lieu de
-registre des bourgeois. L'autorité bourgeoisiale est tenue au secret profession-
-
-211.100
--4nel au même titre que l'officier de l'état civil.
-3
-Les frais de reconstitution des registres des familles et le classement des anciennes pièces justificatives sont supportés par moitié par la commune et la
-bourgeoisie intéressées.
-4
-Une fois par année au moins, l'autorité bourgeoisiale remet le double à l'officier de l'état civil pour y transcrire les nouvelles inscriptions portées dans
-l'original. En cas de doute sur la véracité des faits enregistrés, l'exemplaire
-original du registre des familles, en mains de l'officier de l'état civil, fait foi
-des faits qu'il constate.
-Art. 10
-Permis d'inhumer ou d'incinérer
-1
-Le permis d'inhumer ou d'incinérer est délivré par l'officier de l'état civil qui
-a inscrit le décès.
-2
-Dans les cas exceptionnels, le président de la commune peut autoriser l'inhumation ou l'incinération du corps avant la déclaration du décès à l'état civil,
-et pourvoit à ce que celle-ci intervienne le plus tôt possible.
-Art. 11
-Procédure et voies de droit
-1
-La procédure devant les offices de l'état civil et les autorités cantonales est
-régie par la loi sur la procédure et la juridiction administratives.
-2
-Les décisions de l'officier de l'état civil sont susceptibles d'un recours administratif à l'autorité cantonale de surveillance.
-3
-Les décisions de l'autorité cantonale de surveillance, rendues sur recours,
-sont susceptibles d'un recours de droit administratif au Tribunal cantonal.
-4
-Les décisions de l'autorité cantonale de surveillance, rendues en première
-instance, sont susceptibles:
-a) d'un recours administratif au Conseil d'Etat;
-b) d'un recours de droit administratif au Tribunal cantonal lorsque le recours
-de droit administratif au Tribunal fédéral est recevable.
+Art. 5 à 11
+…3
 
 Section 3: Surveillance des fondations
 Art. 12
@@ -202,10 +132,7 @@ fait confirmer par elle l'acceptation de cette tâche.
 Le préposé au registre du commerce décide de la compétence en matière de
 surveillance à l'endroit d'une fondation constituée par un testament n'indiquant
 pas les organes de celle-ci ou son mode d'administration.
-
-211.100
--53
-
+3
 En cas de modification du but de la fondation, le département compétent
 désigne l'autorité chargée d'exercer, à l'avenir, la surveillance.
 Art. 14
@@ -220,8 +147,12 @@ de l'action devant le juge civil. Le plaignant a qualité de partie.
 3
 Chacun peut dénoncer en tout temps à l'autorité de surveillance les faits qui
 appellent une intervention de cette dernière.
-Art. 151
-Tâches de l'autorité de surveillance
+3
+
+Abrogé par l’article 21 de l’ordonnance sur l’état civil du 21 novembre 2007. En vigueur depuis le 1 er janvier 2008 (RO/VS 2008, 209)
+
+211.100
+-4Art. 15 4 Tâches de l'autorité de surveillance
 1
 L'autorité de surveillance assume les tâches prévues par le droit civil fédéral.
 Elle veille à ce que les fondations soient administrées conformément à la loi, à
@@ -255,9 +186,7 @@ compte de pertes et profits, le rapport de gestion ainsi que le rapport de véri
 2
 Dans l'exercice des tâches de surveillance, l'autorité dispose, en respectant le
 principe de proportionnalité, des pouvoirs les plus étendus, notamment:
-
-211.100
--6a) elle a accès à tous les livres, registres, rapports, procès-verbaux, documents
+a) elle a accès à tous les livres, registres, rapports, procès-verbaux, documents
 et correspondances des fondations;
 b) elle peut procéder ou faire procéder, le cas échéant, aux frais de la fondation, à des enquêtes et à des expertises comptables;
 c) elle peut édicter des directives de portée générale ou particulière à l'égard
@@ -265,7 +194,13 @@ du conseil de fondation ou des organes de contrôle;
 d) elle peut prendre toute mesure conservatoire, avertir, menacer ou destituer
 les membres des organes de fondation ou certains d'entre eux et en nommer
 d'autres, en cas de carence, d'incapacité ou d'inobservation des prescriptions régissant leur activité;
-e) elle peut mandater, aux frais de la fondation, des tiers chargés d'ouvrir une
+4
+
+Nouvelle teneur selon l’O du 13 avril 2005. En vigueur depuis le 1er janvier 2006
+(RO/VS 2005, 175)
+
+211.100
+-5e) elle peut mandater, aux frais de la fondation, des tiers chargés d'ouvrir une
 action civile en responsabilité contre les organes coupables de manquements dans la gestion du patrimoine.
 Art. 17
 Administration de la fortune – Principes généraux
@@ -279,7 +214,7 @@ d) la couverture des besoins prévisibles de liquidités.
 2
 L'autorité de surveillance peut édicter des directives concernant l'administration des valeurs pécuniaires.
 
-Section 4 : Adoption
+Section 4: Adoption
 Art. 18
 Requête
 1
@@ -304,22 +239,21 @@ CCS).
 Le service confie l'enquête d'évaluation sociale à l'office compétent du
 département dont relève la jeunesse et s'assure que son rapport renseigne sur
 tous les faits déterminants (art. 268a CCS).
-
-211.100
--7Art. 20
+Art. 20
 Décision
 1
 Le service soumet le dossier complet d'adoption, accompagné de son préavis,
 au chef du département de la sécurité et des institutions pour décision.
 2
 Il procède aux notifications et communications de la décision selon les prescriptions du droit privé fédéral.
-Art. 21
+
+211.100
+-6Art. 21
 Placement en vue d'adoption – Activité d'intermédiaire
 La loi en faveur de la jeunesse et la loi d'application du code civil suisse désignent l'autorité compétente et la procédure applicable pour prendre les décisions et mesures prévues par:
 a) l'ordonnance réglant le placement d'enfants;
 b) l'ordonnance sur l'activité d'intermédiaire en vue de l'adoption.
-Art. 222
-Recours
+Art. 22 5 Recours
 1
 Les décisions d'un département en matière d'adoption, de placement d'enfant
 ou d'activité d'intermédiaire sont susceptibles d'un recours administratif au
@@ -355,13 +289,17 @@ Instruction de la demande d'autorisation
 La demande d'autorisation doit être présentée au service, par écrit, et satisfaire aux exigences de l'article 5 de l'ordonnance fédérale.
 2
 Afin d'établir que l'activité sera exercée consciencieusement et conformément au droit, le requérant doit:
-
-211.100
--8a) déposer un modèle de contrat renseignant sur les droits et les obligations
+a) déposer un modèle de contrat renseignant sur les droits et les obligations
 du mandant et du mandataire (art. 406d CO);
 b) exposer de quelle manière il s'acquittera de son devoir d'information et de
 protection des données (art. 406g CO);
-c) s'engager à annoncer, sans délai et par écrit, toute modification des indications mentionnées dans la demande d'autorisation, et à présenter un rapport
+5
+
+Nouvelle teneur selon l’O du 11 octobre 2006. En vigueur depuis le 1er janvier 2007
+(RO/VS 2006, 63)
+
+211.100
+-7c) s'engager à annoncer, sans délai et par écrit, toute modification des indications mentionnées dans la demande d'autorisation, et à présenter un rapport
 annuel d'activité sur la marche des affaires et leur extension prévisible (art.
 16 ordonnance fédérale);
 d) attester que les personnes responsables de l'activité de courtage connaissent
@@ -399,21 +337,22 @@ Organisation
 La tenue du registre du commerce s'opère par arrondissements:
 a) l'office du premier arrondissement, avec siège à Brigue, exerce ses compétences dans les districts de Conches, Rarogne oriental, Brigue, Viège, Rarogne occidental et Loèche;
 b) l'office du deuxième arrondissement, avec siège à Sion, exerce ses compétences dans les districts de Sierre, Sion, Hérens et Conthey;
-
-211.100
--9c) l'office du troisième arrondissement, avec siège à Saint-Maurice, exerce
+c) l'office du troisième arrondissement, avec siège à Saint-Maurice, exerce
 ses compétences dans les districts de Martigny, Entremont, Saint-Maurice
 et Monthey.
-2
+
+211.100
+-82
+
 Le registre du commerce est tenu en langue allemande dans le premier arrondissement, et en langue française dans les deux autres arrondissements.
 3
-Les bureaux du registre sont ouverts au public les jours ouvrables de 8 heures à 12 heures, sauf le samedi et les jours tombant entre deux jours fériés.
+Le préposé fixe les heures d'ouverture des bureaux du registre en tenant
+compte des besoins des usagers. Les bureaux sont obligatoirement accessibles
+au public les jours de semaine entre 14 heures et 17 heures, sauf le samedi et
+les jours fériés. 6
 Art. 28
-
 Direction
-
 1
-
 Chaque office est dirigé par un préposé nommé par le Conseil d'Etat pour la
 période administrative.
 2
@@ -455,8 +394,13 @@ la responsabilité personnelle du collaborateur.
 Le préposé et le substitut doivent être au bénéfice d'une assurance responsabilité civile suffisante. Ils sont tenus de fournir des sûretés pour garantir la
 réparation d'un préjudice pour la part non couverte par l'assurance responsabilité civile. Le Conseil d'Etat fixe, par voie d'arrêté, les modalités de ces garanties.
 
+6
+
+Nouvelle teneur selon l’O du 1er avril 2009. En vigueur depuis le 10 avril 2009 (BO
+No 15/2009)
+
 211.100
-- 10 7
+-97
 
 Le Conseil d'Etat fixe, par voie d'arrêté:
 a) le revenu minimal garanti ainsi que le revenu maximal du préposé;
@@ -487,15 +431,13 @@ arrête les mesures correctrices à apporter.
 Les décisions de l'Inspection cantonale des finances deviennent exécutoires
 si elles ne font pas l'objet, dans les 30 jours dès leur notification, d'un recours
 auprès du Conseil d'Etat.
-Art. 323
-Autorité cantonale de surveillance
+Art. 32 7 Autorité cantonale de surveillance
 1
 Le département dont relève la sécurité est l'autorité chargée de la surveillance du registre du commerce dans l'ensemble du canton.
 2
 Il exerce toutes les tâches assignées par le droit fédéral à l'autorité cantonale
 de surveillance.
-Art. 333
-Procédure
+Art. 33 8 Procédure
 1
 La procédure devant l'autorité cantonale de surveillance est régie par la loi
 sur la procédure et la juridiction administratives; toutefois, les dispositions de
@@ -503,15 +445,25 @@ la procédure sommaire en droit pénal administratif ne s'appliquent pas au pron
 2
 Les décisions de l'autorité cantonale de surveillance sont susceptibles de
 recours à un juge du Tribunal cantonal.
-Art. 33a3 Recours contre les décisions de l'office du registre du commerce
+
+7
+
+Nouvelle teneur selon l’O du 24 octobre 2007. En vigueur depuis le 1er janvier 2008
+(BO No 44/2007)
+8
+Nouvelle teneur selon l’O du 24 octobre 2007. En vigueur depuis le 1er janvier 2008
+(BO No 44/2007)
+
+211.100
+- 10 9
+
+Art. 33a Recours contre les décisions de l'office du registre du commerce
 1
 Un juge du Tribunal cantonal connaît des recours contre les décisions de
 l'office du registre du commerce.
 2
 Il statue en procédure sommaire.
-
-211.100
-- 11 Art. 34
+Art. 34
 Publication au Bulletin officiel
 1
 Après leur parution dans la Feuille officielle suisse du commerce, les inscriptions au registre du commerce sont publiées au Bulletin officiel.
@@ -549,7 +501,14 @@ b) en se conformant à la loi fixant le tarif des frais et dépens devant les au
 Pour les offices des poursuites et faillites étatisés, les émoluments sont attribués à la caisse de l'Etat; pour les offices des poursuites et faillites en régie,
 les émoluments sont attribués au préposé dans les limites de la législation
 spéciale.
-Art. 38
+
+9
+
+Introduit par l’O du 24 octobre 2007. En vigueur depuis le 1er janvier 2008 (BO No
+44/2007)
+
+211.100
+- 11 Art. 38
 Taux hypothécaire maximum
 En cas de situation économique difficile, le Conseil d'Etat peut, par voie d'arrêté, fixer un taux d'intérêt hypothécaire maximum.
 
@@ -558,9 +517,7 @@ Art. 39
 Dispositions transitoires
 1
 Les procédures déjà introduites lors de l'entrée en vigueur de la présente
-
-211.100
-- 12 ordonnance sont poursuivies jusqu'à décision selon l'ancien droit.
+ordonnance sont poursuivies jusqu'à décision selon l'ancien droit.
 2
 La procédure de recours est, en revanche, régie par la présente ordonnance.
 Toutefois, si, en vertu des nouvelles dispositions, le recours doit être adressé à
@@ -585,7 +542,7 @@ Art. 41
 Surveillance des institutions de prévoyance professionnelle
 Les articles premier lettres b et c, 2 lettres a à c, 3 alinéa 2, 13 à 16 et 20 à 23
 du décret concernant la surveillance des fondations et des institutions de prévoyance professionnelle vieillesse, survivants et invalidité, du 14 novembre
-1988, subsistent sous la forme suivante :
+1988, subsistent sous la forme suivante:
 Nouveau titre:
 Loi d'application de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité du 14 novembre 1988
 Nouveau préambule:
@@ -594,43 +551,19 @@ invalidité du 25 juin 1982;
 vu les articles 31, alinéa 3, chiffre 1 et 42, alinéa 2 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
 Nouvelle numérotation des articles précités: Article premier à Art. 11.
-Art. 42
+
+211.100
+- 12 Art. 42
 Entrée en vigueur
 La présente ordonnance entre en vigueur au 1er janvier 2001 après avoir été
-approuvée par la Confédération et publiée au Bulletin officiel.
+approuvée par la Confédération 10 et publiée au Bulletin officiel.
 Ainsi adopté en Conseil d'Etat à Sion, le 4 octobre 2000.
 Le président du Conseil d'Etat: Jean-René Fournier
 Le chancelier d'Etat: Henri v. Roten
 
-211.100
-- 13 Approuvé par le Département fédéral de justice et police le 27 octobre 2000.
-Les modifications du 13 avril 2005 ont été approuvées le 6 mai 2005.
-Intitulé et modifications
-O générale d’exécution de la loi d’application
-du code civil suisse du code civil suisse du
-4 octobre 2000
-1
-modification du 13 avril 2005: n.t: art. 4, 15
-2
-modification du 11 octobre 2006: n.t.: art. 22
-3
-modification du 24 octobre 2007: n.: art. 33a;
-n.t.: art. 32, 33
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+10
 
-Publication
-
-Entrée en
-vigueur
-
-RO/VS 2000, 176
-RO/VS 2005, 175
-RO/VS 2006, 63
-
-1.1.2001
-1.1.2006
-1.1.2007
-
-BO No 44/2007
-
-1.1.2008
+Approuvé par le Département fédéral de justice et police le 27 octobre 2000. Les
+modifications du 13 avril 2005 ont été approuvées le 6 mai 2005, les modifications du
+21 novembre 2007 le 22 janvier 2008 et les modifications du 1er avril 2009 le 1er juin
+2009.
