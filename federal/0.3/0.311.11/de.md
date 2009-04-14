@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes"
 lang: "de"
-version: "2006-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20060224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20060224-de-pdf-a.pdf"
+version: "2009-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20090415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20090415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 7. September 2000
 Für die Schweiz in Kraft getreten am 6. Dezember 2000
 
-(Stand am 16. Mai 2006)
+(Stand am 15. April 2009)
 
 Die Vertragsparteien,
 Nach Erwägung der Erklärung, die von der Generalversammlung der Vereinten
@@ -46,8 +46,7 @@ Tötung von Mitgliedern der Gruppe;
 
 b)
 
-Verursachung von schwerem körperlichem oder seelischem Schaden an
-Mitgliedern der Gruppe;
+Verursachung von schwerem körperlichem oder seelischem Schaden an Mitgliedern der Gruppe;
 
 c)
 
@@ -148,8 +147,7 @@ hinterlegen.
 Art. XII
 Eine Vertragschliessende Partei kann jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen die Anwendung dieser Konvention auf alle oder
 eines der Gebiete erstrecken, für deren auswärtige Angelegenheiten diese Vertragschliessende Partei verantwortlich ist.
-Art. XIII
-An dem Tag, an dem die ersten zwanzig Ratifikations- oder Beitrittsurkunden hinterlegt sind, erstellt der Generalsekretär ein Protokoll und übermittelt jedem Mitglied
+
 3
 
 SR 0.120
@@ -160,6 +158,8 @@ SR 0.120
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Art. XIII
+An dem Tag, an dem die ersten zwanzig Ratifikations- oder Beitrittsurkunden hinterlegt sind, erstellt der Generalsekretär ein Protokoll und übermittelt jedem Mitglied
 der Vereinten Nationen und jedem der in Artikel XI in Betracht gezogenen Nichtmitgliedstaaten eine Abschrift desselben.
 Diese Konvention tritt am neunzigsten Tage nach dem Zeitpunkt der Hinterlegung
 der zwanzigsten Ratifikations- oder Beitrittsurkunde in Kraft.
@@ -177,7 +177,8 @@ Art. XV
 Wenn als Ergebnis von Kündigungen die Zahl der Parteien der vorliegenden Konvention auf weniger als sechzehn sinkt, tritt die Konvention mit dem Zeitpunkt
 ausser Kraft, in dem die letzte dieser Kündigungen rechtswirksam wird.
 Art. XVI
-Ein Antrag auf Revision dieser Konvention kann jederzeit von einer Vertragschliessenden Partei durch eine schriftliche Mitteilung an den Generalsekretär gestellt werden.
+Ein Antrag auf Revision dieser Konvention kann jederzeit von einer Vertragschliessenden Partei durch eine schriftliche Mitteilung an den Generalsekretär gestellt
+werden.
 Die Generalversammlung entscheidet über die Schritte, die gegebenenfalls auf einen
 solchen Antrag hin zu unternehmen sind.
 Art. XVII
@@ -199,6 +200,8 @@ c)
 
 den Zeitpunkt, zu dem diese Konvention gemäss Artikel XIII in Kraft tritt;
 
+Verhütung und Bestrafung des Völkermordes
+
 d)
 
 Kündigungen, die gemäss Artikel XIV eingegangen sind;
@@ -210,8 +213,6 @@ Ausserkrafttreten der Konvention gemäss Artikel XV;
 f)
 
 Mitteilungen, die gemäss Artikel XVI eingegangen sind.
-
-Verhütung und Bestrafung des Völkermordes
 
 0.311.11
 
@@ -233,7 +234,7 @@ Vereinten Nationen registriert.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 24. Februar 20064
+Geltungsbereich am 15. April 20094
 Vertragsstaaten
 
 Ratifikation
@@ -247,39 +248,39 @@ Afghanistan
 Ägypten
 Albanien*
 Algerien*
+Andorra
 Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
-Australien
+Australien* ** a
 Bahamas
 Bahrain*
 Bangladesch*
 Barbados
 Belarus*
-Belgien
+Belgien**
 Belize
 Bolivien
 Bosnien und Herzegowina
-Brasilien
+Brasilien**
 Bulgarien*
 Burkina Faso
 Burundi
 Chile
-China*
-China (Taiwan)
-Hongkong
-Macau
+China* **
+Hongkongb
+Macauc
 Costa Rica
 Côte d'Ivoire
 Dänemark**
-Deutschland**
-Ecuador
+Deutschland
+Ecuador**
 El Salvador
 Estland**
 Fidschi
-Finnland* **
+Finnland**
 Frankreich
 Gabun
 
@@ -291,6 +292,7 @@ Gabun
 1955 B
 31. Oktober
 1963 B
+22. September 2006 B
 25. Oktober
 1988 N
 5. Juni
@@ -330,8 +332,6 @@ Gabun
 1953
 18. April
 1983
-19. Juli
-1951
 6. Juni
 1997
 17. Dezember 1999
@@ -361,6 +361,7 @@ Gabun
 1955
 29. Januar
 1964
+21. Dezember 2006
 1. November 1981
 3. September 1956
 19. September 1993
@@ -394,8 +395,6 @@ Gabun
 1. September 1963
 17. Juli
 1983
-17. Oktober
-1951
 1. Juli
 1997
 20. Dezember 1999
@@ -425,8 +424,8 @@ Gabun
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.311.11
 
@@ -469,7 +468,7 @@ Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien**
-Kuba**
+Kuba
 Kuwait
 Laos
 Lesotho
@@ -657,6 +656,7 @@ Mexiko**
 Moldau
 Monaco
 Mongolei*
+Montenegro*
 Mosambik
 Myanmar*
 Namibia
@@ -673,8 +673,8 @@ Paraguay
 Peru
 Philippinen*
 Polen*
-Portugal* **
-Ruanda*
+Portugal*
+Ruanda
 Rumänien*
 Russland*
 St. Vincent und die Grenadinen
@@ -682,19 +682,18 @@ Saudi-Arabien
 Schweden**
 Schweiz
 Senegal
-Serbien und Montenegro*
+Serbien*
 Seychellen
 Simbabwe
 Singapur*
 Slowakei*
 Slowenien
 Spanien* **
-Sri Lanka
+Sri Lanka*
 Südafrika
 Sudan
 Syrien
-Tansania
-Togo
+Taiwan (Chinesisches Taipeh)
 
 18. Januar
 1994 N
@@ -706,6 +705,8 @@ Togo
 1950 B
 5. Januar
 1967 B
+23. Oktober
+2006 N
 18. April
 1983 B
 14. März
@@ -770,12 +771,10 @@ Togo
 2003 B
 25. Juni
 1955 B
-5. April
-1984 B
-24. Mai
-1984 B
+19. Juli
+1951
 
-17. September 1991
+17. November 1991
 20. Oktober
 1952
 26. April
@@ -784,6 +783,8 @@ Togo
 1951
 5. April
 1967
+3. Juni
+2006
 17. Juli
 1983
 12. Juni
@@ -850,10 +851,8 @@ Togo
 11. Januar
 2004
 23. September 1955
-4. Juli
-1984
-22. August
-1984
+17. Oktober
+1951
 
 8
 
@@ -870,6 +869,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Tansania
+Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik*
@@ -887,6 +888,10 @@ Vereinigtes Königreich**
 Vietnam*
 Zypern**
 
+5. April
+1984 B
+24. Mai
+1984 B
 16. Februar
 1972 B
 13. Dezember 2002 B
@@ -913,6 +918,10 @@ Zypern**
 29. März
 1982 B
 
+4. Juli
+1984
+22. August
+1984
 16. Mai
 1972
 13. März
@@ -947,12 +956,22 @@ Zypern**
 *
 **
 
+a
+b
+c
+
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Eînwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+Dieses Übereink.gilt für die Gebiete.
+Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong
+anwendbar.
+Auf Grund einer Erklärung der Volksrepublik China vom 17. Dezember 1999 ist das
+Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion
+(SAR) Macau anwendbar.
 
 9
 
