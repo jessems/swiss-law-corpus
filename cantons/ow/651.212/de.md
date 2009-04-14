@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.212"
 title: "Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/67922/de"
+version: "2009-04-15"
+source: "https://www.lexfind.ch/tolv/67926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13240"
 format: "pdf"
 ---
@@ -66,6 +66,7 @@ Fischereiberechtigte haben das Patent und die persönliche Identitätskarte
 oder einen gleichwertigen amtlichen Ausweis bei der Ausübung der
 Fischerei auf sich zu tragen und den Kontrollorganen vorzuweisen.8
 Art. 3
+1
 
 Fanggeräte
 
@@ -78,23 +79,27 @@ eines Streamers.
 
 AB über die Fischerei im Eugenisee in Engelberg
 
-Art. 410
-
 651.212
+
+2
+
+Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler,
+welche über einen Sachkunde-Nachweis nach Art. 2 der Ausführungsbestimmungen über die Fischerei10 verfügen, zugelassen.11
+Art. 412
 
 Anzahl und Masse
 
 Mit dem ordentlichen Patent dürfen fünf Fische, mit einem Jugendpatent drei
 Fische gefangen werden. Da ausschliesslich fangfähige Fische eingesetzt
 werden, dürfen diese nach dem Fang nicht wieder zurückversetzt werden.
-Art. 511
+Art. 513
 
 Verbotene Zeit
 
 Das Fischen im Eugenisee ist verboten:
 a. ab 1. November bis und mit 14. April;
 b. zur Nachtzeit von 22.00 bis 05.00 Uhr.
-Art. 612
+Art. 614
 
 Verbotener Ort und Haftung
 
@@ -106,14 +111,14 @@ Art. 7
 Wasserfahrzeuge
 
 Zum Fischen dürfen keine Wasserfahrzeuge verwendet werden.
-Art. 813
+Art. 815
 
 Zufahrt
 
 Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der
 Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG und am Seeweg sind
 verboten.
-Art. 914
+Art. 916
 
 Patentgebühren
 
@@ -124,6 +129,7 @@ Art. 10
 Statistik
 
 1
+
 Jede patentinhabende Person ist zur wahrheitsgetreuen Führung der
 Statistik verpflichtet. Keine, unwahre oder unvollständige Angaben haben
 den sofortigen Entzug oder die Verweigerung weiterer Patente zur Folge.
@@ -141,25 +147,25 @@ Wer die Vorschriften der Fischereigesetzgebung verletzt, dem kann die
 Fischereiverwaltung das Patent entziehen. In leichten Fällen kann sie eine
 Verwarnung aussprechen, welche auf dem Patent vermerkt wird. Für den
 Patententzug wird eine Entscheidgebühr von Fr. 50.– erhoben.
+
+AB über die Fischerei im Eugenisee in Engelberg
+
 Art. 12
+
+651.212
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die
 Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg
-vom 10. Februar 199815 aufgehoben.
-
-AB über die Fischerei im Eugenisee in Engelberg
-
+vom 10. Februar 199817 aufgehoben.
 Art. 13
-
-651.212
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung
 durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation16, am 15. April 1999 in Kraft.
+Kommunikation18, am 15. April 1999 in Kraft.
 
 1
 
@@ -178,10 +184,14 @@ Kommunikation16, am 15. April 1999 in Kraft.
 14
 15
 16
+17
+18
 
 LB XXV, 224; geändert durch Nachtrag vom 9. März 2004, in Kraft seit 1. April 2004
-(ABl 2004, 311), und Nachtrag vom 28. März 2006, in Kraft seit 1. Mai 2006 (ABl 2006,
-503)
+(ABl 2004, 311), Nachtrag vom 28. März 2006, in Kraft seit 1. Mai 2006 (ABl 2006,
+503), und Nachtrag vom 31. März 2009, vom Eidgenössischen Departement für
+Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Mai 2009, in
+Kraft seit 15. April 2009 (ABl 2009, 508)
 GDB 651.21
 Ingress geändert durch Nachtrag vom 9. März 2004
 Fassung gemäss Nachtrag vom 9. März 2004
@@ -190,6 +200,8 @@ Eingefügt durch Nachtrag vom 28. März 2006
 Geändert durch Nachtrag vom 28. März 2006
 Geändert durch Nachtrag vom 28. März 2006
 Geändert durch Nachtrag vom 9. März 2004
+GDB 651.211
+Eingefügt durch Nachtrag vom 31. März 2009
 Fassung gemäss Nachtrag vom 28. März 2006
 Fassung gemäss Nachtrag vom 9. März 2004
 Fassung gemäss Nachtrag vom 9. März 2004
