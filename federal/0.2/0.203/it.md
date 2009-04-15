@@ -4,23 +4,22 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocollo del 25 settembre 1950 relativo alla Commissione internazionale dello Stato civile (con Protocollo add.)"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20011001-it-pdf-a.pdf"
+version: "2009-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20090416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20090416-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.203
+
 Protocollo
 relativo alla Commissione internazionale
 dello stato civile
-
-0.203
-
 Concluso a Berna il 25 settembre 1950
 Entrato in vigore per la Svizzera il 1° ottobre 1950
 
-(Stato 30 ottobre 2001)
+(Stato 16 aprile 2009)
 
 Le Alte Parti Contraenti,
 considerando che, mediante scambio di lettere, il Belgio, la Francia, il Lussemburgo,
@@ -29,21 +28,20 @@ Stato Civile,
 considerando che occorre precisare le modalità dello scambio di documentazione
 eseguito per l’intermediario di detta Commissione,
 hanno convenuto le disposizioni seguenti:
-
 Art. I
-Le Alte Parti Contraenti, allo scopo di costituire e aggiornare la documentazione legislativa e giurisprudenziale inerente ai diritti delle persone e alla cittadinanza, compiti attribuiti alla Commissione Internazionale dello Stato Civile, si obbligano a fornire gratuitamente a detta Commissione le informazioni necessarie per i suoi studi e
-lavori.
+Le Alte Parti Contraenti, allo scopo di costituire e aggiornare la documentazione
+legislativa e giurisprudenziale inerente ai diritti delle persone e alla cittadinanza,
+compiti attribuiti alla Commissione Internazionale dello Stato Civile, si obbligano a
+fornire gratuitamente a detta Commissione le informazioni necessarie per i suoi studi
+e lavori.
 Art. II
 Per consultare la documentazione raccolta dalla Commissione Internazionale dello
-Stato Civile, i Dipartimenti ministeriali, le Missioni diplomatiche, i Consoli generali, i Consoli, i Vice-Consoli o gli Agenti consolari di ciascuna Alta Parte Contraente
+Stato Civile, i Dipartimenti ministeriali, le Missioni diplomatiche, i Consoli generali,
+i Consoli, i Vice-Consoli o gli Agenti consolari di ciascuna Alta Parte Contraente
 possono corrispondere direttamente con il Segretario Generale di detta Commissione.
 Art. III
 Le Alte Parti Contraenti si obbligano a partecipare, con un contributo annuo, alle
 spese di funzionamento della Commissione.
-Art. IV
-Le Alte Parti Contraenti comunicano alle autorità competenti dei loro paesi rispettivi
-le istruzioni necessarie per l’applicazione del presente accordo che entra in vigore il
-1° ottobre 1950.
 
 RU 1974 1385
 1
@@ -54,8 +52,12 @@ Raccolta.
 
 0.203
 
-Diritto privato – Organizzazioni
+Organizzazioni
 
+Art. IV
+Le Alte Parti Contraenti comunicano alle autorità competenti dei loro paesi rispettivi
+le istruzioni necessarie per l’applicazione del presente accordo che entra in vigore il
+1° ottobre 1950.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato il
 presente Protocollo che verrà depositato negli archivi della Confederazione Svizzera
 e del quale una copia, certificata conforme, verrà consegnata, per via diplomatica, a
@@ -63,32 +65,36 @@ ciascuna delle Alte Parti Contraenti.
 Fatto a Berna, il 25 settembre 1950.
 (Seguono le firme)
 
-Campo di applicazione del protocollo il 26 settembre 2001
+2
+
+0.203
+
+Commissione internazionale dello stato civile
+
+Campo di applicazione del Protocollo il 16 aprile 20092
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Austria
-Belgio
+Belgioa
 Croazia
-Francia
+Franciaa
 Germania
 Grecia
 Italia
-Lussemburgo
-Paesi Bassi
+Lussemburgoa
+Paesi Bassia
 Polonia
 Portogallo
 Regno Unito
 Spagna
-Svizzera
+Svizzeraa
 Turchia
 Ungheria
 
-14 settembre
 25 settembre
 25 marzo
 25 settembre
@@ -105,11 +111,8 @@ Ungheria
 24 settembre
 15 settembre
 
-2
-
 Entrata in vigore
 
-1961 A
 1950 F
 1999 A
 1950 F
@@ -126,7 +129,6 @@ Entrata in vigore
 1953 A
 1999 A
 
-14 ottobre
 1° ottobre
 24 aprile
 1° ottobre
@@ -143,7 +145,6 @@ Entrata in vigore
 23 dicembre
 15 ottobre
 
-1961
 1950
 1999
 1950
@@ -160,9 +161,18 @@ Entrata in vigore
 1953
 1999
 
-Commissione internazionale dello stato civile
+a Firma senza riserva di ratifica.
+
+2
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+3
 
 0.203
+
+Organizzazioni
 
 Protocollo addizionale
 Concluso a Lussemburgo il 25 settembre 1952
@@ -176,14 +186,15 @@ considerato che lo sviluppo dei lavori di detta Commissione faccia prevedere
 l’adesione di nuovi Stati,
 hanno convenuto le disposizioni seguenti:
 Art. unico
-1° Gli Stati non firmatari del Protocollo di Berna del 25 settembre 1950 relativo alla
+1. Gli Stati non firmatari del Protocollo di Berna del 25 settembre 1950 relativo alla
 Commissione Internazionale dello Stato Civile possono essere ammessi ad aderirvi.
-2° La loro domanda d’adesione implica l’accettazione dei regolamenti della Commissione e l’obbligo di sottoscrivere l’importo dei contributo risultante dall’articolo
-III del Protocollo suindicato e dalle norme emanate per la sua applicazione. La domanda è inviata per via diplomatica alla Confederazione Svizzera e comunicata da
+2. La loro domanda d’adesione implica l’accettazione dei regolamenti della Commissione e l’obbligo di sottoscrivere l’importo dei contributo risultante dall’articolo
+III del Protocollo suindicato e dalle norme emanate per la sua applicazione. La
+domanda è inviata per via diplomatica alla Confederazione Svizzera e comunicata da
 quest’ultima a ciascuno degli Stati firmatari e aderenti come anche alla Segreteria
 Generale della Commissione.
-3° Qualsiasi nuova ammissione deve costituire l’oggetto di una decisione favorevole dell’Assemblea Generale della Commissione, presa all’unanimità dei voti dei
-delegati autorizzati dagli Stati partecipanti al Protocollo del 25 settembre 1950.
+3. Qualsiasi nuova ammissione deve costituire l’oggetto di una decisione favorevole
+dell’Assemblea Generale della Commissione, presa all’unanimità dei voti dei delegati autorizzati dagli Stati partecipanti al Protocollo del 25 settembre 1950.
 L’ammissione esplica i suoi effetti trenta giorni dopo la data della decisione suddetta
 ed è comunicata a ciascuno degli Stati firmatari e aderenti.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato il
@@ -192,10 +203,4 @@ Lussemburgo e di cui una copia, certificata conforme, è consegnata, per via dip
 Fatto a Lussemburgo, il 25 settembre 1952.
 (Seguono le firme)
 
-3
-
-0.203
-
 4
-
-Diritto privato – Organizzazioni

@@ -4,23 +4,22 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protocole du 25 septembre 1950 relatif à la Commission internationale de l'état civil (avec prot. add.)"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20011001-fr-pdf-a.pdf"
+version: "2009-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20090416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20090416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.203
+
 Protocole
 relatif à la Commission internationale
 de l’état civil
-
-0.203
-
 Conclu à Berne le 25 septembre 1950
 Entré en vigueur pour la Suisse le 1er octobre 1950
 
-(Etat le 30 octobre 2001)
+(Etat le 16 avril 2009)
 
 Les Hautes Parties Contractantes,
 Considérant que, par échange de lettres, la Belgique, la France, le Luxembourg, les
@@ -28,17 +27,20 @@ Pays-Bas et la Suisse ont reconnu la Commission Internationale de l’Etat Civil
 Considérant qu’il convient de préciser les modalités de l’échange de documentation
 effectué par l’entremise de cette Commission.
 Sont convenues des dispositions suivantes:
-
 Art. I
-En vue de la constitution et de la mise à jour de la documentation législative et jurisprudentielle relative au droit des personnes et à la nationalité, confiées à la Commission Internationale de l’Etat Civil, les Hautes Parties Contractantes s’engagent à
-fournir gratuitement à ladite Commission les renseignements qui lui seront nécessaires pour ses études et travaux.
+En vue de la constitution et de la mise à jour de la documentation législative et
+jurisprudentielle relative au droit des personnes et à la nationalité, confiées à la
+Commission Internationale de l’Etat Civil, les Hautes Parties Contractantes
+s’engagent à fournir gratuitement à ladite Commission les renseignements qui lui
+seront nécessaires pour ses études et travaux.
 Art. II
 Pour consulter la documentation réunie par la Commission Internationale de l’Etat
 Civil, les Départements ministériels, les Missions diplomatiques, les Consuls généraux, Consuls, Vice-Consuls ou Agents consulaires de chacune des Hautes Parties
 Contractantes pourront correspondre directement avec le Secrétaire Général de ladite
 Commission.
 Art. III
-Les Hautes Parties Contractantes s’engagent à participer, par une subvention annuelle, aux frais de fonctionnement de la Commission.
+Les Hautes Parties Contractantes s’engagent à participer, par une subvention
+annuelle, aux frais de fonctionnement de la Commission.
 Art. IV
 Les Hautes Parties Contractantes feront parvenir aux autorités compétentes de leurs
 pays respectifs les instructions nécessaires pour l’application du présent accord qui
@@ -50,7 +52,7 @@ RO 1974 1385
 
 0.203
 
-Droit privé – Organisations
+Organisations
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole, qui sera déposé aux archives de la Confédération Suisse et dont une copie,
 certifiée conforme, sera remise par la voie diplomatique à chacune des Hautes Parties Contractantes.
@@ -63,7 +65,7 @@ Fait à Berne, le 25 septembre 1950.
 
 Comission internationale de l'état civil
 
-Champ d’application du protocole le 26 septembre 2001
+Champ d’application le 16 avril 20091
 Etats parties
 
 Ratification
@@ -71,8 +73,9 @@ Signature sans réserve
 de ratification (Si)
 Adhésion (A)
 
+Entrée en vigueur
+
 Allemagne
-Autriche
 Belgique
 Croatie
 Espagne
@@ -89,7 +92,6 @@ Suisse
 Turquie
 
 27 septembre
-14 septembre
 25 septembre
 25 mars
 13 septembre
@@ -105,27 +107,7 @@ Turquie
 25 septembre
 24 septembre
 
-Entrée en vigueur
-
-1956 A
-1961 A
-1950 Si
-1999 A
-1974 A
-1950 Si
-1959 A
-1999 A
-1958 A
-1950 Si
-1950 Si
-1998 A
-1973 A
-1996 A
-1950 Si
-1953 A
-
 27 octobre
-14 octobre
 1er octobre
 24 avril
 13 octobre
@@ -141,8 +123,25 @@ Entrée en vigueur
 1er octobre
 24 décembre
 
+1
+
+1956 A
+1950 Si
+1999 A
+1974 A
+1950 Si
+1959 A
+1999 A
+1958 A
+1950 Si
+1950 Si
+1998 A
+1973 A
+1996 A
+1950 Si
+1953 A
+
 1956
-1961
 1950
 1999
 1974
@@ -158,11 +157,14 @@ Entrée en vigueur
 1950
 1953
 
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 3
 
 0.203
 
-Droit privé – Organisations
+Organisations
 
 Protocole additionnel
 Conclu à Luxembourg le 25 septembre 1952
@@ -172,16 +174,15 @@ Les Hautes Parties Contractantes,
 Signataires du Protocole de Berne du 25 septembre 1950 relatif à la Commission
 Internationale de l’Etat Civil,
 Considérant que le développement des travaux de cette Commission fait envisager
-l'adhésion de nouveaux Etats,
+l’adhésion de nouveaux Etats,
 Sont convenues des dispositions suivantes:
-
 Article unique
-1° Les Etats non signataires du Protocole de Berne du 25 septembre 1950 relatif à la
+1. Les Etats non signataires du Protocole de Berne du 25 septembre 1950 relatif à la
 Commission Internationale de l’Etat Civil pourront être admis à y adhérer.
-2° Leur demande d’adhésion comporte l’acceptation des règlements de la Commission et l’engagement de souscrire au montant de la contribution tel qu’il résulte de
+2. Leur demande d’adhésion comporte l’acceptation des règlements de la Commission et l’engagement de souscrire au montant de la contribution tel qu’il résulte de
 l’article III du Protocole précité et des règles édictées pour son application. Cette
 demande sera adressée par la voie diplomatique à la Confédération Suisse et communiquée par celle-ci à chacun des Etats signataires et adhérents ainsi qu’au Secrétariat Général de la Commission.
-3° Toute nouvelle admission devra faire l’objet d’un vote favorable de l'Assemblée
+3. Toute nouvelle admission devra faire l’objet d’un vote favorable de l’Assemblée
 Générale de la Commission, réunissant l’unanimité des suffrages des délégués habilités par les Etats parties au Protocole du 25 septembre 1950. Elle sortira ses effets
 trente jours après la date dudit vote et sera communiquée à chacun des Etats signataires et adhérents.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole additionnel, qui sera déposé aux archives du Grand-Duché de Luxembourg et
