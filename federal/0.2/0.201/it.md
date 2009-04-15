@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statuto del 31 ottobre 1951 della Conferenza dell'Aia di diritto internazionale privato"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20070101-it-pdf-a.pdf"
+version: "2009-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20090416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20090416-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Approvato dall’Assemblea federale il 5 marzo 19573
 Istrumento d’approvazione depositato dalla Svizzera il 6 maggio 1957
 Entrato in vigore per la Svizzera il 6 maggio 1957
 Emendato della Ventesima sessione della Conferenza all’Aia il 30 giugno 20054
-Approvato dagli Stati membri secondo l'articolo 12 il 30 settembre 2006
+Approvato dagli Stati membri secondo l’articolo 12 il 30 settembre 2006
 Strumenti depositati dalla Svizzera il 29 marzo 2006
 Entrato in vigore 1° gennaio 2007
-(Stato 20 febbraio 2007)
+
+(Stato 16 aprile 2009)
 
 I Governi dei Paesi di seguito specificati:
 Repubblica federale di Germania, Austria, Belgio, Danimarca, Spagna, Finlandia,
@@ -56,7 +57,7 @@ RU 2007 425
 
 0.201
 
-Diritto privato – Organizzazioni
+Organizzazioni
 
 2. Possono diventare Membri tutti gli altri Stati la cui partecipazione presenta un
 interesse di natura giuridica per i lavori della Conferenza. L’ammissione di nuovi
@@ -94,7 +95,7 @@ suoi Stati membri che sono Membri della Conferenza, nei rispettivi settori di co
 
 2
 
-Statuto della Conferenza dell’Aia
+Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
 
 0.201
 
@@ -136,7 +137,7 @@ Consiglio e nel rispetto dell’articolo 10.
 
 0.201
 
-Diritto privato – Organizzazioni
+Organizzazioni
 
 Art. 6
 Sotto la direzione del Consiglio, l’Ufficio Permanente è incaricato:
@@ -179,7 +180,7 @@ Ministro degli Affari esteri del Regno dei Paesi Bassi.
 
 4
 
-Statuto della Conferenza dell’Aia
+Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
 
 0.201
 
@@ -224,7 +225,7 @@ Non publicati nella RU.
 
 0.201
 
-Diritto privato – Organizzazioni
+Organizzazioni
 
 2. La denuncia è notificata al Ministero degli Affari esteri dei Paesi Bassi almeno
 sei mesi prima della scadenza dell’esercizio finanziario della Conferenza e diventa
@@ -237,9 +238,9 @@ I testi in lingua francese e inglese del presente Statuto, modificato il primo g
 
 0.201
 
-Statuto della Conferenza dell’Aia
+Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
 
-Campo d’applicazione il 22 giugno 20066
+Campo d'applicazione il 16 aprile 20096
 Stati partecipanti
 
 Ratifica
@@ -259,13 +260,16 @@ Bosnia e Erzegovina
 Brasile
 Bulgaria
 Canada
+Ceca, Repubblica
 Cile
 Cina
 Macao
 Cipro
+Comunità europea*
 Corea (Sud)
 Croazia
 Danimarca
+Ecuador
 Egitto
 Estonia
 Finlandia
@@ -275,19 +279,16 @@ Germania
 Giappone
 Giordania
 Grecia
+India
 Irlanda
 Islanda
 Israele
 Italia
 Lettonia
+Lituania
 Lussemburgo
 Macedonia
 Malaysia
-Malta
-Marocco
-Messico
-Monaco
-Norvegia
 
 4 giugno
 2002
@@ -306,6 +307,8 @@ Norvegia
 1999
 7 ottobre
 1968
+1° aprile
+1993 S
 25 aprile
 1986
 3 luglio
@@ -314,12 +317,15 @@ Norvegia
 1999
 8 ottobre
 1984
+3 aprile
+2007
 20 agosto
 1997
 1° ottobre
 1995 S
 26 febbraio
 1954
+2 novembre 2007
 24 aprile
 1961
 13 maggio
@@ -336,6 +342,8 @@ Norvegia
 2001
 26 agosto
 1955
+13 marzo
+2008
 26 agosto
 1955
 14 novembre 2003
@@ -344,20 +352,13 @@ Norvegia
 1957
 11 agosto
 1992
+23 ottobre
+2001
 12 marzo
 1956
 1° dicembre 1993 S
 2 ottobre
 2002
-30 gennaio
-1995
-6 settembre 1993
-18 marzo
-1986
-8 agosto
-1996
-15 luglio
-1955
 
 4 giugno
 2002
@@ -378,6 +379,8 @@ Norvegia
 1999
 7 ottobre
 1968
+28 gennaio
+1993
 25 aprile
 1986
 3 luglio
@@ -385,12 +388,15 @@ Norvegia
 20 dicembre 1999
 8 ottobre
 1984
+3 aprile
+2007
 20 agosto
 1997
 12 giugno
 1995
 15 luglio
 1955
+2 novembre 2007
 24 aprile
 1961
 13 maggio
@@ -407,6 +413,8 @@ Norvegia
 2001
 26 agosto
 1955
+13 marzo
+2008
 26 agosto
 1955
 14 novembre 2003
@@ -415,31 +423,24 @@ Norvegia
 1957
 11 agosto
 1992
+23 ottobre
+2001
 12 marzo
 1956
 20 settembre 1993
 2 ottobre
 2002
-30 gennaio
-1995
-6 settembre 1993
-18 marzo
-1986
-8 agosto
-1996
-15 luglio
-1955
 
 6
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
 0.201
 
-Diritto privato – Organizzazioni
+Organizzazioni
 
 Stati partecipanti
 
@@ -448,6 +449,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Malta
+Marocco
+Messico
+Monaco
+Montenegro
+Norvegia
 Nuova Zelandaa
 Paesi Bassi
 Antille olandesi
@@ -458,7 +465,6 @@ Perù
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
 Russia
 Serbia
@@ -477,6 +483,12 @@ Ungheria
 Uruguay
 Venezuela
 
+30 gennaio
+6 settembre
+18 marzo
+8 agosto
+1° marzo
+15 luglio
 5 febbraio
 25 settembre
 25 settembre
@@ -487,7 +499,6 @@ Venezuela
 29 maggio
 8 dicembre
 3 gennaio
-1° aprile
 10 aprile
 6 dicembre
 1° giugno
@@ -501,19 +512,23 @@ Venezuela
 9 dicembre
 6 maggio
 26 agosto
-6 gennaio
+3 dicembre
 6 gennaio
 27 luglio
 25 luglio
 
-a
+*
 
 8
 
-Lo Statuto non vale per Tokelau.
-
 Entrata in vigore
 
+1995
+1993
+1986
+1996
+2007 S
+1955
 2002
 1954
 1954
@@ -524,7 +539,6 @@ Entrata in vigore
 1984
 1953
 1955
-1993 S
 1991
 2001 A
 2001 S
@@ -543,6 +557,12 @@ Entrata in vigore
 1983
 1979
 
+30 gennaio
+6 settembre
+18 marzo
+8 agosto
+3 giugno
+15 luglio
 5 febbraio
 15 luglio
 15 luglio
@@ -553,7 +573,6 @@ Entrata in vigore
 29 maggio
 15 luglio
 15 luglio
-28 gennaio
 10 aprile
 6 dicembre
 26 aprile
@@ -572,6 +591,12 @@ Entrata in vigore
 27 luglio
 25 luglio
 
+1995
+1993
+1986
+1996
+2006
+1955
 2002
 1955
 1955
@@ -582,7 +607,6 @@ Entrata in vigore
 1984
 1955
 1955
-1993
 1991
 2001
 2001
@@ -600,3 +624,9 @@ Entrata in vigore
 1987
 1983
 1979
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in francese ed inglese,
+possono essere consultati sul sito Internet della Conferenza dell’Aja:
+http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
