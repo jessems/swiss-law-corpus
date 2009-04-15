@@ -4,23 +4,22 @@ sr: "0.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385"
 title: "Protokoll vom 25. September 1950 über die Internationale Kommission für das Zivilstandswesen (mit Zusatzprotokoll)"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20011001-de-pdf-a.pdf"
+version: "2009-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1385_1385_1385/20090416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1385_1385_1385-20090416-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
+0.203
+
 Protokoll
 über die Internationale Kommission für
 das Zivilstandswesen
-
-0.203
-
 Abgeschlossen in Bern am 25. September 1950
 In Kraft getreten für die Schweiz am 1. Oktober 1950
 
-(Stand am 30. Oktober 2001)
+(Stand am 16. April 2009)
 
 Die Hohen Vertragsparteien,
 in der Erwägung, dass Belgien, Frankreich, Luxemburg, die Niederlande und die
@@ -28,7 +27,6 @@ Schweiz durch Briefwechsel die Internationale Kommission für das Zivilstandswes
 in der Erwägung, dass es zweckmässig ist, nähere Einzelheiten für den über diese
 Kommission durchzuführenden Dokumentationsaustausch festzulegen,
 sind wie folgt übereingekommen:
-
 Art. I
 Um der Internationalen Kommission für das Zivilstandswesen die Wahrnehmung
 der ihr übertragenen Aufgabe zu ermöglichen, eine Dokumentation der Gesetzgebung und Rechtsprechung auf dem Gebiet des Personen- und des Staatsangehörigkeitsrechts anzulegen und auf dem laufenden zu halten, verpflichten sich die Hohen
@@ -40,10 +38,6 @@ Vertragspartei unmittelbar mit dem Generalsekretär dieser Kommission verkehren.
 Art. III
 Die Hohen Vertragsparteien verpflichten sich, einen jährlichen Zuschuss zu den
 Verwaltungskosten der Kommission zu leisten.
-Art. IV
-Die Hohen Vertragsparteien erteilen den zuständigen Behörden ihrer Staaten die
-erforderlichen Weisungen zur Durchführung dieser Übereinkunft, die am 1. Oktober
-1950 in Kraft tritt.
 
 AS 1974 1385
 1
@@ -54,18 +48,31 @@ dieser Sammlung.
 
 0.203
 
-Privatrecht – Organisationen
+Organisationen
 
+Art. IV
+Die Hohen Vertragsparteien erteilen den zuständigen Behörden ihrer Staaten die
+erforderlichen Weisungen zur Durchführung dieser Übereinkunft, die am 1. Oktober
+1950 in Kraft tritt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll, das im Archiv der Schweizerischen Eidgenossenschaft hinterlegt wird, unterschrieben; jeder Hohen Vertragspartei wird auf diplomatischem Weg eine beglaubigte Abschrift übermittelt.
 Geschehen zu Bern am 25. September 1950.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Übereinkommens am 26. September 2001
+2
+
+0.203
+
+Internationale Kommission für das Zivilstandswesen
+
+Geltungsbereich des Übereinkommens am 16. April 20092
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Belgien
 Deutschland
@@ -75,7 +82,6 @@ Italien
 Kroatien
 Luxemburg
 Niederlande
-Österreich
 Polen
 Portugal
 Schweiz
@@ -84,81 +90,63 @@ Türkei
 Ungarn
 Vereinigtes Königreich
 
-25. September
-27. September
-25. September
-3. September
-4. September
+25. September 1950 U
+27. September 1956 B
+25. September 1950 U
+3. September 1959 B
+4. September 1958 B
 25. März
-25. September
-25. September
-14. September
-9. September
-13. September
-25. September
-13. September
-24. September
-15. September
-11. September
+1999 B
+25. September 1950 U
+25. September 1950 U
+9. September 1998 B
+13. September 1973 B
+25. September 1950 U
+13. September 1974 B
+24. September 1953 B
+15. September 1999 B
+11. September 1996 B
+
+1. Oktober
+1950
+27. Oktober
+1956
+1. Oktober
+1950
+3. Oktober
+1959
+4. Oktober
+1958
+24. April
+1999
+1. Oktober
+1950
+1. Oktober
+1950
+9. Oktober
+1998
+13. Oktober
+1973
+1. Oktober
+1950
+13. Oktober
+1974
+23. Dezember 1953
+15. Oktober
+1999
+11. Oktober
+1996
 
 2
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-1950 U
-1956 B
-1950 U
-1959 B
-1958 B
-1999 B
-1950 U
-1950 U
-1961 B
-1998 B
-1973 B
-1950 U
-1974 B
-1953 B
-1999 B
-1996 B
-
-1. Oktober
-27. Oktober
-1. Oktober
-3. Oktober
-4. Oktober
-24. April
-1. Oktober
-1. Oktober
-14. Oktober
-9. Oktober
-13. Oktober
-1. Oktober
-13. Oktober
-23. Dezember
-15. Oktober
-11. Oktober
-
-1950
-1956
-1950
-1959
-1958
-1999
-1950
-1950
-1961
-1998
-1973
-1950
-1974
-1953
-1999
-1996
-
-Internationale Kommission für das Zivilstandswesen
+3
 
 0.203
+
+Organisationen
 
 Zusatzprotokoll
 Abgeschlossen in Luxemburg am 25. September 1952
@@ -170,23 +158,22 @@ in der Erwägung, dass infolge der Entwicklung der Arbeiten dieser Kommission de
 Beitritt weiterer Staaten in Betracht zu ziehen ist,
 sind wie folgt übereingekommen:
 Einziger Artikel
-1° Staaten, die das Berner Protokoll vom 25. September 1950 über die Internationale Kommission für das Zivilstandswesen nicht unterzeichnet haben, kann der Beitritt gestattet werden.
-2° Mit dem Beitrittsgesuch verpflichten sich die Staaten zur Annahme der Geschäfts- und der Finanzordnung der Kommission und zur Zahlung des Beitrags nach
+1. Staaten, die das Berner Protokoll vom 25. September 1950 über die Internationale
+Kommission für das Zivilstandswesen nicht unterzeichnet haben, kann der Beitritt
+gestattet werden.
+2. Mit dem Beitrittsgesuch verpflichten sich die Staaten zur Annahme der Geschäfts- und der Finanzordnung der Kommission und zur Zahlung des Beitrags nach
 Artikel III des genannten Protokolls und nach seinen Durchführungsbestimmungen.
 Das Gesuch ist auf diplomatischem Weg an die Schweizerische Eidgenossenschaft
 zu richten und wird von dieser jedem Unterzeichnerstaat und beitretendem Staat sowie dem Generalsekretariat der Kommission mitgeteilt.
-3° Jede Neuzulassung bedarf eines zustimmenden Beschlusses der Generalversammlung der Kommission, der einstimmig von den durch die Vertragsstaaten des
+3. Jede Neuzulassung bedarf eines zustimmenden Beschlusses der Generalversammlung der Kommission, der einstimmig von den durch die Vertragsstaaten des
 Protokolls vom 25. September 1950 ermächtigten Delegierten gefasst werden muss.
 Die Zulassung wird dreissig Tage nach dem Tag wirksam, an dem der Beschluss
 gefasst wurde; sie wird jedem Unterzeichnerstaat und beitretendem Staat mitgeteilt.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Zusatzprotokoll, das im Archiv des Grossherzogtums Luxemburg hinterlegt wird, unterschrieben; jeder Hohen Vertragspartei wird auf diplomatischem Weg eine beglaubigte Abschrift übermittelt.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses
+Zusatzprotokoll, das im Archiv des Grossherzogtums Luxemburg hinterlegt wird,
+unterschrieben; jeder Hohen Vertragspartei wird auf diplomatischem Weg eine
+beglaubigte Abschrift übermittelt.
 Geschehen zu Luxemburg am 25. September 1952.
 (Es folgen die Unterschriften)
 
-3
-
-0.203
-
 4
-
-Privatrecht – Organisationen
