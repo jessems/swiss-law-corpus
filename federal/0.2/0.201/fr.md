@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut du 31 octobre 1951 de la Conférence de La Haye de droit international privé"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20070101-fr-pdf-a.pdf"
+version: "2009-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20090416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20090416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approuvé par les Etats membres selon art. 12 le 30 septembre 2006
 Instrument d’acceptation déposé par la Suisse le 29 mars 2006
 Entré en vigueur le 1er janvier 2007
 
-(Etat le 20 février 2007)
+(Etat le 16 avril 2009)
 
 Les Gouvernements des Pays ci-après énumérés:
 la République Fédérale d’Allemagne, l’Autriche, la Belgique, le Danemark,
@@ -45,7 +45,7 @@ qui ont déjà participé à une ou plusieurs Sessions de la Conférence et qui 
 le présent Statut.
 2. Peuvent devenir Membres tous autres Etats dont la participation présente un
 intérêt de nature juridique pour les travaux de la Conférence. L’admission de nouveaux Etats membres est décidée par les Gouvernements des Etats participants, sur
-proposition de l’un ou de plusieurs d’entre eux, à la majorité des voix émises, dans
+
 RO 1957 476 ; FF 1956 II 289
 1
 La date du 1er mars 1954 indiquée au RO est erronée.
@@ -58,8 +58,9 @@ RO 2007 425
 
 0.201
 
-Droit privé – Organisations
+Organisations
 
+proposition de l’un ou de plusieurs d’entre eux, à la majorité des voix émises, dans
 un délai de six mois à dater du jour où les Gouvernements ont été saisis de cette
 proposition.
 3. L’admission devient définitive du fait de l’acceptation du présent Statut par l’Etat
@@ -91,18 +92,18 @@ Etats membres de fournir des informations quant à la compétence de l’Organis
 membre à l’égard de toute question spécifique dont la Conférence est saisie.
 L’Organisation membre et ses Etats membres doivent s’assurer que ces informations
 sont fournies en réponse à une telle demande.
-7. L’Organisation membre exerce les droits liés à sa qualité de Membre en alternance avec ses Etats membres qui sont Membres de la Conférence, dans leurs
-domaines de compétence respectifs.
+7. L’Organisation membre exerce les droits liés à sa qualité de Membre en alternance avec ses Etats membres qui sont Membres de la Conférence, dans leurs domaines
+de compétence respectifs.
 8. L’Organisation membre peut disposer, pour les questions relevant de sa compétence, dans toute réunion de la Conférence à laquelle elle est habilitée à participer,
 d’un nombre de voix égal au nombre de ses Etats membres qui lui ont transféré
-compétence sur la matière en question, et qui sont habilités à voter lors de cette
 
 2
 
-Statut de la Conférence de La Haye
+Statut de la Conférence de La Haye de droit international privé
 
 0.201
 
+compétence sur la matière en question, et qui sont habilités à voter lors de cette
 réunion et se sont enregistrés pour celle-ci. Lorsque l’Organisation membre exerce
 son droit de vote, ses Etats membres n’exercent pas le leur, et inversement.
 9. «Organisation régionale d’intégration économique» signifie une organisation
@@ -141,7 +142,7 @@ conformément à l’art. 10.
 
 0.201
 
-Droit privé – Organisations
+Organisations
 
 Art. 6
 Sous la direction du Conseil, le Bureau Permanent est chargé:
@@ -188,7 +189,7 @@ Ministre des Affaires Etrangères du Royaume des Pays-Bas.
 
 4
 
-Statut de la Conférence de La Haye
+Statut de la Conférence de La Haye de droit international privé
 
 0.201
 
@@ -230,7 +231,7 @@ Non publiés au RO.
 
 0.201
 
-Droit privé – Organisations
+Organisations
 
 Art. 16
 1. Chaque Membre pourra dénoncer le présent Statut après une période de cinq ans
@@ -245,9 +246,9 @@ Les textes français et anglais du Statut, tel qu’amendé le premier janvier 2
 
 0.201
 
-Statut de la Conférence de La Haye
+Statut de la Conférence de La Haye de droit international privé
 
-Champ d’application le 22 juin 20065
+Champ d’application le 16 avril 20095
 Etats parties
 
 Ratification
@@ -271,10 +272,12 @@ Chili
 Chine
 Macao
 Chypre
+Communauté européenne*
 Corée (Sud)
 Croatie
 Danemark
 Egypte
+Equateur
 Espagne
 Estonie
 Etats-Unis
@@ -283,6 +286,7 @@ France
 Géorgie
 Grèce
 Hongrie
+Inde
 Irlande
 Islande
 Israël
@@ -290,10 +294,7 @@ Italie
 Japon
 Jordanie
 Lettonie
-Luxembourg
-Macédoine
-Malaisie
-Malte
+Lituanie
 
 14 février
 4 juin
@@ -311,10 +312,12 @@ Malte
 3 juillet
 18 août
 8 octobre
+3 avril
 20 août
 1er octobre
 26 février
 24 avril
+2 novembre
 8 décembre
 13 mai
 15 octobre
@@ -323,6 +326,7 @@ Malte
 28 mai
 26 août
 6 janvier
+13 mars
 26 août
 14 novembre
 24 septembre
@@ -330,10 +334,7 @@ Malte
 27 juin
 13 juin
 11 août
-12 mars
-1er décembre
-2 octobre
-30 janvier
+23 octobre
 
 5
 
@@ -355,10 +356,12 @@ Entrée en vigueur
 1987
 1999
 1984
+2007
 1997
 1995 S
 1954
 1961
+2007
 1953
 1998
 1964
@@ -367,6 +370,7 @@ Entrée en vigueur
 2001
 1955
 1987
+2008
 1955
 2003
 1964
@@ -374,10 +378,7 @@ Entrée en vigueur
 1957
 2001
 1992
-1956
-1993 S
-2002
-1995
+2001
 
 14 février
 4 juin
@@ -395,10 +396,12 @@ Entrée en vigueur
 3 juillet
 20 décembre
 8 octobre
+3 avril
 20 août
 12 juin
 15 juillet
 24 avril
+2 novembre
 15 juillet
 13 mai
 15 octobre
@@ -407,6 +410,7 @@ Entrée en vigueur
 28 mai
 26 août
 6 janvier
+13 mars
 26 août
 14 novembre
 24 septembre
@@ -414,10 +418,7 @@ Entrée en vigueur
 27 juin
 13 juin
 11 août
-12 mars
-20 septembre
-2 octobre
-30 janvier
+23 octobre
 
 2002
 2002
@@ -435,10 +436,12 @@ Entrée en vigueur
 1987
 1999
 1984
+2007
 1997
 1995
 1955
 1961
+2007
 1955
 1998
 1964
@@ -447,6 +450,7 @@ Entrée en vigueur
 2001
 1955
 1987
+2008
 1955
 2003
 1964
@@ -454,19 +458,16 @@ Entrée en vigueur
 1957
 2001
 1992
-1956
-1993
-2002
-1995
+2001
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 
 0.201
 
-Droit privé – Organisations
+Organisations
 
 Etats parties
 
@@ -475,9 +476,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Luxembourg
+Macédoine
+Malaisie
+Malte
 Maroc
 Mexique
 Monaco
+Monténégro
 Norvège
 Nouvelle-Zélandea
 Panama
@@ -504,9 +510,14 @@ Ukraine
 Uruguay
 Venezuela
 
+12 mars
+1er décembre
+2 octobre
+30 janvier
 6 septembre
 18 mars
 8 août
+1er mars
 15 juillet
 5 février
 29 mai
@@ -533,17 +544,22 @@ Venezuela
 27 juillet
 25 juillet
 
+*
+
 a
 
 8
 
-Le statut ne s’applique pas au Tokélaou.
-
 Entrée en vigueur
 
+1956
+1993 S
+2002
+1995
 1993
 1986
 1996
+2007 S
 1955
 2002
 2002
@@ -570,9 +586,14 @@ Entrée en vigueur
 1983
 1979
 
+12 mars
+20 septembre
+2 octobre
+30 janvier
 6 septembre
 18 mars
 8 août
+3 juin
 15 juillet
 5 février
 29 mai
@@ -599,9 +620,14 @@ Entrée en vigueur
 27 juillet
 25 juillet
 
+1956
+1993
+2002
+1995
 1993
 1986
 1996
+2006
 1955
 2002
 2002
@@ -627,3 +653,10 @@ Entrée en vigueur
 2003
 1983
 1979
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
+http://hcch.e-vision.nl/index_fr.php?act=conventions.listing ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Le statut ne s’applique pas au Tokélaou.

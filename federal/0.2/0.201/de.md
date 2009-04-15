@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut vom 31. Oktober 1951 der Haager Konferenz für internationales Privatrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20070101-de-pdf-a.pdf"
+version: "2009-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20090416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20090416-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Gemäss Art. 12 von den Vertragstaaten angenommen am 30. September 2006
 Schweizerische Annahmeurkunde hinterlegt am 29. März 2006
 In Kraft getreten am 1. Januar 2007
 
-(Stand am 20. Februar 2007)
+(Stand am 16. April 2009)
 
 Die Regierungen der nachstehend genannten Staaten:
 Bundesrepublik Deutschland, Österreich, Belgien, Dänemark, Spanien, Finnland,
@@ -59,7 +59,7 @@ AS 2007 425
 
 0.201
 
-Privatrecht – Organisationen
+Organisationen
 
 2. Mitglieder können alle anderen Staaten werden, deren Teilnahme für die Arbeiten
 der Konferenz von juristischem Interesse ist. Über die Zulassung neuer Mitgliedstaaten entscheiden die Regierungen der teilnehmenden Staaten auf Vorschlag einer oder
@@ -97,7 +97,7 @@ Ersuchen hin erteilt wird.
 Zuständigkeit aus.
 2
 
-Statut der Haager Konferenz
+Statut der Haager Konferenz für internationales Privatrecht
 
 0.201
 
@@ -135,7 +135,7 @@ Angelegenheit konsultieren.
 
 0.201
 
-Privatrecht – Organisationen
+Organisationen
 
 Art. 5
 1. Das Ständige Büro hat seinen Sitz in Den Haag. Es besteht aus einem Generalsekretär und vier Sekretären, die von der Regierung der Niederlande auf Vorschlag
@@ -175,7 +175,7 @@ einen von der Konferenz in Konsultation mit der Mitgliedsorganisation festzusetz
 Mitgliedschaft entstehen.
 4
 
-Statut der Haager Konferenz
+Statut der Haager Konferenz für internationales Privatrecht
 
 0.201
 
@@ -216,7 +216,7 @@ In der AS nicht veröffentlicht.
 
 0.201
 
-Privatrecht – Organisationen
+Organisationen
 
 Art. 15
 1. Diese Satzung wird den Regierungen der Staaten, die an einer oder mehreren
@@ -241,9 +241,9 @@ Der französische und der englische Wortlaut dieser Satzung in der am 1. Januar
 
 0.201
 
-Statut der Haager Konferenz
+Statut der Haager Konferenz für internationales Privatrecht
 
-Geltungsbereich am 22. Juni 20066
+Geltungsbereich am 16. April 20096
 Vertragsstaaten
 
 Ratifikation
@@ -267,11 +267,14 @@ China
 Macau
 Dänemark
 Deutschland
+Ecuador
 Estland
+Europäische Gemeinschaft*
 Finnland
 Frankreich
 Georgien
 Griechenland
+Indien
 Irland
 Island
 Israel
@@ -282,14 +285,12 @@ Kanada
 Korea (Süd-)
 Kroatien
 Lettland
+Litauen
 Luxemburg
 Malaysia
 Malta
 Marokko
 Mazedonien
-Mexiko
-Monaco
-Neuseelanda
 
 24. April
 1961
@@ -316,8 +317,11 @@ Neuseelanda
 26. Februar
 1954
 14. Dezember 1955
+2. November 2007
 13. Mai
 1998
+3. April
+2007
 2. Dezember 1955
 20. April
 1964
@@ -325,6 +329,8 @@ Neuseelanda
 2001
 26. August
 1955
+13. März
+2008
 26. August
 1955
 14. November 2003
@@ -343,6 +349,8 @@ Neuseelanda
 1995 N
 11. August
 1992
+23. Oktober
+2001
 12. März
 1956
 2. Oktober
@@ -351,12 +359,6 @@ Neuseelanda
 1995
 6. September 1993
 1. Dezember 1993 N
-18. März
-1986
-8. August
-1996
-5. Februar
-2002
 
 24. April
 1961
@@ -383,8 +385,11 @@ Neuseelanda
 15. Juli
 1955
 14. Dezember 1955
+2. November 2007
 13. Mai
 1998
+3. April
+2007
 2. Dezember 1955
 20. April
 1964
@@ -392,6 +397,8 @@ Neuseelanda
 2001
 26. August
 1955
+13. März
+2008
 26. August
 1955
 14. November 2003
@@ -410,6 +417,8 @@ Neuseelanda
 1995
 11. August
 1992
+23. Oktober
+2001
 12. März
 1956
 2. Oktober
@@ -418,23 +427,17 @@ Neuseelanda
 1995
 6. September 1993
 20. September 1993
-18. März
-1986
-8. August
-1996
-5. Februar
-2002
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 7
 
 0.201
 
-Privatrecht – Organisationen
+Organisationen
 
 Vertragsstaaten
 
@@ -445,6 +448,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Mexiko
+Monaco
+Montenegro
+Neuseelanda
 Niederlande
 Aruba
 Niederländische Antillen
@@ -476,6 +483,14 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+18. März
+1986
+8. August
+1996
+1. März
+2007 N
+5. Februar
+2002
 25. September 1954
 29. Januar
 1986
@@ -527,6 +542,14 @@ Zypern
 8. Oktober
 1984
 
+18. März
+1986
+8. August
+1996
+3. Juni
+2006
+5. Februar
+2002
 15. Juli
 1955
 1. Januar
@@ -585,8 +608,14 @@ Zypern
 8. Oktober
 1984
 
+*
+
 a
 
 8
 
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+http://www.hcch.net/index_fr.php?act=conventions.listing eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Statut gilt nicht für Tokelau.
