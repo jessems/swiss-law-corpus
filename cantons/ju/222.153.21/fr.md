@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "222.153.21"
 title: "Contrat-type de travail pour le personnel d'exploitation et de maison dans l'agriculture"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49402/fr"
+version: "2009-04-21"
+source: "https://www.lexfind.ch/tolv/49404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9319"
 format: "pdf"
 ---
@@ -265,8 +265,8 @@ D'un commun accord, l'indemnité de pension peut aussi consister en
 prestations en nature.
 Salaire
 
-Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 090
-francs par mois, 13ème salaire inclus.12)
+Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 110
+francs par mois, 13ème salaire inclus.12)13)
 2
 
 Il comprend une part de salaire en espèces ainsi que, cas échéant, des
@@ -282,6 +282,29 @@ d) expérience professionnelle.
 4
 
 Les détails sont réglés en annexe.
+
+5
+
+Lorsque les prestations en nature ne sont pas fournies, ou qu'elles ne le
+sont que partiellement, il y a lieu de les compenser en espèces.14)
+6
+
+Le salaire en espèces, y compris les prestations sociales et le supplément
+pour heures supplémentaires, doit être payé au plus tard le dernier jour du
+mois, pendant les heures de travail. Si le dernier jour du mois tombe sur un
+dimanche ou un jour férié, le paiement a lieu le jour ouvrable précédent.14)
+7
+
+Un décompte détaillé mentionnant les retenues faites sur le salaire brut doit
+être remis chaque mois à l'employé (AVS, assurances, impôt à la source,
+divers).14)
+8
+
+Sauf dispositions contraires, les allocations familiales sont versées
+intégralement à l'employé en plus du salaire convenu.14)
+5
+
+222.153.21
 
 Art. 1410)
 Nourriture
@@ -302,9 +325,7 @@ chambre de famille ou dans un autre local habitable et chauffé en hiver.
 
 L'employeur mettra à la disposition du travailleur marié un logement sain,
 rationnel et adapté aux conditions familiales.
-5
 
-222.153.21
 4
 
 Des sous-locataires ne pourront habiter dans les locaux mis à disposition
@@ -346,6 +367,10 @@ service militaire, a droit au salaire intégral (en espèces et en nature) suiva
 pendant un mois au cours des 1ère et 2ème années de service;
 pendant deux mois dès la 3ème et jusqu'à la 5ème année de service;
 pendant trois mois dès la 6ème et jusqu'à la 10ème année de service;
+
+6
+
+222.153.21
 pendant quatre mois dès la 11ème année de service.
 2
 
@@ -354,17 +379,11 @@ travailleur empêché de travailler sans sa faute pour cause de maladie,
 d'accident, de grossesse ou d'accouchement, les soins et secours médicaux
 pour un temps limité, correspondant à celui de l'alinéa 1 (art. 328a, al. 2 et 3,
 CO).
-
 3
 
 En cas de maladie ou d'accident du travailleur, l'indemnité journalière versée
 par la caisse-maladie ou par l'assurance-accidents peut être déduite du
 salaire dans la mesure où elle est versée au travailleur.
-
-6
-
-222.153.21
-
 Versement de
 salaire en cas de
 service militaire
@@ -407,11 +426,17 @@ Art. 22 1 L'employeur est tenu d'assurer le travailleur contre les accidents et
 maladies professionnels et contre les accidents non professionnels
 conformément à la loi fédérale sur l'assurance-accidents (LAA)5) et à la
 législation d'exécution.
+
+7
+
+222.153.21
+
 2
 
 Les primes de l'assurance contre les accidents et maladies professionnels
 sont à la charge de l'employeur, celle de l'assurance contre les accidents non
 professionnels à la charge du travailleur.
+
 AVS, AI, APG,
 AC et allocations
 familiales
@@ -425,10 +450,6 @@ l'assurance-chômage.9)
 L'employeur verse en outre au régime fédéral des allocations familiales les
 contributions légales dues sur les salaires en espèces ou en nature payés
 dans son exploitation.
-
-7
-
-222.153.21
 
 Prévoyance
 professionnelle
@@ -472,6 +493,10 @@ Les dispositions particulières du Code des obligations concernant la
 résiliation du contrat de travail en temps inopportun (grossesse, maladie,
 accident, service militaire, etc.) sont réservées (art. 336c et 336d CO).
 
+8
+
+222.153.21
+
 Motivation du
 congé et
 résiliation
@@ -485,7 +510,6 @@ En cas de résiliation abusive au sens de l'article 336 du Code des
 obligations, la partie qui reçoit le congé et entend demander une indemnité
 doit faire opposition au congé par écrit auprès de l'autre partie, au plus tard
 jusqu'à la fin du délai de congé (art. 336b CO).
-
 Résiliation
 immédiate pour
 justes motifs
@@ -494,10 +518,6 @@ Art. 28 L'employeur et le travailleur peuvent résilier immédiatement le contra
 en tout temps pour de justes motifs; la partie qui résilie immédiatement le
 contrat doit motiver sa décision par écrit si l'autre partie le demande (art. 337
 CO).
-
-8
-
-222.153.21
 
 Certificat
 
@@ -534,6 +554,10 @@ nature).
 Si le travailleur reçoit des prestations d'une institution de prévoyance, cellesci peuvent être déduites de l'indemnité à raison des longs rapports de travail
 dans la mesure où elles ont été financées soit par l'employeur lui-même, soit
 par l'institution de prévoyance au moyen de la contribution de l'employeur.
+
+9
+
+222.153.21
 4
 
 Pour le surplus, les articles 339b et suivants du Code des obligations sont
@@ -556,10 +580,6 @@ supplétives
 Art. 33 1 Les dispositions du Code des obligations concernant le contrat de
 travail sont applicables à toutes les questions qui ne sont pas réglées par le
 contrat-type.
-
-9
-
-222.153.21
 2
 
 Demeurent réservées, lors de l'entrée en vigueur du présent contrat-type,
@@ -592,11 +612,6 @@ Abrogation
 Art. 36 Le contrat-type de travail pour le personnel d'exploitation et de
 maison dans l'agriculture du 6 décembre 1978 est abrogé.
 
-Entrée en
-vigueur
-
-Art. 37 Le présent contrat-type de travail entre en vigueur le 1er janvier 1996.
-
 article 3, alinéa 1 (responsabilité du travailleur);
 article 4, alinéas 2 et 3 (protection de la personne du travailleur);
 article 8, alinéa 4 (congé);
@@ -608,6 +623,14 @@ article 26, alinéa 2 (résiliation en temps inopportun);
 article 29 (certificat);
 article 30, alinéas 1 et 4 (conditions pour l'indemnité de départ).
 
+10
+
+222.153.21
+
+Entrée en
+vigueur
+
+Art. 37 Le présent contrat-type de travail entre en vigueur le 1er janvier 1996.
 Delémont, le 20 décembre 1995
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -615,11 +638,11 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre Kohler
 Le chancelier : Sigismond Jacquod
 
-10
+11
 
 222.153.21
 
-Annexe8)
+Annexe8)15)
 Calcul du salaire minimal (art. 13)
 Fr.
 Salaire brut de référence, 13ème salaire inclus, versé 12 fois par
@@ -629,9 +652,7 @@ a) logement et nourriture :
 b) entretien du linge :
 Salaire brut de référence en espèces :
 
-3 090.-12)
-- 990.-12)
-- 60.2 040.-
+3 110.- 990.- 60.2 060.-
 
 Modulation du salaire brut de référence en espèces (art. 13, al. 3)
 a) le salaire brut de référence en espèces est modulé à la baisse
@@ -641,14 +662,14 @@ moins de 19 ans :
 de 19 à 24 ans :
 dès 50 ans :
 
-- 408.- 204.+ 204.-
+- 412.- 206.+ 206.-
 
 b) le salaire brut de référence en espèces est modulé à la baisse
 lorsque la durée de l'engagement est inférieure à 10 mois :
 moins de 6 mois :
 de 6 à 9 mois :
 
-- 408.- 204.-
+- 412.- 206.-
 
 c) le salaire brut de référence en espèces vaut lorsque l'employé a
 terminé avec succès un apprentissage ou lorsqu'il dispose d'un
@@ -663,7 +684,7 @@ paysanne :
 maîtrise fédérale d'agriculteur ou d'agricultrice, diplôme
 supérieur de paysanne :
 
-+ 1 020.-
++ 1 030.-
 
 d) le salaire brut de référence en espèces est modulé à la hausse
 lorsque l'employé peut se prévaloir d'une expérience
@@ -672,11 +693,11 @@ professionnelle d'une année au moins :
 3 ans d'expérience au moins :
 5 ans d'expérience au moins :
 
-+ 102.+ 204.+ 306.-
++ 103.+ 206.+ 309.-
 
-- 204.- 102.+ 204.+ 612.-
+- 206.- 103.+ 206.+ 618.-
 
-11
+12
 
 222.153.21
 
@@ -709,6 +730,16 @@ RS 832.10
 12)
 Nouvelle teneur selon le ch. l du contrat-type de travail du 5 décembre 2006, en vigueur
 depuis le 1er janvier 2007
+13)
+Nouvelle teneur selon le ch. l du contrat-type de travail du 21 avril 2009
+14)
+Introduit par le ch. l du contrat-type de travail du 21 avril 2009
+15)
+Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 21 avril 2009
 2)
 
-12
+13
+
+222.153.21
+
+14
