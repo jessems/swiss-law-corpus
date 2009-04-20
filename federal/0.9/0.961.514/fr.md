@@ -4,921 +4,437 @@ sr: "0.961.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/43"
 title: "Accord du 19 décembre 1996 sur l'assurance directe et l'intermédiation en assurance entre la Confédération suisse et la Principauté de Liechtenstein (avec annexe)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-43-20070701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2009-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/43/20090421/fr/xml/fedlex-data-admin-ch-eli-cc-2001-43-20090421-fr-xml-5.xml"
+format: "akn"
 ---
 
-Traduction1
-
 0.961.514
 
-Accord
-sur l’assurance directe et l’intermédiation en assurance
-entre la Confédération suisse et la Principauté de
-Liechtenstein2
-Conclu le 19 décembre 1996
-Approuvé par l’Assemblée fédérale le 21 mars 19973
-Instruments de ratification échangés le 9 juillet 1998
-Entré en vigueur le 9 juillet 1998
+<sup></sup>RO **2001**175; FF **1997** II 1
 
-(Etat le 1er juillet 2007)
+Traduction
 
-Le Conseil fédéral suisse
-et
-Son Altesse Sérénissime le Prince Régnant de Liechtenstein,
-considérant les relations étroites et de bon voisinage qui existent entre la Suisse et le
-Liechtenstein;
-désireux de consolider les relations économiques existant dans ce domaine entre les
-deux Parties et de promouvoir, dans le respect de conditions de concurrence équitables, le développement harmonieux de ces relations, tout en garantissant la protection des assurés;
-compte tenu du fait que le Liechtenstein est membre de l’Espace Economique Européen (EEE) depuis le 1er mai 1995 et que sa loi sur la surveillance des assurances
-(Versicherungsaufsichtsgesetz/VAG) est entrée en vigueur le 1er janvier 1996;
-vu l’équivalence du droit entre la Suisse et le Liechtenstein en matière de surveillance des entreprises et des intermédiaires d’assurance, compte tenu des dispositions
-du présent Accord;4
-résolus à éliminer, sur une base de réciprocité et de non-discrimination, les obstacles
-à l’accès aux activités d’assurance directe et d’intermédiation en assurance, ainsi
-qu’à leur exercice sur le territoire de la Suisse et du Liechtenstein et à introduire
-ainsi la liberté d’établissement et la libre prestation de services, limitées à leurs deux
-territoires;5
-sont convenus, dans la poursuite de ces objectifs, de conclure le présent Accord et
-ont désigné à cet effet comme plénipotentiaires:
+Accord <br>sur l’assurance directe et l’intermédiation en assurance entre la Confédération suisse et la Principauté de Liechtenstein<sup>[^1]</sup>
 
-RO 2001 175; FF 1997 II 1
-1
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
-recueil.
-2
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-3
-RO 2001 174
-4
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-5
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
+Conclu le 19 décembre 1996<br>Approuvé par l’Assemblée fédérale le 21 mars 1997[^2]<br>Instruments de ratification échangés le 9 juillet 1998<br>Entré en vigueur le 9 juillet 1998
 
-1
+(État le 21 avril 2009)
 
-0.961.514
+Le Conseil fédéral suisse <br>et <br>Son Altesse Sérénissime le Prince Régnant de Liechtenstein,
 
-Assurance
+considérant les relations étroites et de bon voisinage qui existent entre la Suisse et le Liechtenstein,
+
+désireux de consolider les relations économiques existant dans ce domaine entre les deux Parties et de promouvoir, dans le respect de conditions de concurrence équitables, le développement harmonieux de ces relations, tout en garantissant la protection des assurés,
+
+compte tenu du fait que le Liechtenstein est membre de l’Espace Économique Européen (EEE) depuis le 1<sup>er</sup> mai 1995 et que sa loi sur la surveillance des assurances (Versicherungsaufsichtsgesetz/VAG) est entrée en vigueur le 1<sup>er</sup> janvier 1996,
+
+vu l’équivalence du droit entre la Suisse et le Liechtenstein en matière de surveillance des entreprises et des intermédiaires d’assurance, compte tenu des dispositions du présent Accord,[^3]
+
+résolus à éliminer, sur une base de réciprocité et de non-discrimination, les obstacles à l’accès aux activités d’assurance directe et d’intermédiation en assurance, ainsi qu’à leur exercice sur le territoire de la Suisse et du Liechtenstein et à introduire ainsi la liberté d’établissement et la libre prestation de services, limitées à leurs deux territoires,[^4]
+
+sont convenus, dans la poursuite de ces objectifs, de conclure le présent Accord et ont désigné à cet effet comme plénipotentiaires:
 
 (Suivent les noms des plénipotentiaires)
+
 lesquels, après avoir échangé leurs pleins pouvoirs, reconnus en bonne et due forme,
+
 sont convenus des dispositions suivantes:
 
-A. Dispositions générales
-Art. 16
+# A. Dispositions générales
 
-Objectif de l’Accord
+###### Art. 1[^5] Objectif de l’Accord
 
-Le présent Accord a pour objet de fixer, sur une base de réciprocité, les conditions
-nécessaires et suffisantes pour:
-a)
+Le présent Accord a pour objet de fixer, sur une base de réciprocité, les conditions nécessaires et suffisantes pour:
 
-garantir aux entreprises d’assurance dont le siège social se trouve sur le territoire de l’une des Parties contractantes la liberté d’établissement et la libre
-prestation de service sur le territoire de l’autre Partie contractante et
+- a) garantir aux entreprises d’assurance dont le siège social se trouve sur le territoire de l’une des Parties contractantes la liberté d’établissement et la libre prestation de service sur le territoire de l’autre Partie contractante et
+- b) permettre aux intermédiaires d’assurance qui sont enregistrés sur le territoire de l’une des Parties contractantes d’exercer leur activité sur le territoire de l’autre Partie contractante.
 
-b)
-
-permettre aux intermédiaires d’assurance qui sont enregistrés sur le territoire
-de l’une des Parties contractantes d’exercer leur activité sur le territoire de
-l’autre Partie contractante.
-
-Art. 27
-
-Champ d’application matériel
+###### Art. 2[^6] Champ d’application matériel
 
 Le présent Accord s’applique aux:
-a)
 
-entreprises actives dans le domaine de l’assurance directe, dont le siège
-social se trouve sur le territoire d’une Partie contractante et qui sont soumises, en vertu de la législation interne en vigueur, à la surveillance des
-assurances privées;
+- a) entreprises actives dans le domaine de l’assurance directe, dont le siège social se trouve sur le territoire d’une Partie contractante et qui sont soumises, en vertu de la législation interne en vigueur, à la surveillance des assurances privées;
+- b) intermédiaires d’assurance, qui sont enregistrés sur le territoire d’une Partie contractante et qui sont soumis, en vertu de la législation interne en vigueur, à la surveillance des intermédiaires d’assurance.
 
-b)
-
-intermédiaires d’assurance, qui sont enregistrés sur le territoire d’une Partie
-contractante et qui sont soumis, en vertu de la législation interne en vigueur,
-à la surveillance des intermédiaires d’assurance.
-
-Art. 3
-
-Champ d’application territorial
+###### Art. 3 Champ d’application territorial
 
 Le présent Accord s’applique aux territoires de la Suisse et du Liechtenstein.
 
-B. Conditions d’accès et d’exercice
-Art. 4
+# B. Conditions d’accès et d’exercice
 
-Constatation de l’équivalence
+###### Art. 4 Constatation de l’équivalence
 
-1 Les Parties contractantes constatent que leurs droits respectifs en matière de sur-
+<sup>1</sup>
 
-veillance des entreprises et des intermédiaires d’assurance, compte tenu des disposi-
+Les Parties contractantes constatent que leurs droits respectifs en matière de surveillance des entreprises et des intermédiaires d’assurance, compte tenu des dispositions du présent Accord, contiennent une réglementation équivalente en ce qui concerne:[^7]
 
-6
-7
+- a) la protection des assurés;
+- b)[^8] l’agrément des entreprises d’assurance directe et des intermédiaires d’assurance, ainsi que l’exercice de leur activité;
+- c)[^9] le contrôle qu’exerce l’autorité de surveillance sur les activités des entreprises d’assurance privées et des intermédiaires d’assurance;
+- d) les mesures légales prévues en cas d’insolvabilité ou d’infraction aux règles de droit et aux décisions administratives, ainsi que pour toutes autres irrégularités commises par les entreprises d’assurance dans l’exercice de leurs activités;
+- e)[^10] les mesures légales prévues en cas d’infraction aux règles de droit et aux décisions administratives, ainsi que pour toutes autres irrégularités commises par les intermédiaires d’assurance dans l’exercice de leurs activités.
 
-2
+<sup>2</sup> Ce constat est valable au moment de la signature du présent Accord. Il doit être réexaminé lors de toute modification du droit interne selon la procédure énoncée à l’art. 11.
 
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
+###### Art. 5 Principe du pays du siège
 
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
+<sup>1</sup> Les entreprises d’assurance qui ont leur siège social sur le territoire d’une Partie contractante peuvent exercer leur activité sur le territoire de l’autre Partie contractante par l’intermédiaire d’un établissement ou en régime de libre prestation de services.
 
-0.961.514
+<sup>2</sup> Les intermédiaires d’assurance qui sont enregistrés sur le territoire d’une Partie contractante peuvent exercer leur activité sur le territoire de l’autre Partie contractante.[^11]
 
-tions du présent Accord, contiennent une réglementation équivalente en ce qui
-concerne:8
-a)
+<sup>3</sup> Les dispositions nécessaires pour compléter le droit interne sont contenues dans l’annexe.[^12]
 
-la protection des assurés;
+###### Art. 6 Application du droit interne
 
-b)9 l’agrément des entreprises d’assurance directe et des intermédiaires
-d’assurance, ainsi que l’exercice de leur activité;
-c)10 le contrôle qu’exerce l’autorité de surveillance sur les activités des entreprises d’assurance privées et des intermédiaires d’assurance;
-d)
+Le droit en vigueur dans chaque Partie contractante est applicable aux points qui ne sont pas régis par le présent Accord ainsi qu’aux questions qui relèvent de points régis par le présent Accord, dans la mesure où elles ne sont pas réglées par cet Accord.
 
-les mesures légales prévues en cas d’insolvabilité ou d’infraction aux règles
-de droit et aux décisions administratives, ainsi que pour toutes autres irrégularités commises par les entreprises d’assurance dans l’exercice de leurs
-activités;
+# C. Mise en œuvre de l’Accord
 
-e)11 les mesures légales prévues en cas d’infraction aux règles de droit et aux
-décisions administratives, ainsi que pour toutes autres irrégularités commises
-par les intermédiaires d’assurance dans l’exercice de leurs activités.
-2 Ce constat est valable au moment de la signature du présent Accord. Il doit être
+###### Art. 7 Collaboration entre autorités de surveillance
 
-réexaminé lors de toute modification du droit interne selon la procédure énoncée à
-l’art. 11.
-Art. 5
+<sup>1</sup> Les autorités de surveillance des assurances des Parties contractantes collaborent directement dans leurs tâches de surveillance.
 
-Principe du pays du siège
+<sup>2</sup> Elles se communiquent tous documents et renseignements utiles à l’exercice de la surveillance et s’engagent à n’utiliser les informations ainsi échangées que pour accomplir leur mission de surveillance.
 
-1 Les entreprises d’assurance qui ont leur siège social sur le territoire d’une Partie
+<sup>3</sup> Les autorités de surveillance ne sont pas tenues de transmettre des renseignements qui révéleraient un secret d’affaires des entreprises d’assurance concernées, ou dont la communication serait contraire à l’ordre public.
 
-contractante peuvent exercer leur activité sur le territoire de l’autre Partie contractante par l’intermédiaire d’un établissement ou en régime de libre prestation de services.
-2 Les intermédiaires d’assurance qui sont enregistrés sur le territoire d’une Partie
+<sup>4</sup> Les al. 1–3 s’appliquent par analogie à la surveillance des intermédiaires d’assurance.[^13]
 
-contractante peuvent exercer leur activité sur le territoire de l’autre Partie contractante.12
-3 Les dispositions nécessaires pour compléter le droit interne sont contenues dans
+###### Art. 8 Commission mixte
 
-l’annexe.13
-Art. 6
+<sup>1</sup> Il est institué une commission mixte, composée de représentants des Parties contractantes, qui est chargée de l’application de l’Accord et, dans les cas prévus par celui-ci, de prendre des décisions. La commission agit d’un commun accord.
 
-Application du droit interne
+<sup>2</sup> Aux fins de la bonne exécution de l’Accord, les Parties contractantes procèdent à des échanges d’informations et, à la demande de l’une d’elles, se consultent au sein de la commission mixte.
 
-Le droit en vigueur dans chaque Partie contractante est applicable aux points qui ne
-sont pas régis par le présent Accord ainsi qu’aux questions qui relèvent de points
-régis par le présent Accord, dans la mesure où elles ne sont pas réglées par cet
-Accord.
+<sup>3</sup> La commission mixte établit son règlement interne.
 
-8
-9
-10
-11
-12
-13
+<sup>4</sup> La présidence de la commission mixte est exercée à tour de rôle par chacune des Parties contractantes selon des modalités à prévoir dans le règlement interne. À la demande de l’une des Parties contractantes et dans des conditions à prévoir dans le règlement interne, la commission mixte se réunit sur convocation de son président chaque fois qu’une nécessité particulière le requiert.
 
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-Nouvelle teneur selon l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-Introduite par l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-Introduit par l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-Anciennement al. 2.
+<sup>5</sup> La commission mixte peut constituer tout groupe de travail propre à l’assister dans l’accomplissement de ses tâches.
 
-3
+###### Art. 9 Règlement des différends
 
-0.961.514
+<sup>1</sup> Si un différend vient à surgir entre les Parties contractantes au sujet de l’interprétation ou de l’exécution du présent Accord et que ce différend ne puisse être réglé ni par la collaboration entre autorités de surveillance, visée à l’art. 7, ni par la commission mixte, visée à l’art. 8, les Parties contractantes se consultent par la voie diplomatique.
 
-Assurance
+<sup>2</sup> Si le différend n’a pu être réglé par cette voie, il sera soumis, à la requête de l’une ou de l’autre des parties, à un tribunal arbitral de trois membres. Ce tribunal pourra être saisi, au plus tôt, après un délai de six mois la première saisine de la commission mixte visée à l’art. 8, à moins que les parties ne conviennent d’un commun accord de soumettre, avant l’expiration de ce délai, leur différend audit tribunal. Chaque partie désignera un arbitre. Les deux arbitres ainsi désignés nommeront un surarbitre qui ne devra être ressortissant ni de la Suisse ni du Liechtenstein.
 
-C. Mise en œuvre de l’Accord
-Art. 7
+<sup>3</sup> Si l’une des Parties contractantes n’a pas désigné son arbitre et qu’elle n’a pas donné suite à l’invitation adressée par l’autre partie de procéder dans les deux mois à cette désignation, l’arbitre sera nommé, à la requête de cette partie, par le Président de la Cour internationale de justice.
 
-Collaboration entre autorités de surveillance
+<sup>4</sup> Si les deux arbitres ne peuvent se mettre d’accord sur le choix d’un surarbitre dans les deux mois suivant leur désignation, celui-ci sera nommé, à la requête de l’une des parties, par le Président de la Cour internationale de justice.
 
-1 Les autorités de surveillance des assurances des Parties contractantes collaborent
+<sup>5</sup> Si, dans les cas prévus au al. 3 et 4 du présent article, le Président de la Cour internationale de justice est empêché ou s’il est ressortissant de la Suisse ou du Liechtenstein, les nominations seront faites par le Vice-président. Si celui-ci est empêché ou s’il est ressortissant de la Suisse ou du Liechtenstein, les nominations seront faites par le membre le plus ancien de la Cour qui n’est ressortissant ni de la Suisse ni du Liechtenstein.
 
-directement dans leurs tâches de surveillance.
-2 Elles se communiquent tous documents et renseignements utiles à l’exercice de la
-surveillance et s’engagent à n’utiliser les informations ainsi échangées que pour
-accomplir leur mission de surveillance.
-3 Les autorités de surveillance ne sont pas tenues de transmettre des renseignements
+<sup>6</sup> À moins que les Parties contractantes n’en disposent autrement, le tribunal fixe lui-même ses règles de procédure. Il prend ses décisions à la majorité des voix.
 
-qui révéleraient un secret d’affaires des entreprises d’assurance concernées, ou dont
-la communication serait contraire à l’ordre public.
-4 Les al. 1–3 s’appliquent par analogie à la surveillance des intermédiaires d’assu-
+<sup>7</sup> Les décisions du tribunal sont obligatoires pour les Parties contractantes.
 
-rance.14
-Art. 8
+# D. Dispositions finales
 
-Commission mixte
+###### Art. 10 Relations avec les pays tiers
 
-1 Il
+<sup>1</sup> Le présent Accord ne modifie en rien les relations des entreprises d’assurance ayant leur siège social sur le territoire d’une Partie contractante avec les pays de l’Union européenne ou de l’Espace Économique Européen, ou avec d’autres pays, et vice-versa.
 
-est institué une commission mixte, composée de représentants des Parties
-contractantes, qui est chargée de l’application de l’Accord et, dans les cas prévus par
-celui-ci, de prendre des décisions. La commission agit d’un commun accord.
+<sup>2</sup> L’al. 1 s’applique par analogie aux intermédiaires d’assurance enregistrés sur le territoire d’une des Parties contractantes.[^14]
 
-2 Aux fins de la bonne exécution de l’Accord, les Parties contractantes procèdent à
+###### Art. 11 Évolution du droit interne
 
-des échanges d’informations et, à la demande de l’une d’elles, se consultent au sein
-de la commission mixte.
-3 La commission mixte établit son règlement interne.
-4 La présidence de la commission mixte est exercée à tour de rôle par chacune des
+<sup>1</sup> Le présent Accord ne préjuge pas du droit de chaque Partie contractante de modifier sa législation interne de façon autonome sur un point régi par le présent Accord, pour autant qu’elle respecte le principe de la non-discrimination et qu’elle en ait informé l’autre Partie contractante.
 
-Parties contractantes selon des modalités à prévoir dans le règlement interne. A la
-demande de l’une des Parties contractantes et dans des conditions à prévoir dans le
-règlement interne, la commission mixte se réunit sur convocation de son président
-chaque fois qu’une nécessité particulière le requiert.
-5 La commission mixte peut constituer tout groupe de travail propre à l’assister dans
+<sup>2</sup> Par l’intermédiaire de la commission mixte, chaque Partie contractante informe l’autre Partie contractante des modifications qu’elle entend apporter à sa législation interne sur les points régis par le présent Accord, le plus rapidement possible, mais au plus tard dans les deux mois qui précèdent leur entrée en vigueur.
 
-l’accomplissement de ses tâches.
-Art. 9
+<sup>3</sup> La commission mixte étudie les conséquences de ces modifications sur le bon fonctionnement de l’Accord. Elle recommande d’éventuelles modifications de cet Accord et décide, le cas échéant, d’en modifier l’annexe. Ces décisions doivent être confirmées dans un échange de notes diplomatiques.
 
-Règlement des différends
+###### Art. 12 Révision de l’Accord
 
-1 Si
+Si une Partie contractante désire réviser le présent Accord, elle demande à l’autre Partie contractante d’ouvrir des négociations à cet effet. Cette demande est présentée par la voie diplomatique.
 
-un différend vient à surgir entre les Parties contractantes au sujet de
-l’interprétation ou de l’exécution du présent Accord et que ce différend ne puisse
-être réglé ni par la collaboration entre autorités de surveillance, visée à l’art. 7, ni par
-la commission mixte, visée à l’art. 8, les Parties contractantes se consultent par la
-voie diplomatique.
+###### Art. 13 Dénonciation
 
-2 Si le différend n’a pu être réglé par cette voie, il sera soumis, à la requête de l’une
+Chaque Partie contractante peut à tout moment dénoncer le présent Accord par notification à l’autre Partie contractante. L’Accord cesse d’être en vigueur douze mois après la date de la notification.
 
-ou de l’autre des parties, à un tribunal arbitral de trois membres. Ce tribunal pourra
-être saisi, au plus tôt, après un délai de six mois la première saisine de la commission mixte visée à l’art. 8, à moins que les parties ne conviennent d’un commun
-14
+###### Art. 14 Annexe
 
-4
+L’annexe du présent Accord fait partie intégrante de celui-ci.
 
-Introduit par l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
+###### Art. 15 Entrée en vigueur
 
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
+<sup>1</sup> Le présent Accord est soumis à la ratification. Les instruments de ratification seront échangés à Berne.
 
-0.961.514
+<sup>2</sup> Le présent Accord entrera en vigueur le jour de l’échange des instruments de ratification.
 
-accord de soumettre, avant l’expiration de ce délai, leur différend audit tribunal.
-Chaque partie désignera un arbitre. Les deux arbitres ainsi désignés nommeront un
-surarbitre qui ne devra être ressortissant ni de la Suisse ni du Liechtenstein.
-3 Si l’une des Parties contractantes n’a pas désigné son arbitre et qu’elle n’a pas
+*En foi de quoi,*les plénipotentiaires soussignés ont signé le présent Accord.
 
-donné suite à l’invitation adressée par l’autre partie de procéder dans les deux mois à
-cette désignation, l’arbitre sera nommé, à la requête de cette partie, par le Président
-de la Cour internationale de justice.
-4 Si les deux arbitres ne peuvent se mettre d’accord sur le choix d’un surarbitre dans
+Fait à Berne, en double exemplaire en langue allemande, le 19 décembre 1996.
 
-les deux mois suivant leur désignation, celui-ci sera nommé, à la requête de l’une
-des parties, par le Président de la Cour internationale de justice.
-5 Si, dans les cas prévus au al. 3 et 4 du présent article, le Président de la Cour inter-
-
-nationale de justice est empêché ou s’il est ressortissant de la Suisse ou du Liechtenstein, les nominations seront faites par le Vice-président. Si celui-ci est empêché
-ou s’il est ressortissant de la Suisse ou du Liechtenstein, les nominations seront faites par le membre le plus ancien de la Cour qui n’est ressortissant ni de la Suisse ni
-du Liechtenstein.
-6 A moins que les Parties contractantes n’en disposent autrement, le tribunal fixe lui-
-
-même ses règles de procédure. Il prend ses décisions à la majorité des voix.
-7 Les décisions du tribunal sont obligatoires pour les Parties contractantes.
-
-D. Dispositions finales
-Art. 10
-
-Relations avec les pays tiers
-
-1 Le présent Accord ne modifie en rien les relations des entreprises d’assurance
-
-ayant leur siège social sur le territoire d’une Partie contractante avec les pays de
-l’Union européenne ou de l’Espace Economique Européen, ou avec d’autres pays, et
-vice-versa.
-2 L’al. 1 s’applique par analogie aux intermédiaires d’assurance enregistrés sur le
-
-territoire d’une des Parties contractantes.15
-Art. 11
-
-Evolution du droit interne
-
-1 Le présent Accord ne préjuge pas du droit de chaque Partie contractante de modi-
-
-fier sa législation interne de façon autonome sur un point régi par le présent Accord,
-pour autant qu’elle respecte le principe de la non-discrimination et qu’elle en ait
-informé l’autre Partie contractante.
-2 Par l’intermédiaire de la commission mixte, chaque Partie contractante informe
-l’autre Partie contractante des modifications qu’elle entend apporter à sa législation
-interne sur les points régis par le présent Accord, le plus rapidement possible, mais
-au plus tard dans les deux mois qui précèdent leur entrée en vigueur.
-
-15
-
-Introduit par l'art. 1 de l'Ac. du 20 juin 2007 (RO 2007 3767).
-
-5
-
-0.961.514
-
-Assurance
-
-3 La commission mixte étudie les conséquences de ces modifications sur le bon
-
-fonctionnement de l’Accord. Elle recommande d’éventuelles modifications de cet
-Accord et décide, le cas échéant, d’en modifier l’annexe. Ces décisions doivent être
-confirmées dans un échange de notes diplomatiques.
-Art. 12
-
-Révision de l’Accord
-
-Si une Partie contractante désire réviser le présent Accord, elle demande à l’autre
-Partie contractante d’ouvrir des négociations à cet effet. Cette demande est présentée
-par la voie diplomatique.
-Art. 13
-
-Dénonciation
-
-Chaque Partie contractante peut à tout moment dénoncer le présent Accord par notification à l’autre Partie contractante. L’Accord cesse d’être en vigueur douze mois
-après la date de la notification.
-Art. 14
+| Pour la <br>Confédération suisse: Jean-Pascal Delamuraz | Pour la <br>Principauté de Liechtenstein: Michael Ritter |
+|---|---|
 
 Annexe
 
-L’annexe du présent Accord fait partie intégrante de celui-ci.
-Art. 15
+# Surveillance selon le principe du pays du siège
 
-Entrée en vigueur
+## I. Surveillance des assurances
 
-1 Le présent Accord est soumis à la ratification. Les instruments de ratification
+###### Art. 1 Agrément
 
-seront échangés à Berne.
-2 Le présent Accord entrera en vigueur le jour de l’échange des instruments de
+L’agrément donné par une Partie contractante pour exercer l’activité d’assurance est valable pour le territoire des deux Parties contractantes dans la mesure où les conditions ci-après sont remplies.
 
-ratification.
-En foi de quoi, les plénipotentiaires soussignés ont signé le présent Accord.
-Fait à Berne, en double exemplaire en langue allemande, le 19 décembre 1996.
+###### Art. 2 Définitions
 
-Pour la
-Confédération suisse:
+<sup>1</sup> Le pays du siège, au sens du présent Accord, désigne la Partie contractante sur le territoire de laquelle une entreprise a son siège social.
 
-Pour la
-Principauté de Liechtenstein:
+<sup>2</sup> Le pays d’activité, au sens du présent Accord, désigne la Partie contractante sur le territoire de laquelle une entreprise exerce son activité en régime de libre prestation de services ou par l’intermédiaire d’un établissement, sans y avoir son siège social.
 
-Jean-Pascal Delamuraz
+<sup>3</sup> Par établissement, au sens du présent Accord, on entend une agence, une succursale ou un bureau géré comme une agence et de manière durable par du personnel de l’entreprise d’assurance ou par une personne indépendante mandatée par elle.
 
-Michael Ritter
+<sup>4</sup> Il y a libre prestation de service, au sens du présent Accord, lorsqu’une entreprise couvre, à partir du pays où elle a son siège social, des risques situés sur le territoire de l’autre Partie contractante sans passer par un établissement.
 
-6
+<sup>5</sup> On entend par entreprise d’assurance du Liechtenstein, au sens du présent Accord, toute entreprise d’assurance qui a son siège social au Liechtenstein.
 
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
+<sup>6</sup> On entend par entreprise d’assurance suisse, au sens du présent Accord, toute entreprise d’assurance qui a son siège social en Suisse.
 
-0.961.514
-Annexe16
+###### Art. 3 Compétence des autorités de surveillance
 
-Surveillance selon le principe du pays du siège
-I. Surveillance des assurances
-Art. 1
+<sup>1.</sup> La surveillance financière d’une entreprise d’assurance, y compris de ses activités exercées par l’intermédiaire d’un établissement ou en régime de libre prestation de service, relève de la compétence exclusive de l’autorité de surveillance du pays du siège.
 
-Agrément
+<sup>2.</sup> La surveillance financière comprend notamment l’examen, pour l’ensemble des affaires de l’entreprise d’assurance, de son état de solvabilité, de la constitution de provisions techniques et des actifs représentatifs.
 
-L’agrément donné par une Partie contractante pour exercer l’activité d’assurance est
-valable pour le territoire des deux Parties contractantes dans la mesure où les conditions ci-après sont remplies.
-Art. 2
+<sup>3.</sup> La surveillance des entreprises d’assurance en matière de blanchiment d’argent est réglée dans le chap. IV.
 
-Définitions
+###### Art. 4 Inspections sur place
 
-1 Le pays du siège, au sens du présent Accord, désigne la Partie contractante sur le
+<sup>1</sup> Lorsqu’une entreprise d’assurance exerce son activité par l’intermédiaire d’un établissement, l’autorité de surveillance du pays du siège peut, après en avoir informé l’autorité de surveillance du pays d’activité, effectuer elle-même ou par l’intermédiaire de personnes mandatées à cet effet les inspections sur place nécessaires à la surveillance financière de l’entreprise.
 
-territoire de laquelle une entreprise a son siège social.
-2 Le pays d’activité, au sens du présent Accord, désigne la Partie contractante sur le
+<sup>2</sup> L’autorité de surveillance du pays d’activité peut participer à ces inspections.
 
-territoire de laquelle une entreprise exerce son activité en régime de libre prestation
-de services ou par l’intermédiaire d’un établissement, sans y avoir son siège social.
-3 Par établissement, au sens du présent Accord, on entend une agence, une succur-
+###### Art. 5 Provisions techniques
 
-sale ou un bureau géré comme une agence et de manière durable par du personnel de
-l’entreprise d’assurance ou par une personne indépendante mandatée par elle.
-4 Il y a libre prestation de service, au sens du présent Accord, lorsqu’une entreprise
+Chaque entreprise d’assurance doit constituer des provisions techniques suffisantes pour les activités qu’elle exerce sur le territoire des deux Parties contractantes et les couvrir par des actifs représentatifs.
 
-couvre, à partir du pays où elle a son siège social, des risques situés sur le territoire
-de l’autre Partie contractante sans passer par un établissement.
-5 On entend par entreprise d’assurance du Liechtenstein, au sens du présent Accord,
+###### Art. 6 Mesures conservatoires
 
-toute entreprise d’assurance qui a son siège social au Liechtenstein.
-6 On entend par entreprise d’assurance suisse, au sens du présent Accord, toute
+Les mesures conservatoires que prévoit une Partie contractante dans sa législation sont également applicables lorsque les assurés de l’autre Partie contractante sont concernés.
 
-entreprise d’assurance qui a son siège social en Suisse.
-Art. 3
+###### Art. 7 Transfert de portefeuille
 
-Compétence des autorités de surveillance
+<sup>1</sup> Lorsqu’une entreprise d’assurance transfère à un cessionnaire du pays d’activité tout ou partie de son portefeuille de contrats conclus par l’intermédiaire d’un établissement ou en régime de libre prestation de services, seule l’autorisation de l’autorité de surveillance du pays du siège est nécessaire.
 
-1. La surveillance financière d’une entreprise d’assurance, y compris de ses activités exercées par l’intermédiaire d’un établissement ou en régime de libre prestation
-de service, relève de la compétence exclusive de l’autorité de surveillance du pays
-du siège.
-2. La surveillance financière comprend notamment l’examen, pour l’ensemble des
-affaires de l’entreprise d’assurance, de son état de solvabilité, de la constitution de
-provisions techniques et des actifs représentatifs.
+<sup>2</sup> L’autorisation est accordée si une attestation de l’autorité de surveillance du pays d’activité prouve que le cessionnaire dispose, compte tenu du transfert, de capitaux propres équivalant à la marge de solvabilité et si les intérêts des assurés sont sauvegardés.
 
-16
+###### Art. 8 Inobservation des règles de droit du pays d’activité
 
-Mise à jour selon l’art. 2 de la D 2/2001 de la Commission mixte Suisse-Liechtenstein du
-19 déc. 2001 (RO 2004 2327), l’art. 1 de la D 5/2003 de la Commission mixte Liechtenstein-Suisse du 19 déc. 2003 (RO 2004 2447) et l'art. 2 de l'Ac. du 20 juin 2007
-(RO 2007 3767).
+<sup>1</sup> Si une entreprise d’assurance ne respecte pas les règles de droit du pays d’activité, l’autorité de surveillance du pays du siège invite, sur requête de l’autorité de surveillance du pays d’activité, ladite entreprise à mettre fin à cette situation irrégulière par tous les moyens appropriés.
 
-7
+<sup>2</sup> Si les irrégularités persistent, l’autorité de surveillance du pays d’activité peut, après en avoir informé l’autorité de surveillance du pays du siège, interdire à l’entreprise de poursuivre ses activités dans le pays d’activité ainsi qu’ordonner toutes les mesures nécessaires.
 
-0.961.514
+###### Art. 9 Rapport
 
-Assurance
+Chaque entreprise d’assurance doit rendre compte à l’autorité de surveillance du pays du siège des affaires conclues dans le pays d’activité, ventilées par branche d’assurance. Les affaires conclues en régime de libre prestation de services doivent être séparées de celles conclues par l’intermédiaire d’un établissement. L’autorité de surveillance du pays du siège transmet annuellement ces informations à l’autorité de surveillance du pays d’activité, au plus tard jusqu’à fin septembre.
 
-3. La surveillance des entreprises d’assurance en matière de blanchiment d’argent
-est réglée dans le chap. IV.
-Art. 4
+## II. Activité des entreprises d’assurance suisses au Liechtenstein
 
-Inspections sur place
+### A. Principe
 
-1 Lorsqu’une entreprise d’assurance exerce son activité par l’intermédiaire d’un éta-
+###### Art. 10
 
-blissement, l’autorité de surveillance du pays du siège peut, après en avoir informé
-l’autorité de surveillance du pays d’activité, effectuer elle-même ou par l’intermédiaire de personnes mandatées à cet effet les inspections sur place nécessaires à la
-surveillance financière de l’entreprise.
-2 L’autorité de surveillance du pays d’activité peut participer à ces inspections.
+Les entreprises d’assurance suisses peuvent exercer leur activité au Liechtenstein par l’intermédiaire d’un établissement ou en régime de libre prestation de services sans autorisation supplémentaire, pour autant qu’elles se conforment aux prescriptions énoncées ci-après. Au Liechtenstein, elles sont soumises aux mêmes règles que les entreprises ayant leur siège dans un État de l’EEE.
 
-Art. 5
+### B. Établissement
 
-Provisions techniques
+###### Art. 11 Conditions de l’activité au Liechtenstein
 
-Chaque entreprise d’assurance doit constituer des provisions techniques suffisantes
-pour les activités qu’elle exerce sur le territoire des deux Parties contractantes et les
-couvrir par des actifs représentatifs.
-Art. 6
+<sup>1</sup> L’entreprise d’assurance doit notifier à l’autorité de surveillance suisse son intention de créer un établissement au Liechtenstein.
 
-Mesures conservatoires
+<sup>2</sup>
 
-Les mesures conservatoires que prévoit une Partie contractante dans sa législation
-sont également applicables lorsque les assurés de l’autre Partie contractante sont
-concernés.
-Art. 7
+Cette notification doit contenir les indications suivantes:
 
-Transfert de portefeuille
+- a) les branches d’assurance qui seront pratiquées et les risques qui seront couverts dans chaque branche en indiquant la couverture d’assurance;
+- b) les prévisions concernant les commissions et autres frais administratifs, les recettes de primes, les charges pour sinistres et la situation de trésorerie, pour les trois premiers exercices;
+- c) les prévisions quant aux moyens financiers disponibles pour couvrir les engagements et la marge de solvabilité pendant les trois premiers exercices;
+- d) les coûts prévus pour l’installation des services administratifs et du réseau de distribution, ainsi que les moyens financiers disponibles à cet effet (fonds d’organisation);
+- e) des données sur l’organisation de l’établissement;
+- f) le nom du mandataire général. Celui-ci doit être doté de pouvoirs suffisants, faire preuve d’intégrité personnelle et être en mesure de diriger l’établissement de façon effective et compétente;
+- g) le nom et l’adresse de l’établissement;
+- h) une déclaration attestant que l’entreprise a adhéré au bureau national et au fonds national de garantie pour autant que l’assurance responsabilité civile pour véhicules à moteur soit envisagée.
 
-1 Lorsqu’une entreprise d’assurance transfère à un cessionnaire du pays d’activité
+###### Art. 12 Procédure
 
-tout ou partie de son portefeuille de contrats conclus par l’intermédiaire d’un établissement ou en régime de libre prestation de services, seule l’autorisation de l’autorité
-de surveillance du pays du siège est nécessaire.
-2 L’autorisation est accordée si une attestation de l’autorité de surveillance du pays
+<sup>1</sup> Dans les trois mois suivant la réception des indications susmentionnées, l’autorité de surveillance suisse vérifie, outre la légalité du projet, l’adéquation des structures administratives, la situation financière de l’entreprise et le respect des exigences concernant le mandataire général et la direction.
 
-d’activité prouve que le cessionnaire dispose, compte tenu du transfert, de capitaux
-propres équivalant à la marge de solvabilité et si les intérêts des assurés sont sauvegardés.
-Art. 8
+<sup>2</sup> Si tout est en ordre, elle communique à l’autorité de surveillance du Liechtenstein les indications et attestations que le Liechtenstein exige des pays de l’EEE.
 
-Inobservation des règles de droit du pays d’activité
+###### Art. 13 Modification des indications
 
-1 Si une entreprise d’assurance ne respecte pas les règles de droit du pays d’activité,
+L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance suisse les modifications affectant les indications mentionnées à l’art. 11, au plus tard un mois avant leur application. L’autorité de surveillance suisse transmet sans délai ces modifications à l’autorité de surveillance du Liechtenstein.
 
-l’autorité de surveillance du pays du siège invite, sur requête de l’autorité de surveillance du pays d’activité, ladite entreprise à mettre fin à cette situation irrégulière
-par tous les moyens appropriés.
-2 Si les irrégularités persistent, l’autorité de surveillance du pays d’activité peut,
+### C. Libre prestation de services
 
-après en avoir informé l’autorité de surveillance du pays du siège, interdire à l’entreprise de poursuivre ses activités dans le pays d’activité ainsi qu’ordonner toutes les
-mesures nécessaires.
+###### Art. 14 Conditions et procédure
 
-8
+<sup>1</sup> Une entreprise d’assurance qui désire exercer son activité en régime de libre prestation de services doit le notifier à l’autorité de surveillance suisse. À cette occasion, elle doit indiquer les branches d’assurance qu’elle envisage de pratiquer au Liechtenstein et les risques qu’elle couvrira.
 
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
+<sup>2</sup> L’autorité de surveillance suisse vérifie la légalité du projet dans le mois suivant la réception des renseignements nécessaires.
 
-Art. 9
+<sup>3</sup> Si tout est en ordre, elle transmet à l’autorité de surveillance du Liechtenstein les indications et attestations que le Liechtenstein exige des autorités de surveillance des pays membres de l’EEE.
 
-0.961.514
+###### Art. 15 Modification des indications
 
-Rapport
+L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance suisse les modifications affectant les indications mentionnées à l’art. 14, au plus tard un mois avant leur application. L’autorité de surveillance suisse transmet sans délai ces modifications à l’autorité de surveillance du Liechtenstein.
 
-Chaque entreprise d’assurance doit rendre compte à l’autorité de surveillance du
-pays du siège des affaires conclues dans le pays d’activité, ventilées par branche
-d’assurance. Les affaires conclues en régime de libre prestation de services doivent
-être séparées de celles conclues par l’intermédiaire d’un établissement. L’autorité de
-surveillance du pays du siège transmet annuellement ces informations à l’autorité de
-surveillance du pays d’activité, au plus tard jusqu’à fin septembre.
+## III. Activité en Suisse des entreprises d’assurance du Liechtenstein
 
-II. Activité des entreprises d’assurance suisses au Liechtenstein
-A. Principe
-Art. 10
-Les entreprises d’assurance suisses peuvent exercer leur activité au Liechtenstein par
-l’intermédiaire d’un établissement ou en régime de libre prestation de services sans
-autorisation supplémentaire, pour autant qu’elles se conforment aux prescriptions
-énoncées ci-après. Au Liechtenstein, elles sont soumises aux mêmes règles que les
-entreprises ayant leur siège dans un Etat de l’EEE.
+### A. Dispositions générales
 
-B. Etablissement
-Art. 11
+###### Art. 16 Principe
 
-Conditions de l’activité au Liechtenstein
+Les entreprises d’assurance du Liechtenstein peuvent exercer leur activité en Suisse par l’intermédiaire d’un établissement ou en régime de libre prestation de services sans autorisation supplémentaire, pour autant qu’elles se conforment aux prescriptions énoncées ci-après.
 
-1 L’entreprise d’assurance doit notifier à l’autorité de surveillance suisse son inten-
-
-tion de créer un établissement au Liechtenstein.
-2 Cette notification doit contenir les indications suivantes:
-
-a)
-
-les branches d’assurance qui seront pratiquées et les risques qui seront couverts dans chaque branche en indiquant la couverture d’assurance;
-
-b)
-
-les prévisions concernant les commissions et autres frais administratifs, les
-recettes de primes, les charges pour sinistres et la situation de trésorerie,
-pour les trois premiers exercices;
-
-c)
-
-les prévisions quant aux moyens financiers disponibles pour couvrir les
-engagements et la marge de solvabilité pendant les trois premiers exercices;
-
-d)
-
-les coûts prévus pour l’installation des services administratifs et du réseau de
-distribution, ainsi que les moyens financiers disponibles à cet effet (fonds
-d’organisation);
-
-e)
-
-des données sur l’organisation de l’établissement;
-
-f)
-
-le nom du mandataire général. Celui-ci doit être doté de pouvoirs suffisants,
-faire preuve d’intégrité personnelle et être en mesure de diriger l’établissement de façon effective et compétente;
-
-g)
-
-le nom et l’adresse de l’établissement;
-9
-
-0.961.514
-h)
-
-Art. 12
-
-Assurance
-
-une déclaration attestant que l’entreprise a adhéré au bureau national et au
-fonds national de garantie pour autant que l’assurance responsabilité civile
-pour véhicules à moteur soit envisagée.
-Procédure
-
-1 Dans les trois mois suivant la réception des indications susmentionnées, l’autorité
-
-de surveillance suisse vérifie, outre la légalité du projet, l’adéquation des structures
-administratives, la situation financière de l’entreprise et le respect des exigences
-concernant le mandataire général et la direction.
-2 Si tout est en ordre, elle communique à l’autorité de surveillance du Liechtenstein
-
-les indications et attestations que le Liechtenstein exige des pays de l’EEE.
-Art. 13
-
-Modification des indications
-
-L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance suisse les
-modifications affectant les indications mentionnées à l’art. 11, au plus tard un mois
-avant leur application. L’autorité de surveillance suisse transmet sans délai ces
-modifications à l’autorité de surveillance du Liechtenstein.
-
-C. Libre prestation de services
-Art. 14
-
-Conditions et procédure
-
-1 Une entreprise d’assurance qui désire exercer son activité en régime de libre pres-
-
-tation de services doit le notifier à l’autorité de surveillance suisse. A cette occasion,
-elle doit indiquer les branches d’assurance qu’elle envisage de pratiquer au Liechtenstein et les risques qu’elle couvrira.
-2 L’autorité de surveillance suisse vérifie la légalité du projet dans le mois suivant la
-
-réception des renseignements nécessaires.
-3 Si tout est en ordre, elle transmet à l’autorité de surveillance du Liechtenstein les
-
-indications et attestations que le Liechtenstein exige des autorités de surveillance des
-pays membres de l’EEE.
-Art. 15
-
-Modification des indications
-
-L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance suisse les
-modifications affectant les indications mentionnées à l’art. 14, au plus tard un mois
-avant leur application. L’autorité de surveillance suisse transmet sans délai ces
-modifications à l’autorité de surveillance du Liechtenstein.
-
-10
-
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
-
-0.961.514
-
-III. Activité en Suisse des entreprises d’assurance du Liechtenstein
-A. Dispositions générales
-Art. 16
-
-Principe
-
-Les entreprises d’assurance du Liechtenstein peuvent exercer leur activité en Suisse
-par l’intermédiaire d’un établissement ou en régime de libre prestation de services
-sans autorisation supplémentaire, pour autant qu’elles se conforment aux prescriptions énoncées ci-après.
-Art. 17
-
-Information des clients
+###### Art. 17 Information des clients
 
 Les entreprises du Liechtenstein sont soumises en Suisse au même devoir de renseigner leurs clients qu’au Liechtenstein.
-Art. 18
 
-Retrait de l’agrément
+###### Art. 18 Retrait de l’agrément
 
-Une entreprise doit informer immédiatement l’autorité de surveillance suisse d’un
-éventuel retrait d’agrément au Liechtenstein.
+Une entreprise doit informer immédiatement l’autorité de surveillance suisse d’un éventuel retrait d’agrément au Liechtenstein.
 
-B. Etablissement
-Art. 19
+### B. Établissement
 
-Conditions de l’activité en Suisse
+###### Art. 19 Conditions de l’activité en Suisse
 
-L’accès à l’activité d’assurance en Suisse par l’intermédiaire d’un établissement
-n’est autorisé que si l’autorité de surveillance du Liechtenstein fournit à l’autorité de
-surveillance suisse les indications et attestations suivantes:
-a)
+L’accès à l’activité d’assurance en Suisse par l’intermédiaire d’un établissement n’est autorisé que si l’autorité de surveillance du Liechtenstein fournit à l’autorité de surveillance suisse les indications et attestations suivantes:
 
-que l’entreprise est autorisée à exercer l’activité d’assurance au Liechtenstein et qu’elle a adopté une des formes juridiques qui y sont reconnues;
+- a) que l’entreprise est autorisée à exercer l’activité d’assurance au Liechtenstein et qu’elle a adopté une des formes juridiques qui y sont reconnues;
+- b) que l’entreprise a le droit d’ouvrir un établissement en Suisse;
+- c) un programme d’activité décrivant notamment les activités envisagées et l’organisation de l’établissement;
+- d) les nom et adresse de l’établissement;
+- e) le nom du mandataire général. Celui-ci doit être doté de pouvoirs suffisants, faire preuve d’intégrité personnelle et être en mesure de diriger l’établissement de façon effective et compétente;
+- f) que l’entreprise dispose de capitaux propres suffisants pour couvrir la marge de solvabilité;
+- g)
+  une déclaration attestant que l’entreprise:
+  - – a adhéré en Suisse au bureau national et au fonds national de garantie;
+  - – perçoit auprès du preneur d’assurance une contribution à la prévention des accidents en vertu de l’art. 1, al. 3, de la loi du 25 juin 1976 sur une contribution à la prévention des accidents[^15] et la verse au Fonds suisse pour la prévention des accidents de la route,
+- pour autant qu’elle ait l’intention de pratiquer l’assurance responsabilité civile pour véhicules à moteur.
 
-b)
+###### Art. 20 Intérêt général
 
-que l’entreprise a le droit d’ouvrir un établissement en Suisse;
+Dans les deux mois suivant la réception des indications et attestations susmentionnées, l’autorité de surveillance suisse communique à l’autorité de surveillance du Liechtenstein et à l’entreprise d’assurance, les conditions dans lesquelles, pour des raisons d’intérêt général, l’activité doit être exercée en Suisse.
 
-c)
+###### Art. 21 Début de l’activité
 
-un programme d’activité décrivant notamment les activités envisagées et
-l’organisation de l’établissement;
+L’établissement peut commencer son activité en Suisse dès que les conditions d’exercice liées à l’intérêt général lui ont été communiquées, mais au plus tard à l’expiration du délai de deux mois susmentionné.
 
-d)
+###### Art. 22 Modification des indications
 
-les nom et adresse de l’établissement;
+L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance du Liechtenstein les modifications affectant les indications mentionnées à l’art. 19, au plus tard un mois avant leur application. L’autorité de surveillance du Liechtenstein transmet sans délai ces modifications à l’autorité de surveillance suisse.
 
-e)
+### C. Libre prestation de services
 
-le nom du mandataire général. Celui-ci doit être doté de pouvoirs suffisants,
-faire preuve d’intégrité personnelle et être en mesure de diriger l’établissement de façon effective et compétente;
+###### Art. 23 Conditions et procédure
 
-f)
+<sup>1</sup>
 
-que l’entreprise dispose de capitaux propres suffisants pour couvrir la marge
-de solvabilité;
+Une entreprise d’assurance qui désire conclure des contrats d’assurance en régime de libre prestation de services en Suisse ne peut accéder à cette activité et l’exercer que si l’autorité de surveillance du Liechtenstein fournit à l’autorité de surveillance suisse les indications et attestations suivantes:
 
-11
+- a) que l’entreprise dispose d’une marge de solvabilité suffisante pour l’ensemble de ses activités et qu’elle est autorisée à exercer son activité en dehors du Liechtenstein;
+- b) les branches d’assurance que l’entreprise est habilitée à pratiquer;
+- c) la nature des risques que l’entreprise désire couvrir en Suisse.
 
-0.961.514
-g)
+<sup>2</sup> L’entreprise peut commencer à exercer son activité en Suisse à partir du moment où l’autorité de surveillance suisse est en possession de ces documents.
 
-Assurance
+###### Art. 24 Assurance responsabilité civile pour véhicules à moteur
 
-une déclaration attestant que l’entreprise:
-– a adhéré en Suisse au bureau national et au fonds national de garantie;
-– perçoit auprès du preneur d’assurance une contribution à la prévention
-des accidents en vertu de l’art. 1, al. 3, de la loi du 25 juin 1976 sur une
-contribution à la prévention des accidents17 et la verse au Fonds suisse
-pour la prévention des accidents de la route,
-pour autant qu’elle ait l’intention de pratiquer l’assurance responsabilité
-civile pour véhicules à moteur.
+Une entreprise qui désire pratiquer l’assurance responsabilité civile pour véhicules à moteur doit en outre:
 
-Art. 20
+- a) nommer un représentant domicilié en Suisse chargé de la liquidation des sinistres;
+- b) adhérer au bureau national et au fonds national de garantie en Suisse et participer à leur financement;
+- c) percevoir auprès du preneur d’assurance une contribution à la prévention des accidents en vertu de l’art. 1, al. 3, de la loi du 25 juin 1976 sur une contribution à la prévention des accidents[^16] et la verser au Fonds suisse pour la prévention des accidents de la route.
 
-Intérêt général
-
-Dans les deux mois suivant la réception des indications et attestations susmentionnées, l’autorité de surveillance suisse communique à l’autorité de surveillance du
-Liechtenstein et à l’entreprise d’assurance, les conditions dans lesquelles, pour des
-raisons d’intérêt général, l’activité doit être exercée en Suisse.
-Art. 21
-
-Début de l’activité
-
-L’établissement peut commencer son activité en Suisse dès que les conditions
-d’exercice liées à l’intérêt général lui ont été communiquées, mais au plus tard à
-l’expiration du délai de deux mois susmentionné.
-Art. 22
-
-Modification des indications
-
-L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance du
-Liechtenstein les modifications affectant les indications mentionnées à l’art. 19, au
-plus tard un mois avant leur application. L’autorité de surveillance du Liechtenstein
-transmet sans délai ces modifications à l’autorité de surveillance suisse.
-
-C. Libre prestation de services
-Art. 23
-
-Conditions et procédure
-
-1 Une entreprise d’assurance qui désire conclure des contrats d’assurance en régime
-
-de libre prestation de services en Suisse ne peut accéder à cette activité et l’exercer
-que si l’autorité de surveillance du Liechtenstein fournit à l’autorité de surveillance
-suisse les indications et attestations suivantes:
-
-17
-
-12
-
-a)
-
-que l’entreprise dispose d’une marge de solvabilité suffisante pour l’ensemble de ses activités et qu’elle est autorisée à exercer son activité en
-dehors du Liechtenstein;
-
-b)
-
-les branches d’assurance que l’entreprise est habilitée à pratiquer;
-
-c)
-
-la nature des risques que l’entreprise désire couvrir en Suisse.
-
-RS 741.81
-
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
-
-0.961.514
-
-2 L’entreprise peut commencer à exercer son activité en Suisse à partir du moment
-
-où l’autorité de surveillance suisse est en possession de ces documents.
-Art. 24
-
-Assurance responsabilité civile pour véhicules à moteur
-
-Une entreprise qui désire pratiquer l’assurance responsabilité civile pour véhicules à
-moteur doit en outre:
-a)
-
-nommer un représentant domicilié en Suisse chargé de la liquidation des
-sinistres;
-
-b)
-
-adhérer au bureau national et au fonds national de garantie en Suisse et participer à leur financement;
-
-c)
-
-percevoir auprès du preneur d’assurance une contribution à la prévention des
-accidents en vertu de l’art. 1, al. 3, de la loi du 25 juin 1976 sur une contribution à la prévention des accidents18 et la verser au Fonds suisse pour la
-prévention des accidents de la route.
-
-Art. 25
-
-Tâches du représentant chargé de la liquidation des sinistres
+###### Art. 25 Tâches du représentant chargé de la liquidation des sinistres
 
 Le représentant mentionné à l’art. 24 est chargé d’exécuter les tâches suivantes:
-a)
 
-réunir toutes les informations nécessaires sur les sinistres;
+- a) réunir toutes les informations nécessaires sur les sinistres;
+- b) représenter l’entreprise d’assurance dans les relations avec les personnes lésées qui font valoir des demandes d’indemnités; à cet effet, le représentant doit être doté de pouvoirs suffisants, y compris celui de verser les sommes d’argent correspondantes;
+- c) représenter ou faire représenter l’entreprise d’assurance devant les tribunaux et les autorités administratives suisses en ce qui concerne les prétentions des personnes lésées;
+- d) représenter ou faire représenter l’entreprise d’assurance devant les tribunaux et les autorités administratives suisses en ce qui concerne l’existence et la validité des polices d’assurance responsabilité civile des véhicules à moteur.
 
-b)
+###### Art. 26 Modification des indications
 
-représenter l’entreprise d’assurance dans les relations avec les personnes
-lésées qui font valoir des demandes d’indemnités; à cet effet, le représentant
-doit être doté de pouvoirs suffisants, y compris celui de verser les sommes
-d’argent correspondantes;
+L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance du Liechtenstein les modifications affectant les indications mentionnées aux art. 23 et 24, au plus tard un mois avant leur application. L’autorité de surveillance du Liechtenstein transmet sans délai ces modifications à l’autorité de surveillance suisse.
 
-c)
+## IV. Surveillance des entreprises d’assurance en matière de blanchiment d’argent
 
-représenter ou faire représenter l’entreprise d’assurance devant les tribunaux
-et les autorités administratives suisses en ce qui concerne les prétentions des
-personnes lésées;
+###### Art. 27 Compétence des autorités de surveillance
 
-d)
+<sup>1.</sup> La surveillance en matière de blanchiment d’argent incombe à l’autorité compétente du pays de l’activité pour les affaires d’établissement et à celle du pays du siège pour les affaires de libre prestation de service.
 
-représenter ou faire représenter l’entreprise d’assurance devant les tribunaux
-et les autorités administratives suisses en ce qui concerne l’existence et la
-validité des polices d’assurance responsabilité civile des véhicules à moteur.
+<sup>2.</sup> On entend par affaires d’établissement, les contrats d’assurance conclus par un établissement dans le pays d’activité et par affaires de libre prestation de services, les contrats d’assurance conclus dans le pays d’activité depuis le pays du siège de l’entreprise d’assurance.
 
-Art. 26
+###### Art. 28 Droit applicable
 
-Modification des indications
+<sup>1.</sup> En matière de blanchiment d’argent, les affaires d’établissement sont soumises au droit du pays d’activité et les affaires de libre prestation de services, sous réserve de l’al. 2, au droit du pays du siège.
 
-L’entreprise d’assurance doit annoncer par écrit à l’autorité de surveillance du
-Liechtenstein les modifications affectant les indications mentionnées aux art. 23 et
-24, au plus tard un mois avant leur application. L’autorité de surveillance du Liechtenstein transmet sans délai ces modifications à l’autorité de surveillance suisse.
+<sup>2.</sup> Les montants énoncés à l’art. 4, al. 2, let. b et c, de la loi de la Principauté de Liechtenstein du 22 mai 1996 sur le devoir de diligence professionnelle en matière d’affaires financières (Sorgfaltspflichtgesetz) s’appliquent également pour les affaires de libre prestation de service conclues dans la Principauté de Liechtenstein par les entreprises d’assurance suisses.
 
-18
+## V. Surveillance des intermédiaires
 
-RS 741.81
+###### Art. 29 Définitions
 
-13
+<sup>1</sup> Par pays du siège au sens du présent Accord, on entend la Partie contractante sur le territoire de laquelle l’intermédiaire d’assurance est enregistré.
 
-0.961.514
+<sup>2</sup> Par intermédiaire d’assurance au sens présent Accord, on entend un intermédiaire d’assurance ou de réassurance, enregistré dans une Partie contractante.
 
-Assurance
+<sup>3</sup> Par intermédiation en assurance au sens du présent Accord, on entend toute intermédiation en assurance et en réassurance.
 
-IV. Surveillance des entreprises d’assurance en matière
-de blanchiment d’argent
-Art. 27
+###### Art. 30 Inobservation des règles de droit
 
-Compétence des autorités de surveillance
+<sup>1</sup> Si un intermédiaire d’assurance ne respecte pas les règles de droit d’une partie à l’accord, l’autorité de surveillance du pays du siège invite, sur requête de l’autre autorité de surveillance, ledit intermédiaire à mettre fin à cette situation irrégulière par tous les moyens appropriés.
 
-1. La surveillance en matière de blanchiment d’argent incombe à l’autorité compétente du pays de l’activité pour les affaires d’établissement et à celle du pays du
-siège pour les affaires de libre prestation de service.
-2. On entend par affaires d’établissement, les contrats d’assurance conclus par un
-établissement dans le pays d’activité et par affaires de libre prestation de services,
-les contrats d’assurance conclus dans le pays d’activité depuis le pays du siège de
-l’entreprise d’assurance.
-Art. 28
+<sup>2</sup> Si les irrégularités persistent, l’autorité de surveillance concernée peut, après en avoir informé l’autorité de surveillance du pays du siège, interdire à l’intermédiaire d’assurance de poursuivre ses activités dans son pays ainsi qu’ordonner toutes les mesures nécessaires.
 
-Droit applicable
+###### Art. 31 Inspections sur place
 
-1. En matière de blanchiment d’argent, les affaires d’établissement sont soumises au
-droit du pays d’activité et les affaires de libre prestation de services, sous réserve de
-l’al. 2, au droit du pays du siège.
-2. Les montants énoncés à l’art. 4, al. 2, let. b et c, de la loi de la Principauté de
-Liechtenstein du 22 mai 1996 sur le devoir de diligence professionnelle en matière
-d’affaires financières (Sorgfaltspflichtgesetz) s’appliquent également pour les affaires de libre prestation de service conclues dans la Principauté de Liechtenstein par
-les entreprises d’assurance suisses.
+<sup>1</sup> Lorsqu’un intermédiaire d’assurance exerce son activité par le biais d’un bureau situé sur le territoire de l’autre Partie contractante, l’autorité de surveillance du pays du siège peut effectuer des inspections sur place, après en avoir informé l’autre autorité de surveillance, elle-même ou par l’intermédiaire de personnes mandatées à cet effet.
 
-V. Surveillance des intermédiaires
-Art. 29
+<sup>2</sup> L’autre autorité de surveillance peut participer à ces inspections.
 
-Définitions
+###### Art. 32 Intermédiation en assurance
 
-1 Par pays du siège au sens du présent Accord, on entend la Partie contractante sur le
+Les intermédiaires d’assurance qui sont enregistrés sur le territoire d’une Partie contractante peuvent exercer leur activité sur le territoire de l’autre Partie contractante sans agrément ou enregistrement supplémentaires, pour autant qu’ils se conforment aux conditions suivantes.
 
-territoire de laquelle l’intermédiaire d’assurance est enregistré.
-2 Par intermédiaire d’assurance au sens présent Accord, on entend un intermédiaire
+###### Art. 33 Assurance de responsabilité civile professionnelle
 
-d’assurance ou de réassurance, enregistré dans une Partie contractante.
-3 Par intermédiation en assurance au sens du présent Accord, on entend toute inter-
+Lorsqu’un intermédiaire d’assurance dispose, comme sûreté financière, d’une assurance de responsabilité civile professionnelle, le champ d’application territorial de celle-ci doit comprendre le territoire des deux Parties contractantes.
 
-médiation en assurance et en réassurance.
-Art. 30
+###### Art. 34 Intermédiation en assurance au Liechtenstein
 
-Inobservation des règles de droit
+<sup>1</sup> Pour leur activité au Liechtenstein, les intermédiaires d’assurance enregistrés en Suisse sont soumis aux mêmes règles que les intermédiaires d’assurance enregistrés dans un État de l’EEE, à l’exception de l’al. 2.
 
-1 Si un intermédiaire d’assurance ne respecte pas les règles de droit d’une partie à
+<sup>2</sup> Ils peuvent débuter leur activité sans en informer l’autorité de surveillance suisse.
 
-l’accord, l’autorité de surveillance du pays du siège invite, sur requête de l’autre
-autorité de surveillance, ledit intermédiaire à mettre fin à cette situation irrégulière
-par tous les moyens appropriés.
-2 Si les irrégularités persistent, l’autorité de surveillance concernée peut, après en
+###### Art. 35 Intermédiation en assurance en Suisse
 
-avoir informé l’autorité de surveillance du pays du siège, interdire à l’intermédiaire
-d’assurance de poursuivre ses activités dans son pays ainsi qu’ordonner toutes les
-mesures nécessaires.
-14
+<sup>1</sup> Les intermédiaires d’assurance enregistrés au Liechtenstein qui souhaitent exercer leur activité en Suisse, sont tenus de l’annoncer à l’autorité de surveillance du Liechtenstein.
 
-Assurance directe et intermédiation en assurance - Ac. avec le Liechtenstein
+<sup>2</sup> Ils peuvent débuter leur activité aussitôt après avoir rempli cette obligation.
 
-Art. 31
+<sup>3</sup> Pour leur activité en Suisse, ils sont soumis aux mêmes obligations d’informer et de conseiller les clients qu’au Liechtenstein.
 
-0.961.514
-
-Inspections sur place
-
-1 Lorsqu’un intermédiaire d’assurance exerce son activité par le biais d’un bureau
-
-situé sur le territoire de l’autre Partie contractante, l’autorité de surveillance du pays
-du siège peut effectuer des inspections sur place, après en avoir informé l’autre
-autorité de surveillance, elle-même ou par l’intermédiaire de personnes mandatées à
-cet effet.
-2 L’autre autorité de surveillance peut participer à ces inspections.
-
-Art. 32
-
-Intermédiation en assurance
-
-Les intermédiaires d’assurance qui sont enregistrés sur le territoire d’une Partie
-contractante peuvent exercer leur activité sur le territoire de l’autre Partie contractante sans agrément ou enregistrement supplémentaires, pour autant qu’ils se
-conforment aux conditions suivantes.
-Art. 33
-
-Assurance de responsabilité civile professionnelle
-
-Lorsqu’un intermédiaire d’assurance dispose, comme sûreté financière, d’une assurance de responsabilité civile professionnelle, le champ d’application territorial de
-celle-ci doit comprendre le territoire des deux Parties contractantes.
-Art. 34
-
-Intermédiation en assurance au Liechtenstein
-
-1 Pour leur activité au Liechtenstein, les intermédiaires d’assurance enregistrés en
-
-Suisse sont soumis aux mêmes règles que les intermédiaires d’assurance enregistrés
-dans un Etat de l’EEE, à l’exception de l’al. 2.
-2 Ils peuvent débuter leur activité sans en informer l’autorité de surveillance suisse.
-
-Art. 35
-
-Intermédiation en assurance en Suisse
-
-1 Les intermédiaires d’assurance enregistrés au Liechtenstein qui souhaitent exercer
-
-leur activité en Suisse, sont tenus de l’annoncer à l’autorité de surveillance du Liechtenstein.
-2 Ils peuvent débuter leur activité aussitôt après avoir rempli cette obligation.
-3 Pour leur activité en Suisse, ils sont soumis aux mêmes obligations d’informer et
-
-de conseiller les clients qu’au Liechtenstein.
-
-15
-
-0.961.514
-
-16
-
-Assurance
+[^1]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^2]: RO 2001 174
+[^3]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^4]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^5]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^6]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^7]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^8]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^9]: Nouvelle teneur selon l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^10]: Introduite par l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^11]: Introduit par l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^12]: Anciennement al. 2.
+[^13]: Introduit par l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^14]: Introduit par l’art. 1 de l’Ac. du 20 juin 2007, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur depuis le 21 avr. 2009 (RO 2007 3767; 2009 2561, 2563; FF 2007 8005).
+[^15]: RS 741.81
+[^16]: RS 741.81
