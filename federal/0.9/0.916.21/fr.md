@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2008-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20080709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20080709-fr-pdf-a.pdf"
+version: "2009-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20090422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20090422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 10 septembre 2008)
+(Etat le 28 mai 2009)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -685,10 +685,10 @@ c.
 
 de promouvoir des accords librement consentis, compte tenu des dispositions de l’art. 16.
 
-2 Chaque Partie veille, dans la mesure du possible, à ce que le public ait accès
+2 Chaque Partie veille, dans la mesure du possible, à ce que le public ait accès com-
 
-comme il convient aux renseignements sur la manipulation des produits chimiques et
-la gestion des accidents et sur les solutions de remplacement présentant moins de
+me il convient aux renseignements sur la manipulation des produits chimiques et la
+gestion des accidents et sur les solutions de remplacement présentant moins de
 danger pour la santé des personnes et pour l’environnement que les produits chimiques inscrits à l’annexe III.
 3 Les
 
@@ -910,20 +910,21 @@ la réunion et votantes.
 4 Le Dépositaire présente l’amendement à toutes les Parties aux fins de ratification,
 
 d’acceptation ou d’approbation.
-5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
 
-écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur pour les Parties l’ayant accepté le quatre-vingt-dixième jour à compter de la
 15
 
 0.916.21
 
 Agriculture
 
+5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
+écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur pour les Parties l’ayant accepté le quatre-vingt-dixième jour à compter de la
 date du dépôt des instruments de ratification, d’acceptation ou d’approbation par les
 trois quarts au moins des Parties. Par la suite, l’amendement entre en vigueur pour
 toute autre Partie le quatre-vingt-dixième jour à compter de la date du dépôt par
 cette Partie de son instrument de ratification, d’acceptation ou d’approbation de
 l’amendement.
+
 Art. 22
 
 Adoption des annexes et des amendements aux annexes
@@ -974,16 +975,16 @@ b.
 la Conférence des Parties prend les décisions concernant l’adoption d’un
 amendement par consensus;
 
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
+
 c.
+
+0.916.21
 
 toute décision de modifier l’annexe III est immédiatement communiquée aux
 Parties par le Dépositaire. L’amendement entre en vigueur pour toutes les
 Parties à la date indiquée dans la décision.
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
 
 6 Si une annexe supplémentaire ou un amendement à une annexe se rapporte à un
 
@@ -1032,17 +1033,18 @@ d’une de ces organisations sont Parties à la Convention, l’organisation et 
 membres conviennent de leurs responsabilités respectives en ce qui concerne
 l’exécution des obligations qui leur incombent en vertu de la Convention. En pareil
 cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
-3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
-
-les organisations régionales d’intégration économique indiquent l’étendue de leur
-compétence à l’égard des questions régies par la Convention. En outre, ces organisations informent le Dépositaire, qui en informe à son tour les Parties, de toute modification pertinente de l’étendue de leur compétence.
 
 17
 
 0.916.21
-Art. 26
 
 Agriculture
+
+3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
+
+les organisations régionales d’intégration économique indiquent l’étendue de leur
+compétence à l’égard des questions régies par la Convention. En outre, ces organisations informent le Dépositaire, qui en informe à son tour les Parties, de toute modification pertinente de l’étendue de leur compétence.
+Art. 26
 
 Entrée en vigueur
 
@@ -1086,15 +1088,23 @@ Textes faisant foi
 
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, est déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies.
-En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
-Fait à Rotterdam, le dix septembre mil neuf cent quatre-vingt dix-huit.
-(Suivent les signatures)
+
 18
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
 
 0.916.21
+
+En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
+Fait à Rotterdam, le dix septembre mil neuf cent quatre-vingt dix-huit.
+(Suivent les signatures)
+
+19
+
+0.916.21
+
+Agriculture
 
 Annexe I
 
@@ -1136,6 +1146,8 @@ propriétés physico-chimiques, toxicologiques et écotoxicologiques.
 2. Mesure de réglementation finale
 a.
 
+20
+
 renseignements sur la mesure de réglementation finale:
 1. résumé de la mesure de réglementation finale;
 2. références du document de réglementation;
@@ -1148,13 +1160,10 @@ santé des personnes, notamment celle des consommateurs et des travailleurs, ou 
 6. résumé des dangers et des risques pour la santé des personnes, notamment celle des consommateurs et des travailleurs, ou pour
 l’environnement liés au produit chimique et effets escomptés de la mesure de réglementation finale;
 
-19
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 0.916.21
-
-20
-
-Agriculture
 
 b.
 
@@ -1178,10 +1187,11 @@ leurs risques respectifs, par exemple:
 – stratégies de lutte intégrée contre les nuisibles;
 – méthodes et procédés industriels, y compris techniques moins polluantes.
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+21
 
 0.916.21
+
+Agriculture
 
 Annexe II
 
@@ -1189,6 +1199,9 @@ Critères régissant l’inscription à l’annexe III des produits
 chimiques interdits ou strictement réglementés
 Le Comité d’étude des produits chimiques, lorsqu’il examine les notifications
 transmises par le Secrétariat en application du par. 5 de l’art. 5:
+
+22
+
 a.
 
 confirme que la mesure de réglementation finale a été prise pour protéger la
@@ -1227,25 +1240,23 @@ d.
 
 tient compte du fait qu’un abus intentionnel ne constitue pas en soi une raison suffisante pour inscrire un produit chimique à l’annexe III.
 
-21
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 0.916.21
-
-Agriculture
 
 Annexe III2
 
 2
 
-22
-
 Ne paraîtra pas dans le RS (RO 2006 3451). Voir l’annexe 2 de l’ordonnance PIC
 (OPICChim), RS 814.82.
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+23
 
 0.916.21
+
+Agriculture
 
 Annexe IV
 
@@ -1287,12 +1298,14 @@ effets néfastes et manière dont la préparation a été utilisée;
 
 h.
 
-toute mesure réglementaire, administrative ou autre prise, ou devant être
-prise, à la suite de ces incidents par la Partie présentant la proposition.
+toute mesure réglementaire, administrative ou autre prise, ou devant être prise, à la suite de ces incidents par la Partie présentant la proposition.
 
 Deuxième partie:
 Renseignements à réunir par le Secrétariat
 En application du paragraphe 3 de l’article 6, le Secrétariat rassemble les renseignements ci-après concernant la préparation:
+
+24
+
 a.
 
 propriétés physico-chimiques, toxicologiques et écotoxicologiques de la
@@ -1315,17 +1328,16 @@ e.
 
 évaluations des risques et/ou des dangers, si possible;
 
-23
-
-0.916.21
-
-Agriculture
-
 f.
 
 indications, si possible, concernant l’étendue de l’emploi de la préparation,
 par exemple le nombre d’homologations ou le volume de la production ou
 des ventes;
+
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
+
+0.916.21
 
 g.
 
@@ -1346,9 +1358,6 @@ dangereuses à l’annexe III
 Lorsqu’il examine les propositions qui lui sont communiquées par le Secrétariat en
 application du par. 5 de l’art. 6, le Comité d’étude des produits chimiques tient
 compte des éléments suivants:
-
-24
-
 a.
 
 fiabilité des données tendant à prouver que l’emploi de la préparation
@@ -1374,10 +1383,11 @@ e.
 un usage abusif intentionnel ne constitue pas en soi une raison suffisante
 pour inscrire une préparation à l’annexe III.
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+25
 
 0.916.21
+
+Agriculture
 
 Annexe V
 
@@ -1425,11 +1435,12 @@ tout renseignement supplémentaire dont dispose l’Autorité nationale désign�
 fournira tout autre renseignement complémentaire spécifié à l’annexe I que la Partie
 importatrice pourrait lui demander.
 
-25
+26
+
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 0.916.21
-
-Agriculture
 
 Annexe VI3
 
@@ -1461,15 +1472,14 @@ Président du tribunal arbitral, c’est ce tribunal qui le détermine.
 
 3
 
-26
-
 Introduite par la D RC-1/11 de la Conférence des Parties du 24 sept. 2004, en vigueur
 pour la Suisse depuis le 11 janv. 2006 (RO 2006 3445).
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+27
 
 0.916.21
+
+Agriculture
 
 Art. 3
 1. Si, dans un délai de deux mois après la date de réception de la notification
@@ -1505,11 +1515,12 @@ Les parties et les arbitres sont tenus de protéger le caractère confidentiel d
 renseignement qu’ils obtiennent à titre confidentiel au cours de la procédure du
 tribunal arbitral.
 
-27
+28
+
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 0.916.21
-
-Agriculture
 
 Art. 9
 A moins que le tribunal arbitral n’en décide autrement en raison des circonstances
@@ -1543,12 +1554,11 @@ motivée. Elle contient le nom des membres qui y ont pris part et la date à laq
 elle a été prononcée. Tout membre du tribunal peut joindre à la sentence l’exposé de
 son opinion individuelle ou dissidente.
 
-28
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+29
 
 0.916.21
+
+Agriculture
 
 Art. 16
 La sentence est obligatoire pour les parties au différend. Elle lie également toute
@@ -1583,11 +1593,12 @@ Si, dans un délai de deux mois après la nomination du quatrième membre de la
 commission, celle-ci n’a pas choisi son Président, le Secrétaire général de l’Organisation des Nations Unies procède, à la requête d’une partie, à sa désignation dans un
 nouveau délai de deux mois.
 
-29
+30
+
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 0.916.21
-
-Agriculture
 
 Art. 5
 1. A moins que les parties au différend n’en décident autrement, la commission de
@@ -1610,14 +1621,13 @@ Les frais de la commission sont supportés par les parties au différend dans de
 proportions dont elles conviennent. La commission tient un relevé de tous ses frais
 et en fournit un état final aux parties.
 
-30
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+31
 
 0.916.21
 
-Champ d’application le 10 septembre 20084
+Agriculture
+
+Champ d’application le 28 mai 20094
 Etats parties
 
 Ratification
@@ -1645,10 +1655,12 @@ Canada
 Cap-Vert
 Chili
 Chine
+Hong Kong
 Macao
 Chypre
+Colombie
 Communauté européenne
-(CE/UE/CEE)*
+(CE/UE/CEE) *
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
@@ -1661,7 +1673,6 @@ Djibouti
 Dominique
 El Salvador
 Emirats arabes unis
-Equateur
 
 4 septembre
 11 janvier
@@ -1685,8 +1696,10 @@ Equateur
 1er mars
 20 janvier
 22 mars
+26 août
 22 mars
 17 décembre
+3 décembre
 20 décembre
 
 2002 A
@@ -1711,8 +1724,10 @@ Equateur
 2006 A
 2005
 2005
+2008
 2005
 2004
+2008
 2002
 
 24 février
@@ -1737,8 +1752,10 @@ Equateur
 30 mai
 20 avril
 20 juin
+26 août
 20 juin
 17 mars
+3 mars
 24 février
 
 2004
@@ -1763,8 +1780,10 @@ Equateur
 2006
 2005
 2005
+2008
 2005
 2005
+2009
 2004
 
 13 juillet
@@ -1779,7 +1798,6 @@ Equateur
 30 décembre
 8 septembre
 10 septembre
-4 mai
 
 2006
 2005
@@ -1793,7 +1811,6 @@ Equateur
 2005 A
 1999
 2002 A
-2004
 
 11 octobre
 21 juin
@@ -1807,7 +1824,6 @@ Equateur
 30 mars
 24 février
 24 février
-2 août
 
 2006
 2005
@@ -1819,28 +1835,27 @@ Equateur
 2004
 2005
 2006
-2004
 2004
 2004
 
 4
+
+32
 
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-31
-
-0.916.21
-
-Agriculture
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Equateur
 Erythrée
 Espagne
 Estonie*
@@ -1858,6 +1873,7 @@ Guinée équatoriale
 Guyana
 Hongrie
 Iles Cook
+Iles Marshall
 Inde
 Iran
 Irlande
@@ -1879,14 +1895,12 @@ Lituanie
 Luxembourg
 Madagascar
 Malaisie
+Malawi
 Mali
 Maldives
-Marshall, Iles
 Maurice
-Mauritanie
-Mexique
-Moldova*
 
+4 mai
 10 mars
 2 mars
 13 juin
@@ -1904,6 +1918,7 @@ Moldova*
 25 juin
 31 octobre
 29 juin
+27 janvier
 24 mai
 26 août
 10 juin
@@ -1925,18 +1940,16 @@ Moldova*
 28 août
 22 septembre
 4 septembre
+27 février
 5 juin
 17 octobre
-27 janvier
 5 août
-22 juillet
-4 mai
-27 janvier
 
-32
+0.916.21
 
 Entrée en vigueur
 
+2004
 2005 A
 2004
 2006 A
@@ -1954,6 +1967,7 @@ Entrée en vigueur
 2007 A
 2000
 2004 A
+2003 A
 2005 A
 2004
 2005 A
@@ -1975,14 +1989,12 @@ Entrée en vigueur
 2002
 2004
 2002 A
+2009 A
 2003
 2006 A
-2003 A
-2005 A
-2005
-2005 A
 2005 A
 
+2 août
 8 juin
 31 mai
 11 septembre
@@ -2000,6 +2012,7 @@ Entrée en vigueur
 29 août
 24 février
 27 septembre
+24 février
 22 août
 24 novembre
 8 septembre
@@ -2021,14 +2034,12 @@ Entrée en vigueur
 24 février
 21 décembre
 24 février
+28 mai
 24 février
 15 janvier
-24 février
 3 novembre
-20 octobre
-2 août
-27 avril
 
+2004
 2005
 2004
 2006
@@ -2046,6 +2057,7 @@ Entrée en vigueur
 2007
 2004
 2004
+2004
 2005
 2004
 2005
@@ -2067,30 +2079,34 @@ Entrée en vigueur
 2004
 2004
 2004
+2009
 2004
 2007
-2004
 2005
-2005
-2005
-2005
+33
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+0.916.21
+
+Agriculture
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Mauritanie
+Mexique
+Moldova*
 Mongolie
 Namibie
 Népal
+Nicaragua
 Niger
 Nigéria
 Norvège*
 Nouvelle-Zélandeb
 Oman
+Ouganda
 Pakistan
 Panama
 Paraguay
@@ -2122,15 +2138,21 @@ Thaïlande
 Togo
 Ukraine
 Uruguay
+Venezuela
 
+22 juillet
+4 mai
+27 janvier
 8 mars
 24 juin
 9 février
+19 septembre
 16 février
 28 juin
 25 octobre
 23 septembre
 31 janvier
+18 août
 14 juillet
 18 août
 18 août
@@ -2162,19 +2184,25 @@ Uruguay
 23 juin
 6 décembre
 4 mars
+19 avril
 
-0.916.21
+34
 
 Entrée en vigueur
 
+2005
+2005 A
+2005 A
 2001
 2005
 2007 A
+2008 A
 2006 A
 2001 A
 2001
 2003
 2000 A
+2008 A
 2005
 2000
 2003
@@ -2206,15 +2234,21 @@ Entrée en vigueur
 2004
 2002 A
 2003
+2005 A
 
+20 octobre
+2 août
+27 avril
 24 février
 22 septembre
 10 mai
+18 décembre
 17 mai
 24 février
 24 février
 24 février
 24 février
+16 novembre
 12 octobre
 24 février
 24 février
@@ -2246,15 +2280,21 @@ Entrée en vigueur
 21 septembre
 24 février
 24 février
+18 juillet
 
+2005
+2005
+2005
 2004
 2005
 2007
+2008
 2006
 2004
 2004
 2004
 2004
+2008
 2005
 2004
 2004
@@ -2286,23 +2326,21 @@ Entrée en vigueur
 2004
 2004
 2004
-
-33
+2005
 
 0.916.21
 
-Agriculture
+Produits chimiques et pesticides dangereux qui font l’objet du commerce
+international. Procédure de consentement préalable
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Venezuela
 Vietnam
 Yémen
 
-19 avril
 7 mai
 4 février
 
@@ -2312,19 +2350,14 @@ a
 b
 c
 
-34
-
 Entrée en vigueur
 
-2005 A
 2007 A
 2006 A
 
-18 juillet
 5 août
 5 mai
 
-2005
 2007
 2006
 
@@ -2336,4 +2369,12 @@ Section des traités internationaux, 3003 Berne.
 Exclusion territoriale à l’égard des îles Féroé et du Groenland.
 Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le
 Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
-Pour le Royaume en Europe
+Pour le Royaume en Europe.
+
+35
+
+0.916.21
+
+36
+
+Agriculture

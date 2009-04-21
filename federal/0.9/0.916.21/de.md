@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2008-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20080709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20080709-de-pdf-a.pdf"
+version: "2009-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20090422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20090422-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 10. September 2008)
+(Stand am 28. Mai 2009)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -1609,7 +1609,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaft
 
-Geltungsbereich am 10. September 20085
+Geltungsbereich am 28. Mai 20095
 Vertragsstaaten
 
 Ratifikation
@@ -1635,6 +1635,7 @@ Burundi
 Chile
 China
 Macau
+Hongkong
 Cook-Inseln
 Côte d’Ivoire
 Dänemarka
@@ -1655,8 +1656,6 @@ Gambia
 Georgien
 Ghana
 Griechenland
-Guinea
-Guinea-Bissau
 
 7. Februar
 2003 B
@@ -1690,6 +1689,8 @@ Guinea-Bissau
 2005
 22. März
 2005
+26. August
+2008
 29. Juni
 2004 B
 20. Januar
@@ -1743,6 +1744,8 @@ Guinea-Bissau
 2005
 20. Juni
 2005
+26. August
+2008
 27. September 2004
 19. April
 2004
@@ -1777,9 +1780,6 @@ Guinea-Bissau
 30. Mai
 2003
 23. Dezember 2003
-7. September 2000 B
-12. Juni
-2008
 
 24. Februar
 2004
@@ -1796,9 +1796,6 @@ Guinea-Bissau
 2004
 22. März
 2004
-24. Februar
-2004
-10. September 2008
 
 5
 
@@ -1818,6 +1815,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guinea
+Guinea-Bissau
 Guyana
 Indien
 Iran
@@ -1834,6 +1833,7 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
+Kolumbien
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -1850,6 +1850,7 @@ Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Malaysia
 Malediven
 Mali
@@ -1857,13 +1858,10 @@ Marshallinseln
 Mauretanien
 Mauritius
 Mexiko
-Moldau*
-Mongolei
-Namibia
-Nepal
-Neuseelandb
-Niederlandec
 
+7. September 2000 B
+12. Juni
+2008
 25. Juni
 2007 B
 24. Mai
@@ -1894,6 +1892,7 @@ Niederlandec
 2005
 25. Mai
 2000
+3. Dezember 2008
 13. Juli
 2006
 23. März
@@ -1922,6 +1921,8 @@ Niederlandec
 28. August
 2002
 22. September 2004
+27. Februar
+2009 B
 4. September 2002 B
 17. Oktober
 2006 B
@@ -1935,18 +1936,10 @@ Niederlandec
 2005 B
 4. Mai
 2005 B
-27. Januar
-2005 B
-8. März
-2001
-24. Juni
-2005
-9. Februar
-2007 B
-23. September 2003
-20. April
-2000
 
+24. Februar
+2004
+10. September 2008
 29. August
 2007
 22. August
@@ -1976,6 +1969,8 @@ Niederlandec
 2005
 24. Februar
 2004
+3. März
+2009
 11. Oktober
 2006
 21. Juni
@@ -2005,6 +2000,8 @@ Niederlandec
 24. Februar
 2004
 21. Dezember 2004
+28. Mai
+2009
 24. Februar
 2004
 15. Januar
@@ -2018,17 +2015,7 @@ Niederlandec
 3. November 2005
 2. August
 2005
-27. April
-2005
-24. Februar
-2004
-22. September 2005
-10. Mai
-2007
-24. Februar
-2004
-24. Februar
-2004
+
 33
 
 0.916.21
@@ -2042,6 +2029,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau*
+Mongolei
+Namibia
+Nepal
+Neuseelandb
+Nicaragua
+Niederlandec
 Niger
 Nigeria
 Norwegen*
@@ -2075,14 +2069,22 @@ Thailand
 Togo
 Tschad
 Tschechische Republik
+Uganda
 Ukraine
 Ungarn
-Uruguay
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Vietnam
 
+27. Januar
+2005 B
+8. März
+2001
+24. Juni
+2005
+9. Februar
+2007 B
+23. September 2003
+19. September 2008 B
+20. April
+2000
 16. Februar
 2006 B
 28. Juni
@@ -2142,19 +2144,24 @@ Vietnam
 2004
 12. Juni
 2000
+18. August
+2008 B
 6. Dezember 2002 B
 31. Oktober
 2000
-4. März
-2003
-19. April
-2005 B
-10. September 2002 B
-17. Juni
-2004
-7. Mai
-2007 B
 
+27. April
+2005
+24. Februar
+2004
+22. September 2005
+10. Mai
+2007
+24. Februar
+2004
+18. Dezember 2008
+24. Februar
+2004
 17. Mai
 2006
 24. Februar
@@ -2218,19 +2225,11 @@ Vietnam
 2004
 24. Februar
 2004
+16. November 2008
 24. Februar
 2004
 24. Februar
 2004
-24. Februar
-2004
-18. Juli
-2005
-24. Februar
-2004
-15. September 2004
-5. August
-2007
 
 34
 
@@ -2245,11 +2244,35 @@ Beitritt (B)
 
 Inkrafttreten
 
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
 Zypern
 
+4. März
+2003
+19. April
+2005 B
+10. September 2002 B
+17. Juni
+2004
+7. Mai
+2007 B
 17. Dezember 2004
 
+24. Februar
+2004
+18. Juli
+2005
+24. Februar
+2004
+15. September 2004
+5. August
+2007
 17. März
+2005
 
 *
 
@@ -2257,13 +2280,11 @@ a
 b
 c
 
-2005
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
