@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2008-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20080715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20080715-fr-pdf-a.pdf"
+version: "2009-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20090423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20090423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 7 octobre 2008)
+(Etat le 2 juillet 2009)
 
 Dispositions liminaires
 Art. 1
@@ -37,8 +37,7 @@ modèles industriels;
 
 ii)
 
-«le présent Acte», l’Arrangement de La Haye tel qu’il résulte du présent
-Acte;
+«le présent Acte», l’Arrangement de La Haye tel qu’il résulte du présent Acte;
 
 iii) «règlement d’exécution», le règlement d’exécution du présent Acte;
 iv) «prescrit» et «prescriptions», respectivement, prescrit par le règlement
@@ -82,8 +81,7 @@ contractantes dont le déposant tire son droit de déposer une demande internati
 moins une des conditions énoncées à l’art. 3; lorsque le déposant peut, en
 vertu de l’art. 3, tirer son droit de déposer une demande internationale de
 plusieurs Parties contractantes, il faut entendre par «Partie contractante du
-déposant» celle qui, parmi ces Parties contractantes, est indiquée comme
-telle dans la demande internationale;
+déposant» celle qui, parmi ces Parties contractantes, est indiquée comme telle dans la demande internationale;
 xv) «territoire d’une Partie contractante», lorsque la Partie contractante est un
 Etat, le territoire de cet Etat et, lorsque la Partie contractante est une organisation intergouvernementale, le territoire sur lequel s’applique le traité constitutif de cette organisation intergouvernementale;
 xvi) «office», l’organisme chargé par une Partie contractante d’accorder la protection aux dessins et modèles industriels sur le territoire de cette Partie
@@ -219,11 +217,10 @@ a)
 4
 
 Toute Partie contractante dont l’office est un office procédant à un examen
-et dont la législation, au moment où elle devient partie au présent Acte,
-exige qu’une demande de protection d’un dessin ou modèle industriel
-contienne un ou plusieurs des éléments spécifiés au sous-al. b) pour
-l’attribution, en vertu de cette législation, d’une date de dépôt à cette
-demande peut notifier ces éléments au Directeur général dans une déclaration.
+et dont la législation, au moment où elle devient partie au présent Acte, exige qu’une demande de protection d’un dessin ou modèle industriel contienne
+un ou plusieurs des éléments spécifiés au sous-al. b) pour l’attribution, en
+vertu de cette législation, d’une date de dépôt à cette demande peut notifier
+ces éléments au Directeur général dans une déclaration.
 
 Enregistrement international des dessins et modèles industriels Acte de Genève
 
@@ -239,7 +236,8 @@ iii) une revendication.
 
 c)
 
-Lorsque la demande internationale contient la désignation d’une Partie contractante qui a fait une notification en vertu du sous-al. a), elle doit aussi
+Lorsque la demande internationale contient la désignation d’une Partie
+contractante qui a fait une notification en vertu du sous-al. a), elle doit aussi
 contenir, de la manière prescrite, tout élément qui a fait l’objet de cette notification.
 
 3) [Autre contenu possible de la demande internationale] La demande internationale peut contenir tous autres éléments spécifiés dans le règlement d’exécution ou
@@ -927,8 +925,7 @@ L’abstention n’est pas considérée comme un vote.
 a)
 
 L’Assemblée se réunit une fois tous les deux ans en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la
-même période et aux mêmes lieux que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et aux mêmes lieux que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -1413,24 +1410,26 @@ Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-Champ d’application le 7 octobre 200810
+Champ d’application le 2 juillet 200910
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
 Albanie
 Arménie
+Bosnie et Herzégovine
 Botswana
 Bulgarie
 Communauté européenne
 Croatie
+Danemark
 Egypte
 Espagne*
 Estonie
 France
+Départements et territoires
+d’outre-mer
 Géorgie
 Ghana
 Hongrie
@@ -1443,26 +1442,70 @@ Macédoine
 Moldova*
 Mongolie
 Namibie
+Oman
 Organisation africaine de la
 propriété intellectuelle
 (OAPI)
+Pologne
 Roumanie
+Sao Tomé-et-Principe
 Singapour
 Slovénie
 Suisse
 Syrie
-Turquie
-Ukraine
 
 19 février
 13 avril
+24 septembre
 5 septembre
 7 juillet
 24 septembre
 12 janvier
+9 septembre
 27 mai
 23 septembre
 21 mars
+18 décembre
+
+2007 A
+2007 A
+2008 A
+2006 A
+2008
+2007 A
+2004
+2008
+2004 A
+2003
+2002
+2006
+
+19 mai
+13 juillet
+24 décembre
+5 décembre
+7 octobre
+1er janvier
+12 avril
+9 décembre
+27 août
+23 décembre
+23 décembre
+18 mars
+
+2007
+2007
+2008
+2006
+2008
+2008
+2004
+2008
+2004
+2003
+2003
+2007
+
 18 décembre
 6 mai
 16 juin
@@ -1476,16 +1519,8 @@ Ukraine
 19 décembre
 19 octobre
 31 mars
+4 décembre
 
-2007 A
-2007 A
-2006 A
-2008
-2007 A
-2004
-2004 A
-2003
-2002
 2006
 2003
 2008 A
@@ -1499,16 +1534,8 @@ Ukraine
 2001
 2007 A
 2004 A
+2008 A
 
-19 mai
-13 juillet
-5 décembre
-7 octobre
-1er janvier
-12 avril
-27 août
-23 décembre
-23 décembre
 18 mars
 23 décembre
 16 septembre
@@ -1522,16 +1549,8 @@ Ukraine
 23 décembre
 19 janvier
 30 juin
+4 mars
 
-2007
-2007
-2006
-2008
-2008
-2004
-2004
-2003
-2003
 2007
 2003
 2008
@@ -1545,52 +1564,47 @@ Ukraine
 2003
 2008
 2004
+2009
 
 16 juin
+2 avril
 11 mai
+8 septembre
 17 janvier
 8 mai
 11 septembre
 7 février
-1er octobre
-28 mai
 
 2008 A
+2009 A
 2001
+2008 A
 2005 A
 2002
 2002
 2008 A
-2004
-2002 A
 
 16 septembre
+2 juillet
 23 décembre
+8 décembre
 17 avril
 23 décembre
 23 décembre
 7 mai
-1er janvier
-23 décembre
 
 2008
-2003
-2005
-2003
+2009
 2003
 2008
 2005
 2003
-
-*
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle: http://www.wipo.int/treaties/fr/ ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+2003
+2008
 
 10
+
+Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1599,6 +1613,36 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.232.121.4
 
+Propriété industrielle
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Ukraine
+
+1er octobre
+28 mai
+
+*
+
 26
 
-Propriété industrielle
+Entrée en vigueur
+
+2004
+2002 A
+
+1er janvier
+23 décembre
+
+2005
+2003
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
+la propriété intellectuelle: http://www.wipo.int/treaties/fr/ ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
