@@ -4,8 +4,8 @@ sr: "0.193.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/517_433_502"
 title: "Convention du 29 juillet 1899 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2006-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20060109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-18-517_433_502-20060109-fr-pdf-a.pdf"
+version: "2009-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20090423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-18-517_433_502-20090423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,14 @@ Approuvée par l’Assemblée fédérale le 10 décembre 19002
 Instrument de ratification déposé par la Suisse le 29 décembre 1900
 Entré en vigueur pour la Suisse le 29 décembre 1900
 
-(Etat le 21 février 2006)
+(Etat le 23 avril 2009)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; Sa Majesté l’Empereur
 d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi
 des Belges; Sa Majesté l’Empereur de Chine; Sa Majesté le Roi de Danemark;
-Sa Majesté le Roi d’Espagne et en Son nom Sa Majesté la Reine-Régente du
-Royaume; le Président des Etats-Unis d’Amérique; le Président des Etats-Unis
-Mexicains; le Président de la République Française; Sa Majesté la Reine du
-Royaume-Uni de la Grande-Bretagne et d’Irlande, Impératrice des Indes;
+Sa Majesté le Roi d’Espagne et en Son nom Sa Majesté la Reine-Régente du Royaume; le Président des Etats-Unis d’Amérique; le Président des Etats-Unis Mexicains;
+le Président de la République Française; Sa Majesté la Reine du Royaume-Uni de la
+Grande-Bretagne et d’Irlande, Impératrice des Indes;
 Sa Majesté le Roi des Hellènes; Sa Majesté le Roi d’Italie; Sa Majesté l’Empereur
 du Japon; Son Altesse Royale le Grand-Duc de Luxembourg, Duc de Nassau;
 Son Altesse le Prince de Monténégro; Sa Majesté la Reine des Pays-Bas;
@@ -87,7 +86,7 @@ plusieurs Puissances étrangères au conflit offrent de leur propre initiative, 
 que les circonstances s’y prêtent, leurs bons offices ou leur médiation aux Etats en
 conflit.
 Le droit d’offrir les bons offices ou la médiation appartient aux Puissances étrangères au conflit, même pendant le cours des hostilités.
-L’exercice de ce droit ne peut jamais être considéré par I’Une ou l’autre des Parties
+L’exercice de ce droit ne peut jamais être considéré par I’une ou l’autre des Parties
 en litige comme un acte peu amical.
 Art. 4
 Le rôle du médiateur consiste à concilier les prétentions opposées et à apaiser les
@@ -268,8 +267,7 @@ Les Puissances signataires considèrent comme un devoir, dans le cas où un conf
 aigu menacerait d’éclater entre deux ou plusieurs d’entre elles, de rappeler à celles-ci que la Cour permanente leur est ouverte.
 En conséquence, elles déclarent que le fait de rappeler aux Parties en conflit les
 dispositions de la présente Convention, et le conseil donné, dans l’intérêt supérieur
-de la paix, de s’adresser à la Cour permanente ne peuvent être considérés que
-comme actes de bons offices.
+de la paix, de s’adresser à la Cour permanente ne peuvent être considérés que comme actes de bons offices.
 Art. 28
 Un Conseil administratif permanent composé des représentants diplomatiques des
 Puissances signataires accrédités à La Haye et du ministre des Affaires Etrangères
@@ -461,7 +459,7 @@ Dispositions générales
 Art. 58
 La présente Convention sera ratifiée dans le plus bref délai possible.
 Les ratifications seront déposées à La Haye.
-Il sera dressé du dépôt de chaque ratification un procès-verbal., dont une copie,
+Il sera dressé du dépôt de chaque ratification un procès-verbal, dont une copie,
 certifiée conforme, sera remise par la voie diplomatique à toutes les Puissances qui
 ont été représentées à la Conférence Internationale de la Paix de La Haye.
 Art. 59
@@ -480,9 +478,8 @@ Les conditions, auxquelles les Puissances qui n’ont pas été représentées �
 l’objet d’une entente ultérieure entre les Puissances contractantes.
 Art. 61
 S’il arrivait qu’une des Hautes Parties contractantes dénonçât la présente Convention, cette dénonciation ne produirait ses effets qu’un an après la notification faite
-par écrit au Gouvernement des Pays-Bas et communiquées immédiatement par
-celui-ci à toutes les autres Puissances contractantes.
-Cette dénonciation ne produira ses effets qu’à l’égard de la Puissance qui, l’aura
+par écrit au Gouvernement des Pays-Bas et communiquée immédiatement par celui-ci à toutes les autres Puissances contractantes.
+Cette dénonciation ne produira ses effets qu’à l’égard de la Puissance qui l’aura
 notifiée.
 En foi de quoi, les Plénipotentiaires ont signé la présente Convention et l’ont revêtue
 de leurs sceaux.
@@ -498,15 +495,13 @@ Puissances contractantes.
 
 Règlements des conflicts internationaux
 
-Champ d'application le 9 janvier 20063
+Champ d’application 23 avril 20093
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Allemagne
 Argentine
@@ -541,144 +536,181 @@ Honduras
 Hongrie
 Inde
 Iran
-Iraq*
+Iraq
 Islande
 Italie
 Japon
 Kirghizistan
+Laos
 
-4 septembre 1900
+4 septembre
 15 juin
-1907 A
-1960 A
 1er avril
-4 septembre 1900
+4 septembre
 4 juin
-1962 A
-4 septembre 1900
+4 septembre
 15 juin
-1907 A
 15 juin
-1907 A
-4 septembre 1900
+4 septembre
 30 août
-1961 A
 4 janvier
-1956 A
 1er août
-1961 A
 19 août
-1960 A
 15 juin
-1907 A
-21 novembre 1904
+21 novembre
 15 juin
-1907 A
 25 mars
-1961 A
 7 octobre
-1998 S
 15 juin
-1907 A
-4 septembre 1900
+4 septembre
 20 juin
-1907 A
 3 juillet
-1907 A
-4 septembre 1900
-4 septembre 1900
+4 septembre
+4 septembre
 26 janvier
-1973 S
-4 septembre 1900
+4 septembre
 4 avril
-1901
 15 juin
-1907 A
 15 juin
-1907 A
-1er décembre 1961 A
-4 septembre 1900
+1er décembre
+4 septembre
 29 juillet
-1950 A
-4 septembre 1900
+4 septembre
 31 août
-1970 A
-8 décembre 1955 A
-4 septembre 1900
+8 décembre
+4 septembre
 6 octobre
-1900
 4 juin
-1992 S
-
-4 septembre 1900
-15 juin
-1907
-1er avril
-1960
-4 septembre 1900
-4 juin
-1962
-4 septembre 1900
-15 juin
-1907
-15 juin
-1907
-4 septembre 1900
-30 août
-1961
-4 janvier
-1956
-1er août
-1961
-19 août
-1960
-15 juin
-1907
-21 novembre 1904
-15 juin
-1907
-25 mars
-1961
-8 octobre
-1991
-15 juin
-1907
-4 septembre 1900
-20 juin
-1907
-3 juillet
-1907
-4 septembre 1900
-4 septembre 1900
-10 octobre
-1970
-4 septembre 1900
-4 avril
-1901
-15 juin
-1907
-15 juin
-1907
-1er décembre 1961
-4 septembre 1900
-29 juillet
-1950
-4 septembre 1900
-31 août
-1970
-8 décembre 1955
-4 septembre 1900
-6 octobre
-1900
-31 août
-1991
+18 juillet
 
 3
 
 14
 
+Entrée en vigueur
+
+1900
+1907 A
+1960 A
+1900
+1962 A
+1900
+1907 A
+1907 A
+1900
+1961 A
+1956 A
+1961 A
+1960 A
+1907 A
+1904
+1907 A
+1961 A
+1998 S
+1907 A
+1900
+1907 A
+1907 A
+1900
+1900
+1973 S
+1900
+1901
+1907 A
+1907 A
+1961 A
+1900
+1950 A
+1900
+1970 A
+1955 A
+1900
+1900
+1992 S
+1955 A
+
+4 septembre
+15 juin
+1er avril
+4 septembre
+4 juin
+4 septembre
+15 juin
+15 juin
+4 septembre
+30 août
+4 janvier
+1er août
+19 août
+15 juin
+21 novembre
+15 juin
+25 mars
+8 octobre
+15 juin
+4 septembre
+20 juin
+3 juillet
+4 septembre
+4 septembre
+10 octobre
+4 septembre
+4 avril
+15 juin
+15 juin
+1er décembre
+4 septembre
+29 juillet
+4 septembre
+31 août
+8 décembre
+4 septembre
+6 octobre
+31 août
+18 juillet
+
+1900
+1907
+1960
+1900
+1962
+1900
+1907
+1907
+1900
+1961
+1956
+1961
+1960
+1907
+1904
+1907
+1961
+1991
+1907
+1900
+1907
+1907
+1900
+1900
+1970
+1900
+1901
+1907
+1907
+1961
+1900
+1950
+1900
+1970
+1955
+1900
+1900
+1991
+1955
+
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.193.211
 
@@ -691,12 +723,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Laos
-Liban*
+Liban
 Luxembourg
 Macédoine
 Maurice
 Mexique
+Monténégro
 Nicaragua
 Norvège
 Nouvelle-Zélande
@@ -711,7 +743,7 @@ Roumanie*
 Royaume-Uni
 Russie
 Sénégal
-Serbie-et-Monténégro*
+Serbie *
 Slovénie
 Sri Lanka
 Suède
@@ -723,12 +755,12 @@ Uruguay
 Venezuela
 Zimbabwe
 
-18 juillet
 14 février
 12 juillet
 19 décembre
 3 août
 17 avril
+1er mars
 15 juin
 4 septembre
 10 février
@@ -759,12 +791,12 @@ Zimbabwe
 
 Entrée en vigueur
 
-1955 A
 1968 A
 1901
 2000
 1970 S
 1901
+2007 S
 1907 A
 1900
 1959 A
@@ -791,12 +823,12 @@ Entrée en vigueur
 1907 A
 1984 S
 
-18 juillet
 14 février
 12 juillet
 17 novembre
 12 mars
 17 avril
+3 juin
 15 juin
 4 septembre
 10 février
@@ -823,12 +855,12 @@ Entrée en vigueur
 15 juin
 18 avril
 
-1955
 1968
 1901
 1991
 1968
 1901
+2006
 1907
 1900
 1959
@@ -948,7 +980,7 @@ Dans une série de réunions, tenues du 18 mai au 29 juillet 1899, où les dél�
 précités ont été constamment animés du désir de réaliser, dans la plus large mesure
 possible, les vues généreuses de l’Auguste Initiateur de la Conférence et les intentions de leurs Gouvernements, la Conférence a arrêté, pour être soumis à la signature
 des plénipotentiaires, le texte des Conventions et Déclarations énumérées ci-après et
-annexés au présent Acte:
+annexées au présent Acte:
 I.
 
 Convention pour le règlement pacifique des conflits internationaux7.
@@ -961,7 +993,8 @@ III. Convention pour l’adaptation, à la guerre maritime, des principes de la
 Convention de Genève du 22 août 18649.
 IV. Trois Déclarations concernant:
 1. L’interdiction de lancer des projectiles et des explosifs du haut de ballons ou par d’autres modes analogues nouveaux10;
-2. L’interdiction de l’emploi des projectiles qui ont pour but unique de répandre des gaz asphyxiants ou délétères11;
+2. L’interdiction de l’emploi des projectiles qui ont pour but unique de
+répandre des gaz asphyxiants ou délétères11;
 3. L’interdiction de l’emploi de balles qui s’épanouissent ou s’aplatissent
 facilement dans le corps humain12 telles que les balles à enveloppe dure
 dont l’enveloppe ne couvrirait pas entièrement le noyau ou serait pourvue d’incisions.
@@ -1005,13 +1038,15 @@ La Conférence émet le vœu que la question des droits et des devoirs des neutr
 
 3.
 
-La Conférence émet le vœu que les questions relatives aux fusils et aux canons de marine, telles qu’elles ont été examinées par elle, soient mises à
+La Conférence émet le vœu que les questions relatives aux fusils et aux
+canons de marine, telles qu’elles ont été examinées par elle, soient mises à
 l’étude par les Gouvernements, en vue d’arriver à une entente concernant la
 mise en usage de nouveaux types et calibres.
 
 4.
 
-La Conférence émet le vœu que les Gouvernements, tenant compte des propositions faites dans la Conférence, mettent à l’étude la possibilité d’une entente concernant la limitation des forces armées de terre et de mer et des
+La Conférence émet le vœu que les Gouvernements, tenant compte des propositions faites dans la Conférence, mettent à l’étude la possibilité d’une
+entente concernant la limitation des forces armées de terre et de mer et des
 budgets de guerre.
 
 5.

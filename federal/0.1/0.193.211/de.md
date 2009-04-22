@@ -4,8 +4,8 @@ sr: "0.193.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/517_433_502"
 title: "Konvention vom 29. Juli 1899 für die friedliche Regelung internationaler Streitigkeiten (mit Schlussprotokoll)"
 lang: "de"
-version: "2006-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20060109/de/pdf-a/fedlex-data-admin-ch-eli-cc-18-517_433_502-20060109-de-pdf-a.pdf"
+version: "2009-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20090423/de/pdf-a/fedlex-data-admin-ch-eli-cc-18-517_433_502-20090423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 10. Dezember 19003
 Schweizerische Ratifikationsurkunde hinterlegt am 29. Dezember 1900
 In Kraft getreten für die Schweiz am 29. Dezember 1900
 
-(Stand am 21. Februar 2006)
+(Stand am 23. April 2009)
 
 Seine Majestät der Kaiser von Deutschland, König von Preussen; Seine Majestät der
 Kaiser von Österreich, König von Böhmen usw. und Apostolischer König von
@@ -526,7 +526,7 @@ Vertragsmächten auf diplomatischem Wege zugestellt werden sollen.
 
 Haager Abkommen von 1899
 
-Geltungsbereich am 9. Januar 20065
+Geltungsbereich am 23. April 20095
 Vertragsstaaten
 
 Ratifikation
@@ -558,7 +558,7 @@ Guatemala
 Haiti
 Honduras
 Indien
-Irak*
+Irak
 Iran
 Island
 Italien
@@ -572,8 +572,9 @@ Kongo (Kinshasa)
 Kroatien
 Kuba
 Laos
-Libanon*
+Libanon
 Luxemburg
+Mauritius
 
 15. Juni
 1907 B
@@ -641,6 +642,8 @@ Luxemburg
 1968 B
 12. Juli
 1901
+3. August
+1970 N
 
 15. Juni
 1907
@@ -708,11 +711,13 @@ Luxemburg
 1968
 12. Juli
 1901
+12. März
+1968
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -729,9 +734,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Mauritius
 Mazedonien
 Mexiko
+Montenegro
 Neuseeland
 Nicaragua
 Niederlande
@@ -747,7 +752,7 @@ Russland
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro*
+Serbien*
 Simbabwe
 Slowenien
 Spanien
@@ -761,11 +766,11 @@ Venezuela
 Vereinigte Staaten*
 Vereinigtes Königreich
 
-3. August
-1970 N
 19. Dezember 2000
 17. April
 1901
+1. März
+2007 N
 10. Februar
 1959 B
 15. Juni
@@ -808,11 +813,11 @@ Vereinigtes Königreich
 4. September 1900
 4. September 1900
 
-12. März
-1968
 17. November 1991
 17. April
 1901
+3. Juni
+2006
 10. Februar
 1959
 15. Juni
@@ -895,14 +900,10 @@ ein Werk hoher Loyalität und Humanität gewesen sind, das einzig bestimmt ist,
 unter Wahrung der Interessen und Rechte des Einzelnen den allgemeinen Frieden zu
 stärken, erklärt im Namen ihrer Regierung dem Entwurf in seiner Gesamtheit, so wie
 er eben angenommen wurde, beizupflichten unter folgenden Bedingungen:
-1.
 
 6
 7
 8
-
-Es wird in aller Form festgestellt, dass die Anrufung der guten Dienste, der
-Vermittlung, der Untersuchungskommissionen und des Schiedswesens rein
 
 Es handelt sich um Art. 15 des Entwurfes. In der endgültigen Fassung (hiervor)
 ist es Art. 16.
@@ -917,7 +918,12 @@ ist es Art. 19.
 
 Regelung internationaler Streitigkeiten
 
+1.
+
+Es wird in aller Form festgestellt, dass die Anrufung der guten Dienste, der
+Vermittlung, der Untersuchungskommissionen und des Schiedswesens rein
 fakultativ ist und nie und in keinem Falle den Charakter von etwas Verbindlichem annehmen oder in eine Intervention umgestaltet werden kann.
+
 2.
 
 Die kaiserliche Regierung wird selbst zu beurteilen haben, in welchen Fällen
