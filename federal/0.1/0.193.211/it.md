@@ -4,13 +4,14 @@ sr: "0.193.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/517_433_502"
 title: "Convenzione del 29 luglio 1899 per il regolamento pacifico dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2006-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20060109/it/pdf-a/fedlex-data-admin-ch-eli-cc-18-517_433_502-20060109-it-pdf-a.pdf"
+version: "2009-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/517_433_502/20090423/it/pdf-a/fedlex-data-admin-ch-eli-cc-18-517_433_502-20090423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.193.211
 Traduzione1
+
+0.193.211
 
 Convenzione
 per il regolamento pacifico dei conflitti internazionali2
@@ -19,7 +20,7 @@ Approvata dall’Assemblea federale il 10 dicembre 19003
 Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900
 Entrata in vigore per la Svizzera il 29 dicembre 1900
 
-(Stato 21 febbraio 2006)
+(Stato 23 aprile 2009)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; Sua Maestà l’Imperatore
 d’Austria, Re di Boemia, ecc. e Re Apostolico di Ungheria; Sua Maestà il Re dei
@@ -46,6 +47,7 @@ tutti, nel seno delle Potenze indipendenti, può contribuire efficacemente a que
 risultato;
 considerando i vantaggi d’una organizzazione generale e regolare della procedura
 arbitrale;
+
 CS 11 179; FF 1900 III 1 ediz. ted. 73 ediz. franc.
 1
 Il testo originale frances è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -97,7 +99,7 @@ La parte di mediatore consiste nel conciliare le pretensioni opposte e placare i
 
 2
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -166,7 +168,7 @@ litigio una intera libertà per il seguito da dare a questo accertamento.
 
 4
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -243,7 +245,7 @@ Se le Parti non riescono a mettersi d’accordo sulla costituzione del Tribunale
 Ciascuna parte nomina due arbitri, e questi scelgono insieme un terzo arbitro.
 6
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -318,7 +320,7 @@ Se gli arbitri non riescono ad intendersi, la scelta del terzo arbitro è confer
 terza Potenza, designata di comune accordo dalle Parti.
 8
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -392,7 +394,7 @@ del dibattimento non possono essere considerate come l’espressione dell’opin
 del Tribunale in generale o dei suoi membri in particolare.
 10
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -464,7 +466,7 @@ Potenze contraenti.
 
 12
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -489,7 +491,7 @@ autenticate conformi, saranno inviate in via diplomatica alle Potenze contraenti
 
 Componimento dei conflitti internazionali
 
-Campo d'applicazione il 9 gennaio 2006
+Campo di applicazione il 23 aprile 20094
 Stati partecipanti
 
 Ratifica
@@ -516,6 +518,7 @@ Congo (Kinshasa)
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Figi
@@ -528,17 +531,13 @@ Haiti
 Honduras
 India
 Iran
-Iraq*
+Iraq
 Islanda
 Italia
 Kirghizistan
 Laos
-Libano*
+Libano
 Lussemburgo
-Macedonia
-Maurizio
-Messico
-Nicaragua
 
 15 giugno
 1° aprile
@@ -559,6 +558,7 @@ Nicaragua
 7 ottobre
 15 giugno
 4 settembre
+15 giugno
 3 luglio
 20 giugno
 26 gennaio
@@ -578,10 +578,8 @@ Nicaragua
 18 luglio
 14 febbraio
 12 luglio
-19 dicembre
-3 agosto
-17 aprile
-15 giugno
+
+4
 
 14
 
@@ -608,6 +606,7 @@ Entrata in vigore
 1900
 1907 A
 1907 A
+1907 A
 1973 S
 1900
 1900
@@ -625,10 +624,6 @@ Entrata in vigore
 1955 A
 1968 A
 1901
-2000
-1970 S
-1901
-1907 A
 
 15 giugno
 1° aprile
@@ -649,6 +644,7 @@ Entrata in vigore
 8 ottobre
 15 giugno
 4 settembre
+15 giugno
 3 luglio
 20 giugno
 10 ottobre
@@ -668,10 +664,9 @@ Entrata in vigore
 18 luglio
 14 febbraio
 12 luglio
-17 novembre
-12 marzo
-17 aprile
-15 giugno
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1907
 1960
@@ -694,6 +689,7 @@ Entrata in vigore
 1900
 1907
 1907
+1907
 1970
 1900
 1900
@@ -711,14 +707,10 @@ Entrata in vigore
 1955
 1968
 1901
-1991
-1968
-1901
-1907
 
 0.193.211
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 Stati partecipanti
 
@@ -727,6 +719,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Macedonia
+Maurizio
+Messico
+Montenegro
+Nicaragua
 Norvegia
 Nuova Zelanda
 Paesi Bassi
@@ -736,11 +733,10 @@ Paraguay
 Perù
 Portogallo
 Regno Unito
-Repubblica Dominicana
 Romania*
 Russia
 Senegal
-Serbia e Montenegro*
+Serbia*
 Slovenia
 Spagna
 Sri Lanka
@@ -755,6 +751,11 @@ Uruguay
 Venezuela
 Zimbabwe
 
+19 dicembre
+3 agosto
+17 aprile
+1° marzo
+15 giugno
 4 settembre
 10 febbraio
 4 settembre
@@ -764,7 +765,6 @@ Zimbabwe
 15 giugno
 4 settembre
 4 settembre
-15 giugno
 4 settembre
 4 settembre
 1° agosto
@@ -787,6 +787,11 @@ Zimbabwe
 
 Entrata in vigore
 
+2000
+1970 S
+1901
+2007 S
+1907 A
 1900
 1959 A
 1900
@@ -796,7 +801,6 @@ Entrata in vigore
 1907 A
 1900
 1900
-1907 A
 1900
 1900
 1977 A
@@ -815,6 +819,11 @@ Entrata in vigore
 1907 A
 1984 S
 
+17 novembre
+12 marzo
+17 aprile
+3 giugno
+15 giugno
 4 settembre
 10 febbraio
 4 settembre
@@ -824,7 +833,6 @@ Entrata in vigore
 15 giugno
 4 settembre
 4 settembre
-15 giugno
 4 settembre
 4 settembre
 1° agosto
@@ -843,6 +851,11 @@ Entrata in vigore
 15 giugno
 18 aprile
 
+1991
+1968
+1901
+2006
+1907
 1900
 1959
 1900
@@ -852,7 +865,6 @@ Entrata in vigore
 1907
 1900
 1900
-1907
 1900
 1900
 1977
@@ -872,19 +884,13 @@ Entrata in vigore
 1980
 
 Riserve e dichiarazioni, vedi qui appresso.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 Riserve e dichiarazioni
 Romania
 «Il governo reale di Romania, che ha fatto suo il principio dell’arbitrato facoltativo,
 di cui apprezza tutta l’importanza nelle relazioni internazionali, non intende tuttavia
-impegnarsi, approvando l’articolo 154, ad accettare l’arbitrato in tutti i casi previsti
-ed esprime dunque le sue formali riserve a questo proposito.
-
-4
-
-Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
 
 15
 
@@ -892,12 +898,14 @@ Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
 
 Componimento dei conflitti internazionali
 
-Esso può per conseguenza approvare l’articolo 155 soltanto con questa riserva».
-«Il Governo Reale di Romania dichiara che può aderire all’articolo 166 Soltanto con
+impegnarsi, approvando l’articolo 155, ad accettare l’arbitrato in tutti i casi previsti
+ed esprime dunque le sue formali riserve a questo proposito.
+Esso può per conseguenza approvare l’articolo 156 soltanto con questa riserva».
+«Il Governo Reale di Romania dichiara che può aderire all’articolo 167 Soltanto con
 la riserva espressa, iscritta a protocollo, che è deciso a non accettare in nessun caso
 un arbitrato internazionale per le contestazioni o i litigi anteriori alla conclusione
 della presente Convenzione».
-«Il Governo Reale di Romania a dichiara che, approvando l’articolo 187 della Convenzione, non intende assumere nessun impegno in materia di arbitrato obbligatorio».
+«Il Governo Reale di Romania a dichiara che, approvando l’articolo 188 della Convenzione, non intende assumere nessun impegno in materia di arbitrato obbligatorio».
 Serbia
 «In nome del governo reale di Serbia, abbiamo l’onore di dichiarare che, accogliendo il principio dei buoni uffici e della mediazione, intendiamo riconoscere il diritto
 degli Stati terzi di ricorrere a queste procedure solo con tutte le riserve richieste dalla
@@ -918,33 +926,34 @@ Turchia
 «La Delegazione turca, considerato come il lavoro della Conferenza sia stato
 un’opera di alta lealtà e di umanità, destinata unicamente a rafforzare la pace generale salvaguardando gli interessi e i diritti di ciascuno, dichiara in nome del suo
 Governo, di approvare il progetto adottato nel suo insieme, alle seguenti condizioni:
+1.
 
 5
 6
 7
+8
 
 16
-
-1.
 
 è formalmente inteso che i buoni uffici, la mediazione, le commissioni
 d’inchiesta e l’arbitrato avranno carattere puramente facoltativo e in nessun
 caso potranno assumere carattere obbligatorio o d’intervento;
 
+Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
+Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
+Trattasi dell’art. 16 del progetto, divenuto l’art. 17 dei testo definitivo.
+Trattasi dell’art. 18 del progetto, divenuto l’art. 19 del testo definitivo.
+
+Conv. dell’Aja del 1899
+
 2.
+
+0.193.211
 
 il Governo Imperiale giudicherà esso stesso in quali casi i suoi interessi gli
 permettano di ammettere tali procedure, senza che la sua astensione o il suo
 rifiuto di ricorrervi possano essere considerati da parte degli Stati firmatari
 come un gesto poco amichevole.
-
-Trattasi dell’art. 15 del progetto, divenuto l’art. 16 del testo definitivo.
-Trattasi dell’art. 16 del progetto, divenuto l’art. 17 dei testo definitivo.
-Trattasi dell’art. 18 del progetto, divenuto l’art. 19 del testo definitivo.
-
-Convenzione dell’Aja del 1899
-
-0.193.211
 
 È evidente che in nessun caso le procedure di cui si tratta potranno essere applicate a
 questioni di natura interna».
@@ -974,29 +983,29 @@ firma dei plenipotenziari il testo delle Convenzioni e delle Dichiarazioni enume
 qui appresso e allegate al presente Atto:
 I.
 
-Convenzione per il regolamento pacifico dei conflitti internazionali8.
+Convenzione per il regolamento pacifico dei conflitti internazionali9.
 
 II.
 
-Convenzione concernente le leggi e costumi della guerra per terra9.
+Convenzione concernente le leggi e costumi della guerra per terra10.
 
-III. Convenzione per l’applicazione alla guerra marittima dei principi della Convenzione di Ginevra del 22 agosto 186410
+III. Convenzione per l’applicazione alla guerra marittima dei principi della Convenzione di Ginevra del 22 agosto 186411
 IV. Tre Dichiarazioni concernenti:
-1° la proibizione di lanciare proiettili ed esplodenti dall’alto dei palloni o
-con altri nuovi mezzi analoghi11;
-2° la proibizione dell’uso di proiettili che abbiano per fine unico di spandere dei gas asfissianti o deleteri12;
-3° la proibizione dell’uso di palle, che si dilatano o si schiacciano facilmente nel corpo umano13, come le palle a involucro duro, il quale non
+1. la proibizione di lanciare proiettili ed esplodenti dall’alto dei palloni o
+con altri nuovi mezzi analoghi12;
+2. la proibizione dell’uso di proiettili che abbiano per fine unico di spandere dei gas asfissianti o deleteri13;
+3. la proibizione dell’uso di palle, che si dilatano o si schiacciano facilmente nel corpo umano14, come le palle a involucro duro, il quale non
 copra del tutto il nocciolo, o sia inciso.
 Queste Convenzioni e Dichiarazioni formeranno altrettanti atti separati. Questi atti
 avranno la data d’oggi e potranno essere firmati fino al 31 dicembre 1899 dai plenipotenziari delle Potenze rappresentate alla Conferenza Internazionale per la Pace
 all’Aja.
 Obbedendo alle stesse ispirazioni, la Conferenza ha adottato all’unanimità la seguente Risoluzione:
-8
 9
 10
 11
 12
 13
+14
 
 18
 
@@ -1007,7 +1016,7 @@ RS 0.515.111
 RS 0.515.102
 RS 0.515.103
 
-Convenzione dell’Aja del 1899
+Conv. dell’Aja del 1899
 
 0.193.211
 
@@ -1015,36 +1024,36 @@ La Conferenza stima che la limitazione dei carichi militari che gravano al prese
 sul mondo, è grandemente desiderabile per l’accrescimento del benessere materiale
 e morale dell’umanità.
 La Conferenza ha inoltre emesso i seguenti Voti:
-1°
+1.
 
 La Conferenza, prendendo in considerazione i passi preliminari fatti dal
 Governo Federale Svizzero per la revisione della Convenzione di Ginevra,
 emette il voto che sia proceduto in breve termine alla riunione d’una conferenza speciale che abbia per oggetto la revisione di questa Convenzione.
 
 Questo voto è stato accettato all’unanimità.
-2°
+2.
 
 La Conferenza emette il voto che la questione dei diritti e dei doveri dei neutrali sia inscritta al programma di una prossima conferenza.
 
-3°
+3.
 
 La Conferenza emette il voto che le questioni relative ai fucili ed ai cannoni
 per la marina, quali sono state da essa esaminate, siano studiate dai Governi,
 affine d’arrivare ad una accordo concernente l’uso di nuovi tipi e calibri.
 
-4°
+4.
 
 La Conferenza emette il voto che i Governi, tenendo conto delle proposte
 fatte nella Conferenza, mettano allo studio la possibilità di un accordo concernente la limitazione delle forze armate di terra e di mare e dei bilanci
 della guerra.
 
-5°
+5.
 
 La Conferenza emette il voto che la proposta intesa a dichiarare
 l’inviolabilità della proprietà privata nella guerra per mare, sia rinviata
 all’esame d’una prossima conferenza.
 
-6°
+6.
 
 La Conferenza emette il voto che la proposta di regolare la questione del
 bombardamento dei porti, città e villaggi da parte di una forza navale, sia
