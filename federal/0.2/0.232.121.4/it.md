@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2008-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20080715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20080715-it-pdf-a.pdf"
+version: "2009-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20090423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20090423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 7 ottobre 2008)
+(Stato 2 luglio 2009)
 
 Disposizioni preliminari
 Art. 1
@@ -1386,7 +1386,7 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d’applicazione il 7 ottobre 200811
+Campo d’applicazione il 2 luglio 200911
 Stati partecipanti
 
 Ratifica
@@ -1396,6 +1396,8 @@ Albania
 19 febbraio
 Armenia
 13 aprile
+Bosnia ed Erzegovina
+24 settembre
 Botswana
 5 settembre
 Bulgaria
@@ -1404,11 +1406,15 @@ Comunità europea
 24 settembre
 Croazia
 12 gennaio
+Danimarca
+9 settembre
 Egitto
 27 maggio
 Estonia
 21 marzo
 Francia
+Dipartimenti e territori
+d’oltre mare
 18 dicembre
 Georgia
 6 maggio
@@ -1434,8 +1440,14 @@ Namibia
 31 marzo
 Organisation africaine de
 la propriété intellectuelle (OAPI) 16 giugno
+Oman
+4 dicembre
+Polonia
+2 aprile
 Romania
 11 maggio
+São Tomé e Príncipe
+8 settembre
 Singapore
 17 gennaio
 Siria
@@ -1448,21 +1460,46 @@ Svizzera
 11 settembre
 Turchia
 1° ottobre
-Ucraina
-28 maggio
-Ungheria
-1° febbraio
+
+11
+
+24
 
 Entrata in vigore
 
 2007 A
 2007 A
+2008 A
 2006 A
 2008
 2007 A
 2004
+2008
 2004 A
 2002
+
+19 maggio
+13 luglio
+24 dicembre
+5 dicembre
+7 ottobre
+1° gennaio
+12 aprile
+9 dicembre
+27 agosto
+23 dicembre
+
+2007
+2007
+2008
+2006
+2008
+2008
+2004
+2008
+2004
+2003
+
 2006
 2003
 2008 A
@@ -1476,14 +1513,6 @@ Entrata in vigore
 2007 A
 2004 A
 
-19 maggio
-13 luglio
-5 dicembre
-7 ottobre
-1° gennaio
-12 aprile
-27 agosto
-23 dicembre
 18 marzo
 23 dicembre
 16 settembre
@@ -1498,14 +1527,6 @@ Entrata in vigore
 30 giugno
 
 2007
-2007
-2006
-2008
-2008
-2004
-2004
-2003
-2007
 2003
 2008
 2003
@@ -1519,48 +1540,82 @@ Entrata in vigore
 2004
 
 2008 A
+2008 A
+2009 A
 2001
+2008 A
 2005 A
 2008 A
 2002
 2003
 2002
 2004
-2002 A
-2004
 
 16 settembre
+4 marzo
+2 luglio
 23 dicembre
+8 dicembre
 17 aprile
 7 maggio
 23 dicembre
 23 dicembre
 23 dicembre
 1° gennaio
+
+2008
+2009
+2009
+2003
+2008
+2005
+2008
+2003
+2003
+2003
+2005
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+Registrazione internazionale dei disegni e modelli industriali.
+Atto di Ginevra
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ucraina
+Ungheria
+
+28 maggio
+1° febbraio
+
+*
+
+0.232.121.4
+
+Entrata in vigore
+
+2002 A
+2004
+
 23 dicembre
 1° maggio
 
-2008
-2003
-2005
-2008
-2003
-2003
-2003
-2005
 2003
 2004
-
-*
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
 possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà
 intellettuale: http://www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
-11
+25
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+0.232.121.4
 
-24
+26
+
+Proprietà industriale
