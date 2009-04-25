@@ -3,24 +3,24 @@ jurisdiction: "AI"
 number: "700.000"
 title: "Baugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3069/de"
+version: "2009-04-26"
+source: "https://www.lexfind.ch/tolv/3071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/967"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 1
 
 700.000
 
 Baugesetz (BauG)
-vom 28. April 1985 1
+vom 28. April 19851
 
 Die Landgemeinde des Kantons Appenzell I.Rh.,
 gestützt auf Art. 25 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979
 (Raumplanungsgesetz, RPG) sowie auf Art. 20 Abs. 1 der Kantonsverfassung vom
-24. Wintermonat 1872, 2
+24. Wintermonat 1872,2
 beschliesst:
 
 l. Allgemeine Bestimmungen
@@ -37,7 +37,7 @@ Zweck
 Es regelt die Anforderungen an Bauten, Anlagen sowie bauliche und landschaftsverändernde Vorkehren (nachfolgend als Bauten bezeichnet), die aus Gründen der
 Raumplanung, der Ästhetik, der Sicherheit, der Hygiene sowie des umwelt- und
 energiegerechten Bauens zu stellen sind.
-Art. 2 3
+Art. 23
 1
 
 Die Standeskommission übt die Oberaufsicht über die in diesem Gesetz geregelten
@@ -49,9 +49,9 @@ c) Erteilung von Ausnahmebewilligungen gemäss Art. 64 dieses Gesetzes;
 2
 
 Der Grosse Rat erlässt eine Verordnung zum Baugesetz. Er genehmigt den kantonalen Richtplan und kantonale Sondernutzungspläne. Er kann allgemein anerkannte
-
 1 Mit Revisionen vom 30. April 1989, 28. April 1991, 25. April 1993, 30. April 1995, 28. April 1996,
-25. April 1999, 30. April 2000, 29. April 2001, 27. April 2003, 25. April 2004 und 24. April 2005.
+25. April 1999, 30. April 2000, 29. April 2001, 27. April 2003, 25. April 2004, 24. April 2005 und 26.
+April 2009.
 2 Ingress abgeändert durch LdsgB vom 25. April 2004.
 3 Ergänzt (Abs. 1 lit. b), abgeändert (Abs. 2) durch LdsgB vom 28. April 1991. Änderung der Zuständigkeitsregelung in Abs. 1 lit. c, Abs. 5 und 6 (Aufhebung der Landesbaukommission), Streichung von
 Abs. 1 lit. e und Anfügung von Abs. 7 durch LdsgB vom 30. April 1995 (Inkrafttreten: 19. Juni 1995).
@@ -61,7 +61,7 @@ Abs. 1 lit. e und Anfügung von Abs. 7 durch LdsgB vom 30. April 1995 (Inkrafttr
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -94,7 +94,7 @@ sind.
 
 Dem Departement steht insbesondere die Erteilung von Bewilligungen in Gebieten
 mit einem kantonalen Sondernutzungsplan sowie ausserhalb der Bauzonen zu.
-Art. 3 1
+Art. 31
 Planungspflicht
 
 1
@@ -104,7 +104,7 @@ Richtplan.
 2
 
 Die Bezirke haben für ihr Gebiet einen Zonenplan zu erlassen.
-Art. 4 2
+Art. 42
 
 Bestandesgarantie
 
@@ -125,7 +125,7 @@ April 2004.
 2 Abgeändert (Abs. 2 und 3) und eingefügt (Abs. 4) durch LdsgB vom 30. April 1995 (Inkrafttreten:
 19. Juni 1995). Abgeändert (Abs. 1, 3 und 4) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 3
 
 700.000
@@ -142,7 +142,7 @@ werden.
 
 Bei bestehenden, vorschriftswidrigen Bauten ausserhalb der Bauzonen richten sich
 deren Änderungen oder Wiederaufbau nach Art. 63 dieses Gesetzes.
-Art. 5 1
+Art. 51
 
 II. Planungsrecht
 1. Kantonale Richtplanung
@@ -193,7 +193,7 @@ Genehmigung des Grossen Rates rechtskräftig. Geringfügige Planänderungen sind
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -201,7 +201,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 nicht genehmigungspflichtig. Sie sind dem Grossen Rat und den Bezirken zur
 Kenntnis zu bringen.
-Art. 10 1
+Art. 101
 Mitwirkung und
 Information
 
@@ -222,8 +222,8 @@ Vor dem Erlass des Richtplanes durch die Standeskommission ist er von ihr währe
 nimmt zu den nicht berücksichtigten Einwendungen gesamthaft und abschliessend
 in einem Bericht Stellung, der als Bestandteil des Richtplanes gilt und der öffentlich
 zugänglich ist.
-2. Kantonale Nutzungsplanung 2
-Art. 10a 3
+2. Kantonale Nutzungsplanung2
+Art. 10a3
 Kantonaler Sondernutzungsplan
 
 1
@@ -251,12 +251,12 @@ Für Materialabbaustellen und Deponien über 50’000 m oder bei einer Dauer von
 geändert (Abs. 3) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom 25. April
 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 5
 
 700.000
 
-Art. 10b 1
+Art. 10b1
 1
 
 Der kantonale Sondernutzungsplan besteht aus Plan und Reglement. Er legt die
@@ -278,13 +278,13 @@ sind.
 
 Im übrigen können für Bauten und Anlagen Vorschriften im Sinne von Art. 32
 Abs. 1 dieses Gesetzes festgelegt werden.
-Art. 10c 2
+Art. 10c2
 Mit dem rechtskräftigen Sondernutzungsplan erhält der Kanton das Enteignungsrecht. Das Verfahren richtet sich nach Art. 45 Abs. 2 dieses Gesetzes und nach
 dem kantonalen Enteignungsgesetz.
 
 Enteignungsrecht
 
-Art. 10d 3
+Art. 10d3
 Der Sondernutzungsplanentwurf ist den Bezirken zur Stellungnahme zu unterbreiten
 (Anhörungsverfahren). Zu den eingereichten Vernehmlassungen hat das Departement Stellung zu nehmen. Mit dem Erlass des Sondernutzungsplanes entscheidet
 die Standeskommission endgültig über allfällig abgewiesene Anträge.
@@ -292,7 +292,7 @@ die Standeskommission endgültig über allfällig abgewiesene Anträge.
 Anhörung der
 Bezirke
 
-Art. 10e 4
+Art. 10e4
 Der kantonale Sondernutzungsplan wird vor dem Erlass durch die Standeskommission während 30 Tagen öffentlich aufgelegt. Zur Einsprache im Sinne von Art. 37
 lit. c VerwVG ist auch der betroffene Bezirk berechtigt.
 
@@ -305,19 +305,19 @@ vom 27. April 2003.
 
 Rechtsschutz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
 6
 
-Art. 10f 1
+Art. 10f1
 Aufhebung
 
 Sondernutzungspläne werden von der Standeskommission im gleichen Verfahren
 aufgehoben, wie sie erlassen worden sind.
-3. Regionalplanung 2
-Art. 11 3
+3. Regionalplanung2
+Art. 113
 
 Ausserkantonale
 Regionalplanungen
@@ -334,8 +334,8 @@ Der Anschluss bedarf der Zustimmung der Standeskommission.
 
 Regionalpläne bedürfen der Genehmigung durch den Bezirksrat Oberegg und die
 Standeskommission. Sie sind behördenverbindlich und als Grundlagen bei der kantonalen Richtplanung zu berücksichtigen.
-4. Ortsplanung 4
-Art. 12 5
+4. Ortsplanung4
+Art. 125
 Zonenplan
 
 1
@@ -345,8 +345,8 @@ Die Bezirke erstellen für ihr gesamtes Gebiet einen Zonenplan.
 2
 
 Der Zonenplan teilt das gesamte Gebiet in Nutzungszonen auf. Er bezeichnet vorab die Bauzonen und ihre Einteilung, die Landwirtschaftszonen sowie die Schutzzonen.
-Art. 13 6
-Art. 14 7
+Art. 136
+Art. 147
 Erschliessungsprogramm
 
 Gleichzeitig mit dem Zonenplan legen die Bezirke fest, in welcher zeitlichen Reihenfolge die Erschliessung der Bauzonen vorgesehen ist (Erschliessungsprogramm).
@@ -360,12 +360,12 @@ Gleichzeitig mit dem Zonenplan legen die Bezirke fest, in welcher zeitlichen Rei
 aufgehoben durch LdsgB vom 27. April 2003.
 7 Neue Fassung durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 7
 
 700.000
 
-Art. 15 1
+Art. 151
 1
 
 Durch den Zonenplan können folgende Nutzungszonen ausgeschieden werden,
@@ -415,19 +415,19 @@ abgeändert (Abs. 1 Ziff. II. lit. b) und eingefügt (Abs. 3 vorletzte Linea) du
 
 Zonenarten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
 8
 
-Art. 16 1
+Art. 161
 Bauzonen
 
 Bauzonen umfassen Land, das sich für die Überbauung eignet und
 a) weitgehend überbaut ist oder
 b) voraussichtlich innert 15 Jahren benötigt und erschlossen wird.
-Art. 17 2
+Art. 172
 
 Kernzonen
 
@@ -465,7 +465,7 @@ von Schutzmassnahmen zur Reduktion von Immissionen bleibt vorbehalten.
 2
 
 Wohnungen sind nur für standortgebundenes, betriebsnotwendiges Personal zugelassen.
-Art. 20a 3
+Art. 20a3
 Sportzonen
 
 1
@@ -480,7 +480,7 @@ Grundeigentümern zu tragen.
 2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 3 Eingefügt durch LdsgB vom 30. April 1989.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 9
 
 700.000
@@ -518,7 +518,7 @@ Freihaltezonen
 2
 
 Dem Zonenzweck dienende Bauten sind zulässig.
-Art. 22a 1
+Art. 22a1
 
 1
 
@@ -542,7 +542,7 @@ Weitere Details, wie Nutzungsart, geschlossene bauliche Einheit der Neu- und Erw
 
 Weilerzonen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -558,7 +558,7 @@ Das Ausmass bewilligter Erweiterungen in Weilerzonen hat die Baubewilligungsbeh�
 6
 
 Der Art. 36 dieses Gesetzes ist für Weilerzonen nicht anwendbar.
-Art. 23 1
+Art. 231
 
 Landwirtschaftszonen
 
@@ -574,7 +574,7 @@ vorbehalten.
 
 Wohnraum für die abtretende Generation darf nicht in Form von sog. Stöcklibauten
 erstellt werden.
-Art. 23a 2
+Art. 23a2
 Landwirtschaft
 mit besonderer
 Nutzung
@@ -594,8 +594,9 @@ Eine Erhöhung des Tierbestandes ist nicht zulässig. Massgebend ist der mittler
 Tierbestand der Jahre 2001 bis 2003. Ist während der massgebenden Jahre der
 Stall teilweise oder ganz leer gestanden, wird für das Ermitteln des mittleren Tierbestandes das letzte vorhergehende Jahr mit voller Belegung beigezogen, maximal
 rückwirkend bis zum Jahre 1995.
-Eigentümern * von Betrieben nach Abs. 1 dieses Artikels steht ein Antragsrecht auf
+Eigentümern* von Betrieben nach Abs. 1 dieses Artikels steht ein Antragsrecht auf
 Einleitung des Sondernutzungsplanverfahrens zu. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Art. 10d und 10e dieses Gesetzes.
+
 3
 
 1 Abgeändert (Abs. 4) durch EG zum BG über das bäuerliche Bodenrecht vom 24. April 1994. Neue
@@ -604,7 +605,7 @@ Fassung durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom 25.
 2004.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 11
 
 700.000
@@ -614,7 +615,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 Bei Aufgabe der Tierhaltung oder bei Reduktion des Tierbestandes auf ein Niveau,
 welches die Kriterien der inneren Aufstockung erfüllt, ist der Sondernutzungsplan
 von Amtes wegen aufzuheben.
-Art. 23b 1
+Art. 23b1
 1
 
 Als Sömmerungsgebietszone wird das im Alpgebiet gemäss Alpgesetzgebung liegende Gebiet bezeichnet. Zonenkonform sind Bauten und Anlagen, welche für die
@@ -648,7 +649,7 @@ Dem Zonenzweck dienende Bauten sind zulässig.
 3
 
 Campingplätze und alle anderen Bauvorhaben bedürfen einer kantonalen Bewilligung.
-Art. 25 2
+Art. 252
 Das «Übrige Gebiet» bezeichnet Areale, die entweder keiner bestimmten Nutzung
 dienen oder unproduktiv sind. Zulässig sind nur landwirtschaftliche oder standortgebundene Bauten im Sinne von Art. 23 und 63 dieses Gesetzes. Alle Bauvorhaben in
 diesem Gebiet bedürfen einer kantonalen Bewilligung.
@@ -674,7 +675,7 @@ Kanton angemessene Beiträge, die vom Grossen Rat bestimmt werden. Die Beitragsl
 Natur-, Landschafts- und
 Ortsbildschutzzonen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -690,7 +691,7 @@ Grundeigentümern zu entschädigen.
 2
 
 Das Verfahren der Schatzung von Pistenschäden regelt die Standeskommission.
-Art. 27a 1
+Art. 27a1
 
 Gefahrenzone
 
@@ -707,7 +708,7 @@ Bauten und Anlagen erstellt werden. Im Übrigen sind die der Gefährdung in der 
 3
 
 Baubewilligungen in Gefahrenzonen bedürfen der Zustimmung des Departementes.
-Art. 28 2
+Art. 282
 
 Wirkung der
 Planungsinstrumente
@@ -719,7 +720,7 @@ und Verfahren
 
 1
 
-Art. 29 3
+Art. 293
 Der Zonenplan und gegebenenfalls auch das Reglement werden durch den Bezirksrat aufgestellt und bedürfen der Annahme durch die Bezirksgemeinde. Mit der
 Genehmigung durch die Standeskommission werden sie allgemeinverbindlich. Die
 Genehmigung wird aufgrund einer Prüfung der Recht- und Zweckmässigkeit erteilt.
@@ -727,7 +728,7 @@ Genehmigung wird aufgrund einer Prüfung der Recht- und Zweckmässigkeit erteilt
 
 Teilzonenpläne können vom Bezirksrat dem fakultativen Referendum unterstellt
 werden.
-Art. 30 4
+Art. 304
 Vorprüfung und
 Rechtsschutz
 
@@ -746,7 +747,7 @@ wenn sie mit dem bisherigen Recht und dem aufgelegten Plan oder Reglement übere
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Neue Fassung durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 13
 
 700.000
@@ -758,7 +759,7 @@ die Änderungen Gegenstand einer Einsprache oder eines Rekurses sein.
 4
 
 Nach Abschluss des ordentlichen Rechtsmittelverfahrens sind Pläne oder Reglemente der Bezirksgemeinde zu unterbreiten.
-Art. 31 1
+Art. 311
 1
 
 Pläne und Reglemente können, wenn sich die Voraussetzungen für ihren Erlass
@@ -775,8 +776,8 @@ durch die Standeskommission wird die Änderung des Planes rechtskräftig.
 3
 
 Zonenpläne sowie Reglemente werden in der Regel alle 10 Jahre gesamthaft überprüft und überarbeitet.
-5. Quartierplanung 2
-Art. 32 3
+5. Quartierplanung2
+Art. 323
 1
 
 Die Bezirke ordnen die Erschliessung und Überbauung von Quartieren im einzelnen in der Regel mit Quartierplänen. Neben Baulinien können durch den Quartierplan festgelegt werden:
@@ -801,7 +802,7 @@ vom 26. April 1998 (StrG, Inkrafttreten: 1. Januar 1999).
 
 Quartierplan
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -847,7 +848,7 @@ jeweilige Eigentümer bei einer späteren Übernahme des Grundstückes durch die
 Bezirke oder Kanton sind berechtigt, die Entfernung von Bauten zu verlangen, die
 über die Baulinie hinausragen. Für die Entfernung ist eine Frist von mindestens zwei
 Jahren anzusetzen.
-Art. 35 1
+Art. 351
 Wirkung und
 Zuständigkeit
 
@@ -868,14 +869,14 @@ Der Grosse Rat erlässt auf dem Verordnungswege für die Erstellung von Quartier
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003 und 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 15
 
 700.000
 
 III. Durchführung und Förderung
 1. Erschliessung
-Art. 36 1
+Art. 361
 1
 
 Die Bezirke bzw. die gemäss Spezialgesetzgebung zuständigen Erschliessungsträger sind verpflichtet, die Bauzonen zeitgerecht mit den erforderlichen Erschliessungsanlagen und öffentlichen Einrichtungen auszustatten. Die Erschliessung der
@@ -900,8 +901,8 @@ Die Bezirke leisten an den Bau von Erschliessungsstrassen nur dann Beiträge,
 wenn mit den Eigentümern der zu erschliessenden Grundstücke eine vertragliche
 Vereinbarung über die Höhe der Baulandpreise erzielt werden kann oder wenn damit die Ansiedlung oder Erweiterung von Gewerbe- und Industriebetrieben gefördert
 werden kann.
-Art. 37 2
-Art. 38 3
+Art. 372
+Art. 383
 1
 
 Erschliesst der Bezirk Bauzonen nicht zeitgerecht, so haben die Grundeigentümer
@@ -926,7 +927,7 @@ durch LdsgB vom 25. April 2004.
 Erschliessung
 durch Private
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -961,7 +962,7 @@ Zur Sicherstellung der Beiträge besteht ein allen eingetragenen Belastungen vor
 
 Die Ausführungsvorschriften werden durch den Grossen Rat auf dem Verordnungsweg erlassen.
 2. Landumlegung und Grenzbereinigung
-Art. 40 1
+Art. 401
 Landumlegung
 
 1
@@ -981,12 +982,12 @@ Die Ausführungsvorschriften werden durch den Grossen Rat auf dem Verordnungsweg
 
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 17
 
 700.000
 
-Art. 41 1
+Art. 411
 1
 
 Verhindert der Verlauf einer Grundstücksgrenze die zweckmässige Benützung oder
@@ -1003,9 +1004,9 @@ Sobald ein rechtskräftiger Entscheid vorliegt, tritt die Rechtsänderung von Ge
 4
 
 Die Ausführungsvorschriften werden durch den Grossen Rat auf dem Verordnungsweg erlassen.
-Art. 42 2
+Art. 422
 3. Planungszone
-Art. 43 3
+Art. 433
 1
 
 Werden neue Zonenpläne, Reglemente oder Quartierpläne vorbereitet oder müssen bestehende angepasst werden, so kann der Bezirksrat für genau bezeichnete
@@ -1025,7 +1026,7 @@ Planungszonen dürfen für längstens 5 Jahre bestimmt werden. In begründeten E
 Planungszonen sind unter Eröffnung einer Beschwerdefrist von 30 Tagen öffentlich
 bekannt zu machen. Planungszonen sind vom Zeitpunkt der öffentlichen Bekanntmachung an rechtswirksam.
 4. Eigentumsbeschränkungen
-Art. 44 4
+Art. 444
 1
 
 Die sich aus diesem Gesetz oder den darauf beruhenden Ausführungserlassen
@@ -1043,7 +1044,7 @@ durch LdsgB vom 27. April 2003.
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -1067,7 +1068,7 @@ hat.
 
 Entschädigungsansprüche aus materieller Enteignung verjähren nach Ablauf von
 fünf Jahren seit Inkrafttreten der Eigentumsbeschränkung. Der Entschädigungspflichtige kann geleistete Entschädigungszahlungen im Grundbuch anmerken lassen.
-Art. 45 1
+Art. 451
 Enteignung
 
 1
@@ -1093,7 +1094,7 @@ Volle Entschädigung ist insbesondere zu leisten, wenn der Bezirk oder der Kanto
 die Entfernung von Bauten, die über die Baulinie hinausragen, gemäss Art. 34
 Abs. 3 dieses Gesetzes verlangt. Die Entschädigung ist nach den Vorschriften des
 kantonalen Enteignungsgesetzes festzusetzen.
-Art. 46 2
+Art. 462
 Heimschlagsrecht
 
 1
@@ -1103,7 +1104,7 @@ mit einem zeitlich nicht beschränkten Bauverbot belastet, so kann der Grundeige
 1 Abgeändert (Abs. 2, 3 und 4) durch LdsgB vom 25. April 2004.
 2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 19
 
 700.000
@@ -1119,7 +1120,7 @@ gewesen wäre.
 Über die Zulässigkeit des Begehrens im gegebenen Fall entscheidet der Bezirksrat.
 Kommt über den Erwerbspreis keine Vereinbarung zustande, ist gemäss kantonalem Enteignungsgesetz zu entscheiden. Innert zwei Monaten nach Vorliegen des
 rechtskräftigen Entscheides kann der Grundeigentümer schriftlich auf den Heimschlag verzichten.
-Art. 47 1
+Art. 471
 1
 
 Übersteigt bei Grundstücken in Freihaltezonen oder in Zonen für öffentliche Bauten
@@ -1139,7 +1140,7 @@ verzichten.
 
 Erfolgt die Eigentumsabtretung, ist der Bezirk verpflichtet, das erworbene Grundstück dauernd dem Zonenzweck entsprechend zu nutzen.
 5. Finanzierung
-Art. 48 2
+Art. 482
 1
 
 Der Kanton trägt die Kosten der kantonalen Richtplanung und der kantonalen Sondernutzungspläne.
@@ -1164,7 +1165,7 @@ Kostentragung beigezogen.
 Kostentragung
 und Beiträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -1172,7 +1173,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 IV. Baurechtliche Bestimmungen
 1. Kantonale Bauvorschriften
-Art. 49 1
+Art. 491
 Baureife
 
 1
@@ -1222,12 +1223,12 @@ weniger einschneidende Massnahmen nicht genügen.
 1 Abgeändert (Abs. 4) durch LdsgB vom 30. April 1995 (vgl. Fussnote zu Art. 2) und vom 27. April
 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 21
 
 700.000
 
-Art. 51 1
+Art. 511
 1
 
 Bauten sind in Höhe, Baumassenverteilung und Farbgebung sowie bezüglich Umgebungsgestaltung in ihre bauliche und landschaftliche Umgebung einzugliedern
@@ -1262,7 +1263,7 @@ Duldung
 öffentlicher
 Einrichtungen
 
-Art. 53 2
+Art. 532
 Bauten haben sowohl während ihrer Erstellung als auch während ihres Bestehens
 dauernd eine den Regeln der Baukunst genügende Festigkeit und Sicherheit aufzuweisen. Im weiteren haben sie den gewerbepolizeilichen Anforderungen und den
 Erfordernissen der Unfallverhütung jederzeit zu genügen. Für Schäden, die aus
@@ -1282,7 +1283,7 @@ gemäss GrRB vom 30. November 1999). Ergänzt durch LdsgB vom 27. April 2003.
 
 Hygiene
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -1296,7 +1297,7 @@ und Arbeitsstätten die gesundheitspolizeilichen Anforderungen zu erfüllen.
 
 Im Rahmen von Quartierplänen können besondere Massnahmen zur Verbesserung
 der Umwelthygiene verfügt werden, insbesondere Lärmschutzmassnahmen.
-Art. 55 1
+Art. 551
 Art. 56
 Kinderspielplätze
 
@@ -1316,7 +1317,7 @@ Wohnstrassen.
 
 Die Bezirke sichern in den einzelnen Wohngebieten durch das Ausscheiden hinreichend grosser Zonen für öffentliche Bauten und Anlagen den voraussichtlich für
 öffentliche Spielplätze nötigen Boden.
-Art. 57 2
+Art. 572
 Rücksicht auf
 Behinderte und
 Betagte
@@ -1328,7 +1329,7 @@ Bauten mit erheblichem Publikumsverkehr und Verkehrsanlagen sind soweit zumutbar
 
 Neubauten von Mehrfamilienhäusern mit vier und mehr Wohnungen sind gemäss
 den Grundsätzen des anpassbaren Wohnungsbaus zu erstellen.
-Art. 58 3
+Art. 583
 Abstellplätze für
 Motorfahrzeuge
 
@@ -1346,7 +1347,7 @@ Abstellflächen erzielten Einsparung.
 2 Neue Fassung durch LdsgB vom 27. April 2003.
 3 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 23
 
 700.000
@@ -1355,7 +1356,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 Eigentümer bestehender Bauten können zur Errichtung einer hinreichenden Zahl
 von Abstellplätzen verpflichtet werden, wenn sich aus der Benützung der Baute unzumutbare Verkehrsverhältnisse ergeben.
-Art. 59 1
+Art. 591
 Bauten mit mehr als vier Vollgeschossen setzen einen rechtskräftigen Quartierplan
 voraus.
 
@@ -1398,7 +1399,7 @@ jedoch nicht weniger als 10 m.
 
 Neupflanzungen von Wald haben gegenüber bestehenden Bauten einen Abstand
 von mindestens 20 m einzuhalten.
-Art. 62 2
+Art. 622
 1
 
 Von öffentlichen Gewässern ist in der Regel ein Abstand von 5 m einzuhalten. Der
@@ -1411,7 +1412,7 @@ LdsgB vom 27. April 2003.
 
 Gewässerabstand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -1421,13 +1422,13 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 Zu Ufergehölzen ist gemessen ab Stockgrenze ein Abstand von 5 m einzuhalten.
 Bei grösseren, der Waldgesetzgebung unterstellten Ufergehölzen ist der Waldabstand einzuhalten.
-Art. 62a 1
+Art. 62a1
 Vorhaben an
 belasteten
 Standorten
 
 Die Errichtung oder Änderung von Bauten und Anlagen an Standorten, die im Kataster der belasteten Standorte erfasst sind, bedarf einer Bewilligung durch das Departement.
-Art. 63 2
+Art. 632
 
 Bauten ausserhalb Bauzone
 (Art. 24 RPG)
@@ -1469,7 +1470,7 @@ b) keine öffentlichen Interessen entgegenstehen.
 und eingefügt (Abs. 4) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1, 2 und 5) durch LdsgB
 vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 25
 
 700.000
@@ -1509,7 +1510,7 @@ c) die Errichtung, Erweiterung oder Veränderung von Campingplätzen, Verkaufsst
 Bauliche Veränderungen im Innern ohne baupolizeilich erhebliche Auswirkungen
 sind nicht bewilligungspflichtig, sofern damit keine Nutzungsänderung verbunden
 ist.
-Art. 66 1
+Art. 661
 1
 
 Die Baubewilligung kann mit Auflagen und Bedingungen verbunden werden. Unter
@@ -1533,7 +1534,7 @@ genehmigt am 20. November 1995. Ergänzt (Abs. 1 lit. d) durch LdsgB vom 27. Apr
 
 Baubewilligungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -1543,7 +1544,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
 Die Auflagen gemäss lit. a, b und c hat die Baubewilligungsbehörde im Grundbuch
 anmerken zu lassen.
-Art. 67 1
+Art. 671
 Baugesuch
 
 1
@@ -1556,7 +1557,7 @@ Der Bezirksrat prüft die Gesuche auf Vollständigkeit der Gesuchsunterlagen. Un
 
 Gleichzeitig mit der Einreichung des Baugesuches ist das Ausmass der projektierten Baute durch ein Baugespann im Gelände abzustecken; die Visiere dürfen vor
 der rechtskräftigen Erledigung allfälliger Einsprachen und Beschwerden nur mit Zustimmung der Bezirksbehörde entfernt werden.
-Art. 68 2
+Art. 682
 Öffentliche Auflage
 
 1
@@ -1573,40 +1574,44 @@ eine schriftliche Anzeige erfolgen.
 
 Bei geringfügigen Bauvorhaben, die keine nachbarlichen oder öffentlichen Interessen berühren, kann von der öffentlichen Auflage und von der Absteckung durch ein
 Baugespann abgesehen werden.
-Art. 68a 3
+Art. 68a3
 Koordinationsverfahren
 
 Die Verfahrensleitung im Sinne von Art. 25 f. RPG obliegt dem Departement.
-Art. 68b 4
+Art. 68b4
 
 Behandlungsfristen
 
 Der Grosse Rat legt in der Verordnung Fristen fest für das Genehmigungsverfahren
 bei Zonen- und Quartierplänen sowie für die zur Errichtung und Änderung von Bauten und Anlagen erforderlichen Verfahren und regelt deren Wirkung.
-Art. 69 5
 
-Baueinsprache
-und Rekurs
-
-1
-
-Privatrechtliche Baueinsprachen müssen innert der zehntägigen Auflagefrist schriftlich beim Bezirksrat erhoben werden.
 1 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 2 Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2003.
 3 Eingefügt durch LdsgB vom 27. April 2003. Abgeändert durch LdsgB vom 25. April 2004.
 4 Eingefügt durch LdsgB vom 27. April 2003.
-5 Abgeändert (Abs. 2) durch LdsgB vom 30. April 1995 (Inkrafttreten: 19. Juni 1995) und vom 27. April
-2003 (Abs. 1). Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 27
 
 700.000
 
+Art. 691
+1
+
+Privatrechtliche Baueinsprachen müssen innert der zehntägigen Auflagefrist schriftlich beim Bezirksrat erhoben werden.
+
+Baueinsprache
+und Rekurs
+
 2
 
-Zur Ergreifung eines öffentlich-rechtlichen Rechtsmittels ist, in Ergänzung zu
-Art. 37 VerwVG jede im Kanton wohnhafte natürliche Person berechtigt.
+In Ergänzung zu Art. 37 VerwVG ist jede im Kanton wohnhafte natürliche Person
+zur öffentlich-rechtlichen Baueinsprache und zur Ergreifung von daran unmittelbar
+anschliessenden Rechtsmitteln berechtigt.
+3
+
+Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen
+kann der Bezirk Verfahrenskosten bis Fr. 3'000.-- erheben.
 Art. 70
 1
 
@@ -1621,7 +1626,7 @@ Einsprachen
 
 Bei allen übrigen Einsprachen zivilrechtlicher Natur setzt der Bezirksrat dem Baugesuchsteller eine Frist von 20 Tagen, innert welcher er den Einsprecher aufzufordern hat, innert 20 Tagen Klage beim Gericht zu erheben. Unterbleibt die Klageaufforderung, gilt das Baugesuch als zurückgezogen. Erhebt der Einsprecher
 rechtzeitig Klage, bleibt das Baugesuchsverfahren bis zum rechtskräftigen Entscheid der Zivilklage sistiert.
-Art. 71 1
+Art. 712
 1
 
 Die zuständige Baubewilligungsbehörde prüft unter Berücksichtigung der Einsprachen, ob das Baugesuch mit dem öffentlichen Recht und den genehmigten, grundeigentümerverbindlichen Planungen übereinstimmt.
@@ -1644,23 +1649,24 @@ diese rechtskräftig geworden sind.
 2
 
 Wenn mit dem Bau unberechtigterweise begonnen wird oder wenn die Ausführung
-der Baute den gesetzlichen Vorschriften oder den genehmigten Plänen nicht entspricht, verfügt die Bezirksbehörde von sich aus oder auf Ansuchen interessierter
-Dritter die Baueinstellung. Mit der Verfügung ist die Ungehorsamsstrafe gemäss
-Art. 292 StGB anzudrohen.
-
-1 Aufgehoben (Abs. 4) durch VerwVG vom 30. April 2000. Abgeändert (Abs. 2) durch LdsgB vom
+der Baute den gesetzlichen Vorschriften oder den genehmigten Plänen nicht ent1 Abgeändert (Abs. 2) durch LdsgB vom 30. April 1995 (Inkrafttreten: 19. Juni 1995) und vom 27. April
+2003 (Abs. 1). Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2) und angefügt (Abs. 3) durch LdsgB vom 26. April 2009.
+2 Aufgehoben (Abs. 4) durch VerwVG vom 30. April 2000. Abgeändert (Abs. 2) durch LdsgB vom
 27. April 2003.
 
 Beginn und Einstellung der
 Bauarbeiten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
 28
 
-Art. 73 1
+spricht, verfügt die Bezirksbehörde von sich aus oder auf Ansuchen interessierter
+Dritter die Baueinstellung. Mit der Verfügung ist die Ungehorsamsstrafe gemäss
+Art. 292 StGB anzudrohen.
+Art. 731
 Geltungsdauer
 der Baubewilligung und Beendigung begonnener Bauarbeiten
 
@@ -1680,7 +1686,7 @@ Werden bewilligte Bauten einschliesslich Umgebungsarbeiten nicht fertiggestellt,
 kann die Bezirksbehörde deren Beendigung innert nützlicher Frist verlangen.
 Kommt der Gesuchsteller dieser Aufforderung nicht nach, so hat die Bezirksbehörde
 auf Kosten der Bauherrschaft entweder den Abbruch zu verfügen oder den Bau fertigstellen zu lassen. Art. 74 Abs. 4 und 5 dieses Gesetzes sind sinngemäss anwendbar. Zur Sicherstellung dieser Kosten besteht ein allen eingetragenen Belastungen vorgehendes Grundpfandrecht.
-Art. 74 2
+Art. 742
 Vorschriftswidrige Bauten und
 Anlagen
 
@@ -1704,21 +1710,21 @@ gesetzt werden.
 Bei Bauten, die einer kantonalen Zustimmung bedürfen, kann das Departement die
 in Abs. 1 - 3 dieses Artikels genannten Massnahmen bei der örtlichen Baubewilligungsbehörde verlangen oder nach erfolgloser Mahnung selber verfügen. Bei Reklameeinrichtungen kann das Justiz-, Polizei- und Militärdepartement respektive die
 von ihm beauftragte Amtsstelle verfügen.
-5
-
-Kommt die örtliche Baubehörde ihren baupolizeilichen Pflichten nicht nach, und
-werden dadurch öffentliche Interessen gefährdet, kann an ihrer Stelle die Standeskommission die erforderlichen Massnahmen anordnen. Der Bezirk haftet, unter Vorbehalt des Rückgriffs auf den Pflichtigen, für allfällige Kosten.
 
 1 Abgeändert (Abs. 4) durch LdsgB vom 27. April 2003 und 25. April 2004.
 2 Abgeändert (Abs. 1, 3 und 4) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 2, 4 und 5) durch
 LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 29
 
 700.000
 
-Art. 75 1
+5
+
+Kommt die örtliche Baubehörde ihren baupolizeilichen Pflichten nicht nach, und
+werden dadurch öffentliche Interessen gefährdet, kann an ihrer Stelle die Standeskommission die erforderlichen Massnahmen anordnen. Der Bezirk haftet, unter Vorbehalt des Rückgriffs auf den Pflichtigen, für allfällige Kosten.
+Art. 751
 1
 
 Zur Abklärung wichtiger Baufragen kann bei der Baubewilligungsbehörde ein Bauermittlungsgesuch eingereicht werden. Diesem sind alle zur Abklärung der gestellten Fragen notwendigen Unterlagen beizulegen. Sind vom Bauermittlungsgesuch
@@ -1741,18 +1747,30 @@ den dort gegebenen Rechtsmitteln Gebrauch machen.
 Die zuständige Baubewilligungsbehörde kann vom Vorbescheid abweichen, wenn
 während des Baubewilligungsverfahrens vorher nicht oder ungenügend bekannte
 Tatsachen oder Erwägungen auftreten. Betroffene Dritte können unbekümmert eines Vorbescheides Einsprache erheben.
-Art. 76 2
+Art. 762
 Für die Behandlung der Baugesuche werden Gebühren von 1 %o der geschätzten
 Baukosten, mindestens Fr. 50.— und höchstens Fr. 5'000.— erhoben. Die Kosten
 für das Anzeigeverfahren, für die Baukontrolle und weitere, allfällig erforderliche
 Kontrollen sowie für allfällige Gutachten hat der Baugesuchsteller zu tragen, wobei
 Kostenvorschüsse verlangt werden können.
 
+1 Ergänzt (Abs. 1) und abgeändert (Abs. 3 erster Satz) durch LdsgB vom 27. April 2003. Abgeändert
+(Abs. 1) durch LdsgB vom 25. April 2004.
+2 Neue Fassung durch LdsgB vom 27. April 2003.
+
 Gebühren
 
+Gesetzessammlung Appenzell I. Rh. – April 2009
+
+700.000
+
+30
+
 V. Rechtsmittel und Strafbestimmungen
-Art. 77 und Art. 78 3
-Art. 79 4
+Art. 77 und Art. 781
+Art. 792
+Zuwiderhandlungen
+
 1
 
 Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes und dessen Ausführungserlasse und gestützt darauf erlassenen Verfügungen werden mit Busse bis zu
@@ -1760,50 +1778,38 @@ Fr. 50’000.— nach StPO bestraft.
 2
 
 Leichte Fälle werden von den Bezirksbehörden mit Bussen bis Fr. 3’000.– geahndet.
-1 Ergänzt (Abs. 1) und abgeändert (Abs. 3 erster Satz) durch LdsgB vom 27. April 2003. Abgeändert
-(Abs. 1) durch LdsgB vom 25. April 2004.
-2 Neue Fassung durch LdsgB vom 27. April 2003.
-3 Abgeändert (Art. 77 Abs. 1; vgl. Fussnote zu Art. 2) durch LdsgB vom 30. April 1995. Aufgehoben
-(Art. 77 Abs. 2) durch VerwGG vom 25. April 1999. Aufgehoben (Art. 77) durch VerwVG vom 30. April 2000. Aufgehoben (Art. 78) durch LdsgB vom 25. April 2004.
-4 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom
-24. April 2005 (Inkrafttreten: 1. Januar 2007).
-
-Zuwiderhandlungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-700.000
-
-30
-
 3
 
 Strafbar sind die Bauherrschaft, der Bauleiter, die Unternehmer sowie deren Beauftragte.
 VI. Übergangs- und Schlussbestimmungen
-Art. 80 1
+Art. 803
 Übergangsbestimmung
 
 Zonenpläne, Quartierpläne (inkl. Bau- und Strassenlinienpläne), Landumlegungen
 und Grenzbereinigungen, die vor Inkrafttreten dieses Gesetzes genehmigt worden
 sind, bleiben bis zu ihrer Anpassung in Kraft.
-Art. 81 - Art. 83 2
-Art. 84 3
+Art. 81 - Art. 834
+Art. 845
 
 Inkrafttreten
 
 Der Grosse Rat bestimmt, unter Vorbehalt der Genehmigung der Art. 34 Abs. 2, Art.
 40 Abs. 3, Art. 41 Abs. 3, Art. 42 Abs. 4, Art. 44 Abs. 4, Art. 64 Abs. 3 und Art. 66
 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.
-Datum des Inkrafttretens: 17. März 1986 4
+Datum des Inkrafttretens: 17. März 19866
 Vom Bundesrat genehmigt am 19. Juni 1985.
 
-1 Letzter Satz aufgehoben durch LdsgB vom 27. April 2003. Ganzer Artikel neu gefasst durch LdsgB
+1 Abgeändert (Art. 77 Abs. 1; vgl. Fussnote zu Art. 2) durch LdsgB vom 30. April 1995. Aufgehoben
+(Art. 77 Abs. 2) durch VerwGG vom 25. April 1999. Aufgehoben (Art. 77) durch VerwVG vom 30. April 2000. Aufgehoben (Art. 78) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 1) durch LdsgB vom
+24. April 2005 (Inkrafttreten: 1. Januar 2007).
+3 Letzter Satz aufgehoben durch LdsgB vom 27. April 2003. Ganzer Artikel neu gefasst durch LdsgB
 vom 25. April 2004.
-2 Aufgehoben (Art. 81) durch LdsgB vom 27. April 2003. Aufgehoben (Art. 82 und Art. 83) durch LdsgB
+4 Aufgehoben (Art. 81) durch LdsgB vom 27. April 2003. Aufgehoben (Art. 82 und Art. 83) durch LdsgB
 vom 25. April 2004.
-4 Inkraftsetzung durch GrRB vom 17. März 1986.
+6 Inkraftsetzung durch GrRB vom 17. März 1986.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 31
 
 700.000
@@ -1934,7 +1940,7 @@ Landwirtschaft mit besonderer Nutzung
 10
 10
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 
 700.000
 
@@ -2086,7 +2092,7 @@ Duldung öffentlicher Einrichtungen
 21
 21
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 33
 
 Art. 53
