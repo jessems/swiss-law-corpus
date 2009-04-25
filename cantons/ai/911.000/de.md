@@ -3,24 +3,24 @@ jurisdiction: "AI"
 number: "911.000"
 title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1749/de"
+version: "2009-04-26"
+source: "https://www.lexfind.ch/tolv/1753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/680"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 1
 
 911.000
 
 Einführungsgesetz
 zum Bundesgesetz über das bäuerliche Bodenrecht
-vom 24. April 1994 1
+vom 24. April 19941
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 90 des Bundesgesetzes über das bäuerliche Bodenrecht vom
-4. Oktober 1991 (BGBB) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+4. Oktober 1991 (BGBB) sowie Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 
 l. Zuständigkeiten
@@ -31,7 +31,7 @@ BGBB) entscheiden im Streitfalle die für die zivilrechtlichen Streitigkeiten zu
 
 Richterliche Behörden
 
-Art. 2 3
+Art. 23
 1
 
 Das Land- und Forstwirtschaftsdepartement (nachfolgend Departement genannt)
@@ -52,20 +52,20 @@ im Sinne von Art. 86 Abs. 1 BGBB sowie über die Erteilung von Bewilligungen fü
 Darlehen, die durch ein die Belastungsgrenze übersteigendes Pfandrecht gesichert
 sind, entscheidet ebenfalls das Departement.
 
-1 Mit Revisionen vom 30. April 2000, 27. April 2003, 24. April 2005 und 30. April 2006.
+1 Mit Revisionen vom 30. April 2000, 27. April 2003, 24. April 2005, 30. April 2006 und 26. April 2009.
 2 Ingress abgeändert durch LdsgB vom 24. April 2005.
 3 Abgeändert durch LdsgB vom 24. April 2005.
 
 Land- und
 Forstwirtschaftsdepartement
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. –April 2009
 
 911.000
 
 2
 
-Art. 3 1
+Art. 31
 Bodenrechtskommission
 
 1
@@ -73,23 +73,23 @@ Bodenrechtskommission
 Die Bodenrechtskommission entscheidet über Ausnahmen vom Realteilungs- und
 Zerstückelungsverbot gemäss Art. 60 Abs. 1 lit. e, f und g BGBB sowie gemäss
 Art. 60 Abs. 2 lit. a BGBB.
-In allen übrigen Fällen nach Art. 60 BGBB entscheidet der Präsident * der Bodenrechtskommission.
+In allen übrigen Fällen nach Art. 60 BGBB entscheidet der Präsident* der Bodenrechtskommission.
 
 2
 
-Art. 4 2
+Art. 42
 Grundstückschatzungskommission
 
 Die Schätzung des Ertragswertes oder deren Genehmigung im Sinne von Art. 87
 BGBB erfolgt durch die Grundstückschatzungskommission für landwirtschaftliche
 Grundstücke.
-Art. 5 3
+Art. 53
 
 Justiz-, Polizeiund Militärdepartement
 
 Aufsichtsbehörde im Sinne von Art. 83 Abs. 3 BGBB ist das Justiz-, Polizei- und
 Militärdepartement.
-Art. 6 4
+Art. 64
 
 Schatzungsamt
 
@@ -97,14 +97,14 @@ Das Schatzungsamt hat zuhanden der zuständigen Behörden bzw. Amtsstellen,
 insbesondere zuhanden des Landwirtschaftsdepartementes eine Statistik über die
 Verkaufspreise der landwirtschaftlichen Gewerbe bzw. Grundstücke (Art. 62 ff.
 BGBB) zu führen.
-Art. 7 5
+Art. 75
 
 Präsident des
 Bezirksgerichtes
 
 Für den Entscheid anstelle der fehlenden oder verweigerten Zustimmung des Ehegatten oder des eingetragenen Partners zur Veräusserung eines landwirtschaftlichen Gewerbes (Art. 40 Abs. 2 BGBB) ist der Präsident des Bezirksgerichtes der
 gelegenen Sache zuständig.
-Art. 8 6
+Art. 86
 
 Abteilung des
 Kantonsgerichtes
@@ -119,15 +119,15 @@ Beschwerdeinstanz ist das Kantonsgericht, Abteilung Verwaltungsgericht.
 5 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 6 Abgeändert durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – April 2009
 3
 
 911.000
 
 II. Ergänzendes kantonales Recht
-Art. 9 1
-Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen landwirtschaftliche Ganzjahresbetriebe mit einer Gesamtheit von Grundstücken, Bauten
-und Anlagen, für deren ortsübliche Bewirtschaftung mindestens 0.5 Standardarbeitskräfte nötig sind. Für die Berechnung der Betriebsgrösse nach Standardarbeitskräften gelten die Bestimmungen des Bundes.
+Art. 91
+Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen landwirtschaftliche Ganzjahresbetriebe mit einer Gesamtheit von Grundstück, Bauten
+und Anlagen, für deren ortsübliche Bewirtschaftung mindestens 0.75 Standardarbeitskräfte nötig sind. Für die Berechnung der Betriebsgrösse nach Standardarbeitskräften gelten die Bestimmungen des Bundes.
 
 Landwirtschaftliche Betriebe
 
@@ -138,7 +138,7 @@ Prüfung bzw. Erteilung entsprechender Bewilligungen werden Gebühren von minima
 Gebühren
 
 III. Rechtsmittel
-Art. 11 2
+Art. 112
 Gegen Entscheide des Präsidenten des Bezirksgerichtes im Sinne von Art. 7 dieses
 Gesetzes kann innert 20 Tagen schriftlich und begründet beim Präsidenten des
 Kantonsgerichtes Beschwerde erhoben werden.
@@ -146,15 +146,13 @@ Kantonsgerichtes Beschwerde erhoben werden.
 Rechtsmittel
 
 IV. Schlussbestimmung
-Art. 12 3
-Art. 13 4
-1
-
+Art. 123
+Art. 134
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde unter dem Vorbehalt
 der Genehmigung durch den Bund in Kraft.
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 6. Mai 1994.
 
-1 Neue Fassung durch LdsgB vom 24. April 2005.
+1 Neue Fassung durch LdsgB vom 24. April 2005. Abgeändert durch LdsgB vom 26. April 2009.
 2 Aufgehoben (Abs. 1) durch VerwVG vom 30. April 2000.
 3 Aufgehoben durch LdsgB vom 24. April 2005.
 4 Marginalie und bisheriger Abs. 1 abgeändert, Absatzzahl bei Abs. 1 und bisheriger Abs. 2 aufgehoben durch LdsgB vom 24. April 2005.
