@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2008-05-26"
-source: "https://www.lexfind.ch/tolv/2992/de"
+version: "2009-04-28"
+source: "https://www.lexfind.ch/tolv/2994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Mai 2009
 1
 
 413.011
@@ -17,7 +17,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 Standeskommissionsbeschluss
 betreffend
 Brückenangebote
-vom 26. Mai 2008
+vom 26. Mai 20081
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
@@ -61,16 +61,18 @@ Art. 4
 
 Das Erziehungsdepartement bewilligt eine Beteiligung des Kantons an den Aufwendungen für eigene oder anerkannte Brückenangebote, wenn
 
+1 Mit Revision vom 28. April 2009.
+
 Beteiligung des
 Kantons
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Mai 2009
 
 413.011
 
 2
 
-a) der Jugendliche * das Brückenangebot für den Eintritt in die berufliche Bildung
+a) der Jugendliche1 das Brückenangebot für den Eintritt in die berufliche Bildung
 braucht;
 b) zu erwarten ist, dass das Brückenangebot erfolgreich absolviert werden kann;
 c) der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
@@ -119,9 +121,9 @@ Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern 
 
 In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme der
 Schulkosten bis zum Gesamtbetrag bewilligen.
-*Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Mai 2009
 3
 
 413.011
@@ -166,13 +168,13 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Mai 2009
 
 413.011
 
 4
 
-Anhang
+Anhang1
 
 Liste der anerkannten ausserkantonalen Brückenangebote
 
@@ -217,6 +219,4 @@ a) Vorlehre GBS St. Gallen
 b) Brücke AR
 c) Juniorprogramm Ortega Schule St. Gallen
 
-4.
-
-Hauswirtschaftsjahr gemäss kantonalem Reglement
+1 Abgeändert durch StkB vom 28. April 2009.
