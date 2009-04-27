@@ -4,15 +4,15 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2009-01-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20090106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20090106-it-pdf-a.pdf"
+version: "2009-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20090428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20090428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 6 gennaio 2009)
+del 19 gennaio 2005 (Stato 28 aprile 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -49,23 +49,25 @@ governo liberiano, controllate e formate dall’inizio del mandato della MINUL
 nell’ottobre del 2003;
 c.
 
+1
+2
+
+3
+4
+
+5
+
 la fornitura di materiale militare non letale esclusivamente destinato a scopi
 umanitari o di protezione;
 
-RU 2005 313
-1
 RS 946.231
-2
 S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006),
 S/RES/1689 (2006) e S/RES/1753; consultabili sul seguente sito ONU:
 www.un.org/documents/scres.htm
-3
 Nuovo testo giusta il n. I dell’O del 30 mag. 2007 (RU 2007 2425).
-4
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
 stato tenuto conto in tutto il presente testo.
-5
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
 
 1
@@ -283,7 +285,7 @@ Suite 210 Richardson, Texas
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Nuovo testo giusta il n. I dell'O del DFE del 18 dic. 2008, in vigore dal 6 gen. 2009 (RU 2009 25).
+Nuovo testo giusta il n. I dell'O del DFE del 20 apr. 2009, in vigore dal 28 apr. 2009 (RU 2009 1627).
 
 Cyril
 
@@ -326,13 +328,6 @@ Allegato 113
 
 946.231.16
 
-Randolph
-(Randolf)
-
-Martin
-
-Myrtle
-
 Reginald B.
 (Senior)
 Baba
@@ -340,12 +335,6 @@ Baba
 Joseph Wong
 
 Ali
-
-COOPER
-
-GEORGE
-
-GIBSON
 
 GOODRIDGE
 (GOODRICH)
@@ -358,36 +347,71 @@ KLEILAT
 
 6
 
+11 NOV 1952
+
+Myrtle
+
+GIBSON
+
+Ali Ramadan Kleilat Sari
+
+Ali Ramadan Kleilat
+
+Ali Ramadan Kleilat
+Al-Dilby
+
+Ali Ramadhan Kleilat
+Al-Delbi
+
+KOLEILAT
+DELBI
+
+03 NOV 1952
+
+Martin
+
+GEORGE
+
+10 JULY 1970
+in Beirut
+Year of Birth
+given on
+his passports is
+1963
+
+1959
+
+28 OCT 1950
+
+Randolph
+(Randolf)
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+COOPER
+
+ALIAS
+
 FIRST NAME
 
 LAST NAME
 
 946.231.16
 
-KOLEILAT
-DELBI
-
-ALIAS
-
-10 JULY 1970 in
-Beirut
-
-1959
-
-11 NOV 1952
-
-03 NOV 1952
-
-28 OCT 1950
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-Nationality: Lebanon
-Passport number: 0508734
-National Registry number: 2016,
-Mazraa
+Nationalities: Lebanon, Liberia,
+Netherlands
+Passport numbers:
+0508734
+1432126
+Lebanese Passport No:
+Regular-RL0160888
+Liberian Passport No:
+Diplomatic-D00290903
+Netherlands
+Passport number:
+Z01037744
 
 Nationality: The Gambia
 
@@ -403,9 +427,7 @@ Executive of the Oriental
 Timber Company.
 Businessman, involved in
 arms delivery to Charles
-Taylor in 2003. Still, in
-relation with former Liberian
-President Charles Taylor.
+Taylor in 2003.
 
 Former Managing Director of
 Robertsfield International
@@ -435,9 +457,6 @@ LAST NAME
 
 Provvedimenti nei confronti della Liberia
 
-OSOLS, Igor
-(DOB: 14 DEC 1947)
-
 BRESLAN, Wulf
 (DOB: 10 JUL NK)
 
@@ -463,6 +482,15 @@ ALIAS
 
 (10 JUL NK)
 
+(18 OCT 1946)
+
+14 DEC 1947 in
+Odessa, USSR
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
 Israeli Passports:
 6019832
 valid 06/11/94-05/11/99
@@ -481,23 +509,19 @@ Forged German Passports:
 
 Bolivian Passport: 65118
 
-Owner of Exotic Tropical
-Timber Enterprises.
-
+National Registry number:
+2016, Mazraa
+Venezuelan Passport No:
+Regular-B0744958
 Nationality: Israel
-
-14 DEC 1947 in
-Odessa, USSR
-(18 OCT 1946)
-
-DESIGNATION/JUSTIFICATION
 
 PASSPORT/IDENTIFYING
 INFORMATION
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+Owner of Exotic Tropical
+Timber Enterprises.
+
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
@@ -533,12 +557,18 @@ Ameri AL JAWAD
 
 Samir NASR
 
+OSOLS, Igor
+(DOB: 14 DEC 1947)
 NAIDO, Valerii
 
 ALIAS
 
-Liberian Diplomatic Passport:
-000275
+Nationality: Lebanon
+
+22 SEP 1961
+{POB: Abengourou, Côte
+d’Ivoire}
+{(18 OCT 1963)}
 
 Togolese Diplomatic Passport:
 004296/00409/00 valid
@@ -548,12 +578,27 @@ Ordinary Lebanese Passport:
 1622263
 valid 24/04/01-23/04/06
 
-Nationality: Lebanon
+D-001829-00
+D-002081-00
 
-22 SEP 1961
-{POB: Abengourou, Côte
-d’Ivoire}
-{(18 OCT 1963)}
+AC251295, KC024178
+(Ukrainian)
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+09 AUG 1966
+
+10 August 1957
+Citizenship:
+Ukrainian
+c/o CET Aviation, P.O. Box
+932-20C, Ajman,
+UAE
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 A former pilot for Viktor Bout
 and one of the directors of Air
@@ -583,29 +628,7 @@ previously held the same post
 under former President
 Taylor.
 
-AC251295, KC024178
-(Ukrainian)
-
-D-001829-00
-D-002081-00
-
 DESIGNATION/JUSTIFICATION
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-09 AUG 1966
-
-10 August 1957
-Citizenship:
-Ukrainian
-c/o CET Aviation, P.O. Box
-932-20C, Ajman,
-UAE
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
 
 Commercio con l’estero
 
@@ -613,13 +636,9 @@ Emmanuel (II)
 
 Edwin M., Jr.
 
-Agnes Reeves
-
 SHAW
 
 SNOWE
-
-TAYLOR
 
 9
 
@@ -629,11 +648,7 @@ LAST NAME
 
 Provvedimenti nei confronti della Liberia
 
-REEVES-TAYLOR
-
 ALIAS
-
-27 SEP 1965
 
 26 JUL 1946
 (26 JUL 1956)
@@ -643,15 +658,17 @@ BIRTH/PLACE OF
 BIRTH
 
 Nationality: Liberia
-
-Nationality: Liberia
 OR/0056672-01
 D/005072
+ECOWAS-DPL Passport No:
+D-00172 (07/08/08-06/07/10)
 
-Ivorian Passport: no details
-available
+Ivorian Passport:
+no details available
 Liberian Diplomatic Passport:
 D/001217
+Liberian Passport No:
+Diplomatic – 2781
 
 valid 11/01/98-10/01/00
 2nd Liberian Diplomatic Passport: 002414
@@ -659,6 +676,9 @@ valid 20/06/01-19/06/03
 Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
 POB: Ganta, Nimba County
+
+Liberian Diplomatic Passport:
+000275
 
 PASSPORT/IDENTIFYING
 INFORMATION
@@ -674,10 +694,6 @@ Managing Director of the
 Liberian Petroleum and
 Refining Corporation
 (LPRC).
-Former Liberian Permanent
-Representative to the International Maritime Organization. Former Senior Member
-of the Liberian Government.
-Ex-wife and associate of
 
 DESIGNATION/JUSTIFICATION
 
@@ -697,17 +713,13 @@ TAYLOR
 
 TAYLOR
 
-Benoni
-
-Benjamin D.
-
-UREY
-
-YEATEN
-
 10
 
+TAYLOR
+
 Tupee Enid
+
+Agnes Reeves
 
 TAYLOR
 
@@ -731,23 +743,9 @@ Charles Taylor II
 Jean-Paul Some
 Jean-Paul Sone
 
+REEVES-TAYLOR
+
 ALIAS
-
-28 FEB 1969
-
-Liberian Diplomatic Passport:
-D-00148399
-Commissioner of Maritime
-Affairs Passport:
-D/002356
-Liberian Diplomatic Passport:
-
-Former head of the Special
-
-Ex-Commissioner of
-Maritime Affairs of Liberia.
-He was the direct superior of
-Mr. Ruprah.
 
 Ex-wife of former Liberian
 President Charles Taylor.
@@ -755,10 +753,8 @@ President Charles Taylor.
 D/00536307
 Liberian Diplomatic Passport:
 D/002216
-
 17 DEC 1960
 (17 DEC 1962)
-22 JUN 1957
 
 Senator, Liberian Senate.
 Spouse of former Liberian
@@ -769,6 +765,10 @@ valid 04/6/04-03/6/06
 
 17 JAN 1963
 
+Former Liberian Permanent
+Representative to the International Maritime Organization. Former Senior Member
+of the Liberian Government.
+Ex-wife and associate of
 former Liberian President
 Charles Taylor. Currently
 resident in the United Kingdom.
@@ -783,6 +783,8 @@ Former President of Liberia.
 Currently on trial in The
 Hague.
 
+Nationality: Liberia
+
 PASSPORT/IDENTIFYING
 INFORMATION
 
@@ -791,57 +793,41 @@ INFORMATION
 
 12 FEB 1978
 
+27 SEP 1965
+
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
 Commercio con l’estero
 
-11
+Benoni
 
+Benjamin D.
+
+UREY
+
+YEATEN
 (YEATON)
-
-LAST NAME
-
-FIRST NAME
-
-Provvedimenti nei confronti della Liberia
 
 ALIAS
 
 (29 FEB 1969)
 
+28 FEB 1969
+
+22 JUN 1957
+
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-DESIGNATION/JUSTIFICATION
+11
 
-Security Unit in Liberia.
-Ex-Director, Special Security
-Services.
+ABIDJAN FREIGHT
+AIR CESS
 
-PASSPORT/IDENTIFYING
-INFORMATION
-
-D00123299
-valid 10/02/99-09/02/01
-DOB: 29 FEB 1969
-POB: Tiaplay, Nimba County
-
-946.231.16
-
-Air Bas
-Air Bass
-Airbas Transportation, Inc.
-Aviabas
-
-AIRBAS TRANSPORTATION FZE
-
-12
-
-Air Zori
-Air Zori, Ltd.
+COMPANY NAME
 
 Air Cess Equatorial Guinea
 Air Cess Holdings, Ltd.
@@ -852,26 +838,8 @@ Air Cess, Inc. 360-C
 Air Pas
 Air Pass
 Chess Air Group
-Pietersburg Aviation Services &
-Systems
-Cessavia
 
 ALIAS
-
-AIR ZORY
-
-ABIDJAN FREIGHT
-AIR CESS
-
-COMPANY NAME
-
-54 G.M. Dimitrov Blvd., BG-1125,
-Sofia, Bulgaria
-6 Zenas Kanther Str., 1065 Nicosia,
-Cyprus
-P.O. Box 8299, Sharjah, UAE
-811 S. Central Expressway, Suite 210
-Richardson, Texas 75080, USA
 
 Abidjan, Ivory Coast
 Malabo, Equatorial Guinea
@@ -882,17 +850,19 @@ Entebbe, Uganda
 
 ADDRESS
 
-Imprese e organizzazioni alle quali si applicano le misure di cui all’articolo 2
+Former head of the Special
+Security Unit in Liberia.
+Ex-Director, Special Security
+Services.
+
+Ex-Commissioner of
+Maritime Affairs of Liberia.
+He was the direct superior of
+Mr. Ruprah.
+
+DESIGNATION/JUSTIFICATION
 
 946.231.16
-
-Airbas is a commercial charter
-company which is run by Viktor and
-Sergei Bout. Sergei Bout has power of
-attorney for all transactions. According
-to a UN report, payments for Airbas are
-made to the accounts of Irbis, a Viktor
-Bout company.
 
 Company set up by Sanjivan Ruprah
 Air Cess is the only firm in Viktor
@@ -907,6 +877,97 @@ Bout owned 90 percent of the shares of
 Air Pass. According to NGO reporting,
 Viktor Bout transferred daily
 operational control of Air Cess to his
+
+DESIGNATION/JUSTIFICATION
+
+Liberian Diplomatic Passport:
+D-00148399
+Commissioner of Maritime
+Affairs Passport:
+D/002356
+Liberian Diplomatic Passport:
+D00123299
+valid 10/02/99-09/02/01
+DOB: 29 FEB 1969
+POB: Tiaplay, Nimba County
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Imprese e organizzazioni alle quali si applicano le misure di cui all’articolo 2
+
+FIRST NAME
+
+LAST NAME
+
+Provvedimenti nei confronti della Liberia
+
+Democratic Republic of the Congo
+
+BUKAVU AVIATION TRANSPORT
+
+12
+
+Gibraltar, U.K.
+
+Air Bas
+Air Bass
+Airbas Transportation, Inc.
+Aviabas
+
+AIRBAS TRANSPORTATION FZE
+
+54 G.M. Dimitrov Blvd., BG-1125,
+Sofia, Bulgaria
+6 Zenas Kanther Str., 1065 Nicosia,
+Cyprus
+P.O. Box 8299, Sharjah, UAE
+811 S. Central Expressway, Suite 210
+Richardson, Texas 75080, USA
+
+ADDRESS
+
+ATC, Ltd
+
+Air Zori
+Air Zori, Ltd.
+
+Pietersburg Aviation Services &
+Systems
+Cessavia
+
+ALIAS
+
+AIR ZORY
+
+COMPANY NAME
+
+946.231.16
+
+Airbas is a commercial charter
+company which is run by Viktor and
+Sergei Bout. Sergei Bout has power of
+attorney for all transactions. According
+to a UN report, payments for Airbas are
+made to the accounts of Irbis, a Viktor
+Bout company.
+According to the UN, ATC, Ltd. is a
+Viktor Bout-controlled firm and is a
+major shareholder in one of Viktor
+Bout’s companies, Centrafrican
+Airlines. In addition, when Bout
+registered Centrafrican Airlines in
+1998, the registration itself indicated
+that ATC was one of the principal
+shareholders of Centrafrican and that it
+was controlled by Viktor Bout.
+Bukavu Aviation Transport has been
+identified by the «UN Panel of Experts
+on the Illegal Exploitation of Natural
+Resources and other Forms of Wealth
+of DR Congo» as a DRC firm in which
+Viktor Bout is the principal officer.
+
 brother, Sergei Bout, some time during
 the 1990s. This entity can thus be
 considered to be owned or controlled
@@ -919,20 +980,6 @@ DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
-13
-
-CENTRAFRICAN AIRLINES
-
-BUSINESS AIR SERVICES
-
-BUKAVU AVIATION TRANSPORT
-
-ATC, Ltd
-
-COMPANY NAME
-
-Provvedimenti nei confronti della Liberia
-
 Centrafricain Airlines
 Central African Airways
 Central African Air
@@ -940,26 +987,27 @@ Central African Airlines
 
 ALIAS
 
+13
+
+CHICHAKLI & ASSOCIATES, PLLC Chichakli Hickman-Riggs & Riggs,
+PLLC
+Chichakli Hickmanriggs & Riggs
+
+CET Aviation Enterprise (FZE)
+
+CENTRAL AFRICA
+DEVELOPMENT FUND
+
+CENTRAFRICAN AIRLINES
+
+BUSINESS AIR SERVICES
+
+COMPANY NAME
+
+Provvedimenti nei confronti della Liberia
+
 DESIGNATION/JUSTIFICATION
 
-According to the UN, ATC, Ltd. is a
-Viktor Bout-controlled firm and is a
-major shareholder in one of Viktor
-Bout’s companies, Centrafrican
-Airlines. In addition, when Bout
-registered Centrafrican Airlines in
-1998, the registration itself indicated
-that ATC was one of the principal
-shareholders of Centrafrican and that it
-was controlled by Viktor Bout.
-Democratic Republic of the Congo
-Bukavu Aviation Transport has been
-identified by the «UN Panel of Experts
-on the Illegal Exploitation of Natural
-Resources and other Forms of Wealth
-of DR Congo» as a DRC firm in which
-Viktor Bout is the principal officer.
-Democratic Republic of the Congo
 Business Air Services has been identified by the «UN Panel of Experts on the
 Illegal Exploitation of Natural Resources and other Forms of Wealth of
 DR Congo» as a DRC firm in which
@@ -977,46 +1025,17 @@ purchase of aircraft, as well as leasing
 documents, for the company.
 Kigali, Rwanda
 Ras-al-Khaimah, UAE
-
-Gibraltar, U.K.
-
-ADDRESS
-
-946.231.16
-
-ALIAS
-
-14
-
-DAYTONA POOLS, INC.
-
-CONTINUE PROFESSIONAL
-EDUCATION, INC.
-
-Gulf Motor Sales
-
-CHICHAKLI & ASSOCIATES, PLLC Chichakli Hickman-Riggs & Riggs,
-PLLC
-Chichakli Hickmanriggs & Riggs
-
-CET Aviation Enterprise (FZE)
-
-CENTRAL AFRICA
-DEVELOPMENT FUND
-
-COMPANY NAME
-
-946.231.16
-
-The Central Africa Development Fund
+811 S. Central Expressway, Suite 210, The Central Africa Development Fund
+Richardson, Texas 75080, USA
 is a non-profit entity located at the
 same address in Richardson, Texas as
+P.O. Box 850431, Richardson, Texas
 Richard Chichakli’s accounting firm.
-
-DESIGNATION/JUSTIFICATION
-
+75085, USA
+P.O. Box 932 – C20, Ajman, UAE
 Viktor Bout reorganized his holds in
 the UAE so that two of his older firms –
+Equatorial Guinea
 Centrafrican Airlines and San Air
 General Trading – became part of a
 holding company called CET Aviation
@@ -1031,13 +1050,44 @@ is listed as the managing partner and is
 the only officer on record. It is located
 at the same address in Richardson,
 Texas occupied by other firms owned
+
+Democratic Republic of the Congo
+
+ADDRESS
+
+946.231.16
+
+14
+
+GAMBIA NEW MILLENNIUM AIR
+COMPANY
+
+DHH ENTERPRISES, INC.
+
+Gambia New Millennium Air
+Gambia Millennium Airline
+
+Gulf Motor Sales
+
+CONTINUE PROFESSIONAL
+EDUCATION, INC.
+
+DAYTONA POOLS, INC.
+
+ALIAS
+
+COMPANY NAME
+
+946.231.16
+
 or controlled by Richard Chichakli.
-811 S. Central Expressway, Suite 210, The president of this company is
-Richardson, Texas 75080, USA
+
+DESIGNATION/JUSTIFICATION
+
+The president of this company is
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer. The company is
-located at the same address in
-Richardson, Texas as Richard
+located at the same address in Richardson, Texas as Richard
 Chichakli’s accounting firm.
 225 Syracuse Place, Richardson, Texas Daytona Pools was incorporated by
 75081, USA
@@ -1047,55 +1097,11 @@ the company’s annual fillings
 indicated that Richard Chichakli was
 the President, and Gloria Chichakli was
 Vice-President. The company is
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-P.O. Box 850431, Richardson, Texas
-75085, USA
-P.O. Box 932 – C20, Ajman, UAE
-Equatorial Guinea
-
-ADDRESS
-
-Commercio con l’estero
-
-UL Furmanova 65, Office 317,
-Almaty, Khazakhstan 48004
-
-IRBIS AIR COMPANY
-
-15
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
-IB OF AMERICA HOLDINGS, INC.
-
-State House, Banjul, Gambia
-
-Gambia New Millennium Air
-Gambia Millennium Airline
-
-GAMBIA NEW MILLENNIUM AIR
-COMPANY
-
-ADDRESS
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
-ALIAS
-
-DHH ENTERPRISES, INC.
-
-COMPANY NAME
-
-Provvedimenti nei confronti della Liberia
-
 located at the same address in
 Richardson, Texas as Richard
 Chichakli’s accounting firm.
-Corporate registration documents list
+811 S. Central Expressway, Suite 210, Corporate registration documents list
+Richardson, Texas 75080, USA
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, as CEO, Director,
 and President of this
@@ -1104,10 +1110,57 @@ owns 100 % of the capital stock. The
 company is located at the same
 address in Richardson, Texas as
 Richard Chichakli’s accounting firm.
+State House, Banjul, Gambia
 The Director of this firm is Baba Jobe.
 Its one aircraft, a Russian-made
 passenger jet, was acquired from
 Centrafrican Airlines.
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+ADDRESS
+
+Commercio con l’estero
+
+9 Fredrick J. Curie Street, Sofia,
+Bulgaria 1113
+
+Nordik Limited EOOD
+
+Okapi Air
+
+NORDIC, LTD.
+
+ODESSA AIR
+
+15
+
+Aeroport MD-2026, Chisinau,
+Moldova
+
+MOLDTRANSAVIA SRL
+
+Entebbe, Uganda
+
+UL Furmanova 65, Office 317,
+Almaty, Khazakhstan 48004
+
+IRBIS AIR COMPANY
+
+ADDRESS
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+ALIAS
+
+IB OF AMERICA HOLDINGS, INC.
+
+COMPANY NAME
+
+Provvedimenti nei confronti della Liberia
+
 Richard Chichakli, who is Viktor
 Bout’s Chief Financial Officer, is listed
 as the President of the company. The
@@ -1123,39 +1176,6 @@ that Irbis forms an Eastern European
 office for Viktor Bout.» Press reports
 further indicated that the company is
 owned by Viktor Bout.
-
-DESIGNATION/JUSTIFICATION
-
-946.231.16
-
-16
-
-Okapi Air
-
-ODESSA AIR
-
-Entebbe, Uganda
-
-9 Fredrick J. Curie Street, Sofia,
-Bulgaria 1113
-
-Nordik Limited EOOD
-
-NORDIC, LTD.
-
-ADDRESS
-
-Aeroport MD-2026, Chisinau,
-Moldova
-
-ALIAS
-
-MOLDTRANSAVIA SRL
-
-COMPANY NAME
-
-946.231.16
-
 This company is owned and managed
 by an admitted employee of Viktor
 Bout who is a longtime former agent of
@@ -1174,26 +1194,18 @@ of the company.
 According to UN reporting, Odessa Air
 is a Viktor Bout-owned firm based in
 Uganda. It was formerly known as
-Okapi Air and was non-operational
-when Viktor Bout purchased it. An
-Ugandan judicial commission noted
-that Odessa Air is one of several
-aviation firms that Viktor Bout
-registered in Uganda and the Civil
-Aviation Authority.
 
 DESIGNATION/JUSTIFICATION
 
-Commercio con l’estero
+946.231.16
 
-17
+16
 
 SAN AIR GENERAL TRADING FZE San Air General Trading, LLC
 
 P.O. Box 932-20C, Ajman, UAE
 P.O. Box 2190, Ajman, UAE
 811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
 
 9 Fredrick J. Curie Street, Sofia,
 Bulgaria 1113
@@ -1222,8 +1234,15 @@ ALIAS
 
 COMPANY NAME
 
-Provvedimenti nei confronti della Liberia
+946.231.16
 
+Okapi Air and was non-operational
+when Viktor Bout purchased it. An
+Ugandan judicial commission noted
+that Odessa Air is one of several
+aviation firms that Viktor Bout
+registered in Uganda and the Civil
+Aviation Authority.
 Texas State corporate records show
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, as the sole director of
@@ -1237,8 +1256,7 @@ Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, is listed on corporate
 documents as the sole director and
 president of this company. The company is located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+Richardson, Texas as Richard Chichakli’s accounting firm.
 According to a local corporate
 registry, Sergei Bout is the sole owner
 and CEO of Rockman, Ltd.,
@@ -1250,17 +1268,10 @@ San Air General Trading serves as an
 agent for Centrafrican Airlines, a
 company owned by Viktor Bout. UN
 investigators concluded that
-Centrafrican Airlines and San Air are,
-in fact, parts of the same company. The
-General Manager of San Air is Serguei
-Denissenko. In addition, the UN has
-identified Richard Chichakli as the
-Chief Financial Officer for San Air
-General Trading in the UAE, and
 
 DESIGNATION/JUSTIFICATION
 
-946.231.16
+Commercio con l’estero
 
 811 S. Central Expressway, Suite 210,
 Richardson, Texas 75080, USA
@@ -1268,28 +1279,19 @@ Richardson, Texas 75080, USA
 TRANS AVIATION GLOBAL
 GROUP, INC.
 
-18
+17
 
 P.O. Box 398, Suite 52 and 553
 Monrovia House, 26 Main Street,
 Gibraltar, UK
 
-SOUTHBOUND, LTD.
-
-ADDRESS
-
-P.O. Box 60315, Dubai, UAE
-Sharjah, UAE
-
-ALIAS
-
-SANTA CRUZ IMPERIAL
-AIRLINES
-
-COMPANY NAME
-
-946.231.16
-
+Centrafrican Airlines and San Air are,
+in fact, parts of the same company. The
+General Manager of San Air is Serguei
+Denissenko. In addition, the UN has
+identified Richard Chichakli as the
+Chief Financial Officer for San Air
+General Trading in the UAE, and
 Richard Chichakli has admitted in
 media interviews that he «set (San Air)
 up for Viktor (Bout).» As such, San Air
@@ -1310,42 +1312,40 @@ Southbound, Ltd. is a major shareholder in one of Viktor Bout’s
 companies, Centrafrican Airlines.
 Documents filed when Viktor Bout
 registered Centrafrican Airlines
-indicated that Viktor Bout also controlled Southbound.
+indicated that Viktor Bout also
+controlled Southbound.
 Richard Chichakli is listed as the
 president and director of this company.
 The company is located at the same
-address in Richardson, Texas as
-Richard Chichakli’s accounting firm.
+
+SOUTHBOUND, LTD.
 
 DESIGNATION/JUSTIFICATION
 
-Commercio con l’estero
+Richardson, Texas 75080, USA
 
-19
+946.231.16
 
-P.O. Box 399, 26 Main Street, Gibraltar, UK
+ADDRESS
+
+P.O. Box 60315, Dubai, UAE
+Sharjah, UAE
+
+ALIAS
+
+SANTA CRUZ IMPERIAL
+AIRLINES
+
+COMPANY NAME
+
+Provvedimenti nei confronti della Liberia
+
+18
+
+P.O. Box 399, 26 Main Street,
+Gibraltar, UK
 
 WESTBOUND, LTD.
-
-According to a Belgian arrest warrant
-filed with Interpol in February 2002,
-Viktor Bout had power of attorney over
-Vial’s bank accounts.
-Westbound, Ltd. is owned by Ronald
-De Smet. Ronald De Smet is a Belgian
-pilot who has a long history of acting
-on behalf of Viktor Bout. Westbound is
-a major shareholder in one of Viktor
-Bout’s companies, Centrafrican
-Airlines. When Viktor Bout registered
-Centrafrican Airlines in 1998, the three
-principal shareholders were Westbound, Southbound, and ATC Ltd., all
-of Gibraltar. Accordingly, Westbound
-is indirectly controlled by Viktor Bout.
-
-Transavia Network is one of Viktor
-Bout’s oldest companies (it first
-appeared in Belgium in 1995).
 
 1304 Boorj Building, Bank Street,
 Sharjah, UAE
@@ -1362,10 +1362,6 @@ Transavia Travel Cargo
 
 TRANSAVIA NETWORK
 
-DESIGNATION/JUSTIFICATION
-
-946.231.16
-
 ADDRESS
 
 VIAL COMPANY
@@ -1374,12 +1370,41 @@ ALIAS
 
 COMPANY NAME
 
-Provvedimenti nei confronti della Liberia
+946.231.16
+
+According to a Belgian arrest warrant
+filed with Interpol in February 2002,
+Viktor Bout had power of attorney over
+Vial’s bank accounts.
+Westbound, Ltd. is owned by Ronald
+De Smet. Ronald De Smet is a Belgian
+pilot who has a long history of acting
+on behalf of Viktor Bout. Westbound is
+a major shareholder in one of Viktor
+Bout’s companies, Centrafrican
+Airlines. When Viktor Bout registered
+Centrafrican Airlines in 1998, the three
+principal shareholders were
+Westbound, Southbound, and ATC
+Ltd., all of Gibraltar. Accordingly,
+Westbound is indirectly controlled by
+Viktor Bout.
+
+Transavia Network is one of Viktor
+Bout’s oldest companies (it first
+appeared in Belgium in 1995).
+
+address in Richardson, Texas as
+Richard Chichakli’s accounting firm.
+
+DESIGNATION/JUSTIFICATION
+
+Commercio con l’estero
 
 Viktor
 Anatoljevitch
 
-20
+19
 
 14
 
@@ -1426,7 +1451,7 @@ DESIGNATION/JUSTIFICATION
 Allegato 214
 (art. 6 cpv. 1)
 
-Commercio con l’estero
+946.231.16
 
 21N0532664
 29N0006765
@@ -1436,7 +1461,7 @@ Commercio con l’estero
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Nuovo testo giusta il n. I dell'O del DFE del 18 dic. 2008, in vigore dal 6 gen. 2009 (RU 2009 25).
+Nuovo testo giusta il n. I dell'O del DFE del 20 apr. 2009, in vigore dal 28 apr. 2009 (RU 2009 1627).
 
 Richard Ammar
 
@@ -1471,7 +1496,7 @@ LAST NAME
 
 Elenco delle persone interessate dal divieto di entrata e transito in Svizzera
 
-946.231.16
+Provvedimenti nei confronti della Liberia
 
 Maurice
 Randolph
@@ -1502,7 +1527,7 @@ DRAGAS
 
 DUNBAR
 
-21
+20
 
 «Sumo»
 
@@ -1514,7 +1539,7 @@ FIRST NAME
 
 LAST NAME
 
-Provvedimenti nei confronti della Liberia
+946.231.16
 
 General Peanut
 Butter
@@ -1580,13 +1605,12 @@ Trading.
 
 DESIGNATION/JUSTIFICATION
 
-946.231.16
-
-George
+Commercio con l’estero
 
 Duane
 
 Talal
+
 Kai
 
 Martin
@@ -1596,16 +1620,10 @@ Myrtle
 Reginald B.
 (Senior)
 
-Sampson
-
-Macifierran
-Momo
-
-DWEH
-
 EGLI
 
 ELDINE
+
 FARLEY
 
 GEORGE
@@ -1616,31 +1634,36 @@ GOODRIDGE
 (GOODRICH)
 GWEN
 
-JIBBA
-(JEBBA)
+21
 
-22
+George
+
+DWEH
+
+Sampson
 
 FIRST NAME
 
 LAST NAME
 
-946.231.16
-
-Momoh GIBBA
+Provvedimenti nei confronti della Liberia
 
 White Flower
 B-50
 
-ALIAS
+Talal Fouad Eldine
 
-4 MAY 1972
+Talal Fouad
+Nassereddine
+
+ALIAS
 
 11 NOV 1952
 
 03 NOV 1952
 
-14 APR 1955
+14 April 1955
+15 March 1955
 
 6 MAR 1959
 
@@ -1651,6 +1674,13 @@ BIRTH
 Nationality:
 Liberia
 
+Lebanese Passport No:
+Regular – 1527700
+Liberian Passport No:
+Diplomatic – D000030
+United States of America
+Passport No:
+Regular – 208789315
 Nationality:
 Liberia
 
@@ -1660,18 +1690,8 @@ Liberia
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Former Senior Aide-de-Camp to
-ex-President Taylor.
-
 Former LURD «General».
 
-Suspended Speaker of the
-National Transitional Legislative
-Assembly (NTLA). Founding
-member of LURD.
-Chief Executive Officer of Ducor
-World Airlines.
-Lebanese businessman.
 Representative, Liberian House
 of Representatives. MODEL’s
 former Commanding «General»
@@ -1686,9 +1706,20 @@ Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
+Suspended Speaker of the
+National Transitional Legislative
+Assembly (NTLA). Founding
+member of LURD.
+Chief Executive Officer of Ducor
+World Airlines.
+Lebanese businessman.
+
 DESIGNATION/JUSTIFICATION
 
-Commercio con l’estero
+946.231.16
+
+Macifierran
+Momo
 
 Baba
 
@@ -1699,9 +1730,8 @@ Joseph Wong
 
 Ali
 
-Leonid
-Yukhimovich
-
+JIBBA
+(JEBBA)
 JOBE
 
 JOVAN
@@ -1712,6 +1742,97 @@ KIIA TAI
 KLEILAT
 (QOLEILAT)
 
+22
+
+FIRST NAME
+
+LAST NAME
+
+946.231.16
+
+Ali Ramadan
+Kleilat Sari
+
+Ali Ramadan
+Kleilat
+
+Ali Ramadan
+Kleilat Al-Dilby
+
+Ali Ramadhan
+Kleilat Al-Delbi
+
+KOLEILAT
+DELBI
+
+Momoh GIBBA
+
+ALIAS
+
+10 JULY 1970
+in Beirut
+Year of Birth given
+on his passports is
+1963
+
+6 DEC 1950
+
+1959
+
+4 MAY 1972
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Nationalities: Lebanon,
+Liberia, Netherlands
+Passport numbers:
+0508734
+1432126
+Lebanese Passport No:
+Regular-RL0160888
+Liberian Passport No:
+Diplomatic-D00290903
+Netherlands Passport
+number:
+Z01037744
+National Registry number:
+2016, Mazraa
+Venezuelan Passport No:
+Regular-B0744958
+
+D001993-00
+
+Nationality: The Gambia
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Executive of the Oriental Timber
+Company.
+Businessman, involved in arms
+delivery to Charles Taylor in
+2003.
+
+Former Director of the Gambia
+New Millenium Air company.
+Former member of Parliament of
+the Gambia. In prison in the
+Gambia.
+Employee of the Serbian
+company Aviogenex.
+
+Former Senior Aide-de-Camp to
+ex-President Taylor.
+
+DESIGNATION/JUSTIFICATION
+
+Commercio con l’estero
+
+Leonid
+Yukhimovich
+
 MININ
 
 23
@@ -1721,6 +1842,60 @@ FIRST NAME
 LAST NAME
 
 Provvedimenti nei confronti della Liberia
+
+Bolivian Passport:
+65118
+
+(18 OCT 1946)
+
+Russian Passport:
+KI0861177
+
+BRESLAN, Wulf
+(DOB:10 JUL NK)
+
+Greek Passport: no details
+Israeli Passports:
+6019832
+valid 06/11/94-05/11/99
+9001689
+valid 23/01/97-22/01/02
+90109052
+issued on 26/11/97
+
+(14 DEC 1947)
+
+Forged German Passports:
+5280007248D
+18106739D (MININ)
+
+Owner of Exotic Tropical Timber
+Enterprises.
+
+Nationality: Israel
+
+14 DEC 1947 in
+Odessa, USSR
+
+(10 JUL NK)
+
+DESIGNATION/JUSTIFICATION
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+POPILO-VESKI
+POPILOVESKI
+(POPELA/
+POPELO)
+Vladimir
+Abramovich
+(DOB:18 OCT
+1946)
 
 KERLER, Vladamir
 (Vladimir)
@@ -1734,139 +1909,83 @@ BLYAFSHTEIN,
 BLUVSHTEIN,
 BLYUFSHTEIN
 
-KOLEILAT
-DELBI
-
 ALIAS
-
-Bolivian Passport:
-65118
-
-(18 OCT 1946)
-
-(14 DEC 1947)
-
-Greek Passport: no details
-
-Forged German Passports:
-5280007248D
-18106739D (MININ)
-
-Nationality: Israel
-
-14 DEC 1947 in
-Odessa, USSR
-
-(10 JUL NK)
-
-Nationality: Lebanon
-Passport number: 0508734
-National Registry number:
-2016, Mazraa
-
-D001993-00
-
-Nationality: The Gambia
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-10 JULY 1970
-in Beirut
-
-6 DEC 1950
-
-1959
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-Executive of the Oriental Timber
-Company.
-Businessman, involved in arms
-delivery to Charles Taylor in
-2003. Still, in relation with
-former Liberian President
-Charles Taylor.
-Owner of Exotic Tropical Timber
-Enterprises.
-
-Former Director of the Gambia
-New Millenium Air company.
-Former member of Parliament of
-the Gambia. In prison in the
-Gambia.
-Employee of the Serbian
-company Aviogenex.
-
-DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-10 August 1957
-Citizenship: Ukrainian
+Aziz
 
 Valeriy
 
-24
+Samih
+Victoria
 
-1961
-NAIDO, Valerii
-
-c/o CET Aviation,
-P.O. Box 932-20C,
-Ajman, UAE
-
-AC251295, KC024178
-(Ukrainian)
-
-Russian Passport:
-KI0861177
-
-BRESLAN, Wulf
-(DOB:10 JUL NK)
-OSOLS, Igor
-(DOB: 14 DEC
-1947)
-
-Israeli Passports:
-6019832
-valid 06/11/94-05/11/99
-9001689
-valid 23/01/97-22/01/02
-90109052
-issued on 26/11/97
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-POPILO-VESKI
-POPILOVESKI
-(POPELA/
-POPELO)
-Vladimir
-Abramovich
-(DOB:18 OCT
-1946)
-
-Aziz
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+John T.
 
 NASSOUR
 (NASR)
+
 NAYDO
 
-ALIAS
+OSSAILY
+REFELL
+(REFFEL)
+
+RICHARDSON
+
+24
 
 FIRST NAME
 
 LAST NAME
 
 946.231.16
+
+Samir HUSSEINI
+
+NAIDO, Valerii
+
+OSOLS, Igor
+(DOB: 14 DEC
+1947)
+Aziz Ibrahim
+Nassour
+
+ALIAS
+
+10 DEC 1949
+(01 DEC 1949)
+
+c/o CET Aviation,
+P.O. Box 932-20C,
+Ajman, UAE
+
+10 August 1957
+Citizenship: Ukrainian
+
+30 April 1961
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Liberian Passport
+No: Diplomatic –
+D005717 (11/24/08-11/23/
+10)
+
+Lebanese Passport No:
+Regular-1555432
+Ivorian Passport No:
+Diplomatic-AE35CW09
+AC251295, KC024178
+(Ukrainian)
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Former National Security
+Advisor.
 
 A former pilot for Viktor Bout
 and one of the directors of Air
@@ -1884,22 +2003,12 @@ DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
-Samih
-Victoria
-
-John T.
-
 Simon
 
 Sanjivan
 
 Mohamed
 Ahmad
-
-OSSAILY
-REFELL
-(REFFEL)
-RICHARDSON
 
 ROSENBLUM
 
@@ -1929,8 +2038,6 @@ Samir NASR
 
 Simão
 
-Samir HUSSEINI
-
 ALIAS
 
 22 SEP 1961
@@ -1940,13 +2047,15 @@ Côte d’Ivoire
 
 09 AUG 1966
 
-10 DEC 1949
-(01 DEC 1949)
 21 SEP 1943
 
 DATE OF
 BIRTH/PLACE OF
 BIRTH
+
+2nd Liberian Diplomatic
+Passport: 002414
+valid 20/06/01-19/06/03
 
 Liberian Diplomatic
 Passport: 000275
@@ -1987,9 +2096,6 @@ Charles Taylor. Ambassador
 Plenipotentiary to Chairman G.
 Bryant of Liberia since 2003,
 
-Former National Security
-Advisor.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
@@ -1998,9 +2104,13 @@ Emmanuel (II)
 
 Edwin M., Jr.
 
+Agnes Reeves
+
 SHAW
 
 SNOWE
+
+TAYLOR
 
 26
 
@@ -2010,7 +2120,12 @@ LAST NAME
 
 946.231.16
 
+REEVES-TAYLO
+R
+
 ALIAS
+
+27 SEP 1965
 
 26 JUL 1946
 (26 JUL 1956)
@@ -2022,22 +2137,32 @@ BIRTH
 Nationality: Liberia
 OR/0056672-01
 D/005072
+ECOWAS-DPL Passport
+No:
+D-00172
+(07/08/08-06/07/10)
+Nationality: Liberia
+
+Liberian Passport No:
+Diplomatic – 2781
 
 Liberian Diplomatic
 Passport: D/001217
 
-Ivorian Passport: no details
-available
-
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01-19/06/03
 Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
 POB: Ganta, Nimba County
+Ivorian Passport:
+no details available
 
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Former Liberian Permanent
+Representative to the International Maritime Organization.
+Former Senior Member of the
+Liberian Government. Ex-wife
+and associate of former Liberian
 
 Director of Lonestar airways.
 Associated with Lone Star
@@ -2053,8 +2178,6 @@ DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
-Agnes Reeves
-
 Charles
 «Chuckie»
 (Junior)
@@ -2068,13 +2191,19 @@ TAYLOR
 
 TAYLOR
 
-TAYLOR
+Slobodan
+
+TESIC
+(TEZIC)
+TUAH
+
+27
 
 Tupee Enid
 
 TAYLOR
 
-27
+Joseph
 
 Jewel Howard
 
@@ -2089,6 +2218,9 @@ LAST NAME
 
 Provvedimenti nei confronti della Liberia
 
+Darlington
+J. TOWAH
+
 Chuckie
 Charles McArthur
 Emmanuel
@@ -2097,9 +2229,6 @@ Junior
 Charles Taylor II
 Jean-Paul Some
 Jean-Paul Sone
-
-REEVES-TAYLO
-R
 
 ALIAS
 
@@ -2113,29 +2242,45 @@ ALIAS
 
 12 FEB 1978
 
-27 SEP 1965
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Ex-wife of former Liberian
-President Charles Taylor.
+Liberian Diplomatic
 
-D/003835-04
-valid 04/6/04-03/6/06
 D/00536307
 Liberian Diplomatic
 Passport: D/002216
 
+D/003835-04
+valid 04/6/04-03/6/06
+
+Nationality:
+Liberia
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+
+Ex-wife of former Liberian
+President Charles Taylor.
+Serbian national, director of the
+society «TEMEX», Belgrade.
+
+Director of Passports and Visas at
+the Ministry of Foreign Affairs in
+Liberia. MODEL’s former Chief
+of Staff.
+Senator, Liberian Senate. Spouse
+of former Liberian President
+Charles Taylor.
+
 Former President of Liberia.
 Currently on trial in The Hague.
 
-Former Liberian Permanent
-Representative to the International Maritime Organization.
-Former Senior Member of the
-Liberian Government. Ex-wife
-and associate of former Liberian
 President Charles Taylor.
 Currently resident in the United
 Kingdom.
@@ -2146,31 +2291,51 @@ United States of America.
 
 DESIGNATION/JUSTIFICATION
 
-Director of Passports and Visas at
-the Ministry of Foreign Affairs in
-Liberia. MODEL’s former Chief
-of Staff.
-Senator, Liberian Senate. Spouse
-of former Liberian President
-Charles Taylor.
-
-Nationality:
-Liberia
-
-Nationality: Liberia
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
 946.231.16
+
+(Joachim)
+Benoni
+
+Benjamin D.
+
+(TOUAH)
+UREY
+
+YEATEN
+(YEATON)
 
 28
 
-Benjamin D.
+FIRST NAME
+
+LAST NAME
+
+946.231.16
+
+ALIAS
+
 (29 FEB 1969)
 
 28 FEB 1969
 
+22 JUN 1957
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Former head of the Special
+Security Unit in Liberia.
+Ex-Director, Special Security
+Services.
+
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
+
+Special Security Service.
+
+Passport: #D00353
 Liberian Diplomatic
 Passport:
 D-00148399
@@ -2185,60 +2350,9 @@ DOB: 29 FEB 1969
 POB: Tiaplay, Nimba
 County
 
-Former head of the Special
-Security Unit in Liberia.
-Ex-Director, Special Security
-Services.
-
-Ex-Commissioner of Maritime
-Affairs of Liberia. He was the
-direct superior of Mr. Ruprah.
-
-YEATEN
-(YEATON)
-
-22 JUN 1957
-
-(Joachim)
-Benoni
-
-(TOUAH)
-UREY
-
-Liberian Diplomatic
-Passport: #D00353
-
-Former deputy of Benjamin
-Yeaten.
-Former Assistent Director of
-Special Security Service.
-
-Joseph
-
 DESIGNATION/JUSTIFICATION
-
-Serbian national, director of the
-society «TEMEX», Belgrade.
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Slobodan
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-TESIC
-(TEZIC)
-TUAH
-
-ALIAS
-
-FIRST NAME
-
 Commercio con l’estero
-
-LAST NAME
-
-946.231.16
