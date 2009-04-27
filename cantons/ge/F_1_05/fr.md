@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171173/fr"
+version: "2009-04-28"
+source: "https://www.lexfind.ch/tolv/171174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -198,6 +198,27 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 possible. Lorsqu’elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
 Art. 22(47)
 
+Chapitre IVA(50) Mesures d’éloignement
+Art. 22A(50) Motifs
+La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
+a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
+b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers ou empêche sans motif l’usage normal du domaine public;
+c) elle se livre à la mendicité;
+d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
+Art. 22B(50) Décision
+1 La police peut signifier verbalement une mesure d’éloignement valable 24 heures et conduire la personne hors du lieu ou du périmètre concerné.
+2 Lorsque les circonstances le justifient, notamment parce que la personne a violé une mesure d’éloignement signifiée verbalement, la police peut la conduire dans un poste ou un
+bureau de police pour lui notifier une décision écrite.
+3 La décision écrite, prononcée par un officier de police, doit mentionner :
+a) la durée de la mesure d’éloignement, qui ne peut excéder 3 mois;
+b) la désignation exacte du lieu ou du périmètre interdit;
+c) une description sommaire du comportement justifiant la décision;
+d) le fait que la décision est signifiée sous la menace des peines de l’article 292 du code pénal;
+e) l’indication selon laquelle la décision peut, dans les 30 jours, faire l’objet d’un recours au Tribunal administratif;
+f) l’indication selon laquelle la décision est toutefois exécutoire nonobstant recours.
+Art. 22C(50) Effet suspensif
+La décision écrite est immédiatement exécutoire nonobstant recours. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
+
 Chapitre V(28) Rétention policière
 Art. 23(28) Registre des violons
 Toute personne placée aux violons est inscrite dans un registre sur lequel figurent les dates et heures d’entrée et de sortie, le motif de la rétention et un inventaire des objets
@@ -248,6 +269,7 @@ Art. 26C(44) Domicile
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 Art. 27(39) Promotions
+
 1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
 – dès la 6 e année : appointé;
 – dès la 12e année : sous-brigadier.
@@ -268,7 +290,6 @@ l'année qui précède l'obtention d'un nouveau grade.
 8 La hiérarchie soumet les propositions de promotion au département.
 Art. 28(28) Limite d’âge
 1 La limite d'âge pour les fonctionnaires de police est fixée comme suit :
-
 a) 57 ans révolus pour les policiers n'ayant pas atteint :
 1° le grade de lieutenant à la gendarmerie,
 2° le grade de chef de section à la police judiciaire;
@@ -307,7 +328,7 @@ Art. 33(38) Secret de fonction
 l’information du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du
+4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du
 département.
 5 Tout fonctionnaire de police doit s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour son compte ou
 pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens
@@ -327,6 +348,7 @@ s'appliquent par analogie.
 5 L'article 42 de la présente loi demeure réservé.
 Art. 36(39) Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées aux fonctionnaires mentionnés à l'article 6, alinéa 1, lettres a à j, sont, suivant la gravité du cas :
+
 a) le blâme;
 b) les services hors tour;
 c) la réduction de traitement pour une durée déterminée;
@@ -348,7 +370,6 @@ sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire va
 4 Dans les cas visés aux alinéas 2 et 3, l’intéressé est informé dès l’ouverture de l’enquête qu’il peut se faire assister d’un représentant de son association professionnelle ou d’un
 avocat.
 5 Le prononcé d'une peine disciplinaire autre que le blâme et les services hors tour fait l'objet d'un arrêté motivé notifié à l'intéressé, lequel indique les voies et délais de recours. (44)
-
 6 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
 suspendue, le cas échéant, pendant la durée de l'enquête administrative.(44)
 Art. 38(41) Commissariat à la déontologie
@@ -410,6 +431,7 @@ personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
 2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à
 l’exclusion du 13e salaire.(49)
+
 Art. 43D(39) Affiliation à la Caisse de pension
 1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration
 du canton de Genève (CIA).
@@ -428,7 +450,6 @@ Le Conseil d'Etat détermine par règlement le montant des indemnités prévues 
 des heures supplémentaires effectuées par ces derniers.
 Art. 46(39)
 Art. 47(49) Indemnité pour inconvénients de service
-
 Les fonctionnaires de police reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gendarme, à l’exclusion du 13 e salaire.
 Art. 48(28) Indemnité d’habillement
 1 Tout fonctionnaire appartenant au corps de police et effectuant son service exclusivement en tenue civile reçoit une indemnité mensuelle d’habillement dont le montant est fixé par le
@@ -615,6 +636,7 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 47. a. : 22
 48. n.t. : 25A/6, 27/4, 40, 40A
 49. n.t. : 43C/3, 47
+50. n. : chap. IVA, 22A, 22B, 22C
 
 Modifications et commentaires :
 
@@ -696,9 +718,11 @@ Modifications et commentaires :
 26.06.2008
 18.09.2008
 13.11.2008
+19.02.2009
 
 01.07.2008
 24.06.2008
 01.11.2008
 01.01.2009
 01.01.2009
+28.04.2009
