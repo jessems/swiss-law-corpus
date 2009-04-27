@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 20"
 title: "Code de procédure pénale"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/175884/fr"
+version: "2009-04-28"
+source: "https://www.lexfind.ch/tolv/175885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31462"
 format: "pdf"
 ---
@@ -241,8 +241,8 @@ Art. 48A(14) Atteintes à l’intégrité corporelle, sexuelle ou psychique
 2 Elle peut toujours se faire accompagner d’une personne de confiance lorsqu’elle est interrogée en tant que témoin, personne appelée à fournir des renseignements ou dans le cadre
 d’une médiation pénale.(24)
 Art. 48B(31) Victimes de moins de 18 ans
-En cas d'audition d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale, l’article 10 c de la loi fédérale sur l'aide aux victimes d'infractions, du 4
-octobre 1991, s'applique.
+En cas d'audition d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale, l’article 43 de la loi fédérale sur l'aide aux victimes d'infractions, du 23 mars
+2007, s'applique.
 Art. 49 Dénonciateur et plaignant
 
 Lorsque le dénonciateur ou le plaignant est entendu, sa qualité doit être indiquée et mentionnée au procès-verbal.
@@ -301,8 +301,8 @@ impérieuse, la confrontation peut être ordonnée.
 garanti autrement.
 Art. 63B(31) Confrontation de la victime de moins de 18 ans et de la
 personne poursuivie
-La confrontation d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale et de la personne poursuivie est régie par l’article 10 b de la loi fédérale sur
-l'aide aux victimes d'infractions, du 4 octobre 1991.
+La confrontation d'une victime âgée de moins de 18 ans au moment de l'ouverture de la procédure pénale et de la personne poursuivie est régie par l’article 42 de la loi fédérale sur
+l'aide aux victimes d'infractions, du 23 mars 2007.
 Art. 64 Faux témoignage
 1 Lorsque la déposition d’un témoin paraît fausse, le juge peut ordonner son arrestation immédiate. Il avise aussitôt le procureur général.
 2 S’il l’estime nécessaire, il peut ordonner le renvoi de la cause à une prochaine audience.
@@ -582,7 +582,7 @@ des opérations et de l’inventaire détaillé des objets saisis.
 Art. 112A(7) Autopsie
 Le procureur général ou un officier de police peut charger l’institut universitaire de médecine légale de procéder à l’autopsie d’un cadavre et de faire rapport sur les circonstances et les
 causes du décès.
-Art. 113 Mise en oeuvre
+Art. 113 Mise en œuvre
 1 La police judiciaire peut être requise par :
 a) le procureur général;
 b) le juge d’instruction;
@@ -596,7 +596,7 @@ Les maires transmettent au chef de la police, à l’intention du procureur gén
 Art. 114A(3) Plainte contre les interventions de la police
 1 Toute personne directement touchée par :
 a) une mesure de contrainte ordonnée par la police en vertu des articles 32, 107, alinéa 2, 110, alinéa 1, 111A, 112A, 122, 179, alinéa 3, et 182,
-b) une intervention de la police fondée sur les articles 16 à 22 de la loi sur la police, du 26 octobre 1957,
+b) une intervention de la police fondée sur les articles 16 à 22B de la loi sur la police, du 26 octobre 1957, (34)
 peut se plaindre, par écrit, d'une violation de la loi auprès du procureur général. (31)
 2 Le procureur général donne connaissance de la plainte au chef de la police qui lui communique ses observations par écrit.
 Art. 114B(3) Décision
@@ -1977,83 +1977,68 @@ Code de procédure pénale
 
 Modifications :
 1. n.t. : 278
+14.06.1979 28.07.1979
 2. n. : section 7 du chap. IV du titre II (184A-184G)
+07.05.1981 20.06.1981
 3. n. : 106A, 114A-114B;
+14.10.1982 11.12.1982
 n.t. : 106, 190, 191, 195
 4. Restructuration des chapitres et sections du titre III;
-n. : 98A, 190A, ( d. : 218
-217A) 218, section 2 du chap. I du titre III (218-218G);
+16.02.1984 14.04.1984
+n. : 98A, 190A, ( d. : 218 >> 217A) 218, section 2 du chap. I du titre III (218-218G);
 n.t. : 22, chap. II du titre II, 115, 185, 190, 191, 198, 203, chap. I-II du titre III, sections 1-3 du chap. II du titre III;
 a. : 192/3
 5. n. : section 9 du chap. VI du titre I (105A-105B), 115A, 191/1e, 218B/4, section 3 du chap. I du titre III (218H-218J), 233/2,
+19.09.1986 15.11.1986
 329/5, 338/3;
 n.t. : 190/2, chap. I du titre III, section 1 du chap. I du titre III, 218B (note), 233 (note), 329 (note)
 6. n.t. : 239/2
+10.04.1987 01.08.1987
 7. n. : 70A, 112A, 123A
+16.09.1988 12.11.1988
 8. n.t. : 249/1, 258/1
-9. n. : (d. : 4/2
-4/3) 4/2, 45/1d, 95/4-5,
-(d. : 153/2
-153/3) 153/2,
-(d. : 178/2-3
-178/3-4) 178/2,
-(d. : 190A
-190B) 190A, section 5 du chap. VI du titre II, 290/3, 293/2, 334/3, 335/2, 337/2, 346A, 347A, 354/3, 359/2, 368/3;
+26.01.1990 24.03.1990
+9. n. : (d. : 4/2 >> 4/3) 4/2, 45/1d, 95/4-5,
+17.05.1990 14.07.1990
+(d. : 153/2 >> 153/3) 153/2,
+(d. : 178/2-3 >> 178/3-4) 178/2,
+(d. : 190A >> 190B) 190A, section 5 du chap. VI du titre II, 290/3, 293/2, 334/3, 335/2, 337/2, 346A, 347A, 354/3, 359/2, 368/3;
 n.t. : 30, 41/1b, 41/1d, 45 (note), 45/1a, 48, 52 (note), 89, 90/2, 96, 102, 110, 116/1, 130/1, 139/1, 139/3, 141/2, 142/2-5, 161, 181, 184A/2, 186/2, 190, 191/1a, 192/2, 193,
 section 4 du chap. VI du titre II, 201/5, 206/1, 206/3, 209, 220/4, 229/3-4, 235, 254/1, 260, 271/1, 286/1-2, 302 (note), 304/2, 315-316, 318/2-3, 323/1, 329 (note), 331/2, 332/1,
 334/2, 335/1, 338/2, 339, 344-346, 347, 352/2, 354 (note), 360, 365/1, 368 (note), titre V, 369-370;
 a. : 98, 218G, 240,
-329/2 (d. : 329/3-5
-329/2-4), 342, 343/3-4
+329/2 (d. : 329/3-5 >> 329/2-4), 342, 343/3-4
 10. n. : 375/3-4, 375A-375E; n.t. : 375 (note)
+08.06.1990 11.08.1990
 11. n.t. : 343 (note)
+03.05.1991 29.06.1991
 12. n.t. : 308, 337/1; a. : 298/2
+25.09.1992 21.11.1992
 13. n. : 105C, 181A;
+25.09.1992 21.11.1992
 n.t. : section 9 du chap. VI du titre I, 105B/1-2, 191/1e, 229, 325
-14. n. : (d. : 21/3-4
-21/4-5) 21/3, 21/3 (note), 21A, 48/3, 48A, 63A, 107A, 132A, 143/2, 191/2, 195/6, 218/3, 239/4, 339/2, 357/2, 358/4;
+14. n. : (d. : 21/3-4 >> 21/4-5) 21/3, 21/3 (note), 21A, 48/3, 48A, 63A, 107A, 132A, 143/2, 191/2, 195/6, 218/3, 239/4, 339/2, 357/2, 358/4;
+30.04.1993 26.06.1993
 n.t. : 218/1, 218A/2-4, 218B/1-2, 229/6, 239/3, 247, 338/1, 346, 358/1, 358/3, 360, 364/2-3
 15. n. : 41/1e, 153A, 186A, 193A-193B, 194A, 201A;
+07.10.1993 01.09.1994
 n.t. : 21/4, 192/2, 194, 195-196
 16. n.t. : dénomination du département (111/1c, 113/1c, 215, 373)
+28.04.1994 25.06.1994
 17. n.t. : 218I, 316, 338/3
+20.01.1995 18.03.1995
 18. n.t. : 12/2
+26.01.1996 23.03.1996
 19. n. : 200/2, 286/4, 304/3;
+12.12.1996 19.04.1997
 n.t. : 210/1, 249, 254/1, 256, 258, 299-300, 305-308, 310/1, 313, 318/1, 318/4,
 326-328, 329/1, 337/1;
 a. : 309, 319-323, 325
 20. n.t. : 114B/4, 379/2, 380/2-3
-
-14.06.1979 28.07.1979
-07.05.1981 20.06.1981
-14.10.1982 11.12.1982
-16.02.1984 14.04.1984
-
-19.09.1986 15.11.1986
-
-10.04.1987 01.08.1987
-16.09.1988 12.11.1988
-26.01.1990 24.03.1990
-17.05.1990 14.07.1990
-
-08.06.1990 11.08.1990
-03.05.1991 29.06.1991
-25.09.1992 21.11.1992
-25.09.1992 21.11.1992
-30.04.1993 26.06.1993
-07.10.1993 01.09.1994
-28.04.1994 25.06.1994
-20.01.1995 18.03.1995
-26.01.1996 23.03.1996
-12.12.1996 19.04.1997
-
 04.12.1997 31.01.1998
-
+21. n. : (d. : 37/2-3 >> 37/3-4) 37/2,
 23.04.1998 27.06.1998
-21. n. : (d. : 37/2-3
-37/3-4) 37/2,
-(d. : 107A
-107B) 107A, 110A, 111A;
+(d. : 107A >> 107B) 107A, 110A, 111A;
 n.t. : 107/3, 114A/1, 114B/2
 22. n.t. : 212/1
 17.03.2000 13.05.2000
@@ -2075,11 +2060,8 @@ a. : 184C-184G
 02.12.2004 05.02.2005
 30. n.t. : rectification selon 7C/1, B 2 05 (111, 113, 215, 373)
 28.02.2006 28.02.2006
-31. n. : 48B, 63B, 96A, 98, 98B, 101A, 107B/4 phr. 2, 116A, 132A/4 phr. 2, 178/5, 181/4, 184/2 phr. 3, 190B/2, 194/2, 198A, 218G, section 4 du chap. I du titre III, ( d. :
-14.12.2006 13.02.2007
-233/2
-233/3) 233/2, 240, 276A, 317/2 phr. 2, 331/5 phr. 2, 340/f, 352/2d, titre VI, chap. I du titre VI, 372A, 375F, 375G, 375H, 375I, chap. II du titre VI,
-380/5, 380A, 383/3;
+31. n. : 48B, 63B, 96A, 98, 98B, 101A, 107B/4 phr. 2, 116A, 132A/4 phr. 2, 178/5, 181/4, 184/2 phr. 3, 190B/2, 194/2, 198A, 218G, section 4 du chap. I du titre III, ( d. : 233/2 14.12.2006 13.02.2007
+>> 233/3) 233/2, 240, 276A, 317/2 phr. 2, 331/5 phr. 2, 340/f, 352/2d, titre VI, chap. I du titre VI, 372A, 375F, 375G, 375H, 375I, chap. II du titre VI, 380/5, 380A, 383/3;
 n.t. : 4/2, 20, 21/4 phr. 2, 23, 29, 30, 47A, 53, 54, 63A, 83, 84/1 (note), 84/1, 90, 96, 97 (note), 102, 103, 114A/1, 114B/2, 115A, 116/1, 143/2, 162/2, 181/1, 181/3, 185/2,
 section 2 du chap. VI du titre II (note), 188, 190/2, 190A, 191, 192/1, 198/1, 202/2, 205, 212/1, 212/2c, 212/3b, 212/3c, 212/3d, 212/3e, 212/4, 213, 214, 216/1, 216/4, 218/1b,
 218A/2, 218C/2, 218E/2, section 3 du chap. I du titre III (note), 218H, 218I, 218J, 220/3 phr. 1, 223/1, 225, 228/2, 229/4, 233 (note), 235 (note), 239, 247, 275, 283, 285/2, 298,
@@ -2091,3 +2073,5 @@ a. : 97 (sous-note), 115 (sous-note), 115/4, 115C, section 7 du chap. IV du titr
 24.01.2008 01.07.2008
 33. n.t. : 105A (note), 105A/1
 25.01.2008 08.04.2008
+34. n.t. : 114A/1b
+19.02.2009 28.04.2009
