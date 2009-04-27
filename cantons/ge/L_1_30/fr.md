@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172419/fr"
+version: "2009-04-28"
+source: "https://www.lexfind.ch/tolv/172420/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ du 4 juin 1987
 (Entrée en vigueur : 1 er août 1987)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 36 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 (ci-après : loi fédérale);
-vu l’ordonnance sur l’aménagement du territoire, du 28 juin 2000 (ci-après : ordonnance fédérale), (36)
+vu l’article 36 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 (ci-après : la loi fédérale);
+vu l’ordonnance sur l’aménagement du territoire, du 28 juin 2000 (ci-après : l’ordonnance fédérale), (36)
 décrète ce qui suit :
 
 Titre I Introduction
@@ -36,7 +36,7 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département du territoire (43) (ci-après : le département) est chargé de l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département du territoire (43) (ci-après : département) est chargé de l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -52,19 +52,27 @@ Concept de la protection de l’environnement
 
 3 Le département tient compte du concept cantonal de la protection de l’environnement. (23)
 Art. 4 Commission pour l’aménagement du territoire
-1 Il est institué une commission consultative cantonale pour l’aménagement du territoire (ci-après : commission) qui participe avec le département à la définition du projet de concept de
-l’aménagement cantonal.
-2 La commission, qui est présidée par le chef du département, est nommée par le Conseil d’Etat au début de chaque législature pour la durée de celle-ci. Elle est composée des
+1 Il est institué une commission consultative cantonale pour l’aménagement du territoire (ci-après : la commission) qui participe avec le département à la définition du projet de concept
+de l’aménagement cantonal.
+2 La commission est également chargée de participer, avec le département, au développement du Projet d’agglomération franco-valdo-genevois. Dans ce cadre, elle a pour mission :
+a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois;
+b) d’assurer un accompagnement de ce projet;
+c) de veiller à la diffusion la plus large possible des informations sur les enjeux et étapes de réalisation du projet auprès des institutions et associations qu'elle représente;
+d) de faire des propositions au conseiller d'Etat en charge de la coprésidence du comité de pilotage du projet. (47)
+3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat au début de chaque législature pour la durée de celle-ci. Elle est composée des
 membres suivants :
-a) le conseiller d’Etat chargé du département; (43)
+a) le conseiller d’Etat chargé du département;
 b) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
-c) 2 membres désignés en son sein par la commission d’urbanisme;
-d) 2 membres désignés en son sein par la commission des monuments, de la nature et des sites;
-e) 1 membre désigné sur proposition de la Ville de Genève;
-f) 3 membres désignés sur proposition de l’Association des communes genevoises, dont 1 au moins à titre de représentant des communes de plus de 3 000 habitants autres que
-la Ville de Genève;
-g) 8 membres représentatifs des organismes et milieux intéressés par les questions touchant à l’aménagement du territoire.
-3 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci.
+c) les présidents et vice-présidents de la commission d’aménagement du canton et de la commission des affaires communales, régionales, et internationales;
+d) 2 membres désignés en son sein par la commission d’urbanisme;
+e) 2 membres désignés en son sein par la commission des monuments, de la nature et des sites;
+f) 1 membre désigné sur proposition de la Ville de Genève;
+g) 12 membres désignés sur proposition de l’Association des communes genevoises, dont 2 au moins à titre de représentants des communes de plus de 3 000 habitants autres
+que la Ville de Genève,en veillant à assurer une représentation équilibrée des communes frontalières;
+h) 20 membres représentatifs des organismes et milieux intéressés par les questions touchant à l’aménagement du territoire et à l’agglomération transfrontalière. (47)
+4 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci. (47)
+5 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés selon la nature des objets et documents qu’elles
+ont à traiter. Les dossiers traités par les sous-commissions font l’objet d’un rapport soumis à la commission plénière. (47)
 Art. 5 Information
 1 Le projet de concept de l’aménagement cantonal fait l’objet d’une large information du public, en particulier par la voie de la presse.
 Enquête publique
@@ -90,6 +98,7 @@ l’aménagement cantonal, ainsi que le schéma directeur cantonal, et renseigne
 plan directeur a force obligatoire pour les autorités.
 5 Un exemplaire est déposé au département et dans les communes où il peut être consulté.
 Art. 9 Modification du plan directeur cantonal
+
 1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies, proposer des modifications du plan directeur en s’adressant à cet effet
 au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 8).
@@ -97,7 +106,6 @@ au Conseil d’Etat.
 au Conseil fédéral.
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 Art. 10 Réexamen
-
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
 2 La procédure des articles 3 à 8 doit être suivie.
 Art. 11 Avancement des études d’aménagement
@@ -123,7 +131,7 @@ communes de moins de 1 000 habitants qui en font la demande en la motivant.
 Elaboration du projet de plan directeur de quartier
 
 4 Le département peut élaborer un projet de plan directeur de quartier. Il est cependant tenu d’élaborer un tel projet de plan pour les périmètres d’aménagement coordonnés prévus par
-le plan directeur cantonal. A cet effet, il en transmet le cahier des charges à la commune concernée et procède à l’élaboration de ce plan, en liaison avec celle-ci et la Commission
+le plan directeur cantonal. A cet effet, il en transmet le cahier des charges à la commune concernée et procède à l’élaboration de ce plan, en liaison avec celle-ci et la commission
 d’urbanisme. Les communes peuvent également élaborer un projet de plan directeur de quartier selon la procédure prévue à l’alinéa 3.
 Consultation publique
 
@@ -191,6 +199,7 @@ Zones ordinaires
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
+
 Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. A l’intérieur de ces périmètres, le Conseil d’Etat peut,
 en vue de la délivrance d’une autorisation de construire, autoriser le département des constructions et des technologies de l'information (43) à faire application des normes résultant de
 la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.
@@ -200,7 +209,6 @@ Zones protégées
 caractère architectural des quartiers et localités considérés.
 Art. 13(24) Autres plans d’affectation
 1 L’affectation et le régime d’aménagement des terrains compris à l’intérieur d’une ou plusieurs zones peuvent être précisés par divers types de plans et règlements, à savoir :
-
 a) les plans localisés de quartier visés par la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et par la loi générale
 sur les zones de développement, du 29 juin 1957;
 b) les plans et règlements directeurs des zones de développement industriel et les plans localisés de quartier visés par la loi générale sur les zones de développement industriel,
@@ -232,7 +240,7 @@ et en nombre, des propriétaires et ayants droit des terrains directement concer
 l’enquête publique un avant-projet de plan d’affectation du sol modifiant ou abrogeant celui faisant l’objet d’une demande d’adaptation.
 4 La décision de refus d’entrer en matière peut être déférée au Tribunal administratif.
 5 Tout propriétaire d’une parcelle en zone de développement ne faisant pas encore l’objet d’un plan localisé de quartier peut également, suivant la même procédure, demander au
-Conseil d’État l’adoption d’un tel plan.
+Conseil d’Etat l’adoption d’un tel plan.
 Art. 13B(40) Sauvegarde des objectifs
 1 Lorsque l'adoption, la modification ou l'abrogation d'un plan d'affectation du sol paraît nécessaire, à l'effet de prévenir une construction qui serait de nature à compromettre des
 objectifs d'urbanisme ou la réalisation d'équipements publics, le département des constructions et des technologies de l'information (43) peut refuser une autorisation de construire
@@ -384,6 +392,7 @@ constructions et installations, en dérogeant au besoin aux normes de la 5e zone
 du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune
 concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de
 l’enquête publique. Le silence de la commune vaut approbation sans réserve.(37)
+
 Art. 21(1) Constructions
 1 Les bâtiments d’habitation et les bâtiments d’exploitation doivent, en principe, être groupés.
 2 Sont considérés comme bâtiments d’habitation ceux nécessaires à l’exploitant, à sa proche famille ainsi qu’à ses employés.
@@ -391,7 +400,6 @@ Art. 21(1) Constructions
 constructions et installations à leur affectation agricole.
 
 Section 3(38) Zones de hameaux
-
 Art. 22(38) Zone de hameaux
 1 Lorsque les circonstances le justifient, notamment lorsqu’une partie importante d'un hameau sis en zone agricole n’est manifestement plus affectée à l’agriculture, le Grand Conseil
 peut le déclasser en zone de hameaux. Ce déclassement se fonde sur une étude d’aménagement élaborée par la commune ou par le département, en collaboration, et après
@@ -472,6 +480,7 @@ Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
 complet d’affectation de constructions ou installations dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
 des sites, du 4 juin 1976, à savoir :
+
 a) le classement;
 b) la mise à l'inventaire, dans les limites fixées par le règlement d'application de la présente loi;
 c) le maintien par un plan de site.
@@ -479,7 +488,6 @@ c) le maintien par un plan de site.
 Chapitre IV(1) Zones protégées
 Art. 28(18) Zones protégées
 Les zones de la Vieille-Ville et du secteur sud des anciennes fortifications, du vieux Carouge, les ensembles du XIX e et du début du XX e siècle, le secteur Rôtisserie-Pélisserie, ainsi
-
 que les villages protégés font l’objet de dispositions particulières incluses dans la loi sur les constructions.
 
 Chapitre V(1) Zones à protéger
@@ -567,13 +575,13 @@ département des constructions et des technologies de l'information(43) dès l�
 Titre V(3) Dispositions finales et voies de recours
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
+
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
 Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l’ensemble du territoire cantonal.
-
 Art. 34(40) Recours contre les décisions du département
 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du département des
 constructions et des technologies de l'information (43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
@@ -697,6 +705,7 @@ L d’application de la loi fédérale sur l’aménagement du territoire
 09.06.2006
 18.09.2008
 11.11.2008
+20.02.2009
 
 24.05.2003
 23.08.2003
@@ -708,6 +717,7 @@ L d’application de la loi fédérale sur l’aménagement du territoire
 29.08.2006
 01.01.2009
 11.11.2008
+28.04.2009
 
 Modifications et commentaire :
 1. n. : chap. III du titre III (18-27),
@@ -765,3 +775,4 @@ a. : 26A
 44. a. : 20/9
 45. n.t. : 11bis/8
 46. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/6)
+47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3
