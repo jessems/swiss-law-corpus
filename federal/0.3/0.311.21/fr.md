@@ -4,14 +4,15 @@ sr: "0.311.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/629"
 title: "Convention du 17 décembre 1997 sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales (avec annexe)"
 lang: "fr"
-version: "2000-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20000730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20000730-fr-pdf-a.pdf"
+version: "2009-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20090430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20090430-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
 0.311.21
+
 Convention
 sur la lutte contre la corruption d’agents publics étrangers
 dans les transactions commerciales internationales
@@ -20,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 décembre 19991
 Instrument de ratification déposé par la Suisse le 31 mai 2000
 Entrée en vigueur pour la Suisse le 30 juillet 2000
 
-(Etat le 2 décembre 2003)
+(Etat le 30 avril 2009)
 
 Préambule
 Les Parties,
@@ -31,7 +32,8 @@ transactions commerciales internationales incombe à tous les pays;
 vu la recommandation révisée sur la lutte contre la corruption dans les transactions
 commerciales internationales, adoptée par le Conseil de l’Organisation de coopération et de développement économiques (OCDE) le 23 mai 1997, C(97)123/FINAL,
 qui, entre autres, demande que soient prises des mesures efficaces pour décourager,
-prévenir et combattre la corruption d’agents publics étrangers dans le cadre de transactions commerciales internationales et, en particulier, que cette corruption soit rapidement incriminée de façon efficace et coordonnée en conformité avec les éléments communs convenus qui figurent dans cette recommandation ainsi qu’avec les
+prévenir et combattre la corruption d’agents publics étrangers dans le cadre de transactions commerciales internationales et, en particulier, que cette corruption soit
+rapidement incriminée de façon efficace et coordonnée en conformité avec les éléments communs convenus qui figurent dans cette recommandation ainsi qu’avec les
 principes de compétence et les autres principes juridiques fondamentaux applicables
 dans chaque pays;
 se félicitant d’autres initiatives récentes qui font progresser l’entente et la coopération internationales en matière de lutte contre la corruption d’agents publics,
@@ -42,10 +44,9 @@ se félicitant des efforts des entreprises, des organisations patronales et synd
 ainsi que d’autres organisations non gouvernementales dans la lutte contre la corruption;
 reconnaissant le rôle des gouvernements dans la prévention des sollicitations de
 pots-de-vin de la part des individus et des entreprises dans les transactions commerciales internationales;
-
 RO 2003 4243; FF 1999 5045
 1
-Art. 1er de l'AF du 9 déc. 1999 (RO 2003 4241)
+Art. 1er de l’AF du 9 déc. 1999 (RO 2003 4241)
 
 1
 
@@ -71,15 +72,15 @@ que cet agent agisse ou s’abstienne d’agir dans l’exécution de fonctions 
 en vue d’obtenir ou conserver un marché ou un autre avantage indu dans le commerce international.
 2. Chaque Partie prend les mesures nécessaires pour que constitue une infraction
 pénale le fait de se rendre complice d’un acte de corruption d’un agent public étranger, y compris par instigation, assistance ou autorisation. La tentative et le complot
-en vue de corrompre un agent public étranger devront constituer une infraction pénale dans la mesure où la tentative et le complot en vue de corrompre un agent public de cette Partie constituent une telle infraction.
+en vue de corrompre un agent public étranger devront constituer une infraction
+pénale dans la mesure où la tentative et le complot en vue de corrompre un agent
+public de cette Partie constituent une telle infraction.
 3. Les infractions définies aux par. 1 et 2 ci-dessus sont dénommées ci-après «corruption d’un agent public étranger».
 4. Aux fins de la présente Convention:
 a.
 
-«agent public étranger» désigne toute personne qui détient un mandat
-législatif, administratif ou judiciaire dans un pays étranger, qu’elle ait été
-nommée ou élue, toute personne exerçant une fonction publique pour un
-pays étranger, y compris pour une entreprise ou un organisme publics et tout
+«agent public étranger» désigne toute personne qui détient un mandat législatif, administratif ou judiciaire dans un pays étranger, qu’elle ait été nommée ou élue, toute personne exerçant une fonction publique pour un pays
+étranger, y compris pour une entreprise ou un organisme publics et tout
 fonctionnaire ou agent d’une organisation internationale publique;
 
 b.
@@ -102,8 +103,8 @@ agent public étranger.
 
 2
 
-Lutte contre la corruption d'agents publics étrangers dans
-les transactions commerciales internationales - Conv.
+Lutte contre la corruption d’agents publics étrangers dans
+les transactions commerciales internationales – Conv.
 
 Art. 3
 
@@ -116,9 +117,8 @@ efficaces, proportionnées et dissuasives. L’éventail des sanctions applicabl
 être comparables à celui des sanctions applicable à la corruption des agents publics
 de la Partie en question et doit, dans le cas des personnes physiques, inclure des peines privatives de liberté suffisantes pour permettre une entraide judiciaire efficace et
 l’extradition.
-2. Si, dans le système juridique d’une Partie, la responsabilité pénale n’est pas applicable aux personnes morales, cette Partie fait en sorte que les personnes morales
-soient passibles de sanctions non pénales efficaces, proportionnées et dissuasives, y
-compris pécuniaires, en cas de corruption d’agents publics étrangers.
+2. Si, dans le système juridique d’une Partie, la responsabilité pénale n’est pas
+applicable aux personnes morales, cette Partie fait en sorte que les personnes morales soient passibles de sanctions non pénales efficaces, proportionnées et dissuasives, y compris pécuniaires, en cas de corruption d’agents publics étrangers.
 3. Chaque Partie prend les mesures nécessaires pour assurer que l’instrument et les
 produits de la corruption d’un agent public étranger ou des avoirs d’une valeur équivalente à celle de ces produits puissent faire l’objet d’une saisie et d’une confiscation ou que des sanctions pécuniaires d’un effet comparable soient prévues.
 4. Chaque Partie envisage l’application de sanctions complémentaires civiles ou administratives à toute personne soumise à des sanctions pour corruption d’un agent
@@ -134,9 +134,10 @@ ou partie sur son territoire.
 d’infractions commises à l’étranger prend les mesures nécessaires pour établir sa
 compétence à l’égard de la corruption d’un agent public étranger selon les mêmes
 principes.
-3. Lorsque plusieurs Parties ont compétence à l’égard d’une infraction présumée visée dans la présente Convention, les Parties concernées se concertent, à la demande
-de l’une d’entre elles, afin de décider quelle est celle qui est la mieux à même
-d’exercer les poursuites.
+3. Lorsque plusieurs Parties ont compétence à l’égard d’une infraction présumée
+visée dans la présente Convention, les Parties concernées se concertent, à la
+demande de l’une d’entre elles, afin de décider quelle est celle qui est la mieux à
+même d’exercer les poursuites.
 4. Chaque Partie examine si le fondement actuel de sa compétence est efficace pour
 lutter contre la corruption d’agents publics étrangers; si tel n’est pas le cas, elle
 prend les mesures correctrices appropriées.
@@ -144,7 +145,8 @@ Art. 5
 
 Mise en œuvre
 
-Les enquêtes et poursuites en cas de corruption d’un agent public étranger sont soumises aux règles et principes applicables de chaque Partie. Elles ne seront pas influencées par des considérations d’intérêt économique national, les effets possibles
+Les enquêtes et poursuites en cas de corruption d’un agent public étranger sont soumises aux règles et principes applicables de chaque Partie. Elles ne seront pas
+influencées par des considérations d’intérêt économique national, les effets possibles
 sur les relations avec un autre Etat ou l’identité des personnes physiques ou morales
 en cause.
 
@@ -184,7 +186,8 @@ Art. 9
 Entraide judiciaire
 
 1. Chaque Partie accorde, autant que le permettent ses lois et ses instruments internationaux pertinents, une entraide judiciaire prompte et efficace aux autres Parties
-aux fins des enquêtes et des procédures pénales engagées par une Partie pour les infractions relevant de la présente Convention ainsi qu’aux fins des procédures non
+aux fins des enquêtes et des procédures pénales engagées par une Partie pour les
+infractions relevant de la présente Convention ainsi qu’aux fins des procédures non
 pénales relevant de la présente Convention engagées par une Partie contre des personnes morales. La Partie requise informe la Partie requérante, sans retard, de tout
 élément ou document additionnels qu’il est nécessaire de présenter à l’appui de la
 demande d’entraide et, sur demande, des suites données à cette demande d’entraide.
@@ -196,8 +199,8 @@ le cadre de la présente Convention en invoquant le secret bancaire.
 
 4
 
-Lutte contre la corruption d'agents publics étrangers dans
-les transactions commerciales internationales - Conv.
+Lutte contre la corruption d’agents publics étrangers dans
+les transactions commerciales internationales – Conv.
 
 Art. 10
 
@@ -209,13 +212,15 @@ Extradition
 pouvant donner lieu à extradition en vertu du droit des Parties et des conventions
 d’extradition entre celles-ci.
 2. Lorsqu’une Partie qui subordonne l’extradition à l’existence d’une convention
-d’extradition reçoit une demande d’extradition de la part d’une autre Partie avec laquelle elle n’a pas de convention d’extradition, elle peut considérer la présente
+d’extradition reçoit une demande d’extradition de la part d’une autre Partie avec
+laquelle elle n’a pas de convention d’extradition, elle peut considérer la présente
 Convention comme base juridique pour l’extradition en ce qui concerne l’infraction
 de corruption d’un agent public étranger.
 3. Chaque Partie prend les mesures nécessaires pour faire en sorte soit de pouvoir
 extrader ses ressortissants, soit de pouvoir les poursuivre à raison de l’infraction de
 corruption d’un agent public étranger. Une Partie qui refuse une demande
-d’extradition d’une personne pour corruption d’un agent public étranger au seul motif que cette personne est son ressortissant doit soumettre l’affaire à ses autorités
+d’extradition d’une personne pour corruption d’un agent public étranger au seul
+motif que cette personne est son ressortissant doit soumettre l’affaire à ses autorités
 compétentes aux fins de poursuites.
 4. L’extradition pour corruption d’un agent public étranger est soumise aux conditions fixées par le droit national et par les accords et arrangements applicables pour
 chaque Partie. Lorsqu’une Partie subordonne l’extradition à l’existence d’une double
@@ -238,7 +243,8 @@ Sauf décision contraire prise par consensus des Parties, cette action est mené
 sein du Groupe de travail de l’OCDE sur la corruption dans le cadre de transactions
 commerciales internationales et conformément au mandat de ce groupe, ou au sein et
 conformément au mandat de tout organe qui pourrait lui succéder dans ses fonctions,
-et les Parties supportent le coût du programme selon les règles applicables à cet organe.
+et les Parties supportent le coût du programme selon les règles applicables à cet
+organe.
 Art. 13
 
 Signature et adhésion
@@ -254,8 +260,8 @@ Répression de certains délits
 
 2. Après son entrée en vigueur, la présente Convention est ouverte à l’adhésion de
 tout non-signataire devenu membre de l’OCDE ou participant à part entière au
-Groupe de travail sur la corruption dans le cadre de transactions commerciales internationales ou de tout organe lui succédant dans ses fonctions. Pour chaque non-signataire adhérant à la convention, la convention entre en vigueur le soixantième jour
-suivant la date du dépôt de son instrument d’adhésion.
+Groupe de travail sur la corruption dans le cadre de transactions commerciales internationales ou de tout organe lui succédant dans ses fonctions. Pour chaque nonsignataire adhérant à la convention, la convention entre en vigueur le soixantième
+jour suivant la date du dépôt de son instrument d’adhésion.
 Art. 14
 
 Ratification et dépôt
@@ -263,8 +269,7 @@ Ratification et dépôt
 1. La présente Convention est soumise à acceptation, approbation ou ratification par
 les signataires conformément à leur loi.
 2. Les instruments d’acceptation, d’approbation, de ratification ou d’adhésion sont
-déposés auprès du Secrétaire général de l’OCDE, dépositaire de la présente
-Convention.
+déposés auprès du Secrétaire général de l’OCDE, dépositaire de la présente Convention.
 Art. 15
 
 Entrée en vigueur
@@ -284,9 +289,7 @@ Art. 16
 
 Modification
 
-Toute Partie peut proposer de modifier la présente Convention. La modification proposée est soumise au dépositaire, qui la transmet aux autres Parties au moins
-soixante jours avant de convoquer une réunion des Parties pour l’examiner. Toute
-modification, adoptée par consensus des Parties ou selon toute autre modalité que les
+Toute Partie peut proposer de modifier la présente Convention. La modification proposée est soumise au dépositaire, qui la transmet aux autres Parties au moins soixante jours avant de convoquer une réunion des Parties pour l’examiner. Toute modification, adoptée par consensus des Parties ou selon toute autre modalité que les
 Parties fixeront par consensus, entre en vigueur soixante jours après le dépôt d’un
 instrument de ratification, d’acceptation ou d’approbation par toutes les Parties, ou
 selon toutes autres conditions qui pourront être fixées par les Parties au moment de
@@ -294,8 +297,8 @@ l’adoption de la modification.
 
 6
 
-Lutte contre la corruption d'agents publics étrangers dans
-les transactions commerciales internationales - Conv.
+Lutte contre la corruption d’agents publics étrangers dans
+les transactions commerciales internationales – Conv.
 
 Art. 17
 
@@ -308,7 +311,6 @@ Après le retrait, la coopération se poursuit entre les Parties et la Partie qu
 d’effet du retrait.
 Fait à Paris ce dix-sept décembre, mil neuf cent quarte.vingt dix-sept, en langues
 française et anglaise, chaque version faisant également foi.
-
 (Suivent les signatures)
 
 7
@@ -321,41 +323,6 @@ Annexe
 
 Statistiques des exportations de l’OCDE
 Exportations OCDE
-
-Etats-Unis
-Allemagne
-Japon
-France
-Royaume Uni
-Italie
-Canada
-Corée (1)
-Pays Bas
-Belgique-Luxembourg
-Total des 10 premiers
-Espagne
-Suisse
-Suède
-Mexique (1)
-Australie
-Danemark
-Autriche
-Norvège
-Irlande
-Finlande
-Pologne (1)**
-Portugal
-Turquie*
-Hongrie**
-Nouvelle Zélande
-République Tchèque***
-Grèce
-Islande
-Total OCDE
-Légende:
-Source:
-
-8
 
 1990–1996
 
@@ -370,6 +337,28 @@ du Total OCDE
 
 %
 des 10 premiers
+
+Etats-Unis
+Allemagne
+Japon
+France
+Royaume Uni
+Italie
+Canada
+Corée (1)
+Pays Bas
+Belgique-Luxembourg
+
+287 118
+254 746
+212 665
+138 471
+121 258
+112 449
+91 215
+81 364
+81 264
+78 598
 
 15,9 %
 14,1 %
@@ -393,17 +382,33 @@ des 10 premiers
 5,6 %
 5,4 %
 
-287 118
-254 746
-212 665
-138 471
-121 258
-112 449
-91 215
-81 364
-81 264
-78 598
+Total des 10 premiers
+
 1 459 148
+
+81 %
+
+100 %
+
+Espagne
+Suisse
+Suède
+Mexique (1)
+Australie
+Danemark
+Autriche
+Norvège
+Irlande
+Finlande
+Pologne (1)**
+Portugal
+Turquie*
+Hongrie**
+Nouvelle Zélande
+République Tchèque***
+Grèce
+Islande
+
 42 469
 40 395
 36 710
@@ -422,14 +427,7 @@ des 10 premiers
 6 263
 4 606
 949
-1 801 661
 
-* 1990–1995
-** 1991–1996
-*** 1993–1996
-OCDE, (1) FMI
-
-81 %
 2,4 %
 2,2 %
 2,0 %
@@ -448,12 +446,24 @@ OCDE, (1) FMI
 0,3 %
 0,3 %
 0,1 %
-100 %
+
+1 801 661
 
 100 %
 
-Lutte contre la corruption d'agents publics étrangers dans
-les transactions commerciales internationales - Conv.
+Total OCDE
+Légende:
+Source:
+
+8
+
+* 1990–1995
+** 1991–1996
+*** 1993–1996
+OCDE, (1) FMI
+
+Lutte contre la corruption d’agents publics étrangers dans
+les transactions commerciales internationales – Conv.
 
 0.311.21
 
@@ -472,12 +482,13 @@ pays.
 
 Répression de certains délits
 
-Champ d’application de la convention le 17 novembre 2003
+Champ d’application le 30 avril 20092
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afrique du Sud
 Allemagne
 Argentine
 Australie
@@ -490,11 +501,13 @@ Chili
 Corée (Sud)
 Danemark
 Espagne
+Estonie
 Etats-Unis
 Finlande
 France*
 Grèce
 Hongrie
+Irlande
 Islande
 Italie
 Japon
@@ -510,9 +523,8 @@ Royaume-Uni
 Slovaquie
 Slovénie
 Suède
-Suisse*
-Turquie
 
+19 juin
 10 novembre
 8 février
 18 octobre
@@ -525,11 +537,13 @@ Turquie
 4 janvier
 5 septembre
 14 janvier
+23 novembre
 8 décembre
 10 décembre
 31 juillet
 5 février
 4 décembre
+22 septembre
 17 août
 15 décembre
 13 octobre
@@ -545,15 +559,14 @@ Turquie
 24 septembre
 6 septembre
 8 juin
-31 mai
-26 juillet
 
-*
+2
 
 10
 
 Entrée en vigueur
 
+2007 A
 1998
 2001
 1999
@@ -566,11 +579,13 @@ Entrée en vigueur
 1999
 2000
 2000
+2004 A
 1998
 1998
 2000
 1999
 1998
+2003
 1998
 2000
 1998
@@ -586,9 +601,8 @@ Entrée en vigueur
 1999
 2001 A
 1999
-2000
-2000
 
+18 août
 15 février
 9 avril
 17 décembre
@@ -601,11 +615,13 @@ Entrée en vigueur
 5 mars
 4 novembre
 4 mars
+22 janvier
 15 février
 15 février
 29 septembre
 6 avril
 15 février
+21 novembre
 15 février
 13 février
 15 février
@@ -621,9 +637,8 @@ Entrée en vigueur
 23 novembre
 5 novembre
 7 août
-30 juillet
-24 septembre
 
+2007
 1999
 2001
 1999
@@ -636,11 +651,13 @@ Entrée en vigueur
 1999
 2000
 2000
+2005
 1999
 1999
 2000
 1999
 1999
+2003
 1999
 2001
 1999
@@ -656,18 +673,42 @@ Entrée en vigueur
 1999
 2001
 1999
-2000
-2000
 
-Les réserves et déclarations, à l'exception de celle de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de l’Organisation de coopération et de développement économiques (OCDE):
-http://www.oecd.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-Lutte contre la corruption d'agents publics étrangers dans
-les transactions commerciales internationales - Conv.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.311.21
+
+Lutte contre la corruption d’agents publics étrangers dans
+les transactions commerciales internationales – Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suisse*
+Turquie
+
+31 mai
+26 juillet
+
+*
+
+Entrée en vigueur
+
+2000
+2000
+
+30 juillet
+2000
+24 septembre 2000
+
+Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+de l’Organisation de coopération et de développement économiques (OCDE):
+http://www.oecd.org ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 Déclaration
 Suisse
