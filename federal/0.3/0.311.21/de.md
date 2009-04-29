@@ -4,8 +4,8 @@ sr: "0.311.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/629"
 title: "Übereinkommen vom 17. Dezember 1997 über die Bekämpfung der Bestechung ausländischer Amtsträger im internationalen Geschäftsverkehr (mit Anhang)"
 lang: "de"
-version: "2000-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20000730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20000730-de-pdf-a.pdf"
+version: "2009-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20090430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20090430-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,10 @@ Von der Bundesversammlung genehmigt am 9. Dezember 19992
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. Mai 2000
 In Kraft getreten für die Schweiz am 30. Juli 2000
 
-(Stand am 2. Dezember 2003)
+(Stand am 30. April 2009)
 
 Präambel
-Die Vertragsparteien –
+Die Vertragsparteien
 in der Erwägung, dass im internationalen Geschäftsverkehr einschliesslich der
 Bereiche Handel und Investitionen die Bestechung eine weitverbreitete Erscheinung
 ist, die in moralischer und politischer Hinsicht zu ernster Besorgnis Anlass gibt, gute
@@ -45,9 +45,10 @@ der Weltbank, des Internationalen Währungsfonds, der Welthandelsorganisation, d
 Organisation Amerikanischer Staaten, des Europarats und der Europäischen Union,
 erfreut über die Anstrengungen von Unternehmen, Wirtschaftsverbänden, Gewerkschaften und anderen nichtstaatlichen Organisationen zur Bekämpfung der Bestechung,
 
-AS 2003 4243; BB 1999 4721
+AS 2003 4243; BBl 1999 4721
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 des BB vom 9. Dez. 1999 (AS 2003 4241).
 
@@ -74,19 +75,17 @@ Straftatbestand der Bestechung ausländischer Amtsträger
 jede Person mit Strafe zu bedrohen, die unmittelbar oder über Mittelspersonen
 einem ausländischen Amtsträger vorsätzlich, um im internationalen Geschäftsverkehr einen Auftrag oder einen sonstigen unbilligen Vorteil zu erlangen oder zu
 behalten, einen ungerechtfertigten geldwerten oder sonstigen Vorteil für diesen
-Amtsträger oder einen Dritten anbietet, verspricht oder gewährt, damit der Amtsträger in Zusammenhang mit der Ausübung von Dienstpflichten eine Handlung
-vornimmt oder unterlässt.
+Amtsträger oder einen Dritten anbietet, verspricht oder gewährt, damit der Amtsträger in Zusammenhang mit der Ausübung von Dienstpflichten eine Handlung vornimmt oder unterlässt.
 2. Jede Vertragspartei trifft die erforderlichen Massnahmen, um die Beteiligung an
 der Bestechung eines ausländischen Amtsträgers einschliesslich der Anstiftung, der
 Beihilfe und der Ermächtigung unter Strafe zu stellen. Der Versuch der Bestechung
 und die Verabredung zur Bestechung eines ausländischen Amtsträgers stellen in
 demselben Mass Straftaten dar wie der Versuch der Bestechung und die Verabredung zur Bestechung eines Amtsträgers dieser Vertragspartei.
 3. Die in den Ziffern 1 und 2 genannten Straftaten werden im Folgenden als «Bestechung eines ausländischen Amtsträgers» bezeichnet.
-4.
+4. Im Sinne dieses Übereinkommens:
 
 2
 
-Im Sinne dieses Übereinkommens:
 a)
 
 bedeutet der Ausdruck «ausländischer Amtsträger» eine Person, die in einem
@@ -120,10 +119,10 @@ Art. 3
 
 Sanktionen
 
-1. Die Bestechung eines ausländischen Amtsträgers wird mit wirksamen, angemessenen und abschreckenden Strafen bedroht. Strafarten und Strafrahmen sind
-denen vergleichbar, die bei Bestechung von eigenen Amtsträgern der Vertragspartei
-zur Anwendung kommen, und schliessen bei natürlichen Personen Freiheitsentzug
-in einem Mass ein, das wirksame Rechtshilfe und Auslieferung ermöglicht.
+1. Die Bestechung eines ausländischen Amtsträgers wird mit wirksamen, angemessenen und abschreckenden Strafen bedroht. Strafarten und Strafrahmen sind denen
+vergleichbar, die bei Bestechung von eigenen Amtsträgern der Vertragspartei zur
+Anwendung kommen, und schliessen bei natürlichen Personen Freiheitsentzug in
+einem Mass ein, das wirksame Rechtshilfe und Auslieferung ermöglicht.
 2. Sind nach der Rechtsordnung einer Vertragspartei juristische Personen nicht
 strafrechtlich zur Verantwortung zu ziehen, so stellt diese Vertragspartei sicher, dass
 juristische Personen wegen Bestechung ausländischer Amtsträger wirksamen,
@@ -137,7 +136,8 @@ Art. 4
 
 Gerichtsbarkeit
 
-1. Jede Vertragspartei trifft die erforderlichen Massnahmen, um ihre Gerichtsbarkeit über die Bestechung eines ausländischen Amtsträgers zu begründen, wenn die
+1. Jede Vertragspartei trifft die erforderlichen Massnahmen, um ihre Gerichtsbarkeit
+über die Bestechung eines ausländischen Amtsträgers zu begründen, wenn die
 Straftat ganz oder teilweise in ihrem Hoheitsgebiet begangen wird.
 2. Jede Vertragspartei, die für die Verfolgung ihrer Staatsangehörigen wegen im
 Ausland begangener Straftaten Gerichtsbarkeit hat, trifft die erforderlichen Massnahmen, um nach denselben Grundsätzen ihre Gerichtsbarkeit auch für die Verfolgung wegen Bestechung eines ausländischen Amtsträgers zu begründen.
@@ -159,10 +159,8 @@ Durchsetzung
 
 Ermittlungsverfahren und Strafverfolgung wegen Bestechung eines ausländischen
 Amtsträgers unterliegen den geltenden Regeln und Grundsätzen der jeweiligen
-Vertragspartei. Sie dürfen nicht von Erwägungen nationalen wirtschaftlichen
-Interesses, der möglichen Wirkung auf Beziehungen zu einem anderen Staat oder
-der Identität der beteiligten natürlichen oder juristischen Personen beeinflusst
-werden.
+Vertragspartei. Sie dürfen nicht von Erwägungen nationalen wirtschaftlichen Interesses, der möglichen Wirkung auf Beziehungen zu einem anderen Staat oder der
+Identität der beteiligten natürlichen oder juristischen Personen beeinflusst werden.
 Art. 6
 
 Verjährung
@@ -183,17 +181,17 @@ Art. 8
 
 Buchführung
 
-1. Zur wirksamen Bekämpfung der Bestechung ausländischer Amtsträger trifft
-jede Vertragspartei im Rahmen ihrer Gesetze und sonstigen Vorschriften in Bezug
-auf die Führung von Büchern und Aufzeichnungen, die Offenlegung von Jahresabschlüssen und die Grundsätze der Rechnungslegung und -prüfung die erforderlichen Massnahmen, um Gesellschaften, für die diese Gesetze und sonstigen
-Vorschriften gelten, zu verbieten, zum Zweck der Bestechung ausländischer Amtsträger oder der Geheimhaltung einer solchen Bestechung Konten einzurichten, die in
-den Büchern nicht erscheinen, Geschäfte zu tätigen, die in den Büchern nicht oder
-nur mit unzureichenden Angaben erscheinen, nicht existente Aufwendungen zu
-verbuchen, das Entstehen von Verbindlichkeiten mit falschen Angaben zu ihrem
-Grund zu verbuchen sowie falsche Belege zu benutzen.
-2. Jede Vertragspartei sieht für derartige Unterlassungen und Fälschungen in
-Bezug auf Bücher, Aufzeichnungen, Konten und Jahresabschlüsse solcher Gesellschaften wirksame, angemessene und abschreckende zivil-, verwaltungs- oder
-strafrechtliche Sanktionen vor.
+1. Zur wirksamen Bekämpfung der Bestechung ausländischer Amtsträger trifft jede
+Vertragspartei im Rahmen ihrer Gesetze und sonstigen Vorschriften in Bezug auf
+die Führung von Büchern und Aufzeichnungen, die Offenlegung von Jahresabschlüssen und die Grundsätze der Rechnungslegung und -prüfung die erforderlichen Massnahmen, um Gesellschaften, für die diese Gesetze und sonstigen Vorschriften gelten, zu verbieten, zum Zweck der Bestechung ausländischer Amtsträger
+oder der Geheimhaltung einer solchen Bestechung Konten einzurichten, die in den
+Büchern nicht erscheinen, Geschäfte zu tätigen, die in den Büchern nicht oder nur
+mit unzureichenden Angaben erscheinen, nicht existente Aufwendungen zu verbuchen, das Entstehen von Verbindlichkeiten mit falschen Angaben zu ihrem Grund
+zu verbuchen sowie falsche Belege zu benutzen.
+2. Jede Vertragspartei sieht für derartige Unterlassungen und Fälschungen in Bezug
+auf Bücher, Aufzeichnungen, Konten und Jahresabschlüsse solcher Gesellschaften
+wirksame, angemessene und abschreckende zivil-, verwaltungs- oder strafrechtliche
+Sanktionen vor.
 Art. 9
 
 Rechtshilfe
@@ -201,14 +199,14 @@ Rechtshilfe
 1. Jede Vertragspartei leistet einer anderen Vertragspartei in dem nach ihren Gesetzen sowie einschlägigen Verträgen und Vereinbarungen grösstmöglichen Umfang
 unverzügliche und wirksame Rechtshilfe in Ermittlungs- und Strafverfahren, die von
 einer Vertragspartei in Bezug auf Straftaten, die unter dieses Übereinkommen fallen,
-eingeleitet wurden, sowie in nichtstrafrechtlichen Verfahren, die unter dieses Über4
+eingeleitet wurden, sowie in nichtstrafrechtlichen Verfahren, die unter dieses Übereinkommen fallen und von einer Vertragspartei gegen eine juristische Person einge4
 
 Bekämpfung der Bestechung ausländischer
 Amtsträger im internationalen Geschäftsverkehr – Übereink.
 
 0.311.21
 
-einkommen fallen und von einer Vertragspartei gegen eine juristische Person eingeleitet wurden. Die ersuchte Vertragspartei unterrichtet die ersuchende Vertragspartei
+leitet wurden. Die ersuchte Vertragspartei unterrichtet die ersuchende Vertragspartei
 unverzüglich über gegebenenfalls zur Begründung des Rechtshilfeersuchens benötigte ergänzende Angaben oder Schriftstücke sowie, auf Anfrage, über den Stand
 und das Ergebnis des Rechtshilfeersuchens.
 2. Macht eine Vertragspartei die Rechtshilfe vom Vorliegen beidseitiger Strafbarkeit abhängig, so gilt die beidseitige Strafbarkeit als gegeben, wenn die Straftat,
@@ -218,11 +216,8 @@ Art. 10
 
 Auslieferung
 
-1. Bestechung eines ausländischen Amtsträgers gilt als eine in das Recht der
-Vertragsparteien und in die zwischen ihnen geschlossenen Auslieferungsverträge
-einbezogene, der Auslieferung unterliegende Straftat.
-2. Erhält eine Vertragspartei, welche die Auslieferung vom Bestehen eines
-Auslieferungsvertrags abhängig macht, ein Auslieferungsersuchen von einer anderen
+1. Bestechung eines ausländischen Amtsträgers gilt als eine in das Recht der Vertragsparteien und in die zwischen ihnen geschlossenen Auslieferungsverträge einbezogene, der Auslieferung unterliegende Straftat.
+2. Erhält eine Vertragspartei, welche die Auslieferung vom Bestehen eines Auslieferungsvertrags abhängig macht, ein Auslieferungsersuchen von einer anderen
 Vertragspartei, mit der sie keinen Auslieferungsvertrag hat, so kann sie dieses Übereinkommen als Rechtsgrundlage für die Auslieferung in Bezug auf die Straftat der
 Bestechung eines ausländischen Amtsträgers ansehen.
 3. Jede Vertragspartei trifft die erforderlichen Massnahmen, um sicherzustellen,
@@ -353,17 +348,6 @@ insgesamt
 in %
 der 10 grössten
 
-Vereinigte Staaten
-Deutschland
-Japan
-Frankreich
-Vereinigtes Königreich
-Italien
-Kanada
-Korea (1)
-Niederlande
-Belgien/Luxemburg
-
 287 118
 254 746
 212 665
@@ -397,9 +381,7 @@ Belgien/Luxemburg
 5,6 %
 5,4 %
 
-die 10 grössten insgesamt
-
-1 459 148
+die 10 grössten insgesamt 1 459 148
 
 81 %
 
@@ -423,9 +405,42 @@ Neuseeland
 Tschechische Republik***
 Griechenland
 Island
+
+2,4 %
+2,2 %
+2,0 %
+1,9 %
+1,5 %
+1,3 %
+1,2 %
+1,2 %
+1,1 %
+1,0 %
+0,7 %
+0,6 %
+0,4 %
+0,4 %
+0,4 %
+0,3 %
+0,3 %
+0,1 %
+
+Vereinigte Staaten
+Deutschland
+Japan
+Frankreich
+Vereinigtes Königreich
+Italien
+Kanada
+Korea (1)
+Niederlande
+Belgien/Luxemburg
+
 OECD insgesamt
 Anmerkungen:
 Quelle:
+
+8
 
 42 469
 40 395
@@ -447,44 +462,24 @@ Quelle:
 949
 1 801 661
 
-2,4 %
-2,2 %
-2,0 %
-1,9 %
-1,5 %
-1,3 %
-1,2 %
-1,2 %
-1,1 %
-1,0 %
-0,7 %
-0,6 %
-0,4 %
-0,4 %
-0,4 %
-0,3 %
-0,3 %
-0,1 %
-100 %
-
 * 1990–1995
 ** 1991–1996
 *** 1993–1996
 OECD, (1) IWF
 
-In Bezug auf Belgien/Luxemburg gilt: Handelsstatistiken für Belgien und Luxemburg liegen nur als gemeinsame Statistiken für beide Länder vor. Hinterlegt entweder
-8
+100 %
 
 Bekämpfung der Bestechung ausländischer
 Amtsträger im internationalen Geschäftsverkehr – Übereink.
 
 0.311.21
 
-Belgien oder Luxemburg seine Annahme-, Genehmigungs- oder Ratifikationsurkunde oder hinterlegen sowohl Belgien als auch Luxemburg ihre Annahme–,
-Genehmigungs- oder Ratifikationsurkunden, so wird im Sinne von Artikel 15 Ziffer 1 des Übereinkommens davon ausgegangen, dass eines der Länder mit den zehn
-grössten Exportanteilen seine Urkunde hinterlegt hat, und die gemeinsamen Exporte
-beider Länder werden auf die für das Inkrafttreten nach dieser Bestimmung erforderlichen 60 % der zusammengerechneten Gesamtexporte dieser zehn Länder
-angerechnet.
+In Bezug auf Belgien/Luxemburg gilt: Handelsstatistiken für Belgien und Luxemburg liegen nur als gemeinsame Statistiken für beide Länder vor. Hinterlegt entweder
+Belgien oder Luxemburg seine Annahme-, Genehmigungs- oder Ratifikationsurkunde oder hinterlegen sowohl Belgien als auch Luxemburg ihre Annahme–, Genehmigungs- oder Ratifikationsurkunden, so wird im Sinne von Artikel 15 Ziffer 1 des
+Übereinkommens davon ausgegangen, dass eines der Länder mit den zehn grössten
+Exportanteilen seine Urkunde hinterlegt hat, und die gemeinsamen Exporte beider
+Länder werden auf die für das Inkrafttreten nach dieser Bestimmung erforderlichen
+60 % der zusammengerechneten Gesamtexporte dieser zehn Länder angerechnet.
 
 9
 
@@ -492,11 +487,13 @@ angerechnet.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich des Übereinkommens am 17. November 2003
+Geltungsbereich am 30. April 20093
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Argentinien
 Australien
@@ -506,9 +503,11 @@ Bulgarien
 Chile
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich*
 Griechenland
+Irland
 Island
 Italien
 Japan
@@ -527,168 +526,168 @@ Schweiz*
 Slowakei
 Slowenien
 Spanien
+Südafrika
 Tschechische Republik
 Türkei
 Ungarn
-Vereinigte Staaten
-Vereinigtes Königreich
 
 8. Februar
+2001
 18. Oktober
+1999
 27. Juli
+1999
 24. August
-22. Dezember
+2000
+22. Dezember 1998
 18. April
-5. September
-10. November
-10. Dezember
+2001
+5. September 2000
+10. November 1998
+23. November 2004 B
+10. Dezember 1998
 31. Juli
+2000
 5. Februar
+1999
+22. September 2003
 17. August
-15. Dezember
+1998
+15. Dezember 2000
 13. Oktober
-17. Dezember
+1998
+17. Dezember 1998
 4. Januar
+1999
 21. März
+2001
 27. Mai
+1999
 25. Juni
+2001
 12. Januar
-18. Dezember
+2001
+18. Dezember 1998
 20. Mai
-8. September
-23. November
+1999
+8. September 2000
+23. November 2000
 8. Juni
+1999
 31. Mai
-24. September
-6. September
+2000
+24. September 1999
+6. September 2001 B
 14. Januar
+2000
+19. Juni
+2007 B
 21. Januar
+2000
 26. Juli
-4. Dezember
-8. Dezember
-14. Dezember
+2000
+4. Dezember 1998
 
-*
+9. April
+2001
+17. Dezember 1999
+25. September 1999
+23. Oktober
+2000
+20. Februar
+1999
+17. Juni
+2001
+4. November 2000
+15. Februar
+1999
+22. Januar
+2005
+15. Februar
+1999
+29. September 2000
+6. April
+1999
+21. November 2003
+15. Februar
+1999
+13. Februar
+2001
+15. Februar
+1999
+15. Februar
+1999
+5. März
+1999
+20. Mai
+2001
+26. Juli
+1999
+24. August
+2001
+13. März
+2001
+16. Februar
+1999
+19. Juli
+1999
+7. November 2000
+22. Januar
+2001
+7. August
+1999
+30. Juli
+2000
+23. November 1999
+5. November 2001
+4. März
+2000
+18. August
+2007
+21. März
+2000
+24. September 2000
+15. Februar
+1999
+
+3
 
 10
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-2001
-1999
-1999
-2000
-1998
-2001
-2000
-1998
-1998
-2000
-1999
-1998
-2000
-1998
-1998
-1999
-2001
-1999
-2001
-2001
-1998
-1999
-2000
-2000
-1999
-2000
-1999
-2001 B
-2000
-2000
-2000
-1998
-1998
-1998
-
-9. April
-17. Dezember
-25. September
-23. Oktober
-20. Februar
-17. Juni
-4. November
-15. Februar
-15. Februar
-29. September
-6. April
-15. Februar
-13. Februar
-15. Februar
-15. Februar
-5. März
-20. Mai
-26. Juli
-24. August
-13. März
-16. Februar
-19. Juli
-7. November
-22. Januar
-7. August
-30. Juli
-23. November
-5. November
-4. März
-21. März
-24. September
-15. Februar
-15. Februar
-15. Februar
-
-2001
-1999
-1999
-2000
-1999
-2001
-2000
-1999
-1999
-2000
-1999
-1999
-2001
-1999
-1999
-1999
-2001
-1999
-2001
-2001
-1999
-1999
-2000
-2001
-1999
-2000
-1999
-2001
-2000
-2000
-2000
-1999
-1999
-1999
-
-Die Vorbehalte und Erklärungen, mit Ausnahmen der Schweiz, werden in der AS nicht
-veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des
-Organisation for Economic Cooperation and Development (OECD): http://www.oecd.org
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+0.311.21
 
 Bekämpfung der Bestechung ausländischer
 Amtsträger im internationalen Geschäftsverkehr – Übereink.
 
-0.311.21
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigte Staaten
+Vereinigtes Königreich
+
+8. Dezember 1998
+14. Dezember 1998
+
+15. Februar
+15. Februar
+
+*
+
+1999
+1999
+
+Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
+nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite
+der Organisation for Economic Cooperation and Development (OECD): www.oecd.org
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
 
 Erklärung
 Schweiz

@@ -4,8 +4,8 @@ sr: "0.311.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/629"
 title: "Convenzione del 17 dicembre 1997 sulla lotta alla corruzione di pubblici ufficiali stranieri nelle operazioni economiche internazionali (con all.)"
 lang: "it"
-version: "2000-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20000730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20000730-it-pdf-a.pdf"
+version: "2009-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20090430/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20090430-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 dicembre 19992
 Ratificata con strumenti depositati dalla Svizzera il 31 maggio 2000
 Entrata in vigore per la Svizzera il 30 luglio 2000
 
-(Stato 2 dicembre 2003)
+(Stato 30 aprile 2009)
 
 Preambolo
 Le Parti,
@@ -30,9 +30,8 @@ internazionali, ivi comprese le operazioni commerciali e gli investimenti, che d
 serie preoccupazioni morali e politiche, mina la corretta gestione degli affari pubblici e lo sviluppo economico e altera le condizioni internazionali in materia di concorrenza;
 considerando che la responsabilità della lotta contro la corruzione nelle operazioni
 economiche internazionali incombe a tutti i Paesi;
-vista la Raccomandazione in versione riveduta sulla lotta alla corruzione nelle
-operazioni economiche internazionali, adottata dal Consiglio dell’Organizzazione
-per la cooperazione e lo sviluppo economico (OCSE) il 23 maggio 1997, C(97)123/
+vista la Raccomandazione in versione riveduta sulla lotta alla corruzione nelle operazioni economiche internazionali, adottata dal Consiglio dell’Organizzazione per la
+cooperazione e lo sviluppo economico (OCSE) il 23 maggio 1997, C(97)123/
 FINAL, che, fra l’altro, ha invocato misure efficaci per scoraggiare, prevenire e
 combattere la corruzione di pubblici ufficiali stranieri in relazione alle operazioni
 economiche internazionali, ed in particolare la pronta incriminazione di tale corruzione in maniera efficace e coordinata in conformità agli elementi comuni concordati di cui alla citata Raccomandazione ed ai principi giurisdizionali e agli altri principi
@@ -68,28 +67,20 @@ Art. 1
 
 Reato di corruzione di pubblici ufficiali stranieri
 
-1. Ciascuna Parte deve adottare le misure necessarie affinché la propria legge
-consideri come illecito penale il fatto di chi intenzionalmente offra, prometta o dia
-qualsiasi indebito beneficio pecuniario o di altra natura, direttamente o per mezzo di
+1. Ciascuna Parte deve adottare le misure necessarie affinché la propria legge consideri come illecito penale il fatto di chi intenzionalmente offra, prometta o dia qualsiasi indebito beneficio pecuniario o di altra natura, direttamente o per mezzo di
 intermediari, ad un pubblico ufficiale straniero, per lui o per un terzo, affinché l’ufficiale compia o si astenga dal compiere atti in relazione a doveri d’ufficio, per conseguire o conservare un affare o un altro vantaggio indebito nell’ambito del commercio internazionale.
-2. Ciascuna Parte deve adottare le misure necessarie per stabilire che rendersi
-complice di un atto di corruzione di un pubblico ufficiale straniero, inclusi
-l’istigazione, il favoreggiamento o l’autorizzazione a compiere tale atto, costituiscono illecito penale. Il tentativo e l’associazione ai fini della corruzione di un pubblico
-ufficiale straniero devono essere considerati illeciti penali nella misura in cui lo
-siano il tentativo e l’associazione ai fini della corruzione di un pubblico ufficiale
-della predetta Parte.
-3. I reati di cui ai precedenti paragrafi 1 e 2 sono qui di seguito denominati
-«corruzione di pubblico ufficiale straniero».
-4.
-
-Ai fini della presente Convenzione:
+2. Ciascuna Parte deve adottare le misure necessarie per stabilire che rendersi complice di un atto di corruzione di un pubblico ufficiale straniero, inclusi l’istigazione,
+il favoreggiamento o l’autorizzazione a compiere tale atto, costituiscono illecito
+penale. Il tentativo e l’associazione ai fini della corruzione di un pubblico ufficiale
+straniero devono essere considerati illeciti penali nella misura in cui lo siano il
+tentativo e l’associazione ai fini della corruzione di un pubblico ufficiale della
+predetta Parte.
+3. I reati di cui ai precedenti paragrafi 1 e 2 sono qui di seguito denominati «corruzione di pubblico ufficiale straniero».
+4. Ai fini della presente Convenzione:
 a.
 
-l’espressione «pubblico ufficiale straniero» indica qualsiasi persona,
-nominata od eletta, che esercita una funzione legislativa, amministrativa o
-giudiziaria in un Paese straniero, qualsiasi persona che esercita una funzione
-pubblica per un Paese straniero o per un ente pubblico o un’impresa pubblica di tale Paese e qualsiasi funzionario o agente di un’organizzazione
-internazionale pubblica;
+l’espressione «pubblico ufficiale straniero» indica qualsiasi persona, nominata od eletta, che esercita una funzione legislativa, amministrativa o giudiziaria in un Paese straniero, qualsiasi persona che esercita una funzione pubblica per un Paese straniero o per un ente pubblico o un’impresa pubblica di
+tale Paese e qualsiasi funzionario o agente di un’organizzazione internazionale pubblica;
 
 b.
 
@@ -109,7 +100,7 @@ pubblico ufficiale straniero.
 2
 
 Lotta alla corruzione di pubblici ufficiali stranieri
-nelle operazioni economiche internazionali – Conv.
+nelle operazioni economiche internazionali. Conv.
 
 Art. 3
 
@@ -122,22 +113,22 @@ penali efficaci, proporzionate e dissuasive. La gamma delle sanzioni applicabili
 essere comparabile con quella prevista per la corruzione di pubblici ufficiali della
 Parte interessata e deve, nel caso di persone fisiche, comprendere pene privative
 della libertà sufficienti a consentire un’assistenza giudiziaria efficace e l’estradizione.
-2. Nel caso in cui, secondo il sistema giuridico di una Parte, la responsabilità
-penale non è applicabile alle persone giuridiche, la Parte in questione deve assicurare che le persone giuridiche siano passibili di sanzioni non penali efficaci, proporzionate e dissuasive, incluse le sanzioni pecuniarie, in caso di corruzione di pubblico
-ufficiale straniero.
+2. Nel caso in cui, secondo il sistema giuridico di una Parte, la responsabilità penale
+non è applicabile alle persone giuridiche, la Parte in questione deve assicurare che le
+persone giuridiche siano passibili di sanzioni non penali efficaci, proporzionate e
+dissuasive, incluse le sanzioni pecuniarie, in caso di corruzione di pubblico ufficiale
+straniero.
 3. Ciascuna Parte deve adottare le misure necessarie affinché la «tangente» e i
 proventi derivanti dalla corruzione di un pubblico ufficiale straniero, o beni il cui
 valore corrisponde a quello di tali proventi, siano soggetti a sequestro e a confisca o
 affinché sanzioni pecuniarie di simile effetto siano applicabili.
-4. Ciascuna Parte deve prendere in considerazione l’applicazione di ulteriori
-sanzioni civili o amministrative nei confronti di una persona soggetta a sanzione per
+4. Ciascuna Parte deve prendere in considerazione l’applicazione di ulteriori sanzioni civili o amministrative nei confronti di una persona soggetta a sanzione per
 corruzione di pubblico ufficiale straniero.
 Art. 4
 
 Giurisdizione
 
-1. Ciascuna Parte deve adottare le misure necessarie per stabilire la propria giurisdizione in materia di corruzione di pubblico ufficiale straniero quando il reato è
-commesso in tutto o in parte sul proprio territorio.
+1. Ciascuna Parte deve adottare le misure necessarie per stabilire la propria giurisdizione in materia di corruzione di pubblico ufficiale straniero quando il reato è commesso in tutto o in parte sul proprio territorio.
 2. Ciascuna Parte che persegua i propri cittadini per reati commessi all’estero deve
 adottare le misure necessarie per stabilire la propria giurisdizione relativamente alla
 corruzione di pubblico ufficiale straniero secondo gli stessi principi.
@@ -189,14 +180,13 @@ passività il cui oggetto sia indicato in modo scorretto e l’uso di documenti 
 parte di imprese soggette a dette leggi e regolamenti, allo scopo di corrompere
 pubblici ufficiali stranieri o di occultare tale corruzione.
 2. Ciascuna Parte deve prevedere sanzioni civili, amministrative o penali efficaci,
-proporzionate e dissuasive per tali omissioni e falsificazioni di libri e scritture
-contabili e di comunicazioni finanziarie di tali imprese.
+proporzionate e dissuasive per tali omissioni e falsificazioni di libri e scritture contabili e di comunicazioni finanziarie di tali imprese.
 Art. 9
 
 Mutua assistenza giudiziaria
 
-1. Ciascuna Parte, nella massima misura consentita dalle proprie leggi e dai trattati
-e accordi internazionali di cui è partecipe, deve prestare alle altre Parti pronta ed
+1. Ciascuna Parte, nella massima misura consentita dalle proprie leggi e dai trattati e
+accordi internazionali di cui è partecipe, deve prestare alle altre Parti pronta ed
 efficace assistenza giudiziaria ai fini di indagini e procedimenti penali avviati da una
 Parte in merito a reati di cui alla presente Convenzione nonché ai fini di procedimenti non penali di cui alla presente Convenzione avviati da una Parte contro una
 persona giuridica. La Parte richiesta informa senza ritardo la Parte richiedente su
@@ -211,7 +201,7 @@ penale nell’ambito della presente Convenzione invocando il segreto bancario.
 4
 
 Lotta alla corruzione di pubblici ufficiali stranieri
-nelle operazioni economiche internazionali – Conv.
+nelle operazioni economiche internazionali. Conv.
 
 Art. 10
 
@@ -220,8 +210,7 @@ Art. 10
 Estradizione
 
 1. La corruzione di pubblico ufficiale straniero deve essere considerata inclusa tra i
-reati che danno luogo a estradizione secondo le leggi nazionali delle Parti e le
-Convenzioni di estradizione in vigore tra di esse.
+reati che danno luogo a estradizione secondo le leggi nazionali delle Parti e le Convenzioni di estradizione in vigore tra di esse.
 2. Se una Parte che subordina l’estradizione all’esistenza di una Convenzione di
 estradizione riceve una richiesta di estradizione da un’altra Parte con la quale non è
 vincolata da una Convenzione di estradizione, essa può considerare la presente
@@ -231,9 +220,8 @@ cittadini o poterli perseguire per il reato di corruzione di pubblico ufficiale 
 Una Parte che rifiuta la richiesta di estradizione di una persona per corruzione di
 pubblico ufficiale straniero solo per il fatto che la persona è un suo cittadino, deve
 sottoporre il caso alle proprie autorità competenti ai fini dell’azione penale.
-4. L’estradizione per corruzione di pubblico ufficiale straniero è soggetta alle
-condizioni stabilite dal diritto interno e dalle convenzioni e dagli accordi applicabili
-di ciascuna Parte. Se una Parte subordina l’estradizione all’esistenza di una doppia
+4. L’estradizione per corruzione di pubblico ufficiale straniero è soggetta alle condizioni stabilite dal diritto interno e dalle convenzioni e dagli accordi applicabili di
+ciascuna Parte. Se una Parte subordina l’estradizione all’esistenza di una doppia
 incriminazione, tale condizione sarà considerata adempiuta se il reato per il quale
 l’estradizione è richiesta rientra nel campo di applicazione dell’articolo 1 della
 presente Convenzione.
@@ -291,13 +279,14 @@ documento allegato, e che rappresentano tra di loro almeno il 60 per cento del t
 delle esportazioni dei detti 10 Paesi, avranno depositato i loro strumenti di accettazione, approvazione o ratifica. Per ciascun Paese firmatario che depositerà il proprio
 strumento successivamente alla suddetta entrata in vigore la Convenzione entrerà in
 vigore il 60° giorno successivo alla data di tale deposito.
-2. Se alla data del 31 dicembre 1998 la Convenzione non sarà entrata in vigore
-secondo quanto stabilito nel paragrafo 1, qualunque Stato firmatario che avrà depositato il proprio strumento di accettazione, approvazione o ratifica potrà dichiarare per
-iscritto al depositario di essere pronto ad accettare l’entrata in vigore della Convenzione secondo quanto disposto dal presento paragrafo. La Convenzione entrerà in vigore
-per il predetto firmatario il 60° giorno successivo alla data in cui sarà stata depositata
-una tale dichiarazione da parte di almeno due Paesi firmatari. Per ciascun Paese firmatario che depositerà una tale dichiarazione successivamente alla suddetta entrata in
-vigore la Convenzione entrerà in vigore il 60° giorno successivo alla data di siffatto
-deposito.
+2. Se alla data del 31 dicembre 1998 la Convenzione non sarà entrata in vigore secondo quanto stabilito nel paragrafo 1, qualunque Stato firmatario che avrà depositato il
+proprio strumento di accettazione, approvazione o ratifica potrà dichiarare per iscritto
+al depositario di essere pronto ad accettare l’entrata in vigore della Convenzione
+secondo quanto disposto dal presento paragrafo. La Convenzione entrerà in vigore per
+il predetto firmatario il 60° giorno successivo alla data in cui sarà stata depositata una
+tale dichiarazione da parte di almeno due Paesi firmatari. Per ciascun Paese firmatario
+che depositerà una tale dichiarazione successivamente alla suddetta entrata in vigore la
+Convenzione entrerà in vigore il 60° giorno successivo alla data di siffatto deposito.
 Art. 16
 
 Modifiche
@@ -312,7 +301,7 @@ ratifica, accettazione o approvazione di tutte le Parti o alle altre condizioni 
 6
 
 Lotta alla corruzione di pubblici ufficiali stranieri
-nelle operazioni economiche internazionali – Conv.
+nelle operazioni economiche internazionali. Conv.
 
 Art. 17
 
@@ -354,6 +343,17 @@ in %
 dei 10 principali Stati
 OCSE
 
+Stati Uniti
+Germania
+Giappone
+Francia
+Regno Unito
+Italia
+Canada
+Corea (1)
+Paesi Bassi
+Belgio-Lussemburgo
+
 287 118
 254 746
 212 665
@@ -387,56 +387,15 @@ OCSE
 5,6 %
 5,4 %
 
-459
+Totale dei 10 principali
+Stati
 
-148
+1 459 148
 
 81 %
 
-42
-40
-36
-34
-27
-24
-22
-21
-19
-17
-12
-10
+100 %
 
-469
-395
-710
-233
-194
-145
-432
-666
-217
-296
-652
-801
-8 027
-6 795
-6 663
-6 263
-4 606
-949
-
-Stati Uniti
-Germania
-Giappone
-Francia
-Regno Unito
-Italia
-Canada
-Corea (1)
-Paesi Bassi
-Belgio-Lussemburgo
-Totale dei 10 principali
-Stati
 Spagna
 Svizzera
 Svezia
@@ -452,26 +411,30 @@ Portogallo
 Turchia*
 Ungheria**
 Nuova Zelanda
-Repubblica Ceca ***
+Repubblica Ceca***
 Grecia
 Islanda
-Totale OCSE
-Note:
-Fonte:
 
-8
+42 469
+40 395
+36 710
+34 233
+27 194
+24 145
+22 432
+21 666
+19 217
+17 296
+12 652
+10 801
+8 027
+6 795
+6 663
+6 263
+4 606
+949
 
-1
-
-1 801
-* 1990–1995
-** 1991–1996
-*** 1993–1996
-OCSE, (1) FMI
-
-661
-
-2,4 %
+,4 %
 2,2 %
 2,0 %
 1,9 %
@@ -489,12 +452,24 @@ OCSE, (1) FMI
 0,3 %
 0,3 %
 0,1 %
-100 %
+
+1 801 661
 
 100 %
+
+Totale OCSE
+Note:
+Fonte:
+
+8
+
+* 1990–1995
+** 1991–1996
+*** 1993–1996
+OCSE, (1) FMI
 
 Lotta alla corruzione di pubblici ufficiali stranieri
-nelle operazioni economiche internazionali – Conv.
+nelle operazioni economiche internazionali. Conv.
 
 0.311.21
 
@@ -514,13 +489,11 @@ esportazioni di detti 10 Stati, necessario all’entrata in vigore della present
 
 Repressione di taluni reati
 
-Campo di applicazione della convenzione il 17 novembre 2003
+Campo di applicazione il 30 aprile 20093
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-
-Entrata in vigore
 
 Argentina
 Australia
@@ -529,14 +502,17 @@ Belgio
 Brasile*
 Bulgaria
 Canada
+Ceca, Repubblica
 Cile
 Corea (Sud)
 Danimarca
+Estonia
 Finlandia
 Francia*
 Germania
 Giappone
 Grecia
+Irlanda
 Islanda
 Italia
 Lussemburgo
@@ -547,76 +523,91 @@ Paesi Bassi
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Slovacchia
 Slovenia
 Spagna
 Stati Uniti
+Sudafrica
 Svezia
 Svizzera*
-Turchia
-Ungheria
 
-8 febbraio 2001
+8 febbraio
 18 ottobre
-1999
 20 maggio
-1999
 27 luglio
-1999
 24 agosto
-2000
 22 dicembre
-1998
 17 dicembre
-1998
-18 aprile
-2001
-4 gennaio 1999
-5 settembre 2000
-10 dicembre
-1998
-31 luglio
-2000
-10 novembre
-1998
-13 ottobre
-1998
-5 febbraio 1999
-17 agosto
-1998
-15 dicembre
-2000
-21 marzo
-2001
-27 maggio
-1999
-18 dicembre
-1998
-25 giugno
-2001
-12 gennaio
-2001
-8 settembre 2000
-23 novembre
-2000
-14 dicembre
-1998
 21 gennaio
-2000
+18 aprile
+4 gennaio
+5 settembre
+23 novembre
+10 dicembre
+31 luglio
+10 novembre
+13 ottobre
+5 febbraio
+22 settembre
+17 agosto
+15 dicembre
+21 marzo
+27 maggio
+18 dicembre
+25 giugno
+12 gennaio
+8 settembre
+23 novembre
+14 dicembre
 24 settembre
-1999
-6 settembre 2001 A
+6 settembre
 14 gennaio
-2000
-8 dicembre 1998
+8 dicembre
+19 giugno
 8 giugno
-1999
 31 maggio
+
+3
+
+10
+
+Entrata in vigore
+
+2001
+1999
+1999
+1999
 2000
-26 luglio
+1998
+1998
 2000
-4 dicembre 1998
+2001
+1999
+2000
+2004 A
+1998
+2000
+1998
+1998
+1999
+2003
+1998
+2000
+2001
+1999
+1998
+2001
+2001
+2000
+2000
+1998
+1999
+2001 A
+2000
+1998
+2007 A
+1999
+2000
 
 9 aprile
 17 dicembre
@@ -625,14 +616,17 @@ Ungheria
 23 ottobre
 20 febbraio
 15 febbraio
+21 marzo
 17 giugno
 5 marzo
 4 novembre
+22 gennaio
 15 febbraio
 29 settembre
 15 febbraio
 15 febbraio
 6 aprile
+21 novembre
 15 febbraio
 13 febbraio
 20 maggio
@@ -643,65 +637,88 @@ Ungheria
 7 novembre
 22 gennaio
 15 febbraio
-21 marzo
 23 novembre
 5 novembre
 4 marzo
 15 febbraio
+18 agosto
 7 agosto
 30 luglio
-24 settembre
-15 febbraio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2001
+1999
+1999
+1999
+2000
+1999
+1999
+2000
+2001
+1999
+2000
+2005
+1999
+2000
+1999
+1999
+1999
+2003
+1999
+2001
+2001
+1999
+1999
+2001
+2001
+2000
+2001
+1999
+1999
+2001
+2000
+1999
+2007
+1999
+2000
+
+0.311.21
+
+Lotta alla corruzione di pubblici ufficiali stranieri
+nelle operazioni economiche internazionali. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Turchia
+Ungheria
+
+26 luglio
+4 dicembre
 
 *
 
-10
+Entrata in vigore
 
-2001
-1999
-1999
-1999
 2000
-1999
-1999
-2001
-1999
-2000
-1999
-2000
-1999
-1999
-1999
-1999
-2001
-2001
-1999
-1999
-2001
-2001
-2000
-2001
-1999
-2000
-1999
-2001
-2000
-1999
-1999
-2000
+1998
+
+24 settembre
+15 febbraio
+
 2000
 1999
 
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quella della Svizzera, non sono pubblicate
-nella RU. I testi francese e inglese possono essere consultati sul sito internet
+nella RU. I testi francese e inglese possono essere consultati sul sito Internet
 dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE):
 http://www.oecd.org oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-Lotta alla corruzione di pubblici ufficiali stranieri
-nelle operazioni economiche internazionali – Conv.
-
-0.311.21
 
 Dichiarazione
 Svizzera
