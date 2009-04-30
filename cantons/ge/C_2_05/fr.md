@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176383/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/176384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 15 juin 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale);
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale);
 vu l’ordonnance fédérale sur la formation professionnelle, du 19 novembre 2003,
 décrète ce qui suit :
 
@@ -58,7 +58,7 @@ h) corriger un éventuel déséquilibre sur le marché de la formation professio
 i) développer la qualité de la formation et les innovations dans celle-ci.
 3 L’Etat encourage par des subventions et d’autres mesures les buts mentionnés aux lettres a à i de l’alinéa 2 du présent article.
 Art. 4 Autorités compétentes
-1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique (ci-après : le département) comme département
+1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique (ci-après : département) comme département
 compétent chargé de l’exécution de la loi fédérale et des dispositions d’application.
 2 Sont réservées les compétences dévolues par la loi à d’autres autorités ou aux organisations du monde du travail.
 Art. 5 Organe d’application
@@ -386,7 +386,7 @@ b) manque à ses obligations légales;
 c) dispense une formation à la pratique professionnelle incomplète ou insuffisante;
 d) présente des conditions générales de formation qui mettent en danger la santé, la sécurité, la moralité ou l’intégrité personnelle.
 
-Titre VII Financement et fonds
+Titre VII Financement et fondation(5)
 Chapitre I Financement
 Art. 56 Principes de financement
 1 La Confédération participe au financement de la formation professionnelle initiale, supérieure et continue à des fins professionnelles, sous forme de forfaits versés au canton.
@@ -407,17 +407,19 @@ professionnelles.
 Art. 59 Contributions intercantonales
 La participation financière du canton en matière de contributions intercantonales est régie par les conventions intercantonales.
 
-Chapitre II Fonds en faveur de la formation professionnelle et continue
+Chapitre II Fondation en faveur de la formation professionnelle et continue(5)
 Art. 60 Constitution et but
-1 Il est constitué un fonds destiné à participer financièrement aux actions en faveur de la formation professionnelle et de la formation continue des travailleurs et des travailleuses (ciaprès : fonds).
-2 Le fonds participe financièrement aux actions visées à l’alinéa 1 qu’entreprennent :
+1 Sous le nom de « Fondation en faveur de la formation professionnelle et continue » (ci-après : la fondation), il est créé une fondation de droit public destinée à participer
+financièrement aux actions en faveur de la formation professionnelle et de la formation continue des travailleurs et des travailleuses. Dotée de la personnalité juridique, la fondation est
+placée sous le contrôle du Conseil d'Etat. (5)
+2 La fondation (5) participe financièrement aux actions visées à l’alinéa 1 qu’entreprennent :
 a) paritairement les associations professionnelles;
 b) les associations professionnelles qui font un effort particulier pour améliorer la formation professionnelle et faciliter la formation continue;
 c) l’Etat, les collectivités publiques qui en dépendent et les établissements de droit public en faveur de leur personnel;
 d) les entreprises privées à titre individuel, dont le secteur d’activité n’est pas couvert par une ou plusieurs associations professionnelles, pour autant qu'elles passent par une
 organisation paritaire.
 3 La participation financière prévue à l’alinéa 2, lettre d, n’intervient qu’à titre exceptionnel et sous les conditions définies par voie réglementaire, pour autant que l’entreprise privée soit
-astreinte au paiement de la cotisation au fonds en qualité d’employeur ou d'employeuse au sens de l’article 62 de la présente loi.
+astreinte au paiement de la cotisation à la fondation(5) en qualité d’employeur ou d'employeuse au sens de l’article 62 de la présente loi.
 4 Par actions entreprises au sens de l’alinéa 2, lettres a, b et d, il faut entendre toutes mesures prises qui ne relèvent pas du budget de l’Etat en application de dispositions légales
 impératives, notamment :
 a) frais de cours interentreprises ou de cours dispensés dans des lieux de formation comparables, tels que définis par le conseil interprofessionnel pour la formation, non couverts
@@ -430,26 +432,26 @@ f) mesures d’aide à la formation continue à des fins professionnelles ou à 
 fédérales;
 g) information paritaire donnée aux personnes en formation;
 h) actions de promotion pour la formation professionnelle et continue;
-i) mesures incitatives visant à une qualification professionnelle.
 
+i) mesures incitatives visant à une qualification professionnelle.
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte
 contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la solidarité et de l'emploi. (2)
-Art. 61 Ressources du fonds
-1 Les ressources du fonds sont constituées par :
+Art. 61 Ressources de la fondation (5)
+1 Les ressources de la fondation (5) sont constituées par :
 a) une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
 b) une subvention inscrite chaque année au budget de l’Etat.
-2 Les ressources du fonds sont fixées chaque année en fonction des besoins réels définis par la direction du fonds. Le montant des ressources ainsi arrêté ne doit pas dépasser 5‰ de
-la masse salariale générale.
+2 Les ressources de la fondation (5) sont fixées chaque année en fonction des besoins réels définis par la direction de la fondation (5). Le montant des ressources ainsi arrêté ne doit
+pas dépasser 5‰ de la masse salariale générale.
 3 La subvention est fixée par le Conseil d’Etat selon le taux suivant :
-a) 30% lorsque le montant des ressources nécessaires pour couvrir les besoins du fonds est inférieur ou égal à 2‰ de la masse salariale générale;
-b) 40% lorsque le montant des ressources nécessaires pour couvrir les besoins du fonds se situe entre 2 et 5‰ de la masse salariale générale.
+a) 30% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation (5) est inférieur ou égal à 2‰ de la masse salariale générale;
+b) 40% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation (5) se situe entre 2 et 5‰ de la masse salariale générale.
 4 La cotisation est fixée par le Conseil d’Etat, conformément à l’article 63, après déduction de la subvention telle qu’elle est déterminée à l’alinéa 3.
 5 En cas d’excédent des ressources, le montant de la subvention dépassant les taux prévus à l’alinéa 3 est rétrocédé à l’Etat. Il est tenu compte du solde de cet excédent pour la
 fixation de la cotisation de l’exercice suivant.
-6 Le versement au fonds libère les employeurs et les employeuses des prestations aux fonds fédéraux de branches dans le respect des dispositions de la loi fédérale.
+6 Le versement à la fondation (5) libère les employeurs et les employeuses des prestations aux fonds fédéraux de branches dans le respect des dispositions de la loi fédérale.
 Art. 62 Affiliation
 Sont astreints à la cotisation, au sens de l’article 61, alinéa 1, lettre a, les employeurs et les employeuses tenus de s’affilier à une caisse d’allocations familiales et astreints au paiement
-de contributions, conformément aux articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1 er mars 1996 (ci-après : loi sur les allocations familiales).
+de contributions, conformément aux articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1 er mars 1996 (ci-après : la loi sur les allocations familiales).
 Art. 63 Fixation de la cotisation
 1 La cotisation est fixée chaque année par le Conseil d’Etat en francs par salarié et salariée.
 2 Sont considérées comme personnes salariées, au sens de l’alinéa 1, toutes les personnes occupées par un employeur ou une employeuse visé à l’article 62 au mois de décembre de
@@ -458,7 +460,7 @@ l’année précédant la fixation de la cotisation par le Conseil d’Etat.
 fixées par le règlement.
 Art. 64 Organes chargés de la perception
 1 La cotisation est perçue par les caisses d’allocations familiales regroupant les employeurs et employeuses visés à l’article 62.
-2 Le règlement fixe les modalités de la perception et du transfert des montants prélevés à la direction du fonds.
+2 Le règlement fixe les modalités de la perception et du transfert des montants prélevés à la direction de la fondation (5).
 Art. 65 Compétences relatives à la procédure
 Les caisses d’allocations familiales, fonctionnant en tant qu’organes chargés de la perception en vertu de l’article 64 de la loi, sont compétentes pour :
 a) constater l’assujettissement ou l’exemption des employeurs ou des employeuses au sens de l’article 62 et rendre les décisions y relatives;
@@ -474,19 +476,21 @@ Art. 66 Recours et force exécutoire des décisions
 d’allocations familiales qui n’ont pas fait l’objet d’un recours dans les 30 jours suivant leur notification.
 Art. 67 Couverture des frais de perception
 1 Les frais administratifs de perception sont inclus dans la cotisation.
-2 Les organes chargés de la perception facturent les frais effectifs à l’administration du fonds.
+2 Les organes chargés de la perception facturent les frais effectifs à l’administration de la fondation (5).
 Art. 68 Obligation de renseigner de l’employeur ou l'employeuse
 L’employeur ou l'employeuse doit fournir tous les renseignements nécessaires notamment à l’assujettissement, à la fixation et à la perception de la cotisation.
-Art. 69 Direction du fonds
-1 Le fonds est géré par un organe tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et de
-travailleuses.
+Art. 69 Direction de la fondation (5)
+1 La fondation (5) est gérée par un organe tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et
+de travailleuses.
 2 Un règlement fixe les conditions de constitution et de fonctionnement de cet organe.
 Art. 70 Conditions de prise en charge des mesures
-1 La direction du fonds reçoit les demandes en vue des participations financières prévues à l’article 60, alinéa 2.
-2 L’unanimité des parties est requise pour l’acceptation par la direction du fonds des requêtes présentées.
-3 La direction du fonds établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
+1 La direction de la fondation (5) reçoit les demandes en vue des participations financières prévues à l’article 60, alinéa 2.
+2 L’unanimité des parties est requise pour l’acceptation par la direction de la fondation (5) des requêtes présentées.
+3 La direction de la fondation (5) établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
 Art. 71 Recours
-Les décisions de la direction du fonds peuvent faire l’objet d’un recours auprès du Tribunal administratif.
+Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès du Tribunal administratif.
+Art. 71A(5) Approbation des statuts
+Les statuts de la fondation, tels qu'ils ont été adoptés par les membres de la fondation le 7 octobre 2008, sont approuvés.
 
 Titre VIII Autorités administratives et consultatives
 Art. 72 Département
@@ -511,13 +515,13 @@ Art. 74 Conseil interprofessionnel pour la formation (CIF)
 formation continue des adultes.
 2 Les compétences du conseil interprofessionnel pour la formation s’étendent à l’ensemble des professions et des filières de formation régies par la loi fédérale ainsi que par la
 présente loi.
+
 3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés pour 4 ans par le Conseil d’Etat, soit :
 a) 10 personnes représentant les associations professionnelles d’employeurs et d'employeuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des
 milieux de la formation;
 b) 10 personnes représentant les associations professionnelles de travailleurs et de travailleuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant
 des milieux de la formation;
 c) 10 personnes représentant l’Etat choisies au sein des départements et des établissements de droit public concernés.
-
 Art. 75 Bureau et secrétariat du conseil interprofessionnel pour la formation
 1 Le conseil interprofessionnel pour la formation désigne pour 2 ans un bureau de 9 membres, composé de :
 a) 3 personnes représentant les associations professionnelles d'employeurs et d'employeuses et une personne suppléante;
@@ -598,13 +602,13 @@ différends de droit civil entre un employeur ou une employeuse et une personne 
 
 Chapitre II Dispositions pénales et disciplinaires
 Art. 85 Infractions à la loi et abus de titres
+
 1 Est puni de l’amende quiconque :
 a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente .
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
-
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
 Art. 86 Compétences pénales
 1 Le Tribunal de police connaît des infractions à la loi fédérale sur la formation professionnelle, à son ordonnance d’exécution, aux dispositions de la présente loi et de son règlement
@@ -679,11 +683,12 @@ e) il encourage par des subventions et par d’autres mesures l’assistance pé
 d’appui, de rattrapage et de dépannage, afin de leur permettre de réussir leur formation professionnelle;
 f) il délivre des récompenses aux meilleurs apprentis et élèves;
 g) il encourage les institutions spécialisées pour l’éducation professionnelle des invalides, les oeuvres d’entraide professionnelle, les foyers d’apprentis et de jeunes travailleurs;
+
 h) il s’assure que tout intéressé a la possibilité de suivre des cours en vue de son perfectionnement professionnel, de son recyclage ou de sa reconversion; il facilite leur
 fréquentation en accordant des remboursements de taxes de cours, des prêts et des subsides pour l’achat d’outillage et d’ouvrages professionnels ainsi que des allocations;
 i) il participe à la gestion du fonds prévu à l’article 87, avec les associations professionnelles;
 j) il favorise et encourage la formation continue des adultes en octroyant des chèques annuels de formation, conformément aux articles 9, 10, 11 et 12, de la loi sur la formation
-continue des adultes, du 18 mai 2000 (ci‑après : loi sur la formation continue);
+continue des adultes, du 18 mai 2000 (ci‑après : la loi sur la formation continue);
 k) il promeut les bilans de compétence et met en œuvre un système de validation et de reconnaissance des acquis.
 
 Section 4 Allocations d’apprentissage
@@ -774,12 +779,12 @@ articles 97 à 100.
 Art. 106 Prêt
 1 Sur demande motivée de l’intéressé, le service peut accorder un prêt à un apprenti majeur.
 2 Le prêt mis à disposition de l’apprenti majeur ne peut dépasser le montant maximal d’une allocation complète.
+
 3 Les modalités de remboursement du prêt sont fixées par le règlement.
 Art. 107 Exonérations et remboursements de taxes
 1 Des exonérations et remboursements de taxes peuvent être accordés :
 a) à des apprentis pour des cours en relation directe avec leur formation pour autant que l’école professionnelle n’organise pas de cours facultatifs similaires;
 b) à des personnes désirant acquérir une formation de base au sens de l’article 41, alinéa 1, de la loi fédérale.
-
 2 Les conditions et modalités d’octroi prévues à l’article 117, alinéas 1, 2 et 4 de la présente loi, sont applicables par analogie.
 Art. 108 Procédure d’octroi
 1 Le droit à l’allocation d’apprentissage inscrit à l’article 97 fait l’objet d’une procédure d’office dont les modalités sont fixées par le règlement.
@@ -859,11 +864,11 @@ a) lorsqu’il a été induit en erreur par des déclarations incomplètes ou in
 b) lorsque volontairement le bénéficiaire ne remplit pas les obligations que lui impose son perfectionnement professionnel.
 
 Section 5A Stages en entreprises
+
 Art. 119A Nature et durée du stage
 1 En vue de permettre à des personnes de 18 ans révolus au moins de compléter ou parfaire leur formation sur le plan linguistique et professionnel par des stages en entreprise, le
 service accorde des allocations ou des prêts.
 2 Ces stages, d’une durée de 3 mois au moins et de 6 mois au plus, doivent être accomplis dans une région non francophone.
-
 Art. 119B Bénéficiaires
 1 Les allocations et les prêts peuvent être accordés :
 a) à des titulaires d’un certificat fédéral ou cantonal de capacité;
@@ -897,13 +902,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 C 2 05
 
 L sur la formation professionnelle
-
-Date d'adoption
-
-Entrée en vigueur
 
 15.06.2007
 
@@ -919,8 +922,15 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 
+18.12.2008
+
+01.05.2009
+
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
 2. n. : 60/5
 3. n.t. : 48, chap. I du titre IX, 83
 4. a. : annexe : section 7 du chap. II du titre I de la 3 e partie, 120A
+5. n. : 71A;
+n.t. : titre VII, chap. II du titre VII, 60/1;
+Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 61/2, 61/3a, 61/3b, 61/6, 64/2, 67/2, 69 (note), 69/1, 70/1, 70/2, 70/3, 71
