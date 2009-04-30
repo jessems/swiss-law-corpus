@@ -4,517 +4,276 @@ sr: "414.110.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/17"
 title: "Ordinanza del Consiglio dei PF del 13 novembre 2003 sui Politecnici federali di Zurigo e Losanna (Ordinanza PFZ-PFL)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-17-20040101-it-pdf-a.pdf"
-format: "pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20090501/it/xml/fedlex-data-admin-ch-eli-cc-2004-17-20090501-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza del Consiglio dei PF
-sui Politecnici federali di Zurigo e Losanna
-
 414.110.37
+
+Ordinanza del Consiglio dei PF<br>sui Politecnici federali di Zurigo e Losanna
 
 (Ordinanza PFZ-PFL)
-del 13 novembre 2003 (Stato 20 gennaio 2004)
+
+del 13 novembre 2003 (Stato 1° maggio 2009)
 
 Il Consiglio dei PF,
-visti gli articoli 27 capoverso 2 e 32 capoverso 4 della legge federale
-del 4 ottobre 19911 sui PF,
+
+visti gli articoli 27 capoverso 2 e 32 capoverso 4 della legge federale<br>del 4 ottobre 1991[^1] sui PF,
+
 ordina:
 
-Sezione 1: Campo d’applicazione
-Art. 1
+# Sezione 1: Campo d’applicazione
+
+###### Art. 1
+
 La presente ordinanza si applica:
-a.
 
-al Politecnico federale di Zurigo (PFZ);
+- a. al Politecnico federale di Zurigo (PFZ);
+- b. al Politecnico federale di Losanna (PFL).
 
-b.
+# Sezione 2: Direzione
 
-al Politecnico federale di Losanna (PFL).
+###### Art. 2 Composizione
 
-Sezione 2: Direzione
-Art. 2
+<sup>1</sup> Le direzioni dei PF sono composte ciascuna di un presidente e di altri membri subordinati al presidente.
 
-Composizione
+<sup>2</sup> Il presidente propone la nomina degli altri membri della direzione.
 
-1 Le direzioni dei PF sono composte ciascuna di un presidente e di altri membri
+###### Art. 3 Compiti
 
-subordinati al presidente.
-2 Il presidente propone la nomina degli altri membri della direzione.
+<sup>1</sup>
 
-Art. 3
+La direzione ha i compiti seguenti:
 
-Compiti
+- a. decide in merito all’organizzazione della scuola e, in particolare, all’istituzione, alla soppressione, ai compiti e all’organizzazione di singole unità d’insegnamento e di ricerca come pure di altre unità organizzative;
+- b. emana ordinanze concernenti gli studi;
+- c. è responsabile di garantire la qualità e, in particolare, di valutare l’insegnamento, la ricerca e le prestazioni.
 
-1 La direzione ha i compiti seguenti:
+<sup>2</sup> La direzione può deliberare se è presente più della metà dei membri. Le decisioni sono prese a maggioranza semplice dei membri presenti. In caso di parità è preponderante il voto del presidente.
 
-a.
+<sup>3</sup> In merito a affari non elencati al capoverso 1 decide il presidente.
 
-decide in merito all’organizzazione della scuola e, in particolare,
-all’istituzione, alla soppressione, ai compiti e all’organizzazione di singole
-unità d’insegnamento e di ricerca come pure di altre unità organizzative;
+# Sezione 3: Membri dei PF
 
-b.
+###### Art. 4 Denominazioni dei collaboratori accademici attivi nell’insegnamento e nella ricerca
 
-emana ordinanze concernenti gli studi;
+Le denominazioni dei collaboratori accademici attivi nell’insegnamento e nella ricerca sono definite nell’allegato.
 
-c.
+###### Art. 5 Collaboratori scientifici con funzioni direttive, collaboratori scientifici superiori
 
-è responsabile di garantire la qualità e, in particolare, di valutare
-l’insegnamento, la ricerca e le prestazioni.
+Le direzioni possono nominare collaboratori scientifici con funzioni direttive (*ma**î**tre d’enseignement et de recherche*) e collaboratori scientifici superiori persone che si distinguono per il loro percorso accademico ad alto livello e che forniscono prestazioni particolarmente qualificate nell’insegnamento e nella ricerca.
 
-RU 2004 319
-1
-RS 414.110
+###### Art. 6 Collaboratori scientifici
 
-1
+<sup>1</sup> I collaboratori scientifici devono essere titolari di un diploma universitario.
 
-414.110.37
+<sup>2</sup> Essi operano nel campo dell’insegnamento e della ricerca.
 
-Scuola universitaria
+###### Art. 7 Collaboratori amministrativi e tecnici
 
-2 La direzione può deliberare se è presente più della metà dei membri. Le decisioni
+I collaboratori amministrativi e tecnici svolgono compiti di supporto nel campo dell’insegnamento, della ricerca o dell’amministrazione.
 
-sono prese a maggioranza semplice dei membri presenti. In caso di parità è preponderante il voto del presidente.
-3 In merito a affari non elencati al capoverso 1 decide il presidente.
+###### Art. 8 Assistenti
 
-Sezione 3: Membri dei PF
-Art. 4
+<sup>1</sup> Gli assistenti devono essere titolari di un diploma universitario.
 
-Denominazioni dei collaboratori accademici attivi nell’insegnamento
-e nella ricerca
+<sup>2</sup> Essi hanno un rapporto d’impiego retto dal diritto pubblico, di durata determinata, con un PF.
 
-Le denominazioni dei collaboratori accademici attivi nell’insegnamento e nella
-ricerca sono definite nell’allegato.
-Art. 5
+<sup>3</sup> Essi assistono nell’insegnamento e nella ricerca il membro del corpo insegnante cui sono subordinati e approfondiscono le proprie conoscenze specifiche.
 
-Collaboratori scientifici con funzioni direttive, collaboratori
-scientifici superiori
+###### Art. 9 Professori titolari
 
-Le direzioni possono nominare collaboratori scientifici con funzioni direttive (maître
-d’enseignement et de recherche) e collaboratori scientifici superiori persone che si
-distinguono per il loro percorso accademico ad alto livello e che forniscono prestazioni particolarmente qualificate nell’insegnamento e nella ricerca.
-Art. 6
+<sup>1</sup> I presidenti dei PF possono proporre la nomina a professore titolare di liberi docenti, di collaboratori scientifici con funzioni direttive e di incaricati di corsi che si sono distinti per le loro prestazioni accademiche e operanti nel settore dei PF.
 
-Collaboratori scientifici
+<sup>2</sup> I direttori degli istituti di ricerca possono proporre ai PF la nomina a professore titolare di persone attive nei loro istituti e che al tempo stesso rivestono una delle funzioni elencate al capoverso 1 in un PF.
 
-1 I collaboratori scientifici devono essere titolari di un diploma universitario.
-2 Essi operano nel campo dell’insegnamento e della ricerca.
+###### Art. 10 Liberi docenti
 
-Art. 7
+<sup>1</sup> Può conseguire l’abilitazione quale libero docente chi da prova di un’attitudine particolare per l’insegnamento e la ricerca. Egli riceve dal PF la *venia legendi* che lo autorizza a tenere corsi liberi in un determinato campo d’insegnamento.
 
-Collaboratori amministrativi e tecnici
+<sup>2</sup> La *venia legendi* può essere revocata se durante due anni il libero docente non ha tenuto alcun corso nel suo campo d’insegnamento specifico o se è venuto meno ai suoi obblighi. Essa scade al termine del semestre in cui il libero docente compie 65 anni.
 
-I collaboratori amministrativi e tecnici svolgono compiti di supporto nel campo
-dell’insegnamento, della ricerca o dell’amministrazione.
-Art. 8
+<sup>3</sup> I PF disciplinano la procedura per il rilascio e la revoca della *venia legendi*.
 
-Assistenti
+<sup>4</sup> I PF possono versare ai liberi docenti un onorario per i corsi tenuti; i mandati d’insegnamento sono retti dalle disposizioni dell’articolo 17*a* della legge sui PF.[^2]
 
-1 Gli assistenti devono essere titolari di un diploma universitario.
-2 Essi hanno un rapporto d’impiego retto dal diritto pubblico, di durata determinata,
-con un PF.
-3 Essi assistono nell’insegnamento e nella ricerca il membro del corpo insegnante
+###### Art. 11 Incaricati dei corsi
 
-cui sono subordinati e approfondiscono le proprie conoscenze specifiche.
-Art. 9
+<sup>1</sup> I PF possono affidare l’insegnamento a incaricati dei corsi.
 
-Professori titolari
+<sup>2</sup> Essi conferiscono i mandati d’insegnamento per ogni semestre.
 
-1 I presidenti dei PF possono proporre la nomina a professore titolare di liberi docen-
+<sup>3</sup> ...[^3]
 
-ti, di collaboratori scientifici con funzioni direttive e di incaricati di corsi che si sono
-distinti per le loro prestazioni accademiche e operanti nel settore dei PF.
+###### Art. 12 Professori invitati, docenti ospiti
 
-2
+<sup>1</sup> I PF possono invitare scienziati e affidare loro compiti di insegnamento e ricerca.
 
-Ordinanza PFZ-PFL
+<sup>2</sup> Le direzioni dei PF possono designarli professori invitati o docenti ospiti.
 
-414.110.37
+<sup>3</sup> I PF possono indennizzarli per le attività svolte. Nel fissare l’indennità va considerata la retribuzione versata dalla scuola universitaria o dall’istituto di provenienza dell’ospite.
 
-2 I direttori degli istituti di ricerca possono proporre ai PF la nomina a professore
+<sup>4</sup> I mandati d’insegnamento sono retti dalle disposizioni dell’articolo 17*a* della legge sui PF.[^4]
 
-titolare di persone attive nei loro istituti e che al tempo stesso rivestono una delle
-funzioni elencate al capoverso 1 in un PF.
-Art. 10
+###### Art. 13[^5]
 
-Liberi docenti
+###### Art. 14 Dottorandi
 
-1 Può conseguire l’abilitazione quale libero docente chi da prova di un’attitudine
+I dottorandi sono iscritti a un PF per conseguire il dottorato nel quadro di un ciclo di studi.
 
-particolare per l’insegnamento e la ricerca. Egli riceve dal PF la venia legendi che lo
-autorizza a tenere corsi liberi in un determinato campo d’insegnamento.
-2 La venia legendi può essere revocata se durante due anni il libero docente non ha
-tenuto alcun corso nel suo campo d’insegnamento specifico o se è venuto meno ai suoi
-obblighi. Essa scade al termine del semestre in cui il libero docente compie 65 anni.
-3 I PF disciplinano la procedura per il rilascio e la revoca della venia legendi.
-4 Per corsi tenuti che non rientrano nel mandato d’insegnamento i PF possono versa-
+###### Art. 15 Studenti e uditori
 
-re ai liberi docenti un onorario.
-Art. 11
+<sup>1</sup> Gli studenti sono iscritti ad un PF per conseguire, nel quadro di un ciclo di studi, di uno scambio o di un perfezionamento, un diploma del PF, un diploma federale, un titolo di bachelor o di master o un certificato.
 
-Incaricati dei corsi
+<sup>2</sup> Gli uditori sono iscritti ad un PF per seguire corsi senza l’intento di conseguire un diploma o un certificato.
 
-1 I PF possono affidare l’insegnamento a incaricati dei corsi.
-2 Essi conferiscono i mandati d’insegnamento per ogni semestre.
-3 Essi possono versare un onorario.
-
-Art. 12
-
-Professori invitati, docenti ospiti
-
-1 I PF possono invitare scienziati e affidare loro compiti di insegnamento e ricerca.
-2 Le direzioni dei PF possono designarli professori invitati o docenti ospiti.
-3 I PF possono indennizzarli per le attività svolte. Nel fissare l’indennità va conside-
-
-rata la retribuzione versata dalla scuola universitaria o dall’istituto di provenienza
-dell’ospite.
-Art. 13
-
-Mandato d’insegnamento
-
-A meno che non vi siano accordi in altro senso, il mandato d’insegnamento conferito
-a professori titolari, liberi docenti, incaricati dei corsi, professori invitati e docenti
-ospiti non è vincolato a un rapporto d’impiego.
-Art. 14
-
-Dottorandi
-
-I dottorandi sono iscritti a un PF per conseguire il dottorato nel quadro di un ciclo di
-studi.
-Art. 15
-
-Studenti e uditori
-
-1 Gli studenti sono iscritti ad un PF per conseguire, nel quadro di un ciclo di studi, di
-
-uno scambio o di un perfezionamento, un diploma del PF, un diploma federale, un
-titolo di bachelor o di master o un certificato.
-3
-
-414.110.37
-
-Scuola universitaria
-
-2 Gli uditori sono iscritti ad un PF per seguire corsi senza l’intento di conseguire un
-
-diploma o un certificato.
-Art. 16
-
-Diritto disciplinare
+###### Art. 16 Diritto disciplinare
 
 Gli studenti, gli uditori e i dottorandi sottostanno al regolamento disciplinare emanato dal Consiglio dei PF.
 
-Sezione 4: Partecipazione
-Art. 17
+# Sezione 4: Partecipazione
 
-Gruppi di membri dei PF
+###### Art. 17 Gruppi di membri dei PF
 
-1 Per esercitare i loro diritti di partecipazione i membri dei PF formano i gruppi
+<sup>1</sup>
 
-seguenti:
-a.
+Per esercitare i loro diritti di partecipazione i membri dei PF formano i gruppi seguenti:
 
-membri del corpo insegnante:
-1. professori ordinari,
-2. professori straordinari,
-3. professori assistenti tenure track,
-4. professori assistenti,
-5. collaboratori scientifici con funzioni direttive,
-6. professori titolari,
-7. liberi docenti,
-8. incaricati dei corsi,
-9. professori invitati,
-10. docenti ospiti;
+- a.
+  membri del corpo insegnante:
+  - 1. professori ordinari,
+  - 2. professori straordinari,
+  - 3. professori assistenti tenure track,
+  - 4. professori assistenti,
+  - 5. collaboratori scientifici con funzioni direttive,
+  - 6. professori titolari,
+  - 7. liberi docenti,
+  - 8. incaricati dei corsi,
+  - 9. professori invitati,
+  - 10. docenti ospiti;
+- b.
+  membri del corpo accademico intermedio senza un mandato d’insegnamento:
+  - 1. collaboratori scientifici superiori,
+  - 2. collaboratori scientifici,
+  - 3. assistenti,
+  - 4. dottorandi;
+- c. studenti e uditori;
+- d. collaboratori amministrativi e tecnici.
 
-b.
+<sup>2</sup> Ogni membro di un PF può far parte di un solo gruppo.
 
-membri del corpo accademico intermedio senza un mandato d’insegnamento:
-1. collaboratori scientifici superiori,
-2. collaboratori scientifici,
-3. assistenti,
-4. dottorandi;
+<sup>3</sup> Se un gruppo non è rappresentato o lo è da più organizzazioni, la direzione ne definisce le modalità di partecipazione in collaborazione con l’assemblea universitaria. La direzione provvede inoltre affinché tutti i membri di un gruppo possano esercitare i loro diritti di partecipazione anche se non fanno parte di nessuna organizzazione.
 
-c.
+###### Art. 18 Assemblea universitaria
 
-studenti e uditori;
+<sup>1</sup> L’assemblea universitaria è composta pariteticamente di più rappresentanti dei singoli gruppi di membri dei PF.
 
-d.
+<sup>2</sup> Spetta ai gruppi eleggere i propri rappresentanti.
 
-collaboratori amministrativi e tecnici.
+<sup>3</sup> L’assemblea universitaria si dota di un regolamento interno e elegge il proprio presidente e i propri organi.
 
-2 Ogni membro di un PF può far parte di un solo gruppo.
-3 Se un gruppo non è rappresentato o lo è da più organizzazioni, la direzione ne defini-
+###### Art. 19 Estensione della partecipazione
 
-sce le modalità di partecipazione in collaborazione con l’assemblea universitaria. La
-direzione provvede inoltre affinché tutti i membri di un gruppo possano esercitare i
-loro diritti di partecipazione anche se non fanno parte di nessuna organizzazione.
+<sup>1</sup> Prima di prendere decisioni di interesse generale per i PF, il Consiglio dei PF e le direzioni consultano i gruppi di membri dei PF e le assemblee universitarie, nonché le unità d’insegnamento e di ricerca interessate.
 
-4
+<sup>2</sup> Prima di prendere decisioni riguardanti l’istituzione o la soppressione di unità d’insegnamento e di ricerca, questioni strutturali o i metodi di formazione, le direzioni consultano i gruppi di membri dei PF e le assemblee universitarie.
 
-Ordinanza PFZ-PFL
+<sup>3</sup> Prima di prendere decisioni riguardanti i cicli di studi e i regolamenti degli esami, le direzioni consultano le unità d’insegnamento e di ricerca interessate.
 
-Art. 18
+<sup>4</sup> Nel settore della pianificazione, rappresentanti dei gruppi di membri dei PF fanno parte degli organi dei PF preposti alla pianificazione.
 
-414.110.37
+###### Art. 20 Procedura di partecipazione
 
-Assemblea universitaria
+<sup>1</sup> La direzione provvede a informare i gruppi di membri dei PF affinché questi possano esercitare i propri diritti di partecipazione.
 
-1 L’assemblea universitaria è composta pariteticamente di più rappresentanti dei
+<sup>2</sup> Il Consiglio dei PF consulta i gruppi di membri dei PF e le assemblee universitarie per il tramite delle direzioni. Le direzioni trasmettono al Consiglio dei PF le prese di posizione formulate.
 
-singoli gruppi di membri dei PF.
-2 Spetta ai gruppi eleggere i propri rappresentanti.
-3 L’assemblea universitaria si dota di un regolamento interno e elegge il proprio
+###### Art. 21 Collaborazione con le associazioni del personale
 
-presidente e i propri organi.
-Art. 19
+Per le questioni riguardanti il personale, i PF collaborano con le associazioni del personale. La collaborazione si basa sugli accordi giusta l’articolo 13 dell’ordinanza del 15 marzo 2001[^6] sul personale del settore dei politecnici federali.
 
-Estensione della partecipazione
+# Sezione 5: Insegnamento e ricerca
 
-1 Prima di prendere decisioni di interesse generale per i PF, il Consiglio dei PF e le
+###### Art. 22 Unità d’insegnamento e di ricerca
 
-direzioni consultano i gruppi di membri dei PF e le assemblee universitarie, nonché
-le unità d’insegnamento e di ricerca interessate.
-2 Prima di prendere decisioni riguardanti l’istituzione o la soppressione di unità
+<sup>1</sup> Per adempiere ai loro compiti nel campo dell’insegnamento, della ricerca e della fornitura di prestazioni i PF si suddividono in unità d’insegnamento e di ricerca.
 
-d’insegnamento e di ricerca, questioni strutturali o i metodi di formazione, le direzioni consultano i gruppi di membri dei PF e le assemblee universitarie.
-3 Prima di prendere decisioni riguardanti i cicli di studi e i regolamenti degli esami,
+<sup>2</sup> Le unità d’insegnamento e di ricerca sono responsabili dell’insegnamento e della ricerca e assicurano la fornitura di prestazioni nei loro campi specifici.
 
-le direzioni consultano le unità d’insegnamento e di ricerca interessate.
-4 Nel settore della pianificazione, rappresentanti dei gruppi di membri dei PF fanno
+<sup>3</sup> La direzione può istituire ulteriori unità.
 
-parte degli organi dei PF preposti alla pianificazione.
-Art. 20
+###### Art. 23 Coordinamento
 
-Procedura di partecipazione
+<sup>1</sup>
 
-1 La direzione provvede a informare i gruppi di membri dei PF affinché questi
+I PF coordinano tra di loro e con gli istituti di ricerca le attività d’insegnamento e di ricerca. In particolare coordinano:
 
-possano esercitare i propri diritti di partecipazione.
-2 Il Consiglio dei PF consulta i gruppi di membri dei PF e le assemblee universitarie
+- a. le condizioni d’ammissione agli studi;
+- b. i cicli di studi;
+- c. i titoli accademici;
+- d. il programma accademico.
 
-per il tramite delle direzioni. Le direzioni trasmettono al Consiglio dei PF le prese di
-posizione formulate.
-Art. 21
+<sup>2</sup> I PF si consultano prima di emanare ordinanze concernenti gli studi.
 
-Collaborazione con le associazioni del personale
+###### Art. 24 Titoli accademici
 
-Per le questioni riguardanti il personale, i PF collaborano con le associazioni del
-personale. La collaborazione si basa sugli accordi giusta l’articolo 13 dell’ordinanza
-del 15 marzo 20012 sul personale del settore dei politecnici federali.
+<sup>1</sup>
 
-Sezione 5: Insegnamento e ricerca
-Art. 22
+I PF possono conferire i titoli accademici seguenti:
 
-Unità d’insegnamento e di ricerca
+- a. diplomato (dipl. «materia» PF);
+- b. bachelor (bachelor in «materia» PF Zurigo o PF Losanna);
+- c. master (master in «materia» PF Zurigo o PF Losanna);
+- d. dottore (dr. sc. PF Zurigo o PF Losanna).
 
-1 Per adempiere ai loro compiti nel campo dell’insegnamento, della ricerca e della
+<sup>2</sup> I PF tengono un registro comune dei titoli.
 
-fornitura di prestazioni i PF si suddividono in unità d’insegnamento e di ricerca.
+###### Art. 25 Borse, prestiti e esonero da tasse
 
-2
+<sup>1</sup> Le direzioni possono accordare borse e prestiti attingendo ai propri fondi.
 
-RS 172.220.113
+<sup>2</sup> Esse possono esonerare i beneficiari di borse di studio e gli studenti bisognosi dal pagamento delle tasse d’iscrizione o di altra natura.
 
-5
+<sup>3</sup> I dettagli sono disciplinati in un’ordinanza del Consiglio dei PF.
 
-414.110.37
+###### Art. 26 Pianificazione dei professorati
 
-Scuola universitaria
+<sup>1</sup> I presidenti dei PF presentano semestralmente al Consiglio dei PF la pianificazione dei professorati.
 
-2 Le unità d’insegnamento e di ricerca sono responsabili dell’insegnamento e della
+<sup>2</sup> La pianificazione dei professorati tiene conto della pianificazione strategica e del piano di sviluppo del rispettivo PF.
 
-ricerca e assicurano la fornitura di prestazioni nei loro campi specifici.
-3 La direzione può istituire ulteriori unità.
+# Sezione 6: Disposizione finale
 
-Art. 23
+###### Art. 27
 
-Coordinamento
-
-1 I PF coordinano tra di loro e con gli istituti di ricerca le attività d’insegnamento e
-
-di ricerca. In particolare coordinano:
-a.
-
-le condizioni d’ammissione agli studi;
-
-b.
-
-i cicli di studi;
-
-c.
-
-i titoli accademici;
-
-d.
-
-il programma accademico.
-
-2 I PF si consultano prima di emanare ordinanze concernenti gli studi.
-
-Art. 24
-
-Titoli accademici
-
-1 I PF possono conferire i titoli accademici seguenti:
-
-a.
-
-diplomato (dipl. «materia» PF);
-
-b.
-
-bachelor (bachelor in «materia» PF Zurigo o PF Losanna);
-
-c.
-
-master (master in «materia» PF Zurigo o PF Losanna);
-
-d.
-
-dottore (dr. sc. PF Zurigo o PF Losanna).
-
-2 I PF tengono un registro comune dei titoli.
-
-Art. 25
-
-Borse, prestiti e esonero da tasse
-
-1 Le direzioni possono accordare borse e prestiti attingendo ai propri fondi.
-2 Esse possono esonerare i beneficiari di borse di studio e gli studenti bisognosi dal
-
-pagamento delle tasse d’iscrizione o di altra natura.
-3 I dettagli sono disciplinati in un’ordinanza del Consiglio dei PF.
-
-Art. 26
-
-Pianificazione dei professorati
-
-1 I presidenti dei PF presentano semestralmente al Consiglio dei PF la pianificazione
-
-dei professorati.
-2 La pianificazione dei professorati tiene conto della pianificazione strategica e del
-
-piano di sviluppo del rispettivo PF.
-
-6
-
-Ordinanza PFZ-PFL
-
-414.110.37
-
-Sezione 6: Disposizione finale
-Art. 27
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-7
-
-414.110.37
-
-Scuola universitaria
-
 Allegato
+
 (art. 4)
 
-Denominazioni dei collaboratori accademici attivi
-nell’insegnamento e nella ricerca
-Italiano
+# Denominazioni dei collaboratori accademici attivi<br>nell’insegnamento e nella ricerca
 
-Tedesco
+| Italiano | Tedesco | Francese | Inglese |
+|---|---|---|---|
+| professore ordinario | ordentlicher Professor/<br>ordentliche Professorin | professeur <br>ordinaire | full professor |
+| professore straordinario | ausserordentliche Professor/<br>ausserordentliche Professorin | professeur associé | associate professor |
+| professore assistente tenure track | Tenure-Track-Assistenzprofessor/Tenure-Track-Assistenzprofessorin | professeur assistant tenure track | tenure track assistant professor |
+| professore assistente | Assistenzprofessor/<br>Assistenzprofessorin | professeur assistant | assistant professor |
+| collaboratore scientifico con funzioni direttive | leitender wissenschaftlicher Mitarbeiter/leitende wissenschaftliche Mitarbeiterin | maître d’enseignement et de recherche | senior scientist |
+| collaboratore scientifico superiore | Höherer wissenschaftlicher Mitarbeiter/höhere wissenschaftliche Mitarbeiterin | collaborateur scientifique senior | research and teaching associate |
+| collaboratore scientifico | wissenschaftlicher Mitarbeiter/<br>wissenschaftliche Mitarbeiterin | collaborateur scientifique | scientist |
+| assistente | Assistent/Assistentin | assistant | assistant |
+| professore titolare | Titularprofessor/<br>Titularprofessorin | professeur titulaire | adjunct professor |
+| libero docente | Privatdozent/Privatdozentin | privatdocent | privat docent |
+| incaricato di corsi | Lehrbeauftragter/<br>Lehrbeauftragte | chargé de cours | lecturer |
+| professore invitato | Gastprofessor/Gastprofessorin | professeur invité | visiting professor |
+| docente ospite | Gastdozent/Gastdozentin | hôte académique | guest lecturer |
 
-Francese
-
-Inglese
-
-professore ordinario
-
-professeur
-ordinaire
-professeur associé
-
-full professor
-
-professore invitato
-
-ordentlicher Professor/
-ordentliche Professorin
-ausserordentliche Professor/
-ausserordentliche Professorin
-Tenure-Track-Assistenzprofessor/Tenure-TrackAssistenzprofessorin
-Assistenzprofessor/
-Assistenzprofessorin
-leitender wissenschaftlicher
-Mitarbeiter/leitende wissenschaftliche Mitarbeiterin
-Höherer wissenschaftlicher
-Mitarbeiter/höhere wissenschaftliche Mitarbeiterin
-wissenschaftlicher Mitarbeiter/
-wissenschaftliche Mitarbeiterin
-Assistent/Assistentin
-Titularprofessor/
-Titularprofessorin
-Privatdozent/Privatdozentin
-Lehrbeauftragter/
-Lehrbeauftragte
-Gastprofessor/Gastprofessorin
-
-docente ospite
-
-Gastdozent/Gastdozentin
-
-hôte académique
-
-professore
-straordinario
-professore assistente
-tenure track
-professore assistente
-collaboratore scientifico con funzioni
-direttive
-collaboratore
-scientifico superiore
-collaboratore
-scientifico
-assistente
-professore titolare
-libero docente
-incaricato di corsi
-
-8
-
-professeur assistant
-tenure track
-professeur assistant
-maître
-d’enseignement et
-de recherche
-collaborateur
-scientifique senior
-collaborateur
-scientifique
-assistant
-professeur titulaire
-privatdocent
-chargé de cours
-professeur invité
-
-associate
-professor
-tenure track
-assistant
-professor
-assistant
-professor
-senior scientist
-research and
-teaching
-associate
-scientist
-assistant
-adjunct
-professor
-privat docent
-lecturer
-visiting
-professor
-guest lecturer
+[^1]: RS 414.110
+[^2]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 marz. 2009, in vigore dal 1° mag. 2009 (RU 2009 1145).
+[^3]: Abrogato dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, con effetto dal 1° mag. 2009 (RU 2009 1145).
+[^4]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1145).
+[^5]: Abrogato dal n. I dell’O del Consiglio dei PF dell’11 mar. 2009, con effetto dal 1° mag. 2009 (RU 2009 1145).
+[^6]: RS 172.220.113

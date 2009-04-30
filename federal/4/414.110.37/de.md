@@ -4,517 +4,276 @@ sr: "414.110.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/17"
 title: "Verordnung des ETH-Rates vom 13. November 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (ETHZ-ETHL-Verordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-17-20040101-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/17/20090501/de/xml/fedlex-data-admin-ch-eli-cc-2004-17-20090501-de-xml-1.xml"
+format: "akn"
 ---
 
 414.110.37
-Verordnung des ETH-Rates
-über die Eidgenössischen Technischen Hochschulen Zürich
-und Lausanne
+
+Verordnung des ETH-Rates<br>über die Eidgenössischen Technischen Hochschulen <br>Zürich und Lausanne
+
 (ETHZ-ETHL-Verordnung)
-vom 13. November 2003 (Stand am 20. Januar 2004)
+
+vom 13. November 2003 (Stand am 1. Mai 2009)
 
 Der ETH-Rat,
-gestützt auf die Artikel 27 Absatz 2 und 32 Absatz 4 des ETH-Gesetzes
-vom 4. Oktober 19911,
+
+gestützt auf die Artikel 27 Absatz 2 und 32 Absatz 4 des ETH-Gesetzes <br>vom 4. Oktober 1991[^1],
+
 verordnet:
 
-1. Abschnitt: Geltungsbereich
-Art. 1
+# 1. Abschnitt: Geltungsbereich
+
+###### Art. 1
+
 Diese Verordnung gilt für:
-a.
 
-die Eidgenössische Technische Hochschule Zürich (ETHZ);
+- a. die Eidgenössische Technische Hochschule Zürich (ETHZ);
+- b. die Eidgenössische Technische Hochschule Lausanne (ETHL).
 
-b.
+# 2. Abschnitt: Schulleitung
 
-die Eidgenössische Technische Hochschule Lausanne (ETHL).
+###### Art. 2 Zusammensetzung
 
-2. Abschnitt: Schulleitung
-Art. 2
+<sup>1</sup> Die Schulleitungen der ETH bestehen je aus dem Präsidenten oder der Präsidentin und den ihm oder ihr unterstellten übrigen Mitgliedern der Schulleitung.
 
-Zusammensetzung
+<sup>2</sup> Der Präsident oder die Präsidentin schlägt die übrigen Mitglieder der Schulleitung zur Wahl vor.
 
-1 Die Schulleitungen der ETH bestehen je aus dem Präsidenten oder der Präsidentin
+###### Art. 3 Aufgaben
 
-und den ihm oder ihr unterstellten übrigen Mitgliedern der Schulleitung.
-2 Der Präsident oder die Präsidentin schlägt die übrigen Mitglieder der Schulleitung
+<sup>1</sup>
 
-zur Wahl vor.
-Art. 3
+Die Schulleitung hat folgende Aufgaben:
 
-Aufgaben
+- a. Sie beschliesst über die Organisation der Schule, namentlich über die Errichtung und Aufhebung, über die Aufgaben und über die Organisation der einzelnen Unterrichts- und Forschungseinheiten sowie der weiteren Einheiten.
+- b. Sie erlässt die Verordnungen zum Studium.
+- c. Sie ist verantwortlich für die Qualitätssicherung, namentlich für die Evaluation von Lehre, Forschung und Dienstleistungen.
 
-1 Die Schulleitung hat folgende Aufgaben:
+<sup>2</sup> Sie ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend sind. Beschlüsse fasst sie mit dem einfachen Mehr der anwesenden Mitglieder. Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
 
-a.
+<sup>3</sup> Bei Geschäften, die nicht in Absatz 1 genannt sind, entscheidet der Präsident oder die Präsidentin.
 
-Sie beschliesst über die Organisation der Schule, namentlich über die Errichtung und Aufhebung, über die Aufgaben und über die Organisation der einzelnen Unterrichts- und Forschungseinheiten sowie der weiteren Einheiten.
+# 3. Abschnitt: Hochschulangehörige
 
-b.
+###### Art. 4 Bezeichnung der akademischen Mitarbeiter und Mitarbeiterinnen in Lehre und Forschung
 
-Sie erlässt die Verordnungen zum Studium.
+Die Bezeichnung der akademischen Mitarbeiter und Mitarbeiterinnen in Lehre und Forschung ist im Anhang festgelegt.
 
-c.
+###### Art. 5 Leitende wissenschaftliche Mitarbeiter und Mitarbeiterinnen, höhere wissenschaftliche Mitarbeiter und Mitarbeiterinnen
 
-Sie ist verantwortlich für die Qualitätssicherung, namentlich für die Evaluation von Lehre, Forschung und Dienstleistungen.
+Die Schulleitungen können zu leitenden wissenschaftlichen Mitarbeitern und Mitarbeiterinnen (maître d’enseignement et de recherche) und zu höheren wissenschaftlichen Mitarbeitern und Mitarbeiterinnen Personen ernennen, die eine akademische Laufbahn auf hohem Niveau absolviert haben und besonders qualifizierte Leistungen in Lehre und Forschung erbringen.
 
-AS 2004 319
-1
-SR 414.110
+###### Art. 6 Wissenschaftliche Mitarbeiter und Mitarbeiterinnen
 
-1
+<sup>1</sup> Wissenschaftliche Mitarbeiter und Mitarbeiterinnen müssen ein Hochschulstudium abgeschlossen haben.
 
-414.110.37
+<sup>2</sup> Sie führen Arbeiten in Lehre und Forschung aus.
 
-Hochschule
-
-2 Sie ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend sind.
-
-Beschlüsse fasst sie mit dem einfachen Mehr der anwesenden Mitglieder. Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
-3 Bei Geschäften, die nicht in Absatz 1 genannt sind, entscheidet der Präsident oder
-
-die Präsidentin.
-
-3. Abschnitt: Hochschulangehörige
-Art. 4
-
-Bezeichnung der akademischen Mitarbeiter und Mitarbeiterinnen
-in Lehre und Forschung
-
-Die Bezeichnung der akademischen Mitarbeiter und Mitarbeiterinnen in Lehre und
-Forschung ist im Anhang festgelegt.
-Art. 5
-
-Leitende wissenschaftliche Mitarbeiter und Mitarbeiterinnen,
-höhere wissenschaftliche Mitarbeiter und Mitarbeiterinnen
-
-Die Schulleitungen können zu leitenden wissenschaftlichen Mitarbeitern und Mitarbeiterinnen (maître d’enseignement et de recherche) und zu höheren wissenschaftlichen Mitarbeitern und Mitarbeiterinnen Personen ernennen, die eine akademische
-Laufbahn auf hohem Niveau absolviert haben und besonders qualifizierte Leistungen in Lehre und Forschung erbringen.
-Art. 6
-
-Wissenschaftliche Mitarbeiter und Mitarbeiterinnen
-
-1 Wissenschaftliche Mitarbeiter und Mitarbeiterinnen müssen ein Hochschulstudium
-
-abgeschlossen haben.
-2 Sie führen Arbeiten in Lehre und Forschung aus.
-
-Art. 7
-
-Administrative und technische Mitarbeiter und Mitarbeiterinnen
+###### Art. 7 Administrative und technische Mitarbeiter und Mitarbeiterinnen
 
 Administrative und technische Mitarbeiter und Mitarbeiterinnen führen unterstützende Aufgaben in Lehre, Forschung oder in der Administration aus.
-Art. 8
 
-Assistenten und Assistentinnen
+###### Art. 8 Assistenten und Assistentinnen
 
-1 Assistenten
+<sup>1</sup> Assistenten und Assistentinnen müssen ein Hochschulstudium abgeschlossen haben.
 
-und Assistentinnen müssen ein Hochschulstudium abgeschlossen
+<sup>2</sup> Sie stehen zu einer ETH in einem befristeten öffentlich-rechtlichen Anstellungsverhältnis.
 
-haben.
-2 Sie stehen zu einer ETH in einem befristeten öffentlich-rechtlichen Anstellungs-
+<sup>3</sup> Sie unterstützen das vorgesetzte Mitglied des Lehrkörpers in Lehre und Forschung und vertiefen das eigene Fachwissen.
 
-verhältnis.
-3 Sie unterstützen das vorgesetzte Mitglied des Lehrkörpers in Lehre und Forschung
+###### Art. 9 Titularprofessoren und Titularprofessorinnen
 
-und vertiefen das eigene Fachwissen.
+<sup>1</sup> Die Präsidenten oder Präsidentinnen der ETH können Privatdozenten und Privatdozentinnen, leitende wissenschaftliche Mitarbeiter und Mitarbeiterinnen sowie Lehrbeauftragte, die sich durch akademische Leistungen besonders ausgezeichnet haben und im ETH-Bereich tätig sind, als Titularprofessoren oder Titularprofessorinnen vorschlagen.
 
-2
+<sup>2</sup> Die Direktoren oder Direktorinnen der Forschungsanstalten können den ETH Nominierungen von Personen vorschlagen, die an ihren Anstalten tätig sind und zugleich an einer ETH eine in Absatz 1 erwähnte Funktion innehaben.
 
-ETHZ-ETHL-Verordnung
+###### Art. 10 Privatdozenten und Privatdozentinnen
 
-Art. 9
+<sup>1</sup> Wer sich über besondere Eignung in Lehre und Forschung ausweist, kann sich als Privatdozent oder Privatdozentin habilitieren. Er oder sie erhält von der ETH die Venia Legendi, die dazu berechtigt, in einem bestimmten Unterrichtsgebiet freie Lehrveranstaltungen zu halten.
 
-414.110.37
+<sup>2</sup> Die Venia Legendi kann entzogen werden, wenn der Privatdozent oder die Privatdozentin zwei Jahre lang keine Vorlesung auf dem entsprechenden Fachgebiet gehalten hat oder wenn er oder sie Pflichten verletzt hat. Sie erlischt mit dem Ablauf des Semesters, in welchem der Privatdozent oder die Privatdozentin das 65. Altersjahr vollendet.
 
-Titularprofessoren und Titularprofessorinnen
+<sup>3</sup> Die ETH regeln das Verfahren zur Erteilung und zum Entzug der Venia Legendi.
 
-1 Die Präsidenten oder Präsidentinnen der ETH können Privatdozenten und Privat-
+<sup>4</sup> Die ETH können den Privatdozenten und Privatdozentinnen für ihre Lehrveranstaltungen ein Honorar ausrichten; für Lehraufträge gelten die Bestimmungen von Artikel 17*a* ETH-Gesetz.[^2]
 
-dozentinnen, leitende wissenschaftliche Mitarbeiter und Mitarbeiterinnen sowie
-Lehrbeauftragte, die sich durch akademische Leistungen besonders ausgezeichnet
-haben und im ETH-Bereich tätig sind, als Titularprofessoren oder Titularprofessorinnen vorschlagen.
-2 Die
+###### Art. 11 Lehrbeauftragte
 
-Direktoren oder Direktorinnen der Forschungsanstalten können den ETH
-Nominierungen von Personen vorschlagen, die an ihren Anstalten tätig sind und
-zugleich an einer ETH eine in Absatz 1 erwähnte Funktion innehaben.
-Art. 10
+<sup>1</sup> Die ETH können für den Unterricht Lehrbeauftragte beiziehen.
 
-Privatdozenten und Privatdozentinnen
+<sup>2</sup> Sie erteilen die Lehraufträge für jedes Semester.
 
-1 Wer sich über besondere Eignung in Lehre und Forschung ausweist, kann sich als
+<sup>3</sup> ...[^3]
 
-Privatdozent oder Privatdozentin habilitieren. Er oder sie erhält von der ETH die
-Venia Legendi, die dazu berechtigt, in einem bestimmten Unterrichtsgebiet freie
-Lehrveranstaltungen zu halten.
-2 Die Venia Legendi kann entzogen werden, wenn der Privatdozent oder die Privat-
+###### Art. 12 Gastprofessoren und Gastprofessorinnen, Gastdozenten und Gastdozentinnen
 
-dozentin zwei Jahre lang keine Vorlesung auf dem entsprechenden Fachgebiet
-gehalten hat oder wenn er oder sie Pflichten verletzt hat. Sie erlischt mit dem Ablauf
-des Semesters, in welchem der Privatdozent oder die Privatdozentin das
-65. Altersjahr vollendet.
-3 Die ETH regeln das Verfahren zur Erteilung und zum Entzug der Venia Legendi.
-4 Die
+<sup>1</sup> Die ETH können Wissenschafter und Wissenschafterinnen einladen, bei ihnen als Gäste in Lehre und Forschung tätig zu sein.
 
-ETH können den Privatdozenten und Privatdozentinnen für ihre nicht im
-Lehrauftrag gehaltenen Lehrveranstaltungen ein Honorar ausrichten.
-Art. 11
+<sup>2</sup> Die Schulleitungen der ETH können sie als Gastprofessoren oder Gastprofessorinnen beziehungsweise als Gastdozenten oder Gastdozentinnen bezeichnen.
 
-Lehrbeauftragte
+<sup>3</sup> Die ETH können sie für ihre Tätigkeit entschädigen. Bei der Festsetzung der Entschädigung sind die Bezüge an der Hochschule oder sonstigen Arbeitsstelle des Gastes zu berücksichtigen.
 
-1 Die ETH können für den Unterricht Lehrbeauftragte beiziehen.
-2 Sie erteilen die Lehraufträge für jedes Semester.
-3 Sie können ein Honorar ausrichten.
+<sup>4</sup> Für Lehraufträge gelten die Bestimmungen von Artikel 17*a* ETH-Gesetz.[^4]
 
-Art. 12
+###### Art. 13[^5]
 
-Gastprofessoren und Gastprofessorinnen, Gastdozenten und
-Gastdozentinnen
+###### Art. 14 Doktoranden und Doktorandinnen
 
-1 Die ETH können Wissenschafter und Wissenschafterinnen einladen, bei ihnen als
+Doktoranden und Doktorandinnen sind an einer ETH eingeschrieben, um im Rahmen eines Studienganges das Doktorat zu erwerben.
 
-Gäste in Lehre und Forschung tätig zu sein.
-2 Die Schulleitungen der ETH können sie als Gastprofessoren oder Gastprofessorin-
+###### Art. 15 Studierende sowie Hörer und Hörerinnen
 
-nen beziehungsweise als Gastdozenten oder Gastdozentinnen bezeichnen.
-3 Die ETH können sie für ihre Tätigkeit entschädigen. Bei der Festsetzung der
+<sup>1</sup> Studierende sind an einer ETH eingeschrieben, um im Rahmen eines Studienganges, eines Austausches oder einer Weiterbildung ein ETH-Diplom, ein eidgenössisches Diplom, einen Bachelor- oder Mastertitel oder ein Zertifikat zu erwerben.
 
-Entschädigung sind die Bezüge an der Hochschule oder sonstigen Arbeitsstelle des
-Gastes zu berücksichtigen.
+<sup>2</sup> Hörer und Hörerinnen sind an einer ETH eingeschrieben, um Lehrveranstaltungen besuchen zu können, ohne ein Diplom oder ein Zertifikat zu erwerben.
 
-3
-
-414.110.37
-Art. 13
-
-Hochschule
-
-Status betreffend Lehrauftrag
-
-Mit den Titularprofessoren und Titularprofessorinnen, den Privatdozenten und
-Privatdozentinnen, den Lehrbeauftragten, den Gastprofessoren und Gastprofessorinnen sowie den Gastdozenten und Gastdozentinnen besteht hinsichtlich des Lehrauftrages kein Anstellungsverhältnis, wenn nichts anderes vereinbart wurde.
-Art. 14
-
-Doktoranden und Doktorandinnen
-
-Doktoranden und Doktorandinnen sind an einer ETH eingeschrieben, um im
-Rahmen eines Studienganges das Doktorat zu erwerben.
-Art. 15
-
-Studierende sowie Hörer und Hörerinnen
-
-1 Studierende sind an einer ETH eingeschrieben, um im Rahmen eines Studiengan-
-
-ges, eines Austausches oder einer Weiterbildung ein ETH-Diplom, ein eidgenössisches Diplom, einen Bachelor- oder Mastertitel oder ein Zertifikat zu erwerben.
-2 Hörer und Hörerinnen sind an einer ETH eingeschrieben, um Lehrveranstaltungen
-
-besuchen zu können, ohne ein Diplom oder ein Zertifikat zu erwerben.
-Art. 16
-
-Disziplinarrecht
+###### Art. 16 Disziplinarrecht
 
 Die Studierenden, die Hörer und Hörerinnen und die Doktoranden und Doktorandinnen unterstehen der von den Schulleitungen erlassenen Disziplinarordnung.
 
-4. Abschnitt: Mitwirkung
-Art. 17
+# 4. Abschnitt: Mitwirkung
 
-Gruppen der Hochschulangehörigen
+###### Art. 17 Gruppen der Hochschulangehörigen
 
-1 Zur Wahrnehmung ihrer Mitwirkungsrechte an den ETH bilden die folgenden
+<sup>1</sup>
 
-Hochschulangehörigen je eine Gruppe:
-a.
+Zur Wahrnehmung ihrer Mitwirkungsrechte an den ETH bilden die folgenden Hochschulangehörigen je eine Gruppe:
 
-4
+- a.
+  die Mitglieder des Lehrkörpers:
+  - 1. die ordentlichen Professoren und Professorinnen,
+  - 2. die ausserordentlichen Professoren und Professorinnen,
+  - 3. die Tenure-Track-Assistenzprofessoren und Tenure-Track-Assistenzprofessorinnen,
+  - 4. die Assistenzprofessoren und Assistenzprofessorinnen,
+  - 5. die leitenden wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
+  - 6. die Titularprofessoren und Titularprofessorinnen,
+  - 7. die Privatdozenten und Privatdozentinnen,
+  - 8. die Lehrbeauftragten,
+  - 9. die Gastprofessoren und Gastprofessorinnen,
+  - 10. die Gastdozenten und Gastdozentinnen;
+- b.
+  die Mitglieder des akademischen Mittelbaus, soweit sie keinen Lehrauftrag haben:
+  - 1. die höheren wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
+  - 2. die wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
+  - 3. die Assistenten und Assistentinnen,
+  - 4. die Doktoranden und Doktorandinnen,;
+- c. die Studierenden und die Hörer und Hörerinnen;
+- d. die administrativen und die technischen Mitarbeiter und Mitarbeiterinnen.
 
-die Mitglieder des Lehrkörpers:
-1. die ordentlichen Professoren und Professorinnen,
-2. die ausserordentlichen Professoren und Professorinnen,
-3. die Tenure-Track-Assistenzprofessoren und Tenure-Track-Assistenzprofessorinnen,
-4. die Assistenzprofessoren und Assistenzprofessorinnen,
-5. die leitenden wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
-6. die Titularprofessoren und Titularprofessorinnen,
-7. die Privatdozenten und Privatdozentinnen,
-8. die Lehrbeauftragten,
-9. die Gastprofessoren und Gastprofessorinnen,
-10. die Gastdozenten und Gastdozentinnen;
+<sup>2</sup> Die Hochschulangehörigen können nur in einer Gruppe mitwirken.
 
-ETHZ-ETHL-Verordnung
+<sup>3</sup> Wird eine Gruppe durch keine oder durch mehrere Organisationen vertreten, so bestimmt die Schulleitung die Mitwirkung in Zusammenarbeit mit der Hochschulversammlung. Sie sorgt ausserdem dafür, dass alle Angehörigen einer Gruppe ihre Mitwirkungsrechte ausüben können, auch wenn sie keiner entsprechenden Organisation angehören.
 
-b.
+###### Art. 18 Hochschulversammlung
 
-414.110.37
+<sup>1</sup> Die Hochschulversammlung setzt sich paritätisch aus jeweils mehreren Vertretern und Vertreterinnen der Gruppen der Hochschulangehörigen zusammen.
 
-die Mitglieder des akademischen Mittelbaus, soweit sie keinen Lehrauftrag
-haben:
-1. die höheren wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
-2. die wissenschaftlichen Mitarbeiter und Mitarbeiterinnen,
-3. die Assistenten und Assistentinnen,
-4. die Doktoranden und Doktorandinnen,;
+<sup>2</sup> Die Gruppen wählen ihre Vertreter und Vertreterinnen selbst.
 
-c.
+<sup>3</sup> Die Hochschulversammlung gibt sich eine Geschäftsordnung und wählt ihren Präsidenten oder ihre Präsidentin sowie ihre Organe.
 
-die Studierenden und die Hörer und Hörerinnen;
+###### Art. 19 Umfang der Mitwirkung
 
-d.
+<sup>1</sup> Der ETH-Rat und die Schulleitungen konsultieren die Gruppen der Hochschulangehörigen und die Hochschulversammlungen sowie die betroffenen Unterrichts- und Forschungseinheiten, bevor sie Beschlüsse von allgemeinem Interesse für die ETH fassen.
 
-die administrativen und die technischen Mitarbeiter und Mitarbeiterinnen.
+<sup>2</sup> Die Schulleitungen konsultieren die Gruppen der Hochschulangehörigen und die Hochschulversammlung sowie die betroffenen Unterrichts- und Forschungseinheiten, bevor sie Beschlüsse fassen über die Schaffung und Aufhebung von Unterrichts- und Forschungseinheiten, über Strukturfragen und über Ausbildungsmethoden.
 
-2 Die Hochschulangehörigen können nur in einer Gruppe mitwirken.
-3 Wird eine Gruppe durch keine oder durch mehrere Organisationen vertreten, so
+<sup>3</sup> Die Schulleitungen konsultieren die betroffenen Unterrichts- und Forschungseinheiten bevor sie Beschlüsse fassen über Studiengänge und Prüfungsordnungen.
 
-bestimmt die Schulleitung die Mitwirkung in Zusammenarbeit mit der Hochschulversammlung. Sie sorgt ausserdem dafür, dass alle Angehörigen einer Gruppe ihre
-Mitwirkungsrechte ausüben können, auch wenn sie keiner entsprechenden Organisation angehören.
-Art. 18
+<sup>4</sup> Im Bereich der Planung wirken Vertreter oder Vertreterinnen der Gruppen der Hochschulangehörigen in den Gremien der ETH mit, die die Planung vorbereiten.
 
-Hochschulversammlung
+###### Art. 20 Verfahren der Mitwirkung
 
-1 Die Hochschulversammlung setzt sich paritätisch aus jeweils mehreren Vertretern
+<sup>1</sup> Die Schulleitung sorgt durch umfassende Information dafür, dass die Gruppen der Hochschulangehörigen ihre Mitwirkungsrechte ausüben können.
 
-und Vertreterinnen der Gruppen der Hochschulangehörigen zusammen.
-2 Die Gruppen wählen ihre Vertreter und Vertreterinnen selbst.
-3 Die
+<sup>2</sup> Der ETH-Rat konsultiert die Gruppen der Hochschulangehörigen und die Hochschulversammlungen über die Schulleitungen. Diese überweisen deren Stellungnahmen dem ETH-Rat.
 
-Hochschulversammlung gibt sich eine Geschäftsordnung und wählt ihren
-Präsidenten oder ihre Präsidentin sowie ihre Organe.
-Art. 19
+###### Art. 21 Zusammenarbeit mit Personalverbänden
 
-Umfang der Mitwirkung
+Die ETH arbeiten in Personalfragen mit den Personalverbänden zusammen. Die Zusammenarbeit richtet sich nach den Vereinbarungen gemäss Artikel 13 der Personalverordnung ETH-Bereich vom 15. März 2001[^6].
 
-1 Der ETH-Rat und die Schulleitungen konsultieren die Gruppen der Hochschulan-
+# 5. Abschnitt: Lehre und Forschung
 
-gehörigen und die Hochschulversammlungen sowie die betroffenen Unterrichts- und
-Forschungseinheiten, bevor sie Beschlüsse von allgemeinem Interesse für die ETH
-fassen.
-2 Die Schulleitungen konsultieren die Gruppen der Hochschulangehörigen und die
+###### Art. 22 Unterrichts- und Forschungseinheiten
 
-Hochschulversammlung sowie die betroffenen Unterrichts- und Forschungseinheiten, bevor sie Beschlüsse fassen über die Schaffung und Aufhebung von Unterrichtsund Forschungseinheiten, über Strukturfragen und über Ausbildungsmethoden.
-3 Die Schulleitungen konsultieren die betroffenen Unterrichts- und Forschungsein-
+<sup>1</sup> Zur Erfüllung ihrer Lehr-, Forschungs- und Dienstleistungsaufgaben gliedern sich die ETH in Unterrichts- und Forschungseinheiten.
 
-heiten bevor sie Beschlüsse fassen über Studiengänge und Prüfungsordnungen.
-4 Im Bereich der Planung wirken Vertreter oder Vertreterinnen der Gruppen der
+<sup>2</sup> Die Unterrichts- und Forschungseinheiten sind zuständig für die Lehre und Forschung und stellen die Dienstleistungen in ihren Fachgebieten sicher.
 
-Hochschulangehörigen in den Gremien der ETH mit, die die Planung vorbereiten.
+<sup>3</sup> Die Schulleitung kann weitere Einheiten bilden.
 
-5
+###### Art. 23 Koordination
 
-414.110.37
-Art. 20
+<sup>1</sup>
 
-Hochschule
+Die ETH koordinieren ihre Tätigkeiten in Lehre und Forschung untereinander und mit den Forschungsanstalten. Sie koordinieren namentlich:
 
-Verfahren der Mitwirkung
+- a. die Zulassungsbedingungen zum Studium;
+- b. die Studiengänge;
+- c. die akademischen Titel;
+- d. den akademischen Kalender.
 
-1 Die Schulleitung sorgt durch umfassende Information dafür, dass die Gruppen der
+<sup>2</sup> Sie hören einander vor dem Erlass von Verordnungen zum Studium an.
 
-Hochschulangehörigen ihre Mitwirkungsrechte ausüben können.
-2 Der ETH-Rat konsultiert die Gruppen der Hochschulangehörigen und die Hoch-
+###### Art. 24 Akademische Titel
 
-schulversammlungen über die Schulleitungen. Diese überweisen deren Stellungnahmen dem ETH-Rat.
-Art. 21
+<sup>1</sup>
 
-Zusammenarbeit mit Personalverbänden
+Die ETH können folgende akademische Titel verleihen:
 
-Die ETH arbeiten in Personalfragen mit den Personalverbänden zusammen. Die
-Zusammenarbeit richtet sich nach den Vereinbarungen gemäss Artikel 13 der Personalverordnung ETH-Bereich vom 15. März 20012.
+- a. Diplom (Dipl. «Fach» ETH);
+- b. Bachelor (Bachelor «Fach» ETH Zürich bzw. ETH Lausanne);
+- c. Master (Master «Fach» ETH Zürich bzw. ETH Lausanne);
+- d. Doktor (Dr. sc. ETH Zürich bzw. Dr. sc. ETH Lausanne).
 
-5. Abschnitt: Lehre und Forschung
-Art. 22
+<sup>2</sup> Die ETH führen ein gemeinsames Titelregister.
 
-Unterrichts- und Forschungseinheiten
+###### Art. 25 Stipendien, Darlehen und Gebührenerlass
 
-1 Zur Erfüllung ihrer Lehr-, Forschungs- und Dienstleistungsaufgaben gliedern sich
+<sup>1</sup> Die Schulleitungen können aus ihren Mitteln Stipendien und Darlehen gewähren.
 
-die ETH in Unterrichts- und Forschungseinheiten.
-2 Die Unterrichts- und Forschungseinheiten sind zuständig für die Lehre und For-
+<sup>2</sup> Sie können Stipendiaten und Stipendiatinnen sowie bedürftigen Studierenden Schulgeld und Gebühren erlassen.
 
-schung und stellen die Dienstleistungen in ihren Fachgebieten sicher.
-3 Die Schulleitung kann weitere Einheiten bilden.
+<sup>3</sup> Eine Verordnung der Schulleitungen regelt das Nähere.
 
-Art. 23
+###### Art. 26 Professurenplanung
 
-Koordination
+<sup>1</sup> Der Präsident oder die Präsidentin jeder ETH legt dem ETH-Rat halbjährlich die Professurenplanung zur Kenntnisnahme vor.
 
-1 Die ETH koordinieren ihre Tätigkeiten in Lehre und Forschung untereinander und
+<sup>2</sup> Die Professurenplanung nimmt Bezug auf die strategische Planung und auf den Entwicklungsplan der betroffenen ETH.
 
-mit den Forschungsanstalten. Sie koordinieren namentlich:
-a.
+# 6. Abschnitt: Schlussbestimmung
 
-die Zulassungsbedingungen zum Studium;
+###### Art. 27
 
-b.
-
-die Studiengänge;
-
-c.
-
-die akademischen Titel;
-
-d.
-
-den akademischen Kalender.
-
-2 Sie hören einander vor dem Erlass von Verordnungen zum Studium an.
-
-Art. 24
-
-Akademische Titel
-
-1 Die ETH können folgende akademische Titel verleihen:
-
-2
-
-6
-
-a.
-
-Diplom (Dipl. «Fach» ETH);
-
-b.
-
-Bachelor (Bachelor «Fach» ETH Zürich bzw. ETH Lausanne);
-
-SR 172.220.113
-
-ETHZ-ETHL-Verordnung
-
-c.
-
-Master (Master «Fach» ETH Zürich bzw. ETH Lausanne);
-
-d.
-
-Doktor (Dr. sc. ETH Zürich bzw. Dr. sc. ETH Lausanne).
-
-414.110.37
-
-2 Die ETH führen ein gemeinsames Titelregister.
-
-Art. 25
-
-Stipendien, Darlehen und Gebührenerlass
-
-1 Die Schulleitungen können aus ihren Mitteln Stipendien und Darlehen gewähren.
-2 Sie
-
-können Stipendiaten und Stipendiatinnen sowie bedürftigen Studierenden
-Schulgeld und Gebühren erlassen.
-
-3 Eine Verordnung der Schulleitungen regelt das Nähere.
-
-Art. 26
-
-Professurenplanung
-
-1 Der Präsident oder die Präsidentin jeder ETH legt dem ETH-Rat halbjährlich die
-
-Professurenplanung zur Kenntnisnahme vor.
-2 Die Professurenplanung nimmt Bezug auf die strategische Planung und auf den
-
-Entwicklungsplan der betroffenen ETH.
-
-6. Abschnitt: Schlussbestimmung
-Art. 27
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-7
-
-414.110.37
-
-Hochschule
-
 Anhang
+
 (Art. 4)
 
-Bezeichnung der akademischen Mitarbeiter und
-Mitarbeiterinnen in Lehre und Forschung
-Deutsch
+# Bezeichnung der akademischen Mitarbeiter und Mitarbeiterinnen in Lehre und Forschung
 
-Französisch
+| Deutsch | Französisch | Italienisch | Englisch |
+|---|---|---|---|
+| ordentlicher Professor/<br>ordentliche Professorin | professeur <br>ordinaire | professore ordinario/<br>professoressa ordinaria | full professor |
+| ausserordentlicher Professor/<br>ausserordentliche Professorin | professeur associé | professore straordinario/professoressa straordinaria | associate professor |
+| Tenure-Track-Assistenzprofessor/Tenure-Track-Assistenzprofessorin | professeur assistant tenure track | professore assistente tenure track/professoressa assistente tenure track | tenure track assistant professor |
+| Assistenzprofessor/<br>Assistenzprofessorin | professeur assistant | professore assistente/<br>professoressa assistente | assistant professor |
+| leitender wissenschaftlicher Mitarbeiter/leitende wissenschaftliche Mitarbeiterin | maître d’enseignement et de recherche | collaboratore scientifico con funzioni direttive/collaboratrice scientifica con funzioni direttive | senior scientist |
+| Höherer wissenschaftlicher Mitarbeiter/höhere wissenschaftliche Mitarbeiterin | collaborateur scientifique senior | collaboratore scientifico superiore/collaboratrice scientifica superiore | research and teaching associate |
+| wissenschaftlicher Mitarbeiter/<br>wissenschaftliche Mitarbeiterin | collaborateur scientifique | collaboratore scientifico/collaboratrice scientifica | scientist |
+| Assistent/Assistentin | assistant | Assistente | assistant |
+| Titularprofessor/<br>Titularprofessorin | professeur titulaire | professore titolare/<br>professoressa titolare | adjunct professor |
+| Privatdozent/Privatdozentin | privatdocent | libero docente/libera docente | privat docent |
+| Lehrbeauftragter/Lehrbeauftragte | chargé de cours | incaricato di corsi/<br>incaricata di corsi | lecturer |
+| Gastprofessor/Gastprofessorin | professeur invité | professore invitato/<br>professoressa invitata | visiting professor |
+| Gastdozent/Gastdozentin | hôte académique | docente ospite | guest lecturer |
 
-ordentlicher Professor/
-ordentliche Professorin
-
-professeur
-ordinaire
-
-Italienisch
-
-Englisch
-
-professore ordinario/ full professor
-professoressa
-ordinaria
-ausserordentlicher Professor/
-professeur associé professore
-associate
-ausserordentliche Professorin
-straordinario/profes- professor
-soressa straordinaria
-Tenure-Track-Assistenzprofesseur assistant professore assistente tenure track
-professor/Tenure-Tracktenure track
-tenure track/profes- assistant
-Assistenzprofessorin
-soressa assistente
-professor
-tenure track
-Assistenzprofessor/
-professeur assistant professore assistente/ assistant
-Assistenzprofessorin
-professoressa
-professor
-assistente
-leitender wissenschaftlicher
-maître
-collaboratore scienti- senior scientist
-Mitarbeiter/leitende wissenschaft- d’enseignement et fico con funzioni
-liche Mitarbeiterin
-de recherche
-direttive/collaboratrice scientifica con
-funzioni direttive
-Höherer wissenschaftlicher
-collaborateur
-collaboratore scienti- research and
-Mitarbeiter/höhere wissenschaft- scientifique senior fico superiore/colla- teaching
-liche Mitarbeiterin
-boratrice scientifica associate
-superiore
-wissenschaftlicher Mitarbeiter/
-collaborateur
-collaboratore scienti- scientist
-wissenschaftliche Mitarbeiterin
-scientifique
-fico/collaboratrice
-scientifica
-Assistent/Assistentin
-assistant
-Assistente
-assistant
-Titularprofessor/
-professeur titulaire professore titolare/
-adjunct
-Titularprofessorin
-professoressa titolare professor
-Privatdozent/Privatdozentin
-privatdocent
-libero docente/libera privat docent
-docente
-Lehrbeauftragter/Lehrbeauftragte chargé de cours
-incaricato di corsi/
-lecturer
-incaricata di corsi
-Gastprofessor/Gastprofessorin
-professeur invité
-professore invitato/ visiting
-professoressa invitata professor
-Gastdozent/Gastdozentin
-hôte académique
-docente ospite
-guest lecturer
-
-8
+[^1]: SR 414.110
+[^2]: Fassung gemäss Ziff. I der V des ETH-Rats vom 11. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1145).
+[^3]: Aufgehoben durch Ziff. I der V des ETH-Rats vom 11. März 2009, mit Wirkung seit 1. Mai 2009 (AS 2009 1145).
+[^4]: Eingefügt durch Ziff. I der V des ETH-Rats vom 11. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1145).
+[^5]: Aufgehoben durch Ziff. I der V des ETH-Rats vom 11. März 2009, mit Wirkung seit 1. Mai 2009 (AS 2009 1145).
+[^6]: SR 172.220.113
