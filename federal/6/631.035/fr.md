@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20080701-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des douanes
 
 631.035
 
-du 4 avril 2007 (Etat le 1er juillet 2008)
+du 4 avril 2007 (Etat le 1er mai 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -163,8 +163,9 @@ b. en dehors des heures d’ouverture
 11 fr.
 13.50 fr.
 
-Mise à jour selon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583) et le ch. I de l'O du
-21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2627).
+Mise à jour Salon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583), le ch. I de l’O du
+21 mai 2008 (RO 2008 2627) et le ch. III de l’O du 8 avril 2009, en vigueur depuis le
+1er mai 2009 (RO 2009 1569).
 
 3
 
@@ -196,7 +197,6 @@ Chiffre
 2.1
 2.2
 2.21
-2.22
 
 4
 
@@ -210,7 +210,8 @@ pour les corrections de déclarations en douane sélectionnées
 (bloqué ou libre/avec) avant l’examen formel de déclaration
 en douane;
 pour la transformation après l’échéance, de taxations
-provisoires en taxations définitives apurées automatiquement par e-dec;
+provisoires en taxations définitives apurées
+automatiquement par e-dec;
 pour la taxation dans le régime de l’exportation et du transit
 NCTS:
 pour l’annulation des annonces de transit qui sont traitées
@@ -249,7 +250,6 @@ des heures d’ouverture du bureau de douane
 Aucun émolument n’est perçu:
 pour les marchandises dans le trafic touristique et le courrier
 diplomatique ou consulaire;
-pour le trafic d’emprunt du territoire suisse ou étranger;
 
 30 fr. par taxation
 
@@ -259,6 +259,7 @@ Emoluments de l’Administration fédérale des douanes
 
 Chiffre
 
+2.22
 2.23
 2.24
 2.25
@@ -278,6 +279,7 @@ Chiffre
 
 Emolument
 
+pour le trafic d’emprunt du territoire suisse ou étranger;
 pour le transit direct dans le trafic par chemin de fer et
 le trafic par eau;
 pour le transit international sous carnet ATA;
@@ -493,7 +495,8 @@ pour les autorisations permettant de franchir la frontière dans
 le terrain avec des chevaux (form. 13.01)
 pour la prolongation du délai de déclaration
 Aucun émolument n’est perçu:
-dans le régime de l’admission temporaire: pour les autorisations accordées par les bureaux de douane et les
+dans le régime de l’admission temporaire: pour les
+autorisations accordées par les bureaux de douane et les
 directions d’arrondissement;
 dans le trafic de perfectionnement actif ou passif: pour les
 autorisations accordées par les bureaux de douane;
@@ -547,6 +550,7 @@ Chiffre
 6.32
 6.33
 7
+
 7.1
 7.11
 7.12
@@ -573,9 +577,10 @@ pour l’acceptation d’actes de cautionnement dans le transit
 commun;
 pour l’acceptation de cautionnements pour l’impôt sur
 les huiles minérales.
-Marchandises bénéficiant d’un allégement douanier
-selon leur emploi et d’un allègement fiscal en matière
-d’imposition des huiles minérales
+Marchandises bénéficiant d’un allègement douanier
+selon leur emploi, d’un allègement fiscal en matière
+d’imposition des huiles minérales et d’une taxation
+douanière fondée sur un engagement d’emploi
 Un émolument est perçu:
 pour le contrôle lors de taxations effectuées sur la base
 d’un engagement d’emploi
@@ -848,10 +853,6 @@ pour la répartition de décisions de taxation
 
 9.23
 9.24
-9.25
-9.3
-9.31
-9.32
 
 pour les attestations de décharge sur formule non officielle
 Aucun émolument n’est perçu:
@@ -864,6 +865,10 @@ suisses ou étrangères;
 pour les attestations de taxation-UE lors de la première
 transmission par e-dec.
 
+9.25
+9.3
+9.31
+9.32
 9.33
 9.34
 10
@@ -904,7 +909,8 @@ photocopie
 
 10 fr.
 10 fr. par nouvelle
-décision de taxation
+décision de
+taxation
 10 fr.
 
 30 fr.
@@ -988,15 +994,11 @@ pour l’établissement:
 – de duplicata de documents en rapport avec la perception
 de la RPLF;
 – de rappels en cas d’inobservation du délai de paiement
-Pour d’autres activités en rapport avec la perception
-de la RPLP ou de la RPLF:
 
 11.1
 11.11
 
 11.12
-
-11.2
 
 12
 13
@@ -1044,11 +1046,8 @@ Emoluments de l’Administration fédérale des douanes
 
 Chiffre
 
-Emolument
+11.2
 
-– acceptation de cautionnements généraux en tant que
-sûreté d’un compte RPLP ou PCD
-– remboursements ordinaires
 11.3
 11.31
 
@@ -1059,6 +1058,13 @@ sûreté d’un compte RPLP ou PCD
 12.1
 12.11
 
+Emolument
+
+Pour d’autres activités en rapport avec la perception
+de la RPLP ou de la RPLF:
+– acceptation de cautionnements généraux en tant que
+sûreté d’un compte RPLP ou PCD
+– remboursements ordinaires
 Aucun émolument n’est perçu:
 RPLP:
 – pour l’annulation du justificatif du terminal de traitement
@@ -1107,7 +1113,6 @@ pour la prolongation du délai de rétention d’envois suspects
 12.14
 12.15
 12.16
-12.17
 
 émolument selon
 ch. 6
@@ -1117,8 +1122,6 @@ tenu du ch. 8.34
 
 pour le traitement d’une demande de refus de remise
 d’échantillons
-pour le prélèvement d’échantillons et la remise ou l’envoi au
-requérant
 
 selon ch. 1.1,
 au min. 1500 fr.,
@@ -1134,8 +1137,6 @@ au min. 50 fr.
 30 fr. par
 prolongation
 100 fr.
-selon ch. 1.1,
-au min. 100 fr.
 
 13
 
@@ -1145,23 +1146,9 @@ Régime général
 
 Chiffre
 
-Emolument
-
+12.17
 12.18
-
-pour la prise d’images numériques et l’envoi au requérant
-
 12.19
-
-pour l’organisation d’inspections et la participation de
-personnel douanier à des inspections
-pour le traitement d’un refus du déclarant, du possesseur ou
-du titulaire de détruire la marchandise
-pour la destruction de marchandises ou la surveillance de la
-destruction, y compris le prélèvement d’échantillons à des
-fins de preuve
-pour l’acceptation d’un cautionnement (sûreté)
-
 12.20
 12.21
 12.22
@@ -1174,6 +1161,19 @@ pour l’acceptation d’un cautionnement (sûreté)
 
 14
 
+Emolument
+
+pour le prélèvement d’échantillons et la remise ou l’envoi au
+requérant
+pour la prise d’images numériques et l’envoi au requérant
+pour l’organisation d’inspections et la participation de
+personnel douanier à des inspections
+pour le traitement d’un refus du déclarant, du possesseur ou
+du titulaire de détruire la marchandise
+pour la destruction de marchandises ou la surveillance de la
+destruction, y compris le prélèvement d’échantillons à des
+fins de preuve
+pour l’acceptation d’un cautionnement (sûreté)
 pour le dépôt de marchandises retenues
 Un émolument est perçu auprès du déclarant,
 du possesseur ou du propriétaire pour:
@@ -1183,6 +1183,8 @@ pour les communications aux titulaires sans demande
 d’intervention
 pour l’acceptation d’une déclaration de responsabilité
 
+selon ch. 1.1,
+au min. 100 fr.
 selon ch. 1.1,
 au min. 50 fr.
 selon ch. 1.1,

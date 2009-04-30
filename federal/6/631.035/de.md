@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20080701-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 631.035
 
-vom 4. April 2007 (Stand am 1. Juli 2008)
+vom 4. April 2007 (Stand am 1. Mai 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 89 Absätze 2 und 3 des Zollgesetzes vom 18. März 20051 (ZG),
@@ -108,7 +108,7 @@ Ziffer
 
 1.3
 1.31
-1.32
+
 5
 
 Gebühr
@@ -149,7 +149,6 @@ b. ausserhalb der Öffnungszeiten der Zollstelle
 Keine Gebühr wird erhoben:
 für Amtshandlungen, die wegen eines Fehlers der EZV
 notwendig sind
-für die Veranlagung mit e-dec-Import-System
 
 Fr. 22.–
 Fr. 27.–
@@ -163,8 +162,10 @@ Fr. 13.50
 Fr. 11.–
 Fr. 13.50
 
-Bereinigt gemäss Ziff. III 1 der V vom 30. Jan. 2008 (AS 2008 583) und I der V vom 21.
-Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2627).
+Bereinigt gemäss Ziff. III 1 der V vom 30. Jan. 2008 (AS 2008 583), Ziff. I der V vom
+21. Mai 2008 (AS 2008 2627) und Ziff. III der V vom 8. April 2009 über die Ein- und
+Druchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr, in Kraft seit 1. Mai 2009
+(AS 2009 1569).
 
 3
 
@@ -174,6 +175,7 @@ Zollordnung im Allgemeinen
 
 Ziffer
 
+1.32
 1.321
 1.322
 1.33
@@ -197,12 +199,12 @@ Ziffer
 2.22
 2.23
 2.24
-2.25
 
 4
 
 Gebühr
 
+für die Veranlagung mit e-dec-Import-System
 für die Berichtigung von Zollanmeldungen, die als
 «gesperrt» oder «frei/mit» selektioniert wurden, vor deren
 formeller Überprüfung
@@ -246,7 +248,6 @@ konsularisches Kuriergepäck
 im Durchgangs- und Zwischenauslandsverkehr
 für den direkten Transit im Bahn- und Schiffsverkehr
 für den internationalen Transit mit Carnets ATA
-für die Ein- und Ausfuhr von Zeitungen und Zeitschriften
 
 Fr. 30.–
 je Veranlagung
@@ -257,6 +258,7 @@ Gebühren der Zollverwaltung
 
 Ziffer
 
+2.25
 2.26
 2.27
 2.271
@@ -273,6 +275,7 @@ Ziffer
 
 Gebühr
 
+für die Ein- und Ausfuhr von Zeitungen und Zeitschriften
 für die Bestätigung wiederholter Grenzübertritte mit Zollanmeldungen für die vorübergehende Verwendung (ZavV)
 im Bahn- und Schiffsverkehr, sofern nicht zusätzliches
 Personal zur Verfügung gestellt werden muss
@@ -536,6 +539,7 @@ Zollordnung im Allgemeinen
 Ziffer
 
 7
+
 7.1
 7.11
 7.12
@@ -550,8 +554,10 @@ Ziffer
 
 Gebühr
 
-Zollerleichterungen für Waren je nach Verwendungszweck und Steuererleichterungen im Bereich der
-Mineralölsteuer
+Zollerleichterungen für Waren je nach
+Verwendungszweck, Steuererleichterungen im Bereich
+der Mineralölsteuer und Veranlagungen gestützt auf eine
+Verwendungsverpflichtung
 Eine Gebühr wird erhoben für:
 die Kontrolle bei Veranlagungen gestützt auf eine
 Verwendungsverpflichtung
@@ -708,6 +714,21 @@ Ziffer
 
 8.37
 
+8.38
+
+9
+9.1
+9.11
+9.12
+9.13
+9.14
+
+8
+9
+10
+
+10
+
 Gebühr
 
 bei Rückerstattungen, die auf Fehler der EZV zurückzuführen sind
@@ -727,24 +748,19 @@ Steuer
 – nach Artikel 74 Absatz 1 Ziff. 8 MWSTG bei
 inländischen Rückgegenständen
 – nach Artikel 84 MWSTG (Steuererlass)
-
-8.38
-
 für Mineralölsteuer-Rückerstattungen im Zusammenhang
 mit:
 – der Rückgewinnung gasförmiger Kohlenwasserstoffe in
 zugelassenen Lagern oder der Rücküberführung von
 Waren in zugelassene Lager nach Artikel 18 Absatz 1
-Buchstaben a und b des Mineralölsteuergesetzes vom 21.
-Juni 199610 (MinöStG), sofern der Antrag in der periodischen Steueranmeldung gestellt wird
+Buchstaben a und b des Mineralölsteuergesetzes vom
+21. Juni 199610 (MinöStG), sofern der Antrag in der
+periodischen Steueranmeldung gestellt wird
 – einem Erlass der Steuer nach Artikel 26 MinöStG
 – einer nachträglichen Korrektur der periodischen Steueranmeldung
 – einer Umwandlung eines Pflichtlagers ausserhalb
 zugelassener Lager in ein zugelassenes Lager
 – einem Spülvorgang mit versteuertem Treibstoff
-
-9
-
 Bescheinigungen, Beglaubigungen, Duplikate,
 Fotokopien oder Fotografien
 Eine Gebühr wird erhoben für:
@@ -757,18 +773,6 @@ leistungsabhängige Schwerverkehrsabgabe bei der Ausfahrt
 aus der Schweiz
 das Ausstellen anderer Bescheinigungen sowie von
 Beglaubigungen
-
-9.1
-9.11
-9.12
-9.13
-9.14
-
-8
-9
-10
-
-10
 
 SR 641.51
 SR 641.20
@@ -802,8 +806,9 @@ Fotokopien
 Eine ermässigte Gebühr wird erhoben für:
 die Beglaubigung (allein) von Formularen 13.20 A, 15.10
 und 15.15 bei der Zollveranlagung
-die Beglaubigung von Formularen 13.20 A bei der Zollveranlagung, wenn die anmeldepflichtige Person die Stammnummer selbst anbringt oder wenn sie ermächtigt ist, die
-Formulare selbst zu beglaubigen
+die Beglaubigung von Formularen 13.20 A bei der Zollveranlagung, wenn die anmeldepflichtige Person die
+Stammnummer selbst anbringt oder wenn sie ermächtigt ist,
+die Formulare selbst zu beglaubigen
 Duplikate von Formularen 13.20 A gemäss Ziffer 9.22
 die Aufteilung von Veranlagungsverfügungen: je neue
 Verfügung
