@@ -1,429 +1,196 @@
 ---
 jurisdiction: "VD"
 number: "312.41"
-title: "LOI d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions"
+title: "LOI d'application de la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/125885/fr"
+version: "2009-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/237ff1d9-0e89-4d25-b28d-c7545063d4ab/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22535"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 16.12.1992, entrée en vigueur le 05.03.1993 - Etat au 01.01.2009 (en vigueur)
-
 LOI
-312.41
-d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions
-(LVLAVI)
-du 16 décembre 1992
+
+d'application de la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions
+
+(LVLAVI )
+
+du 24 février 2009
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions A
+vu la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions (LAVI)[^1]
+
+vu l'ordonnance fédérale du 27 février 2008 sur l'aide aux victimes d'infractions (OAVI)[^2]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Généralités
+###### Art. 1 Champ d'application
 
-Art. 1
-Champ d'application
-1
-La présente loi règle les modalités d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions
-A
-(ci-après: LAVI) en matière de centre de consultation (art. 3) et de procédure d'indemnisation (art. 11 à 17 LAVI).
+<sup>1</sup> La présente loi règle l'organisation et le fonctionnement du centre de consultation ainsi que la procédure d'indemnisation et de réparation morale selon la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions (ci-après : LAVI)[^1] .
 
-Chapitre II
+# Chapitre II Centre de consultation
 
-Centre de consultation
+###### Art. 2 Organisation
 
-Art. 2
-Organisation 1
-1
-Le Département de la santé et de l'action sociale (ci-après: le DSAS) est chargé de la mise en place du Centre de
-consultation (ci-après: le Centre). Il veille à son bon fonctionnement.
-Art. 3
-Délégation 1
-1
-Le DSAS peut déléguer, totalement ou partiellement, les attributions du Centre à un organisme privé ou public.
-2
+<sup>1</sup> Le département en charge de l'action sociale (ci-après : le département) veille à la mise en place et au bon fonctionnement d'un centre de consultation répondant aux besoins particuliers des différentes catégories de victimes d'infractions.
 
-Les modalités de la délégation sont fixées dans un contrat de prestations.
+###### Art. 3 Délégation
 
-Art. 4
-Investigations 1
-1
-Le Centre s'assure que la personne requérante est une victime au sens de l'article 2, alinéa 1, LAVI A.
-2
+<sup>1</sup> Le département peut déléguer, totalement ou partiellement, les attributions du centre de consultation à un organisme privé ou public.
 
-A cet effet, il peut requérir toute pièce utile, notamment auprès des autorités.
+<sup>2</sup> Les modalités de la délégation sont fixées dans une convention de subventionnement d'une durée maximale de cinq ans.
 
-Art. 5
-1
+<sup>3</sup> Le département édicte des directives à l'intention de l'organisme délégataire au sujet des prestations à fournir par ce dernier.
 
-Dans l'accomplissement de ses tâches, le Centre collabore avec des intervenants publics ou privés extérieurs au Centre,
-tels que médecins, psychologues ou juristes.
-Art. 6
-1
+<sup>4</sup> Le département édicte également des directives relatives à la procédure de subrogation et à la formation des intervenants.
 
-La victime d'une infraction à l'intégrité sexuelle peut exiger d'être entendue par une personne du même sexe qu'elle.
+###### Art. 4 Calcul de la subvention
 
-2
+<sup>1</sup> La subvention versée à l'organisme délégataire est calculée sur la base des coûts effectifs des prestations octroyées, déterminés selon les directives du département, et sur les charges d'exploitation directement liées à l'exécution des tâches confiées.
 
-Elle est informée de ce droit.
+###### Art. 5 Contrôle
 
-Art. 7 1
-1
+<sup>1</sup> Le département procède à des contrôles réguliers pour évaluer la conformité de l'octroi des aides prévues par l'article 2, lettres a, b, et c LAVI[^1] .
 
-Dans le cadre de la procédure pénale, le Centre ou la victime peut demander la désignation d'un avocat d'office lorsque la
-défense des intérêts de la victime et la situation personnelle de celle-ci le justifient.
-2
+<sup>2</sup> Il s'assure également de l'utilisation correcte de la subvention octroyée.
 
-La demande est adressée au juge d'instruction qui la transmet immédiatement, avec son préavis, au président du for; elle
-est présentée directement au président lorsque le tribunal est saisi.
-3
+###### Art. 6 Obligation de renseigner
 
-Le président statue à bref délai. Sa décision est susceptible d'un recours au Tribunal d'accusation conformément aux
-articles 301 ss CPP A.
-Art. 8 2
-1
+<sup>1</sup> L'organisme délégataire fournit chaque année son budget et ses comptes au département pour approbation, ainsi qu'un rapport d'activité.
 
-Le financement des charges d'exploitation résultant de l'accomplissement des tâches de consultation prévues par la LAVI
-, dévolues au Centre, est indiqué au budget global de celui-ci.
+<sup>2</sup> Il fournit en outre tout renseignement utile au département pour procéder aux contrôles prévus à l'article 5.
 
-A
-2
+###### Art. 7 Charges non admises
 
-La répartition des dépenses et revenus entre Etat et communes, engagés en vertu de l'alinéa 1, s'effectue selon les
-principes établis dans la loi sur l'organisation et le financement de la politique sociale B.
+<sup>1</sup> Le préjudice financier résultant de prestations allouées par le centre de consultation contrairement aux normes légales et aux directives cantonales et sans l'accord du département n'est pas à la charge du canton.
 
-312.41
+###### Art. 8 Investigations
 
-L. d'applic. LAVI
+<sup>1</sup> Le centre de consultation s'assure que la personne requérante est une victime au sens de l'article 1, alinéas 1 et 2 LAVI[^1] .
 
-Art. 9
-Budget et comptes
-1
-Le budget et les comptes du Centre de consultation sont présentés et soumis préalablement au département pour
-approbation.
+<sup>2</sup> A cet effet, il peut requérir toute pièce utile, notamment auprès des autorités cantonales et communales.
 
-Chapitre III
+###### Art. 9 Tâches
 
-Indemnisation et réparation morale
+<sup>1</sup> Le centre de consultation est notamment chargé :
 
-Art. 10
-Autorités 1
-1
-Le Département des institutions et des relations extérieures (ci-après : le DIRE), par le Service de justice et législation A,
-est compétent dans le domaine de l'indemnisation et de la réparation morale.
-2
+- a. de donner aux victimes d'infractions et à leurs proches les informations nécessaires sur les différentes formes d'aide qui peuvent leur être fournies et les moyens de les obtenir ;
+- b. de leur fournir l'aide immédiate ainsi que l'aide à plus long terme au sens de l'article 13 LAVI[^1] ;
+- c. de contribuer aux frais pour l'aide à plus long terme fournie par des tiers au sens de l'article 16 LAVI.
 
-…
+###### Art. 10 Appel à tiers
 
-Procédure 1
-a) Délais
-1
-La victime adresse sa requête au DIRE, par le Service de justice et législation A, dans le délai fixé par la LAVI B(art. 16),
-sous peine de péremption.
-Art. 11
+<sup>1</sup> Dans l'accomplissement de ses tâches, le centre de consultation collabore avec des intervenants publics ou privés extérieurs, tels que médecins, psychologues, juristes ou foyers d'hébergement.
 
-2
+<sup>2</sup> Le département peut élaborer un tarif maximum pour les aides fournies par l'intermédiaire de tiers.
 
-Lorsque l'infraction a été commise dans le Canton de Vaud, le délai de l'article 16, alinéa 3, LAVI commence à courir:
-a. pour la victime mineure lors de la commission de l'infraction: du jour où elle a eu 18 ans révolus;
-b. pour la victime faisant ménage commun avec l'auteur de l'infraction: dès la fin du ménage commun.
+<sup>3</sup> Les frais d'avocat pris en charge par le centre de consultation sont calculés au tarif des frais de l'assistance judiciaire.
 
-3
+###### Art. 11 Réclamation et recours
 
-L'alinéa 2 ne s'applique qu'à la victime directe, à l'exclusion des personnes que l'article 2 LAVI assimile aux victimes.
+<sup>1</sup> Les décisions prises par le centre de consultation en matière d'aide immédiate et d'aide à plus long terme peuvent faire l'objet d'une réclamation.
 
-b) Forme 1
-Art. 12
-1
-La requête contient un exposé succinct des faits et mentionne les conclusions chiffrées; elles distinguent entre l'indemnité
-et le tort moral.
-2
+<sup>2</sup> Les décisions sur réclamation prises par le centre de consultation peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-La victime fournit spontanément ou sur demande tout renseignement en relation avec sa situation personnelle et
-financière.
-c) Instruction 1
-Art. 13
-1
-Le DIRE, par le Service de justice et législation A, instruit la requête, conformément aux dispositions du règlement
-du 22 octobre 1997 fixant la procédure de recours devant les autorités administratives inférieures B, applicable par analogie.
-2
+<sup>3</sup> La loi sur la procédure administrative[^3] est applicable à la procédure de réclamation et de recours.
 
-Le DIRE, par le Service de justice et législation, peut se faire communiquer le dossier pénal lorsqu'une enquête a été
-ouverte.
-d) Notification et recours 1, 3
-Art. 14
-1
-L'instruction close, le DIRE, par le Service de justice et législation A, notifie à la victime sa décision, sommairement
-motivée.
-2
+###### Art. 12 Désignation d'un avocat d'office[^4]
 
-Il y a recours au Tribunal cantonal.
+<sup>1</sup> Dans le cadre de la procédure pénale, le centre de consultation ou la victime peut demander la désignation d'un avocat d'office lorsque la défense des intérêts de la victime et la situation personnelle de celle-ci le justifient.
 
-Art. 15
-Gratuité 1
-1
-La procédure est gratuite.
-2
+<sup>2</sup> La demande est adressée au juge d'instruction qui la transmet immédiatement, avec son préavis, au président du for ; elle est présentée directement au président lorsque le tribunal est saisi.
 
-La victime qui agit de façon téméraire, ou qui complique l'instruction, peut être astreinte à payer un émolument de 2'000
-francs au plus, à rembourser tout ou partie des frais d'expertise et à payer des dépens.
-Art. 16 1
+<sup>3</sup> Le président statue à bref délai. Sa décision est susceptible d'un recours au Tribunal d'accusation conformément aux articles 301 ss CPP.
 
-…
+###### Art. 13 Financement
 
-Chapitre IV
+<sup>1</sup> La répartition des dépenses et revenus du centre de consultation, respectivement de la subvention à l'organisme délégataire, entre Etat et communes, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^5] .
 
-Dispositions finales
+# Chapitre III Indemnisation et réparation morale
 
-Art. 17
-Entrée en vigueur
-1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 05.03.1993.
+###### Art. 14 Autorité compétente
 
-Tableau des modifications ( LVLAVI )
+<sup>1</sup> Le Service juridique et législatif est l'autorité cantonale compétente au sens de l'article 24 de la LAVI[^1] .
 
-312.41
+###### Art. 15 Procédure
 
-en vigueur
-Etat au 01.01.2009
+<sup>1</sup> La requête contient un exposé succinct des faits et mentionne les conclusions chiffrées. Les conclusions en indemnisation et en réparation morale doivent être clairement distinguées.
 
-Loi d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux
-victimes d'infractions (LVLAVI)
-EMPL :
-14.12.1992 pm 2937, 2988
+<sup>2</sup> La victime joint à sa requête :
 
-du 16.12.1992
+- le jugement pénal, si celui-ci a déjà été rendu ;
+- toute pièce utile à justifier ses prétentions et à évaluer sa situation personnelle et financière ;
+- toute pièce attestant du versement par l'auteur de l'infraction ou par des tiers de prestations en réparation du dommage subi ou en réparation morale ;
+- toute information relative aux aides déjà perçues du centre de consultation.
 
-(RA/FAO 1992 479)
+<sup>3</sup> La victime fournit en outre, d'office ou sur demande, tout renseignement subséquent relatif à l'un des points mentionnés à l'alinéa 2.
 
-1er débat :
-14.12.1992 pm 3007, 3008
+<sup>4</sup> Si la requête est liée à une procédure pénale en cours, l'autorité suspend en principe la procédure jusqu'à droit connu dans la cause pénale.
 
-2ème débat :
-16.12.1992 am 3185, 3186
+<sup>5</sup> L'autorité peut requérir le dossier pénal relatif à l'infraction.
 
-ev le 05.03.1993
+<sup>6</sup> Une fois en possession des pièces et renseignements nécessaires, l'autorité statue dans un délai de six mois sur la requête.
 
-(RA/FAO 1992 479)
+<sup>7</sup> Pour le surplus, la procédure est réglée par la loi sur la procédure administrative[^3] .
 
-Abrogé et remplacé par loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RSV 312.41)
+<sup>8</sup> Le Service juridique et législatif informe par écrit la victime de son droit d'être auditionnée.
 
-312.41-01
+###### Art. 16 Recours
 
-(RA/FAO 1999 366)
+<sup>1</sup> Le Tribunal cantonal connaît des recours contre les décisions rendues par le Service juridique et législatif.
 
-modif. en
+<sup>2</sup> La loi sur la procédure administrative[^3] est applicable à la procédure de recours.
 
-ev le 01.01.2000
+# Chapitre IV Violence domestique
 
-(RA/FAO 1999 366)
+###### Art. 17 Définition[^6]
 
-bloc le 15.06.1999
-EMPL :
-08.06.1999 pm 1346
+<sup>1</sup> La violence domestique comprend un ensemble d'actes, de paroles ou de comportements qui portent atteinte à l'intégrité physique, psychique ou sexuelle de l'un ou l'autre membre d'une communauté de vie.
 
-1er débat :
-08.06.1999 pm 1379, 1385
+###### Art. 18 Prévention
 
-2ème débat :
-15.06.1999 pm 1854
+<sup>1</sup> Le département peut soutenir la création et l'activité d'organismes publics ou privés à but non lucratif lorsque leur action tend à prévenir ou lutter contre la violence domestique en offrant des prestations d'information, de prévention, de conseil et d'accompagnement des victimes et des auteurs de violence ou à mener des études spécifiques.
 
-Art.
-2
-3
-4
-7
-10
-10
-11
-12
-13
-14
-15
-16
+<sup>2</sup> Ce soutien peut prendre la forme d'une aide financière. Il fait alors l'objet d'une convention de subventionnement conclue pour une durée maximale de cinq ans.
 
-En vigueur le
+<sup>3</sup> Les organismes subventionnés remettent chaque année leurs budgets et leurs comptes, ainsi qu'un rapport d'activité au département. Pour le surplus, les articles 5, alinéa 2 et 6, alinéa 2 de la présente loi sont applicables au contrôle et à l'obligation de renseigner.
 
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
+###### Art. 19 Commission cantonale de lutte contre la violence domestique[^7]
 
-Alinéa(s)
+<sup>1</sup> Le Conseil d'Etat institue une commission cantonale de lutte contre la violence domestique et nomme ses membres pour la durée de la législature.
 
-1
-2
+<sup>2</sup> La présidence est assurée par la cheffe du Bureau de l'égalité entre les femmes et les hommes.
 
-(RA/FAO 2003 754)
+###### Art. 20 Missions[^8]
 
-312.41-02
+<sup>1</sup> La commission cantonale de lutte contre la violence domestique :
 
-modif. en
+- a. élabore un concept de mesures de prévention et de lutte contre la violence domestique, en tenant compte de l'existant, et le propose au Conseil d'Etat ;
+- b. propose la mise en place de mesures concrètes pour prévenir et lutter contre la violence domestique ;
+- c. favorise la collaboration interinstitutionnelle ;
+- d. encourage la coordination des activités des instances administratives et judiciaires de l'Etat, ainsi que des organisations privées concernées par la violence domestique.
 
-EMPL :
-03.11.2003 am 3938
+# Chapitre V Dispositions finales
 
-1er débat :
-11.11.2003 am 4435
+###### Art. 21 Abrogation
 
-2ème débat :
-24.11.2003 am 4987
+<sup>1</sup> La loi du 16 décembre 1992 d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions est abrogée.
 
-Art.
-8
+###### Art. 22 Exécution et entrée en vigueur
 
-En vigueur le
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Etat
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.2005
-
-(RA/FAO 2004 852)
-
-bloc le 24.11.2003
-
-Alinéa(s)
-2
-
-312.41-03
-
-(RA/FAO 20.05.2008)
-
-modif. en
-
-historique article
-
-ev le 01.01.2009
-
-(RA/FAO 12.09.2008)
-
-bloc le 06.05.2008
-Actes liés
-Art.
-14
-
-312.41-99
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Modification
-
-(RA/FAO 06.03.2009)
-
-acte
-
-historique article
-
-ev le 01.05.2009
-
-abrogé le 24.02.2009
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-(RA/FAO 28.04.2009)
-
-Tableau des commentaires (LVLAVI)
-
-312.41
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux
-victimes d'infractions (LVLAVI)
-du 16.12.1992
-Préambule
-Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
-
-Art. 1
-
-lien vers article
-
-Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
-
-Art. 7
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
-Comm. B : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
-
-Art. 10
-
-lien vers article
-
-Comm. A : Actuellement Service juridique et législatif
-
-Art. 11
-
-lien vers article
-
-Comm. A : Actuellement Service juridique et législatif
-Comm. B : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
-
-Art. 13
-
-lien vers article
-
-Comm. A : Actuellement Service juridique et législatif
-Comm. B : Règlement du 22.10.1997 ﬁxant la procédure de recours devant les autorités administratives
-inférieures ( RSV 172.53.1)
-
-Art. 14
-
-lien vers article
-
-Comm. A : Actuellement Service juridique et législatif
+[^1]: Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
+[^2]: Ordonnance du 27.02.2008 sur l'aide aux victimes d'infractions (RS 312.51)
+[^3]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^4]: Historique: Modif. 1 du 02.02.2010 (Abrogation Art. 12; entrée en vigueur au 01.01.2011)
+[^5]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^6]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 17; entrée en vigueur au 01.11.2018)
+[^7]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 19; entrée en vigueur au 01.11.2018)
+[^8]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 20; entrée en vigueur au 01.11.2018)
+[^9]: Loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions ( BLV 312.41)
