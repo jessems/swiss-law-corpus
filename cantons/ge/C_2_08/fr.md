@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/172082/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/172083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31105"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ d’un emploi;
 e) par un encouragement aux partenaires sociaux à convenir de congés payés, permettant aux salariés de participer à la formation continue pendant les jours ouvrables;
 f) par le développement de formation pour formateurs d’adultes.
 2 Les montants ainsi que les conditions et modalités d’octroi des aides financières individuelles mentionnées à la lettre a de l’alinéa 1 sont fixés par la loi sur l’orientation, la formation
-professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l’encouragement aux études, du 4 octobre 1989 (ciaprès : loi sur l’encouragement).
+professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l’encouragement aux études, du 4 octobre 1989 (ciaprès : la loi sur l’encouragement).
 3 Les conditions et modalités d’octroi de la subvention prévue à la lettre c de l’alinéa 1 sont précisées dans la loi sur la formation professionnelle ainsi que dans les autres lois et
 règlements applicables en la matière.
 Art. 4 Etablissements et institutions de formation
@@ -54,7 +54,7 @@ septembre 1992, article 16, alinéa 2, lettre d.
 2 Une formation continue dispensée par un établissement ou une institution ne figurant pas à l'alinéa 1 du présent article peut être prise en considération pour autant que :
 a) l'enseignement proposé s'inscrive dans les buts définis par la loi;
 b) l'établissement ou l'institution soit au bénéfice :
-1° d'une autorisation préalable selon les dispositions légales et réglementaires sur l'enseignement privé;
+1° d'une autorisation préalable selon les dispositions légales et réglementaires sur l'enseignement privé,
 2° d'une autorisation délivrée par l'Etat en application de la présente loi et de sa réglementation d'application. (1)
 3 L’ensemble des établissements mentionnés aux alinéas 1 et 2 ont l’obligation de respecter les conditions de travail en usage dans la branche.
 Art. 5 Qualité de l’enseignement et accès aux cours
@@ -71,8 +71,8 @@ Art. 7 Information
 L’Etat assure une information systématique à la population sur les mesures d’encouragement à la formation des adultes. Il fournit la documentation, ainsi que des conseils et coordonne
 les actions d’information sur la formation continue.
 Art. 8 (3) Budget extraordinaire en cas de chômage élevé
-Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel du fonds en faveur de la formation
-professionnelle et continue un montant extraordinaire équivalent à la somme que le fonds a allouée l'année précédente à la formation des adultes.
+Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel de la fondation (5) en faveur de la formation
+professionnelle et continue un montant extraordinaire équivalent à la somme que la fondation(5) a allouée l'année précédente à la formation des adultes.
 
 Chapitre II Chèques annuels de formation
 Art. 9 Nature et montant du chèque annuel de formation
@@ -81,7 +81,7 @@ Art. 9 Nature et montant du chèque annuel de formation
 perfectionnement et de recyclage professionnels, ainsi que l’acquisition de nouvelles formations.
 3 Le montant du chèque annuel de formation ne peut être supérieur à 750 F.
 Art. 10 Bénéficiaires
-1 Le service des allocations d'études et d'apprentissage (ci-après : le service) délivre un chèque annuel de formation :
+1 Le service des allocations d'études et d'apprentissage (ci-après : service) délivre un chèque annuel de formation :
 a) aux personnes majeures domiciliées et contribuables dans le canton depuis 1 an au moins au moment de la demande;
 b) aux personnes majeures qui sont au bénéfice d'un permis de travailleur frontalier depuis 1 an au moins au moment de la demande;
 c) aux Confédérés majeurs domiciliés en zone frontalière et qui travaillent dans le canton depuis 1 an au moins au moment de la demande. (1)
@@ -152,14 +152,17 @@ Entrée en vigueur
 17.11.2006
 15.06.2007
 24.01.2008
+18.12.2008
 
 27.07.2002
 27.01.2007
 01.01.2008
 01.07.2008
+01.05.2009
 
 Modifications :
 1. n.t. : 4/2, 10/1
 2. n.t. : 16
 3. n.t. : 8
 4. n.t. : 11/1b, 11/3a
+5. n.t. : 8
