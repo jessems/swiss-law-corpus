@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2868/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/2870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "pdf"
 ---
@@ -176,58 +176,42 @@ Gemeindegebührendekret
 
 G. Einwohnerkontrolle
 § 15 1)
-1
-Die Einwohnerkontrolle bezieht folgende Gebühren:
-a) Ausstellung des Niederlassungsausweises
-Fr. 20.–
-b) Ausstellung des Aufenthaltsausweises
-Fr. 30.–
-c) Erneuerung des Aufenthaltsausweises
-Fr. 30.–
-d) Ausstellung des Heimatausweises
-Fr. 10.–
-e) Verlängerung des Heimatausweises
-Fr. 10.–
-f) Ausstellung einer Niederlassungsbescheinigung
-Fr. 20.–
-g) Nachsenden der Ausweisschriften
-Fr. 30.–
-h) Bescheinigung der Personalien
-Fr. 20.–
-i) Lebensbescheinigung
-Fr. 20.–
-k) Einzelauskünfte aus Einwohnerregister an Dritte
-Fr. 20.–
-l) Fotokopie, pro Seite A4
-Fr. 1.–
-m) Versandgebühr
-Fr. 5.–
-n) Mahnung zur Meldung von Zuzug, Wegzug oder
-Adressänderung oder zur Schriftenabgabe
-Fr. 15.–
-o) Nachforschungen im Archiv auf Ersuchen und im
-Interesse Privater, je halbe Stunde oder Bruchteil davon
-Fr. 30.–
-2
-Keine Gebühren werden erhoben für
-a) die Ausstellung von Heimatausweisen für Personen unter 16 Jahren,
-b) die Ausstellung eines Niederlassungsausweises bei Erreichen der
-Mündigkeit,
-c) 2) die Neuausstellung eines Niederlassungs- oder Aufenthaltsausweises
-bei Verehelichung beziehungsweise Eintrag einer Partnerschaft,
-Auflösung der Ehe beziehungsweise eingetragenen Partnerschaft
-oder Namensänderung von Gesetzes wegen.
-3
-Auslagen, namentlich für Porti und Übersetzungen, werden zusätzlich
-nach dem tatsächlichen Aufwand in Rechnung gestellt.
 
-1) Fassung gemäss Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+H. Wahlbüro
+§ 16 2)
+
+Hbis. Gebührenermässigung oder -erlass 3)
+§ 16a 4)
+Die Gebühren dieses Dekretes können aus wichtigen Gründen, namentlich
+bei Bedürftigkeit, ermässigt oder erlassen werden.
+
+I. Rechtsmittel
+§ 17
+Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde
+beim Regierungsrat angefochten werden. 5)
+
+K. Schlussbestimmungen
+§ 18
+1
+Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
+
+1) Aufgehoben durch Dekret vom 18. November 2008, in Kraft seit 1. Mai 2009
+
+(AGS 2009 S. 60).
+2) Aufgehoben durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
 
 (AGS 1999 S. 374).
-2) Fassung gemäss Ziffer 8 des Dekrets über die Anpassungen der kantonalen
+3) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
 
-Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
-Januar 2007 (AGS 2006 S. 251).
+(AGS 1999 S. 374).
+4) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+
+(AGS 1999 S. 374).
+gemäss Ziff. 10. des Dekrets über die Anpassung der kantonalen
+Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 395).
+
+5) Fassung
 
 5
 
@@ -235,43 +219,13 @@ Januar 2007 (AGS 2006 S. 251).
 
 Gemeindegebührendekret
 
-H. Wahlbüro
-§ 16 1)
-
-Hbis. Gebührenermässigung oder -erlass 2)
-§ 16a 3)
-Die Gebühren dieses Dekretes können aus wichtigen Gründen, namentlich
-bei Bedürftigkeit, ermässigt oder erlassen werden.
-
-I. Rechtsmittel
-§ 17
-Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde
-beim Regierungsrat angefochten werden. 4)
-
-K. Schlussbestimmungen
-§ 18
-1
-Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
-2
 Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer
-Beamten, Angestellten und Kommissionen vom 26. September 1967 5) ist
+Beamten, Angestellten und Kommissionen vom 26. September 1967 1) ist
 aufgehoben.
+2
 
 Veröffentlichung: 20. Dezember 1975
 
-1) Aufgehoben durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
-
-(AGS 1999 S. 374).
-2) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
-
-(AGS 1999 S. 374).
-3) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
-
-(AGS 1999 S. 374).
-gemäss Ziff. 10. des Dekrets über die Anpassung der kantonalen
-Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 395).
-5) AGS Bd. 6 S. 685
-4) Fassung
+1) AGS Bd. 6 S. 685
 
 6
