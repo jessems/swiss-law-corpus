@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090101-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zulagen und die Datenerfassung im Milchbereich
 (Milchpreisstützungsverordnung, MSV)
-vom 25. Juni 2008 (Stand am 1. Januar 2009)
+vom 25. Juni 2008 (Stand am 1. Mai 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 43 Absatz 1 und 177

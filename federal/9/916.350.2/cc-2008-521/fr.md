@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090101-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les suppléments et l’enregistrement des données
 dans le domaine du lait
 (Ordonnance sur le soutien du prix du lait, OSL)
-du 25 juin 2008 (Etat le 1er janvier 2009)
+du 25 juin 2008 (Etat le 1er mai 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 43, al. 1, et 177 de la loi du 29 avril 1998
