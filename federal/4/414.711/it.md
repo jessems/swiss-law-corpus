@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordinanza dell'11 settembre 1996 sull'istituzione e la gestione delle scuole universitarie professionali (Ordinanza sulle scuole universitarie professionali, OSUP)"
 short: "OSUP"
 lang: "it"
-version: "2007-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20070515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20070515-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ universitarie professionali
 414.711
 
 (Ordinanza sulle scuole universitarie professionali, OSUP)
-dell’11 settembre 1996 (Stato 15 maggio 2007)
+dell’11 settembre 1996 (Stato 1° maggio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoverso 2 e 23 della legge federale del
@@ -256,7 +256,7 @@ Capitolo 2: Sussidi federali
 Sezione 1: Diritto ai sussidi16
 Art. 14
 
-...17
+…17
 (art. 15 e 18 cpv. 2 LSUP)18
 
 Nell’autorizzare l’istituzione e l’esercizio di una scuola universitaria professionale si
@@ -554,7 +554,7 @@ Scuole universitarie professionali – O
 
 414.711
 
-Capitolo 3:35 ...
+Capitolo 3:35 …
 Art. 22
 
 Capitolo 4: Esecuzione
@@ -579,7 +579,7 @@ Regolamento, funzionamento e segretariato
 1 La commissione elabora un regolamento che sottostà all’approvazione del dipartimento.
 2 La commissione può stabilire contatti in modo autonomo con gli organi competenti
 in materia di politica delle scuole universitarie e della ricerca.
-3 ...37
+3 …37
 
 Sezione 2:38 Emolumenti
 Art. 2539
@@ -715,6 +715,7 @@ f.
 
 informatica di gestione SUP/informatico di gestione SUP;
 
+fbis.45 giurista d’impresa SUP;
 g.
 
 designer SUP;
@@ -753,15 +754,15 @@ specialista in radiologia medico-tecnica diplomata SUP/specialista in radiologia
 specifici di cui all’articolo 1 capoverso 1 lettere h–k LSUP prima dell’entrata in
 vigore della modifica del 14 settembre 2005 dell’ordinanza sulle scuole universitarie
 professionali o in virtù della disposizione transitoria A della modifica del 17 dicembre 2004 della LSUP, può portare i rispettivi titoli protetti in virtù della decisione del
-25 ottobre 200145 del Consiglio delle scuole universitarie professionali (allegata al
-regolamento della Conferenza dei direttori cantonali della pubblica educazione
-
+25 ottobre 200146 del Consiglio delle scuole universitarie professionali (allegata al
 43
 44
 45
+46
 
 RU 2005 4645
 RS 414.71 in fine
+Introdotta dal n. I dell'O del 25 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1499).
 Non pubblicato nella RU. Il testo della Dec. può essere richiesto all’UFFT,
 Effingerstrasse 27, 3003 Berna, oppure consultato all’indirizzo www.bbt.admin.ch.
 
@@ -771,6 +772,7 @@ Effingerstrasse 27, 3003 Berna, oppure consultato all’indirizzo www.bbt.admin.
 
 Scuola universitaria
 
+regolamento della Conferenza dei direttori cantonali della pubblica educazione
 (CDPE) del 10 giugno 1999 sul riconoscimento dei diplomi cantonali delle scuole
 universitarie professionali).
 3 Al titolo protetto può essere aggiunta la menzione «diplomata/diplomato». Il titolo
@@ -782,8 +784,8 @@ B
 Titoli supplementari
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
 
-diritto precedente prima dell’entrata in vigore della modifica del ... dell’OSUP o in
-virtù della disposizione transitoria A della modifica del 17 dicembre 200446 della
+diritto precedente prima dell’entrata in vigore della modifica del … dell’OSUP o in
+virtù della disposizione transitoria A della modifica del 17 dicembre 200447 della
 LSUP, può portare, a partire dal 1o gennaio 2009, i seguenti titoli protetti, in aggiunta ai titoli in virtù della disposizione transitoria A della modifica del 14 settembre
 2005 dell’ordinanza sulle scuole universitarie professionali:
 a.
@@ -811,24 +813,22 @@ per il perfezionamento delle scuole universitarie professionali.
 3 L’importo viene distribuito alle scuole universitarie professionali in proporzione ai
 diplomi di perfezionamento rilasciati l’anno precedente.
 
-D
-Aiuti finanziari
-1 Il credito annualmente disponibile per aiuti finanziari secondo la lettera C delle
-
-disposizioni transitorie della modifica del 17 dicembre 200447 della LSUP è ripartito
-come segue:
-46
 47
 
 12
 
-RS 414.71 in fine
 RS 414.71 in fine
 
 Scuole universitarie professionali – O
 
 414.711
 
+D
+Aiuti finanziari
+1 Il credito annualmente disponibile per aiuti finanziari secondo la lettera C delle
+
+disposizioni transitorie della modifica del 17 dicembre 200448 della LSUP è ripartito
+come segue:
 a.
 
 almeno il 90 per cento per sussidi ai costi d’esercizio legati all’insegnamento, alla ricerca applicata e allo sviluppo e al massimo il 10 per cento per
@@ -862,21 +862,25 @@ legati all’insegnamento, alla ricerca applicata e allo sviluppo in ciascun cam
 massimo al 40 per cento dei costi per progetti e misure di qualificazione.
 4 Le domande per aiuti finanziari sono da inoltrare all’Ufficio federale.
 
+48
+
+RS 414.71 in fine
+
 13
 
 414.711
 
 Scuola universitaria
 
-Allegato48
+Allegato49
 (art. 11)
 
 Obiettivi della Confederazione
 Gli obiettivi fissati dal Consiglio federale servono a definire l’evoluzione, su scala
-nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca49.
+nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca50.
 
-48
 49
+50
 
 14
 
