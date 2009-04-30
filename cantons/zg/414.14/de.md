@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2008-05-02"
-source: "https://www.lexfind.ch/tolv/104831/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/104837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 412.11
 2)
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 414.14
 b) die die Anmeldung innerhalb der festgesetzten Frist der Schulleitung eingereicht haben.
@@ -128,7 +128,7 @@ Die Dauer einer schriftlichen Prüfung beträgt höchstens vier Stunden.
 Die Fachlehrpersonen stellen die Aufgaben und stellen diese den Expertinnen
 und Experten zu.
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 414.14
 2
@@ -215,7 +215,7 @@ Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (
 Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
 
 5
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 414.14
 matik und Biologie, Chemie und Physik sind die Ergebnisse der schriftlichen
@@ -299,7 +299,7 @@ Alle nicht speziell mit diesem Reglement aufgezeigten Fälle werden
 von der Schulleitung in Rücksprache mit der Leiterin bzw. dem Leiter des
 Amtes für Mittelschulen geregelt.
 7
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 414.14
 5. Abschnitt
@@ -345,17 +345,20 @@ Das Reglement über die Maturitätsprüfungen an den kantonalen und
 privaten Gymnasien vom 17. März und 21. August 1997 1) wird wie folgt
 aufgehoben:
 a) §§ 1 – 9 am 2. Mai 2008,
-b) §§ 10 – 23 am 1. August 2012.
+b) §§ 10 – 23 am 1. August 2011.
 § 21
 Inkrafttreten
 Dieses Reglement tritt wie folgt in Kraft:
 a) §§ 1– 8 am 2. Mai 2008,
-b) §§ 9– 21 gelten erstmals für die Maturitätsprüfungen der Schülerinnen
-und Schüler, die im Schuljahr 2008/09 in den Maturitätslehrgang eintreten.
+b) §§ 9 – 12 Abs. 1 und 3 sowie §§ 13 – 21 gelten erstmals für die Maturitätsprüfungen der Schülerinnen und Schüler, die im Schuljahr 2008/09
+in den Maturitätslehrgang eintreten,2)
+c) § 12 Abs. 2 gilt erstmals für die Maturitätsprüfungen im Jahre 2009.2)
 
 1)
+2)
 
 BGS 412.11
+Fassung gemäss Änderung vom 24. April 2009 (GS 30, 109); in Kraft am 1. Mai 2009.
 
 9
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
