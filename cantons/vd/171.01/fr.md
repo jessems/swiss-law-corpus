@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101229/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/101252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
@@ -848,6 +848,12 @@ mesures d'assainissement, conformément à l'article 165 de la Constitution cant
 toute proposition ayant des conséquences financières;
 – s'assure qu'il a été tenu compte des observations présentées précédemment;
 – exécute les mandats spécifiques que le Grand Conseil lui confie.
+Art. 56a 2
+1
+
+Dans le cadre de l'élaboration du budget de l'Ordre judiciaire, le Tribunal cantonal communique à la Commission des
+finances sa détermination sur le projet de budget. Une délégation du Tribunal cantonal est entendue par la Commission des
+finances. Le représentant du Conseil d'Etat peut apporter ses propres observations.
 Art. 57
 Rapport sur le budget et observations
 1
@@ -882,6 +888,11 @@ Parlement.
 
 La liste des commissions thématiques est arrêtée par le Grand Conseil au début de la législature et pour la durée de
 celle-ci. A titre exceptionnel, cette liste peut toutefois être modifiée en cours de législature.
+
+171.01
+
+L. Grand Conseil
+
 3
 
 Les membres des commissions thématiques sont nommés par le Grand Conseil, sur proposition des groupes politiques, au
@@ -892,11 +903,6 @@ mêmes groupes.
 
 Les membres des commissions thématiques peuvent être remplacés par un autre membre de leur groupe. Le règlement
 fixe les modalités du remplacement.
-
-171.01
-
-L. Grand Conseil
-
 5
 
 Les membres du Bureau du Grand Conseil peuvent être membres des commissions thématiques pour autant qu'ils y aient
@@ -988,6 +994,10 @@ Commission de rédaction
 1
 Tout projet de loi ou de décret, une fois adopté définitivement, peut être soumis par le Bureau à une commission de
 rédaction qui en revoit uniquement l'ordonnance et la forme.
+
+171.01
+
+Parlement
 2
 
 Cette commission est composée :
@@ -995,10 +1005,6 @@ a. du rapporteur de majorité;
 b. de deux membres permanents désignés par le Bureau pour cinq ans au début de la législature;
 c. du chef du département concerné ou d'un de ses chefs de service;
 d. du secrétaire général du Grand Conseil.
-
-171.01
-
-Parlement
 
 SECTION VII
 
@@ -1058,13 +1064,20 @@ Art. 72
 Moyens
 1
 Dans le cadre de son mandat, la commission d'enquête peut :
-a. demander des renseignements écrits ou oraux à des services administratifs, des membres des autorités, des
-collaborateurs et collaboratrices de l'administration cantonale et des particuliers;
-b. ordonner l'audition formelle de témoins et entendre toute personne appelée à donner des renseignements;
-c. exiger de chacun la production de documents qu'il détient, y compris les documents de l'administration
-cantonale et du Conseil d'Etat, quels qu'ils soient, ainsi que des dossiers administratifs des autorités judiciaires;
-d. faire appel à des experts;
-e. procéder à des inspections des lieux.
+a.
+b.
+c.
+d.
+e.
+
+demander des renseignements écrits ou oraux à des services administratifs, des membres des autorités, des
+collaborateurs et collaboratrices de l'administration cantonale et des particuliers ;
+ordonner l'audition formelle de témoins et entendre toute personne appelée à donner des renseignements ;
+exiger de chacun la production de documents qu'il détient, y compris les documents de l'administration
+cantonale et du Conseil d'Etat, quels qu'ils soient, ainsi que des dossiers administratifs des autorités judiciaires ;
+faire appel à des experts ;
+procéder à des inspections des lieux.
+
 2
 
 S'il ressort clairement du mandat ou de l'état des recherches qu'une enquête concerne uniquement ou principalement une
@@ -1078,6 +1091,11 @@ Art. 73
 Obligation de témoigner et de produire
 1
 Chacun est tenu de témoigner et de produire les documents requis.
+
+171.01
+
+L. Grand Conseil
+
 2
 
 Les conseillers d'Etat et les collaborateurs et collaboratrices de l'administration cantonale sont tenus de donner à la
@@ -1088,11 +1106,6 @@ susceptibles de faire l'objet de l'enquête.
 
 Sont cependant exclus les documents et les informations se rapportant à une procédure judiciaire ou à une enquête
 administrative ou disciplinaire en cours décidée par l'autorité compétente.
-
-171.01
-
-L. Grand Conseil
-
 Art. 74
 Dispense de témoigner
 1
@@ -1166,6 +1179,10 @@ Conseil.
 
 La suspension ou la fin de l'enquête font l'objet d'une décision du Grand Conseil.
 
+171.01
+
+Parlement
+
 Chapitre VI
 
 Séances
@@ -1184,10 +1201,6 @@ Art. 82
 Convocation, liste des matières
 1
 Le Bureau convoque le Grand Conseil par voie officielle.
-
-171.01
-
-Parlement
 2
 
 Le dernier vendredi de chaque mois, la liste de répartition des matières par commission est publiée.
@@ -1270,6 +1283,11 @@ une attaque personnelle.
 
 Par voie règlementaire, d'autres dispositions générales peuvent être prévues dans la stricte mesure nécessaire au bon
 déroulement et à l'efficacité des travaux de l'assemblée.
+
+171.01
+
+L. Grand Conseil
+
 Art. 91
 Motion d'ordre
 1
@@ -1292,10 +1310,7 @@ Dans tous les cas, le représentant du Conseil d'Etat doit avoir pu s'exprimer a
 Cette motion d'ordre ne peut émaner que d'un député qui ne s'exprime plus sur le fond. Elle doit être mise immédiatement
 en discussion, et soumise au vote.
 
-171.01
 SECTION II
-
-L. Grand Conseil
 
 PROJETS DE LOIS, DE DÉCRETS ET RAPPORTS
 
@@ -1377,6 +1392,10 @@ Art. 100
 Deuxième débat
 1
 Tout projet de révision constitutionnelle, de loi ou de décret doit faire l'objet de deux débats au moins.
+
+171.01
+
+Parlement
 2
 
 Le deuxième débat ne peut avoir lieu avant la séance suivante, sauf décision contraire prise à une majorité des deux tiers
@@ -1398,11 +1417,6 @@ présents, est nécessaire lorsque des amendements ou des sous-amendements ont �
 
 Dans ce cas, le vote porte exclusivement sur eux en opposition aux décisions correspondantes du premier débat. Aucun
 nouvel amendement n'est possible.
-
-171.01
-
-Parlement
-
 Art. 102
 Discussion générale - vote définitif - majorités requises
 1
@@ -1483,6 +1497,11 @@ tenues à la disposition des députés au secrétariat du Grand Conseil.
 
 Après examen par le Bureau, les pétitions conçues en termes inconvenants ou injurieux ne sont pas renvoyées à la
 commission chargée des pétitions. Leur classement sans suite est annoncé au Grand Conseil par le président.
+
+171.01
+
+L. Grand Conseil
+
 Art. 107
 Traitement par la commission
 1
@@ -1499,11 +1518,6 @@ de la pétition.
 Si l'objet d'une pétition est de nature législative, la commission chargée des pétitions rapporte au Grand Conseil en
 proposant soit de prendre la pétition en considération, totale ou partielle, avec renvoi éventuel à une commission de
 surveillance ou thématique, soit de la classer purement ou simplement.
-
-171.01
-
-L. Grand Conseil
-
 4
 
 Si l'objet d'une pétition est d'une autre nature ou concerne notamment la gestion d'une autorité, cantonale ou communale,
@@ -1586,6 +1600,10 @@ Dépôt des questions et des réponses
 1
 Lors de la séance se déroulant le premier mardi de chaque mois, les députés, les groupes et les commissions peuvent
 déposer par écrit des questions succinctes sur des sujets d'actualité.
+
+171.01
+
+Parlement
 2
 
 Le deuxième mardi de chaque mois, la première heure de la séance de l'après-midi est consacrée aux réponses du Conseil
@@ -1599,10 +1617,6 @@ députés présents.
 4
 
 Le règlement Afixe les modalités pratiques.
-
-171.01
-
-Parlement
 
 SECTION III
 
@@ -1696,6 +1710,11 @@ décret. Elle est motivée et expose le sens de la législation souhaitée.
 
 Sous réserve de l'article 121, la motion est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance.
 Lors du développement oral, l'auteur de la motion présente brièvement ses conclusions et une synthèse de ses arguments.
+
+171.01
+
+L. Grand Conseil
+
 3
 
 Sur demande d'un député, le Grand Conseil peut décider d'un renvoi de la motion à l'examen d'une commission chargée de
@@ -1705,11 +1724,6 @@ préaviser sur la prise en considération et le renvoi au Conseil d'Etat. L'alin
 Au terme de la discussion, le Grand Conseil décide soit de la prise en considération immédiate et du renvoi au Conseil
 d'Etat, éventuellement assorti d'un délai, soit du classement de la motion. Si, lors du vote conduisant au classement, vingt
 députés au moins ont soutenu la prise en considération, la motion est transmise à l'examen d'une commission.
-
-171.01
-
-L. Grand Conseil
-
 Art. 121
 Renvoi immédiat à une commission
 1
@@ -1790,6 +1804,11 @@ Constitution A.
 
 L'initiative est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Au terme de la discussion,
 le Grand Conseil statue sur sa prise en considération ou décide s'il la renvoie à l'examen préalable d'une commission.
+
+Parlement
+
+171.01
+
 Art. 129
 1
 
@@ -1800,11 +1819,6 @@ considération et le renvoi au Conseil d'Etat ou à une commission.
 
 La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette initiative est communiquée à
 tous les députés.
-
-171.01
-
-Parlement
-
 Art. 130
 Commission chargée de l'examen préalable de la prise en considération
 1
@@ -1887,7 +1901,10 @@ moins. Elle peut être déposée en tout temps auprès du Bureau. Elle est trans
 
 L'article 134 est applicable pour le surplus.
 
+171.01
 SECTION VIII
+
+L. Grand Conseil
 
 RÉSOLUTION
 
@@ -1905,10 +1922,7 @@ Elle est portée à l'ordre du jour et mise en discussion avant d'être soumise 
 
 L'article 117 est réservé.
 
-171.01
 Chapitre IX
-
-L. Grand Conseil
 
 Relations entre le Grand Conseil et le Conseil d'Etat
 
@@ -1988,6 +2002,11 @@ retirée momentanément par le président en cas d'abus, sous réserve du recour
 Les prises de vues et de son ou leurs retransmissions par les journalistes accrédités sont en principe autorisées. Elles ne
 doivent pas perturber le déroulement des débats parlementaires, ni porter atteinte à des intérêts importants ou à la protection
 de la personnalité.
+
+171.01
+
+Parlement
+
 Art. 143
 Huis clos
 1
@@ -2002,10 +2021,6 @@ réservées au public et aux médias sont évacuées.
 3
 
 Les personnes présentes sont tenues au secret des délibérations; aucune prise de vue ou de son n'est autorisée.
-
-171.01
-
-Parlement
 
 Art. 144
 Remise de documentation
@@ -2084,6 +2099,11 @@ Procès-verbal
 1
 Le secrétariat général établit un procès-verbal des décisions du Grand Conseil. Il devient document officiel, après avoir
 été signé par le président et le secrétaire général.
+
+171.01
+
+L. Grand Conseil
+
 Art. 152
 Enregistrement et classement des actes législatifs
 1
@@ -2099,10 +2119,6 @@ Le Secrétariat général veille à l'organisation et au classement des dossiers
 2
 
 Il prend les dispositions utiles s'agissant des documents confidentiels.
-
-171.01
-
-L. Grand Conseil
 
 Chapitre XII
 
@@ -2198,6 +2214,11 @@ L'élection porte d'abord sur les candidats sortant de charge et se représentan
 
 Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a
 pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
+
+171.01
+
+Parlement
+
 Art. 158
 Election complémentaire
 1
@@ -2211,17 +2232,13 @@ posées par l'article 156.
 Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n'y a de sièges vacants, les candidats en
 surnombre qui ont recueilli le moins de voix sont éliminés.
 4
-5
 
 En cas d'égalité des voix, le candidat est tiré au sort.
 
+5
+
 Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut
 avoir lieu à mains levées.
-
-171.01
-
-Parlement
-
 Art. 159
 1
 
@@ -2259,8 +2276,11 @@ présentation se fait au scrutin de liste, à la majorité absolue au premier to
 4
 
 Le Grand Conseil désigne deux catégories d'experts indépendants avec voix consultative :
-a. quatre experts chargés de préaviser l'élection des juges et les juges suppléants du Tribunal cantonal;
-b. quatre experts chargés de préaviser l'élection des membres de la Cour des comptes.
+a.
+b.
+
+quatre experts chargés de préaviser l'élection des juges et les juges suppléants du Tribunal cantonal ;
+quatre experts chargés de préaviser l'élection des membres de la Cour des comptes.
 
 5
 
@@ -2301,7 +2321,11 @@ Règlement
 1
 Sur proposition du Bureau ou d'un député, le Grand Conseil adopte un règlement Aqui précise son fonctionnement et qui
 est publié.
+
+171.01
 2
+
+L. Grand Conseil
 
 Les articles 92 et suivants sont applicables par analogie.
 
@@ -2314,10 +2338,6 @@ Art. 167
 1
 
 La loi du 3 février 1998 sur le Grand Conseil est abrogée.
-
-171.01
-
-L. Grand Conseil
 
 Art. 168
 1
@@ -2334,20 +2354,32 @@ en vigueur
 Etat au 01.01.2009
 
 Loi sur le Grand Conseil (LGC)
-
-171.01-01
-
 du 08.05.2007
 
 (RA/FAO 18/22.05.2007)
 
-ev le 01.07.2007
+EMPL :
+20.03.2007 pm 9816
 
-(RA/FAO 03.07.2007)
+1er débat :
+20.03.2007 pm 9816,
+21.03.2007 am 10377,
+am 10434,
+27.03.2007 am 10507
+
+2ème débat :
+24.04.2007 am 11197,
+pm 11477
+
+171.01-01
 
 modif. en
 
 (RA/FAO 11.11.2008)
+
+ev le 01.07.2007
+
+(RA/FAO 03.07.2007)
 
 ev le 01.01.2009
 
@@ -2360,6 +2392,113 @@ Art.
 
 Alinéa(s)
 2
+
+171.01-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 15.05.2009)
+
+historique
+
+ev le 01.05.2009
+
+(RA/FAO 07.07.2009)
+
+bloc le 05.05.2009
+Actes liés
+Art.
+56a
+
+Alinéa(s)
+
+171.01-03
+
+En vigueur le
+05.05.2009
+
+Etat
+Introduction
+
+modif. en
+
+(RA/FAO 16.06.2009)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+C12, S1
+14
+14
+23
+67
+72
+143
+156a
+160
+
+Alinéa(s)
+bis
+1
+2-6
+4bis
+3
+1c
+1
+
+En vigueur le
+
+1,4,5
+
+171.01-04
+
+modif. en
+
+Etat
+Introduction
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+
+(RA/FAO 26.01.2010)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+74
+
+Alinéa(s)
+1
 
 En vigueur le
 
@@ -2399,15 +2538,16 @@ Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS
 Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 10 lien vers article
-Comm. A : Pas encore adopté par le Conseil d'Etat
+Comm. A : Voir art. 7 du règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 12 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 13 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 14 lien vers article
 Comm. A : Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents ( RSV 170.11)
@@ -2417,20 +2557,21 @@ Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS
 Comm. B : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
 Art. 17 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 18 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 22 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 23 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 31 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
@@ -2443,8 +2584,8 @@ Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
 Comm. B : Actuellement Département des finances et des relations extérieures
 
 Art. 41 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 50 lien vers article
 Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
@@ -2458,7 +2599,7 @@ Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS
 
 Art. 71 lien vers article
 Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
-Comm. B : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 74 lien vers article
 Comm. A : Actuellement art. 141 et 160 de la Constitution fédérale de la Confédération suisse du 18.04.1999
@@ -2469,10 +2610,9 @@ Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 105 lien vers article
 Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
-
 Art. 112 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
 
 Art. 126 lien vers article
 Comm. A : Il s'agit en fait de la procédure prévue à l'article 132.
@@ -2499,5 +2639,5 @@ Art. 161 lien vers article
 Comm. A : Loi du 21.11.2006 sur la Cour des comptes ( RSV 614.05)
 
 Art. 165 lien vers article
-Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
-(RSV 171.01.1)
+Comm. A : Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+RSV 171.01.1)
