@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "143.110"
 title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell’8 giugno 1998 concernente i cittadini CE-AELS e i cittadini di stati terzi beneficiari dell’accordo sulla libera circolazione delle persone"
 lang: "it"
-version: "2008-11-28"
-source: "https://www.lexfind.ch/tolv/101533/it"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/101535/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19777"
 format: "pdf"
 ---
@@ -30,32 +30,26 @@ Il Dipartimento delle istituzioni, Sezione dei permessi e dell’immigrazione, �
 incaricato dell’esecuzione della legislazione federale e cantonale in materia di persone
 straniere cittadini CE-AELS.
 Ufficio degli stranieri (art. 2)
-1La Sezione dei permessi e dell’immigrazione, Uﬃcio degli stranieri, è competente
-Art. 2
-per:
+1La Sezione dei permessi e dell’immigrazione, Uﬃcio degli stranieri, è
+Art. 2[4]
+competente per:
 a) il rilascio, il rinnovo, la modiﬁca, il riﬁuto o la revoca dei permessi e delle autorizzazioni e
 delle assicurazioni (nulla osta) per persone straniere;
 b) le autorizzazioni ed i prolunghi di visti;
-c) richiedere le cauzioni fino a 20’000 franchi;
+c) richiedere le cauzioni fino a 20’000.-- franchi;
 d) collaborare con l’Uﬃcio federale per il corretto funzionamento del Registro centrale degli
-stranieri (RCS) ed emanare le relative disposizioni di applicazione.
-e)
-esercitare le competenze attribuite all’autorità preposta al mercato del lavoro,
-dall’Accordo sulla libera circolazione delle persone, dal Protocollo sulla libera circolazione
-delle persone del 26 ottobre 2004, dalla Legislazione federale e cantonale in materia di
-cittadini CE-AELS, dalla Legislazione federale e cantonale in materia di persone straniere
-provenienti da Stati terzi.[4]
+stranieri (RCS) ed emanare le relative disposizioni di applicazione;
+e) le contravvenzioni;
+f)
+le decisioni di ammonimento, rimpatrio e espulsione;
+g) le comunicazioni di allontanamento immediato.
 2Per gli accertamenti del caso, l’Uﬃcio degli stranieri si avvale in particolare della
 collaborazione degli Uffici regionali, della Polizia cantonale e dei Comuni.
-Ufficio giuridico (art. 2)
 Art. 3
-La Sezione dei permessi e dell’immigrazione, Ufficio giuridico, è competente per:
-a) le contravvenzioni;
-b) le decisioni di ammonimento, rimpatrio e espulsione;
-c) le comunicazioni di allontanamento immediato.
 Art. 4
 
-…[5]
+...[5]
+…[6]
 
 Comuni (art. 5)
 1I Comuni eﬀettuano le notiﬁche di loro competenza all’Uﬃcio regionale degli
@@ -70,32 +64,31 @@ Il permesso per svolgere un’attività lucrativa non esenta dall’obbligo di o
 autorizzazioni richieste da leggi specifiche.
 TITOLO II
 Organi consultivi
-
 Art. 7
 Art. 8
 Art. 9
 
-…[6]
 …[7]
 …[8]
+…[9]
 TITOLO III
 Informazioni
 
-Richieste dell’Ufficio degli stranieri e
-dell’Ufficio giuridico (art. 5)
-1Al ﬁne di determinare il soggiorno e le sue condizioni, l’Uﬃcio degli stranieri e
+Richieste dell’Ufficio
+degli stranieri[10]
+1Al ﬁne di determinare il soggiorno e le sue condizioni, l’Uﬃcio degli stranieri può
 Art. 10
-l’Ufficio giuridico possono sentire la Polizia cantonale, altri uffici amministrativi e i Municipi.
+sentire la Polizia cantonale, altri uffici amministrativi e i Municipi.[11]
 2In particolare gli Uﬃci possono, nell’ambito di procedure, richiedere agli organi di polizia
 controlli o supplementi di inchiesta.
 Accompagnamento forzato (art. 5)
-Art. 11
+Art. 11[12]
 Se la persona straniera omette senza suﬃciente giustiﬁcazione di collaborare
-nell’ambito di procedure che la riguardano, l’Uﬃcio degli stranieri e l’Uﬃcio giuridico possono
-ordinarne l’accompagnamento per mezzo della polizia.
+nell’ambito di procedure che la riguardano, l’Uﬃcio degli stranieri può ordinarne
+l’accompagnamento per mezzo della polizia.
 Richieste della Sezione dei permessi
-e dell’immigrazione[9]
-Art. 12[10]
+e dell’immigrazione[13]
+Art. 12[14]
 La Sezione dei permessi e dell’immigrazione, può chiedere il parere degli uﬃci
 regionali di collocamento o di altri uﬃci, delle organizzazioni professionali e delle commissioni
 paritetiche di categoria sulle condizioni economiche, salariali e di lavoro, o su altre questioni
@@ -119,30 +112,30 @@ Art. 15
 È considerato dimorante CE-AELS ogni cittadino titolare di un permesso di dimora
 (B-CE-AELS) o di dimora temporanea (L-CE-AELS).
 Permesso per prestazioni transfrontaliere
-di servizio[11]
-Art. 16[12] 1È considerato prestatore transfrontaliere di servizio soggetto all’ottenimento di
+di servizio[15]
+Art. 16[16] 1È considerato prestatore transfrontaliere di servizio soggetto all’ottenimento di
 un permesso per stranieri ogni cittadino che eﬀettua una prestazione per un periodo superiore
 a 3 mesi o 90 giorni lavorativi nel corso di un anno civile.
 2…
 3…
 Permesso per prestazioni transfrontaliere
 di servizio per cittadini dei nuovi
-Stati membri della CE[13]
-Art. 16a[14] I prestatori di servizio indipendenti ed i lavoratori dipendenti distaccati da
+Stati membri della CE[17]
+Art. 16a[18] I prestatori di servizio indipendenti ed i lavoratori dipendenti distaccati da
 un’impresa con sede in uno dei nuovi Stati della CE, che svolgono un’attività in uno dei
 seguenti settori: edilizia, compresi genio civile e rami accessori dell’edilizia, servizi connessi
 alla produzione agricola e orticola, servizi di pulizia e disinfestazione e servizi di vigilanza,
 necessitano di un permesso dal primo giorno di lavoro.
 Permesso per frontaliere
-Art. 17[15]
+Art. 17[19]
 È considerata frontaliere (G-CE-AELS) la persona che risiede in un Paese della
-
 Comunità europea, che svolge un’attività lavorativa in Svizzera e che rientra al proprio
 domicilio all’estero almeno una volta alla settimana.
 Permesso per frontaliere cittadino dei
 nuovi Stati membri della CE
-Art. 17a[16] È considerata frontaliere cittadino dei nuovi Stati membri della CE (G-CE-AELS)
+Art. 17a[20] È considerata frontaliere cittadino dei nuovi Stati membri della CE (G-CE-AELS)
 la persona, che risiede nella zona di frontiera attorno alla Svizzera, che svolge un’attività
+
 lavorativa nella zona di frontiera cantonale e che rientra al proprio domicilio all’estero almeno
 una volta alla settimana.
 Capitolo II
@@ -152,23 +145,23 @@ Istanze di massima
 Art. 18
 datore di lavoro) presentate a favore di cittadini dei nuovi Stati membri della CE, intese ad
 ottenere nuovi permessi per esercitare attività lucrativa dipendente, sono presentate alla
-Sezione dei permessi e dell’immigrazione, Ufficio stranieri, per esame e decisione.[17]
+Sezione dei permessi e dell’immigrazione, Ufficio stranieri, per esame e decisione.[21]
 2L’accoglimento dell’istanza di massima non comporta garanzie per l’ottenimento del
 permesso (riservazione unità di contingente).
 Domande nominative
 1Le domande nominative concernenti le persone straniere che intendono
-Art. 19[18]
+Art. 19[22]
 esercitare un’attività lucrativa superiore a 3 mesi o 90 giorni lavorativi per anno civile sono
 presentate su moduli ufficiali al competente Ufficio regionale degli stranieri.
 2È autorizzato ad iniziare la propria attività in attesa dell’esame e della decisione della
 domanda di rilascio del permesso per stranieri ogni cittadino CE-AELS che chiede di esercitare
 un’attività lucrativa dipendente (assunzione di impiego presso un datore di lavoro svizzero) o
-indipendente.[19]
+indipendente.[23]
 Domande nominative assunzione
 d’impiego per i cittadini dei
 nuovi Stati membri della CE
-[20]
-Art. 19a[21] I cittadini dei nuovi Stati membri della CE, che intendono esercitare un’attività
+[24]
+Art. 19a[25] I cittadini dei nuovi Stati membri della CE, che intendono esercitare un’attività
 lucrativa dipendente (assunzione di impiego presso un datore di lavoro svizzero) necessitano
 di un permesso dal primo giorno di lavoro.
 L’inizio dell’attività è subordinato all’ottenimento del permesso per stranieri.
@@ -176,13 +169,13 @@ Capitolo III
 Dimoranti
 Art. 20
 
-…[22]
+…[26]
 Capitolo IV
 Frontalieri
 
 Zona di frontiera per cittadini
-dei nuovi Stati membri della CE[23]
-Art. 21[24]
+dei nuovi Stati membri della CE[27]
+Art. 21[28]
 L’elenco dei Comuni della zona di frontiera con il Ticino è pubblicato sul Foglio
 ufficiale della Repubblica e Cantone Ticino e su altri siti ufficiali (es. Internet).
 Rinnovi e cambiamenti
@@ -193,21 +186,21 @@ Capitolo V
 Norme comuni
 Art. 23
 
-…[25]
+…[29]
 TITOLO V
 Notificazione
 
 Persona straniera
 a) Modifiche dei dati personali (art. 6)
-
-Art. 24[26] Il cambiamento d’indirizzo, di nazionalità, la modiﬁca del cognome e del nome,
+Art. 24[30] Il cambiamento d’indirizzo, di nazionalità, la modiﬁca del cognome e del nome,
 il trasferimento in un altro Comune o Cantone, la partenza per l’estero, ogni e qualsiasi
 modiﬁca dello stato civile o composizione familiare (segnatamente matrimonio, unione
 domestica registrata, nascita, adozione, divorzio, scioglimento dell’unione domestica
 registrata, ricongiungimento familiare), devono essere notiﬁcati entro 30 giorni all’Uﬃcio degli
 stranieri competente.
+
 b) Notifiche (art.6)
-Art. 25[27] 1La partenza per l’estero, per i titolari di permessi “C”-CE-AELS, deve essere da
+Art. 25[31] 1La partenza per l’estero, per i titolari di permessi “C”-CE-AELS, deve essere da
 questi notificata entro 30 giorni solo se l’assenza supera i 6 mesi.
 2La partenza per l’estero, per i titolari dei permessi “B”-CE-AELS, deve essere da questi
 notificata entro 30 giorni solo se, durante la validità del permesso, l’assenza supera i 6 mesi.
@@ -216,7 +209,7 @@ notiﬁcata entro 30 giorni solo se, durante la validità del permesso, l’asse
 La modiﬁca dello scopo del soggiorno per i titolari di detto permesso deve essere eﬀettuata
 sempre dai medesimi entro 8 giorni.
 4Nell’ambito della prestazione transfrontaliera di servizio il cambiamento del genere di
-prestazione deve essere notificato prima dell’inizio della nuova attività.[28]
+prestazione deve essere notificato prima dell’inizio della nuova attività.[32]
 5La notiﬁca della cessazione dell’attività per i titolari dei permessi “G”-CE-AELS deve essere
 eﬀettuata da questi entro 30 giorni. In ogni caso la menzionata notiﬁca della cessazione
 dell’attività deve avvenire prima del termine di 30 giorni se il titolare del permesso “G”-CEAELS cambia posto di lavoro. Il cambiamento di posto di lavoro dev’essere notiﬁcato sempre
@@ -224,7 +217,7 @@ dagli stessi entro 8 giorni dall’avvenuto cambiamento producendo il contratto 
 6Le notifiche non esentano dall’obbligo di annuncio presso altre autorità.
 c) rinnovo e proroga dei permessi (art. 6)
 1Il rinnovo del termine di controllo dei permessi di domicilio “C”-CE-AELS deve
-Art. 26[29]
+Art. 26[33]
 essere chiesto almeno 15 giorni prima della scadenza.
 2Il rinnovo dei permessi di dimora “B”-CE-AELS deve essere chiesto almeno 15 giorni prima
 della scadenza con annesso il contratto di lavoro o la conferma di impiego da parte del datore
@@ -262,10 +255,10 @@ le disposizioni relative a tali notificazioni.
 TITOLO VI
 Tasse
 Capitolo I
-
 Tasse della Sezione dei permessi e dell’immigrazione
-Art. 30[30] Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono
+Art. 30[34] Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono
 percepite le seguenti tasse:
+
 a)
 
 b)
@@ -289,9 +282,9 @@ fr. 65.-fr. 30.--
 
 fr. 25.-fr. 12.50
 
-c) …[31]
-d) …[32]
-e) …[33]
+c) …[35]
+d) …[36]
+e) …[37]
 f)
 
 documento attestante il mantenimento della validità del
@@ -301,14 +294,14 @@ ragazzi minori di 18 anni non coniugati
 
 fr. 65.-fr. 30.--
 
-Art. 31[34] 1La tassa di rilascio, rinnovo, proroga ecc. (fr. 65.-- per gli adulti e fr. 30.-- per i
+Art. 31[38] 1La tassa di rilascio, rinnovo, proroga ecc. (fr. 65.-- per gli adulti e fr. 30.-- per i
 ragazzi minori di 18 anni non coniugati) comprende anche eventuali modifiche.
 2…
 3Non sono applicabili tasse di famiglia.
 4Per le prestazioni sollecitate in comune da più di dodici persone si preleva una tassa di
 gruppo unitaria. Essa ammonta al massimo a dodici tasse singole.
 Altre tasse
-Art. 32[35]
+Art. 32[39]
 a)
 
 Le altre tasse di decisione sono stabilite come segue:
@@ -347,7 +340,7 @@ fr. 12.50
 Capitolo II
 Tasse del mercato del lavoro
 Istanza di massima
-Art. 33[36] Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro
+Art. 33[40] Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro
 di cittadini dei nuovi Stati membri della CE sono stabilite come segue:
 a) permesso di dimora annuale contingentato
 1 permesso
@@ -360,15 +353,12 @@ fr. 300.-c) permesso di dimora temporaneo non contingentato
 fr. 100.-2 o più permessi
 fr. 200.-d) permesso per frontalieri
 1 permesso
-fr. 70.--
-
-2 o più permessi
-
+fr. 70.-2 o più permessi
 fr. 140.--.
-
 Domande nominative
-Art. 34[37]
+Art. 34[41]
 Le tasse di decisione per l’esercizio di un’attività lucrativa concernenti i
+
 permessi di lavoro di cittadini dei nuovi Stati membri della CE sono stabilite come segue:
 a) permesso di dimora annuale contingentato
 fr. 250.--;
@@ -396,15 +386,15 @@ Art. 37
 Le tasse non sono tra loro cumulabili.
 TITOLO VII
 Sanzioni
-Contravvenzioni dell’Ufficio giuridico (art. 12)
-Art. 38
-L’Uﬃcio giuridico, per quanto non diversamente disposto, emette, giusta l’art. 23
-cpv. 6 della Legge federale concernente la dimora e il domicilio degli stranieri (LDDS), le
-contravvenzioni relative alle infrazioni al presente regolamento e alle disposizioni in materia di
-persone straniere.
+Contravvenzioni
+dell’Ufficio degli stranieri[42]
+Art. 38[43]
+L’Uﬃcio degli stranieri, per quanto non diversamente disposto, emette, giusta
+l’art. 120 della Legge federale sugli stranieri (LStr), le contravvenzioni relative alle infrazioni al
+presente regolamento e alle disposizioni in materia di persone straniere.
 Art. 39
 
-…[38]
+…[44]
 
 Cauzione (art. 12 e 13)
 Art. 40
@@ -412,7 +402,7 @@ Al contravventore può essere chiesto un deposito cauzionale proporzionato alla
 gravità dei fatti oppure un’altra garanzia adeguata.
 Art. 41
 
-…[39]
+…[45]
 TITOLO VIII
 Disposizioni finali
 
@@ -423,61 +413,68 @@ persone straniere del 9 febbraio 1999 è abrogato.
 Entrata in vigore
 Art. 43
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.[40]
+esecutivi ed entra immediatamente in vigore.[46]
 Pubblicato nel BU 2002, 180.
 
 [1] Titolo modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
 [2] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
 [3] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[4] Lett. introdotta dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[5] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
+[4] Art. modiﬁcato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198; precedente modiﬁca: BU
+2008, 672.
+[5] Art. abrogato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
+[6] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
+BU 2004, 240; BU 2006, 129.
+[7] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente modiﬁca:
 
-BU 2004, 240; BU 2006, 129.
-[6] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente modiﬁca:
 BU 2007, 508.
-[7] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
-BU 2004, 240; BU 2007, 508.
 [8] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
+BU 2004, 240; BU 2007, 508.
+[9] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
 BU 2004, 240; BU 2006, 129; BU 2007, 508.
-[9] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[10] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[11] Nota marginale modificata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[12] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+[10] Nota marginale modificata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
+[11] Cpv. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
+[12] Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
+[13] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
+[14] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
+[15] Nota marginale modificata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[16] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
 BU 2004, 240; BU 2006, 129.
-[13] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[14] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
+[17] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[18] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
 BU 2006, 129.
-[15] Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[16] Art. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[17] Cpv. modiﬁcato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente
+[19] Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[20] Art. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[21] Cpv. modiﬁcato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente
 modifica: BU 2007, 508.
-[18] Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[19] Cpv. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[20] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[21] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
+[22] Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[23] Cpv. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[24] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[25] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
 BU 2006, 129.
-[22] Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[23] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[24] Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[25] Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[26] Art. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 698.
-[27] Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca:
+[26] Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[27] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[28] Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[29] Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[30] Art. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 698.
+[31] Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca:
 BU 2004, 240.
-[28] Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[29] Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca:
+[32] Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
+[33] Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca:
 BU 2004, 240.
-[30] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
-[31] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[32] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[33] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 [34] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
-[35] Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
+[35] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[36] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[37] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+[38] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+[39] Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
 2003, 77.
-[36] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+[40] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
 BU 2004, 240; BU 2006, 129.
-[37] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+[41] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
 BU 2003, 77; BU 2004, 240; BU 2006, 129.
-[38] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente modiﬁca:
+[42] Nota marginale modificata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
+[43] Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
+[44] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente modiﬁca:
 BU 2004, 240.
-[39] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[40] Entrata in vigore: 5 luglio 2002 - BU 2002, 187.
+[45] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
+[46] Entrata in vigore: 5 luglio 2002 - BU 2002, 187.
