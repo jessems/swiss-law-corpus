@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV)"
 short: "EDAV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20090101-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Tierprodukten
 916.443.10
 
 (EDAV)
-vom 18. April 2007 (Stand am 1. Januar 2009)
+vom 18. April 2007 (Stand am 1. Mai 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 und 15 des Tierschutzgesetzes vom 16. Dezember 20051,
@@ -394,7 +394,8 @@ Landwirtschaft
 
 Transportmittel, Anlagen und Einrichtungen
 
-Alle dem internationalen Transport von Tieren und Tierprodukten dienenden Transportmittel, Anlagen, Einrichtungen und Geräte sind sauber zu halten und, soweit
+Alle dem internationalen Transport von Tieren und Tierprodukten dienenden
+Transportmittel, Anlagen, Einrichtungen und Geräte sind sauber zu halten und, soweit
 erforderlich, zu desinfizieren.
 
 2. Kapitel: Einfuhr
@@ -645,14 +646,14 @@ Dokumenten- und Identitätskontrolle sowie eine physische Kontrolle durchgeführ
 worden sind.
 2 Die Zollstelle überprüft die Traces-Zeugnisse für Klauentiere sowie für Hühnervögel (Galliformes), Schwimmvögel (Anseriformes) und Laufvögel (Struthioniformes). Fehlen diese Zeugnisse oder sind sie mangelhaft, so erstattet die Zollstelle eine
 Meldung an das BVET.
-3 Die Zollverwaltung kann bei den vom BVET und vom Bundesamt für Gesundheit
+3 Die Zollverwaltung kann bei den vom BVET und vom BAG38 bezeichneten kan-
 
-bezeichneten kantonalen Stellen bei Verdacht auf Verstösse gegen die Tierseuchen-,
-Tierschutz- und Lebensmittelgesetzgebung Amtshilfe anfordern.
+tonalen Stellen bei Verdacht auf Verstösse gegen die Tierseuchen-, Tierschutz- und
+Lebensmittelgesetzgebung Amtshilfe anfordern.
 4 Das BVET kann mit den Kantonen Vereinbarungen über die Durchführung von
 
 Kontrollen von Tieren und Tierprodukten aus dem Ausland durch amtliche Tierärztinnen und Tierärzte abschliessen.
-Art. 1938
+Art. 1939
 
 Einfuhr im Reiseverkehr
 
@@ -661,7 +662,10 @@ tierischer Herkunft, die im Reiseverkehr eingeführt werden und ausschliesslich 
 den Eigengebrauch bestimmt sind, ist keine Bescheinigung erforderlich.
 
 38
+39
 
+Ausdruck gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1567). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4157).
 
@@ -674,19 +678,19 @@ Landwirtschaft
 3. Abschnitt: Einfuhr aus Drittstaaten
 Art. 20
 
-Grundsatz39
+Grundsatz40
 
-1 Für die Einfuhr von Tieren und Tierprodukten aus Drittstaaten gelten die Verordnung vom 18. April 200740 über die Ein- und Durchfuhr von Tieren aus Drittstaaten
-im Luftverkehr, die Verordnung vom 18. April 200741 über die Ein- und Durchfuhr
+1 Für die Einfuhr von Tieren und Tierprodukten aus Drittstaaten gelten die Verordnung vom 18. April 200741 über die Ein- und Durchfuhr von Tieren aus Drittstaaten
+im Luftverkehr, die Verordnung vom 18. April 200742 über die Ein- und Durchfuhr
 von Tierprodukten aus Drittstaaten im Luftverkehr und die Verordnung vom 18. April
-200742 über die Einfuhr von Heimtieren.
+200743 über die Einfuhr von Heimtieren.
 2 Die Zollstelle überprüft das GVDE oder die Bescheinigung für Klauentiere sowie
 
 für Hühnervögel (Galliformes), Schwimmvögel (Anseriformes) und Laufvögel
 (Struthioniformes), wenn diese Tiere aus Drittstaaten auf dem Landweg in die
 Schweiz verbracht werden. Fehlen diese Bescheinigungen oder sind sie mangelhaft,
 so erstattet die Zollstelle eine Meldung an das BVET.
-Art. 20a43
+Art. 20a44
 
 Einfuhr im Schiffsverkehr auf dem Rhein
 
@@ -698,22 +702,21 @@ unterzogen worden sind.
 
 veranlagung das von der betreffenden Grenzkontrollstelle ausgestellte GVDE vorzuweisen. Das GVDE muss eine Freigabe für den innergemeinschaftlichen Verkehr
 enthalten.
-3 Sendungen
+3 Sendungen ohne GVDE dürfen nicht ein- oder durchgeführt werden. Ist eine sofor-
 
-ohne GVDE dürfen nicht ein- oder durchgeführt werden. Ist eine
-sofortige Rückweisung der Sendung nicht möglich, so informiert die Zollverwaltung
-das BVET. Dieses ordnet für Tierprodukte eine umgehende kontrollierte Vernichtung
-gemäss VTNP44 an. Für lebende Tiere veranlasst das BVET umgehend den Transport
+tige Rückweisung der Sendung nicht möglich, so informiert die Zollverwaltung das
+BVET. Dieses ordnet für Tierprodukte eine umgehende kontrollierte Vernichtung
+gemäss VTNP45 an. Für lebende Tiere veranlasst das BVET umgehend den Transport
 unter sichernden Bedingungen zu einer zugelassenen Grenzkontrollstelle nach Artikel
 36. Der grenztierärztliche Dienst verfügt die notwendigen Massnahmen zum Schutz
 der Gesundheit von Mensch und Tier.
 
-39
 40
 41
 42
 43
 44
+45
 
 10
 
@@ -732,23 +735,23 @@ Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 916.443.10
 
 3. Kapitel: Durchfuhr
-Art. 2145
+Art. 2146
 
 Sendungen aus der Europäischen Union
 
 Sendungen aus Mitgliedstaaten der Europäischen Union, die durch das Einfuhrgebiet
 in andere Mitgliedstaaten verbracht werden, müssen vom grenztierärztlichen Dienst
 nicht kontrolliert werden.
-Art. 2246
+Art. 2247
 
 Sendungen aus Drittstaaten
 
 Für Sendungen aus Drittstaaten, die durch das Einfuhrgebiet in Drittstaaten oder in
 Mitgliedstaaten der Europäischen Union verbracht werden, gelten die Verordnung
-vom 18. April 200747 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im
-Luftverkehr, die Verordnung vom 27. August 200848 über die Ein- und Durchfuhr
+vom 18. April 200748 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im
+Luftverkehr, die Verordnung vom 27. August 200849 über die Ein- und Durchfuhr
 von Tierprodukten aus Drittstaaten im Luftverkehr und die Verordnung vom 18. April
-200749 über die Einfuhr von Heimtieren.
+200750 über die Einfuhr von Heimtieren.
 
 4. Kapitel: Ausfuhr
 1. Abschnitt: Ausfuhr nach der Europäischen Union
@@ -776,11 +779,11 @@ Art. 24
 Bruteier
 
 Bruteier und Bruteierverpackungen zum Versand nach Mitgliedstaaten der Europäischen Union müssen mit einer Herkunftsangabe CH-… (Nummer des Herkunftsbetriebes) gekennzeichnet sein.
-45
 46
 47
 48
 49
+50
 
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4157).
@@ -798,7 +801,7 @@ Landwirtschaft
 
 Tierische Nebenprodukte
 
-1 Tierische Nebenprodukte der Kategorien 1 und 2 nach den Artikeln 4 und 5 VTNP50
+1 Tierische Nebenprodukte der Kategorien 1 und 2 nach den Artikeln 4 und 5 VTNP51
 
 und der Kategorie 3 nach Artikel 6 Buchstaben a und b VTNP dürfen nur mit Bewilligung des BVET in die Europäische Union ausgeführt werden.
 2 Das BVET erteilt die Bewilligung, wenn:
@@ -828,7 +831,7 @@ Bericht und zum Antrag vor.
 tierischen Nebenprodukte dem BVET monatlich gemeldet wird.
 5 Vorbehalten bleibt die abfallrechtliche Bewilligung des Bundesamtes für Umwelt
 
-nach dem Umweltschutzgesetz vom 7. Oktober 198351.
+nach dem Umweltschutzgesetz vom 7. Oktober 198352.
 
 2. Abschnitt: Ausfuhr nach Drittstaaten
 Art. 26
@@ -855,8 +858,8 @@ bestimmen, dass amtliche Formulare für die Bescheinigungen zu verwenden sind.
 
 in der Tierseuchengesetzgebung nicht vorgesehen sind, namentlich:
 
-50
 51
+52
 
 12
 
@@ -880,11 +883,7 @@ c.
 die tierärztliche Kontrolle in Lebensmittelbetrieben, die nicht Schlacht- oder
 Zerlegebetriebe sind.
 
-4 Das BVET informiert die zuständige Behörde des Bestimmungslandes über die
-
-Gründe, aus denen die betreffenden Tierprodukte in der Schweiz nicht in Verkehr
-gebracht werden dürfen, und unterbreitet ihr die Bedingungen als Entwurf.
-5 Die Bewilligung nach Absatz 3 wird erteilt, wenn:
+4 Die Bewilligung nach Absatz 3 wird erteilt, wenn:
 
 a.
 
@@ -892,8 +891,18 @@ die Tierprodukte nicht gesundheitsschädlich sind;
 
 b.
 
-die zuständigen Behörden des Bestimmungslandes den Bedingungen ausdrücklich zugestimmt haben.
+die zuständigen Behörden des Bestimmungslandes den Bedingungen ausdrücklich zugestimmt haben.53
 
+5 Ändern sich die Bedingungen, unter denen die betreffenden Tiere oder Tierprodukte
+
+in der Schweiz in Verkehr gebracht werden dürfen, so informiert das BVET die
+zuständige Behörde des Bestimmungslandes.54
+6 Das BVET kann mit dem Bestimmungsland einen internationalen Vertrag über
+
+Bescheinigungen und Bedingungen nach diesem Artikel abschliessen.55
+7 Soweit die Zuständigkeit des BAG betroffen ist, erfolgt die Erteilung der Bewil-
+
+ligung nach Absatz 2 beziehungsweise die Ausarbeitung eines internationalen Vertrags nach Absatz 6 im Einvernehmen mit dem BAG.56
 Art. 27
 
 Zulassung als Ausfuhrbetrieb
@@ -908,7 +917,7 @@ durch.
 Tierseuchen- und Tierschutzgesetzgebung sowie allenfalls zusätzliche Anforderungen der Gesetzgebung des Bestimmungslandes erfüllt.
 3 Besteht eine Bewilligung nach Artikel 13 der Lebensmittel- und Gebrauchsgegen-
 
-ständeverordnung vom 23. November 200552, so ist die Zulassung als Ausfuhrbetrieb
+ständeverordnung vom 23. November 200557, so ist die Zulassung als Ausfuhrbetrieb
 mit dieser Bewilligung zu koordinieren.
 4 Die zuständige kantonale Behörde meldet die erteilten Zulassungen dem BVET.
 
@@ -919,7 +928,25 @@ Kontrolle der Ausfuhrbestimmungen
 
 Die Kantone überprüfen die Einhaltung der Ausfuhrbestimmungen und stellen die
 Bescheinigungen nach Artikel 26 Absatz 2 aus.
+
+53
+54
+55
+56
+57
+
+Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009 (AS 2009 1567).
+Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009 (AS 2009 1567).
+Eingefügt durch Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009 (AS 2009 1567).
+Eingefügt durch Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009 (AS 2009 1567).
+SR 817.02
+
+13
+
+916.443.10
 Art. 29
+
+Landwirtschaft
 
 Grenztierärztliche Kontrolle
 
@@ -932,16 +959,7 @@ Kosten
 
 Die Kosten für die amtlichen Verrichtungen im Zusammenhang mit der Ausfuhr von
 Tieren und Tierprodukten tragen die Verursacherinnen und Verursacher.
-52
-
-SR 817.02
-
-13
-
-916.443.10
 Art. 31
-
-Landwirtschaft
 
 Medizinprodukte
 
@@ -989,8 +1007,19 @@ Bewilligungen entziehen.
 führt werden sollen, die Seuchenlage, den Stand der Hygiene und des Tierschutzes
 durch Sachverständige kontrollieren lassen. Ein angemessener Teil der dadurch
 verursachten Kosten kann den Importeuren in Rechnung gestellt werden. Diese
-müssen vorgängig über die voraussichtlichen Kosten informiert werden.53
+müssen vorgängig über die voraussichtlichen Kosten informiert werden.58
+58
+
+14
+
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4157).
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
 Art. 34
+
+916.443.10
 
 Grenztierärztlicher Dienst
 
@@ -998,10 +1027,6 @@ Grenztierärztlicher Dienst
 
 internationalen Flugplätzen die vorgeschriebenen Kontrollen durch.
 2 Er besteht aus:
-
-53
-
-14
 
 a.
 
@@ -1012,11 +1037,6 @@ b.
 einer leitenden amtlichen Tierärztin oder einem leitenden amtlichen Tierarzt
 bei jeder Grenzkontrollstelle;
 
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4157).
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
 c.
 
 amtlichen Tierärztinnen und Tierärzten; und
@@ -1024,8 +1044,6 @@ amtlichen Tierärztinnen und Tierärzten; und
 d.
 
 amtlichen Fachassistentinnen und Fachassistenten.
-
-916.443.10
 
 3 Die leitenden amtlichen Tierärztinnen und Tierärzte sind für den Betrieb und die
 
@@ -1046,9 +1064,9 @@ c.
 
 das Ausführen von administrativen Aufträgen und Verfahren.
 
-5 Das BVET erlässt im Einvernehmen mit dem Bundesamt für Gesundheit Weisungen
+5 Das BVET erlässt im Einvernehmen mit dem BAG Weisungen technischer Art an
 
-technischer Art an den grenztierärztlichen Dienst über:
+den grenztierärztlichen Dienst über:
 a.
 
 die Dokumenten- und Identitätskontrolle sowie die physische Kontrolle;
@@ -1067,9 +1085,9 @@ die Archivierung; und
 
 e.
 
-die Berichterstattung an das BVET und das Bundesamt für Gesundheit.
+die Berichterstattung an das BVET und das BAG.
 
-6 Das BVET legt die Abfertigungszeiten des grenztierärztlichen Dienstes fest.54
+6 Das BVET legt die Abfertigungszeiten des grenztierärztlichen Dienstes fest.59
 
 Art. 35
 
@@ -1077,21 +1095,14 @@ Aus- und Weiterbildung der Personen im grenztierärztlichen Dienst
 
 1 Die Personen nach Artikel 34 Absatz 2 Buchstaben b-d müssen eine Ausbildung
 
-nach der Verordnung vom 24. Januar 200755 über die Aus-, Weiter- und Fortbildung
+nach der Verordnung vom 24. Januar 200760 über die Aus-, Weiter- und Fortbildung
 der Personen im öffentlichen Veterinärdienst absolviert haben.
 2 Die amtlichen Fachassistentinnen und Fachassistenten werden durch die amtlichen
 
 Tierärztinnen und Tierärzte ausgebildet.
-3 Die leitenden amtlichen Tierärztinnen und Tierärzte führen Buch über die Ausbil-
 
-dung.
-4 Das BVET organisiert in Zusammenarbeit mit dem Bundesamt für Gesundheit und
-
-der Zollverwaltung Aus- und Weiterbildungskurse für den grenztierärztlichen Dienst
-über den Vollzug der Tierseuchen-, Tierschutz-, Lebensmittel- und Zollgesetzgebung.
-
-54
-55
+59
+60
 
 Eingefügt durch Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4157).
@@ -1100,9 +1111,17 @@ SR 916.402
 15
 
 916.443.10
-Art. 3656
 
 Landwirtschaft
+
+3 Die leitenden amtlichen Tierärztinnen und Tierärzte führen Buch über die Ausbil-
+
+dung.
+4 Das BVET organisiert in Zusammenarbeit mit dem BAG und der Zollverwaltung
+
+Aus- und Weiterbildungskurse für den grenztierärztlichen Dienst über den Vollzug
+der Tierseuchen-, Tierschutz-, Lebensmittel- und Zollgesetzgebung.
+Art. 3661
 
 Zugelassene Grenzkontrollstellen
 
@@ -1117,7 +1136,7 @@ welchen Grenzkontrollstellen kontrolliert werden können.
 fest, die ebenfalls in den Räumen der Grenzkontrollstelle überprüft werden können.
 3 Die Grenzkontrollstellen müssen sich auf einem Amtsplatz einer Zollstelle nach
 
-Artikel 29 Absatz 1 Buchstabe c des Zollgesetzes vom 18. März 200557 befinden.
+Artikel 29 Absatz 1 Buchstabe c des Zollgesetzes vom 18. März 200562 befinden.
 4 Eine Grenzkontrollstelle muss über die Einrichtungen verfügen, die für die Durch-
 
 führung der Kontrollen durch den grenztierärztlichen Dienst notwendig sind. Die
@@ -1143,6 +1162,12 @@ Zollstellen
 1 Die Zollstellen sorgen dafür, dass Tiere und Tierprodukte, die ihnen zur Einfuhr
 
 angemeldet werden:
+
+61
+62
+
+16
+
 a.
 
 dem grenztierärztlichen Dienst zugeführt werden, soweit eine grenztierärztliche Kontrolle vorgeschrieben ist;
@@ -1150,20 +1175,6 @@ dem grenztierärztlichen Dienst zugeführt werden, soweit eine grenztierärztlic
 b.
 
 den Amtsplatz erst verlassen, wenn:
-1. sie vom grenztierärztlichen Dienst freigegeben worden sind, und
-2. die Gebühren nach Artikel 43 oder allfällige Kautionen bezahlt sind oder
-die Bezahlung sichergestellt ist.
-
-2 Die Zollverwaltung erteilt dem BVET auf Verlangen Auskunft über alle Tatsachen,
-
-die für den Vollzug dieser Verordnung wesentlich sind, gewährt Einsicht in die Akten
-und erstattet Meldungen über die bei der Ein-, Durch- und Ausfuhr gestellten Tiere
-und Tierprodukte.
-
-56
-57
-
-16
 
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4157).
@@ -1171,9 +1182,21 @@ SR 631.0
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
-Art. 38
+1.
+2.
 
 916.443.10
+
+sie vom grenztierärztlichen Dienst freigegeben worden sind, und
+die Gebühren nach Artikel 43 oder allfällige Kautionen bezahlt sind oder
+die Bezahlung sichergestellt ist.
+
+2 Die Zollverwaltung erteilt dem BVET auf Verlangen Auskunft über alle Tatsachen,
+
+die für den Vollzug dieser Verordnung wesentlich sind, gewährt Einsicht in die Akten
+und erstattet Meldungen über die bei der Ein-, Durch- und Ausfuhr gestellten Tiere
+und Tierprodukte.
+Art. 38
 
 Koordination
 
@@ -1202,7 +1225,7 @@ Art. 39
 
 Grenztierärztliche Kontrolle
 
-1 Das EVD legt fest, zu welchen Positionen des Zolltarifs58 eine grenztierärztliche
+1 Das EVD legt fest, zu welchen Positionen des Zolltarifs63 eine grenztierärztliche
 
 Kontrolle vorgeschrieben ist.
 2 Die grenztierärztliche Kontrolle umfasst eine Dokumenten- und Identitätskontrolle
@@ -1220,7 +1243,17 @@ ausgesetzt werden, bis der Untersuchungsbefund vorliegt. Bleiben die Tiere oder
 Tierprodukte bei der Grenzkontrollstelle angehalten, so sind die Proben so schnell wie
 möglich zu untersuchen. Für die erhobenen Proben werden keine Entschädigungen
 ausgerichtet.
+
+63
+
+SR 632.10 Anhang
+
+17
+
+916.443.10
 Art. 40
+
+Landwirtschaft
 
 Freigabe von Sendungen
 
@@ -1232,20 +1265,9 @@ dass eine Sendung freigegeben werden darf.
 2 Die amtliche Tierärztin oder der amtliche Tierarzt verfügt durch Eintrag in das
 
 GVDE wenn nötig:
-
-58
-
-SR 632.10 Anhang
-
-17
-
-916.443.10
-
-Landwirtschaft
-
 a.
 
-…59
+…64
 
 b.
 
@@ -1281,10 +1303,10 @@ d.
 Einziehung.
 
 3 Er entscheidet je nach Sachlage und nach Anhören der anmeldepflichtigen Person.
-4 Für die Anordnung der Massnahmen gelten die Verordnung vom 18. April 200760
+4 Für die Anordnung der Massnahmen gelten die Verordnung vom 18. April 200765
 
 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr sowie die
-Verordnung vom 18. April 200761 über die Ein- und Durchfuhr von Tierprodukten
+Verordnung vom 18. April 200766 über die Ein- und Durchfuhr von Tierprodukten
 aus Drittstaaten im Luftverkehr.
 5 Der grenztierärztliche Dienst annulliert die Bescheinigungen, indem er auf jeder
 
@@ -1302,13 +1324,9 @@ Lebensmittelgesetzgebung vor oder besteht ein Verdacht auf solche Widerhandlunge
 2 Handelt es sich um schwere Widerhandlungen bei Tierprodukten, so veranlasst das
 
 BVET eine Verstärkung der Kontrollen bei allen Sendungen der gleichen Herkunft.
-Es veranlasst, dass die nächsten zehn Sendungen beschlagnahmt und nur bei günstigem Laborbefund freigegeben werden. Das BVET arbeitet mit den Leitstellen der
-Grenzkontrollstellen der Europäischen Union zusammen und koordiniert die Erfassung der zehn zu beschlagnahmenden Sendungen.62
-
-59
-60
-61
-62
+Es veranlasst, dass die nächsten zehn Sendungen beschlagnahmt und nur bei günsti64
+65
+66
 
 18
 
@@ -1317,32 +1335,31 @@ Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
 SR 916.443.12
 [AS 2007 2755, 2008 2275 Ziff. II 5. AS 2008 4173 Art. 37]. Siehe heute: die V vom
 27. Aug. 2008 (SR 916.443.13).
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4157).
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.10
 
+gem Laborbefund freigegeben werden. Das BVET arbeitet mit den Leitstellen der
+Grenzkontrollstellen der Europäischen Union zusammen und koordiniert die Erfassung der zehn zu beschlagnahmenden Sendungen.67
 3 Bei generell erhöhter Risikolage in Bezug auf die Einhaltung der lebensmittel-
 
 hygienischen Vorschriften in einer Herkunftsregion oder einem Herkunftsland, kann
 das BVET anordnen, dass Tierprodukte aus dieser Region oder diesem Land bei jeder
 Einfuhr oder Durchfuhr in einen Mitgliedstaat der Europäischen Union einer
 Laboruntersuchung unterzogen und nur bei günstigem Laborbefund freigegeben
-werden.63
+werden.68
 
 7. Kapitel: Gebühren
 Art. 43
 1 Die Gebühren für Dienstleistungen des BVET richten sich nach der Verordnung
 
-vom 30. Oktober 198564 über die Gebühren des Bundesamtes für Veterinärwesen.
+vom 30. Oktober 198569 über die Gebühren des Bundesamtes für Veterinärwesen.
 1bis Der Importeur muss für sämtliche Kosten aufkommen, die anlässlich der Ein- und
-
 Durchfuhr durch Massnahmen und Kontrollen entstehen, die vom Bund oder den
 Kantonen angeordnet werden. Er hat auch die Laboruntersuchungen nach Artikel 42
 Absätze 2 und 3 zu bezahlen sowie die Laboruntersuchungen, die im Rahmen von
-Stichprobenuntersuchungen angeordnet werden, sofern ihr Befund ungünstig ist.65
+Stichprobenuntersuchungen angeordnet werden, sofern ihr Befund ungünstig ist.70
 2 Die Sendungen werden durch den grenztierärztlichen Dienst erst freigegeben, wenn
 
 die Begleichung der Kosten für folgende Massnahmen sichergestellt ist:
@@ -1367,19 +1384,19 @@ zurückgewiesen worden sind; und
 e.
 
 die Lagerung, Wiederausfuhr, Entsorgung oder eine allfällige Behandlung zur
-Reduktion des Restrisikos.66
+Reduktion des Restrisikos.71
 
-3 Laboruntersuchungen werden durch das beauftragte Labor in Rechnung gestellt.67
-4 Die Kantone können für Dienstleistungen zum Vollzug dieser Verordnung Gebüh-
+3 Laboruntersuchungen werden durch das beauftragte Labor in Rechnung gestellt.72
 
-ren nach kantonalem Recht erheben. Vorbehalten bleibt Artikel 45 des Lebensmittelgesetzes vom 9. Oktober 1992.
-
-63
-64
-65
-66
 67
+68
+69
+70
+71
+72
 
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4157).
 Eingefügt durch Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4157).
 SR 916.472
@@ -1396,12 +1413,16 @@ Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 
 Landwirtschaft
 
+4 Die Kantone können für Dienstleistungen zum Vollzug dieser Verordnung Gebüh-
+
+ren nach kantonalem Recht erheben. Vorbehalten bleibt Artikel 45 des Lebensmittelgesetzes vom 9. Oktober 1992.
+
 8. Kapitel: Verfahrensbestimmungen
 Art. 44
 
 Verfügungen
 
-Für Bewilligungen und andere Verfügungen gilt das Bundesgesetz vom 20. Dezember 196868 über das Verwaltungsverfahren.
+Für Bewilligungen und andere Verfügungen gilt das Bundesgesetz vom 20. Dezember 196873 über das Verwaltungsverfahren.
 Art. 45
 
 Rechtsmittel
@@ -1410,11 +1431,11 @@ Rechtsmittel
 
 standeter Tiere und beanstandeter Tierprodukte können gegen eine Verfügung des
 grenztierärztlichen Dienstes innerhalb von fünf Tagen beim BVET schriftlich Einsprache erheben. Die Einsprache hat keine aufschiebende Wirkung; diese kann vom
-BVET auf Gesuch hin gewährt werden.69
+BVET auf Gesuch hin gewährt werden.74
 2 Beschwerden und Einsprachen im Geltungsbereich des Lebensmittelgesetzes vom
 
 9. Oktober 1992 richten sich nach den Artikeln 52 und 55 des Lebensmittelgesetzes.
-Art. 4670
+Art. 4675
 
 Widerrechtliche Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten
@@ -1438,14 +1459,9 @@ oder andere Organe als die Zollverwaltung entdeckt, so werden sie durch die
 zuständigen kantonalen Behörden beschlagnahmt; diese treffen die zum Schutz der
 Gesundheit von Mensch und Tier erforderlichen Massnahmen und benachrichtigen
 unverzüglich die Zollverwaltung.
-4 Erforderliche
-
-Massnahmen zum Schutz der Gesundheit von Mensch und Tier
-können insbesondere sein:
-
-68
-69
-70
+73
+74
+75
 
 20
 
@@ -1459,6 +1475,10 @@ Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.10
 
+4 Erforderliche
+
+Massnahmen zum Schutz der Gesundheit von Mensch und Tier
+können insbesondere sein:
 a.
 
 bei Tieren: Untersuchung, Quarantäne, Rückweisung oder Tötung, wobei das
@@ -1467,7 +1487,7 @@ Wohlergehen des Tieres zu berücksichtigen ist;
 b.
 
 bei Tierprodukten: Untersuchung, Nachbehandlung, Entsorgung nach den
-Bestimmungen der VTNP71 oder Rückweisung.
+Bestimmungen der VTNP76 oder Rückweisung.
 
 5 Bei widerrechtlichen Einfuhren nach den Absätzen 1–3 wird eine Strafverfolgung
 
@@ -1512,19 +1532,18 @@ Strafverfolgung
 
 handlungen gegen diese Verordnung an der Zollgrenze. Artikel 31 Absatz 2 des
 Tierschutzgesetzes vom 16. Dezember 2005 gilt für Widerhandlungen gegen die
-Artikel 16 Absatz 2 Buchstabe l und 22 Absatz 1 Buchstabe b der Tierschutzverordnung vom 23. April 200872. Liegt gleichzeitig eine Widerhandlung gegen das
-Zollgesetz vom 18. März 200573 vor, so führt die Zollverwaltung, gegebenenfalls
-unter Mitwirkung des BVET, die Untersuchung durch.74
+Artikel 16 Absatz 2 Buchstabe l und 22 Absatz 1 Buchstabe b der Tierschutzverordnung vom 23. April 200877. Liegt gleichzeitig eine Widerhandlung gegen das
+Zollgesetz vom 18. März 200578 vor, so führt die Zollverwaltung, gegebenenfalls
+unter Mitwirkung des BVET, die Untersuchung durch.79
 2 Die Zollverwaltung eröffnet und vollstreckt auf Ersuchen des BVET oder der
 
 zuständigen kantonalen Behörden die Strafbescheide und -verfügungen wegen
-Widerhandlungen, die von der Zollverwaltung untersucht wurden.75
-
-71
-72
-73
-74
-75
+Widerhandlungen, die von der Zollverwaltung untersucht wurden.80
+76
+77
+78
+79
+80
 
 SR 916.441.22
 SR 455.1
@@ -1555,14 +1574,14 @@ Art. 50
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. April 198876 über die Ein-, Durch- und Ausfuhr von Tieren
+Die Verordnung vom 20. April 198881 über die Ein-, Durch- und Ausfuhr von Tieren
 und Tierprodukten wird unter Vorbehalt von Artikel 53 Absatz 3 aufgehoben.
 Art. 51
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird in Anhang 3 geregelt.
-Art. 5277
+Art. 5282
 
 Übergangsbestimmungen
 
@@ -1571,7 +1590,7 @@ Art. 5277
 Funktion als Grenztierärztin oder Grenztierarzt nach Artikel 34 Absatz 2 Buchstaben b und c ausüben, können die nach Artikel 35 Absatz 1 verlangte Ausbildung bis
 zum 30. Juni 2012 nachholen. Das BVET kann Personen, welche am 1. Oktober 2008
 das 57. Lebensjahr vollendet haben, von der Ausbildungspflicht entbinden.
-2 …78
+2 …83
 
 Art. 53
 
@@ -1579,15 +1598,15 @@ Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. Juli 2007 in Kraft.
 2 Die Artikel 23–30 treten am 1. Mai 2007 in Kraft.
-3 Die Artikel 64–75 der Verordnung vom 20. April 198879 über die Ein-, Durch- und
+3 Die Artikel 64–75 der Verordnung vom 20. April 198884 über die Ein-, Durch- und
 
 Ausfuhr von Tieren und Tierprodukten werden auf den 1. Mai 2007 aufgehoben.
 
-76
+81
 
-77
-78
-79
+82
+83
+84
 
 22
 
@@ -1667,14 +1686,14 @@ gehört, die Kontrolle der zuständigen Behörde des Versandlands verlässt.
 
 Landwirtschaft
 
-Anhang 280
+Anhang 285
 (Art. 36 Abs. 5)
 
 Zulassungsbedingungen für Grenzkontrollstellen
 A. Für Tiere
 Die Grenzkontrollstellen müssen verfügen über:
 
-80
+85
 
 24
 
@@ -1759,9 +1778,9 @@ d.
 
 angemessene Heiss- und Kaltwasserzufuhr in allen Untersuchungsräumen.
 
-3 Zugelassene Grenzkontrollstellen bei der gleichen Zollstelle müssen in angemes-
+3 Zugelassene Grenzkontrollstellen bei der gleichen Zollstelle müssen in angemesse-
 
-sener Arbeitsentfernung zueinander stehen.
+ner Arbeitsentfernung zueinander stehen.
 4 Grenzkontrollstellen, die zur Abfertigung gekühlter, gefrorener und bei Umge-
 
 bungstemperatur haltbarer Erzeugnisse zugelassen sind, müssen in der Lage sein,
@@ -1841,7 +1860,7 @@ Traces;
 
 k.
 
-die Dienste eines Betriebs, der in der Lage ist, die in der VTNP81 vorgesehenen Behandlungen durchzuführen;
+die Dienste eines Betriebs, der in der Lage ist, die in der VTNP86 vorgesehenen Behandlungen durchzuführen;
 
 l.
 
@@ -1853,7 +1872,7 @@ m. Vorrichtungen, in denen Proben unter kontrollierten Temperaturbedingungen
 vor ihrer Weitersendung zum Labor vorübergehend gelagert werden können,
 sowie geeignete Transportbehälter für diese Proben.
 
-81
+86
 
 26
 
@@ -1868,7 +1887,7 @@ Anhang 3
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Tierschutzverordnung vom 27. Mai 198182
+1. Tierschutzverordnung vom 27. Mai 198187
 Gliederungstitel vor Art. 57
 
 …
@@ -1878,12 +1897,12 @@ Art. 57a−57g
 …
 Art. 66a und 66b
 …
-2. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200183
+2. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200188
 Art. 35 Abs. 2 und 3
 …
 
-82
-83
+87
+88
 
 [AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
 2063, 2006 1427 5217 Anhang Ziff. 2. AS 2008 2985 Anhang 6 Ziff. I]
@@ -1895,19 +1914,19 @@ SR 812.212.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten 
 
 Landwirtschaft
 
-3. Schlachtviehverordnung vom 26. November 200384
+3. Schlachtviehverordnung vom 26. November 200389
 Gliederungstitel vor Art. 25a
 
 …
 Art. 25a
 …
 
-4. Tierseuchenverordnung vom 27. Juni 199585
+4. Tierseuchenverordnung vom 27. Juni 199590
 Art. 303
 …
 
-84
-85
+89
+90
 
 28
 
