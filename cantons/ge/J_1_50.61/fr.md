@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/179170/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/179172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -37,21 +37,15 @@ Chapitre 1
 Conditions de travail
 
 Art. 1 – Durée du travail
-–
-
-Janvier et février
+– Janvier et février
 
 37 heures ½ par semaine
 
-–
-
-De mars à septembre
+– De mars à septembre
 
 45 heures par semaine
 
-–
-
-Octobre à décembre
+– Octobre à décembre
 
 40 heures par semaine
 
@@ -96,32 +90,21 @@ Rapports de travail
 Art. 6 – Engagement et congé
 Le temps d’essai est de deux mois. Celui-ci peut être porté à trois mois, par accord écrit.
 Les délais de congé sont les suivants :
-–
-
-pendant le temps d’essai :
-
-–
-
-après le temps d’essai :
+– pendant le temps d’essai :
 
 de sept jours
 
-–
-
-pendant la 1 re année :
+– après le temps d’essai :
+– pendant la 1 re année :
 
 d’un mois pour la fin d’un mois;
 
-–
-
-dès la 2 e année :
+– dès la 2 e année :
 
 de deux mois pour la fin d’un mois;
 
-–
-
-dès la 10 e année de travail
-et l’âge de 40 ans révolus :
+– d ès la 10 e année de travail et l’âge de 40 ans
+révolus :
 
 de trois mois pour la fin d’un mois.
 
@@ -140,88 +123,88 @@ Commission professionnelle paritaire, de lui trouver un autre emploi. Si tel est
 le licenciement prévue à l’alinéa ci-dessus devient caduque.
 
 Chapitre 3 Salaires et indemnités
-Art. 8 (1) – Salaires (tarifs minima)
+Art. 8 (2) – Salaires (tarifs minima)
 Salaires horaires Salaires mensuels
-2008
+2009
 
-2008
+2009
 
 1re année de pratique
 
-27,23 F
+27,80 F
 
-5 019 F
+5 120 F
 
 2e année de pratique
 
-27,82 F
+28,40 F
 
-5 126 F
+5 230 F
 
 3e année de pratique
 
-28,19 F
+28,75 F
 
-5 194 F
+5 300 F
 
 a) Chef d’équipe :
 
 b) Jardinier avec CFC ou diplôme équivalent :
-1re année de pratique après l’apprentissage 23,99 F 4 421 F
-2e année de pratique après l’apprentissage 25,22 F 4 648 F
-3e année de pratique après l’apprentissage 26,22 F 4 833 F
-4e année de pratique après l’apprentissage 26,43 F 4 871 F
+1re année de pratique après l’apprentissage 24,50 F 4 510 F
+2e année de pratique après l’apprentissage 25,75 F 4 745 F
+3e année de pratique après l’apprentissage 26,75 F 4 930 F
+4e année de pratique après l’apprentissage 27,00 F 4 970 F
 
 c) Aide-jardinier :
-1re année de pratique 22,93 F 4 225 F
+1re année de pratique 23,40 F 4 310 F
 dès le 4 e mois
 
-23,15 F 4 264 F
+23,65 F 4 350 F
 
-2e année de pratique 23,37 F 4 304 F
-3e année de pratique 23,63 F 4 351 F
-4e année de pratique 24,32 F 4 480 F
+2e année de pratique 23,85 F 4 390 F
+3e année de pratique 24,10 F 4 440 F
+4e année de pratique 24,85 F 4 570 F
 
 d) Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
 Salaires horaires
 
 Salaires mensuels
 
-2008
+2009
 
-2008
+2009
 
 Chauffeur poids lourd
 
-28,41 F
+29,00 F
 
-5 233 F
+5 340 F
 
 Machiniste avec permis petites machines
 
-27,72 F
+28,30 F
 
-5 106 F
+5 210 F
 
 Paysagiste avec CFC de maçon
 
-29,47 F
+30,10 F
 
-5 428 F
+5 540 F
 
 e) Apprentis Salaires mensuels
-2008
+2009
 1re année
 
-1 231 F
+1 260 F
 
 2e année
 
-1 553 F
+1 585 F
 
 3e année
 
-1 891 F
+1 930 F
 
 Art. 9 – Paie
 L’entreprise, qui décompte les salaires mensuellement, doit sur demande verser aux travailleurs un acompte au milieu du mois, s’élevant au maximum à 80 % du salaire, pour les
@@ -239,9 +222,9 @@ b) pour les travaux du dimanche et des jours fériés
 
 Le nombre d’heures supplémentaires doit figurer sur les bulletins de salaire.
 Art. 11 – Allocation de fin d’année
-
 1. En fin d’année, ou au départ du travailleur, les entreprises verseront à tous les travailleurs rémunérés à l’heure un montant correspondant à 8,33% du salaire brut total réalisé au
 cours de l’année.
+
 2. Les travailleurs rémunérés au mois recevront un montant correspondant au salaire brut mensuel moyen réalisé au cours de l’année.
 Lorsque les rapports de travail n’ont pas duré pendant toute une année civile, les travailleurs reçoivent le jour de leur départ le 8,33% du salaire brut réalisé pendant la période
 concernée.
@@ -295,7 +278,7 @@ d) une fois tous les 5 ans pour le déménagement à condition que l’intéress
 
 1 jour
 
-La perte de salaire résultant d’absences justifiées est compensée à 100% par la caisse de compensation concernéeou à défaut par l’employeur .
+La perte de salaire résultant d’absences justifiées est compensée à 100% par la caisse de compensation concernée ou à défaut par l’employeur .
 14.1 – Avis de retour
 En cas d’absence prolongée, le travailleur devra avertir son employeur 24 heures avant la reprise du travail.
 
@@ -308,14 +291,8 @@ Art. 15 – Vacances
 L’employeur accorde aux travailleurs 5 semaines de vacances annuelles payées sur une période s’étendant du 1 er juillet au 30 juin de chaque année.
 Pour 2003 :
 Dès le nouvel exercice-vacances 2003 , tous les travailleurs au mois et à l’heure ont droit à :
-–
-
-cinq semaines de vacances;
-
-–
-
-six semaines de vacances aux employés de plus de 50 ans et de moins de 20 ans.
-
+– cinq semaines de vacances;
+– six semaines de vacances aux employés de plus de 50 ans et de moins de 20 ans.
 L’exercice vacance débute le 1 er juillet.
 A partir de 2003 , deux semaines de vacances, respectivement trois semaines pour les plus de 50 ans et les moins de 20 ans, doivent être obligatoirement prises en fin d’année à la
 fermeture des entreprises.
@@ -333,19 +310,11 @@ Lorsqu’un jour férié tombe sur un dimanche ou un jour non travaillé, c’es
 En outre, les chantiers seront fermés le 1 er mai.
 Art. 17 – Service militaire
 Les travailleurs ont droit, pendant les périodes de service obligatoire suisse, militaire, civil, ou dans la protection civile obligatoire, aux indemnités suivantes :
-a)
-
-inspection – sur présentation du livret de service
-et à condition que l’employé ait travaillé l’autre demi-journée prévue
-
-b)
-
-cours de répétition
-
-c)
+a) inspection – sur présentation du livret de service et à condition que l’employé ait travaillé l’autre demi-journée prévue
 
 100%
 
+b) cours de répétition
 –
 
 pour les travailleurs sans charge légale de famille
@@ -365,16 +334,15 @@ assurant une ou plusieurs charges légales effectives de famille
 
 100%
 
-journée de recrutement pour les jeunes travailleurs
-
+c) journée de recrutement pour les jeunes travailleurs
 17.1 – Droits aux indemnités
+Le droit aux indemnités est acquis à tout travailleur ayant travaillé pendant 300 jours au moins dans la profession dans le canton de Genève, dont au moins 150 dans l’année
+précédant immédiatement le cours. Une école de recrues ne peut être invoquée pour réduire ces délais.
+L’article 324a CO est réservé pour les cas où le travailleur ne remplirait pas les conditions posées par cette disposition.
+Art. 18 – Allocations familiales
 
 100%
 
-Le droit aux indemnités est acquis à tout travailleur ayant travaillé pendant 300 jours au moins dans la profession dans le canton de Genève, dont au moins 150 dans l’année
-précédant immédiatement le cours. Une école de recrues ne peut être invoquée pour réduire ces délais.
-L’article 324 a CO est réservé pour les cas où le travailleur ne remplirait pas les conditions posées par cette disposition.
-Art. 18 – Allocations familiales
 Les travailleurs assujettis à la loi genevoise sur les allocations familiales ont droit aux prestations fixées par la loi et les statuts ou règlements de la caisse de compensation.
 Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
 
@@ -391,7 +359,7 @@ L’indemnité journalière est garantie dès le 2 e jour de l’incapacité de 
 19.3 – Prime
 La prime est fixée en pourcentage du salaire brut. Elle est supportée à raison des deux tiers par l’employeur et le tiers restant est retenu aux travailleurs.
 19.4 – Droit au salaire
-Sous réserve des cas de travailleurs non assurables , moyennant le versement de la prime, l’employeur est libéré de toute obligation, conformément à l’article 324 a CO.
+Sous réserve des cas de travailleurs non assurables , moyennant le versement de la prime, l’employeur est libéré de toute obligation, conformément à l’article 324a CO.
 19.5 – Frais médicaux et pharmaceutiques
 Les employeurs veilleront à ce que tous les travailleurs soient assurés pour une couverture des frais médicaux et pharmaceutiques selon les normes fixées par la loi fédérale (LAMal).
 Les entreprises soumises à la présente convention versent aux travailleurs, une participation de 100 F par mois au minimum sur la prime de l’assurance des frais médicaux et
@@ -433,14 +401,8 @@ Outre les membres des associations professionnelles, qui sont d’office affili�
 En cas de refus d’une inscription ou d’une radiation par une caisse de compensation, celle-ci en informe la Commission paritaire des entrepreneurs de parcs et jardins, pépiniéristes
 et arboriculteurs ainsi que les autres caisses de compensation.
 Les caisses de compensation sont solidairement tenues de refuser une demande d’inscription présentée par un employeur s’il a été écarté par l’une d’entre elles pour :
-–
-
-non paiement des cotisations sociales;
-
-–
-
-agissements contraires aux règles de l’éthique de la profession (infraction grave envers les dispositions de la convention collective).
-
+– non paiement des cotisations sociales;
+– agissements contraires aux règles de l’éthique de la profession (infraction grave envers les dispositions de la convention collective).
 Toute contestation relative aux droits et obligations des entreprises astreintes à contribuer à la Caisse de compensation est tranchée sur la base du règlement de cette institution.
 Lorsqu’une entreprise ne remplissant pas régulièrement ses obligations envers la Caisse de compensation a fait l’objet d’une mise en demeure de la part de la Commission paritaire
 professionnelle et que cette mise en demeure est restée sans effet, la commission paritaire professionnelle peut constater une violation de la présente convention et prendre en
@@ -459,7 +421,6 @@ professionnel, il est institué une contribution professionnelle dont le montant
 – pour l’employeur : 0,5% du salaire brut de l’ensemble des travailleurs, selon décompte AVS.
 Cette contribution est ensuite versée par l’employeur au fonds paritaire géré par la Commission paritaire professionnelle, conformément à un règlement ad hoc signé par les parties
 contractantes.
-
 Les caisses de compensation professionnelles garantissent la répartition trimestrielle des fonds recueillis, entre la Commission paritaire professionnelle et chaque syndicat reconnu,
 après déduction d’une participation aux frais d’administration.
 La Commission paritaire décide seule de l’utilisation des fonds et en assume la gestion, conformément au règlement d’application.
@@ -541,8 +502,8 @@ Intitulé
 
 J 1 50.61
 
-Convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue
-à Genève le 21 février 2007
+Convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à
+Genève le 21 février 2007
 
 Date
 d'adoption
@@ -555,10 +516,13 @@ vigueur
 01.01.2008
 
 23.04.2008
+25.02.2009
 
 01.06.2008
+01.05.2009
 
-a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
-et les jours fériés du 10.05.1844)
-Modification :
+a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
+fête légale et les jours fériés du 10.05.1844)
+Modifications :
 1. n.t. : 8
+2. n.t. : 8
