@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/4/1"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/34030/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/34037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6900"
 format: "pdf"
 ---
@@ -73,9 +73,9 @@ d. Meldungen nach Artikel 19 des Brandschutzgesetzes.
 
 Art. 6
 Grundtaxe
-1 Mit
+1
 
-der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
+Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
 einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können
 (Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Feuerpolizeirapportwesen, Bereitstellen und Versorgen der Geräte,
 Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und
@@ -86,8 +86,7 @@ werden. Sie beträgt:
 ab 1. Januar 1996 5 Minuten pro Haus
 ab 1. Januar 1997 10 Minuten pro Haus
 ab 1. Januar 1998 15 Minuten1) pro Haus
-3
-Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Grundtaxe 5 Minuten pro Wohnung, ab
+3 Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Grundtaxe 5 Minuten pro Wohnung, ab
 1. Januar 1998 mindestens 15 Minuten1) pro Mehrfamilienhaus.
 
 Art. 7
@@ -99,9 +98,11 @@ oder deren Vertreter ausgeführt werden. Zusatzarbeiten sind nicht vorgeschriebe
 2 Alkalische Heizkesselreinigungen, die aus Umweltschutz- und Energiespargründen empfohlen werden, erfolgen nur nach Absprache mit dem
 Anlagebesitzer.
 
-1) Gemäss Änderung des Tarifanhangs vom 11. Juni 2002 ab 1. Juli 2002 17 Minuten
+1)
 
 2
+
+Gemäss Änderung des Tarifanhangs vom 11. Juni 2002 ab 1. Juli 2002 17 Minuten
 
 Kaminfegertarif
 
@@ -130,6 +131,7 @@ Tarif.
 Art. 11
 Sonderkosten
 1
+
 Gesamtarbeitsvertraglich vereinbarte und von der Glarner Fachstelle für
 Brandschutz und Feuerwehr anerkannte Sonderentschädigungen für spezielle Arbeiten (insbesondere das Einsteigen in Kessel) können zusätzlich
 verrechnet werden.
@@ -380,19 +382,22 @@ Lehrlinge
 Fr. pro Minute
 Fr. pro Stunde
 
-1.18
-71. —
+1. 22
+73. 35
 
-–.44
-26.20
+–.48
+28.90
 
 Änderungen des Tarifanhangs:
 RR 19. Februar/11. Juni 2002 (SBE 8. Bd. Heft 5 S. 285)
 Ziff. 12, (14) in Kraft ab 1. Juli 2002
 RR 1. Mai 2007
 (SBE 10. Bd. Heft 4 S. 205)
-Ziff. 1.1., 1.2., 2, 3, 5, 8, 8.4., 14 in Kraft ab 1. Mai 2007
+Ziff. 1.1., 1.2., 2, 3, 5, 8, 8.4., (14) in Kraft ab 1. Mai 2007
+RR 7. April 2009
+(SBE 11. Bd. Heft 2 S. 134)
+Ziff. 14 in Kraft ab 1. Mai 2009
 
-1. 7. 2002 – 27
+1. 7. 2009 – 34
 
 7
