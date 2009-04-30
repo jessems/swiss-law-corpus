@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128250/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/128253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -133,9 +133,7 @@ Einleitung
 1 Der Regierungsrat beschliesst auf Antrag der zuständigen Direktion oder der Staatskanzlei über die
 
 Einleitung eines Vernehmlassungsverfahrens.
-2 Er prüft, ob die Voraussetzungen zur Einleitung eines Vernehmlassungsverfahrens gegeben sind, nimmt
-
-aber grundsätzlich zum Entwurf nicht materiell Stellung.
+2 ... [Aufgehoben am 25. 2. 2009]
 3 Dem Antrag an den Regierungsrat liegen der Entwurf der Vernehmlassungsunterlagen sowie der
 
 Entwurf der Medienmitteilung bei. [Eingefügt am 17. 5. 2006]
@@ -154,8 +152,8 @@ und Organisationen.
 Art. 8
 Sprachen
 Die Unterlagen für die Vernehmlassung werden in deutscher und französischer Sprache bereitgestellt und
-
 grundsätzlich an alle Adressaten in beiden Sprachen versandt.
+
 Art. 9
 Frist
 1 Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. Sie bemisst sich insbesondere nach Art
@@ -225,10 +223,10 @@ Unterlagen elektronisch zur Verfügung. [Fassung vom 17. 5. 2006]
 
 Art. 15
 Öffentlichkeitsprinzip
-
 1 Die Vernehmlassungsunterlagen, die Stellungnahmen, die Protokolle konferenzieller Anhörungen sowie
 
 der Auswertungsbericht sind öffentlich zugänglich. [Fassung vom 17. 5. 2006]
+
 2 Die Veröffentlichung der Vernehmlassungsunterlagen unmittelbar nach dem Beschluss des
 
 Regierungsrates über die Einleitung obliegt der Staatskanzlei. [Fassung vom 17. 5. 2006]
@@ -283,16 +281,25 @@ die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern,
 
 k
 
-der Verein bernischer Regierungsstatthalter,
+die Regionalkonferenzen, [Fassung vom 25. 2. 2009]
 
 l
 
-die im Grossen Rat vertretenen politischen Parteien,
+der Verein bernischer Regierungsstatthalter, [Die Buchstaben l bis o entsprechen den bisherigen
+Buchstaben k bis n]
 
-m die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen,
+m die im Grossen Rat vertretenen politischen Parteien, [Die Buchstaben l bis o entsprechen den
+bisherigen Buchstaben k bis n]
+
 n
 
-die Dachverbände bernischer Frauenorganisationen.
+die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen, [Die
+Buchstaben l bis o entsprechen den bisherigen Buchstaben k bis n]
+
+o
+
+die Dachverbände bernischer Frauenorganisationen. [Die Buchstaben l bis o entsprechen den
+bisherigen Buchstaben k bis n]
 
 2 Die Staatskanzlei veröffentlicht die Adressatenliste. [Fassung vom 17. 5. 2006]
 3 Die Direktionen und die Staatskanzlei können diese Liste mit den in ihren Fachgebieten zusätzlich
@@ -314,8 +321,8 @@ Art. 17a [Eingefügt am 17. 5. 2006]
 Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss Artikel 16 gehören, können
 ebenfalls eine schriftliche Stellungnahme einreichen.
 Art. 17b [Eingefügt am 17. 5. 2006]
-Behandlung der Stellungnahmen
 
+Behandlung der Stellungnahmen
 1 Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
 2 Die Einreichung einer Stellungnahme begründet keinen Anspruch auf Antwort oder zusätzliche
 
@@ -382,10 +389,11 @@ Form
 2 Für Erlasse kann das Mitberichtsverfahren in Papierform oder in elektronischer Form durchgeführt
 
 werden.
-
 Art. 24
 Frist
-1 Die Frist zur Stellungnahme beträgt mindestens drei Wochen.
+1 Die Frist zur Stellungnahme beträgt mindestens drei Wochen. Sie ist während der sitzungsfreien Zeit
+
+des Regierungsrates angemessen zu verlängern. [Fassung vom 25. 2. 2009]
 2 Kürzere Fristen sind möglich
 
 a
@@ -436,8 +444,8 @@ Anhang zur Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren [A
 17. 5. 2006]
 
 Anhang
-26.6.1996 V
 
+26.6.1996 V
 BAG 96–49, in Kraft am 1. 8. 1996
 Änderungen
 17.5.2006 V
@@ -446,3 +454,5 @@ BAG 06–63, in Kraft am 1. 8. 2006
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
 22.10.2008 V
 Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
+25.2.2009 V
+BAG 09–29, in Kraft am 1. 5. 2009
