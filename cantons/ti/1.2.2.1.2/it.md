@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "1.2.2.1.2"
 title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell’8 giugno 1998 concernente i cittadini extra CE/AELS"
 lang: "it"
-version: "2008-11-28"
-source: "https://www.lexfind.ch/tolv/112376/it"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/112380/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20833"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Il Dipartimento delle istituzioni, Sezione dei permessi e dell’immigrazione, �
 incaricato dell’esecuzione della legislazione federale e cantonale in materia di persone
 straniere cittadini extra CE-AELS.
 Ufficio degli stranieri (art. 2)
-1La Sezione dei permessi e dell’immigrazione, Uﬃcio degli stranieri, è competente
-Art. 2
-per:
+1La Sezione dei permessi e dell’immigrazione, Uﬃcio degli stranieri, è
+Art. 2[4]
+competente per:
 a) il rilascio, il rinnovo, la modiﬁca, il riﬁuto o la revoca dei permessi e delle autorizzazioni e
 delle assicurazioni (nulla osta) per persone straniere;
 b) le autorizzazioni ed i prolunghi di visti;
@@ -39,23 +39,25 @@ c) richiedere le cauzioni fino a 20’000 franchi;
 d) collaborare con l’Uﬃcio federale per il corretto funzionamento del Registro centrale degli
 stranieri (RCS) ed emanare le relative disposizioni di applicazione.
 e)
-esercitare le competenze attribuite all’autorità preposta al mercato del lavoro e dalla
-Legislazione federale e cantonale in materia di persone straniere provenienti da Stati
-terzi.[4]
-2Per gli accertamenti del caso, l’Uﬃcio degli stranieri si avvale in particolare della
-collaborazione degli Uffici regionali, della Polizia cantonale e dei Comuni.
-Ufficio giuridico (art. 2)
-Art. 3
-La Sezione dei permessi e dell’immigrazione, Ufficio giuridico, è competente per:
-a)
 la gestione delle condizioni di soggiorno delle persone interessate dalla Legge federale
 sull’asilo;
-b) le contravvenzioni;
-c) le decisioni di ammonimento, rimpatrio e espulsione;
-d) le comunicazioni di allontanamento immediato.
+f)
+le contravvenzioni;
+g) le decisioni di ammonimento, rimpatrio e espulsione;
+h) le comunicazioni di allontanamento immediato.
+2Per gli accertamenti del caso, l’Uﬃcio degli stranieri si avvale in particolare della
+collaborazione degli Uffici regionali, della Polizia cantonale e dei Comuni.
+Art. 3
+
+...[5]
+
+Polizia cantonale
+Art. 3a[6]
+La polizia cantonale è competente per svolgere le perquisizioni personali e degli
+alloggi ai sensi della legislazione federale in materia di persone straniere.
 Art. 4
 
-…[5]
+…[7]
 
 Comuni (art. 5)
 1I Comuni eﬀettuano le notiﬁche di loro competenza all’Uﬃcio regionale degli
@@ -73,7 +75,7 @@ Organi consultivi
 
 Art. 7-8
 
-…[6]
+…[8]
 
 Commissione per l’integrazione (art. 4)
 1È istituita una Commissione consultiva per l’integrazione incaricata di valutare la
@@ -84,21 +86,21 @@ l’integrazione.
 2Il Consiglio di Stato può demandare i compiti di cui al capoverso 1 ad un Ente o ad un Ufficio.
 TITOLO III
 Informazioni
-Richieste dell’Ufficio degli stranieri e
-dell’Ufficio giuridico (art. 5)
-1Alﬁne di determinare il soggiorno e le sue condizioni, l’Uﬃcio degli stranieri e
+Richieste dell’Ufficio
+degli stranieri[9]
+1Al ﬁne di determinare il soggiorno e le sue condizioni, l’Uﬃcio degli stranieri può
 Art. 10
-l’Ufficio giuridico possono sentire la Polizia cantonale, altri uffici amministrativi e i Municipi.
+sentire la Polizia cantonale, altri uffici amministrativi e i Municipi.[10]
 2In particolare gli Uﬃci possono, nell’ambito di procedure, richiedere agli organi di polizia
 controlli o supplementi di inchiesta.
 Accompagnamento forzato (art. 5)
-Art. 11
+Art. 11[11]
 Se la persona straniera omette senza suﬃciente giustiﬁcazione di collaborare
-nell’ambito di procedure che la riguardano, l’Uﬃcio degli stranieri e l’Uﬃcio giuridico possono
-ordinarne l’accompagnamento per mezzo della polizia.
-Richieste della Sezione dei permessi e
-dell’immigrazione[7]
-Art. 12[8]
+nell’ambito di procedure che la riguardano, l’Uﬃcio degli stranieri può ordinarne
+l’accompagnamento per mezzo della polizia.
+Richieste della Sezione dei permessi
+e dell’immigrazione[12]
+Art. 12[13]
 La Sezione dei permessi e dell’immigrazione, Uﬃcio stranieri, può chiedere il
 parere degli uﬃci regionali di collocamento o di altri uﬃci, delle organizzazioni professionali e
 delle commissioni paritetiche di categoria sulle condizioni economiche, salariali e di lavoro, o
@@ -136,13 +138,12 @@ attesa della decisione di un ricorso, ogni cittadino titolare di un’autorizzaz
 (ACD) della validità massima di 3 mesi.
 Istanze di massima
 
-Art. 18[9]
-Istanze di massima (senza indicazione del nome della persona straniera e/o del
+Art. 18[14] Istanze di massima (senza indicazione del nome della persona straniera e/o del
 datore di lavoro) intese ad ottenere nuovi permessi per esercitare un’attività lucrativa sono
 presentate alla Sezione dei permessi e dell’immigrazione, Uﬃcio stranieri, per esame e
 decisione.
 Istanze preventive
-Art. 19[10]
+Art. 19[15]
 Istanze preventive di cambio Cantone di persone straniere, durante la validità
 del permesso, sono presentate alla Sezione dei permessi e dell’immigrazione, Ufficio stranieri.
 Domande nominative
@@ -152,7 +153,7 @@ esercitare un’attività lucrativa sono presentate su moduli uﬃciali al compe
 regionale degli stranieri.
 2Per i permessi computabili sui contingenti cantonali la decisione della Sezione dei permessi e
 dell’immigrazione, Uﬃcio stranieri, è subordinata all’approvazione dell’Uﬃcio federale degli
-stranieri.[11]
+stranieri.[16]
 Capitolo III
 Dimoranti
 Criteri e ripartizione dimoranti e
@@ -182,7 +183,7 @@ interruzione è preso in considerazione per il calcolo degli anni di lavoro.
 Capitolo V
 Norme comuni
 Norme per l’ottenimento dei permessi di lavoro
-Art. 24[12] Nell’esame delle domande di permessi, l’Ufficio degli stranieri verifica se:
+Art. 24[17] Nell’esame delle domande di permessi, l’Ufficio degli stranieri verifica se:
 a)
 l’impiego di persone straniere non lede gli interessi economici generali o quelli di singoli
 rami di attività, non pregiudica le possibilità occupazionali di manodopera indigena e non
@@ -203,7 +204,7 @@ Il cambiamento di professione presso il medesimo datore di lavoro soggiace al
 rilascio del permesso.
 Obblighi fiscali e contributivi
 1L’Uﬃcio degli stranieri può respingere le domande di nuovi permessi,
-Art. 26[13]
+Art. 26[18]
 
 cambiamenti di posto e di professione, di proroga presentate da datori di lavoro che non
 rispettano gli obblighi ﬁscali e contributivi (AVS/AI/IPG, assicurazione infortuni, previdenza
@@ -219,7 +220,7 @@ trasferimento in un altro Comune o Cantone, la partenza per l’estero, ogni e q
 dello stato civile o composizione familiare (segnatamente matrimonio, unione domestica
 registrata, nascita, adozione, divorzio, scioglimento dell’unione domestica registrata,
 ricongiungimento familiare), devono essere notiﬁcati entro 30 giorni all’Uﬃcio degli stranieri
-competente.[14]
+competente.[19]
 2Le modiﬁche dello scopo e delle condizioni a seguito della cessazione di attività deve essere
 effettuata entro 8 giorni.
 3Le notifiche non esentano dall’obbligo di annuncio presso altre autorità.
@@ -257,7 +258,7 @@ Tasse
 Capitolo I
 Tasse della Sezione dei permessi e dell’immigrazione
 Permesso di domicilio
-Art. 32[15] Le tasse relative al permesso di domicilio sono stabilite come segue:
+Art. 32[20] Le tasse relative al permesso di domicilio sono stabilite come segue:
 a)
 
 b)
@@ -296,7 +297,7 @@ fr.
 ragazzi minori di 18 anni non coniugati
 
 Altri permessi
-Art. 33[16]
+Art. 33[21]
 a)
 
 b)
@@ -347,8 +348,8 @@ Per la proroga, la modifica e la sostituzione del permesso
 d’ammissione provvisoria
 ragazzi minori di 18 anni non coniugati
 
-Altre tasse[17]
-Art. 34[18]
+Altre tasse[22]
+Art. 34[23]
 a)
 
 d)
@@ -367,7 +368,7 @@ per una revoca o sospensione di espulsione
 c)
 
 Altre tasse
-Art. 35[19]
+Art. 35[24]
 a)
 b)
 c)
@@ -424,14 +425,14 @@ fr.
 fr. 20.-fr. 10.-fr. 26.--
 
 Computo
-Art. 36[20] 1Le tasse sono fissate per persona.
+Art. 36[25] 1Le tasse sono fissate per persona.
 2…
 3…
 4Per le prestazioni sollecitate in comune da più di dodici persone si preleva una tassa di
 gruppo unitaria. Essa ammonta al massimo a dodici tasse singole.
 
 Riduzioni
-Art. 37[21] 1…
+Art. 37[26] 1…
 2Per le persone straniere beneﬁciarie di un visto collettivo apposto su foglio separato e che
 viaggiano con un documento individuale, le tasse sono ridotte del 25%.
 3Per le persone straniere beneﬁcianti di un visto collettivo, un passaporto collettivo o un
@@ -520,15 +521,15 @@ Le tasse sono tra loro cumulabili.
 
 TITOLO VII
 Sanzioni
-Contravvenzioni dell’Ufficio giuridico (art. 12)
-Art. 45
-L’Uﬃcio giuridico, per quanto non diversamente disposto, emette, giusta l’art. 23
-cpv. 6 della Legge federale concernente la dimora e il domicilio degli stranieri (LDDS), le
-contravvenzioni relative alle infrazioni al presente regolamento e alle disposizioni in materia di
-persone straniere.
+Contravvenzioni dell’Ufficio
+degli stranieri[27]
+Art. 45[28]
+L’Uﬃcio degli stranieri, per quanto non diversamente disposto, emette, giusta
+l’art. 120 della Legge federale sugli stranieri (LStr), le contravvenzioni relative alle infrazioni al
+presente regolamento e alle disposizioni in materia di persone straniere.
 Art. 46
 
-…[22]
+…[29]
 
 Cauzione (art. 12 e 13)
 Art. 47
@@ -536,38 +537,46 @@ Al contravventore può essere chiesto un deposito cauzionale proporzionato alla
 gravità dei fatti oppure un’altra garanzia adeguata.
 Art. 48
 
-…[23]
+…[30]
 TITOLO VIII
 Disposizioni finali
 
 Entrata in vigore
 Art. 49
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.[24]
+esecutivi ed entra immediatamente in vigore.[31]
 Pubblicato nel BU 2002, 173.
 
 [1] Titolo modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
 [2] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
 [3] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[4] Lett. introdotta dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[5] Art. abrogati dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[6] Art. abrogati dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[7] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[8] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[9] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[10] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[11] Cpv. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[12] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[4] Art. modiﬁcato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194; precedente modiﬁca: BU
+2008, 674.
+[5] Art. abrogato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194.
+[6] Art. introdotto dal R 1.4.2009; in vigore dal 3.4.2009 - BU 2009, 170.
+[7] Art. abrogati dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[8] Art. abrogati dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[9] Nota marginale modificata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194.
+[10] Cpv. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194.
+[11] Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194.
+[12] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
 [13] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[14] Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 698.
-[15] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
-[16] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
-[17] Nota marginale modificata dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53.
-[18] Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
-2003, 78.
-[19] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
+[14] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[15] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[16] Cpv. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[17] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[18] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[19] Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 698.
 [20] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
 [21] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
-[22] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[23] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
-[24] Entrata in vigore: 5 luglio 2002 - BU 2002, 180.
+[22] Nota marginale modificata dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53.
+[23] Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
+2003, 78.
+[24] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
+[25] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
+[26] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 78.
+[27] Nota marginale modificata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194.
+[28] Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 194.
+[29] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[30] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 674.
+[31] Entrata in vigore: 5 luglio 2002 - BU 2002, 180.
