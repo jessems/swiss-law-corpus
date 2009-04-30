@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128250/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/128253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -131,9 +131,7 @@ Ouverture
 1 Le Conseil-exécutif décide de l'ouverture de la procédure de consultation sur proposition de la Direction
 
 compétente ou de la Chancellerie d'Etat.
-2 Il examine si les conditions d'ouverture de la procédure de consultation sont remplies, en principe sans
-
-se prononcer quant au fond.
+2 ... [Abrogé le 25. 2. 2009]
 3 Le projet des documents à soumettre à la consultation et le projet de communiqué de presse sont joints
 
 à la proposition adressée au Conseil-exécutif. [Introduit le 17. 5. 2006]
@@ -154,8 +152,8 @@ Art. 8
 Langue
 Les documents soumis à la consultation sont rédigés en allemand et en français et en principe adressés à
 tous les destinataires dans les deux langues.
-
 Art. 9
+
 Délai
 1 Le délai de consultation est en principe de trois mois. Il est notamment fonction de la nature et de
 
@@ -225,7 +223,6 @@ Principe de la publicité
 1 Les documents soumis à la consultation, les avis émis, les procès-verbaux des consultations menées
 
 par voie de conférence et les rapports d’évaluation sont accessibles au public. [Teneur du 17. 5. 2006]
-
 2 Il incombe à la Chancellerie d’Etat de publier les documents soumis à la consultation dès l’adoption de
 
 l’arrêté du Conseil-exécutif sur l’ouverture de la procédure de consultation. [Teneur du 17. 5. 2006]
@@ -280,16 +277,20 @@ les communes de plus de 10 000 habitants,
 
 k
 
-l'Association des préfets bernois,
+les conférences régionales, [Teneur du 25. 2. 2009]
 
 l
 
-les partis politiques représentés au Grand Conseil,
+l'Association des préfets bernois, [Anciennes lettres k à n]
 
-m les associations faîtières patronales et syndicales du canton de Berne et
+m les partis politiques représentés au Grand Conseil, [Anciennes lettres k à n]
 n
 
-les associations faîtières des organisations féminines bernoises.
+les associations faîtières patronales et syndicales du canton de Berne et [Anciennes lettres k à n]
+
+o
+
+les associations faîtières des organisations féminines bernoises. [Anciennes lettres k à n]
 
 2 La Chancellerie d’Etat publie la liste des destinataires. [Teneur du 17. 5. 2006]
 3 Chaque Direction et la Chancellerie d'Etat peuvent compléter cette liste avec les noms des autres
@@ -381,7 +382,9 @@ Forme
 Art. 24
 
 Délai
-1 Le délai de réponse est d'au moins trois semaines.
+1 Le délai de réponse est d’au moins trois semaines. Il est prolongé dans une mesure appropriée lorsqu’il
+
+court durant une période de vacances du Conseil-exécutif. [Teneur du 25. 2. 2009]
 2 Il est possible de fixer un délai plus court
 
 a
@@ -442,3 +445,5 @@ ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat
 CHA); en vigueur dès le 1. 8. 2008
 22.10.2008 O
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
+25.2.2009 O
+ROB 09–29; en vigueur dès le 1. 5. 2009
