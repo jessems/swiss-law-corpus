@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.12"
 title: "Verordnung über die Entschädigungen der Kaminfeger"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/70987/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/70988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14059"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Verordnung
 vom 5. September 1995 1
 Landammann und Regierung des Kantons St.Gallen
 erlassen
-in Ausführung von Art. 24 Abs. 2 des Gesetzes über den Feuerschutz vom
-18. Juni 19682
+in Ausführung von Art. 24bisdes Gesetzes über den Feuerschutz vom 18. Juni
+19682
 als Verordnung:
 
 I. Allgemeine Bestimmungen
@@ -448,7 +448,7 @@ Gewerbliche Feuerungsanlagen
 nach
 Aufwand
 
-Nicht der Raumheizung dienend, in gewerblichen,
+nicht der Raumheizung dienend, in gewerblichen,
 industriellen und dergleichen
 
 nach
@@ -488,23 +488,25 @@ Fr.
 
 je Minute
 
-ab 1. Mai 200714
+ab 1. Mai 200914
 
-1.18
+1.22
 
--.47
+-.48
 
 je Stunde
 
-ab 1. Mai 200715
+ab 1. Mai 200915
 
-71.-
+73.30.-
 
-28.-
+28.90
 
-1 nGS 30-99. Im Amtsblatt veröffentlicht am 25. September 1995, ABl
-1995, 2194; in Vollzug ab 1. Oktober 1995. Geändert durch Nachtrag vom
-18. November 1997, nGS 32-111; II. Nachtrag vom 12. März 2002, nGS 3732; III. Nachtrag vom 30. Januar 2007, nGS 42-53.
+1 nGS 30-99; nGS 37-50. Im Amtsblatt veröffentlicht am 25. September
+1995, ABl 1995, 2194; in Vollzug ab 1. Oktober 1995. Geändert durch
+Nachtrag vom 18. November 1997, nGS 32-111; II. Nachtrag vom 12. März
+2002, nGS 37-32; III. Nachtrag vom 30. Januar 2007, nGS 42-53; IV.
+Nachtrag vom 24. März 2009, nGS 44-73.
 2 sGS 871.1.
 3 Abs. 2 und 3 eingefügt durch Nachtrag.
 4 sGS 871.1.
@@ -518,5 +520,5 @@ ab 1. Mai 200715
 11 Fassung gemäss III. Nachtrag.
 12 Fassung gemäss III. Nachtrag.
 13 Fassung gemäss III. Nachtrag.
-14 Fassung gemäss III. Nachtrag.
-15 Fassung gemäss III. Nachtrag.
+14 Fassung gemäss IV. Nachtrag.
+15 Fassung gemäss IV. Nachtrag.
