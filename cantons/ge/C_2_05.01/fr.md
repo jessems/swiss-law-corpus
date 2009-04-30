@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/173008/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/173009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -171,14 +171,14 @@ cette tâche, l’office recourt aux cours interentreprises intercantonaux.
 2 Le département met notamment à la disposition des associations professionnelles concernées les informations nécessaires à l’organisation des cours interentreprises.
 3 En collaboration avec les associations professionnelles, l’office veille à ce que :
 a) l’offre des cours interentreprises soit suffisante;
-b) les cours, dont l’organisation relève de la compétence du département, soient progressivement transférés aux associations professionnelles, dans un délai de cinq ans à
-compter de l’entrée en vigueur du présent règlement.
+b) les cours, dont l’organisation relève de la compétence du département, soient progressivement transférés aux associations professionnelles, dans un délai de 5 ans à compter
+de l’entrée en vigueur du présent règlement.
 Art. 21 Contenu et durée des cours interentreprises
 1 Le contenu et la durée des cours interentreprises sont déterminés dans les ordonnances fédérales sur la formation professionnelle.
 2 Pour le calcul de sa contribution financière, au sens de l’article 53, alinéas 1 et 2, du présent règlement, le département ne tient compte du nombre d’heures de cours interentreprises
 que jusqu’à concurrence de la durée maximale d’heures prescrites dans les ordonnances fédérales sur la formation professionnelle.
-3 Le fonds en faveur de la formation professionnelle et continue se prononce sur la prise en charge financière de la durée supplémentaire sollicitée, en application de l’article 60, alinéa
-4, lettre a, de la loi, lorsqu’une association professionnelle organisatrice de cours interentreprises lui en fait la demande dûment motivée.
+3 La fondation (1) en faveur de la formation professionnelle et continue se prononce sur la prise en charge financière de la durée supplémentaire sollicitée, en application de l’article 60,
+alinéa 4, lettre a, de la loi, lorsqu’une association professionnelle organisatrice de cours interentreprises lui en fait la demande dûment motivée.
 
 Art. 22 Fréquentation des cours interentreprises et dispense
 1 La fréquentation des cours interentreprises est obligatoire. Le prestataire de formation libère la personne en formation pour lui permettre de suivre les cours interentreprises,
@@ -191,18 +191,19 @@ enseignement équivalent dans le centre de formation du prestataire de formation
 Art. 23 Contribution aux frais résultant des cours interentreprises
 1 La participation aux cours interentreprises est gratuite pour la personne en formation. Les frais résultant de l’organisation et de la fréquentation des cours interentreprises ne peuvent
 être mis à sa charge.
-2 Sous réserve de la participation financière du fonds en faveur de la formation professionnelle et continue, prévue à l’article 60, alinéa 4, lettre a, de la loi, l’association professionnelle
-organisatrice du cours interentreprises peut demander aux prestataires de formation de contribuer financièrement aux frais occasionnés par l’organisation et la fréquentation des cours
-interentreprises. Cette participation financière, dont le montant est fixé conformément aux prescriptions fédérales, ne peut être assurée par le département.
-3 Sur demande dûment justifiée, le fonds en faveur de la formation professionnelle et continue participe au remboursement :
+2 Sous réserve de la participation financière de la fondation (1) en faveur de la formation professionnelle et continue, prévue à l’article 60, alinéa 4, lettre a, de la loi, l’association
+professionnelle organisatrice du cours interentreprises peut demander aux prestataires de formation de contribuer financièrement aux frais occasionnés par l’organisation et la
+fréquentation des cours interentreprises. Cette participation financière, dont le montant est fixé conformément aux prescriptions fédérales, ne peut être assurée par le département.
+3 Sur demande dûment justifiée, la fondation (1) en faveur de la formation professionnelle et continue participe au remboursement :
 a) des frais de déplacement hors du canton par un moyen de transport public, sur la base du montant de l’abonnement le moins onéreux;
 b) des frais d’hébergement, pour autant que les cours interentreprises organisés hors du canton durent plusieurs jours et que la distance entre le domicile de la personne en
 formation et le lieu des cours rende indispensable un hébergement hors domicile.
 Art. 24 Contribution aux frais résultant des cours interentreprises intercantonaux
-1 L’office et le fonds en faveur de la formation professionnelle et continue couvrent la totalité des coûts des cours interentreprises intercantonaux suivis par des personnes en formation
-dans le canton de Genève. La prise en charge se fonde sur le décompte qu’adresse l’association professionnelle organisatrice des cours au canton dans lequel se déroulent les cours.
-2 Par l’intermédiaire d’une association professionnelle, les prestataires de formation peuvent demander une participation financière au fonds en faveur de la formation professionnelle et
-continue pour couvrir les taxes de cours qui leur sont facturées en sus par les associations professionnelles organisatrices de cours interentreprises intercantonaux.
+1 L’office et la fondation(1) en faveur de la formation professionnelle et continue couvrent la totalité des coûts des cours interentreprises intercantonaux suivis par des personnes en
+formation dans le canton de Genève. La prise en charge se fonde sur le décompte qu’adresse l’association professionnelle organisatrice des cours au canton dans lequel se déroulent
+les cours.
+2 Par l’intermédiaire d’une association professionnelle, les prestataires de formation peuvent demander une participation financière à la fondation (1) en faveur de la formation
+professionnelle et continue pour couvrir les taxes de cours qui leur sont facturées en sus par les associations professionnelles organisatrices de cours interentreprises intercantonaux.
 
 Titre VI Examens et procédures de qualification équivalentes
 Art. 25 Examens partiels
@@ -265,8 +266,8 @@ d) la collaboration avec l'ensemble des partenaires impliqués dans le processus
 2 Les entreprises formatrices ainsi que l'office utilisent la carte qualité reconnue au niveau fédéral.
 3 Dans le cadre de la surveillance, l'office peut apporter un soutien aux formateurs et aux formatrices à la pratique professionnelle ainsi qu'aux personnes en formation afin d'améliorer
 les conditions de formation et de prévenir les échecs.
-Art. 33 Surveillance de la formation professionnelle en entreprise
 
+Art. 33 Surveillance de la formation professionnelle en entreprise
 1 La surveillance de la formation professionnelle en entreprise permet de vérifier :
 a) le respect des dispositions légales fédérales et cantonales en matière de formation professionnelle;
 b) la qualité de la formation professionnelle telle que définie à l'article 32 du présent règlement.
@@ -352,8 +353,8 @@ a) le règlement général de la formation qui contient :
 1° le libellé de l'action de formation,
 2° les objectifs de l'action de formation,
 3° l'indication du public cible auquel est destinée l'action de formation,
-4° le plan de formation comprenant le contenu détaillé (matière) et la grille horaire,
 
+4° le plan de formation comprenant le contenu détaillé (matière) et la grille horaire,
 5° la dotation horaire en périodes de 45 minutes,
 6° les conditions d'admission (niveau de formation requis) et le niveau de formation à atteindre,
 7° s'il s'agit d'une formation modulaire, l'articulation des modules entre eux;
@@ -405,7 +406,7 @@ Art. 51 Recours
 la loi.
 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
 
-Titre IX Financement et fonds en faveur de la formation professionnelle et continue
+Titre IX Financement et fondation(1) en faveur de la formation professionnelle et continue
 Chapitre I Financement
 Art. 52 Modalités de financement
 1 Le département décide de l’octroi des indemnités et des aides financières (ci-après : contributions financières).
@@ -429,13 +430,12 @@ Art. 54 Procédure d'octroi
 2 L’office tient à disposition la liste des documents qui doivent être remis avec la requête.
 3 Pour le surplus, la procédure d’octroi est régie par les dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
-Chapitre II Fonds en faveur de la formation professionnelle et continue
+Chapitre II Fondation(1) en faveur de la formation professionnelle et continue
 Section 1 Assujettissement et modalités de la perception
-Art. 55 Détermination de l'effectif des salariés
-1 Avant le 31 août, les caisses d'allocations familiales communiquent l'effectif des salariés déterminant le montant de la cotisation à l'administration du fonds en faveur de la formation
-professionnelle et continue (ci-après : le fonds) au moyen d'une formule ad hoc.
-2 Les employeurs et employeuses dispensés du versement de la cotisation sont déterminés par l'article 12 du règlement d'exécution de la loi sur les allocations familiales, du 10
-octobre 2001.
+Art. 55(1) Détermination de l'effectif des salariés
+1 Avant le 31 août, les caisses d'allocations familiales communiquent l'effectif des salariés déterminant le montant de la cotisation à l'administration de la fondation en faveur de la
+formation professionnelle et continue (ci-après : la fondation) au moyen d'une formule ad hoc.
+2 Les employeurs et employeuses tenus au versement de la cotisation sont déterminés par l'article 23 de la loi sur les allocations familiales, du 1 er mars 1996.
 
 Art. 56 Détermination de la masse salariale générale
 1 Le montant de la masse salariale générale, au sens de l'article 61, alinéas 2 et 3, de la loi, est communiqué par l'office cantonal de la statistique (enquête annuelle).
@@ -448,28 +448,29 @@ b) le service cantonal d'allocations familiales auprès :
 - des employeurs ou employeuses qui lui sont affiliés,
 - des employeurs ou employeuses affiliés à la caisse d'allocations familiales des administrations et institutions cantonales, instituée par l'article 18, alinéa 2, de la loi sur les
 allocations familiales, du 1er mars 1996.
-Art. 58 Modalités de perception et transfert à la direction du fonds
+Art. 58 Modalités de perception et transfert à la direction
+de la fondation (1)
 1 Les organes chargés de la perception prélèvent la cotisation avant le 31 décembre de l'année pour laquelle elle est due.
-2 Ils transfèrent les montants prélevés dans leur intégralité à l'administration du fonds, en principe dans le mois qui suit.
+2 Ils transfèrent les montants prélevés dans leur intégralité à l'administration de la fondation (1), en principe dans le mois qui suit.
 Art. 59 Contrôle des organes chargés de la perception
 Les institutions habilitées à contrôler les comptes des caisses d'allocations familiales procèdent également, chaque année, au contrôle des comptes des organes chargés de la
 perception au sens de l'article 57 du présent règlement.
 Art. 60 Collaboration et organes chargés de la perception
-La direction du fonds et les organes chargés de la perception collaborent à l'application du présent titre; à cet effet, ils peuvent constituer un organe de liaison.
+La direction de la fondation (1) et les organes chargés de la perception collaborent à l'application du présent titre; à cet effet, ils peuvent constituer un organe de liaison.
 
-Section 2 Direction du fonds
-Art. 61 Conseil du fonds
-Le fonds est dirigé par un organe tripartite, formé de représentants de l'Etat, des associations professionnelles d'employeurs et d’employeuses ainsi que de travailleurs et de
-travailleuses. Il est dénommé conseil du fonds en faveur de la formation professionnelle et continue (ci-après : conseil).
+Section 2 Direction de la fondation (1)
+Art. 61 Conseil de la fondation (1)
+La fondation(1) est dirigée par un organe tripartite, formé de représentants de l'Etat, des associations professionnelles d'employeurs et d’employeuses ainsi que de travailleurs et de
+travailleuses. Il est dénommé conseil de la fondation(1) en faveur de la formation professionnelle et continue (ci-après : conseil).
 Art. 62 Attributions du conseil
-1 Le conseil est responsable de la gestion générale du fonds.
+1 Le conseil est responsable de la gestion générale de la fondation (1).
 2 Il a notamment pour attributions :
 a) de statuer, conformément à l'article 60 de la loi, sur les demandes de participations financières formulées par les associations professionnelles, l'Etat, les collectivités
 publiques qui en dépendent et les établissements de droit public ainsi que par les entreprises privées au sens de l'article 60, alinéa 2, lettre d, de la loi;
-b) d'établir le budget général du fonds;
+b) d'établir le budget général de la fondation (1);
 c) de proposer au Conseil d'Etat le montant global de la cotisation à percevoir auprès des assujettis ainsi que la subvention, calculée conformément à l'article 61 de la loi;
 d) de proposer au Conseil d'Etat des priorités si les demandes de participation financière conduisent à un dépassement du plafond de 5‰;
-e) de superviser la comptabilité générale du fonds;
+e) de superviser la comptabilité générale de la fondation (1);
 f) de s'assurer, avec les services compétents de l'administration de l'affectation correcte des sommes allouées;
 g) de remettre, à la fin de chaque exercice, son rapport de gestion au Conseil d'Etat et au conseil interprofessionnel pour la formation.
 Art. 63 Composition du conseil
@@ -491,8 +492,9 @@ Art. 65 Commission et experts
 2 Le conseil peut faire appel à des experts.
 Art. 66 Indemnités
 Les personnes participant aux séances du conseil et des commissions convoquées par le secrétariat reçoivent une indemnité dont le montant est fixé par le Conseil d’Etat.
-Art. 67 Organe de contrôle de la comptabilité du fonds
-La comptabilité du fonds est soumise au contrôle financier cantonal.
+Art. 67(1) Organe de contrôle de la comptabilité de la fondation
+Sous réserve de la compétence de l’inspection cantonale des finances, le contrôle de la comptabilité de la fondation est soumis à une société fiduciaire agréée par la Chambre des
+experts comptables, conformément à l’article 12 des statuts de la fondation.
 
 Section 3 Présentation des requêtes et versement des contributions
 Art. 68 Requêtes des entreprises privées
@@ -518,29 +520,29 @@ c) la nature des actions prévues, telles qu'elles sont notamment définies à l
 d) le contenu des programmes, la durée, l'époque et la périodicité des interventions ou des cours;
 e) les effectifs et les caractéristiques des bénéficiaires;
 f) le budget détaillé (frais d'enseignement, administratifs, subventions fédérales et cantonales éventuelles).
+
 Art. 70 Présentation des requêtes
 1 Les dispositions du présent titre sont complétées :
 a) en ce qui concerne les cours interentreprises, par les articles 20 à 24 relatifs au subventionnement et à l'organisation de ces cours;
 b) en ce qui concerne les demandes de prise en charge des frais découlant des mesures d'aide à la formation continue à des fins professionnelles ou à la préparation d'examens
 professionnels supérieurs ne faisant pas l'objet d'une subvention, par les articles 18 à 20 du règlement d’application de la loi sur la formation continue des adultes, du
-
-13 décembre 2007.
+13 décembre 2000.
 2 Le conseil fixe les directives propres à faciliter dans les autres cas la présentation des requêtes et leur analyse.
 Art. 71 Relation avec d'autres services de l'Etat
 Le conseil peut s’adresser à d’autres services de l’Etat en vue d’obtenir les renseignements et documents utiles à l’instruction d’un dossier.
 Art. 72 Versement de la contribution
-1 La contribution du fonds, calculée sur la base de forfaits, est versée au requérant conformément à l'article 75, lettre c, du présent règlement, durant la période de l’action de formation
-concernée.
+1 La contribution de la fondation (1), calculée sur la base de forfaits, est versée au requérant conformément à l'article 75, lettre c, du présent règlement, durant la période de l’action de
+formation concernée.
 2 Après la clôture des comptes de l’action de formation, les montants excédentaires sont, dans la règle, déduits de la prochaine contribution ou, si cela n’est pas possible, remboursés.
 Art. 73 Retrait de la contribution
-1 La contribution du fonds est annulée et remboursée si :
+1 La contribution de la fondation (1)est annulée et remboursée si :
 a) son bénéficiaire en modifie la destination;
 b) son bénéficiaire l'a obtenue en fournissant de fausses indications ou en omettant volontairement de signaler certains faits.
 2 La poursuite pénale est réservée.
 
-Section 4 Administration du fonds
+Section 4 Administration de la fondation (1)
 Art. 74 Organe administratif
-1 L’administration du fonds est assurée par un administrateur ou une administratrice, secondé par le personnel nécessaire.
+1 L’administration de la fondation (1) est assurée par un administrateur ou une administratrice, secondé par le personnel nécessaire.
 2 L’administrateur ou l’administratrice est subordonné fonctionnellement au conseil. Il ou elle dépend administrativement de l’office.
 Art. 75 Attributions
 L'administrateur ou l’administratrice a pour attributions :
@@ -551,14 +553,15 @@ d) d'obtenir des caisses d'allocations familiales l'effectif des salariés ou sa
 e) de soumettre au conseil le budget annuel ainsi que la cotisation et la subvention à proposer au Conseil d'Etat;
 f) de comptabiliser les cotisations prélevées par les organes chargés de la perception et de leur rembourser les frais facturés conformément à l'article 67, alinéa 2, de la loi, après
 les avoir soumis pour approbation au conseil;
-g) de tenir la comptabilité générale du fonds;
-h) d'élaborer, chaque année, le rapport de gestion du fonds.
-Art. 76 Couverture des frais résultant de l'administration du fonds
-Les frais administratifs résultant de l’administration du fonds sont inclus dans la subvention de l’Etat prévue à l’article 61, alinéa 3, de la loi.
+g) de tenir la comptabilité générale de la fondation (1);
+h) d'élaborer, chaque année, le rapport de gestion de la fondation (1).
+Art. 76 Couverture des frais résultant de l'administration
+de la fondation (1)
+Les frais administratifs résultant de l’administration de la fondation (1) sont inclus dans la subvention de l’Etat prévue à l’article 61, alinéa 3, de la loi.
 Art. 77 Relation avec les requérants
 L’administrateur ou l’administratrice assure la liaison avec les requérants. Il ou elle les conseille en vue de la préparation de leur requête.
 Art. 78 Subvention
-Les frais administratifs résultant de l’administration du fonds sont inclus dans la subvention de l’Etat prévue à l’article 61, alinéa 3, de la loi.
+Les frais administratifs résultant de l’administration de la fondation (1) sont inclus dans la subvention de l’Etat prévue à l’article 61, alinéa 3, de la loi.
 
 Titre X Autorités consultatives
 Chapitre I Conseil interprofessionnel pour la formation (CIF)
@@ -582,7 +585,7 @@ fixé par le Conseil d’Etat.
 
 Chapitre II Groupe pour le développement de la politique de formation continue à des fins professionnelles
 Art. 83 Institution
-1 Il est institué un groupe pour le développement de la politique de formation continue à des fins professionnelles (ci-après : le groupe).
+1 Il est institué un groupe pour le développement de la politique de formation continue à des fins professionnelles (ci-après : groupe).
 2 Le groupe est rattaché au conseil interprofessionnel pour la formation.
 Art. 84 Attributions
 De sa propre initiative ou sur mandat, le groupe a pour attributions :
@@ -601,6 +604,7 @@ a) de 2 personnes représentant le bureau du conseil interprofessionnel pour la 
 d’employeurs et d’employeuses ainsi que les associations professionnelles de travailleurs et travailleuses;
 b) d'une personne représentant la direction générale de l'office;
 c) d'une personne représentant l'office cantonal de l'emploi;
+
 d) de 2 personnes représentant les centres de formation des établissements publics;
 e) de 2 personnes représentant les centres de formation d'entreprises privées;
 f) de 2 personnes représentant les institutions publiques de formation continue;
@@ -608,7 +612,6 @@ g) de 2 personnes représentant les institutions réputées d'utilité publique;
 h) de 2 personnes représentant les institutions privées de formation continue.
 Art. 86 Séance et secrétariat
 1 Sur convocation de son président ou de sa présidente, le groupe se réunit au moins trois fois par année.
-
 2 Le groupe peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
 3 La présidence du groupe est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel pour la formation.
 4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe. Le groupe peut faire appel à des experts.
@@ -670,14 +673,18 @@ RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 C 2 05.01
 
 R d’application de la loi sur la formation professionnelle
 
-Modification : néant
+17.03.2008 01.04.2008
 
-Date d'adoption
-17.03.2008
-
-Entrée en vigueur
-01.04.2008
+Modifications :
+1. n.t. : 55, 67;
+22.04.2009 01.05.2009
+Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, titre IX, chap. II du titre IX, 58 (note), 58/2, 60, section 2 du chap. II du titre IX, 61 (note), 61, 62/1,
+62/2b, 62/2e, 72/1, 73/1, section 4 du chap. II du titre IX, 74/1, 75/g, 75/h, 76 (note), 76, 78
