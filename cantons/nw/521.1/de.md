@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.1"
 title: "Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/181064/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/181066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32121"
 format: "pdf"
 ---
@@ -3726,8 +3726,8 @@ Leistungen eines Gemeinwesens. 28
 Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu
 schützen. 28
 7 Der Regierungsrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb
-des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und
-Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten. 28
+des Informationssystems, über die Kategorien der zu erfassenden Daten und über die Zugriffs- und
+Bearbeitungsberechtigung. 34
 8 Können sich kantonale Amtsstellen über die Datenbekanntgabe nicht einigen, entscheidet der Regierungsrat
 
 endgültig. In allen andern Fällen entscheidet das Verwaltungsgericht. 28
@@ -5186,3 +5186,7 @@ Fassung gemäss Landratsbeschluss vom 28. Mai 2008, A 2008, 1033, 1845; in Kraft
 33
 
 SR 951.31
+
+34
+
+Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2545, A 2009, 355; in Kraft seit 1. Mai 2009
