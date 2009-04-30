@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "612.11"
 title: "Vollzugsverordnung zum Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/65284/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/65285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12632"
 format: "pdf"
 ---
@@ -759,16 +759,16 @@ den Abbruch, die Wiederholung oder die Neudurchführung des Vergabeverfahrens.
 
 a.
 
-bei einem Auftragswert bis zu Fr. 500'000.- die jeweilige Direktion;
+bei einem Auftragswert bis zu Fr. 500'000.– die jeweilige Direktion;
 
 b.
 
-bei einem Auftragswert über Fr. 500'000.- die Vergabekommission gemäss Abs. 2.
+bei einem Auftragswert über Fr. 500'000.– die Vergabekommission gemäss Abs. 2.
 
 2 Der Regierungsrat wählt eine Vergabekommission von mindestens drei Mitgliedern; sie steht unter dem Vorsitz eines
 Mitgliedes des Regierungsrates.
 3 Die jeweilige Direktion kann die Durchführung des Verfahrens und den Zuschlag bis zu einem Auftragswert von Fr.
-10'000.- an ein Amt delegieren.
+10'000.– an ein Amt delegieren.
 
 IX.
 
@@ -786,10 +786,9 @@ zum 31. März der Baudirektion mit.
 
 § 41
 
-Archivierung
+Aufbewahrung der Akten
 
-1 Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten während dreier Jahre nach dem
-rechtsgültigen Abschluss des Verfahrens aufbewahrt.
+1 Die Vergabeakten werden nach den Bestimmungen des Archivierungsgesetzes 7 aufbewahrt. 6
 2 Zu den Vergabeakten gehören:
 
 a.
@@ -830,8 +829,8 @@ Inkrafttreten
 
 1 Diese Verordnung tritt am 1. August 2004 in Kraft.
 2 Die Vollzugsverordnung zum Gesetz über das öffentliche Beschaffungswesen (Submissionsverordnung) 5 vom 19.
-Juni 2001 wird aufgehoben.
 
+Juni 2001 wird aufgehoben.
 Endnoten
 1
 
@@ -852,3 +851,11 @@ SR 943.02
 5
 
 A 2001, 899
+
+6
+
+Fassung gemäss Regierungsratsbeschluss vom 7. April 2009, A 2009, 563, in Kraft seit 1. Mai 2009
+
+7
+
+NG 323.1
