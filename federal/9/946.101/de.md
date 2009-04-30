@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20080501-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.101
 
 (SERV-V)
-vom 25. Oktober 2006 (Stand am 1. Mai 2008)
+vom 25. Oktober 2006 (Stand am 1. Mai 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5
@@ -80,35 +80,10 @@ Aussenhandel
 Maximaler Deckungssatz
 
 1 Der maximale Deckungssatz liegt bei 95 Prozent des versicherten Betrags.
-2 Für das Delkredererisiko gemäss Artikel 12 Absatz 1 Buchstabe d SERVG liegt der
-
-maximale Deckungssatz bei 85 Prozent. Er kann auf höchstens 95 Prozent erhöht
-werden bei:
-a.
-
-staatlichen Schuldnerinnen;
-
-b.
-
-Banksicherheiten;
-
-c.
-
-guter Bonität oder einer besonderen Kreditwürdigkeit einer privaten Schuldnerin, namentlich bei privaten Unternehmen, die öffentliche Aufgaben
-erfüllen (public utilities);
-
-d.
-
-an Exportgeschäfte gebundenen Finanzierungsgeschäften;
-
-e.
-
-international gemischten Exportgeschäften (Multisourcingprojekten) im Hinblick auf die Haltung anderer Exportkreditversicherer;
-
-f.
-
-Rückversicherungen.
-
+2 …4
+2bis Für Fabrikationskreditversicherungen nach Artikel 3 Absatz 1 des Bundesgesetzes vom 20. März 20095 über die befristete Ergänzung der Versicherungsleistungen
+der Schweizerischen Exportrisikoversicherung liegt der maximale Deckungssatz bei
+80 Prozent des versicherten Betrags.6
 3 Die Versicherungsnehmerin kann keine Deckungsprozente zukaufen.
 
 Art. 5
@@ -148,16 +123,27 @@ grundsätzliche Versicherungszusage beantragen.
 
 nicht wesentlich veränderter Sach- und Rechtslage die beantragte Versicherung
 abschliessen wird.
-2
-
-Schweizerische Exportrisikoversicherung - V
-
-946.101
-
 3 Die grundsätzliche Versicherungszusage wird befristet. Die SERV kann sie auf
 
 Antrag verlängern.
+
+4
+5
+6
+
+2
+
+Nicht anwendbar vom 1. Mai 2009 bis zum 31. Dez. 2011 (Ziff. II der Änd. vom
+22. April 2009 – AS 2009 1625).
+SR 946.11
+Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft vom 1. Mai 2009 bis zum
+31. Dez. 2011 (AS 2009 1625).
+
+Schweizerische Exportrisikoversicherung - V
+
 Art. 8
+
+946.101
 
 Informations- und Sorgfaltspflicht
 
@@ -207,19 +193,20 @@ Annahmeerklärung und die Zusendung des Versicherungsvertrages an die Versicheru
 oder Bedingungen versehen, so muss die Versicherungsnehmerin die Annahme
 innerhalb der von der SERV gesetzten Frist bestätigen. Nach ungenutztem Fristablauf
 ist die SERV nicht mehr an die Erklärung gebunden.
-
-3
-
-946.101
 Art. 11
-
-Aussenhandel
 
 Prüfung der Verträge
 
 1 Die SERV prüft die Verträge betreffend das versicherte Grundgeschäft nur in
 
 begründeten Ausnahmefällen ausserhalb eines Versicherungsfalles.
+
+3
+
+946.101
+
+Aussenhandel
+
 2 Die Versicherungsnehmerin trägt die Risiken für allfällige Mängel im Vertrag des
 
 Grundgeschäfts (Dokumentenrisiko) sowie des anwendbaren Rechts und des vereinbarten Gerichtsstands.
@@ -281,8 +268,7 @@ die Pflichten der Versicherungsnehmerin und die Folgen von Pflichtverletzungen.
 fest. Sie bilden einen integrierenden Vertragsbestandteil.
 4 Im
 
-Vertrag kann die Versicherungsnehmerin zu besonderen Überwachungsmassnahmen für das versicherte Geschäft und zur Meldung des Verlaufs der
-Geschäftsabwicklung verpflichtet werden.
+Vertrag kann die Versicherungsnehmerin zu besonderen Überwachungsmassnahmen für das versicherte Geschäft und zur Meldung des Verlaufs der Geschäftsabwicklung verpflichtet werden.
 Art. 14
 
 Änderungen der Verhältnisse
@@ -294,6 +280,7 @@ lagen, auf denen der Versicherungsvertrag beruht, unverzüglich melden.
 
 kel 10 Absätze 3 und 4 sinngemäss Anwendung. Die Einzelheiten werden in den
 allgemeinen Geschäftsbedingungen festgelegt.
+
 4
 
 Schweizerische Exportrisikoversicherung - V
@@ -393,7 +380,7 @@ lichen fachlichen Kompetenzen festlegt.
 rungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
 3 Amtszeitbeschränkung und Altersgrenze richten sich sinngemäss nach den Artikeln
 
-15 und 16 der Kommissionenverordnung vom 3. Juni 19964.
+15 und 16 der Kommissionenverordnung vom 3. Juni 19967.
 Art. 19
 
 Revisionsstelle
@@ -433,7 +420,7 @@ in der Vergangenheit beruhen, gebildet.
 pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit
 der SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
 Anhang der Jahresrechnung offen gelegt.
-4
+7
 
 6
 
@@ -483,8 +470,7 @@ Art. 25
 
 Änderungen von Abkommen
 
-Das EVD kann Änderungen von Umschuldungsabkommen gemäss Artikel 7
-Absatz 1 SERVG, die von beschränkter Tragweite sind, selbständig abschliessen.
+Das EVD kann Änderungen von Umschuldungsabkommen gemäss Artikel 7 Absatz 1 SERVG, die von beschränkter Tragweite sind, selbständig abschliessen.
 
 9. Abschnitt: Aufsicht
 Art. 26
@@ -527,42 +513,41 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-5
-6
-7
 8
-8
+9
 10
+11
+12
+13
 
 8
 
 1.
 
-Verordnung vom 15. Juni 19985 über die Exportrisikogarantie;
+Verordnung vom 15. Juni 19988 über die Exportrisikogarantie;
 
 2.
 
-Verordnung des EVD vom 18. November 20026 über den Mindestanteil der
+Verordnung des EVD vom 18. November 20029 über den Mindestanteil der
 schweizerischen Wertschöpfung für Exportrisikogarantien;
 
 3.
 
-Verordnung des EVD vom 1. Dezember 19987 über die Bezeichnung von
+Verordnung des EVD vom 1. Dezember 199810 über die Bezeichnung von
 Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
 
 4.
 
-Verordnung des EVD vom 19. August 2002 8 über die Zuteilung von
-Importländern zu den Länderkategorien für Exportrisikogarantien;
+Verordnung des EVD vom 19. August 200211 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
 
 5.
 
-Verordnung des EVD vom 8. März 19999 über die Erhebung von Gebühren
+Verordnung des EVD vom 8. März 199912 über die Erhebung von Gebühren
 für Exportrisikogarantien durch Organisationen der Wirtschaft;
 
 6.
 
-Verordnung des EVD vom 8. März 199910 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
+Verordnung des EVD vom 8. März 199913 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
 
 [AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
 [AS 2002 4347]
@@ -580,15 +565,15 @@ Art. 30
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Organisationsverordnung vom 14. Juni 199911 für das Eidgenössische
+1. Organisationsverordnung vom 14. Juni 199914 für das Eidgenössische
 Volkswirtschaftsdepartement:
-Art. 15b12
-...
-2. Kaderlohnverordnung vom 19. Dezember 200313:
+Art. 15b15
+…
+2. Kaderlohnverordnung vom 19. Dezember 200316:
 Ingress
 …
 Art. 1 Bst. e
-...
+…
 Art. 31
 
 Übergangsbestimmungen
@@ -604,7 +589,7 @@ haltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttrete
 des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im
 Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert
 haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September
-195814 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
+195817 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
 Abschluss des Vertrags nach neuem Recht beantragt.
 Art. 32
 
@@ -621,10 +606,11 @@ Art. 33
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-11
-12
-13
+
 14
+15
+16
+17
 
 SR 172.216.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 AS 2006 4703

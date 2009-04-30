@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20080501-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’Assurance suisse contre les risques à l’exportation
 (OASRE)
-du 25 octobre 2006 (Etat le 1er mai 2008)
+du 25 octobre 2006 (Etat le 1er mai 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 17, al. 2, 29, al. 5, et 31, al. 5, de la loi fédérale du
@@ -83,37 +83,11 @@ Art. 4
 Taux de couverture maximal
 
 1 Le taux de couverture maximal s’élève à 95 % du montant assuré.
-2 Le taux de couverture maximal du risque de ducroire au sens de l’art. 12, al. 1,
-
-let. d, LASRE est de 85 %. Il peut être porté à 95 % au plus pour:
-a.
-
-les débiteurs publics;
-
-b.
-
-les sûretés bancaires;
-
-c.
-
-les débiteurs privés jouissant d’une bonité satisfaisante ou d’une solvabilité
-particulière, notamment des entreprises privées qui accomplissent des tâches
-publiques (public utilities);
-
-d.
-
-les opérations de financement liées à des opérations d’exportation;
-
-e.
-
-les opérations d’exportation internationales mixtes (projets multisourcing) en
-fonction de la position adoptée par d’autres agences d’assurance-crédit à
-l’exportation;
-
-f.
-
-les contrats de réassurance.
-
+2 ...4
+2bis Pour les assurances du crédit de fabrication visées à l’art. 3, al. 1, de la loi
+fédérale du 20 mars 2009 sur l’extension provisoire des prestations de l’Assurance
+suisse contre les risques à l’exportation5, le taux de couverture maximal s’élève à
+80 pour cent du montant assuré.6
 3 Le preneur d’assurance ne peut pas racheter de pourcentage de couverture.
 
 Art. 5
@@ -144,22 +118,33 @@ détermine quelle sélection des risques est possible parmi les offres
 d’assurance.
 Art. 7
 
-1 Avant
-
 Accord de principe à la conclusion de l’assurance
+
+1 Avant
 
 de conclure une opération d’exportation, le requérant peut demander à
 l’ASRE qu’elle donne son accord de principe à la conclusion de l’assurance.
 
+2 En donnant son accord de principe, l’ASRE garantit qu’elle conclura l’assurance
+
+demandée si la situation de fait et de droit ne change pas de manière notable.
+
+4
+5
+6
+
 2
+
+Cet alinéa n'est pas applicable du 1er mai 2009 au 31 déc. 2011 (ch. II de la mod.
+du 22 avril 2009 - RO 2009 1625).
+RS 946.11
+Introduit par le ch. I de l'O du 22 avril 2009, en vigueur du 1er mai 2009 au 31 déc. 2011
+(RO 2009 1625).
 
 Assurance suisse contre les risques à l'exportation
 
 946.101
 
-2 En donnant son accord de principe, l’ASRE garantit qu’elle conclura l’assurance
-
-demandée si la situation de fait et de droit ne change pas de manière notable.
 3 L’accord de principe est à durée déterminée. L’ASRE peut, sur demande, le pro-
 
 longer.
@@ -416,7 +401,7 @@ conseil d’administration.
 compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
 3 La durée de la fonction des membres et leur âge limite sont régis par les art. 15 et
 
-16 de l’ordonnance du 3 juin 1996 sur les commissions4.
+16 de l’ordonnance du 3 juin 1996 sur les commissions7.
 Art. 19
 
 Organe de révision
@@ -453,7 +438,7 @@ la Confédération fixent des exigences minimales.
 2 Les principes d’établissement des comptes, leurs modifications et leurs conséquences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
 référence pour les évaluations sont publiés dans l’annexe des comptes annuels.
 
-4
+7
 
 6
 
@@ -572,33 +557,33 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-5
-6
-7
 8
+9
+10
+11
 
 8
 
 1.
 
 l’ordonnance du 15 juin 1998 sur la garantie contre les risques à
-l’exportation5;
+l’exportation8;
 
 2.
 
 l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur
-ajoutée suisse dans le cadre des garanties contre les risques à l’exportation6;
+ajoutée suisse dans le cadre des garanties contre les risques à l’exportation9;
 
 3.
 
 l’ordonnance du DFE du 1er décembre 1998 sur les monnaies susceptibles de
-donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère7;
+donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère10;
 
 4.
 
 l’ordonnance du DFE du 19 août 2002 concernant le classement de pays
 importateurs dans les catégories de pays établies en relation avec la garantie
-contre les risques à l’exportation8;
+contre les risques à l’exportation11;
 
 [RO 1998 1624, 2000 187 art. 21 ch.10]
 [RO 2002 4347]
@@ -612,12 +597,12 @@ Assurance suisse contre les risques à l'exportation
 5.
 
 l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à
-l’exportation9;
+l’exportation12;
 
 6.
 
 l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime
-minimale pour les garanties contre les risques à l’exportation10.
+minimale pour les garanties contre les risques à l’exportation13.
 
 Art. 30
 
@@ -625,10 +610,10 @@ Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit:
 1. Ordonnance du 14 juin 1999 sur l’organisation du Département fédéral de
-l’économie11:
-Art. 15b12
+l’économie14:
+Art. 15b15
 ...
-2. Ordonnance du 19 décembre 2003 sur les salaires des cadres13:
+2. Ordonnance du 19 décembre 2003 sur les salaires des cadres16:
 Préambule
 …
 Art. 1, let. e
@@ -648,15 +633,15 @@ et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’AS
 sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de
 garantie donnée, dans la mesure où la situation n’a pas changé de manière notable.
 Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la
-garantie contre les risques à l’exportation14 si le preneur d’assurance ne demande
+garantie contre les risques à l’exportation17 si le preneur d’assurance ne demande
 pas que le contrat soit conclu selon le nouveau droit.
 
-9
-10
-11
 12
 13
 14
+15
+16
+17
 
 [RO 1999 1542]
 [RO 1999 1543]
