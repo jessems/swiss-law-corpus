@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/170032/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/170033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -162,16 +162,16 @@ l’économie du canton.
 2 Le montant extraordinaire est affecté au financement d’actions de formation continue qu’entreprennent :
 a) les entreprises privées, domiciliées sur le territoire du canton, pour leur personnel qui y est occupé;
 b) les associations professionnelles agissant individuellement ou paritairement.
-3 Le montant total du budget extraordinaire alloué au fonds en faveur de la formation et du perfectionnement professionnels (ci-après : le fonds) est engagé, durant l’année civile en
-cours, pour couvrir des actions de formation continue. Dans la règle, les montants non engagés au terme de cette période, doivent être restitués à l’Etat.(1)
+3 Le montant total du budget extraordinaire alloué à la fondation en faveur de la formation professionnelle et continue (ci-après : la fondation) est engagé, durant l’année civile en cours,
+pour couvrir des actions de formation continue. Dans la règle, les montants non engagés au terme de cette période, doivent être restitués à l’Etat.(6)
 Art. 20(3) Procédure
-1 Le fonds reçoit les demandes de participations financières.
+1 La fondation (6) reçoit les demandes de participations financières.
 2 La participation financière est attribuée :
-a) sur la base d’un programme initié par le fonds;
+a) sur la base d’un programme initié par la fondation (6);
 b) à la demande d’une entreprise privée, d’une association professionnelle ou d’associations professionnelles agissant paritairement. Elles sont tenues de mettre en place un
 système par unités capitalisables au sens de l’article 10, alinéa 2, du présent règlement.
-3 Les personnels des entreprises concernées par les actions de formation continue financée par le fonds au sens de l'article 19, alinéa 2, du présent règlement, doivent pouvoir suivre
-les cours, pour moitié, durant le temps de travail, sans retenue de salaire, ni compensation des heures manquées. L'accord des entreprises privées est requis lorsque l'action de
+3 Les personnels des entreprises concernées par les actions de formation continue financée par la fondation (6) au sens de l'article 19, alinéa 2, du présent règlement, doivent pouvoir
+suivre les cours, pour moitié, durant le temps de travail, sans retenue de salaire, ni compensation des heures manquées. L'accord des entreprises privées est requis lorsque l'action de
 formation continue est initiée par une association professionnelle ou des associations professionnelles agissant paritairement.(3)
 4 Pour décider de l’octroi de la participation financière, il est tenu compte des critères suivants :
 a) la conséquence de l’action de formation continue en termes de maintien d’emplois ou d’emplois à créer;
@@ -286,15 +286,18 @@ Entrée en vigueur
 02.04.2005
 01.04.2008
 
+22.04.2009
+
+01.05.2009
+
 Modifications :
 1. n.t. : 14/3
 2. n.t. : 5/3
-3. n. : (d. : chap. IV du titre II
-(d. : 11-28
-16-33) 11-15;
+3. n. : (d. : chap. IV du titre II >> chap. V du titre II) chap. IV du titre II;
+(d. : 11-28 >> 16-33) 11-15;
 n.t. : 20/3, 23, 27/2, 28/1
 4. n.t. : 1/1, 5/2b
 5. n.t. : intitulé du règlement, 20/6;
 a. : 14, 15
-
-chap. V du titre II) chap. IV du titre II;
+6. n.t. : 19/3;
+Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
