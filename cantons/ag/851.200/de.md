@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/30/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/31/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -653,6 +653,21 @@ besessen haben, die Teilnahme an Beschäftigungsprogrammen ermöglichen.
 2
 Die Kosten der Teilnahme an einem Beschäftigungsprogramm sind nicht
 rückerstattungspflichtig.
+§ 41a 1)
+1
+Kanton und Gemeinden treffen Massnahmen gegen häusliche Gewalt. Massnahmen
+gegen häusliche
+Diese umfassen
+Gewalt
+a) den Betrieb einer Anlaufstelle gegen häusliche Gewalt,
+b) die Beratung für gewaltbetroffene sowie gewaltausübende Personen,
+c) die Betreuung und Nachbetreuung gewaltbetroffener Personen,
+d) die Unterstützung weiterer Präventionsmassnahmen.
+2
+Der Regierungsrat überträgt die in Absatz 1 genannten Aufgaben geeigneten kantonalen, kommunalen oder privaten Fachstellen und schliesst
+mit diesen Leistungsverträge ab.
+3
+Die gewaltausübenden Personen übernehmen nach Massgabe ihrer wirtschaftlichen Leistungsfähigkeit die Kosten ihrer Beratungs- und Unterstützungsmassnahmen vollständig oder teilweise.
 
 Vierter Teil
 
@@ -670,9 +685,27 @@ d) Weiterbildung der in der Sozialhilfe tätigen Personen sowie der Mitglieder d
 e) Führung von Statistiken in Zusammenarbeit mit den Gemeinden.
 2
 Der Kanton kann Aufgaben an Dritte übertragen.
+1) Eingefügt durch Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche
+
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+
+13
+
+851.200
+
+Gemeinde
+
+Sozialbehörde
+
+Schweigepflicht
+
+Amtshilfe und
+Datenschutz
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
 § 43
 1
-Gemeinde
 Die Gemeinde führt einen Sozialdienst.
 2
 Mehrere Gemeinden führen nach Möglichkeit zusammen einen regionalen Sozialdienst.
@@ -682,27 +715,16 @@ Die Gemeinde führt eine Sozialstatistik nach den Vorgaben des Kantons.
 Sie kann ihre Aufgaben nach diesem Gesetz an Dritte übertragen. Sie
 stellt dabei den Datenschutz sicher.
 § 44
-1
-Der Gemeinderat oder eine von ihm eingesetzte Sozialkommission ist Sozialbehörde
+Der Gemeinderat oder eine von ihm eingesetzte Sozialkommission ist
 die Sozialbehörde der Gemeinde. Vorbehalten bleiben die Bestimmungen
 des Gemeindegesetzes über die Zusammenarbeit der Gemeinden.
 2
 Die Sozialbehörde trifft die nach diesem Gesetz erforderlichen Verfügungen und Entscheide, soweit die Zuständigkeit nicht ausdrücklich einer
 anderen Behörde zugewiesen ist.
-13
-
-851.200
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
+3
 Sie fördert und koordiniert die private soziale Tätigkeit in der Gemeinde
 und die Zusammenarbeit von öffentlichen und privaten Sozialinstitutionen.
-3
-
-Schweigepflicht
-
-Amtshilfe und
-Datenschutz
+1
 
 § 45
 1
@@ -712,17 +734,30 @@ Das Amtsgeheimnis bleibt auch nach Beendigung der Tätigkeit
 bestehen.
 § 46
 1
-Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4, die mit
-dem Vollzug dieses Gesetzes betraut sind, werden zur gegenseitigen
-Amtshilfe verpflichtet, soweit die Auskünfte nicht gemäss § 2 Abs. 1
-erhältlich gemacht werden können.
+Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4 sowie
+Fachstellen gemäss § 41a Abs. 2 werden zur gegenseitigen Amtshilfe
+verpflichtet, soweit die Auskünfte nicht gemäss § 2 Abs. 1 erhältlich
+gemacht werden können. 1)
 2
 Andere Behörden sind verpflichtet, die zur Aufgabenerfüllung notwendigen Auskünfte an Behörden und Dritte im Sinne der §§ 42 Abs. 2 und
-43 Abs. 4, die mit dem Vollzug dieses Gesetzes betraut sind, zu erteilen.
+43 Abs. 4 sowie an Fachstellen gemäss § 41a Abs. 2 zu erteilen. 2)
 3
 Daten von Personen, die Leistungen nach diesem Gesetz geltend
 machen, beziehen oder erhalten haben, können von zuständigen Stellen
 weitergegeben werden. Die Weitergabe ist nur zulässig, wenn die
+1) Fassung gemäss Ziff. 1. des Gesetzes über die
+
+Massnahmen gegen häusliche
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+2) Fassung gemäss Ziff. 1. des Gesetzes über die Massnahmen gegen häusliche
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+
+14
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
+
 Aufgabe der weitergebenden Stelle oder der empfangenden Stelle es
 erfordert oder dies im Einzelfall im Interesse der betroffenen Person liegt
 und deren Zustimmung vorliegt oder vorausgesetzt werden kann.
@@ -735,26 +770,18 @@ Kanton zu Statistikzwecken erfolgt in anonymisierter Form.
 Fünfter Teil
 
 Kostentragung und Kostenteilung
-Kanton und
-Gemeinde;
-Grundsätze
-
-14
-
 § 47
 1
+Kanton und
 Die Gemeinde ist zahlungspflichtig für die Kosten
+Gemeinde;
 a) der materiellen Hilfe,
+Grundsätze
 b) der Massnahmen zur wirtschaftlichen Verselbstständigung gemäss
 § 24,
 c) der Elternschaftsbeihilfe,
 d) der Bevorschussung von Unterhaltsbeiträgen und
 e) der Beschäftigungsprogramme.
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
-851.200
-
 2
 Die Kosten der materiellen Hilfe gemäss § 51 Abs. 1 lit. b–d werden der
 Gemeinde vom Kanton voll vergütet.
@@ -766,31 +793,73 @@ b) den pro Einwohnerin und Einwohner der Gemeinde entstandenen
 Nettoaufwändungen im Vergleich zum Kantonsmittel.
 4
 Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.
+§ 47a 1)
+1
+Die Kosten der Anlaufstelle gegen häusliche Gewalt gemäss § 41a Massnahmen
+gegen häusliche
+Abs. 1 lit. a werden vom Kanton getragen.
+Gewalt
+2
+Der Kanton erhebt von den Gemeinden Beiträge von 72 % an die Kosten
+für die Massnahmen gegen häusliche Gewalt gemäss § 41a Abs. 1 lit. b–d,
+soweit nicht andere Erlasse besondere Finanzierungen vorsehen.
+
+1) Eingefügt durch Ziff. 1. des Gesetzes über die
+
+Massnahmen gegen häusliche
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 99).
+
+15
+
+851.200
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+Der Regierungsrat legt den Anteil der einzelnen Gemeinden jährlich
+nach Massgabe der jeweiligen Einwohnerzahl fest. § 47 Abs. 4 ist sinngemäss anwendbar.
+
+3
+
+Begriffe
+
+Beitragshöhe
 
 § 48
-1
-Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leis- Begriffe
-tungen gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft
+Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft
 (Unterstützungseinheit) innerhalb eines Kalenderjahres.
 2
 Als Nettoaufwändungen im Sinne von § 47 Abs. 3 lit. b gelten die innerhalb eines Kalenderjahres ausgerichteten Leistungen gemäss § 47 Abs. 1
 abzüglich der im gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen, Rückzahlungen oder Kostenersatz.
+1
+
 § 49
 1
-Der kantonale Beitrag gemäss § 47 Abs. 3 lit. a beträgt zwischen 5 % Beitragshöhe
+Der kantonale Beitrag gemäss § 47 Abs. 3 lit. a beträgt zwischen 5 %
 und 30 %, jener gemäss § 47 Abs. 3 lit. b zwischen 5 % und 35 % der
 Nettoaufwendungen. 1)
 2
 Der Regierungsrat legt jährlich die Beitragsstufen so fest, dass die
 Gemeinden 72 % und der Kanton 28 % der Kosten tragen. 2)
 § 50
-Die Gemeinde macht den Beitrag mit Gesuch bei der zuständigen kanto- Verfahren
-nalen Behörde geltend.
+Die Gemeinde macht den Beitrag mit Gesuch bei der zuständigen kantonalen Behörde geltend.
 2
 Sie ist verpflichtet, die zur Prüfung des Gesuches erforderlichen Auskünfte zu erteilen und Akteneinsicht zu gewähren.
 3
 Die zuständige kantonale Behörde entscheidet über die Höhe des Beitrages.
+4
+Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des
+Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
+
+Verfahren
+
 1
+
+Kanton
+
+§ 51
+1
+Der Kanton trägt nach Abzug allfälliger Einnahmen die Kosten für
+a) die Infrastruktur und den Betrieb des Kantonalen Sozialdienstes,
 
 1) Fassung gemäss § 1 Ziff. 1 des Gesetzes II zur Aufgabenteilung zwischen
 
@@ -800,27 +869,15 @@ Kanton und Gemeinden (GAT II) vom 20. Mai 2003, in Kraft seit 1. Januar
 Kanton und Gemeinden (GAT II) vom 20. Mai 2003, in Kraft seit 1. Januar
 2004 (AGS 2003 S. 290).
 
-15
-
-851.200
+16
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
-Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des
-Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
-4
+851.200
 
-Kanton
+b)
 
-Gemeinde
-
-Kostenersatz
-
-§ 51
-1
-Der Kanton trägt nach Abzug allfälliger Einnahmen die Kosten für
-a) die Infrastruktur und den Betrieb des Kantonalen Sozialdienstes,
-b) die materielle Hilfe im Rahmen des ZUG sowie internationaler
+die materielle Hilfe im Rahmen des ZUG sowie internationaler
 Abkommen,
 c) die materielle Hilfe an Personen ohne Unterstützungswohnsitz,
 d) die im Rahmen von § 17 Abs. 2 ausgerichtete materielle Hilfe an Personen gemäss § 16 Abs. 1, soweit sie nicht vom Bund getragen wird,
@@ -833,6 +890,7 @@ die Gemeinde angemessen beteiligt.
 3
 ... 1)
 § 52
+Gemeinde
 Die Gemeinde trägt die Kosten für
 a) die Infrastruktur und den Betrieb des kommunalen oder regionalen
 Sozialdienstes,
@@ -841,7 +899,7 @@ c) die Inkassohilfe,
 d) die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39
 und 40 vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2.
 § 53
-Die Wohnsitzgemeinde ersetzt der Aufenthaltsgemeinde die Kosten der
+Die Wohnsitzgemeinde ersetzt der Aufenthaltsgemeinde die Kosten der Kostenersatz
 Notfallhilfe.
 2
 Bei Abschiebung richtet sich die Kostenersatzpflicht der abschiebenden
@@ -855,28 +913,32 @@ zuständige kantonale Behörde.
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 392).
 
-16
-
-Sozialhilfe- und Präventionsgesetz (SPG)
+17
 
 851.200
+
+Sozialhilfe- und Präventionsgesetz (SPG)
 
 Sechster Teil
 
 Weitere Bestimmungen
-§ 54
-1
-Kanton und Gemeinden können durch die Gewährung von Beiträgen Beiträge an
-der
-oder durch den Abschluss von Leistungsverträgen private Institutionen, Institutionen
+Beiträge an
+Institutionen der
 Sozialhilfe und
-die im Rahmen dieses Gesetzes tätig sind, fördern und unterstützen.
 der sozialen
 Prävention
+
+Schulgelder
+
+§ 54
+1
+Kanton und Gemeinden können durch die Gewährung von Beiträgen
+oder durch den Abschluss von Leistungsverträgen private Institutionen,
+die im Rahmen dieses Gesetzes tätig sind, fördern und unterstützen.
 2
 Vorbehalten bleiben besondere Subventionsbestimmungen.
 § 55
-Für die Ausbildung von Personen, die im Rahmen dieses Gesetzes tätig Schulgelder
+Für die Ausbildung von Personen, die im Rahmen dieses Gesetzes tätig
 sind, kann der Kanton Schulgelder ganz oder teilweise übernehmen.
 § 56 1)
 § 57 2)
@@ -884,9 +946,11 @@ sind, kann der Kanton Schulgelder ganz oder teilweise übernehmen.
 Siebter Teil
 
 Rechtsschutz
+Rechtsmittel
+
 § 58
 1
-Verfügungen und Entscheide der Sozialbehörden können mit Rechtsmittel
+Verfügungen und Entscheide der Sozialbehörden können mit
 Beschwerde beim Bezirksamt angefochten werden.
 2
 Die Entscheide des Bezirksamtes können an das Verwaltungsgericht
@@ -910,29 +974,28 @@ Januar 2009 (AGS 2008 S. 373).
 (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
 Januar 2009 (AGS 2008 S. 373).
 
-17
-
-851.200
+18
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
+851.200
+
+4
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz,
 VRPG)
 vom
 4. Dezember 2007 1). 2)
-4
 
 Achter Teil
 
 Strafbestimmungen
-Unrechtmässiges
-Erwirken von
-Leistungen
-
 § 59
 1
-Mit Busse wird bestraft, wer durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer
+Mit Busse wird bestraft, wer durch unwahre oder unvollständige Anga- Unrechtmässiges
+von
+ben, durch Verschweigen von veränderten Verhältnissen oder in anderer Erwirken
+Leistungen
 Weise für sich oder andere Leistungen nach diesem Gesetz unrechtmässig
 erwirkt. Gehilfenschaft und Versuch sind strafbar. 3)
 2
@@ -943,11 +1006,9 @@ Besondere Strafbestimmungen bleiben vorbehalten.
 Neunter Teil
 
 Übergangs- und Schlussbestimmungen
-Übergangsrecht
-
 § 60
 1
-Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über
+Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über Übergangsrecht
 die Armenfürsorge vom 12. März 1936 4) dauernd durch ihn unterstützten
 Personen mit Aargauer Bürgerrecht.
 2
@@ -969,11 +1030,11 @@ in Kraft seit 1. Januar 2009 (AGS 2008 S. 419).
 4) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
 S. 26)
 
-18
-
-Sozialhilfe- und Präventionsgesetz (SPG)
+19
 
 851.200
+
+Sozialhilfe- und Präventionsgesetz (SPG)
 
 mung der daraus resultierenden Geldbeträge verbleiben bezüglich jener
 Leistungen, deren Kosten der Kanton getragen hat, bis zum Ablauf von
@@ -997,13 +1058,14 @@ Stationären Einrichtungen mit sozialer Zweckbestimmung, die bereits
 vor Inkrafttreten dieses Gesetzes in Betrieb waren, kann bei Vorliegen
 wichtiger Gründe die Bewilligung unter erleichterten Bedingungen erteilt
 werden.
-§ 61
-1
+
 Aufhebung
-Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 und Änderung
-2)
-a) das Sozialhilfegesetz vom 2. März 1982 mit Ausnahme der §§ 42 bisherigen Rechts
+bisherigen Rechts
+
+§ 61
+Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
+a) das Sozialhilfegesetz vom 2. März 1982 2) mit Ausnahme der §§ 42
 und 44;
 b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche
 Vorsorge
@@ -1015,8 +1077,11 @@ c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 4).
 2
 Das Gesundheitsgesetz (GesG) vom 10. November 1987 5) wird wie folgt
 geändert:
+1
+
 Text im betreffenden Erlass eingefügt.
 Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1) wird wie folgt geändert:
+
 3
 
 1) Heute: Departement Gesundheit und Soziales
@@ -1025,36 +1090,32 @@ Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRP
 4) AGS Bd. 2 S. 128; Bd. 10 S. 310 (SAR 853.100)
 5) AGS Bd. 12 S. 533; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393 (SAR 301.100)
 
-19
-
-851.200
+20
 
 Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
 
 Text im betreffenden Erlass eingefügt.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
 vom 27. März 1911 2) wird wie folgt geändert:
-
 4
 
 Text im betreffenden Erlass eingefügt.
-
-Änderung von
-bundesrechtliche
-n Bestimmungen
-
-Vollzug
-
-Publikation und
-Inkrafttreten
-
 § 62
-Der Grosse Rat ist ermächtigt, durch Dekret Bestimmungen dieses Gesetzes zu ändern oder zu ergänzen, soweit dies zur Ausführung von Bundesrecht erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit
+Der Grosse Rat ist ermächtigt, durch Dekret Bestimmungen dieses Geset- Änderung von
+zes zu ändern oder zu ergänzen, soweit dies zur Ausführung von Bundes- bundesrechtliche
+n Bestimmungen
+recht erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit
 besteht.
 § 63
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+Vollzug
+
 § 64
-Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des
+Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessamm- Publikation und
+lung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttreten
 Inkrafttretens.
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
@@ -1069,4 +1130,4 @@ S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
 116, 367 (SAR 210.100)
 3) RRB vom 6. März 2002 (AGS 2002 S. 275)
 
-20
+21
