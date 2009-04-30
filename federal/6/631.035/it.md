@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordinanza del 4 aprile 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20080701-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle dogane
 
 631.035
 
-del 4 aprile 2007 (Stato 1° luglio 2008)
+del 4 aprile 2007 (Stato 1° maggio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 89 capoversi 2 e 3 della legge del 18 marzo 20051 sulle dogane (LD),
@@ -157,8 +157,9 @@ fr. 13.50
 fr. 11.–
 fr. 13.50
 
-Aggiornato dal n. III 1 dell’O del 30 gen. 2008, in vigore dal 1° mag. 2008 (RU 2008
-583) e dal n. I dell'O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2627).
+Aggiornato dal n. III 1 dell’O del 30 gen. 2008 (RU 2008 583), dal n. I dell’O del
+21 mag. 2008 (RU 2008 2627) e dal n. III dell'O dell’8 apr. 2009, in vigore
+dal 1° mag. 2009 (RU 2009 1569).
 
 3
 
@@ -535,6 +536,7 @@ Ordinamento generale
 Cifra
 
 7
+
 7.1
 7.11
 
@@ -550,9 +552,10 @@ Cifra
 
 Tassa
 
-Merci fruenti di un’agevolazione doganale secondo
-il loro impiego e di un’agevolazione fiscale in materia
-di imposizione degli oli minerali
+Merci fruenti di un’agevolazione doganale secondo il
+loro impiego e di un’agevolazione fiscale in materia di
+imposizione degli oli minerali e della tassazione sulla
+base di un vincolo d’impegno
 Un emolumento è riscosso per:
 il controllo all’atto delle imposizioni effettuate in base
 a un impegno circa l’uso
