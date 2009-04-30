@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.22"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/126818/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/126820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22668"
 format: "pdf"
 ---
@@ -43,10 +43,10 @@ Tierärzte sowie die Schätzungsexpertinnen und -experten. Es setzt bei
 Bedarf Personen und Organe für Spezialaufgaben ein.8
 3 Die Gemeinden wählen die Wasenmeisterin oder den Wasenmeister unter Meldung an das Veterinäramt.
 § 4. Das Veterinäramt vollzieht unter Mitwirkung der weiteren Veterinäramt
-tierseuchenpolizeilichen Organe die Tierseuchengesetzgebung. Es
-kann den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen und -inspektoren Weisungen erteilen.
+tierseuchenpolizeilichen Organe die Tierseuchengesetzgebung. Es kann
+den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen und -inspektoren Weisungen erteilen.
 
-1. 7. 08 - 61
+1. 7. 09 - 65
 
 1
 
@@ -114,9 +114,11 @@ von wenigen Tieren, sofern die Tiere einer Art aus dem gleichen Betrieb stammen.
 § 11.9
 
 II. Sömmerungsvorschriften5
-§ 11 a. 1 Alle Klauentiere, die zum Zweck der Sömmerung auf GesundheitsHirten- und Sömmerungsbetriebe (Alpen) getrieben werden, müssen zustand
+§ 11 a. 1 Alle Klauentiere, die zum Zweck der Sömmerung auf GesundheitsHirten- und Sömmerungsbetriebe (Alpen) getrieben werden, müssen zustand und
+Impfungen
 gesund und frei von ansteckenden Krankheiten sein.8
-2 Schafe sind insbesondere daraufhin zu prüfen, ob sie hinken oder
+2 Wiederkäuer müssen vor dem Auftrieb gegen Blauzungenkrankheit geimpft werden, sofern das Bundesrecht in diesem Jahr eine Impfung vorschreibt.10
+3 Schafe sind insbesondere daraufhin zu prüfen, ob sie hinken oder
 klinische Anzeichen von infektiöser Augenentzündung aufweisen.
 Herden mit hinkenden Schafen sind in den Herkunftsbestand zurückzuweisen, bevor sie sich mit anderen Herden mischen können.
 § 11 b. 1 Die auf der Alp verantwortliche Tierhalterin oder der Krankheitsauf der Alp verantwortliche Tierhalter (Alptierhalterin bzw. Alptier- verdacht
@@ -132,11 +134,8 @@ Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen i
 gebiet gebracht, dürfen sie nicht mit Schlacht- oder Handelsvieh aus
 anderen Betrieben zusammen befördert werden. Der Transport darf
 nur in gereinigten und desinfizierten Tiertransportfahrzeugen erfolgen.
-§ 11 e.5 1 Die beim Auftrieb der Tiere erhaltenen Begleitdoku- Begleitmente gemäss Art. 12 TSV3 können auch für die Rückführung verwen- dokumente
-det werden, sofern die Alptierhalterin oder der Alptierhalter auf dem und Tierlisten
-Dokument bestätigt, dass
 
-1. 7. 08 - 61
+1. 7. 09 - 65
 
 3
 
@@ -144,10 +143,16 @@ Dokument bestätigt, dass
 
 Kantonale Tierseuchenverordnung
 
+Begleitdokumente
+und Tierlisten
+
+§ 11 e.5 1 Die beim Auftrieb der Tiere erhaltenen Begleitdokumente gemäss Art. 12 TSV3 können auch für die Rückführung verwendet werden, sofern die Alptierhalterin oder der Alptierhalter auf dem
+Dokument bestätigt, dass
 a. die Tiere wieder in den Herkunftsbetrieb zurückgehen,
 b. die Aussagen gemäss Ziff. 4 und 5 des Begleitdokuments unverändert zutreffen.
 2 Die beim Auftrieb erhaltenen Tierlisten werden von der Alptierhalterin oder dem Alptierhalter nachgeführt, unterzeichnet und mit
 den Tieren an den Herkunftsbetrieb zurückgegeben.
+
 Tierverkehrsdatenbank
 
 § 11 f. 1 Tierbewegungen zum und vom Hirten- und Sömmerungsbetrieb müssen an die Tierverkehrsdatenbank nach Art. 14 TSV3
@@ -183,16 +188,14 @@ der Gemeinden
 Wasenmeisterin oder einen Wasenmeister zur Betreuung zu. Sie können einen Sammeldienst für tierische Abfälle einrichten.
 2 Sie sorgen für den Bau, Erhalt und Betrieb von regionalen Sammelstellen sowie für den ordnungsgemässen Transport der gesammelten tierischen Abfälle in die regionalen Sammelstellen.
 
-Kostentragung
-
-§ 15. 1 Die nicht nach § 10 Abs. 1 des Kantonalen Tierseuchengesetzes2 dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massgabe der anfallenden Mengen verrechnet.
-
 4
 
 Kantonale Tierseuchenverordnung
 
 916.22
 
+§ 15. 1 Die nicht nach § 10 Abs. 1 des Kantonalen Tierseuchen- Kostentragung
+gesetzes2 dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massgabe der anfallenden Mengen verrechnet.
 2 Die Gemeinden verrechnen die ihnen gemäss Absatz 1 anfallenden Kosten und diejenigen zur Erhaltung und zum Betrieb der lokalen
 und regionalen Infrastruktur den Inhaberinnen und Inhabern von
 tierischen Abfällen. Sie können auf die vollständige Überwälzung der
@@ -222,17 +225,18 @@ Kanton eine Umtriebsentschädigung von Fr. 300 pro Tier.
 ordnete Untersuchungen sowie für Verdachtsabklärungen im Rahmen der Kosten für
 von bekämpfungspflichtigen Tierseuchen. Es bestimmt im Einzelfall Laboruntersuchungen
 oder für einzelne Seuchen generell, ob auch die Kosten für die Untersuchung von zu überwachenden Tierseuchen übernommen werden.
-2 Das Veterinäramt bestimmt die Laboratorien, in welche die Proben
-zur Untersuchung auf Tierseuchenerreger einzusenden sind, soweit es
-die Kosten der Untersuchungen trägt.
 
-1. 7. 08 - 61
+1. 7. 09 - 65
 
 5
 
 916.22
 
 Kantonale Tierseuchenverordnung
+
+2 Das Veterinäramt bestimmt die Laboratorien, in welche die Proben
+zur Untersuchung auf Tierseuchenerreger einzusenden sind, soweit es
+die Kosten der Untersuchungen trägt.
 
 Weitere
 Kostentragung
@@ -278,9 +282,9 @@ Fr. –.40
 7. Für Bienen, pro Volk
 Fr. 1.—
 2 In Jahren, in denen gegen die Blauzungenkrankheit geimpft wird,
-erhöhen sich die Beiträge gemäss Abs. 1 Ziff. 1, 2, 3 und 5 um Fr. 5.10
+erhöhen sich die Beiträge gemäss Abs. 1 Ziff. 1, 2 und 3 um Fr. 3 und
+diejenigen gemäss Ziff. 5 um Fr. 1.10.11
 3 Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
-
 6
 
 Kantonale Tierseuchenverordnung
@@ -317,11 +321,12 @@ LS 916.21.
 seit 1. August 2007.
 2
 
-1. 7. 08 - 61
+1. 7. 09 - 65
 
 7
 
 916.22
+
 6
 
 Kantonale Tierseuchenverordnung
@@ -334,7 +339,9 @@ seit 1. April 2008.
 seit 1. April 2008.
 9 Aufgehoben durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In
 Kraft seit 1. April 2008.
-10 Eingefügt durch RRB vom 28. Mai 2008 (OS 63, 246; ABl 2008, 846). In Kraft
-seit 1. Juli 2008.
+10 Eingefügt durch RRB vom 31. März 2009 (OS 64, 126; ABl 2009, 547). In Kraft
+seit 1. Mai 2009.
+11 Fassung gemäss RRB vom 31. März 2009 (OS 64, 126; ABl 2009, 547). In Kraft
+seit 1. Mai 2009.
 
 8
