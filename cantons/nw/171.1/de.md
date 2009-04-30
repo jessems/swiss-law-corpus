@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/67419/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/67420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
 format: "pdf"
 ---
@@ -383,11 +383,10 @@ Der Regierungsrat hat die nötigen Weisungen über die Bereinigung der Stimmregi
 Stimmrechtsausweise zu erlassen.
 Art. 31
 
-Gemeindearchiv
+Gemeindearchiv 30
 
-1 Die Gemeinden sind verpflichtet, für ihre Urkunden, Protokolle und Akten ein Archiv anzulegen und zu betreuen.
-2 Der Landrat kann Vorschriften über die Einrichtung und Ordnung der Gemeindearchive sowie über die kantonale
-Aufsicht erlassen.
+1 Die Gemeinden sind verpflichtet, für ihre Akten ein Archiv anzulegen und zu betreuen.
+2 Die Aktenführung und die Aktenarchivierung richten sich nach dem Archivierungsgesetz 31 .
 
 B.
 
@@ -416,7 +415,6 @@ a) Aufsicht
 
 Die Gemeindeversammlung übt die Aufsicht über sämtliche Zweige der Gemeindeverwaltung sowie über die öffentlichen
 Anstalten aus.
-
 Art. 34
 
 b) Gesetzgebung
@@ -510,7 +508,6 @@ Art. 36
 3. Einberufung
 
 1 Ordentliche Gemeindeversammlungen sind durch den administrativen Rat im Frühjahr bis Ende Juni und im Herbst
-
 bis Mitte Dezember einzuberufen. 17
 2 Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es ein Zehntel der Aktivbürger unter Nennung
 der zu behandelnden Gegenstände schriftlich verlangt; im letzten Falle hat die Gemeindeversammlung binnen drei
@@ -522,7 +519,6 @@ Art. 37
 4. Geschäftsordnung
 
 1 Die Geschäftsordnung wird durch den administrativen Rat aufgestellt.
-
 2 Die Geschäftsordnung ist mindestens 20 Tage vor der Gemeindeversammlung im Amtsblatt zu veröffentlichen; nach
 
 erfolgter Veröffentlichung dürfen keine neuen Geschäfte auf die Geschäftsordnung gesetzt werden. 22
@@ -677,10 +673,9 @@ Art. 54
 2. Verfahren
 
 1 Liegt kein Antrag auf Verwerfung vor, wird nur über Annahme abgestimmt.
-
 2 Sind mehrere sich ausschliessende Gegen- oder Abänderungsanträge gestellt worden, werden sie einander
-gegenübergestellt, wobei jeweils jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt; der obsiegende Gegenoder Abänderungsantrag ist gegen den Hauptantrag in die Abstimmung zu bringen.
 
+gegenübergestellt, wobei jeweils jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt; der obsiegende Gegenoder Abänderungsantrag ist gegen den Hauptantrag in die Abstimmung zu bringen.
 Art. 55
 
 3. Ermittlung des Mehrs
@@ -713,11 +708,10 @@ Wahlen
 1. Voraussetzungen
 
 1 Bei Wahlen von Behörden finden die Bestimmungen des Behördengesetzes über die Wahlvoraussetzungen
-
 Anwendung 5 .
 2 Bei Wahlen von Beamten finden die Bestimmungen des Beamtengesetzes 6 über die Wahlfähigkeit, die
-Wahlerfordernisse und die öffentliche Ausschreibung sinngemäss Anwendung.
 
+Wahlerfordernisse und die öffentliche Ausschreibung sinngemäss Anwendung.
 Art. 59
 
 2. Wahlvorschläge
@@ -763,6 +757,7 @@ Art. 63
 2. Antragsarten
 
 1 Anträge können als allgemeine Anregung oder als ausgearbeitete Vorlage eingereicht werden.
+
 2 Wird eine allgemeine Anregung zum Beschluss erhoben, ist der Gemeindeversammlung binnen Jahresfrist die
 ausgearbeitete Vorlage zu unterbreiten.
 
@@ -932,7 +927,6 @@ Art. 80
 3. Unabänderlichkeit und Aufrechterhaltung der Anträge
 
 1 Anträge dürfen nach ihrer Veröffentlichung weder durch Zusatz noch Weglassung geändert werden.
-
 2 Anträge, die vom Antragsteller nach ihrer Veröffentlichung zurückgezogen werden, können von jedem Aktivbürger
 binnen zehn Tagen nach erfolgter Bekanntgabe des Rückzuges aufrechterhalten werden.
 
@@ -1027,8 +1021,8 @@ Urnenabstimmungen;
 
 der Vollzug der Gesetze, Verordnungen und Reglemente sowie der Beschlüsse und Entscheidungen der
 kantonalen Behörden sowie der Stimmberechtigten der Gemeinde, soweit diese Befugnis nicht besonderen
-Organen vorbehalten ist;
 
+Organen vorbehalten ist;
 3.
 
 die Wahl der Beamten und Angestellten, soweit sie nicht durch die Gesetzgebung einer andern Instanz übertragen
@@ -1133,6 +1127,7 @@ Art. 93
 Protokoll
 
 1 Über die Verhandlungen des administrativen Rates ist Protokoll zu führen, das nicht öffentlich ist.
+
 2 Das Protokoll ist vom administrativen Rat zu genehmigen und vom Protokollführer zu unterzeichnen.
 
 Art. 94
@@ -1166,7 +1161,7 @@ Art. 97
 
 4. Rechtsgültigkeit
 
-1 Referendumserlasse oder -beschlüsse werden am Tage der Annahme durch die Stimmberechtigten oder am Tage
+1 Referendumserlasse oder –beschlüsse werden am Tage der Annahme durch die Stimmberechtigten oder am Tage
 nach dem unbenützten Ablauf der Referendumsfrist rechtsgültig.
 2 Der administrative Rat stellt fest, ob ein Referendumserlass oder -beschluss rechtsgültig geworden ist; er
 veröffentlicht seine Feststellung.
@@ -1310,9 +1305,9 @@ Voranschlag und den übrigen von ihr geprüften Geschäften Stellung.
 Verwaltungsstelle unter Kenntnisgabe an den administrativen Rat Gelegenheit zu geben, den Mangel zu beheben, bevor
 sie Bericht an die Gemeindeversammlung oder die Aufsichtsbehörde erstattet.
 4 Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht
-
 ein entsprechender Verdacht, erstattet sie dem administrativen Rat unverzüglich Bericht unter Mitteilung an die
 kantonale Aufsichtsbehörde.
+
 Art. 108
 
 Übrige Kommissionen
@@ -1403,6 +1398,7 @@ Einführung
 
 Politische Gemeinden können die ausserordentliche Organisation einführen, sofern die Schulgemeinde aufgehoben und
 deren Aufgaben und Befugnisse durch die politische Gemeinde übernommen worden sind.
+
 Art. 114
 
 2. Grundsatzentscheid
@@ -1505,9 +1501,9 @@ Beschlüsse betreffend den Beitritt zu Gemeindeverbänden und betreffend einen a
 6.
 
 Beschlüsse betreffend die Errichtung oder Erweiterung von öffentlichen Anstalten sowie betreffend die Übertragung
+
 bestimmter Aufgaben an eine Anstalt des Kantons, an eine andere Gemeinde oder an öffentliche oder private
 Unternehmungen;
-
 7.
 
 die Genehmigung von Vereinbarungen, die für die Gemeinde die Finanzkompetenzen des Einwohnerrates
@@ -1624,8 +1620,8 @@ Wahl
 
 1 Die Mitglieder des Regierungsrates sowie des Gemeinderates dürfen dem Einwohnerrat nicht angehören.
 2 Im übrigen sind die Bestimmungen des Behördengesetzes 5 über die Wahlvoraussetzungen bei der Wahl des
-
 Einwohnerrates anzuwenden.
+
 Art. 130
 
 2. Verhältniswahl
@@ -1800,6 +1796,7 @@ Art. 138
 Weitere Vorschriften
 
 1 Der Landrat kann auf dem Verordnungsweg über den Einwohnerrat weitere Vorschriften erlassen.
+
 2 Der Einwohnerrat kann im Rahmen der Gesetzgebung durch Verordnung die Organisation und das Verfahren des
 Einwohnerrates ordnen.
 
@@ -1879,8 +1876,8 @@ Austritt
 den verbleibenden Gemeinden nicht übermässig erschwert wird und die Verbandsaufgaben für die austretende
 Gemeinde hinfällig geworden sind oder ebenso zweckmässig ausserhalb des Verbandes erfüllt werden können.
 2 Der Austritt muss vom zuständigen Gemeindeorgan beschlossen werden und bedarf der Genehmigung des
-
 Regierungsrates, der vor der Beschlussfassung Gemeindeverband und Gemeinde anzuhören hat.
+
 Art. 146
 
 2. Einschränkungen
@@ -2183,9 +2180,9 @@ Art. 163
 5. Geschäftsordnung
 
 1 Die Delegiertenversammlung wird vom Präsidenten geleitet; ist der Präsident verhindert, wird er durch den
-
 Vizepräsidenten, bei dessen Verhinderung durch das in der Wahl nächstfolgende Mitglied des Vorstandes ersetzt.
 2 Der Sekretär führt das Protokoll, welches der Delegiertenversammlung zur Genehmigung vorzulegen ist.
+
 3 Die Beschlüsse sind zu veröffentlichen.
 
 Art. 164
@@ -2285,7 +2282,6 @@ a) Anlagekosten
 
 1 Erfordert der Verbandszweck die Errichtung oder die Erweiterung einer öffentlichen Anstalt, sind die Anteile der
 angeschlossenen Gemeinden an den Anlagekosten durch die zuständigen Organe der Gemeinden zu beschliessen.
-
 2 Verweigert eine Gemeinde die Leistung ihres Kostenanteils, entscheidet der Regierungsrat darüber, ob die
 Gemeinde ihren Anteil zwangsweise zu leisten oder aus dem Gemeindeverband auszutreten hat.
 
@@ -2532,7 +2528,6 @@ nicht übersteigen.
 3 Vorschüsse an Spezialfinanzierungen sind lediglich bei zweckgebundenen Einnahmen, die den Aufwand
 vorübergehend nicht decken, zulässig.
 4 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind zu verzinsen.
-
 5 Die Mittel der Spezialfinanzierungen müssen rechtzeitig verfügbar sein.
 6 Der administrative Rat löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfällt oder nicht mehr
 sachgemäss verfolgt werden kann.
@@ -2611,6 +2606,7 @@ Abschreibungen 20
 Selbstfinanzierung der Investitionsausgaben auf dem jeweiligen Buchwert zu Beginn des Rechnungsjahres
 abgeschrieben. Der Buchwert entspricht der Nettoinvestition abzüglich der bisher getätigten Abschreibungen; der
 Landrat setzt die Abschreibungssätze fest und kann Ausnahmen vorsehen.
+
 2 Auf Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen
 Abschreibungen vorzunehmen.
 3 Der Bilanzfehlbetrag ist unter Berücksichtigung der Konjunkturlage mittelfristig abzuschreiben.
@@ -2767,10 +2763,10 @@ Voranschlag 20
 gedeckt ist.
 2 Der Voranschlag ist gemäss den Aufgaben sowie nach dem Kontenrahmen für die Verwaltungsrechnung zu gliedern.
 3 Der Voranschlag ist in einem Bericht zu kommentieren und mit geeigneten statistischen Übersichten zu ergänzen.
-
 4 Der administrative Rat erstellt den Voranschlag und unterbreitet ihn bis spätestens Mitte Dezember dem für die
 Beschlussfassung zuständigen Organ.
 5 Wird der Voranschlag nicht genehmigt, ist im Zeitraum von vier Wochen über den abgeänderten Vorschlag zu
+
 beschliessen; bei nochmaliger Nichtgenehmigung setzt der Regierungsrat den Voranschlag für das betreffende Jahr
 fest.
 6 Wenn es die Wirtschaftslage erfordert, ist ein Ergänzungsvoranschlag auszuarbeiten; der administrative Rat kann
@@ -2873,6 +2869,7 @@ Anwendbares Recht für das Vermögen 20
 
 1 Das Verwaltungsvermögen untersteht hinsichtlich des Eigentums dem Zivilrecht, im übrigen aber dem öffentlichen
 Recht.
+
 2 Für das Finanzvermögen ist das Zivilrecht massgebend, unter Vorbehalt der Vorschriften über die
 Vermögensverwaltung und die Rechnungsführung der Gemeinden.
 
@@ -3129,12 +3126,12 @@ Untauglichkeit zur Amtsausübung, durch den Regierungsrat ihres Amtes enthoben w
 2 Die Bestimmungen des Behördengesetzes 5 beziehungsweise des Beamtengesetzes 6 sind sinngemäss
 
 anzuwenden.
-
 Art. 210
 
 4. Strafverfahren
 
 1 Bestehen Anhaltspunkte für eine strafrechtliche Verfehlung, ist eine Strafuntersuchung einzuleiten.
+
 2 Bei leichteren Straftatbeständen kann nach Einleitung eines Disziplinarverfahrens auf eine Strafanzeige verzichtet
 werden.
 
@@ -3210,10 +3207,10 @@ Art. 217
 3. Beschwerdefrist
 
 1 Sofern in der Gesetzgebung nichts anderes bestimmt ist, sind Verwaltungsbeschwerden binnen 20 Tagen nach
-
 erfolgter Zustellung der Verfügung, des Entscheides oder des Beschlusses bei der Beschwerdeinstanz einzureichen.
 2 Soll eine Verfügung, ein Entscheid oder ein Beschluss angefochten werden, der nicht zugestellt worden ist, beginnt
 die Beschwerdefrist mit dem Zeitpunkt, in welchem der Beschwerdeführer von der Verfügung, vom Entscheid oder vom
+
 Beschluss Kenntnis erhalten hat oder erhalten haben muss.
 3 Im übrigen gilt für die Berechnung der Fristen Art. 28.
 
@@ -3312,6 +3309,7 @@ Art. 224
 Beschwerdeschrift
 
 1 Beschwerden im Sinne der Art. 212 bis 215, Art. 219 und Art. 220 sind schriftlich im Doppel bei der
+
 Beschwerdeinstanz einzureichen.
 2 Die Beschwerdeschrift muss einen Antrag sowie eine Begründung enthalten; die angefochtenen Verfügungen,
 Entscheide oder Beschlüsse sind anzugeben und allfällige Beweismittel sind zu bezeichnen und soweit möglich
@@ -3387,7 +3385,6 @@ Art. 232
 Geschäftsordnung des Einwohnerrates
 
 Bis zum Erlass einer Verordnung gemäss Art. 138 sind die Bestimmungen der Landratsverordnung 13 sinngemäss
-
 anzuwenden.
 Art. 233
 
@@ -3543,3 +3540,11 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 29
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1369, 1845; in Kraft seit 1. Januar 2009
+
+30
+
+Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2545, A 2009, 355; in Kraft seit 1. Mai 2009
+
+31
+
+NG 323.1
