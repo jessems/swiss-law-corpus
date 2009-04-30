@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.21"
 title: "Vollzugsverordnung zum Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/65910/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/65912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12774"
 format: "pdf"
 ---
@@ -61,29 +61,15 @@ Denkmalschutzgesetzes 2 .
 
 § 4
 
-Archivierung
-1. Zuständigkeit
+Archivierung 5
 
-1 Die Fachstelle für Denkmalpflege führt ein Archiv.
-2 Sie hat insbesondere folgende Aufgaben:
-
-1.
-
-einfordern und sicherstellen der notwendigen Dokumentation;
-
-2.
-
-Kataloge führen und die Archivbestände erschliessen.
-3 Das Archiv steht unter der Aufsicht des Staatsarchivs.
+1 Die Fachstelle für Denkmalpflege führt eine Zwischenablage im Sinne von Art. 7 des Archivierungsgesetzes 3 .
+1 Die Gebühren für Reproduktion, Veröffentlichung oder Ausleihe von Archivbeständen richten sich nach Anhang 2 der
+Archivierungsverordnung 4 .
 
 § 5
 
-2. Reproduktion, Veröffentlichung, Ausleihe
-
-1 Die Verursacherin oder der Verursacher trägt die Kosten, die im Zusammenhang mit der Reproduktion,
-Veröffentlichung oder Ausleihe von Archivbeständen entstehen.
-2 Die Bewilligung für Reproduktion und Veröffentlichung von Archivgut im Eigentum des Kantons erteilt die Fachstelle
-für Denkmalpflege.
+... 5
 
 § 6
 
@@ -137,6 +123,7 @@ weiter, welche dem Regierungsrat Antrag stellt.
 2 Leistet der Bund für die Restaurierung eines unter Schutz stehenden Kulturdenkmals einen Beitrag, richtet sich die
 Bemessung des kantonalen Höchstbeitrages nach den Bestimmungen des Bundes.
 3 Ist für die Restaurierung kein Bundesbeitrag erhältlich, übernimmt der Kanton höchstens 25 Prozent der als
+
 beitragsberechtigt geltenden Kosten; vorbehalten bleibt Art. 27 Abs. 3 des Denkmalschutzgesetzes 2 .
 4 Der Beitrag kann angemessen herabgesetzt werden, wenn die Mehraufwendungen wesentlich tiefer sind als der
 Höchstbeitrag.
@@ -196,6 +183,7 @@ weitere Bedingungen und Auflagen, die sich im Einzelfall als erforderlich erweis
 1 Eine Beitragserhöhung kann während der Ausführung der Arbeiten gewährt werden, wenn neue erhebliche
 Tatsachen vorliegen, die eine Erhöhung rechtfertigen und die bei der erstmaligen Beschlussfassung über die
 Beitragszusicherung noch nicht bekannt gewesen sind.
+
 2 Wird im Laufe der Arbeiten eine beitragsberechtigte Substanz entdeckt, für deren Restaurierung die Kosten nicht im
 Beitragsrahmen enthalten sind, ist unverzüglich ein zusätzliches Beitragsgesuch einzureichen.
 3 Ein Nachtragsgesuch ist auch bei einer sich abzeichnenden Überschreitung der höchstens zugesicherten
@@ -292,6 +280,7 @@ Fachstelle für Denkmalpflege
 
 1 Die Fachstelle für Denkmalpflege vollzieht alle dem Kanton gemäss der Denkmalschutzgesetzgebung zufallenden
 Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
+
 2 Der Fachstelle für Denkmalpflege obliegen insbesondere:
 
 1.
@@ -381,3 +370,15 @@ A 2004, 1557
 2
 
 NG 322.2
+
+3
+
+NG 323.1
+
+4
+
+NG 323.11
+
+5
+
+Fassung gemäss Regierungsratsbeschluss vom 7. April 2009, A 2009, 563; in Kraft seit 1. Mai 2009
