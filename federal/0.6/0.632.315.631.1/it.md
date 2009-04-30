@@ -4,8 +4,8 @@ sr: "0.632.315.631.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/333"
 title: "Accordo di libero scambio del 27 novembre 2000 tra gli Stati dell'AELS e gli Stati Uniti del Messico (con atto finale, prot. d'intesa e all.)"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/333/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-333-20010701-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/333/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-333-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 giugno 20013
 Ratificato dalla Svizzera con strumento depositato il 25 giugno 2001
 Entrato in vigore per la Svizzera il 1° luglio 2001
 
-(Stato 29 luglio 2003)
+(Stato 1° maggio 2009)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
@@ -74,24 +74,19 @@ Art. 1
 
 Obiettivi
 
-1. Gli Stati dell’AELS e il Messico istituiscono una zona di libero scambio in
-conformità con le disposizioni del presente Accordo.
+1. Gli Stati dell’AELS e il Messico istituiscono una zona di libero scambio in conformità con le disposizioni del presente Accordo.
 2. Il presente Accordo si prefigge:
 (a) la liberalizzazione progressiva e reciproca degli scambi di beni, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il
 commercio5 (denominato qui di seguito «GATT 1994»);
-(b) l’instaurazione di condizioni giuste di concorrenza nel commercio tra le
-Parti;
+(b) l’instaurazione di condizioni giuste di concorrenza nel commercio tra le Parti;
 (c) l’apertura dei mercati degli appalti pubblici concordati fra le Parti;
 (d) la liberalizzazione del commercio dei servizi, conformemente all’articolo V
 dell’Accordo generale sugli scambi di servizi6 (denominato qui di seguito
 «GATS»);
 (e) la liberalizzazione progressiva degli investimenti;
-(f) la garanzia di una protezione adeguata e efficace dei diritti di proprietà
-intellettuale, conformemente alle norme internazionali più severe in vigore;
-e
+(f) la garanzia di una protezione adeguata e efficace dei diritti di proprietà intellettuale, conformemente alle norme internazionali più severe in vigore; e
 (g) di contribuire in tal modo, per mezzo dell’eliminazione degli ostacoli al
-commercio, all’espansione e allo sviluppo armonioso del commercio
-mondiale.
+commercio, all’espansione e allo sviluppo armonioso del commercio mondiale.
 
 4
 5
@@ -156,7 +151,6 @@ RS 0.632.20 allegato 1A.3
 3
 
 0.632.315.631.1
-
 Art. 5
 
 Ordinamento tariffale AELS
@@ -182,9 +176,9 @@ relazione all’importazione o all’esportazione di un prodotto, comprese tutte
 di soprattassa collegate all’importazione o all’esportazione, ad eccezione:
 (a) degli oneri equivalenti a imposte interne applicati conformemente all’articolo 8;
 (b) dei dazi antidumping o compensativi;
-(c) dei diritti e degli altri oneri, purché siano di importo limitato al costo
-approssimativo dei servizi prestati e non costituiscano né una protezione indiretta a favore dei prodotti nazionali né un’imposizione delle importazioni
-o delle esportazioni per fini fiscali.
+(c) dei diritti e degli altri oneri, purché siano di importo limitato al costo approssimativo dei servizi prestati e non costituiscano né una protezione indiretta a
+favore dei prodotti nazionali né un’imposizione delle importazioni o delle
+esportazioni per fini fiscali.
 5. All’entrata in vigore del presente Accordo le Parti aboliscono tutti i diritti e gli
 altri oneri di cui al paragrafo 4 (c) del presente articolo applicati ad valorem ai
 prodotti originari.
@@ -198,19 +192,19 @@ esportazione o altre misure, esclusi i dazi doganali e le imposte, sono aboliti
 all’entrata in vigore del presente Accordo. Non vengono inoltre introdotte altre
 misure di questo tipo.
 2. Il paragrafo 1 non si applica alle misure di cui all’Appendice VI.
-Art. 8
-
-Trattamento nazionale per quanto riguarda l’imposizione
-e la normativa interne
-
-1. Ai prodotti importati dal territorio dell’altra Parte non si applicano, né direttamente né indirettamente, imposte o altri oneri interni superiori a quelli applicati,
 
 4
 
 Acc. tra gli Stati dell’AELS ed il Messico
 
+Art. 8
+
 0.632.315.631.1
 
+Trattamento nazionale per quanto riguarda l’imposizione
+e la normativa interne
+
+1. Ai prodotti importati dal territorio dell’altra Parte non si applicano, né direttamente né indirettamente, imposte o altri oneri interni superiori a quelli applicati,
 direttamente o indirettamente, ai prodotti nazionali simili. Le Parti evitano inoltre di
 applicare imposte o altri oneri interni volti a proteggere la produzione nazionale10.
 2. I prodotti importati dal territorio dell’altra Parte beneficiano di un trattamento
@@ -243,18 +237,13 @@ e procedure di valutazione della conformità. In particolare si adoperano al fin
 facilitare lo scambio reciproco di informazioni e di assistenza in questo ambito e
 cooperano nell’elaborazione di norme, regolamenti tecnici e procedure di valutazione della conformità.
 3. Fatto salvo il paragrafo 1, il Comitato misto può, su domanda di una delle Parti,
-tenere consultazioni in vista di trovare una soluzione mutuamente accettabile,
-conformemente all’Accordo dell’OMC sugli ostacoli tecnici al commercio, se il
-Messico o uno degli Stati dell’AELS considera che uno o più Stati dell’AELS o il
-Messico ha preso misure che creano o potrebbero creare un ostacolo ingiustificato al
-commercio.
-
-10
+tenere consultazioni in vista di trovare una soluzione mutuamente accettabile, conformemente all’Accordo dell’OMC sugli ostacoli tecnici al commercio, se il Messi10
 
 11
 12
 
-Un’imposta conforme ai requisiti della prima frase è considerata incompatibile con le disposizioni della seconda frase solo in caso di concorrenza tra un prodotto tassato e un
+Un’imposta conforme ai requisiti della prima frase è considerata incompatibile con le
+disposizioni della seconda frase solo in caso di concorrenza tra un prodotto tassato e un
 prodotto direttamente concorrente che non sia tassato nello stesso modo.
 RS 0.632.20 allegato 1A.4
 RS 0.632.20 allegato 1A.6
@@ -263,9 +252,11 @@ RS 0.632.20 allegato 1A.6
 
 0.632.315.631.1
 
-Art. 11
-
 Ordinamento tariffale AELS
+
+co o uno degli Stati dell’AELS considera che uno o più Stati dell’AELS o il Messico
+ha preso misure che creano o potrebbero creare un ostacolo ingiustificato al commercio.
+Art. 11
 
 Sovvenzioni
 
@@ -276,8 +267,9 @@ notifiche più recenti da loro fatte all’OMC, conformemente all’articolo XVI
 GATT 1994 e all’articolo 25 dell’Accordo dell’OMC sulle sovvenzioni e le misure
 compensative.
 3. Dopo che uno Stato dell’AELS o il Messico, secondo il caso, ha ricevuto una
-domanda correttamente documentata e prima dell’apertura di un’inchiesta conformemente alle disposizioni dell’Accordo di cui al paragrafo 1, detta Parte la notificherà per scritto alla Parte le cui merci sono sospettate di essere state oggetto di sovvenzioni e permetterà la tenuta di consultazioni nello spazio di due giorni al fine di
-trovare una soluzione mutuamente accettabile. Il risultato delle consultazioni sarà
+domanda correttamente documentata e prima dell’apertura di un’inchiesta conformemente alle disposizioni dell’Accordo di cui al paragrafo 1, detta Parte la notificherà per scritto alla Parte le cui merci sono sospettate di essere state oggetto di
+sovvenzioni e permetterà la tenuta di consultazioni nello spazio di due giorni al fine
+di trovare una soluzione mutuamente accettabile. Il risultato delle consultazioni sarà
 comunicato alle altre Parti.
 Art. 12
 
@@ -289,20 +281,14 @@ Art. 13
 
 Misure antidumping
 
-1. I diritti e gli obblighi delle Parti relativi all’applicazione delle misure antidumping sono retti dall’articolo VI del GATT 1994 e dall’Accordo relativo all’applicazione dell’articolo VI del GATT 199416.
+1. I diritti e gli obblighi delle Parti relativi all’applicazione delle misure
+antidumping sono retti dall’articolo VI del GATT 1994 e dall’Accordo relativo
+all’applicazione dell’articolo VI del GATT 199416.
 2. Dopo che uno Stato dell’AELS o il Messico, secondo il caso, ha ricevuto una
 domanda correttamente documentata e prima dell’apertura di un’inchiesta conformemente alle disposizioni dell’Accordo di cui al paragrafo 1, detta Parte la notificherà per scritto alla Parte le cui merci sono sospettate di essere state oggetto di
 dumping e permetterà la tenuta di consultazioni nello spazio di due giorni al fine di
 trovare una soluzione mutuamente accettabile. Il risultato delle consultazioni sarà
 comunicato alle altre Parti.
-Art. 14
-
-Misure di salvaguardia
-
-1. Qualora un prodotto di una Parte sia importato nel territorio dell’altra Parte in
-quantità tanto elevate e in condizioni tali da provocare o minacciare di provocare:
-(a) un pregiudizio grave all’industria nazionale che produce prodotti simili o in
-concorrenza diretta nel territorio della Parte importatrice; o
 
 13
 14
@@ -318,14 +304,21 @@ RS 0.632.20 allegato 1A.8
 
 Acc. tra gli Stati dell’AELS ed il Messico
 
+Art. 14
+
 0.632.315.631.1
 
+Misure di salvaguardia
+
+1. Qualora un prodotto di una Parte sia importato nel territorio dell’altra Parte in
+quantità tanto elevate e in condizioni tali da provocare o minacciare di provocare:
+(a) un pregiudizio grave all’industria nazionale che produce prodotti simili o in
+concorrenza diretta nel territorio della Parte importatrice; o
 (b) gravi perturbazioni in qualsiasi settore dell’economia della Parte importatrice o difficoltà che potrebbero causare un grave deterioramento della situazione economica di una regione della Parte importatrice,
 la Parte importatrice interessata può prendere le misure del caso secondo le modalità
 e le procedure di cui al presente articolo.
 2. Le misure di salvaguardia, la cui portata è limitata a quanto necessario per ovviare alle difficoltà insorte, consistono di norma nella sospensione dell’ulteriore riduzione di tutte le aliquote applicabili del dazio indicate nel presente Accordo per il
-prodotto in questione o nell’aumento dell’aliquota del dazio applicabile a tale
-prodotto.
+prodotto in questione o nell’aumento dell’aliquota del dazio applicabile a tale prodotto.
 3. Dette misure devono contenere elementi che ne prevedano esplicitamente la
 progressiva eliminazione entro e non oltre la fine del periodo stabilito. La loro
 durata è limitata a un anno. In circostanze del tutto eccezionali, tuttavia, si possono
@@ -334,19 +327,27 @@ salvaguardia alle importazioni di un prodotto che è già stato assoggettato a m
 questo tipo per almeno tre anni dallo scadere delle misure in questione.
 4. La Parte che intende prendere misure di salvaguardia conformemente al presente
 articolo offre all’altra Parte una compensazione sotto forma di una liberalizzazione
-degli scambi sostanzialmente equivalente per le importazioni da quest’ultima.
-L’offerta di liberalizzazione consiste di norma in concessioni con effetti commerciali
+degli scambi sostanzialmente equivalente per le importazioni da quest’ultima. L’offerta di liberalizzazione consiste di norma in concessioni con effetti commerciali
 sostanzialmente equivalenti o in concessioni sostanzialmente equivalenti ai valori
 dei dazi supplementari che dovrebbero risultare dalla misura di salvaguardia.
 5. L’offerta di liberalizzazione deve essere fatta prima dell’adozione della misura di
-salvaguardia e contemporaneamente all’informazione e alla consultazione del
-Comitato misto conformemente al presente articolo. Qualora l’offerta non sia giudicata soddisfacente dalla Parte di cui è originario il prodotto nei cui confronti si intende prendere la misura di salvaguardia, le Parti possono optare di comune accordo
-per un altro mezzo di compensazione commerciale durante le consultazioni di cui al
+salvaguardia e contemporaneamente all’informazione e alla consultazione del Comitato misto conformemente al presente articolo. Qualora l’offerta non sia giudicata
+soddisfacente dalla Parte di cui è originario il prodotto nei cui confronti si intende
+prendere la misura di salvaguardia, le Parti possono optare di comune accordo per
+un altro mezzo di compensazione commerciale durante le consultazioni di cui al
 presente articolo.
 6. Qualora le Parti non raggiungano un accordo sulla compensazione, la Parte di cui
 è originario il prodotto nei cui confronti si intende prendere la misura di salvaguardia può prendere misure tariffarie compensative con effetti commerciali equivalenti
 alla misura di salvaguardia di cui al presente articolo. La Parte che prende dette
-misure tariffarie compensative le applica per un periodo non superiore a quello necessario per ottenere effetti commerciali equivalenti.
+misure tariffarie compensative le applica per un periodo non superiore a quello
+necessario per ottenere effetti commerciali equivalenti.
+
+7
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 7. Nei casi specificati nel presente articolo, prima di adottare le misure ivi previste
 o, nei casi in cui si applica il paragrafo 8 (b), il più rapidamente possibile, uno degli
 Stati dell’AELS o il Messico, secondo il caso, fornisce al Comitato misto tutte le
@@ -356,22 +357,15 @@ informazioni necessarie al fine di trovare una soluzione accettabile per tutte l
 presente articolo e prende le decisioni necessarie per porvi fine.
 Se il Comitato misto o la Parte esportatrice non prende una decisione che
 metta fine alle difficoltà o se non si trova un’altra soluzione soddisfacente
-7
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
 entro trenta giorni dalla data in cui è stato adito il Comitato misto, la Parte
 importatrice può prendere le misure necessarie per ovviare al problema e, in
 caso di mancato accordo sulla compensazione, la Parte di cui è originario il
-prodotto oggetto della misura può prendere, conformemente al presente
-articolo, una misura tariffaria compensativa. Quest’ultima dev’essere notificata immediatamente al Comitato misto. Nello scegliere le misure di salvaguardia e le misure tariffarie compensative, si privilegiano quelle che perturbano meno il funzionamento del regime stabilito dal presente Accordo.
-(b) Qualora circostanze eccezionali e critiche, che richiedono un intervento
-immediato, rendano impossibile un’informazione o, secondo il caso, un
-esame preventivo, la Parte interessata può applicare subito, nelle situazioni
-specificate dal presente articolo, le misure precauzionali strettamente necessarie per far fronte alla situazione, informandone immediatamente l’altra
-Parte.
+prodotto oggetto della misura può prendere, conformemente al presente articolo, una misura tariffaria compensativa. Quest’ultima dev’essere notificata
+immediatamente al Comitato misto. Nello scegliere le misure di salvaguardia e le misure tariffarie compensative, si privilegiano quelle che perturbano
+meno il funzionamento del regime stabilito dal presente Accordo.
+(b) Qualora circostanze eccezionali e critiche, che richiedono un intervento immediato, rendano impossibile un’informazione o, secondo il caso, un esame
+preventivo, la Parte interessata può applicare subito, nelle situazioni specificate dal presente articolo, le misure precauzionali strettamente necessarie per
+far fronte alla situazione, informandone immediatamente l’altra Parte.
 (c) Le misure di salvaguardia sono immediatamente notificate al Comitato misto
 e sono oggetto di consultazioni periodiche nell’ambito di tale organismo, in
 particolare al fine di determinare un calendario per la loro abolizione non
@@ -389,10 +383,17 @@ Clausola di penuria
 altri prodotti essenziali per la Parte esportatrice; o
 (b) una penuria di ingenti quantitativi di materiali nazionali fondamentali per
 un’industria di trasformazione nazionale in periodi in cui il prezzo interno di
-detti materiali è tenuto al di sotto del prezzo mondiale nel quadro di un
-piano statale di stabilizzazione; o
-(c) la riesportazione verso un Paese terzo di un prodotto al quale la Parte
-esportatrice applichi dazi doganali all’esportazione oppure divieti o restrizioni all’esportazione,
+detti materiali è tenuto al di sotto del prezzo mondiale nel quadro di un piano
+statale di stabilizzazione; o
+(c) la riesportazione verso un Paese terzo di un prodotto al quale la Parte esportatrice applichi dazi doganali all’esportazione oppure divieti o restrizioni
+all’esportazione,
+
+8
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 e qualora le circostanze di cui sopra diano luogo, o possano dar luogo, a gravi difficoltà per la Parte esportatrice, quest’ultima può applicare restrizioni o dazi doganali
 all’esportazione.
 2. Nello scegliere le misure, si privilegiano quelle che perturbano meno il funzionamento del regime stabilito nel presente Accordo. Tali misure non devono essere
@@ -401,21 +402,16 @@ vigono condizioni analoghe, né restrizioni dissimulate agli scambi. Esse vengon
 abolite quando non sussistono più le condizioni che ne giustificano il mantenimento.
 Inoltre, le misure adottate conformemente al paragrafo 1 (b) non devono aumentare
 le esportazioni o la protezione dell’industria di trasformazione nazionale interessata
-8
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
 né discostarsi dalle disposizioni del presente Accordo relative alla non discriminazione.
 3. Prima di prendere le misure di cui al paragrafo 1 o, nei casi in cui si applica il
 paragrafo 4, il più rapidamente possibile, uno degli Stati dell’AELS o il Messico, a
 seconda del caso, fornisce al Comitato misto tutte le informazioni necessarie al fine
-di trovare una soluzione accettabile per tutte le Parti. Le Parti possono concordare,
-in seno al Comitato misto, tutti i mezzi atti a porre fine alle difficoltà. Qualora non si
+di trovare una soluzione accettabile per tutte le Parti. Le Parti possono concordare, in
+seno al Comitato misto, tutti i mezzi atti a porre fine alle difficoltà. Qualora non si
 giunga ad un accordo entro trenta giorni dalla data in cui la questione è stata sottoposta al Comitato misto, la Parte esportatrice può applicare le misure previste dal
 presente articolo alle esportazioni del prodotto in oggetto.
-4. Qualora circostanze eccezionali e critiche, che richiedono un intervento immediato, rendano impossibile un’informazione, o, secondo il caso, un esame preventivo, uno degli Stati dell’AELS o il Messico, secondo il caso, può applicare subito le
+4. Qualora circostanze eccezionali e critiche, che richiedono un intervento immediato, rendano impossibile un’informazione, o, secondo il caso, un esame preventivo,
+uno degli Stati dell’AELS o il Messico, secondo il caso, può applicare subito le
 misure precauzionali necessarie per far fronte alla situazione, informandone immediatamente l’altra Parte.
 5. Tutte le misure prese in virtù del presente articolo sono notificate immediatamente al Comitato misto e sono oggetto di consultazioni periodiche in seno a detto
 organismo, in particolare al fine di stabilire un calendario per la loro abolizione non
@@ -434,7 +430,13 @@ adottare misure restrittive relative alle importazioni, purché abbiano una dura
 limitata e una portata non superiore a quanto necessario per ovviare alla situazione
 della bilancia dei pagamenti. Lo Stato dell’AELS o il Messico, a seconda del caso,
 informa senza indugio l’altra Parte.
+
+9
+
+0.632.315.631.1
 Art. 17
+
+Ordinamento tariffale AELS
 
 Deroghe generali
 
@@ -447,40 +449,36 @@ applichi misure:
 (b) necessarie per tutelare la vita e la salute delle persone, degli animali e delle
 piante;
 (c) che si riferiscono all’importazione o all’esportazione di oro e argento;
-9
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
-(d) necessarie per garantire la conformità con leggi o normative non incompatibili con il presente Accordo, comprese quelle riguardanti l’applicazione
-delle misure doganali, la tutela dei diritti di proprietà intellettuale e la
-prevenzione delle pratiche ingannevoli;
+(d) necessarie per garantire la conformità con leggi o normative non incompatibili con il presente Accordo, comprese quelle riguardanti l’applicazione delle misure doganali, la tutela dei diritti di proprietà intellettuale e la prevenzione delle pratiche ingannevoli;
 (e) in relazione con articoli fabbricati nelle prigioni;
 (f) che si prefiggono di tutelare il patrimonio nazionale artistico, storico o
 archeologico;
 (g) che si riferiscono alla salvaguardia delle risorse naturali esauribili, quando
-dette misure siano associate a restrizioni alla produzione o al consumo
-nazionali;
+dette misure siano associate a restrizioni alla produzione o al consumo nazionali;
 (h) che sono adottate in virtù di impegni presi nell’ambito di trattati internazionali conformi ai criteri dell’OMC e che essa non ha disapprovato o che si
 riferiscono direttamente ad essa e che sono pertanto conformi;
+
+10
+
 (i)
 
-che implicano restrizioni all’esportazione di materie prime nazionali necessarie per assicurare quantità essenziali di dette materie a un’industria di
-trasformazione interna durante i periodi nei quali il prezzo nazionale di dette
+che implicano restrizioni all’esportazione di materie prime nazionali necessarie per assicurare quantità essenziali di dette materie a un’industria di trasformazione interna durante i periodi nei quali il prezzo nazionale di dette
 materie sia mantenuto al di sotto del corso mondiale, e questo nell’ambito di
 un piano governativo di stabilizzazione, a condizione che dette restrizioni
-non servano ad aumentare le esportazioni o la protezione dell’industria interessata e che dette restrizioni non si discostino dalle disposizioni del
-presente Accordo relative alla non discriminazione;
+non servano ad aumentare le esportazioni o la protezione dell’industria interessata e che dette restrizioni non si discostino dalle disposizioni del presente
+Accordo relative alla non discriminazione;
 
 (j)
 
 essenziali per l’acquisizione o la distribuzione di prodotti in periodi di penuria generale o locale, a condizione che dette misure siano compatibili con il
-principio secondo il quale tutti i membri dell’OMC hanno diritto a un accesso equilibrato al mercato internazionale di questi prodotti e le misure che
-sono incompatibili con le altre disposizioni del presente Accordo siano
-soppresse non appena vengano a cadere le condizioni che le hanno rese necessarie.
+principio secondo il quale tutti i membri dell’OMC hanno diritto a un accesso equilibrato al mercato internazionale di questi prodotti e le misure che sono incompatibili con le altre disposizioni del presente Accordo siano soppresse non appena vengano a cadere le condizioni che le hanno rese
+necessarie.
+
+Acc. tra gli Stati dell’AELS ed il Messico
 
 Art. 18
+
+0.632.315.631.1
 
 Deroghe per ragioni di sicurezza
 
@@ -489,16 +487,8 @@ Nessuna disposizione del presente Accordo può essere interpretata in modo tale 
 suo, contraria ai suoi interessi essenziali in materia di sicurezza; o
 (b) impedire a una delle Parti di prendere tutte le misure da essa ritenute necessarie ai fini della protezione dei suoi interessi essenziali in materia di sicurezza, concernenti:
 (i) le materie fissili o i loro derivati,
-(ii) il commercio di armi, munizioni e materiale da guerra, nonché il
-commercio di altri prodotti o materiali destinati direttamente o indirettamente a un’istituzione militare,
+(ii) il commercio di armi, munizioni e materiale da guerra, nonché il commercio di altri prodotti o materiali destinati direttamente o indirettamente a un’istituzione militare,
 (iii) le misure prese in tempo di guerra o in caso di grave tensione internazionale; o
-
-10
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
 (c) impedire a una delle Parti di prendere misure che le permettano di adempiere
 gli obblighi presi in virtù dello Statuto del 26 giugno 194517 delle Nazioni
 Unite per il mantenimento della pace e della sicurezza internazionali.
@@ -514,10 +504,8 @@ Campo d’applicazione
 servizio:
 (a) dal territorio di una Parte al territorio di un’altra Parte;
 (b) nel territorio di una Parte a un consumatore di servizi dell’altra Parte;
-(c) da parte di un prestatore di servizi di una Parte, attraverso la presenza
-commerciale nel territorio di un’altra Parte;
-(d) da parte di un prestatore di servizi di una Parte, attraverso la presenza di
-persone fisiche di una Parte nel territorio di un’altra Parte.
+(c) da parte di un prestatore di servizi di una Parte, attraverso la presenza commerciale nel territorio di un’altra Parte;
+(d) da parte di un prestatore di servizi di una Parte, attraverso la presenza di persone fisiche di una Parte nel territorio di un’altra Parte.
 2. La presente Sezione si applica a tutti i settori dei servizi, esclusi:
 (a) i servizi aerei, compresi i trasporti aerei nazionali e internazionali, regolari o
 meno, nonché i servizi ausiliari ad essi connessi, esclusi:
@@ -525,6 +513,17 @@ meno, nonché i servizi ausiliari ad essi connessi, esclusi:
 sono ritirati dall’esercizio;
 (ii) la vendita e la commercializzazione dei servizi di trasporto aereo;
 (iii) i servizi di sistemi telematici di prenotazione (CRS).
+
+17
+
+RS 0.120
+
+11
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 3. I servizi di trasporto marittimo e i servizi finanziari sono retti dalle disposizioni
 contenute nelle Sezioni II e III, fatte salve disposizioni contrarie.
 4. Nessuna disposizione della presente Sezione può essere interpretata in modo tale
@@ -532,21 +531,9 @@ da imporre un qualsiasi obbligo in materia di appalti pubblici.
 5. Le sovvenzioni relative agli scambi di servizi non rientrano nel campo d’applicazione della presente Sezione. Le Parti prestano un’attenzione particolare alle discipline adottate in virtù dell’articolo XV del GATS18 in vista della loro integrazione
 nel presente Accordo.
 6. La presente Sezione si applica alle misure prese dai governi e dalle autorità
-centrali, regionali e locali nonché da istanze non governative nell’esercizio dei poteri conferiti dai governi e dalle autorità centrali, regionali e locali.
-
-17
-18
-
-RS 0.120
-RS 0.632.20 allegato 1B
-
-11
-
-0.632.315.631.1
-
+centrali, regionali e locali nonché da istanze non governative nell’esercizio dei poteri
+conferiti dai governi e dalle autorità centrali, regionali e locali.
 Art. 20
-
-Ordinamento tariffale AELS
 
 Definizioni
 
@@ -559,8 +546,7 @@ accesso al mercato del lavoro dell’altra Parte19;
 
 (ii) nei confronti delle persone giuridiche, il diritto di intraprendere e sviluppare
 attività economiche nell’ambito del campo di applicazione della presente
-Sezione creando e gestendo filiali, succursali o qualsiasi altra forma di
-stabilimento secondario20.
+Sezione creando e gestendo filiali, succursali o qualsiasi altra forma di stabilimento secondario20.
 Si considera «persona giuridica dell’AELS» o rispettivamente «persona giuridica del
 Messico» ogni persona giuridica stabilita conformemente alla legislazione di uno dei
 Paesi dell’AELS, rispettivamente del Messico, che abbia la sua sede, la sua amministrazione centrale o il suo luogo principale di attività sul territorio di detto Stato
@@ -571,8 +557,27 @@ Messico, non può essere considerata persona giuridica di detto Stato dell’AEL
 rispettivamente, del Messico, salvo che le sue attività abbiano un legame reale e
 duraturo con l’economia di detto Stato dell’AELS, rispettivamente del Messico.
 Si considera «cittadino di uno degli Stati dell’AELS», rispettivamente «cittadino del
-Messico», qualsiasi persona fisica che abbia la cittadinanza di detto Stato
-dell’AELS, rispettivamente del Messico, conformemente alla legislazione rispettiva21.
+Messico», qualsiasi persona fisica che abbia la cittadinanza di detto Stato dell’AELS, rispettivamente del Messico, conformemente alla legislazione rispettiva21.
+
+18
+19
+20
+21
+
+12
+
+RS 0.632.20 allegato 1B
+Il diritto di creare un’impresa che si controlla include il diritto di acquisire in un’impresa
+una partecipazione sufficiente per controllarla.
+La creazione di un istituto secondario include il diritto di acquisire in un’impresa una
+partecipazione sufficiente per controllarla.
+Per cittadino si intende anche il residente permanente se quest’ultimo è considerato
+cittadino in virtù della legislazione della Parte interessata.
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 Si considera «prestatore di servizi» di una delle Parti qualsiasi persona che possegga
 la cittadinanza di detta Parte e che intenda fornire o fornisca un servizio.
 Per «filiale» si intende una persona giuridica controllata da un’altra persona giuridica.
@@ -583,25 +588,7 @@ Accesso al mercato
 
 Nei settori e nelle modalità di fornitura che devono essere liberalizzati conformemente all’articolo 24 paragrafo 3, nessuna Parte adotterà né applicherà:
 (a) limitazioni del numero di prestatori di servizi, sotto forma di contingenti
-numerici, di monopoli, di prestatori esclusivi di servizi o per mezzo
-dell’esigenza di un esame dei bisogni economici;
-
-19
-20
-21
-
-12
-
-Il diritto di creare un’impresa che si controlla include il diritto di acquisire in un’impresa
-una partecipazione sufficiente per controllarla.
-La creazione di un istituto secondario include il diritto di acquisire in un’impresa una
-partecipazione sufficiente per controllarla.
-Per cittadino si intende anche il residente permanente se quest’ultimo è considerato cittadino in virtù della legislazione della Parte interessata.
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
+numerici, di monopoli, di prestatori esclusivi di servizi o per mezzo dell’esigenza di un esame dei bisogni economici;
 (b) limitazioni relative al valore totale delle transazioni in relazione con i servizi
 o degli attivi sotto forma di contingenti numerici, o per mezzo dell’esigenza
 di un esame dei bisogni economici;
@@ -613,10 +600,8 @@ impiegate in un determinato settore di servizi o da un determinato prestatore
 di servizi, e che sono necessarie per la fornitura di un servizio specifico, e
 che sono in relazione diretta con esso, sotto forma di contingenti numerici o
 per mezzo delle esigenze di un esame dei bisogni economici;
-(e) limitazioni relative alla partecipazione di capitale estero, espresse sotto
-forma di un limite percentuale massimo della detenzione di azioni da parte
-di stranieri, o relative al valore totale degli investimenti esteri particolari o
-globali; e
+(e) limitazioni relative alla partecipazione di capitale estero, espresse sotto forma di un limite percentuale massimo della detenzione di azioni da parte di
+stranieri, o relative al valore totale degli investimenti esteri particolari o globali; e
 (f) misure che prescrivono tipi specifici di enti giuridici o di imprese comuni
 per mezzo delle quali un prestatore di servizi può fornire un servizio.
 Art. 22
@@ -631,6 +616,16 @@ di qualsiasi altro Paese.
 2. Un trattamento accordato in virtù di altri accordi, conclusi da una delle Parti con
 un Paese terzo e notificati conformemente alle disposizioni dell’articolo V del
 GATS, è escluso dalla presente disposizione.
+22
+
+RS 0.632.20 allegato 1B
+
+13
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 3. La Parte che conclude un accordo del tipo di quello indicato nel paragrafo 2 deve
 offrire alle altre Parti l’opportunità di negoziare i vantaggi in esso accordati.
 4. Le Parti convengono di riesaminare l’esclusione di cui al paragrafo 2 in vista di
@@ -644,17 +639,6 @@ Trattamento nazionale
 prestatori di servizi dell’altra Parte, in osservanza di tutte le misure relative alla
 fornitura di servizi, un trattamento non meno favorevole di quello da essa accordato
 ai propri prestatori di servizi simili.
-
-22
-
-RS 0.632.20 allegato 1B
-
-13
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
 2. Una Parte può adempiere le esigenze di cui al paragrafo 1 accordando ai prestatori di servizi dell’altra Parte un trattamento formalmente identico o formalmente
 diverso da quello accordato ai propri prestatori di servizi simili.
 3. Un trattamento formalmente identico o un trattamento formalmente diverso è
@@ -674,7 +658,8 @@ simili.
 3. Entro un termine massimo di tre anni dall’entrata in vigore del presente Accordo,
 il Comitato misto prende una decisione in merito alla soppressione sostanziale di
 tutte le misure discriminatorie rimanenti tra le Parti nei settori e nelle modalità di
-fornitura rientranti nel campo di applicazione della presente Sezione. Detta decisione contiene:
+fornitura rientranti nel campo di applicazione della presente Sezione. Detta decisione
+contiene:
 (a) un elenco degli impegni che stabiliscono il livello di liberalizzazione che le
 Parti accettano di accordarsi reciprocamente al termine di un periodo transitorio di dieci anni a decorrere dall’entrata in vigore del presente Accordo; e
 (b) un calendario del processo di liberalizzazione per ciascuna delle Parti al fine
@@ -683,17 +668,6 @@ liberalizzazione definito conformemente al paragrafo (a).
 4. Fatte salve le disposizioni del paragrafo 2, gli articoli 21, 22 e 23 del presente
 Accordo si applicano conformemente al calendario stabilito e sono soggetti alle
 riserve contenute nell’elenco degli impegni presi dalle Parti di cui al paragrafo 3.
-5. Il Comitato misto può modificare il calendario del processo di liberalizzazione e
-l’elenco degli impegni definiti conformemente al paragrafo 3, al fine di eliminare o
-aggiungere deroghe.
-Art. 25
-
-Diritto di emanare prescrizioni
-
-1. Ciascuna Parte può regolamentare la fornitura di servizi sul suo territorio o introdurre nuove regolamentazioni al fine di raggiungere gli obiettivi di politica interna,
-a condizione che dette regolamentazioni non pregiudichino i diritti e gli obblighi
-risultanti dal presente Accordo.
-2. Ciascuna Parte si adopera affinché tutte le misure di applicazione generale relative agli scambi di servizi siano amministrate in modo ragionevole, obiettivo e imparziale.
 23
 
 14
@@ -702,9 +676,20 @@ RS 0.632.20 allegato 1B
 
 Acc. tra gli Stati dell’AELS ed il Messico
 
-Art. 26
-
 0.632.315.631.1
+
+5. Il Comitato misto può modificare il calendario del processo di liberalizzazione e
+l’elenco degli impegni definiti conformemente al paragrafo 3, al fine di eliminare o
+aggiungere deroghe.
+Art. 25
+
+Diritto di emanare prescrizioni
+
+1. Ciascuna Parte può regolamentare la fornitura di servizi sul suo territorio o introdurre nuove regolamentazioni al fine di raggiungere gli obiettivi di politica interna, a
+condizione che dette regolamentazioni non pregiudichino i diritti e gli obblighi
+risultanti dal presente Accordo.
+2. Ciascuna Parte si adopera affinché tutte le misure di applicazione generale relative agli scambi di servizi siano amministrate in modo ragionevole, obiettivo e imparziale.
+Art. 26
 
 Riconoscimento reciproco
 
@@ -727,21 +712,8 @@ trasporto da porta a porta e il trasporto intermodale con un passaggio per mare.
 2. Le definizioni di cui all’articolo 20 si applicano alla presente Sezione25.
 3. Considerati i livelli esistenti di liberalizzazione tra le Parti in materia di trasporto
 marittimo internazionale:
-(a) le Parti continuano ad applicare il principio del libero accesso al mercato e
-al traffico marittimo internazionale su base commerciale e non discriminatoria;
-(b) ciascuna Parte continua ad accordare a tutte le navi operate da prestatori di
-servizi dell’altra Parte un trattamento non meno favorevole di quello da essa
-riservato alle proprie navi segnatamente in materia di accesso ai porti,
-dell’utilizzazione dell’infrastruttura e dei servizi ausiliari marittimi dei porti,
-nonché delle tariffe e degli oneri connessi, delle installazioni doganali e
-dell’assegnazione di aree di stazionamento e delle installazioni per il carico
-e lo scarico.
-4. Ciascuna Parte consente ai prestatori di servizi dell’altra Parte di avere una
-presenza commerciale sul suo territorio a condizioni di stabilimento e di gestione
-dell’attività non meno favorevoli di quelle accordate ai prestatori nazionali di servizi
-o ai prestatori di servizi di uno Stato terzo, conformemente alla legislazione e alle
-regolamentazioni applicabili in ciascuna delle Parti.
-
+(a) le Parti continuano ad applicare il principio del libero accesso al mercato e al
+traffico marittimo internazionale su base commerciale e non discriminatoria;
 24
 25
 
@@ -759,6 +731,17 @@ dell’AELS o del Messico.
 
 Ordinamento tariffale AELS
 
+(b) ciascuna Parte continua ad accordare a tutte le navi operate da prestatori di
+servizi dell’altra Parte un trattamento non meno favorevole di quello da essa
+riservato alle proprie navi segnatamente in materia di accesso ai porti,
+dell’utilizzazione dell’infrastruttura e dei servizi ausiliari marittimi dei porti,
+nonché delle tariffe e degli oneri connessi, delle installazioni doganali e
+dell’assegnazione di aree di stazionamento e delle installazioni per il carico e
+lo scarico.
+4. Ciascuna Parte consente ai prestatori di servizi dell’altra Parte di avere una presenza commerciale sul suo territorio a condizioni di stabilimento e di gestione
+dell’attività non meno favorevoli di quelle accordate ai prestatori nazionali di servizi
+o ai prestatori di servizi di uno Stato terzo, conformemente alla legislazione e alle
+regolamentazioni applicabili in ciascuna delle Parti.
 5. Il paragrafo 4 si applica conformemente al calendario ed è soggetto a qualsiasi
 riserva contenuta nell’elenco degli impegni presi dalle Parti di cui all’articolo 24
 paragrafo 3.
@@ -773,13 +756,18 @@ Conformemente alle definizioni dell’Allegato del GATS sui servizi finanziari26
 dell’Intesa sugli impegni relativi ai servizi finanziari del GATS, ai fini della presente
 Sezione:
 per «presenza commerciale» si intende una persona giuridica nel territorio di una
-Parte, che offre servizi finanziari. Questo comprende le filiali controllate interamente o in parte, le imprese comuni, le società di persone, le succursali, le agenzie,
-gli uffici di rappresentanza o qualsiasi altra organizzazione che esercita un’attività di
+Parte, che offre servizi finanziari. Questo comprende le filiali controllate interamente o in parte, le imprese comuni, le società di persone, le succursali, le agenzie, gli
+uffici di rappresentanza o qualsiasi altra organizzazione che esercita un’attività di
 franchising.
 Per «servizio finanziario» si intende qualsiasi servizio di natura finanziaria offerto
 da un prestatore di servizi di una Parte. I servizi finanziari comprendono le seguenti
 attività:
 A. Servizi assicurativi e connessi:
+
+26
+
+16
+
 1.
 
 assicurazione diretta (compresa la coassicurazione):
@@ -799,12 +787,13 @@ intermediazione assicurativa, quali le attività di broker e le agenzie; e
 servizi accessori quali la consulenza, il calcolo attuariale, la valutazione del
 rischio e la liquidazione dei sinistri.
 
+RS 0.632.20 allegato 1B
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 B. Servizi bancari e altri servizi finanziari (esclusa l’assicurazione):
-
-26
-
-16
-
 1.
 
 accettazione dal pubblico di depositi e altri fondi rimborsabili;
@@ -820,8 +809,7 @@ leasing finanziario;
 
 4.
 
-servizi di pagamento e di trasferimento di denaro, comprese le carte di
-credito e di addebito, i traveller’s cheques (assegni turistici) e i bonifici bancari;
+servizi di pagamento e di trasferimento di denaro, comprese le carte di credito e di addebito, i traveller’s cheques (assegni turistici) e i bonifici bancari;
 
 5.
 
@@ -830,13 +818,6 @@ garanzie e impegni;
 6.
 
 operazioni di compravendita, scambi per conto proprio o di clienti, sul mercato dei cambi, sul mercato ristretto o altrimenti, di:
-
-RS 0.632.20 allegato 1B
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
 (a) strumenti del mercato monetario, compresi gli assegni, le cambiali e i
 certificati di deposito,
 (b) valuta estera,
@@ -844,6 +825,7 @@ certificati di deposito,
 (d) strumenti relativi a tassi di cambio e d’interesse, inclusi gli swap e i tassi di cambio a termine,
 (e) titoli trasferibili,
 (f) altri strumenti negoziabili e beni finanziari, compresi i lingotti;
+
 7.
 
 partecipazione all’emissione di qualsiasi genere di titoli, compresi la sottoscrizione e il collocamento in qualità di agente (in forma pubblica o privata)
@@ -856,8 +838,8 @@ intermediazione nel mercato monetario;
 9.
 
 gestione delle attività e delle passività, ad esempio la gestione di cassa o di
-portafoglio, tutte le forme di gestione degli investimenti collettivi, di fondi
-di pensione, servizi di custodia, di deposito e amministrazione fiduciaria;
+portafoglio, tutte le forme di gestione degli investimenti collettivi, di fondi di
+pensione, servizi di custodia, di deposito e amministrazione fiduciaria;
 
 10. servizi di liquidazione e compensazione relativi a beni finanziari, compresi
 titoli, prodotti derivati e altri strumenti negoziabili;
@@ -869,6 +851,13 @@ informazioni commerciali, ricerche e consulenze in merito ad investimenti e
 portafoglio, consulenze su acquisizioni e ristrutturazioni e strategie aziendali.
 Per «prestatore di servizi finanziari» si intende una persona fisica o giuridica di una
 Parte autorizzata a fornire servizi finanziari. Il termine «prestatore di servizi finanziari» non comprende tuttavia gli enti pubblici.
+
+17
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 Per «nuovo servizio finanziario» si intende un servizio di carattere finanziario,
 compresi i servizi legati a prodotti esistenti e a nuovi prodotti o alla maniera in cui
 un prodotto è fornito, che non è fornito da nessun prestatore di servizi nel territorio
@@ -881,17 +870,9 @@ ente posseduto o controllato da una Parte, che svolge principalmente funzioni go
 
 2.
 
-un ente privato che svolge funzioni normalmente espletate da una banca
-centrale o da un’autorità monetaria, nel momento in cui esercita tali
-funzioni.
-
-17
-
-0.632.315.631.1
+un ente privato che svolge funzioni normalmente espletate da una banca centrale o da un’autorità monetaria, nel momento in cui esercita tali funzioni.
 
 Art. 29
-
-Ordinamento tariffale AELS
 
 Stabilimento di prestatori di servizi finanziari
 
@@ -906,25 +887,27 @@ presente Sezione.
 dei prestatori di servizi finanziari dell’altra Parte che siano più discriminatorie di
 quelle applicate al momento dell’entrata in vigore del presente Accordo.
 4. Nessuna Parte può adottare, applicare o mantenere le misure seguenti:
-(a) limitazioni del numero di prestatori di servizi finanziari, sotto forma di
-contingenti numerici, di monopoli, di prestatori esclusivi di servizi finanziari
-o per mezzo dell’esigenza di un esame dei bisogni economici;
+(a) limitazioni del numero di prestatori di servizi finanziari, sotto forma di contingenti numerici, di monopoli, di prestatori esclusivi di servizi finanziari o
+per mezzo dell’esigenza di un esame dei bisogni economici;
 (b) limitazioni relative al valore totale delle transazioni in relazione con i servizi
 finanziari o degli attivi sotto forma di contingenti numerici, o per mezzo
 dell’esigenza di un esame dei bisogni economici;
 (c) limitazioni relative al numero totale di operazioni di servizi o alla quantità
-totale di servizi prodotti, espressi in unità numeriche determinate, sotto
-forma di contingenti, o per mezzo dell’esigenza di un esame dei bisogni
-economici;
+totale di servizi prodotti, espressi in unità numeriche determinate, sotto forma di contingenti, o per mezzo dell’esigenza di un esame dei bisogni economici;
 (d) limitazioni relative al numero totale di persone fisiche che possono essere
 impiegate in un determinato settore di servizi finanziari o che un prestatore
 di servizi può impiegare, e che sono necessarie per la fornitura di un servizio
 specifico del quale egli si occupa direttamente, sotto forma di contingenti, o
 per mezzo dell’esigenza di un esame dei bisogni economici; e
-(e) limitazioni relative alla partecipazione di capitale estero, espresse sotto
-forma di un limite percentuale massimo della detenzione di azioni da parte
-di stranieri, o relative al valore totale degli investimenti esteri particolari o
-globali.
+
+18
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
+(e) limitazioni relative alla partecipazione di capitale estero, espresse sotto forma di un limite percentuale massimo della detenzione di azioni da parte di
+stranieri, o relative al valore totale degli investimenti esteri particolari o globali.
 Art. 30
 
 Offerta transfrontaliera di servizi finanziari
@@ -935,15 +918,7 @@ adottare, nei confronti dei fornitori di servizi dell’altra Parte, nuove misur
 discriminatorie di quelle applicate al momento dell’entrata in vigore del presente
 Accordo.
 3. Senza pregiudizio di altre prescrizioni di natura prudenziale applicabili all’offerta
-transfrontaliera di servizi finanziari, una Parte può esigere la registrazione dei
-prestatori di servizi finanziari dell’altra Parte.
-
-18
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
+transfrontaliera di servizi finanziari, una Parte può esigere la registrazione dei prestatori di servizi finanziari dell’altra Parte.
 4. Ciascuna Parte autorizza le persone che si trovano sul suo territorio a acquistare
 servizi finanziari presso prestatori di servizi dell’altra Parte che si trovano sul territorio dell’altra Parte. Questo non obbliga l’altra Parte a autorizzare detti prestatori di
 servizi finanziari a esercitare la loro attività o a effettuare operazioni commerciali,
@@ -967,11 +942,18 @@ Parte, indipendentemente dal fatto che questo sia diverso o identico a quello da
 accordato ai propri prestatori di servizi finanziari simili, è conforme al paragrafo 1
 se detto trattamento offre le stesse possibilità concorrenziali.
 4. Il trattamento accordato da una Parte offre le stesse possibilità concorrenziali se
-non modifica le condizioni di concorrenza in favore dei prestatori di servizi finanziari nazionali rispetto alle condizioni offerte ai prestatori di servizi finanziari di
-qualsiasi altra Parte.
+non modifica le condizioni di concorrenza in favore dei prestatori di servizi finanziari nazionali rispetto alle condizioni offerte ai prestatori di servizi finanziari di qualsiasi altra Parte.
+
+19
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 5. Le differenze in termini di quote di mercato, di redditività o di dimensioni non
 costituiscono di per sé una disparità concorrenziale ma possono essere utilizzate
-come prova per verificare se il trattamento accordato da una Parte garantisce le stesse possibilità concorrenziali.
+come prova per verificare se il trattamento accordato da una Parte garantisce le
+stesse possibilità concorrenziali.
 Art. 32
 
 Trattamento della nazione più favorita
@@ -982,20 +964,9 @@ finanziari simili di un’altra parte o di un Paese terzo.
 Paese terzo e notificati conformemente alle disposizioni dell’articolo V del GATS27
 è escluso dalla presente disposizione.
 3. La Parte che conclude un accordo del tipo indicato nel paragrafo 2 deve accordare alle altre Parti le stesse possibilità di negoziare i benefici in esso accordati.
-
-27
-
-RS 0.632.20 allegato 1B
-
-19
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
 4. Le Parti convengono di riesaminare l’esclusione di cui al paragrafo 2 in vista
-della sua soppressione entro un termine massimo di tre anni dall’entrata in vigore
-del presente Accordo.
+della sua soppressione entro un termine massimo di tre anni dall’entrata in vigore del
+presente Accordo.
 Art. 33
 
 Personale con incarichi chiave
@@ -1012,20 +983,30 @@ Impegni
 
 1. Nessuna disposizione della presente Sezione può essere invocata per impedire a
 una delle Parti di applicare:
-(a) qualsiasi misura esistente incompatibile con le disposizioni di cui agli
-articoli 29–33 e menzionata nell’Appendice VIII; o
+(a) qualsiasi misura esistente incompatibile con le disposizioni di cui agli articoli 29–33 e menzionata nell’Appendice VIII; o
 (b) un emendamento a qualsiasi misura discriminatoria menzionata nell’Appendice VIII comma (a), sempre che detto emendamento non accentui l’incompatibilità tra la misura e le disposizioni di cui agli articoli 29–33.
 2. Le misure elencate nell’Appendice VIII e menzionate nell’articolo 29 paragrafo 2
 sono riesaminate dal Sottocomitato per i servizi finanziari, istituito conformemente
 alle disposizioni dell’articolo 40, al fine di proporre al Comitato misto la loro modifica, sospensione o soppressione.
-3. Entro un termine massimo di tre anni a decorrere dall’entrata in vigore del
-presente Accordo, il Comitato misto prende una decisione in merito alla soppressione in misura essenziale di tutte le discriminazioni tra le Parti. La decisione contiene
-un elenco degli impegni che stabilisca il livello di liberalizzazione che le Parti convengono di concedersi reciprocamente.
+3. Entro un termine massimo di tre anni a decorrere dall’entrata in vigore del presente Accordo, il Comitato misto prende una decisione in merito alla soppressione in
+27
+
+20
+
+RS 0.632.20 allegato 1B
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
+misura essenziale di tutte le discriminazioni tra le Parti. La decisione contiene un
+elenco degli impegni che stabilisca il livello di liberalizzazione che le Parti convengono di concedersi reciprocamente.
 Art. 35
 
 Diritto di emanare prescrizioni
 
-1. Ciascuna Parte può regolamentare la fornitura di servizi finanziari sul suo territorio o introdurre nuove regolamentazioni al fine di raggiungere gli obiettivi di politica interna, a condizione che dette regolamentazioni non pregiudichino i diritti e gli
+1. Ciascuna Parte può regolamentare la fornitura di servizi finanziari sul suo territorio o introdurre nuove regolamentazioni al fine di raggiungere gli obiettivi di politica
+interna, a condizione che dette regolamentazioni non pregiudichino i diritti e gli
 obblighi risultanti dal presente Accordo.
 2. Ciascuna Parte si adopera affinché tutte le misure di applicazione generale relative agli scambi di servizi siano amministrate in modo ragionevole, obiettivo e imparziale.
 Art. 36
@@ -1034,21 +1015,14 @@ Misure prudenziali
 
 1. Nessuna disposizione della presente Sezione può essere invocata per impedire a
 una delle Parti di adottare o mantenere misure prudenziali ragionevoli quali:
-20
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
-(a) la protezione degli investitori, dei depositanti, dei titolari o beneficiari di
-polizze, dei creditori fiduciari di un prestatore di servizi finanziari o di qualsiasi altra persona simile partecipante ai mercati finanziari; o
+(a) la protezione degli investitori, dei depositanti, dei titolari o beneficiari di polizze, dei creditori fiduciari di un prestatore di servizi finanziari o di qualsiasi altra persona simile partecipante ai mercati finanziari; o
 (b) la conservazione della sicurezza, della solvibilità, dell’integrità o della
 responsabilità finanziaria dei prestatori di servizi finanziari; o
 (c) la garanzia dell’integrità e della stabilità del sistema finanziario di una delle
 Parti.
-2. Dette misure non possono andare oltre a quanto sia necessario per raggiungere
-gli obiettivi fissati e non devono discriminare i prestatori di servizi finanziari
-dell’altra Parte rispetto ai propri prestatori di servizi finanziari simili.
+2. Dette misure non possono andare oltre a quanto sia necessario per raggiungere gli
+obiettivi fissati e non devono discriminare i prestatori di servizi finanziari dell’altra
+Parte rispetto ai propri prestatori di servizi finanziari simili.
 3. Nessuna disposizione della presente Sezione è interpretata nel senso di obbligare
 una Parte a fornire dati relativi agli affari e ai conti dei diversi clienti o qualsiasi
 altra informazione confidenziale o esclusiva in possesso di enti pubblici.
@@ -1058,11 +1032,19 @@ Trasparenza
 
 1. Ciascuna Parte si adopera al fine di mettere a disposizione di tutti gli interessati
 qualsiasi misura di applicazione generale che detta Parte propone di adottare al fine
-di permettere a detti interessati di formulare osservazioni in merito ad essa. Le misure saranno messe a disposizione nei modi seguenti:
+di permettere a detti interessati di formulare osservazioni in merito ad essa. Le
+misure saranno messe a disposizione nei modi seguenti:
 (a) per mezzo di una pubblicazione ufficiale; o
 (b) sotto altra forma scritta o elettronica.
 2. Le autorità finanziarie competenti delle Parti comunicano agli interessati le loro
 esigenze per le licenze in materia di offerta di servizi finanziari.
+
+21
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 3. Le autorità finanziarie competenti informano i candidati, su loro richiesta, dello
 stato di avanzamento della procedura. Se necessitano informazioni supplementari,
 dette autorità lo comunicano senza indugio ai candidati.
@@ -1081,14 +1063,7 @@ interno in circostanze analoghe. Ciascuna Parte è libera di determinare la form
 giuridica nella quale può essere fornito il servizio e di esigere un’autorizzazione per
 l’offerta di detto servizio. Se siffatta autorizzazione è richiesta, una decisione deve
 essere presa entro un termine ragionevole e può essere rifiutata solamente per ragioni prudenziali.
-
-21
-
-0.632.315.631.1
-
 Art. 39
-
-Ordinamento tariffale AELS
 
 Trattamento dei dati
 
@@ -1108,9 +1083,17 @@ Art. 40
 Sottocomitato per i servizi finanziari
 
 1. È istituito un Sottocomitato per i servizi finanziari, composto da rappresentanti
-delle Parti. Il rappresentante principale di ciascuna Parte è un funzionario delle autorità responsabili per le Parti dei servizi finanziari di cui all’Appendice IX.
+delle Parti. Il rappresentante principale di ciascuna Parte è un funzionario delle
+autorità responsabili per le Parti dei servizi finanziari di cui all’Appendice IX.
 2. Le funzioni del Sottocomitato sono elencate nell’Appendice X.
+
+22
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
 Art. 41
+
+0.632.315.631.1
 
 Consultazioni
 
@@ -1129,17 +1112,10 @@ Art. 42
 
 Composizione delle controversie
 
-Gli arbitri designati conformemente al Titolo VIII per controversie relative a
-problemi prudenziali o a altri affari finanziari devono possedere le necessarie conoscenze tecniche del servizio finanziario interessato dalla controversia e l’esperienza
-o la pratica dei servizi finanziari, comprese le regolamentazioni in materia di istituzioni finanziarie.
-
-22
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
+Gli arbitri designati conformemente al Titolo VIII per controversie relative a problemi prudenziali o a altri affari finanziari devono possedere le necessarie conoscenze tecniche del servizio finanziario interessato dalla controversia e l’esperienza o la
+pratica dei servizi finanziari, comprese le regolamentazioni in materia di istituzioni
+finanziarie.
 Art. 43
-
-0.632.315.631.1
 
 Deroghe particolari
 
@@ -1148,11 +1124,16 @@ offrire in esclusiva sul suo territorio servizi facenti parte di un piano pensio
 pubblico o di un sistema statale di sicurezza sociale, salvo che dette attività siano
 esercitate su base commerciale.
 2. Nessuna disposizione della presente Sezione si applica alle attività esercitate da
-una banca centrale, da un’autorità monetaria o da qualsiasi altro ente pubblico
-nell’ambito di una politica monetaria o dei tassi di cambio.
+una banca centrale, da un’autorità monetaria o da qualsiasi altro ente pubblico nell’ambito di una politica monetaria o dei tassi di cambio.
 3. Nessuna disposizione della presente Sezione può essere invocata per impedire a
 una delle Parti, compresi i suoi enti pubblici, di esercitare attività o offrire servizi in
 esclusiva sul suo territorio per conto proprio, con le garanzie e/o le risorse finanziarie di detta Parte o dei suoi enti pubblici.
+
+23
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
 
 Sezione IV
 Deroghe generali
@@ -1163,8 +1144,7 @@ Deroghe
 1. Le disposizioni delle Sezioni I, II e III del presente Titolo sono soggette alle
 deroghe contenute nel presente articolo.
 2. Fermo restando l’obbligo di non applicare queste misure in maniera da causare
-discriminazioni arbitrarie o ingiustificate tra gli Stati in cui vigono condizioni
-analoghe o restrizioni dissimulate agli scambi di servizi, nessuna disposizione delle
+discriminazioni arbitrarie o ingiustificate tra gli Stati in cui vigono condizioni analoghe o restrizioni dissimulate agli scambi di servizi, nessuna disposizione delle
 Sezioni I, II e III può essere invocata al fine di impedire che una Parte adotti o
 applichi misure:
 (a) necessarie per salvaguardare la morale pubblica o per mantenere l’ordine e
@@ -1179,23 +1159,31 @@ degli effetti di un’adempienza rispetto a contratti di servizi,
 (ii) alla tutela della vita privata nell’ambito dell’elaborazione e della diffusione di dati personali nonché alla protezione della riservatezza di registri e documenti contabili personali,
 (iii) alla sicurezza;
 (d) incompatibili con le disposizioni di cui agli articoli 22 e 32, purché il trattamento differenziato risulti da un accordo volto ad evitare la doppia imposizione o da disposizioni volte a evitare la doppia imposizione nell’ambito di
-
-23
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
 un accordo o di una convenzione internazionale dal quale una delle Parti è
 vincolata, o di una legislazione fiscale nazionale28;
 (e) destinate a prevenire la frode o l’evasione fiscale ai sensi delle disposizioni
 fiscali degli accordi volti a evitare la doppia imposizione, di altre convenzioni fiscali o di una legislazione fiscale nazionale;
-(f) che permettono di distinguere, nell’applicazione delle corrispondenti disposizioni della loro legislazione fiscale, i contribuenti che, riguardo al loro
-luogo di residenza o ai luoghi in cui sono investiti i loro capitali, non sono
-nella stessa situazione29.
+(f) che permettono di distinguere, nell’applicazione delle corrispondenti disposizioni della loro legislazione fiscale, i contribuenti che, riguardo al loro luogo di residenza o ai luoghi in cui sono investiti i loro capitali, non sono nella
+stessa situazione29.
+
+28
+29
+
+24
+
+La disposizione non pregiudica i diritti e gli obblighi derivanti da accordi sulla doppia
+imposizione conclusi tra le Parti.
+La disposizione non pregiudica i diritti e gli obblighi derivanti da accordi sulla doppia
+imposizione conclusi tra le Parti.
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 3. Le disposizioni delle Sezioni I, II e III del presente Titolo non si applicano ai
-sistemi di sicurezza sociale delle Parti né alle attività sul territorio delle Parti che sono in relazione, anche occasionalmente, con l’esercizio di un’autorità ufficiale, salvo
-che dette attività siano esercitate su base commerciale.
+sistemi di sicurezza sociale delle Parti né alle attività sul territorio delle Parti che
+sono in relazione, anche occasionalmente, con l’esercizio di un’autorità ufficiale,
+salvo che dette attività siano esercitate su base commerciale.
 4. Nessuna disposizione delle Sezioni I, II e III del presente Titolo può essere invocata
 per impedire a una delle Parti di applicare le sue leggi, i suoi regolamenti e le esigenze
 relative all’ingresso, al soggiorno, al lavoro, alle condizioni di lavoro e allo stabilimento delle persone fisiche30, salvo se, così facendo, annulla o pregiudica i vantaggi
@@ -1211,45 +1199,41 @@ Ai fini della presente Sezione, per «investimenti realizzati conformemente alle
 e ai regolamenti delle Parti» si intendono gli investimenti diretti definiti come investimenti effettuati al fine di stabilire relazioni economiche durature con un’impresa
 quali, ad esempio, gli investimenti che permettono di esercitare un’influenza reale
 sulla gestione di detta impresa31.
-
-28
-29
-30
-
-31
-
-24
-
-La disposizione non pregiudica i diritti e gli obblighi derivanti da accordi sulla doppia
-imposizione conclusi tra le Parti.
-La disposizione non pregiudica i diritti e gli obblighi derivanti da accordi sulla doppia
-imposizione conclusi tra le Parti.
-Segnatamente, una delle Parti può esigere dalle persone fisiche che esse posseggano le
-qualifiche accademiche e/o l’esperienza professionale necessarie richieste sul territorio in
-cui la prestazione è fornita e nel settore d’attività interessato.
-Gli investimenti diretti comprendono le operazioni realizzate nel Paese interessato da non
-residenti e le operazioni realizzate all’estero da residenti in favore:
-1) della creazione o dello sviluppo di un’impresa, di una filiale o di una succursale sotto
-1) controllo totale, o dell’acquisizione del controllo totale su un’impresa esistente;
-2) della partecipazione a un’impresa nuova o a un’impresa esistente;
-3) di un credito di 5 anni o oltre.
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
 Art. 46
-
-0.632.315.631.1
 
 Trasferimenti
 
 1. Gli Stati dell’AELS e il Messico garantiscono, per gli investimenti realizzati sul
 loro territorio da investitori dell’altra Parte, il diritto al libero trasferimento, all’interno e al di fuori del loro territorio, segnatamente del capitale iniziale e di qualsiasi
 altro importo supplementare, dei redditi, dei pagamenti effettuati in virtù di un
-contratto, dei diritti di licenza e di altri emolumenti, nonché dei ricavi della vendita
-o della liquidazione totale o parziale di investimenti.
+contratto, dei diritti di licenza e di altri emolumenti, nonché dei ricavi della vendita o
+della liquidazione totale o parziale di investimenti.
 2. I trasferimenti sono effettuati al tasso di cambio in vigore al momento del trasferimento.
 3. Fatti salvi i paragrafi 1 e 2, una Parte può differire o impedire un trasferimento
-mediante l’applicazione in buona fede, in maniera equa e non discriminatoria, di misure:
+mediante l’applicazione in buona fede, in maniera equa e non discriminatoria, di
+misure:
+
+30
+
+31
+
+Segnatamente, una delle Parti può esigere dalle persone fisiche che esse posseggano le
+qualifiche accademiche e/o l’esperienza professionale necessarie richieste sul territorio in
+cui la prestazione è fornita e nel settore d’attività interessato.
+Gli investimenti diretti comprendono le operazioni realizzate nel Paese interessato da non
+residenti e le operazioni realizzate all’estero da residenti in favore:
+1) della creazione o dello sviluppo di un’impresa, di una filiale o di una succursale
+sotto 1) controllo totale, o dell’acquisizione del controllo totale su un’impresa
+esistente;
+2) della partecipazione a un’impresa nuova o a un’impresa esistente;
+3) di un credito di 5 anni o oltre.
+
+25
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 (a) volte a salvaguardare i diritti dei creditori in caso di fallimento, insolvibilità
 o altre azioni legali;
 (b) che garantiscono l’osservanza delle leggi e dei regolamenti:
@@ -1264,8 +1248,7 @@ Promozione degli investimenti tra le Parti
 
 Gli Stati dell’AELS e il Messico si prefiggono di promuovere condizioni attrattive e
 stabili per favorire gli investimenti reciproci. Questa promozione avviene segnatamente attraverso:
-(a) iniziative in favore dell’informazione e della diffusione di informazioni
-relative alla legislazione in materia di investimenti e alle possibilità di investimento;
+(a) iniziative in favore dell’informazione e della diffusione di informazioni relative alla legislazione in materia di investimenti e alle possibilità di investimento;
 (b) l’istituzione di un quadro legale favorevole agli investimenti fra le Parti, in
 particolare mediante la conclusione di accordi bilaterali tra gli Stati dell’AELS e il Messico volti a promuovere e tutelare gli investimenti e a evitare
 la doppia imposizione;
@@ -1278,24 +1261,22 @@ Impegni internazionali in materia di investimenti
 
 1. Gli Stati dell’AELS e il Messico si richiamano ai loro impegni internazionali in
 materia di investimenti, segnatamente, quando sono applicabili, ai Codici di liberalizzazione dell’OCSE e all’Istrumento sul trattamento nazionale dell’OCSE.
-
-25
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
-2. Le disposizioni del presente Accordo si applicano senza pregiudicare i diritti e
-gli obblighi risultanti da accordi bilaterali in materia di investimenti conclusi dalle
-Parti.
+2. Le disposizioni del presente Accordo si applicano senza pregiudicare i diritti e gli
+obblighi risultanti da accordi bilaterali in materia di investimenti conclusi dalle Parti.
 Art. 49
 
 Clausola di revisione
 
 Al fine di liberalizzare progressivamente gli investimenti, gli Stati dell’AELS e il
-Messico confermano la loro volontà di rivedere, entro un termine massimo di tre anni dall’entrata in vigore del presente Accordo, il quadro giuridico, le condizioni e i
-flussi degli investimenti tra i loro territori, conformemente agli impegni presi
-nell’ambito degli accordi internazionali in materia di investimenti.
+Messico confermano la loro volontà di rivedere, entro un termine massimo di tre
+anni dall’entrata in vigore del presente Accordo, il quadro giuridico, le condizioni e i
+flussi degli investimenti tra i loro territori, conformemente agli impegni presi nell’ambito degli accordi internazionali in materia di investimenti.
+
+26
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
 
 Sezione VI
 Problemi a livello della bilancia dei pagamenti
@@ -1312,7 +1293,8 @@ alla situazione.
 2. Lo Stato dell’AELS interessato o il Messico, a seconda del caso, informa senza
 indugio l’altra Parte e presenta il più presto possibile un calendario relativo alla
 soppressione di dette misure. Queste ultime sono prese conformemente agli altri
-obblighi internazionali alle quali la Parte interessata è soggetta, comprese quelle risultanti dall’Accordo dell’OMC e dagli articoli dell’Accordo del 22 luglio 194432
+obblighi internazionali alle quali la Parte interessata è soggetta, comprese quelle
+risultanti dall’Accordo dell’OMC e dagli articoli dell’Accordo del 22 luglio 194432
 del Fondo monetario internazionale.
 
 IV Concorrenza
@@ -1327,17 +1309,6 @@ adotta o mantiene misure che vietano tali pratiche e agisce in maniera adeguata.
 modo tale da evitare che pratiche anticoncorrenziali pregiudichino o annullino i
 vantaggi introdotti dal presente Accordo. Le Parti prestano un’attenzione particolare
 agli accordi di tipo anticoncorrenziale, agli abusi di potere di mercato nonché alle
-
-32
-
-26
-
-RS 0.979.1
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
 fusioni e acquisizioni che pregiudicano la concorrenza, conformemente alle loro
 legislazioni sulla concorrenza.
 3. Le leggi sulla concorrenza di ciascuna Parte sono elencate nell’Appendice XI.
@@ -1351,6 +1322,16 @@ lo scambio di informazioni nell’ambito dell’esecuzione delle leggi e della p
 della concorrenza.
 2. Una Parte informa l’altra Parte in merito alle sue attività in materia di applicazione di misure relative alla concorrenza suscettibili di pregiudicare importanti interessi
 dell’altra Parte. Dette attività possono comprendere inchieste relative a pratiche
+32
+
+RS 0.979.1
+
+27
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 anticoncorrenziali, a rimedi giuridici, alla ricerca di informazioni sul territorio
 dell’altra Parte, ma anche a una fusione o un’acquisizione nella quale una delle parti
 è un’impresa originaria di una delle Parti che controlla un’impresa stabilita sul
@@ -1381,17 +1362,12 @@ Art. 55
 
 Consultazioni
 
-Una delle Parti può domandare consultazioni in merito a qualsiasi affare concernente il presente Titolo. La domanda dev’essere motivata e deve indicare se termini
-procedurali o altri impedimenti rendono necessaria un’accelerazione delle consultazioni. A richiesta di una delle Parti le consultazioni devono aver luogo rapidamente
-al fine di pervenire a una conclusione compatibile con gli obiettivi del presente
-27
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
-Titolo. Ciascuna Parte può chiedere che le consultazioni proseguano in seno al
-Comitato misto, al fine di ottenere le sue raccomandazioni in merito.
+Una delle Parti può domandare consultazioni in merito a qualsiasi affare concernente
+il presente Titolo. La domanda dev’essere motivata e deve indicare se termini procedurali o altri impedimenti rendono necessaria un’accelerazione delle consultazioni.
+A richiesta di una delle Parti le consultazioni devono aver luogo rapidamente al fine
+di pervenire a una conclusione compatibile con gli obiettivi del presente Titolo.
+Ciascuna Parte può chiedere che le consultazioni proseguano in seno al Comitato
+misto, al fine di ottenere le sue raccomandazioni in merito.
 
 V Appalti pubblici
 Art. 56
@@ -1400,15 +1376,21 @@ Campo d’applicazione
 
 1. Il presente Titolo si applica a qualsiasi legge, regolamento, procedura o pratica
 concernente appalti pubblici:
+
+28
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 (a) conclusi tra gli enti specificati nell’Appendice XII;
 (b) relativi a prodotti, conformemente all’Appendice XIII, a servizi, conformemente all’Appendice XIV, o a prestazioni edili, conformemente all’Appendice XV; e
 (c) se il valore stimato del contratto da aggiudicare è superiore o uguale a un
 limite fissato nell’Appendice XVI.
 2. Il paragrafo 1 sottostà alle disposizioni di cui nell’Appendice XVII.
 3. Fatto salvo il paragrafo 4, se un contratto che dev’essere aggiudicato da un ente
-non rientra nel campo d’applicazione del presente Titolo, le disposizioni di
-quest’ultimo non possono essere invocate per coprire prodotti o servizi facenti parte
-di detto contratto.
+non rientra nel campo d’applicazione del presente Titolo, le disposizioni di quest’ultimo non possono essere invocate per coprire prodotti o servizi facenti parte di
+detto contratto.
 4. Nessuna Parte può preparare, organizzare o strutturare un contratto relativo a
 appalti pubblici in modo tale da non applicare gli obblighi risultanti dalla presente
 Sezione.
@@ -1422,10 +1404,17 @@ Trattamento nazionale e non discriminazione
 gli appalti pubblici contemplati nel presente Titolo, ciascuna Parte riserva immediatamente e incondizionatamente ai prodotti, ai servizi e ai fornitori delle altre Parti un
 trattamento non meno favorevole di quello accordato ai prodotti, ai servizi e ai
 fornitori nazionali.
-
+2. Riguardo a qualsiasi legge, regolamento, procedura e pratica concernenti gli
+appalti pubblici contemplati nel presente Titolo, ciascuna Parte si adopera affinché i
+suoi enti:
+(a) non accordino a un fornitore stabilito sul territorio nazionale un trattamento
+meno favorevole di quello accordato a un altro fornitore stabilito sul medesimo territorio, in ragione del grado di controllo o di partecipazione esteri; e
+(b) non esercitino discriminazione alcuna nei confronti dei fornitori stabiliti sul
+territorio nazionale a seconda del Paese di produzione del prodotto o del servizio fornito, a condizione che il Paese di produzione sia l’altra Parte.
+3. Le disposizioni dei paragrafi 1 e 2 non si applicano ai dazi doganali e alle altre
+tasse percepite sulle importazioni o in occasione dell’importazione, né al metodo di
+riscossione di tali dazi e tasse, né ad altri regolamenti o formalità d’importazione, né
 33
-
-28
 
 Gli appalti pubblici escludono:
 (a) gli accordi non contrattuali o qualsiasi forma di aiuto pubblico, compresi gli accordi
@@ -1436,28 +1425,19 @@ destinati alle persone o ai governi statali, provinciali e regionali; e
 liquidazione e amministrazione per istituti finanziari regolamentati e di servizi di
 emissione e distribuzione di titoli del debito pubblico.
 
-Acc. tra gli Stati dell’AELS ed il Messico
+29
 
 0.632.315.631.1
 
-2. Riguardo a qualsiasi legge, regolamento, procedura e pratica concernenti gli
-appalti pubblici contemplati nel presente Titolo, ciascuna Parte si adopera affinché i
-suoi enti:
-(a) non accordino a un fornitore stabilito sul territorio nazionale un trattamento
-meno favorevole di quello accordato a un altro fornitore stabilito sul medesimo territorio, in ragione del grado di controllo o di partecipazione esteri; e
-(b) non esercitino discriminazione alcuna nei confronti dei fornitori stabiliti sul
-territorio nazionale a seconda del Paese di produzione del prodotto o del
-servizio fornito, a condizione che il Paese di produzione sia l’altra Parte.
-3. Le disposizioni dei paragrafi 1 e 2 non si applicano ai dazi doganali e alle altre
-tasse percepite sulle importazioni o in occasione dell’importazione, né al metodo di
-riscossione di tali dazi e tasse, né ad altri regolamenti o formalità d’importazione, né
+Ordinamento tariffale AELS
+
 alle misure riguardanti il commercio di servizi, diverse da leggi, regolamenti, procedure e pratiche relativi agli appalti pubblici contemplati nel presente Titolo.
 Art. 58
 
 Regole d’origine
 
-Nessuna Parte applica ai prodotti importati da un’altra Parte nell’ambito di un
-appalto pubblico considerato nel presente Titolo regole d’origine diverse o incompatibili con quelle applicate da detta Parte alle operazioni commerciali normali.
+Nessuna Parte applica ai prodotti importati da un’altra Parte nell’ambito di un appalto pubblico considerato nel presente Titolo regole d’origine diverse o incompatibili
+con quelle applicate da detta Parte alle operazioni commerciali normali.
 Art. 59
 
 Rifiuto di concedere vantaggi
@@ -1465,7 +1445,8 @@ Rifiuto di concedere vantaggi
 Fatte salve la notifica e consultazioni preliminari, una delle Parti può rifiutare di
 concedere i vantaggi previsti dal presente Titolo a un fornitore dell’altra Parte se
 stabilisce che il servizio è offerto da un’impresa in possesso o sotto il controllo di
-persone originarie di uno Stato che non è Parte del presente Accordo e che non esercita attività sostanziali sul territorio di una delle Parti.
+persone originarie di uno Stato che non è Parte del presente Accordo e che non
+esercita attività sostanziali sul territorio di una delle Parti.
 Art. 60
 
 Divieto di operazioni di compensazione
@@ -1477,54 +1458,20 @@ dell’aggiudicazione dei contratti. Ai fini del presente articolo, per «operaz
 compensazione» si intendono le condizioni considerate o imposte da un ente prima o
 durante la procedura di aggiudicazione, tali da promuovere lo sviluppo locale o
 migliorare la bilancia dei pagamenti interessata, mediante requisiti riguardanti il
-contenuto locale, il rilascio delle licenze per la tecnologia, gli investimenti, il
-commercio estero di compensazione o analoghi requisiti.
+contenuto locale, il rilascio delle licenze per la tecnologia, gli investimenti, il commercio estero di compensazione o analoghi requisiti.
 Art. 61
 
 Procedure di aggiudicazione e altre disposizioni
 
-1. Il Messico applica le regole e le procedure indicate nella Parte A dell’Appendice XVIII e gli Stati dell’AELS applicano le regole e le procedure indicate nella
-Parte B dell’Appendice XVIII. Si considera che questi due gruppi di regole e procedure garantiscano un trattamento equivalente.
-29
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
+1. Il Messico applica le regole e le procedure indicate nella Parte A dell’Appendice XVIII e gli Stati dell’AELS applicano le regole e le procedure indicate nella Parte B dell’Appendice XVIII. Si considera che questi due gruppi di regole e procedure
+garantiscano un trattamento equivalente.
 2. Le regole e le procedure di cui all’Appendice XVIII possono essere modificate
 dalla Parte interessata soltanto per integrarvi i rispettivi emendamenti alle disposizioni corrispondenti dell’Accordo di libero scambio dell’America del Nord (denominato qui di seguito «NAFTA») e dell’Accordo dell’OMC sugli appalti pubblici34
-(denominato qui di seguito «GPA»), a condizione che le regole e le procedure
-modificate dalla Parte interessata continuino a garantire un trattamento equivalente.
+(denominato qui di seguito «GPA»), a condizione che le regole e le procedure modificate dalla Parte interessata continuino a garantire un trattamento equivalente.
 3. La Parte interessata notifica all’altra Parte qualsiasi modifica delle regole e delle
 procedure indicate nell’Appendice XVIII entro 30 giorni dalla loro entrata in vigore
-e prova che le regole e le procedure modificate continuano a garantire un trattamento equivalente.
-4. La Parte che ritiene che siffatta modifica pregiudica in modo considerevole il suo
-accesso al mercato degli appalti pubblici dell’altra Parte, può chiedere consultazioni.
-Se non si trova una soluzione soddisfacente, detta Parte può avviare una procedura
-di composizione delle controversie conformemente alle disposizioni di cui al Titolo VIII, al fine di mantenere un livello di accesso equivalente al mercato degli
-appalti pubblici delle altre Parti.
-5. Nessun ente di una Parte può porre come condizione per la qualifica dei fornitori
-o per l’attribuzione di un contratto il fatto che il fornitore ha già ottenuto uno o più
-contratti da un ente di detta Parte o che il fornitore ha già un’esperienza professionale sul territorio di detta Parte.
-Art. 62
-
-Procedure di contestazione
-
-1. In caso di reclamo da parte di un fornitore per violazione di una disposizione del
-presente Titolo riguardo all’aggiudicazione di un appalto, ciascuna Parte incoraggia
-detto fornitore a risolvere la questione mediante consultazione dell’ente appaltatore.
-In un simile caso, l’ente appaltatore esamina il reclamo con imparzialità e celermente, in modo da non ostacolare l’adozione di misure correttive nell’ambito del
-meccanismo di contestazione.
-2. Ciascuna Parte adotta procedure non discriminatorie, rapide, trasparenti ed efficaci che consentano ai fornitori di contestare presunte violazioni delle disposizioni
-del presente Titolo nell’ambito dell’aggiudicazione di appalti per i quali hanno o
-hanno avuto un interesse.
-3. Ciascuna Parte adotta procedure di contestazione per scritto e le rende generalmente accessibili.
-4. Ciascuna Parte si adopera affinché la documentazione relativa ai diversi aspetti
-inerenti all’aggiudicazione degli appalti contemplati dal presente Titolo venga
-conservata per tre anni.
-5. Il fornitore interessato può essere tenuto ad avviare una procedura di contestazione e ad indirizzare una notifica all’ente appaltatore nei termini specificati che
-decorrono dal momento in cui il fondamento del reclamo è noto o dovrebbe ragionevolmente esserlo e che non possono in nessun caso essere inferiori a dieci giorni.
-
+e prova che le regole e le procedure modificate continuano a garantire un trattamento
+equivalente.
 34
 
 30
@@ -1535,15 +1482,45 @@ Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
 
+4. La Parte che ritiene che siffatta modifica pregiudica in modo considerevole il suo
+accesso al mercato degli appalti pubblici dell’altra Parte, può chiedere consultazioni.
+Se non si trova una soluzione soddisfacente, detta Parte può avviare una procedura
+di composizione delle controversie conformemente alle disposizioni di cui al Titolo VIII, al fine di mantenere un livello di accesso equivalente al mercato degli appalti pubblici delle altre Parti.
+5. Nessun ente di una Parte può porre come condizione per la qualifica dei fornitori
+o per l’attribuzione di un contratto il fatto che il fornitore ha già ottenuto uno o più
+contratti da un ente di detta Parte o che il fornitore ha già un’esperienza professionale sul territorio di detta Parte.
+Art. 62
+
+Procedure di contestazione
+
+1. In caso di reclamo da parte di un fornitore per violazione di una disposizione del
+presente Titolo riguardo all’aggiudicazione di un appalto, ciascuna Parte incoraggia
+detto fornitore a risolvere la questione mediante consultazione dell’ente appaltatore.
+In un simile caso, l’ente appaltatore esamina il reclamo con imparzialità e celermente, in modo da non ostacolare l’adozione di misure correttive nell’ambito del meccanismo di contestazione.
+2. Ciascuna Parte adotta procedure non discriminatorie, rapide, trasparenti ed efficaci che consentano ai fornitori di contestare presunte violazioni delle disposizioni
+del presente Titolo nell’ambito dell’aggiudicazione di appalti per i quali hanno o
+hanno avuto un interesse.
+3. Ciascuna Parte adotta procedure di contestazione per scritto e le rende generalmente accessibili.
+4. Ciascuna Parte si adopera affinché la documentazione relativa ai diversi aspetti
+inerenti all’aggiudicazione degli appalti contemplati dal presente Titolo venga
+conservata per tre anni.
+5. Il fornitore interessato può essere tenuto ad avviare una procedura di contestazione e ad indirizzare una notifica all’ente appaltatore nei termini specificati che decorrono dal momento in cui il fondamento del reclamo è noto o dovrebbe ragionevolmente esserlo e che non possono in nessun caso essere inferiori a dieci giorni.
 6. Una delle Parti può esigere conformemente alla sua legislazione che una procedura sia avviata soltanto dopo la pubblicazione del bando di gara o, qualora il bando
-non sia pubblicato, dopo che la relativa documentazione sia stata resa disponibile.
-Se detta Parte impone siffatta esigenza, il periodo di dieci giorni di cui al paragrafo 5 non decorre prima della data della pubblicazione del bando di gara o della data
-della messa a disposizione della relativa documentazione. Questa disposizione non
-pregiudica il diritto dei fornitori interessati di utilizzare le procedure di contestazione.
+non sia pubblicato, dopo che la relativa documentazione sia stata resa disponibile. Se
+detta Parte impone siffatta esigenza, il periodo di dieci giorni di cui al paragrafo 5
+non decorre prima della data della pubblicazione del bando di gara o della data della
+messa a disposizione della relativa documentazione. Questa disposizione non pregiudica il diritto dei fornitori interessati di utilizzare le procedure di contestazione.
 7. Le contestazioni sono sottoposte ad un tribunale o a un organo di esame imparziale e indipendente, che non ha alcun interesse per il risultato dell’aggiudicazione e
 i cui membri non subiscono influenze esterne durante il mandato. Nei casi in cui non
 sia un tribunale, l’organo di esame è oggetto di un esame giudiziario o applica
 procedure in virtù delle quali:
+
+31
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 (a) i partecipanti possono essere sentiti prima che venga espresso un parere o
 che sia presa una decisione;
 (b) i partecipanti possono farsi rappresentare e assistere;
@@ -1554,16 +1531,12 @@ motivi;
 (f) i testimoni possono essere sentiti; e
 (g) i documenti sono comunicati all’organo di esame.
 8. Le procedure di contestazione devono prevedere:
-(a) misure provvisorie tempestive per rimediare alle violazioni del presente
-Titolo e preservare le possibilità commerciali. Tale azione può comportare la
-sospensione della procedura di aggiudicazione dell’appalto. Tuttavia, le
-procedure possono prevedere che si tenga conto delle conseguenze sfavorevoli primordiali per gli interessi in questione, compreso l’interesse pubblico,
-qualora si debba decidere circa l’applicazione di dette misure. In simili casi,
+(a) misure provvisorie tempestive per rimediare alle violazioni del presente Titolo e preservare le possibilità commerciali. Tale azione può comportare la
+sospensione della procedura di aggiudicazione dell’appalto. Tuttavia, le procedure possono prevedere che si tenga conto delle conseguenze sfavorevoli
+primordiali per gli interessi in questione, compreso l’interesse pubblico, qualora si debba decidere circa l’applicazione di dette misure. In simili casi,
 qualsiasi decisione di non agire dev’essere motivata per scritto;
-(b) se questo appare opportuno, misure di correzione delle violazioni del
-presente Titolo o compensazioni per le perdite e i danni subiti, che possono
-essere limitate ai costi per la preparazione dell’offerta o della procedura di
-contestazione.
+(b) se questo appare opportuno, misure di correzione delle violazioni del presente Titolo o compensazioni per le perdite e i danni subiti, che possono essere
+limitate ai costi per la preparazione dell’offerta o della procedura di contestazione.
 9. Al fine di proteggere gli interessi in gioco, commerciali o di altra natura, la
 procedura di contestazione viene normalmente conclusa senza indugio.
 Art. 63
@@ -1571,30 +1544,30 @@ Art. 63
 Comunicazione di informazioni
 
 1. Ciascuna Parte pubblica senza indugio qualsiasi legge, regolamento, decisione
-giudiziaria, decisione amministrativa d’applicazione generale, nonché qualsiasi
-procedura relativi agli appalti pubblici contemplati dal presente Titolo, nelle rispettive pubblicazioni il cui elenco figura nell’Appendice XIX.
-31
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
+giudiziaria, decisione amministrativa d’applicazione generale, nonché qualsiasi procedura relativi agli appalti pubblici contemplati dal presente Titolo, nelle rispettive
+pubblicazioni il cui elenco figura nell’Appendice XIX.
 2. Ciascuna Parte designa, all’entrata in vigore del presente Accordo, uno o più
 punti di contatto al fine di:
 (a) facilitare la comunicazione tra le Parti;
-(b) rispondere a tutte le richieste ragionevoli di informazioni presentate
-dall’altra Parte per fornire informazioni sugli affari oggetto del presente
-Titolo; e
+(b) rispondere a tutte le richieste ragionevoli di informazioni presentate dall’altra Parte per fornire informazioni sugli affari oggetto del presente Titolo; e
 (c) su richiesta di un fornitore di un’altra Parte, dare, entro un termine ragionevole, una risposta motivata al fornitore e all’altra Parte, al fine di sapere se
 un determinato ente rientra o meno nel campo di applicazione del presente
 Titolo.
 3. Una delle Parti può richiedere le informazioni supplementari sull’aggiudicazione
 di un appalto che possano rivelarsi necessarie al fine di accertare se il medesimo è
-stato aggiudicato in condizioni di equità e di imparzialità, in particolare nei
-confronti delle offerte respinte. A tale scopo, la Parte dell’ente pubblico appaltatore
-fornisce informazioni sulle caratteristiche e sui relativi vantaggi dell’offerta
-prescelta nonché sul prezzo dell’aggiudicazione. Qualora vi sia il rischio che la diffusione di tali informazioni possa nuocere alla concorrenza in occasione di successive gare d’appalto, questa informazione viene divulgata soltanto previa consultazione
-e con l’accordo della Parte che le ha fornite.
+stato aggiudicato in condizioni di equità e di imparzialità, in particolare nei confronti
+32
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
+delle offerte respinte. A tale scopo, la Parte dell’ente pubblico appaltatore fornisce
+informazioni sulle caratteristiche e sui relativi vantaggi dell’offerta prescelta nonché
+sul prezzo dell’aggiudicazione. Qualora vi sia il rischio che la diffusione di tali
+informazioni possa nuocere alla concorrenza in occasione di successive gare
+d’appalto, questa informazione viene divulgata soltanto previa consultazione e con
+l’accordo della Parte che le ha fornite.
 4. Su richiesta, una Parte fornisce all’altra Parte e ai suoi enti le informazioni sulle
 procedure di aggiudicazione condotte dai suoi enti e sugli appalti aggiudicati dai
 suoi enti rientranti nel campo di applicazione del presente Titolo.
@@ -1617,30 +1590,32 @@ due Parti.
 2. Ciascuna Parte prende misure adeguate al fine di permettere all’altra Parte e ai
 suoi fornitori, su una base di copertura dei costi, di informarsi sui programmi di
 formazione relativi al funzionamento del suo sistema degli appalti pubblici.
-35
-
-32
-
-Il primo scambio di informazioni (art. 63 par. 7) avviene due anni dopo l’entrata in vigore del presente Accordo. Nel frattempo le Parti si comunicano reciprocamente tutti i dati
-disponibili, paragonabili e pertinenti.
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
 Art. 65
-
-0.632.315.631.1
 
 Deroghe
 
 1. Nessuna disposizione del presente Titolo può essere invocata per impedire a una
 delle Parti di prendere misure o di non comunicare informazioni considerate necessarie per la protezione dei suoi interessi essenziali in materia di sicurezza relativi
-all’acquisto di armi, munizioni o materiale da guerra o per acquisti indispensabili
-per la sicurezza o la difesa nazionali.
+all’acquisto di armi, munizioni o materiale da guerra o per acquisti indispensabili per
+la sicurezza o la difesa nazionali.
 2. A condizione che le seguenti misure non si applichino in maniera arbitraria o non
 determinino una discriminazione ingiustificata tra le Parti per le quali prevalgono le
 medesime condizioni o una restrizione dissimulata degli scambi internazionali,
 nessuna disposizione del presente Titolo può essere invocata al fine di impedire che
 una Parte adotti o applichi misure:
+
+35
+
+Il primo scambio di informazioni (art. 63 par. 7) avviene due anni dopo l’entrata in vigore
+del presente Accordo. Nel frattempo le Parti si comunicano reciprocamente tutti i dati
+disponibili, paragonabili e pertinenti.
+
+33
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 (a) necessarie per tutelare la morale pubblica o per mantenere l’ordine e la sicurezza pubblici;
 (b) necessarie per tutelare la vita e la salute delle persone, degli animali e delle
 piante;
@@ -1651,8 +1626,8 @@ Art. 66
 
 Privatizzazione degli enti
 
-1. La Parte che desidera ritirare un ente dalla Sezione 2 dell’Appendice XII.A
-o XII.B, a seconda dei casi, perché il controllo statale su di esso è effettivamente
+1. La Parte che desidera ritirare un ente dalla Sezione 2 dell’Appendice XII.A o
+XII.B, a seconda dei casi, perché il controllo statale su di esso è effettivamente
 cessato, ne informa l’altra Parte36.
 2. Se una Parte contesta il ritiro adducendo che l’ente rimane soggetto al controllo
 statale, le Parti avviano consultazioni al fine di riequilibrare le loro offerte. Se non si
@@ -1667,33 +1642,35 @@ Qualora uno degli Stati dell’AELS o il Messico, a seconda del caso, offra, dop
 l’entrata in vigore del presente Accordo, vantaggi supplementari per quanto concerne l’accesso ai suoi appalti a uno Stato parte del GPA o del NAFTA, rispetto a
 quanto previsto dalle disposizioni del presente Titolo, si avviano negoziati con
 l’altra Parte per estenderle tali vantaggi su base reciproca.
-
-36
-
-Qualora entrambe le Parti abbiano adottato norme che consentono a un ente di derogare
-alle procedure di aggiudicazione, nel caso in cui l’ente in questione intenda acquistare
-solo per poter fornire beni e servizi nella stessa zona geografica e a condizioni sostanzialmente equivalenti, le Parti riesaminano la formulazione della presente disposizione.
-In caso di modifica dell’art. XXIV par. 6 lett. b del GPA o dell’art. 1023 del NAFTA, le
-Parti riesaminano la formulazione della presente disposizione.
-La disposizione modificata del GPA o del NAFTA non si applica tra le Parti fintanto che
-non è stata integrata in conformità del presente paragrafo.
-
-33
-
-0.632.315.631.1
-
 Art. 68
-
-Ordinamento tariffale AELS
 
 Altre disposizioni
 
 1. Il Comitato misto può adottare le misure appropriate per migliorare le condizioni
 di accesso effettivo agli appalti pubblici di una delle parti rientranti nel campo di
-applicazione del presente Titolo o, a seconda del caso, adattare il campo di applicazione fissato da detta Parte in modo tale da mantenere su una base equa le condizioni di libero accesso agli appalti pubblici.
+applicazione del presente Titolo o, a seconda del caso, adattare il campo di applicazione fissato da detta Parte in modo tale da mantenere su una base equa le condizioni
+di libero accesso agli appalti pubblici.
 2. Gli Stati dell’AELS comunicano al Messico, all’entrata in vigore del presente
 Accordo, un elenco indicativo di 40 autorità o imprese pubbliche rientranti nel
 campo di applicazione dell’Appendice XII.B.2. Gli enti contenuti in detto elenco
+36
+
+34
+
+Qualora entrambe le Parti abbiano adottato norme che consentono a un ente di derogare
+alle procedure di aggiudicazione, nel caso in cui l’ente in questione intenda acquistare
+solo per poter fornire beni e servizi nella stessa zona geografica e a condizioni
+sostanzialmente equivalenti, le Parti riesaminano la formulazione della presente
+disposizione.
+In caso di modifica dell’art. XXIV par. 6 lett. b del GPA o dell’art. 1023 del NAFTA,
+le Parti riesaminano la formulazione della presente disposizione.
+La disposizione modificata del GPA o del NAFTA non si applica tra le Parti fintanto che
+non è stata integrata in conformità del presente paragrafo.
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 devono essere rappresentativi della copertura offerta nella presente Sezione per
 quanto concerne la situazione geografica e i settori di attività.
 
@@ -1702,33 +1679,19 @@ Art. 69
 
 Protezione della proprietà intellettuale
 
-1. Le Parti accordano e garantiscono una protezione adeguata, effettiva e non
-discriminatoria dei diritti di proprietà intellettuale e prevedono misure per far
-rispettare detti diritti in caso di violazioni, falsificazioni e pirateria, conformemente
-alle disposizioni del presente articolo e dell’Appendice XXI.
+1. Le Parti accordano e garantiscono una protezione adeguata, effettiva e non discriminatoria dei diritti di proprietà intellettuale e prevedono misure per far rispettare
+detti diritti in caso di violazioni, falsificazioni e pirateria, conformemente alle disposizioni del presente articolo e dell’Appendice XXI.
 2. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello da esse riservato ai propri cittadini. Le deroghe a quest’obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo sugli
 aspetti dei diritti di proprietà intellettuale attinenti al commercio37 (denominato qui
 di seguito «Accordo TRIPS»).
-3. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello da esse riservato ai cittadini di qualsiasi altro Stato. Le deroghe a
-quest’obbligo devono essere conformi alle disposizioni materiali dell’Accordo
-TRIPS, in particolare agli articoli 4 e 5.
+3. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello da esse riservato ai cittadini di qualsiasi altro Stato. Le deroghe a quest’obbligo devono essere conformi alle disposizioni materiali dell’Accordo TRIPS,
+in particolare agli articoli 4 e 5.
 4. Su richiesta di una delle Parti, il Comitato misto avvia consultazioni in merito a
 questioni relative alla protezione dei diritti di proprietà intellettuale al fine di trovare
 soluzioni reciprocamente soddisfacenti alle difficoltà che potrebbero presentarsi in
 questo ambito. Ai fini del presente paragrafo, il termine «protezione» si riferisce alle
 questioni inerenti alla disponibilità, all’acquisizione, alla portata, al mantenimento e
-all’applicazione dei diritti di proprietà intellettuale, nonché alle questioni che
-riguardano l’esercizio di tali diritti.
-
-37
-
-34
-
-RS 0.632.20 allegato 1C
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
+all’applicazione dei diritti di proprietà intellettuale, nonché alle questioni che riguardano l’esercizio di tali diritti.
 
 VII Disposizioni istituzionali
 Art. 70
@@ -1738,10 +1701,19 @@ Comitato misto
 1. Le Parti istituiscono il Comitato misto AELS – Messico, composto da rappresentanti di ciascuna Parte.
 2. Il Comitato misto:
 (a) sorveglia l’esecuzione del presente Accordo;
-(b) considera qualsiasi possibilità di togliere altri ostacoli al commercio e
-sopprimere altre regolamentazioni restrittive degli scambi tra i Paesi
-dell’AELS e il Messico;
+(b) considera qualsiasi possibilità di togliere altri ostacoli al commercio e sopprimere altre regolamentazioni restrittive degli scambi tra i Paesi dell’AELS
+e il Messico;
 (c) sorveglia l’ulteriore elaborazione del presente Accordo;
+37
+
+RS 0.632.20 allegato 1C
+
+35
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 (d) sorveglia i lavori di tutti i sottocomitati e di tutti i gruppi di lavoro istituiti
 conformemente alle disposizioni del presente Accordo;
 (e) si adopera al fine di risolvere le controversie che possono sorgere in merito
@@ -1755,34 +1727,32 @@ di lavoro agiscono su mandato del Comitato misto.
 4. Il Comitato misto può prendere decisioni conformemente alle disposizioni del
 presente Accordo. In merito a altri affari, il Comitato misto può formulare raccomandazioni.
 5. Il Comitato misto prende le sue decisioni per consenso.
-6. Il Comitato misto si riunisce normalmente una volta all’anno in sessione ordinaria. Le sessioni ordinarie sono presiedute congiuntamente da uno degli Stati
-dell’AELS e dal Messico. Il Comitato misto stabilisce il proprio regolamento interno.
+6. Il Comitato misto si riunisce normalmente una volta all’anno in sessione ordinaria. Le sessioni ordinarie sono presiedute congiuntamente da uno degli Stati dell’AELS e dal Messico. Il Comitato misto stabilisce il proprio regolamento interno.
 7. Ciascuna Parte può chiedere in qualsiasi momento, mediante una notifica scritta
 indirizzata alle altre Parti, la convocazione di una sessione straordinaria del Comitato misto. La sessione straordinaria deve aver luogo entro trenta giorni dal ricevimento della notifica, salvo che le Parti convengano altrimenti.
-8. Il Comitato misto può decidere di emendare le Appendici e gli Allegati del
-presente Accordo. Fatto salvo il paragrafo 9, può fissare la data dell’entrata in vigore
+8. Il Comitato misto può decidere di emendare le Appendici e gli Allegati del presente Accordo. Fatto salvo il paragrafo 9, può fissare la data dell’entrata in vigore
 delle sue decisioni.
 9. Se un rappresentante di una Parte in seno al Comitato misto ha accettato una
 decisione soggetta all’adempimento delle procedure previste dalla sua Costituzione,
 la decisione entra in vigore quando l’ultima Parte notifica che i requisiti in materia
-di conformità con le sue procedure costituzionali sono adempiuti, salvo che la deci35
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
-sione stessa preveda una data posteriore. Il Comitato misto può stabilire che la decisione entri in vigore per le Parti che hanno adempiuto i requisiti, a condizione che il
-Messico sia tra queste. Una Parte può applicare provvisoriamente una decisione del
-Comitato misto prima della sua entrata in vigore, se questo è compatibile con la sua
-Costituzione.
+di conformità con le sue procedure costituzionali sono adempiuti, salvo che la decisione stessa preveda una data posteriore. Il Comitato misto può stabilire che la
+decisione entri in vigore per le Parti che hanno adempiuto i requisiti, a condizione
+che il Messico sia tra queste. Una Parte può applicare provvisoriamente una decisione del Comitato misto prima della sua entrata in vigore, se questo è compatibile con
+la sua Costituzione.
 
 VIII Composizione delle controversie
 Art. 71
 
 Campo d’applicazione
 
-1. Le disposizioni del presente Titolo si applicano a tutti gli affari relativi al
-presente Accordo, fatte salve le disposizioni contrarie previste dallo stesso.
+1. Le disposizioni del presente Titolo si applicano a tutti gli affari relativi al presente Accordo, fatte salve le disposizioni contrarie previste dallo stesso.
+
+36
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 2. Le disposizioni sull’arbitrato non si applicano agli articoli 9–13, 16, 26, 48, 50,
 51–55 e 69.
 Art. 72
@@ -1791,10 +1761,10 @@ Consultazioni
 
 1. Le Parti si adoperano in ogni momento per trovare un accordo in merito all’interpretazione e all’applicazione del presente Accordo e si sforzano, attraverso la
 cooperazione e le consultazioni, di giungere a una soluzione mutuamente soddisfacente di qualsiasi affare che potrebbe pregiudicarne l’esecuzione.
-2. Il Messico può chiedere per scritto di avere consultazioni con qualsiasi altra
-Parte e qualsiasi Stato dell’AELS può chiedere per scritto di avere consultazioni con
-il Messico, in merito a qualsiasi misura vigente o prevista o per qualsiasi affare che
-il Messico o detto Stato dell’AELS ritenga suscettibile di pregiudicare l’esecuzione
+2. Il Messico può chiedere per scritto di avere consultazioni con qualsiasi altra Parte
+e qualsiasi Stato dell’AELS può chiedere per scritto di avere consultazioni con il
+Messico, in merito a qualsiasi misura vigente o prevista o per qualsiasi affare che il
+Messico o detto Stato dell’AELS ritenga suscettibile di pregiudicare l’esecuzione
 delle disposizioni del presente Accordo. La Parte che chiede le consultazioni lo
 notifica contemporaneamente per scritto alle altre Parti e comunica loro tutte le
 informazioni pertinenti.
@@ -1811,16 +1781,10 @@ disposizioni del presente Accordo e l’affare non venga risolto entro 45 giorni
 che hanno avuto luogo consultazioni conformemente all’articolo 72, una o più Parti
 alla controversia può sottoporre l’affare a una procedura d’arbitrato mediante una
 notifica scritta indirizzata all’altra Parte. Una copia di detta notifica è inviata a tutte
-le Parti del presente Accordo in modo tale che ciascuna possa stabilire se ha un interesse sostanziale nell’affare. Se più di una Parte chiede che sia sottoposta a una
+le Parti del presente Accordo in modo tale che ciascuna possa stabilire se ha un
+interesse sostanziale nell’affare. Se più di una Parte chiede che sia sottoposta a una
 commissione d’arbitrato una controversia con la stessa Parte e relativa allo stesso
 affare, sarà istituita un’unica commissione d’arbitrato per esaminare tutte le controversie.
-
-36
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
 2. Una Parte all’Accordo che non è parte alla controversia può, mediante una notifica scritta alle parti alla controversia, presentare proposte scritte alla commissione
 d’arbitrato, ricevere proposte scritte dalle parti alla controversia, assistere a tutte le
 udienze e fare proposte orali.
@@ -1831,11 +1795,20 @@ Designazione degli arbitri
 1. La commissione d’arbitrato è composta di tre membri, salvo che le parti alla
 controversia decidano altrimenti.
 2. Nella notifica scritta di cui all’articolo 73, la Parte o le Parti che chiedono la
-procedura arbitrale designano uno dei membri della commissione, che può essere loro cittadino.
+procedura arbitrale designano uno dei membri della commissione, che può essere
+loro cittadino.
+
+37
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 3. La o le Parti a cui è indirizzata la notifica conformemente al paragrafo 2 devono a
 loro volta designare, entro 15 giorni dal ricevimento della stessa, un altro membro
 della commissione arbitrale, che può essere loro cittadino.
-4. Le parti alla controversia designano, entro 30 giorni dal ricevimento della notifica conformemente al paragrafo 2, un terzo membro della commissione arbitrale che
+4. Le parti alla controversia designano, entro 30 giorni dal ricevimento della notifica
+conformemente al paragrafo 2, un terzo membro della commissione arbitrale che
 non sia né cittadino né residente permanente di una delle Parti. L’arbitro così designato presiede la commissione arbitrale.
 5. Se i tre membri della commissione arbitrale non sono stati designati o nominati
 entro trenta giorni dal ricevimento della notifica conformemente al paragrafo 2, le
@@ -1860,13 +1833,6 @@ arbitrale si impegna a presentare il suo rapporto finale entro tre mesi dalla su
 4. Tutte le decisioni della commissione arbitrale, comprese l’adozione del rapporto
 finale e le decisioni preliminari, vengono prese alla maggioranza dei votanti. Ogni
 arbitro ha un voto.
-
-37
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
 5. La Parte che ha sporto reclamo può ritirare il suo reclamo in qualsiasi momento
 prima della presentazione del rapporto finale. Detto ritiro non pregiudica affatto il
 suo diritto di presentare a una data posteriore un nuovo reclamo in merito allo stesso
@@ -1880,52 +1846,54 @@ rapporto finale di cui all’articolo 75.
 2. La o le Parti interessate informano le altre parti alla controversia entro trenta
 giorni dalla presentazione del rapporto finale in merito alle loro intenzioni rispetto
 alla sua esecuzione.
-3. Le parti alla controversia si adoperano per giungere ad un accordo sulle misure
-specifiche necessarie all’esecuzione del rapporto finale.
-4. La o le Parti interessate si conformano senza indugio alle conclusioni del
-rapporto finale. Se questo non è possibile, le parti alla controversia convengono un
-termine ragionevole per farlo. Se non pervengono a un accordo, ciascuna parte alla
-controversia può chiedere alla commissione arbitrale originale di fissare detto termine tenuto conto delle circostanze. La commissione arbitrale rende la sua decisione
-entro quindici giorni dalla presentazione della richiesta.
-5. La o le Parti interessate notificano all’altra o alle altre parti alla controversia le
-misure adottate in vista dell’esecuzione del rapporto finale prima della scadenza del
-termine ragionevole fissato conformemente al paragrafo 4. Sulla base di questa
-notifica ogni parte alla controversia può chiedere alla commissione arbitrale originale di decidere in merito alla conformità di dette misure con le conclusioni del
-rapporto finale. La decisione della commissione arbitrale è resa entro sessanta giorni
-dalla presentazione della richiesta.
-6. Se la o le Parti interessate non notificano le misure adottate ai fini
-dell’esecuzione del rapporto finale prima della scadenza del termine ragionevole
-fissato conformemente al paragrafo 4 o se la commissione arbitrale decide che dette
-misure sono in contraddizione con le conclusioni del rapporto finale, la o le Parti
-interessate devono, su richiesta della o delle Parti che hanno sporto il reclamo,
-avviare consultazioni al fine di pervenire a un accordo su compensazioni mutuamente accettabili. Se non si giunge a un tale accordo entro venti giorni dalla
-presentazione della richiesta, la o le Parti che hanno sporto reclamo hanno il diritto
-di sospendere i vantaggi garantiti dalle disposizioni del presente Accordo, ma soltanto in proporzione al pregiudizio subito a causa delle misure incriminate per violazione del presente Accordo.
-7. Tra i vantaggi da sospendere, la o le Parti che hanno sporto reclamo danno la
-priorità ai vantaggi nello stesso o negli stessi settori toccati dalle misure incriminate
-dalla commissione arbitrale per violazione del presente Accordo. Se ritengono che
-non sia possibile sospendere vantaggi nel o nei settori toccati dalle misure incriminate, la o le Parti che hanno sporto reclamo possono sospendere vantaggi di un altro
-o di altri settori.
-
 38
 
 Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
 
+3. Le parti alla controversia si adoperano per giungere ad un accordo sulle misure
+specifiche necessarie all’esecuzione del rapporto finale.
+4. La o le Parti interessate si conformano senza indugio alle conclusioni del rapporto finale. Se questo non è possibile, le parti alla controversia convengono un termine
+ragionevole per farlo. Se non pervengono a un accordo, ciascuna parte alla controversia può chiedere alla commissione arbitrale originale di fissare detto termine
+tenuto conto delle circostanze. La commissione arbitrale rende la sua decisione entro
+quindici giorni dalla presentazione della richiesta.
+5. La o le Parti interessate notificano all’altra o alle altre parti alla controversia le
+misure adottate in vista dell’esecuzione del rapporto finale prima della scadenza del
+termine ragionevole fissato conformemente al paragrafo 4. Sulla base di questa
+notifica ogni parte alla controversia può chiedere alla commissione arbitrale originale di decidere in merito alla conformità di dette misure con le conclusioni del rapporto finale. La decisione della commissione arbitrale è resa entro sessanta giorni dalla
+presentazione della richiesta.
+6. Se la o le Parti interessate non notificano le misure adottate ai fini
+dell’esecuzione del rapporto finale prima della scadenza del termine ragionevole
+fissato conformemente al paragrafo 4 o se la commissione arbitrale decide che dette
+misure sono in contraddizione con le conclusioni del rapporto finale, la o le Parti
+interessate devono, su richiesta della o delle Parti che hanno sporto il reclamo,
+avviare consultazioni al fine di pervenire a un accordo su compensazioni mutuamente accettabili. Se non si giunge a un tale accordo entro venti giorni dalla presentazione della richiesta, la o le Parti che hanno sporto reclamo hanno il diritto di sospendere i vantaggi garantiti dalle disposizioni del presente Accordo, ma soltanto in
+proporzione al pregiudizio subito a causa delle misure incriminate per violazione del
+presente Accordo.
+7. Tra i vantaggi da sospendere, la o le Parti che hanno sporto reclamo danno la
+priorità ai vantaggi nello stesso o negli stessi settori toccati dalle misure incriminate
+dalla commissione arbitrale per violazione del presente Accordo. Se ritengono che
+non sia possibile sospendere vantaggi nel o nei settori toccati dalle misure incriminate, la o le Parti che hanno sporto reclamo possono sospendere vantaggi di un altro o
+di altri settori.
 8. La o le altre Parti che hanno sporto reclamo notificano all’altra o alle altre Parti i
 vantaggi che esse intendono sospendere entro sessanta giorni prima della data in cui la
-sospensione avrà effetto. Entro quindici giorni dalla notifica, ciascuna parte alla controversia può chiedere alla commissione arbitrale originale di decidere se i vantaggi che
-l’altra o le altre Parti che hanno sporto reclamo intendono sospendere sono equivalenti
-al pregiudizio subito a causa delle misure incriminate per violazione del presente
+sospensione avrà effetto. Entro quindici giorni dalla notifica, ciascuna parte alla controversia può chiedere alla commissione arbitrale originale di decidere se i vantaggi
+che l’altra o le altre Parti che hanno sporto reclamo intendono sospendere sono equivalenti al pregiudizio subito a causa delle misure incriminate per violazione del presente
 Accordo e se la sospensione proposta è conforme ai paragrafi 6 e 7. La decisione è resa
 entro quarantacinque giorni dalla presentazione della richiesta. Nessun vantaggio è
 sospeso fintanto che la commissione arbitrale non ha reso la sua decisione.
 9. La sospensione dei vantaggi è temporanea e viene applicata dalla o dalle Parti
-che hanno sporto reclamo fino a che le misure incriminate per violazione del
-presente Accordo vengano ritirate o modificate in modo tale da essere conformi al
-presente Accordo o fino a che le parti alla controversia siano giunte ad un accordo
-per porre termine a detta controversia.
+che hanno sporto reclamo fino a che le misure incriminate per violazione del presente Accordo vengano ritirate o modificate in modo tale da essere conformi al presente
+
+39
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
+Accordo o fino a che le parti alla controversia siano giunte ad un accordo per porre
+termine a detta controversia.
 10. Su richiesta di una delle parti alla controversia, la commissione arbitrale originale decide in merito alla conformità del rapporto finale con le misure adottate dopo
 la sospensione dei vantaggi e, sulla scorta di questa decisione, stabilisce se sia necessario porre fine o modificare la sospensione dei vantaggi. La decisione della
 commissione arbitrale è resa entro trenta giorni dalla presentazione della richiesta.
@@ -1939,38 +1907,39 @@ relazione con le disposizioni del presente Accordo e dell’Accordo OMC o di alt
 accordi successivi può essere composta in seno a un foro o all’altro, a scelta della
 Parte che ha sporto reclamo.
 2. Prima che uno Stato dell’AELS avvii una procedura di composizione di una
-controversia nei confronti del Messico o prima che il Messico avvii una procedura
-di composizione di una controversia nei confronti di uno Stato dell’AELS
-nell’ambito dell’OMC per motivi equivalenti nella sostanza a quelli che la Parte
-interessata potrebbe invocare in virtù delle disposizioni del presente Accordo, detta
-Parte notifica le sue intenzioni alle altre Parti. Un’altra Parte che intenda parimenti
-ricorrere a un procedura di composizione delle controversie in quanto ricorrente
-nell’ambito del presente Accordo e in merito al medesimo affare, ne informa senza
-indugio la Parte che ha inviato la notifica, e le due Parti iniziano le consultazioni al
-fine di pervenire ad un accordo per fare appello allo stesso foro. Se non si giunge a
-un accordo, la controversia viene composta nell’ambito del presente Accordo.
+controversia nei confronti del Messico o prima che il Messico avvii una procedura di
+composizione di una controversia nei confronti di uno Stato dell’AELS nell’ambito
+dell’OMC per motivi equivalenti nella sostanza a quelli che la Parte interessata
+potrebbe invocare in virtù delle disposizioni del presente Accordo, detta Parte notifica le sue intenzioni alle altre Parti. Un’altra Parte che intenda parimenti ricorrere a
+un procedura di composizione delle controversie in quanto ricorrente nell’ambito del
+presente Accordo e in merito al medesimo affare, ne informa senza indugio la Parte
+che ha inviato la notifica, e le due Parti iniziano le consultazioni al fine di pervenire
+ad un accordo per fare appello allo stesso foro. Se non si giunge a un accordo, la
+controversia viene composta nell’ambito del presente Accordo.
 3. Se le procedure di composizione delle controversie sono state avviate conformemente all’articolo 73 nell’ambito del presente Accordo, o nell’ambito dell’Accordo
 OMC, il foro scelto esclude l’altro.
 4. Ai fini del presente articolo le procedure di composizione delle controversie sono
 considerate come avviate nell’ambito dell’Accordo OMC quando una delle Parti ha
-
-39
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
 chiesto l’istituzione di una commissione conformemente all’articolo 6 dell’Intesa
 sulle norme e sulle procedure che disciplinano la risoluzione delle controversie38.
 Art. 78
 
 Disposizioni generali
 
-1. Qualsiasi scadenza stabilita nel presente Titolo può essere prorogata con
-l’accordo delle parti alla controversia.
+1. Qualsiasi scadenza stabilita nel presente Titolo può essere prorogata con l’accordo delle parti alla controversia.
 2. Salvo convenzione contraria delle parti alla controversia, le procedure della
 commissione arbitrale sono condotte conformemente alle Regole standard adottate
 in occasione della prima sessione del Comitato misto.
+
+38
+
+40
+
+RS 0.632.20 allegato 2
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
 
 IX Clausole finali
 Art. 79
@@ -1981,7 +1950,8 @@ Trasparenza
 procedure e decisioni amministrative e giudiziarie d’applicazione generale, nonché
 gli accordi internazionali che potrebbero avere un’influenza sulle disposizioni del
 presente Accordo.
-2. Le Parti rispondono senza indugio alle domande specifiche e si comunicano reciprocamente le informazioni relative alle questioni di cui al paragrafo 1.
+2. Le Parti rispondono senza indugio alle domande specifiche e si comunicano
+reciprocamente le informazioni relative alle questioni di cui al paragrafo 1.
 Art. 80
 
 Allegati
@@ -2001,33 +1971,28 @@ Art. 82
 Adesione
 
 Qualsiasi Stato può, su invito del Comitato misto, aderire al presente Accordo. I
-termini e le condizioni della partecipazione di una Parte supplementare sono
-soggetti a un accordo tra le Parti e lo Stato invitato.
-
-38
-
-40
-
-RS 0.632.20 allegato 2
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
+termini e le condizioni della partecipazione di una Parte supplementare sono soggetti
+a un accordo tra le Parti e lo Stato invitato.
 Art. 83
-
-0.632.315.631.1
 
 Recesso e conclusione
 
-1. Ciascuna Parte può recedere dal presente Accordo mediante notifica scritta indirizzata al Governo depositario. Il recesso ha effetto il primo giorno del sesto mese
-successivo alla data in cui il Governo depositario riceve la notifica.
-2. Se uno Stato dell’AELS recede dal presente Accordo, le Parti restanti sono
-convocate per discutere in merito alla continuazione dello stesso.
+1. Ciascuna Parte può recedere dal presente Accordo mediante notifica scritta
+indirizzata al Governo depositario. Il recesso ha effetto il primo giorno del sesto
+mese successivo alla data in cui il Governo depositario riceve la notifica.
+2. Se uno Stato dell’AELS recede dal presente Accordo, le Parti restanti sono convocate per discutere in merito alla continuazione dello stesso.
 Art. 84
 
 Entrata in vigore
 
-1. Il presente Accordo è soggetto a ratifica, accettazione o approvazione. Gli
-strumenti di ratifica, accettazione o approvazione sono depositati presso il Depositario.
+1. Il presente Accordo è soggetto a ratifica, accettazione o approvazione. Gli strumenti di ratifica, accettazione o approvazione sono depositati presso il Depositario.
+
+41
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 2. Il presente Accordo entra in vigore il 1° luglio 2001 per gli Stati firmatari che
 entro tale data avranno depositato i loro strumenti di ratifica, accettazione o approvazione presso il Governo depositario, sempre che il Messico sia tra gli Stati che
 hanno depositato i loro strumenti di ratifica, accettazione o approvazione.
@@ -2053,11 +2018,11 @@ versione inglese prevale. Un esemplare originale di ciascuna lingua è depositat
 presso il Governo di Norvegia.
 (Seguono le firme)
 
-41
+42
+
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
-
-Ordinamento tariffale AELS
 
 Atto finale
 
@@ -2072,17 +2037,16 @@ convengono:
 (2) di adottare le allegate Dichiarazioni Comuni e
 (3) di firmare l’allegato Protocollo d’intesa,
 documenti questi allegati al presente Atto finale.
-
 Fatto a Città del Messico, il 27 novembre 2000, in due esemplari originali in inglese
 e in spagnolo, ciascun testo facente parimente fede. Un esemplare originale redatto
 in ciascuna delle due lingue sarà depositato presso il Governo di Norvegia.
 (Seguono le firme)
 
-42
-
-Acc. tra gli Stati dell’AELS ed il Messico
+43
 
 0.632.315.631.1
+
+Ordinamento tariffale AELS
 
 Protocollo d’intesa
 Art. 4
@@ -2096,10 +2060,9 @@ Parti si astengono dall’adottare misure discriminatorie nuove o misure ancora 
 discriminatorie di quelle che si applicano già all’entrata in vigore del presente
 Accordo. Il termine «misure discriminatorie» va inteso nel senso dell’articolo 23.
 Paragrafo 3
-Le Parti convengono che l’«elenco degli impegni che stabiliscono il livello di liberalizzazione che le Parti accettano di accordarsi reciprocamente al termine di un
-periodo transitorio di dieci anni a decorrere dall’entrata in vigore del presente
-Accordo» di cui al paragrafo 3(a) dev’essere allestito sotto forma di «elenco negativo». In questo elenco negativo sono contenute le deroghe dall’obbligo di sopprimere
-praticamente tutte le rimanenti discriminazioni che ciascuna Parte manterrà dopo la
+Le Parti convengono che l’«elenco degli impegni che stabiliscono il livello di liberalizzazione che le Parti accettano di accordarsi reciprocamente al termine di un periodo transitorio di dieci anni a decorrere dall’entrata in vigore del presente Accordo»
+di cui al paragrafo 3(a) dev’essere allestito sotto forma di «elenco negativo». In
+questo elenco negativo sono contenute le deroghe dall’obbligo di sopprimere praticamente tutte le rimanenti discriminazioni che ciascuna Parte manterrà dopo la
 scadenza del periodo transitorio di cui al paragrafo 3.
 È convenuto che gli impegni da negoziare in merito alle modalità di fornitura di cui
 all’articolo 19 paragrafo 1 (d) si applicano alle Sezioni I e II. Per i servizi finanziari
@@ -2110,11 +2073,11 @@ Le Parti convengono che il rinvio all’articolo 22 paragrafo 4 significa che do
 l’adozione della decisione di cui al paragrafo 3 la clausola della nazione più favorita
 si applica a tutti i servizi e a tutti i prestatori di servizi dell’altra Parte, salvo eccezioni particolari che le Parti possono negoziare tra di loro.
 
-43
+44
+
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
-
-Ordinamento tariffale AELS
 
 Appendice XXI sui diritti di proprietà intellettuale di cui all’articolo 69
 Art. 2
@@ -2127,7 +2090,6 @@ disposizioni materiali della Convenzione del 5 ottobre 197340 sul brevetto europ
 L’Islanda ritiene che gli impegni di cui all’articolo 69 (protezione della proprietà
 intellettuale) non si differenziano materialmente da quelli contenuti nell’Accordo
 SEE.
-
 Fatto a Cancun, Quintana Roo, il 27 novembre 2000, in due esemplari originali in
 inglese e in spagnolo, ciascun testo facente parimente fede. In caso di conflitto, la
 versione inglese prevale. Un esemplare originale redatto in ciascuna delle due lingue
@@ -2137,16 +2099,16 @@ sarà depositato presso il Governo di Norvegia.
 39
 40
 
-44
-
 RS 0.232.162
 RS 0.232.142.2
 
-Acc. tra gli Stati dell’AELS ed il Messico
+45
 
 0.632.315.631.1
 
-Appendice I
+Ordinamento tariffale AELS
+
+Appendice I41
 
 Definizione della nozione di «prodotti originari»
 e metodi di cooperazione amministrativa
@@ -2162,12 +2124,16 @@ Definizioni
 41
 
 42
+
 43
+44
+
+46
 
 –
 
 «capitoli» e «voci», i capitoli e le voci (codici a quattro cifre) utilizzati nella
-nomenclatura del Sistema armonizzato41;
+nomenclatura del Sistema armonizzato42;
 
 –
 
@@ -2176,23 +2142,16 @@ determinata voce;
 
 –
 
-«spedizione», i prodotti spediti contemporaneamente da un esportatore a un
-destinatario ovvero accompagnati da un unico titolo di trasporto che copra il
-loro invio dall’esportatore al destinatario o, in mancanza di tale documento,
-da un’unica fattura;
-
-–
-
 «valore in dogana», il valore determinato conformemente all’Accordo relativo all’applicazione dell’articolo VII dell’Accordo generale sulle tariffe
-doganali e sul commercio del 199442 (Accordo OMC sul valore in dogana);
+doganali e sul commercio del 199443 (Accordo OMC sul valore in dogana);
 
 –
 
 «prezzo franco fabbrica», il prezzo franco fabbrica pagato per il prodotto al
 fabbricante in uno Stato dell’AELS o in Messico, nel cui stabilimento è stata
-effettuata l’ultima lavorazione o trasformazione, a condizione che esso
-comprenda il valore di tutti i materiali utilizzati, previa detrazione di eventuali imposte interne restituite o rimborsate al momento dell’esportazione
-del prodotto ottenuto43;
+effettuata l’ultima lavorazione o trasformazione, a condizione che esso comprenda il valore di tutti i materiali utilizzati, previa detrazione di eventuali
+imposte interne restituite o rimborsate al momento dell’esportazione del
+prodotto ottenuto44;
 
 –
 
@@ -2206,9 +2165,16 @@ voci e sottovoci, adottato dalle Parti contraenti nelle rispettive legislazioni;
 
 –
 
-«fabbricazione», qualsiasi tipo di lavorazione o trasformazione, incluso
-l’assemblaggio o le operazioni specifiche;
+«fabbricazione», qualsiasi tipo di lavorazione o trasformazione, incluso l’assemblaggio o le operazioni specifiche;
 
+–
+
+«materiale», qualsiasi ingrediente, materia prima, componente o parte, ecc.,
+impiegato nella fabbricazione del prodotto;
+
+Aggiornato dal n. 1 della Dec. n. 1/2008 del Comitato misto del 23 set. 2008, in vigore
+dal 1° mag 2009 (RU 2009 5059). Il n. 2 di detta Dec approva le Note esplicative
+sull’art. 13.
 La nomenclatura del Sistema armonizzato è riportata nella Tariffa doganale svizzera
 (RS 632.10 allegato), non pubblicata nella RS. Estratti possono essere ottenuti presso
 l’Amministrazione federale delle dogane, 3003 Berna.
@@ -2216,16 +2182,9 @@ RS 0.632.20 allegato 1A.9
 Se il prezzo franco fabbrica non è noto o non è sicuro, il fabbricante o esportatore della
 merce può presentare i costi di fabbricazione del prodotto.
 
-45
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
-
-Ordinamento tariffale AELS
-
-–
-
-«materiale», qualsiasi ingrediente, materia prima, componente o parte, ecc.,
-impiegato nella fabbricazione del prodotto;
 
 –
 
@@ -2259,7 +2218,7 @@ Art. 2
 Criterio dell’origine
 
 1. Ai fini dell’applicazione del presente Accordo, si considerano prodotti originari
-di uno Stato dell’AELS44:
+di uno Stato dell’AELS45:
 (a) i prodotti interamente ottenuti in uno Stato dell’AELS ai sensi dell’articolo 4;
 (b) i prodotti ottenuti in uno Stato dell’AELS in cui sono incorporati materiali
 non interamente ottenuti sul suo territorio, a condizione che detti materiali
@@ -2272,20 +2231,19 @@ Appendice.
 del Messico:
 (a) i prodotti interamente ottenuti in Messico ai sensi dell’articolo 4;
 (b) i prodotti ottenuti in Messico in cui sono incorporati materiali non interamente ottenuti sul suo territorio, a condizione che detti materiali siano stati
+oggetto in Messico di lavorazioni o trasformazioni sufficienti ai sensi dell’articolo 5; o
 
-44
-
-46
+45
 
 In ragione dell’unione doganale tra la Svizzera e il Liechtenstein, i prodotti originari del
 Liechtenstein sono considerati originari della Svizzera.
 
-Acc. tra gli Stati dell’AELS ed il Messico
+47
 
 0.632.315.631.1
 
-oggetto in Messico di lavorazioni o trasformazioni sufficienti ai sensi
-dell’articolo 5; o
+Ordinamento tariffale AELS
+
 (c) i prodotti oggetto di lavorazioni o trasformazioni in Messico esclusivamente
 per mezzo di materiali originari ai sensi della presente Appendice.
 Art. 3
@@ -2320,39 +2278,41 @@ Prodotti interamente ottenuti
 (f) i prodotti della pesca marittima e altri prodotti estratti dal mare, al di fuori
 delle acque territoriali degli Stati contraenti, con le loro navi;
 (g) i prodotti ottenuti a bordo delle navi officina delle Parti contraenti, esclusivamente a partire dai prodotti di cui alla lettera (f);
-(h) gli articoli usati, a condizione che siano ivi raccolti e possano servire
-soltanto al recupero delle materie prime, compresi i pneumatici usati che
-possono servire soltanto per la rigenerazione o essere utilizzati come cascami45;
+(h) gli articoli usati, a condizione che siano ivi raccolti e possano servire soltanto al recupero delle materie prime, compresi i pneumatici usati che possono
+servire soltanto per la rigenerazione o essere utilizzati come cascami46;
+
+46
+
+48
+
 (i)
-45
 
 gli scarti e i residui provenienti da operazioni manifatturiere ivi effettuate;
 
-Il Paese di importazione può assoggettare questi prodotti a una procedura doganale che
-garantisca la loro utilizzazione conforme alla presente lettera.
-
-47
-
-0.632.315.631.1
-
 (j)
-
-Ordinamento tariffale AELS
 
 i prodotti estratti dal suolo o dal sottosuolo marino al di fuori delle loro
 acque territoriali, purché le Parti contraenti abbiano diritti esclusivi per lo
 sfruttamento di detto suolo o sottosuolo; e
 
+Il Paese di importazione può assoggettare questi prodotti a una procedura doganale che
+garantisca la loro utilizzazione conforme alla presente lettera.
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 (k) le merci ivi ottenute esclusivamente a partire dai prodotti di cui alle lettere
 da (a) a (j).
-2. Le espressioni «loro navi» e «loro navi officina» di cui al paragrafo 1 lettere (f)
-e (g) si applicano soltanto alle navi e alle navi officina:
+2. Le espressioni «loro navi» e «loro navi officina» di cui al paragrafo 1 lettere (f) e
+(g) si applicano soltanto alle navi e alle navi officina:
 (a) che sono immatricolate o registrate in uno Stato dell’AELS o in Messico;
 (b) che battono bandiera di uno Stato dell’AELS o del Messico;
 (c) che appartengono, in misura non inferiore al 50 per cento, a cittadini si uno
 Stato dell’AELS o del Messico oppure a una società la cui sede principale è
 situata in uno Stato dell’AELS o in Messico, di cui il dirigente o i dirigenti,
-il presidente del Consiglio di amministrazione o di vigilanza e la maggioranza dei membri di tali consigli sono cittadini di Stati dell’AELS o del Messico e di cui, inoltre, per quanto riguarda le società di persone o le società a
+il presidente del Consiglio di amministrazione o di vigilanza e la maggioranza dei membri di tali consigli sono cittadini di Stati dell’AELS o del Messico
+e di cui, inoltre, per quanto riguarda le società di persone o le società a
 responsabilità limitata, almeno metà del capitale appartiene a tali Stati, a enti
 pubblici o a cittadini degli Stati dell’AELS o del Messico;
 (d) il cui comandante e i cui ufficiali sono tutti cittadini di Stati dell’AELS o del
@@ -2368,8 +2328,8 @@ sufficientemente lavorati o trasformati quando sono soddisfatte le condizioni st
 Dette condizioni stabiliscono, per tutti i prodotti contemplati dal presente Accordo,
 la lavorazione o la trasformazione cui devono essere sottoposti i materiali non originari impiegati nella fabbricazione, e si applicano esclusivamente a detti materiali. Ne
 consegue pertanto che, se un prodotto che ha acquisito il carattere originario perché
-soddisfa le condizioni indicate nell’Allegato 2, indipendentemente dal fatto che
-detto prodotto sia stato fabbricato nella stessa impresa o in un’altra in uno Stato
+soddisfa le condizioni indicate nell’Allegato 2, indipendentemente dal fatto che detto
+prodotto sia stato fabbricato nella stessa impresa o in un’altra in uno Stato
 dell’AELS o in Messico, è impiegato nella fabbricazione di un altro prodotto, le
 condizioni applicabili al prodotto in cui esso è incorporato non gli si applicano, e
 non si tiene alcun conto dei materiali non originari eventualmente impiegati nella
@@ -2380,15 +2340,15 @@ dell’articolo 2 quando sono adempiute le condizioni dell’elenco di detto All
 3. In deroga al paragrafo 1, i materiali non originari che, in base alle condizioni
 indicate nell’elenco, non dovrebbero essere utilizzati nella fabbricazione di un
 prodotto, possono essere ugualmente utilizzati a condizione che:
+(a) il loro valore totale non superi il 10 per cento del prezzo franco fabbrica del
+prodotto;
 
-48
-
-Acc. tra gli Stati dell’AELS ed il Messico
+49
 
 0.632.315.631.1
 
-(a) il loro valore totale non superi il 10 per cento del prezzo franco fabbrica del
-prodotto;
+Ordinamento tariffale AELS
+
 (b) l’applicazione del presente paragrafo non comporti il superamento di una
 qualsiasi delle percentuali indicate nell’Allegato 2 relative al valore massimo
 dei materiali non originari.
@@ -2399,47 +2359,44 @@ Art. 6
 
 Lavorazioni o trasformazioni insufficienti
 
-1. In deroga al paragrafo 2, si considerano insufficienti a conferire il carattere originario, indipendentemente dal rispetto o meno dei requisiti dell’articolo 5, le seguenti
-lavorazioni o trasformazioni:
-(a) le manipolazioni destinate ad assicurare la conservazione in buone condizioni dei prodotti durante il loro trasporto e magazzinaggio (ventilazione,
-spanditura, essiccazione, surgelazione, refrigerazione, immersione in acqua
-salata, solforata o addizionata di altre sostanze, estrazione di parti avariate e
+1. In deroga al paragrafo 2, si considerano insufficienti a conferire il carattere
+originario, indipendentemente dal rispetto o meno dei requisiti dell’articolo 5, le
+seguenti lavorazioni o trasformazioni:
+(a) le manipolazioni destinate ad assicurare la conservazione in buone condizioni dei prodotti durante il loro trasporto e magazzinaggio (ventilazione, spanditura, essiccazione, surgelazione, refrigerazione, immersione in acqua salata, solforata o addizionata di altre sostanze, estrazione di parti avariate e
 operazioni analoghe);
 (b) la diluizione con acqua o con altra sostanza che di fatto non altera le caratteristiche del prodotto;
-(c) le semplici46 operazioni di spolveratura, vaglio o cernita, selezione, classificazione, assortimento (ivi inclusa la costituzione di assortimenti di articoli),
+(c) le semplici47 operazioni di spolveratura, vaglio o cernita, selezione, classificazione, assortimento (ivi inclusa la costituzione di assortimenti di articoli),
 lavaggio, pittura, mondatura o sgusciatura, sgranatura e taglio;
 (d) (i)
 
 il cambiamento di imballaggi, la scomposizione e la composizione di
 confezioni,
-(ii) le semplici47 operazioni di inserimento in bottiglie, boccette, borse,
-casse o scatole, o di fissaggio a supporti di cartone, su tavolette, ecc., e
+(ii) le semplici48 operazioni di inserimento in bottiglie, boccette, borse, casse o scatole, o di fissaggio a supporti di cartone, su tavolette, ecc., e
 ogni altra semplice operazione di condizionamento;
 
 (e) l’apposizione di marchi, etichette o altri analoghi segni distintivi sui prodotti
 o sui loro imballaggi;
 (f) la pulitura, compresa la rimozione di ossido, olio, pittura o altri rivestimenti;
-(g) il semplice48 assemblaggio di parti allo scopo di formare un prodotto
-completo;
-
-46
+(g) il semplice49 assemblaggio di parti allo scopo di formare un prodotto completo;
 
 47
+
 48
+49
+
+50
 
 «semplice» designa, in generale, le operazioni che non richiedono nessuna conoscenza
 speciale né macchine, apparecchi o equipaggiamenti concepiti specialmente per
 effettuare dette operazioni.
-Cfr. nota all'art. 6 n. 1 lett. (c), qui avanti.
-Cfr. nota all'art. 6 n. 1 lett. (c), qui avanti.
+Cfr. nota all’art. 6 n. 1 lett. (c), qui avanti.
+Cfr. nota all’art. 6 n. 1 lett. (c), qui avanti.
 
-49
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
 
-Ordinamento tariffale AELS
-
-(h) la semplice miscela49 di prodotti anche di specie diverse, quando uno o più
+(h) la semplice miscela50 di prodotti anche di specie diverse, quando uno o più
 componenti della miscela non rispondano alle condizioni fissate nell’Allegato 2 per poter essere considerati originari di uno Stato dell’AELS o del
 Messico;
 (i)
@@ -2459,13 +2416,13 @@ Art. 7
 Unità di riferimento
 
 1. L’unità di riferimento ai fini dell’applicazione della presente Appendice è lo
-specifico prodotto adottato come unità di base per determinare la classificazione secondo la nomenclatura del Sistema armonizzato.
+specifico prodotto adottato come unità di base per determinare la classificazione
+secondo la nomenclatura del Sistema armonizzato.
 Ne consegue che:
 a)
 
 quando un prodotto composto da un gruppo o da un insieme di articoli è
-classificato, secondo il Sistema armonizzato, in un’unica voce, l’intero
-complesso costituisce l’unità di riferimento;
+classificato, secondo il Sistema armonizzato, in un’unica voce, l’intero complesso costituisce l’unità di riferimento;
 
 b)
 
@@ -2481,25 +2438,27 @@ Separazione contabile
 
 1. Se la detenzione di scorte separate di materiali originari e non originari identici e
 intercambiabili comporta costi notevoli o difficoltà materiali, su richiesta scritta
-degli interessati, le autorità doganali o l’autorità pubblica competente possono autorizzare per la gestione di tali scorte l’uso della cosiddetta «separazione contabile».
+degli interessati, le autorità doganali o l’autorità pubblica competente possono
+autorizzare per la gestione di tali scorte l’uso della cosiddetta «separazione contabile».
 2. Detto metodo deve poter garantire che, su un determinato periodo di riferimento,
 il numero di prodotti ottenuti che possono essere considerati «originari» coincida
 con il numero che si sarebbe ottenuto se vi fosse stata una divisione fisica delle
 scorte.
-
-49
-
 50
 
-«semplice miscela» designa, in generale, le operazioni che non richiedono nessuna conoscenza speciale né macchine, apparecchi o equipaggiamenti concepiti specialmente per
-effettuare dette operazioni. La semplice miscela non comprende tuttavia reazioni chimiche. La reazione chimica è un processo (compresi i processi biochimici) che
+«semplice miscela» designa, in generale, le operazioni che non richiedono nessuna
+conoscenza speciale né macchine, apparecchi o equipaggiamenti concepiti specialmente
+per effettuare dette operazioni. La semplice miscela non comprende tuttavia reazioni
+chimiche. La reazione chimica è un processo (compresi i processi biochimici) che
 implica la rottura di una catena intermolecolare o una modifica della disposizione degli
 atomi in una molecola, avente come conseguenza la formazione di una molecola con una
 nuova struttura.
 
-Acc. tra gli Stati dell’AELS ed il Messico
+51
 
 0.632.315.631.1
+
+Ordinamento tariffale AELS
 
 3. Detto metodo è registrato, applicato e mantenuto conformemente ai principi
 contabili generalmente accettati applicabili nel territorio della Parte contraente nella
@@ -2507,7 +2466,8 @@ quale il prodotto è fabbricato.
 4. Le autorità doganali o l’autorità pubblica competente possono concedere tale
 autorizzazione alle condizioni che esse considerano appropriate.
 5. Il beneficiario di questa facilitazione può emettere prove dell’origine o farne
-richiesta, a seconda del caso, per la quantità di prodotti che possono essere considerati originari. Su richiesta delle autorità doganali o dell’autorità pubblica competente, il beneficiario fornisce una dichiarazione relativa al modo in cui i quantitativi sono stati gestiti.
+richiesta, a seconda del caso, per la quantità di prodotti che possono essere considerati originari. Su richiesta delle autorità doganali o dell’autorità pubblica competente, il beneficiario fornisce una dichiarazione relativa al modo in cui i quantitativi
+sono stati gestiti.
 6. Le autorità doganali o l’autorità pubblica competente controllano il modo in cui
 l’autorizzazione viene utilizzata e possono ritirare tale autorizzazione in qualsiasi
 momento qualora il beneficiario ne faccia un qualunque uso improprio o non rispetti
@@ -2516,8 +2476,7 @@ Art. 9
 
 Accessori, pezzi di ricambio e utensili
 
-Gli accessori, i pezzi di ricambio e gli utensili che vengono consegnati con
-un’attrezzatura, una macchina, un apparecchio o un veicolo, che fanno parte del suo
+Gli accessori, i pezzi di ricambio e gli utensili che vengono consegnati con un’attrezzatura, una macchina, un apparecchio o un veicolo, che fanno parte del suo
 normale equipaggiamento e sono inclusi nel prezzo o per i quali non viene emessa
 una fattura distinta, si considerano un tutto unico con l’attrezzatura, la macchina,
 l’apparecchio o il veicolo in questione.
@@ -2541,11 +2500,11 @@ seguenti elementi eventualmente utilizzati per la sua fabbricazione:
 (d) ogni altra merce che non entra, né è destinata a entrare nella composizione
 finale del prodotto.
 
-51
+52
+
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
-
-Ordinamento tariffale AELS
 
 Titolo III
 Requisiti territoriali
@@ -2553,61 +2512,55 @@ Art. 12
 
 Principio della territorialità
 
-1. Fatte salve le possibilità previste dall’articolo 3, le condizioni stabilite nel
-titolo II devono essere soddisfatte senza interruzione in Messico o in uno Stato
+1. Fatte salve le possibilità previste dall’articolo 3, le condizioni stabilite nel titolo II devono essere soddisfatte senza interruzione in Messico o in uno Stato
 dell’AELS.
 2. Le merci originarie esportate dal Messico o da un Paese dell’AELS verso un altro
 Paese e successivamente reimportate sono considerate non originarie, a meno che
 non si forniscano alle autorità doganali la prova soddisfacente:
 (a) che le merci reimportate sono le stesse merci che erano state esportate; e
-(b) che esse non sono state sottoposte ad alcuna operazione, oltre a quelle
-necessarie per conservarle in buono stato durante la loro permanenza nel
-Paese in questione o nel corso dell’esportazione.
+(b) che esse non sono state sottoposte ad alcuna operazione, oltre a quelle necessarie per conservarle in buono stato durante la loro permanenza nel Paese in
+questione o nel corso dell’esportazione.
 Art. 13
 
 Trasporto diretto
 
 1. Il trattamento preferenziale previsto dal presente Accordo si applica unicamente
-ai prodotti che soddisfano i requisiti della presente Appendice trasportati direttamente tra uno Stato dell’AELS e il Messico. Tuttavia, il trasporto dei prodotti in una
-sola spedizione non frazionata può effettuarsi con attraversamento di altri territori,
-all’occorrenza con trasbordo o deposito temporaneo in tali territori, a condizione che
-i territori rimangano sotto la sorveglianza delle autorità doganali dello Stato di
-transito o di deposito e non vi subiscano altre operazioni a parte lo scarico e il ricarico o le operazioni destinate a garantirne la conservazione in buono stato.
+ai prodotti che soddisfano i requisiti della presente Appendice trasportati direttamente tra uno Stato dell’AELS e il Messico. Tuttavia, il trasporto dei prodotti può effettuarsi con attraversamento di altri territori, all’occorrenza con trasbordo o deposito
+temporaneo in tali territori, a condizione che i territori rimangano sotto la sorveglianza delle autorità doganali dello Stato di transito o di deposito e non vi subiscano
+altre operazioni a parte lo scarico e il ricarico, il frazionamento o le operazioni
+destinate a garantirne la conservazione in buono stato.
 2. La prova che sono state soddisfatte le condizioni di cui al paragrafo 1 viene
 fornita presentando alle autorità doganali del Paese importatore:
-(a) un titolo di trasporto unico per il passaggio dal Paese esportatore fino
-all’uscita dal Paese di transito; oppure
-(b) un certificato rilasciato dalle autorità doganali del Paese di transito contenente:
-(i) l’esatta designazione della merce,
-(ii) la data di scarico e ricarico dei prodotti e, se del caso, il nome delle
-navi o degli altri mezzi di trasporto utilizzati, e
-(iii) la certificazione delle condizioni in cui è avvenuta la sosta delle merci
-nel Paese di transito; oppure
-c)
+a)
+
+dei titoli di trasporto per il passaggio dal Paese esportatore fino all’uscita dal
+Paese di transito; oppure
+
+b)
+
+in mancanza dei documenti di cui sopra, qualsiasi altro documento probatorio.
 
 Art. 14
 
-in mancanza dei documenti di cui sopra, qualsiasi altro documento probatorio.
 Esposizioni
 
 1. I prodotti originari spediti per un’esposizione in un Paese terzo e venduti, dopo
 l’esposizione, per essere importati in uno Stato dell’AELS o in Messico beneficiano,
-
-52
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
-all’importazione, del trattamento preferenziale previsto dal presente Accordo,
-purché sia fornita alle autorità doganali la prova soddisfacente che:
+all’importazione, del trattamento preferenziale previsto dal presente Accordo, purché sia fornita alle autorità doganali la prova soddisfacente che:
 (a) un esportatore ha spedito detti prodotti da uno Stato dell’AELS o dal Messico nel Paese dell’esposizione e ve li ha esposti;
 (b) l’esportatore ha venduto o ceduto i prodotti a un destinatario in uno Stato
 dell’AELS o in Messico;
+
+53
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 (c) i prodotti sono stati spediti nel corso dell’esposizione o subito dopo, nello
 stato in cui erano stati inviati all’esposizione; e
-(d) dal momento in cui sono stati inviati all’esposizione, i prodotti non sono
-stati utilizzati per scopi diversi dalla presentazione all’esposizione stessa.
+(d) dal momento in cui sono stati inviati all’esposizione, i prodotti non sono stati
+utilizzati per scopi diversi dalla presentazione all’esposizione stessa.
 2. Il paragrafo 1 si applica a tutte le esposizioni, fiere o manifestazioni pubbliche
 analoghe di natura commerciale, industriale, agricola o artigianale, diverse da quelle
 organizzate a fini privati in negozi o locali commerciali per la vendita di prodotti
@@ -2639,19 +2592,24 @@ antidumping e compensatori.
 sgravi o mancati pagamenti, parziali o totali, di dazi all’importazione applicabili in
 uno Stato dell’AELS o in Messico ai materiali utilizzati nella fabbricazione, qualora
 tali rimborsi, sgravi o mancati pagamenti si applichino, di diritto o di fatto, quando i
+prodotti ottenuti da detti materiali sono esportati, ma non quando sono destinati al
+consumo interno51.
+4. L’esportatore di prodotti coperti da una prova dell’origine deve essere pronto a
+presentare in qualsiasi momento, su richiesta delle autorità doganali, tutti i documenti atti a comprovare che non è stata ottenuta alcuna restituzione per quanto riguarda i
+51
 
-53
+54
+
+Le Parti contraenti concordano che il pagamento dei dazi all’importazione può essere
+differito fino ad esportazione del prodotto finale avvenuta, in modo che le autorità
+possano conoscere la destinazione finale del prodotto.
+
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
 
-Ordinamento tariffale AELS
-
-prodotti ottenuti da detti materiali sono esportati, ma non quando sono destinati al
-consumo interno50.
-4. L’esportatore di prodotti coperti da una prova dell’origine deve essere pronto a
-presentare in qualsiasi momento, su richiesta delle autorità doganali, tutti i documenti atti a comprovare che non è stata ottenuta alcuna restituzione per quanto
-riguarda i materiali non originari utilizzati nella fabbricazione dei prodotti in
-questione e che tutti i dazi doganali applicabili a tali materiali sono stati effettivamente pagati.
+materiali non originari utilizzati nella fabbricazione dei prodotti in questione e che
+tutti i dazi doganali applicabili a tali materiali sono stati effettivamente pagati.
 5. Le disposizioni dei paragrafi 1–4 si applicano anche agli imballaggi di cui
 all’articolo 7 paragrafo 2, agli accessori, ai pezzi di ricambio e agli utensili di cui
 all’articolo 9 , nonché agli assortimenti di cui all’articolo 10, quando detti articoli
@@ -2669,45 +2627,42 @@ originari del Messico importati in uno Stato dell’AELS beneficiano del trattam
 preferenziale previsto dal presente Accordo su presentazione:
 (a) di un certificato di circolazione EUR.1, il cui modello figura nell’Allegato 3;
 (b) nei casi di cui all’articolo 21 paragrafo 1 di una dichiarazione, il cui testo è
-riportato nell’Allegato 4, rilasciata dall’esportatore su una fattura, una bolletta di consegna o qualsiasi altro documento commerciale (in appresso
-denominata «dichiarazione su fattura») che descriva i prodotti in questione
-in maniera sufficientemente dettagliata da consentirne l’identificazione.
+riportato nell’Allegato 4, rilasciata dall’esportatore su una fattura, una bolletta di consegna o qualsiasi altro documento commerciale (in appresso denominata «dichiarazione su fattura») che descriva i prodotti in questione in
+maniera sufficientemente dettagliata da consentirne l’identificazione.
 2. In conformità con l’articolo 24 e con la legislazione nazionale del Paese di
 importazione, l’importatore deve chiedere il trattamento preferenziale al momento
 dell’importazione di un prodotto originario, con o senza prova dell’origine.
 Nel caso in cui non sia in possesso della prova dell’origine al momento dell’importazione, l’importatore può presentare la prova dell’origine o qualsiasi altra prova
 concernente l’origine in un momento successivo, in conformità con la legislazione
-del Paese di importazione; per il Messico il limite di tempo è di un anno
-dall’importazione e per gli Stati dell’AELS di almeno un anno dallo sdoganamento.
+del Paese di importazione; per il Messico il limite di tempo è di un anno dall’importazione e per gli Stati dell’AELS di almeno un anno dallo sdoganamento.
 3. In deroga al paragrafo 1, i prodotti originari ai sensi della presente Appendice
-beneficiano all’importazione, nei casi di cui all’articolo 26, del trattamento preferenziale previsto dal presente Accordo senza che sia necessario presentare alcuno
-dei documenti di cui al paragrafo 1.
-50
-
-54
-
-Le Parti contraenti concordano che il pagamento dei dazi all’importazione può essere differito fino ad esportazione del prodotto finale avvenuta, in modo che le autorità
-possano conoscere la destinazione finale del prodotto.
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
+beneficiano all’importazione, nei casi di cui all’articolo 26, del trattamento preferenziale previsto dal presente Accordo senza che sia necessario presentare alcuno dei
+documenti di cui al paragrafo 1.
 Art. 17
-
-0.632.315.631.1
 
 Procedura di rilascio dei certificati di circolazione EUR.1
 
-1. Il certificato di circolazione EUR.1 viene rilasciato dalle autorità doganali o
-dall’autorità pubblica competente del Paese esportatore51 su richiesta scritta compilata dall’esportatore o, sotto la responsabilità di quest’ultimo, dal suo rappresentante
+1. Il certificato di circolazione EUR.1 viene rilasciato dalle autorità doganali o dall’autorità pubblica competente del Paese esportatore52 su richiesta scritta compilata
+dall’esportatore o, sotto la responsabilità di quest’ultimo, dal suo rappresentante
 autorizzato.
+52
+
+In ragione dell’unione doganale tra la Svizzera e il Liechtenstein, la Svizzera rappresenta
+il Liechtenstein.
+
+55
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 2. A tale scopo, l’esportatore o il suo rappresentante autorizzato compila il formulario del certificato di circolazione EUR.1 e il formulario di domanda, i cui modelli
 figurano all’Allegato 3. Detti formulari sono compilati in una delle lingue ufficiali
 delle Parti contraenti o in inglese conformemente alle disposizioni di diritto interno
 del Paese d’esportazione. Se vengono compilati a mano, devono essere scritti con
 inchiostro e in stampatello. La descrizione dei prodotti dev’essere redatta
-nell’apposita casella senza spaziature. Qualora lo spazio della casella non sia
-completamente utilizzato, si deve tracciare una linea orizzontale sotto l’ultima riga e
-si deve sbarrare la parte non riempita.
+nell’apposita casella senza spaziature. Qualora lo spazio della casella non sia completamente utilizzato, si deve tracciare una linea orizzontale sotto l’ultima riga e si
+deve sbarrare la parte non riempita.
 3. L’esportatore che richiede il rilascio di un certificato di circolazione EUR.1 deve
 essere pronto a presentare in qualsiasi momento, su richiesta delle autorità doganali
 o dell’autorità pubblica competente del Paese di esportazione in cui viene rilasciato
@@ -2730,19 +2685,7 @@ aggiunta fraudolenta.
 casella 11 del certificato.
 7. Il certificato di circolazione EUR.1 è rilasciato dalle autorità doganali o dall’autorità pubblica competente e tenuto a disposizione dell’esportatore dal momento in
 cui l’esportazione ha effettivamente luogo o è assicurata.
-
-51
-
-In ragione dell’unione doganale tra la Svizzera e il Liechtenstein, la Svizzera rappresenta
-il Liechtenstein.
-
-55
-
-0.632.315.631.1
-
 Art. 18
-
-Ordinamento tariffale AELS
 
 Rilascio a posteriori del certificato di circolazione EUR.1
 
@@ -2753,11 +2696,17 @@ se:
 (b) vengono fornite alle autorità doganali o all’autorità pubblica competente
 prove sufficienti del fatto che un certificato di circolazione EUR.1 è stato
 rilasciato ma non è stato accettato all’importazione per motivi tecnici.
+56
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 2. Ai fini dell’applicazione del paragrafo 1, l’esportatore deve indicare nella sua
 domanda il luogo e la data di spedizione dei prodotti cui si riferisce il certificato di
 circolazione EUR.1, nonché i motivi della sua richiesta.
-3. Le autorità doganali o l’autorità pubblica competente possono rilasciare a posteriori un certificato di circolazione EUR.1 solo dopo aver verificato che le indicazioni contenute nella domanda dell’esportatore sono conformi a quelle della pratica
-corrispondente.
+3. Le autorità doganali o l’autorità pubblica competente possono rilasciare a posteriori un certificato di circolazione EUR.1 solo dopo aver verificato che le indicazioni
+contenute nella domanda dell’esportatore sono conformi a quelle della pratica corrispondente.
 4. I certificati di circolazione EUR.1 rilasciati a posteriori devono recare una delle
 seguenti diciture:
 «ÚTGEFID EFTIR Á», «NACHTRÄGLICH AUSGESTELLT», «DÉLIVRÉ À
@@ -2782,26 +2731,27 @@ Art. 20
 Rilascio dei certificati di circolazione EUR.1 sulla base di una prova
 dell’origine rilasciata o compilata in precedenza
 
-Se i prodotti originari sono posti sotto il controllo di un ufficio doganale in uno
-Stato dell’AELS o in Messico, si può sostituire la prova dell’origine iniziale con uno
-56
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
-o più certificati di circolazione EUR.1 al fine di inviare tutti i prodotti, o parte di
-essi, verso un’altra Parte contraente o altrove nel Paese di importazione interessato. I
-certificati di circolazione EUR.1 sostitutivi sono rilasciati, in conformità con la legislazione del Paese di importazione, dall’ufficio doganale sotto il cui controllo sono
-posti i prodotti.
+Se i prodotti originari sono posti sotto il controllo di un ufficio doganale in uno Stato
+dell’AELS o in Messico, si può sostituire la prova dell’origine iniziale con uno o più
+certificati di circolazione EUR.1 al fine di inviare tutti i prodotti, o parte di essi,
+verso un’altra Parte contraente o altrove nel Paese di importazione interessato. I
+certificati di circolazione EUR.1 sostitutivi sono rilasciati, in conformità con la
+legislazione del Paese di importazione, dall’ufficio doganale sotto il cui controllo
+sono posti i prodotti.
 Art. 21
 
 Condizioni per la compilazione di una dichiarazione su fattura
 
 1. La dichiarazione su fattura di cui all’articolo 16 paragrafo 1 può essere compilata:
+
+57
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 (a) da un esportatore autorizzato ai sensi dell’articolo 22 o
-(b) da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più
-colli contenenti prodotti originari il cui valore totale non superi gli importi
+(b) da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più colli contenenti prodotti originari il cui valore totale non superi gli importi
 seguenti:
 (i)
 6 000 euro,
@@ -2829,28 +2779,26 @@ tali dichiarazioni, purché egli consegni alle autorità doganali o all’autori
 competente del Paese d’esportazione un impegno scritto in cui accetta la piena
 responsabilità di qualsiasi dichiarazione su fattura che lo identifichi come se questa
 recasse effettivamente la sua firma manoscritta.
-
-57
-
-0.632.315.631.1
-
-Ordinamento tariffale AELS
-
-6. La dichiarazione su fattura può essere compilata dall’esportatore al momento
-dell’esportazione dei prodotti cui si riferisce o successivamente.
+6. La dichiarazione su fattura può essere compilata dall’esportatore al momento dell’esportazione dei prodotti cui si riferisce o successivamente.
 Art. 22
 
 Esportatore autorizzato
 
 1. Le autorità doganali o l’autorità pubblica competente del Paese d’esportazione
-possono autorizzare qualsiasi esportatore che effettui frequenti esportazioni di
-prodotti ai sensi del presente Accordo a compilare dichiarazioni su fattura indipendentemente dal valore dei prodotti in questione. L’esportatore che richiede tale
-autorizzazione deve offrire alle autorità doganali o all’autorità pubblica competente
-le garanzie necessarie per accertare il carattere originario dei prodotti e l’osservanza
+possono autorizzare qualsiasi esportatore che effettui frequenti esportazioni di prodotti ai sensi del presente Accordo a compilare dichiarazioni su fattura indipendentemente dal valore dei prodotti in questione. L’esportatore che richiede tale autorizzazione deve offrire alle autorità doganali o all’autorità pubblica competente le
+garanzie necessarie per accertare il carattere originario dei prodotti e l’osservanza
 degli altri requisiti della presente Appendice.
+58
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 2. Le autorità doganali o l’autorità pubblica competente possono conferire lo status
 di esportatore autorizzato alle condizioni che esse considerano appropriate.
-3. Le autorità doganali o l’autorità pubblica competente attribuiscono all’esportatore autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione su fattura.
+3. Le autorità doganali o l’autorità pubblica competente attribuiscono all’esportatore
+autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione su
+fattura.
 4. Le autorità doganali o l’autorità pubblica competente controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
 5. Le autorità doganali o l’autorità pubblica competente possono ritirare l’autorizzazione in qualsiasi momento. Esse lo faranno se l’esportatore autorizzato non offre
 più le garanzie di cui al paragrafo 1, non soddisfa le condizioni di cui al paragrafo 2
@@ -2865,36 +2813,35 @@ Paese di importazione.
 2. Le prove dell’origine presentate alle autorità doganali del Paese di importazione
 dopo la scadenza del termine di presentazione di cui al paragrafo 1 possono essere
 accettate, ai fini dell’applicazione del trattamento preferenziale, quando l’inosservanza del termine è dovuta a circostanze eccezionali.
-3. Negli altri casi di presentazione tardiva, le autorità doganali del Paese di
-importazione possono accettare le prove dell’origine se i prodotti sono stati presentati prima della scadenza di tale termine.
+3. Negli altri casi di presentazione tardiva, le autorità doganali del Paese di importazione possono accettare le prove dell’origine se i prodotti sono stati presentati prima
+della scadenza di tale termine.
 Art. 24
 
 Presentazione della prova dell’origine
 
 La prova dell’origine è presentata alle autorità doganali del Paese di importazione
 conformemente alle procedure applicabili in tale Paese. Dette autorità possono
-richiedere che la prova dell’origine sia tradotta e che la dichiarazione di importazione sia accompagnata da una dichiarazione dell’importatore secondo la quale i
-prodotti soddisfano le condizioni previste per l’applicazione della presente Appendice.
-
-58
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
+richiedere che la prova dell’origine sia tradotta e che la dichiarazione di importazione sia accompagnata da una dichiarazione dell’importatore secondo la quale i prodotti soddisfano le condizioni previste per l’applicazione della presente Appendice.
 Art. 25
-
-0.632.315.631.1
 
 Importazioni con spedizioni scaglionate
 
-Quando, su richiesta dell’importatore e alle condizioni stabilite dalle autorità doganali del Paese di importazione, vengono importati con spedizioni scaglionate
-prodotti smontati o non assemblati ai sensi della regola generale 2 lettera a) del Sistema armonizzato, di cui alle sezioni XVI e XVII o alle voci 7308 e 9406 del Sistema armonizzato, per tali prodotti viene presentata alle autorità doganali un’unica
-prova dell’origine al momento dell’importazione della prima spedizione parziale.
+Quando, su richiesta dell’importatore e alle condizioni stabilite dalle autorità doganali del Paese di importazione, vengono importati con spedizioni scaglionate prodotti smontati o non assemblati ai sensi della regola generale 2 lettera a) del Sistema
+armonizzato, di cui alle sezioni XVI e XVII o alle voci 7308 e 9406 del Sistema
+armonizzato, per tali prodotti viene presentata alle autorità doganali un’unica prova
+dell’origine al momento dell’importazione della prima spedizione parziale.
 Art. 26
 
 Esonero dalla prova dell’origine
 
 1. Sono ammessi come prodotti originari, senza che occorra presentare una prova
 dell’origine, i prodotti oggetto di piccole spedizioni da privati a privati o contenuti
+59
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 nei bagagli personali dei viaggiatori, purché si tratti di importazioni prive di qualsiasi carattere commerciale e i prodotti siano stati dichiarati rispondenti ai requisiti
 della presente Appendice e laddove non sussistano dubbi circa la veridicità di tale
 dichiarazione. Nel caso di prodotti spediti per posta, detta dichiarazione può essere
@@ -2944,14 +2891,7 @@ valore totale di detti prodotti non deve eccedere gli importi seguenti:
 2 100 franchi svizzeri (CHF).
 
 5. Quando le merci sono fatturate in una valuta diversa da quelle indicate nei paragrafi 3 e 4, si applica un importo equivalente nella valuta del Paese di importazione.
-
-59
-
-0.632.315.631.1
-
 Art. 27
-
-Ordinamento tariffale AELS
 
 Documenti giustificativi
 
@@ -2960,13 +2900,19 @@ per provare che i prodotti coperti da un certificato di circolazione EUR.1 o da 
 dichiarazione su fattura possono essere considerati prodotti originari di uno Stato
 dell’AELS o del Messico e soddisfano gli altri requisiti della presente Appendice
 possono consistere, tra l’altro, in:
-(a) una prova diretta dei processi svolti dall’esportatore o dal fornitore per
-ottenere le merci in questione, contenuta per esempio nella sua contabilità
-interna;
+(a) una prova diretta dei processi svolti dall’esportatore o dal fornitore per ottenere le merci in questione, contenuta per esempio nella sua contabilità interna;
+
+60
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
 (b) documenti comprovanti il carattere originario dei materiali utilizzati, rilasciati o compilati in uno Stato dell’AELS o in Messico dove tali documenti
 sono utilizzati conformemente a quanto disposto dal diritto interno;
-(c) documenti comprovanti le lavorazioni o le trasformazioni cui sono stati
-sottoposti i materiali in Messico o in uno Stato dell’AELS, rilasciati o compilati in uno Stato dell’AELS o in Messico dove tali documenti sono utilizzati conformemente a quanto disposto dal diritto interno;
+(c) documenti comprovanti le lavorazioni o le trasformazioni cui sono stati sottoposti i materiali in Messico o in uno Stato dell’AELS, rilasciati o compilati
+in uno Stato dell’AELS o in Messico dove tali documenti sono utilizzati
+conformemente a quanto disposto dal diritto interno;
 (d) certificati di circolazione EUR.1 o dichiarazioni su fattura comprovanti il
 carattere originario dei materiali utilizzati, rilasciati o compilati in Messico o
 in uno Stato dell’AELS conformemente alla presente Appendice.
@@ -2987,19 +2933,11 @@ Art. 29
 
 Discordanze ed errori formali
 
-1. La constatazione di lievi discordanze tra le diciture che figurano sulla prova
-dell’origine e quelle contenute nei documenti presentati all’ufficio doganale per
-l’espletamento delle formalità d’importazione dei prodotti non comporta di per sé
-l’invalidità della prova dell’origine se viene regolarmente accertato che tale documento corrisponde ai prodotti presentati.
+1. La constatazione di lievi discordanze tra le diciture che figurano sulla prova dell’origine e quelle contenute nei documenti presentati all’ufficio doganale per l’espletamento delle formalità d’importazione dei prodotti non comporta di per sé l’invalidità della prova dell’origine se viene regolarmente accertato che tale documento
+corrisponde ai prodotti presentati.
 2. In caso di errori formali evidenti, come errori di battitura, sulla prova
 dell’origine, il documento non viene respinto se detti errori non sono tali da destare
 dubbi sulla correttezza delle indicazioni in esso riportate.
-
-60
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
 
 Titolo VI
 Metodi di cooperazione amministrativa
@@ -3007,11 +2945,22 @@ Art. 30
 
 Assistenza reciproca
 
-1. Le autorità doganali degli Stati dell’AELS52 e l’autorità pubblica competente del
-Messico53 si comunicano a vicenda, tramite il Segretariato dell’AELS, il facsimile
+1. Le autorità doganali degli Stati dell’AELS53 e l’autorità pubblica competente del
+Messico54 si comunicano a vicenda, tramite il Segretariato dell’AELS, il facsimile
+53
+
+In ragione dell’unione doganale tra la Svizzera e il Liechtenstein, la Svizzera rappresenta
+il Liechtenstein.
+
+61
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
+
 dell’impronta dei timbri utilizzati dai loro uffici doganali o dagli uffici dall’autorità
-pubblica competente per il rilascio dei certificati di circolazione EUR.1, la composizione del numero di autorizzazione degli esportatori autorizzati, un modello originale del certificato di circolazione EUR.1, nonché l’indirizzo delle autorità doganali
-o dell’autorità pubblica competenti per il controllo di detti certificati e delle dichiarazioni su fattura.
+pubblica competente per il rilascio dei certificati di circolazione EUR.1, la composizione del numero di autorizzazione degli esportatori autorizzati, un modello originale del certificato di circolazione EUR.1, nonché l’indirizzo delle autorità doganali o
+dell’autorità pubblica competenti per il controllo di detti certificati e delle dichiarazioni su fattura.
 2. Al fine di garantire la corretta applicazione della presente Appendice, gli Stati
 dell’AELS e il Messico si prestano reciproca assistenza, mediante le loro rispettive
 amministrazioni, nel controllo dell’autenticità dei certificati di circolazione EUR.1 o
@@ -3027,48 +2976,47 @@ documenti, il carattere originario dei prodotti in questione o l’osservanza de
 requisiti della presente Appendice.
 2. Ai fini dell’applicazione delle disposizioni del paragrafo 1, le autorità doganali
 del Paese di importazione rispediscono alle autorità doganali o all’autorità pubblica
-competente del Paese di esportazione il certificato di circolazione EUR.1 e la fattura, se è stata presentata, la dichiarazione su fattura, ovvero una copia di questi
-documenti, indicando, se del caso, i motivi che giustificano un’inchiesta. A corredo
-della richiesta di controllo, devono essere inviati tutti i documenti e le informazioni
-ottenute che facciano sospettare la presenza di inesattezze nelle informazioni relative
+competente del Paese di esportazione il certificato di circolazione EUR.1 e la fattura,
+se è stata presentata, la dichiarazione su fattura, ovvero una copia di questi documenti, indicando, se del caso, i motivi che giustificano un’inchiesta. A corredo della
+richiesta di controllo, devono essere inviati tutti i documenti e le informazioni ottenute che facciano sospettare la presenza di inesattezze nelle informazioni relative
 alla prova dell’origine.
-3. Il controllo viene effettuato dalle autorità doganali o dall’autorità pubblica
-competente del Paese di esportazione. A tal fine, esse hanno la facoltà di richiedere
+3. Il controllo viene effettuato dalle autorità doganali o dall’autorità pubblica competente del Paese di esportazione. A tal fine, esse hanno la facoltà di richiedere
 qualsiasi prova e di procedere a qualsiasi controllo dei conti dell’esportatore nonché
 a tutte le altre verifiche che ritengano opportune.
 4. Qualora decidano di sospendere la concessione del trattamento preferenziale ai
 prodotti in questione in attesa dei risultati del controllo, le autorità doganali del
-Paese di importazione offrono all’importatore la possibilità di ritirare i prodotti, riservandosi di applicare le misure cautelari ritenute necessarie.
+Paese di importazione offrono all’importatore la possibilità di ritirare i prodotti,
+riservandosi di applicare le misure cautelari ritenute necessarie.
+5. I risultati del controllo devono essere comunicati al più presto alle autorità doganali che lo hanno richiesto, indicando chiaramente se i documenti sono autentici, se i
+prodotti in questione possono essere considerati originari del Messico o di uno Stato
+dell’AELS e se soddisfano gli altri requisiti della presente Appendice.
+6. Qualora non sia pervenuta alcuna risposta entro dieci mesi dalla data della richiesta di controllo o qualora la risposta non contenga informazioni sufficienti per
+determinare l’autenticità del documento in questione o l’effettiva origine dei prodot-
 
-52
-53
+54
 
-In ragione dell’unione doganale tra la Svizzera e il Liechtenstein, la Svizzera rappresenta
-il Liechtenstein.
-L’autorità pubblica competente del Messico è la «Secretaría de Comercio y Fomento Industrial» (Ministero del commercio e dello sviluppo industriale) o il suo sostituto.
+62
 
-61
+L’autorità pubblica competente del Messico è la «Secretaría de Comercio y Fomento
+Industrial» (Ministero del commercio e dello sviluppo industriale) o il suo sostituto.
+
+Acc. tra gli Stati dell’AELS ed il Messico
 
 0.632.315.631.1
 
-Ordinamento tariffale AELS
-
-5. I risultati del controllo devono essere comunicati al più presto alle autorità doganali che lo hanno richiesto, indicando chiaramente se i documenti sono autentici, se
-i prodotti in questione possono essere considerati originari del Messico o di uno
-Stato dell’AELS e se soddisfano gli altri requisiti della presente Appendice.
-6. Qualora non sia pervenuta alcuna risposta entro dieci mesi dalla data della richiesta di controllo o qualora la risposta non contenga informazioni sufficienti per
-determinare l’autenticità del documento in questione o l’effettiva origine dei prodotti, le autorità doganali che hanno richiesto il controllo possono, salvo circostanze
+ti, le autorità doganali che hanno richiesto il controllo possono, salvo circostanze
 eccezionali, rifiutare la concessione del trattamento preferenziale.
 Art. 32
 
 Composizione delle controversie
 
-1. Le controversie riguardanti le procedure di controllo di cui all’articolo 31 che
-non sia possibile dirimere tra le autorità doganali che richiedono il controllo e le
-autorità doganali o l’autorità pubblica competente responsabili della sua esecuzione
-o che sollevano problemi di interpretazione della presente Appendice, vengono
-sottoposte, dopo intesa conformemente all’articolo 72 del presente Accordo, al Sottocomitato per le questioni doganali e di origine. Il Sottocomitato sottopone al
-Comitato misto un rapporto con le sue conclusioni.
+1. Le controversie riguardanti le procedure di controllo di cui all’articolo 31 che non
+sia possibile dirimere tra le autorità doganali che richiedono il controllo e le autorità
+doganali o l’autorità pubblica competente responsabili della sua esecuzione o che
+sollevano problemi di interpretazione della presente Appendice, vengono sottoposte,
+dopo intesa conformemente all’articolo 72 del presente Accordo, al Sottocomitato
+per le questioni doganali e di origine. Il Sottocomitato sottopone al Comitato misto
+un rapporto con le sue conclusioni.
 2. Le controversie tra l’importatore e le autorità doganali del Paese di importazione
 sono soggette alla legislazione di detto Paese.
 Art. 33
@@ -3095,17 +3043,17 @@ Zone franche
 che i prodotti scambiati sotto la scorta di una prova dell’origine che sostano durante
 il trasporto in una zona franca situata nel loro territorio siano oggetto di sostituzioni
 o di trasformazioni diverse dalle normali operazioni destinate ad evitarne il deterioramento.
-
-62
-
-Acc. tra gli Stati dell’AELS ed il Messico
-
-0.632.315.631.1
-
 2. In deroga alle disposizioni del paragrafo 1, qualora prodotti originari del Messico
 o di uno Stato dell’AELS importati in una zona franca sotto la scorta di una prova
 dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità competenti
-rilasciano, su richiesta dell’esportatore, un nuovo certificato EUR.1 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Appendice.
+rilasciano, su richiesta dell’esportatore, un nuovo certificato EUR.1 se la lavorazione
+o la trasformazione subita è conforme alle disposizioni della presente Appendice.
+
+63
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
 
 Titolo VII
 Altre disposizioni
@@ -3121,45 +3069,47 @@ d’origine e assiste il Comitato misto per quanto concerne:
 (a) le regole d’origine e la cooperazione amministrativa conformemente alla
 presente Appendice;
 (b) altri affari affidati dal Comitato misto al Sottocomitato.
-3. Il Sottocomitato si adopera per chiarire il più rapidamente possibile i dubbi sopravvenuti in occasione del controllo delle prove dell’origine conformemente all’articolo 32 paragrafo 1 della presente Appendice.
-4. Il Sottocomitato deve fare rapporto al Comitato misto. Può sottoporre al Comitato misto proposte relative alle sue attività.
+3. Il Sottocomitato si adopera per chiarire il più rapidamente possibile i dubbi
+sopravvenuti in occasione del controllo delle prove dell’origine conformemente
+all’articolo 32 paragrafo 1 della presente Appendice.
+4. Il Sottocomitato deve fare rapporto al Comitato misto. Può sottoporre al Comitato
+misto proposte relative alle sue attività.
 5. Il Sottocomitato agisce per consenso. Un rappresentante di uno Stato dell’AELS
 o del Messico presiede il Sottocomitato in alternanza e per una durata determinata. Il
 presidente è eletto in occasione della prima riunione del Sottocomitato.
 6. Il Sottocomitato si riunisce con la frequenza necessaria. Può essere convocato dal
 Comitato misto, dal presidente o su domanda di una Parte contraente. Le riunioni si
 svolgono alternativamente in Messico e in uno Stato dell’AELS.
-7. Un ordine del giorno messo a punto dal presidente in accordo con le Parti
-contraenti e sottoposto alle Parti contraenti al più tardi due settimane prima della
-riunione.
+7. Un ordine del giorno messo a punto dal presidente in accordo con le Parti contraenti e sottoposto alle Parti contraenti al più tardi due settimane prima della riunione.
 Art. 37
 
 Note esplicative
 
 1. In seno al Sottocomitato per le questioni doganali e di origine le Parti contraenti
-concordano «note esplicative» riguardo all’interpretazione, l’applicazione e la
-gestione della presente Appendice.
+concordano «note esplicative» riguardo all’interpretazione, l’applicazione e la gestione della presente Appendice.
 2. Le Parti contraenti applicano simultaneamente le Note esplicative così concordate, conformemente alle loro rispettive procedure interne.
-
-63
-
-0.632.315.631.1
-
 Art. 38
-
-Ordinamento tariffale AELS
 
 Merci in transito o in deposito doganale
 
 Le disposizioni del presente Accordo sono applicabili alle merci che adempiono le
-disposizioni della presente Appendice e che, alla data d’entrata in vigore del
-presente Accordo, sono in transito o si trovano in uno Stato dell’AELS o in Messico
-oppure sono temporaneamente immagazzinate in depositi o in zone franche, a
-condizione che alle autorità doganali del Paese di importazione sia presentato, entro
-sei mesi da tale data, un certificato di circolazione EUR.1 rilasciato a posteriori dalle
-autorità doganali o dall’autorità pubblica competente del Paese di esportazione,
-accompagnato da documenti che dimostrino che le merci sono state trasportate
-direttamente.
+disposizioni della presente Appendice e che, alla data d’entrata in vigore del presente Accordo, sono in transito o si trovano in uno Stato dell’AELS o in Messico oppure sono temporaneamente immagazzinate in depositi o in zone franche, a condizione
+che alle autorità doganali del Paese di importazione sia presentato, entro sei mesi da
+tale data, un certificato di circolazione EUR.1 rilasciato a posteriori dalle autorità
+
+64
+
+Acc. tra gli Stati dell’AELS ed il Messico
+
+0.632.315.631.1
+
+doganali o dall’autorità pubblica competente del Paese di esportazione, accompagnato da documenti che dimostrino che le merci sono state trasportate direttamente.
+
+65
+
+0.632.315.631.1
+
+Ordinamento tariffale AELS
 
 Campo d’applicazione dell’Accordo il 1° maggio 2003
 Stati partecipanti
@@ -3178,7 +3128,7 @@ Svizzera
 29 giugno
 25 giugno
 
-64
+66
 
 Entrata in vigore
 
