@@ -4,8 +4,8 @@ sr: "0.632.315.631.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/333"
 title: "Freihandelsabkommen vom 27. November 2000 zwischen den EFTA-Staaten und den Vereinigten mexikanischen Staaten (mit Schlussakte, Verständigungsprotokoll und Anhängen)"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/333/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-333-20010701-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/333/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-333-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 20013
 Ratifikationsurkunde von der Schweiz hinterlegt am 25. Juni 2001
 In Kraft getreten für die Schweiz am 1. Juli 2001
 
-(Stand am 29. Juli 2003)
+(Stand am 1. Mai 2009)
 
 Die Republik Island,
 das Fürstentum Liechtenstein,
@@ -34,12 +34,14 @@ die Vereinigten Mexikanischen Staaten
 nachfolgend als «Vertragsparteien» bezeichnet,
 Eingedenk der zwischen Mexiko und den EFTA-Staaten bestehenden wichtigen
 Bande und des gemeinsamen Willens, diese Bande zu festigen und enge und dauerhafte Beziehungen herzustellen;
-Mit dem Wunsch, einen Beitrag zur harmonischen Entwicklung und zur Ausbreitung des Welthandels zu leisten und einen Beitrag für eine engere internationale und
+Mit dem Wunsch, einen Beitrag zur harmonischen Entwicklung und zur Ausbreitung
+des Welthandels zu leisten und einen Beitrag für eine engere internationale und
 transatlantische Zusammenarbeit zu leisten;
 Entschlossen, auf ihren Gebieten einen erweiterten und sicheren Markt für Güter
 und Dienstleistungen zu errichten;
 Entschlossen, ein stabiles und berechenbares Umfeld für Investitionen zu errichten;
-In der Absicht, die Wettbewerbsfähigkeit ihrer Firmen auf den Weltmärkten zu verbessern;
+In der Absicht, die Wettbewerbsfähigkeit ihrer Firmen auf den Weltmärkten zu
+verbessern;
 Mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Arbeitsplätze und bessere
 Arbeits- und Lebensbedingungen zu schaffen;
 Entschlossen, dafür zu sorgen, dass die Errungenschaften der Handelsliberalisierung
@@ -50,8 +52,7 @@ AS 2003 2231; BBl 2001 1850
 Übersetzung des englischen und spanischen Originaltextes.
 2
 Die Anhänge und die Gemeinsamen Erklärungen zum Abkommen können
-(mit Ausnahme des bereits in dieser Ausgabe veröffentlichten Anhangs I) beim
-Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
+(mit Ausnahme des bereits in dieser Ausgabe veröffentlichten Anhangs I) beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden.
 3
 Art. 1 Abs. 1 Bst. a des BB vom 18. Juni 2001 (AS 2003 2230).
 
@@ -65,7 +66,8 @@ Mit dem Wunsch, durch den Abbau von Handelsschranken eine Freihandelszone zu
 errichten;
 In der Überzeugung, dass dieses Abkommen die Voraussetzungen schaffen wird, um
 die gegenseitigen Beziehungen in den Bereichen Wirtschaft, Handel und Investitionen zu begünstigen;
-Eingedenk ihrer Rechte und Pflichten, welche sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation4 (nachfolgend als «die WTO» bezeichnet) ergeben, sowie anderer multilateraler und bilateraler Kooperationsinstrumente;
+Eingedenk ihrer Rechte und Pflichten, welche sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation4 (nachfolgend als «die WTO»
+bezeichnet) ergeben, sowie anderer multilateraler und bilateraler Kooperationsinstrumente;
 Entschlossen, die Umwelt zu erhalten und zu schützen und eine nachhaltige Entwicklung zu fördern,
 haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen abgeschlossen:
 
@@ -91,7 +93,6 @@ Vertragsparteien;
 (f) die Sicherstellung eines angemessenen und wirksamen Schutzes des geistigen Eigentums im Einklang mit den höchsten internationalen Standards und
 (g) auf diese Weise durch den Abbau von Handelshemmnissen einen Beitrag zu
 einer harmonischen Entwicklung und Ausweitung des Welthandels zu leisten.
-
 4
 5
 6
@@ -119,7 +120,10 @@ Art. 3
 
 Umfang der unterstellten Handels- und Wirtschaftsbeziehungen
 
-1. Die Bestimmungen dieses Abkommens finden Anwendung auf die Wirtschaftsund Handelsbeziehungen zwischen den einzelnen EFTA-Staaten einerseits und Mexiko andererseits, nicht aber auf den Handelsverkehr zwischen den einzelnen EFTAStaaten, soweit dieses Abkommen keine anders lautenden Bestimmungen enthält.
+1. Die Bestimmungen dieses Abkommens finden Anwendung auf die Wirtschaftsund Handelsbeziehungen zwischen den einzelnen EFTA-Staaten einerseits und
+Mexiko andererseits, nicht aber auf den Handelsverkehr zwischen den einzelnen
+EFTA-Staaten, soweit dieses Abkommen keine anders lautenden Bestimmungen
+enthält.
 2. Kraft des Vertrags vom 29. März 19237 zwischen der Schweiz und Liechtenstein
 über die Zollunion vertritt die Schweiz das Fürstentum Liechtenstein in den darunter
 fallenden Angelegenheiten.
@@ -157,7 +161,6 @@ SR 0.632.20 Anhang 1A.3
 3
 
 0.632.315.631.1
-
 Art. 5
 
 Zollbehandlung EFTA
@@ -181,14 +184,16 @@ nicht jedoch:
 (c) Gebühren oder andere Abgaben, sofern deren Höhe auf die ungefähren Kosten der erbrachten Dienstleistungen begrenzt ist und diese keinen indirekten
 Zollschutz für die inländischen Waren beziehungsweise keine Besteuerung
 der Ein- oder Ausfuhren zu Fiskalzwecken darstellen.
-5. Mit Inkrafttreten dieses Abkommens schaffen die Vertragsparteien jegliche Gebühr oder Abgabe nach Absatz 4 Buchstabe c ab, welche auf einer Wertbasis auf Ursprungserzeugnissen angewandt wird.
+5. Mit Inkrafttreten dieses Abkommens schaffen die Vertragsparteien jegliche
+Gebühr oder Abgabe nach Absatz 4 Buchstabe c ab, welche auf einer Wertbasis auf
+Ursprungserzeugnissen angewandt wird.
 Art. 7
 
 Ein- und Ausfuhrbeschränkungen
 
 1. Mit Ausnahme von Zöllen und Abgaben werden mit Inkrafttreten dieses Abkommens sämtliche Ein- oder Ausfuhrverbote oder -beschränkungen im Handel
-zwischen den EFTA-Staaten und Mexiko, sei es in Form von Kontingenten, Einfuhr- oder Ausfuhrlizenzen oder durch andere Massnahmen aufgehoben. Es werden
-keine neuen derartigen Massnahmen eingeführt.
+zwischen den EFTA-Staaten und Mexiko, sei es in Form von Kontingenten, Einfuhroder Ausfuhrlizenzen oder durch andere Massnahmen aufgehoben. Es werden keine
+neuen derartigen Massnahmen eingeführt.
 2. Absatz 1 gilt nicht für die in Anhang VI angeführten Massnahmen.
 Art. 8
 
@@ -196,7 +201,8 @@ Inländerbehandlung bezüglich der internen Besteuerung und der
 Rechtsvorschriften
 
 1. Auf die aus dem Hoheitsgebiet der anderen Vertragspartei eingeführten Waren
-werden weder unmittelbar noch mittelbar höhere interne Steuern oder sonstige interne Abgaben erhoben als die unmittelbar oder mittelbar auf gleichartige inländische Waren angewandten. Auch sonst dürfen die Vertragsparteien keine internen
+werden weder unmittelbar noch mittelbar höhere interne Steuern oder sonstige
+interne Abgaben erhoben als die unmittelbar oder mittelbar auf gleichartige inländische Waren angewandten. Auch sonst dürfen die Vertragsparteien keine internen
 
 4
 
@@ -209,7 +215,8 @@ Steuern oder sonstigen Abgaben in einer Weise anwenden, dass inländische Erzeug
 Verkauf, das Angebot, den Einkauf, die Beförderung, die Verteilung oder die Verwendung im Inland keine ungünstigere Behandlung erfahren als gleichartige inländische Erzeugnisse.
 3. Die Bestimmungen dieses Artikels schliessen nicht aus, dass nur inländischen
 Erzeugern Subventionen gewährt werden, einschliesslich der Subventionen, die aus
-den Erträgen interner Steuern oder sonstiger Abgaben stammen, die gemäss den Bestimmungen dieses Artikels erhoben werden, und der Subventionen in Form des
+den Erträgen interner Steuern oder sonstiger Abgaben stammen, die gemäss den
+Bestimmungen dieses Artikels erhoben werden, und der Subventionen in Form des
 staatlichen Ankaufs inländischer Erzeugnisse.
 4. Die Bestimmungen dieses Artikels finden keine Anwendung auf Gesetze, Verwaltungsvorschriften, Verfahren oder Praktiken über öffentliche Beschaffungen, auf
 die ausschliesslich die Bestimmungen des Kapitels V Anwendung finden.
@@ -232,7 +239,7 @@ von technischen Vorschriften und Konformitätsbewertungsverfahren zusammenzuarbe
 3. Unbeschadet von Absatz 1 nimmt der Gemischte Ausschuss auf Antrag einer
 Vertragspartei Konsultationen auf, um im Einklang mit dem WTO-Übereinkommen
 über technische Handelshemmnisse eine geeignete Lösung zu finden, falls Mexiko
-oder ein EFTA-Staat der Ansicht ist, dass ein oder mehrere EFTA-Staaten bezie10
+10
 
 11
 12
@@ -250,7 +257,7 @@ SR 0.632.20 Anhang 1A.6
 
 Zollbehandlung EFTA
 
-hungsweise Mexiko Massnahmen ergriffen haben, die ein unzulässiges Markthindernis schaffen oder schaffen könnten.
+oder ein EFTA-Staat der Ansicht ist, dass ein oder mehrere EFTA-Staaten beziehungsweise Mexiko Massnahmen ergriffen haben, die ein unzulässiges Markthindernis schaffen oder schaffen könnten.
 Art. 11
 
 Subventionen
@@ -260,8 +267,10 @@ Ausgleichsmassnahmen richten sich nach den Artikeln VI und XVI des GATT
 199413 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen14.
 2. Die Vertragsparteien stellen die Transparenz der staatlichen Hilfsmassnahmen
 durch den Austausch ihrer jüngsten Notifikationen an die WTO im Sinne von Artikel XVI Absatz 1 des GATT 1994 und Artikel 25 des Übereinkommens über Subventionen und Ausgleichsmassnahmen sicher.
-3. Bevor eine Untersuchung nach den Bestimmungen des Abkommens gemäss Absatz 1 eingeleitet wird und nachdem entweder ein EFTA-Staat oder Mexiko einen
-begründeten Antrag erhalten hat, wird jene Vertragspartei, deren Erzeugnisse angeblich subventioniert sind, von der anderen Vertragspartei schriftlich benachrichtigt. Es wird eine zweitägige Konsultationsfrist zur Findung einer einvernehmlichen
+3. Bevor eine Untersuchung nach den Bestimmungen des Abkommens gemäss
+Absatz 1 eingeleitet wird und nachdem entweder ein EFTA-Staat oder Mexiko einen
+begründeten Antrag erhalten hat, wird jene Vertragspartei, deren Erzeugnisse angeblich subventioniert sind, von der anderen Vertragspartei schriftlich benachrichtigt.
+Es wird eine zweitägige Konsultationsfrist zur Findung einer einvernehmlichen
 Lösung eingeräumt. Das Konsultationsergebnis wird den anderen Vertragsparteien
 mitgeteilt.
 Art. 12
@@ -276,8 +285,9 @@ Antidumping
 1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf die Anwendung von
 Antidumpingmassnahmen richten sich nach Artikel VI des GATT 1994 und nach
 dem Übereinkommen zur Durchführung des Artikels VI des GATT 199416.
-2. Nachdem entweder ein EFTA-Staat oder Mexiko einen begründeten Antrag erhalten hat und bevor eine Untersuchung nach den in Absatz 1 angeführten Bestimmungen des Abkommens eingeleitet wird, benachrichtigt diese Vertragspartei die
-andere Vertragspartei, deren Erzeugnisse angeblich gedumpt sind, schriftlich. Es
+2. Nachdem entweder ein EFTA-Staat oder Mexiko einen begründeten Antrag
+erhalten hat und bevor eine Untersuchung nach den in Absatz 1 angeführten Bestimmungen des Abkommens eingeleitet wird, benachrichtigt diese Vertragspartei
+die andere Vertragspartei, deren Erzeugnisse angeblich gedumpt sind, schriftlich. Es
 wird eine zweitägige Konsultationsfrist zur Findung einer einvernehmlichen Lösung
 eingeräumt. Das Konsultationsergebnis wird den anderen Vertragsparteien mitgeteilt.
 
@@ -303,8 +313,7 @@ Schutzmassnahmen
 
 1. Wird eine Ware einer Vertragspartei in derart erhöhten Mengen und unter derartigen Bedingungen in das Hoheitsgebiet der anderen Vertragspartei eingeführt,
 dass
-(a) dem inländischen Wirtschaftszweig, der gleichartige oder unmittelbar konkurrierende Waren herstellt, im Hoheitsgebiet der einführenden Vertragspartei erheblicher Schaden zugefügt wird oder zugefügt zu werden droht,
-oder
+(a) dem inländischen Wirtschaftszweig, der gleichartige oder unmittelbar konkurrierende Waren herstellt, im Hoheitsgebiet der einführenden Vertragspartei erheblicher Schaden zugefügt wird oder zugefügt zu werden droht, oder
 (b) in einem Wirtschaftzweig erhebliche Störungen verursacht werden oder drohen, die eine erhebliche Verschlechterung der Wirtschaftslage in einer Region der einführenden Vertragspartei bewirken könnten,
 so kann die einführende Vertragspartei unter den Voraussetzungen und nach dem
 Verfahren dieses Artikels geeignete Massnahmen treffen.
@@ -324,8 +333,10 @@ gleichwertige Liberalisierung des Handels in Verbindung mit den Einfuhren dieser
 Vertragspartei an. Die angebotene Liberalisierung besteht üblicherweise aus Zugeständnissen, die eine im Wesentlichen gleichwertige Handelswirkung haben, beziehungsweise aus Zugeständnissen, die nach ihrem Wert im Wesentlichen den aus der
 Schutzmassnahme erwarteten zusätzlichen Zöllen entsprechen.
 5. Das Angebot wird vor der Annahme der Schutzmassnahme gemacht; gleichzeitig
-wird der Gemischte Ausschuss gemäss diesem Artikel unterrichtet und mit der Angelegenheit befasst. Wird das Angebot von der Vertragspartei, gegen deren Ware die
-Schutzmassnahme ergriffen werden soll, nicht als befriedigend angesehen, so können beide Vertragsparteien sich im Rahmen der in diesem Artikel vorgesehenen
+wird der Gemischte Ausschuss gemäss diesem Artikel unterrichtet und mit der
+Angelegenheit befasst. Wird das Angebot von der Vertragspartei, gegen deren Ware
+die Schutzmassnahme ergriffen werden soll, nicht als befriedigend angesehen, so
+können beide Vertragsparteien sich im Rahmen der in diesem Artikel vorgesehenen
 Konsultationen auf eine andere Art von Handelsausgleich einigen.
 6. Können sich die Vertragsparteien auf keinen Ausgleich einigen, so kann die
 Vertragspartei, deren Waren von einer Schutzmassnahme betroffen ist, zolltarifliche
@@ -339,11 +350,18 @@ Handelswirkung erreicht wird.
 Zollbehandlung EFTA
 
 7. In den in diesem Artikel genannten Fällen stellen die EFTA-Staaten beziehungsweise Mexiko dem Gemischten Ausschuss vor der Einführung der hier vorgesehenen Massnahmen oder in den Fällen von Absatz 8 Buchstabe b dieses Artikels so
-schnell wie möglich alle zweckdienlichen Angaben zur Verfügung, um eine für beide Vertragsparteien annehmbare Lösung zu finden.
+schnell wie möglich alle zweckdienlichen Angaben zur Verfügung, um eine für
+beide Vertragsparteien annehmbare Lösung zu finden.
 8. Für die Durchführung der vorstehenden Absätze gilt Folgendes:
 (a) Der Gemischte Ausschuss überprüft die Schwierigkeiten, die sich aus Umständen nach diesem Artikel ergeben, und kann alle zweckdienlichen Entscheide zu deren Behebung treffen.
-Treffen die ausführende Vertragspartei oder der Gemischte Ausschuss innerhalb von dreissig Tagen nach dessen Befassung keinen Entscheid zur Behebung der Schwierigkeiten oder wird keine zufriedenstellende Lösung erreicht, so kann die einführende Vertragspartei geeignete Massnahmen ergreifen, und in Ermangelung eines gegenseitig vereinbarten Ausgleichs kann
-die Vertragspartei, deren Ware von der Massnahme betroffen ist, zolltarifliche Ausgleichsmassnahmen gemäss diesem Artikel treffen. Derartige zolltarifliche Ausgleichsmassnahmen sind dem Gemischten Ausschuss unverzüglich zu notifizieren. Bei der Wahl der Schutzmassnahmen und der zolltariflichen Ausgleichsmassnahmen ist solchen Massnahmen Vorrang einzuräumen, welche die Bestimmungen dieses Abkommens am wenigsten beeinträchtigen.
+Treffen die ausführende Vertragspartei oder der Gemischte Ausschuss
+innerhalb von dreissig Tagen nach dessen Befassung keinen Entscheid zur
+Behebung der Schwierigkeiten oder wird keine zufriedenstellende Lösung
+erreicht, so kann die einführende Vertragspartei geeignete Massnahmen ergreifen, und in Ermangelung eines gegenseitig vereinbarten Ausgleichs kann
+die Vertragspartei, deren Ware von der Massnahme betroffen ist, zolltarifliche Ausgleichsmassnahmen gemäss diesem Artikel treffen. Derartige zolltarifliche Ausgleichsmassnahmen sind dem Gemischten Ausschuss unverzüglich zu notifizieren. Bei der Wahl der Schutzmassnahmen und der
+zolltariflichen Ausgleichsmassnahmen ist solchen Massnahmen Vorrang
+einzuräumen, welche die Bestimmungen dieses Abkommens am wenigsten
+beeinträchtigen.
 (b) Schliessen aussergewöhnliche und kritische Umstände, die ein sofortiges
 Eingreifen erfordern, eine vorherige Unterrichtung oder Prüfung aus, so
 kann die betreffende Vertragspartei in den in diesem Artikel genannten Fällen unverzüglich die notwendigen Vorsichtsmassnahmen treffen; die andere
@@ -362,15 +380,16 @@ Verknappungsklausel
 (a) zu einer kritischen oder drohenden Verknappung von Nahrungsmitteln oder
 anderen Erzeugnissen, die für die ausführende Vertragspartei lebenswichtig
 sind, oder
-(b) zu einer erheblichen Verknappung inländischer Rohstoffe, die für die inländische verarbeitende Industrie lebenswichtig sind, während der Inlandspreis
-dieser Rohstoffe im Rahmen eines staatlichen Stabilitätsplans unter dem
-Weltmarktpreis gehalten wird, oder
+
 8
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
 
+(b) zu einer erheblichen Verknappung inländischer Rohstoffe, die für die inländische verarbeitende Industrie lebenswichtig sind, während der Inlandspreis
+dieser Rohstoffe im Rahmen eines staatlichen Stabilitätsplans unter dem
+Weltmarktpreis gehalten wird, oder
 (c) zur Wiederausfuhr einer Ware in ein Drittland, bei der die ausführende Vertragspartei Ausfuhrzölle, Ausfuhrverbote oder Ausfuhrbeschränkungen aufrechterhält,
 und bringt diese Situation erhebliche Schwierigkeiten für die ausführende Vertragspartei mit sich oder wird sie davon bedroht, so kann diese Vertragspartei Ausfuhrbeschränkungen oder Ausfuhrzölle einführen.
 2. Es sind vorrangig solche Massnahmen zu wählen, die den Ablauf der in diesem
@@ -388,21 +407,18 @@ beide Vertragsparteien annehmbare Lösung zu finden. Die Vertragsparteien könne
 sich im Gemischten Ausschuss auf alle zur Behebung der Schwierigkeiten erforderlichen Mittel einigen. Wird innerhalb von dreissig Tagen nach Befassung des Gemischten Ausschusses mit der Angelegenheit keine Einigung erzielt, so kann die
 ausführende Vertragspartei nach diesem Artikel Massnahmen für die Ausfuhr der
 betroffenen Ware anwenden.
-4. Schliessen aussergewöhnliche und kritische Umstände, die ein sofortiges Eingreifen erfordern, eine vorherige Unterrichtung oder Prüfung aus, so kann der
-EFTA-Staat oder Mexiko unverzüglich die notwendigen Vorsichtsmassnahmen
-treffen; die andere Vertragspartei ist umgehend darüber zu unterrichten.
+4. Schliessen aussergewöhnliche und kritische Umstände, die ein sofortiges Eingreifen erfordern, eine vorherige Unterrichtung oder Prüfung aus, so kann der EFTAStaat oder Mexiko unverzüglich die notwendigen Vorsichtsmassnahmen treffen; die
+andere Vertragspartei ist umgehend darüber zu unterrichten.
 5. Alle aufgrund dieses Artikels getroffenen Schutzmassnahmen werden dem Gemischten Ausschuss unverzüglich notifiziert und sind Gegenstand regelmässiger
-Konsultationen, insbesondere im Hinblick auf die Aufstellung eines Zeitplans für ihre möglichst baldige Aufhebung.
+Konsultationen, insbesondere im Hinblick auf die Aufstellung eines Zeitplans für
+ihre möglichst baldige Aufhebung.
 Art. 16
 
 Zahlungsbilanzschwierigkeiten
 
-1. Die Vertragsparteien bemühen sich, aus Zahlungsbilanzgründen keine restriktiven Massnahmen betreffend Einfuhren einzuführen. Sollte eine Vertragspartei dennoch derartige Massnahmen einführen, so legt sie der anderen Vertragspartei so bald
-wie möglich einen Zeitplan für deren Aufhebung vor.
-2. Bei bereits eingetretenen oder bei unmittelbar drohenden ernsten Zahlungsbilanzschwierigkeiten eines EFTA-Staates oder Mexikos, kann der EFTA-Staat oder
-Mexiko unter den Voraussetzungen des GATT 1994 die Einfuhren beschränkende
-Massnahmen treffen. Diese sind von begrenzter Dauer und sollen das zur Behebung
-der Zahlungsbilanzschwierigkeiten unbedingt notwendige Mass nicht übersteigen.
+1. Die Vertragsparteien bemühen sich, aus Zahlungsbilanzgründen keine restriktiven Massnahmen betreffend Einfuhren einzuführen. Sollte eine Vertragspartei
+dennoch derartige Massnahmen einführen, so legt sie der anderen Vertragspartei so
+bald wie möglich einen Zeitplan für deren Aufhebung vor.
 
 9
 
@@ -410,6 +426,10 @@ der Zahlungsbilanzschwierigkeiten unbedingt notwendige Mass nicht übersteigen.
 
 Zollbehandlung EFTA
 
+2. Bei bereits eingetretenen oder bei unmittelbar drohenden ernsten Zahlungsbilanzschwierigkeiten eines EFTA-Staates oder Mexikos, kann der EFTA-Staat oder
+Mexiko unter den Voraussetzungen des GATT 1994 die Einfuhren beschränkende
+Massnahmen treffen. Diese sind von begrenzter Dauer und sollen das zur Behebung
+der Zahlungsbilanzschwierigkeiten unbedingt notwendige Mass nicht übersteigen.
 Der betreffende EFTA-Staat oder Mexiko teilt dies der anderen Vertragspartei
 unverzüglich mit.
 Art. 17
@@ -424,17 +444,18 @@ von Massnahmen durch eine Vertragspartei nicht entgegen, die
 Pflanzen notwendig sind;
 (c) die Ein- oder Ausfuhr von Gold und Silber betreffen;
 (d) die Einhaltung von Gesetzen oder sonstigen Vorschriften gewährleisten, die
-nicht im Widerspruch zu den Bestimmungen dieses Abkommens stehen, einschliesslich der Bestimmungen über die Durchführung der Zollvorschriften,
-des Schutzes der Rechte an geistigem Eigentum und der Verhinderung irreführender Praktiken;
+nicht im Widerspruch zu den Bestimmungen dieses Abkommens stehen,
+einschliesslich der Bestimmungen über die Durchführung der Zollvorschriften, des Schutzes der Rechte an geistigem Eigentum und der Verhinderung
+irreführender Praktiken;
 (e) im Zusammenhang mit Erzeugnissen aus Strafanstaltsarbeit stehen;
-(f) den Schutz nationaler Kulturgüter von künstlerischem, historischem oder archäologischem Wert bezwecken;
+(f) den Schutz nationaler Kulturgüter von künstlerischem, historischem oder
+archäologischem Wert bezwecken;
 (g) die Erhaltung nicht erneuerbarer Naturschätze betreffen, sofern solche
 Massnahmen im Zusammenhang mit Beschränkungen der inländischen Produktion oder des inländischen Verbrauchs angewandt werden;
 (h) in Erfüllung von Pflichten aus anderen zwischenstaatlichen Handelsabkommen geschehen, sofern diese der WTO unterbreitet und von ihr gebilligt werden, oder unmittelbar darauf verweisen und deshalb konform sind;
+(i)
 
 10
-
-(i)
 
 die Ausfuhr inländischer Rohstoffe beschränken, welches für die inländische
 Verarbeitung wesentlich ist und dann erfolgen, wenn der Inlandspreis für
@@ -443,17 +464,17 @@ dem Weltmarkpreis gehalten wird; vorausgesetzt, dass solche Massnahmen
 weder zu einer Ausfuhrerhöhung oder einem erhöhten Schutz der inländischen Industrie führen, noch von den Bestimmungen dieses Abkommens
 über die Nichtdiskriminierung abweichen;
 
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 (j)
+
+0.632.315.631.1
 
 die für den Erwerb oder Vertrieb von Waren in Zeiten allgemeiner oder regionaler Verknappung wesentlich sind; vorausgesetzt, dass derartige Massnahmen den WTO-Prinzipien entsprechen, nach denen alle WTO-Mitglieder
 ein Anrecht auf gleichwertigen Zugang zum internationalen Markt für solche
 Waren haben und dass solche dem Abkommen widersprechende Massnahmen bei Änderung der Umstände wieder aufzuheben sind.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
 Art. 18
-
-0.632.315.631.1
 
 Ausnahmen aus Gründen der Sicherheit
 
@@ -483,11 +504,8 @@ die Erbringung einer Dienstleistung:
 (b) im Hoheitsgebiet einer Vertragspartei an den Dienstleistungsnutzer einer anderen Vertragspartei;
 (c) durch einen Dienstleistungserbringer einer Vertragspartei durch dessen gewerbliche Niederlassung im Hoheitsgebiet einer anderen Vertragspartei;
 (d) durch einen Dienstleistungserbringer einer Vertragspartei durch natürliche
-Personen einer Partei, die sich im Hoheitsgebiet einer anderen Vertragspartei aufhalten.
-2. Dieser Abschnitt gilt für den gesamten Dienstleistungsverkehr mit Ausnahme:
-(a) von Dienstleistungen im Bereich der Luftfahrt, einschliesslich nationaler
-und internationaler Transportleistungen im Linien- oder Nicht-Linienverkehr, sowie der damit zusammenhängenden unterstützenden Dienstleistungen mit Ausnahme:
-
+Personen einer Partei, die sich im Hoheitsgebiet einer anderen Vertragspartei
+aufhalten.
 17
 
 SR 0.120
@@ -498,9 +516,12 @@ SR 0.120
 
 Zollbehandlung EFTA
 
-(i)
-
-von Luftfahrzeuginstandsetzungs- und -wartungsdienstleistungen bei
+2. Dieser Abschnitt gilt für den gesamten Dienstleistungsverkehr mit Ausnahme:
+(a) von Dienstleistungen im Bereich der Luftfahrt, einschliesslich nationaler und
+internationaler Transportleistungen im Linien- oder Nicht-Linienverkehr,
+sowie der damit zusammenhängenden unterstützenden Dienstleistungen mit
+Ausnahme:
+(i) von Luftfahrzeuginstandsetzungs- und -wartungsdienstleistungen bei
 denen das Flugzeug aus dem Verkehr gezogen wird;
 (ii) des Verkaufs und der Vermarktung von Luftverkehrsdienstleistungen;
 (iii) von Dienstleistungen computergestützter Reservationssysteme (CRS).
@@ -523,17 +544,16 @@ Für die Zwecke dieses Abschnitts:
 bezeichnet «Gewerbliche Niederlassung»:
 (i)
 
-in Bezug auf Inländer das Recht auf Errichtung und Führung eines von ihnen tatsächlich beherrschten Unternehmens, jedoch keinen Anspruch auf
-Suchen oder Antreten einer Beschäftigung oder auf Zugang zum Arbeitsmarkt einer anderen Vertragspartei;19
+in Bezug auf Inländer das Recht auf Errichtung und Führung eines von ihnen
+tatsächlich beherrschten Unternehmens, jedoch keinen Anspruch auf Suchen
+oder Antreten einer Beschäftigung oder auf Zugang zum Arbeitsmarkt einer
+anderen Vertragspartei;19
 
 (ii) in Bezug auf juristische Personen das Recht, durch Errichtung und Führung
 von Tochtergesellschaften, Zweigstellen oder anderer Arten von Zweitniederlassungen eine wirtschaftliche Tätigkeit im Sinne dieses Abschnitts
 aufzunehmen oder weiterzuführen.20
 «Juristische Person eines EFTA-Staates» oder «Juristische Person aus Mexiko» bezeichnet eine juristische Person, die gemäss den Gesetzen eines EFTA-Staates oder
-Mexikos gegründet wurde und den eingetragenen Geschäftssitz, die Zentralverwaltung oder den Hauptsitz im Hoheitsgebiet eines EFTA-Staates oder Mexikos hat.
-Hält die juristische Person bloss einen eingetragenen Geschäftssitz oder eine Zentralverwaltung im Hoheitsgebiet eines EFTA-Staates oder Mexikos, so wird sie nur
-unter der Voraussetzung als juristische Person eines EFTA-Staates oder Mexikos
-anerkannt, als deren Tätigkeit einen tatsächlichen und dauernden Bezug zur Wirtschaft eines EFTA-Staates oder Mexikos aufweist.
+
 18
 19
 
@@ -551,13 +571,18 @@ Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
 
+Mexikos gegründet wurde und den eingetragenen Geschäftssitz, die Zentralverwaltung oder den Hauptsitz im Hoheitsgebiet eines EFTA-Staates oder Mexikos hat.
+Hält die juristische Person bloss einen eingetragenen Geschäftssitz oder eine Zentralverwaltung im Hoheitsgebiet eines EFTA-Staates oder Mexikos, so wird sie nur
+unter der Voraussetzung als juristische Person eines EFTA-Staates oder Mexikos
+anerkannt, als deren Tätigkeit einen tatsächlichen und dauernden Bezug zur Wirtschaft eines EFTA-Staates oder Mexikos aufweist.
 «Inländer» bezeichnet eine natürliche Person, die nach der jeweiligen Gesetzgebung
 die Staatsangehörigkeit eines EFTA-Staates oder Mexikos besitzt.21
 «Dienstleistungserbringer» einer Vertragspartei bezeichnet jede einer Vertragspartei
 zugehörige Person, welche Dienstleistungen erbringt oder erbringen will.
 «Tochtergesellschaft» bezeichnet eine juristische Person, die tatsächlich von einer
 anderen juristischen Person kontrolliert wird.
-«Hoheitsgebiet» bezeichnet den in Artikel 2 Absatz 1 beschriebenen räumlichen Bereich.
+«Hoheitsgebiet» bezeichnet den in Artikel 2 Absatz 1 beschriebenen räumlichen
+Bereich.
 Art. 21
 
 Marktzugang
@@ -574,11 +599,6 @@ Dienstleistungserbringer beschäftigen darf und die zur Erbringung einer bestimm
 damit stehen durch zahlenmässige Quoten oder durch eine vorgeschriebene
 wirtschaftliche Bedarfsprüfung;
 (e) Beschränkung der Beteiligung ausländischen Kapitals durch Festsetzung einer prozentualen Höchstgrenze für die ausländische Beteiligung oder für den
-Gesamtwert einzelner oder zusammengefasster ausländischer Investitionen;
-und
-(f) Massnahmen, die für Unternehmen oder Gemeinschaftsunternehmen, durch
-die ein Dienstleistungserbringer eine Dienstleistung erbringen darf, bestimmte Rechtsformen vorschreiben.
-
 21
 
 Als Inländer gilt zudem jede natürliche Person, die dauernden Wohnsitz im Hoheitsgebiet
@@ -589,9 +609,13 @@ wird.
 
 0.632.315.631.1
 
-Art. 22
-
 Zollbehandlung EFTA
+
+Gesamtwert einzelner oder zusammengefasster ausländischer Investitionen;
+und
+(f) Massnahmen, die für Unternehmen oder Gemeinschaftsunternehmen, durch
+die ein Dienstleistungserbringer eine Dienstleistung erbringen darf, bestimmte Rechtsformen vorschreiben.
+Art. 22
 
 Meistbegünstigung
 
@@ -602,11 +626,14 @@ Gegenstand haben, gewähren die EFTA-Staaten und Mexiko den Dienstleistungserbri
 sie den gleichen Dienstleistungserbringern eines anderen Landes gewähren.
 2. Von dieser Bestimmung ausgeschlossen ist die Gewährung von Vorteilen, die im
 Rahmen anderer zwischen einer Vertragspartei und einem Drittstaat abgeschlossener
-Abkommen, welche nach Artikel V des GATS notifiziert worden sind, gewährt werden.
-3. Eine Vertragspartei, die ein Abkommen gemäss Absatz 2 eingeht, räumt den anderen Vertragsparteien geeignete Möglichkeiten ein, um über die darin gewährten
+Abkommen, welche nach Artikel V des GATS notifiziert worden sind, gewährt
+werden.
+3. Eine Vertragspartei, die ein Abkommen gemäss Absatz 2 eingeht, räumt den
+anderen Vertragsparteien geeignete Möglichkeiten ein, um über die darin gewährten
 Vorteile zu verhandeln.
 4. Die Vertragsparteien kommen überein, die Ausschlussbestimmung in Absatz 2
-nicht später als drei Jahre nach Inkrafttreten dieses Abkommens im Hinblick auf deren Aufhebung zu überprüfen.
+nicht später als drei Jahre nach Inkrafttreten dieses Abkommens im Hinblick auf
+deren Aufhebung zu überprüfen.
 Art. 23
 
 Inländerbehandlung
@@ -621,29 +648,28 @@ die mit der, welche sie ihren eigenen gleichen Dienstleistungserbringern gewähr
 entweder formal identisch oder formal unterschiedlich ist.
 3. Eine formal identische oder formal unterschiedliche Behandlung gilt dann als
 weniger günstig, wenn sie die Wettbewerbsbedingungen zugunsten von Dienstleistungserbringern einer Vertragspartei gegenüber gleichen Dienstleistungserbringern der anderen Vertragspartei verändert.
+
+22
+
+14
+
+SR 0.632.20 Anhang 1B
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 Art. 24
+
+0.632.315.631.1
 
 Liberalisierung des Handels
 
 1. Gemäss Absatz 2 bis Absatz 4 liberalisieren die Vertragsparteien ihren gegenseitigen Dienstleistungsverkehr im Einklang mit Artikel V des GATS23.
 2. Mit Inkrafttreten dieses Abkommens darf im Vergleich zur Behandlung der eigenen gleichen Dienstleistungen oder Dienstleistungserbringer keine Vertragspartei
 neue oder weitere diskriminierende Massnahmen für Dienstleistungen oder Dienstleistungserbringer einer anderen Vertragspartei einführen.
-
-22
-23
-
-14
-
-SR 0.632.20 Anhang 1B
-SR 0.632.20 Anhang 1B
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 3. Spätestens drei Jahre nach Inkrafttreten dieses Abkommens trifft der Gemischte
 Ausschuss einen Entscheid über die Aufhebung von im Wesentlichen allen, in den
-von diesem Abschnitt erfassten Sektoren und Erbringungsarten, verbleibenden Diskriminierungen zwischen den Vertragsparteien. Dieser Entscheid beinhaltet:
+von diesem Abschnitt erfassten Sektoren und Erbringungsarten, verbleibenden
+Diskriminierungen zwischen den Vertragsparteien. Dieser Entscheid beinhaltet:
 (a) eine Liste der Verpflichtungen, die den Umfang der gegenseitig gewährten
 Marktöffnung bis zum Ende der zehnjährigen Übergangsfrist nach Inkrafttreten dieses Abkommens bezeichnet,
 (b) einen Terminplan für jede Vertragspartei, um bis zum Ende der zehnjährigen
@@ -667,11 +693,7 @@ Gegenseitige Anerkennung
 
 1. Der Gemischte Ausschuss trifft im Prinzip nicht später als drei Jahre nach Inkrafttreten dieses Abkommens die nötigen Schritte zur Aushandlung von Abkommen über gegenseitige Anerkennung von Erfordernissen, Qualifikationen, Lizenzen
 und anderer Vorschriften zur ganzen oder teilweisen Erfüllung durch die Dienstleistungserbringer der von der jeweiligen Partei gestellten Erfordernisse in Bezug auf
-die Bewilligung, Lizenzierung, den Betrieb und die Zertifizierung von Dienstleistungserbringern, insbesondere von gewerblichen Dienstleistungen.
-2. Derartige Abkommen stehen im Einklang zu den massgeblichen Bestimmungen
-der WTO, insbesondere zu Artikel VII des GATS24.
-
-24
+23
 
 SR 0.632.20 Anhang 1B
 
@@ -681,6 +703,10 @@ SR 0.632.20 Anhang 1B
 
 Zollbehandlung EFTA
 
+die Bewilligung, Lizenzierung, den Betrieb und die Zertifizierung von Dienstleistungserbringern, insbesondere von gewerblichen Dienstleistungen.
+2. Derartige Abkommen stehen im Einklang zu den massgeblichen Bestimmungen
+der WTO, insbesondere zu Artikel VII des GATS24.
+
 Abschnitt II
 Seeverkehr
 Art. 27
@@ -688,7 +714,7 @@ Art. 27
 Internationaler Seeverkehr
 
 1. Dieser Abschnitt betrifft den internationalen Seeverkehr, einschliesslich der Türzu-Tür und der intermodalen Transporte über einen Seeweg.
-2 Die Begriffe in Artikel 20 sind auf diesen Abschnitt anwendbar.25
+2. Die Begriffe in Artikel 20 sind auf diesen Abschnitt anwendbar.25
 3. In Anbetracht bestehender Liberalisierungen zwischen den Vertragsparteien im
 Bereich des internationalen Seeverkehrs:
 (a) wenden die Vertragsparteien das Prinzip des unbeschränkten Zugangs zum
@@ -697,10 +723,26 @@ internationalen Seehandel und Seeverkehr auf gewerblicher und nichtdiskriminiere
 anderen Vertragspartei betriebenen Schiffen weiterhin eine nicht ungünstigere Behandlung, als sie ihren eigenen Schiffen in Bezug auf den Hafenzugang, die Benützung von Hafeneinrichtungen und Hilfsdiensten und die
 damit zusammenhängenden Gebühren und Abgaben, Zolleinrichtungen und
 die Zuteilung von Liegeplätzen von Ein- und Ausladeanlagen gewährt.
-4. Jede Vertragspartei gestattet auf ihrem Hoheitsgebiet den Dienstleistungserbringern einer anderen Vertragspartei die gewerbliche Niederlassung unter Niederlassungs- und Betriebsbedingungen, die nicht ungünstiger sind als die, die für ihre eigenen Erbringer oder jene von Drittstaaten gelten, und die den auf diesem Hoheitsgebiet geltenden Gesetzen und Vorschriften entsprechen.
+4. Jede Vertragspartei gestattet auf ihrem Hoheitsgebiet den Dienstleistungserbringern einer anderen Vertragspartei die gewerbliche Niederlassung unter Niederlassungs- und Betriebsbedingungen, die nicht ungünstiger sind als die, die für ihre
+eigenen Erbringer oder jene von Drittstaaten gelten, und die den auf diesem Hoheitsgebiet geltenden Gesetzen und Vorschriften entsprechen.
 5. Absatz 4 wird gemäss dem in Artikel 24 vorgesehenen Kalender anwendbar und
 unterliegt den von den Vertragsparteien in der Liste von Verpflichtungen gemäss
 Absatz 3 von Artikel 24 formulierten Vorbehalten.
+
+24
+25
+
+16
+
+SR 0.632.20 Anhang 1B
+Ungeachtet von Artikel 20 fallen auch ausserhalb der EFTA-Staaten oder Mexiko niedergelassene Schifffahrtsunternehmen, die von Staatsangehörigen eines EFTA-Staates oder
+Mexikos kontrolliert werden, unter die Bestimmungen dieses Abschnitts, falls ihre
+Schiffe in einem EFTA-Staat oder Mexiko nach den jeweiligen Gesetzen registriert sind
+und unter der Flagge eines EFTA-Staates oder Mexikos fahren.
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
 
 Abschnitt III
 Finanzdienstleistungen
@@ -713,24 +755,10 @@ der GATS-Vereinbarung über Verpflichtungen betreffend Finanzdienstleistungen
 gelten für den Zweck dieses Abschnitts folgende Bezeichnungen:
 «Gewerbliche Niederlassung» bezeichnet eine juristische Person im Hoheitsgebiet
 einer Vertragspartei, welche Finanzdienstleistungen erbringt und beinhaltet ganz
-25
-
-26
-
-16
-
-Ungeachtet von Artikel 20 fallen auch ausserhalb der EFTA-Staaten oder Mexiko niedergelassene Schifffahrtsunternehmen, die von Staatsangehörigen eines EFTA-Staates oder
-Mexikos kontrolliert werden, unter die Bestimmungen dieses Abschnitts, falls ihre
-Schiffe in einem EFTA-Staat oder Mexiko nach den jeweiligen Gesetzen registriert sind
-und unter der Flagge eines EFTA-Staates oder Mexikos fahren.
-SR 0.632.20 Anhang 1B
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
-oder teilweise besessene Tochtergesellschaften, Gemeinschaftsunternehmen, Personengesellschaften, Zweigstellen, Agenturen, Handelsvertretungen oder andere Franchisingunternehmungen.
-«Finanzdienstleistung» bezeichnet eine Dienstleistung finanzieller Art, die vom Finanzdienstleistungserbringer einer Vertragspartei angeboten wird. Finanzdienstleistungen umfassen:
+oder teilweise besessene Tochtergesellschaften, Gemeinschaftsunternehmen, Personengesellschaften, Zweigstellen, Agenturen, Handelsvertretungen oder andere
+Franchisingunternehmungen.
+«Finanzdienstleistung» bezeichnet eine Dienstleistung finanzieller Art, die vom
+Finanzdienstleistungserbringer einer Vertragspartei angeboten wird. Finanzdienstleistungen umfassen:
 A. Versicherungsleistungen und versicherungsbezogene Dienstleistungen:
 1.
 
@@ -751,6 +779,9 @@ Versicherungsvermittlung, wie etwa Makler und Agenturen; und
 versicherungsbezogene Nebenleistungen, wie etwa Beratung, versicherungsmathematische Berechnungen, Risikobewertung und Schadensregulierung.
 
 B. Bank- und sonstige Finanzdienstleistungen (ausgenommen Versicherungen):
+
+26
+
 1.
 
 Annahme von Einlagen und anderen rückzahlbaren Kundengeldern;
@@ -780,28 +811,31 @@ oder in anderer Form mit:
 (b) Fremdwährungen;
 (c) derivativen Instrumenten einschliesslich – aber nicht beschränkt auf –
 Futures und Optionen;
-(d) Wechselkurs- und Zinsinstrumenten, einschliesslich Produkten wie
-Swaps und Forward Rate Agreements;
-(e) übertragbaren Wertpapieren;
-(f) sonstigen handelbaren Instrumenten und Finanzanlagen, einschliesslich
-Edelmetallen;
 
-7.
-
-Beteiligung an der Emission von Wertpapieren aller Art, einschliesslich
-Übernahme und Platzierung als Vermittler (öffentlich oder privat) und Erbringung von Dienstleistungen im Zusammenhang mit solchen Emissionen;
-
-8.
-
-Tätigkeiten als Finanzmakler;
+SR 0.632.20 Anhang 1B
 
 17
 
 0.632.315.631.1
 
-9.
-
 Zollbehandlung EFTA
+
+(d) Wechselkurs- und Zinsinstrumenten, einschliesslich Produkten wie
+Swaps und Forward Rate Agreements;
+(e) übertragbaren Wertpapieren;
+(f) sonstigen handelbaren Instrumenten und Finanzanlagen, einschliesslich
+Edelmetallen;
+7.
+
+Beteiligung an der Emission von Wertpapieren aller Art, einschliesslich
+Übernahme und Platzierung als Vermittler (öffentlich oder privat) und
+Erbringung von Dienstleistungen im Zusammenhang mit solchen Emissionen;
+
+8.
+
+Tätigkeiten als Finanzmakler;
+
+9.
 
 Vermögensverwaltung wie etwa Cash- oder Portfoliomanagement, alle Formen kollektiver Anlageverwaltung, Verwaltung von Pensionsfonds, Treuhandverwaltung, Depotverwahrung und -verwaltung;
 
@@ -813,9 +847,12 @@ die Erbringer anderer Finanzdienstleistungen;
 «Finanzdienstleistungserbringer» bezeichnet jede natürliche oder juristische Person
 einer Vertragspartei, die zur Erbringung von Finanzdienstleistungen befugt ist. Der
 Ausdruck «Finanzdienstleistungserbringer» umfasst jedoch nicht öffentliche Stellen.
-«Neue Finanzdienstleistungen» bezeichnet eine Dienstleistung finanzieller Art, einschliesslich auf bestehende und neue Produkte oder auf die Lieferungsart eines Produkts bezogene Dienstleistungen, die von keinem Erbringer von Finanzdienstleistungen auf dem Hoheitsgebiet einer Vertragspartei, wohl aber auf dem Hoheitsgebiet
-einer anderen Vertragspartei erbracht wird.
+«Neue Finanzdienstleistungen» bezeichnet eine Dienstleistung finanzieller Art, einschliesslich auf bestehende und neue Produkte oder auf die Lieferungsart eines
+Produkts bezogene Dienstleistungen, die von keinem Erbringer von Finanzdienstleistungen auf dem Hoheitsgebiet einer Vertragspartei, wohl aber auf dem Hoheitsgebiet einer anderen Vertragspartei erbracht wird.
 «Öffentliche Stelle» bezeichnet:
+
+18
+
 1.
 
 eine Regierung, eine Zentralbank oder eine Währungsbehörde einer Vertragspartei, oder eine im Eigentum einer Vertragspartei stehende oder von
@@ -828,7 +865,11 @@ die hauptsächlich gewerbliche Finanzdienstleistungen erbringt;
 eine Privateinrichtung, welche die üblicherweise von einer Zentralbank oder
 einer Währungsbehörde ausgeübten Aufgaben wahrnimmt.
 
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 Art. 29
+
+0.632.315.631.1
 
 Niederlassung von Finanzdienstleistungserbringern
 
@@ -837,12 +878,6 @@ Vertragspartei das Recht auf eine gewerbliche Niederlassung auf ihrem Hoheitsgeb
 2. Jede Vertragspartei kann vom Finanzdienstleistungserbringer einer anderen Vertragspartei verlangen, dass sie sich gemäss ihren gesetzlichen Vorschriften eingliedert oder sie kann Niederlassungsbedingungen stellen, die den anderen Bestimmungen in diesem Abschnitt entsprechen.
 3. Hinsichtlich der Niederlassung und Betätigung von Finanzdienstleistungserbringern einer anderen Vertragspartei dürfen die Vertragsparteien keine neuen, stärker
 diskriminierenden Massnahmen einführen als jene, die zum Zeitpunkt des Inkrafttretens dieses Abkommens gelten.
-18
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 4. Die Vertragsparteien dürfen keine der folgenden Massnahmen einführen oder
 beibehalten:
 (a) Beschränkungen der Anzahl Finanzdienstleistungserbringer durch zahlenmässige Quoten und Monopole, durch Finanzdienstleistungserbringer mit
@@ -862,29 +897,33 @@ Grenzüberschreitender Finanzdienstleistungsverkehr
 
 1. Jede Vertragspartei ermöglicht grenzüberschreitenden Finanzdienstleistungsverkehr.
 2. In Bezug auf den grenzüberschreitenden Verkehr von Finanzdienstleistungen
-durch Finanzdienstleistungserbringer einer anderen Vertragspartei dürfen die Vertragsparteien keine neuen, stärker diskriminierenden Massnahmen einführen als jene, die zum Zeitpunkt des Inkrafttretens dieses Abkommens gelten.
+durch Finanzdienstleistungserbringer einer anderen Vertragspartei dürfen die Vertragsparteien keine neuen, stärker diskriminierenden Massnahmen einführen als
+jene, die zum Zeitpunkt des Inkrafttretens dieses Abkommens gelten.
+
+19
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 3. Eine Vertragspartei kann von den Erbringern grenzüberschreitender Finanzdienstleistungen einer anderen Vertragspartei eine Registrierung verlangen, ohne
 Beeinträchtigung der anderen für den grenzüberschreitenden Finanzdienstleistungsverkehr geltenden aufsichtsrechtlichen Vorschriften.
 4. Jede Vertragspartei erlaubt den sich auf ihrem Hoheitsgebiet befindenden Personen den Erwerb von Finanzdienstleistungen eines Finanzdienstleistungserbringers
 der anderen Vertragspartei, der sich auf dem Hoheitsgebiet dieser anderen Vertragspartei befindet. Dadurch entsteht der Vertragspartei keine Verpflichtung, solchen
 Dienstleistungserbringern die Aufnahme, Weiterführung, Anwerbung, Vermarktung
 oder Werbung ihrer gewerblicher Tätigkeiten auf ihrem Hoheitsgebiet zu gestatten.
-Für die Erfüllung dieser Verpflichtung bestimmt jede Vertragspartei selbst die Bedeutung der Begriffe «Ausübung einer gewerblichen Tätigkeit», «Weiterführung einer gewerblichen Tätigkeit», «Anwerbung», «Vermarktung» und «Werbung».
-
-19
-
-0.632.315.631.1
-
+Für die Erfüllung dieser Verpflichtung bestimmt jede Vertragspartei selbst die
+Bedeutung der Begriffe «Ausübung einer gewerblichen Tätigkeit», «Weiterführung
+einer gewerblichen Tätigkeit», «Anwerbung», «Vermarktung» und «Werbung».
 Art. 31
-
-Zollbehandlung EFTA
 
 Inländerbehandlung
 
 1. Jede Vertragspartei gewährt den Finanzdienstleistungserbringern einer anderen
 Vertragspartei hinsichtlich der Niederlassung, des Erwerbes, der Ausweitung, der
 Verwaltung, des Verhaltens, der Ausübung und des Verkaufs oder anderer in Ausübung gewerblicher Tätigkeit auf ihrem Hoheitsgebiet getroffenen Vorkehrungen
-durch solche Erbringer, keine ungünstigere Behandlung, als sie ihren eigenen gleichen Finanzdienstleistungserbringern gewährt. Darin eingeschlossen sind die bei Inkrafttreten dieses Abkommens im Hoheitsgebiet bereits niedergelassenen Erbringer.
+durch solche Erbringer, keine ungünstigere Behandlung, als sie ihren eigenen gleichen Finanzdienstleistungserbringern gewährt. Darin eingeschlossen sind die bei
+Inkrafttreten dieses Abkommens im Hoheitsgebiet bereits niedergelassenen Erbringer.
 2. Wo eine Vertragspartei den grenzüberschreitenden Verkehr von Finanzdienstleistungen gestattet, gewährt sie den Erbringern von Finanzdienstleistungen der anderen
 Vertragspartei keine ungünstigere Behandlung, als sie ihren eigenen gleichen Erbringern gewährt.
 3. Die Behandlung von Finanzdienstleistungserbringern einer anderen Vertragspartei entspricht dann Absatz 1, wenn sie gleiche Wettbewerbsbedingungen zulässt,
@@ -902,25 +941,22 @@ Meistbegünstigung
 1. Jede Vertragspartei gewährt dem Finanzdienstleistungserbringer einer anderen
 Vertragspartei keine ungünstigere Behandlung, als gleichen Finanzdienstleistungserbringern einer anderen Vertragspartei oder einer Nicht-Vertragspartei gewährt
 wird.
-2. Ausgeschlossen von dieser Bestimmung ist die Gewährung von Vorteilen, die im
-Rahmen anderer zwischen einer Vertragspartei und einem Drittstaat abgeschlossenen Abkommen gewährt werden, welche nach Artikel V des GATS27 notifiziert
-worden sind.
-3. Eine Vertragspartei, die ein Abkommen gemäss Absatz 2 eingeht, räumt den anderen Vertragsparteien geeignete Möglichkeiten ein, um über die darin gewährten
-Vorteile zu verhandeln.
-4. Die Vertragsparteien kommen überein, die Ausschlussbestimmung in Absatz 2
-nicht später als drei Jahre nach Inkrafttreten dieses Abkommens im Hinblick auf deren Aufhebung zu überprüfen.
-
-27
-
 20
-
-SR 0.632.20 Anhang 1B
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
-Art. 33
-
 0.632.315.631.1
+
+2. Ausgeschlossen von dieser Bestimmung ist die Gewährung von Vorteilen, die im
+Rahmen anderer zwischen einer Vertragspartei und einem Drittstaat abgeschlossenen Abkommen gewährt werden, welche nach Artikel V des GATS27 notifiziert
+worden sind.
+3. Eine Vertragspartei, die ein Abkommen gemäss Absatz 2 eingeht, räumt den
+anderen Vertragsparteien geeignete Möglichkeiten ein, um über die darin gewährten
+Vorteile zu verhandeln.
+4. Die Vertragsparteien kommen überein, die Ausschlussbestimmung in Absatz 2
+nicht später als drei Jahre nach Inkrafttreten dieses Abkommens im Hinblick auf
+deren Aufhebung zu überprüfen.
+Art. 33
 
 Schlüsselpersonal
 
@@ -943,7 +979,17 @@ die Unterbreitung eines Vorschlags an den Gemischten Ausschuss zu deren Abänder
 Ausschuss einen Entscheid über die Aufhebung im Wesentlichen aller Diskriminierungen zwischen den Vertragsparteien. Dieser Entscheid beinhaltet eine Liste der
 Verpflichtungen, die den Umfang der Liberalisierung abstecken, auf den sich die
 Vertragsparteien geeinigt haben.
+
+27
+
+SR 0.632.20 Anhang 1B
+
+21
+
+0.632.315.631.1
 Art. 35
+
+Zollbehandlung EFTA
 
 Recht zum Erlass von Vorschriften
 
@@ -959,13 +1005,6 @@ Aufsichtsrechtliche Massnahmen
 Gründen angemessene Massnahmen einzuführen oder beizubehalten, zum Zwecke
 (a) des Schutzes von Investoren, Einlegern, Versicherungsnehmern, von Personen, gegenüber denen ein Finanzdienstleistungserbringer treuhänderische
 Pflichten hat, und von gleichartigen Teilnehmern am Finanzmarkt; oder
-
-21
-
-0.632.315.631.1
-
-Zollbehandlung EFTA
-
 (b) der Wahrung von Sicherheit, Stabilität, Integrität und finanzieller Verantwortlichkeit von Finanzdienstleistungserbringern; oder
 (c) des Schutzes von Integrität und Stabilität des Finanzsystems.
 2. Diese Massnahmen sollen den Finanzdienstleistungsverkehr nicht stärker hemmen als für die Erreichung des regulatorischen Zieles erforderlich, und sie dürfen
@@ -988,24 +1027,25 @@ zur Verfügung.
 3. Die zuständigen Finanzbehörden informieren den Gesuchsteller auf dessen
 Wunsch über den Stand seines Antrags. Benötigt die Behörde zusätzliche Auskünfte
 über einen Gesuchsteller, so wird ihm dies ohne unnötigen Verzug mitgeteilt.
-4. Jede Vertragspartei unternimmt grösste Anstrengungen, um auf ihrem Hoheitsgebiet die «Grundprinzipien einer wirksamen Bankenaufsicht» des Basler Ausschusses, die Standards und Prinzipien der Internationalen Vereinigung der Versicherungsaufsichtsbehörden und die «Zielsetzungen und Prinzipien für Vorschriften im
+4. Jede Vertragspartei unternimmt grösste Anstrengungen, um auf ihrem Hoheitsgebiet die «Grundprinzipien einer wirksamen Bankenaufsicht» des Basler Ausschusses, die Standards und Prinzipien der Internationalen Vereinigung der Versiche22
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
+rungsaufsichtsbehörden und die «Zielsetzungen und Prinzipien für Vorschriften im
 Bereich der Wertpapiere» der Internationalen Organisation der Wertpapieraufsichtsbehörden einzuführen und anzuwenden.
 Art. 38
 
 Neue Finanzdienstleistungen
 
-Jede Vertragspartei gestattet dem Finanzdienstleistungserbringer einer anderen Vertragspartei die Erbringung neuer Finanzdienstleistungen im Umfang, welchen letztere Vertragspartei unter gleichartigen Bedingungen auch den eigenen Finanzdienstleistungserbringern im Rahmen ihrer inländischen Gesetzgebung gewährt. Die Vertragspartei kann die Rechtsform bestimmen, unter der die Dienstleistung erbracht
-wird und kann deren Erbringung bewilligungspflichtig erklären. Unterliegt eine solche Tätigkeit einer Bewilligung, muss in angemessener Zeit darüber entschieden
-werden und die Bewilligung kann nur aus aufsichtsrechtlichen Gründen verweigert
-werden.
-
-22
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
+Jede Vertragspartei gestattet dem Finanzdienstleistungserbringer einer anderen
+Vertragspartei die Erbringung neuer Finanzdienstleistungen im Umfang, welchen
+letztere Vertragspartei unter gleichartigen Bedingungen auch den eigenen Finanzdienstleistungserbringern im Rahmen ihrer inländischen Gesetzgebung gewährt. Die
+Vertragspartei kann die Rechtsform bestimmen, unter der die Dienstleistung erbracht wird und kann deren Erbringung bewilligungspflichtig erklären. Unterliegt
+eine solche Tätigkeit einer Bewilligung, muss in angemessener Zeit darüber entschieden werden und die Bewilligung kann nur aus aufsichtsrechtlichen Gründen
+verweigert werden.
 Art. 39
-
-0.632.315.631.1
 
 Datenverarbeitung
 
@@ -1013,7 +1053,8 @@ Datenverarbeitung
 Vertragspartei, Informationen elektronisch oder in anderer Form in oder aus ihrem
 Hoheitsgebiet heraus zu übermitteln, wo dies im Rahmen der ordentlichen Geschäftstätigkeit solcher Finanzdienstleistungserbringer erforderlich ist.
 2. Im Rahmen der Übermittlung persönlicher Daten führt jede Vertragspartei Massnahmen zum Schutz der Privatsphäre, der Grundrechte und der Freiheit jedes Einzelnen ein. Die Vertragsparteien einigen sich auf Zusammenarbeit im Hinblick auf
-die Verbesserung des Schutzes im Einklang mit den Standards der betreffenden internationalen Organisationen.
+die Verbesserung des Schutzes im Einklang mit den Standards der betreffenden
+internationalen Organisationen.
 3. Dieser Artikel hindert keine Vertragspartei daran, persönliche Daten, Privatsphäre und Vertraulichkeit einzelner Geschäftsunterlagen und Konten zu schützen,
 solange dies nicht die Umgehung der Bestimmungen dieses Abkommens bezweckt.
 Art. 40
@@ -1021,7 +1062,8 @@ Art. 40
 Unterausschuss über Finanzdienstleistungen
 
 1. Es wird ein Unterausschuss über Finanzdienstleistungen eingesetzt, der sich aus
-Vertretern der Vertragsparteien zusammensetzt. Der Hauptvertreter jeder Vertragspartei ist gleichzeitig Mitglied der für Finanzdienstleistungen nach Anhang IX zuständigen Behörde dieser Vertragspartei.
+Vertretern der Vertragsparteien zusammensetzt. Der Hauptvertreter jeder Vertragspartei ist gleichzeitig Mitglied der für Finanzdienstleistungen nach Anhang IX
+zuständigen Behörde dieser Vertragspartei.
 2. Die Aufgaben des Unterausschusses sind in Anhang X dieses Abkommens festgelegt.
 Art. 41
 
@@ -1030,6 +1072,12 @@ Konsultationen
 1. Jede Vertragspartei kann in Angelegenheiten, die diesen Abschnitt betreffen,
 Konsultationen mit einer anderen Vertragspartei beantragen. Die andere Vertragspartei zieht diesen Antrag wohlwollend in Erwägung. Die Vertragsparteien unterrichten den Unterausschuss über Finanzdienstleistungen anlässlich dessen jährlicher
 Sitzung über das Ergebnis der Konsultationen.
+23
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 2. Konsultationen nach diesem Artikel schliessen Funktionäre von Behörden gemäss Anhang IX mit ein.
 3. Dieser Artikel verpflichtet die an den Konsultationen teilnehmenden Finanzbehörden weder zur Offenlegung von Angaben, noch zur Ergreifung von Massnahmen, welche einzelne regulatorische, aufsichts- und verwaltungsbezogene oder den
 Vollzug betreffende Angelegenheiten beeinträchtigen.
@@ -1040,15 +1088,7 @@ Art. 42
 Streitbeilegung
 
 Die im Einklang mit Kapitel VIII eingesetzten Schiedsrichter für aufsichtsrechtliche
-Streitigkeiten und andere Finanzangelegenheiten verfügen über die nötige Sach-
-
-23
-
-0.632.315.631.1
-
-Zollbehandlung EFTA
-
-kenntnis im Bereich der strittigen Finanzdienstleistungen sowie über Sachkenntnis
+Streitigkeiten und andere Finanzangelegenheiten verfügen über die nötige Sachkenntnis im Bereich der strittigen Finanzdienstleistungen sowie über Sachkenntnis
 oder Erfahrung im Finanzdienstleistungsrecht oder in der Finanzpraxis, namentlich
 im Bereich der Finanzaufsicht.
 Art. 43
@@ -1058,7 +1098,8 @@ Besondere Ausnahmen
 1. Die Abschnitte I, II und III dieses Kapitels hindern weder eine Vertragspartei,
 noch deren öffentlichen Stellen an der ausschliesslichen Ausübung von Tätigkeiten
 oder Dienstleistungen auf ihrem Hoheitsgebiet, die zum Zweck der öffentlichen
-Vorsorge oder der öffentlichen Sozialversicherung erfolgen, es sei denn, diese erfolgen auf gewerblicher Grundlage.
+Vorsorge oder der öffentlichen Sozialversicherung erfolgen, es sei denn, diese
+erfolgen auf gewerblicher Grundlage.
 2. Dieser Abschnitt findet keine Anwendung auf die Tätigkeit einer Zentralbank,
 einer Währungsbehörde oder einer anderen öffentlichen Stelle im Rahmen der Geldoder Währungspolitik.
 3. Dieser Abschnitt hindert weder eine Vertragspartei, noch deren öffentliche Stellen an der ausschliesslichen Ausübung von Tätigkeiten oder Dienstleistungen, die
@@ -1073,8 +1114,15 @@ Ausnahmen
 
 1. Die Bestimmungen in den Abschnitten I, II und III unterliegen den in diesem
 Artikel aufgeführten Ausnahmen.
-2. Solange diese Massnahmen nicht so angewandt werden, dass sie zu einer willkürlichen oder ungerechtfertigten Diskriminierung, soweit gleiche Umstände gegeben sind, oder zu einer verschleierten Beschränkung des Dienstleistungsverkehrs
-zwischen den Vertragsparteien führen, stehen die Abschnitte I, II und III der Einführung oder Beibehaltung von Massnahmen durch eine Vertragspartei nicht entgegen,
+2. Solange diese Massnahmen nicht so angewandt werden, dass sie zu einer willkürlichen oder ungerechtfertigten Diskriminierung, soweit gleiche Umstände gegeben
+sind, oder zu einer verschleierten Beschränkung des Dienstleistungsverkehrs zwi24
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
+schen den Vertragsparteien führen, stehen die Abschnitte I, II und III der Einführung
+oder Beibehaltung von Massnahmen durch eine Vertragspartei nicht entgegen,
 (a) die zum Schutz der guten Sitten, der öffentlichen Ordnung oder öffentlichen
 Sicherheit erforderlich sind;
 (b) die zum Schutz des Lebens und der Gesundheit von Menschen, Tieren oder
@@ -1084,13 +1132,6 @@ nicht im Widerspruch zu den Bestimmungen in den Abschnitten I, II und III
 stehen, einschliesslich solcher,
 (i) die den Schutz vor irreführenden und betrügerischen Praktiken oder die
 Regelung der Folgen einer Leistungsstörung im Bereich von Dienstleistungsverträgen bezwecken;
-
-24
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 (ii) die dem Persönlichkeitsschutz bei der Verarbeitung und Verbreitung
 persönlicher Daten und zum Vertraulichkeitsschutz persönlicher Aufzeichnungen und Rechnungsführungen dienen;
 (iii) die zur Gewährleistung der Sicherheit erforderlich sind.
@@ -1103,17 +1144,7 @@ Steuerzahlern in verschiedenen Verhältnissen Unterscheidungen, insbesondere in 
 3. Die Bestimmungen in den Abschnitten I, II und III sind weder auf die Sozialversicherungssysteme der Vertragsparteien anwendbar, noch auf die, selbst gelegentliche, Ausübung hoheitlicher Tätigkeiten im Hoheitsgebiet jeder Vertragspartei, es
 sei denn, diese Tätigkeiten erfolgen auf gewerblicher Grundlage.
 4. Die Abschnitte I, II und III hindern keine Vertragspartei an der Anwendung ihrer
-Gesetze, Vorschriften und Anforderungen betreffend die Einreise und den Aufenthalt, die Arbeit, die Arbeitsbedingungen und die Niederlassung natürlicher Personen30; vorausgesetzt, dass dadurch die einer anderen Vertragspartei aus den besonderen Bestimmungen in Abschnitt I, II und III erwachsenden Vorteile nicht aufgehoben oder beschränkt werden.
-
-Abschnitt V
-Investitionen
-Art. 45
-
-Begriffsbestimmungen
-
-Zum Zwecke dieses Abschnitts werden die in Übereinstimmung mit den Gesetzen
-und übrigen Rechtsvorschriften der Vertragsparteien getätigten Kapitalanlagen als
-Direktinvestitionen bezeichnet, welche die Schaffung dauerhafter Wirtschaftsbezie-
+Gesetze, Vorschriften und Anforderungen betreffend die Einreise und den Aufenthalt, die Arbeit, die Arbeitsbedingungen und die Niederlassung natürlicher Personen30; vorausgesetzt, dass dadurch die einer anderen Vertragspartei aus den besonde-
 
 28
 29
@@ -1133,7 +1164,17 @@ erforderliche Ausbildung und/oder Berufserfahrung verlangen.
 
 Zollbehandlung EFTA
 
-hungen zu einem Unternehmen bezwecken, insbesondere Investitionen, die eine
+ren Bestimmungen in Abschnitt I, II und III erwachsenden Vorteile nicht aufgehoben oder beschränkt werden.
+
+Abschnitt V
+Investitionen
+Art. 45
+
+Begriffsbestimmungen
+
+Zum Zwecke dieses Abschnitts werden die in Übereinstimmung mit den Gesetzen
+und übrigen Rechtsvorschriften der Vertragsparteien getätigten Kapitalanlagen als
+Direktinvestitionen bezeichnet, welche die Schaffung dauerhafter Wirtschaftsbeziehungen zu einem Unternehmen bezwecken, insbesondere Investitionen, die eine
 wirksame Einflussnahme auf die Unternehmensführung ermöglichen.31
 Art. 46
 
@@ -1156,24 +1197,13 @@ Rechtsverfahren nötig sind;
 Derivaten,
 (ii) von Überweisungsberichten oder -protokollen nötig sind, oder
 (c) die im Zusammenhang mit Straftaten, Verwaltungs- oder Gerichtsentscheiden in Verwaltungs- und Rechtsverfahren notwendig sind.
-Art. 47
-
-Investitionsförderung zwischen den Vertragsparteien
-
-Die EFTA-Staaten und Mexiko schaffen attraktive und beständige Voraussetzungen
-für gegenseitige Investitionen. Solche Investitionsförderung erfolgt namentlich
-durch:
-(a) entsprechende Informationsverfahren sowie über die Erkennung und Verbreitung der Investitionsgesetzgebung und Investitionsmöglichkeiten;
-(b) die Entwicklung rechtlicher Rahmenbedingungen zur beidseitigen Investitionsförderung, insbesondere durch den Abschluss bilateraler Abkommen
-zwischen den EFTA-Staaten und Mexiko zur Förderung und zum Schutz
-von Investitionen und zur Verhinderung von Doppelbesteuerungen;
-(c) die Entwicklung einheitlicher und vereinfachter Verwaltungsverfahren; und
 
 31
 
 26
 
-Direktinvestitionen umfassen Operationen, die im betreffenden Staat durch nicht ansässige Personen oder die im Ausland von ansässigen Personen erbracht werden durch:
+Direktinvestitionen umfassen Operationen, die im betreffenden Staat durch nicht
+ansässige Personen oder die im Ausland von ansässigen Personen erbracht werden durch:
 1) Errichtung oder Erweiterung eines im Alleineigentum stehenden Unternehmens,
 Tochtergesellschaft oder Zweigniederlassung oder den Erwerb des Alleineigentums
 an einem bestehenden Unternehmen;
@@ -1182,8 +1212,21 @@ an einem bestehenden Unternehmen;
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
+Art. 47
+
 0.632.315.631.1
 
+Investitionsförderung zwischen den Vertragsparteien
+
+Die EFTA-Staaten und Mexiko schaffen attraktive und beständige Voraussetzungen
+für gegenseitige Investitionen. Solche Investitionsförderung erfolgt namentlich
+durch:
+(a) entsprechende Informationsverfahren sowie über die Erkennung und
+Verbreitung der Investitionsgesetzgebung und Investitionsmöglichkeiten;
+(b) die Entwicklung rechtlicher Rahmenbedingungen zur beidseitigen Investitionsförderung, insbesondere durch den Abschluss bilateraler Abkommen
+zwischen den EFTA-Staaten und Mexiko zur Förderung und zum Schutz
+von Investitionen und zur Verhinderung von Doppelbesteuerungen;
+(c) die Entwicklung einheitlicher und vereinfachter Verwaltungsverfahren; und
 (d) die Entwicklung von Mitteln für gemeinsame Investitionen, insbesondere im
 Bereich der kleinen und mittleren Unternehmen beider Vertragsparteien.
 Art. 48
@@ -1212,17 +1255,16 @@ Transfers und Zahlungen im Zusammenhang mit Dienstleistungen und Investitionen
 beschränkende Massnahmen ergreifen. Diese müssen in billiger, nichtdiskriminierender und gutgläubiger Weise erfolgen und sind von begrenzter Dauer und sollen
 das zur Behebung der Zahlungsbilanzschwierigkeiten unbedingt notwendige Mass
 nicht überschreiten.
-2. Der betreffende EFTA-Staat oder Mexiko informiert die andere Vertragspartei
-unverzüglich und unterbreitet dieser so rasch wie möglich einen Zeitplan für die Beseitigung dieser Massnahmen. Diese sind in Einklang mit den anderen internationalen Verpflichtungen der betroffenen Vertragspartei zu bringen, einschliesslich der
-Verpflichtungen gemäss dem WTO-Abkommen und den Artikeln des Übereinkommens über den Internationalen Währungsfonds32.
-
-32
-
-SR 0.979.1
-
 27
 
 0.632.315.631.1
+
+Zollbehandlung EFTA
+
+2. Der betreffende EFTA-Staat oder Mexiko informiert die andere Vertragspartei
+unverzüglich und unterbreitet dieser so rasch wie möglich einen Zeitplan für die
+Beseitigung dieser Massnahmen. Diese sind in Einklang mit den anderen internationalen Verpflichtungen der betroffenen Vertragspartei zu bringen, einschliesslich der
+Verpflichtungen gemäss dem WTO-Abkommen und den Artikeln des Übereinkommens über den Internationalen Währungsfonds32.
 
 IV
 
@@ -1232,11 +1274,8 @@ Art. 51
 
 Zielsetzungen und allgemeine Bestimmungen
 
-Zollbehandlung EFTA
-
-1. Die Vertragsparteien kommen darin überein, dass wettbewerbswidrige Geschäftspraktiken die Erfüllung der in diesem Abkommen festgelegten Zielsetzungen
-zu behindern vermögen. Dementsprechend trifft oder behält jede Vertragspartei
-Massnahmen bei, die solches Verhalten unterbinden, und handelt mit Rücksicht darauf.
+1. Die Vertragsparteien kommen darin überein, dass wettbewerbswidrige Geschäftspraktiken die Erfüllung der in diesem Abkommen festgelegten Zielsetzungen zu
+behindern vermögen. Dementsprechend trifft oder behält jede Vertragspartei Massnahmen bei, die solches Verhalten unterbinden, und handelt mit Rücksicht darauf.
 2. Die Vertragsparteien wenden ihre entsprechenden Wettbewerbsregeln so an, dass
 die aus diesem Abkommen erwachsenden Vorteile nicht durch wettbewerbswidrige
 Geschäftspraktiken unterhöhlt oder aufgehoben werden. Die Vertragsparteien
@@ -1257,23 +1296,29 @@ Auswirkung der Vollzugsmassnahmen in ihrem Hoheitsgebiet zu ermöglichen.
 3. Wenn eine Vertragspartei glaubt, dass sich ein wettbewerbswidriges Verhalten
 im Hoheitsgebiet einer anderen Vertragspartei in erheblichem Ausmass nachteilig
 auf ihr eigenes Hoheitsgebiet auswirkt, kann sie die andere Vertragspartei um geeignete Massnahmen ersuchen. Das Gesuch beschreibt so ausführlich wie möglich die
-Art des wettbewerbswidrigen Verhaltens und dessen Auswirkungen auf dem Hoheitsgebiet der gesuchstellenden Vertragspartei. Es umfasst ein Angebot für weiteren Informationsaustausch und für eine Zusammenarbeit im Rahmen der Möglichkeiten der anderen Vertragspartei.
-4. Die Vertragspartei, die das Gesuch erhält, überlegt sich, ob sie neue Massnahmen
-einführen oder bestehende ausdehnen will. Sie berücksichtigt dabei das von der anderen Vertragspartei aufgezeigte wettbewerbswidrige Verhalten und unterrichtet die
-Gesuchstellerin über das Ergebnis der Massnahmen und über mögliche wichtige
-zwischenzeitliche Entwicklungen.
+32
+
 28
+
+SR 0.979.1
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
-Art. 53
-
 0.632.315.631.1
+
+Art des wettbewerbswidrigen Verhaltens und dessen Auswirkungen auf dem Hoheitsgebiet der gesuchstellenden Vertragspartei. Es umfasst ein Angebot für weiteren Informationsaustausch und für eine Zusammenarbeit im Rahmen der Möglichkeiten der anderen Vertragspartei.
+4. Die Vertragspartei, die das Gesuch erhält, überlegt sich, ob sie neue Massnahmen
+einführen oder bestehende ausdehnen will. Sie berücksichtigt dabei das von der
+anderen Vertragspartei aufgezeigte wettbewerbswidrige Verhalten und unterrichtet
+die Gesuchstellerin über das Ergebnis der Massnahmen und über mögliche wichtige
+zwischenzeitliche Entwicklungen.
+Art. 53
 
 Vertraulichkeit
 
 Dieses Kapitel verpflichtet keine Vertragspartei dazu, Informationen preiszugeben,
-soweit dies gegen ihr Recht verstösst, einschliesslich der Vorschriften über die Offenlegung von Auskünften, vertraulichen Angaben oder Geschäftsgeheimnissen.
+soweit dies gegen ihr Recht verstösst, einschliesslich der Vorschriften über die
+Offenlegung von Auskünften, vertraulichen Angaben oder Geschäftsgeheimnissen.
 Art. 54
 
 Unterausschuss für Wettbewerbsfragen
@@ -1283,8 +1328,13 @@ Art. 55
 
 Konsultationen
 
-Jede Vertragspartei kann Konsultationen über Angelegenheiten dieses Kapitels verlangen. Das Konsultationsgesuch legt die Gesuchsgründe dar und zeigt auf, ob verfahrensmässige Fristen oder andere Behinderungen nach einer beschleunigten Abwicklung der Konsultation rufen. Auf Gesuch einer Vertragspartei werden die Konsultationen rasch abgehalten, damit eine Lösung im Einklang mit den in diesem Kapitel festgelegten Zielen gefunden werden kann. Jede Vertragspartei kann die Fortsetzung der Konsultationen im Gemischten Ausschuss verlangen, um entsprechende
-Empfehlungen zu erhalten.
+Jede Vertragspartei kann Konsultationen über Angelegenheiten dieses Kapitels
+verlangen. Das Konsultationsgesuch legt die Gesuchsgründe dar und zeigt auf, ob
+verfahrensmässige Fristen oder andere Behinderungen nach einer beschleunigten
+Abwicklung der Konsultation rufen. Auf Gesuch einer Vertragspartei werden die
+Konsultationen rasch abgehalten, damit eine Lösung im Einklang mit den in diesem
+Kapitel festgelegten Zielen gefunden werden kann. Jede Vertragspartei kann die
+Fortsetzung der Konsultationen im Gemischten Ausschuss verlangen, um entsprechende Empfehlungen zu erhalten.
 
 V
 
@@ -1301,29 +1351,25 @@ Praktiken im Zusammenhang mit öffentlichen Beschaffungen:
 (c) sofern der geschätzte Auftragswert einen in Anhang XVI aufgeführten
 Schwellenwert erreicht oder über diesem liegt.
 2. Absatz 1 unterliegt den in Anhang XVII aufgeführten Bestimmungen.
-3. Vorbehaltlich Absatz 4 ist ein von einer Beschaffungsstelle zu vergebender Auftrag, der nicht unter dieses Kapitel fällt, nicht so auszulegen, dass bestimmte Waren
-oder Dienstleistungen, die Bestandteil dieses Auftrags sind, darunter fallen.
-4. Die Vertragsparteien dürfen Beschaffungsaufträge nicht in einer Weise vorbereiten, planen oder gliedern, die darauf abzielt, die Verpflichtungen aus diesem Abschnitt zu umgehen.
-5. Die Beschaffungen umfassen Beschaffungen durch Verfahren wie Kauf, Leasing
-oder Miete mit oder ohne Kaufoption33.
-
-33
-
-Nicht als Beschaffungen gelten bzw. gilt:
 
 29
 
 0.632.315.631.1
 
-Art. 57
-
 Zollbehandlung EFTA
+
+3. Vorbehaltlich Absatz 4 ist ein von einer Beschaffungsstelle zu vergebender Auftrag, der nicht unter dieses Kapitel fällt, nicht so auszulegen, dass bestimmte Waren
+oder Dienstleistungen, die Bestandteil dieses Auftrags sind, darunter fallen.
+4. Die Vertragsparteien dürfen Beschaffungsaufträge nicht in einer Weise vorbereiten, planen oder gliedern, die darauf abzielt, die Verpflichtungen aus diesem Abschnitt zu umgehen.
+5. Die Beschaffungen umfassen Beschaffungen durch Verfahren wie Kauf, Leasing
+oder Miete mit oder ohne Kaufoption33.
+Art. 57
 
 Inländerbehandlung und Nichtdiskriminierung
 
 1. In Bezug auf alle Gesetze, Vorschriften, Verfahren und Praktiken betreffend die
-unter dieses Kapitel fallenden öffentlichen Beschaffungen gewährt jede Vertragspartei den Waren und Dienstleistungen sowie den Anbietern der anderen Vertragspartei unverzüglich und bedingungslos keine ungünstigere Behandlung als die den
-inländischen Waren, Dienstleistungen und Anbietern gewährte Behandlung.
+unter dieses Kapitel fallenden öffentlichen Beschaffungen gewährt jede Vertragspartei den Waren und Dienstleistungen sowie den Anbietern der anderen Vertragspartei
+unverzüglich und bedingungslos keine ungünstigere Behandlung als die den inländischen Waren, Dienstleistungen und Anbietern gewährte Behandlung.
 2. In Bezug auf alle Gesetze, Vorschriften, Verfahren und Praktiken betreffend die
 unter dieses Kapitel fallenden öffentliche Beschaffungen stellt jede Vertragspartei
 sicher:
@@ -1334,22 +1380,15 @@ und
 (b) dass ihre Beschaffungsstellen lokale Anbieter nicht auf Grund des Ursprungslandes der gelieferten Ware oder der erbrachten Dienstleistung diskriminieren, vorausgesetzt, dass das Ursprungsland die andere Vertragspartei ist.
 3. Die Bestimmungen der Absätze 1 und 2 gelten nicht für Zölle und alle sonstigen
 Abgaben, die anlässlich oder im Zusammenhang mit der Einfuhr erhoben werden,
-für die Erhebungsverfahren für solche Zölle und Abgaben, für andere Einfuhrbestimmungen und -formalitäten und Massnahmen mit Auswirkungen auf den Handel mit Dienstleistungen, ausgenommen Gesetze, Vorschriften, Verfahren und Praktiken betreffend die unter dieses Kapitel fallenden öffentlichen Beschaffungen.
-Art. 58
+für die Erhebungsverfahren für solche Zölle und Abgaben, für andere Einfuhrbestimmungen und -formalitäten und Massnahmen mit Auswirkungen auf den
+Handel mit Dienstleistungen, ausgenommen Gesetze, Vorschriften, Verfahren und
+Praktiken betreffend die unter dieses Kapitel fallenden öffentlichen Beschaffungen.
 
-Ursprungsregeln
+33
 
-Im Rahmen der unter dieses Kapitel fallenden öffentlichen Beschaffungen wendet
-keine Vertragspartei andere oder unvereinbare Ursprungsregeln für die von der anderen Vertragspartei eingeführten Waren an als jene Ursprungsregeln, die diese Vertragspartei auch im gewöhnlichen Handelsverkehr anwendet.
-Art. 59
+30
 
-Verweigerung von Vorteilen
-
-Eine Vertragspartei kann einem Dienstleistungserbringer der anderen Vertragspartei,
-vorbehaltlich der vorherigen Notifizierung und Konsultation, die in diesem Titel
-vorgesehenen Vorteile verwehren, sofern sie nachweist, dass die Dienstleistung von
-einem Unternehmen erbracht wird, das Personen aus einer Nichtvertragspartei ge-
-
+Nicht als Beschaffungen gelten bzw. gilt:
 (a) nichtvertragliche Vereinbarungen oder jede Form staatlicher Unterstützung
 einschliesslich Kooperationsvereinbarungen, Zuschüsse, Darlehen, Kapitalbeihilfen,
 Bürgschaften, steuerliche Anreize sowie die staatliche Bereitstellung von Gütern
@@ -1358,13 +1397,27 @@ und Dienstleistungen für Personen oder Staats- und Provinzregierungen; und
 Liquidations- und Verwaltungsdienstleistungen für regulierte Finanzinstitutionen
 und von Verkaufs- und Vertriebsdienstleistungen für öffentliche Schuldtitel.
 
-30
-
 Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+Art. 58
 
 0.632.315.631.1
 
-hört oder von ihnen kontrolliert wird und keine wesentliche Geschäftstätigkeit im
+Ursprungsregeln
+
+Im Rahmen der unter dieses Kapitel fallenden öffentlichen Beschaffungen wendet
+keine Vertragspartei andere oder unvereinbare Ursprungsregeln für die von der
+anderen Vertragspartei eingeführten Waren an als jene Ursprungsregeln, die diese
+Vertragspartei auch im gewöhnlichen Handelsverkehr anwendet.
+Art. 59
+
+Verweigerung von Vorteilen
+
+Eine Vertragspartei kann einem Dienstleistungserbringer der anderen Vertragspartei,
+vorbehaltlich der vorherigen Notifizierung und Konsultation, die in diesem Titel
+vorgesehenen Vorteile verwehren, sofern sie nachweist, dass die Dienstleistung von
+einem Unternehmen erbracht wird, das Personen aus einer Nichtvertragspartei
+gehört oder von ihnen kontrolliert wird und keine wesentliche Geschäftstätigkeit im
 Hoheitsgebiet einer der Vertragsparteien ausübt.
 Art. 60
 
@@ -1372,7 +1425,8 @@ Verbot von Kompensationsgeschäften
 
 Jede Vertragspartei stellt sicher, dass ihre Beschaffungsstellen bei der Qualifikation
 und Auswahl der Anbieter, Waren und Dienstleistungen, bei der Bewertung von
-Angeboten oder der Vergabe von Aufträgen keine Kompensationsgeschäfte in Betracht ziehen, anstreben oder vorschreiben. Im Sinne dieses Artikels bedeutet der
+Angeboten oder der Vergabe von Aufträgen keine Kompensationsgeschäfte in
+Betracht ziehen, anstreben oder vorschreiben. Im Sinne dieses Artikels bedeutet der
 Begriff Kompensationsgeschäfte die von einer Beschaffungsstelle vor dem Beschaffungsverfahren oder in dessen Verlauf vorgeschriebenen oder angestrebten Bedingungen, welche durch Vorschriften bezüglich Inlandsgehalt, Lizenzierung von
 Technologie, Investitionserfordernissen, Kompensationshandel oder ähnlichen Auflagen die inländische Entwicklung fördern oder die Zahlungsbilanz der betreffenden
 Vertragspartei verbessern.
@@ -1390,11 +1444,6 @@ gleichwertige Behandlung gewährleisten.
 3. Ändert die betreffende Vertragspartei die in Anhang XVIII aufgeführten Regeln
 und Verfahren, so notifiziert sie die Änderungen bis spätestens 30 Tage vor deren
 Inkrafttreten der anderen Vertragspartei und erbringt den Nachweis, dass die geänderten Regeln und Verfahren weiterhin eine gleichwertige Behandlung gewährleisten.
-4. Ist eine Vertragspartei der Auffassung, dass die Änderung den Zugang zum Beschaffungsmarkt der anderen Vertragspartei erheblich beeinträchtigt, so kann sie
-Konsultationen beantragen. Wird keine zufrieden stellende Lösung gefunden, so
-kann die Vertragspartei das Streitbeilegungsverfahren nach Kapitel VIII in Anspruch nehmen, um einen gleichwertigen Zugang zum Beschaffungsmarkt der anderen Vertragspartei aufrechtzuerhalten.
-5. Eine Beschaffungsstelle einer Vertragspartei darf die Qualifikation eines Anbieters oder die Vergabe eines Auftrags nicht davon abhängig machen, dass dieser Anbieter zuvor einen oder mehrere Aufträge von einer Beschaffungsstelle dieser Ver-
-
 34
 
 SR 0.632.231.422
@@ -1405,25 +1454,46 @@ SR 0.632.231.422
 
 Zollbehandlung EFTA
 
-tragspartei erhalten hat oder Arbeitserfahrung im Hoheitsgebiet dieser Vertragspartei
-aufweist.
+4. Ist eine Vertragspartei der Auffassung, dass die Änderung den Zugang zum
+Beschaffungsmarkt der anderen Vertragspartei erheblich beeinträchtigt, so kann sie
+Konsultationen beantragen. Wird keine zufrieden stellende Lösung gefunden, so
+kann die Vertragspartei das Streitbeilegungsverfahren nach Kapitel VIII in Anspruch
+nehmen, um einen gleichwertigen Zugang zum Beschaffungsmarkt der anderen
+Vertragspartei aufrechtzuerhalten.
+5. Eine Beschaffungsstelle einer Vertragspartei darf die Qualifikation eines Anbieters oder die Vergabe eines Auftrags nicht davon abhängig machen, dass dieser
+Anbieter zuvor einen oder mehrere Aufträge von einer Beschaffungsstelle dieser
+Vertragspartei erhalten hat oder Arbeitserfahrung im Hoheitsgebiet dieser Vertragspartei aufweist.
 Art. 62
 
 Beschwerdeverfahren
 
-1. Führt ein Anbieter Beschwerde darüber, dass im Rahmen einer Beschaffung gegen dieses Kapitel verstossen worden ist, so fordern die Vertragsparteien den Anbieter auf, in Konsultation mit der Beschaffungsstelle nach einer Lösung zu suchen.
-In einem solchen Fall nimmt die Beschaffungsstelle rechtzeitig eine unparteiliche
-Überprüfung der Beschwerde vor, und zwar in einer Weise, welche der Anwendung
-von Korrekturmassnahmen im Rahmen des Beschwerdeverfahrens nicht entgegensteht.
-2. Jede Vertragspartei richtet nichtdiskriminierende, rasche, transparente und wirksame Verfahren ein, damit die Anbieter gegen angebliche Verletzungen dieses Kapitels im Rahmen von Beschaffungen, an denen sie ein Interesse haben oder hatten,
-Beschwerde erheben können.
+1. Führt ein Anbieter Beschwerde darüber, dass im Rahmen einer Beschaffung
+gegen dieses Kapitel verstossen worden ist, so fordern die Vertragsparteien den
+Anbieter auf, in Konsultation mit der Beschaffungsstelle nach einer Lösung zu
+suchen. In einem solchen Fall nimmt die Beschaffungsstelle rechtzeitig eine unparteiliche Überprüfung der Beschwerde vor, und zwar in einer Weise, welche der
+Anwendung von Korrekturmassnahmen im Rahmen des Beschwerdeverfahrens
+nicht entgegensteht.
+2. Jede Vertragspartei richtet nichtdiskriminierende, rasche, transparente und wirksame Verfahren ein, damit die Anbieter gegen angebliche Verletzungen dieses
+Kapitels im Rahmen von Beschaffungen, an denen sie ein Interesse haben oder
+hatten, Beschwerde erheben können.
 3. Jede Vertragspartei legt ihr Beschwerdeverfahren schriftlich fest und macht es
 allgemein zugänglich.
-4. Jede Vertragspartei stellt sicher, dass Unterlagen über alle Aspekte der unter dieses Kapitel fallenden Beschaffungen während drei Jahren aufbewahrt werden.
+4. Jede Vertragspartei stellt sicher, dass Unterlagen über alle Aspekte der unter
+dieses Kapitel fallenden Beschaffungen während drei Jahren aufbewahrt werden.
 5. Von dem interessierten Anbieter kann verlangt werden, innerhalb einer bestimmten Frist ab dem Zeitpunkt, in dem die Grundlage der Beschwerde bekannt ist oder
-vernünftigerweise bekannt sein sollte, frühestens aber nach zehn Tagen, ein Beschwerdeverfahren einzuleiten und die Beschaffungsstelle davon in Kenntnis zu setzen.
-6. Eine Vertragspartei kann gesetzliche Regelungen festlegen, welche die Einleitung eines Beschwerdeverfahrens erst dann vorsehen, wenn die Ausschreibung öffentlich bekannt gemacht wurde oder, ohne Veröffentlichung, wenn die Ausschreibungsunterlagen zugänglich gemacht wurden. In diesem Fall beginnt die Frist von
-zehn Tagen gemäss Absatz 5 erst ab dem Zeitpunkt der öffentlichen Bekanntmachung oder des Zugangs zu den Unterlagen. Die Rechte des Anbieters auf eine gerichtliche Überprüfung bleiben von dieser Bestimmung unberührt.
+vernünftigerweise bekannt sein sollte, frühestens aber nach zehn Tagen, ein Beschwerdeverfahren einzuleiten und die Beschaffungsstelle davon in Kenntnis zu
+setzen.
+6. Eine Vertragspartei kann gesetzliche Regelungen festlegen, welche die Einleitung eines Beschwerdeverfahrens erst dann vorsehen, wenn die Ausschreibung
+öffentlich bekannt gemacht wurde oder, ohne Veröffentlichung, wenn die Ausschreibungsunterlagen zugänglich gemacht wurden. In diesem Fall beginnt die Frist von
+zehn Tagen gemäss Absatz 5 erst ab dem Zeitpunkt der öffentlichen Bekanntmachung oder des Zugangs zu den Unterlagen. Die Rechte des Anbieters auf eine
+gerichtliche Überprüfung bleiben von dieser Bestimmung unberührt.
+
+32
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
 7. Für Beschwerden ist eine unparteiliche und unabhängige Prüfinstanz zuständig,
 die kein Interesse am Ergebnis der Beschaffung hat und deren Mitglieder für die
 Dauer ihres Mandats keinem externen Einfluss unterliegen. Eine Prüfinstanz, die
@@ -1434,13 +1504,6 @@ oder ein Beschluss gefasst wird;
 (b) die Teilnehmer vertreten und begleitet werden können;
 (c) die Teilnehmer Zugang zu allen Verfahren erhalten;
 (d) die Verfahren öffentlich stattfinden;
-
-32
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 (e) Stellungnahmen oder Beschlüsse schriftlich und mit einer Begründung abgegeben werden;
 (f) Zeugen vernommen werden können; und
 (g) der Prüfinstanz Unterlagen offen gelegt werden.
@@ -1464,14 +1527,6 @@ mehrere Kontaktstellen, um:
 (a) die Kommunikation zwischen den Vertragsparteien zu erleichtern;
 (b) alle angemessenen Anfragen der anderen Vertragspartei betreffend die unter
 dieses Kapitel fallenden Angelegenheiten zu beantworten; und
-(c) auf Ersuchen einer Vertragspartei dem Anbieter und der anderen Vertragspartei innerhalb einer angemessenen Frist eine begründete Antwort zu erteilen, ob eine bestimmte Beschaffungsstelle unter dieses Kapitel fällt.
-3. Eine Vertragspartei kann zusätzliche Informationen über die Zuschlagserteilung
-einholen, soweit dies zur Feststellung einer ordnungsgemässen und, insbesondere
-gegenüber erfolglosen Anbietern, unparteilich erfolgten Beschaffung notwendig ist.
-Zu diesem Zweck erteilt die betroffene Vertragspartei Auskunft über die besonderen
-Merkmale und die relativen Vorteile des ausgewählten Angebots sowie über den
-Zuschlagspreis. Würde die Weitergabe dieser Information den Wettbewerb bei zukünftigen Ausschreibungen beeinträchtigen, so darf die Information nur nach Konsultation und mit Zustimmung der Vertragspartei, welche die Information erteilt hat,
-weitergegeben werden.
 
 33
 
@@ -1479,6 +1534,16 @@ weitergegeben werden.
 
 Zollbehandlung EFTA
 
+(c) auf Ersuchen einer Vertragspartei dem Anbieter und der anderen Vertragspartei innerhalb einer angemessenen Frist eine begründete Antwort zu erteilen, ob eine bestimmte Beschaffungsstelle unter dieses Kapitel fällt.
+3. Eine Vertragspartei kann zusätzliche Informationen über die Zuschlagserteilung
+einholen, soweit dies zur Feststellung einer ordnungsgemässen und, insbesondere
+gegenüber erfolglosen Anbietern, unparteilich erfolgten Beschaffung notwendig ist.
+Zu diesem Zweck erteilt die betroffene Vertragspartei Auskunft über die besonderen
+Merkmale und die relativen Vorteile des ausgewählten Angebots sowie über den
+Zuschlagspreis. Würde die Weitergabe dieser Information den Wettbewerb bei
+zukünftigen Ausschreibungen beeinträchtigen, so darf die Information nur nach
+Konsultation und mit Zustimmung der Vertragspartei, welche die Information erteilt
+hat, weitergegeben werden.
 4. Auf Ersuchen liefert jede Vertragspartei der anderen Vertragspartei die ihr und
 ihren Beschaffungsstellen vorliegenden Angaben über die Beschaffungspraxis der
 unter dieses Abkommen fallenden Beschaffungsstellen und über einzelne erteilte
@@ -1487,18 +1552,36 @@ Zuschläge.
 Wettbewerb zwischen Anbietern beeinträchtigen könnte, nicht ohne ausdrückliche
 Ermächtigung der Person, die ihr diese Informationen zur Verfügung gestellt hat,
 weitergeben.
-6. Dieses Kapitel verpflichtet keine Vertragspartei zur Weitergabe vertraulicher Informationen, wenn dies die Durchsetzung von Rechtsvorschriften erschweren oder
+6. Dieses Kapitel verpflichtet keine Vertragspartei zur Weitergabe vertraulicher
+Informationen, wenn dies die Durchsetzung von Rechtsvorschriften erschweren oder
 sonst öffentlichen Interessen widersprechen könnte.
-7. Jede Vertragspartei erstellt jährlich Statistiken über die unter dieses Kapitel fallenden Beschaffungen und tauscht sie untereinander aus35. Diese Berichte entsprechen den Anforderungen gemäss Anhang XX.
+7. Jede Vertragspartei erstellt jährlich Statistiken über die unter dieses Kapitel
+fallenden Beschaffungen und tauscht sie untereinander aus35. Diese Berichte entsprechen den Anforderungen gemäss Anhang XX.
 Art. 64
 
 Technische Zusammenarbeit
 
-1. Im Hinblick auf die Schaffung eines bestmöglichen Zugangs zu öffentlichen Beschaffungen für die Anbieter beider Vertragsparteien arbeiten diese gemeinsam auf
-ein besseres Verständnis ihrer jeweiligen öffentlichen Beschaffungssysteme hin.
-2. Jede Vertragspartei trifft angemessene Massnahmen, um der anderen Vertragspartei und den Anbietern der anderen Vertragspartei auf Kostendeckungsbasis Informationen über Ausbildungs- und Orientierungsprogramme über ihr öffentliches
+1. Im Hinblick auf die Schaffung eines bestmöglichen Zugangs zu öffentlichen
+Beschaffungen für die Anbieter beider Vertragsparteien arbeiten diese gemeinsam
+auf ein besseres Verständnis ihrer jeweiligen öffentlichen Beschaffungssysteme hin.
+2. Jede Vertragspartei trifft angemessene Massnahmen, um der anderen Vertragspartei und den Anbietern der anderen Vertragspartei auf Kostendeckungsbasis
+Informationen über Ausbildungs- und Orientierungsprogramme über ihr öffentliches
 Beschaffungssystem bereitzustellen.
+
+35
+
+34
+
+Der erste Informationsaustausch im Sinne von Art. 63 Abs. 7 (Bereitstellung von
+Informationen) erfolgt zwei Jahre nach Inkrafttreten dieses Abkommens. In der
+Zwischenzeit teilen die Vertragsparteien einander auf gegenseitiger Basis alle
+verfügbaren und vergleichbaren wichtigen Daten mit.
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 Art. 65
+
+0.632.315.631.1
 
 Ausnahmen
 
@@ -1511,17 +1594,6 @@ verschleierten Beschränkung des Handels zwischen den Vertragsparteien führen,
 steht dieses Kapitel der Einführung oder Aufrechterhaltung von Massnahmen durch
 eine Vertragspartei nicht entgegen, die
 (a) zum Schutz der öffentlichen Sittlichkeit, Ordnung oder Sicherheit erforderlich sind;
-35
-
-34
-
-Der erste Informationsaustausch im Sinne von Art. 63 Abs. 7 (Bereitstellung von Informationen) erfolgt zwei Jahre nach Inkrafttreten dieses Abkommens. In der
-Zwischenzeit teilen die Vertragsparteien einander auf gegenseitiger Basis alle verfügbaren und vergleichbaren wichtigen Daten mit.
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 (b) die zum Schutz des Lebens und der Gesundheit von Menschen, Tieren oder
 Pflanzen notwendig sind;
 (c) die zum Schutz des geistigen Eigentums erforderlich sind; oder
@@ -1532,30 +1604,14 @@ Privatisierung von Beschaffungsstellen
 
 1. Will eine Vertragspartei eine Beschaffungsstelle aus Abschnitt 2 von Anhang
 XII.A oder XII.B streichen mit der Begründung, dass die staatliche Kontrolle über
-diese Beschaffungsstelle tatsächlich aufgegeben wurde, so notifiziert sie dies der anderen Vertragspartei.36
+diese Beschaffungsstelle tatsächlich aufgegeben wurde, so notifiziert sie dies der
+anderen Vertragspartei.36
 2. Erhebt eine Vertragspartei Einspruch gegen die Streichung mit der Begründung,
 die Beschaffungsstelle unterliege weiterhin der staatlicher Kontrolle, so nehmen die
 Vertragsparteien Konsultationen auf, um ihre Angebote wieder ins Gleichgewicht zu
-bringen. Findet sich keine zufrieden stellende Lösung, steht der einsprechenden
-Vertragspartei das Streitbeilegungsverfahren in Kapitel VIII offen.
-Art. 67
+bringen. Findet sich keine zufrieden stellende Lösung, steht der einsprechenden Vertragspartei das Streitbeilegungsverfahren in Kapitel VIII offen.
 
-Weitere Verhandlungen
-
-Bietet nach Inkrafttreten dieses Abkommens ein EFTA-Staat oder Mexiko einer
-GPA- bzw. einer NAFTA-Vertragspartei zusätzliche Vorteile für den Zugang zu ihren Beschaffungsmärkten an, die über die in diesem Kapitel getroffenen Vereinbarungen hinausgehen, so stimmen sie der Aufnahme von Verhandlungen mit der
-anderen Vertragspartei zu mit dem Ziel, diese Vorteile auf Gegenseitigkeitsbasis auf
-die andere Vertragspartei auszudehnen.
-Art. 68
-
-Schlussbestimmungen
-
-1. Der Gemischte Ausschuss kann geeignete Massnahmen zur Verbesserung der
-Bedingungen für einen wirksamen Zugang zu den unter dieses Abkommen fallenden
-Beschaffungen einer Vertragspartei annehmen oder gegebenenfalls den Geltungsbereich für eine Vertragspartei so anpassen, dass gleichberechtigte Bedingungen für
-einen wirksamen Zugang aufrechterhalten werden.
-2. Bei Inkrafttreten dieses Abkommens stellen die EFTA-Staaten Mexiko eine Liste
-von 40 Behörden und öffentlichen Unternehmen zur Verfügung, welche unter An36
+36
 
 Haben beide Vertragsparteien Regeln erlassen, nach denen eine unter das Abkommen
 fallende Beschaffungsstelle von den Beschaffungsverfahren abweichen kann, wenn der
@@ -1569,10 +1625,27 @@ Die geänderte Bestimmung des GPA oder des NAFTA gilt erst dann unter den Vertra
 35
 
 0.632.315.631.1
+Art. 67
 
 Zollbehandlung EFTA
 
-hang XII.B.2 fallen. Diese sind für den Anwendungsbereich dieses Kapitels hinsichtlich geographischer Lage und sektorieller Verteilung repräsentativ.
+Weitere Verhandlungen
+
+Bietet nach Inkrafttreten dieses Abkommens ein EFTA-Staat oder Mexiko einer
+GPA- bzw. einer NAFTA-Vertragspartei zusätzliche Vorteile für den Zugang zu
+ihren Beschaffungsmärkten an, die über die in diesem Kapitel getroffenen Vereinbarungen hinausgehen, so stimmen sie der Aufnahme von Verhandlungen mit der
+anderen Vertragspartei zu mit dem Ziel, diese Vorteile auf Gegenseitigkeitsbasis auf
+die andere Vertragspartei auszudehnen.
+Art. 68
+
+Schlussbestimmungen
+
+1. Der Gemischte Ausschuss kann geeignete Massnahmen zur Verbesserung der
+Bedingungen für einen wirksamen Zugang zu den unter dieses Abkommen fallenden
+Beschaffungen einer Vertragspartei annehmen oder gegebenenfalls den Geltungsbereich für eine Vertragspartei so anpassen, dass gleichberechtigte Bedingungen für
+einen wirksamen Zugang aufrechterhalten werden.
+2. Bei Inkrafttreten dieses Abkommens stellen die EFTA-Staaten Mexiko eine Liste
+von 40 Behörden und öffentlichen Unternehmen zur Verfügung, welche unter Anhang XII.B.2 fallen. Diese sind für den Anwendungsbereich dieses Kapitels hinsichtlich geographischer Lage und sektorieller Verteilung repräsentativ.
 
 VI
 
@@ -1586,13 +1659,24 @@ Schutz des Geistigen Eigentums
 und nicht diskriminierenden Schutz der Rechte an geistigem Eigentum. Sie treffen in
 Übereinstimmung mit den Vorschriften dieses Artikels und des Anhangs XXI Massnahmen zum Schutz dieser Rechte vor Verletzung, Fälschung und Nachahmung.
 2. Die Vertragsparteien gewähren den Staatsangehörigen der anderen Vertragsparteien eine Behandlung, welche nicht ungünstiger ist als die ihren eigenen Staatsangehörigen gewährte Behandlung. Ausnahmen zu dieser Verpflichtung müssen in
-Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum37
+Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des
+Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum37
 (nachstehend TRIPS-Abkommen genannt).
 3. Die Vertragsparteien gewähren den Staatsangehörigen der anderen Vertragsparteien eine Behandlung, welche nicht ungünstiger ist als die den Angehörigen eines
 jeden anderen Staates gewährte Behandlung. Ausnahmen zu dieser Verpflichtung
 müssen in Übereinstimmung stehen mit den materiellen Bestimmungen des TRIPSAbkommens, insbesondere dessen Artikel 4 und 5.
 4. Auf Antrag einer jeden Vertragspartei führt der Gemischte Ausschuss Konsultationen über Fragen des Schutzes der Rechte an geistigem Eigentum durch, dies mit
 dem Ziel, gegenseitig befriedigende Lösungen für Schwierigkeiten zu finden, welche in diesem Zusammenhang auftreten können. Für die Zwecke dieses Absatzes
+37
+
+36
+
+SR 0.632.20 Anhang 1C
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
 umfasst der Begriff «Schutz» Fragen, welche die Verfügbarkeit, den Erwerb, den
 Umfang, die Erhaltung und die Durchsetzung von Rechten an geistigem Eigentum
 betreffen, wie auch solche Fragen, welche den Gebrauch von Rechten an geistigem
@@ -1610,17 +1694,6 @@ Gemischter Ausschuss
 Dieser setzt sich aus Vertretern beider Vertragsparteien zusammen.
 2. Der Gemischte Ausschuss:
 (a) beaufsichtigt die Durchführung dieses Abkommens;
-
-37
-
-36
-
-SR 0.632.20 Anhang 1C
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 (b) beobachtet jede Möglichkeit zur weiteren Beseitigung von Handelsschranken und anderen restriktiven Anordnungen für den Handel zwischen den
 EFTA-Staaten und Mexiko;
 (c) verfolgt die weitere Entwicklung dieses Abkommens;
@@ -1631,15 +1704,22 @@ Auslegung und der Anwendung dieses Abkommens, und
 (f) berücksichtigt jeden weiteren Gegenstand, der die Durchführung dieses Abkommens beeinträchtigen könnte.
 3. Der Gemischte Ausschuss entscheidet über die Einsetzung von Unterausschüssen
 und Arbeitsgruppen, falls er diese zur Unterstützung bei der Erfüllung seiner Aufgaben als notwendig erachtet. Die Unterausschüsse und Arbeitsgruppen arbeiten
-nach Auftrag des Gemischten Ausschusses, mit Ausnahme der in diesem Abkommen
-ausdrücklich genannten Fälle.
+nach Auftrag des Gemischten Ausschusses, mit Ausnahme der in diesem Abkommen ausdrücklich genannten Fälle.
 4. Der Gemischte Ausschuss kann gemäss Abkommen in den vorgesehenen Fällen
 Beschlüsse fassen. In den übrigen Fällen kann er Empfehlungen aussprechen.
 5. Der Gemischte Ausschuss fasst die Beschlüsse in gegenseitigem Einvernehmen.
 6. Der Gemischte Ausschuss tritt üblicherweise einmal pro Jahr zu einer ordentlichen Sitzung zusammen. Jeweils ein EFTA-Staat und Mexiko übernehmen gemeinsam den Vorsitz der ordentlichen Sitzungen. Der Gemischte Ausschuss gibt
 sich eine Geschäftsordnung.
 7. Jede Vertragspartei kann mittels schriftlicher Benachrichtigung an die anderen
-Vertragsparteien eine ausserordentliche Sitzung des Gemischten Ausschusses beantragen. Unter Vorbehalt einer anderen Abmachung findet die ausserordentliche Sitzung innert 30 Tagen nach Eingang des Antrags statt.
+Vertragsparteien eine ausserordentliche Sitzung des Gemischten Ausschusses beantragen. Unter Vorbehalt einer anderen Abmachung findet die ausserordentliche
+Sitzung innert 30 Tagen nach Eingang des Antrags statt.
+
+37
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 8. Der Gemischte Ausschuss kann auf Beschluss die Anhänge und die Appendizes
 dieses Abkommens abändern. Im Rahmen der Bestimmungen von Absatz 9 kann er
 den Zeitpunkt des Inkrafttretens solcher Beschlüsse festlegen.
@@ -1651,10 +1731,6 @@ Verfahren erfüllt worden sind. Der Gemischte Ausschuss kann entscheiden, dass d
 Beschluss für jene Vertragsparteien in Kraft tritt, die ihre innerstaatlichen Verpflichtungen erfüllt haben, vorausgesetzt, dass Mexiko zu diesen Vertragsparteien
 gehört. Bis zu dessen Inkrafttreten kann eine Vertragspartei unter Vorbehalt verfassungsrechtlicher Vorschriften einen Beschluss des Gemischten Ausschusses vorübergehend anwenden.
 
-37
-
-0.632.315.631.1
-
 VIII
 
 Streitbeilegung
@@ -1663,11 +1739,10 @@ Art. 71
 
 Geltungsbereich
 
-Zollbehandlung EFTA
-
 1. Unter Vorbehalt anderer Bestimmungen dieses Abkommens gilt dieser Abschnitt
 für alle Fragen, die sich im Zusammenhang mit diesem Abkommen ergeben.
-2. Die Bestimmungen über das Schiedsverfahren finden keine Anwendung auf Artikel 9–13, 16, 26, 48, 50, 51–55 und 69.
+2. Die Bestimmungen über das Schiedsverfahren finden keine Anwendung auf
+Artikel 9–13, 16, 26, 48, 50, 51–55 und 69.
 Art. 72
 
 Konsultationen
@@ -1675,7 +1750,8 @@ Konsultationen
 1. Die Vertragsparteien bemühen sich stets um eine einvernehmliche Auslegung
 und Anwendung dieses Abkommens. Sie unternehmen mittels Zusammenarbeit und
 Konsultationen alle Anstrengungen, um eine für beide Seiten zufrieden stellende
-Lösung aller Fragen zu erreichen, welche die Durchführung dieses Abkommens beeinträchtigen könnten.
+Lösung aller Fragen zu erreichen, welche die Durchführung dieses Abkommens
+beeinträchtigen könnten.
 2. Sowohl Mexiko als auch jeder EFTA-Staat können mit der jeweiligen anderen
 Vertragspartei hinsichtlich aller getroffenen oder vorgesehenen Massnahmen oder
 aller Fragen, welche die Durchführung dieses Abkommens ihrer Auffassung nach
@@ -1684,39 +1760,45 @@ Vertragspartei unterrichtet gleichzeitig alle anderen Vertragsparteien und bring
 zweckdienlichen Angaben vor.
 3. Auf Verlangen einer Vertragspartei finden innerhalb von zehn Tagen nach dem
 Empfang der in Absatz 2 erwähnten Benachrichtigung Konsultationen im Rahmen
-des Gemischten Ausschusses mit dem Ziel statt, eine einvernehmlich Lösung zu finden.
+des Gemischten Ausschusses mit dem Ziel statt, eine einvernehmlich Lösung zu
+finden.
 4. Die Konsultationen beginnen innerhalb von 30 Tagen ab Erhalt des Konsultationsantrags.
+
+38
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 Art. 73
+
+0.632.315.631.1
 
 Einsetzung eines Schiedsgerichts
 
 1. Ist eine Vertragspartei der Auffassung, dass eine von der anderen Vertragspartei
 angewandte Massnahme das Abkommen verletzt, und wurde die Angelegenheit
 nicht innerhalb von 45 Tagen beigelegt, nachdem Konsultationen gemäss Artikel 72
-stattgefunden haben, kann eine oder mehrere Streitparteien mittels schriftlicher Bekanntmachung an die andere Streitpartei das Schiedsgerichtsverfahren einleiten. Eine Kopie dieser Bekanntmachung wird allen Vertragsparteien zugestellt, damit diese
-entscheiden können, ob diese Angelegenheit ihre Interessen erheblich berührt. Beantragt mehr als eine Vertragspartei ein Schiedsgerichtsverfahren mit identischem
+stattgefunden haben, kann eine oder mehrere Streitparteien mittels schriftlicher
+Bekanntmachung an die andere Streitpartei das Schiedsgerichtsverfahren einleiten.
+Eine Kopie dieser Bekanntmachung wird allen Vertragsparteien zugestellt, damit
+diese entscheiden können, ob diese Angelegenheit ihre Interessen erheblich berührt.
+Beantragt mehr als eine Vertragspartei ein Schiedsgerichtsverfahren mit identischem
 Streitgegenstand gegen dieselbe Vertragspartei, so sollte wenn möglich ein einziges
 Schiedsgericht die Sache beurteilen.
 2. Eine in der Streitsache unbeteiligte Vertragspartei ist es durch Zustellung einer
 schriftlichen Mitteilung an die Streitparteien gestattet, dem Schiedsgericht schriftliche Eingaben zu unterbreiten, schriftliche Eingaben der Streitparteien zu erhalten,
 allen Verhandlungen beizuwohnen und mündliche Eingaben zu machen.
-
-38
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
 Art. 74
-
-0.632.315.631.1
 
 Einsetzung der Schiedsrichter
 
 1. Sofern die Streitparteien nichts anderes vereinbaren, besteht das Schiedsgericht
 aus drei Schiedsrichtern.
 2. Eine oder mehrere Streitparteien bezeichnet in der schriftlichen Mitteilung gemäss Artikel 73 dieses Abkommens einen Schiedsrichter, welcher die Staatsangehörigkeit dieser Vertragspartei bzw. Vertragsparteien besitzen kann.
-3. Innerhalb von 15 Tagen nach Erhalt der in Absatz 2 angeführten Mitteilung bezeichnet die andere oder anderen Streitparteien ihrerseits einen Schiedsrichter, der
+3. Innerhalb von 15 Tagen nach Erhalt der in Absatz 2 angeführten Mitteilung
+bezeichnet die andere oder anderen Streitparteien ihrerseits einen Schiedsrichter, der
 die Staatsangehörigkeit dieser Vertragspartei bzw. Vertragsparteien besitzen kann.
-4. Innerhalb von 30 Tagen nach Erhalt der in Absatz 2 angeführten Mitteilung einigen sich die Streitparteien auf die Bezeichnung des dritten Schiedsrichters. Der
+4. Innerhalb von 30 Tagen nach Erhalt der in Absatz 2 angeführten Mitteilung
+einigen sich die Streitparteien auf die Bezeichnung des dritten Schiedsrichters. Der
 dritte Schiedsrichter ist weder Staatsangehöriger einer Vertragspartei, noch hat er
 ständigen Wohnsitz in einem Vertragsstaat. Dieser Schiedsrichter übernimmt den
 Vorsitz des Schiedsgerichts.
@@ -1729,30 +1811,32 @@ Art. 75
 
 Bericht des Schiedsgerichts
 
-1. Das Schiedsgericht sollte den Vertragsparteien in aller Regel spätestens drei Monate nach dem Zeitpunkt seiner Einsetzung einen vorläufigen Bericht mit seinen
+1. Das Schiedsgericht sollte den Vertragsparteien in aller Regel spätestens drei
+Monate nach dem Zeitpunkt seiner Einsetzung einen vorläufigen Bericht mit seinen
 Feststellungen und Schlussfolgerungen vorlegen. Auf keinen Fall darf dies später als
 fünf Monate nach diesem Zeitpunkt geschehen. Jede Vertragspartei kann dem
+
+39
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 Schiedsgericht innerhalb von 15 Tagen nach Vorlage des vorläufigen Berichts
 schriftliche Anmerkungen zu diesem Bericht übermitteln.
 2. Das Schiedsgericht legt den Streitparteien innerhalb von 30 Tagen nach Vorlage
 des vorläufigen Berichts einen Abschlussbericht vor. Die übrigen Vertragsparteien
 erhalten eine Kopie des Abschlussberichts.
-3. In Dringlichkeitsfällen, besonders, wenn verderbliche Waren betroffen sind, bemüht sich das Schiedsgericht, den Vertragsparteien den Abschlussbericht innerhalb
-von drei Monaten nach dessen Einsetzung zu übermitteln. Auf keinen Fall darf dies
-später als vier Monate nach diesem Zeitpunkt geschehen. Das Schiedsgericht kann
-vorab entscheiden, ob Dringlichkeit besteht.
+3. In Dringlichkeitsfällen, besonders, wenn verderbliche Waren betroffen sind,
+bemüht sich das Schiedsgericht, den Vertragsparteien den Abschlussbericht innerhalb von drei Monaten nach dessen Einsetzung zu übermitteln. Auf keinen Fall darf
+dies später als vier Monate nach diesem Zeitpunkt geschehen. Das Schiedsgericht
+kann vorab entscheiden, ob Dringlichkeit besteht.
 4. Alle Beschlüsse des Schiedsgerichts einschliesslich der Annahme des Abschlussberichts oder eines möglichen Vorentscheids werden mit der Mehrheit der Stimmen
 gefällt, wobei jeder Schiedsrichter eine Stimme hat.
 5. Solange der Abschlussbericht nicht vorliegt, kann die beschwerdeführende Vertragspartei ihre Beschwerde jederzeit zurücknehmen. Die Rücknahme lässt ihr Recht
 zur Einreichung einer neuen Beschwerde zu späterem Zeitpunkt in derselben Frage
 unberührt.
-39
-
-0.632.315.631.1
-
 Art. 76
-
-Zollbehandlung EFTA
 
 Vollzug des Berichts des Schiedsgerichtes
 
@@ -1766,18 +1850,9 @@ nach. Ist dies nicht möglich, so bemühen sich die Streitparteien um einvernehm
 Festlegung einer angemessenen Frist. Kommt keine Einigung zustande, so kann jede
 Streitpartei dem ursprünglichen Schiedsgericht beantragen, unter Berücksichtigung
 der jeweiligen Umstände des Falls eine angemessene Frist zu bestimmen. Die Entscheidung des Schiedsgerichts ergeht innerhalb von 15 Tagen ab Antragstellung.
-5. Jede betroffene Vertragspartei notifiziert der anderen Streitpartei bzw. den anderen Streitparteien, welche Massnahmen zum Vollzug des Abschlussberichts innerhalb der nach Absatz 4 festgelegten angemessenen Frist getroffen wurden. Nach dieser Notifikation kann jede Streitpartei das ursprüngliche Schiedsgericht ersuchen,
+5. Jede betroffene Vertragspartei notifiziert der anderen Streitpartei bzw. den anderen Streitparteien, welche Massnahmen zum Vollzug des Abschlussberichts innerhalb der nach Absatz 4 festgelegten angemessenen Frist getroffen wurden. Nach
+dieser Notifikation kann jede Streitpartei das ursprüngliche Schiedsgericht ersuchen,
 über die Vereinbarkeit dieser Massnahmen mit dem Abschlussbericht zu entscheiden. Der Entscheid des Schiedsgerichts ergeht innerhalb von 60 Tagen ab Antragstellung.
-6. Unterlässt es die betroffene Vertragspartei (bzw. die betroffenen Vertragsparteien) die Vollzugsmassnahmen vor Ablauf der nach Absatz 4 festgelegten angemessenen Frist zu notifizieren, oder entscheidet das Schiedsgericht, dass die von den
-betroffenen Vertragsparteien notifizierten Massnahmen dem Abschlussbericht nicht
-gerecht werden, so nimmt diese Vertragspartei (bzw. Vertragsparteien) auf entsprechenden Antrag der beschwerdeführenden Vertragspartei (bzw. Vertragsparteien) Konsultationen mit ihr bzw. ihnen auf, um sich auf eine gegenseitig annehmbare
-Kompensation zu einigen. Kommt innerhalb von 20 Tagen nach diesem Antrag keine Einigung zustande, so darf die beschwerdeführende Vertragspartei (bzw. Vertragsparteien) nur solche im Rahmen dieses Abkommens eingeräumte Vorteile aussetzen, die den dieses Abkommen nachweislich verletzenden Massnahmen entsprechen.
-7. Die beschwerdeführende Vertragspartei (bzw. Vertragsparteien) erwägt dabei zunächst die Aussetzung von Vorteilen in dem oder den Sektoren, die von der nachweislich gegen dieses Abkommen verstossenden Massnahme beeinträchtigt wurden.
-Ist die Aussetzung von Vorteilen in demselben Sektor bzw. in denselben Sektoren
-nach Auffassung der beschwerdeführenden Vertragspartei (bzw. Vertragsparteien)
-nicht durchführbar oder unwirksam, so kann sie Vorteile in anderen Sektoren aussetzen.
-8. Spätestens 60 Tage vor dem Tag, an dem die Aussetzung wirksam werden soll,
-notifiziert die beschwerdeführende Vertragspartei (bzw. Vertragsparteien) der anderen Vertragspartei bzw. den Vertragsparteien, welche Vorteile sie auszusetzen beab-
 
 40
 
@@ -1785,33 +1860,54 @@ Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
 
-sichtigt. Innerhalb von 15 Tagen nach dieser Notifizierung kann jede Streitpartei das
+6. Unterlässt es die betroffene Vertragspartei (bzw. die betroffenen Vertragsparteien) die Vollzugsmassnahmen vor Ablauf der nach Absatz 4 festgelegten angemessenen Frist zu notifizieren, oder entscheidet das Schiedsgericht, dass die von den
+betroffenen Vertragsparteien notifizierten Massnahmen dem Abschlussbericht nicht
+gerecht werden, so nimmt diese Vertragspartei (bzw. Vertragsparteien) auf entsprechenden Antrag der beschwerdeführenden Vertragspartei (bzw. Vertragsparteien) Konsultationen mit ihr bzw. ihnen auf, um sich auf eine gegenseitig annehmbare
+Kompensation zu einigen. Kommt innerhalb von 20 Tagen nach diesem Antrag
+keine Einigung zustande, so darf die beschwerdeführende Vertragspartei (bzw.
+Vertragsparteien) nur solche im Rahmen dieses Abkommens eingeräumte Vorteile
+aussetzen, die den dieses Abkommen nachweislich verletzenden Massnahmen
+entsprechen.
+7. Die beschwerdeführende Vertragspartei (bzw. Vertragsparteien) erwägt dabei
+zunächst die Aussetzung von Vorteilen in dem oder den Sektoren, die von der nachweislich gegen dieses Abkommen verstossenden Massnahme beeinträchtigt wurden.
+Ist die Aussetzung von Vorteilen in demselben Sektor bzw. in denselben Sektoren
+nach Auffassung der beschwerdeführenden Vertragspartei (bzw. Vertragsparteien)
+nicht durchführbar oder unwirksam, so kann sie Vorteile in anderen Sektoren aussetzen.
+8. Spätestens 60 Tage vor dem Tag, an dem die Aussetzung wirksam werden soll,
+notifiziert die beschwerdeführende Vertragspartei (bzw. Vertragsparteien) der anderen Vertragspartei bzw. den Vertragsparteien, welche Vorteile sie auszusetzen beabsichtigt. Innerhalb von 15 Tagen nach dieser Notifizierung kann jede Streitpartei das
 ursprüngliche Schiedsgericht ersuchen, darüber zu befinden, ob die Vorteile, welche
 die beschwerdeführende Vertragspartei (bzw. Vertragsparteien) aussetzen will, den
 Vorteilen entsprechen, die durch gegen dieses Abkommen verstossende Massnahme
 beeinträchtigt wurden, und ob die vorgeschlagene Aussetzung im Einklang mit den
-Absätzen 6 und 7 steht. Der Entscheid des Schiedsgerichts ergeht innerhalb von 45
-Tagen nach dessen Anrufung. Die Vorteile werden nicht ausgesetzt, solange das
+Absätzen 6 und 7 steht. Der Entscheid des Schiedsgerichts ergeht innerhalb von
+45 Tagen nach dessen Anrufung. Die Vorteile werden nicht ausgesetzt, solange das
 Schiedsgericht keinen Entscheid gefällt hat.
 9. Die Aussetzung der Vorteile ist vorübergehend und wird von der beschwerdeführenden Vertragspartei (bzw. Vertragsparteien) nur so lange angewandt, bis die gegen
 dieses Abkommen verstossende Massnahme zurückgenommen oder geändert wurde,
-um sie mit diesem Abkommen in Einklang zu bringen, oder bis die Streitparteien eine Einigung über die Beilegung der Streitigkeit erzielt haben.
+um sie mit diesem Abkommen in Einklang zu bringen, oder bis die Streitparteien
+eine Einigung über die Beilegung der Streitigkeit erzielt haben.
 10. Auf Antrag einer Streitpartei prüft das ursprüngliche Schiedsgericht die nach
 der Aussetzung der Vorteile beschlossenen Vollzugsmassnahmen auf Vereinbarkeit
 mit dem Abschlussbericht. Gestützt auf diesen Entscheid befindet es darüber, ob die
 Aussetzung der Vorteile beendet oder geändert werden soll. Das Schiedsgericht trifft
 den Entscheid innerhalb von 30 Tagen nach der Anrufung.
 11. Die Entscheidungen nach den Absätzen 4, 5, 8 und 10 sind bindend.
+
+41
+
+0.632.315.631.1
 Art. 77
+
+Zollbehandlung EFTA
 
 Wahl des Gerichtsstands
 
-1. Unter Vorbehalt von Absatz 2 kann jede Streitigkeit, welche in den Anwendungsbereich dieses Abkommens und des WTO-Abkommens oder anderer darunter
-fallender Abkommen oder Nachfolgeabkommen fällt, an dem von der beschwerdeführenden Vertragspartei bestimmten Gerichtsstand anhängig gemacht werden.
+1. Unter Vorbehalt von Absatz 2 kann jede Streitigkeit, welche in den Anwendungsbereich dieses Abkommens und des WTO-Abkommens oder anderer darunter fallender Abkommen oder Nachfolgeabkommen fällt, an dem von der beschwerdeführenden Vertragspartei bestimmten Gerichtsstand anhängig gemacht werden.
 2. Bevor ein EFTA-Staat ein Streitbeilegungsverfahren gegen Mexiko, oder Mexiko
 ein solches Verfahren gegen einen EFTA-Staat in der WTO einleitet, das auf Gründen beruht, die denen in diesem Abkommen im Wesentlichen entsprechen, notifiziert die beschwerdeführende Vertragspartei die anderen Vertragsparteien über ihre
 Absichten. Will in der gleichen Angelegenheit eine andere Vertragspartei das Streitbeilegungsverfahren nach diesem Abkommen als beschwerdeführende Vertragspartei anstrengen, so teilt sie dies der notifizierenden Vertragspartei unverzüglich mit.
-Diese Vertragsparteien handeln einen gemeinsamen Gerichtsstand aus. Kommt keine Einigung zustande, wird der Streit nach diesem Abkommen beigelegt.
+Diese Vertragsparteien handeln einen gemeinsamen Gerichtsstand aus. Kommt
+keine Einigung zustande, wird der Streit nach diesem Abkommen beigelegt.
 3. Hat eine Vertragspartei zu einer bestimmten Frage ein Streitbeilegungsverfahren
 nach Artikel 73 dieses Abkommens oder nach dem WTO-Abkommen eingeleitet, so
 schliesst der gewählte Gerichtsstand den anderen Gerichtsstand aus.
@@ -1819,18 +1915,7 @@ schliesst der gewählte Gerichtsstand den anderen Gerichtsstand aus.
 des WTO-Übereinkommens als eingeleitet, wenn eine Vertragspartei einen Antrag
 auf Einsetzung eines Schiedsgerichts nach Artikel 6 der WTO-Vereinbarung über
 Regeln und Verfahren für die Streitbeilegung38 gestellt hat.
-
-38
-
-SR 0.632.20 Anhang 2
-
-41
-
-0.632.315.631.1
-
 Art. 78
-
-Zollbehandlung EFTA
 
 Allgemeine Bestimmungen
 
@@ -1845,15 +1930,29 @@ Art. 79
 
 Transparenz
 
-1. Die Vertragsparteien veröffentlichen ihre Gesetze, Vorschriften, Verfahren, Verwaltungsentscheide und gerichtlichen Entscheide von allgemeiner Tragweite sowie
-die internationalen Abkommen, welche die Durchführung dieses Abkommens beeinträchtigen könnten, oder machen diese anderweitig zugänglich.
+1. Die Vertragsparteien veröffentlichen ihre Gesetze, Vorschriften, Verfahren,
+Verwaltungsentscheide und gerichtlichen Entscheide von allgemeiner Tragweite
+sowie die internationalen Abkommen, welche die Durchführung dieses Abkommens
+beeinträchtigen könnten, oder machen diese anderweitig zugänglich.
 2. Die Vertragsparteien beantworten umgehend alle diesbezüglichen Anfragen und
 stellen auf Ersuchen die in Absatz 1 erwähnten Informationen zur Verfügung.
+
+38
+
+42
+
+SR 0.632.20 Anhang 2
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 Art. 80
+
+0.632.315.631.1
 
 Anhänge
 
-Die Anhänge und Protokolle dieses Abkommens sind umfassender Bestandteil dieses Abkommens.
+Die Anhänge und Protokolle dieses Abkommens sind umfassender Bestandteil
+dieses Abkommens.
 Art. 81
 
 Änderungen
@@ -1875,13 +1974,6 @@ Rücktritt und Beendigung
 
 1. Jede Vertragspartei kann unter Einreichung einer schriftlichen Notifikation an
 den Depositar von diesem Abkommen zurücktreten. Der Rücktritt wird am ersten
-
-42
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 Tag des sechsten Monats nach dem Zeitpunkt wirksam, an welchem der Depositar
 die Notifikation erhalten hat.
 2. Tritt ein EFTA-Staat von diesem Abkommen zurück, treten die übrigen Vertragsparteien zusammen und erörtern die Frage der Weiterführung dieses Abkommens.
@@ -1900,7 +1992,16 @@ hat.
 Tag des dritten Monats nach der Hinterlegung der Ratifikations-, Annahme oder
 Genehmigungsurkunden in Kraft, sofern dieses Abkommen für Mexiko spätestens
 am gleichen Zeitpunkt in Kraft tritt.
-4. Falls ihre verfassungsmässigen Bestimmungen dies erlauben, darf jede Vertragspartei dieses Abkommen während einer Einführungsphase ab dem 1. Juli 2001 provisorisch anwenden. Die provisorische Anwendung des Abkommens wird dem Depositar notifiziert.
+
+43
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
+4. Falls ihre verfassungsmässigen Bestimmungen dies erlauben, darf jede Vertragspartei dieses Abkommen während einer Einführungsphase ab dem 1. Juli 2001
+provisorisch anwenden. Die provisorische Anwendung des Abkommens wird dem
+Depositar notifiziert.
 Art. 85
 
 Depositar
@@ -1912,11 +2013,11 @@ Geschehen in Cancun, Quintana Roo, am 27. November 2000, in zwei Originalausfert
 verbindlich ist. Im Konfliktfall geht der englische Text vor. Eine Originalausfertigung in jeder Sprache wird bei der Regierung Norwegens hinterlegt.
 (Es folgen die Unterschriften)
 
-43
+44
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
-
-Zollbehandlung EFTA
 
 Schlussakte
 
@@ -1932,19 +2033,19 @@ vereinbaren:
 (2) die beigefügten Gemeinsamen Erklärungen anzunehmen und
 (3) das beigefügte Verständigungsprotokoll zu unterzeichnen,
 wobei sämtliche genannten Dokumente dieser Schlussakte beigefügt sind.
-
-Unterzeichnet am 27. November 2000 in Mexiko-Stadt, in zwei Urschriften in englischer und spanischer Sprache, wobei jeder Text gleichermassen verbindlich ist. Eine
-Originalausfertigung in jeder Sprache wird bei der Regierung Norwegens hinterlegt.
+Unterzeichnet am 27. November 2000 in Mexiko-Stadt, in zwei Urschriften in
+englischer und spanischer Sprache, wobei jeder Text gleichermassen verbindlich ist.
+Eine Originalausfertigung in jeder Sprache wird bei der Regierung Norwegens
+hinterlegt.
 (Es folgen die Unterschriften)
 
-44
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+45
 
 0.632.315.631.1
 
-Verständigungsprotokoll
+Zollbehandlung EFTA
 
+Verständigungsprotokoll
 Art. 4
 Absatz 1 Buchstabe a
 Die Vertragsparteien kommen überein, dass sich das Kapitel 98 ausschliesslich auf
@@ -1953,7 +2054,8 @@ Art. 24
 Absatz 2
 Nach Auffassung der Vertragsparteien bedeutet Absatz 2, dass die Vertragsparteien
 – nebst jenen, die beim Inkrafttreten dieses Abkommens bereits gelten – keine neuen
-oder weiteren diskriminierenden Massnahmen einführen sollen. Der Ausdruck «diskriminierende Massnahmen» ist im Sinne von Artikel 23 zu verstehen.
+oder weiteren diskriminierenden Massnahmen einführen sollen. Der Ausdruck
+«diskriminierende Massnahmen» ist im Sinne von Artikel 23 zu verstehen.
 Absatz 3
 Die Vertragsparteien vereinbaren, dass die in Absatz 3 Buchstabe a erwähnte «Liste
 der Verpflichtungen, die den Umfang der gegenseitig gewährten Marktöffnung bis
@@ -1963,18 +2065,19 @@ sind die Ausnahmen von der Pflicht zur Aufhebung praktisch aller verbleibenden
 Diskriminierungen aufgeführt, welche jede Vertragspartei nach Beendigung der in
 Absatz 3 erwähnten Übergangsfrist beibehalten wird.
 Es wird vereinbart, dass die Verpflichtungen, die für die in Artikel 19 Absatz 1
-Buchstabe d erwähnte Art der Leistungserbringung auszuhandeln sind, für die Abschnitte I und II gelten. Bei den Finanzdienstleistungen werden solche Verpflichtungen nur auf die temporäre Anstellung von Kaderpersonal von juristischen Personen, die als «Finanzdienstleistungserbringer» gelten, ausgeweitet.
+Buchstabe d erwähnte Art der Leistungserbringung auszuhandeln sind, für die Abschnitte I und II gelten. Bei den Finanzdienstleistungen werden solche Verpflichtungen nur auf die temporäre Anstellung von Kaderpersonal von juristischen Personen,
+die als «Finanzdienstleistungserbringer» gelten, ausgeweitet.
 Absatz 4
 Nach Auffassung der Vertragsparteien ist der Verweis auf Artikel 22 Absatz 4 so zu
 verstehen, dass die Vertragsparteien nach der Annahme des in Absatz 3 erwähnten
 Entscheids die Behandlung nach der Meistbegünstigungsklausel allen Dienstleistungen und Leistungserbringer der anderen Vertragsparteien gewähren sollen, ausser in
 besonderen Ausnahmefällen, die die Vertragsparteien unter sich aushandeln können.
 
-45
+46
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
-
-Zollbehandlung EFTA
 
 Anhang XXI zu den Rechten an Geistigem Eigentum
 Verweis in Artikel 69
@@ -1987,7 +2090,6 @@ Hinsichtlich des EWR-Abkommens werden die EFTA-Staaten in ihrer Gesetzgebung die
 vom 5. Oktober 197340 erfüllen. Nach Auffassung von Island unterscheiden sich die
 in Artikel 69 (Schutz des Geistigen Eigentums) festgelegten Verpflichtungen in der
 Substanz nicht von den im EWR-Abkommen enthaltenen Verpflichtungen.
-
 Geschehen am 27. November 2000 in Cancun, Quintana Roo, in zwei Originalausfertigungen in englischer und spanischer Sprache, wobei jeder Text gleichermassen
 verbindlich ist. Im Konfliktfall geht der englische Text vor. Eine Originalausfertigung in jeder Sprache wird bei der Regierung Norwegens hinterlegt.
 (Es folgen die Unterschriften)
@@ -1995,16 +2097,16 @@ verbindlich ist. Im Konfliktfall geht der englische Text vor. Eine Originalausfe
 39
 40
 
-46
-
 SR 0.232.162
 SR 0.232.142.2
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+47
 
 0.632.315.631.1
 
-Anhang I
+Zollbehandlung EFTA
+
+Anhang I41
 
 Bestimmung des Begriffs «Erzeugnisse mit Ursprung in»
 oder «Ursprungserzeugnisse» und Methoden
@@ -2021,12 +2123,15 @@ Begriffsbestimmungen
 41
 
 42
+
 43
+44
+
+48
 
 –
 
-«Kapitel» und «Position» sind die Kapitel und Positionen (vierstellige
-Codes) der Nomenklatur des Harmonisierten Systems41;
+«Kapitel» und «Position» sind die Kapitel und Positionen (vierstellige Codes) der Nomenklatur des Harmonisierten Systems42;
 
 –
 
@@ -2035,22 +2140,17 @@ bestimmte Position;
 
 –
 
-«Sendung» sind Erzeugnisse, die entweder gleichzeitig von einem Ausführer
-an einen Empfänger oder mit einem einzigen Frachtpapier oder – bei Fehlen
-eines solchen Papiers – mit einer einzigen Rechnung vom Ausführer an den
-Empfänger versandt werden;
-
-–
-
 «Zollwert» ist der Wert, der nach dem Übereinkommen zur Durchführung
-des Artikels VII des Allgemeinen Zoll- und Handelsabkommens 199442
+des Artikels VII des Allgemeinen Zoll- und Handelsabkommens 199443
 (WTO-Übereinkommen über den Zollwert) festgelegt wird;
 
 –
 
 «Ab-Werk-Preis» ist der Preis der Ware ab Werk, der dem Hersteller in einem EFTA-Staat oder in Mexiko gezahlt wird, in dessen Unternehmen die
-letzte Be- oder Verarbeitung durchgeführt worden ist, sofern dieser Preis
-den Wert aller verwendeten Vormaterialien umfasst, abzüglich aller inländischen Abgaben, die rückerstattet oder zurückbezahlt werden, wenn das hergestellte Erzeugnis ausgeführt wird;43
+letzte Be- oder Verarbeitung durchgeführt worden ist, sofern dieser Preis den
+Wert aller verwendeten Vormaterialien umfasst, abzüglich aller inländischen
+Abgaben, die rückerstattet oder zurückbezahlt werden, wenn das hergestellte
+Erzeugnis ausgeführt wird;44
 
 –
 
@@ -2058,10 +2158,12 @@ den Wert aller verwendeten Vormaterialien umfasst, abzüglich aller inländische
 
 –
 
-«Harmonisiertes System» ist das Harmonisierte System zur Bezeichnung und
-Codierung der Waren in seiner geltenden Fassung, einschliesslich der von
-den Vertragsparteien in ihrem Recht erlassenen allgemeinen Vorschriften
-und Anmerkungen zu Abschnitten, Kapiteln, Positionen und Unterpositionen;
+«Harmonisiertes System» ist das Harmonisierte System zur Bezeichnung
+und Codierung der Waren in seiner geltenden Fassung, einschliesslich der
+von den Vertragsparteien in ihrem Recht erlassenen allgemeinen Vorschriften und Anmerkungen zu Abschnitten, Kapiteln, Positionen und Unterpositionen;
+
+Bereinigt gemäss Ziff. I des Beschlusses Nr. 1/2008 des Gemischten Ausschusses vom
+23. Sept. 2008, in Kraft seit 1. Mai 2009 (AS 2009 5059). Gemäss Ziff. II desselben Beschlusses werden die erläuternden Anmerkungen zu Art. 13 des Anhangs I gutgeheissen.
 Die Nomenklatur des Harmonisierten Systems ist im Schweizerischen Zolltarif
 (SR 632.10 Anhang) enthalten, welcher aber in der SR nicht mehr veröffentlicht wird.
 Separatabzüge können bei der Eidgenössischen Zollverwaltung, 3003 Bern, bezogen
@@ -2070,11 +2172,9 @@ SR 0.632.20 Anhang 1A.9
 Sollte der Ab-Werk-Preis nicht bekannt oder ungewiss sein, kann der Hersteller oder
 Ausführer der Waren die Kosten für die Herstellung des Erzeugnisses heranziehen.
 
-47
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
-
-Zollbehandlung EFTA
 
 –
 
@@ -2119,25 +2219,25 @@ Art. 2
 
 Ursprungskriterium
 
-1. Im Sinne dieses Abkommens gelten als Ursprungserzeugnisse eines EFTA-Staates44:
+1. Im Sinne dieses Abkommens gelten als Ursprungserzeugnisse eines EFTA-Staates45:
 (a) Erzeugnisse, die im Sinne des Artikels 4 vollständig in einem EFTA-Staat
 gewonnen oder hergestellt worden sind;
-(b) Erzeugnisse, die in einem EFTA-Staat unter Verwendung von Vormaterialien hergestellt worden sind, die dort nicht vollständig gewonnen oder hergestellt worden sind, vorausgesetzt, dass diese Vormaterialien im betreffenden EFTA-Staat im Sinne des Artikels 5 in ausreichendem Masse be- oder
-verarbeitet worden sind; oder
+(b) Erzeugnisse, die in einem EFTA-Staat unter Verwendung von Vormaterialien hergestellt worden sind, die dort nicht vollständig gewonnen oder hergestellt worden sind, vorausgesetzt, dass diese Vormaterialien im betreffenden
+EFTA-Staat im Sinne des Artikels 5 in ausreichendem Masse be- oder verarbeitet worden sind; oder
 (c) Erzeugnisse, die in einem EFTA-Staat ausschliesslich aus Vormaterialien
 mit Ursprungseigenschaft im Sinne dieses Anhangs be- oder verarbeitet
 worden sind.
 
-44
-
-48
+45
 
 Wegen der Zollunion zwischen der Schweiz und Liechtenstein gelten Erzeugnisse mit
 Ursprung in Liechtenstein als solche mit Ursprung in der Schweiz.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+49
 
 0.632.315.631.1
+
+Zollbehandlung EFTA
 
 2. Im Sinne dieses Abkommens gelten als Ursprungserzeugnisse Mexikos:
 (a) Erzeugnisse, die im Sinne des Artikels 4 vollständig in Mexiko gewonnen
@@ -2150,10 +2250,12 @@ Art. 3
 
 Ursprungskumulierung
 
-1. Unbeschadet des Artikels 2 werden Vormaterialien mit Ursprung in einer anderen Vertragspartei im Sinne dieses Anhangs als solche mit Ursprung in der betreffenden Vertragspartei betrachtet, und es ist nicht notwendig, dass solche Vormaterialien dort ausreichend be- oder verarbeitet worden sind, vorausgesetzt, dass die
-Behandlungen über diejenigen im Artikel 6 dieses Anhangs genannten hinausgehen.
-2. Erzeugnisse mit Ursprung in einer anderen Vertragspartei im Sinne dieses Anhangs, welche unverändert oder nach einer die Be- oder Verarbeitungen gemäss Artikel 6 nicht überschreitenden Behandlung in eine andere Vertragspartei ausgeführt
-werden, behalten ihren Ursprung bei.
+1. Unbeschadet des Artikels 2 werden Vormaterialien mit Ursprung in einer anderen
+Vertragspartei im Sinne dieses Anhangs als solche mit Ursprung in der betreffenden
+Vertragspartei betrachtet, und es ist nicht notwendig, dass solche Vormaterialien
+dort ausreichend be- oder verarbeitet worden sind, vorausgesetzt, dass die Behandlungen über diejenigen im Artikel 6 dieses Anhangs genannten hinausgehen.
+2. Erzeugnisse mit Ursprung in einer anderen Vertragspartei im Sinne dieses Anhangs, welche unverändert oder nach einer die Be- oder Verarbeitungen gemäss
+Artikel 6 nicht überschreitenden Behandlung in eine andere Vertragspartei ausgeführt werden, behalten ihren Ursprung bei.
 3. Werden Erzeugnisse mit Ursprung in zwei oder mehr Vertragsparteien verwendet
 und erfahren diese Erzeugnisse in der ausführenden Vertragspartei keine Be- oder
 Verarbeitungen, welche diejenigen gemäss Artikel 6 überschreiten, wird zum Zwecke der Anwendung des Absatzes 2 der Ursprung durch das Erzeugnis mit dem
@@ -2174,15 +2276,15 @@ gelten:
 (f) Erzeugnisse der Seefischerei und andere von eigenen Schiffen ausserhalb
 der Küstenmeere eines EFTA-Staates oder Mexikos aus dem Meer gewonnene Erzeugnisse;
 
-49
+50
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
 
-Zollbehandlung EFTA
-
 (g) Erzeugnisse, die an Bord von Fabrikschiffen der Vertragsparteien ausschliesslich aus den unter Buchstabe f genannten Erzeugnissen hergestellt
 worden sind;
-(h) dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden können, einschliesslich gebrauchter Reifen, die nur zur Runderneuerung oder als Abfall verwendet werden können;45
+(h) dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden können, einschliesslich gebrauchter Reifen, die nur zur Runderneuerung oder als Abfall verwendet werden können;46
 (i)
 
 bei einer dort ausgeübten Produktionstätigkeit anfallende Abfälle;
@@ -2193,8 +2295,8 @@ aus dem Meeresboden oder Meeresuntergrund ausserhalb der eigenen Küstenmeere ge
 
 (k) dort ausschliesslich aus Erzeugnissen nach den Buchstaben (a) bis (j) hergestellte Waren.
 2. Die Begriffe «eigene Schiffe» und «eigene Fabrikschiffe» in Absatz 1 Buchstaben f und g sind nur anwendbar auf Schiffe und Fabrikschiffe,
-(a) die in einem EFTA-Staat oder in Mexiko ins Schiffsregister eingetragen oder
-dort angemeldet sind;
+(a) die in einem EFTA-Staat oder in Mexiko ins Schiffsregister eingetragen
+oder dort angemeldet sind;
 (b) welche die Flagge eines EFTA-Staates oder Mexikos führen;
 (c) die mindestens zur Hälfte Eigentum von Staatsangehörigen eines EFTAStaates oder Mexikos oder einer Gesellschaft sind, die ihren Hauptsitz in einem EFTA-Staat oder in Mexiko hat, bei welcher der oder die Geschäftsführer, der Vorsitzende des Vorstands oder Aufsichtsrates und die Mehrheit der
 Mitglieder dieser Organe Staatsangehörige eines EFTA-Staates oder Mexikos sind und – im Falle von Personengesellschaften oder Gesellschaften mit
@@ -2210,24 +2312,26 @@ In ausreichendem Masse be- oder verarbeitete Erzeugnisse
 1. Für die Zwecke des Artikels 2 gelten Erzeugnisse, die nicht vollständig gewonnen oder hergestellt worden sind, als in ausreichendem Masse be- oder verarbeitet,
 wenn die Bedingungen der Beilage 2 erfüllt sind.
 In den Bedingungen, auf die oben verwiesen wird, sind für alle unter dieses Abkommen fallenden Erzeugnisse die Be- oder Verarbeitungen festgelegt, die an den
-bei der Herstellung der Erzeugnisse verwendeten Vormaterialien ohne Ursprungsei45
+46
 
-50
+Das Einfuhrland kann diese Erzeugnisse einem Zollverfahren unterwerfen, welches
+sicherstellt, dass diese im Sinne dieses Buchstabens verwendet werden.
 
-Das Einfuhrland kann diese Erzeugnisse einem Zollverfahren unterwerfen, welches sicherstellt, dass diese im Sinne dieses Buchstabens verwendet werden.
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+51
 
 0.632.315.631.1
 
-genschaft vorgenommen werden müssen; sie gelten nur für diese Vormaterialien.
-Ein Erzeugnis, das entsprechend den Bedingungen gemäss Beilage 2 zu diesem Anhang die Ursprungseigenschaft erworben hat – unabhängig davon, ob es im gleichen
-oder in einem anderen Herstellungsbetrieb in Mexiko oder der Schweiz hergestellt
-worden ist, – und als Vormaterial zur Herstellung eines anderen Erzeugnisses verwendet wird, hat die für das andere Erzeugnis geltenden Bedingungen, in das es als
-Vormaterial einfliesst, nicht zu erfüllen; dementsprechend bleiben die allenfalls bei
-der Herstellung des ersten Erzeugnisses, welches als Vormaterial weiterverwendet
-wird, verwendeten Vormaterialien ohne Ursprungseigenschaft in der Herstellung des
-anderen Erzeugnisses unberücksichtigt.
+Zollbehandlung EFTA
+
+bei der Herstellung der Erzeugnisse verwendeten Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen; sie gelten nur für diese Vormaterialien.
+Ein Erzeugnis, das entsprechend den Bedingungen gemäss Beilage 2 zu diesem
+Anhang die Ursprungseigenschaft erworben hat – unabhängig davon, ob es im
+gleichen oder in einem anderen Herstellungsbetrieb in Mexiko oder der Schweiz
+hergestellt worden ist, – und als Vormaterial zur Herstellung eines anderen Erzeugnisses verwendet wird, hat die für das andere Erzeugnis geltenden Bedingungen, in
+das es als Vormaterial einfliesst, nicht zu erfüllen; dementsprechend bleiben die
+allenfalls bei der Herstellung des ersten Erzeugnisses, welches als Vormaterial
+weiterverwendet wird, verwendeten Vormaterialien ohne Ursprungseigenschaft in
+der Herstellung des anderen Erzeugnisses unberücksichtigt.
 2. Abweichend von Absatz 1 gelten Erzeugnisse, die nicht vollständig gewonnen
 oder hergestellt worden sind und die in der Beilage 2 (a) aufgeführt sind, für die
 Zwecke des Artikels 2 als in ausreichendem Masse be- oder verarbeitet, wenn die
@@ -2251,32 +2355,27 @@ um die Ursprungseigenschaft zu verleihen:
 oder der Lagerung in ihrem Zustand zu erhalten (Lüften, Ausbreiten, Trocknen, Kühlen, Einlegen in Salzlake oder in Wasser mit Schwefel oder mit einem Zusatz von anderen Stoffen, Entfernen verdorbener Teile und ähnliche
 Behandlungen);
 (b) Verdünnen mit Wasser oder anderen Stoffen, das die Eigenschaften des Erzeugnisses nicht wesentlich ändert;
-(c) einfaches46 Entstauben, Sieben, Aussondern, Einordnen, Sortieren (einschliesslich des Zusammenstellens von Sortimenten), Waschen, Anstreichen,
-Schälen, Entfernen von Kernen, Zerschneiden;
-46
 
-«einfach» beschreibt im Allgemeinen Tätigkeiten, welche weder spezielle Fähigkeiten
-noch Maschinen, Apparate oder Ausrüstungen, welche speziell zur Ausführung dieser
-Tätigkeiten hergestellt wurden, voraussetzen.
+52
 
-51
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
 
-Zollbehandlung EFTA
-
+(c) einfaches47 Entstauben, Sieben, Aussondern, Einordnen, Sortieren (einschliesslich des Zusammenstellens von Sortimenten), Waschen, Anstreichen,
+Schälen, Entfernen von Kernen, Zerschneiden;
 (d) (i)
 
 Auswechseln von Umschliessungen, Teilen oder Zusammenstellen von
 Packstücken;
-(ii) einfaches47 Abfüllen in Flaschen, Fläschchen, Säcke, Etuis, Schachteln,
+(ii) einfaches48 Abfüllen in Flaschen, Fläschchen, Säcke, Etuis, Schachteln,
 Befestigen auf Brettchen usw. sowie alle anderen einfachen Verpackungsvorgänge;
 
 (e) Anbringen von Warenmarken, Etiketten oder anderen gleichartigen Unterscheidungszeichen auf den Waren selbst oder auf ihren Umschliessungen;
 (f) Reinigen, einschliesslich des Entfernens von Oxid, Öl, Farbe oder anderen
 Beschichtungen;
-(g) einfaches48 Zusammenfügen von Teilen zu einem vollständigen Erzeugnis;
-(h) einfaches Mischen49 von Erzeugnissen, auch verschiedener Arten, wenn ein
+(g) einfaches49 Zusammenfügen von Teilen zu einem vollständigen Erzeugnis;
+(h) einfaches Mischen50 von Erzeugnissen, auch verschiedener Arten, wenn ein
 Bestandteil oder mehrere Bestandteile der Mischung nicht die Voraussetzungen der Beilage 2 erfüllen, um als Ursprungserzeugnisse eines EFTA-Staates
 oder Mexikos zu gelten;
 (i)
@@ -2298,19 +2397,20 @@ Massgebende Einheit
 die für die Einreihung in die Position des Harmonisierten Systems massgebende
 Einheit jedes Erzeugnisses.
 Daraus ergibt sich, dass
-(a) jede Gruppe oder Zusammenstellung von Erzeugnissen, die nach dem Harmonisierten System in eine einzige Position eingereiht wird, als Ganzes die
-massgebende Einheit darstellt;
-(b) bei einer Sendung mit gleichen Erzeugnissen, die in dieselbe Position des
-Harmonisierten Systems eingereiht werden, jedes Erzeugnis für sich betrachtet werden muss.
+
 47
+
 48
 49
+50
 
-52
-
+«einfach» beschreibt im Allgemeinen Tätigkeiten, welche weder spezielle Fähigkeiten
+noch Maschinen, Apparate oder Ausrüstungen, welche speziell zur Ausführung dieser
+Tätigkeiten hergestellt wurden, voraussetzen.
 siehe Fussn. zu Art. 6 Ziff. 1 Bst. c
 siehe Fussn. 43 zu Art. 6 Ziff. 1 Bst. c
-«einfaches Mischen» beschreibt im Allgemeinen Tätigkeiten, welche weder spezielle Fähigkeiten noch Maschinen, Apparate oder Ausrüstungen, welche speziell zur
+«einfaches Mischen» beschreibt im Allgemeinen Tätigkeiten, welche weder spezielle
+Fähigkeiten noch Maschinen, Apparate oder Ausrüstungen, welche speziell zur
 Ausführung dieser Tätigkeiten hergestellt wurden, voraussetzen. Jedoch beinhaltet
 einfaches Mischen keine chemische Reaktion. Die chemische Reaktion ist ein Vorgang
 (inbegriffen biochemische Vorgänge), welcher, durch die Brechung der intramolekularen
@@ -2318,10 +2418,16 @@ Bande und die Formung neuer intramolekularer Bande oder die Veränderung der
 räumlichen Anordnung der Atome in einem Molekül, ein Molekül mit einer neuen
 Struktur zur Folge hat.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+53
 
 0.632.315.631.1
 
+Zollbehandlung EFTA
+
+(a) jede Gruppe oder Zusammenstellung von Erzeugnissen, die nach dem Harmonisierten System in eine einzige Position eingereiht wird, als Ganzes die
+massgebende Einheit darstellt;
+(b) bei einer Sendung mit gleichen Erzeugnissen, die in dieselbe Position des
+Harmonisierten Systems eingereiht werden, jedes Erzeugnis für sich betrachtet werden muss.
 2. Werden Umschliessungen gemäss der Allgemeinen Vorschrift 5 zum Harmonisierten System wie das darin enthaltene Erzeugnis eingereiht, so werden sie auch für
 die Bestimmung des Ursprungs wie das Erzeugnis behandelt.
 Art. 8
@@ -2335,9 +2441,11 @@ zuständige Regierungsbehörde dem Beteiligten auf schriftlichen Antrag die Bewi
 die Zahl der hergestellten Erzeugnisse, die als Ursprungserzeugnisse angesehen
 werden können, der Zahl der Erzeugnisse entspricht, die bei räumlicher Trennung
 der Lagerbestände hätte hergestellt werden können.
-3. Die Anwendung, die Methode und die Aufzeichnungen richten sich nach den allgemein anerkannten Buchführungsgrundsätzen, die im Gebiet der Vertragspartei
+3. Die Anwendung, die Methode und die Aufzeichnungen richten sich nach den
+allgemein anerkannten Buchführungsgrundsätzen, die im Gebiet der Vertragspartei
 gelten, in der das Erzeugnis hergestellt wird.
-4. Die Zollbehörden oder die zuständige Regierungsbehörde können die Bewilligung von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig machen.
+4. Die Zollbehörden oder die zuständige Regierungsbehörde können die Bewilligung von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig
+machen.
 5. Der Begünstigte dieser Erleichterung kann für die Menge der Erzeugnisse, die als
 Ursprungserzeugnisse angesehen werden können, Ursprungsnachweise ausstellen
 oder beantragen. Auf Verlangen der Zollbehörden oder der zuständigen Regierungsbehörde hat der Begünstigte eine Erklärung über die Verwaltung dieser Mengen
@@ -2351,26 +2459,29 @@ Zubehör, Ersatzteile und Werkzeuge, die mit Geräten, Maschinen oder Fahrzeugen
 geliefert werden, werden mit diesen zusammen als Einheit angesehen, wenn sie als
 Bestandteil der Normalausrüstung in deren Preis enthalten sind oder nicht gesondert
 in Rechnung gestellt werden.
+
+54
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
 Art. 10
+
+0.632.315.631.1
 
 Warenzusammenstellungen
 
 Warenzusammenstellungen im Sinne der Allgemeinen Vorschrift 3 zum Harmonisierten System gelten als Ursprungserzeugnisse, wenn alle Bestandteile Ursprungserzeugnisse sind. Jedoch gilt eine Warenzusammenstellung, die aus Bestandteilen
 mit Ursprungseigenschaft und Bestandteilen ohne Ursprungseigenschaft besteht, in
-ihrer Gesamtheit als Ursprungserzeugnis, sofern der Wert der Bestandteile ohne Ur53
-
-0.632.315.631.1
-
-Zollbehandlung EFTA
-
-sprungseigenschaft 15 Prozent des Ab-Werk-Preises der Warenzusammenstellung
+ihrer Gesamtheit als Ursprungserzeugnis, sofern der Wert der Bestandteile ohne
+Ursprungseigenschaft 15 Prozent des Ab-Werk-Preises der Warenzusammenstellung
 nicht überschreitet.
 Art. 11
 
 Neutrale Elemente
 
 Bei der Feststellung, ob ein Erzeugnis Ursprungserzeugnis ist, braucht der Ursprung
-folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse nicht berücksichtigt zu werden:
+folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse nicht
+berücksichtigt zu werden:
 (a) Energie und Brennstoffe,
 (b) Anlagen und Ausrüstung, einschliesslich der für ihren Unterhalt gebrauchten
 Güter,
@@ -2401,30 +2512,27 @@ Unmittelbare Beförderung
 
 1. Die im Rahmen des Abkommens vorgesehene Präferenzbehandlung gilt nur für
 den Voraussetzungen dieses Anhangs entsprechende Erzeugnisse, die unmittelbar
-zwischen einem EFTA-Staat und Mexiko befördert werden. Jedoch können Erzeugnisse, die eine einzige Sendung bilden, durch andere Länder befördert werden, gegebenenfalls auch mit einer Umladung oder vorübergehenden Einlagerung in diesen
-Ländern, sofern sie unter der zollamtlichen Überwachung der Behörden des Durchfuhr- oder Einlagerungslandes geblieben und dort nur ent- oder verladen worden
-sind oder eine auf die Erhaltung ihres Zustands gerichtete Behandlung erfahren haben.
-
-54
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+zwischen einem EFTA-Staat und Mexiko befördert werden. Jedoch können Erzeugnisse durch andere Länder befördert werden, gegebenenfalls auch mit einer Umla55
 
 0.632.315.631.1
 
+Zollbehandlung EFTA
+
+dung oder vorübergehenden Einlagerung in diesen Ländern, sofern sie unter der
+zollamtlichen Überwachung der Behörden des Durchfuhr- oder Einlagerungslandes
+geblieben und dort nur ent- oder verladen, als Sendung aufgeteilt worden sind oder
+eine auf die Erhaltung ihres Zustands gerichtete Behandlung erfahren haben.
 2. Der Nachweis, dass die in Absatz 1 genannten Voraussetzungen erfüllt sind, ist
 erbracht, wenn den Zollbehörden des Einfuhrlandes eines der folgenden Papiere
 vorgelegt wird:
-(a) ein durchgehendes Frachtpapier, mit dem die Beförderung vom Ausfuhrland
-durch das Durchfuhrland erfolgt ist; oder
-(b) eine von den Zollbehörden des Durchfuhrlandes ausgestellte Bescheinigung
-mit folgenden Angaben:
-(i) genaue Warenbeschreibung;
-(ii) Zeitpunkt des Ent- und Wiederverladens der Waren oder der Ein- oder
-Ausschiffung unter Angabe der benutzten Schiffe oder sonstigen Beförderungsmittel; und
-(iii) Bescheinigung über die Bedingungen des Verbleibs der Waren im
-Durchfuhrland
-oder
-(c) falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräftigen Unterlagen.
+a)
+
+Frachtpapiere, mit dem die Beförderung vom Ausfuhrland durch das Durchfuhrland erfolgt ist; oder
+
+b)
+
+falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräftigen Unterlagen.
+
 Art. 14
 
 Ausstellungen
@@ -2444,16 +2552,17 @@ wurden, nicht zu anderen Zwecken als zur Vorführung auf dieser Ausstellung verw
 Erzeugnisse unter zollamtlicher Überwachung bleiben; ausgenommen sind Veranstaltungen zu privaten Zwecken für den Verkauf ausländischer Erzeugnisse in Läden
 oder Geschäftslokalen. Die Zollbehörden des Einfuhrlandes können sowohl den
 Nachweis, dass die Produkte im Ausstellungsland unter zollamtlicher Überwachung
-geblieben sind, als auch einen zusätzlichen dokumentierten Nachweis über die Ausstellungsbedingungen verlangen.
-3. Nach Massgabe des Titels V ist ein Ursprungsnachweis auszustellen oder auszufertigen und den Zollbehörden des Einfuhrlandes unter den üblichen Voraussetzun55
-
-0.632.315.631.1
-
-Zollbehandlung EFTA
-
-gen vorzulegen. Darin sind Bezeichnung und Anschrift der Ausstellung anzugeben.
+geblieben sind, als auch einen zusätzlichen dokumentierten Nachweis über die
+Ausstellungsbedingungen verlangen.
+3. Nach Massgabe des Titels V ist ein Ursprungsnachweis auszustellen oder auszufertigen und den Zollbehörden des Einfuhrlandes unter den üblichen Voraussetzungen vorzulegen. Darin sind Bezeichnung und Anschrift der Ausstellung anzugeben.
 Im Falle einer Warenverkehrsbescheinigung EUR.1 sind diese Angaben im Feld
 «Bemerkungen» einzutragen.
+
+56
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
 
 Titel IV
 Zollrückvergütung oder Zollbefreiung
@@ -2466,12 +2575,14 @@ Mexiko bei der Herstellung von Ursprungserzeugnissen im Sinne dieses Anhangs
 verwendet worden sind, für die nach Massgabe des Titels V ein Ursprungsnachweis
 ausgestellt oder ausgefertigt wird, dürfen in einem EFTA-Staat oder in Mexiko nicht
 Gegenstand einer Rückvergütung oder Befreiung von den Einfuhrzöllen sein.
-2. Für die Zwecke dieses Artikels umfasst der Begriff «Einfuhrzölle» Einfuhrzollabgaben im Sinne des Artikels 6 Absatz 4 dieses Abkommens sowie Antidumping- und Ausgleichszölle.
-3. Das Verbot nach Absatz 1 betrifft alle in einem EFTA-Staat oder in Mexiko geltenden Massnahmen, durch die die Einfuhrzölle auf verwendete Vormaterialien
+2. Für die Zwecke dieses Artikels umfasst der Begriff «Einfuhrzölle» Einfuhrzollabgaben im Sinne des Artikels 6 Absatz 4 dieses Abkommens sowie Antidumpingund Ausgleichszölle.
+3. Das Verbot nach Absatz 1 betrifft alle in einem EFTA-Staat oder in Mexiko
+geltenden Massnahmen, durch die die Einfuhrzölle auf verwendete Vormaterialien
 vollständig oder teilweise erstattet, erlassen oder nicht erhoben werden, sofern die
 Erstattung, der Erlass oder die Nichterhebung ausdrücklich oder faktisch gewährt
-wird, wenn die aus den betreffenden Vormaterialien hergestellten Erzeugnisse ausgeführt werden, nicht dagegen, wenn diese Erzeugnisse in einem EFTA-Staat oder
-in Mexiko in den freien Verkehr übergehen.50
+wird, wenn die aus den betreffenden Vormaterialien hergestellten Erzeugnisse
+ausgeführt werden, nicht dagegen, wenn diese Erzeugnisse in einem EFTA-Staat
+oder in Mexiko in den freien Verkehr übergehen.51
 4. Der Ausführer von Erzeugnissen mit Ursprungsnachweis hat auf Verlangen der
 Zollbehörden jederzeit alle zweckdienlichen Unterlagen vorzulegen, um nachzuweisen, dass für die bei der Herstellung dieser Erzeugnisse verwendeten Vormaterialien
 ohne Ursprungseigenschaft keine Zollrückvergütung gewährt worden ist und sämtliche für solche Vormaterialien geltenden Einfuhrzölle tatsächlich entrichtet worden
@@ -2480,18 +2591,6 @@ sind.
 Absatz 2, für Zubehör, Ersatzteile und Werkzeuge im Sinne des Artikels 9 sowie für
 Warenzusammenstellungen im Sinne des Artikels 10, wenn es sich dabei um Erzeugnisse ohne Ursprungseigenschaft handelt.
 6. Dieser Artikel gilt ab 1. Januar 2003.
-
-50
-
-56
-
-Die Vertragsparteien kommen überein, dass die Entrichtung der Einfuhrzölle bis nach der
-Ausfuhr des Enderzeugnisses aufgeschoben werden kann, damit die Behörden den
-endgültigen Bestimmungsort kennen können.
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
 
 Titel V
 Nachweis der Ursprungseigenschaft
@@ -2503,6 +2602,18 @@ Allgemeine Voraussetzungen
 in eine andere Vertragspartei die Begünstigungen des Abkommens, sofern
 (a) eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Beilage 3
 vorgelegt wird; oder
+51
+
+Die Vertragsparteien kommen überein, dass die Entrichtung der Einfuhrzölle bis nach der
+Ausfuhr des Enderzeugnisses aufgeschoben werden kann, damit die Behörden den
+endgültigen Bestimmungsort kennen können.
+
+57
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 (b) in den in Artikel 21 Absatz 1 genannten Fällen vom Ausführer eine Erklärung mit dem in der Beilage 4 angegebenen Wortlaut auf einer Rechnung,
 einem Lieferschein oder anderen Handelspapieren abgegeben wird, in der
 die Erzeugnisse so genau bezeichnet sind, dass die Feststellung der Nämlichkeit möglich ist (nachstehend «Erklärung auf der Rechnung» genannt).
@@ -2519,28 +2630,32 @@ Verfahren für die Ausstellung von Warenverkehrsbescheinigungen
 EUR.1
 
 1. Die Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden oder der
-zuständigen Regierungsbehörde des Ausfuhrlandes51 auf schriftlichen Antrag ausgestellt, der vom Ausführer oder unter der Verantwortung des Ausführers von seinem
+zuständigen Regierungsbehörde des Ausfuhrlandes52 auf schriftlichen Antrag ausgestellt, der vom Ausführer oder unter der Verantwortung des Ausführers von seinem
 bevollmächtigten Vertreter gestellt worden ist.
 2. Der Ausführer oder sein bevollmächtigter Vertreter füllt zu diesem Zweck das
 Formblatt der Warenverkehrsbescheinigung EUR.1 und des Antrags nach dem Muster in der Beilage 3 aus. Die Formblätter sind gemäss den Rechtsvorschriften der
 Ausfuhrpartei in einer der offiziellen Sprachen der Vertragsparteien oder in Englisch
 auszufüllen. Werden sie handschriftlich ausgefüllt, so muss dies mit Tinte in Druckschrift erfolgen. Die Warenbezeichnung ist in dem dafür vorgesehenen Feld ohne
 Zeilenzwischenraum einzutragen. Ist das Feld nicht vollständig ausgefüllt, so ist
-51
+unter der letzten Zeile der Warenbezeichnung ein waagrechter Strich zu ziehen und
+der nicht ausgefüllte Teil des Feldes durchzustreichen.
+3. Der Ausführer, der die Ausstellung der Warenverkehrsbescheinigung EUR.1
+beantragt, hat auf Verlangen der Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes, welche die Warenverkehrsbescheinigung EUR.1 ausstellt,
+jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft
+der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen
+dieses Anhangs vorzulegen.
+
+52
+
+58
 
 Wegen der Zollunion zwischen der Schweiz und Liechtenstein ist die Schweiz im Namen
 von Liechtenstein tätig.
 
-57
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 0.632.315.631.1
 
-Zollbehandlung EFTA
-
-unter der letzten Zeile der Warenbezeichnung ein waagrechter Strich zu ziehen und
-der nicht ausgefüllte Teil des Feldes durchzustreichen.
-3. Der Ausführer, der die Ausstellung der Warenverkehrsbescheinigung EUR.1 beantragt, hat auf Verlangen der Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes, welche die Warenverkehrsbescheinigung EUR.1 ausstellt, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft
-der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Anhangs vorzulegen.
 4. Eine Warenverkehrsbescheinigung EUR.1 wird von den Zollbehörden oder der
 zuständigen Regierungsbehörde ausgestellt, wenn die betreffenden Erzeugnisse als
 Ursprungserzeugnisse eines EFTA-Staates oder Mexikos angesehen werden können
@@ -2568,19 +2683,19 @@ aber bei der Einfuhr aus formalen Gründen nicht angenommen worden ist.
 2. In Fällen nach Absatz 1 hat der Ausführer in seinem Antrag Ort und Zeitpunkt
 der Ausfuhr der Erzeugnisse, auf die sich die Warenverkehrsbescheinigung EUR.1
 bezieht, sowie die Gründe für den Antrag anzugeben.
-
-58
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 3. Die Zollbehörden oder die zuständige Regierungsbehörde dürfen eine Warenverkehrsbescheinigung EUR.1 nachträglich erst ausstellen, nachdem sie geprüft haben,
-ob die Angaben im Antrag des Ausführers mit den entsprechenden Unterlagen übereinstimmen.
+ob die Angaben im Antrag des Ausführers mit den entsprechenden Unterlagen
+übereinstimmen.
 4. Nachträglich ausgestellte Warenverkehrsbescheinigungen EUR.1 müssen einen
 der folgenden Vermerke tragen:
 «ÚTGEFID EFTIR Á», «NACHTRÄGLICH AUSGESTELLT», «DÉLIVRÉ À
 POSTERIORI», «RILASCIATO A POSTERIORI», «ISSUED RETROSPECTIVELY», «UTSTEDT SENERE», «EXPEDIDO A POSTERIORI».
+59
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 5. Der in Absatz 4 genannte Vermerk wird in das Feld «Bemerkungen» der Warenverkehrsbescheinigung EUR.1 eingetragen.
 Art. 19
 
@@ -2607,14 +2722,7 @@ durch eine oder mehrere Warenverkehrsbescheinigungen EUR.1 ersetzt werden. Die
 Warenverkehrsbescheinigungen EUR.1 werden in Übereinstimmung mit den
 Rechtsvorschriften des Einfuhrlandes von der Zollstelle ausgestellt, unter deren
 Überwachung sich die Erzeugnisse befinden.
-
-59
-
-0.632.315.631.1
-
 Art. 21
-
-Zollbehandlung EFTA
 
 Voraussetzungen für die Ausfertigung einer Erklärung
 auf der Rechnung
@@ -2631,6 +2739,13 @@ Beträge nicht überschreitet:
 5 400 US Dollar (USD)
 (iii) 55 000 Mexikanische Pesos (MXP)
 (iv) 50 000 Norwegische Kronen (NOK)
+
+60
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
 (v) 510 000 Isländische Kronen (ISK)
 (vi) 10 300 Schweizer Franken (CHF)
 Werden die Waren in einer anderen als der oben aufgeführten Währungen fakturiert,
@@ -2638,35 +2753,39 @@ wird der äquivalente Betrag in der Währung des Einfuhrlandes angewendet.
 2. Eine Erklärung auf der Rechnung kann ausgefertigt werden, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse eines EFTA-Staates oder Mexikos angesehen werden können und die übrigen Voraussetzungen dieses Anhangs erfüllt sind.
 3. Der Ausführer, der eine Erklärung auf der Rechnung ausfertigt, hat auf Verlangen der Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes
 jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft
-der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Anhangs vorzulegen.
+der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen
+dieses Anhangs vorzulegen.
 4. Die Erklärung ist vom Ausführer maschinenschriftlich, gestempelt oder mechanographisch auf der Rechnung, dem Lieferschein oder einem anderen Handelspapier
 mit dem Wortlaut und in einer der Sprachfassungen der Beilage 4 nach Massgabe
 der Rechtsvorschriften des Ausfuhrlandes auszufertigen. Die Erklärung kann auch
 handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift
 zu erstellen.
-5. Erklärungen auf der Rechnung sind vom Ausführer handschriftlich zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des Artikels 22 braucht jedoch solche Erklärungen nicht zu unterzeichnen, wenn er/sie sich gegenüber den Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes schriftlich verpflichtet, die volle Verantwortung für jede Erklärung auf der Rechnung zu übernehmen, die ihn/sie so identifiziert, als ob er/sie sie handschriftlich unterzeichnet
+5. Erklärungen auf der Rechnung sind vom Ausführer handschriftlich zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des Artikels 22 braucht jedoch
+solche Erklärungen nicht zu unterzeichnen, wenn er/sie sich gegenüber den Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes schriftlich
+verpflichtet, die volle Verantwortung für jede Erklärung auf der Rechnung zu übernehmen, die ihn/sie so identifiziert, als ob er/sie sie handschriftlich unterzeichnet
 hätte.
-6. Eine Erklärung auf der Rechnung kann vom Ausführer bei der Ausfuhr der Erzeugnisse oder nach der Ausfuhr ausgefertigt werden.
-
-60
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
+6. Eine Erklärung auf der Rechnung kann vom Ausführer bei der Ausfuhr der
+Erzeugnisse oder nach der Ausfuhr ausgefertigt werden.
 Art. 22
-
-0.632.315.631.1
 
 Ermächtigter Ausführer
 
 1. Die Zollbehörden oder die zuständige Regierungsbehörde des Ausfuhrlandes
 können einen Ausführer, im Weiteren als «ermächtigter Ausführer» bezeichnet, der
 häufig unter dieses Abkommen fallende Erzeugnisse ausführt, dazu ermächtigen,
-ohne Rücksicht auf den Wert dieser Erzeugnisse Erklärungen auf der Rechnung auszufertigen. Ein Ausführer, der eine solche Bewilligung beantragt, muss jede von den
-Zollbehörden oder der zuständigen Regierungsbehörde für erforderlich gehaltene
-Gewähr für die Kontrolle der Ursprungseigenschaft der Erzeugnisse und der Erfüllung der übrigen Voraussetzungen dieses Anhangs bieten.
+ohne Rücksicht auf den Wert dieser Erzeugnisse Erklärungen auf der Rechnung
+auszufertigen. Ein Ausführer, der eine solche Bewilligung beantragt, muss jede von
+den Zollbehörden oder der zuständigen Regierungsbehörde für erforderlich gehaltene Gewähr für die Kontrolle der Ursprungseigenschaft der Erzeugnisse und der
+Erfüllung der übrigen Voraussetzungen dieses Anhangs bieten.
 2. Die Zollbehörden oder die zuständige Regierungsbehörde können die Bewilligung des Status eines ermächtigten Ausführers von allen ihnen zweckdienlich erscheinenden Voraussetzungen abhängig machen.
 3. Die Zollbehörden oder die zuständige Regierungsbehörde erteilen dem ermächtigten Ausführer eine Bewilligungsnummer, die in der Erklärung auf der Rechnung
 anzugeben ist.
+61
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 4. Die Zollbehörden oder die zuständige Regierungsbehörde überwachen die Verwendung der Bewilligung durch den ermächtigten Ausführer.
 5. Die Zollbehörden oder die zuständige Regierungsbehörde können die Bewilligung jederzeit widerrufen. Sie widerrufen sie, wenn der ermächtigte Ausführer die
 in Absatz 1 genannte Gewähr nicht mehr bietet, die in Absatz 2 genannten Voraussetzungen nicht erfüllt oder von der Bewilligung in unzulässiger Weise Gebrauch
@@ -2678,42 +2797,47 @@ Geltungsdauer der Ursprungsnachweise
 1. Die Ursprungsnachweise bleiben zehn Monate nach dem Datum der Ausstellung
 im Ausfuhrland gültig und sind innerhalb dieser Frist den Zollbehörden des Einfuhrlandes vorzulegen.
 2. Ursprungsnachweise, die den Zollbehörden des Einfuhrlandes nach Ablauf der in
-Absatz 1 genannten Vorlagefrist vorgelegt werden, können zur Gewährung der Präferenzbehandlung angenommen werden, wenn die Frist auf Grund aussergewöhnlicher Umstände nicht eingehalten werden konnte.
-3. In allen anderen Fällen können die Zollbehörden des Einfuhrlandes die Ursprungsnachweise annehmen, wenn die Erzeugnisse vor Ablauf der Vorlagefrist gestellt worden sind.
+Absatz 1 genannten Vorlagefrist vorgelegt werden, können zur Gewährung der
+Präferenzbehandlung angenommen werden, wenn die Frist auf Grund aussergewöhnlicher Umstände nicht eingehalten werden konnte.
+3. In allen anderen Fällen können die Zollbehörden des Einfuhrlandes die Ursprungsnachweise annehmen, wenn die Erzeugnisse vor Ablauf der Vorlagefrist
+gestellt worden sind.
 Art. 24
 
 Vorlage der Ursprungsnachweise
 
-Ursprungsnachweise sind den Zollbehörden des Einfuhrlandes nach den dort geltenden Verfahrensvorschriften vorzulegen. Diese Behörden können eine Übersetzung des Ursprungsnachweises verlangen; sie können ausserdem verlangen, dass die
+Ursprungsnachweise sind den Zollbehörden des Einfuhrlandes nach den dort geltenden Verfahrensvorschriften vorzulegen. Diese Behörden können eine Übersetzung
+des Ursprungsnachweises verlangen; sie können ausserdem verlangen, dass die
 Einfuhrzollanmeldung durch eine Erklärung des Einführers ergänzt wird, aus der
-hervorgeht, dass die Erzeugnisse die Voraussetzungen für die Anwendung des Abkommens erfüllen.
-
-61
-
-0.632.315.631.1
-
+hervorgeht, dass die Erzeugnisse die Voraussetzungen für die Anwendung des
+Abkommens erfüllen.
 Art. 25
-
-Zollbehandlung EFTA
 
 Einfuhr in Teilsendungen
 
-Werden auf Antrag des Einführers und unter den von den Zollbehörden des Einfuhrlandes festgesetzten Voraussetzungen zerlegte oder noch nicht zusammengesetzte Erzeugnisse der Abschnitte XVI und XVII oder der Positionen 7308 und
-9406 des Harmonisierten Systems im Sinne der Allgemeinen Vorschrift 2a zum
-Harmonisierten System in Teilsendungen eingeführt, so ist den Zollbehörden bei der
-Einfuhr der ersten Teilsendung ein einziger Ursprungsnachweis vorzulegen.
+Werden auf Antrag des Einführers und unter den von den Zollbehörden des Einfuhrlandes festgesetzten Voraussetzungen zerlegte oder noch nicht zusammengesetzte
+Erzeugnisse der Abschnitte XVI und XVII oder der Positionen 7308 und 9406 des
+Harmonisierten Systems im Sinne der Allgemeinen Vorschrift 2a zum Harmonisierten System in Teilsendungen eingeführt, so ist den Zollbehörden bei der Einfuhr der
+ersten Teilsendung ein einziger Ursprungsnachweis vorzulegen.
 Art. 26
 
 Ausnahmen vom Ursprungsnachweis
 
-1. Erzeugnisse, die in Kleinsendungen von Privatpersonen an Privatpersonen versandt werden oder die sich im persönlichen Gepäck von Reisenden befinden, werden ohne Vorlage eines förmlichen Ursprungsnachweises als Ursprungserzeugnisse
+1. Erzeugnisse, die in Kleinsendungen von Privatpersonen an Privatpersonen versandt werden oder die sich im persönlichen Gepäck von Reisenden befinden, werden
+ohne Vorlage eines förmlichen Ursprungsnachweises als Ursprungserzeugnisse
 angesehen, sofern es sich um Einfuhren nichtkommerzieller Art handelt und erklärt
-wird, dass die Voraussetzungen dieses Anhangs erfüllt sind, wobei an der Richtigkeit dieser Erklärung kein Zweifel bestehen darf. Bei Postversand kann diese Erklärung auf der Zollinhaltserklärung CN22/CN23 oder einem dieser beigefügten Blatt
+wird, dass die Voraussetzungen dieses Anhangs erfüllt sind, wobei an der Richtigkeit dieser Erklärung kein Zweifel bestehen darf. Bei Postversand kann diese Erklä62
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
+rung auf der Zollinhaltserklärung CN22/CN23 oder einem dieser beigefügten Blatt
 abgegeben werden.
 2. Als Einfuhren nichtkommerzieller Art gelten solche, die gelegentlich erfolgen
-und ausschliesslich aus Erzeugnissen bestehen, die zum persönlichen Ge- oder Verbrauch der Empfänger oder Reisenden oder zum Ge- und Verbrauch in deren Haushalt bestimmt sind; dabei dürfen diese Erzeugnisse weder durch ihre Beschaffenheit
-noch durch ihre Menge zu der Vermutung Anlass geben, dass ihre Einfuhr aus
-kommerziellen Gründen erfolgt.
+und ausschliesslich aus Erzeugnissen bestehen, die zum persönlichen Ge- oder
+Verbrauch der Empfänger oder Reisenden oder zum Ge- und Verbrauch in deren
+Haushalt bestimmt sind; dabei dürfen diese Erzeugnisse weder durch ihre Beschaffenheit noch durch ihre Menge zu der Vermutung Anlass geben, dass ihre Einfuhr
+aus kommerziellen Gründen erfolgt.
 3. Im Falle von Kleinsendungen darf der Wert dieser Erzeugnisse folgende Beträge
 nicht überschreiten:
 (i)
@@ -2752,13 +2876,7 @@ dieser Erzeugnisse folgende Beträge nicht überschreiten:
 (v) 100 000 Isländische Kronen (ISK)
 (vi)
 
-62
-
 2 100 Schweizer Franken (CHF)
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
 
 5. Wird der Wert der Waren in einer anderen als der in den Absätzen 3 und 4 aufgeführten Währungen fakturiert oder angegeben, wird der äquivalente Betrag in der
 Währung des Einfuhrlandes angewendet.
@@ -2774,6 +2892,13 @@ Unterlagen handeln:
 (a) unmittelbarer Nachweis der vom Ausführer oder Lieferanten angewendeten
 Verfahren zur Herstellung der betreffenden Waren, z. B. auf Grund seiner
 geprüften Bücher oder seiner internen Buchführung;
+
+63
+
+0.632.315.631.1
+
+Zollbehandlung EFTA
+
 (b) Belege über die Ursprungseigenschaft der zur Herstellung der betreffenden
 Waren verwendeten Vormaterialien, die in einem EFTA-Staat oder in Mexiko ausgestellt oder ausgefertigt worden sind, wo sie nach den dort geltenden
 internen Rechtsvorschriften verwendet werden;
@@ -2795,22 +2920,23 @@ lang aufzubewahren.
 eine Warenverkehrsbescheinigung EUR.1 ausstellen, haben das in Artikel 17 Absatz 2 genannte Antragsformular mindestens drei Jahre lang aufzubewahren.
 4. Die Zollbehörden des Einfuhrlandes haben die ihnen vorgelegten Warenverkehrsbescheinigungen EUR.1 und Erklärungen auf der Rechnung mindestens drei
 Jahre lang aufzubewahren.
-
-63
-
-0.632.315.631.1
-
 Art. 29
-
-Zollbehandlung EFTA
 
 Abweichungen und Formfehler
 
 1. Bei geringfügigen Abweichungen zwischen den Angaben in den Ursprungsnachweisen und den Angaben in den Unterlagen, die der Zollstelle zur Erfüllung der
-Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden, ist die Warenverkehrsbescheinigung EUR.1 oder die Erklärung auf der Rechnung nicht allein dadurch ungültig, sofern einwandfrei nachgewiesen wird, dass dieses Papier sich auf die gestellten Erzeugnisse bezieht.
+Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden, ist die Warenverkehrsbescheinigung EUR.1 oder die Erklärung auf der Rechnung nicht allein dadurch
+ungültig, sofern einwandfrei nachgewiesen wird, dass dieses Papier sich auf die
+gestellten Erzeugnisse bezieht.
 2. Eindeutige Formfehler wie Tippfehler in einem Ursprungsnachweis dürfen nicht
 zur Ablehnung dieses Nachweises führen, wenn diese Fehler keinen Zweifel an der
 Richtigkeit der Angaben in dem Papier entstehen lassen.
+
+64
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
 
 Titel VI
 Methoden der Zusammenarbeit der Verwaltungen
@@ -2818,8 +2944,8 @@ Art. 30
 
 Amtshilfe
 
-1. Die Zollbehörden der EFTA-Staaten52 und der zuständigen Regierungsbehörde
-Mexikos53 übermitteln einander über das EFTA-Sekretariat die Musterabdrücke der
+1. Die Zollbehörden der EFTA-Staaten53 und der zuständigen Regierungsbehörde
+Mexikos54 übermitteln einander über das EFTA-Sekretariat die Musterabdrücke der
 Stempel, die ihre Zollstellen oder die Stellen der zuständigen Regierungsbehörden
 verwenden, Informationen über die Zusammensetzung der Bewilligungsnummer für
 ermächtigte Ausführer sowie das Muster einer Original Warenverkehrsbescheinigung EUR.1; gleichzeitig teilen sie einander die Anschriften der Zollbehörden und
@@ -2838,10 +2964,16 @@ die Zollbehörden des Einfuhrlandes die Echtheit des Papiers, der Ursprungseigen
 dieses Anhangs überprüfen wollen.
 2. In Fällen nach Absatz 1 senden die Zollbehörden des Einfuhrlandes die Warenverkehrsbescheinigung EUR.1 und die Rechnung, wenn sie vorgelegt worden ist, die
 Erklärung auf der Rechnung oder eine Abschrift dieser Papiere, unter Angabe der
-Gründe für die Untersuchung an die Zollbehörden oder die zuständige Regierungs52
-53
-
-64
+Gründe für die Untersuchung an die Zollbehörden oder die zuständige Regierungsbehörde des Ausfuhrlandes. Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle bekannten Umstände mit, die auf
+die Unrichtigkeit der Angaben in dem Ursprungsnachweis schliessen lassen.
+3. Die Prüfung wird von den Zollbehörden oder der zuständigen Regierungsbehörde
+des Ausfuhrlandes durchgeführt. Sie ist berechtigt, zu diesem Zweck die Vorlage
+von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des
+Ausführers oder sonstige von ihr für zweckdienlich erachtete Kontrolle durchzuführen.
+4. Beschliessen die Zollbehörden des Einfuhrlandes, bis zum Eingang des Ergebnisses der Nachprüfung die Präferenzbehandlung für die vom entsprechenden
+Ursprungsnachweis betreffenden Erzeugnisse nicht zu gewähren, so sollen sie dem
+Einführer anbieten, vorbehaltlich der für notwendig erachteten Sicherungsmassnah53
+54
 
 Wegen der Zollunion zwischen der Schweiz und Liechtenstein ist die Schweiz im Namen
 von Liechtenstein tätig.
@@ -2849,22 +2981,21 @@ Bei der zuständigen Regierungsbehörde Mexikos handelt es sich um das «Secreta
 Comercio y Fomento Industrial» (Ministerium für Handel und industrielle Entwicklung)
 oder ihre Nachfolgerin.
 
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+65
 
 0.632.315.631.1
 
-behörde des Ausfuhrlandes. Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle bekannten Umstände mit, die auf
-die Unrichtigkeit der Angaben in dem Ursprungsnachweis schliessen lassen.
-3. Die Prüfung wird von den Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes durchgeführt. Sie ist berechtigt, zu diesem Zweck die Vorlage
-von Beweismitteln zu verlangen und jede Art von Überprüfung der Buchführung des
-Ausführers oder sonstige von ihr für zweckdienlich erachtete Kontrolle durchzuführen.
-4. Beschliessen die Zollbehörden des Einfuhrlandes, bis zum Eingang des Ergebnisses der Nachprüfung die Präferenzbehandlung für die vom entsprechenden Ursprungsnachweis betreffenden Erzeugnisse nicht zu gewähren, so sollen sie dem
-Einführer anbieten, vorbehaltlich der für notwendig erachteten Sicherungsmassnahmen, in Übereinstimmung mit den dort geltenden Rechtsvorschriften die Erzeugnisse freizugeben.
+Zollbehandlung EFTA
+
+men, in Übereinstimmung mit den dort geltenden Rechtsvorschriften die Erzeugnisse freizugeben.
 5. Das Ergebnis dieser Prüfung ist den Zollbehörden, die um die Prüfung ersucht
-haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich eindeutig feststellen lassen, ob die Nachweise echt sind und ob die Erzeugnisse als Ursprungserzeugnisse eines EFTA-Staates oder Mexikos angesehen werden können
+haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich
+eindeutig feststellen lassen, ob die Nachweise echt sind und ob die Erzeugnisse als
+Ursprungserzeugnisse eines EFTA-Staates oder Mexikos angesehen werden können
 und die übrigen Voraussetzungen dieses Anhangs erfüllt sind.
-6. Ist nach Ablauf von zehn Monaten nach dem Datum des Ersuchens um nachträgliche Prüfung noch keine Antwort erfolgt oder enthält die Antwort keine ausreichenden Angaben, um in der Lage zu sein, über die Echtheit des betreffenden Papiers oder den Ursprung der Erzeugnisse entscheiden zu können, so können die ersuchenden Zollbehörden die Gewährung der Präferenzbehandlung ablehnen, es sei
-denn, dass aussergewöhnliche Umstände vorliegen.
+6. Ist nach Ablauf von zehn Monaten nach dem Datum des Ersuchens um nachträgliche Prüfung noch keine Antwort erfolgt oder enthält die Antwort keine ausreichenden Angaben, um in der Lage zu sein, über die Echtheit des betreffenden Papiers
+oder den Ursprung der Erzeugnisse entscheiden zu können, so können die ersuchenden Zollbehörden die Gewährung der Präferenzbehandlung ablehnen, es sei denn,
+dass aussergewöhnliche Umstände vorliegen.
 Art. 32
 
 Streitbeilegung
@@ -2880,16 +3011,12 @@ Art. 33
 
 Vertraulichkeit
 
-Alle Angaben, die ihrer Natur nach vertraulich sind oder vertraulich mitgeteilt werden, fallen nach Massgabe der Rechtsvorschriften der Vertragsparteien unter die
-Geheimhaltungspflicht. Sie dürfen von den Behörden der Vertragsparteien nicht ohne ausdrückliche Zustimmung der Person oder Behörde, die die Angaben gemacht
+Alle Angaben, die ihrer Natur nach vertraulich sind oder vertraulich mitgeteilt
+werden, fallen nach Massgabe der Rechtsvorschriften der Vertragsparteien unter die
+Geheimhaltungspflicht. Sie dürfen von den Behörden der Vertragsparteien nicht
+ohne ausdrückliche Zustimmung der Person oder Behörde, die die Angaben gemacht
 hat, weitergegeben werden. Die Weitergabe ist zulässig, sofern die Zollbehörden
 oder die zuständige Regierungsbehörde im Einklang mit den anzuwendenden
-65
-
-0.632.315.631.1
-
-Zollbehandlung EFTA
-
 Rechtsvorschriften, insbesondere im Bereich des Datenschutzes, oder im Rahmen
 von Gerichtsverfahren dazu verpflichtet oder befugt ist.
 Art. 34
@@ -2904,7 +3031,13 @@ Art. 35
 Freizonen
 
 1. Die EFTA-Staaten und Mexiko treffen alle erforderlichen Massnahmen, um zu
-verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder
+verhindern, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförde66
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
+
+0.632.315.631.1
+
+rung zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort ausgetauscht oder
 anderen als den üblichen auf die Erhaltung ihres Zustands gerichteten Behandlungen
 unterzogen werden.
 2. Unbeschadet des Absatzes 1 stellen die zuständigen Behörden in Fällen, in denen
@@ -2923,7 +3056,8 @@ Unterausschuss
 1. Ein Unterausschuss des Gemischten Ausschusses für Zoll- und Ursprungsfragen
 wird hiermit eingesetzt.
 2. Der Unterausschuss tauscht Informationen aus, bespricht Entwicklungen, bereitet
-Stellungnahmen vor und koordiniert diese, trifft Vorbereitungen für technische Verbesserungen der Ursprungsregeln und berät den Gemischten Ausschuss betreffend:
+Stellungnahmen vor und koordiniert diese, trifft Vorbereitungen für technische
+Verbesserungen der Ursprungsregeln und berät den Gemischten Ausschuss betreffend:
 (a) der Ursprungsregeln und der Zusammenarbeit der Verwaltungen gemäss
 diesem Anhang;
 (b) anderen Angelegenheiten, womit der Unterausschuss vom Gemischten Ausschuss beauftragt wurde.
@@ -2932,13 +3066,6 @@ so schnell wie möglich zu klären.
 4. Der Unterausschuss hat dem Gemischten Ausschuss Bericht zu erstatten. Der
 Unterausschuss kann dem Gemischten Ausschuss Vorschläge im Zusammenhang
 mit seinen Tätigkeiten unterbreiten.
-
-66
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
-
-0.632.315.631.1
-
 5. Der Unterausschuss handelt in Übereinstimmung. Ein Vertreter eines EFTAStaates oder Mexikos hält abwechslungsweise für eine festgelegte Zeitdauer den
 Vorsitz des Unterausschusses. Der Vorsitzende wird beim ersten Zusammentreffen
 des Unterausschusses gewählt.
@@ -2947,7 +3074,13 @@ Ausschuss, vom Vorsitzenden des Unterausschusses oder auf Verlangen einer Vertra
 Mexiko oder einem EFTA-Staat stattfinden.
 7. Eine vom Vorsitzenden in Absprache mit den Vertragsparteien erstellte Tagesordnung wird den Vertragsparteien für jedes Zusammentreffen, in der Regel nicht
 später als zwei Wochen vor dem Zusammentreffen, zugestellt.
+
+67
+
+0.632.315.631.1
 Art. 37
+
+Zollbehandlung EFTA
 
 Erläuternde Anmerkungen
 
@@ -2958,18 +3091,18 @@ Art. 38
 
 Waren im Transit oder im Zollfreilager
 
-Die Vorschriften dieses Abkommens werden auf Waren angewendet, welche mit den
-Vorschriften dieses Anhangs übereinstimmen und welche sich zum Zeitpunkt des
-Inkrafttretens dieses Abkommens entweder im Transit oder in einem EFTA-Staat
-oder in Mexiko befinden oder sich zur vorübergehenden Lagerung unter Zollaufsicht in einem Zollfreilager oder in Freizonen befinden, vorausgesetzt den Zollbehörden des Einfuhrlandes wird innerhalb von sechs Monaten ab diesem Zeitpunkt
+Die Vorschriften dieses Abkommens werden auf Waren angewendet, welche mit
+den Vorschriften dieses Anhangs übereinstimmen und welche sich zum Zeitpunkt
+des Inkrafttretens dieses Abkommens entweder im Transit oder in einem EFTAStaat oder in Mexiko befinden oder sich zur vorübergehenden Lagerung unter Zollaufsicht in einem Zollfreilager oder in Freizonen befinden, vorausgesetzt den Zollbehörden des Einfuhrlandes wird innerhalb von sechs Monaten ab diesem Zeitpunkt
 eine von den Zollbehörden oder der zuständigen Regierungsbehörde des Ausfuhrlandes nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1, zusammen
-mit Unterlagen, welche belegen, dass die Waren unmittelbar befördert wurden, vorgelegt.
+mit Unterlagen, welche belegen, dass die Waren unmittelbar befördert wurden,
+vorgelegt.
 
-67
+68
 
 0.632.315.631.1
 
-Zollbehandlung EFTA
+Freihandelsabkommen zwischen den EFTA-Staaten und Mexiko
 
 Geltungsbereich des Übereinkommens am 1. Mai 2003
 Vertragsstaaten
@@ -2987,8 +3120,6 @@ Schweiz
 25. Juni
 29. Juni
 25. Juni
-
-68
 
 Inkrafttreten
 
@@ -3009,3 +3140,11 @@ Inkrafttreten
 2001
 2001
 2001
+
+69
+
+0.632.315.631.1
+
+70
+
+Zollbehandlung EFTA
