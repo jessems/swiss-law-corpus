@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordinanza del 25 ottobre 2006 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (OARE)"
 short: "OARE"
 lang: "it"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20080501-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -66,7 +66,7 @@ RS 946.10
 3
 RS 946.31
 4
-Nuovo testo giusta il n. 3 dell'all. all'O del 9 apr. 2008 sull’attestazione dell’origine non
+Nuovo testo giusta il n. 3 dell’all. all’O del 9 apr. 2008 sull’attestazione dell’origine non
 preferenziale delle merci (RS 946.31).
 
 1
@@ -83,34 +83,11 @@ Art. 4
 Saggio di garanzia massimo
 
 1 Il saggio di garanzia massimo è pari al 95 per cento dell’importo assicurato.
-2 Il saggio di garanzia massimo per il rischio del credere ai sensi dell’articolo 12
+2 ...5
+2bis Per l’assicurazione del credito di fabbricazione secondo l’articolo 3 capoverso 1
 
-capoverso 1 lettera d LARE è pari all’85 per cento. Può essere aumentato fino al 95
-per cento per:
-a.
-
-i debitori pubblici;
-
-b.
-
-le garanzie bancarie;
-
-c.
-
-buona solvibilità o credibilità particolare di un debitore privato, segnatamente se si tratta di imprese private che adempiono compiti pubblici (public utilities);
-
-d.
-
-operazioni di finanziamento connesse a esportazioni;
-
-e.
-
-esportazioni miste internazionali (multisourcing) in considerazione dell’atteggiamento di altri assicuratori di crediti all’esportazione;
-
-f.
-
-riassicurazioni.
-
+della legge federale del 20 marzo 20096 che completa temporaneamente le prestazioni assicurative dell’assicurazione svizzera contro i rischi delle esportazioni il
+saggio di garanzia massimo è pari all’80 per cento dell’importo assicurato.7
 3 Lo stipulante non può acquistare percentuali di garanzia.
 
 Art. 5
@@ -138,14 +115,7 @@ dell’ASRE.
 2 L’ASRE stabilisce i limiti entro i quali si può procedere a una selezione dei rischi
 
 nell’ambito delle offerte assicurative.
-
-2
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
 Art. 7
-
-946.101
 
 Impegno di massima dell’assicurazione
 
@@ -158,6 +128,22 @@ all’ASRE un impegno di massima riguardante l’assicurazione.
 
 l’impegno di massima, l’ASRE garantisce che, salvo cambiamenti
 importanti delle circostanze di fatto e della situazione giuridica, stipulerà l’assicurazione.
+
+5
+6
+7
+
+2
+
+Non è applicabile dal 1° mag. 2009 sino al 31 dic. 2011 (n. II della mod. del 22 apr. 2009
+- RU 2009 1625).
+RS 946.11
+Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° mag. 2009 con effetto sino al
+31 dic. 2011 (RU 2009 1625).
+
+Assicurazione svizzera contro i rischi delle esportazioni
+
+946.101
 
 3 L’impegno
 
@@ -214,13 +200,6 @@ stipulante.
 4 Se l’ASRE ha derogato dalla proposta o ha assoggettato l’assicurazione a oneri o
 
 condizioni, lo stipulante è tenuto a confermare l’accettazione da parte sua entro il
-
-3
-
-946.101
-
-Commercio con l'estero
-
 termine fissato dall’ASRE. Scaduto infruttuoso il termine impartito, la dichiarazione
 dell’ASRE non è più vincolante.
 Art. 11
@@ -230,9 +209,16 @@ Esame dei contratti
 1 Al di fuori di un evento assicurato, l’ASRE esamina i contratti relativi al negozio
 
 di base assicurato soltanto in fondati casi eccezionali.
-2 Lo stipulante sopporta i rischi legati a eventuali carenze del contratto relativo al
 
+3
+
+946.101
+
+Commercio con l'estero
+
+2 Lo stipulante sopporta i rischi legati a eventuali carenze del contratto relativo al
 negozio di base (rischio documentale), al diritto applicabile e al foro prorogato.
+
 Art. 12
 
 Valuta
@@ -301,16 +287,16 @@ Cambiamenti di circostanze
 1 Lo stipulante deve comunicare senza indugio all’ASRE i cambiamenti importanti
 
 delle basi su cui poggia il contratto di assicurazione.
+2 Se il contratto di assicurazione deve essere rettificato o adeguato, l’articolo 10
+
+capoversi 3 e 4 si applica per analogia. I dettagli sono definiti nelle condizioni
+generali di contratto.
 
 4
 
 Assicurazione svizzera contro i rischi delle esportazioni
 
 946.101
-
-2 Se il contratto di assicurazione deve essere rettificato o adeguato, l’articolo 10
-capoversi 3 e 4 si applica per analogia. I dettagli sono definiti nelle condizioni
-generali di contratto.
 
 Sezione 4: Premi
 Art. 15
@@ -369,11 +355,6 @@ i presupposti del verificarsi di un sinistro;
 b.
 
 la procedura di indennizzo;
-5
-
-946.101
-
-Commercio con l'estero
 
 c.
 
@@ -387,7 +368,12 @@ e.
 
 le competenze e gli obblighi relativi all’esercizio dei diritti;
 
+5
+
+946.101
 f.
+
+Commercio con l'estero
 
 i diritti dell’ASRE relativi all’incasso di crediti assicurati in caso di conversione del debito e di ristrutturazione.
 
@@ -403,7 +389,7 @@ listiche necessarie per la nomina nel consiglio d’amministrazione.
 
 conto del profilo dei requisiti e veglia affinché gli interessi della Confederazione
 siano adeguatamente rappresentati.
-3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19965 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
+3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19968 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
 
 Art. 19
 
@@ -432,7 +418,11 @@ Presentazione dei conti
 1 Il consiglio d’amministrazione definisce i principi di bilancio e di valutazione
 
 dell’ASRE. Le pertinenti disposizioni sulle finanze della Confederazione rappresentano l’esigenza minima.
-5
+2 I singoli principi contabili, i cambiamenti e le conseguenze di tali principi nonché
+
+il riferimento a norme contabili riconosciute e i valori di riferimento per le valutazioni devono essere specificati nell’allegato del conto annuale.
+
+8
 
 6
 
@@ -442,9 +432,6 @@ Assicurazione svizzera contro i rischi delle esportazioni
 
 946.101
 
-2 I singoli principi contabili, i cambiamenti e le conseguenze di tali principi nonché
-
-il riferimento a norme contabili riconosciute e i valori di riferimento per le valutazioni devono essere specificati nell’allegato del conto annuale.
 3 Vengono costituiti accantonamenti soltanto per gli obblighi in essere fondati su un
 
 evento verificatosi nel passato.
@@ -492,18 +479,18 @@ dei crediti coinvolti nel trattamento debitorio.
 4 I mancati proventi da interessi ed eventuali costi generati in caso di rimborso
 
 anticipato di averi nell’ambito di una conversione non vengono indennizzati.
-
-7
-
-946.101
 Art. 25
-
-Commercio con l'estero
 
 Modifica di accordi
 
 Il DFE può stipulare autonomamente modifiche di limitata rilevanza ad accordi di
 conversione dei debiti ai sensi dell’articolo 7 capoverso 1 LARE.
+
+7
+
+946.101
+
+Commercio con l'estero
 
 Sezione 9: Vigilanza
 Art. 26
@@ -540,48 +527,52 @@ Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
 
-6
-7
-8
+9
+10
+11
+12
+13
 
 8
 
 1.
 
-ordinanza del 15 giugno 19986 sulla garanzia dei rischi delle esportazioni;
+ordinanza del 15 giugno 19989 sulla garanzia dei rischi delle esportazioni;
 
 2.
 
-ordinanza del DFE del 18 novembre 20027 sulla quota minima di valore
+ordinanza del DFE del 18 novembre 200210 sulla quota minima di valore
 aggiunto svizzero per le garanzie dei rischi delle esportazioni;
 
 3.
 
-ordinanza del DFE del 1° dicembre 19988 sulla designazione di valute per
+ordinanza del DFE del 1° dicembre 199811 sulla designazione di valute per
 una garanzia supplementare di operazioni in valuta estera;
-
-[RU 1998 1624, 2000 187 art. 21 n. 10]
-[RU 2002 4347]
-[RU 1999 617]
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
-946.101
 
 4.
 
-ordinanza del DFE del 19 agosto 20029 concernente la classificazione dei
+ordinanza del DFE del 19 agosto 200212 concernente la classificazione dei
 Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni;
 
 5.
 
-ordinanza del DFE dell’8 marzo 199910 concernente la riscossione di tasse
+ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di tasse
 per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche;
+
+[RU 1998 1624, 2000 187 art. 21 n. 10]
+[RU 2002 4347]
+[RU 1999 617]
+[RU 2002 2782, 2004 1269]
+[RU 1999 1542]
+
+Assicurazione svizzera contro i rischi delle esportazioni
 
 6.
 
-ordinanza del DFE dell’8 marzo 199911 concernente la riscossione di una
+946.101
+
+ordinanza del DFE dell’8 marzo 199914 concernente la riscossione di una
 tassa minima per le garanzie dei rischi delle esportazioni.
 
 Art. 30
@@ -591,9 +582,9 @@ Modifica del diritto previgente
 Le seguenti ordinanze sono modificate come segue:
 1. Ordinanza del 14 giugno 19991 sull’organizzazione del Dipartimento federale
 dell’economia:
-Art. 15b12
+Art. 15b15
 ...
-2. Ordinanza del 19 dicembre 200313 sulla retribuzione dei quadri:
+2. Ordinanza del 19 dicembre 200316 sulla retribuzione dei quadri:
 Ingresso
 …
 Art. 1 lett. e
@@ -611,17 +602,24 @@ all’ASRE. L’ASRE può accordare aumenti del valore della commessa e altre mo
 il regime del diritto previgente e la cui validità non è ancora scaduta al momento
 dell’entrata in vigore della LARE, contratti di assicurazione di portata corrispondente alle assicurazioni date, sempre che le circostanze non abbiano subito cambiamenti
 importanti. L’ASRE tratta tali contratti secondo la legge federale del 26 settembre
-195814 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
+195817 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
 chieda che sia concluso un contratto conformemente al nuovo diritto.
-9
-8
-11
-12
-13
-14
+Art. 32
 
-[RU 2002 2782, 2004 1269]
-[RU 1999 1542]
+Istituzione dell’ASRE
+
+1 Gli attivi e i passivi nonché i diritti e gli obblighi di cui all’articolo 39 capoverso 3
+
+lettera a LARE vengono trasmessi all’ASRE con effetto al 1° gennaio 2007.
+2 Entro il 30 settembre 2007, l’ASRE presenta al Consiglio federale il bilancio
+
+iniziale al 1° gennaio 2007.
+
+14
+15
+16
+17
+
 [RU 1999 1543]
 RU 2006 4703
 RS 172.220.12. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -632,19 +630,9 @@ rischi delle esportazioni (RS 946.10).
 9
 
 946.101
-Art. 32
+Art. 33
 
 Commercio con l'estero
-
-Istituzione dell’ASRE
-
-1 Gli attivi e i passivi nonché i diritti e gli obblighi di cui all’articolo 39 capoverso 3
-
-lettera a LARE vengono trasmessi all’ASRE con effetto al 1° gennaio 2007.
-2 Entro il 30 settembre 2007, l’ASRE presenta al Consiglio federale il bilancio
-
-iniziale al 1° gennaio 2007.
-Art. 33
 
 Entrata in vigore
 
