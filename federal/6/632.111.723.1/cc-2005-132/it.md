@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090301-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° marzo 2009)
+del 27 gennaio 2005 (Stato 1° maggio 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -180,15 +180,9 @@ BUT
 291.80
 667.30
 
-345.65
-462.05
-858.60
-
-345.65
-462.05
-798.60
-
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
+283.75
+446.05
+928.70
 
 5
 6
@@ -196,18 +190,22 @@ BUT
 
 2
 
-Aggiornato dai n. I delle O del DFF del 26 feb. 2009, in vigore dal 1° feb. 2009
-(RU 2009 861) e dal 9 mar. 2009, in vigore dal 1° feb. 2009 (RU 2009 1079).
+283.75
+446.05
+868.70
+
+Aggiornato dai n. I delle O del DFF del 26 feb. 2009 (RU 2009 861) e dal 6 mag. 2009,
+in vigore dal 1° mag. 2009 (RU 2009 1839).
 RS 632.10, all.
-Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
-il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
-taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
-Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2).
+Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
+per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
+22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -271,11 +269,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-813.30
+926.90
 
 =
 
-1002.30
+820.20
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -336,14 +334,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1037.70
+1125.10
 
 =
 
-769.00
-
-5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
-interni.
+614.10
 
 3
 
@@ -351,6 +346,8 @@ interni.
 
 Tariffa doganale svizzera
 
+5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
+interni.
 6. In deroga alle cifre 3–5 di cui sopra, per le seguenti materie prime del latte sono
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
 tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
@@ -414,10 +411,6 @@ ex
 4029
 6010
 6021
-6028
-9019
-9022
-9023
 ex
 
 4
@@ -455,21 +448,17 @@ verso altri Paesi
 0
 0
 0
-0
-0
-0
-0
 
 215.15
 82.95a
 156.73
 43.23
-57.15
-57.15
-57.15
-57.15
-57.15
-57.15
+57.70
+57.70
+57.70
+57.70
+57.70
+57.70
 28.80
 17.17c
 17.09c
@@ -486,10 +475,6 @@ verso altri Paesi
 23.21c
 18.89c
 53.55c
-11.00c
-17.17c
-3.33c
-10.20c
 
 632.111.723.1
 
@@ -501,21 +486,13 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-Per le esportazioni
-verso altri Paesi
-
+6028
+9019
+9022
+9023
 9028
 9031
 9032
-
-0
-0
-0
-
-18.89c
-53.55c
-9.46c
-
 9033
 9034
 9038
@@ -531,7 +508,24 @@ verso altri Paesi
 0
 0
 0
+0
+0
+0
+0
+0
+0
+0
 
+Per le esportazioni
+verso altri Paesi
+
+11.00c
+17.17c
+3.33c
+10.20c
+18.89c
+53.55c
+9.46c
 0.77c
 11.00c
 11.00c
