@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20964/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/20965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -2109,7 +2109,7 @@ Hausbeamtin
 Betriebsleiter/in
 Technische/r Vizedirektor/in
 
-17–18
+17
 17–18
 
 a
