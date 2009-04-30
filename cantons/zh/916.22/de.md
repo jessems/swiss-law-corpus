@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.22"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/916.22-061.html"
+version: "2009-05-01"
+source: "https://zh.odat.ch/cc/916.22-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22668"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,11 +88,13 @@ Wer einen Markt, eine Ausstellung oder eine ähnliche Veranstaltung mit Tieren w
 
 # II. Sömmerungsvorschriften[^5]
 
-###### § 11a Gesundheitszustand
+###### § 11a Gesundheitszustand und Impfungen
 
 <sup>1</sup> Alle Klauentiere, die zum Zweck der Sömmerung auf Hirten- und Sömmerungsbetriebe (Alpen) getrieben werden, müssen gesund und frei von ansteckenden Krankheiten sein.[^2]
 
-<sup>2</sup> Schafe sind insbesondere daraufhin zu prüfen, ob sie hinken oder klinische Anzeichen von infektiöser Augenentzündung aufweisen. Herden mit hinkenden Schafen sind in den Herkunftsbestand zurückzuweisen, bevor sie sich mit anderen Herden mischen können.
+<sup>2</sup> Wiederkäuer müssen vor dem Auftrieb gegen Blauzungenkrankheit geimpft werden, sofern das Bundesrecht in diesem Jahr eine Impfung vorschreibt.[^6]
+
+<sup>3</sup> Schafe sind insbesondere daraufhin zu prüfen, ob sie hinken oder klinische Anzeichen von infektiöser Augenentzündung aufweisen. Herden mit hinkenden Schafen sind in den Herkunftsbestand zurückzuweisen, bevor sie sich mit anderen Herden mischen können.
 
 ###### § 11b Krankheitsverdacht
 
@@ -127,11 +129,11 @@ Werden Klauentiere mit Fahrzeugen ins Sömmerungsgebiet gebracht, dürfen sie ni
 
 Das Veterinäramt veröffentlicht regelmässig und in geeigneter Form Empfehlungen und Hinweise auf die bei der Sömmerung und dem Grenzweidegang zu beachtenden gesetzlichen Vorschriften.
 
-# III. Tierische Abfälle[^6]
+# III. Tierische Abfälle[^7]
 
 ###### § 12 Entsorgung
 
-Eine Vereinbarung im Sinne von § 8 des Kantonalen Tierseuchengesetzes[^7] ist auch für die Gemeinden und für Inhaberinnen und Inhaber von tierischen Abfällen, die diese nicht selber entsorgen, verbindlich.
+Eine Vereinbarung im Sinne von § 8 des Kantonalen Tierseuchengesetzes[^8] ist auch für die Gemeinden und für Inhaberinnen und Inhaber von tierischen Abfällen, die diese nicht selber entsorgen, verbindlich.
 
 ###### § 13 Einlieferung
 
@@ -145,11 +147,11 @@ Wer als Inhaberin oder Inhaber von tierischen Abfällen nicht selbst zur Entsorg
 
 ###### § 15 Kostentragung
 
-<sup>1</sup> Die nicht nach § 10 Abs. 1 des Kantonalen Tierseuchengesetzes[^7] dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massgabe der anfallenden Mengen verrechnet.
+<sup>1</sup> Die nicht nach § 10 Abs. 1 des Kantonalen Tierseuchengesetzes[^8] dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massgabe der anfallenden Mengen verrechnet.
 
 <sup>2</sup> Die Gemeinden verrechnen die ihnen gemäss Absatz 1 anfallenden Kosten und diejenigen zur Erhaltung und zum Betrieb der lokalen und regionalen Infrastruktur den Inhaberinnen und Inhabern von tierischen Abfällen. Sie können auf die vollständige Überwälzung der Entsorgungskosten verzichten, soweit dies im öffentlichen Interesse liegt oder wenn daraus ein unverhältnismässiger administrativer Aufwand entsteht. Die Kosten für das Abholen von tierischen Abfällen bei deren Inhaberinnen und Inhabern werden in jedem Fall verrechnet.
 
-# IV. Entschädigung und Beiträge[^6]
+# IV. Entschädigung und Beiträge[^7]
 
 ###### § 16 Entschädigung für Tierverluste
 
@@ -163,7 +165,7 @@ Tierverluste werden zu 90 Prozent des Schätzungswertes abgegolten, soweit der K
 
 <sup>3</sup> Ein Rekurs gegen den Schätzungsentscheid hat keine aufschiebende Wirkung auf die Ausmerzung verseuchter oder verdächtiger Tiere.
 
-###### § 17a[^8] Umtriebsentschädigung bei Boviner Virus-Diarrhoe (BVD)
+###### § 17a[^9] Umtriebsentschädigung bei Boviner Virus-Diarrhoe (BVD)
 
 <sup>1</sup> Tierhalterinnen und Tierhalter, die bei der Sömmerung 2008 gemäss Art. 174 b TSV[^3] oder während des Ausrottungsprogramms für BVD gemäss Art. 174 c TSV[^3] auf amtliche Anordnung hin ein mit BVD verseuchtes Tier schlachten oder töten müssen, erhalten vom Kanton eine Umtriebsentschädigung von Fr. 300 pro Tier.
 
@@ -189,7 +191,7 @@ Bei Selbstverschulden können die Kosten für tierseuchenpolizeiliche Massnahmen
 
 ###### § 21 Beiträge
 
-<sup>1</sup> Tierhalterinnen und Tierhalter leisten jährlich folgende Beiträge in den Tierseuchenfonds:[^9]
+<sup>1</sup> Tierhalterinnen und Tierhalter leisten jährlich folgende Beiträge in den Tierseuchenfonds:[^10]
 
 - 1. Für Haustiere der Rindergattung, Büffel und Bisons, älter als 2-jährig Fr. 1.80
 - 2. Für Haustiere der Rindergattung, Büffel und Bisons, von 4 Monaten bis 2-jährig Fr. 1.—
@@ -199,7 +201,7 @@ Bei Selbstverschulden können die Kosten für tierseuchenpolizeiliche Massnahmen
 - 6. Für Neuweltkameliden (Lamas, Alpakas) sowie in Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen Zootiere Fr. –.40
 - 7. Für Bienen, pro Volk Fr. 1.—
 
-<sup>2</sup> In Jahren, in denen gegen die Blauzungenkrankheit geimpft wird, erhöhen sich die Beiträge gemäss Abs. 1 Ziff. 1, 2, 3 und 5 um Fr. 5.[^10]
+<sup>2</sup> In Jahren, in denen gegen die Blauzungenkrankheit geimpft wird, erhöhen sich die Beiträge gemäss Abs. 1 Ziff. 1, 2 und 3 um Fr. 3 und diejenigen gemäss Ziff. 5 um Fr. 1.10.[^11]
 
 <sup>3</sup> Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
 
@@ -209,7 +211,7 @@ Bei Selbstverschulden können die Kosten für tierseuchenpolizeiliche Massnahmen
 
 <sup>6</sup> Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
 
-# V. Schlussbestimmungen[^6]
+# V. Schlussbestimmungen[^7]
 
 ###### § 22 Ausführungsbestimmungen
 
@@ -226,8 +228,9 @@ Die Gesundheitsdirektion regelt die Entschädigung der nebenamtlichen Vollzugsor
 [^3]: SR 916.401.
 [^4]: Aufgehoben durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In Kraft seit 1. April 2008.
 [^5]: Eingefügt durch RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft seit 1. August 2007.
-[^6]: Fassung gemäss RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft seit 1. August 2007.
-[^7]: LS 916.21.
-[^8]: Eingefügt durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In Kraft seit 1. April 2008.
-[^9]: Fassung gemäss RRB vom 18. Juli 2001 (OS 56, 619). In Kraft seit 1. September 2001.
-[^10]: Eingefügt durch RRB vom 28. Mai 2008 (OS 63, 246; ABl 2008, 846). In Kraft seit 1. Juli 2008.
+[^6]: Eingefügt durch RRB vom 31. März 2009 (OS 64, 126; ABl 2009, 547). In Kraft seit 1. Mai 2009.
+[^7]: Fassung gemäss RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft seit 1. August 2007.
+[^8]: LS 916.21.
+[^9]: Eingefügt durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In Kraft seit 1. April 2008.
+[^10]: Fassung gemäss RRB vom 18. Juli 2001 (OS 56, 619). In Kraft seit 1. September 2001.
+[^11]: Fassung gemäss RRB vom 31. März 2009 (OS 64, 126; ABl 2009, 547). In Kraft seit 1. Mai 2009.
