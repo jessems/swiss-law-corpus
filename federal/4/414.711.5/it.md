@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Ordinanza del DEFR del 4 luglio 2000 sull'ottenimento retroattivo del titolo di una scuola universitaria professionale (OORT)"
 short: "OORT"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20080101-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di una scuola universitaria professionale1
 
 414.711.5
 
-del 4 luglio 2000 (Stato 1° gennaio 2008)
+del 4 luglio 2000 (Stato 1° maggio 2009)
 
 Il Dipartimento federale dell’economia,
 vista la disposizione transitoria B capoverso 1 lettera c relativa alla modifica
@@ -83,50 +83,52 @@ Scuola universitaria
 
 pubblica educazione sul riconoscimento dei diplomi cantonali di scuole universitarie
 professionali, nell’edizione del 31 agosto 2004.
-Pratica professionale riconosciuta
+3 Presupposti per il rilascio di un titolo SUP nel campo della sanità di cui all’articolo 1
 
-Art. 28
-
-È riconosciuta come pratica professionale per titolari di un diploma di cui all’articolo
-1 capoverso 1 lettera a, un’attività professionale esercitata nel rispettivo campo
-professionale dopo aver conseguito un diploma STS, SSQEA, SSAA, SSED oppure
-EHL.
-Art. 39
-
-Corsi postdiploma di livello universitario
-
-Per i detentori di un diploma di cui all’articolo 1 capoverso 1 lettera a, i corsi postdiploma di livello universitario devono comprendere almeno 200 lezioni oppure
-10 punti di credito secondo il Sistema europeo di trasferimento dei crediti (European
-Credit Transfer System ECTS). Un punto di credito corrisponde ad un carico di lavoro
-di 25–30 ore secondo l’articolo 2 capoverso 2 delle direttive del 5 dicembre 200210
-del Consiglio delle SUP, nell’edizione del 1o aprile 2004, per l’attuazione della
-Dichiarazione di Bologna presso le scuole universitarie professionali e le alte scuole
-pedagogiche.
-Art. 4
-
-Presentazione della domanda
-
-1 La domanda deve menzionare il cognome, il nome, l’indirizzo, l’attinenza e la data
-
-di nascita del richiedente come pure le indicazioni relative al suo diploma, corso
-postdiploma e pratica professionale. La domanda dev’essere presentata all’Ufficio
-federale della formazione professionale e della tecnologia (Ufficio federale).11
-2 Alla domanda devono essere allegati i seguenti documenti originali o in copia
-autenticata:
-
+capoverso 1 lettera g LSUP sono:
 a.
 
-il diploma o il certificato delle note finali;
+aver conseguito uno dei seguenti diplomi o certificati:
+1. uno dei seguenti diplomi di una scuola riconosciuta dalla Croce Rossa
+Svizzera:
+– «dietista dipl.»,
+– «levatrice/ostetrica dipl.»/«ostetrico dipl.»,
+– «fisioterapista dipl.»,
+2. un certificato della Croce Rossa Svizzera di «ergoterapista dipl.» rilasciato al termine della procedura di riconoscimento del corrispondente
+diploma cantonale;
 
 b.
 
-certificati o altri documenti attestanti lo svolgimento di un’attività professionale quinquennale nel campo specifico oppure la frequenza di un corso
-postdiploma.12
+poter comprovare una pratica professionale riconosciuta (art. 2 cpv. 2) di
+almeno due anni; e
 
-3 L’Ufficio federale può richiedere se necessario altri documenti o informazioni
+c.
 
-suppletorie.
+poter comprovare la frequentazione di un corso postdiploma di livello universitario nel campo della sanità o un altro perfezionamento equivalente
+(art. 3 cpv. 2).8
 
+Art. 29
+
+Pratica professionale riconosciuta
+
+1 È riconosciuta come pratica professionale per titolari di un diploma di cui all’arti-
+
+colo 1 capoverso 1 lettera a, un’attività professionale esercitata nel rispettivo campo
+professionale dopo aver conseguito un diploma STS, SSQEA, SSAA, SSED oppure
+EHL.
+2 È riconosciuta come pratica professionale per i richiedenti del campo della sanità
+
+(art. 1 cpv. 3) un’attività professionale esercitata nel rispettivo campo professionale
+dopo il 1° giugno 200110.11
+Art. 312
+
+Estensione dei corsi postdiploma di livello universitario
+
+1 Per i detentori di un diploma di cui all’articolo 1 capoverso 1 lettera a, i corsi
+
+postdiploma di livello universitario devono comprendere almeno 200 lezioni oppure
+10 punti di credito secondo il Sistema europeo di trasferimento dei crediti (European
+Credit Transfer System, ECTS).
 8
 9
 10
@@ -136,23 +138,51 @@ suppletorie.
 
 2
 
+Introdotto dal n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
 Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-On pubblicate nella RU. Le direttive possono essere richieste presso l’Ufficio federale
-della formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna,
-oppure consultate all’indirizzo www.edk.ch.
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
+Entrata in vigore dell’O della Conferenza dei direttori cantonali della sanità
+(CDS) del 17 mag. 2001 concernente il riconoscimento dei diplomi cantonali delle scuole
+universitarie professionali nel campo della sanità (disponibile in tedesco e
+francese).
+Introdotto dal n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
+Nuovo testo giusta il n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
 
 Ottenimento retroattivo del titolo di una scuola universitaria professionale
 
-Art. 513
-
 414.711.5
+
+2 Per i richiedenti del campo della sanità il corso postdiploma di livello universitario
+
+deve comprendere almeno 200 lezioni oppure 10 punti di credito ECTS.
+3 Un punto di credito ECTS corrisponde a un carico di lavoro di 25–30 ore.
+
+Art. 413
+
+Domanda
+
+1 La domanda deve essere presentata all’Ufficio federale della formazione profes-
+
+sionale e della tecnologia.
+2 Essa deve includere:
+
+a.
+
+cognome, nome, indirizzo, luogo di attinenza e data di nascita del richiedente;
+
+b.
+
+indicazioni relative al diploma o certificato e, se necessario, alla pratica professionale, al corso postdiploma di livello universitario o a un altro corso di
+perfezionamento equivalente.
+
+3 La titolarità del diploma o del certificato, l’adempimento della pratica professionale
+richiesta, del corso postdiploma di livello universitario o di un altro corso di perfezionamento equivalente devono essere comprovati mediante i documenti originali o
+in copia autenticata.
+
+Art. 514
 
 Esame delle domande e decisione
 
@@ -161,7 +191,7 @@ Esame delle domande e decisione
 dubbi inerenti alla pratica professionale annunciata.
 2 L’Ufficio federale decide sul rilascio del titolo SUP.
 
-Art. 614
+Art. 615
 Art. 7
 
 Titolo
@@ -169,9 +199,36 @@ Titolo
 1 Al richiedente viene rilasciata l’autorizzazione a portare il rispettivo titolo di una
 
 scuola universitaria professionale in virtù della disposizione transitoria A relativa alla
-modifica del 14 settembre 2005 dell’OSUP.15
+modifica del 14 settembre 2005 dell’OSUP.16
 2 Con il rilascio del titolo SUP, il detentore non è più autorizzato a portare il precedente titolo relativo al diploma conseguito ai sensi dell’articolo 1 capoverso 1
-lettera a.16
+lettera a.17
+13
+14
+
+15
+
+16
+17
+
+Nuovo testo giusta il n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
+Nuovo testo giusta il n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+Abrogato dal n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+
+3
+
+414.711.5
+
+Scuola universitaria
+
 3 L’Ufficio federale tiene un elenco delle persone che portano un titolo di scuola
 
 universitaria professionale ottenuto in virtù della presente ordinanza.
@@ -185,7 +242,7 @@ versitaria professionale.
 2 Egli presenta la domanda per il rilascio del diploma unitamente a quella del titolo.
 3 Egli paga le spese per il rilascio del diploma.
 
-Art. 917
+Art. 918
 
 Disposizione transitoria
 
@@ -198,31 +255,10 @@ Art. 10
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
-13
 
-14
-
-15
-16
-17
-
-Nuovo testo giusta il n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e
-l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
-extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
-Abrogato dal n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
-di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
-effetto dal 1° gen. 2008 (RU 2007 4525).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-
-3
-
-414.711.5
+18
 
 4
 
-Scuola universitaria
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
