@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordonnance du 11 septembre 1996 relative à la création et à la gestion des hautes écoles spécialisées (Ordonnance sur les hautes écoles spécialisées, OHES)"
 short: "OHES"
 lang: "fr"
-version: "2007-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20070515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20070515-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des hautes écoles spécialisées
 414.711
 
 (Ordonnance sur les hautes écoles spécialisées, OHES)
-du 11 septembre 1996 (Etat le 15 mai 2007)
+du 11 septembre 1996 (Etat le 1er mai 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, 19, al. 2, et 23 de la loi fédérale du 6 octobre 1995 sur les hautes
@@ -136,7 +136,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 
-Hautes écoles spécialisées - O
+Hautes écoles spécialisées – O
 
 414.711
 
@@ -272,7 +272,7 @@ périodicités et les délais.
 
 4
 
-Hautes écoles spécialisées - O
+Hautes écoles spécialisées – O
 
 Chapitre 2
 Section 1
@@ -282,7 +282,7 @@ Art. 14
 
 Subventions fédérales
 Droit aux subventions16
-...17
+…17
 (art. 15 et art. 18, al. 2, LHES)18
 
 En approuvant la création et la gestion d’une haute école spécialisée, il faut aussi
@@ -395,7 +395,7 @@ Introduite par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv
 Introduite par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
 
-Hautes écoles spécialisées - O
+Hautes écoles spécialisées – O
 
 414.711
 
@@ -405,7 +405,7 @@ a.
 
 la mise en place de mesures de perfectionnement didactique et méthodologique destinées aux enseignants ;
 
-b. 24 l’encouragement de la relève scientifique.
+b.24 l’encouragement de la relève scientifique.
 3 Les subventions sont calculées sur la base des coûts d’exploitation de ce domaine,
 
 conformément à l’art. 15, al. 1.
@@ -520,7 +520,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 1358).
 
-Hautes écoles spécialisées - O
+Hautes écoles spécialisées – O
 
 414.711
 
@@ -604,7 +604,7 @@ Haute école
 
 Art. 2134
 
-Chapitre 335 ...
+Chapitre 335 …
 Art. 22
 
 Chapitre 4
@@ -637,7 +637,7 @@ ment.
 2 Elle peut établir des contacts avec tous les organes compétents en matière de poli-
 
 tique des hautes écoles et de recherche.
-3 ...37
+3 …37
 
 34
 35
@@ -651,7 +651,7 @@ Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 Abrogé par le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 
-Hautes écoles spécialisées - O
+Hautes écoles spécialisées – O
 
 Section 238
 
@@ -720,7 +720,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2005 (RO 2005 4645).
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
 l’OFFT, en vigueur depuis le 1er août 2006 (RS 412.109.3).
 RS 412.109.3
-Introduite par le ch. I de l'O du 2 mai 2007 (RO 2007 2065).
+Introduite par le ch. I de l’O du 2 mai 2007 (RO 2007 2065).
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1358).
 
@@ -755,12 +755,6 @@ Titres protégés
 obtenu dans les domaines d’études selon l’art. 1, al. 1, let. a à g de la LHES un
 diplôme d’une haute école spécialisée selon l’ancien droit sont autorisées, suivant le
 domaine, à porter les titres protégés ci-après:
-
-43
-44
-
-12
-
 a.
 
 ingénieur HES/Ingénieure HES;
@@ -785,6 +779,14 @@ f.
 
 informaticien de gestion HES/Informaticienne de gestion HES;
 
+fbis.45 juriste d’entreprise HES;
+
+43
+44
+45
+
+12
+
 g.
 
 designer HES;
@@ -797,6 +799,15 @@ i.
 
 infirmier diplômé HES/Infirmière diplômée HES;
 
+RO 2005 4645
+RS 414.71 in fine
+Introduite par le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1499).
+
+Hautes écoles spécialisées – O
+
+414.711
+
 j.
 
 expert diplômé HES en santé et en soins/Experte diplômée HES en santé et
@@ -806,14 +817,7 @@ k.
 
 homme sage-femme diplômé HES/Sage-femme diplômée HES;
 
-RO 2005 4645
-RS 414.71 in fine
-
-Hautes écoles spécialisées - O
-
 l.
-
-414.711
 
 physiothérapeute diplômé HES/Physiothérapeute diplômée HES;
 
@@ -832,7 +836,7 @@ médicale diplômée HES.
 2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES, ont
 obtenu dans les domaines selon l’art. 1, al. 1, let. h à k de la LHES un diplôme d’une
 haute école spécialisée selon l’ancien droit sont autorisées, suivant le domaine, à
-porter les titres protégés en vertu de l’arrêté du 25 octobre 2001 du Conseil des hautes écoles spécialisées45 (annexe du R du 10 juin 1999 de la Conférence suisse des
+porter les titres protégés en vertu de l’arrêté du 25 octobre 2001 du Conseil des hautes écoles spécialisées46 (annexe du R du 10 juin 1999 de la Conférence suisse des
 directeurs cantonaux de l’instruction publique [CDIP] concernant la reconnaissance
 des diplômes cantonaux des hautes écoles spécialisées).
 3 Le titre protégé peut être assorti de la mention «diplômé» ou «diplômée». Il peut
@@ -844,10 +848,15 @@ B
 Titres supplémentaires
 1 Les personnes qui, avant l’entrée en vigueur de la modification du 14 septembre
 
-2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES46, ont
+2005 de l’ordonnance sur les hautes écoles spécialisées, ou conformément à la disposition transitoire A dans la modification du 17 décembre 2004 de la LHES47, ont
 obtenu un diplôme d’une haute école spécialisée selon l’ancien droit sont autorisées
 à porter, à partir du 1er janvier 2009, en plus des titres prévus par la disposition transitoire A dans la modification du 14 septembre 2005 de l’ordonnance sur les hautes
 écoles spécialisées, les titres protégés ci-après:
+
+46
+
+47
+
 a.
 
 «Bachelor of Science [nom de la HES] en [désignation de la filière d’études]
@@ -860,16 +869,9 @@ b.
 avec orientation en [désignation de l’orientation]» (abréviation: BA [nom de
 la HES]).
 
-2 Les hautes écoles spécialisées décident de l’attribution des titres selon l’al. 1, let. a
-et b, aux diplômes HES obtenus en vertu de l’ancien droit.
-
-45
-
-46
-
 Non publié au RO, cet arrêté peut être obtenu auprès de l’Office fédéral de la formation
-professionnelle et de la technologie (OFFT), Effingerstrasse 27, 3003 Berne,
-et consulté sur le site www.bbt.admin.ch.
+professionnelle et de la technologie (OFFT), Effingerstrasse 27, 3003 Berne, et consulté
+sur le site www.bbt.admin.ch.
 RS 414.71 in fine
 
 13
@@ -877,6 +879,9 @@ RS 414.71 in fine
 414.711
 
 Haute école
+
+2 Les hautes écoles spécialisées décident de l’attribution des titres selon l’al. 1, let. a
+et b, aux diplômes HES obtenus en vertu de l’ancien droit.
 
 C
 Perfectionnement
@@ -894,7 +899,7 @@ Aides financières
 1 Le crédit annuel disponible pour les aides financières prévues par la disposition C
 
 de la disposition transitoire relative à la modification du 17 décembre 2004 de la
-LHES47 est réparti comme suit:
+LHES48 est réparti comme suit:
 a.
 
 90 % au moins des aides financières sont affectés à la couverture des frais
@@ -927,25 +932,25 @@ musique, arts de la scène et autres arts ainsi que linguistique appliquée: coe
 domaine, de l’enseignement ainsi que de la recherche appliquée et du développement, et 40 % au plus des coûts des projets et des mesures de qualification.
 4 Les demandes d’aides financières doivent être adressées à l’office.
 
-47
+48
 
 14
 
 RS 414.71 in fine
 
-Hautes écoles spécialisées - O
+Hautes écoles spécialisées – O
 
 414.711
-Annexe48
+Annexe49
 (art. 11)
 
 Objectifs fixés par la Confédération
 Les objectifs fixés par le Conseil fédéral servent à définir le développement, à
 l’échelle nationale, des hautes écoles spécialisées, au sens de l’art. 1 LHES en tenant
-compte de la politique nationale en matière de hautes écoles et de recherche49.
+compte de la politique nationale en matière de hautes écoles et de recherche50.
 
-48
 49
+50
 
 1.
 
@@ -958,7 +963,8 @@ filières des cycles bachelor et master.
 
 Les hautes écoles spécialisées consolident leur rôle particulier de promoteur
 d’innovations à l’interface de la pratique professionnelle ainsi que de la
-science. Elles renforcent leur coopération avec les milieux issus de la pratique et les hautes écoles, mettent en réseau leurs activités de recherche et assurent le transfert, dans la pratique, des résultats de ces dernières.
+science. Elles renforcent leur coopération avec les milieux issus de la pratique et les hautes écoles, mettent en réseau leurs activités de recherche et
+assurent le transfert, dans la pratique, des résultats de ces dernières.
 
 3.
 

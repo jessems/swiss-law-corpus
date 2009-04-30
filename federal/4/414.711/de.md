@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Verordnung vom 11. September 1996 über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)"
 short: "FHSV"
 lang: "de"
-version: "2007-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20070515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20070515-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 414.711
 
 (Fachhochschulverordnung, FHSV)
-vom 11. September 1996 (Stand am 15. Mai 2007)
+vom 11. September 1996 (Stand am 1. Mai 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 1, 19 Absatz 2 und 23 des Fachhochschulgesetzes
@@ -112,8 +112,7 @@ die Bildungsinhalte vergleichbar sind; und
 
 d.
 
-der Bildungsgang neben theoretischen auch praktische Qualifikationen
-umfasst.
+der Bildungsgang neben theoretischen auch praktische Qualifikationen umfasst.
 
 3 Völkerrechtliche Verträge bleiben vorbehalten.
 
@@ -163,7 +162,7 @@ schaften der Fachhochschulen stellen eine transparente Preisgestaltung sicher.
 
 2. Abschnitt:
 Kriterien für die Errichtung und Führung einer Fachhochschule
-Art. 8-914
+Art. 8–914
 Art. 10
 
 Qualitätskontrolle und Evaluation
@@ -254,7 +253,7 @@ Fristen fest.
 1. Abschnitt: Anerkennung der Beitragsberechtigung15
 Art. 14
 
-...16
+…16
 (Art. 15 und 18 Abs. 2 FHSG)17
 
 Mit der Genehmigung zur Errichtung und Führung einer Fachhochschule wird festgelegt, für welche Studiengänge und Forschungsbereiche die Fachhochschule Bundesbeiträge erhält.
@@ -554,7 +553,7 @@ Fachhochschulverordnung
 
 Art. 2133
 
-3. Kapitel:34 ...
+3. Kapitel:34 …
 Art. 22
 
 4. Kapitel: Vollzug
@@ -585,7 +584,7 @@ das Departement unterliegt.
 kann zu allen hochschul- und forschungspolitischen Organen selbständig
 Kontakte aufnehmen.
 
-3 ...36
+3 …36
 
 2. Abschnitt:37 Gebühren
 Art. 2538
@@ -703,10 +702,8 @@ A
 Geschützte Titel
 1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
-schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 200443 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1
-Buchstaben a–g FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben
-hat, darf je nach Bereich folgende geschützte Titel führen:
+schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom 17. Dezember 200443 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1 Buchstaben a–g FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben hat, darf
+je nach Bereich folgende geschützte Titel führen:
 a.
 
 Ingenieurin FH/Ingenieur FH;
@@ -731,6 +728,7 @@ f.
 
 Wirtschaftsinformatikerin FH/Wirtschaftsinformatiker FH;
 
+fbis.44 Wirtschaftsjuristin FH/Wirtschaftsjurist FH;
 g.
 
 Designerin FH/Designer FH;
@@ -767,11 +765,9 @@ für medizinisch-technische Radiologie FH.
 
 2 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
-schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 2004 des FHSG in den Bereichen nach Artikel 1 Absatz 1 Buchstaben
-h–k FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben hat, darf je
-nach Bereich die geschützten Titel gemäss dem Beschluss des Fachhochschulrates
-vom 25. Oktober 200144 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
+schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom 17. Dezember 2004 des FHSG in den Bereichen nach Artikel 1 Absatz 1 Buchstaben h–k
+FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben hat, darf je nach
+Bereich die geschützten Titel gemäss dem Beschluss des Fachhochschulrates vom
 
 42
 43
@@ -781,15 +777,15 @@ vom 25. Oktober 200144 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
 
 AS 2005 4645
 SR 414.71 in fine
-Nicht in der AS veröffentlicht. Der Beschlusstext kann beim Bundesamt für
-Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und
-unter www.bbt.admin.ch eingesehen werden.
+Eingefügt durch Ziff. I der V vom 25. März 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1499).
 
 Fachhochschulverordnung
 
 414.711
 
-vom 10. Juni 1999 über die Anerkennung kantonaler Fachhochschuldiplome) führen.
+25. Oktober 200145 (Anhang des R der Erziehungsdirektorenkonferenz [EDK] vom
+10. Juni 1999 über die Anerkennung kantonaler Fachhochschuldiplome) führen.
 3 Dem geschützten Titel kann der Zusatz «diplomierte»/«diplomierter» vorangestellt
 
 werden. Ebenso kann der Titel durch die Angabe des Studiengangs ergänzt werden.
@@ -800,7 +796,7 @@ Zusätzliche Titel
 1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
 schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 200445 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
+17. Dezember 200446 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
 folgende geschützte Titel führen:
 a.
 
@@ -830,6 +826,11 @@ Fachhochschulen verteilt.
 
 45
 
+46
+
+Nicht in der AS veröffentlicht. Der Beschlusstext kann beim Bundesamt für
+Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und
+unter www.bbt.admin.ch eingesehen werden.
 SR 414.71 in fine
 
 13
@@ -843,7 +844,7 @@ Finanzhilfen
 1 Der jährlich zur Verfügung stehende Kredit für die Finanzhilfen gemäss Bestim-
 
 mung C der Übergangsbestimmungen zur Änderung des FHSG vom 17. Dezember
-200446 wird wie folgt aufgeteilt:
+200447 wird wie folgt aufgeteilt:
 a.
 
 Mindestens 90 Prozent entfallen auf Beiträge an die Betriebskosten für Lehre sowie angewandte Forschung und Entwicklung und höchstens 10 Prozent
@@ -876,7 +877,7 @@ Musik, Theater und andere Künste sowie angewandte Linguistik: Faktor 2.
 ten für Lehre und für angewandte Forschung und Entwicklung je Bereich und höchstens 40 Prozent der Kosten für Projekte und Qualifizierungsmassnahmen.
 4 Gesuche um Finanzhilfen sind beim Bundesamt einzureichen.
 
-46
+47
 
 14
 
@@ -885,14 +886,14 @@ SR 414.71 in fine
 Fachhochschulverordnung
 
 414.711
-Anhang47
+Anhang48
 (Art. 11)
 
 Zielvorgaben des Bundes
-Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik48.
+Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik49.
 
-47
 48
+49
 
 1.
 
