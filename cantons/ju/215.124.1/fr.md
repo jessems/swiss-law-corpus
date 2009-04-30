@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "215.124.1"
 title: "Loi introductive à la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/45609/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/45613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8510"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ agricole
 
 Art. 3 1 Sont soumises aux dispositions sur les entreprises agricoles les
 unités qui servent de base à la production agricole et qui exigent au moins les
-six dixièmes d'une unité de main-d'œuvre standard.13)
+trois quarts d'une unité de main-d'œuvre standard.13)
 2
 
 Par conditions locales au sens du droit fédéral, il faut entendre la situation
@@ -402,7 +402,12 @@ Texte inséré dans ladite loi
 1 août 2001
 13)
 Nouvelle teneur selon le ch. l de la loi du 16 décembre 2005, en vigueur depuis le
-1er janvier 2006
+1er janvier 2006. Nouvelle teneur selon le ch. l de la loi du 18 février 2009, en vigueur
+depuis le 1er mai 2009
 2)
 
 7
+
+215.124.1
+
+8
