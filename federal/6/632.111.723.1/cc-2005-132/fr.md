@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090301-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er mars 2009)
+du 27 janvier 2005 (Etat le 1er mai 2009)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -164,17 +164,23 @@ BUT
 291,80
 607,30
 
-345,65
-462,05
-798,60
+283,75
+446,05
+868,70
 
 0,00
-00,00
+0,00
 60,00
 
-345,65
-462,05
-858,60
+283,75
+446,05
+928,70
+
+5
+6
+7
+
+2
 
 (eUE = cUE + d )
 
@@ -184,26 +190,19 @@ BUT
 
 (e monde = c monde + d )
 
-3. Les taux suivants sont applicables aux produits de base dont le rapport de la
-graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
-
-5
-6
-7
-
-2
-
-Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861) et du 9 mars
-2009, en vigueur depuis le 1er fév. 2009 (RO 2009 1079).
+Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861) et du 6 mai 2009,
+en vigueur depuis le 1er mai 2009 (RO 2009 1839).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
-de lait écrémé, la poudre de lait entier et le beurre reprises dans le protocole no 2
-du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
+de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
+22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
 
 632.111.723.1
 
 Taux des contributions à l'exportation de produits agricoles de base
 
+3. Les taux suivants sont applicables aux produits de base dont le rapport de la
+graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 Exportations vers les Etats membres de l’UE
 
 Taux graisse du lait UE =
@@ -268,11 +267,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-813,30
+926,90
 
 =
 
-1002,30
+820,20
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -334,14 +333,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1037,70
+1125,10
 
 =
 
-769,00
-
-5. Les taux des contributions à l’exportation calculés sont réduits du montant des
-aides intérieures.
+614,10
 
 3
 
@@ -349,6 +345,8 @@ aides intérieures.
 
 Tarif douanier suisse
 
+5. Les taux des contributions à l’exportation calculés sont réduits du montant des
+aides intérieures.
 6. En dérogation aux ch. 3 à 5, les taux suivants sont valables pour les matières de
 base du lait ci-après, pour autant que le produit agricole transformé présente une
 teneur en eau de plus de 60 % en poids et soit exporté vers un Etat membre de l’UE:
@@ -415,11 +413,6 @@ ex
 4021
 4029
 6010
-6021
-6028
-9019
-9022
-9023
 ex
 
 4
@@ -449,22 +442,17 @@ ex
 0
 0
 0
-0
-0
-0
-0
-0
 
 215.15
 82.95a
 156.73
 43.23
-57.15
-57.15
-57.15
-57.15
-57.15
-57.15
+57.70
+57.70
+57.70
+57.70
+57.70
+57.70
 28.80
 17.17c
 17.09c
@@ -480,11 +468,6 @@ ex
 53.55c
 23.21c
 18.89c
-53.55c
-11.00c
-17.17c
-3.33c
-10.20c
 
 632.111.723.1
 
@@ -497,27 +480,17 @@ Pour les exportations vers les Pour les exportations
 Etats membres de l’UE
 vers les autres pays
 
+6021
+6028
+9019
+9022
+9023
 9028
 9031
 9032
 9033
 9034
 9038
-
-0
-0
-0
-0
-0
-0
-
-18.89c
-53.55c
-9.46c
-0.77c
-11.00c
-11.00c
-
 1703. 1010
 1090
 9010
@@ -527,7 +500,29 @@ vers les autres pays
 0
 0
 0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 
+53.55c
+11.00c
+17.17c
+3.33c
+10.20c
+18.89c
+53.55c
+9.46c
+0.77c
+11.00c
+11.00c
 53.55c
 10.50c
 53.55c
