@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/119655/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/119658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 1
 
@@ -136,7 +136,7 @@ I. Art und Umfang
 Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner des Hilfesuchenden
 Familienangehörigen nicht ausreichen.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 3
 
@@ -159,9 +159,8 @@ Soziales
 Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
-der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien*) in
-der Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen 12/05 und 12/07. Vorbehalten bleiben begründete Abweichungen
-im Einzelfall.14
+der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
+der Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen 12/05, 12/07 und 12/08*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.15
 2 Nicht zur Anwendung gelangt die in den SKOS-Richtlinien vorgesehene Teuerungsanpassung. Über diese entscheidet jeweils der
 Regierungsrat.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung der SKOS-Richtlinien.
@@ -231,7 +230,7 @@ c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
 d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe,
 die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 5
 
@@ -320,7 +319,7 @@ die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 7
 
@@ -395,19 +394,19 @@ die erforderlichen Angaben und Unterlagen enthalten, deren Umfang
 die Sicherheitsdirektion11 bestimmt. Diese kann Einblick in die Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
 
 E. Schlussbestimmungen
-§ 41. Bestehende private Heime, die nach neuem Recht einer Be- Betriebstriebsbewilligung bedürfen, haben innert sechs Monaten seit Inkraft- bewilligungen
+§ 41. Bestehende private Heime, die nach neuem Recht einer BetriebsBetriebsbewilligung bedürfen, haben innert sechs Monaten seit In- bewilligungen
 private
-treten dieser Verordnung bei der Sicherheitsdirektion11 um eine Bewil- für
+krafttreten dieser Verordnung bei der Sicherheitsdirektion11 um eine für
 Heime;
-ligung nachzusuchen.
+Bewilligung nachzusuchen.
 Übergangsfrist
 § 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kos- Vorläufige
 tentragung für wirtschaftliche Hilfe nach neuem Recht auf sie über- Hilfepflicht
-Streitiggeht, bleibt die bisher unterstützungspflichtige Gemeinde bis zum Ent- bei
+Streitiggeht, bleibt die bisher unterstützungspflichtige Gemeinde bis zum bei
 keiten
 11
 5
-scheid der Sicherheitsdirektion gemäss § 9 lit. e des Gesetzes
+Entscheid der Sicherheitsdirektion gemäss § 9 lit. e des Gesetzes
 vorläufig hilfepflichtig.
 § 43. 1 Die Rückerstattung von Unterstützungen, die auf Grund Bisherige
 des Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, Untererfolgt nach neuem Recht, sofern das bisherige Recht für den Betrof- stützungen;
@@ -424,7 +423,7 @@ Rechts
 b. die Verordnung über die Armenfürsorge für Kantonsfremde und
 für auswärtige Kantonsbürger vom 1. November 1928,
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 9
 
@@ -467,6 +466,8 @@ In Kraft seit 1. Januar 2007.
 seit 1. September 2008.
 14 Fassung gemäss RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
 seit 1. September 2008.
+15 Fassung gemäss RRB vom 18. März 2009 (OS 64, 123; ABl 2009, 509). In Kraft
+seit 1. Mai 2009.
 2
 
 10
