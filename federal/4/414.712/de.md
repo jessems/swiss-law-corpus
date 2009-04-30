@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Verordnung des WBF vom 2. September 2005 über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen"
 lang: "de"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20051005-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Titel an Fachhochschulen
 
 414.712
 
-vom 2. September 2005 (Stand am 4. Oktober 2005)
+vom 2. September 2005 (Stand am 1. Mai 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 7 Absatz 3, 8 Absatz 2 Buchstaben a und c und
@@ -116,7 +116,7 @@ b.
 der FH]).
 
 Nicht in der AS veröffentlicht. Die Richtlinien können beim Bundesamt für
-Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen und auf
+Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern bezogen und auf
 der Website der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 (www.edk.ch) eingesehen werden.
 
@@ -169,16 +169,19 @@ Diese Verordnung tritt am 5. Oktober 2005 in Kraft.
 
 Hochschule
 
-Anhang
-(Art. 1)
+Anhang3
+(Art. 2)
 
 Fachbereiche und Bachelorstudiengänge
-Fachbereiche (Field of Study)
+Fachbereiche (Fields of Study)
 
-Bachelorstudiengänge (Bachelor Degree Courses)
+Bachelorstudiengänge (Bachelor Degree Programmes)
 
-Technik und InformationsElektrotechnik (Electrical Engineering)
-technologie (Engineering and IT) Automobiltechnik (Automobile Engineering)
+Technik und Informationstechnologie
+(Engineering and IT)
+
+Elektrotechnik (Electrical Engineering)
+Automobiltechnik (Automotive Engineering)
 Gebäudetechnik (Energy and Building Technology)
 Maschinentechnik (Mechanical Engineering)
 Mikrotechnik (Microengineering)
@@ -187,8 +190,11 @@ Informatik (Computer Science)
 Telekommunikation (Telecommunications)
 Systemtechnik (Systems Engineering)
 Wirtschaftsingenieurwesen (Engineering and Management)
-Architektur, Bau- und Planungswesen (Architecture, Building
-Engineering and Planning)
+
+Architektur, Bau- und
+Planungswesen
+(Architecture, Construction
+and Planning)
 
 Architektur (Architecture)
 Raumplanung (Spatial Planning)
@@ -205,12 +211,12 @@ Biotechnologie (Biotechnology)
 Lebensmitteltechnologie (Food Technology)
 Life Technologies
 Umweltingenieurwesen (Environmental Engineering)
-Oenologie (Oenology)
+Önologie (Oenology)
 
 Land- und Forstwirtschaft
 (Agriculture and Forestry)
 
-Landwirtschaft (Agriculture)
+Agronomie (Agronomy)
 Forstwirtschaft (Forestry)
 
 Wirtschaft und Dienstleistungen
@@ -218,6 +224,7 @@ Wirtschaft und Dienstleistungen
 Services)
 
 Betriebsökonomie (Business Administration)
+Wirtschaftsrecht (Business Law)
 Facility Management
 Hotellerie (Hospitality Management)
 Tourismus (Tourism)
@@ -225,24 +232,28 @@ Wirtschaftsinformatik (Business Information Technology)
 Information und Dokumentation (Information Science)
 Kommunikation (Communication)
 
+3
+
 4
+
+Fassung gemäss Ziff. I der V des EVD vom 17. März 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1503).
 
 Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
 
 414.712
 
-Fachbereiche (Field of Study)
+Fachbereiche (Fields of Study)
 
-Bachelorstudiengänge (Bachelor Degree Courses)
+Bachelorstudiengänge (Bachelor Degree Programmes)
 
 Design
 
-Visuelle Kommunikation (Visual Communication)
+visuelle Kommunikation (Visual Communication)
 Produkt- und Industriedesign (Product and Industrial
 Design)
 Innenarchitektur (Interior Design)
-Konservierung-Restaurierung (Conservation and
-Restoration)
+Konservierung (Conservation)
 
 Gesundheit (Health)
 
@@ -250,43 +261,32 @@ Pflege (Nursing)
 Physiotherapie (Physiotherapy)
 Ergotherapie (Occupational Therapy)
 Hebamme (Midwifery)
-Ernährungsberatung (Nutrition counselling)
+Ernährung und Diätetik (Nutrition and Dietetics)
 
-Soziale Arbeit (Social Work)
+soziale Arbeit (Social Work)
 
-Sozialarbeit (Social Work)
-Sozialpädagogik (Social Pedagogy)
-Soziokulturelle Animation (Socio-cultural Animation)
-Allgemeine soziale Arbeit (General Social Work)
+soziale Arbeit (Social Work)
 
-Musik, Theater und andere
-Künste (Music, Theatre and
-other Arts)
+Musik, Theater und
+andere Künste
+(Music, Theatre and other Arts)
 
-Instrumentale und vokale Musikpädagogik (Instrumental
-and Vocal Music Pedagogy)
-Interpretation und Performance (Interpretation and
-Performance)
-Schulmusik und Kirchenmusik (School and Church Music)
-Dirigieren (Conducting)
-Spezialbereiche Musik (Music Specialities)
-Theaterschaffende als darstellende Künstler/innen (Acting)
-Theaterschaffende als leitende Künstler/innen (Theatre
-Direction)
-Bildende Kunst (Fine Arts)
-Lehrberufe für Gestaltung und Kunst (Teaching in Design
-and Art)
+Musik (Music)
+Musik und Bewegung (Music and Movement)
+Theater (Theatre)
+bildende Kunst (Fine Arts)
+Vermittlung von Kunst und Design
+(Art and Design Communication)
 
-Angewandte Psychologie
+angewandte Psychologie
 (Applied Psychology)
 
-Angewandte Psychologie (Applied Psychology)
+angewandte Psychologie (Applied Psychology)
 
-Angewandte Linguistik
+angewandte Linguistik
 (Applied Linguistics)
 
-Übersetzen (Translating)
-Dolmetschen (Interpreting)
+Übersetzen (Translation)
 
 5
 

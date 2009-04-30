@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali"
 lang: "it"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20051005-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 concernente i cicli di studio, gli studi postdiploma e i titoli
 delle scuole universitarie professionali
-del 2 settembre 2005 (Stato 4 ottobre 2005)
+del 2 settembre 2005 (Stato 1° maggio 2009)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 7 capoverso 3, 8 capoverso 2 lettere a e c nonché 16 capoverso 3 della
@@ -56,8 +56,8 @@ Estensione
 1 La conclusione di un ciclo di studio postdiploma richiede almeno 60 punti di credito
 
 secondo l’European Credit Transfer System (ECTS). Un punto di credito corrisponde
-a un carico di lavoro di 25–30 ore secondo l’articolo 2 capoverso 2 delle direttive del 5
-dicembre 2002 2 del Consiglio delle SUP, nell’edizione del 1° aprile 2004, per
+a un carico di lavoro di 25–30 ore secondo l’articolo 2 capoverso 2 delle direttive del
+5 dicembre 2002 2 del Consiglio delle SUP, nell’edizione del 1° aprile 2004, per
 l’attuazione della Dichiarazione di Bologna presso le scuole universitarie professionali e le alte scuole pedagogiche.
 2 Il ciclo di studio postdiploma termina con un lavoro di master.
 
@@ -169,31 +169,32 @@ La presente ordinanza entra in vigore il 5 ottobre 2005.
 
 Scuola universitaria
 
-Allegato
-(art. 1)
+Allegato3
+(art. 2)
 
 Campi specifici e cicli di studio con bachelor
-Campi specifici (Field of Study)
+Campi specifici (Fields of Study)
 
-Cicli di studio con bachelor (Bachelor Degree Courses)
+Cicli di studio con bachelor (Bachelor Degree Programmes)
 
 Tecnica e tecnologia
-dell’informazione (Engineering
-and IT)
+dell’informazione
+(Engineering and IT)
 
-Elettronica (Electrical Engineering)
-Tecnica dell’automobile (Automobile Engineering)
+Ingegneria elettronica (Electrical Engineering)
+Tecnica dell’automobile (Automotive Engineering)
 Tecnica degli edifici (Energy and Building Technology)
-Tecnologia delle macchine (Mechanical Engineering)
+Ingegneria meccanica (Mechanical Engineering)
 Microtecnica (Microengineering)
 Ingegneria dei media (Media Engineering)
-Informatica (Computer Science)
+Ingegneria informatica (Computer Science)
 Telecomunicazioni (Telecommunications)
 Tecnica dei sistemi (Systems Engineering)
 Ingegneria gestionale (Engineering and Management)
 
-Architettura, edilizia e progettazione (Architecture, Building
-Engineering and Planning)
+Architettura, edilizia e
+progettazione (Architecture,
+Construction and Planning)
 
 Architettura (Architecture)
 Pianificazione del territorio (Spatial Planning)
@@ -212,67 +213,71 @@ Scienze della vita (Life Technologies)
 Ingegneria ambientale (Environmental Engineering)
 Enologia (Oenology)
 
-Agricoltura ed economia forestale Agricoltura (Agriculture)
+Agricoltura ed economia
+forestale
 (Agriculture and Forestry)
+
+Agronomia (Agronomy)
 Economia forestale (Forestry)
+
 Economia e servizi (Business,
 Management and Services)
 
-4
-
 Economia aziendale (Business Administration)
+Diritto economico (Business Law)
 Facility Management
 Economia alberghiera (Hospitality Management)
 Turismo (Tourism)
 Informatica di gestione (Business Information Technology)
-Informazione e documentazione (Information Science)
-Comunicazione (Communication)
+
+3
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1503).
 
 Cicli di studio, gli studi postdiploma e i titoli delle scuole
 universitarie professionali
 
+Campi specifici (Fields of Study)
+
 414.712
 
-Campi specifici (Field of Study)
+Cicli di studio con bachelor (Bachelor Degree Programmes)
 
-Cicli di studio con bachelor (Bachelor Degree Courses)
-
+Informazione e documentazione (Information Science)
+Comunicazione (Communication)
 Design
 
 Comunicazione visiva (Visual Communication)
 Design industriale e dei prodotti (Product and Industrial
 Design)
 Architettura d’interni (Interior Design)
-Conservazione e restauro (Conservation and Restoration)
+Conservazione (Conservation)
 
 Sanità (Health)
 
 Cure infermieristiche (Nursing)
 Fisioterapia (Physiotherapy)
 Ergoterapia (Occupational Therapy)
-Levatrice, ostetrica (Midwifery)
-Consulenza alimentare (Nutrition counselling)
+Ostetrica (Midwifery)
+Alimentazione e dietetica (Nutrition and Dietetics)
 
 Lavoro sociale (Social Work)
 
 Lavoro sociale (Social Work)
-Educazione sociale (Social Pedagogy)
-Animazione socio-culturale (Socio-cultural Animation)
-Formazione generale lavoro sociale (General Social Work)
 
-Musica, teatro e altre arti (Music, Pedagogia musicale (Instrumental and Vocal Music
-Theatre and other Arts)
-Pedagogy)
-Interpretazione e performance (Interpretation and
-Performance)
-Musica nelle scuole e musica sacra (School and Church
-Music)
-Direzione (Conducting)
-Campi speciali della musica (Music Specialities)
-Teatro come interpretazione artistica (Acting)
-Teatro come direzione artisitica (Theatre Direction)
-Arte figurativa (Fine Arts)
-Insegnamento di arte e design (Teaching in Design and Art)
+Musica, teatro e altre arti
+(Music, Theatre and other Arts)
+
+Musica (Music)
+Musica e movimento (Music and Movement)
+Teatro (Theatre)
+Arti figurative (Fine Arts)
+Mediazione in arte e design (Art and Design
+Communication)
+
 Psicologia applicata (Applied
 Psychology)
 
@@ -281,10 +286,7 @@ Psicologia applicata (Applied Psychology)
 Linguistica applicata (Applied
 Linguistics)
 
-Traduzione (Translating)
-Interpretazione (Interpreting)
-
-y
+Traduzione (Translation)
 
 5
 

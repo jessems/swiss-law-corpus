@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant les filières d'études, les études postgrades et les titres dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20051005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20051005-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFE
 concernant les filières d’études, les études postgrades
 et les titres dans les hautes écoles spécialisées
-du 2 septembre 2005 (Etat le 4 octobre 2005)
+du 2 septembre 2005 (Etat le 1er mai 2009)
 
 Le Département fédéral de l’économie,
 vu les art. 7, al. 3, 8, al. 2, let. a et c, et 16, al. 3, de la loi du 11 septembre 1996
@@ -104,9 +104,10 @@ b.
 avec orientation en [désignation de l’orientation]» (abréviation: B A [nom de
 la HES]).
 
-2 Pour un diplôme de master reconnu par la Confédération, les HES peuvent oc-
+2 Pour
 
-troyer les titres protégés ci-après:
+un diplôme de master reconnu par la Confédération, les HES peuvent
+octroyer les titres protégés ci-après:
 
 2
 
@@ -126,7 +127,7 @@ HES]).
 
 Non publiées au RO, ces directives peuvent être obtenues auprès de l’Office fédéral de la
 formation professionnelle et de la technologie, Effingerstrasse 27, 3003 Berne et
-consultées sur le site de la Conférence suisse des directeurs cantonaux de l'instruction
+consultées sur le site de la Conférence suisse des directeurs cantonaux de l’instruction
 publique (www.cdip.ch).
 
 Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
@@ -137,9 +138,10 @@ Art. 7
 
 Titres protégés pour les master postgrades
 
-1 Pour les master postgrades reconnus par la Confédération, les HES peuvent oc-
+1 Pour
 
-troyer les titres protégés ci-après:
+les master postgrades reconnus par la Confédération, les HES peuvent
+octroyer les titres protégés ci-après:
 a.
 
 «Master of Advanced Studies [nom de la HES] en [désignation de l’orientation]» (abréviation: MAS [nom de la HES]), ou
@@ -166,7 +168,8 @@ Dispositions transitoires
 deux ans après l’entrée en vigueur de la présente ordonnance.
 2 Les personnes qui ont obtenu un diplôme d’études postgrades reconnu par la
 
-Confédération en vertu de l’ancien droit sont autorisées à se prévaloir du titre «Diplôme postgrade [nom de la HES] en [désignation de l’orientation]».
+Confédération en vertu de l’ancien droit sont autorisées à se prévaloir du titre
+«Diplôme postgrade [nom de la HES] en [désignation de l’orientation]».
 Art. 9
 
 Entrée en vigueur
@@ -179,33 +182,33 @@ La présente ordonnance entre en vigueur le 5 octobre 2005.
 
 Haute école
 
-Annexe
-(art. 1)
+Annexe3
+(art. 2)
 
-Domaines d’études et filières du cycle bachelor
+Domaines d’études et filières d’études du cycle bachelor
 Domaines d’études (Fields of Study)
 
-Filières du cycle bachelor (Bachelor Degree Courses)
+Filières d’études du cycle bachelor (Bachelor Degree Programmes)
 
 Technique et technologies
-de l’information (Engineering
-and IT)
+de l’information
+(Engineering and IT)
 
 Génie électrique (Electrical Engineering)
-Technique automobile (Automobile Engineering)
+Technique automobile (Automotive Engineering)
 Technique des bâtiments (Energy and Building
 Technology)
 Génie mécanique (Mechanical Engineering)
 Microtechniques (Microengineering)
-Ingénieur des médias (Media Engineering)
+Ingénierie des médias (Media Engineering)
 Informatique (Computer Science)
 Télécommunications (Telecommunications)
 Systèmes industriels (Systems Engineering)
-Ingénieur de gestion (Engineering and Management)
+Ingénierie de gestion (Engineering and Management)
 
 Architecture, construction
 et planification (Architecture,
-Building Engineering and
+Construction and
 Planning)
 
 Architecture (Architecture)
@@ -220,22 +223,39 @@ Chimie et sciences de la vie
 
 Chimie (Chemistry)
 Biotechnologie (Biotechnology)
-Agroalimentaire (Food Technology)
+Technologie alimentaire (Food Technology)
 Technologies du vivant (Life Technologies)
 Gestion de la nature (Environmental Engineering)
-Oenologie (Oenology)
+Œnologie (Oenology)
 
-Agronomie et économie
-forestière (Agriculture and
-Forestry)
+Agriculture et économie
+forestière
+(Agriculture and Forestry)
 
-Agronomie (Agriculture)
-Economie forestière (Forestry)
+Agronomie (Agronomy)
+Foresterie (Forestry)
 
-Economie et services (Business,
-Management and Services)
+3
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 17 mars 2009, en vigueur depuis le
+1er mai 2009 (RO 2009 1503).
+
+Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
+
+414.712
+
+Domaines d’études (Fields of Study)
+
+Filières d’études du cycle bachelor (Bachelor Degree Programmes)
+
+Economie et services
+(Business, Management and
+Services)
 
 Economie d’entreprise (Business Administration)
+Droit économique (Business Law)
 Facility Management
 Hôtellerie et professions de l’accueil (Hospitality
 Management)
@@ -244,23 +264,13 @@ Informatique de gestion (Business Information Technology)
 Information documentaire (Information Science)
 Communication (Communication)
 
-4
-
-Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
-
-414.712
-
-Domaines d’études (Fields of Study)
-
-Filières du cycle bachelor (Bachelor Degree Courses)
-
 Design
 
 Communication visuelle (Visual Communication)
 Design industriel et de produits (Product and Industrial
 Design)
 Architecture d’intérieur (Interior Design)
-Conservation-restauration (Conservation and Restoration)
+Conservation (Conservation)
 
 Santé (Health)
 
@@ -268,33 +278,21 @@ Soins infirmiers (Nursing)
 Physiothérapie (Physiotherapy)
 Ergothérapie (Occupational Therapy)
 Sage-femme (Midwifery)
-Diététique (Nutrition counselling)
+Nutrition et diététique (Nutrition and Dietetics)
 
 Travail social (Social Work)
 
-Service social (Social Work)
-Education sociale (Social Pedagogy)
-Animation socio-culturelle (Socio-cultural Animation)
-Travail social (General Social Work)
+Travail social (Social Work)
 
 Musique, arts de la scène
 et autres arts (Music, Theatre
 and other Arts)
 
-Enseignement musical instrumental et vocal (Instrumental
-and Vocal Music Pedagogy)
-Interprétation et performance (Interpretation and
-Performance)
-Musique à l’école et musique d’église (School and Church
-Music)
-Direction (Conducting)
-Domaines particuliers en musique (Music: Specialities)
-Interprétation théâtrale (Acting)
-Direction théâtrale (Theatre Direction)
+Musique (Music)
+Musique et mouvement (Music and Movement)
+Théâtre (Theatre)
 Arts visuels (Fine Arts)
-Formations en vue de l’enseignement dans le domaine des
-arts appliqués et des arts visuels (Teaching in Design and
-Art)
+Médiation en art et design (Art and Design Communication)
 
 Psychologie appliquée
 (Applied Psychology)
@@ -304,8 +302,7 @@ Psychologie appliquée (Applied Psychology)
 Linguistique appliquée
 (Applied Linguistics)
 
-Traduction (Translating)
-Interpretation (Interpreting)
+Traduction (Translation)
 
 5
 
