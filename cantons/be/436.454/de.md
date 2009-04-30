@@ -1,0 +1,56 @@
+---
+jurisdiction: "BE"
+number: "436.454"
+title: "Direktionsverordnung über die Gebühren für Analysen und Laboruntersuchungen des Instituts für Infektionskrankheiten der Universität Bern"
+lang: "de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/132216/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23549"
+format: "pdf"
+---
+
+436.454
+11. März 2009
+
+Direktionsverordnung
+über die Gebühren für Analysen und Laboruntersuchungen des
+Instituts für Infektionskrankheiten der Universität Bern
+(GebDV IFIK)
+Die Erziehungsdirektion des Kantons Bern,
+gestützt auf Artikel 68 Absatz 2 des Gesetzes vom 5. September 1996 über die Universität (UniG [BSG
+436.11]) und Artikel 122a der Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung,
+UniV [BSG 436.111.1]),
+beschliesst:
+Art. 1
+Grundsatz
+1 Das Institut für Infektionskrankheiten der Universität Bern erhebt für Analysen und Laboruntersuchungen
+
+Gebühren nach dieser Verordnung.
+2 Die Gebühr ist vom jeweiligen Auftraggeber geschuldet.
+
+Art. 2
+Spezielle Leistungs- und Preisvereinbarungen
+1 Im Interesse von Lehre, Forschung und Dienstleistung und mit Einverständnis der Universitätsleitung
+
+kann das Institut für Infektionskrankheiten ganz oder teilweise darauf verzichten, Gebühren zu erheben.
+2 Das Institut für Infektionskrankheiten schliesst in diesem Fall eine Leistungs- und Preisvereinbarung mit
+
+den Auftraggebern ab. Die Vereinbarung ist von der Universitätsleitung zu genehmigen.
+Art. 3
+Mehrwertsteuer
+Sofern die Untersuchungen und Dienstleistungen mehrwertsteuerpflichtig sind, wird die Mehrwertsteuer
+zusätzlich in Rechnung gestellt.
+Art. 4
+Tarife
+Das Institut für Infektionskrankheiten berechnet seine Leistungen nach der Analysenliste mit Tarif gemäss
+Artikel 28 der Verordnung vom 29. September 1995 des Eidgenössischen Departements des Innern über
+Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV
+[SR 832.112.31]).
+Art. 5
+Inkrafttreten
+Diese Verordnung tritt am 1. Mai 2009 in Kraft.
+Bern, 11. März 2009
+Der Erziehungsdirektor: Pulver
+Anhang
+11.3.2009 DV
+BAG 09–35, in Kraft am 1. 5. 2009
