@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090401-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° aprile 2009)
+del 4 aprile 2007 (Stato 1° maggio 2009)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -755,10 +755,10 @@ Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD d
 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF del 30 giu. 2008 (RU 2008
 3157), della DGD dei 30 giu. 2008 (RU 2008 3219), 28 lug. 2008 (RU 2008 3677),
 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
-5161), 26 nov. 2008 (RU 2008 5991), dai n. I delle O del DFF del 19 dic. 2008
-(RU 2009 87), della DFG del 23 dic. 2008 (RU 2009 89,) del 30 gen. 2009 (RU 2009
-579), del 27 feb. 2009 (RU 2009 1021) e del 25 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1507).
+5161), 26 nov. 2008 (RU 2008 5991), dai n. I delle O del DFF del 19 dic. 2008 (RU 2009
+87), della DFG del 23 dic. 2008 (RU 2009 89,) del 30 gen. 2009 (RU 2009 579), del
+27 feb. 2009 (RU 2009 1021), del 25 mar. 2009 (RU 2009 1507) e del 29 apr. 2009, in
+vigore dal 1° mag. 2009 (RU 2009 1837).
 RS 632.10 all.
 
 631.012
@@ -953,6 +953,11 @@ all’impegno circa l’uso.
 
 Impiego
 
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
 per la produzione di
 fiori da recidere
 mediante forzatura
@@ -963,14 +968,6 @@ confettura
 per la fabbricazione di
 liquori
 
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
-––.10
-2.—
-3.—
 ––.10
 
 per la fabbricazione di
@@ -1004,6 +1001,10 @@ per la fabbricazione di
 boulgour
 
 11.—
+
+2.—
+3.—
+––.10
 
 3.—
 
@@ -1127,7 +1128,7 @@ foraggiamento
 2.—
 1.85
 —.50
-7.––
+6.50
 
 —.60
 
@@ -2721,9 +2722,8 @@ per la fabbricazione di
 prodotti della voce di
 tariffa 2007
 
-15.—
-
 ––.10
+15.—
 
 ––.10
 ––.10
