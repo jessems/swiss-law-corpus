@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20090101-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la banca dati sul traffico di animali
 916.404
 
 (Ordinanza BDTA)
-del 23 novembre 2005 (Stato 1° gennaio 2009)
+del 23 novembre 2005 (Stato 1° maggio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15a capoverso 4 e 53 capoverso 1 della legge del 1° luglio 19661
@@ -96,7 +96,7 @@ animali;
 
 f.
 
-tracciabilità: insieme dei seguenti dati relativi a un singolo animale:
+storia dell’animale: insieme dei seguenti dati relativi a un singolo animale:6
 1. numero d’identificazione dell’animale (numero di marca auricolare),
 2. numero delle singole aziende detentrici di animali presso le quali si trova o si è trovato l’animale,
 3. nome e indirizzo dei singoli detentori di animali che tengono o hanno
@@ -104,7 +104,7 @@ tenuto l’animale,
 4. data e tipo delle variazioni d’effettivo giusta l’articolo 4 capoverso 1
 lettere a–g nelle singole aziende detentrici di animali in cui si trova o si
 è trovato l’animale,
-5.6 ubicazione delle singole aziende detentrici di animali in cui si trova o si
+5.7 ubicazione delle singole aziende detentrici di animali in cui si trova o si
 è trovato l’animale.
 
 Sezione 2: Contenuto della banca dati e obblighi di notifica
@@ -118,13 +118,14 @@ Dati notificati dai Cantoni
 6
 7
 8
+9
 
 2
 
 a.
 
 numero cantonale d’identificazione dell’azienda detentrice di animali giusta
-l’articolo 7 capoverso 2 dell’ordinanza del 27 giugno 19957 sulle epizoozie;
+l’articolo 7 capoverso 2 dell’ordinanza del 27 giugno 19958 sulle epizoozie;
 
 b.
 
@@ -143,16 +144,17 @@ e.
 
 specie di animali ad unghia fessa tenute;
 
-f.
+f.9
 
-numero del Comune giusta l’ordinanza del 30 dicembre 19708 concernente i
-nomi dei luoghi, dei Comuni e delle stazioni;
+numero del Comune giusta l’ordinanza del 21 maggio 200810 sui nomi geografici;
 
 RS 916.401
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009
+(RU 2008 5879).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 RS 916.401
-[RU 1970 1655, 1971 212, 1991 370 allegato n. 3, 1997 2779 n. II 28, 1999 704 n. II 14.
-RU 2008 2861 Art. 38]. Vedi ora l’O del 21 mag. 2008 sui nomi geografici (RS 510.625).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009
+(RU 2008 5879).
 
 Ordinanza BDTA
 
@@ -161,11 +163,10 @@ g.
 916.404
 
 risultati delle ispezioni delle carni e degli animali da macello giusta
-l’articolo 60 capoverso 2 dell’ordinanza del 23 novembre 20059 concernente
-la macellazione e il controllo delle carni;
+l’articolo 60 capoverso 2 dell’ordinanza del 23 novembre 200511 concernente la macellazione e il controllo delle carni;
 
-h.10 stato sanitario riguardo alla BVD dell’animale della specie bovina e dell’azienda detentrice di animali della specie bovina;
-i.11 stato della vaccinazione riguardo alla Blue tongue per animali della specie
+h.12 stato vaccinale degli animali della specie bovina riguardo alla Blue tongue;
+i.13 stato della vaccinazione riguardo alla Blue tongue per animali della specie
 bovina.
 2 I dati giusta il capoverso 1 lettere a–f e le rispettive mutazioni vanno notificati dai
 
@@ -175,17 +176,18 @@ dall’Ufficio federale al gestore.
 
 di cui al capoverso 1 lettera h vanno notificati entro una settimana dal momento in
 cui i risultati di laboratorio sono noti e i dati di cui al capoverso 1 lettera i vanno
-notificati entro una settimana dalla vaccinazione.12
+notificati entro una settimana dalla vaccinazione.14
 Art. 4
 
 Dati notificati dai detentori di animali
 
 1 Nella banca dati sono registrati i seguenti dati:
 
-9
 10
 11
 12
+13
+14
 
 a.
 
@@ -210,11 +212,10 @@ d’origine,
 6. data d’importazione,
 7. data della notifica;
 
-c.
-
-all’entrata di un animale da un’altra azienda detentrice di animali in Svizzera:
+RS 510.625
 RS 817.190
-Introdotta dal n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
+Introdotta dal n. II dell’O del 12 set. 2007 (RU 2007 4659). Nuovo testo giusta il n. I
+dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009 (RU 2008 5879).
 Introdotta dal n. II 2 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
 Nuovo testo giusta il n. II 2 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
 (RU 2008 2275).
@@ -222,19 +223,22 @@ Nuovo testo giusta il n. II 2 dell’O del 14 mag. 2008, in vigore dal 1° giu. 
 3
 
 916.404
-1.
-2.
-3.
-4.
-5.
+
+15
+16
+
+4
 
 Agricoltura
 
-numero dell’azienda detentrice dell’animale,
-numero dell’azienda detentrice di provenienza dell’animale,
-numero d’identificazione dell’animale,
-data d’entrata,
-data della notifica;
+c.
+
+all’entrata di un animale da un’altra azienda detentrice di animali in Svizzera:
+1. numero dell’azienda detentrice dell’animale,
+2. numero dell’azienda detentrice di provenienza dell’animale,
+3. numero d’identificazione dell’animale,
+4. data d’entrata,
+5. data della notifica;
 
 d.
 
@@ -252,7 +256,10 @@ alla macellazione di un animale:
 2. numero dell’azienda detentrice di provenienza dell’animale,
 3. numero d’identificazione dell’animale,
 4. data di macellazione,
-5. data della notifica;
+5. data della notifica,
+6.15 l’esito della classificazione neutrale della qualità degli animali secondo
+l’articolo 3 capoverso 1 dell’ordinanza del 26 novembre 200316 sul
+bestiame da macello.
 
 f.
 
@@ -271,7 +278,14 @@ all’esportazione di un animale:
 4. data d’esportazione,
 5. data della notifica;
 
-gbis.13 al primo parto, all’importazione e all’entrata di un animale, nonché al cambiamento del tipo di utilizzazione di una madre:
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009 (RU 2008 5879).
+RS 916.341
+
+Ordinanza BDTA
+
+916.404
+
+gbis.17 al primo parto, all’importazione e all’entrata di un animale, nonché al cambiamento del tipo di utilizzazione di una madre:
 1. numero dell’azienda detentrice dell’animale,
 2. numero d’identificazione della madre,
 3. tipo di utilizzazione della madre; sono considerati tipi di utilizzazione:
@@ -279,18 +293,7 @@ gbis.13 al primo parto, all’importazione e all’entrata di un animale, nonch�
 – le altre vacche,
 4. data a partire dalla quale si applica il tipo di utilizzazione,
 5. data della notifica;
-
-13
-
-4
-
-Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
-
-Ordinanza BDTA
-
-916.404
-
-gter.14 tipo di utilizzazione dell’azienda detentrice di animali;
+gter.18 tipo di utilizzazione dell’azienda detentrice di animali;
 h.
 
 numero di telefono e lingua per la corrispondenza del detentore di animali;
@@ -303,30 +306,38 @@ relazione postale o bancaria del detentore di animali.
 3 Il cambiamento del tipo di utilizzazione di una madre o dell’azienda detentrice di
 
 animali di cui al capoverso 1 lettere gbis e gter deve essere notificato entro tre giorni
-lavorativi.15
-Art. 4a16
+lavorativi.19
+Art. 4a20
 
 Dati per l’esecuzione della legislazione sull’agricoltura
 
 1 Nella banca dati sono registrati i seguenti dati:
 
+17
+18
+19
+20
+21
+22
+23
+
 a.
 
 l’effettivo di animali determinante della specie bovina e di bufali per ogni
 azienda detentrice di animali, calcolato secondo l’articolo 29 dell’ordinanza
-del 7 dicembre 199817 sui pagamenti diretti, con un elenco dei singoli animali;
+del 7 dicembre 199821 sui pagamenti diretti, con un elenco dei singoli animali;
 
 b
 
 gli effettivi di animali della specie bovina e di bufali, per categoria e azienda
-detentrice di animali, nel giorno di riferimento secondo l’articolo 5 capoverso 1 dell’ordinanza del 7 dicembre 199818 sui dati agricoli;
+detentrice di animali, nel giorno di riferimento secondo l’articolo 5 capoverso 1 dell’ordinanza del 7 dicembre 199822 sui dati agricoli;
 
 c.
 
 gli effettivi di animali della specie bovina e di bufali, per categoria e azienda
 detentrice di animali, nelle aziende d’estivazione, nelle aziende con pascoli
 comunitari e nelle aziende pastorizie secondo l’articolo 24 capoverso 3
-dell’ordinanza del 14 novembre 200719 concernente i contributi d’estivazione;
+dell’ordinanza del 14 novembre 200723 concernente i contributi d’estivazione;
 
 d.
 
@@ -335,32 +346,13 @@ categoria e azienda detentrice di animali, durante il periodo di riferimento
 secondo l’articolo 29 capoverso 1 lettera a dell’ordinanza del 7 dicembre
 1998 sui pagamenti diretti.
 
-2 Ogni anno, il gestore deve calcolare o determinare i dati di cui al capoverso 1 sulla
-
-base dei dati di cui all’articolo 4 e memorizzarli nella banca dati.
-Art. 4b20
-
-Rettifica di dati
-
-1 Il detentore di animali può richiedere in qualsiasi momento al gestore della banca
-
-dati la rettifica dei dati che ha notificato.
-
-14
-15
-16
-17
-18
-19
-20
-
+Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
 RS 910.13
 RS 919.117.71
 RS 910.133
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 
 5
 
@@ -368,13 +360,23 @@ Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2
 
 Agricoltura
 
+2 Ogni anno, il gestore deve calcolare o determinare i dati di cui al capoverso 1 sulla
+
+base dei dati di cui all’articolo 4 e memorizzarli nella banca dati.
+Art. 4b24
+
+Rettifica di dati
+
+1 Il detentore di animali può richiedere in qualsiasi momento al gestore della banca
+
+dati la rettifica dei dati che ha notificato.
 2 Se occorre prendere in considerazione una rettifica dei dati per i pagamenti diretti,
 
 il detentore di animali deve richiedere tale rettifica al gestore della banca dati entro
 20 giorni dal ricevimento della notifica di cui all’articolo 12a capoverso 1, motivandola per scritto.
 3 Le richieste di rettifica di dati di cui all’articolo 4 capoverso 1 lettere c–e devono
 
-essere corredate dei certificati di accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199521 sulle epizoozie.
+essere corredate dei certificati di accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199525 sulle epizoozie.
 Art. 5
 
 Limitazione dell’obbligo di notifica
@@ -386,25 +388,43 @@ l’articolo 4 capoverso 1 lettere a–g.
 
 capoverso 1 lettera d all’uscita dalle aziende d’estivazione e dalle aziende con
 pascoli comunitari, sempre che gli animali siano trasferiti in un’azienda detentrice di
-animali situata sul territorio doganale svizzero.22
+animali situata sul territorio doganale svizzero.26
 3 Per animali della specie bovina, non va notificato il tipo di utilizzazione di una
 
-madre al parto, all’importazione e all’entrata.23
+madre al parto, all’importazione e all’entrata.27
 
 Sezione 3: Diritti di accesso
 Art. 6
 
 Diritto generale
 
-1 La tracciabilità e lo stato sanitario di un singolo animale riguardo alla BVD, come
+1 La storia di ogni animale, il suo stato sanitario riguardo alla BVD e il suo stato
 
-pure lo stato sanitario dell’azienda detentrice di animali riguardo alla BVD possono
-essere consultati da chiunque.24
+vaccinale riguardo alla Blue tongue come pure lo stato sanitario dell’azienda detentrice di animali riguardo alla BVD possono essere consultati da chiunque.28
 2 Trenta consultazioni al massimo per persona e al giorno sono gratuite.
 3 Il numero dell’azienda detentrice di animali o il numero d’identificazione dell’animale funge da codice per la consultazione dei dati. L’utente si procura da solo tale
 codice.
 
+24
+25
+26
+27
+28
+
+6
+
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+RS 916.401
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009
+(RU 2008 5879).
+
+Ordinanza BDTA
+
 Art. 7
+
+916.404
 
 Servizi pubblici
 
@@ -412,28 +432,8 @@ Servizi pubblici
 2 Gli Uffici federali di veterinaria, di statistica, della sanità pubblica e per l’approv-
 
 vigionamento economico del Paese nonché l’Ufficio del consumo e Swissmedic
-possono acquisire presso il gestore e utilizzare25 i dati giusta gli articoli 3 e 4 di cui
+possono acquisire presso il gestore e utilizzare29 i dati giusta gli articoli 3 e 4 di cui
 necessitano per svolgere i loro compiti.
-21
-22
-23
-24
-25
-
-6
-
-RS 916.401
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
-Nuovo testo giusta il n. II 2 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
-(RU 2008 2275).
-Nuova espr. giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3579). Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-Ordinanza BDTA
-
-916.404
-
 3 Gli organi cantonali competenti possono acquisire presso il gestore e utilizzare i
 
 dati giusta gli articoli 3 e 4 di cui necessitano per l’esecuzione della legislazione
@@ -456,10 +456,8 @@ b.
 
 nome e indirizzo del detentore di animali giusta l’articolo 3 capoverso 1 lettera b;
 
-c.
-
-tracciabilità di tutti gli animali che si trovano nelle aziende detentrici di animali dei loro affiliati.
-
+c.30 storia di tutti gli animali che si trovano nelle aziende detentrici di animali dei
+loro affiliati.
 2 Le organizzazioni di allevamento, di produttori e di produzione con label nonché i
 
 servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare i seguenti
@@ -483,36 +481,51 @@ relazione postale o bancaria giusta l’articolo 4 capoverso 1 lettera i.
 servizi d’igiene veterinaria possono, giusta gli articoli 3 e 4, acquisire presso il
 gestore e utilizzare i dati concernenti i loro affiliati, purché questi ultimi non abbiano
 vietato l’accesso per iscritto.
-Art. 926
 
-Detentore di animali
+29
+30
 
-1 I detentori di animali possono consultare illimitatamente e gratuitamente i dati
-
-concernenti la loro persona, la loro azienda detentrice di animali, gli animali che vi
-si trovano o vi si sono trovati, la loro tracciabilità e lo stato sanitario riguardo alla
-BVD. Possono ottenere tali dati dal gestore e utilizzarli illimitatamente e gratuitamente.
-2 Essi possono consultare illimitatamente e gratuitamente l’elenco del loro effettivo
-di animali allo stato attuale o anteriore. Possono ottenere tali dati dal gestore e
-utilizzarli illimitatamente e gratuitamente.
-
-26
-
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3579).
+Nuova espr. giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3579). Di detta modifica è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009
+(RU 2008 5879).
 
 7
 
 916.404
-Art. 1027
+Art. 931
 
 Agricoltura
 
-Consultazione a fini sperimentali scientifici o a fini zootecnici
+Detentore di animali
 
+I detentori di animali possono ottenere dal gestore, consultare gratuitamente e senza
+restrizioni nonché utilizzare i seguenti dati:
+a.
+
+dati riguardanti la loro persona;
+
+b.
+
+dati riguardanti la loro azienda detentrice di animali;
+
+c.
+
+dati riguardanti gli animali che vi si trovano o vi si sono trovati:
+1. storia dell’animale,
+2. stato sanitario dell’animale riguardo alla BVD,
+3. stato vaccinale dell’animale riguardo alla Blue tongue,
+4. esito della classificazione neutrale della qualità;
+
+d.
+
+elenco del loro effettivo di animali allo stato attuale o anteriore.
+
+Art. 1032
 Su richiesta, l’Ufficio federale può autorizzare terzi a consultare gratuitamente, a fini
-sperimentali scientifici o a fini zootecnici, dati sulla tracciabilità, sempre che l’utente
-si impegni per scritto a osservare le disposizioni sulla protezione dei dati.
+sperimentali scientifici o a fini zootecnici, altri dati oltre alla storia degli animali,
+sempre che l’utente si impegni per scritto a osservare le disposizioni sulla protezione
+dei dati.
 
 Sezione 4: Gestione della banca dati
 Art. 11
@@ -537,6 +550,21 @@ condizioni e la retribuzione della prestazione richiesta.
 
 ra e.
 3 Rettifica i dati giusta l’articolo 3 d’intesa con l’Ufficio federale.
+
+31
+32
+
+8
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009
+(RU 2008 5879).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009
+(RU 2008 5879).
+
+Ordinanza BDTA
+
+916.404
+
 4 Verifica la completezza e la plausibilità dei dati giusta l’articolo 4. Notifica al
 
 detentore di animali i dati incompleti o non plausibili dandogli la possibilità di
@@ -551,19 +579,7 @@ zioni sul traffico di animali, assistenza per la correzione dei dati e consulenz
 
 dati vengono aggregati in modo da evitare che si possa in alcun modo risalire alle
 singole aziende detentrici di animali, alle organizzazioni di allevamento, di produttori o di produzione con label nonché ai servizi d’igiene veterinaria. Le relative pubblicazioni devono essere accessibili al pubblico.
-
-27
-
-8
-
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3579).
-
-Ordinanza BDTA
-
-Art. 12a28
-
-916.404
+Art. 12a33
 
 Compiti del gestore per l’esecuzione della legislazione
 sull’agricoltura
@@ -602,16 +618,23 @@ zione, i dati vanno offerti all’Archivio federale.
 3 I dati designati dall’Archivio federale come non degni di archiviazione vanno
 
 consegnati all’Ufficio federale.
+
+33
+
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
+
+9
+
+916.404
 Art. 15
+
+Agricoltura
 
 Prestazioni supplementari
 
 1 Oltre ai dati giusta gli articoli 3 e 4 il gestore può trattare ulteriori dati, in parti-
 
 colare quelli del tipo indicato di seguito:
-
-28
-
 a.
 
 dati rilevanti dal profilo zootecnico;
@@ -637,14 +660,6 @@ f.
 
 classificazione della qualità delle carcasse di animali.
 
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
-
-9
-
-916.404
-
-Agricoltura
-
 2 Per il trattamento di dati giusta il capoverso 1 il gestore conclude un contratto con i
 
 terzi. Il contratto deve essere sottoposto per approvazione all’Ufficio federale prima
@@ -658,37 +673,23 @@ Controllo ufficiale
 
 1 L’Ufficio federale può eseguire senza preavviso controlli presso il gestore.
 2 L’Ufficio federale di veterinaria stabilisce il tipo di controlli presso le aziende
-detentrici di animali da parte degli organi incaricati dell’esecuzione della legislazione sulle epizoozie.29
-3 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200730
+detentrici di animali da parte degli organi incaricati dell’esecuzione della legislazione sulle epizoozie.34
+3 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200735
 
-sul coordinamento dei controlli.31
+sul coordinamento dei controlli.36
 4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
 
-do la norma europea ISO/IEC 1702032 «Criteri generali per il funzionamento dei
+do la norma europea ISO/IEC 1702037 «Criteri generali per il funzionamento dei
 vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
-17 giugno 199633 sull’accreditamento e sulla designazione.34
+17 giugno 199638 sull’accreditamento e sulla designazione.39
 
-Sezione 5: Disposizioni finali
-Art. 17
-
-Esecuzione
-
-L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza.
-Art. 18
-
-Abrogazione del diritto previgente
-
-L’ordinanza del 18 agosto 199935 concernente la banca dati sul traffico di animali è
-abrogata.
-
-29
-30
-31
-32
-
-33
 34
 35
+36
+37
+
+38
+39
 
 10
 
@@ -703,14 +704,25 @@ fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
 RS 946.512
 Introdotto dal n. 3 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
 in vigore dal 1° gen. 2008 (RS 910.15).
-[RU 1999 2622, 2001 1349 art. 7, 2002 4321]
 
 Ordinanza BDTA
 
 916.404
 
-Art. 19 e 2036
-Art. 20a37
+Sezione 5: Disposizioni finali
+Art. 17
+
+Esecuzione
+
+L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza.
+Art. 18
+
+Abrogazione del diritto previgente
+
+L’ordinanza del 18 agosto 199940 concernente la banca dati sul traffico di animali è
+abrogata.
+Art. 19 e 2041
+Art. 20a42
 
 Disposizione transitoria relativa alla modifica del 25 giugno 2008
 
@@ -724,18 +736,28 @@ entro il 31 dicembre 2008.
 di animali e delle sue genitrici e notifica al gestore entro il 28 febbraio 2009 le
 correzioni e il momento in cui sono avvenuti i cambiamenti a partire dal 1° maggio
 2008.
+Art. 20b43
+
+Disposizione transitoria della modifica del 12 novembre 2008
+
+Nel 2009 e 2010 l’invio dell’elenco degli animali secondo l’articolo 12a capoverso 1
+può avvenire fino al 15 agosto.
 Art. 21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-36
-37
+40
+41
+42
+43
 
+[RU 1999 2622, 2001 1349 art. 7, 2002 4321]
 Abrogati dal n. IV 75 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° mag. 2009 (RU 2008 5879).
 
 11
 
