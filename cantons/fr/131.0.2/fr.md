@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.2"
 title: "Gesetz über die Wahl der Richterinnen und Richter und die Aufsicht über sie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/30086/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/30087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6274"
 format: "pdf"
 ---
@@ -248,15 +248,18 @@ a) Election des juges
 sont soumis à réélection conformément aux dispositions du nouveau droit.
 Sauf avis contraire du Conseil de la magistrature, la procédure de
 réélection ne comprend pas de mise au concours.
+1bis Le Grand Conseil peut procéder à une réélection collective des juges
+dont la fonction n’a pas été mise au concours.
 2 La réélection a lieu avec effet à la date d’expiration de la fonction.
-3 Les juges de paix sont élus conformément au nouveau droit, avec effet au
-1er janvier 2008.
 5
 
 Election et surveillance des juges – L
 
 131.0.2
 
+3 Les juges de paix sont élus conformément au nouveau droit, avec effet au
+
+1er janvier 2008.
 Art. 19
 b) Indemnités en cas de non-réélection
 1 En cas de non-réélection, les juges professionnels ont droit à une
@@ -292,14 +295,13 @@ dans l’annexe, qui fait partie de la présente loi :
 132.6) ;
 9. loi du 26 novembre 1998 concernant la privation de liberté à des fins
 d’assistance (RSF 212.5.5) ;
-10. loi du 18 février 1986 sur le registre foncier (RSF 214.5.1) ;
-
 6
 
 Election et surveillance des juges – L
 
 131.0.2
 
+10. loi du 18 février 1986 sur le registre foncier (RSF 214.5.1) ;
 11. loi du 7 novembre 2003 sur la mensuration officielle (LMO) (RSF
 214.6.1) ;
 12. loi du 9 mai 1996 d’application relative au bail à loyer et au bail à
