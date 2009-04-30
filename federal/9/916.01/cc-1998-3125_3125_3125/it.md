@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090401-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° aprile 2009)
+del 7 dicembre 1998 (Stato 1° maggio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1103,8 +1103,9 @@ del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2
 (RU 2006 2995), dal n. I dell’O dell’8 nov. 2006 (RU 2006 4845), dal n. II cpv. 1
 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O del 14 nov. 2007
 (RU 2007 6225), dai n. I delle O del DFE del 22 set. 2008 (RU 2008 4491), dal dal n. IV
-cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), dai n. I delle O del DFE del 24 mar. 2009
-e dell'UFAG del 20 mar. 2009, entrambe in vigore dal 1° apr. 2009 (RU 2009 1173 1275).
+cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), dal n. I dell'O del DFE del 24 mar. 2009,
+(RU 2009 1173) e dal n. I dell'O dell'UFAG del 22 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1671).
 
 17
 
@@ -2446,17 +2447,17 @@ di dazio
 
 12.00
 11.00
-9.00 *
+9.00
 4.85
-9.00 *
+9.00
 0.35
-0.80 *
-8.00 *
+0.80
+8.00
 4.85
-8.00 *
+8.00
 0.35
-0.80 *
-9.00 *
+0.80
+9.00
 4.85
 5.00
 5.00
@@ -2471,14 +2472,14 @@ di dazio
 1.25
 45.90
 0.00
-2.00 *
-14.00
+0.00 *
+13.00 *
 0.25
 0.95
 28.35
 14.00
 20.00
-5.00 *
+3.00 *
 38.00
 38.00
 4.85
@@ -2491,7 +2492,7 @@ di dazio
 10.35
 26.30
 10.35
-12.00 *
+12.00
 3.00
 5.00
 
@@ -2554,19 +2555,19 @@ di dazio
 [1]
 
 11.00
-8.00 *
-0.90 *
-9.00 *
+8.00
+0.90
+9.00
 4.85
-8.00 *
+8.00
 1.25
-0.80 *
-8.00 *
+0.80
+8.00
 4.85
-8.00 *
+8.00
 0.35
-0.90 *
-11.00
+0.90
+15.00 *
 0.00
 0.00
 4.00
@@ -2574,14 +2575,14 @@ di dazio
 14.00
 14.00
 15.00
-8.00 *
-16.00 *
+8.00
+16.00
 0.90
 43.00
-20.00 *
+15.00 *
 0.95
 3.35
-0.40
+0.40 *
 0.95
 12.00
 18.00
@@ -2590,17 +2591,17 @@ di dazio
 19.00
 19.00
 21.00
-6.00 *
+4.00 *
 19.00
 21.00
 19.00
 25.00
-25.00 *
+20.00 *
 2.00
 24.00
 88.55
 13.00
-14.00
+18.00 *
 0.00
 0.00
 
@@ -2663,17 +2664,17 @@ di dazio
 [1]
 
 0.00
-20.00 *
+15.00 *
 1.25
-0.90 *
-8.00 *
+0.90
+8.00
 4.85
-8.00 *
+8.00
 1.25
-0.80 *
-8.00 *
+0.80
+8.00
 4.85
-8.00 *
+8.00
 0.35
 0.00
 8.00
@@ -2683,19 +2684,19 @@ di dazio
 1.40
 1.40
 1.50
-0.50 *
-2.40 *
+0.50
+2.40
 45.90
 0.85
-2.00 *
+1.50 *
 0.00
-2.00 *
+0.00 *
 0.95
 0.00
 0.35
 1.80
 19.00
-22.00 *
+17.00 *
 4.85
 4.85
 10.35
@@ -2772,18 +2773,18 @@ di dazio
 [1]
 
 11.00
-20.00 *
-9.00 *
+15.00 *
+9.00
 0.35
-0.80 *
-8.00 *
+0.80
+8.00
 4.85
-8.00 *
+8.00
 1.25
-0.80 *
-8.00 *
+0.80
+8.00
 4.85
-9.00 *
+9.00
 0.00
 0.00
 0.00
@@ -2792,10 +2793,10 @@ di dazio
 40.00
 55.00
 51.50
-3.70 *
+3.70
 42.00
 5.00
-5.00 *
+3.75 *
 0.95
 3.35
 0.95
@@ -2806,15 +2807,15 @@ di dazio
 16.00
 21.00
 19.00
-25.00 *
+20.00 *
 18.00
 21.00
 21.00
 21.00
-24.00 *
+24.00
 21.00
 18.00
-24.00 *
+24.00
 68.70
 13.00
 12.00
@@ -2825,13 +2826,6 @@ di dazio
 916.01
 
 Importazione di prodotti agricoli
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
 
 Voce di
 tariffa
@@ -2893,6 +2887,10 @@ tariffa
 1702.4011
 1802.0010
 
+Aliquota
+di dazio
+[1]
+
 0.00
 0.00
 5.00
@@ -2921,7 +2919,7 @@ tariffa
 57.90
 12.00
 0.10
-61.15
+61.70 *
 16.00
 0.10
 36.25
@@ -2945,10 +2943,13 @@ tariffa
 0.00
 34.00
 34.00
-10.00
+4.00 *
 15.00
 0.00
 3.00
+
+Voce di
+tariffa
 
 1108.1210
 1108.1410
@@ -3039,7 +3040,7 @@ di dazio
 50.70
 0.10
 0.10
-53.90
+54.50 *
 0.10
 0.10
 29.00
@@ -3049,7 +3050,7 @@ di dazio
 20.00
 0.00
 0.00
-2.00
+0.00 *
 2.00
 0.00
 15.00
@@ -3064,23 +3065,12 @@ di dazio
 0.00
 34.00
 9.00
-9.00 *
+11.00 *
 0.00
 0.00
 
 Voce di
 tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
 
 1108.1220
 1108.1420
@@ -3139,6 +3129,10 @@ di dazio
 1702.9011
 2102.1091
 
+Aliquota
+di dazio
+[1]
+
 0.00
 3.00
 5.00
@@ -3167,7 +3161,7 @@ di dazio
 0.10
 50.70
 8.00
-0.10
+0.65 *
 65.15
 5.00
 0.10
@@ -3177,8 +3171,8 @@ di dazio
 6.00
 14.00
 2.00
-2.00
-2.00
+0.00 *
+1.00 *
 0.00
 0.00
 38.00
@@ -3191,10 +3185,13 @@ di dazio
 0.00
 34.00
 34.00
-14.00
+10.00 *
 0.00
 0.00
 0.00
+
+Voce di
+tariffa
 
 1108.1310
 1108.1911
@@ -3253,6 +3250,10 @@ di dazio
 1703.9091
 2102.2011
 
+Aliquota
+di dazio
+[1]
+
 6.35
 6.35
 10.35
@@ -3280,8 +3281,8 @@ di dazio
 0.10
 0.10
 43.45
-0.10
-0.10
+0.70 *
+0.70 *
 57.90
 0.10
 0.10
@@ -3292,12 +3293,12 @@ di dazio
 0.00
 0.00
 2.00
-2.00
+1.00 *
 0.00
 0.00
 9.00
 0.00
-6.00
+0.00 *
 2.00
 25.00
 15.00
@@ -3374,7 +3375,7 @@ di dazio
 1.00
 2.00
 7.00
-168.25 *
+167.4 *
 18.00
 0.00
 
@@ -3403,8 +3404,8 @@ di dazio
 0.00
 0.00
 6.00
-8.00 *
-11.05 *
+10.00 *
+10.15 *
 24.00
 
 Voce di
@@ -3427,16 +3428,16 @@ di dazio
 
 24.00
 12.00
-9.00 *
+14.00 *
 0.00
-2.00
-11.00
+4.00 *
+14.00 *
 0.00
-11.05 *
-11.05 *
+10.15 *
+10.15 *
 0.00
 
-[1] Le nuove aliquote di dazio sono contrassegnate con «*».
+[1] Le nuove aliquote di dazio sono contrassegnate con «*»
 
 13.2 Per le seguenti voci di tariffa non è richiesto alcun PGI
 0713.1012
