@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Ordinanza del DFE del 29 maggio 2008 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20080615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20080615-it-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20090501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 29 maggio 2008 (Stato 15 giugno 2008)
+del 29 maggio 2008 (Stato 1° maggio 2009)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20071 sulla protezione dei giovani
@@ -73,13 +73,6 @@ impiegato di commercio qualificato/impiegata di commercio qualificata
 2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
 
 limiti:
-Dai 16 anni
-compiuti
-
-Fino alle 23.00; fino alle 01.00 al massimo 10 notti all’anno.
-Le persone in formazione sono autorizzate a lavorare fino alle
-20.00 nei giorni precedenti i corsi della scuola professionale o i
-corsi interaziendali.
 
 RU 2008 2473
 1
@@ -89,7 +82,15 @@ RS 822.115
 
 822.115.4
 
+Dai 16 anni
+compiuti
+
 Tutela dei lavoratori
+
+Fino alle 23.00; fino alle 01.00 al massimo 10 notti all’anno.
+Le persone in formazione sono autorizzate a lavorare fino alle
+20.00 nei giorni precedenti i corsi della scuola professionale o i
+corsi interaziendali.
 
 3 Per l’occupazione domenicale di persone in formazione si applicano le seguenti
 
@@ -145,20 +146,60 @@ limiti:
 Dai 16 anni
 compiuti
 
-Al massimo due domeniche al mese.
+Al massimo una domenica al mese.
 
 Dai 17 anni
 compiuti
 
-Al massimo tre domeniche al mese.
+Al massimo due domeniche al mese.2
+
+2
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFE del 9 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1613).
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base
+
+Art. 3a3
+
+822.115.4
+
+Professioni del commercio al dettaglio di panetteria, pasticceria e
+confetteria
+
+1 Le disposizioni si applicano alle seguenti professioni:
+
+a.
+
+impiegato del commercio al dettaglio/impiegata del commercio al dettaglio
+AFC nel ramo di formazione e d’esame panetteria, pasticceria e confetteria;
+
+b.
+
+assistente del commercio al dettaglio CFP nel ramo di formazione e d’esame
+panetteria, pasticceria e confetteria.
+
+2 Le persone in formazione sono autorizzate a lavorare di domenica entro i seguenti
+
+limiti:
+Dai 16 anni
+compiuti
+
+Al massimo una domenica al mese.
+
+Dai 17 anni
+compiuti
+
+Al massimo due domeniche al mese.
 
 Art. 4
 
 Professioni della tecnologia dell’industria lattiera
 
 1 Le disposizioni si applicano alle seguenti professioni:
-
-2
 
 a.
 
@@ -167,11 +208,6 @@ tecnologo dell’industria lattiera/tecnologa dell’industria lattiera AFC;
 b.
 
 addetto alla trasformazione lattiero-casearia/addetta alla trasformazione lattiero-casearia CFP.
-
-Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
-
-822.115.4
 
 2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
 
@@ -202,8 +238,20 @@ addetto alimentarista/addetta alimentarista CFP.
 2 Le persone in formazione del campo professionale della tecnologia dei prodotti di
 
 panetteria sono autorizzate a lavorare di notte entro i seguenti limiti:
+
+3
+
+Introdotto dal n. I dell’O del DFE del 9 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1613).
+
+3
+
+822.115.4
+
 Dai 16 anni
 compiuti
+
+Tutela dei lavoratori
 
 Al massimo cinque notti alla settimana; al massimo 90 notti
 all’anno, di cui 25 notti con un tempo di lavoro che termina al più
@@ -238,14 +286,8 @@ Un periodo di lavoro notturno può durare al massimo sei settimane
 consecutive. Deve essere seguito da un periodo di lavoro diurno di
 durata almeno equivalente.
 
-3
-
-822.115.4
-
 Dai 17 anni
 compiuti
-
-Tutela dei lavoratori
 
 Al massimo cinque notti alla settimana; al massimo 60 notti
 all’anno, di cui 15 notti con un tempo di lavoro che termina al più
@@ -254,6 +296,44 @@ prima delle 03.00.
 Un periodo di lavoro notturno può durare al massimo sei settimane
 consecutive. Deve essere seguito da un periodo di lavoro diurno di
 durata almeno equivalente.
+
+Art. 5a4
+
+Operatore di linee di produzione/Operatrice di linee
+di produzione AFC
+
+1 Le disposizioni si applicano alla seguente professione:
+
+Operatore di linee di produzione/Operatrice di linee di produzione AFC.
+2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
+
+limiti:
+Dai 16 anni
+compiuti
+4
+
+4
+
+Al massimo cinque notti alla settimana; al massimo 30 notti
+all’anno.
+
+Introdotto dal n. I dell’O del DFE del 9 apr. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1613).
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base
+
+822.115.4
+
+Una settimana di lavoro notturno deve essere seguita da almeno
+una settimana di lavoro diurno.
+Dai 17 anni
+compiuti
+
+Al massimo cinque notti alla settimana; al massimo 50 notti
+all’anno.
+Una settimana di lavoro notturno deve essere seguita da almeno
+una settimana di lavoro diurno.
 
 Art. 6
 
@@ -332,15 +412,14 @@ assistente di studio medico qualificato/assistente di studio medico qualificata.
 
 limiti:
 
-4
+5
 
-Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
+822.115.4
 
 Dai 17 anni
 compiuti
 
-822.115.4
+Tutela dei lavoratori
 
 Al massimo due notti alla settimana; al massimo 10 notti all’anno.
 
@@ -359,8 +438,7 @@ Costruttore di binari/costruttrice di binari AFC
 
 1 Le disposizioni si applicano alla seguente professione:
 
-costruttore di binari/costruttrice di binari AFC (campo professionale della
-costruzione delle vie di traffico).
+costruttore di binari/costruttrice di binari AFC (campo professionale della costruzione delle vie di traffico).
 2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
 
 limiti:
@@ -384,21 +462,15 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 4 dicembre 20072 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DFE del 4 dicembre 20075 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 giugno 2008.
 
-2
-
-[RU 2007 6833]
-
 5
-
-822.115.4
 
 6
 
-Tutela dei lavoratori
+[RU 2007 6833]

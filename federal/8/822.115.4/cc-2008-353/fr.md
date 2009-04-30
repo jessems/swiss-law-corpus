@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Ordonnance du DFE du 29 mai 2008 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20080615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20080615-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 29 mai 2008 (Etat le 15 juin 2008)
+du 29 mai 2008 (Etat le 1er mai 2009)
 
 Le Département fédéral de l’économie,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
@@ -145,20 +145,53 @@ fériés).
 précisées ci-dessous:
 Dès 16 ans révolus
 
-Au maximum 2 dimanches par mois.
+Au maximum 1 dimanche par mois.
 
 Dès 17 ans révolus
 
-Au maximum 3 dimanches par mois.
+Au maximum 2 dimanches par mois. 2
 
 2
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 9 avril 2009, en vigueur depuis le
+1er mai 2009 (RO 2009 1613).
 
 Dérogations à l’interdiction du travail de nuit et du dimanche
 pendant la formation professionnelle initiale
 
-Art. 4
+Art. 3a3
 
 822.115.4
+
+Professions du commerce de détail dans les boulangeries,
+pâtisseries et confiseries
+
+1 Les dispositions s’appliquent aux professions suivantes:
+
+a.
+
+gestionnaire du commerce de détail CFC dans la branche de formation et
+d’examen boulangerie/pâtisserie/confiserie;
+
+b.
+
+assistant du commerce de détail/assistante du commerce de détail AFP dans
+la branche de formation et d’examen boulangerie/pâtisserie/confiserie.
+
+2 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
+
+précisées ci-dessous:
+Dès 16 ans révolus
+
+Au maximum 1 dimanche par mois.
+
+Dès 17 ans révolus
+
+Au maximum 2 dimanches par mois.
+
+Art. 4
 
 Professions de la branche de la technologie laitière industrielle
 
@@ -202,14 +235,25 @@ praticien en denrées alimentaires/praticienne en denrées alimentaires AFP.
 sont autorisées à travailler la nuit dans les limites précisées ci-dessous:
 Dès 16 ans révolus
 
+3
+
 Au maximum 5 nuits par semaine; au maximum 90 nuits
 par an, dont 25 nuits jusqu’à 1 heure (heure de fin de la
 plage de travail) et 25 nuits à partir de 3 heures (heure de
 début de la plage de travail).
+
+Introduit par le ch. I de l'O du DFE du 9 avril 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1613).
+
+3
+
+822.115.4
+
+Protection des travailleurs
+
 Une période de travail de nuit peut durer 6 semaines
 consécutives au maximum. Elle doit être suivie d’une
 période de travail de jour d’une durée au moins égale.
-
 Dès 17 ans révolus
 
 Au maximum 5 nuits par semaine; au maximum 100 nuits
@@ -229,16 +273,10 @@ Au maximum 5 nuits par semaine; au maximum 50 nuits
 par an, dont 12 nuits jusqu’à 1 heure (heure de fin de la
 plage de travail) et 12 nuits à partir de 3 heures (heure de
 début de la plage de travail).
-
-3
-
-822.115.4
-
-Protection des travailleurs
-
 Une période de travail de nuit peut durer 6 semaines
 consécutives au maximum. Elle doit être suivie d’une
 période de travail de jour d’une durée au moins égale.
+
 Dès 17 ans révolus
 
 Au maximum 5 nuits par semaine; au maximum 60 nuits
@@ -248,6 +286,43 @@ début de la plage de travail).
 Une période de travail de nuit peut durer 6 semaines
 consécutives au maximum. Elle doit être suivie d’une
 période de travail de jour d’une durée au moins égale.
+
+Art. 5a4
+
+Opérateur de machines automatisées/Opératrice de machines
+automatisées CFC
+
+1 Les dispositions s’appliquent à la profession suivante:
+
+Opérateur de machines automatisées/Opératrice de machines automatisées CFC.
+2 Les personnes en formation sont autorisées à travailler la nuit dans les limites
+
+précisées ci-dessous:
+Dès 16 ans révolus
+
+Au maximum 5 nuits par semaine; au maximum 30 nuits
+par an.
+Une semaine de travail de nuit doit être suivie d’au moins
+une semaine de travail de jour.
+
+4
+
+4
+
+Introduit par le ch. I de l'O du DFE du 9 avril 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1613).
+
+Dérogations à l’interdiction du travail de nuit et du dimanche
+pendant la formation professionnelle initiale
+
+Dès 17 ans révolus
+
+822.115.4
+
+Au maximum 5 nuits par semaine; au maximum 50 nuits
+par an.
+Une semaine de travail de nuit doit être suivie d’au moins
+une semaine de travail de jour.
 
 Art. 6
 
@@ -304,8 +379,6 @@ Professions du secteur de la santé
 
 1 Les dispositions s’appliquent aux professions suivantes:
 
-4
-
 a.
 
 assistant en soins et santé communautaire/assistante en soins et santé communautaire;
@@ -313,9 +386,6 @@ assistant en soins et santé communautaire/assistante en soins et santé communa
 b.
 
 assistant socio-éducatif/assistante socio-éducative;
-
-Dérogations à l’interdiction du travail de nuit et du dimanche
-pendant la formation professionnelle initiale
 
 c.
 
@@ -325,8 +395,6 @@ d.
 
 assistant médical qualifié/assistante médicale qualifiée.
 
-822.115.4
-
 2 Les personnes en formation sont autorisées à travailler la nuit dans les limites
 
 précisées ci-dessous:
@@ -334,6 +402,11 @@ Dès 17 ans révolus
 
 Au maximum 2 nuits dans la même semaine; au maximum
 10 nuits dans l’année.
+5
+
+822.115.4
+
+Protection des travailleurs
 
 3 Les personnes en formation sont autorisées à travailler le dimanche et les jours
 
@@ -372,21 +445,15 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFE du 4 décembre 2007 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale2 est abrogée.
+L’ordonnance du DFE du 4 décembre 2007 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale5 est abrogée.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 juin 2008.
 
-2
-
-[RO 2007 6833]
-
 5
-
-822.115.4
 
 6
 
-Protection des travailleurs
+[RO 2007 6833]

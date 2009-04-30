@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Verordnung des EVD vom 29. Mai 2008 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20080615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20080615-de-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20090501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 29. Mai 2008 (Stand am 15. Juni 2008)
+vom 29. Mai 2008 (Stand am 1. Mai 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
@@ -138,13 +138,58 @@ ab dem
 vollendeten
 16. Altersjahr
 
-Höchstens zwei Sonntage pro Monat.
+Höchstens 1 Sonntag pro Monat.
 
 ab dem
 vollendeten
 17. Altersjahr
 
-Höchstens drei Sonntage pro Monat.
+Höchstens 2 Sonntage pro Monat.2
+
+Art. 3a3
+
+Berufe des Detailhandels in Bäckereien, Konditoreien
+und Confiserien
+
+1 Die Bestimmungen gelten für folgende Berufe:
+
+2
+3
+
+2
+
+a.
+
+Detailhandelsfachmann/Detailhandelsfachfrau EFZ in der Ausbildungs- und
+Prüfungsbranche Bäckerei/Konditorei/Confiserie;
+
+b.
+
+Detailhandelsassistent/Detailhandelsassistentin EBA in der Ausbildungsund Prüfungsbranche Bäckerei/Konditorei/Confiserie.
+
+Fassung gemäss Ziff. I der V des EVD vom 9. April 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1613).
+Eingefügt durch Ziff. I der V des EVD vom 9. April 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1613).
+
+Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
+während der beruflichen Grundbildung
+
+822.115.4
+
+2 Lernende dürfen wie folgt an Sonntagen arbeiten:
+
+ab dem
+vollendeten
+16. Altersjahr
+
+Höchstens 1 Sonntag pro Monat.
+
+ab dem
+vollendeten
+17. Altersjahr
+
+Höchstens 2 Sonntage pro Monat.
 
 Art. 4
 
@@ -166,21 +211,13 @@ ab dem
 vollendeten
 17. Altersjahr
 
-2
+Art. 5
 
 Höchstens fünf Nächte pro Woche ab 3 Uhr; höchstens 48 Nächte
 pro Jahr.
 Die Nachtarbeit darf höchstens vier aufeinanderfolgende Wochen
 dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens
 gleicher Dauer.
-
-Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
-
-Art. 5
-
-822.115.4
-
 Berufe in der Lebensmitteltechnologiebranche
 
 1 Die Bestimmungen gelten für folgende Berufe:
@@ -203,8 +240,8 @@ vollendeten
 Höchstens fünf Nächte pro Woche und höchstens 90 Nächte pro
 Jahr; wovon 25 Nächte mit Arbeitsende spätestens um 1 Uhr und
 25 Nächte mit Arbeitsbeginn frühestens um 3 Uhr.
-Die Nachtarbeit darf höchstens sechs aufeinanderfolgende
-Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens gleicher Dauer.
+Die Nachtarbeit darf höchstens sechs aufeinanderfolgende Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens
+gleicher Dauer.
 
 ab dem
 vollendeten
@@ -216,6 +253,12 @@ Jahr, wovon 25 Nächte mit Arbeitsende spätestens um 1 Uhr und
 Die Nachtarbeit darf höchstens sechs aufeinanderfolgende Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens
 gleicher Dauer.
 
+3
+
+822.115.4
+
+Arbeitnehmerschutz
+
 3 Lernende aus den übrigen Berufsfeldern dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
@@ -225,8 +268,8 @@ vollendeten
 Höchstens fünf Nächte pro Woche und höchstens 50 Nächte pro
 Jahr, wovon zwölf Nächte mit Arbeitsende spätestens um 1 Uhr
 und zwölf Nächte mit Arbeitsbeginn frühestens um 3 Uhr.
-Die Nachtarbeit darf höchstens sechs aufeinanderfolgende
-Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens gleicher Dauer.
+Die Nachtarbeit darf höchstens sechs aufeinanderfolgende Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens
+gleicher Dauer.
 
 ab dem
 vollendeten
@@ -235,11 +278,34 @@ vollendeten
 Höchstens fünf Nächte pro Woche und höchstens 60 Nächte pro
 Jahr; wovon 15 Nächte mit Arbeitsende spätestens um 1 Uhr und
 15 Nächte mit Arbeitsbeginn frühestens um 3 Uhr.
-Die Nachtarbeit darf höchstens sechs aufeinanderfolgende
-Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens gleicher Dauer.
+Die Nachtarbeit darf höchstens sechs aufeinanderfolgende Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens
+gleicher Dauer.
+
+Art. 5a4
+
+Anlagenführer/Anlagenführerin EFZ
+
+1 Die Bestimmungen gelten für folgenden Beruf:
+
+Anlagenführer/Anlagenführerin EFZ.
+2 Lernende dürfen wie folgt in der Nacht arbeiten:
+
+ab dem
+vollendeten
+16. Altersjahr
+
+Höchstens 5 Nächte pro Woche; höchstens 30 Nächte pro Jahr.
+
+ab dem
+vollendeten
+17. Altersjahr
+
+Höchstens 5 Nächte pro Woche; höchstens 50 Nächte pro Jahr.
 
 Art. 6
 
+Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
+Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
 Berufe in der Fleischfachbranche
 
 1 Die Bestimmungen gelten für folgende Berufe:
@@ -252,20 +318,27 @@ b.
 
 Fleischfachassistent/Fleischfachassistentin EBA.
 
-3
-
-822.115.4
-
-Arbeitnehmerschutz
-
 2 Lernende dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
 vollendeten
 16. Altersjahr
-Art. 7
+
+4
+
+4
 
 Höchstens zwei Nächte pro Woche bis 23 Uhr oder ab 4 Uhr.
+
+Eingefügt durch Ziff. I der V des EVD vom 9. April 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1613).
+
+Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
+während der beruflichen Grundbildung
+
+Art. 7
+
+822.115.4
 
 Berufe mit Tieren
 
@@ -294,7 +367,6 @@ Art. 8
 
 Höchstens jeden zweiten Sonntag; höchstens die Hälfte der
 Feiertage pro Jahr.
-
 Berufe im Gesundheitswesen
 
 1 Die Bestimmungen gelten für folgende Berufe:
@@ -334,20 +406,11 @@ Art. 9
 
 Höchstens ein Sonn- oder Feiertag pro Monat, jedoch höchstens
 zwei Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
-
 Gleisbauer/Gleisbauerin EFZ
 
 1 Die Bestimmungen gelten für folgenden Beruf:
 
 Gleisbauer/Gleisbauerin EFZ (Berufsfeld Verkehrswegbau).
-
-4
-
-Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
-
-822.115.4
-
 2 Lernende dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
@@ -356,22 +419,26 @@ vollendeten
 
 Höchstens sechs Nächte pro Woche; höchstens 15 Nächte innert
 zwei Monaten; höchstens 40 Nächte pro Jahr.
+Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
+
+5
+
+822.115.4
 
 ab dem
 vollendeten
 17. Altersjahr
 
-Höchstens sechs Nächte pro Woche; höchstens 15 Nächte innert
-zwei Monaten; höchstens 60 Nächte pro Jahr.
-
 Art. 10
 
-Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
+Arbeitnehmerschutz
 
+Höchstens sechs Nächte pro Woche; höchstens 15 Nächte innert
+zwei Monaten; höchstens 60 Nächte pro Jahr.
 Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 4. Dezember 20072 über die Ausnahmen vom Verbot
+Die Verordnung des EVD vom 4. Dezember 20075 über die Ausnahmen vom Verbot
 von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 Art. 11
 
@@ -379,14 +446,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Juni 2008 in Kraft.
 
-2
-
-[AS 2007 6833]
-
 5
-
-822.115.4
 
 6
 
-Arbeitnehmerschutz
+[AS 2007 6833]
