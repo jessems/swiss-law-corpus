@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.11"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/117739/fr"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/117746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21405"
 format: "pdf"
 ---
@@ -326,10 +326,12 @@ subventionnement avec les autres parties.
 
 d
 
-En dérogation à l'article 13e, alinéa 1: un contrat de subventionnement est considéré comme
-conclu lorsqu'il a été approuvé par les organes compétents de l'institution culturelle, de la
-conférence régionale, du canton et éventuellement d'autres corporations de droit public. L'arrêté
-de l'assemblée régionale intervient sous réserve du référendum facultatif.
+En dérogation à l’article 13e, alinéa 1: un contrat de subventionnement est considéré comme
+conclu lorsqu’il a été approuvé par les organes compétents de l’institution culturelle, de la
+commune-siège, de la conférence régionale, du canton et éventuellement d’autres corporations
+de droit public. Le représentant ou la représentante de la commune-siège n’a pas le droit de vote
+à l’assemblée régionale. L’arrêté de l’assemblée régionale intervient sous réserve du référendum
+facultatif. [Teneur du 8. 9. 2008]
 
 e
 
@@ -361,10 +363,10 @@ A moins de dispositions contraires, l'accomplissement des tâches attribuées au
 l'instruction publique, le cas échéant en collaboration avec d'autres Directions intéressées.
 Art. 15
 2. Groupes de travail, spécialistes
+
 Le Conseil-exécutif peut, de cas en cas et sur proposition de la Direction de l'instruction publique,
 constituer des groupes de travail ou faire appel à des experts. Des groupes de spécialistes institués sur la
 base de l'article 2, 2e alinéa, sont à la disposition de l'administration en tant qu'organes consultatifs.
-
 VI. Dispositions finales
 Art. 16
 1. Textes d'application
@@ -417,3 +419,6 @@ ROB 01–48 (art. 53); L sur la péréquation financière et la compensation des
 dès le 1. 1. 2002
 17.6.2007 L
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
+8.9.2008 L
+
+ROB 09–22; en vigueur dès le 1. 5. 2009
