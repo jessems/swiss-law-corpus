@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.2"
 title: "Gesetz über die Wahl der Richterinnen und Richter und die Aufsicht über sie"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/30086/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/30087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6274"
 format: "pdf"
 ---
@@ -259,6 +259,9 @@ Wahl und Aufsicht der Richterinnen und Richter – G
 
 131.0.2
 
+1bis Der Grosse Rat kann eine kollektive Wiederwahl der Richterinnen und
+
+Richter durchführen, deren Amt nicht ausgeschrieben worden ist.
 2 Sie werden auf das Ende ihrer Amtszeit wiedergewählt.
 3 Die Friedensrichterinnen und -richter werden gemäss neuem Recht auf
 
@@ -299,12 +302,11 @@ Bestandteil dieses Gesetzes ist, geändert:
 131.0.1);
 6. Gesetz vom 22. November 1972 über die Gewerbegerichtsbarkeit
 (SGF 132.1);
-7. Gesetz vom 18. Mai 1989 über die Mietgerichtsbarkeit (MGG) (SGF
-132.2);
 6
 
 Wahl und Aufsicht der Richterinnen und Richter – G
 
+7.
 8.
 9.
 10.
@@ -316,6 +318,8 @@ Wahl und Aufsicht der Richterinnen und Richter – G
 
 131.0.2
 
+Gesetz vom 18. Mai 1989 über die Mietgerichtsbarkeit (MGG) (SGF
+132.2);
 Gesetz vom 27. November 1973 über die Jugendstrafrechtspflege
 (SGF 132.6);
 Gesetz vom 26. November 1998 über die fürsorgerische
