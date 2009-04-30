@@ -4,8 +4,8 @@ sr: "0.632.315.631.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/333"
 title: "Accord de libre-échange du 27 novembre 2000 entre les États de l'AELE et les États-Unis du Mexique (avec acte fin., prot. d'entente et annexes)"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/333/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-333-20010701-fr-pdf-a.pdf"
+version: "2009-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/333/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-333-20090501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 20013
 Instrument de ratification déposé par la Suisse le 25 juin 2001
 Entré en vigueur pour la Suisse le 1er juillet 2001
 
-(Etat le 29 juillet 2003)
+(Etat le 1er mai 2009)
 
 La République d’Islande,
 la Principauté de Liechtenstein,
@@ -45,7 +45,7 @@ le niveau de vie sur leur territoire;
 déterminés à garantir que les avantages de la libéralisation du commerce ne seront
 pas entravés par l’instauration d’obstacles à la concurrence liés à des intérêts privés;
 souhaitant établir une zone de libre-échange par la suppression des barrières douanières;
-convaincus que le présent Accord permet de créer les conditions favorables au développement des relations économiques, commerciales et financières;
+
 RO 2003 2231; FF 2001 1744
 1
 Traduction des textes originaux anglais et espagnol.
@@ -54,7 +54,7 @@ Les annexes et les Déclarations communes de l’Accord (à l’exception de l�
 qui est déja publiée dans cette édition) peuvent être obtenus auprès de l’OFCL,
 Diffusion des publications, 3003 Berne.
 3
-Art. 1 al. 1 let. a de l'AF du 18 juin 2001 (RO 2003 2230).
+Art. 1 al. 1 let. a de l’AF du 18 juin 2001 (RO 2003 2230).
 
 1
 
@@ -62,6 +62,8 @@ Art. 1 al. 1 let. a de l'AF du 18 juin 2001 (RO 2003 2230).
 
 Régime tarifaire AELE
 
+convaincus que le présent Accord permet de créer les conditions favorables au
+développement des relations économiques, commerciales et financières;
 se fondant sur leurs droits et obligations respectifs résultant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce4 (ci-après dénommée
 «l’OMC») et résultant d’autres instruments de coopération multilatéraux et bilatéraux;
 résolus à encourager la préservation et la protection de l’environnement et à promouvoir le développement durable;
@@ -78,25 +80,20 @@ Objectifs
 1. Les Etats de l’AELE et le Mexique instituent une zone de libre-échange en vertu
 des dispositions du présent Accord.
 2. Les objectifs du présent Accord sont:
-(a) la libéralisation progressive et réciproque du commerce des biens, conformément à l’article XXIV de l’Accord général sur les tarifs douaniers et le
+(a) la libéralisation progressive et réciproque du commerce des biens, conformément à l’art. XXIV de l’Accord général sur les tarifs douaniers et le
 commerce5 (ci-après dénommé «le GATT 1994»);
 (b) l’instauration de conditions justes de concurrence dans le commerce entre
 les Parties;
 (c) l’ouverture des marchés publics des Parties;
-(d) la libéralisation du commerce des services, conformément à l’article V de
+(d) la libéralisation du commerce des services, conformément à l’art. V de
 l’Accord général sur le commerce des services6 (ci-après dénommé
 «l’AGCS»);
 (e) la libéralisation progressive des investissements;
-(f) la garantie d’une protection adéquate et effective des droits de propriété intellectuelle, conformément aux normes internationales les plus strictes en vigueur; et
+(f) la garantie d’une protection adéquate et effective des droits de propriété
+intellectuelle, conformément aux normes internationales les plus strictes en
+vigueur; et
 (g) de contribuer ainsi par la levée des obstacles au commerce, à l’expansion et
 au développement harmonieux du commerce mondial.
-Art. 2
-
-Champ d’application géographique
-
-1. Sans préjudice de l’Annexe I, le présent Accord s’applique:
-(a) au territoire terrestre, aux eaux intérieures et aux eaux territoriales de chaque
-Partie, ainsi qu’à son espace aérien territorial, conformément au droit international;
 
 4
 5
@@ -110,8 +107,15 @@ RS 0.632.20 annexe 1B
 
 Ac. entre les Etats de l’AELE et le Mexique
 
+Art. 2
+
 0.632.315.631.1
 
+Champ d’application géographique
+
+1. Sans préjudice de l’Annexe I, le présent Accord s’applique:
+(a) au territoire terrestre, aux eaux intérieures et aux eaux territoriales de chaque
+Partie, ainsi qu’à son espace aérien territorial, conformément au droit international;
 (b) au-delà des eaux territoriales, en ce qui concerne les mesures prises par chaque Partie dans l’exercice de sa souveraineté ou de sa juridiction, conformément au droit international.
 2. L’Annexe II du présent Accord s’applique à la Norvège.
 Art. 3
@@ -123,8 +127,7 @@ Accord
 commerciales entre, d’une part, chacun des Etats de l’AELE pris individuellement
 et, d’autre part, le Mexique, mais ne s’appliquent pas aux relations commerciales
 entre les différents Etats de l’AELE, sous réserve de dispositions contraires du présent Accord.
-2. En vertu de l’union douanière établie entre la Suisse et la Principauté de Liechtenstein par le Traité du 29 mars 19237, la Suisse représente la Principauté de
-Liechtenstein pour toutes les questions concernant le présent Accord.
+2. En vertu de l’union douanière établie entre la Suisse et la Principauté de Liechtenstein par le Traité du 29 mars 19237, la Suisse représente la Principauté de Liechtenstein pour toutes les questions concernant le présent Accord.
 
 II
 
@@ -140,15 +143,10 @@ Champ d’application matériel
 (b) aux poissons et aux autres produits de la mer énumérés à l’Annexe III du
 présent Accord,
 originaires du Mexique ou d’un Etat de l’AELE.
-2. Le Mexique et chacun des Etats de l’AELE ont conclu individuellement des accords bilatéraux sur le commerce des produits agricoles. Ces accords forment une
+2. Le Mexique et chacun des Etats de l’AELE ont conclu individuellement des
+accords bilatéraux sur le commerce des produits agricoles. Ces accords forment une
 partie des instruments instituant une zone de libre-échange entre les Etats de l’AELE
 et le Mexique.
-Art. 5
-
-Règles d’origine et coopération administrative
-
-Les dispositions relatives aux règles d’origine et à la coopération administrative sont
-énoncées à l’Annexe I du présent Accord.
 
 7
 8
@@ -164,16 +162,22 @@ RS 0.632.20 annexe 1A.3
 3
 
 0.632.315.631.1
-
-Art. 6
+Art. 5
 
 Régime tarifaire AELE
+
+Règles d’origine et coopération administrative
+
+Les dispositions relatives aux règles d’origine et à la coopération administrative sont
+énoncées à l’Annexe I du présent Accord.
+Art. 6
 
 Droits de douane
 
 1. Dès l’entrée en vigueur du présent Accord, les Etats de l’AELE suppriment tous
-les droits de douane existant sur les importations de produits originaires du Mexique, sous réserve de dispositions contraires énoncées à l’Annexe III et à l’Annexe
-IV du présent Accord.
+les droits de douane existant sur les importations de produits originaires du Mexique,
+sous réserve de dispositions contraires énoncées à l’Annexe III et à l’Annexe IV du
+présent Accord.
 2. Le Mexique élimine tous les droits de douane existant sur les importations de
 produits originaires des Etats de l’AELE, conformément à l’Annexe III et à
 l’Annexe V du présent Accord.
@@ -197,12 +201,19 @@ Art. 7
 Restrictions à l’importation et à l’exportation
 
 1. Toute interdiction ou restriction à l’importation et à l’exportation dans le cadre
-des échanges commerciaux entre les Etats de l’AELE et le Mexique, rendue effective au moyen de contingents, de licences d’importation ou d’exportation ou de
-toute autre mesure, à l’exception des droits de douane et des taxes, est éliminée dès
+des échanges commerciaux entre les Etats de l’AELE et le Mexique, rendue effective au moyen de contingents, de licences d’importation ou d’exportation ou de toute
+autre mesure, à l’exception des droits de douane et des taxes, est éliminée dès
 l’entrée en vigueur du présent Accord. Aucune nouvelle mesure de ce type n’est introduite.
 2. Le par. 1 du présent article ne s’applique pas aux mesures énoncées à l’Annexe
 VI du présent Accord.
+
+4
+
+Ac. entre les Etats de l’AELE et le Mexique
+
 Art. 8
+
+0.632.315.631.1
 
 Traitement national en matière de taxation et de réglementations
 intérieures
@@ -210,21 +221,16 @@ intérieures
 1. Les produits d’importation provenant de l’une des Parties ne peuvent faire
 l’objet, directement ou indirectement, d’impôts ou taxes internes, de quelque nature
 qu’ils soient, excédant ceux qui s’appliquent, directement ou indirectement, aux
-
-4
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 produits nationaux. En outre, les Parties n’appliquent pas d’autres impôts ou taxes
 internes qui servent à protéger la production nationale10.
-2. Les produits d’importation provenant d’une autre Partie bénéficient d’un traitement non moins favorable que celui réservé aux produits nationaux par les lois, règlements et prescriptions en vigueur sur la commercialisation, les offres de vente,
+2. Les produits d’importation provenant d’une autre Partie bénéficient d’un traitement non moins favorable que celui réservé aux produits nationaux par les lois,
+règlements et prescriptions en vigueur sur la commercialisation, les offres de vente,
 l’achat, le transport, la distribution ou l’utilisation de ces produits.
 3. Les dispositions du présent article n’empêchent pas le versement de subventions
 octroyées exclusivement à des producteurs nationaux, y compris les paiements aux
 producteurs nationaux dérivés du produit des impôts ou taxes internes compatibles
-avec les dispositions du présent article ainsi que les subventions octroyées à la faveur des achats gouvernementaux de produits nationaux.
+avec les dispositions du présent article ainsi que les subventions octroyées à la
+faveur des achats gouvernementaux de produits nationaux.
 4. Les dispositions du présent article ne s’appliquent pas aux lois, règlements, procédures ou pratiques en matière de marchés publics qui font exclusivement l’objet
 des dispositions énoncées au Chapitre V du présent Accord.
 5. Les par. 1 et 2 du présent article ne s’appliquent pas aux mesures énoncées à
@@ -246,8 +252,6 @@ de normes et de procédures d’évaluation de la conformité. Les Parties s’e
 particulier de faciliter l’échange mutuel d’informations et d’aides dans ce domaine,
 et de coopérer lors de l’élaboration des normes, des réglementations techniques et
 des procédures d’évaluation de la conformité.
-3. Sans préjudice du par. 1, le Comité mixte peut, à la demande d’une Partie, tenir
-des consultations en vue de trouver une solution mutuellement acceptable, conformément à l’Accord de l’OMC sur les obstacles techniques au commerce, si le Mexique ou un Etat de l’AELE considère qu’un ou plusieurs Etats de l’AELE, respectivement le Mexique, ont pris des mesures créant ou de nature à créer un obstacle injustifié au commerce.
 10
 
 11
@@ -265,9 +269,12 @@ RS 0.632.20 annexe 1A.6
 
 0.632.315.631.1
 
-Art. 11
-
 Régime tarifaire AELE
+
+3. Sans préjudice du par. 1, le Comité mixte peut, à la demande d’une Partie, tenir
+des consultations en vue de trouver une solution mutuellement acceptable, conformément à l’Accord de l’OMC sur les obstacles techniques au commerce, si le Mexique ou un Etat de l’AELE considère qu’un ou plusieurs Etats de l’AELE, respectivement le Mexique, ont pris des mesures créant ou de nature à créer un obstacle
+injustifié au commerce.
+Art. 11
 
 Subventions
 
@@ -277,9 +284,9 @@ l’OMC sur les subventions et les mesures compensatoires14.
 2. Les Parties assurent la transparence sur les mesures d’aides d’Etat en échangeant
 leurs notifications les plus récentes à l’OMC, conformément à l’art. XVI:1 du GATT
 1994 et à l’art. 25 de l’Accord de l’OMC sur les subventions et les mesures compensatoires.
-3. Après que l’un des Etats de l’AELE ou le Mexique, selon le cas, a reçu une demande correctement documentée et avant l’ouverture d’une enquête conformément
-aux dispositions de l’Accord mentionné au par. 1 du présent article, cette Partie la
-notifie par écrit à la Partie dont les marchandises sont soupçonnées de faire l’objet
+3. Après que l’un des Etats de l’AELE ou le Mexique, selon le cas, a reçu une
+demande correctement documentée et avant l’ouverture d’une enquête conformément aux dispositions de l’Accord mentionné au par. 1 du présent article, cette Partie
+la notifie par écrit à la Partie dont les marchandises sont soupçonnées de faire l’objet
 de subventions et consent un délai de deux jours pour la tenue de consultations en
 vue de trouver une solution mutuellement acceptable. L’issue des consultations est
 communiquée aux autres Parties.
@@ -294,21 +301,15 @@ Art. 13
 
 Mesures antidumping
 
-1. Les droits et les obligations des Parties concernant l’application des mesures antidumping sont régis par l’art. VI du GATT 1994 et par l’Accord sur la mise en œuvre de l’art. VI du GATT 199416.
+1. Les droits et les obligations des Parties concernant l’application des mesures
+antidumping sont régis par l’art. VI du GATT 1994 et par l’Accord sur la mise en
+œuvre de l’art. VI du GATT 199416.
 2. Après que l’un des Etats de l’AELE ou le Mexique, selon le cas, a reçu une demande correctement documentée et avant l’ouverture d’une enquête conformément
 aux dispositions de l’Accord mentionné au par. 1 du présent article, cette Partie la
 notifie par écrit à la Partie dont les marchandises sont soupçonnées de faire l’objet
 de dumping et consent un délai de deux jours pour la tenue de consultations en vue
 de trouver une solution mutuellement acceptable. L’issue des consultations est
 communiquée aux autres Parties.
-Art. 14
-
-Mesures de sauvegarde
-
-1. Si une marchandise provenant d’une Partie est importée sur le territoire d’une
-autre Partie dans des quantités et des conditions telles qu’elles causent ou risquent
-de causer:
-
 13
 14
 15
@@ -323,8 +324,15 @@ RS 0.632.20 annexe 1A.8
 
 Ac. entre les Etats de l’AELE et le Mexique
 
+Art. 14
+
 0.632.315.631.1
 
+Mesures de sauvegarde
+
+1. Si une marchandise provenant d’une Partie est importée sur le territoire d’une
+autre Partie dans des quantités et des conditions telles qu’elles causent ou risquent de
+causer:
 (a) un sérieux préjudice au secteur d’activité concerné de la Partie importatrice
 ou aux marchandises en concurrence directe produites sur le territoire de la
 Partie importatrice; ou
@@ -337,13 +345,17 @@ d’entreprendre pour résoudre les difficultés rencontrées et consistent norm
 en la suspension de la réduction supplémentaire d’un taux de taxation accordée
 conformément au présent Accord sur la marchandise concernée ou en l’augmentation du taux de taxation sur cette même marchandise.
 3. De telles mesures contiennent des indications prévoyant leur élimination progressive jusqu’à leur suppression complète au plus tard à l’expiration du délai fixé. Ces
-mesures sont prises pour une période ne dépassant pas une année. Dans des circonstances très exceptionnelles, de telles mesures peuvent être prises pour une période maximale de trois ans. Aucune mesure de sauvegarde ne s’applique à l'importation d’une marchandise ayant déjà fait l’objet d’une telle mesure, et ce pendant
-une période de trois ans au moins à partir de l’expiration de la précédente mesure.
-4. La Partie ayant l’intention de prendre des mesures de sauvegarde dans le cadre
-du présent article offre à l’autre Partie des compensations sous la forme d’une libéralisation des échanges équivalente, correspondant au montant des importations de
+mesures sont prises pour une période ne dépassant pas une année. Dans des circonstances très exceptionnelles, de telles mesures peuvent être prises pour une
+période maximale de trois ans. Aucune mesure de sauvegarde ne s’applique à
+l’importation d’une marchandise ayant déjà fait l’objet d’une telle mesure, et ce
+pendant une période de trois ans au moins à partir de l’expiration de la précédente
+mesure.
+4. La Partie ayant l’intention de prendre des mesures de sauvegarde dans le cadre du
+présent article offre à l’autre Partie des compensations sous la forme d’une libéralisation des échanges équivalente, correspondant au montant des importations de
 cette Partie. La libéralisation des échanges proposée consiste normalement en des
 concessions ayant un impact commercial équivalent ou en des concessions portant
-sur un montant correspondant à la valeur des droits additionnels attendus de la mesure de sauvegarde.
+sur un montant correspondant à la valeur des droits additionnels attendus de la
+mesure de sauvegarde.
 5. L’offre est faite avant l’adoption de la mesure de sauvegarde et en même temps
 que la communication des informations et la notification au Comité mixte, conformément aux dispositions du présent article. Si la Partie dont les marchandises font
 l’objet des mesures de sauvegarde envisagées considère que la proposition n’est pas
@@ -352,17 +364,16 @@ présent article, s’accorder sur d’autres formes de compensation commerciale
 6. Si les Parties concernées ne parviennent pas à un accord sur la compensation, la
 Partie dont les marchandises font l’objet des mesures de sauvegarde peut appliquer
 des droits de douane compensatoires d’un impact commercial équivalant aux mesures prises conformément au présent article. Ladite Partie applique ces droits compensatoires tout au plus pendant la période nécessaire pour obtenir l’impact commercial équivalent.
-7. Dans les cas mentionnés au présent article, avant de prendre les mesures prévues
-ou dès que possible pour les cas mentionnés au par. 8 (b) du présent article, un Etat
-de l’AELE ou le Mexique, selon le cas, communique au Comité mixte toutes les informations nécessaires en vue de trouver une solution mutuellement acceptable pour
-les Parties.
-
 7
 
 0.632.315.631.1
 
 Régime tarifaire AELE
 
+7. Dans les cas mentionnés au présent article, avant de prendre les mesures prévues
+ou dès que possible pour les cas mentionnés au par. 8 (b) du présent article, un Etat
+de l’AELE ou le Mexique, selon le cas, communique au Comité mixte toutes les informations nécessaires en vue de trouver une solution mutuellement acceptable pour
+les Parties.
 8. Pour la mise en œuvre des paragraphes susmentionnés, les dispositions suivantes
 s’appliquent:
 (a) Le Comité mixte examine les difficultés soulevées par les circonstances
@@ -373,8 +384,9 @@ fin aux difficultés ou si aucune autre solution satisfaisante, eu égard au pro
 de trente jours, la Partie importatrice peut prendre les mesures appropriées
 pour remédier au problème et, en l’absence d’accord sur des compensations,
 la Partie dont les marchandises font l’objet des mesures de sauvegarde peut
-appliquer des droits de douane compensatoires, conformément aux dispositions du présent article. L’application de tels droits compensatoires est immédiatement notifiée au Comité mixte. Lors du choix des mesures de sauvegarde et des droits compensatoires, priorité est donnée à ceux qui perturbent
-le moins le fonctionnement du présent Accord.
+appliquer des droits de douane compensatoires, conformément aux dispositions du présent article. L’application de tels droits compensatoires est
+immédiatement notifiée au Comité mixte. Lors du choix des mesures de
+sauvegarde et des droits compensatoires, priorité est donnée à ceux qui perturbent le moins le fonctionnement du présent Accord.
 (b) Si des circonstances exceptionnelles nécessitant des mesures immédiates
 rendent impossible la communication ou l’examen préalable, la Partie concernée peut, dans les situations mentionnées au présent article, prendre sans
 attendre des mesures préventives afin de régler la situation. Elle en informe
@@ -397,28 +409,30 @@ d’autres produits nécessaires à la Partie exportatrice; ou
 pays, qui sont essentielles pour une industrie nationale de transformation
 pendant les périodes où le prix national en est maintenu au-dessous du prix
 mondial en exécution d’un plan gouvernemental de stabilisation; ou
-(c) une réexportation vers un pays tiers d’une marchandise sur laquelle la Partie
-exportatrice maintient des taxes à l’exportation ou impose des restrictions ou
-des interdictions à l’exportation,
-
 8
 
 Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+(c) une réexportation vers un pays tiers d’une marchandise sur laquelle la Partie
+exportatrice maintient des taxes à l’exportation ou impose des restrictions ou
+des interdictions à l’exportation,
 et si les situations susmentionnées entraînent ou risquent d’entraîner des difficultés
 importantes pour la Partie exportatrice, celle-ci peut imposer des restrictions à
 l’exportation ou appliquer des droits de douane.
 2. Lors du choix des mesures, priorité est donnée à celles qui perturbent le moins le
-fonctionnement du présent Accord. De telles mesures ne sont pas appliquées de façon à constituer soit un moyen de discrimination arbitraire ou injustifiée lorsque les
-mêmes conditions existent, soit une restriction déguisée au commerce. Elles sont
-éliminées dès que les circonstances ne justifient plus leur maintien. En outre, les mesures qui peuvent être adoptées conformément au par. 1 (b) du présent article ne
+fonctionnement du présent Accord. De telles mesures ne sont pas appliquées de
+façon à constituer soit un moyen de discrimination arbitraire ou injustifiée lorsque
+les mêmes conditions existent, soit une restriction déguisée au commerce. Elles sont
+éliminées dès que les circonstances ne justifient plus leur maintien. En outre, les
+mesures qui peuvent être adoptées conformément au par. 1 (b) du présent article ne
 peuvent avoir pour effet d’accroître les exportations ou de renforcer la protection
 accordée à l’industrie nationale de transformation et d’aller à l’encontre des dispositions du présent Accord relatives à la non-discrimination.
 3. Avant de prendre les mesures mentionnées au par. 1 du présent article ou dès que
 possible pour les cas où s’applique le par. 4 du présent article, l’Etat de l’AELE ou
-le Mexique, selon le cas, communique au Comité mixte toutes les informations appropriées en vue de trouver une solution mutuellement acceptable pour les Parties.
+le Mexique, selon le cas, communique au Comité mixte toutes les informations
+appropriées en vue de trouver une solution mutuellement acceptable pour les Parties.
 Celles-ci, dans le cadre des consultations du Comité mixte, peuvent s’accorder sur
 les moyens nécessaires pour mettre fin aux difficultés. Si aucun accord n’est trouvé
 dans un délai de trente jours, la Partie exportatrice peut prendre des mesures conformément aux dispositions du présent article sur l’exportation du produit concerné.
@@ -439,16 +453,16 @@ un calendrier en vue de leur suppression.
 2. Si un Etat de l’AELE ou le Mexique connaît de graves difficultés de balance des
 paiements ou en est menacé de manière imminente, l’Etat de l’AELE ou le Mexique,
 selon le cas, conformément aux conditions énoncées dans le GATT 1994, peut prendre des mesures restrictives sur les importations. Ces mesures sont limitées dans le
-temps et ne peuvent aller au-delà de ce qui est nécessaire pour remédier à la situation. L’Etat de l’AELE ou le Mexique, selon le cas, en informe sans attendre l’autre
-Partie.
 
 9
 
 0.632.315.631.1
 
-Art. 17
-
 Régime tarifaire AELE
+
+temps et ne peuvent aller au-delà de ce qui est nécessaire pour remédier à la situation. L’Etat de l’AELE ou le Mexique, selon le cas, en informe sans attendre l’autre
+Partie.
+Art. 17
 
 Exceptions générales
 
@@ -466,8 +480,7 @@ nature à induire en erreur;
 (e) se rapportant aux articles fabriqués dans les prisons;
 (f) imposées pour la protection de trésors nationaux ayant une valeur artistique,
 historique ou archéologique;
-(g) se rapportant à la conservation des ressources naturelles épuisables, si de
-telles mesures sont appliquées conjointement avec des restrictions à la production ou à la consommation nationales;
+(g) se rapportant à la conservation des ressources naturelles épuisables, si de telles mesures sont appliquées conjointement avec des restrictions à la production ou à la consommation nationales;
 (h) prises en exécution d’engagements contractés en vertu d’un accord intergouvernemental sur un produit de base qui est conforme aux critères soumis
 à l’OMC et non désapprouvés par elle ou qui est lui-même soumis à l’OMC
 et n’est pas désapprouvé par elle;
@@ -487,19 +500,17 @@ des dispositions du présent Accord relatives à la non-discrimination;
 
 (j)
 
-essentielles à l’acquisition ou à la répartition de produits pour lesquels se
-fait sentir une pénurie générale ou locale; toutefois, lesdites mesures doivent
-être compatibles avec le principe selon lequel tous les membres de l’OMC
-ont droit à une part équitable de l’approvisionnement international de ces
-produits, et les mesures qui sont incompatibles avec les autres dispositions
-du présent Accord sont supprimées dès que les circonstances qui les ont
-motivées ont cessé d’exister.
+essentielles à l’acquisition ou à la répartition de produits pour lesquels se fait
+sentir une pénurie générale ou locale; toutefois, lesdites mesures doivent être
+compatibles avec le principe selon lequel tous les membres de l’OMC ont
 
 Ac. entre les Etats de l’AELE et le Mexique
 
-Art. 18
-
 0.632.315.631.1
+
+droit à une part équitable de l’approvisionnement international de ces produits, et les mesures qui sont incompatibles avec les autres dispositions du
+présent Accord sont supprimées dès que les circonstances qui les ont motivées ont cessé d’exister.
+Art. 18
 
 Exceptions concernant la sécurité
 
@@ -507,7 +518,8 @@ Aucune disposition du présent Accord n’est interprétée
 (a) comme imposant à une Partie l’obligation de fournir des renseignements
 dont la divulgation serait, à son avis, contraire aux intérêts essentiels de sa
 sécurité;
-(b) comme empêchant une Partie de prendre toutes mesures qu’elle estime nécessaires à la protection des intérêts essentiels de sa sécurité:
+(b) comme empêchant une Partie de prendre toutes mesures qu’elle estime
+nécessaires à la protection des intérêts essentiels de sa sécurité:
 (i) se rapportant aux matières fissibles ou aux matières qui servent à leur
 fabrication;
 (ii) se rapportant au trafic d’armes, de munitions et de matériel de guerre et
@@ -538,10 +550,7 @@ d’une autre Partie;
 commerciale sur le territoire d’une autre Partie;
 (d) par un fournisseur de services d’une Partie grâce à la présence de personnes
 physiques d’une Partie sur le territoire d’une autre Partie.
-2. La présente section s’applique à tous les secteurs de services, à l’exception:
-(a) des services aériens, y compris les transports aériens domestiques et internationaux, qu’ils soient réguliers ou non, ainsi que les services auxiliaires en
-rapport avec les services aériens, excepté:
-(i) les services de réparation et de maintenance des aéronefs, lorsque ceuxci sont retirés du service;
+
 17
 
 RS 0.120
@@ -552,6 +561,10 @@ RS 0.120
 
 Régime tarifaire AELE
 
+2. La présente section s’applique à tous les secteurs de services, à l’exception:
+(a) des services aériens, y compris les transports aériens domestiques et internationaux, qu’ils soient réguliers ou non, ainsi que les services auxiliaires en
+rapport avec les services aériens, excepté:
+(i) les services de réparation et de maintenance des aéronefs, lorsque ceuxci sont retirés du service;
 (ii) la vente et la commercialisation de services de transports aériens;
 (iii) les services de système informatisé de réservation (CRS).
 3. Les services de transport maritime et les services financiers sont soumis aux dispositions des sections II et III, sous réserve de dispositions contraires.
@@ -581,12 +594,6 @@ Est réputée «personne morale de l’AELE» ou respectivement «personne moral
 Mexique» toute personne morale établie conformément à la législation d’un Etat de
 l’AELE, respectivement du Mexique, et ayant son siège, son administration centrale
 ou son lieu principal d’activités sur le territoire dudit Etat de l’AELE, respectivement du Mexique.
-Une personne morale ayant uniquement son siège ou son administration centrale sur
-le territoire dudit Etat de l’AELE, respectivement sur le territoire du Mexique, ne
-peut pas être considérée comme étant une personne morale originaire dudit Etat de
-l’AELE ou une personne morale mexicaine, à moins que ses activités aient un lien
-réel avec l’économie dudit Etat de l’AELE, respectivement du Mexique.
-
 18
 19
 20
@@ -603,6 +610,11 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+Une personne morale ayant uniquement son siège ou son administration centrale sur
+le territoire dudit Etat de l’AELE, respectivement sur le territoire du Mexique, ne
+peut pas être considérée comme étant une personne morale originaire dudit Etat de
+l’AELE ou une personne morale mexicaine, à moins que ses activités aient un lien
+réel avec l’économie dudit Etat de l’AELE, respectivement du Mexique.
 Est réputé «ressortissant» toute personne physique ayant la nationalité d’un Etat de
 l’AELE ou du Mexique, conformément à la législation dudit Etat de l’AELE, respectivement du Mexique21.
 Est réputé «fournisseur de services» d’une Partie toute personne originaire de cette
@@ -619,7 +631,8 @@ sous forme de contingents numériques, de monopoles, de fournisseurs exclusifs d
 (b) des limitations concernant la valeur totale des transactions ou avoirs en rapport avec les services, sous forme de contingents numériques ou de
 l’exigence d’un examen des besoins économiques;
 (c) des limitations concernant le nombre total d’opérations de services ou la
-quantité totale de services produits, exprimées en unités numériques déterminées, sous forme de contingents ou de l’exigence d’un examen des besoins économiques;
+quantité totale de services produits, exprimées en unités numériques déterminées, sous forme de contingents ou de l’exigence d’un examen des
+besoins économiques;
 (d) des limitations concernant le nombre total de personnes physiques qui peuvent être employées dans un secteur de services particulier, ou qu’un fournisseur de services peut employer et qui sont nécessaires pour la fourniture
 d’un service spécifique, et dont il s’occupe directement, sous forme de contingents numériques ou de l’exigence d’un examen des besoins économiques;
 (e) des limitations concernant la participation de capital étranger, exprimées
@@ -629,23 +642,22 @@ particuliers ou globaux; et
 (f) des mesures qui prescrivent des types spécifiques d’entité juridique ou de
 coentreprise par l’intermédiaire desquels un fournisseur de services peut
 fournir un service.
+21
+
+«Ressortissant» désigne aussi le résident permanent si ce dernier est traité comme un
+national, conformément à la législation de la Partie concernée.
+
+13
+
+0.632.315.631.1
 Art. 22
+
+Régime tarifaire AELE
 
 Traitement de la nation la plus favorisée
 
 1. Sous réserve d’exceptions découlant de l’harmonisation de réglementations, qui
 est fondée sur des accords conclus par une Partie avec un pays tiers et prévoyant une
-
-21
-
-«Ressortissant» désigne aussi le résident permanent si ce dernier est traité comme un national, conformément à la législation de la Partie concernée.
-
-13
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
 reconnaissance mutuelle conformément aux dispositions de l’art. VII de l’AGCS22,
 les Etats de l’AELE et le Mexique accorderont aux fournisseurs de services d’une
 autre Partie un traitement non moins favorable que celui qu’ils accordent aux fournisseurs de services similaires de tout autre pays.
@@ -655,13 +667,15 @@ de cette disposition.
 3. Si une Partie conclut un accord du type mentionné au par. 2, elle offre aux autres
 Parties la possibilité de négocier les avantages qui ont été accordés.
 4. Les Parties conviennent de réexaminer l’exclusion mentionnée au par. 2 en vue
-de son annulation dans un délai ne dépassant pas trois ans à partir de l’entrée en vigueur du présent Accord.
+de son annulation dans un délai ne dépassant pas trois ans à partir de l’entrée en
+vigueur du présent Accord.
 Art. 23
 
 Traitement national
 
 1. Chaque Partie accorde, conformément aux dispositions de l’art. 24 du présent
-Accord, aux fournisseurs de services d’une autre Partie, pour toutes les mesures relatives à la fourniture de services, un traitement non moins favorable que celui
+Accord, aux fournisseurs de services d’une autre Partie, pour toutes les mesures
+relatives à la fourniture de services, un traitement non moins favorable que celui
 qu’elle accorde à ses propres fournisseurs de services similaires.
 2. Une Partie peut se conformer aux exigences énoncées au par. 1 en accordant aux
 fournisseurs de services d’une autre Partie un traitement formellement identique à
@@ -681,9 +695,7 @@ ou des fournisseurs de services d’une autre Partie par rapport à ses propres 
 ou fournisseurs de services similaires.
 3. Dans un délai ne dépassant pas trois ans à partir de l’entrée en vigueur du présent
 Accord, le Comité mixte prend une décision prévoyant la suppression substantielle
-de toute mesure discriminatoire restante entre les Parties dans les secteurs et les modes de fourniture entrant dans le champ d’application de la présente section. Cette
-décision contient:
-
+de toute mesure discriminatoire restante entre les Parties dans les secteurs et les
 22
 23
 
@@ -696,6 +708,8 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+modes de fourniture entrant dans le champ d’application de la présente section. Cette
+décision contient:
 (a) une liste des engagements établissant le niveau de libéralisation que les Parties acceptent de s’accorder les unes aux autres au terme d’une période de
 transition de dix ans à partir de l’entrée en vigueur du présent Accord; et
 (b) un calendrier du processus de libéralisation pour chaque Partie afin
@@ -727,17 +741,6 @@ Partie pour l’autorisation, l’établissement de licences et la certification
 2. Chaque accord est conforme aux dispositions correspondantes de l’Accord de
 l’OMC et, en particulier, de l’art. VII de l’AGCS24.
 
-Section II
-
-Transport maritime
-
-Art. 27
-
-Transport maritime international
-
-1. La présente section s’applique au transport maritime international, y compris le
-transport intermodal et le transport de porte-à-porte engageant un passage par mer.
-
 24
 
 RS 0.632.20 annexe 1B
@@ -746,15 +749,26 @@ RS 0.632.20 annexe 1B
 
 0.632.315.631.1
 
+Section II
+
+Transport maritime
+
+Art. 27
+
+Transport maritime international
+
 Régime tarifaire AELE
 
+1. La présente section s’applique au transport maritime international, y compris le
+transport intermodal et le transport de porte-à-porte engageant un passage par mer.
 2. Les définitions contenues à l’art. 20 s’appliquent à la présente section25.
 3. Eu égard aux niveaux existants de libéralisation entre les Parties en matière de
 transport maritime international:
 (a) les Parties continuent à appliquer les principes de libre accès au marché et au
 trafic maritime international sur une base commerciale et non discriminatoire;
 (b) chaque Partie continue d’accorder à tous les navires exploités par des fournisseurs de services originaires d’une autre Partie un traitement non moins
-favorable que celui qu’elle accorde à ses propres navires, notamment en matière d’accès aux ports, de l’utilisation de l’infrastructure et des services
+favorable que celui qu’elle accorde à ses propres navires, notamment en
+matière d’accès aux ports, de l’utilisation de l’infrastructure et des services
 auxiliaires maritimes des ports ainsi que des frais et charges s’y rapportant,
 des facilités douanières et de l’assignation de mouillage ainsi que des facilités de chargement et de déchargement.
 4. Chaque Partie autorise les fournisseurs de services d’une autre Partie à disposer
@@ -777,11 +791,7 @@ Définitions
 Conformément aux termes de l’Annexe de l’AGCS26 sur les services financiers et du
 Mémorandum d’accord sur les engagements relatifs aux services financiers de
 l’AGCS, aux fins de la présente section:
-«présence commerciale» désigne toute entité juridique sur le territoire d’une Partie
-offrant des services financiers. Cela comprend les filiales contrôlées entièrement ou
-partiellement, les coentreprises, partenariats, succursales, agences, bureaux de représentation ou toute autre organisation exerçant une activité sous franchise.
-Est réputé «service financier» tout service de nature financière offert par un fournisseur de services financiers d’une Partie. Les services financiers comprennent les activités suivantes:
-A. L’assurance et les services liés à l’assurance:
+
 25
 
 26
@@ -800,6 +810,12 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+«présence commerciale» désigne toute entité juridique sur le territoire d’une Partie
+offrant des services financiers. Cela comprend les filiales contrôlées entièrement ou
+partiellement, les coentreprises, partenariats, succursales, agences, bureaux de représentation ou toute autre organisation exerçant une activité sous franchise.
+Est réputé «service financier» tout service de nature financière offert par un fournisseur de services financiers d’une Partie. Les services financiers comprennent les
+activités suivantes:
+A. L’assurance et les services liés à l’assurance:
 1.
 
 l’assurance directe (y compris la co-assurance):
@@ -845,8 +861,8 @@ les garanties et les engagements;
 6.
 
 les opérations d’achat et de vente, et les transactions financières pour son
-propre compte ou pour le compte de clients, sur un marché d’échange, sur
-un marché de transferts ou sur tout autre marché, portant sur:
+propre compte ou pour le compte de clients, sur un marché d’échange, sur un
+marché de transferts ou sur tout autre marché, portant sur:
 (a) les instruments du marché monétaire, y compris les chèques, les billets
 de banque et les certificats de dépôts;
 (b) le change de devises;
@@ -861,6 +877,11 @@ encaisses d’or;
 
 la participation à l’émission de toute sorte de titres, y compris les souscriptions et les placements en tant qu’agent (public ou privé) ainsi que l’offre de
 services liée à ces émissions;
+17
+
+0.632.315.631.1
+
+Régime tarifaire AELE
 
 8.
 
@@ -868,24 +889,16 @@ le courtage sur les monnaies;
 
 9.
 
-la gestion d’actifs, telle que la gestion des liquidités et des portefeuilles,
-toute forme de gestion d’investissements collectifs, la gestion de fonds de
-pension, la gestion de l’épargne bloquée, les services de dépôt et de gestion
-fiduciaires;
+la gestion d’actifs, telle que la gestion des liquidités et des portefeuilles, toute forme de gestion d’investissements collectifs, la gestion de fonds de pension, la gestion de l’épargne bloquée, les services de dépôt et de gestion fiduciaires;
 
 10. les services de règlement et de compensation des actifs financiers, y compris
 les titres, les produits dérivés et les autres instruments négociables;
-
-17
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
-11. la communication d’informations financières, le traitement des données à caractère financier et l’offre de programmes informatiques par d’autres fournisseurs de services financiers;
+11. la communication d’informations financières, le traitement des données à
+caractère financier et l’offre de programmes informatiques par d’autres fournisseurs de services financiers;
 12. le conseil, l’intermédiation et les autres services financiers liés à toutes les
 activités énumérées aux sous-paragraphes allant de (1) à (11), y compris
-l’analyse et le conseil en matière de crédit, la recherche en matière d'investissement et de gestion de portefeuilles, le conseil en matière de fusion et acquisition, de restructuration et de stratégie d’entreprise;
+l’analyse et le conseil en matière de crédit, la recherche en matière d’investissement et de gestion de portefeuilles, le conseil en matière de fusion et
+acquisition, de restructuration et de stratégie d’entreprise;
 Est réputée «fournisseur de services financiers» toute personne physique ou morale
 d’une Partie autorisée à offrir des services financiers. La notion de «fournisseur de
 services financiers» n’inclut pas d’entité publique;
@@ -915,12 +928,6 @@ d’une entreprise existante.
 2. Chaque Partie peut exiger d’un fournisseur de services financiers d’une autre
 Partie qu’il s’établisse selon le droit de cette Partie. Elle peut également imposer des
 modalités et conditions lors de l’établissement d’un fournisseur de services financiers, aussi longtemps que celles-ci ne sont pas incompatibles avec les autres dispositions de la présente section.
-3. Aucune Partie ne peut adopter de nouvelles mesures relatives à l’établissement et
-à l’activité des fournisseurs de services financiers d’une autre Partie qui soient plus
-discriminatoires que celles appliquées lors de l’entrée en vigueur du présent Accord.
-4. Aucune Partie ne peut adopter, appliquer ou maintenir les mesures suivantes:
-(a) des limitations concernant le nombre de fournisseurs de services, que ce soit
-sous forme de contingents numériques, de monopoles, de fournisseurs exclusifs de services ou de l’exigence d’un examen des besoins économiques;
 
 18
 
@@ -928,10 +935,17 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+3. Aucune Partie ne peut adopter de nouvelles mesures relatives à l’établissement et
+à l’activité des fournisseurs de services financiers d’une autre Partie qui soient plus
+discriminatoires que celles appliquées lors de l’entrée en vigueur du présent Accord.
+4. Aucune Partie ne peut adopter, appliquer ou maintenir les mesures suivantes:
+(a) des limitations concernant le nombre de fournisseurs de services, que ce soit
+sous forme de contingents numériques, de monopoles, de fournisseurs exclusifs de services ou de l’exigence d’un examen des besoins économiques;
 (b) des limitations concernant la valeur totale des transactions ou avoirs en rapport avec les services, sous forme de contingents numériques ou de
 l’exigence d’un examen des besoins économiques;
 (c) des limitations concernant le nombre total d’opérations de services ou la
-quantité totale de services produits, exprimées en unités numériques déterminées, sous forme de contingents ou de l’exigence d’un examen des besoins économiques;
+quantité totale de services produits, exprimées en unités numériques déterminées, sous forme de contingents ou de l’exigence d’un examen des
+besoins économiques;
 (d) des limitations concernant le nombre total de personnes physiques qui peuvent être employées dans un secteur de services particulier, ou qu’un fournisseur de services peut employer et qui sont nécessaires pour la fourniture
 d’un service spécifique, et dont il s’occupe directement, sous forme de contingents numériques ou de l’exigence d’un examen des besoins économiques; et
 (e) des limitations concernant la participation de capital étranger, exprimées
@@ -954,23 +968,25 @@ autre Partie et situés sur le territoire de ladite autre Partie. Cette obligati
 pas ladite Partie à autoriser lesdits fournisseurs à exercer leur activité ou à réaliser
 des opérations commerciales, à faire du démarchage, de la publicité ou de la promotion pour développer leur activité. Chaque Partie définit, pour les besoins de cette
 obligation, les notions d’«exercer son activité», de «réaliser des opérations commerciales», de «démarchage», de «publicité» et de «promotion».
+
+19
+
+0.632.315.631.1
 Art. 31
+
+Régime tarifaire AELE
 
 Traitement national
 
 1. Chaque Partie accorde aux fournisseurs de services financiers des autres Parties,
 y compris à ceux déjà établis sur son territoire à la date d’entrée en vigueur du présent Accord, un traitement non moins favorable que celui qu’elle accorde à ses propres fournisseurs de services financiers similaires sur son territoire en ce qui concerne l’établissement, l’acquisition, l’expansion, la gestion, la direction, l’exploitation et la vente ou toute autre aliénation d’activités commerciales de fournisseurs
 de services financiers sur son territoire.
-19
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
 2. La Partie qui autorise l’offre transfrontalière d’un service financier accorde aux
-fournisseurs de services financiers d’une autre Partie un traitement non moins favorable que celui qu’elle accorde à ses propres fournisseurs de services financiers similaires en ce qui concerne l’offre dudit service financier.
+fournisseurs de services financiers d’une autre Partie un traitement non moins favorable que celui qu’elle accorde à ses propres fournisseurs de services financiers
+similaires en ce qui concerne l’offre dudit service financier.
 3. Le traitement accordé par une Partie aux fournisseurs de services financiers d’une
-autre Partie, qu’il soit différent ou identique à celui accordé à ses propres fournisseurs de services financiers similaires, est conforme au par. 1 du présent article si ledit traitement offre les mêmes possibilités concurrentielles.
+autre Partie, qu’il soit différent ou identique à celui accordé à ses propres fournisseurs de services financiers similaires, est conforme au par. 1 du présent article si
+ledit traitement offre les mêmes possibilités concurrentielles.
 4. Le traitement accordé par une Partie offre les mêmes possibilités concurrentielles
 s’il ne modifie pas les conditions de concurrence en faveur des fournisseurs de services financiers nationaux par rapport aux conditions offertes aux fournisseurs de
 services financiers d’une autre Partie.
@@ -985,21 +1001,13 @@ services financiers d’une autre Partie que celui qu’elle accorde aux fournis
 services financiers similaires de tout autre pays, qu’il soit ou ne soit pas Partie au
 présent Accord.
 2. Un traitement accordé en vertu d’autres accords conclus par une Partie avec un
-pays tiers et notifiés conformément aux dispositions de l’art. V de l’ACGS27 est exclu de la présente disposition.
+pays tiers et notifiés conformément aux dispositions de l’art. V de l’ACGS27 est
+exclu de la présente disposition.
 3. Si une Partie conclut un accord du type mentionné au par. 2, elle accorde aux
 autres Parties les mêmes possibilités de négocier les avantages qui ont été accordés.
 4. Les Parties conviennent de réexaminer l’exclusion mentionnée au par. 2 en vue
-de son annulation dans un délai ne dépassant pas trois ans à partir de l’entrée en vigueur du présent Accord.
-Art. 33
-
-Personnel clé
-
-1. Aucune Partie ne peut exiger d’un fournisseur de services financiers d’une autre
-Partie l’engagement de personnes d’une nationalité particulière parmi les membres
-de sa direction ou de son personnel clé.
-2. Aucune Partie ne peut exiger que plus d’une majorité simple des membres de la
-direction d’un fournisseur de services financiers d’une autre Partie soit composée de
-ses ressortissants, de ses résidents ou d’une combinaison des deux.
+de son annulation dans un délai ne dépassant pas trois ans à partir de l’entrée en
+vigueur du présent Accord.
 
 27
 
@@ -1009,14 +1017,24 @@ RS 0.632.20 annexe 1B
 
 Ac. entre les Etats de l’AELE et le Mexique
 
-Art. 34
+Art. 33
 
 0.632.315.631.1
 
+Personnel clé
+
+1. Aucune Partie ne peut exiger d’un fournisseur de services financiers d’une autre
+Partie l’engagement de personnes d’une nationalité particulière parmi les membres
+de sa direction ou de son personnel clé.
+2. Aucune Partie ne peut exiger que plus d’une majorité simple des membres de la
+direction d’un fournisseur de services financiers d’une autre Partie soit composée de
+ses ressortissants, de ses résidents ou d’une combinaison des deux.
+Art. 34
+
 Engagements
 
-1. Aucune disposition de la présente section n’est interprétée comme empêchant
-une Partie d’appliquer:
+1. Aucune disposition de la présente section n’est interprétée comme empêchant une
+Partie d’appliquer:
 (a) toute mesure existante incompatible avec les art. 29 à 33 du présent Accord
 et mentionnée à l’Annexe VIII; ou
 (b) un amendement à toute mesure discriminatoire mentionnée à l’Annexe VIII,
@@ -1043,12 +1061,8 @@ Art. 36
 
 Mesures prudentielles
 
-1. Aucune disposition de la présente section n’est interprétée comme empêchant
-une Partie d’adopter, d’appliquer ou de maintenir des mesures prudentielles raisonnables, telles que:
-(a) la protection des investisseurs, des déposants, des titulaires de polices, des
-bénéficiaires de polices, des créanciers fiduciaires d’un fournisseur de services financiers ou de tout autre acteur semblable présent sur les marchés financiers; ou
-(b) le maintien de la sécurité, de la solvabilité, de l’intégrité ou de la responsabilité financière des fournisseurs de services financiers; ou
-(c) la garantie de l’intégrité et de la stabilité du système financier d’une Partie.
+1. Aucune disposition de la présente section n’est interprétée comme empêchant une
+Partie d’adopter, d’appliquer ou de maintenir des mesures prudentielles raisonnables, telles que:
 
 21
 
@@ -1056,6 +1070,11 @@ bénéficiaires de polices, des créanciers fiduciaires d’un fournisseur de se
 
 Régime tarifaire AELE
 
+(a) la protection des investisseurs, des déposants, des titulaires de polices, des
+bénéficiaires de polices, des créanciers fiduciaires d’un fournisseur de services financiers ou de tout autre acteur semblable présent sur les marchés
+financiers; ou
+(b) le maintien de la sécurité, de la solvabilité, de l’intégrité ou de la responsabilité financière des fournisseurs de services financiers; ou
+(c) la garantie de l’intégrité et de la stabilité du système financier d’une Partie.
 2. Ces mesures ne vont pas au-delà de ce qui est nécessaire pour atteindre les objectifs fixés et ne discriminent pas les fournisseurs de services financiers d’une autre
 Partie par rapport à ses propres fournisseurs de services financiers similaires.
 3. Aucune disposition de la présente section n’est interprétée comme obligeant une
@@ -1072,11 +1091,12 @@ de commenter ces mesures. Ces mesures sont communiquées:
 (b) sous une autre forme écrite ou électronique.
 2. Les autorités financières compétentes de chaque Partie communiquent aux intéressés leurs exigences pour les licences en matière de fourniture de services financiers.
 3. Les autorités financières compétentes informent les candidats, à leur demande, de
-l’état d’avancement de la procédure. Si ces autorités ont besoin d’informations additionnelles, elles en informent les candidats sans retard indu.
+l’état d’avancement de la procédure. Si ces autorités ont besoin d’informations
+additionnelles, elles en informent les candidats sans retard indu.
 4. Chaque Partie met tout en œuvre pour garantir l’application sur son territoire des
 «Core principles for Effective Banking Supervision» du Comité de Bâle, les normes
-et les principes de l’International Association of Insurance Supervisors et les «Objectives and Principles for Securities Regulation» de l’International Organisation of
-Securities Commission.
+et les principes de l’International Association of Insurance Supervisors et les
+«Objectives and Principles for Securities Regulation» de l’International Organisation of Securities Commission.
 Art. 38
 
 Nouveaux services financiers
@@ -1089,7 +1109,13 @@ dans laquelle peut être fourni le service et d’exiger une autorisation pour l
 dudit service. Si une telle autorisation est demandée, une décision est prise dans un
 délai raisonnable et seule la réglementation prudentielle peut être invoquée pour
 justifier un refus.
+22
+
+Ac. entre les Etats de l’AELE et le Mexique
+
 Art. 39
+
+0.632.315.631.1
 
 Traitement des données
 
@@ -1097,16 +1123,9 @@ Traitement des données
 transférer des informations par voie électronique ou par d’autres voies ou sous
 d’autres formes dans son territoire et hors de celui-ci. Ce traitement de données est
 permis s’il s’agit de données concernant le cours habituel des activités dudit fournisseur de services financiers.
-
-22
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 2. En ce qui concerne le transfert de données personnelles, chaque Partie adopte les
 mesures nécessaires à la protection de la vie privée, des droits fondamentaux et des
-libertés individuelles. A cette fin, les Parties conviennent de coopérer afin d'améliorer le niveau de protection, conformément aux normes adoptées par les organisations
+libertés individuelles. A cette fin, les Parties conviennent de coopérer afin d’améliorer le niveau de protection, conformément aux normes adoptées par les organisations
 internationales concernées.
 3. Aucune disposition du présent article ne restreint le droit d’une Partie de protéger
 les données personnelles, la vie privée et la confidentialité des fichiers et des comptes personnels, à condition que ce droit ne soit pas utilisé pour contourner les dispositions du présent Accord.
@@ -1126,24 +1145,25 @@ Consultations
 concernant la présente section. L’autre Partie considère la demande avec bienveillance. Les Parties font part des résultats de leurs consultations au Sous-Comité
 chargé des services financiers lors de sa réunion annuelle.
 2. Les consultations mentionnées au présent article se tiennent en présence de fonctionnaires des autorités mentionnées à l’Annexe IX du présent Accord.
-3. Aucune disposition du présent article n’est interprétée comme obligeant les autorités participant aux consultations à divulguer des informations ou à prendre des mesures de nature à interférer avec des affaires individuelles relatives à la réglementation, à la supervision, à l’administration ou à l’application.
+3. Aucune disposition du présent article n’est interprétée comme obligeant les autorités participant aux consultations à divulguer des informations ou à prendre des
+mesures de nature à interférer avec des affaires individuelles relatives à la réglementation, à la supervision, à l’administration ou à l’application.
 4. Si l’autorité compétente d’une Partie recherche des informations à des fins de
 contrôle concernant un fournisseur de services financiers sur le territoire d’une autre
 Partie, elle peut s’adresser aux autorités compétentes de cette autre Partie pour obtenir les informations.
-Art. 42
-
-Règlement des différends
-
-Les arbitres désignés conformément au Chapitre VIII pour des différends portant sur
-des problèmes prudentiels ou d’autres affaires financières doivent posséder l'expertise nécessaire pour le service financier concerné par le différend ainsi qu’une expertise ou de l’expérience dans le droit des services financiers ou la pratique financière, notamment en matière d’institutions financières.
 
 23
 
 0.632.315.631.1
-
-Art. 43
+Art. 42
 
 Régime tarifaire AELE
+
+Règlement des différends
+
+Les arbitres désignés conformément au Chap. VIII pour des différends portant sur
+des problèmes prudentiels ou d’autres affaires financières doivent posséder l’expertise nécessaire pour le service financier concerné par le différend ainsi qu’une expertise ou de l’expérience dans le droit des services financiers ou la pratique financière,
+notamment en matière d’institutions financières.
+Art. 43
 
 Exceptions particulières
 
@@ -1154,10 +1174,9 @@ que lesdites activités ne soient exercées sur une base commerciale.
 2. Aucune disposition de la présente section ne s’applique aux activités exercées par
 une banque centrale, par une autorité monétaire ou par toute autre entité publique
 dans le cadre d’une politique monétaire ou de taux de change.
-3. Aucune disposition de la présente section n’est interprétée comme empêchant
-une Partie, y compris ses entités publiques, d’exercer des activités ou d’offrir des
-services exclusivement sur son territoire pour son propre compte, avec ses garanties
-et/ou ses ressources financières propres ou celles de ses entités publiques.
+3. Aucune disposition de la présente section n’est interprétée comme empêchant une
+Partie, y compris ses entités publiques, d’exercer des activités ou d’offrir des services exclusivement sur son territoire pour son propre compte, avec ses garanties et/ou
+ses ressources financières propres ou celles de ses entités publiques.
 
 Section IV
 
@@ -1167,10 +1186,12 @@ Art. 44
 
 Exceptions
 
-1. Les dispositions des sections I, II et III du présent chapitre sont sujettes aux exceptions énoncées au présent article.
+1. Les dispositions des sections I, II et III du présent chapitre sont sujettes aux
+exceptions énoncées au présent article.
 2. Sous réserve que ces mesures ne soient pas appliquées de façon à constituer soit
-un moyen de discrimination arbitraire ou injustifiable entre les pays pour lesquels
-les mêmes conditions existent, soit une restriction déguisée au commerce des services, rien dans les sections I, II et III du présent chapitre n’est interprété comme empêchant l’adoption ou l’application par toute Partie des mesures:
+un moyen de discrimination arbitraire ou injustifiable entre les pays pour lesquels les
+mêmes conditions existent, soit une restriction déguisée au commerce des services,
+rien dans les sections I, II et III du présent chapitre n’est interprété comme empêchant l’adoption ou l’application par toute Partie des mesures:
 (a) nécessaires à la protection de la moralité publique ou au maintien de l’ordre
 public et de la sécurité publique;
 (b) nécessaires à la protection de la santé et de la vie des personnes et des animaux ou à la préservation des végétaux;
@@ -1178,11 +1199,6 @@ public et de la sécurité publique;
 pas incompatibles avec les dispositions des sections I, II et III du présent
 Chapitre, y compris celles qui se rapportent:
 (i) à la prévention des pratiques de nature à induire en erreur et frauduleuses ou aux moyens de remédier aux effets d’un manquement à des contrats de services;
-(ii) à la protection de la vie privée des personnes pour ce qui est du traitement et de la dissémination de données confidentielles, ainsi qu’à la
-protection du caractère confidentiel des dossiers et comptes personnels;
-(iii) à la sécurité;
-(d) incompatibles avec les art. 22 et 32 du présent Accord, à condition que la
-différence de traitement résulte d’un accord visant à éviter la double imposition ou de dispositions visant à éviter la double imposition dans tout autre
 
 24
 
@@ -1190,6 +1206,11 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+(ii) à la protection de la vie privée des personnes pour ce qui est du traitement et de la dissémination de données confidentielles, ainsi qu’à la
+protection du caractère confidentiel des dossiers et comptes personnels;
+(iii) à la sécurité;
+(d) incompatibles avec les art. 22 et 32 du présent Accord, à condition que la
+différence de traitement résulte d’un accord visant à éviter la double imposition ou de dispositions visant à éviter la double imposition dans tout autre
 accord ou arrangement international par lequel une Partie est liée, ou d’une
 législation fiscale nationale28;
 (e) visant à prévenir la fraude ou l’évasion fiscales au sens des dispositions fiscales des accords visant à éviter la double imposition ou d’autres arrangements en matière fiscale, ou d’une législation fiscale nationale;
@@ -1205,25 +1226,9 @@ au travail, aux conditions de travail et à l’établissement des personnes phy
 condition que, ce faisant, elle ne les applique pas d’une manière susceptible
 d’annuler ou de porter atteinte aux avantages d’une autre Partie prévus par une disposition spécifique des sections I, II et III du présent chapitre.
 
-Section V
-
-Investissements
-
-Art. 45
-
-Définitions
-
-Aux fins de la présente section, par investissements réalisés conformément aux lois
-et réglementations des Parties, on entend les investissements directs définis comme
-des investissements effectués en vue d’établir des relations économiques durables
-avec une entreprise, par exemple les investissements donnant le pouvoir d’exercer
-une réelle influence sur la gestion de cette entreprise31.
-
 28
 29
 30
-
-31
 
 La disposition ne porte pas atteinte aux droits et aux obligations découlant d’accords sur
 la double imposition conclus entre les Parties.
@@ -1232,29 +1237,35 @@ la double imposition conclus entre les Parties.
 En particulier, une Partie peut exiger des personnes physiques qu’elles possèdent les
 qualifications académiques et/ou l’expérience professionnelle requises sur le territoire où
 la prestation est fournie et dans le secteur d’activité concerné.
-Les investissements directs comprennent les opérations réalisées dans le pays concerné
-par des non-résidents et les opérations réalisées à l’étranger par des résidents à la faveur
-de:
-1) la création ou du développement d’une entreprise, d’une filiale ou d’une succursale
-sous contrôle total, ou l’acquisition du contrôle total sur une entreprise existante;
-2) la participation à une entreprise nouvelle ou existante;
-3) un crédit de 5 ans ou plus.
 
 25
 
 0.632.315.631.1
 
-Art. 46
+Section V
+
+Investissements
+
+Art. 45
+
+Définitions
 
 Régime tarifaire AELE
+
+Aux fins de la présente section, par investissements réalisés conformément aux lois
+et réglementations des Parties, on entend les investissements directs définis comme
+des investissements effectués en vue d’établir des relations économiques durables
+avec une entreprise, par exemple les investissements donnant le pouvoir d’exercer
+une réelle influence sur la gestion de cette entreprise31.
+Art. 46
 
 Transferts
 
 1. Les Etats de l’AELE et le Mexique garantissent, pour les investissements réalisés
-sur leurs territoires respectifs par des investisseurs d’une autre Partie, le droit au libre transfert, dans ces territoires et hors de ceux-ci, en particulier du capital initial et
-de tout montant supplémentaire, des revenus, des paiements effectués en vertu d’un
-contrat, des royalties et rémunérations, et du produit de la vente ou de la liquidation
-de tout ou partie d’un investissement.
+sur leurs territoires respectifs par des investisseurs d’une autre Partie, le droit au
+libre transfert, dans ces territoires et hors de ceux-ci, en particulier du capital initial
+et de tout montant supplémentaire, des revenus, des paiements effectués en vertu
+d’un contrat, des royalties et rémunérations, et du produit de la vente ou de la liquidation de tout ou partie d’un investissement.
 2. Les transferts sont effectués au taux de change du marché en vigueur à la date du
 transfert.
 3. Nonobstant les par. 1 et 2, une Partie peut reporter ou empêcher un transfert par
@@ -1274,8 +1285,25 @@ Promotion des investissements entre les Parties
 
 Les Etats de l’AELE et le Mexique ont pour objectif la promotion d’un environnement stable et attractif de nature à favoriser les investissements réciproques. Cette
 promotion prend la forme, en particulier:
+
+31
+
+26
+
+Les investissements directs comprennent les opérations réalisées dans le pays concerné
+par des non-résidents et les opérations réalisées à l’étranger par des résidents à la faveur
+de:
+1) la création ou du développement d’une entreprise, d’une filiale ou d’une succursale
+sous contrôle total, ou l’acquisition du contrôle total sur une entreprise existante;
+2) la participation à une entreprise nouvelle ou existante;
+3) un crédit de 5 ans ou plus.
+
+Ac. entre les Etats de l’AELE et le Mexique
+
+0.632.315.631.1
+
 (a) d’initiatives en faveur de l’information et de la diffusion d’informations sur
-la législation en matière d’investissements et sur les possibilités d'investissement;
+la législation en matière d’investissements et sur les possibilités d’investissement;
 (b) de l’institution d’un cadre légal favorable aux investissements de part et
 d’autre, en particulier par la conclusion d’accords bilatéraux entre les Etats
 de l’AELE et le Mexique, de nature à promouvoir et à protéger les investissements, et à éviter la double imposition;
@@ -1289,13 +1317,6 @@ Engagements internationaux en matière d’investissements
 1. Les Etats de l’AELE et le Mexique rappellent leurs engagements internationaux
 en matière d’investissements, en particulier, dans la mesure où ils sont applicables,
 les Codes de libération et l’Instrument sur le traitement national de l’OCDE.
-
-26
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 2. Les dispositions du présent Accord s’appliquent sans préjudice des droits et des
 obligations résultant de traités bilatéraux en matière d’investissements conclus par
 les Parties au présent Accord.
@@ -1304,8 +1325,9 @@ Art. 49
 Clause de réexamen
 
 En vue de garantir la libéralisation progressive des investissements, les Etats de
-l’AELE et le Mexique affirment leur engagement à réexaminer, dans un délai ne dépassant pas trois ans à partir de l’entrée en vigueur du présent Accord, le cadre juridique, le climat et le flux des investissements entre leurs territoires, conformément
-aux engagements pris dans les accords internationaux en matière d'investissements.
+l’AELE et le Mexique affirment leur engagement à réexaminer, dans un délai ne
+dépassant pas trois ans à partir de l’entrée en vigueur du présent Accord, le cadre
+juridique, le climat et le flux des investissements entre leurs territoires, conformément aux engagements pris dans les accords internationaux en matière d’investissements.
 
 Section VI
 
@@ -1323,7 +1345,15 @@ appliquées de bonne foi, de manière équitable et non discriminatoire, pendant
 durée limitée et ne vont pas au-delà de ce qui est nécessaire pour redresser la situation.
 2. L’Etat de l’AELE concerné ou le Mexique, selon le cas, en informe aussitôt
 l’autre Partie et présente dès que possible un calendrier prévoyant la suppression
-desdites mesures. Ces mesures sont prises conformément aux autres obligations internationales de la Partie concernée, y compris celles résultant de l’Accord de
+desdites mesures. Ces mesures sont prises conformément aux autres obligations
+
+27
+
+0.632.315.631.1
+
+Régime tarifaire AELE
+
+internationales de la Partie concernée, y compris celles résultant de l’Accord de
 l’OMC et des articles de l’Accord du Fond Monétaire International du 22 juillet
 194432.
 
@@ -1340,19 +1370,7 @@ nature à freiner la réalisation des objectifs du présent Accord. En conséque
 Parties adoptent ou maintiennent des mesures interdisant une telle conduite et agissent de manière appropriée.
 2. Les Parties s’engagent à appliquer leurs législations respectives sur la concurrence de manière à éviter qu’une conduite anticoncurrentielle d’entreprise ne porte
 atteinte aux avantages apportés par le présent Accord ou qu’elle ne les annule. Les
-Parties accordent une attention particulière aux accords de nature anticoncurren-
-
-32
-
-RS 0.979.1
-
-27
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
-tielle, aux abus de puissance sur le marché et aux fusions et acquisitions qui affectent la concurrence, conformément à leurs lois sur la concurrence.
+Parties accordent une attention particulière aux accords de nature anticoncurrentielle, aux abus de puissance sur le marché et aux fusions et acquisitions qui affectent la concurrence, conformément à leurs lois sur la concurrence.
 3. Les lois sur la concurrence de chaque Partie sont énumérées à l’Annexe XI du
 présent Accord.
 Art. 52
@@ -1364,15 +1382,28 @@ de mise en œuvre du droit de la concurrence, notamment sur les questions de not
 des lois et de la politique de la concurrence.
 2. Une Partie notifie à l’autre Partie ses activités en matière d’application de mesures relatives à la concurrence qui peuvent porter atteinte à d’importants intérêts de
 l’autre Partie. Ces activités peuvent inclure des enquêtes concernant une conduite
-anticoncurrentielle d’entreprises, des actions juridiques, une recherche d'informations sur le territoire de l’autre Partie, mais aussi une fusion ou une acquisition dans
+anticoncurrentielle d’entreprises, des actions juridiques, une recherche d’informations sur le territoire de l’autre Partie, mais aussi une fusion ou une acquisition dans
 laquelle une partie à la transaction est une entreprise originaire d’une Partie ayant
 sous son contrôle une entreprise établie sur le territoire de l’autre Partie. Les notifications sont suffisamment détaillées pour permettre à la Partie à laquelle elles sont
-adressées d’entreprendre une évaluation initiale de l’impact desdites activités sur
-son territoire.
+adressées d’entreprendre une évaluation initiale de l’impact desdites activités sur son
+territoire.
 3. Si une Partie considère que la conduite anticoncurrentielle d’une entreprise sur le
 territoire de l’autre Partie a des effets négatifs non négligeables sur son propre territoire, elle peut demander à l’autre Partie de prendre les mesures qui s’imposent. La
-demande est aussi précise que possible en ce qui concerne la nature de l’activité anticoncurrentielle et ses effets sur le territoire de la Partie plaignante; elle inclut une
-offre relative aux informations et à la coopération que la Partie plaignante est en mesure d’apporter.
+demande est aussi précise que possible en ce qui concerne la nature de l’activité
+
+32
+
+28
+
+RS 0.979.1
+
+Ac. entre les Etats de l’AELE et le Mexique
+
+0.632.315.631.1
+
+anticoncurrentielle et ses effets sur le territoire de la Partie plaignante; elle inclut une
+offre relative aux informations et à la coopération que la Partie plaignante est en
+mesure d’apporter.
 4. La Partie saisie examine avec soin si elle introduit de nouvelles mesures
 d’exécution ou si elle étend les mesures existantes, compte tenu de la conduite anticoncurrentielle relevée dans la demande. La Partie saisie informe la Partie plaignante de l’issue des mesures et, autant que possible, des développements significatifs survenus entre temps.
 Art. 53
@@ -1386,14 +1417,7 @@ Art. 54
 Sous-Comité chargé de la concurrence
 
 Le Comité mixte peut, si nécessaire, constituer un Sous-Comité chargé de la concurrence.
-
-28
-
-Ac. entre les Etats de l’AELE et le Mexique
-
 Art. 55
-
-0.632.315.631.1
 
 Consultations
 
@@ -1421,30 +1445,21 @@ et
 fixé à l’Annexe XVI du présent Accord.
 2. Le par. 1 du présent article s’applique sous réserve des dispositions énoncées à
 l’Annexe XVII du présent Accord.
-3. Sous réserve du par. 4, si un contrat susceptible d’être attribué par une entité
-n’entre pas dans le champ d’application du présent chapitre, les dispositions de ce
-dernier ne peuvent être invoquées pour couvrir tout bien ou service faisant partie
-dudit contrat.
-4. Aucune Partie ne peut préparer, organiser ou structurer un contrat de marché public de façon à ne pas appliquer les obligations résultant du présent chapitre.
-5. Les marchés publics incluent des méthodes telles que l’achat, le leasing ou la location avec ou sans options d’achat33.
-
-33
-
-Les marchés publics excluent:
-(a) les accords non contractuels ou toute forme d’aide publique, y compris les accords
-de coopération, les dons, les crédits, les compensations, les cautions et les garanties,
-les mesures fiscales incitatives et l’approvisionnement public en biens et services
-destinés aux personnes, aux régions et aux communes ou localités; et
-(b) l’acquisition de services de contributions, de dépôts et de consignations, de services
-de règlement et de liquidation pour le compte d’institutions financières et des services d’émission et de distribution pour la gestion de la dette publique.
-
 29
 
 0.632.315.631.1
 
-Art. 57
-
 Régime tarifaire AELE
+
+3. Sous réserve du par. 4, si un contrat susceptible d’être attribué par une entité
+n’entre pas dans le champ d’application du présent chapitre, les dispositions de ce
+dernier ne peuvent être invoquées pour couvrir tout bien ou service faisant partie
+dudit contrat.
+4. Aucune Partie ne peut préparer, organiser ou structurer un contrat de marché
+public de façon à ne pas appliquer les obligations résultant du présent chapitre.
+5. Les marchés publics incluent des méthodes telles que l’achat, le leasing ou la
+location avec ou sans options d’achat33.
+Art. 57
 
 Traitement national et non-discrimination
 
@@ -1457,40 +1472,53 @@ qu’elle accorde aux biens, aux services et aux fournisseurs nationaux.
 étrangers dans une personne de l’autre Partie; et
 (b) que ses entités n’exercent pas de discrimination à l’encontre des fournisseurs
 établis sur le territoire national selon le pays de production du produit ou du
-service qui est fourni, sous réserve que le pays de production soit l’autre
-Partie.
+service qui est fourni, sous réserve que le pays de production soit l’autre Partie.
 3. Les dispositions des par. 1 et 2 du présent article ne s’appliquent pas aux droits
 de douanes et impositions de toute nature perçus à l’importation ou à l’occasion de
 l’importation, ni aux modes de perception de ces droits et impositions, ni aux autres
 règlements et formalités d’importation, ni aux mesures touchant le commerce des
 services autres que les lois, règlements, procédures et pratiques concernant les marchés publics visés par le présent chapitre.
+
+33
+
+30
+
+Les marchés publics excluent:
+(a) les accords non contractuels ou toute forme d’aide publique, y compris les accords
+de coopération, les dons, les crédits, les compensations, les cautions et les garanties,
+les mesures fiscales incitatives et l’approvisionnement public en biens et services
+destinés aux personnes, aux régions et aux communes ou localités; et
+(b) l’acquisition de services de contributions, de dépôts et de consignations, de services
+de règlement et de liquidation pour le compte d’institutions financières et des
+services d’émission et de distribution pour la gestion de la dette publique.
+
+Ac. entre les Etats de l’AELE et le Mexique
+
 Art. 58
+
+0.632.315.631.1
 
 Règles d’origine
 
 Aucune Partie n’applique, à des biens importés de l’autre Partie aux fins d’un marché public visé par le présent chapitre, des règles d’origine qui diffèrent de celles
-que cette Partie applique dans des opérations commerciales normales ou qui sont incompatibles avec elles.
+que cette Partie applique dans des opérations commerciales normales ou qui sont
+incompatibles avec elles.
 Art. 59
 
 Refus d’accorder des avantages
 
-Sous réserve de notification et de consultations préalables, une Partie peut refuser
-les avantages découlant du présent chapitre à un fournisseur de services de l’autre
-Partie si elle établit que le service est offert par une entreprise détenue ou contrôlée
-par des personnes d’un pays qui n’est pas Partie au présent Accord et que cette entreprise n’exerce pas d’activité économique importante sur le territoire d’une Partie.
+Sous réserve de notification et de consultations préalables, une Partie peut refuser les
+avantages découlant du présent chapitre à un fournisseur de services de l’autre Partie
+si elle établit que le service est offert par une entreprise détenue ou contrôlée par des
+personnes d’un pays qui n’est pas Partie au présent Accord et que cette entreprise
+n’exerce pas d’activité économique importante sur le territoire d’une Partie.
 Art. 60
 
 Interdiction d’opérations de compensation
 
-Chaque Partie garantit que ses entités n’envisageront, ne demanderont ni n'imposeront d’opérations de compensation dans la qualification et la sélection des fournisseurs, biens ou services, ou dans l’évaluation des soumissions et l’adjudication des
+Chaque Partie garantit que ses entités n’envisageront, ne demanderont ni n’imposeront d’opérations de compensation dans la qualification et la sélection des fournisseurs, biens ou services, ou dans l’évaluation des soumissions et l’adjudication des
 marchés. Aux fins du présent article, on entend par opérations de compensation les
 conditions imposées ou prises en considération par une entité avant ou pendant la
-30
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 procédure d’adjudication, pour encourager le développement local ou améliorer la
 balance des paiements de la Partie concernée, au moyen de prescriptions relatives à
 la teneur en éléments d’origine nationale, de l’octroi de licences pour des technologies, de prescriptions en matière d’investissement, d’échanges compensés ou de
@@ -1500,17 +1528,30 @@ Art. 61
 Procédures d’adjudication et autres dispositions
 
 1. Le Mexique applique les règles et les procédures mentionnées dans la Partie A de
-l’Annexe XVIII du présent Accord et les Etats de l’AELE appliquent les règles et
-les procédures mentionnées dans la partie B de l’Annexe XVIII du présent Accord.
-Ces deux ensembles de règles et de procédures sont réputés permettre un traitement
+l’Annexe XVIII du présent Accord et les Etats de l’AELE appliquent les règles et les
+procédures mentionnées dans la partie B de l’Annexe XVIII du présent Accord. Ces
+deux ensembles de règles et de procédures sont réputés permettre un traitement
 équivalent.
 2. Les règles et les procédures mentionnées à l’Annexe XVIII du présent Accord ne
 peuvent être modifiées par les Parties concernées que dans le but d’y intégrer les
 amendements apportés aux dispositions correspondantes de l’Accord de libreéchange Nord-Américain (ci-après dénommé «l’ALENA») et de l’Accord de l’OMC
 sur les marchés publics34 (ci-après dénommé «l’AMP»), à condition que les règles et
 les procédures modifiées par les Parties concernées continuent de permettre un traitement équivalent.
-3. La Partie concernée s’engage à notifier à l’autre Partie toute modification des règles et des procédures mentionnées à l’Annexe XVIII du présent Accord dans un
-délai d’au moins trente jours avant la date de son entrée en vigueur. En outre, il incombe à la Partie concernée de prouver que les règles et les procédures modifiées
+
+34
+
+RS 0.632.231.422
+
+31
+
+0.632.315.631.1
+
+Régime tarifaire AELE
+
+3. La Partie concernée s’engage à notifier à l’autre Partie toute modification des
+règles et des procédures mentionnées à l’Annexe XVIII du présent Accord dans un
+délai d’au moins trente jours avant la date de son entrée en vigueur. En outre, il
+incombe à la Partie concernée de prouver que les règles et les procédures modifiées
 continuent de permettre un traitement équivalent.
 4. Si une Partie considère qu’une telle modification affecte son accès aux marchés
 publics de l’autre Partie de manière considérable, elle peut demander des consultations; si aucune solution satisfaisante n’est trouvée, elle peut engager une procédure
@@ -1524,21 +1565,11 @@ Art. 62
 
 Procédures de contestation
 
-1. En cas de plainte d’un fournisseur pour violation du présent chapitre dans le cadre de la passation d’un marché, chaque Partie encourage ce fournisseur à chercher à
-régler la question en consultation avec l’entité contractante. En pareil cas, l’entité
-contractante examine la plainte avec impartialité et rapidement, d’une manière qui
-n’entrave pas l’adoption de mesures correctrices dans le contexte du mécanisme de
-contestation.
-34
-
-RS 0.632.231.422
-
-31
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
+1. En cas de plainte d’un fournisseur pour violation du présent chapitre dans le
+cadre de la passation d’un marché, chaque Partie encourage ce fournisseur à chercher à régler la question en consultation avec l’entité contractante. En pareil cas,
+l’entité contractante examine la plainte avec impartialité et rapidement, d’une
+manière qui n’entrave pas l’adoption de mesures correctrices dans le contexte du
+mécanisme de contestation.
 2. Chaque Partie établit des procédures non discriminatoires, rapides, transparentes
 et efficaces permettant aux fournisseurs de contester de prétendues violations du
 présent chapitre dans le cadre de la passation de marchés dans lesquels ils ont, ou
@@ -1554,6 +1585,13 @@ engagée qu’après la publication de l’appel d’offres ou, si la publicatio
 qu’après la remise de la documentation de soumission. Si une Partie impose une
 telle exigence, le délai de dix jours mentionné au par. 5 ne commence pas à courir
 avant la date de la publication de l’appel d’offres ou la date de la remise de la documentation de soumission. Rien dans la présente disposition n’empêche les fournisseurs intéressés de soumettre leur contestation à un examen judiciaire.
+
+32
+
+Ac. entre les Etats de l’AELE et le Mexique
+
+0.632.315.631.1
+
 7. Les contestations sont soumises à un organe d’examen impartial et indépendant
 n’ayant aucun intérêt dans le résultat de l’adjudication et dont les membres sont à
 l’abri d’une influence extérieure pendant la durée du mandat. Cet organe d’examen,
@@ -1573,13 +1611,6 @@ chapitre et préserver les possibilités commerciales. Cette action peut entraî
 pour les intérêts concernés, y compris l’intérêt public, peuvent être prises en
 compte lorsqu’il faut décider si de telles mesures doivent être appliquées. En
 pareil cas, tout défaut d’action est motivé par écrit;
-
-32
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 (b) le cas échéant, la correction de la violation du présent chapitre ou la compensation des pertes ou dommages subis, qui peut être limitée aux coûts de
 la préparation de la soumission ou de la contestation.
 9. En vue de la protection des intérêts commerciaux et autres concernés, la procédure de contestation est normalement achevée sans tarder.
@@ -1592,11 +1623,20 @@ que toutes décisions judiciaires et administratives d’application générale,
 appropriées dont la liste figure à l’Annexe XIX du présent Accord.
 2. Chaque Partie désigne, lors de l’entrée en vigueur du présent Accord, un ou plusieurs points de contact afin de:
 (a) faciliter la communication entre les Parties;
-(b) répondre à toute demande raisonnable de l’autre Partie pour obtenir des informations sur des affaires couvertes par le présent chapitre; et
+(b) répondre à toute demande raisonnable de l’autre Partie pour obtenir des
+informations sur des affaires couvertes par le présent chapitre; et
+
+33
+
+0.632.315.631.1
+
+Régime tarifaire AELE
+
 (c) fournir par écrit, dans un délai raisonnable, à la demande d’un fournisseur
 d’une Partie, une réponse motivée à ce fournisseur et à l’autre Partie sur la
 question de savoir si une entité particulière est couverte par le présent chapitre.
-3. Une Partie peut demander les renseignements additionnels qui peuvent être nécessaire sur la passation du marché pour s’assurer qu’elle a été effectuée dans des
+3. Une Partie peut demander les renseignements additionnels qui peuvent être
+nécessaire sur la passation du marché pour s’assurer qu’elle a été effectuée dans des
 conditions d’équité et d’impartialité, notamment en ce qui concerne les soumissionnaires non retenus. A cet effet, la Partie de l’autorité publique contractante fournit
 des renseignements sur les caractéristiques et les avantages relatifs de la soumission
 retenue et sur le prix d’adjudication. Au cas où la divulgation de ces renseignements
@@ -1606,15 +1646,8 @@ les aura communiqués.
 fait la demande.
 5. Les renseignements confidentiels fournis à une Partie, dont la divulgation peut
 porter préjudice aux intérêts commerciaux légitimes d’une personne en particulier,
-ou peut nuire à une concurrence loyale entre fournisseurs, ne sont pas divulgués
-sans l’autorisation formelle de la personne qui les a fournis.
-
-33
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
+ou peut nuire à une concurrence loyale entre fournisseurs, ne sont pas divulgués sans
+l’autorisation formelle de la personne qui les a fournis.
 6. Aucune disposition du présent chapitre n’est interprétée comme obligeant une
 Partie à divulguer des renseignements confidentiels, si cette divulgation peut faire
 obstacle à l’application des lois ou être autrement contraire à l’intérêt public.
@@ -1627,10 +1660,23 @@ Coopération technique
 1. Les Parties coopèrent afin de mieux faire comprendre le fonctionnement de leurs
 systèmes de passation des marchés publics, dans le but d’ouvrir au maximum les
 marchés publics aux fournisseurs des deux Parties.
-2. Chaque Partie prend des mesures raisonnables afin de permettre à l’autre Partie
-et à ses fournisseurs, sur une base de couverture des coûts, de s’informer sur les programmes de formation concernant le fonctionnement de son système de passation
+2. Chaque Partie prend des mesures raisonnables afin de permettre à l’autre Partie et
+à ses fournisseurs, sur une base de couverture des coûts, de s’informer sur les programmes de formation concernant le fonctionnement de son système de passation
 des marchés publics.
+
+35
+
+34
+
+Le premier échange d’informations (par. 7 de l’art. 63) aura lieu deux ans après l’entrée
+en vigueur du présent Accord. Entre temps, les Paries se communiqueront réciproquement
+toutes les données disponibles, comparables et pertinentes.
+
+Ac. entre les Etats de l’AELE et le Mexique
+
 Art. 65
+
+0.632.315.631.1
 
 Exceptions
 
@@ -1648,20 +1694,7 @@ sécurité publique;
 (b) nécessaires à la protection de la santé et de la vie des personnes et des animaux ou à la préservation des végétaux;
 (c) nécessaires à la protection de la propriété intellectuelle; ou
 (d) se rapportant à des articles fabriqués ou des services fournis par des personnes handicapées, ou dans des institutions philanthropiques, ou dans des prisons.
-
-35
-
-34
-
-Le premier échange d’informations (par. 7 de l’art. 63) aura lieu deux ans après l’entrée
-en vigueur du présent Accord. Entre temps, les Paries se communiqueront
-réciproquement toutes les données disponibles, comparables et pertinentes.
-
-Ac. entre les Etats de l’AELE et le Mexique
-
 Art. 66
-
-0.632.315.631.1
 
 Privatisation des entités
 
@@ -1673,7 +1706,24 @@ gouvernement, les Parties entrent en consultation pour rétablir l’équilibre 
 offres. Si aucune solution satisfaisante n’est trouvée, cette Partie peut engager une
 procédure de règlement des différends, conformément aux dispositions du chapitre
 VIII du présent Accord.
+
+36
+
+Si les deux Parties ont adopté des règles qui permettent à une entité soumise au présent
+Accord de déroger à la procédure d’adjudication, à condition qu’elle le fasse exclusivement pour pouvoir offrir des biens et des services que d’autres acteurs du marché sont
+libres d’offrir aux mêmes conditions et dans la même zone géographique, les deux Parties
+révisent d’entente les termes de cette disposition.
+Si l’art. XXI: 6(b) de l’AMP ou l’art. 1023 de l’ALENA est modifié, les Parties révisent
+d’entente les termes de cette disposition. La disposition modifiée de l’AMP ou de
+l’ALENA ne s’appliquera pas aux Parties tant qu’elle n’aura pas été intégrée
+conformément à ce paragraphe.
+
+35
+
+0.632.315.631.1
 Art. 67
+
+Régime tarifaire AELE
 
 Négociations complémentaires
 
@@ -1690,23 +1740,11 @@ Autres dispositions
 chapitre, ou, selon le cas, ajuster le champ d’application fixé par cette Partie, de telle
 sorte que les conditions de libre accès aux marchés publics soient maintenues sur
 une base équitable.
-2. Les États de l’AELE s’engagent à communiquer au Mexique, à l’entrée en vigueur du présent Accord, une liste indicative de 40 autorités ou entreprises publiques qui entrent dans le champ d’application de l’Annexe XII.B.2 du présent Accord. Les entités figurant sur cette liste sont représentatives du champ d’application
-de la présente section en ce qui concerne la situation géographique et les secteurs
-d’activité.
-
-36
-
-Si les deux Parties ont adopté des règles qui permettent à une entité soumise au présent
-Accord de déroger à la procédure d’adjudication, à condition qu’elle le fasse exclusivement pour pouvoir offrir des biens et des services que d’autres acteurs du marché sont libres d’offrir aux mêmes conditions et dans la même zone géographique, les deux Parties
-révisent d’entente les termes de cette disposition.
-Si l’art. XXI: 6(b) de l’AMP ou l’art. 1023 de l’ALENA est modifié, les Parties révisent
-d’entente les termes de cette disposition. La disposition modifiée de l’AMP ou de
-l’ALENA ne s’appliquera pas aux Parties tant qu’elle n’aura pas été intégrée
-conformément à ce paragraphe.
-
-35
-
-0.632.315.631.1
+2. Les États de l’AELE s’engagent à communiquer au Mexique, à l’entrée en
+vigueur du présent Accord, une liste indicative de 40 autorités ou entreprises publiques qui entrent dans le champ d’application de l’Annexe XII.B.2 du présent
+Accord. Les entités figurant sur cette liste sont représentatives du champ
+d’application de la présente section en ce qui concerne la situation géographique et
+les secteurs d’activité.
 
 VI
 
@@ -1715,8 +1753,6 @@ Propriété intellectuelle
 Art. 69
 
 Protection de la propriété intellectuelle
-
-Régime tarifaire AELE
 
 1. Les Parties accordent et assurent une protection adéquate, effective et non discriminatoire des droits de propriété intellectuelle. Elles prévoient des mesures pour
 faire respecter ces droits en cas d’infractions, de contrefaçon et de piraterie, conformément aux dispositions du présent article et de l’Annexe XXI du présent Accord.
@@ -1731,27 +1767,6 @@ Les exemptions à cette obligation doivent être conformes aux dispositions mat�
 4. A la demande d’une Partie, le Comité mixte mène des consultations sur toute
 question portant sur la protection des droits de propriété intellectuelle, en vue de
 trouver des solutions mutuellement satisfaisantes aux difficultés qui pourraient surgir dans ce contexte. Aux fins du présent paragraphe, l’expression «protection»
-comprend les questions qui touchent à l’existence, l’acquisition, la portée, le maintien, la mise en œuvre et l’utilisation des droits de propriété intellectuelle.
-
-VII
-
-Dispositions institutionnelles
-
-Art. 70
-
-Comité mixte
-
-1. Les Parties établissent le Comité mixte AELE-Mexique, qui est composé de représentants de chaque Partie.
-2. Le Comité mixte:
-(a) veille à l’exécution du présent Accord;
-(b) reste attentif à toute possibilité de lever d’autres obstacles au commerce et
-de supprimer d’autres réglementations limitatives des échanges entre les
-Etats de l’AELE et le Mexique;
-(c) suit le développement du présent Accord;
-(d) supervise les travaux de tous les sous-comités et de tous les groupes de travail constitués conformément aux dispositions du présent Accord;
-(e) entreprend de régler les différends pouvant surgir concernant l’interprétation
-ou l’application des dispositions du présent Accord, et
-(f) examine toute autre affaire pouvant troubler l’application du présent Accord.
 37
 
 36
@@ -1762,6 +1777,28 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
+comprend les questions qui touchent à l’existence, l’acquisition, la portée, le maintien, la mise en œuvre et l’utilisation des droits de propriété intellectuelle.
+
+VII
+
+Dispositions institutionnelles
+
+Art. 70
+
+Comité mixte
+
+1. Les Parties établissent le Comité mixte AELE-Mexique, qui est composé de
+représentants de chaque Partie.
+2. Le Comité mixte:
+(a) veille à l’exécution du présent Accord;
+(b) reste attentif à toute possibilité de lever d’autres obstacles au commerce et
+de supprimer d’autres réglementations limitatives des échanges entre les
+Etats de l’AELE et le Mexique;
+(c) suit le développement du présent Accord;
+(d) supervise les travaux de tous les sous-comités et de tous les groupes de travail constitués conformément aux dispositions du présent Accord;
+(e) entreprend de régler les différends pouvant surgir concernant l’interprétation
+ou l’application des dispositions du présent Accord, et
+(f) examine toute autre affaire pouvant troubler l’application du présent Accord.
 3. Le Comité mixte peut décider de la création des sous-comités ou des groupes de
 travail qu’il juge nécessaires pour le seconder dans l’accomplissement de ses tâches.
 Sous réserve de dispositions spécifiques du présent Accord, les sous-comités et les
@@ -1778,7 +1815,17 @@ séance extraordinaire se tient dans les trente jours suivant la réception de l
 8. Le Comité mixte peut décider d’amender les annexes et les appendices au présent
 Accord. Sous réserve du par. 9, il peut fixer la date d’entrée en vigueur de ses décisions.
 9. Si un représentant d’une Partie au sein du Comité mixte a accepté une décision
-sous réserve de l’accomplissement des formalités constitutionnelles requises, la décision entre en vigueur lorsque la dernière Partie notifie l’accomplissement des procédures internes en ce qui la concerne, à moins que la décision elle-même ne spécifie une date ultérieure. Le Comité mixte peut décider que la décision entre en vigueur pour les Parties ayant accompli leurs procédures internes, à condition que le
+sous réserve de l’accomplissement des formalités constitutionnelles requises, la
+décision entre en vigueur lorsque la dernière Partie notifie l’accomplissement des
+procédures internes en ce qui la concerne, à moins que la décision elle-même ne
+37
+
+0.632.315.631.1
+
+Régime tarifaire AELE
+
+spécifie une date ultérieure. Le Comité mixte peut décider que la décision entre en
+vigueur pour les Parties ayant accompli leurs procédures internes, à condition que le
 Mexique soit au nombre de ces dernières. Une Partie peut appliquer provisoirement
 une décision du Comité mixte avant l’entrée en vigueur de cette dernière, si cela est
 compatible avec sa constitution.
@@ -1804,14 +1851,9 @@ consultations, de parvenir à une solution mutuellement acceptable dans toute af
 pouvant porter atteinte à l’exécution de celui-ci.
 2. Le Mexique peut demander par écrit à entrer en consultation avec toute autre
 Partie au présent Accord et tout Etat de l’AELE peut demander par écrit à entrer en
-37
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
 consultation avec le Mexique, pour toute mesure existante ou nouvelle ou pour toute
-affaire que le Mexique ou ledit Etat de l’AELE considère comme pouvant porter atteinte à l’exécution du présent Accord. La Partie qui demande les consultations le
+affaire que le Mexique ou ledit Etat de l’AELE considère comme pouvant porter
+atteinte à l’exécution du présent Accord. La Partie qui demande les consultations le
 notifie en même temps par écrit aux autres Parties et leur communique toutes les
 informations pertinentes.
 3. Si une quelconque Partie demande, dans les dix jours suivant la réception de la
@@ -1826,10 +1868,17 @@ Constitution d’un panel arbitral
 
 1. Dans le cas où une Partie considère qu’une mesure appliquée par une autre Partie
 viole le présent Accord et que l’affaire n’a pas été résolue dans les quarante-cinq
-jours dans le cadre des consultations tenues conformément à l’art. 72 du présent Accord, l’affaire peut être soumise par une ou plusieurs parties au différend à
+jours dans le cadre des consultations tenues conformément à l’art. 72 du présent
+Accord, l’affaire peut être soumise par une ou plusieurs parties au différend à
 l’arbitrage au moyen d’une notification écrite adressée à la Partie contre laquelle la
 plainte a été déposée. Une copie de cette notification est remise à toutes les Parties
 au présent Accord de sorte que chacune puisse déterminer si elle a un intérêt substantiel dans l’affaire. Si plus d’une Partie demande que soit soumis à l’arbitrage d’un
+38
+
+Ac. entre les Etats de l’AELE et le Mexique
+
+0.632.315.631.1
+
 panel arbitral un différend avec la même Partie sur la même question, un seul panel
 arbitral est, si possible, constitué pour examiner tous ces différends.
 2. Une Partie au présent Accord qui n’est pas partie au différend peut, moyennant
@@ -1843,22 +1892,18 @@ Désignation des arbitres
 1. Le panel arbitral est composé de trois membres, à moins que les parties au différend n’en décident autrement.
 2. Dans la notification écrite, conformément à l’art. 73 du présent Accord, la ou les
 Parties qui soumettent le différend à l’arbitrage désignent un membre du panel arbitral, qui peut être un de leurs ressortissants.
-3. La ou les Parties auxquelles la notification mentionnée au par. 2 du présent article est adressée désignent à leur tour, dans les quinze jours suivant la réception de
-cette notification, un autre membre du panel arbitral, qui peut être un de leurs ressortissants.
+3. La ou les Parties auxquelles la notification mentionnée au par. 2 du présent article
+est adressée désignent à leur tour, dans les quinze jours suivant la réception de cette
+notification, un autre membre du panel arbitral, qui peut être un de leurs ressortissants.
 4. Les parties au différend conviennent d’un troisième arbitre qui n’est ni ressortissant d’une Partie ni résident permanent sur le territoire d’une Partie, dans les trente
 jours suivant la réception de la notification mentionnée au par. 2 du présent article.
 L’arbitre ainsi désigné préside le panel arbitral.
-
-38
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 5. Si les trois membres du panel arbitral n’ont pas été désignés dans les trente jours
-suivant la réception de la notification mentionnée au par. 2 du présent article, les désignations nécessaires sont effectuées, à la demande d’une partie au différend, par le
-Directeur Général de l’OMC, dans un délai supplémentaire de trente jours.
-6. La date retenue comme date de la constitution du panel arbitral est celle de la désignation du président du panel arbitral.
+suivant la réception de la notification mentionnée au par. 2 du présent article, les
+désignations nécessaires sont effectuées, à la demande d’une partie au différend, par
+le Directeur Général de l’OMC, dans un délai supplémentaire de trente jours.
+6. La date retenue comme date de la constitution du panel arbitral est celle de la
+désignation du président du panel arbitral.
 Art. 75
 
 Rapports du panel arbitral
@@ -1876,6 +1921,13 @@ aux Parties au présent Accord.
 panel arbitral s’efforce de présenter son rapport final dans les trois mois suivant sa
 constitution. En aucun cas ce délai ne dépassera quatre mois. Le panel arbitral peut
 décider préalablement sur l’urgence de ces cas.
+
+39
+
+0.632.315.631.1
+
+Régime tarifaire AELE
+
 4. Toutes les décisions du panel arbitral, y compris l’adoption du rapport final et de
 toute décision préalable sont prises à la majorité des voix, chaque arbitre ayant une
 voix.
@@ -1896,13 +1948,8 @@ son application.
 4. La ou les Parties concernées se conforment immédiatement aux conclusions du
 rapport final. Si cela n’est pas possible, les parties au différend conviennent d’un
 délai raisonnable pour le faire. Si elles n’y parviennent pas, toute partie au différend
-peut demander au panel arbitral d’origine de fixer ce délai à la lumière des circonstances. La décision du panel arbitral est rendue dans les quinze jours suivant la demande.
-39
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
+peut demander au panel arbitral d’origine de fixer ce délai à la lumière des circonstances. La décision du panel arbitral est rendue dans les quinze jours suivant la
+demande.
 5. La ou les Parties concernées notifient à l’autre ou aux autres parties au différend
 les mesures adoptées en vue de l’application du rapport final, avant l’expiration du
 délai raisonnable fixé conformément au par. 4 du présent article. Sur la base de cette
@@ -1921,31 +1968,31 @@ priorité aux avantages liés au secteur ou aux secteurs affectés par les mesur
 qu’il n’est ni possible ni efficace de suspendre des avantages liés au secteur ou aux
 secteurs affectés par lesdites mesures, elles peuvent suspendre des avantages liés à
 un autre secteur ou à d’autres secteurs.
+40
+
+Ac. entre les Etats de l’AELE et le Mexique
+
+0.632.315.631.1
+
 8. La ou les parties plaignantes notifient à l’autre ou aux autres Parties les avantages
 qu’elles entendent suspendre dans les soixante jours précédant la date à laquelle la
 suspension prend effet. Dans les quinze jours suivant la notification, toute partie au
-différend peut demander au panel arbitral d’origine de décider si les avantages que
-la ou les parties plaignantes entendent suspendre sont équivalents au préjudice résultant des mesures considérées comme violant le présent Accord et si la suspension
+différend peut demander au panel arbitral d’origine de décider si les avantages que la
+ou les parties plaignantes entendent suspendre sont équivalents au préjudice résultant des mesures considérées comme violant le présent Accord et si la suspension
 proposée est conforme aux par. 6 et 7 du présent article. La décision est rendue dans
 les quarante-cinq jours suivant la date de la demande. Aucun avantage n’est suspendu avant la décision du panel arbitral.
 9. La suspension des avantages est temporaire et appliquée par la ou les parties
 plaignantes jusqu’à ce que les mesures considérées comme violant le présent Accord
 soient retirées ou amendées de manière à ce qu’elles soient en conformité avec le
-présent Accord ou jusqu’à ce que les parties au différend soient parvenues à un accord mettant fin au différend.
+présent Accord ou jusqu’à ce que les parties au différend soient parvenues à un
+accord mettant fin au différend.
 10. A la demande d’une partie au différend, le panel arbitral d’origine statue sur la
 conformité du rapport final avec les mesures adoptées après la suspension des avantages et, à la lumière de cette décision, décide si la suspension des avantages doit
 prendre fin ou être modifiée. La décision du panel arbitral est rendue dans les trente
 jours suivant la demande.
 11. Les décisions rendues conformément aux par. 4, 5, 8 et 10 du présent article
 sont obligatoires.
-
-40
-
-Ac. entre les Etats de l’AELE et le Mexique
-
 Art. 77
-
-0.632.315.631.1
 
 Choix de l’instance
 
@@ -1956,13 +2003,23 @@ peut être réglé au sein de l’une ou l’autre des instances choisies par la
 différends à l’encontre du Mexique ou avant que le Mexique n’engage une procédure de règlement des différends à l’encontre de l’un des Etats de l’AELE, selon le
 cas, dans le cadre de l’OMC pour des motifs équivalents en substance à ceux que la
 Partie concernée peut invoquer sur la base des dispositions du présent Accord, cette
-Partie notifie ses intentions aux autres Parties. Si une autre Partie souhaite également avoir recours aux procédures de règlement des différends en tant que plaignante dans le cadre du présent Accord et concernant la même affaire, elle en informe promptement la Partie qui a adressé la notification et les deux Parties entrent
-alors en consultation en vue de parvenir à un accord sur le choix d’une même instance. Si un accord n’est pas trouvé, le différend se règle dans le cadre du présent
-Accord.
+Partie notifie ses intentions aux autres Parties. Si une autre Partie souhaite également
+avoir recours aux procédures de règlement des différends en tant que plaignante
+dans le cadre du présent Accord et concernant la même affaire, elle en informe
+promptement la Partie qui a adressé la notification et les deux Parties entrent alors
+en consultation en vue de parvenir à un accord sur le choix d’une même instance. Si
+un accord n’est pas trouvé, le différend se règle dans le cadre du présent Accord.
 3. Si les procédures de règlement des différends ont été engagées dans le cadre du
 présent Accord conformément à l’art. 73 ou si elles l’ont été dans le cadre de
 l’Accord de l’OMC, seule est utilisée l’instance auprès de laquelle les procédures
 ont été engagées.
+
+41
+
+0.632.315.631.1
+
+Régime tarifaire AELE
+
 4. Aux fins du présent article, les procédures de règlement des différends sont considérées comme étant engagées dans le cadre de l’Accord de l’OMC lorsqu’une Partie demande l’établissement d’un groupe spécial conformément à l’art. 6 du Mémorandum d’accord sur les règles et procédures régissant le règlement des différends38.
 Art. 78
 
@@ -1984,16 +2041,6 @@ Transparence
 
 1. Les Parties publient ou rendent autrement accessibles au public leurs lois, règlements, procédures, décisions administratives et judiciaires d’application générale,
 ainsi que les accords internationaux pouvant avoir une influence sur le fonctionnement du présent Accord.
-38
-
-RS 0.632.20 annexe 2
-
-41
-
-0.632.315.631.1
-
-Régime tarifaire AELE
-
 2. Les Parties répondent rapidement aux questions spécifiques et se communiquent
 mutuellement, sur demande, les informations visées au par. 1 du présent article.
 Art. 80
@@ -2020,19 +2067,31 @@ Adhésion
 Tout Etat peut, sur l’invitation du Comité mixte, devenir Partie au présent Accord.
 Les termes et conditions de la participation de l’Etat invité font l’objet d’un accord
 entre les Parties au présent Accord et l’Etat invité.
+38
+
+42
+
+RS 0.632.20 annexe 2
+
+Ac. entre les Etats de l’AELE et le Mexique
+
 Art. 83
+
+0.632.315.631.1
 
 Retrait et extinction
 
 1. Chaque Partie peut se retirer du présent Accord par notification écrite adressée au
 Dépositaire. Le retrait prend effet le premier jour du sixième mois suivant la date de
 réception de ladite notification.
-2. Si un Etat de l’AELE se retire du présent Accord, une réunion des Parties restantes est convoquée pour examiner la question de la continuation du présent Accord.
+2. Si un Etat de l’AELE se retire du présent Accord, une réunion des Parties restantes est convoquée pour examiner la question de la continuation du présent
+Accord.
 Art. 84
 
 Entrée en vigueur
 
-1. Le présent Accord est soumis à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du Dépositaire.
+1. Le présent Accord est soumis à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du
+Dépositaire.
 2. Le présent Accord entrera en vigueur le 1er juillet 2001 pour les Etats signataires
 qui auront à cette date déposé leurs instruments de ratification, d’acceptation ou
 d’approbation auprès du Dépositaire, sous réserve que le Mexique soit lui-même au
@@ -2041,12 +2100,6 @@ d’approbation.
 3. Si un Etat signataire dépose ses instruments de ratification, d’acceptation ou
 d’approbation après le 1er juillet 2001, le présent Accord entrera en vigueur le premier jour du troisième mois suivant le dépôt de ses instruments, pour autant que le
 présent Accord entre en vigueur au plus tard à la même date pour le Mexique.
-42
-
-Ac. entre les Etats de l’AELE et le Mexique
-
-0.632.315.631.1
-
 4. Chaque Partie peut, dans la mesure où sa constitution le lui permet, appliquer
 provisoirement le présent Accord pendant une période initiale commençant le
 1er juillet 2001. L’application provisoire du présent Accord est notifiée au Dépositaire.
@@ -2055,10 +2108,12 @@ Art. 85
 Dépositaire
 
 Le Gouvernement de la Norvège a la qualité de Dépositaire.
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
+Accord.
 Fait à Cancun, Quintana Roo, le 27 novembre 2000, en deux exemplaires originaux,
 chacun en anglais et en espagnol, les deux textes faisant également foi. En cas de
-conflit, le texte anglais prévaut. Un exemplaire original dans chaque langue sera déposé auprès du gouvernement de la Norvège.
+conflit, le texte anglais prévaut. Un exemplaire original dans chaque langue sera
+déposé auprès du gouvernement de la Norvège.
 (Suivent les signatures)
 
 43
@@ -2083,7 +2138,6 @@ Mexique;
 (3) de souscrire au Protocole d’entente joint,
 tous ces documents se rapportant au présent Acte final.
 Fait à Mexico, le 27 novembre 2000, en un exemplaire unique en anglais et en espagnol, les deux textes faisant également foi. Un exemplaire original rédigé dans chaque langue sera déposé auprès du gouvernement de la Norvège.
-
 (Suivent les signatures)
 
 44
@@ -2093,7 +2147,6 @@ Ac. entre les Etats de l’AELE et le Mexique
 0.632.315.631.1
 
 Protocole d’entente
-
 Art. 4
 Par. 1(a)
 Les Parties sont conscientes du fait que le chapitre 98 fait exclusivement référence à
@@ -2106,7 +2159,9 @@ l’entrée en vigueur du présent Accord. Les termes «mesures discriminatoires
 s’entendent dans le sens de l’art. 23.
 Par. 3
 Les Parties conviennent que la «liste des engagements établissant le niveau de libéralisation que les Parties acceptent de s’accorder les unes aux autres au terme d’une
-période transitoire» mentionnée au par. 3 (a) consiste en une «liste négative» énumérant les exceptions que chacune des Parties prévoit de maintenir au terme de la période transitoire prévue par le par. 3, qui doit aboutir à la suppression de toute mesure discriminatoire entre les Parties.
+période transitoire» mentionnée au par. 3 (a) consiste en une «liste négative» énumérant les exceptions que chacune des Parties prévoit de maintenir au terme de la
+période transitoire prévue par le par. 3, qui doit aboutir à la suppression de toute
+mesure discriminatoire entre les Parties.
 Il est entendu que les engagements qui doivent être négociés quant au mode de fourniture mentionné à l’art. 19, par. 1, (d), s’appliquent aux sections I et II de l’Accord.
 Pour les services financiers, ces engagements sont uniquement étendus à l’entrée
 temporaire du personnel clef de personnes morales considérées comme étant des
@@ -2136,7 +2191,6 @@ avec les dispositions matérielles de la Convention sur le brevet européen40 du
 Fait à Cancun, Quintana Roo, le 27 novembre 2000, en deux exemplaires originaux
 rédigés en anglais et en espagnol, les deux textes faisant foi. En cas de conflit, la
 version en anglais prévaut. Un exemplaire original rédigé dans chacun des deux langues sera déposé auprès du Gouvernement de Norvège.
-
 (Suivent les signatures)
 
 39
@@ -2150,8 +2204,7 @@ RS 0.232.142.2
 Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
-
-Annexe I
+Annexe I41
 
 Définition de la notion «produits originaires» et
 méthodes de coopération administrative
@@ -2167,36 +2220,32 @@ Définitions
 41
 
 42
+
 43
+44
 
 –
 
 «chapitre» et «position», les chapitres et positions (code à quatre chiffres) de
-la nomenclature du système harmonisé41;
+la nomenclature du système harmonisé42;
 
 –
 
-«classer», le classement de produits ou d’une matière dans une position déterminée;
-
-–
-
-«envoi», les produits envoyés simultanément par un même exportateur à un
-même destinataire ou transportés sous le couvert d’un document de transport
-unique de l’exportateur au destinataire ou, en l’absence d’un tel document,
-couverts par une facture unique;
+«classer», le classement de produits ou d’une matière dans une position
+déterminée;
 
 –
 
 «valeur en douane», la valeur déterminée conformément à l’accord relatif à
 la mise en oeuvre de l’art. VII de l’Accord général sur les tarifs douaniers et
-le commerce de 199442 (Accord sur la valeur en douane de l’OMC);
+le commerce de 199443 (Accord sur la valeur en douane de l’OMC);
 
 –
 
 «prix départ usine», le prix de la marchandise au départ de l’usine payé au
 fabricant d’un Etat de l’AELE ou du Mexique, dans l’entreprise duquel s’est
 effectuée la dernière ouvraison ou transformation, y compris la valeur de
-toutes les matières mises en œuvre et déduction faite de toutes les taxes intérieures qui sont ou peuvent être restituées lorsque le produit est exporté43;
+toutes les matières mises en œuvre et déduction faite de toutes les taxes intérieures qui sont ou peuvent être restituées lorsque le produit est exporté44;
 
 –
 
@@ -2204,14 +2253,21 @@ toutes les matières mises en œuvre et déduction faite de toutes les taxes int
 
 –
 
-«système harmonisé», le système harmonisé de désignation et de codification
-des marchandises dans sa version actuelle, y compris les prescriptions et remarques générales aux sections, chapitres, positions et sous-positions promulguées par les parties contractantes;
+«système harmonisé», le système harmonisé de désignation et de codification des marchandises dans sa version actuelle, y compris les prescriptions et
+remarques générales aux sections, chapitres, positions et sous-positions promulguées par les parties contractantes;
 
 –
 
 «fabrication», toute ouvraison ou transformation, y compris l’assemblage ou
 les opérations spécifiques;
 
+–
+
+«matière», les ingrédients, matières premières, composants ou pièces, etc.,
+qui ont été utilisés pour la fabrication du produit;
+
+Mise à jour selon le ch. 1 de la D no 1/2008 du Comité mixte du 23 sept. 2008, en vigueur
+depuis le 1er mai 2009 (RO 2009 5059). Selon le ch. 2 de cette même D, les notes explicatives relatives à l'art. 13 sont approuvées.
 La nomenclature du Système harmonisé se trouve au Tarif des douanes suisses
 (RS 632.10 annexe), qui n’est plus publié au RS. Des tirés à part peuvent être obtenus
 auprès de l’Administration fédérale des douanes, 3003 Berne.
@@ -2224,11 +2280,6 @@ marchandise peut présenter les coûts de fabrication du produit.
 0.632.315.631.1
 
 Régime tarifaire AELE
-
-–
-
-«matière», les ingrédients, matières premières, composants ou pièces, etc.,
-qui ont été utilisés pour la fabrication du produit;
 
 –
 
@@ -2251,7 +2302,9 @@ peut être établie, le premier prix vérifiable payé pour les matières dans l
 ci-dessus sous «valeur des matières» appliqué mutatis mutandis.
 
 2. Lorsqu’il est renvoyé à «l’autorité douanière ou à l’autorité gouvernementale
-compétente», il s’agit de l’autorité douanière de chaque Etat de l’AELE et du «Secretaria de Comercio y Fomento Industrial» (Ministère du développement du commerce et de l’industrie) du Mexique ou son successeur.
+compétente», il s’agit de l’autorité douanière de chaque Etat de l’AELE et du
+«Secretaria de Comercio y Fomento Industrial» (Ministère du développement du
+commerce et de l’industrie) du Mexique ou son successeur.
 
 Titre II
 Définition de la notion «produits originaires»
@@ -2259,8 +2312,8 @@ Art. 2
 
 Critère d’origine
 
-1. Pour l’application de cet accord, sont considérés comme produits originaires
-d’un Etat AELE 44:
+1. Pour l’application de cet accord, sont considérés comme produits originaires d’un
+Etat AELE 45:
 (a) les produits entièrement obtenus dans un Etat de l’AELE au sens de l’art. 4;
 (b) les produits obtenus dans un Etat de l’AELE et contenant des matières qui
 n’y ont pas été entièrement obtenues, à condition, toutefois, que ces matières
@@ -2276,7 +2329,9 @@ Mexique:
 été entièrement obtenues, à condition, toutefois, que ces matières aient fait
 l’objet au Mexique d’ouvraisons ou transformations suffisantes au sens de
 l’art. 5; ou
-44
+(c) les produits qui ont fait l’objet d’ouvraisons ou transformations au Mexique
+exclusivement au moyen de matières originaires au sens de cette annexe.
+45
 
 48
 
@@ -2285,22 +2340,21 @@ du Liechtenstein sont considérés comme originaires de la Suisse.
 
 Ac. entre les Etats de l’AELE et le Mexique
 
-0.632.315.631.1
-
-(c) les produits qui ont fait l’objet d’ouvraisons ou transformations au Mexique
-exclusivement au moyen de matières originaires au sens de cette annexe.
 Art. 3
+
+0.632.315.631.1
 
 Cumul de l’origine
 
 1. Nonobstant l’art. 2, les produits qui sont originaires d’une Partie contractante au
-sens de cette annexe sont considérés comme des produits originaires de l’autre Partie contractante et il n’est pas exigé que ces produits y aient fait l’objet d’ouvraisons
-ou transformations suffisantes, à condition qu’ils aient fait l’objet d’ouvraisons ou
+sens de cette annexe sont considérés comme des produits originaires de l’autre Partie
+contractante et il n’est pas exigé que ces produits y aient fait l’objet d’ouvraisons ou
+transformations suffisantes, à condition qu’ils aient fait l’objet d’ouvraisons ou
 transformations allant au-delà de celles visées à l’art. 6 de cette annexe.
-2. Les produits originaires d’une Partie contractante au sens de cette annexe qui
-sont exportés d’une Partie contractante vers une autre en l’état ou après avoir subi
-dans le pays d’exportation des ouvraisons ou transformations n’allant pas au-delà de
-celles visées à l’art. 6, conservent leur origine.
+2. Les produits originaires d’une Partie contractante au sens de cette annexe qui sont
+exportés d’une Partie contractante vers une autre en l’état ou après avoir subi dans le
+pays d’exportation des ouvraisons ou transformations n’allant pas au-delà de celles
+visées à l’art. 6, conservent leur origine.
 3. Lorsque des produits originaires de deux ou plusieurs Parties contractantes sont
 utilisés et que ces produits ont subi dans le pays d’exportation des ouvraisons ou
 transformations n’allant pas au-delà de celles visées à l’art. 6, l’origine est déterminée, en application du par. 2, par le produit dont la valeur en douane est la plus élevée ou, si elle n’est pas connue ou ne peut pas être établie, le premier prix le plus
@@ -2321,12 +2375,17 @@ d’océans;
 navires;
 (g) les produits fabriqués à bord de leurs navires-usines, exclusivement à partir
 de produits visés sous (f);
-(h) les articles usagés, ne pouvant servir qu’à la récupération des matières premières, y compris les pneumatiques usagés ne pouvant servir qu’au rechapage ou être utilisés que comme déchets45;
+(h) les articles usagés, ne pouvant servir qu’à la récupération des matières premières, y compris les pneumatiques usagés ne pouvant servir qu’au rechapage ou être utilisés que comme déchets46;
+
+46
+
 (i)
 
-45
-
 les déchets provenant d’opérations manufacturières qui y sont effectuées;
+
+(j)
+
+les produits extraits du sol ou du sous-sol marin situé hors de leurs eaux territoriales, pour autant qu’ils exercent aux fin d’exploitation des droits exclusifs sur ce sol ou sous-sol; et
 
 Le pays d’importation peut soumettre ces produits à une procédure douanière qui garantit
 leur utilisation au sens de cette lettre.
@@ -2335,13 +2394,10 @@ leur utilisation au sens de cette lettre.
 
 0.632.315.631.1
 
-(j)
-
 Régime tarifaire AELE
 
-les produits extraits du sol ou du sous-sol marin situé hors de leurs eaux territoriales, pour autant qu’ils exercent aux fin d’exploitation des droits exclusifs sur ce sol ou sous-sol; et
-
-(k) les marchandises qui y sont fabriquées exclusivement à partir de produits visés sous (a) à (j).
+(k) les marchandises qui y sont fabriquées exclusivement à partir de produits
+visés sous (a) à (j).
 2. Les expressions «leurs navires» et «leurs navires-usines» au par. 1 let. f) et g) ne
 sont applicables qu’aux navires et navires-usines,
 (a) qui sont immatriculés ou enregistrés dans un Etat de l’AELE ou au Mexique;
@@ -2378,6 +2434,9 @@ matières non originaires qui peuvent avoir été mises en œuvre dans sa fabric
 sont reprises dans l’appendice 2 (a) sont considérées comme suffisamment ouvrée
 ou transformée pour l’application de l’art. 2, pour autant que les conditions de la
 liste de cet appendice soient respectées.
+3. Nonobstant le par. 1, les matières qui ne peuvent pas être mises en œuvre dans la
+fabrication d’un produit conformément aux conditions indiquées à l’appendice 2,
+peuvent néanmoins l’être, à condition que:
 
 50
 
@@ -2385,9 +2444,6 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
-3. Nonobstant le par. 1, les matières qui ne peuvent pas être mises en œuvre dans la
-fabrication d’un produit conformément aux conditions indiquées à l’appendice 2,
-peuvent néanmoins l’être, à condition que:
 (a) leur valeur totale n’excède pas 10 % du prix départ usine du produit;
 (b) l’application du présent paragraphe n’entraîne pas un dépassement du ou des
 pourcentages éventuellement indiqués dans l’appendice 2 en ce qui concerne
@@ -2406,25 +2462,26 @@ pendant leur transport et leur stockage (aération, étendage, séchage, réfrig
 extraction de parties avariées et opérations similaires);
 (b) La dilution dans de l’eau ou dans d’autres matières pour autant que cela ne
 modifie pas notablement les caractéristiques du produit;
-(c) les opérations simples46 de dépoussiérage, de criblage, de triage, de classement, d’assortiment (y compris la composition d’assortiment de marchandises), de lavage, de peinture, de découpage;
+(c) les opérations simples47 de dépoussiérage, de criblage, de triage, de classement, d’assortiment (y compris la composition d’assortiment de marchandises), de lavage, de peinture, de découpage;
 (d) (i) les changements d’emballages et les divisions et réunions de colis;
-(ii) la simple47 mise en bouteille, en flacons, en sacs, en étuis, en boîtes, sur
+(ii) la simple48 mise en bouteille, en flacons, en sacs, en étuis, en boîtes, sur
 planchettes, etc., ainsi que toutes autres opérations simples de conditionnement;
 (e) l’apposition sur les produits eux-mêmes ou sur leurs emballages de marques,
 d’étiquettes ou d’autres signes distinctifs similaires;
-(f) le nettoyage, y compris l’enlèvement d’oxyde, d’huile, de peintures ou autres recouvrements;
-(g) la simple48 réunion de parties en vue de constituer un produit complet;
-
-46
+(f) le nettoyage, y compris l’enlèvement d’oxyde, d’huile, de peintures ou
+autres recouvrements;
+(g) la simple49 réunion de parties en vue de constituer un produit complet;
 
 47
+
 48
+49
 
 «simple» qualifie, en général, les opérations ne nécessitant aucune connaissance spéciale
 ni machines, appareils ou équipements spécialement conçus pour effectuer ces
 opérations.
-Voir la note à l'art. 6 ch. 1 let. c.
-Voir la note à l'art. 6 ch. 1 let. c.
+Voir la note à l’art. 6 ch. 1 let. c.
+Voir la note à l’art. 6 ch. 1 let. c.
 
 51
 
@@ -2432,7 +2489,7 @@ Voir la note à l'art. 6 ch. 1 let. c.
 
 Régime tarifaire AELE
 
-(h) le simple mélange49 de produits, même d’espèce différentes, dès lors qu’un
+(h) le simple mélange50 de produits, même d’espèce différentes, dès lors qu’un
 ou plusieurs composants du mélange ne répondent pas aux conditions établies à l’appendice 2 pour pouvoir être considérés comme originaires d’un
 Etat de l’AELE ou du Mexique;
 (i)
@@ -2443,9 +2500,10 @@ le cumul de deux ou plusieurs opérations visées aux points a) à h); et
 
 l’abattage d’animaux.
 
-2. Toutes les opérations effectuées soit dans un Etat de l’AELE, soit au Mexique
-sur un produit déterminé sont considérées conjointement pour déterminer si
-l’ouvraison ou la transformation subie par ce produit doit être considérée comme insuffisante au sens du par. 1.
+2. Toutes les opérations effectuées soit dans un Etat de l’AELE, soit au Mexique sur
+un produit déterminé sont considérées conjointement pour déterminer si l’ouvraison
+ou la transformation subie par ce produit doit être considérée comme insuffisante au
+sens du par. 1.
 Art. 7
 
 Unité à prendre en considération
@@ -2457,8 +2515,10 @@ Il s’ensuit que:
 (a) termes du système harmonisé dans une seule position, l’ensemble constitue
 l’unité à prendre en considération;
 (b) lorsqu’un envoi est composé d’un certain nombre de produits identiques
-classés sous la même position, chacun de ces produits doit être considéré individuellement.
-2. Lorsque, en application de la règle générale n° 5 du système harmonisé, les emballages sont classés avec le produit qu’ils contiennent, ils doivent être considérés
+classés sous la même position, chacun de ces produits doit être considéré
+individuellement.
+2. Lorsque, en application de la règle générale n° 5 du système harmonisé, les
+emballages sont classés avec le produit qu’ils contiennent, ils doivent être considérés
 comme formant un tout avec le produit aux fins de la détermination de l’origine.
 Art. 8
 
@@ -2472,7 +2532,7 @@ pour gérer de tels stocks.
 le nombre de produits obtenus qui peuvent être considérés comme «originaires» est
 identique à celui qui aurait été obtenu s’il y avait eu séparation physique des stocks.
 
-49
+50
 
 52
 
@@ -2494,16 +2554,17 @@ produit est fabriqué.
 douanières, le bénéficiaire est tenu de fournir une déclaration sur la façon dont les
 quantités ont été gérées.
 6. L’autorité gouvernementale compétente ou les autorités douanières contrôlent
-l’utilisation faite de l’autorisation et peuvent la retirer à tout moment chaque fois
-que le bénéficiaire en fait un usage abusif de quelque façon que ce soit ou ne remplit
-pas l’une des autres conditions fixées dans la présente annexe.
+l’utilisation faite de l’autorisation et peuvent la retirer à tout moment chaque fois que
+le bénéficiaire en fait un usage abusif de quelque façon que ce soit ou ne remplit pas
+l’une des autres conditions fixées dans la présente annexe.
 Art. 9
 
 Accessoires, pièces de rechange et outillage
 
 Les accessoires, pièces de rechange et outillage livrés avec une machine, un appareil
 ou un véhicule, qui font partie de l’équipement normal et sont compris dans le prix
-ou ne sont pas facturés à part, sont considérés comme formant un tout avec la machine, l’appareil ou le véhicule considéré.
+ou ne sont pas facturés à part, sont considérés comme formant un tout avec la
+machine, l’appareil ou le véhicule considéré.
 Art. 10
 
 Assortiments
@@ -2547,33 +2608,26 @@ originaires, à moins qu’il puisse être démontré à la satisfaction des aut
 pour assurer leur conservation en l’état pendant qu’elles étaient dans le pays
 ou qu’elles étaient exportées.
 Art. 13
-
 Transport direct
-
-1. Le régime préférentiel prévu par le présent Accord est applicable uniquement aux
+1. Le régime préférentiel prévu par le présent accord est applicable uniquement aux
 produits remplissant les conditions de la présente annexe qui sont transportés directement entre un Etat de l’AELE et le Mexique. Toutefois, le transport de produits
-constituant un seul envoi peut s’effectuer en empruntant d’autres territoires, le cas
-échéant, avec transbordement ou entreposage temporaire dans ces territoires, pour
-autant que les produits restent sous la surveillance des autorités douanières du pays
-de transit ou d’entreposage et qu’ils ne subissent pas d’autres opérations que le déchargement ou le rechargement ou toute autre opération destinée à assurer leur conservation en l’état.
+peut s’effectuer en empruntant d’autres territoires, le cas échéant, avec transbordement ou entreposage temporaire dans ces territoires, pour autant que les produits
+restent sous la surveillance des autorités douanières du pays de transit ou
+d’entreposage et qu’ils ne subissent pas d’autres opérations que le déchargement ou
+le rechargement, leur répartition en tant qu’envoi ou toute autre opération destinée à
+assurer leur conservation en l’état.
 2. La preuve que les conditions visées au par. 1 ont été réunies est fournie par la
 production aux autorités douanières du pays d’importation:
-(a) soit d’un document de transport unique sous le couvert duquel s’est effectuée la traversée du pays de transit; ou
-(b) soit d’une attestation délivrée par les autorités douanières du pays de transit:
-(i) donnant une description exacte des produits;
-(ii) précisant la date du déchargement et du rechargement des produits,
-avec, le cas échéant, indication des navires ou autres moyens de transport utilisés; et
-(iii) certifiant les conditions dans lesquelles les produits ont séjourné dans le
-pays de transit,
-(c) soit, à défaut, de tous documents probants.
+a)
 
-54
+de documents de transport sous le couvert duquel s’est effectuée la traversée
+du pays de transit; ou;
 
-Ac. entre les Etats de l’AELE et le Mexique
+b)
+
+soit, à défaut, de tous documents probants.
 
 Art. 14
-
-0.632.315.631.1
 
 Expositions
 
@@ -2584,6 +2638,12 @@ puisse être démontré à la satisfaction des autorités douanières:
 (a) qu’un exportateur a expédié ces produits d’un Etat de l’AELE ou du Mexique vers le pays d’exposition et qu’il les y a exposés;
 (b) que cet exportateur a vendu ou cédé ces produits à un destinataire dans un
 Etat de l’AELE ou du Mexique;
+54
+
+Ac. entre les Etats de l’AELE et le Mexique
+
+0.632.315.631.1
+
 (c) que les produits ont été expédiés durant ou directement après l’exposition
 dans le même état où ils ont été expédiés en vue de l’exposition; et
 (d) que les produits n’aient pas été utilisés à d’autres fins que la présentation à
@@ -2597,7 +2657,8 @@ conditions dans lesquelles les produits ont été exposés.
 3. En vertu du Titre V, une preuve d’origine est à établir ou à rédiger et à présenter,
 dans les conditions usuelles, aux autorités douanières du pays d’importation. Il faut
 y mentionner le genre et la désignation de l’exposition. Dans le cas du certificat de
-circulation des marchandises EUR.1, il faut mentionner ces indications dans la rubrique «observations».
+circulation des marchandises EUR.1, il faut mentionner ces indications dans la
+rubrique «observations».
 
 Titre IV
 Ristourne ou exonération des droits de douane
@@ -2606,22 +2667,28 @@ Art. 15
 Interdiction des ristournes ou exonérations des droits d’importation
 
 1. Les matières non originaires mises en œuvre dans la fabrication de produits originaires d’un Etat de l’AELE ou du Mexique au sens de la présente annexe pour
-lesquels une preuve de l’origine est délivrée ou établie conformément aux dispositions du titre V ne bénéficient ni dans l’Etat de l’AELE ni au Mexique d’une ristourne ou d’une exonération des droits d’importation sous quelque forme que ce
-soit.
+lesquels une preuve de l’origine est délivrée ou établie conformément aux dispositions du titre V ne bénéficient ni dans l’Etat de l’AELE ni au Mexique d’une ristourne ou d’une exonération des droits d’importation sous quelque forme que ce soit.
 2. Aux fins du présent article, les termes «droits à l’importation» incluent les droits
 de douane, tels que définis à l’art. 6 (4) de l’accord ainsi que les droits antidumping
 et compensatoires.
 3. L’interdiction visée au par. 1 s’applique à tout arrangement en vue du remboursement, de la remise ou du non paiement partiel ou total des droits d’importation
 applicables dans un Etat de l’AELE ou au Mexique aux matières mises en oeuvre
+dans la fabrication si ce remboursement, cette remise ou ce non-paiement s’applique
+expressément ou en fait, lorsque les produits obtenus à partir desdites matières sont
+exportés et non destinés à la consommation nationale51.
+
+51
+
+Les parties conviennent que le paiement des droits d’importation peut être ajourné jusqu’à
+l’exportation du produit fini de telle sorte que la destination du produit puisse être connue
+des autorités.
+
 55
 
 0.632.315.631.1
 
 Régime tarifaire AELE
 
-dans la fabrication si ce remboursement, cette remise ou ce non-paiement s’applique
-expressément ou en fait, lorsque les produits obtenus à partir desdites matières sont
-exportés et non destinés à la consommation nationale50.
 4. L’exportateur de produits couverts par une preuve de l’origine doit pouvoir produire à tout moment, à la demande des autorités douanières, tous documents appropriés établissant qu’aucune ristourne n’a été obtenue pour les matières non originaires mises en œuvre dans la fabrication des produits concernés, et que tous les droits
 d’importation applicables à ces matières ont été effectivement acquittés.
 5. Les dispositions des par. 1 à 4 s’appliquent également aux emballages au sens de
@@ -2635,18 +2702,18 @@ Art. 16
 
 Généralités
 
-1. Les produits originaires d’un Etat de l’AELE ou du Mexique bénéficient, à l'importation dans une des autre Partie contractante, des préférences liées à l’accord, sur
+1. Les produits originaires d’un Etat de l’AELE ou du Mexique bénéficient, à l’importation dans une des autre Partie contractante, des préférences liées à l’accord, sur
 présentation:
 (a) soit d’un certificat de circulation des marchandises EUR.1, dont le modèle
 figure à l’appendice 3;
-(b) soit, dans les cas visés à l’art. 21, par. 1, d’une déclaration, dont le texte figure à l’appendice 4, établie par l’exportateur sur une facture, un bon de livraison ou tout autre document commercial décrivant les produits concernés
-d’une manière suffisamment détaillée pour pouvoir les identifier (ci-après
-dénommée «déclaration sur facture»).
+(b) soit, dans les cas visés à l’art. 21, par. 1, d’une déclaration, dont le texte
+figure à l’appendice 4, établie par l’exportateur sur une facture, un bon de
+livraison ou tout autre document commercial décrivant les produits concernés d’une manière suffisamment détaillée pour pouvoir les identifier (ciaprès dénommée «déclaration sur facture»).
 2. En accord avec l’art. 24 et les réglementations nationales du pays d’importation,
 l’importateur doit demander le traitement préférentiel lors de l’importation, avec ou
 sans preuve d’origine.
-Au cas où l’importateur n’est pas en possession de la preuve d’origine au moment
-de l’importation, celui-ci peut présenter la preuve d’origine ou tout autre justificatif
+Au cas où l’importateur n’est pas en possession de la preuve d’origine au moment de
+l’importation, celui-ci peut présenter la preuve d’origine ou tout autre justificatif
 concernant l’origine à un moment ultérieur en accord avec les dispositions du pays
 d’importation, la limite étant d’une année depuis l’importation pour le Mexique et
 une année depuis le dédouanement à l’importation pour les Etats de l’AELE.
@@ -2654,12 +2721,7 @@ une année depuis le dédouanement à l’importation pour les Etats de l’AELE
 cas repris à l’art. 26, bénéficient à l’importation des dispositions de l’Accord sans
 qu’une preuve d’origine, citée au par. 1, ne doive être présentée.
 
-50
-
 56
-
-Les parties conviennent que le paiement des droits d’importation peut être ajourné jusqu’à l’exportation du produit fini de telle sorte que la destination du produit puisse être
-connue des autorités.
 
 Ac. entre les Etats de l’AELE et le Mexique
 
@@ -2671,13 +2733,15 @@ Procédure de délivrance d’un certificat de circulation
 des marchandises EUR.1
 
 1. Le certificat de circulation des marchandises EUR.1 est délivré par les autorités
-douanières ou l’autorité gouvernementale compétente du pays d’exportation51 sur
+douanières ou l’autorité gouvernementale compétente du pays d’exportation52 sur
 demande écrite établie par l’exportateur ou, sous la responsabilité de celui-ci, par
 son représentant habilité.
 2. A cet effet, l’exportateur ou son représentant habilité remplissent le certificat de
-circulation des marchandises EUR.1 et le formulaire de demande, dont le modèle figure à l’appendice 3. Ces formulaires sont complétés dans l’une des langues officielle des parties contractantes ou en anglais. Les formulaires remplis à la main doivent être établis à l’encre et en caractères d’imprimerie. Les produits doivent être
+circulation des marchandises EUR.1 et le formulaire de demande, dont le modèle
+figure à l’appendice 3. Ces formulaires sont complétés dans l’une des langues officielle des parties contractantes ou en anglais. Les formulaires remplis à la main doivent être établis à l’encre et en caractères d’imprimerie. Les produits doivent être
 désignés dans la case réservée à cet effet, sans interligne. Lorsque la case n’est pas
-complètement remplie, un trait horizontal doit être tiré en dessous de la dernière ligne de la désignation, l’espace non utilisé devant être bâtonné.
+complètement remplie, un trait horizontal doit être tiré en dessous de la dernière
+ligne de la désignation, l’espace non utilisé devant être bâtonné.
 3. L’exportateur sollicitant la délivrance d’un certificat de circulation des marchandises EUR.1 doit pouvoir présenter à tout moment, à la demande des autorités douanières ou de l’autorité gouvernementale compétente du pays d’exportation où le certificat de circulation des marchandises EUR.1 est délivré, tous les documents appropriés prouvant le caractère originaire des produits concernés ainsi que l’exécution de
 toutes les autres conditions prévues par la présente annexe.
 4. Un certificat de circulation des marchandises EUR.1 est délivré par les autorités
@@ -2696,7 +2760,7 @@ toute possibilité d’adjonctions frauduleuses.
 douanières ou par l’autorité gouvernementale compétente et est tenu à la disposition
 de l’exportateur dès que l’exportation réelle est effectuée ou assurée.
 
-51
+52
 
 En raison de l’union douanière entre la Suisse et le Liechtenstein, la Suisse agit au nom
 du Liechtenstein.
@@ -2704,7 +2768,6 @@ du Liechtenstein.
 57
 
 0.632.315.631.1
-
 Art. 18
 
 Régime tarifaire AELE
@@ -2712,15 +2775,16 @@ Régime tarifaire AELE
 Certificats de circulation des marchandises EUR.1
 délivrés a posteriori
 
-1. Par dérogation à l’art. 17 (7), un certificat de circulation des marchandises
-EUR.1 peut, à titre exceptionnel, être délivré après l’exportation des produits auxquels il se rapporte:
+1. Par dérogation à l’art. 17 (7), un certificat de circulation des marchandises EUR.1
+peut, à titre exceptionnel, être délivré après l’exportation des produits auxquels il se
+rapporte:
 (a) s’il n’a pas été délivré au moment de l’exportation par suite d’erreurs,
 d’omissions involontaires ou de circonstances particulières; ou
 (b) s’il est démontré à la satisfaction des autorités douanières ou de l’autorité
 gouvernementale compétente qu’un certificat de circulation des marchandises EUR.1 a été délivré, mais n’a pas été accepté à l’importation pour des
 raisons techniques.
-2. Pour l’application du par. 1, l’exportateur doit indiquer dans sa demande le lieu
-et la date de l’exportation des produits auxquels le certificat EUR.1 se rapporte ainsi
+2. Pour l’application du par. 1, l’exportateur doit indiquer dans sa demande le lieu et
+la date de l’exportation des produits auxquels le certificat EUR.1 se rapporte ainsi
 que les raisons de sa demande.
 3. Les autorités douanières ou l’autorité gouvernementale compétente ne peuvent
 délivrer un certificat de circulation des marchandises EUR.1 a posteriori qu’après
@@ -2783,20 +2847,21 @@ montants suivants:
 (vi) 10 300 francs suisses (CHF)
 Lorsque des marchandises sont facturées dans une devise autre que celles ci-dessus,
 un montant équivalent dans la devise du pays d’importation sera appliqué.
-2. Une déclaration sur facture peut être établie si les produits concernés peuvent
-être considérés comme des produits originaires d’un Etat de l’AELE ou du Mexique
-et remplissent les autres conditions prévues par la présente annexe.
+2. Une déclaration sur facture peut être établie si les produits concernés peuvent être
+considérés comme des produits originaires d’un Etat de l’AELE ou du Mexique et
+remplissent les autres conditions prévues par la présente annexe.
 3. L’exportateur établissant une déclaration sur facture doit pouvoir présenter à tout
 moment, à la demande des autorités douanières ou de l’autorité gouvernementale
-compétente du pays d’exportation, tous les documents appropriés établissant le caractère originaire des produits concernés et apportant la preuve que les autres conditions prévues par la présente annexe sont remplies.
+compétente du pays d’exportation, tous les documents appropriés établissant le
+caractère originaire des produits concernés et apportant la preuve que les autres
+conditions prévues par la présente annexe sont remplies.
 4. L’exportateur établit la déclaration sur facture en dactylographiant ou imprimant
 sur la facture, le bon de livraison ou tout autre document commercial la déclaration
 dont le texte figure à l’appendice 4, en utilisant l’une des versions linguistiques de
-cet appendice, conformément aux dispositions du droit interne du pays d'exportation. La déclaration peut aussi être établie à la main; dans ce cas, elle doit l’être à
+cet appendice, conformément aux dispositions du droit interne du pays d’exportation. La déclaration peut aussi être établie à la main; dans ce cas, elle doit l’être à
 l’encre et en caractères d’imprimerie.
-5. Les déclarations sur facture portent la signature manuscrite originale de l'exportateur. Toutefois, un exportateur agréé au sens de l’art. 22 n’est pas tenu de signer
+5. Les déclarations sur facture portent la signature manuscrite originale de l’exportateur. Toutefois, un exportateur agréé au sens de l’art. 22 n’est pas tenu de signer
 ces déclarations à condition de présenter aux autorités douanières ou à l’autorité
-
 59
 
 0.632.315.631.1
@@ -2827,14 +2892,17 @@ l’exportateur agréé un numéro d’autorisation, qui doit figurer sur la dé
 facture.
 4. Les autorités douanières ou l’autorité gouvernementale compétente contrôlent
 l’usage qui est fait de l’autorisation par l’exportateur agréé.
-5. Les autorités douanières ou l’autorité gouvernementale compétente peuvent révoquer l’autorisation à tout moment. Elles doivent le faire lorsque l’exportateur
+5. Les autorités douanières ou l’autorité gouvernementale compétente peuvent
+révoquer l’autorisation à tout moment. Elles doivent le faire lorsque l’exportateur
 agréé n’offre plus les garanties visées au par. 1, ne remplit plus les conditions visées
 au par. 2 ou abuse d’une manière quelconque de l’autorisation.
 Art. 23
 
 Validité de la preuve de l’origine
 
-1. Une preuve de l’origine est valable pendant dix mois à compter de la date de délivrance dans le pays d’exportation et doit être produite dans ce même délai aux autorités douanières du pays d’importation.
+1. Une preuve de l’origine est valable pendant dix mois à compter de la date de
+délivrance dans le pays d’exportation et doit être produite dans ce même délai aux
+autorités douanières du pays d’importation.
 2. Les preuves de l’origine qui sont produites aux autorités douanières du pays
 d’importation après expiration du délai de présentation prévu au par. 1 peuvent être
 acceptées aux fins de l’application du régime préférentiel lorsque le non-respect du
@@ -2906,7 +2974,6 @@ ces produits ne doit pas excéder les montants suivants:
 61
 
 0.632.315.631.1
-
 (i)
 
 1 200 euros
@@ -2928,7 +2995,8 @@ Régime tarifaire AELE
 2 100 francs suisses (CHF)
 
 5. Lorsque des marchandises sont facturées dans une devise autre que celles reprises
-aux par. 3 et 4, un montant équivalent dans la devise du pays d’importation sera appliqué.
+aux par. 3 et 4, un montant équivalent dans la devise du pays d’importation sera
+appliqué.
 Art. 27
 
 Documents probants
@@ -2959,8 +3027,6 @@ l’art. 17 (3).
 2. L’exportateur établissant une déclaration sur facture doit conserver pendant trois
 ans au moins la copie de ladite déclaration sur facture, de même que les documents
 visés à l’art. 21 (3).
-3. Les autorités douanières ou l’autorité gouvernementale compétente du pays
-d’exportation qui délivrent un certificat de circulation des marchandises EUR.1 doi-
 
 62
 
@@ -2968,8 +3034,9 @@ Ac. entre les Etats de l’AELE et le Mexique
 
 0.632.315.631.1
 
-vent conserver pendant trois ans au moins le formulaire de demande visé à l’art. 17
-(2).
+3. Les autorités douanières ou l’autorité gouvernementale compétente du pays
+d’exportation qui délivrent un certificat de circulation des marchandises EUR.1 doivent conserver pendant trois ans au moins le formulaire de demande visé à
+l’art. 17 (2).
 4. Les autorités douanières du pays d’importation doivent conserver pendant trois
 ans au moins les certificats de circulation des marchandises EUR.1 et les déclarations sur facture qui leur sont présentés.
 Art. 29
@@ -2983,7 +3050,8 @@ facto la non-validité du certificat de circulation des marchandises EUR.1 ou de
 déclaration sur facture, s’il est dûment établi que ce document correspond au produit
 présenté.
 2. Les erreurs formelles manifestes telles que les fautes de frappe dans une preuve
-de l’origine n’entraînent pas le refus du document si ces erreurs ne sont pas de nature à mettre en doute l’exactitude des déclarations contenues dans ledit document.
+de l’origine n’entraînent pas le refus du document si ces erreurs ne sont pas de
+nature à mettre en doute l’exactitude des déclarations contenues dans ledit document.
 
 Titre VI
 Méthodes de coopération administrative
@@ -2991,7 +3059,7 @@ Art. 30
 
 Assistance mutuelle
 
-1. Les autorités douanières des Etats membres de l’AELE52 et l’autorité gouvernementale compétente du Mexique53 se communiquent mutuellement, par l'intermédiaire du secrétariat de l’AELE, les spécimens des empreintes des cachets utilisés
+1. Les autorités douanières des Etats membres de l’AELE53 et l’autorité gouvernementale compétente du Mexique54 se communiquent mutuellement, par l’intermédiaire du secrétariat de l’AELE, les spécimens des empreintes des cachets utilisés
 dans leurs bureaux, la composition des numéros d’autorisations des exportateurs
 agréés ainsi qu’un échantillon d’un certificat de circulation des marchandises EUR.1
 original; de même que les adresses des autorités douanières ou de l’autorité gouvernementale compétente, pour la vérification de ces certificats et des déclarations sur
@@ -3001,8 +3069,8 @@ l’AELE et le Mexique se prêtent mutuellement assistance, par l’entremise de
 administrations respectives, pour le contrôle de l’authenticité des certificats de circulation des marchandises EUR.1 ou des déclarations sur facture et de l’exactitude des
 renseignements fournis dans lesdits documents.
 
-52
 53
+54
 
 En raison de l’union douanière entre la Suisse et le Liechtenstein, la Suisse agit au nom
 du Liechtenstein.
@@ -3013,7 +3081,6 @@ successeur.
 63
 
 0.632.315.631.1
-
 Art. 31
 
 Régime tarifaire AELE
@@ -3036,12 +3103,14 @@ l’exportateur ou à tout autre contrôle qu’elles jugent utile.
 du traitement préférentiel au produit concerné dans l’attente des résultats du contrôle, elles offrent à l’importateur la mainlevée des produits, sous réserve des mesures conservatoires jugées nécessaires.
 5. Les autorités douanières sollicitant le contrôle sont informées dans les meilleurs
 délais de ses résultats. Ceux-ci doivent indiquer clairement si les documents sont
-authentiques et si les produits concernés peuvent être considérés comme des produits originaires d’un Etat de l’AELE ou du Mexique et remplissent les autres conditions prévues par la présente annexe.
+authentiques et si les produits concernés peuvent être considérés comme des produits
+originaires d’un Etat de l’AELE ou du Mexique et remplissent les autres conditions
+prévues par la présente annexe.
 6. En cas de doutes fondés et en l’absence de réponse à l’expiration d’un délai de
-dix mois après la date de la demande de contrôle ou si la réponse ne comporte pas
-de renseignements suffisants pour déterminer l’authenticité du document en cause
-ou l’origine réelle des produits, les autorités douanières qui sollicitent le contrôle
-ont la faculté de refuser le bénéfice des préférences sauf en cas de circonstances exceptionnelles.
+dix mois après la date de la demande de contrôle ou si la réponse ne comporte pas de
+renseignements suffisants pour déterminer l’authenticité du document en cause ou
+l’origine réelle des produits, les autorités douanières qui sollicitent le contrôle ont la
+faculté de refuser le bénéfice des préférences sauf en cas de circonstances exceptionnelles.
 Art. 32
 
 Règlement des différends
@@ -3098,7 +3167,8 @@ Art. 36
 
 Sous-Comité
 
-1. Il est ainsi institué un Sous-Comité du Comité mixte pour les questions en matière de douane et de règles d’origine.
+1. Il est ainsi institué un Sous-Comité du Comité mixte pour les questions en
+matière de douane et de règles d’origine.
 2. Le Sous-Comité procède à l’échange d’informations, traite de développements,
 prépare les prises de positions et coordonne celles-ci, procède à des travaux préparatoires pour l’amélioration technique des règles d’origine et conseille le Comité
 mixte en matière:
