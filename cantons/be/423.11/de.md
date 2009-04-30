@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.11"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/117739/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/117746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21405"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Kulturförderungsgesetz (KFG) [Titel Fassung vom 27. 6. 1995]
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 48 der Kantonsverfassung [BSG 101.1,] [Fassung vom 27. 6. 1995] ,
+in Ausführung von Artikel 48 der Kantonsverfassung [BSG 101.1], [Fassung vom 27. 6. 1995]
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Allgemeines
@@ -83,7 +83,7 @@ Finanzierung.
 2 Der Kanton ist zuständig für die Anerkennung. Der Grosse Rat legt die Voraussetzungen dafür durch
 
 Dekret fest.
-Art. 5 a [Eingefügt am 27. 6. 1995]
+Art. 5a [Eingefügt am 27. 6. 1995]
 b Allgemeine Musikschulen
 1 Die Mitfinanzierung der anerkannten allgemeinen Musikschulen ist grundsätzlich Sache der Gemeinden.
 
@@ -91,7 +91,7 @@ Der Kanton richtet Beiträge von 20 Prozent der anrechenbaren Kosten aus. [Fassu
 2 Die Gemeinden regeln im Rahmen der Anerkennungsvoraussetzungen die Grundsätze für den Betrieb
 
 der Musikschulen.
-Art. 5 b [Eingefügt am 27. 6. 1995]
+Art. 5b [Eingefügt am 27. 6. 1995]
 c Konservatorien und musikalische Spezialschulen
 1 Die Mitfinanzierung der anerkannten Konservatorien und musikalischen Spezialschulen ist grundsätzlich
 
@@ -101,7 +101,7 @@ Prozent nicht übersteigen.
 2 Der Regierungsrat regelt im Rahmen der Anerkennungsvoraussetzungen die Grundsätze für den
 
 Betrieb der Konservatorien und musikalischen Spezialschulen.
-Art. 5 c [Eingefügt am 27. 6. 1995]
+Art. 5c [Eingefügt am 27. 6. 1995]
 d Ausführungsbestimmungen
 1 Der Grosse Rat regelt die weiteren Einzelheiten durch Dekret. Er kann die Regelung von Teilbereichen
 
@@ -154,9 +154,9 @@ an Dritte in der Regel einmalige Beiträge.
 
 wiederkehrende Beiträge gewährt werden. Diese Beiträge werden jedoch nur für eine begrenzte Zeitdauer
 zugesichert und periodisch überprüft.
-3 Auf die Ausrichtung von Staatsbeiträgen besteht mit Ausnahme der Beiträge gemäss den Artikeln 5 a, 5
+3 Auf die Ausrichtung von Staatsbeiträgen besteht mit Ausnahme der Beiträge gemäss den Artikeln 5a,
 
-b, 5 c, 13 e und 13 f kein Rechtsanspruch. [Fassung vom 27. 6. 1995]
+5b, 5c, 13e und 13f kein Rechtsanspruch. [Fassung vom 27. 6. 1995]
 4 In der Regel leistet der Kanton nicht mehr als die Hälfte der Beiträge, die für die Finanzierung einer
 
 Institution oder eines Einzelprojektes notwendig sind. Zugesicherte Beiträge können nicht gestützt auf die
@@ -173,7 +173,7 @@ Art. 13
 3. Kontrolle
 Die Beitragsempfänger haben den Subventionsbehörden über eine zweckgerechte Verwendung der
 Beiträge Rechenschaft abzulegen.
-Art. 13 a [Eingefügt am 27. 6. 1995]
+Art. 13a [Eingefügt am 27. 6. 1995]
 4. Spezialfinanzierung
 1 Die Rechnungen der öffentlichen Einrichtungen zur Förderung des kulturellen Lebens (Art. 2 Abs. 2)
 
@@ -184,7 +184,7 @@ diesen Zweck bewilligten Voranschlagskrediten.
 3 Die Führung der Spezialfinanzierungen wird in den Ausführungsbestimmungen zu Artikel 2 Absatz 2
 
 geregelt.
-Art. 13 b [Eingefügt am 27. 6. 1995]
+Art. 13b [Eingefügt am 27. 6. 1995]
 5. Finanzierung bedeutender Kulturinstitute
 a Grundsatz
 1 Die Finanzierung bedeutender Kulturinstitute in Zentrumsgemeinden ist eine gemeinsame Aufgabe der
@@ -194,7 +194,7 @@ Einzelfällen anderer öffentlichrechtlicher Körperschaften (Finanzierungsträg
 
 2 Kulturinstitute und Finanzierungsträger bilden gemeinsam regionale Kulturkonferenzen.
 
-Art. 13 c [Eingefügt am 27. 6. 1995]
+Art. 13c [Eingefügt am 27. 6. 1995]
 b Bezeichnung der Kulturinstitute und Finanzierungsträger
 1 Der Regierungsrat bezeichnet nach Anhörung der Betroffenen durch Verordnung
 
@@ -224,7 +224,7 @@ sind.
 
 Agglomeration gehören oder deren Bevölkerung die Leistungen eines Kulturinstituts in namhaftem Umfang
 beansprucht.
-Art. 13 d [Eingefügt am 27. 6. 1995]
+Art. 13d [Eingefügt am 27. 6. 1995]
 c Subventionsverträge
 1 Die bezeichneten Kulturinstitute schliessen mit den für ihre Finanzierung verantwortlichen
 
@@ -257,7 +257,7 @@ Prozent der Gesamtbeiträge aller Finanzierungsträger. Er dient ausschliesslich
 Zentrumsgemeinden.
 3 Die vereinbarten Beiträge sind Abgeltungen im Sinne der Gesetzgebung über die Staatsbeiträge.
 
-Art. 13 e [Eingefügt am 27. 6. 1995]
+Art. 13e [Eingefügt am 27. 6. 1995]
 d Zustandekommen, Genehmigung und Kündigung
 1 Ein Subventionsvertrag gilt als zustande gekommen, wenn ihm die zuständigen Organe des
 
@@ -274,16 +274,15 @@ festgelegten Beiträge der Finanzierungsträger gelten als gebundene Ausgaben.
 gekündigt werden. Die beitragspflichtigen umliegenden Gemeinden können den Vertrag nur kündigen,
 wenn dies wenigstens zwei Drittel der beitragspflichtigen umliegenden Gemeinden, die wenigstens drei
 Viertel der Bevölkerung repräsentieren, verlangen.
-Art. 13 f [Eingefügt am 27. 6. 1995]
+Art. 13f [Eingefügt am 27. 6. 1995]
 e Genehmigung durch den Grossen Rat
 1 Der Grosse Rat kann einen Subventionsvertrag genehmigen, wenn alle Finanzierungsträger ihm
 
-zugestimmt haben, jedoch weniger als die nach Artikel 13 e Absatz 1 verlangte Zahl von
-beitragspflichtigen umliegenden Gemeinden, mindestens aber die Hälfte der beitragspflichtigen
-umliegenden Gemeinden, die wenigstens zwei Drittel der Bevölkerung repräsentieren. Dabei darf der
-Finanzierungsanteil der beitragspflichtigen umliegenden Gemeinden den in Artikel 13 d Absatz 2
-festgelegten Mindestansatz nicht überschreiten. Die Genehmigung hat die Wirkungen von Artikel 13 e
-Absatz 2.
+zugestimmt haben, jedoch weniger als die nach Artikel 13e Absatz 1 verlangte Zahl von beitragspflichtigen
+umliegenden Gemeinden, mindestens aber die Hälfte der beitragspflichtigen umliegenden Gemeinden, die
+wenigstens zwei Drittel der Bevölkerung repräsentieren. Dabei darf der Finanzierungsanteil der
+beitragspflichtigen umliegenden Gemeinden den in Artikel 13d Absatz 2 festgelegten Mindestansatz nicht
+überschreiten. Die Genehmigung hat die Wirkungen von Artikel 13e Absatz 2.
 2 Der Grosse Rat kann einen Subventionsvertrag auch für beitragspflichtige umliegende Gemeinden
 
 verbindlich erklären, die den Verhandlungen fernblieben oder den Vertrag nicht innerhalb der vereinbarten
@@ -318,9 +317,12 @@ Subventionsverträge mit den übrigen Vertragspartnern ab.
 d
 
 Abweichend von Artikel 13e Absatz 1 gilt: Ein Subventionsvertrag gilt als zustande gekommen,
-wenn ihm die zuständigen Organe des Kulturinstituts, der Regionalkonferenz, des Kantons und
-allenfalls weiterer öffentlich-rechtlicher Körperschaften zugestimmt haben. Die Beschlussfassung
-in der Regionalversammlung erfolgt unter dem Vorbehalt der fakultativen Volksabstimmung.
+wenn ihm die zuständigen Organe des Kulturinstituts, der Standortgemeinde, der
+Regionalkonferenz, des Kantons und allenfalls weiterer öffentlich-rechtlicher Körperschaften
+zugestimmt haben. Die Gemeindevertreterin oder der Gemeindevertreter der Standortgemeinde
+stimmt in der Regionalversammlung nicht mit. Die Beschlussfassung in der
+Regionalversammlung erfolgt unter dem Vorbehalt der fakultativen Volksabstimmung. [Fassung
+vom 8. 9. 2008]
 
 e
 
@@ -355,8 +357,8 @@ Art. 15
 Der Regierungsrat kann von Fall zu Fall und auf Antrag der Erziehungsdirektion Arbeitsgruppen einsetzen
 oder Fachleute beiziehen. Auf Grund von Artikel 2 Absatz 2 eingesetzte Fachgremien stehen der
 Verwaltung als beratende Organe zur Verfügung.
-VI. Schlussbestimmungen
 
+VI. Schlussbestimmungen
 Art. 16
 1. Vollziehungsvorschriften
 a des Grossen Rates
@@ -396,6 +398,8 @@ Im Namen des Grossen Rates
 Der Präsident: Meyer
 Der Staatsschreiber i. V.: Rentsch
 Anhang
+11.2.1975 G
+GS 1975/38, in Kraft am 1. 1. 1977
 Änderungen
 23.4.1991 G
 GS 1991/102, in Kraft am 1. 1. 1992
@@ -407,3 +411,5 @@ BAG 96–31, in Kraft am 1. 6. 1996
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
 17.6.2007 G
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
+8.9.2008 G
+BAG 09–22, in Kraft am 1. 5. 2009
