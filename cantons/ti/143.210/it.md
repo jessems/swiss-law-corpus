@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "143.210"
 title: "Regolamento della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri"
 lang: "it"
-version: "2008-08-22"
-source: "https://www.lexfind.ch/tolv/109870/it"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/109874/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20598"
 format: "pdf"
 ---
@@ -23,16 +23,16 @@ d e c r e t a :
 TITOLO I
 Autorità e competenze
 Sezione dei permessi e dell’immigrazione
-Ufficio giuridico[3]
+Ufficio dei permessi[3]
 Art. 1[4]
-L’Uﬃcio giuridico della Sezione dei permessi e dell’immigrazione è l’autorità
-competente per dare l’ordine scritto di carcerazione preliminare (art. 75 LStr), di carcerazione
-in vista di rinvio coatto (art. 76 LStr), di carcerazione in vista di rinvio coatto per carente
-collaborazione nel procurare i documenti di viaggio (art. 77 LStr), di carcerazione cautelativa
-(art. 78 LStr) e di proroga della stessa, di divieto di abbandonare un territorio (art. 74 LStr) e
-di divieto di accedere ad un territorio (art. 74 LStr).
+L’Uﬃcio dei permessi[5] della Sezione dei permessi e dell’immigrazione è
+l’autorità competente per dare l’ordine scritto di carcerazione preliminare (art. 75 LStr), di
+carcerazione in vista di rinvio coatto (art. 76 LStr), di carcerazione in vista di rinvio coatto per
+carente collaborazione nel procurare i documenti di viaggio (art. 77 LStr), di carcerazione
+cautelativa (art. 78 LStr) e di proroga della stessa, di divieto di abbandonare un territorio (art.
+74 LStr) e di divieto di accedere ad un territorio (art. 74 LStr).
 Polizia cantonale
-Art. 2[5]
+Art. 2[6]
 La Polizia cantonale:
 a) sente la persona straniera;
 b) esegue gli ordini della Sezione dei permessi e dell'immigrazione e del Giudice delle misure
@@ -47,11 +47,11 @@ h) ordina il fermo ai sensi dell’art. 73 LStr;
 i)
 può ordinare il divieto di accesso o di abbandono del territorio (art. 74 LStr).
 Sezione dei permessi e dell’immigrazione,
-Ufficio giuridico[6]
-Art. 3[7]
-La Sezione dei permessi e dell'immigrazione, Ufficio giuridico:[8]
-a) …[9]
-b) …[10]
+Ufficio dei permessi[7]
+Art. 3[8]
+La Sezione dei permessi e dell’immigrazione, Ufficio dei permessi:[9]
+a) …[10]
+b) …[11]
 c) cura i contatti con le preposte autorità federali;
 d) collabora con la Polizia cantonale al reperimento dei necessari certificati;
 e) informa l’Ufficio sociale se la persona è minorenne;
@@ -61,10 +61,10 @@ Sezione dell'esecuzione delle pene e delle misure
 Art. 4
 La Sezione dell'esecuzione delle pene e delle misure è l'autorità preposta in merito
 al regime di carcerazione.
-Ufficio del servizio sociale[11]
+Ufficio del servizio sociale[12]
 1L’Uﬃcio del servizio sociale vaglia i provvedimenti a favore delle persone
 Art. 5
-minorenni che si trovano in Ticino.[12]
+minorenni che si trovano in Ticino.[13]
 2È applicabile la legge per la protezione della maternità, dell’infanzia, della fanciullezza e
 dell’adolescenza del 15 gennaio 1963.
 TITOLO II
@@ -72,8 +72,8 @@ Carcerazione, locali e regime
 
 Locali (art. 14 L Cant.)
 1La carcerazione viene eseguita in locali adeguati allo scopo delle misure
-Art. 6[13]
-coercitive sotto l'egida della Sezione dell'esecuzione delle pene e delle misure.[14]
+Art. 6[14]
+coercitive sotto l'egida della Sezione dell'esecuzione delle pene e delle misure.[15]
 2L’ordinamento del comparto LMC o di altre strutture è ﬁssato da un regolamento interno
 emanato dal Dipartimento delle istituzioni.
 Informazione (art. 16 L Cant.)
@@ -165,24 +165,28 @@ Disposizioni finali
 Entrata in vigore
 Art. 20
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra immediatamente in vigore[15].
+esecutivi del Cantone Ticino ed entra immediatamente in vigore[16].
 Pubblicato nel BU 1997, 299.
 
 [1] Titolo modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510.
 [2] Ingresso modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510.
-[3] Nota marginale modiﬁcata dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510; precedente
-modifica: BU 2004, 211.
+[3] Nota marginale modiﬁcata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 197; precedenti
+modifiche: BU 2004, 211; BU 2008, 510.
 [4] Art. modiﬁcato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510; precedente modiﬁca:
 BU 2004, 211.
-[5] Art. modiﬁcato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510; precedente modiﬁca:
+[5] Denominazione modiﬁcata in «Uﬃcio dei permessi» dal R 29.4.2009; in vigore dal 1.5.2009 - BU
+2009, 197.
+[6] Art. modiﬁcato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510; precedente modiﬁca:
 BU 2004, 211.
-[6] Nota marginale modificata dal R 16.12.1998; in vigore dal 18.12.1998 - BU 1998, 431.
-[7] Art. modificato dal R 16.12.1998; in vigore dal 18.12.1998 - BU 1998, 431.
-[8] Frase modificata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-[9] Lett. abrogata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
+[7] Nota marginale modiﬁcata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 197; precedente
+modifica: BU 1998, 431.
+[8] Art. modificato dal R 16.12.1998; in vigore dal 18.12.1998 - BU 1998, 431.
+[9] Denominazione modiﬁcata in «Uﬃcio dei permessi» dal R 29.4.2009; in vigore dal 1.5.2009 - BU
+2009, 197; precedente modifica: BU 2004, 211.
 [10] Lett. abrogata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-[11] Nota marginale modificata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-[12] Cpv. modificato dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-[13] Art. modificato dal R 6.6.2000; in vigore dal 9.6.2000 - BU 2000, 208.
-[14] Cpv. modificato dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-[15] Entrata in vigore: 24 giugno 1997 - BU 1997, 299.
+[11] Lett. abrogata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
+[12] Nota marginale modificata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
+[13] Cpv. modificato dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
+[14] Art. modificato dal R 6.6.2000; in vigore dal 9.6.2000 - BU 2000, 208.
+[15] Cpv. modificato dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
+[16] Entrata in vigore: 24 giugno 1997 - BU 1997, 299.
