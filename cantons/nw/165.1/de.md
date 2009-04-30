@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/67883/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/67885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -992,11 +992,10 @@ für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke.
 
 Art. 76
 
-Aufbewahrung nach dem Austritt
+Ablieferungspflicht 17
 
-Nach dem Austritt von Mitarbeiterinnen und Mitarbeitern bewahren die zuständigen Stellen die notwendigen
-Personendaten auf. Der Regierungsrat regelt die Aufbewahrungsdauer. Die Personaldaten werden gemäss den
-Bestimmungen über die Archivierung vernichtet.
+Die Anstellungsinstanzen haben nach dem Austritt von Mitarbeiterinnen und Mitarbeitern deren Personendaten dem
+Personalamt abzuliefern.
 Art. 77
 
 Einsichtsrecht der Mitarbeiterinnen und Mitarbeiter
@@ -1030,8 +1029,8 @@ VIII.
 Art. 80
 
 Anpassung bisherigen Rechts
-
 1. Landratsgesetz
+
 Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) 5
 wird wie folgt geändert: ...
 Art. 81
@@ -1140,8 +1139,8 @@ Gesamtarbeitsverträge
 1 Der Regierungsrat kann in den Bereichen gemäss Art. 84 mit den Personalverbänden Gesamtarbeitsverträge für das
 gesamte Personal oder einzelne Personalkategorien abschliessen.
 2 Der Gesamtarbeitsvertrag wird nach erfolgter Inkraftsetzung Bestandteil der einzelnen Arbeitsverhältnisse.
-
 3 Gesamtarbeitsverträge für Mitarbeiterinnen und Mitarbeiter der Rechtspflege werden vom Regierungsrat zusammen
+
 mit dem Obergericht abgeschlossen.
 4 Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist
 der Bereich gesetzlich zu regeln.
@@ -1226,3 +1225,7 @@ Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kra
 16
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1369, 1845, in Kraft seit 1. Januar 2009
+
+17
+
+Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2545, A 2009, 355; in Kraft seit 1. Mai 2009
