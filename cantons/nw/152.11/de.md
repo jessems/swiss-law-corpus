@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/181295/de"
+version: "2009-05-01"
+source: "https://www.lexfind.ch/tolv/181296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -482,7 +482,7 @@ Staatsarchiv
 
 1 Der Staatskanzlei ist das Staatsarchiv angegliedert, das von der Staatsarchivarin oder vom Staatsarchivar geleitet
 wird.
-2 Die Aufgaben des Staatsarchivs sind in der Verordnung über das Staatsarchiv 6 umschrieben.
+2 Die Aufgaben des Staatsarchivs sind im Archivierungsgesetz 6 umschrieben. 9
 
 III.
 
@@ -721,3 +721,7 @@ Fassung gemäss Regierungsratsbeschluss vom 30. Oktober 2001, A 2001, 1521; in K
 8
 
 Fassung gemäss Regierungsratsbeschluss vom 18. Mai 2004, A 2004, 919; in Kraft seit 1. Juni 2004
+
+9
+
+Fassung gemäss Regierungsratsbeschluss vom 7. April 2009, A 2009, 563; in Kraft seit 1. Mai 2009
