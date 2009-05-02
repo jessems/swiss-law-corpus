@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/33970/de"
+version: "2009-05-03"
+source: "https://www.lexfind.ch/tolv/33978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6893"
 format: "pdf"
 ---
@@ -136,6 +136,7 @@ a. Ausgleichskasse
 b. Gemeindezweigstellen
 
 1
+
 Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse von den ihr angeschlossenen Arbeitgebern, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge nach
 Massgabe der Bundesvorschriften. Soweit die Verwaltungskostenbeiträge nach Abzug der den Gemeinden zustehenden
 Entschädigungen für die Deckung der Verwaltungskosten der
@@ -146,25 +147,47 @@ Regierungsrat festgelegt.
 
 II. Rechtsschutz
 Art. 11*
-Verwaltungsgerichtsbeschwerde
+Kantonales
+Versicherungsgericht
+
+Kantonales Versicherungsgericht im Sinne von Artikel 57 des
+Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist das Verwaltungsgericht.
+Art. 11a
+
+Anwendbares
+Recht
+
+Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege1).
+Art. 11b
+
+Rechtsmittel
 
 1 Gegen
 
-Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen beim Verwaltungsgericht Beschwerde
-führen.
-2 Das Recht zur Beschwerdeführung steht auch den Blutsverwandten in auf- und absteigender Linie und den Geschwistern
-des Rentenansprechers zu.
-Art. 12
-
 Strafverfahren
 
-1 Widerhandlungen gegen das Bundesgesetz und die Ausfüh-
+1
 
-rungserlasse werden durch die ordentlichen Strafverfolgungs-,
+Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen bei der verfügenden Stelle Einsprache
+erheben.
+2 Gegen die Einspracheentscheide kann der Betroffene binnen
+30 Tagen beim Verwaltungsgericht als kantonalem Versicherungsgericht Beschwerde erheben.
+Art. 12
+Widerhandlungen gegen das Bundesgesetz und die Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-,
 Strafgerichts- und Strafvollzugsbehörden geahndet.
 2
 Alle Urteile, Strafentscheide und Einstellungsbeschlüsse sind
 in vollständiger schriftlicher Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates kostenlos einzusenden.
+1) GS III G/1
+
+1. 7. 2009 – 34
+
+3
+
+VIII D/112/1
+
+Alters- und Hinterlassenenversicherung – EG zum BG
+
 Art. 13
 Rückgriffsrecht
 
@@ -174,28 +197,20 @@ belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu.
 III. Finanzierung
 Art. 14 **
 ......
-** Aufgehoben LG 6. Mai 2007 per 1. Januar 2008
-
-1. 7. 2007– 32
-
-3
-
-VIII D/112/1
-
-Alters- und Hinterlassenenversicherung – EG zum BG
 
 IV. Schlussbestimmungen
 Art. 15
 Vollziehungsverordnung
 
 Der Landrat erlässt eine Vollziehungsverordnung.
-Art. 16
 
 Inkraftsetzung
 
-Vollzug
-
 1 Dieses
+
+Art. 16
+
+Vollzug
 
 Gesetz tritt unter dem Vorbehalt der Genehmigung
 durch den Bundesrat rückwirkend auf den 1. Januar 1948 in
@@ -205,7 +220,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 Änderungen des Einführungsgesetzes:
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 225)
-Art. 11 in Kraft ab 1. Oktober 1987
+(Art. 11) in Kraft ab 1. Oktober 1987
 LG 5. Mai 2002
 (SBE 8. Bd. Heft 4 S. 257)
 Art. 6 Abs. 2 und 3 in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61 Bst. q)
@@ -216,5 +231,10 @@ Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz 
 LG 6. Mai 2007
 (SBE 10. Bd. Heft 5 S. 324)
 Art. 14 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (NFA)
+LG 3. Mai 2009
+(SBE 11. Bd. Heft 3 S. 181)
+Art. 11, 11a (n), 11b (n) in Kraft ab sofort
+
+** Aufgehoben LG 6. Mai 2007 per 1. Januar 2008
 
 4
