@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/12/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/36071/de"
+version: "2009-05-03"
+source: "https://www.lexfind.ch/tolv/36074/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7215"
 format: "pdf"
 ---
@@ -113,40 +113,37 @@ Schweigepflicht, Akteneinsicht und Datenschutz
 1 Personen, welche Aufgaben der IV-Stelle wahrnehmen, unterstehen nach
 
 Artikel 66 Absatz 1 IVG der Schweigepflicht gemäss Artikel 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung. Die Schweigepflicht bleibt auch nach Beendigung der Tätigkeit für die IV-Stelle bestehen.
-2
-Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach
+2 Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach
 den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen Aufgaben.
 Art. 10
 Haftung und Rückgriff
 1
 
 Die Haftung für Schäden, die aus der bundesrechtlichen Tätigkeit der IVStelle entstanden sind, richtet sich nach Bundesrecht.
-2 Im Übrigen gilt für die Haftung des Kantons gegenüber einem geschädigten Dritten und für die Haftung der Mitarbeiter gegenüber dem Kanton das
-Staatshaftungsgesetz vom 5. Mai 19911).
-Art. 11
-Rechtsmittel
-1 Gegen Verfügungen der IV-Stelle kann beim Verwaltungsgericht des Kan-
-
-tons Glarus innert 30 Tagen Beschwerde eingereicht werden.
 2
-Das Recht zur Beschwerdeführung steht auch den Blutsverwandten in aufund absteigender Linie und den Geschwistern des Rentenansprechers zu.
-3
-Soweit das Bundesrecht nichts anderes vorsieht, richtet sich das Verfahren nach den Bestimmungen des kantonalen Rechts.
+Im Übrigen gilt für die Haftung des Kantons gegenüber einem geschädigten Dritten und für die Haftung der Mitarbeiter gegenüber dem Kanton das
+Staatshaftungsgesetz vom 5. Mai 19911).
+Art. 11*
+Rechtsmittel
+1 Gegen Verfügungen der IV-Stelle kann beim Verwaltungsgericht als kanto-
+
+nalem Versicherungsgericht innert 30 Tagen Beschwerde eingereicht werden.
+2
+Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege2).
 
 II. Paritätisches Schiedsgericht
 Art. 12 *
 1 Das Schiedsgericht gemäss den Artikeln 26 Absatz 4 und 27bis IVG besteht
+
 aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der beteiligten Parteien als Schiedsrichter, die im Kanton nicht
 stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27bis Absatz 5 IVG durch.
 2
 Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den
 Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem
+1) GS II F/2
+2) GS III G/1
 
-1)
-
-GS II F/2
-
-1. 7. 2007– 32
+1. 7. 2009 – 34
 
 3
 
@@ -155,7 +152,8 @@ VIII D/12/1
 Invalidenversicherung – EG
 
 Beschluss über die Taggelder und Reiseentschädigungen für Behördenund Kommissionsmitglieder1).
-3 Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes2).
+3
+Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes2).
 
 III. Beitrag des Kantons und der Gemeinden
 Art. 13 **
@@ -185,14 +183,17 @@ Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 LG 6. Mai 2007
 (SBE 10. Bd. Heft 5 S. 324)
 Art. 13 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (NFA)
+LG 3. Mai 2009
+(SBE 11. Bd. Heft 3 S. 182)
+Art. 11 in Kraft ab sofort
 
-1) GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
-2)
+1)
 
+GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
 GS III G/1
+3)
 B des RR 15. November 1993
 ** Aufgehoben LG 6. Mai 2007
-
-3)
+2)
 
 4
