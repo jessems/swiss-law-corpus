@@ -4,8 +4,8 @@ sr: "0.232.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/889_889_889"
 title: "Haager Abkommen über die internationale Hinterlegung gewerblicher Muster oder Modelle, revidiert in Den Haag am 28. November 1960"
 lang: "de"
-version: "2005-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20050927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20050927-de-pdf-a.pdf"
+version: "2009-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20090504/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20090504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,15 +22,16 @@ Von der Bundesversammlung genehmigt am 21. September 19623
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Oktober 1962
 In Kraft getreten für die Schweiz am 1. August 1984
 
-(Stand am 8. November 2005)
+(Stand am 4. Mai 2009)
 
 Die vertragsschliessenden Staaten,
 in dem Bestreben, den Schöpfern von gewerblichen Mustern oder Modellen die
 Möglichkeit zu bieten, durch eine internationale Hinterlegung einen wirksamen
 Schutz in einer grösseren Anzahl von Staaten zu erlangen;
 in der Erwägung, dass es zu diesem Zweck angebracht sei, das am 6. November
-1925 in Den Haag unterzeichnete und am 2. Juni 19344 in London revidierte Abkommen über die internationale Hinterlegung gewerblicher Muster oder Modelle zu
-revidieren;
+1925 in Den Haag unterzeichnete und am 2. Juni 19344 in London revidierte
+Abkommen über die internationale Hinterlegung gewerblicher Muster oder Modelle
+zu revidieren;
 haben folgendes vereinbart:
 Art. 1
 (1) Die vertragsschliessenden Staaten bilden einen besonderen Verband für die
@@ -39,6 +40,7 @@ internationale Hinterlegung gewerblicher Muster oder Modelle.
 zum Schutz des gewerblichen Eigentums angehören.
 
 AS 1984 889; BBl 1962 I 453
+1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
@@ -48,7 +50,6 @@ SR 0.232.121.12/.14.
 Art. 1 Ziff. 1 des BB vom 21. Sept. 1962 (AS 1962 1553)
 4
 SR 0.232.121.1
-1
 
 1
 
@@ -68,14 +69,14 @@ Abkommen von 1934
 
 Das Haager Abkommen vom 6. November 1925
 über die internationale Hinterlegung gewerblicher
-Muster oder Modelle, revidiert in London am 2.
-Juni 19346
+Muster oder Modelle, revidiert in London am 2. Juni
+19346
 
 Dieses Abkommen
 
 Das Haager Abkommen über die internationale
-Hinterlegung gewerblicher Muster oder Modelle
-in der vorliegenden Fassung.
+Hinterlegung gewerblicher Muster oder Modelle in
+der vorliegenden Fassung.
 
 Die Ausführungsordnung
 
@@ -83,13 +84,12 @@ Die Ausführungsordnung7 zu diesem Abkommen.
 
 Internationales Büro
 
-Das Büro des Internationalen Verbandes zum
-Schutz des gewerblichen Eigentums.8
+Das Büro des Internationalen Verbandes zum Schutz
+des gewerblichen Eigentums.8
 
 Internationale Hinterlegung
 
-Eine beim Internationalen Büro vorgenommene
-Hinterlegung.
+Eine beim Internationalen Büro vorgenommene Hinterlegung.
 
 Nationale Hinterlegung
 
@@ -102,13 +102,19 @@ Modelle umfasst.
 
 Ursprungsstaat einer internationalen Hinterlegung
 
-Der vertragsschliessende Staat, in dem der Hinterleger eine tatsächliche und nicht nur zum
-Schein bestehende gewerbliche oder Handelsniederlassung hat, oder, wenn der Hinterleger solche
-Niederlassungen in mehreren vertragsschliessenden Staaten hat, derjenige dieser vertragsschliessenden Staaten, den er in seinem Gesuch bezeichnet hat; wenn er eine solche Niederlassung
-in einem vertragsschliessenden Staat nicht hat,
-der vertragsschliessende Staat, in dem er seinen
-Wohnsitz hat; wenn er seinen Wohnsitz nicht in
-einem vertragsschliessenden Staat hat, der vertragsschliessende Staat, dem er angehört.
+Der vertragsschliessende Staat, in dem der Hinterleger eine tatsächliche und nicht nur zum Schein
+bestehende gewerbliche oder Handelsniederlassung
+hat, oder, wenn der Hinterleger solche Niederlassungen in mehreren vertragsschliessenden Staaten hat,
+derjenige dieser vertragsschliessenden Staaten, den
+er in seinem Gesuch bezeichnet hat; wenn er eine
+solche Niederlassung in einem vertragsschliessenden
+Staat nicht hat, der vertragsschliessende Staat, in
+dem er seinen Wohnsitz hat; wenn er seinen Wohnsitz nicht in einem vertragsschliessenden Staat hat,
+der vertragsschliessende Staat, dem er angehört.
+Ein Staat, dessen nationale Gesetzgebung ein
+System vorsieht, das eine amtliche Nachforschung
+
+Staat mit Neuheitsprüfung
 
 5
 6
@@ -126,21 +132,13 @@ Ergänzungsvereinb. vom 14. Juli 1967 – SR 0.232.121.12).
 Internationale Hinterlegung gewerblicher Muster oder Modelle –
 Haager Abkommen, revidiert in Den Haag
 
-Staat mit Neuheitsprüfung
-
 0.232.121.2
 
-Ein Staat, dessen nationale Gesetzgebung ein
-System vorsieht, das eine amtliche Nachforschung und Vorprüfung umfasst, die von seiner
-nationalen Behörde durchgeführt werden und sich
-auf die Neuheit aller hinterlegten Muster oder
-Modelle beziehen.
-
+und Vorprüfung umfasst, die von seiner nationalen
+Behörde durchgeführt werden und sich auf die Neuheit aller hinterlegten Muster oder Modelle beziehen.
 Art. 3
 Die Angehörigen der vertragsschliessenden Staaten oder die Personen, die zwar
-nicht Angehörige eines dieser Staaten sind, jedoch ihren Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung
-im Gebiet eines dieser Staaten haben, können beim Internationalen Büro Muster
-oder Modelle hinterlegen.
+nicht Angehörige eines dieser Staaten sind, jedoch ihren Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung im Gebiet eines dieser Staaten haben, können beim Internationalen Büro Muster oder Modelle hinterlegen.
 Art. 4
 (1) Die internationale Hinterlegung kann beim Internationalen Büro vorgenommen
 werden:
@@ -179,19 +177,23 @@ die Angabe des Zeitpunkts, des Staates und der Nummer der das Prioritätsrecht b
 
 alle sonstigen in der Ausführungsordnung vorgesehenen Angaben.
 
-3
-
-0.232.121.2
-
-Gewerblicher Rechtsschutz
-
 (3) (a) Das Gesuch kann ausserdem enthalten:
 1. eine kurze Beschreibung charakteristischer Merkmale des Musters oder
 Modells;
-2. die Angabe des Namens des wirklichen Schöpfers des Musters oder
+
+3
+
+0.232.121.2
+2.
+3.
+
+Gewerblicher Rechtsschutz
+
+die Angabe des Namens des wirklichen Schöpfers des Musters oder
 Modells;
-3. einen Antrag auf Aufschiebung der Veröffentlichung gemäss Artikel 6
+einen Antrag auf Aufschiebung der Veröffentlichung gemäss Artikel 6
 Absatz 4.
+
 (b) Dem Gesuch können auch Exemplare des das Muster oder Modell verkörpernden Gegenstandes in natürlicher Grösse oder in anderem Massstab beigelegt werden.
 (4) Eine Sammelhinterlegung kann mehrere Muster oder Modelle umfassen, wenn
 diese dazu bestimmt sind, in Gegenständen verkörpert zu werden, die zu derselben
@@ -216,6 +218,11 @@ in kürzester Frist zu übersenden.
 des Hinterlegers um eine von ihm verlangte Dauer aufgeschoben. Diese
 Dauer darf zwölf Monate, gerechnet vom Zeitpunkt der internationalen Hinterlegung an, nicht überschreiten. Ist jedoch eine Priorität beansprucht, so
 beginnt diese Dauer mit dem Prioritätsdatum.
+(b) Während der unter Buchstabe a vorgesehenen Dauer kann der Hinterleger
+jederzeit die sofortige Veröffentlichung verlangen oder seine Hinterlegung
+zurücknehmen. Die Zurücknahme der Hinterlegung kann auf einen oder
+mehrere der vertragsschliessenden Staaten und im Fall der Sammelhinterlegung auf einen Teil der in dieser Hinterlegung zusammengefassten Muster
+oder Modelle beschränkt werden.
 
 4
 
@@ -224,19 +231,17 @@ Haager Abkommen, revidiert in Den Haag
 
 0.232.121.2
 
-(b) Während der unter Buchstabe a vorgesehenen Dauer kann der Hinterleger
-jederzeit die sofortige Veröffentlichung verlangen oder seine Hinterlegung
-zurücknehmen. Die Zurücknahme der Hinterlegung kann auf einen oder
-mehrere der vertragsschliessenden Staaten und im Fall der Sammelhinterlegung auf einen Teil der in dieser Hinterlegung zusammengefassten Muster
-oder Modelle beschränkt werden.
 (c) Wenn der Hinterleger die vor Ablauf der unter Buchstabe a vorgesehenen
 Dauer fälligen Gebühren nicht rechtzeitig zahlt, löscht das Internationale
 Büro die Hinterlegung und unterlässt die in Absatz 3 Buchstabe a vorgesehene Veröffentlichung.
-(d) Bis zum Ablauf der unter Buchstabe a vorgesehene Dauer hält das Internationale Büro die Registrierung einer von einem Antrag auf Aufschiebung der
-Veröffentlichung begleiteten Hinterlegung geheim, und die Öffentlichkeit
-darf von keinem diese Hinterlegung betreffenden Schriftstück oder Gegenstand Kenntnis erhalten. Diese Bestimmungen gelten ohne zeitliche Begrenzung, wenn der Hinterleger seine Hinterlegung vor Ablauf der genannten
-Dauer zurückgenommen hat.
-(5) Mit Ausnahme der in Absatz 4 vorgesehenen Fälle kann die Öffentlichkeit sowohl vom Inhalt des Registers als auch von allen beim Internationalen Büro hinterlegten Schriftstücken und Gegenständen Kenntnis erhalten.
+(d) Bis zum Ablauf der unter Buchstabe a vorgesehene Dauer hält das Internationale Büro die Registrierung einer von einem Antrag auf Aufschiebung
+der Veröffentlichung begleiteten Hinterlegung geheim, und die Öffentlichkeit darf von keinem diese Hinterlegung betreffenden Schriftstück oder
+Gegenstand Kenntnis erhalten. Diese Bestimmungen gelten ohne zeitliche
+Begrenzung, wenn der Hinterleger seine Hinterlegung vor Ablauf der
+genannten Dauer zurückgenommen hat.
+(5) Mit Ausnahme der in Absatz 4 vorgesehenen Fälle kann die Öffentlichkeit
+sowohl vom Inhalt des Registers als auch von allen beim Internationalen Büro
+hinterlegten Schriftstücken und Gegenständen Kenntnis erhalten.
 Art. 7
 (1) (a) Jede Hinterlegung beim Internationalen Büro hat in jedem vom Hinterleger
 in seinem Gesuch bezeichneten vertragsschliessenden Staat die gleichen
@@ -253,15 +258,15 @@ Art. 8
 (1) Ungeachtet der Bestimmungen des Artikels 7 muss die nationale Behörde eines
 vertragsschliessenden Staates, dessen nationale Gesetzgebung die Schutzverweigerung auf Grund einer von Amts wegen vorgenommenen behördlichen Prüfung oder
 auf Grund des Einspruchs eines Dritten vorsieht, im Fall der Schutzverweigerung
+innerhalb einer Frist von sechs Monaten dem Internationalen Büro mitteilen, dass
+das Muster oder Modell den Erfordernissen nicht entspreche, die diese Gesetzgebung über die in Artikel 7 Absatz 1 vorgesehenen Formalitäten und Verwaltungshandlungen hinaus vorsieht. Wird die Schutzverweigerung nicht innerhalb der
+sechsmonatigen Frist mitgeteilt, so erzeugt die internationale Hinterlegung ihre Wirkungen in diesem Staat vom Zeitpunkt dieser Hinterlegung an. Ist jedoch von einem
 5
 
 0.232.121.2
 
 Gewerblicher Rechtsschutz
 
-innerhalb einer Frist von sechs Monaten dem Internationalen Büro mitteilen, dass
-das Muster oder Modell den Erfordernissen nicht entspreche, die diese Gesetzgebung über die in Artikel 7 Absatz 1 vorgesehenen Formalitäten und Verwaltungshandlungen hinaus vorsieht. Wird die Schutzverweigerung nicht innerhalb der
-sechsmonatigen Frist mitgeteilt, so erzeugt die internationale Hinterlegung ihre Wirkungen in diesem Staat vom Zeitpunkt dieser Hinterlegung an. Ist jedoch von einem
 vertragsschliessenden Staat mit Neuheitsprüfung die Schutzverweigerung nicht innerhalb der sechsmonatigen Frist mitgeteilt worden, so erzeugt die internationale
 Hinterlegung in diesem Staat ihre Wirkungen unter Wahrung ihrer Priorität erst vom
 Ablauf dieser Frist an, sofern die nationale Gesetzgebung nicht einen früheren Zeitpunkt für die bei seiner nationalen Behörde vorgenommenen Hinterlegungen vorsieht.
@@ -294,13 +299,20 @@ die Behörde, bei der dieser Antrag oder dieses Rechtsmittel einzureichen ist.
 Gesetzgebung Bestimmungen gemäss Absatz 1 enthält, welche die Angabe
 des Namens des wirklichen Schöpfers des Musters oder Modells oder eine
 Beschreibung des Musters oder Modells vorschreiben, kann verlangen, dass
-der Hinterleger innerhalb einer Frist von mindestens 60 Tagen von der Absendung einer entsprechenden Aufforderung durch diese Behörde an gerechnet in der Sprache, in der das beim Internationalen Büro hinterlegte Gesuch abgefasst war, einreicht:
+der Hinterleger innerhalb einer Frist von mindestens 60 Tagen von der
+Absendung einer entsprechenden Aufforderung durch diese Behörde an
+gerechnet in der Sprache, in der das beim Internationalen Büro hinterlegte
+Gesuch abgefasst war, einreicht:
 1. eine Erklärung, die den wirklichen Schöpfer des Musters oder Modells
 bezeichnet;
 2. eine kurze Beschreibung der wesentlichen charakteristischen Merkmale
 des Musters oder Modells, wie sie aus den Lichtbildern oder den anderen graphischen Darstellungen hervorgehen.
 (b) Für die Einreichung einer solchen Erklärung oder Beschreibung oder für deren etwaige Veröffentlichung durch die nationale Behörde darf diese keine
 Gebühr erheben.
+(5) (a) Jeder vertragsschliessende Staat, dessen nationale Gesetzgebung Bestimmungen gemäss Absatz 1 enthält, hat das Internationale Büro davon in
+Kenntnis zu setzen.
+(b) Steht die Gesetzgebung eines vertragsschliessenden Staates verschiedene
+Schutzsysteme für Muster oder Modelle vor und umfasst eines dieser
 6
 
 Internationale Hinterlegung gewerblicher Muster oder Modelle –
@@ -308,12 +320,9 @@ Haager Abkommen, revidiert in Den Haag
 
 0.232.121.2
 
-(5) (a) Jeder vertragsschliessende Staat, dessen nationale Gesetzgebung Bestimmungen gemäss Absatz 1 enthält, hat das Internationale Büro davon in
-Kenntnis zu setzen.
-(b) Steht die Gesetzgebung eines vertragsschliessenden Staates verschiedene
-Schutzsysteme für Muster oder Modelle vor und umfasst eines dieser
 Schutzsysteme eine Neuheitsprüfung, so finden die Bestimmungen dieses
-Abkommens, die sich auf Staaten mit Neuheitsprüfung beziehen, nur in bezug auf dieses Schutzsystem Anwendung.
+Abkommens, die sich auf Staaten mit Neuheitsprüfung beziehen, nur in
+bezug auf dieses Schutzsystem Anwendung.
 Art. 9
 Wird die internationale Hinterlegung des Musters oder Modells innerhalb von sechs
 Monaten nach der ersten Hinterlegung desselben Musters oder Modells in einem der
@@ -337,6 +346,12 @@ Art. 11
 als:
 1. zehn Jahre vom Zeitpunkt der internationalen Hinterlegung an gerechnet, wenn diese Hinterlegung erneuert worden ist;
 2. fünf Jahre vom Zeitpunkt der internationalen Hinterlegung an gerechnet, wenn keine Erneuerung vorgenommen worden ist.
+(b) Beginnt jedoch auf Grund der Bestimmungen der nationalen Gesetzgebung
+eines vertragsschliessenden Staates mit Neuheitsprüfung der Schutz zu
+einem späteren Zeitpunkt als dem der internationalen Hinterlegung, so wird
+die unter Buchstabe a vorgesehene Mindestdauer vom Zeitpunkt des Schutzbeginns in diesem Staat an berechnet. Die Tatsache, dass die internationale
+Hinterlegung nicht oder nur einmal erneuert worden ist, beeinträchtigt in
+keiner Weise die so bestimmte Mindestdauer des Schutzes.
 
 7
 
@@ -344,13 +359,10 @@ als:
 
 Gewerblicher Rechtsschutz
 
-(b) Beginnt jedoch auf Grund der Bestimmungen der nationalen Gesetzgebung
-eines vertragsschliessenden Staates mit Neuheitsprüfung der Schutz zu einem späteren Zeitpunkt als dem der internationalen Hinterlegung, so wird
-die unter Buchstabe a vorgesehene Mindestdauer vom Zeitpunkt des Schutzbeginns in diesem Staat an berechnet. Die Tatsache, dass die internationale
-Hinterlegung nicht oder nur einmal erneuert worden ist, beeinträchtigt in
-keiner Weise die so bestimmte Mindestdauer des Schutzes.
-(2) Sieht die Gesetzgebung eines vertragsschliessenden Staates für die national hinterlegten Muster oder Modelle einen Schutz vor, dessen Dauer mit oder ohne Erneuerung zehn Jahre übersteigt, so ist den international hinterlegten Mustern oder
-Modellen in diesem Staat auf Grund der internationalen Hinterlegung und ihrer Erneuerungen ein Schutz von gleicher Dauer zu gewähren.
+(2) Sieht die Gesetzgebung eines vertragsschliessenden Staates für die national hinterlegten Muster oder Modelle einen Schutz vor, dessen Dauer mit oder ohne
+Erneuerung zehn Jahre übersteigt, so ist den international hinterlegten Mustern oder
+Modellen in diesem Staat auf Grund der internationalen Hinterlegung und ihrer
+Erneuerungen ein Schutz von gleicher Dauer zu gewähren.
 (3) Jeder vertragsschliessende Staat kann in seiner nationalen Gesetzgebung die
 Schutzdauer der international hinterlegten Muster oder Modelle auf die in Absatz 1
 vorgesehene Dauer beschränken.
@@ -361,7 +373,8 @@ Art. 12
 (1) Das Internationale Büro registriert und veröffentlicht jede Änderung, die das
 Recht an einem Muster oder Modell berührt, das Gegenstand einer in Kraft stehenden internationalen Hinterlegung ist. Die Übertragung dieses Rechts kann auf die
 aus der internationalen Hinterlegung in einem oder mehreren der vertragsschliessenden Staaten sich ergebenden Teilrechte und, im Fall einer Sammelhinterlegung, auf
-einen Teil der in dieser Hinterlegung zusammengefassten Muster oder Modelle beschränkt werden.
+einen Teil der in dieser Hinterlegung zusammengefassten Muster oder Modelle
+beschränkt werden.
 (2) Die in Absatz 1 vorgesehene Registrierung hat die gleichen Wirkungen, wie
 wenn sie durch die nationalen Behörden der vertragsschliessenden Staaten vorgenommen worden wäre.
 Art. 13
@@ -369,7 +382,16 @@ Art. 13
 vertragsschliessenden Staaten und, im Fall der Sammelhinterlegung, für einen Teil
 der in dieser Hinterlegung zusammengefassten Muster oder Modelle verzichten.
 (2) Das Internationale Büro registriert und veröffentlicht die Erklärung.
-
+Art. 14
+(1) Ein vertragsschliessender Staat kann für die Anerkennung des Schutzrechts
+nicht verlangen, dass auf dem das Muster oder Modell verkörpernden Gegenstand
+ein Zeichen oder Vermerk der Hinterlegung des Musters oder Modells angebracht
+wird.
+(2) Sieht die nationale Gesetzgebung eines vertragsschliessenden Staates die
+Anbringung eines Schutzvermerks zu irgendeinem anderen Zweck vor, so hat dieser
+Staat dieses Erfordernis als erfüllt anzusehen, wenn alle der Öffentlichkeit mit
+Zustimmung des Inhabers des Rechts an dem Muster oder Modell angebotenen
+Gegenstände oder die an diesen Gegenständen angebrachten Etiketten den internationalen Schutzvermerk tragen.
 8
 
 Internationale Hinterlegung gewerblicher Muster oder Modelle –
@@ -377,14 +399,6 @@ Haager Abkommen, revidiert in Den Haag
 
 0.232.121.2
 
-Art. 14
-(1) Ein vertragsschliessender Staat kann für die Anerkennung des Schutzrechts
-nicht verlangen, dass auf dem das Muster oder Modell verkörpernden Gegenstand
-ein Zeichen oder Vermerk der Hinterlegung des Musters oder Modells angebracht
-wird.
-(2) Sieht die nationale Gesetzgebung eines vertragsschliessenden Staates die Anbringung eines Schutzvermerks zu irgendeinem anderen Zweck vor, so hat dieser
-Staat dieses Erfordernis als erfüllt anzusehen, wenn alle der Öffentlichkeit mit Zustimmung des Inhabers des Rechts an dem Muster oder Modell angebotenen Gegenstände oder die an diesen Gegenständen angebrachten Etiketten den internationalen
-Schutzvermerk tragen.
 (3) Als internationaler Schutzvermerk gilt das Symbol (D (grosser Buchstabe D in
 einem Kreis) in Verbindung mit
 1.
@@ -413,37 +427,44 @@ a. eine Gebühr für jeden vertragsschliessenden Staat;
 b. eine Gebühr für jeden vertragsschliessenden Staat mit Neuheitsprüfung,
 der eine Gebühr für die Durchführung dieser Prüfung verlangt.
 
-(2) Die nach Absatz 1 Ziffer 2 Buchstabe a für einen vertragsschliessenden Staat gezahlte Gebühr wird von der nach Absatz 1 Ziffer 2 Buchstabe b für dieselbe Hinterlegung zu zahlenden Gebühr abgezogen, sobald diese Gebühr für diesen Staat fällig
-wird.
+(2) Die nach Absatz 1 Ziffer 2 Buchstabe a für einen vertragsschliessenden Staat
+gezahlte Gebühr wird von der nach Absatz 1 Ziffer 2 Buchstabe b für dieselbe
+Hinterlegung zu zahlenden Gebühr abgezogen, sobald diese Gebühr für diesen Staat
+fällig wird.
 Art. 16
 (1) Die in Artikel 15 Absatz 1 Ziffer 2 bezeichneten Gebühren für die vertragsschliessenden Staaten werden vom Internationalen Büro erhoben, das sie den vom
 Hinterleger bezeichneten vertragsschliessenden Staaten jährlich überweist.
 (2) (a) Jeder vertragsschliessende Staat kann dem Internationalen Büro erklären,
 dass er darauf verzichtet, die in Artikel 15 Absatz 1 Ziffer 2 Buchstabe a
 vorgesehenen zusätzlichen Gebühren für internationale Hinterlegungen zu
+verlangen, für die andere vertragsschliessende Staaten, die einen gleichen
+Verzicht ausgesprochen haben, Ursprungsstaaten sind.
+(b) Er kann den gleichen Verzicht für die internationalen Hinterlegungen aussprechen, für die er selbst Ursprungsstaat ist.
+Art. 17
+Die Ausführungsordnung regelt die Einzelheiten der Ausführung dieses Abkommens, insbesondere:
+
 9
 
 0.232.121.2
 
 Gewerblicher Rechtsschutz
 
-verlangen, für die andere vertragsschliessende Staaten, die einen gleichen
-Verzicht ausgesprochen haben, Ursprungsstaaten sind.
-(b) Er kann den gleichen Verzicht für die internationalen Hinterlegungen aussprechen, für die er selbst Ursprungsstaat ist.
-Art. 17
-Die Ausführungsordnung regelt die Einzelheiten der Ausführung dieses Abkommens, insbesondere:
 1.
 
 die Sprachen, in denen das Hinterlegungsgesuch abzufassen ist, und die Zahl
-der Exemplare, in denen es einzureichen ist, sowie die Angaben, die das Gesuch zu enthalten hat;
+der Exemplare, in denen es einzureichen ist, sowie die Angaben, die das
+Gesuch zu enthalten hat;
 
 2.
 
-die Höhe, die Fälligkeitsdaten und die Art der Zahlung der für das Internationale Büro und die Staaten bestimmten Gebühren, einschliesslich der Begrenzung der für die vertragsschliessenden Staaten mit Neuheitsprüfung vorgesehenen Gebühr;
+die Höhe, die Fälligkeitsdaten und die Art der Zahlung der für das Internationale Büro und die Staaten bestimmten Gebühren, einschliesslich der
+Begrenzung der für die vertragsschliessenden Staaten mit Neuheitsprüfung
+vorgesehenen Gebühr;
 
 3.
 
-die Zahl, das Format und die anderen Eigenschaften der Lichtbilder oder anderen graphischen Darstellungen jedes hinterlegten Musters oder Modells;
+die Zahl, das Format und die anderen Eigenschaften der Lichtbilder oder
+anderen graphischen Darstellungen jedes hinterlegten Musters oder Modells;
 
 4.
 
@@ -482,6 +503,10 @@ bezeichneten Verzichte vorzunehmen hat;
 
 10. die Verfügung über Schriftstücke und Gegenstände, die zu Hinterlegungen
 gehören, die nicht mehr erneuert werden können.
+Art. 18
+Die Bestimmungen dieses Abkommens hindern nicht, die Anwendung von weitergehenden Vorschriften in Anspruch zu nehmen, die durch die nationale Gesetzgebung eines vertragsschliessenden Staates erlassen worden sind. Sie berühren in
+keiner Weise den Schutz, der den Werken der Kunst und den Werken der angewandten Kunst durch internationale Verträge und Abkommen über das Urheberrecht
+gewährt wird.
 
 10
 
@@ -490,19 +515,18 @@ Haager Abkommen, revidiert in Den Haag
 
 0.232.121.2
 
-Art. 18
-Die Bestimmungen dieses Abkommens hindern nicht, die Anwendung von weitergehenden Vorschriften in Anspruch zu nehmen, die durch die nationale Gesetzgebung eines vertragsschliessenden Staates erlassen worden sind. Sie berühren in
-keiner Weise den Schutz, der den Werken der Kunst und den Werken der angewandten Kunst durch internationale Verträge und Abkommen über das Urheberrecht
-gewährt wird.
 Art. 199
 Die Gebühren des Internationalen Büros, die für die in diesem Abkommen vorgesehenen Leistungen zu zahlen sind, sind so festzusetzen:
 (a) dass ihr Ertrag alle Ausgaben des internationalen Dienstes der Muster oder
 Modelle sowie die Ausgaben deckt, die für die Vorbereitung und Durchführung von Zusammenkünften des Internationalen Ausschusses für Muster
-oder Modelle oder von Konferenzen für die Revision dieses Abkommens erforderlich sind;
+oder Modelle oder von Konferenzen für die Revision dieses Abkommens
+erforderlich sind;
 (b) dass sie die Aufrechterhaltung des in Artikel 20 vorgesehenen Reservefonds
 ermöglichen.
 Art. 2010
-(1) Es wird ein Reservefonds gebildet, dessen Höhe 250 000 Schweizerfranken beträgt. Diese Höhe kann durch den im nachfolgenden Artikel 21 vorgesehenen Internationalen Ausschuss für Muster oder Modelle geändert werden.
+(1) Es wird ein Reservefonds gebildet, dessen Höhe 250 000 Schweizerfranken
+beträgt. Diese Höhe kann durch den im nachfolgenden Artikel 21 vorgesehenen
+Internationalen Ausschuss für Muster oder Modelle geändert werden.
 (2) Der Reservefonds wird aus den Einnahmenüberschüssen des internationalen
 Dienstes der Muster oder Modelle gespeist.
 (3) (a) Gebildet wird der Reservefonds jedoch nach Inkrafttreten dieses Abkommens durch die Zahlung eines einmaligen Beitrages jedes Staates: die Höhe
@@ -513,6 +537,11 @@ vorausgehenden Unterabsatz aufgestellten Grundsätzen berechnet, so dass
 alle Staaten, gleichgültig zu welchem Zeitpunkt sie dem Abkommen beitreten, den gleichen Beitrag je Einheit zahlen.
 (4) Wenn der Betrag des Reservefonds die vorgesehene Summe übersteigt, ist der
 Überschuss in bestimmten Zeitabständen unter die vertragsschliessenden Staaten im
+Verhältnis zu dem von ihnen gezahlten einmaligen Beitrag zu verteilen, bis die Höhe
+dieses Beitrages erreicht ist.
+(5) Sind die einmaligen Beiträge vollständig zurückgezahlt, so kann der Internationale Ausschuss für Muster oder Modelle beschliessen, dass von den Staaten, die
+später dem Abkommen beitreten, keine einmaligen Beiträge mehr zu verlangen sind.
+
 9
 10
 11
@@ -529,10 +558,6 @@ SR 0.232.01/.04
 
 Gewerblicher Rechtsschutz
 
-Verhältnis zu dem von ihnen gezahlten einmaligen Beitrag zu verteilen, bis die Höhe
-dieses Beitrages erreicht ist.
-(5) Sind die einmaligen Beiträge vollständig zurückgezahlt, so kann der Internationale Ausschuss für Muster oder Modelle beschliessen, dass von den Staaten, die
-später dem Abkommen beitreten, keine einmaligen Beiträge mehr zu verlangen sind.
 Art. 2112
 (1) Es wird ein Internationaler Ausschuss für Muster oder Modelle, bestehend aus
 Vertretern aller vertragsschliessenden Staaten, gebildet.
@@ -587,9 +612,14 @@ oder der Regierung der Schweizerischen Eidgenossenschaft13.
 
 (5) Die Reise- und Aufenthaltskosten der Mitglieder des Ausschusses gehen zu
 Lasten ihrer Regierungen.
+Art. 2214
+(1) Die Ausführungsordnung kann durch den Ausschuss nach Artikel 21 Absatz 2
+Ziffer 2 oder im schriftlichen Verfahren gemäss nachfolgendem Absatz 2 geändert
+werden.
 
 12
 13
+14
 
 12
 
@@ -597,16 +627,14 @@ Aufgehoben für die Vertragsstaaten der Stockholmer Ergänzungsvereinb. vom
 14. Juli 1967 (SR 0.232.121.12 – Art. 7 Abs. 2).
 Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
 14. Juli 1967 – SR 0.232.121.12).
+Aufgehoben für die Vertragsstaaten der Stockholmer Ergänzungsvereinb. vom
+14. Juli 1967 (SR 0.232.121.12 Art. 7 Abs. 2).
 
 Internationale Hinterlegung gewerblicher Muster oder Modelle –
 Haager Abkommen, revidiert in Den Haag
 
 0.232.121.2
 
-Art. 2214
-(1) Die Ausführungsordnung kann durch den Ausschuss nach Artikel 21 Absatz 2
-Ziffer 2 oder im schriftlichen Verfahren gemäss nachfolgendem Absatz 2 geändert
-werden.
 (2) Beim schriftlichen Verfahren werden die Änderungen vom Direktor des Internationalen Büros mit einem an alle vertragsschliessenden Staaten gerichteten Rundschreiben vorgeschlagen. Die Änderungen gelten als angenommen, wenn innerhalb
 eines Jahres von der Mitteilung an gerechnet kein vertragsschliessender Staat der
 Regierung der Schweizerischen Eidgenossenschaft’) seinen Einspruch zur Kenntnis
@@ -616,24 +644,28 @@ Art. 23
 (2) Es bedarf der Ratifizierung; die Ratifikationsurkunden sollen bei der Regierung
 der Niederlande hinterlegt werden.
 Art. 24
-(1) Die Mitgliedstaaten des Internationalen Verbandes zum Schutz des gewerblichen Eigentums, die dieses Abkommen nicht unterzeichnet haben, werden zum Beitritt zugelassen.
+(1) Die Mitgliedstaaten des Internationalen Verbandes zum Schutz des gewerblichen Eigentums, die dieses Abkommen nicht unterzeichnet haben, werden zum
+Beitritt zugelassen.
 (2) Dieser Beitritt ist der Regierung der Schweizerischen Eidgenossenschaft’) und
 von dieser den Regierungen aller vertragsschliessenden Staaten auf diplomatischem
 Wege anzuzeigen.
 Art. 25
 (1) Jeder vertragsschliessende Staat verpflichtet sich, die gewerblichen Muster oder
 Modelle zu schützen und entsprechend seiner Verfassung die notwendigen Massnahmen zu ergreifen, um die Anwendung dieses Abkommens zu gewährleisten.
-(2) Jeder vertragsschliessende Staat muss im Zeitpunkt der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde gemäss seiner Gesetzgebung in der Lage sein, den
-Bestimmungen dieser Übereinkunft Wirkung zu verleihen.
+(2) Jeder vertragsschliessende Staat muss im Zeitpunkt der Hinterlegung seiner
+Ratifikations- oder Beitrittsurkunde gemäss seiner Gesetzgebung in der Lage sein,
+den Bestimmungen dieser Übereinkunft Wirkung zu verleihen.
 Art. 26
 (1) Dieses Abkommen tritt einen Monat nach dem Tag in Kraft, an dem die Regierung der Schweizerischen Eidgenossenschaft15 die Anzeige der Hinterlegung von
 zehn Ratifikations- oder Beitrittsurkunden an die vertragsschliessenden Staaten
 abgesendet hat; unter diesen Urkunden müssen sich solche von mindestens vier
-14
+Staaten befinden, die zum Zeitpunkt dieses Abkommens weder dem Abkommen von
+1925 noch dem Abkommen von 1934 angehört haben.
+(2) In der Folge ist die Hinterlegung der Ratifikations- und Beitrittsurkunden den
+vertragsschliessenden Staaten durch die Regierung der Schweizerischen Eidgenossenschaft 1) anzuzeigen; diese Ratifizierungen und Beitritte treten einen Monat nach
+
 15
 
-Aufgehoben für die Vertragsstaaten der Stockholmer Ergänzungsvereinb. vom
-14. Juli 1967 (SR 0.232.121.12 Art. 7 Abs. 2).
 Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
 14. Juli 1967 – SR 0.232.121.12).
 
@@ -643,31 +675,34 @@ Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
 
 Gewerblicher Rechtsschutz
 
-Staaten befinden, die zum Zeitpunkt dieses Abkommens weder dem Abkommen von
-1925 noch dem Abkommen von 1934 angehört haben.
-(2) In der Folge ist die Hinterlegung der Ratifikations- und Beitrittsurkunden den
-vertragsschliessenden Staaten durch die Regierung der Schweizerischen Eidgenossenschaft 1) anzuzeigen; diese Ratifizierungen und Beitritte treten einen Monat nach
 der Absendung dieser Anzeige in Kraft, sofern im Fall des Beitritts kein späterer
 Zeitpunkt in der Beitrittsurkunde angegeben ist.
 Art. 27
 Jeder vertragsschliessende Staat kann der Regierung der Schweizerischen Eidgenossenschaft16 jederzeit anzeigen, dass dieses Abkommen auf alle oder einen Teil der
 Gebiete Anwendung findet, deren internationale Beziehungen er wahrnimmt. Die
-Regierung der Schweizerischen Eidgenossenschaft17 teilt dies allen vertragsschliessenden Staaten mit. Das Abkommen findet dann auch auf die in der Anzeige bezeichneten Gebiete Anwendung, und zwar nach Ablauf eines Monats seit der Absendung der Mitteilung der Regierung der Schweizerischen Eidgenossenschaft18 an
-die vertragsschliessenden Staaten, sofern in der Anzeige kein späterer Zeitpunkt angegeben ist.
+Regierung der Schweizerischen Eidgenossenschaft17 teilt dies allen vertragsschliessenden Staaten mit. Das Abkommen findet dann auch auf die in der Anzeige
+bezeichneten Gebiete Anwendung, und zwar nach Ablauf eines Monats seit der
+Absendung der Mitteilung der Regierung der Schweizerischen Eidgenossenschaft18
+an die vertragsschliessenden Staaten, sofern in der Anzeige kein späterer Zeitpunkt
+angegeben ist.
 Art. 28
-(1) Jeder vertragsschliessende Staat kann dieses Abkommen in seinem eigenen Namen oder im Namen aller oder eines Teils der Gebiete, für welche die in Artikel 27
-vorgesehene Anzeige gemacht worden ist, durch eine an die Regierung der Schweizerischen Eidgenossenschaft19 gerichtete Mitteilung kündigen. Diese Kündigung
-wird nach Ablauf einer Frist von einem Jahr, gerechnet von ihrem Empfang durch
-die Regierung der Schweizerischen Eidgenossenschaft20 an, wirksam.
+(1) Jeder vertragsschliessende Staat kann dieses Abkommen in seinem eigenen
+Namen oder im Namen aller oder eines Teils der Gebiete, für welche die in Artikel 27 vorgesehene Anzeige gemacht worden ist, durch eine an die Regierung der
+Schweizerischen Eidgenossenschaft19 gerichtete Mitteilung kündigen. Diese Kündigung wird nach Ablauf einer Frist von einem Jahr, gerechnet von ihrem Empfang
+durch die Regierung der Schweizerischen Eidgenossenschaft20 an, wirksam.
 (2) Die Kündigung dieses Abkommens durch einen vertragsschliessenden Staat entbindet diesen nicht von den Verpflichtungen, die er hinsichtlich der Muster oder
 Modelle übernommen hat, die vor dem Wirksamwerden der Kündigung international
 registriert worden sind.
-
+Art. 29
+(1) Dieses Abkommen soll periodischen21 Revisionen unterzogen werden, um Verbesserungen herbeizuführen, die geeignet sind, den auf der internationalen Hinterlegung der Muster oder Modelle beruhenden Schutz zu vervollkommnen.
+(2) Die Revisionskonferenzen werden auf Verlangen des Internationalen Ausschusses für Muster oder Modelle22 einberufen oder auf Verlangen von mindestens der
+Hälfte der vertragsschliessenden Staaten.
 16
 17
 18
 19
 20
+21
 
 14
 
@@ -681,16 +716,14 @@ Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
 14. Juli 1967 – SR 0.232.121.12).
 Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
 14. Juli 1967 – SR 0.232.121.12).
+Für die Vertragsstaaten der Stockholmer Ergänzungsvereinb. vom 14. Juli 1967 wird
+dieses Wort bzw. diese Wortgruppe gestrichen (SR 0.232.121.12 Art. 7 Abs. 4).
 
 Internationale Hinterlegung gewerblicher Muster oder Modelle –
 Haager Abkommen, revidiert in Den Haag
 
 0.232.121.2
 
-Art. 29
-(1) Dieses Abkommen soll periodischen21 Revisionen unterzogen werden, um Verbesserungen herbeizuführen, die geeignet sind, den auf der internationalen Hinterlegung der Muster oder Modelle beruhenden Schutz zu vervollkommnen.
-(2) Die Revisionskonferenzen werden auf Verlangen des Internationalen Ausschusses für Muster oder Modelle22 einberufen oder auf Verlangen von mindestens der
-Hälfte der vertragsschliessenden Staaten.
 Art. 30
 (1) Mehrere vertragsschliessende Staaten können der Regierung der Schweizerischen Eidgenossenschaft23 jederzeit anzeigen, dass unter den in der Anzeige näher
 umschriebenen Bedingungen:
@@ -717,14 +750,19 @@ Abkommen für ihre gegenseitigen Beziehungen verbindlich geworden ist.
 (2) (a) Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen von
 1925 angehört, ist in seinen Beziehungen zu Staaten, die nur dem Abkommen von 1925 angehören, an die Bestimmungen des Abkommens von 1925
 gebunden, sofern dieser Staat das Abkommen von 1925 nicht gekündigt hat.
-
-21
+(b) Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen von
+1934 angehört, ist in seinen Beziehungen zu Staaten, die nur dem Abkommen von 1934 angehören, an die Bestimmungen des Abkommens von 1934
+gebunden, sofern dieser Staat das Abkommen von 1934 nicht gekündigt hat.
+(3) Die Staaten, die nur diesem Abkommen angehören, haben keinerlei Verpflichtungen gegenüber Staaten, die dem Abkommen von 1925 oder dem Abkommen von
+1934 angehören, ohne gleichzeitig auch diesem Abkommen anzugehören.
+Art. 32
+(1) Die Unterzeichnung und Ratifizierung dieses Abkommens sowie der Beitritt zu
+diesem Abkommen durch einen Staat, der zum Zeitpunkt dieses Abkommens dem
+Abkommen von 1925 oder dem Abkommen von 1934 angehört, gilt zugleich als
 22
 23
 24
 
-Für die Vertragsstaaten der Stockholmer Ergänzungsvereinb. vom 14. Juli 1967 wird
-dieses Wort bzw. diese Wortgruppe gestrichen (SR 0.232.121.12 Art. 7 Abs. 4).
 Für die Vertragsstaaten der Stockholmer Ergänzungsvereinb. vom 14. Juli 1967 wird
 dieses Wort bzw. diese Wortgruppe gestrichen (SR 0.232.121.12 Art. 7 Abs. 4).
 Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
@@ -738,15 +776,6 @@ Heute: Generaldirektor (Art. 7 Abs. 3 der Stockholmer Ergänzungsvereinb. vom
 
 Gewerblicher Rechtsschutz
 
-(b) Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen von
-1934 angehört, ist in seinen Beziehungen zu Staaten, die nur dem Abkommen von 1934 angehören, an die Bestimmungen des Abkommens von 1934
-gebunden, sofern dieser Staat das Abkommen von 1934 nicht gekündigt hat.
-(3) Die Staaten, die nur diesem Abkommen angehören, haben keinerlei Verpflichtungen gegenüber Staaten, die dem Abkommen von 1925 oder dem Abkommen von
-1934 angehören, ohne gleichzeitig auch diesem Abkommen anzugehören.
-Art. 32
-(1) Die Unterzeichnung und Ratifizierung dieses Abkommens sowie der Beitritt zu
-diesem Abkommen durch einen Staat, der zum Zeitpunkt dieses Abkommens dem
-Abkommen von 1925 oder dem Abkommen von 1934 angehört, gilt zugleich als
 Unterzeichnung und Ratifizierung des diesem Abkommen beigefügten Protokolls25
 oder als Beitritt zu diesem Protokoll, sofern dieser Staat bei der Unterzeichnung oder
 bei der Hinterlegung seiner Beitrittsurkunde keine ausdrückliche gegenteilige Erklärung abgibt.
@@ -756,38 +785,42 @@ oder dem Abkommen von 1934 nicht angehört, kann das diesem Abkommen beigefügte
 Hinterlegung der Beitrittsurkunde kann er erklären, dass er sich durch die Bestimmungen des Absatzes 2a oder 2b des Protokolls nicht als gebunden betrachtet; in
 diesem Fall sind die anderen, dem Protokoll angehörenden Staaten nicht verpflichtet,
 in ihren Beziehungen zu dem Staat, der von dieser Möglichkeit Gebrauch gemacht
-hat, die Bestimmung, auf die sich diese Erklärung bezieht, anzuwenden. Die Bestimmungen der Artikel 23–28 sind entsprechend anzuwenden.
+hat, die Bestimmung, auf die sich diese Erklärung bezieht, anzuwenden. Die
+Bestimmungen der Artikel 23–28 sind entsprechend anzuwenden.
 Art. 33
 Diese Übereinkunft wird in einem einzigen Stück unterzeichnet, das im Archiv der
 Regierung der Niederlande hinterlegt wird. Eine beglaubigte Abschrift wird von dieser der Regierung jedes Staates übermittelt, der dieses Abkommen unterzeichnet
 oder ihm beitritt.
-Zu Urkund dessen haben die Bevollmächtigten nach Vorlage ihrer in guter und gehöriger Form befundenen Vollmachten unterzeichnet.
+Zu Urkund dessen haben die Bevollmächtigten nach Vorlage ihrer in guter und
+gehöriger Form befundenen Vollmachten unterzeichnet.
 Geschehen in Den Haag am achtundzwanzigsten November tausendneunhundertsechzig.
 (Es folgen die Unterschriften)
+
 25
 
 16
 
 SR 0.232.121.13
 
+0.232.121.2
+
 Internationale Hinterlegung gewerblicher Muster oder Modelle –
 Haager Abkommen, revidiert in Den Haag
 
-0.232.121.2
-
-Geltungsbereich am 27. September 2005
+Geltungsbereich am 4. Mai 200926
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Albanien
 Belgien
 Belize
 Benin
 Bulgarien
-Côte d'Ivoire
+Côte d’Ivoire
 Deutschland
 Frankreich
 Überseeische Departemente und
@@ -801,22 +834,26 @@ Korea (Nord-)
 Kroatien
 Liechtenstein
 Luxemburg
+Mali
 Marokko
 Mazedonien
 Moldau
 Monaco
 Mongolei
-Niederlande
+Montenegro
+Niederlandea
 Niger
 Rumänien
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Slowenien
 Suriname
 Ukraine
 Ungarn
 
+19. Februar
+2007 B
 15. Februar
 1979
 12. Juni
@@ -831,6 +868,8 @@ Ungarn
 13. Juni
 1962
 
+19. März
+2007
 1. August
 1984
 12. Juli
@@ -864,6 +903,8 @@ Ungarn
 1966
 23. Oktober
 1978
+7. August
+2006 B
 13. September 1999 B
 18. Februar
 1997 B
@@ -873,6 +914,7 @@ Ungarn
 1981
 12. März
 1997 B
+25. November 1993
 15. Februar
 1979
 20. August
@@ -911,6 +953,7 @@ Ungarn
 1984
 1. August
 1984
+7. September 2006
 13. Oktober
 1999
 18. März
@@ -921,6 +964,8 @@ Ungarn
 1984
 12. April
 1997
+3. Juni
+2006
 1. August
 1984
 20. September 2004
@@ -939,6 +984,15 @@ Ungarn
 2002
 1. August
 1984
+
+a
+
+Das Abk. gitl für das Königreich in Europa.
+
+26
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 17
 
