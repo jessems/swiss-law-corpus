@@ -4,8 +4,8 @@ sr: "0.232.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/889_889_889"
 title: "Accordo dell'Aja concernente il deposito internazionale dei disegni o modelli industriali riveduto all'Aja il 28 novembre 1960"
 lang: "it"
-version: "2005-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20050927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20050927-it-pdf-a.pdf"
+version: "2009-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/889_889_889/20090504/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-889_889_889-20090504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 settembre 19623
 Istrumento di ratificazione depositato dalla Svizzera il 31 ottobre 1962
 Entrato in vigore per la Svizzera il 1° agosto 1984
 
-(Stato 8 novembre 2005)
+(Stato 4 maggio 2009)
 
 Gli Stati contraenti,
 Animati dal desiderio di offrire ai creatori di disegni o modelli industriali la possibilità di ottenere, tramite un deposito internazionale, una protezione efficace in un
@@ -70,8 +70,8 @@ L’Accordo dell’Aja concernente il deposito internazionale dei disegni o mode
 
 Il presente Accordo
 
-L’Accordo dell’Aja concernente il deposito internazionale dei disegni o modelli industriali, quale risulta
-dal presente Atto.
+L’Accordo dell’Aja concernente il deposito internazionale dei disegni o modelli industriali, quale
+risulta dal presente Atto.
 
 Il Regolamento
 
@@ -110,8 +110,7 @@ Stato che procede ad un
 esame di novità
 
 Uno Stato la cui legislazione nazionale prevede un
-sistema implicante una ricerca e un esame preliminare d’ufficio, eseguiti dall’Amministrazione nazionale
-e riguardanti la novità di tutti i disegni o modelli
+sistema implicante una ricerca e un esame preliminare d’ufficio, eseguiti dall’Amministrazione nazionale e riguardanti la novità di tutti i disegni o modelli
 depositati.
 
 Art. 3
@@ -128,7 +127,8 @@ modelli presso l’Ufficio internazionale.
 
 RS 0.232.121.1
 RS 0.232.121.14
-Ora: Ufficio internazionale della proprietà intellettuale (art. 7 cpv. 1 dell’Atto complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
+Ora: Ufficio internazionale della proprietà intellettuale (art. 7 cpv. 1 dell’Atto
+complementare di Stoccolma del 14 lug. 1967 – RS 0.232.121.12).
 
 Deposito internazionale dei disegni o modelli industriali –
 Acc. dell’Aja riveduto all’Aja
@@ -146,27 +146,24 @@ direttamente, oppure
 tramite l’Amministrazione nazionale di uno Stato contraente, se la legislazione di tale Stato lo permette.
 
 (2) La legislazione nazionale di qualsiasi Stato contraente può esigere che ogni
-deposito internazionale del quale detto Stato è considerato Stato d’origine sia
-presentato tramite l’Amministrazione nazionale. L’inosservanza di tale disposizione
+deposito internazionale del quale detto Stato è considerato Stato d’origine sia presentato tramite l’Amministrazione nazionale. L’inosservanza di tale disposizione
 non pregiudica gli effetti del deposito internazionale negli altri Stati contraenti.
 Art. 5
 (1) Il deposito internazionale implica una domanda, una o più fotografie o qualsiasi
 altra rappresentazione grafica del disegno o modello, nonché il pagamento delle
 tasse previste dal Regolamento.
 (2) La domanda contiene:
-1° l’elenco degli Stati contraenti nei quali, secondo il depositante, il deposito internazionale deve produrre effetti;
-2° la designazione dell’oggetto o degli oggetti ai quali il disegno o
-modello è destinato ad essere incorporato;
-3° se il depositante desidera avvalersi della priorità di cui all’articolo 9,
+1. l’elenco degli Stati contraenti nei quali, secondo il depositante, il deposito internazionale deve produrre effetti;
+2. la designazione dell’oggetto o degli oggetti ai quali il disegno o modello è destinato ad essere incorporato;
+3. se il depositante desidera avvalersi della priorità di cui all’articolo 9,
 l’indicazione della data, dello Stato e del numero del deposito che fonda
 il diritto di priorità;
-4° tutte le altre informazioni previste dal Regolamento.
+4. tutte le altre informazioni previste dal Regolamento.
 (3) (a) La domanda può inoltre contenere:
-1° una breve descrizione degli elementi caratteristici del disegno o
+1. una breve descrizione degli elementi caratteristici del disegno o modello;
+2. una dichiarazione che indichi il nome del vero creatore del disegno o
 modello;
-2° una dichiarazione che indichi il nome del vero creatore del disegno o
-modello;
-3° una richiesta di rinvio della pubblicazione come previsto nell’articolo 6
+3. una richiesta di rinvio della pubblicazione come previsto nell’articolo 6
 capoverso 4.
 (b) Si possono allegare alla domanda anche esemplari o plastici dell’oggetto al
 quale è incorporato il disegno o modello.
@@ -189,9 +186,9 @@ modello, oppure, se non sono state ricevute simultaneamente, alla data in cui è
 compiuta l’ultima di tali formalità. La registrazione reca la stessa data.
 (3) (a) Per ogni deposito internazionale l’Ufficio internazionale pubblica in un
 bollettino periodico:
-1° riproduzioni in bianco e nero o, su richiesta del depositante, riproduzioni a colori, delle fotografie o altre rappresentazioni grafiche depositate;
-2° la data del deposito internazionale;
-3° le informazioni previste dal Regolamento.
+1. riproduzioni in bianco e nero o, su richiesta del depositante, riproduzioni a colori, delle fotografie o altre rappresentazioni grafiche depositate;
+2. la data del deposito internazionale;
+3. le informazioni previste dal Regolamento.
 (b) L’Ufficio internazionale deve inviare quanto prima il bollettino periodico
 alle Amministrazioni nazionali.
 (4) (a) La pubblicazione di cui nel capoverso 3 lettera (a) è rinviata, su richiesta del
@@ -203,8 +200,7 @@ qualsiasi momento, chiedere la pubblicazione immediata o ritirare il deposito. I
 caso di deposito multiplo, a una parte dei disegni o modelli compresi in detto
 deposito.
 (c) Se il depositante non paga nei termini prescritti le tasse esigibili prima della
-scadenza del periodo di cui nella lettera (a) precedente, l’Ufficio internazionale procede alla radiazione del deposito e non esegue la pubblicazione
-prevista nel capoverso 3, lettera (a).
+scadenza del periodo di cui nella lettera (a) precedente, l’Ufficio internazionale procede alla radiazione del deposito e non esegue la pubblicazione prevista nel capoverso 3, lettera (a).
 (d) Fino alla scadenza del periodo di cui nella lettera (a) precedente, l’Ufficio
 internazionale tiene segreta la registrazione di un deposito accompagnato da
 richiesta di pubblicazione differita e il pubblico non può prender visione di
@@ -224,10 +220,10 @@ Acc. dell’Aja riveduto all’Aja
 
 0.232.121.2
 
-(b) Fatte salve le disposizioni dell’articolo 11, la protezione dei disegni o
-modelli il cui deposito sia stato registrato all’Ufficio internazionale è disciplinata in ogni Stato contraente dalle disposizioni della legge nazionale che
-si applica in detto Stato ai disegni o modelli di cui si rivendica la protezione
-tramite deposito nazionale e per i quali sono state adempiute tutte le formalità e compiuti tutti gli atti amministrativi.
+(b) Fatte salve le disposizioni dell’articolo 11, la protezione dei disegni o modelli il cui deposito sia stato registrato all’Ufficio internazionale è disciplinata
+in ogni Stato contraente dalle disposizioni della legge nazionale che si applica in detto Stato ai disegni o modelli di cui si rivendica la protezione tramite
+deposito nazionale e per i quali sono state adempiute tutte le formalità e
+compiuti tutti gli atti amministrativi.
 (2) Il deposito internazionale non produce effetti nello Stato d’origine se la legislazione di detto Stato così prevede.
 Art. 8
 (1) Nonostante le disposizioni dell’articolo 7, l’Amministrazione nazionale d’uno
@@ -237,10 +233,10 @@ di rifiuto, notificare, entro un termine di 6 mesi., all’Ufficio internazional
 disegno o modello non soddisfa i requisiti imposti da detta legislazione, oltre alle
 formalità e agli atti amministrativi previsti nell’articolo 7 capoverso I. Se il rifiuto
 non è notificato nel termine di 6 mesi, il deposito internazionale produce effetti in
-detto Stato a decorrere dalla data del deposito stesso. Tuttavia, in uno Stato
-contraente che proceda all’esame di novità, se un rifiuto non è stato notificato entro
-6 mesi, il deposito internazionale, pur mantenendo la priorità, produce effetti in detto
-Stato a decorrere dalla scadenza di detto termine, a meno che la legislazione nazionale non preveda una data anteriore per i depositi effettuati presso la sua Amministrazione.
+detto Stato a decorrere dalla data del deposito stesso. Tuttavia, in uno Stato contraente che proceda all’esame di novità, se un rifiuto non è stato notificato entro 6 mesi,
+il deposito internazionale, pur mantenendo la priorità, produce effetti in detto Stato a
+decorrere dalla scadenza di detto termine, a meno che la legislazione nazionale non
+preveda una data anteriore per i depositi effettuati presso la sua Amministrazione.
 (2) Il termine di 6 mesi previsto nel capoverso 1 deve calcolarsi a decorrere dalla
 data in cui l’Amministrazione nazionale ha ricevuto il numero del bollettino periodico in cui è pubblicata la registrazione del deposito nazionale. L’Amministrazione
 nazionale deve comunicare tale data ai terzi che la richiedano.
@@ -248,29 +244,31 @@ nazionale deve comunicare tale data ai terzi che la richiedano.
 nazionale di cui nel capoverso 1 come se avesse depositato il disegno o modello
 presso tale Amministrazione; in ogni caso la decisione di rifiuto deve poter essere
 oggetto di riesame o di ricorso. La notifica della decisione deve indicare:
-1° le ragioni in base alle quali si è stabilito che il disegno o modello non
+1. le ragioni in base alle quali si è stabilito che il disegno o modello non
 soddisfa le esigenze della legge nazionale;
-2° la data di cui nel capoverso 2;
-3° il termine concesso per chiedere un riesame o presentare ricorso;
-4° l’Autorità a cui si può indirizzare tale domanda o ricorso.
+2. la data di cui nel capoverso 2;
+3. il termine concesso per chiedere un riesame o presentare ricorso;
+4. l’Autorità a cui si può indirizzare tale domanda o ricorso.
 (4) (a) L’Amministrazione nazionale di uno Stato contraente, la cui legislazione
 nazionale contenga disposizioni del tipo di quelle previste nel capoverso 1 e
 richiedenti una dichiarazione indicante il nome del vero creatore del disegno
 o modello oppure una descrizione di detto disegno o modello, può esigere
 che, entro un termine non inferiore a 60 giorni a decorrere dall’invio di una
 pertinente richiesta da parte dell’Amministrazione suddetta, il depositante
-
+fornisca nella lingua in cui è stata redatta la domanda depositata all’Ufficio
+internazionale:
 5
 
 0.232.121.2
+1.
+2.
 
 Proprietà industriale
 
-fornisca nella lingua in cui è stata redatta la domanda depositata all’Ufficio
-internazionale:
-1° una dichiarazione indicante il vero creatore del disegno o modello;
-2° una breve descrizione che metta in evidenza i tratti caratteristici essenziali del disegno o modello, quali appaiono dalle fotografie o da altre
+una dichiarazione indicante il vero creatore del disegno o modello;
+una breve descrizione che metta in evidenza i tratti caratteristici essenziali del disegno o modello, quali appaiono dalle fotografie o da altre
 rappresentazioni grafiche.
+
 (b) Per la presentazione dì tale dichiarazione o descrizione o per la loro eventuale pubblicazione a cura dell’Amministrazione nazionale, l’Amministrazione
 medesima non preleva alcuna tassa.
 (5) (a) Ogni Stato contraente la cui legislazione nazionale contenga disposizioni del
@@ -296,20 +294,20 @@ deposito sta per scadere, in quali di questi Stati esso va effettuato.
 (5) L’Ufficio internazionale registra e pubblica i rinnovi.
 Art. 11
 (1) (a) La durata della protezione accordata da uno Stato contraente ai disegni o
-modelli che sono stati oggetto di deposito internazionale non può essere inferiore a:
+modelli che sono stati oggetto di deposito internazionale non può essere
+inferiore a:
+1. dieci anni, a decorrere dalla data del deposito internazionale, se tale
+deposito è stato rinnovato;
 
 6
 
 Deposito internazionale dei disegni o modelli industriali –
 Acc. dell’Aja riveduto all’Aja
 
-1°
-2°
+2.
 
 0.232.121.2
 
-dieci anni, a decorrere dalla data del deposito internazionale, se tale
-deposito è stato rinnovato;
 cinque anni, a decorrere dalla data del deposito internazionale, in assenza di rinnovo.
 
 (b) Tuttavia, se, in virtù delle disposizioni della legislazione nazionale di uno
@@ -341,29 +339,27 @@ all’Ufficio internazionale, rinunciare ai suoi diritti in tutti o in alcuni St
 e, in caso di deposito multiplo, per una parte soltanto dei disegni o modelli compresi
 in detto deposito.
 (2) L’Ufficio internazionale registra e pubblica la dichiarazione.
-
+Art. 14
+(1) Uno Stato contraente non può esigere che, per il riconoscimento del diritto, sia
+apposto un segno o una menzione del deposito del disegno o modello sull’oggetto a
+cui è incorporato tale disegno o modello.
 7
 
 0.232.121.2
 
 Proprietà industriale
 
-Art. 14
-(1) Uno Stato contraente non può esigere che, per il riconoscimento del diritto, sia
-apposto un segno o una menzione del deposito del disegno o modello sull’oggetto a
-cui è incorporato tale disegno o modello.
 (2) Se la legislazione nazionale di uno Stato contraente prevede l’apposizione di una
 menzione di riserva a qualsiasi altro fine, detto Stato dovrà considerare soddisfatta
 tale esigenza se tutti gli oggetti presentati al pubblico, con l’autorizzazione del
-titolare del diritto sul disegno o modello, o le etichette di cui sono previsti tali
-oggetti recano la menzione di riserva internazionale.
+titolare del diritto sul disegno o modello, o le etichette di cui sono previsti tali oggetti recano la menzione di riserva internazionale.
 (3) Dev’essere considerato menzione di riserva internazionale il simbolo (D) (lettera
 D maiuscola in un cerchio) accompagnato:
-1°
+1.
 
 dall’indicazione dell’anno del deposito internazionale e dal nome o dall’abbreviazione abituale del nome del depositante, oppure
 
-2°
+2.
 
 dal numero di deposito internazionale.
 
@@ -373,11 +369,11 @@ titolo di diritto di autore o a qualsiasi altro titolo, se tale protezione si pu
 mancanza di tale menzione.
 Art. 15
 (1) Le tasse previste dal Regolamento comprendono:
-1°
+1.
 
 le tasse per l’Ufficio internazionale;
 
-2°
+2.
 
 le tasse per gli Stati contraenti designati dal depositante, vale a dire:
 (a) una tassa per ogni Stato contraente;
@@ -396,6 +392,8 @@ designati dal depositante.
 ad esigere le tasse supplementari di cui nell’articolo 15 capoverso 1 numero
 2 lettera (a) riguardanti depositi internazionali per i quali sono considerati
 Stati d’origine altri Stati contraenti che abbiano sottoscritto la stessa rinuncia.
+(b) Può sottoscrivere le stesse rinunce per il deposito internazionale del quale è
+considerato Stato d’origine.
 
 8
 
@@ -404,8 +402,6 @@ Acc. dell’Aja riveduto all’Aja
 
 0.232.121.2
 
-(b) Può sottoscrivere le stesse rinunce per il deposito internazionale del quale è
-considerato Stato d’origine.
 Art. 17
 Il Regolamento d’esecuzione fissa le modalità d’applicazione del presente Accordo e
 segnatamente:
@@ -462,8 +458,7 @@ di Parigi per la protezione della proprietà industriale11.
 (b) Gli Stati che diverranno partecipi del presente Accordo dopo la sua entrata in
 vigore dovranno versare un contributo unico. Questo sarà calcolato secondo
 i principi formulati nel capoverso precedente, in modo che tutti gli Stati,
-qualunque sia la data di partecipazione all’Accordo, paghino lo stesso
-contributo per unità.
+qualunque sia la data di partecipazione all’Accordo, paghino lo stesso contributo per unità.
 (4) Nel caso in cui l’ammontare del fondo di riserva superi il massimo previsto,
 l’eccedenza sarà ripartita periodicamente fra gli Stati contraenti, proporzionalmente
 al contributo unico versato da ognuno di essi, fino a raggiungere l’importo dì detto
@@ -493,51 +488,48 @@ Acc. dell’Aja riveduto all’Aja
 0.232.121.2
 
 (2) Tale Comitato ha le seguenti attribuzioni:
-1°
+1.
 
 stabilisce il proprio Regolamento interno;
 
-2°
+2.
 
 modifica il Regolamento d’esecuzione;
 
-3°
+3.
 
 modifica il limite massimo del fondo di riserva di cui nell’articolo 20;
 
-4°
+4.
 
 stabilisce la classificazione internazionale dei disegni o modelli;
 
-5°
+5.
 
 esamina le questioni relative all’applicazione e alla revisione eventuale del
 presente Accordo;
 
-6°
+6.
 
 esamina ogni altra questione relativa alla protezione internazionale dei disegni o modelli;
 
-7°
+7.
 
 si esprime riguardo ai rapporti annuali di gestione dell’Ufficio internazionale
-e impartisce a detto Ufficio direttive generali inerenti all’esercizio delle
-funzioni assegnategli in virtù del presente Accordo;
+e impartisce a detto Ufficio direttive generali inerenti all’esercizio delle funzioni assegnategli in virtù del presente Accordo;
 
-8°
+8.
 
 elabora un rapporto delle spese prevedibili dell’Ufficio internazionale per
 ogni futuro periodo di tre anni.
 
-(3) Le decisioni del Comitato sono prese a maggioranza dei quattro quinti dei membri presenti o rappresentati e votanti, nei casi di cui nei numeri 1, 2, 3 e 4 del
-capoverso 2, e a maggioranza semplice in tutti gli altri casi. L’astensione non è
-considerata come voto.
+(3) Le decisioni del Comitato sono prese a maggioranza dei quattro quinti dei membri presenti o rappresentati e votanti, nei casi di cui nei numeri 1, 2, 3 e 4 del capoverso 2, e a maggioranza semplice in tutti gli altri casi. L’astensione non è considerata come voto.
 (4) Il Comitato è convocato dal Direttore dell’Ufficio internazionale:
-1°
+1.
 
 almeno una volta ogni tre anni;
 
-2°
+2.
 
 in qualunque momento, su richiesta di un terzo degli Stati contraenti, o, in
 caso di bisogno, su iniziativa del Direttore dell’Ufficio internazionale o del
@@ -587,8 +579,7 @@ contraente dev’essere in grado, conformemente alla propria legislazione nazion
 di dare effetto alle disposizioni del presente Accordo.
 Art. 26
 (1) Il presente Accordo entrerà in vigore alla scadenza del termine di un mese a
-decorrere dalla data dell’invio agli Stati contraenti, da parte del Governo della
-Confederazione Svizzera17, della notifica del deposito di dieci strumenti di ratifica o
+decorrere dalla data dell’invio agli Stati contraenti, da parte del Governo della Confederazione Svizzera17, della notifica del deposito di dieci strumenti di ratifica o
 d’adesione, di cui quelli di almeno quattro Stati che, alla data del presente Accordo,
 non siano partecipi né dell’Accordo del 1925, né dell’Accordo del 1934.
 (2) In seguito, il deposito degli strumenti di ratifica e d’adesione dovrà essere notificato agli Stati contraenti dal Governo della Confederazione Svizzera18; tali ratifiche e adesioni prenderanno effetto alla scadenza del termine di un mese a decorrere
@@ -645,15 +636,14 @@ Confederazione Svizzera26 che, alle condizioni precisate in detta notifica:
 25
 26
 
-1°
+1.
 
 un’Amministrazione comune si sostituisce all’Amministrazione nazionale di
 ognuno di essi;
 
-2°
+2.
 
-devono essere considerati come un solo Stato per l’applicazione degli
-articoli 2 a 17 del presente Accordo.
+devono essere considerati come un solo Stato per l’applicazione degli articoli 2 a 17 del presente Accordo.
 
 Ora: Direttore generale (art. 7 cpv. 3 dell’Atto complementare di Stoccolma del
 14 lug. 1967 – RS 0.232.121.12).
@@ -684,11 +674,11 @@ dell’Accordo del 1925 o quelle dell’Accordo del 1934, secondo i casi, ai dis
 modelli depositati all’Ufficio internazionale anteriormente alla data in cui il presente
 Accordo li vincola nei loro rapporti reciproci.
 (2) (a) Ogni Stato partecipe sia del presente Accordo sia dell’Accordo del 1925 è
-tenuto a conformarsi alle disposizioni dell’Accordo del 1925 nei suoi
-rapporti con gli Stati partecipi soltanto dell’Accordo del 1925, salvo che detto Stato abbia denunciato l’Accordo del 1925.
+tenuto a conformarsi alle disposizioni dell’Accordo del 1925 nei suoi rapporti con gli Stati partecipi soltanto dell’Accordo del 1925, salvo che detto Stato
+abbia denunciato l’Accordo del 1925.
 (b) Ogni Stato partecipe sia del presente Accordo sia dell’Accordo del 1934 è
-tenuto a conformarsi alle disposizioni dell’Accordo del 1934 nei suoi
-rapporti con gli Stati partecipi soltanto dell’Accordo del 1934, salvo che detto Stato abbia denunciato l’Accordo del 1934.
+tenuto a conformarsi alle disposizioni dell’Accordo del 1934 nei suoi rapporti con gli Stati partecipi soltanto dell’Accordo del 1934, salvo che detto Stato
+abbia denunciato l’Accordo del 1934.
 (3) Gli Stati partecipi soltanto del presente Accordo non hanno alcun obbligo verso
 gli Stati partecipi dell’Accordo del 1925 o dell’Accordo del 1934.
 Art. 32
@@ -736,12 +726,13 @@ Fatto all’Aja il ventotto novembre millenovecentosessanta.
 
 Proprietà industriale
 
-Campo d'applicazione il 27 settembre 2005
+Campo d'applicazione il 4 maggio 200929
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Belgio
 Belize
 Benin
@@ -750,8 +741,8 @@ Corea (Nord)
 Côte d'Ivoire
 Croazia
 Francia
-Dipartimenti e territori d'oltre
-mare
+Dipartimenti e territori
+d'oltre mare
 Gabon
 Georgia
 Germania
@@ -761,21 +752,24 @@ Kirghizistan
 Liechtenstein
 Lussemburgo
 Macedonia
+Mali
 Marocco
 Moldova
 Monaco
 Mongolia
+Montenegro
 Niger
-Paesi Bassi
+Paesi Bassia
 Romania
 Senegal
-Serbia e Montenegro
+Serbia
 Slovenia
 Suriname
 Svizzera
 Ucraina
 Ungheria
 
+19 febbraio
 15 febbraio
 12 giugno
 2 ottobre
@@ -785,6 +779,7 @@ Ungheria
 12 gennaio
 13 giugno
 
+2007 A
 1979
 2003 A
 1986 A
@@ -794,6 +789,7 @@ Ungheria
 2004 A
 1962
 
+19 marzo
 1° agosto
 12 luglio
 2 novembre
@@ -803,6 +799,7 @@ Ungheria
 12 febbraio
 1° agosto
 
+2007
 1984
 2003
 1986
@@ -822,10 +819,12 @@ Ungheria
 1° marzo
 23 ottobre
 18 febbraio
+7 agosto
 13 settembre
 14 febbraio
 13 ottobre
 12 marzo
+25 novembre
 20 agosto
 15 febbraio
 17 giugno
@@ -847,10 +846,12 @@ Ungheria
 1966
 1978
 1997 A
+2006 A
 1999 A
 1994 A
 1981
 1997 A
+1993
 2004 A
 1979
 1992 A
@@ -872,10 +873,12 @@ Ungheria
 1° agosto
 1° agosto
 18 marzo
+7 settembre
 13 ottobre
 14 marzo
 1° agosto
 12 aprile
+3 giugno
 20 settembre
 1° agosto
 18 luglio
@@ -897,10 +900,12 @@ Ungheria
 1984
 1984
 1997
+2006
 1999
 1994
 1984
 1997
+2006
 2004
 1984
 1992
@@ -912,6 +917,15 @@ Ungheria
 2002
 1984
 
-16
+a
 
 Entrata in vigore
+
+L'Accordo si applica al Regno in Europa.
+
+29
+
+16
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
