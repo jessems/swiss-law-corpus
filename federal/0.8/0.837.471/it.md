@@ -4,13 +4,14 @@ sr: "0.837.471"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/462_495_481"
 title: "Convenzione n. 8 del 9 luglio 1920 concernente l'indennità di disoccupazione a cagione di naufragio"
 lang: "it"
-version: "2004-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/462_495_481/20041129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-462_495_481-20041129-it-pdf-a.pdf"
+version: "2009-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/462_495_481/20090506/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-462_495_481-20090506-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.837.471
 Traduzione1
+
+0.837.471
 
 Convenzione n. 8
 concernente l’indennità di disoccupazione
@@ -22,7 +23,7 @@ Ratificata dalla Svizzera con strumento depositato il 21 aprile 1960
 Entrata in vigore per la Svizzera il 21 aprile 1960
 Emendata dalla convenzione no 116
 
-(Stato 26 aprile 2005)
+(Stato 6 maggio 2009)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Genova dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -127,8 +128,8 @@ I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
 5
 
-Nuovo tenore giusto l’art. 1 della Conv. no 116 del 26 giugno 1961, approvata dall’Ass. fed.
-il 2 ott. 1962 (RS 0.822.721.6).
+Nuovo tenore giusto l’art. 1 della Conv. no 116 del 26 giu. 1961, approvata dall’Ass. fed. il
+2 ott. 1962 (RS 0.822.721.6).
 
 3
 
@@ -136,7 +137,7 @@ il 2 ott. 1962 (RS 0.822.721.6).
 
 Assicurazione contro la disoccupazione
 
-Campo d’applicazione il 29 novembre 2004
+Campo di applicazione il 6 maggio 20096
 Stati partecipanti
 
 Ratifica
@@ -179,12 +180,6 @@ Grenada
 Iraq
 Irlanda
 Italia
-Lettonia
-Libano
-Lussemburgo
-Macedonia
-Malta
-Maurizio
 
 30 novembre
 28 giugno
@@ -300,12 +295,6 @@ Maurizio
 19 aprile
 5 luglio
 8 settembre
-29 agosto
-6 dicembre
-16 aprile
-17 novembre
-4 gennaio
-2 dicembre
 
 1929
 1930
@@ -317,12 +306,6 @@ Maurizio
 1966
 1930
 1924
-1930
-1993
-1928
-1991 S
-1965 S
-1969 S
 
 21 marzo
 4 marzo
@@ -334,12 +317,6 @@ Maurizio
 19 aprile
 5 luglio
 8 settembre
-29 agosto
-6 dicembre
-16 aprile
-17 novembre
-4 gennaio
-2 dicembre
 
 1929
 1930
@@ -351,16 +328,15 @@ Maurizio
 1966
 1930
 1924
-1930
-1993
-1928
-1991
-1965
-1969
+
+6
 
 4
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.837.471
 
@@ -372,7 +348,14 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Lettonia
+Libano
+Lussemburgo
+Macedonia
+Malta
+Maurizio
 Messico
+Montenegro
 Nicaragua
 Nigeria
 Norvegia
@@ -393,12 +376,12 @@ Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
-Sant’Elena
+Sant'Elena
 Romania
 Saint Lucia
 Salomone, Isole
 Seicelle
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Slovenia
@@ -406,10 +389,15 @@ Spagna
 Sri Lanka
 Svezia
 Svizzera
-Tunisia
-Uruguay
 
+29 agosto
+6 dicembre
+16 aprile
+17 novembre
+4 gennaio
+2 dicembre
 20 maggio
+3 giugno
 12 aprile
 16 giugno
 21 luglio
@@ -443,12 +431,17 @@ Uruguay
 25 aprile
 1° gennaio
 21 aprile
-14 aprile
-6 giugno
 
 Entrata in vigore
 
+1930
+1993
+1928
+1991 S
+1965 S
+1969 S
 1937
+2006 S
 1934
 1961
 1936
@@ -482,10 +475,15 @@ Entrata in vigore
 1951
 1935
 1960
-1970
-1933
 
+29 agosto
+6 dicembre
+16 aprile
+17 novembre
+4 gennaio
+2 dicembre
 20 maggio
+3 giugno
 12 aprile
 16 giugno
 21 luglio
@@ -519,10 +517,15 @@ Entrata in vigore
 25 aprile
 1° gennaio
 21 aprile
-14 aprile
-6 giugno
 
+1930
+1993
+1928
+1991
+1965
+1969
 1937
+2006
 1934
 1961
 1936
@@ -556,23 +559,42 @@ Entrata in vigore
 1951
 1935
 1960
+
+5
+
+0.837.471
+
+Assicurazione contro la disoccupazione
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Tunisia
+Uruguay
+
+14 aprile
+6 giugno
+
+Entrata in vigore
+
 1970
 1933
 
-Riserve e dichiarazioni, vedi qui appresso.
+14 aprile
+6 giugno
+
+1970
+1933
+
 Dal 20 ago. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
 b La Conv. non s’applica alle Isole Tokelau.
-*
 a
 
-5
-
-0.837.471
-
 6
-
-Assicurazione contro la disoccupazione

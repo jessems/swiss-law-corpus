@@ -4,8 +4,8 @@ sr: "0.837.471"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/462_495_481"
 title: "Convention n<sup>o</sup> 8 du 9 juillet 1920 concernant l'indemnité de chômage en cas de perte par naufrage"
 lang: "fr"
-version: "2004-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/462_495_481/20041129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-462_495_481-20041129-fr-pdf-a.pdf"
+version: "2009-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/462_495_481/20090506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-462_495_481-20090506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 21 avril 1960
 Entrée en vigueur pour la Suisse le 21 avril 1960
 Amendée par la Convention no 116
 
-(Etat le 26 avril 2005)
+(Etat le 6 mai 2009)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Gênes par le Conseil d’administration du Bureau international du Travail, le 15 juin 1920,
@@ -134,7 +134,7 @@ l’Ass. féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962
 
 Assurance-chômage
 
-Champ d’application le 29 novembre 2004
+Champ d’application le 6 mai 20095
 Etats parties
 
 Ratification
@@ -180,9 +180,6 @@ Jamaïque
 Japon
 Lettonie
 Liban
-Luxembourg
-Macédoine
-Malte
 
 4 mars
 30 novembre
@@ -307,9 +304,6 @@ Malte
 22 août
 29 août
 6 décembre
-16 avril
-17 novembre
-4 janvier
 
 1929
 1965
@@ -322,9 +316,6 @@ Malte
 1955
 1930
 1993
-1928
-1991 S
-1965 S
 
 21 mars
 18 mars
@@ -337,9 +328,6 @@ Malte
 22 août
 29 août
 6 décembre
-16 avril
-17 novembre
-4 janvier
 
 1929
 1965
@@ -352,13 +340,15 @@ Malte
 1955
 1930
 1993
-1928
-1991
-1965
+
+5
 
 4
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.837.471
 
@@ -370,8 +360,12 @@ Ratification
 Déclaration de
 succession (S)
 
+Luxembourg
+Macédoine
+Malte
 Maurice
 Mexique
+Monténégro
 Nicaragua
 Nigéria
 Norvège
@@ -380,7 +374,6 @@ Panama
 Papouasie-Nouvelle-Guinée
 Pays-Bas
 Antilles néerlandaises
-Aruba
 Pérou
 Pologne
 Portugal
@@ -397,7 +390,7 @@ Montserrat
 Sainte-Hélène
 Sainte-Lucie
 Salomon, Iles
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -405,11 +398,13 @@ Slovénie
 Sri Lanka
 Suède
 Suisse
-Tunisie
-Uruguay
 
+16 avril
+17 novembre
+4 janvier
 2 décembre
 20 mai
+3 juin
 12 avril
 16 juin
 21 juillet
@@ -417,7 +412,6 @@ Uruguay
 19 juin
 1er mai
 15 décembre
-5 août
 5 août
 4 avril
 21 juin
@@ -443,17 +437,15 @@ Uruguay
 25 avril
 1er janvier
 21 avril
-14 avril
-6 juin
-
-a
-
-b
 
 Entrée en vigueur
 
+1928
+1991 S
+1965 S
 1969 S
 1937
+2006 S
 1934
 1961
 1936
@@ -461,7 +453,6 @@ Entrée en vigueur
 1970
 1976 S
 1937
-1957
 1957
 1962
 1924
@@ -487,11 +478,13 @@ Entrée en vigueur
 1951
 1935
 1960
-1970
-1933
 
+16 avril
+17 novembre
+4 janvier
 2 décembre
 20 mai
+3 juin
 12 avril
 16 juin
 21 juillet
@@ -499,7 +492,6 @@ Entrée en vigueur
 19 juin
 1er mai
 15 décembre
-5 août
 5 août
 4 avril
 21 juin
@@ -525,11 +517,13 @@ Entrée en vigueur
 25 avril
 1er janvier
 21 avril
-14 avril
-6 juin
 
+1928
+1991
+1965
 1969
 1937
+2006
 1934
 1961
 1936
@@ -537,7 +531,6 @@ Entrée en vigueur
 1970
 1976
 1937
-1957
 1957
 1962
 1924
@@ -563,6 +556,39 @@ Entrée en vigueur
 1951
 1935
 1960
+
+5
+
+0.837.471
+
+Assurance-chômage
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Tunisie
+Uruguay
+
+14 avril
+6 juin
+
+a
+
+b
+
+6
+
+Entrée en vigueur
+
+1970
+1933
+
+14 avril
+6 juin
+
 1970
 1933
 
@@ -573,10 +599,14 @@ populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 La convention n’est pas applicable aux Iles Tokelau.
 
-5
+Indemnité de chômage en cas de perte par naufrage
 
 0.837.471
 
-6
+7
+
+0.837.471
+
+8
 
 Assurance-chômage

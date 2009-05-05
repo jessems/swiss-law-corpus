@@ -4,8 +4,8 @@ sr: "0.837.471"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/462_495_481"
 title: "Übereinkommen Nr. 8 vom 9. Juli 1920 betreffend die Gewährung einer Entschädigung für Arbeitslosigkeit infolge von Schiffbruch"
 lang: "de"
-version: "2004-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/462_495_481/20041129/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-462_495_481-20041129-de-pdf-a.pdf"
+version: "2009-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/462_495_481/20090506/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-462_495_481-20090506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. März 19603
 Schweizerische Ratifikationsurkunde hinterlegt am 21. April 1960
 In Kraft getreten für die Schweiz am 21. April 1960
 
-(Stand am 26. April 2005)
+(Stand am 6. Mai 2009)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes auf den 15. Juni 1920
@@ -79,8 +79,7 @@ Protektorate, die keine völlige Selbstregierung haben, in Kraft zu setzen, jedo
 unter den folgenden Vorbehalten:
 a.
 
-Die Anwendbarkeit des Übereinkommens darf nicht durch die örtlichen
-Verhältnisse ausgeschlossen sein;
+Die Anwendbarkeit des Übereinkommens darf nicht durch die örtlichen Verhältnisse ausgeschlossen sein;
 
 b.
 
@@ -136,7 +135,7 @@ BVers am 2. Okt. 1962 (SR 0.822.721.6).
 
 Arbeitslosenversicherung
 
-Geltungsbereich am 29. November 2004
+Geltungsbereich am 6. Mai 20096
 Vertragsstaaten
 
 Ratifikation
@@ -181,11 +180,6 @@ Kolumbien
 Kroatien
 Kuba
 Lettland
-Libanon
-Luxemburg
-Malta
-Mauritius
-Mazedonien
 
 30. November 1933
 28. Juni
@@ -286,13 +280,6 @@ Mazedonien
 1928
 29. August
 1930
-6. Dezember 1993
-16. April
-1928
-4. Januar
-1965 N
-2. Dezember 1969 N
-17. November 1991 N
 
 13. März
 1990
@@ -323,15 +310,13 @@ Mazedonien
 1928
 29. August
 1930
-6. Dezember 1993
-16. April
-1928
-4. Januar
-1965
-2. Dezember 1969
-17. November 1991
+
+6
 
 4
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.837.471
 
@@ -344,7 +329,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libanon
+Luxemburg
+Malta
+Mauritius
+Mazedonien
 Mexiko
+Montenegro
 Neuseelandb
 Nicaragua
 Niederlande
@@ -361,7 +352,7 @@ St. Lucia
 Salomon-Inseln
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Singapur
@@ -370,19 +361,18 @@ Spanien
 Sri Lanka
 Tunesien
 Uruguay
-Vereinigtes Königreich
-Anguilla
-Britische Jungferninseln
-Falklandinseln
-Gibraltar
-Guernsey
-Insel Man
-Jersey
-Montserrat
-St. Helena
 
+6. Dezember 1993
+16. April
+1928
+4. Januar
+1965 N
+2. Dezember 1969 N
+17. November 1991 N
 20. Mai
 1937
+3. Juni
+2006 N
 11. Januar
 1980
 12. April
@@ -430,29 +420,18 @@ St. Helena
 1970
 6. Juni
 1933
-12. März
-1926
-29. Mai
-1963
-5. Oktober
-1962
-4. Juni
-1962
-4. Juni
-1962
-12. März
-1926
-12. März
-1926
-12. März
-1926
-4. Juni
-1962
-5. Oktober
-1962
 
+6. Dezember 1993
+16. April
+1928
+4. Januar
+1965
+2. Dezember 1969
+17. November 1991
 20. Mai
 1937
+3. Juni
+2006
 11. Januar
 1980
 12. April
@@ -500,30 +479,80 @@ St. Helena
 1970
 6. Juni
 1933
+
+5
+
+0.837.471
+
+Arbeitslosenversicherung
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Anguilla
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Montserrat
+St. Helena
+
 12. März
-1926
 29. Mai
-1963
 5. Oktober
-1962
 4. Juni
-1962
 4. Juni
-1962
 12. März
-1926
 12. März
-1926
 12. März
-1926
 4. Juni
-1962
 5. Oktober
-1962
+
+12. März
+29. Mai
+5. Oktober
+4. Juni
+4. Juni
+12. März
+12. März
+12. März
+4. Juni
+5. Oktober
 
 a
 
 b
+
+6
+
+1926
+1963
+1962
+1962
+1962
+1926
+1926
+1926
+1962
+1962
+
+1926
+1963
+1962
+1962
+1962
+1926
+1926
+1926
+1962
+1962
 
 Vom 20. Aug. 1963 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
@@ -531,11 +560,3 @@ Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Das Übereink. gilt nicht für die Tokelau-Inseln.
-
-5
-
-0.837.471
-
-6
-
-Arbeitslosenversicherung
