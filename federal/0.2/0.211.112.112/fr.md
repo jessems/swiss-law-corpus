@@ -4,8 +4,8 @@ sr: "0.211.112.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/669_669_669"
 title: "Convention du 8 septembre 1976 relative à la délivrance d'extraits plurilingues d'actes de l'état civil"
 lang: "fr"
-version: "2004-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20040913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20040913-fr-pdf-a.pdf"
+version: "2009-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20090506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20090506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Conclue à Vienne le 8 septembre 1976
 Instrument de ratification déposé par la Suisse le 19 mars 1990
 Entrée en vigueur pour la Suisse le 18 avril 1990
 
-(Etat le 15 février 2005)
+(Etat le 6
+
+mai 2009)
 
 Les Etats signataires de la présente Convention,
 désireux d’améliorer les règles relatives à la délivrance d’extraits plurilingues de
@@ -65,8 +67,9 @@ M = masculin, F = féminin.
 Pour indiquer le mariage, la séparation de corps, le divorce, l’annulation du mariage,
 le décès du titulaire de l’acte de naissance ainsi que le décès du mari ou de la femme,
 sont exclusivement utilisés les symboles suivants: Mar = mariage; Sc = séparation
-de corps; Div = divorce; A = annulation; D = décès; Dm = décès du mari;
-Df = décès de la femme. Ces symboles sont suivis de la date et du lieu de l’événement. Le symbole «Mar» est en outre suivi des nom et prénoms du conjoint.
+de corps; Div = divorce; A = annulation; D = décès; Dm = décès du mari; Df = décès
+de la femme. Ces symboles sont suivis de la date et du lieu de l’événement. Le
+symbole «Mar» est en outre suivi des nom et prénoms du conjoint.
 Art. 6
 Au recto de chaque extrait, les formules invariables, à l’exclusion des symboles
 prévus à l’art. 5 en ce qui concerne les dates, sont imprimées en deux langues au
@@ -75,8 +78,8 @@ et la langue française.
 La signification des symboles doit y être indiquée au moins dans la langue ou l’une
 des langues officielles de chacun des Etats qui, au moment de la signature de la
 présente Convention, sont membres de la Commission Internationale de l’Etat Civil
-ou sont liés par la Convention de Paris du 27 septembre 19561 relative à la délivrance de certains extraits d’actes de l’état civil destinés à l’étranger, ainsi que dans
-la langue anglaise.
+ou sont liés par la Convention de Paris du 27 septembre 19561 relative à la délivrance de certains extraits d’actes de l’état civil destinés à l’étranger, ainsi que dans la
+langue anglaise.
 Au verso de chaque extrait doivent figurer:
 –
 
@@ -195,7 +198,8 @@ Délivrance d’extraits plurilingues d’actes de l’état civil
 
 0.211.112.112
 
-Le Conseil fédéral suisse avisera de la nouvelle notification chacun des Etats contractants et le Secrétaire Général de la Commission Internationale de l’Etat Civil.
+Le Conseil fédéral suisse avisera de la nouvelle notification chacun des Etats
+contractants et le Secrétaire Général de la Commission Internationale de l’Etat Civil.
 La Convention cessera d’être applicable au territoire visé le soixantième jour suivant
 la date à laquelle le Conseil fédéral suisse aura reçu ladite notification.
 Art. 17
@@ -217,7 +221,7 @@ vigueur à son égard.
 La dénonciation produira effet à compter d’un délai de six mois après la date à
 laquelle le Conseil fédéral suisse aura reçu la notification prévue à l’alinéa premier
 du présent article.
-En foi de quoi les représentants soussignés, dûment autorisés à cet effet, ont signé la
+En foi de quoi, les représentants soussignés, dûment autorisés à cet effet, ont signé la
 présente Convention.
 Fait à Vienne, le 8 septembre 1976, en un seul exemplaire qui sera déposé dans les
 archives du Conseil fédéral suisse et dont une copie certifiée conforme sera remise
@@ -895,7 +899,7 @@ dall’Assemblea generale della Commissione Internazionale dello Stato Civile.
 
 Droit civil
 
-Champ d’application de la convention le 13 septembre 2004
+Champ d’application le 6 mai 20094
 Etats parties
 
 Ratification
@@ -913,10 +917,11 @@ France
 Italie
 Luxembourg
 Macédoine
-Pays-Bas*
+Monténégro
+Pays-Basa
 Pologne
 Portugal
-Serbie-et-Monténégro
+Serbie
 Slovénie
 Suisse*
 Turquie
@@ -931,6 +936,7 @@ Turquie
 14 août
 28 avril
 15 avril
+26 mars
 27 mars
 2 octobre
 30 juin
@@ -940,6 +946,7 @@ Turquie
 31 mai
 
 *
+a
 
 Entrée en vigueur
 
@@ -953,6 +960,7 @@ Entrée en vigueur
 1979
 1978
 1994 S
+2007 S
 1987
 2003 A
 1983
@@ -971,6 +979,7 @@ Entrée en vigueur
 30 juillet
 30 juillet
 8 septembre
+3 juin
 26 avril
 1er novembre
 30 juillet
@@ -989,6 +998,7 @@ Entrée en vigueur
 1983
 1983
 1991
+2006
 1987
 2003
 1983
@@ -998,12 +1008,16 @@ Entrée en vigueur
 1985
 
 Réserves et déclarations, voir ci-après.
+La convention s'applique au Royaume en Europe.
 
 Réserve et déclaration
-Pays-Bas
-La convention est applicable au Royaume en Europe.
 Suisse
 La Confédération suisse déclare, aux termes de l’art. 11, qu’elle se réserve la faculté
 de ne pas appliquer la présente convention aux extraits d’actes de naissance concernant les enfants adoptés dont la filiation d’origine subsiste.
 
+4
+
 12
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).

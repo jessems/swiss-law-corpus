@@ -4,8 +4,8 @@ sr: "0.211.112.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/669_669_669"
 title: "Übereinkommen vom 8. September 1976 über die Ausstellung mehrsprachiger Auszüge aus Zivilstandsregistern"
 lang: "de"
-version: "2004-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20040913/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20040913-de-pdf-a.pdf"
+version: "2009-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20090506/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20090506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Wien am 8. September 1976
 Schweizerische Ratifikationsurkunde hinterlegt am 19. März 1990
 In Kraft getreten für die Schweiz am 18. April 1990
 
-(Stand am 15. Februar 2005)
+(Stand am 6. Mai 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, die Regeln über die Ausstellung mehrsprachiger Auszüge aus
@@ -73,7 +73,7 @@ des Ehemanns; Df = Tod der Ehefrau. Diesen Zeichen sind das Datum und der
 Name des Ortes des Ereignisses hinzuzusetzen. Dem Zeichen «Mar» sind ausserdem
 der Familienname und die Vornamen des Ehegatten beizufügen.
 Art. 6
-Auf der Vorderseite Jedes Formulars ist der unveränderliche Wortlaut der Auszüge,
+Auf der Vorderseite jedes Formulars ist der unveränderliche Wortlaut der Auszüge,
 mit Ausnahme der in Artikel 5 für das Datum vorgesehenen Zeichen, in mindestens
 zwei Sprachen zu drucken, von denen eine die Amtssprache oder eine der Amtssprachen des Staates, in dem der Auszug ausgestellt wird, und die andere die französische Sprache ist.
 Die Bedeutung der Zeichen ist dort mindestens in der Amtssprache oder in einer der
@@ -130,8 +130,8 @@ Abschriften oder Auszügen aus Zivilstandsregistern dürfen für Auszüge, die n
 diesem Übereinkommen ausgestellt werden, keine höheren Gebühren erhoben
 werden als für die nach dem innerstaatlichen Recht des betreffenden Staates ausgestellten Auszüge.
 Art. 10
-Dieses Übereinkommen schliesst die Erlangung wortgetreuer Abschriften aus Zivilstandsregistern. nach den innerstaatlichen Rechtsvorschriften des Staates nicht aus,
-in dem der Eintrag vorgenommen oder überschrieben worden ist.
+Dieses Übereinkommen schliesst die Erlangung wortgetreuer Abschriften aus Zivilstandsregistern nach den innerstaatlichen Rechtsvorschriften des Staates nicht aus, in
+dem der Eintrag vorgenommen oder überschrieben worden ist.
 
 3
 
@@ -900,12 +900,15 @@ dall’Assemblea generale della Commissione Internazionale dello Stato Civile.
 
 Mehrsprachige Auszüge aus Zivilstandsregistern
 
-Geltungsbereich des Übereinkommens am 13. September 2004
+Geltungsbereich des Übereinkommens am 6. Mai 20095
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Belgien
 Bosnien und Herzegowina
@@ -915,101 +918,101 @@ Italien
 Kroatien
 Luxemburg
 Mazedonien
-Niederlande*
+Montenegro
+Niederlandea
 Österreich
 Polen
 Portugal
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowenien
 Spanien
 Türkei
 
 2. Juni
-11. Oktober
-18. Juni
-17. Dezember
-14. August
-22. September
-28. April
-15. April
-27. März
-12. März
-2. Oktober
-30. Juni
-19. März
-16. Oktober
-1. Dezember
-25. März
-31. Mai
-
-*
-
-In-Kraft-Treten
-
 1997
+11. Oktober
 1995 N
+18. Juni
 1997 B
-1986
+17. Dezember 1986
+14. August
 1979
-1993 B
+22. September 1993 B
+28. April
 1978
+15. April
 1994 N
+26. März
+2007 N
+27. März
 1987
+12. März
 1981
+2. Oktober
 2003 B
+30. Juni
 1983
+19. März
 1990
+16. Oktober
 2001 N
-1992 B
+1. Dezember 1992 B
+25. März
 1980
+31. Mai
 1985
 
 2. Juli
+1997
 6. März
+1992
 18. Juli
+1997
 16. Januar
+1987
 30. Juli
+1983
 22. Oktober
-30. Juli
-8. September
-26. April
-30. Juli
-1. November
-30. Juli
-18. April
-27. April
-31. Dezember
-30. Juli
-30. Juni
-
-1997
-1992
-1997
-1987
-1983
 1993
+30. Juli
 1983
-1991
+8. September 1991
+3. Juni
+2006
+26. April
 1987
+30. Juli
 1983
-2003
+1. November 2003
+30. Juli
 1983
+18. April
 1990
+27. April
 1992
-1992
+31. Dezember 1992
+30. Juli
 1983
+30. Juni
 1985
 
+*
+a
+
 Vorbehalte und Erklärungen siehe hiernach.
+Das Übereinkommen gilt für das Königreich in Europa.
 
 Vorbehalt und Erklärung
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa.
 Schweiz
 Gemäss Artikel 11 erklärt die Schweizerische Eidgenossenschaft, dass sie sich das
 Recht vorbehält, dieses Übereinkommen auf Auszüge aus Geburtseinträgen für
 adoptierte Kinder, deren leibliche Abstammung rechtlich fortbesteht, nicht anzuwenden.
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 13
 
