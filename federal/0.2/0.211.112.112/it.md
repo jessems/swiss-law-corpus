@@ -4,8 +4,8 @@ sr: "0.211.112.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/669_669_669"
 title: "Convenzione dell'8 settembre 1976 relativa al rilascio di estratti plurilingue di atti di stato civile"
 lang: "it"
-version: "2004-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20040913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20040913-it-pdf-a.pdf"
+version: "2009-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/669_669_669/20090506/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-669_669_669-20090506-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclusa a Vienna l’8 settembre 1976
 Istrumenti di ratificazione depositati dalla Svizzera il 19 marzo 1990
 Entrata in vigore per la Svizzera il 18 aprile 1990
 
-(Stato 15 febbraio 2005)
+(Stato 6 maggio 2009)
 
 Gli Stati firmatari della presente Convenzione,
 desiderosi dì migliorare le norme relative al rilascio di estratti plurilingue di alcuni
@@ -176,9 +176,7 @@ La presente Convenzione si applica di pieno diritto su tutto il territorio metro
 Ogni Stato potrà, al momento della firma, della notifica, dell’adesione o in seguito,
 dichiarare mediante una notifica indirizzata al Consiglio federale svizzero che le
 disposizioni della presente Convenzione saranno applicabili a uno o a più dei suoi
-territori extra-metropolitani, degli Stati o dei territori di cui esso assume la
-responsabilità internazionale. Il Consiglio federale svizzero informerà di
-quest’ultima notifica tutti gli Stati contraenti ed il Segretario Generale della
+territori extra-metropolitani, degli Stati o dei territori di cui esso assume la responsabilità internazionale. Il Consiglio federale svizzero informerà di quest’ultima notifica
 3
 4
 
@@ -498,12 +496,31 @@ Data e luogo del matrimonio
 4
 
 5
-7
+
+Jo
+
+Mo
+
+Ehemann
+Mari
+Marito
+
+An
+
+6
+
+Ehefrau
+Femme
+Moglie
+
+Mo
+
+An
 
 Name vor der Eheschliessung
 Nom avant le mariage
-Cognome prima del matrimonio
 
+7 Cognome prima del matrimonio
 8
 
 Vornamen
@@ -524,12 +541,6 @@ Cognome dopo il matrimonio
 
 Jo
 
-Jo
-
-Ehemann
-Mari
-Marito
-
 Mo
 
 An
@@ -549,21 +560,7 @@ Jo
 
 Mo
 
-Mo
-
 Jo
-
-An
-
-6
-
-Ehefrau
-Femme
-Moglie
-
-Mo
-
-An
 
 An
 
@@ -907,7 +904,7 @@ dall’Assemblea generale della Commissione Internazionale dello Stato Civile.
 
 Estratti plurilingue di atti di stato civile
 
-Campo d’applicazione della convenzione il 13 settembre 2004
+Campo d'applicazione il 6 maggio 20095
 Stati partecipanti
 
 Ratifica
@@ -924,10 +921,11 @@ Germania
 Italia
 Lussemburgo
 Macedonia
-Paesi Bassi*
+Montenegro
+Paesi Bassia
 Polonia
 Portogallo
-Serbia e Montenegro
+Serbia
 Slovenia
 Spagna
 Svizzera*
@@ -942,6 +940,7 @@ Turchia
 14 agosto
 28 aprile
 15 aprile
+26 marzo
 27 marzo
 2 ottobre
 30 giugno
@@ -952,6 +951,7 @@ Turchia
 31 maggio
 
 *
+a
 
 Entrata in vigore
 
@@ -964,6 +964,7 @@ Entrata in vigore
 1979
 1978
 1994 S
+2007 S
 1987
 2003 A
 1983
@@ -974,50 +975,52 @@ Entrata in vigore
 1985
 
 30 luglio
+1983
 2 luglio
+1997
 6 marzo
+1992
 22 ottobre
-16 gennaio
-18 luglio
-30 luglio
-30 luglio
-8 settembre
-26 aprile
-1° novembre
-30 luglio
-27 aprile
-31 dicembre
-30 luglio
-18 aprile
-30 giugno
-
-1983
-1997
-1992
 1993
+16 gennaio
 1987
+18 luglio
 1997
+30 luglio
 1983
+30 luglio
 1983
-1991
+8 settembre 1991
+3 giugno
+2006
+26 aprile
 1987
-2003
+1° novembre 2003
+30 luglio
 1983
+27 aprile
 1992
-1992
+31 dicembre 1992
+30 luglio
 1983
+18 aprile
 1990
+30 giugno
 1985
 
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
+La Conv. si applica al Regno in Europa.
 
 Riserve e dichiarazioni
-Paesi Bassi
-La Convenzione si applica al Regno in Europa.
 Svizzera
 Al momento della firma della Convenzione, la Confederazione Svizzera ha dichiarato, ai sensi dell’articolo 11, che si riserva la facoltà di non applicare la presente
 Convenzione agli estratti di atti di nascita relativi ai minori adottati di cui sussista la
 filiazione d’origine.
+
+5
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 13
 
