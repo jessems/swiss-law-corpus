@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/172497/fr"
+version: "2009-05-07"
+source: "https://www.lexfind.ch/tolv/172498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -281,9 +281,9 @@ traitement est opérée
 
 c)
 
-naissance d’un enfant
+pour le père : naissance ou adoption d’un enfant
 
-5 jours
+2 semaines (15)
 
 d) dècès du conjoint, du partenaire enregistré, du père, de la mère, d’un enfant
 
@@ -355,6 +355,8 @@ Congé parental
 la hiérarchie, une activité à temps partiel peut être conservée.
 7 A l’expiration du congé, la réintégration dans la fonction occupée précédemment est garantie; l’augmentation ordinaire du traitement par le jeu des annuités est garantie de la même
 manière que pour les personnes en activité. (14)
+Art. 31A(15) Congé paternité supplémentaire
+Les membres du corps enseignant ont droit à un congé paternité de 2 semaines, supplémentaire et consécutif à celui prévu à l’article 30, alinéa 1, lettre c, mais sans traitement.
 Art. 32 Congés syndicaux
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du corps enseignant mandatés par les associations
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par les associations professionnelles.
@@ -401,10 +403,10 @@ Limites
 
 3 Les fractions d’années ou d’augmentations annuelles n’entrent pas en ligne de compte. (14)
 Art. 37(14) Traitement initial – enseignement professionnel ou artistique spécialisé
+
 Exigence d’une expérience professionnelle ou artistique dans le domaine d’enseignement concerné
 
 Le tableau ci-après fixe le traitement initial, selon l'expérience professionnelle ou artistique acquise, sous réserve de l'article 36, alinéa 3, du présent règlement.
-
 Années d'expérience professionnelle ou artistique après l'obtention du diplôme HES ou équivalent Position dans la classe de traitement
 3
 
@@ -557,10 +559,10 @@ Art. 46 Absence pour cause de maladie ou d’accident
 1 Pendant la première année de service, le traitement est :
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
+
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
 b) supprimé après 3 mois d’absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d’abus ou lorsque la maladie est due à une faute grave du membre du corps
-
 enseignant.
 3 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, le traitement est remplacé par une indemnité pour incapacité de travail attestée par certificat médical.
 4 Moyennant une prime payée par le membre du corps enseignant, dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils.
@@ -646,9 +648,9 @@ Art. 52A(9) Reclassement
 publique, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour
 l’occuper.
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
+
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
-
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction.
 6 En cas de refus, d’échec ou d'absence de reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
 7 La direction des ressources humaines du département agissant d’entente avec l’office du personnel est l’organe responsable.
@@ -676,8 +678,8 @@ Art. 58 Egalité entre femmes et hommes
 1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation,
 conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
 2 Les dispositions de la loi d’application de la loi cantonale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir à la commission de recours dans les 30 jours qui suivent l’échec de la tentative de conciliation, selon l’article 67, alinéas 1 à 4,
-du présent règlement.
+3 En cas de non-conciliation, le demandeur peut recourir auprès du Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation, selon l'article 67, alinéas 1
+à 3, du présent règlement.(16)
 Art. 59 Maintien du salaire en cas de maladie professionnelle
 Les maladies professionnelles à caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire, dans les limites des articles 46
 et 51 du présent règlement.
@@ -709,8 +711,9 @@ Art. 63A(9) Entretien de service
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
 personnel enseignant. Dans ce dernier cas, et, lorsqu'une décision de suspension provisoire ou de révocation au sens des articles 130B, alinéa 1, et 130, alinéa 1, lettre c, de la loi sur
-l'instruction publique sont envisagées, une représentante ou un représentant de la hiérarchie supérieure conduit l'entretien. Il en va de même lorsqu'en cas d'infraction aux devoirs une
-mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique sont envisagées à titre exceptionnel.
+l'instruction publique, du 6 novembre 1940, sont envisagées, une représentante ou un représentant de la hiérarchie supérieure conduit l'entretien. Il en va de même lorsqu'en cas
+d'infraction aux devoirs une mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique, du 6 novembre 1940, sont envisagées
+à titre exceptionnel.
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
 personnel enseignant dans le délai imparti.
@@ -725,20 +728,18 @@ Nul ne peut être licencié pour fait syndical.
 Art. 66 Certificat
 1 A la fin des rapports de service, le membre reçoit un certificat de sa hiérarchie portant sur la nature et la durée du travail ainsi que sur la qualité de son travail et son comportement. A
 la demande expresse du membre du corps enseignant, le certificat ne porte que sur la nature et la durée du travail.
-2 Il peut recourir contre les décisions relatives à un certificat de travail le concernant conformément à l’article 67, alinéas 1 à 4, du présent règlement.
-Art. 67 Recours
 
-1 Dans les cas prévus aux articles 48, lettres c et d, 49, alinéa 1, 50 à 53, 58, alinéa 3, 66 et 82, le membre du corps enseignant a le droit de recourir dans les 30 jours contre la
-décision prise à son égard auprès d’une commission de 5 membres composée comme suit :
-a) 3 juges du Tribunal administratif désignés par sa présidente ou son président;
-b) 1 membre désigné par le Conseil d’Etat et choisi en dehors de ce corps;
-c) 1 membre choisi par la recourante ou le recourant parmi les membres du corps enseignant HES en exercice.
-2 L’un des juges du Tribunal administratif préside la commission de recours.
-3 Le recours est déposé au greffe du Tribunal administratif.
-4 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-5 Le membre du corps enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat en charge du département. La
-décision sur recours ouvre la voie de recours selon l'alinéa 1 du présent article.(12)
-6 Les décisions du département autres que celles citées aux alinéas 1 et 5 du présent article peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours. (10)
+2 Il peut recourir contre les décisions relatives à un certificat de travail le concernant conformément à l’article 67, alinéas 1 à 4, du présent règlement.
+Art. 67(16) Recours
+1 Dans les cas prévus aux articles 48, alinéa 1, lettres b et c, 49, alinéa 1, 50 à 53, 58, alinéa 3, 66 et 82, le membre du corps enseignant a le droit de recourir dans les 30 jours contre
+la décision prise à son égard auprès du Tribunal administratif.
+2 Le recours est déposé au greffe du Tribunal administratif.
+3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+4 Le membre du corps enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat en charge du département. La
+décision sur recours ouvre la voie de recours au Tribunal administratif dans les 30 jours dès sa communication.
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 du présent article peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur
+communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
 Art. 67A(9) Proposition de réintégration faite par l'autorité de recours
 1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente
 la réintégration.
@@ -810,8 +811,8 @@ Art. 77(1) Conditions de nomination
 Pour être nommé professeure ou professeur HES, chargée ou chargé de cours HES ou chargée ou chargé d'enseignement HES, l’intéressée ou l'intéressé doit remplir les conditions
 suivantes :
 a) être au bénéfice de la formation didactique certifiée ou attestée, conformément aux dispositions fédérales et intercantonales;
-b) être au bénéfice d’un résultat satisfaisant de l’analyse des prestations pour la période probatoire;
 
+b) être au bénéfice d’un résultat satisfaisant de l’analyse des prestations pour la période probatoire;
 c) continuer à remplir les conditions d’engagement, relatives en particulier au domicile et à la résidence, à l’état de santé et à la bonne réputation;
 d) continuer à assurer une fonction permanente au sein d’une école genevoise HES;
 e) pour la ou le professeur HES, avoir son activité principale dans une école genevoise HES.
@@ -897,8 +898,8 @@ la tâche dévolue.
 Art. 86 Inscription publique avant engagement
 1 Lorsqu'une fonction permanente de professeur HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui doit permettre aux candidates
 et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la fonction. (13)
-2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
 
+2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
 qualification égale, le sexe sous-représenté a la préférence.
 
 Chapitre III Chargée ou chargé de cours HES
@@ -976,8 +977,8 @@ b) l'engagement en qualité :
 – d'assistante ou d'assistant de recherche HES,
 – d'accompagnatrice ou d'accompagnateur HEM,
 – ou d'adjointe ou d'adjoint scientifique HES;(13)
-c) la durée de l’engagement;
 
+c) la durée de l’engagement;
 d) l’indication du traitement;
 e) les conditions éventuelles de renouvellement et de non-renouvellement de l’engagement;
 f) la charge globale annuelle et le type d’activités décrit dans la feuille de charges jointe en annexe au contrat;
@@ -1136,13 +1137,13 @@ Modifications du 27 août 2008
 8 Le membre du personnel enseignant de la fondation du Conservatoire de musique de Genève ou de la fondation de l'Institut Jaques-Dalcroze qui n'est pas promu lors de son
 engagement à l'Etat de Genève à l'une des fonctions du corps professoral HES régies par le présent règlement, est soumis aux dispositions suivantes :
 a) la dénomination de fonction et la classe de traitement demeurent celles acquises antérieurement selon les dispositions du statut des professeurs de la fondation du
-Conservatoire de musique de Genève, du 1er septembre 1973, ou du statut des professeurs de la fondation de l'Institut Jaques-Dalcroze, du 1 er septembre 1980 (ci-après : les
+Conservatoire de musique de Genève, du 1er septembre 1973, ou du statut des professeurs de la fondation de l'Institut Jaques-Dalcroze, du 1 er septembre 1980 (ci-après :
 fondations); les situations exceptionnelles justifiant un traitement particulier plus favorable sont réservées;
 b) la fonction est décrite et précisée dans un cahier des charges actualisé en regard des missions HES;
 c) la formation pédagogique ou didactique manquante est initiée ou poursuivie dans les meilleurs délais;
 d) la durée du travail demeure celle spécifiée par les statuts antérieurs du personnel des fondations;
-e) la durée des vacances demeure celle spécifiée par les statuts antérieurs du personnel des fondations;
 
+e) la durée des vacances demeure celle spécifiée par les statuts antérieurs du personnel des fondations;
 f) les activités accessoires et extérieures rémunérées sont soumises aux articles 14 à 16 du présent règlement ainsi qu'à leurs dispositions d'applications qui s'appliquent par
 analogie;
 g) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002, s'applique
@@ -1195,6 +1196,8 @@ n.t. : 33/2, 33/5, 47/3, 51/1, 51/3, 52/1, 61/4, 67/5, 69/1, 79, 82/2
 (d.: chap. IV du titre III >> chap. V du titre III) chap. IV du titre III, 99A, 99B, 106/7, 106/8, 106/9;
 n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1, 89/1, 89C/1, 95/2b, 99/1
 14. n.t. : 31/7, 33/4, 36/3, 37, 39/3, 43/1
+15. n. : 31A; n.t. : 30/1c
+16. n.t. : 58/3, 67
 
 22.10.2003 30.10.2003
 
@@ -1213,3 +1216,5 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 27.08.2008 01.01.2009
 
 18.12.2008 01.01.2009
+01.04.2009 09.04.2009
+29.04.2009 07.05.2009
