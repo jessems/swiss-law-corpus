@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090501-it-pdf-a.pdf"
+version: "2009-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090507/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090507-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° maggio 2009)
+del 7 dicembre 1998 (Stato 7 maggio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -4622,6 +4622,10 @@ Vicia faba var. Minor) lavorate
 Altri legumi da granella in grani intieri
 Altri legumi da granella lavorati
 
+42.00
+43.00
+43.00
+
 1010
 2010
 9010
@@ -4650,9 +4654,6 @@ Nocciole senza guscio
 Designazione della merce
 
 42.00
-42.00
-43.00
-43.00
 
 Nuovo testo giusta il n. I dell’O del DFE del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2335).
@@ -5831,30 +5832,29 @@ Animali della specie equina
 72
 
 Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 mar. 1999 concernente
-l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628),
-il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), i n. I dell’O dell’UFAG del
-17 ott. 2000 (RU 2000 2580), del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2 dell’O del
-10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del 18 mag. 2001 (RU 2001 1474), il
-n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
-(RU 2001 2583), il n. I dell’O dell’8 mar. 2002 (RU 2002 1482), i n. II dell’O del
-26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397), il n. 5 dell’all. all’O del 22 dic. 2004 concernente la
-modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in
-correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti
-agricoli trasformati (RU 2005 503), i n. I dell’O del UFAG del 27 set. 2005 (RU 2005
-4697), il n. II cpv. 1 dell’O del 23 nov. 2005 (RU 2005 5539), il n. 5 dell’all. all’O del 1°
-mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di
-altri atti legislativi nell’ambito della soppressione della denaturazione di cereali panificabili (RU 2006 867), il n. II cpv. 1 dell’O del 9 giu. 2006 (RU 2006 2507), il n. II 11
-dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995), il n. I dell’O del UFAG del 25 lug.
-2006 (RU 2006 3311), il n. I cpv. 1 dell’O dell’8 nov. 2006 (RU 2006 4845), dal n. II cpv.
-1 dell’O del 16 mag. 2007 (RU 2007 2327), dai n. I delle O dell’UFAG del 14 giu. 2007
-(RU 2007 2949), del 23 ago. 2007 (RU 2007 4131), dal n. I dell’O del DFE del 17 ott.
-2007 (RU 2007 4971), dal n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007 3417),
-dal n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225), dal n. I dell’O del 14 mar. 2008
-(RU 2008 1797), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), dal n. I
-dell'O del DFE del 14 nov. 2008 (RU 2008 5267), dal n. I dell’O del 12 nov. 2008
-(RU 2008 5269) e dal n. I dell’O del DFE del 22 gen. 2009, in vigore dal 3 feb. 2009
-(RU 2009 483).
+l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628), i
+n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), del 17 ott. 2000 (RU 2000 2580),
+del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2 dell’O del 10 gen. 2001 (RU 2001 299), il
+n. I dell’O del DFE del 18 mag. 2001 (RU 2001 1474), il n. 14 dell’all. all’O del 3 lug.
+2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001(RU 2001 2583), il n. I dell’O
+dell’8 mar. 2002 (RU 2002 1482), i n. II dell’O del 26 giu. 2002 (RU 2002 1789), del 16
+ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del 26 nov. 2003 (RU 2003 5397), il n. 5
+dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla
+L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la
+Svizzera e la CE concernenti i prodotti agricoli trasformati (RU 2005 503), il n. I dell’O
+dell'UFAG del 27 set. 2005 (RU 2005 4697), il n. II cpv. 1 dell’O del 23 nov. 2005
+(RU 2005 5539), il n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli
+allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito della
+soppressione della denaturazione di cereali panificabili (RU 2006 867), il n. II cpv. 1
+dell’O del 9 giu. 2006 (RU 2006 2507), il n. II 11 dell’all. 4 all’O del 28 giu. 2006
+(RU 2006 2995), il n. I dell’O del UFAG del 25 lug. 2006 (RU 2006 3311), il n. I cpv. 1
+dell’O dell’8 nov. 2006 (RU 2006 4845), il n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007
+2327), i n. I delle O dell’UFAG del 14 giu. 2007 (RU 2007 2949), del 23 ago. 2007
+(RU 2007 4131), il n. I dell’O del DFE del 17 ott. 2007 (RU 2007 4971), il n. III 2 dell’O
+dell’UFAG del 27 giu. 2007 (RU 2007 3417), il n. III cpv. 1 dell’O del 14 nov. 2007
+(RU 2007 6225), il n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), il n. I dell’O del
+12 nov. 2008 (RU 2008 5269) e il n. I dell'O del DFE del 1° mag. 2009, in vigore dal 7
+mag. 2009 (RU 2009 1767).
 
 47
 
@@ -6769,26 +6769,30 @@ Patate, comprese patate da semina
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 Aumento temporaneo del contingente
 doganale per il 200976
+Aumento temporaneo del contingente
+doganale per il 200977
 Prodotti a base di patate
 
-0701.
-0710.
-0712.
-1105.
-2001.
-2004.
+18 250
 
-2005.
+0701.
 
 1010
 9010
 9010
 
-18 250
+0701.
+
+9010
+
+4 200
+
+0710.
 
 1010
 9021
@@ -6810,6 +6814,13 @@ Prodotti a base di patate
 9951
 
 4 000
+
+0712.
+1105.
+2001.
+2004.
+
+2005.
 
 9 000
 
@@ -6836,13 +6847,13 @@ Ortaggi o legumi
 
 0702.
 
-0703.
-
 76
+77
+
+valido dal 3 febbraio 2009
+valido dal 7 maggio 2009
 
 56
-
-valido dal 3 feb. 2009
 
 Contingente
 doganale
@@ -6856,10 +6867,6 @@ doganale
 0030
 0031
 0090
-0091
-1011
-1013
-1020
 
 166.076
 [2]
@@ -6882,6 +6889,8 @@ di tariffa
 
 [1]
 
+0703.
+
 0704.
 
 0705.
@@ -6891,6 +6900,10 @@ doganale
 (tonnellate)
 [1]
 
+0091
+1011
+1013
+1020
 1021
 1030
 1031
@@ -6942,10 +6955,6 @@ doganale
 1910
 1911
 1920
-1921
-1930
-1931
-1940
 
 57
 
@@ -6980,6 +6989,10 @@ doganale
 (tonnellate)
 [1]
 
+1921
+1930
+1931
+1940
 1941
 1950
 1951
@@ -7031,10 +7044,6 @@ doganale
 0050
 1010
 1011
-1020
-1021
-2010
-2021
 
 916.01
 
@@ -7061,6 +7070,10 @@ doganale
 (tonnellate)
 [1]
 
+1020
+1021
+2010
+2021
 2028
 2031
 2038
@@ -7520,7 +7533,7 @@ Caseina
 
 Agricoltura
 
-Allegato 4a77
+Allegato 4a78
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7579,7 +7592,7 @@ Voce di tariffa
 
 9110
 
-77
+78
 
 64
 
@@ -9449,7 +9462,7 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 
 Agricoltura
 
-Allegato 4b78
+Allegato 4b79
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9468,7 +9481,7 @@ del contingente
 1° luglio – 31 dicembre
 1° ottobre – 31 dicembre
 
-78
+79
 
 84
 
@@ -9478,7 +9491,7 @@ n. I dell’O dell’UFAG del 19 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009
 Importazione di prodotti agricoli
 
 916.01
-Allegato 579
+Allegato 580
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9512,7 +9525,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-79
+80
 
 Quantitativo
 massimo
@@ -9547,7 +9560,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 680
+Allegato 681
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9583,7 +9596,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-80
+81
 
 86
 
@@ -9609,7 +9622,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
 Importazione di prodotti agricoli
 
-Allegato 781
+Allegato 782
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9627,7 +9640,7 @@ f.
 g.
 h.
 
-81
+82
 
 Tassa per lotto di
 merci soggetto a
@@ -9664,7 +9677,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 882
+Allegato 883
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9689,7 +9702,7 @@ Voce di tariffa
 1517. 9062
 1517. 9067
 
-82
+83
 
 88
 
