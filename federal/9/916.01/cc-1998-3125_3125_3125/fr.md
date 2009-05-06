@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090501-fr-pdf-a.pdf"
+version: "2009-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090507-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er mai 2009)
+du 7 décembre 1998 (Etat le 7 mai 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -5572,10 +5572,10 @@ Animaux de l’espèce chevaline
 
 48
 
-Mise à jour selon l’art. 8 de l’O de l’OFAG du 30 mars 1999 concernant l’importation de
-beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I des O
-de l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580), du
-6 nov. 2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299),
+Mise à jour selon l’art. 8 de l’O de l’OFAG du 30 mars 1999 concernant l’importation
+de beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I des O
+de l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580),
+du 6 nov. 2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299),
 le ch. I de l’O du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe à l’O du
 3 juillet 2001 (RO 2001 2091), le ch. II al. 1 de l’O du 21 sept. 2001 (RO 2001 2583),
 le ch. I de l’O du 8 mars 2002 (RO 2002 1482), le ch. II des O du 26 juin 2002
@@ -5583,19 +5583,19 @@ le ch. I de l’O du 8 mars 2002 (RO 2002 1482), le ch. II des O du 26 juin 2002
 (RO 2003 5397), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif
 des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en
 relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur les produits
-agricoles transformés (RO 2005 503, 2006 1665), le ch. I de l’O de l’OFAG du 27 sept.
-2005 (RO 2005 4697), le ch. II al. 1 de l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de
-l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes et
-d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867), le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de
-l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le ch. I de l’O de l’OFAG du 25 juillet
-2006 (RO 2006 3311), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1
-de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O de l’OFAG du 14 juin 2007 (RO
-2007 2949), du 23 août 2007 (RO 2007 4131) le ch. I de l’O du DFE du 17 oct. 2007 (RO
-2007 4971), le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du
-14 nov. 2007 (RO 2007 6225), le ch. I de l’O du 14 mars 2008 (RO 2008 1797), le ch. IV
-al. 1 de l’O du 25 juin 2008 (RO 2008 3559), le ch. I de l’O du DFE du 14 nov. 2008 (RO
-2008 5267), le ch. I de l’O du 12 nov. 2008 (RO 2008 5269) et le ch. I de l’O du DFE du
-22 janv. 2009, en vigueur depuis le 3 fév. 2009 (RO 2009 483).
+agricoles transformés (RO 2005 503, 2006 1665), le ch. I de l’O de l’OFAG du
+27 sept. 2005 (RO 2005 4697), le ch. II al. 1 de l’O du 23 nov. 2005 (RO 2005 5539),
+le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des
+douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de
+blé panifiable (RO 2006 867), le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507),
+le ch. II 11 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le ch. I de l’O de
+l’OFAG du 25 juillet 2006 (RO 2006 3311), le ch. I al. 1 de l’O du 8 nov. 2006
+(RO 2006 4845), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O de
+l’OFAG du 14 juin 2007 (RO 2007 2949), du 23 août 2007 (RO 2007 4131) le ch. I de
+l’O du DFE du 17 oct. 2007 (RO 2007 4971), le ch. III 2 de l’O du 27 juin 2007
+(RO 2007 3417), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de
+l’O du 25 juin 2008 (RO 2008 3559), le ch. I de l’O du 12 nov. 2008 (RO 2008 5269) et
+le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le 7 mai 2009 (RO 2009 1767).
 
 916.01
 
@@ -6456,7 +6456,7 @@ tarifaire
 
 Importations agricoles
 
-7. Organisation de marché: pommes de terre, y compris plants
+7. Organisation du marché: pommes de terre, y compris plants
 de pommes de terre et produits à base de pommes de terre
 Numéro du
 contingent
@@ -6483,17 +6483,28 @@ tarifaire
 
 Pommes de terre, y compris plants de pommes de
 terre et produits à base de pommes de terre, dont:
-Pommes de terre, y compris plants de pommes
-de terre
+Pommes de terre, y compris plants de pommes de
+terre
 Augmentation temporaire du contingent
 tarifaire pour 200971
+Augmentation temporaire du contingent
+tarifaire pour 200972
 Produits à base de pommes de terre
+
+14.1
+14.1.1
+14.1.2
+14.2
 
 0701. 1010
 9010
 0701. 9010
 
 18 250
+
+0701. 9010
+
+4 200
 
 0710. 1010
 9021
@@ -6516,10 +6527,6 @@ Produits à base de pommes de terre
 
 4 000
 
-14.1
-14.1.1
-14.2
-
 9 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
@@ -6537,6 +6544,7 @@ Désignation de la marchandise
 Légumes
 
 71
+72
 
 Numéro(s)
 du tarif
@@ -6548,9 +6556,6 @@ du tarif
 0021
 0030
 0031
-0090
-0091
-0703. 1011
 
 Contingent
 tarifaire
@@ -6560,7 +6565,8 @@ tarifaire
 166 076
 [2]
 
-Valable à partir du 3 février 2009
+valable à partir du 3 février 2009
+valable à partir du 7 mai 2009
 
 57
 
@@ -6578,6 +6584,9 @@ Numéro(s)
 du tarif
 [1]
 
+0090
+0091
+0703. 1011
 1013
 1020
 1021
@@ -6629,9 +6638,6 @@ du tarif
 1191
 1198
 1910
-1911
-1920
-1921
 
 58
 
@@ -6659,6 +6665,9 @@ tarifaire
 (en tonnes)
 [1]
 
+1911
+1920
+1921
 1930
 1931
 1940
@@ -6711,9 +6720,6 @@ ex
 0031
 0040
 0041
-0050
-0708. 1010
-1011
 
 59
 
@@ -6731,6 +6737,9 @@ Numéro(s)
 du tarif
 [1]
 
+0050
+0708. 1010
+1011
 1020
 1021
 2010
@@ -6776,12 +6785,6 @@ du tarif
 9070
 9071
 9080
-9083
-9084
-9099
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Le dépassement du contingent tarifaire est possible
 
 60
 
@@ -6793,6 +6796,28 @@ tarifaire
 916.01
 
 Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+[1]
+
+Contingent
+tarifaire
+(en tonnes)
+[1]
+
+9083
+9084
+9099
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Le dépassement du contingent tarifaire est possible
 
 9. Organisation de marché: légumes congelés
 Numéro du
@@ -6877,6 +6902,26 @@ Abricots, cerises, prunes et prunelles
 16 340
 [2]
 
+61
+
+916.01
+
+Agriculture
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
 19
 
 Autres fruits, frais
@@ -6901,6 +6946,11 @@ ex
 ex
 9096
 
+Contingent
+tarifaire
+(tonnes)
+[1]
+
 13 360
 [2]
 [3]
@@ -6909,12 +6959,6 @@ ex
 en caractères italiques gras
 [2] Le dépassement du contingent tarifaire est possible
 [3] Sans les produits destinés à la transformation industrielle
-
-61
-
-916.01
-
-Agriculture
 
 11. Organisation de marché: fruits à cidre et produits de fruits
 Numéro du
@@ -6938,6 +6982,13 @@ Fruits pour la cidrerie et la distillation
 21
 
 31
+
+62
+
+Contingent
+tarifaire
+(tonnes)
+[1]
 
 0808. 1011
 2011
@@ -6976,6 +7027,34 @@ contingent tarifaire autonome
 8028
 8031
 8041
+
+3100
+
+ex
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
 9011
 9031
 9041
@@ -6986,24 +7065,8 @@ contingent tarifaire autonome
 9051
 9071
 2206. 0011
-
-3100
-
-ex
-
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
-
-62
-
-Contingent
-tarifaire
-(tonnes)
-[1]
-
-916.01
-
-Importations agricoles
 
 12. Organisation de marché: blé dur, blé panifiable et
 céréales secondaires destinés à l’alimentation de l’homme
@@ -7055,12 +7118,11 @@ pour 2008
 27.2
 28
 
-30 000
-30 000
-
 Céréales secondaire destinées à l’alimentation de
 l’homme
 
+30 000
+30 000
 1003. 0061
 1004. 0031
 1005. 9021
@@ -7071,6 +7133,12 @@ l’homme
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Dépassement du contingent tarifaire possible
+
+63
+
+916.01
+
+Agriculture
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -7115,12 +7183,6 @@ Jus de raisin
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Dépassement du contingent tarifaire possible
-
-63
-
-916.01
-
-Agriculture
 
 14. Préparations des types utilisés pour l’alimentation des animaux
 Numéro du
@@ -7186,7 +7248,7 @@ Caséine
 
 Importations agricoles
 
-Annexe 4a72
+Annexe 4a73
 (art. 22a, et 22b à 22g)
 
 Dispositions spécifiques aux organisations de marché:
@@ -7241,7 +7303,7 @@ Numéro du tarif
 0508.
 0511.
 
-72
+73
 
 9011
 0091
@@ -9174,7 +9236,7 @@ Acides gras monocarboxyliques industriels; huiles acides de raffinage:
 
 Agriculture
 
-Annexe 4b73
+Annexe 4b74
 (art. 22e)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9192,7 +9254,7 @@ Périodes réservées à l’importation au taux du contingent
 1er juillet – 31 décembre
 1er octobre – 31 décembre
 
-73
+74
 
 86
 
@@ -9204,7 +9266,7 @@ selon le ch. I de l’O de l’OFAG du 19 déc. 2008, en vigueur depuis le 1er j
 
 Importations agricoles
 
-Annexe 574
+Annexe 575
 (art. 26)
 
 Exceptions au régime du permis général d’importation pour les
@@ -9243,7 +9305,7 @@ Raisins de cuve
 Jus de raisin, même additionnés d’eau ou d’acide carbonique
 Vins naturels, rouges et blancs
 
-74
+75
 
 20 kg
 20 kg
@@ -9276,7 +9338,7 @@ le 1er janv. 2008 (RO 2007 6225).
 
 Agriculture
 
-Annexe 675
+Annexe 676
 (art. 26)
 
 Importations dans le trafic des voyageurs non imputées
@@ -9309,7 +9371,7 @@ poiré
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-75
+76
 
 88
 
@@ -9350,7 +9412,7 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 16 mai 2007 (RO 2007 2327).
 
 Importations agricoles
 
-Annexe 776
+Annexe 777
 (art. 29)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -9368,7 +9430,7 @@ g.
 
 h.
 
-76
+77
 
 Emolument par lot de
 marchandise
@@ -9406,7 +9468,7 @@ le 1er janv. 2008 (RO 2007 6225).
 
 Agriculture
 
-Annexe 877
+Annexe 878
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -9429,7 +9491,7 @@ Numéro du tarif
 1517. 1092
 1517. 1097
 
-77
+78
 
 90
 
