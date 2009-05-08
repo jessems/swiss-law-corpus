@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.63"
 title: "Verordnung über die Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma»"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/108991/de"
+version: "2009-05-09"
+source: "https://www.lexfind.ch/tolv/108994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20504"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ BGS 154.212
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2009 – 8
 
 153.63
 Der Leistungsauftrag umfasst insbesondere
@@ -126,7 +126,7 @@ bezogen. Der Regierungsrat kann Ausnahmen bewilligen.
 BGS 154.21
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2009 – 8
 
 153.63
 5. Abschnitt
@@ -151,6 +151,10 @@ b) der Staatsrechnung über die Einhaltung der Globalbudgets.
 § 12
 Inkrafttreten und Befristung
 Diese Verordnung tritt nach Publikation im Amtsblatt am 1. Januar 2005
-in Kraft. Sie ist befristet bis zum 31. Dezember 2009.
+in Kraft. Sie ist befristet bis zum 31. Dezember 2011.1)
+
+1)
 
 4
+
+Fassung gemäss Änderung vom 2. Juni 2009 (GS 30, 151); in Kraft am 9. Mai 2009.
