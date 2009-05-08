@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.1"
 title: "Gesetz über die Organisation der Staatsverwaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/103896/de"
+version: "2009-05-09"
+source: "https://www.lexfind.ch/tolv/103898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19983"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 26, 239
 BGS 111.1
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 8. 2009 – 8
 
 153.1
 4
@@ -119,22 +119,24 @@ Steuerung der Verwaltungstätigkeit
 Dem Regierungsrat obliegt die Steuerung der Verwaltungstätigkeit nach
 den Kriterien der Gesetzmässigkeit, der Wirksamkeit und der Wirtschaftlichkeit; er führt mit Zielvorgaben.
 2
-Der Regierungsrat führt zum Zwecke der Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget während einer Pilotphase
-von fünf Jahren für mindestens fünf Ämter oder Abteilungen (Pilotämter oder
--abteilungen) das Projekt «Pragma» durch. Dazu ist er ermächtigt, von folgenden Gesetzen abzuweichen:
+Der Regierungsrat führt zum Zwecke der Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget während der Pilotdauer für
+mindestens fünf Ämter oder Abteilungen (Pilotämter oder -abteilungen) das
+Projekt «Pragma» durch. Dazu ist er ermächtigt, von folgenden Gesetzen abzuweichen:3)
 a) vom Organisationsgesetz betreffend die Einführung von Leistungsaufträgen und eines besonderen Berichtswesens;
 b) vom Finanzhaushaltgesetz betreffend die Einführung von Globalbudgets,
 Kosten- und Leistungsrechnung sowie Controlling;
-c) von der Personalgesetzgebung betreffend die Einschränkung des Geltungsbereiches.3)
+c) von der Personalgesetzgebung betreffend die Einschränkung des Geltungsbereiches.4)
 Fassung gemäss Änderung vom 26. Aug. 2004 (GS 28, 195); in Kraft am 6. Nov. 2004.
 Aufgehoben durch Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 3)
+Fassung gemäss Änderung vom 26. Febr. 2009 (GS 30, 113); in Kraft am 9. Mai 2009.
+4)
 Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
 1)
 2)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 8. 2009 – 8
 
 153.1
 3
