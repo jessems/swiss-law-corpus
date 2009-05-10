@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2006-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20060109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20060109-fr-pdf-a.pdf"
+version: "2009-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20090511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20090511-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 avril 19101
 Instrument de ratification déposé par la Suisse le 12 mai 1910
 Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(Etat le 28 février 2006)
+(Etat le 11 mai 2009)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des Etats-Unis
 d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur
@@ -306,10 +306,6 @@ L’arbitrage international a pour objet le règlement de litiges entre les Etat
 juges de leur choix et sur la base du respect du droit.
 Le recours à l’arbitrage implique l’engagement de se soumettre de bonne foi à la
 sentence.
-Art. 38
-Dans les questions d’ordre juridique, et en premier lieu, dans les questions
-d’interprétation ou d’application des Conventions internationales, l’arbitrage est
-reconnu par les Puissances contractantes comme le moyen le plus efficace et en
 
 8
 
@@ -317,6 +313,10 @@ Convention de La Haye de 1907
 
 0.193.212
 
+Art. 38
+Dans les questions d’ordre juridique, et en premier lieu, dans les questions
+d’interprétation ou d’application des Conventions internationales, l’arbitrage est
+reconnu par les Puissances contractantes comme le moyen le plus efficace et en
 même temps le plus équitable de régler les litiges qui n’ont pas été résolus par les
 voies diplomatiques.
 En conséquence, il serait désirable que, dans les litiges sur les questions susmentionnées, les Puissances contractantes eussent, le cas échéant, recours à l’arbitrage, en
@@ -341,8 +341,6 @@ La Cour permanente est compétente pour tous les cas d’arbitrage, à moins qu�
 ait entente entre les Parties pour l’établissement d’une juridiction spéciale.
 Art. 43
 La Cour permanente a son siège à La Haye.
-Un Bureau international sert de greffe à la Cour; il est l’intermédiaire des communications relatives aux réunions de celle-ci; il a la garde des archives et la gestion de
-toutes les affaires administratives.
 
 9
 
@@ -350,6 +348,8 @@ toutes les affaires administratives.
 
 Règlements des conflits internationaux
 
+Un Bureau international sert de greffe à la Cour; il est l’intermédiaire des communications relatives aux réunions de celle-ci; il a la garde des archives et la gestion de
+toutes les affaires administratives.
 Les Puissances contractantes s’engagent à communiquer au Bureau, aussitôt que
 possible, une copie certifiée conforme de toute stipulation d’arbitrage intervenue
 entre Elles et de toute sentence arbitrale Les concernant et rendue par des juridictions spéciales.
@@ -380,13 +380,13 @@ En cas de partage des voix, le choix du sur-arbitre est confié à une Puissance
 désignée de commun accord par des Parties.
 Si l’accord ne s’établit pas à ce sujet, chaque Partie désigne une Puissance différente
 et le choix du sur-arbitre est fait de concert par les Puissances ainsi désignées.
-Si, dans un délai de deux mois, ces deux Puissances n’ont pu tomber d’accord, chacune d’Elles présente deux candidats pris sur la liste des membres de la Cour permanente, en dehors des membres désignés par les Parties et n’étant les nationaux
 10
 
 Convention de La Haye de 1907
 
 0.193.212
 
+Si, dans un délai de deux mois, ces deux Puissances n’ont pu tomber d’accord, chacune d’Elles présente deux candidats pris sur la liste des membres de la Cour permanente, en dehors des membres désignés par les Parties et n’étant les nationaux
 d’aucune d’Elles. Le sort détermine lequel des candidats ainsi présentés sera le surarbitre.
 Art. 46
 Dès que le Tribunal est composé, les Parties notifient au Bureau leur décision de
@@ -411,18 +411,19 @@ actes de bons offices.
 En cas de conflit entre deux Puissances, l’une d’Elles pourra toujours adresser au
 Bureau international une note contenant sa déclaration qu’Elle serait disposée à soumettre le différend à un arbitrage.
 Le Bureau devra porter aussitôt la déclaration à la connaissance de l’autre Puissance.
-Art. 49
-Le Conseil administratif permanent, composé des Représentants diplomatiques des
-Puissances contractantes accrédités à La Haye et du Ministre des Affaires Etrangères
-des Pays-Bas, qui remplit les fonctions de Président, a la direction et le contrôle du
-Bureau international.
-Le Conseil arrête son règlement d’ordre ainsi que tous autres règlements nécessaires.
+
 11
 
 0.193.212
 
 Règlements des conflits internationaux
 
+Art. 49
+Le Conseil administratif permanent, composé des Représentants diplomatiques des
+Puissances contractantes accrédités à La Haye et du Ministre des Affaires Etrangères
+des Pays-Bas, qui remplit les fonctions de Président, a la direction et le contrôle du
+Bureau international.
+Le Conseil arrête son règlement d’ordre ainsi que tous autres règlements nécessaires.
 Il décide toutes les questions administratives qui pourraient surgir touchant le fonctionnement de la Cour.
 Il a tout pouvoir quant à la nomination, la suspension ou la révocation des fonctionnaires et employés du Bureau.
 Il fixe les traitements et salaires et contrôle la dépense générale.
@@ -450,9 +451,6 @@ déterminés l’objet du litige, le délai de nomination des arbitres, la forme
 les délais dans lesquels la communication visée par l’art. 63 devra être faite, et le
 montant de la somme que chaque Partie aura à déposer à titre d’avance pour les
 frais.
-Le compromis détermine également, s’il y a lieu, le mode de nomination des arbitres, tous pouvoirs spéciaux éventuels du Tribunal, son siège, la langue dont il fera
-usage et celles dont l’emploi sera autorisé devant lui, et généralement toutes les
-conditions dont les Parties sont convenues.
 
 12
 
@@ -460,23 +458,27 @@ Convention de La Haye de 1907
 
 0.193.212
 
+Le compromis détermine également, s’il y a lieu, le mode de nomination des arbitres, tous pouvoirs spéciaux éventuels du Tribunal, son siège, la langue dont il fera
+usage et celles dont l’emploi sera autorisé devant lui, et généralement toutes les
+conditions dont les Parties sont convenues.
 Art. 53
 La Cour permanente est compétente pour l’établissement du compromis, si les Parties sont d’accord pour s’en remettre à elle.
 Elle est également compétente, même si la demande est faite seulement par l’une des
 Parties, après qu’un accord par la voie diplomatique a été vainement essayé, quand il
 s’agit:
-1°
+1.
 
 D’un différend rentrant dans un Traité d’arbitrage général conclu ou renouvelé après la mise en vigueur de cette Convention et qui prévoit pour chaque
-différend un compromis et n’exclut pour l’établissement de ce dernier ni explicitement ni implicitement la compétence de la Cour. Toutefois, le recours
-à la Cour n’a pas lieu si l’autre Partie déclare qu’à son avis le différend
-n’appartient pas à la catégorie des différends à soumettre à un arbitrage obligatoire, à moins que le Traité d’arbitrage ne confère au Tribunal arbitral le
-pouvoir de décider cette question préalable;
+différend un compromis et n’exclut pour l’établissement de ce dernier ni
+explicitement ni implicitement la compétence de la Cour. Toutefois, le
+recours à la Cour n’a pas lieu si l’autre Partie déclare qu’à son avis le différend n’appartient pas à la catégorie des différends à soumettre à un arbitrage
+obligatoire, à moins que le Traité d’arbitrage ne confère au Tribunal arbitral
+le pouvoir de décider cette question préalable;
 
-2°2 D’un différend provenant de dettes contractuelles réclamées à une Puissance
-par une autre Puissance comme dues à ses nationaux, et pour la solution duquel l’offre d’arbitrage a été acceptée. Cette disposition n’est pas applicable
-si l’acceptation a été subordonnée à la condition que le compromis soit établi
-selon un autre mode.
+2.2 D’un différend provenant de dettes contractuelles réclamées à une Puissance
+par une autre Puissance comme dues à ses nationaux, et pour la solution
+duquel l’offre d’arbitrage a été acceptée. Cette disposition n’est pas applicable si l’acceptation a été subordonnée à la condition que le compromis soit
+établi selon un autre mode.
 Art. 54
 Dans les cas prévus par l’article précédent, le compromis sera établi par une commission composée de cinq membres désignés de la manière prévue à l’art. 45, al. 3 à
 6.
@@ -487,11 +489,6 @@ arbitres désignés par les Parties à leur gré, ou choisis par Elles parmi les
 la Cour permanente d’arbitrage établie par la présente Convention.
 A défaut de constitution du Tribunal par l’accord des Parties, il est procédé de la
 manière indiquée à l’art. 45, al. 3 à 6.
-Art. 56
-Lorsqu’un Souverain ou un chef d’Etat est choisi pour arbitre, la procédure arbitrale
-est réglée par Lui.
-Art. 57
-Le sur-arbitre est de droit Président du Tribunal.
 
 2
 
@@ -503,6 +500,11 @@ La Suisse n’a pas adhéré à l’art. 53 ch. 2.
 
 Règlements des conflits internationaux
 
+Art. 56
+Lorsqu’un Souverain ou un chef d’Etat est choisi pour arbitre, la procédure arbitrale
+est réglée par Lui.
+Art. 57
+Le sur-arbitre est de droit Président du Tribunal.
 Lorsque le Tribunal ne comprend pas de sur-arbitre, il nomme lui-même son Président.
 Art. 58
 En cas d’établissement du compromis par une commission, telle qu’elle est visée à
@@ -523,15 +525,11 @@ Tribunal.
 Art. 62
 Les Parties ont le droit de nommer auprès du Tribunal des agents spéciaux, avec la
 mission de servir d’intermédiaires entre Elles et le Tribunal.
-Elles sont en outre autorisées à charger de la défense de leurs droits et intérêts devant le Tribunal, des conseils ou avocats nommés par Elles à cet effet.
+Elles sont en outre autorisées à charger de la défense de leurs droits et intérêts
+devant le Tribunal, des conseils ou avocats nommés par Elles à cet effet.
 Les membres de la Cour permanente ne peuvent exercer les fonctions d’agents,
 conseils ou avocats, qu’en faveur de la Puissance qui les a nommés membres de la
 Cour.
-Art. 63
-La procédure arbitrale comprend en règle générale deux phases distinctes: l’instruction écrite et les débats.
-L’instruction écrite consiste dans la communication faite par les agents respectifs,
-aux membres du Tribunal et à la Partie adverse, des mémoires, des contre-mémoires
-et, au besoin, des répliques; les Parties y joignent toutes pièces et documents invoqués dans la cause. Cette communication aura lieu, directement ou par l’inter-
 
 14
 
@@ -539,7 +537,11 @@ Convention de La Haye de 1907
 
 0.193.212
 
-médiaire du Bureau international, dans l’ordre et dans les délais déterminés par le
+Art. 63
+La procédure arbitrale comprend en règle générale deux phases distinctes: l’instruction écrite et les débats.
+L’instruction écrite consiste dans la communication faite par les agents respectifs,
+aux membres du Tribunal et à la Partie adverse, des mémoires, des contre-mémoires
+et, au besoin, des répliques; les Parties y joignent toutes pièces et documents invoqués dans la cause. Cette communication aura lieu, directement ou par l’intermédiaire du Bureau international, dans l’ordre et dans les délais déterminés par le
 compromis.
 Les délais fixés par le compromis pourront être prolongés de commun accord par les
 Parties, ou par le Tribunal quand il juge nécessaire pour arriver à une décision juste.
@@ -566,10 +568,6 @@ Art. 68
 Le Tribunal demeure libre de prendre en considération les actes ou documents nouveaux sur lesquels les agents ou conseils des Parties appelleraient son attention.
 En ce cas, le Tribunal a le droit de requérir la production de ces actes ou documents,
 sauf l’obligation d’en donner connaissance à la Partie adverse.
-Art. 69
-Le Tribunal peut, en outre, requérir des agents des Parties la production de tous actes
-et demander toutes explications nécessaires. En cas de refus, le Tribunal en prend
-acte.
 
 15
 
@@ -577,6 +575,10 @@ acte.
 
 Règlements des conflits internationaux
 
+Art. 69
+Le Tribunal peut, en outre, requérir des agents des Parties la production de tous actes
+et demander toutes explications nécessaires. En cas de refus, le Tribunal en prend
+acte.
 Art. 70
 Les agents et les conseils des Parties sont autorisés à présenter oralement au Tribunal tous les moyens qu’ils jugent utiles à la défense de leur cause.
 Art. 71
@@ -602,16 +604,15 @@ Art. 76
 Pour toutes les notifications que le Tribunal aurait à faire sur le territoire d’une tierce
 Puissance contractante, le Tribunal s’adressera directement au Gouvernement de
 cette Puissance. Il en sera de même s’il s’agit de faire procéder sur place à l’établissement de tous moyens de preuve.
-Les requêtes adressées à cet effet seront exécutées suivant les moyens dont la Puissance requise dispose d’après sa législation intérieure. Elles ne peuvent être refusées
-que si cette Puissance les juge de nature à porter atteinte à sa souveraineté ou à sa
-sécurité.
-
 16
 
 Convention de La Haye de 1907
 
 0.193.212
 
+Les requêtes adressées à cet effet seront exécutées suivant les moyens dont la Puissance requise dispose d’après sa législation intérieure. Elles ne peuvent être refusées
+que si cette Puissance les juge de nature à porter atteinte à sa souveraineté ou à sa
+sécurité.
 Le Tribunal aura aussi toujours la faculté de recouvrir à l’intermédiaire de la Puissance sur le territoire de laquelle il a son siège.
 Art. 77
 Les agents et les conseils des Parties ayant présenté tous les éclaircissements et
@@ -639,9 +640,6 @@ qui a rendu la sentence. Elle ne peut être motivée que par la découverte d’
 nouveau qui eût été de nature à exercer une influence décisive sur la sentence et qui,
 lors de la clôture des débats, était inconnu du Tribunal, lui-même et de la Partie qui a
 demandé la révision.
-La procédure de révision ne peut être ouverte que par une décision du Tribunal
-constatant expressément l’existence du fait nouveau, lui reconnaissant les caractères
-prévus par le paragraphe précédent et déclarant à ce titre la demande recevable.
 
 17
 
@@ -649,6 +647,9 @@ prévus par le paragraphe précédent et déclarant à ce titre la demande recev
 
 Règlements des conflits internationaux
 
+La procédure de révision ne peut être ouverte que par une décision du Tribunal
+constatant expressément l’existence du fait nouveau, lui reconnaissant les caractères
+prévus par le paragraphe précédent et déclarant à ce titre la demande recevable.
 Le compromis détermine le délai dans lequel la demande de révision doit être formée.
 Art. 84
 La sentence arbitrale n’est obligatoire que pour les Parties en litige.
@@ -665,7 +666,8 @@ Art. 86
 En vue de faciliter le fonctionnement de la justice arbitrale, lorsqu’il s’agit de litiges
 de nature à comporter une procédure sommaire, les Puissances contractantes arrêtent
 les règles ci-après qui seront suivies en l’absence de stipulations différentes, et sous
-réserve, le cas échéant, de l’application des dispositions du chapitre III qui ne seraient pas contraires.
+réserve, le cas échéant, de l’application des dispositions du chapitre III qui ne
+seraient pas contraires.
 Art. 87
 Chacune des Parties en litige nomme un arbitre. Les deux arbitres ainsi désignés
 choisissent un sur-arbitre. S’ils ne tombent pas d’accord à ce sujet, chacun présente
@@ -677,8 +679,6 @@ Le sur-arbitre préside le Tribunal, qui rend ses décisions à la majorité des
 Art. 88
 A défaut d’accord préalable, le Tribunal fixe, dès qu’il est constitué, le délai dans
 lequel les deux Parties devront lui soumettre leurs mémoires respectifs.
-Art. 89
-Chaque Partie est représentée devant le Tribunal par un agent qui sert d’intermédiaire entre le Tribunal et le Gouvernement qui l’a désigné.
 
 18
 
@@ -686,6 +686,8 @@ Convention de La Haye de 1907
 
 0.193.212
 
+Art. 89
+Chaque Partie est représentée devant le Tribunal par un agent qui sert d’intermédiaire entre le Tribunal et le Gouvernement qui l’a désigné.
 Art. 90
 La procédure a lieu exclusivement par écrit. Toutefois, chaque Partie a le droit de
 demander la comparution de témoins et d’experts. Le Tribunal a, de son côté, la
@@ -713,9 +715,6 @@ la date à laquelle il a reçu la notification.
 Art. 93
 Les Puissances non signataires qui ont été conviées à la Deuxième Conférence de la
 Paix pourront adhérer à la présente Convention.
-La Puissance qui désire adhérer notifie par écrit son intention au Gouvernement des
-Pays-Bas en lui transmettant l’acte d’adhésion qui sera déposé dans les archives
-dudit Gouvernement.
 
 3
 
@@ -727,6 +726,9 @@ RS 0.193.211
 
 Règlements des conflits internationaux
 
+La Puissance qui désire adhérer notifie par écrit son intention au Gouvernement des
+Pays-Bas en lui transmettant l’acte d’adhésion qui sera déposé dans les archives
+dudit Gouvernement.
 Ce Gouvernement transmettra immédiatement à toutes les autres Puissances
 conviées à la Deuxième Conférence de la Paix copie certifiée conforme de la notification ainsi que de l’acte d’adhésion, en indiquant la date à laquelle il a reçu la
 notification.
@@ -748,7 +750,8 @@ La dénonciation ne produira ses effets qu’à l’égard de la Puissance qui l
 Art. 97
 Un registre tenu par le Ministère des Affaires Etrangères des Pays-Bas indiquera la
 date du dépôt de ratifications effectué en vertu de l’art. 92, al. 3 et 4, ainsi que la
-date à laquelle auront été reçues les notifications d’adhésion (art. 93, al. 2) ou de dénonciation (art. 96, al. 1).
+date à laquelle auront été reçues les notifications d’adhésion (art. 93, al. 2) ou de
+dénonciation (art. 96, al. 1).
 Chaque Puissance contractante est admise à prendre connaissance de ce registre et à
 en demander des extraits certifiés conformes.
 
@@ -772,7 +775,7 @@ contractantes.
 
 Règlements des conflits internationaux
 
-Champ d’application le 9 janvier 20064
+Champ d’application le 11 mai 20094
 Etats parties
 
 Ratification
@@ -785,9 +788,11 @@ Allemagne
 Arabie Saoudite
 Australie
 Autriche
+Bahreïn
 Bélarus
 Belgique
 Belize
+Bénin
 Bolivie
 Brésil*
 Bulgarie*
@@ -806,28 +811,28 @@ Cuba
 Danemark
 Egypte
 El Salvador
+Emirats arabes unis
 Erythrée
 Espagne
 Estonie
 Etats-Unis*
+Ethiopie
 Finlande
 France
 Guatemala
 Guyana
 Haïti
-Honduras
-Iraq*
-Irlande*
-Islande
 
 22 octobre
 27 novembre
 21 novembre
 23 décembre
 27 novembre
+30 juin
 4 juin
 8 août
 22 novembre
+18 juillet
 27 novembre
 5 janvier
 11 avril
@@ -846,19 +851,17 @@ Islande
 27 novembre
 5 septembre
 27 novembre
+6 novembre
 5 août
 18 mars
 3 juillet
 27 novembre
+30 juillet
 10 avril
 7 octobre
 15 mars
 26 novembre
 2 février
-1er décembre
-31 août
-7 mai
-8 décembre
 
 4
 
@@ -871,9 +874,11 @@ Entrée en vigueur
 2001 A
 1996 A
 1909
+2008 A
 1962 A
 1910
 2002 A
+2005 A
 1909
 1914
 2000
@@ -892,28 +897,28 @@ Entrée en vigueur
 1909
 1968 A
 1909
+2008 A
 1997 A
 1913
 2003 A
 1909
+2003 A
 1922 A
 1910
 1911
 1997 A
 1910
-1961 A
-1970 A
-2002 A
-1955
 
 21 décembre
 26 janvier
 20 janvier
 21 février
 26 janvier
+29 août
 4 juin
 7 octobre
 21 janvier
+16 septembre
 26 janvier
 6 mars
 10 juin
@@ -932,28 +937,28 @@ Entrée en vigueur
 26 janvier
 4 novembre
 26 janvier
+5 janvier
 4 octobre
 17 mai
 1er septembre
 26 janvier
+28 septembre
 9 juin
 6 décembre
 14 mai
 25 janvier
 3 avril
-30 janvier
-30 octobre
-6 juillet
-8 décembre
 
 1998
 1910
 2002
 1997
 1910
+2008
 1962
 1910
 2003
+2005
 1910
 1914
 2000
@@ -972,22 +977,20 @@ Entrée en vigueur
 1910
 1968
 1910
+2009
 1997
 1913
 2003
 1910
+2003
 1922
 1910
 1911
 1998
 1910
-1962
-1970
-2002
-1955
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.193.212
 
@@ -1000,9 +1003,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Honduras
+Iraq
+Irlande
+Islande
 Israël
 Japon*
 Jordanie
+Kenya
 Kirghizistan
 Koweït
 Laos
@@ -1024,11 +1032,13 @@ Ouganda
 Panama
 Paraguay
 Pays-Bas
+Antilles néerlandaises
 Pologne
 Portugal
 Qatar
 Roumanie*
 Royaume-Uni*
+Anguilla
 République dominicaine
 République tchèque
 Russie
@@ -1037,17 +1047,15 @@ Singapour
 Slovaquie
 Slovénie
 Soudan
-Suède
-Suisse*
-Suriname
-Swaziland
-Thaïlande
-Togo
-Ukraine
 
+1er décembre
+31 août
+7 mai
+8 décembre
 18 avril
 13 décembre
 28 novembre
+12 avril
 4 juin
 16 juillet
 18 juillet
@@ -1069,10 +1077,12 @@ Ukraine
 11 septembre
 25 avril
 27 novembre
+27 novembre
 27 mars
 13 avril
 3 octobre
 1er mars
+13 août
 13 août
 9 juillet
 11 octobre
@@ -1082,19 +1092,17 @@ Ukraine
 26 avril
 23 janvier
 3 octobre
-27 novembre
-12 mai
-28 octobre
-26 octobre
-12 mars
-18 octobre
-4 avril
 
 Entrée en vigueur
 
+1961 A
+1970 A
+2002 A
+1955
 1962 A
 1911
 1991 A
+2006 A
 1992 S
 2003 A
 1955
@@ -1116,10 +1124,12 @@ Entrée en vigueur
 1911
 1933
 1909
+1909
 1922 A
 1911
 2005 A
 1912
+1970
 1970
 1958
 1993 S
@@ -1129,17 +1139,15 @@ Entrée en vigueur
 1993 S
 2004 A
 1966 A
-1909
-1910
-1992 A
-1970 A
-1910
-2004 A
-1962 A
 
+30 janvier
+30 octobre
+6 juillet
+8 décembre
 17 juin
 11 février
 27 janvier
+11 juin
 31 août
 14 septembre
 18 juillet
@@ -1161,10 +1169,12 @@ Entrée en vigueur
 10 novembre
 24 juin
 26 janvier
+26 janvier
 26 mai
 12 juin
 2 décembre
 30 avril
+12 octobre
 12 octobre
 7 septembre
 1er janvier
@@ -1174,17 +1184,15 @@ Entrée en vigueur
 1er janvier
 29 mars
 2 décembre
-26 janvier
-11 juillet
-27 décembre
-25 décembre
-11 mai
-17 décembre
-4 avril
 
+1962
+1970
+2002
+1955
 1962
 1912
 1992
+2006
 1991
 2003
 1955
@@ -1206,10 +1214,12 @@ Entrée en vigueur
 1911
 1933
 1910
+1910
 1922
 1911
 2005
 1912
+1970
 1970
 1958
 1993
@@ -1219,13 +1229,6 @@ Entrée en vigueur
 1993
 2004
 1966
-1910
-1910
-1992
-1970
-1910
-2004
-1962
 23
 
 0.193.212
@@ -1239,8 +1242,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse*
+Suriname
+Swaziland
+Thaïlande
+Togo
+Ukraine
 Zambie
 
+27 novembre
+12 mai
+28 octobre
+26 octobre
+12 mars
+18 octobre
+4 avril
 1er novembre
 
 *
@@ -1250,10 +1267,31 @@ Sous réserve de l’art. 53, ch. 2.
 
 24
 
+1909
+1910
+1992 A
+1970 A
+1910
+2004 A
+1962 A
 1999 A
 
+26 janvier
+11 juillet
+27 décembre
+25 décembre
+11 mai
+17 décembre
+4 avril
 31 décembre
 
+1910
+1910
+1992
+1970
+1910
+2004
+1962
 1999
 
 Réserves et déclarations
@@ -1278,6 +1316,7 @@ Texte original
 Acte final
 de la Deuxième Conférence internationale de la Paix
 Signé à La Haye le 18 octobre 1907
+
 La Deuxième Conférence Internationale de la Paix, proposée d’abord par Monsieur
 le Président des Etats-Unis d’Amérique, ayant été, sur l’invitation de Sa Majesté
 l’Empereur de Toutes les Russies, convoquée par Sa Majesté la Reine des Pays-Bas,

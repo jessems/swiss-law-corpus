@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2006-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20060109/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20060109-it-pdf-a.pdf"
+version: "2009-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20090511/it/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20090511-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 aprile 19102
 Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910
 Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 28 febbraio 2006)
+(Stato 11 maggio 2009)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti
 d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore
@@ -100,7 +100,7 @@ quanto le circostanze vi si prestino, i loro buoni uffici e la loro mediazione a
 in conflitto.
 2
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -175,7 +175,7 @@ secondo il modo stabilito per la sua nomina.
 
 4
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -247,7 +247,7 @@ I testimoni e i periti sono chiamati ad istanza delle Parti o d’ufficio dalla 
 trovano.
 6
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -323,7 +323,7 @@ regolare le controversie che non siano state risolute nelle vie diplomatiche.
 
 8
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -399,7 +399,7 @@ altri membri dei Tribunale.
 
 10
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -481,7 +481,7 @@ dopo che un accordo in via diplomatica sia stato tentato invano, quando si tratt
 di una controversia compresa in un Trattato generale d’arbitrato concluso o
 rinnovato dopo l’entrata in vigore di questa Convenzione e che prevede per
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -559,7 +559,7 @@ Tribunale.
 
 14
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -628,7 +628,7 @@ Dopo che gli agenti e i procuratori delle Parti avranno presentato tutti gli sch
 
 16
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -696,7 +696,7 @@ d’intermediario fra il Tribunale e il Governo che l’ha designato.
 
 18
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -771,7 +771,7 @@ degli estratti certificati conformi.
 
 20
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
@@ -787,7 +787,7 @@ conformi saranno rimesse nelle vie diplomatiche alle Potenze contraenti.
 
 Componimento dei conflitti internazionale
 
-Campo d’applicazione il 9 gennaio 20066
+Campo d'applicazione l'11 maggio 20096
 Stati partecipanti
 
 Ratifica
@@ -798,9 +798,11 @@ successione (S)
 Arabia Saudita
 Australia
 Austria
+Bahrein
 Belarus
 Belgio
 Belize
+Benin
 Bolivia
 Brasile*
 Bulgaria*
@@ -808,6 +810,7 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Ceca, Repubblica
 Cile*
 Cina
 Cipro
@@ -817,10 +820,13 @@ Corea (Sud)
 Costa Rica
 Cuba
 Danimarca
+Dominicana, Repubblica
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Eritrea
 Estonia
+Etiopia
 Finlandia
 Francia
 Germania
@@ -828,17 +834,15 @@ Giappone*
 Giordania
 Guatemala
 Guyana
-Haiti
-Honduras
-Iraq*
-Irlanda*
 
 21 novembre
 23 dicembre
 27 novembre
+30 giugno
 4 giugno
 8 agosto
 22 novembre
+18 luglio
 27 novembre
 5 gennaio
 11 aprile
@@ -846,6 +850,7 @@ Irlanda*
 4 gennaio
 1° agosto
 10 maggio
+11 ottobre
 19 novembre
 27 novembre
 13 settembre
@@ -855,10 +860,13 @@ Irlanda*
 21 maggio
 22 febbraio
 27 novembre
+9 luglio
 5 settembre
 27 novembre
+6 novembre
 5 agosto
 3 luglio
+30 luglio
 10 aprile
 7 ottobre
 27 novembre
@@ -866,10 +874,6 @@ Irlanda*
 28 novembre
 15 marzo
 26 novembre
-2 febbraio
-1° dicembre
-31 agosto
-7 maggio
 
 6
 
@@ -880,9 +884,11 @@ Entrata in vigore
 2001 A
 1996 A
 1909
+2008 A
 1962 A
 1910
 2002 A
+2005 A
 1909
 1914
 2000
@@ -890,6 +896,7 @@ Entrata in vigore
 1956 A
 1961 A
 1994
+1993 S
 1997
 1909
 1993 A
@@ -899,9 +906,12 @@ Entrata in vigore
 1999 A
 1912
 1909
+1958
 1968 A
 1909
+2008 A
 1997 A
+2003 A
 2003 A
 1922 A
 1910
@@ -910,17 +920,15 @@ Entrata in vigore
 1991 A
 1911
 1997 A
-1910
-1961 A
-1970 A
-2002 A
 
 20 gennaio
 21 febbraio
 26 gennaio
+29 agosto
 4 giugno
 7 ottobre
 21 gennaio
+16 settembre
 26 gennaio
 6 marzo
 10 giugno
@@ -928,6 +936,7 @@ Entrata in vigore
 4 gennaio
 1° agosto
 9 luglio
+1° gennaio
 18 gennaio
 26 gennaio
 12 novembre
@@ -937,10 +946,13 @@ Entrata in vigore
 20 luglio
 22 aprile
 26 gennaio
+7 settembre
 4 novembre
 26 gennaio
+5 gennaio
 4 ottobre
 1° settembre
+28 settembre
 9 giugno
 6 dicembre
 26 gennaio
@@ -948,20 +960,18 @@ Entrata in vigore
 27 gennaio
 14 maggio
 25 gennaio
-3 aprile
-30 gennaio
-30 ottobre
-6 luglio
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet
-del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2002
 1997
 1910
+2008
 1962
 1910
 2003
+2005
 1910
 1914
 2000
@@ -969,6 +979,7 @@ del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1956
 1961
 1994
+1993
 1998
 1910
 1993
@@ -978,9 +989,12 @@ del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1999
 1912
 1910
+1958
 1968
 1910
+2009
 1997
+2003
 2003
 1922
 1910
@@ -989,14 +1003,10 @@ del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1992
 1911
 1998
-1910
-1962
-1970
-2002
 
 0.193.212
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 Stati partecipanti
 
@@ -1005,8 +1015,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Haiti
+Honduras
+Iraq
+Irlanda
 Islanda
 Israele
+Kenya
 Kirghizistan
 Kuwait
 Laos
@@ -1025,14 +1042,15 @@ Nicaragua
 Nigeria
 Norvegia
 Paesi Bassi
+Antille olandesi
+Aruba
 Panama
 Paraguay
 Polonia
 Portogallo
 Qatar
-Regno Unito*
-Repubblica Ceca
-Repubblica Dominicana
+Regno Unito
+Anguilla
 Romania*
 Russia
 Senegal
@@ -1043,13 +1061,14 @@ Spagna
 Stati Uniti*
 Sudafrica
 Sudan
-Suriname
-Svezia
-Svizzera*
-Swaziland
 
+2 febbraio
+1° dicembre
+31 agosto
+7 maggio
 8 dicembre
 18 aprile
+12 aprile
 4 giugno
 16 luglio
 18 luglio
@@ -1068,33 +1087,15 @@ Swaziland
 18 dicembre
 19 settembre
 27 novembre
-11 settembre
-25 aprile
-27 marzo
-13 aprile
-3 ottobre
-13 agosto
-11 ottobre
-9 luglio
-1° marzo
 27 novembre
-1° agosto
-13 luglio
-26 aprile
-23 gennaio
-18 marzo
-27 novembre
-22 ottobre
-3 ottobre
-28 ottobre
-27 novembre
-12 maggio
-26 ottobre
 
-Entrata in vigore
-
+1910
+1961 A
+1970 A
+2002 A
 1955
 1962 A
+2006 A
 1992 S
 2003 A
 1955
@@ -1113,14 +1114,33 @@ Entrata in vigore
 1986 A
 1910
 1909
+1909
+
+11 settembre
+25 aprile
+27 marzo
+13 aprile
+3 ottobre
+13 agosto
+13 agosto
+1° marzo
+27 novembre
+1° agosto
+13 luglio
+26 aprile
+23 gennaio
+18 marzo
+27 novembre
+22 ottobre
+3 ottobre
+
 1911
 1933
 1922 A
 1911
 2005 A
 1970
-1993 S
-1958
+1970
 1912
 1909
 1977 A
@@ -1131,13 +1151,14 @@ Entrata in vigore
 1909
 1998 A
 1966 A
-1992 A
-1909
-1910
-1970 A
 
+3 aprile
+30 gennaio
+30 ottobre
+6 luglio
 8 dicembre
 17 giugno
+11 giugno
 31 agosto
 14 settembre
 18 luglio
@@ -1156,14 +1177,15 @@ Entrata in vigore
 16 febbraio
 18 novembre
 26 gennaio
+26 gennaio
+1° gennaio
 10 novembre
 24 giugno
 26 maggio
 12 giugno
 2 dicembre
 12 ottobre
-1° gennaio
-7 settembre
+12 ottobre
 30 aprile
 26 gennaio
 30 settembre
@@ -1174,13 +1196,14 @@ Entrata in vigore
 26 gennaio
 21 dicembre
 2 dicembre
-27 dicembre
-26 gennaio
-11 luglio
-25 dicembre
 
+1910
+1962
+1970
+2002
 1955
 1962
+2006
 1991
 2003
 1955
@@ -1199,14 +1222,15 @@ Entrata in vigore
 1987
 1910
 1910
+1910
+1986
 1911
 1933
 1922
 1911
 2005
 1970
-1993
-1958
+1970
 1912
 1910
 1977
@@ -1217,11 +1241,6 @@ Entrata in vigore
 1910
 1998
 1966
-1992
-1910
-1910
-1970
-
 23
 
 0.193.212
@@ -1235,36 +1254,46 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Suriname
+Svezia
+Svizzera*
+Swaziland
 Thailandia
 Togo
 Ucraina
 Uganda
 Zambia
 
-12 marzo
-18 ottobre
-4 aprile
-1° marzo
-1° novembre
-
-*
-
-Svizzera7
-Con riserva dell’articolo 53 numero 2.
-
-24
-
+28 ottobre
+1992 A
+27 novembre 1909
+12 maggio
 1910
+26 ottobre
+1970 A
+12 marzo
+1910
+18 ottobre
 2004 A
+4 aprile
 1962 A
+1° marzo
 1966 A
-1999 A
+1° novembre 1999 A
 
+27 dicembre
+26 gennaio
+11 luglio
+25 dicembre
 11 maggio
 17 dicembre
 4 aprile
 30 aprile
 31 dicembre
+
+*
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione della riserva della Svizzera, non sono
@@ -1272,26 +1301,33 @@ pubblicate nella RU. I testi si possono ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Riserva
+Svizzera7
+Con riserva dell’articolo 53 numero 2.
 
 7
 
-Entrata in vigore
+24
 
 N. I del DF del 4 apr. 1910 (CS 11 217).
 
+1992
+1910
+1910
+1970
 1910
 2004
 1962
 1966
 1999
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
 Atto finale
 della Seconda Conferenza internazionale per la Pace
 Firmato all’Aja il 18 ottobre 1907
+
 La Seconda Conferenza Internazionale per la Pace, proposta dapprima dal Presidente
 degli Stati Uniti d’America, essendo stata, per invito di Sua Maestà l’Imperatore di
 Tutte le Russie, convocata da Sua Maestà la Regina dei Paesi Bassi, si è radunata il
@@ -1417,7 +1453,6 @@ fin d’ora una Convenzione in questo senso, le differenze di opinione che si so
 manifestate non hanno sorpassato il limite di una controversia giuridica, e che lavorando insieme durante quattro mesi, tutte le Potenze dei mondo non solo hanno
 imparato a comprendersi e a ravvicinarsi sempre più, ma hanno saputo altresì, durante la loro lunga collaborazione, sviluppare un sentimento altissimo del bene comune
 dell’umanità.
-Inoltre, la Conferenza ha accettato all’unanimità la seguente Risoluzione:
 
 16
 17
@@ -1435,10 +1470,11 @@ Questa Conv. è stata ratificata solamente dal Nicaragua e non è mai entrata in
 RS 0.515.22
 RS 0.515.104
 
-Convenzione dell’Aja del 1907
+Conv. dell’Aja del 1907
 
 0.193.212
 
+Inoltre, la Conferenza ha accettato all’unanimità la seguente Risoluzione:
 La Seconda Conferenza per la Pace conferma la Risoluzione accettata dalla Conferenza del 1899 circa la limitazione delle spese militari22; e considerando che le spese
 militari si sono considerevolmente accresciute dopo il detto anno in quasi tutti i
 paesi, la Conferenza dichiara che è grandemente desiderabile che i Governi riprendano lo studio serio di tale questione. Essa ha inoltre espresso i seguenti Voti:
