@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accord du 9 décembre 2002 instituant l'Agence de coopération et d'information pour le commerce international (ACICI) en tant qu'organisation intergouvernementale (avec annexe)"
 lang: "fr"
-version: "2008-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20081017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20081017-fr-pdf-a.pdf"
+version: "2009-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20090511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20090511-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20031
 Instrument de ratification déposé par la Suisse le 12 mars 2004
 Entré en vigueur pour la Suisse le 30 avril 2004
 
-(Etat le 19 octobre 2008)
+(Etat le 21 mai 2009)
 
 Les Parties au présent Accord,
 prenant note de l’importance grandissante du commerce international en tant que
@@ -85,14 +85,12 @@ politique commerciale et le système commercial multilatéral;
 politique commerciale, à se préparer en vue des négociations et des autres
 activités de l’OMC; et
 (c) en diffusant des informations et des analyses à l’intention des Membres participants sur les négociations, les activités en matière de politique commerciale multilatérale et la coopération technique et le renforcement des capacités liés au commerce dans le cadre de l’OMC, compte tenu des dispositions de l’art. 4.
+
 Art. 3
 
 Fonctions
 
 1. L’ACICI aura pour fonction:
-(a) d’observer les faits nouveaux intervenant dans l’évolution du système commercial multilatéral, les négociations et les autres travaux de l’OMC de
-façon à fournir des renseignements et des conseils à ce sujet aux Membres
-participants;
 
 2
 
@@ -100,6 +98,9 @@ Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
+(a) d’observer les faits nouveaux intervenant dans l’évolution du système commercial multilatéral, les négociations et les autres travaux de l’OMC de
+façon à fournir des renseignements et des conseils à ce sujet aux Membres
+participants;
 (b) de recueillir, d’analyser et de diffuser aux Membres, en anglais, français et
 espagnol, des renseignements sous forme de synthèse concernant les négociations et les autres travaux de l’OMC intéressant les Membres participants;
 (c) de fournir aux Membres participants, sur demande, une assistance et des
@@ -130,7 +131,6 @@ Membres
 fonds.
 2. Pourront devenir Membres participants de l’ACICI tous les pays en développement aux ressources limitées et les pays dont l’économie est en transition, y compris
 les petites économies vulnérables, les pays les moins avancés et les pays sans représentation permanente à Genève.
-
 3
 
 0.632.208
@@ -178,7 +178,6 @@ Membres participants et du Directeur exécutif es qualité. Les membres du Conse
 d’administration y siègeront à titre personnel et les candidats seront proposés en
 fonction de leurs qualifications professionnelles en ce qui concerne les questions
 intéressant l’OMC ou les relations commerciales internationales et questions de développement.
-
 4
 
 Agence de coopération et d'information pour le commerce international - Ac.
@@ -326,13 +325,14 @@ consensus.
 3. Tout Membre pourra, à tout moment, se retirer du présent Accord en avisant le
 dépositaire par écrit. Le dépositaire informera le Directeur exécutif et les Membres
 de l’ACICI d’un tel avis. Le retrait prendra effet le 30e jour suivant la date à laquelle
-l’avis aura été reçu par le dépositaire. L’obligation pour un Membre bailleur de
+
 7
 
 0.632.208
 
 Tarifs douaniers
 
+l’avis aura été reçu par le dépositaire. L’obligation pour un Membre bailleur de
 fonds de verser les contributions convenues pour la période quinquennale en cours
 ne sera pas affectée par le retrait de ce membre du présent Accord.
 4. Le Conseil des représentants, dans le contexte de l’examen des besoins financiers
@@ -365,19 +365,20 @@ vigueur conformément au par. 2 du présent article et avant la date indiquée a
 de cet article, l’Accord entrera en vigueur le 30e jour suivant la date à laquelle instrument de ratification, d’acceptation ou d’approbation aura été déposé.
 4. Les dates indiquées au par. 1 pourront être reportées par la voie d’une décision
 consensuelle du Conseil des représentants.
+
+8
+
+Agence de coopération et d'information pour le commerce international - Ac.
+
 Art. 17
+
+0.632.208
 
 Accession
 
 1. Après la date de son entrée en vigueur, le présent Accord sera ouvert à
 l’accession des Membres de l’OMC et de tous Etats ou territoires douaniers distincts
 accédant à l’OMC qui n’auront pas signé cet Accord durant la période indiquée au
-8
-
-Agence de coopération et d'information pour le commerce international - Ac.
-
-0.632.208
-
 par. 1 de l’art. 16 ou qui n’auront pas déposé leurs instruments de ratification,
 d’acceptation ou d’approbation avant la date indiquée au par. 1 de l’art. 16.
 2. Tout autre Etat ou territoire douanier distinct pourra accéder au présent Accord à
@@ -472,7 +473,7 @@ Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
-Champ d’application le 19 octobre 20084
+Champ d’application le 21 mai 20094
 Etats parties
 
 Ratification
@@ -500,10 +501,10 @@ Cuba
 Dominique
 Equateur
 Ethiopie
-Finlande
 Gabon
 Gambie
 Géorgie
+Grenade
 Guatemala
 Guinée
 Guinée-Bissau
@@ -520,7 +521,6 @@ Mali
 Maroc
 Maurice
 Mauritanie
-Moldova
 
 22 décembre
 10 janvier
@@ -539,10 +539,10 @@ Moldova
 19 octobre
 11 novembre
 9 décembre
-4 février
 10 mai
 24 novembre
 10 avril
+19 janvier
 13 décembre
 20 octobre
 25 juin
@@ -559,7 +559,6 @@ Moldova
 14 juin
 24 mars
 23 juillet
-17 décembre
 
 21 janvier
 30 avril
@@ -578,10 +577,10 @@ Moldova
 18 novembre
 11 décembre
 30 avril
-6 mars
 9 juin
 30 avril
 10 mai
+18 février
 12 janvier
 30 avril
 25 juillet
@@ -598,7 +597,6 @@ Moldova
 14 juillet
 30 avril
 30 avril
-16 janvier
 
 4
 
@@ -619,10 +617,10 @@ Moldova
 2005 A
 2005
 2002 Si
-2005
 2006 A
 2003 Si
 2006 A
+2009 A
 2004 Si
 2003 Si
 2008 A
@@ -639,7 +637,6 @@ Moldova
 2005 A
 2003 Si
 2003 Si
-2004
 
 2005
 2004
@@ -658,10 +655,10 @@ Moldova
 2005
 2005
 2004
-2005
 2006
 2004
 2006
+2009
 2005
 2004
 2008
@@ -678,7 +675,6 @@ Moldova
 2005
 2004
 2004
-2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -697,6 +693,7 @@ Signature sans
 réserve de ratification
 (Si)
 
+Moldova
 Mongolie
 Monténégro
 Mozambique
@@ -716,6 +713,7 @@ Sri Lanka
 Suède
 Suisse
 Suriname
+Taïwan (Taipei chinois)a
 Tchad
 Togo
 Trinité-et-Tobago
@@ -724,6 +722,7 @@ Vanuatu
 Yémen
 Zambie
 
+17 décembre
 18 mars
 2 juin
 11 mars
@@ -743,6 +742,7 @@ Zambie
 20 décembre
 12 mars
 20 juillet
+21 avril
 28 avril
 9 décembre
 28 février
@@ -751,10 +751,13 @@ Zambie
 25 mars
 9 décembre
 
+a
+
 12
 
 Entrée en vigueur
 
+2004
 2005
 2005 A
 2004 Si
@@ -774,6 +777,7 @@ Entrée en vigueur
 2002
 2004
 2007 A
+2009 A
 2004 Si
 2002 Si
 2007 A
@@ -782,6 +786,7 @@ Entrée en vigueur
 2003 Si
 2002 Si
 
+16 janvier
 17 avril
 2 juillet
 30 avril
@@ -801,6 +806,7 @@ Entrée en vigueur
 30 avril
 30 avril
 19 août
+21 mai
 28 mai
 30 avril
 30 mars
@@ -809,6 +815,9 @@ Entrée en vigueur
 30 avril
 30 avril
 
+Accession du territoire douanier distinct de Taiwan, Penghu, Kinmen et Matsu.
+
+2005
 2005
 2005
 2004
@@ -828,6 +837,7 @@ Entrée en vigueur
 2004
 2004
 2007
+2009
 2004
 2004
 2007

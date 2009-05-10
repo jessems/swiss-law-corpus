@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accordo del 9 dicembre 2002 che istituisce in organizzazione intergovernativa l'Agenzia di cooperazione e d'informazione per il commercio internazionale (ACICI) (con all.)"
 lang: "it"
-version: "2008-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20081017/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20081017-it-pdf-a.pdf"
+version: "2009-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20090511/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20090511-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 12 marzo 2004
 Entrato in vigore per la Svizzera il 30 aprile 2004
 
-(Stato 19 ottobre 2008)
+(Stato 21 maggio 2009)
 
 Le Parti al presente Accordo
 prendendo atto dell’importanza crescente del commercio internazionale quale motore
@@ -153,7 +153,8 @@ Art. 6
 
 Struttura dell’ACICI
 
-L’ACICI è gestita da un Consiglio dei rappresentanti, da un Consiglio d’amministrazione e da un Segretariato con a capo un Direttore esecutivo.
+L’ACICI è gestita da un Consiglio dei rappresentanti, da un Consiglio
+d’amministrazione e da un Segretariato con a capo un Direttore esecutivo.
 
 3
 
@@ -213,7 +214,8 @@ Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 (g) designare il direttore esecutivo d’intesa con i Membri;
 (h) sottoporre per esame al Consiglio dei rappresentanti regolamenti su:
 (i) le procedure del Consiglio d’amministrazione,
-(ii) gli obblighi e le condizioni d’impiego del direttore esecutivo, dei Membri del personale dell’ACICI e dei consulenti assunti dall’ACICI;
+(ii) gli obblighi e le condizioni d’impiego del direttore esecutivo, dei
+Membri del personale dell’ACICI e dei consulenti assunti dall’ACICI;
 (iii) il regolamento e le procedure finanziarie.
 Art. 9
 
@@ -483,7 +485,7 @@ Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 
 0.632.208
 
-Campo d'applicazione il 19 ottobre 20085
+Campo d'applicazione il 21 maggio 20095
 Stati partecipanti
 
 Ratifica
@@ -510,12 +512,12 @@ Dominica
 Dominicana, Repubblica
 Ecuador
 Etiopia
-Finlandia
 Gabon
 Gambia
 Georgia
 Giamaica
 Giordania
+Grenada
 Guatemala
 Guinea
 Guinea-Bissau
@@ -550,12 +552,12 @@ Maurizio
 9 dicembre
 11 novembre
 9 dicembre
-4 febbraio
 10 maggio
 24 novembre
 10 aprile
 23 dicembre
 7 luglio
+19 gennaio
 13 dicembre
 20 ottobre
 25 giugno
@@ -594,12 +596,12 @@ Entrata in vigore
 2002 F
 2005
 2002 F
-2005
 2006 A
 2003 F
 2006 A
 2004 F
 2003 F
+2009 A
 2004 F
 2003 F
 2008 A
@@ -634,12 +636,12 @@ Entrata in vigore
 30 aprile
 11 dicembre
 30 aprile
-6 marzo
 9 giugno
 30 aprile
 10 maggio
 22 gennaio
 30 aprile
+18 febbraio
 12 gennaio
 30 aprile
 25 luglio
@@ -674,12 +676,12 @@ Entrata in vigore
 2004
 2005
 2004
-2005
 2006
 2004
 2006
 2005
 2004
+2009
 2005
 2004
 2008
@@ -729,6 +731,7 @@ Sudan
 Suriname
 Svezia
 Svizzera
+Taiwan (Taipei cinese)a
 Togo
 Trinidad e Tobago
 Tunisia
@@ -755,6 +758,7 @@ Zambia
 20 luglio
 20 dicembre
 12 marzo
+21 aprile
 9 dicembre
 28 febbraio
 12 luglio
@@ -763,7 +767,7 @@ Zambia
 25 marzo
 9 dicembre
 
-12
+a
 
 Entrata in vigore
 
@@ -785,6 +789,7 @@ Entrata in vigore
 2007 A
 2002
 2004
+2009 A
 2002 F
 2007 A
 2006
@@ -811,6 +816,7 @@ Entrata in vigore
 19 agosto
 30 aprile
 30 aprile
+21 maggio
 30 aprile
 30 marzo
 11 agosto
@@ -818,6 +824,10 @@ Entrata in vigore
 30 aprile
 30 aprile
 30 aprile
+
+Adesione del territorio doganale distinto di Taiwan Penghu, Kinmen e Matsu.
+
+12
 
 2005
 2005
@@ -837,6 +847,7 @@ Entrata in vigore
 2007
 2004
 2004
+2009
 2004
 2007
 2006
