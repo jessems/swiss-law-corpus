@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Übereinkommen vom 9. Dezember 2002 zur Gründung der Agentur für Internationale Handelsinformation und -kooperation (AITIC) als zwischenstaatliche Organisation (mit Anhang)"
 lang: "de"
-version: "2008-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20081017/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20081017-de-pdf-a.pdf"
+version: "2009-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20090511/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20090511-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. März 2004
 In Kraft getreten für die Schweiz am 30. April 2004
 
-(Stand am 19. Oktober 2008)
+(Stand am 21. Mai 2009)
 
 Die Parteien an diesem Übereinkommen,
 in Anbetracht der zunehmenden Bedeutung des internationalen Handels als Motor
@@ -41,7 +41,8 @@ haben, sich wirksam an der WTO zu beteiligen, insbesondere, wenn sie in Genf
 keine Vertretung haben,
 in Erwiderung auf das dringende Bedürfnis und den Wunsch dieser Länder mit
 begrenzten Mitteln nach handelsbezogener technischer Zusammenarbeit und Stärkung von Fähigkeiten im Hinblick auf ihre wirksame Beteiligung am WTO-Arbeitsprogramm und -Verhandlungsprozess, und auf die Betonung dieser Bedürfnisse in
-der Ministererklärung von Doha, wie sie die Minister bei der vierten WTOMinisterkonferenz verabschiedeten und sie in Paragraph 38 des MonterreyKonsenses bekräftigt wurde, den die an der Internationalen Konferenz der Vereinten
+der Ministererklärung von Doha, wie sie die Minister bei der vierten WTO-Ministerkonferenz verabschiedeten und sie in Paragraph 38 des Monterrey-Konsenses
+bekräftigt wurde, den die an der Internationalen Konferenz der Vereinten Nationen
 
 AS 2004 3963; BBl 2003 1058
 1
@@ -58,8 +59,7 @@ SR 0.632.20
 
 Zolltarife
 
-Nationen zur Entwicklungsfinanzierung teilnehmenden Staats- und Regierungschefs
-verabschiedeten,
+zur Entwicklungsfinanzierung teilnehmenden Staats- und Regierungschefs verabschiedeten,
 in Anerkennung der Wirksamkeit der Hilfe, die die von der Schweiz finanzierte
 Agentur für Internationale Handelsinformation und -kooperation (AITIC) seit 1998
 an Länder mit begrenzten Mitteln leistet, der einzigartigen Rolle, die die AITIC bei
@@ -157,9 +157,8 @@ Art. 7
 
 Rat der Vertreter
 
-1. Der Rat der Vertreter, nachstehend Rat genannt, setzt sich zusammen aus Vertretern der Gebermitglieder und der Teilnehmenden Mitglieder. Der Rat wählt seinen
-Vorsitzenden und weitere Beamte. Der Rat tagt, wenn es angezeigt ist, mindestens
-einmal jährlich, um:
+1. Der Rat der Vertreter, nachstehend Rat genannt, setzt sich zusammen aus Vertretern der Gebermitglieder und der Teilnehmenden Mitglieder. Der Rat wählt
+seinen Vorsitzenden und weitere Beamte. Der Rat tagt, wenn es angezeigt ist, mindestens einmal jährlich, um:
 (a) die Leistung der AITIC regelmässig zu überprüfen und, soweit angezeigt, im
 Lichte eines Berichts des Exekutivdirektors die Ausrichtung ihrer weiteren
 Tätigkeit festzulegen;
@@ -457,7 +456,7 @@ Wechselkursen vom 12. Sept. 2002. Es handelt sich ausschliesslich um Richtwerte.
 
 Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
 
-Geltungsbereich am 19. Oktober 20085
+Geltungsbereich am 21. Mai 20095
 Vertragsstaaten
 
 Ratifikation
@@ -480,10 +479,10 @@ Burundi
 Dominica
 Dominikanische Republik
 Ecuador
-Finnland
 Gabun
 Gambia
 Georgien
+Grenada
 Guatemala
 Guinea
 Guinea-Bissau
@@ -525,13 +524,13 @@ Mauretanien
 2005 B
 9. Dezember 2002 U
 11. November 2005
-4. Februar
-2005
 10. Mai
 2006 B
 24. November 2003 U
 10. April
 2006 B
+19. Januar
+2009 B
 13. Dezember 2004 U
 20. Oktober
 2003 U
@@ -587,14 +586,14 @@ Mauretanien
 30. April
 2004
 11. Dezember 2005
-6. März
-2005
 9. Juni
 2006
 30. April
 2004
 10. Mai
 2006
+18. Februar
+2009
 12. Januar
 2005
 30. April
@@ -675,6 +674,7 @@ Sri Lanka
 St. Lucia
 Sudan
 Suriname
+Taiwan (Chinesisches Taipei)a
 Togo
 Trinidad und Tobago
 Tschad
@@ -716,6 +716,8 @@ Zentralafrikanische Republik
 19. September 2008
 20. Juli
 2007 B
+21. April
+2009 B
 9. Dezember 2002 U
 28. Februar
 2007 B
@@ -747,6 +749,7 @@ Zentralafrikanische Republik
 21. Juli
 19. Oktober
 19. August
+21. Mai
 30. April
 30. März
 28. Mai
@@ -755,7 +758,11 @@ Zentralafrikanische Republik
 30. April
 29. April
 
+a
+
 12
+
+Beitritt des gesonderten Zollgebiets Taiwan, Penghu, Kinmen und Matsu.
 
 2004
 2005
@@ -776,6 +783,7 @@ Zentralafrikanische Republik
 2005
 2008
 2007
+2009
 2004
 2007
 2004
