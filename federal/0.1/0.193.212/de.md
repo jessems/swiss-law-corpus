@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte)"
 lang: "de"
-version: "2006-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20060109/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20060109-de-pdf-a.pdf"
+version: "2009-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20090511/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-305_271_293-20090511-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. April 19102
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910
 In Kraft getreten für die Schweiz am 11. Juli 19 10
 
-(Stand am 28. Februar 2006)
+(Stand am 11. Mai 2009)
 
 Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der
 Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik;
@@ -159,7 +159,15 @@ die Vertragsmächte es für nützlich und wünschenswert, dass die Parteien, die
 auf diplomatischem Wege nicht haben einigen können, soweit es die Umstände
 gestatten, eine internationale Untersuchungskommission einsetzen mit dem Auftrage, die Lösung dieser Streitigkeiten zu erleichtern, indem sie durch eine unparteiische und gewissenhafte Prüfung die Tatfragen aufkläre.
 Art. 10
-Die internationalen Untersuchungskommissionen werden durch besonderes Abkommen der streitenden Teile gebildet.
+Die internationalen Untersuchungskommissionen
+Abkommen der streitenden Teile gebildet.
+
+werden
+
+durch
+
+besonderes
+
 Das Untersuchungsabkommen gibt die zu untersuchenden Tatsachen an; es
 bestimmt die Art und die Frist, in denen die Kommission gebildet wird, sowie den
 Umfang der Befugnisse der Kommissare.
@@ -342,6 +350,8 @@ haben beseitigt werden können.
 Demzufolge wäre es wünschenswert, dass bei Streitigkeiten über die vorerwähnten
 Fragen die Vertragsmächte eintretendenfalles die Schiedssprechung anrufen, soweit
 es die Umstände gestatten.
+Art. 39
+Schiedsabkommen werden für bereits entstandene oder für etwa entstehende Streitverhältnisse abgeschlossen.
 
 9
 
@@ -349,8 +359,6 @@ es die Umstände gestatten.
 
 Regelung internationaler Streitigkeiten
 
-Art. 39
-Schiedsabkommen werden für bereits entstandene oder für etwa entstehende Streitverhältnisse abgeschlossen.
 Sie können sich auf alle Streitigkeiten oder nur auf Streitigkeiten einer bestimmten
 Art beziehen.
 Art. 40
@@ -382,6 +390,8 @@ Die Vertragsmächte machen sich anheischig, dem Büro möglichst bald beglaubigt
 Abschrift einer jeden zwischen ihnen getroffenen Schiedsabrede sowie eines jeden
 Schiedsspruchs mitzuteilen, der sie betrifft und durch besondere Schiedsgerichte
 erlassen ist.
+Sie machen sich anheischig, dem Büro ebenso die Gesetze, allgemeinen Anordnungen und Urkunden mitzuteilen, die gegebenenfalles die Vollziehung der von dem
+Schiedshof erlassenen Sprüche dartun.
 
 10
 
@@ -389,8 +399,6 @@ Haager Abkommen von 1907
 
 0.193.212
 
-Sie machen sich anheischig, dem Büro ebenso die Gesetze, allgemeinen Anordnungen und Urkunden mitzuteilen, die gegebenenfalles die Vollziehung der von dem
-Schiedshof erlassenen Sprüche dartun.
 Art. 44
 Jede Vertragsmacht benennt höchstens vier Personen von anerkannter Sachkunde in
 Fragen des Völkerrechts, die sich der höchsten sittlichen Achtung erfreuen und
@@ -423,6 +431,8 @@ Macht, und die Wahl des Obmanns erfolgt durch die so bezeichneten Mächte in
 Können sich diese beiden Mächte binnen zwei Monaten nicht einigen, so schlägt
 jede von ihnen zwei Personen vor, die aus der Liste der Mitglieder des ständigen
 Schiedshofs, mit Ausnahme der von den Parteien benannten Mitglieder, genommen
+und nicht Staatsangehörige einer von ihnen sind. Das Los bestimmt, welche unter
+den so vorgeschlagenen Personen der Obmann sein soll.
 
 11
 
@@ -430,8 +440,6 @@ Schiedshofs, mit Ausnahme der von den Parteien benannten Mitglieder, genommen
 
 Regelung internationaler Streitigkeiten
 
-und nicht Staatsangehörige einer von ihnen sind. Das Los bestimmt, welche unter
-den so vorgeschlagenen Personen der Obmann sein soll.
 Art. 46
 Sobald das Schiedsgericht gebildet ist, teilen die Parteien dem Büro ihren Entschluss, sich an den Schiedshof zu wenden, den Wortlaut ihres Schiedsvertrages und
 die Namen der Schiedsrichter mit.
@@ -458,13 +466,6 @@ Im Falle eines Streites zwischen zwei Mächten kann stets eine jede von ihnen an
 internationale Büro eine Note richten, worin sie erklärt, dass sie bereit sei, den
 Streitfall einem Schiedsgericht zu unterbreiten.
 Das Büro hat die Erklärung sogleich zur Kenntnis der andern Macht zu bringen.
-
-12
-
-Haager Abkommen von 1907
-
-0.193.212
-
 Art. 49
 Der ständige Verwaltungsrat, der aus den im Haag beglaubigten diplomatischen
 Vertretern der Vertragsmächte und dem niederländischen Minister der auswärtigen
@@ -472,13 +473,19 @@ Angelegenheiten als Vorsitzendem besteht, hat das internationale Büro unter sei
 Leitung und Aufsicht.
 Der Verwaltungsrat erlässt seine Geschäftsordnung sowie alle sonst notwendigen
 allgemeinen Anordnungen.
+
+12
+
+Haager Abkommen von 1907
+
+0.193.212
+
 Er entscheidet alle Verwaltungsfragen, die sich etwa in Beziehung auf den
 Geschäftsgang des Schiedshofes erheben.
 Er hat volle Befugnis, die Beamten und Angestellten des Büros zu ernennen, ihres
 Dienstes vorläufig zu entheben oder zu entlassen.
 Er setzt die Gehälter und Löhne fest und beaufsichtigt das Kassenwesen.
-Die Anwesenheit von neun Mitgliedern in den ordnungsmässig berufenen Versammlungen genügt zur gültigen Beratung des Verwaltungsrates. Die Beschlussfassung
-erfolgt nach Stimmenmehrheit.
+Die Anwesenheit von neun Mitgliedern in den ordnungsmässig berufenen Versammlungen genügt zur gültigen Beratung des Verwaltungsrates. Die Beschlussfassung erfolgt nach Stimmenmehrheit.
 Der Verwaltungsrat teilt die von ihm genehmigten allgemeinen Anordnungen unverzüglich den Vertragsmächten mit. Er legt ihnen jährlich einen Bericht vor über die
 Arbeiten des Schiedshofes, über den Gang der Verwaltungsgeschäfte und über die
 Ausgaben. Der Bericht enthält ferner eine Zusammenstellung des wesentlichen
@@ -496,7 +503,13 @@ folgende Bestimmungen festgestellt, die auf das Schiedsverfahren Anwendung
 finden sollen, soweit nicht die Parteien über andere Bestimmungen übereingekommen sind.
 Art. 52
 Die Mächte, welche die Schiedssprechung anrufen, unterzeichnen einen Schiedsvertrag, worin der Streitgegenstand, die Frist für die Ernennung der Schiedsrichter, die
-Form, die Reihenfolge und die Fristen für die im Artikel 63 vorgesehenen Mitteilun-
+Form, die Reihenfolge und die Fristen für die im Artikel 63 vorgesehenen Mitteilungen sowie die Höhe des von jeder Partei als Kostenvorschuss zu hinterlegenden
+Betrages bestimmt werden.
+Der Schiedsvertrag bestimmt gegebenenfalles ferner die Art der Ernennung der
+Schiedsrichter, alle etwaigen besonderen Befugnisse des Schiedsgerichts, dessen
+Sitz, die Sprache, deren es sich bedienen wird, und die Sprachen, deren Gebrauch
+vor ihm gestattet sein soll, sowie überhaupt alle Punkte, worüber die Parteien sich
+geeinigt haben.
 
 13
 
@@ -504,13 +517,6 @@ Form, die Reihenfolge und die Fristen für die im Artikel 63 vorgesehenen Mittei
 
 Regelung internationaler Streitigkeiten
 
-gen sowie die Höhe des von jeder Partei als Kostenvorschuss zu hinterlegenden
-Betrages bestimmt werden.
-Der Schiedsvertrag bestimmt gegebenenfalles ferner die Art der Ernennung der
-Schiedsrichter, alle etwaigen besonderen Befugnisse des Schiedsgerichts, dessen
-Sitz, die Sprache, deren es sich bedienen wird, und die Sprachen, deren Gebrauch
-vor ihm gestattet sein soll, sowie überhaupt alle Punkte, worüber die Parteien sich
-geeinigt haben.
 Art. 53
 Der ständige Schiedshof ist für die Feststellung des Schiedsvertrages zuständig,
 wenn die Parteien darin einig sind, sie ihm zu überlassen.
@@ -542,6 +548,11 @@ Das fünfte Mitglied ist von Rechts wegen Vorsitzender der Kommission.
 Art. 55
 Das Schiedsrichteramt kann einem einzigen Schiedsrichter oder mehreren Schiedsrichtern übertragen werden, die von den Parteien nach ihrem Belieben ernannt oder
 von ihnen unter den Mitgliedern des durch dieses Abkommen festgesetzten ständigen Schiedshofes gewählt werden.
+In Ermangelung einer Bildung des Schiedsgerichtes durch Verständigung der Parteien wird in der im Artikel 45 Absätze 3–6 angegebenen Weise verfahren.
+Art. 56
+Wird ein Souverän oder ein sonstiges Staatsoberhaupt zum Schiedsrichter gewählt,
+so wird das Schiedsverfahren von ihm geregelt.
+
 3
 
 14
@@ -552,10 +563,6 @@ Haager Abkommen von 1907
 
 0.193.212
 
-In Ermangelung einer Bildung des Schiedsgerichtes durch Verständigung der Parteien wird in der im Artikel 45 Absätze 3–6 angegebenen Weise verfahren.
-Art. 56
-Wird ein Souverän oder ein sonstiges Staatsoberhaupt zum Schiedsrichter gewählt,
-so wird das Schiedsverfahren von ihm geregelt.
 Art. 57
 Der Obmann ist von Rechts wegen Vorsitzender des Schiedsgerichts.
 Gehört dem Schiedsgericht kein Obmann an, so ernennt es selbst seinen Vorsitzenden.
@@ -579,6 +586,12 @@ darüber durch das Schiedsgericht entschieden.
 Art. 62
 Die Parteien haben das Recht, bei dem Schiedsgericht besondere Agenten zu bestellen mit der Aufgabe, zwischen ihnen und dem Schiedsgericht als Mittelspersonen zu
 dienen.
+Sie sind ausserdem berechtigt, mit der Wahrnehmung ihrer Rechte und Interessen
+vor dem Schiedsgericht Rechtsbeistände oder Anwälte zu betrauen, die zu diesem
+Zwecke von ihnen bestellt werden.
+Die Mitglieder des ständigen Schiedshofes dürfen als Agenten, Rechtsbeistände oder
+Anwälte nur zugunsten der Macht tätig sein, die sie zu Mitgliedern des Schiedshofes
+ernannt hat.
 
 15
 
@@ -586,12 +599,6 @@ dienen.
 
 Regelung internationaler Streitigkeiten
 
-Sie sind ausserdem berechtigt, mit der Wahrnehmung ihrer Rechte und Interessen
-vor dem Schiedsgericht Rechtsbeistände oder Anwälte zu betrauen, die zu diesem
-Zwecke von ihnen bestellt werden.
-Die Mitglieder des ständigen Schiedshofes dürfen als Agenten, Rechtsbeistände oder
-Anwälte nur zugunsten der Macht tätig sein, die sie zu Mitgliedern des Schiedshofes
-ernannt hat.
 Art. 63
 Das Schiedsverfahren zerfällt regelmässig in zwei gesonderte Abschnitte: das
 schriftliche Vorverfahren und die Verhandlung.
@@ -613,13 +620,6 @@ Sie erfolgt öffentlich nur, wenn ein Beschluss des Schiedsgerichts mit Zustimmu
 der Parteien dahin ergeht.
 Über die Verhandlung wird ein Protokoll aufgenommen von Sekretären, die der
 Vorsitzende ernennt. Dieses Protokoll wird vom Vorsitzenden und einem der Sekretäre unterzeichnet; es hat allein öffentliche Beweiskraft.
-
-16
-
-Haager Abkommen von 1907
-
-0.193.212
-
 Art. 67
 Nach dem Schlusse des Vorverfahrens ist das Schiedsgericht befugt, alle neuen
 Aktenstücke oder Urkunden von der Verhandlung auszuschliessen, die ihm etwa
@@ -628,6 +628,12 @@ Art. 68
 Dem Schiedsgerichte steht es jedoch frei, neue Aktenstücke oder Urkunden, auf
 welche etwa die Agenten oder Rechtsbeistände der Parteien seine Aufmerksamkeit
 lenken, in Betracht zu ziehen.
+16
+
+Haager Abkommen von 1907
+
+0.193.212
+
 In diesem Falle ist das Schiedsgericht befugt, die Vorlegung dieser Aktenstücke oder
 Urkunden zu verlangen, unbeschadet der Verpflichtung, der Gegenpartei davon
 Kenntnis zu geben.
@@ -640,8 +646,7 @@ Die Agenten und die Rechtsbeistände der Parteien sind befugt, beim Schiedsgeric
 mündlich alle Rechtsbehelfe vorzubringen, die sie zur Verteidigung ihrer Sache für
 nützlich halten.
 Art. 71
-Sie haben das Recht, Einreden sowie einen Zwischenstreit zu erheben. Die Entscheidungen des Schiedsgerichts über diese Punkte sind endgültig und können zu
-weiteren Erörterungen nicht Anlass geben.
+Sie haben das Recht, Einreden sowie einen Zwischenstreit zu erheben. Die Entscheidungen des Schiedsgerichts über diese Punkte sind endgültig und können zu weiteren Erörterungen nicht Anlass geben.
 Art. 72
 Die Mitglieder des Schiedsgerichts sind befugt, an die Agenten und die Rechtsbeistände der Parteien Fragen zu richten und von ihnen Aufklärungen über zweifelhafte
 Punkte zu verlangen.
@@ -651,6 +656,11 @@ ganzen Schiedsgerichts oder seiner einzelnen Mitglieder angesehen werden.
 Art. 73
 Das Schiedsgericht ist befugt, seine Zuständigkeit zu bestimmen, indem es den
 Schiedsvertrag sowie die sonstigen Aktenstücke und Urkunden, die für den Gegenstand angeführt werden können, auslegt und die Grundsätze des Rechtes anwendet.
+Art. 74
+Dem Schiedsgericht steht es zu, auf das Verfahren sich beziehende Anordnungen zur
+Leitung der Streitsache zu erlassen, die Formen, die Reihenfolge und die Fristen zu
+bestimmen, in denen jede Partei ihre Schlussanträge zu stellen hat, und zu allen
+Förmlichkeiten zu schreiten, welche die Beweisaufnahme mit sich bringt.
 
 17
 
@@ -658,11 +668,6 @@ Schiedsvertrag sowie die sonstigen Aktenstücke und Urkunden, die für den Gegen
 
 Regelung internationaler Streitigkeiten
 
-Art. 74
-Dem Schiedsgericht steht es zu, auf das Verfahren sich beziehende Anordnungen zur
-Leitung der Streitsache zu erlassen, die Formen, die Reihenfolge und die Fristen zu
-bestimmen, in denen jede Partei ihre Schlussanträge zu stellen hat, und zu allen
-Förmlichkeiten zu schreiten, welche die Beweisaufnahme mit sich bringt.
 Art. 75
 Die Parteien verpflichten sich, dem Schiedsgericht in dem weitesten Umfange, den
 sie für möglich halten, alle für die Entscheidung der Streitigkeit notwendigen Mittel
@@ -690,6 +695,9 @@ Der Schiedsspruch ist mit Gründen zu versehen. Er enthält die Namen der Schied
 Art. 80
 Der Schiedsspruch wird in öffentlicher Sitzung des Schiedsgerichts in Gegenwart
 oder nach gehöriger Ladung der Agenten und Rechtsbeistände der Parteien verlesen.
+Art. 81
+Der gehörig verkündete und den Agenten der Parteien zugestellte Schiedsspruch
+entscheidet das Streitverhältnis endgültig und mit Ausschliessung der Berufung.
 
 18
 
@@ -697,9 +705,6 @@ Haager Abkommen von 1907
 
 0.193.212
 
-Art. 81
-Der gehörig verkündete und den Agenten der Parteien zugestellte Schiedsspruch
-entscheidet das Streitverhältnis endgültig und mit Ausschliessung der Berufung.
 Art. 82
 Alle Streitfragen, die etwa zwischen den Parteien wegen der Auslegung und der
 Ausführung des Schiedsspruchs entstehen, unterliegen, unbeschadet anderweitiger
@@ -717,19 +722,13 @@ Der Schiedsvertrag bestimmt die Frist, innerhalb deren der Nachprüfungsantrag
 gestellt werden muss.
 Art. 84
 Der Schiedsspruch bindet nur die streitenden Parteien.
-Wenn es sich um die Auslegung eines Abkommens handelt, an dem sich noch andere Mächte beteiligt haben als die streitenden Teile, so benachrichtigen diese rechtzeitig alle Signatarmächte. Jede dieser Mächte hat das Recht, sich an der Streitsache zu
-beteiligen. Wenn eine oder mehrere von ihnen von dieser Berechtigung Gebrauch
+Wenn es sich um die Auslegung eines Abkommens handelt, an dem sich noch andere Mächte beteiligt haben als die streitenden Teile, so benachrichtigen diese rechtzeitig alle Signatarmächte. Jede dieser Mächte hat das Recht, sich an der Streitsache
+zu beteiligen. Wenn eine oder mehrere von ihnen von dieser Berechtigung Gebrauch
 gemacht haben, so ist die in dem Schiedsspruch enthaltene Auslegung auch für sie
 bindend.
 Art. 85
 Jede Partei trägt ihre eigenen Kosten selbst und die Kosten des Schiedsgerichts zu
 gleichem Anteile.
-
-19
-
-0.193.212
-
-Regelung internationaler Streitigkeiten
 
 IV. Kapitel
 Abgekürztes Schiedsverfahren
@@ -737,6 +736,12 @@ Art. 86
 Um die schiedsrichterliche Erledigung von Streitigkeiten zu erleichtern, die ihrer
 Natur nach ein abgekürztes Verfahren gestatten, stellen die Vertragsmächte die
 nachstehenden Regeln auf, die befolgt werden sollen, soweit nicht abweichende
+19
+
+0.193.212
+
+Regelung internationaler Streitigkeiten
+
 Abmachungen bestehen, und unter dem Vorbehalte, dass geeignetenfalls die nicht
 widersprechenden Bestimmungen des dritten Kapitels zur Anwendung kommen.
 Art. 87
@@ -760,18 +765,23 @@ Erscheinen von Zeugen und Sachverständigen zu verlangen. Das Schiedsgericht ist
 seinerseits befugt, von den Agenten der beiden Parteien sowie von den Sachverständigen und Zeugen, deren Erscheinen es für nützlich hält, mündliche Aufklärungen
 zu verlangen.
 
-20
-
-Haager Abkommen von 1907
-
-0.193.212
-
 Fünfter Titel
 Schlussbestimmungen
 Art. 91
 Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den
 Vertragsmächten an die Stelle des Abkommens vom 29. Juli 18994 zur friedlichen
 Erledigung internationaler Streitfälle.
+
+4
+
+20
+
+SR 0.193.211
+
+Haager Abkommen von 1907
+
+0.193.212
+
 Art. 92
 Dieses Abkommen soll möglichst bald ratifiziert werden.
 Die Ratifikationsurkunden sollen im Haag hinterlegt werden.
@@ -796,10 +806,12 @@ Art. 94
 Die Bedingungen, unter denen die zur zweiten Friedenskonferenz nicht eingeladenen
 Mächte diesem Abkommen beitreten können, sollen den Gegenstand einer späteren
 Verständigung zwischen den Vertragsmächten bilden.
-
-4
-
-SR 0.193.211
+Art. 95
+Dieses Abkommen wird wirksam für die Mächte, die an der ersten Hinterlegung von
+Ratifikationsurkunden teilgenommen haben, sechzig Tage nach dem Tage, an dem
+das Protokoll über diese Hinterlegung aufgenommen worden ist, und für die später
+ratifizierenden oder beitretenden Mächte sechzig Tage, nachdem die Regierung der
+Niederlande die Anzeige von ihrer Ratifikation oder von ihrem Beitritt erhalten hat.
 
 21
 
@@ -807,12 +819,6 @@ SR 0.193.211
 
 Regelung internationaler Streitigkeiten
 
-Art. 95
-Dieses Abkommen wird wirksam für die Mächte, die an der ersten Hinterlegung von
-Ratifikationsurkunden teilgenommen haben, sechzig Tage nach dem Tage, an dem
-das Protokoll über diese Hinterlegung aufgenommen worden ist, und für die später
-ratifizierenden oder beitretenden Mächte sechzig Tage, nachdem die Regierung der
-Niederlande die Anzeige von ihrer Ratifikation oder von ihrem Beitritt erhalten hat.
 Art. 96
 Sollte eine der Vertragsmächte dieses Abkommen kündigen wollen, so soll die
 Kündigung schriftlich der Regierung der Niederlande erklärt werden, die unverzüglich beglaubigte Abschrift der Erklärung allen anderen Mächten mitteilt und ihnen
@@ -838,7 +844,7 @@ bleiben soll und wovon beglaubigte Abschriften den Vertragsmächten auf diplomat
 
 Haager Abkommen von 1907
 
-Geltungsbereich am 9. Januar 20065
+Geltungsbereich am 11. Mai 20095
 Vertragsstaaten
 
 Ratifikation
@@ -849,10 +855,13 @@ Nachfolgeerklärung
 Inkrafttreten
 
 Ägypten
+Äthiopien
 Australien
+Bahrain
 Belarus
 Belgien
 Belize
+Benin
 Bolivien
 Brasilien*
 Bulgarien*
@@ -873,7 +882,7 @@ Guyana
 Haiti
 Honduras
 Irak*
-Irland*
+Irland
 Island
 Israel
 Japan*
@@ -882,18 +891,21 @@ Kambodscha
 Kamerun
 Kanada
 Katar
-Kirgisistan
-Kolumbien
-Kongo (Kinshasa)
-Korea (Süd-)
+Kenia
 
 5. September 1968 B
+30. Juli
+2003 B
 23. Dezember 1996 B
+30. Juni
+2008 B
 4. Juni
 1962 B
 8. August
 1910
 22. November 2002 B
+18. Juli
+2005 B
 27. November 1909
 5. Januar
 1914
@@ -941,23 +953,22 @@ Korea (Süd-)
 1994
 3. Oktober
 2005 B
-4. Juni
-1992 N
-16. Januar
-1997
-25. März
-1961 B
-23. Dezember 1999 B
+12. April
+2006 B
 
 4. November 1968
+28. September 2003
 21. Februar
 1997
+29. August
+2008
 4. Juni
 1962
 7. Oktober
 1910
 21. Januar
 2003
+16. September 2005
 26. Januar
 1910
 6. März
@@ -1011,19 +1022,13 @@ Korea (Süd-)
 9. Juli
 1994
 2. Dezember 2005
-31. August
-1991
-17. März
-1997
-25. März
-1961
-21. Februar
-2000
+11. Juni
+2006
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 23
 
@@ -1040,6 +1045,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kirgisistan
+Kolumbien
+Kongo (Kinshasa)
+Korea (Süd-)
 Kuba
 Kuwait
 Laos
@@ -1079,11 +1088,14 @@ Sudan
 Suriname
 Swasiland
 Thailand
-Togo
-Tschechische Republik
-Uganda
-Ukraine
 
+4. Juni
+1992 N
+16. Januar
+1997
+25. März
+1961 B
+23. Dezember 1999 B
 22. Februar
 1912
 16. Juli
@@ -1148,15 +1160,15 @@ Ukraine
 1970 B
 12. März
 1910
-18. Oktober
-2004 B
-11. Oktober
-1993 N
-1. März
-1966 B
-4. April
-1962 B
 
+31. August
+1991
+17. März
+1997
+25. März
+1961
+21. Februar
+2000
 22. April
 1912
 14. September 2003
@@ -1221,13 +1233,6 @@ Ukraine
 25. Dezember 1970
 11. Mai
 1910
-17. Dezember 2004
-1. Januar
-1993
-30. April
-1966
-4. April
-1962
 
 24
 
@@ -1244,15 +1249,38 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Togo
+Tschechische Republik
+Uganda
+Ukraine
+Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+18. Oktober
+2004 B
+11. Oktober
+1993 N
+1. März
+1966 B
+4. April
+1962 B
+6. November 2008 B
 27. November 1909
 13. August
 1970
 13. September 1993 B
 
+17. Dezember 2004
+1. Januar
+1993
+30. April
+1966
+4. April
+1962
+5. Januar
+2009
 26. Januar
 1910
 12. Oktober
@@ -1262,9 +1290,9 @@ Zypern
 *
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden, mit Ausnahme des Vorbehaltes der Schweiz,
-in der AS nicht veröffentlicht. Die Texte können bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+der Schweiz. Die Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
 
 Vorbehalt
 Schweiz6
@@ -1272,7 +1300,7 @@ Unter Vorbehalt von Artikel 53 Buchstabe 2.
 
 6
 
-Ziff. I des BB vom 4. April 19 10 (BS 11 229)
+Ziff. I des BB vom 4. April 1910 (BS 11 229)
 
 25
 
@@ -1283,6 +1311,7 @@ Regelung internationaler Streitigkeiten
 Schlussakte
 der zweiten internationalen Friedenskonferenz
 Unterzeichnet im Haag am 18. Oktober 1907
+
 Die zweite internationale Friedenskonferenz, die zuerst von dem Herrn Präsidenten
 der Vereinigten Staaten von Amerika vorgeschlagen und sodann auf die Einladung
 Seiner Majestät des Kaisers aller Reussen von Ihrer Majestät der Königin der Niederlande einberufen worden war, ist im Haag am 15. Juni 1907 im Rittersaale
@@ -1321,24 +1350,6 @@ V.
 Abkommen betreffend die Rechte und Pflichten der neutralen Mächte und
 Personen im Falle eines Landkriegs11;
 
-7
-8
-9
-10
-11
-
-26
-
-Siehe hiervor.
-Dieses Abkommen wurde von der Schweiz nicht unterzeichnet.
-SR 0.515.10
-SR 0.515.112
-SR 0.515.21
-
-Haager Abkommen von 1907
-
-0.193.212
-
 VI.
 
 Abkommen über die Behandlung der feindlichen Kauffahrteischiffe beim
@@ -1347,6 +1358,28 @@ Ausbruch der Feindseligkeiten12;
 VII.
 
 Abkommen über die Umwandlung von Kauffahrteischiffen in Kriegsschiffe13;
+
+7
+8
+9
+10
+11
+12
+13
+
+26
+
+Siehe hiervor.
+Dieses Abkommen wurde von der Schweiz nicht unterzeichnet.
+SR 0.515.10
+SR 0.515.112
+SR 0.515.21
+SR 0.515.122
+SR 0.515.123
+
+Haager Abkommen von 1907
+
+0.193.212
 
 VIII.
 
@@ -1386,17 +1419,6 @@ Die Konferenz hat im Geiste der Verständigung und der gegenseitigen Zugeständn
 beschlossen, die zwar jeder der vertretenen Mächte die Wahrung ihres eigenen
 Standpunktes vorbehält, ihnen allen aber gestattet, die Grundsätze, die sie als einstimmig anerkannt ansehen, zu bestätigen:
 Sie ist einstimmig:
-
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
 1.
 
 in der grundsätzlichen Anerkennung der obligatorischen Schiedssprechung;
@@ -1408,8 +1430,19 @@ Auslegung und Anwendung internationaler Vertragsabreden, geeignet sind,
 der obligatorischen Schiedssprechung ohne jede Einschränkung unterworfen
 zu werden.
 
-SR 0.515.122
-SR 0.515.123
+Sie ist endlich einstimmig darin, auszusprechen, dass, wenn es ihr auch nicht gelungen ist, schon jetzt ein Abkommen in diesem Sinne zustandezubringen, doch die
+hervorgetretenen Meinungsverschiedenheiten die Grenzen einer juristischen Auseinandersetzung nicht überschritten haben, und dass alle Mächte der Welt während
+ihres hiesigen viermonatigen Zusammenarbeitens nicht nur gelernt haben, einander
+besser zu verstehen und einander näher zu treten, sondern auch verstanden haben,
+während dieses langen Zusammenwirkens ein sehr hohes Gefühl für das Gemeinwohl der Menschheit zur Entwicklung zu bringen.
+14
+15
+16
+17
+18
+19
+20
+
 SR 0.515.124
 SR 0.515.125
 [BS 11 522. AS 1951 207 Art. 58]
@@ -1424,11 +1457,6 @@ SR 0.515.104
 
 Regelung internationaler Streitigkeiten
 
-Sie ist endlich einstimmig darin, auszusprechen, dass, wenn es ihr auch nicht gelungen ist, schon jetzt ein Abkommen in diesem Sinne zustandezubringen, doch die
-hervorgetretenen Meinungsverschiedenheiten die Grenzen einer juristischen Auseinandersetzung nicht überschritten haben, und dass alle Mächte der Welt während
-ihres hiesigen viermonatigen Zusammenarbeitens nicht nur gelernt haben, einander
-besser zu verstehen und einander näher zu treten, sondern auch verstanden haben,
-während dieses langen Zusammenwirkens ein sehr hohes Gefühl für das Gemeinwohl der Menschheit zur Entwicklung zu bringen.
 Ausserdem hat die Konferenz mit Einstimmigkeit folgenden Beschluss gefasst:
 Die zweite Friedenskonferenz bestätigt den auf der Konferenz von 1899 in Ansehung der Beschränkungen der Militärlasten angenommenen Beschluss21 und erklärt
 im Hinblick darauf, dass die Militärlasten seit jenem Jahre in fast allen Ländern
@@ -1463,7 +1491,12 @@ er seit der vorigen Konferenz verstrichen ist, zu einer zwischen den Mächten zu
 vereinbarenden Zeit stattzufinden hätte; sie lenkt ihre Aufmerksamkeit auf die
 Notwendigkeit, die Arbeiten dieser dritten Konferenz im voraus so rechtzeitig vorzubereiten, dass deren Beratungen mit der unerlässlichen Würde und Schnelligkeit
 Fortgang nehmen.
-
+Zur Erreichung dieses Zweckes hält es die Konferenz für sehr wünschenswert, dass
+etwa zwei Jahre vor dem voraussichtlichen Zusammentritt der Konferenz ein Vorbereitungsausschuss von den Regierungen damit beauftragt werde, die verschiedenen der Konferenz zu unterbreitenden Vorschläge zu sammeln, die für eine demnächstige internationale Regelung geeigneten Gegenstände auszusuchen und ein
+Programm vorzubereiten, das die Regierungen zeitig genug festzustellen hätten, um
+seine eingehende Prüfung in jedem Lande zu ermöglichen. Dieser Ausschuss würde
+ausserdem berufen sein, Vorschläge für die Art der Organisation und des Verfahrens
+der Konferenz selbst zu machen.
 21
 22
 23
@@ -1478,12 +1511,6 @@ Haager Abkommen von 1907
 
 0.193.212
 
-Zur Erreichung dieses Zweckes hält es die Konferenz für sehr wünschenswert, dass
-etwa zwei Jahre vor dem voraussichtlichen Zusammentritt der Konferenz ein Vorbereitungsausschuss von den Regierungen damit beauftragt werde, die verschiedenen der Konferenz zu unterbreitenden Vorschläge zu sammeln, die für eine demnächstige internationale Regelung geeigneten Gegenstände auszusuchen und ein
-Programm vorzubereiten, das die Regierungen zeitig genug festzustellen hätten, um
-seine eingehende Prüfung in jedem Lande zu ermöglichen. Dieser Ausschuss würde
-ausserdem berufen sein, Vorschläge für die Art der Organisation und des Verfahrens
-der Konferenz selbst zu machen.
 Zu Urkund dessen haben die Bevollmächtigten diese Akte unterzeichnet und mit
 ihren Siegeln versehen.
 Geschehen Im Haag, am achtzehnten Oktober neunzehnhundertsieben in einer
