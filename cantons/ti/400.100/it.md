@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.100"
 title: "Legge della scuola"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/118832/it"
+version: "2009-05-12"
+source: "https://www.lexfind.ch/tolv/118835/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21547"
 format: "pdf"
 ---
@@ -119,7 +119,9 @@ scuola.
 a)
 promuove lo studio e l’esecuzione di iniziative che concorrano al perseguimento delle
 finalità della scuola;
-b) svolge a tal fine attività di ricerca e di documentazione pedagogica;
+b)
+può svolgere a tal ﬁne compiti di monitoraggio, tramite rilevamento statistico delle
+attività scolastiche;[7]
 c) assicura il coordinamento dell’attività dei diversi settori scolastici e dei loro organi;
 d) esercita la vigilanza sulla scuola e sull’insegnamento;
 e) provvede all’organizzazione amministrativa generale della scuola;
@@ -137,8 +139,8 @@ di vigilanza e di organizzazione amministrativa
 1Per l’adempimento delle funzioni di promovimento, di coordinamento, di vigilanza
 Art. 11
 e di organizzazione amministrativa nei diversi gradi e ordini di scuola, il Dipartimento si vale
-anche degli organi scolastici cantonali e degli organi preposti alla conduzione degli istituti, di
 
+anche degli organi scolastici cantonali e degli organi preposti alla conduzione degli istituti, di
 cui al Titolo secondo.
 2Gli organi scolastici sono:
 a) nelle scuole dell’infanzia e nelle scuole elementari, gli ispettori di circondario e il collegio
@@ -150,10 +152,10 @@ nelle scuole professionali e nelle altre scuole, gli esperti di materia e il col
 direttori;
 e) nelle scuole speciali, gli ispettori di circondario e il collegio degli ispettori;
 f)
-nei servizi di sostegno pedagogico, i capigruppo e i collegi dei capigruppo.[7]
+nei servizi di sostegno pedagogico, i capigruppo e i collegi dei capigruppo.[8]
 3Le competenze degli organi scolastici cantonali sono definite dalle leggi speciali.
 4La vigilanza sanitaria su tutte le scuole è disciplinata dalla Legge sulla promozione della
-salute e il coordinamento sanitario.[8]
+salute e il coordinamento sanitario.[9]
 Capitolo III
 Insegnamento e disposizioni organizzative
 Programmi
@@ -186,7 +188,7 @@ Anno scolastico
 Art. 15
 settimane e mezzo eﬀettive; l’apertura dell’anno scolastico ha luogo all’inizio di settembre e la
 chiusura verso la metà di giugno.
-2…[9]
+2…[10]
 3Nelle scuole d’arti e mestieri l’insegnamento della cultura, delle conoscenze professionali e
 del disegno segue il calendario scolastico generale. Le lezioni di lavoro terminano invece alla
 fine di giugno.
@@ -200,7 +202,7 @@ vacanza il mercoledì pomeriggio. Eccezioni possono essere concesse dal Dipartim
 7L’istituzione di servizi o di attività parascolastiche è autorizzata anche nella giornata di
 sabato e durante le vacanze.
 8Gli esami ﬁnali delle scuole post-obbligatorie hanno luogo, di regola, dopo la ﬁne dell’anno
-scolastico e possono svolgersi anche il sabato.[10]
+scolastico e possono svolgersi anche il sabato.[11]
 9Il Dipartimento stabilisce il calendario annuale per tutti i gradi di scuola.
 Comprensori di frequenza
 Art. 16
@@ -214,12 +216,12 @@ di terzi, compatibilmente con l’attività scolastica.
 2Il Consiglio di Stato stabilisce, mediante regolamento, le condizioni e le tasse d’uso, ritenuto
 che l’utilizzazione per attività d’interesse pubblico, di regola, è gratuita.
 Assicurazione scolastica degli allievi
-Art. 18[11]
+Art. 18[12]
 Gli allievi di ogni grado di scuola sono obbligatoriamente assicurati sulla
 responsabilità civile e sugli infortuni scolastici secondo la Legge concernente l’assicurazione
 sulla responsabilità civile e sugli infortuni scolastici.
 Collette
-Art. 18a[12] Per le collette tenute nelle scuole e per quelle per le quali è richiesta la
+Art. 18a[13] Per le collette tenute nelle scuole e per quelle per le quali è richiesta la
 collaborazione degli allievi è necessaria una espressa autorizzazione del Dipartimento o, per
 delega, delle direzioni scolastiche.
 Capitolo IV
@@ -237,12 +239,12 @@ come prestito.
 Beneficiari
 1Gli assegni e i prestiti di studio sono concessi a ticinesi e confederati domiciliati
 Art. 20
-nel Cantone Ticino e a stranieri ivi residenti da almeno cinque anni[13] .
+nel Cantone Ticino e a stranieri ivi residenti da almeno cinque anni[14] .
 2Possono inoltre essere concessi assegni e prestiti di studio a giovani svizzeri originari del
 Cantone Ticino che risiedono con la loro famiglia all’estero, nonché in altri casi eccezionali.
 3I cittadini dell’UE o dei paesi dell’AELS, nonché i beneﬁciari del diritto d’asilo o gli apolidi
 residenti in Ticino e da esso riconosciuti, vengono considerati al pari dei beneﬁciari
-svizzeri.[14]
+svizzeri.[15]
 Concessione e ammontare dell’assegno o del
 prestito
 di studio
@@ -252,7 +254,7 @@ e per la durata minima del ciclo di studi, quale aiuto complementare alla famigl
 formazione dei figli.
 2Gli assegni e i prestiti di studio sono commisurati alle spese esistenziali e della formazione e
 alle possibilità economiche del richiedente, del suo coniuge o partner convivente e dei suoi
-genitori.[15]
+genitori.[16]
 3In casi particolari può essere considerata la sola situazione economica del richiedente.
 4A studi ultimati il prestito di studio può essere trasformato in assegno a dipendenza della
 situazione socio-economica del beneficiario e della possibilità pratica del rimborso.
@@ -266,11 +268,14 @@ Capitolo V
 Insegnamento religioso
 Insegnamento religioso
 1L’insegnamento della religione cattolica e della religione evangelica è
-Art. 23[16]
+Art. 23[17]
 impartito in tutte le scuole obbligatorie e postobbligatorie a tempo pieno e nel rispetto delle
 finalità della scuola stessa e del disposto dell’art. 49 della Costituzione federale.
-2La frequenza degli allievi all’insegnamento religioso è accertata all’inizio di ogni anno
+2
 
+2La
+
+frequenza degli allievi all’insegnamento religioso è accertata all’inizio di ogni anno
 dall’autorità scolastica mediante esplicita richiesta alle autorità parentali, rispettivamente agli
 allievi se essi hanno superato i sedici anni d’età.
 3La designazione degli insegnanti, la deﬁnizione dei programmi d’insegnamento, la scelta dei
@@ -282,9 +287,9 @@ ecclesiastiche.
 ecclesiastiche regolano:
 - lo statuto dell’insegnante di religione;
 - l’organizzazione dell’insegnamento religioso.
-Capitolo VI[17]
+Capitolo VI[18]
 Istruzione civica e educazione alla cittadinanza
-Art. 23a[18] 1Nelle scuole medie, medie superiori e professionali devono essere assicurati
+Art. 23a[19] 1Nelle scuole medie, medie superiori e professionali devono essere assicurati
 l’insegnamento della civica e l’educazione alla cittadinanza.
 2I programmi, le modalità d’insegnamento e la relative valutazioni sono stabiliti dai
 regolamenti che disciplinano i singoli ordini di scuola.
@@ -301,9 +306,9 @@ disposizioni di applicazione.
 3Per lo svolgimento di attività didattiche e culturali all’istituto è assegnato un credito annuale
 da gestire in modo autonomo. Per attività ﬁnalizzate, segnatamente nel campo della ricerca,
 dell’innovazione e della sperimentazione, all’istituto è assegnato un monte ore annuale da
-gestire in modo autonomo.[19]
+gestire in modo autonomo.[20]
 4L’entità e le modalità di assegnazione del credito annuale e del monte ore sono stabilite dal
-Consiglio di Stato con un regolamento.[20]
+Consiglio di Stato con un regolamento.[21]
 5Una scuola costituisce un solo istituto o appartiene a un istituto insieme con altre scuole. Le
 scuole elementari e le scuole dell’infanzia di uno stesso comune o consorzio possono essere
 riunite in un solo istituto.
@@ -327,12 +332,12 @@ parzialmente secondo i criteri di cui agli art. 27 cpv. 3, 34, 36, 39 e 41.
 5Per l’esecuzione dei loro compiti gli organi di conduzione e di rappresentanza possono
 istituire commissioni speciali in forme anche miste.
 Consiglio d’istituto
-Art. 26[21] 1Il consiglio d’istituto può essere istituito in ogni ordine di scuola.
+Art. 26[22] 1Il consiglio d’istituto può essere istituito in ogni ordine di scuola.
 2Il consiglio d’istituto è composto:
 a) dai membri del consiglio di direzione;
 b) da tre rappresentanti del collegio dei docenti;
-c) da tre genitori di allievi minorenni;
 
+c) da tre genitori di allievi minorenni;
 d) da tre allievi;
 e) dai rappresentanti dei Comuni interessati, tre al massimo.
 3Le modalità di elezione e di funzionamento sono stabilite dal regolamento d’applicazione.
@@ -350,12 +355,12 @@ Art. 27
 vicedirettori, e al consiglio di direzione.
 2Il regolamento d’applicazione ﬁssa il numero dei vicedirettori e dei membri del consiglio di
 direzione e può eccezionalmente, per rispondere a particolari esigenze dell’istituto, ripartire
-tra essi diversamente le competenze fissate dalla legge.[22]
+tra essi diversamente le competenze fissate dalla legge.[23]
 3Negli istituti comunali o consortili la direzione è affidata:
 a) al direttore, oppure
 b) al direttore, coadiuvato da un vicedirettore, oppure
 c) al direttore, coadiuvato dal consiglio di direzione, oppure
-d) a un docente dell’istituto.[23]
+d) a un docente dell’istituto.[24]
 4I Comuni e i consorzi possono riunire più istituti sotto un’unica direzione.
 Direttore e vicedirettore degli istituti cantonali
 1Il direttore e il vicedirettore degli istituti cantonali sono nominati dal Consiglio di
@@ -383,13 +388,13 @@ f)
 prende in caso di urgenze le decisioni necessarie, informando tempestivamente il
 consiglio di direzione.
 2Al direttore e al vicedirettore è assegnato un onere di insegnamento compatibile con le loro
-funzioni.[24]
+funzioni.[25]
 3Il vicedirettore collabora con il direttore nello svolgimento delle sue funzioni e in caso di
 assenza o d’impedimento del direttore ne assume i compiti e le responsabilità.
 Direttore e vicedirettore degli istituti comunali
 o consortili
 1Il direttore e il vicedirettore degli istituti comunali o consortili sono nominati
-Art. 30[25]
+Art. 30[26]
 dalla competente autorità di nomina in base a pubblico concorso.
 2Il direttore può essere nominato a tempo pieno o parziale.
 3Il vicedirettore può essere nominato a tempo pieno o parziale, oppure incaricato senza
@@ -401,12 +406,13 @@ Art. 31
 a) rappresenta l’autorità di nomina nell’istituto e l’istituto di fronte alle autorità scolastiche e
 verso terzi;
 b) presiede il consiglio di direzione, laddove esiste, e ne coordina il lavoro;
-c) assolve tutti i compiti del consiglio di direzione, laddove quest’ultimo non esiste;
 
+c)
 d)
 e)
 f)
 
+assolve tutti i compiti del consiglio di direzione, laddove quest’ultimo non esiste;
 collabora con l’ispettore di circondario nella funzione di consulenza e di vigilanza
 pedagogico-didattica;
 richiama o, secondo i casi, segnala all’Autorità di nomina o all’ispettore il docente nel cui
@@ -416,11 +422,11 @@ direzione.
 
 Art. 32
 
-…[26]
+…[27]
 
 Docente responsabile della direzione
 1Negli istituti comunali o consortili in cui non esiste il direttore, l’autorità
-Art. 33[27]
+Art. 33[28]
 competente, su proposta della commissione scolastica, designa un docente responsabile della
 direzione, che beneficia di un adeguato compenso.
 2Il docente designato ha i seguenti compiti:
@@ -433,12 +439,12 @@ Art. 34
 e di almeno un membro designato dal collegio dei docenti. Negli istituti comunali o consortili
 l’autorità di nomina può prescindere dalla designazione del vicedirettore; in tal caso il
 consiglio di direzione si compone del direttore e di almeno due membri designati dal collegio
-dei docenti.[28]
-2Il numero dei membri designati dal collegio è stabilito dalle disposizioni di applicazione.[29]
+dei docenti.[29]
+2Il numero dei membri designati dal collegio è stabilito dalle disposizioni di applicazione.[30]
 3I membri designati dal collegio sono eletti fra il personale insegnante alla ﬁne dell’anno
 scolastico per il biennio successivo, ritenuta la loro rieleggibilità.
 4I membri designati dal collegio beneﬁciano di una riduzione dell’onere d’insegnamento o,
-laddove ciò non è possibile, di un adeguato compenso.[30]
+laddove ciò non è possibile, di un adeguato compenso.[31]
 5Il consiglio di direzione è istituito in tutti gli istituti cantonali; nelle scuole comunali o
 consortili esso può essere istituito per decisione del municipio o della delegazione scolastica
 consortile.
@@ -468,7 +474,7 @@ l)
 allestisce l’orario settimanale delle lezioni.
 Collegio dei docenti
 1Il collegio dei docenti è la riunione plenaria di tutti i docenti, nominati,
-Art. 36[31]
+Art. 36[32]
 incaricati e supplenti, e degli altri operatori pedagogici di un istituto.
 2Le riunioni sono convocate dal direttore o su richiesta del consiglio di direzione o di almeno
 1/5 dei docenti; esse sono presiedute da un docente designato dal collegio all’inizio di ogni
@@ -480,10 +486,10 @@ discussione oggetti che lo concernono e quando si discute la relazione annuale.
 delle altre componenti.
 6Il collegio dei docenti è istituito negli istituti di ogni ordine e grado con almeno tre docenti.
 Compiti
-Art. 37
+1
 
 1Nel rispetto delle leggi, dei regolamenti e dei programmi di studio vigenti, il
-
+Art. 37
 collegio dei docenti:
 a) deﬁnisce i criteri di funzionamento dell’istituto per quanto attiene agli aspetti pedagogici,
 didattici, culturali e organizzativi e ne verifica l’applicazione;
@@ -501,12 +507,13 @@ h) ha la facoltà di affrontare problemi politici e sindacali connessi con la pr
 2Il collegio dei docenti elabora un regolamento interno dell’istituto che deve essere approvato
 dal Dipartimento per le scuole cantonali e dai municipi, rispettivamente dalle delegazioni
 scolastiche consortili, per le scuole comunali o consortili.
+
 Consiglio di classe e docente di classe
 1Nelle scuole cantonali i docenti che insegnano nella stessa classe formano il
 Art. 38
-consiglio di classe.[32]
+consiglio di classe.[33]
 2Esso è presieduto dal docente di classe.
-3I compiti del consiglio di classe e del docente di classe sono definiti dal regolamento.[33]
+3I compiti del consiglio di classe e del docente di classe sono definiti dal regolamento.[34]
 Assemblea degli allievi
 1L’assemblea degli allievi, con le riserve di cui ai capoversi seguenti, è la riunione
 Art. 39
@@ -552,13 +559,14 @@ legge valgono le seguenti disposizioni:
 a)
 la convocazione deve avvenire almeno 10 giorni prima della seduta salvo che in caso di
 urgenza;
-b) le deliberazioni possono avvenire soltanto su oggetti indicati nell’avviso di convocazione;
 
+b)
 c)
 
 d)
 e)
 
+le deliberazioni possono avvenire soltanto su oggetti indicati nell’avviso di convocazione;
 gli organi possono deliberare soltanto se è presente la maggioranza assoluta dei loro
 membri, ad eccezione dell’assemblea degli allievi, per la quale è richiesta la presenza di
 almeno 1/4 dei membri, e dell’assemblea dei genitori, per la quale è richiesta la presenza
@@ -589,75 +597,19 @@ nel rispetto delle leggi, delle disposizioni esecutive e dei programmi.
 loro età, della particolarità del rapporto educativo e del carattere pluralistico della scuola.
 Abilitazione
 1L’abilitazione all’insegnamento è il riconoscimento da parte dell’autorità
-Art. 47
+Art. 47[35]
 cantonale o federale della capacità a esercitare la professione di docente nelle scuole
 pubbliche del Cantone.
-2L’Alta scuola pedagogica (ASP) è incaricata di conferire l’abilitazione all’insegnamento nei
-termini definiti dalla legge speciale.[34]
-Conferimento dell’abilitazione
-1…[35]
+2Il Dipartimento della SUPSI che integra l’Alta scuola pedagogica (ASP) ha il compito di
+conferire l’abilitazione all’insegnamento, nei termini deﬁniti dal mandato da parte del
+Consiglio di Stato.
+3L’abilitazione all’insegnamento vale, di regola, per il grado o l’ordine di scuola per il quale è
+conseguita.
+4È fatto salvo il riconoscimento delle abilitazioni conferite da terzi a norma di leggi federali o di
+accordi intercantonali o internazionali.
 Art. 48
-2L’istituto cantonale per l’abilitazione e l’aggiornamento dei docenti conferisce l’abilitazione:
-a) all’insegnamento nella scuola media, nelle scuole postobbligatorie e nelle scuole speciali;
-b) all’insegnamento dell’economia familiare e delle attività tessili nella scuola media;
-c)
-all’esercizio della funzione di docente speciale di educazione ﬁsica e di educazione
-musicale nella scuola elementare;
-d)
-all’esercizio della funzione di docente di sostegno pedagogico nelle scuole elementari e
-nelle scuole medie;
-e) all’esercizio della funzione di docente di ginnastica correttiva nelle scuole di ogni ordine e
-grado.
-3A quanto stabilito dal capoverso precedente fanno eccezione quelle scuole professionali per
-le quali la legge federale conferisce la funzione abilitante all’Istituto svizzero di pedagogia per
-la formazione professionale.
-Istituto cantonale per l’abilitazione e
-l’aggiornamento dei docenti
-1È istituito l’Istituto cantonale per l’abilitazione e l’aggiornamento dei docenti.
-Art. 49
-2L’Istituto comprende un servizio per l’abilitazione e un servizio per l’aggiornamento.
-3Organi stabili dell’Istituto sono la direzione e il consiglio direttivo assistiti da commissioni
-scientifiche.
-4Gli organi dell’Istituto devono assicurare i contatti operativi e il coordinamento con i servizi
-dipartimentali dell’insegnamento, con gli istituti scolastici e con gli enti, nel Cantone, che
-operano nel campo della formazione e dell’aggiornamento.
-5Il Consiglio di Stato stabilisce la sede ed emana il regolamento dell’Istituto.
-Conferimento dell’abilitazione e ammissione al corso
-1L’abilitazione è conferita al termine di un corso di formazione professionale
-Art. 50
-pratica e teorica, della durata massima di un anno, e dopo il superamento di un esame ﬁnale;
-
-i candidati saranno incaricati quali insegnanti a tempo parziale e conseguentemente
-remunerati.
-2L’abilitazione all’insegnamento vale esclusivamente per il grado o l’ordine di scuola per il
-quale è conseguita.
-3L’ammissione al corso di abilitazione avviene sulla base di un pubblico concorso ed è
-subordinata al possesso dei titoli di studio di cui all’articolo seguente, al possesso della
-nazionalità svizzera, al prevedibile fabbisogno di personale insegnante e all’esito di una prova
-intesa ad accertare le motivazioni e le conoscenze del candidato in funzione della professione
-di docente.
-4In difetto di candidati di nazionalità svizzera possono essere ammessi candidati di altra
-nazionalità.
-Titoli di studio per l’ammissione all’Istituto
-cantonale
-1All’abilitazione all’insegnamento nelle scuole medie, nelle scuole medie superiori,
-Art. 51
-nella scuola magistrale e nella scuola tecnica superiore sono ammessi candidati in possesso di
-un titolo accademico. I titoli riconosciuti sono precisati per decreto esecutivo.
-2All’abilitazione
-all’insegnamento nelle scuole professionali e nelle altre scuole
-postobbligatorie sono ammessi:
-a) per le materie di cultura generale i candidati in possesso di un titolo accademico;
-b)
-per le materie professionali i candidati in possesso, nell’ordine, di un titolo accademico,
-del diploma di una scuola tecnica superiore (STS) e di una scuola tecnica (ST), del diploma
-di maestria.
-I candidati per i quali l’abilitazione viene conseguita attraverso la frequenza dei corsi
-dell’Istituto svizzero di pedagogia per la formazione professionale debbono soddisfare le
-condizioni richieste dal regolamento federale di ammissione all’Istituto stesso.
-3Il Consiglio di Stato stabilisce per regolamento il titolo necessario per accedere all’abilitazione
-all’insegnamento in tutte le altre scuole pubbliche, in particolare per gli insegnanti di materie
-speciali e per le funzioni di docente di sostegno pedagogico e di ginnastica correttiva.
+…[36]
+Art. 49 - 50 - 51 ...[37]
 Capitolo II
 Stato giuridico
 Rapporto d’impiego
@@ -675,8 +627,10 @@ Art. 53
 compiti educativi.
 2Per i figli in età d’obbligo scolastico, i genitori devono garantire la regolare frequenza.
 Sanzioni
-1In caso di inadempienza agli obblighi di cui all’art. 53 cpv. 2, i municipi sono
 Art. 54
+
+1In caso di inadempienza agli obblighi di cui all’art. 53 cpv. 2, i municipi sono
+
 tenuti a intervenire nell’ambito delle loro attribuzioni secondo la legge organica comunale.
 2Nel caso di inerzia o di ineﬃcacia del loro provvedimento interviene il Dipartimento che può
 infliggere una multa fino a fr. 300.-.
@@ -693,14 +647,11 @@ d)
 di proporre istanza d’intervento agli organi scolastici o alle autorità scolastiche
 immediatamente superiori contro le decisioni o l’operato dei singoli docenti o degli organi
 scolastici subordinati;
-
 e)
-
 di partecipare alla vita dell’Istituto secondo le modalità stabilite dagli art. 41 e seguenti
 della presente legge.
 Capitolo II
 Doveri e diritti degli allievi
-
 Doveri degli allievi
 Art. 56
 Gli allievi hanno il dovere:
@@ -736,7 +687,7 @@ L’educazione speciale e il sostegno pedagogico
 Capitolo I
 Educazione speciale
 Obbligo del Cantone
-Art. 59[36] Il Cantone provvede all’educazione e all’istruzione dei minorenni in situazione di
+Art. 59[38] Il Cantone provvede all’educazione e all’istruzione dei minorenni in situazione di
 handicap.
 Provvedimenti
 1L’educazione speciale comprende i seguenti provvedimenti:
@@ -746,6 +697,7 @@ la scuola normale;
 b) i provvedimenti di natura pedagogico-terapeutica;
 c) i provvedimenti pedagogici particolari.
 2Il Dipartimento può imporre i provvedimenti di cui al primo capoverso, quando l’opera di
+
 convincimento sia rimasta infruttuosa.
 3L’educazione speciale può cominciare prima e terminare dopo il periodo dell’obbligo
 scolastico.
@@ -759,8 +711,7 @@ Il Dipartimento collabora con gli istituti privati che eseguono provvedimenti di
 educazione speciale. Essi sono tuttavia tenuti a conformarsi alle prescrizioni e ai programmi
 previsti dallo Stato.
 Norma transitoria per l’educazione speciale
-Art. 62a[37] 1In applicazione della Disposizione transitoria dell’art. 62 (scuola) contenuta nel
-
+Art. 62a[39] 1In applicazione della Disposizione transitoria dell’art. 62 (scuola) contenuta nel
 Decreto federale concernente la nuova impostazione della perequazione ﬁnanziaria e della
 ripartizione dei compiti tra Confederazione e Cantoni, del 3 ottobre 2003, il Cantone - in attesa
 delle nuove disposizioni legislative cantonali in materia di educazione speciale - assicura, per
@@ -788,13 +739,13 @@ TITOLO VI
 Gli altri servizi scolastici
 Capitolo I
 Orientamento scolastico e professionale
-Art. 64-65 ...[38]
+Art. 64-65 ...[40]
 Capitolo II
 Servizi di documentazione e di ricerca
 Biblioteche scolastiche
 1Ogni istituto, di regola, deve possedere una biblioteca scolastica, primariamente
 Art. 66
-destinata agli allievi[39] .
+destinata agli allievi[41] .
 2Allo scopo di integrare la funzione delle biblioteche scolastiche il Cantone e i Comuni possono
 valersi del servizio della “Biblioteca per tutti”.
 3Le biblioteche scolastiche dipendono dalle direzioni degli istituti; il Dipartimento organizza la
@@ -805,40 +756,28 @@ Art. 67
 diﬀusione di documentazione pedagogico-didattica, di mezzi d’insegnamento e di materiale
 scolastico a destinazione dei docenti e degli istituti.
 2Il Consiglio di Stato può aprire sottosedi regionali.
-Servizio di ricerca
-Art. 68[40] 1È istituito nell’ambito del Dipartimento il servizio di ricerca (in seguito servizio)
-che studia e valuta i problemi scolastici dei diversi gradi e ordini di scuola.
-2L’attività del servizio concerne in particolare:
-a)
-l’approfondimento e lo sviluppo delle scienze dell’educazione e delle didattiche
-disciplinari;
-b) la pianificazione, la consulenza e la valutazione dei processi innovativi;
-c) il monitoraggio del sistema scolastico;
-d) l’analisi socioeconomica e statistica.
-3Il Dipartimento deﬁnisce l’organizzazione del servizio, la ripartizione delle attività tra l’Uﬃcio
-studi e ricerche e l’ASP e le risorse attribuite.
+Art. 68
+
+...[42]
+
 Radiotelescuola
 1Le iniziative di radiotelescuola hanno lo scopo di proporre programmi
-Art. 69[41]
+Art. 69[43]
 radiofonici e televisivi di carattere educativo e informativo destinati, di regola, all’istruzione
 scolastica di ogni grado, all’aggiornamento dei docenti e alla formazione post-scolastica.
-2
-
-2La
-
-ripartizione delle spese per la produzione, la diﬀusione e la messa a disposizione dei
+2La ripartizione delle spese per la produzione, la diﬀusione e la messa a disposizione dei
 programmi è stabilita da una speciale convenzione tra il Consiglio di Stato e il comitato della
 Società cooperativa per la radiotelevisione nella Svizzera italiana.
 3L’organizzazione della radiotelescuola è definita da uno speciale regolamento.
 Capitolo III
-Educazione fisica e sport[42]
-Educazione fisica e sport[43]
+Educazione fisica e sport[44]
+Educazione fisica e sport[45]
 Art. 70
 Il Cantone promuove l’educazione ﬁsica secondo le prescrizioni della legislazione
 federale e secondo le norme di applicazione contenute in una legge speciale.
 Art. 71
 
-…[44]
+…[46]
 Capitolo IV
 Corsi speciali
 
@@ -847,13 +786,13 @@ Corsi di lingua italiana e attività d’integrazione
 Art. 72
 italiana per allievi di altra lingua che non sono in grado di seguire normalmente
 l’insegnamento e, in particolare, iniziative per favorire l’integrazione scolastica degli allievi
-provenienti da paesi non italofoni, nella salvaguardia della loro identità culturale.[45]
+provenienti da paesi non italofoni, nella salvaguardia della loro identità culturale.[47]
 2Sullo stipendio dei docenti il Cantone può concedere un sussidio corrispondente a quello
 attribuito per il personale insegnante del Comune o consorzio.
-3Le modalità organizzative dei corsi e delle attività sono disciplinate dal Consiglio di Stato.[46]
+3Le modalità organizzative dei corsi e delle attività sono disciplinate dal Consiglio di Stato.[48]
 TITOLO VII
 Educazione permanente
-Art. 73-79 ...[47]
+Art. 73-79 ...[49]
 TITOLO VIII
 Insegnamento privato
 Libertà dell’insegnamento privato
@@ -883,13 +822,13 @@ all’autorizzazione del Consiglio di Stato, previo accertamento dei requisiti.
 3L’autorizzazione dev’essere limitata o revocata quando i requisiti non sono più adempiuti.
 c) requisiti
 4Chi intende aprire una scuola elementare o una scuola media privata deve presentare al
+
 Consiglio di Stato un’istanza accompagnata dai seguenti documenti: atto d’origine, atto di
 nascita, certificato di buona condotta, certificato di sanità ed estratto del casellario giudiziale.
 5L’obbligo di presentare i documenti suddetti si estende a tutti i docenti e al direttore della
 scuola i quali devono inoltre presentare i titoli di idoneità alla professione.
 6L’ediﬁcio e i locali in cui l’insegnamento è impartito devono soddisfare alle norme della Legge
-
-sulla promozione della salute e il coordinamento sanitario.[48]
+sulla promozione della salute e il coordinamento sanitario.[50]
 Disposizioni speciali per le scuole parificate:
 a) requisiti
 1I titoli d’idoneità dei docenti devono essere quelli richiesti per l’insegnamento
@@ -905,7 +844,7 @@ c) certificato cantonale
 4I certificati delle scuole private parificate sono rilasciati dalle competenti autorità cantonali.
 Aiuto sociale
 1Il Cantone conferisce un aiuto allo studio quando un allievo, per motivi sociali
-Art. 84[49]
+Art. 84[51]
 comprovati, non è in grado di frequentare la scuola pubblica.
 2L’aiuto è concesso per la frequenza delle scuole elementari e delle scuole medie private
 parificate.
@@ -919,7 +858,7 @@ b) passaggio alle scuole obbligatorie pubbliche
 pubbliche o private parificate è subordinato ad una prova di accertamento.
 c) passaggio alle scuole medie superiori
 3Il passaggio di allievi dalle scuole medie non pariﬁcate alle scuole medie superiori pubbliche
-è subordinato al superamento di esami d’ammissione.[50]
+è subordinato al superamento di esami d’ammissione.[52]
 Scuole medie superiori private:
 a) autorizzazione
 1L’apertura e l’esercizio di scuole medie superiori private sono subordinati
@@ -932,7 +871,7 @@ buona condotta, certiﬁcato di sanità ed estratto del casellario giudiziale. T
 estende a tutti i docenti e al direttore della scuola i quali devono inoltre presentare i titoli di
 idoneità alla professione.
 3L’ediﬁcio e i locali in cui l’insegnamento è impartito devono soddisfare alle norme della Legge
-sulla promozione della salute e il coordinamento sanitario e dei relativi regolamenti.[51]
+sulla promozione della salute e il coordinamento sanitario e dei relativi regolamenti.[53]
 c) passaggio alle scuole pubbliche
 4Il passaggio di allievi dalle scuole medie superiori private alle scuole medie superiori
 pubbliche è subordinato al superamento di esami d’ammissione.
@@ -948,18 +887,15 @@ all’autorizzazione del Consiglio di Stato, previo accertamento dei requisiti.
 2L’autorizzazione dev’essere limitata o revocata quando i requisiti non sono più adempiuti.
 3Le norme di cui agli art. 82 e 83 sono applicabili anche alle scuole dell’infanzia private.
 Servizi scolastici
+
 Art. 89
 Gli allievi delle scuole private beneﬁciano gratuitamente dei servizi scolastici
 previsti per le scuole pubbliche:
 a) orientamento scolastico e professionale;
-b) …[52]
+b) …[54]
 c) servizio medico scolastico;
-
-d)
-
-servizio dentistico scolastico.
-
-Art. 89a[53] 1Agli allievi domiciliati nel Cantone in età d’obbligo scolastico, che frequentano
+d) servizio dentistico scolastico.
+Art. 89a[55] 1Agli allievi domiciliati nel Cantone in età d’obbligo scolastico, che frequentano
 le scuole elementari e le scuole medie private in Ticino, il Cantone versa un contributo
 annuale per il materiale scolastico.
 Il contributo è pari all’importo stanziato dal Cantone per il materiale scolastico di un allievo di
@@ -983,11 +919,11 @@ Contenzioso
 Ricorso contro le decisioni degli
 organi scolastici cantonali e degli
 organi preposti alla conduzione degli istituti
-Art. 92[54]
+Art. 92[56]
 Contro le decisioni degli organi scolastici cantonali e degli organi preposti alla
 conduzione degli istituti è dato ricorso al Consiglio di Stato.
 Ricorso contro le decisioni del Dipartimento
-Art. 93[55] 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
+Art. 93[57] 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 2Il ricorso non ha effetto sospensivo.
 Ricorso contro le decisioni
 dei municipi e delle delegazioni
@@ -998,7 +934,7 @@ ricorso al Consiglio di Stato.
 Ricorso contro le decisioni
 del Consiglio di Stato
 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
-Art. 95[56]
+Art. 95[58]
 amministrativo.
 2Il ricorso non ha effetto sospensivo.
 Ricorso contro le valutazioni scolastiche
@@ -1009,17 +945,19 @@ d’esame.
 ricorso alla direzione dell’istituto scolastico.
 3Contro le decisioni dell’ispettore scolastico e della direzione dell’istituto scolastico è dato
 ricorso al Consiglio di Stato, la cui decisione è impugnabile davanti al Tribunale cantonale
-amministrativo.[57]
+amministrativo.[59]
 4Il ricorso contro le valutazioni degli esami ﬁnali di tirocinio è disciplinato dalla Legge
 cantonale sulla formazione professionale.
-Norme applicabili e riserva[58]
+Norme applicabili e riserva[60]
 1Ai ricorsi è applicabile la Legge di procedura per le cause amministrative.
 Art. 97
+2
+
 2Il ricorso in materia di assegni e prestiti di studio è disciplinato dalla legge del 5 giugno 2000
-sull’armonizzazione e il coordinamento delle prestazioni sociali (LAPS).[59]
+
+sull’armonizzazione e il coordinamento delle prestazioni sociali (LAPS).[61]
 TITOLO X
 Disposizioni transitorie
-
 Art. 98
 Fino all’entrata in funzione dell’Istituto cantonale per l’abilitazione e
 l’aggiornamento dei docenti le condizioni di assunzione nelle scuole cantonali sono
@@ -1045,136 +983,20 @@ cantonale di segretariato d’albergo di Bellinzona, del 5 novembre 1984, il dec
 concernente l’istituzione del Corso di formazione per programmatore-analista in informatica di
 gestione presso la Scuola cantonale di commercio di Bellinzona, del 23 giugno 1986, sono
 modificati come segue:
-A Legge della scuola del 29 maggio 1958
-1Sono abrogati i seguenti articoli:
-
-1 - 2 - 3 - 4 - 7 - 8 - 9 - 10 - 10 bis - 10 ter - 11 - 12 - 16 - 17 - 18 - 19 - 20 - 21 - 22 - 23 - 24 25 cpv. 4 - 29 cpv. 1 - 31 - 32 cpv. 1 - 39 - 40 cpv. 1, 2, 5, 6, 7, 8 - 41 cpv. 1, 2, 3 - 43 cpv. 2 47 - 48 - 51 - 52 - 76 cpv. 1, 3, 4, 5, 7 - 77 - 79 cpv. 1 - 82 - 83 - 85 - 88 - 89 - 91 - 92 - 93 - 94 94 ter, lett. c) - 95 - 95 bis - 95 ter - 95 quater - 96 - 109 cpv. 1, 3 - 116 - 119 - 121 - 154 - 155
-- 156 - 188 - 189 - 190 - 191 - 192 - 193 - 194 - 195 - 196 - 197 - 198 - 199 - 200 - 201 - 202 203 - 204 - 205 - 206 - 207 - 208 - 209 - 210 - 211 - 212 - 213 - 215 - 216.
-2L’art. 50 è abrogato ed è sostituito dal seguente testo:
-“L’inosservanza delle presenti prescrizioni da parte dei municipi è punita dal Consiglio di Stato
-ai sensi degli art. 194 e segg. della legge organica comunale”.
-3L’art. 80 bis è abrogato ed è sostituito dal seguente testo:
-“L’assegnazione di un incarico avviene seguendo la procedura di concorso prevista per la
-nomina, riservato il caso di cui all’art. 80.
-Per periodi di durata inferiore a un anno l’autorità di nomina sceglie l’incaricato udito
-l’ispettore.
-L’ispettore, in sede di preavviso, e il municipio, in sede di nomina o di rinnovo dell’incarico,
-devono tener conto dei precedenti incarichi svolti con risultati soddisfacenti”.
-4L’art. 84 è abrogato ed è sostituito dal seguente testo:
-“Le norme valevoli per la soppressione del posto di docente si applicano anche quando la
-riduzione del corpo insegnante avviene a seguito della costituzione di un consorzio.
-Nel caso di scioglimento del consorzio, il docente o la docente precedentemente in carica e
-non collocati in pensione riprendono di diritto il posto nella scuola in cui insegnavano prima
-che il consorzio fosse istituito”.
-5Gli art. 123 e 157 restano in vigore ﬁno all’entrata in funzione dell’Istituto cantonale per
-l’abilitazione e l’aggiornamento dei docenti indicato all’art. 49 della presente legge.
-B Legge sulla scuola media
-1Sono abrogati i seguenti articoli:
-
-11 cpv. 3., prima frase - 20 - 22 cpv. 2 lett. b) - 23 - 28 cpv. 1 e 3 - 34 - 35.
-2L’art. 22 cpv. 1 e 2 lett. a) sarà abrogato con l’entrata in funzione dell’Istituto cantonale per
-l’abilitazione e l’aggiornamento dei docenti.
-Il Consiglio di Stato ne stabilirà la data di abrogazione.
-C Legge sulle scuole medie superiori e sulla scuola tecnica superiore
-
-Campo d’applicazione e ordinamento
-Art. 1 (nuovo testo)
-La presente legge si applica:
-a)
-alle scuole medie superiori propriamente dette, ossia al liceo e alla scuola cantonale di
-commercio;
-b) alla scuola magistrale;
-c) alla scuola tecnica superiore;
-d) alla scuola cantonale d’amministrazione annessa alla scuola cantonale di commercio;
-e) alla scuola degli assistenti tecnici annessa alla scuola tecnica superiore.
-L’istituto
-Art. 6 (nuovo testo)
-Il concetto di istituto, i suoi margini d’autonomia e le sue modalità costitutive sono deﬁniti
-dall’art. 24 della legge della scuola.
-Conduzione
-Art. 8 (nuovo testo)
-La conduzione dell’istituto è assicurata dagli organi previsti dalla legge della scuola e dai
-relativi regolamenti.
-Ricorsi
-Art. 22 (nuovo testo)
-La procedura di ricorso in materia di promozione è deﬁnita dalla legge della scuola e dal
-relativo regolamento.
-Finalità
-Art. 35 (nuovo testo)
-La scuola magistrale ha lo scopo di formare professionalmente i maestri delle scuole
-elementari, i maestri delle scuole dell’infanzia e i maestri di economia familiare e di attività
-tessili.
-Sezioni
-Art. 36 cpv 1 (nuovo testo)
-La scuola magistrale organizza i curricoli di studio e di preparazione pratica delle seguenti
-sezioni:
-a) la sezione per i maestri di scuola elementare (A),
-b) la sezione per i maestri delle scuole dell’infanzia (B),
-c) la sezione per i maestri di economia familiare e di attività tessili (C).
-cpv. 2 (invariato)
-cpv. 3 (invariato).
-Titoli di studio
-Art. 38 (nuovo testo)
-1Al termine degli studi il Dipartimento rilascia allo studente promosso uno dei seguenti titoli di
-studio:
-a) patente di maestro di scuola elementare;
-b) patente di maestro di scuola dell’infanzia;
-c) patente di maestro di economia familiare e di attività tessili.
-2La patente di maestro di economia familiare e di attività tessili abilita all’insegnamento delle
-attività tessili nella scuola elementare. Per l’insegnamento dell’economia familiare e delle
-attività tessili nella scuola media è richiesta l’abilitazione conferita dall’Istituto cantonale per
-l’abilitazione e l’aggiornamento dei docenti.
-3Coloro ai quali non può essere rilasciata una patente stante l’impedimento dell’art.37 cpv. 4,
-ricevono un attestato di frequenza della sezione della scuola magistrale nella quale hanno
-portato a termine gli studi.
-Scuola per esercitazioni pratiche
-Art. 40
-cpv. 1 (invariato)
-cpv. 2 (invariato)
-cpv. 3 (nuovo testo)
-Sezioni comunali di scuola elementare e di scuola dell’infanzia possono integrare la scuola per
-esercitazioni pratiche alle condizioni stabilite in una convenzione sottoscritta dal Consiglio di
-Stato e dal municipio del Comune interessato.
-
-Assistenza e aggiornamento
-Art. 41
-cpv. 1 (invariato)
-cpv. 2 (nuovo testo)
-Alla scuola magistrale è aﬃdato l’aggiornamento dei maestri delle scuole elementari e delle
-scuole dell’infanzia.
+A. Legge della scuola, del 29 maggio 1958[62]
+B. Legge sulla scuola media[63]
+C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore[64]
 D. Decreto legislativo concernente l’istituzione, con sede a Bellinzona, di una scuola
-tecnica media per la formazione dei tecnici elettromeccanici
-Norme sussidiarie
-Art. 12 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola del 29 maggio 1958, e della legge della scuola del 1° febbraio 1990.
-E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa
-Norme sussidiarie
-Art. 7 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola, del 29 maggio 1958, e della legge della scuola, del 1° febbraio 1990.
+tecnica media per la formazione dei tecnici elettromeccanici[65]
+E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa[66]
 F. Decreto legislativo concernente l’istituzione di una scuola cantonale preparatoria
-alle carriere dell’aviazione civile
-Norme sussidiarie
-Art. 8 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola del 29 maggio 1958, e della legge della scuola del 1° febbraio 1990.
+alle carriere dell’aviazione civile[67]
 G. Decreto legislativo concernente l’istituzione della scuola cantonale propedeutica
-per le professioni sanitarie e sociali di Lugano
-Norme sussidiarie
-Art. 9 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola del 29 maggio 1958, e della legge della scuola del 1° febbraio 1990.
+per le professioni sanitarie e sociali di Lugano[68]
 H. Decreto legislativo sulla scuola cantonale dei tecnici dell’abbigliamento di
-Lugano
-Norme sussidiarie
-Art. 10 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola del 29 maggio 1958, e della legge della scuola del 1° febbraio 1990.
-I. Decreto legislativo concernente
-segretariato d’albergo di Bellinzona
-
-l’istituzione
+Lugano[69]
+I. Decreto legislativo concernente l’istituzione
+segretariato d’albergo di Bellinzona[70]
 
 della
 
@@ -1184,23 +1006,15 @@ cantonale
 
 di
 
-Norme sussidiarie
-Art. 9 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola del 29 maggio 1958, e della legge della scuola del 1° febbraio 1990.
 L. Decreto legislativo concernente l’istituzione del Corso di formazione per
 programmatore-analista in informatica di gestione presso la Scuola cantonale di
-commercio di Bellinzona
-Norme sussidiarie
-Art. 10 (nuovo testo)
-Per quanto non è disciplinato dal presente decreto legislativo sono applicabili le norme della
-legge della scuola del 29 maggio 1958, e della legge della scuola del 1° febbraio 1990.
+commercio di Bellinzona[71]
 Entrata in vigore
 Art. 100
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato fissa la data dell’entrata in vigore.[60]
+Il Consiglio di Stato fissa la data dell’entrata in vigore.[72]
+
 Pubblicata nel BU 1991, 287.
 
 [1] Lett. abrogata dall’art. 31 L Alta scuola pedagogica; entrata in vigore il 23.9.2008 - BU 2008,
@@ -1211,68 +1025,82 @@ Pubblicata nel BU 1991, 287.
 5.10.1993 - BU 1993, 399.
 [5] Art. modificato dalla L 4.10.1993; in vigore dal 19.11.1993 - BU 1993, 397.
 [6] Nota marginale modificata dalla L 4.10.1993; in vigore dal 19.11.1993 - BU 1993, 397.
-[7] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[7] Lett. modificata dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 202.
 [8] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[9] Cpv. abrogato dall’art. 31 L Alta scuola pedagogica; entrata in vigore il 23.9.2008 - BU 2008,
+[9] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[10] Cpv. abrogato dall’art. 31 L Alta scuola pedagogica; entrata in vigore il 23.9.2008 - BU 2008,
 553; BU 2002, 104.
-[10] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[11] Art. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[12] Art. introdotto dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[13] Cpv. modificato dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 404.
-[14] Cpv. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-[15] Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-[16] Articolo; entrata in vigore: 2.9.1993 - BU 1993, 105.
-[17] Capitolo introdotto dalla L 5.11.2001; in vigore dall’11.1.2002 - BU 2002, 10.
-[18] Art. introdotto dalla L 5.11.2001; in vigore dall’11.1.2002 - BU 2002, 10.
-[19] Capoverso; entrata in vigore, limitatamente al credito annuale: 1.1.1993 - BU 1993, 41, per il
-monte ore: 1.2.1993 - BU 1993, 105.
+[11] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[12] Art. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[13] Art. introdotto dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[14] Cpv. modificato dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 404.
+[15] Cpv. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
+[16] Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
+[17] Articolo; entrata in vigore: 2.9.1993 - BU 1993, 105.
+[18] Capitolo introdotto dalla L 5.11.2001; in vigore dall’11.1.2002 - BU 2002, 10.
+[19] Art. introdotto dalla L 5.11.2001; in vigore dall’11.1.2002 - BU 2002, 10.
 [20] Capoverso; entrata in vigore, limitatamente al credito annuale: 1.1.1993 - BU 1993, 41, per il
 monte ore: 1.2.1993 - BU 1993, 105.
-[21] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
-[22] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
+[21] Capoverso; entrata in vigore, limitatamente al credito annuale: 1.1.1993 - BU 1993, 41, per il
+monte ore: 1.2.1993 - BU 1993, 105.
+[22] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+[23] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
 41.
-[23] Cpv. modiﬁcato dalla L 10.6.1996; in vigore dal 26.7.1996 - BU 1996, 261; precedente
+[24] Cpv. modiﬁcato dalla L 10.6.1996; in vigore dal 26.7.1996 - BU 1996, 261; precedente
 modifica: BU 1993, 41.
-[24] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
+[25] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
 41.
-[25] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
-[26] Art. abrogato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[27] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
-[28] Cpv. modificato dalla L 10.6.1996; in vigore dal 26.7.1996 - BU 1996, 261.
-[29] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
-41.
+[26] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+[27] Art. abrogato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[28] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+[29] Cpv. modificato dalla L 10.6.1996; in vigore dal 26.7.1996 - BU 1996, 261.
 [30] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
 41.
-[31] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
-[32] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[33] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
+[31] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
 41.
-[34] Cpv. introdotto dalla L 19.2.2002; in vigore dal 1.7.2002 - BU 2002, 103.
-[35] Cpv. abrogato dall’art. 31 L Alta scuola pedagogica; entrata in vigore il 23.9.2008 - BU 2008,
-553; BU 2002, 104.
-[36] Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-[37] Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
-[38] Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
-[39] Cpv. modificato dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 404.
-[40] Art. modificato dalla L 19.2.2002; in vigore dal 1.7.2002 - BU 2002, 103.
-[41] Art. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[42] Titolo modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[43] Nota marginale modificata dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[44] Art. abrogato dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
+[32] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+[33] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[34] Capoverso: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993,
+41.
+[35] Art. modiﬁcato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 202; precedente modiﬁca:
+BU 2002, 103.
+[36] Art. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 202; precedenti modiﬁche:
+BU 2002, 103; BU 2008, 553.
+[37] Art. abrogati dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 202.
+[38] Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
+[39] Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 708.
+[40] Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
+[41] Cpv. modificato dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 404.
+[42] Art. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 202; precedente modiﬁca:
+BU 2002, 103.
+[43] Art. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[44] Titolo modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[45] Nota marginale modificata dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[46] Art. abrogato dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
 
-[45] Cpv. modificato dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
-[46] Cpv. introdotto dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
-[47] Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
-[48] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[49] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+[47] Cpv. modificato dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
+[48] Cpv. introdotto dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
+[49] Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
 [50] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[51] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-[52] Lett. abrogata dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
-[53] Art. introdotto dalla L 3.6.2002; in vigore dall’anno scolastico 2002/03 - BU 2002, 222.
-[54] Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-[55] Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+[51] Articolo: entrata in vigore 2.9.1992 data d’inizio dell’anno scolastico 1992/1993 - BU 1993, 41.
+[52] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[53] Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+[54] Lett. abrogata dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
+[55] Art. introdotto dalla L 3.6.2002; in vigore dall’anno scolastico 2002/03 - BU 2002, 222.
 [56] Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-[57] Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-[58] Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-[59] Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-[60] Entrata in vigore: 2 settembre 1991 - BU 1991, 287.
+[57] Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+[58] Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+[59] Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+[60] Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+[61] Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+[62] Le modifiche sono inserite nella L menzionata.
+[63] Le modifiche sono inserite nella L menzionata.
+[64] Le modifiche sono inserite nella L menzionata.
+[65] Le modifiche sono inserite nella L menzionata.
+[66] Le modifiche sono inserite nella L menzionata.
+[67] Le modifiche sono inserite nella L menzionata.
+[68] Le modifiche sono inserite nella L menzionata.
+[69] Le modifiche sono inserite nella L menzionata.
+[70] Le modifiche sono inserite nella L menzionata.
+[71] Le modifiche sono inserite nella L menzionata.
+[72] Entrata in vigore: 2 settembre 1991 - BU 1991, 287.
