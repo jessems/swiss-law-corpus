@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2006-12-19"
-source: "https://www.lexfind.ch/tolv/32865/de"
+version: "2009-05-12"
+source: "https://www.lexfind.ch/tolv/32867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6732"
 format: "pdf"
 ---
@@ -114,32 +114,30 @@ Artikel 27 des Bundesgesetzes.
 3
 Das Verwaltungsgericht überprüft auch die Angemessenheit.
 
-Art. 10 *
-Beschwerde an das Bundesgericht
-Beschwerdeentscheide des Verwaltungsgerichtes können gemäss Artikel 21
-des Bundesgesetzes mit Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
+Art. 10 **
+......
 
 IV. Gebühren
 Art. 11*
-1
-Die Gebühr für das Verfahren vor der Bewilligungsinstanz beträgt 0,5 Prozent des Kaufpreises, mindestens jedoch 200 Franken und höchstens 6000
+1 Die Gebühr für das Verfahren vor der Bewilligungsinstanz beträgt 0,5 Pro-
+
+zent des Kaufpreises, mindestens jedoch 200 Franken und höchstens 6000
 Franken.
-2 . . . . . .**
+2
+. . . . . .**
 
 V. Schlussbestimmung
 Art. 12
 1
-
 Dieses Vollziehungsgesetz tritt nach Genehmigung durch den Bundesrat in
 Kraft.
-2
-Auf diesen Zeitpunkt hin wird das Vollziehungsgesetz vom 6. Mai 1962 zum
+2 Auf diesen Zeitpunkt hin wird das Vollziehungsgesetz vom 6. Mai 1962 zum
 Bundesbeschluss vom 23. März 1961 über den Erwerb von Grundstücken
 durch Personen im Ausland aufgehoben.
 
-** Aufgehoben LG 3. Mai 1987
+** Art. 10 aufgehoben LG 4. Mai 2008, Art. 11 Abs. 2 LG 3. Mai 1987
 
-1. 7. 2007–32
+1. 7. 2009 – 34
 
 3
 
@@ -147,7 +145,7 @@ III B/1/4
 
 Erwerb von Grundstücken durch Personen im Ausland – VG zum BG
 
-Anhang
+Anhang*
 Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des
 Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen:
 Elm
@@ -158,10 +156,11 @@ Luchsingen
 Filzbach
 Engi
 Schwanden
+Mühlehorn
 Änderungen des Vollziehungsgesetzes:
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 240)
-Art. 5 Abs. 2, 9 Abs. (1, 2) und 3 (n), 10, 11 Abs. 2 (+) in Kraft ab
+Art. 5 Abs. 2, 9 Abs. (1, 2) und 3 (n), (10), 11 Abs. 2 (+) in Kraft ab
 1. Oktober 1987 (Genehm. BR 17. November 1987)
 RR 7. Febr. 2006 (SBE 9. Bd. Heft 6 S. 279)
 (Anhang) in Kraft ab sofort
@@ -170,6 +169,12 @@ LG 7. Mai 2006
 Art. 1 Abs. 1, 3 Abs. 2, 5 Abs. 1 und 3, 6, 8, 9 Sachüberschrift, Abs. 1
 und 2 in Kraft ab sofort (RVO)
 RR 19. Dez. 2006 (SBE 10. Bd. Heft 3 S. 158)
+(Anhang) in Kraft ab sofort
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 515)
+Art. 10 (+) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7
+S. 521 Ziff. III
+RR 12. Mai 2009 (SBE 11. Bd. Heft 3 S. 243)
 Anhang in Kraft ab sofort
 
 4
