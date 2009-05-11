@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Convenzione del 5 ottobre 1961 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie"
 lang: "it"
-version: "2005-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20050920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20050920-it-pdf-a.pdf"
+version: "2009-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20090512/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20090512-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale l’8 giugno 19712
 Istrumento di ratificazione depositato dalla Svizzera il 18 agosto 1971
 Entrata in vigore per la Svizzera il 17 ottobre 1971
 
-(Stato 8 novembre 2005)
+(Stato 12 maggio 2009)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di stabilire regole comuni di soluzione dei conflitti di leggi in
@@ -29,7 +29,8 @@ materia di forma delle disposizioni testamentarie,
 hanno risolto di conchiudere a tale scopo una Convenzione e concordato
 le disposizioni seguenti:
 Art. 1
-Una disposizione testamentaria è valida quanto alla forma, se questa soddisfa al diritto interno:
+Una disposizione testamentaria è valida quanto alla forma, se questa soddisfa al
+diritto interno:
 a)
 
 del luogo, ove il testatore ha disposto, o
@@ -224,9 +225,10 @@ f)
 le disdette, conformemente all’articolo 19 capoverso 3.
 
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
-Fatto all’Aia, il 5 ottobre 1961, nelle lingue francese e inglese, il testo francese facendo fede in caso di divergenza fra i testi, in un solo esemplare, che sarà depositato
-nell’archivio del Governo dei Paesi Bassi e del quale sarà consegnata per via diplomatica una copia, certificata conforme, a ogni Stato rappresentato alla Nona sessione
-della Conferenza dell’Aia di diritto internazionale privato.
+Fatto all’Aia, il 5 ottobre 1961, nelle lingue francese e inglese, il testo francese
+facendo fede in caso di divergenza fra i testi, in un solo esemplare, che sarà depositato nell’archivio del Governo dei Paesi Bassi e del quale sarà consegnata per via
+diplomatica una copia, certificata conforme, a ogni Stato rappresentato alla Nona
+sessione della Conferenza dell’Aia di diritto internazionale privato.
 (Seguono le firme)
 
 5
@@ -235,7 +237,7 @@ della Conferenza dell’Aia di diritto internazionale privato.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d'applicazione il 20 settembre 2005
+Campo di applicazione il 12 maggio 20093
 Stati partecipanti
 
 Ratifica
@@ -245,12 +247,16 @@ successione (S)
 
 Antigua e Barbuda
 17 maggio
+Armenia*
+1° marzo
+22 settembre
 Australia*
+Stati australiani e territori
+continentali australiani
 22 settembre
-Stati australiani e territori continentali australiani
+Territorio australiano
+dell'Antartico
 22 settembre
-Territorio australiano dell'Antarti22 settembre
-co
 Territorio delle Isole del mare di
 Corallo
 22 settembre
@@ -263,12 +269,12 @@ Belgio*
 20 ottobre
 Bosnia e Erzegovina
 1° ottobre
-18 novembre
 Botswana*
+18 novembre
 Brunei
 10 maggio
 Cina
-Hong Kong*
+Hong Konga
 16 giugno
 Croazia
 23 aprile
@@ -304,28 +310,24 @@ Macedonia
 23 settembre
 Maurizio
 24 agosto
+Montenegro
+1° marzo
 Norvegia
 2 novembre
-Paesi Bassi*
-2 giugno
-Aruba
-1° gennaio
-Polonia*
-3 settembre
-Regno Unito*
-6 novembre
-Anguilla*
-6 novembre
-Bermuda*
-6 novembre
+
+3
+
 6
 
 Entrata in vigore
 
 1985 S
+2007 A
 1986 A
 
 1° novembre 1981
+30 aprile
+2007
 21 novembre 1986
 
 1986 A
@@ -402,13 +404,8 @@ Entrata in vigore
 1978
 1993 S
 1970 S
+2007 S
 1972
-1982
-1986
-1969 A
-1963
-1963
-1963
 
 19 novembre
 1° gennaio
@@ -421,13 +418,8 @@ Entrata in vigore
 5 febbraio
 8 settembre
 12 marzo
+3 giugno
 1° gennaio
-1° agosto
-2 marzo
-2 novembre
-5 gennaio
-5 gennaio
-5 gennaio
 
 1967
 1966
@@ -440,13 +432,11 @@ Entrata in vigore
 1979
 1991
 1968
+2006
 1973
-1982
-1986
-1969
-1964
-1964
-1964
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.211.312.1
 
@@ -460,8 +450,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Gibilterra*
+Paesi Bassi*
+2 giugno
+Aruba
+1° gennaio
+Polonia*
+3 settembre
 6 novembre
+Regno Unito*
+Anguilla*
+6 novembre
+Bermuda*
+6 novembre
+6 novembre
+Gibilterra*
 Isola di Man*
 6 novembre
 Isole Caimane*
@@ -474,9 +476,11 @@ Isole Vergini britanniche*
 16 dicembre
 6 novembre
 Montserrat*
-Sant'Elena e dipendenze (Ascen6 novembre
-sion e Tristan da Cunha)*
-Serbia e Montenegro
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
+6 novembre
+6 novembre
+Seicelle*
+Serbia
 26 aprile
 Slovenia
 8 giugno
@@ -488,15 +492,24 @@ Svezia
 9 luglio
 Svizzera*
 18 agosto
-23 novembre
 Swaziland*
+23 novembre
 Tonga*
 10 agosto
 Turchia*
 23 agosto
+*
+
+a
 
 Entrata in vigore
 
+1982
+1986
+1969 A
+1963
+1963
+1963
 1963
 1963
 1963
@@ -505,6 +518,12 @@ Entrata in vigore
 1964 A
 1963
 
+1° agosto
+2 marzo
+2 novembre
+5 gennaio
+5 gennaio
+5 gennaio
 5 gennaio
 5 gennaio
 5 gennaio
@@ -513,6 +532,12 @@ Entrata in vigore
 14 febbraio
 5 gennaio
 
+1982
+1986
+1969
+1964
+1964
+1964
 1964
 1964
 1964
@@ -521,6 +546,7 @@ Entrata in vigore
 1965
 1964
 
+1963
 1963
 2001 S
 1992 S
@@ -534,6 +560,7 @@ Entrata in vigore
 
 5 gennaio
 5 gennaio
+5 gennaio
 25 giugno
 10 giugno
 4 dicembre
@@ -545,6 +572,7 @@ Entrata in vigore
 
 1964
 1964
+1964
 1991
 1988
 1970
@@ -554,33 +582,32 @@ Entrata in vigore
 1965
 1983
 
-* Riserve e dichiarazioni.
-Le riserve e dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese si possono consultare sul Sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 23 ago. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-
-Riserve e dichiarazioni
-Svizzera3
-Al momento della ratificazione, la Svizzera ha fatto uso della riserva prevista
-nell’articolo 10. Pertanto, essa non riconoscerà le disposizioni testamentarie fatte,
-salvo in circostanze straordinarie, nella forma orale da un suo cittadino non avente
-alcuna altra cittadinanza.
-
-3
-
-DF dell’8 giu. 1971 (RU 1971 1365).
 
 7
 
 0.211.312.1
 
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
+Riserve e dichiarazioni
+Svizzera4
+Al momento della ratificazione, la Svizzera ha fatto uso della riserva prevista
+nell’articolo 10. Pertanto, essa non riconoscerà le disposizioni testamentarie fatte,
+salvo in circostanze straordinarie, nella forma orale da un suo cittadino non avente
+alcuna altra cittadinanza.
+
+4
+
 8
 
-Diritto delle persone, di famiglia e successorio. Diritti reali
+DF dell’8 giu. 1971 (RU 1971 1365).
