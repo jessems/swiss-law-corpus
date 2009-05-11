@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "1.5.4.5"
-title: "Legge sulla protezione della popolazione"
+title: "Legge sulla protezione della popolazione --> 1.5.4.2 / 500.100"
 lang: "it"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/127424/it"
+version: "2009-05-12"
+source: "https://www.lexfind.ch/tolv/127434/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22763"
 format: "pdf"
 ---
@@ -36,6 +36,9 @@ coordinare l’intervento delle organizzazioni civili di aiuto e di salvataggio 
 maggiori o di catastrofe.
 2Essa ha altresì lo scopo di garantire, in caso di stato di necessità, l’attività governativa e
 amministrativa e il funzionamento dei servizi tecnici indispensabili a livello cantonale e locale.
+3Il Consiglio di Stato può deﬁnire il sistema di comunicazione (rete radio) compatibile e
+[1]
+destinato a tutte le organizzazioni di sicurezza.
 Cantone
 1Il Cantone esercita la sorveglianza sulla protezione della popolazione e ne
 Art. 3
@@ -73,9 +76,11 @@ Intervento di altri enti o organizzazioni
 1Quando i mezzi civili non sono suﬃcienti, le organizzazioni partner possono, su
 Art. 6
 richiesta dell’autorità competente, essere affiancate a titolo sussidiario dall’esercito.
-2Sono inoltre chiamati a collaborare tutti gli enti o persone che possono essere utili allo scopo
-di protezione della popolazione.
+2
 
+2Sono inoltre chiamati a collaborare tutti gli enti o persone che possono essere utili allo scopo
+
+di protezione della popolazione.
 Capitolo II
 Organizzazioni di condotta e competenze
 Consiglio di Stato
@@ -139,9 +144,8 @@ Art. 14
 Per assicurare l’attività dell’organizzazione di condotta l’ente competente
 mantiene in uso i locali e le installazioni idonee; è possibile far capo ai servizi logistici di tutte
 le organizzazioni partner.
-Istruzione
-1
 
+Istruzione
 1Il Dipartimento predispone l’istruzione e l’esercitazione nell’ambito della
 Art. 15
 protezione della popolazione.
@@ -150,7 +154,6 @@ mediante una formazione teorica e esercitazioni pratiche, costantemente aggiorna
 indirizzate alla gestione di eventi maggiori e di catastrofi.
 3Di principio, ogni organizzazione partner cura la formazione di base e l’aggiornamento
 tecnico dei propri quadri e del proprio personale di condotta.
-
 Obbligo di prestare servizio
 a) Principio
 1Il Consiglio di Stato può chiamare a far parte dell’organo di condotta cantonale e
@@ -208,9 +211,11 @@ a) convocare le persone idonee allo scopo e alle esigenze dell’intervento;
 b)
 requisire i mezzi ed i beni necessari; valgono per analogia le norme del diritto federale
 sulla requisizione.
-2Durante lo stato di necessità le autorità competenti non sono in particolare tenute a seguire
-le procedure ordinarie d’approvazione, autorizzazione, concessione e aggiudicazione. Esse
+2
 
+2Durante lo stato di necessità le autorità competenti non sono in particolare tenute a seguire
+
+le procedure ordinarie d’approvazione, autorizzazione, concessione e aggiudicazione. Esse
 devono, nel limite del possibile, salvaguardare gli interessi privati.
 3La responsabilità dell’esecuzione e del ﬁnanziamento delle operazioni incombe all’autorità
 che ha dichiarato lo stato di necessità.
@@ -259,7 +264,8 @@ non hanno effetto sospensivo.
 Capitolo VI
 Disposizioni penali
 Violazioni delle norme della presente legge
-Art. 28
+Art.
+28
 Chiunque viola le prescrizioni della presente legge o delle sue disposizioni
 esecutive è punito con la multa ﬁno a fr. 10’000.-- e, inoltre, nei casi gravi o di recidiva, con la
 pena detentiva ﬁno a tre mesi. Nei casi di lieve entità o se l’autore ha agito per negligenza
@@ -272,8 +278,8 @@ dal Dipartimento nei casi di multa o ammonimento secondo la legge di procedura p
 contravvenzioni del 19 dicembre 1994;
 b) dall’autorità giudiziaria nei casi di pena detentiva.
 Capitolo VII
-Disposizioni finali
 
+Disposizioni finali
 Abrogazione di legge
 Art. 30
 La legge per lo stato di necessità del 15 aprile 1996 è abrogata.
@@ -281,7 +287,12 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 31
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina la data di entrata in vigore.[1]
+[2]
+2Il Consiglio di Stato ne determina la data di entrata in vigore.
 Pubblicata nel BU 2008, 307.
 
-[1] Entrata in vigore: 1° luglio 2008 - BU 2008, 307.
+[1]
+[2]
+
+Cpv. introdotto dal DL 18.3.2009; in vigore dal 12.5.2009 - BU 2009, 206.
+Entrata in vigore: 1° luglio 2008 - BU 2008, 307.
