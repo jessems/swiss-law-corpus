@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali"
 lang: "it"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20060919-it-pdf-a.pdf"
+version: "2009-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20090512/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20090512-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,18 @@ Traduzione1
 
 Accordo di Locarno
 istitutivo di una classificazione internazionale
-per i disegni o modelli industriali
+per i disegni e modelli industriali
 Conchiuso a Locarno l’8 ottobre 1968
 Approvato dall’Assemblea federale il 15 dicembre 19702
 Istrumento di ratificazione depositato il 27 gennaio 1971
 Entrato in vigore per la Svizzera il 27 aprile 1971
 
-(Stato 14 novembre 2006)
+(Stato 7 luglio 2009)
 
 Art. 1
 
-Costituzione di una Unione particolare; adozione di una classificazione internazionale
+Costituzione di una Unione particolare;
+adozione di una classificazione internazionale
 
 1) I paesi ai quali si applica il presente Accordo sono costituiti in Unione particolare.
 2) Essi adottano, per classificare disegni e modelli industriali, una identica classificazione (denominata in seguito «classificazione internazionale»).
@@ -36,8 +37,7 @@ una lista delle classi e sottoclassi;
 
 ii)
 
-un elenco alfabetico dei prodotti incorporanti disegni e modelli, con
-l’indicazione delle classi e sottoclassi alle quali essi sono assegnati;
+un elenco alfabetico dei prodotti incorporanti disegni e modelli, con l’indicazione delle classi e sottoclassi alle quali essi sono assegnati;
 
 iii) note esplicative.
 4) La lista delle classi e sottoclassi è quella annessa al presente Accordo, con riserva
@@ -51,12 +51,13 @@ b)
 La classificazione internazionale è redatta nelle lingue inglese e francese.
 Testi ufficiali della classificazione internazionale saranno stabiliti, previa
 consultazione dei Governi interessati, in altre lingue su decisione
-dell’Assemblea contemplata dall’articolo 5, a cura dell’Ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazio
+dell’Assemblea contemplata dall’articolo 5, a cura dell’Ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato nella Convenzione istitutiva dell’Organizzazione Mon-
 
 RU 1971 378; FF 1970 I 722
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta. La traduzione italiana è stata allestita congiuntamente dalle Amministrazioni d’Italia e di Svizzera d’intesa con l’OMPI.
+presente Raccolta. La traduzione italiana è stata allestita congiuntamente dalle
+Amministrazioni d’Italia e di Svizzera d’intesa con l’OMPI.
 2
 RU 1971 377
 
@@ -66,8 +67,7 @@ RU 1971 377
 
 Proprietà industriale
 
-nale») contemplato nella Convenzione istitutiva dell’Organizzazione
-Mondiale della Proprietà Intellettuale3 (denominata in seguito «Organizzazione»).
+diale della Proprietà Intellettuale3 (denominata in seguito «Organizzazione»).
 Art. 2
 
 Applicazione e portata giuridica della classificazione internazionale
@@ -104,20 +104,19 @@ questo si riunisca per esaminarle.
 4) Le decisioni del Comitato di esperti, relative alle modificazioni e aggiunte da
 apportare alla classificazione internazionale sono prese con la maggioranza semplice
 dei paesi dell’Unione particolare. Tuttavia, se esse implicano la creazione d’una
-
+nuova classe o il trasferimento di prodotti da una classe a un’altra la decisione deve
+essere unanime.
 3
 
 2
 
 RS 0.230
 
-Classificazione internazionale per i disegni o modelli industriali –
+Classificazione internazionale per i disegni o modelli industriali.
 Acc. di Locarno
 
 0.232.121.3
 
-nuova classe o il trasferimento di prodotti da una classe a un’altra la decisione deve
-essere unanime.
 5) Gli esperti hanno la facoltà di votare per corrispondenza.
 6) Qualora un paese non abbia designato un esperto per rappresentarlo ad una
 sessione dei Comitato di esperti oppure l’esperto designato non abbia espresso il suo
@@ -125,7 +124,8 @@ voto seduta stante o entro un termine stabilito dal regolamento interno del Comi
 si riterrà che il paese in questione ha accettato la decisioni del Comitato.
 Art. 4
 
-Notificazione e pubblicazione della classificazione e delle sue modificazioni e aggiunte
+Notificazione e pubblicazione della classificazione e delle sue
+modificazioni e aggiunte
 
 1) L’elenco alfabetico dei prodotti e le note esplicative adottate dal Comitato di
 esperti nonché qualsiasi modificazione o aggiunta alla classificazione internazionale
@@ -149,8 +149,7 @@ particolare.
 
 b)
 
-Il Governo di ogni paese dell’Unione particolare è rappresentato da un
-delegato, che può essere assistito da supplenti, consiglieri ed esperti.
+Il Governo di ogni paese dell’Unione particolare è rappresentato da un delegato, che può essere assistito da supplenti, consiglieri ed esperti.
 
 c)
 
@@ -163,9 +162,14 @@ i) tratta le questioni concernenti il mantenimento e lo sviluppo
 dell’Unione particolare e l’applicazione del presente Accordo;
 ii) impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione;
 iii) esamina e approva le relazioni e le attività del Direttore generale
-dell’Organizzazione (denominato in seguito: «Direttore generale»)
-relative all’Unione particolare e gli impartisce le necessarie direttive
-sulle questioni che sono di competenza dell’Unione particolare;
+dell’Organizzazione (denominato in seguito: «Direttore generale») relative all’Unione particolare e gli impartisce le necessarie direttive sulle
+questioni che sono di competenza dell’Unione particolare;
+iv) stabilisce il programma, adotta il bilancio biennale4 dell’Unione particolare e ne approva i conti di chiusura;
+
+4
+
+Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
+23 nov. 1981 (RU 1983 1092).
 
 3
 
@@ -173,7 +177,6 @@ sulle questioni che sono di competenza dell’Unione particolare;
 
 Proprietà industriale
 
-iv) stabilisce il programma, adotta il bilancio biennale4 dell’Unione particolare e ne approva i conti di chiusura;
 v) adotta il regolamento finanziario dell’Unione particolare;
 vi) decide che vengano stabiliti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese;
 vii) istituisce, oltre il Comitato di esperti indicato nell’articolo 3, gli altri
@@ -198,19 +201,21 @@ La metà dei paesi membri dell’Assemblea costituisce il quorum.
 
 c)
 
-Nonostante le disposizioni del comma b), qualora il numero dei paesi
-rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
-seguenti: L’Ufficio internazionale comunica dette risoluzioni ai paesi membri dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
+Nonostante le disposizioni del comma b), qualora il numero dei paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a
+un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
+risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
+divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
+L’Ufficio internazionale comunica dette risoluzioni ai paesi membri
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
 iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
-astensione. Se, allo scadere del termine, il numero dei paesi che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
+astensione. Se, allo scadere del termine, il numero dei paesi che hanno
+espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
-risoluzioni divengono esecutorie, purché nel contempo sia acquisita la
-maggioranza necessaria.
+risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 
 d)
 
-Riservate le disposizioni dell’articolo 8.2), l’Assemblea decide con la
-maggioranza dei due terzi dei voti espressi.
+Riservate le disposizioni dell’articolo 8.2), l’Assemblea decide con la maggioranza dei due terzi dei voti espressi.
 
 e)
 
@@ -225,20 +230,20 @@ esso.
 
 L’Assemblea si riunisce una volta ogni due anni5 in sessione ordinaria, su
 convocazione del Direttore generale e, salvo casi eccezionali, durante il
+medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
+
+5
 
 4
 
-4
-
-Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
+Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per là Svizzera dal
 23 nov. 1981 (RU 1983 1092).
 
-Classificazione internazionale per i disegni o modelli industriali –
+Classificazione internazionale per i disegni o modelli industriali.
 Acc. di Locarno
 
 0.232.121.3
 
-medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
 b)
 
 L’Assemblea è convocata in sessione straordinaria dal Direttore generale a
@@ -293,30 +298,26 @@ di voto, alle deliberazioni di dette conferenze.
 4) L’Ufficio internazionale svolge gli altri compiti che gli sono attribuiti.
 Art. 7
 1) a)
-b)
-
-5
 
 Finanze
 L’Unione particolare ha un bilancio preventivo.
-Il bilancio preventivo dell’Unione particolare comprende gli introiti e le
-spese proprie dell’Unione particolare, il suo contributo al bilancio delle
-spese comuni alle Unioni e, se è il caso, la somma messa a disposizione del
-bilancio della Conferenza dell’Organizzazione.
 
-Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per là Svizzera dal
-23 nov. 1981 (RU 1983 1092).
+b)
 
-5
+Il bilancio preventivo dell’Unione particolare comprende gli introiti e le spese proprie dell’Unione particolare, il suo contributo al bilancio delle spese
+comuni alle Unioni e, se è il caso, la somma messa a disposizione del bilancio della Conferenza dell’Organizzazione.
 
-0.232.121.3
 c)
-
-Proprietà industriale
 
 Sono comuni alle Unioni le spese che non vengono attribuite esclusivamente
 all’Unione particolare bensì anche a un’altra o ad altre Unioni amministrate
 dall’Organizzazione. Il contributo dell’Unione particolare a tali spese comuni è proporzionale all’interesse che le medesime presentano per essa.
+
+5
+
+0.232.121.3
+
+Proprietà industriale
 
 2) Il bilancio dell’Unione particolare è stabilito tenendo conto delle esigenze di
 coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazione.
@@ -324,16 +325,14 @@ coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazion
 i) i contributi dei paesi dell’Unione particolare;
 ii) le tasse e le somme riscosse per i servizi resi dall’Ufficio internazionale
 in relazione all’Unione particolare;
-iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale,
-concernenti l’Unione particolare, e i diritti inerenti a queste pubblicazioni;
+iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale, concernenti l’Unione particolare, e i diritti inerenti a queste pubblicazioni;
 iv) i doni, i lasciti e le sovvenzioni;
 v) le pigioni, gli interessi e altri diversi proventi.
 4) a)
 
 Per determinare la quota contributiva secondo l’alinea 3) i), i paesi
 dell’Unione particolare sono assegnati alla classe cui appartengono secondo
-l’Unione di Parigi per la protezione della proprietà industriale e pagano
-contributi annui in rapporto al numero di unità stabilito per tale classe in
+l’Unione di Parigi per la protezione della proprietà industriale e pagano contributi annui in rapporto al numero di unità stabilito per tale classe in
 quell’Unione.
 
 b)
@@ -366,22 +365,22 @@ regolamento finanziario.
 rapporto all’Assemblea.
 6) a)
 
-6
-
 L’Unione particolare possiede un fondo di cassa costituito mediante un
 pagamento unico effettuato da ciascun paese dell’Unione particolare. Se il
 fondo diviene insufficiente, l’Assemblea ne decide l’aumento.
-
-Classificazione internazionale per i disegni o modelli industriali –
-Acc. di Locarno
-
-0.232.121.3
 
 b)
 
 L’ammontare del pagamento iniziale di ciascun paese a tale fondo o della
 sua partecipazione ad un aumento è proporzionale al contributo del paese per
 l’anno in cui il fondo di cassa è costituito o l’aumento è deciso.
+
+6
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
+0.232.121.3
 
 c)
 
@@ -391,9 +390,9 @@ proposta del Direttore generale e dopo aver consultato il Comitato di coordiname
 7) a)
 
 L’accordo di sede concluso con il paese sul cui territorio l’Organizzazione è
-stabilita deve prevedere che, ove il fondo di cassa si riveli insufficiente,
-questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e
-le condizioni di concessione saranno oggetto, di volta in volta, di un particolare accordo tra questo paese e l’Organizzazione.
+stabilita deve prevedere che, ove il fondo di cassa si riveli insufficiente, questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e le
+condizioni di concessione saranno oggetto, di volta in volta, di un particolare
+accordo tra questo paese e l’Organizzazione.
 
 b)
 
@@ -417,28 +416,31 @@ dall’Assemblea. La maggioranza richiesta è dei tre quarti dei voti espressi; 
 le modificazioni dell’articolo 5 e del presente alinea esigono la maggioranza dei
 quattro quinti dei voti espressi.
 3) Ogni modificazione degli articoli elencati nell’alinea 1) entra in vigore un mese
-dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni
-d’accettazione, effettuate conformemente alle rispettive regole costituzionali, da
-parte di tre quarti dei paesi che erano membri dell’Unione particolare al momento in
-cui la modificazione è stata adottata. Una modificazione degli articoli accettata in tal
-modo vincola tutti i paesi che sono membri dell’Unione nel momento in cui la
-modificazione stessa entra in vigore o che ne divengono membri più tardi; tuttavia,
-una modificazione che accresca gli obblighi finanziari dei paesi dell’Unione particolare vincola soltanto quelli che hanno notificato di accettarla.
-
-7
-
-0.232.121.3
+dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni d’accettazione, effettuate conformemente alle rispettive regole costituzionali, da parte di tre
+quarti dei paesi che erano membri dell’Unione particolare al momento in cui la
+modificazione è stata adottata. Una modificazione degli articoli accettata in tal modo
+vincola tutti i paesi che sono membri dell’Unione nel momento in cui la modificazione stessa entra in vigore o che ne divengono membri più tardi; tuttavia, una
+modificazione che accresca gli obblighi finanziari dei paesi dell’Unione particolare
+vincola soltanto quelli che hanno notificato di accettarla.
 Art. 9
-
-Proprietà industriale
 
 Ratifica, adesione; entrata in vigore
 
 1) Qualsiasi paese partecipe della Convenzione di Parigi per la protezione della
 proprietà industriale6 può ratificare il presente Accordo, se lo ha firmato, oppure
 aderirvi.
-2) Gli strumenti di ratifica e di adesione vanno depositati presso il Direttore
-generale.
+
+6
+
+RS 0.232.01/.04
+
+7
+
+0.232.121.3
+
+Proprietà industriale
+
+2) Gli strumenti di ratifica e di adesione vanno depositati presso il Direttore generale.
 3) a)
 
 Nei riguardi dei primi cinque paesi che hanno depositato strumenti di ratifica
@@ -482,26 +484,26 @@ avrà ricevuto la notificazione.
 3) La facoltà di denuncia prevista dal presente articolo non potrà essere esercitata
 prima che sia trascorso un periodo di cinque anni a partire dalla data in cui il paese è
 divenuto membro dell’Unione particolare.
-
-6
-7
-
-8
-
-RS 0.232.01/.04
-RS 0.232.01/.04
-
-Classificazione internazionale per i disegni o modelli industriali –
-Acc. di Locarno
-
 Art. 13
-
-0.232.121.3
 
 Territori
 
 Sono applicabili al presente Accordo le disposizioni dell’articolo 24 della Convenzione di Parigi per la protezione della proprietà industriale8.
+
+7
+8
+
+8
+
+RS 0.232.01/.04
+RS 0.232.04 e 0.232.01/.03 art. 16bis
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
 Art. 14
+
+0.232.121.3
 
 Firma, lingue, notificazioni
 
@@ -535,14 +537,9 @@ Fino all’entrata in funzione del primo Direttore generale, i riferimenti testu
 all’Ufficio internazionale dell’Organizzazione o al Direttore generale vanno intesi
 come fatti rispettivamente agli Uffici internazionali riuniti per la protezione della
 proprietà intellettuale (BIRPI) o al loro Direttore.
-In fede di che, i sottoscritti, all’uopo debitamente autorizzati, hanno firmato il
-presente Accordo.
+In fede di che, i sottoscritti, all’uopo debitamente autorizzati, hanno firmato il presente Accordo.
 Fatto in Locarno, l’8 ottobre 1968.
 (Seguono le firme)
-
-8
-
-RS 0.232.04 e 0.232.01/.03 art. 16bis
 
 9
 
@@ -551,21 +548,9 @@ RS 0.232.04 e 0.232.01/.03 art. 16bis
 Proprietà industriale
 
 Allegato9
-Lista delle classi e delle sottoclassi della classificazione internazionale
 
-9
-
-10
-
-Le modificazioni non sono più pubblicate nella RU, l’allegato, di conseguenza, non
-compare più nella presente Raccolta. Per informazioni rivolgersi all’Ufficio federale della
-proprietà intellettuale, 3003 Berna.
-
-Classificazione internazionale per i disegni o modelli industriali –
-Acc. di Locarno
-
-0.232.121.3
-
+Lista delle classi e delle sottoclassi della classificazione
+internazionale
 Risoluzione
 Adottata dalla Conferenza di Locarno il 7 ottobre 1968
 
@@ -585,13 +570,20 @@ alinea 2).
 5) Le spese di viaggio e di soggiorno dei membri del Comitato provvisorio sono a
 carico dei paesi che essi rappresentano.
 
-11
+9
+
+10
+
+Le modificazioni non sono più pubblicate nella RU, l’allegato, di conseguenza, non
+compare più nella presente Raccolta. Per informazioni rivolgersi all’Ufficio federale della
+proprietà intellettuale, 3003 Berna.
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
 
 0.232.121.3
 
-Proprietà industriale
-
-Campo d'applicazione il 19 settembre 200610
+Campo d'applicazione il 7 luglio 200910
 Stati partecipanti
 
 Ratifica
@@ -599,12 +591,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Argentina
+Armenia
 Austria
 Azerbaigian
 Belarus
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cina
 Corea (Nord)
 Croazia
@@ -634,17 +629,16 @@ Kirghizistan
 Lettonia
 Macedonia
 Malawi
-Messico
-Moldova
-Mongolia
-Norvegia
 
+9 febbraio
+13 aprile
 22 giugno
 14 luglio
 24 aprile
 23 marzo
 2 giugno
 27 novembre
+18 dicembre
 17 giugno
 6 marzo
 28 luglio
@@ -662,12 +656,15 @@ Norvegia
 11 giugno
 11 giugno
 
+2009 A
+0207 A
 1990
 2003 A
 1998 A
 2004
 1993 S
 2000 A
+1992 S
 1996 A
 1997 A
 1992 S
@@ -685,12 +682,15 @@ Norvegia
 1975
 1975
 
+9 maggio
+13 luglio
 26 settembre
 14 ottobre
 24 luglio
 23 giugno
 1° marzo
 27 febbraio
+1° gennaio
 19 settembre
 6 giugno
 8 ottobre
@@ -708,12 +708,15 @@ Norvegia
 13 settembre
 13 settembre
 
+2009
+2007
 1990
 2003
 1998
 2004
 1992
 2001
+1993
 1996
 1997
 1991
@@ -743,10 +746,6 @@ Norvegia
 14 gennaio
 23 luglio
 24 luglio
-26 ottobre
-1° settembre
-16 marzo
-27 gennaio
 
 1975
 1990
@@ -760,10 +759,6 @@ Norvegia
 2005 A
 1993 S
 1995 A
-2000 A
-1997 A
-2001 A
-1971
 
 13 settembre
 25 ottobre
@@ -777,10 +772,6 @@ Norvegia
 14 aprile
 8 settembre
 24 ottobre
-26 gennaio
-1° dicembre
-16 giugno
-27 aprile
 
 1975
 1990
@@ -794,22 +785,19 @@ Norvegia
 2005
 1991
 1995
-2001
-1997
-2001
-1971
 
 10
-
-12
 
 Entrata in vigore
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
-Classificazione internazionale per i disegni o modelli industriali –
-Acc. di Locarno
+11
+
+0.232.121.3
+
+Proprietà industriale
 
 Stati partecipanti
 
@@ -818,10 +806,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Messico
+Moldova
+Mongolia
+Montenegro
+Norvegia
 Paesi Bassi
 Aruba
 Regno Unito
-Repubblica Ceca
 Romania
 Russia*
 Serbia
@@ -834,14 +826,19 @@ Tagikistan*
 Trinidad e Tobago
 Turchia
 Turkmenistan
+Ucraina
 Ungheria
 Uruguay
 Uzbekistan
 
+26 ottobre
+1° settembre
+16 marzo
+4 dicembre
+27 gennaio
 23 dicembre
 8 novembre
 21 luglio
-18 dicembre
 31 marzo
 8 settembre
 14 giugno
@@ -854,20 +851,25 @@ Uzbekistan
 20 dicembre
 31 agosto
 7 marzo
+7 aprile
 28 settembre
 19 ottobre
 19 aprile
 
 *
 
-0.232.121.3
+12
 
 Entrata in vigore
 
+2000 A
+1997 A
+2001 A
+2006 S
+1971
 1976
 1986
 2003 A
-1992 S
 1998 A
 1972
 2001 S
@@ -880,14 +882,19 @@ Entrata in vigore
 1995 A
 1998 A
 2006 A
+2009 A
 1973
 1999 A
 2006 A
 
+26 gennaio
+1° dicembre
+16 giugno
+3 giugno
+27 aprile
 30 marzo
 8 novembre
 21 ottobre
-1° gennaio
 30 giugno
 15 dicembre
 27 aprile
@@ -900,14 +907,19 @@ Entrata in vigore
 20 marzo
 30 novembre
 7 giugno
+7 luglio
 1° gennaio
 19 gennaio
 19 luglio
 
+2001
+1997
+2001
+2006
+1971
 1977
 1986
 2003
-1993
 1998
 1972
 1992
@@ -920,20 +932,13 @@ Entrata in vigore
 1996
 1998
 2006
+2009
 1974
 2000
 2006
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi sipossono
-consultare sul sito internet della Organizzazione mondiale della proprietàintellettuale:
-www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-13
-
-0.232.121.3
-
-14
-
-Proprietà industriale
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi
+sipossono consultare sul sito internet della Organizzazione mondiale della proprietà
+intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
