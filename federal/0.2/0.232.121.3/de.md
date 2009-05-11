@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Abkommen von Locarno vom 8. Oktober 1968 zur Errichtung einer Internationalen Klassifikation für gewerbliche Muster und Modelle"
 lang: "de"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20060919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20060919-de-pdf-a.pdf"
+version: "2009-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20090512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20090512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1971
 In Kraft getreten für die Schweiz am 27. April 1971
 
-(Stand am 14. November 2006)
+(Stand am 7. Juli 2009)
 
 Art. 1
 
@@ -38,14 +38,14 @@ eine Einteilung der Klassen und Unterklassen;
 
 ii)
 
-eine alphabetische Liste der Waren, die Gegenstand von Mustern und
-Modellen sein können, mit Angabe der Klassen und Unterklassen, in die sie
+eine alphabetische Liste der Waren, die Gegenstand von Mustern und Modellen sein können, mit Angabe der Klassen und Unterklassen, in die sie
 eingeordnet sind;
 
 iii) erläuternde Anmerkungen.
-4) Die Einteilung der Klassen und Unterklassen ist die diesem Abkommen als Anhang angefügte Einteilung, vorbehaltlich der Änderungen und Ergänzungen, die von
-dem gemäss Artikel 3 gebildeten Sachverständigenausschuss (im folgenden als «der
-Sachverständigenausschuss» bezeichnet) daran vorgenommen werden können.
+4) Die Einteilung der Klassen und Unterklassen ist die diesem Abkommen als
+Anhang angefügte Einteilung, vorbehaltlich der Änderungen und Ergänzungen, die
+von dem gemäss Artikel 3 gebildeten Sachverständigenausschuss (im folgenden als
+«der Sachverständigenausschuss» bezeichnet) daran vorgenommen werden können.
 5) Die alphabetische Warenliste und die erläuternden Anmerkungen werden von dem
 Sachverständigenausschuss in dem durch Artikel 3 festgelegten Verfahren angenommen.
 6) Die Internationale Klassifikation kann von dem Sachverständigenausschuss in
@@ -84,15 +84,17 @@ Klassifikation
 1) Vorbehaltlich der sich aus diesem Abkommen ergebenden Verpflichtungen hat die
 Internationale Klassifikation nur verwaltungsmässige Bedeutung. Jedoch kann ihr
 jedes Land die ihm geeignet erscheinende rechtliche Bedeutung beilegen. Insbesondere bindet die Internationale Klassifikation die Länder des besonderen Verbandes
-nicht hinsichtlich der Art und des Umfangs des Schutzes des Musters oder
-Modells in diesen Ländern.
+nicht hinsichtlich der Art und des Umfangs des Schutzes des Musters oder Modells in
+diesen Ländern.
 2) Jedes Land des besonderen Verbandes behält sich vor, die Internationale Klassifikation als Haupt- oder Nebenklassifikation anzuwenden.
 3) Die Behörden der Länder des besonderen Verbandes werden in den amtlichen
-Urkunden über die Hinterlegung oder Eintragung der Muster oder Modelle und, sofern sie amtlich veröffentlicht werden, in diesen Veröffentlichungen die Nummern
+Urkunden über die Hinterlegung oder Eintragung der Muster oder Modelle und,
+sofern sie amtlich veröffentlicht werden, in diesen Veröffentlichungen die Nummern
 der Klassen und Unterklassen der Internationalen Klassifikation angeben, in welche
 die Waren eingeordnet sind, die Gegenstand der Muster oder Modelle sind.
 4) Bei der Auswahl der in die alphabetische Warenliste aufzunehmenden Benennungen wird der Sachverständigenausschuss, soweit möglich, die Verwendung von
-Benennungen vermeiden, an denen Ausschliesslichkeitsrechte bestehen können. Jedoch darf die Aufnahme einer Bezeichnung in die alphabetische Liste nicht als Meinungsäusserung des Sachverständigenausschusses darüber ausgelegt werden, ob an
+Benennungen vermeiden, an denen Ausschliesslichkeitsrechte bestehen können.
+Jedoch darf die Aufnahme einer Bezeichnung in die alphabetische Liste nicht als Meinungsäusserung des Sachverständigenausschusses darüber ausgelegt werden, ob an
 dieser Bezeichnung Ausschliesslichkeitsrechte bestehen oder nicht.
 Art. 3
 
@@ -114,7 +116,7 @@ wird von dieser dem Internationalen Büro mitgeteilt. Die Vorschläge der Behör
 
 SR 0.230
 
-Internationale Klassifikation für gewerbliche Muster und Modelle –
+Internationale Klassifikation für gewerbliche Muster und Modelle.
 Abkommen von Locarno
 
 0.232.121.3
@@ -126,18 +128,19 @@ die Überführung von Waren aus einer Klasse in eine andere zur Folge, ist Einst
 5) Die Sachverständigen können schriftlich abstimmen.
 6) Macht ein Land keinen Vertreter für eine bestimmte Sitzung des Sachverständigenausschusses namhaft oder gibt der namhaft gemachte Sachverständige seine
 Stimme nicht während der Sitzung oder innerhalb einer durch die Geschäftsordnung
-festzusetzenden Frist ab, so wird angenommen, dass das betreffende Land dem Beschluss des Ausschusses zustimmt.
+festzusetzenden Frist ab, so wird angenommen, dass das betreffende Land dem
+Beschluss des Ausschusses zustimmt.
 Art. 4
 
 Notifizierung und Veröffentlichung der Klassifikation und ihrer
 Änderungen und Ergänzungen
 
-1) Die alphabetische Warenliste und die erläuternden Anmerkungen, die vom Sachverständigenausschuss angenommen wurden, sowie jede von ihm beschlossene Änderung und Ergänzung der Internationalen Klassifikation werden vom Internationalen
-Büro den Behörden der Länder des besonderen Verbandes notifiziert. Die Beschlüsse
-des Sachverständigenausschusses treten mit dem Eingang der Notifikation in Kraft.
-Haben sie jedoch die Bildung einer neuen Klasse oder die Überführung von Waren
-aus einer Klasse in eine andere zur Folge, treten sie sechs Monate nach dem Zeitpunkt
-der Absendung der Notifikation in Kraft.
+1) Die alphabetische Warenliste und die erläuternden Anmerkungen, die vom Sachverständigenausschuss angenommen wurden, sowie jede von ihm beschlossene
+Änderung und Ergänzung der Internationalen Klassifikation werden vom Internationalen Büro den Behörden der Länder des besonderen Verbandes notifiziert. Die
+Beschlüsse des Sachverständigenausschusses treten mit dem Eingang der Notifikation
+in Kraft. Haben sie jedoch die Bildung einer neuen Klasse oder die Überführung von
+Waren aus einer Klasse in eine andere zur Folge, treten sie sechs Monate nach dem
+Zeitpunkt der Absendung der Notifikation in Kraft.
 2) Das Internationale Büro als Verwahrstelle der Internationalen Klassifikation
 nimmt die in Kraft getretenen Änderungen und Ergänzungen in die Klassifikation auf.
 Die Änderungen und Ergänzungen werden in den von der Versammlung zu bezeichnenden Zeitschriften veröffentlicht.
@@ -178,7 +181,8 @@ ii)
 erteilt dem Internationalen Büro Weisungen für die Vorbereitung der
 Revisionskonferenzen;
 iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der
-Organisation (im folgenden als «der Generaldirektor» bezeichnet) betreffend den besonderen Verband und erteilt ihm alle zweckdienlichen
+Organisation (im folgenden als «der Generaldirektor» bezeichnet)
+betreffend den besonderen Verband und erteilt ihm alle zweckdienlichen
 Weisungen in Fragen, die in die Zuständigkeit des besonderen Verbandes fallen,
 iv) legt das Programm fest, beschliesst den Zweijahres-Haushaltsplan4 des
 besonderen Verbandes und billigt seine Rechnungsabschlüsse;
@@ -221,19 +225,20 @@ das Verfahren der Versammlung nur dann wirksam, wenn die folgenden Bedingungen e
 Mitgliedländern der Versammlung mit, die nicht vertreten waren, und lädt sie
 ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilung an
 schriftlich ihre Stimme oder Stimmenthaltung bekannt zu geben. Entspricht
-nach Ablauf der Frist die Zahl der Länder, die auf diese Weise
-ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
+nach Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme
+oder Stimmenthaltung bekanntgegeben haben, mindestens der Zahl der
 
-Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit 23.
-Nov. 1981 (AS 1983 1092).
+Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
+23. Nov. 1981 (AS 1983 1092).
 
-Internationale Klassifikation für gewerbliche Muster und Modelle –
+Internationale Klassifikation für gewerbliche Muster und Modelle.
 Abkommen von Locarno
 
 0.232.121.3
 
-Zahl der Länder, die für die Erreichung des Quorums während der Tagung
-gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
+Länder, die für die Erreichung des Quorums während der Tagung gefehlt
+hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche
+Mehrheit noch vorhanden ist.
 d)
 
 Vorbehaltlich des Artikels 8 Absatz 2 fasst die Versammlung ihre Beschlüsse
@@ -293,8 +298,8 @@ wegen Sekretär dieser Organe.
 Das Internationale Büro bereitet nach den Weisungen der Versammlung die
 Konferenzen zur Revision der Bestimmungen des Abkommens mit Ausnahme der Artikel 5 bis 8 vor.
 
-Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit 23.
-Nov. 1981 (AS 1983 1092).
+Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
+23. Nov. 1981 (AS 1983 1092).
 
 5
 
@@ -367,7 +372,7 @@ aller Länder.
 
 6
 
-Internationale Klassifikation für gewerbliche Muster und Modelle –
+Internationale Klassifikation für gewerbliche Muster und Modelle.
 Abkommen von Locarno
 
 0.232.121.3
@@ -388,8 +393,7 @@ ist.
 
 e)
 
-Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der
-Finanzvorschriften übernommen.
+Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
 
 5) Die Höhe der Gebühren und Beiträge für Dienstleistungen des Internationalen
 Büros im Rahmen des besonderen Verbandes wird vom Generaldirektor festgesetzt,
@@ -426,19 +430,20 @@ Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
 Jahres wirksam, in dem sie notifiziert worden ist.
 
 8) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem
-oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung bestimmt werden.
+oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung
+bestimmt werden.
+
+7
+
+0.232.121.3
 Art. 8
+
+Gewerblicher Rechtsschutz
 
 Änderung der Artikel 5 bis 8
 
 1) Vorschläge zur Änderung der Artikel 5, 6, 7 und dieses Artikels können von jedem
 Land des besonderen Verbandes oder vom Generaldirektor vorgelegt werden. Diese
-7
-
-0.232.121.3
-
-Gewerblicher Rechtsschutz
-
 Vorschläge werden vom Generaldirektor mindestens sechs Monate, bevor sie in der
 Versammlung beraten werden, den Ländern des besonderen Verbandes mitgeteilt.
 2) Jede Änderung der in Absatz 1 bezeichneten Artikel wird von der Versammlung
@@ -447,7 +452,8 @@ beschlossen. Der Beschluss erfordert drei Viertel der abgegebenen Stimmen; jede
 3) Jede Änderung der in Absatz 1 bezeichneten Artikel tritt einen Monat nach dem
 Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig
 zustandegekommenen Annahme des Änderungsvorschlags von drei Vierteln der
-Länder, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglied des besonderen Verbandes waren, beim Generaldirektor eingegangen sind. Jede auf diese
+Länder, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglied des
+besonderen Verbandes waren, beim Generaldirektor eingegangen sind. Jede auf diese
 Weise angenommene Änderung der genannten Artikel bindet alle Länder, die im
 Zeitpunkt des Inkrafttretens der Änderung Mitglied des besonderen Verbandes sind
 oder später Mitglied werden; jedoch bindet eine Änderung, die die finanziellen Verpflichtungen der Länder des besonderen Verbandes erweitert, nur die Länder, die die
@@ -478,12 +484,7 @@ Art. 10
 Geltung und Dauer des Abkommens
 
 Dieses Abkommen hat dieselbe Geltung und Dauer wie die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums7.
-Art. 11
 
-Revision der Artikel 1 bis 4 und 9 bis 15
-
-1) Die Artikel 1 bis 4 und 9 bis 15 dieses Abkommens können Revisionen unterzogen
-werden, um wünschenswerte Verbesserungen einzuführen.
 6
 7
 
@@ -492,11 +493,17 @@ werden, um wünschenswerte Verbesserungen einzuführen.
 SR. 0.232.01/04
 SR. 0.232.01/04
 
-Internationale Klassifikation für gewerbliche Muster und Modelle –
+Internationale Klassifikation für gewerbliche Muster und Modelle.
 Abkommen von Locarno
+
+Art. 11
 
 0.232.121.3
 
+Revision der Artikel 1 bis 4 und 9 bis 15
+
+1) Die Artikel 1 bis 4 und 9 bis 15 dieses Abkommens können Revisionen unterzogen
+werden, um wünschenswerte Verbesserungen einzuführen.
 2) Jede Revision soll Gegenstand einer Konferenz sein, die zwischen den Delegierten
 der Mitgliedländer des besonderen Verbandes stattfindet.
 Art. 12
@@ -534,7 +541,6 @@ die es verlangt.
 Nationen registrieren.
 5) Der Generaldirektor notifiziert den Regierungen aller Länder des besonderen
 Verbandes den Zeitpunkt des Inkrafttretens dieses Abkommens, die Unterzeichnungen, die Hinterlegungen von Ratifikations- oder Beitrittsurkunden, die Annahmen der
-Änderungen dieses Abkommens und den Zeitpunkt des Inkrafttretens dieser Änderungen und die Notifikationen von Kündigungen.
 
 8
 
@@ -543,9 +549,11 @@ SR 0.232.04 und 0.232.01/.03 Art. 16bis
 9
 
 0.232.121.3
-Art. 15
 
 Gewerblicher Rechtsschutz
+
+Änderungen dieses Abkommens und den Zeitpunkt des Inkrafttretens dieser Änderungen und die Notifikationen von Kündigungen.
+Art. 15
 
 Übergangsbestimmung
 
@@ -558,7 +566,7 @@ Geschehen in Locarno am 8. Oktober 1968.
 
 10
 
-Internationale Klassifikation für gewerbliche Muster und Modelle –
+Internationale Klassifikation für gewerbliche Muster und Modelle.
 Abkommen von Locarno
 
 0.232.121.3
@@ -581,8 +589,8 @@ Gewerblicher Rechtsschutz
 
 Entschliessung
 Angenommen von der Konferenz von Locarno am 7. Oktober 1968
-1) Beim Internationalen Büro wird ein vorläufiger Sachverständigenausschuss gebildet. Diesem Ausschuss gehört ein Vertreter jedes der Länder an, die das Abkommen von Locarno zur Errichtung einer Internationalen Klassifikation für gewerbliche
-Muster und Modelle unterzeichnet haben.
+1) Beim Internationalen Büro wird ein vorläufiger Sachverständigenausschuss
+gebildet. Diesem Ausschuss gehört ein Vertreter jedes der Länder an, die das Abkommen von Locarno zur Errichtung einer Internationalen Klassifikation für gewerbliche Muster und Modelle unterzeichnet haben.
 2) Der vorläufige Ausschuss wird beauftragt, dem Internationalen Büro Vorschläge
 für die in Artikel 1 Absatz 5) dieses Abkommens genannte alphabetische Warenliste
 und die erläuternden Anmerkungen zu unterbreiten. Er wird auch die diesem Abkommen als Anhang angefügte Einteilung der Klassen und Unterklassen überprüfen
@@ -599,16 +607,20 @@ gehen zu Lasten der von ihnen vertretenen Länder.
 
 0.232.121.3
 
-Internationale Klassifikation für gewerbliche Muster und Modelle –
+Internationale Klassifikation für gewerbliche Muster und Modelle.
 Abkommen von Locarno
 
-Geltungsbereich am 19. September 200610
+Geltungsbereich am 7. Juli 200910
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Argentinien
+Armenien
 Aserbaidschan
 Belarus
 Belgien
@@ -644,172 +656,140 @@ Lettland
 Malawi
 Mazedonien
 Mexiko
-Moldau
-Mongolei
-Niederlande
 
+9. Februar
+2009 B
+13. April
+2007 B
 14. Juli
-24. April
-23. März
-2. Juni
-27. November
-17. Juni
-27. Januar
-25. Juli
-31. Juli
-15. Februar
-11. August
-11. Juni
-11. Juni
-
 2003 B
+24. April
 1998 B
+23. März
 2004
+2. Juni
 1993 N
-2000 B
+27. November 2000 B
+17. Juni
 1996 B
+27. Januar
 1971
+25. Juli
 1990
+31. Juli
 1996 B
+15. Februar
 1972
+11. August
 1975
+11. Juni
 1975
+11. Juni
 1975
 
+9. Mai
+2009
+13. Juli
+2007
 14. Oktober
-24. Juli
-23. Juni
-1. März
-27. Februar
-19. September
-27. April
-25. Oktober
-31. Oktober
-16. Mai
-13. September
-13. September
-13. September
-
 2003
-1998
-2004
-1992
-2001
-1996
-1971
-1990
-1996
-1972
-1975
-1975
-1975
-
-11. Juni
-11. Juni
-11. Juni
-11. Juni
-11. Juni
-11. Juni
-11. Juni
-4. Juni
-5. August
-9. Juli
-23. Dezember
-2. Mai
-7. August
-10. September
-6. März
-28. Juli
-9. Juli
-14. Januar
 24. Juli
-23. Juli
-26. Oktober
-1. September
-16. März
-23. Dezember
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1999 B
-1996 B
-1970 B
-1994 B
-1975
-2002 B
-1998 B
-1997 B
-1992 N
-1998 B
-2005 B
-1995 B
-1993 N
-2000 B
-1997 B
-2001 B
-1976
-
-13. September
-13. September
-13. September
-13. September
-13. September
-13. September
-13. September
-4. September
-5. November
+1998
+23. Juni
+2004
+1. März
+1992
+27. Februar
+2001
+19. September 1996
 27. April
-9. April
-12. August
-7. November
-10. Dezember
-6. Juni
-8. Oktober
-9. Oktober
-14. April
-24. Oktober
-8. September
-26. Januar
-1. Dezember
-16. Juni
-30. März
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1999
-1996
 1971
-1995
+25. Oktober
+1990
+31. Oktober
+1996
+16. Mai
+1972
+13. September 1975
+13. September 1975
+13. September 1975
+
+11. Juni
 1975
-2002
-1998
-1997
-1991
-1998
-2005
+11. Juni
+1975
+11. Juni
+1975
+11. Juni
+1975
+11. Juni
+1975
+11. Juni
+1975
+11. Juni
+1975
+4. Juni
+1999 B
+5. August
+1996 B
+9. Juli
+1970 B
+23. Dezember 1994 B
+2. Mai
+1975
+7. August
+2002 B
+10. September 1998 B
+6. März
+1997 B
+28. Juli
+1992 N
+9. Juli
+1998 B
+14. Januar
+2005 B
+24. Juli
+1995 B
+23. Juli
+1993 N
+26. Oktober
+2000 B
+
+13. September 1975
+13. September 1975
+13. September 1975
+13. September 1975
+13. September 1975
+13. September 1975
+13. September 1975
+4. September 1999
+5. November 1996
+27. April
+1971
+9. April
 1995
-1991
-2001
+12. August
+1975
+7. November 2002
+10. Dezember 1998
+6. Juni
 1997
+8. Oktober
+1991
+9. Oktober
+1998
+14. April
+2005
+24. Oktober
+1995
+8. September 1991
+26. Januar
 2001
-1977
 
 10
 
-Inkrafttreten
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -823,6 +803,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Moldau
+Mongolei
+Montenegro
+Niederlande
 Aruba
 Norwegen
 Österreich
@@ -839,103 +825,104 @@ Trinidad und Tobago
 Tschechische Republik
 Türkei
 Turkmenistan
+Ukraine
 Ungarn
 Uruguay
 Usbekistan
 Vereinigtes Königreich
 
-8. November
+1. September 1997 B
+16. März
+2001 B
+4. Dezember 2006 N
+23. Dezember 1976
+8. November 1986
 27. Januar
+1971
 22. Juni
+1990
 31. März
-8. September
+1998 B
+8. September 1972
 7. Juli
+1970
 27. Januar
+1971
 14. Juni
-30. Dezember
+2001 N
+30. Dezember 1992 N
 12. Juni
+1992 N
 10. August
+1973
 14. Februar
-20. Dezember
-18. Dezember
+1994 N
+20. Dezember 1995 B
+18. Dezember 1992 N
 31. August
+1998 B
 7. März
-28. September
+2006 B
+7. April
+2009 B
+28. September 1973
 19. Oktober
+1999 B
 19. April
+2006 B
 21. Juli
+2003 B
+
+1. Dezember 1997
+16. Juni
+2001
+3. Juni
+2006
+30. März
+1977
+8. November 1986
+27. April
+1971
+26. September 1990
+30. Juni
+1998
+15. Dezember 1972
+27. April
+1971
+27. April
+1971
+27. April
+1992
+1. Januar
+1993
+25. Juni
+1991
+17. November 1973
+21. Dezember 1991
+20. März
+1996
+1. Januar
+1993
+30. November 1998
+7. Juni
+2006
+7. Juli
+2009
+1. Januar
+1974
+19. Januar
+2000
+19. Juli
+2006
+21. Oktober
+2003
 
 *
 
 14
 
-Inkrafttreten
-
-1986
-1971
-1990
-1998 B
-1972
-1970
-1971
-2001 N
-1992 N
-1992 N
-1973
-1994 N
-1995 B
-1992 N
-1998 B
-2006 B
-1973
-1999 B
-2006 B
-2003 B
-
-8. November
-27. April
-26. September
-30. Juni
-15. Dezember
-27. April
-27. April
-27. April
-1. Januar
-25. Juni
-17. November
-21. Dezember
-20. März
-1. Januar
-30. November
-7. Juni
-1. Januar
-19. Januar
-19. Juli
-21. Oktober
-
-1986
-1971
-1990
-1998
-1972
-1971
-1971
-1992
-1993
-1991
-1973
-1991
-1996
-1993
-1998
-2006
-1974
-2000
-2006
-2003
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und
-englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges Eigentum:
-www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
+Eigentum: www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
