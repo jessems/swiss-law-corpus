@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Übereinkommen vom 5. Oktober 1961 über das auf die Form letztwilliger Verfügungen anzuwendende Recht"
 lang: "de"
-version: "2005-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20050920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20050920-de-pdf-a.pdf"
+version: "2009-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20090512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20090512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ format: "pdf"
 0.211.312.1
 
 Übereinkommen
-über das auf die Form letztwilliger Verfügungen anzuwendende Recht
+über das auf die Form letztwilliger Verfügungen
+anzuwendende Recht
 Abgeschlossen in Den Haag am 5. Oktober 1961
 Von der Bundesversammlung genehmigt am 8. Juni 19712
 Schweizerische Ratifikationsurkunde hinterlegt am 18. August 1971
 In Kraft getreten für die Schweiz am 17. Oktober 1971
 
-(Stand am 8. November 2005)
+(Stand am 12. Mai 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, gemeinsame Regeln zur Lösung der Frage des auf die Form letztwilliger Verfügungen anzuwendenden Rechtes aufzustellen,
@@ -94,9 +95,10 @@ Staatsangehörigkeit oder andere persönliche Eigenschaften des Erblassers besch
 die für die Gültigkeit einer letztwilligen Verfügung erforderlichen Zeugen besitzen
 müssen.
 Art. 6
-Die Anwendung der in diesem Übereinkommen aufgestellten Regeln über das anzuwendende Recht hängt nicht von der Gegenseitigkeit ab. Das Übereinkommen ist
-auch dann anzuwenden, wenn die Beteiligten nicht Staatsangehörige eines Vertragsstaates sind oder das auf Grund der vorangehenden Artikel anzuwendende Recht
-nicht das eines Vertragsstaates ist.
+Die Anwendung der in diesem Übereinkommen aufgestellten Regeln über das
+anzuwendende Recht hängt nicht von der Gegenseitigkeit ab. Das Übereinkommen
+ist auch dann anzuwenden, wenn die Beteiligten nicht Staatsangehörige eines Vertragsstaates sind oder das auf Grund der vorangehenden Artikel anzuwendende
+Recht nicht das eines Vertragsstaates ist.
 Art. 7
 Die Anwendung eines durch dieses Übereinkommen für massgebend erklärten
 Rechtes darf nur abgelehnt werden, wenn sie mit der öffentlichen Ordnung offensichtlich unvereinbar ist.
@@ -160,7 +162,8 @@ für internationales Privatrecht vertretenen Staaten zur Unterzeichnung auf.
 Es bedarf der Ratifizierung; die Ratifikationsurkunden sind beim Ministerium für
 Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
 Art. 15
-Dieses Übereinkommen tritt am sechzigsten Tage nach der gemäss Artikel 14 Absatz 2 vorgenommenen Hinterlegung der dritten Ratifikationsurkunde in Kraft.
+Dieses Übereinkommen tritt am sechzigsten Tage nach der gemäss Artikel 14
+Absatz 2 vorgenommenen Hinterlegung der dritten Ratifikationsurkunde in Kraft.
 Das Übereinkommen tritt für jeden Unterzeichnerstaat, der es später ratifiziert, am
 sechzigsten Tage nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
 Art. 16
@@ -243,17 +246,16 @@ Personen-, Familien-, Erb- und Sachenrecht
 Zu Urkund dessen haben die gehörig bevollmächtigten Unterzeichneten dieses
 Übereinkommen unterschrieben.
 Geschehen in Den Haag, am 5. Oktober 1961, in englischer und französischer Sprache, wobei im Falle von Abweichungen der französische Wortlaut massgebend ist,
-in einer einzigen Ausfertigung, die im Archiv der Regierung der Niederlande hinterlegt und von der jedem bei der Neunten Tagung der Haager Konferenz für internationales Privatrecht vertretenen Staat eine beglaubigte Abschrift auf diplomatischem
-Weg übermittelt wird.
+in einer einzigen Ausfertigung, die im Archiv der Regierung der Niederlande hinterlegt und von der jedem bei der Neunten Tagung der Haager Konferenz für internationales Privatrecht vertretenen Staat eine beglaubigte Abschrift auf diplomatischem Weg übermittelt wird.
 (Es folgen die Unterschriften)
 
 6
 
-Auf die Form letztwilliger Verfügungen anzuwendendes Recht
-
 0.211.312.1
 
-Geltungsbereich am 20. September 2005
+Auf die Form letztwilliger Verfügungen anzuwendendes Recht
+
+Geltungsbereich am 12. Mai 20093
 Vertragsstaaten
 
 Ratifikation
@@ -264,6 +266,9 @@ Nachfolgeerklärung
 Antigua und Barbuda
 17. Mai
 1985 N
+Armenien*
+1. März
+2007 B
 Australien*
 22. September 1986 B
 Australisches AntarktisTerritorium
@@ -289,7 +294,7 @@ Brunei
 10. Mai
 1988 B
 China
-Hongkong*
+Hongkonga
 16. Juni
 1997
 Dänemark
@@ -339,29 +344,22 @@ Mauritius
 1970 N
 Mazedonien
 23. September 1993 N
+Montenegro
+1. März
+2007 N
 Niederlande*
 2. Juni
 1982
 Aruba
 1. Januar
 1986
-Norwegen
-2. November 1972
-Österreich*
-28. Oktober
-1963
-Polen*
-3. September 1969 B
-Schweden
-9. Juli
-1976
-Schweiz*
-18. August
-1971
+3
 
-In-Kraft-Treten
+Inkrafttreten
 
 1. November 1981
+30. April
+2007
 21. November 1986
 21. November 1986
 21. November 1986
@@ -406,18 +404,16 @@ In-Kraft-Treten
 12. März
 1968
 8. September 1991
+3. Juni
+2006
 1. August
 1982
 2. März
 1986
-1. Januar
-1973
-5. Januar
-1964
-2. November 1969
-7. September 1976
-10. Oktober
-1971
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
 7
 
 0.211.312.1
@@ -431,9 +427,14 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Serbien und Montenegro
+Norwegen
+Österreich*
+Polen*
+Schweden
+Schweiz*
+Serbien
 Slowenien
 Spanien
 Südafrika*
@@ -451,9 +452,17 @@ Kaimaninseln*
 Montserrat*
 St. Helena und Nebengebiete
 (Ascension und Tristan da
-Cunha) *
+Cunha)*
 Turks- und Caicosinseln*
 
+2. November 1972
+28. Oktober
+1963
+3. September 1969 B
+9. Juli
+1976
+18. August
+1971
 26. April
 2001 N
 8. Juni
@@ -477,38 +486,44 @@ Turks- und Caicosinseln*
 6. November 1963
 6. November 1963
 
+1. Januar
+1973
 5. Januar
-25. Juni
-10. Juni
-4. Dezember
-22. Januar
-14. Februar
-22. Oktober
-5. Januar
-5. Januar
-5. Januar
-14. Februar
-5. Januar
-5. Januar
-5. Januar
-5. Januar
-5. Januar
-
 1964
-1991
-1988
-1970
+2. November 1969
+7. September 1976
+10. Oktober
 1971
+5. Januar
+1964
+25. Juni
+1991
+10. Juni
+1988
+4. Dezember 1970
+22. Januar
+1971
+14. Februar
 1965
+22. Oktober
 1983
+5. Januar
 1964
+5. Januar
 1964
+5. Januar
 1964
+14. Februar
 1965
+5. Januar
 1964
+5. Januar
 1964
+5. Januar
 1964
+5. Januar
 1964
+5. Januar
 1964
 
 6. November 1963
@@ -516,25 +531,45 @@ Turks- und Caicosinseln*
 
 5. Januar
 5. Januar
-
-1964
-1964
 
 *
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
-
-Vorbehalte und Erklärungen
-Schweiz3
-Anlässlich der Ratifikation des Übereinkommens hat die Schweiz den Vorbehalt
-gemäss Artikel 10 geltend gemacht. Sie wird infolge dessen letztwillige Verfügungen nicht anerkennen, die einer ihrer Staatsangehörigen, der keine andere Staatsangehörigkeit besass, ausgenommen den Fall aussergewöhnlicher Umstände, in mündlicher Form errichtet hat.
-
-3
+a
 
 8
 
+1964
+1964
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden
+Vom 23. August 1968 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des VereinigtenKönigreichs in Hongkong anwendbar. Seit dem 1.
+Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+
+Auf die Form letztwilliger Verfügungen anzuwendendes Recht
+
+0.211.312.1
+
+Vorbehalte und Erklärungen
+Schweiz4
+Anlässlich der Ratifikation des Übereinkommens hat die Schweiz den Vorbehalt
+gemäss Artikel 10 geltend gemacht. Sie wird infolge dessen letztwillige Verfügungen nicht anerkennen, die einer ihrer Staatsangehörigen, der keine andere Staatsangehörigkeit besass, ausgenommen den Fall aussergewöhnlicher Umstände, in
+mündlicher Form errichtet hat.
+
+4
+
 BB vom 8. Juni 1971 (AS 1971 1369)
+
+9
+
+0.211.312.1
+
+10
+
+Personen-, Familien-, Erb- und Sachenrecht

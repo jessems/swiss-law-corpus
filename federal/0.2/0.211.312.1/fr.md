@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Convention du 5 octobre 1961 sur les conflits de loi en matière de forme des dispositions testamentaires"
 lang: "fr"
-version: "2005-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20050920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20050920-fr-pdf-a.pdf"
+version: "2009-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20090512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20090512-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 8 juin 19711)
 Instrument de ratification déposé par la Suisse le 18 août 1971
 Entrée en vigueur pour la Suisse le 17 octobre 1971
 
-(Etat le 8 novembre 2005)
+(Etat le 12 mai 2009)
 
 Les Etats signataires de la présente Convention
 Désirant établir des règles communes de solution des conflits de lois en matière de
@@ -58,10 +58,11 @@ Aux fins de la présente Convention, si la loi nationale consiste en un système
 unifié, la loi applicable est déterminée par les règles en vigueur dans ce système et, à
 défaut de telles règles, par le lien le plus effectif qu’avait le testateur avec l’une des
 législations composant ce système.
-La question de savoir si le testateur avait un domicile dans un lieu déterminé est régie par la loi de ce même lieu.
+La question de savoir si le testateur avait un domicile dans un lieu déterminé est
+régie par la loi de ce même lieu.
 Art. 2
-L’article premier s’applique aux dispositions testamentaires révoquant une disposition testamentaire antérieure.
-RO 1971 1366 ; FF 1970 II 1137
+L’art. 1 s’applique aux dispositions testamentaires révoquant une disposition testamentaire antérieure.
+RO 1971 1366; FF 1970 II 1137
 1
 RO 1971 1365
 
@@ -72,7 +73,7 @@ RO 1971 1365
 Droit des personnes, de la famille et des successions. Droits réels
 
 La révocation est également valable quant à la forme si elle répond à l’une des lois
-aux termes de laquelle, conformément à l’article premier, la disposition testamentaire révoquée était valable.
+aux termes de laquelle, conformément à l’art. 1, la disposition testamentaire révoquée était valable.
 Art. 3
 La présente Convention ne porte pas atteinte aux règles actuelles ou futures des Etats
 contractants reconnaissant des dispositions testamentaires faites en la forme d’une
@@ -94,8 +95,8 @@ Art. 8
 La présente Convention s’applique à tous les cas où le testateur est décédé après son
 entrée en vigueur.
 Art. 9
-Chaque Etat contractant peut se réserver, par dérogation à l’article premier, alinéa 3,
-le droit de déterminer selon la loi du for le lieu dans lequel le testateur avait son domicile.
+Chaque Etat contractant peut se réserver, par dérogation à l’art. 1, al. 3, le droit de
+déterminer selon la loi du for le lieu dans lequel le testateur avait son domicile.
 
 2
 
@@ -131,16 +132,16 @@ l’aura faite.
 Art. 12
 Chaque Etat contractant peut se réserver d’exclure l’application de la présente Convention aux clauses testamentaires qui, selon son droit, n’ont pas un caractère successoral.
 Art. 13
-Chaque Etat contractant peut se réserver, par dérogation à l’article 8, de n’appliquer
-la présente Convention qu’aux dispositions testamentaires postérieures à son entrée
-en vigueur.
+Chaque Etat contractant peut se réserver, par dérogation à l’art. 8, de n’appliquer la
+présente Convention qu’aux dispositions testamentaires postérieures à son entrée en
+vigueur.
 Art. 14
 La présente Convention est ouverte à la signature des Etats représentés à la Neuvième session de la Conférence de La Haye de droit international privé.
 Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère
 des Affaires Etrangères des Pays-Bas.
 Art. 15
 La présente Convention entrera en vigueur le soixantième jour après le dépôt du
-troisième instrument de ratification prévu par l’article 14, alinéa 2.
+troisième instrument de ratification prévu par l’art. 14, al. 2.
 La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
 
 3
@@ -152,33 +153,34 @@ Droit des personnes, de la famille et des successions. Droits réels
 Art. 16
 Tout Etat non représenté à la Neuvième session de la Conférence de La Haye de
 droit international privé pourra adhérer à la présente Convention après son entrée en
-vigueur en vertu de l’article 15, alinéa premier. L’instrument d’adhésion sera déposé
-auprès du Ministère des Affaires Etrangères des Pays-Bas.
+vigueur en vertu de l’art. 15, al. 1. L’instrument d’adhésion sera déposé auprès du
+Ministère des Affaires Etrangères des Pays-Bas.
 La Convention entrera en vigueur, pour l’Etat adhérant, le soixantième jour après le
 dépôt de son instrument d’adhésion.
 Art. 17
-Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration
-aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
+Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra
+déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il
+représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
 Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires
 Etrangères des Pays-Bas.
 La Convention entrera en vigueur, pour les territoires visés par l’extension, le
 soixantième jour après la notification mentionnée à l’alinéa précédent.
 Art. 18
 Tout Etat pourra, au plus tard au moment de la ratification ou de l’adhésion, faire
-une ou plusieurs des réserves prévues aux articles 9, 10, 11, 12 et 13 de la présente
-Convention. Aucune autre réserve ne sera admise.
-Chaque Etat contractant pourra également, en notifiant une extension de la Convention conformément à l’article 17, faire une ou plusieurs de ces réserves avec effet
-limité aux territoires ou à certains des territoires visés par l’extension.
+une ou plusieurs des réserves prévues aux art. 9, 10, 11, 12 et 13 de la présente Convention. Aucune autre réserve ne sera admise.
+Chaque Etat contractant pourra également, en notifiant une extension de la Convention conformément à l’art. 17, faire une ou plusieurs de ces réserves avec effet limité
+aux territoires ou à certains des territoires visés par l’extension.
 Chaque Etat contractant pourra, à tout moment, retirer une réserve qu’il aura faite.
 Ce retrait sera notifié au Ministère des Affaires Etrangères des Pays-Bas.
 L’effet de la réserve cessera le soixantième jour après la notification mentionnée à
 l’alinéa précédent.
 Art. 19
 La présente Convention aura une durée de cinq ans à partir de la date de son entrée
-en vigueur conformément à l’article 15, alinéa premier, même pour les Etats qui
-l’auront ratifiée ou y auront adhéré postérieurement.
+en vigueur conformément à l’art. 15, al. 1, même pour les Etats qui l’auront ratifiée
+ou y auront adhéré postérieurement.
 La Convention sera renouvelée tacitement de cinq en cinq ans, sauf dénonciation.
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas.
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans,
+notifiée au Ministère des Affaires Etrangères des Pays-Bas.
 Elle pourra se limiter à certains des territoires auxquels s’applique la Convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
 
@@ -189,31 +191,33 @@ Conflits de lois en matière de forme des dispositions testamentaires
 0.211.312.1
 
 Art. 20
-Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à l’article 14, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de l’article 16:
+Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
+l’art. 14, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
+l’art. 16:
 a)
 
-les signatures et ratifications visées à l’article 14;
+les signatures et ratifications visées à l’art. 14;
 
 b)
 
 la date à laquelle la présente Convention entrera en vigueur conformément
-aux dispositions de l’article 15, alinéa premier;
+aux dispositions de l’art. 15, al. 1;
 
 c)
 
-les adhésions visées à l’article 16 et la date à laquelle elles auront effet;
+les adhésions visées à l’art. 16 et la date à laquelle elles auront effet;
 
 d)
 
-les extensions visées à l’article 17 et la date à laquelle elles auront effet;
+les extensions visées à l’art. 17 et la date à laquelle elles auront effet;
 
 e)
 
-les réserves et retraits de réserves visés à l’article 18;
+les réserves et retraits de réserves visés à l’art. 18;
 
 f)
 
-les dénonciations visées à l’article 19, alinéa 3.
+les dénonciations visées à l’art. 19, al. 3.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
 Fait à La Haye, le 5 octobre 1961, en français et en anglais, le texte français faisant
@@ -229,7 +233,7 @@ session de la Conférence de La Haye de droit international privé.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d'application le 20 septembre 2005
+Champ d’application le 12 mai 20092
 Etats parties
 
 Ratification
@@ -243,17 +247,19 @@ Allemagne
 2 novembre
 Antigua-et-Barbuda
 17 mai
+Arménie*
+1er mars
 Australie*
 22 septembre
 Etats australiens et Territoires
 continentaux australiens
 22 septembre
 Territoire antarctique australien 22 septembre
-Territoire de l'Ile de Heard et des
+Territoire de l’Ile de Heard et des
 Iles Mc Donald
 22 septembre
-Territoire des Iles de la mer de
-Corail
+Territoire des Iles de la mer
+de Corail
 22 septembre
 Autriche*
 28 octobre
@@ -266,7 +272,7 @@ Botswana*
 Brunéi
 10 mai
 Chine
-Hong Kong*
+Hong Kong a
 16 juin
 Croatie
 23 avril
@@ -284,7 +290,7 @@ France*
 20 septembre
 Départements européens,
 départements et territoires
-d'outre-mer
+d’outre-mer
 20 septembre
 Grèce
 3 juin
@@ -298,20 +304,16 @@ Japon
 3 juin
 Lesotho
 1er juin
-7 décembre
 Luxembourg*
+7 décembre
 Macédoine
 23 septembre
 Maurice
 24 août
-Norvège
-2 novembre
-Pays-Bas*
-2 juin
-Aruba
-1er janvier
-Pologne*
-3 septembre
+Monténégro
+1er mars
+2
+
 6
 
 Entrée en vigueur
@@ -319,13 +321,20 @@ Entrée en vigueur
 1970 A
 1965
 1985 S
+2007 A
 1986 A
 
-4 décembre 1970
-1966
+4 décembre
 1er janvier
-1er novembre 1981
-21 novembre 1986
+1er novembre
+30 avril
+21 novembre
+
+1970
+1966
+1981
+2007
+1986
 
 1986 A
 1986 A
@@ -400,10 +409,7 @@ Entrée en vigueur
 1978
 1993 S
 1970 S
-1972
-1982
-1986
-1969 A
+2007 S
 
 19 novembre
 2 août
@@ -415,10 +421,7 @@ Entrée en vigueur
 5 février
 8 septembre
 12 mars
-1er janvier
-1er août
-2 mars
-2 novembre
+3 juin
 
 1967
 1983
@@ -430,10 +433,10 @@ Entrée en vigueur
 1979
 1991
 1968
-1973
-1982
-1986
-1969
+2006
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Conflits de lois en matière de forme des dispositions testamentaires
 
@@ -446,6 +449,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Norvège
+Pays-Bas*
+Aruba
+Pologne*
 Royaume-Uni*
 Anguilla*
 Bermudes*
@@ -459,7 +466,7 @@ Montserrat*
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
 Cunha)*
-Serbie-et-Monténégro
+Serbie
 Slovénie
 Suède
 Suisse*
@@ -467,6 +474,10 @@ Swaziland*
 Tonga*
 Turquie*
 
+2 novembre
+2 juin
+1er janvier
+3 septembre
 6 novembre
 6 novembre
 6 novembre
@@ -478,6 +489,10 @@ Turquie*
 16 décembre
 6 novembre
 
+1972
+1982
+1986
+1969 A
 1963
 1963
 1963
@@ -489,6 +504,10 @@ Turquie*
 1964 A
 1963
 
+1er janvier
+1er août
+2 mars
+2 novembre
 5 janvier
 5 janvier
 5 janvier
@@ -500,6 +519,10 @@ Turquie*
 14 février
 5 janvier
 
+1973
+1982
+1986
+1969
 1964
 1964
 1964
@@ -549,28 +572,37 @@ Turquie*
 
 *
 
+a
+
 Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-Réserves et déclarations
-Suisse2
-Lors de la ratification, la Suisse a fait usage de la réserve prévue à l’article 10. Elle
-ne reconnaîtra par conséquent pas les dispositions testamentaires faites, en dehors de
-circonstances extraordinaires, en la forme orale par un de ses ressortissants n’ayant
-aucune autre nationalité.
-
-2
-
-AF du 8 juin 1971 (RO 1971 1365)
+de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Du 23 août 1968 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
 7
 
 0.211.312.1
 
+Droit des personnes, de la famille et des successions. Droits réels
+
+Réserves et déclarations
+Suisse3
+Lors de la ratification, la Suisse a fait usage de la réserve prévue à l’art. 10. Elle ne
+reconnaîtra par conséquent pas les dispositions testamentaires faites, en dehors de
+circonstances extraordinaires, en la forme orale par un de ses ressortissants n’ayant
+aucune autre nationalité.
+
+3
+
 8
 
-Droit des personnes, de la famille et des successions. Droits réels
+AF du 8 juin 1971 (RO 1971 1365)
