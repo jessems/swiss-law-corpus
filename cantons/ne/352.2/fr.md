@@ -1,147 +1,292 @@
 ---
 jurisdiction: "NE"
 number: "352.2"
-title: "Arrêté concernant l'assistance médicale aux personnes privées de leur liberté"
+title: "Arrêté relatif à la santé et aux soins en milieu carcéral"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62365/fr"
+version: "2009-05-13"
+source: "https://www.lexfind.ch/tolv/62366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11787"
 format: "pdf"
 ---
 
 352.2
-7
-novembre
-1984
+13
+mai
+2009
 
 Arrêté
-concernant l'assistance médicale
-aux personnes privées de leur liberté
-
-Etat au
-24 mai 2006
+relatif à la santé et aux soins en milieu carcéral
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le code de procédure pénale neuchâtelois, du 19 avril 19551), notamment
-son livre deuxième;
-vu la loi sur l'aide hospitalière, du 22 novembre 19672), notamment son article
-9;
-vu le règlement des prisons, du 7 juillet 19783), notamment son article 10;
-vu le préavis de la commission de santé, du 2 février 1984;
-sur la proposition des conseillers d'Etat, chefs des départements de Justice, de
-Police et de l'Intérieur,
+vu l'article 37 de la loi sur l'exécution des peines privatives de liberté et des
+mesures pour les personnes adultes (LPMA), du 3 octobre 20071);
+vu l'article 18 de l'arrêté sur l'exécution des peines privatives de liberté et des
+mesures pour les personnes adultes (APMA), du 19 décembre 20072);
+vu l’article 10 alinéa e de la loi de santé (LS), du 6 février 19953), stipulant que
+le médecin cantonal est chargé de la surveillance de l'état sanitaire des
+établissements de détention;
+vu le concordat sur l’exécution des peines privatives de liberté et des mesures
+concernant les adultes et les jeunes adultes dans les cantons latins (Concordat
+latin sur la détention pénale des adultes), du 10 avril 20064);
+vu les directives médico-éthiques de l’académie suisse des sciences
+médicales relatives à l’exercice de la médecine auprès des personnes
+détenues, du 28 novembre 2002;
+vu le code de déontologie pour les agents et agentes de détention et le
+personnel administratif des établissements pénitentiaires et du service
+pénitentiaire du canton de Neuchâtel, du 17 février 2006;
+vu le rapport établi par le médecin cantonal et le chef du service pénitentiaire,
+du 17 décembre 2008;
+sur la proposition des conseillers d'Etat, chefs des départements de la justice,
+de la sécurité et des finances, et de la santé et des affaires sociales,
 arrête:
 
-Article premier 1Toute personne privée de sa liberté doit pouvoir, dès le
-moment où elle est appréhendée et jusqu'à sa relaxation, bénéficier, s'il y a
-lieu, d'une assistance médicale adéquate.
-2
+Bases
+déontologiques
 
-Les soins imposés par un état pathologique avéré sont requis par le juge ou le
-geôlier, subsidiairement par la police judiciaire, et doivent être prodigués dans
-les meilleurs délais, sous forme ambulatoire, cas échéant en milieu hospitalier
-physique ou psychiatrique.
-Art. 24) Le Département de la santé et des affaires sociales, par son service
-de la santé publique, pourvoit, en collaboration avec le Département de la
-justice, de la sécurité et des finances, les médecins, les directeurs d'hôpitaux
-et les geôliers, à l'organisation des services médicaux et hospitaliers
-indispensables aux buts définis par le présent arrêté.
-Art. 3 1Le médecin doit être requis si la personne appréhendée, arrêtée ou
-détenue:
-– se déclare souffrante, ou
-– est visiblement atteinte dans sa santé physique ou psychique, ou
-– est toxicomane.
-2
+Article premier L’organisation des soins et de la prise en charge médicale en
+milieu pénitentiaire à Neuchâtel est inspirée en particulier:
+– des Règles pénitentiaires européennes Recommandation Rec (2006) 2 du
+Comité des Ministres du Conseil de l'Europe, adoptées le 9 janvier 2006;
+– de la recommandation N° R (98) 7 du Comité des Mi nistres aux Etats
+membres, relative aux aspects éthiques et organisationnels des soins de
+santé en milieu carcéral du 8 avril 1998;
+– des recommandations émises par le Comité européen pour la prévention de
+la torture et des peines ou traitements inhumains ou dégradants (CPT).
 
-A cette fin, l'appel du médecin incombe:
+Principe
 
-– pour les personnes appréhendées, au juge, subsidiairement à la police
-judiciaire,
-– pour les personnes détenues, au juge ou au geôlier.
-RLN X 396
+Art. 2 Les personnes privées de liberté doivent bénéficier des soins médicaux
+et des mesures de prévention et de promotion de la santé équivalents à ceux
+mis en place pour la population en général (principe d’équivalence).
+o
+
+FO 2009 N 19
 1)
-RSN 322.00
+RSN 351.0
 2)
-RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
+RSN 351.01
 3)
-RLN VII 64, actuellement R du 3 mai 2000 (RSN 352.1)
+RSN 800.1
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 354.2
 
 1
 
 352.2
-3
+Périmètre du
+dispositif sanitaire
 
-En situation d'urgence, la police judiciaire peut agir de sa propre autorité, mais
-elle doit, le cas échéant, renseigner le juge dans les plus brefs délais.
-Art. 4 1L'assistance médicale est assurée à Neuchâtel et à La Chaux-deFonds, par les médecins des prisons centrales concernés.
+Art. 3 Un dispositif sanitaire cantonal est organisé avec une équipe mobile de
+personnel soignant et des pratiques médicales harmonisées, couvrant les
+établissements pénitentiaires cantonaux.
+
+Principes
+généraux de la
+politique de soins
+et de prévention
+
+Art. 4 1Sous la direction du médecin cantonal et du chef du service
+pénitentiaire, une politique de soins et de mesures de prévention et de
+promotion de la santé est établie auprès des personnes détenues, en
+concertation avec le Centre neuchâtelois de psychiatrie (CNP), l’Hôpital
+neuchâtelois (HNe), les médecins privés mandatés et les autres institutions de
+soins.
 2
 
-Leur mandat, défini à l'article 10 du règlement des prisons, du 7 juillet 1978,
-est élargi à l'assistance médicale qui, en cas de besoin, doit être dispensée
-hors des prisons aux personnes appréhendées ou arrêtées.
-Art. 55) 1Une convention élaborée par le service de la santé publique, tenant
-compte des impératifs judiciaires et médicaux, est passée entre les médecins
-des prisons centrales d'une part et le Département de la justice, de la sécurité
-et des finances d'autre part.
+Les principes généraux suivants sont appliqués:
+
+a) Accès aux soins:
+– à l’entrée en détention, toute personne détenue est vue, dans les
+meilleurs délais mais au plus tard dans les 24 heures, par un membre du
+personnel soignant, dans des conditions assurant la confidentialité et
+permettant de détecter les affections médicales nécessitant des soins,
+les éventuels états de sevrage, les poursuites du traitement en cours et
+la présence de lésions traumatiques récentes ou de maladies
+transmissibles;
+– pendant la détention, les personnes détenues peuvent, en tout temps,
+recourir au personnel soignant et au médecin, quel que soit le régime de
+détention auquel elles sont soumises. Le personnel soignant répond aux
+demandes de consultation dans les meilleurs délais. L’appel de soins se
+fait confidentiellement, sans aucune censure de la part du personnel
+pénitentiaire ou de l’autorité d’application responsable pour la détention;
+– le dispositif d’urgence garantit qu’un membre du personnel soignant est
+soit sur place à l’établissement pénitentiaire, soit atteignable en tout
+temps par un service de piquet. En cas de nécessité, les personnes
+détenues peuvent être transférées aux services d’urgence de l’Hôpital
+neuchâtelois en respectant les directives sécuritaires émises;
+– le personnel soignant assure des traitements médicaux et
+pharmaceutiques ambulatoires, ainsi que les soins infirmiers, la
+physiothérapie et les soins dentaires. En cas de besoin, les personnes
+détenues peuvent être adressées aux urgences et aux policliniques et
+consultations ambulatoires de l’Hôpital neuchâtelois. Les consultations
+sont effectuées dans des conditions qui respectent la confidentialité et la
+sphère intime de la personne détenue ainsi que les dispositions
+sécuritaires émises;
+– hospitalisation: sur décision du médecin traitant, toute personne détenue
+peut être admise à l’Hôpital neuchâtelois ou dans une unité médicale
+pénitentiaire extra-cantonale.
+b) Soins psychiatriques et psychothérapeutiques:
+– une consultation de psychiatrie et de psychothérapie est régulièrement
+assurée. Une attention particulière est portée au dépistage des risques
+suicidaires et à la prévention du suicide;
+
 2
 
-Cette convention précise les tâches incombant aux médecins ou à leurs
-suppléants.
-Art. 6 1L'assistance médicale est assurée dans les autres régions du canton,
-par les médecins praticiens habituellement requis, à défaut par le service
-médical de l'hôpital le plus proche.
-2
-
-Ce dernier est tenu de donner suite à toute requête qui lui est présentée,
-relative à l'état de santé de personnes privées de liberté.
-Art. 7 Le service de la santé publique établit, à l'intention des services et
-instances concernées, des directives fixant notamment les procédures d'appel
-pour l'assistance médicale.
-Art. 8 Les Hôpitaux des Cadolles, à Neuchâtel, de La Chaux-de-Fonds et de
-Perreux, sont tenus de recevoir les patients qui leur sont adressés par
-l'autorité compétente ou en urgence.
-Art. 9 1Les Hôpitaux des Cadolles, à Neuchâtel, de La Chaux-de-Fonds sont
-équipés de chambres de sécurité, leur permettant en tout temps d'accueillir et
-de soigner les personnes appréhendées ou en détention et dont
-l'hospitalisation est ordonnée, qu'il s'agisse de malade physique, d'intoxiqué ou
-de toxicomane en danger immédiat.
-2
-
-La garde des détenus hospitalisés, présumés dangereux ou soumis à une
-surveillance judiciaire particulière, incombe à la police cantonale.
-Art. 10 L'Hôpital psychiatrique cantonal de Perreux est équipé d'installations
-de sécurité renforcées, lui permettant en tout temps d'accueillir et de soigner
-les personnes appréhendées ou en détention et dont l'hospitalisation en milieu
-psychiatrique est ordonnée qu'il s'agisse de malades atteints d'affections
-psychiques ou reconnus comme toxicomanes ayant besoin de soins relevant
-d'un établissement psychiatrique.
+352.2
+– le personnel soignant répond aux besoins de prise en charge des
+personnes détenues dont l’état mental est en rapport avec leur acte
+punissable, sous forme de prise en charge ambulatoire psychiatrique ou
+psychothérapeutique. L’alinéa 3 de l’article 18 de l’APMA est applicable
+pour les thérapies ordonnées par la justice ou par l’autorité d’application;
+– cas échéant, un programme de soins, à moyen ou à long terme, est
+assuré;
+– les soins psychiatriques sont prodigués selon les dispositions du
+règlement concernant la protection des patients hospitalisés en milieu
+psychiatrique5) et sous la surveillance de la Commission cantonale de
+contrôle psychiatrique.
+c) Respect des principes d’éthique médicale et du droit des personnes
+détenues:
+– tout acte médical et de soins doit faire l’objet d’un consentement éclairé
+et libre de la personne détenue qui est en droit de consulter son dossier
+de soins et médical et d’en recevoir copie;
+– le secret médical doit être strictement respecté. Aucune information
+médicale ne peut être divulguée au personnel pénitentiaire ou aux
+autorités responsables pour la détention sans le consentement formel de
+la personne détenue concernée, sauf dans les cas prévus explicitement
+par les dispositions légales en vigueur;
+– la recherche médicale ou épidémiologique sur les personnes détenues
+est possible si le protocole de recherche a été soumis et approuvé par la
+commission d’éthique;
+– toute personne détenue peut adresser une plainte au médecin cantonal
+relative au respect des droits des patients.
+d) Concours de médecins de l’extérieur:
+– dans le cadre de l’article 37 alinéa 2 LPMA, la personne détenue peut
+demander d’être vue par un autre médecin que le médecin de
+l'établissement.
+e) Mesures de prévention et de promotion de santé:
+– le personnel soignant communique à la direction de l’établissement
+pénitentiaire les recommandations appropriées au sujet des conditions
+environnementales, alimentaires et hygiéniques pouvant influencer l’état
+de santé des personnes détenues;
+– en ce qui concerne les maladies transmissibles, une information, en
+particulier sur les hépatites, l’infection VIH et le sida, la tuberculose et les
+affections dermatologiques, est diffusée régulièrement à l’intention des
+personnes détenues et du personnel pénitentiaire en collaboration avec
+le médecin cantonal et la direction du service pénitentiaire;
 
 5)
 
-2
+RSN 807.301
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+3
 
 352.2
-Art. 11 1Un examen radiophotographique du thorax pour dépistage de la
-tuberculose est prodigué périodiquement aux prisons, selon un calendrier préétabli par la Ligue neuchâteloise contre la tuberculose.
+– les personnes détenues doivent avoir accès au matériel nécessaire pour
+prévenir la transmission des maladies. Les modalités pratiques sont
+décidées en concertation avec la direction du service pénitentiaire. Cas
+échéant, le personnel soignant se réfère au médecin cantonal pour
+compléter les mesures nécessaires par rapport aux maladies
+transmissibles.
+Tâches des agents Art. 5
+de détention
+
+a) Collaboration avec le personnel soignant
+Les agents de détention collaborent étroitement avec le personnel soignant.
+Ils lui transmettent toutes informations utiles concernant l’évolution de la
+santé des personnes détenues.
+b) Distribution des médicaments
+Conformément à leur cahier des charges, les agents de détention assurent
+les distributions quotidiennes de médicaments, selon la procédure établie
+en accord avec le pharmacien responsable de l'assistance pharmaceutique.
+c) Accès aux médicaments de premier recours
+En l’absence du service infirmier, les agents de détention disposent de
+médicaments de premier recours, non soumis à ordonnance, permettant de
+soulager les personnes détenues souffrant d’affections bénignes. Ces
+médicaments sont utilisés selon la procédure établie.
+Médicaments de
+premier recours
+
+Art. 6 La liste des médicaments de premier recours est définie par le
+personnel soignant du dispositif sanitaire et le pharmacien en charge de
+l’assistance pharmaceutique.
+
+Responsabilité de
+la directions des
+établissements
+
+Art. 7 1La direction des établissements pénitentiaires veille au respect des
+instructions et procédures émises par le médecin cantonal en matière de
+confidentialité et de respect du secret médical.
 2
 
-Chaque personne ayant séjourné 3 mois en prison doit avoir subi cet examen
-qui ne sera pas répété avant 1 an. Sont réservés les contrôles d'entourage qui
-peuvent intervenir entre temps pour des raisons épidémiologiques.
-Art. 126) Le Département de la justice, de la sécurité et des finances et le
-Département de la santé et des affaires sociales sont responsables de
-l'application du présent arrêté.
-Art. 13 Toutes dispositions contraires, notamment les décisions N° 14 et N°
-15 du département de Justice, du 5 mars 1981, sont abrogées.
-Art. 14 Le présent arrêté entre immédiatement en vigueur. Il sera publié dans
-la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Elle apporte, dans les limites de ses compétences et des contraintes
+auxquelles elle est soumise, son appui aux mesures mises en place par les
+professionnels de la santé.
+Respect du cadre
+pénitentiaire
+
+Art. 8 1Le personnel soignant, médical et thérapeutique qui collabore avec les
+établissements pénitentiaires est soumis aux conditions générales régissant
+les activités de toute personne travaillant en milieu pénitentiaire, notamment en
+matière de sécurité, de respect du secret de l’instruction et de confidentialité.
+2
+
+En cas de non-respect, le directeur de l’établissement peut proposer au chef
+du service pénitentiaire que l’accréditation de pénétrer dans les établissements
+pénitentiaires soit retirée.
+Secret
+professionnel et
+médical
+
+Art. 9 1La direction et les collaborateurs des établissements pénitentiaires
+sont soumis au secret professionnel selon les articles 20 LSt6), 10 LPMA et 16
+du code de déontologie.
 
 6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4
 
-3
+RSN 152.510
+
+352.2
+2
+
+Le personnel médical et soignant est soumis au secret médical selon l’article
+62 LS.
+
+Evaluation
+annuelle du
+dispositif sanitaire
+
+Art. 10 Une fois par an, le médecin cantonal et le chef du service
+pénitentiaire réunissent les partenaires du dispositif sanitaire pour une séance
+d’évaluation générale de l’application des dispositions prévues par le présent
+arrêté, en vue de proposer, le cas échéant, des améliorations.
+
+Mise en œuvre du
+dispositif sanitaire
+
+Art. 11 Le Département de la justice, de la sécurité et des finances, par son
+service pénitentiaire, pourvoit, en collaboration avec le Département de la
+santé et des affaires sociales, par son service de la santé publique, à la mise
+en oeuvre du dispositif sanitaire défini par le présent arrêté.
+
+Abrogation
+
+Art. 12 Le présent arrêté abroge l’arrêté concernant l'assistance médicale
+aux personnes privées de leur liberté, du 7 novembre 19847).
+
+Entrée en vigueur
+
+Art. 13 1Le présent arrêté entre en vigueur dès son approbation par le
+Conseil d’Etat.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+7)
+
+RLN X 396
+
+5
