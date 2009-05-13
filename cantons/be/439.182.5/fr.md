@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.182.5"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/131971/fr"
+version: "2009-05-14"
+source: "https://www.lexfind.ch/tolv/131973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23494"
 format: "pdf"
 ---
@@ -22,53 +22,45 @@ l'ordonnance de la CDS du 20 novembre 1997 concernant la reconnaissance des dipl
 (ORDE) [RSB 439.182.1] ,
 arrête:
 
-Art. 1
+Art. 1 [Teneur du 14. 5. 2009]
 Champ d'application
 Cette ordonnance règle les émoluments des activités et des décisions du secrétariat central et de la
-commission de recours [Article 10 alinéa 2 de l’accord sur la reconnaissance des diplômes] liées à la
-reconnaissance des diplômes étrangers et à l'application de l'accord sur la libre circulation des personnes
-CH-UE [RS 0.142.112.681], l'enregistrement des titulaires de diplômes suisses ou étrangers et la fourniture
-de renseignements extraits du registre.
+commission de recours [Article 10, alinéa 2 de l’accord sur la reconnaissance des diplômes] liées à l'examen
+intercantonal pour ostéopathes, la reconnaissance des diplômes étrangers et à l'application de l'accord sur
+la libre circulation des personnes CH-UE [RS 0.142.112.681], l'enregistrement des titulaires de diplômes
+suisses ou étrangers et la fourniture de renseignements extraits du registre.
 Art. 2
 Taux d'émolument
 1 Les émoluments sont les suivants:
 
 a
-b
-c
 
-d
+émolument pour la saisie des données
+CHF 70.-- à 130.-personnelles et des indications concernant le
+diplôme
+b
+émolument pour la fourniture de renseignements CHF 90.-- à 130.-extraits du registre
+c
+1. émolument pour la reconnaissance d'un
+CHF 400.-diplôme étranger
+2. si la procédure de décision est laborieuse,
+CHF 1000.-l'émolument de décision peut être majoré en
+conséquence, mais au maximum à
+dTeneur du 1. décisions de la commission des recours
+CHF 1000.-14. 5. 2009 concernant les diplômes étrangers et selon article
+24 du règlement concernant l'examen
+intercantonal pour ostéopathes
 
 e
 
 f
 
-émolument pour la saisie des données personnelles
-et des indications concernant le diplôme
-émolument pour la fourniture de renseignements
-extraits du registre
-1. émolument pour la reconnaissance d'un diplôme
-étranger
-2. si la procédure de décision est laborieuse,
-l'émolument de décision peut être majoré en
-conséquence, mais au maximum à
-1. décisions de la commission de recours concernant
-les diplômes étrangers
 2. si la procédure de recours est laborieuse,
-l'émolument de décision peut être majoré en
+CHF 2000.-l'émolument de décision peut être majoré en
 conséquence, mais au maximum à
-émolument pour l'établissement d'attestations aux
-personnes titulaires d'un diplôme suisse désirant
+émolument pour l'établissement d'attestations aux CHF 100.-personnes titulaires d'un diplôme suisse désirant
 pratiquer à l'étranger
-fourniture par écrit de renseignements laborieux
-
-CHF 70.-- à 130.-CHF 90.-- à 130.-CHF 400.-CHF 1000.--
-
-CHF 1000.-CHF 2000.--
-
-CHF 100.--
-
-CHF 100.-- à 300.--
+fourniture par écrit de renseignements laborieux CHF 100.-- à 300.--
 
 2 Les émoluments selon les lettres b (pour renseignements à des instances étrangères) c chiffre 1 et e
 
@@ -77,10 +69,10 @@ doivent être acquittés à l'avance.
 
 Art. 3
 Réglementation des émoluments
+
 L'autorité compétente peut exiger tout ou partie des émoluments lorsque, dans un cas particulier, la
 perception de l'émolument engendre un cas de rigueur ou lorsque d'autres motifs particuliers le justifient.
 Art. 4
-
 Entrée en vigueur
 Cette ordonnance entre en vigueur en même temps que l'accord intercantonal révisé sur la
 reconnaissance des diplômes. [1. 1. 2007]
@@ -89,3 +81,6 @@ reconnaissance des diplômes. [1. 1. 2007]
 Appendice
 6.7.2006 O
 ROB 08–91; en vigueur dès le 1. 1. 2007
+Modification
+14.5.2009 O
+ROB 10–15; en vigueur dès le 14. 5. 2009
