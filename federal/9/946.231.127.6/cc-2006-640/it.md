@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2006-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20061026/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20061026-it-pdf-a.pdf"
+version: "2009-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 31 ottobre 2006)
+del 25 ottobre 2006 (Stato 15 maggio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -49,7 +49,7 @@ beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico
 
 RU 2006 4237
 RS 946.231
-S/RES/1718 (2006); disponibile al seguente indirizzo internet dell’ONU:
+S/RES/1718 (2006); disponibile al seguente indirizzo Internet dell’ONU:
 www.un.org/documents/scres.htm
 3
 RS 946.202
@@ -160,8 +160,8 @@ Dichiarazioni obbligatorie
 
 1 Le persone e le istituzioni che detengono o amministrano averi, oppure sono a
 
-conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1, li dichiarano senza indugio alla
-SECO.
+conoscenza di risorse economiche presumibilmente rientranti nel campo
+d’applicazione del blocco di cui all’articolo 3 capoverso 1, li dichiarano senza indugio alla SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -196,17 +196,21 @@ Commercio con l'estero
 Provvedimenti nei confronti della Corea (Nord)
 
 946.231.127.6
-Allegato 1
+Allegato 15
 (art. 1 cpv. 2)
 
 Beni, compresi tecnologie e software, ai quali si applica il divieto
 di cui all’articolo 1 capoversi 2 e 3
 
 5
+6
+
+7
+8
 
 1.
 
-I beni di cui all’allegato 2, parte 1 dell’ordinanza del 25 giugno 19975 sul
+I beni di cui all’allegato 2, parte 1 dell’ordinanza del 25 giugno 19976 sul
 controllo dei beni a duplice impiego (OBDI).
 
 2.
@@ -214,9 +218,31 @@ controllo dei beni a duplice impiego (OBDI).
 I beni di cui all’allegato 2, parte 2 OBDI. Sono esclusi i numeri di controllo
 all’esportazione recanti i codici 001–099.
 
-RS 946.202.1. L’all. 2 OBDI è disponibile sul sito internet del SECO:
-www.seco.admin.ch (Politica economica esterna/Controlli delle esportazioni/Beni a
-duplice impiego/Legge e elenco dei beni).
+3.
+
+Materiali nucleari giusta l’articolo 1 dell’ordinanza del 10 dicembre 20047
+sull’energia nucleare.
+
+4.
+
+Sistemi completi di razzi e aeromobili senza pilota, compresi sottosistemi
+completi, che non sono contemplati dall’articolo 1 capoverso 1.
+
+5.
+
+Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
+di razzi e con aeromobili senza pilota nonché con programmi di produzione
+di armi di distruzione di massa e quelli contemplati dall’allegato 2, parte 2
+OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio
+19988 concernente il materiale bellico (OMB).
+
+Nuovo testo giusta il n. I dell'O del DFE del 12 mag. 2009, in vigore dal 15 mag. 2009
+(RU 2009 2461).
+L’all. 2 OBDI (RS 946.202.1) è disponibile sul sito Internet della SECO:
+www.seco.admin.ch (Temi > Politica economica esterna > Controlli delle esportazioni >
+Prodotti industriali (Dual-Use) > Legge e elenchi dei beni).
+RS 732.11
+RS 514.511
 
 5
 
@@ -279,16 +305,102 @@ ottici
 
 6
 
+946.231.127.6
+
 Provvedimenti nei confronti della Corea (Nord)
 
-946.231.127.6
-Allegato 3
+Allegato 39
 (art. 3 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
 provvedimenti di cui all’articolo 3
-Il presente allegato non contiene ancora alcuna iscrizione poiché il competente
-Comitato per le sanzioni del Consiglio di sicurezza delle Nazioni Unite o il Consiglio di sicurezza stesso non ha ancora pubblicato un elenco nominativo.
+NOME
+
+ALIAS
+
+KOREA MINING
+DEVELOPMENT
+TRADING
+CORPORATION
+
+CHANGGWANG
+Central District,
+SINYONG
+Pyongyang, DPRK.
+CORPORATION;
+EXTERNAL
+TECHNOLOGY
+GENERAL
+CORPORATION;
+DPRKN MINING
+DEVELOPMENT
+TRADING
+COOPERATION;
+KOMID
+KOREA YONBONG Pot’onggang District,
+GENERAL
+Pyongyang, DPRK;
+CORPORATION;
+Rakwon-dong,
+Prima conosciuta col Pothonggang District,
+nome di:
+Pyongyang, DPRK.
+LYONGAKSAN
+GENERAL TRADING
+CORPORATION
+Prima conosciuta col Saemul 1-Dong
+nome di:
+Pyongchon District,
+Pyongyang, DPRK.
+CHANGGWANG
+CREDIT BANK;
+Prima conosciuta col
+nome di:
+KOREA
+CHANGGWANG
+CREDIT BANK
+
+KOREA
+RYONBONG
+GENERAL
+CORPORATION
+
+TANCHON
+COMMERCIAL
+BANK
+
+INDIRIZZO
+
+GIUSTIFICAZIONE
+
+Primary arms dealer
+and main exporter of
+goods and equipment
+related to ballistic
+missiles and conventional weapons.
+
+Defense conglomerate
+specializing in acquisition for DPRK defense
+industries and support
+to that country’s
+military-related sales.
+
+Main DPRK financial
+entity for sales of
+conventional arms,
+ballistic missiles, and
+goods related to the
+assembly and manufacture of such weapons.
+
+Abbreviazioni:
+DPRK
+
+9
+
+Democratic People’s Republic of Korea
+
+Nuovo testo giusta il n. I dell'O del DFE del 12 mag. 2009, in vigore dal 15 mag. 2009
+(RU 2009 2461).
 
 7
 
