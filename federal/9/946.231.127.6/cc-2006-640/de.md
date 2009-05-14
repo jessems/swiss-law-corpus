@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2006-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20061026/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20061026-de-pdf-a.pdf"
+version: "2009-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 31. Oktober 2006)
+vom 25. Oktober 2006 (Stand am 15. Mai 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -189,28 +189,52 @@ Diese Verordnung tritt am 26. Oktober 2006 in Kraft.
 
 Aussenhandel
 
-Anhang 1
+Anhang 15
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software, die von den
-Verboten nach Artikel 1 Absatz 2 und 3 erfasst werden
+Verboten nach Artikel 1 Absätze 2 und 3 erfasst werden
 
 5
+6
+
+7
+8
 
 4
 
 1.
 
-Güter nach Anhang 2, Teil 1 der Güterkontrollverordnung vom 25. Juni 19975
+Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 25. Juni 19976
 (GKV).
 
 2.
 
-Güter nach Anhang 2, Teil 2 GKV. Ausgenommen sind die Exportkontrollnummern mit den Codes 001–099.
+Güter nach Anhang 2 Teil 2 GKV. Ausgenommen sind die Exportkontrollnummern mit den Codes 001–099.
 
-SR 946.202.1. Anhang 2 GKV ist abrufbar unter folgender Internet-Adresse des SECO:
-www.seco.admin.ch (Aussenwirtschaft/Exportkontrollen/Industrieprodukte [Dual-Use
-Güter]/Rechtsgrundlagen und Güterlisten).
+3.
+
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 20047.
+
+4.
+
+Vollständige Raketen- und unbemannte Luftfahrzeugsysteme einschliesslich
+vollständiger Subsysteme hierfür, die nicht von Artikel 1 Absatz 1 erfasst
+werden.
+
+5.
+
+Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
+Luftfahrzeugsystemen sowie Massenvernichtungswaffenprogrammen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV
+oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19988 (KMV)
+erfasst werden.
+
+Fassung gemäss Ziff. I der V des EVD vom 12. Mai 2009, in Kraft seit 15. Mai 2009
+(AS 2009 2461).
+Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internet-Adresse des SECO:
+www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte [Dual-Use Güter] > Rechtliche Grundlagen/Güterlisten).
+SR 732.11
+SR 514.511
 
 Massnahmen gegenüber Korea (Nord-)
 
@@ -273,16 +297,98 @@ Zubehör dazu
 
 Aussenhandel
 
-Anhang 3
+Anhang 39
 (Art. 3 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Massnahmen nach Artikel 3 richten
-Dieser Anhang enthält zurzeit keine Einträge, da das zuständige Sanktionskomitee
-des UNO-Sicherheitsrates bzw. der Sicherheitsrat selbst noch keine Namensliste
-veröffentlicht hat.
+NAME
+
+ALIAS
+
+KOREA MINING
+DEVELOPMENT
+TRADING
+CORPORATION
+
+CHANGGWANG
+Central District,
+SINYONG
+Pyongyang, DPRK.
+CORPORATION;
+EXTERNAL
+TECHNOLOGY
+GENERAL
+CORPORATION;
+DPRKN MINING
+DEVELOPMENT
+TRADING
+COOPERATION;
+KOMID
+KOREA YONBONG Pot’onggang District,
+GENERAL
+Pyongyang, DPRK;
+CORPORATION;
+Rakwon-dong,
+Früher bekannt als:
+Pothonggang District,
+Pyongyang, DPRK.
+LYONGAKSAN
+GENERAL TRADING
+CORPORATION
+Früher bekannt als:
+Saemul 1-Dong
+Pyongchon District,
+CHANGGWANG
+Pyongyang, DPRK.
+CREDIT BANK;
+Früher bekannt als:
+KOREA
+CHANGGWANG
+CREDIT BANK
+
+KOREA
+RYONBONG
+GENERAL
+CORPORATION
+
+TANCHON
+COMMERCIAL
+BANK
+
+ADRESSE
+
+BEGRÜNDUNG
+
+Primary arms dealer
+and main exporter of
+goods and equipment
+related to ballistic
+missiles and conventional weapons.
+
+Defense conglomerate
+specializing in acquisition for DPRK defense
+industries and support
+to that country’s
+military-related sales.
+Main DPRK financial
+entity for sales of
+conventional arms,
+ballistic missiles, and
+goods related to the
+assembly and manufacture of such weapons.
+
+Abkürzungen:
+DPRK
+
+9
 
 6
+
+Democratic People’s Republic of Korea
+
+Fassung gemäss Ziff. I der V des EVD vom 12. Mai 2009, in Kraft seit 15. Mai 2009
+(AS 2009 2461).
 
 Massnahmen gegenüber Korea (Nord-)
 

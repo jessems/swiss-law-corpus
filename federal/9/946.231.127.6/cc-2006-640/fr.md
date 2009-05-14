@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2006-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20061026/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20061026-fr-pdf-a.pdf"
+version: "2009-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,9 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 31 octobre 2006)
+du 25 octobre 2006 (Etat le 15
+
+mai 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -192,29 +194,53 @@ La présente ordonnance entre en vigueur le 26 octobre 2006.
 
 Commerce extérieur
 
-Annexe 1
+Annexe 15
 (art. 1, al. 2)
 
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 2 et 3
 
 5
+6
+
+7
+8
 
 4
 
 1.
 
 Biens cités à l’annexe 2, partie 1 de l’ordonnance du 25 juin 1997 sur le
-contrôle des biens (OCB)5.
+contrôle des biens (OCB)6.
 
 2.
 
 Biens cités à l’annexe 2, partie 2 de l’OCB. Les numéros de contrôle à
 l’exportation portant les codes 001 à 099 sont exclus.
 
-RS 946.202.1. L’annexe 2, OCB est accessible sur le site du SECO à l’adresse:
-www.seco.admin.ch (Politique économique extérieure/Contrôles à l’exportation/Produits
-industriels [biens à double-usage]/Bases légales et liste des biens).
+3.
+
+Les matières nucléaires citées à l’art 1 de l’ordonnance du 10 décembre
+2004 sur l’énergie nucléaire7.
+
+4.
+
+Les systèmes complets de fusées et de véhicules aériens sans pilote, y compris leurs sous-systèmes complets, qui ne sont pas cités à l’art. 1, al. 1.
+
+5.
+
+Tous les autres biens cités à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou
+à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre8,
+pouvant être utilisés en relation avec des systèmes de fusées et de véhicules
+aériens sans pilote ainsi que des programmes d’armes de destruction massive.
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 12 mai 2009, en vigueur depuis le
+15 mai 2009 (RO 2009 2461).
+L’annexe 2, OCB (RS 946.202.1) peut être consultée sur le site du SECO à l’adresse:
+www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels [Dual-Use] > Bases légales/Listes des biens).
+RS 732.11
+RS 514.511
 
 Mesures à l'encontre de la Corée (Nord)
 
@@ -279,16 +305,100 @@ leurs accessoires et pièces de rechange
 
 Commerce extérieur
 
-Annexe 3
+Annexe 39
 (art. 3, al. 1)
 
 Personnes physiques, entreprises et entités soumises aux
 mesures de coercition prévues à l’art. 3
-La présente annexe sera complétée dès que le comité de sanctions compétent du
-Conseil de sécurité de l’ONU ou le Conseil de sécurité lui-même aura publié une
-liste de noms.
+NOM
+
+ALIAS
+
+KOREA MINING
+DEVELOPMENT
+TRADING
+CORPORATION
+
+CHANGGWANG
+Central District,
+SINYONG
+Pyongyang, DPRK.
+CORPORATION;
+EXTERNAL
+TECHNOLOGY
+GENERAL
+CORPORATION;
+DPRKN MINING
+DEVELOPMENT
+TRADING
+COOPERATION;
+KOMID
+KOREA YONBONG Pot’onggang District,
+GENERAL
+Pyongyang, DPRK;
+CORPORATION;
+Rakwon-dong,
+Précédemment connue Pothonggang District,
+sous le nom de:
+Pyongyang, DPRK.
+LYONGAKSAN
+GENERAL TRADING
+CORPORATION
+Précédemment connue Saemul 1-Dong
+sous le nom de:
+Pyongchon District,
+Pyongyang, DPRK.
+CHANGGWANG
+CREDIT BANK;
+Précédemment connue
+sous le nom de:
+KOREA
+CHANGGWANG
+CREDIT BANK
+
+KOREA
+RYONBONG
+GENERAL
+CORPORATION
+
+TANCHON
+COMMERCIAL
+BANK
+
+ADRESSE
+
+JUSTIFICATION
+
+Primary arms dealer
+and main exporter of
+goods and equipment
+related to ballistic
+missiles and conventional weapons.
+
+Defense conglomerate
+specializing in acquisition for DPRK defense
+industries and support
+to that country’s
+military-related sales.
+
+Main DPRK financial
+entity for sales of
+conventional arms,
+ballistic missiles, and
+goods related to the
+assembly and manufacture of such weapons.
+
+Abréviations:
+DPRK
+
+9
 
 6
+
+Democratic People’s Republic of Korea
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 12 mai 2009, en vigueur depuis le
+15 mai 2009 (RO 2009 2461).
 
 Mesures à l'encontre de la Corée (Nord)
 
