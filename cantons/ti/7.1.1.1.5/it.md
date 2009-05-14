@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "7.1.1.1.5"
 title: "Regolamento cantonale posteggi privati"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/102565/it"
+version: "2009-05-15"
+source: "https://www.lexfind.ch/tolv/102585/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19861"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ cantonale posteggi privati (Rcpp)
 (del 14 giugno 2005)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’articolo 31a della legge cantonale di applicazione della legge federale sulla
+visto l'articolo 31a della legge cantonale di applicazione della legge federale sulla
 pianificazione del territorio del 23 maggio 1990,
 d e c r e t a :
 Capitolo I
@@ -30,13 +30,13 @@ Contenuti
 Art. 2
 Il Regolamento deﬁnisce il fabbisogno massimo di riferimento e i posteggi
 necessari per tutti gli edifici, ad eccezione di quelli a contenuto residenziale.
-Campo d’applicazione territoriale
+Campo d'applicazione territoriale
 1Il Regolamento si applica ai Comuni situati in zone con problemi di traﬃco e di
 Art. 3
-inquinamento che beneﬁciano di una buona oﬀerta di trasporto pubblico, elencati nell’Allegato
+inquinamento che beneﬁciano di una buona oﬀerta di trasporto pubblico, elencati nell'Allegato
 a questo Regolamento.
-2Essi sono suddivisi in Categoria 1 e Categoria 2, a seconda dell’importanza dei problemi di
-traffico e ambiente e di un’applicazione geograficamente coerente del Regolamento.
+2Essi sono suddivisi in Categoria 1 e Categoria 2, a seconda dell'importanza dei problemi di
+traffico e ambiente e di un'applicazione geograficamente coerente del Regolamento.
 Definizioni
 Art. 4
 a) Posteggi privati
@@ -48,8 +48,8 @@ Il fabbisogno massimo di riferimento corrisponde al fabbisogno di posteggi di un
 di una zona, tenuto conto dei loro contenuti, se questi sono serviti unicamente dai
 trasporti individuali motorizzati.
 c) Posteggi necessari
-Il numero di posteggi necessari corrisponde all’oﬀerta di posteggi da mettere a
-disposizione dell’utente tenuto conto dell’oﬀerta di trasporto pubblico, come pure di
+Il numero di posteggi necessari corrisponde all'oﬀerta di posteggi da mettere a
+disposizione dell'utente tenuto conto dell'oﬀerta di trasporto pubblico, come pure di
 condizioni locali particolari che ne possono imporre una limitazione. Esso è inferiore o
 uguale al fabbisogno massimo di riferimento.
 Capitolo II
@@ -72,12 +72,12 @@ determinante la media di persone contemporaneamente presenti, nel computo delle 
 vanno considerate tutte le particolarità del caso (addetti a tempo parziale, lavoro a turno,
 lavoro fuori sede, ...).
 2Eventuali posteggi per veicoli di servizio e fornitori sono da prevedere separatamente
-secondo le reali necessità; l’uso di tali posteggi è da limitare allo scopo previsto tramite
+secondo le reali necessità; l'uso di tali posteggi è da limitare allo scopo previsto tramite
 apposite demarcazioni.
 3Per grandi stabilimenti con oltre 50 posti di lavoro, il fabbisogno di posteggi per il personale e
 per gli ospiti e/o clienti va stabilito in base ad approfondite valutazioni del singolo caso.
 4I valori indicati nella tabella possono essere ridotti tenuto conto di quelle sinergie fra i diversi
-contenuti dell’ediﬁcazione che possono determinare una sovrapposizione d’uso dei posteggi
+contenuti dell'ediﬁcazione che possono determinare una sovrapposizione d'uso dei posteggi
 da parte della clientela.
 Contenuti amministrativi
 Art. 6
@@ -89,7 +89,7 @@ Destinazione dei posteggi
 riferimento
 Ospiti - Clienti - Personale 2.5 posteggi/100 mq SUL
 I valori indicati nella tabella devono essere ridotti tenuto conto di quelle sinergie fra i diversi
-contenuti dell’ediﬁcazione che possono determinare una sovrapposizione d’uso dei posteggi
+contenuti dell'ediﬁcazione che possono determinare una sovrapposizione d'uso dei posteggi
 da parte della clientela.
 Contenuti commerciali
 Art. 7
@@ -100,19 +100,22 @@ Destinazione
 posteggi
 
 Negozi singoli
-(SUL ≤ 500 mq)
-Negozi singoli e piccoli
-Generi alimentari
-centri commerciali
-(500 mq < SUL ≤ 5000
-Altri generi
-mq)
-Grandi negozi o centri commerciali
-(SUL > 5000 mq)
+(SUL 500 mq)
 
 Ospiti - Clienti Personale
 Ospiti - Clienti Personale
 Ospiti - Clienti Personale
+
+Negozi singoli e piccoli
+centri commerciali
+(500 mq < SUL 5000 mq)
+
+Generi alimentari
+Altri generi
+
+Grandi negozi o centri commerciali
+(SUL > 5000 mq)
+
 Ospiti - Clienti Personale
 
 Fabbisogno
@@ -132,22 +135,22 @@ specifico
 
 -
 
-superficie utile lorda ≤ 500 mq: negozi singoli
-500 mq < superﬁcie utile lorda ≤ 5000 mq: negozi di media/grande dimensione e piccoli
+superficie utile lorda 500 mq: negozi singoli
+500 mq < superﬁcie utile lorda 5000 mq: negozi di media/grande dimensione e piccoli
 centri commerciali
 superficie utile lorda > 5000 mq: grandi negozi o centri commerciali
 2I valori indicati nella tabella vanno ridotti tenuto conto di quelle sinergie fra i diversi contenuti
-dell’ediﬁcazione che possono determinare una sovrapposizione d’uso dei posteggi da parte
+dell'ediﬁcazione che possono determinare una sovrapposizione d'uso dei posteggi da parte
 della clientela.
 3Eventuali posteggi per veicoli di servizio e fornitori sono da prevedere separatamente
-secondo le reali necessità; l’uso di tali posteggi è da limitare allo scopo previsto tramite
+secondo le reali necessità; l'uso di tali posteggi è da limitare allo scopo previsto tramite
 apposite demarcazioni.
 Altri contenuti
-Art. 8
-Per altri ediﬁci del settore alberghiero e della ristorazione, stabilimenti per il tempo
-libero, ediﬁci pubblici, attrezzature sportive e installazioni di trasporto turistiche fanno stato le
-disposizioni contenute nell’allegato della norma SN 640 290 dell’Unione dei professionisti
-svizzeri della strada (VSS; edizione 1993).
+Art. 8[1]
+Per altri ediﬁci del settore alberghiero e della ristorazione, stabilimenti per il
+tempo libero, ediﬁci pubblici, attrezzature sportive e installazioni di trasporto turistiche fanno
+stato le disposizioni contenute nell'allegato della norma SN 640 281 dell'Unione dei
+professionisti svizzeri della strada (VSS).
 Capitolo III
 Determinazione dei posteggi necessari
 Qualità del servizio di trasporto pubblico
@@ -157,14 +160,14 @@ seguenti criteri:
 a) la categoria della fermata del trasporto pubblico
 b) il livello di qualità del servizio di trasporto pubblico.
 2Le fermate del trasporto pubblico sono suddivise dalla Sezione della mobilità in categorie da I
-a V a seconda del tipo di trasporto pubblico che ne assicura il servizio e dell’intervallo tra una
-corsa e l’altra.[1]
+a V a seconda del tipo di trasporto pubblico che ne assicura il servizio e dell'intervallo tra una
+corsa e l'altra.[2]
 3
 
 3Ai
 
-Comuni viene fornito l’elenco delle fermate di trasporto pubblico con le rispettive
-categorie.[2]
+Comuni viene fornito l'elenco delle fermate di trasporto pubblico con le rispettive
+categorie.[3]
 4La qualità del servizio di trasporto pubblico a disposizione di un determinato ediﬁcio o di una
 zona ediﬁcabile è classiﬁcata in livelli da A a D in base alla raggiungibilità della fermata e alla
 categoria della fermata da I a V secondo la seguente tabella.
@@ -258,25 +261,26 @@ Art. 11
 Nei casi in cui la formazione di parcheggi crea situazioni di conflitto perché:
 a) è superata la capacità delle strade di accesso con congestione della rete stradale,
 b)
-sono superati i valori di immissione delle ordinanze sulla protezione dell’aria e sulla
+sono superati i valori di immissione delle ordinanze sulla protezione dell'aria e sulla
 protezione contro il rumore,
 c) si creano situazioni di pericolo, oppure
 d)
 sono presenti siti o monumenti deﬁniti degni di protezione da un elenco uﬃciale del
 Cantone o della Confederazione,
 fanno stato le riduzioni e le condizioni stabilite dalle rispettive leggi applicabili, dalle ordinanze
-sulla protezione dell’ambiente, dalle norme VSS in materia e da altre disposizioni
+sulla
+protezione dell'ambiente, dalle norme VSS in materia e da altre disposizioni
 amministrative di polizia.
 Realizzazione di posteggi indipendenti da edifici
 o impianti e uso comune
 1Possono essere autorizzati solo posteggi al servizio di ediﬁci o impianti.
 Art. 12
-L’autorizzazione deve essere soggetta a condizione risolutiva nella licenza edilizia.
+L'autorizzazione deve essere soggetta a condizione risolutiva nella licenza edilizia.
 2
 
 2Deve essere veriﬁcata la possibilità di utilizzare altri posteggi già esistenti nelle immediate
 
-vicinanze, come pure la possibilità di un’utilizzazione comune di posteggi da parte di clienti di
+vicinanze, come pure la possibilità di un'utilizzazione comune di posteggi da parte di clienti di
 attività diverse o impianti vicini.
 Capitolo IV
 Disposizioni finali
@@ -303,7 +307,7 @@ Bioggio
 Cadempino
 Canobbio
 Caslano
-Collina d’Oro
+Collina d'Oro
 Grancia
 Lamone
 Lugano
@@ -392,5 +396,6 @@ di
 
 della
 
-[1] Elenco v. F.U. no. 101/2005 del 20.12.2005 pag. 8427.
+[1] Art. modificato dal R 13.5.2009; in vigore dal 15.5.2009 - BU 2009, 212.
 [2] Elenco v. F.U. no. 101/2005 del 20.12.2005 pag. 8427.
+[3] Elenco v. F.U. no. 101/2005 del 20.12.2005 pag. 8427.
