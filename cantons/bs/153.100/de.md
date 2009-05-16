@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.100"
 title: "Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11962/de"
+version: "2009-05-17"
+source: "https://www.lexfind.ch/tolv/11964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3050"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ Kommissionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 11
 
 1
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -233,16 +233,19 @@ In Kraft seit 1. 7. 1977.
 2)
 
 3
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
 Regierung und Verwaltung
 
-§ 3a.4) Der Regierungsrat legt dem Grossen Rat jährlich eine umfassende mittelfristige Planung mit Schwerpunkten und deren Zielen vor.
+Bericht zur strategischen Planung des Regierungsrates
+§ 3a.4) Der Regierungsrat legt dem Grossen Rat alle vier Jahre eine
+umfassende mittelfristige Planung vor sowie jährlich im Bericht zum
+Budget einen Bericht über die Schwerpunkte und die politischen Ziele
+pro Aufgaben- und Ressourcenfeld.
 2
-Der Grosse Rat beschliesst die Schwerpunkte und deren Ziele und
-nimmt im Übrigen von der Planung Kenntnis.
+Der Grosse Rat nimmt von der Planung Kenntnis.
 Leitung der Öffentlichen Dienste
 § 4. Der Regierungsrat sorgt für eine rechtmässige, leistungsfähige
 und rationelle Tätigkeit der Öffentlichen Dienste und bestimmt im
@@ -271,7 +274,8 @@ der kantonalen Öffentlichen Dienste orientiert wird, soweit ein allgemeines Int
 
 4
 
-§ 3a eingefügt durch GRB vom 20. 1. 2005 (wirksam seit 1. 7. 2005; Kommissionsbericht Nr. 9412).
+§ 3a samt Titel in der Fassung des GRB vom 7. 1. 2009 (wirksam seit 17. 5. 2009;
+Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
 
 Organisationsgesetz
 
@@ -317,7 +321,7 @@ der Wahrnehmung seiner Leitungsaufgabe tatkräftig zu unterstützen.
 1. 1. 2009, Ratschlag Nr. 08.1209.01).
 
 5
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -411,7 +415,7 @@ seit 1. 1. 2009, Ratschlag Nr. 08.1209.01).
 § 20 Abs. 2: Siehe Fussnote 7.
 
 7
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -492,7 +496,7 @@ Ratschlag Nr. 08.1209.01).
 11)
 
 9
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -589,7 +593,7 @@ Ausrichtung von Sitzungsgeldern vom 5. 2. 2002 (SG 153.115).
 16)
 
 11
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -676,7 +680,7 @@ Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
 (VRPG).
 
 13
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -751,7 +755,7 @@ dem Verordnungswege festzusetzen.
 Die einzelnen Gesetzesänderungen werden hier nicht abgedruckt.
 
 15
-1. 1. 2009 81
+1. 7. 2009 82
 
 153.100
 
@@ -822,4 +826,4 @@ Der RR hat mit Beschluss vom 28. 6. 1977 das Organisationsgesetz auf den 1. 7.
 1977 in Kraft gesetzt.
 
 17
-1. 1. 2009 81
+1. 7. 2009 82
