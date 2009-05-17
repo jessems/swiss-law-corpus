@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Übereinkommen vom 9. Dezember 1994 über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal"
 lang: "de"
-version: "2007-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20071209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20071209-de-pdf-a.pdf"
+version: "2009-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20090518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20090518-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. November 2007
 In Kraft getreten für die Schweiz am 9. Dezember 2007
 
-(Stand am 9. Dezember 2007)
+(Stand am 18. Mai 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 zutiefst besorgt über die wachsende Zahl von Todesfällen und Verletzungen durch
@@ -547,13 +547,12 @@ Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
 
 0.192.110.01
 
-Geltungsbereich am 15. November 2007
+Geltungsbereich am 18. Mai 20094
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -570,6 +569,7 @@ Botsuana
 Brasilien
 Brunei
 Bulgarien
+Burkina Faso
 Chile
 China*
 Hongkong
@@ -584,6 +584,7 @@ Fidschi
 Finnland
 Frankreich
 Griechenland**
+Guatemala
 Guinea
 Guyana
 Irland
@@ -593,12 +594,6 @@ Jamaika
 Japan
 Kanada
 Kenia
-Korea (Nord-)*
-Korea (Süd-)
-Kroatien
-Kuwait*
-Laos*
-Lesotho
 
 30. März
 2001 B
@@ -621,6 +616,8 @@ Lesotho
 2002 B
 4. Juni
 1998 B
+27. Oktober
+2008 B
 27. August
 1997 B
 22. September 2004 B
@@ -645,6 +642,7 @@ Lesotho
 2000
 3. August
 2000 B
+23. September 2008 B
 7. September 2000 B
 21. Mai
 2004 B
@@ -661,16 +659,6 @@ Lesotho
 2002
 19. Oktober
 2004 B
-8. Oktober
-2003 B
-8. Dezember 1997 B
-27. März
-2000 B
-19. Juli
-2004 B
-22. August
-2002 B
-6. September 2000 B
 
 29. April
 2001
@@ -695,6 +683,7 @@ Lesotho
 2002
 15. Januar
 1999
+26. November 2008
 15. Januar
 1999
 22. Oktober
@@ -721,6 +710,8 @@ Lesotho
 9. Juli
 2000
 2. September 2000
+23. Oktober
+2008
 7. Oktober
 2000
 20. Juni
@@ -738,16 +729,12 @@ Lesotho
 3. Mai
 2002
 18. November 2004
-7. November 2003
-15. Januar
-1999
-26. April
-2000
-18. August
-2004
-21. September 2002
-6. Oktober
-2000
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 11
 
 0.192.110.01
@@ -758,17 +745,23 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Nord-)*
+Korea (Süd-)
+Kroatien
+Kuwait*
+Laos*
+Lesotho
 Libanon
 Liberia
 Libyen
 Liechtenstein
 Litauen
 Luxemburg
+Mali
 Mazedonien
 Monaco
 Mongolei
@@ -782,6 +775,7 @@ Niederländische Antillen
 Norwegen
 Österreich
 Panama
+Paraguay
 Philippinen
 Polen
 Portugal
@@ -797,14 +791,17 @@ Slowakei*
 Slowenien
 Spanien
 Sri Lanka
-Tschechische Republik
-Tunesien*
-Türkei*
-Turkmenistan
-Ukraine
-Ungarn
-Uruguay
 
+8. Oktober
+2003 B
+8. Dezember 1997 B
+27. März
+2000 B
+19. Juli
+2004 B
+22. August
+2002 B
+6. September 2000 B
 25. September 2003 B
 22. September 2004 B
 22. September 2000 B
@@ -812,6 +809,8 @@ Uruguay
 8. September 2000 B
 30. Juli
 2001
+2. Januar
+2008 B
 6. März
 2002 B
 5. März
@@ -834,6 +833,7 @@ Uruguay
 6. September 2000 B
 4. April
 1996
+30. Dezember 2008 B
 17. Juni
 1997
 22. Mai
@@ -861,18 +861,17 @@ Uruguay
 13. Januar
 1998
 23. September 2003 B
-13. Juni
-1997
-12. September 2000
-9. August
-2004 B
-29. September 1998 B
-17. August
-1995
-13. Juli
-1999 B
-3. September 1999
 
+7. November 2003
+15. Januar
+1999
+26. April
+2000
+18. August
+2004
+21. September 2002
+6. Oktober
+2000
 25. Oktober
 2003
 22. Oktober
@@ -885,6 +884,8 @@ Uruguay
 2000
 29. August
 2001
+1. Februar
+2008
 5. April
 2002
 4. April
@@ -910,6 +911,8 @@ Uruguay
 2000
 15. Januar
 1999
+29. Januar
+2009
 15. Januar
 1999
 21. Juni
@@ -938,6 +941,55 @@ Uruguay
 1999
 23. Oktober
 2003
+
+12
+
+Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
+
+0.192.110.01
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Togo
+Tschechische Republik
+Tunesien*
+Türkei*
+Turkmenistan
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vereinigtes Königreich**
+Zypern**
+
+21. April
+2008
+13. Juni
+1997
+12. September 2000
+9. August
+2004 B
+29. September 1998 B
+17. August
+1995
+13. Juli
+1999 B
+3. September 1999
+3. Juli
+1996 B
+6. Mai
+1998
+1. Juli
+2003 B
+
+21. Mai
+2008
 15. Januar
 1999
 12. Oktober
@@ -951,53 +1003,24 @@ Uruguay
 1999
 3. Oktober
 1999
-
-12
-
-Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Usbekistan
-Vereinigtes Königreich**
-Zypern**
-
-3. Juli
-6. Mai
-1. Juli
+15. Januar
+1999
+15. Januar
+1999
+31. Juli
+2003
 
 *
 **
 
 a
 
-0.192.110.01
-
-Inkrafttreten
-
-1996 B
-1998
-2003 B
-
-15. Januar
-15. Januar
-1. August
-
-1999
-1999
-2003
-
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
 
 13

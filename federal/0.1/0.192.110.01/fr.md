@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Convention du 9 décembre 1994 sur la sécurité du personnel des Nations Unies et du personnel associé"
 lang: "fr"
-version: "2007-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20071209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20071209-fr-pdf-a.pdf"
+version: "2009-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20090518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20090518-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 9 novembre 2007
 Entrée en vigueur pour la Suisse le 9 décembre 2007
 
-(Etat le 9 décembre 2007)
+(Etat le 18 mai 2009)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le nombre croissant de morts et de blessés causé,
@@ -128,7 +128,8 @@ Champ d’application
 2. La présente Convention ne s’applique pas à une opération des Nations Unies
 autorisée par le Conseil de sécurité en tant qu’action coercitive en vertu du
 Chap. VII de la Charte des Nations Unies dans le cadre de laquelle du personnel est
-engagé comme combattant contre des forces armées organisées et à laquelle s’applique le droit des conflits armés internationaux.
+engagé comme combattant contre des forces armées organisées et à laquelle
+s’applique le droit des conflits armés internationaux.
 Art. 3
 
 Identification
@@ -468,8 +469,10 @@ sa participation à l’opération; ou
 
 e)
 
-Le droit à une indemnisation appropriée en cas de décès, d’invalidité, d’accident ou de maladie de personnes affectées volontairement par un Etat à une
-opération des Nations Unies imputables à l’exercice de fonctions de maintien de la paix.
+Le droit à une indemnisation appropriée en cas de décès, d’invalidité,
+d’accident ou de maladie de personnes affectées volontairement par un Etat
+à une opération des Nations Unies imputables à l’exercice de fonctions de
+maintien de la paix.
 
 Art. 21
 
@@ -567,7 +570,7 @@ Fait à New York, le 9 décembre 1994.
 
 Sécurité du personnel des Nations Unies
 
-Champ d’application le 15 novembre 2007
+Champ d’application le 18 mai 20093
 Etats parties
 
 Ratification
@@ -590,6 +593,7 @@ Botswana
 Brésil
 Brunéi
 Bulgarie
+Burkina Faso
 Canada
 Chili
 Chine*
@@ -609,14 +613,10 @@ Fidji
 Finlande
 France
 Grèce**
+Guatemala
 Guinée
 Guyana
 Hongrie
-Irlande
-Islande
-Italie
-Jamaïque
-Japon
 
 30 mars
 22 avril
@@ -633,6 +633,7 @@ Japon
 6 septembre
 20 mars
 4 juin
+27 octobre
 3 avril
 27 août
 22 septembre
@@ -652,14 +653,12 @@ Japon
 5 janvier
 9 juin
 3 août
+23 septembre
 7 septembre
 21 mai
 13 juillet
-28 mars
-10 mai
-5 avril
-8 septembre
-6 juin
+
+3
 
 Entrée en vigueur
 
@@ -678,6 +677,7 @@ Entrée en vigueur
 2000
 2002 A
 1998 A
+2008 A
 2002
 1997 A
 2004 A
@@ -697,14 +697,10 @@ Entrée en vigueur
 2001
 2000
 2000 A
+2008 A
 2000 A
 2004 A
 1999 A
-2002 A
-2001 A
-1999
-2000 A
-1995
 
 29 avril
 15 janvier
@@ -721,12 +717,13 @@ Entrée en vigueur
 6 octobre
 19 avril
 15 janvier
+26 novembre
 3 mai
 15 janvier
 22 octobre
 22 octobre
 22 octobre
-1er août
+31 juillet
 7 novembre
 15 janvier
 16 novembre
@@ -740,14 +737,10 @@ Entrée en vigueur
 4 février
 9 juillet
 2 septembre
+23 octobre
 7 octobre
 20 juin
 12 août
-27 avril
-9 juin
-5 mai
-8 octobre
-15 janvier
 
 2001
 1999
@@ -764,6 +757,7 @@ Entrée en vigueur
 2000
 2002
 1999
+2008
 2002
 1999
 2004
@@ -783,14 +777,14 @@ Entrée en vigueur
 2001
 2000
 2000
+2008
 2000
 2004
 1999
-2002
-2001
-1999
-2000
-1999
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 11
 
 0.192.110.01
@@ -804,6 +798,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Irlande
+Islande
+Italie
+Jamaïque
+Japon
 Kenya
 Koweït*
 Laos*
@@ -815,6 +814,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Mali
 Monaco
 Mongolie
 Monténégro
@@ -824,6 +824,7 @@ Norvège
 Nouvelle-Zélande
 Ouzbékistan
 Panama
+Paraguay
 Pays-Bas* a
 Antilles néerlandaises
 Aruba
@@ -840,12 +841,12 @@ Serbie
 Singapour
 Slovaquie*
 Slovénie
-Sri Lanka
-Suède
-Suisse
-Tunisie*
-Turkménistan
 
+28 mars
+10 mai
+5 avril
+8 septembre
+6 juin
 19 octobre
 19 juillet
 22 août
@@ -857,6 +858,7 @@ Turkménistan
 8 septembre
 30 juillet
 6 mars
+2 janvier
 5 mars
 25 février
 23 octobre
@@ -866,6 +868,7 @@ Turkménistan
 16 décembre
 3 juillet
 4 avril
+30 décembre
 7 février
 7 février
 7 février
@@ -882,16 +885,16 @@ Turkménistan
 26 mars
 26 juin
 21 janvier
-23 septembre
-25 juin
-9 novembre
-12 septembre
-29 septembre
 
 12
 
 Entrée en vigueur
 
+2002 A
+2001 A
+1999
+2000 A
+1995
 2004 A
 2004 A
 2002 A
@@ -903,6 +906,7 @@ Entrée en vigueur
 2000 A
 2001
 2002 A
+2008 A
 1999 A
 2004 A
 2006 S
@@ -912,6 +916,7 @@ Entrée en vigueur
 1998
 1996 A
 1996
+2008 A
 2002
 2002
 2002
@@ -928,12 +933,12 @@ Entrée en vigueur
 1996 A
 1996
 2004 A
-2003 A
-1996
-2007 A
-2000
-1998 A
 
+27 avril
+9 juin
+5 mai
+8 octobre
+15 janvier
 18 novembre
 18 août
 21 septembre
@@ -945,6 +950,7 @@ Entrée en vigueur
 8 octobre
 29 août
 5 avril
+1er février
 4 avril
 26 mars
 3 juin
@@ -954,6 +960,7 @@ Entrée en vigueur
 15 janvier
 15 janvier
 15 janvier
+29 janvier
 9 mars
 9 mars
 9 mars
@@ -970,12 +977,12 @@ Entrée en vigueur
 15 janvier
 15 janvier
 20 février
-23 octobre
-15 janvier
-9 décembre
-12 octobre
-15 janvier
 
+2002
+2001
+1999
+2000
+1999
 2004
 2004
 2002
@@ -987,6 +994,7 @@ Entrée en vigueur
 2000
 2001
 2002
+2008
 1999
 2004
 2006
@@ -996,6 +1004,7 @@ Entrée en vigueur
 1999
 1999
 1999
+2009
 2002
 2002
 2002
@@ -1012,11 +1021,6 @@ Entrée en vigueur
 1999
 1999
 2004
-2003
-1999
-2007
-2000
-1999
 
 0.192.110.01
 
@@ -1029,35 +1033,69 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Sri Lanka
+Suède
+Suisse
+Togo
+Tunisie*
+Turkménistan
 Turquie*
 Ukraine
 Uruguay
 
+23 septembre
+25 juin
+9 novembre
+21 avril
+12 septembre
+29 septembre
 9 août
-2004 A
 17 août
-1995
-3 septembre 1999
-
-8 septembre 2004
-15 janvier
-1999
-3 octobre
-1999
+3 septembre
 
 *
 **
 
 a
 
+Entrée en vigueur
+
+2003 A
+1996
+2007 A
+2008
+2000
+1998 A
+2004 A
+1995
+1999
+
+23 octobre
+15 janvier
+9 décembre
+21 mai
+12 octobre
+15 janvier
+8 septembre
+15 janvier
+3 octobre
+
+2003
+1999
+2007
+2008
+2000
+1999
+2004
+1999
+1999
+
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de
-celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse
-du site Internet des Nations Unies : http://untreaty.un.org/ ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
 13
