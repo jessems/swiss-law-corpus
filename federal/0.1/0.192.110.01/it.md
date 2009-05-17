@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Convenzione del 9 dicembre 1994 sulla sicurezza del personale delle Nazioni Unite e del personale associato"
 lang: "it"
-version: "2007-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20071209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20071209-it-pdf-a.pdf"
+version: "2009-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20090518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20090518-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall'Assemblea federale il 22 giugno 20072
 Ratificata con strumenti depositati dalla Svizzera il 9 novembre 2007
 Entrata in vigore per la Svizzera il 9 dicembre 2007
 
-(Stato 9 dicembre 2007)
+(Stato 18 maggio 2009)
 
 Gli Stati parte alla presente Convenzione,
 profondamente preoccupati per l’aumentato numero dei morti e dei feriti fra i membri del personale delle Nazioni Unite e del personale associato, causato da attacchi
@@ -558,7 +558,7 @@ Sicurezza del personale delle Nazioni Unite e del personale associato
 
 0.192.110.01
 
-Campo d’applicazione il 15 novembre 2007
+Campo d'applicazione il 18 maggio 20094
 Stati partecipanti
 
 Ratifica
@@ -580,6 +580,7 @@ Botswana
 Brasile
 Brunei
 Bulgaria
+Burkina Faso
 Canada
 Ceca, Repubblica
 Cile
@@ -590,7 +591,7 @@ Cipro**
 Corea (Nord)*
 Corea (Sud)
 Costa Rica*
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Danimarca
 Ecuador
@@ -603,10 +604,7 @@ Germania*
 Giamaica
 Giappone
 Grecia**
-Guinea
-Guyana
-Irlanda
-Islanda
+Guatemala
 
 30 marzo
 6 gennaio
@@ -622,6 +620,7 @@ Islanda
 6 settembre
 20 marzo
 4 giugno
+27 ottobre
 3 aprile
 13 giugno
 27 agosto
@@ -645,10 +644,9 @@ Islanda
 8 settembre
 6 giugno
 3 agosto
-7 settembre
-21 maggio
-28 marzo
-10 maggio
+23 settembre
+
+4
 
 Entrata in vigore
 
@@ -666,6 +664,7 @@ Entrata in vigore
 2000
 2002 A
 1998 A
+2008 A
 2002
 1997
 1997 A
@@ -689,10 +688,7 @@ Entrata in vigore
 2000 A
 1995
 2000 A
-2000 A
-2004 A
-2002 A
-2001 A
+2008 A
 
 29 aprile
 15 gennaio
@@ -708,13 +704,14 @@ Entrata in vigore
 6 ottobre
 19 aprile
 15 gennaio
+26 novembre
 3 maggio
 15 gennaio
 15 gennaio
 22 ottobre
 22 ottobre
 22 ottobre
-1° agosto
+31 luglio
 7 novembre
 15 gennaio
 16 novembre
@@ -731,10 +728,7 @@ Entrata in vigore
 8 ottobre
 15 gennaio
 2 settembre
-7 ottobre
-20 giugno
-27 aprile
-9 giugno
+23 ottobre
 
 2001
 1999
@@ -750,6 +744,7 @@ Entrata in vigore
 2000
 2002
 1999
+2008
 2002
 1999
 1999
@@ -773,10 +768,10 @@ Entrata in vigore
 2000
 1999
 2000
-2000
-2004
-2002
-2001
+2008
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -791,6 +786,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guinea
+Guyana
+Irlanda
+Islanda
 Italia
 Kenya
 Kuwait*
@@ -803,6 +802,7 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Mali
 Monaco
 Mongolia
 Montenegro
@@ -814,6 +814,7 @@ Paesi Bassi* a
 Antille olandesi
 Aruba
 Panama
+Paraguay
 Polonia
 Portogallo
 Regno Unito**
@@ -828,12 +829,11 @@ Slovenia
 Spagna
 Sri Lanka
 Svezia
-Svizzera
-Tunisia*
-Turchia*
-Turkmenistan
-Ucraina
 
+7 settembre
+21 maggio
+28 marzo
+10 maggio
 5 aprile
 19 ottobre
 19 luglio
@@ -846,6 +846,7 @@ Ucraina
 8 settembre
 30 luglio
 6 marzo
+2 gennaio
 5 marzo
 25 febbraio
 23 ottobre
@@ -857,6 +858,7 @@ Ucraina
 7 febbraio
 7 febbraio
 4 aprile
+30 dicembre
 22 maggio
 14 ottobre
 6 maggio
@@ -871,16 +873,15 @@ Ucraina
 13 gennaio
 23 settembre
 25 giugno
-9 novembre
-12 settembre
-9 agosto
-29 settembre
-17 agosto
 
 12
 
 Entrata in vigore
 
+2000 A
+2004 A
+2002 A
+2001 A
 1999
 2004 A
 2004 A
@@ -893,6 +894,7 @@ Entrata in vigore
 2000 A
 2001
 2002 A
+2008 A
 1999 A
 2004 A
 2006 S
@@ -904,6 +906,7 @@ Entrata in vigore
 2002
 2002
 1996
+2008 A
 2000
 1998
 1998
@@ -918,12 +921,11 @@ Entrata in vigore
 1998
 2003 A
 1996
-2007 A
-2000
-2004 A
-1998 A
-1995
 
+7 ottobre
+20 giugno
+27 aprile
+9 giugno
 5 maggio
 18 novembre
 18 agosto
@@ -936,6 +938,7 @@ Entrata in vigore
 8 ottobre
 29 agosto
 5 aprile
+1° febbraio
 4 aprile
 26 marzo
 3 giugno
@@ -947,6 +950,7 @@ Entrata in vigore
 9 marzo
 9 marzo
 15 gennaio
+29 gennaio
 21 giugno
 15 gennaio
 15 gennaio
@@ -961,12 +965,11 @@ Entrata in vigore
 15 gennaio
 23 ottobre
 15 gennaio
-9 dicembre
-12 ottobre
-8 settembre
-15 gennaio
-15 gennaio
 
+2000
+2004
+2002
+2001
 1999
 2004
 2004
@@ -979,6 +982,7 @@ Entrata in vigore
 2000
 2001
 2002
+2008
 1999
 2004
 2006
@@ -990,6 +994,7 @@ Entrata in vigore
 2002
 2002
 1999
+2009
 2000
 1999
 1999
@@ -1004,11 +1009,6 @@ Entrata in vigore
 1999
 2003
 1999
-2007
-2000
-2004
-1999
-1999
 
 Sicurezza del personale delle Nazioni Unite e del personale associato
 
@@ -1019,42 +1019,67 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera
+Togo
+Tunisia*
+Turchia*
+Turkmenistan
+Ucraina
 Ungheria
 Uruguay
 Uzbekistan
 
+9 novembre
+21 aprile
+12 settembre
+9 agosto
+29 settembre
+17 agosto
 13 luglio
 3 settembre
 3 luglio
-
-*
-**
-
-a
 
 0.192.110.01
 
 Entrata in vigore
 
+2007 A
+2008
+2000
+2004 A
+1998 A
+1995
 1999 A
 1999
 1996 A
 
+9 dicembre
+21 maggio
+12 ottobre
+8 settembre
+15 gennaio
+15 gennaio
 12 agosto
 3 ottobre
 15 gennaio
 
+2007
+2008
+2000
+2004
+1999
+1999
 1999
 1999
 1999
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Al Regno in Europa.
+* Riserve e dichiarazioni.
+**Obiezioni.
+Le riseve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
 
 13
 
