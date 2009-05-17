@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordonnance de l'OFAG du 23 septembre 1999 sur la taxation de la qualité des procins abattus"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20030201-fr-pdf-a.pdf"
+version: "2009-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20090518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20090518-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,9 @@ Ordonnance de l’OFAG
 sur l’estimation des animaux de l’espèce porcine
 ainsi que sur l’utilisation des appareils techniques
 destinés à la taxation de la qualité
-du 23 septembre 1999 (Etat le 18 février 2003)
+du 23 septembre 1999 (Etat le 18
+
+mai 2009)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 6 de l’ordonnance du 7 décembre 1998 sur le bétail de boucherie1,
@@ -34,8 +36,8 @@ La charnure est déterminée par le pourcentage de viande maigre (PVM).
 
 2
 
-Par PVM, on entend le rapport entre le poids de tous les muscles rouges striés,
-pour autant qu’on puisse les mesurer après la coupe, et le poids de la carcasse.
+Par PVM, on entend le rapport entre le poids de tous les muscles rouges striés, pour
+autant qu’on puisse les mesurer après la coupe, et le poids de la carcasse.
 
 3
 
@@ -64,10 +66,10 @@ ou d’un autre appareil de classification admis à l’annexe 2 est régie par 
 
 première procédure d’homologation et de la surveillance ne pourront être utilisés
 pour la taxation de la qualité tant qu’il n’aura pas été remédié au défaut constaté.4
-
 RO 1999 3143
 1
-RS 916.341
+[RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495. RO 2003 5473
+art. 29]. Voir actuellement l'O du 26 nov. 2003 (RS 916.341).
 2
 Introduit par le ch. I de l’O de l’OFAG du 23 janv. 2002 (RO 2002 555).
 3
@@ -112,8 +114,8 @@ comprise entre 5 et 105 mm. Les valeurs mesurées sont converties en résultats 
 
 Le pourcentage de viande maigre de la carcasse est calculé selon la formule
 suivante:
-= 58,6688 – 0,82809 x1 + 0,18306 x2
-= pourcentage (%) évalué de la viande maigre de la carcasse,
+ŷ = 58,6688 – 0,82809 x1 + 0,18306 x2
+ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, à 7 cm latéralement de la ligne médiane de la carcasse, entre la deuxième et la troisième côte depuis la fin,
 x2 = épaisseur des muscles en mm, mesurée en même temps et au même
@@ -139,24 +141,23 @@ Les valeurs mesurées sont converties en résultats d’estimation du pourcentag
 
 Le pourcentage de viande maigre de la carcasse est calculé selon la formule
 suivante:
-= 58,6688 – 0,82809 x1 + 0,18306 x2
-= pourcentage (%) évalué de la viande maigre de la carcasse,
+ŷ = 58,6688 – 0,82809 x1 + 0,18306 x2
+ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, à 7 cm latéralement de la ligne médiane de la carcasse, entre la deuxième et la troisième côte depuis la fin,
 x2 = épaisseur des muscles en mm, mesurée en même temps et au même
 endroit que x1.
-
-4.
-
-La formule vaut pour les carcasses de 50 à 120 kg.
 
 Mise à jour selon le ch. I de l'O de l'OFAG du 21 janv. 2003 (RO 2003 338).
 
 3
 
 916.341.21
+4.
 
 Agriculture
+
+La formule vaut pour les carcasses de 50 à 120 kg.
 
 Procédé pour la mesure de deux points sur la carcasse
 1.
@@ -169,8 +170,8 @@ procédé défini, pour autant que le nombre de porcs abattus soient inférieur 
 2.
 
 Le pourcentage de viande maigre est calculé selon la formule suivante:
- ±[1 + 0,22096 x2
- SRXUFHQWDJH  pYDOXpGHODYLDQGHPDLJUHGHODFDUFDVVH
+ŷ = 49,123 – 0,55983 x1 + 0,22096 x2
+ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, visible sur al fente, à sa partie la plus
 faible recouvrant le Musculus glutaeus medius,
@@ -196,8 +197,7 @@ Annexe 2
 AUTOFOM
 1.
 
-La classification des carcasses se fait à l’aide de l’appareil appelé «Fully
-Automatic Ultrasonic Carcase Grading» (AUTOFOM).
+La classification des carcasses se fait à l’aide de l’appareil appelé «Fully Automatic Ultrasonic Carcase Grading» (AUTOFOM).
 
 2.
 
@@ -214,8 +214,8 @@ d’estimation du pourcentage de viande maigre par un calculateur central.
 4.
 
 Le pourcentage de viande maigre est calculé selon la formule suivante:
- 777
- SRXUFHQWDJH  pYDOXpGHODYLDQGHPDLJUHGHODFDUFDVVH
+ŷ = 57,5151291 + 0,8717916 T01 + 0,7625082 T02 + 1,3110994 T03
+ŷ = pourcentage (%) évalué de la viande maigre de la carcasse
 T01, T02 et T03 = principales variables de composition,
 calculées sur la base de 127 points de mesure différents.
 
@@ -253,13 +253,12 @@ indiquant de manière précise les supports BAFF utilisés.
 
 3.
 
-La comparaison des valeurs mesurées doit porter sur 130 carcasses au minimum. Les contrôles par sondages comprennent au moins les éléments
-suivants:
+La comparaison des valeurs mesurées doit porter sur 130 carcasses au minimum. Les contrôles par sondages comprennent au moins les éléments suivants:
 épaisseur du lard
 de dos (couenne
 comprise) en mm
 
-< 12,5
+<12,5
 
 12,5<16
 
@@ -269,40 +268,29 @@ comprise) en mm
 
 22<27
 
+6 animaux 12 animaux 14 animaux 6 animaux 0 animal
 animal de
 boucherie
-< 79.9 kg poids
-mort
-
-6 animaux
-
-12 animaux 14 animaux 10 animaux 0 animal
-
+<82 kg poids mort
+6 animaux 10 animaux 14 animaux 14 animaux 6 animaux
 animal de
 boucherie
-80-90 kg poids
-mort
-
-6 animaux
-
-10 animaux 14 animaux 10 animaux 6 animaux
-
+82–89 kg poids mort
+0 animal 10 animaux 14 animaux 12 animaux 6 animaux
 animal de
 boucherie
->90.1 kg poids
-mort
+>89 kg poids mort
 
-0 animal
-
-10 animaux 14 animaux 12 animaux 6 animaux
-
-On examinera si possible le même nombre d’animaux châtrés et d’animaux femelles par case.
+On examinera si possible le même nombre d’animaux châtrés et d’animaux
+femelles par case.
 
 6
 
 6
 
-Introduite par le ch. II de l’O de l’OFAG du 23 janv. 2002 (RO 2002 555).
+Introduite par le ch. II de l’O de l’OFAG du 23 janv. 2002 (RO 2002 555). Mise à jour
+selon le ch. I de l’O de l’OFAG du 18 mai 2009, en vigueur depuis le 18 mai 2009
+(RO 2009 2601)
 
 Estimation des animaux de l’espèce porcine et utilisation
 des appareils techniques destinés à la taxation de la qualité
