@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20070905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20070905-de-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20090519/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20090519-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 9. Oktober 2007)
+(Stand am 5. August 2009)
 
 Art. 1
 
@@ -122,13 +122,12 @@ Null nicht übersteigt.
 7. Vom 1. Januar 1996 an wird sich jede Vertragspartei bemühen, dafür zu sorgen,
 a)
 
-dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C auf diejenigen Anwendungen beschränkt wird, für die andere umweltverträglichere
-alternative Stoffe oder Verfahren nicht vorhanden sind;
+dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C auf diejenigen Anwendungen beschränkt wird, für die andere umweltverträglichere alternative Stoffe oder Verfahren nicht vorhanden sind;
 
 b)
 
-dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C nicht ausserhalb der Anwendungsbereiche erfolgt, in denen gegenwärtig die geregelten Stoffe in den Anlagen A, B und C verwendet werden, ausser in seltenen
-Fällen zum Schutz des menschlichen Lebens oder der menschlichen Gesundheit;
+dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C nicht ausserhalb der Anwendungsbereiche erfolgt, in denen gegenwärtig die geregelten Stoffe in den Anlagen A, B und C verwendet werden, ausser in seltenen Fällen zum Schutz des menschlichen Lebens oder der menschlichen
+Gesundheit;
 
 c)
 
@@ -281,9 +280,7 @@ X. Artikel 7 Absätze 2 und 3
 Die Absätze 2 und 3 des Artikels 7 des Protokolls werden durch folgende Absätze
 ersetzt:
 2. Jede Vertragspartei übermittelt dem Sekretariat spätestens drei Monate nach dem
-Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen B, C beziehungsweise E festgelegten Bestimmungen für diese Vertragspartei in Kraft treten, statistische
-Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten
-Stoffe
+Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen B, C beziehungsweise E festgelegten Bestimmungen für diese Vertragspartei in Kraft treten, statistische Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten Stoffe
 –
 
 in den Anlagen B und C für das Jahr 1989,
@@ -761,7 +758,7 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 9. Oktober 20076
+Geltungsbereich am 5. August 20096
 Vertragsstaaten
 
 Ratifikation
@@ -769,6 +766,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Andorra
 Afghanistan
 Ägypten
 Albanien
@@ -792,6 +790,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -803,13 +802,13 @@ Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark*
+Färöer
 Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
 
+26. Januar
+2009 B
 17. Juni
 2004 B
 28. Juni
@@ -854,6 +853,8 @@ El Salvador
 1997 B
 25. Juni
 1997
+3. März
+2009 B
 28. April
 1999
 12. Dezember 1995
@@ -872,15 +873,15 @@ El Salvador
 8. Oktober
 2003
 21. Dezember 1993
+24. Oktober
+2007
 28. Dezember 1993
 7. März
 2006 B
 24. Dezember 2001 B
-30. Juli
-1999 B
-24. November 1993 B
-8. Dezember 2000 B
 
+26. April
+2009
 15. September 2004
 26. September 1994
 23. August
@@ -918,6 +919,8 @@ El Salvador
 11. August
 1997
 23. September 1997
+1. Juni
+2009
 27. Juli
 1999
 11. März
@@ -940,33 +943,36 @@ El Salvador
 2004
 14. Juni
 1994
+24. Oktober
+2007
 14. Juni
 1994
 5. Juni
 2006
 24. März
 2002
-28. Oktober
-1999
-14. Juni
-1994
-8. März
-2001
 
 6
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
+0.814.021.2
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Dschibuti
+Ecuador
+El Salvador
 Eritrea
 Estland
 Europäische Gemeinschaft
@@ -975,6 +981,7 @@ Fidschi
 Finnland
 Frankreich
 Gabun
+Gambia
 Georgien
 Ghana
 Grenada
@@ -983,9 +990,11 @@ Guatemala
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -1006,22 +1015,21 @@ Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
 
+30. Juli
+1999 B
+24. November 1993 B
+8. Dezember 2000 B
 5. Juli
-12. April
-
-0.814.021.2
-
-Inkrafttreten
-
 2005 B
+12. April
 1999
+
+28. Oktober
+14. Juni
+8. März
+3. Oktober
+11. Juli
 
 20. November 1995
 17. Mai
@@ -1030,6 +1038,8 @@ Inkrafttreten
 3. Januar
 1996
 4. Dezember 2000 B
+30. April
+2008
 12. Juli
 2000 B
 9. April
@@ -1045,11 +1055,15 @@ Inkrafttreten
 1999 B
 29. März
 2000 B
+5. Mai
+2008 B
 24. Januar
 2002
 3. März
 2003 B
 10. Dezember 1998 B
+25. Juni
+2008 B
 4. August
 1997
 16. April
@@ -1086,22 +1100,6 @@ Inkrafttreten
 2. Dezember 2002 B
 19. Oktober
 2001 B
-30. November 1994 B
-17. Juni
-1999 B
-2. Dezember 1994
-11. Februar
-1997
-19. Oktober
-1998
-22. Juli
-1994 B
-
-3. Oktober
-11. Juli
-
-2005
-1999
 
 18. Februar
 1996
@@ -1113,6 +1111,8 @@ Inkrafttreten
 1996
 4. März
 2001
+29. Juli
+2008
 10. Oktober
 2000
 8. Juli
@@ -1129,12 +1129,15 @@ Inkrafttreten
 1999
 27. Juni
 2000
+3. August
+2008
 24. April
 2002
 1. Juni
 2003
 10. März
 1999
+23. September 2008
 2. November 1997
 15. Juli
 1996
@@ -1169,17 +1172,13 @@ Inkrafttreten
 2003
 17. Januar
 2002
-28. Februar
-1995
-15. September 1999
-2. März
-1995
-12. Mai
-1997
-17. Januar
+
 1999
-20. Oktober
 1994
+2001
+2005
+1999
+
 13
 
 0.814.021.2
@@ -1193,6 +1192,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
 Laos
 Lettland
 Libanon
@@ -1224,7 +1229,7 @@ Nauru
 Neuseeland
 Tokelau
 Nicaragua
-Niederlande*
+Niederlandeb
 Niger
 Nigeria
 Niue
@@ -1232,13 +1237,17 @@ Norwegen
 Oman
 Österreich
 Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
 
+30. November 1994 B
+17. Juni
+1999 B
+2. Dezember 1994
+11. Februar
+1997
+19. Oktober
+1998
+22. Juli
+1994 B
 28. Juni
 2006 B
 2. November 1998 B
@@ -1300,19 +1309,18 @@ Philippinen
 19. September 1996
 17. Februar
 1995
-29. Mai
-2001 B
-4. Oktober
-1996 B
-7. Oktober
-2003 B
-27. April
-2001
-7. Juni
-1999 B
-15. Juni
-2001
 
+28. Februar
+1995
+15. September 1999
+2. März
+1995
+12. Mai
+1997
+17. Januar
+1999
+20. Oktober
+1994
 26. September 2006
 31. Januar
 1999
@@ -1380,16 +1388,6 @@ Philippinen
 18. Dezember 1996
 18. Mai
 1995
-27. August
-2001
-2. Januar
-1997
-5. Januar
-2004
-26. Juli
-2001
-5. September 1999
-13. September 2001
 
 14
 
@@ -1404,6 +1402,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
 Polen
 Portugal
 Ruanda
@@ -1413,7 +1417,9 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Salomon-Inseln
+Sambia
 Samoa
+San Marino
 Sao Tome und Principe
 Saudi-Arabien
 Schweden
@@ -1434,22 +1440,26 @@ Sudan
 Suriname
 Swasiland
 Syrien
+Tadschikistan
 Tansania
 Thailand
 Togo
 Tonga
 Trinidad und Tobago
 Tschad
-Tschechische Republik
-Tunesien
-Tuvalu
-Türkei
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
 
+29. Mai
+2001 B
+4. Oktober
+1996 B
+7. Oktober
+2003 B
+27. April
+2001
+7. Juni
+1999 B
+15. Juni
+2001
 2. Oktober
 1996 B
 24. Februar
@@ -1465,8 +1475,12 @@ Usbekistan
 2. Dezember 1996 B
 17. August
 1999 B
+11. Oktober
+2007 B
 4. Oktober
 2001
+23. April
+2009 B
 19. November 2001 B
 1. März
 1993 B
@@ -1501,6 +1515,8 @@ Usbekistan
 2006 B
 16. Dezember 2005 B
 30. November 1999 B
+7. Mai
+2009 B
 6. Dezember 2002
 1. Dezember 1995
 6. Juli
@@ -1510,22 +1526,17 @@ Usbekistan
 1999
 30. Mai
 2001
-18. Dezember 1996 B
-2. Februar
-1995 B
-31. August
-2000
-10. November 1995
-22. November 1999 B
-4. April
-2002
-17. Mai
-1994 B
-3. Juli
-1997 B
-10. Juni
-1998 B
 
+27. August
+2001
+2. Januar
+1997
+5. Januar
+2004
+26. Juli
+2001
+5. September 1999
+13. September 2001
 31. Dezember 1997
 25. Mai
 1998
@@ -1541,8 +1552,12 @@ Usbekistan
 2. März
 1997
 15. November 1999
+9. Januar
+2008
 2. Januar
 2002
+22. Juli
+2009
 17. Februar
 2002
 14. Juni
@@ -1577,6 +1592,8 @@ Usbekistan
 2006
 28. Februar
 2000
+5. August
+2009
 6. März
 2003
 29. Februar
@@ -1588,22 +1605,6 @@ Usbekistan
 8. September 1999
 28. August
 2001
-18. März
-1997
-3. Mai
-1995
-29. November 2000
-8. Februar
-1996
-20. Februar
-2000
-3. Juli
-2002
-15. August
-1994
-1. Oktober
-1997
-8. September 1998
 15
 
 0.814.021.2
@@ -1617,6 +1618,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tschechische Republik
+Tunesien
+Turkmenistan
+Tuvalu
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
@@ -1626,8 +1637,26 @@ Britische Jungferninseln
 Guernsey
 Jersey
 Vietnam
+Zentralafrikanische Republik
 Zypern
 
+18. Dezember 1996 B
+2. Februar
+1995 B
+28. März
+2008 B
+31. August
+2000
+10. November 1995
+22. November 1999 B
+4. April
+2002
+17. Mai
+1994 B
+3. Juli
+1997 B
+10. Juni
+1998 B
 21. November 1994
 10. Dezember 1997
 16. Februar
@@ -1644,42 +1673,65 @@ Zypern
 1995
 26. Januar
 1994 B
+29. Mai
+2008
 2. Juni
 2003
 
+18. März
+1997
+3. Mai
+1995
+26. Juni
+2008
+29. November 2000
+8. Februar
+1996
+20. Februar
+2000
+3. Juli
+2002
+15. August
+1994
+1. Oktober
+1997
+8. September 1998
 19. Februar
+1995
 10. März
+1998
 17. Mai
+2005
 14. Juni
+1994
 4. April
+1995
 30. Oktober
+1995
 4. April
+1995
 4. April
+1995
 14. Juni
+1994
+27. August
+2008
 31. August
+2003
 
 *
 
 a
 
+b
+
 16
 
-1995
-1998
-2005
-1994
-1995
-1995
-1995
-1995
-1994
-2003
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 4. April 1995 bis zum 30. Juni 1997 war die Änderung auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die Änderung seit dem
 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Die Änderung gilt für das Königreich in Europa.
