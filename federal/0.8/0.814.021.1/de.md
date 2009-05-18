@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 29. Juni 1990"
 lang: "de"
-version: "2007-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20070831/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20070831-de-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20090519/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20090519-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 3. Juni 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1992
 In Kraft getreten für die Schweiz am 15. Dezember 1992
 
-(Stand am 9. Oktober 2007)
+(Stand am 22. Juli 2009)
 
 Art. 1
 
@@ -65,12 +65,12 @@ SR 0.814.021
 
 0.814.021.1
 
-B. Artikel 1
-1.
+B.
 
 Schutz des ökologischen Gleichgewichts
 
-Begriffsbestimmungen
+Artikel 1 Begriffsbestimmungen
+1.
 
 Nummer 4 des Artikels 1 des Protokolls wird durch folgenden Wortlaut
 ersetzt:
@@ -109,7 +109,10 @@ genannten Artikeln für diese Gruppe festgelegten Produktionsgrenzen nicht
 übersteigt. Eine solche Übertragung der Produktion wird dem Sekretariat
 von jeder der betroffenen Vertragsparteien unter Angabe der Bedingungen
 der Übertragung und des Zeitraums, für den sie gelten soll, notifiziert.
-D. Artikel 2 Absatz 6
+D.
+
+Artikel 2 Absatz 6
+
 In Artikel 2 Absatz 6 des Protokolls werden nach den Worten «geregelter Stoffe»
 folgende Worte eingefügt:
 «in Anlage A oder Anlage B»
@@ -130,18 +133,27 @@ F. Artikel 2 Absatz 9 Buchstabe a Ziffer i
 In Artikel 2 Absatz 9 Buchstabe a Ziffer i des Protokolls werden nach «Anlage A»
 folgende Worte eingefügt:
 «und/oder Anlage B»
-G. Artikel 2 Absatz 9 Buchstabe a Ziffer ii
+G.
+
+Artikel 2 Absatz 9 Buchstabe a Ziffer ii
+
 In Artikel 2 Absatz 9 Buchstabe a Ziffer ii des Protokolls werden folgende Worte
 gestrichen:
 «gegenüber dem Umfang von 1986»
-H. Artikel 2 Absatz 9 Buchstabe c
+H.
+
+Artikel 2 Absatz 9 Buchstabe c
+
 In Artikel 2 Absatz 9 Buchstabe c des Protokolls werden folgende Worte gestrichen:
 «die mindestens 50 v. H. des gesamten Verbrauchs der Vertragsparteien an
 geregelten Stoffen vertritt»
 und durch folgenden Wortlaut ersetzt:
 «die eine Mehrheit der in Artikel 5 Absatz 1 bezeichneten anwesenden und
 abstimmenden Vertragsparteien und eine Mehrheit der nicht in jenem Artikel bezeichneten anwesenden und abstimmenden Vertragsparteien vertritt.»
-I. Artikel 2 Absatz 10 Buchstabe b
+I.
+
+Artikel 2 Absatz 10 Buchstabe b
+
 Absatz 10 Buchstabe b des Artikels 2 des Protokolls wird gestrichen, und Absatz 10
 Buchstabe a des Artikel 2 wird Absatz 10.
 J. Artikel 2 Absatz 11
@@ -155,17 +167,20 @@ beziehungsweise
 
 0.814.021.1
 
+K.
+
 Schutz des ökologischen Gleichgewichts
 
-K. Artikel 2C Sonstige vollständig halogenierte FCKW
+Artikel 2C Sonstige vollständig halogenierte FCKW
+
 Folgende Absätze werden als Artikel 2C in das Protokoll eingefügt:
 Artikel 2C4
 
 Sonstige vollständig halogenierte FCKW
 
 (1) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf
-Monaten, der am 1. Januar 1993 beginnt, der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während desselben Zeitraums dafür, dass der
-berechnete Umfang ihrer Produktion dieser Stoffe jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien
+Monaten, der am 1. Januar 1993 beginnt, der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während desselben Zeitraums dafür, dass
+der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien
 kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis
 zu 10 v. H. desjenigen von 1989 übersteigen.
 (2) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf
@@ -173,8 +188,8 @@ Monaten, der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach
 in Gruppe I der Anlage B jährlich 25 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt,
 sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer
 Produktion dieser Stoffe jährlich 25 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in
-Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
-1989 übersteigen.
+Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen
+von 1989 übersteigen.
 (3) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf
 Monaten, der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der geregelten Stoffe
 in Gruppe I der Anlage B Null nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume
@@ -222,7 +237,10 @@ ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von 1989 übersteige
 beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten,
 der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich
 als wesentlich erachtet werden.
-M. Artikel 2E 1,1,1-Trichlorethan (Methylchloroform)
+M.
+
+Artikel 2E 1,1,1-Trichlorethan (Methylchloroform)
+
 Folgende Absätze werden als Artikel 2E in das Protokoll eingefügt:
 Artikel 2E6
 
@@ -266,18 +284,18 @@ ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von 1989 übersteige
 beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten,
 der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich
 als wesentlich erachtet werden.
-N. Artikel 3
+N.
 
-Berechnung der Grundlagen für Regelungen
+Artikel 3 Berechnung der Grundlagen für Regelungen
 
 1. In Artikel 3 des Protokolls wird nach «Artikel 2» folgender Wortlaut eingefügt:
 «2A bis 2E»
 2. In Artikel 3 des Protokolls werden nach «Anlage A» jedesmal, wenn dieser Ausdruck vorkommt, folgende Worte eingefügt:
 «oder Anlage B»
-O. Artikel 4
-1.
+O.
 
-Regelung des Handels mit Nichtvertragsparteien
+Artikel 4 Regelung des Handels mit Nichtvertragsparteien
+1.
 
 Die Absätze 1 bis 5 des Artikels 4 werden durch folgende Absätze ersetzt:
 1. Mit Wirkung vom 1. Januar 1990 verbietet jede Vertragspartei die Einfuhr der geregelten Stoffe in Anlage A aus jedem Staat, der nicht Vertragspartei des Protokolls ist.
@@ -348,9 +366,9 @@ einen Staat oder eine Organisation der regionalen Wirtschaftsintegration, die
 nicht zugestimmt haben, durch die Regelungsmassnahmen für diesen Stoff
 gebunden zu sein.
 
-P. Artikel 5
+P.
 
-Besondere Lage der Entwicklungsländer
+Artikel 5 Besondere Lage der Entwicklungsländer
 
 Artikel 5 des Protokolls wird durch folgenden Wortlaut ersetzt:
 1. Jede Vertragspartei, die ein Entwicklungsland ist und deren jährlicher
@@ -404,9 +422,9 @@ Technologie an diese Vertragsparteien, und beschliesst die für notwendig befund
 Zeitplan für die Regelungsmassnahmen.
 9. Die Beschlüsse der Vertragsparteien nach den Absätzen 4, 6 und 7 werden nach demselben Verfahren gefasst, das für die Beschlussfassung nach
 Artikel 10 gilt.
-Q. Artikel 6
+Q.
 
-Bewertung und Überprüfung der Regelungsmassnahmen
+Artikel 6 Bewertung und Überprüfung der Regelungsmassnahmen
 
 In Artikel 6 des Protokolls werden nach «Artikel 2» folgende Worte eingefügt:
 «und den Artikeln 2A bis 2E»
@@ -418,11 +436,11 @@ und werden nach «Regelungsmassnahmen» folgende Worte eingefügt:
 
 0.814.021.1
 
-R. Artikel 7
+R.
 
 Schutz des ökologischen Gleichgewichts
 
-Datenberichterstattung
+Artikel 7 Datenberichterstattung
 
 Artikel 7 des Protokolls wird durch folgenden Wortlaut ersetzt:
 1. Jede Vertragspartei übermittelt dem Sekretariat innerhalb von drei Monaten nach dem Tag, an dem sie Vertragspartei wird, statistische Daten über
@@ -455,7 +473,9 @@ nicht Mitglieder dieser Organisation sind, zur Verfügung stellt.
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
 
-S. Artikel 9
+S.
+
+Artikel 9
 
 0.814.021.1
 
@@ -466,9 +486,12 @@ Absatz 1 Buchstabe a des Artikels 9 des Protokolls wird durch folgenden Wortlaut
 ersetzt:
 a)
 
+T.
+
 geeignetste Technologien zur Verbesserung der Einkapselung, Rückgewinnung, Verwertung oder Vernichtung von geregelten Stoffen und Übergangsstoffen oder zur sonstigen Verminderung der Emissionen solcher Stoffe;
 
-T. Artikel 10 Finanzierungsmechanismus
+Artikel 10 Finanzierungsmechanismus
+
 Artikel 10 des Protokolls wird durch folgenden Wortlaut ersetzt:
 Artikel 10
 
@@ -493,18 +516,16 @@ i) den in Artikel 5 Absatz 1 bezeichneten Vertragsparteien durch landesspezifisc
 ii) die technische Zusammenarbeit zu erleichtern, um diesen ermittelten Bedürfnissen gerecht zu werden;
 iii) nach Artikel 9 Informationen und einschlägige Materialien zu verteilen, Arbeits- und Schulungsseminare sowie sonstige verwandte
 Tätigkeiten zugunsten der Vertragsparteien, die Entwicklungsländer sind, durchzuführen und
-
+iv) sonstige multilaterale, regionale und bilaterale Zusammenarbeit für
+Vertragsparteien, die Entwicklungsländer sind, zu erleichtern und
+zu überwachen;
 11
 
 0.814.021.1
-
 c)
 
 Schutz des ökologischen Gleichgewichts
 
-iv) sonstige multilaterale, regionale und bilaterale Zusammenarbeit für
-Vertragsparteien, die Entwicklungsländer sind, zu erleichtern und
-zu überwachen;
 die Sekretariatsdienste des Multilateralen Fonds und damit verbundene
 begleitende Kosten zu finanzieren.
 
@@ -517,8 +538,8 @@ Mandat festgelegten Aufgaben und Verantwortlichkeiten unter Mitwirkung
 und mit Unterstützung der Internationalen Bank für Wiederaufbau und Entwicklung (Weltbank), des Umweltprogramms der Vereinten Nationen, des
 Entwicklungsprogramms der Vereinten Nationen oder anderer geeigneter
 Gremien entsprechend ihrem jeweiligen Fachgebiet wahr. Die Mitglieder
-des Exekutivausschusses, die auf der Grundlage einer ausgewogenen Vertretung der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien und der nicht in
-jenem Absatz bezeichneten Vertragsparteien ausgewählt werden, werden
+des Exekutivausschusses, die auf der Grundlage einer ausgewogenen Vertretung der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien und der nicht
+in jenem Absatz bezeichneten Vertragsparteien ausgewählt werden, werden
 von den Vertragsparteien bestätigt.
 6. Der Multilaterale Fonds wird aus Beiträgen der nicht in Artikel 5 Absatz
 1 bezeichneten Vertragsparteien in konvertierbarer Währung oder unter
@@ -538,18 +559,22 @@ Vertragsparteien zu diesem Haushalt.
 begünstigten Vertragspartei vergeben.
 9. Beschlüsse der Vertragsparteien nach diesem Artikel werden, wenn möglich, durch Konsens gefasst. Sind alle Bemühungen um einen Konsens
 erschöpft und wird keine Einigung erzielt, so werden die Beschlüsse mit
-einer Zweidrittelmehrheit der anwesenden und abstimmenden Vertragspar12
+einer Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien gefasst, die eine Mehrheit der in Artikel 5 Absatz 1 bezeichneten anwesenden und abstimmenden Vertragsparteien und eine Mehrheit der nicht in
+
+12
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
 
 0.814.021.1
 
-teien gefasst, die eine Mehrheit der in Artikel 5 Absatz 1 bezeichneten anwesenden und abstimmenden Vertragsparteien und eine Mehrheit der nicht in
 jenem Absatz bezeichneten anwesenden und abstimmenden Vertragsparteien
 vertritt.
 10. Der in diesem Artikel vorgesehene Finanzierungsmechanismus lässt
 künftige Regelungen, die möglicherweise im Hinblick auf andere Umweltfragen entwickelt werden, unberührt.
-U. Artikel 10A Weitergabe von Technologie
+U.
+
+Artikel 10A Weitergabe von Technologie
+
 Folgender Artikel wird als Artikel 10A in das Protokoll eingefügt:
 Artikel 10A
 
@@ -577,7 +602,10 @@ Zeitpunkt, zu dem sie die in Artikel 2A Absatz 1 vorgesehenen Verpflichtungen ü
 Notifikation von dem Protokoll zurücktreten. Der Rücktritt wird nach Ablauf
 eines Jahres nach dem Eingang der Notifikation beim Depositar oder zu
 einem gegebenenfalls in der Rücktrittsnotifikation genannten späteren Zeitpunkt wirksam.
-Y. Anlagen
+Y.
+
+Anlagen
+
 Folgende Anlagen werden dem Protokoll angefügt:
 
 13
@@ -758,7 +786,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 9. Oktober 20077
+Geltungsbereich am 22. Juli 20097
 Vertragsstaaten
 
 Ratifikation
@@ -772,6 +800,7 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -779,7 +808,7 @@ Armenien
 Aserbaidschan
 Australien
 Bahamas
-Bahrain*
+Bahrain
 Bangladesch
 Barbados
 Belarus
@@ -791,22 +820,20 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
+China *
 Hongkonga
 Macaub
 Cook-Inseln
 Costa Rica
 Côte d'Ivoire
 Dänemark*
+Färöer
 Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 17. Juni
 2004 B
@@ -816,6 +843,8 @@ Ecuador
 2006 B
 20. Oktober
 1992 B
+26. Januar
+2009 B
 23. Februar
 1993 B
 11. Juli
@@ -851,6 +880,8 @@ Ecuador
 1997 B
 1. Oktober
 1992
+3. März
+2009 B
 28. April
 1999
 10. Juni
@@ -870,14 +901,9 @@ Ecuador
 18. Mai
 1994
 20. Dezember 1991
+24. Oktober
+2007
 27. Dezember 1991
-31. März
-1993 B
-24. Dezember 2001 B
-30. Juli
-1999 B
-23. Februar
-1993
 
 15. September 2004
 13. April
@@ -886,6 +912,8 @@ Ecuador
 2006
 18. Januar
 1993
+26. April
+2009
 24. Mai
 1993
 9. Oktober
@@ -917,6 +945,8 @@ Ecuador
 11. August
 1997
 30. Dezember 1992
+1. Juni
+2009
 27. Juli
 1999
 8. September 1994
@@ -937,23 +967,17 @@ Ecuador
 1994
 10. August
 1992
+24. Oktober
+2007
 10. August
 1992
-29. Juni
-1993
-24. März
-2002
-28. Oktober
-1999
-24. Mai
-1993
 
 7
 
 16
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.814.021.1
 
@@ -968,6 +992,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -987,9 +1015,11 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -1004,21 +1034,24 @@ Kamerun
 Kanada
 Kap Verde
 Kasachstan
-Katar
-Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
 
+31. März
+1993 B
+24. Dezember 2001 B
+30. Juli
+1999 B
+23. Februar
+1993
 8. Dezember 2000 B
 5. Juli
 2005 B
 12. April
 1999
 
+29. Juni
+24. März
+28. Oktober
+24. Mai
 8. März
 3. Oktober
 11. Juli
@@ -1047,12 +1080,16 @@ Kongo (Kinshasa)
 1999
 29. März
 2000 B
+5. Mai
+2008 B
 24. Januar
 2002
 19. Juni
 1992 B
 26. Juni
 1992
+25. Juni
+2008 B
 4. August
 1997
 20. Dezember 1991
@@ -1078,18 +1115,6 @@ Kongo (Kinshasa)
 2001 B
 26. Juli
 2001 B
-22. Januar
-1996 B
-27. September 1994
-13. Mai
-2003
-9. August
-2004 B
-6. Dezember 1993 B
-31. Oktober
-1994 B
-16. November 1994
-30. November 1994 B
 
 10. August
 1992
@@ -1120,10 +1145,13 @@ Kongo (Kinshasa)
 1999
 27. Juni
 2000
+3. August
+2008
 24. April
 2002
 17. September 1992
 24. September 1992
+23. September 2008
 2. November 1997
 10. August
 1992
@@ -1148,21 +1176,11 @@ Kongo (Kinshasa)
 2001
 24. Oktober
 2001
-21. April
-1996
-26. Dezember 1994
-11. August
-2003
-7. November 2004
-6. März
-1994
-29. Januar
-1995
-14. Februar
-1995
-28. Februar
-1995
 
+1993
+2002
+1999
+1993
 2001
 2005
 1999
@@ -1182,6 +1200,14 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Katar
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -1216,17 +1242,19 @@ Mosambik
 Myanmar
 Namibia
 Nauru
-Nepal
-Neuseeland
-Nicaragua
-Niederlandec
-Niger
-Nigeria
-Niue
-Norwegen
-Oman
-Österreich
 
+22. Januar
+1996 B
+27. September 1994
+13. Mai
+2003
+9. August
+2004 B
+6. Dezember 1993 B
+31. Oktober
+1994 B
+16. November 1994
+30. November 1994 B
 17. Juni
 1999 B
 10. Dezember 1992 B
@@ -1286,21 +1314,21 @@ Oman
 24. November 1993 B
 6. November 1997
 10. September 2004 B
-6. Juli
-1994 B
-1. Oktober
-1990
-13. Dezember 1999
-20. Dezember 1991
-11. Januar
-1996 B
-27. September 2001
-22. Dezember 2003 B
-18. November 1991
-5. August
-1999 B
-11. Dezember 1992
 
+21. April
+1996
+26. Dezember 1994
+11. August
+2003
+7. November 2004
+6. März
+1994
+29. Januar
+1995
+14. Februar
+1995
+28. Februar
+1995
 15. September 1999
 10. März
 1993
@@ -1363,24 +1391,6 @@ Oman
 4. Februar
 1998
 9. Dezember 2004
-4. Oktober
-1994
-10. August
-1992
-12. März
-2000
-10. August
-1992
-10. April
-1996
-26. Dezember 2001
-21. März
-2004
-10. August
-1992
-3. November 1999
-11. März
-1993
 
 18
 
@@ -1397,6 +1407,17 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Nepal
+Neuseeland
+Nicaragua
+Niederlandec
+Aruba
+Niger
+Nigeria
+Niue
+Norwegen
+Oman
+Österreich
 Pakistan
 Palau
 Panama
@@ -1412,6 +1433,7 @@ Russland
 Salomoninseln
 Sambia
 Samoa
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
@@ -1427,21 +1449,23 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
 
+6. Juli
+1994 B
+1. Oktober
+1990
+13. Dezember 1999
+20. Dezember 1991
+16. März
+1992
+11. Januar
+1996 B
+27. September 2001
+22. Dezember 2003 B
+18. November 1991
+5. August
+1999 B
+11. Dezember 1992
 18. Dezember 1992 B
 29. Mai
 2001 B
@@ -1469,6 +1493,8 @@ Trinidad und Tobago
 1994
 4. Oktober
 2001
+23. April
+2009 B
 19. November 2001 B
 1. März
 1993 B
@@ -1496,31 +1522,27 @@ Trinidad und Tobago
 1992
 16. Juni
 1993 B
-8. Juli
-1998
-24. August
-1999 B
-2. Dezember 1996 B
-12. Mai
-1992
-2. Januar
-2002 B
-29. März
-2006 B
-16. Dezember 2005 B
-30. November 1999 B
-7. Januar
-1998 B
-16. April
-1993 B
-25. Juni
-1992
-6. Juli
-1998
-26. November 2003
-10. Juni
-1999
 
+4. Oktober
+1994
+10. August
+1992
+12. März
+2000
+10. August
+1992
+10. August
+1992
+10. April
+1996
+26. Dezember 2001
+21. März
+2004
+10. August
+1992
+3. November 1999
+11. März
+1993
 18. März
 1993
 27. August
@@ -1548,6 +1570,8 @@ Trinidad und Tobago
 1994
 2. Januar
 2002
+22. Juli
+2009
 17. Februar
 2002
 30. Mai
@@ -1574,31 +1598,7 @@ Trinidad und Tobago
 17. August
 1992
 14. September 1993
-6. Oktober
-1998
-22. November 1999
-2. März
-1997
-10. August
-1992
-2. April
-2002
-27. Juni
-2006
-16. März
-2006
-28. Februar
-2000
-7. April
-1998
-15. Juli
-1993
-23. September 1992
-4. Oktober
-1998
-24. Februar
-2004
-8. September 1999
+
 19
 
 0.814.021.1
@@ -1614,6 +1614,20 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1636,8 +1650,31 @@ Gibraltar
 Guernsey
 Jersey
 Vietnam
-Zypern
 
+8. Juli
+1998
+24. August
+1999 B
+2. Dezember 1996 B
+12. Mai
+1992
+2. Januar
+2002 B
+29. März
+2006 B
+16. Dezember 2005 B
+30. November 1999 B
+7. Januar
+1998 B
+16. April
+1993 B
+25. Juni
+1992
+6. Juli
+1998
+26. November 2003
+10. Juni
+1999
 30. Mai
 2001
 18. Dezember 1996 B
@@ -1673,9 +1710,32 @@ Zypern
 1995
 26. Januar
 1994 B
-11. Oktober
-1994
 
+6. Oktober
+1998
+22. November 1999
+2. März
+1997
+10. August
+1992
+2. April
+2002
+27. Juni
+2006
+16. März
+2006
+28. Februar
+2000
+7. April
+1998
+15. Juli
+1993
+23. September 1992
+4. Oktober
+1998
+24. Februar
+2004
+8. September 1999
 28. August
 2001
 18. März
@@ -1716,8 +1776,25 @@ Zypern
 1995
 26. April
 1994
-9. Januar
-1995
+
+20
+
+0.814.021.1
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Zentralafrikanische Republik
+Zypern
+
+29. Mai
+11. Oktober
 
 *
 
@@ -1725,20 +1802,38 @@ a
 
 b
 
-20
+c
+
+Inkrafttreten
+
+2008
+1994
+
+27. August
+9. Januar
+
+2008
+1995
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Vom 8. Sept. 1993 bis zum 30. Juni 1997 war die Änd. des Montrealer Prot. auf Grund
-einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
-dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die
-Änd. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 15. Febr. 1994 bis zum 19. Dez. 1999 war die Änd. des Montrealer Prot. auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999
-bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 19. Okt. 1999 ist die Änd. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Staatsverträge, 3003 Bern bezogen werden.
+Vom 8. September 1993 bis zum 30. Juni 1997 war die Änderung des Montrealer Protokolls auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong
+anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion
+(SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997
+ist die Änderung seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 15. Februar 1994 bis zum 19. Dezember 1999 war die Änderung des Montrealer
+Protokolls auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit
+dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist
+die Änderung seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Für das Königreich in Europa.
+
+21
+
+0.814.021.1
+
+22
+
+Schutz des ökologischen Gleichgewichts

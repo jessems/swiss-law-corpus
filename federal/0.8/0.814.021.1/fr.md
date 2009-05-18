@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Amendement du Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 29 juin 1990"
 lang: "fr"
-version: "2007-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20070831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20070831-fr-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20090519-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 juin 19921
 Instrument de ratification déposé par la Suisse le 16 septembre 1992
 Entré en vigueur pour la Suisse le 15 décembre 1992
 
-(Etat le 9 octobre 2007)
+(Etat le 22 juillet 2009)
 
 Art. 1
 
@@ -65,7 +65,9 @@ RS 0.814.021
 
 0.814.021.1
 
-B. Art. 1
+B.
+
+Art. 1
 1.
 
 Protection de l’équilibre écologique
@@ -143,11 +145,11 @@ Art. 2C3
 Autres CFC entièrement halogénés
 
 1. Pendant la période de douze mois commençant le 1er janvier 1993, chacune des Parties veille à ce que son niveau calculé de consommation des
-substances réglementées du Groupe I de l’annexe B n’excède pas annuellement 80 % de son niveau calculé de consommation de 1989. Chaque Partie
-produisant une ou plusieurs de ces substances veille, pendant cette (ces)
-même(s) période(s), à ce que son niveau calculé de production de ces subs3
+substances réglementées du Groupe I de l’annexe B n’excède pas annuelle-
 
-Nouvelle teneur selon le ch. II des Ajustements du 25 nov. 1992, en vigueur pour
+3
+
+Nouvelle teneur selon le ch. II des ajustements du 25 nov. 1992, en vigueur pour
 la Suisse depuis le 22 sept. 1993 (RO 1994 797).
 
 3
@@ -156,7 +158,9 @@ la Suisse depuis le 22 sept. 1993 (RO 1994 797).
 
 Protection de l’équilibre écologique
 
-tances n’excède pas annuellement 80 % de son niveau calculé de production
+ment 80 % de son niveau calculé de consommation de 1989. Chaque Partie
+produisant une ou plusieurs de ces substances veille, pendant cette (ces)
+même(s) période(s), à ce que son niveau calculé de production de ces substances n’excède pas annuellement 80 % de son niveau calculé de production
 de 1989. Toutefois, pour répondre aux besoins intérieurs fondamentaux des
 Parties visées au par. 1 de l’art. 5, son niveau calculé de production peut excéder cette limite d’un maximum de 10 % de son niveau calculé de production de 1989.
 2. Pendant la période de douze mois commençant le 1er janvier 1994 et, ensuite, pendant chaque période de douze mois, chacune des Parties veille à ce
@@ -189,17 +193,12 @@ Tétrachlorure de carbone
 1. Pendant la période de douze mois commençant le 1er janvier 1995, chacune des Parties veille à ce que son niveau calculé de consommation de la
 substance réglementée du Groupe II de l’annexe B n’excède pas annuellement 15 % de son niveau calculé de consommation de 1989. Chaque Partie
 produisant cette substance veille, pendant cette même période, à ce que son
-niveau calculé de production de cette substance n’excède pas annuellement
-15 % de son niveau calculé de production de 1989. Toutefois, pour répondre
-aux besoins intérieurs fondamentaux des Parties visées au par. 1 de l’art. 5,
-son niveau calculé de production peut excéder cette limite d’un maximum de
-10 pour cent de son niveau calculé de production de 1989.
 
 4
 
 4
 
-Nouvelle teneur selon le ch. II des Ajustements du 25 nov. 1992, en vigueur pour
+Nouvelle teneur selon le ch. II des ajustements du 25 nov. 1992, en vigueur pour
 la Suisse depuis le 22 sept. 1993 (RO 1994 797).
 
 Substances qui appauvrissent la couche d’ozone –
@@ -207,6 +206,11 @@ Amendement au Prot. de Montréal
 
 0.814.021.1
 
+niveau calculé de production de cette substance n’excède pas annuellement
+15 % de son niveau calculé de production de 1989. Toutefois, pour répondre
+aux besoins intérieurs fondamentaux des Parties visées au par. 1 de l’art. 5,
+son niveau calculé de production peut excéder cette limite d’un maximum de
+10 pour cent de son niveau calculé de production de 1989.
 2. Pendant la période de douze mois commençant le 1er janvier 1996 et, ensuite, pendant chaque période de douze mois, chacune des Parties veille à ce
 que son niveau calculé de consommation de la substance réglementée du
 Groupe II de l’annexe B soit réduit à zéro. Chaque Partie produisant cette
@@ -235,14 +239,11 @@ Groupe III de l’annexe B n’excède pas annuellement 50 % de son niveau
 calculé de consommation de 1989. Chaque Partie produisant cette substance
 veille, durant la même période, à ce que son niveau calculé de production de
 cette substance n’excède pas annuellement 50 % de son niveau calculé de
-production de 1989. Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au par 1 de l’art 5, son niveau calculé de production peut excéder cette limite d’un maximum de 10 % de son niveau calculé
-de production de 1989.
-3. Pendant la période de douze mois commençant le 1er janvier 1996 et, ensuite, pendant chaque période de douze mois, chacune des Parties veille à ce
-que son niveau calculé de consommation de la substance réglementée du
-Groupe III de l’annexe B soit réduit à zéro. Chaque Partie produisant cette
-substance veille, durant la même période, à ce que son niveau calculé de pro5
+production de 1989. Toutefois, pour répondre aux besoins intérieurs fonda-
 
-Nouvelle teneur selon le ch. II des Ajustements du 25 nov. 1992, en vigueur pour
+5
+
+Nouvelle teneur selon le ch. II des ajustements du 25 nov. 1992, en vigueur pour
 la Suisse depuis le 22 sept. 1993 (RO 1994 797).
 
 5
@@ -251,7 +252,12 @@ la Suisse depuis le 22 sept. 1993 (RO 1994 797).
 
 Protection de l’équilibre écologique
 
-duction de cette substance soit réduit à zéro. Toutefois, pour répondre aux
+mentaux des Parties visées au par 1 de l’art 5, son niveau calculé de production peut excéder cette limite d’un maximum de 10 % de son niveau calculé
+de production de 1989.
+3. Pendant la période de douze mois commençant le 1er janvier 1996 et, ensuite, pendant chaque période de douze mois, chacune des Parties veille à ce
+que son niveau calculé de consommation de la substance réglementée du
+Groupe III de l’annexe B soit réduit à zéro. Chaque Partie produisant cette
+substance veille, durant la même période, à ce que son niveau calculé de production de cette substance soit réduit à zéro. Toutefois, pour répondre aux
 besoins intérieurs fondamentaux des Parties visées au par. 1 de l’art. 5, son
 niveau calculé de production peut excéder cette limite d’un maximum de
 15 % de son niveau calculé de production de 1989. Le présent paragraphe
@@ -280,17 +286,9 @@ l’une quelconque des substances réglementées de l’annexe A vers un Etat
 non Partie au présent Protocole.
 2.bis A partir d’une année après l’entrée en vigueur du présent paragraphe,
 chaque Partie interdit l’exportation de l’une quelconque des substances réglementées de l’annexe B vers un Etat non Partie au présent Protocole.
-3. Au 1er janvier 1992, les Parties auront établi sous forme d’annexe une
-liste des produits contenant des substances réglementées de l’annexe A,
+3. Au 1er janvier 1992, les Parties auront établi sous forme d’annexe une liste des produits contenant des substances réglementées de l’annexe A,
 conformément aux procédures spécifiées à l’art. 10 de la Convention. Les
 Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de
-l’annexe, l’importation de ces produits en provenance de tout Etat non Partie
-au présent Protocole.
-3.bis Dans un délai de trois ans à compter de la date d’entrée en vigueur du
-présent paragraphe, les Parties établissent, sous forme d’annexe, une liste
-des produits contenant des substances réglementées de l’annexe B, conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties
-qui ne s’y sont pas opposées, conformément à ces procédures, interdisent,
-dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe,
 
 6
 
@@ -299,6 +297,13 @@ Amendement au Prot. de Montréal
 
 0.814.021.1
 
+l’annexe, l’importation de ces produits en provenance de tout Etat non Partie
+au présent Protocole.
+3.bis Dans un délai de trois ans à compter de la date d’entrée en vigueur du
+présent paragraphe, les Parties établissent, sous forme d’annexe, une liste
+des produits contenant des substances réglementées de l’annexe B, conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties
+qui ne s’y sont pas opposées, conformément à ces procédures, interdisent,
+dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe,
 l’importation de ces produits en provenance de tout Etat non Partie au présent protocole.
 4. Au 1er janvier 1994, les Parties auront décidé de la possibilité d’interdire
 ou de limiter les importations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à l’aide des substances réglementées de
@@ -324,17 +329,17 @@ conclu que ledit Etat observe scrupuleusement les dispositions des art. 2, 2A
 à 2E et du présent article et qu’il a communiqué des données à cet effet
 comme cela est précisé à l’art. 7.
 3. Le paragraphe ci-après sera ajouté à l’art. 4 du Protocole en tant que par. 9:
-9. Aux fins du présent article, l’expression «Etat non Partie au présent Protocole» désigne, en ce qui concerne toute substance réglementée, un Etat ou
-une organisation régionale d’intégration économique qui n’a pas accepté
-d’être lié par les mesures de réglementation en vigueur pour cette substance.
 
 7
 
 0.814.021.1
 
-P. Art. 5
-
 Protection de l’équilibre écologique
+
+9. Aux fins du présent article, l’expression «Etat non Partie au présent Protocole» désigne, en ce qui concerne toute substance réglementée, un Etat ou
+une organisation régionale d’intégration économique qui n’a pas accepté
+d’être lié par les mesures de réglementation en vigueur pour cette substance.
+P. Art. 5
 
 Situation particulière des pays en développement
 
@@ -362,16 +367,15 @@ l’art. 5 de s’acquitter de l’obligation de se conformer aux mesures de ré
 en œuvre effective de la coopération financière prévue à l’art. 10 et au transfert de technologie prévu à l’art. 10 A.
 6. Toute Partie visée au par. 1 de l’art. 5 peut, à tout moment, faire savoir
 par écrit au Secrétariat que, ayant pris toutes les mesures en son pouvoir, elle
-n’est pas en mesure d’appliquer une ou plusieurs des mesures de réglementation stipulées par les art. 2A à 2E du fait que les dispositions des art.s 10 et
-10 A n’ont pas été suffisamment observées. Le Secrétariat transmet immédiatement un exemplaire de cette notification aux Parties qui examinent la
-
-8
+n’est pas en mesure d’appliquer une ou plusieurs des mesures de réglemen8
 
 Substances qui appauvrissent la couche d’ozone –
 Amendement au Prot. de Montréal
 
 0.814.021.1
 
+tation stipulées par les art. 2A à 2E du fait que les dispositions des art.s 10 et
+10 A n’ont pas été suffisamment observées. Le Secrétariat transmet immédiatement un exemplaire de cette notification aux Parties qui examinent la
 question à leur réunion suivante compte dûment tenu du par. 5 du présent article, et décident des mesures appropriées.
 7. Au cours de la période qui s’écoule entre la notification et la réunion des
 Parties à laquelle les mesures appropriées mentionnées au par. 6 ci-dessus
@@ -406,16 +410,21 @@ données statistiques sur sa production, ses importations et ses exportations
 de chacune des substances de l’annexe B ainsi que des substances de transition du Groupe I de l’annexe C pour l’année 1989, ou les meilleures estimations possibles lorsque les données proprement dites font défaut.
 3. Chacune des Parties communique au Secrétariat, des données statistiques
 sur sa production annuelle (telle que définie au par. 5 de l’art. 1) et, séparément,
-– sur les quantités utilisées comme matière premières,
-– les quantités détruites par des techniques qui seront approuvées par les
-Parties,
-– les importations et les exportations à destination respectivement des
-Parties et non Parties,
+
 9
 
 0.814.021.1
+–
+–
+–
 
 Protection de l’équilibre écologique
+
+sur les quantités utilisées comme matière premières,
+les quantités détruites par des techniques qui seront approuvées par les
+Parties,
+les importations et les exportations à destination respectivement des
+Parties et non Parties,
 
 de chacune des substances réglementées des annexes A et B ainsi que des
 substances de transition du Groupe I de l’annexe C, pour l’année au cours de
@@ -453,12 +462,7 @@ par la réunion des Parties.
 2. Le mécanisme créé en vertu du par. 1 du présent article comprend un
 fonds multilatéral. Il peut aussi comprendre d’autres moyens de financement
 multilatéral, régional et de coopération bilatérale.
-3. Le Fonds multilatéral:
-a) Couvre, gracieusement ou au moyen de prêts à des conditions de faveur, selon le cas et en fonction de critères qui seront fixés par les Parties, les surcoûts convenus;
-b) Finance le centre d’échange et, à ce titre:
-i) Aide les Parties visées au par. 1 de l’art. 5 à définir leurs besoins
-en matière de coopération, grâce à des études portant sur les pays
-et d’autres formes de coopération technique;
+
 10
 
 Substances qui appauvrissent la couche d’ozone –
@@ -466,19 +470,20 @@ Amendement au Prot. de Montréal
 
 0.814.021.1
 
-ii)
-
-c)
-
-Facilite la coopération technique pour satisfaire les besoins identifiés;
+3. Le Fonds multilatéral:
+a) Couvre, gracieusement ou au moyen de prêts à des conditions de faveur, selon le cas et en fonction de critères qui seront fixés par les Parties, les surcoûts convenus;
+b) Finance le centre d’échange et, à ce titre:
+i) Aide les Parties visées au par. 1 de l’art. 5 à définir leurs besoins
+en matière de coopération, grâce à des études portant sur les pays
+et d’autres formes de coopération technique;
+ii) Facilite la coopération technique pour satisfaire les besoins identifiés;
 iii) Diffuse, en application de l’art. 9, des informations et de la documentation pertinente, organise des ateliers, stages de formation et
 autres activités apparentées à l’intention des Parties qui sont des
 pays en développement;
 iv) Facilite et suit les autres éléments de coopération bilatérale, régionale et multilatérale à la disposition des Parties qui sont des pays
 en développement;
-Finance les services de secrétariat du Fonds multilatéral et les dépenses
+c) Finance les services de secrétariat du Fonds multilatéral et les dépenses
 d’appui connexes.
-
 4. Le Fonds multilatéral est placé sous l’autorité des Parties, qui en déterminent la politique générale.
 5. Les Parties créent un comité exécutif qui sera chargé de définir et de surveiller l’application des politiques opérationnelles, directives et arrangements administratifs, y compris le décaissement des ressources nécessaires à
 la réalisation des objectifs du Fonds. Le Comité exécutif s’acquittera de ses
@@ -497,18 +502,23 @@ contributions par d’autres Parties. Les fonds versés au titre de la coopérat
 bilatérale et, dans certains cas dont les Parties seront convenues, de la coopération régionale, peuvent, jusqu’à un certain pourcentage et en fonction de
 critères qui seront spécifiés par les Parties, être considérés comme des
 contributions au Fonds multilatéral, à condition que cette coopération au minimum:
-a) Ait strictement pour objet d’assurer le respect des dispositions du Protocole de Montréal;
-b) Apporte des ressources additionnelles;
-c) Couvre les surcoûts convenus.
-7. Les Parties adoptent le budget du Fonds multilatéral correspondant à chaque exercice financier et le barème des contributions des Parties.
-8. Les ressources du Fonds multilatéral sont décaissées avec l’accord de la
-Partie bénéficiaire.
+
 11
 
 0.814.021.1
+a)
+b)
+c)
 
 Protection de l’équilibre écologique
 
+Ait strictement pour objet d’assurer le respect des dispositions du Protocole de Montréal;
+Apporte des ressources additionnelles;
+Couvre les surcoûts convenus.
+
+7. Les Parties adoptent le budget du Fonds multilatéral correspondant à chaque exercice financier et le barème des contributions des Parties.
+8. Les ressources du Fonds multilatéral sont décaissées avec l’accord de la
+Partie bénéficiaire.
 9. Les décisions des Parties auxquelles il est fait référence dans le présent
 article sont prises par consensus chaque fois que possible. Lorsque tous les
 efforts pour aboutir à un consensus ont échoué et que l’on est parvenu à aucun accord, les décisions sont adoptées à la majorité des deux tiers des Parties présentes et participant au vote, majorité qui représente la majorité des
@@ -517,7 +527,9 @@ la majorité des voix des Parties qui ne sont pas visées par cet article prése
 10. Le mécanisme financier exposé dans le présent article ne préjuge pas
 des arrangements futurs qui pourraient être mis en place touchant d’autres
 problèmes d’environnement.
-U. Art. 10A
+U.
+
+Art. 10A
 
 Transfert de technologies
 
@@ -539,29 +551,42 @@ Réunions des Parties
 Le par. 4, al. g), de l’art. 11 du Protocole est remplacé par ce qui suit:
 g) Evaluer, en application de l’art. 6, les mesures de réglementation et la
 situation en ce qui concerne les substances de transition;
-W. Art. 17
+W.
+
+Art. 17
 
 Parties adhérant après l’entrée en vigueur
 
 Après «art. 2», ajouter «des art. 2A à 2E» à l’art. 17.
-X. Art. 19
+X.
+
+12
+
+Art. 19
 
 Dénonciation
+
+Substances qui appauvrissent la couche d’ozone –
+Amendement au Prot. de Montréal
+
+0.814.021.1
 
 Le texte de l’art. 19 du Protocole est remplacé par le paragraphe suivant:
 Toute Partie peut dénoncer le présent Protocole, par notification écrite donnée au Dépositaire, à l’expiration d’un délai de quatre ans après avoir accepté les obligations spécifiées au par. 1 de l’art. 2A. Toute dénonciation
 prend effet à l’expiration d’un délai d’un an suivant la date de sa réception
 par le Dépositaire ou à toute date ultérieure qui peut être spécifiée dans la
 notification de dénonciation.
-Y. Annexes
+Y.
+
+Annexes
+
 Les annexes ci-après sont ajoutées au Protocole:
 
-12
+13
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
-Amendement au Prot. de Montréal
+Protection de l’équilibre écologique
 
 Annexe B
 
@@ -624,13 +649,14 @@ Groupe III
 C2H3Cl3*
 *
 
-La formule ne se rapporte pas au 1,1,2-trichloroéthane.
+14
 
-13
+La formule ne se rapporte pas au 1,1,2-trichloroéthane.
 
 0.814.021.1
 
-Protection de l’équilibre écologique
+Substances qui appauvrissent la couche d’ozone –
+Amendement au Prot. de Montréal
 
 Annexe C
 
@@ -733,14 +759,13 @@ par. 1, cet amendement entre en vigueur pour toute autre Partie au Protocole le
 quatre-vingt-dixième jour suivant la date du dépôt de son instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion.
 
-14
+15
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
-Amendement au Prot. de Montréal
+Protection de l’équilibre écologique
 
-Champ d'application le 9 octobre 20076
+Champ d'application le 22 juillet 20096
 Etats parties
 
 Ratification
@@ -753,6 +778,7 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
@@ -773,24 +799,20 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
 Cambodge
 Cameroun
 Canada
-Cap-Vert
-Chili
-Chine
-Hong Konga
-Macaob
-Chypre
 
 17 juin
 12 mai
 25 mai
 20 octobre
 27 décembre
+26 janvier
 23 février
 1er mars
 4 décembre
@@ -811,20 +833,17 @@ Chypre
 11 août
 13 mai
 1er octobre
+3 mars
 28 avril
 10 juin
 18 octobre
 31 janvier
 8 juin
 5 juillet
-31 juillet
-9 avril
-14 juin
-6 juin
-19 octobre
-11 octobre
 
 6
+
+16
 
 Entrée en vigueur
 
@@ -833,6 +852,7 @@ Entrée en vigueur
 2006 A
 1992 A
 1991
+2009 A
 1993 A
 1993 A
 1992
@@ -853,24 +873,20 @@ Entrée en vigueur
 2003 A
 1997 A
 1992
+2009 A
 1999
 1994
 2001
 2007 A
 1992
 1990
-2001 A
-1992
-1991
-1997
-1999
-1994
 
 15 septembre
 10 août
 23 août
 18 janvier
 10 août
+26 avril
 24 mai
 30 mai
 4 mars
@@ -891,24 +907,20 @@ Entrée en vigueur
 9 novembre
 11 août
 30 décembre
+1er juin
 27 juillet
 8 septembre
 16 janvier
 1er mai
 6 septembre
 10 août
-29 octobre
-10 août
-10 août
-1er juillet
-20 décembre
-9 janvier
 
 2004
 1992
 2006
 1993
 1992
+2009
 1993
 1993
 1993
@@ -929,27 +941,21 @@ Entrée en vigueur
 2003
 1997
 1992
+2009
 1999
 1994
 2002
 2007
 1992
 1992
-2001
-1992
-1992
-1997
-1999
-1995
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-15
+(http://www.dfae.admin.ch/traites).
 
 0.814.021.1
 
-Protection de l’équilibre écologique
+Substances qui appauvrissent la couche d’ozone –
+Amendement au Prot. de Montréal
 
 Etats parties
 
@@ -958,6 +964,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Cap-Vert
+Chili
+Chine
+Hong Konga
+Macaob
+Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)
@@ -971,6 +985,7 @@ Côte d'Ivoire
 Croatie
 Cuba
 Danemark*
+Iles Féroé
 Djibouti
 Dominique
 Egypte
@@ -992,23 +1007,37 @@ Grèce
 Grenade
 Guatemala
 Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Inde
-Indonésie
 
+31 juillet
+9 avril
+14 juin
+6 juin
+19 octobre
+11 octobre
 6 décembre
 
+2001 A
+1992
+1991
+1997
+1999
+1994
 1993 A
 
+29 octobre
+10 août
+10 août
+1er juillet
+20 décembre
+9 janvier
 6 mars
 
+2001
+1992
+1992
+1997
+1999
+1995
 1994
 
 20 décembre
@@ -1022,6 +1051,7 @@ Indonésie
 15 octobre
 19 octobre
 20 décembre
+24 octobre
 30 juillet
 31 mars
 13 janvier
@@ -1043,16 +1073,6 @@ Indonésie
 7 décembre
 21 janvier
 25 juin
-11 juillet
-12 novembre
-23 juillet
-29 mars
-24 janvier
-9 novembre
-22 décembre
-11 mars
-19 juin
-26 juin
 
 1991
 1994 A
@@ -1065,6 +1085,7 @@ Indonésie
 1993
 1998
 1991
+2007
 1999 A
 1993 A
 1993
@@ -1086,16 +1107,6 @@ Indonésie
 1993 A
 2002 A
 1992 A
-2007 A
-2002 A
-1999
-2000 A
-2002
-1993
-2003 A
-1993 A
-1992 A
-1992
 
 10 août
 29 janvier
@@ -1108,6 +1119,7 @@ Indonésie
 13 janvier
 17 janvier
 10 août
+24 octobre
 28 octobre
 29 juin
 13 avril
@@ -1129,16 +1141,6 @@ Indonésie
 7 mars
 21 avril
 23 septembre
-9 octobre
-10 février
-21 octobre
-27 juin
-24 avril
-7 février
-21 mars
-9 juin
-17 septembre
-24 septembre
 
 1992
 1995
@@ -1150,47 +1152,35 @@ Indonésie
 1994
 1994
 1999
-1992
-1999
-1993
-1993
-2001
-2005
-1993
-2005
-1992
-1999
-1992
-1995
-1992
-1992
-2001
-1995
-2000
-1992
-1993
-1994
-2002
 1992
 2007
-2003
 1999
-2000
-2002
-1994
-2004
 1993
+1993
+2001
+2005
+1993
+2005
+1992
+1999
+1992
+1995
 1992
 1992
+2001
+1995
+2000
+1992
+1993
+1994
+2002
+1992
 
-16
-
-Entrée en vigueur
+17
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
-Amendement au Prot. de Montréal
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1199,7 +1189,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Haïti
+Honduras
+Hongrie
+Iles Cook
+Iles Marshall
+Inde
+Indonésie
 Iran
+Iraq
 Irlande
 Islande
 Israël
@@ -1230,20 +1231,19 @@ Malte
 Maroc
 Maurice
 Mauritanie
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie
-Monténégro
-Mozambique
-Myanmar
-Namibie
-Nauru
-Népal
-Nicaragua
 
+11 juillet
+12 novembre
+23 juillet
+29 mars
+24 janvier
+9 novembre
+22 décembre
+11 mars
+19 juin
+26 juin
 4 août
+25 juin
 20 décembre
 16 juin
 30 juin
@@ -1274,22 +1274,23 @@ Nicaragua
 28 décembre
 20 octobre
 22 juillet
-11 octobre
-27 novembre
-25 juin
-12 mars
-7 mars
-23 octobre
-9 septembre
-24 novembre
-6 novembre
-10 septembre
-6 juillet
-13 décembre
+
+18
 
 Entrée en vigueur
 
+2007 A
+2002 A
+1999
+2000 A
+2002
+1993
+2003 A
+1993 A
+1992 A
+1992
 1997
+2008 A
 1991
 1993
 1992
@@ -1320,20 +1321,19 @@ Entrée en vigueur
 1995 A
 1992 A
 2005
-1991
-2001 A
-2001 A
-1993 A
-1996 A
-2006 S
-1994 A
-1993 A
-1997
-2004 A
-1994 A
-1999
 
+9 octobre
+10 février
+21 octobre
+27 juin
+24 avril
+7 février
+21 mars
+9 juin
+17 septembre
+24 septembre
 2 novembre
+23 septembre
 10 août
 14 septembre
 28 septembre
@@ -1364,20 +1364,19 @@ Entrée en vigueur
 27 mars
 18 janvier
 20 octobre
-10 août
-25 février
-23 septembre
-10 juin
-5 juin
-3 juin
-8 décembre
-22 février
-4 février
-9 décembre
-4 octobre
-12 mars
 
+2007
+2003
+1999
+2000
+2002
+1994
+2004
+1993
+1992
+1992
 1997
+2008
 1992
 1993
 1992
@@ -1408,31 +1407,43 @@ Entrée en vigueur
 1996
 1993
 2005
-1992
-2002
-2001
-1993
-1996
-2006
-1994
-1994
-1998
-2004
-1994
-2000
-17
 
 0.814.021.1
 
-Etats parties
+Substances qui appauvrissent la couche d’ozone –
+Amendement au Prot. de Montréal
 
-Protection de l’équilibre écologique
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Mexique
+11 octobre
+Micronésie
+27 novembre
+Moldova
+25 juin
+Monaco
+12 mars
+Mongolie
+7 mars
+Monténégro
+23 octobre
+Mozambique
+9 septembre
+Myanmar
+24 novembre
+Namibie
+6 novembre
+Nauru
+10 septembre
+Népal
+6 juillet
+Nicaragua
+13 décembre
 Niger
 11 janvier
 Nigéria
@@ -1473,6 +1484,8 @@ Portugal
 24 novembre
 Qatar
 22 janvier
+République centrafricaine
+29 mai
 République dominicaine
 24 décembre
 République tchèque
@@ -1490,40 +1503,21 @@ Iles Vierges britanniques
 Jersey
 4 janvier
 Territoire antarctique britannique 8 septembre
-Russie
-13 janvier
-Rwanda
-7 janvier
-Saint-Kitts-et-Nevis
-8 juillet
-Sainte-Lucie
-24 août
-Saint-Vincent-et-les Grenadines
-2 décembre
-Salomon, Iles
-17 août
-Samoa
-4 octobre
-Sao Tomé-et-Principe
-19 novembre
-Sénégal
-6 mai
-Serbie
-22 mars
-Seychelles
-6 janvier
-Sierra Leone
-29 août
-Singapour
-2 mars
-Slovaquie
-15 avril
-Slovénie
-8 décembre
-18
 
 Entrée en vigueur
 
+1991
+2001 A
+2001 A
+1993 A
+1996 A
+2006 S
+1994 A
+1993 A
+1997
+2004 A
+1994 A
+1999
 1996 A
 2001
 2003 A
@@ -1544,6 +1538,7 @@ Entrée en vigueur
 1996 A
 1992
 1996 A
+2008
 2001 A
 1996 A
 1993 A
@@ -1553,22 +1548,19 @@ Entrée en vigueur
 1995
 1995
 1993
-1992
-2004 A
-1998
-1999 A
-1996 A
-1999 A
-2001
-2001 A
-1993
-2005 A
-1993 A
-2001 A
-1993 A
-1994
-1992
 
+10 août
+25 février
+23 septembre
+10 juin
+5 juin
+3 juin
+8 décembre
+22 février
+4 février
+9 décembre
+4 octobre
+12 mars
 10 avril
 26 décembre
 21 mars
@@ -1589,6 +1581,7 @@ Entrée en vigueur
 31 décembre
 22 février
 21 avril
+27 août
 24 mars
 18 mars
 27 avril
@@ -1598,22 +1591,19 @@ Entrée en vigueur
 30 octobre
 4 janvier
 8 septembre
-10 août
-6 avril
-6 octobre
-22 novembre
-2 mars
-15 novembre
-2 janvier
-17 février
-4 août
-20 juin
-6 avril
-27 novembre
-31 mai
-14 juillet
-8 mars
 
+1992
+2002
+2001
+1993
+1996
+2006
+1994
+1994
+1998
+2004
+1994
+2000
 1996
 2001
 2004
@@ -1634,6 +1624,7 @@ Entrée en vigueur
 1996
 1993
 1996
+2008
 2002
 1997
 1993
@@ -1643,26 +1634,12 @@ Entrée en vigueur
 1995
 1995
 1993
-1992
-2004
-1998
-1999
-1997
-1999
-2002
-2002
-1993
-2005
-1993
-2001
-1993
-1994
-1993
+
+19
 
 0.814.021.1
 
-Substances qui appauvrissent la couche d’ozone –
-Amendement au Prot. de Montréal
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1671,6 +1648,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie
+Rwanda
+Saint-Kitts-et-Nevis
+Sainte-Lucie
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
 Somalie
 Soudan
 Sri Lanka
@@ -1694,11 +1688,24 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
 
+13 janvier
+7 janvier
+8 juillet
+24 août
+23 avril
+5 mai
+2 décembre
+17 août
+4 octobre
+19 novembre
+6 mai
+22 mars
+6 janvier
+29 août
+2 mars
+15 avril
+8 décembre
 1er août
 2 janvier
 16 juin
@@ -1722,17 +1729,28 @@ Zimbabwe
 16 novembre
 21 novembre
 29 juillet
-26 janvier
-23 avril
-15 avril
-3 juin
 
-a
-
-c
+20
 
 Entrée en vigueur
 
+1992
+2004 A
+1998
+1999 A
+2009 A
+2008 A
+1996 A
+1999 A
+2001
+2001 A
+1993
+2005 A
+1993 A
+2001 A
+1993 A
+1994
+1992
 2001 A
 2002 A
 1993 A
@@ -1756,52 +1774,126 @@ Entrée en vigueur
 1993 A
 1994
 1993
+
+10 août
+6 avril
+6 octobre
+22 novembre
+22 juillet
+3 août
+2 mars
+15 novembre
+2 janvier
+17 février
+4 août
+20 juin
+6 avril
+27 novembre
+31 mai
+14 juillet
+8 mars
+30 octobre
+2 avril
+14 septembre
+10 août
+15 décembre
+27 juin
+16 mars
+28 février
+7 avril
+15 juillet
+28 août
+23 septembre
+4 octobre
+24 février
+8 septembre
+13 octobre
+13 juin
+12 juillet
+29 novembre
+7 mai
+14 février
+19 février
+27 octobre
+
+1992
+2004
+1998
+1999
+2009
+2008
+1997
+1999
+2002
+2002
+1993
+2005
+1993
+2001
+1993
+1994
+1993
+2001
+2002
+1993
+1992
+1992
+2006
+2006
+2000
+1998
+1993
+2001
+1992
+1998
+2004
+1999
+1993
+1994
+1995
+2000
+1997
+1994
+1995
+1993
+
+0.814.021.1
+
+Substances qui appauvrissent la couche d’ozone –
+Amendement au Prot. de Montréal
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+26 janvier
+23 avril
+15 avril
+3 juin
+
+*
+
+a
+
+b
+
+c
+
+Entrée en vigueur
+
 1994 A
 2001 A
 1994
 1994
 
-30 octobre
-2001
-2 avril
-2002
-14 septembre 1993
-10 août
-1992
-15 décembre 1992
-27 juin
-2006
-16 mars
-2006
-28 février
-2000
-7 avril
-1998
-15 juillet
-1993
-28 août
-2001
-23 septembre 1992
-4 octobre
-1998
-24 février
-2004
-8 septembre 1999
-13 octobre
-1993
-13 juin
-1994
-12 juillet
-1995
-29 novembre 2000
-7 mai
-1997
-14 février
-1994
-19 février
-1995
-27 octobre
-1993
 26 avril
 1994
 22 juillet
@@ -1810,9 +1902,10 @@ Entrée en vigueur
 1994
 1er septembre 1994
 
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http:/treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 8 sept. 1993 au 30 juin 1997, l’Amendement au Protocole de Montréal était
 applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du
@@ -1827,10 +1920,10 @@ de la République populaire de Chine. En vertu de la déclaration chinoise du 19
 l’Amendement est également applicable à la RAS Macao à partir du 20 déc. 1999.
 Pour le Royaume en Europe.
 
-19
+21
 
 0.814.021.1
 
-20
+22
 
 Protection de l’équilibre écologique
