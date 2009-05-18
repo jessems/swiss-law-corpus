@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.)"
 lang: "it"
-version: "2005-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20050512/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20050512-it-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20090519/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20090519-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 settembre 19872
 Ratificata dalla Svizzera con strumento depositato il 17 dicembre 1987
 Entrata in vigore per la Svizzera il 22 settembre 1988
 
-(Stato 7 giugno 2005)
+(Stato 19 maggio 2009)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -437,22 +437,21 @@ gli allegati alla presente Convenzione sono proposti e adottati secondo la
 procedura descritta nei paragrafi 2 e 3 dell’articolo 9: gli allegati a qualsiasi
 protocollo sono proposti e adottati secondo la procedura descritta nei paragrafi 2 e 4 dell’articolo 9;
 
+b)
+
+qualsiasi Parte che non è in grado di approvare un allegato supplementare alla
+presente Convenzione o un allegato a uno qualunque dei protocolli ai quali
+essa è parte ne dà per scritto notifica al depositario entro i sei mesi che
 7
 
 0.814.02
 
 Protezione dell’equilibro ecologico
 
-b)
-
-qualsiasi Parte che non è in grado di approvare un allegato supplementare alla
-presente Convenzione o un allegato a uno qualunque dei protocolli ai quali
-essa è parte ne dà per scritto notifica al depositario entro i sei mesi che
 seguono la data di comunicazione dell’adozione da parte dei depositario.
 Quest’ultimo informa senza indugio tutte le Parti di qualsiasi notifica ricevuta. Una Parte può in ogni momento accettare un allegato al quale essa aveva
 dichiarato precedentemente di fare obiezione ed esso entra allora in vigore
 rispetto a questa Parte;
-
 c)
 
 alla scadenza di un termine di sei mesi a contare dalla data dell’inizio della
@@ -494,6 +493,9 @@ sottoposizione della controversia alla Corte internazionale di giustizia.
 
 4. Se le Parti non hanno, conformemente al paragrafo 3 qui sopra, accettato la stessa
 procedura o una procedura, la controversia è sottoposta alla conciliazione conformemente al paragrafo 5 qui appresso, a meno che le Parti non ne convengano diversamente.
+5. È creata una commissione di conciliazione su domanda di una delle Parti in causa.
+La commissione si compone di un numero di membri designati pariteticamente da
+ciascuna delle Parti interessate e il presidente è scelto di comune accordo dai membri
 
 8
 
@@ -501,9 +503,6 @@ Protezione dello strato d’ozono
 
 0.814.02
 
-5. È creata una commissione di conciliazione su domanda di una delle Parti in causa.
-La commissione si compone di un numero di membri designati pariteticamente da
-ciascuna delle Parti interessate e il presidente è scelto di comune accordo dai membri
 così designati. La commissione emette una sentenza inappellabile, con valore di
 raccomandazione e le Parti l’esaminano in buona fede.
 6. Le disposizioni, oggetto del presente articolo, si applicano a qualsiasi protocollo,
@@ -547,6 +546,8 @@ alla quale la Convenzione o il protocollo considerato non saranno più aperti al
 Gli strumenti d’adesione saranno depositati presso il depositario.
 2. Nei loro strumenti d’adesione, le organizzazioni di cui nel paragrafo 1 qui sopra
 indicano l’estensione delle loro competenze nei campi retti dalla Convenzione o dal
+protocollo considerato. Esse notificano pure al depositario qualsiasi modifica
+importante dell’estensione delle loro competenze.
 
 9
 
@@ -554,8 +555,6 @@ indicano l’estensione delle loro competenze nei campi retti dalla Convenzione 
 
 Protezione dell’equilibro ecologico
 
-protocollo considerato. Esse notificano pure al depositario qualsiasi modifica
-importante dell’estensione delle loro competenze.
 3. Le disposizioni del paragrafo 2 dell’articolo 13 si applicano alle organizzazioni
 d’integrazione economica regionale che aderiscano alla presente Convenzione o a
 qualsiasi protocollo.
@@ -596,18 +595,18 @@ la sua entrata in vigore conformemente al paragrafo 2 qui sopra all’ultima del
 seguenti date: il novantesimo giorno dopo la data del deposito mediante detta Parte del
 suo strumento di ratifica, d’accettazione, d’approvazione o d’adesione o la data alla
 quale la Convenzione entrerà in vigore per detta Parte.
+5. Ai fini dei paragrafi I e 2 qui sopra, nessuno degli strumenti depositati da
+un’organizzazione d’integrazione economica regionale di cui nell’articolo 12 deve
+essere considerato come uno strumento aggiuntivo a quelli già depositati dagli Stati
+membri di detta organizzazione.
 
 10
 
 Protezione dello strato d’ozono
 
-0.814.02
-
-5. Ai fini dei paragrafi I e 2 qui sopra, nessuno degli strumenti depositati da
-un’organizzazione d’integrazione economica regionale di cui nell’articolo 12 deve
-essere considerato come uno strumento aggiuntivo a quelli già depositati dagli Stati
-membri di detta organizzazione.
 Art. 18
+
+0.814.02
 
 Riserve
 
@@ -669,6 +668,7 @@ Convenzione e da qualsiasi protocollo, e di qualsiasi modifica relativa;
 g)
 
 delle dichiarazioni previste nell’articolo 11.
+
 11
 
 0.814.02
@@ -984,7 +984,7 @@ concernenti la protezione dello strato d’ozono.
 
 Protezione dello strato d’ozono
 
-Campo d’applicazione il 12 maggio 2005
+Campo d'applicazione il 19 maggio 20094
 Stati partecipanti
 
 Ratifica
@@ -995,6 +995,7 @@ successione (S)
 Afghanistan
 Albania
 Algeria
+Andorra*
 Angola
 Antigua e Barbuda
 Arabia Saudita
@@ -1024,17 +1025,17 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
 Hong Konga
 Macaob
-Cipro
-Colombia
 
 17 giugno
 8 ottobre
 20 ottobre
+26 gennaio
 17 maggio
 3 dicembre
 1° marzo
@@ -1064,19 +1065,21 @@ Colombia
 30 agosto
 4 giugno
 31 luglio
+30 settembre
 18 maggio
 6 marzo
 11 settembre
 6 giugno
 19 ottobre
-28 maggio
-16 luglio
+
+4
 
 Entrata in vigore
 
 2004 A
 1999 A
 1992 A
+2009 A
 2000 A
 1992 A
 1993 A
@@ -1106,17 +1109,17 @@ Entrata in vigore
 1989 A
 1986
 2001 A
+1993 S
 1989 A
 1990
 1989 A
 1997
 1999
-1992 A
-1990 A
 
 15 settembre
 6 gennaio
 18 gennaio
+26 aprile
 15 agosto
 3 marzo
 30 maggio
@@ -1146,17 +1149,17 @@ Entrata in vigore
 28 novembre
 22 settembre
 29 ottobre
+1° gennaio
 16 agosto
 4 giugno
 10 dicembre
 1° luglio
 20 dicembre
-26 agosto
-14 ottobre
 
 2004
 2000
 1993
+2009
 2000
 1993
 1993
@@ -1186,13 +1189,15 @@ Entrata in vigore
 1989
 1988
 2001
+1993
 1989
 1990
-1989
+1997
 1997
 1999
-1992
-1990
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 19
 
@@ -1207,6 +1212,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
+Colombia
 Comore
 Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
@@ -1214,11 +1221,12 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d’Ivoire
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1248,8 +1256,9 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-India
 
+28 maggio
+16 luglio
 31 ottobre
 17 ottobre
 16 novembre
@@ -1257,11 +1266,12 @@ India
 24 gennaio
 27 febbraio
 30 luglio
+5 aprile
 21 settembre
 14 luglio
-5 aprile
 29 settembre
 31 marzo
+18 maggio
 10 aprile
 9 maggio
 2 ottobre
@@ -1291,12 +1301,13 @@ India
 12 agosto
 29 marzo
 14 ottobre
-18 marzo
 
 20
 
 Entrata in vigore
 
+1992 A
+1990 A
 1994 A
 1988
 1994 A
@@ -1304,10 +1315,11 @@ Entrata in vigore
 1995 A
 1992 A
 1991 A
+1993 A
 1992 S
 1992 A
-1993 A
 1988
+1993 A
 1993 A
 1990 A
 1988
@@ -1338,8 +1350,9 @@ Entrata in vigore
 1993 A
 2000 A
 1993 A
-1991 A
 
+26 agosto
+14 ottobre
 29 gennaio
 15 gennaio
 14 febbraio
@@ -1347,11 +1360,12 @@ Entrata in vigore
 24 aprile
 27 maggio
 28 ottobre
+4 luglio
 8 ottobre
 12 ottobre
-4 luglio
 28 dicembre
 29 giugno
+16 agosto
 9 luglio
 22 settembre
 31 dicembre
@@ -1381,8 +1395,9 @@ Entrata in vigore
 10 novembre
 27 giugno
 12 gennaio
-16 giugno
 
+1992
+1990
 1995
 1989
 1995
@@ -1390,10 +1405,11 @@ Entrata in vigore
 1995
 1992
 1991
+1993
 1991
 1992
-1993
 1988
+1993
 1993
 1990
 1988
@@ -1424,7 +1440,6 @@ Entrata in vigore
 1993
 2000
 1994
-1991
 
 0.814.02
 
@@ -1437,8 +1452,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India
 Indonesia
 Iran
+Iraq
 Irlanda
 Islanda
 Isole Cook
@@ -1474,14 +1491,16 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
 Nauru
-Nepal
 
+18 marzo
 26 giugno
 3 ottobre
+25 giugno
 15 settembre
 29 agosto
 22 dicembre
@@ -1517,16 +1536,18 @@ Nepal
 24 ottobre
 12 marzo
 7 marzo
+23 ottobre
 9 settembre
 24 novembre
 20 settembre
 12 novembre
-6 luglio
 
 Entrata in vigore
 
+1991 A
 1992 A
 1990 A
+2008 A
 1988 A
 1989 A
 2003 A
@@ -1562,14 +1583,17 @@ Entrata in vigore
 1996 A
 1993 A
 1996 A
+2006 S
 1994 A
 1993 A
 1993 A
 2001 A
-1994 A
 
+16 giugno
+1991
 24 settembre 1992
 1° gennaio 1991
+23 settembre 2008
 14 dicembre 1988
 27 novembre 1989
 21 marzo
@@ -1627,15 +1651,14 @@ Entrata in vigore
 1993
 5 giugno
 1996
+3 giugno
+2006
 8 dicembre 1994
 22 febbraio
 1994
 19 dicembre 1993
 10 febbraio
 2002
-4 ottobre
-1994
-
 21
 
 0.814.02
@@ -1649,6 +1672,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nepal
+6 luglio
 Nicaragua
 5 marzo
 Niger
@@ -1657,14 +1682,14 @@ Nigeria
 31 ottobre
 Niue
 22 dicembre
-Norvegia
+Norvegia*
 23 settembre
 Nuova Zelandac
 2 giugno
 Oman
 30 giugno
+Paesi Bassid *
 28 settembre
-Paesi Bassi*
 Antille olandesi
 28 settembre
 Aruba
@@ -1683,6 +1708,8 @@ Perù
 7 aprile
 Polonia
 13 luglio
+Portogallo
+17 ottobre
 Qatar
 22 gennaio
 Regno Unito
@@ -1694,6 +1721,9 @@ Anguilla
 Bermuda
 15 maggio
 Gibilterra
+15 maggio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 15 maggio
 Guernesey
 30 agosto
@@ -1712,25 +1742,22 @@ Jersey
 15 maggio
 Montserrat
 15 maggio
-Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 15 maggio
 Terra antartica britannica
 15 maggio
-Territorio britannico dell’Oceano
+Territorio britannico dell'Oceano
 Indiano
-15 maggio
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
 15 maggio
 Rep. Centrafricana
 29 marzo
-Repubblica Ceca
-30 settembre
-
+Romania
+27 gennaio
 22
 
 Entrata in vigore
 
+1994 A
 1993 A
 1992 A
 1988 A
@@ -1748,16 +1775,15 @@ Entrata in vigore
 1992 A
 1989
 1990 A
+1988 A
 1996 A
 1987
 1987
 1987
 1987
 1987
-1990
-1987
-1987
 
+4 ottobre
 3 giugno
 7 gennaio
 29 gennaio
@@ -1775,16 +1801,15 @@ Entrata in vigore
 3 marzo
 6 luglio
 11 ottobre
+15 gennaio
 21 aprile
 22 settembre
 22 settembre
 22 settembre
 22 settembre
 22 settembre
-30 agosto
-22 settembre
-22 settembre
 
+1994
 1993
 1993
 1989
@@ -1802,11 +1827,24 @@ Entrata in vigore
 1993
 1989
 1990
+1989
 1996
 1988
 1988
 1988
 1988
+1988
+
+1987
+1990
+1987
+1987
+
+22 settembre
+30 agosto
+22 settembre
+22 settembre
+
 1988
 1990
 1988
@@ -1840,18 +1878,12 @@ Entrata in vigore
 1988
 
 1987
-
-22 settembre
-
-1988
-
-1987
 1993 A
-1993 S
+1993 A
 
 22 settembre
 27 giugno
-1° gennaio
+27 aprile
 
 1988
 1993
@@ -1868,8 +1900,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Repubblica Dominicana
-Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
@@ -1877,8 +1907,12 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+San Marino
+Santa Sede*
+São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1894,7 +1928,6 @@ Suriname
 Svezia*
 Svizzera
 Swaziland
-São Tomé e Príncipe
 Tagikistan
 Tanzania
 Thailandia
@@ -1910,9 +1943,8 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 
-18 maggio
-27 gennaio
 11 ottobre
 18 giugno
 10 agosto
@@ -1920,8 +1952,12 @@ Uzbekistan
 2 dicembre
 17 giugno
 21 dicembre
+23 aprile
+5 maggio
+19 novembre
 6 gennaio
 19 marzo
+12 marzo
 29 agosto
 5 gennaio
 12 dicembre
@@ -1937,7 +1973,6 @@ Uzbekistan
 26 novembre
 17 dicembre
 10 novembre
-19 novembre
 6 maggio
 7 aprile
 7 luglio
@@ -1953,11 +1988,10 @@ Uzbekistan
 4 maggio
 27 febbraio
 18 maggio
+21 novembre
 
 Entrata in vigore
 
-1993 A
-1993 A
 2001 A
 1986
 1992 A
@@ -1965,8 +1999,12 @@ Entrata in vigore
 1996 A
 1993 A
 1992 A
+2009 A
+2008 A
+2001 A
 1993 A
 1993 A
+2001 S
 2001 A
 1989 A
 1989 A
@@ -1982,7 +2020,6 @@ Entrata in vigore
 1986
 1987
 1992 A
-2001 A
 1996 A
 1993 A
 1989 A
@@ -1998,9 +2035,8 @@ Entrata in vigore
 1988 A
 1989 A
 1993 A
+1994 A
 
-16 agosto
-27 aprile
 9 gennaio
 22 settembre
 8 novembre
@@ -2008,8 +2044,12 @@ Entrata in vigore
 2 marzo
 15 settembre
 21 marzo
+22 luglio
+3 agosto
+17 febbraio
 6 aprile
 17 giugno
+27 aprile
 27 novembre
 5 aprile
 12 marzo
@@ -2025,7 +2065,6 @@ Entrata in vigore
 22 settembre
 22 settembre
 8 febbraio
-17 febbraio
 4 agosto
 6 luglio
 5 ottobre
@@ -2041,9 +2080,8 @@ Entrata in vigore
 22 settembre
 28 maggio
 16 agosto
+19 febbraio
 
-1993
-1993
 2002
 1988
 1992
@@ -2051,8 +2089,12 @@ Entrata in vigore
 1997
 1993
 1993
+2009
+2008
+2002
 1993
 1993
+1992
 2001
 1989
 1990
@@ -2068,7 +2110,6 @@ Entrata in vigore
 1988
 1988
 1993
-2002
 1996
 1993
 1989
@@ -2084,7 +2125,7 @@ Entrata in vigore
 1988
 1989
 1993
-
+1995
 23
 
 0.814.02
@@ -2098,124 +2139,64 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
-21 novembre
 1° settembre
 26 gennaio
 21 febbraio
 24 gennaio
 3 novembre
 
+*
+
+a
+
+b
+
+c
+d
+
+24
+
 Entrata in vigore
 
-1994 A
 1988 A
 1994 A
 1996 A
 1990 A
 1992 A
 
-19 febbraio
 30 novembre
 26 aprile
 21 maggio
 24 aprile
 1° febbraio
 
-1995
 1988
 1994
 1996
 1990
 1993
 
-*
-
-Riserve e dichiarazioni, vedi qui appresso.
-Dal 15 mag. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Dal 15 mag. io 1987 al 30 giu.1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
-b Dal 15 feb. 1994 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Dal 20 dice. 1999, Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-c Con l’adesione di Niue e delle Isole Cook alla Conv. la dichiarazione territoriale della Nuova
-Zelanda è diventata nulla.
-a
-
-Riserve e dichiarazioni
-EC/EEC/EU
-1. In nome della Comunità economica europea, si è dichiarato che la suddetta
-Comunità può accettare l’arbitrato come un regolamento nell’ambito delle condizioni
-della Convenzione di Vienna per la protezione dello strato di ozono.
-Essa non può accettare di sottoporre qualsiasi controversia alla Corte internazionale di
-giustizia.
-2. Tenuto conto delle procedure abituali della Comunità europea, la partecipazione
-finanziaria della Comunità alla Convenzione di Vienna per la protezione dello Strato
-di ozono e al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di
-ozono non può implicare per la Comunità spese diverse da quelle amministrative, fino
-a un importo massimo pari al 2,5 per cento di quest’ultime.
-Finlandia
-In riferimento all’articolo 11 paragrafo 3 della Convenzione, la Finlandia dichiara che
-accetta come obbligatori i due modi di composizione delle controversie previste.
-Norvegia
-La Norvegia accetta di considerare come obbligatori i modi di composizione delle
-controversie di cui ai capoversi a) e B) paragrafo 3 dell’articolo 11 della Convenzione:
-
-24
-
-Protezione dello strato d’ozono
-
-0.814.02
-
-a)
-
-l’arbitrato conformemente alla procedura che sarà adottata dalla Conferenza
-delle Parti nella sua prima sessione ordinaria o
-
-b)
-
-sottomissione della controversia alla Corte internazionale di Giustizia.
-
-Paesi Bassi
-La Convenzione si applica al Regno in Europa, alle Antille olandesi e ad Aruba.
-Conformemente all’articolo 11 paragrafo 3 della Convenzione, il Regno d’Olanda
-accetta di considerare come obbligatori, nel caso di controversie non composte
-conformemente ai paragrafi 1 o 2 dell’articolo 11, i due modi di composizione qui
-appresso:
-a)
-
-arbitrato conformemente alla procedura che sarà adottata dalla Conferenza
-delle Parti alla sua prima sessione ordinaria;
-
-b)
-
-sottoposizione della controversia alla Corte internazionale di Giustizia.
-
-Svezia
-La Svezia accetta di considerare come obbligatorio il modo di composizione delle
-controversie qui appresso:
-Sottomissione della controversia alla Corte internazionale di Giustizia (art. 11
-par. 3b).
-Il Governo svedese è nondimeno intenzionato a considerate come obbligatorio anche
-il modo di composizione delle controversie qui appresso:
-Arbitrato, conformemente alla procedura adottata dalla Conferenza delle Parti, nella
-sua prima sessione ordinaria (art. 11 par. 3a).
-La Svezia formulerà una dichiarazione su quest’ultimo punto non appena la Conferenza delle Parti avrà adottato, nella sua prima sessione ordinaria, la procedura
-d’arbitrato.
-
-25
-
-0.814.02
-
-26
-
-Protezione dell’equilibro ecologico
+Dal 15 feb. 1994 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
+Con l'adesione di Niue e delle Isole Cook alla Conv. la dichiarazione territoriale della
+Nuova Zelanda è diventata nulla.
+Al Regno in Europa.

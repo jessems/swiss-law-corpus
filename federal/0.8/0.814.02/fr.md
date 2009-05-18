@@ -4,24 +4,23 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convention de Vienne du 22 mars 1985 pour la protection de la couche d'ozone (avec annexes)"
 lang: "fr"
-version: "2005-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20050512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20050512-fr-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20090519-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention de Vienne
-pour la protection de la couche d’ozone
-
 0.814.02
 
+Convention de Vienne
+pour la protection de la couche d’ozone
 Conclue à Vienne le 22 mars 1985
 Approuvée par l’Assemblée fédérale le 30 septembre 19871
 Instrument de ratification déposé par la Suisse le 17 décembre 1987
 Entrée en vigueur pour la Suisse le 22 septembre 1988
 
-(Etat le 7 juin 2005)
+(Etat le 19 mai 2009)
 
 Préambule
 Les Parties à la présente Convention,
@@ -90,11 +89,8 @@ texte n’impose une autre interprétation.
 
 6.
 
-Par «organisation régionale d’intégration économique» on entend une
-organisation constituée par des Etats souverains d’une région donnée qui a
-compétence dans des domaines régis par la Convention ou ses protocoles et
-a été dûment autorisée, selon ses procédures internes, à signer, à ratifier, à
-accepter, à approuver la Convention ou ses protocoles ou à y adhérer.
+Par «organisation régionale d’intégration économique» on entend une organisation constituée par des Etats souverains d’une région donnée qui a compétence dans des domaines régis par la Convention ou ses protocoles et a été
+dûment autorisée, selon ses procédures internes, à signer, à ratifier, à accepter, à approuver la Convention ou ses protocoles ou à y adhérer.
 
 7.
 
@@ -138,9 +134,7 @@ annexes;
 
 d)
 
-Coopèrent avec les organes internationaux compétents pour appliquer
-effectivement la présente Convention et les protocoles auxquels elles sont
-parties.
+Coopèrent avec les organes internationaux compétents pour appliquer effectivement la présente Convention et les protocoles auxquels elles sont parties.
 
 3. Les dispositions de la présente Convention sont sans effet sur le droit des Parties
 d’adopter, conformément au droit international, des mesures internes plus rigoureuses que celles visées aux par. 1 et 2 ci-dessus et sont de même sans effet sur les mesures internes additionnelles déjà prises par une Partie, sous réserve que ces mesures
@@ -225,8 +219,7 @@ Fournir des renseignements sur les technologies et le matériel de remplacement 
 
 c)
 
-Fournir le matériel et les installations de recherche et d’observations
-systématiques nécessaires;
+Fournir le matériel et les installations de recherche et d’observations systématiques nécessaires;
 
 d)
 
@@ -237,9 +230,9 @@ Art. 5
 Communication de renseignements
 
 Les Parties transmettent à la Conférence des Parties instituée par l’art. 6, par
-l’intermédiaire du secrétariat, des renseignements sur les mesures qu’elles ont
-adoptées en application de la présente convention et des protocoles auxquels elles
-sont parties, la forme et la fréquence de ces rapports étant déterminées par les réunions des Parties aux instruments considérés.
+l’intermédiaire du secrétariat, des renseignements sur les mesures qu’elles ont adoptées en application de la présente convention et des protocoles auxquels elles sont
+parties, la forme et la fréquence de ces rapports étant déterminées par les réunions
+des Parties aux instruments considérés.
 Art. 6
 
 Conférence des Parties
@@ -351,9 +344,8 @@ assurer le service;
 
 b)
 
-Etablir et transmettre un rapport fondé sur les renseignements reçus
-conformément aux art. 4 et 5 ainsi que sur les renseignements obtenus à
-l’occasion des réunions des organes subsidiaires créés en vertu de l’art. 6;
+Etablir et transmettre un rapport fondé sur les renseignements reçus conformément aux art. 4 et 5 ainsi que sur les renseignements obtenus à l’occasion
+des réunions des organes subsidiaires créés en vertu de l’art. 6;
 
 c)
 
@@ -689,8 +681,9 @@ Recherche et observations systématiques
 a)
 
 Les modifications de la couche d’ozone qui entraîneraient un changement de
-l’intensité du rayonnement ultraviolet d’origine solaire ayant une action
-biologique (UV-B) atteignant la surface terrestre et les effets qu’elles pourraient avoir sur la santé des populations, sur les organismes, sur les écosystèmes et sur les matériaux utiles à l’humanité;
+l’intensité du rayonnement ultraviolet d’origine solaire ayant une action biologique (UV-B) atteignant la surface terrestre et les effets qu’elles pourraient
+avoir sur la santé des populations, sur les organismes, sur les écosystèmes et
+sur les matériaux utiles à l’humanité;
 
 b)
 
@@ -723,10 +716,11 @@ solaire et des paramètres météorologiques.
 13
 
 0.814.02
+b)
+
+c)
 
 Protection de l’équilibre écologique
-
-b)
 
 Recherches intéressant les effets sur la santé, les effets biologiques et les effets de photodégradation
 i) Relation entre l’exposition de l’homme au rayonnement solaire, visible
@@ -741,13 +735,9 @@ espèces et écosystèmes biologiques, y compris: relation entre la dose, le
 débit de dose et la réponse; photoréparation, adaptation et protection;
 iv) Etudes sur les spectres d’action biologiques et la réponse spectrale à
 l’aide de rayonnements polychromatiques en vue de déterminer les interactions possibles des différentes zones de longueur d’onde;
-v) Influence du rayonnement UV-B sur: la sensibilité et l’activité des
-espèces biologiques importantes pour l’équilibre de la biosphère; processus primaires tels que la photosynthèse et la biosynthèse;
+v) Influence du rayonnement UV-B sur: la sensibilité et l’activité des espèces biologiques importantes pour l’équilibre de la biosphère; processus primaires tels que la photosynthèse et la biosynthèse;
 vi) Influence du rayonnement UV-B sur la photodégradation des polluants,
 des produits chimiques agricoles et autres matières.
-
-c)
-
 Recherches intéressant les effets sur le climat
 Etudes théoriques et études d’observation a) des effets radiatifs de l’ozone
 et d’autres corps présents à l’état de traces et des incidences sur les paramètres du climat, tels que les températures à la surface des terres et des océans,
@@ -759,11 +749,9 @@ d)
 14
 
 Observations systématiques
-i) De l’état de la couche d’ozone (c’est-à-dire variabilité spatiale et
-temporelle du contenu total de la colonne et répartition verticale), en
-rendant pleinement opérationnel le Système mondial d’observation de
-la couche d’ozone fondé sur l’intégration des systèmes sur satellite et
-des systèmes au sol;
+i) De l’état de la couche d’ozone (c’est-à-dire variabilité spatiale et temporelle du contenu total de la colonne et répartition verticale), en rendant pleinement opérationnel le Système mondial d’observation de la
+couche d’ozone fondé sur l’intégration des systèmes sur satellite et des
+systèmes au sol;
 ii) Des concentrations, dans la troposphère et la stratosphère, des gaz donnant naissance aux radicaux HOx, NOx, et CIOx, y compris les dérivés
 du carbone;
 iii) De la température depuis le sol jusqu’à la mésosphère, en utilisant à la
@@ -784,8 +772,7 @@ mésosphère en utilisant à la fois des systèmes au sol et des systèmes sur
 satellite;
 vii) De la poursuite des programmes de mesures météorologiques de haute
 qualité à la sur face pour les variables importantes pour le climat;
-viii) De l’amélioration des méthodes d’analyse des données fournies par
-observations systématiques à l’échelon mondial sur les corps présents à
+viii) De l’amélioration des méthodes d’analyse des données fournies par observations systématiques à l’échelon mondial sur les corps présents à
 l’état de traces, les températures, le flux solaire et les aérosols.
 3. Les Parties à la Convention coopèrent, en tenant compte des besoins particuliers
 des pays en développement, pour promouvoir la formation scientifique et technique
@@ -839,9 +826,7 @@ d)
 Dérivés du chlore
 i) Alcanes entièrement halogénés par exemple CCl4, CFCl3 (CFC–11),
 CF2Cl2 (CFC–12), C2F3Cl3 (CFC–113), C2F4Cl2 (CFC–114)
-Les alcanes entièrement halogénés sont d’origine anthropogène et
-constituent une source de ClOx, lesquels jouent un rôle capital dans la
-photochimie de l’ozone, particulièrement entre 30 et 50 km d’altitude;
+Les alcanes entièrement halogénés sont d’origine anthropogène et constituent une source de ClOx, lesquels jouent un rôle capital dans la photochimie de l’ozone, particulièrement entre 30 et 50 km d’altitude;
 ii) Alcanes partiellement halogénés
 par exemple CH3Cl, CHF2Cl (CFC–22) CH3CCl3, CHFCl2 (CFC–21)
 La source de CH3Cl est naturelle, alors que les autres alcanes partiellement halogénés mentionnés ci-dessus sont d’origine anthropogène. Ces
@@ -860,11 +845,9 @@ Substances hydrogénées
 i) Hydrogène (H2)
 L’hydrogène est d’origine naturelle et anthropogène; il joue un rôle secondaire dans la photochimie de la stratosphère;
 ii) Eau (H2O)
-L’eau, qui est d’origine naturelle, joue un rôle essentiel dans la
-photochimie de la troposphère et de la stratosphère. Parmi les causes
-locales de présence de vapeur d’eau dans la stratosphère figurent
-l’oxydation du méthane et, dans une moindre mesure, celle de
-l’hydrogène.
+L’eau, qui est d’origine naturelle, joue un rôle essentiel dans la photochimie de la troposphère et de la stratosphère. Parmi les causes locales
+de présence de vapeur d’eau dans la stratosphère figurent l’oxydation
+du méthane et, dans une moindre mesure, celle de l’hydrogène.
 
 Protection de la couche d’ozone
 
@@ -968,11 +951,13 @@ existants concernant la protection de la couche d’ozone.
 
 Protection de la couche d’ozone
 
-Champ d’application le 12 mai 2005
+Champ d'application le 19 mai 20093
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
@@ -981,16 +966,17 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre*
 Angola
 Antigua-et-Barbuda
-Arabie saoudite
+Arabie Saoudite
 Argentine
 Arménie
 Australie
 Autriche
 Azerbaïdjan
 Bahamas
-Bahrëin
+Bahreïn
 Bangladesh
 Barbade
 Bélarus
@@ -1011,14 +997,6 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
-Hong Konga
-Macaob
-Chypre
-Colombie
-Communauté économique
-CE/CEE/UE*
-Comores
 
 17 juin
 2004 A
@@ -1029,6 +1007,8 @@ Comores
 20 octobre
 1992 A
 30 septembre 1988
+26 janvier
+2009 A
 17 mai
 2000 A
 3 décembre 1992 A
@@ -1036,8 +1016,7 @@ Comores
 1993 A
 18 janvier
 1990
-1er octobre
-1999 A
+1er octobre 1999 A
 16 septembre 1987 A
 19 août
 1987
@@ -1084,23 +1063,13 @@ Comores
 2001 A
 6 mars
 1990
-11 septembre 1989 A
-6 juin
-1997
-19 octobre
-1999
-28 mai
-1992 A
-16 juillet
-1990 A
-17 octobre
-1988
 
 15 septembre
 15 avril
 6 janvier
 18 janvier
 29 décembre
+26 avril
 15 août
 3 mars
 30 mai
@@ -1131,18 +1100,15 @@ Comores
 22 septembre
 29 octobre
 4 juin
-10 décembre
-1er juillet
-20 décembre
-26 août
-14 octobre
-15 janvier
+
+3
 
 2004
 1990
 2000
 1993
 1988
+2009
 2000
 1993
 1993
@@ -1173,38 +1139,30 @@ Comores
 1988
 2001
 1990
-1989
-1997
-1999
-1992
-1990
-1989
 
-31 octobre
-
-29 janvier
-
-1995
-
-1994 A
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 19
 
 0.814.02
 
-Protection de l’équilibre écologique
-
 Etats parties
 
-Ratification
-Adhésion (A)
-
+Chine
+Hong Konga
+Macaob
+Chypre
+Colombie
+Communauté européenne
+(CE/UE/CEE)*
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba
 Danemark
@@ -1235,16 +1193,39 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Iles Salomon
-Inde
-Indonésie
-Iran
-Irlande
-Islande
+20
 
+Protection de l’équilibre écologique
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+6 juin
+19 octobre
+28 mai
+16 juillet
+
+1997
+1999
+1992 A
+1990 A
+
+1er juillet
+20 décembre
+26 août
+14 octobre
+
+1997
+1999
+1992
+1990
+
+17 octobre
+31 octobre
 16 novembre
 30 novembre
 24 janvier
@@ -1281,20 +1262,9 @@ Islande
 12 août
 29 mars
 14 octobre
-4 mai
-22 décembre
-11 mars
-17 juin
-18 mars
-26 juin
-3 octobre
-15 septembre
-29 août
 
-20
-
-Entrée en vigueur
-
+1988
+1994 A
 1994 A
 1994 A
 1995 A
@@ -1331,16 +1301,9 @@ Entrée en vigueur
 1993 A
 2000 A
 1993 A
-1988 A
-2003 A
-1993 A
-1993 A
-1991 A
-1992 A
-1990 A
-1988 A
-1989 A
 
+15 janvier
+29 janvier
 14 février
 28 février
 24 avril
@@ -1377,16 +1340,9 @@ Entrée en vigueur
 10 novembre
 27 juin
 12 janvier
-22 septembre
-21 mars
-9 juin
-15 septembre
-16 juin
-24 septembre
-1er janvier
-14 décembre
-27 novembre
 
+1989
+1995
 1995
 1995
 1995
@@ -1423,15 +1379,6 @@ Entrée en vigueur
 1993
 2000
 1994
-1988
-2004
-1993
-1993
-1991
-1992
-1991
-1988
-1989
 
 0.814.02
 
@@ -1441,7 +1388,18 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Hongrie
+Iles Cook
+Iles Marshall
+Inde
+Indonésie
+Iran
+Iraq
+Irlande
+Islande
 Israël
 Italie
 Jamaïque
@@ -1476,18 +1434,17 @@ Micronésie
 Moldova
 Monaco
 Mongolie
-Mozambique
-Myanmar
-Namibie
-Nauru
-Népal
-Nicaragua
-Niger
-Nigéria
-Nioué
-Norvège*
-Nouvelle-Zélandec
+Monténégro
 
+4 mai
+22 décembre
+11 mars
+18 mars
+26 juin
+3 octobre
+25 juin
+15 septembre
+29 août
 30 juin
 19 septembre
 31 mars
@@ -1522,20 +1479,19 @@ Nouvelle-Zélandec
 24 octobre
 12 mars
 7 mars
-9 septembre
-24 novembre
-20 septembre
-12 novembre
-6 juillet
-5 mars
-9 octobre
-31 octobre
-22 décembre
-23 septembre
-2 juin
+23 octobre
 
 Entrée en vigueur
 
+1988 A
+2003 A
+1993 A
+1991 A
+1992 A
+1990 A
+2008 A
+1988 A
+1989 A
 1992 A
 1988
 1993 A
@@ -1570,18 +1526,21 @@ Entrée en vigueur
 1996 A
 1993 A
 1996 A
-1994 A
-1993 A
-1993 A
-2001 A
-1994 A
-1993 A
-1992 A
-1988 A
-2003 A
-1986
-1987
+2006 S
 
+22 septembre 1988
+21 mars
+2004
+9 juin
+1993
+16 juin
+1991
+24 septembre 1992
+1er janvier
+1991
+23 septembre 2008
+14 décembre 1988
+27 novembre 1989
 28 septembre 1992
 18 décembre 1988
 29 juin
@@ -1638,114 +1597,117 @@ Entrée en vigueur
 1993
 5 juin
 1996
-8 décembre 1994
-22 février
-1994
-19 décembre 1993
-10 février
-2002
-4 octobre
-1994
 3 juin
-1993
-7 janvier
-1993
-29 janvier
-1989
-21 mars
-2004
-22 septembre 1988
-22 septembre 1988
+2006
 21
 
 0.814.02
 
-Etats parties
-
 Protection de l’équilibre écologique
+
+Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Mozambique
+Myanmar
+Namibie
+Nauru
+Népal
+Nicaragua
+Niger
+Nigéria
+Nioué
+Norvège*
+Nouvelle-Zélandec
 Oman
-30 juin
 Ouganda
-24 juin
 Ouzbékistan
-18 mai
 Pakistan
-18 décembre
 Palaos
-29 mai
 Panama
-13 février
 Papouasie-Nouvelle-Guinée
-27 octobre
 Paraguay
-3 décembre
-Pays-Bas*
-28 septembre
+Pays-Bas* d
 Antilles néerlandaises
-28 septembre
 Aruba
-28 septembre
 Pérou
-7 avril
 Philippines
-17 juillet
 Pologne
-13 juillet
 Portugal
-17 octobre
 Qatar
-22 janvier
 République centrafricaine
-29 mars
 République dominicaine
-18 mai
 République tchèque
-30 septembre
 Roumanie
+Royaume-Uni
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland et dépendances
+(Géorgie du Sud et
+îles Sandwich du Sud)
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+
+9 septembre
+24 novembre
+20 septembre
+12 novembre
+6 juillet
+5 mars
+9 octobre
+31 octobre
+22 décembre
+23 septembre
+2 juin
+30 juin
+24 juin
+18 mai
+18 décembre
+29 mai
+13 février
+27 octobre
+3 décembre
+28 septembre
+28 septembre
+28 septembre
+7 avril
+17 juillet
+13 juillet
+17 octobre
+22 janvier
+29 mars
+18 mai
+30 septembre
 27 janvier
 15 mai
-Royaume-Uni
-Akrotiri et Dhekelia,
-Anguilla, Bermudes,
-Gibraltar, Iles Cayman,
-Iles Falkland et dépendances,
-Ile de Man, Iles Pitcairn
-(Henderson, Ducie et Oeno),
-Iles Turques et Caïques,
-Iles Vierges britanniques,
-Jersey, Montserrat,
-Sainte-Hélène et dépendances, Territoire antarctique
-britannique, Territoire
-britannique de l’Océan
 15 mai
-indien,
-Guernesey
+15 mai
+15 mai
+15 mai
 30 août
-Russie
-18 juin
-Rwanda
-11 octobre
-Saint-Kitts-et-Nevis
-10 août
-Saint-Vincent-et-les Grenadines 2 décembre
-Sainte-Lucie
-28 juillet
-Samoa
-21 décembre
-Sao Tomé-et-Principe
-19 novembre
-Sénégal
-19 mars
-Serbie-et-Monténégro
-12 mars
-22
+15 mai
+15 mai
 
-Entrée en vigueur
-
+1994 A
+1993 A
+1993 A
+2001 A
+1994 A
+1993 A
+1992 A
+1988 A
+2003 A
+1986
+1987
 1999 A
 1988 A
 1993 A
@@ -1758,7 +1720,7 @@ Entrée en vigueur
 1988
 1988
 1989
-1991
+1991 A
 1990 A
 1988 A
 1996 A
@@ -1767,7 +1729,25 @@ Entrée en vigueur
 1993 S
 1993 A
 1987
+1987
+1987
+1987
+1987
+1990
+1987
+1987
 
+8 décembre
+22 février
+19 décembre
+10 février
+4 octobre
+3 juin
+7 janvier
+29 janvier
+21 mars
+22 septembre
+22 septembre
 28 septembre
 22 septembre
 16 août
@@ -1789,7 +1769,41 @@ Entrée en vigueur
 1er janvier
 27 avril
 22 septembre
+22 septembre
+22 septembre
+22 septembre
+22 septembre
+30 août
+22 septembre
+22 septembre
 
+15 mai
+
+1987
+
+22 septembre 1988
+
+15 mai
+
+1987
+
+22 septembre 1988
+
+22
+
+Entrée en vigueur
+
+1994
+1994
+1993
+2002
+1994
+1993
+1993
+1989
+2004
+1988
+1988
 1999
 1988
 1993
@@ -1811,42 +1825,13 @@ Entrée en vigueur
 1993
 1993
 1988
-
-1987
-1990
-1986
-2001 A
-1992 A
-1996 A
-1993 A
-1992 A
-2001 A
-1993 A
-2001 S
-
-22 septembre
-30 août
-22 septembre
-9 janvier
-8 novembre
-2 mars
-26 octobre
-21 mars
-17 février
-17 juin
-27 avril
-
+1988
+1988
+1988
 1988
 1990
 1988
-2002
-1992
-1997
-1993
-1993
-2002
-1993
-1992
+1988
 
 0.814.02
 
@@ -1856,96 +1841,166 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
+
+Iles Turques et Caïques
+15 mai
+Iles Vierges britanniques
+15 mai
+Jersey
+15 mai
+Montserrat
+15 mai
+Sainte-Hélène et dépendances
+(Ascension et Tristan
+da Cunha)
+15 mai
+Territoire antarctique britannique 15 mai
+Territoire britannique de l'Océan
+Indien
+15 mai
+Russie
+18 juin
+Rwanda
+11 octobre
+Sainte-Lucie
+28 juillet
+Saint-Kitts-et-Nevis
+10 août
+Saint-Marin
+23 avril
+Saint-Siège*
+5 mai
+Saint-Vincent-et-les Grenadines
+2 décembre
+Salomon, Iles
+17 juin
+Samoa
+21 décembre
+Sao Tomé-et-Principe
+19 novembre
+Sénégal
+19 mars
+Serbie
+12 mars
+Seychelles
+6 janvier
+Sierra Leone
+29 août
+Singapour
+5 janvier
+Slovaquie
+28 mai
+Slovénie
+6 juillet
+Somalie
+1er août
+Soudan
+29 janvier
+Sri Lanka
+15 décembre
+Suède*
+26 novembre
+Suisse
+17 décembre
+Suriname
+14 octobre
+Swaziland
+10 novembre
+Syrie
+12 décembre
+Tadjikistan
+6 mai
+Tanzanie
+7 avril
+Tchad
+18 mai
+Thaïlande
+7 juillet
+Togo
+25 février
+Tonga
+29 juillet
+Trinité-et-Tobago
+28 août
+Tunisie
+25 septembre
+Turkménistan
+18 novembre
 
 Entrée en vigueur
 
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède*
-Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Tuvalu
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
+1987
+1987
+1987
+1987
 
-6 janvier
-1993 A
-29 août
+22 septembre
+22 septembre
+22 septembre
+22 septembre
+
+1988
+1988
+1988
+1988
+
+1987
+1987
+
+22 septembre 1988
+22 septembre 1988
+
+1987
+1986
 2001 A
-5 janvier
+1993 A
+1992 A
+2009 A
+2008 A
+1996 A
+1993 A
+1992 A
+2001 A
+1993 A
+2001 S
+1993 A
+2001 A
 1989 A
-28 mai
 1993 S
-6 juillet
 1992 S
 2001 A
-1er août
-29 janvier
 1993 A
-15 décembre 1989 A
-26 novembre 1986
-17 décembre 1987
-14 octobre
-1997 A
-10 novembre 1992 A
-12 décembre 1989 A
-6 mai
-1996 A
-7 avril
-1993 A
-18 mai
 1989 A
-7 juillet
-1989 A
-25 février
-1991 A
-29 juillet
-1998 A
-28 août
-1989 A
-25 septembre 1989 A
-18 novembre 1993 A
-20 septembre 1991 A
-15 juillet
-1993 A
-18 juin
 1986
-27 février
+1987
+1997 A
+1992 A
 1989 A
-21 novembre 1994 A
-1er septembre 1988 A
-26 janvier
-1994 A
-21 février
 1996 A
-24 janvier
-1990 A
-3 novembre 1992 A
+1993 A
+1989 A
+1989 A
+1991 A
+1998 A
+1989 A
+1989 A
+1993 A
 
+22 septembre
+22 septembre
+9 janvier
+26 octobre
+8 novembre
+22 juillet
+3 août
+2 mars
+15 septembre
+21 mars
+17 février
+17 juin
+27 avril
 6 avril
 27 novembre
 5 avril
@@ -1968,6 +2023,85 @@ Zimbabwe
 26 novembre
 24 décembre
 16 février
+
+1988
+1988
+2002
+1993
+1992
+2009
+2008
+1997
+1993
+1993
+2002
+1993
+1992
+1993
+2001
+1989
+1993
+1991
+2001
+1993
+1990
+1988
+1988
+1998
+1993
+1990
+1996
+1993
+1989
+1989
+1991
+1998
+1989
+1989
+1994
+23
+
+0.814.02
+
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+20 septembre 1991 A
+15 juillet
+1993 A
+18 juin
+1986
+27 février
+1989 A
+21 novembre 1994 A
+1er septembre 1988 A
+26 janvier
+1994 A
+21 février
+1996 A
+24 janvier
+1990 A
+3 novembre 1992 A
+
 19 décembre
 13 octobre
 22 septembre
@@ -1980,34 +2114,16 @@ Zimbabwe
 1er février
 
 *
+
 a
 
 b
 
 c
+d
 
-1993
-2001
-1989
-1993
-1991
-2001
-1993
-1990
-1988
-1988
-1998
-1993
-1990
-1996
-1993
-1989
-1989
-1991
-1998
-1989
-1989
-1994
+24
+
 1991
 1993
 1988
@@ -2019,83 +2135,19 @@ c
 1990
 1993
 
-Déclarations, voir ci-après.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 Du 15 mai 1987 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 15 fév. 1994 au 19 déc. 1999, la Convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
-est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la Convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
-A la date de l’adhésion de Nioué et des Iles Cook à la Convention, la déclaration
+Du 15 fév. 1994 au 19 déc. 1999, la Convention était applicable à Macao sur la base d'une
+déclaration d'extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+A la date de l'adhésion de Nioué et des Iles-Cook à la Convention la déclaration
 territoriale de la Nouvelle-Zélande est devenue caduque.
-
-23
-
-0.814.02
-
-Protection de l’équilibre écologique
-
-Déclarations
-Finlande
-En référence à l’art. 11, par. 3, de la convention, la Finlande déclare qu’elle accepte
-comme obligatoires les deux modes de règlement des différends qui ont été prévus.
-Norvège
-La Norvège accepte de considérer comme obligatoires les modes de règlement des
-différends décrits dans les al. a) et b) du par. 3 de l’art. 11 de la convention:
-a)
-
-l’arbitrage conformément à la procédure qui sera adoptée par la Conférence
-des Parties à sa première session ordinaire ou
-
-b)
-
-soumission du différend à la Cour internationale de Justice.
-
-Pays-Bas
-Conformément à l’art. 11, par. 3, de la convention, le Royaume des Pays-Bas accepte de considérer comme obligatoires pour le règlement d’un différend non résolu
-conformément à l’art. 11, par. 1 ou par. 2, de la convention les deux modes de règlement des différends ci-après:
-a)
-
-l’arbitrage conformément à la procédure qui sera adoptée par la Conférence
-des Parties à sa première session ordinaire;
-
-b)
-
-la soumission du différend à la Cour internationale de Justice.
-
-Suède
-La Suède accepte de considérer comme obligatoire le mode de règlement ci-après:
-Soumission du différend à la Cour internationale de Justice (art. 11, par. 3 b).
-Le Gouvernement suédois a toutefois l’intention de considérer également comme
-obligatoire le mode de règlement ci-après:
-Arbitrage, conformément à la procédure qui sera adoptée par la Conférence des Parties, à sa première session ordinaire (art. 11, par. 3 a).
-La Suède attendra toutefois pour faire une déclaration sur ce dernier point que la
-procédure d’arbitrage ait été adoptée par la Conférence des Parties, à sa première
-session ordinaire.
-Communauté économique européenne
-1. Au nom de la Communauté économique européenne, il est déclaré, par ces présentes, que ladite Communauté peut accepter l’arbitrage comme un mode de règlement dans les conditions de la Convention de Vienne pour la protection de la couche
-d’ozone.
-Elle ne peut accepter la soumission d’aucun différend à la Cour internationale de
-justice.
-
-24
-
-Protection de la couche d’ozone
-
-0.814.02
-
-2. Compte tenu des procédures habituelles de la Communauté européenne, la participation financière de la Communauté à la Convention de Vienne pour la protection
-de la couche d’ozone et au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone ne peut entraîner pour la Communauté des dépenses autres que celles relatives aux frais administratifs, ces dépenses ne pouvant dépasser
-2,5 pour cent du total des frais administratifs.
-
-25
-
-0.814.02
-
-26
-
-Protection de l’équilibre écologique
+Pour le Royaume en Europe.

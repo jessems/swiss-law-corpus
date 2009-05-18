@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (mit Anlagen)"
 lang: "de"
-version: "2005-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20050512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20050512-de-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20090519/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20090519-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Dezember 1987
 In Kraft getreten für die Schweiz am 22. September 1988
 
-(Stand am 7. Juni 2005)
+(Stand am 19. Mai 2009)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -161,8 +161,8 @@ physikalische und chemische Vorgänge, welche die Ozonschicht beeinflussen könn
 
 b.
 
-Auswirkungen auf die menschliche Gesundheit und andere biologische
-Auswirkungen, die durch Veränderungen der Ozonschicht bedingt sind, insbesondere solche, die durch Änderungen der Sonnenstrahlung im ultravioletten Bereich, die biologisch wirksam ist (UV-B), hervorgerufen werden;
+Auswirkungen auf die menschliche Gesundheit und andere biologische Auswirkungen, die durch Veränderungen der Ozonschicht bedingt sind, insbesondere solche, die durch Änderungen der Sonnenstrahlung im ultravioletten
+Bereich, die biologisch wirksam ist (UV-B), hervorgerufen werden;
 
 c.
 
@@ -212,7 +212,8 @@ nicht preisgegeben werden, und fasst sie zusammen, um ihre Vertraulichkeit zu
 schützen, bevor sie allen Vertragsparteien zur Verfügung gestellt werden.
 2. Die Vertragsparteien arbeiten im Einklang mit ihren innerstaatlichen Gesetzen,
 sonstigen Vorschriften und Gepflogenheiten sowie unter Berücksichtigung insbesondere der Bedürfnisse der Entwicklungsländer zusammen, um unmittelbar oder
-über zuständige internationale Stellen die Entwicklung und Weitergabe von Technologie und Kenntnissen zu fördern. Diese Zusammenarbeit erfolgt insbesondere durch
+über zuständige internationale Stellen die Entwicklung und Weitergabe von Technologie und Kenntnissen zu fördern. Diese Zusammenarbeit erfolgt insbesondere
+durch
 a.
 
 Erleichterung des Erwerbs alternativer Technologie durch andere Vertragsparteien;
@@ -236,7 +237,6 @@ Art. 5
 
 Die Vertragsparteien übermitteln der nach Artikel 6 eingesetzten Konferenz der
 Vertragsparteien über das Sekretariat Informationen über die von ihnen zur Durchführung dieses Übereinkommens und der Protokolle, deren Vertragspartei sie sind,
-
 4
 
 Schutz der Ozonschicht
@@ -249,8 +249,8 @@ Art. 6
 Konferenz der Vertragsparteien
 
 1. Hiermit wird eine Konferenz der Vertragsparteien eingesetzt. Die erste Tagung
-der Konferenz der Vertragsparteien wird von dem nach Artikel 7 vorläufig bestimmten Sekretariat spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens einberufen. Danach finden ordentliche Tagungen der Konferenz der Vertragsparteien in
-regelmässigen Abständen statt, die von der Konferenz auf ihrer ersten
+der Konferenz der Vertragsparteien wird von dem nach Artikel 7 vorläufig bestimmten Sekretariat spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens
+einberufen. Danach finden ordentliche Tagungen der Konferenz der Vertragsparteien in regelmässigen Abständen statt, die von der Konferenz auf ihrer ersten
 Tagung festgelegt werden.
 2. Ausserordentliche Tagungen der Konferenz der Vertragsparteien finden statt,
 wenn es die Konferenz für notwendig erachtet oder eine Vertragspartei schriftlich
@@ -329,8 +329,8 @@ Beobachter vertreten lassen. Jede Stelle, national oder international, staatlich
 nichtstaatlich, die auf Gebieten im Zusammenhang mit dem Schutz der Ozonschicht
 fachlich befähigt ist und dem Sekretariat ihren Wunsch mitgeteilt hat, sich auf einer
 Tagung der Konferenz der Vertragsparteien als Beobachter vertreten zu lassen, kann
-zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der
-von der Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
+zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen
+der von der Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
 Art. 7
 
 Sekretariat
@@ -494,8 +494,7 @@ sofern die Parteien nichts anderes vereinbaren.
 5. Eine Vergleichskommission wird auf Antrag einer der Streitparteien gebildet. Die
 Kommission setzt sich aus einer gleichen Anzahl von durch jede der betroffenen
 Parteien bestellten und einem von den durch jede Partei bestellten Mitgliedern
-gemeinsam gewählten Vorsitzenden zusammen. Die Kommission fällt einen endgültigen Spruch mit empfehlender Wirkung, den die Parteien nach Treu und Glauben
-berücksichtigen.
+gemeinsam gewählten Vorsitzenden zusammen. Die Kommission fällt einen endgültigen Spruch mit empfehlender Wirkung, den die Parteien nach Treu und Glauben berücksichtigen.
 6. Dieser Artikel findet auf jedes Protokoll Anwendung, sofern in dem betreffenden
 Protokoll nichts anderes vorgesehen ist.
 Art. 12
@@ -546,9 +545,9 @@ Art. 15
 Stimmrecht
 
 1. Jede Vertragspartei dieses Übereinkommens oder eines Protokolls hat eine Stimme.
-2. Unbeschadet des Absatzes 1 üben die Organisationen der regionalen Wirtschaftsintegration in Angelegenheiten ihrer Zuständigkeit ihr Stimmrecht mit der Anzahl
-von Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien des Übereinkommens oder des betreffenden Protokolls sind. Diese Organisationen üben ihr Stimmrecht nicht aus, wenn ihre Mitgliedstaaten ihr Stimmrecht
-ausüben, und umgekehrt.
+2. Unbeschadet des Absatzes 1 üben die Organisationen der regionalen Wirtschaftsintegration in Angelegenheiten ihrer Zuständigkeit ihr Stimmrecht mit der
+Anzahl von Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien des Übereinkommens oder des betreffenden Protokolls sind. Diese
+Organisationen üben ihr Stimmrecht nicht aus, wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
 
 10
 
@@ -574,9 +573,8 @@ Inkrafttreten
 neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der elften Urkunde über die
 Ratifikation, Annahme oder Genehmigung des Protokolls oder über den Beitritt dazu
 in Kraft.
-3. Für jede Vertragspartei, die nach der Hinterlegung der zwanzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde das Übereinkommen ratifiziert, annimmt oder genehmigt oder ihm beitritt, tritt das Übereinkommen am
-neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch die betreffende Vertragspartei in
-Kraft.
+3. Für jede Vertragspartei, die nach der Hinterlegung der zwanzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde das Übereinkommen ratifiziert, annimmt oder genehmigt oder ihm beitritt, tritt das Übereinkommen am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunde durch die betreffende Vertragspartei in Kraft.
 4. Jedes Protokoll tritt, sofern in dem Protokoll nichts anderes vorgesehen ist, für
 eine Vertragspartei, die das Protokoll nach dem Inkrafttreten gemäss Absatz 2 ratifiziert, annimmt oder genehmigt oder ihm beitritt, am neunzigsten Tag nach dem
 Zeitpunkt in Kraft, zu dem diese Vertragspartei ihre Ratifikations-, Annahme-,
@@ -597,15 +595,14 @@ Rücktritt
 Depositar gerichtete schriftliche Notifikation vom Übereinkommen zurücktreten.
 2. Sofern in einem Protokoll nichts anderes vorgesehen ist, kann eine Vertragspartei
 des Protokolls jederzeit nach Ablauf von vier Jahren nach dem Zeitpunkt, zu dem
-
+das Protokoll für sie in Kraft getreten ist, durch eine an den Depositar gerichtete
+schriftliche Notifikation vom Protokoll zurücktreten.
 11
 
 0.814.02
 
 Schutz des ökologischen Gleichgewichts
 
-das Protokoll für sie in Kraft getreten ist, durch eine an den Depositar gerichtete
-schriftliche Notifikation vom Protokoll zurücktreten.
 3. Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang der Notifikation
 beim Depositar oder zu einem gegebenenfalls in der Rücktrittsnotifikation genannten späteren Zeitpunkt wirksam.
 4. Eine Vertragspartei, die vom Übereinkommen zurücktritt, gilt auch als von den
@@ -663,6 +660,7 @@ wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Wien am 22. März 1985.
 (Es folgen die Unterschriften)
+
 12
 
 Schutz der Ozonschicht
@@ -691,19 +689,19 @@ a.
 
 Erforschung der Physik und Chemie der Atmosphäre
 i. Aufstellung umfassender theoretischer Modelle: Weiterentwicklung
-von Modellen zur Prüfung der Wechselwirkung zwischen strahlungsbedingten, dynamischen und chemischen Prozessen; Untersuchungen der
-gleichzeitigen Wirkungen verschiedener anthropogener und natürlich
-vorkommender Stoffe auf das Ozon der Atmosphäre; Interpretation von
-Datensätzen, die mit oder ohne Einsatz von Satelliten gewonnen wurden, Auswertung der Trends atmosphärischer und geophysikalischer
-Parameter und Entwicklung von Methoden, durch die Änderungen in
-diesen Parametern bestimmten Ursachen zugeordnet werden können;
+von Modellen zur Prüfung der Wechselwirkung zwischen strahlungsbedingten, dynamischen und chemischen Prozessen; Untersuchungen
+der gleichzeitigen Wirkungen verschiedener anthropogener und natürlich vorkommender Stoffe auf das Ozon der Atmosphäre; Interpretation
+von Datensätzen, die mit oder ohne Einsatz von Satelliten gewonnen
+wurden, Auswertung der Trends atmosphärischer und geophysikalischer Parameter und Entwicklung von Methoden, durch die Änderungen in diesen Parametern bestimmten Ursachen zugeordnet werden
+können;
 ii. Laboruntersuchungen von Reaktionskonstanten, Absorptionsquerschnitten und Reaktionsmechanismen chemischer und photochemischer
 Vorgänge in der Troposphäre und Stratosphäre; spektroskopische Daten
 zur Unterstützung von Feldmessungen in allen relevanten Spektralbereichen;
-iii. Feldmessungen: Konzentrationen und Flüsse der wichtigsten Ausgangsgase sowohl natürlichen als auch anthropogenen Ursprungs; Untersuchungen über die Dynamik der Atmosphäre; gleichzeitige Messungen photochemisch im Zusammenhang stehender Stoffe bis hinunter
-zur planetarischen Grenzschicht unter Verwendung von Instrumenten
-zur Messung an Ort und Stelle und zur Fernerkundung; Vergleich verschiedener Messfühler, einschliesslich koordinierter Korrelationsmessungen für durch Satelliten beförderte Instrumente; dreidimensionale
-Verteilungen der wichtigsten atmosphärischen Spurenstoffe, des spektral aufgelösten solaren Strahlungsflusses und meteorologischer Parameter;
+iii. Feldmessungen: Konzentrationen und Flüsse der wichtigsten Ausgangsgase sowohl natürlichen als auch anthropogenen Ursprungs; Untersuchungen über die Dynamik der Atmosphäre; gleichzeitige Messungen
+photochemisch im Zusammenhang stehender Stoffe bis hinunter zur
+planetarischen Grenzschicht unter Verwendung von Instrumenten zur
+Messung an Ort und Stelle und zur Fernerkundung; Vergleich verschiedener Messfühler, einschliesslich koordinierter Korrelationsmessungen
+für durch Satelliten beförderte Instrumente; dreidimensionale Verteilungen der wichtigsten atmosphärischen Spurenstoffe, des spektral aufgelösten solaren Strahlungsflusses und meteorologischer Parameter;
 13
 
 0.814.02
@@ -785,12 +783,9 @@ Kohlenstoffverbindungen
 i. Kohlenmonoxid (CO)
 Kohlenmonoxid hat bedeutende natürliche und anthropogene Quellen;
 es wird angenommen, dass es eine grosse unmittelbare Rolle in der troposphärischen Photochemie und eine mittelbare Rolle in der stratosphärischen Photochemie spielt;
-ii.
-
-Kohlendioxid (CO2)
+ii. Kohlendioxid (CO2)
 Kohlendioxid hat bedeutende natürliche und anthropogene Quellen; es
 wirkt auf das Ozon der Stratosphäre durch Beeinflussung des thermischen Profils der Atmosphäre;
-
 iii. Methan (CH4)
 Methan hat sowohl natürliche als auch anthropogene Quellen; es wirkt
 sowohl auf das Ozon der Troposphäre als auch auf das der Stratosphäre;
@@ -805,6 +800,9 @@ iv. Nicht-Methan-Kohlenwasserstoffe
 Nicht-Methan-Kohlenwasserstoffe, die aus einer Vielzahl chemischer
 Verbindungen bestehen, haben sowohl natürliche als auch anthropogene Quellen; sie spielen eine unmittelbare Rolle in der troposphärischen Photochemie und eine mittelbare Rolle in der stratosphärischen
 Photochemie.
+
+16
+
 b.
 
 Stickstoffverbindungen
@@ -812,7 +810,12 @@ i. Distickstoffoxid (N2O)
 Beim N2O sind die natürlichen Quellen vorherrschend, doch werden
 anthropogene Beiträge immer wichtiger. Distickstoffoxid ist die primäre Quelle von stratosphärischem NOx, das bei der Begrenzung des
 Ozongehalts der Stratosphäre eine wesentliche Rolle spielt;
-ii.
+ii. Stickstoffoxide (NOx)
+Bodenquellen von NOx spielen eine grössere unmittelbare Rolle nur in
+photochemischen Vorgängen der Troposphäre und eine mittelbare Rolle
+in der stratosphärischen Photochemie, während Einbringung von NOx
+in der Nähe der Tropopause unmittelbar zu einer Änderung im oberen
+troposphärischen und stratosphärischen Ozon führen kann.
 
 c.
 
@@ -823,23 +826,12 @@ z. B. CCl4, CCl3F (R 11), CCl2F2 (R 12), C2C13F3 (R 113), C2Cl2F4
 Vollständig halogenierte Alkane sind anthropogenen Ursprungs und
 wirken als Quelle von ClOx, das in der Photochemie des Ozons eine
 wichtige Rolle spielt, insbesondere im Höhenbereich von 30 bis 50 Kilometer.
-ii.
-
-d.
-
-16
-
-Stickstoffoxide (NOx)
-Bodenquellen von NOx spielen eine grössere unmittelbare Rolle nur in
-photochemischen Vorgängen der Troposphäre und eine mittelbare Rolle
-in der stratosphärischen Photochemie, während Einbringung von NOx
-in der Nähe der Tropopause unmittelbar zu einer Änderung im oberen
-troposphärischen und stratosphärischen Ozon führen kann.
-
-Partiell halogenierte Alkane,
+ii. Partiell halogenierte Alkane,
 z. B. CH3Cl, CHClF2 (R 22), CH3CCl3, CHCl2F (R 21)
 Die Quellen von CH3Cl sind natürlich, während die anderen oben genannten partiell halogenierten Alkane anthropogenen Ursprungs sind.
 Diese Gase wirken auch als Quelle des stratosphärischen ClOx.
+
+d.
 
 Bromverbindungen
 Vollständig halogenierte Alkane,
@@ -847,24 +839,21 @@ z. B. CBrF3
 Diese Gase sind anthropogenen Ursprungs und wirken als Quelle von
 BrOx, das sich ähnlich verhält wie ClOx.
 
-Schutz der Ozonschicht
-
 e.
-
-0.814.02
 
 Wasserstoffverbindungen
 i. Wasserstoff (H2)
 Wasserstoff, der natürlichen oder anthropogenen Ursprungs sein kann,
 spielt in der stratosphärischen Photochemie eine geringe Rolle.
+
+Schutz der Ozonschicht
+
 ii.
 
+0.814.02
+
 Wasser (H2O)
-Wasser, das natürlichen Ursprungs ist, spielt eine wesentliche Rolle
-sowohl in der troposphärischen als auch in der stratosphärischen
-Photochemie. Lokale Quellen von Wasserdampf in der Stratosphäre
-schliessen die Oxidation von Methan und in geringem Umfang von
-Wasserstoff ein.
+Wasser, das natürlichen Ursprungs ist, spielt eine wesentliche Rolle sowohl in der troposphärischen als auch in der stratosphärischen Photochemie. Lokale Quellen von Wasserdampf in der Stratosphäre schliessen die Oxidation von Methan und in geringem Umfang von Wasserstoff ein.
 
 17
 
@@ -970,7 +959,7 @@ Methoden und Bedingungen der Lizenzvergabe und Verfügbarkeit von Patenten in be
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 12. Mai 2005
+Geltungsbereich am 19. Mai 20093
 Vertragsstaaten
 
 Ratifikation
@@ -978,12 +967,13 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra*
 Angola
 Antigua und Barbuda
 Äquatorialguinea
@@ -1018,9 +1008,6 @@ Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
 
 17. Juni
 2004 B
@@ -1030,6 +1017,8 @@ Dschibuti
 1999 B
 20. Oktober
 1992 B
+26. Januar
+2009 B
 17. Mai
 2000 B
 3. Dezember 1992 B
@@ -1089,12 +1078,6 @@ Dschibuti
 1993 B
 29. September 1988
 30. September 1988
-31. März
-1993 B
-18. Mai
-1993 B
-30. Juli
-1999 B
 
 15. September 2004
 22. September 1988
@@ -1102,6 +1085,8 @@ Dschibuti
 2000
 18. Januar
 1993
+26. April
+2009
 15. August
 2000
 3. März
@@ -1158,14 +1143,13 @@ Dschibuti
 1993
 28. Dezember 1988
 29. Dezember 1988
-29. Juni
-1993
-16. August
-1993
-28. Oktober
-1999
+
+3
 
 20
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.814.02
 
@@ -1178,6 +1162,9 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Dominica
+Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -1198,9 +1185,11 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -1217,23 +1206,31 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
 
+31. März
+18. Mai
+30. Juli
 10. April
 2. Oktober
 10. März
 17. Oktober
 
-In-Kraft-Treten
+Inkrafttreten
 
+1993 B
+1993 B
+1999 B
 1990 B
 1992 B
 2005 B
 1996 B
 
+29. Juni
+1993
+16. August
+1993
+28. Oktober
+1999
 9. Juli
 1990
 31. Dezember 1992
@@ -1267,12 +1264,16 @@ In-Kraft-Treten
 1993 B
 29. März
 2000 B
+5. Mai
+2008 B
 14. Oktober
 1993 B
 18. März
 1991 B
 26. Juni
 1992 B
+25. Juni
+2008 B
 3. Oktober
 1990 B
 15. September 1988 B
@@ -1301,14 +1302,6 @@ In-Kraft-Treten
 22. Januar
 1996 B
 9. November 1988 B
-31. Mai
-2000 B
-7. Januar
-1993 B
-16. Juli
-1990 B
-31. Oktober
-1994 B
 
 15. Januar
 1989
@@ -1335,11 +1328,14 @@ In-Kraft-Treten
 10. November 1993
 27. Juni
 2000
+3. August
+2008
 12. Januar
 1994
 16. Juni
 1991
 24. September 1992
+23. September 2008
 1. Januar
 1991
 14. Dezember 1988
@@ -1363,15 +1359,6 @@ In-Kraft-Treten
 1996
 7. Februar
 1989
-29. August
-2000
-7. April
-1993
-14. Oktober
-1990
-29. Januar
-1995
-
 21
 
 0.814.02
@@ -1385,8 +1372,12 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -1419,6 +1410,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1426,11 +1418,15 @@ Nauru
 Nepal
 Neuseelandc
 Nicaragua
-Niederlande*
-Aruba
-Niederländische Antillen
-Niger
 
+31. Mai
+2000 B
+7. Januar
+1993 B
+16. Juli
+1990 B
+31. Oktober
+1994 B
 16. November 1994 B
 30. November 1994 B
 24. Januar
@@ -1487,6 +1483,8 @@ Niger
 1993 B
 7. März
 1996 B
+23. Oktober
+2006 N
 9. September 1994 B
 24. November 1993 B
 20. September 1993 B
@@ -1497,12 +1495,15 @@ Niger
 1987
 5. März
 1993 B
-28. September 1988
-28. September 1988
-28. September 1988
-9. Oktober
-1992 B
 
+29. August
+2000
+7. April
+1993
+14. Oktober
+1990
+29. Januar
+1995
 14. Februar
 1995
 28. Februar
@@ -1559,6 +1560,8 @@ Niger
 1993
 5. Juni
 1996
+3. Juni
+2006
 8. Dezember 1994
 22. Februar
 1994
@@ -1569,11 +1572,6 @@ Niger
 1994
 22. September 1988
 3. Juni
-1993
-27. Dezember 1988
-27. Dezember 1988
-27. Dezember 1988
-7. Januar
 1993
 
 22
@@ -1589,8 +1587,12 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Niederlanded
+Aruba
+Niederländische Antillen
+Niger
 Nigeria
 Niue
 Norwegen*
@@ -1609,6 +1611,7 @@ Ruanda
 Rumänien
 Russland
 Salomoninseln
+San Marino
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
@@ -1619,6 +1622,7 @@ Saudi-Arabien
 Schweden*
 Schweiz
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1629,12 +1633,12 @@ Somalia
 Spanien
 Sri Lanka
 Südafrika
-Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
 
+28. September 1988
+28. September 1988
+28. September 1988
+9. Oktober
+1992 B
 31. Oktober
 1988 B
 22. Dezember 2003 B
@@ -1667,6 +1671,8 @@ Tadschikistan
 1986
 17. Juni
 1993 B
+23. April
+2009 B
 10. August
 1992 B
 28. Juli
@@ -1682,6 +1688,8 @@ Tadschikistan
 17. Dezember 1987
 19. März
 1993 B
+12. März
+2001 N
 6. Januar
 1993 B
 29. August
@@ -1700,15 +1708,12 @@ Tadschikistan
 15. Dezember 1989 B
 15. Januar
 1990 B
-29. Januar
-1993 B
-14. Oktober
-1997 B
-10. November 1992 B
-12. Dezember 1989 B
-6. Mai
-1996 B
 
+27. Dezember 1988
+27. Dezember 1988
+27. Dezember 1988
+7. Januar
+1993
 29. Januar
 1989
 21. März
@@ -1740,6 +1745,8 @@ Tadschikistan
 1993
 22. September 1988
 15. September 1993
+22. Juli
+2009
 8. November 1992
 26. Oktober
 1993
@@ -1757,6 +1764,8 @@ Tadschikistan
 22. September 1988
 17. Juni
 1993
+27. April
+1992
 6. April
 1993
 27. November 2001
@@ -1776,17 +1785,6 @@ Tadschikistan
 1990
 15. April
 1990
-29. April
-1993
-12. Januar
-1998
-8. Februar
-1993
-12. März
-1990
-4. August
-1996
-
 23
 
 0.814.02
@@ -1800,6 +1798,19 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Sudan
+29. Januar
+1993 B
+Suriname
+14. Oktober
+1997 B
+Swasiland
+10. November 1992 B
+Syrien
+12. Dezember 1989 B
+Tadschikistan
+6. Mai
+1996 B
 Tansania
 7. April
 1993 B
@@ -1867,9 +1878,9 @@ Britische Jungferninseln
 1987
 Britisches Antarktis-Territorium 15. Mai
 1987
-Britisches Territorium im Indi15. Mai
+Britisches Territorium im Indischen Ozean
+15. Mai
 1987
-schen Ozean
 Falkland-Inseln und abhängige
 Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
 15. Mai
@@ -1896,22 +1907,21 @@ Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
 15. Mai
 1987
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-15. Mai
-1987
-Turks- und Caicosinseln
-15. Mai
-1987
-Vereinigte Staaten
-27. August
-1986
 
 24
 
-In-Kraft-Treten
+Inkrafttreten
 
+29. April
+1993
+12. Januar
+1998
+8. Februar
+1993
+12. März
+1990
+4. August
+1996
 6. Juli
 1993
 5. Oktober
@@ -1959,9 +1969,6 @@ In-Kraft-Treten
 22. September 1988
 22. September 1988
 22. September 1988
-22. September 1988
-22. September 1988
-22. September 1988
 
 0.814.02
 
@@ -1969,106 +1976,72 @@ Schutz der Ozonschicht
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Turks- und Caicosinseln
+Vereinigte Staaten
 Vietnam
 Zentralafrikanische Republik
-
-26. Januar
-29. März
-
+Zypern
 *
+
 a
 
 b
 
 c
+d
 
-In-Kraft-Treten
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
 
+15. Mai
+15. Mai
+27. August
+26. Januar
+29. März
+28. Mai
+
+Inkrafttreten
+
+1987
+1987
+1986
 1994 B
 1993 B
+1992
 
+22. September 1988
+22. September 1988
+22. September 1988
 26. April
-27. Juni
-
 1994
+27. Juni
 1993
+26. August
+1992
 
-Vorbehalte und Erkl. siehe hiernach.
-Vom 15. Mai 1987 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserkl. des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 15. Febr. 1994 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
-Ausdehnungserkl. Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau
-eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
-chinesischen Erkl. vom 19. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
-der SAR Macau anwendbar.
-Mit dem Datum des eigenen Beitritts von Niue und den Cook-Inseln zum Übereink. ist
-die Erkl. Neuseelands betreffend diese Hoheitsgebiete hinfällig geworden.
-
-Erklärungen
-Finnland
-In bezug auf Artikel 11, Absatz 3, des Übereinkommens erklärt Finnland, dass es die
-beiden vorgesehenen Mittel der Streitbeilegung als obligatorisch anerkennt.
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa, die Niederländischen Antillen und Aruba.
-In Übereinstimmung mit Artikel 11 Absatz 3 des Übereinkommens ist das Königreich der Niederlande bereit, für eine Streitigkeit, die nicht nach Artikel 11 Absatz 1
-oder 2 des Übereinkommens gelöst wird, die beiden folgenden Mittel der Streitbeilegung als obligatorisch anzuerkennen:
-a)
-
-das Schiedsverfahren nach dem von der Konferenz der Vertragsparteien auf
-ihrer ersten ordentlichen Tagung anzunehmenden Verfahren;
-
-b)
-
-die Vorlage der Streitigkeit an den Internationalen Gerichtshof.
-
-Norwegen
-Norwegen ist bereit, die in den Buchstaben a) und b) des Absatzes 3 des Artikels 11
-des Übereinkommens beschriebenen Mittel der Streitbeilegung als obligatorisch zu
-betrachten:
-a)
-
-das Schiedsverfahren nach dem von der Konferenz der Vertragsparteien auf
-ihrer ersten ordentlichen Tagung anzunehmenden Verfahren oder
-
-b)
-
-Vorlage der Streitigkeit an den Internationalen Gerichtshof.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 15. Mai 1987 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 15. Februar 1994 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember
+1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen
+seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Mit dem Datum des eigenen Beitritts von Niue und den Cook-Inseln zum Übereinkommen ist die Erklärung Neuseelands betreffend diese Hoheitsgebiete hinfällig geworden.
+Für das Königreich in Europa.
 
 25
 
 0.814.02
 
-Schutz des ökologischen Gleichgewichts
-
-Schweden
-Schweden ist bereit, das folgende Mittel der Streitbeilegung als obligatorisch zu
-betrachten:
-Vorlage der Streitigkeit an den Internationalen Gerichtshof (Artikel 11 Absatz 3 b).
-Die schwedische Regierung hat jedoch die Absicht, das folgende Mittel der Streitbeilegung ebenfalls als obligatorisch zu betrachten:
-ein Schiedsverfahren nach dem von der Konferenz der Vertragsparteien auf ihrer
-ersten ordentlichen Tagung anzunehmenden Verfahren (Artikel 11 Absatz 3 a).
-Schweden wird jedoch mit der Abgabe einer Erklärung zum letzten Punkt warten,
-bis das Schiedsverfahren von der Konferenz der Vertragsparteien auf ihrer ersten
-ordentlichen Tagung angenommen worden ist.
-Europäische Wirtschaftsgemeinschaft
-1. Im Namen der Europäischen Wirtschaftsgemeinschaft wird hiermit erklärt, dass
-die Gemeinschaft den Schiedsspruch als ein Mittel zur Beilegung von Streitigkeiten
-nach den Vorschriften des Wiener Übereinkommens zum Schutz der Ozonschicht
-annehmen kann.
-Sie kann nicht akzeptieren, dass ein Streitfall dem Internationalen Gerichtshof
-unterbreitet wird.
-2. Unter Beachtung der Verfahrensvorschriften der Europäischen Gemeinschaft
-kann die finanzielle Beteiligung der Gemeinschaft am Wiener Übereinkommen zum
-Schutz der Ozonschicht und am Montrealer Protokoll über Stoffe, die zu einem
-Abbau der Ozonschicht führen, nur Ausgaben administrativer Natur umfassen. Diese
-Ausgaben dürfen 2,5 Prozent des Totals aller administrativen Kosten nicht übersteigen.
-
 26
+
+Schutz des ökologischen Gleichgewichts
