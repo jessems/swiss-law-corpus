@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/63137/de"
+version: "2009-05-19"
+source: "https://www.lexfind.ch/tolv/63138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "pdf"
 ---
@@ -789,6 +789,15 @@ aufgrund anderer Gesetze eine Ausschreibung vorgesehen ist.
 2 Die Ausschreibung stellt klar, ob Festnahme, Aufenthaltsausforschung oder Überwachung verlangt wird.
 3 Die Ausschreibung ist zu widerrufen, sobald der Ausschreibungsgrund nicht mehr besteht.
 
+Art. 61a
+
+Auffinden vermisster Personen 18
+
+1 Die Kantonspolizei kann ausserhalb eines Strafverfahrens zur Auffindung einer vermissten Person eine auf
+Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
+2 Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post-
+
+und Fernmeldeverkehrs (BÜPF) 19 und § 72 Abs. 3 Ziff. 2 und Abs. 4 StPO 7 .
 Art. 62
 
 Massnahmen auf Ersuchen von Amtsstellen oder Privaten
@@ -833,7 +842,6 @@ wenn sie sich einer freiheitsentziehenden Massnahme durch Flucht entzogen hat;
 2.
 
 zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordnete Wegweisung, Ausweisung,
-
 Landesverweisung oder Auslieferung.
 3 Vorbehalten bleiben polizeiliche Festnahmen aufgrund anderer Gesetze.
 
@@ -913,8 +921,8 @@ Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sichergestellt
 Art. 69
 
 Durchsuchung von Räumen
-1. Voraussetzungen
 
+1. Voraussetzungen
 Die Polizei kann Räume ohne Einwilligung des Berechtigten nur durchsuchen:
 1.
 
@@ -927,8 +935,8 @@ wenn Verdacht besteht, dass sich dort eine Person befindet, die widerrechtlich f
 3.
 
 wenn Verdacht besteht, dass sich dort eine Person oder eine Sache befindet, die festgenommen beziehungsweise
-
 sichergestellt werden darf.
+
 Art. 70
 
 2. Verfahren
@@ -1104,7 +1112,6 @@ Art. 82
 Anwendbarkeit der Verwaltungsrechtspflegeverordnung
 
 Für die Zulassung zur Beschwerde, den Inhalt der Beschwerdeschrift und das Beschwerdeverfahren gelten die
-
 Bestimmungen der Verwaltungsrechtspflegeverordnung 10 über die Beschwerde.
 IX.
 
@@ -1130,7 +1137,7 @@ Art. 84
 Abrufverfahren 16
 
 Die Einwohnerkontrollen geben der Polizei durch ein Abrufverfahren Daten zur Personenidentifikation bei sicherheitsund kriminalpolizeilichen Ermittlungen bekannt.
-Art. 85 -89
+Art. 85 –89
 X.
 
 ... 16
@@ -1298,7 +1305,6 @@ Art. 100
 Vollzug
 
 Der Landrat erlässt auf dem Verordnungsweg die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-
 Art. 101
 
 Rechtskraft
@@ -1375,3 +1381,11 @@ Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kra
 17
 
 NG 232.1
+
+18
+
+Fassung gemäss Landratsbeschluss vom 11. März 2009, A 2009, 389, 948; in Kraft seit 19. Mai 2009
+
+19
+
+SR 780.1
