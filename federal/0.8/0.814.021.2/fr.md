@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2007-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20070905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20070905-fr-pdf-a.pdf"
+version: "2009-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20090519-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 9 octobre 2007)
+(Etat le 5 août 2009)
 
 Art. 1
 
@@ -39,8 +39,7 @@ D. Art. 2, par. 5bis
 Après le par. 5 de l’art. 2 du Protocole, ajouter le paragraphe suivant:
 5bis. Toute Partie qui n’est pas visée par le par. 1 de l’art. 5 peut, pour l’une quelconque ou plusieurs des périodes de réglementation, transférer à une autre Partie une
 partie de son niveau calculé de consommation indiqué à l’art. 2F, à condition que le
-niveau calculé de consommation des substances réglementées figurant dans le
-Groupe I de l’annexe A de la Partie qui reçoit une partie de son niveau calculé de
+niveau calculé de consommation des substances réglementées figurant dans le Groupe I de l’annexe A de la Partie qui reçoit une partie de son niveau calculé de
 consommation n’ait pas excédé 0,25 kilogramme par habitant en 1989 et que le total
 combiné des niveaux calculés de consommation des Parties en cause n’excède pas
 les limites de consommation fixées à l’art. 2F. En cas de transfert de consommation
@@ -83,8 +82,7 @@ trois virgule un pour cent de son niveau calculé de consommation des substances
 
 b)
 
-son niveau calculé de consommation des substances réglementées du
-Groupe I de l’annexe C en 1989.
+son niveau calculé de consommation des substances réglementées du Groupe I de l’annexe C en 1989.
 
 2. Pendant la période de douze mois commençant le 1er janvier 2004 et, ensuite,
 pendant chaque période de douze mois, chacune des Parties veille à ce que son
@@ -761,7 +759,7 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-Champ d'application le 9 octobre 20075
+Champ d'application le 5 août 20095
 Etats parties
 
 Ratification
@@ -774,6 +772,7 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Antigua et Barbuda
 Arabie Saoudite
 Argentine
@@ -794,6 +793,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -805,14 +805,13 @@ Chili
 Chine*
 Hong Kong a
 Macao
-Chypre
-Colombie
 
 17 juin
 13 mars
 25 mai
 31 mai
 28 décembre
+26 janvier
 19 juillet
 1er mars
 20 avril
@@ -833,6 +832,7 @@ Colombie
 11 août
 13 mai
 25 juin
+3 mars
 28 avril
 12 décembre
 18 octobre
@@ -844,8 +844,6 @@ Colombie
 22 avril
 6 juin
 22 avril
-2 juin
-5 août
 
 5
 
@@ -858,6 +856,7 @@ Entrée en vigueur
 2006 A
 2000
 1993
+2009 A
 1993 A
 1993 A
 1995 A
@@ -878,6 +877,7 @@ Entrée en vigueur
 2003 A
 1997 A
 1997
+2009 A
 1999
 1995
 2001
@@ -889,14 +889,13 @@ Entrée en vigueur
 2003 A
 1997
 2003 A
-2003
-1997
 
 15 septembre
 11 juin
 23 août
 29 août
 14 juin
+26 avril
 14 juin
 14 juin
 19 juillet
@@ -917,6 +916,7 @@ Entrée en vigueur
 9 novembre
 11 août
 23 septembre
+1er juin
 27 juillet
 11 mars
 16 janvier
@@ -928,14 +928,13 @@ Entrée en vigueur
 21 juillet
 1er juillet
 21 juillet
-31 août
-3 novembre
 
 2004
 2001
 2006
 2000
 1994
+2009
 1994
 1994
 1995
@@ -956,6 +955,7 @@ Entrée en vigueur
 2003
 1997
 1997
+2009
 1999
 1996
 2002
@@ -967,11 +967,9 @@ Entrée en vigueur
 2003
 1997
 2003
-2003
-1997
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.814.021.2
 
@@ -979,6 +977,15 @@ Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal 
 
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Chypre
+Colombie
 Communauté européenne
 CE/UE/CEE /
 Comores
@@ -988,8 +995,10 @@ Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
+Croatie
 Cuba
 Danemark*
+Iles Féroé
 Djibouti
 Dominique
 Egypte
@@ -1004,6 +1013,7 @@ Fidji
 Finlande
 France
 Gabon
+Gambie
 Géorgie
 Ghana
 Grèce
@@ -1017,16 +1027,18 @@ Honduras
 Hongrie
 Iles Cook
 Iles Marshall
-Iles Salomon
-Inde
-Indonésie
-Iran
-Irlande
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+2 juin
+5 août
+
+2003
+1997
+
+31 août
+3 novembre
+
+2003
+1997
 
 20 novembre
 2 décembre
@@ -1036,8 +1048,10 @@ succession (S)
 2 décembre
 11 novembre
 8 octobre
+11 février
 19 octobre
 21 décembre
+24 octobre
 30 juillet
 7 mars
 28 juin
@@ -1052,6 +1066,7 @@ succession (S)
 16 novembre
 3 janvier
 4 décembre
+30 avril
 12 juillet
 9 avril
 30 janvier
@@ -1065,13 +1080,6 @@ succession (S)
 17 mai
 22 décembre
 24 mai
-17 août
-3 mars
-10 décembre
-4 août
-16 avril
-
-Entrée en vigueur
 
 1995
 2002 A
@@ -1081,8 +1089,10 @@ Entrée en vigueur
 1994
 1998
 2003
+1997
 1998
 1993
+2007
 1999 A
 2006 A
 1994
@@ -1097,6 +1107,7 @@ Entrée en vigueur
 1993
 1996
 2000 A
+2008
 2000 A
 2001
 1995
@@ -1110,11 +1121,6 @@ Entrée en vigueur
 1994 A
 2003 A
 1993 A
-1999 A
-2003 A
-1998 A
-1997
-1996
 
 18 février
 2 mars
@@ -1124,8 +1130,10 @@ Entrée en vigueur
 2 mars
 9 février
 6 janvier
+12 avril
 17 janvier
 14 juin
+24 octobre
 28 octobre
 5 juin
 26 septembre
@@ -1140,6 +1148,7 @@ Entrée en vigueur
 14 juin
 2 avril
 4 mars
+29 juillet
 10 octobre
 8 juillet
 30 avril
@@ -1153,11 +1162,6 @@ Entrée en vigueur
 15 août
 21 mars
 14 juin
-15 novembre
-1er juin
-10 mars
-2 novembre
-15 juillet
 
 1996
 2003
@@ -1167,8 +1171,10 @@ Entrée en vigueur
 1995
 1999
 2004
+1997
 1999
 1994
+2007
 1999
 2006
 1994
@@ -1183,6 +1189,7 @@ Entrée en vigueur
 1994
 1996
 2001
+2008
 2000
 2001
 1995
@@ -1196,11 +1203,6 @@ Entrée en vigueur
 1994
 2004
 1994
-1999
-2003
-1999
-1997
-1996
 13
 
 0.814.021.2
@@ -1214,6 +1216,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iles Salomon
+Inde
+Indonésie
+Iran
+Iraq
+Irlande
 Islande
 Israël
 Italie
@@ -1251,13 +1259,13 @@ Monténégro
 Mozambique
 Namibie
 Nauru
-Nicaragua
-Niger
-Nigéria
-Nioué
-Norvège
-Nouvelle-Zélande
 
+17 août
+3 mars
+10 décembre
+4 août
+25 juin
+16 avril
 15 mars
 5 avril
 4 janvier
@@ -1295,17 +1303,17 @@ mars
 9 septembre
 28 juillet
 10 septembre
-13 décembre
-8 octobre
-27 septembre
-22 décembre
-3 septembre
-4 juin
 
 14
 
 Entrée en vigueur
 
+1999 A
+2003 A
+1998 A
+1997
+2008 A
+1996
 1994
 1995
 1995
@@ -1343,13 +1351,13 @@ Entrée en vigueur
 1994 A
 2003
 2004 A
-1999
-1999
-2001
-2003 A
-1993
-1993
 
+15 novembre
+1er juin
+10 mars
+2 novembre
+23 septembre
+15 juillet
 14 juin
 4 juillet
 4 avril
@@ -1387,13 +1395,13 @@ Entrée en vigueur
 8 décembre
 26 octobre
 9 décembre
-12 mars
-6 janvier
-26 décembre
-23 mars
-14 juin
-14 juin
 
+1999
+2003
+1999
+1997
+2008
+1996
 1994
 1995
 1995
@@ -1431,12 +1439,6 @@ Entrée en vigueur
 1994
 2003
 2004
-2000
-2000
-2001
-2004
-1994
-1994
 
 0.814.021.2
 
@@ -1451,6 +1453,12 @@ succession (S)
 
 Entrée en vigueur
 
+Nicaragua
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande
 Tokelau
 Oman
 Ouganda
@@ -1460,12 +1468,13 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas*
+Pays-Bas* b
 Pérou
 Philippines
 Pologne
 Portugal
 Qatar
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -1477,6 +1486,8 @@ Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Marin
+Saint-Siège*
 Saint-Vincent-et-les
 Grenadines
 Samoa
@@ -1485,16 +1496,13 @@ Sénégal
 Serbie
 Seychelles
 Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
 
+13 décembre
+8 octobre
+27 septembre
+22 décembre
+3 septembre
+4 juin
 4 juin
 5 août
 22 novembre
@@ -1510,6 +1518,7 @@ Suriname
 2 octobre
 24 février
 22 janvier
+29 mai
 24 décembre
 18 décembre
 28 novembre
@@ -1521,7 +1530,15 @@ Suriname
 7 janvier
 8 juillet
 24 août
+23 avril
+5 mai
 
+1999
+1999
+2001
+2003 A
+1993
+1993
 1993
 1999 A
 1999 A
@@ -1537,6 +1554,7 @@ Suriname
 1996 A
 1998
 1996 A
+2008
 2001 A
 1996 A
 2000
@@ -1548,7 +1566,15 @@ Suriname
 2004 A
 1998 A
 1999 A
+2009 A
+2008 A
 
+12 mars
+6 janvier
+26 décembre
+23 mars
+14 juin
+14 juin
 14 juin
 3 novembre
 20 février
@@ -1564,6 +1590,7 @@ Suriname
 31 décembre
 25 mai
 21 avril
+27 août
 24 mars
 18 mars
 26 février
@@ -1575,7 +1602,15 @@ Suriname
 6 avril
 6 octobre
 22 novembre
+22 juillet
+3 août
 
+2000
+2000
+2001
+2004
+1994
+1994
 1994
 1999
 2000
@@ -1591,6 +1626,7 @@ Suriname
 1997
 1998
 1996
+2008
 2002
 1997
 2001
@@ -1602,6 +1638,8 @@ Suriname
 2004
 1998
 1999
+2009
+2008
 
 2 décembre
 4 octobre
@@ -1610,15 +1648,6 @@ Suriname
 22 mars
 27 mai
 29 août
-22 septembre
-8 janvier
-13 novembre
-1er août
-2 janvier
-7 juillet
-9 août
-16 septembre
-29 mars
 
 1996 A
 2001
@@ -1627,15 +1656,6 @@ Suriname
 2005 A
 1993
 2001 A
-2000 A
-1998 A
-1998
-2001 A
-2002 A
-1997 A
-1993
-1996
-2006 A
 
 2 mars
 2 janvier
@@ -1644,15 +1664,6 @@ Suriname
 20 juin
 14 juin
 27 novembre
-21 décembre
-8 avril
-11 février
-30 octobre
-2 avril
-5 octobre
-14 juin
-15 décembre
-27 juin
 
 1997
 2002
@@ -1661,15 +1672,6 @@ Suriname
 2005
 1994
 2001
-2000
-1998
-1999
-2001
-2002
-1997
-1994
-1996
-2006
 15
 
 0.814.021.2
@@ -1683,8 +1685,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
@@ -1692,6 +1704,7 @@ Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
@@ -1700,10 +1713,21 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
+Zambie
 Zimbabwe
 
+22 septembre
+8 janvier
+13 novembre
+1er août
+2 janvier
+7 juillet
+9 août
+16 septembre
+29 mars
 16 décembre
 30 novembre
+7 mai
 6 décembre
 30 mai
 1er décembre
@@ -1711,6 +1735,7 @@ Zimbabwe
 26 novembre
 10 juin
 2 février
+28 mars
 10 novembre
 31 août
 4 avril
@@ -1719,14 +1744,31 @@ Zimbabwe
 10 décembre
 26 janvier
 23 avril
+11 octobre
 3 juin
 
 *
 
+a
+
+b
+
+16
+
 Entrée en vigueur
 
+2000 A
+1998 A
+1998
+2001 A
+2002 A
+1997 A
+1993
+1996
+2006 A
 2005 A
 1999 A
+2009 A
 2002
 2001
 1995
@@ -1734,6 +1776,7 @@ Entrée en vigueur
 2003
 1999
 1995 A
+2008 A
 1995
 2000
 2002
@@ -1742,10 +1785,21 @@ Entrée en vigueur
 1997
 1994 A
 2001 A
+2007 A
 1994
 
+21 décembre
+8 avril
+11 février
+30 octobre
+2 avril
+5 octobre
+14 juin
+15 décembre
+27 juin
 16 mars
 28 février
+5 août
 6 mars
 28 août
 29 février
@@ -1753,6 +1807,7 @@ Entrée en vigueur
 24 février
 8 septembre
 3 mai
+26 juin
 8 février
 29 novembre
 3 juillet
@@ -1761,10 +1816,21 @@ Entrée en vigueur
 10 mars
 14 juin
 22 juillet
+9 janvier
 1er septembre
 
+2000
+1998
+1999
+2001
+2002
+1997
+1994
+1996
+2006
 2006
 2000
+2009
 2003
 2001
 1996
@@ -1772,6 +1838,7 @@ Entrée en vigueur
 2004
 1999
 1995
+2008
 1996
 2000
 2002
@@ -1780,17 +1847,17 @@ Entrée en vigueur
 1998
 1994
 2001
+2008
 1994
 
 Réserves et déclarations.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
-être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP),
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base
+Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’amendement est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997
-
-16
+Pour le Royaume en Europe.
