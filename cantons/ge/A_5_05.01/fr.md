@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2008-01-17"
-source: "https://www.lexfind.ch/tolv/172965/fr"
+version: "2009-05-21"
+source: "https://www.lexfind.ch/tolv/172967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -26,16 +26,15 @@ vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 
 vu l’ordonnance du Conseil fédéral du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger, ainsi que la circulaire y relative du Département fédéral des affaires
 étrangères, du 16 octobre 1991;
 vu la loi sur l’exercice des droits politiques, du 15 octobre 1982 (ci-après : loi),
-arrête:
+arrête :
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-1 La chancellerie d'Etat et le département des institutions (7) sont chargés de l’application de la loi et du présent règlement.
-2 Elle collabore avec l’office cantonal de la population (ci-après : office).
+La chancellerie d'Etat et le département des institutions (7) sont chargés de l’application de la loi et du présent règlement.
 
 Chapitre II Rôles électoraux
 Art. 2 Inscription
-1 Les électeurs et électrices (ci-après : électeurs) sont inscrits auprès de l’office.
+1 Les électeurs et électrices (ci-après : électeurs) sont inscrits auprès de l'office cantonal de la population (ci-après : l’office). (9)
 Confirmation
 
 2 Ils reçoivent avant chaque opération électorale une confirmation de leur inscription sous la forme d’une carte de vote qui constitue le rôle électoral.
@@ -50,22 +49,21 @@ Radiation d’office
 
 Chapitre III Dépôt des prises de position et des listes de candidats
 Art. 4 Dispositions générales
-1 Le service des votations et élections (7) fait publier dans la Feuille d’avis officielle les modalités pour le dépôt des prises de position pour les votations et des listes de candidats pour
-les élections.
+1 Le service des votations et élections (ci-après : service) fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour les votations et des listes de
+candidats pour les élections.(9)
 Formules
 
-2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service des votations et élections (ci-après : service) les formules officielles sous forme d’un
-dossier de dépôt.
+2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service les formules officielles sous forme d'un dossier de dépôt. (9)
 3 Les dépôts des prises de position et des listes de candidats doivent s’effectuer exclusivement sur les formules officielles.
 
 Chapitre IV Locaux de vote, date des opérations électorales et heures de scrutin
 Art. 5 Locaux de vote
-1 Le service des votations et élections (7) dispose des bâtiments publics, à l’exception des lieux de culte, pour désigner le local de vote adéquat dans chaque arrondissement électoral.
+1 Le service dispose des bâtiments publics, à l'exception des lieux de culte, pour désigner le local de vote adéquat dans chaque arrondissement électoral. (9)
 2 Cette désignation s’effectue avec l’accord des autorités communales.
 Art. 6 Date des opérations électorales
 Le calendrier annuel probable des opérations électorales fédérales, cantonales et communales est communiqué aux communes.
 Art. 7 Scrutin anticipé
-1 Le scrutin est ouvert par anticipation au service et à l’office durant les 3 semaines qui précèdent le scrutin du lundi au vendredi et de 9 h à 12 h. (2)
+1 Le scrutin est ouvert par anticipation au service durant les 3 semaines qui précèdent le scrutin du lundi au vendredi et de 9 h à 12 h. (9)
 Scrutin normal
 
 2 Le scrutin est ouvert dans tout le canton le dimanche de 10 h à 12 h. (3)
@@ -94,9 +92,9 @@ Lorsqu’une votation cantonale concerne spécifiquement une ou plusieurs commun
 commune une recommandation de vote, accompagnée d’une brève explication.
 
 Chapitre V Publication et affichage
-
 Art. 9 Publication
-Le service des votations et élections (7) fait publier dans la Feuille d’avis officielle :
+
+Le service fait publier dans la Feuille d’avis officielle : (9)
 Prises de position
 
 a) les prises de position régulièrement déposées sur les sujets soumis à votation. Ces derniers sont publiés dans l’ordre suivant :
@@ -108,7 +106,7 @@ Liste des candidats
 b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats au plus tard 8 jours avant le dernier jour
 du scrutin.(8)
 Art. 10 Affichage
-Le service des votations et élections (7) fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs :
+Le service fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs : (9)
 Prises de position
 
 a) les prises de position régulièrement déposées, dans l’ordre suivant :
@@ -137,10 +135,9 @@ Chapitre VI Organisation du scrutin
 Art. 11 Présidence des locaux de vote
 Indemnités
 
-1 Les présidents, vice-présidents et délégués nommés par le service des votations et élections (7) pour diriger et surveiller les opérations électorales peuvent recevoir les indemnités
-suivantes :
+1 Les présidents, vice-présidents et délégués nommés par le service pour diriger et surveiller les opérations électorales peuvent recevoir les indemnités suivantes : (9)
 a) pour les présidents et vice-présidents des locaux de vote, un montant défini par les communes et à leur charge;
-b) pour les délégués du service des votations et élections (7) selon la durée du mandat, de 150 à 500 F à charge du service des votations et élections (7).
+b) pour les délégués du service selon la durée du mandat, de 150 à 500 F à charge du service. (9)
 Limite d’âge
 
 2 La limite d’âge est fixée à 70 ans.
@@ -161,7 +158,7 @@ Exemption d’office
 4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les conseillers d’Etat, les
 magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des conseils administratifs, les maires, les adjoints et les ecclésiastiques, ainsi que les électeurs en
 service public à la date des opérations électorales.
-Art. 13 Délégués désignés par le service des votations et élections (7)
+Art. 13 Délégués désignés par le service(9)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et le vice-président du
 local de vote.
 2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation du département des institutions (7), des membres du service sont désignés pour fonctionner
@@ -178,7 +175,7 @@ Contrôle
 Art. 16 Transmission des votes anticipés et par correspondance
 1 Le vendredi précédant le scrutin, la police livre aux communes, à l’exception de la Ville de Genève, les boîtes grises contenant le matériel électoral et les enveloppes du vote par
 anticipation.
-2 En accord avec le service des votations et élections (7), cette tâche peut être prise en charge par les autorités communales pour l’ensemble des locaux de vote de la commune.
+2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales pour l’ensemble des locaux de vote de la commune. (9)
 Art. 17 Urnes rouges et jaunes
 1 Les urnes rouges et jaunes doivent être scellées par la présidence du local de vote avant l’ouverture du scrutin.
 2 Seul le clapet supérieur de l’urne rouge et jaune doit être ouvert pendant le scrutin. (5)
@@ -197,8 +194,8 @@ Art. 19 Bulletins électoraux
 officiel conformément à la directive concernant l’impression des bulletins électoraux éditée par le service à chaque élection.(8)
 
 Chapitre IX Exercice du droit de vote
-
 Section 1 Carte de vote
+
 Art. 20 Carte de vote
 1 Les pouvoirs publics expédient à chaque électeur une carte de vote ainsi que le matériel électoral nécessaire pour prendre part aux opérations électorales.
 Obligatoire
@@ -206,7 +203,7 @@ Obligatoire
 2 Nul ne peut exercer son droit de vote s’il n’est pas titulaire de sa carte de vote.
 Duplicata
 
-3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès de l’office pendant les heures de bureau et les heures de scrutin. (2)
+3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les heures de bureau et les heures de scrutin. (9)
 
 Section 2 Vote par correspondance
 Art. 21 Vote par correspondance
@@ -291,43 +288,69 @@ d) blancs;
 e) nuls.
 
 Chapitre XI Participation de l’Etat aux frais électoraux
-
 Art. 32 Montants
 1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent les conditions fixées par
+
 la loi, est fixée comme suit :
-a) élections fédérales
+a)
+
+élections fédérales
 
 10 000 F
 
-b) élections cantonales autres que celles des magistrats du pouvoir judiciaire et des juges prud’hommes 10 000 F
-c) élections des magistrats du pouvoir judiciaire
+b)
+
+élections cantonales autres que celles des magistrats du pouvoir judiciaire et des juges prud’hommes
+
+10 000 F
+
+c)
+
+élections des magistrats du pouvoir judiciaire
 
 2 000 F
 
-d) élections des juges prud’hommes des groupes employeurs et salariés :
+d)
+
+élections des juges prud’hommes des groupes employeurs et salariés :
 1° jusqu’à 500 électeurs
-2° de 501 à 1 000 électeurs
-3° de 1 001 à 5 000 électeurs
-4° plus de 5 000 électeurs
 
 300 F
+
+2° de 501 à 1 000 électeurs
+
 400 F
+
+3° de 1 001 à 5 000 électeurs
+
 600 F
+
+4° plus de 5 000 électeurs
+e)
+
+élections municipales de la Ville de Genève
+
+f)
+
+élections municipales dans les autres communes :
+
 800 F
-
-e) élections municipales de la Ville de Genève
-
 6 000 F
 
-f) élections municipales dans les autres communes :
 1° communes jusqu’à 500 électeurs
-2° communes de 501 à 1 000 électeurs
-3° communes de 1 001 à 5 000 électeurs
-4° communes de plus de 5 000 électeurs
 
 300 F
+
+2° communes de 501 à 1 000 électeurs
+
 400 F
+
+3° communes de 1 001 à 5 000 électeurs
+
 600 F
+
+4° communes de plus de 5 000 électeurs
+
 800 F
 
 Paiement
@@ -340,21 +363,27 @@ Art. 33 Principe
 Tarifs
 
 2 Les tarifs d’impression sont les suivants :
-1° pour listes d’adresses
+a)
+
+pour listes d’adresses
 
 50 F
 
-2° pour adresses sur étiquettes autocollantes
-100 F
+b)
+
+pour adresses sur étiquettes autocollantes
 jusqu’à 1 000 adresses et par tranche de 1 000
+
+100 F
+
 Expédition
 
 3 Pour les votations et élections communales ou spéciales, l’office ou le service facture les frais d’expédition du matériel électoral. Le tarif pour fourniture et mise sous pli des
 enveloppes est de 300 F jusqu’à 1 000 électeurs et par tranche de 1 000 électeurs.
 Caution pour frais d’impression
 
-4 Lorsque les bulletins électoraux sont imprimés par le service des votations et élections (7) alors que les frais d’impression sont à la charge des partis politiques, autres associations ou
-groupements, le service des votations et élections(7) peut exiger le dépôt d’une avance en espèces avant de procéder à l’enregistrement de la liste des candidats.
+4 Lorsque les bulletins électoraux sont imprimés par le service alors que les frais d'impression sont à la charge des partis politiques, autres associations ou groupements, le service
+peut exiger le dépôt d'une avance en espèces avant de procéder à l'enregistrement de la liste des candidats.(9)
 
 Chapitre XIII Dispositions finales et transitoires
 Art. 34 Clause abrogatoire
@@ -399,6 +428,10 @@ Entrée en vigueur
 20.02.2007
 17.01.2008
 
+13.05.2009
+
+21.05.2009
+
 Modifications :
 1. n.t. : 8
 2. n.t. : 7/1, 20/3, 21/1
@@ -409,3 +442,6 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b, 13 (note), 13/2, 16/2, 33/1, 33/4)
 8. n. : (d. : 19/2 >> 19/3) 19/2;
 n.t. : 9/b, 10/b, 19/1
+9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
+10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note), 16/2, 20/3, 33/4;
+a. : 1/2
