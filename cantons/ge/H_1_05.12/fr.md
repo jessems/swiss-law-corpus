@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.12"
 title: "Règlement sur la fourrière des véhicules"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/169707/fr"
+version: "2009-05-21"
+source: "https://www.lexfind.ch/tolv/169709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30878"
 format: "pdf"
 ---
@@ -27,7 +27,8 @@ a) les véhicules sans moteur qui sont dépourvus de plaques de contrôle, signe
 b) les véhicules automobiles dépourvus de plaques de contrôle, stationnés sur la voie publique;
 c) les véhicules parqués en lieu interdit ou gênant la circulation, dont les détenteurs n’ont pas repris possession auprès du garage qui a procédé à l’enlèvement, dans les 48
 heures suivant celui-ci;
-d) suite à une plainte pénale, les véhicules parqués sans droit sur terrains privés.
+d) suite à une plainte pénale, les véhicules parqués sans droit sur terrains privés, dont les détenteurs n'ont pas repris possession auprès du garage qui a procédé à l'enlèvement
+dans les 48 heures suivant celui-ci.(2)
 2 Les véhicules saisis par décision de la police, des autorités pénales ou de l’office cantonal des automobiles et de la navigation (1) sont conservés par l’office cantonal des automobiles
 et de la navigation(1).
 Art. 2 Procédure
@@ -35,7 +36,6 @@ Enregistrement des véhicules
 
 Tout véhicule mis en fourrière ou saisi est inventorié, dès sa remise à l’office cantonal des automobiles et de la navigation (1).
 Art. 3 Conservation des véhicules
-
 Chaque véhicule est entreposé dans des locaux ou à l’extérieur, selon les disponibilités et les besoins de l’office cantonal des automobiles et de la navigation (1).
 Art. 4 Détenteur connu
 1 L’office cantonal des automobiles et de la navigation (1) somme le détenteur du véhicule par lettre recommandée, de retirer son véhicule dans un délai de 30 jours, à compter de la
@@ -64,7 +64,7 @@ La restitution d’un véhicule à son détenteur ne peut avoir lieu qu’après
 Art. 9 Véhicule non retiré
 1 Le véhicule qui n’est pas retiré dans les délais prévus peut être vendu de gré à gré pour les véhicules à 2 roues, aux enchères publiques, pour les autres véhicules, ou détruit, selon
 l’état du véhicule.
-2 Les divers objets se trouvant à l’intérieur du véhicule sont inventoriés par la police et déposés au bureau des objets trouvés.
+2 Les effets personnels se trouvant à l'intérieur du véhicule sont détruits si le détenteur ne les a pas récupérés. (2)
 Art. 10 Vente
 1 La vente de gré à gré ou aux enchères doit intervenir au plus tard 6 mois après la date de mise en fourrière du véhicule ou de la levée de la mesure de saisie.
 2 Le solde, après déduction des émoluments et frais dus, est consigné à la caisse de l’Etat, au nom du détenteur, pour une durée de 5 ans.
@@ -94,9 +94,12 @@ Date d'adoption
 Entrée en vigueur
 
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
+2. n.t. : 1/1d, 9/2
 
 11.11.2008
+13.05.2009
 
 11.11.2008
+21.05.2009
 
 Modifications :
