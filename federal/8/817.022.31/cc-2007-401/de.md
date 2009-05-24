@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/401"
 title: "Verordnung des EDI vom 22. Juni 2007 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV)"
 short: "ZuV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/401/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-401-20080401-de-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/401/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-401-20090525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über die in Lebensmitteln zulässigen Zusatzstoffe
 (Zusatzstoffverordnung, ZuV)
-vom 22. Juni 2007 (Stand am 1. April 2008)
+vom 22. Juni 2007 (Stand am 25. Mai 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 15 und 80 Absatz 9 der Lebensmittel- und
@@ -143,17 +143,21 @@ d.
 
 die Konsumentinnen und Konsumenten durch die Verwendung der Zusatzstoffe nicht irregeführt werden.
 
-3 Eine Bewilligung ist nicht erforderlich, wenn der Zusatzstoff in der Europäischen
+3 Eine Bewilligung ist nicht erforderlich für Zusatzstoffe, die nicht Aromen im Sinne
 
-Union in der verwendeten Menge rechtmässig in Verkehr gebracht werden kann.
-Das Inverkehrbringen eines solchen Zusatzstoffes ist dem BAG unter Verweis auf
-die für das Inverkehrbringen massgeblichen Vorschriften der Europäischen Gemeinschaft zu melden.
-
+von Artikel 2 Absatz 1 Buchstabe l Ziffer 2 LGV sind und die gemäss den für das
+Inverkehrbringen massgeblichen Vorschriften der Europäischen Gemeinschaft in der
+verwendeten Menge rechtmässig in Verkehr gebracht werden dürfen. Vor dem
+Inverkehrbringen muss ein solcher Zusatzstoff dem BAG unter Verweis auf die
+massgeblichen Vorschriften der Europäischen Gemeinschaft gemeldet werden.4
 3
+4
 
 2
 
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1291).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2047).
 
 Zusatzstoffverordnung
 
@@ -172,7 +176,7 @@ die nach Absatz 3 gemeldeten Zusatzstoffe;
 
 c.
 
-die Lebensmittel, in denen Zuatzstoffe nach Buchstabe a oder b verwendet
+die Lebensmittel, in denen Zusatzstoffe nach Buchstabe a oder b verwendet
 werden.
 
 Art. 3
@@ -272,7 +276,7 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Zusatzstoffverordnung vom 23. November 20054 wird aufgehoben.
+Die Zusatzstoffverordnung vom 23. November 20055 wird aufgehoben.
 Art. 8
 
 Übergangsbestimmungen
@@ -289,7 +293,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-4
+5
 
 4
 
@@ -299,14 +303,21 @@ Zusatzstoffverordnung
 
 817.022.31
 
-Übergangsbestimmung der Änderung vom 7. März 20085
+Übergangsbestimmung der Änderung vom 7. März 20086
 Lebensmittel, die den Änderungen vom 7. März 2008 nicht entsprechen, dürfen
 noch bis zum 31. März 2009 nach bisherigem Recht eingeführt, hergestellt und
 gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-5
+Übergangsbestimmung zur Änderung vom 11. Mai 20097
+Lebensmittel, die den Änderungen vom 11. Mai 2009 nicht entsprechen, dürfen
+noch bis zum 30. September 2009 nach bisherigem Recht eingeführt, hergestellt und
+gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+6
+7
 
 AS 2008 1291
+AS 2009 2047
 
 5
 
@@ -314,7 +325,7 @@ AS 2008 1291
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 16
+Anhang 18
 (Art. 1 Abs. 1 Bst. a)
 
 Liste der zugelassenen Zusatzstoffe
@@ -418,8 +429,8 @@ Annatto, Bixin, Norbixin
 
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
-Apocarotinal
 beta-apo-8'-Carotenal (C30)
+Apocarotinal
 Apocarotinsäureester
 beta-apo-8'-Carotinsäure-ethylester (C 30)
 Lutein
@@ -429,8 +440,6 @@ werden
 Beetenrot
 Betanin
 Anthocyane
-Calciumcarbonat
-Titandioxid
 
 160d
 160e
@@ -439,9 +448,8 @@ Titandioxid
 161g
 162
 163
-170
-171
-6
+
+8
 
 6
 
@@ -451,7 +459,8 @@ Gemischte Carotine (i), Beta-Carotin (ii)
 darf nicht direkt an den Konsumenten abgegeben
 werden
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1291).
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1291)
+und 11. Mai 2009, in Kraft seit 25. Mai 2009 (AS 2009 2047).
 
 817.022.31
 
@@ -461,9 +470,13 @@ E-Nr.
 
 Zusatzstoff
 
+170
+171
 172
 173
 
+Calciumcarbonat
+Titandioxid
 Eisenoxide und -hydroxide
 Aluminium
 
@@ -484,8 +497,8 @@ Kaliumsorbat
 Calciumsorbat
 210
 Benzoesäure
-211
 Natriumbenzoat
+211
 212
 Kaliumbenzoat
 213
@@ -496,14 +509,14 @@ Ethyl-p-hydroxybenzoat
 Natriumethyl-p-hydroxybenzoat
 218
 Methyl-p-hydroxybenzoat
-219
 Natriummethyl-p-hydroxybenzoat
+219
 220
 Schwefeldioxid
 221
 Natriumsulfit
-222
 Natriumhydrogensulfit
+222
 223
 Natriummetabisulfit
 224
@@ -514,14 +527,14 @@ Calciumsulfit
 Calciumhydrogensulfit
 228
 Kaliumhydrogensulfit
-234
 Nisin
+234
 235
 Natamycin
 236
 Ameisensäure
-237
 Natriumformiat
+237
 238
 Calciumformiat
 239
@@ -547,8 +560,6 @@ Natriumnitrit
 312
 315
 316
-319
-320
 
 Natriumnitrat
 Kaliumnitrat
@@ -563,8 +574,6 @@ Octylgallat
 Dodecylgallat
 Erythorbinsäure
 Natriumerythorbat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
 
 Bemerkungen
 
@@ -598,8 +607,6 @@ Borax
 
 Isoascorbinsäure
 Natriumisoascorbat
-TBHQ
-BHA
 
 7
 
@@ -613,16 +620,22 @@ Zusatzstoff
 
 Bemerkungen
 
+319
+320
 321
 586
 1105
 --
 
+tert.-Butylhydrochinon
+Butylhydroxyanisol
 Butylhydroxytoluol
 4-Hexylresorcin
 Lysozym
 Ethanol
 
+TBHQ
+BHA
 BHT
 
 c. Süssungsmittel (Süssstoffe)
@@ -683,8 +696,8 @@ Calciumcarbonat
 Essigsäure
 261
 Kaliumacetat
-262
 Natriumacetate
+262
 263
 Calciumacetat
 270
@@ -697,8 +710,8 @@ Apfelsäure
 Fumarsäure
 300
 Ascorbinsäure
-301
 Natriumascorbat
+301
 302
 Calciumascorbat
 304
@@ -713,21 +726,18 @@ gamma-Tocopherol
 delta-Tocopherol
 322
 Lecithine
-325
 Natriumlactat
+325
 326
 Kaliumlactat
 327
 Calciumlactat
 330
 Citronensäure
-331
 Natriumcitrate
-332
+331
 
 8
-
-Kaliumcitrate
 
 nur für andere Zwecke als zur Färbung
 Natriumacetat (i), Natriumdiacetat (ii)
@@ -737,7 +747,6 @@ Ascorbylpalmitat (i), Ascorbylstearat (ii)
 
 Mononatriumcitrat (i), Dinatriumcitrat (ii),
 Trinatriumcitrat (iii)
-Monokaliumcitrat (i), Trikaliumcitrat (ii)
 
 817.022.31
 
@@ -749,8 +758,10 @@ Zusatzstoff
 
 Bemerkungen
 
+332
 333
 
+Kaliumcitrate
 Calciumcitrate
 
 334
@@ -766,6 +777,7 @@ Natriumkaliumtartrat
 Orthophosphorsäure
 Natriumphosphate
 
+Monokaliumcitrat (i), Trikaliumcitrat (ii)
 Monocalciumcitrat (i), Dicalciumcitrat (ii),
 Tricalciumcitrat (iii)
 
@@ -851,8 +863,8 @@ Sorbit, Sorbitsirup
 
 Mannit
 Glycerin
-Konjak
 Konjakgummi (i), Konjak-Glucomannan (ii)
+Konjak
 Sojabohnen-Polyose
 Polyoxyethylen-Sorbitanmonolaurat Polysorbat 20
 Polyoxyethylen-Sorbitanmonooleat Polysorbat 80
@@ -861,12 +873,9 @@ Sorbitanmonopalmitat
 PolyoxyethylenPolysorbat 60
 Sorbitanmonostearat
 Polyoxyethylen-Sorbitantristearat Polysorbat 65
-Pektine
-Pektin (i), Amidiertes Pektin (ii)
 
 435
 436
-440
 
 Mononatriumtartrat (i), Dinatriumtartrat (ii)
 Monokaliumtartrat (i), Dikaliumtartrat (ii)
@@ -897,15 +906,21 @@ E-Nr.
 
 Zusatzstoff
 
+Bemerkungen
+
+440
 442
 444
 445
 450
 
+Pektine
 Ammoniumphosphatide
 Saccharoseacetatisobutyrat
 Glycerinester aus Wurzelharz
 Diphosphate
+
+Pektin (i), Amidiertes Pektin (ii)
 
 451
 
@@ -962,12 +977,11 @@ Polyglycerinester von Speisefettsäuren
 Polyglycerin-Polyricinoleat
 Propylenglycolester von Speisefett- 1,2-Propandiolester von Speisefettsäuren
 säuren
-Thermooxidiertes Sojaöl
 TOSOM
+Thermooxidiertes Sojaöl
 Natriumstearoyl-2-lactylat
 Calciumstearoyl-2-lactylat
 Stearyltartrat
-Sorbitanmonostearat
 
 469
 470a
@@ -988,11 +1002,8 @@ Sorbitanmonostearat
 481
 482
 483
-491
 
 10
-
-Bemerkungen
 
 Harzester, Estergummi, Kolophon-Glycerinester
 Dinatriumdiphosphat (i), Trinatriumdiphosphat
@@ -1012,12 +1023,14 @@ E-Nr.
 
 Zusatzstoff
 
+491
 492
 493
 494
 495
 500
 
+Sorbitanmonostearat
 Sorbitantristearat
 Sorbitanmonolaurat
 Sorbitanmonooleat
@@ -1043,6 +1056,7 @@ Magnesiumcarbonate
 514
 515
 516
+517
 520
 521
 522
@@ -1065,6 +1079,7 @@ Magnesiumcarbonate
 554
 555
 556
+558
 559
 570
 574
@@ -1077,9 +1092,6 @@ Magnesiumcarbonate
 620
 621
 622
-623
-624
-625
 
 Salzsäure
 Kaliumchlorid
@@ -1090,6 +1102,7 @@ Schwefelsäure
 Natriumsulfate
 Kaliumsulfate
 Calciumsulfat
+Ammoniumsulfat
 Aluminiumsulfat
 Aluminiumnatriumsulfat
 Aluminiumkaliumsulfat
@@ -1112,6 +1125,7 @@ Talkum
 Natriumaluminiumsilicat
 Kaliumaluminiumsilicat
 Calciumaluminiumsilicat
+Bentonit
 Aluminiumsilicat
 Fettsäuren
 Gluconsäure
@@ -1124,9 +1138,6 @@ Eisen-II-lactat
 Glutaminsäure
 Mononatriumglutamat
 Monokaliumglutamat
-Calciumdiglutamat
-Monoammoniumglutamat
-Magnesiumdiglutamat
 
 Bemerkungen
 
@@ -1138,26 +1149,32 @@ Magnesiumcarbonat (i), Magnsiumhydrogencarbonat (ii)
 
 Natriumsulfat (i), Natriumhydrogensulfat (ii)
 Kaliumsulfat (i), Kaliumhydrogensulfat (ii)
+Anwendung gemäss Anhang 5
 
 Magnesiumsilicat (i), Magnesiumtrisilicat (ii)
 
+Anwendung gemäss Anhang 5
 Kaolin
 GDL
 
 Natriumglutamat, MSG
 Kaliumglutamat, MPG
-Calciumglutamat
-Ammoniumglutamat
-Magnesiumglutamat
 
 11
 
 817.022.31
 
+Lebensmittel und Gebrauchsgegenstände
+
 E-Nr.
 
 Zusatzstoff
 
+Bemerkungen
+
+623
+624
+625
 626
 627
 628
@@ -1189,6 +1206,9 @@ Zusatzstoff
 949
 950
 
+Calciumdiglutamat
+Monoammoniumglutamat
+Magnesiumdiglutamat
 Guanylsäure
 Dinatriumguanylat
 Dikaliumguanylat
@@ -1220,6 +1240,10 @@ Sauerstoff
 Wasserstoff
 Acesulfam K
 
+Calciumglutamat
+Ammoniumglutamat
+Magnesiumglutamat
+
 951
 953
 957
@@ -1243,9 +1267,6 @@ Acesulfam K
 1422
 1440
 1442
-1450
-1451
-1452
 
 Aspartam
 Isomalt
@@ -1270,15 +1291,8 @@ Acetylierte Stärke
 Acetyliertes Distärkeadipat
 Hydroxypropylstärke
 Hydroxypropyldistärkephosphat
-Stärkenatriumoctenylsuccinat
-Acetylierte oxidierte Stärke
-Stärkealuminiumoctenylsuccinat
 
 12
-
-Lebensmittel und Gebrauchsgegenstände
-
-Bemerkungen
 
 Natriumguanylat
 Kaliumguanylat
@@ -1304,8 +1318,6 @@ nur zu andern Zwecken als zur Süssung
 nur zu andern Zwecken als zur Süssung
 nur zu andern Zwecken als zur Süssung
 
-SAOS (Starch aluminium octenyl succinate)
-
 817.022.31
 
 Zusatzstoffverordnung
@@ -1314,17 +1326,33 @@ E-Nr.
 
 Zusatzstoff
 
-Bemerkungen
-
+1450
+1451
+1452
 1505
+1517
 1518
+1519
+1520
 1521
 
+Stärkenatriumoctenylsuccinat
+Acetylierte oxidierte Stärke
+Stärkealuminiumoctenylsuccinat
 Triethylcitrat
+Glycerindiacetat
 Glycerintriacetat
+Benzylalkohol
+1,2-Propandiol
 Polyethylenglykol
 
+Bemerkungen
+
+SAOS (Starch aluminium octenyl succinate)
+Diacetin; Anwendung gemäss Anhang 5
 Triacetin
+Anwendung gemäss Anhang 5
+Propylenglycol; Anwendung gemäss Anhang 5
 PEG
 
 13
@@ -1559,20 +1587,20 @@ Mannit
 GHP
 Glycerin
 GHP
-Konjak
 10 g/kg
+Konjak
 Pektine
 GHP
 Cellulose
 GHP
-Methylcellulose
 GHP
+Methylcellulose
 Ethylcellulose
 GHP
 Hydroxypropylcellulose
 GHP
-Hydroxypropylmethylcellulose
 GHP
+Hydroxypropylmethylcellulose
 Ethylmethylcellulose
 GHP
 Natriumcarboxymethylcellulose GHP
@@ -1582,22 +1610,22 @@ Natrium-, Kalium- und Calcium- GHP
 salze von Speisefettsäuren
 Magnesiumsalze von Speisefett- GHP
 säuren
+GHP
 Mono- und Diglyceride von
-GHP
 Speisefettsäuren
-Essigsäureester von Mono- und
 GHP
+Essigsäureester von Mono- und
 Diglyceriden von Speisefettsäuren
 Milchsäureester von Mono- und
 GHP
 Diglyceriden von Speisefettsäuren
 Citronensäureester von Mono-und GHP
 Diglyceriden von Speisefettsäuren
-Weinsäureester von Mono- und
 GHP
+Weinsäureester von Mono- und
 Diglyceride von Speisefettsäuren
-Mono- und DiacetylweinsäuGHP
-reester von Mono- und Diglyceriden von Speisefettsäuren
+GHP
+Mono- und Diacetylweinsäureester von Mono- und Diglyceriden von Speisefettsäuren
 Gemischte Essig- und Weinsäure- GHP
 ester von Mono- und Diglyceriden
 von Speisefettsäuren
@@ -1607,12 +1635,12 @@ Kaliumcarbonate
 GHP
 Ammoniumcarbonate
 GHP
-Magnesiumcarbonate
 GHP
+Magnesiumcarbonate
 Salzsäure
 GHP
-Kaliumchlorid
 GHP
+Kaliumchlorid
 Calciumchlorid
 GHP
 Magnesiumchlorid
@@ -1629,14 +1657,14 @@ Natriumhydroxid
 GHP
 Kaliumhydroxid
 GHP
+GHP
 Calciumhydroxid
 GHP
 Ammoniumhydroxid
-GHP
 Magnesiumhydroxid
 GHP
-Calciumoxid
 GHP
+Calciumoxid
 Magnesiumoxid
 GHP
 Fettsäuren
@@ -1689,8 +1717,6 @@ E-Nr.
 Zusatzstoff
 
 Höchstmenge
-
-Bemerkungen
 
 574
 575
@@ -1758,9 +1784,23 @@ Dinatrium-5’-ribonukleotid
 Glycin und sein Natriumsalz
 L-Cystein
 
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+GHP
+GHP
+
 953
 
 Isomalt
+
+GHP
 
 965
 966
@@ -1798,30 +1838,6 @@ Hydroxypropyldistärkephosphat
 Stärkenatriumoctenylsuccinat
 Acetylierte oxidierte Stärke
 
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-GHP
-GHP
-darf nur als Mehlbehandlungsmittel
-verwendet werden
-GHP
-in Getränken und als Süssungsmittel
-nicht zugelassen
-GHP
-”
-GHP
-”
-GHP
-”
-GHP
-”
 GHP
 GHP
 GHP
@@ -1835,6 +1851,12 @@ GHP
 GHP
 GHP
 GHP
+GHP
+GHP
+GHP
+GHP
+
+Bemerkungen
 
 einzeln oder als Summe von E 620,
 621, 622, 623, 624 und 625; ausgedrückt als Glutaminsäure; bezogen
@@ -1858,6 +1880,14 @@ einer Zubereitung bedarf
 ”
 ”
 ”
+”
+”
+”
+”
+darf nur als Mehlbehandlungsmittel
+verwendet werden
+in Getränken und als Süssungsmittel
+nicht zugelassen
 ”
 ”
 ”
@@ -2464,8 +2494,8 @@ GHP
 
 Essigsäureester von MonoGHP
 und Diglyceriden von Speisefettsäuren
-Citronensäureester von
 GHP
+Citronensäureester von
 Mono-und Diglyceriden von
 Speisefettsäuren
 Mono- und Diacetylweinsäu- GHP
@@ -2760,8 +2790,8 @@ GHP
 Acetyliertes Distärkeadipat GHP
 Hydroxypropylstärke
 GHP
-HydroxypropyldistärGHP
-kephosphat
+GHP
+Hydroxypropyldistärkephosphat
 Stärkenatriumoctenylsuccinat GHP
 Acetylierte oxidierte Stärke GHP
 Triethylcitrat
@@ -2857,7 +2887,7 @@ nur für Aromen
 
 Zusatzstoffverordnung
 
-Anhang 67
+Anhang 69
 (Art. 4 Abs. 4)
 
 In Aromen zulässige Antioxidantien und Konservierungsmittel
@@ -2920,8 +2950,6 @@ gamma-Tocopherol
 delta Tocopherol
 Propylgallat
 
-nur für wasserhaltige Aromapräparate
-mit Alkoholgehalt < 12 % vol;
 einzeln oder Summe von E 200, 202,
 203, 210, 211, 212, 213; berechnet
 als freie Säure; bezogen auf das
@@ -2953,7 +2981,7 @@ Octylgallat
 
 306
 
-7
+9
 
 GHP
 GHP
@@ -2986,7 +3014,8 @@ bezogen auf das Aromapräparat;
 zusätzlich zu den in Anhang 3
 zugelassenen Antioxidationsmitteln
 
-Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1291).
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1291). Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2047).
 
 25
 
@@ -3120,7 +3149,7 @@ zugelassenen Antioxidationsmitteln
 
 Zusatzstoffverordnung
 
-Anhang 78
+Anhang 710
 (Art. 1 Abs. 4 und 5, 3 Abs. 3, Anhänge 3 und 4)
 
 Anwendungsliste
@@ -3133,7 +3162,7 @@ Kolonne «Höchstmenge»
 
 Bei den Höchstmengen handelt es sich um Toleranzwerte im Sinne von
 Artikel 10 Absatz 3 Buchstabe a des Lebensmittelgesetzes vom 9. Oktober
-19929.
+199211.
 
 1.2
 
@@ -3174,10 +3203,13 @@ genussferigen Erzeugnis dürfen nicht mehr als 100 mg/kg E 1450 aus
 Vitaminpräparaten und 1000 mg/kg E 1450 aus Zubereitungen mit
 mehrfach ungesättigten Fettsäuren vorhanden sein.
 
-8
-9
+10
 
-Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1291).
+11
+
+Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1291) und
+Ziff. II Abs. 3 der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2047).
 SR 817.0
 
 27
@@ -3621,8 +3653,6 @@ Zuckerfreie Lebensmittel und Lebensmittel ohne Zuckerzusatz
 
 Lebensmittel
 
-E Nr.
-
 ''
 ''
 ''
@@ -3676,6 +3706,14 @@ Käse, ungereift
 ''
 02
 02.01
+
+01
+Milch
+01.01 Milch, alle Fettgehaltsstufen
+
+Ziffer
+
+D. Anwendungsliste
 
 –
 
@@ -3733,14 +3771,9 @@ Zusatzstoff
 451
 452
 
-01
-Milch
-01.01 Milch, alle Fettgehaltsstu-338
-fen
+338
 
-Ziffer
-
-D. Anwendungsliste
+E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -3920,74 +3953,76 @@ Zusatzstoffverordnung
 
 E Nr.
 
-Höchstmenge
+15 mg/kg
+20 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
 
 Lycopin
 Apocarotinal
 Apocarotinsäureester
 Lutein
 
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+
+GHP
+GHP
+GHP
+GHP
+GHP
+125 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+
+Höchstmenge
+
 Annatto, Bixin, Norbixin
 ''
 Paprikaextrakt, Capsanthin, Capsorubin
 
-GHP
-GHP
-GHP
-GHP
-
-15 mg/kg
-20 mg/kg
-GHP
-
 Kurkumin
-GHP
 Riboflavine
-GHP
 Tartrazin
-GHP
 Chinolingelb
-GHP
 Gelborange S
-GHP
 Cochenille
-125 mg/kg
 ''
-GHP
 Azorubin
-GHP
 Ponceau 4R
-GHP
 Allurarot AC
-GHP
 Patentblau V
-GHP
 Indigotin
-GHP
 Brillantblau FCF
-GHP
 Chlorophylle, Chlorophylline
-GHP
-Kupferhaltige Komplexe der ChlorophylleGHP
-und Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 Grün S
-GHP
 Einfaches Zuckerkulör
-GHP
 Sulfitlaugen-Zuckerkulör
-GHP
 Ammoniak-Zuckerkulör
-GHP
 Ammonsulfit-Zuckerkulör
-GHP
 Brillantschwarz BN
-GHP
 Pflanzenkohle
-GHP
 Braun HT
-GHP
 Carotine
-GHP
 
 Zusatzstoff
 
@@ -4133,6 +4168,19 @@ E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+150 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+
+150 mg/kg
+
+Natriumnitrat
+
 Kaliumnitrat
 Propionsäure
 Natriumpropionat
@@ -4141,41 +4189,6 @@ Kaliumpropionat
 Cellulose
 Natriumcarbonate
 Magnesiumcarbonate
-
-Natriumnitrat
-
-Hexamethylentetramin
-
-''
-Nisin
-Natamycin
-
-''
-Calciumsorbat
-
-''
-Kaliumsorbat
-
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Litholrubin BK
-Sorbinsäure
-
-Zusatzstoff
-
-150 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-
-150 mg/kg
 
 25 mg/kg
 
@@ -4198,6 +4211,28 @@ GHP
 1 g/kg
 
 Höchstmenge
+
+Hexamethylentetramin
+
+''
+Nisin
+Natamycin
+
+''
+Calciumsorbat
+
+''
+Kaliumsorbat
+
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Litholrubin BK
+Sorbinsäure
+
+Zusatzstoff
 
 nur zur Oberflächenbehandlung von extra-hartem, hartem
 oder halbhartem Käse; unzulässig zur Behandlung von
@@ -4898,9 +4933,9 @@ E Nr.
 ''
 ''
 474
-''
-''
 –
+''
+''
 02.05 Butter, Butterzubereitun- 160a
 gen, Butterfraktionen
 
@@ -4917,7 +4952,8 @@ Carotine
 Triphosphate
 Polyphosphate
 Natriumcarboxymethylcellulose
-Mono- und Diglyceride von Speisefettsäuren
+Mono- und Diglyceride von
+Speisefettsäuren
 Zuckerester von Speisefettsäuren
 
 Natriumphosphate
@@ -4973,8 +5009,8 @@ ausgenommen Schmelz-, Streichschmelzkäse und FertigFondue
 ''
 ''
 Past, UHT oder sterilisiert; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt
+als P2O5
 ''
 ''
 ''
@@ -4983,8 +5019,8 @@ Past, UHT oder sterilisiert
 ''
 ''
 Past, UHT oder sterilisiert; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt
+als P2O5
 ''
 ''
 Past, UHT oder sterilisiert
@@ -5037,6 +5073,7 @@ Butter, entwässert
 ''
 
 ''
+''
 
 ''
 
@@ -5066,6 +5103,7 @@ Butter, entwässert
 ''
 
 ''
+''
 
 39
 
@@ -5076,6 +5114,7 @@ Ziffer
 Zusatzstoffverordnung
 
 311
+312
 
 300
 304
@@ -5107,6 +5146,7 @@ Zusatzstoffverordnung
 E Nr.
 
 Octylgallat
+Dodecylgallat
 
 Ascorbinsäure
 Fettsäureester der Ascorbinsäure
@@ -5137,6 +5177,7 @@ Orthophosphorsäure
 
 Zusatzstoff
 
+200 mg/kg
 200 mg/kg
 
 GHP
@@ -5183,7 +5224,11 @@ bestimmt sind; einzeln oder als Summe von E 310, 311, 312,
 319 und 320; wenn gleichzeitig mit E 321 eingesetzt, dann
 nur proportional anwendbar
 ''
+''
 
+nur für gesäuerte Butter oder Sauerrahmbutter; einzeln oder
+als Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
 ''
 ''
 ''
@@ -5196,10 +5241,6 @@ nur für Butterzubereitungen
 ''
 ''
 ''
-
-nur für gesäuerte Butter oder Sauerrahmbutter; einzeln oder
-als Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
 
 Bemerkungen
 
@@ -5223,6 +5264,18 @@ Bemerkungen
 333
 471
 
+Citronensäure
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
+Mono- und Diglyceride von
+Speisefettsäuren
+Citronensäureester von Mono- und
+Diglyceriden von Speisefettsäuren
+Dimethylpolysiloxan
+
+Lecithine
+
 40
 
 ''
@@ -5242,42 +5295,6 @@ Bemerkungen
 451
 452
 –
-
-30 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-100 mg/kg
-
-Höchstmenge
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-
-1 g/kg
-
-Citronensäure
-GHP
-Natriumcitrate
-GHP
-Kaliumcitrate
-GHP
-Calciumcitrate
-GHP
-Mono- und Diglyceride von Speisefett- 10 g/kg
-säuren
-Citronensäureester von Mono-und Digly- GHP
-ceriden von Speisefettsäuren
-Dimethylpolysiloxan
-10 mg/kg
-
-Lecithine
 
 Natriumphosphate
 Kaliumphosphate
@@ -5302,7 +5319,6 @@ alle Zusatzstoffe gemäss Anhang 3
 
 322
 
-Dodecylgallat
 tert.-Butylhydrochinon
 Butylhydroxyanisol
 Butylhydroxytoluol
@@ -5320,7 +5336,6 @@ Butylhydroxytoluol
 
 ''
 
-312
 319
 320
 321
@@ -5332,9 +5347,7 @@ Orthophosphorsäure
 ''
 ''
 ''
-''
 
-''
 ''
 ''
 ''
@@ -5350,6 +5363,18 @@ Lebensmittel
 Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+
+1 g/kg
+
+10 mg/kg
 
 nur für Produkte für die gewerbliche Herst. von hitzebeh.
 Lebensmitteln und für Produkte, die speziell zum Kochen
@@ -5369,7 +5394,16 @@ nur wenn nacherhitzt
 
 ''
 
-''
+GHP
+
+GHP
+GHP
+GHP
+GHP
+10 g/kg
+
+30 g/kg
+
 ''
 ''
 nur für Produkte für die gewerbliche Herst. von hitzebeh.
@@ -5387,21 +5421,34 @@ für die Zubereitung von Bratensaucen bestimmt sind
 
 Bemerkungen
 
+200 mg/kg
+200 mg/kg
+100 mg/kg
+
+Höchstmenge
+
 817.022.31
 
-''
-
-''
-''
-
-''
-''
+202
+203
+–
+–
 
 ''
 
 ''
 ''
 
+''
+''
+''
+
+''
+
+''
+''
+
+''
 ''
 ''
 
@@ -5413,6 +5460,7 @@ Bemerkungen
 
 131
 132
+133
 
 124
 129
@@ -5423,6 +5471,7 @@ Bemerkungen
 
 Patentblau V
 Indigotin
+Brillantblau FCF
 
 Ponceau 4R
 Allurarot AC
@@ -5440,6 +5489,7 @@ Gelborange S
 ''
 ''
 
+150 mg/kg
 150 mg/kg
 150 mg/kg
 
@@ -5465,7 +5515,6 @@ Tartrazin
 150 mg/kg
 
 1 g/kg
-
 1 g/kg
 
 1 g/kg
@@ -5474,18 +5523,17 @@ Höchstmenge
 
 Kurkumin
 
+Kaliumsorbat
 Calciumsorbat
 alle Zusatzstoffe gemäss Anhang 3
 alle Zusatzstoffe gemäss Anhang 3
-
-Kaliumsorbat
 
 Sorbinsäure
 
 Zusatzstoff
 
-100
 02.11 Sauermilch, gesäuerte
+100
 Milch, Joghurt, Kefir,
 Buttermilch, je mit
 aromatisierenden Zutaten,
@@ -5501,18 +5549,12 @@ Milchproduktebasis
 ''
 ''
 ''
-''
-02.10 Buttermilch
-
-203
-–
-–
-
-202
+Buttermilch
 
 ''
-
 ''
+''
+02.10
 
 E Nr.
 
@@ -5546,6 +5588,7 @@ Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 ''
 ''
+''
 
 nur wenn sterilisiert oder durch sauren Butterungsprozess
 hergestellt
@@ -5553,9 +5596,9 @@ ausgenommen Getränke mit Schokolade; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
+einzeln oder als Summe von E 200, 202 und 203;
+ausgedrückt als freie Säure
 ''
-
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 ''
 
 Bemerkungen
@@ -5564,7 +5607,6 @@ Bemerkungen
 
 ''
 ''
-''
 
 ''
 
@@ -5590,27 +5632,28 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-''
-''
-
-''
-
-''
-''
-''
-''
 ''
 
 ''
 ''
 
 ''
+
+''
+''
 ''
 ''
 ''
 
+''
+''
+
+''
+''
+''
+''
+
+''
 ''
 ''
 ''
@@ -5634,6 +5677,7 @@ Ziffer
 170
 171
 172
+200
 
 160a
 160b
@@ -5651,7 +5695,6 @@ Ziffer
 
 142
 
-133
 140
 141
 
@@ -5667,6 +5710,7 @@ Anthocyane
 Calciumcarbonat
 Titandioxid
 Eisenoxide und -hydroxide
+Sorbinsäure
 
 Carotine
 Annatto, Bixin, Norbixin
@@ -5682,7 +5726,6 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-Brillantblau FCF
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
@@ -5698,6 +5741,7 @@ GHP
 GHP
 GHP
 GHP
+300 mg/kg
 
 GHP
 10 mg/kg
@@ -5715,7 +5759,6 @@ GHP
 
 150 mg/kg
 
-150 mg/kg
 GHP
 GHP
 
@@ -5733,6 +5776,9 @@ ausgenommen Getränke mit Schokolade
 ''
 ''
 ''
+nur für nicht hitzebehandelte Produkte; einzeln oder als
+Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
 
 ausgenommen Getränke mit Schokolade; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -5750,7 +5796,6 @@ ausgenommen Getränke mit Schokolade; Summe von E 100,
 155, 160d, 160e, 160f und 161b max. 150 mg/kg
 ausgenommen Getränke mit Schokolade
 
-''
 ausgenommen Getränke mit Schokolade
 ''
 
@@ -5759,16 +5804,12 @@ Bemerkungen
 817.022.31
 
 ''
-
 ''
 ''
 ''
 ''
 ''
 ''
-''
-''
-
 ''
 
 ''
@@ -5788,12 +5829,16 @@ Bemerkungen
 ''
 
 ''
+
 ''
 ''
 ''
 ''
 ''
 ''
+''
+''
+
 ''
 
 ''
@@ -5820,6 +5865,8 @@ Ziffer
 
 Zusatzstoffverordnung
 
+''
+
 343
 
 ''
@@ -5845,9 +5892,9 @@ Zusatzstoffverordnung
 297
 338
 
-200
-
 E Nr.
+
+''
 
 Magnesiumphosphate
 
@@ -5874,9 +5921,9 @@ Calciumbenzoat
 Fumarsäure
 Orthophosphorsäure
 
-Sorbinsäure
-
 Zusatzstoff
+
+2 g/kg
 
 3 g/kg
 
@@ -5903,12 +5950,8 @@ Zusatzstoff
 4 g/kg
 3 g/kg
 
-300 mg/kg
-
 Höchstmenge
 
-nur für nicht hitzebehandelte Produkte; einzeln oder als
-Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 ''
 ''
 ''
@@ -5938,6 +5981,9 @@ Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
 ausgedrückt als P2O5
 ausgenommen Getränke; einzeln oder als Summe von E 338,
 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränke mit Schokolade oder Malz; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
 
 Bemerkungen
 
@@ -5946,38 +5992,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
 ''
 ''
 ''
@@ -6000,6 +6014,40 @@ Bemerkungen
 
 ''
 
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
 ''
 ''
 
@@ -6011,6 +6059,9 @@ Ziffer
 
 473
 474
+475
+477
+481
 
 ''
 
@@ -6037,14 +6088,28 @@ Ziffer
 
 355
 
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+2 g/kg
+
+3 g/kg
+
+2 g/kg
+
+3 g/kg
+
+2 g/kg
+
 Zuckerester von Speisefettsäuren
+5 g/kg
+5 g/kg
 Zuckerglyceride
+Polyglycerinester von Speisefettsäuren 2 g/kg
+Propylenglycolester von Speisefettsäuren 5 g/kg
+Natriumstearoyl-2-lactylat
+5 g/kg
 
 ''
 
@@ -6055,38 +6120,6 @@ Polyphosphate
 Triphosphate
 
 ''
-
-Polyoxyethylen-Sorbitanmonolaurat
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
-
-Natriumadipat
-Kaliumadipat
-Bernsteinsäure
-Karayagummi
-Sojabohnen-Polyose
-
-Adipinsäure
-
-''
-
-Zusatzstoff
-
-5 g/kg
-5 g/kg
-
-2 g/kg
-
-3 g/kg
-
-2 g/kg
-
-3 g/kg
-
-2 g/kg
 
 3 g/kg
 3 g/kg
@@ -6101,11 +6134,28 @@ Zusatzstoff
 6 g/kg
 5 g/l
 
+Natriumadipat
+Kaliumadipat
+Bernsteinsäure
+Karayagummi
+Sojabohnen-Polyose
+
+Polyoxyethylen-Sorbitanmonolaurat
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+
 1 g/kg
 
-2 g/kg
-
 Höchstmenge
+
+Adipinsäure
+
+Zusatzstoff
+
+einzeln oder als Summe von E 481 und 482
 
 nur für Getränke auf Milch- oder Milchproduktebasis für den
 Einzelhandel
@@ -6132,11 +6182,8 @@ ausgedrückt als P2O5
 einzeln oder als Summe von E 473 und 474
 ''
 
-nur für Getränke mit Schokolade oder Malz; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Produkte mit Früchten oder Fruchtgeschmack; einzeln oder als Summe von E 355, 356 und 357; ausgedrückt
-als freie Säure
+nur für Produkte mit Früchten oder Fruchtgeschmack;
+einzeln oder als Summe von E 355, 356 und 357; ausgedrückt als freie Säure
 ''
 ''
 
@@ -6144,9 +6191,6 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-''
 ''
 ''
 ''
@@ -6178,10 +6222,10 @@ Molkenkäse
 ''
 ''
 ''
+''
+''
+''
 
-''
-''
-''
 ''
 ''
 ''
@@ -6213,6 +6257,9 @@ Molkenkäse
 ''
 ''
 ''
+''
+''
+''
 
 45
 
@@ -6226,10 +6273,10 @@ Zusatzstoffverordnung
 150a
 150b
 150c
+150d
+153
+160a
 
-475
-477
-481
 482
 483
 491
@@ -6259,78 +6306,42 @@ Zusatzstoffverordnung
 
 E Nr.
 
-Höchstmenge
-
-Polyglycerinester von Speisefettsäuren 2 g/kg
-Propylenglycolester von Speisefettsäuren 5 g/kg
-Natriumstearoyl-2-lactylat
-5 g/kg
 Calciumstearoyl-2-lactylat
-5 g/kg
 Stearyltartrat
-5 g/kg
 Sorbitanmonostearat
-5 g/kg
 Sorbitantristearat
-5 g/kg
 Sorbitanmonolaurat
-5 g/kg
 Sorbitanmonooleat
-5 g/kg
 Sorbitanmonopalmitat
-5 g/kg
 Acesulfam K
-5 mg/kg
 Aspartam
-5 mg/kg
 Thaumatin
-5 mg/kg
 alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
-GHP
 Aromastoffe, natürliche
-GHP
 Aromastoffe, naturidentische
-GHP
 Ethylvanillin
-100 mg/l
 Ethylmaltol
-50 mg/l
 alle Zusatzstoffe gemäss Anhang 3
 Kurkumin
-GHP
 Riboflavine
-GHP
 Chinolingelb
-GHP
 Cochenille
-GHP
 Patentblau V
-GHP
 Indigotin
-GHP
 Brillantblau FCF
-GHP
 Chlorophylle, Chlorophylline
-GHP
 Kupferhaltige Komplexe der
-GHP
 Chlorophylle und Chlorophylline
 Grün S
-GHP
 Einfaches Zuckerkulör
-GHP
 Sulfitlaugen-Zuckerkulör
-GHP
 Ammoniak-Zuckerkulör
-GHP
+Ammonsulfit-Zuckerkulör
+Pflanzenkohle
+Carotine
 
 Zusatzstoff
-
-''
-''
-''
-''
 
 nur für essbare Käserinde
 ''
@@ -6342,8 +6353,39 @@ nur für essbare Käserinde
 ''
 ''
 
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+''
+''
+''
+''
+''
+''
+''
+
 nur für Getränke
 ''
+
+GHP
+GHP
+GHP
+100 mg/l
+50 mg/l
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
 
 einzeln oder als Summe von E 491, 492, 493, 494 und 495
 ''
@@ -6354,10 +6396,22 @@ nur als Geschmacksverstärker
 ''
 ''
 
-einzeln oder als Summe von E 481 und 482
 ''
 
 Bemerkungen
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 mg/kg
+5 mg/kg
+5 mg/kg
+
+Höchstmenge
 
 817.022.31
 
@@ -6367,7 +6421,15 @@ Bemerkungen
 
 ''
 
+339
+
 ''
+
+''
+
+''
+
+Natriumphosphate
 
 ''
 
@@ -6385,9 +6447,6 @@ Orthophosphorsäure
 332
 338
 
-Ammonsulfit-Zuckerkulör
-Pflanzenkohle
-Carotine
 Annatto, Bixin, Norbixin
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
@@ -6407,9 +6466,6 @@ Cellulose
 Glucono-delta-lacton
 Ascorbinsäure
 
-150d
-153
-160a
 160b
 160c
 160d
@@ -6446,13 +6502,7 @@ Zusatzstoff
 ''
 ''
 ''
-''
-''
-''
 
-''
-''
-''
 ''
 ''
 ''
@@ -6473,8 +6523,8 @@ E Nr.
 
 ''
 ''
-02.14 Milch, konzentriert, alle
-Fettgehaltsstufen
+02.14 Milch, konzentriert,
+alle Fettgehaltsstufen
 ''
 ''
 ''
@@ -6494,6 +6544,8 @@ Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
 
+1.5 g/kg
+
 1 g/kg
 
 GHP
@@ -6506,9 +6558,6 @@ GHP
 GHP
 GHP
 
-GHP
-GHP
-GHP
 20 mg/kg
 GHP
 GHP
@@ -6531,12 +6580,11 @@ bei mehr als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 bei weniger als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+bei mehr als 28 % Trockenmasse; einzeln oder als Summe
+von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 
 nur für zerkleinerten Käse und Schnittkäse; nur Cellulosepulver (E 460 ii)
 
-''
-''
-''
 ''
 ''
 ''
@@ -6568,8 +6616,6 @@ Bemerkungen
 ''
 
 ''
-
-''
 ''
 
 ''
@@ -6593,6 +6639,8 @@ Bemerkungen
 ''
 
 ''
+''
+
 ''
 
 ''
@@ -6606,6 +6654,8 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+''
 
 451
 
@@ -6628,9 +6678,9 @@ Zusatzstoffverordnung
 
 ''
 
-339
-
 E Nr.
+
+''
 
 Triphosphate
 
@@ -6653,9 +6703,9 @@ Kaliumphosphate
 
 ''
 
-Natriumphosphate
-
 Zusatzstoff
+
+1 g/kg
 
 1.5 g/kg
 
@@ -6678,8 +6728,6 @@ GHP
 
 1 g/kg
 
-1.5 g/kg
-
 Höchstmenge
 
 bei mehr als 28 % Trockenmasse; einzeln oder als Summe
@@ -6688,9 +6736,9 @@ bei weniger als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 bei mehr als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-
-bei mehr als 28 % Trockenmasse; einzeln oder als Summe
+bei weniger als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+
 bei weniger als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 bei mehr als 28 % Trockenmasse; einzeln oder als Summe
@@ -6713,19 +6761,15 @@ Bemerkungen
 ''
 
 ''
-500
+
 ''
-501
 ''
-509
-Milchpulver, alle Fettge- 300
-haltsstufen
 ''
-301
+Milchpulver, alle
+Fettgehaltsstufen
 ''
-304
 ''
-310
+''
 
 ''
 ''
@@ -6740,6 +6784,12 @@ haltsstufen
 ''
 ''
 ''
+''
+''
+
+''
+''
+
 ''
 
 ''
@@ -6763,6 +6813,10 @@ haltsstufen
 ''
 ''
 ''
+''
+
+''
+''
 
 48
 
@@ -6770,15 +6824,19 @@ haltsstufen
 ''
 ''
 
-''
+Lebensmittel
 
-''
+Ziffer
+
+451
+452
 
 339
 340
 341
 343
 407
+450
 
 311
 312
@@ -6789,29 +6847,32 @@ haltsstufen
 332
 338
 
+301
+304
+310
+
+500
+501
+509
+300
+
 ''
 
 452
 
-''
-
-''
-
-''
-
 E Nr.
 
-Lebensmittel
-
-Ziffer
-
 Lebensmittel und Gebrauchsgegenstände
+
+Triphosphate
+Polyphosphate
 
 Natriumphosphate
 Kaliumphosphate
 Calciumphosphate
 Magnesiumphosphate
 Carrageen
+Diphosphate
 
 Octylgallat
 Dodecylgallat
@@ -6835,15 +6896,17 @@ Ascorbinsäure
 
 Polyphosphate
 
-''
-
 Zusatzstoff
+
+2.5 g/kg
+2.5 g/kg
 
 2.5 g/kg
 2.5 g/kg
 2.5 g/kg
 2.5 g/kg
 GHP
+2.5 g/kg
 
 200 mg/kg
 200 mg/kg
@@ -6867,9 +6930,12 @@ GHP
 
 1.5 g/kg
 
-1 g/kg
-
 Höchstmenge
+
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+''
+''
 
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
@@ -6886,8 +6952,6 @@ bezogen
 ''
 ''
 
-bei weniger als 28 % Trockenmasse; einzeln oder als Summe
-von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 bei mehr als 28 % Trockenmasse; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 bei weniger als 28 % Trockenmasse; einzeln oder als Summe
@@ -6898,6 +6962,52 @@ Kaliumhydrogencarbonat (ii)
 Bemerkungen
 
 817.022.31
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+49
+
+''
+
+150b
+150c
+150d
+160a
+160c
+162
+200
+
+150a
+
+129
+
+''
+
+''
+
+''
 
 Fleisch und Fleischprodukte
 Fleisch
@@ -6911,17 +7021,6 @@ Fleischzubereitungen und 100
 ''
 120
 
-''
-
-''
-
-''
-''
-''
-''
-''
-''
-
 04
 04.01
 ''
@@ -6930,25 +7029,25 @@ Fleischzubereitungen und 100
 
 ''
 
-''
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Carotine
+Paprikaextrakt, Capsanthin, Capsorubin
+Beetenrot
+Sorbinsäure
 
-''
-''
-''
-''
-''
-''
+Einfaches Zuckerkulör
 
-49
+Allurarot AC
 
-''
+Cochenille
 
-''
-451
-Triphosphate
-''
-452
-Polyphosphate
+Allurarot AC
+Brillantblau FCF
+Braun HT
+Kurkumin
+
 ''
 500
 Natriumcarbonate
@@ -6962,52 +7061,13 @@ Milch und Milchprodukte anderer Säugetierarten
 Milch und Milchprodukte
 anderer Säugetierarten
 
-150b
-150c
-150d
-160a
-160c
-162
+Zusatzstoff
 
-150a
-
-129
-
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Carotine
-Paprikaextrakt, Capsanthin, Capsorubin
-Beetenrot
-
-Einfaches Zuckerkulör
-
-Allurarot AC
-
-Cochenille
-
-Allurarot AC
-Brillantblau FCF
-Braun HT
-Kurkumin
-
-Diphosphate
-
-''
-''
 ''
 ''
 ''
 03
 03.01
-
-450
-
-''
-
-Zusatzstoff
-
-''
 
 E Nr.
 
@@ -7018,11 +7078,14 @@ Ziffer
 Zusatzstoffverordnung
 
 GHP
+
+GHP
 GHP
 GHP
 20 mg/kg
 10 mg/kg
 GHP
+1 g/kg
 
 GHP
 
@@ -7035,13 +7098,9 @@ GHP
 GHP
 20 mg/kg
 
-2.5 g/kg
-2.5 g/kg
 GHP
 GHP
 GHP
-
-2.5 g/kg
 
 Höchstmenge
 
@@ -7057,6 +7116,9 @@ Anteil von min. 4 %
 nur für Würste
 ''
 ''
+nur für Füllungen von Ravioli und ähnlichen Produkten;
+einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+nur zur Oberflächenbehandlung von getrockneten Erzeugnissen
 
 nur zur Kennzeichnung und Stempelung
 ''
@@ -7068,10 +7130,6 @@ aus Schafs- und Ziegenmilch sind keine Farbstoffe und in
 UHT-Ziegenmilch sind zusätzlich Natriumcitrate
 (E 331) bis max. 4 g/l zugelassen
 
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-''
 Natriumhydrogencarbonat (ii)
 Kaliumhydrogencarbonat (ii)
 
@@ -7088,9 +7146,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
 ''
 ''
 ''
@@ -7098,9 +7153,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-
 ''
 
 ''
@@ -7125,6 +7177,8 @@ Bemerkungen
 ''
 ''
 ''
+''
+
 ''
 
 ''
@@ -7136,6 +7190,8 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+''
 
 ''
 
@@ -7159,13 +7215,11 @@ Ziffer
 
 202
 
-''
-
-200
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
 
 ''
 
@@ -7189,11 +7243,9 @@ Calciumsorbat
 
 Kaliumsorbat
 
-''
-
-Sorbinsäure
-
 Zusatzstoff
+
+50 mg/kg
 
 100 mg/kg
 
@@ -7217,15 +7269,8 @@ GHP
 
 1 g/kg
 
-GHP
-
-1 g/kg
-
 Höchstmenge
 
-nur für Füllungen von Ravioli und ähnlichen Produkten;
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
-nur zur Oberflächenbehandlung von getrockneten Erzeugnissen
 nur für Füllungen von Ravioli und ähnlichen Produkten;
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 nur zur Oberflächenbehandlung von getrockneten Erzeugnissen
@@ -7248,6 +7293,9 @@ und 250; ausgedrückt als NaNO2
 nur für sterilisierte Fleischerzeugnisse (Fo > 3,00; Fo-Wert 3
 entspricht 3 Minuten Erhitzung bei 121 Grad Celsius);
 Höchstmenge, die bei der Herstellung zugesetzt werden darf;
+einzeln oder als Summe von E 249 und 250; ausgedrückt als
+NaNO2
+nur für Rohschinken und ähnliche Erzeugnisse; Restmenge;
 einzeln oder als Summe von E 249 und 250; ausgedrückt als
 NaNO2
 
@@ -7295,6 +7343,8 @@ Ziffer
 
 Zusatzstoffverordnung
 
+''
+
 252
 
 ''
@@ -7309,9 +7359,9 @@ Zusatzstoffverordnung
 
 250
 
-''
-
 E Nr.
+
+''
 
 Kaliumnitrat
 
@@ -7327,9 +7377,9 @@ Natriumnitrat
 
 Natriumnitrit
 
-''
-
 Zusatzstoff
+
+250 mg/kg
 
 150 mg/kg
 
@@ -7345,13 +7395,8 @@ Zusatzstoff
 
 100 mg/kg
 
-50 mg/kg
-
 Höchstmenge
 
-nur für Rohschinken und ähnliche Erzeugnisse; Restmenge;
-einzeln oder als Summe von E 249 und 250; ausgedrückt als
-NaNO2
 nur für sterilisierte Fleischerzeugnisse (Fo > 3,00; Fo-Wert 3
 entspricht 3 Minuten Erhitzung bei 121 Grad Celsius);
 Höchstmenge, die bei der Herstellung zugesetzt werden darf;
@@ -7379,6 +7424,9 @@ nur für nicht wärmebehandelte Fleischerzeugnisse, ausgenommen Rohschinken, Sal
 Höchstmenge, die bei der Herstellung zugesetzt werden darf;
 einzeln oder als Summe von E 251 und 252; ausgedrückt als
 NaNO3
+nur für Rohschinken (nassgepökelt oder trockengepökelt)
+und ähnliche Erzeugnisse; Restmenge; einzeln oder als
+Summe von E 251 und 252; ausgedrückt als NaNO3
 
 Bemerkungen
 
@@ -7387,6 +7435,34 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
 
 ''
 ''
@@ -7409,34 +7485,6 @@ Bemerkungen
 
 ''
 ''
-''
-''
-''
-''
-
-''
-
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -7456,6 +7504,8 @@ Ziffer
 343
 450
 451
+452
+473
 
 320
 330
@@ -7478,8 +7528,6 @@ Ziffer
 
 ''
 
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
@@ -7490,32 +7538,11 @@ Calciumphosphate
 Magnesiumphosphate
 Diphosphate
 Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
 
-Butylhydroxyanisol
-Citronensäure
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
-Orthophosphorsäure
-
-Natriumerythorbat
-tert.-Butylhydrochinon
-
-Octylgallat
-Dodecylgallat
-Erythorbinsäure
-
-Ascorbinsäure
-Natriumascorbat
-Calciumascorbat
-Propylgallat
-
-''
-
-''
-
-Zusatzstoff
-
+5 g/kg
+5 g/kg
 5 g/kg
 5 g/kg
 5 g/kg
@@ -7532,6 +7559,16 @@ GHP
 
 500 mg/kg
 200 mg/kg
+
+Natriumerythorbat
+tert.-Butylhydrochinon
+
+Butylhydroxyanisol
+Citronensäure
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
+Orthophosphorsäure
 
 200 mg/kg
 200 mg/kg
@@ -7544,13 +7581,21 @@ GHP
 
 300 mg/kg
 
-250 mg/kg
-
 Höchstmenge
 
-nur für Rohschinken (nassgepökelt oder trockengepökelt)
-und ähnliche Erzeugnisse; Restmenge; einzeln oder als
-Summe von E 251 und 252; ausgedrückt als NaNO3
+Octylgallat
+Dodecylgallat
+Erythorbinsäure
+
+Ascorbinsäure
+Natriumascorbat
+Calciumascorbat
+Propylgallat
+
+''
+
+Zusatzstoff
+
 nur für Salami und ähnliche Erzeugnisse; Höchstmenge, die
 bei der Herstellung zugesetzt werden darf (ohne Zusatz von
 E 249 oder 250); einzeln oder als Summe von E 251 und 252;
@@ -7582,10 +7627,16 @@ P2O5
 ''
 ''
 ''
+''
+nur für hitzebehandelte Erzeugnisse; einzeln oder als Summe
+von E 473 und 474; bezogen auf den Fettgehalt
 
 Bemerkungen
 
 817.022.31
+
+''
+''
 
 ''
 ''
@@ -7600,26 +7651,24 @@ Bemerkungen
 Gelatine
 
 ''
-221
 ''
-222
 ''
-223
 ''
-224
 ''
-226
 ''
-227
 ''
-228
 ''
-–
 Kollagen
-Überzüge von Fleischzu- 100
-bereitungen und erzeugnissen
+Überzüge von Fleischzubereitungen und
+-erzeugnissen
 ''
-101
+''
+
+''
+''
+
+''
+''
 
 ''
 ''
@@ -7644,15 +7693,51 @@ bereitungen und erzeugnissen
 04.04
 04.05
 
+''
+''
+
 53
 
 ''
-
-''
 ''
 
-''
-''
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+104
+110
+
+Chinolingelb
+Gelborange S
+
+Riboflavine
+Tartrazin
+
+Kurkumin
+
+100
+
+101
+102
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+alle Zusatzstoffe gemäss Anhang 3
+
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Reaktionsaromen
+Raucharomen
+Schwefeldioxid
 
 –
 –
@@ -7660,6 +7745,25 @@ bereitungen und erzeugnissen
 –
 –
 220
+
+221
+222
+223
+224
+226
+227
+228
+–
+
+Calciumstearoyl-2-lactylat
+Talkum
+Neohesperidin DC
+alle Zusatzstoffe gemäss Anhang 3
+
+Zuckerglyceride
+Natriumstearoyl-2-lactylat
+
+Zusatzstoff
 
 482
 553b
@@ -7669,30 +7773,15 @@ bereitungen und erzeugnissen
 474
 481
 
-452
-473
-
-''
-''
-
-''
-''
-
 E Nr.
 
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-GHP
-
+500 mg/kg
 500 mg/kg
 
-Kurkumin
+GHP
+500 mg/kg
 
-Riboflavine
+500 mg/kg
 
 50 mg/kg
 50 mg/kg
@@ -7716,39 +7805,13 @@ GHP
 5 g/kg
 4 g/kg
 
-5 g/kg
-5 g/kg
-
 Höchstmenge
 
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-alle Zusatzstoffe gemäss Anhang 3
-
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Reaktionsaromen
-Raucharomen
-Schwefeldioxid
-
-Calciumstearoyl-2-lactylat
-Talkum
-Neohesperidin DC
-alle Zusatzstoffe gemäss Anhang 3
-
-Zuckerglyceride
-Natriumstearoyl-2-lactylat
-
-Polyphosphate
-Zuckerester von Speisefettsäuren
-
-Zusatzstoff
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+''
+''
 
 es sind die gleichen Zusatzstoffe zugelassen wie bei Gelatine
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
@@ -7766,9 +7829,6 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 
 ''
-nur für hitzebehandelte Erzeugnisse; einzeln oder als Summe
-von E 473 und 474; bezogen auf den Fettgehalt
-''
 nur für Konserven auf Basis von gehacktem oder in Würfel
 zerteiltem Fleisch; einzeln oder als Summe von E 481 und
 482
@@ -7783,39 +7843,6 @@ Bemerkungen
 817.022.31
 
 ''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-
-''
-''
-''
-
-''
-
-''
-''
-''
 ''
 ''
 ''
@@ -7836,6 +7863,43 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+''
+''
 ''
 ''
 ''
@@ -7845,6 +7909,12 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+160e
+160f
+161b
+162
+163
 
 160a
 160c
@@ -7861,8 +7931,6 @@ Ziffer
 
 142
 
-104
-110
 120
 122
 124
@@ -7873,11 +7941,15 @@ Ziffer
 140
 141
 
-102
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Apocarotinal
+Apocarotinsäureester
+Lutein
+Beetenrot
+Anthocyane
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -7892,8 +7964,6 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-Chinolingelb
-Gelborange S
 Cochenille
 Azorubin
 Ponceau 4R
@@ -7906,10 +7976,14 @@ Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-Tartrazin
-
 Zusatzstoff
 
+500 mg/kg
+500 mg/kg
+500 mg/kg
+GHP
+GHP
+
 GHP
 GHP
 500 mg/kg
@@ -7932,36 +8006,30 @@ GHP
 500 mg/kg
 500 mg/kg
 500 mg/kg
-500 mg/kg
-500 mg/kg
 GHP
 GHP
-
-500 mg/kg
 
 Höchstmenge
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 ''
 ''
+''
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
 ''
 ''
 ''
@@ -7974,11 +8042,6 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
-''
 ''
 ''
 ''
@@ -8006,12 +8069,12 @@ Wursthäute, essbare
 ''
 ''
 ''
+''
+''
+''
+''
+''
 
-''
-''
-''
-''
-''
 ''
 ''
 ''
@@ -8034,6 +8097,11 @@ Wursthäute, essbare
 ''
 ''
 04.06
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -8062,6 +8130,11 @@ Zusatzstoffverordnung
 104
 110
 120
+122
+124
+129
+131
+132
 
 202
 203
@@ -8071,11 +8144,6 @@ Zusatzstoffverordnung
 219
 338
 
-160e
-160f
-161b
-162
-163
 170
 171
 172
@@ -8097,6 +8165,11 @@ Tartrazin
 Chinolingelb
 Gelborange S
 Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
 
 Kaliumsorbat
 Calciumsorbat
@@ -8106,11 +8179,6 @@ Methyl-p-hydroxybenzoat
 Natriummethyl-p-hydroxybenzoat
 Orthophosphorsäure
 
-Apocarotinal
-Apocarotinsäureester
-Lutein
-Beetenrot
-Anthocyane
 Calciumcarbonat
 Titandioxid
 Eisenoxide und -hydroxide
@@ -8124,28 +8192,28 @@ GHP
 GHP
 GHP
 GHP
-
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-4 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
 GHP
 GHP
+GHP
+GHP
+GHP
+
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+4 g/kg
+
 GHP
 GHP
 GHP
@@ -8173,65 +8241,47 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 ''
 ''
 
-''
-''
-''
-
 Bemerkungen
 
 817.022.31
 
-56
-
+''
+''
 ''
 
 ''
-142
 ''
-150a
 ''
-150b
 ''
-150c
 ''
-150d
 ''
-151
 ''
-153
 ''
-155
 ''
-160a
 ''
-160b
 ''
-160c
 ''
-160d
 ''
-160e
 ''
-160f
 ''
-161b
 ''
-162
 ''
-163
 ''
-170
 ''
-171
 ''
-172
 ''
-–
 Zubereitungen zum
-101
 Panieren von Lebensmitteln
 ''
-140
+''
+
+''
+''
+''
+
+''
+''
+''
 
 ''
 ''
@@ -8256,48 +8306,64 @@ Panieren von Lebensmitteln
 ''
 04.07
 
-122
-124
-129
-131
-132
-133
-140
-141
-
-''
-''
-''
-''
-''
 ''
 ''
 ''
 
-''
-''
-''
-''
-''
-''
-''
-''
+56
 
-E Nr.
+''
+''
 
 Lebensmittel
 
 Ziffer
 
+150a
+150b
+150c
+
+140
+141
+
+142
+150a
+150b
+150c
+150d
+151
+153
+155
+160a
+160b
+160c
+160d
+160e
+160f
+161b
+162
+163
+170
+171
+172
+–
+101
+
+133
+140
+141
+
+E Nr.
+
 Lebensmittel und Gebrauchsgegenstände
 
 Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
 
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
 Brillantblau FCF
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
@@ -8328,6 +8394,11 @@ Riboflavine
 Zusatzstoff
 
 GHP
+GHP
+GHP
+
+GHP
+GHP
 
 GHP
 
@@ -8355,11 +8426,6 @@ GHP
 GHP
 GHP
 GHP
-GHP
-GHP
-GHP
-GHP
-GHP
 
 Höchstmenge
 
@@ -8367,11 +8433,6 @@ Bemerkungen
 
 817.022.31
 
-''
-
-''
-''
-''
 ''
 ''
 ''
@@ -8401,12 +8462,11 @@ Fische, unverarbeitet
 (auch gefroren oder
 tiefgefroren)
 ''
+''
+''
 
 ''
 
-''
-''
-''
 ''
 ''
 ''
@@ -8434,8 +8494,12 @@ tiefgefroren)
 05
 05.01
 
+''
+
 57
 
+''
+''
 ''
 
 Lebensmittel
@@ -8444,13 +8508,54 @@ Ziffer
 
 Zusatzstoffverordnung
 
+316
+
+GHP
+GHP
+1.5 g/kg
+1.5 g/kg
+
+Natriumerythorbat
+
+GHP
+
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+10 mg/kg
+
+2 g/kg
+2 g/kg
+12 g/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+2 g/kg
+
+Höchstmenge
+
 Natriumascorbat
+Calciumascorbat
+Erythorbinsäure
 
 Ascorbinsäure
 
 300
 
 301
+302
+315
 
 Natriumphosphate
 Kaliumphosphate
@@ -8466,11 +8571,6 @@ Kaliumsorbat
 Calciumsorbat
 Orthophosphorsäure
 
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Pflanzenkohle
 Carotine
@@ -8498,9 +8598,6 @@ Zusatzstoff
 203
 338
 
-150a
-150b
-150c
 150d
 153
 160a
@@ -8512,46 +8609,15 @@ Zusatzstoff
 172
 200
 
-141
-
 E Nr.
 
-GHP
+nur für gefrorene und tiefgefrorene Fische mit roter Haut;
+einzeln oder als Summe von E 315 und 316; ausgedrückt als
+freie Säure
+''
 
-GHP
-
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-10 mg/kg
-
-2 g/kg
-2 g/kg
-12 g/kg
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-2 g/kg
-
-GHP
-
-Höchstmenge
-
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+einzeln oder als Summe von E 200, 202 und 203;
+ausgedrückt als freie Säure
 ''
 ''
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
@@ -8568,10 +8634,6 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-
-''
 ''
 ''
 ''
@@ -8598,9 +8660,9 @@ Bemerkungen
 Fische, verarbeitet
 
 ''
-''
 
 ''
+
 ''
 ''
 ''
@@ -8626,11 +8688,19 @@ Fische, verarbeitet
 ''
 05.02
 
+''
+
+''
+
 58
 
 Lebensmittel
 
 Ziffer
+
+101
+
+''
 
 965
 966
@@ -8651,19 +8721,19 @@ Ziffer
 343
 420
 
-316
 330
 331
 332
 333
 338
 
-302
-315
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Riboflavine
+
+''
 
 Maltit, Maltitsirup
 Lactit
@@ -8684,17 +8754,17 @@ Calciumphosphate
 Magnesiumphosphate
 Sorbit, Sorbitsirup
 
-Natriumerythorbat
 Citronensäure
 Natriumcitrate
 Kaliumcitrate
 Calciumcitrate
 Orthophosphorsäure
 
-Calciumascorbat
-Erythorbinsäure
-
 Zusatzstoff
+
+GHP
+
+500 mg/kg
 
 GHP
 GHP
@@ -8715,15 +8785,11 @@ GHP
 5 g/kg
 GHP
 
-1.5 g/kg
 GHP
 GHP
 GHP
 GHP
 5 g/kg
-
-GHP
-1.5 g/kg
 
 Höchstmenge
 
@@ -8751,11 +8817,10 @@ Zwecke als zur Süssung
 nur für Fischpasten und Räucherfische; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-
-nur für gefrorene und tiefgefrorene Fische mit roter Haut;
-einzeln oder als Summe von E 315 und 316; ausgedrückt als
-freie Säure
-''
+nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+nur für Räucherfische, Fischpasten und Surimi
 
 Bemerkungen
 
@@ -8764,7 +8829,6 @@ Bemerkungen
 ''
 
 ''
-''
 
 ''
 
@@ -8786,7 +8850,6 @@ Bemerkungen
 
 ''
 
-''
 ''
 
 ''
@@ -8815,6 +8878,8 @@ Ziffer
 
 Zusatzstoffverordnung
 
+124
+
 ''
 
 122
@@ -8833,12 +8898,11 @@ Zusatzstoffverordnung
 
 ''
 
-101
 102
 
-''
-
 E Nr.
+
+Ponceau 4R
 
 ''
 
@@ -8858,15 +8922,10 @@ Chinolingelb
 
 ''
 
-Riboflavine
 Tartrazin
-
-''
 
 Zusatzstoff
 
-500 mg/kg
-
 100 mg/kg
 
 500 mg/kg
@@ -8883,17 +8942,14 @@ Zusatzstoff
 
 500 mg/kg
 
-GHP
 100 mg/kg
 
 500 mg/kg
+
+100 mg/kg
 
 Höchstmenge
 
-nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-nur für Räucherfische, Fischpasten und Surimi
 nur für Fischpasten und Räucherfische; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
@@ -8924,6 +8980,9 @@ Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
+nur für Fischpasten und Räucherfische; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -8932,8 +8991,6 @@ Bemerkungen
 ''
 
 ''
-
-''
 ''
 
 ''
@@ -8955,17 +9012,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-
-''
-''
-
-''
-
-''
-
 ''
 
 ''
@@ -8973,6 +9019,25 @@ Bemerkungen
 ''
 ''
 
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
 ''
 
 60
@@ -8980,6 +9045,11 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+150a
+150b
+
+''
 
 142
 
@@ -9002,16 +9072,47 @@ Ziffer
 
 ''
 
-124
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+
+''
+
+GHP
+GHP
 
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
+
+GHP
+GHP
+
+100 mg/kg
+
+500 mg/kg
+
+500 mg/kg
+
+100 mg/kg
+
+500 mg/kg
+
+100 mg/kg
+
+100 mg/kg
+500 mg/kg
+
+500 mg/kg
+100 mg/kg
+
+500 mg/kg
+
+Höchstmenge
 
 ''
 
@@ -9029,42 +9130,17 @@ Allurarot AC
 
 ''
 
-Ponceau 4R
-
 Zusatzstoff
-
-500 mg/kg
-
-GHP
-GHP
-
-500 mg/kg
-
-100 mg/kg
-
-500 mg/kg
-
-100 mg/kg
-
-100 mg/kg
-500 mg/kg
-
-500 mg/kg
-100 mg/kg
-
-500 mg/kg
-
-100 mg/kg
-
-Höchstmenge
 
 nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-
 nur für Fischpasten und Räucherfische; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Räucherfische, Fischpasten und Surimi
+''
+
 nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
@@ -9096,10 +9172,6 @@ Bemerkungen
 817.022.31
 
 ''
-
-''
-''
-''
 ''
 ''
 
@@ -9122,7 +9194,7 @@ Bemerkungen
 ''
 
 ''
-''
+
 ''
 ''
 ''
@@ -9137,6 +9209,10 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+
 ''
 
 ''
@@ -9150,6 +9226,10 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+160f
+
+''
 
 160e
 
@@ -9167,15 +9247,15 @@ Zusatzstoffverordnung
 
 ''
 
-150a
-150b
 150c
 150d
 151
 
-''
-
 E Nr.
+
+Apocarotinsäureester
+
+''
 
 Apocarotinal
 
@@ -9193,15 +9273,15 @@ Braun HT
 
 ''
 
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-''
-
 Zusatzstoff
+
+100 mg/kg
+
+500 mg/kg
 
 100 mg/kg
 
@@ -9221,19 +9301,10 @@ GHP
 
 GHP
 GHP
-GHP
-GHP
-100 mg/kg
-
 100 mg/kg
 
 Höchstmenge
 
-nur für Fischpasten und Räucherfische; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Räucherfische, Fischpasten und Surimi
-''
 ''
 ''
 nur für Fischpasten und Räucherfische; einzeln oder als
@@ -9261,6 +9332,12 @@ nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
 nur für Fischpasten und Räucherfische; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+nur für Fischpasten und Räucherfische; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -9273,10 +9350,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
 ''
 ''
 ''
@@ -9304,6 +9377,10 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+
 ''
 
 ''
@@ -9317,6 +9394,10 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+''
+
+203
 
 ''
 
@@ -9337,13 +9418,13 @@ Ziffer
 
 ''
 
-160f
-
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
+
+Calciumsorbat
 
 ''
 
@@ -9364,10 +9445,6 @@ Lutein
 
 ''
 
-Apocarotinsäureester
-
-''
-
 Zusatzstoff
 
 200 mg/kg
@@ -9376,16 +9453,16 @@ Zusatzstoff
 
 200 mg/kg
 
+2 g/kg
+
+200 mg/kg
+
 GHP
 GHP
 GHP
 GHP
 GHP
 2 g/kg
-
-500 mg/kg
-
-100 mg/kg
 
 500 mg/kg
 
@@ -9395,12 +9472,6 @@ GHP
 
 Höchstmenge
 
-nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-nur für Fischpasten und Räucherfische; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für Surimi; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
@@ -9425,6 +9496,11 @@ als Summe von E 200, 202, 203, 210, 211, 212 und 213;
 ausgedrückt als freie Säure
 nur für gesalzene und getrocknete Fische; einzeln oder als
 Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
+nur für teilweise haltbar gemachte Erzeugnisse; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für gesalzene und getrocknete Fische; einzeln oder als
+Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 
 Bemerkungen
 
@@ -9449,7 +9525,11 @@ Bemerkungen
 ''
 
 ''
-
+''
+''
+''
+''
+''
 ''
 
 ''
@@ -9471,11 +9551,11 @@ Bemerkungen
 ''
 
 ''
-
 ''
-
 ''
-
+''
+''
+''
 ''
 
 63
@@ -9487,6 +9567,12 @@ Ziffer
 Zusatzstoffverordnung
 
 221
+222
+223
+224
+226
+227
+228
 
 220
 
@@ -9506,13 +9592,15 @@ Zusatzstoffverordnung
 
 210
 
-''
-
-203
-
 E Nr.
 
 Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
 
 Schwefeldioxid
 
@@ -9532,19 +9620,17 @@ Natriumbenzoat
 
 Benzoesäure
 
-''
-
-Calciumsorbat
-
 Zusatzstoff
 
 200 mg/kg
-
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
 200 mg/kg
 
 200 mg/kg
-
-2 g/kg
 
 200 mg/kg
 
@@ -9584,14 +9670,15 @@ als Summe von E 200, 202, 203, 210, 211, 212 und 213;
 ausgedrückt als freie Säure
 nur für gesalzene und getrocknete Fische; einzeln oder als
 Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur für teilweise haltbar gemachte Erzeugnisse; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für gesalzene und getrocknete Fische; einzeln oder als
-Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 nur für gesalzene und getrocknete Dorschfische (Gadidae);
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
+''
+''
+''
+''
+''
+''
 ''
 
 Bemerkungen
@@ -9599,12 +9686,6 @@ Bemerkungen
 817.022.31
 
 ''
-''
-''
-''
-''
-''
-''
 
 ''
 ''
@@ -9632,18 +9713,15 @@ Bemerkungen
 
 ''
 ''
+
 ''
-''
-''
-''
+
 ''
 
 ''
 ''
 
 ''
-''
-
 ''
 
 ''
@@ -9658,6 +9736,13 @@ Bemerkungen
 
 ''
 
+''
+
+''
+
+''
+
+''
 ''
 
 ''
@@ -9667,6 +9752,11 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+''
+
+385
+450
 
 ''
 
@@ -9692,17 +9782,16 @@ Ziffer
 252
 315
 
-222
-223
-224
-226
-227
-228
 251
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
+
+Calciumdinatrium-EDTA
+Diphosphate
 
 ''
 
@@ -9720,64 +9809,51 @@ Kaliumphosphate
 
 Natriumphosphate
 
-''
+1 g/kg
+
+75 mg/kg
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+1.5 g/kg
+5 g/kg
 
 Natriumerythorbat
 Orthophosphorsäure
 
-Kaliumnitrat
-Erythorbinsäure
-
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Natriumnitrat
-
-Zusatzstoff
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-1.5 g/kg
-5 g/kg
+''
 
 500 mg/kg
 1.5 g/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
 500 mg/kg
 
 Höchstmenge
 
-''
-''
-''
-''
-''
-''
+Kaliumnitrat
+Erythorbinsäure
+
+Natriumnitrat
+
+Zusatzstoff
+
 nur für eingelegte Heringe und Sprotten; Höchstmenge, die
 bei der Herstellung zugesetzt werden darf; einzeln oder als
 Summe von E 251 und 252; ausgedrückt als NaNO3
@@ -9806,15 +9882,15 @@ nur für Fischpasten; einzeln oder als Summe von E 338, 339,
 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 nur für Surimi; einzeln oder als Summe von E 338, 339, 340,
 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Konserven
+nur für Fischpasten; einzeln oder als Summe von E 338, 339,
+340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Surimi; einzeln oder als Summe von E 338, 339, 340,
+341, 343, 450, 451 und 452; ausgedrückt als P2O5
 
 Bemerkungen
 
 817.022.31
-
-''
-''
-
-''
 
 ''
 
@@ -9842,9 +9918,6 @@ gefroren oder tiefgefroren)
 ''
 
 ''
-''
-
-''
 
 ''
 
@@ -9868,6 +9941,8 @@ gefroren oder tiefgefroren)
 ''
 05.03
 
+''
+
 65
 
 ''
@@ -9877,6 +9952,8 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+''
 
 ''
 
@@ -9902,12 +9979,9 @@ Zusatzstoffverordnung
 
 451
 
-''
-
-385
-450
-
 E Nr.
+
+''
 
 ''
 
@@ -9933,12 +10007,9 @@ Polyphosphate
 
 Triphosphate
 
-''
-
-Calciumdinatrium-EDTA
-Diphosphate
-
 Zusatzstoff
+
+300 mg/kg
 
 200 mg/kg
 
@@ -9964,11 +10035,6 @@ GHP
 
 5 g/kg
 
-1 g/kg
-
-75 mg/kg
-5 g/kg
-
 Höchstmenge
 
 nur für Krebstiere der Familien Penaeidae, Solenceridae und
@@ -9979,12 +10045,11 @@ nur für Krebstiere der Familien Penaeidae, Solenceridae und
 Aristeidae zwischen 80 und 120 Einheiten; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2; im essbaren Anteil
+nur für Krebstiere der Familien Penaeidae, Solenceridae und
+Aristeidae bei mehr als 120 Einheiten; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
 
-nur für Konserven
-nur für Fischpasten; einzeln oder als Summe von E 338, 339,
-340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Surimi; einzeln oder als Summe von E 338, 339, 340,
-341, 343, 450, 451 und 452; ausgedrückt als P2O5
 nur für Fischpasten; einzeln oder als Summe von E 338, 339,
 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 nur für Surimi; einzeln oder als Summe von E 338, 339, 340,
@@ -10042,6 +10107,8 @@ Lebensmittel
 
 Ziffer
 
+''
+
 223
 
 ''
@@ -10056,19 +10123,37 @@ Ziffer
 
 221
 
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+200 mg/kg
+
+150 mg/kg
 
 Natriummetabisulfit
 
 ''
 
+300 mg/kg
+
 ''
 
+200 mg/kg
+
+150 mg/kg
+
 Natriumhydrogensulfit
+
+''
+
+300 mg/kg
+
+200 mg/kg
+
+150 mg/kg
+
+Höchstmenge
 
 ''
 
@@ -10076,32 +10161,8 @@ Natriumhydrogensulfit
 
 Natriumsulfit
 
-''
-
 Zusatzstoff
 
-150 mg/kg
-
-300 mg/kg
-
-200 mg/kg
-
-150 mg/kg
-
-300 mg/kg
-
-200 mg/kg
-
-150 mg/kg
-
-300 mg/kg
-
-Höchstmenge
-
-nur für Krebstiere der Familien Penaeidae, Solenceridae und
-Aristeidae bei mehr als 120 Einheiten; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
 nur für Krebstiere der Familien Penaeidae, Solenceridae und
 Aristeidae, wenn weniger als 80 Einheiten; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
@@ -10128,6 +10189,10 @@ Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2; im essbaren Anteil
 nur für Krebstiere der Familien Penaeidae, Solenceridae und
 Aristeidae, wenn weniger als 80 Einheiten; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
+nur für Krebstiere der Familien Penaeidae, Solenceridae und
+Aristeidae zwischen 80 und 120 Einheiten; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2; im essbaren Anteil
 
@@ -10175,6 +10240,8 @@ Ziffer
 
 Zusatzstoffverordnung
 
+227
+
 ''
 
 ''
@@ -10189,9 +10256,9 @@ Zusatzstoffverordnung
 
 ''
 
-''
-
 E Nr.
+
+Calciumhydrogensulfit
 
 ''
 
@@ -10207,14 +10274,8 @@ Kaliummetabisulfit
 
 ''
 
-''
-
 Zusatzstoff
 
-300 mg/kg
-
-200 mg/kg
-
 150 mg/kg
 
 300 mg/kg
@@ -10226,14 +10287,14 @@ Zusatzstoff
 300 mg/kg
 
 200 mg/kg
+
+150 mg/kg
+
+300 mg/kg
 
 Höchstmenge
 
 nur für Krebstiere der Familien Penaeidae, Solenceridae und
-Aristeidae zwischen 80 und 120 Einheiten; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
-nur für Krebstiere der Familien Penaeidae, Solenceridae und
 Aristeidae bei mehr als 120 Einheiten; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2; im essbaren Anteil
@@ -10259,6 +10320,10 @@ Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2; im essbaren Anteil
 nur für Krebstiere der Familien Penaeidae, Solenceridae und
 Aristeidae bei mehr als 120 Einheiten; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
+nur für Krebstiere der Familien Penaeidae, Solenceridae und
+Aristeidae, wenn weniger als 80 Einheiten; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2; im essbaren Anteil
 
@@ -10277,6 +10342,28 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
 
 ''
 ''
@@ -10287,22 +10374,6 @@ Bemerkungen
 ''
 ''
 
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-''
-''
 ''
 ''
 ''
@@ -10313,6 +10384,11 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+339
+340
+341
+343
 
 300
 301
@@ -10333,11 +10409,14 @@ Ziffer
 
 ''
 
-227
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
 
 Ascorbinsäure
 Natriumascorbat
@@ -10358,9 +10437,12 @@ Kaliumhydrogensulfit
 
 ''
 
-Calciumhydrogensulfit
-
 Zusatzstoff
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 
 GHP
 GHP
@@ -10381,17 +10463,15 @@ GHP
 
 200 mg/kg
 
-150 mg/kg
-
 Höchstmenge
 
 nur wenn gefroren oder tiefgefroren; einzeln oder als Summe
 von E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+''
+''
+''
+''
 
-nur für Krebstiere der Familien Penaeidae, Solenceridae und
-Aristeidae, wenn weniger als 80 Einheiten; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
 nur für Krebstiere der Familien Penaeidae, Solenceridae und
 Aristeidae zwischen 80 und 120 Einheiten; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
@@ -10417,10 +10497,6 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
 ''
 ''
 
@@ -10447,9 +10523,7 @@ verarbeitet
 ''
 
 ''
-''
-''
-''
+
 ''
 ''
 
@@ -10474,6 +10548,8 @@ verarbeitet
 
 ''
 
+''
+
 69
 
 Lebensmittel
@@ -10481,6 +10557,8 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+104
 
 ''
 
@@ -10503,14 +10581,12 @@ Zusatzstoffverordnung
 421
 450
 
-339
-340
-341
-343
 385
 420
 
 E Nr.
+
+Chinolingelb
 
 ''
 
@@ -10533,14 +10609,12 @@ Isomalt
 Mannit
 Diphosphate
 
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
 Calciumdinatrium-EDTA
 Sorbit, Sorbitsirup
 
 Zusatzstoff
+
+100 mg/kg
 
 250 mg/kg
 
@@ -10563,19 +10637,11 @@ GHP
 GHP
 5 g/kg
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
 75 mg/kg
 GHP
 
 Höchstmenge
 
-''
-''
-''
-''
 nur wenn gefroren oder tiefgefroren
 nur wenn gefroren oder tiefgefroren und für andere Zwecke
 als zur Süssung
@@ -10604,6 +10670,9 @@ nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
 nur für gekochte Krebstiere; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
+nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
 
 Bemerkungen
 
@@ -10659,6 +10728,8 @@ Lebensmittel
 
 Ziffer
 
+''
+
 129
 
 ''
@@ -10679,11 +10750,11 @@ Ziffer
 
 ''
 
-104
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
 
 Allurarot AC
 
@@ -10705,12 +10776,8 @@ Gelborange S
 
 ''
 
-Chinolingelb
-
 Zusatzstoff
 
-100 mg/kg
-
 250 mg/kg
 
 100 mg/kg
@@ -10730,12 +10797,11 @@ Zusatzstoff
 250 mg/kg
 
 100 mg/kg
+
+250 mg/kg
 
 Höchstmenge
 
-nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
 nur für gekochte Krebstiere; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
@@ -10766,6 +10832,9 @@ E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
+nur für gekochte Krebstiere; einzeln oder als Summe von
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -10784,8 +10853,6 @@ Bemerkungen
 ''
 
 ''
-
-''
 ''
 
 ''
@@ -10796,7 +10863,6 @@ Bemerkungen
 ''
 ''
 ''
-
 ''
 
 ''
@@ -10818,6 +10884,7 @@ Bemerkungen
 
 ''
 
+''
 ''
 ''
 ''
@@ -10835,6 +10902,7 @@ Zusatzstoffverordnung
 150b
 150c
 150d
+151
 
 ''
 
@@ -10855,21 +10923,47 @@ Zusatzstoffverordnung
 
 131
 
-''
-
 E Nr.
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
 
 ''
+
+GHP
+GHP
 
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
+
+GHP
+GHP
+GHP
+GHP
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+Höchstmenge
 
 ''
 
@@ -10883,37 +10977,7 @@ Indigotin
 
 Patentblau V
 
-''
-
 Zusatzstoff
-
-GHP
-GHP
-GHP
-GHP
-
-250 mg/kg
-
-100 mg/kg
-
-GHP
-GHP
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-Höchstmenge
 
 nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
@@ -10925,10 +10989,10 @@ nur für Pasten und gekochte Krebstiere
 ''
 ''
 ''
+nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
 
-nur für gekochte Krebstiere; einzeln oder als Summe von
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f und 161b
 nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
@@ -10957,8 +11021,6 @@ Bemerkungen
 ''
 
 ''
-
-''
 ''
 
 ''
@@ -10988,6 +11050,8 @@ Bemerkungen
 
 ''
 ''
+''
+
 ''
 
 ''
@@ -11005,6 +11069,8 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+161b
 
 ''
 
@@ -11027,11 +11093,11 @@ Ziffer
 
 ''
 
-151
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Lutein
 
 ''
 
@@ -11054,10 +11120,10 @@ Braun HT
 
 ''
 
-Brillantschwarz BN
-
 Zusatzstoff
 
+100 mg/kg
+
 250 mg/kg
 
 100 mg/kg
@@ -11078,14 +11144,9 @@ GHP
 100 mg/kg
 
 250 mg/kg
-
-100 mg/kg
 
 Höchstmenge
 
-nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
 nur für gekochte Krebstiere; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
@@ -11116,6 +11177,9 @@ nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
 nur für gekochte Krebstiere; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
+nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
 
 Bemerkungen
 
@@ -11124,14 +11188,10 @@ Bemerkungen
 ''
 
 ''
-
 ''
 ''
 ''
 ''
-''
-''
-
 ''
 
 ''
@@ -11149,10 +11209,14 @@ Bemerkungen
 ''
 
 ''
+
 ''
 ''
 ''
 ''
+''
+''
+
 ''
 
 ''
@@ -11175,6 +11239,8 @@ Ziffer
 
 Zusatzstoffverordnung
 
+''
+
 210
 
 ''
@@ -11196,9 +11262,9 @@ Zusatzstoffverordnung
 
 ''
 
-161b
-
 E Nr.
+
+''
 
 Benzoesäure
 
@@ -11221,9 +11287,9 @@ Sorbinsäure
 
 ''
 
-Lutein
-
 Zusatzstoff
+
+6 g/kg
 
 1 g/kg
 
@@ -11246,13 +11312,8 @@ GHP
 
 250 mg/kg
 
-100 mg/kg
-
 Höchstmenge
 
-nur für Pasten; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
 nur für gekochte Krebstiere; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
@@ -11282,6 +11343,9 @@ und 213; ausgedrückt als freie Säure
 nur für gekochte Krebs- und Weichtiere (auch in Öl, Lake,
 Marinade usw.); einzeln oder als Summe von E 210, 211,
 212 und 213; ausgedrückt als freie Säure
+nur für gekochte Crangon crangon und Crangon vulgaris;
+einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
+und 213; ausgedrückt als freie Säure
 
 Bemerkungen
 
@@ -11337,6 +11401,8 @@ Ziffer
 
 ''
 
+''
+
 220
 
 ''
@@ -11351,11 +11417,11 @@ Ziffer
 
 211
 
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
 
 ''
 
@@ -11375,9 +11441,9 @@ Kaliumbenzoat
 
 Natriumbenzoat
 
-''
-
 Zusatzstoff
+
+270 mg/kg
 
 180 mg/kg
 
@@ -11397,13 +11463,8 @@ Zusatzstoff
 
 1 g/kg
 
-6 g/kg
-
 Höchstmenge
 
-nur für gekochte Crangon crangon und Crangon vulgaris;
-einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
-und 213; ausgedrückt als freie Säure
 nur für gekochte Krebs- und Weichtiere (auch in Öl, Lake,
 Marinade usw.); einzeln oder als Summe von E 210, 211,
 212 und 213; ausgedrückt als freie Säure
@@ -11432,6 +11493,9 @@ im essbaren Anteil
 nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae zwischen 80 und 120 Einheiten; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2; im essbaren Anteil
+nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
 
 Bemerkungen
 
@@ -11481,6 +11545,8 @@ Zusatzstoffverordnung
 
 ''
 
+''
+
 222
 
 ''
@@ -11491,9 +11557,9 @@ Zusatzstoffverordnung
 
 221
 
-''
-
 E Nr.
+
+''
 
 ''
 
@@ -11509,10 +11575,10 @@ Natriumhydrogensulfit
 
 Natriumsulfit
 
-''
-
 Zusatzstoff
 
+270 mg/kg
+
 180 mg/kg
 
 135 mg/kg
@@ -11526,14 +11592,9 @@ Zusatzstoff
 50 mg/kg
 
 135 mg/kg
-
-270 mg/kg
 
 Höchstmenge
 
-nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
 nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae, wenn weniger als 80 Einheiten; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2; im essbaren Anteil
@@ -11557,6 +11618,9 @@ oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae zwischen 80 und 120 Einheiten; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2; im essbaren Anteil
+nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
 
 Bemerkungen
 
@@ -11604,6 +11668,8 @@ Ziffer
 
 ''
 
+''
+
 224
 
 ''
@@ -11614,11 +11680,11 @@ Ziffer
 
 223
 
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
 
 ''
 
@@ -11634,16 +11700,8 @@ Kaliummetabisulfit
 
 Natriummetabisulfit
 
-''
-
 Zusatzstoff
 
-180 mg/kg
-
-135 mg/kg
-
-50 mg/kg
-
 270 mg/kg
 
 180 mg/kg
@@ -11653,12 +11711,15 @@ Zusatzstoff
 50 mg/kg
 
 270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
 
 Höchstmenge
 
-nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
 nur für gekochte Krebstiere und Kopffüsser (auch in Öl,
 Lake, Marinade usw.); einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2;
@@ -11682,6 +11743,9 @@ oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae zwischen 80 und 120 Einheiten; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2; im essbaren Anteil
+nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
 
 Bemerkungen
 
@@ -11731,6 +11795,8 @@ Zusatzstoffverordnung
 
 ''
 
+''
+
 227
 
 ''
@@ -11741,9 +11807,9 @@ Zusatzstoffverordnung
 
 226
 
-''
-
 E Nr.
+
+''
 
 ''
 
@@ -11759,16 +11825,8 @@ Calciumhydrogensulfit
 
 Calciumsulfit
 
-''
-
 Zusatzstoff
 
-180 mg/kg
-
-135 mg/kg
-
-50 mg/kg
-
 270 mg/kg
 
 180 mg/kg
@@ -11778,12 +11836,15 @@ Zusatzstoff
 50 mg/kg
 
 270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
 
 Höchstmenge
 
-nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
 nur für gekochte Krebstiere und Kopffüsser (auch in Öl,
 Lake, Marinade usw.); einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2;
@@ -11807,10 +11868,17 @@ oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae zwischen 80 und 120 Einheiten; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2; im essbaren Anteil
+nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2; im essbaren Anteil
 
 Bemerkungen
 
 817.022.31
+
+''
+
+''
 
 ''
 
@@ -11858,6 +11926,10 @@ Lebensmittel
 
 Ziffer
 
+341
+
+''
+
 340
 
 ''
@@ -11876,11 +11948,13 @@ Ziffer
 
 228
 
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Calciumphosphate
+
+''
 
 Kaliumphosphate
 
@@ -11900,9 +11974,11 @@ Orthophosphorsäure
 
 Kaliumhydrogensulfit
 
-''
-
 Zusatzstoff
+
+5 g/kg
+
+1 g/kg
 
 5 g/kg
 
@@ -11922,13 +11998,8 @@ Zusatzstoff
 
 50 mg/kg
 
-270 mg/kg
-
 Höchstmenge
 
-nur für gekochte Krebstiere der Familien Penaeidae, Solenceridae und Aristeidae bei mehr als 120 Einheiten; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2; im essbaren Anteil
 nur für gekochte Krebstiere und Kopffüsser (auch in Öl,
 Lake, Marinade usw.); einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2;
@@ -11955,6 +12026,11 @@ nur für Konserven; einzeln oder als Summe von E 338, 339,
 nur wenn gefroren, tiefgefroren oder für Pasten; einzeln oder
 als Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
 ausgedrückt als P2O5
+nur für Konserven; einzeln oder als Summe von E 338, 339,
+340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur wenn gefroren, tiefgefroren oder für Pasten; einzeln oder
+als Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
 
 Bemerkungen
 
@@ -11967,10 +12043,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
 ''
 
 ''
@@ -11989,9 +12061,9 @@ Bemerkungen
 ''
 ''
 ''
-
 ''
-
+''
+''
 ''
 
 ''
@@ -12013,6 +12085,10 @@ Bemerkungen
 
 ''
 
+''
+''
+''
+''
 ''
 ''
 ''
@@ -12034,6 +12110,10 @@ Zusatzstoffverordnung
 955
 959
 962
+–
+–
+–
+–
 
 ''
 
@@ -12054,10 +12134,6 @@ Zusatzstoffverordnung
 
 ''
 
-341
-
-''
-
 E Nr.
 
 Acesulfam K
@@ -12066,6 +12142,10 @@ Saccharin
 Sucralose
 Neohesperidin DC
 Aspartam-Acesulfamsalz
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
 
 ''
 
@@ -12086,11 +12166,11 @@ Magnesiumphosphate
 
 ''
 
-Calciumphosphate
-
-''
-
 Zusatzstoff
+
+GHP
+GHP
+GHP
 
 200 mg/kg
 300 mg/kg
@@ -12118,17 +12198,8 @@ Zusatzstoff
 
 1 g/kg
 
-5 g/kg
-
-1 g/kg
-
 Höchstmenge
 
-nur für Konserven; einzeln oder als Summe von E 338, 339,
-340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur wenn gefroren, tiefgefroren oder für Pasten; einzeln oder
-als Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
 nur für Konserven; einzeln oder als Summe von E 338, 339,
 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 nur wenn gefroren, tiefgefroren oder für Pasten; einzeln oder
@@ -12163,13 +12234,8 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
-''
-''
-Fischrogen
+101
+102
 
 ''
 ''
@@ -12193,14 +12259,8 @@ Fischrogen
 ''
 ''
 ''
-
 ''
 ''
-''
-''
-''
-''
-05.05
 
 ''
 ''
@@ -12221,19 +12281,29 @@ Fischrogen
 
 ''
 
+''
+''
 ''
 ''
 ''
 
 80
 
-Lebensmittel
+–
+–
+100
 
-Ziffer
+''
+''
+''
+''
+05.05 Fischrogen
 
 150a
 150b
 150c
+150d
+151
 
 142
 
@@ -12251,24 +12321,19 @@ Ziffer
 123
 124
 
-101
-102
-
-–
-–
-–
-–
-–
-–
-100
-
 E Nr.
+
+Lebensmittel
+
+Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
 
 Allurarot AC
 Patentblau V
@@ -12289,10 +12354,6 @@ Ponceau 4R
 Riboflavine
 Tartrazin
 
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
 Reaktionsaromen
 Raucharomen
 Kurkumin
@@ -12302,6 +12363,8 @@ Zusatzstoff
 GHP
 GHP
 GHP
+GHP
+300 mg/kg
 
 300 mg/kg
 
@@ -12324,12 +12387,13 @@ GHP
 
 GHP
 GHP
-GHP
-GHP
-GHP
 300 mg/kg
 
 Höchstmenge
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -12364,6 +12428,35 @@ Bemerkungen
 
 ''
 ''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
 
 ''
 ''
@@ -12389,35 +12482,8 @@ Bemerkungen
 
 ''
 ''
-
 ''
 ''
-
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
 ''
 ''
 
@@ -12431,6 +12497,10 @@ Zusatzstoffverordnung
 
 285
 300
+301
+302
+330
+331
 
 202
 203
@@ -12457,13 +12527,47 @@ Zusatzstoffverordnung
 153
 155
 
-150d
-151
-
 E Nr.
+
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+4 g/kg
+4 g/kg
+GHP
+GHP
+GHP
+GHP
+GHP
 
 Natriumtetraborat
 Ascorbinsäure
+Natriumascorbat
+Calciumascorbat
+Citronensäure
+Natriumcitrate
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+2 g/kg
+
+GHP
+GHP
+300 mg/kg
+
+GHP
+300 mg/kg
+
+Höchstmenge
 
 Kaliumsorbat
 Calciumsorbat
@@ -12490,43 +12594,7 @@ Lycopin
 Pflanzenkohle
 Braun HT
 
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
 Zusatzstoff
-
-4 g/kg
-GHP
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-4 g/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-2 g/kg
-
-GHP
-GHP
-300 mg/kg
-
-GHP
-300 mg/kg
-
-GHP
-300 mg/kg
-
-Höchstmenge
 
 nur für teilweise haltbar gemachte Erzeugnisse; einzeln oder
 als Summe von E 200, 202, 203, 210, 211, 212 und 213;
@@ -12552,25 +12620,79 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
 Bemerkungen
 
 817.022.31
 
 ''
+''
+''
+''
+''
+''
+''
+Eier, Eiprodukte
+Eiprodukte
 
 ''
 
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+06
+06.01
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
 ''
 
 ''
 
 82
 
-''
+Lebensmittel
+
+Ziffer
+
+339
+
+210
+211
+212
+213
+338
 
 ''
 
@@ -12580,61 +12702,44 @@ Bemerkungen
 
 202
 
-''
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+10 g/kg
+10 g/kg
+
+Natriumphosphate
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+
+Höchstmenge
+
+Benzoesäure
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Orthophosphorsäure
 
 ''
-
-''
-
-301
-302
-330
-331
-332
-333
-–
-–
-–
-–
-–
-
-200
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-E Nr.
-
-06
-Eier, Eiprodukte
-06.01 Eiprodukte
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
 
 Calciumsorbat
 
@@ -12646,10 +12751,10 @@ Kaliumsorbat
 
 Sorbinsäure
 
-Natriumascorbat
-Calciumascorbat
-Citronensäure
-Natriumcitrate
+200
+
+''
+
 Kaliumcitrate
 Calciumcitrate
 Aromaextrakte
@@ -12660,59 +12765,179 @@ Raucharomen
 
 Zusatzstoff
 
-1 g/kg
+332
+333
+–
+–
+–
+–
+–
 
-5 g/kg
+E Nr.
 
-1 g/kg
+Lebensmittel und Gebrauchsgegenstände
 
-5 g/kg
-
-1 g/kg
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-
-Höchstmenge
-
-nur für getrocknete, konzentrierte, gefrorene oder tiefgefrorene Produkte; einzeln oder als Summe von E 200, 202 und
-203; ausgedrückt als freie Säure
+nur für getrocknete, konzentrierte, gefrorene oder tiefgefrorene Produkte; einzeln oder als Summe von E 200, 202
+und 203; ausgedrückt als freie Säure
 nur für Flüssigei (Eiweiss, Eigelb, Vollei) sowie gekochte
 und geschälte Eier; einzeln oder als Summe von E 200, 202,
 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur für getrocknete, konzentrierte, gefrorene oder tiefgefrorene Produkte; einzeln oder als Summe von E 200, 202 und
-203; ausgedrückt als freie Säure
+nur für getrocknete, konzentrierte, gefrorene oder tiefgefrorene Produkte; einzeln oder als Summe von E 200, 202
+und 203; ausgedrückt als freie Säure
 nur für Flüssigei (Eiweiss, Eigelb, Vollei) sowie gekochte
 und geschälte Eier; einzeln oder als Summe von E 200, 202,
 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur für getrocknete, konzentrierte, gefrorene oder tiefgefrorene Produkte; einzeln oder als Summe von E 200, 202 und
-203; ausgedrückt als freie Säure
+nur für getrocknete, konzentrierte, gefrorene oder tiefgefrorene Produkte; einzeln oder als Summe von E 200, 202
+und 203; ausgedrückt als freie Säure
+nur für Flüssigei (Eiweiss, Eigelb, Vollei) sowie gekochte
+und geschälte Eier; einzeln oder als Summe von E 200, 202,
+203, 210, 211, 212 und 213; ausgedrückt als freie Säure
+''
+''
+''
+''
+nur für Flüssigei (Eiweiss, Eigelb, Vollei); einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+''
 
 Bemerkungen
 
 817.022.31
 
+83
+
 ''
 ''
 ''
 ''
 ''
 
+300
+304
+306
+307
+''
+
+Ascorbinsäure
+Fettsäureester der Ascorbinsäure
+Stark tocopherolhaltige Extrakte
+alpha-Tocopherol
+''
+
+nur für Gelée royale und Blütenpollen je in Tablettenform
+
+GHP
+GHP
+GHP
+GHP
+200 mg/l
+
+nur für Eiweiss; einzeln oder als Summe von E 520, 521, 522
+und 523; ausgedrückt als Aluminium
+''
+''
+''
+nur für Eiweisspulver und Eiweiss pasteurisiert
+
+''
+''
+''
+''
+''
+
+30 mg/kg
+30 mg/kg
+30 mg/kg
+GHP
+
+10 g/kg
+10 g/kg
+1 g/kg
+30 mg/kg
+
+''
+''
+nur für Produkte, die speziell zum Kochen, Braten oder für
+die Zubereitung von Bratensaucen bestimmt sind (ausgenommen natives Öl und Olivenöl)
+''
+ausgenommen natives Öl und Olivenöl
+''
+''
+nur für raffiniertes Olivenöl einschliesslich Oliventresteröl
+
+Triphosphate
+Polyphosphate
+Polyglycerinester von Speisefettsäuren
+Aluminiumsulfat
+
+10 g/kg
+
+''
+''
+''
+nur für dehydrierte, konzentrierte, gefrorene oder tiefgefrorene Produkte
+nur für Flüssigei (Eiweiss, Eigelb, Vollei); einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+''
+''
+
+Bemerkungen
+
+GHP
+10 mg/kg
+GHP
+
+451
+452
+475
+520
+
+Diphosphate
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+
+Höchstmenge
+
+nur für Fette
+
+''
+''
+''
 ''
 
 ''
 ''
 ''
 ''
+
+450
+
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Sojabohnen-Polyose
+
+Zusatzstoff
+
+GHP
+
+''
+
+''
+
+340
+341
+343
+426
+
+E Nr.
+
+817.022.31
 
 ''
 521
@@ -12726,22 +12951,35 @@ Aluminiumammoniumsulfat
 ''
 1505
 Triethylcitrat
-''
 –
 alle Zusatzstoffe gemäss Anhang 3
+''
 Honig, Gelée royale, Blütenpollen
 Honig, Gelée royale,
 –
 alle Zusatzstoffe gemäss Anhang 3
 Blütenpollen
+08
 Speisefette und Speiseöle
+08.01 Fette und Öle, pflanzliche 100
+Kurkumin
+und tierische
+''
+''
+160a
+Carotine
+''
+''
+160b
+Annatto, Bixin, Norbixin
+''
+''
+270
+Milchsäure
 
 ''
 ''
 ''
-''
-''
-
 ''
 
 ''
@@ -12757,139 +12995,51 @@ Speisefette und Speiseöle
 07
 07.01
 
-83
-
-08
-
-''
-''
-''
-''
-''
-
-451
-452
-475
-520
-
-450
-
-339
-340
-341
-343
-426
-
-210
-211
-212
-213
-338
-
-Triphosphate
-Polyphosphate
-Polyglycerinester von Speisefettsäuren
-Aluminiumsulfat
-
-Diphosphate
-
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Sojabohnen-Polyose
-
-Benzoesäure
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Orthophosphorsäure
-
-''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-
-Zusatzstoff
-
-''
-
-E Nr.
-
 Lebensmittel
 
 Ziffer
 
 Zusatzstoffverordnung
 
-30 mg/kg
-30 mg/kg
-30 mg/kg
-GHP
-
-10 g/kg
-10 g/kg
-1 g/kg
-30 mg/kg
-
-10 g/kg
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-10 g/kg
-
-5 g/kg
-
-Höchstmenge
-
-nur für Gelée royale und Blütenpollen je in Tablettenform
-
-nur für Eiweiss; einzeln oder als Summe von E 520, 521, 522
-und 523; ausgedrückt als Aluminium
-''
-''
-''
-nur für Eiweisspulver und Eiweiss pasteurisiert
-
-nur für Flüssigei (Eiweiss, Eigelb, Vollei) sowie gekochte
-und geschälte Eier; einzeln oder als Summe von E 200, 202,
-203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 ''
 ''
 ''
 ''
-nur für Flüssigei (Eiweiss, Eigelb, Vollei); einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-''
-''
-''
-''
-nur für dehydrierte, konzentrierte, gefrorene oder tiefgefrorene Produkte
-nur für Flüssigei (Eiweiss, Eigelb, Vollei); einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
 ''
 ''
 
-Bemerkungen
+''
 
-817.022.31
+''
+900
+''
+–
+''
+–
+–
+''
+Milch- und Rahmanaloge 101
+''
+140
+''
+150a
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+08.02
+''
+''
 
 84
 
@@ -12905,11 +13055,14 @@ Bemerkungen
 ''
 ''
 
+472c
+
 322
 330
 331
 332
 333
+471
 
 311
 312
@@ -12917,11 +13070,43 @@ Bemerkungen
 320
 321
 
+308
+309
+310
+
+''
+''
+''
+
+''
+''
+''
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+Dimethylpolysiloxan
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Riboflavine
+Chlorophylle, Chlorophylline
+Einfaches Zuckerkulör
+
 Lecithine
 Citronensäure
 Natriumcitrate
 Kaliumcitrate
 Calciumcitrate
+Mono- und Diglyceride von
+Speisefettsäuren
+Citronensäureester von Mono- und
+Diglyceriden von Speisefettsäuren
 
 Octylgallat
 Dodecylgallat
@@ -12929,23 +13114,28 @@ tert.-Butylhydrochinon
 Butylhydroxyanisol
 Butylhydroxytoluol
 
-''
-''
-''
-''
-''
+gamma-Tocopherol
+delta-Tocopherol
+Propylgallat
 
-''
-''
-''
-''
-''
+Zusatzstoff
+
+10 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+
+GHP
 
 30 g/l
 GHP
 GHP
 GHP
 GHP
+10 g/l
 
 200 mg/kg
 200 mg/kg
@@ -12955,94 +13145,20 @@ GHP
 
 GHP
 GHP
-GHP
-GHP
-200 mg/l
-GHP
-GHP
 200 mg/kg
-
-Ascorbinsäure
-Fettsäureester der Ascorbinsäure
-Stark tocopherolhaltige Extrakte
-alpha-Tocopherol
-''
-gamma-Tocopherol
-delta-Tocopherol
-Propylgallat
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-300
-304
-306
-307
-''
-308
-309
-310
-
-GHP
-10 mg/kg
-GHP
 
 Höchstmenge
 
-Carotine
-Annatto, Bixin, Norbixin
-Milchsäure
-
-Zusatzstoff
-
-GHP
-
-E Nr.
-
-Kurkumin
-
-Lebensmittel
-
-08.01 Fette und Öle, pflanzliche 100
-und tierische
-''
-''
-160a
-''
-''
-160b
-''
-''
-270
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-''
-''
 nur für Produkte, die speziell zum Kochen, Braten oder für
 die Zubereitung von Bratensaucen bestimmt sind (ausgenommen natives Öl und Olivenöl)
+nur für Bratöle und Bratfette
+nur für aromatisierte Öle und Fette
 ''
-ausgenommen natives Öl und Olivenöl
+''
+nur für Getränkeweisser
 ''
 ''
-nur für raffiniertes Olivenöl einschliesslich Oliventresteröl
+
 ausgenommen natives Öl und Olivenöl
 ''
 nur für Produkte für die gewerbliche Herst. von hitzebeh.
@@ -13062,48 +13178,33 @@ ausgenommen natives Öl und Olivenöl
 ''
 ''
 ''
-
-nur für Fette
+''
 
 Bemerkungen
 
 817.022.31
 
 ''
-900
 ''
-–
 ''
-–
 ''
-–
-Milch- und Rahmanaloge 101
 ''
-140
 ''
-150a
 ''
-150b
 ''
-150c
 ''
-150d
 ''
-153
 ''
-160a
+
 ''
-160c
+
 ''
-162
+
 ''
-163
+
 ''
-171
+
 ''
-172
-''
-338
 
 ''
 
@@ -13115,7 +13216,6 @@ Milch- und Rahmanaloge 101
 ''
 ''
 ''
-08.02
 ''
 ''
 ''
@@ -13123,11 +13223,15 @@ Milch- und Rahmanaloge 101
 ''
 ''
 ''
+
 ''
+
 ''
+
 ''
+
 ''
-''
+
 ''
 
 ''
@@ -13137,6 +13241,18 @@ Milch- und Rahmanaloge 101
 ''
 
 85
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+''
+
+''
+
+340
 
 ''
 
@@ -13148,23 +13264,29 @@ Milch- und Rahmanaloge 101
 
 ''
 
-472c
-
-471
-
-''
-
-''
+150b
+150c
+150d
+153
+160a
+160c
+162
+163
+171
+172
+338
 
 E Nr.
 
-Lebensmittel
+''
 
-Ziffer
+''
 
-Zusatzstoffverordnung
+Kaliumphosphate
 
-Höchstmenge
+''
+
+''
 
 Natriumphosphate
 
@@ -13172,13 +13294,6 @@ Natriumphosphate
 
 ''
 
-Dimethylpolysiloxan
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Riboflavine
-Chlorophylle, Chlorophylline
-Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
@@ -13191,19 +13306,24 @@ Titandioxid
 Eisenoxide und -hydroxide
 Orthophosphorsäure
 
+Zusatzstoff
+
+50 g/kg
+
+30 g/kg
+
 5 g/kg
 
 50 g/kg
 
 30 g/kg
 
-10 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
 GHP
 GHP
 GHP
@@ -13216,12 +13336,7 @@ GHP
 GHP
 5 g/kg
 
-Mono- und Diglyceride von Speisefett- 10 g/l
-säuren
-Citronensäureester von Mono-und Digly- GHP
-ceriden von Speisefettsäuren
-
-Zusatzstoff
+Höchstmenge
 
 nur für Getränkeweisser
 ''
@@ -13239,21 +13354,23 @@ ausgedrückt als P2O5
 ausgenommen Getränkeweisser und Getränkeweisser für
 Automaten; einzeln oder als Summe von E 338, 339, 340,
 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser; einzeln oder als Summe von E 338,
+339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser für Automaten; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+ausgenommen Getränkeweisser und Getränkeweisser für
+Automaten; einzeln oder als Summe von E 338, 339, 340,
+341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser; einzeln oder als Summe von E 338,
+339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser für Automaten; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
 
-nur für Produkte, die speziell zum Kochen, Braten oder für
-die Zubereitung von Bratensaucen bestimmt sind (ausgenommen natives Öl und Olivenöl)
-nur für Bratöle und Bratfette
-nur für aromatisierte Öle und Fette
-''
-''
-nur für Getränkeweisser
 ''
 ''
 ''
-''
-''
-''
-
 ''
 
 Bemerkungen
@@ -13273,15 +13390,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
-
-''
-
 ''
 ''
 ''
@@ -13309,11 +13417,18 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
+''
 
 ''
+
 ''
+
 ''
-''
+
 ''
 
 86
@@ -13322,11 +13437,20 @@ Lebensmittel
 
 Ziffer
 
+''
+
+451
+
+''
+
+''
+
 432
 433
 434
 435
 436
+450
 
 ''
 
@@ -13340,25 +13464,24 @@ Ziffer
 
 341
 
-''
-
-''
-
-340
-
-''
-
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
+
+Triphosphate
+
+''
+
+''
 
 Polyoxyethylen-Sorbitanmonolaurat
 Polyoxyethylen-Sorbitanmonooleat
 Polyoxyethylen-Sorbitanmonopalmitat
 Polyoxyethylen-Sorbitanmonostearat
 Polyoxyethylen-Sorbitantristearat
+Diphosphate
 
 ''
 
@@ -13372,18 +13495,17 @@ Magnesiumphosphate
 
 Calciumphosphate
 
-''
-
-''
-
-Kaliumphosphate
-
-''
-
-''
-
 Zusatzstoff
 
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
 5 g/kg
 5 g/kg
 5 g/kg
@@ -13401,32 +13523,9 @@ Zusatzstoff
 30 g/kg
 
 5 g/kg
-
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
-50 g/kg
-
-30 g/kg
 
 Höchstmenge
 
-nur für Getränkeweisser; einzeln oder als Summe von E 338,
-339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser für Automaten; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-ausgenommen Getränkeweisser und Getränkeweisser für
-Automaten; einzeln oder als Summe von E 338, 339, 340,
-341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser; einzeln oder als Summe von E 338,
-339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser für Automaten; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
 ausgenommen Getränkeweisser und Getränkeweisser für
 Automaten; einzeln oder als Summe von E 338, 339, 340,
 341, 343, 450, 451 und 452; ausgedrückt als P2O5
@@ -13448,6 +13547,19 @@ einzeln oder als Summe von E 432, 433, 434, 435 und 436
 ''
 ''
 ''
+ausgenommen Getränkeweisser und Getränkeweisser für
+Automaten; einzeln oder als Summe von E 338, 339, 340,
+341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser; einzeln oder als Summe von E 338,
+339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser für Automaten; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+ausgenommen Getränkeweisser und Getränkeweisser für
+Automaten; einzeln oder als Summe von E 338, 339, 340,
+341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser; einzeln oder als Summe von E 338,
+339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 
 Bemerkungen
 
@@ -13464,15 +13576,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
-
-''
-
 ''
 ''
 ''
@@ -13482,11 +13585,14 @@ Bemerkungen
 ''
 
 ''
-
 ''
 
 ''
-
+''
+''
+''
+''
+''
 ''
 
 ''
@@ -13507,6 +13613,20 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
 ''
 
 87
@@ -13517,6 +13637,19 @@ Ziffer
 
 Zusatzstoffverordnung
 
+552
+
+482
+491
+492
+493
+494
+495
+551
+
+''
+481
+
 473
 ''
 474
@@ -13524,6 +13657,7 @@ Zusatzstoffverordnung
 475
 ''
 477
+''
 
 468
 
@@ -13535,16 +13669,6 @@ Zusatzstoffverordnung
 
 ''
 
-''
-
-451
-
-''
-
-''
-
-450
-
 E Nr.
 
 50 g/kg
@@ -13555,17 +13679,33 @@ E Nr.
 
 50 g/kg
 
-30 g/kg
-
-5 g/kg
-
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
 Höchstmenge
+
+Calciumsilicat
+
+Calciumstearoyl-2-lactylat
+Sorbitanmonostearat
+Sorbitantristearat
+Sorbitanmonolaurat
+Sorbitanmonooleat
+Sorbitanmonopalmitat
+Siliciumdioxid
+
+''
+Natriumstearoyl-2-lactylat
+
+10 g/kg
+
+3 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+10 g/kg
+
+1 g/kg
+3 g/kg
 
 Vernetzte Natriumcarboxymethyl5 g/kg
 cellulose
@@ -13581,6 +13721,8 @@ Polyglycerinester von Speisefettsäuren 5 g/kg
 ''
 500 mg/kg
 Propylenglycolester von Speisefettsäuren 30 g/kg
+''
+5 g/kg
 
 ''
 
@@ -13589,16 +13731,6 @@ Propylenglycolester von Speisefettsäuren 30 g/kg
 Polyphosphate
 
 ''
-
-''
-
-Triphosphate
-
-''
-
-''
-
-Diphosphate
 
 Zusatzstoff
 
@@ -13609,196 +13741,6 @@ nur für Getränkeweisser
 ausgenommen Getränkeweisser
 nur für Getränkeweisser
 nur für geschlagene Dessertgarnierung, ausser Rahm
-
-ausgenommen Getränkeweisser und Getränkeweisser für
-Automaten; einzeln oder als Summe von E 338, 339, 340,
-341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser; einzeln oder als Summe von E 338,
-339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser für Automaten; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-ausgenommen Getränkeweisser und Getränkeweisser für
-Automaten; einzeln oder als Summe von E 338, 339, 340,
-341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser; einzeln oder als Summe von E 338,
-339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser für Automaten; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-ausgenommen Getränkeweisser und Getränkeweisser für
-Automaten; einzeln oder als Summe von E 338, 339, 340,
-341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser; einzeln oder als Summe von E 338,
-339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
-nur für Getränkeweisser für Automaten; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Getränkeweisser
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-552
-553a
-553b
-554
-555
-556
-559
-–
-–
-–
-–
-
-482
-491
-492
-493
-494
-495
-551
-
-''
-481
-
-''
-
-E Nr.
-
-Calciumsilicat
-Magnesiumsilicate
-Talkum
-Natriumaluminiumsilicat
-Kaliumaluminiumsilicat
-Calciumaluminiumsilicat
-Aluminiumsilicat
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-
-Calciumstearoyl-2-lactylat
-Sorbitanmonostearat
-Sorbitantristearat
-Sorbitanmonolaurat
-Sorbitanmonooleat
-Sorbitanmonopalmitat
-Siliciumdioxid
-
-''
-Natriumstearoyl-2-lactylat
-
-''
-
-Zusatzstoff
-
-88
-
-09
-Margarine, Minarine, Streichfette
-09.01 Margarine, alle Fettge- 100
-Kurkumin
-haltsstufen, Minarine,
-Streichfette
-''
-''
-160a
-Carotine
-''
-''
-160b
-Annatto, Bixin, Norbixin
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-GHP
-10 mg/kg
-
-GHP
-
-GHP
-GHP
-GHP
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
-3 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-10 g/kg
-
-1 g/kg
-3 g/kg
-
-5 g/kg
-
-Höchstmenge
-
 ausgenommen Getränkeweisser und geschlagene Dessertgarnierung, ausser Rahm
 nur für Getränkeweisser
 nur für Getränkeweisser; einzeln oder als Summe von E 481
@@ -13812,12 +13754,19 @@ einzeln oder als Summe von E 491, 492, 493, 494 und 495
 nur für Getränkeweisser; einzeln oder als Summe von E 551,
 552, 553a, 553b, 554, 555, 556 und 559
 ''
-''
-''
-''
-''
-''
-''
+
+nur für Getränkeweisser für Automaten; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+ausgenommen Getränkeweisser und Getränkeweisser für
+Automaten; einzeln oder als Summe von E 338, 339, 340,
+341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser; einzeln oder als Summe von E 338,
+339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+nur für Getränkeweisser für Automaten; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Getränkeweisser
 
 Bemerkungen
 
@@ -13836,31 +13785,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-''
-''
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-
-''
-
 ''
 
 ''
@@ -13875,47 +13799,11 @@ Bemerkungen
 
 ''
 ''
-''
-''
 
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-89
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-451
-452
-473
-
-433
-434
-435
-436
-450
-
-405
-432
+88
 
 340
 341
-343
-385
 
 339
 
@@ -13929,31 +13817,46 @@ Zusatzstoffverordnung
 
 202
 
-''
+5 g/kg
+5 g/kg
 
-200
+5 g/kg
 
-E Nr.
-
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
-
-Propylenglycolalginat
-Polyoxyethylen-Sorbitanmonolaurat
+Natriumphosphate
 
 Kaliumphosphate
 Calciumphosphate
-Magnesiumphosphate
-Calciumdinatrium-EDTA
 
-Natriumphosphate
+5 g/kg
+
+2 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1 g/kg
+
+2 g/kg
+
+GHP
+10 mg/kg
+1 g/kg
+
+GHP
+
+GHP
+GHP
+GHP
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+
+Höchstmenge
 
 Orthophosphorsäure
 
@@ -13967,58 +13870,85 @@ Kaliumsorbat
 
 ''
 
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+553a
+Magnesiumsilicate
+''
+553b
+Talkum
+Natriumaluminiumsilicat
+''
+554
+''
+555
+Kaliumaluminiumsilicat
+''
+556
+Calciumaluminiumsilicat
+''
+559
+Aluminiumsilicat
+–
+alle Zusatzstoffe gemäss Anhang 3
+''
+''
+–
+Aromaextrakte
+''
+–
+Aromastoffe, natürliche
+–
+Aromastoffe, naturidentische
+''
+Margarine, Minarine, Streichfette
+Margarine, alle Fettge- 100
+Kurkumin
+haltsstufen, Minarine,
+Streichfette
+''
+160a
+Carotine
+''
+160b
+Annatto, Bixin, Norbixin
+''
+200
 Sorbinsäure
 
 Zusatzstoff
 
-5 g/kg
-5 g/kg
-10 g/kg
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-5 g/kg
-
-3 g/kg
-10 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-100 mg/kg
-
-5 g/kg
-
-5 g/kg
-
-2 g/kg
-
-1 g/kg
-
-2 g/kg
-
-1 g/kg
-
-2 g/kg
-
-1 g/kg
-
-Höchstmenge
-
-nur bei Produkten, die speziell zum Backen bestimmt sind;
-einzeln oder als Summe von E 432, 433, 434, 435 und 436
 ''
 ''
 ''
 ''
-nur für Streichfett; einzeln oder als Summe von E 338, 339,
-340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 ''
 ''
-nur für Produkte für Backzwecke; einzeln oder als Summe
-von E 473 und 474
+''
+''
+''
+''
+09
+09.01
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
 
 nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
 von E 200, 202 und 203; ausgedrückt als freie Säure
@@ -14038,9 +13968,13 @@ nur für Streichfett; einzeln oder als Summe von E 338, 339,
 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 ''
 ''
+
 ''
-nur bei Fettgehalt von höchstens 41 %; ausgenommen
-Milchstreichfette
+''
+''
+''
+''
+''
 
 Bemerkungen
 
@@ -14051,7 +13985,7 @@ Bemerkungen
 
 ''
 ''
-''
+
 ''
 ''
 ''
@@ -14060,62 +13994,7 @@ Bemerkungen
 
 ''
 ''
-
 ''
-''
-''
-''
-''
-''
-''
-''
-
-90
-
-''
-–
-''
-–
-''
-–
-''
-–
-Mayonnaise, Salatsauce
-Mayonnaise, Salatma100
-yonnaise, Salatsauce
-
-''
-''
-''
-''
-10
-10.01
-
-104
-110
-120
-122
-124
-129
-131
-132
-
-101
-102
-
-474
-475
-476
-477
-479b
-481
-482
-491
-492
-493
-494
-495
-959
 
 ''
 ''
@@ -14135,6 +14014,27 @@ yonnaise, Salatsauce
 ''
 ''
 ''
+
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
 ''
 ''
 ''
@@ -14145,43 +14045,18 @@ yonnaise, Salatsauce
 ''
 ''
 
-E Nr.
+''
+''
+''
+''
+
+89
 
 Lebensmittel
 
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
-
-Höchstmenge
-
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-
-GHP
-500 mg/kg
-
-500 mg/kg
-
-Kurkumin
-
-Riboflavine
-Tartrazin
+Zusatzstoffverordnung
 
 GHP
 GHP
@@ -14192,14 +14067,37 @@ Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
 
+–
+–
+–
+–
+
+5 g/kg
+5 g/kg
+10 g/kg
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+5 g/kg
+
+3 g/kg
+10 g/kg
+
+5 g/kg
+100 mg/kg
+
+Höchstmenge
+
 Zuckerglyceride
 10 g/kg
 Polyglycerinester von Speisefettsäuren 5 g/kg
 Polyglycerin-Polyricinoleat
 4 g/kg
 Propylenglycolester von Speisefettsäuren 10 g/kg
-Thermooxidiertes Sojaöl
 5 g/kg
+Thermooxidiertes Sojaöl
 Natriumstearoyl-2-lactylat
 10 g/kg
 Calciumstearoyl-2-lactylat
@@ -14217,23 +14115,55 @@ Sorbitanmonopalmitat
 Neohesperidin DC
 5 mg/kg
 
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+
+Propylenglycolalginat
+Polyoxyethylen-Sorbitanmonolaurat
+
+Magnesiumphosphate
+Calciumdinatrium-EDTA
+
 Zusatzstoff
 
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-''
-''
-''
-''
-''
-''
-''
-''
+474
+475
+476
+477
+479b
+481
+482
+491
+492
+493
+494
+495
+959
 
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
+451
+452
+473
+
+433
+434
+435
+436
+450
+
+405
+432
+
+343
+385
+
+E Nr.
 
 nur bei Fettgehalt von höchstens 41 %
 nur für Produkte für Backzwecke
@@ -14247,14 +14177,37 @@ einzeln oder als Summe von E 491, 492, 493, 494 und 495
 ''
 nur als Geschmacksverstärker; ausgenommen Milchstreichfette
 
+nur bei Produkten, die speziell zum Backen bestimmt sind;
+einzeln oder als Summe von E 432, 433, 434, 435 und 436
 ''
+''
+''
+''
+nur für Streichfett; einzeln oder als Summe von E 338, 339,
+340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+''
+''
+nur für Produkte für Backzwecke; einzeln oder als Summe
+von E 473 und 474
+''
+
+''
+nur bei Fettgehalt von höchstens 41 %; ausgenommen
+Milchstreichfette
 
 Bemerkungen
 
 817.022.31
 
 ''
+
 ''
+''
+''
+''
+
+''
+
 ''
 
 ''
@@ -14263,39 +14216,21 @@ Bemerkungen
 ''
 ''
 ''
+
 ''
 
 ''
-''
 
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
+90
 
 ''
 ''
 ''
 ''
 ''
-
 ''
 ''
-
+''
 ''
 ''
 ''
@@ -14307,6 +14242,187 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+''
+''
+
+153
+
+151
+
+150a
+150b
+150c
+150d
+
+142
+
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
+141
+
+Pflanzenkohle
+
+Brillantschwarz BN
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+
+Chinolingelb
+Gelborange S
+Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Grün S
+
+Riboflavine
+Tartrazin
+
+101
+102
+
+''
+''
+
+Zusatzstoff
+
+''
+''
+
+E Nr.
+
+Kurkumin
+
+Lebensmittel
+
+10
+Mayonnaise, Salatsauce
+10.01 Mayonnaise, Salat100
+mayonnaise, Salatsauce
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+GHP
+
+500 mg/kg
+
+GHP
+GHP
+GHP
+GHP
+
+500 mg/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+GHP
+GHP
+
+GHP
+500 mg/kg
+
+500 mg/kg
+
+Höchstmenge
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
 ''
 
 91
@@ -14317,6 +14433,12 @@ Ziffer
 
 Zusatzstoffverordnung
 
+''
+
+202
+
+''
+
 160e
 160f
 161b
@@ -14325,27 +14447,21 @@ Zusatzstoffverordnung
 170
 171
 172
+200
 
 160a
 160c
 160d
 
-153
 155
 
-150a
-150b
-150c
-150d
-151
-
-142
-
-133
-140
-141
-
 E Nr.
+
+''
+
+Kaliumsorbat
+
+''
 
 Apocarotinal
 Apocarotinsäureester
@@ -14355,28 +14471,22 @@ Anthocyane
 Calciumcarbonat
 Titandioxid
 Eisenoxide und -hydroxide
+Sorbinsäure
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
-Pflanzenkohle
 Braun HT
-
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Grün S
 
 Zusatzstoff
 
+1 g/kg
+
+2 g/kg
+
+1 g/kg
+
 500 mg/kg
 500 mg/kg
 500 mg/kg
@@ -14385,28 +14495,33 @@ GHP
 GHP
 GHP
 GHP
+2 g/kg
 
 GHP
 GHP
 500 mg/kg
 
-GHP
 500 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-500 mg/kg
-
-500 mg/kg
-
-500 mg/kg
-GHP
-GHP
 
 Höchstmenge
 
+nur bei Fettgehalt von weniger als 60 %; einzeln oder als
+Summe von E 200, 202 und 203; ausgedrückt als freie Säure;
+bei komb. Anwendung mit E 210–213 darf Summe aller
+Stoffe 2 g/kg nicht überschreiten
+nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
+von E 200, 202 und 203; ausgedrückt als freie Säure; bei
+komb. Anwendung mit E 210–213 darf Summe aller Stoffe
+1 g/kg nicht überschreiten
+nur bei Fettgehalt von weniger als 60 %; einzeln oder als
+Summe von E 200, 202 und 203; ausgedrückt als freie Säure;
+bei komb. Anwendung mit E 210–213 darf Summe aller
+Stoffe 2 g/kg nicht überschreiten
+nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
+von E 200, 202 und 203; ausgedrückt als freie Säure; bei
+komb. Anwendung mit E 210–213 darf Summe aller Stoffe
+1 g/kg nicht überschreiten
+
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
@@ -14417,16 +14532,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-''
 
 Bemerkungen
 
@@ -14455,7 +14560,8 @@ Bemerkungen
 ''
 
 ''
-
+''
+''
 ''
 
 ''
@@ -14470,6 +14576,19 @@ Bemerkungen
 
 ''
 
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
 ''
 
 92
@@ -14477,6 +14596,21 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+311
+312
+319
+320
+
+310
+
+''
+
+213
+
+''
+
+212
 
 ''
 
@@ -14490,17 +14624,24 @@ Ziffer
 
 203
 
-''
-
-202
-
-''
-
-200
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Octylgallat
+Dodecylgallat
+tert.-Butylhydrochinon
+Butylhydroxyanisol
+
+Propylgallat
+
+''
+
+Calciumbenzoat
+
+''
+
+Kaliumbenzoat
 
 ''
 
@@ -14514,16 +14655,15 @@ Benzoesäure
 
 Calciumsorbat
 
-''
-
-Kaliumsorbat
-
-''
-
-Sorbinsäure
-
 Zusatzstoff
 
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+
+200 mg/kg
+
 0.5 g/kg
 
 1 g/kg
@@ -14532,13 +14672,13 @@ Zusatzstoff
 
 1 g/kg
 
-1 g/kg
-
-2 g/kg
+0.5 g/kg
 
 1 g/kg
 
-2 g/kg
+0.5 g/kg
+
+1 g/kg
 
 1 g/kg
 
@@ -14548,27 +14688,11 @@ Höchstmenge
 
 nur bei Fettgehalt von weniger als 60 %; einzeln oder als
 Summe von E 200, 202 und 203; ausgedrückt als freie Säure;
-bei komb. Anwendung mit E 210-213 darf Summe aller
+bei komb. Anwendung mit E 210–213 darf Summe aller
 Stoffe 2 g/kg nicht überschreiten
 nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
 von E 200, 202 und 203; ausgedrückt als freie Säure; bei
-komb. Anwendung mit E 210-213 darf Summe aller Stoffe
-1 g/kg nicht überschreiten
-nur bei Fettgehalt von weniger als 60 %; einzeln oder als
-Summe von E 200, 202 und 203; ausgedrückt als freie Säure;
-bei komb. Anwendung mit E 210-213 darf Summe aller
-Stoffe 2 g/kg nicht überschreiten
-nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
-von E 200, 202 und 203; ausgedrückt als freie Säure; bei
-komb. Anwendung mit E 210-213 darf Summe aller Stoffe
-1 g/kg nicht überschreiten
-nur bei Fettgehalt von weniger als 60 %; einzeln oder als
-Summe von E 200, 202 und 203; ausgedrückt als freie Säure;
-bei komb. Anwendung mit E 210-213 darf Summe aller
-Stoffe 2 g/kg nicht überschreiten
-nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
-von E 200, 202 und 203; ausgedrückt als freie Säure; bei
-komb. Anwendung mit E 210-213 darf Summe aller Stoffe
+komb. Anwendung mit E 210–213 darf Summe aller Stoffe
 1 g/kg nicht überschreiten
 nur bei Fettgehalt von weniger als 60 %; einzeln oder als
 Summe von E 210, 211, 212 und 213; ausgedrückt als freie
@@ -14580,6 +14704,22 @@ Summe von E 210, 211, 212 und 213; ausgedrückt als freie
 Säure
 nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
 von E 210, 211, 212 und 213; ausgedrückt als freie Säure
+nur bei Fettgehalt von weniger als 60 %; einzeln oder als
+Summe von E 210, 211, 212 und 213; ausgedrückt als freie
+Säure
+nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
+von E 210, 211, 212 und 213; ausgedrückt als freie Säure
+nur bei Fettgehalt von weniger als 60 %; einzeln oder als
+Summe von E 210, 211, 212 und 213; ausgedrückt als freie
+Säure
+nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
+von E 210, 211, 212 und 213; ausgedrückt als freie Säure
+einzeln oder als Summe von E 310, 311, 312, 319 und 320;
+auf den Fettgehalt bezogen
+''
+''
+''
+''
 
 Bemerkungen
 
@@ -14588,19 +14728,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
-
-''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -14618,15 +14745,34 @@ Bemerkungen
 ''
 
 ''
-
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 
 ''
 
 ''
-
 ''
-
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -14657,6 +14803,22 @@ Ziffer
 
 Zusatzstoffverordnung
 
+451
+452
+473
+474
+475
+476
+491
+492
+493
+494
+495
+950
+951
+953
+954
+
 339
 340
 341
@@ -14672,58 +14834,27 @@ Zusatzstoffverordnung
 434
 435
 436
+450
 
-311
-312
-319
-320
 338
-
-310
-
-''
-
-213
-
-''
-
-212
 
 E Nr.
 
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Calciumdinatrium-EDTA
-Propylenglycolalginat
-Karayagummi
-Sorbit, Sorbitsirup
-Mannit
-Sojabohnen-Polyose
-Polyoxyethylen-Sorbitanmonolaurat
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-
-Octylgallat
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
-Orthophosphorsäure
-
-Propylgallat
-
-''
-
-Calciumbenzoat
-
-''
-
-Kaliumbenzoat
-
-Zusatzstoff
+5 g/kg
+5 g/kg
+10 g/kg
+10 g/kg
+5 g/kg
+4 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+350 mg/kg
+350 mg/kg
+GHP
+160 mg/kg
 
 5 g/kg
 5 g/kg
@@ -14740,70 +14871,54 @@ GHP
 5 g/kg
 5 g/kg
 5 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
 5 g/kg
 
-200 mg/kg
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Calciumdinatrium-EDTA
+Propylenglycolalginat
+Karayagummi
+Sorbit, Sorbitsirup
+Mannit
+Sojabohnen-Polyose
+Polyoxyethylen-Sorbitanmonolaurat
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
 
-0.5 g/kg
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+Zuckerglyceride
+Polyglycerinester von Speisefettsäuren
+Polyglycerin-Polyricinoleat
+Sorbitanmonostearat
+Sorbitantristearat
+Sorbitanmonolaurat
+Sorbitanmonooleat
+Sorbitanmonopalmitat
+Acesulfam K
+Aspartam
+Isomalt
+Saccharin
 
-1 g/kg
-
-0.5 g/kg
-
-1 g/kg
+5 g/kg
 
 Höchstmenge
+
+Orthophosphorsäure
+
+Zusatzstoff
 
 einzeln oder als Summe von E 432, 433, 434, 435 und 436
 ''
 ''
 ''
 ''
-
-nur bei Fettgehalt von weniger als 60 %; einzeln oder als
-Summe von E 210, 211, 212 und 213; ausgedrückt als freie
-Säure
-nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
-von E 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur bei Fettgehalt von weniger als 60 %; einzeln oder als
-Summe von E 210, 211, 212 und 213; ausgedrückt als freie
-Säure
-nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
-von E 210, 211, 212 und 213; ausgedrückt als freie Säure
-einzeln oder als Summe von E 310, 311, 312, 319 und 320;
-auf den Fettgehalt bezogen
-''
-''
-''
-''
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-''
-''
-''
-
-Bemerkungen
-
-817.022.31
-
-94
-
-''
-
-450
-
-Diphosphate
-
-5 g/kg
-
-817.022.31
-
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
@@ -14818,65 +14933,42 @@ einzeln oder als Summe von E 491, 492, 493, 494 und 495
 ''
 ''
 
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
 ''
-451
-Triphosphate
-5 g/kg
 ''
-452
-Polyphosphate
-5 g/kg
 ''
-473
-Zuckerester von Speisefettsäuren
-10 g/kg
 ''
-474
-Zuckerglyceride
-10 g/kg
+
+Bemerkungen
+
+817.022.31
+
+Höchstmenge
+
+Bemerkungen
+
+94
+
 ''
-475
-Polyglycerinester von Speisefettsäuren 5 g/kg
+
 ''
-476
-Polyglycerin-Polyricinoleat
-4 g/kg
 ''
-491
-Sorbitanmonostearat
-5 g/kg
 ''
-492
-Sorbitantristearat
-5 g/kg
 ''
-493
-Sorbitanmonolaurat
-5 g/kg
 ''
-494
-Sorbitanmonooleat
-5 g/kg
 ''
-495
-Sorbitanmonopalmitat
-5 g/kg
 ''
-950
-Acesulfam K
-350 mg/kg
 ''
-951
-Aspartam
-350 mg/kg
 ''
-953
-Isomalt
-GHP
 ''
-954
-Saccharin
-160 mg/kg
+''
+''
+''
+
+''
+''
+
 ''
 955
 Sucralose
@@ -14901,10 +14993,10 @@ GHP
 967
 Xylit
 GHP
+GHP
 ''
 968
 Erythrit
-GHP
 ''
 –
 alle Zusatzstoffe gemäss Anhang 3
@@ -14913,10 +15005,10 @@ alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 GHP
 nur für Salatsaucen
-''
 –
 Aromastoffe, natürliche
 GHP
+''
 ''
 ''
 –
@@ -14928,39 +15020,87 @@ GHP
 Reaktionsaromen
 GHP
 ''
-''
 –
 Raucharomen
 GHP
 ''
+''
 Fleischextrakt, Würze, Fleischbouillon und -consommée, Fischbouillon, Bouillon, Sulze, Suppen und Saucen
-Würze, Streuwürze,
 101
 Riboflavine
 GHP
+Würze, Streuwürze,
 Würzmischungen
 ''
 140
 Chlorophylle, Chlorophylline
 GHP
+GHP
+''
+141
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+''
+150a
+Einfaches Zuckerkulör
+GHP
+''
+150b
+Sulfitlaugen-Zuckerkulör
+GHP
+GHP
+''
+150c
+Ammoniak-Zuckerkulör
+''
+150d
+Ammonsulfit-Zuckerkulör
+GHP
+''
+153
+Pflanzenkohle
+GHP
+''
+160a
+Carotine
+GHP
+''
+160c
+Paprikaextrakt, Capsanthin, Capsorubin GHP
+''
+162
+Beetenrot
+GHP
+GHP
+''
+163
+Anthocyane
+''
+170
+Calciumcarbonat
+GHP
+''
+171
+Titandioxid
+GHP
+GHP
+''
+172
+Eisenoxide und -hydroxide
+''
+310
+Propylgallat
+200 mg/kg
+einzeln oder als Summe von E 310, 311, 312, 319 und 320;
+auf den Fettgehalt bezogen
+200 mg/kg
+''
+''
+311
+Octylgallat
 
-Bemerkungen
+Zusatzstoff
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 ''
@@ -14977,63 +15117,31 @@ Bemerkungen
 11
 11.01
 
-Höchstmenge
-
-''
-
-Zusatzstoff
-
-''
-
 E Nr.
 
 Lebensmittel
+
+817.022.31
 
 Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
 
+–
 ''
+''
+–
+''
+–
+–
+''
+Fleischbouillon, Fleisch- 100
+consommée, Fischbouillon, Bouillon und Suppen
+''
+101
+''
+102
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-
-''
-''
-''
-''
 ''
 ''
 ''
@@ -15048,7 +15156,7 @@ Lebensmittel und Gebrauchsgegenstände
 ''
 ''
 ''
-''
+11.02
 
 ''
 ''
@@ -15056,24 +15164,42 @@ Lebensmittel und Gebrauchsgegenstände
 ''
 ''
 ''
-''
-''
-
 ''
 ''
 ''
 
 95
 
-Lebensmittel
+''
+''
 
-Ziffer
+''
+''
+''
+''
+''
+''
+''
+''
 
-Zusatzstoffverordnung
+''
+''
+''
+''
+''
+''
+''
+''
 
-–
-–
-–
+104
+110
+120
+122
+124
+129
+131
+132
+133
 
 552
 553a
@@ -15084,33 +15210,47 @@ Zusatzstoffverordnung
 559
 –
 
-311
 312
 319
 320
 551
 
-150a
-150b
-150c
-150d
-153
-160a
-160c
-162
-163
-170
-171
-172
-310
+''
+''
+''
+''
 
-141
+''
+''
+''
+''
 
 E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+Chinolingelb
+Gelborange S
+Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
+Brillantblau FCF
+
+Riboflavine
+Tartrazin
 
 Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
+Reaktionsaromen
+Kurkumin
 
 Calciumsilicat
 Magnesiumsilicate
@@ -15121,33 +15261,31 @@ Calciumaluminiumsilicat
 Aluminiumsilicat
 alle Zusatzstoffe gemäss Anhang 3
 
-Octylgallat
 Dodecylgallat
 tert.-Butylhydrochinon
 Butylhydroxyanisol
 Siliciumdioxid
 
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Pflanzenkohle
-Carotine
-Paprikaextrakt, Capsanthin, Capsorubin
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Propylgallat
-
 Zusatzstoff
 
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+
+GHP
+50 mg/kg
+
 GHP
 GHP
 GHP
+GHP
+50 mg/kg
 
 30 g/kg
 30 g/kg
@@ -15160,30 +15298,27 @@ GHP
 200 mg/kg
 200 mg/kg
 200 mg/kg
-200 mg/kg
 30 g/kg
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-200 mg/kg
-
-GHP
 
 Höchstmenge
 
-einzeln oder als Summe von E 310, 311, 312, 319 und 320;
-auf den Fettgehalt bezogen
+nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+
+nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+
 ''
 ''
 ''
@@ -15203,18 +15338,6 @@ Bemerkungen
 
 817.022.31
 
-Lebensmittel
-
-E Nr.
-
-''
-
-''
-''
-''
-''
-''
-
 ''
 ''
 
@@ -15227,260 +15350,61 @@ E Nr.
 ''
 
 ''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
 ''
 
 96
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-153
-155
-
-150a
-150b
-150c
-150d
-151
-
-142
-
-104
-110
-120
-122
-124
-129
-131
-132
-133
-140
-141
-
-''
-''
-–
-11.02 Fleischbouillon, Fleisch- 100
-consommée, Fischbouillon, Bouillon und Suppen
-''
-''
-101
-''
-''
-102
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-Pflanzenkohle
-Braun HT
-
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
-GHP
-50 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-50 mg/kg
-
-50 mg/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-GHP
-GHP
-
-GHP
-50 mg/kg
-
-Riboflavine
-Tartrazin
-
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Grün S
-
-GHP
-50 mg/kg
-
-Höchstmenge
-
-Reaktionsaromen
-Kurkumin
-
-Zusatzstoff
-
-nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-
-nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-
-nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-
-nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-
-Bemerkungen
-
-817.022.31
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-97
-
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
-339
-340
-341
-343
-
-311
-312
-319
-320
-338
-
 202
-203
-210
-211
-212
-213
-310
 
 160e
 160f
@@ -15496,26 +15420,25 @@ Zusatzstoffverordnung
 160c
 160d
 
+153
+155
+
+150a
+150b
+150c
+150d
+151
+
+142
+
+140
+141
+
 E Nr.
 
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-
-Octylgallat
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
-Orthophosphorsäure
+Lebensmittel und Gebrauchsgegenstände
 
 Kaliumsorbat
-Calciumsorbat
-Benzoesäure
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Propylgallat
 
 Apocarotinal
 Apocarotinsäureester
@@ -15531,26 +15454,23 @@ Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
+Pflanzenkohle
+Braun HT
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
+
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Grün S
+
 Zusatzstoff
 
-3 g/kg
-3 g/kg
-3 g/kg
-3 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-3 g/kg
-
 500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-200 mg/kg
 
 50 mg/kg
 50 mg/kg
@@ -15565,6 +15485,20 @@ GHP
 GHP
 GHP
 50 mg/kg
+
+GHP
+50 mg/kg
+
+GHP
+GHP
+GHP
+GHP
+50 mg/kg
+
+50 mg/kg
+
+GHP
+GHP
 
 Höchstmenge
 
@@ -15572,13 +15506,239 @@ nur für flüssige Produkte, ausgenommen als Konserven;
 einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
 und 213; ausgedrückt als freie Säure
 ''
+
+nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+''
+''
+''
+
+nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+
+nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+
+nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+
+Bemerkungen
+
+817.022.31
+
 ''
 ''
 ''
 ''
 ''
-nur für trockene Produkte; einzeln oder als Summe von E
-310, 311, 312, 319 und 320; auf den Fettgehalt bezogen
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+97
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+451
+452
+473
+474
+900
+–
+–
+–
+
+433
+434
+435
+436
+450
+
+339
+340
+341
+343
+363
+432
+
+311
+312
+319
+320
+338
+
+203
+210
+211
+212
+213
+310
+
+E Nr.
+
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+Zuckerglyceride
+Dimethylpolysiloxan
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Bernsteinsäure
+Polyoxyethylen-Sorbitanmonolaurat
+
+Octylgallat
+Dodecylgallat
+tert.-Butylhydrochinon
+Butylhydroxyanisol
+Orthophosphorsäure
+
+Calciumsorbat
+Benzoesäure
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Propylgallat
+
+Zusatzstoff
+
+GHP
+GHP
+
+3 g/kg
+3 g/kg
+2 g/kg
+2 g/kg
+10 mg/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+3 g/kg
+
+3 g/kg
+3 g/kg
+3 g/kg
+3 g/kg
+5 g/kg
+1 g/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+3 g/kg
+
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+200 mg/kg
+
+Höchstmenge
+
+nur für Suppen; einzeln oder als Summe von E 432, 433, 434,
+435 und 436
+''
+''
+''
+''
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+''
+''
+einzeln oder als Summe von E 473 und 474
+''
+
+''
+''
+''
+''
+''
+nur für trockene Produkte; einzeln oder als Summe von
+E 310, 311, 312, 319 und 320; auf den Fettgehalt bezogen
 ''
 ''
 ''
@@ -15590,34 +15750,10 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 ''
 ''
 
-nur für Suppen; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-''
-''
-''
-
 Bemerkungen
 
 817.022.31
 
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 Sulze
@@ -15635,15 +15771,12 @@ Sulze
 ''
 ''
 ''
-
 ''
 ''
 
 ''
 ''
 ''
-''
-''
 
 ''
 ''
@@ -15653,6 +15786,7 @@ Sulze
 ''
 ''
 ''
+
 ''
 ''
 11.03
@@ -15670,12 +15804,40 @@ Sulze
 ''
 ''
 ''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 
 98
 
 Lebensmittel
 
 Ziffer
+
+211
+212
+213
+–
+–
+–
+–
+–
+
+202
+203
+210
 
 150a
 150b
@@ -15688,42 +15850,66 @@ Ziffer
 163
 170
 171
+172
+200
 
-451
-452
-473
-474
-900
-–
-–
-–
 –
 –
 101
 140
 141
 
-433
-434
-435
-436
-450
-
-363
-432
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-Zuckerglyceride
-Dimethylpolysiloxan
+500 mg/kg
+500 mg/kg
+500 mg/kg
+
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
 alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Reaktionsaromen
+GHP
+GHP
+GHP
+GHP
+
+1 g/kg
+1 g/kg
+500 mg/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+1 g/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+
+Höchstmenge
+
+Kaliumsorbat
+Calciumsorbat
+Benzoesäure
+
 Aromastoffe, naturidentische
 Reaktionsaromen
 Riboflavine
@@ -15741,265 +15927,10 @@ Beetenrot
 Anthocyane
 Calciumcarbonat
 Titandioxid
-
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
-
-Bernsteinsäure
-Polyoxyethylen-Sorbitanmonolaurat
-
-Zusatzstoff
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-
-3 g/kg
-3 g/kg
-2 g/kg
-2 g/kg
-10 mg/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-3 g/kg
-
-5 g/kg
-1 g/kg
-
-Höchstmenge
-
-nur für Suppen; einzeln oder als Summe von E 432, 433, 434,
-435 und 436
-''
-''
-''
-''
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-''
-einzeln oder als Summe von E 473 und 474
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-Saucen, Sojasauce
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-11.04
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-99
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-104
-110
-120
-122
-124
-129
-131
-132
-133
-140
-141
-
-101
-102
-
-211
-212
-213
-–
-–
-–
-–
-–
-100
-
-202
-203
-210
-
-172
-200
-
-E Nr.
-
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-
-Riboflavine
-Tartrazin
-
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Reaktionsaromen
-Kurkumin
-
-Kaliumsorbat
-Calciumsorbat
-Benzoesäure
-
 Eisenoxide und -hydroxide
 Sorbinsäure
 
 Zusatzstoff
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-GHP
-GHP
-
-GHP
-500 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-500 mg/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-
-1 g/kg
-1 g/kg
-500 mg/kg
-
-GHP
-1 g/kg
-
-Höchstmenge
-
-ausgenommen Sauce auf Tomatenbasis; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Sauce auf Tomatenbasis
-ausgenommen Sauce auf Tomatenbasis; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-''
-''
-''
-''
-''
-''
-''
-''
-''
-ausgenommen Sauce auf Tomatenbasis
-''
 
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 ''
@@ -16014,13 +15945,8 @@ Bemerkungen
 
 817.022.31
 
-''
-
-''
-''
-''
-''
-''
+101
+102
 
 ''
 ''
@@ -16028,7 +15954,6 @@ Bemerkungen
 ''
 ''
 ''
-
 ''
 ''
 ''
@@ -16036,9 +15961,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-
 ''
 
 ''
@@ -16053,6 +15975,7 @@ Bemerkungen
 ''
 
 ''
+
 ''
 ''
 
@@ -16065,30 +15988,29 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
 
 ''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+
+99
 
 100
 
-Lebensmittel
-
-Ziffer
-
-''
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-200
+11.04 Saucen, Sojasauce
 
 160a
-160c
-160d
 
 153
 155
@@ -16101,25 +16023,27 @@ Ziffer
 
 142
 
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
+141
+
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
+Lebensmittel
 
-''
+Ziffer
 
-Apocarotinal
-Apocarotinsäureester
-Lutein
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Sorbinsäure
+Zusatzstoffverordnung
 
 Carotine
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
 
 Pflanzenkohle
 Braun HT
@@ -16130,25 +16054,28 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
+Chinolingelb
+Gelborange S
+Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 Grün S
+
+Riboflavine
+Tartrazin
+
+Kurkumin
 
 Zusatzstoff
 
-1 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
 GHP
-GHP
-GHP
-GHP
-GHP
-2 g/kg
-
-GHP
-GHP
-500 mg/kg
 
 GHP
 500 mg/kg
@@ -16156,6 +16083,23 @@ GHP
 GHP
 GHP
 GHP
+GHP
+500 mg/kg
+
+500 mg/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+GHP
+GHP
+
 GHP
 500 mg/kg
 
@@ -16178,6 +16122,169 @@ ausgenommen Sauce auf Tomatenbasis; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 ausgenommen Sauce auf Tomatenbasis
+
+ausgenommen Sauce auf Tomatenbasis; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Sauce auf Tomatenbasis
+ausgenommen Sauce auf Tomatenbasis; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+ausgenommen Sauce auf Tomatenbasis
+''
+
+Bemerkungen
+
+817.022.31
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+100
+
+Lebensmittel
+
+Ziffer
+
+203
+
+''
+
+''
+
+202
+
+''
+
+''
+
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
+160c
+160d
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Calciumsorbat
+
+''
+
+''
+
+Kaliumsorbat
+
+''
+
+''
+
+Apocarotinal
+Apocarotinsäureester
+Lutein
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Sorbinsäure
+
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
+Zusatzstoff
+
+2 g/kg
+
+1 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1 g/kg
+
+1 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+2 g/kg
+
+GHP
+500 mg/kg
+
+Höchstmenge
+
 ''
 ausgenommen Sauce auf Tomatenbasis; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -16195,6 +16302,20 @@ oder als Summe von E 200, 202 und 203; ausgedrückt als
 freie Säure
 nur für emulgierte Saucen mit Fettgehalt von mind. 60 %;
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+nur für nicht emulgierte Saucen; einzeln oder als Summe von
+E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
+Säure
+nur für emulgierte Saucen mit Fettgehalt unter 60 %; einzeln
+oder als Summe von E 200, 202 und 203; ausgedrückt als
+freie Säure
+nur für emulgierte Saucen mit Fettgehalt von mind. 60 %;
+einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+nur für nicht emulgierte Saucen; einzeln oder als Summe von
+E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
+Säure
+nur für emulgierte Saucen mit Fettgehalt unter 60 %; einzeln
+oder als Summe von E 200, 202 und 203; ausgedrückt als
+freie Säure
 
 Bemerkungen
 
@@ -16205,16 +16326,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
-
-''
-
-''
 ''
 ''
 ''
@@ -16227,15 +16338,20 @@ Bemerkungen
 ''
 
 ''
-
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 
 ''
-
 ''
-
 ''
-
 ''
 
 ''
@@ -16254,6 +16370,21 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
 ''
 
 101
@@ -16264,7 +16395,22 @@ Ziffer
 
 Zusatzstoffverordnung
 
+433
+434
+435
+436
+
 339
+340
+341
+343
+385
+405
+416
+420
+421
+426
+432
 
 311
 312
@@ -16282,19 +16428,24 @@ Zusatzstoffverordnung
 
 ''
 
-203
-
-''
-
-''
-
-202
-
-''
-
 E Nr.
 
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+
 Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Calciumdinatrium-EDTA
+Propylenglycolalginat
+Karayagummi
+Sorbit, Sorbitsirup
+Mannit
+Sojabohnen-Polyose
+Polyoxyethylen-Sorbitanmonolaurat
 
 Octylgallat
 Dodecylgallat
@@ -16312,19 +16463,24 @@ Propylgallat
 
 ''
 
-Calciumsorbat
-
-''
-
-''
-
-Kaliumsorbat
-
-''
-
 Zusatzstoff
 
 5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+75 mg/kg
+8 g/kg
+10 g/kg
+GHP
+GHP
+30 g/kg
+5 g/kg
 
 200 mg/kg
 200 mg/kg
@@ -16339,35 +16495,21 @@ Zusatzstoff
 200 mg/kg
 
 1 g/kg
-
-1 g/kg
-
-2 g/kg
-
-1 g/kg
-
-1 g/kg
-
-2 g/kg
 
 1 g/kg
 
 Höchstmenge
 
-nur für nicht emulgierte Saucen; einzeln oder als Summe von
-E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
-Säure
-nur für emulgierte Saucen mit Fettgehalt unter 60 %; einzeln
-oder als Summe von E 200, 202 und 203; ausgedrückt als
-freie Säure
-nur für emulgierte Saucen mit Fettgehalt von mind. 60 %;
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
-nur für nicht emulgierte Saucen; einzeln oder als Summe von
-E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
-Säure
-nur für emulgierte Saucen mit Fettgehalt unter 60 %; einzeln
-oder als Summe von E 200, 202 und 203; ausgedrückt als
-freie Säure
+nur für emulgierte Saucen
+nur für emulgierte Saucen; einzeln oder als Summe von
+E 432, 433, 434, 435 und 436
+''
+''
+''
+''
+
+nur für emulgierte Saucen
+
 nur für emulgierte Saucen mit Fettgehalt von mind. 60 %;
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 nur für nicht emulgierte Saucen; einzeln oder als Summe von
@@ -16386,67 +16528,59 @@ auf den Fettgehalt bezogen
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
+''
+''
+''
+nur für emulgierte Saucen
 
 Bemerkungen
 
 817.022.31
 
 ''
+492
+''
+493
+''
+494
+''
+495
+''
+950
+''
+951
+''
+953
+''
+954
+''
+955
+''
+959
+''
+962
+''
+965
+''
+966
+''
+967
+''
+968
+''
+–
+–
 ''
 ''
+–
 ''
+–
+–
 ''
-''
-''
-''
-''
-''
+Gewürze, Speisesalz, Senf
+Gewürze, Gewürz100
+zubereitungen
 
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
 ''
 
 ''
@@ -16459,25 +16593,36 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+12
+12.01
+
 ''
 
 102
 
-Lebensmittel
+''
+''
+''
+''
+''
 
-Ziffer
+''
+''
+''
+''
+''
 
-492
-493
-494
-495
-950
-951
-953
-954
-955
-959
-962
+101
 
 451
 452
@@ -16485,63 +16630,32 @@ Ziffer
 474
 491
 
-433
-434
-435
-436
 450
 
-340
-341
-343
-385
-405
-416
-420
-421
-426
-432
+''
+
+''
 
 E Nr.
 
+Lebensmittel
+
+Ziffer
+
 Lebensmittel und Gebrauchsgegenstände
 
-Sorbitantristearat
-Sorbitanmonolaurat
-Sorbitanmonooleat
-Sorbitanmonopalmitat
-Acesulfam K
-Aspartam
-Isomalt
-Saccharin
-Sucralose
-Neohesperidin DC
-Aspartam-Acesulfamsalz
+GHP
 
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-Zuckerglyceride
-Sorbitanmonostearat
+500 mg/kg
 
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
+Kurkumin
 
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Calciumdinatrium-EDTA
-Propylenglycolalginat
-Karayagummi
-Sorbit, Sorbitsirup
-Mannit
-Sojabohnen-Polyose
-Polyoxyethylen-Sorbitanmonolaurat
+Riboflavine
 
-Zusatzstoff
+GHP
+GHP
+GHP
+GHP
 
 5 g/kg
 5 g/kg
@@ -16554,39 +16668,57 @@ GHP
 450 mg/kg
 50 mg/kg
 350 mg/kg
-
-5 g/kg
-5 g/kg
-10 g/kg
-10 g/kg
-5 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-75 mg/kg
-8 g/kg
-10 g/kg
 GHP
 GHP
-30 g/kg
+GHP
+GHP
+
+5 g/kg
+5 g/kg
+10 g/kg
+10 g/kg
+5 g/kg
+
 5 g/kg
 
 Höchstmenge
 
-nur für emulgierte Saucen
-nur für emulgierte Saucen; einzeln oder als Summe von
-E 432, 433, 434, 435 und 436
-''
-''
-''
-''
+Sorbitantristearat
+Sorbitanmonolaurat
+Sorbitanmonooleat
+Sorbitanmonopalmitat
+Acesulfam K
+Aspartam
+Isomalt
+Saccharin
+Sucralose
+Neohesperidin DC
+Aspartam-Acesulfamsalz
+Maltit, Maltitsirup
+Lactit
+Xylit
+Erythrit
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Reaktionsaromen
+
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+Zuckerglyceride
+Sorbitanmonostearat
+
+Diphosphate
+
+Zusatzstoff
+
+nur für Gewürzzubereitungen; einzeln oder als Summe von
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f und 161b
+nur für Gewürzzubereitungen
+
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
@@ -16600,18 +16732,13 @@ E 491, 492, 493, 494 und 495
 ''
 ''
 
-nur für emulgierte Saucen
-
-''
-''
-''
-nur für emulgierte Saucen
-
 Bemerkungen
 
 817.022.31
 
 ''
+
+''
 ''
 ''
 ''
@@ -16627,6 +16754,18 @@ Bemerkungen
 
 ''
 ''
+''
+''
+''
+
+''
+
+''
+
+''
+''
+
+''
 
 ''
 ''
@@ -16638,6 +16777,16 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+
+''
+''
+''
+''
+''
+
 ''
 
 ''
@@ -16647,14 +16796,24 @@ Bemerkungen
 
 103
 
-''
-''
+Lebensmittel
 
-''
-''
+Ziffer
+
+Zusatzstoffverordnung
+
+160a
+160c
+
+155
+
+153
 
 150a
 150b
+150c
+150d
+151
 
 142
 
@@ -16670,53 +16829,22 @@ Bemerkungen
 140
 141
 
-101
 102
-
-''
-965
-''
-966
-''
-967
-''
-968
-''
-–
-''
-–
-''
-–
-''
-–
-''
-–
-Gewürze, Speisesalz, Senf
-Gewürze, Gewürzzube- 100
-reitungen
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-12
-12.01
 
 E Nr.
 
-Lebensmittel
+Carotine
+Paprikaextrakt, Capsanthin, Capsorubin
 
-Ziffer
+Braun HT
 
-Zusatzstoffverordnung
+Pflanzenkohle
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
 
 Chinolingelb
 Gelborange S
@@ -16731,56 +16859,41 @@ Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
-GHP
-GHP
 
-500 mg/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-GHP
-GHP
-
-GHP
-500 mg/kg
-
-500 mg/kg
-
-Kurkumin
-
-Riboflavine
 Tartrazin
 
+Zusatzstoff
+
 GHP
 GHP
-GHP
+
+500 mg/kg
+
 GHP
 
 GHP
 GHP
 GHP
 GHP
+500 mg/kg
+
+500 mg/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+GHP
+GHP
+
+500 mg/kg
 
 Höchstmenge
-
-Maltit, Maltitsirup
-Lactit
-Xylit
-Erythrit
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Reaktionsaromen
-
-Zusatzstoff
 
 nur für Gewürzzubereitungen; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
@@ -16792,6 +16905,14 @@ nur für Gewürzzubereitungen; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
 nur für Gewürzzubereitungen
+''
+''
+''
+nur für Gewürzzubereitungen; einzeln oder als Summe von
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f und 161b
+nur für Gewürzzubereitungen
+
 nur für Gewürzzubereitungen; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
@@ -16812,15 +16933,6 @@ Bemerkungen
 817.022.31
 
 ''
-''
-''
-
-''
-''
-
-''
-''
-''
 
 ''
 ''
@@ -16843,18 +16955,6 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
 ''
 ''
 ''
@@ -16863,9 +16963,36 @@ Bemerkungen
 
 ''
 ''
+
+''
+
 ''
 ''
 ''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
 ''
 ''
 
@@ -16874,6 +17001,18 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+311
+312
+
+221
+222
+223
+224
+226
+227
+228
+310
 
 202
 203
@@ -16893,20 +17032,23 @@ Ziffer
 172
 200
 
-160a
-160c
 160d
-
-153
-155
-
-150c
-150d
-151
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Octylgallat
+Dodecylgallat
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Propylgallat
 
 Kaliumsorbat
 Calciumsorbat
@@ -16926,18 +17068,21 @@ Titandioxid
 Eisenoxide und -hydroxide
 Sorbinsäure
 
-Carotine
-Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
-Pflanzenkohle
-Braun HT
-
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
 Zusatzstoff
+
+200 mg/kg
+200 mg/kg
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+200 mg/kg
 
 1 g/l
 1 g/l
@@ -16957,30 +17102,10 @@ GHP
 GHP
 1 g/l
 
-GHP
-GHP
-500 mg/kg
-
-GHP
-500 mg/kg
-
-GHP
-GHP
 500 mg/kg
 
 Höchstmenge
 
-''
-''
-nur für Gewürzzubereitungen; einzeln oder als Summe von
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f und 161b
-nur für Gewürzzubereitungen
-nur für Gewürzzubereitungen; einzeln oder als Summe von
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f und 161b
-nur für Gewürzzubereitungen
-''
 nur für Gewürzzubereitungen; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
@@ -17004,22 +17129,22 @@ Säure
 nur für getrockneten Ingwer; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
+''
+''
+''
+''
+''
+''
+''
+nur für Gewürzzubereitungen; einzeln oder als Summe von
+E 310, 311, 312 und 320; auf den Fettgehalt bezogen
+''
+''
 
 Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
 ''
 ''
 ''
@@ -17041,7 +17166,6 @@ Senf
 ''
 ''
 ''
-
 ''
 ''
 ''
@@ -17051,8 +17175,6 @@ Senf
 ''
 ''
 
-''
-''
 ''
 ''
 ''
@@ -17074,6 +17196,14 @@ Senf
 ''
 ''
 ''
+''
+''
+''
+''
+''
+''
+''
+''
 
 105
 
@@ -17086,6 +17216,14 @@ Zusatzstoffverordnung
 104
 110
 120
+122
+124
+129
+131
+132
+133
+140
+141
 
 101
 102
@@ -17099,28 +17237,26 @@ Zusatzstoffverordnung
 –
 100
 
-311
-312
 320
 –
 –
 –
 535
 
-221
-222
-223
-224
-226
-227
-228
-310
-
 E Nr.
 
 Chinolingelb
 Gelborange S
 Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 
 Riboflavine
 Tartrazin
@@ -17134,28 +17270,25 @@ Reaktionsaromen
 Raucharomen
 Kurkumin
 
-Octylgallat
-Dodecylgallat
 Butylhydroxyanisol
 alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 Aromastoffe, natürliche
 Natriumferrocyanid
 
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Propylgallat
-
 Zusatzstoff
 
 300 mg/kg
 300 mg/kg
 300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+GHP
+GHP
 
 GHP
 300 mg/kg
@@ -17173,17 +17306,6 @@ GHP
 GHP
 20 mg/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
 200 mg/kg
 
 Höchstmenge
@@ -17191,6 +17313,12 @@ Höchstmenge
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -17208,17 +17336,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 161b
 
 ''
-''
-''
-''
-''
-''
-''
-nur für Gewürzzubereitungen; einzeln oder als Summe von
-E 310, 311, 312 und 320; auf den Fettgehalt bezogen
-''
-''
-''
 ausgenommen Gewürze
 
 Bemerkungen
@@ -17226,15 +17343,6 @@ Bemerkungen
 817.022.31
 
 ''
-''
-''
-''
-''
-''
-''
-''
-
-''
 
 ''
 ''
@@ -17255,10 +17363,10 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+''
 
-''
-''
-''
 ''
 ''
 ''
@@ -17281,6 +17389,15 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+
 ''
 ''
 ''
@@ -17293,12 +17410,21 @@ Lebensmittel
 
 Ziffer
 
+202
+203
+210
+211
+212
+
 160e
 160f
 161b
 162
 163
 170
+171
+172
+200
 
 160a
 160c
@@ -17315,18 +17441,15 @@ Ziffer
 
 142
 
-122
-124
-129
-131
-132
-133
-140
-141
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Kaliumsorbat
+Calciumsorbat
+Benzoesäure
+Natriumbenzoat
+Kaliumbenzoat
 
 Apocarotinal
 Apocarotinsäureester
@@ -17334,6 +17457,9 @@ Lutein
 Beetenrot
 Anthocyane
 Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Sorbinsäure
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -17348,25 +17474,25 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
 Grün S
 
 Zusatzstoff
 
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+
 300 mg/kg
 300 mg/kg
 300 mg/kg
 GHP
 GHP
 GHP
+GHP
+GHP
+1 g/kg
 
 GHP
 GHP
@@ -17382,18 +17508,17 @@ GHP
 300 mg/kg
 
 300 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-GHP
-GHP
 
 Höchstmenge
 
+einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
+und 213; ausgedrückt als freie Säure
+''
+''
+''
+''
+''
+
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
@@ -17412,13 +17537,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-
-''
-''
-''
-''
-''
-''
 
 Bemerkungen
 
@@ -17426,14 +17544,11 @@ Bemerkungen
 
 ''
 ''
+
 ''
 
 ''
-''
-''
-''
-''
-''
+
 ''
 
 ''
@@ -17453,15 +17568,16 @@ Bemerkungen
 ''
 
 ''
+
 ''
 ''
 
 ''
+
 ''
+
 ''
-''
-''
-''
+
 ''
 
 ''
@@ -17488,6 +17604,14 @@ Ziffer
 
 Zusatzstoffverordnung
 
+227
+
+''
+
+226
+
+''
+
 224
 
 ''
@@ -17504,19 +17628,18 @@ Zusatzstoffverordnung
 
 ''
 
-202
-203
-210
-211
-212
 213
 220
 
-171
-172
-200
-
 E Nr.
+
+Calciumhydrogensulfit
+
+''
+
+Calciumsulfit
+
+''
 
 Kaliummetabisulfit
 
@@ -17534,17 +17657,8 @@ Natriumsulfit
 
 ''
 
-Kaliumsorbat
-Calciumsorbat
-Benzoesäure
-Natriumbenzoat
-Kaliumbenzoat
 Calciumbenzoat
 Schwefeldioxid
-
-Titandioxid
-Eisenoxide und -hydroxide
-Sorbinsäure
 
 Zusatzstoff
 
@@ -17564,28 +17678,30 @@ Zusatzstoff
 
 250 mg/kg
 
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
+500 mg/kg
+
+250 mg/kg
+
+500 mg/kg
+
+250 mg/kg
+
 1 g/kg
 500 mg/kg
 
-GHP
-GHP
-1 g/kg
-
 Höchstmenge
 
-einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
-und 213; ausgedrückt als freie Säure
 ''
-''
-''
-''
-''
-''
+nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Dijon-Senf; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Dijon-Senf; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
 nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 ausgenommen Dijon-Senf; einzeln oder als Summe von
@@ -17616,122 +17732,115 @@ Bemerkungen
 ''
 
 ''
+420
+Sorbit, Sorbitsirup
+''
+421
+Mannit
+''
+950
+Acesulfam K
+''
+951
+Aspartam
+''
+953
+Isomalt
+''
+954
+Saccharin
+''
+955
+Sucralose
+''
+959
+Neohesperidin DC
+''
+962
+Aspartam-Acesulfamsalz
+''
+965
+Maltit, Maltitsirup
+''
+966
+Lactit
+''
+967
+Xylit
+''
+968
+Erythrit
+–
+alle Zusatzstoffe gemäss Anhang 3
+''
+''
+–
+Aromaextrakte
+''
+–
+Aromastoffe, natürliche
+–
+Aromastoffe, naturidentische
+''
+Gärungsessig, Essigsäure zu Speisezwecken
+Einfaches Zuckerkulör
+Gärungsessig, Essigsäure 150a
+zu Speisezwecken
+''
+150b
+Sulfitlaugen-Zuckerkulör
+''
+150c
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+''
+150d
+''
+220
+Schwefeldioxid
 
 ''
 
 ''
 
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+13
+13.01
 
-''
-
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 
 108
 
-Lebensmittel
+''
+''
+''
+''
 
-Ziffer
+''
 
-420
-421
-950
-951
-953
-954
-955
-959
-962
-965
-966
-967
-968
-–
-–
-–
+221
 
 ''
 
 228
 
-''
-
-227
-
-''
-
-226
-
-''
-
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Sorbit, Sorbitsirup
-Mannit
-Acesulfam K
-Aspartam
-Isomalt
-Saccharin
-Sucralose
-Neohesperidin DC
-Aspartam-Acesulfamsalz
-Maltit, Maltitsirup
-Lactit
-Xylit
-Erythrit
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
+Natriumsulfit
 
 ''
 
@@ -17739,16 +17848,53 @@ Kaliumhydrogensulfit
 
 ''
 
-Calciumhydrogensulfit
-
 ''
 
-Calciumsulfit
+''
 
 ''
 
 Zusatzstoff
 
+''
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+''
+''
+''
+nur für Gärungsessig; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+''
+
+GHP
+GHP
+GHP
+170 mg/l
+170 mg/l
+
+ausgenommen Weinessig
+
+ausgenommen Dijon-Senf; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Dijon-Senf; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+
+Bemerkungen
+
+GHP
+
+GHP
 GHP
 GHP
 
@@ -17772,46 +17918,76 @@ GHP
 
 250 mg/kg
 
-500 mg/kg
-
-250 mg/kg
-
-500 mg/kg
-
-250 mg/kg
-
 Höchstmenge
-
-ausgenommen Dijon-Senf; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-ausgenommen Dijon-Senf; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-ausgenommen Dijon-Senf; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Dijon-Senf; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-ausgenommen Dijon-Senf; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-
-Bemerkungen
 
 817.022.31
 
-Lebensmittel
+''
 
-E Nr.
+''
 
-Zusatzstoff
+''
+
+''
+
+''
+
+''
 
 109
+
+''
+
+''
+
+340
+
+''
+
+339
+
+''
+
+Kaliumphosphate
+
+20 g/kg
+
+2.5 g/kg
+
+20 g/kg
+
+Natriumphosphate
+
+''
+
+2.5 g/kg
+
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+GHP
+20 g/kg
+
+30 mg/kg
+
+GHP
+GHP
+GHP
+
+170 mg/l
+170 mg/l
+170 mg/l
+170 mg/l
+170 mg/l
+170 mg/l
+
+Höchstmenge
+
+''
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -17820,6 +17996,7 @@ Kaliummetabisulfit
 Calciumsulfit
 Calciumhydrogensulfit
 Kaliumhydrogensulfit
+Ascorbinsäure
 Orthophosphorsäure
 
 ''
@@ -17830,6 +18007,7 @@ Orthophosphorsäure
 ''
 ''
 Mehl
+''
 
 ''
 ''
@@ -17839,6 +18017,7 @@ Mehl
 ''
 ''
 14.02
+''
 
 221
 222
@@ -17847,17 +18026,15 @@ Mehl
 226
 227
 228
+300
 338
 
 ''
-221
-Natriumsulfit
-''
 222
 Natriumhydrogensulfit
+Natriummetabisulfit
 ''
 223
-Natriummetabisulfit
 ''
 224
 Kaliummetabisulfit
@@ -17876,9 +18053,9 @@ alle Zusatzstoffe gemäss Anhang 3
 ''
 –
 Aromaextrakte
-''
 –
 Aromastoffe, natürliche
+''
 ''
 –
 Aromastoffe, naturidentische
@@ -17887,7 +18064,8 @@ Graupen
 220
 Schwefeldioxid
 
-''
+Zusatzstoff
+
 ''
 ''
 ''
@@ -17901,50 +18079,14 @@ Schwefeldioxid
 14
 14.01
 
-''
-''
-–
-Aromastoffe, naturidentische
-13
-Gärungsessig, Essigsäure zu Speisezwecken
-13.01 Gärungsessig, Essigsäure 150a
-Einfaches Zuckerkulör
-zu Speisezwecken
-''
-''
-150b
-Sulfitlaugen-Zuckerkulör
-''
-''
-150c
-Ammoniak-Zuckerkulör
-''
-''
-150d
-Ammonsulfit-Zuckerkulör
-''
-''
-220
-Schwefeldioxid
+E Nr.
+
+Lebensmittel
 
 Ziffer
 
 Zusatzstoffverordnung
 
-30 mg/kg
-30 mg/kg
-30 mg/kg
-30 mg/kg
-30 mg/kg
-30 mg/kg
-30 mg/kg
-20 g/kg
-
-30 mg/kg
-
-GHP
-GHP
-GHP
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ''
@@ -17954,6 +18096,17 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 ''
+in Normalmehl
+nur für backfertiges Mehl; einzeln oder als Summe von
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
+P2O5
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+nur für backfertiges Mehl; einzeln oder als Summe von
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
+P2O5
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
 nur für backfertiges Mehl; einzeln oder als Summe von
 E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
 P2O5
@@ -17961,37 +18114,11 @@ P2O5
 ''
 ''
 ''
-nur für Gärungsessig; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 ''
 ''
 ''
-''
-''
-''
-''
-
-GHP
-GHP
-GHP
-170 mg/l
-170 mg/l
-170 mg/l
-170 mg/l
-170 mg/l
-170 mg/l
-170 mg/l
-170 mg/l
-
-ausgenommen Weinessig
 
 Bemerkungen
-
-GHP
-
-GHP
-
-Höchstmenge
 
 817.022.31
 
@@ -18029,29 +18156,7 @@ Höchstmenge
 
 ''
 
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-110
-
-Lebensmittel
-
-Ziffer
+452
 
 ''
 
@@ -18067,21 +18172,53 @@ Ziffer
 
 ''
 
+110
+
+''
+
+''
+
+''
+
+''
+
 341
 
 ''
 
-340
+''
 
 ''
 
-339
+''
+
+920
+220
+
+''
 
 ''
 
 E Nr.
 
+''
+''
+14.03 Stärke
+
+Lebensmittel
+
+Ziffer
+
 Lebensmittel und Gebrauchsgegenstände
+
+''
+
+L-Cystein
+Schwefeldioxid
+
+''
+
+Polyphosphate
 
 ''
 
@@ -18101,19 +18238,12 @@ Calciumphosphate
 
 ''
 
-Kaliumphosphate
-
-''
-
-Natriumphosphate
-
-''
-
 Zusatzstoff
 
-2.5 g/kg
+30 mg/kg
 
-20 g/kg
+GHP
+50 mg/kg
 
 2.5 g/kg
 
@@ -18139,16 +18269,12 @@ Zusatzstoff
 
 Höchstmenge
 
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-nur für backfertiges Mehl; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-nur für backfertiges Mehl; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
+ausser für Nahrungen von Säuglingen und Kleinkindern und
+für Sago; einzeln oder als Summe von E 220, 221, 222, 223,
+224, 226, 227 und 228; ausgedrückt als SO2
+nur für Sago; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
+
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 nur für backfertiges Mehl; einzeln oder als Summe von
@@ -18171,10 +18297,35 @@ E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
 P2O5
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
+nur für backfertiges Mehl; einzeln oder als Summe von
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
+P2O5
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
 
 Bemerkungen
 
 817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
 
 ''
 
@@ -18210,7 +18361,17 @@ Bemerkungen
 
 111
 
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+228
+
 ''
+
+227
 
 ''
 
@@ -18232,38 +18393,15 @@ Bemerkungen
 
 221
 
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-452
-
-920
-220
-
-''
-
-''
-
 E Nr.
 
+Kaliumhydrogensulfit
+
 ''
+
+Calciumhydrogensulfit
+
 ''
-14.03 Stärke
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
 
 Calciumsulfit
 
@@ -18282,15 +18420,6 @@ Natriumhydrogensulfit
 ''
 
 Natriumsulfit
-
-''
-
-L-Cystein
-Schwefeldioxid
-
-''
-
-Polyphosphate
 
 Zusatzstoff
 
@@ -18314,12 +18443,11 @@ Zusatzstoff
 
 30 mg/kg
 
-GHP
 50 mg/kg
 
-2.5 g/kg
+30 mg/kg
 
-20 g/kg
+50 mg/kg
 
 Höchstmenge
 
@@ -18351,24 +18479,49 @@ nur für Sago; einzeln oder als Summe von E 220, 221, 222,
 ausser für Nahrungen von Säuglingen und Kleinkindern und
 für Sago; einzeln oder als Summe von E 220, 221, 222, 223,
 224, 226, 227 und 228; ausgedrückt als SO2
-
-nur für backfertiges Mehl; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
+nur für Sago; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
+ausser für Nahrungen von Säuglingen und Kleinkindern und
+für Sago; einzeln oder als Summe von E 220, 221, 222, 223,
+224, 226, 227 und 228; ausgedrückt als SO2
 
 Bemerkungen
 
 817.022.31
 
 ''
+
+''
+''
+''
+''
 ''
 
 ''
 ''
 
 ''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
 
 ''
 ''
@@ -18376,21 +18529,35 @@ Bemerkungen
 ''
 ''
 
+''
+
+''
+
+''
+
+''
+
+''
+''
 ''
 
 112
 
-''
-''
-''
-''
+140
+
 ''
 
 ''
+
+171
+172
+338
+
+170
+
 ''
-''
-''
-''
+
+163
 
 ''
 
@@ -18408,100 +18575,39 @@ Bemerkungen
 
 141
 
-''
-
-''
-
-''
-
-Paprikaextrakt, Capsanthin, Capsorubin
-Beetenrot
-
-Carotine
-Annatto, Bixin, Norbixin
-
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Pflanzenkohle
-
-Chlorophylle, Chlorophylline
-
-140
-
-''
-
-''
-
-''
-
-Kaliumhydrogensulfit
-
-''
-
-''
-
-''
-
-228
-
-''
-
 Cochenille
-
-''
-
-''
-
-''
-
-Calciumhydrogensulfit
 
 120
 
-''
+Titandioxid
+Eisenoxide und -hydroxide
+Orthophosphorsäure
+
+Calciumcarbonat
 
 ''
 
-227
+Anthocyane
 
-''
+GHP
+GHP
+5 g/kg
 
-Riboflavine
+GHP
 
-''
+200 mg/kg
 
-''
-
-''
-
-Zusatzstoff
-
-101
-
-''
-
-''
-
-E Nr.
-
-14.04 Frühstücksgetreideprodukte
-''
-''
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
+GHP
 
 200 mg/kg
 
 GHP
 GHP
+
+Paprikaextrakt, Capsanthin, Capsorubin
+Beetenrot
+
+''
 
 GHP
 25 mg/kg
@@ -18522,35 +18628,64 @@ GHP
 
 30 mg/kg
 
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
 Höchstmenge
+
+Carotine
+Annatto, Bixin, Norbixin
+
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Pflanzenkohle
+
+Chlorophylle, Chlorophylline
+
+Riboflavine
+
+101
+
+14.04 Frühstücksgetreideprodukte
+''
+''
+
+Zusatzstoff
+
+''
+
+''
+
+''
+
+E Nr.
+
+''
+
+Lebensmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
 
 ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
 nur für mit Fruchtgeschmack aromatisierte Produkte; einzeln
 oder als Summe von E 120, 162 und 163
+ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
+nur für mit Fruchtgeschmack aromatisierte Produkte; einzeln
+oder als Summe von E 120, 162 und 163
+ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
+''
+''
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
 
 nur für extrudierte, gepuffte oder mit Fruchtgeschmack
 aromatisierte Produkte
 
 ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
 
-nur für Sago; einzeln oder als Summe von E 220, 221, 222,
-223, 224, 226, 227 und 228; ausgedrückt als SO2
-ausser für Nahrungen von Säuglingen und Kleinkindern und
-für Sago; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
-nur für Sago; einzeln oder als Summe von E 220, 221, 222,
-223, 224, 226, 227 und 228; ausgedrückt als SO2
-ausser für Nahrungen von Säuglingen und Kleinkindern und
-für Sago; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
 nur für Sago; einzeln oder als Summe von E 220, 221, 222,
 223, 224, 226, 227 und 228; ausgedrückt als SO2
 ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
@@ -18563,10 +18698,109 @@ Bemerkungen
 
 817.022.31
 
+113
+
+''
 ''
 
 ''
 ''
+
+202
+203
+
+Höchstmenge
+
+Kaliumsorbat
+Calciumsorbat
+
+2 g/kg
+2 g/kg
+
+2 g/kg
+
+200 mg/kg
+200 mg/kg
+10 g/kg
+
+Natriumphosphate
+5 g/kg
+5 g/kg
+Kaliumphosphate
+5 g/kg
+Calciumphosphate
+Magnesiumphosphate
+5 g/kg
+Diphosphate
+5 g/kg
+5 g/kg
+Triphosphate
+Polyphosphate
+5 g/kg
+Natriumstearoyl-2-lactylat
+5 g/kg
+5 g/kg
+Calciumstearoyl-2-lactylat
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+GHP
+Aromastoffe, natürliche
+GHP
+Aromastoffe, naturidentische
+GHP
+Reaktionsaromen
+GHP
+Raucharomen
+GHP
+Mono- und Diglyceride von Speisefettsäu-GHP
+ren
+Essigsäureester von Mono- und Diglyce- GHP
+riden von Speisefettsäuren
+Natriumstearoyl-2-lactylat
+4 g/kg
+4 g/kg
+Calciumstearoyl-2-lactylat
+Talkum
+GHP
+Sorbinsäure
+200 mg/kg
+
+Zusatzstoff
+
+''
+''
+202
+Kaliumsorbat
+''
+''
+203
+Calciumsorbat
+426
+Sojabohnen-Polyose
+14.07 Reis, genussfertig und
+andere Reiserzeugnisse
+15
+Brot, Back- und Dauerbackwaren
+200
+Sorbinsäure
+15.01 Normalbrot (Brot),
+Spezialbrot
+
+481
+482
+553b
+200
+
+''
+''
+''
+Polenta
+
+''
+''
+''
+14.06
+
 ''
 
 ''
@@ -18591,29 +18825,18 @@ Bemerkungen
 –
 ''
 –
+–
+''
 ''
 –
 ''
 –
-''
 –
 ''
-–
 Instantgetreide (Schnell- 471
 kochgetreide)
 ''
 472a
-
-''
-''
-''
-Polenta
-
-''
-
-''
-''
-''
 
 ''
 ''
@@ -18632,38 +18855,6 @@ Polenta
 ''
 14.05
 
-''
-''
-''
-14.06
-
-113
-
-''
-
-''
-
-''
-
-481
-482
-553b
-200
-
-171
-172
-338
-
-170
-
-''
-
-163
-
-''
-
-''
-
 E Nr.
 
 Lebensmittel
@@ -18672,85 +18863,20 @@ Ziffer
 
 Zusatzstoffverordnung
 
-GHP
-GHP
-5 g/kg
-
-GHP
-
-200 mg/kg
-
-GHP
-
-Höchstmenge
-
-Natriumphosphate
-5 g/kg
-Kaliumphosphate
-5 g/kg
-Calciumphosphate
-5 g/kg
-Magnesiumphosphate
-5 g/kg
-Diphosphate
-5 g/kg
-Triphosphate
-5 g/kg
-Polyphosphate
-5 g/kg
-Natriumstearoyl-2-lactylat
-5 g/kg
-Calciumstearoyl-2-lactylat
-5 g/kg
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-GHP
-Aromastoffe, natürliche
-GHP
-Aromastoffe, naturidentische
-GHP
-Reaktionsaromen
-GHP
-Raucharomen
-GHP
-Mono- und Diglyceride von Speisefett- GHP
-säuren
-Essigsäureester von Mono- und Diglyce- GHP
-riden von Speisefettsäuren
-Natriumstearoyl-2-lactylat
-4 g/kg
-Calciumstearoyl-2-lactylat
-4 g/kg
-Talkum
-GHP
-Sorbinsäure
-200 mg/kg
-
-Titandioxid
-Eisenoxide und -hydroxide
-Orthophosphorsäure
-
-Calciumcarbonat
-
+nur für vorgebackenes und vorverpacktes Brot und für
+geschnittenes und vorverpacktes Brot; einzeln oder als
+Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+''
 ''
 
-Anthocyane
-
-Zusatzstoff
-
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+''
+''
+nur für abgepackte Erzeugnisse für den Einzelhandel
 
 einzeln oder als Summe von E 481 und 482
 ''
 
-ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
-nur für mit Fruchtgeschmack aromatisierte Produkte; einzeln
-oder als Summe von E 120, 162 und 163
-ausgenommen extrudierte, gepuffte oder mit Fruchtgeschmack aromatisierte Produkte
-''
-''
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
 ''
 ''
 ''
@@ -18765,16 +18891,36 @@ Bemerkungen
 
 817.022.31
 
-Lebensmittel
+''
+''
+''
+''
+''
+''
 
-E Nr.
-
-Zusatzstoff
+''
 
 ''
 
 ''
 
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
 ''
 
 ''
@@ -18797,22 +18943,14 @@ Zusatzstoff
 
 114
 
-''
-''
-''
-''
-''
-''
-''
-''
+Lebensmittel
+
+Ziffer
+
+283
 
 ''
-''
-''
-''
-''
-''
-''
+
 ''
 
 282
@@ -18827,14 +18965,22 @@ Zusatzstoff
 
 ''
 
-202
-203
 260
 261
 262
 263
 270
 280
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Kaliumpropionat
+
+''
+
+''
 
 Calciumpropionat
 
@@ -18848,8 +18994,6 @@ Natriumpropionat
 
 ''
 
-Kaliumsorbat
-Calciumsorbat
 Essigsäure
 Kaliumacetat
 Natriumacetate
@@ -18857,28 +19001,7 @@ Calciumacetat
 Milchsäure
 Propionsäure
 
-''
-''
-202
-Kaliumsorbat
-''
-''
-203
-Calciumsorbat
-14.07 Reis, genussfertig und
-426
-Sojabohnen-Polyose
-andere Reiserzeugnisse
-15
-Brot, Back- und Dauerbackwaren
-15.01 Normalbrot (Brot),
-200
-Sorbinsäure
-Spezialbrot
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
+Zusatzstoff
 
 3 g/kg
 
@@ -18892,53 +19015,50 @@ Lebensmittel und Gebrauchsgegenstände
 
 2 g/kg
 
-nur für geschnittenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
-nur für vorgebackenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
-nur für vorverpacktes Brot; einzeln oder als Summe von
-E 280, 281, 282, 283; ausgedrückt als freie Säure
-nur für geschnittenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
-nur für vorgebackenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
-nur für vorverpacktes Brot; einzeln oder als Summe von
-E 280, 281, 282, 283; ausgedrückt als freie Säure
-nur für geschnittenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
+3 g/kg
 
-nur für vorgebackenes und vorverpacktes Brot und für
-geschnittenes und vorverpacktes Brot; einzeln oder als
-Summe von E 200, 202 und 203; ausgedrückt als freie Säure
-''
-''
+1 g/kg
 
 2 g/kg
-2 g/kg
-2 g/kg
+
 GHP
 GHP
 GHP
 GHP
 GHP
 3 g/kg
-
-''
-''
-nur für abgepackte Erzeugnisse für den Einzelhandel
-
-Bemerkungen
-
-200 mg/kg
-200 mg/kg
-10 g/kg
 
 Höchstmenge
+
+nur für geschnittenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+nur für vorgebackenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+nur für vorverpacktes Brot; einzeln oder als Summe von
+E 280, 281, 282, 283; ausgedrückt als freie Säure
+nur für geschnittenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+nur für vorgebackenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+nur für vorverpacktes Brot; einzeln oder als Summe von
+E 280, 281, 282, 283; ausgedrückt als freie Säure
+nur für geschnittenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+nur für vorgebackenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+nur für vorverpacktes Brot; einzeln oder als Summe von
+E 280, 281, 282, 283; ausgedrückt als freie Säure
+nur für geschnittenes und vorverpacktes Brot; einzeln oder
+als Summe von E 280, 281, 282, 283; ausgedrückt als freie
+Säure
+
+Bemerkungen
 
 817.022.31
 
@@ -18947,6 +19067,30 @@ Höchstmenge
 ''
 
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+Backwaren, Feinbackwaren, Dauerbackwaren
 
 ''
 
@@ -18973,30 +19117,10 @@ Höchstmenge
 ''
 
 ''
-
-''
-
-''
-
-''
-
 ''
 ''
 ''
-''
-''
-''
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
+15.02
 
 115
 
@@ -19005,6 +19129,14 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+482
+483
+–
+–
+100
+
+481
 
 472f
 
@@ -19028,59 +19160,35 @@ Zusatzstoffverordnung
 
 ''
 
-283
-
-''
-
-''
-
 E Nr.
 
-1 g/kg
-
-2 g/kg
-
-3 g/kg
-
-1 g/kg
-
-2 g/kg
-
-Höchstmenge
+Calciumstearoyl-2-lactylat
+Stearyltartrat
+Ethanol
+alle Zusatzstoffe gemäss Anhang 3
+Kurkumin
 
 Ascorbinsäure
-GHP
 Natriumascorbat
-GHP
 Calciumascorbat
-GHP
 Fettsäureester der Ascorbinsäure
-GHP
 Lecithine
-GHP
 Natriumlactat
-GHP
 Kaliumlactat
-GHP
 Calciumlactat
-GHP
-Mono- und Diglyceride von Speisefett- GHP
-säuren
-Essigsäureester von Mono- und Diglyce- GHP
-riden von Speisefettsäuren
-Weinsäureester von Mono- und Diglyce- GHP
-ride von Speisefettsäuren
-Mono- und Diacetylweinsäureester von GHP
-Mono- und Diglyceriden von Speisefettsäuren
+Mono- und Diglyceride von
+Speisefettsäuren
+Essigsäureester von Mono- und
+Diglyceriden von Speisefettsäuren
+Weinsäureester von Mono- und
+Diglyceride von Speisefettsäuren
+Mono- und Diacetylweinsäureester
+von Mono- und Diglyceriden von
+Speisefettsäuren
 Gemischte Essig- und Weinsäureester
-GHP
-von Mono- und Diglyceriden von Speisefettsäuren
-
-''
-
-''
-
-Kaliumpropionat
+von Mono- und Diglyceriden von
+Speisefettsäuren
+Natriumstearoyl-2-lactylat
 
 ''
 
@@ -19088,14 +19196,48 @@ Kaliumpropionat
 
 Zusatzstoff
 
-nur für vorgebackenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
-nur für vorverpacktes Brot; einzeln oder als Summe von
-E 280, 281, 282, 283; ausgedrückt als freie Säure
-nur für geschnittenes und vorverpacktes Brot; einzeln oder
-als Summe von E 280, 281, 282, 283; ausgedrückt als freie
-Säure
+200 mg/kg
+
+3 g/kg
+4 g/kg
+12 g/kg
+
+3 g/kg
+
+GHP
+
+GHP
+
+GHP
+
+GHP
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+
+1 g/kg
+
+2 g/kg
+
+Höchstmenge
+
+nur für Spezialbrot; einzeln oder als Summe von E 481 und
+482
+''
+nur für Spezialbrot
+''
+ausgenommen Normalbrot
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+
 nur für vorgebackenes und vorverpacktes Brot; einzeln oder
 als Summe von E 280, 281, 282, 283; ausgedrückt als freie
 Säure
@@ -19123,6 +19265,12 @@ Bemerkungen
 ''
 
 ''
+
+''
+
+''
+
+''
 ''
 
 ''
@@ -19132,26 +19280,25 @@ Bemerkungen
 ''
 
 ''
+''
+
+''
+
+''
+
 ''
 
 116
 
-''
-482
-''
-483
-''
-–
-''
-–
-Backwaren, Feinbackwa- 100
-ren, Dauerbackwaren
+Lebensmittel
+
+Ziffer
+
+122
 
 ''
-''
-''
-''
-15.02
+
+120
 
 110
 ''
@@ -19167,46 +19314,27 @@ ren, Dauerbackwaren
 
 ''
 
-481
-
-''
-
-''
-
 E Nr.
 
-Lebensmittel
-
-Ziffer
-
 Lebensmittel und Gebrauchsgegenstände
+
+Azorubin
+
+''
+
+50 mg/kg
+
+500 mg/kg
+
+200 mg/kg
+
+50 mg/kg
+500 mg/kg
 
 Gelborange S
 ''
 
-''
-
-Chinolingelb
-
-''
-
-Riboflavine
-Tartrazin
-
-''
-
-Calciumstearoyl-2-lactylat
-Stearyltartrat
-Ethanol
-alle Zusatzstoffe gemäss Anhang 3
-Kurkumin
-
-Natriumstearoyl-2-lactylat
-
-Zusatzstoff
-
-50 mg/kg
-500 mg/kg
+Cochenille
 
 500 mg/kg
 
@@ -19219,25 +19347,21 @@ GHP
 
 500 mg/kg
 
-200 mg/kg
-
-3 g/kg
-4 g/kg
-12 g/kg
-
-3 g/kg
-
 Höchstmenge
 
-nur für Spezialbrot; einzeln oder als Summe von E 481 und
-482
 ''
-nur für Spezialbrot
+
+Chinolingelb
+
 ''
-ausgenommen Normalbrot
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
+
+Riboflavine
+Tartrazin
+
+''
+
+Zusatzstoff
+
 nur für Überzüge und zur Dekoration von Feinbackwaren;
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -19262,6 +19386,14 @@ nur für Überzüge und zur Dekoration von Feinbackwaren;
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren
 
 Bemerkungen
 
@@ -19270,11 +19402,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-
-''
 ''
 
 ''
@@ -19292,9 +19419,12 @@ Bemerkungen
 ''
 
 ''
+
+''
 ''
 
 ''
+
 ''
 
 ''
@@ -19315,6 +19445,10 @@ Ziffer
 
 Zusatzstoffverordnung
 
+133
+
+''
+
 132
 
 ''
@@ -19328,14 +19462,13 @@ Zusatzstoffverordnung
 124
 ''
 
-122
 ''
-
-''
-
-120
 
 E Nr.
+
+Brillantblau FCF
+
+''
 
 Indigotin
 
@@ -19350,12 +19483,7 @@ Allurarot AC
 Ponceau 4R
 ''
 
-Azorubin
 ''
-
-''
-
-Cochenille
 
 Zusatzstoff
 
@@ -19369,31 +19497,29 @@ Zusatzstoff
 
 200 mg/kg
 
-50 mg/kg
-500 mg/kg
-
-50 mg/kg
-500 mg/kg
-
 500 mg/kg
 
 200 mg/kg
 
+50 mg/kg
+500 mg/kg
+
+500 mg/kg
+
 Höchstmenge
 
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 nur für Feinbackwaren; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren
 nur für Überzüge und zur Dekoration von Feinbackwaren;
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -19423,6 +19549,27 @@ Bemerkungen
 ''
 
 ''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+''
+''
 
 ''
 
@@ -19443,28 +19590,9 @@ Bemerkungen
 
 ''
 ''
-
 ''
 
 ''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
-''
-''
-''
-''
-
-''
-
 ''
 ''
 
@@ -19474,8 +19602,13 @@ Lebensmittel
 
 Ziffer
 
+160a
+160b
+''
+
 153
 155
+''
 
 ''
 
@@ -19494,16 +19627,17 @@ Ziffer
 
 ''
 
-133
-
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Carotine
+Annatto, Bixin, Norbixin
+''
+
 Pflanzenkohle
 Braun HT
+''
 
 ''
 
@@ -19515,21 +19649,21 @@ Brillantschwarz BN
 
 ''
 
+GHP
+GHP
+
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-''
-
-Brillantblau FCF
-
-''
-
-Zusatzstoff
+GHP
+10 mg/kg
+20 mg/kg
 
 GHP
 50 mg/kg
+500 mg/kg
 
 500 mg/kg
 
@@ -19538,13 +19672,6 @@ GHP
 GHP
 GHP
 200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
-GHP
-GHP
 
 500 mg/kg
 
@@ -19554,34 +19681,38 @@ GHP
 
 Höchstmenge
 
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren
-''
-''
-''
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren
 ''
 
+Zusatzstoff
+
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
 nur für Überzüge und zur Dekoration von Feinbackwaren;
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+nur für Feinbackwaren
+''
+''
+''
 nur für Feinbackwaren; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren
+''
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren
+''
+nur für Überzüge und zur Dekoration von Feinbackwaren
+
 nur für Überzüge und zur Dekoration von Feinbackwaren;
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -19594,11 +19725,6 @@ Bemerkungen
 817.022.31
 
 ''
-
-''
-''
-''
-''
 ''
 
 ''
@@ -19619,6 +19745,8 @@ Bemerkungen
 ''
 ''
 ''
+
+''
 ''
 
 ''
@@ -19631,6 +19759,13 @@ Bemerkungen
 
 ''
 
+''
+
+''
+
+''
+''
+''
 ''
 
 119
@@ -19640,6 +19775,13 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+162
+163
+170
+171
+
+''
 
 161b
 
@@ -19653,15 +19795,17 @@ Zusatzstoffverordnung
 
 ''
 
-160a
-160b
-''
 160c
 160d
 
-''
-
 E Nr.
+
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+
+''
 
 Lutein
 
@@ -19675,16 +19819,18 @@ Apocarotinal
 
 ''
 
-Carotine
-Annatto, Bixin, Norbixin
-''
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
-''
-
 Zusatzstoff
 
+GHP
+GHP
+GHP
+GHP
+
+500 mg/kg
+
 200 mg/kg
 
 500 mg/kg
@@ -19698,47 +19844,43 @@ Zusatzstoff
 500 mg/kg
 
 GHP
-10 mg/kg
-20 mg/kg
-GHP
 200 mg/kg
-
-500 mg/kg
 
 Höchstmenge
 
+nur für Feinbackwaren
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für Überzüge und zur Dekoration von Feinbackwaren;
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+nur für Feinbackwaren; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
 nur für Überzüge und zur Dekoration von Feinbackwaren;
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 nur für Feinbackwaren
 ''
-nur für Überzüge und zur Dekoration von Feinbackwaren
-nur für Feinbackwaren
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
+''
+''
 
 Bemerkungen
 
@@ -19750,6 +19892,31 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
 ''
 
 ''
@@ -19773,33 +19940,10 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-
-''
-''
-''
 ''
 ''
 
 ''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -19810,9 +19954,16 @@ Lebensmittel
 
 Ziffer
 
+311
+312
+319
+320
+
 281
 282
 283
+297
+310
 
 221
 222
@@ -19832,21 +19983,22 @@ Ziffer
 175
 200
 
-162
-163
-170
-171
 172
-
-''
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Octylgallat
+Dodecylgallat
+tert.-Butylhydrochinon
+Butylhydroxyanisol
+
 Natriumpropionat
 Calciumpropionat
 Kaliumpropionat
+Fumarsäure
+Propylgallat
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -19866,19 +20018,20 @@ Silber
 Gold
 Sorbinsäure
 
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
 Eisenoxide und -hydroxide
-
-''
 
 Zusatzstoff
 
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+
 2 g/kg
 2 g/kg
 2 g/kg
+2.5 g/kg
+200 mg/kg
 
 50 mg/kg
 50 mg/kg
@@ -19899,23 +20052,9 @@ GHP
 2 g/kg
 
 GHP
-GHP
-GHP
-GHP
-GHP
-
-500 mg/kg
 
 Höchstmenge
 
-nur für Überzüge und zur Dekoration von Feinbackwaren;
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Feinbackwaren
-''
-''
-''
 nur für Feinbackwaren und für Überzüge und zur Dekoration
 von Feinbackwaren
 nur für Überzüge und zur Dekoration von Feinbackwaren
@@ -19935,8 +20074,16 @@ nur für Hartbiskuits; einzeln oder als Summe von E 220, 221,
 ''
 ''
 ''
-nur für vorverpackte Feinbackwaren mit einer Wasseraktivität von mehr als 0,65; einzeln oder als Summe von E 280,
-281, 282, 283; ausgedrückt als freie Säure
+nur für vorverpackte Feinbackwaren mit einer Wasseraktivität von mehr als 0,65; einzeln oder als Summe von
+E 280, 281, 282, 283; ausgedrückt als freie Säure
+''
+''
+''
+nur für Füllungen und Überzüge von Feinbackwaren
+nur für Vormischungen für Feinbackwaren; einzeln oder als
+Summe von E 310, 311, 312, 319 und 320; auf den Fettgehalt
+bezogen
+''
 ''
 ''
 ''
@@ -19946,45 +20093,6 @@ Bemerkungen
 817.022.31
 
 ''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-
-''
-''
-
-''
-''
-''
-''
-''
 
 ''
 ''
@@ -20007,6 +20115,47 @@ Bemerkungen
 ''
 
 ''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
 ''
 
 121
@@ -20017,8 +20166,16 @@ Ziffer
 
 Zusatzstoffverordnung
 
+482
+
+474
+475
+477
+481
+
 451
 452
+473
 
 433
 434
@@ -20040,53 +20197,28 @@ Zusatzstoffverordnung
 343
 355
 
-311
-312
-319
-320
 338
-
-297
-310
 
 E Nr.
 
+20 g/kg
+20 g/kg
+10 g/kg
+
+Calciumstearoyl-2-lactylat
+
+5 g/kg
+
+10 g/kg
+Zuckerglyceride
+Polyglycerinester von Speisefettsäuren 10 g/kg
+Propylenglycolester von Speisefettsäuren 5 g/kg
+Natriumstearoyl-2-lactylat
+5 g/kg
+
 Triphosphate
 Polyphosphate
-
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
-
-Natriumadipat
-Kaliumadipat
-Propylenglycolalginat
-''
-Karayagummi
-Sojabohnen-Polyose
-Polyoxyethylen-Sorbitanmonolaurat
-
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Adipinsäure
-
-Octylgallat
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
-Orthophosphorsäure
-
-Fumarsäure
-Propylgallat
-
-Zusatzstoff
-
-20 g/kg
-20 g/kg
+Zuckerester von Speisefettsäuren
 
 3 g/kg
 3 g/kg
@@ -20102,31 +20234,40 @@ Zusatzstoff
 10 g/kg
 3 g/kg
 
+Natriumadipat
+Kaliumadipat
+Propylenglycolalginat
+''
+Karayagummi
+Sojabohnen-Polyose
+Polyoxyethylen-Sorbitanmonolaurat
+
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+
 20 g/kg
 20 g/kg
 20 g/kg
 20 g/kg
 2 g/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
 20 g/kg
-
-2.5 g/kg
-200 mg/kg
 
 Höchstmenge
 
-nur für Füllungen und Überzüge von Feinbackwaren
-nur für Vormischungen für Feinbackwaren; einzeln oder als
-Summe von E 310, 311, 312, 319 und 320; auf den Fettgehalt
-bezogen
-''
-''
-''
-''
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Adipinsäure
+
+Orthophosphorsäure
+
+Zusatzstoff
+
 nur für Feinbackwaren; einzeln oder als Summe von E 338,
 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
 ''
@@ -20148,25 +20289,25 @@ nur für Feinbackwaren; einzeln oder als Summe von E 432,
 ''
 ''
 ''
-nur für Feinbackwaren; einzeln oder als Summe von E 338,
-339, 340, 341, 343, 450, 451 und 452; ausgedrückt als P2O5
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
 ''
 ''
+nur für Feinbackwaren; einzeln oder als Summe von E 473
+und 474
+''
+nur für Feinbackwaren
+''
+nur für Feinbackwaren; einzeln oder als Summe von E 481
+und 482
+nur für Feinbackwaren; einzeln oder als Summe von E 481
+und 483
 
 Bemerkungen
 
 817.022.31
 
 ''
-
-''
-''
-''
-''
-
-''
-
-''
 ''
 
 ''
@@ -20191,14 +20332,14 @@ Bemerkungen
 ''
 
 ''
-
-''
-
 ''
 ''
 ''
 ''
-
+''
+''
+''
+''
 ''
 
 ''
@@ -20225,6 +20366,15 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 
 122
@@ -20234,6 +20384,15 @@ Lebensmittel
 Ziffer
 
 902
+903
+904
+–
+–
+–
+–
+–
+–
+–
 
 541
 901
@@ -20259,24 +20418,20 @@ Ziffer
 483
 491
 
-482
-
-474
-475
-477
-481
-
-473
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
-10 g/kg
-
-Höchstmenge
-
 Candelillawachs
+Carnaubawachs
+Schellack
+Ethanol
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Aromastoffe, künstliche
+Reaktionsaromen
 
 Saures Natriumaluminiumphosphat
 Bienenwachs
@@ -20302,9 +20457,18 @@ Sorbitantristearat
 Stearyltartrat
 Sorbitanmonostearat
 
-Calciumstearoyl-2-lactylat
+Zusatzstoff
 
 GHP
+GHP
+GHP
+GHP
+GHP
+
+GHP
+200 mg/kg
+GHP
+6 g/kg
 
 1 g/kg
 GHP
@@ -20330,18 +20494,7 @@ GHP
 4 g/kg
 10 g/kg
 
-5 g/kg
-
-Zuckerglyceride
-10 g/kg
-Polyglycerinester von Speisefettsäuren 10 g/kg
-Propylenglycolester von Speisefettsäuren 5 g/kg
-Natriumstearoyl-2-lactylat
-5 g/kg
-
-Zuckerester von Speisefettsäuren
-
-Zusatzstoff
+Höchstmenge
 
 nur für Feinbackwaren; einzeln oder als Summe von E 491,
 492, 493, 494 und 495
@@ -20367,32 +20520,14 @@ nur für Feinbackwaren; ausgedrückt als Aluminium
 nur als Überzugmittel für mit Schokolade überzogene kleine
 Feinbackwaren
 ''
-
-nur für Feinbackwaren; einzeln oder als Summe von E 473
-und 474
 ''
-nur für Feinbackwaren
 ''
-nur für Feinbackwaren; einzeln oder als Summe von E 481
-und 482
-nur für Feinbackwaren; einzeln oder als Summe von E 481
-und 483
 
 Bemerkungen
 
 817.022.31
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-Knabbererzeugnisse
 
 ''
 
@@ -20401,20 +20536,6 @@ Knabbererzeugnisse
 ''
 
 ''
-
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-15.03
 
 ''
 
@@ -20428,11 +20549,13 @@ Knabbererzeugnisse
 
 123
 
-Lebensmittel
+''
 
-Ziffer
+''
 
-Zusatzstoffverordnung
+110
+
+''
 
 104
 
@@ -20444,19 +20567,28 @@ Zusatzstoffverordnung
 
 ''
 
-903
-904
-–
-–
-–
-–
-–
-–
-–
+''
+
+''
+
+E Nr.
+
 –
 100
 
-E Nr.
+Lebensmittel
+
+''
+''
+15.03 Knabbererzeugnisse
+
+Ziffer
+
+Zusatzstoffverordnung
+
+Gelborange S
+
+''
 
 Chinolingelb
 
@@ -20468,15 +20600,6 @@ Riboflavine
 
 ''
 
-Carnaubawachs
-Schellack
-Ethanol
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Aromastoffe, künstliche
-Reaktionsaromen
 Raucharomen
 Kurkumin
 
@@ -20488,47 +20611,52 @@ Zusatzstoff
 
 100 mg/kg
 
+200 mg/kg
+
+100 mg/kg
+
 GHP
 
 200 mg/kg
 
-GHP
-GHP
-GHP
-GHP
-GHP
 GHP
 100 mg/kg
 
-200 mg/kg
-GHP
-6 g/kg
-
 Höchstmenge
 
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-
-''
-''
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für extrudierte oder expandierte gesalzene trockene, auf
+Basis von Kartoffeln, Getreide oder Stärke hergestellte
+Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -20570,15 +20698,15 @@ Ziffer
 
 ''
 
+124
+
+''
+
 122
 
 ''
 
 120
-
-''
-
-110
 
 ''
 
@@ -20588,15 +20716,15 @@ Lebensmittel und Gebrauchsgegenstände
 
 ''
 
+Ponceau 4R
+
+''
+
 Azorubin
 
 ''
 
 Cochenille
-
-''
-
-Gelborange S
 
 ''
 
@@ -20623,25 +20751,28 @@ Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
@@ -20688,6 +20819,10 @@ Ziffer
 
 Zusatzstoffverordnung
 
+133
+
+''
+
 132
 
 ''
@@ -20698,11 +20833,11 @@ Zusatzstoffverordnung
 
 129
 
-''
-
-124
-
 E Nr.
+
+Brillantblau FCF
+
+''
 
 Indigotin
 
@@ -20713,10 +20848,6 @@ Patentblau V
 ''
 
 Allurarot AC
-
-''
-
-Ponceau 4R
 
 Zusatzstoff
 
@@ -20736,33 +20867,37 @@ Zusatzstoff
 
 Höchstmenge
 
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -20781,9 +20916,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
 ''
 ''
 ''
@@ -20806,6 +20938,11 @@ Bemerkungen
 
 ''
 ''
+''
+''
+
+''
+
 ''
 
 126
@@ -20814,9 +20951,14 @@ Lebensmittel
 
 Ziffer
 
+153
+
+''
+
 150b
 150c
 150d
+151
 
 150a
 
@@ -20830,17 +20972,18 @@ Ziffer
 
 ''
 
-133
-
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Pflanzenkohle
+
+''
+
 Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
 
 Einfaches Zuckerkulör
 
@@ -20854,64 +20997,67 @@ Chlorophylle, Chlorophylline
 
 ''
 
-Brillantblau FCF
-
-''
-
 Zusatzstoff
 
-GHP
-GHP
-GHP
-
-GHP
-
-100 mg/kg
+nur für extrudierte oder expandierte gesalzene trockene, auf
+Basis von Kartoffeln, Getreide oder Stärke hergestellte
+Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
+''
+''
+''
+nur für extrudierte oder expandierte gesalzene trockene, auf
+Basis von Kartoffeln, Getreide oder Stärke hergestellte
+Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
 
 200 mg/kg
 
 GHP
 
-GHP
+100 mg/kg
 
+GHP
+GHP
+GHP
 200 mg/kg
 
+GHP
+
 100 mg/kg
+
+GHP
+
+GHP
+
+nur für extrudierte oder expandierte gesalzene trockene, auf
+Basis von Kartoffeln, Getreide oder Stärke hergestellte
+Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
+''
+
+Bemerkungen
 
 200 mg/kg
 
 Höchstmenge
-
-nur für extrudierte oder expandierte gesalzene trockene, auf
-Basis von Kartoffeln, Getreide oder Stärke hergestellte
-Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
-''
-''
-''
-
-nur für extrudierte oder expandierte gesalzene trockene, auf
-Basis von Kartoffeln, Getreide oder Stärke hergestellte
-Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für extrudierte oder expandierte gesalzene trockene, auf
-Basis von Kartoffeln, Getreide oder Stärke hergestellte
-Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
-''
-
-Bemerkungen
 
 817.022.31
 
@@ -20959,6 +21105,12 @@ Ziffer
 
 Zusatzstoffverordnung
 
+160e
+
+''
+
+160d
+
 160c
 
 ''
@@ -20971,13 +21123,13 @@ Zusatzstoffverordnung
 
 155
 
-153
+E Nr.
+
+Apocarotinal
 
 ''
 
-151
-
-E Nr.
+Lycopin
 
 Paprikaextrakt, Capsanthin, Capsorubin
 
@@ -20991,13 +21143,13 @@ Carotine
 
 Braun HT
 
-Pflanzenkohle
-
-''
-
-Brillantschwarz BN
-
 Zusatzstoff
+
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
 
 GHP
 
@@ -21011,12 +21163,6 @@ GHP
 
 200 mg/kg
 
-GHP
-
-100 mg/kg
-
-200 mg/kg
-
 Höchstmenge
 
 nur für extrudierte oder expandierte gesalzene trockene, auf
@@ -21024,24 +21170,34 @@ Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
+nur für gesalzene, trockene Produkte auf Basis von
+Kartoffeln, Getreide oder Stärke, extrudiert und expandiert
+nur für gesalzene, trockene Produkte auf Basis von
+Kartoffeln, Getreide oder Stärke (ausgenommen extrudierte
+und expandierte Produkte) sowie gesalzene Produkte auf
+Basis von Hartschalenobst
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
-nur für gesalzene, trockene Produkte auf Basis von Kartoffeln, Getreide oder Stärke, extrudiert und expandiert
-nur für gesalzene, trockene Produkte auf Basis von Kartoffeln, Getreide oder Stärke (ausgenommen extrudierte und
-expandierte Produkte) sowie gesalzene Produkte auf Basis
-von Hartschalenobst
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für extrudierte oder expandierte gesalzene trockene, auf
+Basis von Kartoffeln, Getreide oder Stärke hergestellte
+Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f und 161b
 
 Bemerkungen
 
@@ -21060,7 +21216,12 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
 
+''
 ''
 
 ''
@@ -21073,6 +21234,15 @@ Bemerkungen
 
 ''
 
+''
+
+''
+''
+''
+''
+''
+
+''
 ''
 
 128
@@ -21080,6 +21250,19 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+202
+203
+
+163
+170
+171
+172
+200
+
+162
+
+''
 
 161b
 
@@ -21089,15 +21272,22 @@ Ziffer
 
 ''
 
-160e
-
-''
-
-160d
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Kaliumsorbat
+Calciumsorbat
+
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Sorbinsäure
+
+Beetenrot
+
+''
 
 Lutein
 
@@ -21107,15 +21297,18 @@ Apocarotinsäureester
 
 ''
 
-Apocarotinal
-
-''
-
-Lycopin
-
 Zusatzstoff
 
-200 mg/kg
+1 g/kg
+1 g/kg
+
+GHP
+GHP
+GHP
+GHP
+1 g/kg
+
+GHP
 
 100 mg/kg
 
@@ -21126,40 +21319,42 @@ Zusatzstoff
 200 mg/kg
 
 100 mg/kg
-
-200 mg/kg
 
 Höchstmenge
 
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für extrudierte oder expandierte gesalzene trockene, auf
 Basis von Kartoffeln, Getreide oder Stärke hergestellte
 Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für extrudierte oder expandierte gesalzene trockene, auf
-Basis von Kartoffeln, Getreide oder Stärke hergestellte
-Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für extrudierte oder expandierte gesalzene trockene, auf
-Basis von Kartoffeln, Getreide oder Stärke hergestellte
-Erzeugnisse; einzeln oder als Summe von E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f und 161b
+nur für gesalzene trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder
+als Summe von E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene, trockene, auf Basis von Kartoffeln,
+Getreide oder Stärke hergestellte Erzeugnisse
+''
+''
+''
+''
+nur für Erzeugnisse auf Getreide- oder Kartoffelbasis;
+einzeln oder als Summe von E 200, 202, 203, 214, 215, 218
+und 219; ausgedrückt als freie Säure
+''
+''
 
 Bemerkungen
 
@@ -21168,18 +21363,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
 ''
 ''
 ''
@@ -21194,12 +21377,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
 ''
 ''
 ''
@@ -21207,6 +21384,15 @@ Bemerkungen
 
 ''
 ''
+''
+''
+''
+''
+''
+
+''
+''
+
 ''
 
 ''
@@ -21223,6 +21409,21 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
 ''
 
 129
@@ -21233,7 +21434,22 @@ Ziffer
 
 Zusatzstoffverordnung
 
+451
+452
+
+339
+340
+341
+343
+405
+416
+450
+
 311
+312
+319
+320
+338
 
 221
 222
@@ -21249,23 +21465,18 @@ Zusatzstoffverordnung
 219
 220
 
-202
-203
 214
-
-163
-170
-171
-172
-200
-
-162
-
-''
 
 E Nr.
 
-Octylgallat
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+200 mg/kg
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -21276,229 +21487,8 @@ Calciumhydrogensulfit
 Kaliumhydrogensulfit
 Propylgallat
 
-Natriumethyl-p-hydroxybenzoat
-Methyl-p-hydroxybenzoat
-Natriummethyl-p-hydroxybenzoat
-Schwefeldioxid
-
-Kaliumsorbat
-Calciumsorbat
-Ethyl-p-hydroxybenzoat
-
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Sorbinsäure
-
-Beetenrot
-
-''
-
-Zusatzstoff
-
-200 mg/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-200 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-300 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-1 g/kg
-
-GHP
-
-100 mg/kg
-
-Höchstmenge
-
-nur für gesalzene trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für gesalzene, trockene, auf Basis von Kartoffeln, Getreide oder Stärke hergestellte Erzeugnisse
-''
-''
-''
-''
-nur für Erzeugnisse auf Getreide- oder Kartoffelbasis; einzeln oder als Summe von E 200, 202, 203, 214, 215, 218 und
-219; ausgedrückt als freie Säure
-''
-''
-nur für Erzeugnisse auf Getreide- oder Kartoffelbasis; einzeln oder als Summe von E 214, 215, 218 und 219
-''
-''
-''
-nur für Erzeugnisse auf Getreide- oder Kartoffelbasis; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227
-und 228; ausgedrückt als SO2
-''
-''
-''
-''
-''
-''
-''
-nur für Erzeugnisse auf Getreidebasis; einzeln oder als
-Summe von E 310, 311, 312, 319 und 320; auf den Fettgehalt
-bezogen
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-130
-
-Lebensmittel
-
-Ziffer
-
-951
-954
-955
-959
-962
-–
-–
-–
-–
-–
-–
-
-451
-452
-481
-482
-901
-902
-903
-904
-950
-
-339
-340
-341
-343
-405
-416
-450
-
-312
-319
-320
-338
-
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Aspartam
-Saccharin
-Sucralose
-Neohesperidin DC
-Aspartam-Acesulfamsalz
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Reaktionsaromen
-Raucharomen
-
 Triphosphate
 Polyphosphate
-Natriumstearoyl-2-lactylat
-Calciumstearoyl-2-lactylat
-Bienenwachs
-Candelillawachs
-Carnaubawachs
-Schellack
-Acesulfam K
 
 Natriumphosphate
 Kaliumphosphate
@@ -21508,34 +21498,8 @@ Propylenglycolalginat
 Karayagummi
 Diphosphate
 
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
-Orthophosphorsäure
-
-Zusatzstoff
-
-GHP
-GHP
-GHP
-GHP
-GHP
-
-500 mg/kg
-100 mg/kg
-200 mg/kg
-50 mg/kg
-500 mg/kg
-
 5 g/kg
 5 g/kg
-5 g/kg
-5 g/kg
-GHP
-GHP
-200 mg/kg
-GHP
-350 mg/kg
 
 5 g/kg
 5 g/kg
@@ -21548,10 +21512,52 @@ GHP
 200 mg/kg
 200 mg/kg
 200 mg/kg
+200 mg/kg
 5 g/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+50 mg/kg
+
+Natriumethyl-p-hydroxybenzoat
+Methyl-p-hydroxybenzoat
+Natriummethyl-p-hydroxybenzoat
+Schwefeldioxid
+
+Octylgallat
+Dodecylgallat
+tert.-Butylhydrochinon
+Butylhydroxyanisol
+Orthophosphorsäure
+
+300 mg/kg
 
 Höchstmenge
 
+Ethyl-p-hydroxybenzoat
+
+Zusatzstoff
+
+nur für Erzeugnisse auf Getreide- oder Kartoffelbasis;
+einzeln oder als Summe von E 214, 215, 218 und 219
+''
+''
+''
+nur für Erzeugnisse auf Getreide- oder Kartoffelbasis;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+''
+''
+''
+''
+''
+''
+''
+nur für Erzeugnisse auf Getreidebasis; einzeln oder als
+Summe von E 310, 311, 312, 319 und 320; auf den Fettgehalt
+bezogen
+''
 ''
 ''
 ''
@@ -21567,6 +21573,198 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
 ''
+
+Bemerkungen
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Teige
+
+''
+''
+''
+
+''
+Teigwaren
+Teigwaren
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+15.04
+
+''
+''
+''
+
+''
+16
+16.01
+''
+''
+''
+
+130
+
+Lebensmittel
+
+Ziffer
+
+alle Zusatzstoffe gemäss Anhang 3
+
+Carotine
+Milchsäure
+Ascorbinsäure
+Natriumascorbat
+
+160a
+270
+300
+301
+
+Kaliumsorbat
+Calciumsorbat
+Ethanol
+
+Aspartam
+Saccharin
+Sucralose
+Neohesperidin DC
+Aspartam-Acesulfamsalz
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Reaktionsaromen
+Raucharomen
+Sorbinsäure
+
+Natriumstearoyl-2-lactylat
+Calciumstearoyl-2-lactylat
+Bienenwachs
+Candelillawachs
+Carnaubawachs
+Schellack
+Acesulfam K
+
+Zusatzstoff
+
+–
+
+202
+203
+–
+
+951
+954
+955
+959
+962
+–
+–
+–
+–
+–
+–
+200
+
+481
+482
+901
+902
+903
+904
+950
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+GHP
+GHP
+GHP
+GHP
+
+0.6 g/kg
+0.6 g/kg
+15 g/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+0.6 g/kg
+
+500 mg/kg
+100 mg/kg
+200 mg/kg
+50 mg/kg
+500 mg/kg
+
+5 g/kg
+5 g/kg
+GHP
+GHP
+200 mg/kg
+GHP
+350 mg/kg
+
+Höchstmenge
+
+ausgenommen frische Teigwaren und Trockenteigwaren
+ausgenommen Trockenteigwaren
+''
+''
+
+einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure; auf den Teig bezogen; zusätzlich zu
+den Zusatzstoffen, die im gebackenen Erzeugnis zugelassen
+sind
+''
+''
+auf den Teig bezogen; darf im gebackenen Erzeugnis nicht
+mehr nachweisbar sein; zusätzlich zu den Zusatzstoffen,
+die im gebackenen Erzeugnis zugelassen sind
+nur sofern sie im gebackenen Erzeugnis zugelassen sind
+
 einzeln oder als Summe von E 481 und 482
 ''
 nur als Überzugmittel
@@ -21586,6 +21784,17 @@ Bemerkungen
 817.022.31
 
 ''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
 
 ''
 ''
@@ -21593,6 +21802,21 @@ Bemerkungen
 
 ''
 ''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
 
 ''
 
@@ -21600,19 +21824,21 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+''
 ''
 ''
 
 131
 
-''
-''
-''
-''
-''
-
-575
-–
+104
+110
+120
+122
+124
+129
 
 451
 452
@@ -21626,11 +21852,12 @@ Bemerkungen
 343
 426
 
-Triphosphate
-Polyphosphate
-Mono- und Diglyceride von Speisefettsäuren
-Glucono-delta-lacton
-alle Zusatzstoffe gemäss Anhang 3
+322
+330
+334
+338
+
+E Nr.
 
 Diphosphate
 
@@ -21640,92 +21867,12 @@ Calciumphosphate
 Magnesiumphosphate
 Sojabohnen-Polyose
 
-Carotine
-Milchsäure
-Ascorbinsäure
-Natriumascorbat
 Lecithine
 Citronensäure
-Weinsäure, L(+)Orthophosphorsäure
-
-160a
-270
-300
-301
-322
-330
-334
-338
-
-''
-''
-''
-''
-''
-
-alle Zusatzstoffe gemäss Anhang 3
-
-''
-Teigwaren
-Teigwaren
-''
-''
-''
-''
-''
-''
-''
-
-''
-16
-16.01
-''
-''
-''
-''
-''
-''
-''
-
-Kaliumsorbat
-Calciumsorbat
-Ethanol
-
-Sorbinsäure
+Weinsäure, L(+)–
+Orthophosphorsäure
 
 Zusatzstoff
-
-–
-
-202
-203
-–
-
-''
-''
-''
-
-''
-''
-''
-
-E Nr.
-
-200
-
-Lebensmittel
-
-15.04 Teige
-
-Ziffer
-
-Zusatzstoffverordnung
-
-GHP
-
-2 g/kg
-2 g/kg
-GHP
 
 2 g/kg
 
@@ -21738,27 +21885,82 @@ GHP
 GHP
 GHP
 GHP
-GHP
-GHP
-GHP
-GHP
 2 g/kg
-
-0.6 g/kg
-0.6 g/kg
-15 g/kg
-
-0.6 g/kg
 
 Höchstmenge
 
+Chinolingelb
+Gelborange S
+Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+
+Triphosphate
+2 g/kg
+2 g/kg
+Polyphosphate
+Mono- und Diglyceride von Speisefettsäu-GHP
+ren
+''
+''
+575
+Glucono-delta-lacton
+GHP
+–
+alle Zusatzstoffe gemäss Anhang 3
+''
+''
+17
+Tofu, Tempeh und andere Produkte aus Pflanzenproteinen
+17.01 Tofu, Tempeh
+Kurkumin
+100 mg/l
+17.02 Produkte aus Pflanzen- 100
+proteinen (ohne Tofu und
+Tempeh)
+''
+''
+101
+Riboflavine
+GHP
+''
+''
+102
+Tartrazin
+100 mg/l
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+''
+''
+''
+''
+''
+''
+
+es sind keine Zusatzstoffe zugelassen
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
 ''
 ausgenommen frische Teigwaren und Trockenteigwaren
 
-ausgenommen frische Teigwaren und Trockenteigwaren
-ausgenommen Trockenteigwaren
-''
-''
 ''
 ''
 ''
@@ -21776,39 +21978,91 @@ nur für Nudeln; einzeln oder als Summe von E 338, 339, 340,
 ''
 ausgenommen Trockenteigwaren
 
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure; auf den Teig bezogen; zusätzlich zu
-den Zusatzstoffen, die im gebackenen Erzeugnis zugelassen
-sind
-''
-''
-auf den Teig bezogen; darf im gebackenen Erzeugnis nicht
-mehr nachweisbar sein; zusätzlich zu den Zusatzstoffen,
-die im gebackenen Erzeugnis zugelassen sind
-nur sofern sie im gebackenen Erzeugnis zugelassen sind
-
 Bemerkungen
 
 817.022.31
 
 ''
+''
+''
+''
+''
 
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 ''
 
 132
 
-''
-''
-''
-''
-''
+Lebensmittel
 
-''
-''
-''
-''
-''
+Ziffer
+
+160e
+160f
+161b
+162
+163
+170
+171
+172
+
+160a
+160c
+160d
 
 153
+155
 
 150a
 150b
@@ -21818,7 +22072,31 @@ Bemerkungen
 
 142
 
+131
+132
+133
+140
+141
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Apocarotinal
+Apocarotinsäureester
+Lutein
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+
+Carotine
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
 Pflanzenkohle
+Braun HT
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
@@ -21826,26 +22104,6 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-GHP
-
-GHP
-GHP
-GHP
-GHP
-100 mg/l
-
-100 mg/l
-
-''
-
-''
-
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Ponceau 4R
-Allurarot AC
 Patentblau V
 Indigotin
 Brillantblau FCF
@@ -21854,86 +22112,46 @@ Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
+Zusatzstoff
+
 100 mg/l
 100 mg/l
 100 mg/l
 GHP
 GHP
+GHP
+GHP
+GHP
 
-104
-110
-120
-122
-124
-129
-131
-132
-133
-140
-141
+GHP
+GHP
+100 mg/l
+
+GHP
+100 mg/l
+
+GHP
+GHP
+GHP
+GHP
+100 mg/l
 
 100 mg/l
+
+100 mg/l
+100 mg/l
+100 mg/l
+GHP
+GHP
 
 Höchstmenge
 
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 ''
 ''
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-
-Zusatzstoff
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-E Nr.
-
-GHP
-100 mg/l
-
-Lebensmittel
-
-17
-Tofu, Tempeh und andere Produkte aus Pflanzenproteinen
-17.01 Tofu, Tempeh
-17.02 Produkte aus Pflanzen- 100
-Kurkumin
-proteinen (ohne Tofu und
-Tempeh)
-''
-''
-101
-Riboflavine
-''
-''
-102
-Tartrazin
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -21946,34 +22164,14 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-''
-''
-''
-''
-''
-''
-''
-''
-''
 
-es sind keine Zusatzstoffe zugelassen
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
+''
+''
+''
 
 Bemerkungen
 
 817.022.31
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
 
 ''
 221
@@ -22005,200 +22203,30 @@ Sojadrink
 ''
 ''
 ''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
 18
 18.01
 
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
 133
 
-18.02 Getreidedrink
-
-''
 ''
 ''
 
 ''
 ''
-''
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-220
-
-160a
-160c
-160d
-
-155
-
-''
-
-''
-
-E Nr.
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Neohesperidin DC
-alle Zusatzstoffe gemäss Anhang 3
-
-Apocarotinal
-Apocarotinsäureester
-Lutein
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Schwefeldioxid
-
-Carotine
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
-
-Braun HT
-
-Zusatzstoff
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-5 mg/kg
-
-100 mg/l
-100 mg/l
-100 mg/l
-GHP
-GHP
-GHP
-GHP
-GHP
-200 mg/l
-
-GHP
-GHP
-100 mg/l
-
-100 mg/l
-
-Höchstmenge
-
-es sind die gleichen Zusatzstoffe zugelassen wie in Limonaden
-''
-
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-''
-''
-''
-''
-''
-''
-''
-nur als Geschmacksverstärker
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-''
-''
-''
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-
-134
-
-''
-''
-
-''
-''
-
-150a
-150b
-
-142
-
-131
-132
-133
-140
-141
 
 124
-129
 
 122
 
@@ -22207,19 +22235,7 @@ Bemerkungen
 104
 110
 
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Grün S
-
 Ponceau 4R
-Allurarot AC
 
 Azorubin
 
@@ -22237,49 +22253,269 @@ Tartrazin
 ''
 ''
 
-Zusatzstoff
-
 ''
 ''
 
-E Nr.
+50 mg/kg
+
+50 mg/kg
+
+150 mg/kg
+
+150 mg/kg
+50 mg/kg
+
+GHP
+150 mg/kg
+
+150 mg/kg
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+5 mg/kg
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Neohesperidin DC
+alle Zusatzstoffe gemäss Anhang 3
 
 Kurkumin
 
-Lebensmittel
+200 mg/l
 
+Höchstmenge
+
+Schwefeldioxid
+
+Zusatzstoff
+
+18.02 Getreidedrink
 19
 Cremen und Puddings
 19.01 Cremen und Puddings
 100
 
+220
+
+''
+
+''
+
+E Nr.
+
+Lebensmittel
+
 Ziffer
+
+Zusatzstoffverordnung
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+''
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
+150 mg/kg
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
+150 mg/kg
+''
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+es sind die gleichen Zusatzstoffe zugelassen wie in
+Limonaden
+''
+
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+''
+''
+''
+''
+''
+''
+''
+nur als Geschmacksverstärker
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+134
+
+Lebensmittel
+
+Ziffer
+
+160e
+160f
+161b
+162
+163
+
+160a
+160b
+160c
+160d
+
+153
+155
+
+150a
+150b
+150c
+150d
+151
+
+142
+
+131
+132
+133
+140
+141
+
+129
+
+E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Apocarotinal
+Apocarotinsäureester
+Lutein
+Beetenrot
+Anthocyane
+
+Carotine
+Annatto, Bixin, Norbixin
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
+Pflanzenkohle
+Braun HT
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
+
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Grün S
+
+Allurarot AC
+
+Zusatzstoff
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
 GHP
 GHP
 
+GHP
+10 mg/kg
+GHP
 150 mg/kg
 
-150 mg/kg
-150 mg/kg
-150 mg/kg
 GHP
-GHP
-
 50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
 
 GHP
+GHP
+GHP
+GHP
 150 mg/kg
+
+150 mg/kg
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+GHP
+GHP
 
 150 mg/kg
 
@@ -22288,31 +22524,28 @@ Höchstmenge
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
+''
+''
+
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
+150 mg/kg
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 ''
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
-150 mg/kg
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
-150 mg/kg
-''
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 ''
 ''
-''
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 
 Bemerkungen
 
@@ -22321,23 +22554,20 @@ Bemerkungen
 ''
 ''
 ''
-
-''
 ''
 
 ''
-''
-''
+
 ''
 
 ''
+
 ''
+
 ''
+
 ''
-''
-''
-''
-''
+
 ''
 
 ''
@@ -22349,23 +22579,20 @@ Bemerkungen
 ''
 ''
 ''
-
-''
 ''
 
 ''
-''
-''
+
 ''
 
 ''
+
 ''
+
 ''
+
 ''
-''
-''
-''
-''
+
 ''
 
 ''
@@ -22382,189 +22609,6 @@ Ziffer
 
 Zusatzstoffverordnung
 
-''
-
-338
-
-297
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-234
-
-160a
-160b
-160c
-160d
-
-153
-155
-
-150c
-150d
-151
-
-E Nr.
-
-''
-
-Orthophosphorsäure
-
-Fumarsäure
-
-Apocarotinal
-Apocarotinsäureester
-Lutein
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Nisin
-
-Carotine
-Annatto, Bixin, Norbixin
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
-
-Pflanzenkohle
-Braun HT
-
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
-Zusatzstoff
-
-7 g/kg
-
-3 g/kg
-
-4 g/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-3 mg/kg
-
-GHP
-10 mg/kg
-GHP
-150 mg/kg
-
-GHP
-50 mg/kg
-
-GHP
-GHP
-150 mg/kg
-
-Höchstmenge
-
-nur für Griess- und Tapiokapuddings und ähnliche Erzeugnisse
-nur für geleeartige Produkte, Produkte mit Früchten oder
-Fruchtgeschmack und Produkte in Pulverform
-ausgenommen Produkte in Pulverform; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Produkte in Pulverform; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-''
-''
-''
-
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
-150 mg/kg
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-136
-
-Lebensmittel
-
-Ziffer
-
-''
-
-356
-
-''
-
-355
-
-''
-
 343
 
 ''
@@ -22579,19 +22623,18 @@ Ziffer
 
 339
 
+''
+
+338
+
+297
+
+170
+171
+172
+234
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-''
-
-Natriumadipat
-
-''
-
-Adipinsäure
-
-''
 
 Magnesiumphosphate
 
@@ -22607,15 +22650,20 @@ Kaliumphosphate
 
 Natriumphosphate
 
+''
+
+Orthophosphorsäure
+
+Fumarsäure
+
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Nisin
+
 Zusatzstoff
 
-1 g/kg
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
+3 g/kg
 
 7 g/kg
 
@@ -22632,9 +22680,20 @@ Zusatzstoff
 7 g/kg
 
 3 g/kg
+
+4 g/kg
+
+GHP
+GHP
+GHP
+3 mg/kg
 
 Höchstmenge
 
+nur für Griess- und Tapiokapuddings und ähnliche
+Erzeugnisse
+nur für geleeartige Produkte, Produkte mit Früchten oder
+Fruchtgeschmack und Produkte in Pulverform
 ausgenommen Produkte in Pulverform; einzeln oder als
 Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
 ausgedrückt als P2O5
@@ -22659,16 +22718,9 @@ ausgedrückt als P2O5
 nur für Produkte in Pulverform; einzeln oder als Summe von
 E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
 P2O5
-nur für geleeartige Produkte; einzeln oder als Summe von
-E 355, 356 und 357; ausgedrückt als freie Säure
-nur für Produkte mit Früchten oder Fruchtgeschmack und
-Produkte in Pulverform; einzeln oder als Summe von E 355,
-356 und 357; ausgedrückt als freie Säure
-nur für geleeartige Produkte; einzeln oder als Summe von
-E 355, 356 und 357; ausgedrückt als freie Säure
-nur für Produkte mit Früchten oder Fruchtgeschmack und
-Produkte in Pulverform; einzeln oder als Summe von E 355,
-356 und 357; ausgedrückt als freie Säure
+ausgenommen Produkte in Pulverform; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
 
 Bemerkungen
 
@@ -22679,27 +22731,9 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
 
 ''
 
-''
-
-''
-
-''
-
-''
-
-''
-''
 ''
 
 ''
@@ -22727,28 +22761,28 @@ Bemerkungen
 ''
 
 ''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 
-137
+''
+
+136
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-473
-474
-475
-
-''
-
-452
-
-''
-
-451
 
 ''
 
@@ -22766,19 +22800,19 @@ Zusatzstoffverordnung
 
 357
 
+''
+
+356
+
+''
+
+355
+
+''
+
 E Nr.
 
-Zuckerester von Speisefettsäuren
-Zuckerglyceride
-Polyglycerinester von Speisefettsäuren
-
-''
-
-Polyphosphate
-
-''
-
-Triphosphate
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -22796,19 +22830,17 @@ Diphosphate
 
 Kaliumadipat
 
+''
+
+Natriumadipat
+
+''
+
+Adipinsäure
+
+''
+
 Zusatzstoff
-
-5 g/kg
-5 g/kg
-2 g/kg
-
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
-3 g/kg
 
 7 g/kg
 
@@ -22826,6 +22858,16 @@ Zusatzstoff
 
 6 g/kg
 
+1 g/kg
+
+6 g/kg
+
+1 g/kg
+
+6 g/kg
+
+7 g/kg
+
 Höchstmenge
 
 einzeln oder als Summe von E 432, 433, 434, 435 und 436
@@ -22839,23 +22881,22 @@ ausgedrückt als P2O5
 nur für Produkte in Pulverform; einzeln oder als Summe von
 E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
 P2O5
-ausgenommen Produkte in Pulverform; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Produkte in Pulverform; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
-ausgenommen Produkte in Pulverform; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Produkte in Pulverform; einzeln oder als Summe von
-E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
-P2O5
-einzeln oder als Summe von E 473 und 474
-''
 
 nur für Füllungen, Glasuren und Überzüge
 
+nur für Produkte in Pulverform; einzeln oder als Summe von
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
+P2O5
+nur für geleeartige Produkte; einzeln oder als Summe von
+E 355, 356 und 357; ausgedrückt als freie Säure
+nur für Produkte mit Früchten oder Fruchtgeschmack und
+Produkte in Pulverform; einzeln oder als Summe von E 355,
+356 und 357; ausgedrückt als freie Säure
+nur für geleeartige Produkte; einzeln oder als Summe von
+E 355, 356 und 357; ausgedrückt als freie Säure
+nur für Produkte mit Früchten oder Fruchtgeschmack und
+Produkte in Pulverform; einzeln oder als Summe von E 355,
+356 und 357; ausgedrückt als freie Säure
 nur für geleeartige Produkte; einzeln oder als Summe von
 E 355, 356 und 357; ausgedrückt als freie Säure
 nur für Produkte mit Früchten oder Fruchtgeschmack und
@@ -22867,37 +22908,11 @@ Bemerkungen
 817.022.31
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-Obst und Gemüse
-Obst
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 
 ''
+
 ''
 
 ''
@@ -22916,8 +22931,17 @@ Obst
 ''
 ''
 ''
-20
-20.01
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
 
 ''
 ''
@@ -22930,101 +22954,26 @@ Obst
 ''
 ''
 ''
-
+''
+''
+''
+''
+''
+''
 ''
 ''
 
-138
+137
 
 Lebensmittel
 
 Ziffer
 
-902
-903
+Zusatzstoffverordnung
 
-221
-222
-223
-224
-226
-227
-228
-445
 473
 474
-901
-
-Candelillawachs
-Carnaubawachs
-
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Glycerinester aus Wurzelharz
-Zuckerester von Speisefettsäuren
-Zuckerglyceride
-Bienenwachs
-GHP
-200 mg/kg
-
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-50 mg/kg
-GHP
-GHP
-GHP
-
-10 mg/kg
-
-Schwefeldioxid
-
-220
-
-Höchstmenge
-
-Propylenglycolester von Speisefettsäuren 5 g/kg
-Natriumstearoyl-2-lactylat
-5 g/kg
-Calciumstearoyl-2-lactylat
-5 g/kg
-Stearyltartrat
-5 g/kg
-Sorbitanmonostearat
-5 g/kg
-Sorbitantristearat
-5 g/kg
-Sorbitanmonolaurat
-5 g/kg
-Sorbitanmonooleat
-5 g/kg
-Sorbitanmonopalmitat
-5 g/kg
-Thaumatin
-5 mg/kg
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-GHP
-Aromastoffe, natürliche
-GHP
-Aromastoffe, naturidentische
-GHP
-Ethylvanillin
-400 mg/kg
-Ethylmaltol
-200 mg/kg
-
-Zusatzstoff
-
+475
 477
 481
 482
@@ -23042,9 +22991,262 @@ Zusatzstoff
 –
 –
 
+''
+
+452
+
+''
+
+451
+
 E Nr.
 
+7 g/kg
+
+3 g/kg
+
+7 g/kg
+
+3 g/kg
+
+Höchstmenge
+
+Zuckerester von Speisefettsäuren
+5 g/kg
+Zuckerglyceride
+5 g/kg
+Polyglycerinester von Speisefettsäuren 2 g/kg
+Propylenglycolester von Speisefettsäuren 5 g/kg
+Natriumstearoyl-2-lactylat
+5 g/kg
+5 g/kg
+Calciumstearoyl-2-lactylat
+Stearyltartrat
+5 g/kg
+Sorbitanmonostearat
+5 g/kg
+Sorbitantristearat
+5 g/kg
+Sorbitanmonolaurat
+5 g/kg
+Sorbitanmonooleat
+5 g/kg
+5 g/kg
+Sorbitanmonopalmitat
+Thaumatin
+5 mg/kg
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+GHP
+Aromastoffe, natürliche
+GHP
+Aromastoffe, naturidentische
+GHP
+Ethylvanillin
+400 mg/kg
+Ethylmaltol
+200 mg/kg
+
+''
+
+Polyphosphate
+
+''
+
+Triphosphate
+
+Zusatzstoff
+
+in der Trockensubstanz
+''
+
+einzeln oder als Summe von E 491, 492, 493, 494 und 495
+''
+''
+''
+''
+nur als Geschmacksverstärker
+
+einzeln oder als Summe von E 481 und 482
+''
+
+ausgenommen Produkte in Pulverform; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Produkte in Pulverform; einzeln oder als Summe von
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
+P2O5
+ausgenommen Produkte in Pulverform; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Produkte in Pulverform; einzeln oder als Summe von
+E 338, 339, 340, 341, 343, 450, 451 und 452; ausgedrückt als
+P2O5
+einzeln oder als Summe von E 473 und 474
+''
+
+Bemerkungen
+
+817.022.31
+
+220
+
+221
+222
+223
+224
+226
+227
+228
+445
+473
+474
+901
+
+20
+Obst und Gemüse
+20.01 Obst
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+138
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Polyethylenwachsoxidate
+Schwefeldioxid
+
+914
+220
+
+Montansäureester
+
+Candelillawachs
+Carnaubawachs
+Schellack
+Mikrokristallines Wachs
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Glycerinester aus Wurzelharz
+Zuckerester von Speisefettsäuren
+Zuckerglyceride
+Bienenwachs
+
+Schwefeldioxid
+
+Zusatzstoff
+
+''
+''
+20.02 Obst und Gemüse, roh,
+mehr oder weniger
+küchenfertig zubereitet
+''
+''
+
+912
+
+902
+903
+904
+905
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
 Lebensmittel und Gebrauchsgegenstände
+
+50 mg/kg
+
+300 mg/kg
+
+GHP
+800 mg/kg
+
+GHP
+
+GHP
+200 mg/kg
+GHP
+GHP
+
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+50 mg/kg
+GHP
+GHP
+GHP
+
+10 mg/kg
+
+Höchstmenge
+
+nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+nur für geschälte Kartoffeln; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
 
 nur für Tafeltrauben und frische Litschis; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
@@ -23063,191 +23265,6 @@ nur zur Oberflächenbehandlung von Äpfeln, Ananas, Birnen,
 Melonen, Pfirsich und Zitrusfrüchten
 ''
 ''
-
-in der Trockensubstanz
-''
-
-einzeln oder als Summe von E 491, 492, 493, 494 und 495
-''
-''
-''
-''
-nur als Geschmacksverstärker
-
-einzeln oder als Summe von E 481 und 482
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-139
-
-''
-
-''
-
-223
-
-''
-
-''
-
-222
-
-''
-
-''
-
-221
-
-''
-
-''
-
-''
-
-Natriummetabisulfit
-
-''
-
-''
-
-Natriumhydrogensulfit
-
-''
-
-''
-
-Natriumsulfit
-
-''
-
-''
-
-Montansäureester
-
-''
-
-912
-
-Schellack
-Mikrokristallines Wachs
-
-Polyethylenwachsoxidate
-Schwefeldioxid
-
-''
-
-''
-
-904
-905
-
-Zusatzstoff
-
-914
-220
-
-''
-''
-
-''
-''
-
-E Nr.
-
-''
-''
-20.02 Obst und Gemüse, roh,
-mehr oder weniger
-küchenfertig zubereitet
-''
-''
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-800 mg/kg
-
-50 mg/kg
-
-300 mg/kg
-
-800 mg/kg
-
-50 mg/kg
-
-300 mg/kg
-
-800 mg/kg
-
-50 mg/kg
-
-300 mg/kg
-
-GHP
-800 mg/kg
-
-GHP
-
-GHP
-GHP
-
-Höchstmenge
-
-nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-nur für geschälte Kartoffeln; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Meerrettichpulpe; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-nur für geschälte Kartoffeln; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Meerrettichpulpe; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-nur für geschälte Kartoffeln; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Meerrettichpulpe; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-
 ''
 nur zur Oberflächenbehandlung von Avocados, Mangos,
 Melonen, Papayas
@@ -23309,23 +23326,17 @@ Bemerkungen
 
 ''
 
-140
+''
+
+''
+
+139
 
 Lebensmittel
 
 Ziffer
 
-228
-
-''
-
-''
-
-227
-
-''
-
-''
+Zusatzstoffverordnung
 
 226
 
@@ -23339,21 +23350,21 @@ Ziffer
 
 ''
 
+223
+
+''
+
+''
+
+222
+
+''
+
+''
+
+221
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Kaliumhydrogensulfit
-
-''
-
-''
-
-Calciumhydrogensulfit
-
-''
-
-''
 
 Calciumsulfit
 
@@ -23366,6 +23377,20 @@ Kaliummetabisulfit
 ''
 
 ''
+
+Natriummetabisulfit
+
+''
+
+''
+
+Natriumhydrogensulfit
+
+''
+
+''
+
+Natriumsulfit
 
 Zusatzstoff
 
@@ -23393,8 +23418,12 @@ Zusatzstoff
 
 300 mg/kg
 
+800 mg/kg
+
 Höchstmenge
 
+nur für Meerrettichpulpe; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -23437,19 +23466,6 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-Obst- und Gemüsezubereitungen (ohne die
-spezifisch genannten)
-''
-''
 
 ''
 
@@ -23471,7 +23487,6 @@ spezifisch genannten)
 ''
 ''
 ''
-20.03
 
 ''
 
@@ -23479,25 +23494,32 @@ spezifisch genannten)
 
 ''
 
-141
+''
+
+''
+
+''
+
+''
+
+''
 
 ''
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+
+140
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-''
-
-''
-
-''
-
-160a
-200
 
 296
 300
@@ -23509,7 +23531,18 @@ Zusatzstoffverordnung
 333
 440
 509
-101
+
+''
+
+''
+
+228
+
+''
+
+''
+
+227
 
 ''
 
@@ -23517,14 +23550,7 @@ Zusatzstoffverordnung
 
 E Nr.
 
-''
-
-''
-
-''
-
-Carotine
-Sorbinsäure
+Lebensmittel und Gebrauchsgegenstände
 
 Apfelsäure
 Ascorbinsäure
@@ -23536,7 +23562,18 @@ Kaliumcitrate
 Calciumcitrate
 Pektine
 Calciumchlorid
-Riboflavine
+
+''
+
+''
+
+Kaliumhydrogensulfit
+
+''
+
+''
+
+Calciumhydrogensulfit
 
 ''
 
@@ -23544,16 +23581,6 @@ Riboflavine
 
 Zusatzstoff
 
-1.5 g/kg
-
-1 g/kg
-
-1 g/kg
-
-GHP
-2 g/kg
-
-GHP
 GHP
 GHP
 GHP
@@ -23569,7 +23596,151 @@ GHP
 
 300 mg/kg
 
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
 Höchstmenge
+
+nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+nur für geschälte Kartoffeln; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für Meerrettichpulpe; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+nur für geschälte Kartoffeln; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für Meerrettichpulpe; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+nur für geschälte Kartoffeln; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für geschälte Kartoffeln
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+141
+
+''
+
+''
+
+''
+
+''
+
+''
+
+202
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Kaliumsorbat
+
+''
+
+''
+
+''
+
+''
+
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+''
+
+''
+
+''
+
+''
+
+GHP
+2 g/kg
+
+Höchstmenge
+
+Carotine
+Sorbinsäure
+
+Zusatzstoff
+
+GHP
+
+E Nr.
+
+Riboflavine
+
+Lebensmittel
+
+101
+20.03 Obst- und Gemüsezubereitungen (ohne die
+spezifisch genannten)
+''
+''
+160a
+''
+''
+200
+
+Ziffer
+
+Zusatzstoffverordnung
 
 ''
 nur für Kartoffelteig und vorgebratene Kartoffeln; einzeln
@@ -23585,16 +23756,21 @@ freie Säuren
 nur für Traiteursalate; einzeln oder als Summe von E 200,
 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
 Säuren
+nur für Kartoffelteig und vorgebratene Kartoffeln; einzeln
+oder als Summe von E 200, 202 und 203; ausgedrückt als
+freie Säure
+nur für Saucen auf Früchtebasis, Früchte-, Gemüsezubereitungen (ohne Konserven von Mark, Mousse, Kompott,
+Salaten und ähnlichen Produkten); einzeln oder als Summe
+von E 200, 202 und 203; ausgedrückt als freie Säure
+nur für Zubereitungen auf Olivenbasis; einzeln oder als
+Summe von E 200, 202, 203, 210, 211, 212 und 213; Summe
+von E 210, 211, 212 und 213 max. 0,5 g/kg; ausgedrückt als
+freie Säuren
+nur für Traiteursalate; einzeln oder als Summe von E 200,
+202, 203, 210, 211, 212 und 213; ausgedrückt als freie
+Säuren
 
 nur für Kartoffelerzeugnisse
-
-nur für Pulpe von Zwiebeln, Schalotten und Knoblauch;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-nur für geschälte Kartoffeln; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für geschälte Kartoffeln
 
 Bemerkungen
 
@@ -23648,6 +23824,14 @@ Ziffer
 
 ''
 
+212
+
+''
+
+211
+
+''
+
 210
 
 ''
@@ -23658,39 +23842,25 @@ Ziffer
 
 203
 
-''
-
-''
-
-''
-
-202
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
 ''
 
-Benzoesäure
+Kaliumbenzoat
+
+1.5 g/kg
+
+0.5 g/kg
+
+1.5 g/kg
+
+0.5 g/kg
+
+Natriumbenzoat
 
 ''
-
-''
-
-''
-
-Calciumsorbat
-
-''
-
-''
-
-''
-
-Kaliumsorbat
-
-Zusatzstoff
 
 1.5 g/kg
 
@@ -23704,15 +23874,21 @@ Zusatzstoff
 
 2 g/kg
 
-1.5 g/kg
-
-1 g/kg
-
-1 g/kg
-
-2 g/kg
-
 Höchstmenge
+
+''
+
+Benzoesäure
+
+''
+
+''
+
+''
+
+Calciumsorbat
+
+Zusatzstoff
 
 nur für Kartoffelteig und vorgebratene Kartoffeln; einzeln
 oder als Summe von E 200, 202 und 203; ausgedrückt als
@@ -23727,16 +23903,15 @@ freie Säuren
 nur für Traiteursalate; einzeln oder als Summe von E 200,
 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
 Säuren
-nur für Kartoffelteig und vorgebratene Kartoffeln; einzeln
-oder als Summe von E 200, 202 und 203; ausgedrückt als
-freie Säure
-nur für Saucen auf Früchtebasis, Früchte-, Gemüsezubereitungen (ohne Konserven von Mark, Mousse, Kompott,
-Salaten und ähnlichen Produkten); einzeln oder als Summe
-von E 200, 202 und 203; ausgedrückt als freie Säure
 nur für Zubereitungen auf Olivenbasis; einzeln oder als
-Summe von E 200, 202, 203, 210, 211, 212 und 213; Summe
-von E 210, 211, 212 und 213 max. 0,5 g/kg; ausgedrückt als
-freie Säuren
+Summe von E 210, 211, 212 und 213; ausgedrückt als freie
+Säure
+nur für Traiteursalate; einzeln oder als Summe von E 200,
+202, 203, 210, 211, 212 und 213; ausgedrückt als freie
+Säuren
+nur für Zubereitungen auf Olivenbasis; einzeln oder als
+Summe von E 210, 211, 212 und 213; ausgedrückt als freie
+Säure
 nur für Traiteursalate; einzeln oder als Summe von E 200,
 202, 203, 210, 211, 212 und 213; ausgedrückt als freie
 Säuren
@@ -23805,6 +23980,14 @@ Zusatzstoffverordnung
 
 ''
 
+''
+
+222
+
+''
+
+''
+
 221
 
 ''
@@ -23817,15 +24000,15 @@ Zusatzstoffverordnung
 
 213
 
-''
-
-212
-
-''
-
-211
-
 E Nr.
+
+''
+
+''
+
+Natriumhydrogensulfit
+
+''
 
 ''
 
@@ -23841,15 +24024,15 @@ Schwefeldioxid
 
 Calciumbenzoat
 
-''
-
-Kaliumbenzoat
-
-''
-
-Natriumbenzoat
-
 Zusatzstoff
+
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+50 mg/kg
 
 100 mg/kg
 
@@ -23865,28 +24048,8 @@ Zusatzstoff
 
 0.5 g/kg
 
-1.5 g/kg
-
-0.5 g/kg
-
-1.5 g/kg
-
-0.5 g/kg
-
 Höchstmenge
 
-nur für Zubereitungen auf Olivenbasis; einzeln oder als
-Summe von E 210, 211, 212 und 213; ausgedrückt als freie
-Säure
-nur für Traiteursalate; einzeln oder als Summe von E 200,
-202, 203, 210, 211, 212 und 213; ausgedrückt als freie
-Säuren
-nur für Zubereitungen auf Olivenbasis; einzeln oder als
-Summe von E 210, 211, 212 und 213; ausgedrückt als freie
-Säure
-nur für Traiteursalate; einzeln oder als Summe von E 200,
-202, 203, 210, 211, 212 und 213; ausgedrückt als freie
-Säuren
 nur für Zubereitungen auf Olivenbasis; einzeln oder als
 Summe von E 210, 211, 212 und 213; ausgedrückt als freie
 Säure
@@ -23906,6 +24069,17 @@ Endverbraucher; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für verarbeitete Kartoffeln, Kartoffelteig und Pastetenfüllungen auf Früchtebasis; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für weisse Gemüsesorten; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für Obstgeliersaft und flüssiges Pektin zur Abgabe an den
+Endverbraucher; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für verarbeitete Kartoffeln, Kartoffelteig und Pastetenfüllungen auf Früchtebasis; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für weisse Gemüsesorten; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
 
 Bemerkungen
 
@@ -23961,6 +24135,14 @@ Lebensmittel
 
 Ziffer
 
+''
+
+227
+
+''
+
+''
+
 226
 
 ''
@@ -23975,17 +24157,17 @@ Ziffer
 
 223
 
-''
-
-''
-
-222
-
-''
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+''
+
+Calciumhydrogensulfit
+
+''
+
+''
 
 Calciumsulfit
 
@@ -24001,20 +24183,8 @@ Kaliummetabisulfit
 
 Natriummetabisulfit
 
-''
-
-''
-
-Natriumhydrogensulfit
-
-''
-
 Zusatzstoff
 
-800 mg/l
-
-50 mg/kg
-
 100 mg/kg
 
 800 mg/l
@@ -24032,12 +24202,13 @@ Zusatzstoff
 800 mg/l
 
 50 mg/kg
+
+100 mg/kg
+
+800 mg/l
 
 Höchstmenge
 
-nur für weisse Gemüsesorten; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
 nur für Obstgeliersaft und flüssiges Pektin zur Abgabe an den
 Endverbraucher; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
@@ -24065,6 +24236,8 @@ SO2
 nur für Obstgeliersaft und flüssiges Pektin zur Abgabe an den
 Endverbraucher; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für verarbeitete Kartoffeln, Kartoffelteig und Pastetenfüllungen auf Früchtebasis; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 
 Bemerkungen
 
@@ -24079,13 +24252,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
-
 ''
 ''
 ''
@@ -24107,15 +24273,16 @@ Bemerkungen
 ''
 
 ''
-
+''
+''
+''
+''
+''
+''
 ''
 
 ''
-''
-''
-''
-''
-''
+
 ''
 
 145
@@ -24126,6 +24293,10 @@ Ziffer
 
 Zusatzstoffverordnung
 
+339
+
+''
+
 300
 301
 302
@@ -24133,6 +24304,7 @@ Zusatzstoffverordnung
 331
 332
 333
+338
 
 ''
 
@@ -24142,15 +24314,11 @@ Zusatzstoffverordnung
 
 ''
 
-''
-
-227
-
-''
-
-''
-
 E Nr.
+
+Natriumphosphate
+
+''
 
 Ascorbinsäure
 Natriumascorbat
@@ -24159,6 +24327,7 @@ Citronensäure
 Natriumcitrate
 Kaliumcitrate
 Calciumcitrate
+Orthophosphorsäure
 
 ''
 
@@ -24168,16 +24337,12 @@ Kaliumhydrogensulfit
 
 ''
 
-''
-
-Calciumhydrogensulfit
-
-''
-
-''
-
 Zusatzstoff
 
+5 g/kg
+
+4 g/kg
+
 GHP
 GHP
 GHP
@@ -24185,6 +24350,7 @@ GHP
 GHP
 GHP
 GHP
+5 g/kg
 
 50 mg/kg
 
@@ -24193,27 +24359,9 @@ GHP
 800 mg/l
 
 50 mg/kg
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-100 mg/kg
 
 Höchstmenge
 
-nur für verarbeitete Kartoffeln, Kartoffelteig und Pastetenfüllungen auf Früchtebasis; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für weisse Gemüsesorten; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Obstgeliersaft und flüssiges Pektin zur Abgabe an den
-Endverbraucher; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für verarbeitete Kartoffeln, Kartoffelteig und Pastetenfüllungen auf Früchtebasis; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für weisse Gemüsesorten; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
@@ -24232,6 +24380,19 @@ nur für Obstkompott
 ''
 ''
 ''
+nur für Kartoffelerzeugnisse (einschliesslich gefroren,
+tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
+Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Kartoffelerzeugnisse (einschliesslich gefroren,
+tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
+Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
 
 Bemerkungen
 
@@ -24252,7 +24413,7 @@ Bemerkungen
 ''
 
 ''
-
+''
 ''
 
 ''
@@ -24267,6 +24428,10 @@ Bemerkungen
 
 ''
 
+''
+
+''
+''
 ''
 
 146
@@ -24274,6 +24439,14 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
+
+405
+426
+440
+
+''
+
+343
 
 ''
 
@@ -24285,15 +24458,17 @@ Ziffer
 
 ''
 
-339
-
-''
-
-338
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Propylenglycolalginat
+Sojabohnen-Polyose
+Pektine
+
+''
+
+Magnesiumphosphate
 
 ''
 
@@ -24305,14 +24480,12 @@ Kaliumphosphate
 
 ''
 
-Natriumphosphate
-
-''
-
-Orthophosphorsäure
-
 Zusatzstoff
 
+5 g/kg
+10 g/kg
+GHP
+
 4 g/kg
 
 5 g/kg
@@ -24326,16 +24499,12 @@ Zusatzstoff
 5 g/kg
 
 4 g/kg
-
-5 g/kg
 
 Höchstmenge
 
-nur für Kartoffelerzeugnisse (einschliesslich gefroren,
-tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
-Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
+nur für abgepackte Kartoffelerzeugnisse für den Einzelhandel
+nur für Obstkompott, ausgenommen Apfelkompott
+
 nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
 Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
 ausgedrückt als P2O5
@@ -24373,6 +24542,20 @@ Bemerkungen
 ''
 
 ''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -24393,13 +24576,11 @@ Bemerkungen
 ''
 ''
 ''
-
 ''
-
 ''
-
 ''
-
+''
+''
 ''
 
 147
@@ -24409,185 +24590,6 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
-
-452
-
-''
-
-451
-
-''
-
-405
-426
-440
-450
-
-''
-
-343
-
-E Nr.
-
-Polyphosphate
-
-''
-
-Triphosphate
-
-''
-
-Propylenglycolalginat
-Sojabohnen-Polyose
-Pektine
-Diphosphate
-
-''
-
-Magnesiumphosphate
-
-Zusatzstoff
-
-5 g/kg
-
-4 g/kg
-
-5 g/kg
-
-4 g/kg
-
-5 g/kg
-10 g/kg
-GHP
-5 g/kg
-
-4 g/kg
-
-5 g/kg
-
-Höchstmenge
-
-nur für abgepackte Kartoffelerzeugnisse für den Einzelhandel
-nur für Obstkompott, ausgenommen Apfelkompott
-nur für Kartoffelerzeugnisse (einschliesslich gefroren,
-tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
-Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Kartoffelerzeugnisse (einschliesslich gefroren,
-tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
-Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Kartoffelerzeugnisse (einschliesslich gefroren,
-tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
-Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-
-nur für Kartoffelerzeugnisse (einschliesslich gefroren,
-tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
-Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-Obst und Gemüse,
-kandiert, kristallisiert
-oder glasiert
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-20.04
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-148
-
-''
-''
-
-Lebensmittel
-
-Ziffer
-
-131
-132
-133
-140
-
-104
-110
-120
-122
-124
-127
-129
-
-101
-102
 
 509
 950
@@ -24599,19 +24601,197 @@ Ziffer
 –
 –
 –
-–
-100
 
 ''
 
+452
+
+''
+
+451
+
+''
+
+450
+
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
+Calciumchlorid
+Acesulfam K
+Aspartam
+Saccharin
+Sucralose
+Neohesperidin DC
+Aspartam-Acesulfamsalz
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+
+''
+
+Polyphosphate
+
+''
+
+Triphosphate
+
+''
+
+Diphosphate
+
+Zusatzstoff
+
+GHP
+GHP
+
+GHP
+350 mg/kg
+350 mg/kg
+160 mg/kg
+140 mg/kg
+50 mg/kg
+350 mg/kg
+
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
+5 g/kg
+
+Höchstmenge
+
+nur für Kartoffelerzeugnisse (einschliesslich gefroren,
+tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
+Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Kartoffelerzeugnisse (einschliesslich gefroren,
+tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
+Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Kartoffelerzeugnisse (einschliesslich gefroren,
+tiefgefroren, gekühlt und getrocknet) sowie vorfritierte
+Kartoffeln, gefroren oder tiefgefroren; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
+Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
+ausgedrückt als P2O5
+nur für Obstkompott
+nur für Traiteursalate
+''
+''
+''
+''
+''
+ausgenommen Obstkompott
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+148
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+153
+
+150a
+150b
+150c
+150d
+151
+
+142
+
+131
+132
+133
+140
+141
+
+104
+110
+120
+122
+124
+127
+129
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+Pflanzenkohle
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
 
 Patentblau V
 Indigotin
 Brillantblau FCF
 Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Grün S
 
 Chinolingelb
 Gelborange S
@@ -24624,26 +24804,49 @@ Allurarot AC
 Riboflavine
 Tartrazin
 
-Calciumchlorid
-Acesulfam K
-Aspartam
-Saccharin
-Sucralose
-Neohesperidin DC
-Aspartam-Acesulfamsalz
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Kurkumin
-
-''
+101
+102
 
 Zusatzstoff
 
+Aromastoffe, naturidentische
+Kurkumin
+
+E Nr.
+
+–
+100
+
+Lebensmittel
+
+''
+''
+20.04 Obst und Gemüse,
+kandiert, kristallisiert
+oder glasiert
+''
+''
+''
+''
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+GHP
+
+GHP
+GHP
+GHP
+GHP
+200 mg/kg
+
+200 mg/kg
+
 200 mg/kg
 200 mg/kg
 200 mg/kg
+GHP
 GHP
 
 200 mg/kg
@@ -24658,21 +24861,17 @@ GHP
 200 mg/kg
 
 GHP
-GHP
-GHP
 200 mg/kg
-
-GHP
-350 mg/kg
-350 mg/kg
-160 mg/kg
-140 mg/kg
-50 mg/kg
-350 mg/kg
-
-4 g/kg
 
 Höchstmenge
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -24694,18 +24893,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 
-nur für Glasuren für Gemüseerzeugnisse; einzeln oder als
-Summe von E 338, 339, 340, 341, 343, 450, 451 und 452;
-ausgedrückt als P2O5
-nur für Obstkompott
-nur für Traiteursalate
-''
-''
-''
-''
-''
-ausgenommen Obstkompott
-
 Bemerkungen
 
 817.022.31
@@ -24713,17 +24900,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-''
-
-''
-''
-
-''
 ''
 ''
 
@@ -24740,26 +24916,11 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-
-''
-
-''
 ''
 ''
 ''
 ''
 
-''
-''
-
-''
-''
-''
-
-''
-''
 ''
 ''
 ''
@@ -24768,6 +24929,34 @@ Bemerkungen
 ''
 ''
 
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
 ''
 ''
 ''
@@ -24780,9 +24969,21 @@ Ziffer
 
 Zusatzstoffverordnung
 
+221
+222
+223
+224
+226
+227
+228
+
 202
 203
 210
+211
+212
+213
+220
 
 160e
 160f
@@ -24798,24 +24999,58 @@ Zusatzstoffverordnung
 160c
 160d
 
-153
 155
 
-150a
-150b
-150c
-150d
-151
-
-142
-
-141
-
 E Nr.
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+1 g/kg
+
+GHP
+GHP
+200 mg/kg
+
+200 mg/kg
+
+Höchstmenge
 
 Kaliumsorbat
 Calciumsorbat
 Benzoesäure
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Schwefeldioxid
 
 Apocarotinal
 Apocarotinsäureester
@@ -24831,59 +25066,27 @@ Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
-Pflanzenkohle
 Braun HT
 
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Grün S
-
 Zusatzstoff
-
-1 g/kg
-1 g/kg
-1 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-1 g/kg
-
-GHP
-GHP
-200 mg/kg
-
-GHP
-200 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-200 mg/kg
-
-200 mg/kg
-
-GHP
-
-Höchstmenge
 
 einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
 und 213; ausgedrückt als freie Säure
 ''
 ''
 ''
+''
+''
+''
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+''
+''
+''
+''
+''
+''
+''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -24891,14 +25094,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 ''
 ''
 ''
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -24908,18 +25103,6 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
 ''
 
 ''
@@ -24940,19 +25123,18 @@ Obst- und Gemüsekonserven
 ''
 ''
 ''
-
 ''
 ''
 ''
 ''
 
 ''
+
 ''
 ''
 ''
 ''
-''
-''
+
 ''
 
 ''
@@ -24973,6 +25155,17 @@ Obst- und Gemüsekonserven
 ''
 ''
 ''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
 
 150
 
@@ -24980,9 +25173,20 @@ Lebensmittel
 
 Ziffer
 
+131
+132
+133
+140
+
+129
+
 104
 110
 120
+122
+124
+127
+''
 
 101
 102
@@ -24999,27 +25203,26 @@ Ziffer
 482
 520
 
-221
-222
-223
-224
-226
-227
-228
 481
-
-211
-212
-213
-220
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+
+Allurarot AC
+
 Chinolingelb
 Gelborange S
 Cochenille
+Azorubin
+Ponceau 4R
+Erythrosin
+''
 
 Riboflavine
 Tartrazin
@@ -25036,25 +25239,24 @@ Kurkumin
 Calciumstearoyl-2-lactylat
 Aluminiumsulfat
 
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
 Natriumstearoyl-2-lactylat
-
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Schwefeldioxid
 
 Zusatzstoff
 
 200 mg/kg
 200 mg/kg
 200 mg/kg
+GHP
+
+200 mg/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+150 mg/kg
 
 GHP
 200 mg/kg
@@ -25071,19 +25273,7 @@ GHP
 2 g/kg
 200 mg/kg
 
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
 2 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-100 mg/kg
 
 Höchstmenge
 
@@ -25097,19 +25287,19 @@ E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 ''
 ''
 ''
+''
+''
+nur für Cocktailkirschen
+nur für Bigarreaux-Kirschen (Kaiser-Kirschen) in Sirup und
+Obstcocktails
+nur für rote Obstkonserven; einzeln oder als Summe von
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f und 161b
+''
+''
+''
+nur für rote Obstkonserven
 
-''
-''
-''
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-''
-''
-''
-''
-''
-''
-''
 nur für Mostarda di Frutta; einzeln oder als Summe von E
 481 und 482
 ''
@@ -25124,17 +25314,6 @@ Bemerkungen
 817.022.31
 
 ''
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
 
 ''
 
@@ -25152,23 +25331,21 @@ Bemerkungen
 ''
 
 ''
-
 ''
 ''
 ''
 ''
-
-''
-
 ''
 ''
 ''
-''
+"
 ''
 
 ''
 
 ''
+
+''
 ''
 ''
 ''
@@ -25181,6 +25358,15 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+''
+''
+''
+''
+''
+"
 ''
 
 151
@@ -25192,6 +25378,15 @@ Ziffer
 Zusatzstoffverordnung
 
 160e
+160f
+161b
+162
+163
+170
+171
+172
+211
+220
 
 160a
 160c
@@ -25208,22 +25403,20 @@ Zusatzstoffverordnung
 
 142
 
-131
-132
-133
-140
 141
-
-129
-
-122
-124
-127
-''
 
 E Nr.
 
 Apocarotinal
+Apocarotinsäureester
+Lutein
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Natriumbenzoat
+Schwefeldioxid
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -25238,24 +25431,22 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-Allurarot AC
-
-Azorubin
-Ponceau 4R
-Erythrosin
-''
-
 Zusatzstoff
 
 200 mg/kg
+200 mg/kg
+200 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+1000 mg/kg
+250 mg/kg
 
 GHP
 GHP
@@ -25269,23 +25460,6 @@ GHP
 GHP
 GHP
 200 mg/kg
-
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-GHP
-GHP
-
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-150 mg/kg
-
-Höchstmenge
 
 nur für rote Obstkonserven; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
@@ -25307,33 +25481,49 @@ nur für rote Obstkonserven; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f und 161b
 ''
-
-''
-''
-nur für Cocktailkirschen
-nur für Bigarreaux-Kirschen (Kaiser-Kirschen) in Sirup und
-Obstcocktails
-nur für rote Obstkonserven; einzeln oder als Summe von
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f und 161b
-''
 ''
 ''
 nur für rote Obstkonserven
 ''
+''
+''
+''
+nur für pasteurisierte Kokosnussmilch
+nur für Zitronenscheiben; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+
+''
+
+GHP
+200 mg/kg
 
 Bemerkungen
+
+Höchstmenge
 
 817.022.31
 
 ''
+
 ''
+
 ''
+
 ''
+
 ''
+
 ''
+
 ''
+
+"
+
 ''
+
+''
+
+"
 
 ''
 
@@ -25351,28 +25541,13 @@ Bemerkungen
 
 ''
 
-''
-''
-''
-''
-''
-''
-''
-''
+"
 
 ''
 
 ''
 
-''
-
-''
-
-''
-
-''
-
-''
+"
 
 ''
 
@@ -25382,7 +25557,15 @@ Lebensmittel
 
 Ziffer
 
+226
+
+"
+
+''
+
 224
+
+"
 
 ''
 
@@ -25398,20 +25581,19 @@ Ziffer
 
 ''
 
-160f
-161b
-162
-163
-170
-171
-172
-220
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Calciumsulfit
+
+"
+
+''
+
 Kaliummetabisulfit
+
+"
 
 ''
 
@@ -25427,19 +25609,18 @@ Natriumsulfit
 
 ''
 
-Apocarotinsäureester
-Lutein
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Schwefeldioxid
-
 Zusatzstoff
 
 250 mg/kg
 
+30 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+30 mg/kg
+
 100 mg/kg
 
 250 mg/kg
@@ -25453,43 +25634,34 @@ Zusatzstoff
 250 mg/kg
 
 100 mg/kg
-
-200 mg/kg
-200 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-250 mg/kg
 
 Höchstmenge
 
-''
-''
-nur für rote Obstkonserven
-''
-''
-''
-''
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Zitronenscheiben; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes
+Trockenobst und Litschis; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
 nur für Zitronenscheiben; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Zitronenscheiben; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Kokosnussmilch und Kokosnusscreme; einzeln oder
+als Summe von 223 und 224 als Stabilisator; ausgedrückt als
+SO2,
 nur für Zitronenscheiben; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Zitronenscheiben; einzeln oder als Summe von E 220,
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+nur für Kokosnussmilch und Kokosnusscreme; einzeln oder
+als Summe von 223 und 224 als Stabilisator; ausgedrückt als
 SO2
 nur für Zitronenscheiben; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
@@ -25509,6 +25681,33 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
 
 ''
 
@@ -25520,25 +25719,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
 ''
 ''
 ''
@@ -25572,6 +25752,14 @@ Zusatzstoffverordnung
 325
 326
 327
+330
+331
+332
+333
+334
+335
+336
+337
 
 ''
 
@@ -25580,10 +25768,6 @@ Zusatzstoffverordnung
 ''
 
 227
-
-''
-
-226
 
 ''
 
@@ -25601,6 +25785,14 @@ Calciumascorbat
 Natriumlactat
 Kaliumlactat
 Calciumlactat
+Citronensäure
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
+Weinsäure, L(+)–
+Natriumtartrate
+Kaliumtartrate
+Natriumkaliumtartrat
 
 ''
 
@@ -25609,10 +25801,6 @@ Kaliumhydrogensulfit
 ''
 
 Calciumhydrogensulfit
-
-''
-
-Calciumsulfit
 
 ''
 
@@ -25630,10 +25818,14 @@ GHP
 GHP
 GHP
 GHP
-
-100 mg/kg
-
-250 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
 
 100 mg/kg
 
@@ -25647,38 +25839,37 @@ GHP
 
 Höchstmenge
 
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes
+Trockenobst und Litschis; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
 nur für Zitronenscheiben; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Zitronenscheiben; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Zitronenscheiben; einzeln oder als Summe von E 220,
+nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Kartoffeln, weisse Herzkirschen, rehydriertes Trockenobst und Litschis; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
 
 Bemerkungen
 
 817.022.31
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+
+"
 ''
 ''
 ''
@@ -25699,21 +25890,21 @@ Essig, Lake oder Öl
 
 ''
 ''
-''
-''
-''
-''
-''
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+
+"
 ''
 ''
 ''
@@ -25731,11 +25922,6 @@ Essig, Lake oder Öl
 
 ''
 ''
-''
-''
-''
-''
-''
 
 154
 
@@ -25748,24 +25934,11 @@ Ziffer
 
 150a
 150b
-150c
-150d
-160a
-162
-163
 
 140
 141
 
-330
-331
-332
-333
-334
-335
-336
-337
-385
+473
 509
 512
 575
@@ -25781,88 +25954,94 @@ Ziffer
 –
 101
 
+433
+434
+435
+436
+466
+471
+
+385
+412
+415
+418
+432
+
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+250 mg/kg
+GHP
+GHP
+GHP
+1000 mg/kg
+
+Höchstmenge
 
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Carotine
-Beetenrot
-Anthocyane
 
-Citronensäure
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
-Weinsäure, L(+)Natriumtartrate
-Kaliumtartrate
-Natriumkaliumtartrat
-Calciumdinatrium-EDTA
+GHP
+GHP
+
+GHP
+GHP
+
+1000 mg/kg
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+1000 mg/kg
+Polyoxyethylen-Sorbitanmonostearat
+1000 mg/kg
+1000 mg/kg
+Polyoxyethylen-Sorbitantristearat
+Natriumcarboxymethylcellulose
+GHP
+Mono- und Diglyceride von Speisefettsäu-GHP
+ren
+1500 mg/kg
+Zuckerester von Speisefettsäuren
 Calciumchlorid
+GHP
+25 mg/kg
 Zinn-II-chlorid
 Glucono-delta-lacton
+GHP
 Dimethylpolysiloxan
+10 mg/kg
+200 mg/kg
 Acesulfam K
 Aspartam
+300 mg/kg
 Saccharin
+160 mg/kg
 Sucralose
+180 mg/kg
 Neohesperidin DC
+100 mg/kg
 Aspartam-Acesulfamsalz
+200 mg/kg
 Aromaextrakte
+GHP
 Aromastoffe, natürliche
+GHP
 Aromastoffe, naturidentische
+GHP
 Riboflavine
+GHP
+
+Calciumdinatrium-EDTA
+Guarkernmehl
+Xanthan
+Gellan
+Polyoxyethylen-Sorbitanmonolaurat
 
 Zusatzstoff
 
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-
-GHP
-GHP
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-250 mg/kg
-GHP
-25 mg/kg
-GHP
-10 mg/kg
-200 mg/kg
-300 mg/kg
-160 mg/kg
-180 mg/kg
-100 mg/kg
-200 mg/kg
-GHP
-GHP
-GHP
-GHP
-
-Höchstmenge
-
-''
-''
-''
-''
-''
 ''
 ''
 
@@ -25881,14 +26060,30 @@ nur für süsssaure Konserven
 
 nur für weisse Spargeln; als Zinn berechnet
 
+''
+
 nur für Leguminosen und Artischocken
+nur für Kokosnussmilch und Kokosnusscreme
+''
+''
+nur für Kokosnussmilch und Kokosnusscreme; einzeln oder
+als Summe von E 432, 433, 434, 435 und 436
+''
+''
+''
+''
+nur für Kokosnussmilch und Kokosnusscreme
+''
 
 Bemerkungen
 
 817.022.31
 
 ''
-
+''
+''
+''
+''
 ''
 
 ''
@@ -25912,11 +26107,10 @@ Bemerkungen
 ''
 
 ''
-
 ''
-
 ''
-
+''
+''
 ''
 
 ''
@@ -25947,10 +26141,6 @@ Ziffer
 
 Zusatzstoffverordnung
 
-213
-
-''
-
 212
 
 ''
@@ -25971,13 +26161,14 @@ Zusatzstoffverordnung
 
 ''
 
+150c
+150d
+160a
+162
+163
 200
 
 E Nr.
-
-Calciumbenzoat
-
-''
 
 Kaliumbenzoat
 
@@ -25999,6 +26190,11 @@ Kaliumsorbat
 
 ''
 
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Carotine
+Beetenrot
+Anthocyane
 Sorbinsäure
 
 Zusatzstoff
@@ -26015,10 +26211,6 @@ Zusatzstoff
 
 2 g/kg
 
-0.5 g/kg
-
-2 g/kg
-
 1 g/kg
 
 2 g/kg
@@ -26027,10 +26219,20 @@ Zusatzstoff
 
 2 g/kg
 
+GHP
+GHP
+GHP
+GHP
+GHP
 1 g/kg
 
 Höchstmenge
 
+''
+''
+''
+''
+''
 nur für Oliven; einzeln oder als Summe von E 200, 202, 203,
 210, 211, 212 und 213; ausgedrückt als freie Säure
 nur für Gemüse (ausgenommen Oliven); einzeln oder als
@@ -26041,10 +26243,6 @@ nur für Gemüse (ausgenommen Oliven); einzeln oder als
 Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 nur für Oliven; einzeln oder als Summe von E 200, 202, 203,
 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur für Gemüse (ausgenommen Oliven); einzeln oder als
-Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur für Oliven; einzeln oder als Summe von E 210, 211, 212
-und 213; ausgedrückt als freie Säure
 nur für Gemüse (ausgenommen Oliven); einzeln oder als
 Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 nur für Oliven; einzeln oder als Summe von E 210, 211, 212
@@ -26114,10 +26312,6 @@ Ziffer
 
 ''
 
-224
-
-''
-
 223
 
 ''
@@ -26134,13 +26328,13 @@ Ziffer
 
 ''
 
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
+213
 
 ''
 
-Kaliummetabisulfit
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -26157,6 +26351,10 @@ Natriumsulfit
 ''
 
 Schwefeldioxid
+
+''
+
+Calciumbenzoat
 
 ''
 
@@ -26178,9 +26376,9 @@ Zusatzstoff
 
 500 mg/kg
 
-100 mg/kg
+2 g/kg
 
-500 mg/kg
+0.5 g/kg
 
 2 g/kg
 
@@ -26188,12 +26386,10 @@ Höchstmenge
 
 nur für Gemüse (ausgenommen Oliven); einzeln oder als
 Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
-nur für gelbe Paprika in Lake; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-ausgenommen Oliven und gelbe Paprika in Lake; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
+nur für Oliven; einzeln oder als Summe von E 210, 211, 212
+und 213; ausgedrückt als freie Säure
+nur für Gemüse (ausgenommen Oliven); einzeln oder als
+Summe von E 200, 202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 nur für gelbe Paprika in Lake; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
@@ -26238,19 +26434,15 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-''
+
 ''
 
 ''
 ''
 ''
 ''
-
+''
+''
 ''
 
 ''
@@ -26266,14 +26458,14 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-''
+
 ''
 
+''
+
+''
+''
+''
 ''
 ''
 ''
@@ -26287,11 +26479,6 @@ Ziffer
 
 Zusatzstoffverordnung
 
-585
-950
-951
-954
-
 339
 340
 341
@@ -26299,7 +26486,6 @@ Zusatzstoffverordnung
 450
 451
 452
-579
 
 338
 
@@ -26315,12 +26501,11 @@ Zusatzstoffverordnung
 
 226
 
-E Nr.
+''
 
-Eisen-II-lactat
-Acesulfam K
-Aspartam
-Saccharin
+224
+
+E Nr.
 
 Natriumphosphate
 Kaliumphosphate
@@ -26329,7 +26514,6 @@ Magnesiumphosphate
 Diphosphate
 Triphosphate
 Polyphosphate
-Eisen-II-gluconat
 
 Orthophosphorsäure
 
@@ -26345,23 +26529,25 @@ Calciumhydrogensulfit
 
 Calciumsulfit
 
+''
+
+Kaliummetabisulfit
+
 Zusatzstoff
 
-150 mg/kg
-200 mg/kg
-300 mg/kg
-160 mg/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 
 5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-150 mg/kg
 
-5 g/kg
+100 mg/kg
+
+500 mg/kg
 
 100 mg/kg
 
@@ -26377,6 +26563,12 @@ Zusatzstoff
 
 Höchstmenge
 
+nur für gelbe Paprika in Lake; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+ausgenommen Oliven und gelbe Paprika in Lake; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für gelbe Paprika in Lake; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
@@ -26405,17 +26597,17 @@ P2O5
 ''
 ''
 ''
-nur für dunkel gefärbte Oliven; einzeln oder als Summe von
-E 579 und 585; als Eisen berechnet
-''
-nur für süsssaure Produkte
-''
-''
 
 Bemerkungen
 
 817.022.31
 
+''
+
+''
+''
+''
+''
 ''
 ''
 ''
@@ -26441,7 +26633,9 @@ Trockenobst
 ''
 
 ''
-
+''
+''
+''
 ''
 ''
 ''
@@ -26464,19 +26658,11 @@ Trockenobst
 
 ''
 
-''
-
-''
-
 158
 
 Lebensmittel
 
 Ziffer
-
-222
-
-''
 
 ''
 
@@ -26494,19 +26680,21 @@ Ziffer
 203
 220
 
+585
+950
+951
+954
 955
 959
 962
 –
 200
 
+579
+
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
-
-Natriumhydrogensulfit
-
-''
 
 ''
 
@@ -26524,13 +26712,49 @@ Kaliumsorbat
 Calciumsorbat
 Schwefeldioxid
 
+Eisen-II-lactat
+Acesulfam K
+Aspartam
+Saccharin
 Sucralose
 Neohesperidin DC
 Aspartam-Acesulfamsalz
 alle Zusatzstoffe gemäss Anhang 3
 Sorbinsäure
 
+Eisen-II-gluconat
+
 Zusatzstoff
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+1 g/kg
+1 g/kg
+2 g/kg
+
+1 g/kg
+
+150 mg/kg
+200 mg/kg
+300 mg/kg
+160 mg/kg
+180 mg/kg
+100 mg/kg
+200 mg/kg
+
+150 mg/kg
+
+Höchstmenge
 
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 ''
@@ -26542,9 +26766,10 @@ nur für Bananen; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -26552,46 +26777,18 @@ nur für Bananen; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
-nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
 
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-1 g/kg
-1 g/kg
-2 g/kg
-
+nur für dunkel gefärbte Oliven; einzeln oder als Summe von
+E 579 und 585; als Eisen berechnet
+''
+nur für süsssaure Produkte
+''
+''
 ''
 ''
 ''
 
 Bemerkungen
-
-180 mg/kg
-100 mg/kg
-200 mg/kg
-
-Höchstmenge
 
 817.022.31
 
@@ -26651,10 +26848,6 @@ Ziffer
 
 Zusatzstoffverordnung
 
-226
-
-''
-
 ''
 
 ''
@@ -26675,11 +26868,11 @@ Zusatzstoffverordnung
 
 ''
 
-E Nr.
-
-Calciumsulfit
+222
 
 ''
+
+E Nr.
 
 ''
 
@@ -26701,12 +26894,12 @@ Natriummetabisulfit
 
 ''
 
+Natriumhydrogensulfit
+
+''
+
 Zusatzstoff
 
-2 g/kg
-
-500 mg/kg
-
 600 mg/kg
 
 1 g/kg
@@ -26726,16 +26919,17 @@ Zusatzstoff
 600 mg/kg
 
 1 g/kg
+
+2 g/kg
+
+500 mg/kg
 
 Höchstmenge
 
-nur für Bananen; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -26743,9 +26937,10 @@ nur für Bananen; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -26753,12 +26948,17 @@ nur für Bananen; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
+nur für Bananen; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 
 Bemerkungen
 
@@ -26787,7 +26987,6 @@ Bemerkungen
 ''
 
 ''
-''
 
 ''
 
@@ -26811,7 +27010,6 @@ Bemerkungen
 
 ''
 
-''
 ''
 
 160
@@ -26819,11 +27017,6 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
-
-907
-–
-
-''
 
 ''
 
@@ -26845,14 +27038,13 @@ Ziffer
 
 ''
 
+226
+
+''
+
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
-
-Hydriertes Poly-1-decen
-alle Zusatzstoffe gemäss Anhang 3
-
-''
 
 ''
 
@@ -26874,12 +27066,12 @@ Calciumhydrogensulfit
 
 ''
 
+Calciumsulfit
+
+''
+
 Zusatzstoff
 
-2 g/kg
-
-500 mg/kg
-
 600 mg/kg
 
 1 g/kg
@@ -26899,16 +27091,17 @@ Zusatzstoff
 600 mg/kg
 
 1 g/kg
+
+2 g/kg
+
+500 mg/kg
 
 Höchstmenge
 
-nur für Bananen; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
-221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -26916,9 +27109,10 @@ nur für Bananen; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -26926,28 +27120,24 @@ nur für Bananen; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für andere Früchte als Äpfel, Birnen, Bananen, Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln oder
-als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
-nur als Überzugmittel
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
+nur für Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+nur für Bananen; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Äpfel und Birnen; einzeln oder als Summe von E 220,
+221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 
 Bemerkungen
 
 817.022.31
 
-101
-102
-
-''
 ''
 
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 ''
@@ -26958,58 +27148,38 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-
-''
-''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-
 ''
 
 161
 
-100
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-20.08 Hartschalenobst
-
-160a
-
-153
-155
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 150a
 150b
 150c
 150d
-151
 
 142
 
@@ -27025,7 +27195,32 @@ Bemerkungen
 140
 141
 
+101
+102
+
+''
+''
+
+''
+''
+
+''
+
+907
+–
+100
+
+''
+
+''
+
 E Nr.
+
+''
+''
+''
+''
+20.08 Hartschalenobst
 
 Lebensmittel
 
@@ -27033,16 +27228,10 @@ Ziffer
 
 Zusatzstoffverordnung
 
-Carotine
-
-Pflanzenkohle
-Braun HT
-
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
 
 Chinolingelb
 Gelborange S
@@ -27061,20 +27250,18 @@ Grün S
 Riboflavine
 Tartrazin
 
+Hydriertes Poly-1-decen
+alle Zusatzstoffe gemäss Anhang 3
 Kurkumin
+
+''
 
 Zusatzstoff
 
 GHP
-
-GHP
-100 mg/kg
-
 GHP
 GHP
 GHP
-GHP
-100 mg/kg
 
 100 mg/kg
 
@@ -27092,10 +27279,6 @@ GHP
 
 GHP
 100 mg/kg
-
-100 mg/kg
-
-Höchstmenge
 
 nur für gesalzene Produkte; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
@@ -27104,14 +27287,6 @@ nur für gesalzene Produkte
 ''
 ''
 ''
-nur für gesalzene Produkte; einzeln oder als Summe von
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f und 161b
-nur für gesalzene Produkte
-nur für gesalzene Produkte; einzeln oder als Summe von
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f und 161b
-nur für gesalzene Produkte
 
 nur für gesalzene Produkte; einzeln oder als Summe von
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
@@ -27131,38 +27306,31 @@ E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 ''
 nur für gesalzene Produkte
 ''
+
+100 mg/kg
+
+2 g/kg
+
+nur für andere Früchte als Äpfel, Birnen, Bananen,
+Aprikosen, Pfirsiche, Trauben, Pflaumen und Feigen; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
+nur als Überzugmittel
 
 Bemerkungen
+
+500 mg/kg
+
+Höchstmenge
 
 817.022.31
 
 ''
+
 ''
 ''
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-
-''
-
-''
-
 ''
 ''
 ''
@@ -27188,6 +27356,31 @@ Bemerkungen
 
 ''
 
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
 ''
 
 162
@@ -27195,10 +27388,6 @@ Bemerkungen
 Lebensmittel
 
 Ziffer
-
-221
-
-''
 
 215
 218
@@ -27219,22 +27408,54 @@ Ziffer
 172
 200
 
+160a
 160b
 160c
 160d
+
+153
+155
+
+151
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Natriumsulfit
-
-''
+1 g/kg
+1 g/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+50 mg/kg
 
 Natriumethyl-p-hydroxybenzoat
 Methyl-p-hydroxybenzoat
 Natriummethyl-p-hydroxybenzoat
 Schwefeldioxid
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+1 g/kg
+
+GHP
+10 mg/kg
+GHP
+100 mg/kg
+
+GHP
+100 mg/kg
+
+100 mg/kg
+
+Höchstmenge
 
 Kaliumsorbat
 Calciumsorbat
@@ -27250,41 +27471,26 @@ Titandioxid
 Eisenoxide und -hydroxide
 Sorbinsäure
 
+Carotine
 Annatto, Bixin, Norbixin
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
+Pflanzenkohle
+Braun HT
+
+Brillantschwarz BN
+
 Zusatzstoff
 
-50 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-300 mg/kg
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-1 g/kg
-
-10 mg/kg
-GHP
-100 mg/kg
-
-Höchstmenge
-
+nur für gesalzene Produkte; einzeln oder als Summe von
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene Produkte
+nur für gesalzene Produkte; einzeln oder als Summe von
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f und 161b
+nur für gesalzene Produkte
 ''
 ''
 nur für gesalzene Produkte; einzeln oder als Summe von
@@ -27311,12 +27517,6 @@ E 214, 215, 218 und 219
 nur für Kokosnüsse und marinierte Produkte; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Kokosnüsse und marinierte Produkte; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
-nur für Kokosnüsse und marinierte Produkte; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
 
 Bemerkungen
 
@@ -27376,10 +27576,6 @@ Zusatzstoffverordnung
 
 ''
 
-227
-
-''
-
 226
 
 ''
@@ -27396,11 +27592,11 @@ Zusatzstoffverordnung
 
 ''
 
-E Nr.
+221
 
 ''
 
-Calciumhydrogensulfit
+E Nr.
 
 ''
 
@@ -27417,6 +27613,10 @@ Natriummetabisulfit
 ''
 
 Natriumhydrogensulfit
+
+''
+
+Natriumsulfit
 
 ''
 
@@ -27491,33 +27691,6 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-Trockengemüse
-''
-
-''
-
-''
 
 ''
 
@@ -27541,9 +27714,36 @@ Trockengemüse
 ''
 ''
 ''
+
+''
+
+''
+
+''
+
+''
+
+''
+
 ''
 ''
-20.09
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 
 164
@@ -27561,10 +27761,6 @@ Ziffer
 –
 –
 –
-–
-–
-100
-220
 
 311
 312
@@ -27583,6 +27779,10 @@ Ziffer
 
 228
 
+''
+
+227
+
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
@@ -27596,10 +27796,6 @@ alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
-Reaktionsaromen
-Raucharomen
-Kurkumin
-Schwefeldioxid
 
 Octylgallat
 Dodecylgallat
@@ -27618,15 +27814,15 @@ Propylgallat
 
 Kaliumhydrogensulfit
 
+''
+
+Calciumhydrogensulfit
+
 Zusatzstoff
 
 GHP
 GHP
 GHP
-GHP
-GHP
-GHP
-400 mg/kg
 
 500 mg/kg
 100 mg/kg
@@ -27651,6 +27847,10 @@ GHP
 
 50 mg/kg
 
+500 mg/kg
+
+50 mg/kg
+
 Höchstmenge
 
 nur als Überzugmittel
@@ -27668,13 +27868,13 @@ nur für verarbeitete Produkte
 ''
 ''
 ''
-''
-''
-nur für Kartoffelgranulat und -flocken
-nur für weisse Gemüsesorten und Kartoffeln; einzeln oder als
+
+nur für Kokosnüsse und marinierte Produkte; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-
+ausgenommen Kokosnüsse und marinierte Produkte; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 nur für Kokosnüsse und marinierte Produkte; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
@@ -27693,7 +27893,8 @@ Bemerkungen
 817.022.31
 
 ''
-
+''
+Trockengemüse
 ''
 
 ''
@@ -27719,7 +27920,8 @@ Bemerkungen
 ''
 
 ''
-
+''
+20.09
 ''
 
 ''
@@ -27754,10 +27956,6 @@ Zusatzstoffverordnung
 
 ''
 
-227
-
-''
-
 226
 
 ''
@@ -27778,11 +27976,12 @@ Zusatzstoffverordnung
 
 ''
 
+–
+–
+100
+220
+
 E Nr.
-
-''
-
-Calciumhydrogensulfit
 
 ''
 
@@ -27806,6 +28005,11 @@ Natriumsulfit
 
 ''
 
+Reaktionsaromen
+Raucharomen
+Kurkumin
+Schwefeldioxid
+
 Zusatzstoff
 
 200 mg/kg
@@ -27830,14 +28034,16 @@ Zusatzstoff
 
 200 mg/kg
 
+GHP
+GHP
+GHP
 400 mg/kg
-
-200 mg/kg
 
 Höchstmenge
 
-nur für Tomaten; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+''
+''
+nur für Kartoffelgranulat und -flocken
 nur für weisse Gemüsesorten und Kartoffeln; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
@@ -27873,10 +28079,54 @@ Bemerkungen
 
 817.022.31
 
-25 mg/kg
-25 mg/kg
-25 mg/kg
-25 mg/kg
+''
+
+''
+
+''
+
+''
+311
+Octylgallat
+''
+312
+Dodecylgallat
+''
+319
+tert.-Butylhydrochinon
+''
+320
+Butylhydroxyanisol
+''
+–
+alle Zusatzstoffe gemäss Anhang 3
+Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich
+Kurkumin
+Konfitüre, Gelée, Maro- 100
+nencrème, Marmelade
+und Brotaufstrich auf
+Basis von Früchten
+''
+104
+Chinolingelb
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+21
+21.01
+
+''
+
+''
 
 166
 
@@ -27886,11 +28136,31 @@ Bemerkungen
 ''
 ''
 
+''
+''
+''
+''
+''
+
+''
+
+''
+
+142
+
 110
 120
 124
 140
 141
+
+310
+
+''
+
+228
+
+''
 
 Gelborange S
 Cochenille
@@ -27898,37 +28168,81 @@ Ponceau 4R
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-GHP
-GHP
-
-Octylgallat
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
-alle Zusatzstoffe gemäss Anhang 3
-
-25 mg/kg
-
-''
-''
-''
-''
-''
-
-311
-312
-319
-320
-–
+Grün S
 
 Propylgallat
 
+''
+
+Kaliumhydrogensulfit
+
+''
+
+Calciumhydrogensulfit
+
+''
+
+227
+
+''
+
+Zusatzstoff
+
+''
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+100 mg/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+GHP
+GHP
+
+100 mg/kg
+
+ausgenommen extra-Produkte und Maronencrème; einzeln
+oder als Summe von E 104, 110, 120, 124, 142, 160d und
+161b
+
+ausgenommen extra-Produkte und Maronencrème; einzeln
+oder als Summe von E 104, 110, 120, 124, 142, 160d und
+161b
+''
+''
+''
+ausgenommen extra-Produkte und Maronencrème
+''
+
+ausgenommen extra-Produkte und Maronencrème
+
+GHP
+
+25 mg/kg
+25 mg/kg
+25 mg/kg
+25 mg/kg
+
+25 mg/kg
+
 200 mg/kg
 
+400 mg/kg
+
+200 mg/kg
+
+nur für weisse Gemüsesorten und Kartoffeln; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
+nur für Tomaten; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für weisse Gemüsesorten und Kartoffeln; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
@@ -27941,87 +28255,14 @@ nur für Kartoffeln; einzeln oder als Summe von E 310, 311,
 ''
 ''
 
-ausgenommen extra-Produkte und Maronencrème; einzeln
-oder als Summe von E 104, 110, 120, 124, 142, 160d und
-161b
-''
-''
-''
-ausgenommen extra-Produkte und Maronencrème
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-310
-
-''
+Bemerkungen
 
 400 mg/kg
 
-Bemerkungen
-
-100 mg/kg
-
-''
-
-''
-
-''
-
-Kaliumhydrogensulfit
-
 Höchstmenge
-
-ausgenommen extra-Produkte und Maronencrème
-
-''
-
-''
-
-228
-
-Zusatzstoff
-
-GHP
-
-''
-
-''
-
-E Nr.
 
 817.022.31
 
-21
-Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich
-21.01 Konfitüre, Gelée, Maro- 100
-Kurkumin
-nencrème, Marmelade
-und Brotaufstrich auf
-Basis von Früchten
-''
-''
-104
-Chinolingelb
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-''
-
 ''
 ''
 ''
@@ -28049,13 +28290,6 @@ Lebensmittel und Gebrauchsgegenstände
 ''
 ''
 ''
-
-''
-
-''
-''
-''
-''
 ''
 ''
 ''
@@ -28064,7 +28298,6 @@ Lebensmittel und Gebrauchsgegenstände
 ''
 ''
 ''
-
 ''
 ''
 ''
@@ -28074,6 +28307,18 @@ Lebensmittel und Gebrauchsgegenstände
 ''
 ''
 
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
 ''
 ''
 ''
@@ -28093,6 +28338,9 @@ Zusatzstoffverordnung
 223
 224
 226
+227
+228
+270
 
 211
 212
@@ -28116,20 +28364,54 @@ Zusatzstoffverordnung
 160c
 160d
 
-142
-
 E Nr.
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+GHP
+
+0.5 g/kg
+0.5 g/kg
+0.5 g/kg
+50 mg/kg
+
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Schwefeldioxid
 
 Natriumsulfit
 Natriumhydrogensulfit
 Natriummetabisulfit
 Kaliummetabisulfit
 Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Milchsäure
 
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Schwefeldioxid
+1 g/kg
+1 g/kg
+0.5 g/kg
+
+100 mg/kg
+GHP
+GHP
+1 g/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+100 mg/kg
+
+Höchstmenge
 
 Kaliumsorbat
 Calciumsorbat
@@ -28148,45 +28430,8 @@ Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
-Grün S
-
 Zusatzstoff
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-
-0.5 g/kg
-0.5 g/kg
-0.5 g/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-0.5 g/kg
-
-100 mg/kg
-GHP
-GHP
-1 g/kg
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-100 mg/kg
-
-100 mg/kg
-
-Höchstmenge
-
-ausgenommen extra-Produkte und Maronencrème; einzeln
-oder als Summe von E 104, 110, 120, 124, 142, 160d und
-161b
 ausgenommen extra-Produkte und Maronencrème
 ''
 ''
@@ -28218,6 +28463,8 @@ SO2
 ''
 ''
 ''
+''
+''
 
 Bemerkungen
 
@@ -28233,6 +28480,36 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -28256,38 +28533,6 @@ Bemerkungen
 
 ''
 ''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
 ''
 ''
 
@@ -28299,6 +28544,8 @@ Ziffer
 
 493
 509
+524
+900
 
 421
 440
@@ -28317,9 +28564,6 @@ Ziffer
 404
 406
 
-227
-228
-270
 296
 300
 327
@@ -28336,10 +28580,38 @@ E Nr.
 Lebensmittel und Gebrauchsgegenstände
 
 Mannit
+GHP
 Pektine
-Mono- und Diglyceride von Speisefettsäuren
+GHP
+Mono- und Diglyceride von Speisefettsäu-GHP
+ren
 Sorbitanmonolaurat
+25 mg/kg
+GHP
 Calciumchlorid
+Natriumhydroxid
+GHP
+Dimethylpolysiloxan
+10 mg/kg
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+GHP
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+
+Natriumalginat
+Kaliumalginat
+Ammoniumalginat
+Calciumalginat
+Agar-Agar
 
 Carrageen
 Johannisbrotkernmehl
@@ -28348,50 +28620,6 @@ Xanthan
 Gellan
 Sorbit, Sorbitsirup
 
-Natriumalginat
-Kaliumalginat
-Ammoniumalginat
-Calciumalginat
-Agar-Agar
-
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Milchsäure
-Apfelsäure
-Ascorbinsäure
-Calciumlactat
-Citronensäure
-Natriumcitrate
-Calciumcitrate
-Weinsäure, L(+)Natriumtartrate
-Natriummalate
-Alginsäure
-
-Zusatzstoff
-
-25 mg/kg
-GHP
-
-GHP
-GHP
-GHP
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-GHP
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
-50 mg/kg
-50 mg/kg
-GHP
 GHP
 GHP
 GHP
@@ -28405,8 +28633,22 @@ GHP
 
 Höchstmenge
 
+Apfelsäure
+Ascorbinsäure
+Calciumlactat
+Citronensäure
+Natriumcitrate
+Calciumcitrate
+Weinsäure, L(+)–
+Natriumtartrate
+Natriummalate
+Alginsäure
+
+Zusatzstoff
+
 nur für Gelee und Marmelade
 ausgenommen extra-Produkte
+''
 
 ausgenommen extra-Produkte; einzeln oder als Summe von
 E 400, 401, 402, 403, 404, 406, 407, 410, 412, 415 und 418;
@@ -28426,15 +28668,10 @@ nur für Maronencrème; nur zu andern Zwecken als zur
 Süssung
 ''
 
-''
-''
-
 Bemerkungen
 
 817.022.31
 
-''
-''
 ''
 
 ''
@@ -28465,7 +28702,7 @@ Basis von Früchten
 ''
 
 ''
-''
+
 ''
 
 ''
@@ -28491,6 +28728,8 @@ Basis von Früchten
 
 ''
 
+''
+
 169
 
 ''
@@ -28502,6 +28741,8 @@ Lebensmittel
 Ziffer
 
 Zusatzstoffverordnung
+
+''
 
 203
 
@@ -28530,11 +28771,11 @@ Zusatzstoffverordnung
 959
 965
 
-524
-900
 953
 
 E Nr.
+
+''
 
 Calciumsorbat
 
@@ -28563,11 +28804,11 @@ Aromaextrakte
 Neohesperidin DC
 Maltit, Maltitsirup
 
-Natriumhydroxid
-Dimethylpolysiloxan
 Isomalt
 
 Zusatzstoff
+
+1 g/kg
 
 2 g/kg
 
@@ -28597,8 +28838,6 @@ GHP
 GHP
 
 GHP
-10 mg/kg
-GHP
 
 Höchstmenge
 
@@ -28612,6 +28851,8 @@ nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
 von E 200, 202 und 203; ausgedrückt als freie Säure
 nur bei Fettgehalt von weniger als 60 %; einzeln oder als
 Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
+von E 200, 202 und 203; ausgedrückt als freie Säure
 
 nur für Maronencrème; nur zu andern Zwecken als zur
 Süssung
@@ -28624,11 +28865,10 @@ Süssung
 nur für Marmelade, Gelée-Marmelade, Vierfruchtkonfitüre
 und Brotaufstrich; für Marmelade und Gelée-Marmelade nur
 äther. Öle aus Zitrusfrüchten und für Vierfruchtkonfitüre und
-Brotaufstrich nur Extrakte aus Früchten, die den darin enthaltenen entsprechen müssen
+Brotaufstrich nur Extrakte aus Früchten, die den darin
+enthaltenen entsprechen müssen
 nur für Vierfruchtkonfitüre und Brotaufstrich; die Aromen
 müssen den darin enthaltenen Früchten entsprechen
-''
-
 ''
 
 Bemerkungen
@@ -28637,6 +28877,23 @@ Bemerkungen
 
 ''
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Bäckerei- und
+Backmarmelade
+
+''
+''
 
 ''
 ''
@@ -28647,52 +28904,8 @@ Bemerkungen
 ''
 
 ''
-
 ''
 ''
-
-''
-''
-''
-
-''
-''
-''
-
-''
-
-170
-
-''
-405
-''
-475
-''
-476
-''
-481
-''
-482
-''
-491
-''
-492
-''
-493
-''
-494
-''
-495
-''
-–
-''
-–
-''
-–
-''
-–
-Bäckerei- und Backmar- 100
-melade
 
 ''
 ''
@@ -28710,7 +28923,30 @@ melade
 ''
 21.03
 
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+
+170
+
+Lebensmittel
+
+Ziffer
+
 131
+132
+133
 
 122
 124
@@ -28723,21 +28959,29 @@ melade
 101
 102
 
-''
-
-''
-
-''
+405
+475
+476
+481
+482
+491
+492
+493
+494
+495
+–
+–
+–
+–
+100
 
 E Nr.
-
-Lebensmittel
-
-Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
 
 Patentblau V
+Indigotin
+Brillantblau FCF
 
 Azorubin
 Ponceau 4R
@@ -28766,10 +29010,10 @@ Aromastoffe, natürliche
 Aromastoffe, naturidentische
 Kurkumin
 
-''
-
 Zusatzstoff
 
+200 mg/kg
+200 mg/kg
 200 mg/kg
 
 50 mg/kg
@@ -28799,13 +29043,13 @@ GHP
 10 g/kg
 10 g/kg
 
-1 g/kg
-
 Höchstmenge
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
+''
 ''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
@@ -28830,15 +29074,40 @@ einzeln oder als Summe von E 491, 492, 493, 494 und 495
 ''
 ''
 
-nur bei Fettgehalt von mind. 60 %; einzeln oder als Summe
-von E 200, 202 und 203; ausgedrückt als freie Säure
-
 Bemerkungen
 
 817.022.31
 
 ''
 ''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
 ''
 ''
 
@@ -28867,36 +29136,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
 ''
 
 171
@@ -28908,6 +29147,7 @@ Ziffer
 Zusatzstoffverordnung
 
 202
+203
 
 160e
 160f
@@ -28933,14 +29173,13 @@ Zusatzstoffverordnung
 
 142
 
-132
-133
 140
 141
 
 E Nr.
 
 Kaliumsorbat
+Calciumsorbat
 
 Apocarotinal
 Apocarotinsäureester
@@ -28964,8 +29203,6 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-Indigotin
-Brillantblau FCF
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
@@ -28973,6 +29210,7 @@ Grün S
 
 Zusatzstoff
 
+1 g/kg
 1 g/kg
 
 200 mg/kg
@@ -28999,8 +29237,6 @@ GHP
 
 200 mg/kg
 
-200 mg/kg
-200 mg/kg
 GHP
 GHP
 
@@ -29010,30 +29246,27 @@ nur für Produkte mit einer löslichen Trockenmasse von
 weniger als 65 %; einzeln oder als Summe von E 200, 202,
 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
 ''
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-''
-''
 ''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
+''
+''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 
-''
-''
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 
 Bemerkungen
 
 817.022.31
 
-''
 ''
 
 ''
@@ -29066,8 +29299,8 @@ Milchkonfitüre
 ''
 ''
 ''
-
 ''
+
 ''
 
 ''
@@ -29100,6 +29333,7 @@ Milchkonfitüre
 ''
 ''
 ''
+''
 
 172
 
@@ -29109,6 +29343,7 @@ Ziffer
 
 202
 203
+–
 –
 
 451
@@ -29138,16 +29373,65 @@ Ziffer
 297
 338
 
-203
 210
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+5 g/kg
+5 g/kg
+2 g/kg
+
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Adipinsäure
+
+Natriumadipat
+Kaliumadipat
+Propylenglycolalginat
+Karayagummi
+Diphosphate
+
 Kaliumsorbat
 Calciumsorbat
 alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+
+GHP
+
+1 g/kg
+1 g/kg
+
+GHP
+GHP
+GHP
+GHP
+1 g/kg
+
+2 g/kg
+2 g/kg
+
+0.5 g/kg
+0.5 g/kg
+0.5 g/kg
+2.5 g/kg
+2 g/kg
+
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Fumarsäure
+Orthophosphorsäure
 
 Triphosphate
 Polyphosphate
@@ -29158,65 +29442,18 @@ Aromastoffe, naturidentische
 Aromastoffe, künstliche
 Sorbinsäure
 
-Natriumadipat
-Kaliumadipat
-Propylenglycolalginat
-Karayagummi
-Diphosphate
-
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Adipinsäure
-
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Fumarsäure
-Orthophosphorsäure
-
-Calciumsorbat
-Benzoesäure
-
-Zusatzstoff
-
-1 g/kg
-1 g/kg
-
-GHP
-GHP
-GHP
-GHP
-1 g/kg
-
-2 g/kg
-2 g/kg
-
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-2 g/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-
-0.5 g/kg
-0.5 g/kg
-0.5 g/kg
-2.5 g/kg
-2 g/kg
-
-1 g/kg
 0.5 g/kg
 
 Höchstmenge
 
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+Benzoesäure
+
+Zusatzstoff
+
+nur Vanilleextrakt
+
+einzeln oder als Summe von E 200, 202 und 203;
+ausgedrückt als freie Säure
 ''
 ''
 
@@ -29235,7 +29472,6 @@ einzeln oder als Summe von E 355, 356 und 357; ausgedrückt als freie Säure
 ''
 ''
 
-''
 nur für Produkte mit einer löslichen Trockenmasse von
 weniger als 65 %; einzeln oder als Summe von E 210, 211,
 212 und 213; ausgedrückt als freie Säure
@@ -29247,7 +29483,6 @@ Bemerkungen
 
 817.022.31
 
-''
 ''
 ''
 Speisepilze und Hefe
@@ -29280,8 +29515,8 @@ Speisepilze, getrocknet
 Speisepilzerzeugnisse
 (ohne die spezifisch
 genannten)
-
 ''
+
 ''
 ''
 22
@@ -29315,11 +29550,15 @@ genannten)
 
 173
 
+''
+
 Lebensmittel
 
 Ziffer
 
 Zusatzstoffverordnung
+
+202
 
 221
 222
@@ -29330,6 +29569,8 @@ Zusatzstoffverordnung
 228
 –
 200
+
+Kaliumsorbat
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -29377,7 +29618,6 @@ Schwefeldioxid
 333
 220
 
-Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
 
@@ -29385,9 +29625,10 @@ Zusatzstoff
 
 –
 –
-–
 
 E Nr.
+
+1 g/kg
 
 1 g/kg
 
@@ -29419,11 +29660,13 @@ GHP
 
 GHP
 GHP
-GHP
 
 Höchstmenge
 
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+''
+
+einzeln oder als Summe von E 200, 202 und 203;
+ausgedrückt als freie Säure
 
 nur wenn gefroren, tiefgefroren oder geschnitten; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
@@ -29452,7 +29695,6 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 
-nur Vanilleextrakt
 nur Vanillearoma
 ''
 
@@ -29462,24 +29704,45 @@ Bemerkungen
 
 ''
 ''
+
+''
+''
+''
+''
 ''
 ''
 ''
 ''
 
 ''
-451
 ''
-452
 ''
-–
+''
+''
+''
+
+''
+''
+''
 Speisepilze, kandiert,
-100
-kristallisiert oder glasiert
+kristallisiert oder
+glasiert
+''
+''
+
+''
+''
+''
+''
+''
 
 ''
 ''
 
+''
+''
+''
+''
 ''
 ''
 ''
@@ -29499,8 +29762,6 @@ kristallisiert oder glasiert
 
 ''
 ''
-
-''
 ''
 ''
 ''
@@ -29509,29 +29770,24 @@ kristallisiert oder glasiert
 
 ''
 ''
-''
-''
-''
-''
-''
-''
 
-''
-''
-''
-''
-''
-''
-''
-''
+Lebensmittel
+
+Ziffer
 
 104
 110
 120
 122
+124
 
 101
 102
+
+451
+452
+–
+100
 
 339
 340
@@ -29549,23 +29805,10 @@ kristallisiert oder glasiert
 228
 338
 
-202
 203
 220
 
-''
-''
-''
-
-''
-''
-''
-
 E Nr.
-
-Lebensmittel
-
-Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -29573,6 +29816,7 @@ Chinolingelb
 Gelborange S
 Cochenille
 Azorubin
+Ponceau 4R
 
 Riboflavine
 Tartrazin
@@ -29582,28 +29826,7 @@ Polyphosphate
 alle Zusatzstoffe gemäss Anhang 3
 Kurkumin
 
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Propylenglycolalginat
-Diphosphate
-
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Orthophosphorsäure
-
-Kaliumsorbat
-Calciumsorbat
-Schwefeldioxid
-
-Zusatzstoff
-
+200 mg/kg
 200 mg/kg
 200 mg/kg
 200 mg/kg
@@ -29633,15 +29856,36 @@ GHP
 50 mg/kg
 4 g/kg
 
-1 g/kg
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Orthophosphorsäure
+
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Propylenglycolalginat
+Diphosphate
+
 1 g/kg
 50 mg/kg
 
 Höchstmenge
 
+Calciumsorbat
+Schwefeldioxid
+
+Zusatzstoff
+
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
 ''
 ''
 ''
@@ -29656,7 +29900,6 @@ nur für Glasuren; einzeln oder als Summe von E 338, 339,
 ''
 ''
 
-''
 ''
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
@@ -29684,7 +29927,6 @@ Bemerkungen
 ''
 ''
 ''
-''
 
 ''
 
@@ -29708,15 +29950,6 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-''
-''
-''
-''
-''
-''
-
 ''
 
 ''
@@ -29724,6 +29957,15 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+
+''
+''
+''
+''
+''
 
 ''
 ''
@@ -29732,6 +29974,7 @@ Bemerkungen
 ''
 ''
 
+''
 ''
 ''
 ''
@@ -29755,6 +29998,7 @@ Zusatzstoffverordnung
 163
 170
 171
+172
 
 160a
 160c
@@ -29771,7 +30015,6 @@ Zusatzstoffverordnung
 
 142
 
-124
 129
 131
 132
@@ -29788,6 +30031,7 @@ Beetenrot
 Anthocyane
 Calciumcarbonat
 Titandioxid
+Eisenoxide und -hydroxide
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -29802,7 +30046,6 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
-Ponceau 4R
 Allurarot AC
 Patentblau V
 Indigotin
@@ -29821,6 +30064,7 @@ GHP
 GHP
 GHP
 GHP
+GHP
 
 GHP
 GHP
@@ -29837,7 +30081,6 @@ GHP
 
 200 mg/kg
 
-200 mg/kg
 200 mg/kg
 200 mg/kg
 200 mg/kg
@@ -29870,13 +30113,11 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 ''
 ''
 ''
-''
 
 Bemerkungen
 
 817.022.31
 
-''
 ''
 
 ''
@@ -29910,8 +30151,8 @@ Speisepilzkonserven
 ''
 ''
 ''
-
 ''
+
 ''
 
 ''
@@ -29945,6 +30186,7 @@ Speisepilzkonserven
 ''
 ''
 ''
+''
 
 176
 
@@ -29957,6 +30199,7 @@ Ziffer
 223
 224
 226
+227
 
 521
 522
@@ -29984,7 +30227,6 @@ Ziffer
 213
 220
 
-172
 200
 
 E Nr.
@@ -29996,6 +30238,7 @@ Natriumhydrogensulfit
 Natriummetabisulfit
 Kaliummetabisulfit
 Calciumsulfit
+Calciumhydrogensulfit
 
 Aluminiumnatriumsulfat
 Aluminiumkaliumsulfat
@@ -30023,7 +30266,6 @@ Kaliumbenzoat
 Calciumbenzoat
 Schwefeldioxid
 
-Eisenoxide und -hydroxide
 Sorbinsäure
 
 Zusatzstoff
@@ -30033,6 +30275,7 @@ Zusatzstoff
 50 mg/kg
 50 mg/kg
 50 mg/kg
+50 mg/kg
 
 GHP
 GHP
@@ -30060,13 +30303,13 @@ GHP
 1 g/kg
 100 mg/kg
 
-GHP
 1 g/kg
 
 Höchstmenge
 
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
+''
 ''
 ''
 ''
@@ -30127,15 +30370,14 @@ Bemerkungen
 ''
 ''
 ''
-''
 Speisepilze in Essig,
 Lake oder Öl
 ''
 ''
 
 ''
-
 ''
+
 ''
 ''
 ''
@@ -30166,6 +30408,7 @@ Lake oder Öl
 22.06
 
 ''
+''
 
 177
 
@@ -30179,11 +30422,11 @@ Ziffer
 Zusatzstoffverordnung
 
 150a
+150b
 
 140
 141
 
-227
 228
 260
 261
@@ -30215,48 +30458,18 @@ Zusatzstoffverordnung
 
 E Nr.
 
+GHP
+GHP
+
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Einfaches Zuckerkulör
-
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Essigsäure
-Kaliumacetat
-Natriumacetate
-Calciumacetat
-Milchsäure
-Ascorbinsäure
-Natriumascorbat
-Calciumascorbat
-Natriumlactat
-Kaliumlactat
-Calciumlactat
-Citronensäure
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
-Weinsäure, L(+)Natriumtartrate
-Kaliumtartrate
-Natriumkaliumtartrat
-Calciumdinatrium-EDTA
-Calciumchlorid
-Glucono-delta-lacton
-Dimethylpolysiloxan
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Riboflavine
-
-Zusatzstoff
-
-GHP
+Sulfitlaugen-Zuckerkulör
 
 GHP
 GHP
 
-50 mg/kg
 50 mg/kg
 GHP
 GHP
@@ -30288,28 +30501,88 @@ GHP
 
 Höchstmenge
 
-''
+Kaliumhydrogensulfit
+Essigsäure
+Kaliumacetat
+Natriumacetate
+Calciumacetat
+Milchsäure
+Ascorbinsäure
+Natriumascorbat
+Calciumascorbat
+Natriumlactat
+Kaliumlactat
+Calciumlactat
+Citronensäure
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
+Weinsäure, L(+)–
+Natriumtartrate
+Kaliumtartrate
+Natriumkaliumtartrat
+Calciumdinatrium-EDTA
+Calciumchlorid
+Glucono-delta-lacton
+Dimethylpolysiloxan
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Riboflavine
+
+Zusatzstoff
+
 ''
 
 Bemerkungen
 
 817.022.31
 
+Natriumsulfit
 ''
+221
 ''
+222
+Natriumhydrogensulfit
 ''
+223
+Natriummetabisulfit
 ''
+224
+Kaliummetabisulfit
 ''
+226
+Calciumsulfit
 ''
+227
+Calciumhydrogensulfit
 ''
+228
+Kaliumhydrogensulfit
 ''
+–
+alle Zusatzstoffe gemäss Anhang 3
 Hefe
+491
+Sorbitanmonostearat
 ''
+492
+Sorbitantristearat
 ''
+493
+Sorbitanmonolaurat
 ''
+494
+Sorbitanmonooleat
 ''
-
+495
+Sorbitanmonopalmitat
 Zuckerarten, Erzeugnisse aus Zuckerarten, Melasse
+Zuckerarten, Erzeugnisse 200
+Sorbinsäure
+aus Zuckerarten
+
+''
 
 ''
 ''
@@ -30324,8 +30597,10 @@ Zuckerarten, Erzeugnisse aus Zuckerarten, Melasse
 ''
 ''
 ''
-
 23
+23.01
+
+''
 
 178
 
@@ -30337,19 +30612,7 @@ Zuckerarten, Erzeugnisse aus Zuckerarten, Melasse
 ''
 ''
 
-221
-222
-223
-224
-226
-227
-228
-–
-491
-492
-493
-494
-495
+202
 
 202
 203
@@ -30359,19 +30622,7 @@ Zuckerarten, Erzeugnisse aus Zuckerarten, Melasse
 213
 220
 
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-alle Zusatzstoffe gemäss Anhang 3
-Sorbitanmonostearat
-Sorbitantristearat
-Sorbitanmonolaurat
-Sorbitanmonooleat
-Sorbitanmonopalmitat
+Kaliumsorbat
 
 Kaliumsorbat
 Calciumsorbat
@@ -30381,7 +30632,6 @@ Kaliumbenzoat
 Calciumbenzoat
 Schwefeldioxid
 
-Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Carotine
@@ -30397,7 +30647,6 @@ Sorbinsäure
 ''
 ''
 
-150b
 150c
 150d
 160a
@@ -30405,7 +30654,6 @@ Sorbinsäure
 163
 200
 
-''
 ''
 ''
 ''
@@ -30421,7 +30669,6 @@ Zusatzstoff
 ''
 ''
 ''
-''
 
 E Nr.
 
@@ -30431,6 +30678,10 @@ Ziffer
 
 Lebensmittel und Gebrauchsgegenstände
 
+1 g/kg
+
+1 g/kg
+
 GHP
 GHP
 GHP
@@ -30453,7 +30704,6 @@ GHP
 2 g/kg
 50 mg/kg
 
-GHP
 GHP
 GHP
 GHP
@@ -30462,6 +30712,11 @@ GHP
 2 g/kg
 
 Höchstmenge
+
+nur für Gelierzucker zur Herstellung von Produkten mit einer
+löslichen Trockenmasse < 65 %; einzeln oder Summe von
+E 200, 202, 203; ausgedrückt als freie Säure; auf das Endprodukt bezogen
+''
 
 einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
 und 213; ausgedrückt als freie Säure
@@ -30486,11 +30741,29 @@ Bemerkungen
 817.022.31
 
 ''
+''
+
+''
 
 ''
 
 ''
 
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
 ''
 
 ''
@@ -30515,9 +30788,15 @@ Bemerkungen
 
 179
 
-''
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
 
 ''
+
+223
 
 ''
 
@@ -30535,6 +30814,15 @@ Bemerkungen
 
 ''
 
+203
+220
+
+E Nr.
+
+''
+
+Natriummetabisulfit
+
 ''
 
 ''
@@ -30551,36 +30839,14 @@ Natriumsulfit
 
 ''
 
-Kaliumsorbat
 Calciumsorbat
 Schwefeldioxid
 
-202
-203
-220
-
-''
-''
-''
-
 Zusatzstoff
 
-''
-''
-''
+20 mg/kg
 
-E Nr.
-
-Sorbinsäure
-
-Lebensmittel
-
-23.01 Zuckerarten, Erzeugnisse 200
-aus Zuckerarten
-
-Ziffer
-
-Zusatzstoffverordnung
+40 mg/kg
 
 10 mg/kg
 
@@ -30599,17 +30865,10 @@ Zusatzstoffverordnung
 20 mg/kg
 
 1 g/kg
-1 g/kg
 40 mg/kg
-
-1 g/kg
 
 Höchstmenge
 
-nur für Gelierzucker zur Herstellung von Produkten mit einer
-löslichen Trockenmasse < 65 %; einzeln oder Summe von
-E 200, 202, 203; ausgedrückt als freie Säure; auf das Endprodukt bezogen
-''
 ''
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
@@ -30617,24 +30876,33 @@ oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
+nur für Glukosesirup, auch getrocknet; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 
 Bemerkungen
 
@@ -30690,6 +30958,10 @@ Lebensmittel
 
 Ziffer
 
+228
+
+''
+
 ''
 
 227
@@ -30708,13 +30980,13 @@ Ziffer
 
 ''
 
-''
-
-223
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Kaliumhydrogensulfit
+
+''
 
 ''
 
@@ -30734,14 +31006,8 @@ Kaliummetabisulfit
 
 ''
 
-''
-
-Natriummetabisulfit
-
 Zusatzstoff
 
-20 mg/kg
-
 40 mg/kg
 
 10 mg/kg
@@ -30761,51 +31027,48 @@ Zusatzstoff
 20 mg/kg
 
 40 mg/kg
+
+10 mg/kg
 
 Höchstmenge
 
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
-nur für Glukosesirup, auch getrocknet; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
 
 Bemerkungen
 
 817.022.31
-
-''
-
-''
-
-''
-
-''
 
 ''
 ''
@@ -30814,23 +31077,34 @@ Bemerkungen
 Melasse
 
 ''
+221
+''
+222
+''
+223
+''
+224
+''
+226
+''
+227
+''
+228
+''
+–
 ''
 ''
 ''
 ''
 ''
 ''
-''
-''
-''
-''
+Konditorei- und Zuckerwaren
+Konditorei- und Zucker- 100
+waren (ohne Kaugummi)
 
 ''
 
 ''
-
-''
-
 ''
 
 ''
@@ -30850,25 +31124,23 @@ Melasse
 ''
 ''
 ''
+24
+24.01
+
+''
+
+''
+''
 
 181
 
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-221
-222
-223
-224
-226
-227
-228
-–
 ''
+
 ''
+
+101
+102
+
 ''
 
 –
@@ -30881,11 +31153,55 @@ Zusatzstoffverordnung
 
 ''
 
-228
+''
 
 ''
 
 E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+Riboflavine
+Tartrazin
+
+GHP
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+Kurkumin
+
+''
+
+GHP
+GHP
+GHP
+
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+
+GHP
+GHP
+GHP
+GHP
+70 mg/kg
+
+10 mg/kg
+
+20 mg/kg
+
+Höchstmenge
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -30909,50 +31225,25 @@ Schwefeldioxid
 
 ''
 
-Kaliumhydrogensulfit
-
-''
-
 Zusatzstoff
 
-GHP
-GHP
-GHP
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
 
-GHP
-GHP
-GHP
-GHP
-70 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-Höchstmenge
-
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
-nur für Fruchtzucker, Milchzucker und Malzzucker; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
 nur für Glukosesirup, auch getrocknet; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-ausgenommen Frucht-, Milch- und Malzzucker sowie Glucosesirup; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
+ausgenommen Frucht-, Milch- und Malzzucker sowie
+Glucosesirup; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Produkte in Tablettenform
 ''
 ''
@@ -30985,187 +31276,43 @@ Bemerkungen
 ''
 
 ''
+''
+
+''
+''
+
+''
 
 ''
 
 ''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+''
+
+''
+''
+
 ''
 
 ''
 
 182
 
-''
-''
-
-''
-''
-
-120
-
-110
-''
-
-''
-
-104
-
-''
-
-101
-102
-
-Cochenille
-
-Gelborange S
-''
-
-''
-
-Chinolingelb
-
-''
-
-Riboflavine
-Tartrazin
-
-''
-
-''
-
-''
-
-Zusatzstoff
-
-''
-
-E Nr.
-
-Kurkumin
-
-Lebensmittel
-
-24
-Konditorei- und Zuckerwaren
-24.01 Konditorei- und Zucker- 100
-waren (ohne Kaugummi)
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-300 mg/kg
-
-50 mg/kg
-500 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-GHP
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-Höchstmenge
-
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-''
-
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-183
-
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-133
-
-''
-
-132
-
-''
-
-131
 
 ''
 
@@ -31179,17 +31326,20 @@ Zusatzstoffverordnung
 
 ''
 
+120
+
+110
+''
+
+''
+
+104
+
+''
+
 E Nr.
 
-Brillantblau FCF
-
-''
-
-Indigotin
-
-''
-
-Patentblau V
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -31203,18 +31353,6 @@ Azorubin
 
 ''
 
-Zusatzstoff
-
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
 500 mg/kg
 
 300 mg/kg
@@ -31224,11 +31362,51 @@ Zusatzstoff
 
 50 mg/kg
 500 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+50 mg/kg
+500 mg/kg
+
+Gelborange S
+''
+
+Cochenille
+
+500 mg/kg
+
+300 mg/kg
 
 500 mg/kg
 
 Höchstmenge
 
+''
+
+Chinolingelb
+
+''
+
+Zusatzstoff
+
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Überzüge und Dekorationen
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
@@ -31246,21 +31424,6 @@ Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -31269,27 +31432,11 @@ Bemerkungen
 ''
 
 ''
-''
 
 ''
 
 ''
 
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-''
-
-''
-''
-''
 ''
 
 ''
@@ -31310,30 +31457,35 @@ Bemerkungen
 ''
 
 ''
+
 ''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
 ''
 
 ''
 ''
 ''
 ''
+''
 
-184
+183
 
 Lebensmittel
 
 Ziffer
 
-160a
-160b
-160c
-160d
-
-153
-155
-''
-
-''
+Zusatzstoffverordnung
 
 150a
 150b
@@ -31350,20 +31502,17 @@ Ziffer
 
 ''
 
+133
+
+''
+
+132
+
+''
+
+131
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Carotine
-Annatto, Bixin, Norbixin
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
-
-Pflanzenkohle
-Braun HT
-''
-
-''
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
@@ -31373,26 +31522,14 @@ Brillantschwarz BN
 
 ''
 
+GHP
+GHP
+
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-''
-
-Zusatzstoff
-
-GHP
-20 mg/kg
-GHP
-300 mg/kg
-
-GHP
-50 mg/kg
-500 mg/kg
-
-500 mg/kg
-
 GHP
 GHP
 GHP
@@ -31403,20 +31540,41 @@ GHP
 
 300 mg/kg
 
-GHP
-GHP
+500 mg/kg
+
+300 mg/kg
 
 500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
 
 Höchstmenge
 
+''
+
+Brillantblau FCF
+
+''
+
+Indigotin
+
+''
+
+Patentblau V
+
+Zusatzstoff
+
 ausgenommen Überzüge und Dekorationen; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
-nur für Überzüge und Dekorationen
-
-ausgenommen Überzüge und Dekorationen
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
@@ -31427,14 +31585,15 @@ Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
-
 ausgenommen Überzüge und Dekorationen; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
-
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
@@ -31446,27 +31605,10 @@ Bemerkungen
 ''
 
 ''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 
+''
 ''
 ''
 ''
@@ -31488,40 +31630,29 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
+
 ''
 ''
 ''
 ''
 
 ''
-''
+
 ''
 
-185
+''
+
+''
+
+''
+
+''
+
+184
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-202
-203
-210
-
-162
-163
-170
-171
-172
-173
-174
-175
-200
-
-''
 
 161b
 
@@ -31535,23 +31666,20 @@ Zusatzstoffverordnung
 
 ''
 
-E Nr.
+160a
+160b
+160c
+160d
 
-Kaliumsorbat
-Calciumsorbat
-Benzoesäure
-
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Aluminium
-Silber
-Gold
-Sorbinsäure
+153
+155
+''
 
 ''
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Lutein
 
@@ -31565,21 +31693,20 @@ Apocarotinal
 
 ''
 
+Carotine
+Annatto, Bixin, Norbixin
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
+Pflanzenkohle
+Braun HT
+''
+
+''
+
 Zusatzstoff
 
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-1.5 g/kg
+300 mg/kg
 
 500 mg/kg
 
@@ -31591,7 +31718,230 @@ GHP
 
 500 mg/kg
 
+GHP
+20 mg/kg
+GHP
 300 mg/kg
+
+GHP
+50 mg/kg
+500 mg/kg
+
+500 mg/kg
+
+Höchstmenge
+
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+ausgenommen Überzüge und Dekorationen; einzeln oder als
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+
+nur für Überzüge und Dekorationen
+
+ausgenommen Überzüge und Dekorationen
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+
+nur für Überzüge und Dekorationen; einzeln oder als Summe
+von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f und 161b
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+185
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+221
+222
+223
+224
+226
+227
+228
+297
+
+202
+203
+210
+211
+212
+213
+214
+215
+218
+219
+220
+
+162
+163
+170
+171
+172
+173
+174
+175
+200
+
+''
+
+E Nr.
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Fumarsäure
+
+Kaliumsorbat
+Calciumsorbat
+Benzoesäure
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Ethyl-p-hydroxybenzoat
+Natriumethyl-p-hydroxybenzoat
+Methyl-p-hydroxybenzoat
+Natriummethyl-p-hydroxybenzoat
+Schwefeldioxid
+
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Aluminium
+Silber
+Gold
+Sorbinsäure
+
+''
+
+Zusatzstoff
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+1 g/kg
+
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+0.3 g/kg
+0.3 g/kg
+0.3 g/kg
+0.3 g/kg
+50 mg/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+1.5 g/kg
 
 500 mg/kg
 
@@ -31605,25 +31955,24 @@ einzeln oder als Summe von E 200, 202, 203, 210, 211, 212,
 ''
 ''
 ''
+''
+''
+''
+einzeln oder als Summe von E 214, 215, 218 und 219
+''
+''
+''
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2; aus Glukosesirup
+stammend
+''
+''
+''
+''
+''
+''
+''
 
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
-nur für Überzüge und Dekorationen; einzeln oder als Summe
-von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f und 161b
-ausgenommen Überzüge und Dekorationen; einzeln oder als
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 nur für Überzüge und Dekorationen; einzeln oder als Summe
 von E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f und 161b
@@ -31633,23 +31982,6 @@ Bemerkungen
 817.022.31
 
 ''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
 
 ''
 ''
@@ -31665,26 +31997,12 @@ Bemerkungen
 ''
 
 ''
-
 ''
 ''
 ''
 ''
 ''
 ''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -31698,6 +32016,39 @@ Bemerkungen
 ''
 ''
 
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 
 186
@@ -31707,6 +32058,24 @@ Lebensmittel
 Ziffer
 
 451
+452
+473
+474
+475
+477
+481
+482
+491
+492
+493
+494
+495
+551
+552
+553a
+553b
+554
+555
 
 339
 340
@@ -31721,30 +32090,24 @@ Ziffer
 436
 450
 
-221
-222
-223
-224
-226
-227
-228
-297
 338
-
-211
-212
-213
-214
-215
-218
-219
-220
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Triphosphate
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+1.5 g/kg
+10 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+5 g/kg
 
 Natriumphosphate
 Kaliumphosphate
@@ -31759,260 +32122,14 @@ Polyoxyethylen-Sorbitanmonostearat
 Polyoxyethylen-Sorbitantristearat
 Diphosphate
 
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Fumarsäure
-Orthophosphorsäure
-
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Ethyl-p-hydroxybenzoat
-Natriumethyl-p-hydroxybenzoat
-Methyl-p-hydroxybenzoat
-Natriummethyl-p-hydroxybenzoat
-Schwefeldioxid
-
-Zusatzstoff
-
 5 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-1.5 g/kg
-10 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-5 g/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-1 g/kg
-5 g/kg
-
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-0.3 g/kg
-0.3 g/kg
-0.3 g/kg
-0.3 g/kg
-50 mg/kg
-
-Höchstmenge
-
-nur für Gelee-Zuckerwaren, ausser Produkte in Minibechern
-einzeln oder als Summe von E 432, 433, 434, 435 und 436
-''
-''
-''
-''
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-''
-''
-''
-
-''
-''
-''
-einzeln oder als Summe von E 214, 215, 218 und 219
-''
-''
-''
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2; aus Glukosesirup stammend
-''
-''
-''
-''
-''
-''
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-187
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-951
-957
-959
-
-552
-553a
-553b
-554
-555
-556
-559
-900
-901
-902
-903
-904
-905
-907
-950
-
-452
-473
-474
-475
-477
-481
-482
-491
-492
-493
-494
-495
-551
-
-E Nr.
-
-Höchstmenge
-
-Aspartam
-Thaumatin
-Neohesperidin DC
-
-Calciumsilicat
-Magnesiumsilicate
-Talkum
-Natriumaluminiumsilicat
-Kaliumaluminiumsilicat
-Calciumaluminiumsilicat
-Aluminiumsilicat
-Dimethylpolysiloxan
-Bienenwachs
-Candelillawachs
-Carnaubawachs
-Schellack
-Mikrokristallines Wachs
-Hydriertes Poly-1-decen
-Acesulfam K
-2.5 g/kg
-10 mg/kg
-150 mg/kg
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 mg/kg
-GHP
-GHP
-500 mg/kg
-GHP
-GHP
-2 g/kg
-800 mg/kg
-
+Triphosphate
 Polyphosphate
 5 g/kg
 Zuckerester von Speisefettsäuren
 5 g/kg
-Zuckerglyceride
 5 g/kg
+Zuckerglyceride
 Polyglycerinester von Speisefettsäuren 2 g/kg
 Propylenglycolester von Speisefettsäuren 5 g/kg
 Natriumstearoyl-2-lactylat
@@ -32027,12 +32144,212 @@ Sorbitanmonolaurat
 5 g/kg
 Sorbitanmonooleat
 5 g/kg
-Sorbitanmonopalmitat
 5 g/kg
+Sorbitanmonopalmitat
 Siliciumdioxid
-10 g/kg
+GHP
+Calciumsilicat
+GHP
+GHP
+Magnesiumsilicate
+Talkum
+GHP
+Natriumaluminiumsilicat
+GHP
+Kaliumaluminiumsilicat
+GHP
+
+5 g/kg
+
+Höchstmenge
+
+Orthophosphorsäure
 
 Zusatzstoff
+
+einzeln oder als Summe von E 481 und 482
+''
+einzeln oder als Summe von E 491, 492, 493, 494 und 495
+''
+''
+''
+''
+nur zur Oberflächenbehandlung
+''
+''
+''
+''
+''
+
+nur für Gelee-Zuckerwaren, ausser Produkte in Minibechern
+einzeln oder als Summe von E 432, 433, 434, 435 und 436
+''
+''
+''
+''
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+''
+''
+einzeln oder als Summe von E 473 und 474
+''
+
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+''
+''
+''
+''
+
+Bemerkungen
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+Kaugummi
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+24.02
+
+''
+
+187
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Aromastoffe, künstliche
+Kurkumin
+
+–
+–
+–
+–
+100
+
+Riboflavine
+
+alle Zusatzstoffe gemäss Anhang 3
+
+–
+
+101
+
+Aspartam
+Thaumatin
+Neohesperidin DC
+Pullulan
+
+Calciumaluminiumsilicat
+Aluminiumsilicat
+Dimethylpolysiloxan
+Bienenwachs
+Candelillawachs
+Carnaubawachs
+Schellack
+Mikrokristallines Wachs
+Hydriertes Poly-1-decen
+Acesulfam K
+
+Zusatzstoff
+
+951
+957
+959
+1204
+
+556
+559
+900
+901
+902
+903
+904
+905
+907
+950
+
+E Nr.
+
+GHP
+
+GHP
+GHP
+GHP
+GHP
+300 mg/kg
+
+2.5 g/kg
+10 mg/kg
+150 mg/kg
+GHP
+
+GHP
+GHP
+10 mg/kg
+GHP
+GHP
+500 mg/kg
+GHP
+GHP
+2 g/kg
+800 mg/kg
+
+Höchstmenge
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b; E 110, 122, 124 und 155 einzeln max. 50 mg/kg
 
 nur als Überzugmittel
 ''
@@ -32046,26 +32363,16 @@ anteilig zu reduzieren; nur als Geschmacksverstärker
 ''
 ''
 ''
-
-einzeln oder als Summe von E 481 und 482
-''
-einzeln oder als Summe von E 491, 492, 493, 494 und 495
-''
-''
-''
-''
-nur zur Oberflächenbehandlung; einzeln oder als Summe von
-E 551, 552, 553a, 553b, 554, 555, 556 und 559
-''
-''
-''
-''
-''
-''
-''
+nur für sehr kleine Zuckerwaren zur Erfrischung des Atems
+in Form dünner Blättchen
+E 400, 401, 402, 403, 404, 406, 407, 407a, 410, 412, 413,
+414, 415, 417, 418 und 440 dürfen in Gelee-Zuckerwaren in
+Minibechern (= in halbstarren Minibechern verpackte GeleeZuckerwaren von fester Konsistenz, die dazu bestimmt sind,
+mittels Druck auf den Minibecher auf einmal in den Mund
+ausgedrückt und in einem Bissen aufgenommen zu werden)
+nicht verwendet werden
 
 ''
-einzeln oder als Summe von E 473 und 474
 ''
 
 Bemerkungen
@@ -32075,17 +32382,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-Kaugummi
-
-''
-''
-
-''
 ''
 ''
 
@@ -32097,7 +32393,6 @@ Kaugummi
 ''
 ''
 ''
-
 ''
 
 ''
@@ -32106,19 +32401,39 @@ Kaugummi
 ''
 ''
 ''
-24.02
-
-''
 ''
 
 ''
 ''
 ''
+''
+''
+
+''
 
 ''
 ''
 ''
 
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
 ''
 ''
 ''
@@ -32130,10 +32445,25 @@ Lebensmittel
 
 Ziffer
 
+153
+155
+160a
+160b
+160c
+
+150a
+150b
+150c
+150d
+151
+
+142
+
 131
 132
 133
 140
+141
 
 122
 124
@@ -32143,27 +32473,31 @@ Ziffer
 110
 120
 
-101
 102
-
-–
-–
-–
-–
-100
-
-–
-
-1204
 
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Pflanzenkohle
+Braun HT
+Carotine
+Annatto, Bixin, Norbixin
+Paprikaextrakt, Capsanthin, Capsorubin
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
+
 Patentblau V
 Indigotin
 Brillantblau FCF
 Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Grün S
 
 Azorubin
 Ponceau 4R
@@ -32173,24 +32507,28 @@ Chinolingelb
 Gelborange S
 Cochenille
 
-Riboflavine
 Tartrazin
-
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Aromastoffe, künstliche
-Kurkumin
-
-alle Zusatzstoffe gemäss Anhang 3
-
-Pullulan
 
 Zusatzstoff
 
+GHP
+50 mg/kg
+GHP
+20 mg/kg
+GHP
+
+GHP
+GHP
+GHP
+GHP
+300 mg/kg
+
+300 mg/kg
+
 300 mg/kg
 300 mg/kg
 300 mg/kg
+GHP
 GHP
 
 50 mg/kg
@@ -32201,19 +32539,20 @@ GHP
 50 mg/kg
 300 mg/kg
 
-GHP
 300 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-300 mg/kg
-
-GHP
 
 Höchstmenge
 
+nur für Überzüge und Dekorationen
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
@@ -32229,19 +32568,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 ''
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b; E 110, 122, 124 und 155 einzeln max. 50 mg/kg
-
-nur für sehr kleine Zuckerwaren zur Erfrischung des Atems
-in Form dünner Blättchen
-E 400, 401, 402, 403, 404, 406, 407, 407a, 410, 412, 413,
-414, 415, 417, 418 und 440 dürfen in Gelee-Zuckerwaren in
-Minibechern (= in halbstarren Minibechern verpackte GeleeZuckerwaren von fester Konsistenz, die dazu bestimmt sind,
-mittels Druck auf denMinibecher auf einmal in den Mund
-ausgedrückt und in einem Bissen aufgenommen zu werden)
-nicht verwendet werden
 
 Bemerkungen
 
@@ -32250,21 +32576,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-
-''
 ''
 ''
 ''
@@ -32276,19 +32587,6 @@ Bemerkungen
 
 ''
 ''
-''
-''
-
-''
-
-''
-
-''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -32305,7 +32603,39 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+''
 
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -32319,10 +32649,27 @@ Ziffer
 
 Zusatzstoffverordnung
 
+311
+312
+319
+320
+321
+338
+339
+340
+341
+343
+405
+416
+
 202
 203
 210
 211
+212
+213
+297
+310
 
 160e
 160f
@@ -32334,29 +32681,31 @@ Zusatzstoffverordnung
 172
 200
 
-153
-155
-160a
-160b
-160c
 160d
 
-150a
-150b
-150c
-150d
-151
-
-142
-
-141
-
 E Nr.
+
+Octylgallat
+Dodecylgallat
+tert.-Butylhydrochinon
+Butylhydroxyanisol
+Butylhydroxytoluol
+Orthophosphorsäure
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Propylenglycolalginat
+Karayagummi
 
 Kaliumsorbat
 Calciumsorbat
 Benzoesäure
 Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Fumarsäure
+Propylgallat
 
 Apocarotinal
 Apocarotinsäureester
@@ -32368,29 +32717,31 @@ Titandioxid
 Eisenoxide und -hydroxide
 Sorbinsäure
 
-Pflanzenkohle
-Braun HT
-Carotine
-Annatto, Bixin, Norbixin
-Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
-
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Grün S
 
 Zusatzstoff
 
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+GHP
+GHP
+GHP
+GHP
+GHP
+5 g/kg
+5 g/kg
+
 1.5 g/kg
 1.5 g/kg
 1.5 g/kg
 1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+2 g/kg
+400 mg/kg
 
 300 mg/kg
 300 mg/kg
@@ -32402,24 +32753,17 @@ GHP
 GHP
 1.5 g/kg
 
-GHP
-50 mg/kg
-GHP
-20 mg/kg
-GHP
 300 mg/kg
-
-GHP
-GHP
-GHP
-GHP
-300 mg/kg
-
-300 mg/kg
-
-GHP
 
 Höchstmenge
+
+einzeln oder als Summe von E 310, 311, 312, 319, 320 und
+321
+''
+''
+''
+''
+''
 
 einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
 und 213; ausgedrückt als freie Säure
@@ -32427,6 +32771,8 @@ und 213; ausgedrückt als freie Säure
 ''
 ''
 ''
+''
+''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -32434,16 +32780,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 ''
 ''
 ''
-
-nur für Überzüge und Dekorationen
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 
 Bemerkungen
 
@@ -32453,7 +32789,6 @@ Bemerkungen
 ''
 ''
 ''
-
 ''
 ''
 ''
@@ -32480,15 +32815,16 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-''
-
 ''
 ''
 ''
 ''
 
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -32525,18 +32861,6 @@ Lebensmittel
 
 Ziffer
 
-311
-312
-319
-320
-321
-338
-339
-340
-341
-343
-405
-416
 432
 433
 434
@@ -32554,244 +32878,6 @@ Ziffer
 492
 493
 494
-
-212
-213
-297
-310
-
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Octylgallat
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
-Butylhydroxytoluol
-Orthophosphorsäure
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Propylenglycolalginat
-Karayagummi
-Polyoxyethylen-Sorbitanmonolaurat
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-Zuckerglyceride
-Polyglycerinester von Speisefettsäuren
-Natriumstearoyl-2-lactylat
-Calciumstearoyl-2-lactylat
-Sorbitanmonostearat
-Sorbitantristearat
-Sorbitanmonolaurat
-Sorbitanmonooleat
-
-Kaliumbenzoat
-Calciumbenzoat
-Fumarsäure
-Propylgallat
-
-Zusatzstoff
-
-400 mg/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-GHP
-GHP
-GHP
-GHP
-GHP
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-GHP
-GHP
-GHP
-10 g/kg
-10 g/kg
-5 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-
-1.5 g/kg
-1.5 g/kg
-2 g/kg
-400 mg/kg
-
-Höchstmenge
-
-einzeln oder als Summe von E 481 und 482
-''
-einzeln oder als Summe von E 491, 492, 493, 494 und 495
-''
-''
-''
-
-einzeln oder als Summe von E 473 und 474
-''
-
-einzeln oder als Summe von E 432, 433, 434, 435 und 436
-''
-''
-''
-''
-
-einzeln oder als Summe von E 310, 311, 312, 319, 320 und
-321
-''
-''
-''
-''
-''
-
-''
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-Speiseeis
-Speiseeis
-
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-25
-25.01
-
-''
-
-191
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-Riboflavine
-
-Kurkumin
-
-100
-
-101
-
-Aspartam
-Thaumatin
-Neohesperidin DC
-Glycerintriacetat
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Aromastoffe, künstliche
-
-Sorbitanmonopalmitat
-Siliciumdioxid
-Calciumsilicat
-Magnesiumsilicate
-Talkum
-Natriumaluminiumsilicat
-Kaliumaluminiumsilicat
-Calciumaluminiumsilicat
-Aluminiumsilicat
-Zinkacetat
-Dimethylpolysiloxan
-Bienenwachs
-Candelillawachs
-Carnaubawachs
-Schellack
-Mikrokristallines Wachs
-Hydriertes Poly-1-decen
-Acesulfam K
-
-Zusatzstoff
-
-951
-957
-959
-1518
-–
-–
-–
-–
-–
-
 495
 551
 552
@@ -32809,24 +32895,65 @@ Zusatzstoff
 904
 905
 907
-950
 
 E Nr.
 
-GHP
+Lebensmittel und Gebrauchsgegenstände
 
-150 mg/kg
+Polyoxyethylen-Sorbitanmonolaurat
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+Zuckerglyceride
+Polyglycerinester von Speisefettsäuren
+Natriumstearoyl-2-lactylat
+Calciumstearoyl-2-lactylat
+Sorbitanmonostearat
+Sorbitantristearat
+Sorbitanmonolaurat
+Sorbitanmonooleat
+Sorbitanmonopalmitat
+Siliciumdioxid
+Calciumsilicat
+Magnesiumsilicate
+Talkum
+Natriumaluminiumsilicat
+Kaliumaluminiumsilicat
+Calciumaluminiumsilicat
+Aluminiumsilicat
+Zinkacetat
+Dimethylpolysiloxan
+Bienenwachs
+Candelillawachs
+Carnaubawachs
+Schellack
+Mikrokristallines Wachs
+Hydriertes Poly-1-decen
 
-GHP
-GHP
-GHP
-GHP
+Zusatzstoff
 
-2.5 g/kg
-10 mg/kg
-150 mg/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 GHP
-
+GHP
+GHP
+10 g/kg
+10 g/kg
+5 g/kg
+2 g/kg
+2 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 5 g/kg
 GHP
 GHP
@@ -32844,13 +32971,8 @@ GHP
 GHP
 GHP
 2 g/kg
-800 mg/kg
 
 Höchstmenge
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 
 nur zur Oberflächenbehandlung
 ''
@@ -32858,13 +32980,22 @@ nur zur Oberflächenbehandlung
 ''
 ''
 ''
-bei kombinierter Anwendung von E 950, 951, 957 und 959
-sind die Einzelhöchstmengen anteilig zu reduzieren; nur als
-Geschmacksverstärker
+
+einzeln oder als Summe von E 481 und 482
+''
+einzeln oder als Summe von E 491, 492, 493, 494 und 495
+''
 ''
 ''
 ''
 
+einzeln oder als Summe von E 473 und 474
+''
+
+einzeln oder als Summe von E 432, 433, 434, 435 und 436
+''
+''
+''
 ''
 
 Bemerkungen
@@ -32875,30 +33006,17 @@ Bemerkungen
 
 ''
 ''
+''
+''
+''
+''
+''
+''
+''
+Speiseeis
+Speiseeis
 
 ''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
-
-''
-
 ''
 
 ''
@@ -32912,6 +33030,161 @@ Bemerkungen
 ''
 
 ''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+25
+25.01
+
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+''
+
+191
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+124
+129
+
+122
+
+120
+
+104
+110
+
+Ponceau 4R
+Allurarot AC
+
+Azorubin
+
+Cochenille
+
+Chinolingelb
+Gelborange S
+
+Riboflavine
+Tartrazin
+
+Kurkumin
+
+100
+
+101
+102
+
+Aspartam
+Thaumatin
+Neohesperidin DC
+Glycerintriacetat
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Aromastoffe, künstliche
+
+Acesulfam K
+
+Zusatzstoff
+
+951
+957
+959
+1518
+–
+–
+–
+–
+–
+
+950
+
+E Nr.
+
+50 mg/kg
+150 mg/kg
+
+50 mg/kg
+
+150 mg/kg
+
+150 mg/kg
+50 mg/kg
+
+GHP
+150 mg/kg
+
+150 mg/kg
+
+GHP
+GHP
+GHP
+GHP
+
+2.5 g/kg
+10 mg/kg
+150 mg/kg
+GHP
+
+800 mg/kg
+
+Höchstmenge
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+''
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
+150 mg/kg
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
+150 mg/kg
+''
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+bei kombinierter Anwendung von E 950, 951, 957 und 959
+sind die Einzelhöchstmengen anteilig zu reduzieren; nur als
+Geschmacksverstärker
+''
+''
+''
+
+Bemerkungen
+
+817.022.31
+
+''
 ''
 ''
 ''
@@ -32925,6 +33198,52 @@ Bemerkungen
 ''
 ''
 
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 ''
 
 192
@@ -32933,7 +33252,22 @@ Lebensmittel
 
 Ziffer
 
+160e
+160f
+161b
+162
+163
+170
+171
+172
+
+160a
+160b
+160c
+160d
+
 153
+155
 
 150a
 150b
@@ -32949,23 +33283,26 @@ Ziffer
 140
 141
 
-124
-129
-
-122
-
-120
-
-104
-110
-
-102
-
 E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Apocarotinal
+Apocarotinsäureester
+Lutein
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+
+Carotine
+Annatto, Bixin, Norbixin
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
 Pflanzenkohle
+Braun HT
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
@@ -32981,243 +33318,8 @@ Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-Ponceau 4R
-Allurarot AC
-
-Azorubin
-
-Cochenille
-
-Chinolingelb
-Gelborange S
-
-Tartrazin
-
 Zusatzstoff
 
-GHP
-
-GHP
-GHP
-GHP
-GHP
-150 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-GHP
-GHP
-
-50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
-
-150 mg/kg
-
-Höchstmenge
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-''
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
-150 mg/kg
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
-150 mg/kg
-''
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-''
-''
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-193
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-451
-452
-473
-
-339
-340
-341
-343
-405
-432
-433
-434
-435
-436
-450
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-338
-
-160a
-160b
-160c
-160d
-
-155
-
-E Nr.
-
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Propylenglycolalginat
-Polyoxyethylen-Sorbitanmonolaurat
-Polyoxyethylen-Sorbitanmonooleat
-Polyoxyethylen-Sorbitanmonopalmitat
-Polyoxyethylen-Sorbitanmonostearat
-Polyoxyethylen-Sorbitantristearat
-Diphosphate
-
-Apocarotinal
-Apocarotinsäureester
-Lutein
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Orthophosphorsäure
-
-Carotine
-Annatto, Bixin, Norbixin
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
-
-Braun HT
-
-Zusatzstoff
-
-1 g/kg
-1 g/kg
-5 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-3 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-
 150 mg/kg
 150 mg/kg
 150 mg/kg
@@ -33226,34 +33328,30 @@ GHP
 GHP
 GHP
 GHP
-1 g/kg
 
 GHP
 20 mg/kg
 GHP
 150 mg/kg
 
+GHP
 50 mg/kg
 
-Höchstmenge
+GHP
+GHP
+GHP
+GHP
+150 mg/kg
 
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-''
-''
-''
-nur für Sorbets und Wassereis
-einzeln oder als Summe von E 432, 433, 434, 435 und 436
-''
-''
-''
-''
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
-''
-''
-einzeln oder als Summe von E 473 und 474
+150 mg/kg
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+GHP
+GHP
+
+Höchstmenge
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -33266,107 +33364,46 @@ Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
 150 mg/kg
 
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+''
+''
+''
+
 Bemerkungen
 
 817.022.31
 
-''
-''
-''
+193
 
-''
-
-''
 ''
 ''
 
 ''
-
-194
-
 ''
 
-501
-
-476
-492
-500
-
-472c
-
-Kaliumcarbonate
-
-7%
-
-Silber
-GHP
-Gold
-GHP
-Lecithine
-GHP
-Citronensäure
+1 g/kg
+''
+451
+Triphosphate
+''
+452
+Polyphosphate
+1 g/kg
+''
+473
+Zuckerester von Speisefettsäuren
 5 g/kg
-Weinsäure, L(+)5 g/kg
-Gummi arabicum
-GHP
-Glycerin
-GHP
-Pektine
-GHP
-Ammoniumphosphatide
-10 g/kg
-Mono- und Diglyceride von Speisefett- GHP
-säuren
-Citronensäureester von Mono-und Digly- GHP
-ceriden von Speisefettsäuren
-Polyglycerin-Polyricinoleat
 5 g/kg
-Sorbitantristearat
-10 g/kg
-Natriumcarbonate
-7%
-
-''
-
-174
-175
-322
-330
-334
-414
-422
-440
-442
-471
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-Höchstmenge
-
 ''
 474
 Zuckerglyceride
-5 g/kg
 ''
 477
 Propylenglycolester von Speisefettsäuren 3 g/kg
@@ -33386,10 +33423,10 @@ Sorbitanmonolaurat
 494
 Sorbitanmonooleat
 500 mg/kg
+500 mg/kg
 ''
 495
 Sorbitanmonopalmitat
-500 mg/kg
 ''
 –
 alle Zusatzstoffe gemäss Anhang 3
@@ -33397,10 +33434,10 @@ alle Zusatzstoffe gemäss Anhang 3
 –
 Aromaextrakte
 GHP
-''
 –
 Aromastoffe, natürliche
 GHP
+''
 ''
 –
 Aromastoffe, naturidentische
@@ -33411,8 +33448,42 @@ Calciumcarbonat
 7%
 andere Kakaoerzeugnisse
 
-Zusatzstoff
+174
+175
 
+Silber
+Gold
+
+GHP
+GHP
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+3 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Propylenglycolalginat
+Polyoxyethylen-Sorbitanmonolaurat
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+Polyoxyethylen-Sorbitanmonostearat
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+
+''
+''
+''
 ''
 ''
 ''
@@ -33427,24 +33498,63 @@ Zusatzstoff
 26
 26.01
 
+339
+340
+341
+343
+405
+432
+433
+434
+435
+436
+450
+
+1 g/kg
+
+Orthophosphorsäure
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+338
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Höchstmenge
+
+''
+
+Zusatzstoff
+
+''
+
 E Nr.
 
 Lebensmittel
 
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
-
-nur für Schokolade und Süsswaren auf Kakaobasis
-''
-einzeln oder als Summe von E 170, 500, 501, 503, 504, 524,
-525, 526, 527, 528 und 530; auf fettfreie Trockenmasse
-bezogen, ausgedrückt als Kaliumcarbonat
-''
-
-nur als Überzugmittel
-
-nur als Überzugmittel
+Zusatzstoffverordnung
 
 einzeln oder als Summe von E 170, 500, 501, 503, 524, 525,
 526, 527, 528 und 530; auf fettfreie Trockenmasse bezogen,
@@ -33458,22 +33568,30 @@ einzeln oder als Summe von E 491, 492, 493, 494 und 495
 ''
 ''
 
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+''
+''
+''
+''
+nur für Sorbets und Wassereis
+einzeln oder als Summe von E 432, 433, 434, 435 und 436
+''
+''
+''
+''
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
+''
+''
+einzeln oder als Summe von E 473 und 474
 ''
 
 Bemerkungen
 
 817.022.31
 
-195
-
-202
-203
-210
-211
-212
-213
-–
-
+''
 ''
 ''
 ''
@@ -33483,64 +33601,10 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-''
 
 ''
 ''
 ''
-''
-
-''
-503
-''
-504
-''
-524
-''
-525
-''
-526
-''
-527
-''
-528
-''
-530
-''
-553b
-''
-901
-''
-902
-''
-903
-''
-904
-''
-–
-''
-–
-''
-–
-''
-–
-''
-–
-Produkte zur Herstellung 150a
-von Kakaogetränken
-''
-150b
-''
-150c
-''
-150d
-''
-200
 
 ''
 ''
@@ -33560,29 +33624,88 @@ von Kakaogetränken
 ''
 ''
 ''
-26.02
 
-E Nr.
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+194
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+501
+503
+504
+524
+525
+526
+527
+528
+530
+553b
+901
+902
+903
+904
+–
+–
+–
+–
 
-Kaliumsorbat
-Calciumsorbat
-Benzoesäure
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-alle Zusatzstoffe gemäss Anhang 3
+476
+492
+500
 
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Sorbinsäure
+472c
 
+322
+330
+334
+414
+422
+440
+442
+471
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Höchstmenge
+
+Kaliumcarbonate
 Ammoniumcarbonate
 Magnesiumcarbonate
 Natriumhydroxid
@@ -33600,23 +33723,8 @@ Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
 Ethylvanillin
-''
-Einfaches Zuckerkulör
 
-Zusatzstoff
-
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-
-GHP
-GHP
-GHP
-1 g/l
-
+7%
 7%
 7%
 7%
@@ -33634,20 +33742,40 @@ GHP
 GHP
 GHP
 GHP
-100 mg/kg
+
+Lecithine
 GHP
+Citronensäure
+5 g/kg
+Weinsäure, L(+)–
+5 g/kg
+Gummi arabicum
+GHP
+Glycerin
+GHP
+Pektine
+GHP
+10 g/kg
+Ammoniumphosphatide
+Mono- und Diglyceride von Speisefettsäu-GHP
+ren
+Citronensäureester von Mono-und Digly- GHP
+ceriden von Speisefettsäuren
+Polyglycerin-Polyricinoleat
+5 g/kg
+Sorbitantristearat
+10 g/kg
+Natriumcarbonate
+7%
 
-Höchstmenge
+Zusatzstoff
 
-nur für flüssige Produkte; einzeln oder als Summe von E 200,
-202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
+nur für Schokolade und Süsswaren auf Kakaobasis
 ''
+einzeln oder als Summe von E 170, 500, 501, 503, 504, 524,
+525, 526, 527, 528 und 530; auf fettfreie Trockenmasse
+bezogen, ausgedrückt als Kaliumcarbonat
 ''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -33665,7 +33793,10 @@ keine Schokolade- und Milcharomen
 ''
 ''
 ausgenommen Wasser- und Fettglasuren
-nur für Wasser- und Fettglasuren
+
+nur als Überzugmittel
+
+nur als Überzugmittel
 
 Bemerkungen
 
@@ -33675,78 +33806,82 @@ Lebensmittel
 
 E Nr.
 
-Zusatzstoff
+100 mg/kg
+GHP
+GHP
+GHP
+GHP
+1 g/l
+
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Sorbinsäure
 
 Höchstmenge
+
+''
+Einfaches Zuckerkulör
+
+Zusatzstoff
+
+nur für flüssige Produkte; einzeln oder als Summe von E 200,
+202, 203, 210, 211, 212 und 213; ausgedrückt als freie Säure
+''
+''
+''
+''
+''
+''
+
+nur für Wasser- und Fettglasuren
 
 Bemerkungen
 
 817.022.31
 
-''
+195
 
 ''
-
-196
-
-''
-
-''
-
-''
-
-202
-
-''
-
-Kaliumsorbat
-
-''
-
-''
-
-''
-
-''
-
-Calciumcarbonat
-Sorbinsäure
-
-28
-Fruchtsaft, Fruchtnektar
-28.01 Fruchtsaft
-170
 ''
 ''
-200
-
-1 g/l
-
-2 g/l
-
-1 g/l
-
-GHP
-2 g/l
-
-nur für Traubensaft
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Zitronensaft zum Würzen von Speisen; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Zitronensaft zum Würzen von Speisen; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-
+''
+''
+''
+''
 27
+27.01
+
+''
+202
+Kaliumsorbat
+1 g/l
+''
+203
+Calciumsorbat
+1 g/l
+''
+210
+Benzoesäure
+1 g/l
+Natriumbenzoat
+1 g/l
+''
+211
+''
+212
+Kaliumbenzoat
+1 g/l
+''
+213
+Calciumbenzoat
+1 g/l
+–
+alle Zusatzstoffe gemäss Anhang 3
+''
 Trinkwasser, Quellwasser, natürliches und künstliches Mineralwasser, kohlensaures Wasser
-27.01 Trinkwasser, Quellwasser, natürliches Mineralwasser, kohlensaures
-Wasser
+Trinkwasser, Quellwasser, natürliches
+Mineralwasser, kohlensaures Wasser
 27.02 Künstliches Mineralwas- 338
 Orthophosphorsäure
 500 mg/l
@@ -33759,12 +33894,12 @@ ser
 Natriumphosphate
 500 mg/l
 ''
+500 mg/l
+''
 ''
 ''
 340
 Kaliumphosphate
-500 mg/l
-''
 ''
 ''
 341
@@ -33777,12 +33912,12 @@ Calciumphosphate
 Magnesiumphosphate
 500 mg/l
 ''
+500 mg/l
+''
 ''
 ''
 450
 Diphosphate
-500 mg/l
-''
 ''
 ''
 451
@@ -33795,14 +33930,205 @@ Triphosphate
 Polyphosphate
 500 mg/l
 ''
+28
+Fruchtsaft, Fruchtnektar
+28.01 Fruchtsaft
+170
+Calciumcarbonat
+GHP
+nur für Traubensaft
+''
+''
+200
+Sorbinsäure
+2 g/l
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+
+''
+''
+–
+26.02 Produkte zur Herstellung 150a
+von Kakaogetränken
+''
+''
+150b
+''
+''
+150c
+''
+''
+150d
+''
+''
+200
 
 Ziffer
+
+Zusatzstoffverordnung
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+196
+
+Lebensmittel
+
+Ziffer
+
+''
+
+212
+
+''
+
+211
+
+''
+
+210
+
+''
+
+203
+
+''
+
+202
+
+''
+
+E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
 ''
 
+Kaliumbenzoat
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+2 g/l
+
+Natriumbenzoat
+
 ''
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+Höchstmenge
+
+''
+
+Benzoesäure
+
+''
+
+Calciumsorbat
+
+''
+
+Kaliumsorbat
+
+''
+
+Zusatzstoff
+
+nur für Zitronensaft zum Würzen von Speisen; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Zitronensaft zum Würzen von Speisen; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Zitronensaft zum Würzen von Speisen; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Zitronensaft zum Würzen von Speisen; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Zitronensaft zum Würzen von Speisen; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+nur für Zitronensaft zum Würzen von Speisen; einzeln oder
+als Summe von E 200, 202, 203, 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+
+Bemerkungen
+
+817.022.31
 
 ''
 
@@ -33852,53 +34178,51 @@ Ziffer
 
 Zusatzstoffverordnung
 
+''
+
+222
+
+''
+
+''
+
+221
+
+''
+
+''
+
 220
 
 ''
 
 213
 
-''
-
-212
-
-''
-
-211
-
-''
-
-210
-
-''
-
-203
-
 E Nr.
 
-Schwefeldioxid
+''
+
+Natriumhydrogensulfit
 
 ''
 
-Calciumbenzoat
+70 mg/l
+
+350 mg/l
+
+50 mg/l
+
+70 mg/l
+
+350 mg/l
+
+Natriumsulfit
 
 ''
 
-Kaliumbenzoat
+50 mg/l
 
-''
-
-Natriumbenzoat
-
-''
-
-Benzoesäure
-
-''
-
-Calciumsorbat
-
-Zusatzstoff
+350 mg/l
 
 70 mg/l
 
@@ -33906,24 +34230,20 @@ Zusatzstoff
 
 2 g/l
 
-1 g/l
-
-2 g/l
-
-1 g/l
-
-2 g/l
-
-1 g/l
-
-2 g/l
-
-1 g/l
-
-2 g/l
-
 Höchstmenge
 
+''
+
+''
+
+Schwefeldioxid
+
+''
+
+Calciumbenzoat
+
+Zusatzstoff
+
 nur für Traubensaft zur sakramentalen Verwendung; einzeln
 oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
 ausgedrückt als freie Säure
@@ -33931,29 +34251,27 @@ nur für Zitronensaft zum Würzen von Speisen; einzeln oder
 als Summe von E 200, 202, 203, 210, 211, 212 und 213;
 ausgedrückt als freie Säure
 nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Zitronensaft zum Würzen von Speisen; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
+nur für Zitronen- und Limettensaft; einzeln oder als Summe
+von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
+nur für Zitronen- und Limettensaft; einzeln oder als Summe
+von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Zitronensaft zum Würzen von Speisen; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Zitronensaft zum Würzen von Speisen; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-nur für Zitronensaft zum Würzen von Speisen; einzeln oder
-als Summe von E 200, 202, 203, 210, 211, 212 und 213;
-ausgedrückt als freie Säure
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
+nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
+nur für Zitronen- und Limettensaft; einzeln oder als Summe
+von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Traubensaft zur sakramentalen Verwendung; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
@@ -34004,147 +34322,6 @@ Lebensmittel
 
 Ziffer
 
-223
-
-''
-
-''
-
-222
-
-''
-
-''
-
-221
-
-''
-
-''
-
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Natriummetabisulfit
-
-''
-
-''
-
-Natriumhydrogensulfit
-
-''
-
-''
-
-Natriumsulfit
-
-''
-
-''
-
-Zusatzstoff
-
-350 mg/l
-
-50 mg/l
-
-70 mg/l
-
-350 mg/l
-
-50 mg/l
-
-70 mg/l
-
-350 mg/l
-
-50 mg/l
-
-350 mg/l
-
-Höchstmenge
-
-nur für Zitronen- und Limettensaft; einzeln oder als Summe
-von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
-nur für Zitronen- und Limettensaft; einzeln oder als Summe
-von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
-nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
-nur für Zitronen- und Limettensaft; einzeln oder als Summe
-von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
-nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
-ausgedrückt als SO2
-nur für Zitronen- und Limettensaft; einzeln oder als Summe
-von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-199
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-227
-
-''
-
 ''
 
 226
@@ -34159,11 +34336,13 @@ Zusatzstoffverordnung
 
 ''
 
-E Nr.
-
-Calciumhydrogensulfit
+223
 
 ''
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -34179,12 +34358,12 @@ Kaliummetabisulfit
 
 ''
 
+Natriummetabisulfit
+
+''
+
 Zusatzstoff
 
-350 mg/l
-
-50 mg/l
-
 70 mg/l
 
 350 mg/l
@@ -34198,15 +34377,17 @@ Zusatzstoff
 50 mg/l
 
 70 mg/l
+
+350 mg/l
+
+50 mg/l
 
 Höchstmenge
 
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
 nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
 nur für Zitronen- und Limettensaft; einzeln oder als Summe
 von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
@@ -34214,8 +34395,9 @@ nur für Traubensaft zur sakramentalen Verwendung; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
 nur für Zitronen- und Limettensaft; einzeln oder als Summe
 von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
@@ -34223,15 +34405,23 @@ nur für Traubensaft zur sakramentalen Verwendung; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
 nur für Zitronen- und Limettensaft; einzeln oder als Summe
 von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
 
 Bemerkungen
 
 817.022.31
+
+''
+
+''
 
 ''
 
@@ -34273,19 +34463,13 @@ Fruchtsaft, verdünnt
 ''
 28.02
 
-''
-
-''
-
-200
+199
 
 Lebensmittel
 
 Ziffer
 
-221
-
-''
+Zusatzstoffverordnung
 
 296
 300
@@ -34305,13 +34489,11 @@ Ziffer
 
 ''
 
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Natriumsulfit
+227
 
 ''
+
+E Nr.
 
 Apfelsäure
 Ascorbinsäure
@@ -34331,11 +34513,11 @@ Kaliumhydrogensulfit
 
 ''
 
+Calciumhydrogensulfit
+
+''
+
 Zusatzstoff
-
-25 mg/l
-
-10 mg/l
 
 3 g/l
 GHP
@@ -34355,26 +34537,21 @@ GHP
 
 70 mg/l
 
+350 mg/l
+
+50 mg/l
+
 Höchstmenge
 
 nur für Traubensaft
 nur für Fruchtsäfte aus Ananas und Passionsfrucht
 nur für Ananassaft
 nur für Apfel- und Birnensaft; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
-nur für Traubensaft; einzeln oder als Summe von E 220, 221,
-222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-nur für Apfel- und Birnensaft; einzeln oder als Summe von
-E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
-SO2
 
-nur für Traubensaft zur sakramentalen Verwendung; einzeln
-oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
-228; ausgedrückt als SO2
 nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
 nur für Zitronen- und Limettensaft; einzeln oder als Summe
 von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
@@ -34382,8 +34559,19 @@ nur für Traubensaft zur sakramentalen Verwendung; einzeln
 oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
 228; ausgedrückt als SO2
 nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
-Abgabe aus Grossbehältern in der Gastronomie und Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder als
-Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
+nur für Zitronen- und Limettensaft; einzeln oder als Summe
+von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Traubensaft zur sakramentalen Verwendung; einzeln
+oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und
+228; ausgedrückt als SO2
+nur für Orangen-, Grapefruit-, Apfel- und Ananassaft für die
+Abgabe aus Grossbehältern in der Gastronomie und
+Einrichtungen zur Gemeinschaftsverpflegung; einzeln oder
+als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
 nur für Ananassaft
 
@@ -34418,7 +34606,6 @@ Bemerkungen
 ''
 
 ''
-''
 
 ''
 
@@ -34444,25 +34631,11 @@ Bemerkungen
 
 ''
 
-''
-
-''
-''
-
-201
+200
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-270
-296
-
-''
-
-228
 
 ''
 
@@ -34486,14 +34659,13 @@ Zusatzstoffverordnung
 
 ''
 
-E Nr.
-
-Milchsäure
-Apfelsäure
+221
 
 ''
 
-Kaliumhydrogensulfit
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -34517,10 +34689,11 @@ Natriumhydrogensulfit
 
 ''
 
-Zusatzstoff
+Natriumsulfit
 
-GHP
-GHP
+''
+
+Zusatzstoff
 
 10 mg/l
 
@@ -34550,6 +34723,8 @@ GHP
 
 Höchstmenge
 
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
 nur für Traubensaft; einzeln oder als Summe von E 220, 221,
 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für Apfel- und Birnensaft; einzeln oder als Summe von
@@ -34587,6 +34762,12 @@ Bemerkungen
 
 817.022.31
 
+''
+
+''
+
+''
+''
 ''
 ''
 ''
@@ -34613,14 +34794,13 @@ Fruchtnektar
 ''
 ''
 ''
-Fruchtsaftkonzentrat
+
+''
+
+''
 
 ''
 ''
-''
-''
-''
-
 ''
 ''
 ''
@@ -34647,25 +34827,14 @@ Fruchtsaftkonzentrat
 ''
 ''
 ''
-28.04
 
-''
-''
-''
-''
-''
-
-202
+201
 
 Lebensmittel
 
 Ziffer
 
-221
-222
-223
-224
-226
+Zusatzstoffverordnung
 
 221
 222
@@ -34678,8 +34847,9 @@ Ziffer
 300
 330
 440
-220
 
+270
+296
 325
 326
 327
@@ -34695,15 +34865,11 @@ Ziffer
 440
 220
 
+''
+
+228
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -34716,8 +34882,9 @@ Milchsäure
 Ascorbinsäure
 Citronensäure
 Pektine
-Schwefeldioxid
 
+Milchsäure
+Apfelsäure
 Natriumlactat
 Kaliumlactat
 Calciumlactat
@@ -34725,20 +34892,19 @@ Citronensäure
 Natriumcitrate
 Kaliumcitrate
 Calciumcitrate
-Weinsäure, L(+)Natriumkaliumtartrat
+Weinsäure, L(+)–
+Natriumkaliumtartrat
 Natriummalate
 Kaliummalat
 Calciummalate
 Pektine
 Schwefeldioxid
 
-Zusatzstoff
+''
 
-250 mg/l
-250 mg/l
-250 mg/l
-250 mg/l
-250 mg/l
+Kaliumhydrogensulfit
+
+Zusatzstoff
 
 50 mg/l
 50 mg/l
@@ -34751,8 +34917,9 @@ Zusatzstoff
 GHP
 5 g/l
 3 g/l
-250 mg/l
 
+GHP
+GHP
 GHP
 GHP
 GHP
@@ -34768,17 +34935,13 @@ GHP
 1 g/l
 50 mg/l
 
+10 mg/l
+
+25 mg/l
+
 Höchstmenge
 
 nur für Nektare aus Ananas und Passionsfrucht
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2; auf das Konzentrat
-bezogen
-''
-''
-''
-''
-''
 
 nur für verdünnte Fruchtsäfte aus Ananas und Passionsfrucht
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
@@ -34791,43 +34954,41 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 
+nur für Apfel- und Birnensaft; einzeln oder als Summe von
+E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
+SO2
+nur für Traubensaft; einzeln oder als Summe von E 220, 221,
+222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+
 Bemerkungen
 
 817.022.31
 
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-203
+221
+222
+223
+224
+226
+227
+228
+300
+440
 
 ''
 
 ''
+''
 
-131
-132
-133
-140
-141
+''
+
+''
+''
+
+202
+
+''
+
+''
 
 124
 129
@@ -34839,13 +35000,6 @@ Bemerkungen
 104
 110
 
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-
 Ponceau 4R
 Allurarot AC
 
@@ -34856,12 +35010,6 @@ Cochenille
 Chinolingelb
 Gelborange S
 
-100 mg/l
-100 mg/l
-100 mg/l
-GHP
-GHP
-
 50 mg/l
 100 mg/l
 
@@ -34871,6 +35019,9 @@ GHP
 
 100 mg/l
 50 mg/l
+
+''
+''
 
 ''
 ''
@@ -34878,53 +35029,46 @@ GHP
 Riboflavine
 Tartrazin
 
-''
-''
+GHP
+100 mg/l
 
 101
 102
 
-GHP
-100 mg/l
+''
+''
 
+''
+''
+
+250 mg/l
+250 mg/l
+250 mg/l
+250 mg/l
+250 mg/l
 250 mg/l
 250 mg/l
 GHP
 3 g/l
 
-''
-''
-
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
 Calciumhydrogensulfit
 Kaliumhydrogensulfit
 Ascorbinsäure
 Pektine
+100 mg/l
+
+250 mg/l
 
 Höchstmenge
 
-''
-''
-
-227
-228
-300
-440
+Schwefeldioxid
 
 Zusatzstoff
-
-100 mg/l
-
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-E Nr.
 
 29
 Sirup, Tafelgetränk, Limonade, Getränkepulver und -konzentrat
@@ -34932,11 +35076,37 @@ Sirup, Tafelgetränk, Limonade, Getränkepulver und -konzentrat
 Kurkumin
 Fruchtsirup
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+E Nr.
+
+220
+
 Lebensmittel
+
+28.04 Fruchtsaftkonzentrat
 
 Ziffer
 
-Zusatzstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -34954,10 +35124,6 @@ Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 ''
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b; auf das genussfertige Getränk bezogen
-''
-''
-''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -34966,6 +35132,14 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 nur für Fruchtsaftkonzentrate aus Ananas und Passionsfrucht;
 auf rückverdünnten Fruchtsaft bezogen
 
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2; auf das Konzentrat
+bezogen
+''
+''
+''
+''
+''
 ''
 ''
 
@@ -34974,6 +35148,12 @@ Bemerkungen
 817.022.31
 
 ''
+''
+''
+''
+''
+
+''
 
 ''
 ''
@@ -34996,12 +35176,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-
-''
-''
-
-''
 
 ''
 ''
@@ -35010,16 +35184,7 @@ Bemerkungen
 ''
 
 ''
-''
 
-''
-''
-''
-
-''
-''
-''
-''
 ''
 ''
 ''
@@ -35029,14 +35194,26 @@ Bemerkungen
 ''
 ''
 
-204
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+203
 
 Lebensmittel
 
 Ziffer
 
-202
-203
+Zusatzstoffverordnung
 
 160e
 160f
@@ -35046,7 +35223,6 @@ Ziffer
 170
 171
 172
-200
 
 160a
 160c
@@ -35063,12 +35239,13 @@ Ziffer
 
 142
 
+131
+132
+133
+140
+141
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Kaliumsorbat
-Calciumsorbat
 
 Apocarotinal
 Apocarotinsäureester
@@ -35078,7 +35255,6 @@ Anthocyane
 Calciumcarbonat
 Titandioxid
 Eisenoxide und -hydroxide
-Sorbinsäure
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -35093,13 +35269,16 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 Grün S
 
 Zusatzstoff
 
-300 mg/l
-300 mg/l
-
 100 mg/l
 100 mg/l
 100 mg/l
@@ -35108,7 +35287,6 @@ GHP
 GHP
 GHP
 GHP
-300 mg/l
 
 GHP
 GHP
@@ -35125,12 +35303,13 @@ GHP
 
 100 mg/l
 
-Höchstmenge
+100 mg/l
+100 mg/l
+100 mg/l
+GHP
+GHP
 
-einzeln oder als Summe von E 200, 202 und 203; in Kombination mit E 210, 211, 212 und 213 max. 250 mg/l; ausgedrückt als freie Säure; auf den Sirup bezogen; aus dem
-Frucht- bzw. Extraktgrundstoff stammend
-''
-''
+Höchstmenge
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -35151,6 +35330,11 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b; auf das genussfertige Getränk bezogen
 
+161b; auf das genussfertige Getränk bezogen
+''
+''
+''
+
 Bemerkungen
 
 817.022.31
@@ -35160,27 +35344,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-''
-
-''
 
 ''
 ''
@@ -35205,32 +35368,73 @@ Bemerkungen
 ''
 ''
 
-205
+''
+
+''
 
 ''
 ''
-29.02 Toppings (Sirup für
-Pfannkuchen, Speiseeis
-usw.) und ähnliche
-Erzeugnisse
+''
+
 ''
 ''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+
+204
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+nur für Sirup
+nur für Zitrussirup; die Aromen müssen aus Zitrusfrüchten
+stammen
+nur für Sirup
+nur für Zitrussirup; die Aromen müssen aus Zitrusfrüchten
+stammen
+nur für Sirup
 
-Aromastoffe, naturidentische
-Kurkumin
-
-Riboflavine
-
-101
+GHP
+GHP
 
 Aromastoffe, natürliche
 ''
+
+Aromastoffe, naturidentische
+
+–
+–
+
+–
+
+GHP
+
+GHP
+GHP
+
+1 g/l
+1 g/l
 
 Natriumformiat
 Calciumformiat
@@ -35238,93 +35442,27 @@ alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 ''
 
-Natriumsulfit
-Natriumhydrogensulfit
-Natriummetabisulfit
-Kaliummetabisulfit
-Calciumsulfit
-Calciumhydrogensulfit
-Kaliumhydrogensulfit
-Ameisensäure
-
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Schwefeldioxid
-
-Benzoesäure
-
-Zusatzstoff
-
-–
-100
-
-–
-–
-
 237
 238
 –
 –
 –
 
-221
-222
-223
-224
-226
-227
-228
-236
-
-211
-212
-213
-220
-
-210
-
-E Nr.
-
-nur für Sirup
-nur für Zitrussirup; die Aromen müssen aus Zitrusfrüchten
-stammen
-nur für Sirup
-nur für Zitrussirup; die Aromen müssen aus Zitrusfrüchten
-stammen
-nur für Sirup
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-
-GHP
-GHP
-
-GHP
-
-GHP
-500 mg/l
-
-GHP
-GHP
-
-1 g/l
-1 g/l
-
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-1 g/l
-
 150 mg/l
 150 mg/l
 150 mg/l
 40 mg/l
 
+300 mg/l
+300 mg/l
+150 mg/l
+
+einzeln oder als Summe von E 200, 202 und 203; in
+Kombination mit E 210, 211, 212 und 213 max. 250 mg/l;
+ausgedrückt als freie Säure; auf den Sirup bezogen; aus dem
+Frucht- bzw. Extraktgrundstoff stammend
+''
+''
 einzeln oder als Summe von E 210, 211, 212 und 213;
 ausgedrückt als freie Säure; auf den Sirup bezogen; aus dem
 Frucht- bzw. Extraktgrundstoff stammend
@@ -35347,90 +35485,66 @@ Fruchtgrundstoff stammend
 
 Bemerkungen
 
-150 mg/l
+817.022.31
+
+300 mg/l
 
 Höchstmenge
 
-817.022.31
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+1 g/l
 
-''
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Schwefeldioxid
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
+Kaliumsorbat
+Calciumsorbat
+Benzoesäure
 
-''
+Sorbinsäure
 
-''
-''
-''
-''
-''
+Zusatzstoff
 
-''
-''
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Ameisensäure
 
-''
-''
-''
+221
+222
+223
+224
+226
+227
+228
+236
 
-''
+211
+212
+213
+220
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
+202
+203
+210
 
-''
+200
 
-''
-''
-''
-''
-''
+E Nr.
 
-''
-''
-
-''
-''
-''
-
-206
-
-Lebensmittel
-
-Ziffer
-
-160a
-160c
-160d
-
-153
-155
-
-150a
-150b
-150c
-150d
-151
-
-142
+Lebensmittel und Gebrauchsgegenstände
 
 104
 110
@@ -35444,15 +35558,83 @@ Ziffer
 140
 141
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+205
+
+Riboflavine
+Tartrazin
+
+101
 102
 
-E Nr.
+153
+155
 
-Lebensmittel und Gebrauchsgegenstände
+150a
+150b
+150c
+150d
+151
 
-Carotine
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
+142
+
+Kurkumin
+
+100
+
+29.02 Toppings (Sirup für
+Pfannkuchen, Speiseeis
+usw.) und ähnliche
+Erzeugnisse
+''
+''
+''
+''
 
 Pflanzenkohle
 Braun HT
@@ -35477,13 +35659,15 @@ Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-Tartrazin
-
 Zusatzstoff
 
-GHP
-GHP
-500 mg/l
+Lebensmittel
+
+E Nr.
+
+Ziffer
+
+Zusatzstoffverordnung
 
 GHP
 500 mg/l
@@ -35507,6 +35691,9 @@ GHP
 500 mg/l
 GHP
 GHP
+
+GHP
+500 mg/l
 
 500 mg/l
 
@@ -35527,19 +35714,19 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-''
-''
-''
-''
-''
-''
-''
-''
-''
 
 Bemerkungen
 
@@ -35548,37 +35735,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
 
 ''
 ''
@@ -35609,19 +35765,46 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+''
+''
+
+''
+''
+''
+''
 ''
 ''
 ''
 ''
 ''
 
-207
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+206
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 339
 340
@@ -35629,11 +35812,6 @@ Zusatzstoffverordnung
 343
 450
 451
-452
-–
-–
-–
-–
 
 221
 222
@@ -35658,7 +35836,13 @@ Zusatzstoffverordnung
 172
 200
 
+160a
+160c
+160d
+
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Natriumphosphate
 Kaliumphosphate
@@ -35666,11 +35850,6 @@ Calciumphosphate
 Magnesiumphosphate
 Diphosphate
 Triphosphate
-Polyphosphate
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -35695,13 +35874,12 @@ Titandioxid
 Eisenoxide und -hydroxide
 Sorbinsäure
 
+Carotine
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
 Zusatzstoff
 
-GHP
-GHP
-GHP
-
-3 g/l
 3 g/l
 3 g/l
 3 g/l
@@ -35731,6 +35909,10 @@ GHP
 GHP
 GHP
 1 g/l
+
+GHP
+GHP
+500 mg/l
 
 Höchstmenge
 
@@ -35754,8 +35936,10 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 ''
 ''
 ''
-''
 
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 ''
 ''
 ''
@@ -35765,22 +35949,6 @@ Bemerkungen
 817.022.31
 
 ''
-
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-''
 ''
 
 ''
@@ -35797,24 +35965,28 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
 ''
 
-208
-
 ''
+
 ''
 
 ''
 ''
 
-150a
-150b
-150c
+''
+''
+''
+''
+''
 
-142
+207
+
+''
+''
+
+''
+''
 
 131
 132
@@ -35832,9 +36004,39 @@ Bemerkungen
 104
 110
 
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
+101
+102
+
+''
+452
+–
+''
+–
+''
+''
+–
+''
+–
+–
+''
+Tafelgetränk, Limonade, 100
+Tafelwasser
+
+''
+''
+''
+''
+''
+''
+29.03
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
 
 Patentblau V
 Indigotin
@@ -35842,7 +36044,6 @@ Brillantblau FCF
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
-Grün S
 
 Ponceau 4R
 Allurarot AC
@@ -35857,39 +36058,15 @@ Gelborange S
 Riboflavine
 Tartrazin
 
-101
-102
-
-''
-''
-
-Zusatzstoff
-
-''
-''
-
-E Nr.
-
+Polyphosphate
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
 Aromastoffe, künstliche
 Kurkumin
 
-Lebensmittel
-
-''
-''
-–
-29.03 Tafelgetränk, Limonade, 100
-Tafelwasser
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-GHP
-GHP
-GHP
-
-100 mg/l
+Zusatzstoff
 
 100 mg/l
 100 mg/l
@@ -35911,17 +36088,18 @@ GHP
 100 mg/l
 
 GHP
+GHP
+GHP
+GHP
 100 mg/l
+
+3 g/l
 
 Höchstmenge
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
 ''
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b max.
@@ -35943,40 +36121,18 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+
+''
 
 Bemerkungen
 
 817.022.31
 
 ''
-''
-
-''
-''
 
 ''
 ''
 ''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-
 ''
 ''
 
@@ -36002,22 +36158,39 @@ Bemerkungen
 ''
 
 ''
+
+''
+''
 ''
 ''
 ''
 
-209
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+208
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-211
-212
-213
-220
 
 202
 203
@@ -36040,15 +36213,17 @@ Zusatzstoffverordnung
 153
 155
 
+150a
+150b
+150c
 150d
 151
 
+142
+
 E Nr.
 
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Schwefeldioxid
+Lebensmittel und Gebrauchsgegenstände
 
 Kaliumsorbat
 Calciumsorbat
@@ -36071,16 +36246,16 @@ Lycopin
 Pflanzenkohle
 Braun HT
 
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
+Grün S
+
 Zusatzstoff
 
-150 mg/l
-150 mg/l
-150 mg/l
-50 mg/l
-
 300 mg/l
 300 mg/l
 150 mg/l
@@ -36103,6 +36278,11 @@ GHP
 50 mg/l
 
 GHP
+GHP
+GHP
+GHP
+100 mg/l
+
 100 mg/l
 
 Höchstmenge
@@ -36112,12 +36292,6 @@ einzeln oder als Summe von E 200, 202 und 203; in Kombination mit E 210, 211, 21
 ''
 einzeln oder als Summe von E 210, 211, 212 und 213;
 ausgedrückt als freie Säure
-''
-''
-''
-nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -36134,12 +36308,17 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
 Bemerkungen
 
 817.022.31
 
 ''
-
+''
+''
 ''
 
 ''
@@ -36159,7 +36338,8 @@ Bemerkungen
 ''
 
 ''
-
+''
+''
 ''
 
 ''
@@ -36174,13 +36354,17 @@ Bemerkungen
 
 ''
 
-210
+''
+
+''
+
+209
 
 Lebensmittel
 
 Ziffer
 
-''
+Zusatzstoffverordnung
 
 224
 
@@ -36198,11 +36382,12 @@ Ziffer
 
 ''
 
+211
+212
+213
+220
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-''
 
 Kaliummetabisulfit
 
@@ -36210,9 +36395,32 @@ Kaliummetabisulfit
 
 Natriummetabisulfit
 
-''
+50 mg/l
+
+20 mg/l
+
+50 mg/l
+
+20 mg/l
+
+50 mg/l
 
 Natriumhydrogensulfit
+
+''
+
+20 mg/l
+
+50 mg/l
+
+20 mg/l
+
+150 mg/l
+150 mg/l
+150 mg/l
+50 mg/l
+
+Höchstmenge
 
 ''
 
@@ -36220,55 +36428,47 @@ Natriumsulfit
 
 ''
 
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Schwefeldioxid
+
 Zusatzstoff
 
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
-Höchstmenge
-
-ausgenommen Getränke, die min. 235 g/l Glukosesirup
-enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+''
+''
+''
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
+nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
 
 Bemerkungen
 
@@ -36287,15 +36487,12 @@ Bemerkungen
 ''
 
 ''
-''
-''
 
 ''
 ''
 ''
-''
-''
 
+''
 ''
 ''
 ''
@@ -36313,36 +36510,26 @@ Bemerkungen
 ''
 
 ''
-''
-''
-
-''
-''
-''
-''
-''
 
 ''
 ''
 ''
 
-211
+''
+''
+''
+''
+
+210
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
-356
-357
-363
-
 339
 340
 341
 343
-355
 
 242
 297
@@ -36360,17 +36547,16 @@ Zusatzstoffverordnung
 
 226
 
+''
+
 E Nr.
 
-Natriumadipat
-Kaliumadipat
-Bernsteinsäure
+Lebensmittel und Gebrauchsgegenstände
 
 Natriumphosphate
 Kaliumphosphate
 Calciumphosphate
 Magnesiumphosphate
-Adipinsäure
 
 Dimethyldicarbonat
 Fumarsäure
@@ -36388,17 +36574,14 @@ Calciumhydrogensulfit
 
 Calciumsulfit
 
+''
+
 Zusatzstoff
 
-10 g/l
-10 g/l
-3 g/l
-
 700 mg/l
 700 mg/l
 700 mg/l
 700 mg/l
-10 g/l
 
 250 mg/l
 1 g/l
@@ -36416,26 +36599,35 @@ Zusatzstoff
 
 50 mg/l
 
+20 mg/l
+
 Höchstmenge
 
+ausgenommen Getränke, die min. 235 g/l Glukosesirup
+enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 nur für Getränke, die min. 235 g/l Glukosesirup enthalten;
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ausgenommen Getränke, die min. 235 g/l Glukosesirup
 enthalten; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2; aus dem Fruchtsaftkonzentrat stammend
+224, 226, 227 und 228; ausgedrückt als SO2; aus dem
+Fruchtsaftkonzentrat stammend
 zugesetzte Menge, Restmenge nicht nachweisbar
 nur für Getränkepulver mit Früchten
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
@@ -36444,14 +36636,14 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 ''
 ''
 ''
-nur für Getränkepulver; einzeln oder als Summe von E 355,
-356 und 357; ausgedrückt als freie Säure
-''
-''
 
 Bemerkungen
 
 817.022.31
+
+''
+''
+''
 
 ''
 474
@@ -36459,20 +36651,20 @@ Bemerkungen
 900
 ''
 999
+–
+''
 ''
 –
 ''
 –
-''
 –
 ''
-–
 Gemüsesaft
 Gemüsesaft
 –
 Instant- und Fertiggetränke
-Instant- und Fertiggeträn- 150a
-ke
+Instant- und Fertig150a
+getränke
 ''
 150b
 ''
@@ -36482,7 +36674,6 @@ ke
 ''
 200
 
-''
 ''
 ''
 
@@ -36504,52 +36695,49 @@ ke
 
 ''
 ''
-''
-
-''
-''
-''
-
-212
-
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
 
 211
-212
-213
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 
 202
 203
-210
 
 451
 452
 473
 
+356
+357
+363
 405
 444
 445
 450
 
-''
-''
-''
-''
+355
 
 ''
-''
-''
+
 ''
 
 E Nr.
@@ -36558,15 +36746,10 @@ Lebensmittel
 
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
-
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
+Zusatzstoffverordnung
 
 Kaliumsorbat
 Calciumsorbat
-Benzoesäure
 
 Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
@@ -36585,51 +36768,6 @@ Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
 
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-
-Propylenglycolalginat
-Saccharoseacetatisobutyrat
-Glycerinester aus Wurzelharz
-Diphosphate
-
-Zusatzstoff
-
-150 mg/l
-150 mg/l
-150 mg/l
-
-300 mg/l
-300 mg/l
-150 mg/l
-
-GHP
-GHP
-GHP
-300 mg/l
-
-GHP
-
-GHP
-GHP
-GHP
-
-5 g/l
-10 mg/l
-200 mg/l
-
-700 mg/l
-700 mg/l
-5 g/l
-
-300 mg/l
-300 mg/l
-100 mg/l
-700 mg/l
-
-Höchstmenge
-
 ''
 ''
 ''
@@ -36638,11 +36776,13 @@ in Kombination mit E 210, 211, 212 und 213 max. 250 mg/l;
 ausgedrückt als freie Säure
 ''
 ''
-einzeln oder als Summe von E 210, 211, 212 und 213;
-ausgedrückt als freie Säure
-''
-''
-''
+
+GHP
+GHP
+GHP
+300 mg/l
+300 mg/l
+300 mg/l
 
 nur für Konzentrate zur Aromatisierung von Kaffee
 
@@ -36658,40 +36798,62 @@ nur für Kokosnuss- und Mandelgetränke; einzeln oder als
 Summe von E 473 und 474
 ''
 
+nur für Getränkepulver; einzeln oder als Summe von E 355,
+356 und 357; ausgedrückt als freie Säure
+''
+''
+
 Bemerkungen
+
+GHP
+
+GHP
+GHP
+GHP
+
+5 g/l
+10 mg/l
+200 mg/l
+
+700 mg/l
+700 mg/l
+5 g/l
+
+10 g/l
+10 g/l
+3 g/l
+300 mg/l
+300 mg/l
+100 mg/l
+700 mg/l
+
+Natriumadipat
+Kaliumadipat
+Bernsteinsäure
+Propylenglycolalginat
+Saccharoseacetatisobutyrat
+Glycerinester aus Wurzelharz
+Diphosphate
+
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+
+10 g/l
+
+Höchstmenge
+
+Adipinsäure
+
+Zusatzstoff
 
 817.022.31
 
 ''
-''
-
-''
 
 ''
 ''
 ''
-''
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
 ''
 ''
 
@@ -36719,22 +36881,37 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
 
 ''
 
-213
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+212
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-482
-
-481
-
-''
 
 474
 
@@ -36757,16 +36934,17 @@ Zusatzstoffverordnung
 
 338
 
+211
+212
+213
 242
 297
 
+210
+
 E Nr.
 
-Calciumstearoyl-2-lactylat
-
-Natriumstearoyl-2-lactylat
-
-''
+Lebensmittel und Gebrauchsgegenstände
 
 Zuckerglyceride
 
@@ -36786,19 +36964,6 @@ Kaliumphosphate
 Calciumphosphate
 Magnesiumphosphate
 Adipinsäure
-
-Orthophosphorsäure
-
-Dimethyldicarbonat
-Fumarsäure
-
-Zusatzstoff
-
-2 g/l
-
-2 g/l
-
-10 g/l
 
 1 g/l
 
@@ -36821,11 +36986,33 @@ Zusatzstoff
 
 2 g/kg
 
+150 mg/l
+150 mg/l
+150 mg/l
 250 mg/l
 1 g/l
 
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Dimethyldicarbonat
+Fumarsäure
+
+Orthophosphorsäure
+
+150 mg/l
+
 Höchstmenge
 
+Benzoesäure
+
+Zusatzstoff
+
+einzeln oder als Summe von E 210, 211, 212 und 213;
+ausgedrückt als freie Säure
+''
+''
+''
 zugesetzte Menge, Restmenge nicht nachweisbar
 nur für Instanterzeugnisse auf Basis von Tee, Kräutern,
 Früchten oder Guarana
@@ -36852,53 +37039,10 @@ nur für heisse Getränke; einzeln oder als Summe von E 473
 und 474
 nur für Fertiggetränke auf Basis von Kaffee oder Kaffeeersatzmitteln in Dosen; einzeln oder als Summe von
 E 473 und 474
-nur für heisse Getränke; einzeln oder als Summe von E 473
-und 474
-nur für heisse Getränke; einzeln oder als Summe von E 481
-und 482
-''
 
 Bemerkungen
 
 817.022.31
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-
-214
 
 ''
 492
@@ -36912,18 +37056,18 @@ Sorbitanmonooleat
 ''
 495
 Sorbitanmonopalmitat
-''
 –
 alle Zusatzstoffe gemäss Anhang 3
+''
 ''
 –
 Aromaextrakte
 ''
 –
 Aromastoffe, natürliche
-''
 –
 Aromastoffe, naturidentische
+''
 ''
 –
 Raucharomen
@@ -36936,43 +37080,19 @@ Wermut, Aperitif und
 Kurkumin
 Bitter, alkoholfrei
 
-202
-203
-
-101
-102
-104
-110
-120
-122
-123
-124
-129
-150a
-150b
-150c
-150d
-200
-
-Kaliumsorbat
-Calciumsorbat
-
-Riboflavine
-Tartrazin
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Amaranth
-Ponceau 4R
-Allurarot AC
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Sorbinsäure
-
-Sorbitanmonostearat
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 ''
 ''
@@ -36987,24 +37107,58 @@ Sorbitanmonostearat
 32
 32.01
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+213
+
+''
+''
+
+101
+102
+104
+110
+120
+122
+123
+124
+129
+150a
+150b
+150c
+150d
+
+482
 491
 
-''
+Riboflavine
+Tartrazin
+Chinolingelb
+Gelborange S
+Cochenille
+Azorubin
+Amaranth
+Ponceau 4R
+Allurarot AC
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
 
-Zusatzstoff
-
-''
-
-E Nr.
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-300 mg/l
-300 mg/l
+Calciumstearoyl-2-lactylat
+Sorbitanmonostearat
 
 100 mg/l
 100 mg/l
@@ -37019,7 +37173,6 @@ GHP
 GHP
 GHP
 GHP
-300 mg/l
 
 100 mg/l
 
@@ -37034,18 +37187,47 @@ GHP
 500 mg/l
 500 mg/l
 
+2 g/l
 500 mg/l
+
+2 g/l
+
+''
+''
+
+481
+
+Natriumstearoyl-2-lactylat
+
+''
+
+10 g/l
 
 Höchstmenge
 
-einzeln oder als Summe von E 200, 202 und 203;
-in Kombination mit E 210, 211, 212 und 213 max. 250 mg/l;
-ausgedrückt als freie Säure
-''
 ''
 
-ausgenommen alkoholfreier Wermut; einzeln oder als Summe von E 100, 101, 102, 104, 110, 120, 122, 123, 124 und
-129
+''
+
+''
+
+''
+
+Zusatzstoff
+
+''
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+ausgenommen alkoholfreier Wermut; einzeln oder als
+Summe von E 100, 101, 102, 104, 110, 120, 122, 123, 124
+und 129
 ''
 ''
 ''
@@ -37058,6 +37240,11 @@ ausgenommen alkoholfreier Wermut; einzeln oder als Summe von E 100, 101, 102, 10
 
 ausgenommen Kaffee und Kaffeeersatzmittel
 
+nur für heisse Getränke; einzeln oder als Summe von E 473
+und 474
+nur für heisse Getränke; einzeln oder als Summe von E 481
+und 482
+''
 nur für flüssige Tee-, Früchte- und Kräuterteekonzentrate;
 einzeln oder als Summe von E 491, 492, 493, 494 und 495
 ''
@@ -37074,36 +37261,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-
-''
 
 ''
 ''
@@ -37126,6 +37283,12 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+''
+
+''
 
 ''
 ''
@@ -37135,31 +37298,43 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 
-215
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+214
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
-474
-900
-999
-–
-–
-
 451
 452
-473
 
 339
 340
 341
 343
 405
+445
 450
 
 221
@@ -37177,25 +37352,25 @@ Zusatzstoffverordnung
 213
 220
 
+202
+203
 210
+
+200
 
 E Nr.
 
-Zuckerglyceride
-Dimethylpolysiloxan
-Quillajaextrakt
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
+Lebensmittel und Gebrauchsgegenstände
 
 Triphosphate
 Polyphosphate
-Zuckerester von Speisefettsäuren
 
 Natriumphosphate
 Kaliumphosphate
 Calciumphosphate
 Magnesiumphosphate
 Propylenglycolalginat
+Glycerinester aus Wurzelharz
 Diphosphate
 
 Natriumsulfit
@@ -37213,25 +37388,23 @@ Kaliumbenzoat
 Calciumbenzoat
 Schwefeldioxid
 
+Kaliumsorbat
+Calciumsorbat
 Benzoesäure
+
+Sorbinsäure
 
 Zusatzstoff
 
-GHP
-
-5 g/l
-10 mg/l
-200 mg/l
-
 700 mg/l
 700 mg/l
-5 g/l
 
 700 mg/l
 700 mg/l
 700 mg/l
 700 mg/l
 300 mg/l
+100 mg/l
 700 mg/l
 
 50 mg/l
@@ -37249,20 +37422,25 @@ GHP
 150 mg/l
 50 mg/l
 
+300 mg/l
+300 mg/l
 150 mg/l
+
+300 mg/l
 
 Höchstmenge
 
-als wasserfreier Extrakt berechnet
-
+nur für trübe Getränke
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
 ''
-nur für Anisgetränke; einzeln oder als Summe von E 473 und
-474
-''
 
+einzeln oder als Summe von E 200, 202 und 203;
+in Kombination mit E 210, 211, 212 und 213 max. 250 mg/l;
+ausgedrückt als freie Säure
+''
+''
 einzeln oder als Summe von E 210, 211, 212 und 213;
 ausgedrückt als freie Säure
 ''
@@ -37291,6 +37469,13 @@ Bemerkungen
 817.022.31
 
 ''
+
+''
+''
+''
+''
+''
+''
 Obstwein, alkoholfrei
 ''
 ''
@@ -37316,15 +37501,14 @@ Obstwein, alkoholfrei
 
 ''
 ''
-''
-
-''
-''
-''
-''
 
 ''
 
+''
+''
+''
+''
+''
 ''
 32.02
 ''
@@ -37351,31 +37535,17 @@ Obstwein, alkoholfrei
 
 ''
 ''
-''
 
-''
-''
-''
-''
-
-''
-
-216
+215
 
 Lebensmittel
 
 Ziffer
 
-335
-
-331
-332
-333
-334
+Zusatzstoffverordnung
 
 301
 302
-330
 
 221
 222
@@ -37391,6 +37561,11 @@ Ziffer
 203
 220
 
+474
+900
+999
+–
+–
 –
 150a
 150b
@@ -37401,20 +37576,12 @@ Ziffer
 161b
 200
 
+473
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Natriumtartrate
-
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
-Weinsäure, L(+)-
 
 Natriumascorbat
 Calciumascorbat
-Citronensäure
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -37430,6 +37597,11 @@ Kaliumsorbat
 Calciumsorbat
 Schwefeldioxid
 
+Zuckerglyceride
+Dimethylpolysiloxan
+Quillajaextrakt
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
 Aromastoffe, natürliche
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
@@ -37440,18 +37612,12 @@ Paprikaextrakt, Capsanthin, Capsorubin
 Lutein
 Sorbinsäure
 
+Zuckerester von Speisefettsäuren
+
 Zusatzstoff
 
-2.5 g/l
-
-1 g/l
-1 g/l
-1 g/l
-2.5 g/l
-
 150 mg/l
 150 mg/l
-1 g/l
 
 80 mg/l
 80 mg/l
@@ -37474,21 +37640,20 @@ GHP
 GHP
 GHP
 GHP
+GHP
 200 mg/l
 200 mg/l
+
+5 g/l
+10 mg/l
+200 mg/l
+
+5 g/l
 
 Höchstmenge
 
 einzeln oder als Summe von E 300, 301 und 302; ausgedrückt als freie Säure
 ''
-''
-einzeln oder als Summe von E 330, 331, 332 und 333;
-ausgedrückt als freie Säure
-''
-''
-''
-einzeln oder als Summe von E 334, 335, 336 und 337;
-ausgedrückt als freie Säure
 ''
 
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
@@ -37504,10 +37669,24 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 
+als wasserfreier Extrakt berechnet
+
+nur für Anisgetränke; einzeln oder als Summe von E 473 und
+474
+''
+
 Bemerkungen
 
 817.022.31
 
+''
+
+''
+''
+''
+''
+
+''
 ''
 ''
 ''
@@ -37534,15 +37713,15 @@ Bier, alkoholfrei
 ''
 ''
 ''
+
 ''
-''
-''
-''
+
 ''
 ''
 ''
 ''
 
+''
 ''
 ''
 ''
@@ -37569,22 +37748,12 @@ Bier, alkoholfrei
 ''
 ''
 ''
-''
-''
-''
-''
-''
-''
-''
-''
 
-217
+216
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 221
 222
@@ -37596,20 +37765,13 @@ Zusatzstoffverordnung
 270
 300
 301
-330
-405
-414
-950
-951
-954
-955
-959
 
 211
 212
 213
 220
 
+335
 336
 337
 350
@@ -37621,7 +37783,36 @@ Zusatzstoffverordnung
 150d
 210
 
+331
+332
+333
+334
+
+330
+
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+200 mg/l
+200 mg/l
+200 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+GHP
+GHP
+GHP
+
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Schwefeldioxid
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -37633,20 +37824,30 @@ Kaliumhydrogensulfit
 Milchsäure
 Ascorbinsäure
 Natriumascorbat
-Citronensäure
-Propylenglycolalginat
-Gummi arabicum
-Acesulfam K
-Aspartam
-Saccharin
-Sucralose
-Neohesperidin DC
 
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Schwefeldioxid
+2.5 g/l
+2.5 g/l
+2.5 g/l
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+200 mg/l
 
+1 g/l
+1 g/l
+1 g/l
+2.5 g/l
+
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
+Weinsäure, L(+)–
+
+Natriumtartrate
 Kaliumtartrate
 Natriumkaliumtartrat
 Natriummalate
@@ -37658,44 +37859,13 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Benzoesäure
 
-Zusatzstoff
-
-20 mg/l
-20 mg/l
-20 mg/l
-20 mg/l
-20 mg/l
-20 mg/l
-20 mg/l
-GHP
-GHP
-GHP
-GHP
-100 mg/l
-GHP
-350 mg/l
-600 mg/l
-80 mg/l
-250 mg/l
-10 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-20 mg/l
-
-2.5 g/l
-2.5 g/l
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-200 mg/l
+1 g/l
 
 Höchstmenge
+
+Citronensäure
+
+Zusatzstoff
 
 nur für Fassbier; einzeln oder als Summe von E 210, 211,
 212 und 213; ausgedrückt als freie Säure
@@ -37712,6 +37882,14 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 
+einzeln oder als Summe von E 330, 331, 332 und 333;
+ausgedrückt als freie Säure
+''
+''
+''
+einzeln oder als Summe von E 334, 335, 336 und 337;
+ausgedrückt als freie Säure
+''
 ''
 ''
 
@@ -37719,110 +37897,41 @@ Bemerkungen
 
 817.022.31
 
-Lebensmittel
-
-Aspartam-Acesulfamsalz
-Sorbinsäure
-
-Kaliumsorbat
-Calciumsorbat
-Schwefeldioxid
-
-202
-203
-220
-
-Zusatzstoff
-
-962
-200
-
-E Nr.
-
-218
-
 ''
 221
-Natriumsulfit
 ''
 222
-Natriumhydrogensulfit
 ''
 223
-Natriummetabisulfit
 ''
 224
-Kaliummetabisulfit
 ''
 226
-Calciumsulfit
 ''
 227
-Calciumhydrogensulfit
 ''
 228
-Kaliumhydrogensulfit
 ''
 242
-Dimethyldicarbonat
 ''
 270
-Milchsäure
 ''
 300
-Ascorbinsäure
 Kaffee, Kaffee-Ersatzmittel
 Kaffee, Kaffee901
-Bienenwachs
 Ersatzmittel
 ''
-''
 902
-Candelillawachs
-''
 ''
 903
-Carnaubawachs
-''
 ''
 904
-Schellack
+''
+–
+–
 ''
 ''
 –
-Aromaextrakte
-''
-''
-–
-Aromastoffe, natürliche
-''
-''
-–
-Aromastoffe, naturidentische
-34
-Tee, Mate, Kräuter- und Früchtetee
-34.01 Tee, Mate, Kräuter- und 296
-Apfelsäure
-Früchtetee
-''
-''
-330
-Citronensäure
-''
-''
-334
-Weinsäure, L(+)''
-''
-–
-Aromaextrakte
-''
-''
-–
-Aromastoffe, natürliche
-''
-''
-–
-Aromastoffe, naturidentische
 
 ''
 ''
@@ -37837,34 +37946,67 @@ Aromastoffe, naturidentische
 33
 33.01
 
+217
+
 ''
 ''
-32.04 Wein und Schaumwein,
+''
+''
+''
+''
+
+''
+''
+''
+
+202
+203
+220
+
+330
+405
+414
+950
+951
+954
+955
+959
+962
+200
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Wein und Schaumwein,
 alkoholfrei
 ''
 ''
 ''
+
 ''
 ''
 ''
+''
+''
+''
+''
+''
+''
+32.04
+
+E Nr.
+
+Lebensmittel
 
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
-
-nur als Überzugmittel für Kaffeebohnen
-''
-''
-''
-auch für deren Extrakte
-''
-''
-nur für aromatisierte Tees und deren Extrakte
-''
-''
-auch für deren Extrakte
-''
-''
+Zusatzstoffverordnung
 
 GHP
 200 mg/kg
@@ -37872,12 +38014,82 @@ GHP
 GHP
 GHP
 GHP
+
+GHP
+
+Bienenwachs
+
+Candelillawachs
+Carnaubawachs
+Schellack
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+250 mg/l
 GHP
 GHP
+
+200 mg/l
+200 mg/l
+200 mg/l
+
 GHP
+100 mg/l
 GHP
-GHP
-GHP
+350 mg/l
+600 mg/l
+80 mg/l
+250 mg/l
+10 mg/l
+350 mg/l
+200 mg/l
+
+Höchstmenge
+
+Natriumsulfit
+Natriumhydrogensulfit
+Natriummetabisulfit
+Kaliummetabisulfit
+Calciumsulfit
+Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Dimethyldicarbonat
+Milchsäure
+Ascorbinsäure
+
+Kaliumsorbat
+Calciumsorbat
+Schwefeldioxid
+
+Citronensäure
+Propylenglycolalginat
+Gummi arabicum
+Acesulfam K
+Aspartam
+Saccharin
+Sucralose
+Neohesperidin DC
+Aspartam-Acesulfamsalz
+Sorbinsäure
+
+Zusatzstoff
+
+''
+''
+''
+auch für deren Extrakte
+''
+''
+
+nur als Überzugmittel für Kaffeebohnen
 
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 ''
@@ -37895,31 +38107,9 @@ zugesetzte Menge, Restmenge nicht nachweisbar
 
 Bemerkungen
 
-GHP
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-250 mg/l
-GHP
-GHP
-
-200 mg/l
-200 mg/l
-200 mg/l
-
-350 mg/l
-200 mg/l
-
-Höchstmenge
-
 817.022.31
 
-219
+218
 
 ''
 
@@ -37928,26 +38118,24 @@ Höchstmenge
 ''
 
 ''
-
-''
-
-''
-
-210 mg/l
 
 260 mg/l
 
-''
-
-''
+200 mg/l
+200 mg/l
+400 mg/l
 
 Kaliumsorbat
 Calciumsorbat
 Schwefeldioxid
 
-200 mg/l
-200 mg/l
-400 mg/l
+''
+''
+''
+
+''
+''
+''
 
 202
 203
@@ -37956,6 +38144,14 @@ Schwefeldioxid
 ''
 ''
 ''
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+200 mg/l
 
 817.022.31
 
@@ -37970,56 +38166,73 @@ SO2
 nur für Weiss-, Rosé-, Schaum- und Perlwein mit Restzuckergehalt min. 5 g/l; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
-nur für Rotwein mit Restzuckergehalt min. 5 g/l, Weiss-,
-Rosé-, Schaum- und Perlwein mit Restzuckergehalt weniger
-als 5 g/l; einzeln oder als Summe von E 220, 221, 222, 223,
-224, 226, 227 und 228; ausgedrückt als SO2
 
-''
-''
-''
-
-''
-
-''
-''
-''
+nur für Likörweine
 
 GHP
 
 Bemerkungen
 
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-200 mg/l
-
-Raucharomen
+''
+''
+auch für deren Extrakte
+''
+''
+''
 
 Höchstmenge
 
-nur für Likörweine
-
-–
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
 
 Zusatzstoff
 
-GHP
-
-''
-
-''
+nur für aromatisierte Tees und deren Extrakte
 
 E Nr.
 
+GHP
+
+Lebensmittel
+
+34
+Tee, Mate, Kräuter- und Früchtetee
+34.01 Tee, Mate, Kräuter- und 296
+Apfelsäure
+Früchtetee
+''
+''
+330
+Citronensäure
+''
+''
+334
+Weinsäure, L(+)–
+''
+''
+–
+Aromaextrakte
+–
+Aromastoffe, natürliche
+''
+''
+''
+''
+–
+Aromastoffe, naturidentische
+''
+''
+–
+Raucharomen
 35
 Wein und weinhaltige Getränke
-35.01 Wein, Schaum- und
 150a
 Einfaches Zuckerkulör
+35.01 Wein, Schaum- und
 Perlwein, Likörwein,
 Sauser, Traubensaft/
 Traubenmost im Gärstadium pasteurisiert
@@ -38052,53 +38265,57 @@ Gold
 200
 Sorbinsäure
 
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+219
+
 Lebensmittel
 
 Ziffer
 
 Zusatzstoffverordnung
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-220
-
-Lebensmittel
-
-Ziffer
 
 ''
 
@@ -38118,9 +38335,9 @@ Ziffer
 
 ''
 
-E Nr.
+''
 
-Lebensmittel und Gebrauchsgegenstände
+E Nr.
 
 ''
 
@@ -38135,6 +38352,8 @@ Natriumhydrogensulfit
 ''
 
 Natriumsulfit
+
+''
 
 ''
 
@@ -38160,8 +38379,20 @@ Zusatzstoff
 
 160 mg/l
 
+210 mg/l
+
 Höchstmenge
 
+nur für Rotwein mit Restzuckergehalt min. 5 g/l, Weiss-,
+Rosé-, Schaum- und Perlwein mit Restzuckergehalt weniger
+als 5 g/l; einzeln oder als Summe von E 220, 221, 222, 223,
+224, 226, 227 und 228; ausgedrückt als SO2
+nur für Rotwein mit Restzuckergehalt weniger als 5 g/l;
+einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
+227 und 228; ausgedrückt als SO2
+nur für Sauser, Traubensaft oder Traubenmost im Gärstadium
+pasteurisiert; einzeln oder als Summe von E 220, 221, 222,
+223, 224, 226, 227 und 228; ausgedrückt als SO2
 nur für natürlichen Süsswein; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
@@ -38184,13 +38415,6 @@ SO2
 nur für Weiss-, Rosé-, Schaum- und Perlwein mit Restzuckergehalt min. 5 g/l; einzeln oder als Summe von
 E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als
 SO2
-
-nur für Rotwein mit Restzuckergehalt weniger als 5 g/l;
-einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
-227 und 228; ausgedrückt als SO2
-nur für Sauser, Traubensaft oder Traubenmost im Gärstadium
-pasteurisiert; einzeln oder als Summe von E 220, 221, 222,
-223, 224, 226, 227 und 228; ausgedrückt als SO2
 
 Bemerkungen
 
@@ -38236,13 +38460,11 @@ Bemerkungen
 
 ''
 
-221
+220
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 ''
 
@@ -38265,6 +38487,8 @@ Zusatzstoffverordnung
 ''
 
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -38387,11 +38611,13 @@ Bemerkungen
 
 ''
 
-222
+221
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 ''
 
@@ -38414,8 +38640,6 @@ Ziffer
 ''
 
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -38546,13 +38770,11 @@ Bemerkungen
 ''
 ''
 
-223
+222
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 242
 296
@@ -38580,11 +38802,14 @@ Zusatzstoffverordnung
 
 E Nr.
 
+Lebensmittel und Gebrauchsgegenstände
+
 Dimethyldicarbonat
 Apfelsäure
 Ascorbinsäure
 Citronensäure
-Weinsäure, L(+)Kaliumtartrate
+Weinsäure, L(+)–
+Kaliumtartrate
 Metaweinsäure
 
 ''
@@ -38605,7 +38830,7 @@ Kaliumhydrogensulfit
 
 Zusatzstoff
 
-250 mg/l
+200 mg/l
 2.5 g/l
 150 mg/l
 1 g/l
@@ -38708,11 +38933,13 @@ Weinhaltige Getränke
 
 ''
 
-224
+223
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 110
 
@@ -38736,8 +38963,6 @@ Ziffer
 100
 
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Gelborange S
 
@@ -38863,13 +39088,11 @@ Bemerkungen
 
 ''
 
-225
+224
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 131
 
@@ -38894,6 +39117,8 @@ Zusatzstoffverordnung
 ''
 
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Patentblau V
 
@@ -38961,7 +39186,7 @@ ausgenommen Bitter soda, Bitter vino, Americano, Sangria,
 Clarea und Zurra; einzeln oder als Summe von E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f und 161b
-nur für aomatisierten Wein; ohne Bitter vino und Americano
+nur für aromatisierten Wein; ohne Bitter vino und Americano
 nur für Bitter soda, Bitter vino und Americano; einzeln oder
 als Summe von E 100, 101, 102, 104, 110, 120, 122, 123,
 124 und 129; E 110 und 129; in Americano nicht zugelassen
@@ -39036,11 +39261,13 @@ Bemerkungen
 ''
 ''
 
-226
+225
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 160e
 160f
@@ -39071,43 +39298,19 @@ Ziffer
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
-
-Apocarotinal
-Apocarotinsäureester
-Lutein
-
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
-
-Carotine
-
-Braun HT
-
-Pflanzenkohle
-
-Einfaches Zuckerkulör
-Sulfitlaugen-Zuckerkulör
-Ammoniak-Zuckerkulör
-Ammonsulfit-Zuckerkulör
-Brillantschwarz BN
-
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-Grün S
-
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-
-Zusatzstoff
-
 200 mg/l
 200 mg/l
 200 mg/l
 
 GHP
 200 mg/l
+
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
+Apocarotinal
+Apocarotinsäureester
+Lutein
 
 GHP
 
@@ -39130,6 +39333,28 @@ GHP
 GHP
 
 Höchstmenge
+
+Carotine
+
+Braun HT
+
+Pflanzenkohle
+
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+Ammoniak-Zuckerkulör
+Ammonsulfit-Zuckerkulör
+Brillantschwarz BN
+
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
+Grün S
+
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+
+Zusatzstoff
 
 ausgenommen Bitter soda, Bitter vino, Americano, Sangria,
 Clarea und Zurra; einzeln oder als Summe von E 100, 102,
@@ -39174,21 +39399,29 @@ Bemerkungen
 ''
 
 ''
+202
+Kaliumsorbat
+''
+203
+Calciumsorbat
+–
+alle Zusatzstoffe gemäss Anhang 3
 ''
 ''
-''
-
+–
+Aromaextrakte
 ''
 –
 Aromastoffe, natürliche
-''
 –
 Aromastoffe, naturidentische
+''
 Obst- und Fruchtwein, Honigwein und ähnliche Getränke
 Obstwein (auch ver100
 Kurkumin
 dünnt), Fruchtwein,
-Kernobstsaft im Gärstadium, Getränke aus Obstoder Fruchtwein
+Kernobstsaft im Gärstadium, Getränke aus
+Obst- oder Fruchtwein
 ''
 101
 Riboflavine
@@ -39204,6 +39437,8 @@ Tartrazin
 ''
 
 ''
+
+''
 ''
 ''
 
@@ -39211,7 +39446,6 @@ Tartrazin
 ''
 ''
 ''
-
 ''
 ''
 36
@@ -39222,22 +39456,21 @@ Tartrazin
 
 ''
 
-227
+''
+
+226
 
 ''
 ''
 
 ''
+
+122
 
 120
 
 104
 110
-
-202
-203
-–
-–
 
 171
 172
@@ -39247,15 +39480,12 @@ Tartrazin
 
 163
 
+Azorubin
+
 Cochenille
 
 Chinolingelb
 Gelborange S
-
-Kaliumsorbat
-Calciumsorbat
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
 
 Titandioxid
 Eisenoxide und -hydroxide
@@ -39283,21 +39513,22 @@ Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 200 mg/l
 
 200 mg/l
-200 mg/l
 
-GHP
 200 mg/l
-
 200 mg/l
 
 GHP
-GHP
+200 mg/l
 
+200 mg/l
+
+GHP
+GHP
 GHP
 
 200 mg/l
@@ -39326,6 +39557,7 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 nur für Getränke aus Obst- oder Fruchtwein; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
+''
 
 nur für Getränke aus Obst- oder Fruchtwein; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -39352,7 +39584,6 @@ Bemerkungen
 ''
 ''
 ''
-''
 
 ''
 ''
@@ -39374,17 +39605,6 @@ Bemerkungen
 
 ''
 ''
-
-''
-''
-''
-''
-''
-''
-
-''
-''
-
 ''
 
 ''
@@ -39397,20 +39617,35 @@ Bemerkungen
 ''
 
 ''
+
+''
+''
+''
 ''
 ''
 
 ''
 ''
 
-228
+''
+''
+''
+
+''
+''
+''
+
+227
 
 Lebensmittel
 
 Ziffer
 
+Zusatzstoffverordnung
+
 160e
 160f
+161b
 
 160a
 160c
@@ -39430,7 +39665,6 @@ Ziffer
 140
 141
 
-122
 124
 129
 131
@@ -39439,10 +39673,9 @@ Ziffer
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
-
 Apocarotinal
 Apocarotinsäureester
+Lutein
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -39457,20 +39690,15 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
+GHP
+GHP
+
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
 Grün S
 
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-Brillantblau FCF
-
-Zusatzstoff
-
+200 mg/l
 200 mg/l
 200 mg/l
 
@@ -39489,10 +39717,6 @@ GHP
 
 200 mg/l
 
-GHP
-GHP
-
-200 mg/l
 200 mg/l
 200 mg/l
 200 mg/l
@@ -39501,11 +39725,22 @@ GHP
 
 Höchstmenge
 
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
+Brillantblau FCF
+
+Zusatzstoff
+
 nur für Getränke aus Obst- oder Fruchtwein; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 ''
 ''
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 
 nur für Getränke aus Obst- oder Fruchtwein; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -39519,7 +39754,6 @@ nur für Getränke aus Obst- oder Fruchtwein; einzeln oder als
 Summe von E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f und 161b
 
-''
 ''
 ''
 ''
@@ -39535,22 +39769,6 @@ Bemerkungen
 817.022.31
 
 ''
-
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
 ''
 ''
 ''
@@ -39559,23 +39777,7 @@ Bemerkungen
 
 ''
 ''
-''
 
-''
-''
-''
-
-''
-
-''
-''
-''
-''
-''
-''
-
-''
-''
 ''
 
 ''
@@ -39595,18 +39797,49 @@ Bemerkungen
 ''
 ''
 ''
+''
 
-229
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+228
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
 331
 332
 333
+334
 
 301
 302
@@ -39622,9 +39855,10 @@ Zusatzstoffverordnung
 296
 300
 
+220
+
 202
 203
-220
 
 162
 163
@@ -39633,17 +39867,19 @@ Zusatzstoffverordnung
 172
 200
 
-161b
-
 E Nr.
 
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
+Lebensmittel und Gebrauchsgegenstände
 
-Natriumascorbat
-Calciumascorbat
-Citronensäure
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+GHP
+150 mg/l
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -39655,55 +39891,25 @@ Kaliumhydrogensulfit
 Apfelsäure
 Ascorbinsäure
 
-Kaliumsorbat
-Calciumsorbat
-Schwefeldioxid
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
+Weinsäure, L(+)–
 
-Beetenrot
-Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Sorbinsäure
-
-Lutein
-
-Zusatzstoff
-
+Natriumascorbat
+Calciumascorbat
+Citronensäure
 1 g/l
 1 g/l
 1 g/l
+2.5 g/l
 
 150 mg/l
 150 mg/l
 1 g/l
 
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-GHP
-150 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-
-GHP
-GHP
-GHP
-GHP
-GHP
-200 mg/l
-
-200 mg/l
-
-Höchstmenge
-
-einzeln oder als Summe von E 300, 301 und 302; ausgedrückt als freie Säure; für Getränke aus Obst- oder Fruchtwein gemäss GHP
+einzeln oder als Summe von E 300, 301 und 302; ausgedrückt als freie Säure; für Getränke aus Obst- oder
+Fruchtwein gemäss GHP
 ''
 ''
 einzeln oder als Summe von E 330, 331, 332 und 333;
@@ -39712,18 +39918,10 @@ Fruchtwein gemäss GHP
 ''
 ''
 ''
+einzeln oder als Summe von E 334, 335, 336 und 337;
+ausgedrückt als freie Säure; für Getränke aus Obst- oder
+Fruchtwein gemäss GHP
 
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
-nur für Getränke aus Obst- oder Fruchtwein
-''
-''
-''
-''
-einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
-''
-''
 einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 227 und 228; ausgedrückt als SO2
 ''
@@ -39734,11 +39932,78 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 
+200 mg/l
+200 mg/l
+200 mg/l
+
+Kaliumsorbat
+Calciumsorbat
+
+Schwefeldioxid
+
 Bemerkungen
+
+nur für Getränke aus Obst- oder Fruchtwein
+''
+''
+''
+''
+einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
+''
+''
+
+Höchstmenge
+
+GHP
+GHP
+GHP
+GHP
+GHP
+200 mg/l
+
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Sorbinsäure
+
+Zusatzstoff
 
 817.022.31
 
 ''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Honigwein
+''
 
 ''
 ''
@@ -39769,44 +40034,17 @@ Bemerkungen
 ''
 ''
 ''
-
+''
+36.02
 ''
 
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-230
+229
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 474
 950
@@ -39819,6 +40057,9 @@ Ziffer
 –
 –
 –
+–
+101
+140
 
 451
 452
@@ -39838,11 +40079,7 @@ Ziffer
 337
 338
 
-334
-
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Zuckerglyceride
 Acesulfam K
@@ -39855,6 +40092,9 @@ Aspartam-Acesulfamsalz
 alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Riboflavine
+Chlorophylle, Chlorophylline
 
 Triphosphate
 Polyphosphate
@@ -39874,10 +40114,11 @@ Kaliumtartrate
 Natriumkaliumtartrat
 Orthophosphorsäure
 
-Weinsäure, L(+)-
-
 Zusatzstoff
 
+GHP
+GHP
+GHP
 GHP
 GHP
 
@@ -39908,8 +40149,6 @@ GHP
 2.5 g/l
 1 g/l
 
-2.5 g/l
-
 Höchstmenge
 
 nur für Getränke aus Obst- oder Fruchtwein; einzeln oder als
@@ -39930,10 +40169,8 @@ nur für Getränke aus Obst- oder Fruchtwein
 ''
 ''
 ''
+''
 
-einzeln oder als Summe von E 334, 335, 336 und 337;
-ausgedrückt als freie Säure; für Getränke aus Obst- oder
-Fruchtwein gemäss GHP
 ''
 ''
 ''
@@ -39950,8 +40187,40 @@ Bemerkungen
 817.022.31
 
 ''
-Honigwein
+
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
 ''
 
 ''
@@ -39983,52 +40252,21 @@ Honigwein
 
 ''
 ''
-
-''
-36.02
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 ''
 
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-
-231
+230
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
 339
 340
+341
+343
+450
 
 221
 222
@@ -40057,17 +40295,17 @@ Zusatzstoffverordnung
 172
 200
 
-–
-101
-140
 141
 
 E Nr.
 
-Höchstmenge
+Lebensmittel und Gebrauchsgegenstände
 
 Natriumphosphate
 Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Diphosphate
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -40082,57 +40320,60 @@ Kaliumsorbat
 Calciumsorbat
 Schwefeldioxid
 
-1 g/l
-1 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-1 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-
-Aromastoffe, naturidentische
-GHP
-Riboflavine
-GHP
-Chlorophylle, Chlorophylline
-GHP
-Kupferhaltige Komplexe der ChlorophylleGHP
-und Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 Einfaches Zuckerkulör
-GHP
 Sulfitlaugen-Zuckerkulör
-GHP
 Ammoniak-Zuckerkulör
-GHP
 Ammonsulfit-Zuckerkulör
-GHP
 Pflanzenkohle
-GHP
 Carotine
-GHP
-Paprikaextrakt, Capsanthin, Capsorubin GHP
+Paprikaextrakt, Capsanthin, Capsorubin
 Beetenrot
-GHP
 Anthocyane
-GHP
 Calciumcarbonat
-GHP
 Titandioxid
-GHP
 Eisenoxide und -hydroxide
-GHP
 Sorbinsäure
-200 mg/l
 
 Zusatzstoff
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+1 g/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+200 mg/l
+
+GHP
+
+Höchstmenge
 
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 ''
@@ -40150,7 +40391,8 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
 ''
-
+''
+''
 ''
 
 Bemerkungen
@@ -40162,9 +40404,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-''
 Bier
 Bier
 ''
@@ -40185,8 +40424,7 @@ Bier
 ''
 
 ''
-''
-''
+
 ''
 ''
 ''
@@ -40211,11 +40449,17 @@ Bier
 
 ''
 
-232
+''
+
+231
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
+
+''
 
 223
 
@@ -40226,6 +40470,8 @@ Ziffer
 ''
 
 221
+
+''
 
 Natriummetabisulfit
 
@@ -40253,9 +40499,6 @@ Schwefeldioxid
 
 ''
 
-Calciumphosphate
-Magnesiumphosphate
-Diphosphate
 Triphosphate
 Polyphosphate
 Zuckerester von Speisefettsäuren
@@ -40264,9 +40507,6 @@ alle Zusatzstoffe gemäss Anhang 3
 
 Zusatzstoff
 
-341
-343
-450
 451
 452
 473
@@ -40275,10 +40515,6 @@ Zusatzstoff
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
-
-50 mg/l
-
 20 mg/l
 
 50 mg/l
@@ -40289,15 +40525,16 @@ Lebensmittel und Gebrauchsgegenstände
 
 20 mg/l
 
+50 mg/l
+
+20 mg/l
+
 GHP
 GHP
 GHP
 GHP
 50 mg/l
 
-1 g/l
-1 g/l
-1 g/l
 1 g/l
 1 g/l
 5 g/l
@@ -40305,23 +40542,31 @@ GHP
 
 Höchstmenge
 
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
+ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 
-''
-''
-''
 ''
 ''
 einzeln oder als Summe von E 473 und 474
@@ -40348,7 +40593,6 @@ Bemerkungen
 ''
 
 ''
-
 ''
 ''
 ''
@@ -40380,14 +40624,17 @@ Bemerkungen
 ''
 ''
 ''
+''
 
-233
+''
+
+232
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+951
 
 270
 300
@@ -40395,6 +40642,7 @@ Zusatzstoffverordnung
 330
 405
 414
+950
 
 ''
 
@@ -40412,9 +40660,11 @@ Zusatzstoffverordnung
 
 224
 
-''
-
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Aspartam
 
 Milchsäure
 Ascorbinsäure
@@ -40422,6 +40672,7 @@ Natriumascorbat
 Citronensäure
 Propylenglycolalginat
 Gummi arabicum
+Acesulfam K
 
 ''
 
@@ -40439,9 +40690,9 @@ Calciumsulfit
 
 Kaliummetabisulfit
 
-''
-
 Zusatzstoff
+
+600 mg/l
 
 GHP
 GHP
@@ -40449,6 +40700,7 @@ GHP
 GHP
 100 mg/l
 GHP
+350 mg/l
 
 20 mg/l
 
@@ -40465,27 +40717,35 @@ GHP
 20 mg/l
 
 50 mg/l
-
-20 mg/l
 
 Höchstmenge
 
+nur für Bier mit Mindestsäuregehalt von
+30 Milliäquivalenten (ausgedrückt in NaOH), dunkles Bier,
+Bier mit max. 1,2 %vol. Alkohol
+''
+
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
+nur für Bier mit Nachgärung im Fass; einzeln oder als
+Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
+ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
-ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
+nur für Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
-nur für Bier mit Nachgärung im Fass; einzeln oder als Summe von E 220, 221, 222, 223, 224, 226, 227 und 228; ausgedrückt als SO2
 ausgenommen Bier mit Nachgärung im Fass; einzeln oder als
 Summe von E 220, 221, 222, 223, 224, 226, 227 und 228;
 ausgedrückt als SO2
@@ -40494,7 +40754,18 @@ Bemerkungen
 
 817.022.31
 
-234
+''
+''
+''
+''
+''
+
+''
+''
+Spirituosen
+Spirituosen
+
+''
 
 ''
 ''
@@ -40508,6 +40779,24 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+38
+38.01
+
+''
 
 ''
 ''
@@ -40521,6 +40810,23 @@ Bemerkungen
 ''
 ''
 ''
+''
+
+''
+''
+''
+
+233
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+142
+150a
+150b
 
 102
 104
@@ -40534,106 +40840,7 @@ Bemerkungen
 132
 133
 140
-
-101
-
-–
-–
-
-''
-
-''
-''
-
-''
-''
-
-951
-954
-955
-959
-962
-–
-
-''
-
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-
-950
-
-100
-
-''
-
-''
-
-E Nr.
-
-38
-Spirituosen
-38.01 Spirituosen
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-Tartrazin
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Amaranth
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-
-Riboflavine
-
-Kurkumin
-
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-
-Aspartam
-Saccharin
-Sucralose
-Neohesperidin DC
-Aspartam-Acesulfamsalz
-Aromaextrakte
-
-Acesulfam K
-
-Zusatzstoff
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-30 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-GHP
+141
 
 GHP
 
@@ -40642,16 +40849,80 @@ GHP
 GHP
 GHP
 
-600 mg/l
 80 mg/l
 250 mg/l
 10 mg/l
 350 mg/l
 GHP
 
-350 mg/l
-
 Höchstmenge
+
+Tartrazin
+200 mg/l
+Chinolingelb
+200 mg/l
+Gelborange S
+200 mg/l
+Cochenille
+200 mg/l
+Azorubin
+200 mg/l
+Amaranth
+30 mg/l
+Ponceau 4R
+200 mg/l
+Allurarot AC
+200 mg/l
+Patentblau V
+200 mg/l
+200 mg/l
+Indigotin
+Brillantblau FCF
+200 mg/l
+Chlorophylle, Chlorophylline
+GHP
+Kupferhaltige Komplexe der ChlorophylleGHP
+und Chlorophylline
+Grün S
+200 mg/l
+GHP
+Einfaches Zuckerkulör
+Sulfitlaugen-Zuckerkulör
+GHP
+
+Riboflavine
+
+Kurkumin
+
+100
+
+101
+
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+
+Saccharin
+Sucralose
+Neohesperidin DC
+Aspartam-Acesulfamsalz
+Aromaextrakte
+
+Zusatzstoff
+
+–
+–
+
+954
+955
+959
+962
+–
+
+E Nr.
+
+''
+ausgenommen Obstbrand, Obstspirituose und Absinth
+''
 
 ausgenommen Whisky, Getreidespirituosen, Branntwein,
 Rum, Weinbrand, Tresterbrand, Obstbrand, Obstspirituosen,
@@ -40673,11 +40944,8 @@ Grappa und Absinth
 ''
 ''
 ''
-
-nur für Bier mit Mindestsäuregehalt von
-30 Milliäquivalenten (ausgedrückt in NaOH), dunkles Bier,
-Bier mit max. 1,2 %vol. Alkohol
 ''
+
 ''
 ''
 ''
@@ -40692,11 +40960,6 @@ Bemerkungen
 817.022.31
 
 ''
-
-''
-''
-''
-''
 ''
 ''
 
@@ -40723,11 +40986,6 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-
-''
-''
 ''
 ''
 ''
@@ -40736,16 +40994,7 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
 
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 ''
@@ -40756,19 +41005,38 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+''
+''
+''
+''
+''
+''
 
-235
+''
+''
+''
+''
+''
+''
+''
+''
+
+234
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
 339
 340
 341
 343
+405
+416
+420
+421
 
 160d
 160e
@@ -40789,23 +41057,35 @@ Zusatzstoffverordnung
 160b
 160c
 
-142
-150a
-150b
 150c
 150d
 151
 
-141
-
 E Nr.
 
-Höchstmenge
+Lebensmittel und Gebrauchsgegenstände
 
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+10 g/l
+10 g/l
+GHP
+GHP
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+1 g/l
 
 Lycopin
 Apocarotinal
@@ -40820,29 +41100,14 @@ Silber
 Gold
 Orthophosphorsäure
 
-Pflanzenkohle
-Braun HT
-Carotine
-Annatto, Bixin, Norbixin
-Paprikaextrakt, Capsanthin, Capsorubin
-
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-1 g/l
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+Magnesiumphosphate
+Propylenglycolalginat
+Karayagummi
+Sorbit, Sorbitsirup
+Mannit
 
 GHP
 200 mg/l
@@ -40850,26 +41115,24 @@ GHP
 10 mg/l
 GHP
 
-Kupferhaltige Komplexe der ChlorophylleGHP
-und Chlorophylline
-Grün S
+GHP
+GHP
 200 mg/l
-Einfaches Zuckerkulör
-GHP
-Sulfitlaugen-Zuckerkulör
-GHP
+
+Höchstmenge
+
+Pflanzenkohle
+Braun HT
+Carotine
+Annatto, Bixin, Norbixin
+Paprikaextrakt, Capsanthin, Capsorubin
+
 Ammoniak-Zuckerkulör
-GHP
 Ammonsulfit-Zuckerkulör
-GHP
 Brillantschwarz BN
-200 mg/l
 
 Zusatzstoff
 
-''
-ausgenommen Obstbrand, Obstspirituose und Absinth
-''
 ''
 ''
 ausgenommen Whisky, Getreidespirituosen, Branntwein,
@@ -40899,80 +41162,49 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 ''
 ''
 ''
-
+nur für emulgierte Liköre
+nur für Eierlikör und Likör mit Eizusatz
+nur für Liköre; nur für andere Zwecke als zur Süssung
 ''
 
 Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-–
-Aromastoffe, natürliche
-''
-–
-Aromastoffe, naturidentische
-Übrige alkoholhaltige Getränke
-
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-39
-
-236
+235
 
 ''
 ''
 
-482
-953
-965
-966
-967
-968
-–
-–
+''
+''
 
-451
-452
-473
-474
-475
-481
+101
+102
 
-445
-450
+Riboflavine
+Tartrazin
+
+GHP
+200 mg/l
+
+GHP
+GHP
+
+8 g/l
+GHP
+GHP
+GHP
+GHP
+GHP
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
+
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b
 
 Calciumstearoyl-2-lactylat
 Isomalt
@@ -40983,6 +41215,41 @@ Erythrit
 alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 
+1 g/l
+1 g/l
+5 g/l
+5 g/l
+5 g/l
+8 g/l
+
+200 mg/l
+
+''
+–
+Aromastoffe, natürliche
+''
+–
+Aromastoffe, naturidentische
+Übrige alkoholhaltige Getränke
+Übrige alkoholhaltige
+100
+Kurkumin
+Getränke
+
+''
+''
+39
+39.01
+
+482
+953
+965
+966
+967
+968
+–
+–
+
 Triphosphate
 Polyphosphate
 Zuckerester von Speisefettsäuren
@@ -40990,88 +41257,67 @@ Zuckerglyceride
 Polyglycerinester von Speisefettsäuren
 Natriumstearoyl-2-lactylat
 
-Glycerinester aus Wurzelharz
-Diphosphate
-
-Propylenglycolalginat
-Karayagummi
-Sorbit, Sorbitsirup
-Mannit
-Saccharoseacetatisobutyrat
-
-''
-''
-
-405
-416
-420
-421
-444
-
-''
-''
-''
-''
-''
-
-Zusatzstoff
-
-''
-''
-''
-''
-''
-
-E Nr.
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-GHP
-GHP
-
-GHP
-
-8 g/l
-GHP
-GHP
-GHP
-GHP
-GHP
-
-1 g/l
-1 g/l
-5 g/l
-5 g/l
-5 g/l
-8 g/l
-
-100 mg/l
-1 g/l
-
-10 g/l
-10 g/l
-GHP
-GHP
-300 mg/l
-
-Höchstmenge
-
 nur für Obstspirituosen, Wodka, Spirituosen mit Wachholder,
 Gin (die organoleptischen Merkmale des Wachholders
-müssen warhnehmbar bleiben), Liköre, Aperitif, Bitter,
+müssen wahrnehmbar bleiben), Liköre, Aperitif, Bitter,
 Kümmel (Kümmelgeschmack muss dabei vorherrschend
 sein)
 ''
 ''
 
-nur für emulgierte Liköre
-nur für Eierlikör und Likör mit Eizusatz
-nur für Liköre; nur für andere Zwecke als zur Süssung
 ''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+451
+452
+473
+474
+475
+481
+
+GHP
+
+''
+''
+''
+''
+''
+''
+
+100 mg/l
+1 g/l
+
+''
+''
+''
+''
+''
+''
+
+445
+450
+
+Glycerinester aus Wurzelharz
+Diphosphate
+
+''
+''
+
 nur für trübe Spirituosen mit einem Alkoholgehalt von
 weniger als 15 %
 nur für trübe Spirituosen
@@ -41093,8 +41339,40 @@ nur für Liköre; nur für andere Zwecke als zur Süssung
 
 Bemerkungen
 
+300 mg/l
+
+Höchstmenge
+
 817.022.31
 
+Saccharoseacetatisobutyrat
+
+''
+''
+
+444
+
+''
+
+Zusatzstoff
+
+''
+
+E Nr.
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+''
+''
+''
+''
+''
+''
+
 ''
 ''
 ''
@@ -41111,25 +41389,11 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-''
-''
-
 ''
 
 ''
 ''
 ''
-''
-''
-
-''
-
-237
 
 ''
 ''
@@ -41144,8 +41408,34 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+236
+
+Lebensmittel
+
+Ziffer
+
+160a
+160b
+160c
 
 153
+155
 
 150a
 150b
@@ -41169,27 +41459,9 @@ Bemerkungen
 123
 124
 
-101
-102
-
-''
-''
-
-''
-''
-
 E Nr.
 
-100
-
-Lebensmittel
-
-39.01 Übrige alkoholhaltige
-Getränke
-
-Ziffer
-
-Zusatzstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 200 mg/l
 200 mg/l
@@ -41198,14 +41470,14 @@ Zusatzstoffverordnung
 30 mg/l
 200 mg/l
 
-GHP
-200 mg/l
-
-200 mg/l
-
 Höchstmenge
 
+Carotine
+Annatto, Bixin, Norbixin
+Paprikaextrakt, Capsanthin, Capsorubin
+
 Pflanzenkohle
+Braun HT
 
 Einfaches Zuckerkulör
 Sulfitlaugen-Zuckerkulör
@@ -41214,6 +41486,11 @@ Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
 GHP
+10 mg/l
+GHP
+
+GHP
+200 mg/l
 
 GHP
 GHP
@@ -41229,8 +41506,8 @@ Indigotin
 200 mg/l
 Brillantblau FCF
 200 mg/l
-Chlorophylle, Chlorophylline
 GHP
+Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der ChlorophylleGHP
 und Chlorophylline
 Grün S
@@ -41242,11 +41519,6 @@ Cochenille
 Azorubin
 Amaranth
 Ponceau 4R
-
-Riboflavine
-Tartrazin
-
-Kurkumin
 
 Zusatzstoff
 
@@ -41261,10 +41533,6 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
-''
-''
-''
-''
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -41274,9 +41542,10 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 ''
 ''
 
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
+''
+''
+''
+''
 
 Bemerkungen
 
@@ -41288,6 +41557,35 @@ Bemerkungen
 ''
 ''
 ''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
 
 ''
 ''
@@ -41314,21 +41612,6 @@ Bemerkungen
 ''
 ''
 ''
-
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 
@@ -41336,23 +41619,17 @@ Bemerkungen
 ''
 ''
 
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-
-238
+237
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
+
+339
+340
+341
 
 221
 222
@@ -41360,6 +41637,8 @@ Ziffer
 224
 226
 227
+228
+338
 
 211
 212
@@ -41380,16 +41659,36 @@ Ziffer
 172
 200
 
-160a
-160b
-160c
 160d
-
-155
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
+Natriumphosphate
+Kaliumphosphate
+Calciumphosphate
+
+1 g/l
+1 g/l
+1 g/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+1 g/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Schwefeldioxid
 
 Natriumsulfit
 Natriumhydrogensulfit
@@ -41397,11 +41696,26 @@ Natriummetabisulfit
 Kaliummetabisulfit
 Calciumsulfit
 Calciumhydrogensulfit
+Kaliumhydrogensulfit
+Orthophosphorsäure
 
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
-Schwefeldioxid
+200 mg/l
+200 mg/l
+200 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+GHP
+GHP
+GHP
+GHP
+GHP
+200 mg/l
+
+200 mg/l
+
+Höchstmenge
 
 Kaliumsorbat
 Calciumsorbat
@@ -41417,49 +41731,9 @@ Titandioxid
 Eisenoxide und -hydroxide
 Sorbinsäure
 
-Carotine
-Annatto, Bixin, Norbixin
-Paprikaextrakt, Capsanthin, Capsorubin
 Lycopin
 
-Braun HT
-
 Zusatzstoff
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-GHP
-GHP
-GHP
-GHP
-GHP
-200 mg/l
-
-GHP
-10 mg/l
-GHP
-200 mg/l
-
-200 mg/l
-
-Höchstmenge
 
 einzeln oder als Summe von E 200, 202 und 203; ausgedrückt als freie Säure
 ''
@@ -41477,10 +41751,9 @@ einzeln oder als Summe von E 220, 221, 222, 223, 224, 226,
 ''
 ''
 ''
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b
+''
+einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
+451 und 452; ausgedrückt als P2O5
 ''
 ''
 ''
@@ -41488,17 +41761,14 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+''
+''
+''
 
 Bemerkungen
 
 817.022.31
 
-''
-''
-
-''
-''
-''
 ''
 ''
 
@@ -41524,13 +41794,16 @@ Bemerkungen
 ''
 ''
 Speziallebensmittel
-
+Speziallebensmittel
+allgemein (ohne die
+spezifisch genannten)
 ''
 ''
 
 ''
 ''
 ''
+
 ''
 ''
 
@@ -41556,80 +41829,44 @@ Speziallebensmittel
 ''
 ''
 40
+40.01
 
-239
+''
+''
+''
+
+238
+
+''
+''
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+150a
+150b
+150c
 
-451
-452
-473
-474
-481
-482
-950
-951
-952
-954
-955
-959
-962
-–
-–
-–
-–
-–
+140
+141
 
-445
-450
+GHP
 
-339
-340
-341
-343
-444
+Chlorophylle, Chlorophylline
+GHP
+Kupferhaltige Komplexe der ChlorophylleGHP
+und Chlorophylline
+Einfaches Zuckerkulör
+GHP
+Sulfitlaugen-Zuckerkulör
+GHP
+GHP
+Ammoniak-Zuckerkulör
 
-228
-338
+Riboflavine
 
-E Nr.
-
-Triphosphate
-Polyphosphate
-Zuckerester von Speisefettsäuren
-Zuckerglyceride
-Natriumstearoyl-2-lactylat
-Calciumstearoyl-2-lactylat
-Acesulfam K
-Aspartam
-Cyclamat
-Saccharin
-Sucralose
-Neohesperidin DC
-Aspartam-Acesulfamsalz
-alle Zusatzstoffe gemäss Anhang 3
-Aromaextrakte
-Aromastoffe, natürliche
-Aromastoffe, naturidentische
-Aromastoffe, künstliche
-
-Glycerinester aus Wurzelharz
-Diphosphate
-
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Saccharoseacetatisobutyrat
-
-Kaliumhydrogensulfit
-Orthophosphorsäure
-
-Zusatzstoff
+101
 
 GHP
 GHP
@@ -41653,23 +41890,77 @@ GHP
 100 mg/l
 1 g/l
 
-1 g/l
-1 g/l
-1 g/l
+Glycerinester aus Wurzelharz
+Diphosphate
+
+Triphosphate
+Polyphosphate
+Zuckerester von Speisefettsäuren
+Zuckerglyceride
+Natriumstearoyl-2-lactylat
+Calciumstearoyl-2-lactylat
+Acesulfam K
+Aspartam
+Cyclamat
+Saccharin
+Sucralose
+Neohesperidin DC
+Aspartam-Acesulfamsalz
+alle Zusatzstoffe gemäss Anhang 3
+Aromaextrakte
+Aromastoffe, natürliche
+Aromastoffe, naturidentische
+Aromastoffe, künstliche
+
 1 g/l
 300 mg/l
 
-200 mg/l
-1 g/l
-
 Höchstmenge
 
+Magnesiumphosphate
+Saccharoseacetatisobutyrat
+
+Zusatzstoff
+
+451
+452
+473
+474
+481
+482
+950
+951
+952
+954
+955
+959
+962
+–
+–
+–
+–
+–
+
+445
+450
+
+343
+444
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
 ''
-einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5
 ''
 ''
+
 ''
+''
+
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+
 ''
 nur für trübe Getränke mit einem Alkoholgehalt von weniger
 als 15 %
@@ -41687,7 +41978,68 @@ Bemerkungen
 
 817.022.31
 
-240
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+5 g/kg
+
+Höchstmenge
+
+239
+
+412
+471
+
+Guarkernmehl
+GHP
+Mono- und Diglyceride von Speisefettsäu-GHP
+ren
 
 ''
 ''
@@ -41695,54 +42047,58 @@ Bemerkungen
 ''
 ''
 
-536
-538
+20 mg/kg
+20 mg/kg
+GHP
+
+Natriumphosphate
+5 g/kg
+5 g/kg
+Kaliumphosphate
+Calciumphosphate
+5 g/kg
+Magnesiumphosphate
+5 g/kg
+5 g/kg
+Diphosphate
+Triphosphate
+5 g/kg
+Polyphosphate
+5 g/kg
+Zusatzstoffe wie in normalen Lebensmitteln vergleichbarer Art zulässig mit der
+Ausnahme der genannten Zusatzstoffe
+unter dieser Ziffer
+Natriumferrocyanid
+20 mg/kg
+
+Ammonsulfit-Zuckerkulör
+Pflanzenkohle
+Carotine
+Paprikaextrakt, Capsanthin, Capsorubin
+Beetenrot
+Anthocyane
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Orthophosphorsäure
+
+Zusatzstoff
 
 Kaliumferrocyanid
 Calciumferrocyanid
+Johannisbrotkernmehl
 
-20 mg/kg
-20 mg/kg
+535
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-20 mg/kg
+339
+340
+341
+343
+450
+451
+452
+–
 
-''
-''
-''
-''
-''
-''
-''
-Speisesalzersatz
-
-''
-''
-''
-''
-''
-''
-''
-40.02
-
-Natriumphosphate
-Kaliumphosphate
-Calciumphosphate
-Magnesiumphosphate
-Diphosphate
-Triphosphate
-Polyphosphate
-Natriumferrocyanid
-
-150a
-150b
-150c
 150d
 153
 160a
@@ -41754,101 +42110,31 @@ Natriumferrocyanid
 172
 338
 
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-339
-340
-341
-343
-450
-451
-452
-535
-
-Chlorophylle, Chlorophylline
-GHP
-Kupferhaltige Komplexe der ChlorophylleGHP
-und Chlorophylline
-Einfaches Zuckerkulör
-GHP
-Sulfitlaugen-Zuckerkulör
-GHP
-Ammoniak-Zuckerkulör
-GHP
-Ammonsulfit-Zuckerkulör
-GHP
-Pflanzenkohle
-GHP
-Carotine
-GHP
-Paprikaextrakt, Capsanthin, Capsorubin GHP
-Beetenrot
-GHP
-Anthocyane
-GHP
-Calciumcarbonat
-GHP
-Titandioxid
-GHP
-Eisenoxide und -hydroxide
-GHP
-Orthophosphorsäure
-5 g/kg
-
-GHP
-
-Höchstmenge
-
-140
-141
-
-Zusatzstoff
-
-Riboflavine
-
 E Nr.
 
-101
+''
+''
+536
+''
+''
+538
+40.03 Glutenfreie Lebensmittel 410
+
+40.02 Speisesalzersatz
 
 Lebensmittel
 
-40.01 Speziallebensmittel
-allgemein (ohne die
-spezifisch genannten)
-''
-''
-''
-''
-
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
+Zusatzstoffverordnung
+
+einzeln oder als Summe von E 535, 536 und 538; ausgedrückt als wasserfreies Kaliumferrocyanid
+''
+''
+zusätzlich zu den in normalen Lebensmitteln vergleichbarer
+Art zulässigen Zusatzstoffen
+''
+nur für Teigwaren
 
 ''
 ''
@@ -41859,10 +42145,8 @@ Lebensmittel und Gebrauchsgegenstände
 ''
 ''
 ''
-''
-''
-''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen;
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
 ''
@@ -41872,21 +42156,18 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 ''
 ''
 ''
-einzeln oder als Summe von E 535, 536 und 538; ausgedrückt als wasserfreies Kaliumferrocyanid
-''
-''
-
-''
-''
-
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
 817.022.31
 
-412
-471
+''
+
+''
+
+–
+
+E Nr.
 
 ''
 
@@ -41910,6 +42191,8 @@ Bemerkungen
 ''
 
 ''
+
+''
 ''
 ''
 ''
@@ -41926,11 +42209,15 @@ Bemerkungen
 
 ''
 
-241
+''
+
+240
 
 ''
 
 ''
+
+150b
 
 150a
 
@@ -41953,39 +42240,39 @@ Bemerkungen
 
 101
 
-40.04 Lebensmittel für eine
 100
+40.04 Lebensmittel für eine
 gewichtskontrollierende
 Ernährung
 
-''
-''
+Lebensmittel
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-GHP
+Ziffer
 
-50 mg/kg
-
-GHP
-
-50 mg/kg
-
-GHP
-GHP
-
-GHP
+Lebensmittel und Gebrauchsgegenstände
 
 Höchstmenge
 
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+GHP
+
+50 mg/kg
+
+GHP
+
+Sulfitlaugen-Zuckerkulör
+
 Einfaches Zuckerkulör
+
+GHP
 
 GHP
 
@@ -42009,38 +42296,28 @@ Tartrazin
 
 Riboflavine
 
-Guarkernmehl
-Mono- und Diglyceride von Speisefettsäuren
+Zusatzstoffe wie in normalen Lebensmitteln vergleichbarer Art zulässig mit der
+Ausnahme der genannten Zusatzstoffe
+unter dieser Ziffer
 Kurkumin
+50 mg/kg
 
 Zusatzstoff
 
+einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
+161b; zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
-''
-
-E Nr.
-
-Johannisbrotkernmehl
-
-Lebensmittel
-
-40.03 Glutenfreie Lebensmittel 410
-
-Ziffer
-
-Zusatzstoffverordnung
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b; zusätzlich bzw. abweichend zu/von den in normalen
 Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-
-einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
-161b; zusätzlich bzw. abweichend zu/von den in normalen
+zusätzlich bzw. abweichend zu/von den in normalen
 Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b; zusätzlich bzw. abweichend zu/von den in normalen
@@ -42054,13 +42331,9 @@ Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
-
-zusätzlich zu den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-''
-nur für Teigwaren
 
 Bemerkungen
 
@@ -42069,7 +42342,6 @@ Bemerkungen
 ''
 ''
 ''
-''
 
 ''
 
@@ -42092,6 +42364,25 @@ Bemerkungen
 ''
 
 ''
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+''
+''
+''
+
 ''
 ''
 ''
@@ -42100,27 +42391,15 @@ Bemerkungen
 
 ''
 
-''
-
-''
-''
-
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-
-242
+241
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
+
+200
 
 172
 
@@ -42142,14 +42421,13 @@ Ziffer
 
 153
 
-150b
 150c
 150d
 151
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
+Sorbinsäure
 
 Eisenoxide und -hydroxide
 
@@ -42157,13 +42435,41 @@ Anthocyane
 Calciumcarbonat
 Titandioxid
 
+1.5 g/kg
+
+GHP
+
+GHP
+GHP
+GHP
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+GHP
+
+GHP
+50 mg/kg
+
+Paprikaextrakt, Capsanthin, Capsorubin
+Lycopin
+
 Apocarotinal
 Apocarotinsäureester
 Lutein
 Beetenrot
 
-Paprikaextrakt, Capsanthin, Capsorubin
-Lycopin
+GHP
+
+50 mg/kg
+
+GHP
+
+GHP
+GHP
+50 mg/kg
+
+Höchstmenge
 
 Carotine
 
@@ -42171,53 +42477,26 @@ Braun HT
 
 Pflanzenkohle
 
-Sulfitlaugen-Zuckerkulör
 Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
 Zusatzstoff
 
-GHP
-
-GHP
-GHP
-GHP
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-GHP
-
-GHP
-50 mg/kg
-
-GHP
-
-50 mg/kg
-
-GHP
-
-GHP
-GHP
-GHP
-50 mg/kg
-
-Höchstmenge
-
-''
 ''
 ''
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b; zusätzlich bzw. abweichend zu/von den in normalen
 Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b; zusätzlich bzw. abweichend zu/von den in normalen
 Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
@@ -42226,18 +42505,49 @@ Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 zusätzlich zu den in normalen Lebensmitteln vergleichbarer
 Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
+und 213; ausgedrückt als freie Säure; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
 817.022.31
 
 ''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+
+''
 
 ''
 ''
@@ -42264,45 +42574,21 @@ Bemerkungen
 
 ''
 ''
-
 ''
 
 ''
-''
-''
-''
-''
-''
-''
 
-''
-''
-''
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-
-''
-''
-
-243
+242
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+474
 
 451
 452
+473
 
 434
 435
@@ -42327,12 +42613,15 @@ Zusatzstoffverordnung
 213
 338
 
-200
-
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+Zuckerglyceride
 
 Triphosphate
 Polyphosphate
+Zuckerester von Speisefettsäuren
 
 Polyoxyethylen-Sorbitanmonopalmitat
 Polyoxyethylen-Sorbitanmonostearat
@@ -42357,10 +42646,11 @@ Kaliumbenzoat
 Calciumbenzoat
 Orthophosphorsäure
 
-Sorbinsäure
-
 Zusatzstoff
 
+5 g/kg
+
+5 g/kg
 5 g/kg
 5 g/kg
 
@@ -42387,13 +42677,8 @@ GHP
 1.5 g/kg
 5 g/kg
 
-1.5 g/kg
-
 Höchstmenge
 
-einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
-und 213; ausgedrückt als freie Säure; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
 ''
 ''
 ''
@@ -42401,24 +42686,29 @@ Art zulässigen Zusatzstoffen
 ''
 ''
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
+451 und 452; ausgedrückt als P2O5; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
 ''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 einzeln oder als Summe von E 432, 433, 434, 435 und 436;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
-451 und 452; ausgedrückt als P2O5; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
+451 und 452; ausgedrückt als P2O5; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
+''
+einzeln oder als Summe von E 473 und 474; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 
 Bemerkungen
@@ -42435,30 +42725,23 @@ Bemerkungen
 
 ''
 ''
+''
+''
+''
 
 ''
 ''
 ''
 ''
 ''
-
 ''
 ''
 ''
 ''
 ''
 ''
-''
-''
-''
-''
-''
-Säuglingsanfangs- und
-Folgenahrung
-
 ''
 
-''
 ''
 
 ''
@@ -42484,13 +42767,15 @@ Folgenahrung
 ''
 ''
 ''
-40.05
+''
 
-244
+243
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 951
 952
@@ -42503,7 +42788,7 @@ Ziffer
 966
 967
 968
-270
+–
 
 492
 493
@@ -42517,17 +42802,9 @@ Ziffer
 477
 481
 
-474
 475
 
-473
-
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-5 g/kg
-5 g/kg
 
 5 g/kg
 
@@ -42544,7 +42821,9 @@ Maltit, Maltitsirup
 Lactit
 Xylit
 Erythrit
-Milchsäure
+Zusatzstoffe wie in normalen Lebensmitteln vergleichbarer Art zulässig
+mit der Ausnahme der genannten
+Zusatzstoffe unter dieser Ziffer
 
 Sorbitantristearat
 Sorbitanmonolaurat
@@ -42566,7 +42845,6 @@ GHP
 GHP
 GHP
 GHP
-GHP
 
 5 g/kg
 5 g/kg
@@ -42581,28 +42859,25 @@ Propylenglycolester von Speisefettsäuren 1 g/kg
 Natriumstearoyl-2-lactylat
 2 g/kg
 
-Zuckerglyceride
 Polyglycerinester von Speisefettsäuren
-
-Zuckerester von Speisefettsäuren
 
 Zusatzstoff
 
-einzeln oder als Summe von E 473 und 474; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 einzeln oder als Summe von E 481 und 482; zusätzlich bzw.
 abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 einzeln oder als Summe von E 491, 492, 493, 494 und 495;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
 ''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
@@ -42622,12 +42897,9 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
 
 ''
+
 ''
 
 ''
@@ -42645,33 +42917,14 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
+
+244
 
 ''
 ''
 
 ''
-
 ''
-
-''
-
-''
-
-''
-
-''
-
-245
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
 
 410
 
@@ -42694,17 +42947,52 @@ Zusatzstoffverordnung
 309
 322
 
-304
+''
+''
+''
+''
+''
 
-E Nr.
+''
+''
+''
+''
+''
 
 Johannisbrotkernmehl
 
 Carrageen
 
-Kaliumphosphate
+1 g/l
+
+0.3 g/l
+
+1 g/l
+
+1 g/l
 
 Natriumphosphate
+
+Kaliumphosphate
+
+GHP
+
+2 g/l
+
+GHP
+2 g/l
+
+10 mg/l
+10 mg/l
+10 mg/l
+10 mg/l
+1 g/l
+
+10 mg/l
+
+GHP
+
+Höchstmenge
 
 Orthophosphorsäure
 
@@ -42721,32 +43009,26 @@ Lecithine
 
 Fettsäureester der Ascorbinsäure
 
+304
+
 Zusatzstoff
 
-1 g/l
+Milchsäure
 
-0.3 g/l
+E Nr.
 
-1 g/l
+270
 
-1 g/l
+Lebensmittel
 
-GHP
+40.05 Säuglingsanfangs- und
+Folgenahrung
+''
+''
 
-2 g/l
+Ziffer
 
-GHP
-2 g/l
-
-10 mg/l
-10 mg/l
-10 mg/l
-10 mg/l
-1 g/l
-
-10 mg/l
-
-Höchstmenge
+Lebensmittel und Gebrauchsgegenstände
 
 einzeln oder kombiniert mit E 332; die für Natrium und
 Kalium in Anhang 2 bzw. 5 VO 817.022.104 (Speziallebensmittel) festgelegten Höchstmengen dürfen dabei nicht
@@ -42768,7 +43050,8 @@ nur für Folgenahrung; wird mehr als einer der Stoffe E 407,
 410 und 412 zugegeben, verringert sich der Anteil prozentual
 ''
 
-nur für Folgenahrung; für Säuglingsanfangsnahrung nur LAscorbylpalmitat E 304 (i)
+nur für Folgenahrung; für Säuglingsanfangsnahrung nur
+L-Ascorbylpalmitat E 304 (i)
 einzeln oder als Summe von E 306, 307, 308 und 309
 ''
 ''
@@ -42802,6 +43085,71 @@ Bemerkungen
 
 ''
 
+245
+
+''
+''
+''
+''
+40.06 Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+Vanille-Extrakt
+Vanillin
+Calciumcarbonat
+
+Essigsäure
+Kaliumacetat
+Natriumacetate
+Calciumacetat
+Milchsäure
+Apfelsäure
+
+260
+261
+262
+263
+270
+296
+
+Zuckerester von Speisefettsäuren
+
+''
+
+Pektine
+Mono- und Diglyceride von
+Speisefettsäuren
+Citronensäureester von Mono- und
+Diglyceriden von Speisefettsäuren
+
+Guarkernmehl
+
+Zusatzstoff
+
+–
+–
+170
+
 473
 
 ''
@@ -42815,96 +43163,21 @@ Bemerkungen
 
 E Nr.
 
-246
-
-''
-''
-–
-''
-''
-–
-40.06 Getreidebeikost und
-170
-andere Beikost für
-Säuglinge und Kleinkinder
-''
-''
-260
-''
-''
-261
-''
-''
-262
-''
-''
-263
-''
-''
-270
-''
-''
-296
-
-Lebensmittel
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-1 g/l
-
-Höchstmenge
-
-GHP
-GHP
-GHP
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-
-Essigsäure
-Kaliumacetat
-Natriumacetate
-Calciumacetat
-Milchsäure
-Apfelsäure
-
-120 mg/l
-
-9 g/l
-
-Vanille-Extrakt
-Vanillin
-Calciumcarbonat
-
-Zuckerester von Speisefettsäuren
-
-''
-
-Pektine
-5 g/l
-Mono- und Diglyceride von Speisefett- 4 g/l
-säuren
-Citronensäureester von Mono-und Digly- 7.5 g/l
-ceriden von Speisefettsäuren
-
-Guarkernmehl
-
-Zusatzstoff
-
-''
-''
-''
-''
-''
-''
-
 nur zur pH-Korrektur
+
+''
+''
+''
+''
+''
+''
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
 
 für Anfangsnahrungen, sofern sie teilweise hydrolysiertes
 Eiweiss enthalten und den in Anhang 4 VO 817.022.104
@@ -42920,15 +43193,32 @@ Stoffe E 322, 471, 472c und 473 zugegeben, verringert sich
 der Anteil prozentual
 nur für flüssige Erzeugnisse, sofern sie teilweise hydrolysierte Eiweisse, Peptide oder Aminosäuren enthalten und den in
 Anhang 4 VO 817.022.104 (Speziallebensmittel) festgelegten
-Bedingungen entsprechen; wird mehr als einer der Stoffe E
-322, 471, 472c und 473 zugegeben, verringert sich der Anteil
-prozentual
+Bedingungen entsprechen; wird mehr als einer der Stoffe
+E 322, 471, 472c und 473 zugegeben, verringert sich der
+Anteil prozentual
 nur für Erzeugnisse mit hydrolysierten Eiweissen, Peptiden
 oder Aminosäuren; wird mehr als einer der Stoffe E 322,
 471, 472c und 473 zugegeben, verringert sich der Anteil
 prozentual
 
 Bemerkungen
+
+GHP
+GHP
+GHP
+
+120 mg/l
+
+9 g/l
+
+7.5 g/l
+
+5 g/l
+4 g/l
+
+1 g/l
+
+Höchstmenge
 
 817.022.31
 
@@ -42986,13 +43276,11 @@ Bemerkungen
 ''
 ''
 
-247
+246
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 306
 307
@@ -43023,35 +43311,9 @@ Zusatzstoffverordnung
 
 E Nr.
 
-Stark tocopherolhaltige Extrakte
-alpha-Tocopherol
-gamma-Tocopherol
-delta-Tocopherol
-Lecithine
-Natriumlactat
-Kaliumlactat
-Calciumlactat
-Citronensäure
-Natriumcitrate
-Kaliumcitrate
-Calciumcitrate
+Lebensmittel und Gebrauchsgegenstände
 
-Fettsäureester der Ascorbinsäure
-
-''
-
-Calciumascorbat
-
-''
-
-Natriumascorbat
-
-''
-
-Ascorbinsäure
-
-Zusatzstoff
-
+100 mg/kg
 100 mg/kg
 100 mg/kg
 100 mg/kg
@@ -43065,21 +43327,48 @@ GHP
 GHP
 GHP
 
-100 mg/kg
+Stark tocopherolhaltige Extrakte
+alpha-Tocopherol
+gamma-Tocopherol
+delta-Tocopherol
+Lecithine
+Natriumlactat
+Kaliumlactat
+Calciumlactat
+Citronensäure
+Natriumcitrate
+Kaliumcitrate
+Calciumcitrate
 
 200 mg/kg
 
 300 mg/kg
 
+Fettsäureester der Ascorbinsäure
+
+''
+
+Calciumascorbat
+
 200 mg/kg
 
 300 mg/kg
+
+Natriumascorbat
+
+''
 
 200 mg/kg
 
 300 mg/kg
 
 Höchstmenge
+
+''
+
+Ascorbinsäure
+
+Zusatzstoff
 
 nur zur pH-Korrektur
 ''
@@ -43179,11 +43468,13 @@ Bemerkungen
 
 ''
 
-248
+247
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 415
 
@@ -43218,8 +43509,6 @@ Ziffer
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
-
 Xanthan
 
 ''
@@ -43239,55 +43528,55 @@ Johannisbrotkernmehl
 
 Alginsäure
 
-Kaliumphosphate
-Calciumphosphate
-''
-Calciumtartrat
+10 g/kg
+
+20 g/kg
+
+10 g/kg
+
+20 g/kg
+
+10 g/kg
+
+20 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+10 g/kg
+
+500 mg/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+5 g/kg
+
+5 g/kg
+5 g/kg
+1 g/kg
+1 g/kg
 
 Natriumtartrate
 Kaliumtartrate
 Orthophosphorsäure
 Natriumphosphate
 
-Weinsäure, L(+)-
-
-Zusatzstoff
-
-10 g/kg
-
-20 g/kg
-
-10 g/kg
-
-20 g/kg
-
-10 g/kg
-
-20 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-10 g/kg
-
-500 mg/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-5 g/kg
-
-5 g/kg
-5 g/kg
-1 g/kg
-1 g/kg
+Kaliumphosphate
+Calciumphosphate
+''
+Calciumtartrat
 
 5 g/kg
 
 Höchstmenge
 
-nur für Kekse und Zwieback; einzeln oder als Summe von E
-334, 335, 336, 354, 450 (i) und 575; ausgedrückt als freie
+Weinsäure, L(+)–
+
+Zusatzstoff
+
+nur für Kekse und Zwieback; einzeln oder als Summe von
+E 334, 335, 336, 354, 450 (i) und 575; ausgedrückt als freie
 Säure
 ''
 ''
@@ -43297,8 +43586,8 @@ von E 339, 340 und 341; ausgedrückt als P2O5
 ''
 ''
 nur für Desserts auf Früchtebasis; ausgedrückt als P2O5
-nur für Kekse und Zwieback; einzeln oder als Summe von E
-334, 335, 336, 354, 450 (i) und 575; ausgedrückt als freie
+nur für Kekse und Zwieback; einzeln oder als Summe von
+E 334, 335, 336, 354, 450 (i) und 575; ausgedrückt als freie
 Säure
 nur für Desserts und Puddings; einzeln oder als Summe von
 E 400, 401, 402 und 404; ausgedrückt als freie Säure
@@ -43394,13 +43683,11 @@ Bemerkungen
 ''
 ''
 
-249
+248
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 1410
 1412
@@ -43439,15 +43726,7 @@ Zusatzstoffverordnung
 
 E Nr.
 
-5 g/kg
-
-20 g/kg
-
-10 g/kg
-
-20 g/kg
-
-Höchstmenge
+Lebensmittel und Gebrauchsgegenstände
 
 Monostärkephosphat
 Distärkephosphat
@@ -43458,41 +43737,23 @@ Acetyliertes Distärkeadipat
 
 Oxidierte Stärke
 
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-
-50 g/kg
-
-Mono- und Diglyceride von Speisefett- 5 g/kg
-säuren
-Essigsäureester von Mono- und Diglyce- 5 g/kg
-riden von Speisefettsäuren
-Milchsäureester von Mono- und Diglyce- 5 g/kg
-riden von Speisefettsäuren
-Citronensäureester von Mono-und Digly- 5 g/kg
-ceriden von Speisefettsäuren
+Mono- und Diglyceride von
+Speisefettsäuren
+Essigsäureester von Mono- und
+Diglyceriden von Speisefettsäuren
+Milchsäureester von Mono- und
+Diglyceriden von Speisefettsäuren
+Citronensäureester von Mono- und
+Diglyceriden von Speisefettsäuren
 Natriumcarbonate
-GHP
 Kaliumcarbonate
-GHP
 Ammoniumcarbonate
-GHP
 Salzsäure
-GHP
 Natriumhydroxid
-GHP
 Kaliumhydroxid
-GHP
 Calciumhydroxid
-GHP
 Siliciumdioxid
-2 g/kg
 Glucono-delta-lacton
-5 g/kg
 
 Diphosphate
 
@@ -43503,6 +43764,19 @@ Pektine
 ''
 
 Zusatzstoff
+
+''
+
+5 g/kg
+
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+
+50 g/kg
 
 nur als Backtriebmittel
 ''
@@ -43525,7 +43799,17 @@ einzeln oder als Summe von E 1404, 1410, 1412, 1413, 1414,
 
 ''
 
-''
+5 g/kg
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+2 g/kg
+5 g/kg
 
 ''
 
@@ -43540,6 +43824,20 @@ Summe von E 450, 334, 335, 336, 354 und 575
 einzeln oder als Summe von E 471, 472a, 472b und 472c
 
 Bemerkungen
+
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+20 g/kg
+
+10 g/kg
+
+20 g/kg
+
+Höchstmenge
 
 817.022.31
 
@@ -43577,11 +43875,13 @@ Energie- und Nährstoffbedarf
 
 ''
 
-250
+249
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 104
 
@@ -43600,8 +43900,6 @@ Ziffer
 100
 
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Chinolingelb
 
@@ -43697,13 +43995,11 @@ Bemerkungen
 
 ''
 
-251
+250
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 122
 
@@ -43718,6 +44014,8 @@ Zusatzstoffverordnung
 ''
 
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Azorubin
 
@@ -43806,11 +44104,13 @@ Bemerkungen
 
 ''
 
-252
+251
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 131
 
@@ -43825,8 +44125,6 @@ Ziffer
 ''
 
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Patentblau V
 
@@ -43923,13 +44221,11 @@ Bemerkungen
 
 ''
 
-253
+252
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 142
 
@@ -43948,6 +44244,8 @@ Zusatzstoffverordnung
 ''
 
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Kupferhaltige Komplexe der
 Chlorophylle und Chlorophylline
@@ -44016,7 +44314,8 @@ nur für feste Produkte; einzeln oder als Summe von E 100,
 155, 160d, 160e, 160f und 161b; zusätzlich bzw. abweichend
 zu/von den in normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 
 Bemerkungen
@@ -44061,11 +44360,13 @@ Bemerkungen
 
 ''
 
-254
+253
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 160a
 
@@ -44087,8 +44388,6 @@ Ziffer
 ''
 
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Carotine
 
@@ -44137,7 +44436,8 @@ nur für feste Produkte; einzeln oder als Summe von E 100,
 155, 160d, 160e, 160f und 161b; zusätzlich bzw. abweichend
 zu/von den in normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
@@ -44151,7 +44451,8 @@ nur für feste Produkte; einzeln oder als Summe von E 100,
 155, 160d, 160e, 160f und 161b; zusätzlich bzw. abweichend
 zu/von den in normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für flüssige Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b; zusätzlich bzw. abweichend
@@ -44162,7 +44463,8 @@ nur für feste Produkte; einzeln oder als Summe von E 100,
 155, 160d, 160e, 160f und 161b; zusätzlich bzw. abweichend
 zu/von den in normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
@@ -44194,13 +44496,11 @@ Bemerkungen
 
 ''
 
-255
+254
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 ''
 
@@ -44216,6 +44516,8 @@ Zusatzstoffverordnung
 160d
 
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -44327,11 +44629,13 @@ Bemerkungen
 
 ''
 
-256
+255
 
 Lebensmittel
 
 Ziffer
+
+Zusatzstoffverordnung
 
 ''
 
@@ -44356,8 +44660,6 @@ Ziffer
 161b
 
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -44417,12 +44719,14 @@ nur für feste Produkte; einzeln oder als Summe von E 100,
 155, 160d, 160e, 160f und 161b; zusätzlich bzw. abweichend
 zu/von den in normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 zusätzlich zu den in normalen Lebensmitteln vergleichbarer
 Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 nur für feste Produkte; zusätzlich bzw. abweichend zu/von
@@ -44494,13 +44798,11 @@ Bemerkungen
 ''
 ''
 
-257
+256
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 966
 967
@@ -44530,6 +44832,8 @@ Zusatzstoffverordnung
 
 E Nr.
 
+Lebensmittel und Gebrauchsgegenstände
+
 Lactit
 Xylit
 
@@ -44537,26 +44841,6 @@ Maltit, Maltitsirup
 
 Aspartam-Acesulfamsalz
 ''
-
-''
-
-Neohesperidin DC
-
-''
-
-Sucralose
-
-''
-
-Saccharin
-
-Isomalt
-
-''
-
-Cyclamat
-
-Zusatzstoff
 
 GHP
 GHP
@@ -44569,6 +44853,10 @@ GHP
 50 mg/l
 
 100 mg/kg
+
+Neohesperidin DC
+
+''
 
 240 mg/l
 
@@ -44586,13 +44874,30 @@ GHP
 
 Höchstmenge
 
+''
+
+Sucralose
+
+''
+
+Saccharin
+
+Isomalt
+
+''
+
+Cyclamat
+
+Zusatzstoff
+
 nur für feste Produkte; zusätzlich bzw. abweichend zu/von
 den in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für flüssige Produkte; zusätzlich bzw. abweichend zu/von
 den in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für feste Produkte; zusätzlich bzw. abweichend zu/von
 den in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
@@ -44615,7 +44920,8 @@ Zusatzstoffen
 nur für feste Produkte; zusätzlich bzw. abweichend zu/von
 den in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 
@@ -44623,13 +44929,8 @@ Bemerkungen
 
 817.022.31
 
-''
-''
-''
-''
-''
-''
-''
+257
+
 ''
 ''
 ''
@@ -44638,49 +44939,18 @@ Bemerkungen
 ''
 
 ''
+''
+''
+''
+''
+''
+
 202
-''
 203
-''
 –
-''
 –
-''
 –
-''
 –
-''
-–
-Nahrungsergänzungsmit- 100
-tel
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-40.09
-
-258
-
-''
-''
 
 150a
 150b
@@ -44696,40 +44966,76 @@ tel
 172
 200
 
-140
-141
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+101
 
 968
 –
 –
 –
 –
-101
+–
+
+140
+141
 
 ''
 ''
 ''
 ''
 ''
-Malzextrakthaltige
+''
+
+''
+''
+''
+''
+''
+''
+
+E Nr.
+
+40.08 Malzextrakthaltige
 Nahrungsmittel
 ''
 ''
-
 ''
 ''
-''
-''
-''
-40.08
-
-E Nr.
 
 Lebensmittel
 
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
+Zusatzstoffverordnung
+
+Höchstmenge
 
 Kaliumsorbat
 Calciumsorbat
@@ -44737,8 +45043,6 @@ alle Zusatzstoffe gemäss Anhang 3
 Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
-Ethylvanillin
-Kurkumin
 
 Chlorophylle, Chlorophylline
 Kupferhaltige Komplexe der
@@ -44757,53 +45061,47 @@ Titandioxid
 Eisenoxide und -hydroxide
 Sorbinsäure
 
+GHP
+GHP
+GHP
+
+3 g/l
+3 g/l
+
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+3 g/l
+
+GHP
+GHP
+
 Erythrit
+GHP
 Aromaextrakte
+GHP
 Aromastoffe, natürliche
+GHP
 Aromastoffe, naturidentische
+GHP
 Ethylvanillin
+100 mg/kg
+Zusatzstoffe wie in normalen Lebensmitteln vergleichbarer Art zulässig mit der
+Ausnahme der genannten Zusatzstoffe
+unter dieser Ziffer
 Riboflavine
+GHP
 
 Zusatzstoff
-
-GHP
-GHP
-GHP
-100 mg/kg
-100 mg/l
-
-3 g/l
-3 g/l
-
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-GHP
-3 g/l
-
-GHP
-GHP
-
-GHP
-GHP
-GHP
-GHP
-100 mg/kg
-GHP
-
-Höchstmenge
-
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
 
 nur für flüssige Produkte; einzeln oder als Summe von E 200,
 202 und 203; ausgedrückt als freie Säure
@@ -44819,7 +45117,6 @@ Bemerkungen
 ''
 
 ''
-''
 
 ''
 
@@ -44842,6 +45139,163 @@ Bemerkungen
 ''
 
 ''
+
+''
+
+258
+
+''
+''
+
+''
+''
+
+''
+
+120
+
+''
+
+110
+
+''
+
+104
+
+''
+
+101
+102
+
+''
+
+''
+
+''
+
+E Nr.
+
+–
+100
+
+Lebensmittel
+
+''
+''
+40.09 Nahrungsergänzungsmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
+
+''
+
+Cochenille
+
+''
+
+Gelborange S
+
+''
+
+Chinolingelb
+
+''
+
+Riboflavine
+Tartrazin
+
+''
+
+Ethylvanillin
+Kurkumin
+
+Zusatzstoff
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+GHP
+100 mg/l
+
+300 mg/kg
+
+100 mg/kg
+100 mg/l
+
+Höchstmenge
+
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
 ''
 
 ''
@@ -44870,177 +45324,6 @@ Ziffer
 
 Zusatzstoffverordnung
 
-''
-
-122
-
-''
-
-120
-
-''
-
-110
-
-''
-
-104
-
-''
-
-101
-102
-
-''
-
-E Nr.
-
-''
-
-Azorubin
-
-''
-
-Cochenille
-
-''
-
-Gelborange S
-
-''
-
-Chinolingelb
-
-''
-
-Riboflavine
-Tartrazin
-
-''
-
-Zusatzstoff
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-GHP
-100 mg/l
-
-300 mg/kg
-
-Höchstmenge
-
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-260
-
-Lebensmittel
-
-Ziffer
-
-140
-141
-
-''
-
 133
 
 ''
@@ -45059,15 +45342,11 @@ Ziffer
 
 124
 
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-
 ''
+
+122
+
+E Nr.
 
 Brillantblau FCF
 
@@ -45087,10 +45366,13 @@ Allurarot AC
 
 Ponceau 4R
 
+''
+
+Azorubin
+
 Zusatzstoff
 
-GHP
-GHP
+100 mg/l
 
 300 mg/kg
 
@@ -45144,6 +45426,9 @@ nur für flüssige Produkte; einzeln oder als Summe von E 100,
 nur für feste Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
 
 Bemerkungen
 
@@ -45152,26 +45437,6 @@ Bemerkungen
 ''
 
 ''
-
-''
-''
-''
-''
-''
-
-''
-
-''
-''
-
-''
-
-''
-''
-''
-
-''
-
 ''
 
 ''
@@ -45198,18 +45463,34 @@ Bemerkungen
 ''
 
 ''
+''
 
-261
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+''
+''
+
+260
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
-
-160e
-
-''
 
 160a
 160c
@@ -45232,11 +45513,14 @@ Zusatzstoffverordnung
 
 142
 
-E Nr.
-
-Apocarotinal
+140
+141
 
 ''
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -45257,14 +45541,14 @@ Brillantschwarz BN
 
 ''
 
+GHP
+GHP
+
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 Grün S
 
-Zusatzstoff
-
-100 mg/l
-
-300 mg/kg
-
 GHP
 GHP
 100 mg/l
@@ -45285,15 +45569,15 @@ GHP
 300 mg/kg
 
 100 mg/l
+
+300 mg/kg
 
 Höchstmenge
 
-nur für flüssige Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
-nur für feste Produkte; einzeln oder als Summe von E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f und 161b
+''
+
+Zusatzstoff
+
 nur für flüssige Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
@@ -45315,6 +45599,10 @@ nur für feste Produkte; einzeln oder als Summe von E 100,
 nur für flüssige Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+
 nur für feste Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
@@ -45334,32 +45622,6 @@ Bemerkungen
 ''
 
 ''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
 
 ''
 
@@ -45376,23 +45638,42 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
 ''
 
 ''
 ''
 ''
 ''
+''
+''
 
-262
+''
+''
+''
+''
+''
+''
+
+261
 
 Lebensmittel
 
 Ziffer
 
-311
-312
-319
-320
+Zusatzstoffverordnung
 
 202
 203
@@ -45400,7 +45681,6 @@ Ziffer
 211
 212
 213
-310
 
 162
 163
@@ -45419,14 +45699,11 @@ Ziffer
 
 ''
 
+160e
+
+''
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Octylgallat
-Dodecylgallat
-tert.-Butylhydrochinon
-Butylhydroxyanisol
 
 Kaliumsorbat
 Calciumsorbat
@@ -45434,7 +45711,6 @@ Benzoesäure
 Natriumbenzoat
 Kaliumbenzoat
 Calciumbenzoat
-Propylgallat
 
 Beetenrot
 Anthocyane
@@ -45453,20 +45729,18 @@ Apocarotinsäureester
 
 ''
 
+Apocarotinal
+
+''
+
 Zusatzstoff
 
-400 mg/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-
 2 g/l
 2 g/l
 2 g/l
 2 g/l
 2 g/l
 2 g/l
-400 mg/kg
 
 GHP
 GHP
@@ -45474,6 +45748,10 @@ GHP
 GHP
 GHP
 2 g/l
+
+300 mg/kg
+
+100 mg/l
 
 300 mg/kg
 
@@ -45495,12 +45773,6 @@ nur für flüssige Produkte; einzeln oder als Summe von E 200,
 ''
 ''
 ''
-einzeln oder als Summe von E 310, 311, 312, 319, 320 und
-321
-''
-''
-''
-''
 
 nur für feste Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
@@ -45517,6 +45789,213 @@ nur für flüssige Produkte; einzeln oder als Summe von E 100,
 nur für feste Produkte; einzeln oder als Summe von E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f und 161b
+nur für flüssige Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+nur für feste Produkte; einzeln oder als Summe von E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f und 161b
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+262
+
+Lebensmittel
+
+Ziffer
+
+311
+312
+319
+320
+321
+338
+339
+340
+341
+343
+405
+416
+420
+421
+426
+432
+433
+434
+435
+436
+450
+451
+452
+468
+473
+474
+475
+491
+492
+493
+494
+495
+
+310
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
+
+400 mg/kg
+
+Höchstmenge
+
+Octylgallat
+400 mg/kg
+400 mg/kg
+Dodecylgallat
+tert.-Butylhydrochinon
+400 mg/kg
+Butylhydroxyanisol
+400 mg/kg
+400 mg/kg
+Butylhydroxytoluol
+Orthophosphorsäure
+GHP
+Natriumphosphate
+GHP
+GHP
+Kaliumphosphate
+Calciumphosphate
+GHP
+Magnesiumphosphate
+GHP
+1 g/kg
+Propylenglycolalginat
+Karayagummi
+GHP
+Sorbit, Sorbitsirup
+GHP
+Mannit
+GHP
+1.5 g/kg
+Sojabohnen-Polyose
+Polyoxyethylen-Sorbitanmonolaurat
+GHP
+GHP
+Polyoxyethylen-Sorbitanmonooleat
+Polyoxyethylen-Sorbitanmonopalmitat
+GHP
+Polyoxyethylen-Sorbitanmonostearat
+GHP
+GHP
+Polyoxyethylen-Sorbitantristearat
+Diphosphate
+GHP
+Triphosphate
+GHP
+GHP
+Polyphosphate
+Vernetzte Natriumcarboxymethylcellulose30 g/kg
+Zuckerester von Speisefettsäuren
+GHP
+GHP
+Zuckerglyceride
+Polyglycerinester von Speisefettsäuren
+GHP
+Sorbitanmonostearat
+GHP
+Sorbitantristearat
+GHP
+Sorbitanmonolaurat
+GHP
+Sorbitanmonooleat
+GHP
+GHP
+Sorbitanmonopalmitat
+
+Propylgallat
+
+Zusatzstoff
+
+nur für feste Produkte
+
+einzeln oder als Summe von E 310, 311, 312, 319, 320 und
+321
+''
+''
+''
+''
+''
 
 Bemerkungen
 
@@ -45554,11 +46033,7 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
 
-''
-''
 ''
 ''
 ''
@@ -45600,197 +46075,12 @@ Ziffer
 
 Zusatzstoffverordnung
 
-321
-338
-339
-340
-341
-343
-405
-416
-420
-421
-426
-432
-433
-434
-435
-436
-450
-451
-452
-468
-473
-474
-475
-491
-492
-493
-494
-495
 551
 552
 553a
 553b
 554
 555
-
-E Nr.
-
-Höchstmenge
-
-Butylhydroxytoluol
-400 mg/kg
-Orthophosphorsäure
-GHP
-Natriumphosphate
-GHP
-Kaliumphosphate
-GHP
-Calciumphosphate
-GHP
-Magnesiumphosphate
-GHP
-Propylenglycolalginat
-1 g/kg
-Karayagummi
-GHP
-Sorbit, Sorbitsirup
-GHP
-Mannit
-GHP
-Sojabohnen-Polyose
-1.5 g/kg
-Polyoxyethylen-Sorbitanmonolaurat
-GHP
-Polyoxyethylen-Sorbitanmonooleat
-GHP
-Polyoxyethylen-Sorbitanmonopalmitat GHP
-Polyoxyethylen-Sorbitanmonostearat
-GHP
-Polyoxyethylen-Sorbitantristearat
-GHP
-Diphosphate
-GHP
-Triphosphate
-GHP
-Polyphosphate
-GHP
-Vernetzte Natriumcarboxymethylcellulose30 g/kg
-Zuckerester von Speisefettsäuren
-GHP
-Zuckerglyceride
-GHP
-Polyglycerinester von Speisefettsäuren GHP
-Sorbitanmonostearat
-GHP
-Sorbitantristearat
-GHP
-Sorbitanmonolaurat
-GHP
-Sorbitanmonooleat
-GHP
-Sorbitanmonopalmitat
-GHP
-Siliciumdioxid
-GHP
-Calciumsilicat
-GHP
-Magnesiumsilicate
-GHP
-Talkum
-GHP
-Natriumaluminiumsilicat
-GHP
-Kaliumaluminiumsilicat
-GHP
-
-Zusatzstoff
-
-nur für feste Produkte
-
-''
-
-Bemerkungen
-
-817.022.31
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-264
-
-Lebensmittel
-
-Ziffer
-
 556
 559
 901
@@ -45817,19 +46107,15 @@ Ziffer
 959
 ''
 ''
-962
-''
-''
-965
-966
-967
-968
-1201
 
 E Nr.
 
-Lebensmittel und Gebrauchsgegenstände
-
+Siliciumdioxid
+Calciumsilicat
+Magnesiumsilicate
+Talkum
+Natriumaluminiumsilicat
+Kaliumaluminiumsilicat
 Calciumaluminiumsilicat
 Aluminiumsilicat
 Bienenwachs
@@ -45856,17 +46142,15 @@ Thaumatin
 Neohesperidin DC
 ''
 ''
-Aspartam-Acesulfamsalz
-''
-''
-Maltit, Maltitsirup
-Lactit
-Xylit
-Erythrit
-Polyvinylpyrrolidon
 
 Zusatzstoff
 
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
 GHP
 GHP
 GHP
@@ -45893,18 +46177,8 @@ GHP
 400 mg/kg
 100 mg/kg
 50 mg/l
-2 g/kg
-350 mg/kg
-350 mg/l
-GHP
-GHP
-GHP
-GHP
-GHP
 
 Höchstmenge
-
-nur für Tabletten oder Dragées
 
 nur für Sirup und Kautabletten
 nur für feste Produkte
@@ -45914,9 +46188,6 @@ nur für feste Produkte
 nur für flüssige Produkte
 nur für Sirup und Kautabletten
 ''
-nur für feste Produkte
-nur für flüssige Produkte
-nur für Sirup und Kautabletten
 nur für feste Produkte
 nur für flüssige Produkte
 
@@ -45937,63 +46208,37 @@ Bemerkungen
 
 817.022.31
 
-1202
-1204
-1452
+264
 
-E Nr.
+Chinolingelb
+Gelborange S
 
-265
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 
 104
 110
-120
-122
-124
-129
-131
-132
-133
-140
-141
+
+GHP
+50 mg/kg
+
+Riboflavine
+Tartrazin
 
 ''
-1521
 ''
-–
-''
-–
-''
-–
-''
-–
-''
-–
-Coffeinhaltige Spezialgetränke
+
+50 mg/kg
+
+50 mg/kg
+50 mg/kg
+
+GHP
+GHP
+GHP
+100 mg/kg
+GHP
+
 40.11 Diätetische Lebensmittel 100
 für besondere medizinische Zwecke (ohne
 Produkte für Säuglinge
@@ -46005,13 +46250,48 @@ und Kleinkinder)
 ''
 102
 
+70 g/kg
+
+2 g/kg
+350 mg/kg
+350 mg/l
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+GHP
+35 g/kg
+
+Zusatzstoffe zugelassen wie bei
+Limonaden
+Kurkumin
+
+Aspartam-Acesulfamsalz
 ''
 ''
-''
+Maltit, Maltitsirup
+Lactit
+Xylit
+Erythrit
+Polyvinylpyrrolidon
+Polyvinylpolypyrrolidon
+Pullulan
+Stärkealuminiumoctenylsuccinat
+
+Höchstmenge
+
+–
 
 ''
 ''
 ''
+''
+''
+''
+Coffeinhaltige
+Spezialgetränke
 
 ''
 ''
@@ -46021,58 +46301,19 @@ und Kleinkinder)
 ''
 40.10
 
-Lebensmittel
+962
+''
+''
+965
+966
+967
+968
+1201
+1202
+1204
+1452
 
-Ziffer
-
-Zusatzstoffverordnung
-
-GHP
-50 mg/kg
-
-Riboflavine
-Tartrazin
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-GHP
-GHP
-
-50 mg/kg
-
-Kurkumin
-
-Chinolingelb
-Gelborange S
-Cochenille
-Azorubin
-Ponceau 4R
-Allurarot AC
-Patentblau V
-Indigotin
-Brillantblau FCF
-Chlorophylle, Chlorophylline
-Kupferhaltige Komplexe der
-Chlorophylle und Chlorophylline
-
-GHP
-GHP
-GHP
-100 mg/kg
-
-70 g/kg
-
-GHP
-GHP
-35 g/kg
-
-Höchstmenge
+Zusatzstoff
 
 Polyethylenglykol
 alle Zusatzstoffe gemäss Anhang 3
@@ -46080,64 +46321,75 @@ Aromaextrakte
 Aromastoffe, natürliche
 Aromastoffe, naturidentische
 Ethylvanillin
+Aromastoffe, künstliche
 
-Polyvinylpolypyrrolidon
-Pullulan
-Stärkealuminiumoctenylsuccinat
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-Zusatzstoff
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+E Nr.
+
+1521
+–
+–
+–
+–
+–
+–
+
+Lebensmittel
+
+Ziffer
+
+Lebensmittel und Gebrauchsgegenstände
 
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 ''
 ''
-''
-''
-''
-''
-''
-''
-''
 
-es sind die gleichen Zusatzstoffe zugelassen wie bei Limonaden sowie zusätzlich künstliche Aromen
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
 
+nur für Tabletten oder Dragées
 ''
 nur für Kapseln, Tabletten oder Dragées
 nur für eingekapselte Vitaminzubereitungen in Nahrungsergänzungsmitteln; bezogen auf das Nahrungsergänzungsmittel
+
+nur für Sirup und Kautabletten
+nur für feste Produkte
+nur für flüssige Produkte
 
 Bemerkungen
 
 817.022.31
 
 ''
-
 ''
 ''
 ''
-''
-''
-
-''
-''
-
-''
-''
-''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
 ''
 ''
 ''
@@ -46164,7 +46416,28 @@ Bemerkungen
 ''
 ''
 ''
+
 ''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
 ''
 ''
 ''
@@ -46175,27 +46448,19 @@ Bemerkungen
 ''
 ''
 
-266
+265
 
 Lebensmittel
 
 Ziffer
 
-202
-203
-210
-211
-212
+Zusatzstoffverordnung
 
 160e
 160f
 161b
 162
 163
-170
-171
-172
-200
 
 160a
 160c
@@ -46212,25 +46477,23 @@ Ziffer
 
 142
 
+120
+122
+124
+129
+131
+132
+133
+140
+141
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Kaliumsorbat
-Calciumsorbat
-Benzoesäure
-Natriumbenzoat
-Kaliumbenzoat
 
 Apocarotinal
 Apocarotinsäureester
 Lutein
 Beetenrot
 Anthocyane
-Calciumcarbonat
-Titandioxid
-Eisenoxide und -hydroxide
-Sorbinsäure
 
 Carotine
 Paprikaextrakt, Capsanthin, Capsorubin
@@ -46245,25 +46508,25 @@ Ammoniak-Zuckerkulör
 Ammonsulfit-Zuckerkulör
 Brillantschwarz BN
 
+Cochenille
+Azorubin
+Ponceau 4R
+Allurarot AC
+Patentblau V
+Indigotin
+Brillantblau FCF
+Chlorophylle, Chlorophylline
+Kupferhaltige Komplexe der
+Chlorophylle und Chlorophylline
 Grün S
 
 Zusatzstoff
 
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-
 50 mg/kg
 50 mg/kg
 50 mg/kg
 GHP
 GHP
-GHP
-GHP
-GHP
-1.5 g/kg
 
 GHP
 GHP
@@ -46279,17 +46542,19 @@ GHP
 50 mg/kg
 
 50 mg/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+GHP
+GHP
 
 Höchstmenge
 
-einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
-und 213; ausgedrückt als freie Säure
-''
-''
-''
-''
-''
-
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
@@ -46308,6 +46573,14 @@ einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 einzeln oder als Summe von E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f und
 161b
+
+''
+''
+''
+''
+''
+''
+''
 
 Bemerkungen
 
@@ -46315,17 +46588,6 @@ Bemerkungen
 
 ''
 ''
-
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
 ''
 ''
 
@@ -46334,20 +46596,6 @@ Bemerkungen
 ''
 ''
 ''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-''
-
 ''
 ''
 
@@ -46372,6 +46620,22 @@ Bemerkungen
 ''
 ''
 ''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
 ''
 ''
 ''
@@ -46383,13 +46647,20 @@ Bemerkungen
 ''
 ''
 
-267
+''
+''
+''
+''
+''
+''
+''
+''
+
+266
 
 Lebensmittel
 
 Ziffer
-
-Zusatzstoffverordnung
 
 451
 452
@@ -46399,16 +46670,6 @@ Zusatzstoffverordnung
 477
 481
 482
-491
-492
-493
-494
-495
-950
-951
-952
-953
-954
 
 339
 340
@@ -46423,10 +46684,22 @@ Zusatzstoffverordnung
 436
 450
 
+202
+203
+210
+211
+212
 213
 338
 
+170
+171
+172
+200
+
 E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 5 g/kg
 5 g/kg
@@ -46442,14 +46715,24 @@ GHP
 5 g/kg
 
 1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
 5 g/kg
+
+GHP
+GHP
+GHP
+1.5 g/kg
 
 Höchstmenge
 
 Triphosphate
 5 g/kg
-Polyphosphate
 5 g/kg
+Polyphosphate
 Zuckerester von Speisefettsäuren
 5 g/kg
 Zuckerglyceride
@@ -46458,28 +46741,8 @@ Polyglycerinester von Speisefettsäuren 5 g/kg
 Propylenglycolester von Speisefettsäuren 1 g/kg
 Natriumstearoyl-2-lactylat
 2 g/kg
-Calciumstearoyl-2-lactylat
 2 g/kg
-Sorbitanmonostearat
-5 g/kg
-Sorbitantristearat
-5 g/kg
-Sorbitanmonolaurat
-5 g/kg
-Sorbitanmonooleat
-5 g/kg
-Sorbitanmonopalmitat
-5 g/kg
-Acesulfam K
-450 mg/kg
-Aspartam
-1000 mg/kg
-Cyclamat
-400 mg/kg
-Isomalt
-GHP
-Saccharin
-200 mg/kg
+Calciumstearoyl-2-lactylat
 
 Natriumphosphate
 Kaliumphosphate
@@ -46494,17 +46757,22 @@ Polyoxyethylen-Sorbitanmonostearat
 Polyoxyethylen-Sorbitantristearat
 Diphosphate
 
+Kaliumsorbat
+Calciumsorbat
+Benzoesäure
+Natriumbenzoat
+Kaliumbenzoat
 Calciumbenzoat
 Orthophosphorsäure
+
+Calciumcarbonat
+Titandioxid
+Eisenoxide und -hydroxide
+Sorbinsäure
 
 Zusatzstoff
 
 einzeln oder als Summe von E 481 und 482
-''
-einzeln oder als Summe von E 491, 492, 493, 494 und 495
-''
-''
-''
 ''
 
 einzeln oder als Summe von E 432, 433, 434, 435 und 436
@@ -46518,6 +46786,13 @@ einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 einzeln oder als Summe von E 473 und 474
 ''
 
+einzeln oder als Summe von E 200, 202, 203, 210, 211, 212
+und 213; ausgedrückt als freie Säure
+''
+''
+''
+''
+''
 ''
 einzeln oder als Summe von E 338, 339, 340, 341, 343, 450,
 451 und 452; ausgedrückt als P2O5
@@ -46534,25 +46809,7 @@ Bemerkungen
 
 ''
 
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-268
-
-466
-
-440
-
-415
+267
 
 412
 
@@ -46564,6 +46821,26 @@ Bemerkungen
 
 ''
 
+''
+491
+''
+492
+''
+493
+''
+494
+''
+495
+''
+950
+''
+951
+''
+952
+''
+953
+''
+954
 ''
 955
 ''
@@ -46578,19 +46855,29 @@ Bemerkungen
 967
 ''
 968
+–
+''
 ''
 –
 ''
 –
-''
 –
 ''
-–
 Diätetische Lebensmittel 401
 für besondere medizinische Zwecke für Säuglinge und Kleinkinder
 ''
 405
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -46610,13 +46897,7 @@ Lebensmittel
 
 Ziffer
 
-Lebensmittel und Gebrauchsgegenstände
-
-Natriumcarboxymethylcellulose
-
-Pektine
-
-Xanthan
+Zusatzstoffverordnung
 
 Guarkernmehl
 
@@ -46624,6 +46905,16 @@ Johannisbrotkernmehl
 
 Propylenglycolalginat
 
+Sorbitanmonostearat
+Sorbitantristearat
+Sorbitanmonolaurat
+Sorbitanmonooleat
+Sorbitanmonopalmitat
+Acesulfam K
+Aspartam
+Cyclamat
+Isomalt
+Saccharin
 Sucralose
 Neohesperidin DC
 Aspartam-Acesulfamsalz
@@ -46643,12 +46934,6 @@ Zusatzstoff
 
 10 g/l
 
-1.2 g/l
-
-10 g/l
-
-10 g/l
-
 200 mg/l
 
 GHP
@@ -46656,6 +46941,16 @@ GHP
 GHP
 1 g/l
 
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+450 mg/kg
+1000 mg/kg
+400 mg/kg
+GHP
+200 mg/kg
 400 mg/kg
 100 mg/kg
 450 mg/kg
@@ -46666,24 +46961,21 @@ GHP
 
 Höchstmenge
 
-nur für Erzeugnisse zur diätetischen Behandlung von angeborenen Störungen des Fettsäurestoffwechsels
-(ab Geburt)
-
 nur für Sonderkost für Kleinkinder mit Kuhmilchunverträglichkeit oder angeborenen Stoffwechselstörungen (ab
 12 Monaten)
 nur für Erzeugnisse zur Verringerung des gastroösophagealen
 Refluxes (ab Geburt)
 nur für flüssige Spezialnahrungen, die hydrolysierte Eiweissstoffe, Peptide oder Aminosäuren enthalten und den in
 Anhang 4 VO 817.022.104 (Speziallebensmittel) festgesetzten Bedingungen entsprechen (ab Geburt)
-nur für Erzeugnissen auf Aminosäure- oder Peptidbasis für
-Patienten, die Probleme der Eiweissmalabsorption haben,
-sowie für Patienten mit gastrointestinalen Störungen oder
-angeborenen Stoffwechselstörungen (ab Geburt)
-nur für Erzeugnisse, die bei Magen-Darm-Störungen benutzt
-werden (ab Geburt)
 
 nur für Sonderkost mit angepasster Zusammensetzung, die
 für Stoffwechselstörungen und allgemein für Sondenernährung erforderlich ist (ab 4 Monaten)
+
+einzeln oder als Summe von E 491, 492, 493, 494 und 495
+''
+''
+''
+''
 
 Bemerkungen
 
@@ -46694,25 +46986,9 @@ Bemerkungen
 ''
 
 ''
-''
-
-Nährhefe
-–
-alle Zusatzstoffe gemäss Anhang 3
-Mikroalgen
-–
-alle Zusatzstoffe gemäss Anhang 3
-Energieverminderte und -arme Lebensmittel
-Energieverminderte und - 200
-Sorbinsäure
-arme Lebensmittel
 
 ''
-''
-''
 
-''
-''
 ''
 
 ''
@@ -46722,32 +46998,36 @@ arme Lebensmittel
 ''
 ''
 
-40.13
-40.14
-41
-41.01
-
-''
 ''
 ''
 
 ''
-''
-''
-
-269
 
 ''
 
-211
-212
-213
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+''
+
+268
 
 202
 203
-210
 
 1450
+–
 
 473
 
@@ -46755,84 +47035,100 @@ arme Lebensmittel
 
 472c
 
-Höchstmenge
+471
 
-Natriumbenzoat
-Kaliumbenzoat
-Calciumbenzoat
+466
 
-Kaliumsorbat
-Calciumsorbat
-Benzoesäure
+440
 
-Stärkenatriumoctenylsuccinat
+415
+
+E Nr.
+
+10 g/l
+
+Natriumcarboxymethylcellulose
 
 Zuckerester von Speisefettsäuren
 
-500 mg/kg
-500 mg/kg
-500 mg/kg
-
-1 g/kg
-1 g/kg
-500 mg/kg
-
-1 g/kg
-
-20 g/l
-
 120 mg/l
 
-Mono- und Diglyceride von Speisefett- 5 g/l
-säuren
+Mono- und Diglyceride von Speisefettsäu-5 g/l
+ren
 Citronensäureester von Mono-und Digly- 7 g/l
 ceriden von Speisefettsäuren
 ''
 9 g/l
 
-''
+10 g/l
 
-471
+1.2 g/l
 
-''
+Höchstmenge
+
+Pektine
+
+Xanthan
 
 Zusatzstoff
 
-''
+Kaliumsorbat
+Calciumsorbat
 
-E Nr.
+1 g/kg
+1 g/kg
+
+Stärkenatriumoctenylsuccinat
+20 g/l
+die gleichen Zusatzstoffe wie für die
+entsprechende Säuglingsanfangsnahrung,
+Folgenahrung, Getreidebeikost oder
+andere Beikost mit der Ausnahme der
+genannten Zusatzstoffe unter dieser Ziffer
+40.13 Nährhefe
+–
+alle Zusatzstoffe gemäss Anhang 3
+–
+alle Zusatzstoffe gemäss Anhang 3
+40.14 Mikroalgen
+41
+Energieverminderte und -arme Lebensmittel
+41.01 Energieverminderte und 200
+Sorbinsäure
+1 g/kg
+-arme Lebensmittel
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
 auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
 203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-''
-''
-nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
-auf Fruchtbasis; einzeln oder als Summe von E 210, 211, 212
-und 213; ausgedrückt als freie Säure; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-''
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 
+nur für Erzeugnissen auf Aminosäure- oder Peptidbasis für
+Patienten, die Probleme der Eiweissmalabsorption haben,
+sowie für Patienten mit gastrointestinalen Störungen oder
+angeborenen Stoffwechselstörungen (ab Geburt)
+nur für Erzeugnisse, die bei Magen-Darm-Störungen benutzt
+werden (ab Geburt)
+nur für Erzeugnisse zur diätetischen Behandlung von angeborenen Störungen des Fettsäurestoffwechsels
+(ab Geburt)
 nur für Spezialkost, vor allem eiweissfreie Lebensmittel
 (ab Geburt)
 nur für Erzeugnisse, die als Pulver verkauft werden
 (ab Geburt)
 nur für Erzeugnisse, die als Flüssigkeit verkauft werden
 (ab Geburt)
-nur für Erzeugnisse mit hydroysierten Eiweissstoffen, Peptiden und Aminosäuren
+nur für Erzeugnisse mit hydroysierten Eiweissstoffen,
+Peptiden und Aminosäuren
 nur für Säuglingsanfangs- und Folgenahrung
-mit Ausnahme der Stoffe E 401, 405, 410, 412, 415, 440,
-466, 471, 472c, 473 und 1450 gelten die gleichen Zusatzstoffbestimmungen wie für die entsprechende Säuglingsanfangsnahrung, Folgenahrung, Getreidebeikost oder andere
-Beikost
 
 Bemerkungen
 
@@ -46847,6 +47143,162 @@ Bemerkungen
 
 ''
 ''
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+269
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+''
+
+''
+
+''
+
+421
+950
+
+281
+282
+283
+420
+
+211
+212
+213
+280
+
+210
+
+E Nr.
+
+''
+
+''
+
+''
+
+Mannit
+Acesulfam K
+
+800 mg/kg
+
+1 g/kg
+
+1.2 g/kg
+
+GHP
+350 mg/l
+
+2 g/kg
+2 g/kg
+2 g/kg
+GHP
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+2 g/kg
+
+Natriumbenzoat
+Kaliumbenzoat
+Calciumbenzoat
+Propionsäure
+
+Natriumpropionat
+Calciumpropionat
+Kaliumpropionat
+Sorbit, Sorbitsirup
+
+500 mg/kg
+
+Höchstmenge
+
+Benzoesäure
+
+Zusatzstoff
+
+nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
+auf Fruchtbasis; einzeln oder als Summe von E 210, 211, 212
+und 213; ausgedrückt als freie Säure; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+''
+''
+''
+nur für Brot; einzeln oder als Summe von E 280, 281, 282
+und 283; ausgedrückt als freie Säure; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+''
+''
+''
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+''
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Frühstücksgetreideprodukte mit über 15 % Fasern
+und min. 20 % Kleie; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Süsswaren auf Stärkebasis, Feinbackwaren,
+Konfitüren, Gelees, Marmeladen, Brotaufstriche; zusätzlich
+bzw. abweichend zu/von den in normalen Lebensmitteln
+vergleichbarer Art zulässigen Zusatzstoffen
+nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+''
 
 ''
 
@@ -46859,13 +47311,10 @@ Bemerkungen
 ''
 
 ''
-''
-''
+
 ''
 
 ''
-''
-
 ''
 
 ''
@@ -46886,142 +47335,6 @@ Ziffer
 
 ''
 
-''
-
-421
-950
-
-281
-282
-283
-420
-
-280
-
-E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-''
-
-''
-
-''
-
-''
-
-Mannit
-Acesulfam K
-
-Natriumpropionat
-Calciumpropionat
-Kaliumpropionat
-Sorbit, Sorbitsirup
-
-Propionsäure
-
-Zusatzstoff
-
-500 mg/kg
-
-800 mg/kg
-
-1 g/kg
-
-1.2 g/kg
-
-GHP
-350 mg/l
-
-2 g/kg
-2 g/kg
-2 g/kg
-GHP
-
-2 g/kg
-
-Höchstmenge
-
-nur für Brot; einzeln oder als Summe von E 280, 281, 282
-und 283; ausgedrückt als freie Säure; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-''
-''
-''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-''
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Frühstücksgetreideprodukte mit über 15 % Fasern
-und min. 20 % Kleie; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren auf Stärkebasis, Feinbackwaren, Konfitüren, Gelees, Marmeladen, Brotaufstriche; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
-normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren auf Basis von Trockenobst oder Kakao,
-Süsswaren in Tafelform; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-271
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-''
-
-''
-
-''
-
-''
-
 951
 ''
 
@@ -47031,9 +47344,11 @@ Zusatzstoffverordnung
 
 ''
 
+''
+
 E Nr.
 
-''
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
@@ -47050,9 +47365,9 @@ Aspartam
 
 ''
 
-Zusatzstoff
+''
 
-600 mg/l
+Zusatzstoff
 
 800 mg/kg
 
@@ -47069,8 +47384,14 @@ Zusatzstoff
 
 350 mg/kg
 
+500 mg/kg
+
 Höchstmenge
 
+nur für Süsswaren auf Basis von Trockenobst oder Kakao,
+Süsswaren in Tafelform; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
 nur für Dessertspeisen, Zubereitungen auf Basis von Milch
 und Milchprodukten, Obstkonserven, Obst- und Gemüsezubereitungen; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
@@ -47094,10 +47415,6 @@ Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
 
 Bemerkungen
 
@@ -47110,6 +47427,145 @@ Bemerkungen
 ''
 
 ''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+271
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+''
+
+954
+
+953
+
+''
+
+''
+
+''
+
+''
+
+952
+
+''
+
+''
+
+E Nr.
+
+''
+
+Saccharin
+
+Isomalt
+
+''
+
+''
+
+''
+
+''
+
+Cyclamat
+
+''
+
+''
+
+Zusatzstoff
+
+300 mg/kg
+
+500 mg/kg
+
+GHP
+
+250 mg/kg
+
+250 mg/l
+
+500 mg/kg
+
+1 g/kg
+
+1.6 g/kg
+
+110 mg/l
+
+600 mg/l
+
+Höchstmenge
+
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Suppen; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Feinbackwaren; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Obstkonserven, Konfitüren, Gelees, Marmeladen;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Brotaufstriche; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Dessertspeisen, Zubereitungen aus Milch und Milchprodukten, Obst- und Gemüsezubereitungen; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Süsswaren auf Kakao- oder Trockenobstbasis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln
+vergleichbarer Art zulässigen Zusatzstoffen
+nur für Süsswaren auf Stärkebasis; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+
+Bemerkungen
+
+817.022.31
 
 ''
 
@@ -47153,9 +47609,7 @@ Ziffer
 
 ''
 
-954
-
-953
+955
 
 ''
 
@@ -47164,8 +47618,6 @@ Ziffer
 ''
 
 ''
-
-952
 
 ''
 
@@ -47177,9 +47629,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 ''
 
-Saccharin
-
-Isomalt
+Sucralose
 
 ''
 
@@ -47188,73 +47638,59 @@ Isomalt
 ''
 
 ''
-
-Cyclamat
 
 ''
 
 Zusatzstoff
 
-200 mg/kg
+700 g/kg
 
-300 mg/kg
-
-500 mg/kg
-
-GHP
-
-250 mg/kg
-
-250 mg/l
-
-500 mg/kg
+800 mg/kg
 
 1 g/kg
 
-1.6 g/kg
+80 mg/l
+
+100 mg/kg
 
 110 mg/l
 
+170 mg/kg
+
+200 mg/kg
+
 Höchstmenge
 
-nur für Suppen; zusätzlich bzw. abweichend zu/von den in
-normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Feinbackwaren; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Obstkonserven, Konfitüren, Gelees, Marmeladen;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Brotaufstriche; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Dessertspeisen, Zubereitungen aus Milch und Milchprodukten, Obst- und Gemüsezubereitungen; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Süsswaren auf Kakao- oder Trockenobstbasis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln
-vergleichbarer Art zulässigen Zusatzstoffen
-nur für Süsswaren auf Stärkebasis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
 nur für Obstkonserven, Obst- und Gemüsezubereitungen,
 Konfitüren, Gelees, Marmeladen, Brotaufstriche; zusätzlich
 bzw. abweichend zu/von den in normalen Lebensmitteln
 vergleichbarer Art zulässigen Zusatzstoffen
+nur für Feinbackwaren; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Suppen; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Dessertspeisen, Zubereitungen auf Basis von Milch
+oder Milchprodukten, Speiseeis, Frühstücksgetreideprodukte
+mit über 15 % Fasern und min. 20 % Kleie; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Süsswaren auf Stärkebasis; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Süsswaren auf Kakao- oder Trockenfruchtbasis;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Feinbackwaren; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
 
 Bemerkungen
 
 817.022.31
-
-''
-
-''
-
-''
-
-''
 
 ''
 
@@ -47296,13 +47732,9 @@ Zusatzstoffverordnung
 
 ''
 
-''
+959
 
-''
-
-955
-
-''
+957
 
 ''
 
@@ -47314,15 +47746,27 @@ E Nr.
 
 ''
 
-''
+100 mg/kg
+
+150 mg/kg
+
+50 mg/l
+
+Neohesperidin DC
 
 ''
 
-''
+50 mg/kg
 
-Sucralose
+300 mg/kg
 
-''
+320 mg/kg
+
+400 mg/kg
+
+Höchstmenge
+
+Thaumatin
 
 ''
 
@@ -47332,47 +47776,6 @@ Sucralose
 
 Zusatzstoff
 
-320 mg/kg
-
-400 mg/kg
-
-700 g/kg
-
-800 mg/kg
-
-1 g/kg
-
-80 mg/l
-
-100 mg/kg
-
-110 mg/l
-
-170 mg/kg
-
-Höchstmenge
-
-nur für Feinbackwaren; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Suppen; zusätzlich bzw. abweichend zu/von den in
-normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-oder Milchprodukten, Speiseeis, Frühstücksgetreideprodukte
-mit über 15 % Fasern und min. 20 % Kleie; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren auf Stärkebasis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-nur für Süsswaren auf Kakao- oder Trockenfruchtbasis;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Feinbackwaren; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
 nur für Dessertspeisen, Zubereitungen aus Milch oder Milchprodukten, Obstkonserven, Obst- und Gemüsezubereitungen,
 Konfitüren, Gelees, Marmeladen, Brotaufstriche, Frühstücksgetreideprodukte mit über 15 % Fasern und min. 20 %
 Kleie; zusätzlich bzw. abweichend zu/von den in normalen
@@ -47380,6 +47783,23 @@ Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Süsswaren auf Kakao- oder Trockenfruchtbasis,
+Speiseeis; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Milch oder
+Milchprodukten, Suppen; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Süsswaren auf Stärkebasis, Feinbackwaren; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln
+vergleichbarer Art zulässigen Zusatzstoffen
+nur für Süsswaren auf Kakao- oder Trockenfruchtbasis;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
@@ -47431,11 +47851,11 @@ Ziffer
 
 ''
 
+962
+
 ''
 
-959
-
-957
+''
 
 ''
 
@@ -47451,15 +47871,25 @@ Lebensmittel und Gebrauchsgegenstände
 
 ''
 
+Aspartam-Acesulfamsalz
+
 ''
 
-Neohesperidin DC
-
-Thaumatin
+''
 
 ''
 
 Zusatzstoff
+
+350 mg/kg
+
+350 mg/l
+
+110 mg/l
+
+1 g/kg
+
+800 mg/kg
 
 10 mg/l
 
@@ -47467,32 +47897,8 @@ Zusatzstoff
 
 50 mg/kg
 
-100 mg/kg
-
-150 mg/kg
-
-50 mg/l
-
-50 mg/kg
-
-300 mg/kg
-
 Höchstmenge
 
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren auf Kakao- oder Trockenfruchtbasis,
-Speiseeis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Milch oder
-Milchprodukten, Suppen; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren auf Stärkebasis, Feinbackwaren; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln
-vergleichbarer Art zulässigen Zusatzstoffen
-nur für Süsswaren auf Kakao- oder Trockenfruchtbasis;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Dessertspeisen, Zubereitungen auf Basis von Milch
 oder Milchprodukten, Speiseeis, Obstkonserven, Obst- und
 Gemüsezubereitungen, Konfitüren, Gelees, Marmeladen,
@@ -47506,131 +47912,13 @@ vergleichbarer Art zulässigen Zusatzstoffen
 nur für Bier; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-''
-
-275
-
-Lebensmittel
-
-Ziffer
-
-Zusatzstoffverordnung
-
-966
-967
-968
-
-965
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-962
-
-E Nr.
-
-Lactit
-Xylit
-Erythrit
-
-Maltit, Maltitsirup
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-Aspartam-Acesulfamsalz
-
-Zusatzstoff
-
-GHP
-GHP
-GHP
-
-GHP
-
-25 mg/l
-
-500 mg/kg
-
-350 mg/kg
-
-350 mg/l
-
-110 mg/l
-
-1 g/kg
-
-800 mg/kg
-
-Höchstmenge
-
 nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für Frühstücksgetreideprodukte mit über 15 % Fasern
 und min. 20 % Kleie, Süsswaren auf Stärkebasis, Feinbackwaren, Konfitüren, Gelees, Marmeladen, Brotaufstriche;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Suppen; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
@@ -47639,13 +47927,146 @@ Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zu
 in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für Dessertspeisen, Zubereitungen aus Milch und Milchprodukten, Obstkonserven, Obst- und Gemüsezubereitungen;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+
+Bemerkungen
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+275
+
+''
+
+202
+
+''
+
+966
+967
+968
+–
+
+965
+
+''
+
+''
+
+E Nr.
+
+Maltit, Maltitsirup
+
+''
+
+''
+
+Zusatzstoff
+
+GHP
+
+25 mg/l
+
+500 mg/kg
+
+Höchstmenge
+
+''
+
+Kaliumsorbat
+
+''
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+Lactit
+GHP
+GHP
+Xylit
+Erythrit
+GHP
+Zusatzstoffe wie in normalen Lebensmitteln vergleichbarer Art zulässig mit der
+Ausnahme der genannten Zusatzstoffe
+unter dieser Ziffer
+42
+Zuckerfreie Lebensmittel und Lebensmittel ohne Zuckerzusatz
+42.01 Zuckerfreie Lebensmittel 200
+Sorbinsäure
+1 g/kg
+und Lebensmittel ohne
+Zuckerzusatz
+
+Lebensmittel
+
+Ziffer
+
+Zusatzstoffverordnung
+
+nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
+auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
+203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Marzipan und Persipan; einzeln oder als Summe von
+E 200, 202 und 203; ausgedrückt als freie Säure; zusätzlich
+bzw. abweichend zu/von den in normalen Lebensmitteln
+vergleichbarer Art zulässigen Zusatzstoffen
+nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
+auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
+203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Marzipan und Persipan; einzeln oder als Summe von
+E 200, 202 und 203; ausgedrückt als freie Säure; zusätzlich
+bzw. abweichend zu/von den in normalen Lebensmitteln
+vergleichbarer Art zulässigen Zusatzstoffen
+
 nur für Süsswaren auf Kakao- oder Trockenfruchtbasis;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Bier; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
 ''
 ''
@@ -47654,6 +48075,36 @@ Bemerkungen
 
 817.022.31
 
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
 ''
 
 ''
@@ -47664,93 +48115,105 @@ Bemerkungen
 
 276
 
+Lebensmittel
+
+Ziffer
+
 ''
 
 ''
+
+950
+
+421
+927b
+
+212
+213
+420
+
+210
 
 ''
 
 203
 
-''
+E Nr.
 
-202
-
-''
-
-Calciumsorbat
+Lebensmittel und Gebrauchsgegenstände
 
 ''
 
-Kaliumsorbat
+1.2 g/kg
+
+2 g/kg
+
+2.5 g/kg
+
+Acesulfam K
+
+''
+
+GHP
+30 g/kg
+
+500 mg/kg
+500 mg/kg
+GHP
+
+500 mg/kg
 
 1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-''
-
-''
-
-''
-
-''
 
 1 g/kg
 
 Höchstmenge
 
+Mannit
+Carbamid
+
+Kaliumbenzoat
+Calciumbenzoat
+Sorbit, Sorbitsirup
+
+Benzoesäure
+
 ''
+
+Calciumsorbat
 
 Zusatzstoff
 
+nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
+auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
+203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Marzipan und Persipan; einzeln oder als Summe von
+E 200, 202 und 203; ausgedrückt als freie Säure; zusätzlich
+bzw. abweichend zu/von den in normalen Lebensmitteln
+vergleichbarer Art zulässigen Zusatzstoffen
+nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
+auf Fruchtbasis; einzeln oder als Summe von E 210, 211, 212
+und 213; ausgedrückt als freie Säure; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 ''
-
-E Nr.
-
-1 g/kg
-
-Lebensmittel
-
-42
-Zuckerfreie Lebensmittel und Lebensmittel ohne Zuckerzusatz
-42.01 Zuckerfreie Lebensmittel 200
-Sorbinsäure
-und Lebensmittel ohne
-Zuckerzusatz
-
-Ziffer
-
-Lebensmittel und Gebrauchsgegenstände
-
-nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
-auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
-203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Marzipan und Persipan; einzeln oder als Summe von
-E 200, 202 und 203; ausgedrückt als freie Säure; zusätzlich
-bzw. abweichend zu/von den in normalen Lebensmitteln
-vergleichbarer Art zulässigen Zusatzstoffen
-nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
-auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
-203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Marzipan und Persipan; einzeln oder als Summe von
-E 200, 202 und 203; ausgedrückt als freie Säure; zusätzlich
-bzw. abweichend zu/von den in normalen Lebensmitteln
-vergleichbarer Art zulässigen Zusatzstoffen
-nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
-auf Fruchtbasis; einzeln oder als Summe von E 200, 202,
-203, 210, 211, 212 und 213; ausgedrückt als freie Säure;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Marzipan und Persipan; einzeln oder als Summe von
-E 200, 202 und 203; ausgedrückt als freie Säure; zusätzlich
-bzw. abweichend zu/von den in normalen Lebensmitteln
-vergleichbarer Art zulässigen Zusatzstoffen
+''
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+''
+nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Kaugummi, Eistüten und -waffeln; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Frühstücksgetreideprodukte mit über 15 % Fasern
+und min. 20 % Kleie; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
 
 Bemerkungen
 
@@ -47759,11 +48222,6 @@ Bemerkungen
 ''
 
 ''
-''
-''
-
-''
-''
 
 ''
 
@@ -47779,11 +48237,6 @@ Bemerkungen
 
 ''
 
-''
-''
-''
-
-''
 ''
 
 ''
@@ -47810,22 +48263,17 @@ Zusatzstoffverordnung
 
 ''
 
-''
+951
 
 ''
 
 ''
 
-950
+''
 
-421
-927b
+''
 
-212
-213
-420
-
-210
+''
 
 E Nr.
 
@@ -47833,24 +48281,29 @@ E Nr.
 
 ''
 
-''
+Aspartam
 
 ''
 
 ''
 
-Acesulfam K
+''
 
-Mannit
-Carbamid
+''
 
-Kaliumbenzoat
-Calciumbenzoat
-Sorbit, Sorbitsirup
-
-Benzoesäure
+''
 
 Zusatzstoff
+
+2 g/kg
+
+5.5 g/kg
+
+6 g/kg
+
+350 mg/l
+
+350 mg/kg
 
 500 mg/kg
 
@@ -47858,42 +48311,8 @@ Zusatzstoff
 
 1 g/kg
 
-1.2 g/kg
-
-2 g/kg
-
-2.5 g/kg
-
-GHP
-30 g/kg
-
-500 mg/kg
-500 mg/kg
-GHP
-
-500 mg/kg
-
 Höchstmenge
 
-nur für Konfitüren, Gelees, Marmeladen und Brotaufstriche
-auf Fruchtbasis; einzeln oder als Summe von E 210, 211, 212
-und 213; ausgedrückt als freie Säure; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-''
-''
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-''
-nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Kaugummi, Eistüten und -waffeln; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Frühstücksgetreideprodukte mit über 15 % Fasern
-und min. 20 % Kleie; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
 nur für Süsswaren auf Stärkebasis, Brotaufstriche; zusätzlich
 bzw. abweichend zu/von den in normalen Lebensmitteln
 vergleichbarer Art zulässigen Zusatzstoffen
@@ -47901,7 +48320,24 @@ nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für Süsswaren (ausgenommen solche auf Stärkebasis);
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Dessertspeisen, Zubereitungen auf Basis von Milch
+und Milchprodukten, Obstkonserven; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Süsswaren auf Kakao-, Trockenfrucht- oder Stärkebasis, stark aromatisierte Rachenerfrischungspastillen;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
@@ -47945,7 +48381,7 @@ Lebensmittel
 
 Ziffer
 
-''
+953
 
 ''
 
@@ -47953,9 +48389,9 @@ Ziffer
 
 ''
 
-''
+952
 
-951
+''
 
 ''
 
@@ -47965,7 +48401,7 @@ E Nr.
 
 Lebensmittel und Gebrauchsgegenstände
 
-''
+Isomalt
 
 ''
 
@@ -47973,9 +48409,9 @@ Lebensmittel und Gebrauchsgegenstände
 
 ''
 
-''
+Cyclamat
 
-Aspartam
+''
 
 ''
 
@@ -47983,38 +48419,24 @@ Aspartam
 
 Zusatzstoff
 
+GHP
+
+250 mg/kg
+
+250 mg/l
+
+500 mg/kg
+
+1 g/kg
+
 600 mg/l
 
 800 mg/kg
 
 1 g/kg
 
-2 g/kg
-
-5.5 g/kg
-
-6 g/kg
-
-350 mg/l
-
-350 mg/kg
-
 Höchstmenge
 
-nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-und Milchprodukten, Obstkonserven; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren auf Kakao-, Trockenfrucht- oder Stärkebasis, stark aromatisierte Rachenerfrischungspastillen; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln
-vergleichbarer Art zulässigen Zusatzstoffen
 nur für Dessertspeisen, Zubereitungen auf Basis von Milch
 oder Milchprodukten, Süsswaren (ausgenommen solche auf
 Kakao-, Trockenfrucht- oder Stärkebasis), Obstkonserven,
@@ -48028,6 +48450,22 @@ nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
 Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
 in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
+nur für Obstkonserven; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Brotaufstriche; zusätzlich bzw. abweichend zu/von
+den in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Dessertspeisen, Zubereitungen auf Basis von Milch
+und Milchprodukten; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
@@ -48083,6 +48521,16 @@ Zusatzstoffverordnung
 
 ''
 
+955
+
+''
+
+''
+
+''
+
+''
+
 ''
 
 ''
@@ -48091,17 +48539,17 @@ Zusatzstoffverordnung
 
 954
 
-953
-
-''
-
-''
-
-''
-
-952
-
 E Nr.
+
+''
+
+Sucralose
+
+''
+
+''
+
+''
 
 ''
 
@@ -48113,17 +48561,17 @@ E Nr.
 
 Saccharin
 
-Isomalt
-
-''
-
-''
-
-''
-
-Cyclamat
-
 Zusatzstoff
+
+3 g/kg
+
+2.4 g/kg
+
+80 mg/l
+
+100 mg/kg
+
+200 mg/kg
 
 300 mg/kg
 
@@ -48135,35 +48583,11 @@ Zusatzstoff
 
 3 g/kg
 
-GHP
-
-250 mg/kg
-
-250 mg/l
-
-500 mg/kg
-
-1 g/kg
-
 Höchstmenge
 
-nur für Obstkonserven; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Brotaufstriche; zusätzlich bzw. abweichend zu/von
-den in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-und Milchprodukten; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
 in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
@@ -48171,9 +48595,26 @@ nur für Eistüten und -waffeln; zusätzlich bzw. abweichend
 zu/von den in normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen
 nur für Süsswaren (ausgenommen solche auf Stärkebasis);
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Süsswaren auf Stärkebasis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Süsswaren auf Stärkebasis; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Obstkonserven, Brotaufstriche; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Dessertspeisen, Zubereitungen auf Basis von Milch
+oder Milchprodukten, Speiseeis, Frühstücksgetreideprodukte
+mit über 15 % Fasern und min. 20 % Kleie; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
 
 Bemerkungen
 
@@ -48219,13 +48660,13 @@ Ziffer
 
 ''
 
-''
+959
+
+957
 
 ''
 
 ''
-
-955
 
 ''
 
@@ -48239,13 +48680,13 @@ Lebensmittel und Gebrauchsgegenstände
 
 ''
 
-''
+Neohesperidin DC
+
+Thaumatin
 
 ''
 
 ''
-
-Sucralose
 
 ''
 
@@ -48255,54 +48696,59 @@ Sucralose
 
 Zusatzstoff
 
+150 mg/kg
+
+400 mg/kg
+
+50 mg/kg
+
+300 mg/l
+
+320 mg/kg
+
 400 mg/kg
 
 800 mg/kg
 
 1 g/kg
 
-3 g/kg
-
-2.4 g/kg
-
-80 mg/l
-
-100 mg/kg
-
-200 mg/kg
-
 Höchstmenge
 
-nur für Obstkonserven, Brotaufstriche; zusätzlich bzw.
+nur für Süsswaren (ausgenommen solche auf Kakao- oder
+Trockenfruchtbasis), stark aromatisierte Rachenerfrischungspastillen; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+nur für Süsswaren auf Kakao- oder Trockenfruchtbasis,
+Eistüten und -waffeln, Essoblaten; zusätzlich bzw.
 abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-oder Milchprodukten, Speiseeis, Frühstücksgetreideprodukte
-mit über 15 % Fasern und min. 20 % Kleie; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+oder Milchprodukten, Obstkonserven, Brotaufstriche, Frühstücksgetreideerzeugnisse mit über 15 % Fasern und min.
+20 % Kleie, Essoblaten; zusätzlich bzw. abweichend zu/von
+den in den normalen Lebensmitteln vergleichbarer Art
+zulässigen Zusatzstoffen
+nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
 nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
 Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
 in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
+nur für Süsswaren, Kaugummi, Speiseeis; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Kaugummi, sehr kleine Zuckerwaren zur Erfrischung
+des Atems; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
-nur für Süsswaren auf Stärkebasis, stark aromatisierte Rachenerfrischungspastillen; zusätzlich bzw. abweichend
-zu/von den in normalen Lebensmitteln vergleichbarer Art
-zulässigen Zusatzstoffen
-nur für Süsswaren auf Kakao- oder Trockenfruchtbasis,
-Eistüten und -waffeln, Essoblaten; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-oder Milchprodukten, Obstkonserven, Brotaufstriche, Frühstücksgetreideerzeugnisse mit über 15 % Fasern und min. 20
-% Kleie, Essoblaten; zusätzlich bzw. abweichend zu/von den
-in den normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
+nur für Süsswaren auf Stärkebasis; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
 817.022.31
+
+''
+
+''
 
 ''
 
@@ -48352,161 +48798,17 @@ Zusatzstoffverordnung
 
 ''
 
-959
-
-957
-
-''
-
-''
-
-E Nr.
-
-''
-
-''
-
-''
-
-''
-
-Neohesperidin DC
-
-Thaumatin
-
-''
-
-''
-
-Zusatzstoff
-
-50 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-150 mg/kg
-
-400 mg/kg
-
-50 mg/kg
-
-300 mg/l
-
-320 mg/kg
-
-Höchstmenge
-
-nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
-normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-nur für Süsswaren, Kaugummi, Speiseeis; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Kaugummi, sehr kleine Zuckerwaren zur Erfrischung
-des Atems; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Süsswaren auf Stärkebasis; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-nur für Süsswaren (ausgenommen solche auf Stärkebasis);
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-oder Milchprodukten, Speiseeis, Obstkonserven, Brotaufstriche, Eistüten und -waffeln, Frühstücksgetreideprodukte mit
-über 15 % Fasern und min. 20 % Kleie; zusätzlich bzw.
-abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Milch oder
-Milchprodukten; zusätzlich bzw. abweichend zu/von den in
-normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-
-Bemerkungen
-
-817.022.31
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-''
-
-282
-
-Lebensmittel
-
-Ziffer
-
-966
-967
-
-965
-
-''
-
-''
-
-''
-
-''
-
-''
-
-''
-
 962
 
 ''
 
+''
+
+''
+
+''
+
 E Nr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Lactit
-Xylit
-
-Maltit, Maltitsirup
-
-''
-
-''
 
 ''
 
@@ -48520,16 +48822,13 @@ Aspartam-Acesulfamsalz
 
 ''
 
+''
+
+''
+
+''
+
 Zusatzstoff
-
-GHP
-GHP
-
-GHP
-
-350 mg/l
-
-350 mg/kg
 
 500 mg/kg
 
@@ -48543,69 +48842,138 @@ GHP
 
 30 mg/l
 
+50 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
 Höchstmenge
 
+nur für Süsswaren (ausgenommen solche auf Stärkebasis);
+zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für Dessertspeisen, Zubereitungen auf Basis von Milch
+oder Milchprodukten, Speiseeis, Obstkonserven, Brotaufstriche, Eistüten und -waffeln, Frühstücksgetreideprodukte
+mit über 15 % Fasern und min. 20 % Kleie; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Milch oder
+Milchprodukten; zusätzlich bzw. abweichend zu/von den in
+normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
 nur für alkoholfreie Getränke auf Basis von Fruchtsaft oder
 aromatisiertem Wasser, Instant- und Fertiggetränke; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln
 vergleichbarer Art zulässigen Zusatzstoffen
 nur für sehr kleine Zuckerwaren zur Erfrischung des Atems;
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 nur für Kaugummi; zusätzlich bzw. abweichend zu/von den
 in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für Frühstücksgetreideprodukte mit über 15 % Fasern
-und min. 20 % Kleie, Süsswaren auf Stärkebasis, Brotaufstriche, Essoblaten; zusätzlich bzw. abweichend zu/von den in
-normalen Lebensmitteln vergleichbarer Art zulässigen
+und min. 20 % Kleie, Süsswaren auf Stärkebasis, Brotaufstriche, Essoblaten; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für Speiseeis; zusätzlich bzw. abweichend zu/von den in
 normalen Lebensmitteln vergleichbarer Art zulässigen
 Zusatzstoffen
 nur für Süsswaren (ausgenommen solche auf Stärkebasis);
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-nur für Dessertspeisen, Zubereitungen auf Basis von Milch
-und Milchprodukten, Obstkonserven; zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer
-Art zulässigen Zusatzstoffen
-nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
-Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
-in normalen Lebensmitteln vergleichbarer Art zulässigen
-Zusatzstoffen
-zusätzlich bzw. abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
-''
-''
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
 
 Bemerkungen
 
 817.022.31
 
 ''
+
+''
+
 ''
 
 ''
 ''
+''
+''
 
-283
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+282
 
 Lebensmittel
 
 Ziffer
 
-Zusatzstoffverordnung
-
-968
-1204
-
-E Nr.
-
+Lactit
+Xylit
 Erythrit
 Pullulan
 
+Zusatzstoffe wie in normalen Lebensmitteln vergleichbarer Art zulässig mit der
+Ausnahme der genannten Zusatzstoffe
+unter dieser Ziffer
+
+–
+
+Maltit, Maltitsirup
+
+''
+
+''
+
 Zusatzstoff
+
+966
+967
+968
+1204
+
+965
+
+''
+
+''
+
+E Nr.
+
+Lebensmittel und Gebrauchsgegenstände
 
 GHP
 GHP
+GHP
+GHP
+
+GHP
+
+350 mg/l
+
+350 mg/kg
 
 Höchstmenge
 
+nur für Dessertspeisen, Zubereitungen auf Basis von Milch
+und Milchprodukten, Obstkonserven; zusätzlich bzw.
+abweichend zu/von den in normalen Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+nur für alkoholfreie Getränke auf Basis von Fruchtsaft,
+Milch, Milchprodukten oder aromatisiertem Wasser, Instantund Fertiggetränke; zusätzlich bzw. abweichend zu/von den
+in normalen Lebensmitteln vergleichbarer Art zulässigen
+Zusatzstoffen
+zusätzlich bzw. abweichend zu/von den in normalen
+Lebensmitteln vergleichbarer Art zulässigen Zusatzstoffen
+''
+''
 ''
 nur für sehr kleine Zuckerwaren zur Erfrischung des Atems
 in Form dünner Blättchen
@@ -48614,38 +48982,47 @@ Bemerkungen
 
 817.022.31
 
+Zusatzstoffverordnung
+
 817.022.31
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 8
+Anhang 812
 (Art. 5 Abs. 2)
 
 Spezifische Reinheitskriterien für Zusatzstoffe
-Die Zusatzstoffe haben den Reinheitskriterien zu entsprechen, die in folgenden EGRichtlinien (Stand 1. Juli 2007) festgelegt sind:
+Die Zusatzstoffe haben den Reinheitskriterien zu entsprechen, die in folgenden EGRichtlinien (Stand 30. April 2009) festgelegt sind:
+
+12
+13
+14
+15
+
 a.
 
-Richtlinie 95/31/EG der Kommission vom 5. Juli 199510 zur Festlegung spezifischer Reinheitskriterien für Süssungsmittel, die in Lebensmitteln verwendet werden dürfen;
+Richtlinie 2008/60/EG der Kommission vom 17. Juni 200813 zur Festlegung
+spezifischer Reinheitskriterien für Süssungsmittel, die in Lebensmitteln
+verwendet werden dürfen;
 
 b.
 
-Richtlinie 95/45/EG der Kommission vom 26. Juli 199511 zur Festlegung
-spezifischer Reinheitskriterien für Lebensmittelfarbstoffe;
+Richtlinie 2008/128/EG der Kommission vom 22. Dezember 200814 zur
+Festlegung spezifischer Reinheitskriterien für Lebensmittelfarbstoffe;
 
 c.
 
-Richtlinie 96/77/EG der Kommission vom 2. Dezember 199612 zur Festlegung spezifischer Reinheitskriterien für andere Lebensmittelzusatzstoffe
+Richtlinie 2008/84/EG der Kommission vom 27. August 200815 zur Festlegung spezifischer Reinheitskriterien für andere Lebensmittelzusatzstoffe
 als Farbstoffe und Süssungsmittel.
 
-10
-11
-12
+Bereinigt gemäss Ziff. II Abs. 4 der V des EDI vom 11. Mai 2009, in Kraft seit
+25. Mai 2009 (AS 2009 2047).
+ABl. L 158 vom 18.6.2008, S. 17 (berichtigt durch ABl. L 202 vom 31.7.2008, S. 74)
+ABl. L 6 vom 10.1.2009, S. 20
+ABl. L 253 vom 20.9.2008, S. 1 (zuletzt geändert durch RL 2009/10/EG, ABl. L 44 vom
+14.02.2009, S. 62)
+
+283
+
+817.022.31
 
 284
 
-ABl. L 178 vom 28.7.1995, S. 1 (zuletzt geändert durch RL 2006/128/EG, ABl. L 346
-vom 9.12.2006, S. 6)
-ABl. L 226 vom 22.9.1995, S. 1 (zuletzt geändert durch RL 2006/33/EG, ABl. L 82 vom
-21.3.2006, S. 10)
-ABl. L 339 vom 30.12.1996, S. 1 (zuletzt geändert durch RL 2006/129/EG, ABl. L 346
-vom 9.12.2006, S. 15)
+Lebensmittel und Gebrauchsgegenstände
