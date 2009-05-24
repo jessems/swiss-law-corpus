@@ -4,18 +4,19 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090101-fr-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFI
 sur les boissons sans alcool (en particulier thé,
 infusions, café, jus, sirops, limonades)
+du 23 novembre 2005 (Etat le 25
 
 817.022.111
 
-du 23 novembre 2005 (Etat le 1er janvier 2009)
+mai 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -94,7 +95,7 @@ janv. 2007 (RO 2006 4975).
 817.022.111
 l.
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 guarana;
 
@@ -240,7 +241,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 c.
 
@@ -376,7 +377,7 @@ RS 817.022.21
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Chapitre 3
 
@@ -517,7 +518,7 @@ RS 817.022.21
 817.022.111
 Art. 19
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Exigences
 
@@ -639,7 +640,7 @@ RS 817.022.21
 817.022.111
 b.
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 une mention telle que «contient du gaz carbonique» figurant à proximité de
 la dénomination spécifique dans le cas des produits additionnés de plus de
@@ -774,7 +775,7 @@ les dispositions de l’al. 1, let. d et e, sont applicables par analogie.
 817.022.111
 Art. 31
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Dénomination spécifique
 
@@ -814,8 +815,8 @@ pour une teneur en matière sèche d’au moins
 2. «concentré double»
 pour une teneur en matière sèche d’au moins
 24 % masse
-3. «concentré triple»
 pour une teneur en matière sèche d’au moins
+3. «concentré triple»
 36 % masse;
 
 b.
@@ -843,11 +844,11 @@ Art. 33
 
 Définition
 
-1 Les boissons instantanées et les boissons prêtes à la consommation (p.ex. «ice
+1 Les boissons instantanées et les boissons prêtes à la consommation (p. ex. «ice
 
-tea») sont des boissons à préparer ou prêtes à la consommation, à base d’ingrédients
-tels que café, succédané du café, thé, guarana, plantes, fruits, leurs extraits ou
-concentrés.
+tea», «boisson rafraîchissante aux extraits de thé») sont des boissons à préparer ou
+prêtes à la consommation, à base d’ingrédients tels que café, succédané du café, thé,
+guarana, plantes, fruits, leurs extraits ou concentrés.26
 2 L’addition d’ingrédients tels que sucres, maltodextrine, lait en poudre ou dioxyde
 
 de carbone est admise.
@@ -855,9 +856,9 @@ Art. 34
 
 Etiquetage
 
-1 Les indications requises à l’art. 2 OEDAl26 doivent être complétées par les infor-
+1 Les indications requises à l’art. 2 OEDAl27 doivent être complétées par les infor-
 
-mations suivantes:27
+mations suivantes:28
 a.
 
 la part de l’extrait, en pour-cent masse, ou, dans le cas des produits prêts à
@@ -867,38 +868,37 @@ b.
 
 une mention telle que «contient du gaz carbonique», à proximité de la dénomination spécifique, si le produit contient plus de 2 g de dioxyde de carbone par litre;
 
-c.28 une mention à proximité de la dénomination spécifique telle que «contient
+c.29 une mention à proximité de la dénomination spécifique telle que «contient
 de la caféine»; si le produit contient plus de 30 mg de caféine par litre; si la
 teneur en caféine est supérieure à 150 mg/l, la mention doit être «teneur élevée en caféine», suivie entre parenthèses de la déclaration de la teneur en caféine en mg/100 ml; sont exemptés de mention les produits dont la dénomination spécifique comprend le terme thé ou café.
-2 La représentation graphique d’ingrédients est admise même si les propriétés orga-
-
-noleptiques sont obtenues essentiellement par adjonction d’arômes, pour autant que
-l’indication «à l’arôme de X» ou «au goût de X» figure dans le même champ visuel
-que la représentation graphique.29
+2 ...30
 
 26
 27
 28
 29
+30
 
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2023).
 RS 817.022.21
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4975).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4975).
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4975).
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4975). Abrogé par le ch. I
+de l'O du DFI du 11 mai 2009, avec effet au 25 mai 2009 (RO 2009 2023).
 
 13
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Chapitre 10
 Vermouth sans alcool, apéritif sans alcool,
 bitter (amer) sans alcool, cidre sans alcool, bière sans alcool,
-vin sans alcool, vin mousseux sans alcool30
+vin sans alcool, vin mousseux sans alcool31
 Section 1
 Vermouth sans alcool
 Art. 35
@@ -913,13 +913,13 @@ Exigences
 
 La teneur en extrait exempt de sucre doit être d’au moins 10 g par litre.
 
-Section 231
+Section 232
 
 ...
 
 Art. 37 à 40
 
-Section 332
+Section 333
 
 Apéritif sans alcool, bitter (amer) sans alcool
 
@@ -942,9 +942,9 @@ Exigences
 que sucres, miel ou vin sans alcool.
 2 La teneur en extrait exempt de sucre doit être d’au moins 10 g par litre.
 
-30
 31
 32
+33
 
 14
 
@@ -973,7 +973,7 @@ sans alcool» ou «bitter ou amer exempt d’alcool».
 
 2 g de dioxyde de carbone par litre, une mention telle que «contient du gaz carbonique» doit figurer à proximité de la dénomination spécifique.
 
-Section 433
+Section 434
 
 ...
 
@@ -1014,7 +1014,7 @@ Si le cidre sans alcool a été additionné de plus de 2 g de dioxyde de carbone
 une mention telle que «contient du gaz carbonique» doit figurer à proximité de la
 dénomination spécifique.
 
-33
+34
 
 Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4975).
@@ -1023,7 +1023,7 @@ Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Section 6
 
@@ -1043,7 +1043,7 @@ Exigences
 2 La bière sans alcool doit satisfaire par analogie aux mêmes exigences que la bière
 
 en vertu de l’art. 41 de l’ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcoolisées34.
+alcoolisées35.
 Art. 53
 
 Dénomination spécifique
@@ -1051,7 +1051,7 @@ Dénomination spécifique
 La dénomination spécifique est «bière sans alcool», «bière exempte d’alcool» ou
 «bière désalcoolisée».
 
-Section 735
+Section 736
 
 Vin sans alcool, vin mousseux sans alcool
 
@@ -1077,12 +1077,12 @@ est admise.
 être rajoutés en quantité équivalente à la teneur initiale.
 4 Au surplus, les exigences s’appliquant au vin en vertu de l’art. 6 de l’ordonnance
 
-du DFI du 23 novembre 2005 sur les boissons alcooliques36 sont applicables par
+du DFI du 23 novembre 2005 sur les boissons alcooliques37 sont applicables par
 analogie au vin sans alcool et au vin mousseux sans alcool.
 
-34
 35
 36
+37
 
 16
 
@@ -1155,7 +1155,7 @@ port à la matière sèche.
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Section 3
 
@@ -1220,19 +1220,20 @@ Définition
 L’extrait de café (extrait de café soluble, café soluble, café instantané) est l’extrait
 plus ou moins concentré obtenu exclusivement par extraction aqueuse à partir de
 café torréfié.
+
+18
+
+Boissons sans alcool
+
 Art. 63
+
+817.022.111
 
 Exigences
 
 1 Outre les substances insolubles technologiquement inévitables, l’extrait de café ne
 
 doit contenir que les composants solubles et aromatiques du café.
-18
-
-Boissons sans alcool
-
-817.022.111
-
 2 Les procédés d’hydrolyse avec adjonction d’acides ou de bases sont interdits.
 3 La teneur en matière sèche provenant du café doit être:
 
@@ -1289,7 +1290,13 @@ Définition
 
 L’extrait de chicorée (extrait de chicorée soluble, chicorée soluble, chicorée instantanée) est l’extrait obtenu exclusivement par extraction aqueuse à partir de chicorée
 torréfiée.
+
+19
+
+817.022.111
 Art. 67
+
+Denrées alimentaires et objets usuels
 
 Exigences
 
@@ -1303,12 +1310,8 @@ moins 95 % masse;
 b.
 
 pour l’extrait de chicorée en pâte: de 70 à 85 % masse;
-19
 
-817.022.111
 c.
-
-Denrées alimentaires et divers objets usuels
 
 pour l’extrait de chicorée sous forme liquide: de 25 à 55 % masse.
 
@@ -1352,6 +1355,9 @@ Art. 70
 Dénomination spécifique
 
 La dénomination spécifique peut être complétée par la mention «concentré»:
+
+20
+
 a.
 
 pour l’extrait de café sous forme liquide: si sa teneur en matière sèche provenant du café dépasse 25 % masse;
@@ -1361,26 +1367,20 @@ b.
 pour l’extrait de chicorée sous forme liquide: si sa teneur en matière sèche
 provenant de la chicorée dépasse 45 % masse.
 
+817.022.111
+
+Boissons sans alcool
+
 Art. 71
 
 Indications complémentaires
 
 1 Dans le cas des extraits de café et de chicorée, les indications requises à l’art. 2
 
-OEDAl37 doivent être complétées par les informations suivantes:
+OEDAl38 doivent être complétées par les informations suivantes:
 a.
 
-37
-
-20
-
 pour les extraits correspondants: la mention «décaféiné» ou «sans caféine»;
-
-RS 817.022.21
-
-817.022.111
-
-Boissons sans alcool
 
 b.
 
@@ -1416,7 +1416,6 @@ Définition
 
 On entend par thé (thé vert et thé noir) les bourgeons et les jeunes feuilles de l’arbre
 à thé (Camellia sinensis L.) préparés selon le procédé usuel.
-
 Art. 73
 
 Exigences
@@ -1434,11 +1433,15 @@ Art. 74
 Le thé décaféiné ou sans caféine est un thé dont la teneur en caféine ne dépasse pas
 0,1 % masse.
 
+38
+
+RS 817.022.21
+
 21
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Section 3
 
@@ -1486,7 +1489,7 @@ toxiques et dont l’effet n’est pas principalement pharmacologique sont admis
 la préparation d’infusions.
 2 Seuls les fruits mentionnés à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005
 
-sur les fruits, les légumes et leurs dérivés38 sont admis pour la préparation
+sur les fruits, les légumes et leurs dérivés39 sont admis pour la préparation
 d’infusions aux fruits. Au lieu du fruit entier, on peut utiliser des parties de celui-ci
 (p.ex. sa peau).
 3 Les mélanges de plantes à infusion, de fruits à infusion et de thé sont admis.
@@ -1494,7 +1497,7 @@ d’infusions aux fruits. Au lieu du fruit entier, on peut utiliser des parties 
 L’addition de jus de fruits ou de jus de légumes ou de concentrés de ces jus est
 admise pour les colorer.
 
-38
+39
 
 22
 
@@ -1516,11 +1519,7 @@ plantes ou fruits à infusion doit être explicite (p.ex. «mélanges de plantes
 
 2 La dénomination spécifique des produits aromatisés à base de thé noir, de plantes à
 infusion ou de fruits à infusion est respectivement «thé aromatisé», «infusion aromatisée» ou «infusion aromatisée de fruits».
-3 La représentation graphique d’ingrédients est admise pour les produits aromatisés à
-
-base de thé noir, de plantes à infusion ou de fruits à infusion, même si leurs propriétés organoleptiques sont obtenues essentiellement par adjonction d’arômes, pour
-autant que l’indication «à l’arôme de X» ou «au goût de X» (p.ex. «à l’arôme de
-fraise») figure dans le même champ visuel que la représentation graphique.
+3 ...40
 
 Chapitre 13
 Art. 81
@@ -1549,14 +1548,19 @@ mination spécifique, et la teneur en caféine doit être indiquée en mg par 10
 «contient de la caféine» doit être indiquée si la teneur en caféine du produit dépasse
 30 mg par ration journalière.
 
+40
+
+Abrogé par le ch. I de l'O du DFI du 11 mai 2009, avec effet au 25 mai 2009
+(RO 2009 2023).
+
 23
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Chapitre 13a39
-Art. 83a40
+Chapitre 13a41
+Art. 83a42
 
 Boisson à base de soja et boisson à base de céréales
 
@@ -1564,7 +1568,8 @@ Boisson à base de soja
 
 La boisson à base de soja est obtenue par filtration ou décantation et par cuisson de
 l’extrait soluble de fèves de soja trempées et concassées. Elle peut être acidifiée au
-moyen de microorganismes appropriés, inoffensifs pour la santé.
+moyen de microorganismes appropriés, inoffensifs pour la santé, le cas échéant,
+additionnés de sucres comme substrats de fermentation.43
 Art. 83b
 
 Boisson à base de céréales
@@ -1574,7 +1579,7 @@ Boisson à base de céréales
 avec ou sans saccharification enzymatique, les enzymes ayant été désactivés avant la
 mise sur le marché. Elle peut être filtrée ou décantée et contenir d’autres ingrédients
 tels qu’huile comestible, sel comestible, maltodextrine et amidon. Elle peut être
-acidifiée au moyen de microorganismes appropriés, inoffensifs pour la santé.41
+acidifiée au moyen de microorganismes appropriés, inoffensifs pour la santé.44
 2 La dénomination spécifique est «drink x», «drink à base de céréales x» ou «bois-
 
 son à base de x», où x signifie l’espèce de céréale. Si une boisson à base de céréales
@@ -1585,7 +1590,7 @@ Chapitre 14
 
 Modification de l’annexe
 
-Art. 8442
+Art. 8445
 L’Office fédéral de la santé publique adapte régulièrement les annexes de la présente
 ordonnance selon l’évolution des connaissances scientifiques et techniques ainsi que
 des législations des principaux partenaires commerciaux de la Suisse.
@@ -1597,16 +1602,19 @@ Entrée en vigueur
 Art. 85
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-39
-40
 41
 42
+43
+44
+45
 
 24
 
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4975).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur de la phrase selon le ch. I de l'O du DFI du 11 mai 2009,
+en vigueur depuis le 25 mai 2009 (RO 2009 2023).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6043).
@@ -1615,19 +1623,19 @@ Boissons sans alcool
 
 817.022.111
 
-Disposition finale de la modification du 15 novembre 200643
+Disposition finale de la modification du 15 novembre 200646
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-Disposition transitoire de la modification du 7 mars 200844
+Disposition transitoire de la modification du 7 mars 200847
 Les denrées alimentaires concernées par la modification du 7 mars 2008 de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien
 droit jusqu’au 31 mars 2009. Elles peuvent être remises au consommateur jusqu’à
 épuisement des stocks.
 
-43
-44
+46
+47
 
 RO 2006 4975
 RO 2008 1021
@@ -1636,9 +1644,9 @@ RO 2008 1021
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexe 145
+Annexe 148
 (art. 3a)
 
 Traitements et substances autorisés
@@ -1651,8 +1659,7 @@ procédés mécaniques d’extraction,
 
 2.
 
-procédés physiques usuels et procédés d’extraction à l’eau (procédé «in
-line» – diffusion) de la partie comestible des fruits pour la fabrication des jus
+procédés physiques usuels et procédés d’extraction à l’eau (procédé «in line» – diffusion) de la partie comestible des fruits pour la fabrication des jus
 de fruits concentrés, à condition que les jus de fruits concentrés ainsi obtenus
 soient conformes aux exigences contenues dans l’art. 3, al. 1; le procédé
 d’extraction à l’eau de la partie comestible des fruits n’est pas autorisé pour
@@ -1667,8 +1674,8 @@ que la quantité totale de SO2 présente dans le produit fini n’excède pas
 
 B. Substances
 
-45
-46
+48
+49
 
 26
 
@@ -1711,7 +1718,7 @@ adjuvants de filtration et adjuvants de précipitation chimiquement inertes
 polyvinylpyrrolidone, polystyrène) conformes au Règlement (CE)
 no 1935/2004 du 27 octobre 2004 concernant les matériaux et objets destinés
 à entrer en contact avec des denrées alimentaires (Règlement CE
-no 1935/2004)46,
+no 1935/2004)49,
 
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 JO L 338/4 du 13.11.2004, p. 4. Le texte de ce règlement peut être consulté ou commandé
@@ -1730,9 +1737,9 @@ minéraux.
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexe 247
+Annexe 250
 (art. 8, al. 1 et 3)
 
 Teneurs minimales en jus de fruits ou en purée de fruits
@@ -1775,7 +1782,7 @@ Citrons (Citrus limon, Citrus limonum)
 et limettes (Citrus aurantifolia)
 Autres fruits de cette catégorie
 
-47
+50
 
 28
 
@@ -1875,4 +1882,4 @@ Autres fruits de cette catégorie
 
 30
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels

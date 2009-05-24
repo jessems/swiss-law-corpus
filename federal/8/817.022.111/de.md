@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090101-de-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kräutertee, Kaffee, Säfte, Sirupe, Limonaden)
 
 817.022.111
 
-vom 23. November 2005 (Stand am 1. Januar 2009)
+vom 23. November 2005 (Stand am 25. Mai 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -802,17 +802,23 @@ Art. 33
 
 Definition
 
-1 Instant- und Fertiggetränke (z.B. «Eistee») sind küchen- oder genussfertige Ge-
+1 Instant- und Fertiggetränke (z.B. «Eistee», «Erfrischungsgetränk mit Teeextrakt»)
 
-tränke auf Basis von Zutaten wie Kaffee, Kaffee-Ersatzmitteln, Tee und Guarana,
-Kräutern oder Früchten oder von deren Extrakten oder Konzentraten.
+sind küchen- oder genussfertige Getränke auf Basis von Zutaten wie Kaffee, KaffeeErsatzmitteln, Tee und Guarana, Kräutern oder Früchten oder von deren Extrakten
+oder Konzentraten.25
 2 Sie können Zutaten wie Zuckerarten, Maltodextrin, Milchpulver oder Kohlendioxid enthalten.
 
 Art. 34
 
 Kennzeichnung
 
-1 Zusätzlich zu den Angaben nach Artikel 2 LKV25 sind anzugeben: 26
+1 Zusätzlich zu den Angaben nach Artikel 2 LKV26 sind anzugeben: 27
+
+25
+26
+27
+
+12
 
 a.
 
@@ -823,18 +829,9 @@ b.
 ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung,
 wenn das Erzeugnis mehr als 2 g Kohlendioxid pro Liter enthält;
 
-c.27 in der Nähe der Sachbezeichnung ein Hinweis wie «coffeinhaltig» bei Erzeugnissen mit einem Coffeingehalt von über 30 mg/l beziehungsweise der
-Hinweis «erhöhter Coffeingehalt», gefolgt in Klammern von der Angabe des
-Coffeingehaltes in mg/100 ml, bei Erzeugnisse mit einem Coffeingehalt von
-25
-26
-27
-
-12
-
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2023).
 SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 
@@ -842,15 +839,16 @@ Alkoholfreie Getränke
 
 817.022.111
 
+c.28 in der Nähe der Sachbezeichnung ein Hinweis wie «coffeinhaltig» bei Erzeugnissen mit einem Coffeingehalt von über 30 mg/l beziehungsweise der
+Hinweis «erhöhter Coffeingehalt», gefolgt in Klammern von der Angabe des
+Coffeingehaltes in mg/100 ml, bei Erzeugnisse mit einem Coffeingehalt von
 mehr als 150 mg/l; ausgenommen sind Erzeugnisse, die in der Sachbezeichnung einen Hinweis auf Kaffee oder Tee enthalten.
-2 Abbildungen von Zutaten sind auch dann erlaubt, wenn an Stelle dieser Zutaten
-
-vorwiegend Aromen zugesetzt werden, sofern im gleichen Sichtfeld wie die Abbildung der Hinweis «mit X-Aroma» oder «mit X-Geschmack» angebracht wird.28
+2 …29
 
 10. Kapitel:
 Alkoholfreier Wermut, alkoholfreier Aperitif, alkoholfreier Bitter,
 alkoholfreier Obstwein, alkoholfreies Bier, alkoholfreier Wein,
-alkoholfreier Schaumwein29
+alkoholfreier Schaumwein30
 1. Abschnitt: Alkoholfreier Wermut
 Art. 35
 
@@ -864,10 +862,10 @@ Anforderungen
 
 Der zuckerfreie Extrakt muss mindestens 10 g pro Liter betragen.
 
-2. Abschnitt: 30 …
+2. Abschnitt: 31 …
 Art. 37–40
 
-3. Abschnitt: Alkoholfreier Aperitif, alkoholfreier Bitter31
+3. Abschnitt: Alkoholfreier Aperitif, alkoholfreier Bitter32
 Art. 41
 
 Definitionen
@@ -875,19 +873,18 @@ Definitionen
 1 Alkoholfreier Aperitif ist ein Getränk aus Trinkwasser und Extrakten aus aromati-
 
 schen Pflanzen oder Aromen.
-2 Alkoholfreier
-
-Bitter ist ein Getränk gemäss Absatz 1 mit einem bitteren Ge-
-
-schmack.
-
 28
 29
+
 30
 31
+32
 
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4975). Aufgehoben
+durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit 25. Mai 2009
+(AS 2009 2023).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
@@ -898,9 +895,14 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 13
 
 817.022.111
-Art. 42
+2 Alkoholfreier
 
 Lebensmittel und Gebrauchsgegenstände
+
+Bitter ist ein Getränk gemäss Absatz 1 mit einem bitteren Ge-
+
+schmack.
+Art. 42
 
 Anforderungen
 
@@ -924,7 +926,7 @@ oder «Aperitif ohne Alkohol».
 mehr als 2 g pro Liter zugegeben, so muss in der Nähe der Sachbezeichnung ein
 Hinweis wie «kohlensäurehaltig» angebracht werden.
 
-4. Abschnitt:32 …
+4. Abschnitt:33 …
 Art. 43−46
 
 5. Abschnitt: Alkoholfreier Obstwein
@@ -945,14 +947,8 @@ ter Form zugegeben werden.
 3 Natürliche flüchtige Bestandteile dürfen dem alkoholfreien Obstwein in derjenigen
 
 Menge wieder zugegeben werden, in der sie ihm vorher entzogen worden sind.
-Art. 49
 
-Sachbezeichnung
-
-Die Sachbezeichnung lautet «alkoholfreier Obstwein», «Obstwein ohne Alkohol»
-oder «entalkoholisierter Obstwein».
-
-32
+33
 
 14
 
@@ -961,9 +957,15 @@ Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
 
 Alkoholfreie Getränke
 
-Art. 50
+Art. 49
 
 817.022.111
+
+Sachbezeichnung
+
+Die Sachbezeichnung lautet «alkoholfreier Obstwein», «Obstwein ohne Alkohol»
+oder «entalkoholisierter Obstwein».
+Art. 50
 
 Übrige Kennzeichnung
 
@@ -985,14 +987,14 @@ Anforderungen
 1 Alkoholfreies Bier darf aus Konzentrat durch Rückverdünnen hergestellt werden.
 2 Für alkoholfreies Bier gelten die Anforderungen an Bier nach Artikel 41 der Ver-
 
-ordnung des EDI vom 23. November 200533 über alkoholische Getränke sinngemäss.
+ordnung des EDI vom 23. November 200534 über alkoholische Getränke sinngemäss.
 Art. 53
 
 Sachbezeichnung
 
 Die Sachbezeichnung lautet: «alkoholfreies Bier», «Bier ohne Alkohol» oder «entalkoholisiertes Bier».
 
-7. Abschnitt:34 Alkoholfreier Wein, alkoholfreier Schaumwein
+7. Abschnitt:35 Alkoholfreier Wein, alkoholfreier Schaumwein
 Art. 53a
 
 Definition
@@ -1003,17 +1005,12 @@ Art. 53b
 
 Anforderungen
 
-1 Alkoholfreier
+1 Alkoholfreier Wein darf mit Kohlendioxid versetzt werden. Alkoholfreier Schaum-
 
-Wein darf mit Kohlendioxid versetzt werden. Alkoholfreier
-Schaumwein muss einen Kohlendioxidgehalt von mindestens 4 g pro Liter aufweisen.
+wein muss einen Kohlendioxidgehalt von mindestens 4 g pro Liter aufweisen.
 
-2 Die Zugabe von Traubenmost, rektifiziertem Traubenmostkonzentrat oder Saccha-
-
-rose ist zulässig.
-
-33
 34
+35
 
 SR 817.022.110
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1025,12 +1022,15 @@ Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 
 
 Lebensmittel und Gebrauchsgegenstände
 
+2 Die Zugabe von Traubenmost, rektifiziertem Traubenmostkonzentrat oder Saccha-
+
+rose ist zulässig.
 3 Flüchtige Bestandteile, die bei der Entalkoholisierung anfallen, dürfen dem alko-
 
 holfreien Wein in derjenigen Menge wieder zugegeben werden, wie vorher entzogen.
 4 Im Übrigen gelten für alkoholfreien Wein und Schaumwein die Anforderungen an
 
-Wein nach Artikel 6 der Verordnung des EDI vom 23. November 200535 über
+Wein nach Artikel 6 der Verordnung des EDI vom 23. November 200536 über
 alkoholische Getränke sinngemäss.
 Art. 53c
 
@@ -1071,7 +1071,7 @@ Anforderungen
 beschädigte Kaffeebohnen, Schalen oder Fremdkörper) enthalten.
 2 Rohkaffee darf mechanisch geglättet und poliert werden.
 
-35
+36
 
 16
 
@@ -1299,7 +1299,7 @@ Art. 71
 
 1 Bei Extrakten aus Kaffee und Zichorien sind zusätzlich zu den Angaben nach
 
-Artikel 2 LKV36 anzugeben:
+Artikel 2 LKV37 anzugeben:
 a.
 
 der Hinweis «entcoffeiniert» oder «coffeinfrei» bei den entsprechenden Extrakten;
@@ -1343,7 +1343,7 @@ Anforderungen
 enthalten.
 2 Der Wassergehalt von Tee darf 12 Massenprozent nicht übersteigen.
 
-36
+37
 
 20
 
@@ -1398,11 +1398,11 @@ Gewürzen nur Kräuter zugelassen, die nicht giftig sind und keine vorwiegende
 pharmakologische Wirkung aufweisen.
 2 Zur Herstellung von Früchtetee sind die Früchte zulässig, die in Artikel 2 der
 
-Verordnung des EDI vom 23. November 200537 über Obst, Gemüse und daraus
+Verordnung des EDI vom 23. November 200538 über Obst, Gemüse und daraus
 hergestellte Erzeugnisse aufgeführt sind. An Stelle der Vollfrucht dürfen auch
 Fruchtbestandteile (z.B. die Fruchtschale) verwendet werden.
 
-37
+38
 
 SR 817.022.107
 
@@ -1426,12 +1426,7 @@ mengenmässig absteigender Reihenfolge (z.B. «Tee aus Pfefferminze, Zitronenmel
 2 Bei aromatisiertem Schwarz-, Kräuter- oder Früchtetee lautet die Sachbezeichnung
 
 «aromatisierter Tee (Kräutertee oder Früchtetee)» oder «Tee (Kräutertee oder Früchtetee) aromatisiert».
-3 Bei
-
-aromatisiertem Schwarz-, Kräuter- oder Früchtetee sind Abbildungen von
-Zutaten auch dann erlaubt, wenn an Stelle dieser Zutaten vorwiegend Aromen
-zugesetzt werden, sofern im gleichen Sichtfeld wie die Abbildung der Hinweis «mit
-X-Aroma» oder «mit X-Geschmack» (z.B. «mit Erdbeer-Aroma») angebracht wird.
+3 …39
 
 13. Kapitel: Guarana
 Art. 81
@@ -1457,25 +1452,31 @@ der Coffeingehalt in mg pro 100 g anzugeben.
 waren oder Riegel), ist ein Hinweis wie «coffeinhaltig» anzubringen, wenn der
 Coffeingehalt 30 mg pro Tagesportion überschreitet.
 
+39
+
 22
+
+Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
+25. Mai 2009 (AS 2009 2023).
 
 Alkoholfreie Getränke
 
 817.022.111
 
-13a. Kapitel:38 Sojadrink und Getreidedrink
-Art. 83a39
+13a. Kapitel:40 Sojadrink und Getreidedrink
+Art. 83a41
 
 Sojadrink
 
-Sojadrink ist der wässerige Extrakt aus der eingeweichten und zermahlenen Sojabohne, der gefiltert oder dekantiert und gekocht wird. Sojadrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen gesäuert werden.
+Sojadrink ist der wässerige Extrakt aus der eingeweichten und zermahlenen Sojabohne, der gefiltert oder dekantiert und gekocht wird. Sojadrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen, allenfalls unter Zusatz von
+Zuckerarten als Gärungssubstrat, gesäuert werden.42
 Art. 83b
 
 Getreidedrink
 
 1 Getreidedrink ist ein Erzeugnis aus Wasser und Müllereiprodukten, mit oder ohne
 
-enzymatischer Verzuckerung, wobei die Enzyme vor dem Inverkehrbringen inaktiviert werden. Er kann gefiltert oder dekantiert sein und weitere Zutaten wie Speiseöl, Speisesalz, Maltodextrine und Stärke enthalten. Getreidedrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen gesäuert werden.40
+enzymatischer Verzuckerung, wobei die Enzyme vor dem Inverkehrbringen inaktiviert werden. Er kann gefiltert oder dekantiert sein und weitere Zutaten wie Speiseöl, Speisesalz, Maltodextrine und Stärke enthalten. Getreidedrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen gesäuert werden.43
 2 Die Sachbezeichnung lautet: «x-drink», «Getreidedrink aus x» oder «Getränk auf
 
 x-Basis», wobei x für die Getreideart steht. Wurde ein Getreidedrink aus mehreren
@@ -1484,7 +1485,7 @@ mengenmässig absteigender Reihenfolge erfolgen (z.B. «Reis-Hafer-Drink» oder
 «Getreidedrink aus Reis und Hafer»).
 
 14. Kapitel: Anpassung des Anhanges
-Art. 8441
+Art. 8444
 Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
 dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 
@@ -1492,14 +1493,17 @@ dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspa
 Art. 85
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-38
-39
 40
 41
+42
+43
+44
 
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
+Fassung des zweiten Satzes gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit
+25. Mai 2009 (AS 2009 2023).
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
 Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6043).
@@ -1510,17 +1514,17 @@ Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-Schlussbestimmung der Änderung vom 15. Nov. 200642
+Schlussbestimmung der Änderung vom 15. Nov. 200645
 Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
 zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-Übergangsbestimmungen der Änderung vom 7. März 200843
+Übergangsbestimmungen der Änderung vom 7. März 200846
 Die von den Änderungen vom 7. März 2008 dieser Verordnung betroffenen Lebensmittel dürfen noch bis zum 31. März 2009 nach bisherigem Recht eingeführt,
 hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
 Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-42
-43
+45
+46
 
 24
 
@@ -1530,7 +1534,7 @@ AS 2008 1021
 Alkoholfreie Getränke
 
 817.022.111
-Anhang 144
+Anhang 147
 (Art. 3a)
 
 Zulässige Behandlungen und Stoffe
@@ -1590,13 +1594,13 @@ Kohle,
 9.
 
 chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliche Polyamide, Polyvinylpolypyrolidon oder Polystyren, die mit
-der Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 200445 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Verordnung EG Nr. 1935/2004), im Einklang stehen,
+der Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 200448 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Verordnung EG Nr. 1935/2004), im Einklang stehen,
 
 10. chemisch inerte Adsorptionsstoffe, die mit der Verordnung (EG)
 Nr. 1935/2004 in Einklang stehen und dazu verwendet werden, den Limonoid- und Naringingehalt des Zitrussaftes zu verringern, ohne hierdurch die
 limonoiden Glukoside, die Säure, die Zucker (einschliesslich der Oligosaccharide) oder den Mineralgehalt erheblich zu vermindern.
-44
-45
+47
+48
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1021).
 ABl. L 338/4 vom 13.11.2004, S. 4; der Text dieser Verordnung kann beim Bundesamt
@@ -1608,7 +1612,7 @@ für Gesundheit, 3003 Bern, eingesehen oder gegen Verrechnung bezogen werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 246
+Anhang 249
 (Art. 8 Abs. 1 und 3)
 
 Mindestgehalte an Fruchtsaft oder Fruchtmark in Fruchtnektar
@@ -1672,7 +1676,7 @@ und Limetten (Citrus aurantiifolia)
 Andere Früchte dieser Kategorie
 25
 
-46
+49
 
 26
 

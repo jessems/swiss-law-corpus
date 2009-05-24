@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090101-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ tè di erbe, caffè, succhi, sciroppi, gazose)
 
 817.022.111
 
-del 23 novembre 2005 (Stato 1° gennaio 2009)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoversi 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza del
@@ -785,8 +785,8 @@ sostanza secca
 2. «doppio concentrato»
 per almeno il 24 per cento in massa di
 sostanza secca
-3. «triplo concentrato»
 per almeno il 36 per cento in massa di
+3. «triplo concentrato»
 sostanza secca ;
 b.
 
@@ -800,10 +800,11 @@ Art. 33
 
 Definizione
 
-1 Le bevande istantanee e le bevande pronte (p. es. «ice-tea») sono bevande pronte
+1 Le bevande istantanee e le bevande pronte (p. es. «ice-tea», «bevanda rinfrescante
 
-alla preparazione o al consumo, a base di ingredienti quali il caffè, i surrogati di
-caffè, il tè, le erbe, i frutti, il guaranà oppure di loro estratti o concentrati.
+con estratto di tè») sono bevande pronte alla preparazione o al consumo, a base di
+ingredienti quali il caffè, i surrogati di caffè, il tè, le erbe, i frutti, il guaranà oppure
+di loro estratti o concentrati.26
 2 Esse possono contenere ingredienti come sorte di zuccheri, maltodestrina, latte in
 
 polvere o anidride carbonica.
@@ -811,7 +812,7 @@ Art. 34
 
 Caratterizzazione
 
-1 Oltre alle indicazioni ai sensi dell’articolo 2 OCDerr26 devono figurare:27
+1 Oltre alle indicazioni ai sensi dell’articolo 2 OCDerr27 devono figurare:28
 
 a.
 
@@ -822,17 +823,18 @@ b.
 
 una menzione come «contiene anidride carbonica» accanto alla denominazione specifica se il prodotto contiene più di 2 g per litro di anidride carbonica;
 
-c.28 accanto alla denominazione specifica, una menzione come «contiene caffeina» per i prodotti con un tenore di caffeina superiore a 30mg/l oppure la
+c.29 accanto alla denominazione specifica, una menzione come «contiene caffeina» per i prodotti con un tenore di caffeina superiore a 30mg/l oppure la
 menzione «con tenore di caffeina elevato», seguita dall’indicazione tra
 parentesi del tenore di caffeina in mg/100 ml, per i prodotti con un tenore di
-caffeina superiore a 150 mg/l; sono esclusi i prodotti che menzionano nella
-denominazione specifica la presenza di caffè o tè.
 26
 27
 28
+29
 
 12
 
+Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2023).
 RS 817.022.21
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4975).
@@ -843,15 +845,13 @@ Bevande analcoliche
 
 817.022.111
 
-2 Illustrazioni degli ingredienti sono permesse anche se al posto degli stessi sono
-
-stati aggiunti prevalentemente aromi, purché nel medesimo campo visivo
-dell’illustrazione si aggiunga la menzione «con aroma di X» oppure «con gusto
-di X».29
+caffeina superiore a 150 mg/l; sono esclusi i prodotti che menzionano nella
+denominazione specifica la presenza di caffè o tè.
+2 ..30
 
 Capitolo 10:
 Vermut analcolico, aperitivo analcolico. bitter analcolico, sidro
-analcolico, birra senz’alcol, vino analcolico, spumante analcolico30
+analcolico, birra senz’alcol, vino analcolico, spumante analcolico31
 Sezione 1: Vermut analcolico
 Art. 35
 
@@ -865,10 +865,10 @@ Requisiti
 
 L’estratto senza zuccheri deve essere di almeno 10 g per litro.
 
-Sezione 2: 31 ...
+Sezione 2: 32 ...
 Art. 37 a 40
 
-Sezione 3: 32 Aperitivo analcolico, bitter analcolico
+Sezione 3: 33 Aperitivo analcolico, bitter analcolico
 Art. 41
 
 Definizioni
@@ -885,14 +885,14 @@ Requisiti
 1 L’aperitivo analcolico e il bitter analcolico possono contenere ingredienti quali
 
 sorte di zuccheri, miele o vino analcolico.
-
-29
+2 L’estratto senza zuccheri deve essere di almeno 10 g per litro.
 30
 31
 32
+33
 
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4975).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4975). Abrogato dal
+n. I dell'O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009 (RU 2009 2023).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4975).
 Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
@@ -903,12 +903,9 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 13
 
 817.022.111
+Art. 42a
 
 Derrate alimentari e oggetti d'uso
-
-2 L’estratto senza zuccheri deve essere di almeno 10 g per litro.
-
-Art. 42a
 
 Denominazioni specifiche
 
@@ -923,7 +920,7 @@ senz’alcol».
 quantità superiore a 2 g per litro, accanto alla denominazione specifica deve figurare
 una menzione come «contiene anidride carbonica».
 
-Sezione 4: 33 ...
+Sezione 4: 34 ...
 Art. 43 a 46
 
 Sezione 5: Sidro analcolico
@@ -956,7 +953,8 @@ Ulteriore caratterizzazione
 Se la bevanda è stata addizionata di più di 2 g/l di anidride carbonica, accanto alla
 denominazione specifica deve figurare una menzione come «contiene anidride
 carbonica».
-33
+
+34
 
 14
 
@@ -983,7 +981,7 @@ Requisiti
 centrato.
 2 Alla birra senz’alcool sono applicabili per analogia i requisiti dell’articolo 41
 
-dell’ordinanza del DFI del 23 novembre 200534 sulle bevande alcoliche.
+dell’ordinanza del DFI del 23 novembre 200535 sulle bevande alcoliche.
 Art. 53
 
 Denominazione specifica
@@ -991,7 +989,7 @@ Denominazione specifica
 La denominazione specifica è «birra analcolica», «birra senz’alcool» oppure «birra
 dealcolizzata».
 
-Sezione 7:35 Vino analcolico, spumante analcolico
+Sezione 7:36 Vino analcolico, spumante analcolico
 Art. 53a
 
 Definizione
@@ -1015,12 +1013,12 @@ nuovamente aggiunte al vino analcolico nella medesima quantità in cui erano sta
 sottratte.
 4 Per il resto, al vino e allo spumante analcolici sono applicabili per analogia i requi-
 
-siti posti al vino secondo l’articolo 6 dell’ordinanza del DFI del 23 novembre 200536
+siti posti al vino secondo l’articolo 6 dell’ordinanza del DFI del 23 novembre 200537
 sulle bevande alcoliche.
 
-34
 35
 36
+37
 
 RS 817.022.110
 Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -1289,7 +1287,7 @@ Derrate alimentari e oggetti d'uso
 
 Ulteriore caratterizzazione
 
-1 Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 2 OCDerr37
+1 Per gli estratti di caffè e di cicoria, le indicazioni secondo l’articolo 2 OCDerr38
 
 devono essere completate con:
 a.
@@ -1340,7 +1338,7 @@ Art. 74
 Il tè decaffeinato o tè senza caffeina è tè con un tenore di caffeina non superiore allo
 0,1 per cento in massa.
 
-37
+38
 
 20
 
@@ -1389,14 +1387,14 @@ cucina o alle spezie, unicamente erbe non velenose e che non presentano un effet
 farmacologico prevalente.
 2 Per la preparazione di tè di frutti si possono usare unicamente i frutti menzionati
 
-all’articolo 2 dell’ordinanza del DFI del 23 novembre 200538 sulla frutta, la verdura
+all’articolo 2 dell’ordinanza del DFI del 23 novembre 200539 sulla frutta, la verdura
 e i prodotti con esse fabbricati. Invece dei frutti interi possono essere usate anche
 parti di essi (p. es. la buccia).
 3 Sono autorizzate le mescolanze di tè di erbe, tè di frutti e tè nero. È permessa la
 
 colorazione con succhi di frutta e di verdura oppure con i loro concentrati.
 
-38
+39
 
 RS 817.022.107
 
@@ -1415,11 +1413,7 @@ tè di erbe»). È ammessa l’indicazione delle singole specie di piante in ord
 2 Per il tè nero, il tè di erbe o il tè di frutti aromatizzato, la denominazione specifica
 
 è «tè aromatizzato (di erbe o di frutti)» oppure «tè (di erbe o di frutti) aromatizzato».
-3 Per il tè nero, il tè di erbe o il tè di frutti aromatizzato sono permesse illustrazioni
-
-degli ingredienti anche se al posto degli stessi sono stati aggiunti prevalentemente
-aromi, purché nel medesimo campo visivo dell’illustrazione si aggiunga la menzione
-«con aroma di X» oppure «con gusto di X» (p. es. «con aroma di fragola»).
+3 ...40
 
 Capitolo 13: Guaranà
 Art. 81
@@ -1447,19 +1441,25 @@ na” e va indicato il tenore di caffeina in mg per 100 g.
 dolciumi, barrette, bevande) deve essere apposta la menzione «contiene caffeina» se
 il tenore di caffeina è superiore a 30 mg per razione giornaliera.
 
+40
+
 22
+
+Abrogato dal n. I dell'O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 2023).
 
 Bevande analcoliche
 
 817.022.111
 
-Capitolo 13a:39 Bevanda di soia e bevanda di cereali
-Art. 83a40
+Capitolo 13a:41 Bevanda di soia e bevanda di cereali
+Art. 83a42
 
 Bevanda di soia
 
 La bevanda di soia («sojadrink») è l’estratto acquoso dei fagioli di soia ammollati e
-macinati che viene filtrato o decantato e cotto. La bevanda di soia può essere acidificata con adeguati microorganismi innocui per la salute.
+macinati che viene filtrato o decantato e cotto. La bevanda di soia può essere acidificata con adeguati microorganismi innocui per la salute, eventualmente con
+l’aggiunta di sorte di zuccheri come substrato di fermentazione.43
 Art. 83b
 
 Bevanda di cereali
@@ -1467,7 +1467,7 @@ Bevanda di cereali
 1 La bevanda di cereali è fabbricata con acqua e prodotti di macinazione, con o senza
 
 saccarificazione enzimatica, in cui gli enzimi sono disattivati prima della commercializzazione. Essa può essere filtrata o decantata e può contenere ulteriori ingredienti come olio commestibile, sale commestibile, maltodestrine e amido. La bevanda di cereali può essere acidificata con adeguati microorganismi innocui per la
-salute.41
+salute.44
 2 La denominazione specifica è «bevanda di x», «bevanda di cereali a base di x» o
 
 «bevanda a base di x», dove x sta per la sorta di cereale. Se una bevanda di cereali è
@@ -1475,7 +1475,7 @@ prodotta con numerose sorte di cereali, le sorte di cereali utilizzate possono e
 indicate in successione discendente a seconda della quantità presente (p. es. «bevanda di riso e avena» o «bevanda di cereali a base di riso e avena»).
 
 Capitolo 14: Adeguamento dell’allegato
-Art. 8442
+Art. 8445
 L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati della presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei
 più importanti partner commerciali della Svizzera.
 
@@ -1483,14 +1483,17 @@ Capitolo 15: Entrata in vigore
 Art. 85
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-39
-40
 41
 42
+43
+44
+45
 
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4975).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+Nuovo testo del per. giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 2023).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
 Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6043).
@@ -1501,19 +1504,19 @@ Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° 
 
 Derrate alimentari e oggetti d'uso
 
-Disposizione finale della modifica del 15 novembre 200643
+Disposizione finale della modifica del 15 novembre 200646
 Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
 importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 dicembre
 2007. Esse possono essere consegnate ai consumatori sino a esaurimento delle
 scorte.
-Disposizione transitoria della modifica del 7 marzo 200844
+Disposizione transitoria della modifica del 7 marzo 200847
 Le derrate alimentari interessate dalle modifiche del 7 marzo 2008 della presente
 ordinanza possono essere importate, fabbricate e caratterizzate sino al 31 marzo
 2009 secondo il diritto anteriore. Possono essere consegnate ai consumatori fino a
 esaurimento delle scorte.
 
-43
-44
+46
+47
 
 24
 
@@ -1523,7 +1526,7 @@ RU 2008 1021
 Bevande analcoliche
 
 817.022.111
-Allegato 145
+Allegato 148
 (art. 3a)
 
 Trattamenti e sostanze ammessi
@@ -1543,8 +1546,7 @@ ammessa l’estrazione ad acqua della parte commestibile dei frutti,
 
 3.
 
-per i succhi di uva, se l’uva è stata trattata con biossido di zolfo, la desolfitazione tramite processi fisici è ammessa, sempre che la quantità totale di
-biossido di zolfo presente nel prodotto finito non superi 10 mg/1.
+per i succhi di uva, se l’uva è stata trattata con biossido di zolfo, la desolfitazione tramite processi fisici è ammessa, sempre che la quantità totale di biossido di zolfo presente nel prodotto finito non superi 10 mg/1.
 
 B. Sostanze
 1.
@@ -1584,7 +1586,7 @@ carboni,
 coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite,
 diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone,
 polistirene), conformi al regolamento (CE) n. 1935/2004, del 27 ottobre
-200446, riguardante i materiali e gli oggetti destinati a venire a contatto con i
+200449, riguardante i materiali e gli oggetti destinati a venire a contatto con i
 prodotti alimentari,
 
 10. coadiuvanti di assorbimento chimicamente inerti conformi al regolamento
@@ -1593,8 +1595,8 @@ destinati a venire a contatto con i prodotti alimentari, utilizzati per ridurre 
 tenore di limonoidi e naringina del succo di agrumi senza incidere in modo
 rilevante sul tenore di glucosidi dei limonoidi, acido, zuccheri (compresi gli
 oligosaccaridi) o minerali.
-45
-46
+48
+49
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
 GU L 338/4 del 13.11.2004, pag. 4; il testo di questo regolamento può essere consultato o
@@ -1606,7 +1608,7 @@ ordinato contro fattura presso l’Ufficio federale della sanità pubblica, 3003
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 247
+Allegato 250
 (art. 8 cpv. 1 e 3)
 
 Contenuti minimi di succo di frutta o polpa di frutta
@@ -1648,7 +1650,7 @@ Limoni (Citrus limon, Citrus limonum) e
 limette (Citrus aurantiifolia)
 Altri frutti di questa categoria
 
-47
+50
 
 26
 
