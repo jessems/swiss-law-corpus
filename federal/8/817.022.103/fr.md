@@ -4,8 +4,8 @@ sr: "817.022.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/796"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les potages, les épices et le vinaigre"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20070101-fr-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20090525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les potages, les épices et le vinaigre
 
 817.022.103
 
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 25 mai 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -68,7 +68,7 @@ RS 817.02
 817.022.103
 Art. 3
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Condiment
 
@@ -131,7 +131,7 @@ dénommé en conséquence (p. ex. «extrait de viande de porc»).
 pour le bouillon (potage clair).
 2
 
-Potages, épices et vinaigre
+Potages, épices et vinaigre. O du DFI
 
 Art. 7
 
@@ -201,7 +201,7 @@ dispose autrement.
 817.022.103
 Art. 12
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Préparations d’épices
 
@@ -212,11 +212,10 @@ d’herbes aromatiques auxquels d’autres ingrédients tels qu’huiles, matiè
 sucres, amidons, extraits de levure ou sel comestible peuvent être ajoutés pour leur
 conférer une certaine sapidité ou les aromatiser.
 
-2 Le curry ou poudre de curry est un mélange de curcuma et d’autres épices tels que
+2 Le curry ou poudre de curry est un mélange d’épices telles que curcuma (égale-
 
-poivre, paprika, gingembre, coriandre, cardamome ou girofle. L’adjonction d’autres
-ingrédients rehaussant l’arôme et la saveur tels qu’amidon, sucres ou sel comestible
-est admise.
+ment comme ingrédient colorant), poivre, paprika, gingembre, coriandre, cardamome, girofle ou cannelle. L’adjonction d’autres ingrédients rehaussant l’arôme et
+la saveur tels qu’amidon, sucres ou sel comestible est admise.2
 3 Le curry doit satisfaire aux exigences de l’annexe 2.
 4 Si des préparations d’épices sont composées exclusivement d’herbes aromatiques
 
@@ -262,10 +261,14 @@ Moutarde
 1 La moutarde est un mélange de graines de moutarde (grains de moutarde) et de
 
 vinaigre, de vin ou d’eau.
+2
 
 4
 
-Potages, épices et vinaigre
+Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 1995).
+
+Potages, épices et vinaigre. O du DFI
 
 817.022.103
 
@@ -349,7 +352,7 @@ traditionnel à partir de moût de raisin fermenté.
 817.022.103
 Art. 16
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Exigences s’appliquant au vinaigre de fermentation
 
@@ -389,7 +392,7 @@ il est interdit de mélanger du vinaigre de fermentation avec de l’acide acét
 
 dients doivent satisfaire de surcroît aux exigences suivantes:
 
-2
+3
 
 6
 
@@ -397,7 +400,7 @@ a.
 
 le vin et le cidre destinés à la fabrication de vinaigre doivent satisfaire aux
 exigences des chap. 2 et 3 de l’ordonnance du DFI du 23 novembre 2005 sur
-les boissons alcoolisées2, hormis en ce qui concerne la piqûre acétique et la
+les boissons alcoolisées3, hormis en ce qui concerne la piqûre acétique et la
 turbidité;
 
 b.
@@ -430,7 +433,7 @@ l’alcoolisation des matières premières pour obtenir des vinaigres de ferment
 
 RS 817.022.110
 
-Potages, épices et vinaigre
+Potages, épices et vinaigre. O du DFI
 
 817.022.103
 
@@ -485,7 +488,7 @@ aussi dénommés «vinaigre de table» ou «vinaigre comestible».
 du jus de citron doit figurer dans la dénomination spécifique.
 4 Les indications requises à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005
 
-sur l’étiquetage et la publicité des denrées alimentaires3 doivent être complétées par
+sur l’étiquetage et la publicité des denrées alimentaires4 doivent être complétées par
 les mentions suivantes:
 a.
 
@@ -507,7 +510,7 @@ que et dilué dans de l’eau potable.
 2 Il doit avoir une teneur en acide de 14 % masse au plus.
 3 Les ingrédients aromatiques sont admis.
 
-3
+4
 
 RS 817.022.21
 
@@ -515,7 +518,7 @@ RS 817.022.21
 
 817.022.103
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 4 La dénomination spécifique est «acide acétique comestible». Les dénominations
 
@@ -526,9 +529,8 @@ Section 5
 Modification des annexes
 
 Art. 19
-L’Office fédéral de la santé publique adapte régulièrement les annexes de la présente
-ordonnance selon l’évolution des connaissances scientifiques et techniques et des
-législations des principaux partenaires commerciaux de la Suisse.
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires5 adapte régulièrement les annexes de la présente ordonnance selon l’évolution des connaissances
+scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
 
 Section 6
 
@@ -537,13 +539,25 @@ Entrée en vigueur
 Art. 20
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
+Disposition transitoire de la modification du 11 mai 20096
+Les denrées alimentaires visées par la modification du 11 mai 2009 de la présente
+ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien droit
+jusqu’au 31 mars 2010. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
+
+5
+6
+
 8
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+RO 2009 1995
 
 817.022.103
 
-Potages, épices et vinaigre
+Potages, épices et vinaigre. O du DFI
 
-Annexe 14
+Annexe 17
 (art. 2, al. 3, 3, al. 3, 6, al. 3 à 5, 9, al. 3, et 10)
 
 Exigences s’appliquant à l’extrait de viande, au condiment,
@@ -564,7 +578,7 @@ a. Densité
 
 au moins 1220 kg/m3 (20 °C)
 
-b. Azote aminé5
+b. Azote aminé8
 
 au moins 1,3 % masse (rapporté à la matière sèche)
 
@@ -615,8 +629,8 @@ b. Sel comestible
 maximum 12,5 g par litre de produit fini préparé
 selon le mode d’emploi
 
-4
-5
+7
+8
 
 Mise à jour selon le ch. I de l’O de l’OFSP du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4917).
@@ -628,7 +642,7 @@ Ce condiment peut encore être importé, fabriqué et étiqueté selon l’ancie
 
 817.022.103
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 6. Sauce au soja
 a. Azote aminé
@@ -655,7 +669,7 @@ selon le mode d’emploi
 
 817.022.103
 
-Potages, épices et vinaigre
+Potages, épices et vinaigre. O du DFI
 
 Annexe 2
 (art. 12, al. 3, 13, al. 3, et 14, al. 3)
@@ -701,4 +715,4 @@ maximum 10 % masse
 
 12
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels

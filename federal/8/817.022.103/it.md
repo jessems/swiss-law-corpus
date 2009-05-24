@@ -4,8 +4,8 @@ sr: "817.022.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/796"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle minestre, le spezie e l'aceto"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20070101-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle minestre, le spezie e l’aceto
 
 817.022.103
 
-del 23 novembre 2005 (Stato 12 dicembre 2006)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -122,7 +122,7 @@ condimenti e i brodi (minestre chiare).
 
 2
 
-Minestre, spezie e aceto
+Minestre, spezie e aceto. O del DFI
 
 Art. 7
 
@@ -194,10 +194,10 @@ Preparazioni di spezie
 con altri ingredienti come oli, grassi, sorte di zuccheri, amidi, estratto di lievito o
 sale commestibile, che sono aggiunti per influenzare il sapore o per conservare
 l’aroma.
-2 Il curry o polvere di curry è una mescolanza di curcuma con altre spezie, come
+2 Il curry o polvere di curry è una mescolanza di curcuma (utilizzato anche per
 
-pepe, paprica, zenzero, coriandolo, cardamomo, garofano. Possono essere aggiunti
-anche altri ingredienti quali amido, sorte di zuccheri o sale commestibile per migliorare l’aroma e il sapore.
+conferire colore) con altre spezie, come pepe, paprica, zenzero, coriandolo, cardamomo, garofano e cannella. Possono essere aggiunti anche altri ingredienti quali
+amido, sorte di zuccheri o sale commestibile per migliorare l’aroma e il sapore.2
 3 Il curry deve soddisfare i requisiti di cui all’allegato 2.
 4 Se per le preparazioni di spezie sono usate esclusivamente erbe aromatiche, la
 
@@ -241,16 +241,22 @@ Senape
 1 La senape è una mescolanza di semi di senape (grani di senape) con aceto, vino o
 
 acqua.
+
+2
+
+4
+
+Nuovo testo giusta l’O del DFI dell’11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1995).
+
+Minestre, spezie e aceto. O del DFI
+
+817.022.103
+
 2 Possono essere aggiunti ingredienti come sale commestibile, sorte di zuccheri,
 
 spezie, farina di riso o di amido.
 3 La senape deve soddisfare i requisiti di cui all’allegato 2.
-
-4
-
-Minestre, spezie e aceto
-
-817.022.103
 
 Sezione 4: Aceto di fermentazione, acido acetico commestibile
 Art. 15
@@ -316,7 +322,13 @@ l’aceto di fermentazione addizionato di uno o più succhi di frutti o di bacch
 4 L’«aceto balsamico» è una specialità di aceto a base di uva fermentata, fabbricato
 
 con un procedimento tradizionale.
+
+5
+
+817.022.103
 Art. 16
+
+Derrate alimentari e oggetti d'uso
 
 Requisiti per l’aceto di fermentazione
 
@@ -336,11 +348,6 @@ c.
 
 è permesso l’impiego di nutrienti necessari alla crescita dei batteri, come
 fosfati, solfati, oligoelementi e glucosio (al massimo 0,1 per cento in massa);
-5
-
-817.022.103
-
-Derrate alimentari e oggetti d'uso
 
 d.
 
@@ -362,7 +369,7 @@ a.
 
 il vino e il sidro destinati alla fabbricazione di aceto devono soddisfare i
 requisiti dei capitoli 2 rispettivamente 3 dell’ordinanza del DFI del 23
-novembre 20052 sulle bevande alcoliche, fatta eccezione per l’acetosità e la
+novembre 20053 sulle bevande alcoliche, fatta eccezione per l’acetosità e la
 torbidezza;
 
 b.
@@ -395,15 +402,22 @@ specie di aceti di fermentazione.
 
 3 Le mescolanze di aceti di fermentazione devono soddisfare i seguenti requisiti:
 
-2
+a.
+
+3
 
 6
 
-a.
+l’aceto di limone dev’essere composto di succo di limone per almeno un terzo del suo volume; il succo di limone può essere sostituito, totalmente o par-
 
-l’aceto di limone dev’essere composto di succo di limone per almeno un terzo del suo volume; il succo di limone può essere sostituito, totalmente o parzialmente, con la quantità corrispondente di concentrato; è permessa
+RS 817.022.110
+
+Minestre, spezie e aceto. O del DFI
+
+817.022.103
+
+zialmente, con la quantità corrispondente di concentrato; è permessa
 l’aggiunta di acido citrico per equilibrare l’acidità;
-
 b.
 
 il sale commestibile, gli ingredienti aromatizzanti e i succhi di frutta destinati ad essere miscelati ad aceto di fermentazione, devono soddisfare i requisiti
@@ -414,12 +428,6 @@ spezie o di loro estratti deve essere nettamente percettibile;
 c.
 
 i capoversi 1 e 2 si applicano per analogia.
-
-RS 817.022.110
-
-Minestre, spezie e aceto
-
-817.022.103
 
 4 L’«aceto balsamico» deve avere:
 
@@ -451,7 +459,7 @@ essere designate anche come «aceto da tavola» o «aceto commestibile».
 aceto di fermentazione utilizzata unitamente al succo di limone.
 4 Oltre alle indicazioni di cui all’articolo 2 dell’ordinanza del DFI del 23 novembre
 
-20053 sulla caratterizzazione delle derrate alimentari devono figurare:
+20054 sulla caratterizzazione delle derrate alimentari devono figurare:
 a.
 
 il tenore di acido, calcolato come acido acetico, in per cento in massa o in
@@ -476,12 +484,7 @@ massa al massimo.
 
 denominazioni come «aceto» senza ulteriori indicazioni oppure «aceto di essenza».
 
-Sezione 5: Adeguamento degli allegati
-Art. 19
-L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati della presente ordinanza allo stato della scienza e della tecnica nonché al diritto dei principali
-partner commerciali della Svizzera.
-
-3
+4
 
 RS 817.022.21
 
@@ -491,17 +494,37 @@ RS 817.022.21
 
 Derrate alimentari e oggetti d'uso
 
+Sezione 5: Adeguamento degli allegati
+Art. 19
+L’Ufficio federale della sicurezza alimentare e di veterinaria5 adegua regolarmente
+gli allegati della presente ordinanza allo stato della scienza e della tecnica nonché al
+diritto dei principali partner commerciali della Svizzera.
+
 Sezione 6: Entrata in vigore
 Art. 20
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
+Disposizione transitoria della modifica dell’11 maggio 20096
+Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
+importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 marzo
+2010. Possono essere consegnate ai consumatori sino a esaurimento delle scorte.
+
+5
+
+6
+
 8
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014.
+RU 2009 1995
 
 817.022.103
 
-Minestre, spezie e aceto
+Minestre, spezie e aceto. O del DFI
 
-Allegato 14
+Allegato 17
 (art. 2 cpv. 3, 3 cpv. 3, 6 cpv. 3 a 5, 9 cpv. 3 e 10)
 
 Requisiti per estratto di carne, condimento, brodo, salsa di soia
@@ -524,7 +547,7 @@ a. Densità
 
 almeno 1220 kg/m3 (20 °C)
 
-b. Tenore di azoto di aminoacidi5
+b. Tenore di azoto di aminoacidi8
 
 almeno 1,3 per cento in massa (riferito alla
 sostanza secca)
@@ -563,8 +586,8 @@ prescrizioni, almeno 52,5 mg di creatinina
 
 b. Sale commestibile
 
-4
-5
+7
+8
 
 al massimo 12,5 g per litro di prodotto finale,
 preparato secondo le prescrizioni
@@ -617,7 +640,7 @@ preparato secondo le prescrizioni
 
 817.022.103
 
-Minestre, spezie e aceto
+Minestre, spezie e aceto. O del DFI
 
 Allegato 2
 (art. 12 cpv. 3, 13 cpv. 3 e 14 cpv. 3)
