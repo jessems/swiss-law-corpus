@@ -4,8 +4,8 @@ sr: "817.022.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
 title: "Ordinanza del DFI del 23 novembre 2005 sull'aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20080401-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sull’aggiunta di sostanze essenziali o fisiologicamente utili
 a derrate alimentari
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -138,21 +138,28 @@ alimentare (European Food Safety Authority, EFSA).
 Art. 9
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2006.
+
 Disposizione transitoria della modifica del 7 marzo 200812
 Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
 ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto
 anteriore fino al 31 marzo 2010. Possono essere consegnate ai consumatori fino a
 esaurimento delle scorte.
 
+Disposizione transitoria della modifica del 27 aprile 200913
+Le derrate alimentari non conformi alla modifica del 27 aprile 2009 della presente
+ordinanza possono essere importate, fabbricate, caratterizzate e consegnate ai consumatori secondo il diritto anteriore sino al 31 ottobre 2012.
+
 9
 10
 11
 12
+13
 
 Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 RU 2008 1049
+RU 2009 2305
 
 3
 
@@ -160,7 +167,7 @@ RU 2008 1049
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 113
+Allegato 114
 (art. 2 cpv. 1 e art. 3)
 
 Vitamine, sali minerali e altre sostanze ammessi
@@ -189,16 +196,16 @@ Acido pantotenico
 800 μg
 4,8 mg
 5 μg
-10 mg
-60 mg
-0,1 mg
+12 mg
+80 mg
+75 μg
+1,1 mg
 1,4 mg
-1,6 mg
-18 mg
-2 mg
+16 mg
+1,4 mg
 200 μg
-1 μg
-150 μg
+2,5 μg
+50 μg
 6 mg
 
 Sali minerali
@@ -209,49 +216,69 @@ Magnesio
 Zinco
 Iodio
 Selenio
+Rame
+Manganese
+Cromo
+Molibdeno
+Fluoruro
+Potassio
+
+800 mg
+700 mg
+14 mg
+375 mg
+10 mg
+150 μg
+55 μg
+1 mg
+2 mg
+40 μg
+50 μg
+3,5 mg
+2000 mg
+
+14
+
+4
+
+Nuovo testo giusta il n. I dell'O dell'UFSP del 27 apr. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2305).
+
+817.022.32
+
+Aggiunta di sostanze essenziali o fisiologicamente utili
+
+Sostanza
+
+Dose giornaliera
+raccomandata per adulti
+
+Cloruro
 
 800
-800
-14
-300
-15
-150
-50
 
 Altre sostanze
 Acidi grassi:
 Acido linoleico
-6.0
 Acido alfalinoleico
-1,2
 Acidi grassi omega-3
-1,7
 Somma dell’acido eicosapentaenoico e
-0,5
 dell’acido docosaesaenoico (EPA + DHA)
-13
-
-4
 
 mg
-mg
-mg
-mg
-mg
-μg
-μg
 
-g
-g
-g
-g
+6,0 g
+1,2 g
+1,7 g
+0,5 g
 
-Nuovo testo giusta il n. III cpv. 1 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
-
-Aggiunta di sostanze essenziali o fisiologicamente utili
+5
 
 817.022.32
-Allegato 214
+
+Derrate alimentari e oggetti d'uso
+
+Allegato 215
 (art. 2 cpv. 2)
 
 Composti ammessi di vitamine, sali minerali e altre sostanze
@@ -287,13 +314,16 @@ D-pantotenato di sodio
 Dexpantenolo
 Vitamina B6
 Piridossina cloridrato
-14
+15
+
+6
 
 Nuovo testo giusta il n. III cpv. 1 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 
-5
+Aggiunta di sostanze essenziali o fisiologicamente utili
 
 817.022.32
+
 Piridossina-5’-fosfato
 Dipalmitato di piridossina
 Acido folico
@@ -335,13 +365,11 @@ Idrossido
 Ossido
 Solfato
 
-6
-
-Derrate alimentari e oggetti d'uso
-
-Aggiunta di sostanze essenziali o fisiologicamente utili
+7
 
 817.022.32
+
+Derrate alimentari e oggetti d'uso
 
 Ferro
 Carbonato di ferro
@@ -380,13 +408,13 @@ Oli vegetali
 Oli di pesce
 Oli di alghe
 
-7
+8
 
 817.022.32
 
-Derrate alimentari e oggetti d'uso
+Aggiunta di sostanze essenziali o fisiologicamente utili
 
-Allegato 315
+Allegato 316
 
 (art. 3)
 
@@ -427,9 +455,7 @@ Tè, tè di erbe e tè di frutti nonché bevande calde simili
 30
 10
 
-15
-
-8
+16
 
 30
 100
@@ -451,10 +477,13 @@ Tè, tè di erbe e tè di frutti nonché bevande calde simili
 
 Nuovo testo giusta il n. IIII cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 
-Aggiunta di sostanze essenziali o fisiologicamente utili
+9
 
 817.022.32
-Allegato 416
+
+Derrate alimentari e oggetti d'uso
+
+Allegato 417
 (art. 2 cpv. 3)
 
 Elenco delle derrate alimentari a cui non devono essere aggiunti
@@ -462,7 +491,9 @@ vitamine, sali minerali o altre sostanze
 Alle seguenti derrate alimentari non devono essere aggiunti vitamine, sali minerali o
 altre sostanze:
 
-16
+17
+
+10
 
 1.
 
@@ -473,11 +504,3 @@ frutta, verdure, carne compreso il pollame e pesce;
 bevande con un tenore alcolico superiore a 1,2 per cento in volume.
 
 Introdotto dal n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
-
-9
-
-817.022.32
-
-10
-
-Derrate alimentari e oggetti d'uso
