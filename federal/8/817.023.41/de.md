@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20090101-de-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20090525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Streichhölzer, Feuerzeuge und Scherzartikel
 817.023.41
 
 (Verordnung über Gegenstände für den Humankontakt)1
-vom 23. November 2005 (Stand am 1. Januar 2009)
+vom 23. November 2005 (Stand am 25. Mai 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5, 38–40, 41 Absatz 2, 42 Absätze 2 und 3,
@@ -69,10 +69,11 @@ nicht mehr als 0,5 μg Nickel pro cm2 und Woche abgeben.
 beschaffen sein, dass der Grenzwert bei normaler Verwendung des Gegenstandes
 während eines Zeitraums von zwei Jahren nicht überschritten wird. Die Überprüfung
 erfolgt nach der in Anhang 1 festgelegten technischen Norm.4
-3 Stäbe in jedwelcher Form, die in durchstochene Ohren oder andere durchstochene
+3 Erstlingsstecker
 
-Körperteile eingeführt werden, dürfen nicht mehr als 0,2 μg Nickel pro cm2 und
-Woche abgeben.
+und übrige Stecker, die in durchstochene Ohren oder andere
+durchstochene Körperteile eingeführt werden, dürfen nicht mehr als 0,2 μg Nickel
+pro cm2 und Woche abgeben. Dies gilt auch für die Verschlussteile.5
 
 2. Abschnitt:
 Piercing, Tätowierung, Permanent-Make-up und verwandte Praktiken
@@ -89,19 +90,22 @@ die Dermis-Schicht der Haut mittels speziellen Nadeln und dafür entwickelten T�
 Bestand für die restliche Lebensdauer der tätowierten Person.
 3 Als Permanent-Make-up wird das Einbringen (Mikroimplantieren) von Farbpig-
 
-mente in die Dermis-Schicht der Haut verstanden; die Beständigkeit der verwendeten Farbpigmenten ist geringer als bei der Tätowierung.
+menten in die Dermis-Schicht der Haut verstanden; die Beständigkeit der verwendeten Farbpigmente ist geringer als bei der Tätowierung.
 4 Als steril im Zusammenhang mit Produkten dieses Abschnittes wird die Abwesen-
 
 heit von lebensfähigen Organismen, einschliesslich Viren, verstanden.
 
 3
 4
+5
 
 2
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121).
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2391).
 
 Verordnung über Gegenstände für den Humankontakt
 
@@ -126,7 +130,7 @@ mässer Anwendung die Gesundheit der Konsumentinnen und Konsumenten nicht
 gefährden.
 3 Sie dürfen keine der folgenden Stoffe enthalten:
 
-a.5 aromatische Amine gemäss Anhang 1a und Azofarbstoffe oder Pigmente,
+a.6 aromatische Amine gemäss Anhang 1a und Azofarbstoffe oder Pigmente,
 die durch reduktive Spaltung aromatische Amine gemäss Anhang 1a bilden;
 Artikel 21 gilt sinngemäss;
 b.
@@ -136,7 +140,7 @@ Farbstoffe gemäss Anhang 2;
 c.
 
 Farbstoffe gemäss Anhang 2 Spalten 2–4 der Verordnung des EDI vom
-23. November 20056 über kosmetische Mittel (VKos);
+23. November 20057 über kosmetische Mittel (VKos);
 
 d.
 
@@ -145,7 +149,7 @@ Stoffe gemäss Anhang 4 VKos;
 e.
 
 Stoffe gemäss Artikel 5 Buchstaben g–i der Chemikalienverordnung vom
-18. Mai 20057;
+18. Mai 20058;
 
 f.
 
@@ -156,21 +160,21 @@ Aroma- und Riechstoffe.
 tel eingesetzt werden, welche gemäss Anhang 3 VKos für Produkte, die auf der Haut
 verbleiben, zugelassen sind. Es gelten die dort erwähnten Höchstkonzentrationen.
 Kombinationen von verschiedenen in der VKos aufgeführten Konservierungsmitteln
-sind nicht zulässig.8
+sind nicht zulässig.9
 Art. 6
 
 Anforderungen an die Hygiene von Tätowierfarben, Farben für
-Permanent-Make-up und Erstlingsstecker9
+Permanent-Make-up und Erstlingsstecker10
 
 1 Tätowierfarben und Permanent-Make-up-Farben müssen so hergestellt und abge-
 
 packt werden, dass Keimfreiheit bis zum erstmaligen Gebrauch gewährleistet ist.
 
-5
 6
 7
 8
 9
+10
 
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
 SR 817.023.31
@@ -187,10 +191,10 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 Lebensmittel und Gebrauchsgegenstände
 
 Nach dem Öffnen der Packung sind alle Vorkehrungen zu treffen, damit jegliche
-mikrobielle Kontamination ausgeschlossen bleibt.10
+mikrobielle Kontamination ausgeschlossen bleibt.11
 2 Erstlingsstecker müssen beim erstmaligen Einführen steril sein.
 
-Art. 711
+Art. 712
 
 Anforderungen an Apparate und Instrumente für Piercing,
 Tätowierung und Permanent-Make-up
@@ -254,8 +258,8 @@ Berufsspezifische Richtlinien
 Das Bundesamt für Gesundheit (BAG) kann berufsspezifische Richtlinien zur Guten
 Arbeitspraxis für Piercing, Tätowierung und Permanent-Make-up begutachten und
 zur Anwendung empfehlen.
-10
 11
+12
 
 4
 
@@ -360,32 +364,32 @@ Fertigstellung des letzten Exemplars zu laufen.
 4. Abschnitt: Gebrauchsgegenstände für Säuglinge und Kleinkinder
 Art. 13
 
-Geltungsbereich und Definition12
+Geltungsbereich und Definition13
 
 1 Dieser Abschnitt gilt für Gebrauchsgegenstände für Säuglinge und Kleinkinder bis
 
 36 Monate.
 2 Als «Babyartikel» im Sinne dieses Abschnitts gilt jedes Erzeugnis, das dazu be-
 
-stimmt ist, bei Säuglingen den Schlaf, die Entspannung, die Hygiene oder die Mahlzeitenzufuhr zu fördern.13
-Art. 1414
+stimmt ist, bei Säuglingen den Schlaf, die Entspannung, die Hygiene oder die Mahlzeitenzufuhr zu fördern.14
+Art. 1415
 
 Anforderungen an Babyartikel im Allgemeinen
 
 1 Babyartikel dürfen nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgen-
 
-der Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP15), Dibutylphthalat
-(DBP16) und Benzylbutylphthalat (BBP17).
+der Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP16), Dibutylphthalat
+(DBP17) und Benzylbutylphthalat (BBP18).
 2 Babyartikel, die von den Säuglingen und Kleinkindern in den Mund genommen
 
 werden können, dürfen nicht mehr als 0,1 Massenprozent (Summengrenzwert)
 
-12
 13
 14
 15
 16
 17
+18
 
 6
 
@@ -403,8 +407,8 @@ Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
 
-folgender Phthalsäureester enthalten: Di-isononylphthalat (DINP18), Di-isodecylphthalat (DIDP19) und Di-n-octylphthalat (DNOP20).
-Art. 14a21
+folgender Phthalsäureester enthalten: Di-isononylphthalat (DINP19), Di-isodecylphthalat (DIDP20) und Di-n-octylphthalat (DNOP21).
+Art. 14a22
 
 Flaschen- und Beruhigungssauger
 
@@ -421,7 +425,7 @@ N-nitrosierbare Stoffe: 0,1 mg pro kg Elastomer- oder Gummiteile.
 
 2 Sie dürfen höchstens 0,5 Massenprozent Zink enthalten.
 
-Art. 14b22
+Art. 14b23
 
 Trinkflaschen
 
@@ -441,17 +445,17 @@ Art. 16
 Geltungsbereich
 
 1 Dieser Abschnitt gilt für textile Materialien nach Artikel 42 Absatz 1 LGV.
-2 …23
+2 …24
 
-Art. 1724
+Art. 1725
 
-18
 19
 20
 21
 22
 23
 24
+25
 
 CAS-Nrn. 28553-12-0 und 68515-48-0; Einecs-Nrn. 249-079-5 und 271-090-9
 CAS-Nrn. 26761-40-0 und 68515-49-1; Einecs-Nrn. 247-977-1 und 271-091-4
@@ -468,7 +472,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
 7
 
 817.023.41
-Art. 1825
+Art. 1826
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -486,7 +490,7 @@ brennt («surface flash»).
 
 die geeignet sind, die Anforderung nach den Absätzen 1 und 2 zu konkretisieren. Es
 bezeichnet soweit möglich international harmonisierte Normen.
-Art. 1926
+Art. 1927
 Art. 20
 
 Prüfmethoden
@@ -494,7 +498,7 @@ Prüfmethoden
 1 Das Brennverhalten von Textilien nach Artikel 18 ist gemäss den technischen
 
 Normen nach Anhang 5 zu prüfen.
-2 …27
+2 …28
 
 6. Abschnitt:
 Chemische Stoffe in textilen Materialien und Ledererzeugnissen
@@ -519,9 +523,9 @@ Verbotene und begrenzt zulässige Stoffe
 det werden:
 a.
 
-25
 26
 27
+28
 
 8
 
@@ -549,9 +553,9 @@ para-Phenylendiamin.
 2 Die Zulässigkeit der Verwendung von weiteren Stoffen, insbesondere von Flamm-
 
 schutzmitteln, richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200528.
+18. Mai 200529.
 
-7. Abschnitt:29 Kordeln und Zugbänder an Kinderbekleidung
+7. Abschnitt:30 Kordeln und Zugbänder an Kinderbekleidung
 Art. 22a
 1 Kordeln
 
@@ -590,8 +594,8 @@ mit den Streichhölzern unmittelbar in Berührung gelangende Verpackung
 (Schachtel, Umschlag der Abreissstreichhölzer usw.) muss aus widerstandsfähigem
 Material hergestellt sein und den nötigen Schutz der Streichhölzer vor Beschädigungen gewährleisten.
 
-28
 29
+30
 
 SR 814.81
 Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
@@ -599,7 +603,7 @@ Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
 9
 
 817.023.41
-Art. 2530
+Art. 2531
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -619,7 +623,7 @@ erfüllen:
 a.
 
 Für das Feuerzeug gilt eine Herstellergarantie von mindestens zwei Jahren
-gemäss der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 199931 zu bestimmten Aspekten des Verbrauchsgüterkaufs
+gemäss der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 199932 zu bestimmten Aspekten des Verbrauchsgüterkaufs
 und der Garantien für Verbrauchsgüter.
 
 b.
@@ -653,8 +657,8 @@ zusätzliche Effekte (Blinken, Töne, Bewegung usw.) produziert.
 
 6 Feuerzeuge müssen den in Anhang 9 genannten Normen entsprechen.
 
-30
 31
+32
 
 10
 
@@ -752,19 +756,19 @@ Tätowierfarben und Farben für Permanent-Make-up dürfen noch bis zum
 31. Dezember 2007 nach bisherigem Recht angewendet und an Konsumentinnen und Konsumenten abgegeben werden.
 Aufhebung bisherigen Rechts
 
-Die Brennbarkeitsverordnung vom 26. Juni 199532 wird aufgehoben.
+Die Brennbarkeitsverordnung vom 26. Juni 199533 wird aufgehoben.
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Übergangsbestimmung der Änderung vom 15. November 200633
+Übergangsbestimmung der Änderung vom 15. November 200634
 Gegenstände nach den Artikeln 14, 14a und 14b dürfen noch bis zum 16. Januar
 2007 nach bisherigem Recht hergestellt und importiert werden. Sie dürfen noch bis
 zum 31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 
-Übergangsbestimmungen der Änderung vom 7. März 200834
+Übergangsbestimmungen der Änderung vom 7. März 200835
 1 Kinderbekleidung darf noch bis zum 31. September 2008 nach bisherigem Recht
 
 hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Konsumentinnen und Konsumenten abgegeben werden.
@@ -772,9 +776,9 @@ hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Kons
 
 Konsumenten nach bisherigem Recht abgegeben werden.
 
-32
 33
 34
+35
 
 12
 
@@ -785,11 +789,11 @@ AS 2008 1161
 Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-Anhang 135
+Anhang 136
 (Art. 2 Abs. 2)
 
 Technische Normen für mit einem Überzug versehene
-Gegenstände, die Nickel abgeben36
+Gegenstände, die Nickel abgeben37
 Nummer
 
 Titel
@@ -805,8 +809,8 @@ versehenen Gegenständen
 
 2007/C 60/02
 
-35
 36
+37
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1161).
 Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
@@ -819,12 +823,12 @@ Fax: 052 224 54 74; www.snv.ch, bezogen werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1a37
+Anhang 1a38
 (Art. 5 Abs. 3 Bst. a)
 
 Liste der aromatischen Amine, welche nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CAS38-Nummer
+CAS39-Nummer
 
 Index-Nummer
 
@@ -917,8 +921,8 @@ o-Anisidin
 2,6’-Xylidin
 6-Amino-2-ethoxynaphthalin
 
-37
 38
+39
 
 14
 
@@ -948,7 +952,7 @@ Anhang 2
 
 Liste der Farbstoffe, die nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CI39-Name
+CI40-Name
 
 CAS-Nummer
 
@@ -1053,7 +1057,7 @@ Solvent Violet 9
 45170:1
 42555:1
 
-39
+40
 
 CI = Colour Index
 
@@ -1089,7 +1093,7 @@ Verordnung über Gegenstände für den Humankontakt
 Anhang 3
 (Art. 10, 11 Abs. 3 und 12 Abs. 1)
 
-Technische Normen für afokale kosmetische Kontaktlinsen40
+Technische Normen für afokale kosmetische Kontaktlinsen41
 Nummer
 
 Titel
@@ -1102,7 +1106,7 @@ Graphische Symbole zur Kennzeichnung von Medizinprodukten
 
 SN EN 980:2003
 
-40
+41
 
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
@@ -1117,7 +1121,7 @@ Anhang 4
 (Art. 15)
 
 Technische Normen für Gebrauchsgegenstände für Säuglinge
-und Kleinkinder41
+und Kleinkinder42
 Nummer
 
 Titel
@@ -1156,7 +1160,7 @@ SN EN 12586:1999 mit
 Änderung AC:2002
 SN EN 14350-1:2004
 
-41
+42
 
 18
 
@@ -1173,11 +1177,11 @@ Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-Anhang 542
+Anhang 543
 (Art. 20 Abs. 1)
 
 Technische Normen für die Bestimmung des Brennverhaltens
-von Textilien43
+von Textilien44
 Nummer
 
 Titel
@@ -1198,8 +1202,8 @@ Verfahren zur Bestimmung des Brennverhaltens von Textilien
 
 SN EN 1103:2005
 
-42
 43
+44
 
 Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121).
@@ -1404,7 +1408,6 @@ o-Anisidin
 137-17-7
 90-04-0
 
-612-099-00-3
 612-035-00-4
 
 202-453-1
@@ -1421,6 +1424,8 @@ o-Anisidin
 
 612-137-00-9
 
+612-099-00-3
+
 21
 
 817.023.41
@@ -1430,7 +1435,7 @@ Lebensmittel und Gebrauchsgegenstände
 Anhang 8
 (Art. 21 Abs. 2)
 
-Technische Normen für die Bestimmung aromatischer Amine44
+Technische Normen für die Bestimmung aromatischer Amine45
 Nummer
 
 Titel
@@ -1441,15 +1446,15 @@ EG-Amtsblatt
 EN 14362-1:2003
 Textilien – Verfahren für die Bestimmung bemit Berichtigung AC:2005 stimmter aromatischer Amine aus Azofarbstoffen
 – Teil 1: Verwendungsnachweis bestimmter
-Azofarbstoffe ohne vorherige Extraktion
 2004/L 57/05
+Azofarbstoffe ohne vorherige Extraktion
 EN 14362-2:2003
 Textilien – Verfahren für die Bestimmung bemit Berichtigung AC:2005 stimmter aromatischer Amine aus Azofarbstoffen
 – Teil 2: Verwendungsnachweis bestimmter
 2004/L 57/05
 Azofarbstoffe durch Extraktion der Fasern
 
-44
+45
 
 22
 
@@ -1459,10 +1464,10 @@ Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-Anhang 8a45
+Anhang 8a46
 (Art. 22a Abs. 2)
 
-Weitere technische Normen für Textilien46
+Weitere technische Normen für Textilien47
 Nummer
 
 Titel
@@ -1472,8 +1477,8 @@ SN EN 14682:2004
 Sicherheit von Kinderbekleidung – Kordeln und 2006/C 171/04
 Zugbänder an Kinderbekleidung – Anforderungen
 
-45
 46
+47
 
 Fundstelle
 EG-Amtsblatt
@@ -1489,10 +1494,10 @@ Fax: 052 224 54 74; www.snv.ch, bezogen werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 947
+Anhang 948
 (Art. 25 Abs. 6)
 
-Technische Normen für Feuerzeuge48
+Technische Normen für Feuerzeuge49
 Nummer
 
 Titel
@@ -1510,8 +1515,8 @@ Sicherheitsanforderungen und Prüfverfahren
 2006/C 171/04
 2006/L 198/41
 
-47
 48
+49
 
 24
 
