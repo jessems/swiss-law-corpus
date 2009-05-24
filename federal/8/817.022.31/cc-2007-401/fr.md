@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/401"
 title: "Ordonnance du DFI du 22 juin 2007 sur les additifs admis dans les denrées alimentaires (Ordonnance sur les additifs, OAdd)"
 short: "OAdd"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/401/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-401-20080401-fr-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/401/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-401-20090525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les additifs admis dans les denrées alimentaires
 (Ordonnance sur les additifs, OAdd)
-du 22 juin 2007 (Etat le 1er avril 2008)
+du 22 juin 2007 (Etat le 25 mai 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 15 et 80, al. 9, de l’ordonnance du 23 novembre 2005 sur les denrées
@@ -74,7 +74,7 @@ RS 817.022.21
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 6 Ne sont pas considérés comme additifs:
 
@@ -145,12 +145,18 @@ d.
 
 que l’emploi de l’additif ne puisse induire le consommateur en erreur.
 
-3 Une autorisation n’est pas exigible pour les additifs dont la quantité utilisée peut
+3 Une autorisation n’est pas exigible pour les additifs qui ne sont pas des arômes au
 
-légalement être mise en circulation dans l’Union européenne. La mise sur le marché
-d’un tel additif doit être signalée à l’OFSP, en indiquant les directives de la Communauté européenne auxquelles elle est soumise.
+sens de l’art. 2, al. 1, let. l, ch. 2, ODAlOUs et dont la quantité utilisée peut légalement être mise en circulation selon les prescriptions de la Communauté européenne
+déterminantes en la matière. Avant d’être mis sur le marché, un tel additif doit être
+signalé à l’OFSP, en indiquant les directives de la Communauté européenne auxquelles il est soumis.3
+
+3
 
 2
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis
+le 25 mai 2009 (RO 2009 2047).
 
 Ordonnance sur les additifs
 
@@ -238,7 +244,7 @@ contenir du lactose. Les préparations mises sur le marché sous forme de soluti
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 aqueuses peuvent être additionnées de sorbates (E 200 à 203), de benzoates (E 210 à
 213) ou de p-hydroxybenzoates (E 214, 215, 218 et 219) jusqu’à concurrence de
@@ -270,7 +276,7 @@ Art. 7
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 2005 sur les additifs3 est abrogée.
+L’ordonnance du 23 novembre 2005 sur les additifs4 est abrogée.
 Art. 8
 
 Dispositions transitoires
@@ -287,25 +293,40 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-Disposition transitoire de la modification du 7 mars 20074
-Les denrées alimentaires qui ne correspondent pas aux modifications du 7 mars 2007
-de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon
-l’ancien droit jusqu’au 31 mars 2009. Elles peuvent être remises au consommateur
-jusqu’à épuisement des stocks.
-
-3
 4
 
 4
 
 [RO 2005 6191]
-RO 2008 1291
-
-817.022.31
 
 Ordonnance sur les additifs
 
-Annexe 15
+817.022.31
+
+Disposition transitoire de la modification du 7 mars 20075
+Les denrées alimentaires qui ne correspondent pas aux modifications du 7 mars 2007
+de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon
+l’ancien droit jusqu’au 31 mars 2009. Elles peuvent être remises au consommateur
+jusqu’à épuisement des stocks.
+
+Disposition transitoire de la modification du 11 mai 20096
+Les denrées alimentaires qui ne correspondent pas à la modification du 11 mai 2009
+de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon
+l’ancien droit jusqu’au 30 septembre 2009. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
+
+5
+6
+
+RO 2008 1291
+RO 2009 2047
+
+5
+
+817.022.31
+
+Denrées alimentaires et objets usuels
+
+Annexe 17
 (art. 1, al. 1, let. a)
 
 Liste des additifs autorisés
@@ -314,29 +335,6 @@ No E
 Additif
 
 a. Colorants
-
-Remarques
-
-sont également admises les laques aluminiques préparées à partir de ces colorants
-CI Natural Yellow 3
-Riboflavine ou lactoflavine (i), riboflavine-5’-phosphate
-(ii)
-CI Food Yellow 4; FD&C Yellow 5
-CI Food Yellow 13
-Sunset Yellow FCF; CI Food Yellow 3; FD&C Yellow 6
-Acide carminique, carmins
-Carmoisine, CI Food Red 3
-CI Food Red 9; ne doit pas être remis directement au
-consommateur
-Rouge conchenille A, CI Food Red 7
-CI Food Red 14, FD&C Red 3; ne doit pas être remis
-directement au consommateur
-CI Food Red 17, FD&C Red 40
-CI Food Blue 5
-Carmin d’indigo, CI Food Blue 1, FD&C 2
-CI Food Blue 2, FD&C Blue 1
-Chlorophylles (i), chlorophyllines (ii)
-
 100
 101
 
@@ -375,8 +373,7 @@ Indigotine
 Bleu brillant FCF
 Chlorophylles, chlorophyllines
 Complexes cuivriques de
-Complexes cuivriques de chlorophylles (i) et chlorophylchlorophylles et de chloro- lines (ii)
-phyllines
+chlorophylles et de chlorophyllines
 Vert S
 Caramel ordinaire
 Caramel de sulfite caustique
@@ -384,28 +381,19 @@ Caramel ammoniacal
 Caramel au sulfite
 d’ammonium
 Noir brillant BN
-Noir PN
 Charbon végétal
 Brun HT
 Carotènes
-Carotènes mélangés (i), bêta-carotène (ii)
 Annatto, bixine, norbixine
-ne doit pas être remis directement au consommateur
 Extrait de paprika, capsanthéine, capsorubine
 Lycopène
 Apocaroténale
-bêta-apo-8’-Caroténale (C30)
-Ester de l’acide apocaroténoï- Ester éthylique de l’acide bêta-apo-8’-caroténoïque
-que
-(C30)
+Ester de l’acide apocaroténoïque
 Lutéine
 Canthaxanthine
-ne doit pas être remis directement au consommateur
 Rouge de bettrave
-Bétanine
 Anthocyanes
 Carbonate de calcium
-Dioxyde de titane
 
 141
 142
@@ -427,27 +415,62 @@ Dioxyde de titane
 162
 163
 170
-171
-5
+7
 
-Mise à jour selon le ch. II al. 1 de l'O du DFI du 7 mars 2008 (RO 2008 1291).
+6
 
-5
+Remarques
+
+sont également admises les laques aluminiques préparées à partir de ces colorants
+CI Natural Yellow 3
+Riboflavine ou lactoflavine (i), riboflavine-5’-phosphate
+(ii)
+CI Food Yellow 4; FD&C Yellow 5
+CI Food Yellow 13
+Sunset Yellow FCF; CI Food Yellow 3; FD&C Yellow 6
+Acide carminique, carmins
+Carmoisine, CI Food Red 3
+CI Food Red 9; ne doit pas être remis directement au
+consommateur
+Rouge conchenille A, CI Food Red 7
+CI Food Red 14, FD&C Red 3; ne doit pas être remis
+directement au consommateur
+CI Food Red 17, FD&C Red 40
+CI Food Blue 5
+Carmin d’indigo, CI Food Blue 1, FD&C 2
+CI Food Blue 2, FD&C Blue 1
+Chlorophylles (i), chlorophyllines (ii)
+Complexes cuivriques de chlorophylles (i) et chlorophyllines (ii)
+
+Noir PN
+Carotènes mélangés (i), bêta-carotène (ii)
+ne doit pas être remis directement au consommateur
+
+bêta-apo-8’-Caroténale (C30)
+Ester éthylique de l’acide bêta-apo-8’-caroténoïque
+(C30)
+ne doit pas être remis directement au consommateur
+Bétanine
+
+Mise à jour selon le ch. II al. 1 des O du DFI du 7 mars 2008 (RO 2008 1291) et du
+11 mai 2009, en vigueur depuis le 25 mai 2009 (RO 2009 2047).
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E
 
 Additif
 
+171
 172
 173
 174
 175
 180
 
+Dioxyde de titane
 Oxydes et hydroxydes de fer
 Aluminium
 ne doit pas être remis directement au consommateur
@@ -531,7 +554,6 @@ Nitrite de sodium
 312
 315
 316
-319
 
 Nitrate de sodium
 Nitrate de potassium
@@ -546,12 +568,9 @@ Gallate d’octyle
 Gallate de dodécyle
 Acide érythorbique
 Erythorbate de sodium
-Butylhydroquinone tertiaire
 
 218
 219
-
-6
 
 Remarques
 
@@ -573,21 +592,22 @@ Pimaricine
 Hexamine, Méthénamine
 DMDC
 ne peut être utilisé que sous forme de sel nitrité pour la
-rubéfaction (= mélange homogène de sel comestible et
-de nitrite de potassium ou de sodium)
+rubéfaction (= mélange homogène de sel comestible et de
+nitrite de potassium ou de sodium)
 ne peut être utilisé que sous forme de sel nitrité pour la
-rubéfaction (= mélange homogène de sel comestible et
-de nitrite de potassium ou de sodium)
+rubéfaction (= mélange homogène de sel comestible et de
+nitrite de potassium ou de sodium)
 
 Borax
 
 Acide isoascorbique
 Isoascorbate de sodium
-BHQT
+
+7
 
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E
 
@@ -595,18 +615,21 @@ Additif
 
 Remarques
 
+319
 320
 321
 586
 1105
 –
 
+Butylhydroquinone tertiaire
 Butylhydoxyanisol
 Butylhydroxytoluène
 4-Hexylrésorcinol
 Lysozyme
 Ethanol
 
+BHQT
 BHA
 BHT
 
@@ -650,9 +673,9 @@ Sorbitol (i), sirop de sorbitol (ii)
 Mannitol
 953
 Isomalt
+Maltitol (i), sirop de maltitol (ii)
 965
 Maltitol, sirop de maltitol
-Maltitol (i), sirop de maltitol (ii)
 966
 Lactitol
 967
@@ -674,9 +697,9 @@ Acétate de sodium (i), diacétate de sodium (ii)
 Acétate de calcium
 270
 Acide lactique
+Anhydride carbonique
 290
 Dioxyde de carbone
-Anhydride carbonique
 296
 Acide malique
 297
@@ -687,9 +710,9 @@ Acide ascorbique
 Ascorbate de sodium
 302
 Ascorbate de calcium
+Palmitate d’ascorbyle (i), stéarate d’ascorbyle (ii)
 304
 Esters d’acides gras de
-Palmitate d’ascorbyle (i), stéarate d’ascorbyle (ii)
 l’acide ascorbique
 306
 Extraits riches en tocophérols
@@ -713,15 +736,12 @@ Acide citrique
 Citrates de sodium
 Citrate monosodique (i), citrate disodique (ii), citrate
 trisodique (iii)
-332
-Citrates de potassium
-Citrate monopotassique (ii), citrate tripotassique (ii)
 
-7
+8
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E
 
@@ -729,8 +749,10 @@ Additif
 
 Remarques
 
+332
 333
 
+Citrates de potassium
 Citrates de calcium
 
 334
@@ -747,6 +769,7 @@ potassium
 Acide orthophosphorique
 Phosphates de sodium
 
+Citrate monopotassique (ii), citrate tripotassique (ii)
 Citrate monocalcique (i), citrate dicalcique (ii), citrate
 tricalcique (iii)
 
@@ -846,8 +869,6 @@ thylène sorbitane
 433
 434
 
-8
-
 Tartrate monosodique (i), tartrate disodique (ii)
 Tartrate monopotassique (i), tartrate dipotassique (ii)
 Sel de Seignette
@@ -861,9 +882,11 @@ Phosphate monomagnésique (i), phosphate dimagnésique
 (ii)
 Malate de sodium (i), malate acide de sodium (ii)
 
+9
+
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E
 
@@ -897,13 +920,13 @@ Ethylcellulose
 Hydroxypropylcellulose
 Hydroxypropylméthylcellulose
 Ethylméthylcellulose
-Carboxyméthylcellulose
 Gomme de cellulose, NaCMC
+Carboxyméthylcellulose
 sodique
 Carboxyméthylcellulose de Gomme de cellulose réticulée
 sodium réticulée
-Carboxyméthylcellulose
-Gomme de Cellulose hydrolysée de manière enzymatihydrolysée de manière enzy- que
+Gomme de Cellulose hydrolysée de manière enzymaCarboxyméthylcellulose
+hydrolysée de manière enzy- tique
 matique
 Sels de sodium, de potassium
 et de calcium d’acides gras
@@ -958,13 +981,13 @@ Sucroglycérides
 473
 474
 
-Remarques
+10
 
-9
+Remarques
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E
 
@@ -975,11 +998,11 @@ Additif
 Esters polyglycériques
 d’acides gras
 Polyricinoléate de polyglycérol
-Esters du propylène glycol
 Esters de propane-1,2-diol d’acides gras
+Esters du propylène glycol
 d’acides gras
-Huile de soja oxydée par
 TOSOM
+Huile de soja oxydée par
 chauffage
 Stéaroyl-2-lactylate de sodium
 Stéaroyl-2-lactylate de calcium
@@ -993,7 +1016,8 @@ Carbonates de sodium
 Carbonate de sodium (i), carbonate acide de sodium (ii),
 sesquicarbonate de sodium (iii)
 Carbonates de potassium
-Carbonate de potassium (i), carbonate acide de potassium (ii)
+Carbonate de potassium (i), carbonate acide de potassium
+(ii)
 Carbonates d’ammonium
 Carbonate d’ammonium (i), carbonate acide
 d’ammonium (ii)
@@ -1010,6 +1034,8 @@ Sulfate de sodium (i), sulfate acide de sodium (ii)
 Sulfates de potassium
 Sulfate de potassium (i), sulfate acide de potassium (ii)
 Sulfate de calcium
+Sulfate d’ammonium
+application selon l’annexe 5
 Sulfate d’aluminium
 Sulfate d’aluminium sodique
 Sulfate d’aluminium potassique
@@ -1028,10 +1054,9 @@ Phosphate d’aluminium
 sodique acide
 Dioxyde de silicium
 Silicate de calcium
-Silicates de magnésium
 Silicate de magnésium (i), trisilicate de magnésium (ii)
+Silicates de magnésium
 Talc
-Silicate alumino-sodique
 
 476
 477
@@ -1057,6 +1082,7 @@ Silicate alumino-sodique
 514
 515
 516
+517
 520
 521
 522
@@ -1076,22 +1102,21 @@ Silicate alumino-sodique
 552
 553a
 553b
-554
-
-10
 
 Remarques
 
-817.022.31
+11
 
-Ordonnance sur les additifs
+817.022.31
 
 No E
 
 Additif
 
+554
 555
 556
+558
 559
 570
 574
@@ -1138,8 +1163,10 @@ Additif
 949
 950
 
+Silicate alumino-sodique
 Silicate alumino-potassique
 Silicate alumino-calcique
+Bentonite
 Silicate d’aluminium
 Acides gras
 Acide gluconique
@@ -1193,8 +1220,6 @@ Acésulfame K
 965
 966
 967
-968
-999
 
 Aspartame
 Isomalt
@@ -1203,11 +1228,14 @@ Néohespéridine DC
 Maltitol, sirop de maltitol
 Lactitol
 Xylitol
-Erythritol
-Extrait de quillaia
+
+12
+
+Denrées alimentaires et objets usuels
 
 Remarques
 
+application selon l’annexe 5
 Kaolin
 GDL
 
@@ -1238,18 +1266,19 @@ uniquement à des fins autres que l’édulcoration
 uniquement à des fins autres que l’édulcoration
 uniquement à des fins autres que l’édulcoration
 uniquement à des fins autres que l’édulcoration
-uniquement à des fins autres que l’édulcoration
-
-11
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E
 
 Additif
 
+Remarques
+
+968
+999
 1103
 1200
 1201
@@ -1260,6 +1289,8 @@ Additif
 1412
 1413
 
+Erythritol
+Extrait de quillaia
 Invertase
 Polydextrose
 Polyvinylpyrrolidone
@@ -1280,13 +1311,16 @@ hydroxypropylé
 Octényle succinate d’amidon
 sodique
 Amidon oxydé acétylé
-Octénylesuccinate d’amidon SAOS (Starch aluminium octenyl succinate)
+Octénylesuccinate d’amidon
 et d’aluminium
 Citrate de triéthyle
+Diacétate de glycéryle
 Triacétate de glycéryle
-Triacétine
+Alcool benzylique
+Propanediol-1,2
 Polyétyhlèneglycol
-PEG
+
+uniquement à des fins autres que l’édulcoration
 
 1414
 1420
@@ -1297,16 +1331,25 @@ PEG
 1451
 1452
 1505
+1517
 1518
+1519
+1520
 1521
 
-12
+SAOS (Starch aluminium octenyl succinate)
+triacétine; application selon l’annexe 5
+Triacétine
+application selon l’annexe 5
+propylène glycol; application selon l’annexe 5
+PEG
 
-Remarques
-
-Ordonnance sur les additifs
+13
 
 817.022.31
+
+Denrées alimentaires et objets usuels
+
 Annexe 2
 (art. 1, al. 2)
 
@@ -1332,11 +1375,11 @@ Protoxyde d’azote
 Oxygène
 Hydrogène
 
-13
+14
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 Annexe 3
 (art. 1, al. 3, annexes 1 et 6)
@@ -1371,45 +1414,45 @@ Acétates de sodium
 BPF
 Acétate de calcium
 BPF
+BPF
 Acide lactique
 BPF
 Acide malique
-BPF
 Acide ascorbique
 BPF
 Ascorbate de sodium
 BPF
 Ascorbate de calcium
 BPF
+BPF
 Esters d’acides gras de l’acide
-BPF
 ascorbique
-Extraits riches en tocophérols
 BPF
+Extraits riches en tocophérols
 alpha-Tocophérol
 BPF
 gamma-Tocophérol
 BPF
-delta-Tocophérol
 BPF
+delta-Tocophérol
 Lécithines
 BPF
 Lactate de sodium
 BPF
-Lactate de potassium
 BPF
+Lactate de potassium
 Lactate de calcium
 BPF
 Acide citrique
 BPF
 Citrates de sodium
 BPF
-Citrates de potassium
 BPF
+Citrates de potassium
 Citrates de calcium
 BPF
-Acide tartrique, L(+)BPF
-Tartrates de sodium
+BPF
+Acide tartrique, L(+)Tartrates de sodium
 BPF
 Tartrates de potassium
 BPF
@@ -1424,26 +1467,26 @@ Tartrate de calcium
 BPF
 Citrate de triammonium
 BPF
-Acide alginique
 BPF
+Acide alginique
 Alginate de sodium
 BPF
 Alginate de potassium
 BPF
-Alginate d’ammonium
 BPF
+Alginate d’ammonium
 Alginate de calcium
 BPF
 Agar-agar
 BPF
+BPF
 Carraghénanes
 BPF
 Algue Eucheuma traitée
-BPF
 Farine de graines de caroube
 BPF
-Farine de graines de guar
 BPF
+Farine de graines de guar
 
 306
 307
@@ -1477,8 +1520,6 @@ BPF
 410
 412
 
-14
-
 Quantité
 maximale
 
@@ -1486,9 +1527,11 @@ Remarques
 
 ne peut être employé comme colorant
 
+15
+
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E
 
@@ -1533,20 +1576,20 @@ BPF
 
 Mannitol
 BPF
-Glycérol
 BPF
+Glycérol
 Konjac
 10 g/kg
 Pectines
 BPF
 Cellulose
 BPF
-Méthylcellulose
 BPF
+Méthylcellulose
 Ethylcellulose
 BPF
-Hydroxypropylcellulose
 BPF
+Hydroxypropylcellulose
 Hydroxypropylméthylcellulose
 BPF
 Ethylméthylcellulose
@@ -1561,17 +1604,17 @@ Mono- et diglycérides d’acides grasBPF
 Esters acétiques des mono- et
 BPF
 diglycérides d’acides gras
+BPF
 Esters lactiques des mono- et
-BPF
 diglycérides d’acides gras
-Esters citriques des mono- et
 BPF
+Esters citriques des mono- et
 diglycérides d’acides gras
 Esters tartriques des mono- et
 BPF
 diglycérides d’acides gras
-Esters monoacétyltartrique et
 BPF
+Esters monoacétyltartrique et
 diacétyltartrique des mono- et
 diglycérides d’acides gras
 Esters mixtes acétiques et tartriques BPF
@@ -1579,36 +1622,36 @@ des mono-et diglycérides d’acides
 gras
 Carbonates de sodium
 BPF
-Carbonates de potassium
 BPF
+Carbonates de potassium
 Carbonates d’ammonium
 BPF
-Carbonates de magnésium
 BPF
+Carbonates de magnésium
 Acide chlorhydrique
 BPF
 Chlorure de potassium
 BPF
 Chlorure de calcium
 BPF
-Chlorure de magnésium
 BPF
+Chlorure de magnésium
 Acide sulfurique
 BPF
 Sulfates de sodium
 BPF
-Sulfates de potassium
 BPF
+Sulfates de potassium
 Sulfate de calcium
+BPF
 BPF
 Hydroxyde de sodium
 BPF
 Hydroxyde de potassium
-BPF
 Hydroxyde de calcium
 BPF
-Hydroxyde d’ammonium
 BPF
+Hydroxyde d’ammonium
 Hydroxyde de magnésium
 BPF
 Oxyde de calcium
@@ -1642,17 +1685,17 @@ BPF
 528
 529
 
+16
+
 Remarques
 
 ne peut être employé dans les boissons
 ni comme édulcorant
 ”
 
-15
-
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E
 
@@ -1733,7 +1776,24 @@ Inosinate de calcium
 Glycine et son sel de sodium
 L-Cystéine
 
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+
 953
+
+Isomalt
+
+BPF
+
 965
 966
 967
@@ -1748,9 +1808,42 @@ L-Cystéine
 1420
 1422
 1440
+
+Maltitol, sirop de maltitol
+Lactitol
+Xylitol
+Erythritol
+Invertase
+Polydextrose
+Amidon oxydé
+Phosphate d’amidon
+Phosphate de diamidon
+Phosphate de diamidon phosphaté
+Phosphate de diamidon acétylé
+Amidon acétylé
+Adipate de diamidon acétylé
+Amidon hydroxypropylé
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
 1442
 
-16
+Phosphate de diamidon hydroxypropylé
+
+BPF
 
 Remarques
 
@@ -1778,62 +1871,20 @@ elle nécessite encore une préparation
 ”
 ”
 ”
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
 ne peut être utilisé que comme agent
 de traitement de la farine
-Isomalt
-BPF
 ne peut être employé dans les boissons
 ni comme édulcorant
-Maltitol, sirop de maltitol
-BPF
 ”
-Lactitol
-BPF
 ”
-Xylitol
-BPF
 ”
-Erythritol
-BPF
 ”
-Invertase
-BPF
-Polydextrose
-BPF
-Amidon oxydé
-BPF
-Phosphate d’amidon
-BPF
-Phosphate de diamidon
-BPF
-Phosphate de diamidon phosphaté BPF
-Phosphate de diamidon acétylé
-BPF
-Amidon acétylé
-BPF
-Adipate de diamidon acétylé
-BPF
-Amidon hydroxypropylé
-BPF
-Phosphate de diamidon hydroxypropylé
 
-BPF
+17
 
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E
 
@@ -1852,15 +1903,15 @@ BPF
 
 1451
 
-Remarques
+18
 
 BPF
 
-17
+Remarques
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 Annexe 4
 (art. 1, al. 4)
@@ -2042,11 +2093,11 @@ en poudre; seul ou somme de E 551,
 uniquement pour denrées alimentaires
 en comprimés
 
-18
+19
 
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E
 
@@ -2074,11 +2125,11 @@ en poudre; seul ou somme de E 551,
 uniquement pour denrées alimentaires
 en comprimés
 
-19
+20
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 Annexe 5
 (art. 4, al. 3 et 5)
@@ -2165,36 +2216,36 @@ Phosphates de magnésium
 40 g/kg
 Acide alginique
 BPF
-Alginate de sodium
 BPF
+Alginate de sodium
 Alginate de potassium
 BPF
 Alginate d’ammonium
 BPF
-Alginate de calcium
 BPF
+Alginate de calcium
 Alginate de propane-1,2-diol BPF
 Agar-agar
 BPF
-Carraghénanes
 BPF
+Carraghénanes
 Farine de graines de caroube BPF
 Farine de graines de guar
 BPF
-Gomme adragante
 BPF
+Gomme adragante
 Gomme arabique
 BPF
 Gomme xanthane
 BPF
-Gomme karaya
 50 g/kg
+Gomme karaya
 Sorbitol, sirop de sorbitol
 BPF
 Mannitol
 BPF
-Glycérol
 BPF
+Glycérol
 Konjac
 BPF
 Monolaurate de polyoxyéthy- BPF
@@ -2203,8 +2254,6 @@ lène sorbitane
 ”
 
 ”
-
-20
 
 10 g/kg
 
@@ -2232,9 +2281,11 @@ de fumée liquides et arômes
 d’oléorésines d’épices; seul ou somme
 de E 432, 433, 434, 435, 436
 
+21
+
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E.
 
@@ -2376,13 +2427,14 @@ liquides et arômes d’oléorésines
 d’épices; seul ou somme de E 432,
 433, 434, 435, 436; rapportée à la
 denrée
-uniquement pour antioxydants
 
-21
+22
+
+uniquement pour antioxydants
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E.
 
@@ -2428,19 +2480,19 @@ Méthylcellulose
 BPF
 Ethylcellulose
 BPF
-Hydroxypropylcellulose
 BPF
+Hydroxypropylcellulose
 Hydroxypropylméthylcellu- BPF
 lose
-Ethylméthylcellulose
 BPF
+Ethylméthylcellulose
 Carboxyméthylcellulose
 BPF
 sodique
 Carboxyméthylcellulose de BPF
 sodium réticulée
-Carboxyméthylcellulose
 BPF
+Carboxyméthylcellulose
 hydrolysée de manière enzymatique
 Sels de sodium, de potassium BPF
 et de calcium d’acides gras
@@ -2480,8 +2532,8 @@ diglycérides d’acides gras
 Esters monoacétyltartrique et BPF
 diacétyltartrique des mono- et
 diglycérides d’acides gras
-Sucroesters d’acides gras
 BPF
+Sucroesters d’acides gras
 Esters polyglycériques
 BPF
 d’acides gras
@@ -2514,8 +2566,6 @@ Sulfates de sodium
 472e
 473
 475
-
-22
 
 BPF
 
@@ -2554,9 +2604,11 @@ uniquement pour colorants, antimoussants, agents d’enrobages pour fruits
 ”
 ”
 
+23
+
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
 No E.
 
@@ -2658,8 +2710,8 @@ BPF
 640
 900
 
-Gluconate de potassium
 BPF
+Gluconate de potassium
 Glycine et son sel de sodium BPF
 Diméthylpolysiloxane
 BPF
@@ -2713,6 +2765,8 @@ BPF
 BPF
 BPF
 
+24
+
 Remarques
 
 uniquement pour préparations
@@ -2755,11 +2809,9 @@ d’édulcorants (édulcorants de table) en
 comprimés
 ”
 
-23
-
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E.
 
@@ -2790,8 +2842,6 @@ BPF
 1450
 1451
 1505
-
-1517
 
 BPF
 BPF
@@ -2854,7 +2904,7 @@ Propanol-2
 
 BPF
 
-24
+1517
 
 Remarques
 
@@ -2880,11 +2930,13 @@ uniquement pour préparations
 d’édulcorants (édulcorants de table)
 uniquement pour arômes
 
+25
+
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
-Annexe 66
+Annexe 68
 (art. 4, al. 4)
 
 Antioxydants et agents conservateurs autorisés dans les arômes
@@ -2919,12 +2971,12 @@ Acide sorbique
 309
 310
 
-Sorbate de potassium
 1.5 g/kg
+Sorbate de potassium
 Sorbate de calcium
 1.5 g/kg
-Acide benzoïque
 1.5 g/kg
+Acide benzoïque
 Benzoate de sodium
 1.5 g/kg
 Benzoate de potassium
@@ -2944,17 +2996,15 @@ alpha-Tocophérol
 BPF
 gamma-Tocophérol
 BPF
-delta-Tocophérol
 BPF
+delta-Tocophérol
 Gallate de propyle
 1 g/kg
 
-uniquement pour préparations
-d'arômes aqueuses avec une teneur en
-alcool < 12 % vol; seul ou somme de
-E 200, 202, 203, 210, 211, 212, 213;
-exprimée en acide libre; rapportée à la
-préparation d'arômes
+seul ou somme de E 200, 202, 203,
+210, 211, 212, 213; exprimée en acide
+libre; rapportée à la préparation
+d’arômes
 ’’
 ’’
 ’’
@@ -2980,7 +3030,9 @@ Gallate d’octyle
 
 0.1 g/kg
 
-6
+8
+
+26
 
 uniquement pour huiles essentielles;
 seul ou somme de E 310, 311, 312,
@@ -3007,13 +3059,13 @@ règle de la proportionnalité doit être
 appliquée; rapportée à la préparation
 d'arômes; en complément aux antioxydants admis selon annexe 3
 
-Nouvelle teneur selon le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1291).
-
-25
+Nouvelle teneur selon le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1291). Mise
+à jour selon le ch. II al. 2 de l'O du DFI du 11 mai 2009, en vigueur depuis le 25 mai 2009
+(RO 2009 2047).
 
 817.022.31
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 No E
 
@@ -3133,18 +3185,18 @@ d'arômes; en complément aux antioxydants admis selon annexe 3
 352
 354
 
-26
+BPF
+BPF
+BPF
+BPF
 
-BPF
-BPF
-BPF
-BPF
+27
 
 817.022.31
 
-Ordonnance sur les additifs
+Denrées alimentaires et objets usuels
 
-Annexe 77
+Annexe 79
 (art. 1, al. 4 et 5, art. 3, al. 3 et annexes 3 et 4)
 
 Liste d’application
@@ -3156,7 +3208,7 @@ Colonne «Quantité maximale»
 1.1
 
 Les quantités maximales représentent des valeurs de tolérance au sens de
-l’art. 10, al. 3, let. a, de la loi du 9 octobre 1992 sur les denrées alimentaires8.
+l’art. 10, al. 3, let. a, de la loi du 9 octobre 1992 sur les denrées alimentaires10.
 
 1.2
 
@@ -3197,23 +3249,25 @@ c. de l’octényle succinate d’amidon sodique (E 1450) résultant de
 l’adjonction de préparations à base de vitamines ou de préparations à
 base d’acides gras polyinsaturés; le produit fini ne doit pas contenir
 plus de 100 mg/kg de E 1450 issu de préparations à base de vitamines
-ni de 1000 mg/kg de E 1450 issu de préparations à base d’acides gras
-polyinsaturés.
 
-7
-8
+9
 
-Mise à jour selon le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1291).
+Mise à jour selon le ch. II al. 1 des O du DFI du 7 mars 2008 (RO 2008 1291), et le ch. II
+al. 3 de l'O du DFI du 11 mai 2005, en vigueur depuis le 25 mai 2009 (RO 2009 2047).
 RS 817.0
 
-27
+10
 
-817.022.31
+28
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les additifs
 
 d.
 
+817.022.31
+
+ni de 1000 mg/kg de E 1450 issu de préparations à base d’acides gras
+polyinsaturés.
 de l’ascorbate de sodium (E 301) admis dans les enrobages d’ingrédients contenant des acides gras polyinsaturés selon les BPF; la teneur
 résiduelle de E 301 dans le produit prêt à consommer ne doit pas excéder 75 mg/l.
 
@@ -3227,8 +3281,6 @@ id. aux nat.
 natur.
 artif.
 UHT
-
-28
 
 =
 =
@@ -3249,10 +3301,6 @@ identiques aux naturels
 naturels
 artificiels
 chauffé à ultra haute température
-
-Ordonnance sur les additifs
-
-817.022.31
 
 C. Liste des denrées alimentaires répertoriées dans la liste d’application
 Chiffre
@@ -3299,6 +3347,50 @@ Viande et produits de viande
 Viande
 Préparations de viande et produits à base de viande
 Gélatine
+
+02.12
+02.13
+02.14
+02.15
+03
+03.01
+04
+04.01
+04.02
+04.03
+
+29
+
+817.022.31
+
+Denrées alimentaires et objets usuels
+
+Chiffre
+
+Denrée alimentaire
+
+04.04
+04.05
+04.06
+04.07
+05
+05.01
+05.02
+05.03
+05.04
+05.05
+06
+06.01
+07
+07.01
+08
+08.01
+08.02
+09
+09.01
+10
+10.01
+
 Collagène
 Enrobages pour préparations de viande et produits à base de viande
 Boyaux comestibles
@@ -3321,58 +3413,12 @@ Margarine, toute teneur en matière grasse, minarine, matières grasses à tarti
 Mayonnaise, sauce à salade
 Mayonnaise, mayonnaise à salade, sauce à salade
 
-02.12
-02.13
-02.14
-02.15
-03
-03.01
-04
-04.01
-04.02
-04.03
-04.04
-04.05
-04.06
-04.07
-05
-05.01
-05.02
-05.03
-05.04
-05.05
-06
-06.01
-07
-07.01
-08
-08.01
-08.02
-09
-09.01
-10
-10.01
 11
-11.01
-11.02
 
 Extrait de viande, condiment, bouillon de viande, consommé de viande,
 bouillon de poisson, bouillon, gelée de viande, potages et sauces
 Condiment, condiment en poudre, mélanges de condiments
 Bouillon de viande, consommé de viande, bouillon de poisson, bouillon et
-
-29
-
-817.022.31
-
-Chiffre
-
-Denrées alimentaires et divers objets usuels
-
-Denrée alimentaire
-
-21.02
-
 potages
 Gelée de viande
 Sauces, sauce de soja
@@ -3398,6 +3444,56 @@ Amuse-gueules
 Pâtes
 Pâtes
 Pâtes
+
+11.01
+11.02
+11.03
+11.04
+12
+12.01
+12.02
+12.03
+13
+13.01
+14
+14.01
+14.02
+14.03
+14.04
+14.05
+14.06
+14.07
+15
+15.01
+15.02
+15.03
+15.04
+16
+16.01
+
+30
+
+Ordonnance sur les additifs
+
+817.022.31
+
+Chiffre
+
+Denrée alimentaire
+
+17
+17.01
+17.02
+18
+18.01
+18.02
+19
+19.01
+20
+20.01
+20.02
+20.03
+
 Tofu, tempeh et autres produits à base de protéines végétales
 Tofu, tempeh
 Produits à base de protéines végétales (sans tofu et tempeh)
@@ -3422,51 +3518,6 @@ Confiture, gelée, crème de marrons, marmelade et produit à tartiner à base d
 fruits
 Produit à tartiner non pas à base de fruits
 
-21.03
-21.04
-22
-22.01
-
-Marmelade de boulangerie
-Confiture de lait
-Champignons comestibles et levure
-Champignons comestibles
-
-11.03
-11.04
-12
-12.01
-12.02
-12.03
-13
-13.01
-14
-14.01
-14.02
-14.03
-14.04
-14.05
-14.06
-14.07
-15
-15.01
-15.02
-15.03
-15.04
-16
-16.01
-17
-17.01
-17.02
-18
-18.01
-18.02
-19
-19.01
-20
-20.01
-20.02
-20.03
 20.04
 20.05
 20.06
@@ -3475,17 +3526,11 @@ Champignons comestibles
 20.09
 21
 21.01
-
-30
-
-Ordonnance sur les additifs
-
-817.022.31
-
-Chiffre
-
-Denrée alimentaire
-
+21.02
+21.03
+21.04
+22
+22.01
 22.02
 22.03
 22.04
@@ -3504,7 +3549,17 @@ Denrée alimentaire
 26.01
 26.02
 27
+27.01
+27.02
+28
+28.01
+28.02
+28.03
 
+Marmelade de boulangerie
+Confiture de lait
+Champignons comestibles et levure
+Champignons comestibles
 Champignons séchés
 Produits à base de champignons (sauf les produits énumérés spécifiquement)
 Champignons confits, cristallisés ou glacés
@@ -3530,6 +3585,38 @@ Jus et nectar de fruits
 Jus de fruits
 Jus de fruits dilué
 Nectar de fruits
+
+31
+
+817.022.31
+
+Denrées alimentaires et objets usuels
+
+Chiffre
+
+Denrée alimentaire
+
+28.04
+29
+29.01
+29.02
+29.03
+30
+30.01
+31
+31.01
+32
+32.01
+32.02
+32.03
+32.04
+33
+33.01
+34
+34.01
+35
+35.01
+
 Concentré de jus de fruits
 Sirop, boisson de table, limonade, poudre et concentré pour boisson
 Sirop, sirop de grenadine, sirop de fruits
@@ -3553,52 +3640,10 @@ Vin, vin mousseux, vin pétillant, vin de liqueur, bourru, jus/moût de raisin
 pasteurisé en cours de fermentation
 Boissons à base de vin
 
-27.01
-27.02
-28
-28.01
-28.02
-28.03
-28.04
-29
-29.01
-29.02
-29.03
-30
-30.01
-31
-31.01
-32
-32.01
-32.02
-32.03
-32.04
-33
-33.01
-34
-34.01
-35
-35.01
 35.02
 36
 36.01
 36.02
-
-Cidre, vins de fruits, hydromel et boissons similaires
-Cidre, cidre dilué, vin de fruits, jus de fruits à pépins en cours de fermentation,
-boissons à base de cidre ou de vin de fruits
-Hydromel
-
-31
-
-817.022.31
-
-Denrées alimentaires et divers objets usuels
-
-Chiffre
-
-Denrée alimentaire
-
 37
 37.01
 38
@@ -3612,7 +3657,21 @@ Denrée alimentaire
 40.04
 40.05
 40.06
+40.07
+40.08
+40.09
+40.10
+40.11
+40.12
+40.13
+40.14
 
+32
+
+Cidre, vins de fruits, hydromel et boissons similaires
+Cidre, cidre dilué, vin de fruits, jus de fruits à pépins en cours de fermentation,
+boissons à base de cidre ou de vin de fruits
+Hydromel
 Bière
 Bière
 Boissons spiritueuses
@@ -3638,25 +3697,26 @@ Aliments diététiques à des fins médicales spéciales pour nourrissons et enf
 en bas âge
 Levure alimentaire
 Microalgues
-Aliments à valeur énergétique réduite ou faible
-Aliments à valeur énergétique réduite ou faible
-Aliments exempts de sucre et aliments non additionnés de sucre
-Aliments exempts de sucre et aliments non additionnés de sucre
 
-40.07
-40.08
-40.09
-40.10
-40.11
-40.12
-40.13
-40.14
+Ordonnance sur les additifs
+
+Chiffre
+
+Denrée alimentaire
+
 41
 41.01
 42
 42.01
 
-32
+Aliments à valeur énergétique réduite ou faible
+Aliments à valeur énergétique réduite ou faible
+Aliments exempts de sucre et aliments non additionnés de sucre
+Aliments exempts de sucre et aliments non additionnés de sucre
+
+817.022.31
+
+33
 
 339
 340
@@ -3667,35 +3727,35 @@ Aliments exempts de sucre et aliments non additionnés de sucre
 452
 460
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-33
+34
 
 02.02 Fromage affiné
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 Acide sorbique
 Sorbate de potassium
@@ -3758,37 +3818,37 @@ No E
 Lait
 01.01 Lait, toute teneur en
 matière grasse
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 02
 Produits laitiers
 02.01 Fromage non affiné
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
 Chiffre Denrée alimentaire
 
 D. Liste d’application
 
-Ordonnance sur les additifs
+Denrées alimentaires et divers objets usuels
 
 BPF
 BPF
@@ -3822,87 +3882,87 @@ BPF
 Quantité maximale
 
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 uniquement pour mascarpone
 sauf mozzarella; seul ou somme de E 338, 339, 340, 341,
 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement pour le fromage en morceaux ou coupé; uniquement cellulose en poudre (E 460 ii)
 mozzarella: seul E 260, 270, 330 et 575 sont admis selon les
 BPF
 uniquement pour croûte comestible de fromage
-’’
-’’
+''
+''
 
 UHT ou stérilisé; seul ou somme de E 338, 339, 340, 341,
 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-34
+35
 
 104
 110
 120
-’’
+''
 122
 124
 129
@@ -3912,31 +3972,31 @@ Remarques
 140
 141
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 160d
 160e
@@ -3944,7 +4004,7 @@ Remarques
 161b
 162
 
-’’
+''
 160c
 
 160b
@@ -3963,34 +4023,36 @@ No E
 
 Chiffre Denrée alimentaire
 
+Ordonnance sur les additifs
+
 Quantité maximale
 
 15 mg/kg
 
-’’
+''
 20 mg/kg
 Extrait de paprika, capsanthéine, capsoru- BPF
 bine
 Lycopène
 BPF
-Apocaroténale
 BPF
+Apocaroténale
 Ester de l’acide apocaroténoïque
 BPF
 Lutéine
 BPF
-Rouge de bettrave
 BPF
+Rouge de betterave
 
 Annatto, bixine, norbixine
 
 Jaune de quinoléine
 BPF
-Jaune orangé S
 BPF
+Jaune orangé S
 Cochenille
 125 mg/kg
-’’
+''
 BPF
 Azorubine
 BPF
@@ -4000,8 +4062,8 @@ Rouge allura AC
 BPF
 Bleu patenté V
 BPF
-Indigotine
 BPF
+Indigotine
 Bleu brillant FCF
 BPF
 Chlorophylles, chlorophyllines
@@ -4012,8 +4074,8 @@ Vert S
 BPF
 Caramel ordinaire
 BPF
-Caramel de sulfite caustique
 BPF
+Caramel de sulfite caustique
 Caramel ammoniacal
 BPF
 Caramel au sulfite d’ammonium
@@ -4029,16 +4091,14 @@ BPF
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 uniquement pour fromages affinés à pâte orange, jaune ou
 blanc cassé et pour croûte comestible de fromage
 uniquement pour fromages affinés à pâte orange, jaune ou
@@ -4047,89 +4107,89 @@ uniquement pour croûte comestible de fromage
 uniquement pour fromages affinés à pâte orange, jaune ou
 blanc cassé et pour croûte comestible de fromage
 uniquement pour croûte comestible de fromage
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 uniquement pour fromage persillé à pâte rouge
 uniquement pour croûte comestible de fromage
 uniquement pour fromage persillé à pâte rouge
 uniquement pour croûte comestible de fromage
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-35
+36
 
 163
 
-’’
+''
 
-’’
+''
 
 252
 280
@@ -4142,14 +4202,14 @@ Remarques
 
 239
 
-’’
+''
 234
 235
 
-’’
+''
 203
 
-’’
+''
 202
 
 170
@@ -4162,7 +4222,16 @@ No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+150 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+
+150 mg/kg
+
+Nitrate de sodium
 
 Nitrate de potassium
 Acide propionique
@@ -4170,39 +4239,6 @@ Propionate de sodium
 Propionate de calcium
 Propionate de potassium
 Cellulose
-
-Nitrate de sodium
-
-Hexaméthylènetétramine
-
-’’
-Nisine
-Natamycine
-
-’’
-Sorbate de calcium
-
-’’
-Sorbate de potassium
-
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Litholrubine BK
-Acide sorbique
-
-Anthocyanes
-
-Additif
-
-150 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-
-150 mg/kg
 
 25 mg/kg
 
@@ -4226,6 +4262,30 @@ BPF
 
 Quantité maximale
 
+Hexaméthylènetétramine
+
+''
+Nisine
+Natamycine
+
+''
+Sorbate de calcium
+
+''
+Sorbate de potassium
+
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Litholrubine BK
+Acide sorbique
+
+Anthocyanes
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
 uniquement pour le traitement en surface des fromages à pâte
 extra-dure, dure ou mi-dure; interdit pour le traitement des
 surfaces de coupe; absent à 5 mm de profondeur
@@ -4237,16 +4297,16 @@ quantité maximale dans le lait de fromagerie ou quantité
 équivalente si l’ajout est opéré après retrait du petit-lait et
 ajout d’eau; seul ou somme de E 251 et 252; exprimée en
 NaNO3
-’’
+''
 uniquement pour le traitement en surface
-’’
-’’
-’’
+''
+''
+''
 uniquement pour fromage râpé ou en tranches
 
 uniquement pour croûte comestible de fromage
-’’
-’’
+''
+''
 uniquement pour fromage en tranches et préemballé; seul ou
 somme de E 200, 202 et 203; exprimée en acide libre
 uniquement pour le traitement en surface
@@ -4264,69 +4324,70 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Produits à base de fromage
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Produits à base
+de fromage
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 02.03
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-36
+37
 
 500
 
-’’
+''
 
-’’
+''
 
 104
 110
@@ -4360,6 +4421,21 @@ No E
 
 Chiffre Denrée alimentaire
 
+Ordonnance sur les additifs
+
+BPF
+100 mg/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+
 Jaune de quinoléine
 Jaune orangé S
 Cochenille
@@ -4369,6 +4445,25 @@ Rouge allura AC
 Bleu patenté V
 Indigotine
 Bleu brillant FCF
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+BPF
+BPF
+100 mg/kg
+
+BPF
+BPF
+10 g/kg
+
+BPF
+
+Quantité maximale
 
 Riboflavines
 Tartrazine
@@ -4392,40 +4487,6 @@ Carbonates de sodium
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-BPF
-100 mg/kg
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-BPF
-BPF
-100 mg/kg
-
-BPF
-BPF
-10 g/kg
-
-BPF
-
-Quantité maximale
-
 uniquement pour préparations à base de fromage fondu et
 préparations à base de fromage fondu à tartiner; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -4435,26 +4496,26 @@ uniquement pour préparations à base de fromage fondu et
 préparations à base de fromage fondu à tartiner; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 uniquement pour fromage à pâte extra-dure, dure ou mi-dure,
 râpé ou en tranches; seul ou somme de E 551, 552, 553a,
 553b, 554, 555, 556 et 559
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 uniquement pour fromage au lait acidulé; uniquement
 carbonate acide de sodium (ii)
@@ -4463,64 +4524,70 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-37
+38
 
 140
 141
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
 160e
 160f
 161b
+162
+163
 
 160d
 
@@ -4544,7 +4611,46 @@ No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
+Anthocyanes
+
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
+
+Carotènes
+Annatto, bixine, norbixine
+
+Charbon végétal
+Brun HT
+
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+BPF
+BPF
+
+100 mg/kg
+
+BPF
 
 BPF
 15 mg/kg
@@ -4565,46 +4671,15 @@ BPF
 
 Quantité maximale
 
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Lycopène
-100 mg/kg
-
-Carotènes
-Annatto, bixine, norbixine
-
-Charbon végétal
-Brun HT
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
-
-Vert S
-
-Chlorophylles, chlorophyllines
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-
-Additif
-
 uniquement pour préparations à base de fromage fondu et
 préparations à base de fromage fondu à tartiner; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
+sauf fromage fondu et fromage fondu à tartiner
+''
 
 uniquement pour préparations à base de fromage fondu et
 préparations à base de fromage fondu à tartiner
@@ -4614,9 +4689,9 @@ préparations à base de fromage fondu à tartiner; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 sauf fromage fondu et fromage fondu à tartiner
-’’
-’’
-’’
+''
+''
+''
 uniquement pour préparations à base de fromage fondu et
 préparations à base de fromage fondu à tartiner; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -4628,91 +4703,93 @@ somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 sauf fromage fondu et fromage fondu à tartiner
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+39
 
-’’
-’’
-’’
-
-38
-
-162
-163
 170
 171
 172
+200
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 552
 553a
 553b
+554
+555
+556
 
 339
 340
@@ -4726,25 +4803,28 @@ Remarques
 234
 338
 
-’’
+''
 
 203
 
-’’
+''
 
 202
 
-’’
-
-200
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
+Ordonnance sur les additifs
+
 Silicate de calcium
 Silicates de magnésium
 Talc
+Silicate alumino-sodique
+Silicate alumino-potassique
+Silicate alumino-calcique
 
 Phosphates de sodium
 Phosphates de potassium
@@ -4758,28 +4838,26 @@ Dioxyde de silicium
 Nisine
 Acide orthophosphorique
 
-’’
+''
 
 Sorbate de calcium
 
-’’
+''
 
 Sorbate de potassium
 
-’’
+''
 
-Acide sorbique
-
-Rouge de bettrave
-Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
+Acide sorbique
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
+10 g/kg
+10 g/kg
+10 g/kg
 10 g/kg
 10 g/kg
 10 g/kg
@@ -4806,16 +4884,16 @@ Denrées alimentaires et divers objets usuels
 
 2 g/kg
 
+BPF
+BPF
+BPF
 1 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
 
 Quantité maximale
 
+''
+''
+''
 sauf fromage fondu et fromage fondu à tartiner; seul ou
 somme de E 200, 202 et 203; exprimée en acide libre
 uniquement pour fromage fondu et fromage fondu à tartiner;
@@ -4832,104 +4910,101 @@ uniquement pour fromage fondu et fromage fondu à tartiner
 uniquement pour fromage fondu et fromage fondu à tartiner;
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement pour le fromage fondu, râpé ou en tranches; seul
 ou somme de E 551, 552, 553a, 553b, 554, 555, 556 et 559
-’’
-’’
-’’
-
-sauf fromage fondu et fromage fondu à tartiner
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 Crème
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 Beurre, préparations à
 base de beurre, fractions
 de beurre
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+
+''
+''
+''
+''
 02.04
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 02.05
 
-39
+''
+''
 
-’’
+40
 
-554
-555
-556
+''
+
 559
 –
 –
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+
+339
+340
 
 338
 
@@ -4961,7 +5036,8 @@ No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Phosphates de sodium
+Phosphates de potassium
 
 Acide orthophosphorique
 
@@ -4989,14 +5065,16 @@ Arômes de transformation
 Arômes de fumée
 Acide orthophosphorique
 
-Silicate alumino-sodique
-Silicate alumino-potassique
-Silicate alumino-calcique
 Silicate d’aluminium
 tous les additifs selon annexe 3
 Préparations aromatisantes
 
 Additif
+
+Denrées alimentaires et divers objets usuels
+
+2 g/kg
+2 g/kg
 
 2 g/kg
 
@@ -5020,30 +5098,33 @@ BPF
 
 uniquement pour beurre acidifié et beurre de crème acidulée;
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
 
 sauf fromage fondu, fromage fondu à tartiner et fondue prête
 à l’emploi
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 Past, UHT ou stérilisé; seul ou somme de E 338, 339, 340,
 341, 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 Past, UHT ou stérilisé
-’’
-’’
+''
+''
 Past, UHT ou stérilisé; seul ou somme de E 338, 339, 340,
 341, 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
+''
+''
 Past, UHT ou stérilisé
-’’
+''
 stérilisé; seul ou somme de E 473 et 474
-’’
+''
 sauf crème entière pasteurisée
 
 BPF
@@ -5053,52 +5134,48 @@ BPF
 BPF
 5 g/kg
 
-’’
-’’
-’’
-’’
+''
 
 Remarques
 
-10 g/kg
-10 g/kg
-10 g/kg
 10 g/kg
 
 Quantité maximale
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-40
+''
+''
 
-339
-340
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+
+41
+
 341
 343
 450
@@ -5114,102 +5191,72 @@ Quantité maximale
 160b
 270
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Beurre déshydraté
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 02.06
-’’
-’’
-’’
+''
+''
+''
+
+320
 
 311
 312
 319
-320
 
-300
-304
 306
 307
 308
 309
 310
 
+300
+304
+
 No E
 
 Chiffre Denrée alimentaire
 
-BPF
-BPF
-BPF
-BPF
-BPF
-10 mg/kg
-BPF
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-BPF
-
-Quantité maximale
+Ordonnance sur les additifs
 
 Gallate d’octyle
 Gallate de dodécyle
-butylhydroquinone tertiaire
+Butylhydroquinone
+Butylhydroquinone tertiaire
 Butylhydoxyanisol
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
 Acide ascorbique
-BPF
-Esters d’acides gras de l’acide ascorbique BPF
+Esters d’acides gras de l’acide
+ascorbique
 Extraits riches en tocophérols
-BPF
 alpha-Tocophérol
-BPF
 gamma-Tocophérol
-BPF
 delta-Tocophérol
-BPF
 Gallate de propyle
-200 mg/kg
 
-Phosphates de sodium
-Phosphates de potassium
 Phosphates de calcium
 Phosphates de magnésium
 Diphosphates
@@ -5227,74 +5274,103 @@ Acide lactique
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+''
 
-uniquement pour produits qui sont spécifiquement destinés à
-la cuisson ou à la friture ou à la préparation de sauces
-’’
-’’
-’’
-’’
-’’
-’’
+200 mg/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+
+''
+''
+''
+''
 uniquement pour produits pour la fabrication professionnelle
 de denrées subissant un traitement par la chaleur et pour
 produits qui sont spécifiquement destinés à la cuisson ou à la
 friture ou à la préparation de sauces; seul ou somme de
 E 310, 311, 312,319 et 320, en combinaison avec E 321, la
 règle de la proportionnalité doit être appliquée
-’’
-’’
-’’
-’’
+''
+''
+''
 
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+uniquement pour produits qui sont spécifiquement destinés à
+la cuisson ou à la friture ou à la préparation de sauces
+''
+''
+
+''
+''
+''
+''
+''
 uniquement pour beurre acidifié et beurre de crème acidulée
 uniquement pour préparations à base de beurre
-’’
-’’
-’’
+''
+''
+''
 
 Remarques
+
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
+BPF
+BPF
+
+BPF
+BPF
+BPF
+BPF
+BPF
+10 mg/kg
+BPF
+
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+BPF
+
+Quantité maximale
 
 817.022.31
 
 321
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-41
+42
 
 Phosphates de sodium
 Phosphates de potassium
@@ -5304,17 +5380,6 @@ Diphosphates
 Triphosphates
 Polyphosphates
 tous les additifs selon annexe 3
-Acide sorbique
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-02.09
 
 339
 340
@@ -5324,52 +5389,35 @@ Acide sorbique
 451
 452
 –
-200
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 
 Acide orthophosphorique
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Lait acidifié
-
-30 g/kg
-
-100 mg/kg
-
-Quantité maximale
-
-1 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-
-1 g/kg
-
 Acide citrique
-BPF
 Citrates de sodium
-BPF
 Citrates de potassium
-BPF
 Citrates de calcium
-BPF
 Mono- et diglycérides d’acides gras
-10 g/kg
-Esters citriques des mono- et diglycérides BPF
-d’acides gras
+Esters citriques des mono- et
+diglycérides d’acides gras
 Diméthylpolysiloxane
-10 mg/kg
 
 Lécithines
 
@@ -5398,20 +5446,44 @@ No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Denrées alimentaires et divers objets usuels
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+
+1 g/kg
+
+10 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+10 g/kg
+BPF
+
+30 g/kg
+
+100 mg/kg
+
+Quantité maximale
 
 uniquement si soumis à un traitement par la chaleur; seul ou
 somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement si soumis à un traitement par la chaleur
-seul ou somme de E 200, 202 et 203; exprimée en acide libre
 
 uniquement pour produits pour la fabrication professionnelle
 de denrées subissant un traitement par la chaleur et pour
@@ -5428,56 +5500,53 @@ E 310, 311, 312, 319 et 320, la règle de la proportionnalité
 doit être appliquée
 uniquement pour produits qui sont spécifiquement destinés à
 la cuisson ou à la friture ou à la préparation de sauces
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-42
+43
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
 131
 132
-133
 
 124
 129
@@ -5492,11 +5561,13 @@ Remarques
 101
 102
 
-’’
+Lait acidifié
+200
+''
 202
-’’
+''
 203
-’’
+''
 –
 Babeurre
 –
@@ -5510,41 +5581,41 @@ laitiers
 
 No E
 
-’’
-’’
-’’
+02.09
+''
+''
+''
 02.10
 02.11
 
 Chiffre Denrée alimentaire
 
+Ordonnance sur les additifs
+
+50 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+
 Bleu patenté V
 Indigotine
-Bleu brillant FCF
+
+50 mg/kg
 
 Ponceau 4R
 Rouge allura AC
 
 Azorubine
 
-Cochenille
+150 mg/kg
+
+150 mg/kg
+50 mg/kg
 
 Jaune de quinoléine
 Jaune orangé S
 
-150 mg/kg
-150 mg/kg
-150 mg/kg
-
-50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
+Cochenille
 
 BPF
 150 mg/kg
@@ -5558,17 +5629,17 @@ Tartrazine
 
 1 g/kg
 1 g/kg
+1 g/kg
 
 Quantité maximale
 
+Acide sorbique
 Sorbate de potassium
 Sorbate de calcium
 tous les additifs selon annexe 3
 tous les additifs selon annexe 3
 
 Additif
-
-Denrées alimentaires et divers objets usuels
 
 sauf boissons chocolatées; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
@@ -5577,7 +5648,7 @@ sauf boissons chocolatées
 sauf boissons chocolatées; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
-’’
+''
 sauf boissons chocolatées; somme de E 100, 102, 104, 110,
 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f et 161b au max. 150 mg/kg
@@ -5587,87 +5658,88 @@ sauf boissons chocolatées; seul ou somme de E 100, 102,
 sauf boissons chocolatées; somme de E 100, 102, 104, 110,
 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f et 161b au max. 150 mg/kg
-’’
+''
 sauf boissons chocolatées; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
 
 stérilisé ou en cas de fabrication par voie d’acidification
 
-’’
-’’
+seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-43
+44
 
+133
 140
 141
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
+''
 
 160e
 160f
@@ -5677,7 +5749,6 @@ Remarques
 170
 171
 172
-200
 
 160d
 
@@ -5700,17 +5771,14 @@ No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
-Acide sorbique
 
 Carotènes
 Annatto, bixine, norbixine
@@ -5727,6 +5795,7 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
+Bleu brillant FCF
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
@@ -5734,6 +5803,8 @@ Vert S
 
 Additif
 
+Denrées alimentaires et divers objets usuels
+
 150 mg/kg
 150 mg/kg
 150 mg/kg
@@ -5742,7 +5813,6 @@ BPF
 BPF
 BPF
 BPF
-300 mg/kg
 
 150 mg/kg
 
@@ -5761,6 +5831,7 @@ BPF
 
 150 mg/kg
 
+150 mg/kg
 BPF
 BPF
 
@@ -5769,16 +5840,14 @@ Quantité maximale
 sauf boissons chocolatées; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 sauf boissons chocolatées
-’’
-’’
-’’
-’’
-uniquement pour produits non traités par la chaleur; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+''
+''
+''
+''
 
 sauf boissons chocolatées
 
@@ -5786,9 +5855,9 @@ sauf boissons chocolatées; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 sauf boissons chocolatées
-’’
-’’
-’’
+''
+''
+''
 sauf boissons chocolatées; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
@@ -5798,54 +5867,91 @@ sauf boissons chocolatées; somme de E 100, 102, 104, 110,
 160f et 161b au max. 150 mg/kg
 sauf boissons chocolatées
 
+''
 sauf boissons chocolatées
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-44
+45
+
+200
+
+''
+
+''
+
+343
+
+''
+
+341
+
+''
+
+340
+
+''
+
+339
+
+''
+
+338
 
 202
 203
@@ -5855,79 +5961,27 @@ Remarques
 213
 297
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-343
-
-’’
-
-341
-
-’’
-
-340
-
-’’
-
-339
-
-’’
-
-338
-
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Ordonnance sur les additifs
 
 Phosphates de magnésium
 
-’’
+''
 
 Phosphates de calcium
 
-’’
+''
 
 Phosphates de potassium
 
-’’
+''
 
 Phosphates de sodium
 
-’’
-
-Acide orthophosphorique
-
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Acide fumarique
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-2 g/kg
+''
 
 3 g/kg
 
@@ -5955,15 +6009,33 @@ Denrées alimentaires et divers objets usuels
 300 mg/kg
 4 g/kg
 
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Acide fumarique
+
+Acide orthophosphorique
+
+300 mg/kg
+
 Quantité maximale
 
+Acide sorbique
+
+Additif
+
+uniquement pour produits non traités par la chaleur; seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
 en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 uniquement pour produits contenant des fruits ou aromatisés
 aux fruits
 sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
@@ -5988,100 +6060,92 @@ ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
 sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
 450, 451 et 452; exprimée en P2O5
-uniquement pour boissons avec du chocolat ou du malt; seul
-ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-45
+''
 
-355
+''
 
-’’
+46
 
-’’
+''
 
-473
-474
+''
 
-’’
+''
 
 452
 
-’’
+''
 
 451
 
-’’
+''
+
+450
 
 436
-450
 
 435
 
-433
 434
+
+433
 
 432
 
@@ -6091,11 +6155,39 @@ Remarques
 416
 426
 
+355
+
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Polyphosphates
+
+''
+
+Triphosphates
+
+''
+
+3 g/kg
+
+2 g/kg
+
+3 g/kg
+
+2 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
 
 1 g/kg
 1 g/kg
@@ -6103,186 +6195,147 @@ Ordonnance sur les additifs
 6 g/kg
 5 g/l
 
-1 g/kg
-
-Quantité maximale
-
-Sucroesters d’acides gras
-Sucroglycérides
-
-’’
-
-Polyphosphates
-
-’’
-
-Triphosphates
-
-’’
-
-5 g/kg
-5 g/kg
-
-2 g/kg
-
-3 g/kg
-
-2 g/kg
-
-3 g/kg
-
-2 g/kg
-
-Monolaurate de polyoxyéthylène
-3 g/kg
-sorbitane
-Monooléate de polyoxyéthylène sorbitane 3 g/kg
-Monopalmitate de polyoxyéthylène
-3 g/kg
-sorbitane
-Monostéarate de polyoxyéthylène
-3 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 3 g/kg
-Diphosphates
-3 g/kg
-
 Adipate de sodium
 Adipate de potassium
 Acide succinique
 Gomme karaya
 Hémicellulose de soja
 
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
+
+1 g/kg
+
+2 g/kg
+
+Quantité maximale
+
 Acide adipique
+
+''
 
 Additif
 
-’’
-sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
-450, 451 et 452; exprimée en P2O5
-uniquement pour boissons avec du chocolat ou du malt; seul
-ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
-450, 451 et 452; exprimée en P2O5
-uniquement pour boissons avec du chocolat ou du malt; seul
-ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
-450, 451 et 452; exprimée en P2O5
-uniquement pour boissons avec du chocolat ou du malt; seul
-ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-seul ou somme de E 473 et 474
-’’
+Denrées alimentaires et divers objets usuels
 
-’’
+sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
+450, 451 et 452; exprimée en P2O5
+uniquement pour boissons avec du chocolat ou du malt; seul
+ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
+450, 451 et 452; exprimée en P2O5
+uniquement pour boissons avec du chocolat ou du malt; seul
+ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+sauf boissons; seul ou somme de E 338, 339, 340, 341, 343,
+450, 451 et 452; exprimée en P2O5
 
-’’
-’’
+''
+
+''
+
+''
+
+''
 
 uniquement pour boissons à base de lait ou de produits
 laitiers, destinées à la vente au détail
 seul ou somme de E 432, 433, 434, 435 et 436
 
+uniquement pour boissons avec du chocolat ou du malt; seul
+ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
 uniquement pour produits contenant des fruits ou aromatisés
 aux fruits; seul ou somme de E 355, 356 et 357; exprimée en
 acide libre
-’’
-’’
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 Petit-lait, sérum de lait
 Fromage de petit-lait
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 02.12
 02.13
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+47
 
-46
+''
 
-475
-477
-481
-482
-483
-491
-492
-493
-494
-495
-950
-951
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-142
-150a
-150b
+''
 
 957
 –
@@ -6300,11 +6353,27 @@ Fromage de petit-lait
 132
 133
 140
-141
+
+473
+474
+475
+477
+481
+482
+483
+491
+492
+493
+494
+495
+950
+951
 
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
 
 Thaumatine
 tous les additifs selon annexe 3
@@ -6322,12 +6391,9 @@ Bleu patenté V
 Indigotine
 Bleu brillant FCF
 Chlorophylles, chlorophyllines
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-Vert S
-Caramel ordinaire
-Caramel de sulfite caustique
 
+Sucroesters d’acides gras
+Sucroglycérides
 Esters polyglycériques d’acides gras
 Esters du propylène glycol d’acides gras
 Stéaroyl-2-lactylate de sodium
@@ -6341,64 +6407,60 @@ Monopalmitate de sorbitane
 Acésulfame K
 Aspartame
 
+''
+
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-uniquement pour croûte comestible de fromage
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-’’
-’’
-’’
+''
 
 uniquement pour boissons
-’’
+''
+uniquement pour croûte comestible de fromage
+''
+''
+''
+''
+''
+''
+''
 
 BPF
 BPF
 BPF
 100 mg/l
 50 mg/l
-
 BPF
 BPF
 BPF
-
-’’
+BPF
+BPF
+BPF
+BPF
+BPF
 
 seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement comme exhausteur de saveur
-’’
+''
 
 seul ou somme de E 481 et 482
-’’
+''
+
+uniquement pour boissons avec du chocolat ou du malt; seul
+ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+seul ou somme de E 473 et 474
+''
 
 Remarques
 
 5 mg/kg
 
+5 g/kg
+5 g/kg
 2 g/kg
 5 g/kg
 5 g/kg
@@ -6412,122 +6474,97 @@ Remarques
 5 mg/kg
 5 mg/kg
 
+2 g/kg
+
 Quantité maximale
 
 817.022.31
 
-150c
-150d
-153
-160a
-160b
-160c
+141
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-47
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-1 g/kg
+322
+331
 
-’’
+''
+''
 
-’’
-
-’’
+48
 
 Ascorbate de sodium
-BPF
-Esters d’acides gras de l’acide ascorbique BPF
+Esters d’acides gras de l’acide
+ascorbique
 Lécithines
-BPF
 Citrates de sodium
-BPF
-Citrates de potassium
-BPF
-Acide orthophosphorique
-1.5 g/kg
 
 301
 304
-322
-331
-332
-338
 
-BPF
-BPF
+''
+''
 
 Glucono-delta-lactone
 Acide ascorbique
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-BPF
-BPF
-20 mg/kg
-BPF
-
-Quantité maximale
-
 575
 300
 
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+Caramel ordinaire
+Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Charbon végétal
@@ -6539,7 +6576,7 @@ Lycopène
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
@@ -6551,22 +6588,14 @@ Cellulose
 
 Additif
 
-’’
-’’
+''
+''
 02.14 Lait concentré, toute
 teneur en matière grasse
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 160d
 160e
@@ -6582,301 +6611,363 @@ teneur en matière grasse
 330
 460
 
+142
+150a
+150b
+150c
+150d
+153
+160a
+160b
+160c
+
+No E
+
+Chiffre Denrée alimentaire
+
+Denrées alimentaires et divers objets usuels
+
+BPF
+BPF
+
+BPF
+BPF
+
+BPF
+BPF
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+uniquement pour le fromage en morceaux ou coupé; uniquement cellulose en poudre (E 460 ii)
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+Remarques
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+20 mg/kg
+BPF
+
+BPF
+
+Quantité maximale
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+49
+
+332
+338
+
+''
+''
+
+''
+''
+
+407
+
+''
+
+343
+
+''
+
+341
+
+''
+
+340
+
+''
+
+339
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-
-uniquement pour le fromage en morceaux ou coupé; uniquement cellulose en poudre (E 460 ii)
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-48
-
-339
-
-’’
-
-’’
-
-’’
-
-407
-450
-
-’’
-
-343
-
-’’
-
-341
-
-’’
-
-340
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
 Carraghénanes
-Diphosphates
 
-’’
+''
 
 Phosphates de magnésium
 
-’’
+''
 
 Phosphates de calcium
 
-’’
+''
 
 Phosphates de potassium
 
-’’
+''
 
 Phosphates de sodium
 
+''
+
+Citrates de potassium
+Acide orthophosphorique
+
 Additif
 
-Denrées alimentaires et divers objets usuels
+BPF
+
+1 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1.5 g/kg
 
 1 g/kg
 
 BPF
-1.5 g/kg
-
-1 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
 1.5 g/kg
 
 Quantité maximale
 
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
 
 Remarques
 
 817.022.31
 
-451
+450
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-49
+''
 
-339
-340
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
 
-Phosphates de sodium
-Phosphates de potassium
+''
+''
+''
+''
 
-2.5 g/kg
-2.5 g/kg
+''
+''
+''
+''
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-BPF
-2.5 g/kg
+50
+
+''
+
+''
 
 311
 312
 319
 320
-322
-331
-332
-338
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+310
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+300
+02.15 Lait en poudre, toute
+teneur en matière grasse
+''
+''
+301
+''
+''
+304
+
+500
+501
+509
+
+''
+
+452
+
+''
+
+451
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
 
 Gallate d’octyle
 Gallate de dodécyle
-butylhydroquinone tertiaire
+Butylhydroquinone tertiaire
 Butylhydoxyanisol
-Lécithines
-Citrates de sodium
-Citrates de potassium
-Acide orthophosphorique
+
+BPF
+BPF
 
 Ascorbate de sodium
-BPF
-Esters d’acides gras de l’acide ascorbique BPF
+Esters d’acides gras de l’acide
+ascorbique
 Gallate de propyle
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
 200 mg/kg
 
-301
-304
-310
+200 mg/kg
 
 BPF
 
-Acide ascorbique
+BPF
+BPF
+BPF
 
-BPF
-BPF
-BPF
+1 g/kg
+
+1.5 g/kg
 
 1 g/kg
 
@@ -6888,70 +6979,52 @@ BPF
 
 Quantité maximale
 
-300
+Acide ascorbique
 
 Carbonates de sodium
 Carbonates de potassium
 Chlorure de calcium
 
-’’
+''
 
 Polyphosphates
 
-’’
+''
 
 Triphosphates
 
+''
+
+Diphosphates
+
 Additif
 
-02.15 Lait en poudre, toute
-teneur en matière grasse
-’’
-’’
-’’
-’’
-’’
-’’
-
-500
-501
-509
-
-’’
-
-452
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
+Denrées alimentaires et divers objets usuels
 
 uniquement pour produits destinés aux distributeurs automatiques; seul ou somme de E 310, 311, 312, 319 et 320;
 rapportée à la matière grasse
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche supérieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-teneur en matière sèche inférieure à 28 %; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+teneur en matière sèche supérieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+teneur en matière sèche inférieure à 28 %; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
 carbonate acide de sodium (ii)
 carbonate acide de potassium (ii)
@@ -6960,85 +7033,59 @@ Remarques
 
 817.022.31
 
-341
-343
-407
-
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
+''
+451
 Triphosphates
+''
+452
 Polyphosphates
+''
+500
 Carbonates de sodium
+''
+501
 Carbonates de potassium
+''
+509
 Chlorure de calcium
-
-Diphosphates
-
-Phosphates de calcium
-Phosphates de magnésium
-Carraghénanes
-
-Additif
-
-’’
-
-’’
-
-50
-
-150a
-
-129
-
-’’
-
-’’
-
-’’
+Lait et produits laitiers d’autres mammifères
+Lait et produits laitiers
+d’autres mammifères
 
 Viande et produits de viande
 Viande
 129
-’’
+''
 133
-’’
+''
 155
-Préparations de viande et 100
-produits à base de viande
-’’
+Préparations de viande 100
+et produits à base
+de viande
+''
 120
+
+''
+''
+''
+''
+''
+03
+03.01
 
 04
 04.01
-’’
-’’
+''
+''
 04.02
 
-Caramel ordinaire
+51
 
-Rouge allura AC
+''
+
+''
+
+450
 
 Cochenille
 
@@ -7047,28 +7094,7 @@ Bleu brillant FCF
 Brun HT
 Curcumine
 
-03
-Lait et produits laitiers d’autres mammifères
-03.01 Lait et produits laitiers
-d’autres mammifères
-
-451
-452
-500
-501
-509
-
-450
-
-No E
-
-Chiffre Denrée alimentaire
-
-Denrées alimentaires et divers objets usuels
-
-BPF
-
-25 mg/kg
+Diphosphates
 
 100 mg/kg
 
@@ -7087,112 +7113,172 @@ BPF
 
 2.5 g/kg
 2.5 g/kg
+2.5 g/kg
+2.5 g/kg
 BPF
+
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Carraghénanes
+
+''
+
+339
+340
+341
+343
+407
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+BPF
+BPF
+BPF
+2.5 g/kg
 
 Quantité maximale
 
+Lécithines
+Citrates de sodium
+Citrates de potassium
+Acide orthophosphorique
+
+322
+331
+332
+338
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+Additif
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
 uniquement pour saucisses et saucissons et viande hachée
 contenant au min. 4 % de produits végétaux ou de céréales
-uniquement pour viande hachée contenant au min. 4 % de
-produits végétaux
-uniquement pour saucisses et saucissons et viande hachée
 
 uniquement pour le marquage et l’estampillage
-’’
-’’
+''
+''
 uniquement pour saucisses et saucissons
 
 les additifs admis sont les mêmes que pour le lait de vache et
 les produits laitiers dérivés du lait de vache; exceptions:
 aucun colorant n’est admis pour le beurre de lait de chèvre ni
 pour le beurre de lait de brebis; les citrates de sodium (E 431)
-sontadmis en sus pour le lait de brebis UHT (jusqu’à 4g/l)
+sontadmis en sus pour le lait de brebis UHT (jusqu’à 4 g/l)
 
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
+''
+''
 carbonate acide de sodium (ii)
 carbonate acide de potassium (ii)
 
-’’
-’’
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-51
+''
 
-150b
-150c
-150d
-160a
-160c
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+52
 
-’’
-’’
-’’
-’’
-’’
+129
 
-249
+''
 
-’’
+''
+
+''
 210
 211
 212
@@ -7205,24 +7291,28 @@ Remarques
 
 203
 
-’’
+''
 
-’’
+''
 202
 
 200
 
 162
 
+150b
+150c
+150d
+160a
+160c
+
+150a
+
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Nitrite de potassium
-
-’’
+''
 Acide benzoïque
 Benzoate de sodium
 Benzoate de potassium
@@ -7235,9 +7325,9 @@ Natamycine
 
 Sorbate de calcium
 
-’’
+''
 
-’’
+''
 Sorbate de potassium
 
 Acide sorbique
@@ -7248,11 +7338,15 @@ Caramel au sulfite d’ammonium
 Carotènes
 Extrait de paprika, capsanthéine,
 capsorubine
-Rouge de bettrave
+Rouge de betterave
+
+Caramel ordinaire
+
+Rouge allura AC
 
 Additif
 
-150 mg/kg
+Denrées alimentaires et divers objets usuels
 
 BPF
 BPF
@@ -7282,25 +7376,25 @@ BPF
 20 mg/kg
 10 mg/kg
 
+BPF
+
+25 mg/kg
+
 Quantité maximale
 
 uniquement pour farces pour raviolis et produits similaires;
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
 uniquement pour le traitement en surface de produits séchés
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 uniquement pour le traitement en surface de saucisses et
 saucissons rubéfiés et secs; absent à 5 mm de profondeur
-uniquement pour produits à base de viande, sauf jambon cru
-et produits similaires; quantité maximale pouvant être ajoutée
-durant la fabrication; seul ou somme de E 249 et 250;
-exprimée en NaNO2
 
 uniquement pour farces pour raviolis et produits similaires;
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
@@ -7309,94 +7403,95 @@ uniquement pour farces pour raviolis et produits similaires;
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
 uniquement pour le traitement en surface de produits séchés
 
-’’
+''
 
+uniquement pour viande hachée contenant au min. 4 % de
+produits végétaux
+uniquement pour saucisses et saucissons et viande hachée
 contenant au min. 4 % de produits végétaux ou de céréales
-’’
-’’
-’’
+''
+''
+''
 uniquement pour saucisses et saucissons
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-52
+53
 
-’’
+249
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
+''
 
 251
 
-’’
+''
 
-’’
+''
 
 250
 
-’’
+''
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Ordonnance sur les additifs
 
-’’
+''
 
 Nitrate de sodium
 
-’’
+''
 
-’’
+''
 
 Nitrite de sodium
 
-’’
+''
 
-’’
+''
+
+Nitrite de potassium
 
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-300 mg/kg
 
 250 mg/kg
 
@@ -7412,25 +7507,14 @@ Denrées alimentaires et divers objets usuels
 
 100 mg/kg
 
+150 mg/kg
+
 Quantité maximale
 
-uniquement pour jambon cru et produits similaires; dose
-résiduelle maximale; seul ou somme de E 249 et 250;
+uniquement pour produits à base de viande, sauf jambon cru
+et produits similaires; quantité maximale pouvant être ajoutée
+durant la fabrication; seul ou somme de E 249 et 250;
 exprimée en NaNO2
-uniquement pour produits à base de viande non traités
-thermiquement, sauf jambon cru, salami et produits
-similaires; quantité maximale pouvant être ajoutée durant la
-fabrication; seul ou somme de E 251 et 252; exprimée en
-NaNO3
-uniquement pour jambon cru (saumuré par immersion ou
-traité en salaison sèche) et produis similaires; dose résiduelle
-maximale; seul ou somme de E 251 et 252; exprimée en
-NaNO3
-uniquement pour salmi et produits similaires; quantité
-maximale pouvant être ajoutée durant la fabrication
-(sans E 249 ou 250 ajouté); seul ou somme de E 251 et 252;
-exprimée en NaNO3
-
 uniquement pour produits à base de viande stérilisés
 (Fo > 3,00; la valeur Fo 3 équivaut à un traitement thermique
 de 3 min à 121 degrés Celsius); quantité maximale pouvant
@@ -7448,73 +7532,80 @@ uniquement pour produits à base de viande, sauf jambon cru
 et produits similaires; quantité maximale pouvant être ajoutée
 durant la fabrication; seul ou somme de E 249 et 250;
 exprimée en NaNO2
+uniquement pour jambon cru et produits similaires; dose
+résiduelle maximale; seul ou somme de E 249 et 250;
+exprimée en NaNO2
+uniquement pour produits à base de viande non traités
+thermiquement, sauf jambon cru, salami et produits
+similaires; quantité maximale pouvant être ajoutée durant la
+fabrication; seul ou somme de E 251 et 252; exprimée en
+NaNO3
+uniquement pour jambon cru (saumuré par immersion ou
+traité en salaison sèche) et produis similaires; dose résiduelle
+maximale; seul ou somme de E 251 et 252; exprimée en
+NaNO3
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-53
+''
+''
 
-252
+''
 
-’’
+54
 
-’’
+''
+
+''
+
+''
 
 331
-332
-333
-338
 
 320
 330
@@ -7532,55 +7623,31 @@ Remarques
 
 300
 
-’’
+''
 
-’’
+''
+
+252
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
 Citrates de sodium
-Citrates de potassium
-Citrates de calcium
-Acide orthophosphorique
-
-Butylhydoxyanisol
-Acide citrique
-
-Erythorbate de sodium
-butylhydroquinone tertiaire
-
-Gallate d’octyle
-Gallate de dodécyle
-Acide érythorbique
-
-Ascorbate de sodium
-Ascorbate de calcium
-Gallate de propyle
-
-Acide ascorbique
-
-’’
-
-’’
-
-Nitrate de potassium
-
-Additif
 
 BPF
-BPF
-BPF
-5 g/kg
 
 200 mg/kg
 BPF
 
 500 mg/kg
 200 mg/kg
+
+Erythorbate de sodium
+Butylhydroquinone tertiaire
+
+Butylhydoxyanisol
+Acide citrique
 
 200 mg/kg
 200 mg/kg
@@ -7598,8 +7665,36 @@ BPF
 
 150 mg/kg
 
+300 mg/kg
+
 Quantité maximale
 
+Gallate d’octyle
+Gallate de dodécyle
+Acide érythorbique
+
+Ascorbate de sodium
+Ascorbate de calcium
+Gallate de propyle
+
+Acide ascorbique
+
+''
+
+''
+
+Nitrate de potassium
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour salami et produits similaires; quantité
+maximale pouvant être ajoutée durant la fabrication
+(sans E 249 ou 250 ajouté); seul ou somme de E 251 et 252;
+exprimée en NaNO3
 uniquement pour produits à base de viande non traités
 thermiquement, sauf jambon cru, salami et produits
 similaires; quantité maximale pouvant être ajoutée durant la
@@ -7615,118 +7710,105 @@ maximale pouvant être ajoutée durant la fabrication
 exprimée en NaNO3
 uniquement pour préparations préemballées de viande hachée
 fraîche
-’’
-’’
+''
+''
 uniquement pour viande séchée; seul ou somme de E 310,
 311, 312, 319 et 320; rapportée à la matière grasse
-’’
-’’
+''
+''
 uniquement pour produits rubéfiés et produits de conserve;
 seul ou somme de E 315 et 316; exprimée en acide libre
-’’
+''
 uniquement pour viande séchée; seul ou somme de E 310,
 311, 312, 319 et 320; rapportée à la matière grasse
-’’
+''
 uniquement pour préparations préemballées de viande hachée
 fraîche
-’’
-’’
-’’
-uniquement pour produits à base de viande; seul ou somme
-de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 Gélatine
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 04.03
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+55
 
-54
+332
+333
+338
 
-339
-340
-341
-343
-450
-451
-452
-473
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-228
-–
+''
+''
+''
 
 221
 222
 223
 224
 226
-227
 
 959
 –
@@ -7743,19 +7825,22 @@ Gélatine
 474
 481
 
+339
+340
+341
+343
+450
+451
+452
+473
+
 No E
 
 Chiffre Denrée alimentaire
 
-Bisulfite de potassium
-tous les additifs selon annexe 3
+Ordonnance sur les additifs
 
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
+5 mg/kg
 
 Néohespéridine DC
 tous les additifs selon annexe 3
@@ -7766,8 +7851,48 @@ Arômes de transformation
 Arômes de fumée
 Dioxyde de soufre
 
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+
+4 g/kg
+BPF
+
 Stéaroyl-2-lactylate de calcium
 Talc
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+50 mg/kg
+
+5 g/kg
+4 g/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+
+BPF
+BPF
+5 g/kg
+
+Quantité maximale
 
 Sucroglycérides
 Stéaroyl-2-lactylate de sodium
@@ -7781,70 +7906,38 @@ Triphosphates
 Polyphosphates
 Sucroesters d’acides gras
 
+Citrates de potassium
+Citrates de calcium
+Acide orthophosphorique
+
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-50 mg/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-50 mg/kg
-
-5 mg/kg
-
-4 g/kg
-BPF
-
-5 g/kg
-4 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-
-Quantité maximale
-
-’’
 
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
+''
+''
+uniquement pour produits à base de viande; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement pour produits traités par la chaleur; seul ou
 somme de E 473 et 474; rapportée à la matière grasse
-’’
+''
 uniquement pour conserves à base de viande hachée ou en
 cubes; seul ou somme de E 481 et 482
-’’
+''
 uniquement pour le traitement en surface des saucisses et
 saucissons
 uniquement comme exhausteur de saveur
@@ -7854,70 +7947,35 @@ Remarques
 
 817.022.31
 
-No E
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-
-’’
-’’
-
-’’
-
-55
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-160d
+56
 
 160a
-160c
 
 153
 155
@@ -7942,35 +8000,58 @@ No E
 140
 141
 
-04.04 Collagène
-04.05 Enrobages pour prépara- 100
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+227
+''
+228
+–
+''
+Collagène
+Enrobages pour prépara- 100
 tions de viande et produits à base de viande
-’’
-’’
+''
 101
-’’
-’’
+''
 102
+
+No E
+
+''
+''
+''
+04.04
+04.05
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-BPF
-500 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-500 mg/kg
-
 Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Lycopène
-500 mg/kg
 
 Charbon végétal
 Brun HT
@@ -7982,8 +8063,6 @@ Caramel au sulfite d’ammonium
 Noir brillant BN
 
 500 mg/kg
-
-500 mg/kg
 500 mg/kg
 500 mg/kg
 500 mg/kg
@@ -7994,12 +8073,6 @@ Noir brillant BN
 500 mg/kg
 BPF
 BPF
-
-BPF
-500 mg/kg
-
-Riboflavines
-Tartrazine
 
 Jaune de quinoléine
 Jaune orangé S
@@ -8015,15 +8088,41 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
+BPF
+
+BPF
 500 mg/kg
 
-Quantité maximale
+BPF
+BPF
+BPF
+BPF
+500 mg/kg
+
+500 mg/kg
+
+BPF
+500 mg/kg
+
+500 mg/kg
 
 Curcumine
 
+Riboflavines
+Tartrazine
+
+50 mg/kg
+50 mg/kg
+
+Quantité maximale
+
+Bisulfite de calcium
+Bisulfite de potassium
+tous les additifs selon annexe 3
+
 Additif
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+Denrées alimentaires et divers objets usuels
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -8036,101 +8135,98 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 sont admis les mêmes additifs que pour la gélatine
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
+''
+''
+
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 Boyaux comestibles
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 04.06
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-56
+57
 
-160e
-160f
-161b
-162
-163
-170
-171
-172
-200
+160c
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
 339
 340
@@ -8143,9 +8239,6 @@ Boyaux comestibles
 100
 101
 102
-104
-110
-120
 
 202
 203
@@ -8155,9 +8248,31 @@ Boyaux comestibles
 219
 338
 
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
+160d
+
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
 
 Phosphates de sodium
 Phosphates de potassium
@@ -8170,9 +8285,33 @@ tous les additifs selon annexe 3
 Curcumine
 Riboflavines
 Tartrazine
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
+BPF
+BPF
+BPF
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+4 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+500 mg/kg
+
+BPF
+
+Quantité maximale
 
 Sorbate de potassium
 Sorbate de calcium
@@ -8185,134 +8324,99 @@ Acide orthophosphorique
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
+
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-4 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-Quantité maximale
 
 uniquement pour enrobages de gelée de produits cuits,
 rubéfiés ou séchés et pâté; seul ou somme de E 200, 202,
 203, 214, 215, 218, 219; exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Panures pour denrées
-alimentaires
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-04.07
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-57
+58
 
-’’
-
+104
+110
+120
 122
 124
 129
@@ -8322,25 +8426,29 @@ alimentaires
 140
 141
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-140
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 160d
 160e
@@ -8352,7 +8460,6 @@ alimentaires
 171
 172
 –
-101
 
 142
 150a
@@ -8370,10 +8477,9 @@ No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Chlorophylles, chlorophyllines
-
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
 Azorubine
 Ponceau 4R
 Rouge allura AC
@@ -8399,19 +8505,16 @@ Lycopène
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 tous les additifs selon annexe 3
-Riboflavines
 
 Additif
 
-BPF
-
-BPF
+Denrées alimentaires et divers objets usuels
 
 BPF
 BPF
@@ -8443,6 +8546,9 @@ BPF
 BPF
 BPF
 BPF
+BPF
+BPF
+BPF
 
 Quantité maximale
 
@@ -8450,88 +8556,91 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+59
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
 339
-’’
 340
-’’
 341
-’’
 343
-’’
 450
-’’
 451
-’’
 452
-’’
 900
-’’
 –
-Produits de la pêche
-Poissons non transformés 300
-(y compris congelés ou
-surgelés)
-’’
-301
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Diphosphates
+Triphosphates
+Polyphosphates
+Diméthylpolysiloxane
+tous les additifs selon annexe 3
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+150a
+150b
+150c
+150d
+153
+160a
+160c
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-05
-05.01
+''
+''
+''
+''
+''
+''
+''
 
-58
-
-’’
-
-141
-
-’’
-
-’’
+''
+''
+''
+''
+''
+''
+''
 
 162
 163
@@ -8543,25 +8652,32 @@ surgelés)
 203
 338
 
-150a
-150b
-150c
-150d
-153
-160a
-160c
-
-No E
-
-Chiffre Denrée alimentaire
-
+BPF
 BPF
 
-BPF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Charbon végétal
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+Sorbate de potassium
+Sorbate de calcium
+Acide orthophosphorique
 
-Acide ascorbique
-
-Ascorbate de sodium
+140
+141
 
 12 g/kg
 12 g/kg
@@ -8592,140 +8708,78 @@ BPF
 
 BPF
 
+Riboflavines
+
+101
+
 Quantité maximale
 
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-Diphosphates
-Triphosphates
-Polyphosphates
-Diméthylpolysiloxane
-tous les additifs selon annexe 3
-
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Charbon végétal
-Carotènes
-Extrait de paprika, capsanthéine,
-capsorubine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-Sorbate de potassium
-Sorbate de calcium
-Acide orthophosphorique
+04.07 Panures pour denrées
+alimentaires
+''
+''
+''
+''
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
 
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
 
-’’
+60
 
-’’
-’’
-’’
-’’
-Poissons transformés
+''
+''
 
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-05.02
-
-’’
-
-59
-
-302
-315
-
-’’
-’’
-
-’’
-’’
-
-’’
+''
+''
 
 965
 966
 967
 968
-100
-
-953
 
 451
 452
+953
 
 421
 450
@@ -8736,31 +8790,31 @@ Poissons transformés
 343
 420
 
-316
-330
-331
-332
-333
-338
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-’’
+5 g/kg
+5 g/kg
+BPF
+BPF
+BPF
+BPF
+BPF
 
 Maltitol, sirop de maltitol
 Lactitol
 Xylitol
 Erythritol
-Curcumine
 
-Isomalt
+BPF
+5 g/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+BPF
 
 Triphosphates
 Polyphosphates
+Isomalt
 
 Mannitol
 Diphosphates
@@ -8771,6 +8825,25 @@ Phosphates de calcium
 Phosphates de magnésium
 Sorbitol, sirop de sorbitol
 
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+1.5 g/kg
+BPF
+BPF
+BPF
+BPF
+5 g/kg
+
 Erythorbate de sodium
 Acide citrique
 Citrates de sodium
@@ -8778,175 +8851,193 @@ Citrates de potassium
 Citrates de calcium
 Acide orthophosphorique
 
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+316
+330
+331
+332
+333
+338
+
+BPF
+BPF
+1.5 g/kg
+
+Ascorbate de sodium
 Ascorbate de calcium
 Acide érythorbique
 
-Additif
-
-500 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-
-BPF
-
-5 g/kg
-5 g/kg
-
-BPF
-5 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-BPF
-
-1.5 g/kg
-BPF
-BPF
-BPF
-BPF
-5 g/kg
-
-BPF
-1.5 g/kg
-
 Quantité maximale
 
-uniquement pour poissons congelés ou surgelés et à des fins
-autres que l’édulcoration
-’’
-’’
-’’
-’’
-uniquement pour pâtes de poisson et poissons fumés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour surimi; seul ou somme de E 100, 102, 104,
+BPF
+
+Additif
+
+Acide ascorbique
+
+No E
+
+05
+Produits de la pêche
+05.01 Poissons non transformés 300
+(y compris congelés ou
+surgelés)
+''
+''
+301
+''
+''
+302
+''
+''
+315
+
+Chiffre Denrée alimentaire
+
+Denrées alimentaires et divers objets usuels
 
 uniquement pour filets de poisson congelés ou surgelés; seul
 ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour poissons congelés ou surgelés et à des fins
 autres que l’édulcoration
-’’
+''
 uniquement pour filets de poisson congelés ou surgelés; seul
 ou somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-’’
-’’
+''
+''
+uniquement pour poissons congelés ou surgelés et à des fins
+autres que l’édulcoration
+''
+''
+''
+''
 
 uniquement pour poissons à peau rouge congelés ou surgelés;
 seul ou somme de E 315 et 316; exprimée en acide libre
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-60
+''
 
-101
-102
+''
 
-’’
-’’
+''
 
-’’
-’’
+61
 
-’’
+100
+
+05.02 Poissons transformés
 
 122
 
-’’
+''
 
 120
 
-’’
+''
 
 110
 
-’’
+''
 
 104
 
-’’
+''
+
+101
+102
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Ordonnance sur les additifs
 
 Azorubine
 
-’’
+''
 
 Cochenille
 
-’’
+''
 
 Jaune orangé S
 
-’’
+''
 
 Jaune de quinoléine
 
-’’
+''
 
 Riboflavines
 Tartrazine
 
+''
+
+Curcumine
+
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-500 mg/kg
 
 100 mg/kg
 
@@ -8967,18 +9058,16 @@ Denrées alimentaires et divers objets usuels
 BPF
 100 mg/kg
 
+500 mg/kg
+
+100 mg/kg
+
 Quantité maximale
 
-uniquement pour Surimi; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour Surimi; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-
+uniquement pour surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
 uniquement pour poissons fumés, pâtes de poisson et surimi
@@ -9003,165 +9092,158 @@ uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour Surimi; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour pâtes de poisson et poissons fumés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
+62
 
-’’
+''
 
-61
+''
 
-124
-
-’’
-
-’’
-
-’’
-
-142
+''
 
 140
 141
 
-’’
+''
 
 133
 
-’’
+''
 
 132
 
 131
-’’
+''
 
 129
-’’
+''
 
-’’
+''
+
+124
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+100 mg/kg
+500 mg/kg
 
-’’
+Bleu patenté V
+''
+
+500 mg/kg
+BPF
+BPF
 
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
-Vert S
 
-’’
+100 mg/kg
+
+500 mg/kg
+
+''
 
 Bleu brillant FCF
 
-’’
+''
+
+100 mg/kg
+
+500 mg/kg
+100 mg/kg
+
+Rouge allura AC
+''
 
 Indigotine
 
-Bleu patenté V
-’’
-
-Rouge allura AC
-’’
-
-’’
-
-Ponceau 4R
-
-Additif
-
-100 mg/kg
-
-500 mg/kg
-
-BPF
-BPF
-
 500 mg/kg
 
 100 mg/kg
 
 500 mg/kg
-
-100 mg/kg
-
-100 mg/kg
-500 mg/kg
-
-500 mg/kg
-100 mg/kg
-
-500 mg/kg
-
-100 mg/kg
 
 Quantité maximale
 
-uniquement pour Surimi; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour pâtes de poisson et poissons fumés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+''
 
+Ponceau 4R
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour Surimi; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
-’’
+''
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
+''
 uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
@@ -9178,75 +9260,67 @@ uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
 uniquement pour poissons fumés, pâtes de poisson et Surimi
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-62
+63
 
-150a
-150b
-150c
-150d
-151
+142
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-
-160e
-
-’’
+''
 
 160d
 
@@ -9254,59 +9328,41 @@ Remarques
 160b
 160c
 
-’’
+''
 
 153
 155
 
-’’
+''
+
+150a
+150b
+150c
+150d
+151
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-500 mg/kg
+Ordonnance sur les additifs
 
-BPF
-100 mg/kg
-
-500 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-
-Quantité maximale
-
-’’
-
-Apocaroténale
-
-’’
-
-500 mg/kg
-
-100 mg/kg
-
-500 mg/kg
+''
 
 Carotènes
-BPF
 Annatto, bixine, norbixine
-10 mg/kg
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-100 mg/kg
 
-’’
+''
 
 Charbon végétal
 Brun HT
 
-’’
+''
 
 Caramel ordinaire
 Caramel de sulfite caustique
@@ -9314,9 +9370,38 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
+''
+
+Vert S
+
 Additif
 
-Denrées alimentaires et divers objets usuels
+500 mg/kg
+
+100 mg/kg
+
+BPF
+10 mg/kg
+BPF
+
+500 mg/kg
+
+BPF
+100 mg/kg
+
+500 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+100 mg/kg
+
+100 mg/kg
+
+500 mg/kg
+
+Quantité maximale
 
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -9324,18 +9409,17 @@ somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
-uniquement pour pâtes de poisson et poissons fumés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
 uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
-
+uniquement pour pâtes de poisson et poissons fumés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour poissons fumés, pâtes de poisson et Surimi
-’’
-’’
-’’
+''
+''
+''
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -9357,63 +9441,59 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-63
+64
 
-160f
+160e
 
-’’
+''
 
-’’
-
-203
-
-’’
+''
 
 202
 
-’’
+''
 
 162
 163
@@ -9422,57 +9502,45 @@ Remarques
 172
 200
 
-’’
+''
 
 161b
 
-’’
+''
+
+160f
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Sorbate de calcium
-
-’’
-
 Sorbate de potassium
 
-’’
+2 g/kg
 
-Rouge de bettrave
+200 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
-’’
+''
 
-Lutéine
+500 mg/kg
 
-’’
-
-Ester de l’acide apocaroténoïque
-
-Additif
-
-2 g/kg
-
-200 mg/kg
-
-2 g/kg
-
-200 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
+100 mg/kg
 
 500 mg/kg
 
@@ -9484,6 +9552,28 @@ BPF
 
 Quantité maximale
 
+''
+
+Lutéine
+
+''
+
+Ester de l’acide apocaroténoïque
+
+''
+
+Apocaroténale
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour pâtes de poisson et poissons fumés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour Surimi; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
 uniquement pour pâtes de poisson et poissons fumés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -9497,16 +9587,10 @@ uniquement pour Surimi; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
 uniquement pour poissons fumés, pâtes de poisson et Surimi
-’’
-’’
-’’
-’’
-uniquement pour produits en semi-conserve; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour poissons salés et séchés; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
+''
+''
+''
+''
 uniquement pour produits en semi-conserve; seul ou somme
 de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
 libre
@@ -9521,270 +9605,73 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-
-64
-
-’’
-
-’’
-
-’’
-
-221
-222
-
-220
-
-’’
-
-213
-
-’’
-
-212
-
-’’
-
-211
-
-’’
-
-210
-
-No E
-
-Chiffre Denrée alimentaire
-
-Sulfite de sodium
-Bisulfite de sodium
-
-Dioxyde de soufre
-
-’’
-
-Benzoate de calcium
-
-’’
-
-Benzoate de potassium
-
-’’
-
-Benzoate de sodium
-
-’’
-
-Acide benzoïque
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-200 mg/kg
-200 mg/kg
-
-200 mg/kg
-
-200 mg/kg
-
-2 g/kg
-
-200 mg/kg
-
-2 g/kg
-
-200 mg/kg
-
-2 g/kg
-
-200 mg/kg
-
-2 g/kg
-
-200 mg/kg
-
-Quantité maximale
-
-uniquement pour poissons salés et séchés de l’espèce gadidés; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-
-uniquement pour poissons salés et séchés; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour produits en semi-conserve; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour poissons salés et séchés; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour produits en semi-conserve; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour poissons salés et séchés; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour produits en semi-conserve; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour poissons salés et séchés; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour produits en semi-conserve; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour poissons salés et séchés; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-
-Remarques
-
-817.022.31
-
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 65
 
-223
-224
-226
-227
-228
-251
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-385
+''
 
-’’
+213
 
-343
+''
 
-’’
+212
 
-341
+''
 
-’’
+211
 
-340
+''
 
-’’
+210
 
-339
+''
 
-’’
-
-316
-338
-
-252
-315
+203
 
 No E
 
@@ -9792,25 +9679,204 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-EDTA de calcium disodium
+''
 
-’’
+Benzoate de calcium
 
-Phosphates de magnésium
+''
 
-’’
+Benzoate de potassium
+
+''
+
+Benzoate de sodium
+
+''
+
+Acide benzoïque
+
+''
+
+Sorbate de calcium
+
+''
+
+Additif
+
+200 mg/kg
+
+2 g/kg
+
+200 mg/kg
+
+2 g/kg
+
+200 mg/kg
+
+2 g/kg
+
+200 mg/kg
+
+2 g/kg
+
+200 mg/kg
+
+2 g/kg
+
+200 mg/kg
+
+Quantité maximale
+
+uniquement pour poissons salés et séchés; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour produits en semi-conserve; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour poissons salés et séchés; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour produits en semi-conserve; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour poissons salés et séchés; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour produits en semi-conserve; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour poissons salés et séchés; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour produits en semi-conserve; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour poissons salés et séchés; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour produits en semi-conserve; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour poissons salés et séchés; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+66
+
+220
+
+''
+
+''
+
+''
+
+341
+
+''
+
+340
+
+''
+
+339
+
+''
+
+316
+338
+
+252
+315
+
+221
+222
+223
+224
+226
+227
+228
+251
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
 
 Phosphates de calcium
 
-’’
+''
 
 Phosphates de potassium
 
-’’
+''
 
 Phosphates de sodium
 
-’’
+''
 
 Erythorbate de sodium
 Acide orthophosphorique
@@ -9818,6 +9884,8 @@ Acide orthophosphorique
 Nitrate de potassium
 Acide érythorbique
 
+Sulfite de sodium
+Bisulfite de sodium
 Disulfite de sodium
 Disulfite de potassium
 Sulfite de calcium
@@ -9825,13 +9893,11 @@ Bisulfite de calcium
 Bisulfite de potassium
 Nitrate de sodium
 
+Dioxyde de soufre
+
 Additif
 
-75 mg/kg
-
-1 g/kg
-
-5 g/kg
+Denrées alimentaires et divers objets usuels
 
 1 g/kg
 
@@ -9858,22 +9924,30 @@ Additif
 200 mg/kg
 200 mg/kg
 200 mg/kg
+200 mg/kg
+200 mg/kg
 500 mg/kg
+
+200 mg/kg
 
 Quantité maximale
 
-’’
-’’
-’’
-’’
-’’
+uniquement pour poissons salés et séchés de l’espèce gadidés; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
 uniquement pour harengs et sprats au vinaigre; quantité
 maximale pouvant être ajoutée durant la fabrication; seul ou
 somme de E 251 et 252; exprimée en NaNO3
-’’
+''
 uniquement pour conserves et semi-conserves; seul ou
 somme de E 315 et 316; exprimée en acide libre
-’’
+''
 uniquement pour pâtes de poisson; seul ou somme de E 338,
 339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
 uniquement pour Surimi; seul ou somme de E 338, 339, 340,
@@ -9890,87 +9964,81 @@ uniquement pour pâtes de poisson; seul ou somme de E 338,
 339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
 uniquement pour Surimi; seul ou somme de E 338, 339, 340,
 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour pâtes de poisson; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour Surimi; seul ou somme de E 338, 339, 340,
-341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour conserves
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Crustacés et mollusques
 non transformés (y
 compris congelés ou
 surgelés)
-’’
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 05.03
 
-’’
+67
 
-66
+343
 
-’’
+''
 
-450
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 951
 954
@@ -9987,23 +10055,26 @@ surgelés)
 
 950
 
-’’
+''
 
 452
 
-’’
+''
 
 451
 
-’’
+''
+
+385
+450
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
-
-’’
+Ordonnance sur les additifs
 
 Aspartame
 Saccharine
@@ -10020,25 +10091,24 @@ Dioxyde de soufre
 
 Acésulfame K
 
-’’
+''
 
 Polyphosphates
 
-’’
+''
 
 Triphosphates
 
-’’
+''
 
+EDTA de calcium disodium
 Diphosphates
 
+''
+
+Phosphates de magnésium
+
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-300 mg/kg
-
-200 mg/kg
 
 BPF
 BPF
@@ -10065,18 +10135,24 @@ BPF
 
 1 g/kg
 
+75 mg/kg
+5 g/kg
+
+1 g/kg
+
 5 g/kg
 
 Quantité maximale
 
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80–120 unités; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2; dans
-les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solence-
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 
+uniquement pour pâtes de poisson; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour Surimi; seul ou somme de E 338, 339, 340,
+341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour conserves
 uniquement pour pâtes de poisson; seul ou somme de E 338,
 339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
 uniquement pour Surimi; seul ou somme de E 338, 339, 340,
@@ -10091,65 +10167,186 @@ uniquement pour Surimi; seul ou somme de E 338, 339, 340,
 341, 343, 450, 451 et 452; exprimée en P2O5
 uniquement pour conserves, semi-conserves et marinades
 aigres-douces
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-67
+68
 
-221
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-223
-
-’’
-
-’’
+''
 
 222
 
-’’
+''
 
-’’
+''
+
+221
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+''
+
+Bisulfite de sodium
+
+''
+
+''
+
+Sulfite de sodium
+
+''
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+300 mg/kg
+
+200 mg/kg
+
+150 mg/kg
+
+300 mg/kg
+
+200 mg/kg
+
+150 mg/kg
+
+300 mg/kg
+
+200 mg/kg
+
+Quantité maximale
+
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80–120 unités; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2; dans
+les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80–120 unités; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2; dans
+les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+69
+
+223
+
+''
+
+''
+
+''
+
+226
+
+''
+
+''
+
+224
+
+''
+
+''
 
 No E
 
@@ -10157,155 +10354,24 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
-
-Disulfite de sodium
-
-’’
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-’’
-
-Sulfite de sodium
-
-Additif
-
-200 mg/kg
-
-150 mg/kg
-
-300 mg/kg
-
-200 mg/kg
-
-150 mg/kg
-
-300 mg/kg
-
-200 mg/kg
-
-150 mg/kg
-
-Quantité maximale
-
-ridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80–120 unités; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2; dans
-les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80–120 unités; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2; dans
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-68
-
-’’
-
-’’
-
-’’
-
-’’
-
-227
-
-’’
-
-’’
-
-226
-
-’’
-
-’’
-
-224
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-’’
+''
 
 Sulfite de calcium
 
-’’
+''
 
-’’
+''
 
 Disulfite de potassium
 
-’’
+''
+
+''
+
+Disulfite de sodium
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
 200 mg/kg
 
 150 mg/kg
@@ -10321,97 +10387,83 @@ Denrées alimentaires et divers objets usuels
 200 mg/kg
 
 150 mg/kg
-
-300 mg/kg
 
 Quantité maximale
 
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80–120 unités; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2; dans
 les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solence-
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-69
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-339
-340
-341
-343
-385
+70
+
+''
+
+''
+
+''
 
 300
 301
@@ -10419,26 +10471,22 @@ Remarques
 330
 331
 332
-333
-338
 
-’’
+''
 
-’’
+''
 
 228
+
+''
+
+''
+
+227
 
 No E
 
 Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-EDTA de calcium disodium
 
 Acide ascorbique
 Ascorbate de sodium
@@ -10446,24 +10494,24 @@ Ascorbate de calcium
 Acide citrique
 Citrates de sodium
 Citrates de potassium
-Citrates de calcium
-Acide orthophosphorique
 
-’’
+''
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
+
+''
+
+Bisulfite de calcium
+
+''
 
 Additif
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-75 mg/kg
+Denrées alimentaires et divers objets usuels
 
 BPF
 BPF
@@ -10471,8 +10519,12 @@ BPF
 BPF
 BPF
 BPF
-BPF
-5 g/kg
+
+300 mg/kg
+
+200 mg/kg
+
+150 mg/kg
 
 300 mg/kg
 
@@ -10484,106 +10536,99 @@ BPF
 
 Quantité maximale
 
-uniquement pour produits congelés ou surgelés; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-’’
-’’
-’’
-’’
-uniquement pour produits congelés ou surgelés
-
-ridae et Aristeidae à 80 - 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de E
-220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2;
-dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à moins de 80 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae à plus de 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+
+''
+''
+''
+''
 Crustacés et mollusques
 transformés
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 05.04
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+71
 
-’’
+333
+338
 
-’’
+''
+''
 
-70
-
-420
-
-’’
-
-’’
-
-’’
-
-104
-
-’’
+''
+''
 
 101
-102
 
-’’
+''
 
 965
 966
@@ -10600,20 +10645,22 @@ transformés
 421
 450
 
+339
+340
+341
+343
+385
+420
+
 No E
 
 Chiffre Denrée alimentaire
 
-’’
-
-Jaune de quinoléine
-
-’’
+Ordonnance sur les additifs
 
 Riboflavines
-Tartrazine
 
-’’
+''
 
 Maltitol, sirop de maltitol
 Lactitol
@@ -10630,20 +10677,19 @@ Polyphosphates
 Mannitol
 Diphosphates
 
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+EDTA de calcium disodium
 Sorbitol, sirop de sorbitol
+
+Citrates de calcium
+Acide orthophosphorique
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
 BPF
-100 mg/kg
 
 250 mg/kg
 
@@ -10662,34 +10708,42 @@ BPF
 BPF
 5 g/kg
 
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+75 mg/kg
 BPF
+
+BPF
+5 g/kg
 
 Quantité maximale
 
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-
-uniquement pour produits congelés ou surgelés et à des fins
-autres que l’édulcoration
-’’
 uniquement pour produits congelés ou surgelés; seul ou
 somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-’’
-’’
+''
+''
+''
+''
+uniquement pour produits congelés ou surgelés
+uniquement pour produits congelés ou surgelés et à des fins
+autres que l’édulcoration
+''
+uniquement pour produits congelés ou surgelés; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+''
+''
 uniquement pour crustacés; sous forme de résidus dans la
 chair des crustacés
 uniquement pour produits congelés ou surgelés et à des fins
 autres que l’édulcoration
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour pâtes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
@@ -10697,111 +10751,108 @@ uniquement pour crustacés cuits; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour pâtes et crustacés cuits
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-71
+72
 
-110
+102
 
-’’
+''
 
-’’
-
-131
-
-’’
-
-129
-
-’’
+''
 
 124
 
-’’
+''
 
 122
 
-’’
+''
 
 120
 
-’’
+''
+
+110
+
+''
+
+104
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Bleu patenté V
-
-’’
-
-Rouge allura AC
-
-’’
-
 Ponceau 4R
 
-’’
+''
 
 Azorubine
 
-’’
+''
 
 Cochenille
 
-’’
+''
 
 Jaune orangé S
 
+''
+
+Jaune de quinoléine
+
+''
+
+Tartrazine
+
 Additif
+
+Denrées alimentaires et divers objets usuels
 
 100 mg/kg
 
@@ -10827,8 +10878,6 @@ Additif
 
 Quantité maximale
 
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
 uniquement pour pâtes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
@@ -10861,66 +10910,244 @@ uniquement pour crustacés cuits; seul ou somme de E 100,
 155, 160d, 160e, 160f et 161b
 uniquement pour pâtes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-72
+''
+''
 
-’’
+''
 
-’’
+73
 
-’’
+''
 
-’’
+''
+
+''
+
+142
+
+140
+141
+
+''
+
+133
+
+''
+
+132
+
+''
+
+131
+
+''
+
+129
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+BPF
+BPF
+
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+Quantité maximale
+
+''
+
+Bleu brillant FCF
+
+''
+
+Indigotine
+
+''
+
+Bleu patenté V
+
+''
+
+Rouge allura AC
+
+''
+
+Additif
+
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes et crustacés cuits
+''
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+74
+
+''
+
+''
+
+''
+
+160e
+
+''
+
+160d
+
+160a
+160c
+
+''
+
+153
+155
+
+''
 
 150a
 150b
@@ -10928,38 +11155,25 @@ Remarques
 150d
 151
 
-’’
-
-142
-
-140
-141
-
-’’
-
-133
-
-’’
-
-132
-
 No E
 
 Chiffre Denrée alimentaire
 
-250 mg/kg
+Apocaroténale
 
-100 mg/kg
+''
 
-250 mg/kg
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
-100 mg/kg
+''
 
-250 mg/kg
+Charbon végétal
+Brun HT
 
-Quantité maximale
-
-’’
+''
 
 Caramel ordinaire
 Caramel de sulfite caustique
@@ -10967,65 +11181,55 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-’’
-
-250 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-
-250 mg/kg
-
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Vert S
-100 mg/kg
-
-’’
-
-Bleu brillant FCF
-
-’’
-
-Indigotine
-
-’’
+''
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
+BPF
+BPF
+
+250 mg/kg
+
+BPF
+100 mg/kg
+
+250 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+100 mg/kg
+
+250 mg/kg
+
+Quantité maximale
+
 uniquement pour pâtes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+
 uniquement pour crustacés cuits; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour pâtés et crustacés cuits
-’’
-’’
-’’
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
+''
+''
+''
 uniquement pour pâtes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
@@ -11033,213 +11237,74 @@ uniquement pour crustacés cuits; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour pâtes et crustacés cuits
-’’
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes et crustacés cuits
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+75
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-73
+''
 
-153
-155
+202
 
-’’
-’’
-
-’’
-’’
-
-’’
-
-161b
-
-’’
-
-160f
-
-’’
-
-160e
-
-’’
-
-160d
-
-160a
-160c
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-250 mg/kg
-
-BPF
-100 mg/kg
-
-Quantité maximale
-
-’’
-
-Lutéine
-
-’’
-
-Ester de l’acide apocaroténoïque
-
-’’
-
-Apocaroténale
-
-’’
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Lycopène
-100 mg/kg
-
-’’
-
-Charbon végétal
-Brun HT
-
-Additif
-
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes et crustacés cuits
-uniquement pour pâtes; seul ou somme de E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f et 161b
-uniquement pour crustacés cuits; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour pâtes et crustacés cuits
-’’
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-74
+''
 
 162
 163
@@ -11248,98 +11313,90 @@ Remarques
 172
 200
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+161b
 
-211
+''
 
-’’
-
-210
-
-’’
-
-203
-
-’’
-
-202
-
-’’
+160f
 
 No E
 
 Chiffre Denrée alimentaire
 
-Benzoate de sodium
+Ordonnance sur les additifs
 
-’’
-
-Acide benzoïque
-
-’’
-
-Sorbate de calcium
-
-’’
+''
 
 Sorbate de potassium
 
-’’
+6 g/kg
 
-Rouge de bettrave
+2 g/kg
+
+6 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
-Additif
+''
 
-Denrées alimentaires et divers objets usuels
+250 mg/kg
 
-1 g/kg
+100 mg/kg
 
-6 g/kg
+250 mg/kg
 
-1 g/kg
+100 mg/kg
 
-6 g/kg
-
-2 g/kg
-
-6 g/kg
-
-2 g/kg
-
-6 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
+250 mg/kg
 
 Quantité maximale
 
+''
+
+Lutéine
+
+''
+
+Ester de l’acide apocaroténoïque
+
+''
+
+Additif
+
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour pâtes; seul ou somme de E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f et 161b
+uniquement pour crustacés cuits; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour pâtés et crustacés cuits
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour crustacés et mollusques cuits (y compris les
 conserves à l’huile, en saumure, marinées, etc.); seul ou
 somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
@@ -11354,354 +11411,208 @@ en acide libre
 uniquement pour Crangon crangon cuit et Crangon vulgaris
 cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
 213; exprimée en acide libre
-uniquement pour crustacés et mollusques cuits (y compris les
-conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
-en acide libre
-uniquement pour Crangon crangon cuit et Crangon vulgaris
-cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
-213; exprimée en acide libre
-uniquement pour crustacés et mollusques cuits (y compris les
-conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
-uniquement pour Crangon crangon cuit et Crangon vulgaris
-cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
-213; exprimée en acide libre
-uniquement pour crustacés et mollusques cuits (y compris les
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-75
-
-’’
-
-’’
-
-’’
-
-221
-
-’’
-
-’’
-
-’’
-
-220
-
-’’
-
-213
-
-’’
-
-212
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Sulfite de sodium
-
-’’
-
-’’
-
-’’
-
-Dioxyde de soufre
-
-’’
-
-Benzoate de calcium
-
-’’
-
-Benzoate de potassium
-
-’’
-
-Additif
-
-135 mg/kg
-
-270 mg/kg
-
-180 mg/kg
-
-50 mg/kg
-
-135 mg/kg
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
-
-Quantité maximale
-
-conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
-uniquement pour Crangon crangon cuit et Crangon vulgaris
-cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
-213; exprimée en acide libre
-uniquement pour crustacés et mollusques cuits (y compris les
-conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
-uniquement pour Crangon crangon cuit et Crangon vulgaris
-cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
-213; exprimée en acide libre
-uniquement pour crustacés et mollusques cuits (y compris les
-conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
-uniquement pour Crangon crangon cuit et Crangon vulgaris
-cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
-213; exprimée en acide libre
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés et céphalopodes cuits (y compris
-les conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solence-
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 76
 
-’’
+203
 
-’’
+''
 
-’’
+''
 
-223
+''
 
-’’
+213
 
-’’
+''
 
-’’
+212
 
-222
+''
 
-’’
+211
 
-’’
+''
+
+210
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Disulfite de sodium
+''
 
-’’
+Benzoate de calcium
 
-’’
+''
 
-’’
+Benzoate de potassium
 
-Bisulfite de sodium
+''
 
-’’
+Benzoate de sodium
 
-’’
+''
 
-’’
+Acide benzoïque
+
+''
+
+Sorbate de calcium
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-50 mg/kg
+6 g/kg
 
-270 mg/kg
+1 g/kg
 
-180 mg/kg
+6 g/kg
 
-135 mg/kg
+1 g/kg
 
-50 mg/kg
+6 g/kg
 
-270 mg/kg
+1 g/kg
 
-180 mg/kg
+6 g/kg
 
-50 mg/kg
+1 g/kg
+
+6 g/kg
+
+2 g/kg
 
 Quantité maximale
 
-ridae et Aristeidae cuits à moins de 80 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés et céphalopodes cuits (y compris
-les conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés et céphalopodes cuits (y compris
-les conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés et céphalopodes cuits (y compris
-les conserves à l’huile, en saumure, marinées, etc.); seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+uniquement pour crustacés et mollusques cuits (y compris les
+conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acide libre
+uniquement pour Crangon crangon cuit et Crangon vulgaris
+cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
+213; exprimée en acide libre
+uniquement pour crustacés et mollusques cuits (y compris les
+conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour Crangon crangon cuit et Crangon vulgaris
+cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
+213; exprimée en acide libre
+uniquement pour crustacés et mollusques cuits (y compris les
+conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour Crangon crangon cuit et Crangon vulgaris
+cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
+213; exprimée en acide libre
+uniquement pour crustacés et mollusques cuits (y compris les
+conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour Crangon crangon cuit et Crangon vulgaris
+cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
+213; exprimée en acide libre
+uniquement pour crustacés et mollusques cuits (y compris les
+conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour Crangon crangon cuit et Crangon vulgaris
+cuit; seul ou somme de E 200, 202, 203, 210, 211, 212 et
+213; exprimée en acide libre
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-’’
+''
 
 77
 
-’’
+220
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-226
+''
 
-’’
+''
 
-’’
+221
 
-’’
+''
 
-224
+''
 
-’’
-
-’’
+''
 
 No E
 
@@ -11709,157 +11620,147 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+''
 
-Sulfite de calcium
+''
 
-’’
+''
 
-’’
+Sulfite de sodium
 
-’’
+''
 
-Disulfite de potassium
+''
 
-’’
+''
 
-’’
-
-’’
+Dioxyde de soufre
 
 Additif
 
-135 mg/kg
+270 mg/kg
+
+180 mg/kg
 
 50 mg/kg
+
+135 mg/kg
 
 270 mg/kg
 
 180 mg/kg
 
-135 mg/kg
-
 50 mg/kg
-
-270 mg/kg
-
-180 mg/kg
 
 135 mg/kg
 
 Quantité maximale
 
-exprimée en SO2; dans les parties comestibles
 uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2; dans les parties comestibles
 uniquement pour crustacés et céphalopodes cuits (y compris
 les conserves à l’huile, en saumure, marinées, etc.); seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
 uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2; dans les parties comestibles
 uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 uniquement pour crustacés et céphalopodes cuits (y compris
 les conserves à l’huile, en saumure, marinées, etc.); seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solence-
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
 78
 
-’’
+222
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-228
+''
 
-’’
+''
 
-’’
+223
 
-’’
+''
 
-227
+''
 
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+''
 
-Bisulfite de potassium
+''
 
-’’
+''
 
-’’
+Disulfite de sodium
 
-’’
+''
 
-Bisulfite de calcium
+''
 
-’’
+''
 
-’’
+Bisulfite de sodium
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-135 mg/kg
-
-50 mg/kg
-
 270 mg/kg
 
 180 mg/kg
@@ -11871,18 +11772,13 @@ Denrées alimentaires et divers objets usuels
 270 mg/kg
 
 180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
 
 Quantité maximale
 
-ridae et Aristeidae cuits à moins de 80 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
-uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2; dans les parties comestibles
 uniquement pour crustacés et céphalopodes cuits (y compris
 les conserves à l’huile, en saumure, marinées, etc.); seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
@@ -11902,84 +11798,67 @@ somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2; dans les parties comestibles
 uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 79
 
-’’
+224
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-343
+''
 
-’’
+''
 
-341
+226
 
-’’
+''
 
-340
+''
 
-’’
-
-339
-
-’’
-
-338
-
-’’
+''
 
 No E
 
@@ -11987,73 +11866,48 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+''
 
-Phosphates de magnésium
+''
 
-’’
+''
 
-Phosphates de calcium
+Sulfite de calcium
 
-’’
+''
 
-Phosphates de potassium
+''
 
-’’
+''
 
-Phosphates de sodium
-
-’’
-
-Acide orthophosphorique
-
-’’
-
-’’
+Disulfite de potassium
 
 Additif
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
-
-1 g/kg
-
-5 g/kg
 
 270 mg/kg
 
 180 mg/kg
 
+135 mg/kg
+
+50 mg/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
+
 Quantité maximale
 
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour conserves; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour conserves; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour conserves; seul ou somme de E 338, 339,
-
+uniquement pour crustacés et céphalopodes cuits (y compris
+les conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2; dans les parties comestibles
 uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
@@ -12061,85 +11915,415 @@ SO2; dans les parties comestibles
 uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2; dans les parties comestibles
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour conserves; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour conserves; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour crustacés et céphalopodes cuits (y compris
+les conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Oeufs de poisson
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-05.05
+''
 
-’’
-’’
+''
 
 80
+
+227
+
+''
+
+''
+
+''
+
+''
+
+''
+
+228
+
+''
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+''
+
+''
+
+Bisulfite de potassium
+
+''
+
+''
+
+''
+
+Bisulfite de calcium
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
+
+Quantité maximale
+
+uniquement pour crustacés et céphalopodes cuits (y compris
+les conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés et céphalopodes cuits (y compris
+les conserves à l’huile, en saumure, marinées, etc.); seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à moins de 80 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à 80 - 120 unités; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+uniquement pour crustacés des familles Penaeidae, Solenceridae et Aristeidae cuits à plus de 120 unités; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2; dans les parties comestibles
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+81
+
+338
+
+''
+
+''
+
+451
+
+''
 
 385
 450
 
-’’
-’’
+''
 
-’’
-’’
+343
+
+''
+
+341
+
+''
+
+340
+
+''
+
+339
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Triphosphates
+
+''
+
+EDTA de calcium disodium
+Diphosphates
+
+''
+
+Phosphates de magnésium
+
+''
+
+Phosphates de calcium
+
+''
+
+Phosphates de potassium
+
+''
+
+Phosphates de sodium
+
+''
+
+Acide orthophosphorique
+
+Additif
+
+5 g/kg
+
+1 g/kg
+
+75 mg/kg
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+1 g/kg
+
+5 g/kg
+
+Quantité maximale
+
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour conserves; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour conserves; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour conserves; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour conserves; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour conserves; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour conserves
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour conserves; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits congelés ou surgelés et pour pâtes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Oeufs de poisson
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+05.05
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+82
+
+''
+
+''
+
+''
+
+129
+131
+132
+
+104
+110
+120
+122
+123
+124
 
 101
 102
@@ -12158,56 +12342,36 @@ Oeufs de poisson
 –
 100
 
-’’
+''
 
 452
-
-’’
-
-451
-
-’’
 
 No E
 
 Chiffre Denrée alimentaire
 
-Riboflavines
-Tartrazine
-
-Acésulfame K
-Aspartame
-Saccharine
-Sucralose
-Néohespéridine DC
-Sel d’aspartame-acésulfame
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes de transformation
-Arômes de fumée
-Curcumine
-
-’’
-
-Polyphosphates
-
-’’
-
-Triphosphates
-
-’’
-
-EDTA de calcium disodium
-Diphosphates
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
 BPF
 300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+30 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Amarante
+Ponceau 4R
+
+Rouge allura AC
+Bleu patenté V
+Indigotine
 
 BPF
 BPF
@@ -12229,31 +12393,51 @@ BPF
 
 1 g/kg
 
-5 g/kg
-
-1 g/kg
-
-75 mg/kg
-5 g/kg
-
 Quantité maximale
 
+Riboflavines
+Tartrazine
+
+Acésulfame K
+Aspartame
+Saccharine
+Sucralose
+Néohespéridine DC
+Sel d’aspartame-acésulfame
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Arômes de transformation
+Arômes de fumée
+Curcumine
+
+''
+
+Polyphosphates
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour conserves
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour conserves; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits congelés ou surgelés et pour pâtes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
 uniquement pour conserves; seul ou somme de E 338, 339,
 340, 341, 343, 450, 451 et 452; exprimée en P2O5
 uniquement pour produits congelés ou surgelés et pour pâtes;
@@ -12262,99 +12446,103 @@ seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 uniquement pour conserves; seul ou somme de E 338, 339,
 340, 341, 343, 450, 451 et 452; exprimée en P2O5
 uniquement pour produits aigres-doux
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-81
+83
 
-104
-110
-120
-122
-123
-124
+133
+140
+141
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+
+202
+203
+210
 
 160e
 160f
 161b
 162
+163
+170
+171
+172
+200
 
 160d
 
@@ -12372,13 +12560,6 @@ Remarques
 
 142
 
-129
-131
-132
-133
-140
-141
-
 No E
 
 Chiffre Denrée alimentaire
@@ -12388,37 +12569,56 @@ Ordonnance sur les additifs
 300 mg/kg
 300 mg/kg
 300 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+
 300 mg/kg
-30 mg/kg
+
+BPF
+BPF
+
+BPF
 300 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
+300 mg/kg
+
+300 mg/kg
+BPF
+BPF
 
 Quantité maximale
-
-BPF
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-300 mg/kg
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
 
 Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-300 mg/kg
 
 Charbon végétal
 Brun HT
@@ -12429,35 +12629,26 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-Rouge allura AC
-300 mg/kg
-Bleu patenté V
-300 mg/kg
-Indigotine
-300 mg/kg
 Bleu brillant FCF
-300 mg/kg
 Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
 Vert S
-300 mg/kg
-
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
-Azorubine
-Amarante
-Ponceau 4R
 
 Additif
 
+uniquement pour produits en semi-conserve; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+''
+''
+''
+
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -12468,91 +12659,42 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
+''
 
 Remarques
 
 817.022.31
 
-82
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+84
+
+''
+
+''
+
+''
+
+202
+
+''
+
+Sorbate de potassium
+
+''
 
 Acide sorbique
 
 200
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Oeufs, ovoproduits
-Ovoproduits
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-06
-06.01
-
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
 Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
@@ -12571,29 +12713,6 @@ Arômes id. aux naturels
 Arômes de transformation
 Arômes de fumée
 
-163
-170
-171
-172
-200
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-Additif
-
-202
-203
-210
 211
 212
 213
@@ -12612,6 +12731,48 @@ Additif
 –
 –
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Oeufs, ovoproduits
+Ovoproduits
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+06
+06.01
+
+Additif
+
 No E
 
 Chiffre Denrée alimentaire
@@ -12622,32 +12783,27 @@ Denrées alimentaires et divers objets usuels
 
 1 g/kg
 
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-4 g/kg
-4 g/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
+5 g/kg
 
-BPF
-BPF
-BPF
-BPF
+1 g/kg
+
 2 g/kg
+2 g/kg
+2 g/kg
+4 g/kg
+4 g/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
 
 Quantité maximale
 
@@ -12657,82 +12813,100 @@ en acide libre
 uniquement pour oeufs liquides (blancs, jaunes ou œufs
 entiers) ainsi que pour œufs cuits et décoquillés; seul ou
 somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acide libre
+uniquement pour produits déshydratés, concentrés, congelés
+ou surgelés; seul ou somme de E 200, 202 et 203; exprimée
+en acide libre
+uniquement pour oeufs liquides (blancs, jaunes ou œufs
+entiers) ainsi que pour œufs cuits et décoquillés; seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acide libre
 
-uniquement pour produits en semi-conserve; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 seul ou somme de E 284 et 285; exprimée en acide libre
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-83
+85
 
-202
+203
 
-’’
+''
 
-’’
+''
+
+–
+
+521
+522
+523
+1505
 
 451
 452
 475
+520
 
 450
 
@@ -12748,11 +12922,7 @@ Remarques
 213
 338
 
-’’
-
-203
-
-’’
+''
 
 No E
 
@@ -12760,11 +12930,35 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+tous les additifs selon annexe 3
+
+Sulfate d’aluminium sodique
+Sulfate d’aluminium potassique
+Sulfate d’aluminium ammonique
+Citrate de triéthyle
+
 Triphosphates
 Polyphosphates
 Esters polyglycériques d’acides gras
+Sulfate d’aluminium
 
-Diphosphates
+30 mg/kg
+30 mg/kg
+30 mg/kg
+BPF
+
+10 g/kg
+10 g/kg
+1 g/kg
+30 mg/kg
+
+10 g/kg
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
 
 Phosphates de sodium
 Phosphates de potassium
@@ -12772,43 +12966,13 @@ Phosphates de calcium
 Phosphates de magnésium
 Hémicellulose de soja
 
-Acide benzoïque
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Acide orthophosphorique
-
-’’
-
-Sorbate de calcium
-
-’’
-
-Sorbate de potassium
-
-Additif
-
-10 g/kg
-10 g/kg
-1 g/kg
-
-10 g/kg
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
+Diphosphates
 
 5 g/kg
 5 g/kg
 5 g/kg
 5 g/kg
 10 g/kg
-
-5 g/kg
-
-1 g/kg
 
 5 g/kg
 
@@ -12816,7 +12980,26 @@ Additif
 
 Quantité maximale
 
-en acide libre
+Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Acide orthophosphorique
+
+''
+
+Sorbate de calcium
+
+Additif
+
+uniquement pour blanc d’œuf; seul ou somme de E 520, 521,
+522 et 523; exprimée en aluminium
+''
+''
+''
+uniquement pour blanc d’oeuf déshydraté et blanc d’œuf
+pasteurisé
+
 uniquement pour produits déshydratés, concentrés, congelés
 ou surgelés; seul ou somme de E 200, 202 et 203; exprimée
 en acide libre
@@ -12824,101 +13007,126 @@ uniquement pour oeufs liquides (blancs, jaunes ou œufs
 entiers) ainsi que pour œufs cuits et décoquillés; seul ou
 somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
 en acide libre
-uniquement pour produits déshydratés, concentrés, congelés
-ou surgelés; seul ou somme de E 200, 202 et 203; exprimée
-en acide libre
-uniquement pour oeufs liquides (blancs, jaunes ou œufs
-entiers) ainsi que pour œufs cuits et décoquillés; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
-en acide libre
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour oeufs liquides (blancs, jaunes ou œufs
 entiers); seul ou somme de E 338, 339, 340, 341, 343, 450,
 451 et 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour produits déshydratés, concentrés, congelés
 ou surgelés
 uniquement pour oeufs liquides (blancs, jaunes ou œufs
 entiers); seul ou somme de E 338, 339, 340, 341, 343, 450,
 451 et 452; exprimée en P2O5
-’’
-’’
+''
+''
 
 Remarques
 
 817.022.31
 
-520
+No E
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
 
-84
+86
 
-’’
+''
+''
 
-’’
+''
+''
+
+311
+312
+319
+320
 
 308
 309
 310
 
-’’
+306
+307
+''
 
-gamma-Tocophérol
-delta-Tocophérol
-Gallate de propyle
+300
+304
+
+08
+Graisses et huiles comestibles
+100
+08.01 Graisses et huiles,
+végétales et animales
+''
+''
+160a
+''
+''
+160b
+''
+''
+270
+
+07
+Miel, gelée royale, pollen
+07.01 Miel, gelée royale, pollen –
+
+Chiffre Denrée alimentaire
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
 
 BPF
 BPF
 200 mg/kg
 
+gamma-Tocophérol
+delta-Tocophérol
+Gallate de propyle
+
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+
+BPF
+BPF
 200 mg/l
 
-Acide ascorbique
 BPF
-Esters d’acides gras de l’acide ascorbique BPF
-Extraits riches en tocophérols
 BPF
-alpha-Tocophérol
-BPF
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
 
 BPF
 10 mg/kg
@@ -12928,19 +13136,14 @@ Carotènes
 Annatto, bixine, norbixine
 Acide lactique
 
-300
-304
-306
-307
+Acide ascorbique
+Esters d’acides gras de l’acide
+ascorbique
+Extraits riches en tocophérols
+alpha-Tocophérol
+''
 
 BPF
-
-30 mg/kg
-30 mg/kg
-30 mg/kg
-BPF
-
-30 mg/kg
 
 Quantité maximale
 
@@ -12948,152 +13151,138 @@ Curcumine
 
 tous les additifs selon annexe 3
 
-tous les additifs selon annexe 3
-
-Sulfate d’aluminium sodique
-Sulfate d’aluminium potassique
-Sulfate d’aluminium ammonique
-Citrate de triéthyle
-
-Sulfate d’aluminium
-
 Additif
-
-08
-Graisses et huiles comestibles
-08.01 Graisses et huiles, végéta- 100
-les et animales
-’’
-’’
-160a
-’’
-’’
-160b
-’’
-’’
-270
-
-’’
-’’
-–
-07
-Miel, gelée royale, pollen
-07.01 Miel, gelée royale, pollen –
-
-521
-522
-523
-1505
-
-No E
-
-Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
+''
+''
 uniquement pour l’huile d’olive raffinée y compris huile de
 grignons d’olives
 sauf huile vierge et huile d’olive
-’’
+''
 uniquement pour produits pour la fabrication professionnelle
 de denrées traitées par la chaleur, pour les huiles destinées à
 la friture (excepté l’huile de grignons d’olive), les graisses
 destinées à la friture et pour l’huile de poisson, le saindoux et
 les graisses de boeuf, de volaille et de mouton; seul ou
 somme de E 310, 311, 312, 319 et 320; en combinaison avec
+E 321, la règle de la proportionnalité doit être appliquée
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 uniquement pour produits spécifiquement destinés à la
 cuisson ou à la friture ou à la préparation de sauces
 (sauf huile vierge et huile d’olive)
-’’
+''
 sauf huile vierge et huile d’olive
-’’
-’’
 
 uniquement pour graisses
 
 uniquement pour gelée royale sous forme de comprimés et
 pollen sous forme de comprimés
 
-uniquement pour blanc d’œuf; seul ou somme de E 520, 521,
-522 et 523; exprimée en aluminium
-’’
-’’
-’’
-uniquement pour blanc d’oeuf déshydraté et blanc d’œuf
-pasteurisé
-
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-Succédanés de lait et de
-crème
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+Succédanés de lait
+et de crème
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+
+''
+''
+''
 08.02
 
-85
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+87
 
-311
-312
-319
-320
+''
+''
+''
+''
+''
+''
+''
+''
+
 321
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+
+162
+163
+171
+
+BPF
+BPF
+BPF
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+Chlorophylles, chlorophyllines
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Charbon végétal
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Rouge de betterave
+Anthocyanes
+Dioxyde de titane
 
 140
 150a
@@ -13102,11 +13291,51 @@ crème
 150d
 153
 160a
+160c
+
+BPF
+BPF
+BPF
+BPF
+
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Riboflavines
 
 –
 –
 –
 101
+
+10 mg/kg
+
+30 g/l
+BPF
+BPF
+BPF
+BPF
+10 g/l
+BPF
+
+100 mg/kg
+
+Quantité maximale
+
+Diméthylpolysiloxane
+
+Lécithines
+Acide citrique
+Citrates de sodium
+Citrates de potassium
+Citrates de calcium
+Mono- et diglycérides d’acides gras
+Esters citriques des mono- et
+diglycérides d’acides gras
+
+Butylhydroxytoluène
+
+Additif
 
 900
 
@@ -13124,79 +13353,19 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-100 mg/kg
+''
+''
+''
 
-Quantité maximale
+uniquement pour blanchisseurs de boissons
 
-Chlorophylles, chlorophyllines
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Charbon végétal
-Carotènes
+''
+''
+''
+''
+''
+''
 
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Riboflavines
-
-Diméthylpolysiloxane
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-BPF
-BPF
-
-10 mg/kg
-
-Lécithines
-30 g/l
-Acide citrique
-BPF
-Citrates de sodium
-BPF
-Citrates de potassium
-BPF
-Citrates de calcium
-BPF
-Mono- et diglycérides d’acides gras
-10 g/l
-Esters citriques des mono- et diglycérides BPF
-d’acides gras
-
-Gallate d’octyle
-Gallate de dodécyle
-butylhydroquinone tertiaire
-Butylhydoxyanisol
-Butylhydroxytoluène
-
-Additif
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-E 321, la règle de la proportionnalité doit être appliquée
-’’
-’’
-’’
-’’
 uniquement pour produits pour la fabrication professionnelle
 de denrées traitées par la chaleur, huiles destinées à la friture
 (excepté huile de grignons d’olive), graisses destinées à la
@@ -13204,167 +13373,153 @@ friture, huile de poisson, saindoux et graisses de boeuf, de
 volaille et de mouton; en combinaison avec E 310, 311, 312,
 319 et 320, la règle de la proportionnalité doit être appliquée
 sauf huile vierge et huile d’olive
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 uniquement pour produits spécifiquement destinés à la
 cuisson ou à la friture ou à la préparation de sauces
 (sauf huile vierge et huile d’olive)
 uniquement pour huiles et matières grasses destinées à la
 friture
 uniquement pour huiles et graisses aromatisées
-’’
-’’
+''
+''
 uniquement pour blanchisseurs de boissons
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-86
+''
 
-160c
+''
 
-’’
+88
 
-’’
+172
+338
 
-’’
+''
+''
 
-’’
+''
+''
+
+''
+
+341
+
+''
+
+''
 
 340
 
-’’
+''
 
-’’
+''
 
 339
 
-’’
+''
 
-’’
-
-162
-163
-171
-172
-338
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Quantité maximale
+''
 
-’’
+Phosphates de calcium
 
-’’
+''
+
+''
 
 Phosphates de potassium
 
-’’
+''
 
-’’
+''
 
 Phosphates de sodium
 
-’’
+''
 
-’’
+''
 
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
-50 g/kg
-
-30 g/kg
-
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Rouge de bettrave
-BPF
-Anthocyanes
-BPF
-Dioxyde de titane
-BPF
 Oxydes et hydroxydes de fer
-BPF
 Acide orthophosphorique
-5 g/kg
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-sauf blanchisseurs de boissons et blanchisseurs de boissons
-pour distributeurs automatiques; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour blanchisseurs de boissons; seul ou somme
-de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-uniquement pour blanchisseurs de boissons pour distributeurs
-automatiques; seul ou somme de E 338, 339, 340, 341, 343,
+30 g/kg
 
-’’
-’’
-’’
-’’
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+BPF
+5 g/kg
+
+Quantité maximale
+
+''
 sauf blanchisseurs de boissons et blanchisseurs de boissons
 pour distributeurs automatiques; seul ou somme de E 338,
 339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
@@ -13383,92 +13538,105 @@ P2O5
 uniquement pour blanchisseurs de boissons pour distributeurs
 automatiques; seul ou somme de E 338, 339, 340, 341, 343,
 450, 451 et 452; exprimée en P2O5
-
-uniquement pour blanchisseurs de boissons
+sauf blanchisseurs de boissons et blanchisseurs de boissons
+pour distributeurs automatiques; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour blanchisseurs de boissons; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+uniquement pour blanchisseurs de boissons pour distributeurs
+automatiques; seul ou somme de E 338, 339, 340, 341, 343,
+450, 451 et 452; exprimée en P2O5
+sauf blanchisseurs de boissons et blanchisseurs de boissons
+pour distributeurs automatiques; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour blanchisseurs de boissons; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-87
+''
 
-341
+''
 
-’’
+89
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+451
+
+''
+
+''
+
+450
 
 436
-450
 
 435
 
-433
 434
+
+433
 
 432
 
-’’
+''
 
-’’
+''
 
 343
-
-’’
-
-’’
 
 No E
 
@@ -13476,55 +13644,62 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-50 g/kg
+Triphosphates
 
-30 g/kg
+''
 
-5 g/kg
+''
 
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
-Quantité maximale
-
-’’
-
-’’
-
-50 g/kg
-
-30 g/kg
-
-Monolaurate de polyoxyéthylène sorbi- 5 g/kg
-tane
-Monooléate de polyoxyéthylène sorbitane 5 g/kg
-Monopalmitate de polyoxyéthylène
-5 g/kg
+Monolaurate de polyoxyéthylène
 sorbitane
-Monostéarate de polyoxyéthylène sorbi- 5 g/kg
-tane
-Tristéarate de polyoxyéthylène sorbitane 5 g/kg
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
 Diphosphates
-5 g/kg
 
-’’
+''
 
-’’
+''
 
 Phosphates de magnésium
 
-’’
-
-’’
-
-Phosphates de calcium
+''
 
 Additif
 
-’’
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+Quantité maximale
+
 sauf blanchisseurs de boissons et blanchisseurs de boissons
 pour distributeurs automatiques; seul ou somme de E 338,
 339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
@@ -13532,19 +13707,20 @@ uniquement pour blanchisseurs de boissons; seul ou somme
 de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
 uniquement pour blanchisseurs de boissons pour distributeurs
-
-’’
-
-’’
-’’
-
+automatiques; seul ou somme de E 338, 339, 340, 341, 343,
 450, 451 et 452; exprimée en P2O5
 sauf blanchisseurs de boissons et blanchisseurs de boissons
 pour distributeurs automatiques; seul ou somme de E 338,
 339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour blanchisseurs de boissons; seul ou somme
-de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
+
+''
+
+''
+
+''
+
+''
+
 uniquement pour blanchisseurs de boissons pour distributeurs
 automatiques; seul ou somme de E 338, 339, 340, 341, 343,
 450, 451 et 452; exprimée en P2O5
@@ -13563,152 +13739,101 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
+''
 
-88
+90
 
-451
+''
 
-’’
+''
 
-’’
+''
 
-’’
+482
+491
+492
+493
+
+''
 481
 
-’’
+''
 
 473
-’’
+''
 474
-’’
+''
 475
-’’
+''
 477
 
 468
 
-’’
+''
 
-’’
+''
 
 452
 
-’’
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
-
-’’
-Stéaroyl-2-lactylate de sodium
-
-’’
-
-Carboxyméthylcellulose de sodium
-réticulée
-Sucroesters d’acides gras
-’’
-Sucroglycérides
-’’
-Esters polyglycériques d’acides gras
-’’
-Esters du propylène glycol d’acides gras
-
-’’
-
-’’
-
-Polyphosphates
-
-’’
-
-’’
-
-Triphosphates
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-1 g/kg
-3 g/kg
-
-5 g/kg
-
-5 g/kg
-20 g/kg
-5 g/kg
-20 g/kg
-5 g/kg
-500 mg/kg
-30 g/kg
-
-5 g/kg
-
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
-50 g/kg
-
-30 g/kg
-
-5 g/kg
-
-Quantité maximale
 
 sauf blanchisseurs de boissons
 uniquement pour blanchisseurs de boissons
@@ -13722,12 +13847,44 @@ sauf blanchisseurs de boissons et nappages fouettés pour
 desserts (autres que la crème)
 uniquement pour blanchisseurs de boissons
 uniquement pour blanchisseurs de boissons; seul ou somme
+de E 481 et 482
+''
+seul ou somme de E 491, 492, 493, 494 et 495
+''
+''
 
-automatiques; seul ou somme de E 338, 339, 340, 341, 343,
-450, 451 et 452; exprimée en P2O5
-sauf blanchisseurs de boissons et blanchisseurs de boissons
-pour distributeurs automatiques; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+5 g/kg
+20 g/kg
+5 g/kg
+20 g/kg
+5 g/kg
+500 mg/kg
+30 g/kg
+
+1 g/kg
+3 g/kg
+3 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+
+Stéaroyl-2-lactylate de calcium
+Monostéarate de sorbitane
+Tristéarate de sorbitane
+Monolaurate de sorbitane
+
+5 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
 uniquement pour blanchisseurs de boissons; seul ou somme
 de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
@@ -13749,117 +13906,146 @@ Remarques
 
 817.022.31
 
-’’
+30 g/kg
 
-’’
+Quantité maximale
 
-89
+''
+Stéaroyl-2-lactylate de sodium
 
-’’
+''
 
-200
+Carboxyméthylcellulose de sodium
+réticulée
+Sucroesters d’acides gras
+''
+Sucroglycérides
+''
+Esters polyglycériques d’acides gras
+''
+Esters du propylène glycol d’acides gras
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+Polyphosphates
 
-’’
+''
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+''
+
+''
+
+''
+
+''
+
+91
+
+''
+
+202
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
 552
 Silicate de calcium
-’’
+''
 553a
 Silicates de magnésium
-’’
+''
 553b
 Talc
-’’
+''
 554
 Silicate alumino-sodique
-’’
+''
 555
 Silicate alumino-potassique
-’’
+''
 556
 Silicate alumino-calcique
-’’
+''
 559
 Silicate d’aluminium
-’’
 –
 tous les additifs selon annexe 3
-’’
+''
+''
 –
 Préparations aromatisantes
-’’
+''
 –
 Arômes naturels
-’’
 –
 Arômes id. aux naturels
+''
 Margarine, minarine, matières grasses à tartiner
-Margarine, toute teneur 100
 Curcumine
+Margarine, toute teneur 100
 en matière grasse, minarine, matières grasses à
 tartiner
-’’
+''
 160a
 Carotènes
-’’
+''
 160b
 Annatto, bixine, norbixine
+''
+200
+Acide sorbique
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 09
 09.01
 
-’’
+''
 
-Acide sorbique
+Sorbate de potassium
 
-Stéaroyl-2-lactylate de calcium
-Monostéarate de sorbitane
-Tristéarate de sorbitane
-Monolaurate de sorbitane
+''
+
 Monooléate de sorbitane
 Monopalmitate de sorbitane
 Dioxyde de silicium
 
-482
-491
-492
-493
 494
 495
 551
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
 Additif
 
@@ -13873,8 +14059,11 @@ Ordonnance sur les additifs
 
 1 g/kg
 
+2 g/kg
+
 BPF
 10 mg/kg
+1 g/kg
 
 BPF
 
@@ -13890,10 +14079,6 @@ BPF
 10 g/kg
 10 g/kg
 
-3 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
 5 g/kg
 5 g/kg
 10 g/kg
@@ -13905,95 +14090,107 @@ plus; seul ou somme de E 200, 202 et 203; exprimée en acide
 libre
 uniquement si la teneur en matière grasse est inférieure à
 60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre
+uniquement si la teneur en matière grasse est de 60 % ou
+plus; seul ou somme de E 200, 202 et 203; exprimée en acide
+libre
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre
 
-de E 481 et 482
-’’
-seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
 uniquement pour blanchisseurs de boissons; seul ou somme
 de E 551, 552, 553a, 553b, 554, 555, 556 et 559
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-90
+''
 
-202
+''
+''
+''
 
-’’
+92
 
-’’
+203
+
+''
+
+''
+
+451
+452
+473
+
+450
 
 436
-450
 
 435
 
-433
 434
+
+433
 
 405
 432
@@ -14007,28 +14204,59 @@ Remarques
 
 338
 
-’’
-
-203
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
+
+Triphosphates
+Polyphosphates
+Sucroesters d’acides gras
+
+5 g/kg
+5 g/kg
+10 g/kg
+
+5 g/kg
+
+10 g/kg
+
+10 g/kg
+
+10 g/kg
+
+10 g/kg
+
+3 g/kg
+10 g/kg
 
 5 g/kg
 5 g/kg
 5 g/kg
 100 mg/kg
 
-5 g/kg
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+EDTA de calcium disodium
+
+Alginate de propane-1,2-diol
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
 
 5 g/kg
 
-2 g/kg
-
-1 g/kg
+5 g/kg
 
 2 g/kg
 
@@ -14036,60 +14264,36 @@ Chiffre Denrée alimentaire
 
 Quantité maximale
 
-Monostéarate de polyoxyéthylène
-10 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 10 g/kg
-Diphosphates
-5 g/kg
-
-Alginate de propane-1,2-diol
-3 g/kg
-Monolaurate de polyoxyéthylène sorbi- 10 g/kg
-tane
-Monooléate de polyoxyéthylène sorbitane 10 g/kg
-Monopalmitate de polyoxyéthylène
-10 g/kg
-sorbitane
-
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-EDTA de calcium disodium
-
 Phosphates de sodium
 
 Acide orthophosphorique
 
-’’
+''
 
 Sorbate de calcium
-
-’’
-
-Sorbate de potassium
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-’’
 uniquement pour matières grasses à tartiner; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+''
+''
+uniquement pour produits destinés à la cuisson; seul ou
+somme de E 473 et 474
 
-’’
+''
+
+''
+
+''
 
 uniquement pour les produits spécifiquement destinés à la
 cuisson; seul ou somme de E 432, 433, 434, 435 et 436
-’’
-’’
+''
 
-acide libre
-uniquement si la teneur en matière grasse est de 60 % ou
-plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre
-uniquement si la teneur en matière grasse est inférieure à
-60 %; seul ou somme de E 200, 202 et 203; exprimée en
-acide libre
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 200, 202 et 203; exprimée en acide
 libre
@@ -14101,9 +14305,9 @@ seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 uniquement pour matières grasses à tartiner; seul ou somme
 de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-’’
-’’
-’’
+''
+''
+''
 uniquement si la teneur en matière grasse est au max. de
 41 %; sauf matières grasses laitières à tartiner
 
@@ -14111,87 +14315,97 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
+''
 –
-’’
+''
 –
-’’
 –
-’’
+''
+''
 –
 Mayonnaise, sauce à salade
 Mayonnaise, mayonnaise 100
 à salade, sauce à salade
-’’
+''
 101
-’’
+''
 102
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 10
 10.01
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-91
+93
 
-’’
-’’
+''
+''
 
-451
-452
-473
+474
+475
+476
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
 104
 110
 120
+122
+124
+129
+131
+132
+133
 
 477
 479b
@@ -14204,26 +14418,33 @@ Mayonnaise, mayonnaise 100
 495
 959
 
-474
-475
-476
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+BPF
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+
 Jaune de quinoléine
 Jaune orangé S
 Cochenille
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-
-BPF
-500 mg/kg
+Azorubine
+Ponceau 4R
+Rouge allura AC
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
 
 500 mg/kg
 
@@ -14250,10 +14471,6 @@ BPF
 10 g/kg
 5 g/kg
 4 g/kg
-
-5 g/kg
-5 g/kg
-10 g/kg
 
 Quantité maximale
 
@@ -14277,17 +14494,19 @@ Sucroglycérides
 Esters polyglycériques d’acides gras
 Polyricinoléate de polyglycérol
 
-Triphosphates
-Polyphosphates
-Sucroesters d’acides gras
-
 Additif
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -14297,107 +14516,83 @@ uniquement si la teneur en matière grasse est au max. de
 uniquement pour produits destinés à la cuisson
 uniquement pour produits pour friture
 seul ou somme de E 481 et 482
-’’
+''
 seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement comme exhausteur de saveur; sauf matières
 grasses laitières à tartiner
 
-de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-’’
-’’
-uniquement pour produits destinés à la cuisson; seul ou
-somme de E 473 et 474
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-92
+94
 
-122
-124
-129
-131
-132
-133
 140
 141
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
 160e
 160f
@@ -14429,43 +14624,20 @@ No E
 
 Chiffre Denrée alimentaire
 
-Quantité maximale
-
-BPF
-500 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-500 mg/kg
-
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
 Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-500 mg/kg
 
 Charbon végétal
 Brun HT
@@ -14476,36 +14648,56 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-Azorubine
-500 mg/kg
-Ponceau 4R
-500 mg/kg
-Rouge allura AC
-500 mg/kg
-Bleu patenté V
-500 mg/kg
-Indigotine
-500 mg/kg
-Bleu brillant FCF
-500 mg/kg
 Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
 Vert S
-500 mg/kg
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-uniquement si la teneur en matière grasse est inférieure à 60
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+500 mg/kg
+
+BPF
+BPF
+
+BPF
+500 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+500 mg/kg
+
+500 mg/kg
+
+BPF
+BPF
+
+Quantité maximale
+
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre; si E 210–213 sont utilisés en mélange, la somme
+ne doit pas dépasser 2 g/kg
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -14515,71 +14707,64 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-’’
-’’
-’’
-’’
-’’
-’’
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-93
+95
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
 211
 
-’’
+''
 
 210
 
-’’
+''
 
 203
 
-’’
+''
 
 202
 
@@ -14589,23 +14774,23 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+''
 
 Benzoate de sodium
 
-’’
+''
 
 Acide benzoïque
 
-’’
+''
 
 Sorbate de calcium
 
-’’
+''
 
 Sorbate de potassium
 
-’’
+''
 
 Additif
 
@@ -14629,108 +14814,108 @@ Additif
 
 Quantité maximale
 
-%; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre; si E 210-213 sont utilisés en mélange, la somme ne doit
-pas dépasser 2 g/kg
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre; si E 210-213 sont utilisés en mélange, la somme ne doit
-pas dépasser 1 g/kg
-uniquement si la teneur en matière grasse est inférieure à 60
-%; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre; si E 210-213 sont utilisés en mélange, la somme ne doit
-pas dépasser 2 g/kg
+libre; si E 210–213 sont utilisés en mélange, la somme ne
+doit pas dépasser 1 g/kg
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre; si E 210–213 sont utilisés en mélange, la somme
+ne doit pas dépasser 2 g/kg
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre; si E 210-213 sont utilisés en mélange, la somme ne doit
-pas dépasser 1 g/kg
-uniquement si la teneur en matière grasse est inférieure à 60
-%; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre; si E 210-213 sont utilisés en mélange, la somme ne doit
-pas dépasser 2 g/kg
+libre; si E 210–213 sont utilisés en mélange, la somme ne
+doit pas dépasser 1 g/kg
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre; si E 210–213 sont utilisés en mélange, la somme
+ne doit pas dépasser 2 g/kg
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre; si E 210-213 sont utilisés en mélange, la somme ne doit
-pas dépasser 1 g/kg
-uniquement si la teneur en matière grasse est inférieure à 60
-%; seul ou somme de E 210, 211, 212 et 213; exprimée en
+libre; si E 210–213 sont utilisés en mélange, la somme ne
+doit pas dépasser 1 g/kg
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 210, 211, 212 et 213; exprimée en
 acide libre
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 210, 211, 212 et 213; exprimée en
 acide libre
-uniquement si la teneur en matière grasse est inférieure à 60
-%; seul ou somme de E 210, 211, 212 et 213; exprimée en
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 210, 211, 212 et 213; exprimée en
 acide libre
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 210, 211, 212 et 213; exprimée en
+acide libre
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-94
+96
 
 212
 
-’’
+''
 
-’’
+''
 
-432
+433
 
 339
 340
@@ -14742,6 +14927,7 @@ Remarques
 420
 421
 426
+432
 
 311
 312
@@ -14751,15 +14937,52 @@ Remarques
 
 310
 
-’’
+''
 
 213
 
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
+
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+EDTA de calcium disodium
+Alginate de propane-1,2-diol
+Gomme karaya
+Sorbitol, sirop de sorbitol
+Mannitol
+Hémicellulose de soja
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+Acide orthophosphorique
+
+Gallate de propyle
+
+''
+
+Benzoate de calcium
+
+''
+
+Benzoate de potassium
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+5 g/kg
 
 5 g/kg
 5 g/kg
@@ -14773,8 +14996,6 @@ BPF
 30 g/kg
 5 g/kg
 
-Monolaurate de polyoxyéthylène
-
 200 mg/kg
 200 mg/kg
 200 mg/kg
@@ -14793,142 +15014,112 @@ Monolaurate de polyoxyéthylène
 
 Quantité maximale
 
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-EDTA de calcium disodium
-Alginate de propane-1,2-diol
-Gomme karaya
-Sorbitol, sirop de sorbitol
-Mannitol
-Hémicellulose de soja
-
-Gallate d’octyle
-Gallate de dodécyle
-butylhydroquinone tertiaire
-Butylhydoxyanisol
-Acide orthophosphorique
-
-Gallate de propyle
-
-’’
-
-Benzoate de calcium
-
-’’
-
-Benzoate de potassium
-
-Additif
-
-Denrées alimentaires et divers objets usuels
+''
 
 seul ou somme de E 432, 433, 434, 435 et 436
 
-uniquement si la teneur en matière grasse est inférieure à 60
-%; seul ou somme de E 210, 211, 212 et 213; exprimée en
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 210, 211, 212 et 213; exprimée en
+acide libre
+uniquement si la teneur en matière grasse est de 60 % ou
+plus; seul ou somme de E 210, 211, 212 et 213; exprimée en
+acide libre
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 210, 211, 212 et 213; exprimée en
 acide libre
 uniquement si la teneur en matière grasse est de 60 % ou
 plus; seul ou somme de E 210, 211, 212 et 213; exprimée en
 acide libre
 seul ou somme de E 310, 311, 312, 319 et 320; rapportée à la
 matière grasse
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-
-acide libre
-uniquement si la teneur en matière grasse est inférieure à 60
-%; seul ou somme de E 210, 211, 212 et 213; exprimée en
-acide libre
-uniquement si la teneur en matière grasse est de 60 % ou
-plus; seul ou somme de E 210, 211, 212 et 213; exprimée en
-acide libre
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-95
+''
 
-433
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+97
+
 434
 
-’’
-’’
+''
 
-’’
-’’
+''
 
 451
 452
@@ -14955,9 +15146,11 @@ Remarques
 –
 –
 –
+–
+
+450
 
 436
-450
 
 435
 
@@ -14966,8 +15159,6 @@ No E
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
-
-Quantité maximale
 
 Triphosphates
 Polyphosphates
@@ -14994,6 +15185,19 @@ Erythritol
 tous les additifs selon annexe 3
 Préparations aromatisantes
 Arômes naturels
+Arômes id. aux naturels
+
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
+
+Additif
+
+BPF
 BPF
 BPF
 
@@ -15020,80 +15224,77 @@ BPF
 BPF
 BPF
 
-sorbitane
-Monooléate de polyoxyéthylène sorbitane 5 g/kg
-Monopalmitate de polyoxyéthylène
-5 g/kg
-sorbitane
-Monostéarate de polyoxyéthylène
-5 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 5 g/kg
-Diphosphates
 5 g/kg
 
-Additif
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+Quantité maximale
 
 uniquement pour sauces à salade
-’’
+''
+''
 
-’’
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
+''
+''
 seul ou somme de E 473 et 474
-’’
+''
 émulsion lipidique
 uniquement pour sauces à salade
 seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
+
+''
 
 Remarques
 
 817.022.31
 
-96
+98
 
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
 11
 11.01
 
@@ -15107,211 +15308,172 @@ Remarques
 
 817.022.31
 
-’’
-–
-Arômes id. aux naturels
-BPF
-’’
-’’
+''
 –
 Arômes de transformation
 BPF
-’’
-’’
+''
+''
 –
 Arômes de fumée
 BPF
-’’
+''
 Extrait de viande, condiment, bouillon de viande, consommé de viande, bouillon de poisson, bouillon, gelée de viande, potages et sauces
-Condiment, condiment en 101
 Riboflavines
 BPF
+Condiment, condiment en 101
 poudre, mélanges de
 condiments
-’’
+BPF
+''
 140
 Chlorophylles, chlorophyllines
-BPF
-’’
+''
 141
 Complexes cuivriques de chlorophylles BPF
 et de chlorophyllines
-’’
+''
 150a
 Caramel ordinaire
 BPF
-’’
+BPF
+''
 150b
 Caramel de sulfite caustique
-BPF
-’’
+''
 150c
 Caramel ammoniacal
 BPF
-’’
-150d
 Caramel au sulfite d’ammonium
 BPF
-’’
+''
+150d
+''
 153
 Charbon végétal
 BPF
-’’
+''
 160a
 Carotènes
 BPF
-’’
+BPF
+''
 160c
 Extrait de paprika, capsanthéine,
-BPF
 capsorubine
-’’
+''
 162
-Rouge de bettrave
+Rouge de betterave
 BPF
-’’
+BPF
+''
 163
 Anthocyanes
-BPF
-’’
+''
 170
 Carbonate de calcium
 BPF
-’’
+''
 171
 Dioxyde de titane
 BPF
-’’
+BPF
+''
 172
 Oxydes et hydroxydes de fer
-BPF
-’’
+''
 310
 Gallate de propyle
 200 mg/kg
 seul ou somme de E 310, 311, 312, 319 et 320; rapportée à la
 matière grasse
-’’
+200 mg/kg
+''
+''
 311
 Gallate d’octyle
-200 mg/kg
-’’
-’’
+''
 312
 Gallate de dodécyle
 200 mg/kg
-’’
-’’
+''
+''
 319
-butylhydroquinone tertiaire
+Butylhydroquinone tertiaire
 200 mg/kg
-’’
-’’
+''
+200 mg/kg
+''
+''
 320
 Butylhydoxyanisol
-200 mg/kg
-’’
-’’
+''
 551
 Dioxyde de silicium
 30 g/kg
 seul ou somme de E 551, 552, 553a, 553b, 554, 555, 556 et
 559
-’’
+''
+''
 552
 Silicate de calcium
 30 g/kg
-’’
-’’
+''
 553a
 Silicates de magnésium
 30 g/kg
-’’
-’’
+''
+''
 553b
 Talc
 30 g/kg
-’’
+''
+30 g/kg
+''
+''
+554
+Silicate alumino-sodique
 
 Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
-’’
-’’
-’’
-’’
-Bouillon de viande,
-consommé de viande,
-bouillon de poisson,
-bouillon et potages
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-
-’’
-’’
-’’
-’’
-11.02
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-97
-
-’’
-’’
-
-554
-555
-556
-559
-–
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
+99
 
 150a
+150b
 
 142
+
+Caramel ordinaire
+Caramel de sulfite caustique
+
+BPF
+BPF
+
+50 mg/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+
+''
 
 104
 110
@@ -15324,23 +15486,6 @@ bouillon et potages
 133
 140
 141
-
-101
-102
-
-–
-–
-–
-–
-100
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Caramel ordinaire
 
 Jaune de quinoléine
 Jaune orangé S
@@ -15356,8 +15501,50 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+BPF
+50 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+50 mg/kg
+
+30 g/kg
+30 g/kg
+30 g/kg
+
+Quantité maximale
+
 Riboflavines
 Tartrazine
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+101
+102
 
 Préparations aromatisantes
 Arômes naturels
@@ -15365,45 +15552,59 @@ Arômes id. aux naturels
 Arômes de transformation
 Curcumine
 
-Silicate alumino-sodique
+–
+–
+–
+–
+100
+
+''
+''
+''
+''
+Bouillon de viande,
+consommé de viande,
+bouillon de poisson,
+bouillon et potages
+''
+''
+
+''
+''
+''
+''
+11.02
+
+''
+''
+
 Silicate alumino-potassique
 Silicate alumino-calcique
 Silicate d’aluminium
 tous les additifs selon annexe 3
 
+555
+556
+559
+–
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
 Additif
 
-BPF
+No E
 
-50 mg/kg
+Chiffre Denrée alimentaire
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-
-BPF
-50 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-50 mg/kg
-
-30 g/kg
-30 g/kg
-30 g/kg
-30 g/kg
-
-Quantité maximale
+Ordonnance sur les additifs
 
 uniquement pour soupes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
@@ -15412,24 +15613,23 @@ uniquement pour soupes; seul ou somme de E 100, 102, 104,
 uniquement pour soupes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 uniquement pour soupes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
 
-’’
-’’
-’’
-’’
+''
+''
+''
 E 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631,
 632, 633, 634 et 635 avec BPF
 
@@ -15437,74 +15637,71 @@ Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+100
 
-’’
-’’
-’’
-’’
-’’
-’’
-
-98
-
-150b
 150c
 150d
 151
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
 202
 203
@@ -15512,8 +15709,7 @@ Remarques
 211
 212
 213
-
-200
+310
 
 160e
 160f
@@ -15523,6 +15719,7 @@ Remarques
 170
 171
 172
+200
 
 160d
 
@@ -15542,17 +15739,17 @@ Acide benzoïque
 Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
-
-Acide sorbique
+Gallate de propyle
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
+Acide sorbique
 
 Carotènes
 Extrait de paprika, capsanthéine,
@@ -15562,7 +15759,6 @@ Lycopène
 Charbon végétal
 Brun HT
 
-Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
@@ -15577,19 +15773,19 @@ Denrées alimentaires et divers objets usuels
 500 mg/l
 500 mg/l
 500 mg/l
+200 mg/kg
 
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
 500 mg/l
 
 50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-
-50 mg/kg
 
 BPF
 BPF
@@ -15597,7 +15793,6 @@ BPF
 BPF
 50 mg/kg
 
-BPF
 BPF
 BPF
 50 mg/kg
@@ -15607,19 +15802,21 @@ Quantité maximale
 uniquement pour produits liquides, sauf comme conserves;
 seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+uniquement pour produits secs; seul ou somme de E 310,
+311, 312, 319 et 320; rapportée à la matière grasse
 
 uniquement pour soupes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 uniquement pour soupes; seul ou somme de E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
@@ -15633,79 +15830,81 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Gelée de viande
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-11.03
+''
 
-99
+''
 
-310
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+101
 
-’’
+311
+312
+319
+320
+338
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
 
 451
 452
@@ -15717,15 +15916,16 @@ Gelée de viande
 –
 –
 –
-101
+
+450
 
 436
-450
 
 435
 
-433
 434
+
+433
 
 339
 340
@@ -15734,27 +15934,11 @@ Gelée de viande
 363
 432
 
-311
-312
-319
-320
-338
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-3 g/kg
-
-200 mg/kg
-
-Quantité maximale
 
 Triphosphates
 Polyphosphates
@@ -15766,8 +15950,32 @@ Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
 Arômes de transformation
-Riboflavines
-BPF
+
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Acide succinique
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
+
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+Acide orthophosphorique
+
+Additif
+
 BPF
 BPF
 BPF
@@ -15779,147 +15987,144 @@ BPF
 2 g/kg
 10 mg/kg
 
-Phosphates de sodium
 3 g/kg
-Phosphates de potassium
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
 3 g/kg
-Phosphates de calcium
 3 g/kg
-Phosphates de magnésium
 3 g/kg
-Acide succinique
+3 g/kg
 5 g/kg
-Monolaurate de polyoxyéthylène
 1 g/kg
-sorbitane
-Monooléate de polyoxyéthylène sorbitane 1 g/kg
-Monopalmitate de polyoxyéthylène
-1 g/kg
-sorbitane
-Monostéarate de polyoxyéthylène
-1 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 1 g/kg
-Diphosphates
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
 3 g/kg
 
-Gallate d’octyle
-Gallate de dodécyle
-butylhydroquinone tertiaire
-Butylhydoxyanisol
-Acide orthophosphorique
+Quantité maximale
 
-Gallate de propyle
-
-Additif
-
-’’
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
+''
+''
 seul ou somme de E 473 et 474
-’’
+''
 
-’’
+''
+
+''
+
+''
 
 uniquement pour soupes; seul ou somme de E 432, 433, 434,
 435 et 436
-’’
-’’
+''
 
-uniquement pour produits secs; seul ou somme de E 310,
-311, 312, 319 et 320; rapportée à la matière grasse
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+150a
+150b
+150c
+150d
+153
+160a
+160c
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
 Sauces, sauce de soja
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 11.04
 
-’’
-’’
+''
 
-100
+102
 
+101
 140
 141
 
-’’
-’’
-
-’’
-’’
+11.03 Gelée de viande
+''
+''
+''
+''
 
 101
-102
 
 211
 212
@@ -15941,20 +16146,11 @@ Sauces, sauce de soja
 203
 210
 
-150a
-150b
-150c
-150d
-153
-160a
-160c
-
 No E
 
 Chiffre Denrée alimentaire
 
 Riboflavines
-Tartrazine
 
 Benzoate de sodium
 Benzoate de potassium
@@ -15966,6 +16162,7 @@ Arômes id. aux naturels
 Arômes de transformation
 Curcumine
 
+Riboflavines
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
@@ -15977,7 +16174,7 @@ Charbon végétal
 Carotènes
 Extrait de paprika, capsanthéine,
 capsorubine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
@@ -15992,7 +16189,6 @@ Additif
 Denrées alimentaires et divers objets usuels
 
 BPF
-500 mg/kg
 
 BPF
 BPF
@@ -16022,6 +16218,7 @@ BPF
 BPF
 BPF
 
+BPF
 BPF
 BPF
 
@@ -16031,92 +16228,79 @@ sauf sauce à base de tomates; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 sauf sauce à base de tomates
-sauf sauce à base de tomates; seul ou somme de E 100, 102,
 
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 seul ou somme de E 210, 211, 212 et 213; exprimée en acide
 libre
-’’
-’’
-’’
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-101
+103
 
-104
-110
-120
-122
-124
-129
-131
-132
-133
-140
-141
+102
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-160d
+''
 
 160a
 160c
@@ -16132,6 +16316,18 @@ Remarques
 
 142
 
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
+141
+
 No E
 
 Chiffre Denrée alimentaire
@@ -16141,7 +16337,6 @@ Ordonnance sur les additifs
 Carotènes
 Extrait de paprika, capsanthéine,
 capsorubine
-Lycopène
 
 Charbon végétal
 Brun HT
@@ -16151,6 +16346,18 @@ Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
 
 Jaune de quinoléine
 Jaune orangé S
@@ -16166,10 +16373,6 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
-Additif
-
-500 mg/kg
-
 BPF
 BPF
 
@@ -16185,30 +16388,20 @@ BPF
 500 mg/kg
 
 500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
 
 Quantité maximale
 
-sauf sauce à base de tomates; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
+Tartrazine
+
+Additif
 
 sauf sauce à base de tomates; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 sauf sauce à base de tomates
-’’
-’’
-’’
+''
+''
+''
 sauf sauce à base de tomates; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
@@ -16217,59 +16410,90 @@ sauf sauce à base de tomates; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 sauf sauce à base de tomates
-’’
+''
 
+sauf sauce à base de tomates; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 sauf sauce à base de tomates
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+104
 
-’’
+160d
 
-102
+''
+
+''
+
+203
+
+''
+
+''
+
+202
+
+''
+
+''
 
 160e
 160f
@@ -16281,80 +16505,38 @@ Remarques
 172
 200
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-203
-
-’’
-
-’’
-
-202
-
-’’
-
-’’
-
 No E
 
 Chiffre Denrée alimentaire
 
-’’
-
-’’
-
 Sorbate de calcium
 
-’’
+''
 
-’’
+''
 
 Sorbate de potassium
 
-’’
+''
 
-’’
+''
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
+Lycopène
+
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-1 g/kg
-
-1 g/kg
-
 2 g/kg
 
 1 g/kg
@@ -16376,127 +16558,119 @@ BPF
 BPF
 BPF
 2 g/kg
+
+500 mg/kg
 
 Quantité maximale
 
-uniquement pour sauces non émulsionnées; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour sauces émulsionnées dont la teneur en
-matière grasse est inférieure à 60 %; seul ou somme de
-E 200, 202 et 203; exprimée en acide libre
-uniquement pour sauces émulsionnées dont la teneur en
-matière grasse est d’au moins 60 %; seul ou somme de
-E 200, 202 et 203; exprimée en acide libre
-uniquement pour sauces non émulsionnées; seul ou somme
-de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour sauces émulsionnées dont la teneur en
-matière grasse est inférieure à 60 %; seul ou somme de
-E 200, 202 et 203; exprimée en acide libre
-uniquement pour sauces émulsionnées dont la teneur en
-matière grasse est d’au moins 60 %; seul ou somme de
-E 200, 202 et 203; exprimée en acide libre
-uniquement pour sauces non émulsionnées; seul ou somme
-
-’’
-’’
-’’
+sauf sauce à base de tomates; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+''
+''
+''
 sauf sauce à base de tomates
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour sauces émulsionnées dont la teneur en
 matière grasse est inférieure à 60 %; seul ou somme de
 E 200, 202 et 203; exprimée en acide libre
 uniquement pour sauces émulsionnées dont la teneur en
 matière grasse est d’au moins 60 %; seul ou somme de
+E 200, 202 et 203; exprimée en acide libre
+uniquement pour sauces non émulsionnées; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour sauces émulsionnées dont la teneur en
+matière grasse est inférieure à 60 %; seul ou somme de
+E 200, 202 et 203; exprimée en acide libre
+uniquement pour sauces émulsionnées dont la teneur en
+matière grasse est d’au moins 60 %; seul ou somme de
+E 200, 202 et 203; exprimée en acide libre
+uniquement pour sauces non émulsionnées; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour sauces émulsionnées dont la teneur en
+matière grasse est inférieure à 60 %; seul ou somme de
 E 200, 202 et 203; exprimée en acide libre
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-103
+''
 
-210
-211
-212
-213
-310
+''
 
-’’
-’’
-’’
-’’
-’’
+105
 
-’’
-’’
-’’
-’’
-’’
+''
 
-436
-450
+''
 
-435
+''
+
+434
 
 433
-434
 
 339
 340
@@ -16516,63 +16690,40 @@ Remarques
 320
 338
 
+210
+211
+212
+213
+310
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-5 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-200 mg/kg
-
-Quantité maximale
-
 Phosphates de sodium
-5 g/kg
 Phosphates de potassium
-5 g/kg
 Phosphates de calcium
-5 g/kg
 Phosphates de magnésium
-5 g/kg
 EDTA de calcium disodium
-75 mg/kg
 Alginate de propane-1,2-diol
-8 g/kg
 Gomme karaya
-10 g/kg
 Sorbitol, sirop de sorbitol
-BPF
 Mannitol
-BPF
 Hémicellulose de soja
-30 g/kg
 Monolaurate de polyoxyéthylène
-5 g/kg
 sorbitane
-Monooléate de polyoxyéthylène sorbitane 5 g/kg
+Monooléate de polyoxyéthylène
+sorbitane
 Monopalmitate de polyoxyéthylène
-5 g/kg
 sorbitane
-Monostéarate de polyoxyéthylène
-5 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 5 g/kg
-Diphosphates
-5 g/kg
 
 Gallate d’octyle
 Gallate de dodécyle
-butylhydroquinone tertiaire
+Butylhydroquinone tertiaire
 Butylhydoxyanisol
 Acide orthophosphorique
 
@@ -16582,154 +16733,211 @@ Benzoate de potassium
 Benzoate de calcium
 Gallate de propyle
 
+''
+
+''
+
 Additif
 
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
+5 g/kg
 
-’’
+5 g/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+75 mg/kg
+8 g/kg
+10 g/kg
+BPF
+BPF
+30 g/kg
+5 g/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+5 g/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+200 mg/kg
+
+1 g/kg
+
+1 g/kg
+
+Quantité maximale
+
+''
 
 uniquement pour sauces émulsionnées
 uniquement pour sauces émulsionnées; seul ou somme de
 E 432, 433, 434, 435 et 436
-’’
-’’
+''
 
 uniquement pour sauces émulsionnées
 
+uniquement pour sauces émulsionnées dont la teneur en
+matière grasse est d’au moins 60 %; seul ou somme de
+E 200, 202 et 203; exprimée en acide libre
+uniquement pour sauces non émulsionnées; seul ou somme
 de E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
 libre
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 seul ou somme de E 310, 311, 312, 319 et 320; rapportée à la
 matière grasse
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour sauces émulsionnées
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-104
+''
+''
+''
+''
 
-’’
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+106
+
+435
+
+''
+
+''
+
 492
-Tristéarate de sorbitane
-’’
 493
-Monolaurate de sorbitane
-’’
 494
-Monooléate de sorbitane
-’’
 495
-Monopalmitate de sorbitane
-’’
 950
-Acésulfame K
-’’
 951
-Aspartame
-’’
 953
-Isomalt
-’’
 954
-Saccharine
-’’
 955
-Sucralose
-’’
 959
-Néohespéridine DC
-’’
 962
-Sel d’aspartame-acésulfame
-’’
 965
-Maltitol, sirop de maltitol
-’’
 966
-Lactitol
-’’
 967
-Xylitol
-’’
 968
-Erythritol
-’’
 –
-tous les additifs selon annexe 3
-’’
 –
-Préparations aromatisantes
-’’
 –
-Arômes naturels
-’’
 –
-Arômes id. aux naturels
-’’
 –
-Arômes de transformation
-Épices, sel comestible, moutarde
-Épices, préparations
-100
-Curcumine
-d’épices
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-12
-12.01
-
-101
-102
 
 491
 
-’’
+451
+452
+473
+474
 
-’’
+450
 
-Riboflavines
-Tartrazine
+436
+
+No E
+
+Chiffre Denrée alimentaire
+
+Tristéarate de sorbitane
+Monolaurate de sorbitane
+Monooléate de sorbitane
+Monopalmitate de sorbitane
+Acésulfame K
+Aspartame
+Isomalt
+Saccharine
+Sucralose
+Néohespéridine DC
+Sel d’aspartame-acésulfame
+Maltitol, sirop de maltitol
+Lactitol
+Xylitol
+Erythritol
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Arômes de transformation
 
 Monostéarate de sorbitane
 
@@ -16738,33 +16946,15 @@ Polyphosphates
 Sucroesters d’acides gras
 Sucroglycérides
 
-451
-452
-473
-474
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
 
 Additif
 
-No E
-
-Chiffre Denrée alimentaire
-
 Denrées alimentaires et divers objets usuels
-
-BPF
-500 mg/kg
-
-500 mg/kg
 
 BPF
 BPF
@@ -16794,68 +16984,70 @@ BPF
 10 g/kg
 10 g/kg
 
-Quantité maximale
+5 g/kg
 
-uniquement pour préparations d’épices; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-uniquement pour préparations d’épices
-uniquement pour préparations d’épices; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+5 g/kg
+
+5 g/kg
+
+Quantité maximale
 
 uniquement pour sauces émulsionnées; seul ou somme de
 E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
 seul ou somme de E 473 et 474
-’’
+''
+
+''
+
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+107
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+153
+155
 
-’’
-’’
+150a
+150b
+150c
+150d
+151
 
-’’
-’’
-
-’’
-
-’’
-
-105
+142
 
 104
 110
@@ -16869,61 +17061,6 @@ Remarques
 140
 141
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-160e
-
-160d
-
-160a
-160c
-
-153
-155
-
-150a
-150b
-150c
-150d
-151
-
-142
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Apocaroténale
-
-Carotènes
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
-
 Charbon végétal
 Brun HT
 
@@ -16932,6 +17069,18 @@ Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
 
 Jaune de quinoléine
 Jaune orangé S
@@ -16947,52 +17096,82 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+BPF
+500 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+500 mg/kg
+
+500 mg/kg
+
+BPF
+500 mg/kg
+
+Riboflavines
+Tartrazine
+
+101
+102
+
+''
+''
+
+Quantité maximale
+
+''
+''
+
 Additif
 
 500 mg/kg
 
-500 mg/kg
+No E
 
-BPF
-BPF
+12
+Épices, sel comestible, moutarde
+100
+Curcumine
+12.01 Épices, préparations
+d’épices
 
-BPF
-500 mg/kg
+Chiffre Denrée alimentaire
 
-BPF
-BPF
-BPF
-BPF
-500 mg/kg
-
-500 mg/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-
-Quantité maximale
-
-uniquement pour préparations d’épices; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-’’
+Ordonnance sur les additifs
 
 uniquement pour préparations d’épices; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
 uniquement pour préparations d’épices
-’’
-’’
-’’
+''
+''
+''
 uniquement pour préparations d’épices; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
@@ -17000,112 +17179,98 @@ uniquement pour préparations d’épices
 uniquement pour préparations d’épices; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
-uniquement pour préparations d’épices
-’’
 
+uniquement pour préparations d’épices; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
 uniquement pour préparations d’épices
-’’
+uniquement pour préparations d’épices; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+uniquement pour préparations d’épices
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-Sel comestible
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-12.02
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-106
+''
+''
+''
+''
+''
+''
+''
 
-160f
-161b
-162
-163
-170
-171
-172
-200
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+108
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+160a
+160c
 
-311
-312
-320
-–
-–
-–
-535
+''
+''
+
+''
+''
 
 221
 222
@@ -17124,17 +17289,21 @@ Sel comestible
 213
 220
 
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
+160d
+
 No E
 
 Chiffre Denrée alimentaire
-
-Gallate d’octyle
-Gallate de dodécyle
-Butylhydoxyanisol
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Ferrocyanure de sodium
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -17145,6 +17314,23 @@ Bisulfite de calcium
 Bisulfite de potassium
 Gallate de propyle
 
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+200 mg/kg
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+150 mg/kg
+
 Sorbate de potassium
 Sorbate de calcium
 Acide benzoïque
@@ -17153,169 +17339,137 @@ Benzoate de potassium
 Benzoate de calcium
 Dioxyde de soufre
 
+uniquement pour préparations d’épices; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+uniquement pour préparations d’épices
+''
+''
+''
+''
+uniquement pour préparations d’épices; seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+''
+''
+''
+''
+''
+''
+uniquement pour gingembre séché; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
+uniquement pour préparations d’épices; seul ou somme de
+E 310, 311, 312 et 320; rapportée à la matière grasse
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/l
+
+uniquement pour préparations d’épices
+''
+
+Remarques
+
+817.022.31
+
+BPF
+BPF
+
+Quantité maximale
+
+Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
+
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-BPF
-BPF
-20 mg/kg
+Arômes de transformation
+Arômes de fumée
+Curcumine
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-200 mg/kg
-
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-150 mg/kg
-
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/l
-
-Quantité maximale
-
-seul ou somme de E 535, 536 et 538; exprimée en ferrocya-
-
-’’
-’’
-uniquement pour préparations d’épices
-’’
-’’
-’’
-’’
-uniquement pour préparations d’épices; seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour gingembre séché; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour préparations d’épices; seul ou somme de
-E 310, 311, 312 et 320; rapportée à la matière grasse
-’’
-’’
-’’
-sauf épices
-
-Remarques
-
-817.022.31
-
-536
-538
 –
-
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-107
+–
+100
 
 101
 102
 
-’’
-’’
+''
+''
+''
+''
+12.03 Moutarde
 
-’’
-’’
+''
+''
 
-150a
-150b
-150c
-150d
-151
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-142
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+109
+
+Arômes naturels
+Arômes id. aux naturels
+
+–
+–
+
+''
+''
 
 104
 110
@@ -17329,30 +17483,22 @@ Remarques
 140
 141
 
-–
-–
-100
+BPF
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+BPF
+BPF
 
-’’
-’’
-’’
-’’
-12.03 Moutarde
-
-–
-–
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
+Riboflavines
+Tartrazine
 
 Jaune de quinoléine
 Jaune orangé S
@@ -17366,174 +17512,192 @@ Bleu brillant FCF
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
-Vert S
 
-Riboflavines
-Tartrazine
+BPF
+BPF
+300 mg/kg
 
-Arômes de transformation
-Arômes de fumée
-Curcumine
+BPF
+BPF
 
-Arômes naturels
-Arômes id. aux naturels
+20 mg/kg
+20 mg/kg
+BPF
 
 Ferrocyanure de potassium
 Ferrocyanure de calcium
 Préparations aromatisantes
 
-Additif
+''
+''
+
+536
+538
+–
+
+''
+''
+''
+
+''
+''
+''
 
 BPF
 BPF
-BPF
-BPF
-300 mg/kg
-
-300 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
-BPF
-
-BPF
-300 mg/kg
-
-BPF
-BPF
-300 mg/kg
-
-BPF
-BPF
-
 20 mg/kg
-20 mg/kg
-BPF
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
 
 Quantité maximale
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydoxyanisol
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Ferrocyanure de sodium
+
+311
+312
+320
+–
+–
+–
+535
+
+''
+''
+''
+''
+''
+''
+Sel comestible
+
+''
+''
+''
+''
+''
+''
+12.02
+
+Additif
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
+''
+''
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-nure de potassium anhydre
-’’
-’’
+seul ou somme de E 535, 536 et 538; exprimée en ferrocyanure de potassium anhydre
+''
+''
 uniquement pour sel comestible additionné d’ingrédients
 particuliers
-’’
-’’
+''
+''
+
+''
+''
+''
+sauf épices
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+110
 
-’’
+142
 
-’’
+''
 
-’’
-
-108
-
-153
-155
-
-’’
-’’
-
-’’
-’’
-
-222
-
-’’
-
-221
-
-’’
+''
 
 202
 203
@@ -17558,17 +17722,18 @@ Remarques
 160a
 160c
 
+153
+155
+
+150a
+150b
+150c
+150d
+151
+
 No E
 
 Chiffre Denrée alimentaire
-
-Bisulfite de sodium
-
-’’
-
-Sulfite de sodium
-
-’’
 
 Sorbate de potassium
 Sorbate de calcium
@@ -17581,7 +17746,7 @@ Dioxyde de soufre
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
@@ -17596,18 +17761,18 @@ Lycopène
 Charbon végétal
 Brun HT
 
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+Vert S
+
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-500 mg/kg
-
-250 mg/kg
-
-500 mg/kg
-
-250 mg/kg
-
 1 g/kg
 1 g/kg
 1 g/kg
@@ -17632,143 +17797,154 @@ BPF
 BPF
 
 BPF
+300 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
 300 mg/kg
 
 Quantité maximale
 
 seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 uniquement pour la moutarde de Dijon; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour la moutarde de Dijon; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour la moutarde de Dijon; seul ou somme de
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-109
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+111
+
+''
+
+''
+
+''
 
 420
 421
 950
 951
-953
-954
-955
-959
-962
-965
 
-’’
+''
 
 228
 
-’’
+''
 
 227
 
-’’
+''
 
 226
 
-’’
+''
 
 224
 
-’’
+''
 
 223
+
+''
+
+222
+
+''
+
+221
 
 No E
 
@@ -17780,34 +17956,36 @@ Sorbitol, sirop de sorbitol
 Mannitol
 Acésulfame K
 Aspartame
-Isomalt
-Saccharine
-Sucralose
-Néohespéridine DC
-Sel d’aspartame-acésulfame
-Maltitol, sirop de maltitol
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
+''
 
 Sulfite de calcium
 
-’’
+''
 
 Disulfite de potassium
 
-’’
+''
 
 Disulfite de sodium
 
-’’
+''
+
+Bisulfite de sodium
+
+''
+
+Sulfite de sodium
+
+''
 
 Additif
 
@@ -17815,12 +17993,14 @@ BPF
 BPF
 350 mg/kg
 350 mg/kg
-BPF
-320 mg/kg
-140 mg/kg
-50 mg/kg
-350 mg/kg
-BPF
+
+250 mg/kg
+
+500 mg/kg
+
+250 mg/kg
+
+500 mg/kg
 
 250 mg/kg
 
@@ -17860,7 +18040,11 @@ uniquement pour la moutarde de Dijon; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
 223, 224, 226, 227 et 228; exprimée en SO2
-
+uniquement pour la moutarde de Dijon; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour la moutarde de Dijon; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
 223, 224, 226, 227 et 228; exprimée en SO2
@@ -17870,56 +18054,14 @@ sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour la moutarde de Dijon; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+sauf moutarde de Dijon; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
-–
-Arômes naturels
-’’
-–
-Arômes id. aux naturels
-Céréales, légumineuses, produits de mouture
-Céréales perlées et
-220
-Dioxyde de soufre
-mondées
-’’
-221
-Sulfite de sodium
-’’
-222
-Bisulfite de sodium
-’’
-223
-Disulfite de sodium
-’’
-224
-Disulfite de potassium
-
-110
-
-’’
-’’
-’’
-’’
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-tous les additifs selon annexe 3
-Préparations aromatisantes
-
-’’
-’’
-14
-14.01
+112
 
 221
 222
@@ -17930,81 +18072,123 @@ Préparations aromatisantes
 228
 –
 –
+–
+–
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Additif
 
-’’
+''
+953
+Isomalt
+''
+954
+Saccharine
+''
+955
+Sucralose
+''
+959
+Néohespéridine DC
+''
+962
+Sel d’aspartame-acésulfame
+''
+965
+Maltitol, sirop de maltitol
+''
 966
 Lactitol
-’’
+''
 967
 Xylitol
-’’
+''
 968
 Erythritol
-’’
 –
 tous les additifs selon annexe 3
-’’
+''
+''
 –
 Préparations aromatisantes
-’’
+''
 –
 Arômes naturels
-’’
 –
 Arômes id. aux naturels
+''
 Vinaigre de fermentation, acide acétique comestible
-Vinaigre de fermentation, 150a
 Caramel ordinaire
+Vinaigre de fermentation, 150a
 acide acétique comestible
-’’
+''
 150b
 Caramel de sulfite caustique
-’’
+''
 150c
 Caramel ammoniacal
-’’
-150d
 Caramel au sulfite d’ammonium
-’’
+''
+150d
+''
 220
 Dioxyde de soufre
 
 No E
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 13
 13.01
 
@@ -18012,16 +18196,8 @@ Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
-30 mg/kg
-30 mg/kg
-30 mg/kg
-30 mg/kg
-
-30 mg/kg
-
 BPF
 BPF
-
 BPF
 
 170 mg/l
@@ -18043,31 +18219,30 @@ BPF
 BPF
 BPF
 
+BPF
+320 mg/kg
+140 mg/kg
+50 mg/kg
+350 mg/kg
+BPF
 BPF
 BPF
 BPF
 
 Quantité maximale
 
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
+''
+''
+''
 uniquement pour vinaigre de fermentation; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 sauf vinaigre de vin
 
@@ -18075,88 +18250,525 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+113
 
-’’
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-111
-
-226
-227
-228
-338
-
-’’
-’’
-’’
-Farine
-
-’’
-’’
-’’
-14.02
-
-’’
-
-450
-
-’’
+''
 
 343
 
-’’
+''
 
 341
 
-’’
+''
 
 340
 
-’’
+''
 
 339
 
-’’
+Phosphates de magnésium
+
+''
+
+Phosphates de calcium
+
+''
+
+Phosphates de potassium
+
+''
+
+Phosphates de sodium
+
+20 g/kg
+
+2.5 g/kg
+
+20 g/kg
+
+2.5 g/kg
+
+20 g/kg
+
+2.5 g/kg
+
+20 g/kg
+
+''
+
+''
+
+''
+
+2.5 g/kg
+
+''
+
+''
+
+30 mg/kg
+
+Quantité maximale
+
+''
+
+Additif
+
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+30 mg/kg
+BPF
+20 g/kg
+
+No E
+
+14
+Céréales, légumineuses, produits de mouture
+14.01 Céréales perlées et
+220
+Dioxyde de soufre
+mondées
+''
+''
+221
+Sulfite de sodium
+''
+''
+222
+Bisulfite de sodium
+''
+''
+223
+Disulfite de sodium
+''
+''
+224
+Disulfite de potassium
+''
+''
+226
+Sulfite de calcium
+''
+''
+227
+Bisulfite de calcium
+''
+''
+228
+Bisulfite de potassium
+14.02 Farine
+300
+Acide ascorbique
+''
+''
+338
+Acide orthophosphorique
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
+dans la farine normale
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+114
+
+''
+
+''
+
+''
+
+''
+
+222
+
+''
+
+221
+
+920
+220
+
+''
+''
+14.03 Amidon
+
+''
+
+452
+
+''
+
+451
+
+''
+
+450
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+Bisulfite de sodium
+
+''
+
+Sulfite de sodium
+
+''
+
+L-Cystéine
+Dioxyde de soufre
+
+''
+
+Polyphosphates
+
+''
+
+Triphosphates
+
+''
+
+Diphosphates
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+30 mg/kg
+
+50 mg/kg
+
+30 mg/kg
+
+50 mg/kg
+
+30 mg/kg
+
+BPF
+50 mg/kg
+
+2.5 g/kg
+
+20 g/kg
+
+2.5 g/kg
+
+20 g/kg
+
+2.5 g/kg
+
+20 g/kg
+
+2.5 g/kg
+
+Quantité maximale
+
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour farine fermentante; seul ou somme de
+E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+
+Remarques
+
+817.022.31
+
+223
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+''
+
+115
+
+BPF
+BPF
+
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Caramel ordinaire
+Caramel de sulfite caustique
+
+140
+141
+
+''
+''
+
+''
+''
+
+150a
+150b
+
+200 mg/kg
+
+Cochenille
+
+120
+
+BPF
+BPF
+
+BPF
+
+Riboflavines
+
+101
+
+14.04 Céréales pour
+petit-déjeuner
+''
+''
+
+30 mg/kg
+
+50 mg/kg
+
+30 mg/kg
+
+50 mg/kg
+
+30 mg/kg
+
+50 mg/kg
+
+30 mg/kg
+
+50 mg/kg
+
+30 mg/kg
+
+50 mg/kg
+
+Quantité maximale
+
+''
+
+Bisulfite de potassium
+
+''
+
+Bisulfite de calcium
+
+''
+
+Sulfite de calcium
+
+''
+
+Disulfite de potassium
+
+''
+
+Disulfite de sodium
+
+Additif
+
+''
+
+228
+
+''
+
+227
+
+''
+
+226
+
+''
+
+224
+
+''
 
 No E
 
@@ -18164,552 +18776,119 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+uniquement pour produits aromatisés aux fruits; seul ou
+somme de E 120, 162 et 163
+sauf produits extrudés, soufflés ou aromatisés aux fruits
+''
 
-Diphosphates
-
-’’
-
-Phosphates de magnésium
-
-’’
-
-Phosphates de calcium
-
-’’
-
-Phosphates de potassium
-
-’’
-
-Phosphates de sodium
-
-’’
-
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide orthophosphorique
-
-Additif
-
-2.5 g/kg
-
-20 g/kg
-
-2.5 g/kg
-
-20 g/kg
-
-2.5 g/kg
-
-20 g/kg
-
-2.5 g/kg
-
-20 g/kg
-
-2.5 g/kg
-
-20 g/kg
-
-2.5 g/kg
-
-30 mg/kg
-30 mg/kg
-30 mg/kg
-20 g/kg
-
-Quantité maximale
-
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-
-’’
-’’
-’’
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf pour aliments pour nourrissons et enfants en bas âge et
+pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
+226, 227 et 228; exprimée en SO2
+uniquement pour sagou; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+sauf produits extrudés, soufflés ou aromatisés aux fruits
 
 Remarques
 
 817.022.31
 
-920
+''
+
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+116
 
-220
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-14.03 Amidon
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-112
-
-451
-
-’’
-
-’’
-
-224
-
-’’
-
-223
-
-’’
-
-222
-
-’’
-
-221
-
-’’
-
-452
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Disulfite de potassium
-
-’’
-
-Disulfite de sodium
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-Sulfite de sodium
-
-’’
-
-Dioxyde de soufre
-
-L-Cystéine
-
-’’
-
-Polyphosphates
-
-’’
-
-Triphosphates
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-BPF
-
-2.5 g/kg
-
-20 g/kg
-
-2.5 g/kg
-
-20 g/kg
-
-Quantité maximale
-
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour farine fermentante; seul ou somme de
-E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-113
-
-140
-141
-
-’’
-’’
-
-’’
-’’
-
-150a
-150b
 150c
 150d
 153
 160a
 160b
 
-Cochenille
+''
+''
+''
+''
+''
 
-120
-
-200 mg/kg
-
-BPF
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
-50 mg/kg
-
-30 mg/kg
-
-Quantité maximale
-
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Caramel ordinaire
-BPF
-Caramel de sulfite caustique
-BPF
-Caramel ammoniacal
-BPF
-Caramel au sulfite d’ammonium
-BPF
-Charbon végétal
-BPF
-Carotènes
-BPF
-Annatto, bixine, norbixine
-25 mg/kg
-
-Riboflavines
-
-101
-
-’’
-
-Bisulfite de potassium
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-Sulfite de calcium
-
-’’
-
-Additif
-
-14.04 Céréales pour
-petit-déjeuner
-’’
-’’
-
-’’
-
-228
-
-’’
-
-227
-
-’’
-
-226
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-uniquement pour produits extrudés, soufflés ou aromatisés
-aux fruits
-
-sauf produits extrudés, soufflés ou aromatisés aux fruits
-
-uniquement pour produits aromatisés aux fruits; seul ou
-somme de E 120, 162 et 163
-sauf produits extrudés, soufflés ou aromatisés aux fruits
-’’
-
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf pour aliments pour nourrissons et enfants en bas âge et
-pour sagou; seul ou somme de E 220, 221, 222, 223, 224,
-226, 227 et 228; exprimée en SO2
-uniquement pour sagou; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-sauf produits extrudés, soufflés ou aromatisés aux fruits
-
-Remarques
-
-817.022.31
-
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Céréales instantanées
-(céréales à cuisson
-rapide)
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-14.05
-
-’’
-
-114
-
-’’
-
-160c
-
-’’
-
-’’
-
-481
-
-472a
+''
+''
+''
+''
+''
 
 339
 340
@@ -18726,7 +18905,6 @@ rapide)
 –
 –
 –
-471
 
 170
 171
@@ -18734,46 +18912,16 @@ rapide)
 338
 
 163
-’’
+''
 
 162
-’’
+''
+
+160c
 
 No E
 
 Chiffre Denrée alimentaire
-
-Quantité maximale
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-
-BPF
-BPF
-BPF
-5 g/kg
-
-BPF
-200 mg/kg
-
-Esters acétiques des mono- et diglycérides BPF
-d’acides gras
-Stéaroyl-2-lactylate de sodium
-4 g/kg
 
 Phosphates de sodium
 Phosphates de potassium
@@ -18790,7 +18938,6 @@ Arômes naturels
 Arômes id. aux naturels
 Arômes de transformation
 Arômes de fumée
-Mono- et diglycérides d’acides gras
 
 Carbonate de calcium
 Dioxyde de titane
@@ -18798,20 +18945,59 @@ Oxydes et hydroxydes de fer
 Acide orthophosphorique
 
 Anthocyanes
-’’
+''
 
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Rouge de bettrave
-BPF
-’’
-200 mg/kg
+Extrait de paprika, capsanthéine,
+capsorubine
+Rouge de betterave
+''
+
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Charbon végétal
+Carotènes
+Annatto, bixine, norbixine
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-seul ou somme de E 481 et 482
+BPF
+BPF
+BPF
+BPF
+BPF
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+
+BPF
+BPF
+BPF
+5 g/kg
+
+BPF
+200 mg/kg
+
+BPF
+200 mg/kg
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+25 mg/kg
+
+Quantité maximale
 
 sauf produits extrudés, soufflés ou aromatisés aux fruits
 uniquement pour produits aromatisés aux fruits; seul ou
@@ -18820,89 +19006,78 @@ sauf produits extrudés, soufflés ou aromatisés aux fruits
 uniquement pour produits aromatisés aux fruits; seul ou
 somme de E 120, 162 et 163
 sauf produits extrudés, soufflés ou aromatisés aux fruits
-’’
-’’
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 seul ou somme de E 481 et 482
-’’
+''
+
+uniquement pour produits extrudés, soufflés ou aromatisés
+aux fruits
+
+sauf produits extrudés, soufflés ou aromatisés aux fruits
 
 Remarques
 
 817.022.31
 
-No E
+Esters acétiques des mono- et
+diglycérides d’acides gras
+Stéaroyl-2-lactylate de sodium
+Stéaroyl-2-lactylate de calcium
+Talc
+Acide sorbique
+Sorbate de potassium
+Sorbate de calcium
+Hémicellulose de soja
 
-Additif
+472a
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+117
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-115
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-282
-
-’’
-
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
 281
 
-’’
+''
 
-’’
+''
 
 202
 203
@@ -18913,19 +19088,11 @@ Additif
 270
 280
 
-’’
-
-Propionate de calcium
-
-’’
-
-’’
-
 Propionate de sodium
 
-’’
+''
 
-’’
+''
 
 Sorbate de potassium
 Sorbate de calcium
@@ -18936,49 +19103,54 @@ Acétate de calcium
 Acide lactique
 Acide propionique
 
-’’
+''
+481
+''
 482
-Stéaroyl-2-lactylate de calcium
-’’
+''
 553b
-Talc
 Polenta
 200
-Acide sorbique
-’’
+''
 202
-Sorbate de potassium
-’’
+''
 203
-Sorbate de calcium
-Riz prêt à être consommé 426
-Hémicellulose de soja
-et autres produits de riz
+426
+Riz prêt à être
+consommé et autres
+produits de riz
 15
 Pain, articles de boulangerie et articles de biscuiterie et de biscotterie
 15.01 Pain normal (pain), pain 200
 Acide sorbique
 spécial
 
-’’
-’’
+Mono- et diglycérides d’acides gras
+
+471
+
+14.05 Céréales instantanées
+(céréales à cuisson
+rapide)
+''
+''
+
+''
+''
+''
 14.06
-’’
-’’
+''
+''
 14.07
+
+Additif
+
+No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-2 g/kg
-
-3 g/kg
-
-1 g/kg
-
-2 g/kg
-
 3 g/kg
 
 1 g/kg
@@ -18996,6 +19168,7 @@ BPF
 
 2 g/kg
 
+4 g/kg
 4 g/kg
 BPF
 200 mg/kg
@@ -19003,6 +19176,10 @@ BPF
 200 mg/kg
 10 g/kg
 
+BPF
+
+BPF
+
 Quantité maximale
 
 uniquement pour pain tranché et préemballé; seul ou somme
@@ -19013,120 +19190,98 @@ uniquement pour pain préemballé; seul ou somme de E 280,
 281, 282, 283; exprimée en acide libre
 uniquement pour pain tranché et préemballé; seul ou somme
 de E 280, 281, 282, 283; exprimée en acide libre
-uniquement pour pain précuit et préemballé; seul ou somme
-de E 280, 281, 282, 283; exprimée en acide libre
-uniquement pour pain préemballé; seul ou somme de E 280,
-281, 282, 283; exprimée en acide libre
-uniquement pour pain tranché et préemballé; seul ou somme
-de E 280, 281, 282, 283; exprimée en acide libre
-uniquement pour pain précuit et préemballé; seul ou somme
-de E 280, 281, 282, 283; exprimée en acide libre
 
 uniquement pour pain précuit et préemballé et pour pain
 tranché et préemballé; seul ou somme de E 200, 202 et 203;
 exprimée en acide libre
-’’
-’’
+''
+''
 
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 uniquement pour produits préemballés, destinés à la vente au
 détail
 
-’’
+seul ou somme de E 481 et 482
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
-482
-’’
-483
-’’
-–
-’’
-–
-Articles de boulangerie, 100
-articles de petite boulan-
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-15.02
+''
 
-116
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-481
+118
 
-472f
+''
+
+''
+
+''
 
 472e
 
 472d
 
-300
-301
-302
-304
 322
 325
 326
@@ -19134,15 +19289,82 @@ articles de petite boulan-
 471
 472a
 
-’’
+300
+301
+302
+304
 
-’’
+''
+
+''
 
 283
+
+''
+
+''
+
+282
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
+
+Acide ascorbique
+Ascorbate de sodium
+Ascorbate de calcium
+Esters d’acides gras de l’acide
+ascorbique
+Lécithines
+Lactate de sodium
+Lactate de potassium
+Lactate de calcium
+Mono- et diglycérides d’acides gras
+Esters acétiques des mono- et
+diglycérides d’acides gras
+Esters tartriques des mono- et
+diglycérides d’acides gras
+Esters monoacétyltartrique et
+diacétyltartrique des mono- et
+diglycérides d’acides gras
+
+''
+
+''
+
+Propionate de potassium
+
+''
+
+''
+
+Propionate de calcium
+
+''
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+BPF
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
+BPF
+BPF
+BPF
 
 1 g/kg
 
@@ -19152,70 +19374,24 @@ Chiffre Denrée alimentaire
 
 1 g/kg
 
+2 g/kg
+
+3 g/kg
+
+1 g/kg
+
+2 g/kg
+
 Quantité maximale
 
-Stéaroyl-2-lactylate de calcium
-Tartrate de stéaryle
-Ethanol
-tous les additifs selon annexe 3
-Curcumine
-
-200 mg/kg
-
-3 g/kg
-4 g/kg
-12 g/kg
-
-Acide ascorbique
-BPF
-Ascorbate de sodium
-BPF
-Ascorbate de calcium
-BPF
-Esters d’acides gras de l’acide ascorbique BPF
-Lécithines
-BPF
-Lactate de sodium
-BPF
-Lactate de potassium
-BPF
-Lactate de calcium
-BPF
-Mono- et diglycérides d’acides gras
-BPF
-Esters acétiques des mono- et diglycérides BPF
-d’acides gras
-Esters tartriques des mono- et diglycérides BPF
-d’acides gras
-Esters monoacétyltartrique et diacétyltar- BPF
-trique des mono- et diglycérides d’acides
-gras
-Esters mixtes acétiques et tartriques des BPF
-mono-et diglycérides d’ acides gras
-Stéaroyl-2-lactylate de sodium
-3 g/kg
-
-’’
-
-’’
-
-Propionate de potassium
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-uniquement pour pain spécial; seul ou somme de E 481 et
-482
-’’
-uniquement pour pain spécial
-’’
-sauf pain normal
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-
+uniquement pour pain précuit et préemballé; seul ou somme
+de E 280, 281, 282, 283; exprimée en acide libre
+uniquement pour pain préemballé; seul ou somme de E 280,
+281, 282, 283; exprimée en acide libre
+uniquement pour pain tranché et préemballé; seul ou somme
+de E 280, 281, 282, 283; exprimée en acide libre
+uniquement pour pain précuit et préemballé; seul ou somme
+de E 280, 281, 282, 283; exprimée en acide libre
 uniquement pour pain préemballé; seul ou somme de E 280,
 281, 282, 283; exprimée en acide libre
 uniquement pour pain tranché et préemballé; seul ou somme
@@ -19229,96 +19405,91 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
+''
+''
+''
+Articles de boulangerie,
+articles de petite
+boulangerie, articles
+de biscuiterie et de
+biscotterie
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+15.02
 
-’’
+''
+''
 
-’’
+''
 
-117
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+119
 
-120
+''
+
+472f
+
+''
+
+''
 
 110
-’’
 
-’’
+''
 
 104
 
-’’
+''
 
 101
 102
 
-’’
-’’
+''
 
-’’
+482
+483
+–
+–
+100
+
+481
 
 No E
-
-gerie, articles de biscuiterie et de biscotterie
-’’
-’’
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
-
-Cochenille
-
-Jaune orangé S
-’’
-
-’’
-
-Jaune de quinoléine
-
-’’
-
-Riboflavines
-Tartrazine
-
-’’
-
-Additif
-
 500 mg/kg
-
-200 mg/kg
 
 50 mg/kg
-500 mg/kg
 
-500 mg/kg
+Jaune orangé S
 
 200 mg/kg
 
@@ -19329,24 +19500,40 @@ BPF
 
 500 mg/kg
 
+200 mg/kg
+
+3 g/kg
+4 g/kg
+12 g/kg
+
+3 g/kg
+
+BPF
+
 Quantité maximale
 
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
-uniquement pour articles de petite boulangerie
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
+''
+
+Jaune de quinoléine
+
+''
+
+Riboflavines
+Tartrazine
+
+''
+
+Stéaroyl-2-lactylate de calcium
+Tartrate de stéaryle
+Ethanol
+tous les additifs selon annexe 3
+Curcumine
+
+Esters mixtes acétiques et tartriques
+des mono-et diglycérides d’ acides gras
+Stéaroyl-2-lactylate de sodium
+
+Additif
 
 uniquement pour enrobages et décorations d’articles de petite
 boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
@@ -19363,98 +19550,103 @@ boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
 uniquement pour articles de petite boulangerie; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie
 
+uniquement pour pain spécial; seul ou somme de E 481 et
+482
+''
+uniquement pour pain spécial
+''
+sauf pain normal
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+120
 
-’’
+''
 
-118
+''
 
-122
-’’
-
-’’
-’’
-
-’’
-’’
-
-133
-
-’’
-
-132
-
-’’
+''
 
 131
 
-’’
+''
 
 129
 
 124
-’’
+''
+
+122
+''
+
+''
+
+120
 
 No E
 
 Chiffre Denrée alimentaire
 
-Bleu brillant FCF
-
-’’
-
-Indigotine
-
-’’
-
 Bleu patenté V
 
-’’
+''
 
 Rouge allura AC
 
 Ponceau 4R
-’’
+''
 
 Azorubine
-’’
+''
+
+''
+
+Cochenille
+
+''
 
 Additif
 
@@ -19466,25 +19658,20 @@ Denrées alimentaires et divers objets usuels
 
 200 mg/kg
 
-500 mg/kg
-
-200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
 50 mg/kg
 500 mg/kg
 
 50 mg/kg
+500 mg/kg
+
+500 mg/kg
+
+200 mg/kg
+
 500 mg/kg
 
 Quantité maximale
 
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour enrobages et décorations d’articles de petite
 boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
@@ -19496,8 +19683,6 @@ uniquement pour enrobages et décorations d’articles de petite
 boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f et 161b
-uniquement pour articles de petite boulangerie; seul ou
-
 uniquement pour articles de petite boulangerie
 uniquement pour enrobages et décorations d’articles de petite
 boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
@@ -19515,114 +19700,284 @@ uniquement pour enrobages et décorations d’articles de petite
 boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f et 161b
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-119
+''
 
-’’
+''
+''
+''
+''
 
-’’
+121
 
-’’
+''
 
-160a
+''
 
-153
-155
-’’
-
-’’
+''
 
 150a
 150b
 150c
 150d
-151
 
-’’
+''
 
 142
 
 140
 141
 
+''
+
+133
+
+''
+
+132
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Carotènes
-
-Charbon végétal
-Brun HT
-’’
-
-’’
-
 Caramel ordinaire
 Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
-Noir brillant BN
 
-’’
+''
+
+BPF
+BPF
 
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
-’’
+BPF
+BPF
+BPF
+BPF
+
+500 mg/kg
+
+200 mg/kg
+
+500 mg/kg
+
+200 mg/kg
+
+500 mg/kg
+
+200 mg/kg
+
+500 mg/kg
+
+Quantité maximale
+
+''
+
+Bleu brillant FCF
+
+''
+
+Indigotine
+
+''
 
 Additif
 
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie
+''
+''
+''
+
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie
+''
+
+Remarques
+
+817.022.31
+
+''
+
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+122
+
+151
+
+''
+
+''
+
+''
+
+160e
+
+''
+
+160d
+
+160c
+
+160a
+160b
+''
+
+153
+155
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+Apocaroténale
+
+''
+
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
+
+Carotènes
+Annatto, bixine, norbixine
+''
+
+Charbon végétal
+Brun HT
+''
+
+''
+
+Noir brillant BN
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+500 mg/kg
+
+200 mg/kg
+
+500 mg/kg
+
+200 mg/kg
+
 BPF
+
+BPF
+10 mg/kg
+20 mg/kg
 
 BPF
 50 mg/kg
@@ -19630,186 +19985,7 @@ BPF
 
 500 mg/kg
 
-BPF
-BPF
-BPF
-BPF
 200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
-BPF
-BPF
-
-500 mg/kg
-
-Quantité maximale
-
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
-uniquement pour articles de petite boulangerie
-’’
-’’
-’’
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
-uniquement pour articles de petite boulangerie
-’’
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
-uniquement pour articles de petite boulangerie
-
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
-uniquement pour articles de petite boulangerie
-’’
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-120
-
-160b
-’’
-
-’’
-’’
-
-’’
-’’
-
-162
-
-’’
-
-161b
-
-’’
-
-160f
-
-’’
-
-160e
-
-’’
-
-160d
-
-160c
-
-No E
-
-Chiffre Denrée alimentaire
-
-Rouge de bettrave
-
-’’
-
-Lutéine
-
-’’
-
-Ester de l’acide apocaroténoïque
-
-’’
-
-Apocaroténale
-
-’’
-
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
-
-Annatto, bixine, norbixine
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-BPF
-
-500 mg/kg
-
-200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
-BPF
-
-10 mg/kg
-20 mg/kg
 
 Quantité maximale
 
@@ -19827,13 +20003,7 @@ uniquement pour enrobages et décorations d’articles de petite
 boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f et 161b
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour enrobages et décorations d’articles de petite
-boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f et 161b
+
 uniquement pour articles de petite boulangerie; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -19842,8 +20012,13 @@ boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f et 161b
 uniquement pour articles de petite boulangerie
-
-’’
+''
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie
+''
 uniquement pour enrobages décorations d’articles de petite
 boulangerie
 uniquement pour articles de petite boulangerie
@@ -19852,90 +20027,66 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-121
+''
 
-163
-170
-171
-172
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-310
+123
 
-281
-282
-283
-297
+160f
+
+''
+
+''
 
 221
 222
-223
-224
-226
-227
-228
-280
 
 202
 203
@@ -19947,27 +20098,26 @@ Remarques
 
 173
 
+162
+163
+170
+171
+172
+
+''
+
+161b
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Gallate de propyle
-
-Propionate de sodium
-Propionate de calcium
-Propionate de potassium
-Acide fumarique
-
 Sulfite de sodium
 Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide propionique
 
 Sorbate de potassium
 Sorbate de calcium
@@ -19977,14 +20127,205 @@ Argent
 Or
 Acide sorbique
 
-Aluminium
+50 mg/kg
+50 mg/kg
 
+2 g/kg
+2 g/kg
+50 mg/kg
+
+BPF
+BPF
+2 g/kg
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+BPF
+
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 
+Aluminium
+
+500 mg/kg
+
+200 mg/kg
+
+500 mg/kg
+
+200 mg/kg
+
+Quantité maximale
+
+''
+
+Lutéine
+
+''
+
+Ester de l’acide apocaroténoïque
+
 Additif
+
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour enrobages et décorations d’articles de petite
+boulangerie; seul ou somme de E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f et 161b
+uniquement pour articles de petite boulangerie
+''
+''
+''
+uniquement pour articles de petiteboulangerie et les
+enrobages et la décoration d’articles de petite boulangerie
+uniquement pour enrobages décorations d’articles de petite
+boulangerie
+''
+''
+uniquement pour articles de boulangerie précuits et préemballés et pour articles de petite boulangerie dont l’activité
+de l’eau est supérieure à 0,65; seul ou somme de E 200, 202
+et 203; exprimée en acide libre
+''
+''
+uniquement pour biscuits secs; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+124
+
+223
+224
+226
+227
+228
+280
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+356
+357
+405
+
+339
+340
+341
+343
+355
+
+311
+312
+319
+320
+338
+
+310
+
+281
+282
+283
+297
+
+No E
+
+Chiffre Denrée alimentaire
+
+20 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+
+Adipate de sodium
+Adipate de potassium
+Alginate de propane-1,2-diol
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+20 g/kg
 
 200 mg/kg
 
@@ -19998,203 +20339,9 @@ Additif
 50 mg/kg
 50 mg/kg
 50 mg/kg
-50 mg/kg
-50 mg/kg
 2 g/kg
-
-2 g/kg
-2 g/kg
-50 mg/kg
-
-BPF
-BPF
-2 g/kg
-
-BPF
-
-BPF
-BPF
-BPF
-BPF
 
 Quantité maximale
-
-’’
-’’
-’’
-uniquement pour articles de petiteboulangerie et les enrobages et la décoration d’articles de petite boulangerie
-uniquement pour enrobages décorations d’articles de petite
-boulangerie
-’’
-’’
-uniquement pour articles de boulangerie précuits et préemballés et pour articles de petite boulangerie dont l’activité de
-l’eau est supérieure à 0,65; seul ou somme de E 200, 202 et
-203; exprimée en acide libre
-’’
-’’
-uniquement pour biscuits secs; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour articles de petite boulangerie dont l’activité
-de l’eau est supérieure à 0,65; seul ou somme de E 280, 281,
-282, 283; exprimée en acide libre
-’’
-’’
-’’
-uniquement pour fourrages et enrobages d’articles de petite
-boulangerie
-uniquement pour mélanges prêts à l’emploi pour articles de
-petite boulangerie; seul ou somme de E 310, 311, 312, 319 et
-
-Remarques
-
-817.022.31
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-122
-
-311
-312
-319
-320
-338
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-436
-450
-
-435
-
-433
-434
-
-432
-
-416
-426
-
-356
-357
-405
-’’
-
-339
-340
-341
-343
-355
-
-No E
-
-Chiffre Denrée alimentaire
-
-5 g/kg
-10 g/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-
-20 g/kg
-20 g/kg
-20 g/kg
-20 g/kg
-2 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-20 g/kg
-
-Quantité maximale
-
-Monolaurate de polyoxyéthylène
-3 g/kg
-sorbitane
-Monooléate de polyoxyéthylène sorbitane 3 g/kg
-Monopalmitate de polyoxyéthylène
-3 g/kg
-sorbitane
-Monostéarate de polyoxyéthylène
-3 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 3 g/kg
-Diphosphates
-20 g/kg
-
-Gomme karaya
-Hémicellulose de soja
-
-Adipate de sodium
-Adipate de potassium
-Alginate de propane-1,2-diol
-’’
 
 Phosphates de sodium
 Phosphates de potassium
@@ -20204,177 +20351,172 @@ Acide adipique
 
 Gallate d’octyle
 Gallate de dodécyle
-butylhydroquinone tertiaire
+Butylhydroquinone tertiaire
 Butylhydoxyanisol
 Acide orthophosphorique
+
+Gallate de propyle
+
+Propionate de sodium
+Propionate de calcium
+Propionate de potassium
+Acide fumarique
+
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide propionique
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-’’
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-
-’’
-
+''
+''
+''
+''
+''
+uniquement pour articles de petite boulangerie dont l’activité
+de l’eau est supérieure à 0,65; seul ou somme de E 280, 281,
+282, 283; exprimée en acide libre
+''
+''
+''
+uniquement pour fourrages et enrobages d’articles de petite
+boulangerie
+uniquement pour mélanges prêts à l’emploi pour articles de
+petite boulangerie; seul ou somme de E 310, 311, 312, 319 et
 320; rapportée à la matière grasse
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour articles de petite boulangerie; seul ou
 somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour fourrages et enrobages d’articles de petite
 boulangerie; seul ou somme de E 355, 356 et 357; exprimée
 en acide libre
-’’
-’’
+''
+''
 uniquement pour articles de petite boulangerie
-uniquement pour fourrages et enrobages d’articles de petite
-boulangerie
-’’
-uniquement pour articles de petite boulangerie préemballés,
-destinés à la vente au détail
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 432, 433, 434, 435 et 436
-’’
-’’
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-123
+125
 
-451
-452
+''
 
-’’
-’’
+''
 
-’’
-’’
-
-’’
-
-495
-
-’’
-
-494
-
-’’
-
-493
-
-’’
-
-492
-
-’’
+''
 
 483
 491
 
 482
 
+481
+
 474
 475
 477
-481
 
 473
+
+451
+452
+
+450
+
+436
+
+435
+
+434
+
+433
+
+432
+
+416
+426
 
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
-
-’’
-
-Monopalmitate de sorbitane
-
-’’
-
-Monooléate de sorbitane
-
-’’
-
-Monolaurate de sorbitane
-
-’’
-
-Tristéarate de sorbitane
-
-’’
 
 Tartrate de stéaryle
 Monostéarate de sorbitane
@@ -20383,7 +20525,8 @@ Stéaroyl-2-lactylate de calcium
 
 Sucroglycérides
 Esters polyglycériques d’acides gras
-Esters du propylène glycol d’acides gras
+Esters du propylène glycol d’acides
+gras
 Stéaroyl-2-lactylate de sodium
 
 Sucroesters d’acides gras
@@ -20391,149 +20534,169 @@ Sucroesters d’acides gras
 Triphosphates
 Polyphosphates
 
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
+
+Gomme karaya
+Hémicellulose de soja
+
+''
+
 Additif
-
-5 g/kg
-
-10 g/kg
-
-5 g/kg
-
-10 g/kg
-
-5 g/kg
-
-10 g/kg
-
-5 g/kg
-
-10 g/kg
-
-5 g/kg
 
 4 g/kg
 10 g/kg
 
 5 g/kg
 
-10 g/kg
-10 g/kg
 5 g/kg
+
+10 g/kg
+10 g/kg
 5 g/kg
 
 10 g/kg
 
 20 g/kg
 20 g/kg
+
+20 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
+
+3 g/kg
+
+5 g/kg
+10 g/kg
+
+5 g/kg
 
 Quantité maximale
 
 uniquement pour articles de petite boulangerie; seul ou
 somme de E 491, 492, 493, 494 et 495
-uniquement pour nappages et enrobages d’articles de petite
-boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 491, 492, 493, 494 et 495
-uniquement pour nappages et enrobages d’articles de petite
-boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 491, 492, 493, 494 et 495
-uniquement pour nappages et enrobages d’articles de petite
-boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
 
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 491, 492, 493, 494 et 495
-uniquement pour nappages et enrobages d’articles de petite
-boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 491, 492, 493, 494 et 495
-uniquement pour nappages et enrobages d’articles de petite
-boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
-
-uniquement pour articles de petite boulangerie; seul ou
-somme de E 473 et 474
-’’
-uniquement pour articles de petite boulangerie
-’’
 uniquement pour articles de petite boulangerie; seul ou
 somme de E 481 et 482
 uniquement pour articles de petite boulangerie; seul ou
 somme de E 481 et 483
 
-’’
-’’
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 473 et 474
+''
+uniquement pour articles de petite boulangerie
+''
+
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+
+''
+
+''
+
+''
+
+uniquement pour fourrages et enrobages d’articles de petite
+boulangerie
+''
+uniquement pour articles de petite boulangerie préemballés,
+destinés à la vente au détail
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 432, 433, 434, 435 et 436
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Amuse-gueules
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-15.03
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-124
+''
 
-541
+''
 
-’’
+''
 
-’’
+''
 
-104
+''
 
-’’
+''
 
-102
+''
 
-101
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+126
+
+''
+
+''
+
+''
 
 902
 903
@@ -20546,23 +20709,30 @@ Amuse-gueules
 –
 –
 –
-100
 
 901
+
+541
+
+''
+
+495
+
+''
+
+494
+
+''
+
+493
+
+''
+
+492
 
 No E
 
 Chiffre Denrée alimentaire
-
-Jaune de quinoléine
-
-’’
-
-Tartrazine
-
-Riboflavines
-
-’’
 
 Cire de candelilla
 Cire de carnauba
@@ -20575,33 +20745,39 @@ Arômes id. aux naturels
 Arômes artificiels
 Arômes de transformation
 Arômes de fumée
-Curcumine
 
 Cire d’abeille
 
 Phosphate d’aluminium sodique acide
 
+''
+
+Monopalmitate de sorbitane
+
+''
+
+Monooléate de sorbitane
+
+''
+
+Monolaurate de sorbitane
+
+''
+
+Tristéarate de sorbitane
+
+''
+
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-100 mg/kg
-
-200 mg/kg
-
-100 mg/kg
-
-BPF
-
-200 mg/kg
-
 BPF
 BPF
 BPF
 BPF
 BPF
 BPF
-100 mg/kg
 
 BPF
 200 mg/kg
@@ -20612,6 +20788,154 @@ BPF
 
 1 g/kg
 
+5 g/kg
+
+10 g/kg
+
+5 g/kg
+
+10 g/kg
+
+5 g/kg
+
+10 g/kg
+
+5 g/kg
+
+10 g/kg
+
+5 g/kg
+
+Quantité maximale
+
+uniquement pour nappages et enrobages d’articles de petite
+boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 491, 492, 493, 494 et 495
+uniquement pour nappages et enrobages d’articles de petite
+boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 491, 492, 493, 494 et 495
+uniquement pour nappages et enrobages d’articles de petite
+boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 491, 492, 493, 494 et 495
+uniquement pour nappages et enrobages d’articles de petite
+boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
+uniquement pour articles de petite boulangerie; seul ou
+somme de E 491, 492, 493, 494 et 495
+uniquement pour nappages et enrobages d’articles de petite
+boulangerie; seul ou somme de E 491, 492, 493, 494 et 495
+uniquement pour articles de petite boulangerie; exprimée en
+aluminium
+uniquement comme agent d’enrobage pour les petites pièces
+de petite boulangerie recouvertes de chocolat
+''
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+127
+
+100
+
+15.03 Amuse-gueules
+
+''
+
+110
+
+''
+
+104
+
+''
+
+102
+
+101
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+Jaune orangé S
+
+''
+
+Jaune de quinoléine
+
+''
+
+Tartrazine
+
+Riboflavines
+
+''
+
+Curcumine
+
+Additif
+
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
+
+100 mg/kg
+
+BPF
+
+200 mg/kg
+
+100 mg/kg
+
 Quantité maximale
 
 uniquement pour produits salés, secs, à base de pommes de
@@ -20633,226 +20957,100 @@ terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour produits salés, secs, à base de pommes de
-
-uniquement pour articles de petite boulangerie; exprimée en
-aluminium
-uniquement comme agent d’enrobage pour les petites pièces
-de petite boulangerie recouvertes de chocolat
-’’
-’’
-’’
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-125
-
-’’
-
-’’
-
-’’
-
-124
-
-’’
-
-122
-
-’’
+128
 
 120
 
-’’
+''
 
-110
+''
 
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Ponceau 4R
-
-’’
-
-Azorubine
-
-’’
-
-Cochenille
-
-’’
-
-Jaune orangé S
-
-’’
-
-Additif
-
-100 mg/kg
-
-200 mg/kg
-
-100 mg/kg
-
-200 mg/kg
-
-100 mg/kg
-
-200 mg/kg
-
-100 mg/kg
-
-200 mg/kg
-
-Quantité maximale
-
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-126
-
-’’
-
-’’
-
-’’
-
-133
-
-’’
-
-132
-
-’’
-
-131
-
-’’
+''
 
 129
 
+''
+
+124
+
+''
+
+122
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
-Bleu brillant FCF
-
-’’
-
-Indigotine
-
-’’
-
-Bleu patenté V
-
-’’
+''
 
 Rouge allura AC
 
-’’
+''
+
+Ponceau 4R
+
+''
+
+Azorubine
+
+''
+
+Cochenille
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-100 mg/kg
-
 200 mg/kg
 
 100 mg/kg
@@ -20866,15 +21064,11 @@ Denrées alimentaires et divers objets usuels
 100 mg/kg
 
 200 mg/kg
+
+100 mg/kg
 
 Quantité maximale
 
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
@@ -20903,78 +21097,54 @@ uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+129
 
-’’
+131
 
-’’
+''
 
-’’
-
-127
-
-’’
-
-’’
-
-’’
-
-155
-
-153
-
-’’
-
-151
-
-150b
-150c
-150d
-
-150a
-
-’’
+''
 
 142
 
@@ -20982,27 +21152,21 @@ Remarques
 
 140
 
+''
+
+133
+
+''
+
+132
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
-
-Brun HT
-
-Charbon végétal
-
-’’
-
-Noir brillant BN
-
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-
-Caramel ordinaire
-
-’’
 
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
@@ -21010,7 +21174,17 @@ Vert S
 
 Chlorophylles, chlorophyllines
 
-’’
+''
+
+Bleu brillant FCF
+
+''
+
+Indigotine
+
+''
+
+Bleu patenté V
 
 Additif
 
@@ -21018,25 +21192,19 @@ Additif
 
 BPF
 
-100 mg/kg
+BPF
 
 200 mg/kg
-
-BPF
-BPF
-BPF
-
-BPF
 
 100 mg/kg
 
 200 mg/kg
 
-BPF
-
-BPF
+100 mg/kg
 
 200 mg/kg
+
+100 mg/kg
 
 Quantité maximale
 
@@ -21044,14 +21212,11 @@ uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon
-uniquement pour produits salés, secs, à base de pommes de
-
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -21061,124 +21226,126 @@ terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon
-’’
-’’
-’’
-
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-128
+130
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-160f
-
-’’
-
-160e
-
-’’
-
-160d
-
-160c
-
-’’
+''
 
 160b
 
 160a
 
+''
+
+155
+
+153
+
+''
+
+150b
+150c
+150d
+151
+
+150a
+
 No E
 
 Chiffre Denrée alimentaire
 
-Ester de l’acide apocaroténoïque
-
-’’
-
-Apocaroténale
-
-’’
-
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
-
-’’
+''
 
 Annatto, bixine, norbixine
 
 Carotènes
 
-’’
+''
+
+Brun HT
+
+Charbon végétal
+
+''
+
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+Caramel ordinaire
+
+''
 
 Additif
 
 Denrées alimentaires et divers objets usuels
-
-200 mg/kg
-
-100 mg/kg
-
-200 mg/kg
-
-100 mg/kg
-
-200 mg/kg
-
-BPF
 
 10 mg/kg
 
@@ -21188,8 +21355,43 @@ BPF
 
 100 mg/kg
 
+200 mg/kg
+
+BPF
+
+100 mg/kg
+
+BPF
+BPF
+BPF
+200 mg/kg
+
+BPF
+
+100 mg/kg
+
 Quantité maximale
 
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon
+''
+''
+''
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon
+uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -21203,8 +21405,94 @@ uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon, extrudés et soufflés
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon (sauf produits extrudés et
-soufflés) ainsi que pour produits salés à base de fruits à
-coque
+soufflés) ainsi que pour produits salés à base de fruits à coque
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+131
+
+160c
+
+''
+
+''
+
+''
+
+161b
+
+''
+
+160f
+
+''
+
+160e
+
+''
+
+160d
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+Lutéine
+
+''
+
+Ester de l’acide apocaroténoïque
+
+''
+
+Apocaroténale
+
+''
+
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
+
+Additif
+
 uniquement pour produits salés, secs, à base de pommes de
 terre, de céréales ou d’amidon
 uniquement pour produits salés, secs, à base de pommes de
@@ -21224,132 +21512,21 @@ terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 uniquement pour produits salés, secs, à base de pommes de
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-129
-
-’’
-
-’’
-
-’’
-
-215
-218
-219
-220
-
-202
-203
-214
-
-200
-
-163
-170
-171
-172
-
-162
-
-’’
-
-161b
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Ethyl-p-hydroxybenzoate de sodium
-p-Hydroxybenzoate de méthyle
-Méthyl-p-hydroxybenzoate de sodium
-Dioxyde de soufre
-
-Sorbate de potassium
-Sorbate de calcium
-p-Hydroxybenzoate d’éthyle
-
-Acide sorbique
-
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-
-Rouge de bettrave
-
-’’
-
-Lutéine
-
-’’
-
-Additif
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-300 mg/kg
-
-1 g/kg
-
-BPF
-BPF
-BPF
-BPF
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
 
 BPF
 
@@ -21359,98 +21536,95 @@ BPF
 
 100 mg/kg
 
-Quantité maximale
+200 mg/kg
 
-uniquement pour produits à base de céréales ou de pommes
-de terre; seul ou somme de E 200, 202, 203, 214, 215, 218 et
-219; exprimée en acide libre
-’’
-’’
-uniquement pour produits à base de céréales ou de pommes
-de terre; seul ou somme de E 214, 215, 218 et 219
-’’
-’’
-’’
-uniquement pour produits à base de céréales ou de pommes
-de terre; seul ou somme de E 220, 221, 222, 223, 224, 226,
+100 mg/kg
 
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon, extrudés et soufflés; seul ou
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour produits salés, secs, à base de pommes de
-terre, de céréales ou d’amidon
-’’
-’’
-’’
-’’
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
 
 Remarques
 
+Quantité maximale
+
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-130
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+132
+
+162
+
+''
+
+''
+
+311
+312
+319
+320
+338
 
 221
 222
@@ -21461,23 +21635,224 @@ Remarques
 228
 310
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+215
+218
+219
+220
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+202
+203
+214
+
+163
+170
+171
+172
+200
+
+No E
+
+Chiffre Denrée alimentaire
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+50 mg/kg
+
+Ethyl-p-hydroxybenzoate de sodium
+p-Hydroxybenzoate de méthyle
+Méthyl-p-hydroxybenzoate de sodium
+Dioxyde de soufre
+
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+Acide orthophosphorique
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+5 g/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+200 mg/kg
+
+1 g/kg
+1 g/kg
+300 mg/kg
+
+Sorbate de potassium
+Sorbate de calcium
+p-Hydroxybenzoate d’éthyle
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Gallate de propyle
+
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+BPF
+
+Quantité maximale
+
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+
+Rouge de betterave
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour produits salés, secs, à base de pommes de
+terre, de céréales ou d’amidon
+''
+''
+''
+''
+uniquement pour produits à base de céréales ou de pommes
+de terre; seul ou somme de E 200, 202, 203, 214, 215, 218 et
+219; exprimée en acide libre
+''
+''
+uniquement pour produits à base de céréales ou de pommes
+de terre; seul ou somme de E 214, 215, 218 et 219
+''
+''
+''
+uniquement pour produits à base de céréales ou de pommes
+de terre; seul ou somme de E 220, 221, 222, 223, 224, 226,
+227 et 228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
+uniquement pour produits à base de céréales; seul ou somme
+de E 310, 311, 312, 319 et 320; rapportée à la matière grasse
+''
+''
+''
+''
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+
+Remarques
+
+817.022.31
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Pâtes
+
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+15.04
+
+''
+
+133
+
+339
+340
+341
+343
+405
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+202
+
+951
+954
+955
+959
+962
+–
+–
+–
+–
+–
+–
+200
 
 451
 452
@@ -21492,21 +21867,26 @@ Remarques
 416
 450
 
-339
-340
-341
-343
-405
-
-311
-312
-319
-320
-338
-
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Sorbate de potassium
+
+Aspartame
+Saccharine
+Sucralose
+Néohespéridine DC
+Sel d’aspartame-acésulfame
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Arômes de transformation
+Arômes de fumée
+Acide sorbique
 
 Triphosphates
 Polyphosphates
@@ -21527,24 +21907,22 @@ Phosphates de calcium
 Phosphates de magnésium
 Alginate de propane-1,2-diol
 
-Gallate d’octyle
-Gallate de dodécyle
-butylhydroquinone tertiaire
-Butylhydoxyanisol
-Acide orthophosphorique
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Gallate de propyle
-
 Additif
 
-Denrées alimentaires et divers objets usuels
+0.6 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+0.6 g/kg
+
+500 mg/kg
+100 mg/kg
+200 mg/kg
+50 mg/kg
+500 mg/kg
 
 5 g/kg
 5 g/kg
@@ -21565,147 +21943,96 @@ BPF
 5 g/kg
 3 g/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-5 g/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-200 mg/kg
-
 Quantité maximale
 
-227 et 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour produits à base de céréales; seul ou somme
-de E 310, 311, 312, 319 et 320; rapportée à la matière grasse
-’’
-’’
-’’
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
+seul ou somme de E 200, 202 et 203; exprimée en acide libre;
+rapportée à la pâte; en plus des additifs admis pour les
+produits finis à base de pâte
+''
+
+''
+''
+''
+''
 uniquement pour produits à base de céréales ou de pommes
 de terre
-’’
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
+''
+''
 seul ou somme de E 481 et 482
-’’
+''
 uniquement comme agent d’enrobage
-’’
-’’
-’’
-uniquement pour produits salés et secs, préemballés, aromati-
+''
+''
+''
+uniquement pour produits salés et secs, préemballés,
+aromatisés, à base d’amidon ou de fruits à coque
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-Pâtes
-Pâtes
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-16
-16.01
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-131
-
-951
-954
-955
-959
-962
+''
+451
+Triphosphates
+''
+452
+Polyphosphates
+''
+471
+Mono- et diglycérides d’acides gras
+''
+575
+Glucono-delta-lactone
+''
 –
-–
-–
-–
-–
-–
-200
+tous les additifs selon annexe 3
+Tofu, tempeh et autres produits à base de protéines végétales
+Tofu, tempeh
+100
+Curcumine
+Produits à base de
+protéines végétales (sans
+tofu et tempeh)
+''
+101
+Riboflavines
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Pâtes
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-15.04
+''
 
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
+''
+''
+''
+''
+''
+17
+17.01
+17.02
+
+134
+
+''
 
 Carotènes
 Acide lactique
@@ -21713,7 +22040,8 @@ Acide ascorbique
 Ascorbate de sodium
 Lécithines
 Acide citrique
-Acide tartrique, L(+)Acide orthophosphorique
+Acide tartrique, L(+)–
+Acide orthophosphorique
 
 160a
 270
@@ -21724,192 +22052,225 @@ Acide tartrique, L(+)Acide orthophosphorique
 334
 338
 
+450
+
+Diphosphates
+
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Hémicellulose de soja
+
+tous les additifs selon annexe 3
+
+–
+
+''
+Pâtes
+Pâtes
+''
+''
+''
+''
+''
+''
+''
+
+''
+16
+16.01
+''
+''
+''
+''
+''
+''
+''
+
 339
 340
 341
 343
+426
 
-tous les additifs selon annexe 3
-
-Sorbate de potassium
 Sorbate de calcium
 Ethanol
 
-Aspartame
-Saccharine
-Sucralose
-Néohespéridine DC
-Sel d’aspartame-acésulfame
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes de transformation
-Arômes de fumée
-Acide sorbique
-
-Additif
-
-–
-
-202
 203
 –
+
+''
+''
+
+''
+''
+
+Additif
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Denrées alimentaires et divers objets usuels
+
+additifs ne sont pas admis
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+100 mg/l
+BPF
+
+2 g/kg
+2 g/kg
+BPF
+BPF
+
+2 g/kg
 
 2 g/kg
 2 g/kg
 2 g/kg
 2 g/kg
+10 g/kg
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-0.6 g/kg
-0.6 g/kg
-15 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-0.6 g/kg
-
-500 mg/kg
-100 mg/kg
-200 mg/kg
-50 mg/kg
-500 mg/kg
-
-Quantité maximale
-
-sauf pâtes sèches et fraîches
-sauf pâtes sèches
-’’
-’’
-’’
-’’
-’’
-uniquement pour nouilles; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-
-seul ou somme de E 200, 202 et 203; exprimée en acide libre;
-rapportée à la pâte; en plus des additifs admis pour les
-produits finis à base de pâte
-’’
-’’
+''
 rapportée à la pâte; non décelable dans le produit fini; en plus
 des additifs admis pour les produits finis à base de pâte
 uniquement lorsqu’ils sont admis dans le produit panifiable
 
-sés, à base d’amidon ou de fruits à coque
-’’
-’’
-’’
-’’
-’’
-
 Remarques
+
+sauf pâtes sèches et fraîches
+sauf pâtes sèches
+''
+''
+''
+''
+''
+uniquement pour nouilles; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+''
+''
+''
+''
+uniquement pour des nouilles orientales prêtes à être
+consommées et préemballées, destinées à la vente au détail
+uniquement pour nouilles; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+''
+''
+sauf pâtes sèches
+''
+sauf pâtes sèches et fraîches
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+0.6 g/kg
+15 g/kg
+
+Quantité maximale
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
+''
 
-132
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-451
-Triphosphates
-’’
-452
-Polyphosphates
-’’
-471
-Mono- et diglycérides d’acides gras
-’’
-575
-Glucono-delta-lactone
-’’
-–
-tous les additifs selon annexe 3
-Tofu, tempeh et autres produits à base de protéines végétales
-Tofu, tempeh
-Produits à base de protéi- 100
-Curcumine
-nes végétales (sans tofu et
-tempeh)
-’’
-101
-Riboflavines
-’’
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+
+''
+
+''
+''
+''
+''
+
+135
+
 102
-Tartrazine
 
-’’
-’’
-’’
-’’
-’’
-17
-17.01
-17.02
+''
+
+''
+
+160e
+160f
+161b
+162
+
+160d
+
+160a
+160c
+
+153
+155
 
 150a
 150b
 150c
+150d
+151
 
 142
 
@@ -21925,221 +22286,16 @@ Tartrazine
 140
 141
 
-450
-
-’’
-
-’’
-
-BPF
-100 mg/l
-
-100 mg/l
-
-2 g/kg
-2 g/kg
-BPF
-BPF
-
-2 g/kg
-
-10 g/kg
-
-Quantité maximale
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-
-BPF
-BPF
-BPF
-
-Jaune de quinoléine
-100 mg/l
-Jaune orangé S
-100 mg/l
-Cochenille
-100 mg/l
-Azorubine
-100 mg/l
-Ponceau 4R
-100 mg/l
-Rouge allura AC
-100 mg/l
-Bleu patenté V
-100 mg/l
-Indigotine
-100 mg/l
-Bleu brillant FCF
-100 mg/l
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Vert S
-100 mg/l
-
-Diphosphates
-
-Hémicellulose de soja
-
-426
-
-’’
-
-’’
-
-Additif
-
 No E
 
 Chiffre Denrée alimentaire
 
-Denrées alimentaires et divers objets usuels
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-additifs ne sont pas admis
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-uniquement pour des nouilles orientales prêtes à être
-consommées et préemballées, destinées à la vente au détail
-uniquement pour nouilles; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-sauf pâtes sèches
-’’
-sauf pâtes sèches et fraîches
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-221
-Sulfite de sodium
-’’
-222
-Bisulfite de sodium
-’’
-223
-Disulfite de sodium
-’’
-224
-Disulfite de potassium
-’’
-226
-Sulfite de calcium
-’’
-227
-Bisulfite de calcium
-’’
-228
-Bisulfite de potassium
-’’
-959
-Néohespéridine DC
-’’
-–
-tous les additifs selon annexe 3
-Boisson à base de soja et boisson à base de céréales
-Boisson à base de soja
-Boisson à base de céréales
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-18
-18.01
-18.02
-
-133
-
-’’
-’’
-
-’’
-’’
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-220
-
-160d
-
-160a
-160c
-
-153
-155
-
-’’
-’’
-
-’’
-’’
+Ordonnance sur les additifs
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Dioxyde de soufre
+Rouge de betterave
 
 Carotènes
 Extrait de paprika, capsanthéine,
@@ -22149,25 +22305,149 @@ Lycopène
 Charbon végétal
 Brun HT
 
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-150d
-151
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
 
-’’
-’’
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Ponceau 4R
+Rouge allura AC
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
 
-’’
-’’
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+
+100 mg/l
+
+BPF
+BPF
+
+BPF
+100 mg/l
+
+BPF
+BPF
+BPF
+BPF
+100 mg/l
+
+100 mg/l
+
+100 mg/l
+
+Quantité maximale
+
+Tartrazine
 
 Additif
 
-No E
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
-Chiffre Denrée alimentaire
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-Ordonnance sur les additifs
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+136
+
+''
+
+''
+
+122
+
+120
+
+104
+110
+
+Azorubine
+
+50 mg/kg
+
+150 mg/kg
+
+150 mg/kg
+50 mg/kg
+
+Jaune de quinoléine
+Jaune orangé S
+
+''
+''
+
+''
+''
+
+Cochenille
+
+BPF
+150 mg/kg
+
+Riboflavines
+Tartrazine
+
+101
+102
+
+''
+''
+
+''
+''
 
 200 mg/l
 200 mg/l
@@ -22178,129 +22458,217 @@ Ordonnance sur les additifs
 200 mg/l
 5 mg/kg
 
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
 BPF
 BPF
 BPF
 BPF
 200 mg/l
 
-100 mg/l
-
-BPF
-BPF
-
-BPF
-100 mg/l
-
-BPF
-100 mg/l
-
 Quantité maximale
 
+150 mg/kg
+
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Dioxyde de soufre
+
+Additif
+
+''
+221
+Sulfite de sodium
+''
+222
+Bisulfite de sodium
+''
+223
+Disulfite de sodium
+''
+224
+Disulfite de potassium
+''
+226
+Sulfite de calcium
+''
+227
+Bisulfite de calcium
+''
+228
+Bisulfite de potassium
+''
+959
+Néohespéridine DC
+''
+–
+tous les additifs selon annexe 3
+Boisson à base de soja et boisson à base de céréales
+Boisson à base de soja
+Boisson à base de
+céréales
+19
+Crèmes et poudings
+19.01 Crèmes et poudings
+100
+Curcumine
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+18
+18.01
+18.02
+
+163
+170
+171
+172
+220
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Denrées alimentaires et divers objets usuels
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au max.
+150 mg/kg
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au max.
+150 mg/kg
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
 sont admis les mêmes additifs que dans les limonades
-’’
+''
 
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement comme exhausteur de saveur
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-101
-102
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+137
 
-’’
-’’
-’’
-’’
-’’
+124
+129
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+160e
+160f
+161b
+162
+163
+170
+171
 
-134
+160d
 
-100
-
-19
-Crèmes et poudings
-19.01 Crèmes et poudings
+160a
+160b
+160c
 
 153
 155
@@ -22319,19 +22687,25 @@ Crèmes et poudings
 140
 141
 
-124
-129
-
-122
-
-120
-
-104
-110
-
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+
+Carotènes
+Annatto, bixine, norbixine
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
 Charbon végétal
 Brun HT
@@ -22342,6 +22716,12 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
+150 mg/kg
+150 mg/kg
+150 mg/kg
+BPF
+BPF
+
 Bleu patenté V
 Indigotine
 Bleu brillant FCF
@@ -22350,24 +22730,19 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
-Ponceau 4R
-Rouge allura AC
+150 mg/kg
+150 mg/kg
+150 mg/kg
+BPF
+BPF
+BPF
+BPF
 
-Azorubine
+150 mg/kg
 
-Cochenille
-
-Jaune de quinoléine
-Jaune orangé S
-
-Riboflavines
-Tartrazine
-
-Curcumine
-
-Additif
-
-Denrées alimentaires et divers objets usuels
+BPF
+10 mg/kg
+BPF
 
 BPF
 50 mg/kg
@@ -22380,183 +22755,172 @@ BPF
 
 150 mg/kg
 
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-
 50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
-
-BPF
-150 mg/kg
-
 150 mg/kg
 
 Quantité maximale
 
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+Ponceau 4R
+Rouge allura AC
+
+Additif
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au max.
-150 mg/kg
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au max.
 150 mg/kg
-’’
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+''
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-135
+''
 
-160a
-160b
-160c
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+
+''
+
+''
+
+''
+
+''
+
+138
+
+172
+234
+
+''
+''
+
+''
+''
+
+355
+
+''
+
+343
+
+''
+
+341
+
+''
 
 340
 
-’’
+''
 
 339
 
-’’
+''
 
 338
 
 297
 
-160e
-160f
-161b
-162
-163
-170
-171
-172
-234
-
-160d
-
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Acide adipique
+
+''
+
+Phosphates de magnésium
+
+''
+
+Phosphates de calcium
+
+''
 
 Phosphates de potassium
 
-’’
+''
 
 Phosphates de sodium
 
-’’
+''
 
 Acide orthophosphorique
 
 Acide fumarique
 
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
 Oxydes et hydroxydes de fer
 Nisine
 
-Carotènes
-Annatto, bixine, norbixine
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
-
 Additif
+
+Denrées alimentaires et divers objets usuels
+
+6 g/kg
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
 
 3 g/kg
 
@@ -22570,31 +22934,10 @@ Additif
 
 4 g/kg
 
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-BPF
-BPF
 BPF
 3 mg/kg
 
-150 mg/kg
-
-BPF
-10 mg/kg
-BPF
-
 Quantité maximale
-
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
 
 uniquement pour poudings de semoule et de tapioca et
 produits similaires
@@ -22606,116 +22949,127 @@ sauf produits sous forme de poudre; seul ou somme de E 338,
 uniquement pour produits sous forme de poudre; seul ou
 somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au max.
-150 mg/kg
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+uniquement pour produits de type gelée; seul ou somme de
+E 355, 356 et 357; exprimée en acide libre
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+139
 
-’’
+''
 
-136
+''
 
-’’
+''
 
-’’
+''
 
-’’
+451
+
+''
+
+436
+450
+
+435
 
 433
+434
 
 363
 405
 416
 432
 
-’’
+''
 
 357
 
-’’
+''
 
 356
-
-’’
-
-355
-
-’’
-
-343
-
-’’
-
-341
 
 No E
 
 Chiffre Denrée alimentaire
 
-1 g/kg
-
-6 g/kg
+Ordonnance sur les additifs
 
 1 g/kg
 
@@ -22725,17 +23079,21 @@ Chiffre Denrée alimentaire
 
 6 g/kg
 
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
-3 g/kg
-
-7 g/kg
+1 g/kg
 
 Quantité maximale
+
+''
+
+Triphosphates
+
+''
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
 
 Acide succinique
 6 g/kg
@@ -22743,57 +23101,51 @@ Alginate de propane-1,2-diol
 5 g/kg
 Gomme karaya
 6 g/kg
-Monolaurate de polyoxyéthylène sorbi- 3 g/kg
-tane
+Monolaurate de polyoxyéthylène sorbita- 3 g/kg
+ne
 Monooléate de polyoxyéthylène sorbitane 3 g/kg
+Monopalmitate de polyoxyéthylène
+3 g/kg
+sorbitane
+Monostéarate de polyoxyéthylène sorbita- 3 g/kg
+ne
+Tristéarate de polyoxyéthylène sorbitane 3 g/kg
+Diphosphates
+3 g/kg
 
-’’
+''
 
 Adipate de potassium
 
-’’
+''
 
 Adipate de sodium
 
-’’
-
-Acide adipique
-
-’’
-
-Phosphates de magnésium
-
-’’
-
-Phosphates de calcium
-
-’’
+''
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+''
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
 
-’’
+''
+
+''
+''
 
 seul ou somme de E 432, 433, 434, 435 et 436
 
 uniquement pour fourrages, nappages et enrobages
 
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-uniquement pour produits de type gelée; seul ou somme de
-E 355, 356 et 357; exprimée en acide libre
 uniquement pour produits contenant des fruits ou aromatisés
 aux fruits et produits sous forme de poudre; seul ou somme
 de E 355, 356 et 357; exprimée en acide libre
@@ -22812,109 +23164,93 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Fruits et légumes
+Fruits
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+20
+20.01
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-137
-
-434
-
-’’
-
-’’
-
-473
-474
-475
-477
-481
-482
-483
-491
-492
-493
-494
-495
-957
-–
-
-’’
+140
 
 452
 
-’’
+''
 
-451
+''
 
-’’
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
 
-436
-450
+Dioxyde de soufre
 
-435
+220
 
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
+221
+222
+223
+224
+226
+227
 
 Sucroesters d’acides gras
 Sucroglycérides
@@ -22930,24 +23266,92 @@ Monooléate de sorbitane
 Monopalmitate de sorbitane
 Thaumatine
 tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Ethylvanilline
+Ethylmaltol
 
-’’
+''
 
 Polyphosphates
 
-’’
-
-Triphosphates
-
-’’
-
-Monopalmitate de polyoxyéthylène
-sorbitane
-Monostéarate de polyoxyéthylène sorbitane
-Tristéarate de polyoxyéthylène sorbitane
-Diphosphates
-
 Additif
+
+473
+474
+475
+477
+481
+482
+483
+491
+492
+493
+494
+495
+957
+–
+–
+–
+–
+–
+–
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Denrées alimentaires et divers objets usuels
+
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+10 mg/kg
+
+10 mg/kg
+
+dans la matière sèche
+''
+
+BPF
+BPF
+BPF
+400 mg/kg
+200 mg/kg
+
+uniquement pour raisins de table et litchis frais; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+mesuré sur les parties comestibles et exprimée en SO2
+''
+''
+''
+''
+''
+''
+
+seul ou somme de E 481 et 482
+''
+seul ou somme de E 491, 492, 493, 494 et 495
+''
+''
+''
+''
+uniquement comme exhausteur de saveur
+
+sauf produits sous forme de poudre; seul ou somme de E 338,
+339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
+uniquement pour produits sous forme de poudre; seul ou
+somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
+exprimée en P2O5
+seul ou somme de E 473 et 474
+''
+
+Remarques
 
 5 g/kg
 5 g/kg
@@ -22967,115 +23371,101 @@ Additif
 
 3 g/kg
 
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
-3 g/kg
-3 g/kg
-
-3 g/kg
-
-3 g/kg
-
 Quantité maximale
-
-seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
-uniquement comme exhausteur de saveur
-
-seul ou somme de E 481 et 482
-’’
-
-’’
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-sauf produits sous forme de poudre; seul ou somme de E 338,
-339, 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-uniquement pour produits sous forme de poudre; seul ou
-somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
-exprimée en P2O5
-seul ou somme de E 473 et 474
-’’
-
-’’
-
-’’
-
-Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
+228
+445
+473
+474
+901
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-138
+''
 
-20.02 Fruits et légumes, crus,
-plus ou moins prêts à
-cuire
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-Dioxyde de soufre
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+
+''
+
+141
+
+''
+
+''
+
+''
+
+''
+
+222
+
+''
+
+''
+
+221
+
+''
+
+''
+
+''
+
+Bisulfite de sodium
+
+''
+
+''
+
+Sulfite de sodium
+
+''
 
 Cire de polyéthylène oxydée
+Dioxyde de soufre
+
+914
+220
 
 Esters de l’acide montanique
 
@@ -23084,9 +23474,21 @@ Cire de carnauba
 Shellac
 Cire microcristalline
 
-220
+Bisulfite de potassium
+Esters glycériques de résine de bois
+Sucroesters d’acides gras
+Sucroglycérides
+Cire d’abeille
 
-914
+Additif
+
+''
+''
+20.02 Fruits et légumes, crus,
+plus ou moins prêts à
+cuire
+''
+''
 
 912
 
@@ -23095,261 +23497,204 @@ Cire microcristalline
 904
 905
 
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Esters glycériques de résine de bois
-Sucroesters d’acides gras
-Sucroglycérides
-Cire d’abeille
-
-Dioxyde de soufre
-
-220
-
-221
-222
-223
-224
-226
-227
-228
-445
-473
-474
-901
-
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Ethylvanilline
-Ethylmaltol
-
-–
-–
-–
-–
-–
-
-’’
-’’
-’’
-’’
-’’
-Fruits et légumes
-Fruits
-
-’’
-’’
-’’
-’’
-’’
-20
-20.01
-
-Additif
-
-No E
-
-Chiffre Denrée alimentaire
-
-Denrées alimentaires et divers objets usuels
-
-300 mg/kg
-
-800 mg/kg
-
-BPF
-
-BPF
-
-BPF
-200 mg/kg
-BPF
-BPF
-
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-10 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-
-10 mg/kg
-
-BPF
-BPF
-BPF
-400 mg/kg
-200 mg/kg
-
-Quantité maximale
-
-uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
-
-uniquement pour pulpe de raifort; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-
-uniquement pour raisins de table et litchis frais; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-mesuré sur les parties comestibles et exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour le traitement en surface des agrumes
-uniquement pour le traitement en surface
-’’
-uniquement pour le traitement en surface des pommes,
-ananas, poires, melons, pêches et agrumes
-’’
-’’
-’’
-uniquement pour le traitement en surface des avocats, mangues, melons, papayes
-uniquement pour le traitement en surface des ananas, avocats,
-mangues, melons, papayes, agrumes
-’’
-
-dans la matière sèche
-’’
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-139
-
-’’
-
-’’
-
-’’
-
-226
-
-’’
-
-’’
-
-224
-
-’’
-
-’’
-
-223
-
-’’
-
-’’
-
-222
-
-’’
-
-’’
-
-221
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+BPF
+800 mg/kg
+
+BPF
+
+BPF
+200 mg/kg
+BPF
+BPF
+
+10 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+
+Quantité maximale
+
+uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour pommes de terre pelées; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pulpe de raifort; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour pommes de terre pelées; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pulpe de raifort; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+
+''
+uniquement pour le traitement en surface des agrumes
+uniquement pour le traitement en surface
+''
+uniquement pour le traitement en surface des pommes,
+ananas, poires, melons, pêches et agrumes
+''
+''
+''
+uniquement pour le traitement en surface des avocats,
+mangues, melons, papayes
+uniquement pour le traitement en surface des ananas, avocats,
+mangues, melons, papayes, agrumes
+''
+uniquement pour pulpe de raifort; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+142
+
+''
+
+''
+
+''
+
+228
+
+''
+
+''
+
+227
+
+''
+
+''
+
+226
+
+''
+
+''
+
+224
+
+''
+
+''
+
+223
+
+No E
+
+Chiffre Denrée alimentaire
+
+Bisulfite de potassium
+
+''
+
+''
+
+Bisulfite de calcium
+
+''
+
+''
+
 Sulfite de calcium
 
-’’
+''
 
-’’
+''
 
 Disulfite de potassium
 
-’’
+''
 
-’’
+''
 
 Disulfite de sodium
 
-’’
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-’’
-
-Sulfite de sodium
-
-’’
+''
 
 Additif
+
+Denrées alimentaires et divers objets usuels
 
 800 mg/kg
 
@@ -23381,8 +23726,6 @@ Additif
 
 Quantité maximale
 
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
 uniquement pour pommes de terre pelées; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pulpe de raifort; seul ou somme de E 220,
@@ -23420,67 +23763,70 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-140
-
-20.03 Préparations de fruits et 101
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Préparations de fruits et
 de légumes (sauf les
 préparations énumérées
+spécifiquement)
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+20.03
+
+''
+
+''
+
+''
+
+143
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+160a
+200
 
 296
 300
@@ -23492,26 +23838,24 @@ préparations énumérées
 333
 440
 509
+101
 
-’’
-
-’’
-
-228
-
-’’
-
-’’
-
-227
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Riboflavines
+Ordonnance sur les additifs
+
+''
+
+''
+
+''
+
+Carotènes
+Acide sorbique
 
 Acide malique
 Acide ascorbique
@@ -23523,28 +23867,22 @@ Citrates de potassium
 Citrates de calcium
 Pectines
 Chlorure de calcium
+Riboflavines
 
-’’
+''
 
-’’
-
-Bisulfite de potassium
-
-’’
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-’’
+''
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
 
 BPF
+2 g/kg
 
 BPF
 BPF
@@ -23556,18 +23894,7 @@ BPF
 BPF
 BPF
 BPF
-
-50 mg/kg
-
-300 mg/kg
-
-800 mg/kg
-
-50 mg/kg
-
-300 mg/kg
-
-800 mg/kg
+BPF
 
 50 mg/kg
 
@@ -23575,22 +23902,23 @@ BPF
 
 Quantité maximale
 
+''
+uniquement pour la pâte de pommes de terre et les pommes
+de terre préfrites; seul ou somme de E 200, 202 et 203;
+exprimée en acide libre
+uniquement pour les sauces à base de fruits, les préparations
+de fruits ou de légumes (excepté les purées, les mousses, les
+compotes, les salades et produits similaires en conserve); seul
+ou somme de E 200, 202 et 203; exprimée en acide libre
+uniquement pour préparations à base d’olives; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; somme de E 210,
+211, 212 et 213 max. 0,5 g/kg; exprimée en acides libres
+uniquement pour les salades prêtes à consommer; seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acides libres
+
 uniquement pour produits à base de pommes de terre
 
-uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour pommes de terre pelées; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pulpe de raifort; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour pommes de terre pelées; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pulpe de raifort; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pulpe d’oignon, d’échalote et d’ail; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
@@ -23602,71 +23930,233 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-141
+''
 
-160a
-200
+''
 
-spécifiquement)
-’’
-’’
-
-’’
-’’
-
-’’
-
-203
-
-’’
-
-’’
-
-’’
+144
 
 202
 
-’’
+''
 
-’’
+''
 
-’’
+211
+
+''
+
+210
+
+''
+
+''
+
+''
+
+203
+
+''
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Benzoate de sodium
+
+''
+
+Acide benzoïque
+
+''
+
+''
+
+''
+
+Sorbate de calcium
+
+''
+
+''
+
+''
+
+Sorbate de potassium
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+0.5 g/kg
+
+1.5 g/kg
+
+0.5 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+2 g/kg
+
+Quantité maximale
+
+uniquement pour la pâte de pommes de terre et les pommes
+de terre préfrites; seul ou somme de E 200, 202 et 203;
+exprimée en acide libre
+uniquement pour les sauces à base de fruits, les préparations
+de fruits ou de légumes (excepté les purées, les mousses, les
+compotes, les salades et produits similaires en conserve); seul
+ou somme de E 200, 202 et 203; exprimée en acide libre
+uniquement pour préparations à base d’olives; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; somme de E 210,
+211, 212 et 213 max. 0,5 g/kg; exprimée en acides libres
+uniquement pour les salades prêtes à consommer; seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acides libres
+uniquement pour la pâte de pommes de terre et les pommes
+de terre préfrites; seul ou somme de E 200, 202 et 203;
+exprimée en acide libre
+uniquement pour les sauces à base de fruits, les préparations
+de fruits ou de légumes (excepté les purées, les mousses, les
+compotes, les salades et produits similaires en conserve); seul
+ou somme de E 200, 202 et 203; exprimée en acide libre
+uniquement pour préparations à base d’olives; seul ou somme
+de E 200, 202, 203, 210, 211, 212 et 213; somme de E 210,
+211, 212 et 213 max. 0,5 g/kg; exprimée en acides libres
+uniquement pour les salades prêtes à consommer; seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acides libres
+uniquement pour préparations à base d’olives; seul ou somme
+de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour les salades prêtes à consommer; seul ou
+somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
+en acides libres
+uniquement pour préparations à base d’olives; seul ou somme
+de E 210, 211, 212 et 213; exprimée en acide libre
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+145
+
+''
+
+''
+
+''
+
+''
+
+''
+
+221
+
+''
+
+''
+
+220
+
+''
+
+213
+
+''
+
+212
 
 No E
 
@@ -23674,187 +24164,39 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+''
 
-Sorbate de calcium
+''
 
-’’
+Sulfite de sodium
 
-’’
+''
 
-’’
-
-Sorbate de potassium
-
-’’
-
-’’
-
-’’
-
-Carotènes
-Acide sorbique
-
-Additif
-
-1 g/kg
-
-2 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-1 g/kg
-
-2 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-1 g/kg
-
-BPF
-2 g/kg
-
-Quantité maximale
-
-’’
-uniquement pour la pâte de pommes de terre et les pommes
-de terre préfrites; seul ou somme de E 200, 202 et 203;
-exprimée en acide libre
-uniquement pour les sauces à base de fruits, les préparations
-de fruits ou de légumes (excepté les purées, les mousses, les
-compotes, les salades et produits similaires en conserve); seul
-ou somme de E 200, 202 et 203; exprimée en acide libre
-uniquement pour préparations à base d’olives; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; somme de
-E 210, 211, 212 et 213 max. 0,5 g/kg; exprimée en acides
-libres
-uniquement pour les salades prêtes à consommer; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
-en acides libres
-uniquement pour la pâte de pommes de terre et les pommes
-de terre préfrites; seul ou somme de E 200, 202 et 203;
-exprimée en acide libre
-uniquement pour les sauces à base de fruits, les préparations
-de fruits ou de légumes (excepté les purées, les mousses, les
-compotes, les salades et produits similaires en conserve); seul
-ou somme de E 200, 202 et 203; exprimée en acide libre
-uniquement pour préparations à base d’olives; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; somme de
-E 210, 211, 212 et 213 max. 0,5 g/kg; exprimée en acides
-libres
-uniquement pour les salades prêtes à consommer; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
-en acides libres
-uniquement pour la pâte de pommes de terre et les pommes
-de terre préfrites; seul ou somme de E 200, 202 et 203;
-exprimée en acide libre
-uniquement pour les sauces à base de fruits, les préparations
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-142
-
-’’
-
-’’
-
-’’
-
-220
-
-’’
-
-213
-
-’’
-
-212
-
-’’
-
-211
-
-’’
-
-210
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
+''
 
 Dioxyde de soufre
 
-’’
+''
 
 Benzoate de calcium
 
-’’
+''
 
 Benzoate de potassium
 
-’’
-
-Benzoate de sodium
-
-’’
-
-Acide benzoïque
-
-’’
-
-’’
+''
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+50 mg/kg
+
+100 mg/kg
 
 800 mg/l
 
@@ -23868,45 +24210,18 @@ Denrées alimentaires et divers objets usuels
 
 1.5 g/kg
 
-0.5 g/kg
-
-1.5 g/kg
-
-0.5 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
 Quantité maximale
 
-de fruits ou de légumes (excepté les purées, les mousses, les
-compotes, les salades et produits similaires en conserve); seul
-ou somme de E 200, 202 et 203; exprimée en acide libre
-uniquement pour préparations à base d’olives; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; somme de
-E 210, 211, 212 et 213 max. 0,5 g/kg; exprimée en acides
-libres
 uniquement pour les salades prêtes à consommer; seul ou
 somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
 en acides libres
-uniquement pour préparations à base d’olives; seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour préparations à base d’olives; seul ou somme
+de E 210, 211, 212 et 213; exprimée en acide libre
 uniquement pour les salades prêtes à consommer; seul ou
 somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
 en acides libres
-uniquement pour préparations à base d’olives; seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
-uniquement pour les salades prêtes à consommer; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
-en acides libres
-uniquement pour préparations à base d’olives; seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
-uniquement pour les salades prêtes à consommer; seul ou
-somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
-en acides libres
-uniquement pour préparations à base d’olives; seul ou
-somme de E 210, 211, 212 et 213; exprimée en acide libre
+uniquement pour préparations à base d’olives; seul ou somme
+de E 210, 211, 212 et 213; exprimée en acide libre
 uniquement pour les salades prêtes à consommer; seul ou
 somme de E 200, 202, 203, 210, 211, 212 et 213; exprimée
 en acides libres
@@ -23914,123 +24229,6 @@ uniquement pour les extraits de fruits gélifiants et la pectine
 liquide destinés à la remise au consommateur; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-143
-
-’’
-
-’’
-
-’’
-
-’’
-
-223
-
-’’
-
-’’
-
-222
-
-’’
-
-’’
-
-221
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-’’
-
-Disulfite de sodium
-
-’’
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-’’
-
-Sulfite de sodium
-
-’’
-
-’’
-
-Additif
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-Quantité maximale
-
 uniquement pour les pommes de terre transformées, la pâte
 de pommes de terre et les fourrages à base de fruits pour
 pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
@@ -24047,122 +24245,96 @@ pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
 224, 226, 227 et 228; exprimée en SO2
 uniquement pour les légumes blancs; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour les extraits de fruits gélifiants et la pectine
-liquide destinés à la remise au consommateur; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
-uniquement pour les pommes de terre transformées, la pâte
-de pommes de terre et les fourrages à base de fruits pour
-pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour les légumes blancs; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour les extraits de fruits gélifiants et la pectine
-liquide destinés à la remise au consommateur; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
-uniquement pour les pommes de terre transformées, la pâte
-de pommes de terre et les fourrages à base de fruits pour
-pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+146
 
-’’
+222
 
-144
+''
 
-’’
-
-’’
-
-’’
-
-228
-
-’’
-
-’’
-
-227
-
-’’
-
-’’
+''
 
 226
 
-’’
+''
 
-’’
+''
 
 224
+
+''
+
+''
+
+223
+
+''
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Bisulfite de potassium
-
-’’
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-’’
-
 Sulfite de calcium
 
-’’
+''
 
-’’
+''
 
 Disulfite de potassium
 
-’’
+''
+
+''
+
+Disulfite de sodium
+
+''
+
+''
+
+Bisulfite de sodium
 
 Additif
 
@@ -24188,10 +24360,16 @@ Denrées alimentaires et divers objets usuels
 
 800 mg/l
 
-50 mg/kg
-
 Quantité maximale
 
+uniquement pour les extraits de fruits gélifiants et la pectine
+liquide destinés à la remise au consommateur; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+uniquement pour les pommes de terre transformées, la pâte
+de pommes de terre et les fourrages à base de fruits pour
+pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
 uniquement pour les légumes blancs; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour les extraits de fruits gélifiants et la pectine
@@ -24208,6 +24386,153 @@ uniquement pour les extraits de fruits gélifiants et la pectine
 liquide destinés à la remise au consommateur; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2
+uniquement pour les pommes de terre transformées, la pâte
+de pommes de terre et les fourrages à base de fruits pour
+pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour les légumes blancs; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour les extraits de fruits gélifiants et la pectine
+liquide destinés à la remise au consommateur; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+147
+
+''
+
+''
+
+''
+
+300
+301
+302
+330
+331
+332
+333
+
+''
+
+''
+
+228
+
+''
+
+''
+
+227
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Acide ascorbique
+Ascorbate de sodium
+Ascorbate de calcium
+Acide citrique
+Citrates de sodium
+Citrates de potassium
+Citrates de calcium
+
+''
+
+''
+
+Bisulfite de potassium
+
+''
+
+''
+
+Bisulfite de calcium
+
+''
+
+''
+
+Additif
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
+Quantité maximale
+
 uniquement pour les pommes de terre transformées, la pâte
 de pommes de terre et les fourrages à base de fruits pour
 pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
@@ -24226,128 +24551,6 @@ uniquement pour les légumes blancs; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour les extraits de fruits gélifiantset la pectine
 liquide destinés à la remise au consommateur; seul ou somme
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-145
-
-’’
-
-’’
-
-’’
-
-340
-
-’’
-
-339
-
-’’
-
-300
-301
-302
-330
-331
-332
-333
-338
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Phosphates de potassium
-
-’’
-
-Phosphates de sodium
-
-’’
-
-Acide ascorbique
-Ascorbate de sodium
-Ascorbate de calcium
-Acide citrique
-Citrates de sodium
-Citrates de potassium
-Citrates de calcium
-Acide orthophosphorique
-
-’’
-
-’’
-
-Additif
-
-5 g/kg
-
-4 g/kg
-
-5 g/kg
-
-4 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-5 g/kg
-
-50 mg/kg
-
-100 mg/kg
-
-Quantité maximale
-
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2
 uniquement pour les pommes de terre transformées, la pâte
@@ -24357,79 +24560,195 @@ pâtisserie en croûtes; seul ou somme de E 220, 221, 222, 223,
 uniquement pour les légumes blancs; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour compotes de fruits
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour produits à base de pommes de terre
-(y compris les produits congelés, surgelés, réfrigérés et
-séchés) ainsi que les pommes de terre préfrites, congelées ou
-surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
-451 et 452; exprimée enP2O5
-uniquement pour nappages des produits à base de légumes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour produits à base de pommes de terre
-(y compris les produits congelés, surgelés, réfrigérés et
-séchés) ainsi que les pommes de terre préfrites, congelées ou
-surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
-451 et 452; exprimée enP2O5
-uniquement pour nappages des produits à base de légumes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour produits à base de pommes de terre
-(y compris les produits congelés, surgelés, réfrigérés et
-séchés) ainsi que les pommes de terre préfrites, congelées ou
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+148
 
-’’
+338
 
-146
+''
 
-’’
+''
 
-’’
+''
 
-’’
+341
 
-’’
+''
+
+340
+
+''
+
+339
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+Phosphates de calcium
+
+''
+
+Phosphates de potassium
+
+''
+
+Phosphates de sodium
+
+''
+
+Acide orthophosphorique
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
+5 g/kg
+
+Quantité maximale
+
+uniquement pour produits à base de pommes de terre
+(y compris les produits congelés, surgelés, réfrigérés et
+séchés) ainsi que les pommes de terre préfrites, congelées ou
+surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
+451 et 452; exprimée enP2O5
+uniquement pour nappages des produits à base de légumes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour produits à base de pommes de terre
+(y compris les produits congelés, surgelés, réfrigérés et
+séchés) ainsi que les pommes de terre préfrites, congelées ou
+surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
+451 et 452; exprimée enP2O5
+uniquement pour nappages des produits à base de légumes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour produits à base de pommes de terre
+(y compris les produits congelés, surgelés, réfrigérés et
+séchés) ainsi que les pommes de terre préfrites, congelées ou
+surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
+451 et 452; exprimée enP2O5
+uniquement pour nappages des produits à base de légumes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour produits à base de pommes de terre
+(y compris les produits congelés, surgelés, réfrigérés et
+séchés) ainsi que les pommes de terre préfrites, congelées ou
+surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
+451 et 452; exprimée enP2O5
+uniquement pour nappages des produits à base de légumes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+
+Remarques
+
+817.022.31
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+149
+
+343
+
+''
+
+''
+
+452
+
+''
+
+451
+
+''
 
 450
 
@@ -24438,40 +24757,29 @@ Remarques
 405
 426
 
-’’
-
-343
-
-’’
-
-341
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Ordonnance sur les additifs
+
+Polyphosphates
+
+''
+
+Triphosphates
+
+''
 
 Diphosphates
 
-Pectines
+5 g/kg
 
-Alginate de propane-1,2-diol
-Hémicellulose de soja
+4 g/kg
 
-’’
-
-Phosphates de magnésium
-
-’’
-
-Phosphates de calcium
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
+5 g/kg
 
 4 g/kg
 
@@ -24482,42 +24790,48 @@ BPF
 5 g/kg
 10 g/kg
 
+Alginate de propane-1,2-diol
+Hémicellulose de soja
+
+Pectines
+
 4 g/kg
 
 5 g/kg
-
-4 g/kg
-
-5 g/kg
-
-4 g/kg
 
 Quantité maximale
 
-uniquement pour nappages des produits à base de légumes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+''
+
+Phosphates de magnésium
+
+Additif
 
 uniquement pour produits à base de pommes de terre préemballés destinés à la vente au détail
-uniquement pour compotes de fruits, sauf compote de pommes
+uniquement pour compotes de fruits, sauf compote de
+pommes
+uniquement pour produits à base de pommes de terre
+(y compris les produits congelés, surgelés, réfrigérés et
+séchés) ainsi que les pommes de terre préfrites, congelées ou
+surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
+451 et 452; exprimée enP2O5
+uniquement pour nappages des produits à base de légumes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+uniquement pour produits à base de pommes de terre
+(y compris les produits congelés, surgelés, réfrigérés et
+séchés) ainsi que les pommes de terre préfrites, congelées ou
+surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
+451 et 452; exprimée enP2O5
+uniquement pour nappages des produits à base de légumes;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
 uniquement pour produits à base de pommes de terre
 (y compris les produits congelés, surgelés, réfrigérés et
 séchés) ainsi que les pommes de terre préfrites, congelées ou
 surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
 451 et 452; exprimée enP2O5
 
-surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
-451 et 452; exprimée enP2O5
-uniquement pour nappages des produits à base de légumes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour produits à base de pommes de terre
-(y compris les produits congelés, surgelés, réfrigérés et
-séchés) ainsi que les pommes de terre préfrites, congelées ou
-surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
-451 et 452; exprimée enP2O5
-uniquement pour nappages des produits à base de légumes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
 uniquement pour produits à base de pommes de terre
 (y compris les produits congelés, surgelés, réfrigérés et
 séchés) ainsi que les pommes de terre préfrites, congelées ou
@@ -24531,90 +24845,151 @@ Remarques
 
 817.022.31
 
-’’
-
-’’
-
-’’
-
-’’
+''
 509
-’’
+''
 950
-’’
+''
 951
-’’
+''
 954
-’’
+''
 955
-’’
+''
 959
-’’
+''
 962
-’’
+''
 –
-’’
+''
 –
-’’
 –
-’’
+''
+''
 –
 Fruits et légumes, confits, 100
 cristallisés ou glacés
-’’
+''
 101
-’’
+''
 102
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 20.04
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-147
+''
+''
+''
+''
+''
 
-’’
-’’
+150
 
-451
-
-’’
-
-’’
+131
+132
+133
+140
+141
 
 104
+110
+120
+122
+124
+127
+129
 
-’’
+''
 
-452
+''
 
-’’
+''
+
+''
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+BPF
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
 
 Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Ponceau 4R
+Erythrosine
+Rouge allura AC
+
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+
+BPF
+BPF
+BPF
+200 mg/kg
+
+BPF
+350 mg/kg
+350 mg/kg
+160 mg/kg
+140 mg/kg
+50 mg/kg
+350 mg/kg
+
+4 g/kg
+
+Quantité maximale
 
 Riboflavines
 Tartrazine
@@ -24632,165 +25007,134 @@ Arômes naturels
 Arômes id. aux naturels
 Curcumine
 
-’’
-
-Polyphosphates
-
-’’
-
-Triphosphates
+''
 
 Additif
 
-200 mg/kg
-
-BPF
-200 mg/kg
-
-BPF
-BPF
-BPF
-200 mg/kg
-
-BPF
-350 mg/kg
-350 mg/kg
-160 mg/kg
-140 mg/kg
-50 mg/kg
-350 mg/kg
-
-4 g/kg
-
-5 g/kg
-
-4 g/kg
-
-5 g/kg
-
-Quantité maximale
+Denrées alimentaires et divers objets usuels
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
+''
+''
+''
+''
+''
+uniquement pour cerises
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-452; exprimée en P2O5
-uniquement pour produits à base de pommes de terre
-(y compris les produits congelés, surgelés, réfrigérés et
-séchés) ainsi que les pommes de terre préfrites, congelées ou
-surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
-451 et 452; exprimée enP2O5
-uniquement pour nappages des produits à base de légumes;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-uniquement pour produits à base de pommes de terre
-(y compris les produits congelés, surgelés, réfrigérés et
-séchés) ainsi que les pommes de terre préfrites, congelées ou
-surgelées; seul ou somme de E 338, 339, 340, 341, 343, 450,
-451 et 452; exprimée enP2O5
 uniquement pour nappages des produits à base de légumes;
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
 uniquement pour compotes de fruits
 uniquement pour salades prêtes à consommer
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 sauf compotes de fruits
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+151
 
-’’
-’’
-’’
-’’
-’’
+142
 
-148
+''
 
-110
-120
-122
-124
-127
-129
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
+202
+203
+210
+211
+212
+213
+220
 
 160e
 160f
 161b
 162
 163
+170
+171
+172
+200
 
 160d
 
@@ -24806,54 +25150,69 @@ Remarques
 150d
 151
 
-142
-
-131
-132
-133
-140
-141
-
 No E
 
 Chiffre Denrée alimentaire
 
+Ordonnance sur les additifs
+
 200 mg/kg
 200 mg/kg
 200 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+100 mg/kg
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Dioxyde de soufre
+
 200 mg/kg
+
+BPF
+BPF
+
+BPF
 200 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
 200 mg/kg
 
 Quantité maximale
 
-BPF
-200 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
 
 Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-200 mg/kg
 
 Charbon végétal
 Brun HT
@@ -24864,35 +25223,26 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-Bleu patenté V
-200 mg/kg
-Indigotine
-200 mg/kg
-Bleu brillant FCF
-200 mg/kg
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
 Vert S
-200 mg/kg
-
-Jaune orangé S
-Cochenille
-Azorubine
-Ponceau 4R
-Erythrosine
-Rouge allura AC
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
+exprimée en acide libre
+''
+''
+''
+''
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -24902,97 +25252,97 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-’’
-’’
-’’
-’’
-uniquement pour cerises
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 Fruits et légumes en
 conserve
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 20.05
 
-149
+''
+''
 
-170
-171
-172
-200
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+152
 
-’’
-’’
-’’
-’’
+221
+222
+223
+224
+226
+227
+228
+481
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+104
+110
+120
+122
+124
+127
+''
+
+101
+102
 
 521
 522
@@ -25006,28 +25356,45 @@ conserve
 482
 520
 
-221
-222
-223
-224
-226
-227
-228
-481
-
-202
-203
-210
-211
-212
-213
-220
-
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+BPF
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+150 mg/kg
+
+Riboflavines
+Tartrazine
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Ponceau 4R
+Erythrosine
+''
+
+BPF
+BPF
+BPF
+200 mg/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+
+2 g/kg
+200 mg/kg
+
+Stéaroyl-2-lactylate de calcium
+Sulfate d’aluminium
 
 Sulfate d’aluminium sodique
 Sulfate d’aluminium potassique
@@ -25038,8 +25405,16 @@ Arômes naturels
 Arômes id. aux naturels
 Curcumine
 
-Stéaroyl-2-lactylate de calcium
-Sulfate d’aluminium
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+2 g/kg
+
+Quantité maximale
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -25050,154 +25425,120 @@ Bisulfite de calcium
 Bisulfite de potassium
 Stéaroyl-2-lactylate de sodium
 
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Dioxyde de soufre
-
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-
 Additif
 
-BPF
-BPF
-BPF
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-2 g/kg
-200 mg/kg
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-2 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-100 mg/kg
-
-BPF
-BPF
-BPF
-1 g/kg
-
-Quantité maximale
+Denrées alimentaires et divers objets usuels
 
 uniquement pour fruits rouges en conserve; seul ou somme
 de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour fruits rouges en conserve
+uniquement pour fruits rouges en conserve; seul ou somme
+de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+uniquement pour cerises pour cocktails
+uniquement pour bigarreaux au sirop et pour cocktails de
+fruits
 
-seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
-exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement pour mostarda di frutta; seul ou somme de E 481
 et 482
-’’
+''
 seul ou somme de E 520, 521, 522 et 523; exprimée en
 aluminium
-’’
-’’
-’’
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-150
+''
 
-101
-102
+''
+''
+''
+''
+''
 
-’’
-’’
+153
 
-’’
-’’
+129
+
+''
+
+''
+
+160e
+160f
+161b
+162
+163
+
+160d
+
+160a
+160c
 
 153
 155
@@ -25216,19 +25557,22 @@ Remarques
 140
 141
 
-129
-
-104
-110
-120
-122
-124
-127
-’’
-
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
+Anthocyanes
+
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
 Charbon végétal
 Brun HT
@@ -25239,6 +25583,12 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+
 Bleu patenté V
 Indigotine
 Bleu brillant FCF
@@ -25247,22 +25597,16 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
-Rouge allura AC
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
 
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
-Azorubine
-Ponceau 4R
-Erythrosine
-’’
+200 mg/kg
 
-Riboflavines
-Tartrazine
-
-Additif
-
-Denrées alimentaires et divers objets usuels
+BPF
+BPF
 
 BPF
 200 mg/kg
@@ -25275,192 +25619,183 @@ BPF
 
 200 mg/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-150 mg/kg
-
-BPF
 200 mg/kg
 
 Quantité maximale
 
-uniquement pour fruits rouges en conserve; seul ou somme
-de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour fruits rouges en conserve
-’’
-’’
-’’
-uniquement pour fruits rouges en conserve; seul ou somme
-de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour fruits rouges en conserve
-uniquement pour fruits rouges en conserve; seul ou somme
+Rouge allura AC
 
+Additif
+
+uniquement pour fruits rouges en conserve; seul ou somme
+de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+uniquement pour fruits rouges en conserve
+''
+
+uniquement pour fruits rouges en conserve; seul ou somme
+de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour fruits rouges en conserve
+''
+''
+''
+uniquement pour fruits rouges en conserve; seul ou somme
+de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour fruits rouges en conserve
 uniquement pour fruits rouges en conserve; seul ou somme
 de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-uniquement pour cerises pour cocktails
-uniquement pour bigarreaux au sirop et pour cocktails de
-fruits
+uniquement pour fruits rouges en conserve
+''
+
 uniquement pour fruits rouges en conserve; seul ou somme
 de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 uniquement pour fruits rouges en conserve
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-151
+''
 
-160a
-160c
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+154
 
-223
-
-’’
-
-222
-
-’’
-
-221
-
-’’
-
-160e
-160f
-161b
-162
-163
 170
 171
 172
+211
 220
 
-160d
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+
+224
+
+''
+
+''
+
+223
+
+''
+
+222
+
+''
+
+221
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+''
 
-’’
+''
+
+Disulfite de potassium
+
+''
+
+''
 
 Disulfite de sodium
 
-’’
+''
 
 Bisulfite de sodium
 
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
+Benzoate de sodium
 Dioxyde de soufre
-
-Carotènes
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
 
 Additif
 
+Denrées alimentaires et divers objets usuels
+
+30 mg/kg
+
+100 mg/kg
+
+250 mg/kg
+
+30 mg/kg
+
 100 mg/kg
 
 250 mg/kg
@@ -25475,34 +25810,18 @@ Additif
 
 100 mg/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
 BPF
 BPF
 BPF
-BPF
-BPF
+1000 mg/kg
 250 mg/kg
-
-200 mg/kg
-
-BPF
-BPF
 
 Quantité maximale
 
-uniquement pour fruits rouges en conserve; seul ou somme
-de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-uniquement pour fruits rouges en conserve
-’’
-’’
-’’
-’’
+''
+''
+''
+uniquement pour le lait de coco pasteurisé
 uniquement pour tranches de citron; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pommes de terre, bigarreaux, fruits secs
@@ -25521,77 +25840,89 @@ réhydratés et litchis; seul ou somme de E 220, 221, 222, 223,
 uniquement pour tranches de citron; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pommes de terre, bigarreaux, fruits secs
-
-de E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour fruits rouges en conserve
-’’
+réhydratés et litchis; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour le lait de coco et la crème de coco; seul ou
+somme de E 223 et 224; exprimée en SO2
+uniquement pour tranches de citron; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pommes de terre, bigarreaux, fruits secs
+réhydratés et litchis; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour le lait de coco et la crème de coco; seul ou
+somme de E 223 et 224; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+155
 
-’’
+226
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-152
-
-224
-
-’’
-
-’’
+''
 
 260
 261
@@ -25605,24 +25936,29 @@ Remarques
 325
 326
 327
+330
+331
+332
+333
+334
+335
+336
 
-’’
+''
 
 228
 
-’’
+''
 
 227
 
-’’
-
-226
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
 
 Acide acétique
 Acétate de potassium
@@ -25636,27 +25972,28 @@ Ascorbate de calcium
 Lactate de sodium
 Lactate de potassium
 Lactate de calcium
+Acide citrique
+Citrates de sodium
+Citrates de potassium
+Citrates de calcium
+Acide tartrique, L(+)–
+Tartrates de sodium
+Tartrates de potassium
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
+''
 
 Sulfite de calcium
 
-’’
-
-Disulfite de potassium
-
 Additif
 
-Denrées alimentaires et divers objets usuels
-
 BPF
 BPF
 BPF
@@ -25669,10 +26006,13 @@ BPF
 BPF
 BPF
 BPF
-
-100 mg/kg
-
-250 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
 
 100 mg/kg
 
@@ -25688,13 +26028,6 @@ BPF
 
 Quantité maximale
 
-réhydratés et litchis; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour tranches de citron; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pommes de terre, bigarreaux, fruits secs
-réhydratés et litchis; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
 uniquement pour tranches de citron; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pommes de terre, bigarreaux, fruits secs
@@ -25715,132 +26048,129 @@ Remarques
 
 817.022.31
 
-153
+''
 
-150a
-150b
-150c
-150d
-160a
-162
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-
-’’
-330
-’’
-331
-’’
-332
-’’
-333
-’’
-334
-’’
-335
-’’
-336
-’’
-337
-’’
-385
-’’
+''
+466
+''
+471
+''
+473
+''
 509
-’’
+''
 512
-’’
+''
 575
-’’
+''
 900
-’’
+''
 950
-’’
+''
 951
-’’
+''
 954
-’’
+''
 955
-’’
+''
 959
-’’
+''
 962
-’’
+''
 –
-’’
+''
 –
-’’
 –
+''
 Fruits et légumes conser- 101
 vés dans le vinaigre, la
 saumure ou l’huile
-’’
-140
-’’
-141
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+20.06
+
+156
+
+337
+385
+412
+415
+418
+432
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+436
+
+435
+
+434
+
+433
 
 No E
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-20.06
-
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Chlorophylles, chlorophyllines
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Carotènes
-Rouge de bettrave
-
-Acide citrique
-Citrates de sodium
-Citrates de potassium
-Citrates de calcium
-Acide tartrique, L(+)Tartrates de sodium
-Tartrates de potassium
 Tartrate de sodium et de potassium
 EDTA de calcium disodium
+Farine de graines de guar
+Gomme xanthane
+Gomme gellane
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Carboxyméthylcellulose sodique
+Mono- et diglycérides d’acides gras
+Sucroesters d’acides gras
 Chlorure de calcium
 Chlorure d’étain II
 Glucono-delta-lactone
@@ -25858,25 +26188,15 @@ Riboflavines
 
 Additif
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
+Denrées alimentaires et divers objets usuels
+
+uniquement pour le lait de coco et la crème de coco
+''
+''
 
 BPF
 BPF
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-250 mg/kg
+1500 mg/kg
 BPF
 25 mg/kg
 BPF
@@ -25892,161 +26212,173 @@ BPF
 BPF
 BPF
 
-Quantité maximale
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
 uniquement pour légumes sans olives
 
 uniquement pour conserves aigres-douces
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
 uniquement pour asperges blanches; exprimée en étain
 
+''
+
+''
+
+''
+
 uniquement pour légumineuses et artichauts
+uniquement pour le lait de coco et la crème de coco
+''
+''
+uniquement pour le lait de coco et la crème de coco; seul ou
+somme de E 432, 433, 434, 435 et 436
+''
 
 Remarques
 
+1000 mg/kg
+
+1000 mg/kg
+
+1000 mg/kg
+
+1000 mg/kg
+
+BPF
+250 mg/kg
+BPF
+BPF
+BPF
+1000 mg/kg
+
+Quantité maximale
+
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+157
 
-’’
+140
+141
 
-’’
+''
+''
 
-’’
-
-’’
-
-’’
-
-154
-
-163
-200
-
-’’
-’’
-
-’’
-’’
-
-213
-
-’’
-
-212
-
-’’
+''
+''
 
 211
 
-’’
+''
 
 210
 
-’’
+''
 
 203
 
-’’
+''
 
 202
 
-’’
+''
+
+150a
+150b
+150c
+150d
+160a
+162
+163
+200
 
 No E
 
 Chiffre Denrée alimentaire
 
-Benzoate de calcium
-
-’’
-
-Benzoate de potassium
-
-’’
+Ordonnance sur les additifs
 
 Benzoate de sodium
 
-’’
+''
 
 Acide benzoïque
 
-’’
+''
 
 Sorbate de calcium
 
-’’
+''
 
 Sorbate de potassium
 
-’’
+''
 
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Carotènes
+Rouge de betterave
 Anthocyanes
 Acide sorbique
 
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-0.5 g/kg
-
-2 g/kg
-
-0.5 g/kg
-
-2 g/kg
 
 0.5 g/kg
 
@@ -26065,13 +26397,26 @@ Denrées alimentaires et divers objets usuels
 2 g/kg
 
 BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
 1 g/kg
+
+BPF
+BPF
 
 Quantité maximale
 
-uniquement pour légumes (sans olives); seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
+''
+''
+''
+''
+''
+''
+''
 uniquement pour olives; seul ou somme de E 200, 202, 203,
 210, 211, 212 et 213; exprimée en acide libre
 uniquement pour légumes (sans olives); seul ou somme de
@@ -26082,13 +26427,8 @@ uniquement pour olives; seul ou somme de E 200, 202, 203,
 uniquement pour légumes (sans olives); seul ou somme de
 E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
 libre
-uniquement pour olives; seul ou somme de E 210, 211, 212
-et 213; exprimée en acide libre
-uniquement pour légumes (sans olives); seul ou somme de
-E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
-libre
-uniquement pour olives; seul ou somme de E 210, 211, 212
-et 213; exprimée en acide libre
+uniquement pour olives; seul ou somme de E 200, 202, 203,
+210, 211, 212 et 213; exprimée en acide libre
 uniquement pour légumes (sans olives); seul ou somme de
 E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
 libre
@@ -26100,127 +26440,118 @@ libre
 uniquement pour olives; seul ou somme de E 210, 211, 212
 et 213; exprimée en acide libre
 
-’’
-uniquement pour olives; seul ou somme de E 200, 202, 203,
-210, 211, 212 et 213; exprimée en acide libre
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-155
+158
 
-’’
+''
 
-’’
+''
 
-’’
-
-226
-
-’’
-
-224
-
-’’
+''
 
 223
 
-’’
+''
 
 222
 
-’’
+''
 
 221
 
-’’
+''
 
 220
+
+''
+
+213
+
+''
+
+212
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Sulfite de calcium
-
-’’
-
-Disulfite de potassium
-
-’’
-
 Disulfite de sodium
 
-’’
+''
 
 Bisulfite de sodium
 
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
 Dioxyde de soufre
 
-’’
+''
+
+Benzoate de calcium
+
+''
+
+Benzoate de potassium
+
+''
 
 Additif
 
-500 mg/kg
-
-100 mg/kg
-
-500 mg/kg
-
-100 mg/kg
+Denrées alimentaires et divers objets usuels
 
 500 mg/kg
 
@@ -26238,8 +26569,26 @@ Additif
 
 2 g/kg
 
+0.5 g/kg
+
+2 g/kg
+
+0.5 g/kg
+
+2 g/kg
+
 Quantité maximale
 
+uniquement pour légumes (sans olives); seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour olives; seul ou somme de E 210, 211, 212
+et 213; exprimée en acide libre
+uniquement pour légumes (sans olives); seul ou somme de
+E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
+libre
+uniquement pour olives; seul ou somme de E 210, 211, 212
+et 213; exprimée en acide libre
 uniquement pour légumes (sans olives); seul ou somme de
 E 200, 202, 203, 210, 211, 212 et 213; exprimée en acide
 libre
@@ -26264,155 +26613,135 @@ seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 uniquement pour poivrons jaunes conservés dans la saumure;
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-sauf olives et poivrons jaunes conservés dans la saumure;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour poivrons jaunes conservés dans la saumure;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-sauf olives et poivrons jaunes conservés dans la saumure;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour poivrons jaunes conservés dans la saumure;
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-156
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-585
-950
-951
-954
-955
+''
+
+''
+''
+''
+''
+
+159
+
+''
+
+''
+
+''
 
 339
 340
 341
 343
-450
-451
-452
-579
 
 338
 
-’’
+''
 
 228
 
-’’
+''
 
 227
+
+''
+
+226
+
+''
+
+224
 
 No E
 
 Chiffre Denrée alimentaire
 
-Lactate de fer (II)
-Acésulfame K
-Aspartame
-Saccharine
-Sucralose
+Ordonnance sur les additifs
 
 Phosphates de sodium
 Phosphates de potassium
 Phosphates de calcium
 Phosphates de magnésium
-Diphosphates
-Triphosphates
-Polyphosphates
-Gluconate de fer (II)
 
 Acide orthophosphorique
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
+''
+
+Sulfite de calcium
+
+''
+
+Disulfite de potassium
+
+''
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-150 mg/kg
-200 mg/kg
-300 mg/kg
-160 mg/kg
-180 mg/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 
 5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-150 mg/kg
 
-5 g/kg
+100 mg/kg
+
+500 mg/kg
+
+100 mg/kg
+
+500 mg/kg
 
 100 mg/kg
 
@@ -26426,6 +26755,16 @@ Denrées alimentaires et divers objets usuels
 
 Quantité maximale
 
+sauf olives et poivrons jaunes conservés dans la saumure;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour poivrons jaunes conservés dans la saumure;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+sauf olives et poivrons jaunes conservés dans la saumure;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour poivrons jaunes conservés dans la saumure;
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
 sauf olives et poivrons jaunes conservés dans la saumure;
@@ -26446,71 +26785,99 @@ seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 uniquement pour produits de pommes de terre; seul ou
 somme de E 338, 339, 340, 341, 343, 450, 451 et 452;
 exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-uniquement pour olives noircies; seul ou somme de E 579 et
-585; exprimée en fer
-’’
-uniquement pour produits aigres-doux
-’’
-’’
-’’
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+Fruits secs
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+20.07
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+160
 
-’’
+450
+451
+452
+579
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+221
 
-’’
+''
 
-157
+''
 
+''
+
+585
+950
+951
+954
+955
 959
 962
 –
@@ -26519,72 +26886,27 @@ Remarques
 203
 220
 
-’’
-’’
-’’
-Fruits secs
-’’
-’’
-’’
-
-’’
-’’
-’’
-20.07
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-222
-
-’’
-
-’’
-
-’’
-
-221
-
-’’
-
-’’
-
-’’
-
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+''
 
-’’
-
-’’
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-’’
-
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
+Lactate de fer (II)
+Acésulfame K
+Aspartame
+Saccharine
+Sucralose
 Néohespéridine DC
 Sel d’aspartame-acésulfame
 tous les additifs selon annexe 3
@@ -26593,11 +26915,18 @@ Sorbate de potassium
 Sorbate de calcium
 Dioxyde de soufre
 
+Diphosphates
+Triphosphates
+Polyphosphates
+Gluconate de fer (II)
+
 Additif
 
+Denrées alimentaires et divers objets usuels
+
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 uniquement pour abricots, pêches, raisins, prunes et figues;
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
@@ -26615,24 +26944,11 @@ uniquement pour bananes; seul ou somme de E 220, 221,
 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pommes et poires; seul ou somme de E 220,
 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour fruits autres que pommes, poires, bananes,
-abricots, pêches, raisins, prunes et figues; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour abricots, pêches, raisins, prunes et figues;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour bananes; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pommes et poires; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour fruits autres que pommes, poires, bananes,
 
 1 g/kg
 1 g/kg
 1 g/kg
 2 g/kg
-
-500 mg/kg
 
 600 mg/kg
 
@@ -26646,135 +26962,331 @@ uniquement pour fruits autres que pommes, poires, bananes,
 
 1 g/kg
 
-2 g/kg
+150 mg/kg
+200 mg/kg
+300 mg/kg
+160 mg/kg
+180 mg/kg
+100 mg/kg
+200 mg/kg
 
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-’’
-’’
+''
+''
+''
+uniquement pour olives noircies; seul ou somme de E 579 et
+585; exprimée en fer
+''
+uniquement pour produits aigres-doux
+''
+''
+''
+''
+''
 
 Remarques
 
-100 mg/kg
-200 mg/kg
+5 g/kg
+5 g/kg
+5 g/kg
+150 mg/kg
 
 Quantité maximale
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-158
+161
 
-223
+''
 
-’’
+''
 
-’’
+''
 
-227
+''
 
-’’
+''
 
-’’
-
-’’
-
-226
-
-’’
-
-’’
-
-’’
+''
 
 224
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+223
+
+''
+
+''
+
+''
+
+222
 
 No E
 
 Chiffre Denrée alimentaire
 
-Bisulfite de calcium
+Ordonnance sur les additifs
 
-’’
+''
 
-’’
+''
 
-’’
-
-Sulfite de calcium
-
-’’
-
-’’
-
-’’
+''
 
 Disulfite de potassium
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
 Disulfite de sodium
+
+''
+
+''
+
+''
+
+Bisulfite de sodium
+
+''
+
+Additif
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+Quantité maximale
+
+uniquement pour fruits autres que pommes, poires, bananes,
+abricots, pêches, raisins, prunes et figues; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour abricots, pêches, raisins, prunes et figues;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour bananes; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pommes et poires; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour fruits autres que pommes, poires, bananes,
+abricots, pêches, raisins, prunes et figues; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour abricots, pêches, raisins, prunes et figues;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour bananes; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pommes et poires; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour fruits autres que pommes, poires, bananes,
+abricots, pêches, raisins, prunes et figues; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour abricots, pêches, raisins, prunes et figues;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour bananes; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour pommes et poires; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour fruits autres que pommes, poires, bananes,
+abricots, pêches, raisins, prunes et figues; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+162
+
+226
+
+''
+
+''
+
+907
+–
+
+''
+
+''
+
+''
+
+228
+
+''
+
+''
+
+''
+
+227
+
+''
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Poly-1-décène hydrogéné
+tous les additifs selon annexe 3
+
+''
+
+''
+
+''
+
+Bisulfite de potassium
+
+''
+
+''
+
+''
+
+Bisulfite de calcium
+
+''
+
+''
+
+''
+
+Sulfite de calcium
 
 Additif
 
@@ -26808,8 +27320,6 @@ Denrées alimentaires et divers objets usuels
 
 Quantité maximale
 
-abricots, pêches, raisins, prunes et figues; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour abricots, pêches, raisins, prunes et figues;
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
@@ -26822,201 +27332,6 @@ abricots, pêches, raisins, prunes et figues; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour abricots, pêches, raisins, prunes et figues;
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour bananes; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pommes et poires; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour fruits autres que pommes, poires, bananes,
-abricots, pêches, raisins, prunes et figues; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour abricots, pêches, raisins, prunes et figues;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour bananes; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour pommes et poires; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour fruits autres que pommes, poires, bananes,
-abricots, pêches, raisins, prunes et figues; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour abricots, pêches, raisins, prunes et figues;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-159
-
-101
-102
-
-’’
-’’
-
-’’
-’’
-
-104
-110
-120
-122
-124
-129
-131
-
-907
-–
-100
-
-’’
-’’
-’’
-’’
-20.08 Fruits à coque
-
-’’
-
-’’
-
-’’
-
-228
-
-’’
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
-Azorubine
-Ponceau 4R
-Rouge allura AC
-Bleu patenté V
-
-Riboflavines
-Tartrazine
-
-Poly-1-décène hydrogéné
-tous les additifs selon annexe 3
-Curcumine
-
-’’
-
-’’
-
-’’
-
-Bisulfite de potassium
-
-’’
-
-’’
-
-’’
-
-Additif
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-BPF
-100 mg/kg
-
-100 mg/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-Quantité maximale
-
-uniquement pour produits salés; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits salés
-uniquement pour produits salés; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
 228; exprimée en SO2
 uniquement pour bananes; seul ou somme de E 220, 221,
 222, 223, 224, 226, 227 et 228; exprimée en SO2
@@ -27041,87 +27356,72 @@ Remarques
 
 817.022.31
 
-’’
+101
+102
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-160
-
-132
-133
-140
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-160e
-160f
-161b
-162
 163
-170
-171
 
-160d
+100
+
+20.08 Fruits à coque
 
 160a
-160b
-160c
 
 153
 155
@@ -27134,55 +27434,25 @@ Remarques
 
 142
 
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
 141
 
 No E
 
 Chiffre Denrée alimentaire
 
-BPF
-100 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-
-100 mg/kg
-
-BPF
-
-100 mg/kg
-100 mg/kg
-BPF
-
-Quantité maximale
-
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-BPF
-BPF
-BPF
-BPF
+Ordonnance sur les additifs
 
 Carotènes
-BPF
-Annatto, bixine, norbixine
-10 mg/kg
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Lycopène
-100 mg/kg
 
 Charbon végétal
 Brun HT
@@ -27193,36 +27463,66 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+BPF
+BPF
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Ponceau 4R
+Rouge allura AC
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
-Indigotine
-Bleu brillant FCF
-Chlorophylles, chlorophyllines
+BPF
+
+BPF
+100 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+100 mg/kg
+
+100 mg/kg
+
+BPF
+100 mg/kg
+
+100 mg/kg
+
+Quantité maximale
+
+Riboflavines
+Tartrazine
+
+Curcumine
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-uniquement pour produits salés; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-uniquement pour produits salés
-’’
-’’
-’’
-
 uniquement pour produits salés; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour produits salés
-’’
-’’
-’’
+''
+''
+''
 uniquement pour produits salés; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
@@ -27231,101 +27531,100 @@ uniquement pour produits salés; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour produits salés
-’’
-’’
 
-’’
-
-’’
-’’
+uniquement pour produits salés; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
 uniquement pour produits salés
+uniquement pour produits salés; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+uniquement pour produits salés
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+164
 
-’’
+160b
+160c
 
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-161
-
-172
-200
-
-’’
-’’
-
-’’
-’’
-
-’’
-
-224
-
-’’
-
-223
-
-’’
-
-222
-
-’’
+''
 
 221
 
-’’
+''
 
 215
 218
@@ -27336,29 +27635,27 @@ Remarques
 203
 214
 
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
+160d
+
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-’’
-
-Disulfite de potassium
-
-’’
-
-Disulfite de sodium
-
-’’
-
-Bisulfite de sodium
-
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
 Ethyl-p-hydroxybenzoate de sodium
 p-Hydroxybenzoate de méthyle
@@ -27369,234 +27666,237 @@ Sorbate de potassium
 Sorbate de calcium
 p-Hydroxybenzoate d’éthyle
 
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
-Additif
-
-500 mg/kg
-
-50 mg/kg
-
-500 mg/kg
-
-50 mg/kg
-
-500 mg/kg
-
-50 mg/kg
-
-500 mg/kg
-
-50 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-300 mg/kg
-
-BPF
-1 g/kg
-
-Quantité maximale
-
-’’
-uniquement pour produits enrobés; seul ou somme de E 200,
-202, 203, 214, 215, 218 et 219; exprimée en acide libre
-’’
-’’
-uniquement pour produits enrobés; seul ou somme de E 214,
-215, 218 et 219
-’’
-’’
-’’
-uniquement pour noix de coco et produits marinés; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf noix de coco et produits marinés; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour noix de coco et produits marinés; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf noix de coco et produits marinés; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour noix de coco et produits marinés; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf noix de coco et produits marinés; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour noix de coco et produits marinés; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf noix de coco et produits marinés; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour noix de coco et produits marinés; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf noix de coco et produits marinés; seul ou somme de
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-162
-
-226
-
-’’
-
-’’
-
-951
-954
-955
-959
-962
-
-311
-312
-319
-320
-416
-901
-902
-903
-904
-950
-
-310
-
-’’
-
-228
-
-’’
-
-227
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Aspartame
-Saccharine
-Sucralose
-Néohespéridine DC
-Sel d’aspartame-acésulfame
-
-Gallate d’octyle
-Gallate de dodécyle
-butylhydroquinone tertiaire
-Butylhydoxyanisol
-Gomme karaya
-Cire d’abeille
-Cire de candelilla
-Cire de carnauba
-Shellac
-Acésulfame K
-
-Gallate de propyle
-
-’’
-
-Bisulfite de potassium
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-Sulfite de calcium
+Annatto, bixine, norbixine
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-500 mg/kg
+uniquement pour produits salés; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+''
+''
+''
+uniquement pour produits salés
+''
+''
+''
+''
+uniquement pour produits enrobés; seul ou somme de E 200,
+202, 203, 214, 215, 218 et 219; exprimée en acide libre
+''
+''
+uniquement pour produits enrobés; seul ou somme de E 214,
+215, 218 et 219
+''
+''
+''
+uniquement pour noix de coco et produits marinés; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf noix de coco et produits marinés; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour noix de coco et produits marinés; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf noix de coco et produits marinés; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+
 100 mg/kg
-200 mg/kg
-50 mg/kg
+
 500 mg/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-10 g/kg
+50 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+50 mg/kg
+
+1 g/kg
+1 g/kg
+300 mg/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
 BPF
 BPF
-200 mg/kg
 BPF
-350 mg/kg
+BPF
+BPF
+1 g/kg
+
+''
+''
+
+Remarques
+
+10 mg/kg
+BPF
+
+Quantité maximale
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+165
+
+222
+
+''
+
+''
+
+311
+312
+
+310
+
+''
+
+228
+
+''
+
+227
+
+''
+
+226
+
+''
+
+224
+
+''
+
+223
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Gallate d’octyle
+Gallate de dodécyle
+
+Gallate de propyle
+
+''
+
+Bisulfite de potassium
+
+''
+
+Bisulfite de calcium
+
+''
+
+Sulfite de calcium
+
+''
+
+Disulfite de potassium
+
+''
+
+Disulfite de sodium
+
+''
+
+Bisulfite de sodium
+
+Additif
 
 200 mg/kg
+200 mg/kg
+
+200 mg/kg
+
+500 mg/kg
+
+50 mg/kg
+
+500 mg/kg
+
+50 mg/kg
+
+500 mg/kg
+
+50 mg/kg
 
 500 mg/kg
 
@@ -27612,17 +27912,20 @@ BPF
 
 Quantité maximale
 
-uniquement comme agent d’enrobage
-’’
-’’
-’’
-uniquement pour produits salés et secs, préemballés, aromatisés
-’’
-’’
-’’
-’’
-’’
-
+uniquement pour noix de coco et produits marinés; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf noix de coco et produits marinés; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour noix de coco et produits marinés; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf noix de coco et produits marinés; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour noix de coco et produits marinés; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf noix de coco et produits marinés; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour noix de coco et produits marinés; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
@@ -27641,57 +27944,99 @@ sauf noix de coco et produits marinés; seul ou somme de
 E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 seul ou somme de E 310, 311, 312, 319 et 320; rapportée à la
 matière grasse
-’’
-’’
-’’
-’’
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Légumes secs
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+20.09
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+166
 
-’’
+319
+320
+416
+901
+902
+903
+904
+950
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+222
 
-’’
+''
 
-’’
+221
 
-’’
+''
 
-’’
-
-’’
-
-163
-
+951
+954
+955
+959
+962
 –
 –
 –
@@ -27701,70 +28046,23 @@ Remarques
 100
 220
 
-’’
-’’
-’’
-’’
-’’
-’’
-Légumes secs
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-20.09
-’’
-
-226
-
-’’
-
-224
-
-’’
-
-223
-
-’’
-
-222
-
-’’
-
-221
-
-’’
-
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Sulfite de calcium
-
-’’
-
-Disulfite de potassium
-
-’’
-
-Disulfite de sodium
-
-’’
-
 Bisulfite de sodium
 
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
+Aspartame
+Saccharine
+Sucralose
+Néohespéridine DC
+Sel d’aspartame-acésulfame
 tous les additifs selon annexe 3
 Préparations aromatisantes
 Arômes naturels
@@ -27774,19 +28072,18 @@ Arômes de fumée
 Curcumine
 Dioxyde de soufre
 
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+Gomme karaya
+Cire d’abeille
+Cire de candelilla
+Cire de carnauba
+Shellac
+Acésulfame K
+
 Additif
 
-400 mg/kg
-
-200 mg/kg
-
-400 mg/kg
-
-200 mg/kg
-
-400 mg/kg
-
-200 mg/kg
+Denrées alimentaires et divers objets usuels
 
 400 mg/kg
 
@@ -27803,15 +28100,41 @@ BPF
 BPF
 BPF
 400 mg/kg
+
+500 mg/kg
+100 mg/kg
+200 mg/kg
+50 mg/kg
+500 mg/kg
+
+200 mg/kg
+200 mg/kg
+10 g/kg
+BPF
+BPF
+200 mg/kg
+BPF
+350 mg/kg
 
 Quantité maximale
 
+uniquement comme agent d’enrobage
+''
+''
+''
+uniquement pour produits salés et secs, préemballés,
+aromatisés
+''
+''
+''
+''
+''
 uniquement pour produits transformés
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 uniquement pour granulés et flocons de pommes de terre
 uniquement pour légumes blancs et pommes de terre; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
@@ -27826,119 +28149,143 @@ uniquement pour tomates; seul ou somme de E 220, 221,
 uniquement pour légumes blancs et pommes de terre; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
-uniquement pour tomates; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour légumes blancs et pommes de terre; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour tomates; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour légumes blancs et pommes de terre; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour tomates; seul ou somme de E 220, 221,
-222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour légumes blancs et pommes de terre; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+167
+
+''
+
+''
+
+''
+
 311
-Gallate d’octyle
-’’
 312
-Gallate de dodécyle
-’’
 319
-butylhydroquinone tertiaire
-’’
 320
-Butylhydoxyanisol
-’’
 –
-tous les additifs selon annexe 3
-Confiture, gelée, marmelade, crème de marrons, produit à tartiner
-Confiture, gelée, crème 100
-Curcumine
-de marrons, marmelade et
-produit à tartiner à base
-de fruits
-’’
-104
-Jaune de quinoléine
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-21
-21.01
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-164
-
-’’
-
-’’
-
-’’
-
-142
-
-110
-120
-124
-140
-141
 
 310
 
-’’
+''
 
 228
 
-’’
+''
 
 227
 
-’’
+''
 
-’’
+226
 
-100 mg/kg
+''
 
-BPF
+224
+
+''
+
+223
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+tous les additifs selon annexe 3
+
+Gallate de propyle
+
+''
+
+Bisulfite de potassium
+
+''
+
+Bisulfite de calcium
+
+''
+
+Sulfite de calcium
+
+''
+
+Disulfite de potassium
+
+''
+
+Disulfite de sodium
+
+''
+
+Additif
 
 25 mg/kg
 25 mg/kg
@@ -27946,6 +28293,18 @@ BPF
 25 mg/kg
 
 25 mg/kg
+
+200 mg/kg
+
+400 mg/kg
+
+200 mg/kg
+
+400 mg/kg
+
+200 mg/kg
+
+400 mg/kg
 
 200 mg/kg
 
@@ -27959,57 +28318,20 @@ BPF
 
 Quantité maximale
 
-Jaune orangé S
-100 mg/kg
-Cochenille
-100 mg/kg
-Ponceau 4R
-100 mg/kg
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Vert S
-100 mg/kg
-
-Gallate de propyle
-
-’’
-
-Bisulfite de potassium
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-’’
-
-’’
-
-’’
-
-Additif
-
-No E
-
-Chiffre Denrée alimentaire
-
-Denrées alimentaires et divers objets usuels
-
-sauf confiture extra, gelée extra et crème de marrons; seul ou
-
-sauf confiture extra, gelée extra et crème de marrons; seul ou
-somme de E 104, 110, 120, 124, 142, 160d et 161b
-’’
-’’
-’’
-sauf confiture extra, gelée extra et crème de marrons
-’’
-
-sauf confiture extra, gelée extra et crème de marrons
-
+uniquement pour tomates; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour légumes blancs et pommes de terre; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour tomates; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour légumes blancs et pommes de terre; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour tomates; seul ou somme de E 220, 221,
+222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour légumes blancs et pommes de terre; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
 uniquement pour tomates; seul ou somme de E 220, 221,
 222, 223, 224, 226, 227 et 228; exprimée en SO2
@@ -28025,102 +28347,73 @@ uniquement pour tomates; seul ou somme de E 220, 221,
 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour pommes de terre; seul ou somme de E 310,
 311, 312, 319 et 320
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+No E
 
-’’
-’’
-’’
-’’
+Additif
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-165
+''
+''
+''
+''
 
-150a
-150b
-150c
-150d
-160a
-160c
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+168
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-221
-222
-223
-224
-226
-227
-228
-
-211
-212
-213
-220
+''
+''
+''
+''
+''
 
 202
 203
-210
 
 161b
 162
@@ -28129,161 +28422,206 @@ Remarques
 
 160d
 
-No E
+150a
+150b
+150c
+150d
+160a
+160c
 
-Chiffre Denrée alimentaire
+142
 
-Ordonnance sur les additifs
+110
+120
+124
+140
+141
 
-Quantité maximale
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Dioxyde de soufre
+100 mg/kg
+BPF
+BPF
+1 g/kg
+1 g/kg
+1 g/kg
 
 Sorbate de potassium
 Sorbate de calcium
-Acide benzoïque
-
-Lutéine
-Rouge de bettrave
-Anthocyanes
-Acide sorbique
-
-Lycopène
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-
-0.5 g/kg
-0.5 g/kg
-0.5 g/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-0.5 g/kg
-
-100 mg/kg
-BPF
-BPF
-1 g/kg
 
 100 mg/kg
 
-Caramel ordinaire
 BPF
-Caramel de sulfite caustique
 BPF
-Caramel ammoniacal
 BPF
-Caramel au sulfite d’ammonium
 BPF
-Carotènes
 BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+BPF
 
-Additif
+100 mg/kg
 
 sauf confiture extra, gelée extra et crème de marrons; seul ou
 somme de E 104, 110, 120, 124, 142, 160d et 161b
-’’
+''
 sauf confiture extra, gelée extra et crème de marrons
-’’
+''
 uniquement pour produits dont la matière sèche soluble est
 inférieure à 65 %; seul ou somme de E 200, 202, 203, 210,
 211, 212 et 213; exprimée en acide libre
-’’
-’’
-uniquement pour produits dont la matière sèche soluble est
-inférieure à 65 %; seul ou somme de E 210, 211, 212 et 213;
-exprimée en acide libre
-’’
-’’
-’’
-sauf confiture extra et gelée extra; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
+sauf confiture extra, gelée extra et crème de marrons; seul ou
 somme de E 104, 110, 120, 124, 142, 160d et 161b
 sauf confiture extra, gelée extra et crème de marrons
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+
+sauf confiture extra, gelée extra et crème de marrons; seul ou
+somme de E 104, 110, 120, 124, 142, 160d et 161b
+''
+''
+''
+sauf confiture extra, gelée extra et crème de marrons
+''
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+BPF
+BPF
+
+sauf confiture extra, gelée extra et crème de marrons
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+BPF
 
-’’
-’’
-’’
-’’
-’’
-’’
+Quantité maximale
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+Lutéine
+Rouge de betterave
+Anthocyanes
+Acide sorbique
 
-’’
-’’
-’’
-’’
-’’
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
-’’
-’’
-’’
-’’
-’’
-’’
+Jaune orangé S
+Cochenille
+Ponceau 4R
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+21
+Confiture, gelée, marmelade, crème de marrons, produit à tartiner
+Curcumine
+21.01 Confiture, gelée, crème 100
+de marrons, marmelade et
+produit à tartiner à base
+de fruits
+''
+''
+104
+Jaune de quinoléine
 
-166
+Chiffre Denrée alimentaire
 
+Denrées alimentaires et divers objets usuels
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+169
+
+210
+
+''
+
+''
+
+401
+402
+403
+404
+406
+
+221
+222
+223
+224
+226
+227
+228
 270
 296
 300
@@ -28296,38 +28634,161 @@ Remarques
 350
 400
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+211
+212
+213
+220
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+No E
 
-421
-440
-471
-493
-509
-524
-900
-953
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+
+Alginate de sodium
+Alginate de potassium
+Alginate d’ammonium
+Alginate de calcium
+Agar-agar
+
+0.5 g/kg
+0.5 g/kg
+0.5 g/kg
+50 mg/kg
+
+0.5 g/kg
+
+Quantité maximale
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide lactique
+Acide malique
+Acide ascorbique
+Lactate de calcium
+Acide citrique
+Citrates de sodium
+Citrates de calcium
+Acide tartrique, L(+)–
+Tartrates de sodium
+Malates de sodium
+Acide alginique
+
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Dioxyde de soufre
+
+Acide benzoïque
+
+Additif
+
+sauf confiture extra et gelée extra; seul ou somme de E 400,
+401, 402, 403, 404, 406, 407, 410, 412, 415 et 418; exprimée
+en acide libre
+''
+''
+''
+''
+sauf confiture extra et gelée extra; seul ou somme de E 400,
+401, 402, 403, 404, 406, 407, 410, 412, 415 et 418
+
+uniquement pour produits dont la matière sèche soluble est
+inférieure à 65 %; seul ou somme de E 210, 211, 212 et 213;
+exprimée en acide libre
+''
+''
+''
+sauf confiture extra et gelée extra; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+170
 
 407
 410
@@ -28336,15 +28797,37 @@ Remarques
 418
 420
 
-401
-402
-403
-404
-406
+''
+''
+''
+''
+''
+''
 
-No E
+''
+''
+''
+''
+''
+''
 
-Chiffre Denrée alimentaire
+Arômes naturels
+
+Arômes id. aux naturels
+Vanilline
+Ethylvanilline
+
+–
+–
+–
+
+Lactitol
+Xylitol
+Erythritol
+Préparations aromatisantes
+
+Néohespéridine DC
+Maltitol, sirop de maltitol
 
 Mannitol
 Pectines
@@ -28362,26 +28845,46 @@ Gomme xanthane
 Gomme gellane
 Sorbitol, sirop de sorbitol
 
-Alginate de sodium
-Alginate de potassium
-Alginate d’ammonium
-Alginate de calcium
-Agar-agar
-
-Acide lactique
-Acide malique
-Acide ascorbique
-Lactate de calcium
-Acide citrique
-Citrates de sodium
-Citrates de calcium
-Acide tartrique, L(+)Tartrates de sodium
-Malates de sodium
-Acide alginique
-
 Additif
 
+–
+
+966
+967
+968
+–
+
+959
+965
+
+421
+440
+471
+493
+509
+524
+900
+953
+
+No E
+
+Chiffre Denrée alimentaire
+
 Denrées alimentaires et divers objets usuels
+
+BPF
+BPF
+BPF
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+
+5 mg/kg
+BPF
 
 BPF
 BPF
@@ -28399,160 +28902,157 @@ BPF
 10 g/kg
 BPF
 
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-10 g/kg
-
 Quantité maximale
 
 uniquement pour crème de marrons; uniquement à des fins
+autres que l’édulcoration
+uniquement pour gelée comme exhausteur de saveur
+uniquement pour crème de marrons; uniquement à des fins
+autres que l’édulcoration
+''
+''
+''
+uniquement pour marmelade, marmelade-gelée, confiture
+quatre fruits et produit à tartiner; pour marmelade et marmelade-gelée uniquement des huiles essentielles provenant
+d’agrumes et pour confiture quatre fruits et produit à tartiner
+uniquement des arômes qui doivent correspondre aux fruits
+employés
+uniquement pour confiture quatre fruits et produit à tartiner;
+les arômes doivent correspondre aux fruits employés
+''
 
 uniquement pour gelée et marmelade
 sauf confiture extra et gelée extra
-’’
+''
 
-sauf confiture extra et gelée extra; seul ou somme de E 400,
-401, 402, 403, 404, 406, 407, 410, 412, 415 et 418; exprimée
-en acide libre
-’’
-’’
-’’
-’’
-sauf confiture extra et gelée extra; seul ou somme de E 400,
-401, 402, 403, 404, 406, 407, 410, 412, 415 et 418
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 uniquement pour crème de marrons; uniquement à des fins
 autres que l’édulcoration
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-–
-’’
-–
-’’
-–
-Produit à tartiner non pas 100
-à base de fruits
-’’
-160a
-’’
-160b
-’’
-200
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-21.02
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-167
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-959
-965
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-
-’’
-’’
-
-’’
-
-202
-
-’’
-
-–
-
-966
-967
-968
-–
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-’’
-
-Sorbate de potassium
-
-’’
+171
 
 Carotènes
 Annatto, bixine, norbixine
 Acide sorbique
 
-Arômes id. aux naturels
-Vanilline
-Ethylvanilline
+160a
+160b
+200
+
+481
+482
+491
+492
+493
+494
+495
+–
+
+405
+475
+476
+
+''
+
+203
+
+''
+
+202
+
 Curcumine
 
-Arômes naturels
+100
 
-Lactitol
-Xylitol
-Erythritol
-Préparations aromatisantes
+21.02 Produit à tartiner non
+pas à base de fruits
+''
+''
+''
+''
+''
+''
 
-Néohespéridine DC
-Maltitol, sirop de maltitol
+3 g/kg
+5 g/kg
+4 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
 
-Additif
+Stéaroyl-2-lactylate de sodium
+Stéaroyl-2-lactylate de calcium
+Monostéarate de sorbitane
+Tristéarate de sorbitane
+Monolaurate de sorbitane
+Monooléate de sorbitane
+Monopalmitate de sorbitane
+tous les additifs selon annexe 3
+
+1 g/kg
+
+2 g/kg
 
 1 g/kg
 
@@ -28565,135 +29065,135 @@ BPF
 2 g/kg
 
 BPF
-BPF
-BPF
-BPF
-
-BPF
-
-BPF
-BPF
-BPF
-BPF
-
-5 mg/kg
-BPF
 
 Quantité maximale
 
-uniquement si la teneur en matière grasse est inférieure à
-60 %; seul ou somme de E 200, 202 et 203; exprimée en
-acide libre
-uniquement si la teneur en matière grasse est de 60 % ou
-plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre
-uniquement si la teneur en matière grasse est inférieure à
-60 %; seul ou somme de E 200, 202 et 203; exprimée en
-acide libre
-uniquement si la teneur en matière grasse est de 60 % ou
-plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre
+Alginate de propane-1,2-diol
+Esters polyglycériques d’acides gras
+Polyricinoléate de polyglycérol
 
-autres que l’édulcoration
-uniquement pour gelée comme exhausteur de saveur
-uniquement pour crème de marrons; uniquement à des fins
-autres que l’édulcoration
-’’
-’’
-’’
-uniquement pour marmelade, marmelade-gelée, confiture
-quatre fruits et produit à tartiner; pour marmelade et marmelade-gelée uniquement des huiles essentielles provenant
-d’agrumes et pour confiture quatre fruits et produit à tartiner
-uniquement des arômes qui doivent correspondre aux fruits
-employés
-uniquement pour confiture quatre fruits et produit à tartiner;
-les arômes doivent correspondre aux fruits employés
-’’
+''
+
+Sorbate de calcium
+
+''
+
+Sorbate de potassium
+
+''
+
+Additif
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+uniquement si la teneur en matière grasse est inférieure à
+10 %
+seul ou somme de E 481 et 482
+''
+seul ou somme de E 491, 492, 493, 494 et 495
+''
+''
+''
+''
+
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre
+uniquement si la teneur en matière grasse est de 60 % ou
+plus; seul ou somme de E 200, 202 et 203; exprimée en acide
+libre
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre
+uniquement si la teneur en matière grasse est de 60 % ou
+plus; seul ou somme de E 200, 202 et 203; exprimée en acide
+libre
+uniquement si la teneur en matière grasse est inférieure à
+60 %; seul ou somme de E 200, 202 et 203; exprimée en
+acide libre
+uniquement si la teneur en matière grasse est de 60 % ou
+plus; seul ou somme de E 200, 202 et 203; exprimée en acide
+libre
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-481
-’’
-482
-’’
-491
-’’
-492
-’’
-493
-’’
-494
-’’
-495
-’’
-–
-’’
-–
-’’
-–
-’’
-–
-Marmelade de boulange- 100
-rie
-’’
-101
-’’
-102
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-21.03
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-168
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
 
-203
+172
 
-’’
+153
+155
+160a
 
-’’
+150a
+150b
+150c
+150d
+151
+
+142
+
+131
+132
+133
+140
+141
 
 122
 124
@@ -28703,86 +29203,108 @@ rie
 110
 120
 
-405
-475
-476
+101
+102
 
-’’
+–
+–
+–
+100
+
+''
+''
+''
+Marmelade de
+boulangerie
+''
+''
+
+''
+''
+''
+21.03
+
+''
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Azorubine
-Ponceau 4R
-Rouge allura AC
+Charbon végétal
+Brun HT
+Carotènes
+
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
+BPF
+50 mg/kg
+BPF
+
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
+200 mg/kg
+
+50 mg/kg
+50 mg/kg
+200 mg/kg
+
+200 mg/kg
+50 mg/kg
+200 mg/kg
 
 Jaune de quinoléine
 Jaune orangé S
 Cochenille
 
+Azorubine
+Ponceau 4R
+Rouge allura AC
+
+BPF
+200 mg/kg
+
+BPF
+BPF
+BPF
+200 mg/kg
+
+Quantité maximale
+
 Riboflavines
 Tartrazine
 
-Stéaroyl-2-lactylate de sodium
-Stéaroyl-2-lactylate de calcium
-Monostéarate de sorbitane
-Tristéarate de sorbitane
-Monolaurate de sorbitane
-Monooléate de sorbitane
-Monopalmitate de sorbitane
-tous les additifs selon annexe 3
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
 Curcumine
 
-Alginate de propane-1,2-diol
-Esters polyglycériques d’acides gras
-Polyricinoléate de polyglycérol
-
-’’
-
-Sorbate de calcium
-
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-50 mg/kg
-50 mg/kg
-200 mg/kg
-
-200 mg/kg
-50 mg/kg
-200 mg/kg
-
-BPF
-200 mg/kg
-
-BPF
-BPF
-BPF
-200 mg/kg
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
-3 g/kg
-5 g/kg
-4 g/kg
-
-1 g/kg
-
-2 g/kg
-
-Quantité maximale
-
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
@@ -28791,110 +29313,112 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-uniquement si la teneur en matière grasse est inférieure à
-10 %
-seul ou somme de E 481 et 482
-’’
-seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
 
-uniquement si la teneur en matière grasse est inférieure à
-60 %; seul ou somme de E 200, 202 et 203; exprimée en
-acide libre
-uniquement si la teneur en matière grasse est de 60 % ou
-plus; seul ou somme de E 200, 202 et 203; exprimée en acide
-libre
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+173
 
-’’
-’’
+160c
 
-169
+''
 
-131
-132
-133
-140
-141
+''
 
-’’
-’’
-’’
-’’
-’’
+339
+340
+341
+343
+355
+356
+357
+405
 
-’’
-’’
-’’
-’’
-’’
+211
+212
+213
+297
+338
 
 202
 203
+210
 
 160e
 160f
@@ -28908,238 +29432,25 @@ Remarques
 
 160d
 
-153
-155
-160a
-160c
-
-150a
-150b
-150c
-150d
-151
-
-142
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Quantité maximale
-
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
-Sorbate de potassium
-Sorbate de calcium
-
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-1 g/kg
-1 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-Charbon végétal
-BPF
-Brun HT
-50 mg/kg
-Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Lycopène
-200 mg/kg
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
-
-Bleu patenté V
-200 mg/kg
-Indigotine
-200 mg/kg
-Bleu brillant FCF
-200 mg/kg
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Vert S
-200 mg/kg
-
-Additif
-
-uniquement pour produits dont la matière sèche soluble est
-inférieure à 65 %; seul ou somme de E 200, 202, 203, 210,
-211, 212 et 213; exprimée en acide libre
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-’’
-’’
-’’
-
-Remarques
-
-817.022.31
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Confiture de lait
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-21.04
-’’
-’’
-’’
-’’
-’’
-’’
-
-170
-
-210
-
-’’
-
-’’
-
-451
-452
-–
-–
-–
-–
-–
-200
-202
-203
-–
-–
-–
-–
-
-339
-340
-341
-343
-355
-356
-357
-405
-416
-450
-
-211
-212
-213
-297
-338
-
-No E
-
-Chiffre Denrée alimentaire
-
-Triphosphates
-Polyphosphates
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes artificiels
-Acide sorbique
-Sorbate de potassium
-Sorbate de calcium
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+0.5 g/kg
+0.5 g/kg
+0.5 g/kg
+2.5 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+5 g/kg
 
 Phosphates de sodium
 Phosphates de potassium
@@ -29149,8 +29460,26 @@ Acide adipique
 Adipate de sodium
 Adipate de potassium
 Alginate de propane-1,2-diol
-Gomme karaya
-Diphosphates
+
+1 g/kg
+1 g/kg
+0.5 g/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+200 mg/kg
+
+BPF
+
+Quantité maximale
 
 Benzoate de sodium
 Benzoate de potassium
@@ -29158,172 +29487,87 @@ Benzoate de calcium
 Acide fumarique
 Acide orthophosphorique
 
+Sorbate de potassium
+Sorbate de calcium
 Acide benzoïque
+
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
-uniquement extrait de vanille
-uniquement arôme de vanille
-’’
-
-BPF
-BPF
-BPF
-
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 seul ou somme de E 355, 356 et 357; exprimée en acide libre
-’’
-’’
+''
+''
 
+uniquement pour produits dont la matière sèche soluble est
+inférieure à 65 %; seul ou somme de E 200, 202, 203, 210,
+211, 212 et 213; exprimée en acide libre
+''
+''
 uniquement pour produits dont la matière sèche soluble est
 inférieure à 65 %; seul ou somme de E 210, 211, 212 et 213;
 exprimée en acide libre
-’’
-’’
-’’
+''
+''
+''
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 Remarques
 
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-1 g/kg
-1 g/kg
-
-2 g/kg
-2 g/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-2 g/kg
-
-0.5 g/kg
-0.5 g/kg
-0.5 g/kg
-2.5 g/kg
-2 g/kg
-
-0.5 g/kg
-
-Quantité maximale
-
 817.022.31
 
-171
+174
 
-22.03 Produits à base de cham- 200
-pignons (sauf les produits
-énumérés spécifiquement)
-’’
-’’
-202
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-221
-222
-223
-224
-226
-227
-228
-–
-1 g/kg
-
-1 g/kg
-
-Acide sorbique
-
-Sorbate de potassium
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-tous les additifs selon annexe 3
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide ascorbique
-Ascorbate de sodium
-Ascorbate de calcium
-Acide citrique
-Citrates de sodium
-Citrates de potassium
-Citrates de calcium
-Dioxyde de soufre
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 221
 222
@@ -29338,191 +29582,192 @@ BPF
 330
 331
 332
-333
+
+''
+451
+Triphosphates
+''
+452
+Polyphosphates
+''
+–
+tous les additifs selon annexe 3
+–
+Préparations aromatisantes
+''
+''
+–
+Arômes naturels
+''
+–
+Arômes id. aux naturels
+–
+Arômes artificiels
+''
+Confiture de lait
+200
+Acide sorbique
+''
+202
+Sorbate de potassium
+''
+203
+Sorbate de calcium
+''
+–
+tous les additifs selon annexe 3
+''
+–
+Préparations aromatisantes
+–
+Arômes naturels
+''
+''
+–
+Arômes id. aux naturels
+Champignons comestibles et levure
+Champignons
 220
+Dioxyde de soufre
+comestibles
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Champignons séchés
+''
+''
+''
+''
+''
+''
+''
+21.04
+''
+''
+''
+''
+''
+''
+22
+22.01
 
-Quantité maximale
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide ascorbique
+Ascorbate de sodium
+Ascorbate de calcium
+Acide citrique
+Citrates de sodium
+Citrates de potassium
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-22.02
+Gomme karaya
+Diphosphates
+
+416
+450
+
+''
+''
+
+''
+''
 
 Additif
 
-50 mg/kg
-
 No E
-
-22
-Champignons comestibles et levure
-22.01 Champignons comesti- 220
-Dioxyde de soufre
-bles
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Denrées alimentaires et divers objets usuels
 
-’’
-
-seul ou somme de E 200, 202 et 203; exprimée en acide libre
-
+uniquement extrait de vanille
+uniquement arôme de vanille
+''
 uniquement pour produits congelés, surgelés ou coupés; seul
 ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement pour produits congelés ou surgelés
-’’
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+
+BPF
+BPF
+BPF
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
+''
+
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
 
 Remarques
 
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+1 g/kg
+1 g/kg
+
+2 g/kg
+2 g/kg
+
+5 g/kg
+2 g/kg
+
+Quantité maximale
+
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-Champignons confits,
-cristallisés ou glacés
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-22.04
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-172
-
-’’
-’’
-
-203
-220
-
-’’
-’’
-
-’’
-’’
-
-104
-110
-120
-122
-124
-129
-131
-
-101
-102
-
-451
-452
-–
-100
+175
 
 339
 340
 341
 343
 405
-450
 
 221
 222
@@ -29533,32 +29778,82 @@ cristallisés ou glacés
 228
 338
 
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+221
+''
+222
+''
+223
+''
+224
+''
+226
+''
+227
+''
+228
+''
+–
+Produits à base de cham- 200
+pignons (sauf les produits
+énumérés spécifiquement)
+''
+202
+''
+203
+''
+220
+
+333
+220
+
+''
+''
+22.02 Champignons séchés
+
+''
+''
+''
+''
+''
+''
+''
+''
+22.03
+
 No E
 
 Chiffre Denrée alimentaire
 
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
-Azorubine
-Ponceau 4R
-Rouge allura AC
-Bleu patenté V
-
-Riboflavines
-Tartrazine
-
-Triphosphates
-Polyphosphates
-tous les additifs selon annexe 3
-Curcumine
+Ordonnance sur les additifs
 
 Phosphates de sodium
 Phosphates de potassium
 Phosphates de calcium
 Phosphates de magnésium
 Alginate de propane-1,2-diol
-Diphosphates
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -29569,35 +29864,30 @@ Bisulfite de calcium
 Bisulfite de potassium
 Acide orthophosphorique
 
+Sorbate de potassium
 Sorbate de calcium
 Dioxyde de soufre
 
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+tous les additifs selon annexe 3
+Acide sorbique
+
+Citrates de calcium
+Dioxyde de soufre
+
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-BPF
-200 mg/kg
-
-200 mg/kg
-
-4 g/kg
-4 g/kg
 
 4 g/kg
 4 g/kg
 4 g/kg
 4 g/kg
 5 g/kg
-4 g/kg
 
 50 mg/kg
 50 mg/kg
@@ -29609,129 +29899,373 @@ BPF
 4 g/kg
 
 1 g/kg
+1 g/kg
 50 mg/kg
 
-Quantité maximale
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-uniquement pour nappages; seul ou somme de E 338, 339,
-340, 341, 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-
-’’
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 uniquement pour nappages; seul ou somme de E 338, 339,
 340, 341, 343, 450, 451 et 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+
+seul ou somme de E 200, 202 et 203; exprimée en acide libre
+
+1 g/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
+BPF
+100 mg/kg
+
+Quantité maximale
+
 817.022.31
 
-’’
+''
+''
+''
+Champignons confits,
+cristallisés ou glacés
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+22.04
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+176
 
-’’
-’’
-’’
+''
+''
 
-173
+450
 
+''
+
+''
+
+160a
+
+153
+155
+
+150a
+150b
+150c
+150d
+151
+
+142
+
+104
+110
+120
+122
+124
+129
+131
 132
 133
 140
 141
 
-’’
-’’
-’’
-’’
+101
+102
 
-’’
-’’
-’’
-’’
+451
+452
+–
+100
+
+No E
+
+Chiffre Denrée alimentaire
+
+Carotènes
+
+Charbon végétal
+Brun HT
+
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Ponceau 4R
+Rouge allura AC
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
+BPF
+
+BPF
+200 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
+200 mg/kg
+
+BPF
+200 mg/kg
+
+200 mg/kg
+
+4 g/kg
+4 g/kg
+
+4 g/kg
+
+Quantité maximale
+
+Riboflavines
+Tartrazine
+
+Triphosphates
+Polyphosphates
+tous les additifs selon annexe 3
+Curcumine
+
+Diphosphates
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+uniquement pour nappages; seul ou somme de E 338, 339,
+340, 341, 343, 450, 451 et 452; exprimée en P2O5
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+177
+
+160c
+
+''
+
+''
+
+521
+522
+523
+
+221
+222
+223
+224
+226
+227
+228
+520
 
 202
 203
 210
+211
+212
+213
+220
 
 160e
 160f
@@ -29745,200 +30279,149 @@ Remarques
 
 160d
 
-160a
-160c
-
-153
-155
-
-150a
-150b
-150c
-150d
-151
-
-142
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-BPF
-200 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
-200 mg/kg
+Sulfate d’aluminium sodique
+Sulfate d’aluminium potassique
+Sulfate d’aluminium ammonique
 
 200 mg/kg
 200 mg/kg
-BPF
-BPF
+200 mg/kg
 
-Quantité maximale
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+200 mg/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+100 mg/kg
 
 Sorbate de potassium
 Sorbate de calcium
 Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Dioxyde de soufre
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Sulfate d’aluminium
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+200 mg/kg
+
+BPF
+
+Quantité maximale
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
-1 g/kg
-1 g/kg
-1 g/kg
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-200 mg/kg
-
-Charbon végétal
-Brun HT
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
-
-Indigotine
-Bleu brillant FCF
-Chlorophylles, chlorophyllines
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-Vert S
 
 Additif
 
 seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
+seul ou somme de E 520, 521, 522 et 523; exprimée en
+aluminium
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-’’
-’’
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+178
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Champignons en
-conserve
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-22.05
-
-174
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-211
-212
-213
-220
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 221
 222
@@ -29951,163 +30434,6 @@ conserve
 261
 262
 263
-
-521
-522
-523
-–
-–
-–
-–
-220
-
-221
-222
-223
-224
-226
-227
-228
-520
-
-No E
-
-Chiffre Denrée alimentaire
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide acétique
-Acétate de potassium
-Acétates de sodium
-Acétate de calcium
-
-Sulfate d’aluminium sodique
-Sulfate d’aluminium potassique
-Sulfate d’aluminium ammonique
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Dioxyde de soufre
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Sulfate d’aluminium
-
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Dioxyde de soufre
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-BPF
-50 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-200 mg/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-100 mg/kg
-
-Quantité maximale
-
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 520, 521, 522 et 523; exprimée en
-aluminium
-’’
-’’
-’’
-
-Remarques
-
-817.022.31
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-175
-
-150a
-150b
-150c
-150d
-160a
-162
-
-140
-141
-
 270
 300
 301
@@ -30125,74 +30451,108 @@ Remarques
 337
 385
 509
-575
-900
+
 –
 –
 –
-101
+–
+220
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Champignons conservés
-dans le vinaigre, la
-saumure ou l’huile
-’’
-’’
+''
+''
+''
+''
+22.05
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-22.06
-
-’’
-’’
+''
+''
+''
+''
+Champignons en
+conserve
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide acétique
+Acétate de potassium
+Acétates de sodium
+Acétate de calcium
+Acide lactique
+Acide ascorbique
+Ascorbate de sodium
+Ascorbate de calcium
+Lactate de sodium
+Lactate de potassium
+Lactate de calcium
+Acide citrique
+Citrates de sodium
+Citrates de potassium
+Citrates de calcium
+Acide tartrique, L(+)–
+Tartrates de sodium
+Tartrates de potassium
+Tartrate de sodium et de potassium
+EDTA de calcium disodium
+Chlorure de calcium
 
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Dioxyde de soufre
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
 BPF
 BPF
 BPF
@@ -30210,134 +30570,84 @@ BPF
 BPF
 250 mg/kg
 BPF
-BPF
-10 mg/kg
-BPF
+
 BPF
 BPF
 BPF
+50 mg/kg
 
 Quantité maximale
 
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Caramel ordinaire
-BPF
-Caramel de sulfite caustique
-BPF
-Caramel ammoniacal
-BPF
-Caramel au sulfite d’ammonium
-BPF
-Carotènes
-BPF
-Rouge de bettrave
-BPF
-
-Acide lactique
-Acide ascorbique
-Ascorbate de sodium
-Ascorbate de calcium
-Lactate de sodium
-Lactate de potassium
-Lactate de calcium
-Acide citrique
-Citrates de sodium
-Citrates de potassium
-Citrates de calcium
-Acide tartrique, L(+)Tartrates de sodium
-Tartrates de potassium
-Tartrate de sodium et de potassium
-EDTA de calcium disodium
-Chlorure de calcium
-Glucono-delta-lactone
-Diméthylpolysiloxane
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Riboflavines
-
-Additif
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-176
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+179
+
 221
-Sulfite de sodium
-’’
 222
-Bisulfite de sodium
-’’
 223
-Disulfite de sodium
-’’
 224
-Disulfite de potassium
-’’
 226
-Sulfite de calcium
-’’
 227
-Bisulfite de calcium
-’’
-228
-Bisulfite de potassium
-’’
-–
-tous les additifs selon annexe 3
-Levure
-491
-Monostéarate de sorbitane
-’’
-492
-Tristéarate de sorbitane
-’’
-493
-Monolaurate de sorbitane
-’’
-494
-Monooléate de sorbitane
-’’
-495
-Monopalmitate de sorbitane
-Sucres, produits à base de sucres, mélasse
-Sucres, produits à base de 200
-Acide sorbique
-sucres
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-22.07
-’’
-’’
-’’
-’’
-23
-23.01
-
-202
-203
-220
 
 202
 203
@@ -30347,25 +30657,67 @@ sucres
 213
 220
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+150a
+150b
+150c
+150d
+160a
+162
+163
+200
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+140
+141
 
-Sorbate de potassium
-Sorbate de calcium
-Dioxyde de soufre
+575
+900
+–
+–
+–
+101
+
+''
+''
+''
+''
+''
+Champignons conservés
+dans le vinaigre, la
+saumure ou l’huile
+''
+''
+
+''
+''
+''
+''
+''
+22.06
+
+''
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+50 mg/kg
 
 Sorbate de potassium
 Sorbate de calcium
@@ -30374,26 +30726,186 @@ Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
 Dioxyde de soufre
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
 
+BPF
+BPF
+
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Carotènes
+Rouge de betterave
 Anthocyanes
 Acide sorbique
 
-163
-200
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
 
-’’
-’’
+BPF
+10 mg/kg
+BPF
+BPF
+BPF
+BPF
 
-’’
-’’
+Quantité maximale
+
+Glucono-delta-lactone
+Diméthylpolysiloxane
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Riboflavines
 
 Additif
 
+seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
+exprimée en acide libre
+''
+''
+''
+''
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+180
+
 No E
+
+Additif
+
+''
+
+''
+
+221
+
+''
+
+''
+
+202
+203
+220
+
+''
+
+''
+
+Sulfite de sodium
+
+''
+
+''
+
+Sorbate de potassium
+Sorbate de calcium
+Dioxyde de soufre
+
+''
+228
+Bisulfite de potassium
+''
+–
+tous les additifs selon annexe 3
+Levure
+491
+Monostéarate de sorbitane
+''
+492
+Tristéarate de sorbitane
+''
+493
+Monolaurate de sorbitane
+''
+494
+Monooléate de sorbitane
+''
+495
+Monopalmitate de sorbitane
+Sucres, produits à base de sucres, mélasse
+Sucres, produits
+200
+Acide sorbique
+à base de sucres
+
+''
+''
+''
+
+''
+''
+22.07
+''
+''
+''
+''
+23
+23.01
 
 Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
+
+10 mg/kg
+
+20 mg/kg
+
+40 mg/kg
+
+10 mg/kg
+
+20 mg/kg
 
 1 g/kg
 1 g/kg
@@ -30408,130 +30920,106 @@ BPF
 BPF
 
 50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-50 mg/kg
-
-BPF
-2 g/kg
 
 Quantité maximale
 
 uniquement pour sucre gélifiant pour la production de produits avec une teneur en matière sèche soluble < 65 %; seul
 ou somme de E 200, 202, 203; exprimée en acide libre;
 rapportée au produit final
-’’
-’’
+''
+''
 uniquement pour fructose, lactose et sucre de malt; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
+uniquement pour sirop de glucose, déshydraté ou non; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf fructose, lactose, maltose et sirop de glucose; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour fructose, lactose et sucre de malt; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour sirop de glucose, déshydraté ou non; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf fructose, lactose, maltose et sirop de glucose; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
 
-seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
-exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-177
-
-’’
-
-’’
-
-’’
-
-224
-
-’’
-
-’’
-
-223
-
-’’
-
-’’
+181
 
 222
 
-’’
+''
 
-’’
+''
 
-221
+''
 
-’’
+226
+
+''
+
+''
+
+224
+
+''
+
+''
+
+223
+
+''
+
+''
 
 No E
 
@@ -30539,197 +31027,30 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Disulfite de potassium
-
-’’
-
-’’
-
-Disulfite de sodium
-
-’’
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-’’
-
-Sulfite de sodium
-
-’’
-
-’’
-
-Additif
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-Quantité maximale
-
-uniquement pour sirop de glucose, déshydraté ou non; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf fructose, lactose, maltose et sirop de glucose; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour fructose, lactose et sucre de malt; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour sirop de glucose, déshydraté ou non; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf fructose, lactose, maltose et sirop de glucose; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour fructose, lactose et sucre de malt; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour sirop de glucose, déshydraté ou non; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf fructose, lactose, maltose et sirop de glucose; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour fructose, lactose et sucre de malt; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour sirop de glucose, déshydraté ou non; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf fructose, lactose, maltose et sirop de glucose; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour fructose, lactose et sucre de malt; seul ou
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-178
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-228
-
-’’
-
-’’
-
-227
-
-’’
-
-’’
-
-226
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-’’
-
-Bisulfite de potassium
-
-’’
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-’’
+''
 
 Sulfite de calcium
 
-’’
+''
 
-’’
+''
+
+Disulfite de potassium
+
+''
+
+''
+
+Disulfite de sodium
+
+''
+
+''
+
+Bisulfite de sodium
 
 Additif
 
-Denrées alimentaires et divers objets usuels
-
-10 mg/kg
-
 20 mg/kg
 
 40 mg/kg
@@ -30749,17 +31070,11 @@ Denrées alimentaires et divers objets usuels
 10 mg/kg
 
 20 mg/kg
+
+40 mg/kg
 
 Quantité maximale
 
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour sirop de glucose, déshydraté ou non; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-sauf fructose, lactose, maltose et sirop de glucose; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
 uniquement pour fructose, lactose et sucre de malt; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
@@ -30786,104 +31101,85 @@ ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
 sauf fructose, lactose, maltose et sirop de glucose; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour fructose, lactose et sucre de malt; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour sirop de glucose, déshydraté ou non; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-179
+''
 
-104
+''
 
-’’
+''
+''
+''
+''
+Mélasse
 
-101
-102
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+''
+''
+''
+23.02
+
+''
+''
+''
+''
+''
+''
+''
+
+182
+
+''
+
+''
+
+''
+
 221
-Sulfite de sodium
-’’
 222
-Bisulfite de sodium
-’’
 223
-Disulfite de sodium
-’’
 224
-Disulfite de potassium
-’’
 226
-Sulfite de calcium
-’’
 227
-Bisulfite de calcium
-’’
 228
-Bisulfite de potassium
-’’
-–
-tous les additifs selon annexe 3
-’’
-–
-Préparations aromatisantes
-’’
-–
-Arômes naturels
-’’
-–
-Arômes id. aux naturels
-Articles de pâtisserie et de confiserie
-Articles de pâtisserie et 100
-Curcumine
-de confiserie (sauf
-gomme à mâcher)
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-24
-24.01
-
-Jaune de quinoléine
-
-’’
-
-Riboflavines
-Tartrazine
-
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes artificiels
-Dioxyde de soufre
 
 –
 –
@@ -30891,390 +31187,375 @@ Dioxyde de soufre
 –
 220
 
-’’
-’’
-’’
-’’
-Mélasse
+''
 
-’’
-’’
-’’
-’’
-23.02
+''
 
-Additif
+228
+
+''
+
+''
+
+227
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
 
-300 mg/kg
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Arômes artificiels
+Dioxyde de soufre
 
-500 mg/kg
+''
 
-BPF
-300 mg/kg
+''
 
-500 mg/kg
+Bisulfite de potassium
 
-300 mg/kg
+''
 
-BPF
-BPF
-BPF
+''
 
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
+Bisulfite de calcium
 
-BPF
-BPF
-BPF
-BPF
-70 mg/kg
-
-Quantité maximale
-
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-
-exprimée en SO2
-uniquement pour produits sous forme de comprimés
-’’
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-Remarques
-
-817.022.31
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-180
-
-’’
-
-’’
-
-’’
-
-’’
-
-131
-
-’’
-
-129
-
-124
-’’
-
-’’
-
-122
-
-’’
-
-120
-
-110
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-Bleu patenté V
-
-’’
-
-Rouge allura AC
-
-Ponceau 4R
-’’
-
-’’
-
-Azorubine
-
-’’
-
-Cochenille
-
-Jaune orangé S
-’’
-
-’’
+''
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-500 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
 
-300 mg/kg
+BPF
+BPF
+BPF
+BPF
+70 mg/kg
 
-500 mg/kg
+10 mg/kg
 
-300 mg/kg
+20 mg/kg
 
-50 mg/kg
-500 mg/kg
+40 mg/kg
 
-500 mg/kg
+10 mg/kg
 
-50 mg/kg
+20 mg/kg
 
-500 mg/kg
+40 mg/kg
 
-300 mg/kg
-
-50 mg/kg
-500 mg/kg
-
-500 mg/kg
+10 mg/kg
 
 Quantité maximale
 
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages
+sauf fructose, lactose, maltose et sirop de glucose; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour fructose, lactose et sucre de malt; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour sirop de glucose, déshydraté ou non; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf fructose, lactose, maltose et sirop de glucose; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour fructose, lactose et sucre de malt; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour sirop de glucose, déshydraté ou non; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+sauf fructose, lactose, maltose et sirop de glucose; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour produits sous forme de comprimés
+''
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+183
 
-’’
-’’
+''
 
-’’
+120
 
-’’
+110
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+104
 
-’’
+''
 
-181
+''
 
-132
+500 mg/kg
 
-’’
+300 mg/kg
 
-’’
+50 mg/kg
+500 mg/kg
 
-153
+Jaune orangé S
+''
 
-’’
+Cochenille
 
-150a
-150b
-150c
-150d
-151
+500 mg/kg
 
-’’
+300 mg/kg
 
-142
+500 mg/kg
 
-140
-141
+BPF
+300 mg/kg
 
-’’
+500 mg/kg
 
-133
+300 mg/kg
 
-’’
+BPF
+BPF
+BPF
+
+Quantité maximale
+
+''
+
+Jaune de quinoléine
+
+''
+
+Riboflavines
+Tartrazine
+
+''
+
+101
+102
+
+''
+''
+
+''
+
+''
+''
+
+Additif
+
+''
+–
+tous les additifs selon annexe 3
+–
+Préparations aromatisantes
+''
+–
+Arômes naturels
+''
+''
+–
+Arômes id. aux naturels
+Articles de pâtisserie et de confiserie
+Curcumine
+Articles de pâtisserie et 100
+de confiserie (sauf
+gomme à mâcher)
+''
+''
+''
 
 No E
+
+''
+''
+''
+''
+24
+24.01
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Charbon végétal
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+sauf décorations et enrobages
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
 
-’’
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
 
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
+Remarques
 
-’’
+817.022.31
 
-Vert S
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+184
+
+122
+''
+
+''
+''
+
+''
+''
+
+140
+
+''
+
+133
+
+''
+
+132
+
+''
+
+131
+
+''
+
+129
+
+124
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+500 mg/kg
+BPF
 
 Chlorophylles, chlorophyllines
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
 
-’’
-
-Bleu brillant FCF
-
-’’
-
-Indigotine
-
-Additif
-
-BPF
-
-500 mg/kg
-
-BPF
-BPF
-BPF
-BPF
 300 mg/kg
 
 500 mg/kg
 
 300 mg/kg
-
-BPF
-BPF
 
 500 mg/kg
 
@@ -31283,23 +31564,60 @@ BPF
 500 mg/kg
 
 300 mg/kg
+
+50 mg/kg
+500 mg/kg
+
+50 mg/kg
+500 mg/kg
 
 Quantité maximale
 
+''
+
+Bleu brillant FCF
+
+''
+
+Indigotine
+
+''
+
+Bleu patenté V
+
+''
+
+Rouge allura AC
+
+Ponceau 4R
+''
+
+Azorubine
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+sauf décorations et enrobages
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+sauf décorations et enrobages
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
 sauf décorations et enrobages; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 uniquement pour décorations et enrobages; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
-
 sauf décorations et enrobages; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f et 161b
 uniquement pour décorations et enrobages; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-
 151, 155, 160d, 160e, 160f et 161b
 sauf décorations et enrobages; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
@@ -31318,76 +31636,63 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+185
 
-’’
+141
 
-’’
+''
 
-’’
+''
 
-182
-
-155
-’’
-
-’’
-’’
-
-’’
-’’
-
-162
-
-’’
-
-161b
-
-’’
-
-160f
-
-’’
-
-160e
-
-’’
+''
 
 160d
 
@@ -31395,78 +31700,83 @@ Remarques
 160b
 160c
 
+153
+155
+''
+
+''
+
+150a
+150b
+150c
+150d
+151
+
+''
+
+142
+
 No E
 
 Chiffre Denrée alimentaire
 
-50 mg/kg
-500 mg/kg
+Ordonnance sur les additifs
 
-Quantité maximale
-
-Rouge de bettrave
-
-’’
-
-Lutéine
-
-’’
-
-Ester de l’acide apocaroténoïque
-
-’’
-
-Apocaroténale
-
-’’
-
-BPF
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
+''
 
 Carotènes
-BPF
 Annatto, bixine, norbixine
-20 mg/kg
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-300 mg/kg
 
+Charbon végétal
 Brun HT
-’’
+''
+
+''
+
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+''
+
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+500 mg/kg
 
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
-uniquement pour décorations et enrobages; seul ou somme de
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
-151, 155, 160d, 160e, 160f et 161b
+300 mg/kg
+
+BPF
+20 mg/kg
+BPF
+
+BPF
+50 mg/kg
+500 mg/kg
+
+500 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+BPF
+
+Quantité maximale
 
 sauf décorations et enrobages; seul ou somme de E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
@@ -31474,9 +31784,6 @@ sauf décorations et enrobages; seul ou somme de E 100, 102,
 uniquement pour décorations et enrobages; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
-sauf décorations et enrobages; seul ou somme de E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f et 161b
 
 uniquement pour décorations et enrobages
 
@@ -31485,64 +31792,94 @@ uniquement pour décorations et enrobages; seul ou somme de
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
 151, 155, 160d, 160e, 160f et 161b
 
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-183
+''
+''
+''
+''
+''
+''
 
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+186
+
+160e
+
+''
+
+''
+
+202
+203
+210
+211
+212
+213
+
+162
 163
 170
 171
@@ -31552,27 +31889,209 @@ Remarques
 175
 200
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+161b
+
+''
+
+160f
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+1.5 g/kg
+
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Aluminium
+Argent
+Or
+Acide sorbique
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+Quantité maximale
+
+''
+
+Lutéine
+
+''
+
+Ester de l’acide apocaroténoïque
+
+''
+
+Apocaroténale
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour décorations et enrobages
+''
+''
+seul ou somme de E 200, 202, 203, 210, 211, 212, 213, 214,
+215, 218 et 219; exprimée en acide libre
+''
+''
+''
+''
+''
+''
+
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+sauf décorations et enrobages; seul ou somme de E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f et 161b
+uniquement pour décorations et enrobages; seul ou somme de
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142,
+151, 155, 160d, 160e, 160f et 161b
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+187
+
+214
+215
+218
+219
+220
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+436
+
+435
+
+434
+
+433
+
+432
 
 339
 340
 341
+343
+405
+426
 
 221
 222
@@ -31584,27 +32103,29 @@ Remarques
 297
 338
 
-202
-203
-210
-211
-212
-213
-214
-215
-218
-219
-220
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+
 Phosphates de sodium
 Phosphates de potassium
 Phosphates de calcium
+Phosphates de magnésium
+Alginate de propane-1,2-diol
+Hémicellulose de soja
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -31616,32 +32137,30 @@ Bisulfite de potassium
 Acide fumarique
 Acide orthophosphorique
 
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
 p-Hydroxybenzoate d’éthyle
 Ethyl-p-hydroxybenzoate de sodium
 p-Hydroxybenzoate de méthyle
 Méthyl-p-hydroxybenzoate de sodium
 Dioxyde de soufre
 
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Aluminium
-Argent
-Or
-Acide sorbique
-
 Additif
 
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
 5 g/kg
 5 g/kg
 5 g/kg
+5 g/kg
+1.5 g/kg
+10 g/kg
 
 50 mg/kg
 50 mg/kg
@@ -31653,145 +32172,124 @@ Additif
 1 g/kg
 5 g/kg
 
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
 0.3 g/kg
 0.3 g/kg
 0.3 g/kg
 0.3 g/kg
 50 mg/kg
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-1.5 g/kg
-
 Quantité maximale
+
+''
+
+''
+
+''
+
+''
+
+uniquement pour articles de confiserie gélifiés, à l’exception
+de produits en minibarquettes
+seul ou somme de E 432, 433, 434, 435 et 436
 
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
+''
+''
+''
+''
 
-uniquement pour décorations et enrobages
-’’
-’’
-seul ou somme de E 200, 202, 203, 210, 211, 212, 213, 214,
-215, 218 et 219; exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
 seul ou somme de E 214, 215, 218 et 219
-’’
-’’
-’’
+''
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2; provenant du sirop de glucose
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+188
 
-’’
-’’
-’’
-’’
-’’
+450
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-184
-
-343
-405
-426
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-552
-553a
-553b
-554
-555
+951
 
 451
 452
@@ -31807,32 +32305,27 @@ Remarques
 494
 495
 551
-
-436
-450
-
-435
-
-433
-434
-
-432
+552
+553a
+553b
+554
+555
+556
+559
+900
+901
+902
+903
+904
+905
+907
+950
 
 No E
 
 Chiffre Denrée alimentaire
 
-5 g/kg
-1.5 g/kg
-10 g/kg
-
-Quantité maximale
-
-Silicate de calcium
-Silicates de magnésium
-Talc
-Silicate alumino-sodique
-Silicate alumino-potassique
+Aspartame
 
 Triphosphates
 Polyphosphates
@@ -31848,192 +32341,11 @@ Monolaurate de sorbitane
 Monooléate de sorbitane
 Monopalmitate de sorbitane
 Dioxyde de silicium
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-10 g/kg
-
-Monolaurate de polyoxyéthylène
-1 g/kg
-sorbitane
-Monooléate de polyoxyéthylène sorbitane 1 g/kg
-Monopalmitate de polyoxyéthylène
-1 g/kg
-sorbitane
-Monostéarate de polyoxyéthylène
-1 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 1 g/kg
-Diphosphates
-5 g/kg
-
-Phosphates de magnésium
-Alginate de propane-1,2-diol
-Hémicellulose de soja
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-seul ou somme de E 481 et 482
-’’
-seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
-uniquement pour le traitement en surface; seul ou somme de
-E 551, 552, 553a, 553b, 554, 555, 556 et 559
-’’
-’’
-’’
-’’
-’’
-
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-seul ou somme de E 473 et 474
-’’
-
-’’
-
-’’
-’’
-
-uniquement pour articles de confiserie gélifiés, à l’exception
-de produits en minibarquettes
-seul ou somme de E 432, 433, 434, 435 et 436
-
-’’
-
-Remarques
-
-817.022.31
-
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-Gomme à mâcher
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-24.02
-
-’’
-’’
-
-185
-
-556
-559
-900
-901
-902
-903
-904
-905
-907
-950
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-101
-102
-
-–
-–
-–
-–
-100
-
-–
-
-951
-957
-959
-1204
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Riboflavines
-Tartrazine
-
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes artificiels
-Curcumine
-
-tous les additifs selon annexe 3
-
-Aspartame
-Thaumatine
-Néohespéridine DC
-Pullulan
-
+Silicate de calcium
+Silicates de magnésium
+Talc
+Silicate alumino-sodique
+Silicate alumino-potassique
 Silicate alumino-calcique
 Silicate d’aluminium
 Diméthylpolysiloxane
@@ -32045,24 +32357,35 @@ Cire microcristalline
 Poly-1-décène hydrogéné
 Acésulfame K
 
+Diphosphates
+
 Additif
 
-BPF
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-300 mg/kg
+Denrées alimentaires et divers objets usuels
 
 2.5 g/kg
-10 mg/kg
-150 mg/kg
-BPF
 
-10 g/kg
-10 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+2 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
 10 mg/kg
 BPF
 BPF
@@ -32072,124 +32395,319 @@ BPF
 2 g/kg
 800 mg/kg
 
+5 g/kg
+
 Quantité maximale
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
-E 110, 122, 124 et 155 seuls max. 50 mg/kg
-
 uniquement comme agent d’enrobage
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 uniquement pour pastilles; lors de l’emploi combiné de
 E 950, 951, 957 et 959 au prorata; uniquement comme
 exhausteur de saveur
-’’
-’’
-’’
-uniquement pour micro-confiseries sous forme de films,
-destinées à rafraîchir l’haleine
-E 400, 401, 402, 403, 404, 406, 407, 407a, 410, 412, 413,
-414, 415, 417, 418 et 440 ne peuvent pas être utilisées dans
-les produits de gelée en minibarquettes (= articles de
-confiserie gélifiés de consistance ferme, contenus dans des
-minibarquettes semi-rigides, destinés à être ingérés en une
-seule bouchée en étant projetés dans la bouche par une
-pression sur la minibarquette)
+''
 
-’’
-’’
+seul ou somme de E 481 et 482
+''
+seul ou somme de E 491, 492, 493, 494 et 495
+''
+''
+''
+''
+uniquement pour le traitement en surface
+''
+''
+''
+''
+''
+''
+''
+
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+seul ou somme de E 473 et 474
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+189
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
+131
+132
+133
+140
 
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-186
+122
+124
+129
 
 104
 110
 120
 
-’’
-’’
-’’
+50 mg/kg
+50 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+300 mg/kg
+BPF
 
-’’
-’’
-’’
+Azorubine
+Ponceau 4R
+Rouge allura AC
+
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+
+300 mg/kg
+50 mg/kg
+300 mg/kg
+
+''
+''
+''
+
+''
+''
+''
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+
+''
+''
+
+''
+''
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+BPF
+300 mg/kg
+
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Arômes artificiels
+Curcumine
+
+–
+–
+–
+–
+100
+
+''
+''
+''
+''
+Gomme à mâcher
+
+''
+''
+''
+''
+24.02
+
+10 mg/kg
+150 mg/kg
+BPF
+
+Quantité maximale
+
+Riboflavines
+Tartrazine
+
+tous les additifs selon annexe 3
+
+–
+
+''
+
+''
+
+101
+102
+
+Thaumatine
+Néohespéridine DC
+Pullulan
+
+957
+959
+1204
+
+''
+''
+''
+
+''
+''
+''
+
+Additif
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
+E 110, 122, 124 et 155 seuls max. 50 mg/kg
+
+''
+''
+uniquement pour micro-confiseries sous forme de films,
+destinées à rafraîchir l’haleine
+E 400, 401, 402, 403, 404, 406, 407, 407a, 410, 412, 413,
+414, 415, 417, 418 et 440 ne peuvent pas être utilisés dans les
+produits de gelée en minibarquettes (= articles de
+confiserie gélifiés de consistance ferme, contenus dans des
+minibarquettes semi-rigides, destinés à être ingérés en une
+seule bouchée en étant projetés dans la bouche par une
+pression sur la minibarquette)
+
+Remarques
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+190
+
+141
+
+''
+
+''
+
+202
+203
+210
+211
+212
+213
 
 160e
 160f
 161b
 162
+163
+170
+171
+172
+200
 
 160d
 
@@ -32207,66 +32725,34 @@ Remarques
 
 142
 
-131
-132
-133
-140
-141
-
-122
-124
-129
-
 No E
 
 Chiffre Denrée alimentaire
 
-BPF
-BPF
-BPF
-BPF
-300 mg/kg
-
-300 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
-BPF
-
-50 mg/kg
-50 mg/kg
-300 mg/kg
-
-300 mg/kg
-50 mg/kg
-300 mg/kg
-
-Quantité maximale
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
 
 Charbon végétal
-BPF
 Brun HT
-50 mg/kg
 Carotènes
-BPF
 Annatto, bixine, norbixine
-20 mg/kg
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-300 mg/kg
 
 Caramel ordinaire
 Caramel de sulfite caustique
@@ -32274,31 +32760,65 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-Bleu patenté V
-Indigotine
-Bleu brillant FCF
-Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
-
-Azorubine
-Ponceau 4R
-Rouge allura AC
-
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1.5 g/kg
+
+300 mg/kg
+
+BPF
+50 mg/kg
+BPF
+20 mg/kg
+BPF
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
+300 mg/kg
+
+BPF
+
+Quantité maximale
+
+seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
+exprimée en acide libre
+''
+''
+''
+''
+''
+''
+
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 uniquement pour décorations et enrobages
 
@@ -32308,112 +32828,50 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-’’
-
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-187
+''
 
-163
-170
-171
-172
-200
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+191
 
-’’
-’’
-’’
-’’
-’’
-
-436
-
-435
-
-433
-434
-
-202
-203
-210
-211
-212
-213
 297
 310
 311
@@ -32430,118 +32888,37 @@ Remarques
 416
 432
 
-No E
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-BPF
-BPF
-BPF
-BPF
-1.5 g/kg
-
-Quantité maximale
-
-Sorbate de potassium
-1.5 g/kg
-Sorbate de calcium
-1.5 g/kg
-Acide benzoïque
-1.5 g/kg
-Benzoate de sodium
-1.5 g/kg
-Benzoate de potassium
-1.5 g/kg
-Benzoate de calcium
-1.5 g/kg
-Acide fumarique
-2 g/kg
-Gallate de propyle
-400 mg/kg
-Gallate d’octyle
-400 mg/kg
-Gallate de dodécyle
-400 mg/kg
-butylhydroquinone tertiaire
-400 mg/kg
-Butylhydoxyanisol
-400 mg/kg
-Butylhydroxytoluène
-400 mg/kg
-Acide orthophosphorique
-BPF
-Phosphates de sodium
-BPF
-Phosphates de potassium
-BPF
-Phosphates de calcium
-BPF
-Phosphates de magnésium
-BPF
-Alginate de propane-1,2-diol
-5 g/kg
-Gomme karaya
-5 g/kg
-Monolaurate de polyoxyéthylène
-5 g/kg
-sorbitane
-Monooléate de polyoxyéthylène sorbitane 5 g/kg
-Monopalmitate de polyoxyéthylène
-5 g/kg
-sorbitane
-Monostéarate de polyoxyéthylène
-5 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 5 g/kg
-
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-
-Additif
-
-’’
-
-’’
-
-’’
-’’
-
-seul ou somme de E 432, 433, 434, 435 et 436
-
-seul ou somme de E 310, 311, 312, 319, 320 et 321
-’’
-’’
-’’
-’’
-’’
-
-seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
-exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
-
-Remarques
-
-817.022.31
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-188
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 450
 451
@@ -32553,101 +32930,45 @@ Remarques
 482
 491
 492
-493
-494
-495
-551
-552
-553a
-553b
-554
-555
-556
-559
-650
-900
-901
-902
-903
-904
-905
-907
-950
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+436
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+435
 
-951
-957
-959
+434
+
+433
 
 No E
 
 Chiffre Denrée alimentaire
 
-Aspartame
-Thaumatine
-Néohespéridine DC
+Ordonnance sur les additifs
 
+Acide fumarique
+Gallate de propyle
+Gallate d’octyle
+Gallate de dodécyle
+Butylhydroquinone tertiaire
+Butylhydoxyanisol
+Butylhydroxytoluène
+Acide orthophosphorique
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Alginate de propane-1,2-diol
+Gomme karaya
+Monolaurate de polyoxyéthylène
+sorbitane
+Monooléate de polyoxyéthylène
+sorbitane
+Monopalmitate de polyoxyéthylène
+sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
 Diphosphates
 Triphosphates
 Polyphosphates
@@ -32658,6 +32979,112 @@ Stéaroyl-2-lactylate de sodium
 Stéaroyl-2-lactylate de calcium
 Monostéarate de sorbitane
 Tristéarate de sorbitane
+
+Additif
+
+BPF
+BPF
+BPF
+10 g/kg
+10 g/kg
+5 g/kg
+2 g/kg
+2 g/kg
+5 g/kg
+5 g/kg
+
+5 g/kg
+
+5 g/kg
+
+seul ou somme de E 481 et 482
+''
+seul ou somme de E 491, 492, 493, 494 et 495
+''
+
+seul ou somme de E 473 et 474
+''
+
+''
+
+''
+
+''
+
+''
+
+5 g/kg
+5 g/kg
+
+seul ou somme de E 432, 433, 434, 435 et 436
+
+seul ou somme de E 310, 311, 312, 319, 320 et 321
+''
+''
+''
+''
+''
+
+Remarques
+
+2 g/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+5 g/kg
+5 g/kg
+5 g/kg
+
+Quantité maximale
+
+817.022.31
+
+192
+
+''
+
+''
+
+101
+
+Riboflavines
+
+Curcumine
+
+100
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Glace comestible
+Glace comestible
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+25
+25.01
+
 Monolaurate de sorbitane
 Monooléate de sorbitane
 Monopalmitate de sorbitane
@@ -32679,24 +33106,111 @@ Cire microcristalline
 Poly-1-décène hydrogéné
 Acésulfame K
 
+Aspartame
+Thaumatine
+Néohespéridine DC
+Triacétate de glycéryle
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Arômes artificiels
+
+493
+494
+495
+551
+552
+553a
+553b
+554
+555
+556
+559
+650
+900
+901
+902
+903
+904
+905
+907
+950
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
 Additif
+
+951
+957
+959
+1518
+–
+–
+–
+–
+–
+
+No E
+
+Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
-2.5 g/kg
-10 mg/kg
+BPF
+
 150 mg/kg
 
 BPF
 BPF
 BPF
-10 g/kg
-10 g/kg
-5 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
+BPF
+
+2.5 g/kg
+10 mg/kg
+150 mg/kg
+BPF
+
 5 g/kg
 5 g/kg
 5 g/kg
@@ -32720,85 +33234,108 @@ BPF
 
 Quantité maximale
 
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
 uniquement pour le traitement en surface
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 lors de l’emploi combiné de E 950, 951, 957 et 959 au
 prorata; uniquement comme exhausteur de saveur
-’’
-’’
-’’
+''
+''
+''
 
-seul ou somme de E 481 et 482
-’’
-seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
-
-seul ou somme de E 473 et 474
-’’
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-189
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+
+''
+''
+
+193
+
+102
+
+''
+
+''
+
+160a
+160b
+
+153
+155
 
 150a
 150b
+150c
+150d
+151
 
 142
 
@@ -32818,8 +33355,29 @@ Remarques
 104
 110
 
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Carotènes
+Annatto, bixine, norbixine
+
+Charbon végétal
+Brun HT
+
 Caramel ordinaire
 Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+BPF
+BPF
 
 Bleu patenté V
 Indigotine
@@ -32829,107 +33387,61 @@ Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
+BPF
+20 mg/kg
+
+BPF
+50 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+150 mg/kg
+
+150 mg/kg
+
+50 mg/kg
+150 mg/kg
+
+50 mg/kg
+
 Ponceau 4R
 Rouge allura AC
 
 Azorubine
 
-Cochenille
+150 mg/kg
+
+150 mg/kg
+50 mg/kg
 
 Jaune de quinoléine
 Jaune orangé S
 
-Riboflavines
-Tartrazine
-
-Curcumine
-
-100
-
-101
-102
-
-Triacétate de glycéryle
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes artificiels
-
-1518
-–
-–
-–
-–
-–
-
-’’
-’’
-’’
-’’
-’’
-’’
-Glace comestible
-Glace comestible
-
-’’
-’’
-’’
-’’
-’’
-’’
-25
-25.01
-
-Additif
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-BPF
-BPF
+Cochenille
 
 150 mg/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-
-50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
-
-BPF
-150 mg/kg
-
-150 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-
-BPF
 
 Quantité maximale
 
+Tartrazine
+
+Additif
+
+somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
+max. 150 mg/kg
+
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
 max. 150 mg/kg
@@ -32938,94 +33450,104 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
 max. 150 mg/kg
-’’
+''
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-190
+''
 
-150c
-150d
-151
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+
+''
+
+''
+''
+''
+
+194
+
+160c
+
+''
+
+''
+
+451
+452
+473
+
+450
+
+436
+
+435
+
+434
 
 433
-434
 
 339
 340
@@ -33046,277 +33568,294 @@ Remarques
 
 160d
 
-160a
-160b
-160c
-
-153
-155
-
 No E
 
 Chiffre Denrée alimentaire
 
-BPF
-50 mg/kg
-
-BPF
-BPF
-150 mg/kg
-
-Quantité maximale
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
+Triphosphates
+Polyphosphates
+Sucroesters d’acides gras
 
 Phosphates de sodium
-1 g/kg
 Phosphates de potassium
-1 g/kg
 Phosphates de calcium
-1 g/kg
 Phosphates de magnésium
-1 g/kg
 Alginate de propane-1,2-diol
-3 g/kg
 Monolaurate de polyoxyéthylène
-1 g/kg
 sorbitane
-Monooléate de polyoxyéthylène sorbitane 1 g/kg
+Monooléate de polyoxyéthylène
+sorbitane
 Monopalmitate de polyoxyéthylène
-1 g/kg
 sorbitane
+Monostéarate de polyoxyéthylène
+sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide orthophosphorique
 
-Carotènes
-BPF
-Annatto, bixine, norbixine
-20 mg/kg
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-150 mg/kg
-
-Charbon végétal
-Brun HT
-
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-’’
-’’
+1 g/kg
+1 g/kg
+5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+3 g/kg
+1 g/kg
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+150 mg/kg
+
+BPF
+
+Quantité maximale
 
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+seul ou somme de E 473 et 474
+
+''
+
+''
+
+''
+
+''
+
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+''
+''
 uniquement pour sorbets et glaces à l’eau
 seul ou somme de E 432, 433, 434, 435 et 436
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-
-somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
-max. 150 mg/kg
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-191
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+195
 
-’’
-451
-Triphosphates
-1 g/kg
-’’
-452
-Polyphosphates
-1 g/kg
-’’
-473
-Sucroesters d’acides gras
-5 g/kg
-’’
-474
-Sucroglycérides
-5 g/kg
-’’
-477
-Esters du propylène glycol d’acides gras 3 g/kg
-’’
-491
-Monostéarate de sorbitane
-500 mg/kg
-’’
-492
+501
+
+Carbonates de potassium
+
 Tristéarate de sorbitane
-500 mg/kg
-’’
-493
-Monolaurate de sorbitane
-500 mg/kg
-’’
-494
-Monooléate de sorbitane
-500 mg/kg
-’’
-495
-Monopalmitate de sorbitane
-500 mg/kg
-’’
-–
-tous les additifs selon annexe 3
-’’
-–
-Préparations aromatisantes
-BPF
-’’
-–
-Arômes naturels
-BPF
-’’
-–
-Arômes id. aux naturels
-BPF
-Cacao, chocolat et autres produits à base de chocolat
-Cacao, chocolat et autres 170
-Carbonate de calcium
-7%
-produits à base de chocolat
-’’
-174
-Argent
-BPF
-’’
-175
-Or
-BPF
-’’
-322
-Lécithines
-BPF
-’’
-330
-Acide citrique
-5 g/kg
-’’
-334
-Acide tartrique, L(+)5 g/kg
-’’
-414
-Gomme arabique
-BPF
-’’
-422
-Glycérol
-BPF
-’’
-440
-Pectines
-BPF
-’’
-442
-Phosphatides d’ammonium
-10 g/kg
-’’
-471
-Mono- et diglycérides d’acides gras
-BPF
-’’
-472c
-Esters citriques des mono- et diglycérides BPF
+Carbonates de sodium
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-26
-26.01
+''
 
-436
-450
+492
+500
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-Monostéarate de polyoxyéthylène
-1 g/kg
-sorbitane
-Tristéarate de polyoxyéthylène sorbitane 1 g/kg
-Diphosphates
-1 g/kg
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-435
-
-’’
-
-Quantité maximale
-
-’’
+''
+''
 
 Additif
 
+''
+474
+Sucroglycérides
+''
+477
+Esters du propylène glycol d’acides gras
+''
+491
+Monostéarate de sorbitane
+''
+492
+Tristéarate de sorbitane
+''
+493
+Monolaurate de sorbitane
+''
+494
+Monooléate de sorbitane
+''
+495
+Monopalmitate de sorbitane
+''
+–
+tous les additifs selon annexe 3
+–
+Préparations aromatisantes
+''
+''
+–
+Arômes naturels
+''
+–
+Arômes id. aux naturels
+Cacao, chocolat et autres produits à base de chocolat
+Cacao, chocolat et autres 170
+Carbonate de calcium
+produits à base de chocolat
+''
+174
+Argent
+''
+175
+Or
+''
+322
+Lécithines
+''
+330
+Acide citrique
+''
+334
+Acide tartrique, L(+)–
+''
+414
+Gomme arabique
+''
+422
+Glycérol
+''
+440
+Pectines
+''
+442
+Phosphatides d’ammonium
+''
+471
+Mono- et diglycérides d’acides gras
+''
+472c
+Esters citriques des mono- et
+diglycérides d’acides gras
+''
+476
+Polyricinoléate de polyglycérol
+
 No E
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+26
+26.01
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
+
+7%
+
+10 g/kg
+7%
+
+5 g/kg
+
+BPF
+BPF
+BPF
+5 g/kg
+5 g/kg
+BPF
+BPF
+BPF
+10 g/kg
+BPF
+BPF
+
+7%
+
+BPF
+BPF
+BPF
+
+5 g/kg
+3 g/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+
+Quantité maximale
+
+uniquement pour chocolat et articles de confiserie à base de
+cacao
+''
+seul ou somme de E 170, 500, 501, 503, 504, 524, 525, 526,
+527, 528 et 530; rapportée à la matière sèche dégraissée,
+exprimée en carbonate de potassium
+''
 
 uniquement comme agent d’enrobage
 
@@ -33326,131 +33865,136 @@ seul ou somme de E 170, 500, 501, 503, 524, 525, 526, 527,
 528 et 530; rapportée à la matière sèche dégraissée, exprimée
 en carbonate de potassium
 uniquement pour les décorations pour pralinés
-’’
+''
 
 seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-seul ou somme de E 473 et 474
-’’
-
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
+196
 
-’’
-501
-’’
+202
+203
+210
+211
+212
+213
+–
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
 503
-’’
+''
 504
-’’
+''
 524
-’’
+''
 525
-’’
+''
 526
-’’
+''
 527
-’’
+''
 528
-’’
+''
 530
-’’
+''
 553b
-’’
+''
 901
-’’
+''
 902
-’’
+''
 903
-’’
+''
 904
-’’
 –
-’’
+''
+''
 –
-’’
 –
-’’
+''
+''
 –
-’’
+''
 –
 Produits pour la prépara- 150a
 tion de boissons à base
 de cacao
-’’
+''
 150b
-’’
+''
 150c
-’’
+''
 150d
-’’
+''
 200
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-26.02
-
-192
-
-’’
-’’
-’’
-’’
-
-476
-
-’’
-
-’’
-
-492
-500
 
 No E
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+26.02
+
 Chiffre Denrée alimentaire
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+tous les additifs selon annexe 3
 
 Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Acide sorbique
 
-Carbonates de potassium
 Carbonates d’ ammonium
 Carbonates de magnésium
 Hydroxyde de sodium
@@ -33468,14 +34012,25 @@ Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
 Ethylvanilline
-’’
+''
 Caramel ordinaire
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+
 BPF
 BPF
 BPF
 1 g/l
 
-7%
 7%
 7%
 7%
@@ -33496,49 +34051,33 @@ BPF
 100 mg/kg
 BPF
 
-10 g/kg
-7%
-
-5 g/kg
-
-d’acides gras
-Polyricinoléate de polyglycérol
-
-Tristéarate de sorbitane
-Carbonates de sodium
-
 Quantité maximale
-
-Additif
-
-Denrées alimentaires et divers objets usuels
 
 uniquement pour produits liquides; seul ou somme de E 200,
 202, 203, 210, 211, 212 et 213; exprimée en acide libre
+''
+''
+''
+''
+''
+''
 
-uniquement pour chocolat et articles de confiserie à base de
-cacao
-’’
-seul ou somme de E 170, 500, 501, 503, 504, 524, 525, 526,
-527, 528 et 530; rapportée à la matière sèche dégraissée,
-exprimée en carbonate de potassium
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 uniquement comme agent d’enrobage pour dragées
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 sauf arôme de chocolat ou de lait
-’’
-’’
+''
+''
 sauf glaçages gras et glaçages à l’eau
 uniquement pour glaçages gras et glaçages à l’eau
 
@@ -33552,51 +34091,67 @@ Additif
 
 Quantité maximale
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-193
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+
+''
+
+''
+
+197
+
+''
+''
+''
+''
+''
+''
+''
 Jus et nectar de fruits
 Jus de fruits
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 28
 28.01
-’’
+''
 
-’’
+''
+
+203
+
+''
 
 202
 
-’’
+''
+
+Sorbate de calcium
+
+''
 
 Sorbate de potassium
 
-’’
+''
 
 Carbonate de calcium
 Acide sorbique
@@ -33604,7 +34159,7 @@ Acide sorbique
 170
 200
 
-’’
+''
 
 Phosphates de sodium
 Phosphates de potassium
@@ -33628,6 +34183,10 @@ Polyphosphates
 
 1 g/l
 
+2 g/l
+
+1 g/l
+
 BPF
 2 g/l
 
@@ -33639,56 +34198,26 @@ BPF
 500 mg/l
 500 mg/l
 
-’’
-202
-Sorbate de potassium
-1 g/l
-’’
-203
-Sorbate de calcium
-1 g/l
-’’
-210
-Acide benzoïque
-1 g/l
-’’
-211
-Benzoate de sodium
-1 g/l
-’’
-212
-Benzoate de potassium
-1 g/l
-’’
-213
-Benzoate de calcium
-1 g/l
-’’
-–
-tous les additifs selon annexe 3
+27
 Eau potable, eau de source, eau minérale naturelle et artificielle, eau gazeuse
-Eau potable, eau de
+27.01 Eau potable, eau de
 source, eau minérale
 naturelle, eau gazeuse
 27.02 Eau minérale artificielle 338
 Acide orthophosphorique
 500 mg/l
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-27
-27.01
-
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
 uniquement pour jus de raisin
+uniquement pour jus de raisin à usage de vin de messe; seul
+ou somme de E 200, 202, 203, 210, 211, 212 et 213;
+exprimée en acide libre
+uniquement pour jus de citron comme assaisonnement; seul
+ou somme de E 200, 202, 203, 210, 211, 212 et 213;
+exprimée en acide libre
 uniquement pour jus de raisin à usage de vin de messe; seul
 ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre
@@ -33704,138 +34233,121 @@ exprimée en acide libre
 
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-194
-
-203
-
-’’
-
-’’
-
-’’
-
-220
-
-’’
-
-213
-
-’’
-
-212
-
-’’
-
-211
-
-’’
+198
 
 210
 
-’’
+''
+
+''
+
+''
+
+''
+
+220
+
+''
+
+213
+
+''
+
+212
+
+''
+
+211
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+''
+
+''
 
 Dioxyde de soufre
 
-’’
+''
 
 Benzoate de calcium
 
-’’
+''
 
 Benzoate de potassium
 
-’’
+''
 
 Benzoate de sodium
 
-’’
+''
 
 Acide benzoïque
-
-’’
-
-Sorbate de calcium
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
+50 mg/l
+
 350 mg/l
 
 70 mg/l
-
-1 g/l
-
-2 g/l
 
 1 g/l
 
@@ -33880,81 +34392,80 @@ uniquement pour jus de citron comme assaisonnement; seul
 ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre
 uniquement pour jus de raisin à usage de vin de messe; seul
-ou somme de E 200, 202, 203, 210, 211, 212 et 213;
-exprimée en acide libre
-uniquement pour jus de citron comme assaisonnement; seul
-ou somme de E 200, 202, 203, 210, 211, 212 et 213;
-exprimée en acide libre
-uniquement pour jus de raisin à usage de vin de messe; seul
 ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
 uniquement pour jus de citron et de limette; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+uniquement pour jus d’orange, de pamplemousse, de pomme
+et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-195
+199
 
-’’
+221
 
-’’
+''
 
-’’
+''
 
-’’
+224
 
-’’
+''
+
+''
 
 223
 
-’’
+''
 
-’’
+''
 
 222
 
-’’
+''
 
-’’
-
-221
+''
 
 No E
 
@@ -33962,32 +34473,28 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+Disulfite de potassium
 
-’’
+''
+
+''
 
 Disulfite de sodium
 
-’’
+''
 
-’’
+''
 
 Bisulfite de sodium
 
-’’
+''
 
-’’
+''
 
 Sulfite de sodium
 
-’’
-
 Additif
 
-50 mg/l
-
-70 mg/l
-
 350 mg/l
 
 50 mg/l
@@ -34003,14 +34510,13 @@ Additif
 350 mg/l
 
 50 mg/l
+
+70 mg/l
+
+350 mg/l
 
 Quantité maximale
 
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
-uniquement pour jus d’orange, de pamplemousse, de pomme
-et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour jus de citron et de limette; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2
@@ -34036,106 +34542,106 @@ uniquement pour jus de raisin à usage de vin de messe; seul
 ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
 uniquement pour jus d’orange, de pamplemousse, de pomme
-et d’ananas destinés à la vente en vrac dans les établisse-
+et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour jus de citron et de limette; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-196
+200
 
-224
+''
 
-’’
+''
 
-’’
+''
+
+''
 
 228
 
-’’
+''
 
-’’
+''
 
 227
 
-’’
+''
 
-’’
+''
 
 226
 
-’’
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
+''
+
 Bisulfite de potassium
 
-’’
+''
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
+''
 
-’’
+''
 
 Sulfite de calcium
 
-’’
+''
 
-’’
-
-Disulfite de potassium
+''
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-350 mg/l
-
-50 mg/l
-
 70 mg/l
 
 350 mg/l
@@ -34151,25 +34657,13 @@ Denrées alimentaires et divers objets usuels
 70 mg/l
 
 350 mg/l
+
+50 mg/l
+
+70 mg/l
 
 Quantité maximale
 
-uniquement pour jus de citron et de limette; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
-uniquement pour jus de raisin à usage de vin de messe; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour jus d’orange, de pamplemousse, de pomme
-et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour jus de citron et de limette; seul ou somme
-
-ments de restauration; seul ou somme de E 220, 221, 222,
-223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour jus de citron et de limette; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
 uniquement pour jus de raisin à usage de vin de messe; seul
 ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
@@ -34185,74 +34679,97 @@ exprimée en SO2
 uniquement pour jus d’orange, de pamplemousse, de pomme
 et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour jus de citron et de limette; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+uniquement pour jus de raisin à usage de vin de messe; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour jus d’orange, de pamplemousse, de pomme
+et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
+223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour jus de citron et de limette; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+uniquement pour jus de raisin à usage de vin de messe; seul
+ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 Jus de fruits dilué
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+
+''
+''
+''
+''
+''
+''
 28.02
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-197
+''
 
-’’
+''
 
-’’
+201
 
-’’
+''
+
+''
+
+''
+
+224
+
+''
 
 223
 
-’’
+''
 
 222
 
-’’
+''
 
 221
 
-’’
+''
 
 296
 300
@@ -34262,25 +34779,27 @@ Jus de fruits dilué
 900
 220
 
-’’
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+Disulfite de potassium
+
+''
+
 Disulfite de sodium
 
-’’
+''
 
 Bisulfite de sodium
 
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
 Acide malique
 Acide ascorbique
@@ -34290,11 +34809,13 @@ Pectines
 Diméthylpolysiloxane
 Dioxyde de soufre
 
-’’
-
-’’
+''
 
 Additif
+
+25 mg/l
+
+10 mg/l
 
 25 mg/l
 
@@ -34318,20 +34839,7 @@ BPF
 
 50 mg/l
 
-70 mg/l
-
 Quantité maximale
-
-uniquement pour jus de raisins; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour jus de pomme et de poire; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
-uniquement pour jus de raisins; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour jus de pomme et de poire; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
 
 uniquement pour jus de raisin
 uniquement pour jus d’ananas et de fruits de la passion
@@ -34344,12 +34852,22 @@ uniquement pour jus de raisins; seul ou somme de E 220,
 uniquement pour jus de pomme et de poire; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2
-
+uniquement pour jus de raisins; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour jus de pomme et de poire; seul ou somme
 de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
 SO2
-uniquement pour jus de raisin à usage de vin de messe; seul
-ou somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
+uniquement pour jus de raisins; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour jus de pomme et de poire; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+uniquement pour jus de raisins; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour jus de pomme et de poire; seul ou somme
+de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
+SO2
+
 uniquement pour jus d’orange, de pamplemousse, de pomme
 et d’ananas destinés à la vente en vrac dans les établissements de restauration; seul ou somme de E 220, 221, 222,
 223, 224, 226, 227 et 228; exprimée en SO2
@@ -34359,71 +34877,69 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+202
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-198
-
-’’
-
-’’
-
-’’
+''
 
 270
 296
@@ -34437,22 +34953,21 @@ Remarques
 334
 337
 350
+351
+352
+440
 
-’’
+''
 
 228
 
-’’
+''
 
 227
 
-’’
+''
 
 226
-
-’’
-
-224
 
 No E
 
@@ -34467,26 +34982,26 @@ Acide citrique
 Citrates de sodium
 Citrates de potassium
 Citrates de calcium
-Acide tartrique, L(+)Tartrate de sodium et de potassium
+Acide tartrique, L(+)–
+Tartrate de sodium et de potassium
 Malates de sodium
+Malate de potassium
+Malates de calcium
+Pectines
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
+''
 
 Sulfite de calcium
 
-’’
-
-Disulfite de potassium
-
-’’
+''
 
 Additif
 
@@ -34504,10 +35019,9 @@ BPF
 BPF
 BPF
 BPF
-
-10 mg/l
-
-25 mg/l
+BPF
+BPF
+1 g/l
 
 10 mg/l
 
@@ -34525,11 +35039,8 @@ BPF
 
 Quantité maximale
 
-uniquement pour jus de raisins; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour jus de pomme et de poire; seul ou somme
-de E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en
-SO2
+uniquement pour jus dilués d’ananas et de fruits de la passion
+
 uniquement pour jus de raisins; seul ou somme de E 220,
 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
 uniquement pour jus de pomme et de poire; seul ou somme
@@ -34552,55 +35063,32 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Concentré de jus
-de fruits
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+203
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-28.04
+104
 
-199
+Jaune de quinoléine
 
-’’
-’’
+100 mg/l
 
-101
-102
+''
+
+''
 
 Riboflavines
 Tartrazine
 
 BPF
 100 mg/l
+
+101
+102
+
+''
+''
+
+''
+''
 
 250 mg/l
 250 mg/l
@@ -34612,8 +35100,24 @@ BPF
 BPF
 3 g/l
 
-’’
-’’
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+5 g/l
+BPF
+5 g/l
+3 g/l
+250 mg/l
+
+50 mg/l
+
+Quantité maximale
+
+100 mg/l
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -34624,38 +35128,6 @@ Bisulfite de calcium
 Bisulfite de potassium
 Acide ascorbique
 Pectines
-
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-5 g/l
-BPF
-5 g/l
-3 g/l
-250 mg/l
-
-BPF
-BPF
-1 g/l
-50 mg/l
-
-Quantité maximale
-
-100 mg/l
-
-221
-222
-223
-224
-226
-227
-228
-300
-440
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -34670,9 +35142,6 @@ Acide citrique
 Pectines
 Dioxyde de soufre
 
-Malate de potassium
-Malates de calcium
-Pectines
 Dioxyde de soufre
 
 Additif
@@ -34683,30 +35152,15 @@ Sirop, boisson de table, limonade, poudre et concentré pour boisson
 Curcumine
 sirop de fruits
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-351
-352
+221
+222
+223
+224
+226
+227
+228
+300
 440
-220
-
-’’
-’’
-’’
-Nectar de fruits
-
-’’
-’’
-’’
-28.03
 
 221
 222
@@ -34721,6 +35175,56 @@ Nectar de fruits
 440
 220
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+28.04
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+220
+
+28.03 Nectar de fruits
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Concentré de jus
+de fruits
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
 No E
 
 Chiffre Denrée alimentaire
@@ -34728,6 +35232,9 @@ Chiffre Denrée alimentaire
 Ordonnance sur les additifs
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
+rapportée à la boisson prête à consommer
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
@@ -34739,87 +35246,89 @@ passion; rapportée au jus de fruits reconstitué
 uniquement pour nectars d’ananas et de fruits de la passion
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2; rapportée au concentré
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-uniquement pour jus dilués d’ananas et de fruits de la passion
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-200
+''
+''
 
-104
+''
+
+204
+
 110
 
-’’
-’’
+''
 
-’’
-’’
+''
+
+160a
 
 153
 155
@@ -34848,6 +35357,8 @@ Remarques
 No E
 
 Chiffre Denrée alimentaire
+
+Carotènes
 
 Charbon végétal
 Brun HT
@@ -34873,7 +35384,6 @@ Azorubine
 
 Cochenille
 
-Jaune de quinoléine
 Jaune orangé S
 
 Additif
@@ -34881,6 +35391,8 @@ Additif
 Denrées alimentaires et divers objets usuels
 
 BPF
+
+BPF
 50 mg/l
 
 BPF
@@ -34904,12 +35416,13 @@ BPF
 
 100 mg/l
 
-100 mg/l
 50 mg/l
 
 Quantité maximale
 
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
+max. 100 mg/l; rapportée à la boisson prête à consommer
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
@@ -34919,9 +35432,6 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
 rapportée à la boisson prête à consommer
 
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
-rapportée à la boisson prête à consommer
-’’
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
 max. 100 mg/l; rapportée à la boisson prête à consommer
@@ -34931,85 +35441,91 @@ rapportée à la boisson prête à consommer
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
 max. 100 mg/l; rapportée à la boisson prête à consommer
-’’
+''
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
 rapportée à la boisson prête à consommer
-’’
-’’
-’’
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-201
+205
 
-160a
 160c
 
-’’
-’’
+''
 
-’’
-’’
+''
 
 221
 222
 223
 224
+226
+227
+228
 
 211
 212
@@ -35042,159 +35558,163 @@ Sulfite de sodium
 Bisulfite de sodium
 Disulfite de sodium
 Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+
+150 mg/l
+150 mg/l
+150 mg/l
+40 mg/l
+
+300 mg/l
+300 mg/l
+150 mg/l
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
 
 Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
 Dioxyde de soufre
 
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+300 mg/l
+
+100 mg/l
+
+BPF
+
+Quantité maximale
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
 Acide sorbique
 
-Carotènes
 Extrait de paprika, capsanthéine,
 capsorubine
 Lycopène
 
 Additif
 
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-
-150 mg/l
-150 mg/l
-150 mg/l
-40 mg/l
-
-300 mg/l
-300 mg/l
-150 mg/l
-
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-300 mg/l
-
-100 mg/l
-
-BPF
-BPF
-
-Quantité maximale
-
 seul ou somme de E 200, 202 et 203; en combinaison avec
 E 210, 211, 212 et 213 max. 250 mg/l; exprimée en acide
 libre; rapportée au sirop; provenant de la matière première du
 fruit ou de l’ extrait
-’’
-’’
+''
+''
 seul ou somme de E 210, 211, 212 et 213; exprimée en acide
 libre; rapportée au sirop; provenant de matière première du
 fruit ou de l’ extrait
-’’
-’’
-’’
+''
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2; rapportée au sirop
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b;
 rapportée à la boisson prête à consommer
-’’
-’’
-’’
-
-132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
-max. 100 mg/l; rapportée à la boisson prête à consommer
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-226
-227
-228
 236
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-202
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+206
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+150a
+150b
 
 142
 
@@ -35210,18 +35730,18 @@ Remarques
 140
 141
 
-’’
-’’
+''
+''
 –
 100
 29.02 Toppings (sirop pour
 crêpes, glace comestible,
 etc.) et produits similaires
-’’
-’’
+''
+''
 101
-’’
-’’
+''
+''
 102
 
 –
@@ -35237,35 +35757,44 @@ No E
 
 Chiffre Denrée alimentaire
 
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+BPF
+BPF
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Ponceau 4R
+Rouge allura AC
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
+Caramel ordinaire
+Caramel de sulfite caustique
+
 BPF
 500 mg/l
 
 Riboflavines
 Tartrazine
 
-Jaune de quinoléine
-500 mg/l
-Jaune orangé S
-500 mg/l
-Cochenille
-500 mg/l
-Azorubine
-500 mg/l
-Ponceau 4R
-500 mg/l
-Rouge allura AC
-500 mg/l
-Bleu patenté V
-500 mg/l
-Indigotine
-500 mg/l
-Bleu brillant FCF
-500 mg/l
-Chlorophylles, chlorophyllines
 BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Vert S
+BPF
+
 500 mg/l
 
 BPF
@@ -35273,30 +35802,6 @@ BPF
 
 BPF
 BPF
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-uniquement pour sirop
-uniquement pour sirop d’agrumes; à condition que les
-arômes deviennent d’agrumes
-uniquement pour sirop
-uniquement pour sirop d’agrumes; à condition que les
-arômes deviennent d’agrumes
-uniquement pour sirop
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 BPF
 BPF
@@ -35304,21 +35809,6 @@ BPF
 1 g/l
 1 g/l
 
-’’
-’’
-’’
-seul ou somme de E 236, 237 et 238; exprimé en acide libre;
-rapportée au sirop; provenant de la pulpe de fruit
-’’
-’’
-
-Remarques
-
-817.022.31
-
-40 mg/l
-40 mg/l
-40 mg/l
 1 g/l
 
 Quantité maximale
@@ -35327,98 +35817,127 @@ Arômes id. aux naturels
 Curcumine
 
 Arômes naturels
-’’
+''
 
 Formiate de sodium
 Formiate de calcium
 tous les additifs selon annexe 3
 Préparations aromatisantes
-’’
+''
 
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
 Acide formique
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-’’
-’’
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-’’
-’’
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+uniquement pour sirop
+uniquement pour sirop d’agrumes; à condition que les
+arômes proviennent d’agrumes
+uniquement pour sirop
+uniquement pour sirop d’agrumes; à condition que les
+arômes proviennent d’agrumes
+uniquement pour sirop
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+seul ou somme de E 236, 237 et 238; exprimé en acide libre;
+rapportée au sirop; provenant de la pulpe de fruit
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+Remarques
 
-’’
-’’
+817.022.31
 
-’’
-’’
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-203
+''
+''
+''
+''
+''
+''
+''
+''
 
-150a
-150b
+''
+''
+
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+207
+
 150c
 150d
 151
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
 221
 222
@@ -35426,6 +35945,8 @@ Denrées alimentaires et divers objets usuels
 224
 226
 227
+228
+338
 
 160e
 160f
@@ -35460,11 +35981,13 @@ Disulfite de sodium
 Disulfite de potassium
 Sulfite de calcium
 Bisulfite de calcium
+Bisulfite de potassium
+Acide orthophosphorique
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
@@ -35482,8 +36005,6 @@ Lycopène
 Charbon végétal
 Brun HT
 
-Caramel ordinaire
-Caramel de sulfite caustique
 Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
@@ -35496,6 +36017,8 @@ Additif
 40 mg/l
 40 mg/l
 40 mg/l
+40 mg/l
+3 g/l
 
 500 mg/l
 500 mg/l
@@ -35520,117 +36043,80 @@ BPF
 
 BPF
 BPF
-BPF
-BPF
 500 mg/l
 
 Quantité maximale
 
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Boisson de table, limonade, eau de table
-’’
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-29.03
+''
 
-’’
-’’
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-204
-
-’’
-’’
-
-228
-338
-
-’’
-’’
-
-’’
-’’
+208
 
 131
-
-129
+132
+133
+140
 
 124
+129
 
 122
 
@@ -35656,22 +36142,91 @@ Boisson de table, limonade, eau de table
 –
 100
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Boisson de table,£
+limonade, eau de table
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+29.03
+
+''
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
-Bleu patenté V
+50 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
 
-Rouge allura AC
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
+
+50 mg/l
 
 Ponceau 4R
+Rouge allura AC
 
 Azorubine
 
-Cochenille
+100 mg/l
+
+100 mg/l
+50 mg/l
 
 Jaune de quinoléine
 Jaune orangé S
+
+Cochenille
+
+BPF
+100 mg/l
+
+BPF
+BPF
+BPF
+BPF
+100 mg/l
+
+3 g/l
+3 g/l
+3 g/l
+3 g/l
+3 g/l
+3 g/l
+3 g/l
+
+Quantité maximale
 
 Riboflavines
 Tartrazine
@@ -35690,55 +36245,13 @@ Arômes id. aux naturels
 Arômes artificiels
 Curcumine
 
-Bisulfite de potassium
-Acide orthophosphorique
-
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-100 mg/l
-
-100 mg/l
-
-50 mg/l
-
-50 mg/l
-
-100 mg/l
-
-100 mg/l
-50 mg/l
-
-BPF
-100 mg/l
-
-BPF
-BPF
-BPF
-BPF
-100 mg/l
-
-3 g/l
-3 g/l
-3 g/l
-3 g/l
-3 g/l
-3 g/l
-3 g/l
-
-40 mg/l
-3 g/l
-
-Quantité maximale
-
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
+''
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
 max. 100 mg/l
@@ -35747,98 +36260,99 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
 max. 100 mg/l
-’’
+''
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-205
+209
 
-132
-133
-140
 141
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-200
+202
+203
+210
 
 160e
 160f
@@ -35848,6 +36362,7 @@ Remarques
 170
 171
 172
+200
 
 160d
 
@@ -35871,16 +36386,52 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Acide sorbique
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+300 mg/l
+300 mg/l
+300 mg/l
+150 mg/l
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+
+100 mg/l
+
+BPF
+BPF
+
+BPF
+50 mg/l
+
+BPF
+BPF
+BPF
+BPF
+100 mg/l
+
+100 mg/l
+
+BPF
+
+Quantité maximale
 
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
 Oxydes et hydroxydes de fer
+Acide sorbique
 
 Carotènes
 Extrait de paprika, capsanthéine,
@@ -35896,57 +36447,25 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-Indigotine
-Bleu brillant FCF
-Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
 
 Additif
 
-300 mg/l
-
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-
-100 mg/l
-
-BPF
-BPF
-
-BPF
-50 mg/l
-
-BPF
-BPF
-BPF
-BPF
-100 mg/l
-
-100 mg/l
-
-100 mg/l
-100 mg/l
-BPF
-BPF
-
-Quantité maximale
-
 seul ou somme de E 200, 202 et 203; en combinaison avec
 E 210, 211, 212 et 213 max. 250 mg/l; exprimée en acide
+libre
+''
+''
+seul ou somme de E 210, 211, 212 et 213; exprimée en acide
+libre
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
 
 somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b au
@@ -35958,115 +36477,106 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-’’
-’’
-
 Remarques
 
 817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+210
 
 211
 212
 213
 220
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+224
 
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-206
-
-’’
-
-’’
-
-’’
+''
 
 223
 
-’’
+''
 
 222
 
-’’
+''
 
 221
 
-202
-203
-210
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Disulfite de potassium
+
+''
 
 Disulfite de sodium
 
-’’
+''
 
 Bisulfite de sodium
 
-’’
+''
 
 Sulfite de sodium
 
-’’
+''
 
 Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
 Dioxyde de soufre
 
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
-
 Additif
 
 Denrées alimentaires et divers objets usuels
 
+50 mg/l
+
 20 mg/l
 
 50 mg/l
@@ -36085,21 +36595,12 @@ Denrées alimentaires et divers objets usuels
 150 mg/l
 150 mg/l
 50 mg/l
-
-300 mg/l
-300 mg/l
-150 mg/l
 
 Quantité maximale
 
-libre
-’’
-’’
-seul ou somme de E 210, 211, 212 et 213; exprimée en acide
-libre
-’’
-’’
-’’
+''
+''
+''
 uniquement pour boissons contenant au minimum 235 g/l de
 sirop de glucose; seul ou somme de E 220, 221, 222, 223,
 224, 226, 227 et 228; exprimée en SO2
@@ -36126,75 +36627,89 @@ sirop de glucose; seul ou somme de E 220, 221, 222, 223,
 224, 226, 227 et 228; exprimée en SO2
 sauf boissons contenant au minimum 235 g/l de sirop de
 glucose; seul ou somme de E 220, 221, 222, 223, 224, 226,
+227 et 228; exprimée en SO2; provenant de concentrés à base
+de jus de fruits
+uniquement pour boissons contenant au minimum 235 g/l de
+sirop de glucose; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
 
-207
+211
 
-224
+''
 
-’’
+''
 
-’’
+''
+
+339
+340
+341
+343
 
 338
 
 242
 297
 
-’’
+''
 
 228
 
-’’
+''
 
 227
 
-’’
+''
 
 226
-
-’’
 
 No E
 
@@ -36202,28 +36717,36 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+
 Acide orthophosphorique
 
 Dicarbonate de diméthyle
 Acide fumarique
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
+''
 
 Sulfite de calcium
 
-’’
-
-Disulfite de potassium
+''
 
 Additif
+
+700 mg/l
+700 mg/l
+700 mg/l
+700 mg/l
 
 700 mg/l
 
@@ -36244,15 +36767,8 @@ Additif
 
 20 mg/l
 
-50 mg/l
-
 Quantité maximale
 
-227 et 228; exprimée en SO2; provenant de concentrés à base
-de jus de fruits
-uniquement pour boissons contenant au minimum 235 g/l de
-sirop de glucose; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
 sauf boissons contenant au minimum 235 g/l de sirop de
 glucose; seul ou somme de E 220, 221, 222, 223, 224, 226,
 227 et 228; exprimée en SO2; provenant de concentrés à base
@@ -36282,124 +36798,136 @@ dose d’incorporation, dose résiduelle non détectable
 uniquement pour poudres instantanées pour boissons à base
 de fruits
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+212
 
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-208
-
-339
-340
-341
-343
-355
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
+''
 474
+Sucroglycérides
+''
 900
+Diméthylpolysiloxane
+''
 999
+Extrait de quillaia
+''
 –
+tous les additifs selon annexe 3
 –
+Préparations aromatisantes
+''
+''
 –
+Arômes naturels
+''
 –
+Arômes id. aux naturels
+Jus de légumes
+Jus de légumes
+–
+tous les additifs selon annexe 3
+Boissons instantanées et boissons prêtes à consommer
+Caramel ordinaire
+Boissons instantanées et 150a
+boissons prêtes à
+consommer
+''
+150b
+Caramel de sulfite caustique
+''
+150c
+Caramel ammoniacal
+''
+150d
+Caramel au sulfite d’ammonium
+''
+200
+Acide sorbique
+
+''
+''
+''
+''
+''
+''
+''
+30
+30.01
+31
+31.01
+
+''
+''
+''
+''
+
+''
+''
+''
+
+202
 
 451
 452
 473
 
-356
-357
-363
-405
-444
-445
-450
-
-No E
-
-Chiffre Denrée alimentaire
-
-Sucroglycérides
-Diméthylpolysiloxane
-Extrait de quillaia
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+Sorbate de potassium
 
 Triphosphates
 Polyphosphates
 Sucroesters d’acides gras
 
-Adipate de sodium
-Adipate de potassium
-Acide succinique
-Alginate de propane-1,2-diol
-Acétate isobutyrate de saccharose
-Esters glycériques de résine de bois
-Diphosphates
+''
+''
+''
+seul ou somme de E 200, 202 et 203; en combinaison avec
+E 210, 211, 212 et 213 max. 250 mg/l; exprimée en acide
+libre
+''
 
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-Acide adipique
+BPF
+BPF
+BPF
+300 mg/l
+300 mg/l
 
-Additif
+uniquement pour concentrés d’aromatisation pour le café
 
-Denrées alimentaires et divers objets usuels
+calculé en extrait anhydre
+
+uniquement pour boissons troubles
+''
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+uniquement pour boissons à la noix de coco et aux amandes;
+seul ou somme de E 473 et 474
+''
+
+uniquement pour poudres instantanées pour boissons; seul ou
+somme de E 355, 356 et 357; exprimée en acide libre
+''
+''
+
+Remarques
+
+817.022.31
+
+BPF
 
 BPF
 BPF
@@ -36421,69 +36949,139 @@ BPF
 100 mg/l
 700 mg/l
 
-700 mg/l
-700 mg/l
-700 mg/l
-700 mg/l
+Adipate de sodium
+Adipate de potassium
+Acide succinique
+Alginate de propane-1,2-diol
+Acétate isobutyrate de saccharose
+Esters glycériques de résine de bois
+Diphosphates
+
+''
+''
+''
+
+356
+357
+363
+405
+444
+445
+450
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
 10 g/l
 
 Quantité maximale
 
-calculé en extrait anhydre
+Acide adipique
 
-uniquement pour boissons troubles
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-uniquement pour boissons à la noix de coco et aux amandes;
-seul ou somme de E 473 et 474
-’’
+355
 
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
-uniquement pour poudres instantanées pour boissons; seul ou
-somme de E 355, 356 et 357; exprimée en acide libre
-’’
-’’
+''
 
-Remarques
+''
 
-817.022.31
+Additif
 
-’’
+No E
 
-’’
-’’
-’’
-’’
-’’
+Chiffre Denrée alimentaire
 
-’’
+Denrées alimentaires et divers objets usuels
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-209
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+213
+
+203
+210
+
+''
+''
+
+''
+''
+
+474
+
+''
+
+451
+452
+473
+
+356
+357
+363
+450
 
 339
 340
@@ -36499,6 +37097,25 @@ Remarques
 242
 297
 
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Sucroglycérides
+
+''
+
+Triphosphates
+Polyphosphates
+Sucroesters d’acides gras
+
+Adipate de sodium
+Adipate de potassium
+Acide succinique
+Diphosphates
+
 Phosphates de sodium
 Phosphates de potassium
 Phosphates de calcium
@@ -36512,6 +37129,24 @@ Benzoate de potassium
 Benzoate de calcium
 Dicarbonate de diméthyle
 Acide fumarique
+
+Sorbate de calcium
+Acide benzoïque
+
+Additif
+
+1 g/l
+
+10 g/l
+
+2 g/kg
+2 g/kg
+1 g/l
+
+10 g/l
+10 g/l
+3 g/l
+2 g/kg
 
 2 g/kg
 2 g/kg
@@ -36528,462 +37163,352 @@ Acide fumarique
 1 g/l
 
 300 mg/l
-300 mg/l
 150 mg/l
 
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
+Quantité maximale
 
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-202
-203
-210
-
-’’
-’’
-’’
-seul ou somme de E 200, 202 et 203; en combinaison avec
-E 210, 211, 212 et 213 max. 250 mg/l; exprimée en acide
-libre
-’’
-’’
+''
 seul ou somme de E 210, 211, 212 et 213; exprimée en acide
 libre
-’’
-’’
-’’
+''
+''
+''
 dose d’incorporation, dose résiduelle non détectable
 uniquement pour produits instantanés à base de thé, de
 plantes à infusion, de fruits ou de guarana
 uniquement pour thé et infusion instantanés; seul ou somme
 de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
 P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour poudre instantanée; seul ou somme de E
-
-BPF
-BPF
-BPF
-300 mg/l
+355, 356 et 357; exprimée en acide libre
+''
+''
+uniquement pour poudre instantanée
+uniquement pour thé et infusion instantanés; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+''
+''
+uniquement pour boissons prêtes à consommer à base de café
+ou de succédanés de café conditionnés en boîte; seul ou
+somme de E 473 et 474
+uniquement pour boissons chaudes; seul ou somme de E 473
+et 474
+uniquement pour boissons prêtes à consommer à base de café
+ou de succédanés de café conditionnés en boîte; seul ou
+somme de E 473 et 474
 
 Remarques
 
-uniquement pour concentrés d’aromatisation pour le café
-
-tous les additifs selon annexe 3
-
-Quantité maximale
-
-BPF
-
-–
-
-30
-Jus de légumes
-30.01 Jus de légumes
-
-Additif
-
 817.022.31
 
-31
-Boissons instantanées et boissons prêtes à consommer
-31.01 Boissons instantanées et 150a
+''
+492
+Tristéarate de sorbitane
+''
+493
+Monolaurate de sorbitane
+''
+494
+Monooléate de sorbitane
+''
+495
+Monopalmitate de sorbitane
+–
+tous les additifs selon annexe 3
+''
+''
+–
+Préparations aromatisantes
+''
+–
+Arômes naturels
+–
+Arômes id. aux naturels
+''
+''
+–
+Arômes de fumée
+''
+–
+Ethylmaltol
+Vermouth et boissons similaires, cidre, bière et vin sans alcool
+100
+Curcumine
+Vermouth, apéritif et
+bitter sans alcool
+''
+101
+Riboflavines
+''
+102
+Tartrazine
+''
+104
+Jaune de quinoléine
+''
+110
+Jaune orangé S
+''
+120
+Cochenille
+''
+122
+Azorubine
+''
+123
+Amarante
+''
+124
+Ponceau 4R
+''
+129
+Rouge allura AC
+''
+150a
 Caramel ordinaire
-boissons prêtes à
-consommer
-’’
-’’
+''
 150b
 Caramel de sulfite caustique
-’’
-’’
+''
 150c
 Caramel ammoniacal
-’’
-’’
-150d
 Caramel au sulfite d’ammonium
-’’
-’’
-200
-Acide sorbique
+''
+150d
 
-No E
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+32
+32.01
 
-Chiffre Denrée alimentaire
+214
 
-Ordonnance sur les additifs
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-210
-
-356
-357
-363
-450
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-492
-493
-494
-495
-–
-–
-–
-–
-–
+''
+''
 
 482
 491
 
 481
 
-’’
+''
 
-474
+''
+2 g/l
+500 mg/l
 
-’’
+Stéaroyl-2-lactylate de calcium
+Monostéarate de sorbitane
 
-451
-452
-473
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+BPF
+BPF
+
+100 mg/l
+
+BPF
+BPF
+BPF
+BPF
+50 mg/l
+
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+
+2 g/l
+
+10 g/l
+
+Quantité maximale
+
+Stéaroyl-2-lactylate de sodium
+
+''
+
+''
+
+''
+
+''
+
+Additif
 
 No E
 
 Chiffre Denrée alimentaire
 
-Tristéarate de sorbitane
-Monolaurate de sorbitane
-Monooléate de sorbitane
-Monopalmitate de sorbitane
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Arômes de fumée
-
-Stéaroyl-2-lactylate de calcium
-Monostéarate de sorbitane
-
-Stéaroyl-2-lactylate de sodium
-
-’’
-
-Sucroglycérides
-
-’’
-
-Triphosphates
-Polyphosphates
-Sucroesters d’acides gras
-
-Adipate de sodium
-Adipate de potassium
-Acide succinique
-Diphosphates
-
-Additif
-
 Denrées alimentaires et divers objets usuels
+
+sauf vermouth sans alcool; seul ou somme de E 100, 101,
+102, 104, 110, 120, 122, 123, 124 et 129
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 sauf café et succédanés de café
 
-BPF
-BPF
-BPF
-BPF
-
-2 g/l
-500 mg/l
-
-2 g/l
-
-10 g/l
-
-1 g/l
-
-10 g/l
-
-2 g/kg
-2 g/kg
-1 g/l
-
-10 g/l
-10 g/l
-3 g/l
-2 g/kg
-
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-
-Remarques
-
-355, 356 et 357; exprimée en acide libre
-’’
-’’
-uniquement pour poudre instantanée
-uniquement pour thé et infusion instantanés; seul ou somme
-de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-’’
-’’
-uniquement pour boissons prêtes à consommer à base de café
-ou de succédanés de café conditionnés en boîte; seul ou
-somme de E 473 et 474
-uniquement pour boissons chaudes; seul ou somme de E 473
-et 474
-uniquement pour boissons prêtes à consommer à base de café
-ou de succédanés de café conditionnés en boîte; seul ou
-somme de E 473 et 474
 uniquement pour boissons chaudes; seul ou somme de E 473
 et 474
 uniquement pour boissons chaudes; seul ou somme de E 481
 et 482
-’’
+''
 uniquement pour concentrés liquides de thé et d’infusions de
 fruits et de plantes; seul ou somme de E 491, 492, 493, 494 et
 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-Quantité maximale
+Remarques
 
 817.022.31
 
-–
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-211
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+215
+
+200
+
+''
+
+''
+
+451
+452
+
+339
+340
+341
+343
+405
+445
+450
 
 221
 222
 223
+224
+226
+227
+228
+242
+338
 
 211
 212
 213
 220
 
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Dioxyde de soufre
-
-50 mg/l
-50 mg/l
-50 mg/l
-
-150 mg/l
-150 mg/l
-150 mg/l
-50 mg/l
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-Sorbate de potassium
-Sorbate de calcium
-Acide benzoïque
-
-300 mg/l
-300 mg/l
-150 mg/l
-
 202
 203
 210
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-100 mg/l
-
-50 mg/l
-
-Quantité maximale
-
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-BPF
-BPF
-300 mg/l
-
-Ethylmaltol
-
-Additif
-
-32
-Vermouth et boissons similaires, cidre, bière et vin sans alcool
-32.01 Vermouth, apéritif et
-100
-Curcumine
-bitter sans alcool
-’’
-’’
-101
-Riboflavines
-’’
-’’
-102
-Tartrazine
-’’
-’’
-104
-Jaune de quinoléine
-’’
-’’
-110
-Jaune orangé S
-’’
-’’
-120
-Cochenille
-’’
-’’
-122
-Azorubine
-’’
-’’
-123
-Amarante
-’’
-’’
-124
-Ponceau 4R
-’’
-’’
-129
-Rouge allura AC
-’’
-’’
-150a
-Caramel ordinaire
-’’
-’’
-150b
-Caramel de sulfite caustique
-’’
-’’
-150c
-Caramel ammoniacal
-’’
-’’
-150d
-Caramel au sulfite d’ammonium
-’’
-’’
-200
-Acide sorbique
-
-’’
 
 No E
 
@@ -36991,115 +37516,202 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+700 mg/l
+700 mg/l
+
+700 mg/l
+700 mg/l
+700 mg/l
+700 mg/l
+300 mg/l
+100 mg/l
+700 mg/l
+
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Alginate de propane-1,2-diol
+Esters glycériques de résine de bois
+Diphosphates
+
+Triphosphates
+Polyphosphates
+
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+250 mg/l
+700 mg/l
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Dicarbonate de diméthyle
+Acide orthophosphorique
+
+150 mg/l
+150 mg/l
+150 mg/l
+50 mg/l
+
+300 mg/l
+300 mg/l
+150 mg/l
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Dioxyde de soufre
+
+300 mg/l
+
+Quantité maximale
+
+Acide sorbique
+
+Additif
+
+uniquement pour boissons troubles
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+
 seul ou somme de E 200, 202 et 203; en combinaison avec
 E 210, 211, 212 et 213 max. 250 mg/l; exprimée en acide
 libre
-’’
-’’
+''
+''
 seul ou somme de E 210, 211, 212 et 213; exprimée en acide
 libre
-’’
-’’
-’’
+''
+''
+''
 uniquement pour boissons contenant au minimum 235 g/l de
 sirop de glucose; seul ou somme de E 220, 221, 222, 223,
 224, 226, 227 et 228; exprimée en SO2
-’’
-’’
-’’
-
-sauf vermouth sans alcool; seul ou somme de E 100, 101,
-102, 104, 110, 120, 122, 123, 124 et 129
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+dose d’incorporation, dose résiduelle non détectable
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 Cidre sans alcool
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 32.02
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
 
-212
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
+216
+
+473
+
+''
+
+''
+
+221
+222
+223
 224
-
-’’
-
-’’
+226
+227
+228
+296
+300
+301
+302
+330
 
 161b
 200
+202
+203
+220
 
 474
 900
@@ -37114,26 +37726,22 @@ Cidre sans alcool
 160a
 160c
 
-451
-452
-473
-
-339
-340
-341
-343
-405
-450
-
-226
-227
-228
-242
-338
-
 No E
 
 Chiffre Denrée alimentaire
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide malique
+Acide ascorbique
+Ascorbate de sodium
+Ascorbate de calcium
+Acide citrique
 
 Sucroglycérides
 Diméthylpolysiloxane
@@ -37150,32 +37758,34 @@ Extrait de paprika, capsanthéine,
 capsorubine
 Lutéine
 Acide sorbique
+Sorbate de potassium
+Sorbate de calcium
+Dioxyde de soufre
 
-Triphosphates
-Polyphosphates
 Sucroesters d’acides gras
-
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-Alginate de propane-1,2-diol
-Diphosphates
-
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Dicarbonate de diméthyle
-Acide orthophosphorique
-
-Disulfite de potassium
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+BPF
+150 mg/l
+150 mg/l
+150 mg/l
+1 g/l
+
 200 mg/l
 200 mg/l
+200 mg/l
+200 mg/l
+80 mg/l
 
 BPF
 BPF
@@ -37190,129 +37800,133 @@ BPF
 10 mg/l
 200 mg/l
 
-700 mg/l
-700 mg/l
 5 g/l
-
-700 mg/l
-700 mg/l
-700 mg/l
-700 mg/l
-300 mg/l
-700 mg/l
-
-50 mg/l
-50 mg/l
-50 mg/l
-250 mg/l
-700 mg/l
-
-50 mg/l
 
 Quantité maximale
 
+seul ou somme de E 300, 301 et 302; exprimée en acide libre
+''
+''
+seul ou somme de E 330, 331, 332 et 333; exprimée en acide
+libre
+
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
 
 calculé en extrait anhydre
 
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
 uniquement pour boissons à base d’anis; seul ou somme de
 E 473 et 474
-’’
-
-’’
-’’
-’’
-dose d’incorporation, dose résiduelle non détectable
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
-
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 Bière sans alcool
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 32.03
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+217
+
+331
+332
+333
+334
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+221
+222
+223
+224
+226
+227
+228
+270
+300
+301
+330
+405
+
+211
+212
 213
-
-202
-203
 220
-
-’’
-’’
-’’
-
-’’
-’’
-’’
 
 335
 336
@@ -37326,29 +37940,29 @@ Bière sans alcool
 150d
 210
 
-331
-332
-333
-334
-
-221
-222
-223
-224
-226
-227
-228
-296
-300
-301
-302
-330
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide lactique
+Acide ascorbique
+Ascorbate de sodium
+Acide citrique
+Alginate de propane-1,2-diol
+
+Benzoate de sodium
+Benzoate de potassium
+Benzoate de calcium
+Dioxyde de soufre
 
 Tartrates de sodium
 Tartrates de potassium
@@ -37365,251 +37979,9 @@ Acide benzoïque
 Citrates de sodium
 Citrates de potassium
 Citrates de calcium
-Acide tartrique, L(+)-
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide malique
-Acide ascorbique
-Ascorbate de sodium
-Ascorbate de calcium
-Acide citrique
-
-Sorbate de potassium
-Sorbate de calcium
-Dioxyde de soufre
+Acide tartrique, L(+)–
 
 Additif
-
-2.5 g/l
-2.5 g/l
-2.5 g/l
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-
-1 g/l
-1 g/l
-1 g/l
-2.5 g/l
-
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-BPF
-150 mg/l
-150 mg/l
-150 mg/l
-1 g/l
-
-200 mg/l
-200 mg/l
-80 mg/l
-
-Quantité maximale
-
-uniquement pour bière en fût; seul ou somme de E 210, 211,
-212 et 213; exprimée en acide libre
-
-seul ou somme de E 300, 301 et 302; exprimée en acide libre
-’’
-’’
-seul ou somme de E 330, 331, 332 et 333; exprimée en acide
-libre
-’’
-’’
-’’
-seul ou somme de E 334, 335, 336 et 337; exprimée en acide
-libre
-’’
-’’
-’’
-
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-Remarques
-
-817.022.31
-
-’’
-221
-’’
-222
-’’
-223
-’’
-224
-’’
-226
-’’
-227
-’’
-228
-’’
-270
-’’
-300
-’’
-301
-’’
-330
-’’
-405
-’’
-414
-’’
-950
-’’
-951
-’’
-954
-’’
-955
-’’
-959
-’’
-962
-Vin et vin mousseux sans 200
-alcool
-’’
-202
-’’
-203
-’’
-220
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-32.04
-
-’’
-’’
-’’
-’’
-
-214
-
-221
-222
-223
-224
-
-211
-212
-213
-220
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-
-Sorbate de potassium
-Sorbate de calcium
-Dioxyde de soufre
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide lactique
-Acide ascorbique
-Ascorbate de sodium
-Acide citrique
-Alginate de propane-1,2-diol
-Gomme arabique
-Acésulfame K
-Aspartame
-Saccharine
-Sucralose
-Néohespéridine DC
-Sel d’aspartame-acésulfame
-Acide sorbique
-
-Benzoate de sodium
-Benzoate de potassium
-Benzoate de calcium
-Dioxyde de soufre
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
 
 20 mg/l
 20 mg/l
@@ -37623,6 +37995,209 @@ BPF
 BPF
 BPF
 100 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+20 mg/l
+
+2.5 g/l
+2.5 g/l
+2.5 g/l
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+1 g/l
+1 g/l
+1 g/l
+2.5 g/l
+
+Quantité maximale
+
+uniquement pour bière en fût; seul ou somme de E 210, 211,
+212 et 213; exprimée en acide libre
+''
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+seul ou somme de E 334, 335, 336 et 337; exprimée en acide
+libre
+''
+''
+''
+
+Remarques
+
+817.022.31
+
+''
+221
+''
+222
+''
+223
+''
+224
+''
+226
+''
+227
+''
+228
+''
+242
+''
+270
+''
+300
+Café, succédanés du café
+Café, succédanés
+901
+du café
+''
+902
+''
+903
+''
+904
+''
+–
+–
+''
+''
+–
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+33
+33.01
+
+218
+
+''
+''
+''
+''
+''
+''
+
+202
+203
+220
+
+414
+950
+951
+954
+955
+959
+962
+200
+
+''
+''
+''
+''
+''
+''
+''
+Vin et vin mousseux
+sans alcool
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+32.04
+
+''
+''
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+BPF
+200 mg/kg
+BPF
+BPF
+BPF
+BPF
+
+BPF
+
+Cire d’abeille
+
+Cire de candelilla
+Cire de carnauba
+Shellac
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+250 mg/l
+BPF
+BPF
+
+200 mg/l
+200 mg/l
+200 mg/l
+
+Sorbate de potassium
+Sorbate de calcium
+Dioxyde de soufre
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Dicarbonate de diméthyle
+Acide lactique
+Acide ascorbique
+
 BPF
 350 mg/l
 600 mg/l
@@ -37632,114 +38207,150 @@ BPF
 350 mg/l
 200 mg/l
 
-200 mg/l
-200 mg/l
-200 mg/l
-20 mg/l
-
 Quantité maximale
 
-’’
-’’
+Gomme arabique
+Acésulfame K
+Aspartame
+Saccharine
+Sucralose
+Néohespéridine DC
+Sel d’aspartame-acésulfame
+Acide sorbique
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+''
+''
+''
+aussi pour leurs extraits
+''
+''
+
+uniquement comme agent d’enrobage pour les grains de café
+
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+dose d’incorporation, dose résiduelle non détectable
 
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-
-’’
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
 
 Remarques
 
 817.022.31
 
-No E
+219
+
+260 mg/l
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+200 mg/l
+200 mg/l
+400 mg/l
+
+''
+
+uniquement pour vin de liqueur
+
+BPF
+
+uniquement pour vin mousseux et vin pétillant
+''
+seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
+''
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin
+pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+
+''
+''
+aussi pour leurs extraits
+''
+''
+''
+
+Remarques
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+Quantité maximale
+
+uniquement pour thés aromatisés et leurs extraits
 
 Additif
 
-215
+BPF
 
-’’
-226
-Sulfite de calcium
-’’
-227
-Bisulfite de calcium
-’’
-228
-Bisulfite de potassium
-’’
-242
-Dicarbonate de diméthyle
-’’
-270
-Acide lactique
-’’
-300
-Acide ascorbique
-Café, succédanés du café
-Café, succédanés du café 901
-Cire d’abeille
-’’
-902
-Cire de candelilla
-’’
-903
-Cire de carnauba
-’’
-904
-Shellac
-’’
-–
-Préparations aromatisantes
-’’
-–
-Arômes naturels
-’’
-–
-Arômes id. aux naturels
+No E
+
+817.022.31
+
+34
 Thé, maté, infusion de plantes et de fruits
-Thé, maté, infusion de
 296
 Acide malique
+34.01 Thé, maté, infusion de
 plantes et de fruits
-’’
-’’
+''
+''
 330
 Acide citrique
-’’
-’’
+''
+''
 334
-Acide tartrique, L(+)’’
-’’
+Acide tartrique, L(+)–
 –
 Préparations aromatisantes
-’’
-’’
+''
+''
+''
+''
 –
 Arômes naturels
-’’
-’’
+''
+''
 –
 Arômes id. aux naturels
-’’
-’’
 –
 Arômes de fumée
+''
+''
 35
 Vin et boissons à base de vin
 35.01 Vin, vin mousseux, vin 150a
@@ -37748,501 +38359,141 @@ pétillant, vin de liqueur,
 bourru, jus/moût de raisin
 pasteurisé en cours de
 fermentation
-’’
-’’
+''
+''
 150b
 Caramel de sulfite caustique
-’’
-’’
+''
+''
 150c
 Caramel ammoniacal
-’’
-’’
-150d
 Caramel au sulfite d’ammonium
-’’
-’’
+''
+''
+150d
+''
+''
 170
 Carbonate de calcium
-
-’’
-’’
-’’
-’’
-’’
-’’
-33
-33.01
-’’
-’’
-’’
-’’
-’’
-’’
-34
-34.01
+''
+''
+174
+Argent
+''
+''
+175
+Or
+''
+''
+200
+Acide sorbique
+''
+''
+202
+Sorbate de potassium
+''
+''
+203
+Sorbate de calcium
+''
+''
+220
+Dioxyde de soufre
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
-’’
-’’
-dose d’incorporation, dose résiduelle non détectable
+''
 
-uniquement comme agent d’enrobage pour les grains de café
-’’
-’’
-’’
-aussi pour leurs extraits
-’’
-’’
-uniquement pour thés aromatisés et leurs extraits
-’’
-’’
-aussi pour leurs extraits
-’’
-’’
-’’
-uniquement pour vin de liqueur
+''
 
-’’
-’’
-’’
+''
 
-BPF
-BPF
-200 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
+''
 
-BPF
-BPF
-BPF
-BPF
+''
 
-Remarques
+''
 
-200 mg/l
-200 mg/l
-200 mg/l
-250 mg/l
-BPF
-BPF
+''
 
-Quantité maximale
+''
 
-817.022.31
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-216
-
-174
-175
-200
-202
-203
 220
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-221
-
-’’
-
-’’
-
-’’
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-’’
-
-’’
-
-Sulfite de sodium
-
-’’
-
-’’
-
-’’
-
-’’
-
-Argent
-Or
-Acide sorbique
-Sorbate de potassium
-Sorbate de calcium
-Dioxyde de soufre
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-BPF
-BPF
-200 mg/l
-200 mg/l
-200 mg/l
-400 mg/l
-
-Quantité maximale
-
-uniquement pour vin mousseux et vin pétillant
-’’
-seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin blanc, rosé, vin mousseux et vin
-pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour vin rouge dont la teneur en sucre est d’au
-moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
-dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin blanc, rosé, vin mousseux et vin pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour vin rouge dont la teneur en sucre est d’au
-moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
-dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-217
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-223
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 222
 
+''
+
+''
+
+''
+
+''
+
+221
+
+''
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-’’
-
-’’
-
-Disulfite de sodium
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 Bisulfite de sodium
 
-’’
+''
 
-Additif
+''
 
-210 mg/l
+''
 
-260 mg/l
+''
 
-400 mg/l
+Sulfite de sodium
 
-80 mg/l
+''
 
-160 mg/l
+''
 
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-Quantité maximale
-
-uniquement pour vin blanc, rosé, vin mousseux et vin
-pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour vin rouge dont la teneur en sucre est d’au
-moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
-dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin blanc, rosé, vin mousseux et vin
-pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour vin rouge dont la teneur en sucre est d’au
-moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
-dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-218
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-226
-
-’’
-
-’’
-
-’’
-
-’’
-
-224
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-’’
-
-Sulfite de calcium
-
-’’
-
-’’
-
-’’
-
-’’
-
-Disulfite de potassium
-
-’’
-
-’’
+''
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-210 mg/l
-
 260 mg/l
 
 400 mg/l
@@ -38260,174 +38511,11 @@ Denrées alimentaires et divers objets usuels
 80 mg/l
 
 160 mg/l
+
+210 mg/l
 
 Quantité maximale
 
-uniquement pour vin rouge dont la teneur en sucre est d’au
-moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
-dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin blanc, rosé, vin mousseux et vin
-pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-uniquement pour vin rouge dont la teneur en sucre est d’au
-moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
-dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
-
-uniquement pour vin blanc, rosé, vin mousseux et vin
-pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-219
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-228
-
-’’
-
-’’
-
-’’
-
-’’
-
-227
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-’’
-
-’’
-
-Bisulfite de potassium
-
-’’
-
-’’
-
-’’
-
-’’
-
-Bisulfite de calcium
-
-’’
-
-’’
-
-Additif
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-Quantité maximale
-
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin naturellement doux; seul ou somme de
-E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-uniquement pour vin blanc, rosé, vin mousseux et vin
-pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
 uniquement pour vin rouge dont la teneur en sucre est d’au
 moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
 dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
@@ -38447,76 +38535,376 @@ seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 uniquement pour vin rouge dont la teneur en sucre est d’au
 moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
 dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin
+pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Boissons à base de vin
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-35.02
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-220
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+221
 
-102
+''
 
-’’
+''
 
-101
+''
 
-’’
+''
+
+224
+
+''
+
+''
+
+''
+
+''
+
+223
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+Disulfite de potassium
+
+''
+
+''
+
+''
+
+''
+
+Disulfite de sodium
+
+''
+
+''
+
+''
+
+Additif
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+Quantité maximale
+
+uniquement pour vin rouge dont la teneur en sucre est d’au
+moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
+dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin
+pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour vin rouge dont la teneur en sucre est d’au
+moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
+dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin
+pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+222
+
+''
+
+''
+
+''
+
+''
+
+227
+
+''
+
+''
+
+''
+
+''
+
+226
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+Bisulfite de calcium
+
+''
+
+''
+
+''
+
+''
+
+Sulfite de calcium
+
+''
+
+''
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+Quantité maximale
+
+uniquement pour vin rouge dont la teneur en sucre est d’au
+moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
+dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin
+pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour vin rouge dont la teneur en sucre est d’au
+moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
+dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin
+pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+
+223
+
+''
+
+''
+
+''
 
 242
 296
@@ -38524,42 +38912,214 @@ Boissons à base de vin
 330
 334
 336
+
+''
+
+''
+
+''
+
+''
+
+228
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Dicarbonate de diméthyle
+Acide malique
+Acide ascorbique
+Acide citrique
+Acide tartrique, L(+)–
+Tartrates de potassium
+
+''
+
+''
+
+''
+
+''
+
+Bisulfite de potassium
+
+''
+
+''
+
+''
+
+Additif
+
+200 mg/l
+2.5 g/l
+150 mg/l
+1 g/l
+2.5 g/l
+BPF
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+Quantité maximale
+
+au lieu de E 296
+
+uniquement pour vin rouge dont la teneur en sucre est d’au
+moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
+dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin naturellement doux; seul ou somme de
+E 220, 221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+uniquement pour vin blanc, rosé, vin mousseux et vin pétillant, dont la teneur en sucre résiduel est d’au moins 5 g/l;
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+uniquement pour vin rouge dont la teneur en sucre est d’au
+moins 5 g/l, vin blanc, rosé, vin mousseux et vin pétillant,
+dont la teneur en sucre résiduel est inférieure à 5 g/l; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
+uniquement pour vin rouge dont la teneur résiduelle en sucre
+est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
+224, 226, 227 et 228; exprimée en SO2
+uniquement pour bourru, jus de raisin ou moût de raisins en
+cours de fermentation, pasteurisé; seul ou somme de E 220,
+221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
+dose d’incorporation, dose résiduelle non détectable
+au lieu de E 334; calculé en acide tartrique
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+224
+
 353
 354
 501
 1105
 100
 
-’’
+''
+''
+''
+''
+Boissons à base de vin
+
+''
+''
+''
+''
+35.02
+
+''
+
+110
+
+''
+
+104
+
+''
+
+102
+
+''
+
+101
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+''
+
+Jaune orangé S
+
+''
+
+Jaune de quinoléine
+
+''
 
 Tartrazine
 
-’’
+''
 
 Riboflavines
 
-’’
+''
 
-Dicarbonate de diméthyle
-Acide malique
-Acide ascorbique
-Acide citrique
-Acide tartrique, L(+)Tartrates de potassium
 Acide métatartrique
 Tartrate de calcium
 Carbonates de potassium
 Lysozyme
 Curcumine
-
-’’
-
-’’
 
 Additif
 
@@ -38569,27 +39129,25 @@ Denrées alimentaires et divers objets usuels
 
 100 mg/l
 
+200 mg/l
+
+100 mg/l
+
+200 mg/l
+
+100 mg/l
+
 BPF
 
 100 mg/l
 
 200 mg/l
 
-250 mg/l
-2.5 g/l
-150 mg/l
-1 g/l
-2.5 g/l
-BPF
 100 mg/l
 BPF
 BPF
 500 mg/l
 100 mg/l
-
-80 mg/l
-
-160 mg/l
 
 Quantité maximale
 
@@ -38610,100 +39168,102 @@ ou somme de E 100, 101, 102, 104, 110, 120, 122, 123, 124
 et 129; E 110 et 129; sauf americano
 sauf bitter soda, bitter vino, americano, sangria, clarea et
 zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-
-au lieu de E 296
-
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-uniquement pour vin rouge dont la teneur résiduelle en sucre
-est inférieure à 5 g/l; seul ou somme de E 220, 221, 222, 223,
-224, 226, 227 et 228; exprimée en SO2
-uniquement pour bourru, jus de raisin ou moût de raisins en
-cours de fermentation, pasteurisé; seul ou somme de E 220,
-221, 222, 223, 224, 226, 227 et 228; exprimée en SO2
-dose d’incorporation, dose résiduelle non détectable
-au lieu de E 334; calculé en acide tartrique
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour les bitter soda, itter vino et americano; seul
+ou somme de E 100, 101, 102, 104, 110, 120, 122, 123, 124
+et 129; E 110 et 129; sauf americano
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour les bitter soda et bitter vino; seul ou somme
+de E 100, 101, 102, 104, 110, 120, 122, 123, 124 et 129
+sauf bitter soda, Bitter vino, aamericano, sangria, clarea et
+zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+225
 
-’’
+120
 
-221
+''
 
-104
+''
 
-’’
+141
 
-’’
+131
+132
+133
+140
+
+''
 
 129
 
 124
-’’
+''
 
-’’
+''
 
 123
 
-’’
+''
 
 122
 
-’’
-
-120
-
-’’
-
-110
-
-’’
+''
 
 No E
 
@@ -38711,32 +39271,22 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Rouge allura AC
+BPF
 
-Ponceau 4R
-’’
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
 
-’’
+Bleu patenté V
+Indigotine
+Bleu brillant FCF
+Chlorophylles, chlorophyllines
 
-Amarante
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
 
-’’
-
-Azorubine
-
-’’
-
-Cochenille
-
-’’
-
-Jaune orangé S
-
-’’
-
-Jaune de quinoléine
-
-Additif
+200 mg/l
 
 100 mg/l
 
@@ -38755,28 +39305,29 @@ Additif
 
 100 mg/l
 
-200 mg/l
-
-100 mg/l
-
-200 mg/l
-
-100 mg/l
-
 Quantité maximale
 
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour les bitter soda, itter vino et americano; seul
-ou somme de E 100, 101, 102, 104, 110, 120, 122, 123, 124
-et 129; E 110 et 129; sauf americano
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour les bitter soda et bitter vino; seul ou somme
-de E 100, 101, 102, 104, 110, 120, 122, 123, 124 et 129
-sauf bitter soda, Bitter vino, aamericano, sangria, clarea et
-zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+
+Rouge allura AC
+
+Ponceau 4R
+''
+
+''
+
+Amarante
+
+''
+
+Azorubine
+
+''
+
+Cochenille
+
+Additif
+
 uniquement pour les bitter soda, bitter vino et americano;
 seul ou somme de E 100, 101, 102, 104, 110, 120, 122, 123,
 124 et 129; E 110 et 129; sauf americano
@@ -38794,73 +39345,104 @@ l’americano
 uniquement pour les bitter soda, bitter vino et americano;
 seul ou somme de E 100, 101, 102, 104, 110, 120, 122, 123,
 124 et 129; E 110 et 129; sauf americano
-’’
+''
 sauf bitter soda, bitter vino, americano, sangria, clarea et
 zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour les bitter soda et bitter vino; seul ou somme
+de E 100, 101, 102, 104, 110, 120, 122, 123, 124 et 129
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
+''
 
-222
+226
 
-’’
+142
 
-’’
+''
 
-’’
+''
+
+171
+172
+200
+202
+
+163
+170
+
+160e
+160f
+161b
+162
 
 160d
 
@@ -38878,18 +39460,54 @@ Remarques
 150d
 151
 
-142
-
-141
-
-131
-132
-133
-140
-
 No E
 
 Chiffre Denrée alimentaire
+
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+200 mg/l
+
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+Sorbate de potassium
+
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+
+200 mg/l
+
+BPF
+
+BPF
+
+200 mg/l
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+200 mg/l
+
+Quantité maximale
+
+Anthocyanes
+Carbonate de calcium
+
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
 
 Extrait de paprika, capsanthéine,
 capsorubine
@@ -38909,318 +39527,81 @@ Noir brillant BN
 
 Vert S
 
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-
-Bleu patenté V
-Indigotine
-Bleu brillant FCF
-Chlorophylles, chlorophyllines
-
-’’
-
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-200 mg/l
-
-BPF
-
-BPF
-
-200 mg/l
-
-BPF
-
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-
-200 mg/l
-
-BPF
-
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-
-200 mg/l
-
-Quantité maximale
-
 sauf bitter soda, bitter vino, americano, sangria, clarea et
 zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra
-’’
-
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-de E 100, 101, 102, 104, 110, 120, 122, 123, 124 et 129
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
-129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-sauf bitter soda, bitter vino, americano, sangria, clarea et
-zurra
-’’
-
-Remarques
-
-817.022.31
-
-’’
-202
-Sorbate de potassium
-’’
-203
-Sorbate de calcium
-’’
-–
-tous les additifs selon annexe 3
-’’
-–
-Préparations aromatisantes
-’’
-–
-Arômes naturels
-’’
-–
-Arômes id. aux naturels
-Cidre, vins de fruits, hydromel et boissons similaires
-Curcumine
-Cidre, cidre dilué, vin de 100
-fruits, jus de fruits à
-pépins en cours de
-fermentation, boissons à
-base de cidre ou de vin de
-fruits
-’’
-101
-Riboflavines
-’’
-102
-Tartrazine
-
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-36
-36.01
-
-’’
-’’
-
-’’
-
-223
-
-’’
-’’
-
-’’
-’’
-’’
-
-’’
-’’
-’’
-
-120
-
-104
-110
-
-171
-172
-200
-
-163
-170
-
-’’
-’’
-
-’’
-’’
-
-Cochenille
-
-Jaune de quinoléine
-Jaune orangé S
-
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-
-Anthocyanes
-Carbonate de calcium
-
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-
-160e
-160f
-161b
-162
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-Additif
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-200 mg/l
-
-200 mg/l
-200 mg/l
-
-BPF
-200 mg/l
-
-200 mg/l
-
-BPF
-BPF
-BPF
-
-200 mg/l
-200 mg/l
-
-BPF
-BPF
-200 mg/l
-
-BPF
-BPF
-
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-
-Quantité maximale
-
-uniquement pour boissons à base de cidre ou de vin de fruits
-uniquement pour boissons à base de cidre ou de vin de fruits;
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour boissons à base de cidre ou de vin de fruits;
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-
-uniquement pour boissons à base de cidre ou de vin de fruits;
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-
-’’
-’’
-
-’’
-’’
-’’
+''
+''
+''
 sauf bitter soda, bitter vino, americano, sangria, clarea et
 zurra
 sauf bitter soda, bitter vino, sangria, clarea et zurra
 sauf bitter soda, bitter vino, americano, sangria, clarea et
 zurra
-’’
-’’
+''
+''
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
+
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra
+''
+
+sauf bitter soda, bitter vino, americano, sangria, clarea et
+zurra; seul ou somme de E 100, 102, 104, 110, 120, 122, 124,
+129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
+227
 
-’’
-’’
+No E
 
-’’
+Additif
 
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-224
+140
+141
 
 122
 124
@@ -39229,69 +39610,41 @@ Remarques
 132
 133
 
-’’
-’’
-’’
-’’
-’’
-’’
+120
 
-’’
-’’
-’’
-’’
-’’
-’’
+104
+110
 
-160e
-160f
-
-160d
-
-160a
-160c
-
-153
-155
-
-151
-
-150a
-150b
-150c
-150d
-
-142
-
-140
-141
-
-No E
-
-Chiffre Denrée alimentaire
-
-Apocaroténale
-Ester de l’acide apocaroténoïque
-
-Carotènes
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
-
-Charbon végétal
-Brun HT
-
-Noir brillant BN
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
 
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
-Vert S
+
+200 mg/l
+
+200 mg/l
+200 mg/l
+
+BPF
+200 mg/l
+
+200 mg/l
+
+BPF
+BPF
+BPF
+
+200 mg/l
+
+Quantité maximale
 
 Azorubine
 Ponceau 4R
@@ -39300,159 +39653,152 @@ Bleu patenté V
 Indigotine
 Bleu brillant FCF
 
-Additif
+Cochenille
 
-Denrées alimentaires et divers objets usuels
+Jaune de quinoléine
+Jaune orangé S
 
-200 mg/l
-200 mg/l
+''
+203
+Sorbate de calcium
+–
+tous les additifs selon annexe 3
+''
+–
+Préparations aromatisantes
+''
+''
+–
+Arômes naturels
+''
+–
+Arômes id. aux naturels
+Cidre, vins de fruits, hydromel et boissons similaires
+Cidre, cidre dilué, vin de 100
+Curcumine
+fruits, jus de fruits à
+pépins en cours de
+fermentation, boissons à
+base de cidre ou de vin de
+fruits
+''
+101
+Riboflavines
+''
+102
+Tartrazine
 
-200 mg/l
+''
+''
 
-BPF
-BPF
+''
+''
 
-BPF
-200 mg/l
+''
+''
+''
+''
+''
+36
+36.01
 
-200 mg/l
+Chiffre Denrée alimentaire
 
-BPF
-BPF
-BPF
-BPF
+Ordonnance sur les additifs
 
-200 mg/l
-
-BPF
-BPF
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-Quantité maximale
-
-uniquement pour boissons à base de cidre ou de vin de fruits;
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-
-uniquement pour boissons à base de cidre ou de vin de fruits;
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 uniquement pour boissons à base de cidre ou de vin de fruits
 uniquement pour boissons à base de cidre ou de vin de fruits;
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour boissons à base de cidre ou de vin de fruits;
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour boissons à base de cidre ou de vin de fruits
+''
 
 uniquement pour boissons à base de cidre ou de vin de fruits;
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour boissons à base de cidre ou de vin de fruits
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-225
+''
+''
 
-161b
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-331
-332
-333
-334
-
-301
-302
-330
-
-221
-222
-223
-224
-226
-227
 228
-296
-300
+
+142
+
+''
+
+''
 
 162
 163
@@ -39464,16 +39810,244 @@ Remarques
 203
 220
 
+160e
+160f
+161b
+
+160d
+
+160a
+160c
+
+153
+155
+
+150a
+150b
+150c
+150d
+151
+
+No E
+
+Chiffre Denrée alimentaire
+
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+Sorbate de potassium
+Sorbate de calcium
+Dioxyde de soufre
+
+200 mg/l
+
+BPF
+BPF
+
+BPF
+200 mg/l
+
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+200 mg/l
+
+Quantité maximale
+
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
+
+Charbon végétal
+Brun HT
+
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+Vert S
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour boissons à base de cidre ou de vin de fruits;
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour boissons à base de cidre ou de vin de fruits
+''
+''
+''
+''
+seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
+''
+seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+
+uniquement pour boissons à base de cidre ou de vin de fruits;
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+uniquement pour boissons à base de cidre ou de vin de fruits
+uniquement pour boissons à base de cidre ou de vin de fruits;
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+uniquement pour boissons à base de cidre ou de vin de fruits;
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+229
+
+221
+222
+223
+224
+226
+227
+228
+296
+300
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+339
+340
+341
+343
+350
+351
+
+335
+336
+337
+338
+
+331
+332
+333
+334
+
+301
+302
+330
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Malates de sodium
+Malate de potassium
+
+Tartrates de sodium
+Tartrates de potassium
+Tartrate de sodium et de potassium
+Acide orthophosphorique
+
 Citrates de sodium
 Citrates de potassium
 Citrates de calcium
-Acide tartrique, L(+)-
+Acide tartrique, L(+)–
 
 Ascorbate de sodium
 Ascorbate de calcium
@@ -39489,19 +40063,19 @@ Bisulfite de potassium
 Acide malique
 Acide ascorbique
 
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-Sorbate de potassium
-Sorbate de calcium
-Dioxyde de soufre
-
-Lutéine
-
 Additif
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+BPF
+BPF
+
+2.5 g/l
+2.5 g/l
+2.5 g/l
+1 g/l
 
 1 g/l
 1 g/l
@@ -39522,131 +40096,128 @@ Additif
 BPF
 150 mg/l
 
-BPF
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-
 Quantité maximale
 
 seul ou somme de E 300, 301 et 302; exprimée en acide libre;
 pour boissons à base de cidre ou de vin de fruits selon les
 BPF
-’’
-’’
+''
+''
 seul ou somme de E 330, 331, 332 et 333; exprimée en acide
 libre; pour boissons à base de cidre ou de vin de fruits selon
 les BPF
-’’
-’’
-’’
+''
+''
+''
 seul ou somme de E 334, 335, 336 et 337; exprimée en acide
 libre; pour boissons à base de cidre ou de vin de fruits selon
 les BPF
+''
+''
+''
+uniquement pour boissons à base de cidre ou de vin de fruits;
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+''
+''
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-uniquement pour boissons à base de cidre ou de vin de fruits
-’’
-’’
-’’
-’’
-seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
-seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Hydromel
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 36.02
-’’
+''
+''
 
-226
+''
+''
+''
+''
+''
+''
+''
 
-335
-336
-337
-338
+''
+''
 
-’’
-’’
-’’
-’’
+230
 
-’’
-’’
-’’
-’’
+352
+450
+
+''
+''
+
+''
+''
+
+162
+163
+
+150a
+150b
+150c
+150d
+153
+160a
+160c
 
 474
 950
@@ -39662,19 +40233,11 @@ Hydromel
 –
 101
 140
+141
 
 451
 452
 473
-
-339
-340
-341
-343
-350
-351
-352
-450
 
 No E
 
@@ -39694,29 +40257,42 @@ Arômes naturels
 Arômes id. aux naturels
 Riboflavines
 Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Charbon végétal
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Rouge de betterave
+Anthocyanes
 
 Triphosphates
 Polyphosphates
 Sucroesters d’acides gras
 
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-Malates de sodium
-Malate de potassium
 Malates de calcium
 Diphosphates
-
-Tartrates de sodium
-Tartrates de potassium
-Tartrate de sodium et de potassium
-Acide orthophosphorique
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
+BPF
+BPF
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
 BPF
 BPF
 BPF
@@ -39736,18 +40312,7 @@ BPF
 1 g/l
 5 g/l
 
-1 g/l
-1 g/l
-1 g/l
-1 g/l
 BPF
-BPF
-BPF
-1 g/l
-
-2.5 g/l
-2.5 g/l
-2.5 g/l
 1 g/l
 
 Quantité maximale
@@ -39755,117 +40320,187 @@ Quantité maximale
 uniquement pour boissons à base de cidre ou de vin de fruits;
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
+''
+''
 uniquement pour boissons à base de cidre ou de vin de fruits;
 seul ou somme de E 473 et 474
-’’
+''
 uniquement pour boissons à base de cidre ou de vin de fruits
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-uniquement pour boissons à base de cidre ou de vin de fruits;
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+231
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+150a
+150b
+150c
+150d
 
-’’
-’’
-’’
-’’
-’’
+BPF
+BPF
+BPF
+BPF
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+5 g/l
+5 g/l
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-227
-
-141
-
-’’
-
-’’
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Diphosphates
+Triphosphates
+Polyphosphates
+Sucroesters d’acides gras
+Sucroglycérides
+tous les additifs selon annexe 3
 
 339
 340
 341
 343
 450
+451
+452
+473
+474
+–
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Bière
+Bière
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+37
+37.01
+''
+''
+''
+
+BPF
+BPF
+BPF
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+Quantité maximale
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+1 g/l
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+Sorbate de potassium
+Sorbate de calcium
+Dioxyde de soufre
+
+Additif
+
+Sulfite de sodium
+Bisulfite de sodium
+Disulfite de sodium
+Disulfite de potassium
+Sulfite de calcium
+Bisulfite de calcium
+Bisulfite de potassium
+Acide orthophosphorique
+
+170
+171
+172
+200
+202
+203
+220
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 
 221
 222
@@ -39876,238 +40511,138 @@ Remarques
 228
 338
 
-162
-163
-170
-171
-172
-200
-202
-203
-220
-
-150a
-150b
-150c
-150d
-153
-160a
-160c
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Quantité maximale
-
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-Diphosphates
-
-Sulfite de sodium
-Bisulfite de sodium
-Disulfite de sodium
-Disulfite de potassium
-Sulfite de calcium
-Bisulfite de calcium
-Bisulfite de potassium
-Acide orthophosphorique
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-1 g/l
-
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Caramel ordinaire
-BPF
-Caramel de sulfite caustique
-BPF
-Caramel ammoniacal
-BPF
-Caramel au sulfite d’ammonium
-BPF
-Charbon végétal
-BPF
-Carotènes
-BPF
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
-Rouge de bettrave
-BPF
-Anthocyanes
-BPF
-Carbonate de calcium
-BPF
-Dioxyde de titane
-BPF
-Oxydes et hydroxydes de fer
-BPF
-Acide sorbique
-200 mg/l
-Sorbate de potassium
-200 mg/l
-Sorbate de calcium
-200 mg/l
-Dioxyde de soufre
-200 mg/l
-
-Additif
-
 seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+seul ou somme de E 473 et 474
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-228
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+
+''
+
+232
+
+220
+
+''
+
+''
+
+226
+
+''
+
+224
+
+''
 
 223
 
-’’
+''
 
 222
 
-’’
+''
 
 221
 
-’’
-
-Disulfite de sodium
-
-’’
-
-Bisulfite de sodium
-
-’’
-
-Sulfite de sodium
-
-’’
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Dioxyde de soufre
-
-150a
-150b
-150c
-150d
-220
-
-’’
-
-Triphosphates
-Polyphosphates
-Sucroesters d’acides gras
-Sucroglycérides
-tous les additifs selon annexe 3
-
-451
-452
-473
-474
-–
-
-’’
-’’
-’’
-’’
-’’
-Bière
-Bière
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-37
-37.01
-’’
-’’
-’’
-’’
-
-Additif
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
+Sulfite de calcium
+
+''
+
+Disulfite de potassium
+
+''
+
+Disulfite de sodium
+
+''
+
+Bisulfite de sodium
+
+''
+
+Sulfite de sodium
+
+''
+
+Dioxyde de soufre
+
+Additif
+
 Denrées alimentaires et divers objets usuels
 
-20 mg/l
-
 50 mg/l
 
 20 mg/l
@@ -40120,16 +40655,15 @@ Denrées alimentaires et divers objets usuels
 
 20 mg/l
 
-BPF
-BPF
-BPF
-BPF
 50 mg/l
 
-1 g/l
-1 g/l
-5 g/l
-5 g/l
+20 mg/l
+
+50 mg/l
+
+20 mg/l
+
+50 mg/l
 
 Quantité maximale
 
@@ -40144,7 +40678,13 @@ fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
 sauf bière subissant une seconde fermentation en fût; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-
+exprimée en SO2
+uniquement pour bière subissant une seconde fermentation en
+fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
+sauf bière subissant une seconde fermentation en fût; seul ou
+somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
+exprimée en SO2
 uniquement pour bière subissant une seconde fermentation en
 fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
@@ -40157,67 +40697,83 @@ fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 sauf bière subissant une seconde fermentation en fût; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
-
-’’
-’’
-seul ou somme de E 473 et 474
-’’
+uniquement pour bière subissant une seconde fermentation en
+fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
+228; exprimée en SO2
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+233
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-229
+''
 
-224
+''
 
-’’
+–
+–
 
-’’
+951
+954
+955
+959
+962
+–
 
 270
 300
@@ -40227,25 +40783,29 @@ Remarques
 414
 950
 
-’’
+''
 
 228
 
-’’
+''
 
 227
-
-’’
-
-226
-
-’’
 
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
+
+Arômes naturels
+Arômes id. aux naturels
+
+Aspartame
+Saccharine
+Sucralose
+Néohespéridine DC
+Sel d’aspartame-acésulfame
+Préparations aromatisantes
 
 Acide lactique
 Acide ascorbique
@@ -40255,23 +40815,27 @@ Alginate de propane-1,2-diol
 Gomme arabique
 Acésulfame K
 
-’’
+''
 
 Bisulfite de potassium
 
-’’
+''
 
 Bisulfite de calcium
 
-’’
-
-Sulfite de calcium
-
-’’
-
-Disulfite de potassium
+''
 
 Additif
+
+BPF
+BPF
+
+600 mg/l
+80 mg/l
+250 mg/l
+10 mg/l
+350 mg/l
+BPF
 
 BPF
 BPF
@@ -40291,28 +40855,21 @@ BPF
 
 20 mg/l
 
-50 mg/l
-
-20 mg/l
-
-50 mg/l
-
 Quantité maximale
 
 uniquement pour bière ayant une acidité minimale de
 30 milliéquivalents (exprimée en NaOH), bière brune, bière
+avec max. 1,2 %vol. d’alcool
+''
+''
+''
+''
+''
+pas d’arômes de bière et de malt; l’adjonction d’arômes doit
+être mentionnée dans la dénomination spécifique
+''
+''
 
-uniquement pour bière subissant une seconde fermentation en
-fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
-sauf bière subissant une seconde fermentation en fût; seul ou
-somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
-exprimée en SO2
-
-exprimée en SO2
-uniquement pour bière subissant une seconde fermentation en
-fût; seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
-228; exprimée en SO2
 sauf bière subissant une seconde fermentation en fût; seul ou
 somme de E 220, 221, 222, 223, 224, 226, 227 et 228;
 exprimée en SO2
@@ -40333,45 +40890,80 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+101
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
 
-230
+''
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+
+234
+
+100
+
+38
+Boissons spiritueuses
+38.01 Boissons spiritueuses
+
+153
+155
+
+150b
+150c
+150d
+151
 
 142
+150a
 
 102
 104
@@ -40387,7 +40979,17 @@ Remarques
 140
 141
 
-101
+No E
+
+Chiffre Denrée alimentaire
+
+Charbon végétal
+Brun HT
+
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
 
 Tartrazine
 Jaune de quinoléine
@@ -40404,66 +41006,26 @@ Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
 et de chlorophyllines
 Vert S
+Caramel ordinaire
 
 Riboflavines
 
 Curcumine
 
-100
-
-’’
-’’
-Boissons spiritueuses
-Boissons spiritueuses
-
-’’
-’’
-38
-38.01
-
-Aspartame
-Saccharine
-Sucralose
-Néohespéridine DC
-Sel d’aspartame-acésulfame
-Préparations aromatisantes
-
-Arômes naturels
-Arômes id. aux naturels
-
-951
-954
-955
-959
-962
-–
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
 Additif
-
-–
-–
-
-No E
-
-Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
+BPF
 200 mg/l
+
+BPF
+BPF
+BPF
+200 mg/l
+
+200 mg/l
+BPF
 
 200 mg/l
 200 mg/l
@@ -40483,19 +41045,19 @@ BPF
 
 200 mg/l
 
-BPF
-BPF
-
-600 mg/l
-80 mg/l
-250 mg/l
-10 mg/l
-350 mg/l
-BPF
-
 Quantité maximale
 
-’’
+''
+sauf eau-de-vie de fruit, boissons spiritueuses de fruits et
+absinthe
+''
+''
+''
+sauf whisky, boissons spiritueuses de céréales, eau-de-vie de
+vin, rhum, brandy, eau-de-vie de marc, eau-de-vie de fruits,
+boissons spiritueuses de fruits, grappa et absinthe
+''
+''
 
 sauf whisky, boissons spiritueuses de céréales, eau-de-vie de
 vin, rhum, brandy, eau-de-vie de marc, eau-de-vie de fruits,
@@ -40505,110 +41067,114 @@ somme de E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 sauf whisky, boissons spiritueuses de céréales, eau-de-vie de
 vin, rhum, brandy, eau-de-vie de marc, eau-de-vie de fruits,
 boissons spiritueuses de fruits, grappa et absinthe
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-avec max. 1,2 %vol. d’alcool
-’’
-’’
-’’
-’’
-’’
-pas d’arômes de bière et de malt; l’adjonction d’arômes doit
-être mentionnée dans la dénomination spécifique
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-231
+''
+''
 
-150a
+''
 
-’’
+235
 
-’’
+160a
+160b
+160c
+
+''
+''
+''
+
+''
+''
+''
+
+451
+
+445
+450
+
+421
+444
+
+420
 
 339
 340
 341
 343
 405
+416
 
 160d
 160e
@@ -40623,35 +41189,57 @@ Remarques
 175
 338
 
-153
-155
-160a
-160b
-160c
-
-151
-
-150b
-150c
-150d
-
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Phosphates de sodium
-Phosphates de potassium
-Phosphates de calcium
-Phosphates de magnésium
-Alginate de propane-1,2-diol
+1 g/l
+
+100 mg/l
+1 g/l
+
+Esters glycériques de résine de bois
+Diphosphates
+
+Triphosphates
+
+BPF
+300 mg/l
+
+BPF
+
+Mannitol
+Acétate isobutyrate de saccharose
+
+Sorbitol, sirop de sorbitol
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+10 g/l
+10 g/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/l
 
 Lycopène
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 Anthocyanes
 Carbonate de calcium
 Dioxyde de titane
@@ -40660,345 +41248,357 @@ Argent
 Or
 Acide orthophosphorique
 
-Charbon végétal
-Brun HT
+Phosphates de sodium
+Phosphates de potassium
+Phosphates de calcium
+Phosphates de magnésium
+Alginate de propane-1,2-diol
+Gomme karaya
+
+BPF
+10 mg/l
+BPF
+
+Quantité maximale
+
 Carotènes
 Annatto, bixine, norbixine
 Extrait de paprika, capsanthéine,
 capsorubine
 
-Noir brillant BN
-
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-
-Caramel ordinaire
-
 Additif
 
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-10 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/l
-
-BPF
-200 mg/l
-BPF
-10 mg/l
-BPF
-
-200 mg/l
-
-BPF
-BPF
-BPF
-
-BPF
-
-Quantité maximale
-
-sauf whisky, boissons spiritueuses de céréales, eau-de-vie de
-vin, rhum, brandy, eau-de-vie de marc, eau-de-vie de fruits,
-boissons spiritueuses de fruits, grappa et absinthe
-’’
-’’
-’’
+''
 uniquement pour liqueurs
 sauf whisky, boissons spiritueuses de céréales, eau-de-vie de
 vin, rhum, brandy, eau-de-vie de marc, eau-de-vie de fruits,
 boissons spiritueuses de fruits, grappa et absinthe
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 uniquement pour liqueurs
-’’
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 uniquement pour liqueurs émulsionnées
-
-sauf eau-de-vie de fruit, boissons spiritueuses de fruits et
-absinthe
-’’
-’’
-’’
+uniquement pour liqueurs à base d’oeufs et liqueurs aux
+oeufs
+uniquement pour liqueurs; uniquement à des fins autres que
+l’édulcoration
+''
+uniquement pour les boissons spiritueuses troubles dont le
+titre est inférieur à 15 %
+uniquement pour boissons spiritueuses troubles
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-
-232
-
-416
-
-’’
-
-’’
-
+''
 –
+''
 –
+Autres boissons alcooliques
+Autres boissons alcooli- 100
+ques
+''
+101
+''
+102
 
-–
+''
+''
+''
+''
+''
+''
 
-965
-966
-967
-968
-–
+''
+''
 
-482
-953
+''
+''
+''
+''
+''
+''
 
-451
+''
+''
+39
+39.01
+
+''
+''
+''
+''
+''
+''
+
+236
+
+''
+''
+
 452
 473
 474
 475
 481
 
-445
-450
+''
+''
+''
+''
+''
 
-421
-444
+''
+''
+''
+''
+''
 
-420
+104
+110
+120
+122
+123
+124
+
+965
+966
+967
+968
+–
+–
+
+482
+953
 
 No E
 
 Chiffre Denrée alimentaire
 
-Arômes naturels
-Arômes id. aux naturels
+BPF
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+30 mg/l
+200 mg/l
 
-Préparations aromatisantes
+Riboflavines
+Tartrazine
+
+Jaune de quinoléine
+Jaune orangé S
+Cochenille
+Azorubine
+Amarante
+Ponceau 4R
+
+200 mg/l
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+
+BPF
+
+Curcumine
+
+BPF
+BPF
+BPF
+BPF
 
 Maltitol, sirop de maltitol
 Lactitol
 Xylitol
 Erythritol
 tous les additifs selon annexe 3
-
-Stéaroyl-2-lactylate de calcium
-Isomalt
-
-Triphosphates
-Polyphosphates
-Sucroesters d’acides gras
-Sucroglycérides
-Esters polyglycériques d’acides gras
-Stéaroyl-2-lactylate de sodium
-
-Esters glycériques de résine de bois
-Diphosphates
-
-Mannitol
-Acétate isobutyrate de saccharose
-
-Sorbitol, sirop de sorbitol
-
-Gomme karaya
-
-Additif
-
-Denrées alimentaires et divers objets usuels
+Préparations aromatisantes
 
 BPF
 BPF
-
-BPF
-
-BPF
-BPF
-BPF
-BPF
-
-8 g/l
-BPF
-
-1 g/l
-1 g/l
-5 g/l
-5 g/l
-5 g/l
-8 g/l
-
-100 mg/l
-1 g/l
-
-BPF
-300 mg/l
-
-BPF
-
-10 g/l
-
-Quantité maximale
 
 uniquement pour boissons spiritueuses de fruit, vodka,
 boissons spiritueuses au genièvre, gin (les propriétés
 organoleptiques du genièvre doivent être perceptibles),
 liqueurs, apéritifs, bitters et carvi (le goût du cumin doit être
 prédominant)
-’’
-’’
+''
+''
 
-uniquement pour liqueurs à base d’oeufs et liqueurs aux
-oeufs
-uniquement pour liqueurs; uniquement à des fins autres que
-l’édulcoration
-’’
-uniquement pour les boissons spiritueuses troubles dont le
-titre est inférieur à 15 %
-uniquement pour boissons spiritueuses troubles
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
+8 g/l
+BPF
+
+Stéaroyl-2-lactylate de calcium
+Isomalt
+
+Arômes naturels
+Arômes id. aux naturels
+
+''
 seul ou somme de E 473 et 474
-’’
+''
 uniquement pour liqueurs émulsionnées
 uniquement pour liqueurs émulsionnées; seul ou somme de E
 481 et 482
-’’
+''
 uniquement pour liqueurs; uniquement à des fins autres que
 l’édulcoration
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 Remarques
 
+1 g/l
+5 g/l
+5 g/l
+5 g/l
+8 g/l
+
+Quantité maximale
+
 817.022.31
 
-’’
+Polyphosphates
+Sucroesters d’acides gras
+Sucroglycérides
+Esters polyglycériques d’acides gras
+Stéaroyl-2-lactylate de sodium
 
-’’
-’’
-’’
-’’
-’’
+Additif
 
-’’
-’’
+Denrées alimentaires et divers objets usuels
 
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-233
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+237
+
+129
+131
+132
+133
+140
+141
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+202
+
+160d
 
 160a
 160b
@@ -41015,12 +41615,13 @@ Remarques
 
 142
 
-129
-131
-132
-133
-140
-141
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Quantité maximale
 
 BPF
 200 mg/l
@@ -41029,6 +41630,28 @@ BPF
 BPF
 BPF
 BPF
+200 mg/l
+
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+Sorbate de potassium
+
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+200 mg/l
 200 mg/l
 
 Carotènes
@@ -41036,6 +41659,9 @@ BPF
 Annatto, bixine, norbixine
 10 mg/l
 Extrait de paprika, capsanthéine, capsoru- BPF
+bine
+Lycopène
+200 mg/l
 
 Charbon végétal
 Brun HT
@@ -41048,10 +41674,10 @@ Noir brillant BN
 
 Rouge allura AC
 200 mg/l
+200 mg/l
 Bleu patenté V
 200 mg/l
 Indigotine
-200 mg/l
 Bleu brillant FCF
 200 mg/l
 Chlorophylles, chlorophyllines
@@ -41061,71 +41687,16 @@ de chlorophyllines
 Vert S
 200 mg/l
 
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-30 mg/l
-200 mg/l
-
-Jaune de quinoléine
-Jaune orangé S
-Cochenille
-Azorubine
-Amarante
-Ponceau 4R
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-104
-110
-120
-122
-123
-124
-
-BPF
-200 mg/l
-
-Riboflavines
-Tartrazine
-
-Quantité maximale
-
-200 mg/l
-
 Additif
 
-Curcumine
+seul ou somme de E 200, 202 et 203; exprimée en acide libre
+''
 
-No E
-
-39
-Autres boissons alcooliques
-39.01 Autres boissons alcooli- 100
-ques
-’’
-’’
-101
-’’
-’’
-102
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -41136,103 +41707,107 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-234
+''
+''
 
-160d
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+238
 
-’’
+203
+210
+
+''
+''
+
+''
+''
+
+451
+452
+473
+474
+481
+482
+950
+951
+
+445
+450
 
 339
 340
 341
 343
+444
 
 221
 222
@@ -41248,27 +41823,64 @@ Remarques
 213
 220
 
-160e
-160f
-161b
-162
-163
-170
-171
-172
-200
-202
-203
-210
-
 No E
 
 Chiffre Denrée alimentaire
+
+1 g/l
+1 g/l
+5 g/l
+5 g/l
+8 g/l
+8 g/l
+350 mg/l
+600 mg/l
+
+100 mg/l
+1 g/l
+
+Esters glycériques de résine de bois
+Diphosphates
+
+Triphosphates
+Polyphosphates
+Sucroesters d’acides gras
+Sucroglycérides
+Stéaroyl-2-lactylate de sodium
+Stéaroyl-2-lactylate de calcium
+Acésulfame K
+Aspartame
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+300 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+1 g/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+200 mg/l
+200 mg/l
+
+Quantité maximale
 
 Phosphates de sodium
 Phosphates de potassium
 Phosphates de calcium
 Phosphates de magnésium
+Acétate isobutyrate de saccharose
 
 Sulfite de sodium
 Bisulfite de sodium
@@ -41284,170 +41896,99 @@ Benzoate de potassium
 Benzoate de calcium
 Dioxyde de soufre
 
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-1 g/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-
-bine
-Lycopène
-
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-Sorbate de potassium
 Sorbate de calcium
 Acide benzoïque
-
-Quantité maximale
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-seul ou somme de E 200, 202 et 203; exprimée en acide libre
-’’
-’’
+''
 seul ou somme de E 210, 211, 212 et 213; exprimée en acide
 libre
-’’
-’’
-’’
+''
+''
+''
 seul ou somme de E 220, 221, 222, 223, 224, 226, 227 et
 228; exprimée en SO2
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
+''
+uniquement pour boissons troubles dont le titre est inférieur
+à 15 %
+uniquement pour boissons troubles
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
+seul ou somme de E 473 et 474
+''
+seul ou somme de E 481 et 482
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
+BPF
+BPF
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Aliments spéciaux
-Aliments spéciaux en
-général (sauf aliments
-énumérés spécifiquement)
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-40
-40.01
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+239
 
-235
-
-’’
-’’
-
-444
-
-’’
-
-’’
+162
+163
+170
+171
+172
 
 150a
 150b
 150c
+150d
+153
+160a
+160c
+
+140
+141
 
 Chlorophylles, chlorophyllines
 Complexes cuivriques de chlorophylles
@@ -41455,22 +41996,74 @@ et de chlorophyllines
 Caramel ordinaire
 Caramel de sulfite caustique
 Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Charbon végétal
+Carotènes
+Extrait de paprika, capsanthéine,
+capsorubine
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+
+''
+''
+
+BPF
 
 Riboflavines
 
 101
 
-140
-141
+817.022.31
 
-Triphosphates
-Polyphosphates
-Sucroesters d’acides gras
-Sucroglycérides
-Stéaroyl-2-lactylate de sodium
-Stéaroyl-2-lactylate de calcium
-Acésulfame K
-Aspartame
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+BPF
+BPF
+BPF
+BPF
+BPF
+
+''
+''
+
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+
+Remarques
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
+BPF
+BPF
+BPF
+
+250 mg/l
+80 mg/l
+250 mg/l
+30 mg/l
+350 mg/l
+
 Cyclamate
 Saccharine
 Sucralose
@@ -41482,21 +42075,6 @@ Arômes naturels
 Arômes id. aux naturels
 Arômes artificiels
 
-Esters glycériques de résine de bois
-Diphosphates
-
-Acétate isobutyrate de saccharose
-
-Additif
-
-451
-452
-473
-474
-481
-482
-950
-951
 952
 954
 955
@@ -41508,8 +42086,39 @@ Additif
 –
 –
 
-445
-450
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Aliments spéciaux
+Aliments spéciaux en
+général (sauf aliments
+énumérés spécifiquement)
+''
+''
+
+Quantité maximale
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+40
+40.01
+
+Additif
 
 No E
 
@@ -41519,151 +42128,99 @@ Ordonnance sur les additifs
 
 BPF
 BPF
-BPF
-
-BPF
-BPF
-
-BPF
-
-BPF
-BPF
-BPF
-BPF
-
-1 g/l
-1 g/l
-5 g/l
-5 g/l
-8 g/l
-8 g/l
-350 mg/l
-600 mg/l
-250 mg/l
-80 mg/l
-250 mg/l
-30 mg/l
-350 mg/l
-
-100 mg/l
-1 g/l
-
-300 mg/l
-
-Quantité maximale
-
-’’
-’’
-’’
-
-’’
-’’
-
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-
-uniquement pour boissons troubles dont le titre est inférieur à
-15 %
-uniquement pour boissons troubles
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
-seul ou somme de E 473 et 474
-’’
-seul ou somme de E 481 et 482
-’’
-
-Remarques
-
-817.022.31
-
-236
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Succédané du sel
-comestible
-’’
-’’
-’’
-’’
-40.03 Aliments exempts de
-gluten
-’’
-’’
-’’
-’’
-40.04 Denrées alimentaires de
-substitution pour le
-contrôle du poids
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-40.02
-
-150d
-153
-160a
-160c
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
 
 Farine de graines de guar
 Mono- et diglycérides d’acides gras
+Additifs identiques à ceux admis pour
+les denrées alimentaires ordinaires
+comparables, à l’exception des additifs
+énumérés au présent chiffre
 Curcumine
 
 412
 471
-100
+–
+
+240
+
+''
+
+''
+
+101
 
 Riboflavines
+
+20 mg/kg
+20 mg/kg
+BPF
 
 Ferrocyanure de potassium
 Ferrocyanure de calcium
 Farine de graines de caroube
 
+BPF
+
+50 mg/kg
+
+20 mg/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+
+5 g/kg
+
 536
 538
 410
 
-101
+535
+
+40.04 Denrées alimentaires de 100
+substitution pour le
+contrôle du poids
+
+40.02 Succédané du sel
+comestible
+''
+''
+''
+''
+40.03 Aliments exempts de
+gluten
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+Acide orthophosphorique
+
+Quantité maximale
 
 Phosphates de sodium
 Phosphates de potassium
@@ -41672,19 +42229,17 @@ Phosphates de magnésium
 Diphosphates
 Triphosphates
 Polyphosphates
+Additifs identiques à ceux admis pour
+les denrées alimentaires ordinaires
+comparables, à l’exception des additifs
+énumérés au présent chiffre
 Ferrocyanure de sodium
 
-Caramel au sulfite d’ammonium
-Charbon végétal
-Carotènes
-Extrait de paprika, capsanthéine,
-capsorubine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide orthophosphorique
+338
+
+''
+
+''
 
 Additif
 
@@ -41695,14 +42250,7 @@ Additif
 450
 451
 452
-535
-
-162
-163
-170
-171
-172
-338
+–
 
 No E
 
@@ -41710,137 +42258,91 @@ Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
-BPF
-
-BPF
-BPF
-50 mg/kg
-
-20 mg/kg
-20 mg/kg
-BPF
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-20 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-5 g/kg
-
-BPF
-BPF
-BPF
-BPF
-
-Quantité maximale
-
-’’
-’’
-’’
-’’
-’’
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables; seul ou somme
-de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
-P2O5
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 535, 536 et 538; exprimée en ferrocyanure de potassium anhydre
-’’
-’’
-en complément aux additifs admis pour les denrées alimentaires ordinaires
-’’
-uniquement pour pâtes
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
 
-’’
-’’
-’’
-’’
+seul ou somme de E 535, 536 et 538; exprimée en ferrocyanure de potassium anhydre
+''
+''
+en complément aux additifs admis pour les denrées alimentaires ordinaires
+''
+uniquement pour pâtes
+
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables; seul ou somme
+de E 338, 339, 340, 341, 343, 450, 451 et 452; exprimée en
+P2O5
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
-
-’’
-
-237
+241
 
 102
 
-’’
+''
 
-’’
-
-155
+''
 
 153
 
@@ -41872,8 +42374,6 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Brun HT
-
 Charbon végétal
 
 Caramel de sulfite caustique
@@ -41902,8 +42402,6 @@ Tartrazine
 
 Additif
 
-50 mg/kg
-
 BPF
 
 BPF
@@ -41938,96 +42436,96 @@ complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
+''
+''
+''
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 
-denrées alimentaires ordinaires comparables
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-238
+''
 
-160a
+''
+''
+''
+''
+''
+''
 
-’’
+242
 
-’’
+155
+
+''
+
+''
 
 202
 203
@@ -42035,7 +42533,6 @@ Remarques
 211
 212
 213
-338
 
 200
 
@@ -42054,13 +42551,20 @@ Remarques
 
 160c
 
+160a
+
 No E
 
 Chiffre Denrée alimentaire
 
-BPF
+1.5 g/kg
 
-Quantité maximale
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
 
 Sorbate de potassium
 Sorbate de calcium
@@ -42068,7 +42572,27 @@ Acide benzoïque
 Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
-Acide orthophosphorique
+
+BPF
+
+BPF
+BPF
+BPF
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+
+50 mg/kg
+
+BPF
+
+BPF
+
+50 mg/kg
+
+Quantité maximale
 
 Acide sorbique
 
@@ -42081,35 +42605,15 @@ Dioxyde de titane
 Apocaroténale
 Ester de l’acide apocaroténoïque
 Lutéine
-Rouge de bettrave
+Rouge de betterave
 
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-5 g/kg
-
-1.5 g/kg
-
-BPF
-
-BPF
-BPF
-BPF
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-
-Extrait de paprika, capsanthéine, capsoru- BPF
-bine
+Extrait de paprika, capsanthéine,
+capsorubine
 Lycopène
-50 mg/kg
 
 Carotènes
+
+Brun HT
 
 Additif
 
@@ -42119,13 +42623,13 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
+''
+''
+''
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
+''
+''
 en complément aux additifs admis pour les denrées alimentaires ordinaires
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
@@ -42133,92 +42637,88 @@ seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre; en complément ou en dérogation aux
 additifs admis pour les denrées alimentaires ordinaires
 comparables
-’’
-’’
-’’
-’’
-’’
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5; en complément ou en dérogation aux
+''
+''
+''
+''
+''
+''
 
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
+''
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
+''
 
-’’
-’’
+''
 
-239
+''
 
-339
-340
-341
-343
-405
+''
 
-’’
-’’
-’’
-’’
-’’
+243
 
-’’
-’’
-’’
-’’
-’’
+338
+
+''
+
+''
 
 477
-481
 
 475
 
@@ -42239,6 +42739,12 @@ Remarques
 421
 432
 
+339
+340
+341
+343
+405
+
 No E
 
 Chiffre Denrée alimentaire
@@ -42249,12 +42755,49 @@ Ordonnance sur les additifs
 
 5 g/kg
 
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+
+''
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5; en complément ou en dérogation aux
+additifs admis pour les denrées alimentaires ordinaires
+comparables
+''
+''
+seul ou somme de E 473 et 474; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+''
+
+1 g/kg
+5 g/kg
+
 5 g/kg
 5 g/kg
 5 g/kg
 
-1 g/kg
-5 g/kg
+''
+
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5; en complément ou en dérogation aux
+additifs admis pour les denrées alimentaires ordinaires
+comparables
+''
+''
+''
+''
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+''
+seul ou somme de E 432, 433, 434, 435 et 436;
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+
+Remarques
 
 1 g/kg
 
@@ -42270,11 +42813,11 @@ BPF
 5 g/kg
 1.2 g/kg
 
+5 g/kg
+
 Quantité maximale
 
 Esters du propylène glycol d’acides gras 1 g/kg
-Stéaroyl-2-lactylate de sodium
-2 g/kg
 
 Esters polyglycériques d’acides gras
 
@@ -42302,142 +42845,75 @@ Phosphates de calcium
 Phosphates de magnésium
 Alginate de propane-1,2-diol
 
+Acide orthophosphorique
+
 Additif
-
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-seul ou somme de E 481 et 482; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-
-’’
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5; en complément ou en dérogation aux
-additifs admis pour les denrées alimentaires ordinaires
-comparables
-’’
-’’
-seul ou somme de E 473 et 474; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-’’
-
-’’
-
-additifs admis pour les denrées alimentaires ordinaires
-comparables
-’’
-’’
-’’
-’’
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-’’
-seul ou somme de E 432, 433, 434, 435 et 436;
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-
-Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
+481
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Préparations pour nourrissons et préparations
-de suite
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-40.05
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
+''
 
-240
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-482
-491
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-
-’’
-’’
+244
 
 306
-307
-308
-309
-322
 
-304
+10 mg/l
 
-951
-952
-953
-954
-955
-959
-962
-965
-966
-967
-968
-270
+Extraits riches en tocophérols
 
-492
-493
-494
-495
-950
+''
 
-No E
+''
 
-Chiffre Denrée alimentaire
+BPF
 
 800 mg/kg
 400 mg/kg
@@ -42450,30 +42926,6 @@ BPF
 BPF
 BPF
 BPF
-BPF
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-450 mg/kg
-
-2 g/kg
-5 g/kg
-
-Quantité maximale
-
-Extraits riches en tocophérols
-alpha-Tocophérol
-gamma-Tocophérol
-delta-Tocophérol
-Lécithines
-
-10 mg/l
-10 mg/l
-10 mg/l
-10 mg/l
-1 g/l
 
 Esters d’acides gras de l’acide ascorbique 10 mg/l
 
@@ -42488,7 +42940,23 @@ Maltitol, sirop de maltitol
 Lactitol
 Xylitol
 Erythritol
+Additifs identiques à ceux admis pour
+les denrées alimentaires ordinaires
+comparables, à l’exception des additifs
+énumérés au présent chiffre
 Acide lactique
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+450 mg/kg
+
+2 g/kg
+5 g/kg
+
+Stéaroyl-2-lactylate de calcium
+Monostéarate de sorbitane
 
 Tristéarate de sorbitane
 Monolaurate de sorbitane
@@ -42496,95 +42964,136 @@ Monooléate de sorbitane
 Monopalmitate de sorbitane
 Acésulfame K
 
-Stéaroyl-2-lactylate de calcium
-Monostéarate de sorbitane
+2 g/kg
+
+Quantité maximale
+
+Stéaroyl-2-lactylate de sodium
 
 Additif
+
+40.05 Préparations pour nour- 270
+rissons et préparations
+de suite
+''
+''
+304
+
+951
+952
+953
+954
+955
+959
+962
+965
+966
+967
+968
+–
+
+492
+493
+494
+495
+950
+
+482
+491
+
+No E
+
+Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
 uniquement pour préparations de suite; pour préparations
 pour nourrissons seulement L-palmitate d’ascorbyle E 304 (i)
 seul ou somme de E 306, 307, 308 et 309
-’’
-’’
-’’
-si plus d’une des substances E 322, 471, 472c et 473 est
-ajoutée, la dose maximale établie pour chacune d’elles est
-réduite en proportion
 
+seul ou somme de E 481 et 482; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-’’
+''
 seul ou somme de E 491, 492, 493, 494 et 495;
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-241
+''
+''
 
-330
-331
+''
 
-’’
-’’
+245
 
-’’
-’’
+307
+308
+309
+322
+
+''
+''
+''
+''
+
+''
+''
+''
+''
 
 440
-471
 
 410
 412
@@ -42599,6 +43108,9 @@ Remarques
 
 332
 
+330
+331
+
 No E
 
 Chiffre Denrée alimentaire
@@ -42606,7 +43118,6 @@ Chiffre Denrée alimentaire
 Ordonnance sur les additifs
 
 Pectines
-Mono- et diglycérides d’acides gras
 
 Farine de graines de caroube
 Farine de graines de guar
@@ -42624,10 +43135,14 @@ Citrates de potassium
 Acide citrique
 Citrates de sodium
 
+alpha-Tocophérol
+gamma-Tocophérol
+delta-Tocophérol
+Lécithines
+
 Additif
 
 5 g/l
-4 g/l
 
 1 g/l
 1 g/l
@@ -42644,6 +43159,11 @@ BPF
 
 BPF
 2 g/l
+
+10 mg/l
+10 mg/l
+10 mg/l
+1 g/l
 
 Quantité maximale
 
@@ -42665,7 +43185,7 @@ le potassium, les valeurs de l’annexe 2 ou 5 O 817.022.104
 uniquement pour préparations de suite; si plus d’une des
 substances E 407, 410 et 412 est ajoutée, la dose maximale
 établie pour chacune d’elles est réduite en proportion
-’’
+''
 pour préparations pour nourrissons, à condition qu’elles
 contiennent des protéines en partie hydrolysées et qu’elles
 soient conformes aux conditions arrêtées à l’annexe 4
@@ -42674,6 +43194,10 @@ de suite plus d’une des substances E 407, 410 et 412 est
 ajoutée, la dose maximale établie pour chacune d’elles est
 réduite en proportion
 uniquement pour préparations de suite acidifiées
+
+''
+''
+''
 si plus d’une des substances E 322, 471, 472c et 473 est
 ajoutée, la dose maximale établie pour chacune d’elles est
 réduite en proportion
@@ -42682,31 +43206,72 @@ Remarques
 
 817.022.31
 
+471
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+246
+
+–
+''
+''
+''
+''
+–
+170
+40.06 Préparations à base de
+céréales et autres aliments
+pour nourrissons et
+enfants en bas âge
+''
+''
+260
+''
+''
+261
+''
+''
+262
+''
+''
+263
+''
+''
+270
+''
+''
+296
+''
+''
+300
+
+473
+
+''
+
 472c
 
-’’
+No E
 
-’’
+Chiffre Denrée alimentaire
 
-’’
-
-’’
-
-’’
-
-’’
-
-Quantité maximale
-
-242
-
-200 mg/kg
-
-’’
-
-’’
-
-’’
+BPF
+BPF
+BPF
 
 BPF
 BPF
@@ -42724,15 +43289,15 @@ Acide lactique
 Acide malique
 Acide ascorbique
 
-’’
-
-BPF
-BPF
-BPF
-
 120 mg/l
 
 9 g/l
+
+7.5 g/l
+
+4 g/l
+
+Quantité maximale
 
 Extrait de vanille
 Vanilline
@@ -42740,71 +43305,32 @@ Carbonate de calcium
 
 Sucroesters d’acides gras
 
-’’
+''
 
-Esters citriques des mono- et diglycérides 7.5 g/l
-d’acides gras
+Esters citriques des mono- et
+diglycérides d’acides gras
+
+Mono- et diglycérides d’acides gras
 
 Additif
 
-’’
-’’
-–
-’’
-’’
-–
-40.06 Préparations à base de
-170
-céréales et autres aliments
-pour nourrissons et
-enfants en bas âge
-’’
-’’
-260
-’’
-’’
-261
-’’
-’’
-262
-’’
-’’
-263
-’’
-’’
-270
-’’
-’’
-296
-’’
-’’
-300
-
-473
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
 Denrées alimentaires et divers objets usuels
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 uniquement pour boissons, jus et produits à base de fruits et
 de légumes; seul ou somme de E 300, 301 et 302; exprimée
 en acide libre
-uniquement pour aliments à base de céréales contenant des
-matières grasses, y compris biscuits et biscottes; seul ou
-somme de E 300, 301 et 302; exprimée en acide libre
 
 uniquement pour la correction du pH
 
+si plus d’une des substances E 322, 471, 472c et 473 est
+ajoutée, la dose maximale établie pour chacune d’elles est
+réduite en proportion
 uniquement pour produits sous forme de poudre; si plus
 d’une des substances E 322, 471, 472c et 473 est ajoutée, la
 dose maximale établie pour chacune d’elles est réduite en
@@ -42823,73 +43349,59 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+247
 
-’’
-’’
-’’
+''
 
-243
+''
 
-301
-
-’’
-
-’’
-
-335
-336
-338
-
-334
+''
 
 306
 307
@@ -42906,33 +43418,19 @@ Remarques
 
 304
 
-’’
+''
 
 302
 
-’’
+''
+
+301
 
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
-
-200 mg/kg
-
-300 mg/kg
-
-200 mg/kg
-
-300 mg/kg
-
-Quantité maximale
-
-Tartrates de sodium
-Tartrates de potassium
-Acide orthophosphorique
-
-Acide tartrique, L(+)-
 
 Extraits riches en tocophérols
 alpha-Tocophérol
@@ -42947,11 +43445,20 @@ Citrates de sodium
 Citrates de potassium
 Citrates de calcium
 
-5 g/kg
-5 g/kg
-1 g/kg
+Esters d’acides gras de l’acide
+ascorbique
 
-5 g/kg
+''
+
+Ascorbate de calcium
+
+''
+
+Ascorbate de sodium
+
+''
+
+Additif
 
 100 mg/kg
 100 mg/kg
@@ -42966,32 +43473,32 @@ BPF
 BPF
 BPF
 
-Esters d’acides gras de l’acide ascorbique 100 mg/kg
+100 mg/kg
 
-’’
+200 mg/kg
 
-Ascorbate de calcium
+300 mg/kg
 
-’’
+200 mg/kg
 
-Ascorbate de sodium
+300 mg/kg
 
-Additif
+200 mg/kg
+
+Quantité maximale
 
 uniquement pour la correction du pH
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 uniquement pour produits à base de fruits à faible teneur en
 sucre ainsi que pour la correction du pH
-uniquement pour biscuits et biscottes; seul ou somme de
-E 334, 335, 336, 354, 450 (i) et 575; exprimée en acide libre
-’’
-’’
-uniquement pour la correction du pH
 
+uniquement pour aliments à base de céréales contenant des
+matières grasses, y compris biscuits et biscottes; seul ou
+somme de E 300, 301 et 302; exprimée en acide libre
 uniquement pour boissons, jus et produits à base de fruits et
 de légumes; seul ou somme de E 300, 301 et 302; exprimée
 en acide libre
@@ -43008,106 +43515,98 @@ uniquement pour aliments à base de céréales contenant des
 matières grasses, y compris biscuits et biscottes, ainsi que
 pour autres aliments contenant des matières grasses; seul ou
 somme de E 304, 306, 307, 308 et 309
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+248
 
-’’
+334
 
-’’
+''
 
-’’
+''
 
-244
-
-339
-
-’’
-
-’’
-
-450
-
-’’
-
-440
-
-’’
+''
 
 415
 
-’’
+''
 
 414
 
-’’
+''
 
 412
 
-’’
+''
 
 401
 402
@@ -43118,32 +43617,31 @@ Remarques
 
 340
 341
-’’
+''
 354
+
+335
+336
+338
+339
 
 No E
 
 Chiffre Denrée alimentaire
 
-Diphosphates
-
-’’
-
-Pectines
-
-’’
+''
 
 Gomme xanthane
 
-’’
+''
 
 Gomme arabique
 
-’’
+''
 
 Farine de graines de guar
 
-’’
+''
 
 Alginate de sodium
 Alginate de potassium
@@ -43154,21 +43652,20 @@ Acide alginique
 
 Phosphates de potassium
 Phosphates de calcium
-’’
+''
 Tartrate de calcium
 
+Tartrates de sodium
+Tartrates de potassium
+Acide orthophosphorique
 Phosphates de sodium
+
+Acide tartrique, L(+)–
 
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-5 g/kg
-
-20 g/kg
-
-10 g/kg
-
 20 g/kg
 
 10 g/kg
@@ -43195,22 +43692,32 @@ Denrées alimentaires et divers objets usuels
 1 g/kg
 5 g/kg
 
+5 g/kg
+5 g/kg
 1 g/kg
+1 g/kg
+
+5 g/kg
 
 Quantité maximale
 
+uniquement pour biscuits et biscottes; seul ou somme de
+E 334, 335, 336, 354, 450 (i) et 575; exprimée en acide libre
+''
+''
+uniquement pour la correction du pH
 uniquement pour produits à base de céréales; seul ou somme
 de E 339, 340 et 341; exprimée en P2O5
-’’
-’’
+''
+''
 uniquement pour desserts à base de fruits; exprimée en P2O5
 uniquement pour biscuits et biscottes; seul ou somme de
 E 334, 335, 336, 354, 450 (i) et 575; exprimée en acide libre
 uniquement pour desserts et poudings; seul ou somme de
 E 400, 401, 402 et 404; exprimée en acide libre
-’’
-’’
-’’
+''
+''
+''
 sauf aliments exempts de gluten à base de céréales; seul ou
 somme de E 410, 412, 414, 415 et 440
 uniquement pour aliments exempts de gluten à base de
@@ -43227,86 +43734,84 @@ sauf aliments exempts de gluten à base de céréales; seul ou
 somme de E 410, 412, 414, 415 et 440
 uniquement pour aliments exempts de gluten à base de
 céréales; seul ou somme de E 410, 412, 414, 415 et 440
-sauf aliments exempts de gluten à base de céréales; seul ou
-somme de E 410, 412, 414, 415 et 440
-uniquement pour aliments exempts de gluten à base de
-céréales; seul ou somme de E 410, 412, 414, 415 et 440
-uniquement pour biscuits et biscottes; uniquement E 450 (i);
-seul ou somme de E 450, 334, 335, 336, 354 et 575
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Aliments destinés aux
-personnes ayant besoin
-d’un apport énergétique
-et nutritionnel accru
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-40.07
+''
 
-245
+''
+''
 
-471
-472a
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+249
+
+440
+
+''
+
+''
 
 1410
 1412
@@ -43317,8 +43822,6 @@ et nutritionnel accru
 1450
 1451
 –
-–
-100
 
 1404
 
@@ -43336,13 +43839,31 @@ et nutritionnel accru
 
 472b
 
+471
+472a
+
+450
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Quantité maximale
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+50 g/kg
+BPF
+
+Amidon oxydé
 
 Phosphate d’amidon
 Phosphate de diamidon
@@ -43353,162 +43874,161 @@ Adipate de diamidon acétylé
 Octényle succinate d’amidon sodique
 Amidon oxydé acétylé
 Extrait de vanille
-Vanilline
-Curcumine
-
-Amidon oxydé
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-50 g/kg
-BPF
-BPF
-100 mg/kg
-
-50 g/kg
-
-Mono- et diglycérides d’acides gras
-5 g/kg
-Esters acétiques des mono- et diglycérides 5 g/kg
-d’acides gras
-Esters lactiques des mono- et diglycérides 5 g/kg
-d’acides gras
-Esters citriques des mono- et diglycérides 5 g/kg
-d’acides gras
-Carbonates de sodium
-BPF
-Carbonates de potassium
-BPF
-Carbonates d’ ammonium
-BPF
-Acide chlorhydrique
-BPF
-Hydroxyde de sodium
-BPF
-Hydroxyde de potassium
-BPF
-Hydroxyde de calcium
-BPF
-Dioxyde de silicium
-2 g/kg
-Glucono-delta-lactone
-5 g/kg
-
-Additif
-
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
 
 uniquement en tant que poudre à lever
-’’
-’’
+''
+''
 uniquement pour la correction du pH
-’’
-’’
-’’
+''
+''
+''
 uniquement pour produits secs à base de céréales
 uniquement pour biscuits et biscottes; seul ou somme de
 E 334, 335, 336, 354, 450 (i) et 575
 seul ou somme de E 1404, 1410, 1412, 1413, 1414, 1420,
 1422, 1450 et 1451
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+5 g/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+5 g/kg
 
+''
+
+5 g/kg
+5 g/kg
+
+Mono- et diglycérides d’acides gras
+Esters acétiques des mono- et
+diglycérides d’acides gras
+Esters lactiques des mono- et
+diglycérides d’acides gras
+Esters citriques des mono- et
+diglycérides d’acides gras
+Carbonates de sodium
+Carbonates de potassium
+Carbonates d’ ammonium
+Acide chlorhydrique
+Hydroxyde de sodium
+Hydroxyde de potassium
+Hydroxyde de calcium
+Dioxyde de silicium
+Glucono-delta-lactone
+
+sauf aliments exempts de gluten à base de céréales; seul ou
+somme de E 410, 412, 414, 415 et 440
+uniquement pour aliments exempts de gluten à base de
+céréales; seul ou somme de E 410, 412, 414, 415 et 440
+uniquement pour biscuits et biscottes; uniquement E 450 (i);
+seul ou somme de E 450, 334, 335, 336, 354 et 575
 seul ou somme de E 471, 472a, 472b et 472c
-’’
+''
 
 Remarques
 
+5 g/kg
+
+5 g/kg
+
+20 g/kg
+
+10 g/kg
+
+Quantité maximale
+
+Diphosphates
+
+''
+
+Pectines
+
+Additif
+
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+250
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-’’
-
-246
-
-’’
-
-’’
-
-’’
-
-’’
-
-110
-
-’’
+''
 
 104
 
-’’
+''
 
 102
 
 101
 
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-Jaune orangé S
-
-’’
+''
 
 Jaune de quinoléine
 
-’’
+''
 
 Tartrazine
 
 Riboflavines
 
-’’
+''
+
+''
+
+''
+
+''
 
 Additif
+
+Vanilline
+Curcumine
+
+No E
+
+''
+''
+–
+100
+40.07 Aliments destinés aux
+personnes ayant besoin
+d’un apport énergétique
+et nutritionnel accru
+
+Chiffre Denrée alimentaire
 
 Denrées alimentaires et divers objets usuels
 
@@ -43520,13 +44040,12 @@ Denrées alimentaires et divers objets usuels
 
 100 mg/kg
 
-300 mg/kg
-
-100 mg/kg
-
 BPF
 
 300 mg/kg
+
+BPF
+100 mg/kg
 
 Quantité maximale
 
@@ -43535,8 +44054,6 @@ uniquement pour produits liquides; seul ou somme de E 100,
 155, 160d, 160e, 160f et 161b; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-uniquement pour produits solides; seul ou somme de E 100,
-
 uniquement pour produits solides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b; en complément ou en
@@ -43569,43 +44086,43 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-247
+251
 
-120
+110
 
-’’
+''
 
-’’
+''
 
-’’
-
-124
-
-’’
+''
 
 122
 
-’’
+''
+
+120
+
+''
 
 No E
 
@@ -43613,17 +44130,17 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
-
-Ponceau 4R
-
-’’
+''
 
 Azorubine
 
-’’
+''
 
 Cochenille
+
+''
+
+Jaune orangé S
 
 Additif
 
@@ -43641,10 +44158,6 @@ Additif
 
 Quantité maximale
 
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b; en complément ou en
@@ -43680,73 +44193,63 @@ Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+252
 
-’’
+124
 
-248
+''
 
-129
+''
 
-’’
-
-’’
-
-133
-
-’’
-
-132
-
-’’
+''
 
 131
 
-’’
+''
+
+129
+
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Bleu brillant FCF
-
-’’
-
-Indigotine
-
-’’
+''
 
 Bleu patenté V
 
-’’
+''
 
 Rouge allura AC
+
+''
+
+Ponceau 4R
 
 Additif
 
 Denrées alimentaires et divers objets usuels
-
-100 mg/kg
 
 300 mg/kg
 
@@ -43792,67 +44295,48 @@ uniquement pour produits solides; seul ou somme de E 100,
 155, 160d, 160e, 160f et 161b; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-249
+253
 
-’’
+132
 
-’’
+''
 
-’’
+''
 
-’’
-
-150b
-150c
-150d
-151
-
-150a
-
-’’
+''
 
 142
 
@@ -43860,13 +44344,168 @@ Remarques
 
 140
 
+''
+
+133
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+''
+
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
+Chlorophylles, chlorophyllines
+
+''
+
+Bleu brillant FCF
+
+''
+
+Indigotine
+
+Additif
+
+300 mg/kg
+
+100 mg/kg
+
+BPF
+
+BPF
+
+300 mg/kg
+
+100 mg/kg
+
+300 mg/kg
+
+100 mg/kg
+
+Quantité maximale
+
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+
+Remarques
+
+817.022.31
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+254
+
+150a
+
+''
+
+''
+
+160c
+
+160a
+
+''
+
+155
+
+153
+
+''
+
+150b
+150c
+150d
+151
+
+No E
+
+Chiffre Denrée alimentaire
+
+Extrait de paprika, capsanthéine,
+capsorubine
+
+Carotènes
+
+''
+
+Brun HT
+
+Charbon végétal
+
+''
 
 Caramel de sulfite caustique
 Caramel ammoniacal
@@ -43875,153 +44514,13 @@ Noir brillant BN
 
 Caramel ordinaire
 
-’’
-
-Complexes cuivriques de chlorophylles
-et de chlorophyllines
-Vert S
-
-Chlorophylles, chlorophyllines
-
-’’
-
-Additif
-
-300 mg/kg
-
-BPF
-BPF
-BPF
-100 mg/kg
-
-BPF
-
-300 mg/kg
-
-100 mg/kg
-
-BPF
-
-BPF
-
-300 mg/kg
-
-Quantité maximale
-
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-’’
-’’
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-
-ordinaires comparables
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-250
-
-153
-
-’’
-
-’’
-
-160e
-
-’’
-
-160d
-
-160c
-
-160a
-
-’’
-
-155
-
-No E
-
-Chiffre Denrée alimentaire
-
-Apocaroténale
-
-’’
-
-Extrait de paprika, capsanthéine,
-capsorubine
-Lycopène
-
-Carotènes
-
-’’
-
-Brun HT
-
-Charbon végétal
-
 Additif
 
 Denrées alimentaires et divers objets usuels
 
-100 mg/kg
+BPF
+
+BPF
 
 300 mg/kg
 
@@ -44029,35 +44528,22 @@ Denrées alimentaires et divers objets usuels
 
 BPF
 
-BPF
-
 300 mg/kg
 
+BPF
+BPF
+BPF
 100 mg/kg
 
 BPF
 
 Quantité maximale
 
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-
-ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
+''
+''
+''
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b; en complément ou en
@@ -44070,70 +44556,61 @@ dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+255
 
-’’
+160d
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-
-’’
-
-251
-
-’’
-
-’’
-
-’’
-
-172
-
-171
-
-163
-170
-
-162
-
-’’
-
-161b
-
-’’
+''
 
 160f
+
+''
+
+160e
+
+''
 
 No E
 
@@ -44141,36 +44618,20 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Oxydes et hydroxydes de fer
-
-Dioxyde de titane
-
-Anthocyanes
-Carbonate de calcium
-
-Rouge de bettrave
-
-’’
-
-Lutéine
-
-’’
+''
 
 Ester de l’acide apocaroténoïque
 
-’’
+''
+
+Apocaroténale
+
+''
+
+Lycopène
 
 Additif
 
-BPF
-
-BPF
-
-BPF
-BPF
-
-BPF
-
 300 mg/kg
 
 100 mg/kg
@@ -44180,18 +44641,11 @@ BPF
 100 mg/kg
 
 300 mg/kg
+
+100 mg/kg
 
 Quantité maximale
 
-en complément aux additifs admis pour les denrées alimentaires ordinaires
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b; en complément ou en
@@ -44212,120 +44666,288 @@ uniquement pour produits solides; seul ou somme de E 100,
 155, 160d, 160e, 160f et 161b; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-’’
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+256
 
-’’
+161b
 
-’’
+''
 
-’’
+''
 
-252
+''
+
+951
+
+''
 
 420
 421
 950
 
-’’
-’’
-’’
+172
 
-’’
-’’
-’’
+163
+170
+171
 
-’’
+162
 
-955
-
-’’
-
-954
-
-953
-
-’’
-
-952
-
-’’
-
-951
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
-
-Sucralose
-
-’’
-
-Saccharine
-
-Isomalt
-
-’’
-
-Cyclamate
-
-’’
+''
 
 Aspartame
 
-’’
+600 mg/l
+
+2 g/kg
+
+350 mg/l
+
+BPF
+BPF
+500 mg/kg
 
 Sorbitol, sirop de sorbitol
 Mannitol
 Acésulfame K
 
+''
+
+BPF
+
+BPF
+BPF
+BPF
+
+BPF
+
+300 mg/kg
+
+100 mg/kg
+
+Quantité maximale
+
+Oxydes et hydroxydes de fer
+
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+
+Rouge de betterave
+
+''
+
+Lutéine
+
 Additif
 
 Denrées alimentaires et divers objets usuels
+
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+''
+en complément aux additifs admis pour les denrées alimentaires ordinaires
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+''
+uniquement pour produits solides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits liquides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits liquides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+''
+
+257
+
+952
+
+''
+
+''
+
+966
+967
+
+965
+
+962
+''
+
+''
+
+959
+
+''
+
+955
+
+''
+
+954
+
+953
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Lactitol
+Xylitol
+
+Maltitol, sirop de maltitol
+
+Sel d’aspartame-acésulfame
+''
+
+BPF
+BPF
+
+BPF
+
+350 mg/l
+350 mg/kg
+
+50 mg/l
+
+100 mg/kg
+
+Néohespéridine DC
+
+''
 
 240 mg/l
 
@@ -44341,222 +44963,21 @@ BPF
 
 500 mg/kg
 
-600 mg/l
-
-2 g/kg
-
-350 mg/l
-
-BPF
-BPF
-500 mg/kg
-
 Quantité maximale
 
-’’
-’’
-uniquement pour produits solides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits liquides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits solides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits liquides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits solides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits liquides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-uniquement pour produits solides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits liquides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits solides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour produits liquides; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
+''
 
-Remarques
+Sucralose
 
-817.022.31
+''
 
-’’
+Saccharine
 
-’’
-’’
+Isomalt
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Aliments contenant de
-l’extrait de malt
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-40.08
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-253
-
-’’
-’’
-
-959
-
-’’
-
-’’
-
-162
-163
-
-150a
-150b
-150c
-150d
-153
-160a
-160c
-
-140
-141
-
-966
-967
-968
-–
-–
-–
-–
-101
-
-965
-
-962
-’’
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-BPF
-
-BPF
-
-350 mg/l
-350 mg/kg
-
-50 mg/l
-
-100 mg/kg
-
-Quantité maximale
-
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Caramel ordinaire
-BPF
-Caramel de sulfite caustique
-BPF
-Caramel ammoniacal
-BPF
-Caramel au sulfite d’ammonium
-BPF
-Charbon végétal
-BPF
-Carotènes
-BPF
-Extrait de paprika, capsanthéine,
-BPF
-capsorubine
-Rouge de bettrave
-BPF
-Anthocyanes
-BPF
-
-Lactitol
-Xylitol
-Erythritol
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Ethylvanilline
-Riboflavines
-
-Maltitol, sirop de maltitol
-
-Sel d’aspartame-acésulfame
-’’
-
-’’
-
-Néohespéridine DC
+Cyclamate
 
 Additif
 
@@ -44566,134 +44987,472 @@ ordinaires comparables
 uniquement pour produits liquides; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-’’
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+uniquement pour produits solides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits liquides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits liquides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits solides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour produits liquides; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+''
 uniquement pour produits solides; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-Compléments
-alimentaires
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+258
 
-’’
+150a
+150b
+150c
+150d
+153
+160a
+160c
 
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-40.09
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-254
-
-170
-171
-172
-200
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-
-110
-
-’’
-
-104
-
-’’
-
-101
-102
-
-’’
+''
+''
+''
+''
+''
+''
+''
 
 202
 203
 –
 –
 –
+
+162
+163
+170
+171
+172
+200
+
+140
+141
+
+40.08 Aliments contenant de
+l’extrait de malt
+''
+''
+''
+''
+
+101
+
+968
 –
 –
-100
+–
+–
+–
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Jaune orangé S
-
-’’
-
-Jaune de quinoléine
-
-’’
-
-Riboflavines
-Tartrazine
-
-’’
+Quantité maximale
 
 Sorbate de potassium
 Sorbate de calcium
 tous les additifs selon annexe 3
 Préparations aromatisantes
 Arômes naturels
+
+BPF
+BPF
+
+3 g/l
+3 g/l
+
+BPF
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles et BPF
+de chlorophyllines
+Caramel ordinaire
+BPF
+BPF
+Caramel de sulfite caustique
+Caramel ammoniacal
+BPF
+Caramel au sulfite d’ammonium
+BPF
+BPF
+Charbon végétal
+Carotènes
+BPF
+BPF
+Extrait de paprika, capsanthéine,
+capsorubine
+Rouge de betterave
+BPF
+Anthocyanes
+BPF
+Carbonate de calcium
+BPF
+BPF
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+BPF
+Acide sorbique
+3 g/l
+
+Erythritol
+BPF
+Préparations aromatisantes
+BPF
+Arômes naturels
+BPF
+Arômes id. aux naturels
+BPF
+Ethylvanilline
+100 mg/kg
+Additifs identiques à ceux admis pour les
+denrées alimentaires ordinaires comparables, à l’exception des additifs énumérés
+au présent chiffre
+Riboflavines
+BPF
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour produits liquides; seul ou somme de E 200,
+202 et 203; exprimée en acide libre
+''
+''
+
+''
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+259
+
+–
+–
+100
+
+''
+''
+''
+40.09 Compléments
+alimentaires
+
+''
+
+120
+
+''
+
+110
+
+''
+
+104
+
+''
+
+101
+102
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+Cochenille
+
+''
+
+Jaune orangé S
+
+''
+
+Jaune de quinoléine
+
+''
+
+Riboflavines
+Tartrazine
+
+''
+
 Arômes id. aux naturels
 Ethylvanilline
 Curcumine
 
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
+Additif
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+BPF
+100 mg/l
+
+300 mg/kg
+
+BPF
+100 mg/kg
+100 mg/l
+
+Quantité maximale
+
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+260
+
+122
+
+''
+
+''
+
+133
+
+''
+
+132
+
+''
+
+131
+
+''
+
+129
+
+''
+
+124
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Bleu brillant FCF
+
+''
+
+Indigotine
+
+''
+
+Bleu patenté V
+
+''
+
+Rouge allura AC
+
+''
+
+Ponceau 4R
+
+''
+
+Azorubine
 
 Additif
 
@@ -44707,24 +45466,19 @@ Denrées alimentaires et divers objets usuels
 
 300 mg/kg
 
-BPF
 100 mg/l
 
 300 mg/kg
 
-BPF
-BPF
-BPF
-100 mg/kg
 100 mg/l
 
-3 g/l
-3 g/l
+300 mg/kg
 
-BPF
-BPF
-BPF
-3 g/l
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
 
 Quantité maximale
 
@@ -44743,250 +45497,92 @@ uniquement pour produits solides; seul ou somme de E 100,
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
-
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour produits solides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
-
-uniquement pour produits liquides; seul ou somme de E 200,
-202 et 203; exprimée en acide libre
-’’
-’’
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+261
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+160a
+160c
 
-’’
-
-255
-
-’’
-
-’’
-
-’’
-
-132
-
-’’
-
-131
-
-’’
-
-129
-
-’’
-
-124
-
-’’
-
-122
-
-’’
-
-120
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-Indigotine
-
-’’
-
-Bleu patenté V
-
-’’
-
-Rouge allura AC
-
-’’
-
-Ponceau 4R
-
-’’
-
-Azorubine
-
-’’
-
-Cochenille
-
-’’
-
-Additif
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-Quantité maximale
-
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-
-256
-
-’’
-
-’’
-
-’’
+''
 
 153
 155
 
-’’
+''
 
 150a
 150b
@@ -44994,185 +45590,12 @@ Remarques
 150d
 151
 
-’’
+''
 
 142
 
 140
 141
-
-’’
-
-133
-
-No E
-
-Chiffre Denrée alimentaire
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-Quantité maximale
-
-Charbon végétal
-Brun HT
-
-’’
-
-Caramel ordinaire
-Caramel de sulfite caustique
-Caramel ammoniacal
-Caramel au sulfite d’ammonium
-Noir brillant BN
-
-’’
-
-BPF
-100 mg/l
-
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-100 mg/l
-
-300 mg/kg
-
-Chlorophylles, chlorophyllines
-BPF
-Complexes cuivriques de chlorophylles et BPF
-de chlorophyllines
-Vert S
-100 mg/l
-
-’’
-
-Bleu brillant FCF
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-
-Remarques
-
-817.022.31
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-257
-
-’’
-
-’’
-
-’’
-
-162
-163
-170
-171
-
-’’
-
-161b
-
-’’
-
-160f
-
-’’
-
-160e
-
-’’
-
-160d
-
-160a
-160c
 
 No E
 
@@ -45180,80 +45603,75 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-
-’’
-
-Lutéine
-
-’’
-
-Ester de l’acide apocaroténoïque
-
-’’
-
-Apocaroténale
-
-’’
-
 Carotènes
 Extrait de paprika, capsanthéine,
 capsorubine
-Lycopène
 
-’’
+''
 
-Additif
+Charbon végétal
+Brun HT
+
+''
+
+Caramel ordinaire
+Caramel de sulfite caustique
+Caramel ammoniacal
+Caramel au sulfite d’ammonium
+Noir brillant BN
+
+''
 
 BPF
 BPF
+
+Chlorophylles, chlorophyllines
+Complexes cuivriques de chlorophylles
+et de chlorophyllines
+Vert S
+
 BPF
 BPF
 
 300 mg/kg
 
+BPF
 100 mg/l
 
 300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
 
 BPF
 BPF
+BPF
+BPF
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
 
 300 mg/kg
 
 Quantité maximale
 
+''
+
+Additif
+
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour produits solides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
+
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
 uniquement pour produits solides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
-uniquement pour produits liquides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
-uniquement pour produits solides; seul ou somme de E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f et 161b
+
 uniquement pour produits liquides; seul ou somme de E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f et 161b
@@ -45269,92 +45687,216 @@ Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
 
-258
+''
+''
+''
 
-172
-200
+''
 
-’’
-’’
+''
 
-’’
-’’
+''
 
-436
-450
+''
 
-435
+''
 
-433
-434
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+262
+
+160d
+
+''
+
+''
 
 202
 203
 210
+
+162
+163
+170
+171
+172
+200
+
+''
+
+161b
+
+''
+
+160f
+
+''
+
+160e
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+2 g/l
+2 g/l
+2 g/l
+
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/l
+
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+
+Sorbate de potassium
+Sorbate de calcium
+Acide benzoïque
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+Quantité maximale
+
+''
+
+Lutéine
+
+''
+
+Ester de l’acide apocaroténoïque
+
+''
+
+Apocaroténale
+
+''
+
+Lycopène
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+uniquement pour produits liquides; seul ou somme de E 200,
+202, 203, 210, 211, 212 et 213; exprimée en acide libre
+''
+''
+''
+
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits liquides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+uniquement pour produits solides; seul ou somme de E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f et 161b
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+263
+
 211
 212
 213
@@ -45376,174 +45918,157 @@ Remarques
 426
 432
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+450
+451
+452
+468
+
+436
+
+435
+
+434
+
+433
+
 No E
 
 Chiffre Denrée alimentaire
 
-BPF
-2 g/l
+Ordonnance sur les additifs
 
-Quantité maximale
-
-Sorbate de potassium
-2 g/l
-Sorbate de calcium
-2 g/l
-Acide benzoïque
-2 g/l
 Benzoate de sodium
-2 g/l
 Benzoate de potassium
-2 g/l
 Benzoate de calcium
-2 g/l
 Gallate de propyle
-400 mg/kg
 Gallate d’octyle
-400 mg/kg
 Gallate de dodécyle
-400 mg/kg
-butylhydroquinone tertiaire
-400 mg/kg
+Butylhydroquinone tertiaire
 Butylhydoxyanisol
-400 mg/kg
 Butylhydroxytoluène
-400 mg/kg
 Acide orthophosphorique
-BPF
 Phosphates de sodium
-BPF
 Phosphates de potassium
-BPF
 Phosphates de calcium
-BPF
 Phosphates de magnésium
-BPF
 Alginate de propane-1,2-diol
-1 g/kg
 Gomme karaya
-BPF
 Sorbitol, sirop de sorbitol
-BPF
 Mannitol
-BPF
 Hémicellulose de soja
-1.5 g/kg
 Monolaurate de polyoxyéthylène
-BPF
 sorbitane
-Monooléate de polyoxyéthylène sorbitane BPF
+Monooléate de polyoxyéthylène
+sorbitane
 Monopalmitate de polyoxyéthylène
-BPF
 sorbitane
 Monostéarate de polyoxyéthylène
-BPF
 sorbitane
-Tristéarate de polyoxyéthylène sorbitane BPF
+Tristéarate de polyoxyéthylène
+sorbitane
 Diphosphates
-BPF
-
-Oxydes et hydroxydes de fer
-Acide sorbique
+Triphosphates
+Polyphosphates
+Carboxyméthylcellulose de sodium
+réticulée
 
 Additif
 
-Denrées alimentaires et divers objets usuels
+BPF
+BPF
+BPF
+30 g/kg
 
-uniquement pour produits liquides; seul ou somme de E 200,
-202, 203, 210, 211, 212 et 213; exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
+BPF
+
+BPF
+
+BPF
+
+BPF
+
+2 g/l
+2 g/l
+2 g/l
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+400 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+BPF
+BPF
+BPF
+1.5 g/kg
+BPF
+
+Quantité maximale
+
+uniquement pour produits solides
+
+''
+''
+''
 seul ou somme de E 310, 311, 312, 319, 320 et 321
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-259
-
-451
-452
-468
-
-’’
-’’
-’’
-
-’’
-’’
-’’
+264
 
 473
 474
@@ -45566,26 +46091,94 @@ Remarques
 903
 904
 950
-’’
-’’
+''
+''
 951
-’’
-’’
+''
+''
 952
-’’
-’’
+''
+''
 953
+954
+''
+''
+955
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Triphosphates
-Polyphosphates
-Carboxyméthylcellulose de sodium
-réticulée
 Sucroesters d’acides gras
 Sucroglycérides
 Esters polyglycériques d’acides gras
@@ -45607,17 +46200,23 @@ Cire de candelilla
 Cire de carnauba
 Shellac
 Acésulfame K
-’’
-’’
+''
+''
 Aspartame
-’’
-’’
+''
+''
 Cyclamate
-’’
-’’
+''
+''
 Isomalt
+Saccharine
+''
+''
+Sucralose
 
 Additif
+
+Denrées alimentaires et divers objets usuels
 
 BPF
 BPF
@@ -45649,148 +46248,80 @@ BPF
 500 mg/kg
 400 mg/l
 BPF
-
-BPF
-BPF
-30 g/kg
+1.2 g/kg
+500 mg/kg
+80 mg/l
+2.4 g/kg
 
 Quantité maximale
 
-uniquement comme agent d’enrobage
-’’
-’’
 uniquement pour sirop et comprimés à mâcher
 uniquement pour produits solides
 uniquement pour produits liquides
 uniquement pour sirop et comprimés à mâcher
-uniquement pour produits solides
-uniquement pour produits liquides
-uniquement pour sirop et comprimés à mâcher
-uniquement pour produits solides
-uniquement pour produits liquides
 
+uniquement comme agent d’enrobage
+''
+''
+uniquement pour sirop et comprimés à mâcher
 uniquement pour produits solides
+uniquement pour produits liquides
+uniquement pour sirop et comprimés à mâcher
+uniquement pour produits solides
+uniquement pour produits liquides
+uniquement pour sirop et comprimés à mâcher
+uniquement pour produits solides
+uniquement pour produits liquides
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
+265
+
+40.11 Aliments diététiques à
+des fins médicales
+spéciales (sans produits
+pour nourrissons et
+enfants en bas âge)
+
+''
+
+100
+
+Additifs identiques à ceux admis
+pour les limonades
+Curcumine
+
+–
+
+''
+''
+''
+''
+''
+''
 Boissons spéciales
 contenant de la caféine
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 40.10
 
-260
-
-954
-’’
-’’
-955
-’’
-’’
-957
-959
-’’
-’’
-962
-’’
-’’
-965
-966
-967
-968
-1201
-1202
-1204
-1452
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-1521
-–
-–
-–
-–
-–
-
-No E
-
-Chiffre Denrée alimentaire
-
-Polyéthyleneglycol
-tous les additifs selon annexe 3
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
-Ethylvanilline
-
-Saccharine
-’’
-’’
-Sucralose
-’’
-’’
+''
+''
 Thaumatine
 Néohespéridine DC
-’’
-’’
+''
+''
 Sel d’aspartame-acésulfame
-’’
-’’
+''
+''
 Maltitol, sirop de maltitol
 Lactitol
 Xylitol
@@ -45801,21 +46332,94 @@ Pullulan
 Octénylesuccinate d’amidon et
 d’aluminium
 
+Polyéthyleneglycol
+tous les additifs selon annexe 3
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Ethylvanilline
+Arômes artificiels
+
+''
+''
+957
+959
+''
+''
+962
+''
+''
+965
+966
+967
+968
+1201
+1202
+1204
+1452
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
 Additif
 
-Denrées alimentaires et divers objets usuels
+1521
+–
+–
+–
+–
+–
+–
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+50 mg/kg
 
 BPF
 BPF
 BPF
 100 mg/kg
+BPF
 
 70 g/kg
 
-1.2 g/kg
-500 mg/kg
-80 mg/l
-2.4 g/kg
 800 mg/kg
 240 mg/l
 400 mg/kg
@@ -45836,24 +46440,20 @@ BPF
 
 Quantité maximale
 
-sont admis les mêmes additifs que pour les limonades et en
-plus les arômes artificiels
+seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
 
 uniquement pour comprimés ou dragées
-’’
+''
 uniquement pour gélules, comprimés ou dragées
 uniquement pour préparations de vitamines encapsulées dans
 les compléments alimentaires; rapportée au complément
 alimentaire
 
-uniquement pour sirop et comprimés à mâcher
 uniquement pour produits solides
 uniquement pour produits liquides
 uniquement pour sirop et comprimés à mâcher
-uniquement pour produits solides
-uniquement pour produits liquides
-uniquement pour sirop et comprimés à mâcher
-’’
+''
 uniquement pour produits solides
 uniquement pour produits liquides
 uniquement pour sirop et comprimés à mâcher
@@ -45864,61 +46464,86 @@ Remarques
 
 817.022.31
 
-No E
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
 
-’’
-’’
+''
+''
 
-’’
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
+''
 
-261
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+
+''
+
+''
+''
+''
+
+266
+
+101
+102
+
+''
+''
+
+''
+''
+
+160e
+160f
+161b
+
+160d
 
 160a
 160c
@@ -45946,24 +46571,18 @@ No E
 140
 141
 
-40.11 Aliments diététiques à
-100
-des fins médicales spéciales (sans produits pour
-nourrissons et enfants en
-bas âge)
-’’
-’’
-101
-’’
-’’
-102
+No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+Apocaroténale
+Ester de l’acide apocaroténoïque
+Lutéine
 
 Carotènes
 Extrait de paprika, capsanthéine,
+capsorubine
+Lycopène
 
 Charbon végétal
 Brun HT
@@ -45974,20 +46593,6 @@ Caramel ammoniacal
 Caramel au sulfite d’ammonium
 Noir brillant BN
 
-BPF
-BPF
-
-BPF
-50 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-50 mg/kg
-
-50 mg/kg
-
 50 mg/kg
 50 mg/kg
 50 mg/kg
@@ -45999,12 +46604,6 @@ BPF
 50 mg/kg
 BPF
 BPF
-
-BPF
-50 mg/kg
-
-Riboflavines
-Tartrazine
 
 Jaune de quinoléine
 Jaune orangé S
@@ -46021,15 +46620,42 @@ et de chlorophyllines
 Vert S
 
 50 mg/kg
+50 mg/kg
+50 mg/kg
+
+50 mg/kg
+
+BPF
+BPF
+
+BPF
+50 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+50 mg/kg
+
+50 mg/kg
+
+BPF
+50 mg/kg
 
 Quantité maximale
 
-Curcumine
+Riboflavines
+Tartrazine
 
 Additif
 
+Denrées alimentaires et divers objets usuels
+
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
@@ -46039,92 +46665,108 @@ seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
 
 seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
+''
+''
+''
+''
+''
+''
+''
 
-’’
+''
 
-262
+''
 
-160d
+''
 
-’’
+''
 
-’’
+''
+''
+
+267
+
+162
+163
+170
+171
+172
+200
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+451
+452
+
+450
+
+436
 
 435
 
@@ -46147,19 +46789,14 @@ Remarques
 213
 338
 
-160e
-160f
-161b
-162
-163
-170
-171
-172
-200
-
 No E
 
 Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+Triphosphates
+Polyphosphates
 
 Phosphates de sodium
 Phosphates de potassium
@@ -46174,6 +46811,9 @@ Monopalmitate de polyoxyéthylène
 sorbitane
 Monostéarate de polyoxyéthylène
 sorbitane
+Tristéarate de polyoxyéthylène
+sorbitane
+Diphosphates
 
 Sorbate de potassium
 Sorbate de calcium
@@ -46182,6 +46822,22 @@ Benzoate de sodium
 Benzoate de potassium
 Benzoate de calcium
 Acide orthophosphorique
+
+Rouge de betterave
+Anthocyanes
+Carbonate de calcium
+Dioxyde de titane
+Oxydes et hydroxydes de fer
+Acide sorbique
+
+Additif
+
+5 g/kg
+5 g/kg
+
+5 g/kg
+
+1 g/kg
 
 1 g/kg
 
@@ -46204,9 +46860,6 @@ BPF
 1.5 g/kg
 5 g/kg
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
 BPF
 BPF
 BPF
@@ -46214,172 +46867,135 @@ BPF
 BPF
 1.5 g/kg
 
-50 mg/kg
-
-capsorubine
-Lycopène
-
-Apocaroténale
-Ester de l’acide apocaroténoïque
-Lutéine
-Rouge de bettrave
-Anthocyanes
-Carbonate de calcium
-Dioxyde de titane
-Oxydes et hydroxydes de fer
-Acide sorbique
-
 Quantité maximale
 
-Additif
+seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
+452; exprimée en P2O5
+''
+''
 
-Denrées alimentaires et divers objets usuels
+''
 
-’’
+''
 
-’’
+''
 
 seul ou somme de E 432, 433, 434, 435 et 436
 
 seul ou somme de E 200, 202, 203, 210, 211, 212 et 213;
 exprimée en acide libre
-’’
-’’
-’’
-’’
-’’
-’’
+''
+''
+''
+''
+''
+''
 seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
 452; exprimée en P2O5
-’’
-’’
-’’
-’’
-
-seul ou somme de E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f et 161b
-’’
-’’
-’’
+''
+''
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+268
 
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-’’
-
-263
-
-436
-
-’’
-
-’’
-
-451
-452
-473
-474
-475
-477
-481
-482
-491
-492
-493
-494
-495
-950
-951
-952
-953
-954
-955
-959
-962
-965
-966
-967
-968
-–
-–
-–
-–
-
-450
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+40.12
 
 No E
 
+''
+473
+''
+474
+''
+475
+''
+477
+''
+481
+''
+482
+''
+491
+''
+492
+''
+493
+''
+494
+''
+495
+''
+950
+''
+951
+''
+952
+''
+953
+''
+954
+''
+955
+''
+959
+''
+962
+''
+965
+''
+966
+''
+967
+''
+968
+''
+–
+–
+''
+''
+–
+''
+–
+401
+Aliments diététiques
+destinés à des fins médicales spéciales pour
+nourrissons et enfants en
+bas âge
+
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-Quantité maximale
-
-Triphosphates
-Polyphosphates
 Sucroesters d’acides gras
 Sucroglycérides
 Esters polyglycériques d’acides gras
@@ -46407,15 +47023,17 @@ tous les additifs selon annexe 3
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
+Alginate de sodium
 
-Diphosphates
+Additif
+
+Denrées alimentaires et divers objets usuels
 
 BPF
 BPF
 BPF
+1 g/l
 
-5 g/kg
-5 g/kg
 5 g/kg
 5 g/kg
 5 g/kg
@@ -46440,72 +47058,80 @@ BPF
 BPF
 BPF
 
-5 g/kg
+Quantité maximale
 
-Tristéarate de polyoxyéthylène sorbitane 1 g/kg
-
-Additif
+uniquement pour produits spéciaux à composition adaptée,
+requis pour traiter des troubles métaboliques et pour une
+alimentation par sonde gastrique (à partir de 4 mois)
 
 seul ou somme de E 481 et 482
-’’
+''
 seul ou somme de E 491, 492, 493, 494 et 495
-’’
-’’
-’’
-’’
+''
+''
+''
+''
 
-seul ou somme de E 338, 339, 340, 341, 343, 450, 451 et
-452; exprimée en P2O5
-’’
-’’
 seul ou somme de E 473 et 474
-’’
-
-’’
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-264
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+
+269
+
+405
+
+''
+
+''
 
 1450
 
 473
 
-’’
+''
 
 472c
 
@@ -46519,28 +47145,21 @@ Remarques
 
 412
 
-5 g/l
+410
 
-10 g/l
+No E
 
-10 g/l
+Chiffre Denrée alimentaire
 
-1.2 g/l
-
-10 g/l
+Ordonnance sur les additifs
 
 Octényle succinate d’amidon sodique
 
 Sucroesters d’acides gras
 
-20 g/l
-
-120 mg/l
-
-Esters citriques des mono- et diglycérides 7 g/l
-d’acides gras
-’’
-9 g/l
+Esters citriques des mono- et
+diglycérides d’acides gras
+''
 
 Mono- et diglycérides d’acides gras
 
@@ -46552,46 +47171,35 @@ Gomme xanthane
 
 Farine de graines de guar
 
-’’
-
-’’
-
-10 g/l
-
 Farine de graines de caroube
-
-’’
-
-’’
-
-410
-
-200 mg/l
 
 Alginate de propane-1,2-diol
 
-Quantité maximale
-
-1 g/l
-
 Additif
 
-Alginate de sodium
+20 g/l
 
-No E
+120 mg/l
 
-40.12 Aliments diététiques
-401
-destinés à des fins médicales spéciales pour
-nourrissons et enfants en
-bas âge
-’’
-’’
-405
+9 g/l
 
-Chiffre Denrée alimentaire
+7 g/l
 
-Denrées alimentaires et divers objets usuels
+5 g/l
+
+10 g/l
+
+10 g/l
+
+1.2 g/l
+
+10 g/l
+
+10 g/l
+
+200 mg/l
+
+Quantité maximale
 
 uniquement dans le cadre de régimes spéciaux destinés à des
 enfants en bas âge, souffrant d’une intolérance au lait de
@@ -46619,50 +47227,52 @@ hydrolysées, des peptides et des acides aminés.
 uniquement pour préparations pour nourrisssons et
 préparations de suite
 
-uniquement pour produits spéciaux à composition adaptée,
-requis pour traiter des troubles métaboliques et pour une
-alimentation par sonde gastrique (à partir de 4 mois)
-
 Remarques
 
 817.022.31
 
-’’
-’’
-’’
-’’
+''
 
-’’
-’’
-’’
-’’
+–
 
-265
+No E
 
-’’
-’’
-’’
-’’
+Additif
 
-’’
-’’
-’’
-’’
+Quantité maximale
 
-281
-282
-283
-420
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+
+270
+
+''
+
+''
 
 211
 212
 213
 280
 
-Propionate de sodium
-Propionate de calcium
-Propionate de potassium
-Sorbitol, sirop de sorbitol
+202
+203
+210
 
 Benzoate de sodium
 Benzoate de potassium
@@ -46673,88 +47283,57 @@ Sorbate de potassium
 Sorbate de calcium
 Acide benzoïque
 
-’’
-’’
-’’
+500 mg/kg
+500 mg/kg
+500 mg/kg
+2 g/kg
 
-’’
-’’
-’’
+1 g/kg
+1 g/kg
+500 mg/kg
 
-202
-203
-210
-
-Levure alimentaire
+Additifs identiques à ceux admis pour les
+préparations pour nourrissons, préparations de suite, préparations à base de
+céréales ou autres aliments pour nourrissons et enfants en bas âge, à l’exception
+des additifs énumérés au présent chiffre
 –
 tous les additifs selon annexe 3
-Microalgues
+40.13 Levure alimentaire
+40.14 Microalgues
 –
 tous les additifs selon annexe 3
+41
 Aliments à valeur énergétique réduite ou faible
-Aliments à valeur énergé- 200
+41.01 Aliments à valeur énergé- 200
 Acide sorbique
+1 g/kg
 tique réduite ou faible
 
-40.13
-40.14
-41
-41.01
-
-Additif
-
-’’
-
-No E
-
-’’
+''
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-2 g/kg
-2 g/kg
-2 g/kg
-BPF
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-2 g/kg
-
-1 g/kg
-1 g/kg
-500 mg/kg
-
-1 g/kg
-
-Quantité maximale
+Denrées alimentaires et divers objets usuels
 
 uniquement pour confitures, gelées, marmelades et produits à
 tartiner à base de fruits; seul ou somme de E 200, 202, 203,
 210, 211, 212 et 213; exprimée en acide libre;
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
+''
+''
 uniquement pour confitures, gelées, marmelades et produits à
 tartiner à base de fruits; seul ou somme de E 210, 211, 212 et
 213; exprimée en acide libre; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-’’
-’’
-’’
+''
+''
+''
 uniquement pour pain; seul ou somme de E 280, 281, 282 et
 283; exprimée en acide libre; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
-’’
-’’
-’’
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
 
 les dispositions relatives aux additifs sont les mêmes que
 pour les préparations pour nourrissons, les préparations de
@@ -46767,104 +47346,95 @@ Remarques
 
 817.022.31
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+271
 
-’’
+281
+282
+283
+420
 
-’’
+''
+''
+''
+''
 
-’’
-’’
+''
+''
+''
+''
 
-266
+''
+
+''
+
+''
+
+''
+
+''
+
+''
 
 421
-
-’’
-
-’’
-
-951
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
 950
 
 No E
 
 Chiffre Denrée alimentaire
 
-Aspartame
-’’
+Ordonnance sur les additifs
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-Acésulfame K
+''
 
 Mannitol
+Acésulfame K
+
+Propionate de sodium
+Propionate de calcium
+Propionate de potassium
+Sorbitol, sirop de sorbitol
 
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-25 mg/l
-2 g/kg
-
-25 mg/l
 
 110 mg/l
 
@@ -46878,12 +47448,22 @@ Denrées alimentaires et divers objets usuels
 
 1.2 g/kg
 
+BPF
 350 mg/l
 
+2 g/kg
+2 g/kg
+2 g/kg
 BPF
 
 Quantité maximale
 
+''
+''
+''
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
 uniquement pour boissons sans alcool à base de jus de fruits,
 de lait, de produits laitiers ou d’eau aromatisée, boissons
 instantanées ou prêtes à consommer; en complément ou en
@@ -46910,103 +47490,96 @@ admis pour les denrées alimentaires ordinaires comparables
 uniquement pour soupes; en complément ou en dérogation
 aux additifs admis pour les denrées alimentaires ordinaires
 comparables
-uniquement pour bière; en complément ou en dérogation aux
-additifs admis pour les denrées alimentaires ordinaires
-comparables
-’’
-uniquement pour confiseries à base d’amidon, de cacao ou de
-
-’’
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-267
+272
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-’’
+''
 
 952
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+''
+
+951
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
-
-’’
-
-’’
-
-’’
+''
 
 Cyclamate
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+Aspartame
+''
+
+''
 
 Additif
 
-250 mg/l
-
-500 mg/kg
+Denrées alimentaires et divers objets usuels
 
 1 g/kg
 
@@ -47022,8 +47595,20 @@ Additif
 
 1.7 g/kg
 
+25 mg/l
+2 g/kg
+
+25 mg/l
+
 Quantité maximale
 
+uniquement pour bière; en complément ou en dérogation aux
+additifs admis pour les denrées alimentaires ordinaires
+comparables
+''
+uniquement pour confiseries à base d’amidon, de cacao ou de
+fruits secs; en complément ou en dérogation aux additifs
+admis pour les denrées alimentaires ordinaires comparables
 uniquement pour articles de petite boulangerie;
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
@@ -47050,103 +47635,92 @@ denrées alimentaires ordinaires comparables
 uniquement pou conserves de fruits, confitures, gelées,
 marmelades; en complément ou en dérogation aux additifs
 admis pour les denrées alimentaires ordinaires comparables
-uniquement pour produits à tartiner; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour boissons sans alcool à base de jus de fruits,
-
-fruits secs; en complément ou en dérogation aux additifs
-admis pour les denrées alimentaires ordinaires comparables
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-268
+273
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
-
-’’
+''
 
 954
 
 953
 
+''
+
+''
+
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Ordonnance sur les additifs
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
-
-’’
+''
 
 Saccharine
 
 Isomalt
 
-’’
+''
+
+''
+
+''
 
 Additif
-
-Denrées alimentaires et divers objets usuels
-
-80 mg/l
-
-100 mg/kg
 
 110 mg/l
 
@@ -47162,8 +47736,16 @@ BPF
 
 250 mg/kg
 
+250 mg/l
+
+500 mg/kg
+
 Quantité maximale
 
+uniquement pour produits à tartiner; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour boissons sans alcool à base de jus de fruits,
 de lait, de produits laitiers ou d’eau aromatisée, boissons
 instantanées ou prêtes à consommer; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
@@ -47190,98 +47772,76 @@ denrées alimentaires ordinaires comparables
 uniquement pour soupes; en complément ou en dérogation
 aux additifs admis pour les denrées alimentaires ordinaires
 comparables
-uniquement pour desserts, préparations à base de lait ou de
-produits laitiers, glace comestible, céréales pour le
-petit-déjeuner à teneur en fibres de plus de 15 % et contenant
-au moins 20 % de son; en complément ou en dérogation aux
-additifs admis pour les denrées alimentaires ordinaires
-comparables
-uniquement pour boissons sans alcool à base de jus de fruits,
-de lait, de produits laitiers ou d’eau aromatisée, boissons
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+274
 
-’’
+''
 
-269
+''
+
+''
+
+''
+
+''
+
+''
+
+''
 
 955
 
-’’
-
-’’
-
-959
-
-957
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+''
 
-Néohespéridine DC
+''
 
-Thaumatine
+''
 
-’’
-
-’’
-
-’’
-
-’’
-
-’’
+''
 
 Sucralose
 
+''
+
+''
+
 Additif
 
-50 mg/l
-
-50 mg/kg
-
-300 mg/kg
+Denrées alimentaires et divers objets usuels
 
 320 mg/kg
 
@@ -47293,8 +47853,20 @@ Additif
 
 1 g/kg
 
+80 mg/l
+
+100 mg/kg
+
 Quantité maximale
 
+uniquement pour desserts, préparations à base de lait ou de
+produits laitiers, glace comestible, céréales pour le
+petit-déjeuner à teneur en fibres de plus de 15 % et contenant
+au moins 20 % de son; en complément ou en dérogation aux
+additifs admis pour les denrées alimentaires ordinaires
+comparables
+uniquement pour boissons sans alcool à base de jus de fruits,
+de lait, de produits laitiers ou d’eau aromatisée, boissons
 instantanées ou prêtes à consommer; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
@@ -47317,6 +47889,93 @@ denrées alimentaires ordinaires comparables
 uniquement pour glace comestible; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+275
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+959
+
+957
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+''
+
+''
+
+''
+
+Néohespéridine DC
+
+Thaumatine
+
+''
+
+Additif
+
+30 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
+150 mg/kg
+
+50 mg/l
+
+50 mg/kg
+
+300 mg/kg
+
+Quantité maximale
+
 uniquement pour boissons sans alcool à base de jus de fruits,
 de lait, de produits laitiers ou d’eau aromatisée, boissons
 instantanées ou prêtes à consommer; en complément ou en
@@ -47329,103 +47988,6 @@ comparables
 uniquement pour boissons sans alcool à base de lait ou de
 produits laitiers, soupes; en complément ou en dérogation
 aux additifs admis pour les denrées alimentaires ordinaires
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-270
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-962
-
-’’
-
-’’
-
-’’
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-’’
-
-’’
-
-Sel d’aspartame-acésulfame
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-110 mg/l
-
-1 g/kg
-
-800 mg/kg
-
-10 mg/l
-
-30 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-150 mg/kg
-
-Quantité maximale
-
 comparables
 uniquement pour confiseries à base d’amidon, articles de
 petite boulangerie; en complément ou en dérogation aux
@@ -47445,6 +48007,128 @@ uniquement pour boissons sans alcool à base de jus de fruits
 ou d’eau aromatisée, boissons instantanées ou prêtes à
 consommer; en complément ou en dérogation aux additifs
 admis pour les denrées alimentaires ordinaires comparables
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+276
+
+''
+
+''
+
+''
+
+966
+967
+
+965
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+962
+
+No E
+
+Chiffre Denrée alimentaire
+
+Lactitol
+Xylitol
+
+Maltitol, sirop de maltitol
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Sel d’aspartame-acésulfame
+
+''
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+BPF
+BPF
+
+BPF
+
+25 mg/l
+
+500 mg/kg
+
+350 mg/kg
+
+350 mg/l
+
+110 mg/l
+
+1 g/kg
+
+800 mg/kg
+
+10 mg/l
+
+Quantité maximale
+
 uniquement pour bière; en complément ou en dérogation aux
 additifs admis pour les denrées alimentaires ordinaires
 comparables
@@ -47459,133 +48143,6 @@ tartiner; en complément ou en dérogation aux additifs admis
 pour les denrées alimentaires ordinaires comparables
 uniquement pour soupes; en complément ou en dérogation
 aux additifs admis pour les denrées alimentaires ordinaires
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-966
-Lactitol
-’’
-967
-Xylitol
-’’
-968
-Erythritol
-Aliments exempts de sucre et aliments non additionnés de sucre
-Aliments exempts de
-200
-Acide sorbique
-sucre et aliments non
-additionnés de sucre
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-42
-42.01
-
-’’
-
-’’
-
-271
-
-’’
-
-’’
-
-202
-
-’’
-
-965
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-Sorbate de potassium
-
-’’
-
-Maltitol, sirop de maltitol
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-Additif
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-BPF
-BPF
-BPF
-
-BPF
-
-25 mg/l
-
-500 mg/kg
-
-350 mg/kg
-
-350 mg/l
-
-Quantité maximale
-
-uniquement pour confitures, gelées, marmelades et produits à
-tartiner à base de fruits; seul ou somme de E 200, 202, 203,
-210, 211, 212 et 213; exprimée en acide libre; en
-complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-uniquement pour massepain et persipan; seul ou somme de
-E 200, 202 et 203; exprimée en acide libre; en complément
-ou en dérogation aux additifs admis pour les denrées alimentaires ordinaires comparables
-uniquement pour confitures, gelées, marmelades et produits à
-tartiner à base de fruits; seul ou somme de E 200, 202, 203,
-210, 211, 212 et 213; exprimée en acide libre; en
-
 comparables
 uniquement pour boissons sans alcool à base de jus de fruits,
 de lait, de produits laitiers ou d’eau aromatisée, boissons
@@ -47604,121 +48161,109 @@ additifs admis pour les denrées alimentaires ordinaires
 comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
+''
+''
 
 Remarques
 
 817.022.31
 
-’’
+968
+–
 
-’’
+''
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
-’’
-’’
+''
 
-’’
-’’
+''
 
-’’
+''
 
-’’
+Additif
 
-272
+Quantité maximale
 
-’’
+277
 
-’’
-
-’’
-
-’’
-
-950
-
-421
-927b
-
-212
-213
-420
-
-210
-
-’’
+''
 
 203
+
+''
+
+202
+
+''
+
+''
+
+Sorbate de calcium
+
+''
+
+Sorbate de potassium
+
+''
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+Erythritol
+BPF
+Additifs identiques à ceux admis pour les
+denrées alimentaires ordinaires comparables, à l’exception des additifs énumérés
+au présent chiffre
+42
+Aliments exempts de sucre et aliments non additionnés de sucre
+42.01 Aliments exempts de
+200
+Acide sorbique
+1 g/kg
+sucre et aliments non
+additionnés de sucre
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+Ordonnance sur les additifs
 
-Acésulfame K
-
-Mannitol
-Carbamide
-
-Benzoate de potassium
-Benzoate de calcium
-Sorbitol, sirop de sorbitol
-
-Acide benzoïque
-
-’’
-
-Sorbate de calcium
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-2 g/kg
-
-2.5 g/kg
-
-BPF
-30 g/kg
-
-500 mg/kg
-500 mg/kg
-BPF
-
-500 mg/kg
-
-1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-Quantité maximale
-
+uniquement pour confitures, gelées, marmelades et produits à
+tartiner à base de fruits; seul ou somme de E 200, 202, 203,
+210, 211, 212 et 213; exprimée en acide libre; en
+complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+uniquement pour massepain et persipan; seul ou somme de
+E 200, 202 et 203; exprimée en acide libre; en complément
+ou en dérogation aux additifs admis pour les denrées alimentaires ordinaires comparables
+uniquement pour confitures, gelées, marmelades et produits à
+tartiner à base de fruits; seul ou somme de E 200, 202, 203,
+210, 211, 212 et 213; exprimée en acide libre; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 uniquement pour massepain et persipan; seul ou somme de
@@ -47733,120 +48278,106 @@ uniquement pour massepain et persipan; seul ou somme de
 E 200, 202 et 203; exprimée en acide libre; en complément
 ou en dérogation aux additifs admis pour les denrées
 alimentaires ordinaires comparables
-uniquement pour confitures, gelées, marmelades et produits à
-tartiner à base de fruits; seul ou somme de E 210, 211, 212 et
-213; exprimée en acide libre; en complément ou en dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-’’
-’’
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-’’
-uniquement pour gomme à mâcher; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour micro-confiseries pour rafraîchir l’haleine;
-en complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-uniquement pour gomme à mâcher, cornets et gaufrettes pour
-glace; en complément ou en dérogation aux additifs
-admis pour les denrées alimentaires ordinaires comparables
+
+''
 
 Remarques
 
 817.022.31
 
-’’
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-273
+278
 
-’’
+210
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-951
+''
 
-’’
+''
 
-’’
+''
 
-’’
+950
 
-’’
+421
+927b
 
-’’
+212
+213
+420
 
 No E
 
 Chiffre Denrée alimentaire
 
-Ordonnance sur les additifs
+''
 
-’’
+''
 
-’’
+''
 
-Aspartame
+''
 
-’’
+''
 
-’’
+Acésulfame K
 
-’’
+Mannitol
+Carbamide
 
-’’
+Benzoate de potassium
+Benzoate de calcium
+Sorbitol, sirop de sorbitol
 
-’’
-
-’’
+Acide benzoïque
 
 Additif
 
-2 g/kg
-
-5.5 g/kg
-
-6 g/kg
-
-350 mg/l
-
-350 mg/kg
+Denrées alimentaires et divers objets usuels
 
 500 mg/kg
 
@@ -47856,8 +48387,39 @@ Additif
 
 1.2 g/kg
 
+2 g/kg
+
+2.5 g/kg
+
+BPF
+30 g/kg
+
+500 mg/kg
+500 mg/kg
+BPF
+
+500 mg/kg
+
 Quantité maximale
 
+uniquement pour confitures, gelées, marmelades et produits à
+tartiner à base de fruits; seul ou somme de E 210, 211, 212 et
+213; exprimée en acide libre; en complément ou en dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+''
+''
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+''
+uniquement pour gomme à mâcher; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour micro-confiseries pour rafraîchir l’haleine;
+en complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+uniquement pour gomme à mâcher, cornets et gaufrettes pour
+glace; en complément ou en dérogation aux additifs
+admis pour les denrées alimentaires ordinaires comparables
 uniquement pour céréales pour le petit-déjeuner à teneur en
 fibres de plus de 15 % et contenant au moins 20 % de son; en
 complément ou en dérogation aux additifs admis pour les
@@ -47871,6 +48433,103 @@ ordinaires comparables
 uniquement pour confiseries (sauf à base d’amidon); en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+279
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+951
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Aspartame
+
+''
+
+''
+
+Additif
+
+600 mg/l
+
+800 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+5.5 g/kg
+
+6 g/kg
+
+350 mg/l
+
+350 mg/kg
+
+Quantité maximale
+
 uniquement pour desserts, préparations à base de lait ou de
 produits laitiers, fruits en conserve; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
@@ -47890,113 +48549,6 @@ uniquement pour confiseries à base de cacao, de fruits secs
 ou d’amidon, pastilles rafraîchissantes fortement aromatisées
 pour la gorge; en complément ou en dérogation aux additifs
 admis pour les denrées alimentaires ordinaires comparables
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-274
-
-’’
-
-’’
-
-’’
-
-954
-
-953
-
-’’
-
-’’
-
-’’
-
-952
-
-’’
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Saccharine
-
-Isomalt
-
-’’
-
-’’
-
-’’
-
-Cyclamate
-
-’’
-
-’’
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-3 g/kg
-
-BPF
-
-250 mg/kg
-
-250 mg/l
-
-500 mg/kg
-
-1 g/kg
-
-600 mg/l
-
-800 mg/kg
-
-1 g/kg
-
-Quantité maximale
-
 uniquement pour desserts, préparations à base de lait ou de
 produits laitiers, confiseries (sauf à base de cacao, de fruits
 secs ou d’amidon), fruits en conserve, produits à tartiner, les
@@ -48012,6 +48564,123 @@ de lait, de produits laitiers ou d’eau aromatisée, boissons
 instantanées ou prêtes à consommer; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+280
+
+952
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+954
+
+953
+
+''
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+''
+
+''
+
+''
+
+''
+
+Saccharine
+
+Isomalt
+
+''
+
+''
+
+''
+
+Cyclamate
+
+Additif
+
+Denrées alimentaires et divers objets usuels
+
+300 mg/kg
+
+500 mg/kg
+
+800 mg/kg
+
+1.2 g/kg
+
+3 g/kg
+
+BPF
+
+250 mg/kg
+
+250 mg/l
+
+500 mg/kg
+
+1 g/kg
+
+Quantité maximale
+
 uniquement pour fruits en conserve; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
@@ -48031,113 +48700,6 @@ en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 uniquement pour micro-confiseries pour rafraîchir l’haleine;
 en complément ou en dérogation aux additifs admis pour les
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-275
-
-’’
-
-’’
-
-’’
-
-’’
-
-955
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Ordonnance sur les additifs
-
-’’
-
-Sucralose
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-’’
-
-Additif
-
-3 g/kg
-
-2.4 g/kg
-
-80 mg/l
-
-100 mg/kg
-
-200 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-800 mg/kg
-
-1.2 g/kg
-
-Quantité maximale
-
 denrées alimentaires ordinaires comparables
 uniquement pour gomme à mâcher; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
@@ -48151,6 +48713,103 @@ denrées alimentaires ordinaires comparables
 uniquement pour confiseries à base d’amidon; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
+
+Remarques
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+281
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+955
+
+''
+
+''
+
+No E
+
+Chiffre Denrée alimentaire
+
+Ordonnance sur les additifs
+
+''
+
+''
+
+''
+
+''
+
+Sucralose
+
+''
+
+''
+
+''
+
+Additif
+
+400 mg/kg
+
+800 mg/kg
+
+1 g/kg
+
+3 g/kg
+
+2.4 g/kg
+
+80 mg/l
+
+100 mg/kg
+
+200 mg/kg
+
+Quantité maximale
+
 uniquement pour fruits en conserve, produits à tartiner; en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
@@ -48170,92 +48829,101 @@ denrées alimentaires ordinaires comparables
 uniquement pour gomme à mâcher; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
+uniquement pour confiseries (sauf à base de cacao ou de
+fruits secs), pastilles rafraîchissantes fortement aromatisées
+pour la gorge; en complément ou en dérogation aux additifs
+admis pour les denrées alimentaires ordinaires comparables
+uniquement pour confiseries à base de fruits secs ou de
+cacao, cornets et gaufrettes pour glace, Essoblaten; en complément ou en dérogation aux additifs admis pour les denrées
+alimentaires ordinaires comparables
+uniquement pour desserts, préparations à base de lait ou de
+produits laitiers, fruits en conserves, produits à tartiner,
+céréales pour petit-déjeuner à teneur en fibres de plus de
+15 % et contenant au moins 20 % de son, Essoblaten; en
+complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+282
 
-’’
+''
 
-276
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
 959
 
 957
 
-’’
-
-’’
-
-’’
-
-’’
+''
 
 No E
 
 Chiffre Denrée alimentaire
 
-’’
+''
 
-’’
+''
+
+''
+
+''
 
 Néohespéridine DC
 
 Thaumatine
 
-’’
+''
 
-’’
-
-’’
-
-’’
-
-’’
+''
 
 Additif
 
 Denrées alimentaires et divers objets usuels
+
+50 mg/l
+
+50 mg/kg
 
 100 mg/kg
 
@@ -48269,27 +48937,8 @@ Denrées alimentaires et divers objets usuels
 
 320 mg/kg
 
-400 mg/kg
-
-800 mg/kg
-
-1 g/kg
-
 Quantité maximale
 
-uniquement pour confiseries à base d’amidon, pastilles
-rafraîchissantes fortement aromatisées pour la gorge; en
-complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
-uniquement pour confiseries à base de fruits secs ou de
-cacao, cornets et gaufrettes pour glace, Essoblaten; en complément ou en dérogation aux additifs admis pour les denrées
-alimentaires ordinaires comparables
-uniquement pour desserts, préparations à base de lait ou de
-produits laitiers, fruits en conserves, produits à tartiner,
-céréales pour petit-déjeuner à teneur en fibres de plus de
-15 % et contenant au moins 20 % de son, Essoblaten; en
-complément ou en dérogation aux additifs admis pour les
-denrées alimentaires ordinaires comparables
 uniquement pour glace comestible; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
@@ -48309,60 +48958,87 @@ complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
 uniquement pour confiseries (sauf à base d’amidon); en
 complément ou en dérogation aux additifs admis pour les
+denrées alimentaires ordinaires comparables
+uniquement pour desserts, préparations à base de lait ou de
+produits laitiers, glace comestible, fruits en conserve,
+produits à tartiner, cornets et gaufrettes pour glace, céréales
+pour le petit-déjeuner à teneur en fibres de plus de 15 % et
+contenant au moins 20 % de son; en complément ou en
+dérogation aux additifs admis pour les denrées alimentaires
+ordinaires comparables
+uniquement pour boissons sans alcool à base de lait ou de
+produits laitiers; en complément ou en dérogation aux
+additifs admis pour les denrées alimentaires ordinaires
+comparables
 
 Remarques
 
 817.022.31
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
 
-277
+''
 
-’’
+''
 
-’’
+''
 
-’’
+''
+''
 
-’’
+283
 
-’’
+''
 
-’’
+''
 
-’’
+''
+
+966
+967
+
+965
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
 
 962
-
-’’
-
-’’
 
 No E
 
@@ -48370,23 +49046,37 @@ Chiffre Denrée alimentaire
 
 Ordonnance sur les additifs
 
-’’
+Lactitol
+Xylitol
 
-’’
+Maltitol, sirop de maltitol
 
-’’
+''
 
-’’
+''
+
+''
+
+''
+
+''
+
+''
 
 Sel d’aspartame-acésulfame
 
-’’
-
-’’
-
-’’
+''
 
 Additif
+
+BPF
+BPF
+
+BPF
+
+350 mg/l
+
+350 mg/kg
 
 500 mg/kg
 
@@ -48400,24 +49090,8 @@ Additif
 
 30 mg/l
 
-50 mg/l
-
-50 mg/kg
-
 Quantité maximale
 
-denrées alimentaires ordinaires comparables
-uniquement pour desserts, préparations à base de lait ou de
-produits laitiers, glace comestible, fruits en conserve,
-produits à tartiner, cornets et gaufrettes pour glace, céréales
-pour le petit-déjeuner à teneur en fibres de plus de 15 % et
-contenant au moins 20 % de son; en complément ou en
-dérogation aux additifs admis pour les denrées alimentaires
-ordinaires comparables
-uniquement pour boissons sans alcool à base de lait ou de
-produits laitiers; en complément ou en dérogation aux
-additifs admis pour les denrées alimentaires ordinaires
-comparables
 uniquement pour boissons sans alcool à base de jus de fruits
 ou d’eau aromatisée, boissons instantanées ou prêtes à
 consommer; en complément ou en dérogation aux additifs
@@ -48439,78 +49113,6 @@ ordinaires comparables
 uniquement pour confiseries (sauf à base d’amidon); en
 complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-
-Remarques
-
-817.022.31
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-’’
-
-’’
-
-’’
-’’
-’’
-’’
-
-278
-
-’’
-
-’’
-
-’’
-
-966
-967
-968
-1204
-
-965
-
-’’
-
-No E
-
-Chiffre Denrée alimentaire
-
-Lactitol
-Xylitol
-Erythritol
-Pullulan
-
-Maltitol, sirop de maltitol
-
-’’
-
-’’
-
-Additif
-
-Denrées alimentaires et divers objets usuels
-
-BPF
-BPF
-BPF
-BPF
-
-BPF
-
-350 mg/l
-
-350 mg/kg
-
-Quantité maximale
-
 uniquement pour desserts, préparations à base de lait ou de
 produits laitiers, fruits en conserve; en complément ou en
 dérogation aux additifs admis pour les denrées alimentaires
@@ -48522,9 +49124,51 @@ dérogation aux additifs admis pour les denrées alimentaires
 ordinaires comparables
 en complément ou en dérogation aux additifs admis pour les
 denrées alimentaires ordinaires comparables
-’’
-’’
-’’
+''
+''
+
+Remarques
+
+817.022.31
+
+Additifs identiques à ceux admis pour les
+denrées alimentaires ordinaires comparables, à l’exception des additifs énumérés
+au présent chiffre
+
+–
+
+''
+
+''
+
+284
+
+Erythritol
+Pullulan
+
+968
+1204
+
+''
+''
+
+''
+''
+
+Additif
+
+No E
+
+Chiffre Denrée alimentaire
+
+Denrées alimentaires et divers objets usuels
+
+BPF
+BPF
+
+Quantité maximale
+
+''
 uniquement pour micro-confiseries sous forme de films,
 destinées à rafraîchir l’haleine
 
@@ -48535,42 +49179,44 @@ Remarques
 Ordonnance sur les additifs
 
 817.022.31
-Annexe 8
+Annexe 811
 (art. 5, al. 2)
 
 Critères de pureté spécifiques pour les additifs
-Les additifs doivent satisfaire aux critères de pureté spécifiques fixés dans les directives CE (état au 1er juillet 2007) suivantes:
+Les additifs doivent satisfaire aux critères de pureté spécifiques fixés dans les directives CE (état au 30 avril 2009) suivantes:
 
-9
-10
 11
+12
+13
+14
 
 a.
 
-Directive 95/31/CE de la Commission, du 5 juillet 19959, établissant des critères de pureté spécifiques pour les édulcorants pouvant être utilisés dans les
-denrées alimentaires;
+directive 2008/60/CE de la Commission du 17 juin 2008 établissant des critères de pureté spécifiques pour les édulcorants pouvant être utilisés dans les
+denrées alimentaires12;
 
 b.
 
-Directive 95/45/CE de la Commission, du 26 juillet 199510, établissant des
-critères de pureté spécifiques pour les colorants pouvant être utilisés dans les
-denrées alimentaires;
+directive 2008/128/CE de la Commission du 22 décembre 2008 établissant
+des critères de pureté spécifiques pour les colorants pouvant être utilisés
+dans les denrées alimentaires13;
 
 c.
 
-Directive 96/77/CE de la Commission, du 2 décembre 199611, portant établissement de critères de pureté spécifiques pour les additifs alimentaires autres que les colorants et les édulcorants.
+directive 2008/84/CE de la Commission du 27 août 2008 portant établissement de critères de pureté spécifiques pour les additifs alimentaires autres
+que les colorants et les édulcorants14.
 
-JO L 178 du 28.7.1995, p. 1 (dernière modification par la Directive 2006/128/CE,
-JO L 346 du 9.12.2006, p. 6)
-JO L 226 du 22.9.1995, p. 1 (dernière modification par la Directive 2006/33/CE, JO L 82
-du 21.3.2006, p. 10)
-JO L 339 du 30.12.1996, p. 1 (dernière modification par la Directive 2006/129/CE,
-JO L 346 du 9.12.2006, p. 15)
+Mise à jour selon le ch. II al. 4 de l'O du DFI du 11 mai 2009, en vigueur depuis le 25 mai
+2009 (RO 2009 2047).
+JO L 158 du 18.6.2008, p. 17.
+JO L 6 du 10.1.2009, p. 20.
+JO L 253 du 20.9.2008, p. 1 (modifiée en dernier lieu par la directive 2009/10/CE,
+JO L 44 du 14.2.2009, p. 62).
 
-279
+285
 
 817.022.31
 
-280
+286
 
 Denrées alimentaires et divers objets usuels
