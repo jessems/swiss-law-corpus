@@ -4,8 +4,8 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Verordnung des EDI vom 23. November 2005 über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20080401-de-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20090525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über Obst, Gemüse, Konfitüre und konfitüreähnliche
 Produkte1
-vom 23. November 2005 (Stand am 1. April 2008)
+vom 23. November 2005 (Stand am 25. Mai 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -601,12 +601,10 @@ Konfitüre extra, Konfitüre einfach, Gelée extra, Gelée einfach und Maronencr
 Zubereitung der wässrigen Auszüge verwendeten Wassers,
 2. Zitrusfrüchten zur Herstellung von Marmelade;
 
-b.
-
-die Angabe «Gesamtzuckergehalt: … g je 100 g», wobei die angegebene
-Zahl den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes darstellt; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3
-Massenprozent zulässig;
-
+b.16 die Angabe «Gesamtzuckergehalt: … g je 100 g», sofern diese Angabe nicht
+bereits in einer Nährwertkennzeichnung vorhanden ist; die angegebene Zahl
+stellt den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes dar;
+bei der refraktometrischen Bestimmung ist eine Abweichung von ±3 Massenprozent zulässig;
 c.
 
 eine Angabe wie «nach dem Öffnen kühl aufbewahren» bei Erzeugnissen,
@@ -629,10 +627,12 @@ als «Randensaft zur Verstärkung der Farbe» oder mit einer ähnlichen Bezeichn
 
 Reihenfolge des Gewichtsanteils der verwendeten Ausgangsstoffe zu ergänzen. Die
 Angabe der verwendeten Früchte kann bei aus drei oder mehr Früchten hergestellten
-
 15
+16
 
 SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2017).
 
 9
 
@@ -640,8 +640,7 @@ SR 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
 
-Erzeugnissen durch den Hinweis «Mehrfrucht», eine ähnliche Angabe oder die
-Angabe der Zahl der verwendeten Früchte ersetzt werden.16
+Erzeugnissen durch den Hinweis «Mehrfrucht», eine ähnliche Angabe oder die Angabe der Zahl der verwendeten Früchte ersetzt werden.17
 5 Ganz oder teilweise aus getrockneten Früchten hergestellte Konfitüren müssen
 
 entsprechend bezeichnet werden.
@@ -650,12 +649,12 @@ entsprechend bezeichnet werden.
 Art. 23
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Schlussbestimmung der Änderungen vom 15. Nov. 200617
+Schlussbestimmung der Änderungen vom 15. Nov. 200618
 Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
 zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-16
 17
+18
 
 10
 

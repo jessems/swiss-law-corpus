@@ -4,8 +4,8 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20080401-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e i prodotti simili alle confetture1
 
 817.022.107
 
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -495,11 +495,11 @@ aromatiche, spezie,
 
 b.8 per le derrate alimentari descritte negli articoli 11, 13 e 15: pectina liquida
 secondo l’articolo 1 capoverso 6 lettera b dell’ordinanza del 23 novembre
-20052 sugli additivi;
+20059 sugli additivi;
 c.
 
 8
-2
+9
 
 per le derrate alimentari descritte negli articoli 11, 13 e 15: vaniglia ed
 estratti di vaniglia;
@@ -518,18 +518,18 @@ Derrate alimentari e oggetti d'uso
 per la confettura extra, la confettura semplice, la gelatina extra, la gelatina
 semplice, ottenute da mele cotogne: scorze di agrumi e foglie di Pelargonium odoratissimum;
 
-e.9 per la confettura extra, la confettura semplice, la gelatina extra e la gelatina
+e.10 per la confettura extra, la confettura semplice, la gelatina extra e la gelatina
 semplice, ottenute da altri frutti: succo di agrumi;
-f.10 per la confettura semplice e la gelatina semplice, fabbricate con fragole,
+f.11 per la confettura semplice e la gelatina semplice, fabbricate con fragole,
 lamponi, uva spina, ribes rosso o susine: succo di barbabietole rosse;
-g.11 per la confettura extra e la confettura semplice, fabbricate con rosa canina,
+g.12 per la confettura extra e la confettura semplice, fabbricate con rosa canina,
 fragole, lamponi, uva spina, ribes rosso, rabarbaro o susine: succo di frutti
 rossi;
 h.
 
 per la confettura semplice: succhi di frutti;
 
-i.12 per la confettura extra e la confettura semplice, la gelatina extra e la gelatina
+i.13 per la confettura extra e la confettura semplice, la gelatina extra e la gelatina
 semplice: scorze di agrumi.
 
 Sezione 6: Trattamento e conservazione dei prodotti di partenza
@@ -553,15 +553,15 @@ concentrazione.
 
 2 Le albicocche e le susine destinate alla fabbricazione della confettura semplice
 
-possono subire, oltre alla liofilizzazione, altri trattamenti di disidratazione.13
+possono subire, oltre alla liofilizzazione, altri trattamenti di disidratazione.14
 3 Le bucce di agrumi possono essere conservate in salamoia.
 4 Lo zenzero può essere conservato essiccato o in sciroppo.
 
-9
 10
 11
 12
 13
+14
 
 8
 
@@ -590,7 +590,7 @@ c, d o e, in quantità tale da influire sul gusto, nella denominazione specifica
 ingredienti devono essere menzionati.
 2 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
 
-200514 sulla caratterizzazione e la pubblicità delle derrate alimentari devono figurare:
+200515 sulla caratterizzazione e la pubblicità delle derrate alimentari devono figurare:
 a.
 
 l’indicazione «fabbricato con ... g di frutti per 100 g di prodotto finito», qualora siano utilizzati:
@@ -600,13 +600,10 @@ marroni (purea di castagne), se del caso dopo deduzione del peso
 dell’acqua usata per la preparazione degli estratti acquosi,
 2. agrumi nella fabbricazione di marmellata;
 
-b.
-
-l’indicazione «tenore totale di zucchero: ... g per 100 g», in cui il numero
-indicato rappresenta il valore rifrattometrico del prodotto finito, misurato a
-20°C; nella determinazione rifrattometrica è ammessa una differenza di ± 3
-per cento in massa;
-
+b.16 l’indicazione «tenore totale di zucchero: … g per 100 g», se questo dato non
+è già presente in una caratterizzazione del valore nutritivo; il numero indicato rappresenta il valore rifrattometrico del prodotto finito, misurato a
+20 °C; nella determinazione rifrattometrica è ammessa una differenza di
+±3 per cento in massa;
 c.
 
 un’indicazione come «dopo l’apertura conservare in fresco» per i prodotti il
@@ -632,11 +629,12 @@ simile.
 4 La denominazione specifica deve essere completata con l’indicazione dei frutti
 
 utilizzati in ordine decrescente delle percentuali del peso delle sostanze di partenza.
-Per i prodotti fabbricati con tre o più specie di frutti la dichiarazione dei frutti utiliz-
-
-14
+Per i prodotti fabbricati con tre o più specie di frutti la dichiarazione dei frutti utiliz15
+16
 
 RS 817.022.21
+Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2017).
 
 9
 
@@ -645,7 +643,7 @@ RS 817.022.21
 Derrate alimentari e oggetti d'uso
 
 zati può essere sostituita dalla menzione «più frutti», da un’indicazione simile o
-dall’indicazione del numero di specie di frutti utilizzate.15
+dall’indicazione del numero di specie di frutti utilizzate.17
 5 Le confetture fabbricate totalmente o in parte con frutti essiccati devono essere
 
 designate in modo corrispondente.
@@ -656,14 +654,15 @@ Art. 23
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
-Disposizioni finali della modifica del 15 novembre 200616
+
+Disposizioni finali della modifica del 15 novembre 200618
 Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
 importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 31 dicembre
 2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle
 scorte.
 
-15
-16
+17
+18
 
 10
 
