@@ -4,8 +4,8 @@ sr: "817.022.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/796"
 title: "Verordnung des EDI vom 23. November 2005 über Suppen, Gewürze und Essig"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20070101-de-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20090525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.103
 
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 25. Mai 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -92,22 +92,18 @@ Art. 5
 
 Würzmischung
 
-Würzmischung ist Streuwürze mit mindestens 10 Massenprozent Gewürzen,
-Küchenkräutern oder deren Mischungen.
+Würzmischung ist Streuwürze mit mindestens 10 Massenprozent Gewürzen, Küchenkräutern oder deren Mischungen.
 Art. 6
 
 Bouillon, Fleischbouillon und -consommée, Fischbouillon
 
-1 Bouillon
+1 Bouillon (klare Suppe) ist eine feste, halbfeste oder flüssige Zubereitung aus Zuta-
 
-(klare Suppe) ist eine feste, halbfeste oder flüssige Zubereitung aus
-Zutaten wie Hefeextrakt, Würze, Fett, Zuckerarten, Gemüse, Gewürzen, Gewürzextrakt oder Speisesalz.
-
+ten wie Hefeextrakt, Würze, Fett, Zuckerarten, Gemüse, Gewürzen, Gewürzextrakt
+oder Speisesalz.
 2 Fleischbouillon (Fleischbrühe) und Fleischconsommée sind feste, halbfeste oder
 
-flüssige Zubereitungen, die Suppe ergeben und Fleisch oder Fleischextrakt enthalten. Es können Zutaten wie Knochenauszüge, tierische oder pflanzliche Fette,
-Würze, Hefeextrakte, Gemüse, Gemüseauszüge, Zuckerarten, Speisesalz, Stärke,
-Gewürze oder Kräuter oder deren Extrakte zugegeben werden.
+flüssige Zubereitungen, die Suppe ergeben und Fleisch oder Fleischextrakt enthalten. Es können Zutaten wie Knochenauszüge, tierische oder pflanzliche Fette, Würze, Hefeextrakte, Gemüse, Gemüseauszüge, Zuckerarten, Speisesalz, Stärke, Gewürze oder Kräuter oder deren Extrakte zugegeben werden.
 3 Bouillon, Fleischbouillon und Fleischconsommée müssen die Anforderungen nach
 
 Anhang 1 erfüllen.
@@ -127,7 +123,7 @@ weisen, verboten.
 
 2
 
-Suppen, Gewürze und Essig
+Suppen, Gewürze und Essig. V des EDI
 
 Art. 7
 
@@ -135,12 +131,9 @@ Art. 7
 
 Sulze
 
-1 Sulze
+1 Sulze ist eine gallertige Masse, die durch Auskochen von Sehnen, Knorpeln, Kno-
 
-ist eine gallertige Masse, die durch Auskochen von Sehnen, Knorpeln,
-Knochen usw. unter Zugabe von Zutaten wie Würze, Gewürze, Speisesalz oder
-Zuckerarten hergestellt wird.
-
+chen usw. unter Zugabe von Zutaten wie Würze, Gewürze, Speisesalz oder Zuckerarten hergestellt wird.
 2 Sie kann auch auf der Basis von Gelatine hergestellt werden.
 3 Sie muss, mit Wasser angerührt und erwärmt in Formen gegossen, beim Erkalten
 
@@ -177,8 +170,7 @@ Gewürze
 1 Gewürze
 
 sind getrocknete, kräftig riechende oder schmeckende Pflanzenteile
-(Wurzeln, Wurzelstöcke, Zwiebeln, Rinden, Blätter, Kräuter, Blüten, Früchte,
-Samen oder Teile davon), die Lebensmitteln zur Erhöhung des Wohlgeschmacks
+(Wurzeln, Wurzelstöcke, Zwiebeln, Rinden, Blätter, Kräuter, Blüten, Früchte, Samen oder Teile davon), die Lebensmitteln zur Erhöhung des Wohlgeschmacks
 zugegeben werden.
 
 2 Gewürzextrakte sind Extrakte, die durch physikalische Verfahren (einschliesslich
@@ -202,10 +194,11 @@ Gewürzzubereitungen
 1 Gewürzzubereitungen sind Mischungen von einem oder mehreren Gewürzen oder
 
 Küchenkräutern mit weiteren Zutaten wie Ölen, Fetten, Zuckerarten, Stärken, Hefeextrakt oder Speisesalz, die zum Zwecke der Geschmacksbeeinflussung beziehungsweise Aromatisierung zugegeben werden.
-2 Curry oder Currypulver ist eine Mischung von Curcuma mit andern Gewürzen wie
+2 Curry oder Currypulver ist eine Mischung von Gewürzen wie Kurkuma (auch als
 
-Pfeffer, Paprika, Ingwer, Koriander, Kardamom, Nelken. Es können auch andere
-aroma- und geschmacksverbessernde Zutaten wie Stärke, Zuckerarten oder Speisesalz zugegeben werden.
+farbgebender Bestandteil), Pfeffer, Paprika, Ingwer, Koriander, Kardamom, Nelken,
+Zimt. Es können auch andere aroma- und geschmacksverbessernde Zutaten wie
+Stärke, Zuckerarten oder Speisesalz zugegeben werden.2
 3 Curry muss die Anforderungen nach Anhang 2 erfüllen.
 4 Werden bei Gewürzzubereitungen ausschliesslich Küchenkräuter verwendet, so
 
@@ -242,7 +235,19 @@ Magnesium-Chloride und -Sulfate) angegeben werden.
 6 Fein kristallisiertes oder fein gemahlenes Speisesalz darf als Tafelsalz bezeichnet
 
 werden.
+
+2
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1995).
+
+Suppen, Gewürze und Essig. V des EDI
+
 Art. 14
+
+817.022.103
 
 Senf
 
@@ -256,20 +261,14 @@ zugegeben werden.
 
 3 Senf muss die Anforderungen nach Anhang 2 erfüllen.
 
-4
-
-Suppen, Gewürze und Essig
-
-817.022.103
-
 4. Abschnitt: Gärungsessig, Essigsäure zu Speisezwecken
 Art. 15
 
 Gärungsessig
 
-1 Gärungsessig ist Essig, der aus alkoholhaltigen Flüssigkeiten durch Essigsäuregä-
+1 Gärungsessig ist Essig, der aus alkoholhaltigen Flüssigkeiten durch Essigsäure-
 
-rung hergestellt wird.
+gärung hergestellt wird.
 2 Gärungsessigarten sind:
 
 a.
@@ -295,8 +294,7 @@ Milchserumessig: Gärungsessig aus Milchserum oder Ultrafiltrat (Permeat);
 
 f.
 
-weitere Arten von Gärungsessig (z. B. Malz-, Bier-, Honigessig): Gärungsessig, der aus kohlenhydrathaltigen Lebensmitteln durch alkoholische
-Gärung und Essigsäuregärung hergestellt worden ist.
+weitere Arten von Gärungsessig (z. B. Malz-, Bier-, Honigessig): Gärungsessig, der aus kohlenhydrathaltigen Lebensmitteln durch alkoholische Gärung und Essigsäuregärung hergestellt worden ist.
 
 3 Gärungsessigmischungen sind:
 
@@ -315,8 +313,7 @@ Mischungen der unter Absatz 2 genannten Essigarten;
 
 d.
 
-Gärungsessig mit aromatisierenden Zutaten wie Honig, Gewürzen oder
-deren Extrakten;
+Gärungsessig mit aromatisierenden Zutaten wie Honig, Gewürzen oder deren Extrakten;
 
 e.
 
@@ -326,7 +323,13 @@ worden sind.
 4 «Aceto Balsamico» ist eine nach einem traditionellen Verfahren hergestellte Essig-
 
 spezialität auf Basis von vergorenem Traubenmost.
+
+5
+
+817.022.103
 Art. 16
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an Gärungsessig
 
@@ -347,16 +350,9 @@ Der Zusatz von für das Wachstum der Bakterien notwendigen Nährstoffen
 wie Phosphaten, Sulfaten, Spurenelementen und Glucose (höchstens
 0,1 Massenprozent) ist erlaubt.
 
-5
-
-817.022.103
-
-Lebensmittel und Gebrauchsgegenstände
-
 d.
 
-Das Entfärben der Gärungsessigarten und des zur Herstellung von Essig
-verwendeten Rotweins mit reiner Aktivkohle ist erlaubt.
+Das Entfärben der Gärungsessigarten und des zur Herstellung von Essig verwendeten Rotweins mit reiner Aktivkohle ist erlaubt.
 
 e.
 
@@ -366,15 +362,18 @@ f.
 
 Das Mischen von Gärungsessig mit Essigsäure ist verboten.
 
-2 Für
+2 Für die einzelnen Gärungsessigarten, ihre Rohstoffe und ihre Zutaten gelten zu-
 
-die einzelnen Gärungsessigarten, ihre Rohstoffe und ihre Zutaten gelten
-zusätzlich folgende Anforderungen:
+sätzlich folgende Anforderungen:
+
+3
+
+6
+
 a.
 
-Wein und Obstwein zur Essigherstellung müssen, ausser bezüglich Essigstichigkeit und Trübung, den Anforderungen der Kapitel 2 beziehungsweise
-3 der Verordnung des EDI vom 23. November 20052 über alkoholische
-Getränke genügen.
+Wein und Obstwein zur Essigherstellung müssen, ausser bezüglich Essigstichigkeit und Trübung, den Anforderungen der Kapitel 2 beziehungsweise 3
+der Verordnung des EDI vom 23. November 20053 über alkoholische Getränke genügen.
 
 b.
 
@@ -401,11 +400,13 @@ f.
 
 Das Aufspriten der Rohstoffe zur Herstellung von Gärungsessigarten ist verboten.
 
+SR 817.022.110
+
+Suppen, Gewürze und Essig. V des EDI
+
+817.022.103
+
 3 Für Gärungsessigmischungen gelten folgende Anforderungen:
-
-2
-
-6
 
 a.
 
@@ -416,18 +417,11 @@ b.
 Speisesalz, aromatisierende Zusätze und Fruchtsäfte, die mit Gärungsessig
 gemischt werden sollen, müssen den Anforderungen der entsprechenden
 Verordnungen genügen. Wird Fruchtsaft zugegeben, so muss er mindestens
-5 Massenprozent, bezogen auf das Endprodukt, betragen. Gewürze oder
-deren Extrakte müssen geschmacklich deutlich wahrnehmbar sein.
+5 Massenprozent, bezogen auf das Endprodukt, betragen. Gewürze oder deren Extrakte müssen geschmacklich deutlich wahrnehmbar sein.
 
 c.
 
 Die Absätze 1 und 2 gelten sinngemäss.
-
-SR 817.022.110
-
-Suppen, Gewürze und Essig
-
-817.022.103
 
 4 Für «Aceto Balsamico» gilt:
 
@@ -459,7 +453,7 @@ sig» oder als «Speiseessig» bezeichnet werden.
 der Sachbezeichnung angegeben werden.
 4 Zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom 23. No-
 
-vember 20053 über die Kennzeichnung und Anpreisung von Lebensmitteln sind
+vember 20054 über die Kennzeichnung und Anpreisung von Lebensmitteln sind
 anzugeben:
 a.
 
@@ -482,13 +476,7 @@ und mit Trinkwasser verdünnt worden ist.
 4 Die Sachbezeichnung lautet: «Essigsäure zu Speisezwecken». Bezeichnungen wie
 
 «Essig» ohne weitere Angaben oder «Essenzessig» sind nicht zulässig.
-
-5. Abschnitt: Anpassung der Anhänge
-Art. 19
-Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
-dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelpartner der Schweiz an.
-
-3
+4
 
 SR 817.022.21
 
@@ -498,17 +486,36 @@ SR 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
 
+5. Abschnitt: Anpassung der Anhänge
+Art. 19
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen5 passt die Anhänge
+dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie
+dem Recht der wichtigsten Handelspartner der Schweiz an.
+
 6. Abschnitt: Inkrafttreten
 Art. 20
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+Übergangsbestimmung zur Änderung vom 11. Mai 20096
+Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
+zum 31. März 2010 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen
+und Konsumenten abgegeben werden.
+
+5
+
+6
+
 8
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst.
+AS 2009 1995
+
+Suppen, Gewürze und Essig. V des EDI
 
 817.022.103
 
-Suppen, Gewürze und Essig
-
-Anhang 14
+Anhang 17
 (Art. 2 Abs. 3, 3 Abs. 3, 6 Abs. 3–5, 9 Abs. 3 und 10)
 
 Anforderungen an Fleischextrakt, Würze, Bouillon,
@@ -528,7 +535,7 @@ a. Dichte
 
 mindestens 1220 kg/m3 (20 °C)
 
-b. Aminosäure-Stickstoff5
+b. Aminosäure-Stickstoff8
 
 mindestens 1,3 Massenprozent (bezogen auf
 Trockenmasse)
@@ -564,17 +571,11 @@ b. Speisesalz
 höchstens 12,5 g pro Liter des nach Vorschrift
 zubereiteten Endproduktes
 
+7
+8
+
 mindestens 52,5 mg pro Liter des nach Vorschrift
 zubereiteten Endproduktes für Fleischconsommée
-
-5. Geflügelbouillon
-a. Gesamtstickstoff
-
-4
-5
-
-mindestens 100 mg pro Liter des nach Vorschrift
-zubereiteten Endproduktes
 
 Bereinigt gemäss Ziff. I der V des BAG vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4917).
@@ -585,9 +586,15 @@ Konsumentinnen und Konsumenten abgegeben werden (AS 2006 4917 Ziff. II).
 
 817.022.103
 
-b. Speisesalz
-
 Lebensmittel und Gebrauchsgegenstände
+
+5. Geflügelbouillon
+a. Gesamtstickstoff
+
+mindestens 100 mg pro Liter des nach Vorschrift
+zubereiteten Endproduktes
+
+b. Speisesalz
 
 höchstens 12,5 g pro Liter des nach Vorschrift
 zubereiteten Endproduktes
@@ -617,7 +624,7 @@ zubereiteten Endproduktes
 
 817.022.103
 
-Suppen, Gewürze und Essig
+Suppen, Gewürze und Essig. V des EDI
 
 Anhang 2
 (Art. 12 Abs. 3, 13 Abs. 3 und 14 Abs. 3)
