@@ -4,18 +4,19 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les confitures et produits similaires"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20080401-fr-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20090525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFI
 sur les fruits, les légumes, les confitures
 et produits similaires1
+du 23 novembre 2005 (Etat le 25
 
 817.022.107
 
-du 23 novembre 2005 (Etat le 1er avril 2008)
+mai 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -93,7 +94,7 @@ RS 817.02
 
 817.022.107
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 2 On distingue:
 
@@ -260,7 +261,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.022.107
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Chapitre 4
 
@@ -410,7 +411,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.022.107
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 a.6 les cassis, groseilles, sorbes, baies d’argousier, cynorrhodons et coings:
 350 g;
@@ -547,7 +548,7 @@ RS 817.022.31
 817.022.107
 d.
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 dans la confiture extra, la confiture simple, la gelée extra et la gelée simple,
 lorsqu’elles sont obtenues à partir de coings: écorces d’agrumes et feuilles
@@ -644,11 +645,10 @@ simple et de crème de marrons, si nécessaire après déduction du poids
 de l’eau utilisée pour la préparation des extraits aqueux,
 2. d’agrumes, pour la fabrication de marmelade;
 
-b.
-
-la mention «teneur totale en sucres: … g par 100 g», le chiffre indiqué représentant la valeur réfractométrique du produit fini, déterminée à 20 °C,
-moyennant une tolérance de plus ou moins 3 % masse;
-
+b.16 la mention «teneur totale en sucres: … g par 100 g», pour autant que cette
+indication ne figure pas déjà sur un étiquetage nutritionnel; le chiffre indiqué
+représente la valeur réfractométrique du produit fini, déterminée à 20 °C;
+une tolérance de plus ou moins 3 % masse est admise lors de la détermination réfractométrique;
 c.
 
 une mention telle que «à conserver au frais après ouverture», pour les produits dont la teneur en matière sèche soluble est inférieure à 63 % masse; on
@@ -665,28 +665,28 @@ subi des traitements de déshydratation autres que la lyophilisation: la mention
 
 b.
 
-dans le cas de jus de betterave rouge ajouté à la gelée simple ou à la confiture simple de fraises, de framboises, de groseilles à maquereaux, de groseilles rouges ou de prunes: la mention «jus de betterave rouge pour renforcer la
-coloration» ou une désignation analogue.
+dans le cas de jus de betterave rouge ajouté à la gelée simple ou à la confiture simple de fraises, de framboises, de groseilles à maquereaux, de groseilles
+rouges ou de prunes: la mention «jus de betterave rouge pour renforcer la coloration» ou une désignation analogue.
 
 4 La dénomination spécifique doit être complétée par la mention des fruits utilisés
 
 par ordre d’importance pondérale décroissante des produits de base. Dans le cas des
 produits fabriqués à partir de trois fruits ou davantage, la mention des fruits utilisés
-peut être remplacée par la mention «multifruits», par une mention analogue ou par
-l’indication du nombre de fruits utilisés.16
 15
 16
 
 RS 817.022.21
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2017).
 
 9
 
 817.022.107
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
+peut être remplacée par la mention «multifruits», par une mention analogue ou par
+l’indication du nombre de fruits utilisés.17
 5 Les
 
 confitures obtenues entièrement ou partiellement à partir de fruits séchés
@@ -699,14 +699,17 @@ Entrée en vigueur
 Art. 23
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Dispositions finales de la modification du 15 novembre 200617
+Dispositions finales de la modification du 15 novembre 200618
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
 17
+18
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4945).
 RO 2006 4945
