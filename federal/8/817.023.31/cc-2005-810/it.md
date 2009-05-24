@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/810"
 title: "Ordinanza del DFI del 23 novembre 2005 sui cosmetici (OCos)"
 short: "OCos"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20080401-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui cosmetici
 817.023.31
 
 (OCos)
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 35 capoverso 4 e 80 capoverso 9 dell’ordinanza del
@@ -216,11 +216,17 @@ Disposizione transitoria della modifica del 7 marzo 20085
 I cosmetici possono essere fabbricati, importati e caratterizzati fino al 31 marzo
 2009 e consegnati ai consumatori fino al 31 marzo 2010 secondo il diritto anteriore.
 
+Disposizioni transitorie della modifica del 27 aprile 20096
+I cosmetici, che non corrispondono alle disposizioni previste dalla modifica della
+presente ordinanza del 27 aprile 2009, possono essere fabbricati, importati ed etichettati secondo il diritto anteriore fino al 30 aprile 2010 e consegnati al consumatore secondo il diritto anteriore fino al 30 aprile 2011.
+
 5
+6
 
 4
 
 RU 2008 1103
+RU 2009 2309
 
 Cosmetici
 
@@ -327,18 +333,18 @@ Prodotti antirughe
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 26
+Allegato 27
 (art. 2 cpv. 1 e art. 3 cpv. 1 lett. a)
 
-Elenco dei coloranti che possono essere contenuti
-nei cosmetici, con l’indicazione del loro campo d’applicazione,
-di altre limitazioni e prescrizioni
+Elenco dei coloranti che possono essere contenuti nei cosmetici,
+con l’indicazione del loro campo d’applicazione, di altre
+limitazioni e prescrizioni
 1 Nella tabella sottostante le colonne 1–4 designano i seguenti campi d’applicazione:
 
 Colonna 1 = Coloranti autorizzati per tutti i cosmetici
-Colonna 2 = Coloranti autorizzati per tutti i cosmetici, eccettuati quelli destinati ad
-essere applicati vicino agli occhi e in particolare i prodotti per il trucco
-e lo strucco degli occhi.
+Colonna 2 = Coloranti autorizzati per tutti i cosmetici, eccettuati quelli da applicati
+vicino agli occhi e in particolare i prodotti per il trucco e lo strucco
+degli occhi.
 Colonna 3 = Coloranti autorizzati esclusivamente per i cosmetici che non sono
 destinati a venire a contatto con le mucose.
 Colonna 4 = Coloranti autorizzati esclusivamente per i cosmetici destinati a venire
@@ -347,8 +353,8 @@ solo brevemente a contatto con la pelle.
 che non contengono sostanze vietate secondo l’allegato 4.
 3 I coloranti il cui numero è accompagnato dalla lettera E devono soddisfare i requi-
 
-siti dei coloranti alimentari ai sensi dell’ordinanza del 23 novembre 20057 sugli
-additivi ammessi nelle derrate alimentari.
+siti dei coloranti alimentari ai sensi dell’ordinanza del 22 giugno 20078 sugli additivi
+ammessi nelle derrate alimentari.
 Numero Color
 Index o
 denominazione
@@ -389,8 +395,8 @@ bruno
 rosso
 giallo
 
-6
 7
+8
 
 6
 
@@ -424,8 +430,8 @@ finito
 ×
 ×
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5057).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 27 apr. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2309).
 RS 817.022.31
 
 817.023.31
@@ -567,6 +573,8 @@ E 123
 E 124
 E 126
 ×
+
+E 128
 ×
 ×
 ×
@@ -752,7 +760,7 @@ fluoresceina e del 2 % in
 monobromofluoresceina
 Idem
 Quando viene usato per le
-labbra il colorante è ammesso
+labbra, il colorante è ammesso
 soltanto sotto forma di acido
 libero alla concentrazione
 massima dell’1 %
@@ -770,14 +778,6 @@ Index o
 denominazione
 
 Colorazione
-
-Campo d’applicazione
-
-45425
-
-rosso
-
-×
 
 45430*
 47000
@@ -817,6 +817,7 @@ rosso
 75470
 75810
 77000
+77002
 
 rosso
 giallo
@@ -856,9 +857,9 @@ giallo
 rosso
 verde
 bianco
+bianco
 
-×
-
+Campo d’applicazione
 1
 
 2
@@ -868,9 +869,8 @@ bianco
 Altre limitazioni e prescrizioni
 4
 
-Tenore massimo dell’1 % in
-fluoresceina e del 3 % in
-monoiodofluoresceina
+×
+
 E 127 idem
 ×
 
@@ -919,6 +919,7 @@ E 132
 ×
 ×
 ×
+×
 
 E 160 b
 E 160 d
@@ -941,7 +942,6 @@ denominazione
 
 Colorazione
 
-77002
 77004
 77007
 77015
@@ -983,7 +983,6 @@ di zinco, di
 magnesio e
 di calcio
 
-bianco
 bianco
 blu
 rosso
@@ -1045,11 +1044,6 @@ arancione
 ×
 ×
 ×
-×
-
-E 101
-E 150
-E 160 c
 
 rosso
 
@@ -1092,6 +1086,9 @@ Esente da ioni di cianuro
 
 E 174
 E 171
+E 101
+E 150
+E 160 c
 
 817.023.31
 
@@ -1137,14 +1134,14 @@ insolubili, di tali coloranti.
 
 11
 
-Allegato 38
+Allegato 39
 (art. 2 cpv. 2 e art. 3 cpv. 1 lett. h)
 
 817.023.31
 
 12
 
-8
+9
 
 Le sostanze contrassegnate dal simbolo (+) possono essere aggiunte ai cosmetici anche in concentrazioni diverse da quelle specificate nel
 presente elenco per altri scopi specifici risultanti dalla presentazione del prodotto, ad esempio: come deodorante nei saponi e come agente
@@ -1157,8 +1154,8 @@ Nel presente allegato si intendono per:
 acetato;
 – esteri: gli esteri di metile, etile, propile, isopropile, butile, isobutile e fenile.
 
-Tutti i preparati contenenti formaldeide o sostanze che figurano nel presente allegato in grado di scindere la formaldeide devono obbligatoriamente indicare sull’etichetta la dicitura: «Contiene formaldeide», se la concentrazione della formaldeide nel prodotto finito supera lo
-0,05 %.
+Tutti i preparati contenenti formaldeide o sostanze che figurano nel presente allegato in grado di scindere la formaldeide devono obbligatoriamente indicare sull’etichetta la dicitura: «Contiene formaldeide», se la concentrazione della formaldeide nel prodotto finito supera
+lo 0,05 %.
 
 2.
 
@@ -1168,7 +1165,7 @@ Tutti i preparati contenenti formaldeide o sostanze che figurano nel presente al
 
 5.
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 7 mar. 2008 (RU 2008 1103).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 27 apr. 2009, in vigore dal 25 mag. 2009 (RU 2009 2309).
 
 Nel presente allegato si definiscono conservanti le sostanze che vengono aggiunte ai cosmetici principalmente per impedirvi lo sviluppo di
 microorganismi.
@@ -1186,57 +1183,44 @@ Derrate alimentari e oggetti d'uso
 
 13
 
-0,5 %
-
-10,0 %
-
-6,0 %
-
-filtro UV
-
-Acido benzoico, 4,4’-[[6-[[4-[[(1,1-dimetil- filtro UV
-etil) ammino]carbonil]fenil]ammino]-1,3,5triazin- 2,4diil]diimmino]bis,bis(2-etilesile)
-estere’ (n. CAS 154702-15-5)
-(vedi Diethylhexyl butamidotriazone (INCI))
-Acido benzoico, suoi sali ed esteri (+)
-ad attività antimicrobica
-
-5,0 %
-
-filtro UV
-
-2,0 %
-
-tintura ossidante per
-capelli
-
-Acido 4-amminobenzoico (vedi PABA)
-Acido 4-amminobenzoico – estere etilico
-etossilato (vedi PEG 25 PABA)
-Acido benzilidencamforsolfonico (INCI);
-Acido α-(2-ossoborn-3-iliden)-toluen-4solfonico e sali
-
-0,1 %
-
-ad attività antimicrobica
-
+Abies alba cone oil e extract
+(n. CAS 90028-76-5)
+Abies alba needle oil e extract
+(n. CAS 90028-76-5)
+Abies balsamea needle oil e extract
+(n. CAS 85085-34-3)
+Abies pectinata needle oil e extract
+(n. CAS 92128-34-2)
+Abies sibirica needle oil e extract
+(n. CAS 91697-89-1)
 Acetato di idrossimetilammina sodico;
 (Glicinato di N-(idrossimetile) sodico)
 3-Acetil-6-metil-2,4-(3H)-pirandione
 e sali (vedi Acido deidroacetico)
-Acid Black n. 52 (n. CAS 16279-54-2)
-e suoi sali
+Acetyl hexamethyl indan; 1,2,3,3,6Esametilindan-5-il metilchetone
+(n. CAS 15323-35-0)
+0,5 %
 
-calcolato in acido
+2,0 %
 
-calcolato in acido
+Ad attività antimicrobica
 
-in combinazione con
-perossido d’idrogeno
-al massimo 1,0 %
+a. Prodotti che rimangono
+sulla pelle
+b. Prodotti da risciacquare
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -1264,78 +1248,52 @@ Cosmetici
 
 14
 
-Acido 2-fenil-benzimidazolo-5-solfonico e suoi sali di potassio, sodio e
-trietanolammina
-
-Acido deidroacetico e suoi sali;
-3-Acetil-6-metil-2,4-(3H)-pirandione
-Acido etidronico e suoi sali;
-Acido 1-idrossi-etiliden-difosfonico
-
-filtro UV
-
-a. prodotti per la cura dei
-capelli
-b. saponi
-
-8,0 %
-
-b. prodotti per la messa in
-piega dei capelli
-ad attività antimicrobica
-
-8,0 %
-
-0,2 %
-
-1,5 %
-
-0,6 %
-
-18,0 %
-
-c. altri prodotti (i prodotti 3,0 %
-per la messa in piega
-dei capelli e per il bagno
-esclusi)
-a. prodotti per il bagno
-
-calcolato in %
-dell’acido borico
-
-0,5 %
-
-b. prodotti per la cura
+Acido 4-amminobenzoico – estere etilico
+etossilato (vedi PEG 25 PABA)
+Acido benzilidencamforsolfonico (INCI);
+Filtro UV
+Acido α-(2-ossoborn-3-iliden)-toluen-4solfonico e sali
+Acido benzoico, 4,4’-[[6-[[4-[[(1,1-dimetiletil) ammino]carbonil]fenil]ammino]-1,3,5triazin- 2,4diil]diimmino]bis,bis(2-etilesile)
+estere
+(vedi Diethylhexyl butamidotriazone (INCI))
+Acido benzoico (n. CAS 65-85-0) e
+Ad attività antimicrobica
+il suo sale di sodio (n. CAS 532-32-1)
+a. Prodotti da risciacquare
+b. Prodotti per la cura
 della bocca
+c Prodotti che rimangono
+sulla pelle
+Calcolato in
+acido
+Idem
+Idem
 
-Tetraborati
+a. 2,5 %
+b. 1,7 %
+c. 0,5 %
 
-calcolato in %
-dell’acido borico
+Calcolato in
+acido
 
-5,0 %
+6,0 %
 
-a. talchi
+Tutti i prodotti cosmetici,
+eccetto quelli per la cura
+della bocca
+a. Prodotti che rimangono a. 0,1 %
+sulla pelle, tranne:
+a.1.: prodotti idroalcolici a. 1. 1,0 %
+a.2.: profumo
+a. 2. 2,5 %
+a.3.: creme profumanti
+a. 3. 0,5 %
+b. Prodotti da risciacquare: b. 0,2 %
 
-Acido borico, borati e tetraborati ad
-eccezione della sostanza no 1184
-nell’allegato 4
-
-calcolato in acido
-libero
-calcolato in acido
-libero
-calcolato in acido
-
-calcolato in acido
-borico
-calcolato in acido
-
-calcolato in acido
-borico
-
-calcolato in %
-dell’acido borico
+Acetyl hexamethyl tetralin;
+1-(5,6,7,8-Tetraidro-3,5,5,6,8,8- esametil-2naftil)etan-1-one
+(AHTN)
+(n. CAS 21145-77-7, 1506-02-1)
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -1346,27 +1304,8 @@ a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-Vietato negli aerosol.
-
-Vietato nei prodotti destinati alla cura dei bambini al
-di sotto di 3 anni.
-«Da non usare per l’igiene dei bambini al di sotto di
-3 anni.», «Da non usare su pelle irritata o ferita.»
-Vietato nei prodotti destinati alla cura dei bambini al
-di sotto di 3 anni.
-«Da non usare per l’igiene dei bambini al di sotto di
-3 anni.», «Evitare di ingerirlo.»
-Vietato nei prodotti destinati alla cura dei bambini al
-di sotto di 3 anni.
-«Da non usare per l’igiene dei bambini al di sotto di
-3 anni.», «Da non usare su pelle irritata o ferita.»,
-«Contiene borati e tetraborati.» (per un tenore
-> 1,5 % di borato solubile).
-Non nei prodotti destinati ai bambini di età inferiore
-ai 3 anni
-«Non utilizzare per la cura di bambini di età
-inferiore ai 3 anni.»
-Sciacquare con cura.
+a. Tranne i prodotti per la cura
+della bocca
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -1376,78 +1315,174 @@ b. Impiego
 
 15
 
-Acido 2-idrossi-4-metossibenzofenone5-sulfonico; benzofenone-4
-(vedi Sulisobenzone)
-Acido 2-idrossi-4-metossibenzofenone5-sulfonico sale di sodio;
-(vedi Benzofenone-5)
-Acido ossalico, suoi esteri e suoi sali
-alcalini
-Acido α-(2-ossoborn-3-iliden)-toluene-4solfonico e suoi sali;
-Acido benzilidencanforsolfonico
-
+Acido deidroacetico e suoi sali;
+3-Acetil-6-metil-2,4-(3H)-pirandione
+Acido etidronico e suoi sali;
 Acido 1-idrossi-etiliden-difosfonico
-(vedi Acido etidronico)
-Acido idrossietilpicramico
-(n. CAS 99610-72-7) e i suoi sali
 
-prodotto per la cura dei
-capelli
-filtro UV
+Tetraborati
 
-a. tintura ossidante per
-capelli
-b. tintura ossidante per
+a. Prodotti per la cura dei
 capelli
 
-Acido 2,2’-(1,4-fenilen)-bis-1Hbenzimidazol-4,6-disulfonico, sale di sodio
-(vedi Bisimidazilato)
-Acido 3,3’-(1,4-fenilenedimetilene)- bis
-filtro UV
--(7,7-dimetil-2-ossobiciclo [2,2,1]-epta-1-ilmetansolfonico) e suoi sali;
-Acido tereftalidendicanforsolfonico
-Acido formico e il suo sale sodico (+)
-ad attività antimicrobica
-Acido 4-idrossibenzoico, suoi sali ed
-ad attività antimicrobica
-esteri (+)
+8,0 %
+
+b. Prodotti per la messa in
+piega dei capelli
+Ad attività antimicrobica
+1,5 %
+
+0,6 %
+
+18,0 %
+
+a. Prodotti per il bagno
+
+3,0 %
+
+c. Altri prodotti (esclusi i
+prodotti per la messa in
+piega dei capelli e per il
+bagno)
+
+Calcolato in % Vietato nei prodotti destinati ai bambini di età
+dell’acido
+inferiore ai 3 anni.
+borico
+«Da non usare per l’igiene dei bambini di età
+inferiore ai 3 anni.», «Da non usare su pelle irritata
+o ferita.»
+Calcolato in % Vietato nei prodotti destinati ai bambini di età
+dell’acido
+inferiore ai 3 anni.
+borico
+«Da non usare per l’igiene dei bambini di età
+inferiore ai 3 anni.», «Non ingerire.»
+Calcolato in % Vietato nei prodotti destinati ai bambini di età
+dell’acido
+inferiore ai 3 anni.
+borico
+«Da non usare per l’igiene dei bambini di età
+inferiore ai 3 anni.», «Da non usare su pelle irritata
+o ferita.», «Contiene borati e tetraborati.» (per un
+tenore
+> 1,5 % di borato solubile).
+Calcolato in
+Vietato nei prodotti destinati ai bambini di età
+acido borico inferiore ai 3 anni
+«Da non usare per l’igiene dei bambini di età
+inferiore ai 3 anni.»
+Calcolato in
+Sciacquare con cura.
+acido borico
+Calcolato in
+Vietato negli aerosol.
+acido
+Calcolato in
+acido libero
+
+5,0 %
+
+0,5 %
+
+Calcolato in
+acido
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+0,5 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Prodotti per la cura
+della bocca
+
+Sali di acido benzoico diversi da quelli
+elencati sotto acido benzoico e esteri di acido
+benzoico
+a. Talchi
+Acido borico, borati e tetraborati ad
+eccezione della sostanza no 1184
+nell’allegato 4
 
 a. Sostanze
 
 Cosmetici
 
-6,0 %
+Calcolato in
+acido
+Calcolato in
+acido
+Con un estere
+calcolato in
+acido, miscele
+di esteri
 
-5,0 %
+0,5 %
+
+16
+
+Acido 1-idrossi-etiliden-difosfonico
+(vedi Acido etidronico)
+Acido idrossietilpicramico
+(n. CAS 99610-72-7) e suoi sali
+
+Acido 4-idrossibenzoico, suoi sali ed
+esteri
+
+a. Tintura ossidante per
+capelli
+b. Tintura non ossidante
+per capelli
+
+Ad attività antimicrobica
 
 b. 1,0 %
 
 a. 3,0 %
 
-calcolato in acido
-
-in combinazione
-con perossido
-d’idrogeno
-al massimo 1,5 %
-
-calcolato in acido
-calcolato in acido
-con un estere
-calcolato in acido,
-miscele di esteri
-
-0,5 %
-0,4 %
 0,8 %
 
-calcolato in acido
+0,4 %
 
-10,0 %
+In combinazione con
+perossido
+d’idrogeno
+al massimo
+1,5 %
+
+Calcolato in
+acido libero
+Calcolato in
+acido
+
+0,2 %
+
+b. Saponi
+8,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-«Solo per uso professionale.»
+b. Impiego
+
+Acido 2-fenil-benzimidazolo-5-solFiltro UV
+fonico e suoi sali di potassio, sodio e
+trietanolammina
+Acido 2,2’-(1,4-fenilen)-bis-1Hbenzimidazol-4,6-disulfonico, sale di sodio
+(vedi Bisimidazilato)
+Acido 3,3’-(1,4-fenilenedimetilene)- bis
+-(7,7-dimetil-2-ossobiciclo [2,2,1]-epta-1-ilmetansolfonico) e suoi sali
+(vedi acido tereftalidendicanforsolfonico)
+Acido formico e il suo sale sodico
+Ad attività antimicrobica
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
 
 a. e b.
 «Il prodotto può provocare una reazione allergica.»
@@ -1456,45 +1491,163 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-16
+Ad attività antimicrobica
 
-0,6 %
+a. Prodotti per la cura dei
+capelli
+b. Altri Prodotti
 
-3,0 %
-
-sostanza antiforfora
-
-ad attività antimicrobica
-
-2,0 %
-
-sostanza cheratolitica
-
-Acido sorbico e suoi sali (+)
-Acido tereftalidendicanforsolfonico (vedi
-Acido 3,3’-(1,4-fenilenedimetilene)- bis
--(7,7-dimetil-2-ossobiciclo [2,2,1]-eptilmetansolfonico) e suoi sali)
-
-2,0 %
-0,5 %
-
-ad attività antimicrobica
-ad attività antimicrobica
-
-Acido propionico e suoi sali (+)
 Acido salicilico e suoi sali (+)
 
-calcolato in acido
+Acido salicilico
+(n. CAS 69-72-7)
 
-calcolato in acido
+17
 
-calcolato in acido
+2,0 %
 
-calcolato in acido
-calcolato in acido
+Ad attività antimicrobica
+
+b. 2,0 %
+
+a. 3,0 %
+
+0,5 %
+
+6,0 %
+
+5,0 %
+
+Calcolato in
+acido
+
+Calcolato in
+acido
+Calcolato in
+acido
+
+Calcolato in
+acido
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
+
+Prodotti per la cura dei
+capelli
+Filtro UV
+
+b. Impiego
+
+Acido 2-idrossi-4-metossibenzofenone5-sulfonico; benzofenone-4
+(vedi Sulisobenzone)
+Acido 2-idrossi-4-metossibenzofenone5-sulfonico e sale di sodio;
+(vedi Benzofenone-4 e Benzofenone-5)
+Acido ossalico, suoi esteri e suoi sali
+alcalini
+Acido α-(2-ossoborn-3-iliden)-toluene-4solfonico e suoi sali;
+Acido benzilidencanforsolfonico
+Acido propionico e suoi sali
+
+a. Sostanze
+
+Cosmetici
+
+Da non usare nei preparati per bambini di età
+inferiore ai 3 anni, esclusi gli shampoo.
+Per i prodotti che potrebbero essere utilizzati per
+l’igiene dei bambini di età inferiore ai 3 anni e che
+restano a contatto prolungato con la pelle:
+«Da non usare per l’igiene dei bambini di età
+inferiore ai 3 anni.»
+Da non usare nei preparati per bambini di età
+inferiore ai 3 anni, esclusi gli shampoo.
+Per i prodotti che potrebbero essere utilizzati per
+l’igiene dei bambini di età inferiore ai 3 anni e che
+restano a contatto prolungato con la pelle:
+«Da non usare per l’igiene dei bambini di età
+inferiore ai 3 anni.»
+Per scopi diversi dall’inibizione dello sviluppo di
+microrganismi nel prodotto. Questo scopo deve
+essere specificato nella presentazione del prodotto.
+
+«Solo per uso professionale.»
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Ad attività antimicrobica
+
+Acido sorbico e suoi sali
+
+18
+
+5,0 %
+
+2,0 %
+
+c. Altri prodotti per il
+trattamento dei capelli,
+da risciacquare
+
+8,0 %
+
+11,0 %
+
+0,6 %
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Uso professionale: «Solo per uso professionale.»
+Pronto per
+l’uso pH 7-9,5; Altre istruzioni per l’uso ed avvertenze vedi uso
+generale.
+calcolato
+in acido
+Uso generale: «Contiene sali dell’acido tioglicolico.
+Pronto per
+l’uso pH 7-9,5; Seguire le istruzioni per l’uso. Da conservare
+lontano dalla portata dei bambini».
+calcolato
+in acido
+Le istruzioni per l’uso devono comprendere le
+seguenti indicazioni:
+– «Evitare il contatto con gli occhi.»
+– «Se il prodotto viene a contatto con gli occhi
+sciacquarli immediatamente e abbondantemente
+con acqua e consultare uno specialista.»
+– «Indossare guanti appropriati.»
+Idem come lettera a, ad eccezione della
+Pronto per
+raccomandazione di indossare guanti.
+l’uso pH 712,7; calcolato
+in acido
+Idem come lettera a, ad eccezione della
+Pronto per
+raccomandazione di indossare guanti.
+l’uso
+pH 7-9,5;
+calcolato
+in acido
+
+Calcolato in
+acido
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Prodotti per la
+depilazione
+
+Acido tereftalidendicanforsolfonico
+(vedi Acido 3,3’-(1,4-fenilenedimetilene)- bis
+-(7,7-dimetil-2-ossobiciclo [2,2,1]-eptilmetansolfonico) e suoi sali)
+Acido tioglicolico e suoi sali
+a. Prodotti per
+l’arricciatura o lo
+stiraggio dei capelli
 
 b. Impiego
 
@@ -1502,79 +1655,70 @@ a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-Da usare solo in prodotti sciacquabili.
-Da non usare nei preparati per bambini al di sotto di
-3 anni
+12 %
+4,0 %
+2,0 %
 
-Da non usare nei preparati per bambini al di sotto di
-3 anni; esclusi gli shampoo.
-Soltanto per i prodotti che restano a contatto prolungato con la pelle e che potrebbero essere utilizzati
-per l’igiene dei bambini al di sotto di 3 anni:
-«Da non usare per l’igiene dei bambini al di sotto di
-3 anni.»
+b. Preparati per la cura
+della pelle
+c. Preparati per la cura
+delle unghie
+d. Preparati per la cura
+della bocca
 
-d. Modalità d’impiego/avvertenze (in corsivo)
+19
 
-817.023.31
+Alcol di amilcinnamilico
+(n. CAS 101-85-9)
 
-17
+Cloruro di cetrimonio
+
+N-Alchil(C12–22)-trimetilammonio,
+-bromuro e –cloruro di (+)
+Cloruro di behenil trimetilammonio,
+bromuro
+
+2,0 %
+
+Tinture non ossidanti per
+capelli
+a. Preparati per il
+trattamento dei capelli
+
+Profumo
+
+3,0 %
+
+5,0 %
+
+Antistatico
+Antistatico
+
+0,1 %
+
+Ad attività antimicrobica
+
+0,1 %
+
+0,2 %
+
+Ad attività antimicrobica
 
 Acido 10-undecilinico, suoi sali
-ed esteri (+)
+ed esteri
 Acid Red n. 33
 (n. CAS 3567-66-6) e suoi sali
 Acqua ossigenata o altri composti o
 miscele che liberano H2O2, compreso
 perossido di urea o perossido di zinco
+Libera o
+legata
 
-a. prodotti per
-l’arricciatura o lo
-stiraggio dei capelli
-
-Acido tioglicolico e suoi sali
-
-5,0 %
-
-8,0 %
-
-11,0 %
-
-tinture ossidanti per
-capelli
-a. preparati per il
-trattamento dei capelli
-12 %
-
-2,0 %
-libero o legato
-
-pronto per l’uso
-pH 7-12,7;
-calcolato in acido
-pronto per l’uso
-pH 7-9,5; calcolato
-in acido
-calcolato in acido
-
-pronto per l’uso
-pH 7-9,5; calcolato
-in acido
-pronto per l’uso
-pH 7-9,5; calcolato
-in acido
+Calcolato in
+acido
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
-
-2,0 %
-c. altri prodotti per il
-trattamento dei capelli,
-destinati ad essere eliminati dopo l’applicazione
-ad attività antimicrobica
-0,2 %
-
-b. prodotti per la
-depilazione
 
 b. Impiego
 
@@ -1582,223 +1726,285 @@ a. Sostanze
 
 Cosmetici
 
-a.: «Indossare guanti appropriati.»
-
-Idem come lettera a ad eccezione della
-raccomandazione di indossare guanti.
-
-Uso professionale: «Solo per uso professionale.»
-Altre istruzioni per l’uso ed avvertenze vedi uso
-generale.
-Uso generale: «Contiene sali dell’acido tioglicolico.
-Seguire le istruzioni per l’uso. Da conservare
-lontano dalla portata dei bambini».
-Le istruzioni per l’uso devono comprendere le
-seguenti frasi:
-– «Evitare il contatto con gli occhi.»
-– «Se il prodotto viene a contatto con gli occhi
-sciacquarli immediatamente e abbondantemente
-con acqua e consultare uno specialista.»
-– «Indossare guanti appropriati.»
-Idem come lettera a ad eccezione della
-raccomandazione di indossare guanti.
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-ad attività antimicrobica
-solvente, sostanze odorose
-e aromatiche - composti
-
-Alcol benzilico (+)
-(CAS-Nr. 100-41-6)
-
-18
-
-profumo
-
-Alcol anisilico
-
-2,0 %
-
-c. preparati per la cura
-delle unghie
-d. preparati per la cura
-della bocca
-ad attività antimicrobica
-profumo
-
-4,0 %
-
-b. preparati per la cura
-della pelle
-
-1,0 %
-libero
-
-0,1 %
-
-0,1 %
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-b. Impiego
-
-Alcol di amilcinnamilico
-(n. CAS 101-85-9)
-
-N-Alchil(C12–22)-trimetilammonio,
--bromuro e –cloruro di (+)
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
 Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
 
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+Unicamente in prodotti da risciacquare: «Se il
+prodotto viene a contatto con gli occhi sciacquarli
+immediatamente.»
+Unicamente in prodotti da risciacquare.
 
 a., b., c.: «Contiene acqua ossigenata. Evitare il
 contatto con gli occhi. Se il prodotto viene a contatto
 con gli occhi sciacquarli immediatamente.»
 
+a.: «Indossare guanti appropriati.»
+
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-profumo
+Profumo
 
-ad attività antimicrobica
-denaturante per l’alcol
+Ad attività antimicrobica
+Solvente per sostanze
+odorose e aromatiche
+
+Profumo
+
+Ad attività antimicrobica
+Denaturante per l’alcol
 etilico e l’alcol
 isopropilico
-profumo
+
+Alcol anisilico
+(n. CAS 105-13-5)
+
+Alcol benzilico (+)
+(n. CAS 100-51-6)
 
 Alcol cinnamilico
 (n. CAS 104-54-1)
 
-Alcol dicloro-2,4-benzilico (+)
-
+Alcol dicloro-2,4-benzilico
 Alcol metilico;
 metanolo
 
+20
+
+Allyl butyrate;
+2-Propenil butanoato
+(n. CAS 2051-78-7)
+Allyl caproate;
+Esanoato di allile
+(n. CAS 123-68-2)
+Allyl cinnamate;
+2-Propenil-3-fenil-2- propenoato
+(n. CAS 1866-31-5)
+
+b. Impiego
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+0,15 %
+5,0 %
+
+1,0 %
+Libera
+
+Calcolato in %
+dell’alcol
+etilico
+e isopropilico
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+21
+
+Allyl isoamyloxyacetate
+(n. CAS 67634-00-8)
+Allyl isovalerate;
+3-metilbutanoato di 2-propenile
+(n. CAS 2835-39-4)
+Allyl 2-methylbutoxyacetate
+(n. CAS 67634-01-9)
+Allyl nonanoate
+(n. CAS 7493-72-3)
+Allyl octanoate;
+Caprilato di 2-allile
+(n. CAS 4230-97-1)
+Allyl phenoxyacetate; Fenossiacetato di 2propenile
+(n. CAS 7493-74-5)
+
+Allyl cyclohexylacetate; Cicloesilacetato di 2propenile
+(n. CAS 4728-82-9)
+Allyl cyclohexyloxyacetate
+(n. CAS 68901-15-5)
+Allyl cyclohexylpropionate; 2-Propenile-3cicloesilpropionato
+(n. CAS 2705-87-5)
+Allyl heptanoate;
+Butanoato di 2-propenile
+(n. CAS 142-19-8)
+Allyl heptine carbonate; Ott-2-inoato di allile
+(n. CAS 73157-43-4)
+
+a. Sostanze
+
+Cosmetici
+
+b. Impiego
+
+0,002 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Questa sostanza non deve essere utilizzata in combinazione con qualsiasi altro estere di acido 2alcanoico (p.e. carbonato di metileptino)
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
 b. 2,0 %
 
-b. tintura non ossidante
+b. Tintura non ossidante
 per capelli
-tintura ossidante per
+Tintura ossidante per
 capelli
 
 4-Ammino-m-cresolo
 (n. CAS 2835-99-6) e suoi sali
 
-19
+22
 
 a. 2,0 %
 
-a. tintura ossidante per
+a. Tintura ossidante per
 capelli
 
 3,0 %
 
 1,5 %
 
-per la cura dei capelli
+In combinazione con
+perossido
+d’idrogeno al
+massimo 1,5 %
 
-5,0 %
-
-0,15 %
-
-in combinazione con
-perossido d’idrogeno
-al massimo 1,5 %
-
-in combinazione con
-perossido d’idrogeno
-al massimo 1,0 %
-
-calcolato in %
-dell’alcol etilico
-e isopropilico
+In combinazione con perossido d’idrogeno
+al massimo
+1,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
+Per la cura dei capelli
+
+Profumo
+
+b. Impiego
+
 Amil-4-metossicinnamato
-(vedi Isoamil-p-metossicinnamato)
+(vedi Isoamil-p-metossicinnamato,
+miscela di isomeri)
 Aminexil;
 2,4-Diamminopirimidina-3-ossido
 2-Ammino-6-cloro-4-nitrofenolo
 (n. CAS 6358-09-4) e suoi sali
 
+Allyl phenylacetate; Benzeneacetato di 2propenile
+(n. CAS 1797-74-6)
+Allyl propionate
+(n. CAS 2408-20-0)
+Allyl trimethylhexanoate
+(n. CAS 68132-80-9)
+Allyl 3,5,5-trimethylhexanoate
+(n. CAS 71500-37-3)
 Amilcinnamaldeide
 (n. CAS 122-40-7)
 
-b. Impiego
-
 a. Sostanze
 
-Cosmetici
+Derrate alimentari e oggetti d'uso
 
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
 Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
 
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+Il livello di alcol senza allile nell’estere deve essere
+inferiore allo 0,1 %
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-tintura ossidante per
-capelli
-tintura ossidante per
-capelli
-tintura ossidante per
-capelli
-tintura ossidante per
-capelli
-a. tintura ossidante per
-capelli
-b. tintura non ossidante
-per capelli
-a. tintura ossidante per
-capelli
-b. tintura non ossidante
-per capelli
-tintura ossidante per
-capelli
-tintura ossidante per
+Tintura ossidante per
 capelli
 
-6-Ammino-o-cresolo
-(n. CAS 17672-22-0) e suoi sali
+Tintura ossidante per
+capelli
+
+Tintura ossidante per
+capelli
+
+a. Tintura ossidante per
+capelli
+b. Tintura non ossidante
+per capelli
+Tintura ossidante per
+capelli
+
+Tintura ossidante per
+capelli
 
 3-Ammino-2,4-diclorofenolo
 (n. CAS 61693-42-3) e suoi sali
@@ -1809,29 +2015,22 @@ capelli
 4-Ammino-2-idrossitoluene
 (n. CAS 2835-95-2) e suoi sali
 
-2-Ammino-3-nitrofenolo
-(n. CAS 603-85-0) e suoi sali
-
-o-Amminofenolo
-(n. CAS 95-55-6) e suoi sali
-
-20
-
-Ammoniaca
+4-Ammino-3-nitrofenolo
+(n. CAS 610-81-1) e suoi sali
 
 m-Amminofenolo
 (n. CAS 591-27-5) e suoi sali
 
-4-Ammino-3-nitrofenolo
-(n. CAS 610-81-1) e suoi sali
+o-Amminofenolo
+(n. CAS 95-55-6) e suoi sali
+
+23
 
 b. Impiego
 
 a. Sostanze
 
-Derrate alimentari e oggetti d'uso
-
-6,0 %
+Cosmetici
 
 2,0 %
 
@@ -1841,134 +2040,121 @@ b. 3,0 %
 
 a. 3,0 %
 
-b. 3,0 %
-
-a. 3,0 %
-
 3,0 %
 
 3,0 %
 
 2,0 %
-
-3,0 %
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,0 %
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,0 %
-calcolato in NH3
-«Contiene ammoniaca.» (tenore superiore al 2 %).
-
-in combinazione con a. e b.
-perossido d’idrogeno «Il prodotto può provocare una reazione allergica.»
+In combina«Il prodotto può provocare una reazione allergica.»
+zione con
+perossido
+d’idrogeno al
+massimo 1,0 %
+In combinazione con
+perossido
+d’idrogeno al
 massimo 1,5 %
-
-in combinazione con
-perossido d’idrogeno
-al massimo 1,5 %
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,0 %
-in combinazione con
-perossido d’idrogeno
-al massimo 1,5 %
-in combinazione con
-perossido d’idrogeno
-al massimo 1,5 %
-in combinazione con a. e b.
-perossido d’idrogeno «Il prodotto può provocare una reazione allergica.»
-al massimo 1,5 %
+In combinazione con
+perossido
+d’idrogeno al
+massimo 1,5 %
+In combinaa. e b.
+zione con
+«Il prodotto può provocare una reazione allergica.»
+perossido
+d’idrogeno
+massimo 1,5 %
+«Il prodotto può provocare una reazione allergica.»
+In combinazione con
+perossido
+d’idrogeno al
+massimo 1,0 %
+In combinazione con
+perossido
+d’idrogeno al
+massimo 1,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
 817.023.31
 
-21
-
-Benzalconio, cloruro, bromuro e
-saccarinato di (+)
-
-Basic Violet n. 14
-(n. CAS 632-99-5) e suoi sali
+a. Prodotti per la cura dei
+capelli, da risciacquare
 
 Anisotriazina
 (vedi Bis-etilesilossifenolmetossifeniltriacina)
 Arbutino; arbutoside
 (vedi Idrochinone-mono-β-D-gluco
 piranoside)
-Basic Blue n. 7
-(n. CAS 2390-60-5)
-Basic Blue n. 26
-(n. CAS 2580-56-5) e i suoi sali
+Benzalconio, cloruro, bromuro e
+saccarinato di (+)
 
-a. Sostanze
+24
 
-Cosmetici
-
-tintura ossidante per
-capelli
-a. tintura ossidante per
-capelli
-b. tintura non ossidante
-per capelli
-a. tintura ossidante per
-capelli
-b. tintura non ossidante
-per capelli
-a. Prodotti per la cura dei
-capelli destinati a essere
-risciacquati
-
-b. Impiego
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
 
 3%
 
 b. 0,3 %
 
-a. 0,3 %
+0,1 %
 
-b. 0,5 %
+Amylcyclopentenone;
+2-Pentileciclopent-2-en-1-one
+(n. CAS 25564-22-1)
+Amylvinylcarbinyl acetate; 1-Otten-3-il
+acetato
+(n. CAS 2442-10-6)
 
-a. 0,5 %
+817.023.31
 
-0,2 %
+Tenore superiore al 2 %: «Contiene ammoniaca.»
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-Come cloruro di
-a. «Evitare il contatto con gli occhi.»
-benzalconio; nel
-prodotto finito le
-concentrazioni di
-cloruro, bromuro e
-saccarinato di benzalconio, con catena
+Come cloruro a. «Evitare il contatto con gli occhi.»
+di benzalconio;
+nel prodotto
+finito le concentrazioni di
+cloruro, bromuro e saccarinato
+di benzalconio,
+con catena
 alchilica pari o
-inferiore a C14, non
-devono superare lo
-0,1 % (espresso in
-benzalconio)
+inferiore a C14,
+non devono
+superare lo
+0,1 % (espresso
+in benzalconio)
 
-in combinazione con
-perossido d’idrogeno
-al massimo 0,15 %
-
-in combinazione con
-perossido d’idrogeno
-al massimo 0,25 %
+Calcolato in
+NH3
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-817.023.31
+6,0 %
 
-filtro UV
-filtro UV
+b. Impiego
+
+Ammoniaca
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+5,0 %
+5,0 %
+
+Filtro UV
+
+Filtro UV
+Filtro UV
 
 Benzofenone-3 (INCI);
 Ossibenzone (INN)
@@ -1976,47 +2162,67 @@ Ossibenzone (INN)
 Benzofenone-4 (INCI);
 2-idrossi-metossibenzofenon-5-solfonico;
 Sulisobenzone (INN)
+Benzofenone-5 (INCI);
+Sale sodico dell’acido 2-idrossi-4metossibenzofenon-5-sulfonato
+e sale sodico
 
-22
+25
 
-profumo
+10,0 %
 
-filtro UV
+Profumo
+
+2,0 %
+
+Filtro UV
 
 3-Benzilidene canfora (INCI);
 3-Benziliden-bornan-2-one
 Benzoato di benzile
 (n. CAS 120-51-4)
 
-ad attività antimicrobica
+0,15 %
+
+Ad attività antimicrobica
 
 2-Benzil-4-clorofenolo
 (vedi Clorofene)
 Benzilemiformale
 
-5,0 %
-
-5,0 %
-
-2,0 %
-
-0,15 %
-
 0,1 %
 
-3,0 %
-
-antistatico
-ad attività antimicrobica
+Ad attività antimicrobica
 
 0,1 %
 
 b. Altri prodotti
 
-Come cloruro di
-benzalconio
-calcolato in cloruro
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Calcolato in
+sulfonato
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+«Contiene ossibenzone.»
+(escluso il caso in cui sono utilizzate concentrazioni
+< 0,5 % e la sostanza serve solo alla sicurezza del
+prodotto).
+
+Da usare solo in prodotti sciacquabili. Sostanza in
+grado di scindere la formaldeide (vedi indicazioni
+all’inizio del presente allegato).
+
+Come cloruro b. «Evitare il contatto con gli occhi.»
 di benzalconio
+a. Unicamente per prodotti da risciacquare.
+b. Per prodotti che rimangono sulla pelle, esclusi
+prodotti per uso orale.
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -2027,72 +2233,56 @@ Benzetonio, cloruro di (INCI)
 
 a. Sostanze
 
-Derrate alimentari e oggetti d'uso
-
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-«Contiene ossibenzone.»
-(escluso il caso in cui sono utilizzati < 0,5 % e la
-sostanza serve solo alla sicurezza del prodotto).
-
-Da usare solo in prodotti sciacquabili. Sostanza in
-grado di scindere la formaldeide (vedi indicazioni
-all’inizio del presente allegato).
-
-Nei preparati per il trattamento dei capelli destinati
-ad essere risciacquati.
-a. Unicamente per prodotti destinati ad essere
-risciacquati.
-b. Per prodotti che rimangono sulla pelle, esclusi
-prodotti da assumere oralmente.
-
-b. «Evitare il contatto con gli occhi.»
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
+Cosmetici
 
 b. Impiego
 
-23
+26
 
-Bronopol (+);
+Butilmetossidibenzoilmetano (INCI);
+4-terz.-Butil-4-metossi-dibenzoil-metan;
+Avobenzone (INN)
+4-tert.-Butyldihydrocinnamaldehyde;
+3-(4-Terz-butilfenil)propionaldeide
+(n. CAS 18127-01-0)
+
+Bronopol;
 2-Bromo-2-nitro-propandiolo
 2-(4-terz-butilbenzil)- propionaldeide
 (n. CAS 80-54-6)
-profumo
 
-ad attività antimicrobica
+Filtro UV
 
-Benzofenone-5;
-filtro UV
-Sale sodico dell’acido 2-idrossi-4metossibenzofenon-5-sulfonato di sodio
+Profumo
+
+Ad attività antimicrobica
+
 2-(2H-Benzotriazolo-2-il)-4-metil-6
-–(2-metil-3-(1,3,3,3-tetrametil-1-(trimetilsilil)-ossi)-disilossanil)-propil)
+–(2-metil-3-(1,3,3,3-tetrametil-1-(trimetilsilil)-ossi)-disilossanil)-propil
 –fenolo (vedi Drometrizolo-trisilossano)
 Bisimidazilato
 (vedi acido fenildibenzimidazoltetrasulfonato,
-sale sodico)
+sale disodico)
 Bismuto(III), citrato basico di
-tintura metallica per i
+Tintura metallica per i
 capelli
 Bismuto(III), gallato basico di e nitrato
-tintura metallica per i
-capelli
+Tintura metallica per i
 basico di
+capelli
+Ad attività antimicrobica
 Bromclorofene (+);
-ad attività antimicrobica
 2,2’-Metilene-bis (6-bromo-4-clorofenolo)
 5-Bromo-5-nitro-1,3-diossano
-ad attività antimicrobica
+Ad attività antimicrobica
 
 a. Sostanze
 
-Cosmetici
+Derrate alimentari e oggetti d'uso
+
+0,6 %
+
+5,0 %
 
 0,1 %
 
@@ -2104,10 +2294,6 @@ Cosmetici
 
 0,5 %
 
-5,0 %
-
-calcolato in acido
-
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
@@ -2115,8 +2301,7 @@ Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
 
 Da usare solo in prodotti sciacquabili. Evitare la
 formazione di nitrosammine.
@@ -2126,126 +2311,81 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-ad attività antimicrobica
+27
 
 o-Cimen-5-olo
 (vedi 3-Metil-4-(1-metiletil)-fenolo)
-Climbazol (+);
-1-(4-Clorofenossi)-1(1H-imidazolil)3,3-dimetil-2-butanone
-
-24
-
-stabilizzante dell’acqua
-ossigenata
+Cinnamaldeide
+(n. CAS 104-55-2)
 
 8-Chinolinolo e suo solfato;
 (8-Idrossichinolina)
 
-0,5 %
+Profumo
 
 0,03 %
 
+0,2 %
 0,3 %
 
-0,2 %
+In prodotti per la cura della bocca.
+In prodotti che rimangono sulla pelle.
+Solo in prodotti sciacquabili.
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+Calcolato in
+chinino basico
+Idem
+Nei preparati per il trattamento dei capelli, da
+Calcolato
+risciacquare.
+come base
+Calcolato
+Nei preparati per il trattamento dei capelli, da non
+come base
+risciacquare.
 
 0,05 %
 0,2 %
 0,3 %
 0,5 %
 
-ad attività antimicrobica
-
-a. preparati per lavare i
+Ad attività antimicrobica
+a. Preparati per lavare i
 capelli (shampoo)
-b. lozioni per capelli
+b. Lozioni per capelli
+Stabilizzante dell’acqua
+ossigenata
 
 6,0 %
 
-filtro UV
+Filtro UV
 
-Chinino e suoi sali
-
-5,0 %
-
-filtro UV
-
-Butilmetossidibenzoilmetano (INCI);
-1-[4-(1,1-dimetil)fenil]-3-(4metossifenil)propan-1,3-dione;
-Avobenzone (INN)
 Camphor Benzalconium Metosulfate
 (INCI);
 N,N,N-Trimetil 4-(2-ossobornil-3-bornilidenemetil)-anilina metilsolfato
+3-Carene;
+3,7,7-Trimetilbiciclo[4.1.0]ept-3- ene
+(isodiprene)
+(n. CAS 13466-78-9)
+Cedrus atlantica wood oil e extract
+(n. CAS 92201-55-3)
 Cetilpiridinio, cloruro di
 
-calcolato in chinino
-basico
-calcolato in chinino
-basico
-calcolato come
-base
-calcolato come
-base
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-b. Impiego
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
-Nei preparati per il trattamento dei capelli destinati a
-essere risciacquati..
-Nei preparati per il trattamento dei capelli non
-destinati a essere risciacquati.
-
-In prodotti per la cura della bocca.
-In prodotti che rimangono sulla pelle.
-Solo in prodotti sciacquabili.
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-5,0 %
-3%
-
-profumo
-
-profumo
-
-profumo
-
-ad attività antimicrobica
-
-a.
-dentifrici
-b.- altri usi
-
-Cinnamato di benzile
-/n. CAS 103-41-3)
-
-Citrale
-(n. CAS 5392-40-5)
-
-Citronellolo
-(n. CAS 106-22-9)
-
-2-Cloracetammide
-Clorammina-T
-(vedi Tosylchloramidum natricum)
-Clorati di metalli alcalini
-
-25
-
-0,3 %
-
-profumo
-
-Cinnamaldeide
-(n. CAS 104-55-2)
+Chinino e suoi sali
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -2256,90 +2396,42 @@ a. Sostanze
 
 Cosmetici
 
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-«Contiene cloracetammide.»
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-26
-
-Clorofene;
-2-Benzil-4-clorofenolo
-Clorofenesine;
-Etere p-clorofenilglicerico
-
-Clorobutanolo;
-1,1,1-Tricloro-2-metil-2-propanolo
-4-Cloro-m-cresolo (+);
-4-Cloro-metilfenolo
-2-Cloro-6-etilammino-4-nitrofenolo
-(n. CAS 131657-78-8) e suoi sali
-
-0,14 %
-
-collutori
-
-0,2 %
-a. 3,0 %
-
-0,2 %
 0,3 %
+0,2 %
+a. 5,0 %
+b. 3 %
 
-ad attività antimicrobica
-a. tintura ossidante per
-capelli
-b. tintura non ossidante
-per capelli
-ad attività antimicrobica
-ad attività antimicrobica
+Profumo
 
-b. 3,0 %
+Profumo
+
+Ad attività antimicrobica
+Ad attività antimicrobica
+Ad attività antimicrobica
+a. Dentifrici
+b. Altri usi
+
+Citrale
+(n. CAS 5392-40-5)
+
+Citronellolo
+(n. CAS 106-22-9)
+
+Climbazol;
+1-(4-Clorofenossi)-1(1H-imidazolil)3,3-dimetil-2-butanone
+2-Cloracetammide
+Clorammina-T;
+Tosylchloramidum Natrium)
+Clorati di metalli alcalini
+
+28
 
 0,5 %
 
-ad attività antimicrobica
+Profumo
 
-gomme e caramelle per la 0,35 %
-cura dei denti e della bocca
-
-0,3 %
-
-ad attività antimicrobica
-
-Cloresidina, acetato, gluconato e
-idrocloruro di(+)
-
-in combinazione con
-perossido d’idrogeno
-al massimo 1,5 %
-
-calcolato in
-cloresidina
+Cinnamato di benzile
+(n. CAS 103-41-3)
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -2349,6 +2441,92 @@ b. Impiego
 a. Sostanze
 
 Derrate alimentari e oggetti d'uso
+
+«Contiene cloracetammide.»
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+29
+
+Clorofene;
+2-Benzil-4-clorofenolo
+Clorofenesine;
+Etere p-clorofenilglicerico
+
+Clorobutanolo;
+1,1,1-Tricloro-2-metil-2-propanolo
+4-Cloro-m-cresolo;
+4-Cloro-3-metilfenolo
+2-Cloro-6-etilammino-4-nitrofenolo
+(n. CAS 131657-78-8) e suoi sali
+
+0,14 %
+
+Collutori
+
+0,2 %
+a. 3,0 %
+
+Ad attività antimicrobica
+a. Tintura ossidante per
+capelli
+b. Tintura non ossidante
+per capelli
+0,2 %
+0,3 %
+
+Ad attività antimicrobica
+Ad attività antimicrobica
+
+b. 3,0 %
+
+0,5 %
+
+Ad attività antimicrobica
+
+Gomme e caramelle per la 0,35 %
+cura dei denti e della bocca
+
+0,3 %
+
+Ad attività antimicrobica
+
+Cloresidina, acetato, gluconato e
+idrocloruro di
+
+In combinazione con perossido d’idrogeno
+al massimo
+1,5 %
+
+Calcolato in
+cloresidina
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Impiego
+
+a. Sostanze
+
+Cosmetici
 
 Non nei prodotti destinati ai bambini di età inferiore
 ai 12 anni.
@@ -2365,7 +2543,7 @@ raccomandata e della dose giornaliera massima è
 obbligatoria).
 «Contiene clorobutanolo.»
 Vietato negli aerosol.
-Da non usare in prodotti a contatto con la mucosa.
+Da non usare in prodotti a contatto con le mucose.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -2373,221 +2551,155 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 
 b. Impiego
 
-27
+0,02 %
 
-3-Decilossi-2-idrossi- 1-ammino propano,
-idrocloruro di;
-(Decominol, INN)
-Dialcanolammidi di acidi grassi
+Ad attività antimicrobica
 
-Cloruro di 1-(3-cloroallil)-3,5,7- triaza-1azonia adamantano [Quaternium-15]
-Cloruro di metilene
-Cumarina
-(n. CAS 91-64-5)
+30
 
-sostanze attive in superficie
+Cuminum cyminum fruit oil e extract
+(n. CAS 84775-51-9)
 
-ad attività antimicrobica
+a. Prodotti da non risciacquare
+b. Prodotti da risciacquare
 
-profumo
-
-ad attività antimicrobica
-
-4-Cloro-metilfenolo
-(vedi 4-Cloro-m-cresolo)
-5-Cloro-2-metilisotiazolin-3(2H)- one
-ad attività antimicrobica
-+ 2-Metilisotiazolin-3(2H)-one, con MgCl2 e
-Mg(NO3)2
-Cloroxylenolo, INN (+);
-ad attività antimicrobica
-4-Cloro-3,5-dimetilfenolo
-Cloruro d’argento / diossido di titanio
-ad attività antimicrobica
-addotto (20 % AgCl + 80 % TiO2)
-
-a. Sostanze
-
-Cosmetici
-
-0,5 %
+a. 0,4 %
 
 35,0 %
-
-0,2 %
-
-0,02 %
+0,6 %
 
 0,5 %
 
 0,0015 %
 
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
+Olio di cumino
 
-Dialcanolammina libera:
-– massimo 0,5 (nel prodotto finito),
-– massimo 5 % (nel prodotto grezzo).
-Non impiegare con agenti nitrosanti.
-tenore massimo di N-nitrosodialcanol-ammine:
-massimo 50 μg/kg.
-Conservare in recipienti che non contengono nitriti.
-
-Vietato nei prodotti destinati alla cura dei bambini al
-di sotto di 3 anni e in prodotti per la cura delle
-labbra, della bocca e delle parti vicino agli occhi.
-Sostanza in grado di scindere la formaldeide (vedi
-indicazioni all’inizio del presente allegato).
-Contenuto massimo di impurità: 0,2 %.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-
-In rapporto di miscela 3:1 di 5-Cloro-2metilisotiazolin-3(2H)- one
-+ 2-Metilisotiazolin-3(2H)-one
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-tintura ossidante per
-capelli
-tintura ossidante per
-capelli
-
-1,3-bis-(2,4-diamminofenossi)-propano
-(n. CAS 81892-72-0) e suoi sali
-
-2,4-Diammino-5-metilfenossietanolo
-(n. CAS 141614-05-3) e i suoi sali
-
-28
-
-9
-
-3,0 %
-
-2,0 %
-
-4,0 %
-
-10,0 %
-
-Uso generale: «Può causare una reazione allergica.
-Da non usare per tingere ciglia e sopracciglia.»
-Uso professionale: «Solo per uso professionale.
-Indossare guanti appropriati.»
-Non utilizzare sulla pelle (a scopi di decorazione).
-
-«Il prodotto può provocare una reazione allergica.»
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-in combinazione con
-perossido d’idrogeno
-al massimo 2,0 %
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,0 %
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,5 %
+In rapporto di
+miscela 3:1 di
+5-Cloro-2metilisotiazolin-3(2H)- one
++ 2Metilisotiazolin-3(2H)-one
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-Queste sostanze possono essere impiegate da sole o mescolate tra loro. Nel caso di miscele di sostanze, la somma dei quozienti
-(quantità aggiunta/concentrazione massima autorizzata) delle singole sostanze non deve superare 1.
+Ad attività antimicrobica
 
-2,4-Diamminopirimidina-3-ossido
-(vedi Aminexil)
+Cloruro di 1-(3-cloroallil)-3,5,7- triaza-1azonia adamantano (vedi Quaternium-15)
+Cloruro di metilene
+Commiphora erythrea engler var. glabrescens
+engler gum extract e oil
+(n. CAS 93686-00-1)
+Cumarina
+Profumo
+(n. CAS 91-64-5)
 
-tintura ossidante per
-capelli
+Cloroxylenolo, INN (+);
+4-Cloro-3,5-dimetilfenolo
+Cloruro d’argento/diossido di titanio
+addotto (20 % AgCl + 80 % TiO2)
 
-tintura ossidante per
-i capelli
-
-b. Impiego
-
-2,4-Diamminofenossietanolo
-(n. CAS 70643-19-5) e i suoi sali
-
-1,6-Di-(amidino-2-bromofenossi)n-esano e suoi sali
-(vedi Dibromoesamidino)
-1,6-Di-(4-amidinofenossi)-n-esano
-(vedi Esamidina)
-Diamminofenoli9
+4-Cloro-metilfenolo
+(vedi 4-Cloro-m-cresolo)
+Ad attività antimicrobica
+5-Cloro-2-metilisotiazolin-3(2H)- one
++ 2-Metilisotiazolin-3(2H)-one, con MgCl2 e
+Mg(NO3)2
 
 a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-0,1 %
-0,1 %
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
 
-0,5 %
-0,1 %
+Contenuto massimo di impurità: 0,2 %.
 
-ad attività antimicrobica
-ad attività antimicrobica
-
-ad attività antimocrobica
-antiseborroico
-
-29
-
-10
-
-0,25 %
-10 %
-
-calcolato come
-base libera
-
-«Contiene diclorofene.»
-Solo in prodotti per la regolazione dell’eliminazione
-del grasso cutaneo.
-In prodotti che rimangono sulla pelle.
-Solo in prodotti che vengono risciacquati.
-In prodotti antisolari
-
-«Il prodotto può provocare una reazione allergica.»
-
-Non superare lo 0,025 % nei prodotti antisolari.
-
-Uso generale: «Può causare una reazione allergica.
-Da non usare per tingere ciglia e sopracciglia.»
-Uso professionale: «Solo per uso professionale.
-Indossare guanti appropriati.» – «Può causare una
-sensibilizzazione da contatto con la pelle.»
-Non utilizzare sulla pelle (a scopi di decorazione).
-Sostanza in grado di scindere la formaldeide (vedi
-indicazioni all’ inizio del presente allegato).
+Vietato nei prodotti destinati ai bambini di età
+inferiore ai 3 anni e in prodotti per la cura delle
+labbra, della bocca e delle parti vicino agli occhi.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-Queste sostanze possono essere impiegate da sole o mescolate tra loro. Nel caso di miscele di sostanze, la somma dei quozienti (quantità aggiunta/concentrazione massima autorizzata) delle singole sostanze non deve superare 2.
+b. Impiego
 
-Diethylamino hydroxybenzoyl hexyl benzoate filtro UV
-(INCI); 2-[ 4-(dietilamino)-2-idrossibenzoil]benzoato di esile
-(n. CAS 302776-68-7)
+Tintura ossidante per
+capelli
+
+1,3-bis-(2,4-diamminofenossi)-propano
+(n. CAS 81892-72-0) e suoi sali
+
+31
+
+Tintura ossidante per
+capelli
+
+1,6-Di-(amidino-2-bromofenossi)n-esano e suoi sali
+(vedi Dibromoesamidino)
+1,6-Di-(4-amidinofenossi)-n-esano
+(vedi Esamidina)
+2,4-Diamminofenossietanolo
+(n. CAS 70643-19-5) e suoi sali
+
+2,0 %
+
+4,0 %
+
+Dialcanolammina libera:
+– massimo 0,5 % (nel prodotto finito),
+– massimo 5,0 % (nel prodotto grezzo).
+Non impiegare con agenti nitrosanti.
+Tenore massimo di N-nitrosodialcanol-ammine:
+massimo 50 μg/kg.
+Conservare in recipienti che non contengono nitriti.
+«Il prodotto può provocare una reazione allergica.»
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+In combinazione con perossido d’idrogeno
+al massimo
+2,0 %
+In combinazio- «Il prodotto può provocare una reazione allergica.»
+ne con perossido d’idrogeno
+al massimo
+1,0 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Cupressus sempervirens leaf oil e extract
+(n. CAS 84696-07-1)
+Decominol, INN;
+(vedi 3-Decilossi-2-idrossi- 1-ammino propano, idrocloruro di)
+Ad attività antimicrobica
+0,5 %
+3-Decilossi-2-idrossi- 1-ammino propano,
+idrocloruro di;
+(Decominol, INN)
+Dialcanolammidi e acidi grassi di dialcano- Sostanze attive in superficie
+lammidi
+
+a. Sostanze
+
+Cosmetici
+
+0,1 %
 
 0,5 %
 
-ad attività antimicrobica
+Ad attività antimicrobica
 
-Diazolidinil urea;
-N-(Idrossimetil)-N-(1,3-di-idrossimetil-2,5-dioxo-4-imidazolidinil)-N’(idrossimetil) urea
-1,2-Dibromo-2,4-dicianobutano;
-Metildibromo-glutaronitrile
+Ad attività antimocrobica
+Antiseborroico
+
 Dibromoesamidino e suoi sali
 (compreso l’isetionato);
 1,6-Di(4-amidino-2-bromofenossi)
@@ -2596,94 +2708,55 @@ Diclorofene
 Diclorofenilimidasolossolan
 (n. CAS 85058-43-1)
 
-10,0 %
+32
 
-tintura ossidante per
-i capelli
-
-Diamminotolueni (orto, meta, para)10, loro
-derivati sostituiti all’azoto e loro sali
-(esclusa la sostanza n. 364 dell’allegato 4)
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-b. Impiego
-
-a. Sostanze
-
-Cosmetici
-
-30
-
-30,0 %
-
-negli aerosol
-
-0,1 %
-
-ad attività antimicrobica
-2,0 %
-
-0,6 %
-
-ad attività antimicrobica
-
-4-Dimetilamminobenzoato di 2-etilesile;
-(vedi etilesildimetile PABA)
-Dimetilolo-dimetilidantoina;
-1,3-bis(Idrossimetil)-5,5- dimetil-2,4imidazolindione; [DMDM-Idantoina]
-4,4-Dimetil-1,3-ossazolidina
-filtro UV
+10
 
 0,5 %
 
-colorante di ossidazione
-per tinture per capelli
+Ad attività antimicrobica
 
-Dimetil-PABAmidopropil Laurdimoniotosilato (INCI)
-Dimetossimetano;
-Metilal
+Diazolidinil urea;
+N-(Idrossimetil)-N-(1,3-di-idrossimetil-2,5-dioxo-4-imidazolidinil)-N’(idrossimetil) urea
+
+817.023.31
+
+«Contiene diclorofene.»
+Solo in prodotti per la regolazione dell’eliminazione
+del grasso cutaneo.
+In prodotti che rimangono sulla pelle.
+Solo in prodotti che vengono risciacquati.
+
+Calcolato come Uso generale: «Può causare una reazione allergica.
+base libera
+Contiene diamminotoluemi. Da non usare per
+tingere ciglia e sopracciglia.»
+Uso professionale: «Solo per uso professionale.
+Contiene diamminotoluemi. Indossare guanti appropriati.» – «Può causare una sensibilizzazione da
+contatto con la pelle.»
+Non utilizzare sulla pelle (a scopi di decorazione).
+Sostanza in grado di scindere la formaldeide (vedi
+indicazioni all’inizio del presente allegato).
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+Queste sostanze possono essere impiegate da sole o mescolate tra loro. Nel caso di miscele di sostanze, la somma dei quozienti (quantità aggiunta/
+concentrazione massima autorizzata) delle singole sostanze non deve superare 2.
+
+0,1 %
+0,25 %
 
 10,0 %
 
-filtro UV
+Tintura ossidante per
+i capelli
 
-2,0 %
-
-colorante di ossidazione
-per tinture per capelli
-
-Dimeticodietilbenzalmalonate
-(n. CAS 207574-74-1)
-2,6-Dimetossi-3,5-piridindiammina
-(n. CAS 85679-78-3)
-e suoi sali
-
-10,0 %
-
-filtro UV
-
-Diethylhexyl butamidotriazone (INCI);
-Acido benzoico, 4,4’-[[6-[[4-[[(1,1-dimetiletil) ammino]carbonil]fenil]ammino]-1,3,5triazin- 2,4diil]diimmino]bis,bis(2-etilesile)
-estere (n. CAS 154702-15-5)
-(cfr. Diethylhexyl butamidotriazone)
-2,6-Diidrossi-3,4-dimetilpiridina
-(n. CAS 84540-47-6) e suoi sali
-
-il pH del prodotto
-finito non dev’essere
-inferiore a 6
-
-in combinazione
-con perossido
-d’idrogeno al
-massimo 0,25 %
-
-in combinazione
-con perossido
-d’idrogeno al
-massimo 1,0 %
+2,4-Diamminopirimidina-3-ossido
+(vedi Aminexil)
+Diamminotolueni (orto, meta, para)10, loro
+derivati sostituiti all’azoto e loro sali
+(esclusa le sostanze n. 364, 1310 e 1313
+dell’allegato 4)
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -2694,105 +2767,62 @@ a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-«Può irritare le mucose e le vie respiratorie.»
+2,0 %
 
-In prodotti per la cura dei capelli.
+Tintura ossidante
+per capelli
 
-«Il prodotto può provocare una reazione allergica.»
+Ad attività antimicrobica
 
-«Il prodotto può provocare una reazione allergica.»
+4-Dimetilamminobenzoato di 2-etilesile
+(vedi etilesildimetile PABA)
+Dimetilolo-dimetilidantoina;
+1,3-bis(Idrossimetil)-5,5- dimetil-2,4imidazolindione; [DMDM-Idantoina]
 
-d. Modalità d’impiego/avvertenze (in corsivo)
+33
 
-817.023.31
+Tintura ossidante
+per capelli
 
-31
+2,6-Dimetossi-3,5-piridindiammina
+(n. CAS 85679-78-3) e suoi sali
 
-Esteri dell’acido tioglicolico
+0,6 %
 
-Esamidina e suoi sali (compreso l’isetionato e p-idrossibenzoato) (+);
-1,6-Di-(4-amidinofenossi)-n-esano
-Esetidina;
-Hexetidina (INN) (+)
-α-Esilcinnamaldeide
-(n. CAS 101-86-0)
+0,5 %
 
-prodotti per l’arricciatura
-e lo stiraggio dei capelli
+10,0 %
 
-profumo
+Filtro UV
 
-11,0 %
+Dimeticodietilbenzalmalonate
+(vedi Polysilicone-15)
 
-0,1 %
+10,0 %
 
-0,15 %
+Filtro UV
 
-ad attività antimicrobica
+Diethylamino hydroxybenzoyl hexyl
+benzoate (INCI); 2-[ 4-(dietilamino)-2idrossibenzoil]- benzoato di esile
+(n. CAS 302776-68-7)
+Diethylhexyl butamidotriazone (INCI);
+Acido benzoico, 4,4’-[[6-[[4-[[(1,1-dimetiletil) ammino]carbonil]fenil]ammino]-1,3,5triazin- 2,4diil]diimmino]bis,bis(2-etilesile)
+estere
+(n. CAS 154702-15-5)
+2,6-Diidrossi-3,4-dimetilpiridina
+(n. CAS 84540-47-6) e suoi sali
 
-ad attività antimicrobica
+In combinazione con
+perossido
+d’idrogeno al
+massimo
+0,25 %
 
-15,0 %
-
-filtro UV
-
-0,1 %
-
-0,1 %
-
-ad attività antimicrobica
-
-40,0 %
-
-nei detergenti per
-le mani per l’industria e
-l’artigianato
-ad attività antimicrobica
-
-Domifene, bromuro di;
-Fenododecinio, bromuro di
-Drometrizolo-trisilossano (INCI);
-2-(2H-Benzotriazol-2-il)-4-metil-6
-–[2-metil-3-[1,3,3,3-tetrametil-1[(trimetilsilil)-ossi]-disilossanil])propil]fenolo
-Esametilentetrammina;
-Metenammina (+)
-
-25,0 %
-
-filtro UV
-
-Diossido di titanio
-(n. CAS 13463-67-7)
-Distillati del petrolio;
-Petroleum distillates, «White spirits»
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-pronto per l’uso
-pH 6-9,5; calcolato
-in acido
-
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Uso professionale: «Solo per uso professionale.»
-
-Da non usare in prodotti per la cura della bocca.
-
-Da non usare in prodotti per la cura della bocca.
-Polimero della formaldeide (vedi indicazioni all’
-inizio del presente allegato).
-
-tenore di benzolo
-Unicamente in prodotti eliminati con il risciacquo.
-nel prodotto finito al «Contiene white spirits / solventi organici.»
-massimo 100 mg/kg
-Anche in prodotti per l’igiene orale e dentale.
+In combinazione con
+perossido
+d’idrogeno
+al massimo
+1,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -2803,41 +2833,163 @@ a. Sostanze
 
 Cosmetici
 
-8,0 %
+«Il prodotto può provocare una reazione allergica.»
 
-ad attività antimicrobica
-filtro UV
+«Il prodotto può provocare una reazione allergica.»
 
-Etere p-clorofenilglicerico
-(vedi Clorofenesine)
-Etil-4-amminobenzoato, etossilato;
-(vedi PEG-25 PABA)
-5-Etile-3,7-diossa-1-azabiciclo[3,3,0] ottano
-Etilesildimetil PABA (INCI);
-2-etilesil-4-dimetilamminobenzoato;
-Ottildimetil PABA
+d. Modalità d’impiego/avvertenze (in corsivo)
 
-32
+817.023.31
 
-0,3 %
+15,0 %
 
-profumo
+0,15 %
+0,1 %
+
+Filtro UV
+
+Ad attività antimicrobica
+Ad attività antimicrobica
+
+34
+
+Esamidina e suoi sali (compreso l’isetionato e p-idrossibenzoato);
+1,6-Di-(4-amidinofenossi)-n-esano
+
+0,1 %
+
+Ad attività antimicrobica
+
+1,0 %
+
+Shampoo antiforfora
+
+Domifene, bromuro di;
+Fenododecinio, bromuro di
+Drometrizolo-trisilossano (INCI);
+2-(2H-Benzotriazol-2-il)-4-metil-6
+–[2-metil-3-[1,3,3,3-tetrametil-1[(trimetilsilil)-ossi]-disilossanil])propil]fenolo
+Esametilentetrammina;
+Metenammina
+
+25,0 %
+
+Filtro UV
+
+40,0 %
+
+30,0 %
+
+Negli aerosol
+
+Nei detergenti per
+le mani, per l’industria e
+l’artigianato
+
+2,0 %
+
+Filtro UV
+
+Dimetil-PABAmidopropil Laurdimoniotosilato (INCI)
+Dimetossimetano;
+Metilal
+Diossido di titanio
+(n. CAS 13463-67-7)
+Disolfuro di selenio
+
+Distillati del petrolio «White spirits»
+
+0,1 %
+
+Ad attività antimicrobica
+
+4,4-Dimetil-1,3-ossazolidina
+
+Tenore di
+benzolo
+nel prodotto
+finito al massimo 100
+mg/kg
+
+pH del prodotto
+finito ≥ 6
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Impiego
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+Da non usare in prodotti per la cura della bocca.
+Polimero della formaldeide (vedi indicazioni all’
+inizio del presente allegato).
+
+Anche in prodotti per la cura della bocca e dei denti.
+
+«Contiene disolfuro di selenio. Evitare il contatto
+con gli occhi e la pelle irritata».
+Unicamente in prodotti da risciacquare.
+«Contiene white spirits/solventi organici.»
+
+«Può irritare le mucose e le vie respiratorie.»
+
+In prodotti per la cura dei capelli.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Prodotti per l’arricciatura
+e lo stiraggio dei capelli
+
+Profumo
+
+Esteri dell’acido tioglicolico
 
 Evernia prunastri
 (n. CAS 90028-68-5)
 
-Da non usare in prodotti a contatto con la mucosa.
+35
 
-Uso generale e professionale: le istruzioni per l’uso
-devono comprendere le seguenti frasi:
-«Contiene esteri dell’acido tioglicolico. Seguire le
+Etere p-clorofenilglicerico
+(vedi Clorofenesine)
+
+Profumo
+
+8,0 %
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+Uso professionale: «Solo per uso professionale.»
+
+Da non usare in prodotti per la cura della bocca.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Pronto per
+l’uso pH 6-9,5;
+calcolato
+in acido
+Pronto per
+Uso generale e professionale:
+l’uso pH 6-9,5; «Contiene esteri dell’acido tioglicolico. Seguire le
+calcolato
 istruzioni. Da conservare lontano dalla portata dei
+in acido
 bambini.»
 Le istruzioni per l’uso devono comprendere le
-seguenti frasi:
+seguenti indicazioni:
 «Può causare una sensibilizzazione da contatto con
 la pelle.»
-«Evitare il contatto della sostanza con gli occhi.»
+«Evitare il contatto con gli occhi.»
 «Se il prodotto viene a contatto con gli occhi,
 sciacquarli immediatamente con acqua e consultare
 uno specialista.»
@@ -2846,70 +2998,18 @@ Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
 
-8,0 %
+0,1 %
 
-pronto per l’uso
-pH 6-9,5; calcolato
-in acido
+Ad attività antimicrobica
 
-d. Modalità d’impiego/avvertenze (in corsivo)
+Esetidina;
+Hexetidina (INN)
+α-Esilcinnamaldeide
+(n. CAS 101-86-0)
 
-817.023.31
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-b. Impiego
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
-10,0 %
-10,0 %
-
-20,0 %
-
-filtro UV
-filtro UV
-
-sostanza repellente
-contro gli insetti
-profumo
-
-33
-
-profumo
-
-5,0 %
-
-filtro UV
-
-Evernia furfuracea, estratto
-(n. CAS 90028-67-4)
-
-10,0 %
-
-filtro UV
-
-Etilesilmetossicinnamato (INCI);
-2-etilesil-4-metossicinnamato;
-Ottilmetossicinnamato
-Etilesilsalicilato (INCI); 2-etilesilsalicilato;
-Ottilsalicilato
-2-Etilesilestere di acido di 2-ciano-3,3difenilacrilico
-(vedi Octocrilene)
-[2,4-Bis-⎨[4-(2-etilesilossi)-2-idrossi]fenil⎬-6-(4-metossifenil)-(1,3,5)-triazina];
-Anisotriazina
-Etilestere di acido 4-amminobenzoico
-etossilato;
-PEG-25 PABA, Etil-4-amminobenzoato,
-etossilato
-Etilestere di acido 3-(N-butil-N-acetil)amminopropionico
-Eugenolo (n. CAS 97-53-0)
+11,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -2920,48 +3020,100 @@ a. Sostanze
 
 Cosmetici
 
+36
+
+Etil-4-amminobenzoato, etossilato;
+(vedi PEG-25 PABA)
+5-Etile-3,7-diossa-1-azabiciclo[3,3,0] ottano
+Etilesildimetil PABA (INCI);
+2-etilesil-4-dimetilamminobenzoato;
+Ottildimetil PABA
+Etilesilmetossicinnamato (INCI);
+2-etilesil-4-metossicinnamato;
+Ottilmetossicinnamato
+Etilesilsalicilato (INCI); 2-etilesilsalicilato;
+Ottilsalicilato
+Etilesiltriazon (INCI); octyltriazon 2,4,6trianilino(p-carbo-2’-oxy)-1,3,5-triazin
+2-Etilesilestere di acido di 2-ciano-3,3difenilacrilico
+(vedi Octocrilene)
+Bis-etilesilossifenolmetossifeniltriazina
+(INCI); Bis-octossifenolmetossifenitriazina;
+Anisotriazina
+Etilestere di acido 4-amminobenzoico
+etossilato; (vedi PEG-25 PABA) Etil-4amminobenzoato, etossilato
+Eugenolo
+(n. CAS 97-53-0)
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+8,0 %
+10,0 %
+5,0 %
+5,0 %
+
+10,0 %
+10,0 %
+
+Filtro UV
+Filtro UV
+Filtro UV
+Filtro UV
+
+Filtro UV
+Filtro UV
+Profumo
+
+0,3 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Ad attività antimicrobica
+
+b. Impiego
+
 Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
+
+Da non usare in prodotti che entrano in contatto con
+le mucose.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-profumo
+Profumo
+
+Profumo
+
+Evernia furfuracea, estratto
+(n. CAS 90028-67-4)
 
 Farnesolo
 (n. CAS 4602-84-0)
 
-34
+37
 
 11
 
-calcolato come
-acido
+Calcolato
+come acido
 
-calcolato in fenolo
-
-0,2 %
-
-calcolato come
-base libera
+Calcolato
+come base
+libera
 
 6,0 %
 
 10,0 %
 
-calcolato come
-acido
+Calcolato
+come acido
 
 8,0 %
 
@@ -2983,8 +3135,12 @@ Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -2992,72 +3148,65 @@ Queste sostanze possono essere impiegate da sole o mescolate tra loro. Nel caso 
 concentrazione massima autorizzata) delle singole sostanze non deve superare 1.
 
 Fenildibenzimidazoltetrasulfonato, acido
-filtro UV
+Filtro UV
 disodico (INCI);
 2,2’-(1,4-fenilene)-bis-1H-benzimidasolo-4,6acido disolfonico, sale sodico,
 bisimidazilato
-3,3’-(1,4-Fenilemedimetilene)-bis-(7,7dimetil-2-ossibiciclo [2,2,1]-eptametanosolfonico acido]e sali (vedi acido
-solfonico di tereftalidendicanfora)
-o-Fenilfenolo e suoi sali;
-ad attività antimicrobica
-2-Idrossibifenile (+)
 
-Fenilbenzimidazolo acido solfonico (INCI); filtro UV
+Fenilbenzimidazolo acido solfonico (INCI); Filtro UV
 2-fenilbenzimidazolo-5-acido solfonico; sali
 di potassio, di sodio e di trietanolamina
-p-Fenilendiammina, suoi derivati per sosti- tintura ossidante per
+p-Fenilendiammina, suoi derivati per sosti- Tintura ossidante per
 i capelli
 tuzione dell’azoto e suoi sali
-derivati per sostituzione dell’azoto dell’o11
-fenilendiammina , ad eccezione di quelli che
-figurano altrove nel presente allegato
+derivati per sostituzione dell’azoto dell’ofenilendiammina11, ad eccezione di quelli che
+figurano altrove nel presente allegato e le
+sostanze n. 1309, 1311 e 1312 dell’allegato 4
 
 b. Impiego
 
 a. Sostanze
 
-Derrate alimentari e oggetti d'uso
+Cosmetici
 
-ad attività antimicrobica
-cosolvente
+38
 
-35
-
-ad attività antimicrobica
-
-1,0 %
-5,0 %
-
-ad attività antimicrobica
+Ad attività antimicrobica
 
 Fenilsalicilato sodico
 Fenododecinio, bromuro di
 (vedi Domifene, bromuro di)
 Fenolo, 2-(2H-benzotriazol-2-il)-4
-–metil-6-(2-metil-3-[1,3,3,3-tetrametil-1[trimetilsilil)-ossi]-disilossanil]
+–metil-6-(2-metil-3-[1,3,3,3-tetrametil-1[trimetilsilil)-ossi]-disilossanil]-propil
 (vedi Drometrizolo-trisilossano)
-2-Fenossietanolo (+)
-
-3-Fenossi-1-propanolo
+2-Fenossietanolo
 
 2,5 %
 
-tintura ossidante per i
+0,5 %
+
+a. Cosolvente
+5,0 %
+b. Ad attività antimicrobica 1,0 %
+
+Tintura ossidante per i
 capelli
+
+0,007 %
+
+Ad attività antimicrobica
 
 Fenilmetil-pirazolone (n. CAS 89-25-8)
 e i suoi sali
 
-1,0 %
+0,2 %
 
-2,0 %
+Ad attività antimicrobica
 
-0,5 %
-
-0,007 %
-
-ad attività antimicrobica
-
+3,3’-(1,4-Fenilemedimetilene)-bis-(7,7dimetil-2-ossibiciclo [2,2,1]-eptametanosolfonico acido]e sali (vedi acido
+solfonico di tereftalidendicanfora)
+o-Fenilfenolo e suoi sali;
+2-Idrossibifenile
 Fenilmercurio e suoi sali
 (compreso il borato)
 
@@ -3067,20 +3216,20 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 
 Nelle tinture per capelli e nelle tinture per capelli ad
 azione diretta.
-Unicamente per i prodotti eliminati con il risciacquo.
-Proibito in prodotti per la cura della bocca.
-Come conservante.
 
-calcolato in Hg; da «Contiene fenilmercurio.»
-solo o in miscele
-Prodotti per truccare gli occhi e per togliere
-con altri composti
-il trucco.
+Calcolato in
+fenolo
+Calcolato in
+Prodotti per truccare e struccare gli occhi.
+Hg; da solo o «Contiene fenilmercurio.»
+in miscele
+con altri
+composti
 di Hg autorizzati
-in combinazione con
-perossido d’idrogeno
-al massimo 0,25 %
-In prodotti per la cura della bocca.
+In combinazione con perossido d’idrogeno
+al massimo
+0,25 %
+In prodotti per la cura della bocca e dei denti.
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -3089,13 +3238,68 @@ b. Impiego
 
 a. Sostanze
 
-Cosmetici
+Derrate alimentari e oggetti d'uso
 
-b. Impiego
+39
 
-36
+0,025 %
 
-rinforzante per unghie
+0,15 %
+
+1,0 %
+2,0 %
+
+Unicamente in prodotti da risciacquare. .
+Proibito in prodotti per la cura della bocca.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Non nei prodotti destinati ai bambini di età inferiore
+ai 12 anni.
+Dose giornaliera massima di 0,3 mg di fluoruro
+(l’indicazione della posologia raccomandata e della
+dose giornaliera massima è obbligatoria). «Non
+adatto per bambini di età inferiore a 12 anni»,
+«Contiene fluoro di…» (elencare nominalmente i
+composti di fluoro).
+
+Per bambini fino a 6 anni.
+«Contiene fluoro di…» (elencare nominalmente i
+composti di fluoro).
+
+Calcolato in F; «Contiene fluoro di…» (elencare nominalmente i
+da solo o in
+composti di fluoro).
+miscele
+Per dentifrici contenenti tra 0,1 e 0,15 % di fluoruro,
+con altri
+qualora non rechino già sull’etichetta l’indicazione
+composti
+che sono controindicati per i bambini (ovvero che
+fluorurati
+«possono essere usati soltanto da persone adulte»), è
+autorizzati
+d’obbligo la seguente etichettatura: «Bambini fino a
+6 anni: utilizzare una piccola quantità di dentifricio
+sotto la supervisione di un adulto per ridurre al
+minimo l’ingerimento. In caso di assunzione di
+fluoruro da altre fonti consultare il dentista o il
+medico.»
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Gomme e caramelle per la 0,01 %
+cura dei denti e della bocca
+
+Ad attività antimicrobica
+Solo in prodotti da risciacquare
+Collutori
+
+3-Fenossi-1-propanolo (+)
+3-Fenossi-1-propanolo
 
 Fluoro, composti di:
 – Diidrofluoruro di N,N’,N’-tri(poli-ossi
@@ -3107,9 +3311,7 @@ etilene)-N-esadecil-propilenediammina
 – Fluoruro di calcio
 – Fluoruro di magnesio
 – Fluoruro di potassio
-Gomme e caramelle per la
 – Fluoruro di sodio
-cura dei denti e della bocca
 – Fluoruro stannoso
 – Idrofluoruro di cetilammina
 (di esadecilammina)
@@ -3118,110 +3320,11 @@ cura dei denti e della bocca
 – Monofluorfosfato di calcio
 – Monofluorfosfato di potassio
 – Monofluorfosfato di sodio
-– Olaflur (Diidrofluoruro di bis-(idrossietil)idrossietil-ottadecilammin
+– Olaflur (Diidrofluoruro di bis(idrossietil)-idrossietil-ottadecilammin
 – Silicofluoruro di ammonio
 – Silicofluoruro di magnesio
 – Silicofluoruro di potassio
 – Silicofluoruro di sodio
-Formaldeide;
-ad attività antimicrobica
-(Paraformaldeide)
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
-0.1%
-5%
-
-0,2 %
-
-0,01 %
-
-calcolato in
-formaldeide libera
-
-calcolato in F
-
-0,025 %
-
-Vedi indicazioni all’ inizio del presente allegato.
-Proibito in aerosol (spray).
-Escluso in prodotti per la cura della bocca.
-«Proteggere la pelle dell’unghia con un corpo
-grasso.»
-Solo con una concentrazione maggiore allo 0,05 %.
-
-Per bambini fino a 6 anni.
-«Contiene fluoro di…» (elencare nominalmente i
-composti di fluoro).
-Non nei prodotti destinati ai bambini di età inferiore
-ai 12 anni.
-Dose giornaliera massima di 0,3 mg di fluoruro
-(l’indicazione della posologia raccomandata e della
-dose giornaliera massima è obbligatoria). «Non
-adatto per bambini di età inferiore a 12 anni».
-«Contiene fluoro di…» (elencare nominalmente i
-composti di fluoro).
-
-calcolato in F;
-«Contiene fluoro di…» (elencare nominalmente i
-da solo o in miscele composti di fluoro).
-con altri composti
-fluorurati autorizzati
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-0,15 %
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-817.023.31
-
-profumo
-
-Geraniolo (n. CAS 106-24-1)
-
-37
-
-HC Blue N.12 (n. CAS 104516-93-0)
-e i suoi sali
-
-HC Blue N.11 (n. CAS 23920-15-2)
-e i suoi sali
-
-HC Blue N.10 (n. CAS 173994-75-7)
-e i suoi sali
-
-HC Blue N.2 (n. CAS 33229-34-4)
-e i suoi sali
-HC Blue N.9 (n. CAS 114087-47-1)
-e i suoi sali
-
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-
-tintura non ossidante per
-i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-tintura ossidante per
-i capelli
-
-Glicinato di N-(idrossimetile) sodico
-(vedi Acetato di idrossimetilammina sodico)
-Glutaraldeide;
-ad attività antimicrobica
-Pentano-1,5-dial
 
 b. Impiego
 
@@ -3229,109 +3332,96 @@ a. Sostanze
 
 Cosmetici
 
-b. 1,5 %
-
-a. 1,5 %
+40
 
 b. 2,0 %
 
 a. 3,0 %
 
-2,0 %
-
-b. 1,0 %
-
-a. 2,0 %
-
 2,8 %
 
+Tintura non ossidante per
+i capelli
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+
+Glyoxal (INCI)
+(n. CAS 107-22-2)
+HC Blue N.2 (n. CAS 33229-34-4)
+e suoi sali
+HC Blue N.11 (n. CAS 23920-15-2)
+e suoi sali
+
+0,01 %
+
+Profumo
+
+Geraniolo
+(n. CAS 106-24-1)
+
+5,0 %
+
+Ad attività antimicrobica
+
+Rinforzante per unghie
+
+Formaldeide;
+(Paraformaldeide)
+
+b. 0,1 %
+
+a. 0,2 %
+
 0,1 %
+
+Ad attività antimicrobica
+
+Formaldeide (+);
+(Paraformaldeide)
 
 Vietato negli aerosol e in prodotti per la cura della
 bocca. «Contiene glutaraldeide.» a partire dallo
 0,05 % di glutaraldeide libera.
 
+«Proteggere la pelle dell’unghia con un corpo
+grasso.» solo con una concentrazione superiore allo
+0,05 %.
 Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
+
+a. esclusi i prodotti per la cura della bocca. Proibito
+in aerosol (spray).
+b. prodotti per la cura della bocca.
+
+Vedi indicazioni all’inizio del presente allegato.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-in combinazione con a. e b.:
-perossido di idrogeno «Il prodotto può provocare una reazione allergica.»
-al massimo 0,75.%.
+817.023.31
 
-in combinazione con
-perossido di idrogeno
-al massimo 1,0 %
-in combinazione con a. e b.:
-perossido di idrogeno «Il prodotto può provocare una reazione allergica.»
-al massimo 1,0 %.
+In combinazio- a. e b.:
+ne con peros- «Il prodotto può provocare una reazione allergica.»
+sido di idrogeno al massimo
+1,0 %.
 
-in combinazione con
-perossido di idrogeno
-al massimo 1,0 %
+Calcolato in
+formaldeide
+libera
+Idem
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-817.023.31
-
-tintura non ossidante per
-i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-tintura non ossidante per
-i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-tintura non ossidante per
-i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-
-HC Orange N.2 (n.CAS 85765-48-6)
-e i suoi sali
-HC Red N.10 + HC Red N.11 (n. CAS
-95576-89-9 + 95576-92-4) e i suoi sali
-
-38
-
-Hexetidina (INN)
-(vedi Esetidina)
-
-HC Yellow N.10 (n. CAS 109023-83-8)
-e i suoi sali
-HC Yellow N.12 (n. CAS 59320-13-7)
-e i suoi sali
-
-HC Violet N.2 (n.CAS 104226-19-9)
-e i suoi sali
-HC Yellow N.6 (n. CAS 104333-00-8)
-e i suoi sali
-
-HC Violet N.1 (n.CAS 82576-75-8)
-e i suoi sali
-
-HC Red N.13 (n. CAS 29705-39-3)
-e i suoi sali
+Glicinato di N-(idrossimetile) sodico
+(vedi Acetato di idrossimetilammina sodico)
+Glutaraldeide;
+Ad attività antimicrobica
+Pentano-1,5-dial
 
 b. Impiego
 
@@ -3339,15 +3429,64 @@ a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-b. 0,5 %
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+Tintura non ossidante per
+i capelli
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+Tintura non ossidante per
+i capelli
+Tintura non ossidante per
+i capelli
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
 
-a. 1,0 %
+HC Blue N.12 (n. CAS 104516-93-0)
+e suoi sali
 
-2,0 %
+HC Orange N.2 (n.CAS 85765-48-6)
+e suoi sali
+HC Red N.10 + HC Red N.11 (n. CAS
+95576-89-9 + 95576-92-4) e suoi sali
 
-b. 1,0 %
+HC Red N.13 (n. CAS 29705-39-3)
+e suoi sali
 
-a. 2,0 %
+HC Violet N.1 (n.CAS 82576-75-8)
+e suoi sali
+
+HC Violet N.2 (n.CAS 104226-19-9)
+e i suoi sali
+HC Yellow N.10 (n. CAS 109023-83-8)
+e suoi sali
+trans-2-Hexenal
+(n. CAS 6728-26-3)
+
+41
+
+b. Impiego
+
+a. Sostanze
+
+Cosmetici
+
+b. 0,002 %
+
+0,2 %
 
 2,0 %
 
@@ -3365,62 +3504,59 @@ a. 2,0 %
 
 1,0 %
 
-in combinazione con
-perossido di idrogeno
-al massimo 0,5 %
+b. 1,5 %
 
-in combinazione con
-perossido di idrogeno
-al massimo 1,0 %
+a. 1,5 %
 
-in combinazione con
-perossido di idrogeno
-al massimo 0,25 %
+d. Modalità d’impiego/avvertenze (in corsivo)
 
-in combinazione con
-perossido di idrogeno
-al massimo 1,25 %
+In combinazione con perossido di idrogeno
+al massimo
+1,0 %
+In combinazione con perossido di idrogeno
+al massimo
+1,25 %
+In combinazione con perossido di idrogeno
+al massimo
+0,25 %
 
-in combinazione con
-perossido di idrogeno
-al massimo 1,0 %
+In combinazio- a. e b.:
+ne con perossi- «Il prodotto può provocare una reazione allergica.»
+do di idrogeno
+al massimo
+0,75 %.
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-d. Modalità d’impiego/avvertenze (in corsivo)
-
 817.023.31
 
-10,0 %
-0,3 %
-
-filtro UV
-a. tintura ossidante per i
-capelli
-
-chiarificante per la pelle
+Filtro UV
+Prodotto per kit di unghie
+finte
+Prodotto per kit di unghie
+finte
+Chiarificante per la pelle
 inibitore della tirosina
-prodotti per peeling
+Prodotti per peeling
 
-profumo
+Homosalato (INCI, INN)
+Idrochinone
+
+Idrochinone dimetiletere
 
 Idrochinone-mono-β-D-glucopiranoside;
 Arbutino; Arbutoside
 
 α-Idrossiacidi
 
+42
+
 2-Idrossibifenile e suoi sali
 (vedi o-Fenilfenolo)
-8-Idrossichinolina (vedi 8-Chinolinolo)
-Idrossicitronellale (n. CAS 107-75-5)
 
-39
-
-prodotto per kit di unghie
-finte
-
-Idrochinone dimetiletere
+Tintura ossidante per
+capelli
 
 10,0 %
 
@@ -3428,102 +3564,194 @@ Idrochinone dimetiletere
 
 0,02 %
 
-b. prodotto per kit di unghie 0,02 %
-finte
+10,0 %
+0,02 %
 
 2,0 %
-
-tintura ossidante per
-capelli
-
-Idrossibenzomorfolina
-(n. CAS 26021-57-8) e
-suoi sali
-Homosalato (INCI)
-Idrochinone
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-pH > 3,5 calcolato
-in acido glicolico
+pH > 3,5;
+calcolato
+in acido
+glicolico
 
-(dopo miscelazione
-per l’uso)
+(Dopo miscela- «Per uso esclusivamente professionale»
+zione per l’uso) «Evitare il contatto con la pelle»
+«Leggere attentamente le istruzioni per l’uso»
 
-(dopo miscelazione
-per l’uso)
+(Dopo miscela- «Per uso esclusivamente professionale»
+zione per l’uso) «Evitare il contatto con la pelle»
+«Leggere attentamente le istruzioni per l’uso»
 
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-
-«Contiene idrochinone.»
-Uso professionale e generale:
-«Se il prodotto viene a contatto con gli occhi,
-sciacquarli immediatamente.»
-Uso generale: «Da non usare per tingere ciglia e
-sopracciglia.»
-«Per uso esclusivamente professionale»
-«Evitare il contatto con la pelle»
-«Leggere accuratamente le istruzioni per l’uso»
-«Per uso esclusivamente professionale»
-«Evitare il contatto con la pelle»
-«Leggere accuratamente le istruzioni per l’uso»
-
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,0 %
+In combinazio- «Il prodotto può provocare una reazione allergica.»
+ne con perossido d’idrogeno
+al massimo
+1,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
+a. Prodotti per la cura della
+bocca
+b. Altri prodotti
+b. 0,06 %
+
 b. Impiego
+
+Idrossibenzomorfolina
+(n. CAS 26021-57-8) e
+suoi sali
+
+Hexetidina (INN)
+(vedi Esetidina)
+2-Hexylidene cyclopentanone
+(n. CAS 17373-89-6)
 
 a. Sostanze
 
-Cosmetici
+Derrate alimentari e oggetti d'uso
 
-a. prodotti solventi delle
+43
+
+c. Regolatore del pH nei
+prodotti per la depilazione
+d. Altri usi come regolatore
+del pH
+
+4,5 %
+
+2. Per uso professionale
+
+5,0 %
+
+2,0 %
+
+a. Prodotti solventi delle
 pipite delle unghie
 
 Idrossidi alcalini;
 Soda o potassa caustica, KOH; NaOH
 
-40
-
-Idrossido di calcio
-
-antisudoriferi
-
-Idrossicloruri di alluminio e di zirconio
-idrati AlxZr(OH)yClznH2O e loro
-complessi con la glicina
-
-4,5 %
-
-2,0 %
-
-5,0 %
-
 5,4 %
 
 20,0 %
 
-c. regolazione del pH negli
-altri prodotti
+b. 1,0 %
 
-≤ pH 11
+a. Libera
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
+c.: «Tenere lontano dalla portata dei bambini;
+evitare il contatto con gli occhi.»
+
+≤ pH 12,7
 ≤ pH 11
+
+Calcolato in
+NaOH
+
+b.1: «Contiene un agente alcalino. Evitare il contatto con gli occhi; pericolo di cecità. Tenere lontano
+dalla portata dei bambini.»
+b.2: «Solo per uso professionale. Evitare il contatto
+con gli occhi. Pericolo di cecità.»
+Calcolato in
+NaOH
+
+a. e b.: Questa sostanza dev’essere indicata nella
+lista degli ingredienti di cui all’articolo 3 capoverso
+1 lettera a, se la sua concentrazione supera i seguenti
+valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+In anidridi
+1. Il rapporto tra il numero di atomi di Al e di Zr
+idrossicloruri
+deve essere compreso tra 2 e 10.
+di AlZr
+2. Il rapporto tra il numero di atomi di (Al + Zr)
+e di Cl deve essere compreso tra 0,9 e 2,1.
+Calcolato in Zr
+3. Vietato negli aerosol.
+«Non applicare sulla cute irritata o lesa.»
+a.: «Contiene un agente alcalino. Evitare il contatto
+Calcolato in
+NaOH
+con gli occhi; pericolo di cecità. Tenere lontano
+dalla portata dei bambini.»
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Prodotti per lo stiraggio
+dei capelli
+1. Per uso generale
+
+Antisudoriferi
+
+Profumo
+a. Prodotto per la cura
+della bocca
+b. Altri prodotti
+
+b. Impiego
+
+Idrossicloruri di alluminio e di zirconio
+idrati AlxZr(OH)yClznH2O e loro
+complessi con la glicina
+
+8-Idrossichinolina (vedi 8-Chinolinolo)
+Idrossicitronellale
+(n. CAS 107-75-5)
+
+a. Sostanze
+
+Cosmetici
+
+44
+
+Idrossietil-2-nitro-p-toluidina
+(n. CAS 100418-33-5) e suoi sali
+
+Idrossido di stronzio
+
+Idrossido di litio
+
+c. Regolazione del pH negli ≤ pH 11
+altri prodotti
+Regolatore del pH nei
+3,5 %
+prodotti per la depilazione
+a. Tintura ossidante per i
+a. 2,0 %
+capelli
+b. Tintura non ossidante
+b. 1,0 %
+per i capelli
+
+b. Regolazione del pH nei ≤ pH 12,7
+prodotti per la depilazione
+
+c. Regolazione del pH negli ≤ pH 11
+altri prodotti
+a. Prodotti per lo stiraggio 1. 4,5 %
+dei capelli
+2. 1,2 %
+
+a. Prodotti per lo stiraggio 7,0 %
+dei capelli; prodotti a due
+componenti (Ca(OH)2)
+che vengono usati con
+i sali di guanidina
+b. Regolazione del pH nei ≤ pH 12,7
+prodotti per la depilazione
+
+Idrossido di calcio
 
 b. e c.: «Contiene un agente alcalino. Conservare
 lontano della portata dei bambini. Evitare il contatto con gli occhi.»
@@ -3532,142 +3760,306 @@ a.: «Contiene un agente alcalino. Evitare il contatto
 con gli occhi; pericolo di cecità. Tenere lontano
 dalla portata dei bambini.»
 
-in anidridi
-1. Il rapporto tra il numero di atomi di Al e di Zr
-idrossicloruri di
-deve essere compreso tra 2 e 10.
-AlZr calcolato in Zr 2. Il rapporto tra il numero di atomi di (Al + Zr)
-e di Cl deve essere compreso tra 0,9 e 2,1.
-3. Vietato negli aerosol.
-«Non applicare sulla cute irritata o lesa.»
-calcolato in NaOH a. e b.: «Contiene un agente alcalino. Evitare il
-contatto con gli occhi; pericolo di cecità.»
-calcolato in NaOH Per uso generale: «Tenere lontano dalla portata dei
-bambini.»
-calcolato in NaOH Per uso professionale
-c.: «Tenere lontano dalla portata dei bambini;
-evitare il contatto con gli occhi.»
-≤ pH 12,7
+d. Modalità d’impiego/avvertenze (in corsivo)
 
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
+817.023.31
 
-c. regolatore del pH nei
-prodotti per la depilazione
-d. altri usi come regolatore
-del pH
-a. prodotti per lo stiraggio 7,0 %
-dei capelli; prodotti a due
-componenti (Ca(OH)2)
-che vengono usati con
-i sali di guanidina
-b. regolazione del pH nei
-≤ pH 12,7
-prodotti per la depilazione
-
-b. prodotti per lo stiraggio
-dei capelli
-
-b. Impiego
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
-41
-
-N-(Idrossimetil)-N-(1,3-diidrossimetil- 2,5diosso-4-imidazolidinil)-N’-(idrossimetil)urea (vedi Diazolidinil urea)
-
-Idrossietil-2,6-dinitro-p-anisidina
-(n. CAS 122252-11-3) e suoi sali
-Idrossietil-2-nitro-p-toluidina
-(n. CAS 100418-33-5) e suoi sali
-
-Idrossietilammino-metil-p-amminofenolo
-(n. CAS 110952-46-0) e suoi sali
-
-Idrossido di stronzio
-
-tintura ossidante per
-i capelli
-a. tintura ossidante per i
-capelli
-b. tintura non ossidante
-per i capelli
-b. 1,0 %
-
-a. e b.
-«Il prodotto può provocare una reazione allergica.»
-
-in combinazione
-con perossido
-d’idrogeno
-al massimo 1,0 %
-
-a. 2,0 %
-
-«Tenere lontano dalla portata dei bambini. Evitare
-il contatto con gli occhi.»
-
-«Il prodotto può provocare una reazione allergica.»
-
-calcolato in Sr
+Calcolato in Sr «Tenere lontano dalla portata dei bambini. Evitare
 pH ≤ 12,7
-in combinazione
-con perossido
-d’idrogeno
-al massimo 1,5 %
+il contatto con gli occhi.»
+In combinazio- a. e b.
+ne con perossi- «Il prodotto può provocare una reazione allergica.»
+do d’idrogeno
+al massimo
+1,0 %
 
-da soli o in miscela a.1: Uso professionale
-con NaOH e KOH «Per uso esclusivamente professionale.»
-(espresso in peso di
-NaOH)
-a. 2: Uso generale
+Da soli o in
+a.1: Uso professionale
+miscela con
+«Per uso esclusivamente professionale.»
+NaOH e KOH a. 2: Uso generale
+(espresso in
 «Tenere lontano dalla portata dei bambini.»
-come sopra
+peso di NaOH)
 a.1 e a.2 «Contiene un agente alcalino. Evitare il
 contatto con gli occhi. Rischio di cecità»
 b.: «Contiene un agente alcalino.», «Conservare
 lontano della portata dei bambini.» «Evitare il
 contatto con gli occhi.»
-come sopra
-c: Unicamente in prodotti eliminati con il risciacquo.
+c: Unicamente in prodotti da risciacquare.
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Impiego
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+Prodotti per la cura dei
+capelli e delle unghie
+Profumo
+
+b. Impiego
+
+45
+
+Imidazolidinil-urea;
+1,1’-Metilene-bis-3-(1-idrossimetil- 2,4dioxoimidazolidinil-5-il) urea
+Ad attività antimicrobica
+
+2-Idrossi-4-metossibenzofenone-5-acido
+solfonico e sale sodico (vedi benzofenone-4 o
+benzofenone-5)
+4-Idrossipropilammino-3-nitrofenolo
+a. Tintura ossidante per
+(n. CAS 92952-81-3) e suoi sali
+i capelli
+b. Tintura non ossidante
+per i capelli
+
+4-(4-idrossi-4-metilpentil) cicloes-3encarbaldeide
+(n. CAS 31906-04-4)
+
+N-(Idrossimetil)-N-(1,3-diidrossimetil- 2,5diosso-4-imidazolidinil)-N’-(idrossimetil)urea (vedi Diazolidinil urea)
+1,3-bis(Idrossimetil)5,5-dimetil- 2,4imidazolidindione
+(vedi Dimetilolo-dimetilidantoina)
+1,3-bis(Idrossimetil)-imidazolidin- 2-tione
+
+a. Sostanze
+
+Cosmetici
+
+0,6 %
+
+b. 2,6 %
+
+a. 5,2 %
+
+2,0 %
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+Vietato negli aerosol. pH ≤ 4 per la cura delle unghie
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+In combinazio- a. e b.
+«Il prodotto può provocare una reazione allergica.»
+ne con il
+perossido
+d’idrogeno
+al massimo
+2,6 %
+Sostanza che scinde la formaldeide (vedi indicazioni
+nel n. 5 all’inizio del presente allegato).
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+817.023.31
+
+Ad attività antimicrobica
+
+3-Iodio-2-propinil-butilcarbammato (IPBC)
+(n. CAS 55406-53-6)
+
+46
+
+Filtro UV
+Isoamil-p-metossicinnamato (INCI),
+miscela di isomeri;
+isoamil-4-metossicinnamato, amil-4-metossi
+cinnamato; isopentil-4-metossicinnamato
+Isobergamate;
+Mentadien-7-formiato di metile
+(n. CAS 68683-20-5)
+Isocyclogeraniol;
+2,4,6-Trimetil-3-cicloesen-1-metanolo
+(n. CAS 68527-77-5 )
+Isoeugenolo
+Profumo
+(n. CAS 97-54-1)
+a. Prodotto per la cura
+della bocca
+b. Altri prodotti
+
+a. Prodotti da risciacquare
+b. Prodotti che rimangono
+sulla pelle
+c. Deodoranti/
+antitraspiranti
+
+b. Impiego
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+b. 0,02 %
+
+a. Libera
+
+0,5 %
+
+0,1 %
+
+10,0 %
+
+c. 0,0075 %
+
+a. 0,02 %
+b. 0,01 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+a. e b.:
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+Da non usare in prodotti per la cura della bocca e in
+prodotti e cosmetici per la cura delle labbra.
+a.: Da non usarsi in preparati destinati a bambini di
+età inferiore ai 3 anni, fatta eccezione per i prodotti
+per il bagno/gel per la doccia e gli shampoo. Per
+prodotti, diversi da prodotti per il bagno/gel da
+doccia e shampoo, che potrebbero essere usati per
+bambini di età inferiore ai 3 anni: «Da non usarsi
+per bambini di età inferiore ai 3 anni».
+b.: Da non usarsi in lozioni e creme per il corpo
+destinate a essere spalmate su zone estese del corpo.
+Da non usarsi in preparati destinati a bambini di
+meno di 3 anni: «Da non usarsi per bambini di età
+inferiore ai 3 anni.»
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-3,0 %
+b. Impiego
 
-3,0 %
+47
 
-3,5 %
+Liquidambar orientalis Balsam oil e extract;
+(styrax)
+(n. CAS 94891-27-7)
+Liquidambar styraciflua balsam oil e extract;
+(styrax)
+(n. CAS 8046-19-3)
 
-≤ pH 11
+l-Limonene; (S)-p-menta-1,8-diene
+(n. CAS 5989-54-8)
+dl-Limonene (racemic); 1,8(9)-p-Mentadiene;
+p-Menta- 1,8-diene
+(Dipentene)
+(n. CAS 138-86-3)
+Linalolo
+Profumo
+(n. CAS 78-70-6)
 
-c. regolazione del pH negli
-altri prodotti
-regolatore del pH nei
-prodotti per la depilazione
-tintura ossidante per
-i capelli
+Isopentil-4-metossicinnamato (vedi isoamil-pmetossicinnamato, miscela di isomeri)
+Isopropilbenzilsalicilato (INCI);
+Filtro UV
+(3-metil-4-(1-metiletil)-fenolo)
+4-Isopropil-m-cresolo
+(vedi 3-Metil-4-(1-metiletil)-fenolo)
+d-Limonene
+Profumo
+(n. CAS 5989-27-5)
 
-2. 1,2 %
+a. Sostanze
 
-1. 4,5 %
+Cosmetici
 
-≤ pH 12,7
+0,6 %
 
-a. prodotti per lo stiraggio
-dei capelli
+0,6 %
 
-Idrossido di litio
+4,0 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-b. regolazione del pH nei
-prodotti per la depilazione
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+Valore di perossido inferiore a 20 mmol/L (*)
+
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+Valore di perossido inferiore a 20 mmol/L (*)
+Valore di perossido inferiore a 20 mmol/L (*)
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+b. Impiego
+
+48
+
+Metanolo
+(vedi Alcol metilico)
+Metenamina
+(vedi Esametilentetramina)
+Methoxy dicyclopentadiene carboxaldehyde;
+Ottaidro-5-metossi-4,7-metan- 1H-inden-2carbossaldeide
+(n. CAS 86803-90-9)
+Methyl heptadienone;
+a. Prodotti per la cura
+6-metil-3,5-eptadien-2-one
+della bocca
+(n. CAS 1604-28-0)
+b. Altri prodotti
+p-Methylhydrocinnamic aldehyde;
+Cresilpropionaldeide p-metildiidrocinnamaldeide
+(n. CAS 5406-12-2)
+3-Methylnon-2-enenitrile
+(n. CAS 53153-66-5)
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+0,2 %
+
+0,2 %
+
+b. 0,002 %
+
+0,5 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+
+Methyl octine carbonate;
+3-meilenon-2-inoato
+(n. CAS 111-80-8)
+
+49
 
 b. Impiego
 
@@ -3675,85 +4067,89 @@ a. Sostanze
 
 Cosmetici
 
-42
-
-0,1 %
-
-3-Iodio-2-propinil-butil-carbamato
-
-ad attività antimicrobica
-
-Unicamente per i prodotti eliminati con
-il risciacquo.
-Da non usare in prodotti per la cura della bocca e in
-prodotti e cosmetici per la cura delle labbra.
-
-b. 2,6 %
-
-a. e b.
-«Il prodotto può provocare una reazione allergica.»
-
-0,1 %
-
+b. 0,002 % se usato
+da solo. Se usato
 in combinazione
-con il perossido
-d’idrogeno al
-massimo 2,6 %
-
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-
-Vietato negli aerosol. Il pH del prodotto per la cura
-delle unghie deve essere inferiore o uguale a 4.
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-Sostanza che scinde la formaldeide (vedi indicazioni
-all’inizio del presente allegato).
-
-a. 5,2 %
-
-2,0 %
+con carbonato di
+metileptino, il
+livello combinato
+nel prodotto finito non deve superare lo 0,01 %
+(il contenuto di
+carbonato di metilottino non deve superare lo
+0,002 %)
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-0,6 %
-
-profumo
-
-prodotti per la cura dei
-capelli e delle unghie
-
-b. Impiego
+d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-2-Idrossi-4-metossibenzofenone-5-acido
-solfonico e sale sodico (vedi benzofenone-4 o
-benzofenone-5)
-4-Idrossipropilammino-3-nitrofenolo
-a. tintura ossidante per
-(n. CAS 92952-81-3) e i suoi sali
-i capelli
-b. tintura non ossidante
-per i capelli
-Imidazolidinil-urea (+);
-ad attività antimicrobica
-1,1’-Metilene-bis-3-(1-idrossimetil- 2,4dioxoimidazolidinil) urea
-Iodato di sodio
-ad attività antimicrobica
+1,0 %
 
-1-Idrossi-4-metil-6-(2,4,4-trime- tilpentil)2-piridone (vedi Pirocton olamina)
-4-(4-idrossi-4-metilpentil) cicloes-3encarbaldeide (n. CAS 31906-04-4)
+Tintura non ossidante per
+capelli
 
-1,3-bis(Idrossimetil)5,5-dimetil- 2,4imidazolidindione (+)
-(vedi Dimetilolo-dimetilidantoina)
-1,3-bis(Idrossimetil)-imidazolidin- 2-tione
+3-Metilammino-4-nitrofenossietanolo
+(n. CAS 59820-63-2) e suoi sali
+Metilelal
+(vedi Dimetossimetano)
+
+50
+
+3,0 %
+
+Tintura ossidante per
+capelli
+
+p-Metilamminofenolo (n. CAS 150-75-4)
+e i suoi sali
+
+b. 0,01 %
+
+a. Libera
+
+Profumo
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+
+Methyl 2-octynoate;
+Heptine carbonate de méthyle
+(n. CAS 111-12-6)
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+a. e b.: Questa sostanza dev’essere indicata nella
+lista degli ingredienti di cui all’articolo 3 capoverso
+1 lettera a, se la sua concentrazione supera i seguenti
+valori:
+b. In combina- – 0,001 % nei prodotti che rimangono sulla pelle,
+zione con – 0,01 % nei prodotti da risciacquare.
+carbonato di
+metilottino,
+il livello
+combinato
+nel prodotto
+finito non
+deve superare lo 0,01 %
+(il contenuto
+di carbonato
+di metilotino
+non deve
+superare lo
+0,002 %)
+In combinazio- «Il prodotto può provocare una reazione allergica.»
+ne con perossido d’idrogeno
+al massimo
+1,5 %
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Impiego
 
 a. Sostanze
 
@@ -3761,148 +4157,93 @@ Derrate alimentari e oggetti d'uso
 
 b. Impiego
 
-43
+51
 
-Metanolo
-(vedi Alcol metilico)
+0,1 %
 
-Linalolo
-(n. CAS 78-70-6)
+0,003 %
 
-profumo
+Prodotto per la cura della
+bocca
+Ad attività antimicrobica
 
-Isopentil-4-metossicinnamato (vedi isoamil-pmetossicinnamato)
-Isopropilbenzilsalicilato (INCI);
-filtro UV
-(3-metil-4-(1-metiletil)-fenolo)
-4-Isopropil-m-cresolo
-(vedi 3-Metil-4-(1-metiletil)-fenolo,
-o-cimen-5-olo)
-d-Llimonene
-profumo
-(n. CAS 5989-27-5)
-
-Isoamil-p-metossicinnamato (INCI),
-filtro UV
-miscela di isomeri;
-isoamil-4-metossicinnamato, amil-4-metossi
-cinnamato; isopentil-4-metossicinnamato
-Isoeugenolo
-profumo
-(n. CAS 97-54-1)
-
-a. Sostanze
-
-Cosmetici
+3-Metil-4-(1-metiletil)-fenolo;
+o-Cimen-5-olo;
+4-Isopropil-m- cresolo
 
 4,0 %
 
+Filtro UV
+
+4-Metilbenzilidene canfora (INCI);
+3-(4’-Metilbenzilidene)-dl-canfora;
+3-(4’-Metilbenzilidene)-bornan-2-one
+Metil-6-cumarina
+
+2,0 %
+
+Tintura ossidante per
+i capelli
+
+2,0 %
+
 10,0 %
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-tintura ossidante per
-capelli
+In combina«Il prodotto può provocare una reazione allergica.»
+zione con
+perossido
+d’idrogeno al
+massimo 1,0 %
+In combinazione con
+perossido
+d’idrogeno al
+massimo 1,0 %
 
-Metenamina
-(vedi Esametilentetramina)
-p-Metilamminofenolo (n. CAS 150-75-4)
-e i suoi sali
-
-44
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
 
 2-Metilresorcinolo
 (n. CAS 608-25-3) e i suoi sali
 
-tintura ossidante per
-i capelli
-
-3-Metilammino-4-nitrofenossietanolo
-tintura non ossidante per
-(n. CAS 59820-63-2) e i suoi sali
-capelli
-Metilelal
-(vedi Dimetossimetano)
-Metildibromo-glutaronitrile
-(vedi 1,2-Dibromo-2,4-dicianobutano)
-Metilen-bis-benzotriazolil-tetrametilfenolo filtro UV
+Metilen-bis-benzotriazolil-tetrametilfenolo Filtro UV
 (INCI); 2,2’-Metilene-bis-(6-(2Hbenzotriazol-2-il)-4-(1,1,3,3 tetrametilbutil)),fenolo
 2,2’-Metilene-bis(6-bromo-4-clorofenolo)
 (vedi Bromclorofene)
 1,1’-Metilene-bis-3-(1-idrossimetil- 2,4diossi-imidazolidinil) urea
 (vedi Imidazolidinilurea)
 2-metil-5-idrossietilamminofenolo
-tintura ossidante per
+Tintura ossidante per
 (n. CAS 55302-96-0) e i suoi sali
 capelli
 
-b. Impiego
-
 a. Sostanze
 
-Derrate alimentari e oggetti d'uso
+Cosmetici
 
-2,0 %
+Profumo
 
-2,0 %
-
-10,0 %
-
-1,0 %
-
-3,0 %
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-in combinazione
-con perossido
-d’idrogeno al
-massimo 1,0 %
-in combinazione
-con perossido
-d’idrogeno al
-massimo 1,0 %
-
-«Il prodotto può provocare una reazione allergica.»
-
-in combinazione con «Il prodotto può provocare una reazione allergica.»
-perossido d’idrogeno
-al massimo 1,5 %
+3-metil-4-(2,6,6- trimetil-2-cicloesen-1- il)
+-3-buten-2-one (n. CAS 127-51-5)
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-817.023.31
+52
 
-45
+Myroxylon balsamum var. pereirae extracts e
+distillates Olio di balsamo del Perù, assoluto e
+anidro (Olio di balsamo del Perù)
+(n. CAS 8007-00-9)
 
-Metilisothiazolinone (INCI)
-ad attività antimicrobica
+0,4 %
+
+Ad attività antimicrobica
+0,01 %
+Metilisothiazolinone (INCI);
 4-Metossicinnamato di amile e isomeri
 (vedi isoamil-p-metossicinnamato)
 4-Metossicinnamato di amile estere e isomeri
@@ -3911,100 +4252,14 @@ ad attività antimicrobica
 (vedi 4-Metossicinnamato di isopentile e
 isomeri)
 4-Metossicinnamato di 2-etilesile;
-filtro UV
+Filtro UV
+10,0 %
 4-Metossicinnamato di ottile
-4-Metossicinnamato di isopentile e isomeri; filtro UV
+4-Metossicinnamato di isopentile e isomeri; Filtro UV
+10,0 %
 4-Metossicinnamato di amile
-
-profumo
-
-10,0 %
-
-10,0 %
-
-0.01 %
-
-0,1 %
-
-0,003 %
-
-prodotto per la cura della
-bocca
-ad attività antimicrobica
-
-3-Metil-4-(1-metiletil)-fenolo;
-o-Cimen-5-olo;
-4-Isopropil-m- cresolo
-3-metil-4-(2,6,6- trimetil-2-cicloesen-1- il)
--3-buten-2-one (n. CAS 127-51-5)
-
-4,0 %
-
-filtro UV
-
-4-Metilbenzilidene canfora (INCI);
-3-(4’-Metilbenzilidene)-canfora;
-3-(4’-Metilbenzilidene)-bornan-2-one
-Metil-6-cumarina
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-b. Impiego
-
-a. Sostanze
-
-Cosmetici
-
-Questa sostanza dev’essere indicata nella lista degli
-ingredienti di cui all’articolo 3 capoverso 1 lettera a,
-se la sua concentrazione supera i seguenti valori:
-– 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-sostanze attive in superficie
-
-tintura ossidante per
-capelli
-tintura ossidante per
-i capelli
-prodotti destinati alla
-colorazione di ciglia e
-sopracciglia
-anticorrosivo
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-
 Monoalcanolammine
-
-2,7-Naftalendiolo
-(n. CAS 582-17-2) e i suoi sali
-
-α-Naftolo
-(n. CAS 90-15-3) e i suoi sali
-
-Nitrato d’argento
-
-3-nitro-p-idrossietilamminofenolo
-(n. CAS 65235-31-6) e i suoi sali
-
-46
-
-4-nitrofenil-amminoetilurea
-(n.CAS 27080-42-8) e i suoi sali
-
-Nitrito di sodio
+Sostanze attive in superficie
 
 b. Impiego
 
@@ -4012,29 +4267,75 @@ a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-in combinazione
-con il perossido
-d’idrogeno al
-massimo 0,25 %
+Purezza minima: 99 %. Percentuale massima di
+alcanolammine secondarie: 0,5 % (nelle materie
+prime). Non impiegare con agenti nitrosanti.
+N-nitrosodialcanolammine, tenore massimo: 50 μg/.
+Conservare in recipienti che non contengono nitriti.
 
-a. 0,5 %
+Questa sostanza dev’essere indicata nella lista degli
+ingredienti di cui all’articolo 3 capoverso 1 lettera a,
+se la sua concentrazione supera i seguenti valori:
+– 0,001 % nei prodotti che rimangono sulla pelle,
+– 0,01 % nei prodotti da risciacquare.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Tintura ossidante per
+capelli
+
+Tintura ossidante per
+i capelli
+
+Prodotti destinati alla
+colorazione di ciglia e
+sopracciglia
+Anticorrosivo
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+a. Tintura ossidante per
+i capelli
+b. Tintura non ossidante
+per i capelli
+Anticorrosivo
+
+2,7-Naftalendiolo
+(n. CAS 582-17-2) e suoi sali
+
+α-Naftolo
+(n. CAS 90-15-3) e suoi sali
+
+Nitrato d’argento
+
+3-Nitro-p-idrossietilamminofenolo
+(n. CAS 65235-31-6) e suoi sali
+
+4-nitrofenil-amminoetilurea
+(n.CAS 27080-42-8) e suoi sali
+
+Nitrometano
+
+53
+
+Nitrito di sodio
+
+b. Impiego
+
+a. Sostanze
+
+Cosmetici
+
+0,3 %
+
 b. 0,5 %
 
+a. 0,5 %
+
 b. 6,0 %
-
-in combinazione
-con il perossido
-d’idrogeno al
-massimo 3,0 %
-
-in combinazione
-con perossido
-d’idrogeno al
-massimo 0,5 %
-in combinazione
-con perossido
-d’idrogeno al
-massimo 1,0 %
 
 a. 6,0 %
 
@@ -4046,35 +4347,50 @@ a. 6,0 %
 
 1,0 %
 
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+In combinazione con il
+perossido
+d’idrogeno al
+massimo 3,0 %
+In combinazione con il
+perossido
+d’idrogeno al
+massimo
+0,25 %
 
 Da non usare con le ammine secondarie o terziarie o
 altre sostanze che formino nitrosammine.
 
+In combinazione con
+perossido
+d’idrogeno al
+massimo 0,5 %
+«Il prodotto può provocare una reazione allergica.»
+In combiNon utilizzare sulla pelle (a scopi di decorazione).
+nazione con
+perossido
+d’idrogeno al
+massimo 1,0 %
 «Se il prodotto viene a contatto con gli occhi,
 sciacquarli immediatamente.»
 
-«Il prodotto può provocare una reazione allergica.»
-Non utilizzare sulla pelle (a scopi di decorazione).
-
-Purezza minima: 99 %.
-Percentuale massima di alcanolammine secondarie:
-0,5 % (riguarda le materie prime).
-Non impiegare con agenti nitrosanti.
-N-nitrosodialcanolammine, tenore massimo:
-50 μg/.
-Conservare in recipienti che non contengono nitriti.
-
-d. Modalità d’impiego/avvertenze (in corsivo)
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
 
 817.023.31
 
-47
+Profumo
+
+Nitromuschio, composti di
+Muschio chetone
+(n. CAS 81-14-1)
+
+54
 
 Octocrilene (INCI);
-filtro UV
-2’-Etilesilestere dell’ acido 2-ciano3,3-difenil-acrilico
+Filtro UV
+2’-Etilesilestere dell’acido 2-ciano3,3-difenil-acrilico
 Bis-octossifenolmetossifeniltriazina
 (vedi Bis-etilesilossifenolmetossifeniltriazina)
 Octildimetil PABA
@@ -4082,36 +4398,30 @@ Octildimetil PABA
 Octilmetossicinnamato (vedi etilesilmetossicinnamato)
 Octil Salicylate
 (vedi Salicilato di 2-etilesile)
+Octiltriazon; Ottiltriazone (INCI);
+Filtro UV
+2,4,6-Trianilino(p-carbo-2’-etilesil-1’-ossi)1,3,5-triazina
+Oli essenziali e i loro componenti
+in generale
+Opopanax chironium resin
+(n. CAS 93384-32-8)
+N-{(2 e 4)-[(2-Ossoborn-3-ilidene)-metil]benzile}-acrilamide, polimere di;
+(vedi Poliacrilamidometilbenzilidencanfora)
 
 Muschio xilolo
 (n. CAS 81-15-2)
-
-Nitromuschio, composti di
-Muschio chetone
-(n. CAS 81-14-1)
-
-composti di fragranze
-
-a. tintura ossidante per
-i capelli
-b. tintura non ossidante
-per i capelli
-tintura non ossidante
-per capelli
-anticorrosivo
-
-2-nitro-p-fenilendiammina
-(n. CAS 5307-14-2) e i suoi sali
-
-6-nitro-2,5-piridindiammina
-(n. CAS 69825-83-8) e i suoi sali
-Nitrometano
 
 b. Impiego
 
 a. Sostanze
 
-Cosmetici
+Derrate alimentari e oggetti d'uso
+
+0,6 %
+
+3,0 %
+
+5,0 %
 
 1,0 %
 0,4 %
@@ -4122,32 +4432,25 @@ Cosmetici
 0,56 %
 0,042 %
 
-0,3 %
+Da soli o in
+miscele
 
-3,0 %
-
-b. 2,0 %
-
-a. 0,3 %
-
-calcolato in acido
-
-in combinazione con
-perossido d’idrogeno
-al massimo 0,15 %
+Calcolato in
+acido
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-In profumi
-In Eau de toilette
-In altri prodotti
+In prodotti che rimangono sulla pelle; prodotti per i
+massaggi.
 
 In profumi
 In Eau de toilette
 In altri prodotti
 
-«Il prodotto può provocare una reazione allergica.»
+In profumi
+In Eau de toilette
+In altri prodotti
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -4155,193 +4458,237 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 
 b. Impiego
 
-48
+55
 
-PABA (INCI);
-Acido 4-amminobenzoico
-PEG-25 PABA
-(vedi Etil-4-amminobenzoato, etossilato)
+Perossido d’idrogeno
+(vedi Acqua ossigenata)
+
+Perossido di benzoile
+
+PEG-25 PABA (INCI);
+etil-4-amminobenzoato, etossilato;
+etilestere di acido 4-amminobenzoico,
+etossilato)
 Pentano-1,5-dial
 (vedi Glutaraldeide)
+Perillaldehyde; p-menta-1,8-dien-7-al
+(n. CAS 2111-75-3)
 
 Ottiltriazone
 (vedi Octiltriazon)
 Ott-2-inoato di metile
 (n. CAS 111-12-6)
 
-filtro UV
-
-profumo
-
-Octiltriazon; Ottiltriazone (INCI);
-filtro UV
-2,4,6-Trianilino(p-carbo-2’-etilesil-1’-ossi)1,3,5-triazina
-Oli essenziali e i loro componenti
-prodotti che rimangono
-in generale
-sulla pelle e prodotti per
-il massaggio
-N-{(2 e 4)-[(2-Ossoborn-3-ilidene)-metil]- filtro UV
-benzile}-acrilamide, polimere di;
-(Poliacrilamidometilbenzilidencanfora)
-α-(2-ossoborn-3-iliden)-toluene-4-acido
-solfonico e sali
-(vedi acido solfonico di benzilidene canfora)
-Oxibenzone (DCI);
-filtro UV
-(Benzofenone-3)
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
-5,0 %
-
 10,0 %
 
-6,0 %
+b. 0,1 %
+0,7 %
 
-3,0 %
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+Coadiuvante tecnico in kit
+di unghie finte
 
-5,0 %
-da soli o in miscele
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
+10,0 %
 
 Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
 
 «Contiene Oxybenzone.» (salvo se la concentrazione
 della sostanza è < 0,5 % e se serve unicamente per la
 protezione del prodotto).
 
-In prodotti che rimangono sulla pelle; prodotti per i
-massaggi.
-
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-prodotti per la cura
+(Uso dopo
+«Per uso esclusivamente professionale.»
+miscelazione) «Evitare il contatto con la pelle.»
+«Leggere attentamente le istruzioni per l’uso.»
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Filtro UV
+
+Profumo
+
+α-(2-ossoborn-3-iliden)-toluene-4-acido
+solfonico e sali
+(vedi acido solfonico di benzilidene canfora)
+Oxibenzone (DCI);
+Filtro UV
+(vedi Benzofenone-3)
+
+a. Sostanze
+
+Cosmetici
+
+Prodotti per la cura
 dei capelli
+
+Perossido di stronzio
+
+56
+
+Petroleum distillates, «white spirits»
+(vedi Distillati del petrolio)
+Picea Mariana Leaf Oil e Extract
+(n. CAS 91722-19-9)
+Pinus cembra leaf e twig extract acetylated
+(n. CAS 94334-26-6)
+Pinus cembra leaf e twig oil e extract
+(n. CAS 92202-04-5)
+Pinus mugo leaf e twig oil e extract
+(n. CAS 90082-72-7)
+Pinus mugo pumilio leaf e twig oil e extract
+(n. CAS 90082-73-8)
+Pinus nigra leaf e twig oil e extract
+(n. CAS 90082-74-9)
+Pinus palustris leaf e twig oil e extract
+(n. CAS 97435-14-8)
+Pinus pinaster leaf e twig oil e extract
+(n. CAS 90082-75-0)
+Pinus pumila leaf e twig oil e extract
+(n. CAS 97676-05-6)
 
 b. Impiego
 
-49
+a. Sostanze
 
-b.tenore massimo residuo d’acrilammide.0,5 mg/kg
+Derrate alimentari e oggetti d'uso
 
-a.tenore massimo residuo d’acrilammide.0,1 mg/kg
+4,5 %
 
-In prodotti che rimangono sulla pelle.
+d. Modalità d’impiego/avvertenze (in corsivo)
 
-0,5 %
+Valore di perossido inferiore a 10 mmol/L (*)
 
-Per prodotti destinati ad essere risciacquati. Solo per
-uso professionale: i prodotti devono attenersi alle
-limitazioni stabilite per il perossido d’idrogeno
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Calcolato in Sr Solo per prodotti da risciacquare e destinati all’uso
+professionale. I prodotti devono attenersi alle limitanel prodotto
+pronto per
+zioni stabilite per il perossido d’idrogeno
+l’uso
 – «Uso professionale.»
 – «Evitare il contatto con gli occhi.»
 – «Se il prodotto viene a contatto con gli occhi,
 sciacquarli immediatamente.»
 – «Indossare guanti appropriati.»
 
-Unicamente in prodotti eliminati con il risciacquo.
-Negli altri prodotti
-
-pronto per l’uso
-calcolato in Sr
-
-d. Modalità d’impiego/avvertenze (in corsivo)
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
 
 817.023.31
 
-1,0 %
-0,5 %
+b. Impiego
 
-4,5 %
+a. 1,0 %
+b. 0,5 %
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
+57
+
 Poliacrilamidometilbenzilidencanfora
-filtro UV
+Filtro UV
 6,0 %
 (INCI); N-{(2 e 4)-[2-Ossoborn-3-ilidenmetil]-benzil}-acrilamide, polimere di
 Poliacrilammide:
-a. In prodotti che rimangono
-sulla pelle
-b. In prodotti eliminati con il
-risciacquo
-Poliesametilen-biguanide cloridrato (+)
-ad attività antimicrobica
+a. In prodotti per la cura del
+corpo che rimangono sulla
+pelle
+b. Altri prodotti cosmetici
+Poliesametilen-biguanide cloridrato
+Ad attività antimicrobica
 0,3 %
-Ponceau SX (n. CAS 4548-53-2)
-tintura non ossidante per
-2,0 %
-e i suoi sali
-capelli
+Filtro UV
+10,0 %
+Polysilicone-15;
+Dimeticodietilbenzalmalonate
+(n. CAS 207574-74-1)
 Potassa caustica
 (vedi Idrossidi alcalini)
+Propylidenephthalide;
+a. Prodotti per la cura
+3-propilidenftalide
+della bocca
+(n. CAS 17369-59-4)
+b. Altri prodotti
+b. 0,01 %
+Quaternium-15 (INCI);
+Ad attività antimicrobica
+0,2 %
+Cloruro di 1-(3-cloroallil)-3,5,7
+-triaza-1-azonia adamantano
 
-Petroleum distillates, «white spirits»
-(vedi Distillati del petrolio)
+Pinus species leaf e twig oil e extract
+(n. CAS 94266-48-5)
+Pinus sylvestris leaf e twig oil e extract
+(n. CAS 84012-35-1)
 Piroctonolamina;
-ad attività antimicrobica
+Ad attività antimicrobica
 1-idrossi-4-metil-6-(2,4,4-trimetil- pentil)2-piridone e suo sale monoetanol-amminico
-(+)
-antiforfora
-
-Perossido d’idrogeno
-(vedi Acqua ossigenata)
-Perossido di stronzio
 
 a. Sostanze
 
 Cosmetici
 
-50
+Sostanza in grado di scindere la formaldeide
+(vedi indicazioni all’inizio del presente allegato).
+
+Tenore residuo d’acrilammide: 0,5 mg/kg
+
+Tenore residuo d’acrilammide: 0,1 mg/kg
+
+a. In prodotti da risciacquare.
+b. Negli altri prodotti
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+58
 
 12
 
-0,5 %
+b. 0,02 %
 
-b. lozioni per i capelli e
-shampoo
-
-5,0 %
-4,0 %
-
-filtro UV
-filtro UV
-
-1,0 %
-
-0,05 %
-
-5,0 %
-
-calcolato in zinco
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-a. tintura ossidante per i
-capelli
-
-b. Impiego
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
 
 817.023.31
 
 Da non usare in prodotti per la cura della bocca.
 
-Uso generale: «Contiene resorcina. . Sciacquare
-bene i capelli dopo l’applicazione. Da non usare per
+Uso generale: «Contiene resorcina. Sciacquare bene
+i capelli dopo l’applicazione. Da non usare per
 tingere ciglia e sopracciglia. Se il prodotto viene a
 contatto con gli occhi, sciacquarli immediatamente.»
 Uso professionale: «Unicamente per uso
@@ -4355,210 +4702,245 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 Queste sostanze possono essere impiegate da sole o mescolate tra loro. Nel caso di miscele di sostanze, la somma dei quozienti
 (quantità aggiunta/concentrazione massima autorizzata) delle singole sostanze non deve superare 2.
 
+0,02 %
+
+b. 0,02 %
+
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+
+0,05 %
+
+b. 0,5 %
+
+b. Lozioni per i capelli e
+shampoo
+
 Retinaldeide;
 retinale
-sali di zinco idrosolubili, tranne lo zinco
-fenolsolfonato e lo zinco piritione
-Salicilato di 2-etilesile;
-Octyl Salicylate
-Salicilato di 4-isopropilbenzile
+cis-Rose ketone-1 (**);
+(Z)-1-(2,6,6-trimetil-2-cicloesen- 1-il)-2buten-1-one
+(cis-α-damascone)
+(n. CAS 23726-94-5)
+trans-Rose ketone-2 (**);
+(E)-1-(2,6,6-trimetil-1-cicloesen- 1-il)-2buten-1-one
+(trans- β -damascone)
+(n. CAS 23726-91-2)
+trans-Rose ketone-5 (**);
+(E)-1-(2,4,4-trimetil-2-cicloesen- 1-il)-2buten-1-one
+(Isodamascone)
+(n. CAS 39872-57-6)
 
-Quaternium-15
-(vedi Cloruro di 1-(3-cloroallil)-3,5,7
--triaza-1-azonia adamantano)
+a. 5,0 %
+
+a. Tintura ossidante per i
+capelli
+
 Resorcina12
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Impiego
 
 a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
-libero
-libero
-10 %
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
+a. Prodotti per la cura
+della bocca
+b. Altri prodotti
 
-filtro UV
+a. Prodotti per per la cura
+della bocca
+b. Altri prodotti
 
-a. talco per bambini
-b. altri usi
-filtro UV
+Rose ketone-4 (**);
+1-(2,6,6-trimetilcicloesa-1,3-dien- 1-il)-2buten-1-one (Damascenone)
+(n. CAS 23696-85-7)
 
-Sulisobenzone (INN)
-Acido 2-idrossi-4-metossi-benzofenone5-sulfonico ed il suo sale sodico
-(Benzofenone-5)
-Talco, silicato di magnesio idrato
+Rose ketone-3 (**);
+1-(2,6,6-trimetil-3-cicloesan-1-il)- 2buten-1-one (Delta-damascone)
+(n. CAS 57378-68-4)
 
-51
+cis-Rose ketone-2 (**);
+1-(2,6,6-trimetil-1-cicloesen-1-il)- 2buten-1-one (cis-β-damascone)
+(n. CAS 23726-92-3)
 
-Tereftalidendicanfora acido solfonico e sali
-(INCI);
-3,3’-(1,4-fenilendimetilidin)-bis-(7,7-dimetil2-ossobiciclo [2,2,1]-eptametansolfonato
-acido) e sali
-Thiomersal, INN;
-ad attività antimicrobica
-Tiomersale; Tiosalicilato di etilmercurio
+trans-Rose ketone-1 (**);
+1-(2,6,6-trimetil-3-cicloesen-1-il)- 2buten-1-one (trans-α-damascone)
+(n. CAS 24720-09-0)
 
-5,0 %
+Rose ketone-5 (**);
+1-(2,4,4-trimetil-2-cicloesen-1-il)- 2buten-1-one
+(n. CAS 33673-71-1)
+trans-Rose ketone-3 (**);
+1-(2,6,6-trimetil-3-cicloesen-1-il)- 2buten-1-one; (trans-delta-damascone)
+(n. CAS 71048-82-3)
 
-prodotti per la depilazione
+59
+
+Sali di zinco idrosolubili, tranne lo zinco
+fenolsolfonato e lo zinco piritione
+
+b. Impiego
+
+a. Sostanze
+
+Cosmetici
+
+1,0 %
+
+b. 0,02 %
+
+0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+b. 0,02 %
+
+Calcolato in
+zinco
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+4,0 %
+
+Filtro UV
+Profumo
+
+Prodotti per la depilazione
+
+Solfuri alcalini
 
 Solfuri alcalinoterrosi
 
-0,007 %
+60
+
+Sulisobenzone (INN)
+(vedi Benzofenone-5)
+
+Prodotti per la depilazione
+
+Solfiti e bisolfiti inorganici (+)
 
 6,0 %
 
 2,0 %
 
-prodotti per la depilazione
-
-Solfuri alcalini
-
+a. Prodotti ossidanti per la a. 0,67 %
+tintura dei capelli
+b. Prodotti per lo stiramento b. 6,7 %
+dei capelli
+c. Prodotti autoabbronzanti c. 0,45 %
+per il viso
+d. Altri prodotti autoabbron- d. 0,40 %
+zanti
+Ad attività antimicrobica
 0,2 %
+Espresso in
+SO2 libero
+Calcolato in
+zolfo
+pH ≤ 12,7
+Calcolato in
+zolfo
+pH ≤ 12,7
 
-ad attività antimicrobica
+Espresso in
+SO2 libero
 
-profumo
+5,0 %
 
+Filtro UV
+
+Salicilato di 2-etilesile;
+Octyl Salicylate
+Salicilato di 4-isopropilbenzile
 Salicilato di benzile
 (n. CAS 118-58-1)
 
-calcolato in Hg; da
-solo o in miscele
-con altri composti
-mercuriali
-auto-rizzati
-
-calcolato in acido
-
-calcolato in SO2
-libero
-calcolato in zolfo
-pH ≤ 12,7
-calcolato in zolfo
-pH ≤ 12,7
-calcolato in acido
+Soda o potassa caustica
+(vedi Idrossidi alcalini)
+Solfiti e bisolfiti inorganici
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
-
-Soda o potassa caustica
-(vedi Idrossidi alcalini)
-Solfiti e bisolfiti inorganici (+)
 
 b. Impiego
 
 a. Sostanze
 
-Cosmetici
-
-Prodotti per truccare gli occhi e per togliere
-il trucco.
-«Contiene tiomersale.»
-
-a. «Tenere lontano dal naso e dalla bocca del
-bambino.»
+Derrate alimentari e oggetti d'uso
 
 «Tenere lontano dalla portata dei bambini; evitare il
 contatto con gli occhi.»
+
 «Tenere lontano dalla portata dei bambini; evitare il
 contatto con gli occhi.»
+
+Per scopi diversi dall’inibizione dello sviluppo di
+microrganismi nel prodotto finito pronto per l’uso.
+Questo scopo deve essere specificato nella presentazione del prodotto.
 
 Questa sostanza dev’essere indicata nella lista degli
 ingredienti di cui all’articolo 3 capoverso 1 lettera a,
 se la sua concentrazione supera i seguenti valori:
 – 0,001 % nei prodotti che rimangono sulla pelle,
-– 0,01 % nei prodotti destinati ad essere
-risciacquati.
+– 0,01 % nei prodotti da risciacquare.
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
-52
+a. Talco per bambini
+b. Altri prodotti
+Filtro UV
 
-Triclosan (+)
-1,1,1-Tricloro-2-metil-2-propanolo
-(vedi Clorobutanolo)
-N,N,N-Trimetil 4-(2-osso-3-ili- denemetil)anilina metilsolfato
-(vedi Canfora benzalconio metilsolfato)
-«White spirits»
-(vedi Distillati del petrolio)
-Zinco piritione (+)
+Talco, silicato di magnesio idrato
 
-0,3 %
+61
 
-6,0 %
-
-0,1 %
-0,5 %
-1,0 %
-
-filtro UV
-
-Prodotti per capelli che
-rimangono sulla pelle
-ad attività antimicrobica
-antiforfora
-
-0,2 %
-
-ad attività antimicrobica
-
-ad attività antimicrobica
-
-2,5 %
-
-sostanze attive in
-superficie
-
-2,4,6-Trianilino-(p-carbo-2’-etilesil-1’
--ossi)-1,3,5-triazine (vedi Octyltriazon)
-Triclocarban;
-Triclorocarbono (+)
-
-0,2 %
-
-ad attività antimicrobica
-
-Tosilchloramidum natricum;
-Clorammina-T
-Trialcanolammine
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-b. Impiego
-
-a. Sostanze
-
-Derrate alimentari e oggetti d'uso
-
-Unicamente per prodotti destinati ad essere
-risciacquati.
-Unicamente per prodotti destinati ad essere
-risciacquati.
-
-Criteri di purezza:
-3,3’-4,4’-tetracloroazobenzene ≤ 1 mg/kg
-3,3’-4,4’-tetracloroazoossibenzene ≤ 1 mg/kg.
-
-In prodotti non risciacquati e altri prodotti:
-Purezza minima: 99 %.
-Non impiegare con agenti nitrosanti.
-Tenore massimo di N-nitrosodialcanolammine:
-– 50 μg/kg.
-Conservare in recipienti che non contengono nitriti.
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-817.023.31
-
-deodoranti, antitraspiranti
-e lozioni astringenti
-
-Zinco fenolsolfonato
-
-53
+Tereftalidendicanfora acido solfonico e sali
+(INCI);
+3,3’-(1,4-fenilendimetilidin)-bis-(7,7-dimetil2-ossobiciclo [2,2,1]-eptametansolfonato
+acido) e sali
+Terpene alcohols acetates
+(n. CAS 69103-01-1)
+Terpene hydrocarbons
+(n. CAS 68956-56-9)
+Terpene terpenoids sinpine
+(n. CAS 68917-63-5)
+Terpenes e terpenoids fatta eccezione per il
+limonene (d-, l-, e dlisomers)
+(n. CAS 65996-98-7)
+α-Terpinene;
+p-Menta-1,3-diene
+(n. CAS 99-86-5)
+γ-Terpinene;
+p-Menta-1,4-diene
+(n. CAS 99-85-4)
+Terpinolene; p-Menta-1,4(8)-diene
+(n. CAS 586-62-9)
 
 b. Impiego
 
@@ -4566,28 +4948,225 @@ a. Sostanze
 
 Cosmetici
 
-6,0 %
+Valore di perossido inferiore a 10 mmol/L (*)
 
-calcolato in
-anidride
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+a. «Tenere lontano dal naso e dalla bocca del
+bambino.»
+
+Libera
+Libera
+10,0 %
+Calcolato in
+acido
+
+d. Modalità d’impiego/avvertenze (in corsivo)
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-«Evitare il contatto con gli occhi.»
+817.023.31
+
+62
+
+2,4,6-Trianilino-(p-carbo-2’-etilesil-1’
+-ossi)-1,3,5-triazine (vedi Etilesiltriazon)
+Triclocarban;
+Triclorocarbono (+)
+0,2 %
+
+2,5 %
+
+Sostanze attive in
+superficie
+
+Ad attività antimicrobica
+
+0,2 %
+
+0,007 %
+
+Calcolato in
+Hg; da solo o
+in miscele
+con altri
+composti
+mercuriali
+autorizzati
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+Ad attività antimicrobica
+
+Ad attività antimicrobica
+
+Thiomersal, INN;
+Tiomersale;
+
+Tiosalicilato di etilmercurio
+(vedi Thiomersal, INN)
+Thuja Occidentalis Leaf Oil e Extract
+(n. CAS 90131-58-1)
+Thuja Occidentalis Stem Oil
+(n. CAS 90131-58-1)
+Tosilchloramidum Natrium;
+(vedi Clorammina-T)
+Trialcanolammine
+
+b. Impiego
+
+a. Sostanze
+
+Derrate alimentari e oggetti d'uso
+
+Criteri di purezza:
+3,3’-4,4’-tetracloroazobenzene <1 mg/kg
+3,3’-4,4’-tetracloroazoossibenzene < 1 mg/kg.
+
+In prodotti da non risciacquare e altri prodotti:
+Purezza minima: 99 %.
+Non impiegare con agenti nitrosanti.
+Tenore massimo di N-nitrosodialcanolammine:
+50 μg/kg.
+Conservare in recipienti che non contengono
+nitriti.
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Prodotti per truccare e struccare gli occhi.
+«Contiene tiomersale.»
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
 817.023.31
 
+0,1 %
+
+Prodotti per capelli che
+rimangono sulla pelle
+
+63
+
+0,3 %
+
+Ad attività antimicrobica
+
+Triclosan
+1,1,1-Tricloro-2-metil-2-propanolo
+(vedi Clorobutanolo)
+N,N,N-Trimetil 4-(2-osso-3-ili- denemetil)anilina metilsolfato
+(vedi Canfora benzalconio metilsolfato)
+Turpentine gum (Pinus spp.)
+(n. CAS 9005-90-7)
+Turpentine oil e rectified oil
+(n.. CAS 8006-64-2)
+Turpentine, steam distilled (Pinus spp.)
+(n. CAS 8006-64-2)
+«White spirits»
+(vedi Distillati del petrolio)
+Zinco piritione
+(n. CAS 13463-41-7)
+
+1,5 %
+
+Prodotti da risciacquare
+
+Triclocarban;
+Triclorocarbono
+(n. CAS 101-20-2)
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+b. Impiego
+
+a. Sostanze
+
+Cosmetici
+
+Per scopi diversi dall’inibizione dello sviluppo di
+microrganismi nel prodotto finito pronto per l’uso.
+Questo scopo deve essere specificato nella presentazione del prodotto.
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Valore di perossido inferiore a 10 mmol/L (*)
+
+Per scopi diversi dall’inibizione dello sviluppo di
+microrganismi nel prodotto finito pronto per l’uso.
+Questo scopo deve essere specificato nella presentazione del prodotto.
+Criteri di purezza:
+3,3’-4,4’-tetracloroazobenzene < 1 mg/kg
+3,3’-4,4’-tetracloroazoossibenzene < 1 mg/kg.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
 817.023.31
+
+Ad attività antimicrobica
+a. Prodotti per capelli
+b. Altri prodotti
+Deodoranti, antitraspiranti
+e lozioni astringenti
+
+Zinco piritione (+)
+
+64
+
+(**) La somma dei composti non deve superare i limiti riportati nella colonna c.
+
+Zinco fenolsolfonato
+
+b. Impiego
+
+a. Sostanze
 
 Derrate alimentari e oggetti d'uso
 
+a. 1,0 %
+b. 0,5 %
+6,0 %
+Calcolato in
+anidride
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+(*) Questo limite si applica soltanto alle sostanze e
+non al prodotto cosmetico finito.
+
+«Evitare il contatto con gli occhi.»
+
+Solo in prodotti da risciacquare. Vietato nei prodotti
+per la cura della bocca.
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+817.023.31
+
+Cosmetici
+
+817.023.31
 Allegato 413
 (art. 2 cpv. 3)
 
-Elenco delle sostanze che non possono entrare
+Elenco delle sostanze che non possono figurare
 nella composizione dei cosmetici
 N.
 
@@ -4602,20 +5181,95 @@ Acetil-etil-tetrametil-tetralina o AETT,
 Acetilammino-2 cloro-5 benzossazolo
 Acetilcolina e suoi sali (β-acetossietil trimetilammonio idrossido)
 Acetonitrile
+Acid Black 131 (n. CAS 12219-01-1) e suoi sali, se usati come sostanze nelle tinture
+per capelli
+Acido 3-[(4-acetilammino)fenil)azo]-4-idrossi-7-[[[[5-idrossi-6-(fenilazo)-7-solfo-2naftalenil]ammino] carbonil]ammino]-2-naftalensolfonico e suoi sali, se usati come
+sostanze nelle tinture per capelli
+Acido 4-amminobenzensolfonico (n. CAS 121-57-3) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+4-Acido p-amminobenzoico e suoi esteri, con gruppo ammino libero
+Acido 3 (o 5)-[[4-[(7-ammino-1-idrossi-3-solfonato-2)naftil)azo]-1naftil]azo]salicilico e suoi sali, se usati come sostanze nelle tinture per capelli
 Acido aristolochico e suoi sali, nonché Aristolochia ssp. e i suoi preparati
 Acido azelaico, (acido nonandioico)
 Acido barbiturico, suoi derivati e loro sali
+Acido benzensolfonico, 5-[(2,4-Dinitrofenil)ammino]-2-(fenilammino)-, (n. CAS
+15347-52-1) e suoi sali, se usati come sostanze nelle tinture per capelli
 Acido cianidrico e suoi sali
 Acido 3,4-diamminobenzoico, se usato come sostanza nelle tinture per capelli
 (n. CAS 619-05-6)
+Acido 4-(2,4-diidrossifenilazo)benzenesolfonico (CAS 2050-34-2) e il suo sale di
+sodio (Acid Orange 6; CI 14270) (CAS 547-57-9) in caso di utilizzo come sostanza
+nelle tinture per capelli
+Acido 2-(3,6-diidrossi-2,4,5,7-tetrabromoxanten-9-il)-benzoico; Fluoresceina,
+2′,4′,5′,7′-tetrabromo-; (Solvent Red 43) (CAS 15086-94-9), il suo sale disodico (Acid
+Red 87; CI 45380) (CAS 17372-87-1) e il suo sale di alluminio (Pigment Red 90:1
+Aluminium lake) (CAS 15876-39-8) in caso di utilizzo come sostanza nelle tinture per
+capelli
+Acido 2,2’-(1,2-etenediil)bis[5-((4-etossifenil)azo]benzensolfonico) e suoi sali, se
+usati come sostanze nelle tinture per capelli
+Acido 4-Etilammino-3-nitrobenzoico (n. CAS 2788-74-1) (N-Etil-3-Nitro PABA) e
+suoi sali, se usati come sostanze nelle tinture per capelli
+
+1.
+2.
+393.
+1252.
+1269.
+1257.
+167.
+1266.
+365.
+220.
+1280.
+111.
+1229
+1330.
+1334.
+
+1264.
+1290.
+
+13
+
+Nuovo testo giusta il n. I dell’O dell’UFSP del 27 apr. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2309).
+
+65
+
+817.023.31
+
+Derrate alimentari e oggetti d'uso
+
+N.
+
+Sostanza
+
+1331.
+
+Acido 3-idrossi-4-(fenilazo)-2-naftoico (CAS 27757-79-5) e il suo sale di calcio
+(Pigment Red 64:1; CI 15800) (CAS 6371-76-2) in caso di utilizzo come sostanza
+nelle tinture per capelli
+Acido 3-Idrossi-4-[(2-idrossinaftil)azo]-7-nitronaftalen-1-solfonico (n. CAS 1627954-2) e suoi sali, se usati come sostanze nelle tinture per capelli
 Acido [(idrossi-4 iodo-3 fenossi)-4 diiodo-3,5 fenil] acetico e suoi sali
 (3,3’,5-triiodo-tiroacetico acido)
+Acido 2-(6-idrossi-3-osso-(3H)-xanten-9-il)benzoico; Fluoresceina (CAS 2321-07-5)
+e il suo sale disodico (Acid yellow 73 sodium salt; CI 45350) (CAS 518-47-8) in caso
+di utilizzo come sostanza nelle tinture per capelli
 Acido 3-imidazol-4-acrilico ed estere etilico, (acido urocanico)
 Acido kojico
+Acido laccaico (CI Natural Red 25) (n. CAS 60687-93-6) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+Acido 2,7-naftalendisolfonico, 5-(acetilammino)-4-idrossi-3-((2-metilfenil)azo)- e
+suoi sali, se usati come sostanze nelle tinture per capelli
+Acido 2-naftalensolfonico, 7-(benzoilammino)-4-idrossi-3-[[4-[(4solfofenil)azo]fenil]azo]- e suoi sali, se usati come sostanze nelle tinture per capelli
+Acido 2-naftalensolfonico, 7,7’-(carbonildiimmino)bis(4-idrossi-3-((2-solfo-4-((4solfofenil)azo) fenil)azo)- (n. CAS 25188-41-4) e suoi sali, se usati come sostanze
+nelle tinture per capelli
 Acido nonandioico, (acido azelaico)
-Acido picrico
 Acid Orange 24 (Cl 20170), se usato come sostanza nelle tinture per capelli
 (n. CAS 1320-07-6)
+Acido picrico
+Acido 3,3’-(sulfonilbis((2-nitro-4,1-fenilen)immino))bis(6(fenilammino)benzensolfonico e suoi sali, se usati come sostanze nelle tinture per
+capelli
 Acido tricloracetico
 Acido urocanico; (acido 3-imidazol-4-ilacrilico e suo estere etilico)
 Acid Red 73 (Cl 27290), se usato come sostanza nelle tinture per capelli
@@ -4626,25 +5280,27 @@ Aconitina e suoi sali
 Aconitum napellus L. (foglie, radici e preparati)
 Adonis vernalis L. e suoi preparati
 Alcoli acetilenici, loro esteri, loro eteri ossidi e loro sali
-Alcol idroabietilico (n. CAS 13393-93-6), se impiegato come ingrediente
-per le sue proprietà odorose
+Alcol idroabietilico (n. CAS 13393-93-6), se impiegato come ingrediente per le sue
+proprietà odorose
 Allile, isotiocianato di
 Alloclamidum* e suoi sali
 Ambenonii chloridum*, p. es., (N,N’-bis(2-dietilamminoetil) ossamido
 bis(2-clorobenzile), sali di)
+Amidricaina e suoi sali, ((Dimetilammino)-1[(dimetilammino)-metil]-2
+butanol-2 benzoato)
 
-1.
-2.
-393.
-365.
-220.
-111.
-1229
+1323.
 5.
+1332.
 418.
+1279.
+1295.
+1267.
+1270.
 
-268.
 1232.
+268.
+1258.
 10.
 418.
 1233.
@@ -4658,11 +5314,9 @@ bis(2-clorobenzile), sali di)
 18.
 19.
 132.
-13
+143.
 
-54
-
-Nuovo testo giusta il n. I dell’O dell’UFSP del 7 mar. 2008 (RU 2008 1103).
+66
 
 Cosmetici
 
@@ -4672,10 +5326,12 @@ N.
 
 Sostanza
 
-143.
+36.
+50.
+146.
+35.
+21.
 
-Amidricaina e suoi sali, ((Dimetilammino)-1[(dimetilammino)-metil]-2
-butanol-2 benzoato)
 Amilene cloruro, (dicloro-2,3 metil-2 butano)
 Amilocaina e suoi sali, (2-(dimetilammino)metil-2-butanol-benzoato)
 Amitriptylinum* e suoi sali
@@ -4685,24 +5341,89 @@ sostanze contenute nel primo elenco di medicinali, riportato nella risoluzione A
 del Consiglio d’Europa, rilasciate dietro prescrizione medica
 Amminobenzene (anilina), suoi sali e suoi derivati alogenati e solfonati
 Amminobifenile, di- (benzidina)
-2-ammino-4-clorofenolo, se usato come sostanza nelle tinture per capelli£
+2-Ammino-4-clorofenolo, se usato come sostanza nelle tinture per capelli
 (n. CAS 95-85-2)
-2-amminometil-p-amminofenolo e il suo sale HCl, se usato come sostanza nelle
+6-Ammino-o-cresolo (n. CAS 17672-22-9) e suoi sali, se usati come sostanze nelle
+tinture per capelli
+1-Ammino-4-((4-((dimetilammino)metil)fenil)ammino)antrachinone (n. CAS 1221743-5) e suoi sali, se usati come sostanze nelle tinture per capelli
+6-Ammino-2-(2,4-dimetilfenil)-1H-benz[de]isochinolin-1,3(2H)-dione (n. CAS 247820-8) (Solvent Yellow 44) e suoi sali, se usati come sostanze nelle tinture per capelli
+5-Ammino-2,6-Dimetossi-3-Idrossipiridina (n. CAS 104333-03-1) e suoi sali, se usati
+come sostanze nelle tinture per capelli
+4-[(4-Amminofenil)(4-imminocicloesa-2,5-dien-1-ilidene)metil]-o-toluidina (CAS
+3248-93-9; EINECS 221-832-2) e il suo sale cloridrato (Basic Violet 14; CI 42510)
+(CAS 632-99-5; EINECS 211-189-6) in caso di utilizzo come sostanza nelle tinture
+per capelli
+4-Ammino-3-fluorofenolo (n. CAS 399-95-1)
+6-Ammino-4-idrossi-3-[[7-solfonato-4-[(4-solfonatofenil)azo]-1-naftil]azo]naftalen2,7-disolfonato di tetrasodio (Food Black 2; CI 27755) (CAS 2118-39-0; EINECS
+218-326-9) in caso di utilizzo come sostanza nelle tinture per capelli
+1-Ammino-4-(metilammino)-9,10-antracendione (n. CAS 1220-94-6) (Disperse Violet
+4) e suoi sali, se usati come sostanze nelle tinture per capelli
+2-Amminometil-p-amminofenolo e il suo sale HCl, se usato come sostanza nelle
 tinture per capelli (n. CAS 79352-72-0)
 Ammino-2 metil-4 esano e suoi sali
+(8-[(4-Ammino-2-nitrofenil)azo]-7-idrossi-2-naftil]trimetilammonio e suoi sali,
+eccetto Basic Red 118 (n. CAS 71134-97-9) come impurità nel Basic Brown 17, se
+usati come sostanze nelle tinture per capelli
+2-Ammino-3-nitrofenolo (n. CAS 603-85-0) e suoi sali, se usati come sostanze nelle
+tinture per capelli
 2-Ammino-4-nitrofenolo
 2-Ammino-5-nitrofenolo
 4-Ammino-2-nitrofenolo
-N-(4-ammino-4-oso-3,3-difenil-butil)-N,N-diisopropil-N-metil-ammonio (sali di),
+N-(4-Ammino-4-oso-3,3-difenil-butil)-N,N-diisopropil-N-metil-ammonio (sali di),
 p. es.: Isopropamidi iodidum*
+1-[(3-Amminopropil)ammino]-4-(metilammino)antrachinone e suoi sali, se usati come
+sostanze nelle tinture per capelli
 Ammino-4 salicilico, acido e suoi sali
 Amminotoluene, suoi isomeri, loro sali e loro derivati alogenati e solfonati
 Amminoxileni, loro isomeri, loro sali e loro derivati alogenati e solfonati
+
+22.
+26.
+1219.
+1315.
+1278.
+1277.
+1308.
+1329.
+
+1242.
+1354.
+1283.
+1230.
+30.
+1291.
+1317.
+383.
+384.
+412.
+156.
+1303.
+31.
+32.
+33.
+
+67
+
+817.023.31
+
+Derrate alimentari e oggetti d'uso
+
+N.
+
+Sostanza
+
+106.
+37.
+1340.
+
 Anamirta cocculus L., frutti
 Androgena (sostanze ad attività)
+[4-[[4-Anilino-1-naftil][4-(dimetilammino)fenil]metilene]cicloesa-2,5-dien-1ilidene]dimetilammonio cloruro (Basic Blue 26; CI 44045) (CAS 2580-56-5) in caso
+di utilizzo come sostanza nelle tinture per capelli
 Antiandrogeni a struttura steroide
 Antibiotici
 Antimonio e suoi composti
+9,10-Antracendione, 1-[(2-idrossietil)ammino]-4-(metilammino)- (n. CAS 8672266-9) e suoi derivati e sali, se usati come sostanze nelle tinture per capelli
 Antracene (olio di)
 Apocynum cannabinum L. e suoi preparati
 Apomorfina e suoi sali (5, 6, 6a, 7-Tetraido-6-metil-4 H-dibenzo
@@ -4716,31 +5437,31 @@ Atropa belladonna L. e suoi preparati
 Atropina, (D,L-tropato di tropile) suoi sali e suoi derivati
 Azacyclonolum* e suoi sali
 Azamethonii bromidum*
-Balsamo del Perù (nome INCI: Myroxylon pereirae; n. CAS 8007-00-9), se impiegato
-come fragranza
+Bario, sali di, esclusi il solfato di bario, il solfuro di bario alle condizioni previste
+nell’allegato 1, le lacche, i pigmenti e i sali
+Bemegridum* e suoi sali
+Benactyzinum*
+Bendroflumethiazidum* e suoi derivati
+Benzamina (benzoil-trimetil-ossipiperidina)
+Benzatropinum* e suoi sali
+Benzenamminio, 3-[[4-[[diammino(fenilazo)fenil]azo]-2-metilfenil]azo]-N,N,Ntrimetil e suoi sali, se usati come sostanze nelle tinture per capelli
+Benzenamminio, 3-[[4-[[diammino(fenilazo)fenil]azo]-1-naftalenil]azo]-N,N,Ntrimetil e suoi sali, se usati come sostanze nelle tinture per capelli
+1,3-benzendiammina, 4-metil-6-(fenilazo)- e suoi sali, se usati come sostanze nelle
+tinture per capelli
+Benzene
+Benzenmetanamminio, N-etil-N-(4-((4-(etil((3-solfofenil)metil)ammino)fenil)
+(4-idrossi-2-solfofenil)metilene)- 2,5-cicloesadien-1-ilidene)-3-solfo-, idrossido, sale
+interno, sale disodico (Fast Green FCF; CI 42053) (CAS 2353-45-9) in caso di
+utilizzo come sostanza nelle tinture per capelli
+3(o 5)-[[4-[Benzilmetilammino]Fenil]Azo]-1,2-(o 1,4)-Dimetil-1 H-1,2,4-Triazolio e
+suoi sali, se usati come sostanze nelle tinture per capelli
+Benzilonii bromidum*
+4-Benzilossifenolo, 4-metossifenolo e 4-etossifenolo
 
-36.
-50.
-146.
-35.
-21.
-22.
-26.
-1219.
-1230.
-30.
-383.
-384.
-412.
-156.
-31.
-32.
-33.
-106.
-37.
 390.
 39.
 40.
+1300.
 38.
 41.
 42.
@@ -4752,33 +5473,43 @@ come fragranza
 45.
 286.
 121.
-1136.
+46.
+183.
+157.
+53.
+51.
+158.
+1297.
+1298.
+1294.
+47.
+1357.
 
-55
+1259.
+60.
+178.
+
+68
+
+Cosmetici
 
 817.023.31
-
-Derrate alimentari e oggetti d'uso
 
 N.
 
 Sostanza
 
-46.
+48.
+49.
+1276.
 
-Bario, sali di, esclusi il solfato di bario, il solfuro di bario alle condizioni previste
-nell’allegato 1, le lacche, i pigmenti e i sali
-Bemegridum* e suoi sali
-Benactyzinum*
-Bendroflumethiazidum* e suoi derivati
-Benzamina (benzoil-trimetil-ossipiperidina)
-Benzatropinum* e suoi sali
-Benzene
-Benzilonii bromidum*
-4-Benzilossifenolo, 4-metossifenolo e 4-etossifenolo
 Benzimidazolone
 Benzo-azepina e dibenzoazepina, suoi sali e derivati
+Benzo[a]fenossazin-7-io, 9-(dimetilammino)- e suoi sali, se usati come sostanze nelle
+tinture per capelli
 Benzoati di coniferile, salvo tenori normali nelle essenze naturali utilizzate
+Benzotiazolio, 2-((4-(Etil(2-Idrossietil)Ammino)Fenil)Azo)-6-Metossi-3-Metil- e suoi
+sali, se usati come sostanze nelle tinture per capelli
 Beryllium e suoi composti, (glucinio)
 Betoxycainum* e suoi sali
 Bietamiverinum*
@@ -4808,18 +5539,16 @@ Carbazolo, derivati nitrati del
 Carbutamidum*
 Carisoprodolum*
 Catalase
+Catechina
+Catrame di carbon fossile, (Pix lithanthracis; pix ex carbonis) e altri prodotti
+contenenti benzopireni
+Cefelina e suoi sali, (metiletere di emetina)
+Cellule, tessuti o prodotti d’origine umana
+Chenopodium ambrosioides L., (essenza)
+Chlofenotanum*
 
-183.
-157.
-53.
-51.
-158.
-47.
-60.
-178.
-48.
-49.
 357.
+1261.
 54.
 23.
 287.
@@ -4847,24 +5576,32 @@ Catalase
 66.
 235.
 74.
+408
+420.
+75.
+416.
+76.
+123.
 
-56
-
-Cosmetici
+69
 
 817.023.31
+
+Derrate alimentari e oggetti d'uso
 
 N.
 
 Sostanza
 
-420.
+87.
+91.
+79.
+94.
+84.
+262.
+82.
+424.
 
-Catrame di carbon fossile, (Pix lithanthracis; pix ex carbonis) e altri prodotti contenenti benzopireni
-Cefelina e suoi sali, (metiletere di emetina)
-Cellule, tessuti o prodotti d’origine umana
-Chenopodium ambrosioides L., (essenza)
-Chlofenotanum*
 Chlormethinum* e suoi sali
 Chlormezanonum*
 Chloropropamidum*
@@ -4874,7 +5611,11 @@ Chlortalidonum*
 Chlorzoxazonum*
 Cianuro di benzile, se impiegato come ingrediente per le sue proprietà odorose,
 (n. CAS 140-29-4)
+Ciclaminalcol, se impiegato come ingrediente per le sue proprietà odorose
 Ciclocumarolo, ((metil-2’ metossi-2’ fenil-4’)diidropirano-3,4 cumarina)
+2,2′-[Cicloesilidenbis[(2-metil-4,1-fenilen)azo]]bis[4-cicloesilfenolo] (Solvent Yellow
+29; CI 21230) (CAS 6706-82-7) in caso di utilizzo come sostanza nelle tinture per
+capelli
 Cinchocainum* e suoi sali
 Cinchophenum*, suoi sali, derivati e sali dei suoi derivati
 Citraconato di dimetile, se impiegato come ingrediente per le sue proprietà odorose
@@ -4882,9 +5623,67 @@ Citraconato di dimetile, se impiegato come ingrediente per le sue proprietà odo
 Claviceps purpurea Tul., suoi alcaloidi e preparati
 Clofenamidum*
 Cloralio idrato, (tricloro-2,2,2 ethandiol-1,1 o tricloroacetaldeide monoidrato)
+6-Cloro-2-(6-cloro-4-metil-3-ossobenzo[b]tien-2(3H)-iliden)-4-metilbenzo[b]tiofen3(2H)-one (VAT Red 1; CI 73360) (CAS 2379-74-0; EINECS 219-163-6) in caso di
+utilizzo come sostanza nelle tinture per capelli
+2,2’-((3-Cloro-4-((2,6-dicloro-4-nitrofenil)azo)fenil)immino)bisetanolo (n. CAS
+23355-64-8) (Disperse Brown 1) e suoi sali, se usati come sostanze nelle tinture per
+capelli
+N-(5-Cloro-2,4-dimetossifenil)-4-[[5-[(dietilammino)solfonil]-2-metossifenil]azo]3-idrossinaftalen-2-carbossammide (Pigment Red 5; CI 12490) (CAS 6410-41-9;
+EINECS 229-107-2) e i suoi sali in caso di utilizzo come sostanza nelle tinture per
+capelli
 Cloro elementare
 Clorofacinone, ([(cloro-4-fenil)-2 fenil-2)acetil-2 diosso-1,3 indane])
 Cloroformio
+2-Cloro-5-nitro-N-idrossietil-p-fenilendiammina (n. CAS 50610-28-1) e suoi sali, se
+usati come sostanze nelle tinture per capelli
+N-[6-[(2-Cloro-4-idrossifenil)immino]-4-metossi-3-oxo-1,4-cicloesadien-1il]acetammide (n. CAS 66612-11-1) (HC Yellow n. 8) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+[6-[[3-Cloro-4-(metilammino)fenil]immino]-4-metil-3-ossocicloesa-1,4-dien-1-il]urea
+(n. CAS 56330-88-2) (HC Red n. 9) e suoi sali, se usati come sostanze nelle tinture
+per capelli
+4-[(5-Cloro-4-metil-2-solfonatofenil)azo]-3-idrossi-2-naftoato di disodio (Pigment
+Red 48; CI 15865) (CAS 3564-21-4; EINECS 222-642-2) in caso di utilizzo come
+sostanza nelle tinture per capelli
+2-[(4-Cloro-2-nitrofenil)ammino]etanolo (n. CAS 59320-13-7) (HC Yellow n. 12) e
+suoi sali, se usati come sostanze nelle tinture per capelli
+
+425
+234.
+1352.
+129.
+8.
+431.
+98.
+85.
+77.
+1365.
+1260.
+1347.
+
+78.
+93.
+366.
+1318.
+1304
+1305.
+1348.
+1325.
+
+70
+
+Cosmetici
+
+817.023.31
+
+N.
+
+Sostanza
+
+1262.
+
+2-[(4-Cloro-2-nitrofenil)azo] -N-(2-metossifenil)-3-ossobutanammide (n. CAS 1351540-7) (Pigment Yellow 73) e suoi sali, se usati come sostanze nelle tinture per capelli
+1-[(2-Cloro-4-nitrofenil)azo]-2-naftolo (Pigment Red 4; CI 12085) (CAS 2814-77-9) e
+suoi sali, in caso di utilizzo come sostanza nelle tinture per capelli
 Cloruro di etile
 Cloruro di vinile monomero
 Cobalto, benzene sulfonato di
@@ -4901,70 +5700,6 @@ Colorante CI 42 555, CI 42 555-1, CI 42 555-2
 Colorante CI 42 640
 Colorante CI 45 170 e CI 45 170:1
 Colorante CI 61 554
-
-75.
-416.
-76.
-123.
-87.
-91.
-79.
-94.
-84.
-262.
-82.
-424.
-234.
-129.
-8.
-431.
-98.
-85.
-77.
-78.
-93.
-366.
-96.
-334.
-101.
-102.
-103.
-104.
-397.
-378.
-387.
-401.
-379.
-388.
-380.
-386.
-398.
-389.
-
-57
-
-817.023.31
-
-Derrate alimentari e oggetti d'uso
-
-N.
-
-Sostanza
-
-290.
-99.
-105.
-225.
-83.
-108.
-107.
-110.
-109.
-122.
-159.
-234.
-1225.
-
 Conina
 Conium maculatum L., suoi frutti, polvere e preparati
 Convallatossine
@@ -4987,28 +5722,37 @@ Decamethonii bromidum*, p. es., (bis-(trimetilammonio)-1,10 decano, sali di)
 Dextromethorphanum* e suoi sali
 Dextropropoxyphenum*
 Diacetilnalorfina, (O,O’-diacetil N-allil normorfina)
-Dialcanolammine secondarie
-2,4-Diamminoanisole e suoi sali, CI 76 050, (1-metossi-2,4-diamminobenzene)
-2,5-Diamminoanisole e suoi sali, (1-metossi-2,5-diamminobenzene)
-Diammino-2,4-azobenzene, cloridrato-citrato di, (crizoidina, cloridrato e citrato)
-2,4-diamminodifenilammina, se usata come sostanza nelle tinture per capelli (n. CAS
-136-17-4)
-2,4-Diammino-feniletanolo e suoi sali
-2,4-diammino-5-metilfenetolo e il suo sale HCl, se usato come sostanza nelle tinture
-per capelli (n. CAS 113715-25-6)
-4,5-diammino-1-metilpirazolo e il suo sale HCl, se usato come sostanza nelle tinture
-per capelli (n. CAS 20055-01-0)
-(α, β-1 Dibromofeniletil)-5 metil-5 idantoina
-Dibromosalicilanilidi
-Dicloroetano, (Cloruri di etilene)
-Dicloroetilene, (cloruri di acetilene)
-Diclorosalicilanilidi
-Dicoumarolum*
-N,N-dietil-m-amminofenolo, se usato come sostanza nelle tinture per capelli (n. CAS
-91-68-9)
-Dietilammino-3 propil cinnamato
-Dietilamminoetil(fenil-4’idrossi-3’benzoato)-2 e suoi sali
 
+1345.
+96.
+334.
+101.
+102.
+103.
+104.
+397.
+378.
+387.
+401.
+379.
+388.
+380.
+386.
+398.
+389.
+290.
+99.
+105.
+225.
+83.
+108.
+107.
+110.
+109.
+122.
+159.
+234.
+1225.
 113.
 88.
 301.
@@ -5017,25 +5761,93 @@ Dietilamminoetil(fenil-4’idrossi-3’benzoato)-2 e suoi sali
 226.
 116.
 117.
+
+71
+
+817.023.31
+
+Derrate alimentari e oggetti d'uso
+
+N.
+
+Sostanza
+
 411.
 376.
 377.
 81.
 1214.
+
+Dialcanolammine secondarie
+2,4-Diamminoanisole e suoi sali, CI 76 050, (1-metossi-2,4-diamminobenzene)
+2,5-Diamminoanisole e suoi sali, (1-metossi-2,5-diamminobenzene)
+Diammino-2,4-azobenzene, cloridrato-citrato di, (crizoidina, cloridrato e citrato)
+2,4-Diamminodifenilammina, se usata come sostanza nelle tinture per capelli
+(n. CAS 136-17-4)
+4,4’-Diamminodifenilammina (n. CAS 537-65-5) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+2,4-Diammino-feniletanolo e suoi sali
+2,4-Diammino-5-metilfenetolo e il suo sale HCl, se usato come sostanza nelle tinture
+per capelli (n. CAS 113715-25-6)
+2,4-Diammino-5-metilfenossietanolo (n. CAS 141614-05-3) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+4,5-Diammino-1-metilpirazolo e il suo sale HCl, se usato come sostanza nelle tinture
+per capelli (n. CAS 20055-01-0)
+1,4-Diammino-2-metossi-9,10-antracendione (n. CAS 2872-48-2) (Disperse Red 11) e
+suoi sali, se usati come sostanze nelle tinture per capelli
+4’,5’-Dibromo-3’,6’-diidrossispiro[isobenzofuran-1(3H),9’-[9H]xanten]-3-one;
+4’,5’-dibromofluoresceina; (Solvent Red 72) (CAS 596-03-2) e il suo sale disodico
+(CI 45370) (CAS 4372-02-5) in caso di utilizzo come sostanza nelle tinture per capelli
+(α, β-1 Dibromofeniletil)-5 metil-5 idantoina
+Dibromosalicilanilidi
+2,2’-[(3,3’-Dicloro[1,1’-bifenil]-4,4’-diil)bis(azo)]bis[N-(2,4-dimetilfenil)-3ossobutirammide] (Pigment Yellow 13; CI 21100) (CAS 5102-83-0) in caso di
+utilizzo come sostanza nelle tinture per capelli
+2,2’-[(3,3’-Dicloro[1,1’-bifenil]-4,4’-diil)bis(azo)]bis[3-osso-N-fenilbutanammide]
+(n. CAS 6358- 85-6) (Pigment Yellow 12) e suoi sali, se usati come sostanze nelle
+tinture per capelli
+8,18-Dicloro-5,15-dietil-5,15-diidrodiindolo[3,2-b: 3’,2’-m]trifenodiossazina
+(Pigment Violet 23; CI 51319) (CAS 6358-30-1) in caso di utilizzo come sostanza
+nelle tinture per capelli
+Dicloroetano, (Cloruri di etilene)
+Dicloroetilene, (cloruri di acetilene)
+Diclorosalicilanilidi
+Dicoumarolum*
+Dietilamminoetil(fenil-4’idrossi-3’benzoato)-2 e suoi sali
+N,N-Dietil-m-amminofenolo, se usato come sostanza nelle tinture per capelli
+(n. CAS 91-68-9)
+Dietilammino-3 propil cinnamato
+4-Dietilammino-o-toluidina (n. CAS 148-71-0) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+N,N-Dietil-p-fenilendiammina (n. CAS 93-05-0) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+Dietilnitro-4 fenil tiofosfato
+Difencloxazinum*
+
+1309.
 407.
 1227.
+1314.
 1217.
+1301.
+1333.
 119.
 351.
+1351.
+1263.
+1360.
 125.
 126.
 349.
 231.
+128.
 1223.
 130.
-128.
+1310.
+1311.
+131.
+270.
 
-58
+72
 
 Cosmetici
 
@@ -5045,38 +5857,96 @@ N.
 
 Sostanza
 
-131.
-270.
 434.
 
-Dietilnitro-4 fenil tiofosfato
-Difencloxazinum*
-Difenilammina (n. CAS 122-39-4), se impiegata come ingrediente
-per le sue proprietà odorose
+Difenilammina (n. CAS 122-39-4), se impiegata come ingrediente per le sue proprietà
+odorose
 Difenil-5,5 tetraidrogliossalinone-4
 Digitalina e tutti gli eterossidi della digitale
+N,N’-dihexadecyl-N,N’-bis(2-hydroxyethyl)propanediamide Bishydroxyethyl
+Biscetyl Malonamide
 Dihydrotachysterolum*
-Diidrocumarina (n. CAS 119-84-6), se impiegata come ingrediente
-per le sue proprietà odorose
+5,12-diidrochino[2,3-b]acridin-7,14-dione (Pigment Violet 19; CI 73900)
+(CAS 1047-16-1) in caso di utilizzo come sostanza nelle tinture per capelli
+Diidrocumarina (n. CAS 119-84-6), se impiegata come ingrediente per le sue
+proprietà odorose
+2,3-Diidro-2,2-dimetil-6-((4-(fenilazo)-1-naftalenil)azo)-1H-pirimidina (n. CAS 419725-5) (Solvent Black 3) e suoi sali, se usati come sostanze nelle tinture per capelli
 6,7-diidrogeraniolo (3,7-Dimetil-2-octen-1-olo) (n. CAS 40607-48-5),
 se impiegato come ingrediente per le sue proprietà odorose
+1,2-Diidrossiantrachinone (Pigment Red 83; CI 58000) (CAS 72-48-0;) in caso di
+utilizzo come sostanza nelle tinture per capelli
+1,4-Diidrossibenzene (Hydroquinone) (CAS 123-31-9) in caso di utilizzo come
+sostanza nelle tinture per capelli
+3’,6’-Diidrossi-4’,5’-diiodospiro(isobenzofuran-1(3H),9’-[9H]xantene)-3-one;
+(Solvent Red 73) (CAS 38577-97-8) e il suo sale di sodio (Acid Red 95; CI 45425)
+(CAS 33239-19-9) in caso di utilizzo come sostanza nelle tinture per capelli
+1,4-Diidrossi-5,8-bis[(2-idrossietil)ammino]antrachinone (n. CAS 3179-90-6)
+(Disperse Blue 7) e suoi sali, se usati come sostanze nelle tinture per capelli
 (Diidrossi-2,6 metil-4 aza-4 esil)-7 teofillina (Xantinolo)
 2,4-Diidrossi-3-metil-benzaldeide (n. CAS 6248-20-0), se impiegata
 come ingrediente per le sue proprietà odorose
+2,6-Diidrossi-4-metilpiridina (n. CAS 4664-16-8) e suoi sali, se usati come sostanze
+nelle tinture per capelli
 Dimethyli sulfoxidum*
 Dimetilammina
+5-((4-(Dimetilammino)fenil)azo)-1,4-dimetil-1H-1,2,4-triazolio e suoi sali, se usati
+come sostanze nelle tinture per capelli
 N,N-dimetilanilinio tetrachis(pentafluorofenil)borato (n. CAS 118612-00-3)
-7,11-Dimetil-4,6,10-dodecatrien-3-one (n. CAS 26651-96-7), se
-impiegato come ingrediente per le sue proprietà odorose
+7,11-Dimetil-4,6,10-dodecatrien-3-one (n. CAS 26651-96-7), se impiegato come
+ingrediente per le sue proprietà odorose
 Dimetileformamide
+N,N-Dimetil-p-fenilendiammina (n. CAS 99-98-9) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+N,N’-Dimetil-N-Idrossietil-3-nitro-p-fenilendiammina (n. CAS 10228-03-2) e suoi
+sali, se usati come sostanze nelle tinture per capelli
 3,7-Dimetil-2-octen-1-olo (6,7-diidrogeraniolo) (n. CAS 40607-48-5),
 se impiegato come ingrediente per le sue proprietà odorose
 N,N-dimetil-2,6-piridindiammina e il suo sale HCl, se usata come sostanza nelle
 tinture per capelli
-6,10-Dimetil-3,5,9-undecatrien-2-one (n. CAS 141-10-6), se impiegato
-come ingrediente per le sue proprietà odorose
-4,6-Dimetil-8-terz-butil-cumarina (n. CAS 17874-34-9), se impiegata
-come ingrediente per le sue proprietà odorose
+6,10-Dimetil-3,5,9-undecatrien-2-one (n. CAS 141-10-6), se impiegato come
+ingrediente per le sue proprietà odorose
+
+160.
+134.
+1243.
+342.
+1366.
+427.
+1265.
+429.
+1361.
+1339.
+1336.
+1302.
+135.
+428.
+1245.
+338.
+142.
+1292.
+1184.
+432.
+355.
+1312.
+1288.
+429.
+1224.
+433.
+
+73
+
+817.023.31
+
+Derrate alimentari e oggetti d'uso
+
+N.
+
+Sostanza
+
+430.
+
+4,6-Dimetil-8-terz-butil-cumarina (n. CAS 17874-34-9), se impiegata come
+ingrediente per le sue proprietà odorose
 Dimetossano, (6-acetossi-2,4-dimetil-1,3-diossano)
 Dimevamidum* e suoi sali
 Dinitrile malonico
@@ -5087,28 +5957,36 @@ Dioxethedrinum* e suoi sali
 Diphenhydraminum* e suoi sali
 Diphenoxylatum*
 Diphenylpyralinum* e suoi sali
+Disodio 3-[(2,4-dimetil-5-solfonatofenil)azo]-4-idrossinaftalene-1-solfonato (Ponceau
+SX; CI 14700) (CAS 4548-53-2) in caso di utilizzo come sostanza nelle tinture per
+capelli
+Disperse Red 15, eccetto come impurità nel Disperse Violet 1 (n. CAS 116-85-8)
 Disulfiramum*
 Disulfuri tiouramici
 Doxylaminum* e suoi sali
 Efedrina e suoi sali
 Emetina, suoi sali e suoi derivati
+Endrine, (esacloro 1,2,3,4,10,10 epossi-6,7 ottaidro-1,4,4°,5,6,7,8,8°
+endo o endodimetilene-1,4,5,8 naftalene)
+Epinephrinum*
+1,2-Epossibutano
+Esacloroetano
+Esaclorofene, (2,2’-diidrossi-3,3’,5,5’,6,6’-esaclorodifenil-metano)
+Esaidrocoumarin (n. CAS 700-82-3), se impiegato come fragranza
+Eserina o fisostigmina e suoi sali
+Essenza di verbena (Lippiacitriodora Kunth.) (n. CAS 8024-12-2), se impiegata come
+ingrediente per le sue proprietà odorose
+Essudazione di Myroxylon pereirae (Royle) Klotzch (Balsamo del Perù, grezzo);
+(n. CAS 8007-00-9), se impiegata come ingrediente per le sue proprietà odorose
+Estere dietilfosforico del p-nitrofenolo
+Esteri della colina e della metilcolina e loro sali
+Estrogena, sostanze ad attività
+Etanamminio, N-(4-((4-(dietilammino)fenil)(2,4-disolfofenil)metilene)-2,5cicloesadien-1-ilidene)-N-etil-, idrossido, sale interno, sale di sodio (Acid Blue 1;
+CI 42045) (CAS 129-17-9) in caso di utilizzo come sostanza nelle tinture per capelli
+Etanamminio, N-[4-[[4-(dietilammino)fenil][4-(etilammino)-1-naftalenil]metilene]2,5-cicloesadien- 1-ilidene]-N-etil- e suoi sali, se usati come sostanze nelle tinture per
+capelli»
+Etanamminio, N-[4-[(4-(Dietilammino)fenil)fenilmetilene]-2,5-cicloesadien-1ilidene]-N-etil- e suoi sali, se usati come sostanze nelle tinture per capelli
 
-160.
-134.
-342.
-427.
-429.
-135.
-428.
-338.
-142.
-1184.
-432.
-355.
-429.
-1224.
-433.
-430.
 368.
 153.
 149.
@@ -5119,66 +5997,14 @@ Emetina, suoi sali e suoi derivati
 339.
 80.
 154.
+1341.
+1241.
 162.
 354.
 176.
 164.
 163.
-
-59
-
-817.023.31
-
-Derrate alimentari e oggetti d'uso
-
-N.
-
-Sostanza
-
 196.
-
-Endrine, (esacloro 1,2,3,4,10,10 epossi-6,7 ottaidro-1,4,4°,5,6,7,8,8°
-endo o endodimetilene-1,4,5,8 naftalene)
-Epinephrinum*
-1,2-Epossibutano
-Esacloroetano
-Esaclorofene, (2,2’-diidrossi-3,3’,5,5’,6,6’-esaclorodifenil-metano)
-Esaidrocoumarin (n. CAS 700-82-3), se impiegato come fragranza
-Eserina o fisostigmina e suoi sali
-Essenza di verbena (Lippiacitriodora Kunth.) (n. CAS 8024-12-2), se
-impiegata come ingrediente per le sue proprietà odorose
-Estere dietilfosforico del p-nitrofenolo
-Esteri dell’acido p-amminobenzoico, con gruppo ammino libero, salvo quello
-figurante nell’allegato 3
-Esteri della colina e della metilcolina e loro sali
-Estrogena, sostanze ad attività
-Ethionamidum*
-Ethoheptazinum* e suoi sali
-Etilacrilato (n. CAS 140-88-5), se impiegato come ingrediente per le
-sue proprietà odorose
-Ethylphenacemidum*
-Etilene, ossido di
-Etilenglicole monoetiletere
-Etil-3’-tetraidro-5’, 5’, 7’, 8’-acetonaftone-2’
-(Tetrametil-1,4,4,4-etil-6-acetil-7-tetraidronaftalene-1,2,3,4;Acetil-etil-tetrametiltetralina o AETT)
-4-Etossi-m-fenilendiammina e suoi sali
-7-Etossi-4-metilcoumarin (n. CAS 87-05-8), se impiegato come fragranza.
-Feclemino e suoi sali, (cicloesil-1 dietilammino-3(dietilamminometil-2 fenil)
-1 propano)
-Fenadiazolum*
-Fenil-4 butene-3 one-2, (Acetone benzilidene)
-m-Fenilendiammina e suoi sali
-o-Fenilendiammina e suoi sali, (1,2 diamminobenzene)
-Fenozolonum*
-Fenyramidolum*
-Fluanisonum*
-Fluoresonum*
-Fluoridrico, acido, suoi sali, suoi composti complessi e gli idrofluoruri, salvo quelli
-figuranti nell’allegato 2
-Fluorouracilum*
-Fosforo e fosfuri metallici
-Furazolidonum*
-
 14.
 400.
 197.
@@ -5186,33 +6012,15 @@ Furazolidonum*
 1135.
 166.
 450.
+1136.
 170.
-167.
 168.
 260.
-319.
-173.
-435.
-272.
-182.
-362.
-406.
-1134.
-112.
-208.
-356.
-1204.
-363.
-180.
-274.
-187.
-189.
-191.
-190.
-279.
-252.
+1355.
+1328.
+1299.
 
-60
+74
 
 Cosmetici
 
@@ -5222,8 +6030,100 @@ N.
 
 Sostanza
 
-358.
+1356.
 
+Etanamminio, N-(4-((4-(dietilammino)fenil)(5-idrossi-2,4-disolfofenil)metilene)-2,5cicloesadien-1-ilidene)- N-etil-, idrossido, sale interno, sale di calcio (Acid Blue 3; CI
+42051) (CAS 3536-49-0) in caso di utilizzo come sostanza nelle tinture per capelli
+Etanamminio, N-(4-[bis[4-(dietilammino)fenil]metilene]-2,5-cicloesadien-1-ilidene)N-etil e suoi sali, se usati come sostanze nelle tinture per capelli
+Etanolo, 2,2’-imminobis-, prodotti di reazione con epicloridrina e 2-nitro-1,4benzendiammina (n. CAS 68478-64-8) (n. CAS 158571-58-5) (HC Blue n. 5) e suoi
+sali, se usati come sostanze nelle tinture per capelli
+Ethionamidum*
+Ethoheptazinum* e suoi sali
+Etilacrilato (n. CAS 140-88-5), se impiegato come ingrediente per le sue proprietà
+odorose
+Ethylphenacemidum*
+Etilene, ossido di
+Etilenglicole monoetiletere
+3-[[4-[Etil(2-idrossietil)ammino]-2-nitrofenil]ammino]-1,2-Propandiolo
+(n. CAS 114087-41-1) e suoi sali, se usati come sostanze nelle tinture per capelli
+Etil-3’-tetraidro-5’, 5’, 7’, 8’-acetonaftone-2’
+(Tetrametil-1,4,4,4-etil-6-acetil-7-tetraidronaftalene-1,2,3,4;Acetil-etil-tetrametiltetralina o AETT)
+4-[(4-Etossifenil)azo]naftolo (Solvent Red 3; CI 12010) (CAS 6535-42-8; EINECS
+229-439-8) e i suoi sali, in caso di utilizzo come sostanza nelle tinture per capelli
+4-Etossi-m-fenilendiammina e suoi sali
+7-Etossi-4-metilcoumarin (n. CAS 87-05-8), se impiegato come fragranza.
+Feclemino e suoi sali, (cicloesil-1 dietilammino-3(dietilamminometil-2 fenil)
+1 propano)
+Fenadiazolum*
+Fenazinio, 3,7-diammino-2,8-dimetil-5-fenil- e suoi sali, se usati come sostanze nelle
+tinture per capelli
+1-(4-(Fenilazo)fenilazo)-2-naftolo (Solvent Red 23; CI 26100) (CAS 85-86-9) in caso
+di utilizzo come sostanza nelle tinture per capelli
+4-(Fenilazo)resorcinolo (Solvent Orange 1; CI 11920) (CAS 2051-85-6; EINECS 218131-9) e i suoi sali, in caso di utilizzo come sostanza nelle tinture per capelli
+Fenil-4 butene-3 one-2, (Acetone benzilidene)
+m-Fenilendiammina e suoi sali
+o-Fenilendiammina e suoi sali, (1,2 diamminobenzene)
+m-Fenilendiammina, 4-(fenilazo)-, (n. CAS 495-54-5) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+Fenossazin-5-io,3,7-bis(dietilammino)- (n. CAS 47367-75-9) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+Fenotiazin-5-io, 3,7-bis(dimetilammino)- e suoi sali, se usati come sostanze nelle
+tinture per capelli
+Fenozolonum*
+Fenyramidolum*
+Fluanisonum*
+Fluoresonum*
+
+1271.
+1255.
+319.
+173.
+435.
+272.
+182.
+1327.
+362.
+1344.
+406.
+1134.
+112.
+208.
+1322.
+1353.
+1343.
+356.
+1204.
+363.
+1293.
+1275.
+1306.
+180.
+274.
+187.
+189.
+
+75
+
+817.023.31
+
+Derrate alimentari e oggetti d'uso
+
+N.
+
+Sostanza
+
+191.
+
+Fluoridrico, acido, suoi sali, suoi composti complessi e gli idrofluoruri, salvo quelli
+figuranti nell’allegato 2
+Fluorouracilum*
+Fosforo e fosfuri metallici
+29H,31H-Ftalocianinato(2-)-N29,N30,N31,N32 di rame (Pigment Blue 15; CI 74160)
+(CAS 147-14-8) in caso di utilizzo come sostanza nelle tinture per capelli
+[29H,31H-Ftalocianindisolfonato(4-)-N29,N30,N31,N32]cuprato(2-) di disodio
+(Direct Blue 86; CI 74180) (CAS 1330-38-7) in caso di utilizzo come sostanza nelle
+tinture percapelli
+Furazolidonum*
 Furocumarine (p. es. Trioxysalenum*, metossi-5 e metossi-8 psoralene), salvo tenori
 normali nelle essenze naturali utilizzate; nei prodotti di cura della pelle e nei prodotti
 solari utilizzati di giorno, al massimo 1 mg/kg nel prodotto finito; gli oli essenziali
@@ -5239,6 +6139,10 @@ Glycyclamidum*
 Guaifenesinum*
 Guanethidinum* e suoi sali
 Haloperidolum*
+HC Green n. 1 (n. CAS 52136-25-1)
+HC Orange n. 3 (n. CAS 81612-54-6)
+HC Red n. 8 e i suoi Sali (n. CAS 97404-14-3, 13556-29-1)
+HC Yellow n. 11 (n. CAS 73388-54-2)
 Hexapropymatum*
 Hydroxyzinum*
 Hyoscyamus niger L., foglie, semi, polveri e preparati
@@ -5249,23 +6153,16 @@ Idrochinone e derivati (di origine sintetica e naturale, p. es. l’arbutina) ne
 schiarire la pelle, ad eccezione di quelli figuranti nell’allegato 2
 Idrossi-8 chinolina e il suo solfato, ad eccezione delle utilizzazioni previste
 nell’allegato 3
-2,6-bis (2-idrossietossi)-3,5-piridindiammina e il suo sale HCl, se usata come sostanza
-nelle tinture per capelli (n. CAS 117907-42-3)
-3,3-bis(4-Idrossifenil)-1-(3H)isobenzofuranone; 3,3-bis(4-Idrossifenil)ftalide;
-(Fenolftaleina)
-4-idrossiindolo, se usato come sostanza nelle tinture per capelli (n. CAS 2380-94-1)
-11-α-Idrossipregn-4-en-3,20-dione e suoi esteri
-Imperatorine, (metil-3’buteno-2’xilossi)-9 osso-7 furo[3,2g]cromo
-Inproquonum*
-Iodio elementare, e i composti contenenti iodio, le sostanze menzionate negli allegati
-2 e 3 escluse
-Iodotimolo, (diiodo-6,6 bitimolo)
-Iosciamina, suoi sali e suoi derivati
-Isocarboxazidum*
-Isodrina, (esacloro-1,2,3,4,10,10 esaidro-1,4,4a,5,8,8a endo-endodimetilene1,4,5,8 naftalene)
-Isoladol (DCF) e suoi sali (ammino-2-bis(metossi-4 fenil)-etanolo, Evadol)
-Isometheptenum* e suoi sali
-Isoprenalinium*
+5-Idrossi-1,4-benzodiossano (n. CAS 10288-36-5) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+1-Idrossi-2,4-diaminobenzene (2,4-diaminofenolo) (CAS 95-86-3; EINECS 202-4594) e il suo sale dicloridrato (2,4-Diaminophenol HCl) (CAS 137-09-7; EINECS 205279-4) in caso di utilizzo come sostanza nelle tinture per capelli
+
+190.
+279.
+1367.
+1368.
+252.
+358.
 
 192.
 193.
@@ -5277,6 +6174,10 @@ Isoprenalinium*
 230.
 259.
 185.
+1238.
+1237.
+1239.
+1236.
 115.
 240.
 211.
@@ -5285,22 +6186,94 @@ Isoprenalinium*
 201.
 423.
 395.
+1246.
+1338.
+
+76
+
+Cosmetici
+
+817.023.31
+
+N.
+
+Sostanza
+
+1316.
+
+Idrossietilamminometil-p-amminofenolo (n. CAS 110952-46-0) e suoi sali, se usati
+come sostanze nelle tinture per capelli
+Idrossietil-2,6-dinitro-p-anisidina (n. CAS 122252-11-3) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+3-[[4-[(2-Idrossietil)metilammino]-2-nitrofenil]ammino]-1,2-Propandiolo (n. CAS
+173994-75-7) e suoi sali, se usati come sostanze nelle tinture per capelli
+N1-(2-Idrossietil)-4-Nitro-o-fenilendiammina (n. CAS 56932-44-6) (HC Yellow n. 5)
+e suoi sali, se usati come sostanze nelle tinture per capelli
+4,6-bis(2-Idrossietossi)-m-Fenilendiammina e suoi sali, se usati come sostanze nelle
+tinture per capelli
+2,6-bis (2-Idrossietossi)-3,5-piridindiammina e il suo sale HCl, se usata come sostanza
+nelle tinture per capelli (n. CAS 117907-42-3)
+3,3-bis(4-Idrossifenil)-1-(3H)isobenzofuranone; 3,3-bis(4-Idrossifenil)ftalide;
+(Fenolftaleina)
+4-Idrossiindolo, se usato come sostanza nelle tinture per capelli (n. CAS 2380-94-1)
+8-idrossipirene-1,3,6-trisolfonato di trisodio (Solvent Green 7; CI 59040) (CAS 635869-6; EINECS 228-783-6) in caso di utilizzo come sostanza nelle tinture per capelli
+Idrossipiridinone (n. CAS 822-89-9) e suoi sali, se usati come sostanze nelle tinture
+per capelli
+11-α-Idrossipregn-4-en-3,20-dione e suoi esteri
+3-Idrossi-4-(4’-solfonatonaftilazo)naftalen-2,7-disolfonato di trisodio (Acid Red 27;
+CI 16185) (CAS 915-67-3; EINECS 213-022-2) in caso di utilizzo come sostanza
+nelle tinture per capelli
+3-Idrossi-4-[(1-solfonato-2-naftil)azo]-2-naftoato di calcio (Pigment Red 63:1; CI
+15880) (CAS 6417- 83-0; EINECS 229-142-3) in caso di utilizzo come sostanza nelle
+tinture per capelli
+3-Idrossi-N-(o-tolil)-4-[(2,4,5-triclorofenil)azo]naftalen-2-carbossammide (Pigment
+Red 112; CI 12370) (CAS 6535-46-2; EINECS 229-440-3) e i suoi sali in caso di
+utilizzo come sostanza nelle tinture per capelli
+1-Idrossi-4-(p-toluidino)antrachinone (Solvent Violet 13; CI 60725) (CAS 81-48-1;
+EINECS 201-353- 5), in caso di utilizzo come sostanza nelle tinture per capelli
+(μ-[[7,7’-Imminobis(4-idrossi-3-((2-idrossi-5-(N-metilsolfamoil)fenil)azo)naftalene-2solfonato)) (6-)))dicuprato(2-) e suoi sali, se usati come sostanze nelle tinture per
+capelli
+Imperatorine, (metil-3’buteno-2’xilossi)-9 osso-7 furo[3,2g]cromo
+Inproquonum*
+3H-Indolio, 2-(2-((2,4-dimetossifenil)ammino)etenil)-1,3,3-trimetil- e suoi sali, se
+usati come sostanze nelle tinture per capelli
+3H-Indolio, 2-[[(4-metossifenil)metilidrazono]metil]-1,3,3-trimetil- e suoi sali, se
+usati come sostanze nelle tinture per capelli
+Iodio elementare, e i composti contenenti iodio, le sostanze menzionate negli allegati
+2 e 3 escluse
+Iodotimolo, (diiodo-6,6 bitimolo)
+Iosciamina, suoi sali e suoi derivati
+1,3-Isobenzofurandione, prodotti di reazione con metilchinolina e chinolina (Solvent
+Yellow 33; CI 47000) (CAS 8003-22-3) in caso di utilizzo come sostanza nelle tinture
+per capelli
+Isocarboxazidum*
+
+1320.
+1326.
+1285.
+1307.
 1215.
 417.
 1220.
+1362.
+1249.
 385.
+1350.
+1349.
+1346.
+1363.
+1268.
 34.
 152.
+1273.
+1272.
 213.
 361.
 210.
+1358.
 52.
-198.
-29.
-228.
-17.
 
-61
+77
 
 817.023.31
 
@@ -5310,10 +6283,13 @@ N.
 
 Sostanza
 
-441.
+198.
 
-6-Isopropil-2-decaidronaftalenolo (n. CAS 34131-99-2), se impiegato
-come ingrediente per le sue proprietà odorose
+Isodrina, (esacloro-1,2,3,4,10,10 esaidro-1,4,4a,5,8,8a endo-endodimetilene1,4,5,8 naftalene)
+Isoladol (DCF) e suoi sali (ammino-2-bis(metossi-4 fenil)-etanolo, Evadol)
+Isometheptenum* e suoi sali
+Isoprenalinium*
+6-Isopropil-2-decaidronaftalenolo (n. CAS 34131-99-2), se impiegato come ingrediente per le sue proprietà odorose
 Isosorbidi dinitras
 Juniperus sabina L., foglie, oli essenziali e preparati
 Laurus nobilis L., oli di semi (oleum lauri)
@@ -5340,24 +6316,21 @@ Metforminum* e suoi sali
 Methapyrilenum* e suoi sali
 Metheptazinum* e suoi sali
 Methocarbamolum*
-7-Metilcumarina (n. CAS 2445-83-2), se impiegata come ingrediente
-per le sue proprietà odorose
-5-Metil-2,3-esandione (n. CAS 13706-86-0), se impiegato come
-ingrediente per le sue proprietà odorose
-Metileugenolo (n. CAS 93-15-2) , eccettuati i quantitativi
-contenuti nelle essenze naturali impiegate e purché la concentrazione non
-superi i valori seguenti:
-a. 0,01 % nei profumi,
-b. 0,004 % in eau de toilette,
-c. 0,002 % nelle creme profumanti,
-d. 0,001 % in prodotti da eliminare con il risciacquo,
-e. 0,0002 % in altri prodotti destinati a rimanere a contatto con la pelle e
-nei prodotti per l’igiene orale
-7-Metossicumarina (n. CAS 531-59-9), se impiegata come ingrediente
-per le sue proprietà odorose
-N-(2-metossietil)-p-fenilendiammina e il suo sale HCl, se usata come sostanza nelle
-tinture per capelli (n. CAS 72584-59-9)
+7-Metilcumarina (n. CAS 2445-83-2), se impiegata come ingrediente per le sue
+proprietà odorose
+N-Metil-1,4,diamminoantrachinone, prodotti di reazione con epicloridrina e monoetanolammina (n. CAS 158571-57-4) (HC Blue No. 4) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+3,4-Metilendiossianilina (n. CAS 14268-66-7) e suoi sali, se usati come sostanze nelle
+tinture per capelli
+3,4-Metilendiossifenolo (n. CAS 533-31-3) e suoi sali, se usati come sostanze nelle
+tinture per capelli
+5-Metil-2,3-esandione (n. CAS 13706-86-0), se impiegato come ingrediente per le sue
+proprietà odorose
 
+29.
+228.
+17.
+441.
 148.
 294.
 359.
@@ -5384,13 +6357,12 @@ tinture per capelli (n. CAS 72584-59-9)
 174.
 205.
 446.
+1256.
+1248.
+1247.
 447.
-451.
 
-442.
-1226.
-
-62
+78
 
 Cosmetici
 
@@ -5400,18 +6372,37 @@ N.
 
 Sostanza
 
-443.
+451.
 
-4-(4-Metossifenil)-3-buten-2-one (n. CAS 943-88-4), se impiegato
-come ingrediente per le sue proprietà odorose
-1-(4-Metossifenil)-1-penten-3-one (n. CAS 104-27-8), se impiegato
-come ingrediente per le sue proprietà odorose
+Metileugenolo (n. CAS 93-15-2) , eccettuati i quantitativi
+contenuti nelle essenze naturali impiegate e purché la concentrazione non
+superi i valori seguenti:
+a. 0,01 % nei profumi,
+b.0,004 % in eau de toilette,
+c. 0,002 % nelle creme profumanti,
+d. 0,001 % in prodotti da risciacquare,
+e. 0,0002 % in altri prodotti che rimangono sulla pelle e nei prodotti per la cura della
+bocca
+4,4’-[(4-Metil-1,3-fenilen)bis(azo))bis(6-metil-1,3-benzendiammina] (n. CAS 448225-1) (Basic Brown 4) e suoi sali, se usati come sostanze nelle tinture per capelli
+3-(N-Metil-N-(4-metilammino-3-nitrofenil)ammino)propan-1,2-diolo (n. CAS 9363379-5) e suoi sali, se usati come sostanze nelle tinture per capelli
+N-Metil-3-Nitro-p-fenilendiammina (n. CAS 2973-21-9) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+1-Metil-2,4,5-triidrossibenzene (n. CAS 1124-09-0) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+7-Metossicumarina (n. CAS 531-59-9), se impiegata come ingrediente per le sue
+proprietà odorose
+N-(2-metossietil)-p-fenilendiammina e il suo sale HCl, se usata come sostanza nelle
+tinture per capelli (n. CAS 72584-59-9)
+4-(4-Metossifenil)-3-buten-2-one (n. CAS 943-88-4), se impiegato come ingrediente
+per le sue proprietà odorose
+1-(4-Metossifenil)-1-penten-3-one (n. CAS 104-27-8), se impiegato come ingrediente
+per le sue proprietà odorose
 2-metossimetil-p-amminofenolo e il suo sale HCl, se usato come sostanza nelle tinture
 per capelli (n. CAS 29785-47-5)
 6-metossi-2,3-piridindiammina e il suo sale HCl, se usata come sostanza nella tinture
 per capelli (n. CAS 94166-62-8)
-Metil-trans-2-butenoato (n. CAS 623-43-8), se impiegato come ingrediente
-per le sue proprietà odorose
+Metil-trans-2-butenoato (n. CAS 623-43-8), se impiegato come ingrediente per le sue
+proprietà odorose
 Methotrexatum*
 Methylphenidatum* e suoi sali
 Methyprylonum* e suoi sali
@@ -5419,33 +6410,20 @@ Methyprylonum* e suoi sali
 Metilammino-2 eptano e suoi sali
 2-Metile-m-fenilenediammina
 (Metossi-2 allil-4 fenossi)-2 N,N-dietilacetammide e suoi sali
-4-metossitoluene-2,5-diammina e il suo sale HCl, se usata come sostanza nelle tinture
+2-Metossi-4-nitrofenolo (n. CAS 3251-56-7) (4-Nitroguaiacolo) e suoi sali, se usati
+come sostanze nelle tinture per capelli
+4-Metossitoluene-2,5-diammina e il suo sale HCl, se usata come sostanza nelle tinture
 per capelli (n. CAS 56496-88-9)
 Metyraponum*
 Minoxidil, suoi sali e suoi derivati, (6-(1-piperidinil)-2,4-pirimidindiamin-3-ossido)
-Mofebutazonum*
-Monosulfuri tiouramici
-Morfolina e suoi sali tetraidro-1,4 ossazina)
-Mustina N-ossido e suoi sali, (bis-(cloroetil)metil N-ossido)
-1,7-naftalendiolo, se usato come sostanza nelle tinture per capelli (n. CAS 575-38-2)
-2,3-naftalendiolo, se usato come sostanza nelle tinture per capelli (n. CAS 92-44-4)
-α-Naftil-3-idrossi-4-cumarina
-α-Naftilammina e β-naftilammino e loro sali
-β-Naftolo
-Nalorphinum*, suoi sali e suoi eteri ossidi
-Naphazolinum* e suoi sali
-Natrii hexacyclonas*
-N-(crotonoilammino-4 benzene sulfonil) N’-butilurea
-p-tert. Butilfenolo e suoi derivati
-Neodimio e suoi sali
-Neostigmina e suoi sali (p. es. Neostigmii bromidum*)
-Nicotina e suoi sali
-Nitriti di amile
-Nitriti metallici, salvo nitrito di sodio
-Nitroammine
-Nitrobenzene
-Nitrocresoli e loro sali alcalini
 
+1296.
+1289.
+1284.
+1244.
+442.
+1226.
+443.
 444.
 1216.
 1212.
@@ -5457,32 +6435,12 @@ Nitrocresoli e loro sali alcalini
 227.
 413.
 224.
+1251.
 1221.
 292.
 372.
-64.
-353.
-344.
-86.
-1228.
-1213.
-243.
-242.
-241.
-20.
-244.
-114.
-108.
-309.
-245.
-246.
-247.
-248.
-410.
-249.
-250.
 
-63
+79
 
 817.023.31
 
@@ -5492,23 +6450,100 @@ N.
 
 Sostanza
 
-255.
-251.
-253.
-256.
-209.
-257.
-258.
-202.
-267.
-28.
-261.
-1133.
+64.
+353.
+344.
+86.
+1228.
+1213.
+242.
+243.
+241.
+20.
+244.
+114.
+108.
 
+Mofebutazonum*
+Monosulfuri tiouramici
+Morfolina e suoi sali tetraidro-1,4 ossazina)
+Mustina N-ossido e suoi sali, (bis-(cloroetil)metil N-ossido)
+1,7-Naftalendiolo, se usato come sostanza nelle tinture per capelli (n. CAS 575-38-2)
+2,3-Naftalendiolo, se usato come sostanza nelle tinture per capelli (n. CAS 92-44-4)
+α-Naftilammina e β-naftilammino e loro sali
+α-Naftil-3-idrossi-4-cumarina
+β-Naftolo
+Nalorphinum*, suoi sali e suoi eteri ossidi
+Naphazolinum* e suoi sali
+Natrii hexacyclonas*
+N-(crotonoilammino-4 benzene sulfonil) N’-butilurea
+p-tert. Butilfenolo e suoi derivati
+Neodimio e suoi sali
+Neostigmina e suoi sali (p. es. Neostigmii bromidum*)
+Nicotina e suoi sali
+Nigrosina (CI 50420) (n. CAS 8005-03-6) in caso di utilizzo come sostanza nelle
+tinture per capelli
+Nigrosina solubile in alcool (n. CAS 11099-03-9) (Solvent Black 5), se usata come
+sostanza nelle tinture per capelli
+Nitriti di amile
+Nitriti metallici, salvo nitrito di sodio
+Nitroammine
+3-Nitro-4-amminofenossietanolo (n. CAS 50982-74-6) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+Nitrobenzene
+Nitrocresoli e loro sali alcalini
+2-Nitro-p-fenilendiammina (n. CAS 5307-14-2) e suoi sali, se usati come sostanze
+nelle tinture per capelli
+4-Nitro-m-fenilendiammina (n. CAS 5131-58-8) e suoi sali, se usati come sostanze
+nelle tinture per capelli
 Nitroferricianuri alcalini, (nitroprussiati)
 Nitrofurantoinum*
 Nitroglicerina
+2-Nitro-N-idrossietil-p-anisidina (n. CAS 57524-53-5) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+6-Nitro-2,5-piridindiammina (n. CAS 69825-83-8) e suoi sali, se usati come sostanze
+nelle tinture per capelli
 Nitrostilbeni, omologhi e loro derivati
+6-Nitro-o-Toluidine (n. CAS 570-24-1)
+3-[(2-Nitro-4-(trifluorometil)fenil)ammino]propan-1,2-diolo (n. CAS 104333-00-8)
+(HC Yellow n. 6) e suoi sali, se usati come sostanze nelle tinture per capelli
+
+309.
+245.
+246.
+1359.
+1274.
+247.
+248.
+410.
+1250.
+249.
+250.
+1319.
+1282.
+255.
+251.
+253.
+1287.
+1321.
+256.
+1235.
+1324.
+
+80
+
+Cosmetici
+
+817.023.31
+
+N.
+
+Sostanza
+
+1281.
+
+4-[(4-Nitrofenil)azo)anilina (n. CAS 730-40-5) (Disperse Orange 3) e suoi sali, se
+usati come sostanze nelle tinture per capelli
 Nitroxolinum* e suoi sali
 Noradrenalina e suoi sali
 Noscapinum* e suoi sali
@@ -5516,8 +6551,8 @@ Octamoxinum* e suoi sali
 Octamylaminum* e suoi sali
 Octodrinum* e suoi sali
 Oleandrina
-Olio di radice di costo (Saussurea lappa Clarke) se impiegato come fragranza (n. CAS
-8023-88-9).
+Olio di radice di costo (Saussurea lappa Clarke) se impiegato come fragranza
+(n. CAS 8023-88-9).
 Olio essenziale di radice di enula (Inula helenium), (n. CAS 97676-35-2) se impiegato
 come ingrediente per le sue proprietà odorose
 Oxanamidum* e suoi derivati
@@ -5525,11 +6560,14 @@ Oxypheneridinum* e suoi sali
 Padimato A, INN, (amil-4-dimetilamminobenzoato, miscela di isomeri)
 Paramethasonum*
 Parethoxycainum* e suoi sali
+PEG-3,2’,2’-di-p-Phenylenediamine (n. CAS 144644-13-3)
 Pelletierina e suoi sali
 Pemolinum* e suoi sali
 Pentacloroetano
 Pentaerythrityli tetranitras*
 1,1,3,3,5-Pentametil-4,6-dinitroindano, (Muschio moschene)
+2,Pentilidencicloesanone, se impiegato come ingrediente per le sue proprietà odorose
+(n. CAS 25677-40-1)
 Petrichloralum*
 Phenacemidum*
 Phenaglycodolum*
@@ -5540,7 +6578,7 @@ Phenprobamatum*
 Phenprocoumonum*
 Phenylbutazonum*
 Physostigma venenosum Balf.
-Phytolacca ssp. E loro preparati, (fitolacca)
+Phytolacca ssp. e loro preparati, (fitolacca)
 Picrotossina
 Pilocarpina e suoi sali
 Pilocarpus jaborandi Holmes e suoi preparati
@@ -5548,17 +6586,27 @@ Piombo, composti
 Pipazetatum* e suoi sali
 Pipradrolum* e suoi sali
 
+209.
+257.
+258.
+202.
+267.
+28.
+261.
+1133.
 423.
 165.
 172.
 381.
 186.
 179.
+1234.
 263.
 212.
 264.
 265.
 421.
+448
 266.
 269.
 95.
@@ -5577,11 +6625,11 @@ Pipradrolum* e suoi sali
 118.
 285.
 
-64
-
-Cosmetici
+81
 
 817.023.31
+
+Derrate alimentari e oggetti d'uso
 
 N.
 
@@ -5599,6 +6647,8 @@ Pirogallolo
 Pix lithanthracis, (catrame di carbon fossile; Pix ex carbonis) e altri prodotti
 contenenti benzopireni
 Poldini metilsulfas*
+Policloro-ftalocianina di rame (Pigment Green 7; CI 74260) (CAS 1328-53-6) in caso
+di utilizzo come sostanza nelle tinture per capelli»
 Pramocaina
 Probenecidum*
 Procainamidum*, suoi sali e suoi derivati
@@ -5612,32 +6662,31 @@ Safrolo, salvo tenori normali degli oli naturali utilizzati e a condizione che l
 concentrazione non sia superiore a 100 mg/kg nel prodotto finito; 50 mg/kg nei
 prodotti per la cura dei denti e della bocca, a condizione che il safrolo non sia presente
 nei dentifrici per bambini
-sali di cromo, acido cromico e suoi sali
-sali di oro
+Sali di cromo, acido cromico e suoi sali
+Sali di oro
 Santonina
 Schoenocaulon officinale Lind., suoi semi e suoi preparati
 Scopolamina, suoi sali e suoi derivati
-Selenio e suoi composti
+Selenio e suoi composti, ad ecczezione del disulfuro di selenio, alle condizioni
+previste nell’allegato III.
 Solanum nigrum L. e suoi preparati
 Solfato 5-ammino-4-fluoro-2-metilfenolo, se usato come sostanza nelle tinture per
 capelli (n. CAS 163183-01-5)
 Solfato 4,5-diammino-1-((4-clorofenil)metil)-1H-pirazolo, se usato come sostanza
 nelle tinture per capelli (n. CAS 163183-00-4)
 Solfuro di carbonio
-Solvent Red I (Cl 12150), se usato come sostanza nelle tinture per capelli (n. CAS
-1229-55-6)
+Solvent Red I (Cl 12150), se usato come sostanza nelle tinture per capelli
+(n. CAS 1229-55-6)
 Sostanze radioattive14
 Sparteina e suoi sali
 Spironolactonum*
-Stricnina e suoi sali
-Strofantine, loro genine (strofantidina) e rispettivi derivati
-Stronzio, lattato di
 
 369.
 276.
 409.
 420.
 239.
+1369.
 405.
 161.
 25.
@@ -5663,33 +6712,36 @@ Stronzio, lattato di
 293.
 299.
 4.
-304.
-302.
-402.
 14
+
+82
 
 Ai sensi dell’O del 22 giu. 1994 sulla radioprotezione (RS 814.501).
 
-65
+Cosmetici
 
 817.023.31
-
-Derrate alimentari e oggetti d'uso
 
 N.
 
 Sostanza
 
+304.
+302.
+402.
 403.
 404.
 303.
 305.
 306.
 
+Stricnina e suoi sali
+Strofantine, loro genine (strofantidina) e rispettivi derivati
+Stronzio, lattato di
 Stronzio, nitrato di
 Stronzio, policarbossilato di
-Strophanthus ssp. E loro preparati
-Strychnos ssp. E loro preparati
+Strophanthus ssp. e loro preparati
+Strychnos ssp. e loro preparati
 Stupefacenti: ogni sostanza elencata nelle tabelle I e II della Convenzione unica sugli
 stupefacenti firmata a New York il 30 marzo 1961, eccettuati la canapa e i suoi
 prodotti, a condizione che il loro eventuale tenore in THC (Δ-9-tetraidrocannabinolo)
@@ -5701,21 +6753,9 @@ Sultiamum*
 Tallio e suoi composti
 Tefazolinum* e suoi sali
 Tellurio e suoi composti
-Tessuti e fluidi
-a. del cranio, incluso il cervello, gli occhi, le tonsille nonché il midollo spinale:
-– di manzi di oltre 12 mesi,
-– di pecore e capre con più di 12 mesi o di cui un incisivo permanente ha perforato
-le gengive, nonché i loro derivati
-b. della milza di pecore e capre nonché i loro derivati.
-I prodotti del sego possono essere utilizzati solamente a condizione che per la loro
-fabbricazione siano stati applicati i seguenti metodi e che gli stessi siano stati
-certificati con esattezza dal fabbricante:
-– interesterificazione o idrolisi a una temperatura di 200 °C, 40 bar (40 000 hPa)
-durante 20 minuti (glicerina, acidi grassi, estere di acido grasso);
-– saponificazione a 12 mol NaOH (glicerina e sapone):
-– processo discontinuo a 95 °C per 3 ore o
-– processo continuo a 140 °C, 2 bar (2000 hPa) per 8 minuti o a condizioni
-equivalenti.
+I materiali di categoria 1 e i materiali di categoria 2, quali definiti rispettivamente agli
+articoli 4 e 5 dell’ordinanza del 23 giugno 200415 concernente l’eliminazione dei
+sottoprodotti di origine animale (OESA)
 Tetrabenazinum* e suoi sali
 Tetrabromosalicilanilidi
 Tetracainum* e suoi sali
@@ -5724,7 +6764,12 @@ Tetracloroetilene
 Tetraclorosalicilanilidi
 Tetracloruro di carbonio
 Tetrafosfato di esaetile
+Tetrahydro-6-nitroquinoxaline e i suoi Sali (n. CAS 158006-54-3, 41959-35-7)
 Tetraidrozolina e suoi sali
+2’,4’,5’,7’-Tetraiodofluoresceina (CAS 15905-32-5), il suo sale disodico (Acid Red
+51; CI 45430) (CAS 16423-68-0) e il suo sale di alluminio (Pigment Red 172
+Aluminium lake)(CAS 12227-78-0) in caso di utilizzo come sostanza nelle tinture per
+capelli
 Tetrylammonii bromidum*
 Thalidomidum* e suoi sali
 Thevetia neriifolia Juss., glicoside
@@ -5740,7 +6785,6 @@ Thioporan, (bis(idrossi-osso-2-2H-1-benzopiran)3 il-1,1 metiltio-3 propano)
 237.
 312.
 419.
-
 139.
 350.
 63.
@@ -5749,19 +6793,25 @@ Thioporan, (bis(idrossi-osso-2-2H-1-benzopiran)3 il-1,1 metiltio-3 propano)
 348.
 315.
 316.
+1240.
 394.
+1337.
+
 61.
 280.
 318.
 233.
 306
 207.
+15
 
-66
+RS 916.441.22
 
-Cosmetici
+83
 
 817.023.31
+
+Derrate alimentari e oggetti d'uso
 
 N.
 
@@ -5771,21 +6821,27 @@ Sostanza
 321.
 177.
 65.
-437.
+1364.
 
 Thiotepum*
 Tiourea e suoi derivati
 Tolboxanum*
 Tolbutamidum*
-trans-2-eptenale (n. CAS 18829-55-5), se impiegato come ingrediente
+1,4-bis(p-Tolilammino)antrachinone (Solvent Green 3; CI 61565) (CAS 128-80-3) in
+caso di utilizzo come sostanza nelle tinture per capelli
+Toluene-3,4-Diammina (n. CAS 496-72-0) e suoi sali, se usati come sostanze nelle
+tinture per capelli
+Trans-2-eptenale (n. CAS 18829-55-5), se impiegato come ingrediente per le sue
+proprietà odorose
+Trans-2-esenal-dietilacetale (n. CAS 67746-30-9), se impiegato come ingrediente per
+le sue proprietà odorose
+Trans-2-esenal-dimetilacetale (n. CAS 18318-83-7), se impiegato come ingrediente
 per le sue proprietà odorose
-trans-2-esenal-dietilacetale (n. CAS 67746-30-9), se impiegato come
-ingrediente per le sue proprietà odorose
-trans-2-esenal-dimetilacetale (n. CAS 18318-83-7), se impiegato
-come ingrediente per le sue proprietà odorose
 Tranylcyprominum* e suoi sali
 Tretaminum*
 Tretinoinum*, (acido retonoico e suoi sali)
+1,2,4- Triacetato di benzene (n. CAS 613-03-6) e suoi sali, se usati come sostanze
+nelle tinture per capelli
 Triamterenum* e suoi sali
 Tribromo-etanolo, (alcole tribromo-etilico)
 Tribromsalanum, (3,4’,5-tribromsalicilanilide)
@@ -5794,30 +6850,30 @@ Tricloronitrometano
 Tricresilfosfato
 bis-(trietilammonio)-1,6 esano (sali di), p.es.: Hexamethonii bromidum*
 Trifluperidol*
-bis-(trimetilammonio)-1,5 pentano (sali di), p. es.: Pentamethonii bromidum*
+1,3,5-Triidrossibenzene (n. CAS 108-73-6) (Floroglucinolo) e suoi sali, se usati come
+sostanze nelle tinture per capelli
+bis-(Trimetilammonio)-1,5 pentano (sali di), p. es.: Pentamethonii bromidum*
+3,6,10-Trimetil-3,5,9-undecatrien-2-on, se impiegato come ingrediente per le sue
+proprietà odorose (n. CAS 1117-41-5)
 Triparanolum*
 Tripelennamin*, (Pyribenzamin*)
+Tris[5,6-diidro-5-(idrossiimmino)-6-ossonaftalen-2-solfonato(2-)-N5,O6]ferrato(3-) di
+trisodio (Acid Green 1; CI 10020) (CAS 19381-50-1; EINECS 243-010-2) in caso di
+utilizzo come sostanza nelle tinture per capelli
 Tuaminoheptanum*, suoi isomeri e suoi sali
-Uragoga ipecacuanha Baill. E specie vicine, radici e loro preparati
+N1-(Tris(idrossimetil))metil-4-nitro-1,2-fenilendiammina (n. CAS 56932-45-7) (HC
+Yellow n. 3) e suoi sali, se usati come sostanze nelle tinture per capelli
+Uragoga ipecacuanha Baill. e specie vicine, radici e loro preparati
 Urginea scilla Stern e suoi preparati
-Vaccini, tossine o sieri riportati nell’allegato della seconda direttiva del Consiglio, del
-20 maggio 197515, concernente il ravvicinamento delle disposizioni legislative,
-regolamentari ed amministrative relative alle specialita medicinali
-Valnoctamidum*
-Veratrina e suoi sali
-Veratrum Ssp. e suoi preparati
-Vitamina D2 e D3, (ergocalciferolum* e cholecalciferolo)
-Warfarinum* e suoi sali
-Xantati esteri detrocarbonei e alchilxantati alcalini
-Xylometazolinum* e suoi sali
-Yohimbin e suoi sali
-Cellule, tessuti o prodotti di origine umana
 
+1313.
+437.
 438.
 439.
 324.
 328.
 375.
+1254.
 275.
 326.
 373.
@@ -5826,56 +6882,75 @@ Cellule, tessuti o prodotti di origine umana
 277.
 124.
 188.
+1253.
 120.
+449
 92.
 347.
-27.
+1342.
+27
+1286.
 215.
 330.
+
+84
+
+Cosmetici
+
+817.023.31
+
+N.
+
+Sostanza
+
 323.
+
+Vaccini, tossine o sieri riportati nell’allegato della seconda direttiva del Consiglio, del
+20 maggio 197516, concernente il ravvicinamento delle disposizioni legislative,
+regolamentari ed amministrative relative alle specialità medicinali
+Valnoctamidum*
+Veratrina e suoi sali
+Veratrum Ssp. e suoi preparati
+Vitamina D2 e D3, (ergocalciferolum* e cholecalciferolo)
+Warfarinum* e suoi sali
+Xantati esteri detrocarbonei e alchilxantati alcalini
+Xantilio, 9-(2-carbossifenil)-3-(2-metilfenil)amino)-6-((2-metil-4-solfofenil)amino)-,
+sale interno (CAS 10213-95-3); e il suo sale di sodio (Acid Violet 9; CI 45190)
+(CAS 6252-76-2) in caso di utilizzo come sostanza nelle tinture per capelli
+Xylometazolinum* e suoi sali
+Yohimbin e suoi sali
+Zirconio e suoi composti, esclusi i complessi che figurano nell’allegato 2 e le lacche,
+pigmenti o sali di zirconio e i coloranti alle condizioni indicate nell’allegato 1
+Zoxazolaminum*
+
 184.
 331.
 333.
 335.
 203.
 336.
+1335.
 313.
 337.
-416.
+391.
+24.
+*
 
-15
+Nel presente allegato è apposto un asterisco accanto alle denominazioni conformi
+al «computer printout 1975, International Nonproprietary Names (INN) for pharmaceutical products, List 1-33 of proposed INN», pubblicato dall’Organizzazione
+mondiale della sanità, Ginevra, ago. 1975.
+
+16
 
 GU L 147 del 9 giu. 1975, pag. 13. Il testo della direttiva può essere consultato presso
 l’Ufficio federale della sanità pubblica o richiesto all’Ufficio federale delle costruzioni e
-della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna
+della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 
-67
+85
 
 817.023.31
 
 Derrate alimentari e oggetti d'uso
-
-N.
-
-Sostanza
-
-391.
-
-Zirconio e suoi composti, esclusi i complessi che figurano nell’allegato 2 e le lacche,
-pigmenti o sali di zirconio die coloranti che figurano nell’allegato 1 con l’indicazione
-Zoxazolaminum*
-
-24.
-*
-
-68
-
-Nel presente allegato è apposto un asterisco a fianco delle denominazioni conformi al
-«computer printout 1975, International Nonproprietary Names (INN) for pharmaceutical products, List 1-33 of proposed INN», pubblicato dall’Organizzazione mondiale della sanità, Ginevra, ago. 1975.
-
-817.023.31
-
-Cosmetici
 
 Allegato 5
 (art. 3 cpv. 1 lett. e)
@@ -5883,12 +6958,11 @@ Allegato 5
 Pittogramma per l’indicazione della conservabilità
 dei cosmetici dopo l’apertura
 
-69
+86
+
+Cosmetici
 
 817.023.31
-
-Derrate alimentari e oggetti d'uso
-
 Allegato 6
 (art. 3 cpv. 3)
 
@@ -5896,4 +6970,10 @@ Pittogramma per l’indicazione della composizione
 o delle avvertenze riportate sul foglietto illustrativo
 o in un altro luogo accessibile ai consumatori
 
-70
+87
+
+817.023.31
+
+88
+
+Derrate alimentari e oggetti d'uso
