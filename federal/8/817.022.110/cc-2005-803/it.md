@@ -4,8 +4,8 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle bevande alcoliche"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20090101-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle bevande alcoliche
 
 817.022.110
 
-del 23 novembre 2005 (Stato 1° gennaio 2009)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 nonché 27 capoverso 3
@@ -96,9 +96,8 @@ b.
 
 2bis Le indicazioni di cui al capoverso 2 devono figurare nel medesimo campo visivo
 della denominazione specifica.3
-3 Le bevande alcoliche non possono essere contraddistinte da menzioni pubblicitarie
+3 ...4
 
-salutistiche quali «rafforzante», «ricostituente», «energetico», «per la salute», oppure «tonico».
 Art. 4
 
 Pubblicità
@@ -140,11 +139,14 @@ soprattutto da giovani.
 indirizzate specificatamente a giovani al di sotto dei 18 anni, oppure avere un aspetto a loro direttamente ispirato.
 
 3
+4
 
 2
 
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
+Abrogato dal n. I dell'O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 2021).
 
 Bevande alcoliche
 
@@ -152,11 +154,11 @@ Bevande alcoliche
 
 Capitolo 2:
 Vino, mosto d’uva parzialmente fermentato, vino-mosto, succo d’uva
-parzialmente fermentato, bevande contenenti vino4
-Sezione 1: Vino5
+parzialmente fermentato, bevande contenenti vino5
+Sezione 1: Vino6
 Art. 5
 
-Pratiche e trattamenti enologici consentiti6
+Pratiche e trattamenti enologici consentiti7
 
 1I
 
@@ -173,7 +175,7 @@ si e siano necessarie misure urgenti per la tutela della salute, l’UFSP può e
 istruzioni provvisorie a uso delle autorità esecutive cantonali. L’UFSP pubblica tali
 istruzioni sul Foglio ufficiale svizzero di commercio.
 
-...7
+...8
 Art. 6
 
 Definizioni
@@ -198,10 +200,10 @@ ta una sovrapressione compresa tra 1 e al massimo 2,5 bar.
 
 ta una sovrapressione di almeno 3 bar.
 
-4
 5
 6
 7
+8
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
@@ -225,14 +227,14 @@ aggiunta di vino distillato ottenuto da uve essiccate o alcool neutro di vino.
 8 Lo Schiller è vino ottenuto da uve nere e bianche della categoria «vini a denomina-
 
 zione di origine controllata» (DOC) che provengono dalla medesima parcella e sono
-vinificate assieme.8
-Art. 79
+vinificate assieme.9
+Art. 710
 
 Classificazione e produzione dei vini svizzeri
 
 1 La classificazione dei vini svizzeri si basa sull’articolo 63 capoverso 1 della legge
 
-del 29 aprile 199810 sull’agricoltura.
+del 29 aprile 199811 sull’agricoltura.
 2 Per produrre vini svizzeri devono essere utilizzati uve o mosti d’uva corrispondenti
 
 a questa classificazione.
@@ -264,7 +266,7 @@ anidride carbonica aggiunta, di cui all’articolo 6 capoversi 5 e 6.
 
 dell’1,5 % in volume con l’aggiunta di sciroppo zuccherino e al massimo dello 0,5
 % in volume con l’aggiunta di sciroppo di dosaggio.
-Art. 911
+Art. 912
 
 Denominazione specifica
 
@@ -283,10 +285,10 @@ inoltre figurare l’indicazione della corrispondente provenienza geografica.
 
 «svizzero». È vietata l’aggiunta di altre indicazioni quali origine, provenienza,
 vitigno o annata.
-8
 9
 10
 11
+12
 
 4
 
@@ -308,12 +310,14 @@ denominazioni specifiche sono «vino frizzante con aggiunta di anidride carbonic
 DOC ecc.) oppure un’altra denominazione tutelata dalla rispettiva legislazione estera
 devono soddisfare i requisiti di tale legislazione estera per quanto concerne la denominazione.
 7 I vini diversi da quelli elencati nei capoversi precedenti possono recare soltanto la
-denominazione specifica «vino». Questa menzione può essere completata dall’indicazione del colore del vino. È vietata l’aggiunta di altre indicazioni quali origine,
-provenienza, vitigno o annata. È fatto salvo l’articolo 10 capoverso 1 lettera c.
+denominazione specifica «vino». Questa menzione può essere completata
+dall’indicazione del colore del vino. È vietata l’aggiunta di altre indicazioni quali
+origine, provenienza, vitigno o annata. È fatto salvo l’articolo 10 capoverso 1 lettera
+c.
 
 Art. 10
 
-Caratterizzazione12
+Caratterizzazione13
 
 1 Sull’etichetta devono figurare le seguenti indicazioni:
 
@@ -335,39 +339,35 @@ produttore;
 d.
 
 le indicazioni di cui all’articolo 2 capoverso 1 lettere i, n, o nonché q
-dell’ordinanza del DFI del 23 novembre 200513 sulla caratterizzazione e la
+dell’ordinanza del DFI del 23 novembre 200514 sulla caratterizzazione e la
 pubblicità delle derrate alimentari (OCDerr);
 
-e.
-
-«contiene solfito» oppure «contiene diossido di zolfo» per vini che presentano una concentrazione superiore ai 10 mg di SO2 al chilo o al litro.
-
+e.15 le indicazioni di cui all’articolo 8 OCDerr.
 2 Le indicazioni, salvo quelle richieste all’articolo 2 capoverso 1 lettera q OCDerr e
 
 all’articolo 10 capoverso 1 lettera e della presente ordinanza, devono figurare nel
-medesimo campo visivo.14
+medesimo campo visivo.16
 3 È consentito indicare l’annata se il vino è stato prodotto con almeno l’85 % di uve
 
 dell’annata in questione. Le aggiunte di cui all’allegato 1 capitolo I numero 25 non
-sono tenute in considerazione.15
+sono tenute in considerazione.17
 4 È consentito indicare uno o più vitigni se il vino è prodotto con almeno l’85 % di
 
 uve dei vitigni in questione. Se sono menzionati più vitigni, l’indicazione deve
-avvenire in ordine quantitativo decrescente. Le aggiunte di cui all’allegato 1 capitolo
-I numero 25 non sono tenute in considerazione.16
 
-12
 13
 14
 15
 16
+17
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
 RS 817.022.21
+Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2021).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1017).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1017).
 
 5
@@ -376,6 +376,8 @@ Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1017).
 
 Derrate alimentari e oggetti d'uso
 
+avvenire in ordine quantitativo decrescente. Le aggiunte di cui all’allegato 1 capitolo
+I numero 25 non sono tenute in considerazione.18
 5 Per i vini spumanti le indicazioni di cui all’articolo 2 OCDerr devono essere com-
 
 pletate, in base al tenore di zucchero residuo per litro, dalle indicazioni seguenti:
@@ -446,15 +448,15 @@ oltre 45 g.
 7
 
 In caso d’utilizzo di trucioli di legno di quercia ai sensi del numero 27 dell’allegato
-1 è escluso qualsiasi riferimento a un recipiente in legno come barrique o fusto.17
+1 è escluso qualsiasi riferimento a un recipiente in legno come barrique o fusto.19
 
 Art. 11
 
 Decolorazione
 
 È vietata la decolorazione del vino rosso e del vino rosato.
-Art. 1218
-Art. 1319
+Art. 1220
+Art. 1321
 
 Taglio
 
@@ -467,21 +469,14 @@ vini svizzeri da tavola non possono essere il risultato di un taglio effettuato 
 estero.
 3 Per quanto riguarda il taglio di vini svizzeri con vini svizzeri, vale quanto segue:
 
-17
 18
 19
+20
+21
 
 6
 
-a.
-
-i vini recanti una DOC possono essere tagliati fino al 10 % con vini di uguale colore;
-
-b.
-
-i vini con indicazione geografica tipica possono essere tagliati fino al 15 %
-con vini di uguale colore.
-
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1017).
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
 Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
@@ -492,12 +487,21 @@ Bevande alcoliche
 
 817.022.110
 
+a.
+
+i vini recanti una DOC possono essere tagliati fino al 10 % con vini di uguale colore;
+
+b.
+
+i vini con indicazione geografica tipica possono essere tagliati fino al 15 %
+con vini di uguale colore.
+
 4 Alla consegna, i vini esteri che recano una denominazione d’origine protetta oppu-
 
 re un’altra denominazione tutelata dalla rispettiva legislazione estera devono soddisfare i requisiti di tale legislazione estera per quanto concerne il taglio.
 5 Gli altri vini possono essere tagliati a piacimento.
 
-Sezione 2:20
+Sezione 2:22
 Mosto d’uva parzialmente fermentato, vino-mosto, succo d’uva
 parzialmente fermentato
 Art. 14
@@ -524,7 +528,7 @@ Ulteriore caratterizzazione
 L’indicazione del tenore alcolico per il vino-mosto non pastorizzato deve essere
 sostituita dall’indicazione «contenente alcool».
 
-Sezione 3:21 Bevande contenenti vino
+Sezione 3:23 Bevande contenenti vino
 Art. 17
 
 Bevande aromatizzate contenenti vino
@@ -535,14 +539,9 @@ tizzate con sostanze aromatiche naturali o naturidentiche, estratti aromatici, s
 erbe aromatiche o altre derrate alimentari che conferiscono sapore.
 2 Possono essere edulcorate conformemente all’articolo 56 e possono contenere altri
 ingredienti.
-3 Non possono essere tagliate con nessun altro tipo di alcool, ad eccezione della
 
-Zurra.
-4 Il tenore di vino nel prodotto finito deve essere almeno del 50 % in massa.
-5 Il tenore alcolico deve essere compreso tra il 7 e il 14,5 % in volume.
-
-20
-21
+22
+23
 
 Originaria Sez. 3.
 Originaria Sez. 4.
@@ -553,6 +552,11 @@ Originaria Sez. 4.
 
 Derrate alimentari e oggetti d'uso
 
+3 Non possono essere tagliate con nessun altro tipo di alcool, ad eccezione della
+
+Zurra.
+4 Il tenore di vino nel prodotto finito deve essere almeno del 50 % in massa.
+5 Il tenore alcolico deve essere compreso tra il 7 e il 14,5 % in volume.
 6 A complemento della denominazione specifica «bevanda aromatizzata a base di
 
 vino» possono essere utilizzate le denominazioni di cui all’allegato 2.
@@ -602,6 +606,13 @@ finito non deve essere inferiore al 75 % in massa.
 5 Le denominazioni di cui all’allegato 4 possono sostituire la denominazione specifi-
 
 ca «vino aromatizzato».
+
+8
+
+817.022.110
+
+Bevande alcoliche
+
 Art. 20
 
 Disposizione comune
@@ -614,13 +625,8 @@ essere almeno del 95 %.
 
 tenore di zucchero residuo per litro, dalle indicazioni seguenti:
 –
-8
 
 «extra secco» inferiore a 30 g/l
-
-817.022.110
-
-Bevande alcoliche
 
 –
 
@@ -675,12 +681,22 @@ a.
 
 succo di mele o succo di pere;
 
-b.22 sorte di zuccheri destinate a favorire la fermentazione secondaria nella produzione di sidro spumante;
+b.24 sorte di zuccheri destinate a favorire la fermentazione secondaria nella produzione di sidro spumante;
 c.
+
+24
 
 anidride carbonica.
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4967).
+
+9
+
+817.022.110
 Art. 23
+
+Derrate alimentari e oggetti d'uso
 
 Denominazione specifica
 
@@ -691,18 +707,6 @@ prodotto naturalmente è almeno di 4 g per litro.
 
 carbonica è uguale o superiore a 4 g per litro, la denominazione specifica è «sidro
 spumante con anidride carbonica aggiunta ».
-
-22
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4967).
-
-9
-
-817.022.110
-
-Derrate alimentari e oggetti d'uso
-
 3 Se nella denominazione specifica è fatta menzione di un tipo di frutto (p. es. sidro
 
 di mele Sauergrauech), la quantità di succo della varietà menzionata deve essere
@@ -764,6 +768,8 @@ Requisiti
 2 Il tenore alcolico deve essere superiore al 2 % in volume.
 3 È consentito aggiungere:
 
+10
+
 a.
 
 succo di mele o succo di pere;
@@ -772,21 +778,18 @@ b.
 
 anidride carbonica.
 
+Bevande alcoliche
+
 Art. 27
+
+817.022.110
 
 Denominazione specifica
 
 Se al sidro diluito è stata aggiunta anidride carbonica e il tenore normale di anidride
 carbonica è uguale o superiore a 4 g per litro, la denominazione specifica deve
 menzionare tale aggiunta.
-
-10
-
-Bevande alcoliche
-
 Art. 28
-
-817.022.110
 
 Ulteriore caratterizzazione
 
@@ -802,7 +805,7 @@ Definizione
 1 Il succo di frutti a granelli in fase di fermentazione è sidro parzialmente fermenta-
 
 to.
-2 Il tenore di alcool non deve superare il 3 % in volume.23
+2 Il tenore di alcool non deve superare il 3 % in volume.25
 
 Art. 30
 
@@ -829,7 +832,18 @@ Definizione
 Il vino di frutti è una bevanda alcolica ottenuta mediante fermentazione parziale o
 totale di succhi di frutti o di bacche, a eccezione dei succhi di mele, pere e uva
 spremuti freschi o conservati con un procedimento fisico.
+
+25
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4967).
+
+11
+
+817.022.110
 Art. 33
+
+Derrate alimentari e oggetti d'uso
 
 Requisiti
 
@@ -842,21 +856,9 @@ oppure acqua potabile.
 
 succo di bacche o di frutti.
 3 Il tenore alcolico deve essere almeno del 3 % in volume.
-
-23
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4967).
-
-11
-
-817.022.110
-
-Derrate alimentari e oggetti d'uso
-
 4 Dopo la fermentazione è consentito aggiungere:
 
-a.24 succo di bacche o di frutti;
+a.26 succo di bacche o di frutti;
 b.
 
 sorte di zuccheri;
@@ -877,7 +879,7 @@ se è di almeno 4 g per litro, la denominazione specifica è «vino spumante di 
 2 Se al vino di frutti viene aggiunta anidride carbonica e se il tenore di anidride
 
 carbonica totale è pari o superiore a 4 g per litro, la denominazione specifica è «vino
-spumante di …25 con anidride carbonica aggiunta».
+spumante di …27 con anidride carbonica aggiunta».
 Art. 35
 
 Ulteriore caratterizzazione
@@ -885,7 +887,7 @@ Ulteriore caratterizzazione
 1 Se il vino di frutti è stato ottenuto con succo di bacche o di frutti diluito, la parte
 
 del succo in questione deve essere indicata, accanto alla denominazione specifica,
-come segue: «dal …%26 di succo di …27».
+come segue: «dal …%28 di succo di …29».
 2 L’articolo 24 è applicabile per analogia.
 
 Sezione 5: Bevande a base di sidro e bevande a base di vino di frutti
@@ -898,18 +900,11 @@ zuccheri, miele, estratti di piante aromatiche, parti di piante oppure aromi nat
 naturidentici.
 2 Il tenore di sidro o di vino di frutti nel prodotto finito deve essere almeno del 50 %
 in massa.
-
-Art. 37
-
-Denominazione specifica
-
-L’articolo 17 capoverso 6 è applicabile per analogia.
-
-24
-25
-
 26
 27
+
+28
+29
 
 12
 
@@ -921,7 +916,13 @@ Specie di frutto o di bacca.
 
 Bevande alcoliche
 
+Art. 37
+
 817.022.110
+
+Denominazione specifica
+
+L’articolo 17 capoverso 6 è applicabile per analogia.
 
 Sezione 6: Idromele
 Art. 38
@@ -978,15 +979,14 @@ amidi fino ad un massimo del 20 % in massa.
 3 Per preparare il mosto è consentito utilizzare malto torrefatto ed estratto di malto
 
 torrefatto.
-4 Il valore pH della birra alla consegna ai consumatori non deve superare 5,0.
-5 Il tenore di anidride carbonica deve raggiungere almeno lo 0,3 % in massa.
-
 13
 
 817.022.110
 
 Derrate alimentari e oggetti d'uso
 
+4 Il valore pH della birra alla consegna ai consumatori non deve superare 5,0.
+5 Il tenore di anidride carbonica deve raggiungere almeno lo 0,3 % in massa.
 6 La birra deve provenire da un mosto iniziale di almeno il 10 % in massa. È fatto
 
 salvo l’articolo 42 capoversi 3 e 4.
@@ -1051,13 +1051,14 @@ Bevande spiritose
 
 particolari caratteristiche organolettiche.
 2 Devono presentare un tenore alcolico minimo di 15 % in volume.
-3 Sono ottenute:
 
 14
 
 Bevande alcoliche
 
 817.022.110
+
+3 Sono ottenute:
 
 a.
 
@@ -1117,7 +1118,6 @@ Tenore di sostanze volatili
 Il tenore di sostanze volatili di una bevanda alcolica prodotta esclusivamente per
 distillazione è la quantità di sostanze volatili provenienti dalla distillazione o dalla
 ridistillazione delle materie prime usate. Non sono inclusi l’alcool etilico e il metanolo.
-
 15
 
 817.022.110
@@ -1254,7 +1254,7 @@ altre sostanze zuccherine naturali con un effetto analogo ai prodotti summenzion
 coloranti e le sostanze aromatiche naturali o naturidentiche.
 4 L’estratto totale dopo l’edulcorazione oppure dopo l’aggiunta di correttivi può
 
-raggiungere al massimo 10 g per litro.28
+raggiungere al massimo 10 g per litro.30
 
 Sezione 2:
 Disposizioni speciali concernenti le singole categorie di bevande
@@ -1277,13 +1277,13 @@ Brandy
 
 1 Il brandy è una bevanda spiritosa ottenuta esclusivamente dall’acquavite di vino
 
-con o senza miscelazione di distillato di vino.29
+con o senza miscelazione di distillato di vino.31
 2 Il distillato di vino deve essere inferiore al 94,8 % in volume e non può superare il
 
 50 % del tenore alcolico del prodotto finito.
 
-28
-29
+30
+31
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
@@ -1322,7 +1322,7 @@ Acquavite di vinaccia (vinaccia, marc), grappa
 vamente da vinacce d’uva fermentate, mediante vapore acqueo oppure mediante
 distillazione, con eventuale aggiunta di acqua o di fecce. La distillazione deve essere
 eseguita a meno dell’86 % in volume. È ammessa una ridistillazione al medesimo
-tenore alcolico.30
+tenore alcolico.32
 2 Il tenore di sostanze volatili deve essere uguale o superiore a 1,4 g per litro di
 
 alcool puro.
@@ -1346,13 +1346,13 @@ Bevanda spiritosa di cereali, acquavite di cereali
 
 1 La bevanda spiritosa di cereali è ottenuta esclusivamente per distillazione di cereali
 
-ammostati e fermentati e ha le caratteristiche organolettiche delle materie prime.31
+ammostati e fermentati e ha le caratteristiche organolettiche delle materie prime.33
 2 L’acquavite di cereali è una bevanda spiritosa di cereali ottenuta mediante distilla-
 
 zione inferiore al 95 % in volume da cereali ammostati e fermentati e presenta le
 caratteristiche organolettiche delle materie prime.
-30
-31
+32
+33
 
 18
 
@@ -1373,7 +1373,7 @@ Whisky (whiskey)
 
 distillazione di cereali ammostati, edulcorata con le amilasi del malto in essa contenute con o senza altri enzimi naturali e fermentata con lievito. Il mosto deve essere
 distillato a meno del 94,8 % in volume, così che il prodotto distillato abbia l’aroma e
-il sapore delle materie prime usate.32
+il sapore delle materie prime usate.34
 2 Il whisky (whiskey) deve essere invecchiato per almeno tre anni in fusti di legno la
 
 cui capacità non superi i 700 litri.
@@ -1431,7 +1431,7 @@ l’aroma e il sapore dei frutti utilizzati.
 
 alcool puro.
 
-32
+34
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
@@ -1538,7 +1538,7 @@ sapore delle bacche di ginepro deve prevalere.
 ottenuta esclusivamente mediante ridistillazione di alcool etilico di origine agricola
 di qualità che presenti le caratteristiche organolettiche desiderate, e aggiungendo
 bacche di ginepro e altre sostanze vegetali naturali.
-5 Il gin distillato deve soddisfare i seguenti requisiti minimi:33
+5 Il gin distillato deve soddisfare i seguenti requisiti minimi:35
 
 a.
 
@@ -1579,7 +1579,7 @@ un’acquavite ai sensi del presente capitolo.
 2 Sono consentite la colorazione con estratti vegetali, nonché l’aggiunta di oli essen-
 
 ziali.
-33
+35
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4967).
@@ -1621,7 +1621,7 @@ e.
 
 il tenore di estratto non può superare 1,5 g per 100 ml.
 
-Art. 7734
+Art. 7736
 Art. 78
 
 Liquore
@@ -1656,7 +1656,7 @@ sa (cognac all’uovo, liquore al kirsch, liquore al williams ecc.) deve proveni
 
 invertito, di 100 g per litro. I seguenti valori derogano a tale disposizione, per:
 
-34
+36
 
 22
 
@@ -1683,7 +1683,7 @@ Bevande alcoliche
 
 e.
 
-«crema di …35»: 250 g al litro
+«crema di …37»: 250 g al litro
 
 f.
 
@@ -1695,11 +1695,11 @@ crema di cassis (ribes nero): 400 g al litro.
 
 alcool etilico di origine agricola che contiene segnatamente tuorlo d’uovo di qualità,
 albume e zucchero o miele. Il prodotto finito deve contenere almeno 140 g di tuorlo
-d’uovo per litro.36
+d’uovo per litro.38
 6 Il liquore con aggiunta di uovo è una bevanda spiritosa a base di alcool etilico di
 
 origine agricola che contiene segnatamente tuorlo d’uovo di qualità, albume e zucchero o miele. Il prodotto finito deve contenere almeno 70 g di tuorlo d’uovo per
-litro.37
+litro.39
 Art. 79
 
 Aperitivo, bevanda spiritosa dal sapore amaro (bitter)
@@ -1743,9 +1743,9 @@ Bevanda spiritosa all’anice
 
 alcool etilico di origine agricola con estratti naturali di anice stellato (Illicium
 verum), di anice verde (Pimpinella anisum), di finocchio (Foeniculum vulgare) o di
-35
-36
 37
+38
+39
 
 Denominazione del frutto impiegato o della materia prima impiegata, ad eccezione dei
 prodotti di latte
@@ -1799,7 +1799,7 @@ c.
 
 il tenore di zucchero non deve superare 100 g per litro.
 
-4 ...38
+4 ...40
 5 L’anice è una bevanda spiritosa all’anice il cui aroma caratteristico proviene esclusivamente dall’anice stellato (Illicium verum), dall’anice verde (Pimpinella anisum)
 o dal finocchio (Foeniculum vulgare).
 6 Il distillato di anice è anice, la cui parte alcolica è costituita almeno per il 20 % di
@@ -1817,14 +1817,14 @@ fica.
 2 Le bevande spiritose che non soddisfano i requisiti formulati per una delle catego-
 
 rie specifiche non possono assumere la relativa denominazione specifica. Devono
-essere designate come «bevanda spiritosa» oppure «bevanda alcolica».39
+essere designate come «bevanda spiritosa» oppure «bevanda alcolica».41
 3 Se sono mescolate, le seguenti bevande spiritose non possono recare la loro deno-
 
-minazione specifica:40
+minazione specifica:42
 
-38
-39
 40
+41
+42
 
 24
 
@@ -1966,15 +1966,15 @@ che si contraddicono o che si prestano a confusione.
 
 spiritosa ha assunto il suo carattere definitivo deve essersi svolta nella regione
 geografica menzionata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio
-199741 sulle DOP e le IPG. L’indicazione del Paese di produzione è disciplinata
-dall’articolo 15 OCDerr42.43
+199743 sulle DOP e le IPG. L’indicazione del Paese di produzione è disciplinata
+dall’articolo 15 OCDerr44.45
 3 Nella caratterizzazione di alcool etilico o di distillato di origine agricola è consen-
 
 tito indicare una determinata materia prima solo se l’alcool in questione è stato
 ottenuto esclusivamente da tale materia prima.
 4 Nel caso delle bevande spiritose di cui agli articoli 57–64 e 66–76, non è necessa-
 
-rio indicare l’elenco degli ingredienti.44
+rio indicare l’elenco degli ingredienti.46
 5 L’etichetta dei tagli di cui all’articolo 82 capoverso 3 può recare il riferimento a
 
 una categoria di bevande spiritose soltanto al di fuori della denominazione specifica.
@@ -1995,11 +1995,11 @@ figurare la denominazione specifica, il tenore alcolico in % in volume e la quan
 applica alle bevande spiritose o alle bevande a base di bevande spiritose preparate
 appositamente nell’esercizio stesso.
 
-41
-
-42
 43
+
 44
+45
+46
 
 26
 
@@ -2027,7 +2027,7 @@ Art. 85
 spiritose estere che recano una denominazione d’origine protetta o un’altra denominazione tutelata da una legislazione estera possono essere commercializzate unicamente come prodotti originali provenienti dalla regione d’origine indicata.
 2 Per quanto concerne la caratterizzazione di bevande alcoliche estere, sono fatte
 
-salve le disposizioni dell’OCDerr45.
+salve le disposizioni dell’OCDerr47.
 
 Capitolo 6: Altre bevande alcoliche
 Art. 86
@@ -2051,18 +2051,18 @@ Art. 88
 
 Denominazione specifica
 
-La denominazione specifica è disciplinata dall’articolo 3 OCDerr46.
+La denominazione specifica è disciplinata dall’articolo 3 OCDerr48.
 Art. 89
 
 Ulteriore caratterizzazione
 
-Oltre alle indicazioni di cui all’articolo 2 OCDerr47, nel medesimo campo visivo
+Oltre alle indicazioni di cui all’articolo 2 OCDerr49, nel medesimo campo visivo
 della denominazione specifica devono figurare indicazioni quali:
 a.
 
-45
-46
 47
+48
+49
 
 «contenente anidride carbonica», nel caso in cui alla bevanda sia aggiunta
 anidride carbonica in quantità superiore a 2 g al litro;
@@ -2097,7 +2097,7 @@ Art. 91
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFI del 27 marzo 200248 concernente le procedure e i trattamenti
+L’ordinanza del DFI del 27 marzo 200250 concernente le procedure e i trattamenti
 enologici ammessi è abrogata.
 Art. 92
 
@@ -2106,12 +2106,12 @@ Disposizioni transitorie
 1 Le bevande spiritose, i vini aromatizzati, le bevande aromatizzate a base di vino e i
 
 cocktail aromatizzati a base di vino che sono protetti in base all’allegato 8
-dell’accordo del 21 giugno 199949 tra la Confederazione svizzera e la Comunità
+dell’accordo del 21 giugno 199951 tra la Confederazione svizzera e la Comunità
 europea sul commercio di prodotti agricoli e che sono stati fabbricati, caratterizzati e
 aperti prima del 30 giugno 2002, possono essere venduti al dettaglio ai sensi
-dell’articolo 39 capoverso 4 della legge del 21 giugno 193250 sull’alcool, fino ad
+dell’articolo 39 capoverso 4 della legge del 21 giugno 193252 sull’alcool, fino ad
 esaurimento delle scorte, purché rispettino il diritto previgente conformemente alla
-modifica del 14 giugno 199951 dell’ordinanza del 1° marzo 1995 sulle derrate alimentari.
+modifica del 14 giugno 199953 dell’ordinanza del 1° marzo 1995 sulle derrate alimentari.
 2 Il vino rosso e il vino rosato svizzeri delle categorie 1 e 2 possono essere tagliati
 
 con vino estero fino all’annata 2005 compresa, conformemente al diritto previgente
@@ -2122,10 +2122,10 @@ vino può essere consegnato ai consumatori fino a esaurimento delle scorte.
 all’annata 2001 compresa, conformemente al diritto previgente (modifica del 14 giu.
 1999 dell’O sulle derrate alimentari del 1° mar. 1995). Tale vino può essere consegnato ai consumatori fino a esaurimento delle scorte.
 
-48
-49
 50
 51
+52
+53
 
 28
 
@@ -2148,22 +2148,29 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizione transitoria della modifica del 15 novembre 200652
+Disposizione transitoria della modifica del 15 novembre 200654
 Le bevande alcoliche interessate dalle modifiche delle cifre I e II possono essere
 fabbricate, importate ed etichettate secondo il diritto anteriore fino al 31 dicembre
 2007 e consegnate al consumatore fino all’esaurimento delle scorte.
 
-Disposizione transitoria della modifica del 7 marzo 200853
+Disposizione transitoria della modifica del 7 marzo 200855
 I vini provenienti dalle vendemmie del 2008 o precedenti al 2008 e non conformi
 alle modifiche del 7 marzo 2008 della presente ordinanza possono essere elaborati
 ed etichettati secondo il diritto anteriore. Possono essere consegnati ai consumatori
 fino a esaurimento delle scorte.
 
-52
-53
+Disposizione transitoria alla modifica dell'11 maggio 200956
+I vini non conformi alle modifiche dell'11 maggio 2009 della presente ordinanza
+possono essere etichettati secondo il diritto previgente fino al 31 dicembre 2010.
+Possono essere consegnati ai consumatori sino a esaurimento delle scorte.
+
+54
+55
+56
 
 RU 2006 4967
 RU 2008 1017
+RU 2009 2021
 
 29
 
@@ -2171,7 +2178,7 @@ RU 2008 1017
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 154
+Allegato 157
 (art. 5 cpv. 1)
 
 Elenco delle pratiche e dei trattamenti enologici consentiti e loro
@@ -2230,13 +2237,13 @@ creare un’atmosfera inerte e manipolare il prodotto al riparo dall’aria;
 vino così trattato non sia superiore a 2 g per litro;
 12. chiarificazione mediante una o più delle seguenti sostanze a uso enologico:
 a. gelatina alimentare,
-54
+57
 
 30
 
-Aggiornato dal n. II dell’O del DFI del 15 nov. 2006 (RU 2006 4967), dal n. I dell’O del
-DFI del 16 mar. 2007 (RU 2007 1067) e dal n. II dell’O del DFI del 7 mar. 2008
-(RU 2008 1017).
+Aggiornato dal n. II dell’O del DFI del 15 nov. 2006 (RU 2006 4967), dal n. I dell’O
+del DFI del 16 mar. 2007 (RU 2007 1067), dai n. II delle O del DFI del 7 mar. 2008
+(RU 2008 1017) e dell'11 mag. 2009, in vigore dal 25 mag. 2009 (RU 2009 2021).
 
 Bevande alcoliche
 
@@ -2300,11 +2307,10 @@ II. Limiti e condizioni di alcune pratiche enologiche
 1 L’aggiunta di mosto d’uva concentrato o di mosto d’uva concentrato rettificato non
 
 deve contribuire ad aumentare il volume iniziale di più dell’8 %.
-2 Dopo l’arricchimento, il tenore di alcol dei vini svizzeri con indicazione geografica
+2 Dopo l’arricchimento, l’aumento del tenore di alcol non deve tuttavia superare il
 
-tipica e dei vini svizzeri da tavola non deve superare il 12 % in volume per i vini
-bianchi e il 12,5 % in volume per i vini rosé e rossi. Il tenore di alcol può però essere
-aumentato al massimo del 2,5 % in volume.
+2,5 % in volume. Dopo l’arricchimento, il tenore di alcol dei vini svizzeri con indicazione geografica tipica e dei vini svizzeri da tavola non deve superare il 12 % in
+volume per i vini bianchi e il 12,5 % in volume per i vini rosé e rossi.
 3 L’arricchimento non è considerato un taglio.
 4 Ogni operazione d’arricchimento esclude il ricorso alle altre.
 
@@ -2490,12 +2496,12 @@ non rilevabile
 Bevande alcoliche
 
 817.022.110
-Allegato 655
+Allegato 658
 (art. 55 cpv. 1)
 
 Tenore alcolico minimo delle bevande spiritose
 
-55
+58
 
 a.
 
