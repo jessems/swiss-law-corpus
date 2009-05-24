@@ -4,8 +4,8 @@ sr: "817.022.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20080401-fr-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20090525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,9 @@ format: "pdf"
 Ordonnance du DFI
 sur l’addition de substances essentielles
 ou physiologiquement utiles aux denrées alimentaires
-du 23 novembre 2005 (Etat le 1er avril 2008)
+du 23 novembre 2005 (Etat le 25
+
+mai 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 18, al. 2, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -73,7 +75,7 @@ Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
 817.022.32
 Art. 4
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Surdosage
 
@@ -185,20 +187,27 @@ Les denrées alimentaires non conformes aux prescriptions énoncées dans la mod
 et étiquetées selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être remises
 au consommateur jusqu’à épuisement des stocks.
 
+Disposition transitoire de la modification du 27 avril 200912
+Les denrées alimentaires non conformes à la modification du 27 avril 2009 de la
+présente ordonnance peuvent être importées, fabriquées, étiquetées et remises au
+consommateur selon l’ancien droit jusqu’au 31 octobre 2012.
+
 10
 11
+12
 
 Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
 RO 2008 1049
+RO 2009 2305
 
 3
 
 817.022.32
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexe 112
-(art. 2, al. 1, art. 3)
+Annexe 113
+(art. 2, al. 1, et art. 3)
 
 Vitamines, sels minéraux et autres substances admis,
 apports journaliers recommandés pour les adultes
@@ -226,16 +235,16 @@ Acide pantothénique
 800 μg
 4,8 mg
 5 μg
-10 mg
-60 mg
-0,1 mg
+12 mg
+80 mg
+75 μg
+1,1 mg
 1,4 mg
-1,6 mg
-18 mg
-2 mg
+16 mg
+1,4 mg
 200 μg
-1 μg
-150 μg
+2,5 μg
+50 μg
 6 mg
 
 Sels minéraux
@@ -246,48 +255,69 @@ Magnésium
 Zinc
 Iode
 Sélénium
+Cuivre
+Manganèse
+Chrome
+Molybdène
+Fluorure
 
+800 mg
+700 mg
+14 mg
+375 mg
+10 mg
+150 μg
+55 μg
+1 mg
+2 mg
+40 μg
+50 μg
+3,5 mg
+
+13
+
+4
+
+Nouvelle teneur selon le ch. I de l'O de l'OFSP du 27 avril 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2305).
+
+Addition de substances essentielles ou physiologiquement utiles
+
+Substance
+
+Apport journalier
+recommandé aux adultes
+
+Potassium
+Chlorure
+
+2000
 800
-800
-14
-300
-15
-150
-50
 
 Autres substances
 Acides gras:
 Acide linoléique
-6,0
 Acide alpha-linolénique
-1,2
 Acides gras oméga-3
-1,7
-Acide eicosapentanoïque et acide docosa- 0,5
-hexanoïque réunis (EPA + DHA)
-12
-
-4
-
-mg
-mg
-mg
-mg
-mg
-μg
-μg
-
-g
-g
-g
-g
-
-Nouvelle teneur selon le ch. III al. 1 de l'O du DFI du 7 mars 2008 (RO 2008 1049).
-
-Addition de substances essentielles ou physiologiquement utiles
+Acide eicosapentanoïque et acide docosahexanoïque réunis (EPA + DHA)
 
 817.022.32
-Annexe 213
+
+mg
+mg
+
+6,0 g
+1,2 g
+1,7 g
+0,5 g
+
+5
+
+817.022.32
+
+Denrées alimentaires et objets usuels
+
+Annexe 214
 (art. 2, al. 2)
 
 Associations admises de vitamines, sels minéraux et
@@ -319,13 +349,16 @@ Niacine
 Acide nicotinique
 Nicotinamide
 
-13
+14
+
+6
 
 Nouvelle teneur selon le ch. III al. 1 de l'O du DFI du 7 mars 2008 (RO 2008 1049).
 
-5
+Addition de substances essentielles ou physiologiquement utiles
 
 817.022.32
+
 Acide pantothénique
 D-pantothénate de calcium
 D-pantothénate de sodium
@@ -361,13 +394,11 @@ Hydroxyde
 Oxyde
 Sulfate
 
-6
-
-Denrées alimentaires et divers objets usuels
-
-Addition de substances essentielles ou physiologiquement utiles
+7
 
 817.022.32
+
+Denrées alimentaires et objets usuels
 
 Magnésium
 Acétate
@@ -408,9 +439,12 @@ Oxyde
 Carbonate
 Sulfate
 
-7
+8
+
+Addition de substances essentielles ou physiologiquement utiles
 
 817.022.32
+
 Sélénium
 Sélénate de sodium
 Hydrogénosélénite de sodium
@@ -421,13 +455,11 @@ Huiles végétales
 Huiles de poisson
 Huiles d’algue
 
-8
-
-Denrées alimentaires et divers objets usuels
+9
 
 817.022.32
 
-Addition de substances essentielles ou physiologiquement utiles
+Denrées alimentaires et objets usuels
 
 Annexe 3
 (art. 3)
@@ -469,6 +501,9 @@ analogues
 50
 30
 10
+
+10
+
 30
 100
 40
@@ -487,13 +522,10 @@ analogues
 25
 300
 
-9
+Addition de substances essentielles ou physiologiquement utiles
 
 817.022.32
-
-Denrées alimentaires et divers objets usuels
-
-Annexe 414
+Annexe 415
 (art. 2, al. 3)
 
 Liste des denrées alimentaires ne pouvant faire l’objet d’une
@@ -501,9 +533,7 @@ addition de vitamines, de sels minéraux ou d’autres substances
 Les denrées alimentaires énumérées ci-après ne peuvent faire l’objet d’une addition
 de vitamines, de sels minéraux ou d’autres substances:
 
-14
-
-10
+15
 
 1.
 
@@ -514,3 +544,11 @@ fruits, légumes, viande, y compris volaille, et poisson;
 boissons titrant plus de 1,2 % en volume d’alcool.
 
 Introduite par le ch. III al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+
+11
+
+817.022.32
+
+12
+
+Denrées alimentaires et objets usuels

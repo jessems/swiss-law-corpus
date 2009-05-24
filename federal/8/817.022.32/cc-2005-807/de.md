@@ -4,8 +4,8 @@ sr: "817.022.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
 title: "Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20080401-de-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20090525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nützlicher Stoffe zu Lebensmitteln
 
 817.022.32
 
-vom 23. November 2005 (Stand am 1. April 2008)
+vom 23. November 2005 (Stand am 25. Mai 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 18 Absatz 2 der Lebensmittel- und
@@ -31,8 +31,7 @@ oder physiologisch nützlichen Stoffen wie Vitaminen, Mineralstoffen und sonstig
 Stoffen sowie deren Kennzeichnung und Anpreisung.2
 2 Für die Verwendung essenzieller oder physiologisch nützlicher Stoffe als Zusatz-
 
-stoffe gelten die Bestimmungen der Zusatzstoffverordnung vom 23. November
-20053.
+stoffe gelten die Bestimmungen der Zusatzstoffverordnung vom 23. November 20053.
 Art. 24
 
 Erlaubte und verbotene Zusätze
@@ -62,8 +61,8 @@ SR 817.02
 2
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1049).
 3
-[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007 (SR
-817.022.31).
+[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
+(SR 817.022.31).
 4
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1049).
 
@@ -123,7 +122,6 @@ Speisesalz/Kochsalz/Salz» oder «Speisesalz/Kochsalz/Salz fluoridiert» bezeich
 werden.9
 5 Bei Speisesalz sind folgende Hinweise zulässig:
 
-a.
 5
 6
 7
@@ -132,7 +130,6 @@ a.
 
 2
 
-bei jodiertem Speisesalz: «Genügende Jodversorgung verhindert Kropfbildung»;
 SR 817.022.21
 Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1049).
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1049).
@@ -141,12 +138,18 @@ Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1049).
 
 Zusatz essenzieller oder physiologisch nützlicher Stoffe
 
-b.
-Art. 7
-
 817.022.32
 
+a.
+
+bei jodiertem Speisesalz: «Genügende Jodversorgung verhindert Kropfbildung»;
+
+b.
+
 bei fluoridiertem Speisesalz: «Fluorid wirkt der Zahnkaries entgegen».
+
+Art. 7
+
 Bewilligung von Stoffen im Einzelfall
 
 1 Das Bundesamt für Gesundheit (BAG) kann auf Gesuch hin zusätzlich zu den in
@@ -176,11 +179,18 @@ entsprechen, dürfen noch bis zum 31. März 2010 nach bisherigem Recht eingefüh
 hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
 Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+Übergangsbestimmung zur Änderung vom 27. April 200912
+Lebensmittel, die den Bestimmungen gemäss der Änderung vom 27. April 2009
+dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Oktober 2012 nach
+bisherigem Recht eingeführt, hergestellt, gekennzeichnet und abgegeben werden.
+
 10
 11
+12
 
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1049).
 AS 2008 1049
+AS 2009 2305
 
 3
 
@@ -188,7 +198,7 @@ AS 2008 1049
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 112
+Anhang 113
 (Art. 2 Abs. 1 und Art. 3)
 
 Zulässige Vitamine, Mineralstoffe und sonstige Stoffe
@@ -217,16 +227,16 @@ Pantothensäure
 800 μg
 4,8 mg
 5 μg
-10 mg
-60 mg
-0,1 mg
+12 mg
+80 mg
+75 μg
+1,1 mg
 1,4 mg
-1,6 mg
-18 mg
-2 mg
+16 mg
+1,4 mg
 200 μg
-1 μg
-150 μg
+2,5 μg
+50 μg
 6 mg
 
 Mineralstoffe
@@ -237,32 +247,46 @@ Magnesium
 Zink
 Iod
 Selen
+Kupfer
+Mangan
+Chrom
+Molybdän
+Fluorid
 
+800 mg
+700 mg
+14 mg
+375 mg
+10 mg
+150 μg
+55 μg
+1 mg
+2 mg
+40 μg
+50 μg
+3,5 mg
+
+13
+
+4
+
+Fassung gemäss Ziff. I der V des BAG vom 27. April 2009, in Kraft seit 25. Mai 2009
+(AS 2009 2305).
+
+817.022.32
+
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
+
+Stoff
+
+Für Erwachsene
+empfohlene Tagesdosis
+
+Kalium
+Chlorid
+
+2000
 800
-800
-14
-300
-15
-150
-50
-
-mg
-mg
-mg
-mg
-mg
-μg
-μg
-
-6.0
-1.2
-1.7
-0.5
-
-g
-g
-g
-g
 
 Sonstige Stoffe
 Fettsäuren:
@@ -271,16 +295,22 @@ Alpha-Linolensäure
 Omega-3-Fettsäuren
 Summe von Eicosapentaensäure und
 Docosahexaensäure (EPA + DHA)
-12
 
-4
+mg
+mg
 
-Fassung gemäss Ziff. III Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1049).
+6,0 g
+1,2 g
+1,7 g
+0,5 g
 
-Zusatz essenzieller oder physiologisch nützlicher Stoffe
+5
 
 817.022.32
-Anhang 213
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 214
 (Art. 2 Abs. 2)
 
 Zulässige Verbindungen der Vitamine, Mineralstoffe
@@ -312,13 +342,16 @@ Niacin
 Nicotinsäure
 Nicotinamid
 
-13
+14
+
+6
 
 Fassung gemäss Ziff. III Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1049).
 
-5
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
 
 817.022.32
+
 Pantothensäure
 Kalzium-D-pantothenat
 Natrium-D-pantothenat
@@ -354,13 +387,11 @@ Hydroxid
 Oxid
 Sulfat
 
-6
-
-Lebensmittel und Gebrauchsgegenstände
-
-Zusatz essenzieller oder physiologisch nützlicher Stoffe
+7
 
 817.022.32
+
+Lebensmittel und Gebrauchsgegenstände
 
 Magnesium
 Acetat
@@ -401,9 +432,12 @@ Oxid
 Carbonat
 Sulfat
 
-7
+8
+
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
 
 817.022.32
+
 Selen
 Natriumselenat
 Natriumhydrogenselenit
@@ -415,13 +449,11 @@ Pflanzenöle
 Fischöle
 Algenöle
 
-8
-
-Lebensmittel und Gebrauchsgegenstände
+9
 
 817.022.32
 
-Zusatz essenzieller oder physiologisch nützlicher Stoffe
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 3
 
@@ -463,6 +495,9 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 50
 30
 10
+
+10
+
 30
 100
 40
@@ -481,13 +516,10 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 25
 300
 
-9
+Zusatz essenzieller oder physiologisch nützlicher Stoffe
 
 817.022.32
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 414
+Anhang 415
 (Art. 2 Abs. 3)
 
 Liste der Lebensmittel, denen keine Vitamine, Mineralstoffe
@@ -495,9 +527,7 @@ oder sonstige Stoffe zugesetzt werden dürfen
 Folgenden Lebensmitteln dürfen keine Vitamine, Mineralstoffe oder sonstige Stoffe
 zugesetzt werden:
 
-14
-
-10
+15
 
 1.
 
@@ -508,3 +538,11 @@ Obst, Gemüse, Fleisch einschliesslich Geflügel und Fisch;
 Getränken mit einem Alkoholgehalt von mehr als 1,2 % vol.
 
 Eingefügt durch Ziff. III Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1049).
+
+11
+
+817.022.32
+
+12
+
+Lebensmittel und Gebrauchsgegenstände
