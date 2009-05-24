@@ -4,8 +4,8 @@ sr: "817.022.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/801"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d'origine animale"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/801/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-801-20090101-fr-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/801/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-801-20090525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les denrées alimentaires d’origine animale
 
 817.022.108
 
-du 23 novembre 2005 (Etat le 1er janvier 2009)
+du 23 novembre 2005 (Etat le 25 mai 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -85,7 +85,7 @@ RS 817.024.1
 2.
 3.
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 des Carnivora (carnivores), sauf les ours terrestres,
 des Primates (singes et lémuriens),
@@ -193,9 +193,9 @@ rattachés aux os, y compris les tissus adipeux et les tissus conjonctifs qui y 
 Le diaphragme et les masséters en font partie; le cœur, la langue et les muscles de la
 tête (sauf les masséters), les articulations carpiennes et tarsiennes ainsi que la queue
 n’en font pas partie.
-6 Par viscères, on entend les organes des cavités thoracique, abdominale et pel-
+6 Par viscères, on entend les organes des cavités thoracique, abdominale et pelvien-
 
-vienne.
+ne.
 7 Les dispositions sur la viande s’appliquent par analogie au sang des animaux
 
 appartenant aux espèces animales visées à l’art. 2, let. a à e.
@@ -240,7 +240,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 2 Il est interdit d’utiliser les parties de carcasses visées aux art. 179d et 180c de
 l’ordonnance du 27 juin 1995 sur les épizooties8 pour fabriquer de la gélatine, du
@@ -405,11 +405,12 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depui
 2.
 3.
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 «viande» ou dénomination du morceau de viande conformément à
 l’usage professionnel,
-«préparation de viande» ou dénomination du morceau de viande conformément à l’usage professionnel, précédée du terme «préparation
+«préparation de viande» ou dénomination du morceau de viande
+conformément à l’usage professionnel, précédée du terme «préparation
 de»,
 «produit à base de viande» ou dénomination du morceau de viande
 conformément à l’usage professionnel, précédée du terme «produit à
@@ -422,18 +423,18 @@ l’al. 1, let. b, on indiquera la technologie de fabrication ou la nature du tr
 de viande, on doit indiquer en outre les ingrédients non carnés qui ne sont pas
 usuels.
 4 A la place de la dénomination spécifique visée à l’al. 1, on admet les dénominations suivantes à titre de dénomination spécifique uniquement pour les produits à
-base de viande cités ci-après: boudin, boudin à la crème, viande séchée des Grisons,
-cervelas, fromage d’Italie (paysan ou deli), saucisse à rôtir de veau, gendarme,
-saucisse au foie, saucisse de Lyon, mortadelle, lard cru, jambon cru, salami (Milano,
-Nostrano, Varzi), jambon (paysan, de derrière cuit, cuit à l’os, modèle), schüblig,
-saucisse à rôtir de porc, viande séchée du Tessin, viande séchée du Valais, saucisse
-de Vienne.14
+base de viande et les préparations de viande cités ci-après: boudin, boudin à la
+crème, viande séchée des Grisons, cervelas, fromage d’Italie (paysan ou deli), saucisse à rôtir de veau, gendarme, saucisse au foie, saucisse de Lyon, mortadelle, lard
+cru, jambon cru, salami (Milano, Nostrano, Varzi), jambon (paysan, de derrière cuit,
+cuit à l’os, modèle), schüblig, saucisse à rôtir de porc, viande séchée du Tessin,
+viande séchée du Valais, saucisse de Vienne.14
 5 La mention de l’espèce animale n’est pas nécessaire dans le cas des produits à base
 
-de viande composés exclusivement à base de viande de bœuf ou de porc ainsi que
-dans le cas des dénominations usuelles visées à l’al. 4. Si la dénomination spécifique
-mentionne l’une de ces deux espèces d’animaux, la part de viande de l’espèce mentionnée doit être supérieure à 50 % de la masse de la viande incorporée dans le
-produit.15
+de viande et des préparations de viande composés exclusivement de viande de bœuf
+ou de porc ainsi que dans le cas des dénominations usuelles visées à l’al. 4.15 Si la
+dénomination spécifique mentionne l’une de ces deux espèces d’animaux, la part de
+viande de l’espèce mentionnée doit être supérieure à 50 % de la masse de la viande
+incorporée dans le produit.16
 Art. 9
 
 Indications complémentaires
@@ -441,6 +442,7 @@ Indications complémentaires
 1 Les ingrédients carnés des préparations de viande et des produits à base de viande
 
 doivent être indiqués comme suit dans la liste des ingrédients:
+a.
 
 14
 15
@@ -449,32 +451,30 @@ doivent être indiqués comme suit dans la liste des ingrédients:
 
 6
 
-a.
-
-muscles squelettiques: «viande de …16»; lorsque les limites maximales
+muscles squelettiques: «viande de …17»; lorsque les limites maximales
 fixées à l’annexe 1 pour la teneur en tissus adipeux et en tissus conjonctifs
 sont dépassées et que tous les autres critères visés à l’art. 3, al. 5, sont respectés, la teneur en viande musculaire doit être ajustée à la baisse et la liste
 des ingrédients doit mentionner la présence de tissus adipeux ou de tissus
 conjonctifs;
-
-b.
-
-viscères (organes): «… (indication de l’organe) de …17»;
-
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2019).
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2019).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Indication de l’espèce animale.
 Indication de l’espèce animale.
 
 Denrées alimentaires d'origine animale
 
 817.022.108
 
+b.
+
+viscères (organes): «… (indication de l’organe) de …18»;
+
 c.
 
-tissu adipeux: «graisse de …18»;
+tissu adipeux: «graisse de …19»;
 
 d.
 
@@ -483,7 +483,7 @@ l’espèce animale;
 
 e.
 
-viande séparée mécaniquement: «viande séparée mécaniquement de …19».
+viande séparée mécaniquement: «viande séparée mécaniquement de …20».
 
 2 Les estomacs, les vessies et les boyaux traités doivent être déclarés avec la mention
 
@@ -519,14 +519,22 @@ la viande de volaille ou de cheval hachée;
 
 d.
 
-les préparations de viande contenant de la viande séparée mécaniquement. 20
+les préparations de viande contenant de la viande séparée mécaniquement. 21
 
 5 Les emballages et les conditionnements qui contiennent de la viande, des prépara-
 
 tions de viande ou des produits à base de viande et qui ne sont pas destinés à être
 remis au consommateur doivent être datés conformément aux art. 12 et 14 de
-l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)21. La date de durée de conservation minimale ou la date
+l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires (OEDAl)22. La date de durée de conservation minimale ou la date
 limite de consommation peuvent être remplacées:
+
+18
+19
+20
+21
+22
+23
+
 a.
 
 pour la viande: par la date du conditionnement;
@@ -534,20 +542,9 @@ pour la viande: par la date du conditionnement;
 b.
 
 pour les préparations de viande ou les produits à base de viande: par la date
-de fabrication.22
+de fabrication.23
 
-6 S’agissant de viande et de produits à base de viande, le fumage, l’assaisonnement,
-
-la marinade et l’enrobage avec de la chapelure ne sont pas considérés comme un
-traitement suffisant ou une transformation suffisante au sens de l’art. 15, al. 3,
-OEDAl.
-
-18
-19
-20
-21
-22
-
+Indication de l’espèce animale.
 Indication de l’espèce animale.
 Indication de l’espèce animale.
 Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
@@ -560,8 +557,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
+6 S’agissant de viande et de produits à base de viande, le fumage, l’assaisonnement,
+
+la marinade et l’enrobage avec de la chapelure ne sont pas considérés comme un
+traitement suffisant ou une transformation suffisante au sens de l’art. 15, al. 3,
+OEDAl.
 7 Les emballages et les conditionnements de viande hachée doivent porter les men-
 
 tions suivantes conformément à l’annexe 1a:
@@ -571,17 +573,17 @@ a.
 
 b.
 
-«rapport tissu conjonctif sur protéines de viande inférieur à …».23
+«rapport tissu conjonctif sur protéines de viande inférieur à …».24
 
 8 Des mesures appropriées permettent de garantir que la viande au sens de l’art. 31,
 
 al. 2, let. b, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux
-et le contrôle des viandes24, n’ayant pas subi d’examen de recherche des trichines,
+et le contrôle des viandes25, n’ayant pas subi d’examen de recherche des trichines,
 ainsi que les préparations de viande ou les produits à base de viande qui en sont
 issus est uniquement destinée au marché suisse. Lors de la remise au consommateur,
 leurs emballages et conditionnements doivent être munis d’une marque de forme
 carrée sur laquelle figure la mention «seulement CH». Les produits à base de viande
-disponibles à la vente en libre-service doivent également être marqués de la sorte.25
+disponibles à la vente en libre-service doivent également être marqués de la sorte.26
 9 Les emballages et les conditionnements de viande hachée et des préparations de
 
 viande, ainsi que ceux des produits à base de viande de volaille doivent être munis
@@ -594,13 +596,13 @@ sont destinés à être consommés cuits;
 b.
 
 remplissent les critères microbiologiques pour la Salmonella spp. selon
-l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène26, et
+l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène27, et
 
 c.
 
-sont uniquement destinés au marché suisse.27
+sont uniquement destinés au marché suisse.28
 
-Section 728
+Section 729
 
 Restrictions à l’exportation
 
@@ -608,16 +610,33 @@ Art. 9a
 La viande, les préparations de viande et les produits à base de viande qui sont
 étiquetés selon l’art. 9, al. 8 et 9, ne peuvent être exportés vers les pays suivants:
 
-23
 24
 25
-
 26
-27
 
+27
 28
 
+29
+
 8
+
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4949).
+RS 817.190
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4949). Nouvelle teneur
+selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6037) .
+RS 817.024.1
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4949). Nouvelle teneur
+selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6037) .
+Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4949).
+
+Denrées alimentaires d'origine animale
+
+817.022.108
 
 a.
 
@@ -634,21 +653,6 @@ Canada;
 d.
 
 Chili;
-
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4949).
-RS 817.190
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4949). Nouvelle teneur
-selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6037) .
-RS 817.024.1
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4949). Nouvelle teneur
-selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6037) .
-Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4949).
-
-Denrées alimentaires d'origine animale
 
 e.
 
@@ -668,11 +672,9 @@ Section 1
 Produits transformés à base de viande
 Gélatine
 
-Art. 1029
+Art. 1030
 
 Définition
-
-817.022.108
 
 La gélatine est une protéine naturelle et soluble, gélifiant ou non, obtenue par hydrolyse partielle du collagène produit à partir des peaux, tendons, nerfs et os d’animaux.
 Art. 11
@@ -685,7 +687,7 @@ a.
 
 d’os;
 
-b.30
+b.31
 
 de peaux et pelages de ruminants de rente;
 
@@ -726,9 +728,8 @@ denrées alimentaires ou qui ont fait l’objet d’une opération de tannage, e
 4 La gélatine alimentaire doit présenter une teneur en protéines égale ou supérieure à
 
 84 % masse.
-
-29
 30
+31
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4949).
@@ -739,13 +740,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Section 2
 
 Collagène
 
-Art. 1231
+Art. 1232
 
 Définition
 
@@ -758,7 +759,7 @@ Exigences
 1 Le collagène destiné à être utilisé dans des denrées alimentaires ne peut être pro-
 
 duit qu’à partir des matières premières suivantes:
-a.32 de peaux et de pelages de ruminants de rente;
+a.33 de peaux et de pelages de ruminants de rente;
 b.
 
 de peaux et d’os de porc;
@@ -785,27 +786,15 @@ Section 3
 
 Etiquetage
 
-Art. 14
-1 La gélatine alimentaire qui est obtenue à partir de matières premières provenant du
-porc doit être dénommée «gélatine alimentaire» ou «gélatine». La gélatine alimentaire qui n’est pas obtenue exclusivement à partir de matières premières d’origine
-porcine doit porter le nom de l’espèce animale mise en œuvre (p.ex. «gélatine alimentaire de bœuf»).
-2 La gélatine et le collagène destinés à la consommation doivent être pourvus selon
-les cas de la mention «Gélatine propre à la consommation humaine» ou «Collagène
-propre à la consommation humaine» ainsi que de la mention de la date de fabrication.
+Art. 1434
+1 Les conditionnements
 
-31
-32
+et les emballages de gélatine doivent porter la mention
+«Gélatine alimentaire» et la date de durée de conservation minimale.
 
-10
+2 Le collagène destiné à la consommation doit porter la mention «Collagène propre à
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-
-Denrées alimentaires d'origine animale
-
-817.022.108
+la consommation humaine» et la date de fabrication.
 
 Chapitre 4
 Mollusques bivalves vivants, échinodermes vivants, tuniciers vivants
@@ -817,6 +806,23 @@ Mollusques bivalves vivants
 1 Les mollusques bivalves sont des mollusques lamellibranches qui se nourrissent,
 
 par filtration de l’eau, de petits organismes vivants.
+32
+33
+34
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2019).
+
+Denrées alimentaires d'origine animale
+
+817.022.108
+
 2 Les mollusques bivalves vivants doivent posséder les caractéristiques de fraîcheur
 
 et de viabilité suivantes:
@@ -839,15 +845,15 @@ doivent être fermés jusqu’à leur remise au consommateur.
 
 4 Les huîtres doivent être conditionnées ou emballées valve creuse en dessous.
 
-Art. 1633
+Art. 1635
 Art. 17
 
-Etiquetage34
+Etiquetage36
 
 1 Les mollusques bivalves vivants, les échinodermes vivants, les tuniciers vivants et
+
 les gastéropodes marins vivants doivent porter une étiquette et une marque d’identification indélébiles. L’étiquette doit mentionner, outre la marque d’identification,
 les indications suivantes:
-
 a.
 
 l’espèce animale (nom commun et nom scientifique);
@@ -861,22 +867,9 @@ la date du conditionnement (composée au moins du jour et du mois).
 «Ces animaux doivent être vivants au moment de l’achat».
 3 Les étiquettes fixées aux emballages et conditionnements de mollusques bivalves
 
-vivants qui ne sont pas conditionnés en colis unitaires remis directement au consommateur doivent être conservées au moins 60 jours par le détaillant après le
+vivants qui ne sont pas conditionnés en colis unitaires remis directement au
+consommateur doivent être conservées au moins 60 jours par le détaillant après le
 fractionnement du contenu du lot.
-
-33
-34
-
-Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
-(RO 2008 6037) .
-Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6037) .
-
-11
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
 
 Chapitre 5
 
@@ -888,6 +881,9 @@ Définitions
 
 1 Par produits de la pêche, on entend:
 
+35
+36
+
 a.
 
 tous les animaux marins ou d’eau douce sauvages ou d’élevage: en sont
@@ -897,6 +893,17 @@ b.
 
 toutes les formes et les parties comestibles de ces animaux, ainsi que tous les
 produits comestibles qui en sont dérivés.
+
+Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6037) .
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6037) .
+
+11
+
+817.022.108
+
+Denrées alimentaires et objets usuels
 
 2 Par produit frais de la pêche, on entend tout produit de la pêche non transformé,
 
@@ -909,7 +916,7 @@ qui a subi une opération modifiant son intégrité anatomique, telle que l’é
 l’étêtage, le tranchage, le filetage ou le hachage.
 4 Par produit transformé de la pêche, on entend tout produit de la pêche obtenu à
 
-partir de produits de la pêche frais, préparés ou transformés, et d’autres ingrédients.
+partir de produits de la pêche frais, préparés ou transformés. 37
 Art. 19
 
 Dénomination spécifique
@@ -920,12 +927,12 @@ a.
 
 la mention de l’espèce animale;
 
-b. 35 la dénomination «produit de la pêche» ou la dénomination conformément à
+b. 38 la dénomination «produit de la pêche» ou la dénomination conformément à
 l’usage professionnel.
 2 Dans la dénomination spécifique des produits de la pêche, on doit indiquer en sus
 
-les ingrédients autres que le poisson qui ne sont pas usuels.36
-Art. 2037
+les ingrédients autres que le poisson qui ne sont pas usuels.39
+Art. 2040
 
 Indications complémentaires et emballage
 
@@ -934,32 +941,41 @@ Indications complémentaires et emballage
 la méthode de production (capture en mer ou en eaux intérieures ou élevage). Cette
 exigence ne s’applique pas aux petites quantités de produits remis directement aux
 consommateurs soit par des pêcheurs, soit par des producteurs d’aquacultures.
+2 Les produits de la pêche traités conformément à l’art. 42 de l’ordonnance du DFI
 
-35
-36
+du 23 novembre 2005 sur l’hygiène41 doivent être accompagnés, lors de leur mise
+sur le marché, d’une attestation du fabricant indiquant le type de traitement auquel
+ils ont été soumis. La remise directe au consommateur fait exception.
+3 Les produits de la pêche frais, préparés, congelés ou transformés issus de la famille
+
+des Gempylidae, notamment Ruvettus pretiosus et Lepidocybium flavobrunneum, ne
+peuvent être mis sur le marché que conditionnés ou emballés.42 Leur étiquetage doit:
+
 37
+38
+39
+40
+41
+42
 
 12
 
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2019).
 Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6037) .
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4949).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009). Voir aussi
 les disp. trans. de cette modification à la fin du présent texte.
+RS 817.024.1
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2019).
 
 Denrées alimentaires d'origine animale
 
 817.022.108
 
-2 Les produits de la pêche traités conformément à l’art. 42 de l’ordonnance du DFI
-
-du 23 novembre 2005 sur l’hygiène38 doivent être accompagnés, lors de leur mise
-sur le marché, d’une attestation du fabricant indiquant le type de traitement auquel
-ils ont été soumis. La remise directe au consommateur fait exception.
-3 Les produits de la pêche de la famille des Gempylidae, notamment Ruvettus pretio-
-
-sus et Lepidocybium flavobrunneum, ne peuvent être mis sur le marché que conditionnés ou emballés. Leur étiquetage doit:
 a.
 
 indiquer les méthodes de préparation et/ou de cuisson;
@@ -984,19 +1000,13 @@ toxines paralysantes des muscles ne doivent pas être mis sur le marché.
 
 dermes, de tuniciers et de gastéropodes marins, dans la mesure où ils satisfont aux
 exigences du Règlement (CE) n° 853/2004 du Parlement européen et du Conseil du
-29 avril 2004 fixant les règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale39.
+29 avril 2004 fixant les règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale43.
 3 Les produits de la pêche non transformés appartenant aux catégories d’espèces
 
 mentionnées ci-après sont considérés comme impropres à la consommation humaine
 lorsque l’évaluation organoleptique suscite un doute sur leur fraîcheur et que le
 contrôle chimique montre que les limites en azote basique volatil total (ABVT) sont
 dépassées:
-
-38
-39
-
-40
-
 a.
 
 Sebastes spp., Helicolenus dactylopterus, Sebastichthys capensis;
@@ -1009,20 +1019,7 @@ Hippoglossus spp.);
 c.
 
 Salmo salar, espèces appartenant à la famille des Merluciidae et espèces
-appartenant à la famille des Gadidae.40
-
-RS 817.024.1
-J. O. L 226 du 25.06.2004, p. 22–82. Ce règlement peut être consulté à l’Office fédéral de
-la santé publique, demandé à l’OFCL, Vente des publications fédérales, 3003 Berne, ou
-téléchargé à l’adresse http://www.europa.eu.int/eurolex/fr/index.html.
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4949).
-
-13
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
+appartenant à la famille des Gadidae.44
 
 Chapitre 6
 
@@ -1034,6 +1031,11 @@ Espèces d’escargots admises
 
 Sont admis comme des denrées alimentaires les gastéropodes terrestres des espèces
 suivantes:
+
+43
+
+44
+
 a.
 
 Helix pomatia Linné;
@@ -1050,7 +1052,18 @@ d.
 
 de la famille des achatinidés.
 
+J. O. L 226 du 25.06.2004, p. 22–82. Ce règlement peut être consulté à l’Office fédéral de
+la santé publique, demandé à l’OFCL, Vente des publications fédérales, 3003 Berne, ou
+téléchargé à l’adresse http://www.europa.eu.int/eurolex/fr/index.html.
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4949).
+
+13
+
+817.022.108
 Art. 23
+
+Denrées alimentaires et objets usuels
 
 Cuisses de grenouille
 
@@ -1060,7 +1073,7 @@ Rana (famille des ranidés).
 2 Elles doivent être sectionnées transversalement en arrière des membres antérieurs,
 
 éviscérées et dépouillées.
-Art. 2441
+Art. 2445
 
 Dénomination spécifique
 
@@ -1085,26 +1098,13 @@ Définitions et principes
 Art. 26
 1 Le lait est le produit de la traite complète d’une ou de plusieurs vaches régulière-
 
-ment traites.42
+ment traites.46
 2 Le lait cru est un lait qui n’a pas été chauffé à plus de 40 °C ni soumis à un traite-
 
 ment d’effet équivalent.
-41
-42
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6037) .
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-
-Denrées alimentaires d'origine animale
-
-817.022.108
-
 3 Le lait est réputé prêt à la consommation s’il a été soumis à un traitement au sens
-de l’art. 49 de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène43.
+
+de l’art. 49 de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène47.
 
 Section 2
 
@@ -1118,14 +1118,31 @@ Catégories de teneurs en matière grasse admises pour le lait prêt
 1 La teneur en matière grasse du lait prêt à la consommation doit répondre aux
 
 exigences suivantes:
+
+45
+46
+47
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6037) .
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+RS 817.024.1
+
+Denrées alimentaires d'origine animale
+
 a.
+
+817.022.108
 
 Le lait entier doit avoir une teneur en matière grasse de 35 g au minimum
 par kilogramme. Cette teneur ne doit pas être modifiée ni par adjonction ou
 prélèvement de matières grasses lactiques, ni par mélange avec du lait dont
 la teneur en matière grasse a été modifiée.
 
-abis.44 le lait entier standardisé doit avoir une teneur en matière grasse de 35 g au
+abis.48 le lait entier standardisé doit avoir une teneur en matière grasse de 35 g au
 minimum, mais inférieure à 50 g par kilogramme.
 b.
 
@@ -1157,10 +1174,6 @@ Art. 28
 Lait entier
 
 Le lait entier doit:
-
-43
-44
-
 a.
 
 pour une teneur en matière grasse de 35 g par kilogramme et à une température de 20 °C, avoir une masse supérieure ou égale à 1028 g par litre ou une
@@ -1172,15 +1185,7 @@ b.
 pour une teneur en matière grasse de 35 g par kilogramme, contenir au
 minimum 28 g de protéines par kilogramme, ou une concentration correspondante s’il s’agit d’un lait d’une teneur en matière grasse différente;
 
-RS 817.024.1
-Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-
-15
-
-817.022.108
 c.
-
-Denrées alimentaires et divers objets usuels
 
 pour une teneur en matière grasse de 35 g par kilogramme, avoir une teneur
 en matière sèche non grasse supérieure ou égale à 85 g par kilogramme, ou
@@ -1194,6 +1199,17 @@ Modifications admises de la composition du lait
 1 Le lait prêt à la consommation peut être enrichi de substances essentielles ou
 
 physiologiquement utiles au sens de l’art. 18 ODAlOUs; est excepté le lait entier.
+
+48
+
+Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+
+15
+
+817.022.108
+
+Denrées alimentaires et objets usuels
+
 2 Le lait enrichi en protéines doit avoir une teneur en protéines lactiques égale ou
 
 supérieure à 38 g par kilogramme. Le lait ne peut être enrichi qu’avec des protéines
@@ -1207,7 +1223,7 @@ Section 3
 
 Etiquetage
 
-Art. 3045
+Art. 3049
 
 Dénominations spécifiques du lait prêt à la consommation
 
@@ -1217,23 +1233,15 @@ l’art. 27, al. 1.
 2 Le lait entier au sens de l’art. 27, al. 1, let. a, peut en plus porter une mention telle
 
 que «teneur naturelle en matières grasses».
-Art. 3146
+Art. 3150
 
 Indications complémentaires pour le lait prêt
 à la consommation
-1 Pour le lait prêt à la consommation, les indications requises à l’art. 2 OEDAl47
+1 Pour le lait prêt à la consommation, les indications requises à l’art. 2 OEDAl51
 doivent être complétées par les mentions suivantes:
-
-45
-46
-47
-
-16
-
 a.
 
-la nature du traitement; les abréviations du type «Past», «Pasteurisation
-haute», «UHT» ou «stérilisé» sont admises;
+la nature du traitement; les abréviations du type «Past», «Pasteurisation haute», «UHT» ou «stérilisé» sont admises;
 
 b.
 
@@ -1254,31 +1262,39 @@ e.
 
 l’indication «Conserver à l’abri de la lumière» pour le lait pasteurisé et le lait
 pasteurisé à haute température;
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-RS 817.022.21
-
-Denrées alimentaires d'origine animale
 
 f.
-
-817.022.108
 
 l’indication «homogénéisé» lorsque le lait a été soumis à une homogénéisation.
 
 2 L’indication mentionnée à la let. b doit être mentionnée à proximité de la dénomi-
 
 nation spécifique.
+
+49
+50
+51
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+RS 817.022.21
+
+Denrées alimentaires d'origine animale
+
 Art. 32
+
+817.022.108
 
 Indications complémentaires pour le lait cru
 
-1 Lorsque le lait cru est remis préemballé, les indications requises à l’art. 2 OEDAl48
+1 Lorsque le lait cru est remis préemballé, les indications requises à l’art. 2 OEDAl52
 
 doivent être complétées par les mentions suivantes:
-a.49 par l’indication de la température de stockage;
-b.50 l’indication qu’il s’agit de lait cru qui doit être porté à une température supérieure ou égale à 70 °C avant d’être consommé;
-c.51 par l’indication «Conserver à l’abri de la lumière».
+a.53 par l’indication de la température de stockage;
+b.54 l’indication qu’il s’agit de lait cru qui doit être porté à une température supérieure ou égale à 70 °C avant d’être consommé;
+c.55 par l’indication «Conserver à l’abri de la lumière».
 2 Si le lait cru est présenté à la vente en vrac, le détaillant est tenu d’informer les
 
 consommateurs sur le fait que le lait cru n’est pas prêt à être consommé et doit être
@@ -1301,18 +1317,30 @@ transformation ultérieure de produits laitiers et qui peuvent contenir des ingr
 et des additifs spécifiques selon les processus de transformation et les produits.
 2 Les dispositions propres à chaque produit sont réservées.
 
-Art. 3452
+Art. 3456
 
 Produits laitiers contenant des ingrédients non lactés
 
 Les produits laitiers peuvent contenir au maximum 300 g d’ingrédients non lactés
 par kilogramme. Les ingrédients non lactés ne doivent pas servir à remplacer fonctionnellement tout ou partie des composants du lait.
+Art. 35
 
-48
-49
-50
-51
+Etiquetage
+
+1 Pour les produits laitiers, les indications requises à l’art. 2 OEDAl57 doivent être
+
+complétées par les mentions suivantes:
+a.
+
 52
+53
+54
+55
+56
+57
+
+la teneur en matière grasse en grammes par kilogramme, en grammes par
+100 grammes ou en pour-cent («%») de la partie lactique;
 
 RS 817.022.21
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -1322,41 +1350,31 @@ Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1e
 (RO 2006 4949).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4949).
+RS 817.022.21
 
 17
 
 817.022.108
-Art. 35
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Etiquetage
-
-1 Pour les produits laitiers, les indications requises à l’art. 2 OEDAl53 doivent être
-
-complétées par les mentions suivantes:
-a.
-
-la teneur en matière grasse en grammes par kilogramme, en grammes par
-100 grammes ou en pour-cent («%») de la partie lactique;
-
-b.54 en cas de conservation sous réfrigération: l’indication de la température;
+b.58 en cas de conservation sous réfrigération: l’indication de la température;
 c.
 
 la nature du traitement par la chaleur.
 
 2 Les règles d’étiquetage propres à chaque produit sont réservées.
-3 Dans le cas des produits n’excédant pas 20 g par unité et conditionnés en embal-
+3 Dans le cas des produits n’excédant pas 20 g par unité et conditionnés en emballa-
 
-lage multiple, les indications visées aux al. 1 et 2 ainsi qu’à l’art. 2, al. 1, OEDAl
+ge multiple, les indications visées aux al. 1 et 2 ainsi qu’à l’art. 2, al. 1, OEDAl
 peuvent figurer sur l’emballage multiple. Sont exceptées les indications visées à
 l’art. 2, al. 1, let. a, n et o, OEDAl.
 4 Les produits laitiers fabriqués à partir de lait cru visé à l’art. 26, al. 2, et dont le
-processus de production ne comporte pas de traitement par la chaleur ni de traitement physique ou chimique, doivent être déclarés «au lait cru».55
+processus de production ne comporte pas de traitement par la chaleur ni de traitement physique ou chimique, doivent être déclarés «au lait cru».59
 5 La mention des microorganismes spécifiques utilisés lors de la fabrication n’est
 
 admise que si leur concentration dans le produit fini est d’au moins 1 million
-d’unités formant colonie (UFC) par gramme.56
+d’unités formant colonie (UFC) par gramme.60
 
 Section 2
 
@@ -1378,26 +1396,6 @@ comme le séré, la mozzarella, le cottage cheese, le caillé de fromage frais, 
 
 avoir été affiné durant un temps déterminé dans des conditions définies; sont notamment réputés tels les fromages à croûte fleurie, à croûte lavée, à croûte sèche ou
 affinés sans croûte.
-
-53
-54
-55
-56
-
-18
-
-RS 817.022.21
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-
-817.022.108
-
-Denrées alimentaires d'origine animale
-
 4 Outre les substances visées à l’art. 37, seuls les composants du lait peuvent être
 ajoutés lors de la fabrication du fromage affiné.
 
@@ -1409,8 +1407,24 @@ Auxiliaires technologiques et procédés
 
 a.
 
+58
+59
+60
+
+18
+
 les cultures inoffensives de bactéries lactiques et de bactéries aromatisantes
 (y compris les cultures spéciales), les levures et les moisissures;
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+
+817.022.108
+
+Denrées alimentaires d'origine animale
 
 b.
 
@@ -1421,7 +1435,7 @@ les auxiliaires technologiques (art. 16 ODAlOUs) et le sel comestible.
 a.
 
 le traitement avec des spiritueux au sens des art. 57 à 77 de l’ordonnance du
-DFI du 23 novembre 2005 sur les boissons alcoolisées57, ainsi qu’avec du
+DFI du 23 novembre 2005 sur les boissons alcoolisées61, ainsi qu’avec du
 vin, du cidre ou du vinaigre;
 
 b.
@@ -1487,19 +1501,17 @@ moins de 150 g/kg.
 (tefd), les catégories de consistance suivantes:
 a.
 
-57
-58
-59
-
 à pâte extra-dure
 
 jusqu’à 500 g/kg;
 
-b.58 à pâte dure
+b.62
+
+à pâte dure
 
 de plus de 500 et jusqu’à 540 g/kg;
 
-c.59 à pâte mi-dure
+c.63 à pâte mi-dure
 
 de plus de 540 et jusqu’à 650 g/kg;
 
@@ -1508,6 +1520,15 @@ d.
 plus de 650 g/kg.
 
 à pâte molle
+
+3 Pour le fromage non affiné (fromage frais), la tefd ne doit pas dépasser 880 g/kg.
+
+Pour le caillé de fromage frais, elle doit être supérieure à 880 g/kg, mais ne pas
+dépasser 890 g/kg.
+
+61
+62
+63
 
 RS 817.022.110
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -1518,19 +1539,14 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 19
 
 817.022.108
+Art. 3964
 
-Denrées alimentaires et divers objets usuels
-
-3 Pour le fromage non affiné (fromage frais), la tefd ne doit pas dépasser 880 g/kg.
-
-Pour le caillé de fromage frais, elle doit être supérieure à 880 g/kg, mais ne pas
-dépasser 890 g/kg.
-Art. 3960
+Denrées alimentaires et objets usuels
 
 Exigences s’appliquant aux fromages avec appellation d’origine
 ou indication géographique protégée
 
-Les fromages enregistrés sous une appellation d’origine ou une indication géographique protégée au sens de l’ordonnance du 28 mai 1997 sur les AOP et les IGP61
+Les fromages enregistrés sous une appellation d’origine ou une indication géographique protégée au sens de l’ordonnance du 28 mai 1997 sur les AOP et les IGP65
 sont en outre soumis aux prescriptions spécifiques du cahier des charges déposé.
 Art. 40
 
@@ -1540,29 +1556,31 @@ Etiquetage
 
 dénomination de fromage. Sont considérées comme telles les appellations d’origine,
 les indications de provenance de même que les désignations de provenance.
-2 ...62
+2 ...66
 2bis Toute désignation de provenance doit être accompagnée de la dénomination
-spécifique «fromage».63
+spécifique «fromage».67
 3 Les fromages portant une dénomination de fantaisie ou une dénomination non
 
 protégée doivent porter la dénomination spécifique «fromage».
-4 Les indications requises par l’art. 2 OEDAl64 doivent être complétées par les
+4 Les indications requises par l’art. 2 OEDAl68 doivent être complétées par les
 
 mentions suivantes:
 a.
 
 par les ingrédients ou les procédés ayant servi à conférer une certaine sapidité: épices, herbes aromatiques, fumage, spiritueux ou autres ingrédients;
 
-b.65 en cas d’utilisation de babeurre, le pourcentage de babeurre en pour-cent
+b.69 en cas d’utilisation de babeurre, le pourcentage de babeurre en pour-cent
 masse;
 
-60
-61
-62
-63
 64
 65
 66
+67
+68
+69
+70
+71
+72
 
 20
 
@@ -1573,7 +1591,16 @@ al. 2 (à pâte dure, mi-dure, etc.);
 
 d.
 
-...66
+...70
+
+e.71
+
+l’indication «au lait cru» si du lait utilisé pour la fabrication du fromage
+répond à la définition du lait cru au sens de l’art. 26, al. 2, et que le processus de fabrication ne comporte pas de traitement par la chaleur ni de traitement physique ou chimique;
+
+f.
+
+...72
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6037).
@@ -1586,29 +1613,26 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 1er janv. 2007 (RO 2006 4949).
 Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009). Voir aussi
+les disp. trans. de cette modification à la fin du présent texte.
+Abrogée par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
 
 Denrées alimentaires d'origine animale
 
 817.022.108
 
-e.67 l’indication «au lait cru» si du lait utilisé pour la fabrication du fromage
-répond à la définition du lait cru au sens de l’art. 26, al. 2, et que le processus de fabrication ne comporte pas de traitement par la chaleur ni de traitement physique ou chimique;
-f.
-
-...68
-
 5 L’indication «à base de lait thermisé» peut être utilisée si le lait utilisé pour la
 
 fabrication du fromage a été chauffé à une température supérieure à 40 °C et inférieure à 72 °C pendant au moins 15 secondes et qu’il présente une réaction positive
-au test de la phosphatase. 69
+au test de la phosphatase. 73
 5bis L’indication «pasteurisé» ou «à base de lait pasteurisé» peut être utilisée si, à un
 moment donné du processus de la fabrication, le lait ou la masse mise en œuvre pour
 la fabrication du fromage a subi une pasteurisation au sens de l’art. 49, al. 1, let. a,
-de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène70.71
+de l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène74.75
 5ter Par dérogation à l’al. 4, let. e, si la totalité du lait utilisé pour la fabrication du
 
 fromage est du lait cru au sens de l’art. 26, al. 2, on peut le mentionner de manière
-appropriée.72
+appropriée.76
 6 En lieu et place de la mention de la teneur en matière grasse requise par l’art. 35,
 
 al. 1, let. a, on mentionnera la catégorie de la teneur en matière grasse visée à
@@ -1621,7 +1645,7 @@ Les substances admises pour l’estampillage des fromages sont les suivantes:
 a.
 
 les additifs admis pour la coloration des denrées alimentaires conformément
-à l’ordonnance du 23 novembre 2005 sur les additifs73;
+à l’ordonnance du 23 novembre 2005 sur les additifs77;
 
 b.
 
@@ -1637,20 +1661,27 @@ Fromage râpé et mélanges de fromage
 
 1 Le fromage râpé et les mélanges de fromage pour la fondue, la quiche au fromage
 
-et autres produits similaires ne peuvent contenir que du fromage.74
+et autres produits similaires ne peuvent contenir que du fromage.78
 2 Il est interdit de râper la croûte de fromage et de l’incorporer au mélange.
-67
-68
-69
-70
-71
-72
+
+Section 3
+
+Produits à base de fromage
+
+Art. 43
+
+Préparations au fromage
+
+1 Les préparations au fromage sont des produits à base de fromage, additionnés
+
+d’ingrédients.
 73
 74
+75
+76
+77
+78
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009). Voir aussi
-les disp. trans. de cette modification à la fin du présent texte.
-Abrogée par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
 Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6037) .
 RS 817.024.1
@@ -1666,19 +1697,8 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Section 3
-
-Produits à base de fromage
-
-Art. 43
-
-Préparations au fromage
-
-1 Les préparations au fromage sont des produits à base de fromage, additionnés
-
-d’ingrédients.
 2 La part de fromage doit être supérieure à 500 g par kilogramme.
 
 Art. 44
@@ -1759,6 +1779,12 @@ de l’eau potable.
 3 L’extrait sec (ES) du produit fini doit provenir à raison d’au moins 750 g par
 
 kilogramme de l’extrait sec du fromage.
+4 La teneur en matière grasse de l’extrait sec (MG/ES) doit correspondre à celle de la
+
+variété de fromage citée dans la dénomination.
+5 Suivant la teneur en matière grasse de l’extrait sec (MG/ES), l’extrait sec doit avoir
+
+la teneur suivante:
 
 22
 
@@ -1766,12 +1792,6 @@ kilogramme de l’extrait sec du fromage.
 
 Denrées alimentaires d'origine animale
 
-4 La teneur en matière grasse de l’extrait sec (MG/ES) doit correspondre à celle de la
-
-variété de fromage citée dans la dénomination.
-5 Suivant la teneur en matière grasse de l’extrait sec (MG/ES), l’extrait sec doit avoir
-
-la teneur suivante:
 Catégorie selon la teneur
 en matière grasse
 
@@ -1879,15 +1899,25 @@ a.
 si la dénomination spécifique comprend une appellation d’origine, seul le
 fromage en question peut être utilisé pour la fonte;
 
-b.75 si la dénomination spécifique comprend une indication de provenance, le
+b.79 si la dénomination spécifique comprend une indication de provenance, le
 mélange utilisé pour la fonte doit contenir au moins 750 g par kilogramme
 de la variété citée. Le reste du fromage doit être comparable;
 c.
 
-75
-
 pour toute autre dénomination de fromage, le mélange utilisé pour la fonte
 doit contenir par kilogramme plus de 500 g du fromage en question.
+
+Art. 46
+
+Préparations à base de fromage fondu
+
+1 Les préparations à base de fromage fondu se composent de fromage fondu et
+
+d’ingrédients.
+2 L’extrait sec du produit fini doit provenir à raison d’au moins 500 g par kilogram-
+
+me de l’extrait sec du fromage.
+79
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4949).
@@ -1895,18 +1925,9 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 23
 
 817.022.108
-Art. 46
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Préparations à base de fromage fondu
-
-1 Les préparations à base de fromage fondu se composent de fromage fondu et
-
-d’ingrédients.
-2 L’extrait sec du produit fini doit provenir à raison d’au moins 500 g par kilo-
-
-gramme de l’extrait sec du fromage.
 3 Suivant la teneur en matière grasse de l’extrait sec (MG/ES), le produit fini doit
 
 avoir la teneur en extrait sec suivante:
@@ -1949,7 +1970,7 @@ Définition et exigences
 1 La crème est la partie riche en matière grasse du lait, qui est obtenue par séparation
 
 physique. La matière sèche doit être égale ou supérieure à 85 g par kilogramme dans
-la partie lactique non grasse. 76
+la partie lactique non grasse. 80
 2 Pour la stabilisation, la crème peut être enrichie de 30 g par kilogramme, au plus,
 
 de composants du lait.
@@ -1957,19 +1978,8 @@ de composants du lait.
 
 a.
 
-76
-
-24
-
 «demi-crème» ou «crème à café»: teneur en matière grasse lactique égale ou
 supérieure à 150 g/kg;
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur
-depuis le 1er janv. 2009 (RO 2008 6037).
-
-Denrées alimentaires d'origine animale
-
-817.022.108
 
 b.
 
@@ -1984,18 +1994,29 @@ c.
 4 La crème acidulée (y compris la crème fraîche) est une crème traitée à chaud,
 
 acidifiée au moyen de microorganismes appropriés.
+80
+
+24
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur
+depuis le 1er janv. 2009 (RO 2008 6037).
+
+Denrées alimentaires d'origine animale
+
+817.022.108
+
 5 La crème épaissie est une crème modifiée à l’aide d’agents épaississants jusqu’à
 
 l’obtention d’une consistance permettant le tartinage. Elle est définie par analogie
 selon les al. 1, 2 et 4.
-Art. 4977
+Art. 4981
 
 Etiquetage
 
 1 Les dénominations spécifiques de la crème doivent être conformes à l’art. 48, al. 3.
 2 Lorsque la crème crue est remise préemballée, les indications requises à l’art. 2
 
-OEDAl78 doivent être complétées par les mentions suivantes:
+OEDAl82 doivent être complétées par les mentions suivantes:
 a.
 
 la température de stockage;
@@ -2032,27 +2053,30 @@ beurre demi-gras) sont des produits se présentant sous la forme d’une émulsi
 solide et malléable, principalement de type eau dans de la matière grasse, dérivés
 exclusivement du lait ou de certains produits laitiers dont la matière grasse est la
 partie valorisante essentielle; d’autres substances nécessaires à leur fabrication
-
-77
-78
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-RS 817.022.21
-
-25
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
-
 peuvent être ajoutées, pour autant qu’elles ne servent pas à remplacer tout ou partie
-des composants du lait.79
+des composants du lait.83
 3 Les préparations à base de beurre sont des mélanges de beurre et d’ingrédients qui
 
 modifient nettement les propriétés organoleptiques du beurre.
 4 Le beurre déshydraté est un produit à base de beurre qui, hormis la matière grasse
 
 lactique, ne contient plus que des traces de composants lactiques et d’eau.
+
+81
+82
+83
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+
+25
+
+817.022.108
+
+Denrées alimentaires et objets usuels
+
 5 Les fractions de beurre sont des produits obtenus à partir de graisse butyrique, dont
 
 les caractéristiques de fusion ont été modifiées à l’aide de procédés physiques.
@@ -2125,32 +2149,32 @@ par kilogramme.
 l’annexe 5.
 3 Le beurre salé ne doit pas contenir plus de 20 g de sel comestible par kilogramme.
 
-79
+Art. 53
+
+Dénominations spécifiques
+
+1 Les dénominations spécifiques suivantes doivent être utilisées:
+
+a.84 «beurre», «beurre trois-quarts gras», «beurre demi-gras», «beurre salé»,
+«préparations à base de beurre» et «matière grasse laitière à tartiner», selon
+la teneur en matière grasse visée à l’art. 52, al. 1;
+b.
+
+84
 
 26
+
+«beurre déshydraté» («beurre fondu», «beurre anhydre», «butteroil», «graisse butyrique», «beurre concentré», «beurre à rôtir», etc.) pour les produits
+visés à l’art. 50, al. 4;
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4949).
 
 Denrées alimentaires d'origine animale
 
-Art. 53
+c.
 
 817.022.108
-
-Dénominations spécifiques
-
-1 Les dénominations spécifiques suivantes doivent être utilisées:
-
-a.80 «beurre», «beurre trois-quarts gras», «beurre demi-gras», «beurre salé»,
-«préparations à base de beurre» et «matière grasse laitière à tartiner», selon
-la teneur en matière grasse visée à l’art. 52, al. 1;
-b.
-
-«beurre déshydraté» («beurre fondu», «beurre anhydre», «butteroil»,
-«graisse butyrique», «beurre concentré», «beurre à rôtir», etc.) pour les produits visés à l’art. 50, al. 4;
-
-c.
 
 «fractions de beurre» pour les produits visés à l’art. 50, al. 5.
 
@@ -2170,7 +2194,7 @@ crème de petit-lait.
 5 Le beurre de crème de petit-lait fabriqué dans une fromagerie peut être dénommé
 
 «beurre de fromagerie».
-6 ...81
+6 ...85
 7 Pour la fabrication de denrées alimentaires dont la dénomination spécifique com-
 
 prend le terme beurre (p. ex. les biscuits au beurre, la margarine au beurre), tous les
@@ -2190,20 +2214,6 @@ Indications complémentaires
 
 gras ou aux matières grasses laitières à tartiner, la teneur en sel doit être indiquée en
 pour-cent dans la liste des ingrédients.
-
-80
-81
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Abrogé par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-
-27
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
-
 3 Pour les fractions de beurre, le point de fusion correspondant à l’état translucide
 
 doit être indiqué en degrés Celsius, à proximité immédiate de la dénomination
@@ -2221,6 +2231,17 @@ Lait acidulé, lait acidifié
 
 microorganismes appropriés.
 2 Le lait acidifié est obtenu par adjonction d’agents acidifiants appropriés.
+
+85
+
+Abrogé par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+
+27
+
+817.022.108
+
+Denrées alimentaires et objets usuels
+
 3 La teneur en matière grasse lactique est régie par les dispositions applicables au
 
 yogourt.
@@ -2236,17 +2257,12 @@ Yogourt
 bulgaricus et Streptococcus thermophilus.
 1bis Le yogourt à base d’autres ferments est obtenu par fermentation du lait à l’aide
 
-de Streptococcus thermophilus et de souches inoffensives de Lactobacillus Species.82
+de Streptococcus thermophilus et de souches inoffensives de Lactobacillus Species.86
 2 Les bactéries visées à l’al. 1 et 1bis doivent atteindre au moins 10 millions d’unités
 
-formant colonie par gramme de produit fini. 83
+formant colonie par gramme de produit fini. 87
 3 Le yogourt peut également contenir d’autres microorganismes appropriés.
 4 La teneur en matière grasse lactique doit être:
-
-82
-83
-
-28
 
 a.
 
@@ -2267,30 +2283,39 @@ d.
 
 pour le yogourt à la crème, obtenu à partir de lait et de crème: égale ou supérieure à 50 g par kilogramme.
 
-Introduit par le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6037).
-Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6037).
-
-Denrées alimentaires d'origine animale
-
-817.022.108
-
 5 Pour le yogourt partiellement écrémé et le yogourt à la crème, la teneur en matière
 
 grasse doit être indiquée en pour-cent masse, à proximité immédiate de la dénomination spécifique. L’indication de la teneur en matière grasse se rapporte à la partie
 lactique.
-Art. 56a84
+Art. 56a88
 
 Dénomination spécifique du yogourt
 
 1 Les yogourts au sens de l’art. 56, al. 1, doivent porter la dénomination «yogourt».
 2 Les yogourts à base d’autres ferments au sens de l’art. 56, al. 1bis, doivent porter la
+
 dénomination «yogourt» complétée par un terme permettant de décrire de façon
 appropriée la nature de la modification induite dans le yogourt par les Lactobacilli
 spécifiques (p. ex. «yogourt doux»).
 
+86
+87
+88
+
+28
+
+Introduit par le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6037).
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6037).
+Introduit par le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6037).
+
+Denrées alimentaires d'origine animale
+
 Art. 57
+
+817.022.108
 
 Kéfir
 
@@ -2310,30 +2335,19 @@ Babeurre, babeurre acide
 1 Le babeurre (babeurre doux) est le liquide résiduel de la transformation de crème
 
 non acidifiée en beurre.
-2 Il doit contenir au moins 80 g de matière sèche lactique non grasse par kilo-
+2 Il doit contenir au moins 80 g de matière sèche lactique non grasse par kilogram-
 
-gramme.
+me.
 3 Le babeurre acide est le liquide résiduel de la transformation de crème acidifiée en
 
 beurre. Il peut également être obtenu par acidification microbienne, à partir de
 babeurre doux.
-4 Il doit contenir au moins 80 g de matière sèche lactique non grasse par kilo-
+4 Il doit contenir au moins 80 g de matière sèche lactique non grasse par kilogram-
 
-gramme.
+me.
 5 La teneur en matière sèche lactique non grasse peut être augmentée par concentra-
 
 tion, à partir de babeurre et de babeurre acide.
-
-84
-
-Introduit par le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6037).
-
-29
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
 
 Section 7
 
@@ -2352,7 +2366,7 @@ ment fermenté en acide lactique sous l’effet de microorganismes appropriés.
 3 Le petit-lait acidifié est obtenu par addition d’agents acidifiants appropriés.
 4 Le petit-lait déminéralisé est du petit-lait dont tout ou partie des sels minéraux ont
 
-été soustraits par des procédés appropriés.85
+été soustraits par des procédés appropriés.89
 Art. 60
 
 Sérum de lait
@@ -2363,8 +2377,18 @@ le prélèvement des protéines et de la matière grasse lactique.
 2 L’art. 59, al. 2 et 3, s’applique par analogie au sérum de lait acidulé et au sérum de
 
 lait acidifié.
+89
 
-Section 886
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4949).
+
+29
+
+817.022.108
+
+Denrées alimentaires et objets usuels
+
+Section 890
 
 Fromage de petit-lait
 
@@ -2388,12 +2412,6 @@ mélange de petit-lait et de lait, de crème ou d’autres sous-produits du lait
 4 Le fromage de petit-lait obtenu par coagulation doit présenter les caractéristiques
 
 de composition suivantes:
-
-85
-86
-
-30
-
 a.
 
 la teneur en protéines du petit-lait par rapport à l’ensemble des protéines du
@@ -2402,15 +2420,6 @@ produit fini doit être égale ou supérieure à 510 g par kilogramme;
 b.
 
 la teneur en matière sèche doit être égale ou supérieure à 200 g par kilogramme de produit fini;
-
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-
-817.022.108
-
-Denrées alimentaires d'origine animale
 
 c.
 
@@ -2461,6 +2470,16 @@ Dénomination spécifique
 
 Le fromage de petit-lait obtenu par coagulation peut être dénommé «sérac» ou
 «ricotta».
+90
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+
+817.022.108
+
+Denrées alimentaires d'origine animale
 
 Section 9
 Lait concentré, lait en poudre, produits laitiers en poudre,
@@ -2504,12 +2523,6 @@ min. 265 g/kg
 
 min. 150 g/kg
 
-31
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
-
 3 Pour le lait concentré sucré, les teneurs visées à l’al. 2 doivent être corrigées en
 
 fonction du pourcentage de sucre.
@@ -2531,19 +2544,18 @@ lait en poudre écrémé
 
 max. 15 g/kg
 
-b.87
-
-lait en poudre à teneur réduite en matière grasse,
+b.91 lait en poudre à teneur réduite en matière grasse,
 lait en poudre partiellement écrémé
 
 plus de 15 g/kg
 et moins de 260 g/kg
 
-c.88 lait entier en poudre
-d.
+c.92 lait entier en poudre
 
 min. 260 g/kg
 et moins de 420 g/kg
+
+d.
 
 lait en poudre à forte teneur en matière grasse (lait
 min. 420 g/kg
@@ -2551,7 +2563,18 @@ en poudre enrichi en matière grasse, crème en poudre)
 
 4 L’art. 62, al. 4, s’applique par analogie.
 
+91
+92
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+
+31
+
+817.022.108
 Art. 64
+
+Denrées alimentaires et objets usuels
 
 Produits laitiers en poudre
 
@@ -2576,22 +2599,10 @@ Etiquetage
 en lieu et place de la teneur en matière grasse requise par l’art. 35, al. 1, let. a:
 a.
 
-87
-88
-
-32
-
 la teneur en matière sèche non grasse d’origine lactique, sauf pour le lait en
 poudre;
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-
-Denrées alimentaires d'origine animale
-
 b.
-
-817.022.108
 
 la teneur en matière grasse en grammes par kilogramme, en grammes par
 100 grammes ou en pour-cent («%»), sauf pour le lait écrémé concentré
@@ -2608,9 +2619,9 @@ indiquée dans la dénomination spécifique (p.ex. «yogourt en poudre aux frais
 doit figurer dans la dénomination spécifique.
 5 Les produits laitiers fabriqués avec du lait entier en poudre ne peuvent pas porter la
 
-dénomination «produit au lait entier».89
+dénomination «produit au lait entier».93
 
-Chapitre 8a90
+Chapitre 8a94
 Art. 66a
 
 Colostrum et produits à base de colostrum
@@ -2624,7 +2635,20 @@ parturition, qui précède la production de lait cru.
 2 On entend par «produits à base de colostrum» les produits résultant de la transfor-
 
 mation du colostrum ou de la transformation ultérieure de ces produits.
+
+93
+94
+
+32
+
+Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+
+Denrées alimentaires d'origine animale
+
 Art. 66b
+
+817.022.108
 
 Etiquetage
 
@@ -2642,33 +2666,24 @@ Art. 67
 trum provenant d’autres mammifères que la vache, ainsi qu’aux produits laitiers et
 aux produits à base de colostrum qui en sont dérivés. Les dispositions relatives au
 traitement par la chaleur lorsqu’il s’agit de lait ne devant pas subir de traitement par
-la chaleur pour des raisons techniques (p. ex. le lait de jument) font exception.91
-89
-90
-91
-
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-
-33
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
-
+la chaleur pour des raisons techniques (p. ex. le lait de jument) font exception.95
 2 Tout lait ou colostrum provenant d’un autre mammifère que la vache, et tout
 
 produit laitier ou produit à base de colostrum qui en est dérivé doit être désigné
-comme tel.92
+comme tel.96
 3 Lorsque des laits ou des colostrums provenant d’espèces animales différentes sont
 
 mélangés pour la consommation ou la fabrication de produits laitiers ou de produits
 à base de colostrum, il y a lieu d’indiquer les espèces animales concernées et les
-proportions du mélange (p. ex. «lait de vache avec X % de lait de chèvre», «colostrum de brebis avec Y % de colostrum de vache»).93
+proportions du mélange (p. ex. «lait de vache avec X % de lait de chèvre», «colostrum de brebis avec Y % de colostrum de vache»).97
 4 Pour le fromage de chèvre ou de brebis qui n’a pas été obtenu exclusivement à
 
 partir de lait de chèvre ou de brebis, les dénominations spécifiques sont les suivantes:
+
+95
+96
+97
+
 a.
 
 «fromage demi-chèvre», «fromage mi-chèvre» ou «fromage demi-lait de
@@ -2681,9 +2696,19 @@ b.
 Y % de lait de brebis» si le lait destiné à la fabrication a été additionné de
 moins de 500 g de lait de chèvre ou de lait de brebis par kilogramme.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
+
+33
+
+817.022.108
+
 Chapitre 10
 Section 1
 Art. 68
+
+Denrées alimentaires et objets usuels
 
 Oeufs et ovoproduits
 Définitions et exigences
@@ -2715,20 +2740,7 @@ la coquille.
 4 Par œuf fêlé, on entend un œuf dont la coquille est abîmée mais dont la membrane
 
 est intacte.
-
-92
-93
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1009).
-
-Denrées alimentaires d'origine animale
-
 Art. 69
-
-817.022.108
 
 Ovoproduits
 
@@ -2749,11 +2761,23 @@ fermentés, cette valeur doit être la valeur enregistrée avant le processus de
 
 Art. 70
 
-Oeufs avec défauts94
+Oeufs avec défauts98
 
 1 Les œufs fêlés ne peuvent être utilisés que pour la fabrication d’ovoproduits;
 
 l’art. 71, al. 2, est réservé.
+
+98
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+
+Denrées alimentaires d'origine animale
+
+817.022.108
+
 2 Ne doivent pas être utilisés comme denrées alimentaires:
 
 a.
@@ -2772,18 +2796,15 @@ couvés»).
 
 3 Lors du contrôle visuel d’un lot d’œufs destinés à être remis au consommateur, le
 
-taux d’œufs avec défauts ne doit pas excéder 7 %, dont au plus:95
+taux d’œufs avec défauts ne doit pas excéder 7 %, dont au plus:99
 a.
 
 4 % d’œufs éclatés ou d’œufs fêlés;
 
-b.96
-
-1 % d’œufs portant des taches de chair ou de sang.
-
+b.100 1 % d’œufs portant des taches de chair ou de sang.
 4 Les tolérances d’imperfection doivent être doublées si le lot contrôlé en vertu de
-
 l’al. 3 compte moins de 180 œufs.
+
 Art. 71
 
 Oeufs utilisés pour la fabrication d’ovoproduits
@@ -2793,27 +2814,10 @@ Oeufs utilisés pour la fabrication d’ovoproduits
 coquilles des œufs utilisés pour la fabrication d’ovoproduits doivent être
 totalement développées et ne pas présenter de fêlures.
 
-94
-95
-96
+2 Les œufs fêlés peuvent être utilisés pour la fabrication d’œufs liquides ou d’ovo-
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-
-35
-
-817.022.108
-
-Denrées alimentaires et divers objets usuels
-
-2 Les œufs fêlés peuvent être utilisés pour la fabrication d’ovoproduits si l’entreprise
-
-de production ou le centre d’emballage les livrent directement à une entreprise de
-transformation, où ils sont cassés aussi rapidement que possible.
+produits si l’établissement de production ou le centre d’emballage les livrent directement à un établissement autorisé à fabriquer des œufs liquides ou à une entreprise
+de transformation, où ils sont cassés aussi rapidement que possible.101
 3 Seuls les oeufs propres et secs peuvent être cassés.
 
 Section 2
@@ -2824,37 +2828,53 @@ Art. 72
 
 Oeufs
 
-1 Sur les emballages de vente au détail, les indications requises à l’art. 2 OEDAl97
+1 Sur les emballages de vente au détail, les indications requises à l’art. 2 OEDAl102
 
 doivent être complétées par les mentions suivantes:
+
+99
+100
+101
+102
+103
+
 a.
 
-par une mention telle que «à vendre jusqu’au …98»;
+par une mention telle que «à vendre jusqu’au …103»;
 
 b.
 
 par la température de conservation, si le produit est remis au consommateur
 à l’état réfrigéré;
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+Nouvelle teneur selon le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le
+25 mai 2009 (RO 2009 2019).
+RS 817.022.21
+Complétée par l’indication du 21e jour après la date de ponte
+
+35
+
+817.022.108
 c.
 
-par le nombre d’œufs et le poids net ou le nombre d’œufs et le poids minimum par oeuf en grammes.99
+Denrées alimentaires et objets usuels
+
+par le nombre d’œufs et le poids net ou le nombre d’œufs et le poids minimum par oeuf en grammes.104
 
 2 Si la date de ponte est indiquée, elle doit être aisément reconnaissable.
 3 Le pays de production peut aussi être indiqué en abrégé. Seul est admis le code
 
 ISO 2 de la nomenclature des pays pour les statistiques du commerce extérieur
-figurant dans le tarif d’usage100, dans sa version du 1er janvier 2004.
+figurant dans le tarif d’usage105, dans sa version du 1er janvier 2004.
 Art. 73
 
 Ovoproduits
 
-Les indications requises à l’art. 2 OEDAl101 doivent être complétées par les mentions suivantes:
-
-97
-98
-99
-
+Les indications requises à l’art. 2 OEDAl106 doivent être complétées par les mentions suivantes:
 a.
 
 pour les lots d’ovoproduits qui ne sont pas destinés à la vente au détail, mais
@@ -2870,25 +2890,10 @@ teneur en œuf, en pour-cent de la masse, rapportée au produit fini;
 c.
 
 pour les œufs liquides au sens de l’art 57, al. 7, de l’ordonnance du DFI du
-23 novembre 2005 sur l’hygiène102: en sus de l’indication requise à la let. b,
+23 novembre 2005 sur l’hygiène107: en sus de l’indication requise à la let. b,
 par la mention «œufs liquides non pasteurisés – à traiter sur le lieu de destination» ainsi que par la date et l’heure auxquelles les œufs ont été cassés.
 
-RS 817.022.21
-Complétée par l’indication du 21e jour après la date de ponte
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4949).
-100 Le tarif d’usage peut être consulté ou commandé contre facture à la Direction générale
-des douanes, Monbijoustrasse 40, 3003 Berne.
-101 RS 817.022.21
-102 RS 817.024.1
-
-36
-
-Denrées alimentaires d'origine animale
-
 Art. 74
-
-817.022.108
 
 Oeufs ne provenant pas de poules
 
@@ -2909,9 +2914,24 @@ Art. 75
 Les colorants admis pour la coloration des coquilles d’œufs et l’estampillage des
 œufs sont mentionnés à l’annexe 6.
 
+104
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4949).
+105 Le tarif d’usage peut être consulté ou commandé contre facture à la Direction générale
+des douanes, Monbijoustrasse 40, 3003 Berne.
+106 RS 817.022.21
+107 RS 817.024.1
+
+36
+
+Denrées alimentaires d'origine animale
+
 Chapitre 11
 Section 1
 Art. 76
+
+817.022.108
 
 Miel, gelée royale et pollen
 Miel
@@ -2943,13 +2963,7 @@ contenant pas de couvain.
 8 Le miel pressé est le miel obtenu par pressage des rayons ne contenant pas de
 
 couvain; les rayons ne peuvent être chauffés que modérément ou pas du tout.
-
-37
-
-817.022.108
 Art. 77
-
-Denrées alimentaires et divers objets usuels
 
 Exigences
 
@@ -2969,7 +2983,7 @@ de la masse.
 furfural du miel sont les critères de surchauffage.
 3 Au surplus, sont valables les exigences fixées au chapitre 23A «Miel» du Manuel
 
-suisse des denrées alimentaires103.
+suisse des denrées alimentaires108.
 Art. 78
 
 Etiquetage
@@ -2977,6 +2991,17 @@ Etiquetage
 1 Les dénominations spécifiques mentionnées ci-après peuvent être utilisées au lieu
 
 de la dénomination spécifique «miel»:
+108
+
+Non publié au RO; disponible sur commande auprès de l’OFCL, Vente des publications
+fédérales, 3003 Berne.
+
+37
+
+817.022.108
+
+Denrées alimentaires et objets usuels
+
 a.
 
 miel de nectar;
@@ -3007,9 +3032,6 @@ me tels.
 4 La dénomination spécifique, excepté pour le miel de pâtisserie et le miel industriel,
 
 peut être complétée:
-
-103
-
 a.
 
 par l’indication de l’origine florale ou végétale, si le miel provient principalement de l’origine indiquée et s’il en possède les caractéristiques organoleptiques, physico-chimiques et microscopiques;
@@ -3018,15 +3040,7 @@ b.
 
 par un nom régional, territorial ou topographique, si le miel provient de
 l’origine indiquée; les dispositions de l’ordonnance du 28 mai 1997 sur les
-AOP et les IGP104 sont réservées.
-
-Non publié au RO; disponible sur commande auprès de l’OFCL, Vente des publications
-fédérales, 3003 Berne.
-104 RS 910.12
-
-38
-
-Denrées alimentaires d'origine animale
+AOP et les IGP109 sont réservées.
 
 Section 2
 
@@ -3035,8 +3049,6 @@ Gelée royale
 Art. 79
 
 Définition
-
-817.022.108
 
 La gelée royale est le produit de la sécrétion des glandes mandibulaires et pharyngiennes des abeilles ouvrières.
 Art. 80
@@ -3052,6 +3064,14 @@ Dénomination spécifique
 
 La gelée royale peut aussi être appelée «suc royal» ou «nourriture royale».
 
+109
+
+38
+
+RS 910.12
+
+Denrées alimentaires d'origine animale
+
 Section 3
 
 Pollen
@@ -3059,6 +3079,8 @@ Pollen
 Art. 82
 
 Définition
+
+817.022.108
 
 1 Par pollen, on entend les spores mâles récoltés par les abeilles sur les anthères des
 
@@ -3085,14 +3107,8 @@ L’Office fédéral de la santé publique adapte régulièrement les annexes de
 ordonnance selon l’évolution des connaissances scientifiques et techniques ainsi que
 des législations des principaux partenaires commerciaux de la Suisse.
 
-39
-
-817.022.108
-
 Chapitre 13
 Art. 85
-
-Denrées alimentaires et divers objets usuels
 
 Dispositions finales
 Abrogation du droit en vigueur
@@ -3100,11 +3116,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 22 décembre 2000 sur l’emploi de médicaments vétérinaires pour les animaux destinés à l’obtention de denrées alimentaires105,
+l’ordonnance du 22 décembre 2000 sur l’emploi de médicaments vétérinaires pour les animaux destinés à l’obtention de denrées alimentaires110,
 
 2.
 
-l’ordonnance du DFI du 10 décembre 1981 réglant la désignation des fromages suisses106.
+l’ordonnance du DFI du 10 décembre 1981 réglant la désignation des fromages suisses111.
 
 Art. 86
 
@@ -3112,13 +3128,25 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Dispositions finales de la modification du 15 novembre 2006107
+110
+111
+
+[RO 2001 17]
+[RO 1982 3, 1990 765, 2002 848, 2004 1261]
+
+39
+
+817.022.108
+
+Denrées alimentaires et objets usuels
+
+Dispositions finales de la modification du 15 novembre 2006112
 Les denrées alimentaires concernées par les modifications visées aux ch. I et II
 peuvent encore être importées, fabriquées et déclarées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-Dispositions transitoires de la modification du 7 mars 2008108
+Dispositions transitoires de la modification du 7 mars 2008113
 1 Les denrées alimentaires non conformes à la modification du 7 mars 2008 de la
 
 présente ordonnance peuvent être importées et fabriquées jusqu’au 31 mars 2009 et
@@ -3126,24 +3154,27 @@ présente ordonnance peuvent être importées et fabriquées jusqu’au 31 mars 
 consommateur jusqu’à épuisement des stocks.
 2 Aucun délai transitoire ne s’applique à l’art. 20 ni à l’art. 40, al. 4, let. e, et 5ter.
 
-Disposition transitoire de la modification du 26 novembre 2008109
+Disposition transitoire de la modification du 26 novembre 2008114
 Les denrées alimentaires non conformes aux dispositions de la modification du
 26 novembre 2008 de la présente ordonnance peuvent être importées, fabriquées et
 étiquetées selon l’ancien droit jusqu’au 31 décembre 2009. Elles peuvent être remises au consommateur selon l’ancien droit jusqu’à épuisement des stocks.
 
-105
-106
-107
-108
-109
+Disposition transitoire de la modification du 11 mai 2009115
+Les denrées alimentaires non conformes aux dispositions de la modification du
+11 mai 2009 de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 avril 2010. Elles peuvent être remises au
+consommateur selon l’ancien droit jusqu’à épuisement des stocks.
+
+112
+113
+114
+115
 
 40
 
-[RO 2001 17]
-[RO 1982 3, 1990 765, 2002 848, 2004 1261]
 RO 2006 4949
 RO 2008 1009
 RO 2008 6037
+RO 2009 2019
 
 817.022.108
 
@@ -3192,9 +3223,9 @@ protéines de viande. La teneur en collagène équivaut à 8 fois la teneur en h
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexe 1a110
+Annexe 1a116
 (art. 5, al. 4 et 9, al. 7)
 
 Critères de composition pour la viande hachée
@@ -3237,7 +3268,7 @@ b
 La teneur en collagène équivaut à 8 fois la teneur en hydroxyproline.
 La teneur en protéines de viande équivaut à 6,25 fois la teneur en azote total.
 
-110
+116
 
 Introduite par le ch. II al. 1 de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4949).
@@ -3247,9 +3278,9 @@ Introduite par le ch. II al. 1 de l’O du DFI du 15 nov. 2006, en vigueur depui
 Denrées alimentaires d'origine animale
 
 817.022.108
-Annexe 2111
+Annexe 2117
 
-111
+117
 
 Abrogée par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4949).
@@ -3258,11 +3289,11 @@ Abrogée par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, avec effet au 1er 
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexe 3112
+Annexe 3118
 
-112
+118
 
 44
 
@@ -3272,9 +3303,9 @@ Abrogée par le ch. II de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 
 Denrées alimentaires d'origine animale
 
 817.022.108
-Annexe 4113
+Annexe 4119
 
-113
+119
 
 Abrogée par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1009).
 
@@ -3282,7 +3313,7 @@ Abrogée par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1009).
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Annexe 5
 (art. 52, al. 2)
@@ -3328,7 +3359,7 @@ Les colorants suivants peuvent être utilisés pour colorer les coquilles d’œ
 a.
 
 les colorants autorisés comme additifs alimentaires par le DFI en vertu de
-l’ordonnance du 23 novembre 2005 sur les additifs114;
+l’ordonnance du 23 novembre 2005 sur les additifs120;
 
 b.
 
@@ -3377,7 +3408,7 @@ silicate alumino-potassique (E555).
 2. Estampillage des œufs
 Les colorants suivants peuvent être utilisés pour estampiller les œufs:
 
-114
+120
 
 a.
 
@@ -3393,11 +3424,11 @@ RS 817.022.31
 
 817.022.108
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexes 7 et 8115
+Annexes 7 et 8121
 
-115
+121
 
 48
 
