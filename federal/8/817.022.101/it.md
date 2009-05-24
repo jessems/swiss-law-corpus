@@ -4,8 +4,8 @@ sr: "817.022.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/794"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20070101-it-pdf-a.pdf"
+version: "2009-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20090525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulle sorte di zuccheri, le derrate alimentari dolci
 e i prodotti di cacao
-del 23 novembre 2005 (Stato 12 dicembre 2006)
+del 23 novembre 2005 (Stato 25 maggio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -27,10 +27,7 @@ a.
 
 sorte di zuccheri, prodotti da sorte di zuccheri;
 
-b.
-
-melassa;
-
+b.2 melassa, dolcificante alla frutta;
 c.
 
 articoli di confetteria e dolciumi;
@@ -48,131 +45,37 @@ f.
 cioccolati e altri prodotti di cacao.
 
 Capitolo 2: Sorte di zuccheri, prodotti da sorte di zuccheri
-Art. 2
+Art. 23
 
-Principi
+Sorte di zuccheri
 
-1 Sono
-
-considerati sorte di zuccheri tutti i monosaccaridi e disaccaridi presenti
-naturalmente nelle derrate alimentari. Ne fanno parte segnatamente i prodotti definiti
-negli articoli 3–9.
-
-2 Per le sorte di zuccheri di cui agli articoli 3–7a valgono i requisiti di cui
-all’allegato 1.2
+Sono considerati sorte di zuccheri i monosaccaridi e i disaccaridi definiti nell’allegato 1.
 
 RU 2005 5909
 1
 RS 817.02
 2
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+3
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
 
 1
 
 817.022.101
-Art. 3
+Art. 34
 
 Derrate alimentari e oggetti d'uso
 
-Zucchero e zucchero greggio
+Prodotti zuccherini
 
-1 Lo zucchero (zucchero bianco) è il saccarosio purificato e cristallizzato.
-2 Lo zucchero greggio è il prodotto di minore purezza, che viene prelevato precoce-
-
-mente dal processo di cristallizzazione nella fabbricazione del saccarosio.
-Art. 4
-
-Zucchero invertito liquido e sciroppo di zucchero invertito
-
-1 Lo zucchero invertito liquido è la soluzione acquosa di saccarosio parzialmente
-
-invertito mediante idrolisi, nella quale predomina la parte di saccarosio.
-2 Lo sciroppo di zucchero invertito è la soluzione acquosa, anche cristallizzata, di
-
-saccarosio parzialmente invertito mediante idrolisi.
-Art. 5
-
-Sciroppo di glucosio, sciroppo di glucosio-fruttosio, sciroppo di
-fruttosio-glucosio, sciroppo di glucosio essiccato, sciroppo di
-glucosio-fruttosio essiccato, sciroppo di fruttosio-glucosio essiccato
-
-1 Lo sciroppo di glucosio è la soluzione acquosa depurata e concentrata di saccaridi
-ottenuti da amido o da inulina, che sono idonei all’alimentazione.
-2 Lo sciroppo di glucosio essiccato è sciroppo di glucosio con una sostanza secca di
-
-almeno 93 per cento in massa.
-3 Se lo sciroppo di glucosio è ottenuto esclusivamente da amido, può essere utilizza-
-
-ta la designazione «sciroppo d’amido».
-4 Se lo sciroppo di glucosio essiccato è ottenuto esclusivamente da amido, può
-
-essere utilizzata la designazione «zucchero d’amido».
-5 Se lo sciroppo di glucosio o lo sciroppo di glucosio essiccato contengono più del
-
-5 per cento in massa di fruttosio, riferito alla sostanza secca, devono essere designati
-come sciroppo di glucosio-fruttosio oppure sciroppo di fruttosio-glucosio o come
-sciroppo di glucosio-fruttosio essiccato oppure come sciroppo di fruttosio-glucosio
-essiccato, a seconda se è maggiore la parte di glucosio o quella di fruttosio.
-Art. 6
-
-Zucchero d’uva (glucosio o destrosio) con acqua di cristallizzazione
-e senza acqua di cristallizzazione
-
-1 Lo
-
-zucchero d’uva (glucosio o destrosio) con acqua di cristallizzazione è il
-D-glucosio purificato e cristallizzato con una molecola d’acqua di cristallizzazione
-per ogni molecola di D-glucosio.
-
-2 Lo zucchero d’uva senza acqua di cristallizzazione è il D-glucosio purificato e
-
-cristallizzato.
-
-2
-
-Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
-
-Art. 7
-
-817.022.101
-
-Zucchero di frutta (fruttosio)
-
-Lo zucchero di frutta (fruttosio) è la sorta di zucchero ottenuta da:
-a.
-
-frutta dolce o da altre piante mediante idrolisi;
-
-b.
-
-zucchero invertito o da sciroppo di glucosio isomerizzato mediante metodi
-fisico-chimici.
-
-Art. 7a3
-
-Trealosio
-
-1 Il trealosio è un disaccaride non riducente consistente in due frazioni di glucosio
-
-collegate da un legame glucosidico α,1,1. Esso è ricavato da amido liquidificato
-mediante un procedimento enzimatico pluristadio.
-2 La denominazione specifica «trealosio» deve essere completata con una nota in
-
-calce chiaramente riconoscibile e ben leggibile in cui figuri l’indicazione «il trealosio è una fonte di glucosio».
-Art. 8
-
-Zucchero di latte (lattosio)
-
-Lo zucchero di latte (lattosio) è la sorta di zucchero che viene ottenuta dal siero di
-latte liberato dalla lattalbumina.
-Art. 9
-
-Zucchero di malto (maltosio)
-
-Lo zucchero di malto (maltosio) è la sorta di zucchero che viene ottenuta da materie
-prime amidacee mediante scissione enzimatica.
-Art. 104
+Sono considerati prodotti zuccherini le derrate alimentari di cui all’allegato 1a
+numeri 1–3.
+Art. 4 a 75
+Art. 7a6
+Art. 8 e 97
+Art. 108
 
 Zucchero gelificante
 
@@ -182,62 +85,172 @@ Art. 11
 
 Zucchero vanigliato, zucchero vanillinato
 
-1 Lo zucchero vanigliato è una miscela di zucchero e frutto della vaniglia essiccato.
+1 Lo zucchero vanigliato è una miscela di zucchero con frutto della vaniglia essic-
 
-Lo zucchero vanigliato deve soddisfare i requisiti di cui all’allegato 1.
-2 Lo zucchero vanillinato è una miscela di zucchero e vanillina. Lo zucchero vanilli-
-
-nato deve soddisfare i requisiti di cui all’allegato 1.
+cato o con un corrispondente quantitativo di estratto di vaniglia.9
+2 Lo zucchero vanillinato è una miscela di zucchero e vanillina.10
 3 Le miscele di zucchero vanigliato con zucchero vanillinato o con vanillina vanno
 
 designate come «zucchero vanillinato».
+4 Lo zucchero vanigliato e lo zucchero vanillinato devono soddisfare i requisiti di
 
-3
-4
-
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
-
-3
-
-817.022.101
+cui all’allegato 1a. 11
 Art. 12
-
-Derrate alimentari e oggetti d'uso
 
 Zucchero caramellato (caramello)
 
 Lo zucchero caramellato (caramello) è il prodotto ottenuto esclusivamente per
 riscaldamento controllato di saccarosio, eventualmente con l’aggiunta di altre sorte
 di zuccheri, senza aggiunta di basi, di acidi minerali o di altri additivi chimici.
-Art. 13
+
+4
+5
+6
+7
+8
+9
+10
+11
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+Abrogati dal n. I dell’O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 1977).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4913). Abrogato dal n. I
+dell’O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009 (RU 2009 1977).
+Abrogati dal n. I dell’O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4913).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
+Art. 1312
+
+817.022.101
 
 Sorte di zuccheri in tavolette
 
 Le sorte di zuccheri offerte in tavolette possono contenere burro di cacao e amido.
-Esse devono soddisfare i requisiti di cui all’allegato 1.
-Art. 14
-
-Indicazione del peso netto
-
-Per i prodotti secondo gli articoli 3–10, che pesano meno di 50 g, si può rinunciare
-all’indicazione del peso netto.
-
-Capitolo 3: Melassa
-Art. 15
-
-Definizione
-
-La melassa è il sottoprodotto liquido denso, ottenuto nel corso della fabbricazione
-dello zucchero oppure della fabbricazione di fruttosio dal mais.
-Art. 16
+Esse devono soddisfare i requisiti di cui all’allegato 1a.
+Art. 13a13
 
 Denominazione specifica
 
-Per la designazione di miscele di melassa con miele non può essere usato il nome
+1 Le denominazioni elencate nell’allegato 1 sono riservate alle sorte di zuccheri ivi
+
+menzionate e devono essere utilizzate per designare tali sorte di zuccheri.
+2 Per lo sciroppo di glucosio ottenuto esclusivamente da amido si può utilizzare la
+
+designazione «sciroppo d’amido».
+3 Per lo sciroppo di glucosio essiccato ottenuto esclusivamente da amido si può
+
+utilizzare la designazione «zucchero d’amido».
+4 Se lo sciroppo di glucosio o lo sciroppo di glucosio essiccato contengono più del
+
+5 per cento in massa di fruttosio, riferito alla sostanza secca, devono essere designati
+come sciroppo di glucosio-fruttosio oppure sciroppo di fruttosio-glucosio o come
+sciroppo di glucosio-fruttosio essiccato oppure come sciroppo di fruttosio-glucosio
+essiccato, a seconda se è maggiore la parte di glucosio o quella di fruttosio.
+Art. 1414
+
+Ulteriore caratterizzazione
+
+1 Per i prodotti di cui all’articolo 10 e ai numeri 1–13 dell’allegato 1, che pesano
+
+meno di 20 g, si può rinunciare all’indicazione del peso netto.
+2 Devono essere indicati il tenore di sostanza secca e il tenore di zucchero invertito
+
+dello zucchero liquido, dello zucchero invertito liquido e dello sciroppo di zucchero
+invertito (numeri 4–6 dell’allegato 1).
+3 L’etichettatura reca l’aggettivo «cristallizzato» per lo sciroppo di zucchero inver-
+
+tito che contiene cristalli nella soluzione.
+4 Ciascuna delle seguenti denominazioni specifiche deve essere completata con la
+
+corrispondente nota in calce a cui rimanda un asterisco (*):
+
+12
+13
+14
+
+a.
+
+la designazione «trealosio» con la nota in calce in cui figura la dicitura «il
+trealosio è una fonte di glucosio»;
+
+b.
+
+la designazione «isomaltulosio» con la nota in calce in cui figura la dicitura
+«l’isomaltulosio è una fonte di glucosio e di fruttosio»;
+
+c.
+
+la designazione «D-tagatosio» con la nota in calce in cui figura la dicitura
+«un consumo eccessivo può avere effetti lassativi», se il tenore di D-tagatosio è superiore a 15 g o è maggiore dell’1 per cento nel caso delle
+bevande.
+
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+3
+
+817.022.101
+
+Derrate alimentari e oggetti d'uso
+
+5 Le note in calce di cui al capoverso 4 devono essere chiaramente riconoscibili ed
+
+essere stampate con caratteri aventi almeno le stesse dimensioni di quelli utilizzati
+per l’elenco degli ingredienti.
+
+Capitolo 3:15 Melassa e dolcificante alla frutta
+Art. 15
+
+Definizioni
+
+1 La melassa è il sottoprodotto liquido denso, ottenuto nel corso della fabbricazione
+
+dello zucchero oppure della fabbricazione di fruttosio dal mais.
+2 Un dolcificante alla frutta è una soluzione acquosa concentrata delle sostanze
+
+dolcificanti di uno o più generi di frutta nelle loro proporzioni originarie; tali sostanze dolcificanti sono ottenute dai rispettivi succhi di frutta dopo averne estratto gli
+acidi della frutta, i coloranti, i sali minerali, gli aromi e le altre sostanze contenute. Il
+dolcificante alla frutta deve soddisfare i requisiti di cui all’allegato 1a; è fatto salvo
+l’articolo 16 capoverso 5.
+Art. 16
+
+Caratterizzazione
+
+1 Per la designazione di miscele di melassa con miele non può essere usato il nome
+
 «miele».
+2 Si designa un dolcificante alla frutta aggiungendo alla menzione «dolcificante al
+
+…» il nome del frutto da cui è stato ricavato (p. es. «dolcificante all’ananas»).
+3 La presenza di sorbitolo in un dolcificante alla frutta o in prodotti contenenti dolci-
+
+ficanti alla frutta deve essere menzionata se è probabile che il consumo di un normale quantitativo di prodotto finale abbia effetto lassativo. In questo caso, va apposta l’avvertenza «il consumo giornaliero di quantità di sorbitolo superiori ai 10 g può
+avere effetto lassativo; tale quantità corrisponde a …» (p. es. cucchiaino, pezzo, g,
+ml).
+4 Ai dolcificanti alla frutta non devono essere associati aggettivi come «naturale»,
+
+«integrale», «intero», «completo» o aggettivi analoghi.
+5 Il tenore di sostanza secca di un dolcificante alla frutta deve essere dichiarato se
+
+per determinate trasformazioni è abitualmente impiegato in commercio in quantitativi inferiori a quelli stabiliti nell’allegato 1a.
 
 Capitolo 4: Articoli di confetteria e dolciumi
 Art. 17
@@ -247,33 +260,25 @@ Disposizioni generali
 1 Gli articoli di confetteria e i dolciumi sono derrate alimentari di sapore dolce, che
 
 contengono principalmente sorte di zuccheri.
-2 L’aggiunta di caffeina agli articoli di confetteria e ai dolciumi è ammessa fino ad
-
-un contenuto massimo definito nell’allegato 2.
-3 Per i dolciumi sono permesse immagini di ingredienti anche se, al posto di questi
-
-ultimi, sono addizionati prevalentemente aromi, sempreché:
-a.
-
-non siano utilizzate sostanze aromatiche artificiali; e
-
-b.
-
-nel medesimo campo visivo dell’immagine si aggiunga la menzione «con
-aroma di X» oppure «con gusto di X» (p. es. «con aroma di fragola»).
-
-4 I prodotti con caffeina, il cui tenore di caffeina supera i 30 mg per razione giorna-
-
-liera, vanno caratterizzati, oltre che dalle indicazioni secondo l’articolo 2
+15
 
 4
+
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
 
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 817.022.101
 
-dell’ordinanza del DFI del 23 novembre 20055 sulla caratterizzazione e la pubblicità
-delle derrate alimentari (OCDerr), da una menzione come «contiene caffeina».
+2 L’aggiunta di caffeina agli articoli di confetteria e ai dolciumi è ammessa fino ad
+
+un contenuto massimo definito nell’allegato 2.
+3 ...16
+4 I prodotti con caffeina, il cui tenore di caffeina supera i 30 mg per razione giorna-
+
+liera, vanno caratterizzati, oltre che dalle indicazioni secondo l’articolo 2
+dell’ordinanza del DFI del 23 novembre 200517 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr), da una menzione come «contiene caffeina».
 Art. 18
 
 Marzapane
@@ -319,6 +324,20 @@ succhi di frutta, grassi vegetali oppure con miscele di cui all’articolo 30.
 2 È permesso aggiungervi noci, articoli di panetteria, dolciumi, conserve di frutta,
 
 miele o bevande alcoliche.
+
+16
+17
+
+Abrogato dal n. I dell’O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 1977).
+RS 817.022.21
+
+5
+
+817.022.101
+
+Derrate alimentari e oggetti d'uso
+
 3 Le miscele di base destinate alla fabbricazione di gelato commestibile devono
 
 essere pastorizzate prima del congelamento. Ne sono eccettuati i prodotti di cui
@@ -329,19 +348,9 @@ dotto finito.
 5 Invece della menzione «gelato commestibile» possono essere utilizzate le denomi-
 
 nazioni specifiche di cui agli articoli 23–29.
-5
-
-RS 817.022.21
-
-5
-
-817.022.101
-
-Derrate alimentari e oggetti d'uso
-
 6 L’utilizzazione prevalente di prodotti di latte fermentati al posto del latte può
 
-essere indicata nella denominazione specifica.6
+essere indicata nella denominazione specifica.18
 Art. 23
 
 Gelato alla panna
@@ -351,9 +360,9 @@ Gelato alla panna
 le congelata di panna, latte e sorte di zuccheri. Al posto di panna liquida o latte
 possono anche essere usati burro, panna in polvere o latte in polvere. A complemento possono essere aggiunti altri prodotti di latte.
 2 Il gelato alla panna deve soddisfare i requisiti di cui all’allegato 3.
-3 Nel gelato alla panna non devono essere presenti altri grassi, salvo quelli prove-
+3 Nel gelato alla panna devono essere presenti soltanto grassi fabbricati con ingre-
 
-nienti dagli ingredienti permessi secondo i capoversi 1 e 2.
+dienti permessi secondo gli articoli 22 capoverso 2 e 23 capoversi 1.19
 Art. 24
 
 Gelato alla doppia panna
@@ -380,7 +389,21 @@ Art. 28
 Gelato
 
 Il gelato è un gelato commestibile che soddisfa i requisiti di cui all’allegato 3.
+18
+19
+
+6
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4913).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
 Art. 29
+
+817.022.101
 
 Gelato semifreddo
 
@@ -393,17 +416,6 @@ Polveri per gelati, preparati liquidi per la fabbricazione di gelati
 1 Le polveri per gelati commestibili (polveri per gelato alla panna, per gelato al latte,
 
 per sorbetto, per gelato all’acqua, ecc.) sono miscele conservabili, sottoposte a
-6
-
-6
-
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
-
-Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
-
-817.022.101
-
 trattamento termico, che con l’aggiunta di acqua potabile, latte pastorizzato o panna
 pastorizzata, con o senza additivi come aromi, frutta, succhi di frutta, noci o cioccolato, danno gelati commestibili allo stato gelato o semicongelato.
 2 I preparati liquidi destinati alla fabbricazione di gelati o di gelati semicongelati
@@ -428,50 +440,52 @@ ed essiccati.
 3 La massa di cacao è il prodotto ottenuto con procedimento meccanico da semi di
 
 cacao trasformati, ai quali non sono stati sottratti i grassi naturali.
-4 Il burro di cacao è il grasso ottenuto dalle fave di cacao o da parti di esse.
+4 Il burro di cacao è il grasso ottenuto dalle fave di cacao o da parti di esse. Deve
 
+soddisfare i requisiti di cui all’allegato 4.20
 Art. 32
 
 Cacao in polvere
 
-1 Il cacao in polvere (cacao) è il panello di cacao ottenuto con spremitura idraulica,
+1 Il cacao in polvere (cacao) è un prodotto ottenuto trasformando in polvere le fave
 
-trasformato in polvere con un procedimento meccanico, che soddisfa i requisiti di
-cui all’allegato 4.
+di cacao lavate, sbucciate e tostate. Deve soddisfare i requisiti di cui all’allegato 4.21
 2 Il cacao in polvere povero di grasso (cacao in polvere magro, cacao povero di
 
 grasso o magro, cacao in polvere fortemente sgrassato, cacao fortemente sgrassato) è
 un cacao in polvere che soddisfa i requisiti di cui all’allegato 4.
-3 Il cacao in polvere zuccherato (cacao zuccherato, cioccolato in polvere) è il prodot-
 
-to ottenuto mediante la miscelazione di cacao in polvere e sorte di zuccheri, che
-soddisfa i requisiti di cui all’allegato 4.
-4 Il cacao in polvere zuccherato povero di grasso o magro (cacao zuccherato povero
+20
+21
 
-di grasso o magro, cacao in polvere zuccherato fortemente sgrassato, cacao zuccherato fortemente sgrassato) è un cacao in polvere ottenuto mediante la miscelazione
-di cacao in polvere povero di grasso con sorte di zuccheri, che soddisfa i requisiti di
-cui all’allegato 4.
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
 
 7
 
 817.022.101
-Art. 33
 
 Derrate alimentari e oggetti d'uso
 
-Cacao in polvere zuccherato per uso domestico
+3 Il cioccolato in polvere per bevande (cacao in polvere zuccherato, cacao zucche-
 
-1 Il cacao in polvere zuccherato per uso domestico (cacao zuccherato per uso dome-
+rato), il cioccolato in polvere e il cacao in polvere zuccherato per uso domestico
+sono prodotti ottenuti mediante la miscelazione di cacao in polvere e sorte di zuccheri. Devono soddisfare i requisiti di cui all’allegato 4.22
+4 Il cioccolato in polvere per bevande povero di grasso o magro (cacao in polvere
 
-stico, cioccolato in polvere per uso domestico) è una miscela di cacao in polvere e
-sorte di zuccheri, che soddisfa i requisiti di cui all’allegato 4.
-2 Il cacao in polvere zuccherato povero di grasso o magro per uso domestico (cacao
+zuccherato povero di grasso o magro, cacao zuccherato povero di grasso o magro,
+cacao in polvere zuccherato fortemente sgrassato, cacao zuccherato fortemente
+sgrassato, cioccolato in polvere per bevande fortemente sgrassato) e il cacao in
+polvere zuccherato per uso domestico povero di grasso o magro (cacao zuccherato
+per uso domestico povero di grasso o magro, cacao in polvere zuccherato per uso
+domestico fortemente sgrassato, cacao zuccherato per uso domestico fortemente
+sgrassato) sono miscele di cacao in polvere povero di grasso e sorte di zuccheri.
+Devono soddisfare i requisiti di cui all’allegato 4.23
+Art. 3324
 
-zuccherato povero di grasso o magro per uso domestico, cacao in polvere zuccherato
-fortemente sgrassato per uso domestico, cacao zuccherato fortemente sgrassato per
-uso domestico) è una miscela di cacao in polvere povero di grasso e sorte di zuccheri, che soddisfa i requisiti di cui all’allegato 4.
-
-Sezione 2: Cioccolati e altri prodotti di cacao
+Sezione 2: Cioccolato e altri prodotti di cioccolato o cacao25
 Art. 34
 
 Cioccolato
@@ -492,11 +506,33 @@ Cioccolato al latte e cioccolato al latte per uso domestico
 Il cioccolato al latte e il cioccolato al latte per uso domestico sono prodotti ottenuti
 con prodotti di cacao, sorte di zuccheri e latte o prodotti di latte, che soddisfano i
 requisiti di cui all’allegato 5.
-Art. 37
+
+22
+23
+24
+25
+
+8
+
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Abrogato dal n. I dell’O del DFI dell'11 mag. 2009, con effetto dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
+Art. 3726
+
+817.022.101
 
 Cioccolato al latte magro
 
-Il cioccolato al latte magro è un cioccolato contenente un parte di latte magro (liquido o disidratato), che soddisfa i requisiti di cui all’allegato 5.
+Il cioccolato al latte magro è un cioccolato al latte contenente una parte di latte
+magro (liquido o disidratato). Deve soddisfare i requisiti di cui all’allegato 5.
 Art. 38
 
 Cioccolato alla panna e cioccolato alla doppia panna
@@ -509,14 +545,7 @@ Granelli di cioccolato, fiocchi di cioccolato
 
 I granelli di cioccolato o fiocchi di cioccolato sono cioccolato in forma di granelli o
 fiocchi, che soddisfano i requisiti di cui all’allegato 5.
-
-8
-
-Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
-
 Art. 40
-
-817.022.101
 
 Granelli di cioccolato al latte, fiocchi di cioccolato al latte
 
@@ -531,20 +560,16 @@ Cioccolato alle nocciole gianduia
 e nocciole finemente macinate, che soddisfa i requisiti di cui all’allegato 5.
 2 È permessa l’aggiunta di:
 
-a.
-
-latte, latte parzialmente o totalmente scremato oppure suoi componenti; il
-prodotto finito non deve contenere più del 5 per cento in massa di sostanza
+a.27 latte o sostanza secca di latte ottenuta per evaporazione, in proporzione tale
+che il prodotto finito non contenga più del 5 per cento in massa di sostanza
 secca totale di latte;
-
 b.
+
+Art. 42
 
 mandorle, nocciole e altre noci, intere o in pezzi; il peso di tali ingredienti,
 compreso quello delle nocciole macinate, non deve superare il 60 per cento
 in massa del peso del prodotto.
-
-Art. 42
-
 Cioccolato al latte e alle nocciole gianduia
 
 1 Il cioccolato al latte e alle nocciole gianduia è una derrata alimentare ottenuta con
@@ -555,20 +580,40 @@ all’allegato 5.
 
 dienti, compreso quello delle nocciole macinate, non deve superare il 60 per cento in
 massa del peso del prodotto.
-Art. 43
+
+26
+27
+
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+9
+
+817.022.101
+Art. 4328
+
+Derrate alimentari e oggetti d'uso
 
 Cioccolato bianco
 
-Il cioccolato bianco è una derrata alimentare ottenuta con burro di cacao, sorte di
-zuccheri, latte ed eventualmente latte totalmente o parzialmente scremato oppure
-suoi componenti, che soddisfa i requisiti di cui all’allegato 5.
+Il cioccolato bianco è una derrata alimentare ottenuta da burro di cacao, sorte di zuccheri, latte o latticini. Deve soddisfare i requisiti di cui all’allegato 5.
+Art. 43a29
+
+Chocolate a la taza e chocolate familiar a la taza
+
+Il chocolate a la taza e il chocolate familiar a la taza sono prodotti ottenuti da prodotti del cacao, da sorte di zuccheri e da farina oppure da amido di grano, di riso o di
+mais. Devono soddisfare i requisiti di cui all’allegato 5.
 Art. 44
 
 Cioccolato di copertura
 
-1 Il cioccolato di copertura (copertura) è cioccolato con un tenore minimo di burro di
+1 Il
 
-cacao e di sostanza secca sgrassata di cacao conforme ai requisiti di cui all’allegato 5.
+cioccolato di copertura (copertura) è cioccolato con un tenore minimo di
+sostanza secca di cacao totale, di burro di cacao e di sostanza secca di cacao sgrassata conformemente ai requisiti di cui all’allegato 5.30
+
 2 Il cioccolato di copertura scuro deve presentare i tenori minimi di cui all’allega-
 
 to 5.
@@ -578,49 +623,58 @@ tenore minimo di sostanza grassa conforme ai requisiti di cui all’allegato 5.
 4 Il cioccolato di copertura bianco (copertura bianca) è cioccolato bianco con un
 
 tenore minimo di sostanza grassa conforme ai requisiti di cui all’allegato 5.
-
-9
-
-817.022.101
-Art. 45
-
-Derrate alimentari e oggetti d'uso
+Art. 4531
 
 Cioccolato ripieno
 
-1 Il cioccolato ripieno è una derrata alimentare la cui parte esterna è costituita da uno
+1 Il cioccolato ripieno (cioccolato ripieno di …) è una derrata alimentare la cui parte
 
-dei cioccolati menzionati negli articoli 34–38 e 41–44. Deve presentare i contenuti
-minimi prescritti nell’allegato 5 per il cioccolato utilizzato.
-2 I prodotti di panetteria e biscotteria che presentano una parte esterna secondo il
+esterna è costituita da uno dei cioccolati menzionati negli articoli 34–38 e 41–44.
+Deve presentare i contenuti minimi prescritti nell’allegato 5 per il cioccolato utilizzato.
+2 I prodotti di panetteria, i prodotti di panetteria di piccolo formato e il gelato commestibile che presentano una parte esterna secondo il capoverso 1 non sottostanno
+alla presente disposizione.
 
-capoverso 1 non sottostanno alla presente disposizione.
-Art. 467
+Art. 4632
 
-Praliné, praline
+Pralinés, praline
 
 I pralinés o praline sono derrate alimentari della dimensione di un bocconcino,
 costituiti da:
 a.
+28
+29
+30
+31
+32
+
+10
 
 cioccolato ripieno;
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4913).
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 b.
 
+817.022.101
+
 una sola sorta di cioccolato secondo gli articoli 34–38 e 41–44;
 
-c.
-
-strati sovrapposti di cioccolati secondo gli articoli 34–38 e 41–44 e strati di
-altre sostanze commestibili; la parte dei cioccolati utilizzati deve presentare i
+c.33 strati sovrapposti di cioccolati secondo gli articoli 34–38 e 41–44 e strati di
+altre derrate alimentari; la parte dei cioccolati utilizzati deve presentare i
 tenori minimi prescritti nell’allegato 5; oppure
-
-c.
-
-una miscela di cioccolati secondo gli articoli 34–38 e 43–44 con altre
-sostanze commestibili; la parte dei cioccolati utilizzati deve presentare i
-tenori minimi prescritti nell’allegato 5.
-
+d.34 una miscela di cioccolati secondo gli articoli 34–38 e 43–44 con altre derrate
+alimentari; la parte dei cioccolati utilizzati deve presentare i tenori minimi
+prescritti nell’allegato 5.
 Art. 47
 
 Articoli di confetteria al cioccolato
@@ -630,15 +684,18 @@ come bouchées, branches o bastoncini, che contengono cioccolato (art. 34–38,
 nonché 43) o burro di cacao o che sono coperti con cioccolato di copertura. I tenori
 minimi di cioccolato, burro di cacao o cioccolato di copertura sono conformi alle
 prescrizioni dell’allegato 5.
-Art. 48
+Art. 4835
 
 Calcolo delle percentuali
 
 1 Prima di calcolare le percentuali stabilite nell’allegato 5 per le derrate alimentari di
 
-cui agli 34–38 e 43 occorre dedurre i seguenti componenti dalla massa dei prodotti
-finiti:
-a.8 gli ingredienti secondo l’articolo 51 capoverso 2;
+cui agli articoli 34–38 e 43–44, dalla massa dei prodotti finiti vanno dedotte le
+seguenti componenti:
+a.
+
+gli ingredienti secondo l’articolo 51 capoverso 2;
+
 b.
 
 gli aromi aggiunti;
@@ -647,32 +704,38 @@ c.
 
 gli emulsionati aggiunti.
 
-2 Per i cioccolati ripieni e i pralinés la percentuale di cioccolato prescritta si calcola
+2 Il contenuto minimo dei cioccolati ripieni e dei pralinés si calcola dopo aver
 
-secondo il peso totale del prodotto finito, compresa la guarnitura.
+dedotto il peso degli ingredienti di cui all’articolo 51 capoverso 2 e il peso del
+ripieno.
+3 Per i cioccolati ripieni e i pralinés la percentuale di cioccolato si calcola secondo il
 
-7
-8
-
-10
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
-
-Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
-
+peso totale del prodotto finito, compreso il ripieno.
 Art. 49
-
-817.022.101
 
 Prodotti per la preparazione di bevande al cacao
 
 I prodotti per la preparazione di bevande al cacao sono miscele di cacao in polvere o
 di cacao in polvere povero di grasso sotto forma di polvere, granulato o soluzione
 (concentrato) con ingredienti come sorte di zuccheri, latte o componenti del latte.
+
+33
+34
+35
+
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
+
+11
+
+817.022.101
 Art. 50
+
+Derrate alimentari e oggetti d'uso
 
 Paste per glassare con acqua e paste per glassare grasse
 
@@ -686,16 +749,18 @@ Art. 51
 
 Ingredienti ammessi
 
-1 Ai cioccolati secondo gli articoli 34–37 e 43–44 è permesso aggiungere anche
+1 Ai cioccolati di cui agli articoli 34–37 e 43–44 possono essere aggiunti, oltre al
 
-grassi o oli vegetali diversi dal burro di cacao fino al 5 per cento in massa del prodotto finito. Il tenore minimo prescritto di burro di cacao e di sostanza secca totale di
-cacao non deve tuttavia essere ridotto.
+burro di cacao, i grassi vegetali descritti ed elencati nell’allegato 6. L’aggiunta può
+raggiungere al massimo il 5 per cento in massa del prodotto finito, da cui vanno
+dedotti gli altri ingredienti di cui all’articolo 51 capoverso 2. Il tenore minimo prescritto di burro di cacao e di sostanza secca totale di cacao non deve tuttavia essere
+ridotto.36
 2 È permesso aggiungere altri ingredienti ai cioccolati secondo gli articoli 34–38
 e 43–44. La quantità globale di tali ingredienti non deve essere superiore il 40 per
 cento in massa del peso totale.
-3 Non è permessa l’aggiunta di farine di cereali, amidi nonché grassi e oli animali,
+3 Non è permesso aggiungere farine di cereali, amidi nonché grassi e oli animali,
 
-eccettuato il grasso di latte.
+eccettuato il grasso di latte, salvo nei casi in cui tale aggiunta è espressamente autorizzata.37
 
 Sezione 3: Caratterizzazione
 Art. 52
@@ -714,6 +779,11 @@ con l’indicazione degli ingredienti aggiunti ai sensi dell’articolo 51 capov
 
 2 Un’indicazione ai sensi del capoverso 1 lettera b è vietata per l’aggiunta di:
 
+36
+37
+
+12
+
 a.
 
 latte e latticini ai cioccolati secondo gli articoli 34, 35 e 44;
@@ -728,18 +798,29 @@ c.
 altri ingredienti che sono stati incorporati in modo da non essere praticamente individuabili, se la quantità dell’ingrediente è inferiore al 5 per cento in
 massa del prodotto finito.
 
-11
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 817.022.101
-Art. 53
 
-Derrate alimentari e oggetti d'uso
+3 Le denominazioni specifiche possono essere impiegate a complemento delle desi-
+
+gnazioni di altri prodotti sempre che non possano essere confuse con tali prodotti.38
+4 Le denominazioni specifiche dei prodotti di cui agli articoli 34–43 e 44–46 che
+
+vengono immessi in commercio come miscele possono essere sostituite dalle denominazioni «miscela di cioccolato/miscela di praline» o «miscela di cioccolato ripieno/miscela di praliné ripieni» o da denominazioni analoghe.39
+Art. 53
 
 Ulteriore caratterizzazione
 
-1 Oltre alle indicazioni secondo l’articolo 2 OCDerr9 deve figurare l’indicazione del
+1 Oltre alle indicazioni secondo l’articolo 2 OCDerr40, l’indicazione «Cacao: … %
 
-contenuto minimo di sostanza secca di cacao in per cento in massa, nei seguenti casi:
+almeno» deve specificare il tenore minimo di sostanza secca di cacao in per cento di
+massa di:41
 a.
 
 cacao in polvere zuccherato;
@@ -772,9 +853,61 @@ h.
 
 cioccolato al latte per uso domestico;
 
-i.
+i.42 cioccolato in polvere;
+j.43 granelli di cioccolato e fiocchi di cioccolato;
+k.44 cioccolato di copertura;
+l.45 cioccolato alle nocciola gianduia;
+m.46 granelli di cioccolato al latte e fiocchi di cioccolato al latte;
 
-...10
+38
+39
+40
+41
+42
+43
+44
+45
+46
+
+Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+13
+
+817.022.101
+
+Derrate alimentari e oggetti d'uso
+
+n.47 cioccolato di copertura al latte;
+o.48 cioccolato al latte e alle nocciola gianduia;
+p.49 cioccolato alla panna;
+q.50 cioccolato al latte magro;
+r.51 Chocolate a la taza e Chocolate familiar a la taza.
+1bis Oltre alle indicazioni secondo l’articolo 2 OCDerr, va specificato il tenore di
+burro di cacao di:
+
+a.
+
+cacao in polvere povero di grasso;
+
+b.
+
+cacao in polvere zuccherato povero di grasso o magro.52
 
 2 Per gli articoli di cioccolato, venduti in pezzi sotto forma di uova, coniglietti,
 
@@ -798,18 +931,37 @@ c.
 per i prodotti di cui agli articoli 45–47, non interamente fabbricati a partire
 da cioccolato secondo la lettera a, occorre inoltre indicare il Paese di provenienza di tale cioccolato.
 
-4 Per gli articoli di cioccolato che, oltre a burro di cacao, contengono anche altri
+4 L’etichetta dei prodotti di cioccolato che contengono altri grassi vegetali oltre al
 
-grassi vegetali, deve figurare nel medesimo campo visivo dell’elenco degli ingredienti la menzione «oltre a burro di cacao contiene anche altri grassi vegetali».
+burro di cacao deve recare la menzione: «contiene altri grassi vegetali oltre al burro
+di cacao». Tale menzione deve apparire nello stesso campo visivo dell’elenco degli
+ingredienti, ben distinta da questo, accanto alla denominazione specifica e deve
+avere caratteri di dimensioni almeno pari a detto elenco e in grassetto.53
 
-9
-10
+47
+48
+49
+50
+51
+52
+53
 
-12
+14
 
-RS 817.022.21
-Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4913).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
 
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
@@ -824,62 +976,121 @@ Capitolo 8: Entrata in vigore
 Art. 55
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizione finale della modifica del 15 novembre 200611
+Disposizione finale della modifica del 15 novembre 200654
 Le derrate alimentari interessate dalle modifiche di cui alle cifre I e II possono
 essere importate, fabbricate e caratterizzate secondo il diritto anteriore ancora fino al
 31 dicembre 2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle scorte.
 
-11
+Disposizione transitoria della modifica dell’11 maggio 200955
+Le derrate alimentari che non sono conformi alla modifica dell’11 maggio 2009
+della presente ordinanza possono essere importate, fabbricate, caratterizzate e consegnate ai consumatori sino al 30 aprile 2010.
+
+54
+55
 
 RU 2006 4913
+RU 2009 1977 2565
 
-13
+15
 
 817.022.101
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 112
-(art. 2 cpv. 2, 11 cpv. 2 e 13)
+Allegato 156
+(art. 2, 13a e 14)
 
-Requisiti delle sorte di zuccheri e dei prodotti di sorte di zuccheri
-1. Zucchero
-a. Tenore di saccarosio
+Sorte di zuccheri
+1. Zucchero (zucchero bianco)
+Il saccarosio purificato e cristallizzato, di qualità ineccepibile e usuale nel commercio, rispondente alle caratteristiche seguenti:
+a. Polarizzazione
 b. Tenore di zucchero invertito
 c. Perdita all’essiccazione
 
-min. 99,7 per cento in massa
+min. 99,7 °Z
 max. 0,04 per cento in massa
+max. 0,06 per cento in massa
+
+2. Zucchero di fabbrica
+Il saccarosio purificato e cristallizzato, di qualità ineccepibile e usuale nel commercio, rispondente alle caratteristiche seguenti:
+a. Polarizzazione
+b. Tenore di zucchero invertito
+c. Perdita all’essiccazione
+
+min. 99,5 °Z
+max. 0,1 per cento in massa
 max. 0,1 per cento in massa
 
-2. Zucchero greggio
-a. Tenore di saccarosio
-b. Tenore di acqua
-
-min. 90,0
-max. 1,5
-
-per cento in massa
-per cento in massa
+3. Zucchero greggio
+Lo zucchero greggio è saccarosio parzialmente purificato che è stato cristallizzato a
+partire da sughi zuccherini parzialmente purificato soltanto mediante centrifugazione
+o essiccazione. È caratterizzato da cristalli di saccarosio ricoperti una pellicola di
+melassa.
+4. Zucchero liquido
+Soluzione acquosa di saccarosio con le caratteristiche seguenti:
+a. Sostanza secca
+b. Tenore di zucchero invertito (quoziente
+tra fruttosio e glucosio: 1,0 ± 0,2)
+c. Ceneri conduttimetriche
 
 min. 62
+max.
+max.
+
+per cento in massa
+
+3
+per cento in massaa
+0,1 per cento in massaa
+
+5. Zucchero invertito liquido
+Soluzione acquosa di saccarosio parzialmente invertito mediante idrolisi nella quale
+non predomina la parte di zucchero invertito e che presenta le seguenti caratteristiche:
+a. Sostanza secca
+b. Tenore di zucchero invertito (quoziente
+tra fruttosio e glucosio: 1,0 ± 0,1)
+c. Ceneri conduttimetriche
+
+56
+
+16
+
+min. 62
+
+per cento in massa
+
 min. 3
+per cento in massaa
 max. 50
-max. 0,4
+per cento in massaa
+max. 0,4 per cento in massaa
 
-per cento in massa
-per cento in massaa
-per cento in massaa
-per cento in massaa
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag.
+2009 (RU 2009 1977).
+
+817.022.101
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
+6. Sciroppo di zucchero invertito
+Soluzione acquosa, anche cristallizzata, di saccarosio parzialmente invertito
+mediante idrolisi che soddisfa i seguenti requisiti:
+a. Sostanza secca
+b. Tenore di zucchero invertito (quoziente
+tra fruttosio e glucosio: 1,0 ± 0,1)
+c. Ceneri conduttimetriche
 
 min. 62
-oltre 50
-max. 0,4
 
 per cento in massa
-per cento in massaa
-per cento in massaa
 
+oltre 50
+per cento in massaa
+max. 0,4 per cento in massaa
+
+7. Sciroppo di glucosio
+Soluzione acquosa purificata e concentrata di saccaridi ottenuti da amido e/o da
+inulina, che sono idonei all’alimentazione e presentano le seguenti caratteristiche:
 a. Sostanza secca
 b. Equivalente destrosio
 
@@ -889,26 +1100,20 @@ min. 20
 c. Ceneri solfatate
 d. Tenore di fruttosio
 
-max. 1
-max. 5
+max.
+max.
+
+1
+5
 
 per cento in massa
-per cento in massaa, espresso
-come D-glucosio
+per cento in massaa,
+espresso come D-glucosio
 per cento in massaa
 per cento in massaa
 
-3. Zucchero invertito liquido
-a. Sostanza secca
-b. Tenore di zucchero invertito
-c. Ceneri conduttimetriche
-4. Sciroppo di zucchero invertito
-a. Sostanza secca
-b. Tenore di zucchero invertito
-c. Ceneri conduttimetriche
-5. Sciroppo di glucosio
-
-6. Sciroppo di glucosio essiccato
+8. Sciroppo di glucosio essiccato
+Sciroppo di glucosio parzialmente essiccato con le seguenti caratteristiche:
 a. Sostanza secca
 b. Equivalente destrosio
 
@@ -918,54 +1123,54 @@ min. 20
 c. Ceneri solfatate
 d. Tenore di fruttosio
 
-max. 1
-max. 5
+max.
+max.
+
+1
+5
 
 per cento in massa
-per cento in massaa, espresso
-come D-glucosio
+per cento in massaa,
+espresso come D-glucosio
 per cento in massaa
 per cento in massaa
 
-7. Zucchero d’uva (glucosio o destrosio) con acqua di cristallizzazione
-a. Tenore di glucosio
-
-12
-
-14
-
-min. 99,5
-
-per cento in massaa
-
-Aggiornato dal n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
-
-Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
-
+9. Glucosio (zucchero d’uva o destrosio) con acqua di cristallizzazione
+D-glucosio purificato e cristallizzato con una molecola d’acqua di cristallizzazione e
+che presenta le seguenti caratteristiche:
+a. Tenore di D-glucosio (destrosio)
 b. Sostanza secca
 c. Ceneri solfatate
 
+min. 99,5 per cento in massaa
 min. 90
-max. 0,25
+per cento in massa
+max. 0,25 per cento in massaa
+
+10. Glucosio (zucchero d’uva o destrosio) senza acqua di cristallizzazione
+D-glucosio purificato e cristallizzato senza acqua di cristallizzazione e
+con le seguenti caratteristiche:
+a. Tenore di glucosio
+b. Sostanza secca
+c. Ceneri solfatate
+
+min. 99,5 per cento in massaa
+min. 98
+per cento in massa
+max. 0,25 per cento in massaa
+
+17
 
 817.022.101
 
-per cento in massa
-per cento in massaa
+Derrate alimentari e oggetti d'uso
 
-8. Zucchero d’uva (glucosio o destrosio) senza acqua di cristallizzazione
-a. Tenore di glucosio
+11. Zucchero di frutta (fruttosio o levulosio)
+D-fruttosio purificato, cristallizzato e con le seguenti caratteristiche:
+a. Tenore di fruttosio
 b. Sostanza secca
 c. Ceneri solfatate
-
-min. 99,5
-min. 98
-max. 0,25
-
-per cento in massaa
-per cento in massa
-per cento in massaa
+d. Tenore di glucosio
 
 min. 98
 min. 99,5
@@ -977,53 +1182,113 @@ per cento in massa
 per cento in massaa
 per cento in massa
 
-min. 10
+12. Zucchero di latte (lattosio)
+Lo zucchero di latte (lattosio) è una sorta di zucchero naturalmente presente nel
+latte; è normalmente ottenuto dal siero di latte e presenta le seguenti caratteristiche:
+a. Tenore di lattosio anidro
 
-per cento in massa
+min. 99
 
-min. 2
+per cento in massaa
 
-per cento in massa
+Può essere anidro, contenere una molecola di acqua o essere una miscela delle due
+forme.
+13. Zucchero di malto (maltosio)
+Lo zucchero di malto (maltosio) è la sorta di zucchero che viene ottenuta da materie
+prime amidacee mediante scissione enzimatica.
+14. Trealosio
+Il trealosio è un disaccaride non riducente consistente in due frazioni di glucosio
+collegate da un legame glucosidico α,1,1. È ricavato da amido liquidificato mediante
+procedimento enzimatico in più stadi e presenta le seguenti caratteristiche:
+a. Tenore di trealosio
+b. Perdita all’essiccazione (60 °C, 5 h)
+c. Tenore di ceneri
+
+per cento in massaa
+min. 98
+max. 1,5 per cento in massa
+max. 0,05 per cento in massa
+
+15. Isomaltulosio
+L’isomaltulosio è un disaccaride riducente consistente in una frazione di glucosio
+collegata a una frazione di fruttosio da un legame glucosidico α,1,6. È ricavato dal
+saccarosio mediante procedimento enzimatico; il monoidrato è la forma immessa in
+commercio. Esso presenta le seguenti caratteristiche:
+a. Tenore di isomaltulosio
+b. Perdita all’essiccazione (60 °C, 5 h)
+
+min. 98
+per cento in massaa
+max. 6,5 per cento in massa
+
+16. D-tagatosio
+Il D-tagatosio (sinonimo: D-lyso-esulosio) è un cetoesosio, un epímero C-4
+del D-fruttosio. Si ottiene mediante isomerizzazione del D-galattosio in ambiente
+alcalino in presenza di calcio. Esso presenta le seguenti caratteristiche:
+a. Tenore di D-tagatosio
+b. Perdita all’essiccazione (102 °C, 2 h)
+a
+
+18
+
+riferito alla massa secca
+
+min. 98
+per cento in massaa
+max. 0,5 per cento in massa
+
+817.022.101
+
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
+Allegato 1a57
+(art. 3, 11 cpv. 4, 13 e 15 cpv. 2)
+
+Prodotti di sorte di zuccheri e di dolcificanti alla frutta
+1. Sorte di zuccheri in tavolette
+Tenore di burro di cacao,
+amido e additivi autorizzati
 
 max. 5
 
 per cento in massa
 
-min. 98
-max. 1,5
-max. 0,05
+min. 10
 
-per cento in massaa
-per cento in massa
 per cento in massa
 
-9. Zucchero di frutta (fruttosio)
-a. Tenore di fruttosio
-b. Sostanza secca
-c. Ceneri solfatate
-d. Tenore di glucosio
-10. Zucchero vanigliato
-Tenore di frutto della vaniglia essiccato
-11. Zucchero vanillinato
+min.
+
+per cento in massa
+
+2. Zucchero vanigliato
+Tenore di frutto della vaniglia essiccato o
+quantitativo corrispondente di estratto
+3. Zucchero vanillinato
 Tenore di vanillina
-12. Sorte di zuccheri in tavolette
-Tenore di burro di cacao, amido e
-additivi autorizzati
-13. Trealosio
-a. Tenore di trealosio
-b. Perdita all’essicazione (60ºC, 5h)
-c. Tenore di ceneri
-a
 
-riferito alla massa secca
+2
 
-15
+4. Dolcificante alla frutta
+a. Massa secca
+b. Ceneri
+
+57
+
+min. 70
+per cento in massa
+max. 0,18 per cento in massa
+
+Introdotto dal n. II cpv. 2 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+
+19
 
 817.022.101
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 213
+Allegato 258
 (art. 17 cpv. 2, 18 cpv. 2, 19 cpv. 2 e 21)
 
 Requisiti degli articoli di confetteria e dei dolciumi
@@ -1073,9 +1338,9 @@ Tenore di grasso di latte
 5. Caramelle alla panna
 Tenore di grasso di latte
 
-13
+58
 
-16
+20
 
 Aggiornato dal n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4913).
@@ -1143,63 +1408,91 @@ min. 3 per cento in massa
 min. 8 per cento in massa
 min. 30 per cento in massa
 
-17
+21
 
 817.022.101
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 414
-(art. 32 e 33)
+Allegato 459
+(art. 31 cpv. 4 e 32)
 
-Requisiti del cacao in polvere
-1. Cacao in polvere
+Requisiti del cacao in polvere, del cioccolato in polvere
+e del burro di cacao
+1. Cacao in polvere (cacao)
 a. Tenore di burro di cacao
 b. Tenore di acqua
 
-min. 20 per cento in massaa
-max. 9 per cento in massaa
+min. 20
+max. 9
 
-2. Cacao in polvere magro
+per cento in massaa
+per cento in massa
+
+2. Cacao in polvere povero di grasso (cacao in polvere magro, cacao povero
+di grasso o magro, cacao in polvere fortemente sgrassato, cacao fortemente
+sgrassato)
 Tenore di burro di cacao
 
-max. 20 per cento in massaa
+meno del 20
 
-3. Cacao in polvere zuccherato
+per cento in massaa
+
+3. Cioccolato in polvere per bevande (cacao in polvere zuccherato, cacao
+zuccherato) e cacao in povere zuccherato per uso domestico (cacao zuccherato
+per uso domestico, cioccolato in polvere per uso domestico)
 Tenore di cacao in polvere
 
-min. 32 per cento in massa
+min. 25
 
-4. Cacao in polvere magro zuccherato
-Tenore di cacao in polvere magro
+per cento in massa
 
-min. 32 per cento in massa
+4. Cioccolato in polvere per bevande povero di grasso o magro (cacao in polvere
+zuccherato povero di grasso, cacao in polvere zuccherato magro, cacao in
+polvere zuccherato magro o povero di grasso, cacao in polvere zuccherato
+fortemente sgrassato, cioccolato in polvere per bevande fortemente sgrassato) e
+cacao in polvere per uso domestico zuccherato povero di grasso o magro (cacao
+per uso domestico zuccherato povero di grasso o magro, cacao in polvere per
+uso domestico zuccherato fortemente sgrassato, cacao per uso domestico
+zuccherato fortemente sgrassato)
+Tenore di cacao in polvere povero di grasso
 
-5. Cacao in polvere zuccherato per uso domestico
+min. 25
+
+per cento in massa
+
+min. 32
+
+per cento in massa
+
+5. Cioccolato in polvere
 Tenore di cacao in polvere
+6. Burro di cacao
+a. Tenore di acidi grassi (espresso in acido oleico)
+b. Tenore di insaponificabili
+(determinato all’etere di petrolio)
+c. Tenore di in saponificabili nel burro di cacao
+di pressione (determinato all’etere di petrolio)
 
-min. 25 per cento in massa
-
-6. Cacao in polvere magro zuccherato per uso domestico
-Tenore di cacao in polvere magro
-
-min. 25 per cento in massa
+max. 1,75 per cento in massa
+max. 0,5 per cento in massa
+max. 0,35 per cento in massa
 
 a
 
 riferito alla massa secca
 
-14
+59
 
-Aggiornato dal n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4913).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag.
+2009 (RU 2009 1977).
 
-18
+22
 
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 817.022.101
-Allegato 5
+Allegato 560
 (art. 34–47)
 
 Requisiti del cioccolato
@@ -1225,48 +1518,53 @@ almeno 18 per cento in massa
 a. Sostanza secca di cacao totale
 b. Sostanza secca di latte
 
+c. Sostanza secca di cacao sgrassata
+d. Grasso di latte
+e. Tenore totale di grasso
+(burro di cacao e grasso di latte)
+
 almeno 25 per cento in massa
 almeno 14 per cento in massa di
 latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato,
-panna, burro o grasso di latte parzialmente o completamente disidratati
-c. Sostanza secca di cacao sgrassata
+panna, burro o grasso di latte parzialmente o completamente
+disidratati
 almeno 2,5 per cento in massa
-d. Grasso di latte
 almeno 3,5 per cento in massa
-e. Tenore totale di grasso (ottenuto da burro di almeno 25 per cento in massa
-cacao e grasso di latte)
+almeno 25 per cento in massa
+
 4. Cioccolato al latte per uso domestico (calcolo secondo l’art. 48)
 a. Sostanza secca di cacao totale
 b. Sostanza secca di latte
 
+c. Sostanza secca di cacao sgrassata
+d. Grasso di latte
+e. Tenore totale di grasso
+(burro di cacao e grasso di latte)
+
+60
+
 almeno 20 per cento in massa
 almeno 20 per cento in massa di
 latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato,
-panna, burro o grasso di latte parzialmente o completamente disidratati
-c. Sostanza secca di cacao sgrassata
+panna, burro o grasso di latte parzialmente o completamente
+disidratati
 almeno 2,5 per cento in massa
-d. Grasso di latte
 almeno 3,5 per cento in massa
-e. Tenore totale di grasso (ottenuto da burro di almeno 25 per cento in massa
-cacao e grasso di latte)
+almeno 25 per cento in massa
 
-19
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag.
+2009 (RU 2009 1977).
+
+23
 
 817.022.101
 
 Derrate alimentari e oggetti d'uso
 
 5. Cioccolato al latte magro (calcolo secondo l’art. 48)
-a. Sostanza secca di cacao totale
+Grasso di latte
 
-b. Sostanza secca di latte
-
-almeno 25 per cento in massa; in
-caso d’impiego di burro di cacao
-la percentuale di sostanza secca di
-cacao deve essere di almeno
-10 per cento in massa
-almeno 12,5 per cento in massa
+al massimo 1 per cento in massa
 
 6. Cioccolato alla panna (calcolo secondo l’art. 48)
 Grasso di latte
@@ -1281,30 +1579,35 @@ almeno 10 per cento in massa
 8. Granelli di cioccolato, fiocchi di cioccolato
 a. Burro di cacao
 b. Sostanza secca di cacao totale
+c. Sostanza secca di cacao sgrassata
 
 almeno 12 per cento in massa
 almeno 32 per cento in massa
+almeno 14 per cento in massa
 
 9. Granelli di cioccolato al latte, fiocchi di cioccolato al latte
 a. Sostanza secca di cacao totale
-b. Sostanza secca di latte totale
+b. Sostanza secca di latte
+
+c. Sostanza secca di cacao sgrassata
+d. Grasso di latte
+e. Tenore totale di grasso
+(burro di cacao e grasso di latte)
 
 almeno 20 per cento in massa
 almeno 12 per cento in massa di
-latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato,
-panna, burro o grasso di latte parzialmente o completamente disidratati
-c. Sostanza secca di cacao sgrassata
+latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato o
+panna, oppure di panna, burro o
+grasso di latte parzialmente o
+completamente disidratati
 almeno 2,5 per cento in massa
-d. Grasso di latte
 almeno 3,5 per cento in massa
-e. Tenore totale di grasso (ottenuto da burro di almeno 12 per cento in massa
-cacao e grasso di latte)
+almeno 12 per cento in massa
+
 10. Cioccolato alle nocciole gianduia
 a. Sostanza secca di cacao totale
 b. Sostanza secca di cacao sgrassata
 c. Nocciole finemente macinate
-
-20
 
 almeno 32 per cento in massa
 (riferita alla parte di cioccolato)
@@ -1314,36 +1617,50 @@ almeno 20 per cento in massa e al
 massimo 40 per cento in massa
 (riferito al prodotto finito)
 
+11. Cioccolato al latte e alle nocciole gianduia
+a. Sostanza secca di latte totale
+
+24
+
+almeno 10 per cento in massa
+(riferito alla parte di cioccolato) di
+latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato o
+panna, oppure di panna, burro o
+grasso di latte parzialmente o
+
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
+b. Nocciole finemente macinate
 
 817.022.101
 
-11. Cioccolato al latte e alle nocciole gianduia
-a. Sostanza secca di latte totale
-b. Nocciole finemente macinate
-
-almeno 10 per cento in massa
-(riferito alla parte di cioccolato)
+completamente disidratati
 almeno 15 per cento in massa e al
 massimo 40 per cento in massa
 (riferito al prodotto finito)
 
 12. Cioccolato bianco (calcolo secondo l’art. 48)
 a. Burro di cacao
-b. Sostanza secca di latte totale ottenuta dai
-componenti menzionati all’articolo 43
+b. Sostanza secca di latte totale
+
 c. Grasso di latte
 
 almeno 20 per cento in massa
-almeno 14 per cento in massa
+almeno 14 per cento in massa di
+latte intero parzialmente o completamente disidratato, latte parzialmente o completamente scremato o
+panna, oppure di panna, burro o
+grasso di latte parzialmente o
+completamente disidratati
 almeno 3,5 per cento in massa
 
 13. Cioccolato di copertura
 a. Burro di cacao
 b. Sostanza secca di cacao sgrassata
+c. Sostanza secca di cacao totale
 
 almeno 31 per cento in massa
 almeno 2,5 per cento in massa
+almeno 35 per cento in massa
 
 14. Cioccolato di copertura scuro
 a. Burro di cacao
@@ -1353,7 +1670,8 @@ almeno 31 per cento in massa
 almeno 16 per cento in massa
 
 15. Cioccolato di copertura al latte
-Tenore di grasso
+Tenore di grasso totale
+(burro di cacao e grasso del latte)
 
 almeno 31 per cento in massa
 
@@ -1368,7 +1686,34 @@ e 41–44
 
 almeno 25 per cento in massa
 
-18. Pralinés (calcolo secondo l’art. 48)
+18. Chocolate a la taza
+a. Sostanza secca di cacao totale
+b. Burro di cacao
+c. Sostanza secca di cacao sgrassata
+d. Farina o amidi
+
+almeno 35 per cento in massa
+almeno 18 per cento in massa
+almeno 14 per cento in massa
+al massimo 8 per cento in massa
+
+19. Chocolate familiar a la taza
+a. Sostanza secca di cacao totale
+b. Burro di cacao
+c. Sostanza secca di cacao sgrassata
+d. Farina o amidi
+
+almeno 30 per cento in massa
+almeno 18 per cento in massa
+almeno 12 per cento in massa
+al massimo 18 per cento in massa
+25
+
+817.022.101
+
+Derrate alimentari e oggetti d'uso
+
+20. Pralinés, praline (calcolo secondo l’art. 48)
 Strati di cioccolati
 (art. 34–38 e 41–44) oppure
 miscele di cioccolati
@@ -1377,19 +1722,90 @@ miscele di cioccolati
 almeno 25 per cento in massa
 almeno 25 per cento in massa
 
-19. Articoli di confetteria al cioccolato
+21. Articoli di confetteria al cioccolato
 Cioccolato (art. 34–38 nonché 43) oppure
 burro di cacao oppure
 cioccolato di copertura (art. 44)
+
+26
 
 almeno 10 per cento in massa
 almeno 10 per cento in massa
 almeno 20 per cento in massa
 
-21
+Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
+
+817.022.101
+Allegato 661
+(art. 51 cpv. 1)
+
+Grassi vegetali diversi dal burro di cacao ammessi nei cioccolati
+1 I grassi vegetali sono, singolarmente o miscelati, equivalenti al burro di cacao e
+
+rispondono ai seguenti criteri:
+a.
+
+sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt, StOSt62.
+
+b.
+
+sono miscelabili in qualunque proporzione con il burro di cacao e compatibili con le sue proprietà fisiche (punto di fusione e temperatura di cristallizzazione, velocità di fusione, necessità di trattamento di tempra);
+
+c.
+
+sono ottenuti esclusivamente mediante procedimento di raffinazione e/o frazionamento; è esclusa la modificazione enzimatica della struttura del trigliceride.
+
+2 A norma di tali criteri possono essere utilizzati i seguenti grassi vegetali, ricavati
+
+dalle seguenti piante:
+Nome comune dei grassi vegetali
+
+Nome scientifico delle piante da cui possono essere
+ricavati i grassi vegetali indicati a lato
+
+1. Burro d’illipe, sego del Borneo,
+Tengkawang
+
+Shorea spp.
+
+2. Grasso e stearina di Shorea robusta
+
+Shorea robusta
+
+3. Olio di palma
+
+Eiaeis guineensis
+Eiaeis olifera
+
+4. Burro di Karité
+
+Butyrospermum parkii
+
+5. Burro di Kokum
+
+Garcinia indica
+
+6. Nocciolo di mango
+
+Mangifera indica
+
+3 È inoltre autorizzato l’impiego di olio di cocco nel cioccolato che viene utilizzato
+
+per la preparazione di gelati o di prodotti congelati analoghi.
+
+61
+62
+
+Introdotto dal n. II cpv. 2 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
+P (acido palmitico);
+O (acido oleico)
+St (acido stearico)
+
+27
 
 817.022.101
 
-22
+28
 
 Derrate alimentari e oggetti d'uso
