@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20080306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20080306-it-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20090526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20090526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 4 aprile 2008)
+(Stato 30 giugno 2009)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
@@ -115,7 +115,7 @@ a)
 
 l’indicazione dei punti di partenza e di destinazione;
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 b)
 
@@ -248,7 +248,7 @@ paragrafo 2.
 
 4
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 Art. 11
 
@@ -374,7 +374,7 @@ dipendenti o incaricati.
 consegnato non sia ancora giunto a destinazione entro ventuno giorni dalla data
 6
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -505,7 +505,7 @@ delle merci, o di un oggetto in esse contenuto, pregiudichi il valore di altri c
 dalla stessa lettera di trasporto aereo o dalla stessa ricevuta di carico o, qualora tali
 8
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -619,7 +619,7 @@ fissare un limite inferiore a quello previsto nella presente Convenzione. La nul
 
 10
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -742,7 +742,7 @@ passeggero non costituisce l’elemento determinante a tale scopo.
 
 12
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 Art. 34
 
@@ -865,7 +865,7 @@ per tali atti e omissioni, il vettore contrattuale non potrà incorrere in una r
 superiore ai limiti fissati agli articoli 21, 22, 23 e 24. Nessun accordo speciale conferente al vettore contrattuale obblighi non previsti dalla presente Convenzione,
 14
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -971,7 +971,7 @@ non i giorni feriali.
 
 16
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -984,8 +984,9 @@ Firma, ratifica ed entrata in vigore
 
 parte di ogni Stato partecipante alla Conferenza internazionale sul diritto aeronautico,
 tenutasi a Montreal dal 10 al 28 maggio 1999. Dopo il 28 maggio 1999 la presente
-Convenzione resterà aperta alla firma di tutti gli Stati presso la sede dell’Organizzazione internazionale dell’aviazione civile a Montreal fino alla data della sua
-entrata in vigore, conformemente alle disposizioni del paragrafo 6.
+Convenzione resterà aperta alla firma di tutti gli Stati presso la sede
+dell’Organizzazione internazionale dell’aviazione civile a Montreal fino alla data
+della sua entrata in vigore, conformemente alle disposizioni del paragrafo 6.
 2 La presente Convenzione resterà altresì aperta alla firma delle Organizzazioni di
 
 integrazione economica regionale. Ai fini della presente Convenzione l’espressione
@@ -1098,7 +1099,7 @@ RS 0.748.410.1
 RS 0.748.410.2
 RS 0.748.410.3, 0.748.410.4, 0.748.410.6
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 2)
 
@@ -1173,11 +1174,11 @@ Guatemala e dei Protocolli di Montreal.
 
 20
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-Campo d’applicazione il 4 aprile 20088
+Campo d’applicazione il 30 giugno 20098
 Stati partecipanti
 
 Ratifica
@@ -1185,6 +1186,7 @@ Adesione (A)
 
 Albania
 Arabia Saudita
+Australia
 Austria*
 Bahrein
 Barbados
@@ -1199,6 +1201,7 @@ Camerun
 Canada*
 Capo Verde
 Ceca, Repubblica*
+Cile*
 Cinaa
 Macao
 Cipro
@@ -1224,6 +1227,7 @@ Grecia
 
 20 ottobre
 15 ottobre
+25 novembre
 29 aprile
 2 febbraio
 2 gennaio
@@ -1238,6 +1242,7 @@ Grecia
 19 novembre
 23 agosto
 16 novembre
+19 marzo
 1° giugno
 1° giugno
 20 novembre
@@ -1267,6 +1272,7 @@ Entrata in vigore
 
 2004 A
 2003
+2008
 2004 A
 2001 A
 2002 A
@@ -1281,6 +1287,7 @@ Entrata in vigore
 2002
 2004 A
 2000
+2009
 2005
 2005
 2002 A
@@ -1306,6 +1313,7 @@ Entrata in vigore
 
 19 dicembre
 14 dicembre
+24 gennaio
 28 giugno
 4 novembre
 4 novembre
@@ -1320,6 +1328,7 @@ Entrata in vigore
 4 novembre
 22 ottobre
 4 novembre
+19 maggio
 31 luglio
 31 luglio
 4 novembre
@@ -1345,6 +1354,7 @@ Entrata in vigore
 
 2004
 2003
+2009
 2004
 2003
 2003
@@ -1359,6 +1369,7 @@ Entrata in vigore
 2003
 2004
 2003
+2009
 2005
 2005
 2003
@@ -1396,6 +1407,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+India
 Irlanda
 Islanda
 Isole Cook
@@ -1413,6 +1425,7 @@ Maldive
 Mali
 Malta
 Messico
+Moldova
 Monaco
 Mongolia
 Namibia
@@ -1440,6 +1453,7 @@ Spagna*
 Stati Uniti*
 Sudafrica
 
+1° maggio
 29 aprile
 17 giugno
 22 maggio
@@ -1457,6 +1471,7 @@ Sudafrica
 16 gennaio
 5 maggio
 20 novembre
+17 marzo
 18 agosto
 5 ottobre
 27 settembre
@@ -1488,6 +1503,7 @@ Sudafrica
 
 Entrata in vigore
 
+2009 A
 2004
 2004
 2007 A
@@ -1505,6 +1521,7 @@ Entrata in vigore
 2008 A
 2004
 2000
+2009 A
 2004
 2004 A
 2001
@@ -1532,6 +1549,7 @@ Entrata in vigore
 2003
 2006
 
+30 giugno
 28 giugno
 16 agosto
 21 luglio
@@ -1549,6 +1567,7 @@ Entrata in vigore
 16 marzo
 4 luglio
 4 novembre
+17 maggio
 17 ottobre
 4 dicembre
 4 novembre
@@ -1576,6 +1595,7 @@ Entrata in vigore
 4 novembre
 21 gennaio
 
+2009
 2004
 2004
 2007
@@ -1593,6 +1613,7 @@ Entrata in vigore
 2008
 2004
 2003
+2009
 2004
 2004
 2003
@@ -1620,7 +1641,7 @@ Entrata in vigore
 2003
 2007
 
-Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 Stati partecipanti
 
@@ -1631,6 +1652,7 @@ Svezia
 Svizzera
 Tanzania
 Tonga
+Ucraina
 Ungheria
 Uruguay
 Vanuatu
@@ -1639,6 +1661,7 @@ Vanuatu
 7 luglio
 11 febbraio
 20 novembre
+6 marzo
 8 novembre
 4 febbraio
 9 novembre
@@ -1656,6 +1679,7 @@ Entrata in vigore
 2005
 2003 A
 2003 A
+2009 A
 2004 A
 2008
 2005 A
@@ -1664,6 +1688,7 @@ Entrata in vigore
 5 settembre
 4 novembre
 19 gennaio
+6 maggio
 7 gennaio
 4 aprile
 8 gennaio
@@ -1672,15 +1697,16 @@ Entrata in vigore
 2005
 2003
 2004
+2009
 2005
 2008
 2006
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
 consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int/icao/fr/leb/treaty_f.htm oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+http://www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong.
 La Conv. non vale per le Isole Faeröer.
 
