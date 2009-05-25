@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61210/fr"
+version: "2009-05-26"
+source: "https://www.lexfind.ch/tolv/61213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 d'organisation du Grand Conseil (OGC)
 
 Etat au
-er
-1 janvier 2008
+26 mai 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition de la commission législative, du 16 février 1993,
@@ -41,6 +40,7 @@ Le Grand Conseil exerce le pouvoir législatif dans le canton.
 
 Il est composé de cent quinze députés élus directement par le peuple, pour
 quatre ans, d'après le principe de la représentation proportionnelle.
+
 Compétences
 a) législation
 
@@ -57,7 +57,12 @@ Il peut inviter le Conseil d'Etat à engager des négociations en vue de la
 conclusion d'un traité, ainsi qu'à dénoncer un traité existant.
 c) finances
 
-Art. 2b3) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
+3)
+
+1
+
+Art. 2b
+Le Grand Conseil arrête le budget et approuve les comptes. Il
 autorise le recours à l'emprunt et fixe la limite de l'endettement.
 2
 
@@ -75,18 +80,24 @@ surveillance
 Art. 2d5) Le Grand Conseil exerce la haute surveillance sur l'activité du
 Conseil d'Etat et de l'administration. Il exerce également la haute surveillance
 sur la gestion du Tribunal cantonal.
+o
 
-FO 1993 No 26
+FO 1993 N 26
 1)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
 2)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 3)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 4)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 5)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 
 1
 
@@ -99,7 +110,9 @@ exceptions prévues par la loi.
 g) autres
 compétences
 
-Art. 2f7)
+Art. 2f
+
+7)
 
 1
 
@@ -122,6 +135,7 @@ h) exerce les autres compétences que lui attribuent les lois.
 
 Il assume en outre les tâches qui incombent à l'Etat et qui ne sont pas
 attribuées à une autre autorité cantonale.
+
 Indépendance
 
 Art. 38) Les membres du Grand Conseil délibèrent et votent sans instructions.
@@ -129,7 +143,7 @@ Art. 38) Les membres du Grand Conseil délibèrent et votent sans instructions.
 Immunités
 a) irresponsabilité
 
-Art. 49) Les membres du Grand Conseil ne peuvent être poursuivis pour les
+Art. 4 Les membres du Grand Conseil ne peuvent être poursuivis pour les
 propos qu'ils tiennent devant le Grand Conseil ou l'un de ses organes.
 
 b) inviolabilité
@@ -143,14 +157,23 @@ du Grand Conseil
 et des
 commissions
 
-Art. 5a10) 1Le Grand Conseil et ses commissions ont le droit d'obtenir du
+Art. 5a
+Le Grand Conseil et ses commissions ont le droit d'obtenir du
 Conseil d'Etat, du Tribunal cantonal, de l'administration et des fonctionnaires
-judiciaires toutes les informations dont ils ont besoin pour accomplir leur tâche,
-notamment dans l'exercice de la haute surveillance.
+judiciaires toutes les informations et toute la documentation dont ils ont besoin
+pour accomplir leur tâche, notamment dans l'exercice de la haute surveillance.
+
+9)
+
+10)
+
+1
+
 2
 
 En cas de contestation, le Grand Conseil tranche après avoir entendu le
 Conseil d'Etat ou le Tribunal cantonal et, au besoin, les deux.
+
 3
 
 A l'initiative du Conseil d'Etat, de l'un de ses membres ou sur demande du
@@ -160,15 +183,20 @@ Conseil.
 
 6)
 
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 8)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
 9)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
 10)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 27 janvier 2004 (FO 2004 N°
-10)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86), L du 27 janvier 2004 (FO 2004 N° 10)
+et L du 28 mai 2008 (FO 2008 N° 29) avec effet au 2 6 mai 2009
 7)
 
 2
@@ -186,6 +214,7 @@ le Grand Conseil.
 Ils et elles ont également le droit d'obtenir de l'administration cantonale toutes
 les informations et de consulter les pièces nécessaires à l'exercice de leur
 mandat.
+
 3
 
 Pour ce faire, elles ou ils adressent une requête motivée à la cheffe ou au
@@ -193,18 +222,24 @@ chef du département concerné, cas échéant à la chancelière ou au chancelie
 d'Etat. Si celle-ci ou celui-ci estime devoir refuser la requête en raison
 d'intérêts prépondérants publics ou privés, elle ou il la soumet au Conseil
 d'Etat.
+
 4
 
 En cas de confirmation de refus par le Conseil d'Etat, la requête peut être
 soumise par les député-e-s à la commission de gestion et des finances qui
 tranche en dernier ressort.
+
 Obligation
+Art. 5c12) 1Avant son
 d'indiquer les liens
+suppléant-e indique à
 d'intérêts
 
-Art. 5c12) 1Avant son assermentation, chaque député-e et député-e
-suppléant-e indique à la chancellerie d'Etat, sous réserve du secret
+assermentation, chaque député-e et député-e
+la chancellerie d'Etat, sous réserve du secret
+
 professionnel:
+
 a) son activité professionnelle;
 b) ses fonctions au sein d'organes de direction ou de surveillance de
 fondations, de sociétés et d'établissements importants, suisses ou
@@ -242,13 +277,18 @@ Elle en fait de même après les assermentations en cours de législature.
 
 11)
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, L du 5
-novembre 2002 (FO 2002 N° 86) et L du 18 février 2003 (FO 2003 No 19)
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002, L du 5
+o
+novembre 2002 (FO 2002 N° 86) et L du 18 février 20 03 (FO 2003 N 19)
 12)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 25
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002 et L du 25
 janvier 2005 (FO 2005 N° 10)
 13)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 14)
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 
@@ -266,16 +306,23 @@ Elle fait rapport au Grand Conseil sur le résultat de ses travaux.
 3. Discussion du
 rapport
 
-Art. 5g16) 1Après les élections générales, le rapport doit être inscrit à l'ordre
+16)
+
+1
+
+Art. 5g
+Après les élections générales, le rapport doit être inscrit à l'ordre
 du jour de la session ordinaire qui suit l'assemblée constitutive.
 2
 
 Dans les autres cas, le rapport doit être inscrit à l'ordre du jour de la session
 ordinaire qui suit l'assermentation.
+
 3
 
 Le rapport peut être remis le jour même de la session aux membres pour une
 discussion immédiate.
+
 4. Décision
 
 Art. 5h17) Le Grand Conseil statue définitivement
@@ -284,7 +331,8 @@ d'incompatibilités de fonction qui lui sont soumis.
 5. Délai d'option
 
 Art. 5i18) 1En cas d'incompatibilités de fonction ayant donné lieu à une
-décision du Grand Conseil, le délai d'option est de dix jours dès ladite décision.
+décision du Grand Conseil, le délai d'option est de dix jours dès ladite
+décision.
 
 sur
 
@@ -296,6 +344,7 @@ cas
 
 Pour les autres cas d'incompatibilités de fonction, le délai d'option est de dix
 jours dès la validation des élections par le Grand Conseil.
+
 3
 
 En l'absence de choix, la nouvelle fonction l'emporte.
@@ -314,6 +363,7 @@ constitue un groupe.
 
 Deux ou plusieurs partis comptant ensemble cinq députés au moins peuvent
 s'unir pour former un groupe.
+
 Publication des
 comptes
 
@@ -339,17 +389,19 @@ populaire.
 
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
-17)
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 18)
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 19)
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 20)
-Introduit par L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
+er
+Introduit par L du 17 mai 2000 (FO 2000 N° 40) ave c effet au 1 janvier 2000
 21)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
 16)
+17)
 
 4
 
@@ -370,17 +422,24 @@ Principe
 1. Sessions du
 Grand Conseil
 
-Art. 6d23) 1Les membres empêchés du Grand Conseil peuvent se faire
+23)
+
+1
+
+Art. 6d
+Les membres empêchés du Grand Conseil peuvent se faire
 remplacer par des député-e-s suppléant-e-s lors des sessions.
 2
 
 Les député-e-s suppléant-e-s ne peuvent remplacer que les député-e-s du
 district dans lequel ils ou elles ont été élu-e-s.
+
 3
 
-L'annonce de la suppléance est faite à la présidente ou au président du Grand
-Conseil, par l'intermédiaire de la chancellerie d'Etat, jusqu'à l'ouverture de la
-séance.
+L'annonce de la suppléance est faite à la présidente ou au président du
+Grand Conseil, par l'intermédiaire de la chancellerie d'Etat, jusqu'à l'ouverture
+de la séance.
+
 2. Commissions
 
 Art. 6e24) Les député-e-s suppléant-e-s peuvent être désignés pour
@@ -391,36 +450,47 @@ député-e-s
 suppléant-e-s
 
 Art. 6f25) L'élection des député-e-s suppléant-e-s est réglée par les articles
-63a, 63b et 63c de la loi sur les droits politiques, du 17 octobre 1984.
+63a, 63b et 63c de la loi sur les droits politiques, du 17 octobre 198426).
 
 Statut des députée-s suppléant-e-s:
 1. Généralités
 
-Art. 6g26) 1Les député-e-s suppléant-e-s sont assermenté-e-s avec les
+Art. 6g27) 1Les député-e-s suppléant-e-s sont assermenté-e-s avec les
 député-e-s au début de la législature.
 2
 
 Ils ou elles ont les mêmes droits et obligations que les député-e-s, notamment
 en matière de propositions.
+
 3
 
 Elles ou ils remplacent pour au moins une demi-journée les membres
 empêchés du Grand Conseil lors des sessions.
+
 4
 
 Elles ou ils reçoivent la même documentation et les mêmes indemnités que
 les député-e-s.
+
 2. Restrictions
 
-Art. 6h27) Les député-e-s suppléant-e-s ne peuvent être ni membre du bureau
+Art. 6h28) Les député-e-s suppléant-e-s ne peuvent être ni membre du bureau
 du Grand Conseil, ni scrutateur ou scrutatrice, ni scrutateur suppléant ou
 scrutatrice suppléante, ni membre du bureau d'une commission permanente
 ou non.
 
+3. Renvoi
+
+Art. 6i29) Pour le surplus, les dispositions de la présente loi relatives aux
+député-e-s sont applicables aux député-e-s suppléant-e-s.
+
 22)
 
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
-du 22 février 2006 (FO 2006 N° 18)
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002, modifié par L
+du 22 février 2006 (FO 2006 N° 18) et L du 29 mai 2 008 (FO 2008 N°29) avec effet au
+26 mai 2009
 23)
 Introduit par L du 25 mai 2004 (FO 2004 N° 42)
 24)
@@ -428,18 +498,17 @@ Introduit par L du 25 mai 2004 (FO 2004 N° 42)
 25)
 Introduit par L du 25 mai 2004 (FO 2004 N° 42)
 26)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+RSN 141
 27)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+28)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+29)
 Introduit par L du 25 mai 2004 (FO 2004 N° 42)
 
 5
 
 151.10
-3. Renvoi
-
-Art. 6i28) Pour le surplus, les dispositions de la présente loi relatives aux
-député-e-s sont applicables aux député-e-s suppléant-e-s.
-
 Section 2: Organes
 a) Bureau
 Composition
@@ -450,16 +519,19 @@ deux secrétaires et des présidents de groupes.
 2
 
 Le président du Conseil d'Etat ou un de ses membres et le chancelier d'Etat
-assistent aux séances du bureau avec voix consultative. Il en est de même des
-formations politiques qui ne constituent pas un groupe.
+assistent aux séances du bureau avec voix consultative. Il en est de même
+des formations politiques qui ne constituent pas un groupe.
 3
 
 Le président de groupe empêché de prendre part à une séance du bureau
-peut s'y faire remplacer par un député de son groupe qu'il désigne et convoque
-lui-même à cet effet.
+peut s'y faire remplacer par un député de son groupe qu'il désigne et
+convoque lui-même à cet effet.
+
 Décisions
 
-Art. 8 1Les décisions du bureau sont prises à la majorité des membres
+1
+
+Art. 8 Les décisions du bureau sont prises à la majorité des membres
 présents.
 2
 
@@ -467,7 +539,12 @@ En cas d'égalité, la voix du président est prépondérante.
 
 Tâches
 
-Art. 929) Le bureau du Grand Conseil a notamment pour tâches:
+30)
+
+Art. 9
+
+Le bureau du Grand Conseil a notamment pour tâches:
+
 a) de préparer le programme des délibérations du Grand Conseil sur la base
 de l'ordre du jour, en le modifiant, le cas échéant, pour fixer certaines
 priorités, en groupant les objets connexes et en fixant la procédure de
@@ -481,37 +558,40 @@ la tenue du registre, et de se prononcer sur les cas litigieux.
 b) Présidence
 Rôle
 
-Art. 10 1Le président du Grand Conseil veille à l'application de la présente loi,
+1
+
+Art. 10 Le président du Grand Conseil veille à l'application de la présente loi,
 dirige la discussion et exerce la police de l'assemblée.
 2
 
 En cas de manifestation, de désordre ou de tumulte à la tribune publique, le
 président peut la faire évacuer si un avertissement est resté sans effet. La
 séance est alors suspendue jusqu'à ce que l'ordre soit rétabli.
+
 3
 
 Le président peut également suspendre la séance en cas de désordre ou de
 tumultes graves dans la salle.
+
 Empêchement
 
 Art. 11 En cas d'empêchement du président, ses fonctions sont exercées par
 un des vice-présidents ou, à défaut, par celui des anciens présidents présents
 le plus récemment sorti de charge.
-28)
-29)
 
-6
-
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-Teneur selon L du 8 mars 2000 (FO 2000 N° 21) avec effet au 21 mai 2001
-et L du 5 novembre 2002 (FO 2002 N° 86)
-
-151.10
 Signature des
 actes
 
 Art. 12 Le président de la séance signe avec le ou les secrétaires présents
 les actes constatant les décisions prises par le Grand Conseil.
+30)
+
+6
+
+Teneur selon L du 8 mars 2000 (FO 2000 N° 21) avec effet au 21 mai 2001
+et L du 5 novembre 2002 (FO 2002 N° 86)
+
+151.10
 
 c) Secrétariat
 Empêchement des Art. 13
@@ -555,66 +635,292 @@ compter à haute voix les suffrages lorsque le vote a lieu par assis et levé et
 de communiquer le résultat au président.
 
 e) Commissions
-Commissions
-permanentes
+e.1) Dispositions générales31)
+Principe
 
-Art. 1930) Les commissions permanentes du Grand Conseil sont:
-1. la commission des pétitions et des grâces (onze membres);
-2. la commission législative (quinze membres);
-3. la commission de gestion et des finances (quinze membres);
-4. la commission des affaires extérieures (quinze membres);
-5. la commission judiciaire (six membres).
+Art. 1932) 1Pour l’organisation de ses travaux, le Grand Conseil crée des
+commissions permanentes ou spéciales.
+2
 
-Commission des
-pétitions et des
-grâces
+Les commissions remplissent les tâches qui leur sont confiées par la
+législation.
+3
 
-Art. 19a31)1La commission des pétitions et des grâces est chargée:
-a) d'examiner les rapports que le Conseil d'Etat lui transmet concernant les
-demandes de grâce;
-b) d'examiner et d'instruire les lettres ou les pétitions que le bureau du Grand
-Conseil décide de lui renvoyer.
-30)
+Elles préparent les délibérations du Grand Conseil et examinent les objets qui
+leur sont soumis.
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 27
-janvier 2004 (FO 2004 N° 10)
+Désignation des
+membres et du
+bureau
+
+Art. 19a33)1Les membres des commissions et leur bureau sont désignés par le
+bureau du Grand Conseil sur proposition des groupes, sur la base de la
+représentation proportionnelle.
 31)
-Introduit par L du 15 mars 2005 (FO 2005 N° 22)
+
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002, L du 27
+janvier 2004 (FO 2004 N° 10) et L du 28 mai 2008 (F O 2008 N° 29) avec effet au 26 mai
+2009
+33)
+Introduit par L du 15 mars 2005 (FO 2005 N° 22) et modifié par L du 28 mai 2008 (FO 2008
+N° 29) avec effet au 26 mai 2009
+32)
 
 7
 
 151.10
 2
 
-Elle rend compte de ses travaux au Grand Conseil.
+La répartition des sièges a lieu selon les règles de l'article 60 de la loi sur les
+droits politiques, du 17 octobre 1984, le quotient provisoire étant obtenu par la
+division du nombre total des députés-e-s par le nombre des membres plus un
+de chaque commission.
+3
+
+Quel que soit le résultat de la première répartition, tous les groupes
+participent au calcul des attributions subséquentes.
+
+4
+
+Les commissions sont dotées d'un bureau formé d'un-e président-e, d'un-e
+vice-président-e et d'un-e rapporteur-euse.
+
+5
+
+Les groupes sont, en règle générale, désignés en tête de liste par rotation.
+
+Organisation
+
+Art. 2034) 1Toute commission doit organiser ses travaux au plus tard au cours
+de la session qui suit sa nomination.
+2
+
+Elle est convoquée à cet effet par son président ou sa présidente.
+
+3
+
+Les commissions peuvent constituer des sous-commissions.
+
+4
+
+Les commissions peuvent adopter des règles sur leur propre fonctionnement,
+dans les limites de leur compétence.
+
+Transparence
+
+Art. 2135)
+
+1
+
+Les séances des commissions ne sont pas publiques.
+
+2
+
+Leurs débats, quel qu'en soit le support, ne sont accessibles que dans les
+limites définies par la commission.
+
+3
+
+L’information au public et l’accès aux documents officiels sont régis par la loi
+sur la transparence des activités étatiques (LTAE), du 28 juin 2006.
+Information au
+Grand Conseil
+
+Art. 21a36) 1Les commissions rendent compte au Grand Conseil de
+l’ensemble de leurs travaux par écrit.
+2
+
+Si les travaux dont une commission a été chargée sont de longue durée, elle
+renseigne le Grand Conseil au moins deux fois par année, ordinairement aux
+sessions du budget et des comptes, sur leur état d'avancement.
+
+3
+
+Les commissions décident de l'information qu'elles entendent donner aux
+médias sur leurs travaux.
+
+Participation du
+Conseil d'Etat
+
+Art. 21b37) Les membres du Conseil d'Etat peuvent participer aux séances
+des commissions, accompagnés au besoin des chefs ou des cheffes des
+services concernés ou d'autres collaborateurs ou collaboratrices, y prendre la
+parole et y faire des propositions.
+
+Travail
+administratif
+
+Art. 2238) 1La chancellerie d'Etat assume le travail administratif des
+commissions.
+2
+
+Sur demande, elle tient un procès-verbal des séances de commissions.
+
+34)
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+o
+o
+Teneur selon L du 24 mars 1998 (FO 1998 N 26), L du 17 mai 2000 (FO 2000 N 40) et L
+du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+36)
+Introduit par L du 17 mai 2000 (FO 2000 N° 40) et modifié par L du 28 mai 2008 (FO 2008
+N° 29) avec effet au 26 mai 2009
+37)
+Introduit par L du 27 janvier 2004 (FO 2004 N° 10) et modifié par L du 28 mai 2008 (FO
+2008 N° 29) avec effet au 26 mai 2009
+38)
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+35)
+
+8
+
+151.10
+3
+
+Ce procès-verbal contient notamment les propositions discutées, les
+décisions prises et les votes de la commission.
+
+Vacance
+
+Art. 2339) 1Lorsqu'une vacance se produit dans une commission, le ou la
+président-e du Grand Conseil désigne immédiatement un-e remplaçant-e sur
+proposition du groupe intéressé.
+2
+
+La chancellerie d'Etat en informe le bureau de la commission.
+
+Rôle du ou de la
+président-e
+
+Art. 2440) 1Le ou la présidente de commission organise les travaux de la
+commission.
+2
+
+Il ou elle dirige les débats de la commission et peut y participer.
+
+3
+
+Elle ou il vote. En cas d'égalité des voix, il ou elle ne départage pas et le
+rapport fait état des deux propositions ainsi que des motifs invoqués pour
+chacune d'elles.
+
+Rôle du ou de la
+rapporteur-euse
+
+Art. 24a41)
+
+1
+
+Le ou la rapporteur-euse rédige les rapports de la commission.
+
+2
+
+Il ou elle présente les propositions de la commission devant le Grand Conseil
+et répond aux questions des députés-es.
+
+Archivage
+
+Art. 24b42) Les archives des commissions font partie du fonds des archives
+du Grand Conseil.
+
+Saisine
+
+Art. 2543) 1Le bureau du Grand Conseil décide à quelle commission les
+rapports du Conseil d'Etat et les projets de loi ou de décret des députés-e-s
+sont renvoyés.
+2
+
+Il peut s'agir d'une commission permanente ou d'une commission spéciale.
+
+3
+
+La commission saisie peut proposer au bureau du Grand Conseil le renvoi
+d'un rapport à une autre commission, permanente ou spéciale.
+
+e.2) Commissions permanentes44)
+Principe
+
+Art. 2645)
+
+1
+
+Les commissions permanentes du Grand Conseil sont:
+
+a) la commission législative;
+b) la commission de gestion et des finances;
+c) la commission des affaires extérieures;
+d) la commission judiciaire;
+e) la commission de rédaction;
+f) la commission des pétitions et des grâces.
+39)
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002, L du 5
+novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 ( FO 2008 N° 29) avec effet au 26 mai
+2009
+41)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002 et modifié par
+L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 m ai 2009
+42)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 28 mai 2008 (FO
+2008 N° 29) avec effet au 26 mai 2009
+43)
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+44)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+45)
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+40)
+
+9
+
+151.10
+2
+
+Les commissions permanentes sont désignées au début de chaque
+législature, pour la durée de celle-ci.
 
 Commission
 législative
 
-Art. 20 1Sont obligatoirement renvoyés à la commission législative les objets
-ci-après lorsque le Grand Conseil décide de les soumettre à l'examen d'une
-commission:
-– révision partielle de la Constitution;
-– projets de lois dont l'adoption appelle une modification de la Constitution;
-– lois, y compris leurs modifications, assurant l'exécution du code civil suisse,
-du code des obligations, de la loi fédérale sur la poursuite pour dettes et la
-faillite et du code pénal suisse;
-– révision totale ou partielle de la loi sur les droits politiques, de la loi
-d'organisation judiciaire et des codes de procédure;
-– toute modification de la loi d'organisation du Grand Conseil.
+Art. 2746)
+
+1
+
+La commission législative se compose de 15 membres.
+
 2
 
-La commission législative peut être chargée de l'examen de rapports ou de
-propositions touchant à d'autres matières.
+Elle est seule compétente pour examiner:
+
+a) toute révision partielle de la Constitution;
+b) tout projet de loi ou de décret dont l’adoption nécessite une modification de
+la Constitution;
+c) toute révision totale ou partielle de la loi sur les droits politiques, de la loi
+d’organisation du Grand Conseil, de la loi d’organisation judiciaire et des
+codes de procédure;
+d) tout projet de loi ou de décret assurant l’exécution du code civil suisse, du
+code des obligations, de la loi fédérale sur la poursuite pour dettes et la
+faillite et du code pénal suisse.
+3
+
+La commission législative peut en outre être chargée de l'examen de rapports
+touchant à d'autres matières.
+
 Commission de
 gestion et des
 finances
 
-Art. 2132)
+Art. 2847) 1La commission de gestion et des finances se compose de 15
+membres.
+2
 
-1
-
-La commission de gestion et des finances est chargée:
+Elle est chargée:
 
 a) d'examiner la gestion annuelle de l'Etat;
 b) de signaler les dysfonctionnements qu'elle constate et éventuellement de
@@ -622,205 +928,197 @@ proposer les moyens d'y remédier;
 c) de procéder à l'examen du budget et des comptes ainsi que de la
 planification financière de l'Etat;
 d) de se prononcer sur les crédits urgents, conformément aux articles 26 et 41
-de la loi sur les finances, du 21 octobre 198033);
+de la loi sur les finances, du 21 octobre 198048);
 e) de vérifier que les crédits votés reçoivent l'emploi voulu et ne soient pas
-dépassés.
-2
-
-La commission se constitue en sous-commissions pour l'exécution de son
-mandat.
+dépassés; la commission peut, à cet effet, constituer une délégation ou
+proposer au bureau du Grand Conseil la création d’une commission
+spéciale.
 3
 
 Elle peut exiger des services de l'administration, par l'intermédiaire du Conseil
-d'Etat, tous les renseignements et toute la documentation nécessaires à
+d'Etat, tous les renseignements et toute la documentation nécessaire à
 l'exercice de son mandat. Lorsqu'il s'agit d'informations soumises au secret de
 fonction, les membres de la commission sont soumis à la même réserve que
 les fonctionnaires.
-4
-
-Elle rend compte au Grand Conseil de l'ensemble de ses travaux par écrit.
-
-5
-
-Elle doit déposer son rapport avant les débats du Grand Conseil.
 
 Commission des
 affaires
 extérieures
 
-Art. 21a34) 1La commission des affaires extérieures est chargée d'étudier les
-objets que le Grand Conseil décide de lui renvoyer et qui concernent les
-affaires intercantonales et internationales, ainsi que les modifications
-législatives qui en découlent.
-2
-
-Elle est régulièrement informée par le Conseil d'Etat de la politique menée par
-les organisations internationales et intercantonales auxquelles le canton
-32)
-
-Teneur selon L du 24 mars 1998 (FO 1998 No 26) et L du 17 mai 2000 (FO 2000 No 40)
-RSN 601
-34)
-Introduit par L du 17 mai 2000 (FO 2000 N° 40)
-33)
-
-8
-
-151.10
-participe, ainsi que des négociations entreprises en vue de la conclusion de
-traités ou de concordats.
-3
-
-Elle donne son préavis sur la ratification des traités et des concordats qui ne
-sont pas de la compétence exclusive du Conseil d'Etat.
-4
-
-Elle peut être consultée par le Conseil d'Etat sur toute question intéressant les
-relations extérieures du canton.
-Commission
-judiciaire
-
-Art. 21b35) Les tâches de la commission judiciaire sont définies par la loi sur
-la haute surveillance (LHS), du 27 janvier 2004.
-
-Commissions non
-permanentes
-
-Art. 22 1Le Grand Conseil peut décider de cas en cas la constitution d'une
-commission chargée d'examiner un rapport ou une proposition.
-2
-
-Il fixe chaque fois le nombre des membres de la commission.
-
-Désignation des
-membres
-
-Art. 23 1Les membres des commissions sont désignés par le bureau sur
-proposition des groupes, sur la base de la représentation proportionnelle.
-2
-
-La répartition des sièges a lieu selon les règles de l'article 60 de la loi sur les
-droits politiques, du 17 octobre 198436), le quotient provisoire étant obtenu par
-la division du nombre total des députés par le nombre des membres plus un de
-chaque commission. Quel que soit le résultat de la première répartition, tous
-les groupes participent au calcul des attributions subséquentes.
-3
-
-Les groupes sont, en règle générale, désignés en tête de liste par rotation.
-
-Constitution et
-organisation
-
-Art. 2437) 1Toute commission doit se constituer et organiser ses travaux au
-cours de la session où elle a été nommée.
-2
-
-Elle est convoquée à cet effet, sous la présidence du premier membre
-désigné, pour élire son bureau formé d'un président, d'un vice-président et
-d'un rapporteur.
-3
-
-Si les travaux dont une commission a été chargée sont de longue durée, elle
-renseignera le Grand Conseil deux fois par année, ordinairement aux sessions
-du budget et des comptes, sur leur état d'avancement.
-4
-
-Les séances de la commission ne sont pas publiques.
-
-5
-
-Ses débats, quel qu'en soit le support, ne sont accessibles que dans les
-limites définies par la commission.
-6
-
-La commission décide de l'information qu'elle entend donner aux médias sur
-ses travaux.
-Participation du
-Conseil d'Etat
-
-Art. 24a38) Les membres du Conseil d'Etat peuvent participer aux séances
-des commissions, accompagnés au besoin des chefs des services concernés
-ou d'autres collaborateurs, y prendre la parole et y faire des propositions.
-
-35)
-
-Introduit par L du 27 janvier 2004 (FO 2004 N° 10)
-RSN 141
-37)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-38)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-36)
-
-9
-
-151.10
-Travaux
-administratifs
-
-Art. 24b39) La chancellerie d'Etat assume sur demande un appui aux travaux
-administratifs des commissions et des sous-commissions.
-
-Vacance
-
-Art. 25 Lorsqu'une vacance se produit dans une commission, le président du
-Grand Conseil désigne immédiatement un remplaçant sur proposition du
-groupe intéressé. La chancellerie d'Etat en informe le président et le
-rapporteur de la commission.
-
-Convocation
-
-Art. 26 Le président de commission ou de sous-commission donne des
-instructions à la chancellerie d'Etat pour l'envoi des convocations.
-
-Propositions
-
-Art. 27
+Art. 28bis49)
+membres.
 
 1
 
-Le président de commission vote.
+La commission des affaires extérieures se compose de 15
 
 2
 
-En cas d'égalité des voix, il ne départage pas et le rapport fait état des deux
-propositions ainsi que des motifs invoqués pour chacune d'elles.
-Rapport de
-minorité
+Elle est chargée d'étudier les objets qui concernent les affaires
+intercantonales et internationales, ainsi que les modifications législatives qui
+en découlent.
 
-Art. 28 Si une commission n'est pas unanime dans ses propositions, la
-minorité peut justifier son point de vue dans un rapport qu'elle annonce lors de
-l'adoption du rapport par la commission et qu'elle dépose dans un délai
-maximum de deux mois à la chancellerie.
+46)
 
-Archivage
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+48)
+RSN 601
+49)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+47)
 
-Art. 28a40) Les archives des commissions font partie du fonds des archives
-du Grand Conseil.
+10
 
-f) Commission d'enquête parlementaire (CEP)41)
+151.10
+3
+
+Elle est régulièrement informée par le Conseil d'Etat de la politique menée par
+les organisations internationales et intercantonales auxquelles le canton
+participe, ainsi que des négociations entreprises en vue de la conclusion de
+traités ou de concordats.
+
+4
+
+Elle rapporte sur la ratification des traités et des concordats qui ne sont pas
+de la compétence exclusive du Conseil d'Etat.
+5
+
+Elle peut être consultée par le Conseil d'Etat sur toute question intéressant
+les relations extérieures du canton.
+
+Commission
+judiciaire
+
+Art. 28ter50)
+
+1
+
+La commission judiciaire se compose de six membres.
+
+2
+
+Ses tâches sont définies par la loi sur la haute surveillance (LHS), du
+27 janvier 2004.
+
+Commission de
+rédaction
+
+Art. 28quater51)
+
+1
+
+La commission de rédaction se compose de six membres.
+
+2
+
+Elle est chargée d'examiner les lois et les décrets votés par le Grand Conseil
+qui lui sont soumis par le bureau du Grand Conseil.
+
+3
+
+Elle ne revoit que l'ordonnance et la forme des textes qui lui sont soumis.
+
+4
+
+Toute modification de texte doit être décidée à l'unanimité. Le Grand Conseil
+en est informé.
+Commission des
+pétitions et des
+grâces
+
+Art. 28quatera52) 1La commission des pétitions et des grâces se compose de
+onze membres.
+2
+
+Elle est chargée:
+
+a) d'examiner les demandes de grâce;
+b) d'examiner et d'instruire les lettres ou les pétitions que le bureau du Grand
+Conseil décide de lui renvoyer.
+
+e.3) Commissions
+53)
+parlementaire
+
+spéciales
+
+e.3.1) Dispositions générales
+Principe
+
+et
+
+commissions
+
+d'enquête
+
+54)
+
+Art. 28quinquies55) 1Le Grand Conseil ou le bureau du Grand Conseil peuvent,
+en tout temps, créer des commissions spéciales ou des commissions
+d'enquête parlementaire dont ils définissent le mandat et fixent le nombre de
+membres. Tous les groupes doivent être représentés.
+2
+
+Les commissions spéciales ou les commissions d'enquête parlementaire sont
+dissoutes par le fait de l’accomplissement de leur mission.
+
+50)
+
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+53)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+54)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+55)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+51)
+52)
+
+11
+
+151.10
+e.3.2) Commissions spéciales
+Remplacement
+
+56)
+
+Art. 28a57) 1Les membres des commissions spéciales peuvent se faire
+remplacer lors des séances par un-e député-e de leur groupe.
+2
+
+L’annonce du remplacement est faite au ou à la président-e de commission,
+par l’intermédiaire de la chancellerie d'Etat, jusqu’à l’ouverture de la séance.
+58)
+
+e.3.3) Commission d'enquête parlementaire (CEP)
+59)
+
 Institution
 
-Art. 28b42) Si des événements d'une grande portée survenus dans un
+Art. 28b
+Si des événements d'une grande portée survenus dans un
 domaine qui fait l'objet de la haute surveillance du Grand Conseil exigent que
 le Grand Conseil clarifie de manière particulière la situation, une commission
 d'enquête parlementaire (CEP) (ci-après: commission d'enquête) peut être
-instituée pour établir les faits, réunir d'autres moyens d'appréciation, porter une
-appréciation politique et formuler des propositions.
+instituée pour établir les faits, réunir d'autres moyens d'appréciation, porter
+une appréciation politique et formuler des propositions.
 
 Initiative
 
-Art. 28c43) 1L'initiative de proposer la constitution d'une commission d'enquête
-appartient à chaque membre du Grand Conseil, au bureau, aux groupes et aux
-commissions.
+Art. 28c60) 1L'initiative de proposer la constitution d'une commission
+d'enquête appartient à chaque membre du Grand Conseil, au bureau, aux
+groupes et aux commissions.
 2
 
 Après audition du Conseil d'Etat, la commission d'enquête est instituée par un
 décret.
+
 Composition
 
-Art. 28d44) 1La commission d'enquête est constituée par des membres du
+Art. 28d61) 1La commission d'enquête est constituée par des membres du
 Grand Conseil nommés par celui-ci à proportion de l'effectif des groupes.
 2
 
@@ -830,33 +1128,16 @@ Le décret en fixe le nombre.
 
 Le ou la présidente de la commission d'enquête est nommé-e par le Grand
 Conseil.
-39)
-
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-41)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-42)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-43)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-44)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-40)
-
-10
-
-151.10
 Missions et
 moyens financiers
 
-Art. 28e45) Le Grand Conseil doit définir dans le décret les missions de la
+Art. 28e62) Le Grand Conseil doit définir dans le décret les missions de la
 commission d'enquête et les moyens financiers qui lui sont alloués.
 
 Constitution et
 organisation
 
-Art. 28f46)
+Art. 28f63)
 
 1
 
@@ -868,14 +1149,45 @@ Elle peut faire appel à du personnel temporaire sous contrat de droit privé.
 
 Procédure
 
-Art. 28g47) 1La commission d'enquête détermine les mesures de procédure
+64)
+
+1
+
+Art. 28g
+La commission d'enquête détermine les mesures de procédure
 nécessaires à l'accomplissement de ses missions.
 2
 
 La commission d'enquête peut notamment interroger des personnes appelées
 à fournir des renseignements, auditionner des témoins, demander des
-renseignements et des documents aux autorités, aux membres d'autorités, aux
-services administratifs, aux collaborateurs de l'Etat et aux particuliers,
+renseignements et des documents aux autorités, aux membres d'autorités,
+
+56)
+
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 28 mai 2008 (FO
+2008 N° 29) avec effet au 26 mai 2009
+58)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85) et modifié par L du 28 mai 2008 (FO
+2008 N° 29) avec effet au 26 mai 2009
+59)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+60)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+61)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+62)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+63)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+64)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+57)
+
+12
+
+151.10
+aux services administratifs, aux collaborateurs de l'Etat et aux particuliers,
 ordonner des expertises et procéder à des inspections de lieux.
 3
 
@@ -886,6 +1198,7 @@ analogie et à titre supplétif.
 
 Les dispositions des articles 292 et 309 du code pénal suisse, du
 21 décembre 1937, sont également applicables.
+
 5
 
 Les principaux actes de procédure font l'objet d'un procès-verbal.
@@ -893,22 +1206,29 @@ Les principaux actes de procédure font l'objet d'un procès-verbal.
 Droit du Conseil
 d'Etat
 
-Art. 28h48) 1Le Conseil d'Etat peut participer aux séances de la commission
+65)
+
+1
+
+Art. 28h
+Le Conseil d'Etat peut participer aux séances de la commission
 d'enquête, y prendre la parole et y faire des propositions.
 2
 
 Il peut en outre consulter les dossiers, les expertises et les rapports produits
 ainsi que les procès-verbaux d'audition.
+
 3
 
-Il peut s'exprimer sur les conclusions de l'enquête dans un rapport à l'intention
-du Grand Conseil.
+Il peut s'exprimer sur les conclusions de l'enquête dans un rapport à
+l'intention du Grand Conseil.
+
 Droit des autorités
 judiciaires
 
-Art. 28i49) Lorsque l'enquête porte sur l'administration de la justice, le Tribunal
-cantonal a le droit de s'exprimer sur les conclusions de l'enquête devant la
-commission et dans un rapport adressé au Grand Conseil.
+Art. 28i66) Lorsque l'enquête porte sur l'administration de la justice, le
+Tribunal cantonal a le droit de s'exprimer sur les conclusions de l'enquête
+devant la commission et dans un rapport adressé au Grand Conseil.
 
 Magistrat-e-s
 judiciaires et
@@ -916,7 +1236,7 @@ titulaires de
 fonctions
 publiques
 
-Art. 28j50) 1Les magistrat-e-s judiciaires et les titulaires de fonctions publiques
+Art. 28j67) 1Les magistrat-e-s judiciaires et les titulaires de fonctions publiques
 de l'Etat sont tenu-e-s de donner avec véracité des renseignements sur les
 constatations se rapportant à leurs obligations qu'ils ou elles ont faites en
 raison de leurs fonctions ou dans l'accomplissement de leur service.
@@ -929,29 +1249,12 @@ de faire l'objet de l'enquête.
 Ils ou elles sont délié-e-s du secret de fonction à mesure qu'ils ou elles
 répondent aux injonctions de la commission d'enquête.
 
-45)
-
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-47)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-48)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-49)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-50)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-46)
-
-11
-
-151.10
 Droit des
 personnes
 concernées
 1. Principe
 
-Art. 28k51) 1Les personnes directement touchées dans leurs intérêts par
+Art. 28k68) 1Les personnes directement touchées dans leurs intérêts par
 l'enquête ont le droit d'être assistées d'un mandataire, de participer aux
 auditions, de poser des questions complémentaires et de proposer des
 réquisitions de preuve.
@@ -959,9 +1262,10 @@ réquisitions de preuve.
 
 Elles peuvent en outre consulter les dossiers, les expertises et les rapports
 produits ainsi que les procès-verbaux d'audition.
+
 2. Restrictions
 
-Art. 28l52) 1La commission d'enquête peut refuser entièrement ou
+Art. 28l69) 1La commission d'enquête peut refuser entièrement ou
 partiellement à la personne concernée le droit d'être présente aux auditions et
 de consulter les documents si l'enquête en cours ou la protection de tiers
 l'exige.
@@ -970,34 +1274,53 @@ l'exige.
 Dans ce cas, elle lui communique par écrit l'essentiel du contenu de ses
 auditions ou documents et lui donne la possibilité de s'exprimer ou de faire
 valoir d'autres moyens de preuve.
+
+65)
+
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+67)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+68)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+69)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+66)
+
+13
+
+151.10
 3
 
 Les moyens de preuve qui n'ont pas été portés à la connaissance de la
 personne concernée ne peuvent être utilisés contre elle.
+
 3. Droit d'être
 entendu en fin
 d'enquête
 
-Art. 28m53) 1Une fois achevées les investigations et avant la présentation du
+Art. 28m70) 1Une fois achevées les investigations et avant la présentation du
 rapport au Grand Conseil, les personnes auxquelles des reproches sont
 adressés sont admises à consulter les passages du rapport qui les concerne.
 2
 
 La commission d'enquête leur donne la possibilité de s'exprimer oralement ou
 par écrit sur ces passages dans un délai approprié.
+
 3
 
 Le rapport de la commission rend compte des commentaires, oraux ou écrits,
 faits par les personnes mises en cause.
+
 Secret de fonction
 
-Art. 28n54) Les membres de la commission d'enquête et toutes les personnes
+Art. 28n71) Les membres de la commission d'enquête et toutes les personnes
 qui participent à l'enquête sont soumis au secret de fonction.
 
 Effets sur d'autres
 procédures
 
-Art. 28o55) 1Lorsque le Grand Conseil a décidé d'instituer une commission
+Art. 28o72) 1Lorsque le Grand Conseil a décidé d'instituer une commission
 d'enquête, aucune autre commission n'est plus autorisée à procéder à des
 investigations sur les événements qui font l'objet des missions confiées à cette
 commission.
@@ -1006,6 +1329,7 @@ commission.
 L'institution d'une commission d'enquête n'empêche pas l'engagement ou la
 poursuite d'une procédure judiciaire, civile ou administrative, d'une enquête
 pénale préliminaire ou d'une procédure pénale.
+
 3
 
 Une enquête disciplinaire ou administrative de l'Etat ne peut être engagée
@@ -1013,50 +1337,54 @@ qu'avec l'autorisation de la commission d'enquête si elle concerne des affaires
 ou des personnes qui sont ou ont été visées par l'enquête de la commission.
 Les procédures en cours doivent être interrompues jusqu'à ce que la
 commission d'enquête autorise leur reprise.
+
 Détermination du
 Grand Conseil
 
-Art. 28p56) 1Le Grand Conseil délibère sur le rapport de la commission
+Art. 28p73) 1Le Grand Conseil délibère sur le rapport de la commission
 d'enquête et prend position sur les propositions qu'il contient.
-51)
-
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-53)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-54)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-55)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-56)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-52)
-
-12
-
-151.10
 2
 
 Il peut charger la commission d'enquête de compléter son instruction et son
 rapport.
+
 3
 
 A défaut de décision contraire, la commission d'enquête est réputée dissoute
 dès le vote du Grand Conseil sur son rapport.
-Autres dispositions Art. 28q57)
+Autres dispositions Art. 28q74)
 
-Les articles 5a et 23 à 28a s'appliquent à titre supplétif.
+Les articles 5a, 21, 21a et 22 à 25 s'appliquent à titre supplétif.
 
 Section 3: Forme des actes et archivage
 Forme des actes
 obligatoires
 
-Art. 2958) Les actes obligatoires du Grand Conseil revêtent la forme de la loi
+Art. 2975) Les actes obligatoires du Grand Conseil revêtent la forme de la loi
 ou du décret.
 
+70)
+
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+73)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+74)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85) et modifié par L du 28 mai 2008 (FO
+2008 N° 29) avec effet au 26 mai 2009
+75)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+71)
+72)
+
+14
+
+151.10
 Lois
 
-Art. 3059)
+Art. 3076)
 lois.
 
 1
@@ -1069,18 +1397,24 @@ Les règles de droit sont des dispositions de nature générale et abstraite qui
 s'adressent à un nombre indéterminé de personnes et régissent un nombre
 indéterminé de situations de fait, sans référence à un cas ou à une personne
 déterminée.
+
 Décrets
 
-Art. 3160) 1Les actes obligatoires pour lesquels la forme de la loi n'est pas
+77)
+
+1
+
+Art. 31
+Les actes obligatoires pour lesquels la forme de la loi n'est pas
 prescrite sont édictés sous forme de décrets.
 2
 
 Doivent notamment revêtir cette forme:
 
 a) les actes pour lesquels elle est prévue par une disposition légale;
-b) les actes dont le seul but est d'exécuter un ordre prescrit par une disposition
-légale, telle que l'approbation du budget, des comptes de l'Etat et du rapport
-de gestion;
+b) les actes dont le seul but est d'exécuter un ordre prescrit par une
+disposition légale, telle que l'approbation du budget, des comptes de l'Etat
+et du rapport de gestion;
 c) les actes qui ont pour objet une mesure individuelle prise à propos d'un cas
 concret;
 d) les actes qui s'adressent à un cercle indéterminé de personnes, mais
@@ -1088,7 +1422,7 @@ règlent un cas concret.
 Référendum
 populaire facultatif
 
-Art. 3261)
+Art. 3278)
 
 1
 
@@ -1103,22 +1437,6 @@ l'implantation d'une installation atomique;
 e) les décrets d'approbation des traités internationaux ou intercantonaux dont
 le contenu équivaut à l'un des actes mentionnés aux lettres a et b du
 présent alinéa;
-
-57)
-
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-59)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-60)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-61)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-58)
-
-13
-
-151.10
 f) les décrets d'approbation des concordats conclus avec les Eglises et les
 autres communautés religieuses reconnues;
 g) d'autres actes du Grand Conseil si trente-cinq de ses membres en décident
@@ -1128,12 +1446,32 @@ ainsi.
 Sont toutefois exclus du référendum le budget, les comptes, les élections,
 l'amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de
 procédure.
+
 Clause d'urgence
 
-Art. 32a62) 1Les lois dont l'entrée en vigueur ne souffre aucun retard peuvent
+Art. 32a79) 1Les lois dont l'entrée en vigueur ne souffre aucun retard peuvent
 être déclarées urgentes par une décision prise à la majorité des deux tiers des
 membres du Grand Conseil qui prennent part au vote. Ces lois peuvent être
 mises en vigueur immédiatement. Leur durée d'application doit être limitée.
+
+76)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+78)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+79)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+77)
+
+15
+
+151.10
 2
 
 Si le vote populaire est demandé, la loi devient caduque un an après qu'elle
@@ -1143,33 +1481,19 @@ l'urgence.
 3
 
 La décision d'urgence fait l'objet d'une clause spéciale insérée dans la loi ellemême.
+80)
+
 Commission de
 rédaction
 
-Art. 33 1Les lois et décrets votés par le Grand Conseil peuvent être soumis
-par le bureau à une commission de rédaction.
-2
+Art. 33
 
-Cette commission est composée d'un représentant de chaque groupe désigné
-par ceux-ci au début de chaque législature. Assistent aux séances, avec voix
-consultative:
-a) le chef du département intéressé ou l'un de ses chefs de service;
-b) le chancelier d'Etat;
-c) le chef du service juridique de l'Etat ou un autre juriste de l'administration.
-3
-
-Elle ne revoit que l'ordonnance et la forme des textes qui lui sont soumis.
-
-4
-
-Toute modification de texte doit être décidée à l'unanimité. Le Grand Conseil
-en est informé.
 Promulgation et
 exécution
 
-Art. 34 La chancellerie d'Etat transmet les lois et décrets votés par le Grand
-Conseil, cas échéant après contrôle de la commission de rédaction (art. 33),
-au Conseil d'Etat qui pourvoit à leur promulgation et à leur exécution.
+Art. 3481) La chancellerie d'Etat transmet les lois et décrets votés par le
+Grand Conseil, cas échéant après contrôle de la commission de rédaction, au
+Conseil d'Etat qui pourvoit à leur promulgation et à leur exécution.
 
 Enregistrement
 
@@ -1195,19 +1519,12 @@ Les actes du Grand Conseil sont enregistrés dans l'ordre chronologique.
 
 Un inventaire des archives du Grand Conseil est tenu constamment à jour.
 
-62)
-
-14
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-151.10
 Archivage
 
 Art. 37 Le dépôt des archives du Grand Conseil demeure séparé des
 archives du Conseil d'Etat. Les députés en ont toujours l'accès en s'adressant
 à la chancellerie d'Etat.
-Art. 3863)
+Art. 3882)
 
 CHAPITRE 2
 Séances du Grand Conseil
@@ -1215,7 +1532,7 @@ Section 1: Constitution
 Assemblée
 constitutive
 
-Art. 3964) 1Le Grand Conseil s'assemble, pour se constituer, le dernier mardi
+Art. 3983) 1Le Grand Conseil s'assemble, pour se constituer, le dernier mardi
 du mois de mai qui suit les élections générales.
 2
 
@@ -1225,21 +1542,37 @@ Le Conseil d'Etat convoque cette session et en fixe l'ordre du jour.
 
 L'assemblée constitutive est précédée d'un service divin.
 
+80)
+
+Abrogé par L du 28 mai 2008 (FO 2008 N° 29) avec ef fet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+82)
+Abrogé par L du 5 novembre 2002 (FO 2002 N° 86)
+83)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+81)
+
+16
+
+151.10
 Bureau provisoire
 
 Art. 40 1Le bureau provisoire est formé du député ayant siégé le plus
-longtemps au Grand Conseil et, en cas d'égalité, du plus âgé, ainsi que des six
-plus jeunes membres.
+longtemps au Grand Conseil et, en cas d'égalité, du plus âgé, ainsi que des
+six plus jeunes membres.
 2
 
 Il désigne, parmi les députés, une commission de vérification des pouvoirs de
 quinze membres dans laquelle les divers partis doivent être représentés. Cette
 commission vérifie les procès-verbaux des élections du Grand Conseil et du
 Conseil d'Etat.
+
 Ouverture de la
 séance
 
-Art. 41 1La première séance est ouverte sous la présidence du député ayant
+1
+
+Art. 41 La première séance est ouverte sous la présidence du député ayant
 siégé le plus longtemps au Grand Conseil et, en cas d'égalité, du plus âgé. S'il
 refuse ou en est empêché, la présidence revient au député ayant siégé le plus
 longtemps après lui.
@@ -1247,6 +1580,7 @@ longtemps après lui.
 
 Les deux plus jeunes membres du bureau provisoire remplissent les fonctions
 de secrétaires, les quatre autres celles de scrutateurs.
+
 Validation des
 élections
 
@@ -1259,7 +1593,7 @@ S'il y a des élections contestées, il est délibéré sur chacune d'elles.
 
 Assermentation
 
-Art. 4365) 1La présidente ou le président invite ensuite l'assemblée et le public
+Art. 4384) 1La présidente ou le président invite ensuite l'assemblée et le public
 à se lever, puis il donne lecture de la formule du serment en ces termes:
 "Je promets de respecter les droits et les libertés du peuple et des citoyennes
 et des citoyens, d'observer strictement la Constitution et les lois
@@ -1269,31 +1603,22 @@ de ma charge."
 
 A l'appel de son nom, chaque députée ou chaque député lève la main et dit:
 
-63)
-
-Abrogé par L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-65)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-64)
-
-15
-
-151.10
 "Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
 3
 
 La députée ou le député absent ou nommé en cours de législature prête
 serment de la même manière à la première séance à laquelle il assiste.
+
 4
 
 La députée ou le député qui refuse de prêter serment dans le délai imparti par
 le bureau du Grand Conseil est réputé démissionnaire.
+
 5
 
 Peut être réputé démissionnaire la députée ou le député qui modifie la
-formule du serment. Le bureau du Grand Conseil procède à l'examen du cas et
-propose au Grand Conseil la décision qui lui paraît adéquate.
+formule du serment. Le bureau du Grand Conseil procède à l'examen du cas
+et propose au Grand Conseil la décision qui lui paraît adéquate.
 Conseil d'Etat
 
 Art. 44 La vérification des pouvoirs, la validité de l'élection et l'assermentation
@@ -1311,36 +1636,49 @@ légitimation
 
 Art. 46 Chaque député reçoit une carte de légitimation qu'il doit restituer à la
 fin de son mandat s'il démissionne en cours de législature.
+84)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+
+17
+
+151.10
 
 Section 2: Sessions
 Organisation
 1. Sessions
 ordinaires
 
-Art. 4766) 1Le Grand Conseil siège en sessions ordinaires de deux demijournées chacune dix fois par année, soit une par mois, à l'exception des mois
-de juillet et août, sur convocation de sa présidente ou de son président.
+Art. 4785) 1Le Grand Conseil siège en sessions ordinaires de deux demijournées chacune dix fois par année sur convocation de sa présidente ou de
+son président.
 2
 
-L'année des élections générales, la session ordinaire du mois d'avril est
-supprimée.
+Chaque session ordinaire a lieu le mardi, de 13h30 à 18h30, et le mercredi,
+de 8h30 à 13h30.
+
 3
 
-L'année de législature commence à la session ordinaire du mois de mai.
+Le bureau du Grand Conseil établit une planification des sessions et en fixe
+les dates.
 
 4
 
-Chaque session ordinaire a lieu le mardi et le mercredi.
+L'année de législature commence à la session ordinaire du mois de mai.
+86)
 
 2. Sessions
 extraordinaires
 
-Art. 47a67) Le Grand Conseil siège en sessions extraordinaires à la demande
+Art. 47a
+Le Grand Conseil siège en sessions extraordinaires à la demande
 de trente-cinq de ses membres ou à l'invitation du Conseil d'Etat.
 
 3. Séances de
 relevée
 
-Art. 47b68) Après avoir recueilli le préavis du Conseil d'Etat, le bureau du
+87)
+Après avoir recueilli le préavis du Conseil d'Etat, le bureau du
+Art. 47b
 Grand Conseil peut fixer des séances de relevée dont il fixe les dates afin de
 poursuivre l'examen de l'ordre du jour d'une session ou traiter des
 recommandations, motions, motions populaires et propositions de communes
@@ -1349,60 +1687,71 @@ dans les délais légaux.
 4. Circonstances
 graves
 
-Art. 47c69) Dans les circonstances graves, tous les membres du Grand
+Art. 47c88) Dans les circonstances graves, tous les membres du Grand
 Conseil sont convoqués par devoir.
 
-66)
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-68)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-69)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-67)
-
-16
-
-151.10
 Convocation
 
-Art. 4870) 1Les député-e-s sont convoqué-e-s au moins quinze jours à
+Art. 4889) 1Les député-e-s sont convoqué-e-s au moins quinze jours à
 l'avance par lettre personnelle indiquant le jour et l'heure de l'ouverture de la
 session.
 2
 
 En cas d'urgence, ce délai peut être abrégé, mais les motifs doivent en être
 indiqués au Grand Conseil au début de la première séance.
+
 Ordre du jour
 
-Art. 48a71) 1La lettre de convocation est accompagnée de l'ordre du jour établi
-en accord avec le bureau par le Conseil d'Etat, qui arrête comme suit la liste
-des objets à traiter:
+Art. 48a90) 1La lettre de convocation est accompagnée de l'ordre du jour
+établi en accord avec le bureau par le Conseil d'Etat, qui arrête comme suit la
+liste des objets à traiter:
 a) objets à teneur de la loi;
 aa) propositions en matière de consultations fédérales;
-b) rapports ou propositions du Conseil d'Etat;
+b) rapports du Conseil d'Etat;
 c) rapports de commissions;
 d) interpellations;
 e) projets de résolution;
 f) recommandations;
 g) motions, motions populaires et propositions de communes.
+85)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+86)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+87)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+88)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+89)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002 et L du 5
+novembre 2002 (FO 2002 N° 86)
+90)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 29 mars 2006 (FO
+2006 N° 26) et L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+
+18
+
+151.10
 2
 
-Les rapports ou propositions du Conseil d'Etat, ainsi que les rapports des
-commissions qui ont déjà fait l'objet d'un débat d'entrée en matière ou dont le
-second débat a déjà commencé lors de la session précédente, sont placés en
-tête des objets à traiter selon les lettres b et c de l'alinéa 1.
+Les rapports du Conseil d'Etat, ainsi que les rapports des commissions qui
+ont déjà fait l'objet d'un débat d'entrée en matière ou dont le second débat a
+déjà commencé lors de la session précédente, sont placés en tête des objets
+à traiter selon les lettres b et c de l'alinéa 1.
+
 3
 
 Sous réserve de l'alinéa 2, le rapport d'une commission à l'appui d'un projet
-de loi ou de décret du Conseil d'Etat qui lui a été renvoyé par le Grand Conseil
-est placé en tête des rapports ou propositions du Conseil d'Etat. Il en va de
-même des autres rapports de commissions qui ont figuré deux fois à l'ordre du
-jour d'une session sans y être traités.
+de loi ou de décret du Conseil d'Etat est placé en tête des rapports du Conseil
+d'Etat. Il en va de même des autres rapports de commissions qui ont figuré
+deux fois à l'ordre du jour d'une session sans y être traités.
+
 Absences
 
-Art. 49 1Le président du Grand Conseil ou le Conseil d'Etat peut convoquer
+1
+Art. 49 Le président du Grand Conseil ou le Conseil d'Etat peut convoquer
 par devoir, en cours de session, les députés absents.
 2
 
@@ -1420,23 +1769,13 @@ programme des délibérations conformément à l'article 9, lettre a.
 
 Le programme adopté fait règle, à moins que le Grand Conseil n'en décide
 autrement.
+
 Convocation du
 bureau
 
 Art. 51 Si les circonstances l'exigent, le président du Grand Conseil peut
 convoquer le bureau au cours de la session.
 
-70)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-71)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 29 mars 2006 (FO
-2006 N° 26)
-
-17
-
-151.10
 Quorum
 
 Art. 52 Le Grand Conseil ne peut délibérer valablement que si les membres
@@ -1468,9 +1807,10 @@ s'inscrivent
 
 Le député qui arrive après le début de la séance doit s'annoncer aux
 scrutateurs.
+
 Procès-verbaux
 
-Art. 5572)
+Art. 5591)
 
 1
 
@@ -1480,15 +1820,24 @@ Les délibérations sont enregistrées.
 
 Les propositions, les postulats et les questions des député-e-s ainsi que les
 réponses écrites du Conseil d'Etat doivent être introduits dans les procèsverbaux.
+91)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+
+19
+
+151.10
 3
 
 Les procès-verbaux sont envoyés aux député-e-s pour observations de
 caractère rédactionnel exclusivement.
+
 4
 
 Celles-ci doivent être communiquées à la secrétaire-rédactrice ou au
 secrétaire-rédacteur lors de la session qui suit leur envoi, sous peine de n'être
 pas prises en considération.
+
 5
 
 En cas de contestation, les demandes de modifications sont transmises au
@@ -1501,7 +1850,7 @@ Objets des délibérations
 Section 1: A teneur de la loi
 Liste des objets
 
-Art. 5673)
+Art. 5692)
 détaillée.
 
 1
@@ -1516,20 +1865,11 @@ a) assermentations;
 b) élections:
 – de la présidente ou du président, des vice-présidentes ou des viceprésidents, des secrétaires et des scrutatrices ou des scrutateurs;
 – des autorités et de la magistrature judiciaires;
-
-72)
-73)
-
-18
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-151.10
 – des commissions permanentes;
+
 c) programme de législature;
 d) budget ou comptes de l'Etat;
-e) grâces et rapports de la commission des pétitions dont elle a été saisie.
+e) rapports de la commission des pétitions et des grâces.
 3
 
 Les objets mentionnés sous lettres a et b ne donnent pas lieu à un rapport.
@@ -1537,16 +1877,17 @@ Les objets mentionnés sous lettres a et b ne donnent pas lieu à un rapport.
 Elections
 annuelles
 
-Art. 5774) 1A l'ouverture de la session ordinaire du mois de mai, le Grand
+Art. 5793) 1A l'ouverture de la session ordinaire du mois de mai, le Grand
 Conseil élit pour une année, conformément aux dispositions du chapitre 7, sa
 présidente ou son président, une première ou un premier et une seconde ou
-un second vice-présidents, deux secrétaires, quatre scrutatrices ou scrutateurs
-et deux scrutatrices ou scrutateurs suppléants, qui entrent en fonction
-immédiatement.
+un second vice-présidents, deux secrétaires, quatre scrutatrices ou
+scrutateurs et deux scrutatrices ou scrutateurs suppléants, qui entrent en
+fonction immédiatement.
 2
 
 Les groupes sont représentés dans ces fonctions sur la base de la
 représentation proportionnelle.
+
 3
 
 Le président ne peut être réélu dans la même législature.
@@ -1555,135 +1896,255 @@ Le président ne peut être réélu dans la même législature.
 
 Si l'un des élus doit être remplacé au cours de l'année, les fonctions de son
 successeur cessent en même temps que celles des autres élus.
-Commissions
-permanentes
 
-Art. 58 Les commissions permanentes sont élues au début de chaque
-législature.
+92)
 
-Section 2: Rapports et propositions du Conseil d'Etat
-Envois
+er
 
-Art. 5975) 1Les rapports et les propositions adoptés par le Conseil d'Etat
-doivent être imprimés et expédiés sans délai aux député-e-s.
-2
-
-Pour être inscrits à l'ordre du jour, les rapports et les propositions du Conseil
-d'Etat doivent avoir été imprimés et expédiés aux député-e-s au moins trente
-jours avant l'ouverture de la session.
-3
-
-Le Conseil d'Etat peut déroger à cette règle et présenter sans délai des
-rapports pour les objets urgents ou de minime importance. Le rapport du
-Conseil d'Etat ne peut toutefois être mis en discussion moins de vingt-quatre
-heures après avoir été présenté, à moins que le Grand Conseil n'en admette la
-discussion immédiate.
-Propositions
-connexes
-
-Art. 6076) 1En présentant un rapport ou une proposition, le Conseil d'Etat peut
-prévoir qu'une proposition de député-e, une motion populaire ou une
-proposition de communes ayant quelque connexité avec son projet soit
-discutée par la même occasion.
-2
-
-La proposition de député-e est alors traitée comme un postulat, à moins que
-son premier signataire n'y renonce parce qu'elle serait devenue sans objet.
-3
-
-La motion populaire ou la proposition de communes est traitée selon les
-articles 83 à 84b et 90.
-
-74)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-76)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-75)
-
-19
-
-151.10
-Débat
-
-Art. 6177) 1Les rapports et les propositions du Conseil d'Etat, selon leur nature
-ou leur importance, peuvent faire l'objet d'un débat large, d'un débat restreint
-ou peuvent aussi ne pas donner lieu à débat.
-2
-
-La procédure de débats est proposée par le bureau; elle a une valeur
-indicative et ne lie pas les députés qui souhaitent intervenir à titre personnel.
-3
-
-Sur la proposition du bureau, le Grand Conseil peut décider, à la majorité des
-deux tiers des députés qui prennent part à la votation, le renvoi en
-commission, sans débat préalable, des rapports et propositions mentionnés à
-l'alinéa 1.
-Rapports
-d'information
-
-Art. 62 1Lorsqu'il est saisi d'un rapport d'information, le Grand Conseil se
-prononce sur sa prise en considération.
-2
-
-Il peut le renvoyer préalablement en commission.
-
-Retrait
-
-Art. 63 Le Conseil d'Etat peut retirer ses rapports ou propositions de l'ordre
-du jour tant qu'une décision d'entrée en matière au sens de l'article 102 n'est
-pas intervenue.
-
-Section 3: Rapport des commissions
-Forme et délais
-
-Art. 6478) 1Les rapports de commissions sont présentés par écrit. Ils doivent
-être déposés à la chancellerie d'Etat dès leur adoption pour être imprimés et
-expédiés sans délai aux député-e-s.
-2
-
-Pour être inscrits à l'ordre du jour, les rapports de commissions doivent être
-imprimés et expédiés aux député-e-s au moins trente jours avant l'ouverture de
-la session.
-3
-
-En ce qui concerne les grâces, les rapports de la commission peuvent être
-déposés dans un délai plus court; ils ne sont motivés que si la commission
-s'est écartée de la proposition du Conseil d'Etat ou l'a approuvée pour d'autres
-motifs que ceux retenus par lui.
-4
-
-Si, dans un rapport, une commission formule une ou des propositions en
-relation avec l'objet traité, celles-ci sont acquises à la discussion en même
-temps que l'objet du rapport. Les propositions prises en considération par le
-Grand Conseil sont soumises au Conseil d'Etat pour étude et rapport. Les
-articles 69, alinéa 1, et 70 sont applicables par analogie aux propositions des
-commissions.
-Débat
-
-Art. 6579) Pour les rapports des commissions, les dispositions de l'article 61,
-alinéas 1 et 2, sont applicables par analogie.
-
-Section 4: Propositions des députés
-Forme
-
-Art. 6680) 1Tout membre du Grand Conseil, seul ou avec des cosignataires, a
-le droit de déposer par écrit une proposition sous une des formes suivantes:
-77)
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-79)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-80)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-78)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002 et L du 28
+mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+93)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
 
 20
 
 151.10
+Commissions
+permanentes
+
+Art. 5894)
+
+Section 2: Rapports du Conseil d'Etat et des commissions
+Forme
+
+96)
+
+95)
+
+1
+
+Art. 59
+Le Conseil d’Etat et les commissions saisissent le Grand Conseil
+uniquement sous la forme d’un projet de loi ou de décret entièrement rédigé,
+accompagné d’un rapport, ou sous la forme d’un rapport d’information. Les
+dispositions relatives aux interventions parlementaires sont réservées.
+2
+
+Les rapports du Conseil d’Etat et des commissions sont présentés par écrit.
+Ils doivent être déposés à la chancellerie d'Etat.
+
+Contenu
+
+97)
+
+1
+
+Art. 60
+Les rapports du Conseil d’Etat et des commissions informent
+notamment sur les points suivants:
+a) l’origine du projet;
+b) la nécessité du projet;
+c) les travaux préparatoires et les principales propositions du projet;
+d) les conséquences financières et les conséquences sur le personnel ainsi
+que, le cas échéant, les majorités qualifiées nécessaires lors des votes du
+Grand Conseil;
+e) l’influence du projet sur la répartition des tâches entre l’Etat et les
+communes;
+f) la conformité au droit supérieur;
+g) la soumission ou non au référendum populaire facultatif ou obligatoire;
+h) si nécessaire, la justification de l’urgence ou la nécessité d’une approbation
+fédérale.
+2
+
+En outre, les rapports des commissions doivent faire état de l’ensemble des
+propositions faites, y compris des propositions minoritaires, et des votes sur
+les différentes propositions.
+Point de vue de la
+minorité
+
+Art. 6198) 1Si une commission n'est pas unanime, la minorité peut demander
+que ses propositions soient présentées parallèlement à celles de la majorité et
+du Conseil d’Etat et justifier son point de vue dans le rapport de la
+commission.
+2
+
+La minorité peut également justifier son point de vue dans un rapport séparé
+qu'elle annonce au plus tard lors de l’adoption du rapport par la commission et
+qu’elle dépose auprès de la chancellerie d'Etat dans un délai de vingt jours.
+3
+
+La minorité peut désigner un rapporteur ou une rapporteuse pour défendre
+ses propositions devant le Grand Conseil. Le même droit est réservé à la
+majorité de la commission.
+
+94)
+
+Abrogé par L du 28 mai 2008 (FO 2008 N° 29) avec ef fet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+96)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+97)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+98)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+95)
+
+21
+
+151.10
+Délais
+
+Art. 6299) 1Le Conseil d’Etat et les commissions informent le bureau du Grand
+Conseil de l’avancement de leurs travaux et du moment auquel ils souhaitent
+que certains rapports soient inscrits à l’ordre du jour du Grand Conseil.
+2
+
+Pour être inscrits à l'ordre du jour, les rapports du Conseil d’Etat et des
+commissions doivent avoir été envoyés aux député-es au moins trente jours
+avant l'ouverture de la session. Toutefois, les rapports des commissions
+relatifs à l’examen préalable d’un rapport du Conseil d’Etat doivent avoir été
+envoyés aux député-es au moins quinze jours avant l’ouverture de la session.
+3
+
+Le Conseil d'Etat et les commissions peuvent déroger aux délais fixés à
+l’alinéa 2 et présenter sans délai des rapports pour les objets urgents.
+L’urgence doit être acceptée par le bureau du Grand Conseil. Le rapport du
+Conseil d'Etat ou de la commission ne peut toutefois être mis en discussion
+moins de vingt-quatre heures après avoir été présenté.
+
+Objets connexes
+
+Art. 63100) 1En présentant un rapport, le Conseil d'Etat ou une commission
+peut proposer qu'une proposition de député-e, une proposition de communes
+ou une motion populaire ayant un lien de connexité avec son projet soit traitée
+par la même occasion.
+2
+
+Le bureau du Grand Conseil se prononce sur la proposition du Conseil d’Etat
+ou de la commission. S’il l’accepte, l’objet connexe est en principe traité soit
+en même temps que le projet du Conseil d’Etat ou de la commission, soit
+immédiatement après.
+
+Section 3101)
+Renvoi en
+commission:
+1. Principe
+
+Art. 64102) 1Tous les rapports du Conseil d’Etat au Grand Conseil sont
+renvoyés à l’examen préalable d’une commission.
+2
+
+Le rapport soumis à la commission fait l'objet d'un débat d'entrée en matière.
+
+3
+
+Ce débat est suivi d'un vote par la commission d'une recommandation au
+Grand Conseil d'accepter ou de refuser l'entrée en matière.
+
+4
+
+Dans tous les cas, la commission se prononce sur le rapport, conformément
+aux articles 60 et 61.
+2. Exceptions
+
+Art. 64a103) 1Sauf décision contraire du bureau, ne sont pas renvoyés à
+l’examen préalable d’une commission:
+a) les rapports du Conseil d'Etat relatifs à la recevabilité matérielle d'une
+initiative populaire;
+b) les rapports d'information du Conseil d'Etat;
+c) les rapports du Conseil d'Etat et des commissions dont l'urgence a été
+acceptée conformément à l'article 62, alinéa 3.
+
+99)
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+Abrogé par L du 28 mai 2008 (FO 2008 N° 29) avec ef fet au 26 mai 2009
+102)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002, L du 5
+novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 ( FO 2008 N° 29) avec effet au 26 mai
+2009
+103)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+100)
+101)
+
+22
+
+151.10
+2
+
+Le bureau du Grand Conseil peut décider à l'unanimité des membres
+présents de ne pas renvoyer d'autres rapports à l'examen préalable d'une
+commission.
+
+3. Examens par
+les groupes
+
+104)
+
+1
+
+Tous les rapports du Conseil d’Etat sont envoyés aux député-e-s
+Art. 64b
+afin que les groupes qu'ils ou elles forment puissent les examiner avant que la
+commission ne siège.
+2
+
+Les groupes peuvent donner un préavis écrit à la commission chargée
+d’examiner un rapport.
+3
+
+Ils peuvent également, sous la signature d’un-e député-e au moins, déposer
+des amendements devant la commission.
+4
+
+Chaque commission s’organise pour permettre aux groupes d’exercer leurs
+compétences.
+
+Rapports
+d'information
+
+Art. 65105) 1Lorsqu'il est saisi d'un rapport d'information du Conseil d’Etat ou
+d’une commission, le Grand Conseil en débat selon la procédure définie par le
+bureau du Grand Conseil.
+2
+
+Le rapport peut être accompagné de propositions ou de questions soumises
+au Grand Conseil, avec l’accord du bureau du Grand Conseil. Seules ces
+propositions ou ces questions font l’objet d’un vote.
+
+3
+
+Lors de l’examen du programme de législature et du plan financier du Conseil
+d’Etat, le débat prend fin par un vote de prise en considération.
+
+4
+
+Les autres rapports d’information ne font pas l’objet d’un vote, sauf disposition
+légale contraire.
+
+Retrait
+
+Art. 65a106) Le Conseil d'Etat ou une commission peut retirer son rapport de
+l'ordre du jour tant que le Grand Conseil n’a pas décidé d’entrer en matière
+conformément à l’article 106.
+
+Section 4: Propositions des députés
+Forme
+
+107)
+
+1
+
+Art. 66
+Tout membre du Grand Conseil, seul ou avec des cosignataires, a
+le droit de déposer par écrit une proposition sous une des formes suivantes:
 a) interpellation;
 b) projet de résolution;
 c) projet de loi ou de décret;
@@ -1693,23 +2154,36 @@ e) motion.
 
 La proposition est remise, lors d'une session, au président qui en fait
 immédiatement donner copie aux députés et aux membres du Conseil d'Etat.
+
 3
 
 Hormis en matière de recommandation, le premier signataire d'une
 proposition peut, en tout temps mais au plus tard avant la votation finale, la
 retirer de l'ordre du jour par une déclaration adressée au président.
+104)
+
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+106)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+107)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+105)
+
+23
+
+151.10
 4
 
 Un signataire a toujours le droit de retirer sa signature avant le
 développement de la proposition.
-Inscription à l'ordre Art. 6781)
-du jour
+Inscription à
+l'ordre du jour
 
-1
-
-Les propositions ne peuvent être mises en discussion moins de
+Art. 67108) 1Les propositions ne peuvent être mises en discussion moins de
 douze heures après avoir été remises au président du Grand Conseil.
-
 2
 
 L'assemblée peut décider, à la majorité des membres présents, l'urgence des
@@ -1719,16 +2193,19 @@ précédent; il doit intervenir en principe au cours de la session où elle a é
 demandée, mais au plus tard à la session suivante. Si l'urgence est admise, la
 proposition est introduite dans l'ordre du jour avant les autres propositions
 présentées sous la même forme.
+
 3
 
 Au surplus, les propositions figurent à l'ordre du jour, selon la classification
 instituée à l'article 48a, alinéa 1, dans l'ordre de leur dépôt.
+
 4
 
 A l'exception des sessions des comptes et du budget, le Grand Conseil
 consacre au moins une heure trente le dernier jour de chaque session à la
 discussion des propositions de député-e-s, des motions populaires et des
 propositions de communes.
+
 Signataires
 
 Art. 68 1Lorsque le premier signataire d'une proposition n'est plus député,
@@ -1738,15 +2215,17 @@ vacances ultérieures.
 
 La proposition est rayée de l'ordre du jour si tous les signataires ont cessé
 d'être députés.
+
 Amendements
 
-Art. 6982) 1Les projets de résolution, de loi et de décret, ainsi que les
+Art. 69109) 1Les projets de résolution, de loi et de décret, ainsi que les
 recommandations et les motions, peuvent faire l'objet d'amendements et de
 sous-amendements.
 2
 
 Est toutefois réservé le droit du premier signataire de la proposition de la
 retirer de l'ordre du jour conformément à l'article 66, alinéa 3.
+
 Propositions
 acceptées
 
@@ -1754,17 +2233,6 @@ Art. 70 1Le Conseil d'Etat donne suite, dans un délai de deux ans, aux
 propositions acceptées. Lorsque l'étude ou les mesures décidées ne sont pas
 menées à chef dans ce délai, le Conseil d'Etat adresse un rapport
 intermédiaire au Grand Conseil.
-
-81)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-82)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-21
-
-151.10
 2
 
 Le Conseil d'Etat fait mention chaque année, dans son rapport de gestion, de
@@ -1773,13 +2241,28 @@ la suite donnée aux propositions acceptées.
 a) Interpellation
 Définition
 
-Art. 7183) L'interpellation est une demande d'explication motivée adressée par
-écrit au Conseil d'Etat sur n'importe quel objet ressortissant à la politique ou à
-l'administration cantonale.
+Art. 71110) L'interpellation est une demande d'explication motivée adressée
+par écrit au Conseil d'Etat sur n'importe quel objet ressortissant à la politique
+ou à l'administration cantonale.
 
+108)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002 et L du 5
+novembre 2002 (FO 2002 N° 86)
+109)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+110)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+
+24
+
+151.10
 Traitement
 
-Art. 7284) 1L'interpellation remise à la présidente ou au président le premier
+Art. 72111) 1L'interpellation remise à la présidente ou au président le premier
 jour de la session peut être motivée oralement le lendemain. Le temps de
 parole est limité à cinq minutes.
 2
@@ -1787,34 +2270,41 @@ parole est limité à cinq minutes.
 L'interpellation remise à la présidente ou au président le dernier jour de la
 session peut être motivée oralement à la session suivante. Le temps de parole
 est également limité à cinq minutes.
+
 3
 
 L'interpellation fait l'objet d'une réponse orale du Conseil d'Etat lors de la
 session suivante. Le temps de parole est limité, sauf exception, à dix minutes.
+
 4
 
 Une réponse écrite est réservée si le Conseil d'Etat le juge opportun. Dans ce
 cas, la réponse doit être distribuée aux député-e-s avec la lettre de
 convocation à la session ordinaire suivante.
+
 5
 
 L'interpellatrice ou l'interpellateur peut déclarer s'il est satisfait ou non des
 explications données. Le temps de parole est limité à une minute.
+
 6
 
 En tous les cas, l'interpellatrice ou l'interpellateur, chaque député-e ou le
 Conseil d'Etat peut demander l'ouverture d'une discussion. Le Grand Conseil
 en décide.
+
 7
 
 Aucun vote ne peut intervenir à la suite de la discussion d'une interpellation.
 
 Urgence
 
-Art. 72a85) 1Lorsque l'urgence est admise par le Grand Conseil conformément
-à l'article 67, alinéa 2, l'interpellation peut être motivée oralement par
-l'interpellatrice ou l'interpellateur. Le Conseil d'Etat y répond oralement au
-cours de la session. L'article 72 est au surplus applicable.
+112) 1
+Lorsque l'urgence est admise par le Grand Conseil
+Art. 72a
+conformément à l'article 67, alinéa 2, l'interpellation peut être motivée
+oralement par l'interpellatrice ou l'interpellateur. Le Conseil d'Etat y répond
+oralement au cours de la session. L'article 72 est au surplus applicable.
 2
 
 Le vote relatif à l'urgence doit intervenir au cours de la session.
@@ -1824,8 +2314,8 @@ Définition
 
 Art. 73 La résolution est une décision sans effet obligatoire. Elle peut
 consister notamment dans un voeu, une protestation ou un message. Une
-proposition susceptible d'être l'objet d'une loi, d'un décret, d'une motion ou d'un
-postulat, ne peut tendre au vote d'une résolution.
+proposition susceptible d'être l'objet d'une loi, d'un décret, d'une motion ou
+d'un postulat, ne peut tendre au vote d'une résolution.
 
 Traitement
 
@@ -1836,21 +2326,11 @@ voix des membres présents dans la salle.
 
 Avant le vote, le président rappelle l'exigence de cette majorité qualifiée et fait
 établir le nombre des membres présents dans la salle.
-83)
 
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-85)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-84)
-
-22
-
-151.10
 c) Projet de loi ou de décret
 Traitement
 
-Art. 7586) 1Le projet de loi ou de décret est rédigé de toutes pièces. Il est
+Art. 75113) 1Le projet de loi ou de décret est rédigé de toutes pièces. Il est
 renvoyé à une commission. Si l'auteur du projet de loi ou de décret n'est pas
 membre de la commission, il participera aux travaux de celle-ci avec voix
 consultative.
@@ -1858,8 +2338,19 @@ consultative.
 
 La commission peut décider, à la majorité des membres présents, l'urgence
 d'un projet de loi ou de décret, pour autant que celle-ci ait été demandée lors
-du dépôt du projet par son auteur. Si l'urgence est acceptée, le projet est placé
-en tête de l'ordre du jour de la commission.
+111)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+113)
+Teneur selon L du 4 décembre 2001 (FO 2001 N° 94)
+112)
+
+25
+
+151.10
+du dépôt du projet par son auteur. Si l'urgence est acceptée, le projet est
+placé en tête de l'ordre du jour de la commission.
 3
 
 La commission propose au Grand Conseil l'adoption du projet, son refus ou
@@ -1880,17 +2371,18 @@ laquelle ils ont été renvoyés, est tenue à jour par la chancellerie d'Etat e
 d) Recommandation
 Définition
 
-Art. 75a87) Par la recommandation, le Grand Conseil peut inviter le Conseil
+Art. 75a114) Par la recommandation, le Grand Conseil peut inviter le Conseil
 d'Etat à prendre une mesure qui relève de la compétence législative de celuici.
 
 Signataires
 
-Art. 75b88) 1La proposition de recommandation doit être signée par vingt
+Art. 75b115) 1La proposition de recommandation doit être signée par vingt
 membres au moins du Grand Conseil lors de sa remise au président.
 2
 
 Chaque signataire a toujours le droit de retirer sa signature avant le
 développement oral de la proposition de recommandation.
+
 3
 
 La proposition de recommandation doit encore être munie de vingt signatures
@@ -1898,44 +2390,51 @@ au moins au moment de son traitement par le Grand Conseil. Les signatures
 retirées peuvent être remplacées par d'autres jusqu'au développement oral de
 la proposition de recommandation, ni le décès, ni la perte de la qualité de
 député, ni la démission d'un signataire n'invalidant sa signature.
+
 Retrait
 
-Art. 75c89) Tous les signataires d'une proposition de recommandation
+Art. 75c116) Tous les signataires d'une proposition de recommandation
 peuvent, en tout temps mais au plus tard avant la votation finale, la retirer de
 l'ordre du jour par une déclaration écrite adressée au président.
 
 Traitement
 a) délai
 
-Art. 75d90) D'entente avec le bureau, la présidente ou le président du Grand
+Art. 75d117) D'entente avec le bureau, la présidente ou le président du Grand
 Conseil prend les dispositions nécessaires pour que toutes les propositions de
-
-86)
-
-Teneur selon L du 4 décembre 2001 (FO 2001 N° 94)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-88)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-89)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-90)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-87)
-
-23
-
-151.10
 recommandation soient mises en discussion la session qui suit celle de son
 dépôt, sauf urgence décidée conformément à l'article 67, alinéa 2.
+
 b) mode
 
-Art. 75e91) 1La proposition de recommandation est développée oralement par
-l'un au moins des signataires ou par écrit.
+Art. 75e118) 1La proposition de recommandation est développée oralement
+par l'un au moins des signataires ou par écrit.
 2
 
 Le développement écrit est déposé en même temps que le dépôt de la
 proposition de recommandation. Il est immédiatement communiqué aux
 députés et aux membres du Conseil d'Etat. Le président demande à la session
+
+114)
+
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+116)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+117)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+118)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+115)
+
+26
+
+151.10
 qui suit celle du dépôt de la proposition de recommandation si celle-ci est
 combattue. Si elle ne l'est pas, elle est réputée prise en considération.
 3
@@ -1945,15 +2444,20 @@ oral de la proposition de recommandation si celui-ci a lieu. Si elle est
 combattue ou amendée par le Conseil d'Etat ou par un député, une discussion
 générale est ouverte ensuite et, à la clôture du débat, le Grand Conseil se
 prononce, par un vote, sur sa prise en considération.
+
 4
 
 Après le développement de la proposition de recommandation, le Grand
 Conseil ou le Conseil d'Etat peuvent décider le renvoi de la discussion à une
 prochaine séance ou à la session suivante.
+
 Rapport du
 Conseil d'Etat
 
-Art. 75f92) Si la proposition de recommandation est acceptée, le Conseil
+119)
+
+Art. 75f
+Si la proposition de recommandation est acceptée, le Conseil
 d'Etat adresse au Grand Conseil, dans un délai de six mois, un rapport
 indiquant la manière dont il a donné suite à la recommandation, ou les raisons
 pour lesquelles il n'entend pas y donner suite.
@@ -1961,19 +2465,19 @@ pour lesquelles il n'entend pas y donner suite.
 e) Motion
 Définition
 
-Art. 7693) La motion est l'injonction faite par le Grand Conseil au Conseil
+Art. 76120) La motion est l'injonction faite par le Grand Conseil au Conseil
 d'Etat de lui adresser un rapport ou un projet.
 
 Traitement
 a) délai
 
-Art. 7794) D'entente avec le bureau, la présidente ou le président du Grand
+Art. 77121) D'entente avec le bureau, la présidente ou le président du Grand
 Conseil prend les dispositions nécessaires pour que toute motion soit mise en
 discussion au plus tard un an après son dépôt.
 
 b) mode
 
-Art. 7895) 1La motion est développée oralement ou par écrit par l'un des
+Art. 78122) 1La motion est développée oralement ou par écrit par l'un des
 signataires.
 2
 
@@ -1981,6 +2485,7 @@ Le développement écrit peut être déposé en tout temps. Il est immédiatemen
 communiqué aux député-e-s et aux membres du Conseil d'Etat. La présidente
 ou le président demande lors de la prochaine session ordinaire si la motion est
 combattue. Si elle ne l'est pas, elle est réputée prise en considération.
+
 3
 
 Le Conseil d'Etat exprime sa position immédiatement après le développement
@@ -1989,33 +2494,37 @@ d'Etat ou par un-e député-e, une discussion générale est ouverte ensuite et,
 la clôture du débat, le Grand Conseil se prononce, par un vote, sur la prise en
 considération.
 
-91)
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-93)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-94)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-95)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-92)
-
-24
-
-151.10
 4
 
 Après le développement de la motion, le Grand Conseil ou le Conseil d'Etat
-peuvent toutefois décider le renvoi de la discussion à une prochaine séance ou
-à la session suivante.
+peuvent toutefois décider le renvoi de la discussion à une prochaine séance
+ou à la session suivante.
 
 Section 5: Postulat
 Recevabilité
 
-Art. 7996) 1A l'occasion de la discussion d'un projet de loi ou de décret, ou
+Art. 79123) 1A l'occasion de la discussion d'un projet de loi ou de décret, ou
 d'un rapport d'information, les commissions qui l'ont préalablement étudié et
 les députés peuvent, par voie de postulat, demander qu'une question en
+119)
+
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+121)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+122)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+123)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+120)
+
+27
+
+151.10
 rapport direct avec l'objet en discussion soit soumise au Conseil d'Etat pour
 étude et rapport.
 2
@@ -2030,9 +2539,12 @@ projet de loi ou de décret (art. 75).
 Si le président du Grand Conseil doute de la recevabilité d'un postulat, il
 soumet la question au bureau. Celui-ci délibère et motive brièvement son
 préavis par la voix de son président. Le Grand Conseil statue.
+
 Traitement
 
-Art. 80 1Le postulat est développé oralement immédiatement après l'adoption
+1
+
+Art. 80 Le postulat est développé oralement immédiatement après l'adoption
 du rapport ou du projet qui a provoqué son dépôt.
 2
 
@@ -2041,6 +2553,7 @@ oral du postulat. Si ce dernier est combattu ou amendé par le Conseil d'Etat ou
 par un député, une discussion générale est ouverte ensuite et, à la clôture du
 débat, le Grand Conseil se prononce, par un vote, sur la prise en
 considération.
+
 3
 
 Après le développement du postulat, le Conseil d'Etat ou le Grand Conseil
@@ -2054,41 +2567,27 @@ analogie au postulat.
 Section 6: Question
 Principe
 
-Art. 8197) Chaque député-e, seul-e ou avec des cosignataires, peut poser une
-question au Conseil d'Etat.
+Art. 81124) Chaque député-e, seul-e ou avec des cosignataires, peut poser
+une question au Conseil d'Etat.
 
 Définition
 
-Art. 81a98) La question est une demande d'explication simple adressée par
+Art. 81a125) La question est une demande d'explication simple adressée par
 écrit au Conseil d'Etat sur n'importe quel objet ressortissant à la politique ou à
 l'administration cantonale.
 
 Dépôt
 
-Art. 81b99) 1La question doit être déposée auprès de la présidente ou du
+Art. 81b126) 1La question doit être déposée auprès de la présidente ou du
 président du Grand Conseil au plus tard dans la demi-heure qui suit l'ouverture
 de la session pour pouvoir y être traitée.
-96)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-98)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-99)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 30 avril 2003 (FO
-2003 No 35)
-97)
-
-25
-
-151.10
 2
 
 Dans les autres cas, la question est traitée à la session ordinaire suivante.
 
 Traitement
 
-Art. 82100)
+Art. 82127)
 
 1
 
@@ -2098,33 +2597,51 @@ La question est immédiatement transmise au Conseil d'Etat.
 
 La question n'est pas motivée oralement et il ne peut y avoir de discussion ni
 sur la question ni sur la réponse.
+
 3
 
 La question fait l'objet d'une réponse orale du Conseil d'Etat. Une réponse
 écrite du Conseil d'Etat est réservée.
+124)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+126)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 30 avril 2003 (FO
+o
+2003 N 35)
+127)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+125)
+
+28
+
+151.10
 Changement de
 forme
 
-Art. 82a101) Sur proposition du Conseil d'Etat et avec l'accord de ses auteure-s, la question peut être transformée en interpellation. Elle est alors traitée
+Art. 82a128) Sur proposition du Conseil d'Etat et avec l'accord de ses auteure-s, la question peut être transformée en interpellation. Elle est alors traitée
 comme telle.
 
-Section 7: Avis lors de consultations fédérales102)
+Section 7: Avis lors de consultations fédérales
 Principe
 
-Art. 82b103) Le Grand Conseil peut donner son avis au Conseil d'Etat lors de
+129)
+
+130)
+
+Art. 82b
+Le Grand Conseil peut donner son avis au Conseil d'Etat lors de
 consultations fédérales.
 
-Information sur les
+Information sur les Art. 82c131) Les membres du Grand Conseil s'informent eux-mêmes sur les
 consultations
+procédures de consultations fédérales en cours et celles prévues.
 fédérales en cours
 ou prévues
-
-Art. 82c104) Les membres du Grand Conseil s'informent eux-mêmes sur les
-procédures de consultations fédérales en cours et celles prévues.
-
 Proposition d'avis
 
-Art. 82d105) 1Un groupe ou vingt député-e-s au moins peuvent proposer au
+Art. 82d132) 1Un groupe ou vingt député-e-s au moins peuvent proposer au
 Grand Conseil que celui-ci donne son avis sur une consultation fédérale.
 2
 
@@ -2134,10 +2651,11 @@ immédiatement donner copie aux député-e-s et au Conseil d'Etat.
 
 Les articles 66, alinéas 3 et 4, 67, alinéas 1 et 3, 68 et 69 sont applicables par
 analogie.
+
 Contenu de la
 proposition d'avis
 
-Art. 82e106)
+Art. 82e133)
 
 1
 
@@ -2150,7 +2668,12 @@ Elle doit contenir au moins une conclusion.
 Traitement de la
 proposition d'avis
 
-Art. 82f107) 1La proposition d'avis est portée à l'ordre du jour de la séance qui
+134)
+
+1
+
+Art. 82f
+La proposition d'avis est portée à l'ordre du jour de la séance qui
 suit son dépôt, sous réserve de l'article 67, alinéa 1.
 2
 
@@ -2158,148 +2681,147 @@ Elle est développée par l'un-e des signataires et discutée immédiatement.
 
 3
 
-Les articles 102, alinéas 1 et 2, 104, 105 et 106 sont applicables par analogie.
+Les articles 102 à 108d sont applicables par analogie.
 
 Envoi de la
 proposition d'avis
 au Conseil d'Etat
 
-Art. 82g108) L'avis du Grand Conseil est adressé sans délai au Conseil d'Etat
+Art. 82g135) L'avis du Grand Conseil est adressé sans délai au Conseil d'Etat
 par la chancellerie d'Etat.
 
-100)
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-102)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-103)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-104)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-105)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-106)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-107)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-108)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-101)
-
-26
-
-151.10
 Information du
 Grand Conseil
 
-Art. 82h109) La réponse du Conseil d'Etat à la consultation fédérale en cause
+Art. 82h136) La réponse du Conseil d'Etat à la consultation fédérale en cause
 est envoyée aux membres du Grand Conseil.
 
+128)
+
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+130)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+131)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+132)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+133)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+134)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26) et modifié par L du 28 mai 2008 (FO 2008
+N° 29) avec effet au 26 mai 2009
+135)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+136)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+129)
+
+29
+
+151.10
 CHAPITRE 4
 Dispositions particulières
 Section 1: Motion populaire
 Communication
 
-Art. 83110) 1Une fois validée par la chancellerie d'Etat, la motion populaire est
+137)
+
+1
+
+Art. 83
+Une fois validée par la chancellerie d'Etat, la motion populaire est
 transmise au bureau du Grand Conseil.
 2
 
 D'entente avec le bureau, la présidente ou le président du Grand Conseil fait
 donner copie de la motion populaire aux député-e-s et aux membres du
 Conseil d'Etat.
+
 3
 
 Le bureau ne tient pas compte d'une motion populaire ayant un caractère
 injurieux, diffamatoire ou incohérent.
 Urgence
 
-Art. 83a111) 1Lorsque la motion populaire le demande, le Grand Conseil peut
+Art. 83a138) 1Lorsque la motion populaire le demande, le Grand Conseil peut
 décider l'urgence d'une motion populaire à la majorité des membres présents.
 2
 
 Le vote relatif à l'urgence doit intervenir en principe au cours de la session qui
 suit la remise de la motion populaire au bureau, mais au plus tard à la session
 suivante.
+
 3
 
 Si l'urgence est admise, la motion populaire est introduite dans l'ordre du jour
 avant les autres motions, motions populaires et propositions de communes.
+
 Amendements
 
-Art. 84112) La motion populaire ne peut faire l'objet d'amendements.
+Art. 84139) La motion populaire ne peut faire l'objet d'amendements.
 
 Traitement
 a) délai
 
-Art. 84a113) D'entente avec le bureau, la présidente ou le président du Grand
+140)
+D'entente avec le bureau, la présidente ou le président du Grand
+Art. 84a
 Conseil prend les dispositions nécessaires pour que toute motion populaire
 soit mise en discussion au plus tard un an après son dépôt.
 
 b) mode
 
-Art. 84b114) 1La motion populaire ne fait l'objet d'aucun développement en
+Art. 84b141) 1La motion populaire ne fait l'objet d'aucun développement en
 cours de session.
 2
 
 Le Conseil d'Etat exprime oralement sa position lors de la mise en discussion
 de la motion populaire. Si cette dernière n'est pas combattue, elle est réputée
-prise en considération. Si, au contraire, elle est combattue par le Conseil d'Etat
-ou par un-e député-e, une discussion générale est ouverte et, à la clôture du
-débat, le Grand Conseil se prononce, par un vote, sur sa prise en
+prise en considération. Si, au contraire, elle est combattue par le Conseil
+d'Etat ou par un-e député-e, une discussion générale est ouverte et, à la
+clôture du débat, le Grand Conseil se prononce, par un vote, sur sa prise en
 considération.
 3
 
 Après la prise de position du Conseil d'Etat, le Grand Conseil peut toutefois
 décider le renvoi de la discussion à une prochaine séance ou à la session
 suivante.
-109)
 
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mars 2006 (FO 2006 N° 26)
-111)
-Introduit par L du 28 mars 2006 (FO 2006 N° 26)
-112)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 28
-mars 2006 (FO 2006 N° 26)
-113)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-114)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
-du 28 mars 2006 (FO 2006 N° 26)
-110)
-
-27
-
-151.10
 4
 
 Si la motion populaire est acceptée, le Conseil d'Etat y donne suite en
 adressant un rapport ou un projet au Grand Conseil dans un délai. de deux
 ans.
 
-Section 2: Demandes de grâce
+137)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mars 2006 (FO 2006 N°
+26)
+138)
+Introduit par L du 28 mars 2006 (FO 2006 N° 26)
+139)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002 et L du 28
+mars 2006 (FO 2006 N° 26)
+140)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+141)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002 et modifié par
+L du 28 mars 2006 (FO 2006 N° 26)
+
+30
+
+151.10
+Section 2142)
 Traitement
 
-Art. 85115) 1Les demandes de grâce sont transmises au Conseil d'Etat; il
-présente un rapport à chaque session ordinaire, s'il y a lieu.
-2
+143)
 
-Les demandes qui pourraient devenir totalement ou partiellement sans objet,
-en raison de l'éloignement d'une telle session, seront présentées lors de la
-plus prochaine session extraordinaire, voire lors d'une séance de relevée
-convoquée selon l'article 47b.
-3
+Art. 85
 
-Dans tous les cas, une demande doit avoir été déposée soixante jours au
-moins avant l'ouverture de la session ou avant la séance de relevée pour
-qu'elle puisse être soumise au Grand Conseil.
-4
-
-Le rapport du Conseil d'Etat est examiné par la commission des pétitions et
-des grâces avant les débats du Grand Conseil.
-
-Section 3: Lettres et pétitions
+Section 3: Lettres et pétitions144)
 Rôle du bureau
 
 Art. 86 1Les lettres et pétitions adressées au Grand Conseil sont remises au
@@ -2313,6 +2835,7 @@ leur est réservé.
 Une liste des pétitions, avec mention de l'instance à laquelle elles ont été
 renvoyées, est tenue à jour par la chancellerie d'Etat et mise à la disposition
 des députés.
+
 Communication
 
 Art. 87 1Il est fait lecture d'une pièce si le bureau du Grand Conseil ou le
@@ -2321,10 +2844,12 @@ Grand Conseil lui-même le décide.
 
 Le bureau du Grand Conseil peut aussi décider d'en donner copie aux
 députés et aux membres du Conseil d'Etat; dans ce cas, la pièce n'est pas lue.
+
 3
 
 Tout député peut prendre connaissance du contenu d'une lettre ou d'une
 pétition.
+
 Ecrits
 inconvenants ou
 anonymes
@@ -2337,38 +2862,49 @@ Il n'est pas tenu compte des envois anonymes.
 
 Traitement
 
-Art. 89116) 1Une lettre ou une pétition en rapport avec un objet inscrit à l'ordre
+Art. 89145) 1Une lettre ou une pétition en rapport avec un objet inscrit à l'ordre
 du jour du Grand Conseil reste en suspens et est classée après la liquidation
 de cet objet.
 2
 
 Une pétition sans rapport avec un objet inscrit à l'ordre du jour du Grand
-Conseil est, en principe, renvoyée pour étude et rapport à la commission des
-pétitions et des grâces.
-115)
-116)
+Conseil est renvoyée pour étude et rapport à la commission des pétitions et
+des grâces.
 
-28
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 15 mars 2005
-(FO 2005 N° 22)
-
-151.10
 3
 
 Dans les deux cas, le Grand Conseil est informé de la réception de cette
 pièce et du sort qui lui est réservé.
+
 4
 
 Les dispositions générales de la loi sur le droit de pétition (LDPé), du 15 mars
-2005117), sont applicables au traitement des pétitions par le Grand Conseil.
+2005146), sont applicables au traitement des pétitions par le Grand Conseil.
 
 Section 4: Propositions des communes
 Traitement
 
-Art. 90118) 1Lorsqu'une commune exerce son droit d'initiative, sa proposition
+Art. 90147) 1Lorsqu'une commune exerce son droit d'initiative, sa proposition
 est traitée:
+142)
+
+Abrogé par L du 28 mai 2008 (FO 2008 N° 29) avec ef fet au 26 mai 2009
+Abrogé par L du 28 mai 2008 (FO 2008 N° 29) avec ef fet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+145)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86), L du 15 mars 2005 (FO 2005 N° 22)
+et L du 28 mai 2008 (FO 2008 N° 29) avec effet au 2 6 mai 2009
+146)
+RSN 151.115
+147)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+143)
+144)
+
+31
+
+151.10
 a) comme un projet de loi ou de décret d'un membre du Grand Conseil (art.
 75), si elle revêt la forme d'un projet rédigé;
 b) comme une motion populaire (art. 83 à 84b), si elle revêt la forme d'une
@@ -2390,17 +2926,19 @@ dès que ce dernier a déclaré la discussion ouverte.
 Le président accorde la parole dans l'ordre des inscriptions. Lors de la
 discussion du rapport d'une commission, les membres de celle-ci ont la
 priorité.
+
 Conseil d'Etat
 
 Art. 92 Les membres du Conseil d'Etat peuvent obtenir la parole au moment
 où ils le jugent opportun.
 
-Mode d'expression Art. 93119)
+Mode d'expression Art. 93148)
 
 1
 
-La parole ne doit être adressée qu'à la présidente ou au président,
-à l'assemblée ou au Conseil d'Etat.
+La parole ne doit être adressée qu'à la présidente ou au
+président, à l'assemblée ou au Conseil d'Etat.
+
 2
 
 Pour le débat d'entrée en matière, la ou le porte-parole de chaque groupe ou
@@ -2410,47 +2948,17 @@ tribune. Les autres oratrices ou orateurs parlent debout de leur place.
 
 Les rapporteuses ou les rapporteurs des commissions prennent place au
 siège de la rapporteuse ou du rapporteur. Ils parlent debout de cette place.
+
 4
 
 Pour les développements oraux des interpellations, des projets de résolution,
 des recommandations, des motions et des postulats, les député-e-s parlent de
 la tribune.
-Débats restreints
 
-Art. 94120) 1Dans les débats d'entrée en matière, le temps de parole est, sauf
-exception, limité à:
+Temps de parole
 
-117)
-
-RSN 151.115
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-119)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-120)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-118)
-
-29
-
-151.10
-– 5 minutes pour les présidentes ou les présidents des commissions, les
-rapporteuses ou les rapporteurs de commissions et pour la ou le porteparole de chaque groupe ou parti;
-– 3 minutes pour les député-e-s intervenant à titre personnel;
-– 15 minutes pour la représentante ou le représentant du Conseil d'Etat;
-Il ne peut y avoir plus de deux tours de parole.
-2
-
-Sauf exception, notamment lors des débats en seconde lecture, le temps de
-parole est limité à 3 minutes par député-e.
-3
-
-Une députée ou un député ne peut, sauf exception, s'exprimer plus de deux
-fois sur un objet mis en discussion au cours du même débat. Cette restriction
-ne s'applique pas à la présidente ou au président et aux rapporteuses ou aux
-rapporteurs de commissions.
-4
-
-La présidente ou le président statue sur les exceptions.
+Art. 94149) Le ou la président-e fait respecter le temps de parole des
+intervenant-e-s.
 
 Motion d'ordre
 
@@ -2464,6 +2972,16 @@ Pertinence
 Art. 96 Si un orateur s'écarte de la question, le président doit l'y rappeler.
 Après deux rappels, la parole peut être retirée par décision de l'assemblée.
 
+148)
+149)
+
+32
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+
+151.10
 Convenance
 
 Art. 97 Toute personnalité, toute imputation malveillante sont réputées une
@@ -2488,7 +3006,7 @@ est remplacé conformément à l'article 11.
 
 Récusation
 
-Art. 100121) 1Si l'objet en discussion concerne en particulier un député ou l'un
+Art. 100150) 1Si l'objet en discussion concerne en particulier un député ou l'un
 de ses parents et alliés, jusqu'au troisième degré inclusivement, ce député doit
 se retirer pendant la discussion et la votation.
 2
@@ -2504,94 +3022,268 @@ discussion close.
 
 Cinq députés au moins peuvent demander en tout temps la clôture de la
 discussion. Cette demande doit être immédiatement mise aux voix. Si la
-121)
-
-30
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-151.10
 clôture est prononcée, la parole n'est plus donnée qu'aux orateurs qui étaient
 inscrits avant le vote, aux rapporteurs d'une commission et au Conseil d'Etat.
 
-Section 2: Débats
-Principes
+Section 2: Procédure de débats151)
+Mode de
+traitement
 
-Art. 102122) 1A moins que le bureau n'ait fixé une autre procédure de débats,
-tout projet de loi ou de décret doit faire l'objet de deux débats au moins.
+Art. 102152) 1Le bureau du Grand Conseil décide du mode de traitement des
+projets de loi et de décret. Il communique sa décision au Grand Conseil en
+même temps que le programme des délibérations.
 2
 
-Le premier débat porte sur l'entrée en matière. Le second débat comporte la
-discussion par article.
+Les projets sont classés dans l’une des catégories suivantes:
+
+a) débat libre;
+b) débat restreint;
+c) procédure sans débat.
+Débat libre
+
+Art. 103153) 1Lorsqu’un projet est traité selon la procédure du débat libre, le
+droit de demander la parole n’est pas limité.
+2
+
+Lors du débat d’entrée en matière, le temps de parole est limité:
+
+a) à 30 minutes pour le rapporteur ou la rapporteuse de la commission;
+b) à 15 minutes pour les rapporteurs-euses des groupes, de la majorité et de
+la minorité;
+150)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+152)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+153)
+Teneur selon L du 4 décembre 2001 (FO 2001 N° 94) et L du 28 mai 2008 (FO 2008 N° 29)
+avec effet au 26 mai 2009
+151)
+
+33
+
+151.10
+c) à 5 minutes pour les député-es s’exprimant à titre individuel;
+d) à 30 minutes pour le Conseil d'Etat.
 3
 
-Si l'entrée en matière est acceptée et si le projet n'est pas renvoyé à une
-commission, le second débat a lieu immédiatement à moins que le Grand
-Conseil ne décide de le renvoyer à une séance ultérieure.
-En cas de renvoi
-en commission
+Lors du débat article par article, le temps de parole est limité, pour chaque
+proposition:
+a) à 10 minutes pour le rapporteur ou la rapporteuse de la commission;
+b) à 5 minutes pour les rapporteurs-euses des groupes, de la majorité et de la
+minorité;
+c) à 5 minutes pour les député-es s'exprimant à titre individuel;
+d) à 10 minutes pour le Conseil d'Etat.
+4
 
-Art. 103123) 1Si le projet est renvoyé à une commission, le second débat a lieu
-sur la base du rapport de la commission.
+Lors du débat d’entrée en matière et lors du débat article par article, seuls le
+rapporteur ou la rapporteuse de la commission et le Conseil d’Etat peuvent
+prendre la parole plus de deux fois.
+Débat restreint
+
+154) 1
+Lorsqu’un projet est traité selon la procédure du débat restreint,
+Art. 104
+le droit de demander la parole est limité:
+
+a) au rapporteur ou à la rapporteuse de la commission;
+b) aux rapporteurs-euses des groupes, de la majorité et de la minorité;
+c) aux député-es présentant des propositions se rapportant à l’entrée en
+matière ou proposant des amendements;
+d) au Conseil d’Etat.
 2
 
-Lorsqu'il est saisi de ce rapport, le Grand Conseil peut décider l'ouverture
-d'une discussion préalable au second débat.
+Lors du débat d’entrée en matière, le temps de parole est limité:
+
+a) à 15 minutes pour le rapporteur ou la rapporteuse de la commission;
+b) à 10 minutes pour les rapporteurs-euses des groupes, de la majorité et de
+la minorité;
+c) à 5 minutes pour les député-es présentant des propositions se rapportant à
+l’entrée en matière;
+d) à 15 minutes pour le Conseil d’Etat.
 3
 
-Si la commission a décidé de ne pas entrer en matière sur le projet et que le
-Grand Conseil décide de le faire, le projet est renvoyé à nouveau en
-commission pour débats et propositions; elle le traite en priorité.
-Réouverture de la
-discussion
+Lors du débat article par article, le temps de parole est limité, pour chaque
+proposition:
+a) à 10 minutes pour le rapporteur ou la rapporteuse de la commission;
+b) à 5 minutes pour les rapporteurs-euses des groupes, de la majorité et de la
+minorité;
+c) à 5 minutes pour les député-es présentant des amendements;
+d) à 10 minutes pour le Conseil d’Etat.
+4
 
-Art. 104 Avant la votation finale, tout député a le droit de proposer de revenir
-sur un article ou un chapitre déterminé. La proposition et, le cas échéant, la
-contre-proposition sont motivées brièvement, puis le Grand Conseil décide. Si
-la proposition est acceptée, la discussion est rouverte sur l'article ou le
-chapitre visé.
+Lors du débat d’entrée en matière et lors du débat article par article, seuls le
+rapporteur ou la rapporteuse de la commission et le Conseil d’Etat peuvent
+prendre la parole plus de deux fois.
+Procédure sans
+débat
 
-Amendements
-a) définition
+Art. 105155) 1Lorsqu’un projet est traité selon la procédure sans débat, la
+discussion n’est pas ouverte.
+154)
+155)
 
-Art. 105 1Chaque député a le droit de présenter des amendements ou des
-sous-amendements. Le Conseil d'Etat a le même droit.
+34
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+
+151.10
 2
+
+Les projets de loi ou de décret ne peuvent être soumis à la procédure sans
+débat que sur décision unanime du bureau du Grand Conseil. Les
+modifications de la Constitution ne peuvent pas être soumises à la procédure
+sans débat.
+
+Débat d'entrée en
+matière
+
+156)
+
+1
+
+Le Grand Conseil examine le projet de loi ou de décret et décide
+Art. 106
+s’il entre en matière.
+2
+
+Les objets qui doivent être traités d’office selon la législation ne font pas
+l’objet d’un vote d’entrée en matière. Toutefois, le budget et les comptes
+peuvent faire l’objet d’un vote d’entrée en matière.
+3
+
+Le Grand Conseil peut renoncer au débat d’entrée en matière si aucune
+proposition de non-entrée en matière n’est déposée.
+
+4
+
+L’auteur d’un rapport ne peut s’exprimer en introduction du débat d’entrée en
+matière que si des événements importants sont survenus depuis l’adoption du
+rapport ou s’il annonce le retrait du rapport.
+
+Débat article par
+article
+
+157) 1
+Si l’entrée en matière est acceptée, le Grand Conseil examine le
+Art. 107
+projet de loi ou de décret article par article.
+2
+
+Il peut également décider de procéder à l’examen de certains articles alinéa
+par alinéa ou de certains projets chapitre par chapitre ou en bloc.
+3
+
+Le débat article par article a lieu en principe immédiatement après le débat
+d’entrée en matière.
+
+4
+
+Lorsque le débat article par article est terminé, le Grand Conseil examine le
+titre et le préambule du projet de loi ou de décret.
+
+Vote final
+
+Art. 108158)
+
+1
+
+Le vote final a lieu à la fin du débat article par article.
+
+2
+
+Avant le vote final, l’ensemble du projet peut faire l’objet d’un débat final lors
+duquel les orateurs ou les oratrices doivent se borner à faire part
+d’observations générales ou à motiver leur vote. Le droit de demander la
+parole est limité au rapporteur ou à la rapporteuse de la commission, aux
+rapporteurs-euses des groupes, aux rapporteurs-euses de la majorité et de la
+minorité et au Conseil d’Etat. Si la parole n’est pas demandée, le ou la
+président-e passe immédiatement au vote. Si la parole est demandée, le
+temps de parole de chaque orateur ou oratrice est limité à 3 minutes. Chaque
+orateur ou oratrice ne peut prendre la parole qu’une seule fois.
+Renvoi
+
+Art. 108a159) Le Grand Conseil peut décider en tout temps, jusqu’au vote
+final, de renvoyer le projet de loi ou de décret en commission ou au Conseil
+d’Etat.
+
+Amendements:
+1. Définition
+
+Art. 108b160) 1Chaque député-e a le droit de présenter des amendements ou
+des sous-amendements.
+2
+
+Le Conseil d'Etat a le même droit.
+
+156)
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+158)
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+159)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+160)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+157)
+
+35
+
+151.10
+3
 
 L'amendement tend à introduire dans l'objet en discussion une modification
 de texte ou une disposition additionnelle.
-3
+4
 
 Le sous-amendement consiste dans une modification proposée à un
 amendement.
-b) forme
+161)
 
-Art. 106 Tout amendement ou sous-amendement doit être remis par écrit au
-président avant d'être mis en discussion.
+2. Forme
 
-c) renvoi
+Art. 108c
+Tout amendement ou sous-amendement doit être remis par écrit
+à la présidente ou au président du Grand Conseil ou de la commission
+concernée avant d'être mis en discussion.
 
-Art. 107 1Le Conseil d'Etat peut demander qu'un amendement adopté soit
-renvoyé au Conseil d'Etat ou à la commission chargée de l'examen du projet.
+3. Traitement des
+amendements
+
+Art. 108d162) 1En principe, les amendements doivent être déposés auprès de
+la commission compétente, durant les travaux de celle-ci.
 2
 
-La discussion sur l'article visé reprendra alors en troisième débat au cours
-d'une séance ultérieure.
-Nouvelle
-législature
+Dès que le débat d’entrée en matière a commencé, seuls la commission
+compétente et le Conseil d’Etat peuvent proposer de nouveaux amendements.
+Toutefois, cette règle ne s’applique pas aux amendements provoqués par les
+amendements déposés.
+3
 
-Art. 108 Les travaux commencés dans une législature sont reportés à l'ordre
-du jour de la législature suivante.
+Si la commission compétente l’estime nécessaire, elle peut demander à
+pouvoir examiner des amendements déposés après l’adoption de son rapport.
+Elle doit pouvoir, à cet effet, disposer du temps nécessaire.
 
-122)
-123)
+Postulats
 
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 4 décembre 2001 (FO 2001 N° 94)
+Art. 108e163) 1En principe, les postulats liés à un rapport doivent être déposés
+auprès de la commission compétente, durant les travaux de celle-ci.
+2
 
-31
+Dès que le débat d'entrée en matière a commencé, seule la commission
+compétente peut proposer de nouveaux postulats.
 
-151.10
+3
+
+Les postulats liés à un rapport sont en principe traités immédiatement après
+le rapport.
+
 CHAPITRE 6
 Votations
 Objet de la
@@ -2605,9 +3297,10 @@ décide immédiatement.
 
 Dès qu'une votation est commencée, la parole n'est plus accordée jusqu'à ce
 que le résultat soit proclamé par le président.
+
 Forme du vote
 
-Art. 110124)
+Art. 110164)
 
 1
 
@@ -2621,14 +3314,26 @@ Il est toujours procédé à la contre-épreuve.
 
 Les décisions sont adoptées à la majorité des votants sauf disposition
 contraire de la Constitution ou de la loi.
+
+161)
+
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+163)
+Introduit par L du 28 mai 2008 (FO 2008 N° 29) ave c effet au 26 mai 2009
+164)
+er
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1 juillet 2005
+162)
+
+36
+
+151.10
 Forme simplifiée
 
-Art. 111 1Les propositions qui ne sont pas combattues sont considérées
+Art. 111165) Les propositions qui ne sont pas combattues sont considérées
 comme adoptées. Les autres propositions peuvent être adoptées à une
 majorité évidente, sans contre-épreuve.
-2
-
-Une votation finale doit toujours avoir lieu; l'article 78 est cependant réservé.
 
 Amendements
 
@@ -2637,13 +3342,16 @@ et les amendements avant la proposition principale.
 
 Scrutin secret
 
-Art. 113125)
+Art. 113166)
 
 Vote à l'appel
 nominal
 
-Art. 114 1Si la demande en est faite par dix députés au moins, la votation a
+Art. 114 Si la demande en est faite par dix députés au moins, la votation a
 lieu à l'appel nominal.
+
+1
+
 2
 
 Chaque député vote sans indication de motifs.
@@ -2652,6 +3360,7 @@ Chaque député vote sans indication de motifs.
 
 Le détail du vote est inscrit au procès-verbal, avec la mention des députés
 absents et de ceux qui ont déclaré s'abstenir.
+
 4
 
 Ne sont comptés comme ayant pris part au vote que les députés qui ont
@@ -2663,38 +3372,26 @@ départage; dans ce cas, il peut motiver son vote.
 
 Clause d'urgence
 
-Art. 116126) Lorsqu'un projet de loi est muni de la clause d'urgence, l'examen
+Art. 116167) Lorsqu'un projet de loi est muni de la clause d'urgence, l'examen
 de celle-ci n'intervient qu'immédiatement avant la votation finale.
 
 Référendum
 demandé par les
 députés
 
-Art. 116a127) Pour qu'un acte du Grand Conseil soit soumis au référendum
-facultatif, au sens de l'article 32, alinéa 1, lettre g, il faut qu'une demande écrite
-signée par trente-cinq députés au moins soit remise au président avant la
-votation finale.
-124)
+Art. 116a168) Pour qu'un acte du Grand Conseil soit soumis au référendum
+facultatif, au sens de l'article 32, alinéa 1, lettre g, il faut qu'une demande
+écrite signée par trente-cinq députés au moins soit remise au président avant
+la votation finale.
 
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1er juillet 2005
-Abrogé par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-126)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-127)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-125)
-
-32
-
-151.10
 CHAPITRE 7
 Elections
 Section 1: Dispositions générales
-Inscription à l'ordre Art. 117
-du jour
+Inscription à
+l'ordre du jour
 
-Aucune élection ne peut avoir lieu si elle n'est pas portée à l'ordre du
-jour de la session; une élection peut en revanche y figurer à titre éventuel.
+Art. 117 Aucune élection ne peut avoir lieu si elle n'est pas portée à l'ordre
+du jour de la session; une élection peut en revanche y figurer à titre éventuel.
 
 Candidatures
 
@@ -2709,11 +3406,29 @@ Scrutin
 Art. 119 1Les élections ont lieu au scrutin secret, à la majorité absolue des
 bulletins délivrés aux deux premiers tours, puis à la majorité relative aux
 troisième et quatrième tours.
+165)
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29) avec effet au 26 mai 2009
+er
+Abrogé par L du 19 juin 2001 (FO 2001 N° 47) avec e ffet au 1 janvier 2002
+167)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) ave c effet au 1 janvier 2002
+168)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) av ec effet au 1 janvier 2002
+166)
+
+37
+
+151.10
 2
 
 Si le nombre des candidats ayant obtenu la majorité absolue dépasse celui
 des personnes à élire, ceux qui ont obtenu le moins de voix sont éliminés. En
-cas d'égalité de suffrages au quatrième tour, s'il y a compétition, le sort décide.
+cas d'égalité de suffrages au quatrième tour, s'il y a compétition, le sort
+décide.
+
 Election tacite
 
 Art. 120 Lorsque le nombre des candidats présentés ne dépasse pas celui
@@ -2723,19 +3438,18 @@ Section 2: Elections judiciaires
 Dispositions
 applicables
 
-Art. 121128)
+169)
 
 1
 
-Les articles 117 à 119 s'appliquent à l'élection:
-
-a) des magistrats de l'ordre judiciaire;
-b) des assesseurs de l'autorité tutélaire;
-c) à l'élection des juré-e-s cantonaux.
+Art. 121
+Les articles 117 à 119 s'appliquent à l'élection des magistrats de
+l'ordre judiciaire, des assesseurs de l'autorité tutélaire et de leurs suppléants
+sous réserve des dispositions des articles 122 à 124.
 2
 
-Les dispositions des articles 122 à 125 sont au surplus réservées.
-
+Ils s'appliquent à l'élection des juré-e-s cantonaux, sous réserve de l'article
+125.
 Magistrats et
 assesseurs de
 l'autorité tutélaire
@@ -2748,10 +3462,12 @@ session.
 
 Les candidatures ainsi annoncées peuvent l'être à nouveau avant le premier
 tour, pour chaque poste faisant l'objet d'un scrutin séparé.
+
 3
 
 Sauf déclaration contraire, le titulaire d'une fonction est considéré comme
 candidat au renouvellement de son mandat.
+
 4
 
 Un candidat peut déclarer ne pas vouloir s'opposer au titulaire d'une fonction.
@@ -2764,16 +3480,8 @@ présentés ensemble, sur une seule liste.
 2
 
 Sont ensuite présentés, poste par poste, les candidats en compétition et, pour
-le second tour de scrutin, les candidats sans concurrent qui n'ont pas obtenu la
-majorité absolue au premier.
-128)
-
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) et L du 30 janvier 2007 (FO 2007 N° 11)
-avec effet au 1er janvier 2008
-
-33
-
-151.10
+le second tour de scrutin, les candidats sans concurrent qui n'ont pas obtenu
+la majorité absolue au premier.
 c) renvoi de
 l'élection
 
@@ -2787,25 +3495,39 @@ De nouvelles candidatures peuvent alors être présentées.
 d) assermentation
 des magistrats
 
-Art. 124a129) Lors de leur entrée en fonction, les magistrates et les magistrats
-prêtent serment devant le Grand Conseil selon les termes prévus par la loi
-d'organisation judiciaire neuchâteloise (OJN), du 27 juin 1979130).
+170)
+Lors de leur entrée en fonction, les magistrates et les
+Art. 124a
+magistrats, leurs suppléantes et leurs suppléants ordinaires prêtent serment
+devant le Grand Conseil selon les termes prévus par la loi d'organisation
+judiciaire neuchâteloise.
 
 Jurés cantonaux
 
-Art. 125131) 1L'élection des jurés cantonaux a lieu à la majorité relative. En
-cas d'égalité de suffrages au second tour, s'il y a compétition, le sort décide.
+Art. 125 1L'élection des jurés cantonaux a lieu à la majorité relative. En cas
+d'égalité de suffrages au second tour, s'il y a compétition, le sort décide.
 2
 
 Lorsque dans un district le nombre des candidats présentés ne dépasse pas
 celui des jurés à élire, les candidats sont élus sans vote.
+169)
+170)
+
+38
+
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10)
+Introduit par L du 27 janvier 2004 (FO 2004 N° 10)
+
+151.10
 3
 
 Les candidats sont présentés conformément aux règles édictées aux articles
-44a à 44e OJN.
+171)
+44a à 44e de la loi d'organisation judiciaire neuchâteloise, du 27 juin 1979 .
+
 Jurés fédéraux
 
-Art. 126132)
+Art. 126172)
 
 CHAPITRE 8
 Dispositions financières
@@ -2819,10 +3541,12 @@ chaque séance du Grand Conseil.
 Les députés domiciliés hors du chef-lieu reçoivent en outre, pour chaque jour
 de séance, une indemnité de déplacement fixée par le Conseil d'Etat sur la
 base des indemnités versées aux fonctionnaires.
+
 3
 
 Le Conseil d'Etat fixe le montant de l'indemnité annuelle allouée au président
 du Grand Conseil.
+
 b) droit
 
 Art. 128 1L'indemnité de présence n'est due qu'aux députés qui ont signé la
@@ -2833,34 +3557,19 @@ scrutateurs pendant la première heure de la séance.
 Le président peut décider un appel nominal pendant la séance. Les députés
 dont la présence a été constatée à l'ouverture de la séance, mais qui ne
 répondraient pas à cet appel, perdent tout droit à l'indemnité de présence.
+
 Membres du
 bureau et des
 commissions
 
-Art. 129133) 1Les membres du bureau, des commissions et des souscommissions, réunis en dehors des séances du Grand Conseil, reçoivent les
+Art. 129173) 1Les membres du bureau, des commissions et des souscommissions, réunis en dehors des séances du Grand Conseil, reçoivent les
 indemnités prévues par l'article 127 pour autant que les séances auxquelles ils
 prennent part durent au moins deux heures.
-
-129)
-
-Introduit par L du 27 janvier 2004 (FO 2004 N° 10) et modifié par L du 30 janvier 2007 (FO
-2007 N° 11) avec effet au 1er janvier 2008
-130)
-RSN 161.1
-131)
-Teneur selon L du 30 janvier 2007 (Fo 2007 N° 11) avec effet au 1er janvier 2008
-132)
-Abrogé par L du 27 janvier 2004 (FO 2004 N° 10)
-133)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-
-34
-
-151.10
 2
 
 Lorsque les séances durent moins de deux heures, l'indemnité de présence
 est de 75 francs.
+
 3
 
 Si les membres du bureau, d'une commission ou d'une sous-commission se
@@ -2868,37 +3577,56 @@ déplacent hors du canton pour les besoins de leur travail, le temps de
 déplacement est pris en compte pour le calcul de la durée de la séance et les
 indemnités de déplacement sont fixées par le Conseil d'Etat sur la base des
 indemnités versées aux titulaires de fonctions publiques.
+
 Commissairesrapporteuses ou
 commissairesrapporteurs
 
-Art. 130134) Chaque commissaire chargé d'établir un rapport écrit reçoit une
+Art. 130174) Chaque commissaire chargé d'établir un rapport écrit reçoit une
 double indemnité de présence.
 
 Présidentes ou
 présidents de
 groupe
 
-Art. 130a135) Chaque présidente ou président de groupe reçoit une indemnité
+Art. 130a175) Chaque présidente ou président de groupe reçoit une indemnité
 forfaitaire de 1000 francs par année de législature.
 
 Séances de
 groupes
 
-Art. 131136) Pour les séances de groupes auxquelles ils participent, les
+Art. 131176) Pour les séances de groupes auxquelles ils participent, les
 membres du Grand Conseil reçoivent une indemnité de présence
+171)
+
+RSN 161.1
+Abrogé par L du 27 janvier 2004 (FO 2004 N° 10)
+173)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+174)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+175)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+176)
+er
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2000
+172)
+
+39
+
+151.10
 conformément aux dispositions de l'article 129 à raison de deux séances au
 maximum par session.
-
 Financement des
 partis et des
 groupes
 
-Art. 131a137) 1Chaque parti représenté au Grand Conseil reçoit une indemnité
+Art. 131a177) 1Chaque parti représenté au Grand Conseil reçoit une indemnité
 annuelle de 700 francs par membre élu.
 2
 
 Chaque groupe constitué reçoit en outre une indemnité annuelle de 5000
 francs.
+
 3
 
 Ces indemnités sont dues par année de législature. Elles sont versées après
@@ -2915,7 +3643,8 @@ CHAPITRE 9
 Dispositions finales
 Abrogation
 
-Art. 132 Le règlement du Grand Conseil, du 6 novembre 1967138), est abrogé.
+Art. 132 Le règlement du Grand Conseil, du 6 novembre 1967178), est
+abrogé.
 
 Référendum
 
@@ -2928,32 +3657,23 @@ présente loi. Elle entrera en vigueur dès sa promulgation.
 
 Loi promulguée par le Conseil d'Etat le 13 mai 1993.
 L'entrée en vigueur est immédiate.
-134)
 
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-136)
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
-137)
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
-138)
-RLN III 842
-135)
-
-35
-
-151.10
-
-Modification temporaire selon la loi du 6 décembre 2006139)
+Modification temporaire selon la loi du 6 décembre 2006179)
 Art. 127, al. 1
 Pour les années 2007 et 2008, tout député reçoit une indemnité de présence
 de 90 francs pour chaque séance du Grand Conseil.
 
-139)
+177)
 
-36
+er
 
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1 janvier 2000
+RLN III 842
+179)
 FO 2006 N° 95
+178)
+
+40
 
 151.10
 Loi d'organisation du Grand Conseil (OGC)
@@ -2998,6 +3718,9 @@ Participation du Conseil d'Etat
 
 Section 1bis
 
+Section 2
+
+Articles
 1
 2
 2a
@@ -3034,13 +3757,6 @@ Statut des député-e-s suppléant-e-s
 2. Restrictions
 3. Renvoi
 
-Section 2
-
-Articles
-
-6d
-6e
-6f
 6g
 6h
 6i
@@ -3057,14 +3773,22 @@ Tâches
 
 b) Présidence
 Rôle
+Empêchement
 
 10
+11
 
-37
+6d
+6e
+6f
+
+41
 
 151.10
-Empêchement
 Signature des actes
+
+12
+
 c) Secrétariat
 Empêchement des secrétaires
 Procès-verbaux
@@ -3084,45 +3808,19 @@ Rôle
 18
 
 e) Commissions
-Commissions permanentes
-Commission des pétitions et des grâces
-Commission législative
-Commission financière de gestion et des
-finances
-Commission des affaires extérieures
-Commission judiciaire
-Commissions non permanentes
-Désignation des membres
-Constitution et organisation
+e.1) Dispositions générales
+Principe
+Désignation des membres et du bureau
+Organisation
+Transparence
+Information au Grand Conseil
 Participation du Conseil d'Etat
-Travaux administratifs
+Travail administratif
 Vacance
-Convocation
-Propositions
-Rapport de minorité
+Rôle du ou de la président-e
+Rôle du ou de la rapporteur-euse
 Archivage
-f) Commission d'enquête parlementaire
-(CEP)
-Institution
-Initiative
-Composition
-Missions et moyens financiers
-Constitution et organisation
-Procédure
-Droit et Conseil d'Etat
-Droit des autorités judiciaires
-Magistrat-e-s judiciaires et titulaires de
-fonctions publiques
-Droit des personnes
-1. Principe
-2. Restrictions
-3. Droit d'être entendu en fin d'enquête
-Secret de fonction
-Effets sur d'autres procédures
-Détermination du Grand Conseil
-Autres dispositions
-
-Section 3
+Saisine
 
 19
 19a
@@ -3136,10 +3834,52 @@ Section 3
 24a
 24b
 25
+
+e.2) Commissions permanentes
+Principe
+Commission législative
+Commission de gestion et des finances
+Commission des affaires extérieures
+Commission judiciaire
+Commission de rédaction
+Commission des pétitions et des grâces
+
 26
 27
 28
+28bis
+ter
+28
+quater
+28
+28quatera
+
+e.3) Commissions spéciales et
+commissions d'enquête parlementaire
+e.3.1) Dispositions générales
+Principe
+
+28quinquies
+
+e.3.2) Commissions spéciales
+Remplacement
+
 28a
+
+e.3.3) Commission d'enquête
+parlementaire (CEP)
+Institution
+Initiative
+Composition
+Missions et moyens financiers
+Constitution et organisation
+Procédure
+Droit du Conseil d'Etat
+Droit des autorités judiciaires
+Magistrat-e-s judiciaires et titulaires de
+fonctions publiques
+
+42
 
 28b
 28c
@@ -3150,6 +3890,31 @@ Section 3
 28h
 28i
 28j
+
+151.10
+Droit des personnes concernées
+1. Principe
+2. Restrictions
+3. Droit d'être entendu en fin d'enquête
+Secret de fonction
+Effets sur d'autres procédures
+Détermination du Grand Conseil
+Autres dispositions
+Section 3
+
+Forme des actes et archivage
+Forme des actes obligatoires
+Lois
+Décrets
+Référendum populaire facultatif
+Clause d'urgence
+Abrogé
+Promulgation et exécution
+Enregistrement
+Bulletin officiel
+Archivage
+Abrogé
+
 28k
 28l
 28m
@@ -3157,30 +3922,17 @@ Section 3
 28o
 28p
 28q
-
-Forme des actes et archivage
-Forme des actes obligatoires
-Lois
-Décrets
-
-38
-
-11
-12
-
 29
 30
 31
-
-151.10
-Référendum populaire facultatif
-Clause d'urgence
-Commission de rédaction
-Promulgation et exécution
-Enregistrement
-Bulletin officiel
-Archivage
-Visite des archives
+32
+32a
+33
+34
+35
+36
+37
+38
 
 CHAPITRE 2
 
@@ -3197,58 +3949,6 @@ Assermentation
 Conseil d'Etat
 Elections
 Cartes de légitimation
-
-Section 2
-
-CHAPITRE 3
-
-Objets des délibérations
-
-Section 1
-
-A teneur de la loi
-Liste des objets
-Elections annuelles
-Commissions permanentes
-
-50
-51
-52
-53
-54
-55
-
-56
-57
-58
-
-Rapports et propositions du Conseil
-d'Etat
-Envois
-Propositions connexes
-Débat
-Rapports d'information
-Retrait
-
-Section 3
-
-47
-47a
-47b
-47c
-48
-48a
-49
-
-Délibérations
-Programme des délibérations
-Convocation du bureau
-Quorum
-Publicité
-Liste de présence
-Procès-verbaux
-
-Section 2
 
 39
 40
@@ -3269,16 +3969,69 @@ Convocation
 Ordre du jour
 Absences
 
+47
+47a
+47b
+47c
+48
+48a
+49
+
+Délibérations
+Programme des délibérations
+Convocation du bureau
+Quorum
+Publicité
+Liste de présence
+Procès-verbaux
+
+50
+51
+52
+53
+54
+55
+
+Section 2
+
 Section 3
 
-32
-32a
-33
-34
-35
-36
-37
-38
+CHAPITRE 3
+
+Objets des délibérations
+
+Section 1
+
+A teneur de la loi
+Liste des objets
+Elections annuelles
+Abrogé
+
+56
+57
+58
+43
+
+151.10
+Section 2
+
+Section 3
+
+Section 4
+
+Section 5
+
+Section 6
+
+44
+
+Rapports du Conseil d'Etat et des
+commissions
+Forme
+Contenu
+Point de vue de la minorité
+Délais
+Objets connexes
 
 59
 60
@@ -3286,16 +4039,19 @@ Section 3
 62
 63
 
-Rapports des commissions
-Forme et délais
-Débat
+Abrogé
+Renvoi en commission
+1. Principe
+2. Exceptions
+3. Examens par les groupes
+Rapports d'information
+Retrait
 
 64
+64a
+64b
 65
-39
-
-151.10
-Section 4
+65a
 
 Propositions des députés
 Forme
@@ -3326,8 +4082,16 @@ Traitement
 a) délai
 b) mode
 
-Section 5
-
+66
+67
+68
+69
+70
+71
+72
+72a
+73
+74
 75
 75a
 75b
@@ -3338,13 +4102,29 @@ Section 5
 76
 77
 78
+
+Postulat
+Recevabilité
+Traitement
+
 79
 80
+
+Question
+Principe
+Définition
+Dépôt
+Traitement
+Changement de forme
+
 81
 81a
 81b
 82
 82a
+
+151.10
+Section 7
 
 Avis lors de consultations fédérales
 Principe
@@ -3357,45 +4137,6 @@ Envoi de la proposition d’avis au Conseil
 d’Etat
 Information du Grand Conseil
 
-40
-
-73
-74
-
-Question
-Principe
-Définition
-Dépôt
-Traitement
-Changement de forme
-
-Section 7
-
-71
-72
-72a
-
-Postulat
-Recevabilité
-Traitement
-
-Section 6
-
-66
-67
-68
-69
-70
-
-82b
-82c
-82d
-82e
-82f
-82g
-82h
-
-151.10
 CHAPITRE 4
 
 Dispositions particulières
@@ -3411,6 +4152,44 @@ a) délai
 b) mode
 
 Section 2
+Section 3
+
+Section 4
+
+82b
+82c
+82d
+82e
+82f
+82g
+82h
+
+83
+83a
+84
+84a
+84b
+
+Abrogé
+Abrogé
+
+85
+
+Lettres et pétitions
+Rôle du bureau
+Communication
+Ecrits inconvenants ou anonymes
+Traitement
+
+86
+87
+88
+89
+
+Propositions des communes
+Traitement
+
+90
 
 CHAPITRE 5
 
@@ -3422,7 +4201,7 @@ Droit de parole
 Ordre de parole
 Conseil d'Etat
 Mode d'expression
-Débats restreints
+Temps de parole
 Motion d'ordre
 Pertinence
 Convenance
@@ -3430,8 +4209,6 @@ Rappel à l'ordre
 Participation du président
 Récusation
 Clôture de la discussion
-
-90
 
 91
 92
@@ -3445,49 +4222,15 @@ Clôture de la discussion
 100
 101
 
-Débats
-Principes
-En cas de renvoi en commission
-Réouverture de la discussion
-Amendements
-a) définition
-b) forme
-c) renvoi
-Nouvelle législature
-
-CHAPITRE 6
-
-86
-87
-88
-89
-
-Propositions des communes
-Traitement
-
-Section 2
-
-85
-
-Lettres et pétitions
-Rôle du bureau
-Communication
-Ecrits inconvenants ou anonymes
-Traitement
-
-Section 4
-
-84a
-84b
-
-Demandes de grâce
-Traitement
-
-Section 3
-
-83
-83a
-84
+Procédure de débats
+Mode de traitement
+Débat libre
+Débat restreint
+Procédure sans débat
+Débat d'entrée en matière
+Débat article par article
+Vote final
+Renvoi
 
 102
 103
@@ -3496,6 +4239,20 @@ Section 3
 106
 107
 108
+108a
+
+Section 2
+
+45
+
+151.10
+Amendements
+1. Définition
+2. Forme
+3. Traitement des amendements
+Postulats
+
+CHAPITRE 6
 
 Votations
 Objet de la votation
@@ -3506,19 +4263,6 @@ Scrutin secret
 Vote à l'appel nominal
 Rôle du président
 Clause d'urgence
-
-109
-110
-111
-112
-113
-114
-115
-116
-
-41
-
-151.10
 Référendum demandé par les députés
 
 CHAPITRE 7
@@ -3534,6 +4278,25 @@ Scrutin
 Election tacite
 
 Section 2
+
+CHAPITRE 8
+
+Elections judiciaires
+Dispositions applicables
+Magistrats et assesseurs de l'autorité
+tutélaire
+a) candidatures
+b) présentation des candidats
+c) renvoi de l'élection
+d) assermentation des magistrats
+Jurés cantonaux
+Jurés fédéraux
+
+117
+118
+119
+120
+121
 
 122
 123
@@ -3555,9 +4318,17 @@ Abrogation
 Référendum
 Promulgation
 
-42
+46
 
-121
+109
+110
+111
+112
+113
+114
+115
+116
+116a
 
 Dispositions financières
 Indemnités
@@ -3572,25 +4343,10 @@ Financement des partis et des groupes
 
 CHAPITRE 9
 
-117
-118
-119
-120
-
-Elections judiciaires
-Dispositions applicables
-Magistrats et assesseurs de l'autorité
-tutélaire
-a) candidatures
-b) présentation des candidats
-c) renvoi de l'élection
-d) assermentation des magistrats
-Jurés cantonaux
-Jurés fédéraux
-
-CHAPITRE 8
-
-116a
+108b
+108c
+108d
+108e
 
 132
 133
@@ -3600,463 +4356,519 @@ CHAPITRE 8
 Loi d'organisation du Grand Conseil (OGC)
 TABLE ALPHABETIQUE
 A
+Absence aux sessions ...........................................................
+Absence en commissions spéciales .......................................
+Actes: lois et décrets ..............................................................
+Actes: signature .....................................................................
 
 Articles
-
-Absence aux sessions .............................................................
-49
-Actes: lois et décrets ...............................................................
-29 à 37
-Actes: signature .......................................................................
-12
-Amendements:
-– à une proposition de député ...............................................
-69
-– à une motion populaire .......................................................
-84
-– définition, forme, renvoi ......................................................
-105 à 107
-– mise aux voix ......................................................................
-112
-Affaires intercantonales et internationales ..............................
-2a, 21a
-Amnistie ...................................................................................
-2f, 32
-Appel nominal ..........................................................................
-18, 114, 128
-Archives:
-– du Grand Conseil ................................................................
-35 à 37
-– des commissions ................................................................
+6d, 49
 28a
-Assemblée constitutive du Grand Conseil ...............................
+29 à 37
+12
+
+Amendements:
+– à un projet renvoyé en commission préalable ....................64b, 108b à 108d
+– à une proposition de député ..............................................
+69
+– à une motion populaire ......................................................
+84
+– définition, forme, traitement ...............................................
+108b à 108d
+– mise aux voix .....................................................................
+111, 112
+Affaires intercantonales et internationales ..............................
+Amnistie .................................................................................
+Appel nominal ........................................................................
+
+2a, 28bis
+2f, 32
+18, 114, 128
+
+Archives:
+– du Grand Conseil ..............................................................
+– des commissions ...............................................................
+
+35 à 37
+24b
+
+Assemblée constitutive du Grand Conseil ..............................
+
 39 à 46
+
 Assermentation:
-– des membres du Grand Conseil .........................................
+– des membres du Grand Conseil ........................................
+– des magistrats judiciaires ..................................................
+
 43
-– des magistrats judiciaires ...................................................
 124a
-Avis lors de consultations fédérales .................................... 2f, 48a, 82b à 82h
+
+Avis du Conseil d'Etat sur un rapport de commission .............
+75
+Avis lors de consultations fédérales .......................................2f, 48a, 82b à 82h
 B
 Bulletin officiel des délibérations du Grand Conseil ................
-Bureau du Grand Conseil:
-– composition, décisions, tâches ...........................................
-– élection ...............................................................................
-– convocation .........................................................................
-– convocation en cours de session ........................................
-– propositions de types de débats (larges ou restreints) .......
-– traitement des lettres et pétitions ........................................
-– indemnités ..........................................................................
-Bureau des commissions, rotation des partis, désignation .....
-Bureau provisoire ....................................................................
 
 36, 55
-7à9
-45, 56, 57
-7
-51
-60
-19a, 86 à 89
-129
-23, 24
-40, 41
 
+Bureau du Grand Conseil:
+– composition, décisions, tâches ..........................................
+7 à 9, 25, 47, 86, 102
+– élection ..............................................................................
+45, 56, 57
+– convocation .......................................................................
+7
+– convocation en cours de session .......................................
+51
+– propositions de types de débats (libres ou restreints) ........
+9, 102
+quater
+– traitement des lettres et pétitions ....................................... 28
+a, 86 à 89
+– indemnités .........................................................................
+129
+Bureau des commissions, rotation des partis, désignation ..... 19a, 26, 28quinquies
+Bureau provisoire ...................................................................
+40, 41
 C
-Carte de légitimation des députés ...........................................
+Carte de légitimation des députés ..........................................
+Carte de légitimation de la presse ..........................................
+Chef-fe-s de service: présence en session ............................
+Clôture d'une discussion, demande de clôture .......................
+
 46
-Carte de légitimation de la presse ...........................................
 53
-Chef-fe-s de service: présence en session .............................
 6c
-Clôture d'une discussion, demande de clôture ........................
 101
-Clause d'urgence:
-– lois ......................................................................................
-32a
-– examen de la clause d'urgence d'un projet de loi ...............
-116
-– urgence de propositions .....................................................
-72a à 75d
-Commissions: ..........................................................................
-19 à 28a
-– affaires extérieures .............................................................
-21a
-– d'enquête parlementaire (CEP) ..........................................
-28b à 28q
-– gestion et finances, commission et sous-commissions ......
-21
-– judiciaire ..............................................................................
-5e, 5f, 21b
-– législative ............................................................................
-20
-– pétitions et grâces ...................................................... 19, 19a, 56, 85 à 89
-43
+
+47
 
 151.10
-– non permanentes ................................................................
-22
-– de rédaction ........................................................................
-33
-– de vérification des pouvoirs ................................................
-40
-Commissions, généralités:
-– désignation des membres ...................................................
-23, 58
-– désignation de député-e-s suppléant-e-s ...........................
-6e
-– répartition des sièges ..........................................................
-23
-– constitution et organisation .................................................
-24
-– rapporteur-euse de commission ................................. 24, 93, 94, 101, 130
-– publicité des travaux ...........................................................
-24
-– participation du Conseil d'Etat ............................................
-24a
-– travaux administratifs ..........................................................
-24b, 26
-– vacance ..............................................................................
-25
-– convocation .........................................................................
-26
-– propositions, variantes dans un rapport ..............................
-27
-– rapport sur un projet de loi ou de décret .............................
-75
-– rapport de minorité ..............................................................
+Clause d'urgence:
+– crédits urgents ...................................................................
 28
-– archivage ............................................................................
+– lois et rapports urgents ......................................................
+32a, 60, 62, 64a, 116
+– examen de la clause d'urgence d'un projet de loi ..............
+75, 116
+– urgence de propositions ....................................................
+67, 72a à 75d, 83a
+Commissions, dispositions générales:
+– principe .............................................................................. 19, 26, 28quinquies
+– désignation des membres et de leur bureau ......................
+6e, 6h, 19a, 26, 28quinquies
+– présence de suppléant-e-s en commission .......................
+6e, 6h, 28a
+– restrictions quant aux membres du bureau des commissions
+6h
+– répartition des sièges ........................................................
+19a
+– organisation .......................................................................
+20
+– transparence, publicité des travaux ...................................
+21, 21a
+– information au Grand Conseil ............................................
+21a
+– participation du Conseil d'Etat ...........................................
+21b
+– travail administratif, procès-verbal .....................................
+22, 24
+– vacance .............................................................................
+23
+– rôle du ou de la président-e ...............................................
+24
+– vote du ou de la président-e, égalité des voix ....................
+24
+– rôle du ou de la rapporteur-euse ................................
+19a, 24a, 93, 101, 103, 104, 130
+– archivage ...........................................................................
+24b
+– saisine ...............................................................................
+25
+– traitement d'un projet de loi ou de décret de député-e .......
+75
+– rapports: renvoi en commission .........................................25, 64, 64a, 108a
+– liste des projets renvoyés en commission .........................
+75
+– rapports de commissions: forme, contenu, délais ..............
+60 à 63
+– point de vue et rapport de minorité ....................................
+61
+– rapports de commissions: inscription à l'ordre du jour .......
+48a, 62
+– rapports de commissions: retrait ........................................
+65a
+– remplacement dans les commissions spéciales ................
 28a
-– inscription des rapports à l'ordre du jour .............................
-48a, 64
-– renvoi des projets de lois ou de décrets .............................
-75
-– liste des projets renvoyés en commission ..........................
-75
-– indemnités ..........................................................................
+– indemnités .........................................................................
 129, 130
-Compétences du Grand Conseil .............................................
+Commissions permanentes: ...................................................
+26 à 28quater
+– législative ..........................................................................
+27, 75
+– gestion et finances, commission et sous-commissions ......
+28
+– affaires extérieures ............................................................
+28bis
+– judiciaire ............................................................................
+5e, 5f, 28ter
+– de rédaction ......................................................................
+28quater
+– pétitions et grâces .............................................................
+28quatera, 56, 86 à 89
+
+48
+
+Commissions spéciales ..........................................................
+Commission d'enquête parlementaire (CEP) .........................
+Commission de vérification des pouvoirs ...............................
+
+28quinquies, 28a
+28b à 28q
+40, 42
+
+Compétences du Grand Conseil ............................................
+Composition du Grand Conseil ..............................................
+Concordats ............................................................................
+Conflits de compétences entre autorités ................................
+
 2 à 2f
-Composition du Grand Conseil ................................................
-1
-Concordats ..............................................................................
-2f, 21a, 32
-Conflits de compétences entre autorités .................................
+1, 6d
+2f, 28bis, 32
 2f
+
+151.10
 Conseil d’Etat
-– convocation du Grand Conseil ............................................
+– convocation du Grand Conseil ...........................................
+– participation aux sessions ..................................................
+– participation aux séances des commissions ......................
+– assermentation ..................................................................
+– rapports .............................................................................
+– suite donnée aux propositions acceptées ..........................
+– suite donnée ä une recommandation acceptée .................
+– avis sur un rapport de commission ....................................
+– droit de parole, temps de parole ........................................
+
 39
-– participation aux sessions ...................................................
 6c
-– participation aux séances des commissions .......................
-24a
-– assermentation ...................................................................
+21b
 44
-– rapports et propositions ......................................................
-59 à 63
-– suite donnée aux propositions acceptées ...........................
+59 à 65a
 70
-– suite donnée ä une recommandation acceptée ..................
 75e
-– avis du Conseil d'Etat sur un rapport de commission .........
 75
-– droit de parole .....................................................................
-92
-Consultations fédérales ....................................................... 2f, 48a, 82b à 82h
-Convocation par devoir ............................................................
+92, 103, 104
+
+Consultations fédérales ..........................................................2f, 48a, 82b à 82h
+Convocation par devoir ..........................................................
 47c, 49
 Convocation du Grand Conseil, assemblée constitutive .........
 39
-Convocation du Grand Conseil, sessions ................................
+Convocation du Grand Conseil, sessions ...............................
 48
-Convocation du bureau ...........................................................
+Convocation du bureau ..........................................................
 7, 51
-Convocation des commissions ................................................
-26
-Courrier du Grand Conseil: lettres et pétitions ........................
-19a, 86 à 89
-Crédits urgents ........................................................................
-21
+Convocation des commissions ...............................................
+20, 22, 24
+Courrier du Grand Conseil: lettres et pétitions ....................... 28quatera, 86 à 89
+Crédits urgents ......................................................................
+28
 D
 Débats:
-– fixation de la procédure ......................................................
-– débats larges ou restreints .................................................
-– principes, premier débat, second débat ..............................
-– en cas de renvoi en commission ........................................
-– réouverture de la discussion ...............................................
-– amendements .....................................................................
-– nouvelle législature, travaux reportés .................................
-Décret, définition, référendum, clause d'urgence ....................
-44
+– fixation de la procédure .....................................................
+– débats libres, restreints, procédure sans débat .................
+– débat d'entrée en matière, débat article par article ............
+– amendements ....................................................................
 
 .
-9
-61, 94
-102
-103
-104
-105 à 107
-108
-31 à 32a
+9, 102
+94, 102 à 105
+106, 107
+108b à 108d
 
-151.10
-Décret, promulgation, exécution, enregistrement ....................
+Décret, définition, référendum, clause d'urgence ...................
+Décret, promulgation, exécution, enregistrement ...................
+
+31 à 32a
+34, 35
+
 Décret, traitement:
-– principes, premier débat, second débat ..............................
-– en cas de renvoi en commission ........................................
-– réouverture de la discussion ...............................................
-– amendements .....................................................................
-– nouvelle législature, travaux reportés .................................
+– débat d'entrée en matière, débat article par article ............
+– amendements ....................................................................
+– soumission à la commission de rédaction .........................
+
+106, 107
+108b à 108d
+28quater
+
 Délais:
 – de convocation du Grand Conseil en session ....................
 – d'envoi des rapports du Conseil d'Etat ...............................
-– d'envoi des rapports de commissions .................................
-– d'envoi des rapports sur les grâces ....................................
+– d'envoi des rapports de commissions ................................
+– délai minimum de mise en discussion des rapports ...........
 – délai minimum de mise en discussion des propositions .....
-– de traitement des propositions de députés .........................
-– de traitement des motions populaires ..................................
-– de dépôt et de réponse aux questions ................................
-– de réponse du Conseil d'Etat aux propositions ...................
-– de réponse du Conseil d'Etat à une recommandation ........
-– de dépôt d'une demande de grâce .....................................
-Délibérations ...........................................................................
-Député-e-s suppléant-e-s ........................................................
-Dispositions financières ...........................................................
-Droit de consultation ................................................................
-Droit d’information ...................................................................
-Droit de parole .........................................................................
+– de traitement des propositions de députés ........................
+– de traitement des motions populaires .................................
+– de dépôt et de réponse aux questions ...............................
+– de réponse du Conseil d'Etat aux propositions ..................
+– de réponse du Conseil d'Etat à une recommandation .......
 
-34, 35
-102
-103
-104
-105 à 107
-108
 48
-59
-64
-64
+62
+62
+62
 67
 72 à 80
 84a
 81b, 82
 70
 75f
-85
+
+Délibérations ..........................................................................
+Député-e-s suppléant-e-s .......................................................
+Dispositions financières .........................................................
+Droit d’information et de consultation .....................................
+Droit de parole .......................................................................
+
 9, 50 à 55
 6d à 6i
 127 à 131a
-5b
-5a, 5b, 21
+5a, 5b, 28
 91 à 101
 
 E
-Elections, dispositions générales ............................................
+Elections, dispositions générales ...........................................
 117 à 120
-Election du bureau du Grand Conseil ......................................
-45, 56
-Election des commissions .......................................................
-23, 58
-Elections, exclusion du référendum .........................................
+Election du bureau du Grand Conseil .....................................
+45, 56, 57
+Election des commissions ......................................................
+19a, 26, 28quinquies, 56
+
+49
+
+151.10
+Elections, exclusion du référendum .......................................
 32
-Elections judiciaires ............................................................. 2e, 56, 121 à 125
-Empêchement du président, des secrétaires ..........................
+Elections judiciaires ...............................................................2e, 56, 121 à 125
+Empêchement du président, des secrétaires .........................
 11, 13
 F
-Financement des partis et groupes .........................................
-Formule du serment ................................................................
+Financement des partis et groupes ........................................
+Formule du serment ...............................................................
 
 131a
 43
 
 G
 Grâces:
-– compétence .......................................................................
-– décret, exclusion du référendum .......................................
-– traitement ............................................................................
-Groupes ...................................................................................
+– compétence ......................................................................
+– décret, exclusion du référendum ......................................
+– traitement ..........................................................................
 
 2f
 32
-19a, 85
+28quatera
+
+Groupes .................................................................................
+
 6
 
 H
-Haute surveillance ...................................................................
-Huis-clos ..................................................................................
-Huissiers ..................................................................................
-
-2d, 21b
+Haute surveillance ................................................................ 2d, 5a, 28ter, 28b
+Huis-clos ................................................................................
 53
+Huissiers ................................................................................
 17
-
 I
-Immunité ..................................................................................
-Incompatibilités de fonction .....................................................
-Indemnités, jetons de présence, frais de déplacement ...........
-
-4, 5
-5e
-6g, 127 à 131
-45
-
-151.10
-Indemnités aux partis et groupes ............................................
-Indépendance du Grand Conseil .............................................
-Initiative ...................................................................................
-Initiative du canton ..................................................................
-Initiative populaire ...................................................................
-Installation des autorités ..........................................................
+Immunité ................................................................................
+Incompatibilités de fonction ....................................................
+Indemnités, jetons de présence, frais de déplacement ..........
+Indemnités aux partis et groupes ...........................................
+Indépendance du Grand Conseil ............................................
+Initiative ..................................................................................
+Initiative du canton .................................................................
+Initiative populaire ..................................................................
+Initiative de commune (proposition de commune) ..................
+Installation des autorités ........................................................
 Interpellation: définition, traitement, urgence ..........................
 
+4, 5
+5e à 5j
+6g, 127 à 131
 131a
 3
 6b
 2f, 32
 2f
+90
 39 à 46
 71 à 72a
 
 J
-Jetons de présence ..................................................................
+Jetons de présence.................................................................
 
 6g, 127 à 131
 
 L
-Lettres et pétitions: traitement .................................................
-Liens d’intérêts ........................................................................
+Lettres et pétitions: traitement ................................................ 28quatera, 86 à 89
+Liens d’intérêts .......................................................................
+5c, 5d, 9
+
+50
+
 Limitation du temps de parole:
-– interpellation .......................................................................
-– débat d'entrée en matière ...................................................
-Liste de présence ....................................................................
-Loi, définition, référendum, clause d'urgence ..........................
-Loi, promulgation, exécution, enregistrement ..........................
-Loi, traitement:
-– principes, premier débat, second débat ..............................
-– en cas de renvoi en commission ........................................
-– réouverture de la discussion ...............................................
-– amendements .....................................................................
-– nouvelle législature, travaux reportés .................................
+– interpellation ......................................................................
+– rapports .............................................................................
 
 72
-94
+94, 103, 104
+
+Liste de présence ...................................................................
+Loi, définition, référendum, clause d'urgence .........................
+Loi, promulgation, exécution, enregistrement .........................
+
 18, 54, 128
 30 à 32a, 116
 34, 35
-102
-103
-104
-105 à 107
-108
 
+Loi, traitement:
+– débat d'entrée en matière, débat article par article ............
+– amendements ....................................................................
+– soumission à la commission de rédaction .........................
+
+106, 107
+108b à 108d
+28quater
+
+151.10
 M
-Motion: définition, traitement ...................................................
-Motion populaire:
-– connexe à un rapport ..........................................................
-– discussion ...........................................................................
-– communication, amendements, traitement .........................
-Motion d'ordre ..........................................................................
+Majorité évidente.....................................................................
+Majorité qualifiée (lois urgentes et projets de résolution) ........
+Motion: définition, traitement ..................................................
 
-60
+111
+32a, 74
+76 à 78
+
+Motion populaire:
+– connexe à un rapport .........................................................
+– discussion .........................................................................
+– communication, amendements, traitement ........................
+
+63
 67
 83 à 84b
+
+Motion d'ordre ........................................................................
+
 95
 
 O
 Ordre du jour des sessions:
-– liste des objets ....................................................................
-– programme des délibérations .............................................
-– inscription des rapports du Conseil d'Etat ...........................
-– inscription des rapports de commissions ............................
-– inscription des propositions ................................................
-– inscription des élections ......................................................
-Organes du Grand Conseil ......................................................
+– liste des objets ...................................................................
+– programme des délibérations ............................................
+– inscription des rapports du Conseil d'Etat ..........................
+– inscription des rapports de commissions ...........................
+– inscription des propositions ...............................................
+– inscription des élections ....................................................
 
 48a, 56
 50
-59
-64
+48a, 62
+48a, 62
 66
 117
-7 à 28a
+
+Organes du Grand Conseil ....................................................
+
+7 à 28q
 
 P
-Pétitions: traitement .................................................................
-Politique extérieure ..................................................................
-Postulat: recevabilité, traitement .............................................
-Présence de chef-fe-s de service en session ..........................
+Participation du Conseil d’Etat
+– aux sessions ......................................................................
+– aux séances des commissions ..........................................
+
+6c
+21b
+
+Pétitions: traitement ............................................................... 28quatera, 86 à 89
+Politique extérieure ................................................................
+28bis
+Postulat: recevabilité, traitement, dépôt .................................
+79, 80, 108e
+Présence de chef-fe-s de service en session .........................
+6c
 Présidence du Grand Conseil
 – rôle, empêchement, signature des actes ...........................
 – élection ..............................................................................
 – participation aux débats .....................................................
-46
-
-19a, 86 à 89
-5c, 9
-
-76 à 78
-
-19a, 86 à 89
-21a
-79, 80
-6c
-10 à 12
-45, 57
-99
-
-151.10
 – rôle lors des votations ........................................................
-– Indemnité forfaitaire ...........................................................
-Présidents de groupes:
-– appartenance au bureau ....................................................
-– indemnités .........................................................................
-Presse, information donnée par les commissions ...................
-Presse, présence aux sessions ...............................................
-Procès-verbaux des sessions:
-– rédaction ............................................................................
-– impression, archivage ........................................................
-– corrections et adoption ......................................................
-Procès-verbaux des séances du bureau .................................
-Projet de loi ou de décret: traitement, débats ..........................
-Projet de résolution: définition, traitement ...............................
-Promulgation et exécution des lois et décrets .........................
-Propositions:
-– mesures propres à assurer le traitement ...........................
-– introduction dans les procès-verbaux .................................
-– connexes à un rapport ........................................................
-– types de débats, larges ou restreints ..................................
-– forme, dépôt, retrait, retrait de signature ............................
-– inscription ä l'ordre du jour ..................................................
-– urgence ...............................................................................
-– discussion ...........................................................................
-– signataires ..........................................................................
-– amendements .....................................................................
-– propositions acceptées .......................................................
-– les différents types de propositions ....................................
-Proposition de commune:
-– connexe à un rapport ..........................................................
-– traitement ............................................................................
-Publicité des délibérations du Grand Conseil ..........................
-Publicité des travaux des commissions ...................................
-Publication des comptes des partis .........................................
+– indemnité forfaitaire ...........................................................
 
+10 à 12
+45, 56, 57
+99
 115
 127, 130a
+
+Présidents de groupes:
+– appartenance au bureau ...................................................
+– indemnités .........................................................................
+
 7
 130a
+
+Présidence de commission, rôle
+Presse, information donnée par les commissions ..................
+Presse, présence aux sessions ..............................................
+Procédure de débat, temps de parole ....................................
+
 24
+21a
 53
+102 à 108e
+
+Procès-verbaux des sessions:
+– rédaction ...........................................................................
+– impression, archivage ........................................................
+– corrections et adoption ......................................................
+
 14
 36
 55
+
+Procès-verbaux des séances du bureau ................................
+Projet de loi ou de décret (proposition) ..................................
+Projet de loi ou de décret, traitement en session ...................
+Projet de résolution: définition, traitement ..............................
+Promulgation et exécution des lois et décrets ........................
+
 15
-75, 102 à 107
+25, 75, 90
+102 à 108d
 73, 74
 34
+
+51
+
+151.10
+Propositions:
+– mesures propres à assurer le traitement ..........................
+– introduction dans les procès-verbaux ................................
+– connexes à un rapport .......................................................
+– forme, dépôt, retrait, retrait de signature ...........................
+– inscription ä l'ordre du jour .................................................
+– urgence .............................................................................
+– discussion .........................................................................
+– signataires .........................................................................
+– amendements ....................................................................
+– propositions acceptées ......................................................
+– les différents types de propositions ...................................
+– vote, propositions non combattues, majorité évidente .......
+
 9
 55
-60
-61
+63, 108e
 66
 67
 67, 72a à 75d
@@ -4065,143 +4877,148 @@ Publication des comptes des partis .........................................
 69
 70
 71 à 80
-60
+111
+
+Proposition de commune:
+– connexe à un rapport .........................................................
+– traitement ..........................................................................
+
+63
 90
+
+Publicité des délibérations du Grand Conseil .........................
+Publicité des travaux des commissions ..................................
+Publication des comptes des partis ........................................
+
 53
-24
+21, 21a
 6a
 
 Q
-Question: principe, définition, dépôt, traitement ......................
-Question: transformation en interpellation ...............................
-Quorum ....................................................................................
+Question: principe, définition, dépôt, traitement .....................
+Question: transformation en interpellation ..............................
+Quorum ..................................................................................
 
 81, 82
 82a
 52
 
 R
-Rapports du Conseil d'Etat:
-– inscription à l'ordre du jour des sessions ............................
-– envoi, délai, rapports urgents .............................................
-– propositions connexes ........................................................
-– types de débats: larges ou restreints ..................................
-– renvoi en commission sans débat préalable .......................
-– rapports d'information .........................................................
-– retrait ...................................................................................
-– rapport sur les demandes de grâce ....................................
-– principes, premier débat, second débat ..............................
-– en cas de renvoi en commission ........................................
-– réouverture de la discussion ...............................................
-– amendements .....................................................................
-– nouvelle législature, travaux reportés .................................
-
-48a
+Rapports du Conseil d'Etat et des commissions:
+– forme .................................................................................
 59
+– contenu .............................................................................
 60
-61
-61
+– inscription à l'ordre du jour des sessions ...........................
+48a, 62
+– délais, rapports urgents .....................................................
 62
+– objets connexes ................................................................
 63
-19a, 85
-102
-103
-104
-105 à 107
-108
-47
-
-151.10
+– renvoi en commission ........................................................25, 64, 64a, 108a
+– rapports d'information ........................................................
+64a, 65
+– examens par les groupes ..................................................
+64b
+– retrait .................................................................................
+65a
+– types de débats: libres, restreints, procédure sans débat ..
+102 à 105
+– temps de parole .................................................................
+94, 103, 104
+– débat d'entrée en matière, débat article par article ............
+106, 107
+– amendements ....................................................................
+108b à 108d
 Rapports de commissions:
-– variantes dans un rapport ...................................................
-27
-– rapport de minorité ..............................................................
-28
-– inscription à l'ordre du jour des sessions ............................
-48a, 64
-– forme et délais ....................................................................
-64
-– débats .................................................................................
-65
-– rapports sur un projet de loi ou de décret de député ..........
+– variantes dans un rapport ..................................................
+24
+– point de vue et rapport de minorité ....................................
+61
+– rapports sur un projet de loi ou de décret de député .........
 75
-– avis du Conseil d'Etat .........................................................
+– avis du Conseil d'Etat ........................................................
 75
-– rapports sur les pétitions .....................................................
-19a, 89
+– rôle des rapporteurs de commissions ................................
+24a, 93, 101, 103, 104
 – droit de parole: priorité aux membres de commissions ......
 91
-– principes, premier débat, second débat ..............................
-102
-– en cas de renvoi en commission ........................................
-103
-– refus d'un rapport, nouveau renvoi en commission ............
-103
-– réouverture de la discussion ...............................................
-104
-– amendements .....................................................................
-105 à 107
-– nouvelle législature, travaux reportés .................................
-108
-Rapporteur-euse de commission..................................... 24, 93, 94, 101, 130
-Recevabilité d'un postulat ........................................................
+– rapports sur les pétitions et sur les grâces ........................
+56, 89
+– rapports de la commission de vérification des pouvoirs .....
+42
+Rapporteur-euse de commission ................................
+19a, 24a, 93, 101, 103, 104, 130
+Recevabilité d'un postulat ......................................................
 79
+
+52
+
+151.10
 Recommandation:
-– retrait ...................................................................................
-66
+– retrait .................................................................................
 – définition, signataires, retrait, traitement, rapport ...............
+
+66
 75a à 75f
-Récusation ..............................................................................
+
+Récusation .............................................................................
+Référendum du canton ..........................................................
+Référendum populaire facultatif .............................................
+Référendum demandé par les députés ..................................
+Registre des délibérations du bureau .....................................
+Registre des liens d’intérêts ...................................................
+Remplacement en session .....................................................
+Remplacement en commission spéciale ................................
+
 100
-Référendum du canton ............................................................
 2f
-Référendum populaire facultatif ...............................................
 32
-Référendum demandé par les députés ...................................
 116a
-Registre des délibérations du bureau ......................................
 15
-Registre des liens d’intérêts ....................................................
 5d, 9
+6d
+28a
+
 Réponse écrite:
-2f
-– à une interpellation .............................................................
+– à une interpellation ............................................................
+– à une question....................................................................
+
 72
-– à une question .....................................................................
 82
+
 Représentation proportionnelle, Grand Conseil ......................
+Représentation proportionnelle, commissions ........................
+Représentation proportionnelle, bureau .................................
+Rôle du Grand Conseil ...........................................................
+
 1
-Représentation proportionnelle, commissions .........................
-23
-Représentation proportionnelle, bureau ..................................
+19a, 28quinquies
 57
-Rôle du Grand Conseil ............................................................
 1
+
 S
-Scrutateurs ..............................................................................
-Secrétaire-rédacteur ................................................................
-Secrétaires du Grand Conseil, empêchement .........................
-Service divin ............................................................................
-Sessions, organisation:
-– sessions ordinaires .............................................................
-– sessions extraordinaires .....................................................
-– séances de relevée .............................................................
-– circonstances graves, convocation par devoir ....................
-– convocation, ordre du jour, liste des objets ........................
-– absences ............................................................................
-– désordre, tumulte, suspension de séance ..........................
-Signature des actes .................................................................
-Suppléance .............................................................................
-T
-Temps de parole:
-– interpellation .......................................................................
-– débat d'entrée en matière ...................................................
-48
+Scrutateurs ............................................................................
+Secrétaire-rédacteur ..............................................................
+Secrétaires du Grand Conseil, empêchement ........................
+Service divin ...........................................................................
 
 18, 54, 57
-14, 15
+14, 15, 36, 55
 13
 39
+
+Sessions, organisation:
+– sessions ordinaires ............................................................
+– sessions extraordinaires ....................................................
+– séances de relevée ...........................................................
+– circonstances graves, convocation par devoir ...................
+– convocation, ordre du jour, liste des objets ........................
+– absences ...........................................................................
+– désordre, tumulte, suspension de séance .........................
+– participation du Conseil d'Etat ...........................................
+– présence de chefs de services ..........................................
+
 47
 47a
 47b
@@ -4209,42 +5026,64 @@ Temps de parole:
 48, 48a
 49
 10
+6c
+6c
+
+Signature des actes ...............................................................
+Sous-amendements ...............................................................
+Suppléance ............................................................................
+
 12
-6d à 6i
+69, 108b, 112
+6d à 6i, 28a
+
+T
+Temps de parole:
+– interpellation ......................................................................
+– rapports .............................................................................
 
 72
-94
+94, 103, 104
 
-151.10
-Traités internationaux et intercantonaux .................................
-Travaux administratifs .............................................................
-Tribune publique, désordre, tumulte ........................................
-U
-Urgence:
-– lois
-– examen de la clause d'urgence d'un projet de loi
-– propositions
-V
-Validation des élections ...........................................................
-Vérification des pouvoirs .........................................................
-Votations:
-– rôle des scrutateurs ............................................................
-– objet, forme du vote, amendements ...................................
-– vote à l'appel nominal .........................................................
-– rôle du président .................................................................
-– clause d'urgence .................................................................
-– référendum demandé par les députés ................................
+Traités internationaux et intercantonaux ................................
+Travaux administratifs ............................................................
+Tribune publique, désordre, tumulte .......................................
 
-2a, 21a, 32
-16, 24b
+2a, 28bis, 32
+16, 22
 10
 
-32a
-116
-72a à 75d, 83a
+U
+Urgence:
+– crédits urgents ...................................................................
+28
+– lois et rapports urgents ......................................................
+32a, 60, 62, 64a, 116
+– examen de la clause d'urgence d'un projet de loi ..............
+75, 116
+– urgence de propositions ....................................................
+67, 72a à 75d, 83a
+53
+
+151.10
+
+54
+
+V
+Validation des élections .........................................................
+Vérification des pouvoirs ........................................................
 
 42, 44
-42, 44
+40, 42, 44
+
+Votations:
+– rôle des scrutateurs ...........................................................
+– objet, forme du vote, amendements ..................................
+– vote à l'appel nominal ........................................................
+– rôle du président ................................................................
+– clause d'urgence ...............................................................
+– référendum demandé par les députés ...............................
+
 18
 109 à 112
 114
@@ -4252,4 +5091,15 @@ Votations:
 116
 116a
 
-49
+Vote:
+– forme simplifiée .................................................................
+– propositions non combattues, majorité évidente ................
+– vote final sur un rapport .....................................................
+– en commission: vote du ou de la présidente ......................
+– majorité qualifiée (lois urgentes et projets de résolution)....
+
+111
+111
+108
+24
+32a, 74
