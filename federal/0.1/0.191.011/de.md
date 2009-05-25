@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Fakultativprotokoll vom 18. April 1961 zum Wiener Übereinkommen über diplomatische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2006-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20060928/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20060928-de-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20090526/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20090526-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 22. November 1963
 In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 14. November 2006)
+(Stand am 15. Januar 2014)
 
 Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über diplomatische Beziehungen3, im folgenden als «Übereinkommen» bezeichnet, das von der
 vom 2. März bis zum 14. April 1961 in Wien abgehaltenen Konferenz der Vereinten
@@ -58,7 +58,7 @@ SR 0.191.01
 
 0.191.011
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
 Art. III
 1. Innerhalb derselben Frist von zwei Monaten können die Parteien vereinbaren, vor
@@ -94,7 +94,7 @@ Inkrafttreten ratifiziert oder ihm beitritt, tritt es am dreissigsten Tag nach H
 
 2
 
-Obligatorische Beilegung von Streitigkeiten – Protokoll
+Obligatorische Beilegung von Streitigkeiten. Prot.
 
 0.191.011
 
@@ -125,14 +125,16 @@ Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 
 0.191.011
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
-Geltungsbereich am 28. September 20064
+Geltungsbereich am 15. Januar 20144
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Australien
 Bahamas
@@ -166,186 +168,154 @@ Kuwait
 Laos
 Liberia
 Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
-Malta
-Mauritius
-Mazedonien*
 
 26. Januar
+1968 B
 17. März
-2. Mai
-1. September
-11. April
-6. Juni
-9. November
-11. November
-13. Februar
-2. Oktober
-24. März
-21. September
-21. Oktober
-21. Juni
-9. Dezember
-31. Dezember
-2. April
-10. Januar
-15. Oktober
-15. Oktober
-3. Februar
-18. Mai
-25. Juni
-8. Juni
-31. August
-1. Juli
-19. Juli
-25. Januar
-21. Februar
-3. Dezember
-16. September
-8. Mai
-17. August
-31. Juli
-29. April
-9. November
-7. März
-18. Juli
-18. August
-
-4
-
-4
-
-Inkrafttreten
-
-1968 B
 1977 B
+2. Mai
 1968
-1993 N
+1. September 1993 N
+11. April
 1969 B
+6. Juni
 1989 B
-1964 B
+9. November 1964 B
+11. November 1964
+13. Februar
 1964
-1964
+2. Oktober
 1968
+24. März
 2006 B
-1964
+21. September 1964
+21. Oktober
 1991 B
+21. Juni
 1971 B
-1969
-1970
+9. Dezember 1969
+31. Dezember 1970
+2. April
 1964 B
+10. Januar
 1968 B
+15. Oktober
 1965 B
+15. Oktober
 1963
+3. Februar
 1965
+18. Mai
 1971 B
+25. Juni
 1969
+8. Juni
 1964
+31. August
 1965 B
+1. Juli
 1965 B
+19. Juli
 1965 B
+25. Januar
 1977
+21. Februar
 1991 B
-1962 B
-2005 B
+3. Dezember 1962 B
+16. September 2005 B
+8. Mai
 1964
+26. September 2012 B
+17. August
 1966
+31. Juli
 1963 B
+29. April
 1980 B
-1965 B
-1967
-1969 N
-1993 N
+9. November 1965 B
 
 25. Februar
+1968
 16. April
+1977
 1. Juni
+1968
 6. März
-11. Mai
-6. Juli
-9. Dezember
-11. Dezember
-24. April
-1. November
-23. April
-21. Oktober
-20. November
-21. Juli
-8. Januar
-30. Januar
-2. Mai
-9. Februar
-14. November
-24. April
-5. März
-17. Juni
-25. Juli
-8. Juli
-30. September
-31. Juli
-18. August
-24. Februar
-23. März
-24. April
-16. Oktober
-7. Juni
-16. September
-24. April
-29. Mai
-9. Dezember
-1. Oktober
-12. März
-8. September
-
-1968
-1977
-1968
 1992
+11. Mai
 1969
+6. Juli
 1989
+9. Dezember 1964
+11. Dezember 1964
+24. April
 1964
-1964
-1964
-1968
+1. November 1968
+23. April
 2006
-1964
-1991
+21. Oktober 1964
+20. November 1991
+21. Juli
 1971
+8. Januar
 1970
+30. Januar
 1971
+2. Mai
 1964
+9. Februar
 1968
-1965
+14. November 1965
+24. April
 1964
+5. März
 1965
+17. Juni
 1971
+25. Juli
 1969
+8. Juli
 1964
+30. September 1965
+31. Juli
 1965
+18. August
 1965
-1965
+24. Februar
 1977
+23. März
 1991
+24. April
 1964
-2005
+16. Oktober 2005
+7. Juni
 1964
-1966
+26. Oktober
+2012
+16. September 1966
+24. April
 1964
+29. Mai
 1980
-1965
-1964
-1968
-1991
+9. Dezember 1965
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+4
+
+4
+
+AS 1974 1239, 1976 1463, 1977 1409, 1979 558, 1981 2061, 1984 1537, 1991 897,
+1993 2347, 2003 2501, 2006 4429, 2009 3185 und 2014 291. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 0.191.011
 
-Obligatorische Beilegung von Streitigkeiten – Protokoll
+Obligatorische Beilegung von Streitigkeiten. Prot.
 
 Vertragsstaaten
 
@@ -353,11 +323,17 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Malta
+Mauritius
+Mazedonien*
+Montenegro
+Nauru
 Nepal
 Neuseeland
 Nicaragua
-Niederlande*
-Niederländische Antillen
+Niederlande
 Niger
 Norwegen
 Oman
@@ -366,12 +342,14 @@ Pakistan
 Panama
 Paraguay
 Philippinen
+Rumänien
 Schweden
 Schweiz
 Serbien
 Seychellen
 Slowakei
 Slowenien
+Spanien
 Sri Lanka
 Surinam
 Tansania
@@ -380,122 +358,116 @@ Vereinigtes Königreich
 Vereinigte Staaten
 Zentralafrikanische Republik
 
-28. September
-23. September
+7. März
+1967
+18. Juli
+1969 N
+18. August
+1993 N
+23. Oktober 2006 N
+14. Dezember 2012 B
+28. September 1965 B
+23. September 1970
 9. Januar
-7. September
-7. September
+1990 B
+7. September 1984 B
 26. April
+1966 B
 24. Oktober
+1967
 31. Mai
+1974 B
 28. April
+1966
 29. März
-4. Dezember
-23. Dezember
-15. November
+1976 B
+4. Dezember 1963 B
+23. Dezember 1969 B
+15. November 1965
+19. September 2007 B
 21. März
-22. November
+1967
+22. November 1963
 12. März
+2001 N
 29. Mai
+1979 B
 27. April
+1999 B
 6. Juli
+1992 N
+21. September 2011 B
 31. Juli
+1978 B
 28. Oktober
-5. November
-8. Dezember
-01. September
-13. November
+1992 B
+5. November 1962
+8. Dezember 1989 B
+01. September 1964
+13. November 1972
 19. März
+1973
+
+1. Oktober 1964
+12. März
+1968
+17. November 1991
+3. Juni
+2006
+13. Januar
+2013
+28. Oktober 1965
+23. Oktober 1970
+8. Februar
+1990
+7. Oktober 1984
+26. Mai
+1966
+23. November 1967
+30. Juni
+1974
+28. Mai
+1966
+28. April
+1976
+24. April
+1964
+22. Januar
+1970
+15. Dezember 1965
+19. Oktober
+2007
+20. April
+1967
+24. April
+1964
+27. April
+1992
+28. Juni
+1979
+27. Mai
+1999
+25. Juni
+1991
+21. Oktober
+2011
+30. August
+1978
+27. November 1992
+24. April
+1964
+7. Januar
+1990
+01. Oktober 1964
+13. Dezember 1972
+18. April
+1973
 
 *
 
-Inkrafttreten
-
-1965 B
-1970
-1990 B
-1984 B
-1984 N
-1966 B
-1967
-1974 B
-1966
-1976 B
-1963 B
-1969 B
-1965
-1967
-1963
-2001 N
-1979 B
-1999 B
-1992 N
-1978 B
-1992 B
-1962
-1989 B
-1964
-1972
-1973
-
-28. Oktober
-23. Oktober
-8. Februar
-7. Oktober
-7. Oktober
-26. Mai
-23. November
-30. Juni
-28. Mai
-28. April
-24. April
-22. Januar
-15. Dezember
-20. April
-24. April
-27. April
-28. Juni
-27. Mai
-25. Juni
-30. August
-27. November
-24. April
-7. Januar
-01. Oktober
-13. Dezember
-18. April
-
-1965
-1970
-1990
-1984
-1984
-1966
-1967
-1974
-1966
-1976
-1964
-1970
-1965
-1967
-1964
-1992
-1979
-1999
-1991
-1978
-1992
-1964
-1990
-1964
-1972
-1973
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und
-englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 5
 
@@ -503,4 +475,4 @@ http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sek
 
 6
 
-Diplomatische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
