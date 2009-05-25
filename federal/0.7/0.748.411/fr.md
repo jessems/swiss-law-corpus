@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20080306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20080306-fr-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20090526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 4 avril 2008)
+(Etat le 30 juin 2009)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -125,8 +125,7 @@ l’indication des points de départ et de destination;
 
 b)
 
-si les points de départ et de destination sont situés sur le territoire d’un
-même Etat partie et si une ou plusieurs escales sont prévues sur le territoire
+si les points de départ et de destination sont situés sur le territoire d’un même Etat partie et si une ou plusieurs escales sont prévues sur le territoire
 d’un autre Etat, l’indication d’une de ces escales.
 
 2 L’emploi de tout autre moyen constatant les indications qui figurent au par. 1 peut
@@ -168,8 +167,7 @@ l’indication des points de départ et de destination;
 
 b)
 
-si les points de départ et de destination sont situés sur le territoire d’un
-même Etat partie et qu’une ou plusieurs escales sont prévues sur le territoire
+si les points de départ et de destination sont situés sur le territoire d’un même Etat partie et qu’une ou plusieurs escales sont prévues sur le territoire
 d’un autre Etat, l’indication d’une de ces escales;
 
 c)
@@ -261,10 +259,10 @@ Art. 11
 
 Valeur probante des documents
 
-1 La lettre de transport aérien et le récépissé de marchandises font foi, jusqu’à
+1 La lettre de transport aérien et le récépissé de marchandises font foi, jusqu’à preu-
 
-preuve du contraire, de la conclusion du contrat, de la réception de la marchandise et
-des conditions du transport qui y figurent.
+ve du contraire, de la conclusion du contrat, de la réception de la marchandise et des
+conditions du transport qui y figurent.
 2 Les énonciations de la lettre de transport aérien et du récépissé de marchandises,
 
 relatives au poids, aux dimensions et à l’emballage de la marchandise ainsi qu’au
@@ -422,15 +420,16 @@ le transit de la marchandise.
 3 Le transport aérien, au sens du par. 1 du présent article, comprend la période pen-
 
 dant laquelle la marchandise se trouve sous la garde du transporteur.
-4 La période du transport aérien ne couvre aucun transport terrestre, maritime ou par
 
-voie d’eau intérieure effectué en dehors d’un aéroport. Toutefois, lorsqu’un tel
 7
 
 0.748.411
 
 Aviation
 
+4 La période du transport aérien ne couvre aucun transport terrestre, maritime ou par
+
+voie d’eau intérieure effectué en dehors d’un aéroport. Toutefois, lorsqu’un tel
 transport est effectué dans l’exécution du contrat de transport aérien en vue du
 chargement, de la livraison ou du transbordement, tout dommage est présumé, sauf
 preuve du contraire, résulter d’un fait survenu pendant le transport aérien. Si, sans le
@@ -526,12 +525,12 @@ la preuve soit également apportée que ceux-ci ont agi dans l’exercice de leu
 6 Les
 
 limites fixées par l’art. 21 et par le présent article n’ont pas pour effet
-d’enlever au tribunal la faculté d’allouer en outre, conformément à sa loi, une
-somme correspondant à tout ou partie des dépens et autres frais de procès exposés
-par le demandeur, intérêts compris. La disposition précédente ne s’applique pas
-lorsque le montant de l’indemnité allouée, non compris les dépens et autres frais de
-procès, ne dépasse pas la somme que le transporteur a offerte par écrit au demandeur
-dans un délai de six mois à dater du fait qui a causé le dommage ou avant l’introduction de l’instance si celle-ci est postérieure à ce délai.
+d’enlever au tribunal la faculté d’allouer en outre, conformément à sa loi, une somme correspondant à tout ou partie des dépens et autres frais de procès exposés par le
+demandeur, intérêts compris. La disposition précédente ne s’applique pas lorsque le
+montant de l’indemnité allouée, non compris les dépens et autres frais de procès, ne
+dépasse pas la somme que le transporteur a offerte par écrit au demandeur dans un
+délai de six mois à dater du fait qui a causé le dommage ou avant l’introduction de
+l’instance si celle-ci est postérieure à ce délai.
 
 9
 
@@ -698,7 +697,6 @@ par. 2.
 cas d’avarie, le destinataire doit adresser au transporteur une protestation
 immédiatement après la découverte de l’avarie et, au plus tard, dans un délai de sept
 jours pour les bagages enregistrés et de quatorze jours pour les marchandises à dater
-de leur réception. En cas de retard, la protestation devra être faite au plus tard dans
 
 12
 
@@ -706,6 +704,7 @@ Unification de certaines règles relatives au transport aérien international - 
 
 0.748.411
 
+de leur réception. En cas de retard, la protestation devra être faite au plus tard dans
 les vingt et un jours à dater du jour où le bagage ou la marchandise auront été mis à
 sa disposition.
 3 Toute protestation doit être faite par réserve écrite et remise ou expédiée dans le
@@ -762,7 +761,6 @@ Arbitrage
 
 de fret peuvent stipuler que tout différend relatif à la responsabilité du transporteur
 en vertu de la présente Convention sera réglé par arbitrage. Cette entente sera consignée par écrit.
-
 13
 
 0.748.411
@@ -1187,13 +1185,7 @@ Protocole de La Haye, à la Convention de Guadalajara, au Protocole de Guatemala
 et aux Protocoles de Montréal.
 (Suivent les signatures)
 
-21
-
-0.748.411
-
-Aviation
-
-Champ d’application le 4 avril 20087
+Champ d’application le 30 juin 20097
 Etats parties
 
 Ratification
@@ -1203,6 +1195,7 @@ Afrique du Sud
 Albanie
 Allemagne*
 Arabie Saoudite
+Australie
 Autriche*
 Bahreïn
 Barbade
@@ -1216,6 +1209,7 @@ Bulgarie
 Cameroun
 Canada*
 Cap-Vert
+Chili*
 Chinea
 Macao
 Chypre
@@ -1225,6 +1219,141 @@ Communauté européenne
 Corée (Sud)
 Croatie
 Cuba
+
+22 novembre
+20 octobre
+29 avril
+15 octobre
+25 novembre
+29 avril
+2 février
+2 janvier
+29 avril
+28 mai
+30 mars
+9 mars
+28 mars
+19 mai
+10 novembre
+5 septembre
+19 novembre
+23 août
+19 mars
+1er juin
+1er juin
+20 novembre
+28 mars
+
+2006
+2004 A
+2004
+2003
+2008
+2004 A
+2001 A
+2002 A
+2004
+1999
+2004
+2007 A
+2001 A
+2006
+2003 A
+2003
+2002
+2004 A
+2009
+2005
+2005
+2002 A
+2003
+
+21 janvier
+19 décembre
+28 juin
+14 décembre
+24 janvier
+28 juin
+4 novembre
+4 novembre
+28 juin
+4 novembre
+29 mai
+8 mai
+4 novembre
+18 juillet
+9 janvier
+4 novembre
+4 novembre
+22 octobre
+19 mai
+31 juillet
+31 juillet
+4 novembre
+4 novembre
+
+2007
+2004
+2004
+2003
+2009
+2004
+2003
+2003
+2004
+2003
+2004
+2007
+2003
+2006
+2004
+2003
+2003
+2004
+2009
+2005
+2005
+2003
+2003
+
+29 avril
+30 octobre
+23 janvier
+14 octobre
+
+2004
+2007 A
+2008 A
+2005
+
+28 juin
+29 décembre
+23 mars
+13 décembre
+
+2004
+2007
+2008
+2005
+
+7
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+21
+
+0.748.411
+
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Danemarkb
 Egypte
 El Salvador
@@ -1239,187 +1368,7 @@ Gambie
 Grèce
 Hongrie
 Iles Cook
-
-22 novembre
-20 octobre
-29 avril
-15 octobre
-29 avril
-2 février
-2 janvier
-29 avril
-28 mai
-30 mars
-9 mars
-28 mars
-19 mai
-10 novembre
-5 septembre
-19 novembre
-23 août
-1er juin
-1er juin
-20 novembre
-28 mars
-
-2006
-2004 A
-2004
-2003
-2004 A
-2001 A
-2002 A
-2004
-1999
-2004
-2007 A
-2001 A
-2006
-2003 A
-2003
-2002
-2004 A
-2005
-2005
-2002 A
-2003
-
-21 janvier
-19 décembre
-28 juin
-14 décembre
-28 juin
-4 novembre
-4 novembre
-28 juin
-4 novembre
-29 mai
-8 mai
-4 novembre
-18 juillet
-9 janvier
-4 novembre
-4 novembre
-22 octobre
-31 juillet
-31 juillet
-4 novembre
-4 novembre
-
-2007
-2004
-2004
-2003
-2004
-2003
-2003
-2004
-2003
-2004
-2007
-2003
-2006
-2004
-2003
-2003
-2004
-2005
-2005
-2003
-2003
-
-29 avril
-30 octobre
-23 janvier
-14 octobre
-29 avril
-24 février
-7 novembre
-7 juillet
-27 juin
-29 avril
-10 avril
-5 septembre
-29 avril
-29 avril
-10 mars
-22 juillet
-8 novembre
-22 mai
-
-2004
-2007 A
-2008 A
-2005
-2004
-2005 A
-2007 A
-2000 A
-2006 A
-2004
-2003
-2003
-2004
-2004
-2004 A
-2002
-2004 A
-2007 A
-
-28 juin
-29 décembre
-23 mars
-13 décembre
-28 juin
-25 avril
-6 janvier
-4 novembre
-26 août
-28 juin
-4 novembre
-4 novembre
-28 juin
-28 juin
-9 mai
-4 novembre
-7 janvier
-21 juillet
-
-2004
-2007
-2008
-2005
-2004
-2005
-2008
-2003
-2006
-2004
-2003
-2003
-2004
-2004
-2004
-2003
-2005
-2007
-
-7
-
-22
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Unification de certaines règles relatives au transport aérien international - Conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
+Inde
 Irlande
 Islande
 Italie
@@ -1438,6 +1387,7 @@ Maldives
 Mali
 Malte
 Mexique
+Moldova
 Monaco
 Mongolie
 Namibie
@@ -1449,23 +1399,22 @@ Oman
 Pakistan
 Panama
 Paraguay
-Pays-Bas*
-Pérou
-Pologne
-Portugal
-Qatar*
-République dominicaine
-République tchèque*
-Roumanie
-Royaume-Uni
-Saint-Vincent-et-les Grenadines
-Singapour*
-Slovaquie
-Slovénie
-Suède
-Suisse
-Syrie
 
+29 avril
+24 février
+7 novembre
+7 juillet
+27 juin
+29 avril
+10 avril
+5 septembre
+29 avril
+29 avril
+10 mars
+22 juillet
+8 novembre
+22 mai
+1er mai
 29 avril
 17 juin
 29 avril
@@ -1484,6 +1433,7 @@ Syrie
 16 janvier
 5 mai
 20 novembre
+17 mars
 18 août
 5 octobre
 27 septembre
@@ -1495,27 +1445,26 @@ Syrie
 19 décembre
 13 septembre
 29 mars
-29 avril
-11 avril
-17 janvier
-28 février
-15 novembre
-21 septembre
-16 novembre
-20 mars
-29 avril
-29 mars
-17 septembre
-11 octobre
-27 mars
-29 avril
-7 juillet
-18 juillet
 
-0.748.411
+22
 
 Entrée en vigueur
 
+2004
+2005 A
+2007 A
+2000 A
+2006 A
+2004
+2003
+2003
+2004
+2004
+2004 A
+2002
+2004 A
+2007 A
+2009 A
 2004
 2004
 2004
@@ -1534,6 +1483,7 @@ Entrée en vigueur
 2008 A
 2004
 2000
+2009 A
 2004
 2004 A
 2001
@@ -1545,23 +1495,22 @@ Entrée en vigueur
 2006
 2002
 2001
-2004
-2002
-2006
-2003
-2004 A
-2007
-2000
-2001
-2004
-2004 A
-2007 A
-2000
-2002
-2004
-2005
-2002 A
 
+28 juin
+25 avril
+6 janvier
+4 novembre
+26 août
+28 juin
+4 novembre
+4 novembre
+28 juin
+28 juin
+9 mai
+4 novembre
+7 janvier
+21 juillet
+30 juin
 28 juin
 16 août
 28 juin
@@ -1580,6 +1529,7 @@ Entrée en vigueur
 16 mars
 4 juillet
 4 novembre
+17 mai
 17 octobre
 4 décembre
 4 novembre
@@ -1591,6 +1541,135 @@ Entrée en vigueur
 17 février
 4 novembre
 4 novembre
+
+2004
+2005
+2008
+2003
+2006
+2004
+2003
+2003
+2004
+2004
+2004
+2003
+2005
+2007
+2009
+2004
+2004
+2004
+2003
+2003
+2003
+2003
+2005
+2005
+2005
+2004
+2003
+2007
+2008
+2005
+2008
+2004
+2003
+2009
+2004
+2004
+2003
+2003
+2004
+2003
+2003
+2007
+2007
+2003
+2003
+
+Unification de certaines règles relatives au transport aérien international - Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Pays-Bas*
+Pérou
+Pologne
+Portugal
+Qatar*
+République dominicaine
+République tchèque*
+Roumanie
+Royaume-Uni
+Saint-Vincent-et-les Grenadines
+Singapour*
+Slovaquie
+Slovénie
+Suède
+Suisse
+Syrie
+Tanzanie
+Tonga
+Ukraine
+Uruguay
+Vanuatu
+
+29 avril
+11 avril
+17 janvier
+28 février
+15 novembre
+21 septembre
+16 novembre
+20 mars
+29 avril
+29 mars
+17 septembre
+11 octobre
+27 mars
+29 avril
+7 juillet
+18 juillet
+11 février
+20 novembre
+6 mars
+4 février
+9 novembre
+
+*
+
+a
+b
+
+0.748.411
+
+Entrée en vigueur
+
+2004
+2002
+2006
+2003
+2004 A
+2007
+2000
+2001
+2004
+2004 A
+2007 A
+2000
+2002
+2004
+2005
+2002 A
+2003 A
+2003 A
+2009 A
+2008
+2005 A
+
 28 juin
 4 novembre
 18 mars
@@ -1607,36 +1686,12 @@ Entrée en vigueur
 28 juin
 5 septembre
 4 novembre
+4 novembre
+19 janvier
+6 mai
+4 avril
+8 janvier
 
-2004
-2004
-2004
-2003
-2003
-2003
-2003
-2005
-2005
-2005
-2004
-2003
-2007
-2008
-2005
-2008
-2004
-2003
-2004
-2004
-2003
-2003
-2004
-2003
-2003
-2007
-2007
-2003
-2003
 2004
 2003
 2006
@@ -1653,48 +1708,9 @@ Entrée en vigueur
 2004
 2005
 2003
-23
-
-0.748.411
-
-Aviation
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Tanzanie
-Tonga
-Uruguay
-Vanuatu
-
-11 février
-20 novembre
-4 février
-9 novembre
-
-*
-
-a
-b
-
-24
-
-Entrée en vigueur
-
-2003 A
-2003 A
-2008
-2005 A
-
-4 novembre
-19 janvier
-4 avril
-8 janvier
-
 2003
 2004
+2009
 2008
 2006
 
@@ -1704,3 +1720,11 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglai
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
 La convention ne s’applique pas aux Iles Féroé.
+
+23
+
+0.748.411
+
+24
+
+Aviation
