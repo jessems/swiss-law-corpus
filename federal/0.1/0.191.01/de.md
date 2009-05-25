@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen"
 lang: "de"
-version: "2006-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20060927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20060927-de-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20090526/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20090526-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Oktober 1963
 In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 14. November 2006)
+(Stand am 26. Mai 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk dessen, dass die Völker aller Staaten von alters her die besondere Stellung
@@ -269,8 +269,11 @@ Art. 18
 Das in einem Staat beim Empfang von Missionschefs zu befolgende Verfahren muss
 für jede Klasse einheitlich sein.
 Art. 19
-1. Ist der Posten des Missionschefs unbesetzt oder ist der Missionschef ausserstande, seine Aufgaben wahrzunehmen, so ist ein Geschäftsträger ad interim vorübergehend als Missionschef tätig. Den Namen des Geschäftsträgers ad interim notifiziert
-der Missionschef oder, wenn er dazu ausserstande ist, das Ministerium für Auswärtige Angelegenheiten des Entsendestaats dem Ministerium für Auswärtige Angelegenheiten oder dem anderen in gegenseitigem Einvernehmen bestimmten Ministerium des Empfangsstaats.
+1. Ist der Posten des Missionschefs unbesetzt oder ist der Missionschef ausserstande, seine Aufgaben wahrzunehmen, so ist ein Geschäftsträger ad interim vorübergehend als Missionschef tätig. Den Namen des Geschäftsträgers ad interim
+notifiziert der Missionschef oder, wenn er dazu ausserstande ist, das Ministerium für
+Auswärtige Angelegenheiten des Entsendestaats dem Ministerium für Auswärtige
+Angelegenheiten oder dem anderen in gegenseitigem Einvernehmen bestimmten
+Ministerium des Empfangsstaats.
 2. Ist kein Mitglied des diplomatischen Personals der Mission im Empfangsstaat
 anwesend, so kann der Entsendestaat mit Zustimmung des Empfangsstaats ein
 Mitglied des Verwaltungs- und technischen Personals mit der Leitung der laufenden
@@ -358,21 +361,22 @@ gebührender Achtung und trifft alle geeigneten Massnahmen, um jeden Angriff auf
 seine Person, seine Freiheit oder seine Würde zu verhindern.
 Art. 30
 1. Die Privatwohnung des diplomatischen Vertreters geniesst dieselbe Unverletzlichkeit und denselben Schutz wie die Räumlichkeiten der Mission.
-2. Seine Papiere, seine Korrespondenz und - vorbehaltlich des Artikels 31 Ziffer 3 sein Vermögen ist ebenfalls unverletzlich.
+2. Seine Papiere, seine Korrespondenz und – vorbehaltlich des Artikels 31 Ziffer 3 –
+sein Vermögen ist ebenfalls unverletzlich.
 Art. 31
 1. Der diplomatische Vertreter geniesst Immunität von der Strafgerichtsbarkeit des
 Empfangsstaats. Ferner steht ihm Immunität von dessen Zivil- und Verwaltungsgerichtsbarkeit zu; ausgenommen hiervon sind folgende Fälle:
-a.
 
 8
-
-dingliche Klagen in Bezug auf privates, im Hoheitsgebiet des Empfangsstaats gelegenes unbewegliches Vermögen, es sei denn, dass der diplomati-
 
 Wiener Übereinkommen
 
 0.191.01
 
-sche Vertreter dieses im Auftrag des Entsendestaats für die Zwecke der Mission im Besitz hat,
+a.
+
+dingliche Klagen in Bezug auf privates, im Hoheitsgebiet des Empfangsstaats gelegenes unbewegliches Vermögen, es sei denn, dass der diplomatische Vertreter dieses im Auftrag des Entsendestaats für die Zwecke der Mission im Besitz hat,
+
 b.
 
 Klagen in Nachlasssachen, in denen der diplomatische Vertreter als Testamentsvollstrecker, Verwalter, Erbe oder Vermächtnisnehmer in privater Eigenschaft und nicht als Vertreter des Entsendestaats beteiligt ist;
@@ -468,17 +472,18 @@ Art. 36
 1. Nach Massgabe seiner geltenden Gesetze und anderen Rechtsvorschriften gestattet der Empfangsstaat die Einfuhr der nachstehend genannten Gegenstände und
 befreit sie von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von
 Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen:
-a.
 
 10
 
-Gegenstände für den amtlichen Gebrauch der Mission;
-
 Wiener Übereinkommen
 
-b.
-
 0.191.01
+
+a.
+
+Gegenstände für den amtlichen Gebrauch der Mission;
+
+b.
 
 Gegenstände für den persönlichen Gebrauch des diplomatischen Vertreters
 oder eines zu seinem Haushalt gehörenden Familienmitglieds, einschliesslich der für seine Einrichtung vorgesehenen Gegenstände.
@@ -511,7 +516,6 @@ Art. 38
 1. Soweit der Empfangsstaat nicht zusätzliche Vorrechte und Immunitäten gewährt,
 geniesst ein diplomatischer Vertreter, der Angehöriger dieses Staates oder in demselben ständig ansässig ist, Immunität von der Gerichtsbarkeit und Unverletzlichkeit
 lediglich in Bezug auf seine in Ausübung seiner dienstlichen Tätigkeit vorgenommenen Amtshandlungen.
-
 11
 
 0.191.01
@@ -697,12 +701,20 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 27. September 20065
+16
+
+0.191.01
+
+Wiener Übereinkommen
+
+Geltungsbereich am 26. Mai 20095
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten*
@@ -733,146 +745,6 @@ Bulgarien* **
 Burkina Faso
 Burundi
 Chile
-
-6. Oktober
-9. Juni
-8. Februar
-14. April
-3. Juli
-9. August
-30. August
-10. Oktober
-23. Juni
-13. August
-22. März
-26. Januar
-17. März
-2. November
-13. Januar
-6. Mai
-14. Mai
-2. Mai
-30. November
-27. März
-7. Dezember
-28. Dezember
-1. September
-11. April
-25. März
-17. Januar
-4. Mai
-1. Mai
-9. Januar
-
-5
-
-16
-
-Inkrafttreten
-
-1965 B
-1964 B
-1988
-1964 B
-1996 B
-1990 B
-1976 B
-1963
-1993 B
-1992 B
-1979 B
-1968
-1977 N
-1971 B
-1978 N
-1968 N
-1964
-1968
-2000 B
-1967 B
-1972 B
-1977 B
-1993 N
-1969 B
-1965
-1968
-1987 B
-1968 B
-1968
-
-5. November
-9. Juli
-9. März
-14. Mai
-2. August
-8. September
-29. September
-24. April
-23. Juli
-12. September
-21. April
-25. Februar
-10. Juli
-2. Dezember
-26. März
-30. November
-13. Juni
-1. Juni
-30. Dezember
-26. April
-6. Januar
-27. Januar
-6. März
-11. Mai
-24. April
-16. Februar
-3. Juni
-31. Mai
-8. Februar
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
-
-1965
-1964
-1988
-1964
-1996
-1990
-1976
-1964
-1993
-1992
-1979
-1968
-1973
-1971
-1971
-1966
-1964
-1968
-2000
-1967
-1973
-1978
-1992
-1969
-1965
-1968
-1987
-1968
-1968
-
-0.191.01
-
-Wiener Übereinkommen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 China*
 China (Taiwan)
 Costa Rica
@@ -883,6 +755,159 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+
+6. Oktober
+1965 B
+9. Juni
+1964 B
+8. Februar
+1988
+14. April
+1964 B
+3. Juli
+1996 B
+9. August
+1990 B
+30. August
+1976 B
+10. Oktober
+1963
+23. Juni
+1993 B
+13. August
+1992 B
+22. März
+1979 B
+26. Januar
+1968
+17. März
+1977 N
+2. November 1971 B
+13. Januar
+1978 N
+6. Mai
+1968 N
+14. Mai
+1964
+2. Mai
+1968
+30. November 2000 B
+27. März
+1967 B
+7. Dezember 1972 B
+28. Dezember 1977 B
+1. September 1993 N
+11. April
+1969 B
+25. März
+1965
+17. Januar
+1968
+4. Mai
+1987 B
+1. Mai
+1968 B
+9. Januar
+1968
+25. November 1975 B
+19. Dezember 1969
+9. November 1964
+1. Oktober
+1962 B
+2. Oktober
+1968
+11. November 1964
+24. November 1987 N
+14. Januar
+1964
+2. November 1978 B
+21. September 1964
+
+5. November 1965
+9. Juli
+1964
+9. März
+1988
+14. Mai
+1964
+2. August
+1996
+8. September 1990
+29. September 1976
+24. April
+1964
+23. Juli
+1993
+12. September 1992
+21. April
+1979
+25. Februar
+1968
+10. Juli
+1973
+2. Dezember 1971
+26. März
+1971
+30. November 1966
+13. Juni
+1964
+1. Juni
+1968
+30. Dezember 2000
+26. April
+1967
+6. Januar
+1973
+27. Januar
+1978
+6. März
+1992
+11. Mai
+1969
+24. April
+1965
+16. Februar
+1968
+3. Juni
+1987
+31. Mai
+1968
+8. Februar
+1968
+25. Dezember 1975
+18. Januar
+1970
+9. Dezember 1964
+24. April
+1964
+1. November 1968
+11. Dezember 1964
+3. November 1978
+24. April
+1964
+2. Dezember 1978
+21. Oktober
+1964
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+17
+
+0.191.01
+
+Diplomatische Beziehungen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 El Salvador
 Eritrea
 Estland
@@ -917,200 +942,6 @@ Kambodscha*
 Kamerun
 Kanada**
 Kap Verde
-
-25. November
-19. Dezember
-9. November
-1. Oktober
-2. Oktober
-11. November
-24. November
-14. Januar
-2. November
-21. September
-9. Dezember
-14. Januar
-21. Oktober
-21. Juni
-9. Dezember
-31. Dezember
-2. April
-12. Juli
-28. Juni
-2. September
-16. Juli
-1. Oktober
-10. Januar
-11. August
-28. Dezember
-2. Februar
-17. April
-13. Februar
-15. Oktober
-4. Juni
-15. Oktober
-3. Februar
-10. Mai
-18. Mai
-11. August
-25. Juni
-5. Juni
-8. Juni
-24. November
-29. Juli
-31. August
-4. März
-26. Mai
-30. Juli
-
-Inkrafttreten
-
-1975 B
-1969
-1964
-1962 B
-1968
-1964
-1987 N
-1964
-1978 B
-1964
-1965 B
-1997 B
-1991 B
-1971 N
-1969
-1970
-1964 B
-1993 B
-1962
-1992 B
-1970
-1963
-1968 B
-1993 B
-1972 B
-1978 B
-1964
-1968 B
-1965 B
-1982 B
-1963
-1965
-1967
-1971 B
-1970
-1969
-1963 B
-1964
-1976 B
-1971 B
-1965 B
-1977 B
-1966
-1979 B
-
-25. Dezember
-18. Januar
-9. Dezember
-24. April
-1. November
-11. Dezember
-3. November
-24. April
-2. Dezember
-21. Oktober
-8. Januar
-13. Februar
-20. November
-10. Oktober
-8. Januar
-30. Januar
-2. Mai
-11. August
-24. April
-2. Oktober
-15. August
-24. April
-9. Februar
-10. September
-27. Januar
-4. März
-17. Mai
-14. März
-14. November
-4. Juli
-24. April
-5. März
-9. Juni
-17. Juni
-10. September
-25. Juli
-24. April
-8. Juli
-24. Dezember
-28. August
-30. September
-3. April
-25. Juni
-29. August
-
-1975
-1970
-1964
-1964
-1968
-1964
-1978
-1964
-1978
-1964
-1966
-1997
-1991
-1970
-1970
-1971
-1964
-1993
-1964
-1992
-1970
-1964
-1968
-1993
-1973
-1978
-1964
-1968
-1965
-1982
-1964
-1965
-1967
-1971
-1970
-1969
-1964
-1964
-1976
-1971
-1965
-1977
-1966
-1979
-17
-
-0.191.01
-
-Diplomatische Beziehungen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Kasachstan
 Katar*
 Kenia
@@ -1121,6 +952,184 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
+
+9. Dezember 1965 B
+14. Januar
+1997 B
+21. Oktober
+1991 B
+21. Juni
+1971 N
+9. Dezember 1969
+31. Dezember 1970
+2. April
+1964 B
+12. Juli
+1993 B
+28. Juni
+1962
+2. September 1992 B
+16. Juli
+1970
+1. Oktober
+1963
+10. Januar
+1968 B
+11. August
+1993 B
+28. Dezember 1972 B
+2. Februar
+1978 B
+17. April
+1964
+13. Februar
+1968 B
+15. Oktober
+1965 B
+4. Juni
+1982 B
+15. Oktober
+1963
+3. Februar
+1965
+10. Mai
+1967
+18. Mai
+1971 B
+11. August
+1970
+25. Juni
+1969
+5. Juni
+1963 B
+8. Juni
+1964
+24. November 1976 B
+29. Juli
+1971 B
+31. August
+1965 B
+4. März
+1977 B
+26. Mai
+1966
+30. Juli
+1979 B
+5. Januar
+1994 B
+6. Juni
+1986 B
+1. Juli
+1965 B
+7. Oktober
+1994 B
+2. April
+1982 N
+5. April
+1973
+27. September 2004 B
+11. März
+1963 B
+19. Juli
+1965
+29. Oktober
+1980 B
+
+8. Januar
+1966
+13. Februar
+1997
+20. November 1991
+10. Oktober
+1970
+8. Januar
+1970
+30. Januar
+1971
+2. Mai
+1964
+11. August
+1993
+24. April
+1964
+2. Oktober
+1992
+15. August
+1970
+24. April
+1964
+9. Februar
+1968
+10. September 1993
+27. Januar
+1973
+4. März
+1978
+17. Mai
+1964
+14. März
+1968
+14. November 1965
+4. Juli
+1982
+24. April
+1964
+5. März
+1965
+9. Juni
+1967
+17. Juni
+1971
+10. September 1970
+25. Juli
+1969
+24. April
+1964
+8. Juli
+1964
+24. Dezember 1976
+28. August
+1971
+30. September 1965
+3. April
+1977
+25. Juni
+1966
+29. August
+1979
+4. Februar
+1994
+6. Juli
+1986
+31. Juli
+1965
+6. November 1994
+12. Juli
+1979
+5. Mai
+1973
+27. Oktober
+2004
+24. April
+1964
+18. August
+1965
+28. November 1980
+
+18
+
+0.191.01
+
+Wiener Übereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1137,6 +1146,7 @@ Luxemburg**
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta* **
 Marokko*
@@ -1149,431 +1159,178 @@ Mikronesien
 Moldau
 Monaco
 Mongolei* **
+Montenegro
 Mosambik
 Myanmar
 Namibia
 Nauru
 Nepal*
 Neuseeland**
-
-5. Januar
-6. Juni
-1. Juli
-7. Oktober
-2. April
-5. April
-27. September
-11. März
-19. Juli
-29. Oktober
-28. Dezember
-12. Oktober
-26. September
-23. Juli
-3. Dezember
-26. November
-13. Februar
-16. März
-15. Mai
-7. Juni
-8. Mai
-15. Januar
-17. August
-31. Juli
-19. Mai
-9. November
-28. März
-7. März
-19. Juni
-9. August
-16. Juli
-18. Juli
-18. August
-16. Juni
-29. April
-26. Januar
-4. Oktober
-5. Januar
-18. November
-7. März
-14. September
-5. Mai
-28. September
-23. September
-
-18
-
-Inkrafttreten
-
-1994 B
-1986 B
-1965 B
-1994 B
-1982 N
-1973
-2004 B
-1963 B
-1965
-1980 B
-1970
-1992 N
-1963
-1969 B
-1962 B
-1969 B
-1992 B
-1971
-1962
-1977 B
-1964
-1992 B
-1966
-1963 B
-1965 B
-1965 B
-1968 B
-1967 N
-1968 B
-1991 B
-1962 B
-1969 N
-1993 N
-1965
-1991 B
-1993 B
-2005 B
-1967 B
-1981 B
-1980 B
-1992 B
-1978 N
-1965 B
-1970
-
-4. Februar
-6. Juli
-31. Juli
-6. November
-12. Juli
-5. Mai
-27. Oktober
-24. April
-18. August
-28. November
-27. Januar
-8. Oktober
-24. April
-22. August
-24. April
-26. Dezember
-14. März
-15. April
-24. April
-7. Juli
-7. Juni
-14. Februar
-16. September
-24. April
-18. Juni
-9. Dezember
-27. April
-1. Oktober
-19. Juli
-8. September
-24. April
-12. März
-8. September
-16. Juli
-29. Mai
-25. Februar
-3. November
-4. Februar
-18. Dezember
-6. April
-14. Oktober
-31. Januar
-28. Oktober
-23. Oktober
-
-1994
-1986
-1965
-1994
-1979
-1973
-2004
-1964
-1965
-1980
-1971
-1991
-1964
-1969
-1964
-1969
-1992
-1971
-1964
-1977
-1964
-1992
-1966
-1964
-1965
-1965
-1968
-1964
-1968
-1991
-1964
-1968
-1991
-1965
-1991
-1993
-2005
-1967
-1981
-1980
-1992
-1978
-1965
-1970
-
-0.191.01
-
-Wiener Übereinkommen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Nicaragua
-31. Oktober
 Niederlande* **
-7. September
 Niger
-5. Dezember
 Nigeria
-19. Juni
 Norwegen
-24. Oktober
 Oman
-31. Mai
 Österreich
-28. April
 Pakistan
-29. März
-Panama
-4. Dezember
-Papua-Neuguinea
-4. Dezember
-Paraguay
-23. Dezember
-Peru
-18. Dezember
-Philippinen
-15. November
-Polen**
-19. April
-Portugal
-11. September
-Ruanda
-15. April
-Rumänien
-15. November
-Russland**
-25. März
-Sambia
-16. Juni
-Samoa
-26. Oktober
-San Marino
-8. September
-São Tomé und Príncipe
-3. Mai
-Saudi-Arabien*
-10. Februar
-Schweden
-21. März
-Schweiz
-30. Oktober
-Senegal
+
+28. Dezember 1970
 12. Oktober
-Serbien
-12. März
-Seychellen
-29. Mai
-Sierra Leone
-13. August
-Simbabwe
-13. Mai
-Singapur
-1. April
-Slowakei
-28. Mai
-Slowenien
-6. Juli
-Somalia
-29. März
-Spanien
-21. November
-Sri Lanka
-2. Juni
-St. Lucia
-27. August
-St. Vincent und die Grenadinen 27. April
-Südafrika
-21. August
-Sudan*
-13. April
-Suriname
-28. Oktober
-Swasiland
-25. April
-Syrien*
-4. August
-Tadschikistan
-6. Mai
-
-Inkrafttreten
-
-1975 B
-1984 B
-1962 B
-1967
-1967
-1974 B
-1966
-1962
-1963
-1975 N
-1969 B
-1968 B
-1965
-1965
-1968 B
-1964 B
-1968
-1964
-1975 N
-1987 B
-1965
-1983 B
-1981 B
-1967
-1963
-1972
-2001 N
-1979 B
-1962 B
-1991 B
-2005 B
-1993 N
 1992 N
-1968 B
-1967 B
-1978
-1986 N
-1999 N
-1989
-1981 B
-1992 B
+26. September 1963
+23. Juli
 1969 B
-1978 B
-1996 B
-
-30. November
-7. Oktober
-24. April
-19. Juli
-23. November
-30. Juni
-28. Mai
-24. April
-24. April
-16. September
-22. Januar
-17. Januar
-15. Dezember
-19. Mai
-11. Oktober
+3. Dezember 1962 B
+26. November 1969 B
+13. Februar
+1992 B
+16. März
+1971
 15. Mai
-15. Dezember
-24. April
-24. Oktober
-25. November
-8. Oktober
-2. Juni
-12. März
-20. April
-24. April
-11. November
-27. April
-28. Juni
-24. April
-12. Juni
-1. Mai
-1. Januar
-25. Juni
-28. April
-21. Dezember
-2. Juli
-22. Februar
-27. Oktober
-20. September
-13. Mai
-27. November
-25. Mai
-3. September
-5. Juni
-
-1975
-1984
+1962
+7. Juni
+1977 B
+8. Mai
 1964
-1967
-1967
-1974
+15. Januar
+1992 B
+17. August
 1966
-1964
-1964
-1975
-1970
-1969
+31. Juli
+1963 B
+19. Mai
+1965 B
+9. November 1965 B
+2. Oktober
+2007 B
+28. März
+1968 B
+7. März
+1967 N
+19. Juni
+1968 B
+9. August
+1991 B
+16. Juli
+1962 B
+18. Juli
+1969 N
+18. August
+1993 N
+16. Juni
 1965
-1965
-1968
-1964
-1968
-1964
-1964
-1987
-1965
-1983
-1981
+29. April
+1991 B
+26. Januar
+1993 B
+4. Oktober
+2005 B
+5. Januar
+1967 B
+23. Oktober
+2006 N
+18. November 1981 B
+7. März
+1980 B
+14. September 1992 B
+5. Mai
+1978 N
+28. September 1965 B
+23. September 1970
+31. Oktober
+1975 B
+7. September 1984 B
+5. Dezember 1962 B
+19. Juni
 1967
-1964
-1972
-1992
-1979
-1964
+24. Oktober
+1967
+31. Mai
+1974 B
+28. April
+1966
+29. März
+1962
+
+27. Januar
+1971
+8. Oktober
 1991
-2005
+24. April
+1964
+22. August
+1969
+24. April
+1964
+26. Dezember 1969
+14. März
+1992
+15. April
+1971
+24. April
+1964
+7. Juli
+1977
+7. Juni
+1964
+14. Februar
+1992
+16. September 1966
+24. April
+1964
+18. Juni
+1965
+9. Dezember 1965
+1. November 2007
+27. April
+1968
+1. Oktober
+1964
+19. Juli
+1968
+8. September 1991
+24. April
+1964
+12. März
+1968
+17. November 1991
+16. Juli
+1965
+29. Mai
+1991
+25. Februar
 1993
-1991
-1968
+3. November 2005
+4. Februar
 1967
-1978
-1978
-1979
-1989
-1981
+3. Juni
+2006
+18. Dezember 1981
+6. April
+1980
+14. Oktober
 1992
-1969
+31. Januar
 1978
-1996
+28. Oktober
+1965
+23. Oktober
+1970
+30. November 1975
+7. Oktober
+1984
+24. April
+1964
+19. Juli
+1967
+23. November 1967
+30. Juni
+1974
+28. Mai
+1966
+24. April
+1964
 19
 
 0.191.01
@@ -1586,6 +1343,44 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen**
+Portugal
+Ruanda
+Rumänien
+Russland**
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien*
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan*
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
 Tansania**
 Thailand**
 Timor-Leste
@@ -1594,6 +1389,175 @@ Tonga**
 Trinidad und Tobago
 Tschad
 Tschechische Republik
+
+4. Dezember 1963
+4. Dezember 1975 N
+23. Dezember 1969 B
+18. Dezember 1968 B
+15. November 1965
+19. April
+1965
+11. September 1968 B
+15. April
+1964 B
+15. November 1968
+25. März
+1964
+16. Juni
+1975 N
+26. Oktober
+1987 B
+8. September 1965
+3. Mai
+1983 B
+10. Februar
+1981 B
+21. März
+1967
+30. Oktober
+1963
+12. Oktober
+1972
+12. März
+2001 N
+29. Mai
+1979 B
+13. August
+1962 B
+13. Mai
+1991 B
+1. April
+2005 B
+28. Mai
+1993 N
+6. Juli
+1992 N
+29. März
+1968 B
+21. November 1967 B
+2. Juni
+1978
+27. August
+1986 N
+27. April
+1999 N
+21. August
+1989
+13. April
+1981 B
+28. Oktober
+1992 B
+25. April
+1969 B
+4. August
+1978 B
+6. Mai
+1996 B
+5. November 1962
+23. Januar
+1985
+30. Januar
+2004 B
+27. November 1970 B
+31. Januar
+1973 N
+19. Oktober
+1965 B
+3. November 1977 B
+22. Februar
+1993 N
+
+24. April
+1964
+16. September 1975
+22. Januar
+1970
+17. Januar
+1969
+15. Dezember 1965
+19. Mai
+1965
+11. Oktober
+1968
+15. Mai
+1964
+15. Dezember 1968
+24. April
+1964
+24. Oktober
+1964
+25. November 1987
+8. Oktober
+1965
+2. Juni
+1983
+12. März
+1981
+20. April
+1967
+24. April
+1964
+11. November 1972
+27. April
+1992
+28. Juni
+1979
+24. April
+1964
+12. Juni
+1991
+1. Mai
+2005
+1. Januar
+1993
+25. Juni
+1991
+28. April
+1968
+21. Dezember 1967
+2. Juli
+1978
+22. Februar
+1978
+27. Oktober
+1979
+20. September 1989
+13. Mai
+1981
+27. November 1992
+25. Mai
+1969
+3. September 1978
+5. Juni
+1996
+24. April
+1964
+22. Februar
+1985
+29. Februar
+2004
+27. Dezember 1970
+4. Juni
+1970
+18. November 1965
+3. Dezember 1977
+1. Januar
+1993
+
+20
+
+0.191.01
+
+Wiener Übereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Tunesien
 Türkei
 Turkmenistan
@@ -1611,113 +1575,78 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
-5. November
-23. Januar
-30. Januar
-27. November
-31. Januar
-19. Oktober
-3. November
-22. Februar
 24. Januar
+1968 B
 6. März
-25. September
-15. September
-15. April
-12. Juni
-24. September
-10. März
-2. März
-16. März
-24. Februar
-1. September
-13. November
-26. August
-19. März
-10. September
-
-* Vorbehalte und Erklärungen.
-** Einwendungen.
-
-Inkrafttreten
-
-1962
-1985
-2004 B
-1970 B
-1973 N
-1965 B
-1977 B
-1993 N
-1968 B
 1985 B
-1996 B
-1982 N
-1965 B
-1964
-1965
-1970
-1992 B
-1965
-1977 B
-1964
-1972
-1980 B
-1973
-1968 B
-
-24. April
-22. Februar
-29. Februar
-27. Dezember
-4. Juni
-18. November
-3. Dezember
-1. Januar
-23. Februar
-5. April
-25. Oktober
-23. Oktober
-15. Mai
-12. Juli
-24. Oktober
-9. April
-1. April
+25. September 1996 B
+15. September 1982 N
 15. April
-26. März
-1. Oktober
-13. Dezember
-25. September
-18. April
-10. Oktober
-
+1965 B
+12. Juni
 1964
-1985
-2004
+24. September 1965
+10. März
 1970
-1970
+2. März
+1992 B
+16. März
 1965
-1977
-1993
-1968
-1985
-1996
-1978
-1965
-1964
-1965
-1970
-1992
-1965
-1977
-1964
-1972
-1980
+24. Februar
+1977 B
+1. September 1964
+13. November 1972
+26. August
+1980 B
+19. März
 1973
+10. September 1968 B
+
+23. Februar
+1968
+5. April
+1985
+25. Oktober
+1996
+23. Oktober
+1978
+15. Mai
+1965
+12. Juli
+1964
+24. Oktober
+1965
+9. April
+1970
+1. April
+1992
+15. April
+1965
+26. März
+1977
+1. Oktober
+1964
+13. Dezember 1972
+25. September 1980
+18. April
+1973
+10. Oktober
 1968
 
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+*
+**
 
-20
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+21
+
+0.191.01
+
+22
+
+Diplomatische Beziehungen
