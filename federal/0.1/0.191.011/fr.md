@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Protocole de signature facultative du 18 avril 1961 à la Convention de Vienne sur les relations diplomatiques, concernant le règlement obligatoire des différends"
 lang: "fr"
-version: "2006-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20060928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20060928-fr-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20090526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 juin 19631
 Instrument de ratification déposé par la Suisse le 22 novembre 1963
 Entré en vigueur pour la Suisse le 24 avril 1964
 
-(Etat le 14 novembre 2006)
+(Etat le 15 janvier 2014)
 
 Les Etats parties au présent Protocole et à la Convention de Vienne sur les relations
 diplomatiques2 ci-après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 2 mars au 14 avril 1961,
@@ -30,7 +30,7 @@ Exprimant leur désir de recourir, pour ce qui les concerne, à la juridiction o
 de la Cour internationale de Justice pour la solution de tous différends touchant
 l’interprétation ou l’application de la Convention, à moins qu’un autre mode de
 règlement n’ait été accepté d’un commun accord par les Parties dans un délai raisonnable,
-Sont convenus des dispositions suivantes:
+sont convenus des dispositions suivantes:
 Art. I
 Les différends relatifs à l’interprétation ou à l’application de la Convention relèvent
 de la compétence obligatoire de la Cour internationale de Justice, qui, à ce titre,
@@ -56,7 +56,8 @@ RS 0.191.01
 
 0.191.011
 
-Relations diplomatiques
+Relations diplomatiques et consultaires.
+Missions spéciales
 
 2. La Commission de conciliation devra formuler ses recommandations dans les
 cinq mois suivant sa constitution. Si celles-ci ne sont pas acceptées par les parties au
@@ -70,8 +71,9 @@ l’acquisition de la nationalité. Ces déclarations seront notifiées au Secr�
 de l’Organisation des Nations Unies.
 Art. V
 Le présent Protocole sera ouvert à la signature de tous les Etats qui deviendront
-Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1961 au Ministère fédéral des Affaires étrangères d’Autriche, et ensuite, jusqu’au 31 mars 1962,
-au Siège de l’Organisation des Nations Unies à New York.
+Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1961 au
+Ministère fédéral des Affaires étrangères d’Autriche, et ensuite, jusqu’au 31 mars
+1962, au Siège de l’Organisation des Nations Unies à New York.
 Art. VI
 Le présent Protocole sera ratifié. Les instruments de ratification seront déposés
 auprès du Secrétaire général de l’Organisation des Nations Unies.
@@ -90,10 +92,9 @@ d’adhésion.
 Art. IX
 Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats
 qui peuvent devenir Parties à la Convention:
-
 2
 
-Règlement obligatoire des différends – Protocole
+Règlement obligatoire des différends. Prot.
 
 0.191.011
 
@@ -124,17 +125,16 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 0.191.011
 
-Relations diplomatiques
+Relations diplomatiques et consultaires.
+Missions spéciales
 
-Champ d'application le 28 septembre 20063
+Champ d’application le 15 janvier 20143
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Allemagne
 Australie
@@ -151,6 +151,7 @@ Costa Rica
 Danemark
 Dominique
 Equateur
+Espagne
 Estonie
 Etats-Unis
 Fidji
@@ -170,154 +171,170 @@ Koweït
 Laos
 Libéria
 Liechtenstein
-Luxembourg
-Macédoine*
-Madagascar
-Malaisie
+Lituanie
 
-11 novembre 1964
+11 novembre
 26 janvier
-1968 A
 28 avril
-1966
 17 mars
-1977 A
 2 mai
-1968
-1er septembre 1993 S
+1er septembre
 11 avril
-1969 A
 6 juin
-1989 A
 31 août
-1965 A
 19 juillet
-1965 A
 25 janvier
-1977
-9 novembre 1964 A
+9 novembre
 2 octobre
-1968
 24 mars
-2006 A
-21 septembre 1964
+21 septembre
+21 septembre
 21 octobre
-1991 A
-13 novembre 1972
+13 novembre
 21 juin
-1971 A
-9 décembre 1969
-31 décembre 1970
+9 décembre
+31 décembre
 2 avril
-1964 A
 10 janvier
-1968 A
-8 décembre 1989 A
+8 décembre
 15 octobre
-1965 A
 3 février
-1965
 15 octobre
-1963
 18 mai
-1971 A
 25 juin
-1969
 8 juin
-1964
 1er juillet
-1965 A
 21 février
-1991 A
-3 décembre 1962 A
-16 septembre 2005 A
+3 décembre
+16 septembre
 8 mai
-1964
-17 août
-1966
-18 août
-1993 S
-31 juillet
-1963 A
-9 novembre 1965 A
-
-11 décembre 1964
-25 février
-1968
-28 mai
-1966
-16 avril
-1977
-1er juin
-1968
-6 mars
-1992
-11 mai
-1969
-6 juillet
-1989
-30 septembre 1965
-18 août
-1965
-24 février
-1977
-9 décembre 1964
-1er novembre 1968
-23 avril
-2006
-21 octobre
-1964
-20 novembre 1991
-13 décembre 1972
-21 juillet
-1971
-8 janvier
-1970
-30 janvier
-1971
-2 mai
-1964
-9 février
-1968
-7 janvier
-1990
-14 novembre 1965
-5 mars
-1965
-24 avril
-1964
-17 juin
-1971
-25 juillet
-1969
-8 juillet
-1964
-31 juillet
-1965
-23 mars
-1991
-24 avril
-1964
-16 octobre
-2005
-7 juin
-1964
-16 septembre 1966
-8 septembre 1991
-24 avril
-1964
-9 décembre 1965
+26 septembre
 
 3
 
 4
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+Entrée en vigueur
 
-Règlement obligatoire des différends – Protocole
+1964
+1968 A
+1966
+1977 A
+1968
+1993 S
+1969 A
+1989 A
+1965 A
+1965 A
+1977
+1964 A
+1968
+2006 A
+1964
+2011 A
+1991 A
+1972
+1971 A
+1969
+1970
+1964 A
+1968 A
+1989 A
+1965 A
+1965
+1963
+1971 A
+1969
+1964
+1965 A
+1991 A
+1962 A
+2005 A
+1964
+2012 A
+
+11 décembre
+25 février
+28 mai
+16 avril
+1er juin
+6 mars
+11 mai
+6 juillet
+30 septembre
+18 août
+24 février
+9 décembre
+1er novembre
+23 avril
+21 octobre
+21 octobre
+20 novembre
+13 décembre
+21 juillet
+8 janvier
+30 janvier
+2 mai
+9 février
+7 janvier
+14 novembre
+5 mars
+24 avril
+17 juin
+25 juillet
+8 juillet
+31 juillet
+23 mars
+24 avril
+16 octobre
+7 juin
+26 octobre
+
+1964
+1968
+1966
+1977
+1968
+1992
+1969
+1989
+1965
+1965
+1977
+1964
+1968
+2006
+1964
+2011
+1991
+1972
+1971
+1970
+1971
+1964
+1968
+1990
+1965
+1965
+1964
+1971
+1969
+1964
+1965
+1991
+1964
+2005
+1964
+2012
+
+RO 1974 1239, 1976 1463, 1977 1409, 1979 558, 1981 2061, 1984 1537, 1991 897, 1993
+2347, 2003 2501, 2006 4429, 2009 3185 et 2014 291.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.191.011
+
+Règlement obligatoire des différends. Prot.
 
 Etats parties
 
@@ -326,11 +343,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Luxembourg
+Macédoine*
+Madagascar
+Malaisie
 Malawi
 Malte
 Maurice
+Monténégro
+Nauru
 Népal
 Nicaragua
 Niger
@@ -341,10 +362,10 @@ Pakistan
 Panama
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Philippines
 République centrafricaine
 République dominicaine
+Roumanie
 Royaume-Uni
 Serbie
 Seychelles
@@ -356,54 +377,87 @@ Suisse
 Suriname
 Tanzanie
 
-29 avril
-1980 A
-7 mars
-1967
-18 juillet
-1969 S
-28 septembre 1965 A
-9 janvier
-1990 A
-26 avril
-1966 A
-24 octobre
-1967
-23 septembre 1970
-31 mai
-1974 A
-29 mars
-1976 A
-4 décembre 1963 A
-23 décembre 1969 A
-7 septembre 1984 A
-7 septembre 1984 S
-15 novembre 1965
-19 mars
-1973
-13 février
-1964
-1er septembre 1964
-12 mars
-2001 S
-29 mai
-1979 A
-27 avril
-1999 A
-6 juillet
-1992 S
+17 août
+18 août
 31 juillet
-1978 A
+9 novembre
+29 avril
+7 mars
+18 juillet
+23 octobre
+14 décembre
+28 septembre
+9 janvier
+26 avril
+24 octobre
+23 septembre
+31 mai
+29 mars
+4 décembre
+23 décembre
+7 septembre
+15 novembre
+19 mars
+13 février
+19 septembre
+1er septembre
+12 mars
+29 mai
+27 avril
+6 juillet
+31 juillet
 21 mars
-1967
-22 novembre 1963
+22 novembre
 28 octobre
-1992 A
-5 novembre 1962
+5 novembre
 
+*
+
+Entrée en vigueur
+
+1966
+1993 S
+1963 A
+1965 A
+1980 A
+1967
+1969 S
+2006 S
+2012 A
+1965 A
+1990 A
+1966 A
+1967
+1970
+1974 A
+1976 A
+1963 A
+1969 A
+1984 A
+1965
+1973
+1964
+2007 A
+1964
+2001 S
+1979 A
+1999 A
+1992 S
+1978 A
+1967
+1963
+1992 A
+1962
+
+16 septembre
+17 novembre
+24 avril
+9 décembre
 29 mai
 1er octobre
 12 mars
+3 juin
+13 janvier
 28 octobre
 8 février
 26 mai
@@ -414,10 +468,10 @@ Tanzanie
 24 avril
 22 janvier
 7 octobre
-7 octobre
 15 décembre
 18 avril
 24 avril
+19 octobre
 1er octobre
 27 avril
 28 juin
@@ -429,11 +483,15 @@ Tanzanie
 27 novembre
 24 avril
 
-*
-
+1966
+1991
+1964
+1965
 1980
 1964
 1968
+2006
+2013
 1965
 1990
 1966
@@ -444,10 +502,10 @@ Tanzanie
 1964
 1970
 1984
-1984
 1965
 1973
 1964
+2007
 1964
 1992
 1979
@@ -461,8 +519,8 @@ Tanzanie
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
 5
@@ -471,4 +529,5 @@ Section des traités internationaux, 3003 Berne.
 
 6
 
-Relations diplomatiques
+Relations diplomatiques et consultaires.
+Missions spéciales
