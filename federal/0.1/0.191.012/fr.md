@@ -4,8 +4,8 @@ sr: "0.191.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058"
 title: "Protocole de signature facultative du 18 avril 1961 à la Convention de Vienne sur les relations diplomatiques concernant l'acquisition de la nationalité"
 lang: "fr"
-version: "2007-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058/20070117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2058_2058_2058-20070117-fr-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2058_2058_2058-20090526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,12 @@ Approuvé par l’Assemblée fédérale le 23 mars 19901
 Instrument d’adhésion déposé par la Suisse le 12 juin 1992
 Entré en vigueur pour la Suisse le 12 juillet 1992
 
-(Etat le 17 janvier 2007)
+(Etat le 26 mai 2009)
 
 Les Etats parties au présent Protocole et à la Convention2 de Vienne sur
 les relations diplomatiques,
-ci-après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 2 mars au 14 avril 1961
+ci-après dénommée «la Convention», qui a été adoptée par la Conférence des
+Nations Unies tenue à Vienne du 2 mars au 14 avril 1961
 Exprimant leur désir d’établir entre eux des normes relatives à l’acquisition de la
 nationalité par les membres de leurs missions diplomatiques et les membres des
 familles de ceux-ci qui font partie de leur ménage,
@@ -39,8 +40,9 @@ Les membres de la mission qui n’ont pas la nationalité de l’Etat accrédita
 membres de leur famille qui font partie de leur ménage n’acquièrent pas la nationalité de cet Etat par le seul effet de sa législation.
 Art. III
 Le présent Protocole sera ouvert à la signature de tous les Etats qui deviendront
-Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1961 au Ministère fédéral des Affaires étrangères d’Autriche, et ensuite, jusqu’au 31 mars 1962,
-au Siège de l’Organisation des Nations Unies à New York.
+Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1961 au
+Ministère fédéral des Affaires étrangères d’Autriche, et ensuite, jusqu’au 31 mars
+1962, au Siège de l’Organisation des Nations Unies à New York.
 
 RO 1992 2058; FF 1987 III 344
 1
@@ -97,7 +99,7 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 Acquistion de la nationalité – Protocole
 
-Champ d'application le 17 janvier 20073
+Champ d’application le 26 mai 20093
 Etats parties
 
 Ratification
@@ -143,6 +145,7 @@ Norvège
 Nouvelle-Zélandea
 Oman
 Panama
+Paraguay
 
 11 novembre
 10 octobre
@@ -182,6 +185,7 @@ Panama
 5 septembre
 31 mai
 4 décembre
+23 décembre
 
 3
 
@@ -225,78 +229,90 @@ Entrée en vigueur
 2003 A
 1974 A
 1963 A
+1969 A
 
-11 décembre 1964
+11 décembre
 24 avril
-1964
-1968
 1er juin
 6 mars
-1992
 11 mai
-1969
-30 septembre 1965
+30 septembre
 14 août
-1976
 6 avril
-1977
-1er novembre 1968
+1er novembre
 9 juillet
-1964
-20 novembre 1991
+20 novembre
 8 janvier
-1970
 24 avril
-1964
 9 février
-1968
-14 novembre 1965
+14 novembre
 4 juillet
-1982
 5 mars
-1965
 24 avril
-1964
 17 juin
-1971
 25 juillet
-1969
 31 juillet
-1965
 24 avril
-1964
 16 octobre
-2005
 7 juillet
-1977
-8 septembre 1991
+17 novembre
 24 avril
-1964
-9 décembre 1965
+9 décembre
 29 mai
-1980
 25 mars
-1977
 3 juin
-2006
 6 avril
-1980
 28 octobre
-1965
 8 février
-1990
 27 avril
-1966
-23 novembre 1967
+23 novembre
 5 octobre
-2003
 30 juin
-1974
 24 avril
-1964
+22 janvier
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+1964
+1964
+1968
+1992
+1969
+1965
+1976
+1977
+1968
+1964
+1991
+1970
+1964
+1968
+1965
+1982
+1965
+1964
+1971
+1969
+1965
+1964
+2005
+1977
+1991
+1964
+1965
+1980
+1977
+2006
+1980
+1965
+1990
+1966
+1967
+2003
+1974
+1964
+1970
+
+Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 3
 
@@ -311,7 +327,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Paraguay
 Pays-Bas*
 Antilles néerlandaises
 Aruba
@@ -327,7 +342,6 @@ Tanzanie
 Thaïlande
 Tunisie
 
-23 décembre
 7 septembre
 7 septembre
 30 décembre
@@ -348,7 +362,6 @@ a
 
 Entrée en vigueur
 
-1969 A
 1984 A
 1984 A
 1985
@@ -364,7 +377,6 @@ Entrée en vigueur
 1985
 1968 A
 
-22 janvier
 7 octobre
 7 octobre
 1 janvier
@@ -380,7 +392,6 @@ Entrée en vigueur
 22 février
 23 février
 
-1970
 1984
 1984
 1986

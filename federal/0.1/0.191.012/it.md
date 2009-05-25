@@ -4,13 +4,14 @@ sr: "0.191.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058"
 title: "Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche concernenti l'acquisto della cittadinanza"
 lang: "it"
-version: "2007-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058/20070117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2058_2058_2058-20070117-it-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058/20090526/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2058_2058_2058-20090526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.191.012
 Traduzione1
+
+0.191.012
 
 Protocollo di firma facoltativa
 alla Convenzione di Vienna
@@ -21,7 +22,7 @@ Approvato dall’Assemblea federale il 23 marzo 19902
 Strumento d’adesione depositato dalla Svizzera il 12 giugno 1992
 Entrato in vigore per la Svizzera il 12 luglio 1992
 
-(Stato 17 gennaio 2007)
+(Stato 26 maggio 2009)
 
 Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 diplomatiche3,
@@ -42,6 +43,7 @@ Art. III
 Il presente Protocollo è aperto alla firma di tutti gli Stati che diverranno Parti alla
 Convenzione, come segue: fino al 31 ottobre 1961, al Ministero federale degli Affari
 esteri dell’Austria, e successivamente, fino al 31 marzo 1962, alla sede dell’Organizzazione delle Nazioni Unite a Nuova York.
+
 RU 1992 2058; FF 1987 III 307
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -98,7 +100,7 @@ Fatto a Vienna il diciotto aprile millenovecentosessantuno.
 
 Acquisto della cittadinanza
 
-Campo d'applicazione il 17 gennaio 20074
+Campo di applicazione il 26 maggio 20094
 Stati partecipanti
 
 Ratifica
@@ -144,6 +146,7 @@ Nicaragua
 Niger
 Norvegia
 Nuova Zelandaa
+Oman
 
 10 ottobre
 2 maggio
@@ -183,6 +186,7 @@ Nuova Zelandaa
 28 marzo
 24 ottobre
 5 settembre
+31 maggio
 
 4
 
@@ -226,6 +230,7 @@ Entrata in vigore
 1966 A
 1967
 2003 A
+1974 A
 
 24 aprile
 1964
@@ -273,7 +278,7 @@ Entrata in vigore
 2005
 7 luglio
 1977
-8 settembre 1991
+17 novembre 1991
 24 aprile
 1964
 29 maggio
@@ -294,9 +299,11 @@ Entrata in vigore
 23 novembre 1967
 5 ottobre
 2003
+30 giugno
+1974
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 3
 
@@ -311,7 +318,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Oman
 Paesi Bassi*
 Antille olandesi
 Aruba
@@ -327,7 +333,6 @@ Tanzania
 Thailandia
 Tunisia
 
-31 maggio
 7 settembre
 7 settembre
 30 dicembre
@@ -348,7 +353,6 @@ a
 
 Entrata in vigore
 
-1974 A
 1984 A
 1984 A
 1985
@@ -364,7 +368,6 @@ Entrata in vigore
 1985
 1968 A
 
-30 giugno
 7 ottobre
 7 ottobre
 1° gennaio
@@ -380,7 +383,6 @@ Entrata in vigore
 22 febbraio
 23 febbraio
 
-1974
 1984
 1984
 1986
@@ -397,7 +399,7 @@ Entrata in vigore
 1968
 
 Riserve e dichiarazioni, vedi qui appresso.
-La Conv. non s'applica alle Isole Tokelau.
+La Conv. non s’applica alle Isole Tokelau.
 
 Dichiarazione
 Paesi Bassi
