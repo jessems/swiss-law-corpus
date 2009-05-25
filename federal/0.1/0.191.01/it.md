@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convenzione di Vienna del 18 aprile 1961 sulle relazioni diplomatiche"
 lang: "it"
-version: "2006-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20060927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20060927-it-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20090526/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20090526-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 giugno 19632
 Istrumento di ratificazione depositato dalla Svizzera il 30 ottobre 1963
 Entrata in vigore per la Svizzera il 24 aprile 1964
 
-(Stato 14 novembre 2006)
+(Stato 26 maggio 2009)
 
 Gli Stati Parte alla presente Convenzione,
 memori che fino dall’antichità i popoli di ogni paese riconoscono lo stato degli
@@ -42,7 +42,8 @@ Art. 1
 Secondo la presente Convenzione, le locuzioni seguenti significano:
 a.
 
-«capomissione», la persona incaricata dallo Stato accreditante ad agire in tale qualità;
+«capomissione», la persona incaricata dallo Stato accreditante ad agire in
+tale qualità;
 
 b.
 
@@ -50,13 +51,13 @@ b.
 missione;
 
 RU 1964 431; FF 1963 I 241 ediz. ted. 245 ediz. franc.
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 1964 429
 3
 RS 0.120
-1
 
 1
 
@@ -67,8 +68,7 @@ Relazioni diplomatiche
 c.
 
 «membri del personale della missione», i membri del personale diplomatico,
-dei personale amministrativo e tecnico e del personale di servizio della
-missione;
+dei personale amministrativo e tecnico e del personale di servizio della missione;
 
 d.
 
@@ -96,8 +96,7 @@ membro della missione, che non sia impiegata dello Stato accreditante;
 
 i.
 
-«stanze della missione», gli edifici o parti di edifici e il terreno annesso,
-qualunque ne sia il proprietario, adoperati ai fini della missione, compresa la
+«stanze della missione», gli edifici o parti di edifici e il terreno annesso, qualunque ne sia il proprietario, adoperati ai fini della missione, compresa la
 residenza del capo della stessa.
 
 Art. 2
@@ -129,8 +128,8 @@ e.
 promuovere le relazioni amichevoli e sviluppare le relazioni economiche,
 culturali e scientifiche tra lo Stato accreditante e lo Stato accreditatario.
 
-2. Nessuna disposizione della presente Convenzione può essere intesa come
-vietante l’esercizio di funzioni consolari da parte d’una missione diplomatica.
+2. Nessuna disposizione della presente Convenzione può essere intesa come vietante
+l’esercizio di funzioni consolari da parte d’una missione diplomatica.
 Art. 4
 1. Lo Stato accreditante deve accertarsi che la persona che intende accreditare abbia
 ricevuto il gradimento dello Stato accreditatario.
@@ -225,10 +224,9 @@ Lo Stato accreditante non deve, senz’avere precedentemente ottenuto il consens
 dello Stato accreditatario, stabilire uffici della missione in luoghi diversi da quelli in
 cui è stabilita la missione stessa.
 Art. 13
-1. Si reputa che il capomissione assume le funzioni nello Stato accreditatario allorchè presenta le credenziali o notifica l’arrivo e presenta una copia d’uso delle
-credenziali al Ministero degli Affari esteri o a un altro ministero convenuto dello
-Stato accreditatario, secondo la pratica vigente in quest’ultimo, che dev’essere
-applicata in maniera uniforme.
+1. Si reputa che il capomissione assume le funzioni nello Stato accreditatario allorchè presenta le credenziali o notifica l’arrivo e presenta una copia d’uso delle credenziali al Ministero degli Affari esteri o a un altro ministero convenuto dello Stato
+accreditatario, secondo la pratica vigente in quest’ultimo, che dev’essere applicata in
+maniera uniforme.
 
 4
 
@@ -296,8 +294,7 @@ Art. 21
 1. Lo Stato accreditatario deve, nell’ambito della sua legislazione, agevolare sul suo
 territorio l’acquisto, da parte dello Stato accreditante, delle stanze necessarie alla
 missione oppure aiutarlo a procurarsele in altra maniera.
-2. Se occorre, esso deve anche aiutare le missioni a ottenere delle abitazioni
-adeguate per i loro membri.
+2. Se occorre, esso deve anche aiutare le missioni a ottenere delle abitazioni adeguate per i loro membri.
 Art. 22
 1. Le stanze della missione sono inviolabili. Senza il consenso del capomissione, è
 vietato agli agenti dello Stato accreditatario accedere alle stesse.
@@ -309,8 +306,8 @@ esecuzione forzata.
 Art. 23
 1. Lo Stato accreditante e il capo della missione sono esenti da ogni imposta o tassa
 nazionale, regionale o comunale per le stanze della missione di cui sono proprietari o
-conduttori, salvo che essa non sia riscossa come rimunerazione di particolari
-servizi resi.
+conduttori, salvo che essa non sia riscossa come rimunerazione di particolari servizi
+resi.
 2. L’esenzione fiscale prevista nel presente articolo non concerne le imposte e tasse
 che secondo la legislazione dello Stato accreditatario sono a carico della persona che
 negozia con lo Stato accreditante o il capomissione.
@@ -339,11 +336,9 @@ impiantare né adoperare un posto radiofonico emittente.
 2. La corrispondenza ufficiale della missione è inviolabile. La locuzione «corrispondenza ufficiale» si riferisce a tutta la corrispondenza concernente la missione e
 le sue funzioni.
 3. La valigia diplomatica non dev’essere aperta né trattenuta.
-4. I colli che compongono la valigia diplomatica devono portare all’esterno i
-contrassegni visibili di questa loro natura e devono contenere esclusivamente documenti diplomatici od oggetti destinati a un uso ufficiale.
-5. Il corriere diplomatico, il quale dev’essere latore d’un documento ufficiale
-attestante questa sua qualità e indicante il numero dei colli componenti la valigia
-diplomatica, dev’essere protetto, nell’esercizio delle sue funzioni, dallo Stato accreditatario. Esso gode dell’inviolabilità personale né può essere assoggettato ad alcuna
+4. I colli che compongono la valigia diplomatica devono portare all’esterno i contrassegni visibili di questa loro natura e devono contenere esclusivamente documenti
+diplomatici od oggetti destinati a un uso ufficiale.
+5. Il corriere diplomatico, il quale dev’essere latore d’un documento ufficiale attestante questa sua qualità e indicante il numero dei colli componenti la valigia diplomatica, dev’essere protetto, nell’esercizio delle sue funzioni, dallo Stato accreditatario. Esso gode dell’inviolabilità personale né può essere assoggettato ad alcuna
 forma d’arresto o di detenzione.
 6. Lo Stato accreditante o la missione può nominare corrieri diplomatici ad hoc. In
 tale caso sono parimente applicabili le disposizioni del paragrafo 5, ma le immunità
@@ -356,20 +351,17 @@ destinatario la valigia diplomatica affidatagli.
 
 Relazioni diplomatiche
 
-7. La valigia diplomatica può essere affidata al comandante d’un aeromobile
-commerciale che deve atterrare in un punto d’entrata autorizzato. Egli deve essere
-latore d’un documento ufficiale indicante il numero dei colli costituenti la valigia,
-ma non é considerato corriere diplomatico. La missione può inviare un suo membro
-a prendere direttamente e liberamente possesso della valigia diplomatica dalle mani
-del comandante dell’aeromobile.
+7. La valigia diplomatica può essere affidata al comandante d’un aeromobile commerciale che deve atterrare in un punto d’entrata autorizzato. Egli deve essere latore
+d’un documento ufficiale indicante il numero dei colli costituenti la valigia, ma non
+é considerato corriere diplomatico. La missione può inviare un suo membro a prendere direttamente e liberamente possesso della valigia diplomatica dalle mani del
+comandante dell’aeromobile.
 Art. 28
 Le tasse e gli emolumenti riscossi dalla missione per atti ufficiali sono esenti da ogni
 imposta e tassa.
 Art. 29
 La persona dell’agente diplomatico è inviolabile. Egli non può essere sottoposto ad
-alcuna forma di arresto o di detenzione. Lo Stato accreditatario lo tratta con il
-rispetto dovutogli e provvede adeguatamente a impedire ogni offesa alla persona,
-libertà e dignità dello stesso.
+alcuna forma di arresto o di detenzione. Lo Stato accreditatario lo tratta con il rispetto dovutogli e provvede adeguatamente a impedire ogni offesa alla persona, libertà e
+dignità dello stesso.
 Art. 30
 1. La dimora privata dell’agente diplomatico gode della medesima inviolabilità e
 protezione delle stanze della missione.
@@ -386,7 +378,8 @@ Stato accreditante ai fini della missione;
 b.
 
 azione circa una successione cui l’agente diplomatico partecipi privatamente,
-e non in nome dello Stato accreditante, come esecutore testamentario, amministratore, erede o legatario;
+e non in nome dello Stato accreditante, come esecutore testamentario,
+amministratore, erede o legatario;
 
 c.
 
@@ -455,7 +448,8 @@ merci e dei servizi;
 b.
 
 dalle imposte e tasse sui beni immobili privati situati sul territorio dello Stato
-accreditatario, salvo che l’agente non li possegga per conto dello Stato accreditante, ai fini della missione;
+accreditatario, salvo che l’agente non li possegga per conto dello Stato
+accreditante, ai fini della missione;
 
 c.
 
@@ -489,8 +483,7 @@ degli oggetti destinati all’uso ufficiale della missione;
 
 b.
 
-degli oggetti destinati all’uso personale dell’agente diplomatico o dei membri della sua famiglia che convivono con lui, compresi quelli per il loro
-stabilimento.
+degli oggetti destinati all’uso personale dell’agente diplomatico o dei membri della sua famiglia che convivono con lui, compresi quelli per il loro stabilimento.
 
 2. L’agente diplomatico è esente dalla visita del bagaglio personale, sempreché non
 vi siano seri motivi da credere che contenga oggetti esclusi dalle esenzioni menzionate nel paragrafo 1, oppure oggetti la cui importazione o esportazione sia vietata
@@ -544,8 +537,7 @@ Affari esteri o a un altro ministero convenuto.
 ordinariamente al momento in cui essa lascia il paese oppure al decorso d’un termine
 ragionevole che le sia stato concesso, ma sussistono fino a tale momento anche in
 caso di conflitto armato. L’immunità sussiste tuttavia per quanto concerne gli atti
-compiuti da tale persona nell’esercizio delle sue funzioni come membro della
-missione.
+compiuti da tale persona nell’esercizio delle sue funzioni come membro della missione.
 
 11
 
@@ -571,10 +563,10 @@ che viaggiano separatamente per raggiungerlo o ritornare nel loro paese.
 intralciare il passaggio, sul loro territorio, dei membri del personale amministrativo e
 tecnico o di servizio della missione, né dei membri della loro famiglia.
 3. Gli Stati terzi accordano alla corrispondenza e alle altre comunicazioni ufficiali in
-transito, compresi i messaggi crittografici, la medesima libertà e protezione
-concessa dallo Stato accreditatario. Essi accordano ai corrieri diplomatici cui è stato
-concesso un visto per il passaporto, qualora un tale visto sia richiesto, e alle valigie
-diplomatiche in transito, la stessa inviolabilità e protezione che lo Stato accreditatario è tenuto ad accordare.
+transito, compresi i messaggi crittografici, la medesima libertà e protezione concessa
+dallo Stato accreditatario. Essi accordano ai corrieri diplomatici cui è stato concesso
+un visto per il passaporto, qualora un tale visto sia richiesto, e alle valigie diplomatiche in transito, la stessa inviolabilità e protezione che lo Stato accreditatario è tenuto
+ad accordare.
 4. Gli obblighi degli Stati terzi in virtù dei paragrafi 1, 2 e 3 si applicano parimente
 alle persone menzionate negli stessi, alle comunicazioni ufficiali e alle valigie
 diplomatiche, qualora la loro presenza sul territorio dello Stato terzo sia dovuta a
@@ -603,21 +595,19 @@ Art. 43
 Le funzioni di un agente diplomatico cessano segnatamente con:
 a.
 
-la notificazione dello Stato accreditante allo Stato accreditatario che le
-funzioni dell’agente sono cessate;
+la notificazione dello Stato accreditante allo Stato accreditatario che le funzioni dell’agente sono cessate;
 
 b.
 
-la notificazione dello Stato accreditatario allo Stato accreditante che,
-conformemente al paragrafo 2 dell’articolo 9, esso ricusa di riconoscere
-l’agente come membro della missione.
+la notificazione dello Stato accreditatario allo Stato accreditante che, conformemente al paragrafo 2 dell’articolo 9, esso ricusa di riconoscere l’agente
+come membro della missione.
 
 Art. 44
 Lo Stato accreditatario deve, anche in caso di conflitto armato, accordare agevolezze
 per permettere alle persone fruenti dei privilegi e immunità, non cittadini dello
 stesso, e ai membri delle loro famiglie, qualunque ne sia la cittadinanza, di lasciare il
-suo territorio quanto più presto. Esso, in particolare, deve fornire i mezzi di
-trasporto necessari per le loro persone e i loro beni.
+suo territorio quanto più presto. Esso, in particolare, deve fornire i mezzi di trasporto
+necessari per le loro persone e i loro beni.
 Art. 45
 In caso di rottura delle relazioni diplomatiche fra i due Stati o qualora una missione
 sia richiamata definitivamente o temporaneamente:
@@ -660,8 +650,7 @@ nello Stato accreditante;
 
 b.
 
-il trattamento più favorevole di quello richiesto dalle disposizioni della
-presente Convenzione, che gli Stati si concedano per consuetudine o accordo.
+il trattamento più favorevole di quello richiesto dalle disposizioni della presente Convenzione, che gli Stati si concedano per consuetudine o accordo.
 
 Art. 48
 La presente Convenzione sarà aperta alla firma di tutti gli Stati membri
@@ -726,7 +715,7 @@ Fatto a Vienna, il diciotto aprile millenovecentosessantuno.
 
 Relazioni diplomatiche
 
-Campo d'applicazione il 27 settembre 20065
+Campo di applicazione il 26 maggio 20095
 Stati partecipanti
 
 Ratifica
@@ -765,10 +754,10 @@ Cambogia*
 Camerun
 Canada**
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
-Cina (Taiwan)
 Cipro
 Colombia
 Comore
@@ -805,10 +794,10 @@ Congo (Brazzaville)
 4 marzo
 26 maggio
 30 luglio
+22 febbraio
 3 novembre
 9 gennaio
 25 novembre
-19 dicembre
 10 settembre
 5 aprile
 27 settembre
@@ -851,10 +840,10 @@ Entrata in vigore
 1977 A
 1966
 1979 A
+1993 S
 1977 A
 1968
 1975 A
-1969
 1968 A
 1973
 2004 A
@@ -891,17 +880,17 @@ Entrata in vigore
 3 aprile
 25 giugno
 29 agosto
+1° gennaio
 3 dicembre
 8 febbraio
 25 dicembre
-18 gennaio
 10 ottobre
 5 maggio
 27 ottobre
 24 aprile
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1965
 1988
@@ -934,10 +923,10 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1977
 1966
 1979
+1993
 1977
 1968
 1975
-1970
 1968
 1973
 2004
@@ -963,6 +952,7 @@ Croazia
 Cuba
 Danimarca**
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -997,7 +987,6 @@ Iran
 Iraq*
 Irlanda**
 Islanda
-Isole Marshall
 
 19 luglio
 29 ottobre
@@ -1008,6 +997,7 @@ Isole Marshall
 26 settembre
 2 ottobre
 24 novembre
+14 gennaio
 21 settembre
 9 giugno
 9 dicembre
@@ -1042,7 +1032,6 @@ Isole Marshall
 15 ottobre
 10 maggio
 18 maggio
-9 agosto
 
 Entrata in vigore
 
@@ -1055,6 +1044,7 @@ Entrata in vigore
 1963
 1968
 1987 S
+1964
 1964
 1964 A
 1965 A
@@ -1089,7 +1079,6 @@ Entrata in vigore
 1963
 1967
 1971 A
-1991 A
 
 18 agosto
 1965
@@ -1105,6 +1094,8 @@ Entrata in vigore
 1964
 1° novembre 1968
 3 novembre 1978
+24 aprile
+1964
 21 ottobre
 1964
 9 luglio
@@ -1166,7 +1157,6 @@ Entrata in vigore
 1967
 17 giugno
 1971
-8 settembre 1991
 17
 
 0.191.01
@@ -1180,6 +1170,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Marshall
 Israele
 Italia
 Kazakstan
@@ -1200,6 +1191,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta* **
 Marocco*
@@ -1210,6 +1202,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia* **
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1221,10 +1214,8 @@ Nigeria
 Norvegia
 Nuova Zelanda**
 Oman
-Paesi Bassi* **
-Pakistan
-Panama
 
+9 agosto
 11 agosto
 25 giugno
 5 gennaio
@@ -1245,6 +1236,7 @@ Panama
 31 luglio
 19 maggio
 9 novembre
+2 ottobre
 28 marzo
 7 marzo
 19 giugno
@@ -1255,6 +1247,7 @@ Panama
 26 gennaio
 4 ottobre
 5 gennaio
+23 ottobre
 18 novembre
 7 marzo
 14 settembre
@@ -1266,14 +1259,12 @@ Panama
 24 ottobre
 23 settembre
 31 maggio
-7 settembre
-29 marzo
-4 dicembre
 
 18
 
 Entrata in vigore
 
+1991 A
 1970
 1969
 1994 A
@@ -1294,6 +1285,7 @@ Entrata in vigore
 1963 A
 1965 A
 1965 A
+2007 A
 1968 A
 1967 S
 1968 A
@@ -1304,6 +1296,7 @@ Entrata in vigore
 1993 A
 2005 A
 1967 A
+2006 S
 1981 A
 1980 A
 1992 A
@@ -1315,99 +1308,83 @@ Entrata in vigore
 1967
 1970
 1974 A
-1984 A
-1962
-1963
 
-10 settembre
+8 settembre 1991
+10 settembre 1970
 25 luglio
+1969
 4 febbraio
+1994
 31 luglio
-6 novembre
+1965
+6 novembre 1994
 12 luglio
-22 agosto
-24 aprile
-26 dicembre
-14 marzo
-15 aprile
-24 aprile
-7 luglio
-7 giugno
-14 febbraio
-16 settembre
-8 settembre
-24 aprile
-18 giugno
-9 dicembre
-27 aprile
-1° ottobre
-19 luglio
-24 aprile
-12 marzo
-16 luglio
-29 maggio
-25 febbraio
-3 novembre
-4 febbraio
-18 dicembre
-6 aprile
-14 ottobre
-31 gennaio
-28 ottobre
-30 novembre
-24 aprile
-19 luglio
-23 novembre
-23 ottobre
-30 giugno
-7 ottobre
-24 aprile
-24 aprile
-
-1970
-1969
-1994
-1965
-1994
 1979
+22 agosto
 1969
+24 aprile
 1964
-1969
+26 dicembre 1969
+14 marzo
 1992
+15 aprile
 1971
+24 aprile
 1964
+7 luglio
 1977
+7 giugno
 1964
+14 febbraio
 1992
-1966
+16 settembre 1966
+17 novembre 1991
+24 aprile
+1964
+18 giugno
+1965
+9 dicembre 1965
+1° novembre 2007
+27 aprile
+1968
+1° ottobre
+1964
+19 luglio
+1968
+24 aprile
+1964
+12 marzo
+1968
+16 luglio
+1965
+29 maggio
 1991
-1964
-1965
-1965
-1968
-1964
-1968
-1964
-1968
-1965
-1991
+25 febbraio
 1993
-2005
+3 novembre 2005
+4 febbraio
 1967
-1981
+3 giugno
+2006
+18 dicembre 1981
+6 aprile
 1980
+14 ottobre
 1992
+31 gennaio
 1978
+28 ottobre
 1965
-1975
+30 novembre 1975
+24 aprile
 1964
+19 luglio
 1967
-1967
+23 novembre 1967
+23 ottobre
 1970
+30 giugno
 1974
-1984
-1964
-1964
 
 0.191.01
 
@@ -1420,6 +1397,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassia * **
+Antille olandesi
+Aruba
+Pakistan
+Panama
 Papua Nuova Guinea
 Paraguay
 Perù
@@ -1428,8 +1410,6 @@ Portogallo
 Qatar*
 Regno Unito**
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia**
@@ -1458,13 +1438,15 @@ Svezia
 Svizzera
 Swaziland
 Tagikistan
+Taiwan (Taipei cinese)
 Tanzania**
 Thailandia**
-Timor-Leste
-Togo
-Tonga**
-Trinidad e Tobago
 
+7 settembre
+7 settembre
+1° gennaio
+29 marzo
+4 dicembre
 4 dicembre
 23 dicembre
 18 dicembre
@@ -1473,8 +1455,6 @@ Trinidad e Tobago
 6 giugno
 1° settembre
 19 marzo
-22 febbraio
-14 gennaio
 15 novembre
 15 aprile
 25 marzo
@@ -1503,15 +1483,17 @@ Trinidad e Tobago
 30 ottobre
 25 aprile
 6 maggio
+19 dicembre
 5 novembre
 23 gennaio
-30 gennaio
-27 novembre
-31 gennaio
-19 ottobre
 
 Entrata in vigore
 
+1984 A
+1984 A
+1986 A
+1962
+1963
 1975 S
 1969 A
 1968 A
@@ -1520,8 +1502,6 @@ Entrata in vigore
 1986 A
 1964
 1973
-1993 S
-1964
 1968
 1964 A
 1964
@@ -1550,13 +1530,15 @@ Entrata in vigore
 1963
 1969 A
 1996 A
+1969
 1962
 1985
-2004 A
-1970 A
-1973 S
-1965 A
 
+7 ottobre
+7 ottobre
+1° gennaio
+24 aprile
+24 aprile
 16 settembre
 22 gennaio
 17 gennaio
@@ -1565,8 +1547,6 @@ Entrata in vigore
 6 luglio
 1° ottobre
 18 aprile
-1° gennaio
-24 aprile
 15 dicembre
 15 maggio
 24 aprile
@@ -1595,13 +1575,15 @@ Entrata in vigore
 24 aprile
 25 maggio
 5 giugno
+18 gennaio
 24 aprile
 22 febbraio
-29 febbraio
-27 dicembre
-4 giugno
-18 novembre
 
+1984
+1984
+1986
+1964
+1964
 1975
 1970
 1969
@@ -1610,8 +1592,6 @@ Entrata in vigore
 1986
 1964
 1973
-1993
-1964
 1968
 1964
 1964
@@ -1640,12 +1620,9 @@ Entrata in vigore
 1964
 1969
 1996
+1970
 1964
 1985
-2004
-1970
-1970
-1965
 19
 
 0.191.01
@@ -1659,6 +1636,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Timor-Leste
+Togo
+Tonga**
+Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
@@ -1674,6 +1655,10 @@ Yemen
 Zambia
 Zimbabwe
 
+30 gennaio
+27 novembre
+31 gennaio
+19 ottobre
 24 gennaio
 6 marzo
 25 settembre
@@ -1690,12 +1675,13 @@ Zimbabwe
 13 maggio
 
 *
-**
-
-20
 
 Entrata in vigore
 
+2004 A
+1970 A
+1973 S
+1965 A
 1968 A
 1985 A
 1996 A
@@ -1711,6 +1697,10 @@ Entrata in vigore
 1975 S
 1991 A
 
+29 febbraio
+27 dicembre
+4 giugno
+18 novembre
 23 febbraio
 5 aprile
 25 ottobre
@@ -1726,6 +1716,20 @@ Entrata in vigore
 24 ottobre
 12 giugno
 
+Riserve e dichiarazioni.
+
+** Obiezioni.
+
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi originali
+si possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
+
+20
+
+2004
+1970
+1970
+1965
 1968
 1985
 1996
@@ -1740,8 +1744,3 @@ Entrata in vigore
 1976
 1964
 1991
-
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.

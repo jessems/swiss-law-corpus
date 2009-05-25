@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convention de Vienne du 18 avril 1961 sur les relations diplomatiques"
 lang: "fr"
-version: "2006-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20060927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20060927-fr-pdf-a.pdf"
+version: "2009-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20090526-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19631
 Instrument de ratification déposé par la Suisse le 30 octobre 1963
 Entrée en vigueur pour la Suisse le 24 avril 1964
 
-(Etat le 14 novembre 2006)
+(Etat le 26 mai 2009)
 
 Les Etats Parties à la présente Convention,
 Rappelant que, depuis une époque reculée, les peuples de tous les pays reconnaissent
@@ -90,7 +90,8 @@ personnel de la mission employés au service domestique de la mission;
 h.
 
 L’expression « domestique privé » s’entend des personnes employées au
-service domestique d’un membre de la mission, qui, ne sont pas des employés de l’Etat accréditant;
+service domestique d’un membre de la mission, qui, ne sont pas des
+employés de l’Etat accréditant;
 
 i.
 
@@ -152,8 +153,8 @@ Art. 6
 Plusieurs Etats peuvent accréditer la même personne en qualité de chef de mission
 auprès d’un autre Etat, à moins que l’Etat accréditaire ne s’y oppose.
 Art. 7
-Sous réserve des dispositions des articles 5, 8, 9 et 11, l’Etat accréditant nomme à
-son choix les membres du personnel de la mission. En ce qui concerne les attachés
+Sous réserve des dispositions des art. 5, 8, 9 et 11, l’Etat accréditant nomme à son
+choix les membres du personnel de la mission. En ce qui concerne les attachés
 militaires, navals ou de l’air, l’Etat accréditaire peut exiger que leurs noms lui soient
 soumis à l’avance aux fins d’approbation.
 Art. 8
@@ -163,7 +164,8 @@ parmi les ressortissants de l’Etat accréditaire qu’avec le consentement de 
 qui peut en tout temps le retirer.
 3. L’Etat accréditaire peut se réserver le même droit en ce qui concerne les ressortissants d’un Etat tiers qui ne sont pas également ressortissants de l’Etat accréditant.
 Art. 9
-1. L’Etat accréditaire peut, à tout moment et sans avoir à motiver sa décision, informer l’Etat accréditant que le chef ou tout autre membre du personnel diplomatique de la mission est persona non grata ou que tout autre membre du personnel de la
+1. L’Etat accréditaire peut, à tout moment et sans avoir à motiver sa décision,
+informer l’Etat accréditant que le chef ou tout autre membre du personnel diplomatique de la mission est persona non grata ou que tout autre membre du personnel de la
 mission n’est pas acceptable. L’Etat accréditant rappellera alors la personne en cause
 ou mettra fin à ses fonctions auprès de la mission, selon le cas. Une personne peut
 être déclarée non grata ou non acceptable avant d’arriver sur le territoire de l’Etat
@@ -175,9 +177,9 @@ accréditaire.
 
 Relations diplomatiques
 
-2. Si l’Etat accréditant refuse d’exécuter, ou n’exécute pas dans un délai raisonnable, les obligations qui lui incombent aux termes du paragraphe 1 du présent article,
-l’Etat accréditaire peut refuser de reconnaître à la personne en cause la qualité de
-membre de la mission.
+2. Si l’Etat accréditant refuse d’exécuter, ou n’exécute pas dans un délai raisonnable, les obligations qui lui incombent aux termes du par. 1 du présent article, l’Etat
+accréditaire peut refuser de reconnaître à la personne en cause la qualité de membre
+de la mission.
 Art. 10
 1. Sont notifiés au Ministère des Affaires étrangères de l’Etat accréditaire ou à tel
 autre ministère dont il aura été convenu:
@@ -242,32 +244,37 @@ c.
 Celle des chargés d’affaires accrédités auprès des Ministres des Affaires
 étrangères.
 
-2. Sauf en ce qui touche la préséance et l’étiquette, aucune différence n’est faite entre les chefs de mission en raison de leur classe.
+2. Sauf en ce qui touche la préséance et l’étiquette, aucune différence n’est faite
+entre les chefs de mission en raison de leur classe.
 Art. 15
 Les Etats conviennent de la classe à laquelle doivent appartenir les chefs de leurs
 missions.
 Art. 16
 1. Les chefs de mission prennent rang dans chaque classe suivant la date et l’heure à
-laquelle ils ont assumé leurs fonctions conformément à l’article 13.
+laquelle ils ont assumé leurs fonctions conformément à l’art. 13.
 2. Les modifications apportées aux lettres de créance d’un chef de mission qui
 n’impliquent pas de changements de classe n’affectent pas son rang de préséance.
 3. Le présent article n’affecte pas les usages qui sont ou seraient acceptés par l’Etat
 accréditaire en ce qui concerne la préséance du représentant du Saint-Siège.
 Art. 17
-L’ordre de préséance des membres du personnel diplomatique de la mission est notifié par le chef de mission au Ministère des Affaires étrangères ou à tel autre ministère dont il aura été convenu.
+L’ordre de préséance des membres du personnel diplomatique de la mission est
+notifié par le chef de mission au Ministère des Affaires étrangères ou à tel autre
+ministère dont il aura été convenu.
 Art. 18
 Dans chaque Etat, la procédure à suivre pour la réception des chefs de mission doit
 être uniforme à l’égard de chaque classe.
 Art. 19
 1. Si le poste de chef de la mission est vacant, ou si le chef de la mission est empêché d’exercer ses fonctions, un chargé d’affaires ad interim agit à titre provisoire
 comme chef de la mission. Le nom du chargé d’affaires ad interim sera notifié soit
-par le chef de la mission, soit, au cas où celui-ci est empêché de le faire, par le Mi5
+par le chef de la mission, soit, au cas où celui-ci est empêché de le faire, par le
+5
 
 0.191.01
 
 Relations diplomatiques
 
-nistère des Affaires étrangères de l’Etat accréditant, au Ministère des Affaires étrangères de l’Etat accréditaire ou à tel autre ministère dont il aura été convenu.
+Ministère des Affaires étrangères de l’Etat accréditant, au Ministère des Affaires
+étrangères de l’Etat accréditaire ou à tel autre ministère dont il aura été convenu.
 2. Au cas où aucun membre du personnel diplomatique de la mission n’est présent
 dans l’Etat accréditaire, un membre du personnel administratif et technique peut,
 avec le consentement de l’Etat accréditaire, être désigné par l’Etat accréditant pour
@@ -316,9 +323,11 @@ réglementé pour des raisons de sécurité nationale, l’Etat accréditaire as
 membres de la mission la liberté de déplacement et de circulation sur son territoire.
 Art. 27
 1. L’Etat accréditaire permet et protège la libre communication de la mission pour
-toutes fins officielles. En communiquant avec le gouvernement ainsi qu’avec les autres missions et consulats de l’Etat accréditant, où qu’ils se trouvent, la mission peut
-employer tous les moyens de communication appropriés, y compris les courriers diplomatiques et les messages en code ou en chiffre. Toutefois, la mission ne peut
-installer et utiliser un poste émetteur de radio qu’avec l’assentiment de l’Etat accréditaire.
+toutes fins officielles. En communiquant avec le gouvernement ainsi qu’avec les
+autres missions et consulats de l’Etat accréditant, où qu’ils se trouvent, la mission
+peut employer tous les moyens de communication appropriés, y compris les courriers diplomatiques et les messages en code ou en chiffre. Toutefois, la mission ne
+peut installer et utiliser un poste émetteur de radio qu’avec l’assentiment de l’Etat
+accréditaire.
 2. La correspondance officielle de la mission est inviolable. L’expression «correspondance officielle» s’entend de toute la correspondance relative à la mission et à
 ses fonctions.
 3. La valise diplomatique ne doit être ni ouverte ni retenue.
@@ -328,9 +337,10 @@ qualité et précisant le nombre de colis constituant la valise diplomatique, es
 l’exercice de ses fonctions, protégé par l’Etat accréditaire. Il jouit de l’inviolabilité
 de sa personne et ne peut être soumis à aucune forme d’arrestation ou de détention.
 6. L’Etat accréditant, ou la mission, peut nommer des courriers diplomatiques ad
-hoc. Dans ce cas, les dispositions du paragraphe 5 du présent article seront également applicables, sous réserve que les immunités qui y sont mentionnées cesseront
-de s’appliquer dès que le courrier aura remis au destinataire la valise diplomatique
-dont il a la charge.
+hoc. Dans ce cas, les dispositions du par. 5 du présent article seront également
+applicables, sous réserve que les immunités qui y sont mentionnées cesseront de
+s’appliquer dès que le courrier aura remis au destinataire la valise diplomatique dont
+il a la charge.
 7. La valise diplomatique peut être confiée au commandant d’un aéronef commercial qui doit atterrir à un point d’entrée autorisé. Ce commandant doit être porteur
 d’un document officiel indiquant le nombre de colis constituant la valise, mais il
 n’est pas considéré comme un courrier diplomatique. La mission peut envoyer un de
@@ -353,8 +363,8 @@ lui est dû, et prend toutes mesures appropriées pour empêcher toute atteinte 
 Art. 30
 1. La demeure privée de l’agent diplomatique jouit de la même inviolabilité et de la
 même protection que des locaux de la mission.
-2. Ses documents, sa correspondance et, sous réserve du paragraphe 3 de l’article
-31, ses biens jouissent également de l’inviolabilité.
+2. Ses documents, sa correspondance et, sous réserve du par. 3 de l’art. 31, ses biens
+jouissent également de l’inviolabilité.
 Art. 31
 1. L’agent diplomatique jouit de l’immunité de la juridiction pénale de l’Etat accréditaire. Il jouit également de l’immunité de sa juridiction civile et administrative,
 sauf s’il s’agit:
@@ -373,17 +383,17 @@ titre privé et non pas au nom de l’Etat accréditant;
 c.
 
 D’une action concernant une activité professionnelle ou commerciale, quelle
-qu’elle soit, exercée par l’agent diplomatique dans l’Etat accréditaire en dehors de ses fonctions officielles.
+qu’elle soit, exercée par l’agent diplomatique dans l’Etat accréditaire en
+dehors de ses fonctions officielles.
 
 2. L’agent diplomatique n’est pas obligé de donner son témoignage.
 3. Aucune mesure d’exécution ne peut être prise à l’égard de l’agent diplomatique,
-sauf dans les cas prévus aux alinéas a, b, et c du paragraphe 1 du présent article, et
-pourvu que l’exécution puisse se faire sans qu’il soit porté atteinte à l’inviolabilité
-de sa personne ou de sa demeure.
+sauf dans les cas prévus aux al. a, b, et c du par. 1 du présent article, et pourvu que
+l’exécution puisse se faire sans qu’il soit porté atteinte à l’inviolabilité de sa personne ou de sa demeure.
 4. L’immunité de juridiction d’un agent diplomatique dans l’Etat accréditaire ne
 saurait exempter cet agent de la juridiction de l’Etat accréditant.
 Art. 32
-1. L’Etat accréditant peut renoncer à l’immunité de juridiction des agents diplomatiques et des personnes qui bénéficient de l’immunité en vertu de l’article 37.
+1. L’Etat accréditant peut renoncer à l’immunité de juridiction des agents diplomatiques et des personnes qui bénéficient de l’immunité en vertu de l’art. 37.
 2. La renonciation doit toujours être expresse.
 8
 
@@ -391,14 +401,16 @@ Conv. de Vienne
 
 0.191.01
 
-3. Si un agent diplomatique ou une personne bénéficiant de l’immunité de juridiction en vertu de l’article 37 engage une procédure, il n’est plus recevable à invoquer
+3. Si un agent diplomatique ou une personne bénéficiant de l’immunité de juridiction en vertu de l’art. 37 engage une procédure, il n’est plus recevable à invoquer
 l’immunité de juridiction à l’égard de toute demande reconventionnelle directement
 liée à la demande principale.
-4. La renonciation à l’immunité de juridiction pour un administrative n’est pas censée impliquer la renonciation à l’immunité quant aux mesures d’exécution du jugement, pour lesquelles une renonciation distincte est nécessaire.
+4. La renonciation à l’immunité de juridiction pour une action civile ou administrative n’est pas censée impliquer la renonciation à l’immunité quant aux mesures
+d’exécution du jugement, pour lesquelles une renonciation distincte est nécessaire.
 Art. 33
-1. Sous réserve des dispositions du paragraphe 3 du présent article l’agent diplomatique est, pour ce qui est des services rendus à l’Etat accréditant, exempté des dispositions de sécurité sociale qui peuvent être en vigueur dans l’Etat accréditaire.
-2. L’exemption prévue au paragraphe 1 du présent article s’applique également aux
-domestiques privés qui sont au service exclusif de l’agent diplomatique, à condition:
+1. Sous réserve des dispositions du par. 3 du présent article l’agent diplomatique est,
+pour ce qui est des services rendus à l’Etat accréditant, exempté des dispositions de
+sécurité sociale qui peuvent être en vigueur dans l’Etat accréditaire.
+2. L’exemption prévue au par. 1 du présent article s’applique également aux domestiques privés qui sont au service exclusif de l’agent diplomatique, à condition:
 a.
 
 Qu’ils ne soient pas ressortissants de l’Etat accréditaire ou n’y aient pas leur
@@ -410,10 +422,11 @@ Qu’ils soient soumis aux dispositions de sécurité sociale qui peuvent être 
 vigueur dans l’Etat accréditant ou dans un Etat tiers.
 
 3. L’agent diplomatique qui a à son service des personnes auxquelles l’exemption
-prévue au paragraphe 2 du présent article ne s’applique pas doit observer les obligations que les dispositions de sécurité sociale de l’Etat accréditaire imposent à
-l’employeur.
-4. L’exemption prévue aux paragraphes 1 et 2 du présent article n’exclut pas la participation volontaire au régime de sécurité sociale de l’Etat accréditaire pour autant
-qu’elle est admise par cet Etat.
+prévue au par. 2 du présent article ne s’applique pas doit observer les obligations que
+les dispositions de sécurité sociale de l’Etat accréditaire imposent à l’employeur.
+4. L’exemption prévue aux par. 1 et 2 du présent article n’exclut pas la participation
+volontaire au régime de sécurité sociale de l’Etat accréditaire pour autant qu’elle est
+admise par cet Etat.
 5. Les dispositions du présent article n’affectent pas les accords bilatéraux ou multilatéraux relatifs à la sécurité sociale qui ont été conclus antérieurement et elles
 n’empêchent pas la conclusion ultérieure de tels accords.
 Art. 34
@@ -431,17 +444,18 @@ compte de l’Etat accréditant, aux fins de la mission;
 
 c.
 
-Des droits de succession perçus par l’Etat accréditaire, sous réserve des dispositions du paragraphe 4 de l’article 39;
+Des droits de succession perçus par l’Etat accréditaire, sous réserve des dispositions du par. 4 de l’art. 39;
+
+d.
+
+Des impôts et taxes sur les revenus privés qui ont leur source dans l’Etat
+accréditaire et des impôts sur le capital prélevés sur les investissements effectués dans des entreprises commerciales situées dans l’Etat accréditaire;
 
 9
 
 0.191.01
 
 Relations diplomatiques
-
-d.
-
-Des impôts et taxes sur les revenus privés qui ont leur source dans l’Etat accréditaire et des impôts sur le capital prélevés sur les investissements effectués dans des entreprises commerciales situées dans l’Etat accréditaire;
 
 e.
 
@@ -450,14 +464,15 @@ Des impôts et taxes perçus en rémunération de services particuliers rendus;
 f.
 
 Des droits d’enregistrement, de greffe, d’hypothèque et de timbre en ce qui
-concerne les biens immobiliers, sous réserve des dispositions de l’article 23.
+concerne les biens immobiliers, sous réserve des dispositions de l’art. 23.
 
 Art. 35
 L’Etat accréditaire doit exempter les agents diplomatiques de toute prestation personnelle, de tout service public de quelque nature qu’il soit et des charges militaires
 telles que les réquisitions, contributions et logements militaires.
 Art. 36
 1. Suivant les dispositions législatives et réglementaires qu’il peut adopter, l’Etat
-accréditaire accorde l’entrée et l’exemption de droits de douane, taxes et autres redevances connexes autres que frais d’entreposage, de transport et frais afférents à
+accréditaire accorde l’entrée et l’exemption de droits de douane, taxes et autres
+redevances connexes autres que frais d’entreposage, de transport et frais afférents à
 des services analogues sur:
 a.
 
@@ -468,21 +483,25 @@ b.
 Les objets destinés à l’usage personnel de l’agent diplomatique ou des membres de sa famille qui font partie de son ménage, y compris les effets destinés à son installation.
 
 2. L’agent diplomatique est exempté de l’inspection de son bagage personnel, à
-moins qu’il n’existe des motifs sérieux de croire qu’il contient des objets ne bénéficiant pas des exemptions mentionnées au paragraphe 1 du présent article, ou des
-objets dont l’importation ou l’exportation est interdite par la législation ou soumise
-aux règlements de quarantaine de l’Etat accréditaire. En pareil cas, l’inspection ne
-doit se faire qu’en présence de l’agent diplomatique ou de son représentant autorisé.
+moins qu’il n’existe des motifs sérieux de croire qu’il contient des objets ne bénéficiant pas des exemptions mentionnées au par. 1 du présent article, ou des objets dont
+l’importation ou l’exportation est interdite par la législation ou soumise aux règlements de quarantaine de l’Etat accréditaire. En pareil cas, l’inspection ne doit se
+faire qu’en présence de l’agent diplomatique ou de son représentant autorisé.
 Art. 37
 1. Les membres de la famille de l’agent diplomatique qui font partie de son ménage
-bénéficient des privilèges et immunités mentionnés dans les articles 29 à 36, pourvu
+bénéficient des privilèges et immunités mentionnés dans les art. 29 à 36, pourvu
 qu’ils ne soient pas ressortissants de l’Etat accréditaire.
 2. Les membres du personnel administratif et technique de la mission, ainsi que les
 membres de leurs familles qui font partie de leurs ménages respectifs, bénéficient,
 pourvu qu’ils ne soient pas ressortissants de l’Etat accréditaire ou n’y aient pas leur
-résidence permanente, des privilèges et immunités mentionnés dans les articles 29 à
-35, sauf que l’immunité de la juridiction civile et administrative de l’Etat accréditaire mentionnée au paragraphe 1 de l’article 31 ne s’applique pas aux actes accomplis en dehors de l’exercice de leurs fonctions.
-Ils bénéficient aussi des privilèges mentionnés au paragraphe 1 de l’article 36 pour
-ce qui est des objets importés lors de leur première installation.
+résidence permanente, des privilèges et immunités mentionnés dans les art. 29 à 35,
+sauf que l’immunité de la juridiction civile et administrative de l’Etat accréditaire
+mentionnée au par. 1 de l’art. 31 ne s’applique pas aux actes accomplis en dehors de
+l’exercice de leurs fonctions.
+Ils bénéficient aussi des privilèges mentionnés au par. 1 de l’art. 36 pour ce qui est
+des objets importés lors de leur première installation.
+3. Les membres du personnel de service de la mission qui ne sont pas ressortissants
+de l’Etat accréditaire ou n’y ont pas leur résidence permanente bénéficient de
+l’immunité; pour les actes accomplis dans l’exercice de leurs fonctions, et de
 
 10
 
@@ -490,10 +509,7 @@ Conv. de Vienne
 
 0.191.01
 
-3. Les membres du personnel de service de la mission qui ne sont pas ressortissants
-de l’Etat accréditaire ou n’y ont pas leur résidence permanente bénéficient de
-l’immunité; pour les actes accomplis dans l’exercice de leurs fonctions, et de
-l’exemption des impôts et taxes sur les salaires qu’ils reçoivent du fait de leurs services, ainsi que de l’exemption prévue à l’article 33.
+l’exemption des impôts et taxes sur les salaires qu’ils reçoivent du fait de leurs services, ainsi que de l’exemption prévue à l’art. 33.
 4. Les domestiques privés des membres de la mission qui ne sont pas ressortissants
 de l’Etat accréditaire ou n’y ont pas leur résidence permanente sont exemptés des
 impôts et taxes sur les salaires qu’ils reçoivent du fait de leurs services. A tous autres
@@ -528,29 +544,28 @@ accréditaire ou n’y a pas sa résidence permanente ou d’un membre de sa fam
 fait partie de son ménage, l’Etat accréditaire permet le retrait des biens meubles du
 défunt, à l’exception de ceux qui auront été acquis dans le pays et qui font l’objet
 d’une prohibition d’exportation au moment de son décès. Il ne sera pas prélevé de
+droits de succession sur les biens meubles dont la présence dans l’Etat accréditaire
+était due uniquement à la présence dans cet Etat du défunt en tant que membre de la
+mission ou membre de la famille d’un membre de la mission.
 11
 
 0.191.01
 
 Relations diplomatiques
 
-droits de succession sur les biens meubles dont la présence dans l’Etat accréditaire
-était due uniquement à la présence dans cet Etat du défunt en tant que membre de la
-mission ou membre de la famille d’un membre de la mission.
 Art. 40
 1. Si l’agent diplomatique traverse le territoire ou se trouve sur le territoire d’un Etat
 tiers, qui lui a accordé un visa de passeport au cas où ce visa est requis, pour aller
 assumer ses fonctions ou rejoindre son poste, ou pour rentrer dans son pays, l’Etat
 tiers lui accordera l’inviolabilité et toutes autres immunités nécessaires pour permettre son passage ou son retour. Il fera de même pour les membres de sa famille bénéficiant des privilèges et immunités qui accompagnent l’agent diplomatique ou qui
 voyagent séparément pour le rejoindre ou pour rentrer dans leur pays.
-2. Dans des conditions similaires à celles qui sont prévues au paragraphe 1 du présent article, les Etats tiers ne doivent pas entraver le passage sur leur territoire des
-membres du personnel administratif et technique ou de service de la mission et des
-membres de leur famille.
+2. Dans des conditions similaires à celles qui sont prévues au par. 1 du présent
+article, les Etats tiers ne doivent pas entraver le passage sur leur territoire des membres du personnel administratif et technique ou de service de la mission et des membres de leur famille.
 3. Les Etats tiers accordent à la correspondance et aux autres communications officielles en transit, y compris les messages en code ou en chiffre, la même liberté et
 protection que l’Etat accréditaire. Ils accordent aux courriers diplomatiques, auxquels un visa de passeport a été accordé si ce visa était requis, et aux valises diplomatiques en transit la même inviolabilité et la même protection que l’Etat accréditaire est tenu de leur accorder.
-4. Les obligations des Etats tiers en vertu des paragraphes 1, 2 et 3 du présent article
-s’appliquent également aux personnes respectivement mentionnées dans ces paragraphes, ainsi qu’aux communications officielles et aux valises diplomatiques
-lorsque leur présence sur le territoire de l’Etat tiers est due à la force majeure.
+4. Les obligations des Etats tiers en vertu des par. 1, 2 et 3 du présent article s’appliquent également aux personnes respectivement mentionnées dans ces paragraphes,
+ainsi qu’aux communications officielles et aux valises diplomatiques lorsque leur
+présence sur le territoire de l’Etat tiers est due à la force majeure.
 Art. 41
 1. Sans préjudice de leurs privilèges et immunités, toutes les personnes qui bénéficient de ces privilèges et immunités ont le devoir de respecter les lois et règlements
 de l’Etat accréditaire. Elles ont également le devoir de ne pas s’immiscer dans les
@@ -560,15 +575,14 @@ il aura été convenu.
 3. Les locaux de la mission ne seront pas utilisés d’une manière incompatible avec
 les fonctions de la mission telles qu’elles sont énoncées dans la présente Convention,
 ou dans d’autres règles du droit international général, ou dans les accords particuliers en vigueur entre l’Etat accréditant et l’Etat accréditaire.
+Art. 42
+L’agent diplomatique n’exercera pas dans l’Etat accréditaire une activité professionnelle ou commerciale en vue d’un gain personnel.
 
 12
 
 Conv. de Vienne
 
 0.191.01
-
-Art. 42
-L’agent diplomatique n’exercera pas dans l’Etat accréditaire une activité professionnelle ou commerciale en vue d’un gain personnel.
 
 Art. 43
 Les fonctions d’un agent diplomatique prennent fin notamment:
@@ -579,7 +593,8 @@ de l’agent diplomatique ont pris fin;
 
 b.
 
-Par la notification de l’Etat accréditaire à l’Etat accréditant que, conformément au paragraphe 2 de l’article 9, cet Etat refuse de reconnaître l’agent diplomatique comme membre de la mission.
+Par la notification de l’Etat accréditaire à l’Etat accréditant que, conformément au par. 2 de l’art. 9, cet Etat refuse de reconnaître l’agent diplomatique
+comme membre de la mission.
 
 Art. 44
 L’Etat accréditaire doit, même en cas de conflit armé, accorder des facilités pour
@@ -612,20 +627,18 @@ des intérêts de l’Etat tiers et de ses ressortissants.
 Art. 47
 1. En appliquant les dispositions de la présente Convention, l’Etat accréditaire ne
 fera pas de discrimination entre les Etats.
-
-13
-
-0.191.01
-
-Relations diplomatiques
-
 2. Toutefois, ne seront pas considérés comme discriminatoires:
 a
 
 Le fait pour l’Etat accréditaire d’appliquer restrictivement l’une des dispositions de la présente Convention parce qu’elle est ainsi appliquée à sa mission
 dans l’Etat accréditant;
 
+13
+
+0.191.01
 b.
+
+Relations diplomatiques
 
 Le fait pour des Etats de se faire mutuellement bénéficier, par coutume ou
 par voie d’accord, d’un traitement plus favorable que ne le requièrent les
@@ -644,7 +657,7 @@ La présente Convention sera ratifiée. Les instruments de ratification seront d
 auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 50
 La présente Convention restera ouverte à l’adhésion de tout Etat appartenant à l’une
-des quatre catégories mentionnées à l’article 48. Les instruments d’adhésion seront
+des quatre catégories mentionnées à l’art. 48. Les instruments d’adhésion seront
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 51
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
@@ -654,31 +667,33 @@ du vingt-deuxième instrument de ratification ou d’adhésion, la Convention en
 en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 Art. 52
 Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats
-appartenant à l’une des quatre catégories mentionnées à l’article 48:
-a.
+appartenant à l’une des quatre catégories mentionnées à l’art. 48:
 
 3
 
 14
 
+a.
+
 Les signatures apposées à la présente Convention et le dépôt des instruments
-de ratification ou d’adhésion, conformément aux articles 48, 49 et 50
+de ratification ou d’adhésion, conformément aux art. 48, 49 et 50
+
+b.
+
+La date à laquelle la présente Convention entrera en vigueur, conformément
+à l’art. 51.
+
 RS 0.193.501
 
 Conv. de Vienne
 
-b.
-
 0.191.01
-
-La date à laquelle la présente Convention entrera en vigueur, conformément
-à l’art. 51.
 
 Art. 53
 L’original de la présente Convention, dont les textes anglais, chinois, espagnol,
 français et russe font également foi, sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
-les Etats appartenants à l’une des quatre catégories mentionnées à l’article 48.
+les Etats appartenants à l’une des quatre catégories mentionnées à l’art. 48.
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 (Suivent les signatures)
@@ -689,7 +704,7 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 Relations diplomatiques
 
-Champ d’application le 27 septembre 20064
+Champ d’application le 26 mai 20094
 Etats parties
 
 Ratification
@@ -735,6 +750,7 @@ Chine*
 Chine (Taiwan)
 Chypre
 Colombie
+Comores
 
 6 octobre
 21 août
@@ -774,6 +790,7 @@ Colombie
 19 décembre
 10 septembre
 5 avril
+27 septembre
 
 4
 
@@ -819,6 +836,7 @@ Entrée en vigueur
 1969
 1968 A
 1973
+2004 A
 
 5 novembre
 20 septembre
@@ -858,9 +876,7 @@ Entrée en vigueur
 18 janvier
 10 octobre
 5 mai
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+27 octobre
 
 1965
 1989
@@ -900,6 +916,10 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 1970
 1968
 1973
+2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.191.01
 
@@ -912,7 +932,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
@@ -956,8 +975,8 @@ Iraq*
 Irlande**
 Islande
 Israël
+Italie
 
-27 septembre
 11 mars
 19 juillet
 29 octobre
@@ -1001,10 +1020,10 @@ Israël
 10 mai
 18 mai
 11 août
+25 juin
 
 Entrée en vigueur
 
-2004 A
 1963 A
 1965
 1980 A
@@ -1048,8 +1067,8 @@ Entrée en vigueur
 1967
 1971 A
 1970
+1969
 
-27 octobre
 24 avril
 18 août
 28 novembre
@@ -1093,8 +1112,8 @@ Entrée en vigueur
 9 juin
 17 juin
 10 septembre
+25 juillet
 
-2004
 1964
 1965
 1980
@@ -1138,6 +1157,7 @@ Entrée en vigueur
 1967
 1971
 1970
+1969
 17
 
 0.191.01
@@ -1151,7 +1171,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Italie
 Jamaïque
 Japon* **
 Jordanie
@@ -1173,6 +1192,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte* **
 Maroc*
@@ -1184,6 +1204,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie* **
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -1194,9 +1215,7 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande**
-Oman
 
-25 juin
 5 juin
 8 juin
 29 juillet
@@ -1218,6 +1237,7 @@ Oman
 31 juillet
 9 novembre
 19 mai
+2 octobre
 28 mars
 7 mars
 19 juin
@@ -1229,6 +1249,7 @@ Oman
 26 janvier
 4 octobre
 5 janvier
+23 octobre
 18 novembre
 7 mars
 14 septembre
@@ -1239,13 +1260,11 @@ Oman
 19 juin
 24 octobre
 23 septembre
-31 mai
 
 18
 
 Entrée en vigueur
 
-1969
 1963 A
 1964
 1971 A
@@ -1267,6 +1286,7 @@ Entrée en vigueur
 1963 A
 1965 A
 1965 A
+2007 A
 1968 A
 1967 S
 1968 A
@@ -1278,6 +1298,7 @@ Entrée en vigueur
 1993 A
 2005 A
 1967 A
+2006 S
 1981 A
 1980 A
 1992 A
@@ -1288,9 +1309,7 @@ Entrée en vigueur
 1967
 1967
 1970
-1974 A
 
-25 juillet
 24 avril
 8 juillet
 28 août
@@ -1308,10 +1327,11 @@ Entrée en vigueur
 7 juin
 14 février
 16 septembre
-8 septembre
+17 novembre
 24 avril
 9 décembre
 18 juin
+1er novembre
 27 avril
 1er octobre
 19 juillet
@@ -1323,6 +1343,7 @@ Entrée en vigueur
 25 février
 3 novembre
 4 février
+3 juin
 18 décembre
 6 avril
 14 octobre
@@ -1333,9 +1354,7 @@ Entrée en vigueur
 19 juillet
 23 novembre
 23 octobre
-30 juin
 
-1969
 1964
 1964
 1971
@@ -1357,6 +1376,7 @@ Entrée en vigueur
 1964
 1965
 1965
+2007
 1968
 1964
 1968
@@ -1368,6 +1388,7 @@ Entrée en vigueur
 1993
 2005
 1967
+2006
 1981
 1980
 1992
@@ -1378,7 +1399,6 @@ Entrée en vigueur
 1967
 1967
 1970
-1974
 
 0.191.01
 
@@ -1391,96 +1411,99 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Oman
 Ouganda
-15 avril
 Ouzbékistan
-2 mars
 Pakistan
-29 mars
 Panama
-4 décembre
 Papouasie-Nouvelle-Guinée
-4 décembre
 Paraguay
-23 décembre
 Pays-Bas* **
-7 septembre
 Pérou
-18 décembre
 Philippines
-15 novembre
 Pologne**
-19 avril
 Portugal
-11 septembre
 Qatar*
-6 juin
 République centrafricaine
-19 mars
 République dominicaine
-14 janvier
 République tchèque
-22 février
 Roumanie
-15 novembre
-1er septembre
 Royaume-Uni**
 Russie**
-25 mars
 Rwanda
-15 avril
 Sainte-Lucie
-27 août
 Saint-Marin
-8 septembre
 Saint-Siège
-17 avril
-Saint-Vincent-et-les Grenadines 27 avril
+Saint-Vincent-et-les Grenadines
 Samoa
-26 octobre
 Sao Tomé-et-Principe
-3 mai
 Sénégal
-12 octobre
 Serbie
-12 mars
 Seychelles
-29 mai
 Sierra Leone
-13 août
 Singapour
-1er avril
 Slovaquie
-28 mai
 Slovénie
-6 juillet
 Somalie
-29 mars
 Soudan*
-13 avril
 Sri Lanka
-2 juin
 Suède
-21 mars
 Suisse
-30 octobre
 Suriname
-28 octobre
 Swaziland
-25 avril
 Syrie*
-4 août
 Tadjikistan
-6 mai
 Tanzanie**
-5 novembre
 Tchad
+
+31 mai
+15 avril
+2 mars
+29 mars
+4 décembre
+4 décembre
+23 décembre
+7 septembre
+18 décembre
+15 novembre
+19 avril
+11 septembre
+6 juin
+19 mars
+14 janvier
+22 février
+15 novembre
+1er septembre
+25 mars
+15 avril
+27 août
+8 septembre
+17 avril
+27 avril
+26 octobre
+3 mai
+12 octobre
+12 mars
+29 mai
+13 août
+1er avril
+28 mai
+6 juillet
+29 mars
+13 avril
+2 juin
+21 mars
+30 octobre
+28 octobre
+25 avril
+4 août
+6 mai
+5 novembre
 3 novembre
-Thaïlande**
-23 janvier
 
 Entrée en vigueur
 
+1974 A
 1965 A
 1992 A
 1962
@@ -1524,8 +1547,8 @@ Entrée en vigueur
 1996 A
 1962
 1977 A
-1985
 
+30 juin
 15 mai
 1er avril
 24 avril
@@ -1569,8 +1592,8 @@ Entrée en vigueur
 5 juin
 24 avril
 3 décembre
-22 février
 
+1974
 1965
 1992
 1964
@@ -1614,7 +1637,6 @@ Entrée en vigueur
 1996
 1964
 1977
-1985
 19
 
 0.191.01
@@ -1628,6 +1650,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Thaïlande**
 Timor-Leste
 Togo
 Tonga**
@@ -1644,6 +1667,7 @@ Yémen
 Zambie
 Zimbabwe
 
+23 janvier
 30 janvier
 27 novembre
 31 janvier
@@ -1667,6 +1691,7 @@ Zimbabwe
 
 Entrée en vigueur
 
+1985
 2004 A
 1970 A
 1973 S
@@ -1683,6 +1708,7 @@ Entrée en vigueur
 1975 S
 1991 A
 
+22 février
 29 février
 27 décembre
 4 juin
@@ -1699,6 +1725,7 @@ Entrée en vigueur
 24 octobre
 12 juin
 
+1985
 2004
 1970
 1970
