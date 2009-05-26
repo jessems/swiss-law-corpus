@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2008-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20080611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20080611-fr-pdf-a.pdf"
+version: "2009-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20090527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20090527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 21 octobre 2008)
+(Etat le 19 novembre 2009)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -121,9 +121,9 @@ explosives devenues des restes explosifs de guerre, elle fournit, après la cess
 des hostilités actives et si faire se peut, entre autres, une assistance technique, financière, matérielle ou en personnel, afin de faciliter le marquage et l’enlèvement, le
 retrait ou la destruction de ces restes explosifs de guerre; cette assistance peut être
 fournie par la voie bilatérale ou par le truchement de tiers dont conviennent les
-parties et qui peuvent être, entre autres, des organismes des Nations Unies ou d’autres organisations compétentes.
-2. Après la cessation des hostilités actives et dès que faisable, chaque Haute Partie
-contractante, de même que chaque partie à un conflit armé, marque et enlève, retire
+parties et qui peuvent être, entre autres, des organismes des Nations Unies ou
+d’autres organisations compétentes.
+
 5
 
 2
@@ -134,6 +134,8 @@ Restes explosifs de guerre - Prot. V
 
 0.515.091.4
 
+2. Après la cessation des hostilités actives et dès que faisable, chaque Haute Partie
+contractante, de même que chaque partie à un conflit armé, marque et enlève, retire
 ou détruit les restes explosifs de guerre dans les territoires affectés par ces restes
 explosifs et sous son contrôle. Les opérations d’enlèvement, de retrait ou de destruction sont menées à titre prioritaire dans les zones affectées par des restes explosifs de
 guerre dont on estime, conformément au par. 3 du présent article, qu’ils présentent
@@ -164,7 +166,8 @@ compris les Normes internationales de l’action antimines (International Mine A
 Standards).
 5. Les Hautes Parties contractantes coopèrent, s’il y a lieu, tant entre elles qu’avec
 d’autres Etats, des organisations régionales et internationales compétentes et des
-organisations non gouvernementales, en vue de l’octroi, entre autres, d’une assistance technique, financière, matérielle et en personnel, y compris, si les circonstances s’y prêtent, l’organisation d’opérations conjointes nécessaires pour appliquer les
+organisations non gouvernementales, en vue de l’octroi, entre autres, d’une assistance technique, financière, matérielle et en personnel, y compris, si les circonstances
+s’y prêtent, l’organisation d’opérations conjointes nécessaires pour appliquer les
 dispositions du présent article.
 Art. 4
 
@@ -179,14 +182,14 @@ sous réserve de leurs intérêts légitimes en matière de sécurité, les Haut
 contractantes et les parties à un conflit armé qui ont employé ou abandonné des
 munitions explosives dont il est possible qu’elles soient devenues des restes explosifs de guerre fournissent de tels renseignements à la partie ou aux parties qui
 contrôlent la zone affectée, par la voie bilatérale ou par le truchement de tiers dont
-conviennent les parties et qui peuvent être, entre autres, des organismes des Nations
-Unies, ou, sur demande, à d’autres organisations compétentes dont la partie fournis3
+3
 
 0.515.091.4
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-sant les renseignements a acquis la certitude qu’elles mènent ou vont mener une
+conviennent les parties et qui peuvent être, entre autres, des organismes des Nations
+Unies, ou, sur demande, à d’autres organisations compétentes dont la partie fournissant les renseignements a acquis la certitude qu’elles mènent ou vont mener une
 action de sensibilisation aux risques inhérents aux restes explosifs de guerre et des
 opérations de marquage et d’enlèvement, de retrait ou de destruction de tels restes
 dans la zone affectée.
@@ -230,19 +233,19 @@ organisation ou mission opère ou va opérer.
 2. Les dispositions du présent article s’appliquent sans préjudice du droit international humanitaire en vigueur ou d’autres instruments internationaux applicables ou
 encore de décisions du Conseil de sécurité de l’Organisation des Nations Unies
 visant à assurer un plus haut niveau de protection.
-Art. 7
-
-Assistance en ce qui concerne les restes explosifs de guerre existants
-
-1. Chaque Haute Partie contractante a le droit de solliciter et de recevoir une assistance, s’il y a lieu, d’autres Hautes Parties contractantes, d’Etats qui ne sont pas
-parties au présent Protocole, ainsi que d’institutions et organisations internationales
 
 4
 
 Restes explosifs de guerre - Prot. V
 
+Art. 7
+
 0.515.091.4
 
+Assistance en ce qui concerne les restes explosifs de guerre existants
+
+1. Chaque Haute Partie contractante a le droit de solliciter et de recevoir une assistance, s’il y a lieu, d’autres Hautes Parties contractantes, d’Etats qui ne sont pas
+parties au présent Protocole, ainsi que d’institutions et organisations internationales
 compétentes pour le règlement des problèmes posés par les restes explosifs de
 guerre existants.
 2. Chaque Haute Partie contractante qui est en mesure de le faire fournit, en fonction de ce qui est nécessaire et de ce qui est faisable, une assistance afin de régler
@@ -274,10 +277,6 @@ présent Protocole. Les Hautes Parties contractantes s’engagent à faciliter d
 échanges conformément à leur législation nationale et n’imposent pas de restrictions
 indues à la fourniture, à des fins humanitaires, d’équipements d’enlèvement et des
 renseignements techniques correspondants.
-5. Chaque Haute Partie contractante s’engage à fournir aux bases de données sur
-l’action antimines établies dans le cadre des organismes des Nations Unies des
-informations concernant en particulier les différents moyens et techniques d’enlèvement des restes explosifs de guerre ainsi que des listes d’experts, d’organismes
-spécialisés ou de points de contact nationaux chargés de l’enlèvement des restes
 
 5
 
@@ -285,6 +284,10 @@ spécialisés ou de points de contact nationaux chargés de l’enlèvement des 
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+5. Chaque Haute Partie contractante s’engage à fournir aux bases de données sur
+l’action antimines établies dans le cadre des organismes des Nations Unies des
+informations concernant en particulier les différents moyens et techniques d’enlèvement des restes explosifs de guerre ainsi que des listes d’experts, d’organismes
+spécialisés ou de points de contact nationaux chargés de l’enlèvement des restes
 explosifs de guerre, et, à son gré, des renseignements techniques sur les catégories
 de munitions explosives concernées.
 6. Les Hautes Parties contractantes peuvent adresser des demandes d’assistance,
@@ -321,6 +324,9 @@ elles pour toutes questions concernant le fonctionnement du présent Protocole. 
 cette fin, une conférence des Hautes Parties contractantes est tenue si une majorité
 d’au moins 18 Hautes Parties contractantes en sont convenues.
 2. Entre autres, les conférences des Hautes Parties contractantes:
+
+6
+
 a)
 
 Examinent l’état et le fonctionnement du présent Protocole;
@@ -330,20 +336,18 @@ b)
 Examinent des questions concernant l’application nationale du présent Protocole, y compris la présentation ou la mise à jour de rapports nationaux
 annuels;
 
+Restes explosifs de guerre - Prot. V
+
 c)
+
+0.515.091.4
 
 Préparent les conférences d’examen.
 
 3. Les coûts de chaque conférence sont couverts par les Hautes Parties contractantes
 et les Etats qui participent aux travaux de la conférence sans être parties au Protocole, selon le barème des quotes-parts de l’Organisation des Nations Unies, dûment
 ajusté.
-6
-
-Restes explosifs de guerre - Prot. V
-
 Art. 11
-
-0.515.091.4
 
 Respect des dispositions
 
@@ -603,7 +607,7 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre - Prot. V
 
-Champ d’application le 21 octobre 20086
+Champ d’application le 19 novembre 20096
 Etats parties
 
 Ratification
@@ -612,85 +616,85 @@ Albanie
 Allemagne
 Australie
 Autriche
+Bélarus
 Bosnie et Herzégovine
 Bulgarie
+Canada
 Corée (Sud)
+Costa Rica
 Croatie
 Danemark
 El Salvador
+Emirats arabes unis
+Equateur
 Espagne
 Estonie
+Etats-Unis*
 Finlande
 France
+Géorgie
 Guatemala
+Guinée-Bissau
 Hongrie
 Inde
 Irlande
+Islande
+Jamaïque
 Libéria
 Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
 Madagascar
+Mali
 Malte
 Moldova
 Nicaragua
 Norvège
 Nouvelle-Zélande
 Tokelau
-Pays-Basa
-Portugal
-République tchèque
-Roumanie
-Saint-Siège*
-Sierra Leone
-Slovaquie
-Slovénie
-Suède
-Suisse
-Tadjikistan
 
 12 mai
 3 mars
 4 janvier
 1er octobre
+29 septembre
 28 novembre
 7 novembre
+19 mai
 23 janvier
+27 avril
 7 février
 28 juin
 23 mars
+26 février
+10 mars
 9 février
 18 décembre
+21 janvier
 23 mars
 31 octobre
+22 décembre
 28 février
+6 août
 13 novembre
 18 mai
 8 novembre
+22 août
+25 septembre
 16 septembre
 12 mai
 29 septembre
 13 juin
 19 mars
 14 mars
+24 avril
 22 septembre
 21 avril
 15 septembre
 8 décembre
 2 octobre
 2 octobre
-18 juillet
-22 février
-6 juin
-29 janvier
-13 décembre
-30 septembre
-23 mars
-22 février
-2 juin
-12 mai
-18 mai
 
 6
 
@@ -700,127 +704,127 @@ Entrée en vigueur
 2005
 2007
 2007
+2008
 2007
 2005
+2009
 2008
+2009
 2005
 2005
 2006
+2009
+2009
 2007
 2006
+2009
 2005
 2006
+2008
+2008
 2008
 2006
 2005
 2006
+2008
+2008
 2005
 2006
 2004
 2005
 2007
 2008
+2009
 2006
 2008
 2005
 2005
 2007
 2007
-2005
-2008
-2006
-2008
-2005
-2004
-2006
-2007
-2004
-2006
-2006
 
 12 novembre
 12 novembre
 4 juillet
 1er avril
+29 mars
 28 mai
 12 novembre
+19 novembre
 23 juillet
+27 octobre
 12 novembre
 12 novembre
 12 novembre
+26 août
+10 septembre
 9 août
 18 juin
+21 juillet
 12 novembre
 30 avril
+22 juin
 28 août
+6 février
 13 mai
 12 novembre
 8 mai
+22 février
+25 mars
 12 novembre
 12 novembre
 12 novembre
 12 novembre
 19 septembre
 14 septembre
+24 octobre
 22 mars
 21 octobre
 12 novembre
 12 novembre
 2 avril
 2 avril
-12 novembre
-22 août
-6 décembre
-29 juillet
-12 novembre
-12 novembre
-12 novembre
-22 août
-12 novembre
-12 novembre
-18 novembre
 
 2006
 2006
 2007
 2008
+2009
 2008
 2006
+2009
 2008
+2009
+2006
+2006
+2006
+2009
+2009
+2007
+2007
+2009
+2006
+2007
+2009
+2008
+2009
+2007
+2006
+2007
+2009
+2009
+2006
 2006
 2006
 2006
 2007
-2007
-2006
-2007
 2008
-2007
-2006
-2007
-2006
-2006
-2006
-2006
-2007
-2008
+2009
 2007
 2008
 2006
 2006
 2008
 2008
-2006
-2008
-2006
-2008
-2006
-2006
-2006
-2007
-2006
-2006
-2006
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -835,10 +839,40 @@ Etats parties
 
 Ratification
 
+Pakistan
+Paraguay
+Pays-Basa
+Portugal
+République tchèque
+Roumanie
+Russie
+Saint-Siège*
+Sénégal
+Sierra Leone
+Slovaquie
+Slovénie
+Suède
+Suisse
+Tadjikistan
 Tunisie
 Ukraine
 Uruguay
 
+3 février
+3 décembre
+18 juillet
+22 février
+6 juin
+29 janvier
+21 juillet
+13 décembre
+6 novembre
+30 septembre
+23 mars
+22 février
+2 juin
+12 mai
+18 mai
 7 mars
 17 mai
 7 août
@@ -851,13 +885,61 @@ a
 
 Entrée en vigueur
 
+2009
+2008
+2005
+2008
+2006
+2008
+2008
+2005
+2008
+2004
+2006
+2007
+2004
+2006
+2006
 2008
 2005
 2007
 
-7 septembre 2008
-12 novembre 2006
+3 août
+3 juin
+12 novembre
+22 août
+6 décembre
+29 juillet
+21 janvier
+12 novembre
+6 mai
+12 novembre
+12 novembre
+22 août
+12 novembre
+12 novembre
+18 novembre
+7 septembre
+12 novembre
 7 février
+
+2009
+2009
+2006
+2008
+2006
+2008
+2009
+2006
+2009
+2006
+2006
+2007
+2006
+2006
+2006
+2008
+2006
 2008
 
 Réserves et déclarations.

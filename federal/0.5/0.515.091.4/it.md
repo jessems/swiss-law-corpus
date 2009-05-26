@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2008-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20080611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20080611-it-pdf-a.pdf"
+version: "2009-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20090527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20090527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 21 ottobre 2008)
+(Stato 19 novembre 2009)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -403,12 +403,12 @@ nota o probabile;
 nelle zone fatte bersaglio;
 3) metodo d’identificazione delle munizioni esplosive, compresi il
 colore, le dimensioni e la forma, nonché altre caratteristiche pertinenti;
+4) metodo di eliminazione senza pericolo per le munizioni esplosive.
 
 Residuati bellici esplosivi. Prot. V
 
 0.515.091.4
 
-4) metodo di eliminazione senza pericolo per le munizioni esplosive.
 Le informazioni comunicate concernenti le munizioni esplosive abbandonate dovrebbero riguardare i punti seguenti:
 5) ubicazione delle munizioni esplosive abbandonate;
 6) numero approssimativo di munizioni esplosive abbandonate in ciascun sito specifico;
@@ -448,6 +448,7 @@ destinati a facilitare lo scambio d’informazioni tra le collettività interess
 poteri pubblici e le organizzazioni umanitarie in modo tale che queste collettività siano informate dei pericoli rappresentati dai residuati bellici esplosivi.
 I programmi di sensibilizzazione ai rischi riguardano generalmente attività a
 lungo termine.
+
 9
 
 0.515.091.4
@@ -598,7 +599,7 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d’applicazione il 21 ottobre 20077
+Campo d'applicazione il 19 novembre 20097
 Stati partecipanti
 
 Ratifica
@@ -606,26 +607,36 @@ Ratifica
 Albania
 Australia
 Austria
-Bosnia ed Erzegovina
+Belarus
+Bosnia e Erzegovina
 Bulgaria
+Canada
 Ceca, Repubblica
 Corea (Sud)
+Costa Rica
 Croazia
 Danimarca
+Ecuador
 El Salvador
+Emirati Arabi Uniti
 Estonia
 Finlandia
 Francia
+Georgia
 Germania
+Giamaica
 Guatemala
+Guinea-Bissau
 India
 Irlanda
+Islanda
 Liberia
 Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Madagascar
+Mali
 Malta
 Moldova
 Nicaragua
@@ -633,41 +644,41 @@ Norvegia
 Nuova Zelanda
 Tokelau
 Paesi Bassia
-Portogallo
-Romania
-Santa Sede*
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Tagikistan
-Tunisia
+Pakistan
 
 12 maggio
 4 gennaio
 1° ottobre
+29 settembre
 28 novembre
 7 novembre
+19 maggio
 6 giugno
 23 gennaio
+27 aprile
 7 febbraio
 28 giugno
+10 marzo
 23 marzo
+26 febbraio
 18 dicembre
 23 marzo
 31 ottobre
+22 dicembre
 3 marzo
+25 settembre
 28 febbraio
+6 agosto
 18 maggio
 8 novembre
+22 agosto
 16 settembre
 12 maggio
 29 settembre
 13 giugno
 19 marzo
 14 marzo
+24 aprile
 22 settembre
 21 aprile
 15 settembre
@@ -675,17 +686,7 @@ Tunisia
 2 ottobre
 2 ottobre
 18 luglio
-22 febbraio
-29 gennaio
-13 dicembre
-30 settembre
-23 marzo
-22 febbraio
-9 febbraio
-2 giugno
-12 maggio
-18 maggio
-7 marzo
+3 febbraio
 
 7
 
@@ -694,26 +695,36 @@ Entrata in vigore
 2006
 2007
 2007
+2008
 2007
 2005
+2009
+2006
+2008
+2009
+2005
+2005
+2009
+2006
+2009
+2006
+2005
 2006
 2008
 2005
-2005
-2006
-2006
-2005
-2006
-2005
+2008
+2008
 2008
 2005
 2006
+2008
 2005
 2006
 2004
 2005
 2007
 2008
+2009
 2006
 2008
 2005
@@ -721,41 +732,41 @@ Entrata in vigore
 2007
 2007
 2005
-2008
-2008
-2005
-2004
-2006
-2007
-2007
-2004
-2006
-2006
-2008
+2009
 
 12 novembre
 4 luglio
 1° aprile
+29 marzo
 28 maggio
 12 novembre
+19 novembre
 6 dicembre
 23 luglio
+27 ottobre
 12 novembre
 12 novembre
+10 settembre
 12 novembre
+26 agosto
 18 giugno
 12 novembre
 30 aprile
+22 giugno
 12 novembre
+25 marzo
 28 agosto
+6 febbraio
 12 novembre
 8 maggio
+22 febbraio
 12 novembre
 12 novembre
 12 novembre
 12 novembre
 19 settembre
 14 settembre
+24 ottobre
 22 marzo
 21 ottobre
 12 novembre
@@ -763,41 +774,41 @@ Entrata in vigore
 2 aprile
 2 aprile
 12 novembre
-22 agosto
-29 luglio
-12 novembre
-12 novembre
-12 novembre
-22 agosto
-9 agosto
-12 novembre
-12 novembre
-18 novembre
-7 settembre
+3 agosto
 
 2006
 2007
 2008
+2009
 2008
 2006
+2009
 2006
 2008
+2009
+2006
+2006
+2009
+2006
+2009
+2007
+2006
+2007
+2009
+2006
+2009
+2008
+2009
+2006
+2007
+2009
+2006
 2006
 2006
 2006
 2007
-2006
-2007
-2006
 2008
-2006
-2007
-2006
-2006
-2006
-2006
-2007
-2008
+2009
 2007
 2008
 2006
@@ -805,17 +816,7 @@ Entrata in vigore
 2008
 2008
 2006
-2008
-2008
-2006
-2006
-2006
-2007
-2007
-2006
-2006
-2006
-2008
+2009
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -830,10 +831,40 @@ Stati partecipanti
 
 Ratifica
 
+Paraguay
+Portogallo
+Romania
+Russia
+Santa Sede*
+Senegal
+Sierra Leone
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti*
+Svezia
+Svizzera
+Tagikistan
+Tunisia
 Ucraina
 Ungheria
 Uruguay
 
+3 dicembre
+22 febbraio
+29 gennaio
+21 luglio
+13 dicembre
+6 novembre
+30 settembre
+23 marzo
+22 febbraio
+9 febbraio
+21 gennaio
+2 giugno
+12 maggio
+18 maggio
+7 marzo
 17 maggio
 13 novembre
 7 agosto
@@ -846,14 +877,59 @@ a
 
 Entrata in vigore
 
+2008
+2008
+2008
+2008
+2005
+2008
+2004
+2006
+2007
+2007
+2009
+2004
+2006
+2006
+2008
 2005
 2006
 2007
 
+3 giugno
+22 agosto
+29 luglio
+21 gennaio
+12 novembre
+6 maggio
+12 novembre
+12 novembre
+22 agosto
+9 agosto
+21 luglio
+12 novembre
+12 novembre
+18 novembre
+7 settembre
 12 novembre
 13 maggio
 7 febbraio
 
+2009
+2008
+2008
+2009
+2006
+2009
+2006
+2006
+2007
+2007
+2009
+2006
+2006
+2006
+2008
 2006
 2007
 2008
