@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convention du 28 janvier 1981 pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel"
 lang: "fr"
-version: "2006-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20060508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20060508-fr-pdf-a.pdf"
+version: "2009-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20090527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20090527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,18 +22,18 @@ Approuvée par l’Assemblée fédérale le 5 juin 19971
 Instrument de ratification déposé par la Suisse le 2 octobre 1997
 Entrée en vigueur pour la Suisse le 1er février 1998
 
-(Etat le 6 juin 2006)
+(Etat le 27 mai 2009)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres, dans le respect notamment de la prééminence du droit ainsi que
-des droits de l’homme et des libertés fondamentales;
+des droits de l’homme et des libertés fondamentales,
 considérant qu’il est souhaitable d’étendre la protection des droits et des libertés
 fondamentales de chacun, notamment le droit au respect de la vie privée, eu égard à
-l’intensification de la circulation à travers les frontières des données à caractère personnel faisant l’objet de traitements automatisés;
+l’intensification de la circulation à travers les frontières des données à caractère personnel faisant l’objet de traitements automatisés,
 réaffirmant en même temps leur engagement en faveur de la liberté d’information
-sans considération de frontières;
+sans considération de frontières,
 reconnaissant la nécessité de concilier les valeurs fondamentales du respect de la vie
 privée et de la libre circulation de l’information entre les peuples,
 sont convenus de ce qui suit:
@@ -76,9 +76,8 @@ d’un traitement automatisé;
 
 c.
 
-«traitement automatisé» s’entend des opérations suivantes effectuées en
-totalité ou en partie à l’aide de procédés automatisés: enregistrement des
-données, application à ces données d’opérations logiques et/ou arithmétiques, leur modification, effacement, extraction ou diffusion;
+«traitement automatisé» s’entend des opérations suivantes effectuées en totalité ou en partie à l’aide de procédés automatisés: enregistrement des données, application à ces données d’opérations logiques et/ou arithmétiques,
+leur modification, effacement, extraction ou diffusion;
 
 d.
 
@@ -215,8 +214,7 @@ b.
 
 obtenir à des intervalles raisonnables et sans délais ou frais excessifs la
 confirmation de l’existence ou non dans le fichier automatisé, de données à
-caractère personnel la concernant ainsi que la communication de ces
-données sous une forme intelligible;
+caractère personnel la concernant ainsi que la communication de ces données sous une forme intelligible;
 
 c.
 
@@ -346,9 +344,6 @@ pour l’exercice des droits prévus par son droit interne donnant effet aux pri
 faculté de présenter sa demande par l’intermédiaire de l’autorité désignée par cette
 Partie.
 3. La demande d’assistance doit contenir toutes les indications nécessaires concernant notamment:
-
-6
-
 a.
 
 le nom, l’adresse et tous autres éléments pertinents d’identification concernant le requérant;
@@ -362,17 +357,20 @@ c.
 
 le but de la demande.
 
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
 Art. 15
-
-0.235.1
 
 Garanties concernant l’assistance fournie par les autorités désignées
 
 1. Une autorité désignée par une Partie qui a reçu des informations d’une autorité
 désignée par une autre Partie, soit à l’appui d’une demande d’assistance, soit en réponse à une demande d’assistance qu’elle a formulée elle-même, ne pourra faire
+
+6
+
+Protection des personnes à l'égard du traitement automatisé des données
+à caractère personnel
+
+0.235.1
+
 usage de ces informations à des fins autres que celles spécifiées dans la demande
 d’assistance.
 2. Chaque Partie veillera à ce que les personnes appartenant ou agissant au nom de
@@ -396,9 +394,7 @@ la demande n’est pas conforme aux dispositions de la présente Convention;
 
 c.
 
-l’exécution de la demande serait incompatible avec la souveraineté, la sécurité ou l’ordre public de la Partie qui l’a désignée, ou avec les droits et
-libertés fondamentales des personnes relevant de la juridiction de cette
-Partie.
+l’exécution de la demande serait incompatible avec la souveraineté, la sécurité ou l’ordre public de la Partie qui l’a désignée, ou avec les droits et libertés fondamentales des personnes relevant de la juridiction de cette Partie.
 
 Art. 17
 
@@ -414,18 +410,19 @@ autres que ceux exigibles des personnes résidant sur le territoire de cette Par
 3. Les autres modalités relatives à l’assistance concernant notamment les formes et
 procédures ainsi que les langues à utiliser seront établies directement entre les Parties concernées.
 
-7
-
-0.235.1
-
-Protection des données
-
 Chapitre V Comité consultatif
 Art. 18
 
 Composition du Comité
 
 1. Un Comité consultatif est constitué après l’entrée en vigueur de la présente Convention.
+
+7
+
+0.235.1
+
+Protection des données
+
 2. Toute Partie désigne un représentant et un suppléant à ce Comité. Tout Etat
 membre du Conseil de l’Europe qui n’est pas Partie à la Convention a le droit de se
 faire représenter au Comité par un observateur.
@@ -472,13 +469,6 @@ de la Convention.
 4. Sous réserve des dispositions de la présente Convention, le Comité consultatif
 établit son règlement intérieur.
 
-8
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
 Chapitre VI Amendements
 Art. 21
 
@@ -486,6 +476,14 @@ Amendements
 
 1. Des amendements à la présente Convention peuvent être proposés par une Partie,
 par le Comité des Ministres du Conseil de l’Europe ou par le Comité consultatif
+
+8
+
+Protection des personnes à l'égard du traitement automatisé des données
+à caractère personnel
+
+0.235.1
+
 2. Toute proposition d’amendement est communiquée par le Secrétaire général du
 Conseil de l’Europe aux Etat membres du Conseil de l’Europe et à chaque Etat non
 membre qui a adhéré ou a été invité à adhérer à la présente Convention conformément aux dispositions de l’art. 23.
@@ -496,16 +494,17 @@ sur l’amendement proposé.
 le Comité consultatif et peut approuver l’amendement.
 5. Le texte de tout amendement approuvé par le Comité des Ministres conformément au par. 4 du présent article est transmis aux Parties pour acceptation.
 6. Tout amendement approuvé conformément au par. 4 du présent article entrera en
-vigueur le trentième jour après que toutes les Partie auront informé le Secrétaire général qu’elles l’ont accepté.
+vigueur le trentième jour après que toutes les Partie auront informé le Secrétaire
+général qu’elles l’ont accepté.
 
-Chapitre VII Clauses finales
+Chapitre VII
 Art. 22
 
+Clauses finales
 Entrée en vigueur
 
 1. La présente Convention est ouverte à la signature des Etats membres du Conseil
-de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les
-instruments de ratification, d’acceptation ou d’approbation seront déposés près le
+de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le
 Secrétaire général du Conseil de l’Europe.
 2. La présente Convention entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date à laquelle cinq Etats membres
@@ -514,13 +513,7 @@ du Conseil de l’Europe auront exprimé leur consentement à être liés par la
 par la convention, celle-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date du dépôt de l’instrument de
 ratification, d’acceptation ou d’approbation.
-
-9
-
-0.235.1
 Art. 23
-
-Protection des données
 
 Adhésion d’Etats non membres
 
@@ -531,7 +524,13 @@ l’art. 20.d du Statut du Conseil de l’Europe et à l’unanimité des repré
 Etats contractants ayant le droit de siéger au Comité.
 2. Pour tout Etat adhérant, la convention entrera en vigueur le premier jour du mois
 qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire général du Conseil de l’Europe.
+
+9
+
+0.235.1
 Art. 24
+
+Protection des données
 
 Clause territoriale
 
@@ -542,8 +541,9 @@ Secrétaire général du Conseil de l’Europe, étendre l’application de la p
 vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une
 période de trois mois après la date de réception de la déclaration par le Secrétaire
 général.
-3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire général. Le retrait prendra effet le premier jour du mois
-qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire général.
+3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
+adressée au Secrétaire général. Le retrait prendra effet le premier jour du mois qui
+suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire général.
 Art. 25
 
 Réserves
@@ -556,20 +556,16 @@ Dénonciation
 1. Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
 une notification au Secrétaire général du Conseil de l’Europe.
 2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
-période de six mois après la date de réception de la notification par le Secrétaire général.
-
-10
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
+période de six mois après la date de réception de la notification par le Secrétaire
+général.
 Art. 27
-
-0.235.1
 
 Notifications
 
 Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
+
+10
+
 a.
 
 toute signature;
@@ -588,13 +584,18 @@ d.
 
 tout autre acte, notification ou communication ayant trait à la présente Convention.
 
+Protection des personnes à l'égard du traitement automatisé des données
+à caractère personnel
+
+0.235.1
+
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
-Fait à Strasbourg, le 28 janvier 1981, en français et en anglais, les deux textes
-faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
-Conseil de l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera
-copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à
-tout Etat invité à adhérer à la présente Convention.
+Fait à Strasbourg, le 28 janvier 1981, en français et en anglais, les deux textes faisant
+également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
+l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie
+certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à tout Etat
+invité à adhérer à la présente Convention.
 (Suivent les signatures)
 
 11
@@ -603,13 +604,14 @@ tout Etat invité à adhérer à la présente Convention.
 
 Protection des données
 
-Champ d’application le 8 mai 20062
+Champ d’application le 27 mai 20092
 Etats parties
 
 Ratification
 
 Albanie*
 Allemagne*
+Andorre*
 Autriche*
 Belgique*
 Bosnie et Herzégovine
@@ -633,6 +635,9 @@ Lituanie*
 Luxembourg*
 Macédoine*
 Malte*
+Moldova*
+Monaco*
+Monténégro*
 Norvège*
 Pays-Bas* b
 Pologne
@@ -643,11 +648,11 @@ Royaume-Uni*
 Guernesey
 Ile de Man*
 Jersey
-Serbie-et-Monténégro*
-Slovaquie*
+Serbie*
 
 14 février
 19 juin
+6 mai
 30 mars
 28 mai
 31 mars
@@ -671,6 +676,9 @@ Slovaquie*
 10 février
 24 mars
 28 février
+28 février
+24 décembre
+6 juin
 20 février
 24 août
 23 mai
@@ -682,7 +690,6 @@ Slovaquie*
 21 janvier
 26 août
 6 septembre
-13 septembre
 
 2
 
@@ -692,6 +699,7 @@ Entrée en vigueur
 
 2005
 1985
+2008
 1988
 1993
 2006
@@ -715,6 +723,9 @@ Entrée en vigueur
 1988
 2006
 2003
+2008
+2008
+2006 S
 1984
 1993
 2002
@@ -726,10 +737,10 @@ Entrée en vigueur
 1993
 1987
 2005
-2000
 
 1er juin
 1er octobre
+1er septembre
 1er juillet
 1er septembre
 1er juillet
@@ -753,6 +764,9 @@ Entrée en vigueur
 1er juin
 1er juillet
 1er juin
+1er juin
+1er avril
+6 juin
 1er octobre
 1er décembre
 1er septembre
@@ -764,13 +778,10 @@ Entrée en vigueur
 1er mai
 1er décembre
 1er janvier
-1er janvier
-
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 2005
 1985
+2008
 1988
 1993
 2006
@@ -794,6 +805,9 @@ du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 1988
 2006
 2003
+2008
+2009
+2006
 1985
 1993
 2002
@@ -805,7 +819,9 @@ du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 1993
 1987
 2006
-2001
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Protection des personnes à l'égard du traitement automatisé des données
 à caractère personnel
@@ -814,10 +830,12 @@ Etats parties
 
 Ratification
 
+Slovaquie*
 Slovénie*
 Suède*
 Suisse*
 
+13 septembre
 27 mai
 29 septembre
 2 octobre
@@ -831,14 +849,17 @@ b
 
 Entrée en vigueur
 
+2000
 1994
 1982
 1997
 
+1er janvier
 1er septembre
 1er octobre
 1er février
 
+2001
 1994
 1985
 1998
@@ -848,7 +869,7 @@ Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-La conv. ne s'applique pas aux îles Féroé et au Groenland.
+La conv. ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
 
 Déclarations
@@ -870,12 +891,16 @@ c. aux fichiers de données personnelles qu’une personne physique traite
 pour un usage exclusivement personnel et qu’elle ne communique pas à
 des tiers.
 
-B. Le «préposé fédéral à la protection des données» est l’autorité compétente pour
-accorder l’assistance pour la mise en œuvre de la convention.
+B. Le «préposé fédéral à la protection des données et à la transparence4» est
+l’autorité compétente pour accorder l’assistance pour la mise en œuvre de la convention.
 
 3
+4
 
-Art. 2 de l'AF du 5 juin 1997 (RO 2002 2845).
+Art. 2 de l’AF du 5 juin 1997 (RO 2002 2845).
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 13
 
