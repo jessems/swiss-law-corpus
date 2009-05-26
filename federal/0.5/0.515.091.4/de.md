@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2008-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20080611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20080611-de-pdf-a.pdf"
+version: "2009-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20090527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20090527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 11. Juni 2008)
+(Stand am 19. November 2009)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten
@@ -48,17 +48,17 @@ dieser Sammlung. Die amtliche schweizerische Übersetzung ist mit den Aussenmini
 Österreich werden in ihren amtlichen deutschsprachigen Übersetzungen durchgehend die
 in der nachfolgenden Übersicht wiedergegebenen abweichenden Begriffe verwenden und
 die daraus folgenden notwendigen grammatischen Anpassungen vornehmen:
-In den für Deutschland und Österreich
 In den für die Schweiz und Liechtenstein
-amtlichen deutschsprachigen Überamtlichen deutschsprachigen Übersetzungen
+In den für Deutschland und Österreich
+amtlichen deutschsprachigen Übersetzungen
+amtlichen deutschsprachigen Überverwendete Begriffe:
 setzungen verwendete Begriffe:
-verwendete Begriffe:
-explosive Kampfmittel
 explosive Munition
+explosive Kampfmittel
 explosive Kampfmittelaltlasten
 bestehende explosive Kriegsmunitionsrückstände
-explosive Kampfmittelrückstände
 explosive Kriegsmunitionsrückstände
+explosive Kampfmittelrückstände
 2
 AS 2006 3869
 3
@@ -390,8 +390,10 @@ i) die Lage von Gebieten, die Einsatzziele explosiver Munition waren;
 ii) die ungefähre Anzahl explosiver Munition, die in den unter Ziffer i bezeichneten Gebieten eingesetzt wurde;
 iii) Art und Charakter der explosiven Munition, die in den unter Ziffer i bezeichneten Gebieten eingesetzt wurde;
 iv) die ungefähre Lage bekannter und vermuteter nicht zur Wirkung gelangter explosiver Munition.
-Ist ein Staat gezwungen, explosive Munition im Verlauf einer Operation aufzugeben, so sollte er sich bemühen, die aufgegebene explosive Munition in
-sicherer Form zurückzulassen und folgende Informationen über diese Munition aufzuzeichnen:
+Ist ein Staat gezwungen, explosive Munition im Verlauf einer Operation
+aufzugeben, so sollte er sich bemühen, die aufgegebene explosive Munition
+in sicherer Form zurückzulassen und folgende Informationen über diese
+Munition aufzuzeichnen:
 v) die Lage der aufgegebenen explosiven Munition;
 vi) die ungefähre Menge der aufgegebenen explosiven Munition an jeder
 einzelnen Stelle;
@@ -401,7 +403,8 @@ vii) die Art der aufgegebenen explosiven Munition an jeder einzelnen Stelle.
 
 b)
 
-Aufbewahrung von Informationen: Hat ein Staat Informationen nach Buchstabe a aufgezeichnet, so sollten diese so aufbewahrt werden, dass sie in Übereinstimmung mit Buchstabe c abgerufen und anschliessend freigegeben
+Aufbewahrung von Informationen: Hat ein Staat Informationen nach Buchstabe a aufgezeichnet, so sollten diese so aufbewahrt werden, dass sie in
+Übereinstimmung mit Buchstabe c abgerufen und anschliessend freigegeben
 werden können.
 
 c)
@@ -603,7 +606,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände - Prot. V
 
-Geltungsbereich am 21. Oktober 20087
+Geltungsbereich am 19. November 20097
 Vertragsstaaten
 
 Ratifikation
@@ -612,18 +615,26 @@ Inkrafttreten
 
 Albanien
 Australien
+Belarus
 Bosnien und Herzegowina
 Bulgarien
+Costa Rica
 Dänemark
 Deutschland
+Ecuador
 Estland
 El Salvador
 Finnland
 Frankreich
+Georgien
 Guatemala
+Guinea-Bissau
 Heiliger Stuhl*
 Indien
 Irland
+Island
+Jamaika
+Kanada
 Korea (Süd-)
 Kroatien
 Liberia
@@ -631,6 +642,7 @@ Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
+Kanada
 Malta
 Mazedonien
 Moldau
@@ -640,28 +652,24 @@ Nicaragua
 Niederlandea
 Norwegen
 Österreich
-Portugal
-Rumänien
-Schweden
-Schweiz
-Sierra Leone
-Slowakei
-Slowenien
-Spanien
-Tadschikistan
-Tschechische Republik
-Tunesien
+Pakistan
+Paraguay
 
 12. Mai
 2006
 4. Januar
 2007
+29. September 2008
 28. November 2007
 7. November 2005
+27. April
+2009
 28. Juni
 2005
 3. März
 2005
+10. März
+2009
 18. Dezember 2006
 23. März
 2006
@@ -669,12 +677,20 @@ Tunesien
 2005
 31. Oktober
 2006
+22. Dezember 2008
 28. Februar
+2008
+6. August
 2008
 13. Dezember 2005
 18. Mai
 2005
 8. November 2006
+22. August
+2008
+25. September 2008
+19. Mai
+2009
 23. Januar
 2008
 7. Februar
@@ -687,6 +703,8 @@ Tunesien
 2005
 14. März
 2008
+19. Mai
+2009
 22. September 2006
 19. März
 2007
@@ -702,48 +720,44 @@ Tunesien
 8. Dezember 2005
 1. Oktober
 2007
-22. Februar
-2008
-29. Januar
-2008
-2. Juni
-2004
-12. Mai
-2006
-30. September 2004
-23. März
-2006
-22. Februar
-2007
-9. Februar
-2007
-18. Mai
-2006
-6. Juni
-2006
-7. März
-2008
+3. Februar
+2009
+3. Dezember 2008
 
 12. November 2006
 4. Juli
 2007
+29. März
+2009
 28. Mai
 2008
 12. November 2006
+27. Oktober
+2009
 12. November 2006
 12. November 2006
+10. September 2009
 18. Juni
 2007
 12. November 2006
 12. November 2006
 30. April
 2007
+22. Juni
+2009
 28. August
 2008
+6. Februar
+2009
 12. November 2006
 12. November 2006
 8. Mai
 2007
+22. Februar
+2009
+25. März
+2009
+19. November 2009
 23. Juli
 2008
 12. November 2006
@@ -752,6 +766,7 @@ Tunesien
 12. November 2006
 12. November 2006
 14. September 2008
+19. November 2009
 22. März
 2007
 19. September 2007
@@ -766,21 +781,10 @@ Tunesien
 12. November 2006
 1. April
 2008
-22. August
-2008
-29. Juli
-2008
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-22. August
-2007
-9. August
-2007
-18. November 2006
-6. Dezember 2006
-7. September 2008
+3. August
+2009
+3. Juni
+2009
 
 7
 
@@ -799,21 +803,87 @@ Ratifikation
 
 Inkrafttreten
 
+Portugal
+Rumänien
+Russland
+Schweden
+Schweiz
+Senegal
+Sierra Leone
+Slowakei
+Slowenien
+Spanien
+Tadschikistan
+Tschechische Republik
+Tunesien
 Ukraine
 Ungarn
 Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
 
+22. Februar
+2008
+29. Januar
+2008
+21. Juli
+2008
+2. Juni
+2004
+12. Mai
+2006
+6. November 2008
+30. September 2004
+23. März
+2006
+22. Februar
+2007
+9. Februar
+2007
+18. Mai
+2006
+6. Juni
+2006
+7. März
+2008
 17. Mai
 2005
 13. November 2006
 7. August
 2007
+26. Februar
+2009
+21. Januar
+2009
 
+22. August
+2008
+29. Juli
+2008
+21. Januar
+2009
+12. November 2006
+12. November 2006
+6. Mai
+2009
+12. November 2006
+12. November 2006
+22. August
+2007
+9. August
+2007
+18. November 2006
+6. Dezember 2006
+7. September 2008
 12. November 2006
 13. Mai
 2007
 7. Februar
 2008
+26. August
+2009
+21. Juli
+2009
 
 *
 
@@ -823,6 +893,6 @@ a
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
