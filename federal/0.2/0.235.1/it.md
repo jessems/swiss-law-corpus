@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convenzione del 28 gennaio 1981 per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale"
 lang: "it"
-version: "2006-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20060508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20060508-it-pdf-a.pdf"
+version: "2009-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20090527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20090527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 5 giugno 19972
 Strumenti di ratifica depositati dalla Svizzera il 2 ottobre 1997
 Entrata in vigore per la Svizzera il 1° febbraio 1998
 
-(Stato 6 giugno 2006)
+(Stato 27 maggio 2009)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -223,8 +223,7 @@ b.
 
 ottenere a ragionevoli intervalli e senza eccessivo ritardo o spesa la conferma
 dell’esistenza o meno, nella collezione automatizzata, di dati a carattere
-personale che la riguardano e la comunicazione di tali dati in forma
-intelligibile;
+personale che la riguardano e la comunicazione di tali dati in forma intelligibile;
 
 c.
 
@@ -356,8 +355,8 @@ Assistenza alle persone interessate residenti all’estero
 1. Ciascuna Parte presta assistenza a tutte le persone residenti all’estero per
 l’esercizio dei diritti previsti dalle sue norme interne che danno attuazione ai principi
 enunciati nell’articolo 8 della presente Convenzione.
-2. Se una tale persona risiede sul territorio di un’altra Parte, essa deve avere la
-facoltà di presentare la sua richiesta per il tramite dell’autorità designata da tale Parte.
+2. Se una tale persona risiede sul territorio di un’altra Parte, essa deve avere la facoltà
+di presentare la sua richiesta per il tramite dell’autorità designata da tale Parte.
 3. La richiesta di assistenza deve contenere tutte le indicazioni necessarie, concernenti in particolare:
 a.
 
@@ -460,8 +459,7 @@ Convenzione;
 
 b.
 
-può fare delle proposte di emendamento della presente Convenzione
-conformemente all’articolo 21;
+può fare delle proposte di emendamento della presente Convenzione conformemente all’articolo 21;
 
 c.
 
@@ -625,19 +623,23 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Protezione dei dati
 
-Campo d'applicazione l'8 maggio 20063
+Campo d'applicazione il 27 maggio 20093
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
 Albania*
+Andorra*
 Austria*
 Belgio*
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica*
 Cipro*
 Croazia*
-Danimarca* a
+Danimarcaa *
 Estonia*
 Finlandia*
 Francia*
@@ -653,27 +655,28 @@ Lituania*
 Lussemburgo*
 Macedonia*
 Malta*
+Moldova*
+Monaco*
+Montenegro*
 Norvegia*
-Paesi Bassi* b
+Paesi Bassib *
 Polonia
 Portogallo*
 Regno Unito*
 Guernesey
 Isola di Man*
 Jersey
-Repubblica Ceca*
 Romania*
-Serbia e Montenegro*
+Serbia*
 Slovacchia*
-Slovenia*
-Spagna*
-Svezia*
 
 14 febbraio
+6 maggio
 30 marzo
 28 maggio
 31 marzo
 18 settembre
+9 luglio
 21 febbraio
 21 giugno
 23 ottobre
@@ -692,6 +695,9 @@ Svezia*
 10 febbraio
 24 marzo
 28 febbraio
+28 febbraio
+24 dicembre
+6 giugno
 20 febbraio
 24 agosto
 23 maggio
@@ -700,13 +706,9 @@ Svezia*
 26 agosto
 21 gennaio
 26 agosto
-9 luglio
 27 febbraio
 6 settembre
 13 settembre
-27 maggio
-31 gennaio
-29 settembre
 
 3
 
@@ -715,10 +717,12 @@ Svezia*
 Entrata in vigore
 
 2005
+2008
 1988
 1993
 2006
 2002
+2001
 2002
 2005
 1989
@@ -737,6 +741,9 @@ Entrata in vigore
 1988
 2006
 2003
+2008
+2008
+2006 S
 1984
 1993
 2002
@@ -745,22 +752,20 @@ Entrata in vigore
 1987
 1993
 1987
-2001
 2002
 2005
 2000
-1994
-1984
-1982
 
 1° giugno
 2005
+1° settembre 2008
 1° luglio
 1988
 1° settembre 1993
 1° luglio
 2006
 1° gennaio 2003
+1° novembre 2001
 1° giugno
 2002
 1° ottobre
@@ -793,6 +798,12 @@ Entrata in vigore
 2006
 1° giugno
 2003
+1° giugno
+2008
+1° aprile
+2009
+6 giugno
+2006
 1° ottobre
 1985
 1° dicembre 1993
@@ -803,19 +814,13 @@ Entrata in vigore
 1° maggio
 1993
 1° dicembre 1987
-1° novembre 2001
 1° giugno
 2002
 1° gennaio 2006
 1° gennaio 2001
-1° settembre 1994
-1° ottobre
-1985
-1° ottobre
-1985
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.235.1
 
@@ -825,36 +830,50 @@ automatica dei datia carattere personale
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+Slovenia*
+Spagna*
+Svezia*
 Svizzera*
 Ungheria*
 
+27 maggio
+31 gennaio
+29 settembre
 2 ottobre
 8 ottobre
 
-*
-
-a
-b
-
 Entrata in vigore
 
+1994
+1984
+1982
 1997
 1997
 
+1° settembre
+1° ottobre
+1° ottobre
 1° febbraio
 1° febbraio
 
+1994
+1985
+1985
 1998
 1998
+
+*
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese si possono consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int od ottenere presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non s'applica né alle isole Féroé, né alla Groenlandia.
-Per il Regno in Europa.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non s’applica né alle isole Féroé, né alla Groenlandia.
+b Per il Regno in Europa.
 
 Dichiarazioni
 Svizzera4
@@ -874,12 +893,15 @@ b. alle collezioni di dati del Comitato internazionale delle Croce Rossa,
 c. alle collezioni di dati a carattere personale detenuti da una persona fisica
 ad uso strettamente personale e che non sono comunicati a terzi.
 
-B. L’«Incaricato federale della protezione dei dati» è l’autorità competente per fornire
-assistenza per l’attuazione della convenzione.
+B. L’«Incaricato federale della protezione dei dati e della trasparenza5» è l’autorità
+competente per fornire assistenza per l’attuazione della convenzione.
 
 4
+5
 
 Art. 2 del DF del 5 giu. 1997 (RU 2002 2845).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 13
 
