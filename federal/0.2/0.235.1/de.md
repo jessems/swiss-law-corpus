@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten"
 lang: "de"
-version: "2006-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20060508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20060508-de-pdf-a.pdf"
+version: "2009-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20090527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20090527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Juni 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Oktober 1997
 Für die Schweiz in Kraft getreten am 1. Februar 1998
 
-(Stand am 6. Juni 2006)
+(Stand am 27. Mai 2009)
 
 Präambel
 Die Mitgliederstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -164,22 +164,24 @@ c.
 
 müssen den Zwecken, für die sie gespeichert sind, entsprechen, dafür erheblich sein und dürfen nicht darüber hinausgehen;
 
+3
+
+0.235.1
+
+Datenschutz
+
 d.
 
 müssen sachlich richtig und wenn nötig auf den neuesten Stand gebracht
 sein;
 
-3
-
-0.235.1
 e.
-
-Art. 6
-
-Datenschutz
 
 müssen so aufbewahrt werden, dass der Betroffene nicht länger identifiziert
 werden kann, als es die Zwecke, für die sie gespeichert sind, erfordern.
+
+Art. 6
+
 Besondere Arten von Daten
 
 Personenbezogene Daten, welche die rassische Herkunft, politische Anschauungen
@@ -585,7 +587,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Datenschutz
 
-Geltungsbereich am 8. Mai 20063
+Geltungsbereich am 27. Mai 20093
 Vertragsstaaten
 
 Ratifikation
@@ -593,6 +595,7 @@ Ratifikation
 Inkrafttreten
 
 Albanien*
+Andorra*
 Belgien*
 Bosnien und Herzegowina
 Bulgarien
@@ -613,6 +616,9 @@ Litauen*
 Luxemburg*
 Malta*
 Mazedonien*
+Moldau*
+Monaco*
+Montenegro*
 Niederlande* b
 Norwegen*
 Österreich*
@@ -621,7 +627,7 @@ Portugal*
 Rumänien*
 Schweden*
 Schweiz*
-Serbien und Montenegro*
+Serbien*
 Slowakei*
 Slowenien*
 Spanien*
@@ -630,6 +636,8 @@ Ungarn*
 
 14. Februar
 2005
+6. Mai
+2008
 28. Mai
 1993
 31. März
@@ -666,6 +674,11 @@ Ungarn*
 2003
 24. März
 2006
+28. Februar
+2008
+24. Dezember 2008
+6. Juni
+2006 N
 24. August
 1993
 20. Februar
@@ -693,6 +706,7 @@ Ungarn*
 
 1. Juni
 2005
+1. September 2008
 1. September 1993
 1. Juli
 2006
@@ -729,6 +743,12 @@ Ungarn*
 2003
 1. Juli
 2006
+1. Juni
+2008
+1. April
+2009
+6. Juni
+2006
 1. Dezember 1993
 1. Oktober
 1985
@@ -759,7 +779,7 @@ Ungarn*
 12
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
 
@@ -805,7 +825,7 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates : http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. findet keine Anwendung auf die Färöer und Grönland.
 Für das Königreich in Europa.
 
@@ -813,6 +833,7 @@ Erklärungen
 Schweiz4
 
 4
+5
 
 A.
 
@@ -825,16 +846,18 @@ nicht automatisiert bearbeitet werden;
 a. Datensammlungen, die von den eidgenössischen Räten und den
 kantonalen Parlamenten im Rahmen ihrer Beratungen angelegt
 und benutzt werden,
-b. Datensammlungen des Internationalen Komitees vom Roten
-Kreuz,
+b. Datensammlungen des Internationalen Komitees vom Roten Kreuz,
 c. Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekannt gibt.
 
 B.
 
-Der «Eidgenössische Datenschutzbeauftragte» ist die für die Hilfeleistung
-bei der Durchführung des Übereinkommens zuständige Behörde.
+Der «Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte»5 ist die
+für die Hilfeleistung bei der Durchführung des Übereinkommens zuständige
+Behörde.
 
 Art. 2 des BB vom 5. Juni 1997 (AS 2002 2845)
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 13
 
