@@ -1,0 +1,2498 @@
+---
+jurisdiction: "CH"
+sr: "131.227"
+eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
+title: "Constitution du canton d'Argovie, du 25 juin 1980"
+lang: "fr"
+version: "2009-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20090528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20090528-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+131.227
+
+Traduction1
+
+Constitution
+du Canton d’Argovie
+du 25 juin 1980 (Etat le 28 mai 2009)
+
+Le peuple argovien,
+dans le dessein
+d’assumer devant Dieu sa responsabilité à l’égard de l’homme, de la communauté et
+de l’environnement,
+d’organiser le canton dans son unité et sa diversité,
+de protéger la liberté et le droit dans les limites d’un ordre démocratique,
+de promouvoir la prospérité de tous,
+de faciliter l’épanouissement de la personne en tant qu’individu et membre de la
+communauté,
+d’obliger le canton à collaborer activement à la consolidation et au développement
+de la Confédération suisse,
+se donne la constitution ci-après:
+
+Chapitre 1
+
+Principes généraux
+
+§ 1
+
+Peuple et pouvoir de l’Etat
+
+Le pouvoir de l’Etat vient du peuple. Il est exercé par les électeurs et les autorités.
+§ 2
+
+Orientation de l’activité publique
+
+Le peuple et les autorités agissent conformément au droit et en toute bonne foi.
+Toute activité publique doit être adaptée à ses buts.
+§ 3
+
+Rapports avec la Confédération
+
+1 Le
+
+canton participe activement, dans la mesure fixée par le droit fédéral, à
+l’organisation de la Confédération suisse.
+2 II accomplit avec circonspection et loyauté les tâches qui lui sont confiées par la
+Confédération.
+
+Acceptée en votation populaire du 28 sept. 1980 et en vigueur depuis le 1er janv. 1982.
+Garantie par l’Ass. féd. le 15 déc. 1981 (FF 1981 III 1091 art. 1, II 249).
+1
+
+Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+
+1
+
+131.227
+§ 4
+
+Constitutions cantonales
+
+Rapports avec les autres cantons
+
+Le canton d’Argovie collabore avec les autres cantons pour toutes les tâches qu’il est
+judicieux de mener à bien au niveau intercantonal. Il favorise l’activité solidaire des
+cantons.
+§ 5
+
+Communes
+
+1 Le canton se divise en communes.
+2 Les communes règlent et administrent leurs affaires en toute indépendance, sous la
+
+surveillance du canton.
+§6
+
+Droit de cité
+
+Le droit de cité cantonal et communal est réglé par la loi.
+
+Chapitre 2
+
+Droits fondamentaux
+
+§7
+
+1. Application
+
+1 Les droits fondamentaux lient tous les pouvoirs publics.
+2 Dans la mesure où cela est conforme à leur nature, ils obligent les particuliers entre
+eux.
+
+§8
+
+2. Limites
+
+1 Les droits fondamentaux ne doivent être restreints que dans la mesure où le permet
+
+le droit fédéral ou la présente constitution.
+2 Pour les personnes se trouvant dans un rapport de dépendance particulier vis à vis
+
+de l’Etat, il est permis de restreindre davantage l’exercice des droits fondamentaux,
+mais dans la mesure seulement où l’exige l’intérêt public spécial sur lequel se fonde
+ce rapport.
+§9
+
+3. Sauvegarde de la dignité de l’homme
+
+Le peuple et les autorités respectent et protègent la dignité de l’homme.
+§ 10
+
+4. Les divers droits fondamentaux
+a) Egalité devant la loi
+
+1 Tous les hommes sont égaux devant la loi.
+2 Nul ne doit être défavorisé ou avantagé à cause de son sexe, de son ascendance, de
+
+son origine, de sa langue, de sa race, de sa position sociale, de son appartenance
+confessionnelle ou de ses idées politiques ou religieuses.
+
+2
+
+131.227
+
+Argovie
+
+§ 11
+
+b) Liberté de conscience et de croyance
+
+1 La liberté de conscience et de croyance est inviolable.
+2 Ni les opinions philosophiques ni les prescriptions religieuses ne dispensent de
+l’accomplissement des obligations civiques,
+
+§ 12
+
+c) Liberté des communautés religieuses
+
+1 La liberté des communautés religieuses est garantie en ce qui concerne leur ensei-
+
+gnement, leur organisation et leur culte.
+2 Les communautés religieuses ne doivent pas compromettre la paix publique entre
+
+leurs membres respectifs ni les droits des citoyens.
+§ 13
+
+d) Liberté d’opinion et d’information
+
+1 Chacun a le droit de se former librement une opinion, de l’exprimer et de la répan-
+
+dre sans contrainte par la parole, l’écrit, l’image ou de toute autre manière et de
+recevoir librement les opinions exprimées par d’autres.
+2 Chacun a le droit de recevoir les informations destinées à la collectivité et de diffu-
+
+ser des faits connus de lui.
+3 Demeurent réservées les dispositions relatives à la protection de la jeunesse et des
+
+intérêts personnels ainsi que les lois sur les moyens d’information collective.
+4 La censure est interdite.
+5 L’incitation à commettre des actes délictueux ne tombe pas sous la protection de la
+
+liberté d’opinion.
+§ 14
+
+e) Liberté de la science et des arts
+
+L’enseignement et la recherche scientifique ainsi que l’activité artistique sont libres.
+L’enseignement et la recherche doivent respecter la dignité de la créature.
+§ 15
+
+f) Droit à la liberté personnelle et à la sauvegarde de la sphère privée
+
+1 La liberté personnelle est inviolable. Chacun a droit à la vie, à l’intégrité corporelle
+
+et spirituelle et à la liberté de mouvement.
+2 La sphère secrète et intime de la vie privée et familiale, la protection contre l’abus
+
+des données, l’inviolabilité du domicile ainsi que le secret de la correspondance et
+des télécommunications sont garantis.
+3 Demeurent réservées les mesures prévues dans la loi en vue de protéger la jeunesse
+
+et la santé, de permettre l’assistance, la procédure d’organisation judiciaire, la poursuite pénale et l’exécution des peines. Sont autorisées en outre les interventions
+provisoires en vue de sauvegarder l’ordre et la sécurité publics.
+4 Les atteintes à la liberté de la volonté, les tortures et autres traitements inhumains
+ne sont autorisés dans aucun cas.
+
+3
+
+131.227
+§ 16
+
+Constitutions cantonales
+
+g) Liberté de circulation
+
+Tous les Suisses ont le droit de libre circulation sur tout le territoire cantonal. Ils
+peuvent s’établir où ils veulent et partir à tout moment.
+§ 17
+
+h) Liberté de réunion
+
+1 La liberté de réunion est garantie.
+2 Les réunions sur le domaine public peuvent être restreintes si elles représentent un
+danger sérieux et imminent pour l’ordre et la sécurité publics.
+
+§ 18
+
+i) Liberté d’association
+
+1 La liberté d’association est garantie, pour autant que les buts poursuivis et les
+
+moyens utilisés n’aient rien d’illégal.
+2 Nul ne peut être contraint d’adhérer à une association de droit privé.
+
+§ 19
+
+k) Liberté de pétition
+
+Chacun peut adresser des requêtes et pétitions aux autorités, lesquelles sont tenues
+d’y répondre.
+§ 20
+
+1) Liberté économique
+
+1 Toute personne a le droit de choisir et d’exercer librement une profession et une
+
+activité économique.2
+2 Sont réservés les dispositions prises par la police, les droits régaliens cantonaux et
+les mesures de politique économique autorisées conformément au droit fédéral.
+
+§ 21
+
+m) Garantie de la propriété
+
+1 La propriété et les droits relatifs aux biens patrimoniaux sont garantis. La législa-
+
+tion définit leur contenu.
+2 Des restrictions peuvent être apportées à la propriété dans l’intérêt public sur la
+
+base d’une loi.
+3 Des expropriations peuvent être ordonnées par le Grand Conseil ou le Conseil
+
+d’Etat, mais uniquement dans les limites fixées par la loi.
+4 Dans les cas d’expropriations ou de restrictions de la propriété analogues à une
+
+expropriation, une indemnité entière est due.
+§ 22
+
+n) Garanties générales de procédure
+
+1 Dans les procédures administratives, les intéressés ont le droit d’être entendus et
+
+traités loyalement.
+2
+
+4
+
+Accepté en votation populaire du 1er juin 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 3 981).
+
+131.227
+
+Argovie
+
+2 Les personnes empruntées ne doivent pas être désavantagées dans les procédures.
+Les gens de condition modeste ont droit à une justice gratuite.
+
+§ 23
+
+o) Garanties spéciales de procédure
+
+1 Celui qui est privé de sa liberté de mouvement doit être renseigné sans retard et de
+
+façon compréhensible sur les motifs qui justifient la mesure. Il a le droit d’être
+entendu devant un juge ou un fonctionnaire ayant un mandat légal spécial, dans les
+vingt-quatre heures qui suivent son arrestation, et de demander que sa privation de
+liberté soit examinée par un juge.
+2 Si une privation de liberté ou toute autre restriction grave de la liberté personnelle
+
+se révèle illégale ou infondée, la collectivité responsable est tenue de réparer intégralement le dommage et, le cas échéant, de verser une indemnité pour tort moral.
+§ 24
+
+p) Actes normatifs rétroactifs interdits
+
+La rétroactivité des actes normatifs n’est pas admise lorsqu’elle a pour effet
+d’imposer une charge disproportionnée.
+
+Chapitre 3 Les tâches publiques
+A. Généralités
+§ 25
+
+Buts de l’Etat
+
+1 L’Etat encourage la prospérité générale et la sécurité sociale.
+2 Compte tenu de la responsabilité de l’individu, dans les limites de ses compétences
+législatives et du droit fédéral, l’Etat prend des mesures permettant à chacun:
+
+a)
+
+de se former et de se perfectionner selon ses aptitudes et ses goûts;
+
+b)
+
+de subvenir à ses besoins par un travail approprié et d’être protégé contre la
+perte injustifiée de son emploi et les conséquences du chômage;
+
+c)
+
+de trouver un logement convenable à des conditions raisonnables;
+
+d)
+
+de posséder les moyens indispensables à son existence.
+
+§ 26
+
+Bases juridiques
+
+1 Le canton doit disposer d’une base constitutionnelle pour pouvoir accomplir les
+
+tâches qui ne lui sont pas confiées par le droit fédéral.
+2 Cette réserve ne s’applique pas aux communes.
+3 Lorsque, dans le présent chapitre de la constitution, les communes sont nommées
+expressément, elles ont le droit et l’obligation d’assumer les tâches mentionnées.
+
+5
+
+131.227
+§ 27
+
+Constitutions cantonales
+
+Ordre et sécurité publics
+
+Le canton et les communes garantissent l’ordre et la sécurité publics. Ils protègent
+en particulier la vie, la liberté, la santé et la moralité. Ils préviennent les détresses
+sociales.
+
+B. Les diverses tâches
+§ 28
+
+1. Education et formation
+a) Base
+
+1 Chaque enfant a droit à une formation correspondant à ses aptitudes.
+2 Le canton aide les parents dans l’éducation et la formation des enfants.
+3 Le régime scolaire est réglé par la loi.
+
+§ 293
+
+b) Ecoles primaires et enfantines, écoles spéciales, foyers
+
+1 Les communes ou les unions de communes sont responsables de l’enseignement
+
+primaire obligatoire et des écoles enfantines.
+2 Le canton aide les communes et les unions de communes dans l’accomplissement
+
+de ces tâches, en assumant notamment le salaire des enseignants et des membres des
+directions des écoles primaires et enfantines.
+3 Les communes et les unions de communes participent aux frais en personnel des
+
+écoles primaires et enfantines. La loi détermine le cadre de cette participation.
+4 Le canton aide ou gère les écoles spéciales et les foyers.
+5 Il exerce la surveillance des écoles primaires et enfantines, des écoles spéciales et
+
+des foyers.
+§ 30
+
+c) Ecoles secondaires, formation professionnelle et perfectionnement
+
+1 Le canton gère les écoles secondaires et les écoles normales.
+2 II aide la formation et le perfectionnement professionnels et exerce la surveillance
+
+de la formation professionnelle. II peut gérer des écoles professionnelles et des cours
+de préparation aux écoles techniques supérieures.
+3 II s’occupe de la formation générale de tous les adolescents, même de ceux qui ne
+
+font pas une scolarité réglementaire.
+4 II encourage la formation des adultes.
+
+§ 31
+
+d) Autorités scolaires
+
+La loi détermine:
+3
+
+6
+
+Accepté en votation populaire du 5 juin 2005. Garanti par l’Ass. féd. le 12 juin 2006
+(FF 2006 2725 art. 1 ch. 4 5853).
+
+131.227
+
+Argovie
+
+a)
+
+les pouvoirs de décision du conseil de l’éducation et ses compétences en tant
+qu’organe consultatif du Conseil d’Etat;
+
+b)
+
+les compétences des conseils scolaires de district et des commissions scolaires.
+
+§ 32
+
+e) Universités
+
+1 Le canton verse une contribution équitable aux universités et aux écoles spéciali-
+
+sées suisses ainsi qu’à la recherche scientifique.
+2 II peut gérer une université, des établissements de recherche ou de hautes écoles
+
+techniques.
+§ 33
+
+f) Ecoles privées
+
+1 Le canton peut aider des écoles privées reconnues,
+2 Les écoles privées du degré primaire sont soumises à la surveillance du canton.
+
+§ 34
+
+g) Prise en charge des frais
+
+1 L’enseignement dispensé dans les écoles publiques et autres établissements de
+
+formation publics est gratuit pour les habitants du canton. La loi règle les exceptions.4
+2 Tout enfant doit avoir la possibilité de fréquenter gratuitement une école enfantine
+durant au moins un an.
+3 Les organes responsables des écoles prennent des mesures compensatoires en
+faveur des enfants qui sont désavantagés par la situation de leur domicile ou pour
+des raisons d’ordre social ou qui sont handicapés.
+4 Le canton peut accorder des subventions à la formation.
+
+§ 35
+
+h) Principes régissant renseignement dans les Écoles publiques
+
+1 L’enseignement dans les écoles publiques doit tenir compte du droit des parents à
+
+l’éducation et à la formation de leurs enfants et respecter la personnalité des élèves.
+2 Dans leur enseignement, les maîtres des écoles publiques sont liés par l’ordre
+constitutionnel fondamental et par les buts de l’enseignement public.
+
+§ 36
+
+2. Politique culturelle
+
+1 Le canton encourage la création culturelle et la vie en commun.
+2 II veille au maintien des biens culturels. II protège notamment les localités typiques
+ainsi que les sites et monuments historiques.
+
+4
+
+Accepté en votation populaire du 25 juin 1995. Garanti par l’Ass. féd. le 16 sept. 1996
+(FF 1996 IV 882 art. 1 ch. 6, I 1249).
+
+7
+
+131.227
+
+Constitutions cantonales
+
+3 H entretient les établissements destinés à la culture des sciences, des arts et du
+
+folklore.
+§ 37
+
+3. Diversité de l’information
+
+Le canton édicte une loi sur les moyens d’information de masse, dans le but notamment de promouvoir la diversité de l’information.
+§ 38
+
+4. Régime social
+a) Protection de la famille
+
+Le canton prend des mesures visant à maintenir et renforcer la famille.
+§ 38bis 5
+
+abis) Intérêts de la jeunesse
+
+1 Le canton et les communes prennent en considération, dans toutes leurs activités,
+
+les préoccupations et les besoins des jeunes.
+2 Le canton et les communes peuvent soutenir la création d’infrastructures pour les
+
+jeunes.
+§ 39
+
+b) Assistance sociale
+
+1 Le canton, avec la collaboration des communes et des organisations privées, veille
+
+sur les personnes dans le besoin. Ils encouragent les mesures d’entraide.
+2 Le canton peut créer ou soutenir des institutions de prévoyance et d’assistance ainsi
+
+que des institutions complémentaires des assurances sociales de la Confédération.
+3 II aide ou gère des foyers dans le cadre de l’assistance sociale.
+4 II s’efforce d’atténuer le chômage et prend des mesures en faveur du recyclage et
+du perfectionnement professionnels.
+
+§ 40
+
+c) Exécution des peines et mesures
+
+Le canton règle par une loi ce qui caractérise les droits et les devoirs des prisonniers
+durant l’exécution des peines et mesures, des personnes en détention préventive et
+des personnes internées pour des motifs d’assistance.
+§ 41
+
+5. Politique de la santé
+
+1 Le canton prend des mesures en vue de maintenir et de rétablir la santé, avec la
+
+collaboration des communes et des particuliers.
+2 II crée les conditions permettant un approvisionnement raisonnable de l’ensemble
+
+de la population dans le domaine médical. Il encourage les soins à domicile.
+
+5
+
+8
+
+Accepté en votation populaire du 13 juin 1999. Garanti par l’Ass. féd. le 11 déc. 2001
+(FF 2001 6190 art. 1 ch. 6 4659).
+
+131.227
+
+Argovie
+
+3 II encourage et contrôle les établissements médicaux. Il peut créer ses propres
+
+installations.
+4 II aide la recherche ainsi que la formation et le perfectionnement du personnel
+
+médical.
+5 II surveille et coordonne le système médical.
+6 II encourage la gymnastique et le sport.
+
+§ 42
+
+6. Protection de l’environnement
+a) Généralités
+
+1 Le canton et les communes s’efforcent, par leur législation et en assumant toutes
+
+leurs compétences, de protéger au mieux l’homme et son milieu naturel contre les
+nuisances.
+2 Ils veillent notamment à la pureté de l’air et de l’eau, sauvegardent la beauté et
+
+l’originalité des paysages et la fécondité du sol et combattent le bruit.
+3 Le canton et les communes édictent les dispositions nécessaires au maintien et à la
+
+protection de la faune et de la flore, des curiosités du relief, des roches et des cours
+d’eau. Ils auront des égards particuliers pour la beauté du paysage lors de
+l’exploitation de matières premières.
+4 Ils créent et entretiennent des zones protégées
+5 Dans le délai de vingt ans dès l’entrée en vigueur de la présente disposition constitutionnelle, le canton d’Argovie crée une réserve alluviale protégée, aux fins de
+sauvegarder l’espace vital menacé des zones alluviales et de maintenir ce qui reste
+des anciennes zones alluviales d’importance nationale et d’un intérêt paysager et
+biologique unique en son genre. Cette réserve comprend, à partir du confluent des
+fleuves («Wassertor der Schweiz»), des aires jouxtant les rives de l’Aar, de la Reuss
+et de leurs affluents. Elle s’étend sur une surface d’un seul tenant représentant au
+maximum un pour cent de la surface du canton.6
+
+§ 43
+
+b) Eaux minérales
+
+Le canton et les communes protègent les sources d’eau minérales et les stations
+thermales ainsi que les espaces de repos et de convalescence qui les entourent.
+§ 44
+
+c) Elimination des déchets
+
+Les communes assurent, conformément au droit cantonal, l’évacuation des eaux
+usées et l’élimination des déchets, tout en tenant compte de l’environnement. Le
+canton peut se charger de tâches spéciales en rapport avec l’élimination des déchets.
+La récupération des vieux matériaux doit être encouragée.
+
+6
+
+Accepté en votation populaire du 6 juin 1993. Garanti par l’Ass. féd. le 9 juin 1994
+(FF 1994 III 334 art. 1 ch. 5; 1993 IV 473).
+
+9
+
+131.227
+§ 45
+
+Constitutions cantonales
+
+7. Organisation du territoire et constructions
+a) Aménagement du territoire
+
+Le canton, les communes et les unions de communes assurent une occupation rationnelle et une utilisation judicieuse du sol. Ils tiennent compte, dans toutes leurs
+activités, des buts et des exigences de l’aménagement du territoire.
+§ 46
+
+b) Choses publiques
+
+Le canton établit des prescriptions relatives aux choses publiques ainsi qu’à leur
+utilisation.
+§ 47
+
+c) Constructions
+
+1 Le canton et les communes édictent des prescriptions en matière de construction
+
+ainsi que des dispositions relatives à l’équipement des terrains. Le canton règle les
+remembrements de terrains et les corrections de limites.
+2 Le canton réglemente le régime des mensurations cadastrales.
+3 II peut encourager la construction d’habitations à loyer modéré, l’assainissement de
+
+la construction de logements et la diffusion de la propriété du logement.
+§ 48
+
+8. Minorités ethniques
+
+Le canton peut, avec la collaboration des communes, mettre à la disposition des
+minorités ethniques non sédentaires des lieux appropriés pour un séjour limité.
+§ 49
+
+9. Transports
+
+1 Le canton et les communes organisent les transports et la circulation routière.
+2 Ils s’efforcent d’organiser les transports de la manière la plus favorable possible du
+
+point de vue économique et la plus respectueuse de l’environnement.
+3 Le canton, d’entente avec les communes, encourage les transports publics.
+
+§ 50
+
+10. Régime économique
+a) Buts d’une politique économique cantonale
+
+1 Le canton, avec la collaboration des partenaires sociaux, s’efforce de sauvegarder
+la paix sociale et un développement équilibré de l’économie.
+2 L’économie doit être productive, maintenir l’emploi au plus haut niveau possible,
+établir des compensations régionales, se développer dans la diversité et le respect de
+l’environnement et permettre une large diffusion de la propriété.
+2bis Le canton prend les mesures nécessaires pour limiter autant que possible la
+densité réglementaire et le fardeau administratif du secteur économique. Il tient
+compte, ce faisant, des intérêts des petites et moyennes entreprises. 7
+7
+
+10
+
+Accepté en votation populaire du 1er juin 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 3 981).
+
+131.227
+
+Argovie
+
+3 Le canton règle ses propres activités économiquement importantes sur les buts de la
+
+politique économique cantonale.
+§ 51
+
+b) Agriculture et sylviculture
+
+Le canton réglemente par la voie légale:
+a)
+
+l’aide à une agriculture productive, indépendante et respectueuse dé
+l’environnement;
+
+b)
+
+la manière d’encourager une large diffusion de la propriété en faveur de
+ceux qui exploitent eux-mêmes leur domaine;
+
+c)
+
+le maintien et l’encouragement des exploitations familiales en tant que petites entreprises ou comme entreprises se suffisant à elles-mêmes;
+
+d)
+
+la sauvegarde d’une exploitation de toutes les forêts, qui soit adaptée aux
+fonctions remplies par celles-ci;
+
+e)
+
+l’encouragement de la collaboration sur une base coopérative.
+
+§ 52
+
+c) Prescriptions en matière économique
+
+Le canton édicte, dans la limite des réserves et des autorisations du droit fédéral, les
+prescriptions garantissant un exercice rationnel des activités économiques.
+§ 53
+
+d) Approvisionnement en eau
+
+Le canton encourage et coordonne les mesures prises par les communes en vue
+d’assurer l’approvisionnement en eau.
+§ 54
+
+e) Approvisionnement en énergie
+
+1 Le canton encourage un approvisionnement en énergie écologiquement et écono-
+
+miquement favorable ainsi qu’une utilisation mesurée de l’énergie. Il peut créer et
+entretenir des entreprises de production et de distribution d’énergie ou participer à
+de telles entreprises.
+2 Le Grand Conseil peut, en l’absence de dispositions dans la loi, déterminer la
+
+forme juridique, les tâches et l’organisation des entreprises d’approvisionnement en
+énergie. Il décide des participations éventuelles du canton.8
+§ 55
+
+f) Droits régaliens
+
+1 Est réservé au canton, au titre d’activité économique exclusive:
+
+8
+
+a)
+
+la chasse;
+
+b)
+
+la pêche;
+
+c)
+
+l’acquisition des richesses naturelles du sous-sol;
+
+Accepté en votation populaire du 27 sept. 1998. Garanti par l’Ass. féd. le 10 juin 1999
+(FF 1999 4784 art. 1 ch. 8 2299).
+
+11
+
+131.227
+
+Constitutions cantonales
+
+d)
+
+la vente du sel;
+
+e)
+
+le captage et l’utilisation des cours d’eau et des sources d’eaux minérales et
+thermales publics;
+
+f)
+
+l’assurance-incendie des bâtiments.
+
+2 Le canton peut exercer ces attributions lui-même ou les transmettre à des tiers par
+
+une loi ou une concession. Les droits privés existants sur les biens régaliens demeurent réservés.
+§ 55bis 9
+
+fbis) Loteries
+
+Le canton légifère sur l’organisation et l’exploitation des loteries servant à des fins
+d’utilité publique et de bienfaisance. Il peut admettre des loteries indépendantes de
+l’Etat lorsqu’elles servent à des fins d’utilité publique ou de bienfaisance.
+§ 56
+
+g) Assurances obligatoires
+
+Le canton peut, par une loi, déclarer obligatoires certaines assurances, de même qu’il
+peut créer ou soutenir des institutions d’assurance.
+§ 57
+
+h) Banque cantonale
+
+Le canton entretient une banque cantonale en vue d’encourager le développement
+économique et social.
+§ 58
+
+i) Participations
+
+En vue de l’accomplissement de ses tâches, le canton peut, en se fondant sur des
+lois, participer à des entreprises d’économie mixte ou privées.
+
+Chapitre 4
+
+Droits et devoirs politiques du peuple
+
+§ 59
+
+Droit de vote
+
+1 Le droit de vote appartient à tout citoyen suisse âgé de 18 ans révolus, qui habite le
+
+canton d’Argovie et n’est pas interdit pour cause de maladie ou de faiblesse
+d’esprit.10
+2 Le droit de vote autorise et oblige à prendre part aux élections et votations ainsi
+qu’aux assemblées communales.
+
+9
+10
+
+12
+
+Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001
+(FF 2001 6190 art. 1 ch. 6 4659).
+Accepté en votation populaire du 2 juin 1991. Garanti par l’Ass. féd. le 3 oct. 1991
+(FF 1991 IV 196 art. 1 ch. 4 III 1113).
+
+131.227
+
+Argovie
+
+§ 60
+
+Exercice du droit de vote
+
+1 Le droit de vote s’exerce dans la commune où l’électeur a son domicile et ses
+
+papiers. Les exceptions sont fixées par la loi.
+2 II n’y a pas de délai d’attente ou d’adaptation pour les citoyens suisses.
+
+§ 61
+
+Elections populaires
+
+1 Les citoyens ayant le droit de vote élisent:
+
+a)
+
+le Grand Conseil;
+
+b)
+
+la Constituante;
+
+c)
+
+le Conseil d’Etat;
+
+d)
+
+les députés au Conseil des Etats;
+
+e)
+
+les présidents des tribunaux de district et les juges de district;
+
+f)
+
+les juges de paix et leurs remplaçants;
+
+g)
+
+les préfets et leurs suppléants;
+
+h)
+
+les autorités communales conformément aux dispositions de la présente
+constitution et de la loi;
+
+i)
+
+d’autres autorités et fonctionnaires désignés par la loi.
+
+2 Le Grand Conseil, la Constituante et les conseils des habitants sont désignés selon
+
+le même système proportionnel. Un quorum peut être fixé par la loi pour l’élection
+du Grand Conseil et de la Constituante.11
+3 Toutes les autres autorités sont désignées selon le système majoritaire.12
+
+§ 62
+
+Votes populaires obligatoires
+
+1 Seront soumis de toute manière au vote populaire:
+
+a)
+
+les modifications de la constitution;
+
+b)13 les lois, lorsqu’elles n’auront pas été acceptées par la majorité absolue de
+tous les membres du Grand Conseil; si ce quorum est atteint, un quart de
+tous les membres du Grand Conseil peut néanmoins soumettre la loi au vote
+populaire;
+c)
+
+11
+12
+13
+
+les arrêtés du Grand Conseil et les initiatives populaires demandant une revision totale de la constitution;
+
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 4, 2008 5497).
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 4, 2008 5497).
+Acceptée en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+
+13
+
+131.227
+d)
+
+Constitutions cantonales
+
+les initiatives populaires demandant que des dispositions constitutionnelles
+ou des lois soient édictées, modifiées ou abrogées, lorsque le Grand Conseil
+ne veut pas leur donner suite ou leur oppose des contre-projets;
+
+e)14 les arrêtés du Grand Conseil selon le § 63, al. 1, let. b à d et f, de la présente
+constitution, lorsqu’ils n’auront pas été acceptés par la majorité absolue de
+tous les membres du Grand Conseil; si ce quorum est atteint, un quart de
+tous les membres du Grand Conseil peut néanmoins soumettre l’arrêté du
+Grand Conseil au vote populaire.
+2 Les décisions de l’assemblée communale ou du conseil des habitants sont soumises
+au vote populaire obligatoire dans la mesure prévue par la loi et le règlement communal.
+
+§ 63
+
+Votes populaires facultatifs
+
+1 Sont soumis au vote populaire, à la demande de 3000 citoyens actifs:
+
+a.
+
+les lois;
+
+b.
+
+les plans de base des activités publiques désignés par la loi, lorsqu’ils sont
+obligatoires;
+
+c.
+
+les traités internationaux et intercantonaux approuvés par le Grand Conseil;
+
+d.
+
+les arrêtés du Grand Conseil portant sur de nouvelles dépenses uniques de
+plus de 5 millions de francs ou sur de nouvelles dépenses annuelles de plus
+de 500 000 francs;
+
+e.
+
+les arrêtés du Grand Conseil concernant le recours à des capitaux extérieurs,
+lorsqu’ils entraînent un endettement supplémentaire du canton;
+
+f.
+
+d’autres arrêtés du Grand Conseil désignés par la loi.15
+
+2 Le vote populaire sur de nouvelles dépenses concernant des constructions ou des
+
+subventions à la construction ne peut être exclu et la compétence définitive ne peut
+être attribuée aux autorités que si, à la suite d’une loi ou d’un arrêté du Grand
+Conseil, lui-même soumis au vote populaire,
+a.
+
+les coûts ont été déterminés;
+
+b.
+
+pour des constructions cantonales, l’objet et le lieu ont été fixés;
+
+c.
+
+pour les subventions à la construction, les objets sont désignés.16
+
+3 Le Grand Conseil peut être autorisé à recourir à des capitaux extérieurs dans un but
+
+déterminé, à condition que le montant en soit fixé par une loi ou un arrêté du Grand
+Conseil, lequel est soumis au vote populaire.17
+14
+15
+16
+17
+
+14
+
+Acceptée en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+
+131.227
+
+Argovie
+
+4 Les décisions de l’assemblée communale ou du conseil des habitants sont soumises
+au vote populaire facultatif dans la mesure prévue par la loi et le règlement communal.
+
+§ 64
+
+Dépôt d’initiatives populaires
+
+1 3000 citoyens actifs peuvent demander une revision totale de la constitution ou que
+
+des dispositions particulières de la constitution ou qu’une loi soient édictées, modifiées ou abrogées.
+2 Les initiatives populaires sont présentées en termes généraux ou, à condition
+qu’elles ne demandent pas une revision totale de la constitution, sous la forme de
+projets rédigés. Celles qui demandent une revision partielle de la constitution doivent se limiter à un domaine uniforme de réglementation.
+
+§ 65
+
+Traitement des initiatives populaires
+
+1 Le Grand Conseil examine d’abord si l’initiative satisfait aux prescriptions relati-
+
+ves à la forme, si elle n’est pas contraire au droit fédéral et, dans la mesure où elle se
+rapporte à du droit du niveau de la loi, si elle est conforme au droit constitutionnel
+cantonal. Si elle ne satisfait pas à l’une de ces exigences, elle est déclarée nulle.
+2 S’il s’agit d’une initiative populaire valable présentée en termes généraux, le Grand
+
+Conseil fait un projet qui la réalise. Si le Grand Conseil ne veut pas donner suite à
+l’initiative, le peuple décide s’il doit se conformer à la demande.
+3 Le Grand Conseil peut opposer à l’initiative un contre-projet. En ce cas, le peuple
+doit décider simultanément dans un vote principal sur l’initiative et dans un vote
+éventuel sur le contre-projet.
+
+§ 66
+
+Consultations
+
+1 Lors de la préparation de projets, le Grand Conseil ou le Conseil d’Etat peut enten-
+
+dre les partis politiques cantonaux et les organisations intéressées.
+2 Lorsque des projets sont soumis au vote populaire obligatoire ou facultatif, il n’est
+pas permis de renoncer à une consultation. Chacun peut faire des propositions.
+
+§ 67
+
+Partis politiques
+
+1 Les partis politiques collaborent à la formation de l’opinion et de la volonté des
+
+citoyens actifs.
+2 Des subventions peuvent être accordées par la voie législative aux partis cantonaux
+
+dont les buts et l’organisation interne reposent sur des principes démocratiques.
+
+15
+
+131.227
+
+Constitutions cantonales
+
+Chapitre 5 Les autorités et leurs fonctions
+A. Généralités
+§ 68
+
+Les principes régissant l’efficacité de l’Etat et la séparation des
+pouvoirs
+
+1 Les autorités assurent la conformité au droit et l’efficacité des activités de l’Etat.
+Elles défendent l’intérêt public.
+2 L’organisation des autorités se fonde sur le principe de la séparation des pouvoirs.
+
+§ 69
+
+Eligibilité, incompatibilité et récusation
+
+1 Les personnes ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au
+
+Conseil d’Etat, dans les tribunaux et aux charges instituées par la présente constitution.
+2 Pour les charges exigeant des connaissances spéciales, il peut être prévu des conditions d’éligibilité supplémentaires,
+3 Nul ne peut être en même temps membre du Grand Conseil et du Conseil d’Etat ou
+
+membre de l’une de ces autorités et du Tribunal cantonal. D’autres incompatibilités
+sont réglées par la loi.
+4 Nul ne peut être membre du Grand Conseil s’il se trouve dans un rapport de service
+
+de droit public relevant du droit cantonal. Les exceptions compatibles avec le principe de la séparation des pouvoirs sont déterminées par la loi.
+5 Les membres des autorités et les fonctionnaires doivent se récuser dans les affaires
+qui les concernent directement.
+
+§ 70
+
+Période administrative et rapports de travail18
+
+1 La durée des fonctions des autorités est de quatre ans.
+2 La loi détermine, en tenant compte du §
+
+61, les collaborateurs qui sont élus pour
+une période administrative et ceux qui sont engagés sur une base contractuelle.19
+
+§ 71
+
+Siège
+
+Le siège du Grand Conseil, du Conseil d’Etat et du Tribunal cantonal est Aarau.
+
+18
+19
+
+16
+
+Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001
+(FF 2001 6190 art. 1 ch. 6 4659).
+Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001
+(FF 2001 6190 art. 1 ch. 6 4659).
+
+131.227
+
+Argovie
+
+§ 72
+
+Caractère public
+
+1 Toute personne a droit de consulter les dossiers administratifs.20
+2 Les délibérations du Grand Conseil et des tribunaux sont publiques.21
+3 La loi fixe les exceptions qu’imposent les intérêts publics et privés.
+
+§ 73
+
+Information
+
+1 Le public est informé en permanence de l’activité des autorités.
+2 Le Conseil d’Etat assure une information équilibrée des électeurs en vue des vota-
+
+tions cantonales.
+§ 74
+
+Engagement envers la constitution et la loi
+
+Avant leur entrée en fonction, les membres des autorités et les fonctionnaires
+s’engagent envers la constitution et la loi.
+§ 75
+
+Responsabilités
+
+1 Le canton et les communes répondent du dommage causé sans droit par leurs autorités
+
+ou leurs fonctionnaires dans l’exercice de leur activité officielle.
+2 Ils répondent également des dommages causés de manière licite par leurs autorités
+
+ou fonctionnaires, lorsque des particuliers en sont gravement lésés et qu’on ne peut
+leur demander de supporter eux-mêmes le dommage.
+3 La loi règle les responsabilités des membres des autorités et des fonctionnaires
+
+envers le canton et les communes.
+4 Les membres du Grand Conseil ne sont pas juridiquement responsables des décla-
+
+rations faites au Grand Conseil ou dans ses commissions. Le Grand Conseil peut
+cependant lever l’impunité pour une déclaration, lorsqu’il est manifeste qu’il en a été
+fait un usage abusif.
+
+B. Le Grand Conseil
+§ 76
+
+1. Position et composition
+
+1 Le Grand Conseil est l’autorité législative et la plus haute autorité de surveillance
+
+du canton.
+2 II se compose de 140 membres.22
+
+20
+21
+22
+
+Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
+(FF 2008 2273 art. 1 ch. 9, 2007 7197).
+Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
+(FF 2008 2273 art. 1 ch. 9, 2007 7197).
+Accepté en votation populaire du 18 mai 2003. Garanti par l’Ass. féd. le 10 mars 2004
+(FF 2004 1273 art. 1 ch. 5, 2003 7377).
+
+17
+
+131.227
+§ 77
+
+Constitutions cantonales
+
+2. Election
+
+1 Le peuple nomme le Grand Conseil selon le système proportionnel.
+2 Les districts forment les cercles électoraux. Les sièges sont répartis entre les grou-
+
+pements politiques en fonction de la force électorale de ces derniers dans le canton.23
+3 Les mandats sont répartis entre les cercles électoraux proportionnellement à la
+
+population résidante.24
+§ 78
+
+3. Les attributions du Grand Conseil
+a) législation
+
+1 Le Grand Conseil édicte sous forme de loi toutes les dispositions importantes,
+
+notamment celles qui définissent les droits et les devoirs des citoyens ou les grandes
+lignes de l’organisation du canton et des communes. Il règle l’exécution du droit
+fédéral sous la forme d’une loi, à moins que le droit fédéral, la présente constitution
+ou une loi n’en dispose autrement.25
+2 II peut édicter des décrets pour des dispositions d’exécution, dans la mesure où les
+
+lois l’y autorisent expressément. Les décrets ne sont pas soumis au vote populaire.
+3 Les lois doivent faire l’objet d’une double délibération.
+4 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être mises en
+
+vigueur immédiatement, si la majorité absolue de tous les membres du Grand
+Conseil décide l’urgence. Ces lois seront soumises ultérieurement au vote populaire
+conformément aux § 62, al. 1, let. b, ou 63, al. 1, let. a, de la présente constitution.26
+5 La loi peut prévoir l’applicabilité de dispositions d’exécution privées. Elle règle les
+
+conditions et les limites de cette applicabilité. 27
+§ 79
+
+b) Planification
+
+1 Le Grand Conseil approuve les plans des activités étatiques désignés par la loi.28
+2 La loi règle les effets juridiques de ces plans pour les autorités, l’implication du
+
+Grand Conseil et la procédure.29
+
+23
+24
+25
+26
+27
+28
+29
+
+18
+
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 4, 2008 5497).
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 4, 2008 5497).
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+131.227
+
+Argovie
+
+§ 80
+
+c) Haute surveillance parlementaire
+
+Le Grand Conseil exerce la haute surveillance sur toutes les autorités et tous les
+organes assumant des tâches cantonales.
+§ 81
+
+d) Etablissement du budget et rapport30
+
+1 Le Grand Conseil adopte le budget et approuve le rapport de gestion et les comptes
+
+annuels.31
+2 II décide, sous réserve des compétences du peuple, des nouvelles dépenses et du
+recours à des capitaux extérieurs.
+
+§ 82
+
+e) Autres attributions
+
+1 Le Grand Conseil:
+
+a)
+
+approuve les traités internationaux et intercantonaux, à moins que le Conseil
+d’Etat ne soit déclaré compétent par la loi pour conclure définitivement;
+
+b)
+
+exerce les droits de participation à l’Etat fédéral accordés aux cantons par la
+constitution fédérale32 (art. 86, 89, 89bis et 9333);
+
+c)
+
+peut prendre position sur les réponses aux consultations que le Conseil
+d’Etat adresse aux autorités fédérales;
+
+d)
+
+tranche les conflits de compétences entre les autorités cantonales;
+
+e)
+
+règle les traitements, pensions, retraites et rentes éventuelles aux invalides et
+survivants versés par le canton;
+
+f)
+
+fixe les émoluments à percevoir par le canton et ses établissements, à moins
+que la loi n’en dispose autrement;
+
+g)
+
+édicté les plans cantonaux d’affectation du territoire ayant une portée générale;
+
+h)
+
+élit les membres et les présidents des tribunaux cantonaux;
+
+i)
+
+accorde le droit de cité cantonal aux étrangers;
+
+k)
+
+exerce le droit de grâce;
+
+l)34 réglemente les marchés publics par décret.
+2 La loi peut attribuer au Grand Conseil de plus amples compétences, à condition
+
+qu’elles ne soient pas de nature législative.
+30
+31
+32
+33
+
+34
+
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+RS 101
+[RS 1 3; RO 1949 614, 1977 807 2228]. Aux dispositions mentionnées correspondent
+actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Constitution du 18 avril
+1999 (RS 101).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+19
+
+131.227
+
+Constitutions cantonales
+
+3 Lorsque des traités internationaux ou intercantonaux exigent des modifications
+constitutionnelles, celles-ci doivent être entreprises avant l’approbation ou la
+conclusion définitive.
+
+§ 83
+
+4. Règlement de procédure
+a) Constitution
+
+La présidence du Grand Conseil est constituée du président et de deux viceprésidents. Le président et les deux vice-présidents font chaque année l’objet d’une
+nouvelle élection.35
+§ 84
+
+b) Commissions et groupes
+
+1 En vue de préparer ses délibérations, le Grand Conseil peut constituer des commis-
+
+sions parmi ses propres membres.
+2 La loi peut attribuer à ces commissions des pouvoirs de décision déterminés faisant
+
+partie des attributions du Grand Conseil. Celui-ci doit cependant garder la possibilité
+de se charger lui-même d’une affaire.
+3 Les membres du Grand Conseil peuvent former des groupes, auxquels sont versées
+des subventions,
+
+§ 85
+
+c) Droit de présentation
+
+Le droit de soumettre au Grand Conseil de nouveaux objets pour qu’il en délibère
+appartient aux membres, aux groupes et aux commissions permanentes du Grand
+Conseil, au Conseil d’Etat et à l’organe de direction des tribunaux.36
+§ 86
+
+5. Droit d’organisation
+
+1 Si la constitution ne contient aucune disposition à ce sujet, les grandes lignes de
+
+l’organisation du Grand Conseil et des rapports entre ce dernier et le Conseil d’Etat
+ou le Tribunal cantonal sont réglées par la loi.
+2 Le Grand Conseil prend dans un règlement interne les autres dispositions relatives
+à la gestion.
+
+35
+36
+
+20
+
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+131.227
+
+Argovie
+
+C. Le Conseil d’Etat
+§ 87
+
+1. Position et composition
+
+1 Le Conseil d’Etat est l’autorité directoriale et l’autorité exécutive suprême du
+
+canton.
+2 II se compose de cinq membres.
+
+§ 88
+
+2. Election
+
+1 Le Conseil d’Etat est nommé par le peuple selon le système majoritaire.
+2 Un seul membre du Conseil d’Etat peut faire partie de l’Assemblée fédérale.
+
+§ 89
+
+3. Les attributions du Conseil d’Etat
+a) Activités, gouvernementales
+
+1 Le Conseil d’Etat détermine, sous réserve des compétences des électeurs et du
+
+Grand Conseil, les buts et moyens principaux de l’activité publique. Il planifie et
+coordonne les activités de l’Etat.
+2 II incombe en outre au Conseil d’Etat:
+
+a)
+
+de sauvegarder l’ordre et la sécurité publics,
+
+b)
+
+de représenter le canton à l’intérieur et à l’extérieur,
+
+c)
+
+d’entretenir les relations avec les autorités de la Confédération et des autres
+cantons,
+
+d)
+
+de conclure définitivement les traités internationaux et intercantonaux, pour
+autant que la loi lui en reconnaisse la compétence,
+
+e)
+
+d’organiser les élections, à moins que d’autres organes n’en soient chargés.
+
+§ 90
+
+b) Direction de l’administration
+
+1 Le Conseil d’Etat dirige l’administration cantonale. Il surveille les autres organes
+
+chargés de tâches publiques.
+2 II veille à la conformité au droit et à l’efficacité de l’activité de l’administration et
+assure, dans les limites de la constitution et de la loi, l’organisation adéquate de
+l’administration.
+3 Dans le cadre du budget concernant les domaines de gestion incombant au Grand
+
+Conseil, il adopte les budgets des domaines de gestion qui relèvent de sa compétence.37
+4 Il statue dans la mesure prévue par la loi sur les recours administratifs.38
+
+37
+38
+
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+21
+
+131.227
+
+Constitutions cantonales
+
+5 Il refuse l’application d’actes normatifs contraires au droit fédéral, au droit consti-
+
+tutionnel cantonal ou aux lois cantonales.39
+§ 91
+
+c) Législation
+
+1 Le Conseil d’Etat présente au Grand Conseil des projets de modifications constitu-
+
+tionnelles, de lois et de décrets.
+2 II peut édicter des dispositions législatives sous la forme de l’ordonnance. Le but
+
+de l’ordonnance et les principes relatifs à son contenu doivent être fixés dans la loi
+ou dans le décret.
+2bis Le Conseil d’Etat peut édicter les dispositions nécessaires à l’exécution du droit
+fédéral,
+
+a.
+
+lorsque le droit fédéral détermine le contenu du droit d’exécution au sens de
+l’al. 2,
+
+b.
+
+dans les autres cas, lorsqu’il y a urgence; les dispositions des ordonnances
+perdent leur validité au plus tard deux ans après leur entrée en vigueur.40
+
+3 II édicté les ordonnances requises par les traités internationaux et intercantonaux, à
+
+moins que des lois cantonales ne soient nécessaires.
+4 II peut en outre édicter des ordonnances en vue de parer à des perturbations présen-
+
+tes ou imminentes de l’ordre et de la sécurité publics et de prévenir des détresses
+sociales. De telles ordonnances deviennent caduques au plus tard deux ans après leur
+entrée en vigueur.
+5 La compétence législative du Conseil d’Etat n’est pas délégable.
+
+§ 92
+
+4. Système collégial
+
+1 Le Conseil d’Etat prend ses arrêtés en tant qu’autorité collégiale.
+2 II nomme le Landammann et le Landstatthalter pour la durée d’une année. Une
+réélection pour l’année suivante est exclue.
+3 Le chancelier dirige la chancellerie, qui fonctionne comme état-major général du
+Conseil d’Etat.
+
+§ 93
+
+5. Administration cantonale
+
+1 L’administration cantonale est subdivisée en départements. Des unités administra-
+
+tives décentralisées peuvent être formées.
+2 Les départements sont dirigés par des membres du Conseil d’Etat.
+3 Des charges administratives cantonales peuvent être déléguées à des institutions
+indépendantes, des communes, des organisations intercantonales ou intercommuna-
+
+39
+40
+
+22
+
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+
+131.227
+
+Argovie
+
+les ou des entreprises d’économie mixte. A titre d’exception, même des organisations de droit privé peuvent être chargées de l’accomplissement de telles tâches, à
+condition que soient assurés la protection juridique des citoyens et le droit de surveillance du Conseil d’Etat.
+§ 94
+
+6. Droit relatif à l’organisation et aux établissements
+
+1 Pour autant que la constitution ne contienne aucune disposition en la matière, les
+
+grandes lignes de l’organisation du Conseil d’Etat, de l’administration cantonale et
+du droit des fonctionnaires sont réglées par la loi.
+2 Les établissements non indépendants peuvent, aux conditions qui régissent le droit
+du Conseil d’Etat de prendre des ordonnances, édicter des dispositions concernant
+leur organisation et l’utilisation de leurs installations.
+3 Les établissements indépendants axent, dans les limites de la loi, leur organisation
+et les émoluments qui leur reviennent.
+
+D. Les tribunaux
+§ 95
+
+1. Autonomie judiciaire
+
+1 Les tribunaux sont indépendants et sont soumis uniquement à la loi et au droit.
+2 Ils sont tenus de refuser l’application d’actes normatifs contraires au droit fédéral,
+au droit constitutionnel cantonal ou aux lois cantonales.
+
+§ 96
+
+2. Administration de la justice et direction des tribunaux41
+
+1 L’administration de la justice est l’affaire des tribunaux. Sous réserve de la compétence d’autres autorités, l’organe de direction des tribunaux planifie l’activité des
+tribunaux et adopte leur budget. Il représente les tribunaux dans les relations avec
+d’autres autorités.42
+2 Deux membres seulement du Tribunal cantonal peuvent faire partie de l’Assemblée
+
+fédérale.
+§ 97
+
+3. Organisation judiciaire et procédure
+a) Généralités
+
+1 Les tribunaux et leur procédure seront organisés clairement et simplement par la
+
+loi. Il faut que le droit puisse être dit sûrement et rapidement.
+2 Le canton pourvoit à la création d’offices de renseignements juridiques gratuits.
+
+41
+42
+
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+23
+
+131.227
+
+Constitutions cantonales
+
+3 Des tribunaux existent pour la juridiction civile, pénale et administrative. Un
+tribunal peut être institué pour plusieurs juridictions.
+4 La juridiction arbitrale est reconnue dans les différends en matière de droits patrimoniaux. Les jugements d’arbitrage peuvent être déférés à des tribunaux étatiques
+conformément à la loi.
+5 L’organe de direction des tribunaux peut adopter en la forme d’un règlement des
+
+dispositions sur l’organisation des tribunaux. La loi ou un décret arrêtent le but et les
+principes d’organisation matérielle du règlement.43
+§ 98
+
+b) Tribunaux civils
+
+1 La juridiction civile est exercée par:
+
+a)
+
+les juges de paix,
+
+b)
+
+les présidents des tribunaux de district,
+
+c)
+
+les tribunaux de district,
+
+d)
+
+le Tribunal cantonal.
+
+2 Les différends relatifs au droit du travail, au droit commercial et au droit du bail
+
+peuvent être attribués à des tribunaux spéciaux.
+§ 99
+
+c) Tribunaux pénaux
+
+1 La juridiction pénale est exercée par:
+
+a)
+
+les juges des mandats de répression,
+
+b)
+
+les tribunaux de district,
+
+c)
+
+les tribunaux pour enfants,
+
+d)
+
+le Tribunal cantonal.
+
+2 La loi peut autoriser des offices administratifs cantonaux et des autorités commu-
+
+nales à infliger des amendes minimes.
+3 La loi peut donner aux autorités fiscales et aux tribunaux administratifs la compé-
+
+tence d’infliger les amendes de droit pénal fiscal prévues par le droit fédéral pour
+violation des obligations de procédure et soustraction d’impôt.44
+§ 100
+
+d) Tribunaux administratifs
+
+1 La juridiction administrative est exercée par:
+
+a)
+
+43
+44
+
+24
+
+les commissions de recours et d’estimation,
+
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 18 avril 1999. Garantie par l’Ass. féd. le 14 juin 2000
+(FF 2000 3419 art. 1 ch. 5 1048).
+
+131.227
+
+Argovie
+
+b)
+
+le tribunal des assurances,
+
+c)
+
+le tribunal administratif.
+
+2 Le tribunal administratif statue sur les conflits de compétences entre les autorités
+
+administratives et les tribunaux administratifs.
+
+E. Ombudsman
+§ 101
+
+Ombudsman
+
+La loi peut créer l’office d’ombudsman cantonal.
+
+Chapitre 6 La division du canton
+A. Les districts
+§ 102
+
+Position et tâches
+
+Les districts sont des organisations territoriales décentralisées du canton, chargées de
+tâches relevant de l’administration cantonale et de la justice ainsi que des élections.
+Il existe des tribunaux et des préfectures.
+§ 103
+
+Enumération
+
+1 Le canton comprend les districts d’Aarau, Baden, Bremgarten, Brougg, Kulm, Lau-
+
+fenbourg, Lenzbourg, Mûri, Rheinfelden, Zofingue et Zurzach.
+2 La loi peut procéder à des modifications de frontières. Les communes intéressées
+seront préalablement entendues.
+
+B. Les communes
+§ 104
+
+Position et tâches
+
+1 Les communes sont des corporations autonomes de droit public. Elles ont pour but de
+
+promouvoir le bien et l’épanouissement de leurs habitants.
+2 Les
+
+communes politiques accomplissent les tâches d’importance locale, pour
+autant que celles-ci ne soient pas de la compétence d’autres organisations.
+
+3 Les communes bourgeoises administrent les biens bourgeoisiaux locaux, soutien-
+
+nent les communes politiques et encouragent la vie culturelle.
+
+25
+
+131.227
+§ 105
+
+Constitutions cantonales
+
+Effectif
+
+1 Pour la fusion, la division ou une nouvelle répartition des communes politiques,
+
+l’accord des communes intéressées exprimé par un vote et l’approbation du Grand
+Conseil sont nécessaires.
+2 II ne peut y avoir, dans une commune politique, qu’une seule commune bourgeoi-
+
+se. Les communes bourgeoises peuvent fusionner avec les communes politiques
+correspondantes, si les deux communes le décident.
+§ 106
+
+Autonomie
+
+1 Les communes sont autorisées, dans les limites fixées par la constitution et la loi, à
+
+s’organiser elles-mêmes, à élire leurs autorités et leurs fonctionnaires, à accomplir
+leurs tâches comme elles l’entendent et à administrer en toute indépendance leurs
+affaires publiques.
+2 Le législateur laisse aux communes la plus grande marge d’action possible.
+
+§ 107
+
+Organisation
+
+1 Les organes nécessaires à chaque commune sont l’ensemble des citoyens s’exprimant
+
+par la voie des urnes, l’assemblée communale ou le conseil des habitants, le conseil
+communal et le maire.
+2 Les communes établissent, dans les limites fixées par la constitution et la loi, leur
+organisation dans un règlement communal.
+
+§ 108
+
+Collaboration des communes; fusions45
+
+1 Le canton encourage et règle la collaboration entre les communes. Il peut soutenir
+
+la fusion de communes.46
+2 En vue d’accomplir certaines tâches, plusieurs communes peuvent s’associer en
+unions de communes. L’organisation en est fixée dans des statuts, qui sont soumis à
+l’approbation du Conseil d’Etat.
+3 La loi peut obliger les communes à former des unions de communes ou à adhérer à
+une union de communes.
+4 Les électeurs des communes associées ont dans les unions de communes, confor-
+
+mément à la loi, les droits de vote, de plainte et de décision.
+
+45
+46
+
+26
+
+Accepté en votation populaire du 30 nov. 2003. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+Accepté en votation populaire du 30 nov. 2003. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+131.227
+
+Argovie
+
+Chapitre 7
+
+Etat et Eglise
+
+§ 109
+
+Communautés Religieuses
+
+1 L’Eglise évangélique réformée, l’Eglise catholique romaine et l’Eglise catholique
+
+chrétienne sont reconnues églises nationales, avec autonomie de droit public et
+personnalité juridique propre.
+2 Le Grand Conseil peut reconnaître comme étant de droit public d’autres églises et
+
+communautés religieuses; dans ce cas, les prescriptions ci-après leur sont applicables
+par analogie.
+3 Les autres communautés religieuses relèvent du droit privé. Elles ont la possibilité
+dé faire inscrire l’appartenance de leurs membres dans les registres publics.
+
+§ 110
+
+Autonomie des églises nationales
+
+1 Les
+
+églises nationales s’organisent en toute indépendance selon des principes
+démocratiques, dans les limites fixées par la présente constitution.
+2 Elles se donnent un statut d’organisation, dont le texte et les modifications ultérieures sont soumises à l’approbation du Grand Conseil. Celle-ci sera accordée, si le
+statut d’organisation n’est contraire ni au droit fédéral ni au droit cantonal.
+3 Le synode est l’organe suprême de chaque église nationale. Il nomme l’organe
+
+exécutif et édicté le statut d’organisation.
+§ 111
+
+Appartenance aux églises nationales
+
+1 Les habitants du canton appartiennent à l’église nationale de leur confession, s’ils
+
+remplissent les conditions exigées dans le statut d’organisation.
+2 La sortie peut se faire en tout temps par une déclaration écrite.
+3 Le droit de vote est réglé par le statut d’organisation.
+
+§ 112
+
+Paroisses
+
+1 Les églises nationales se composent de paroisses, selon les dispositions de leur
+
+statut d’organisation.
+2 Les paroisses sont des corporations autonomes de droit public dotées d’une personnalité juridique propre. Chaque paroisse élit un conseil de paroisse en tant qu’organe
+exécutif, ses délégués au synode et ses pasteurs ou curés.
+
+§ 113
+
+Finances
+
+1 Les paroisses peuvent percevoir auprès de leurs membres des impôts en vue de
+
+l’accomplissement
+d’organisation.
+
+des
+
+tâches
+
+ecclésiastiques
+
+énumérées
+
+dans
+
+le
+
+statut
+
+27
+
+131.227
+
+Constitutions cantonales
+
+2 L’assujettissement à l’impôt se conforme à la législation fiscale et au système de
+
+taxation de l’Etat. Le statut d’organisation doit prévoir un droit de référendum pour
+les décisions des paroisses relatives au taux d’imposition et aux dépenses.
+3 Les églises nationales ont le droit de demander à leurs paroisses des contributions
+
+fixées selon des règles uniformes.
+4 Les églises nationales assurent la compensation financière entre les paroisses.
+5 Les églises nationales et les paroisses administrent leur fortune et leurs revenus en
+toute indépendance, selon les principes appliqués par l’Etat dans l’administration des
+biens et des revenus publics.
+
+§ 114
+
+Protection juridique
+
+1 Les églises nationales procurent aux membres des confessions et aux paroisses une
+
+protection juridique suffisante.
+2 Les décisions de dernière instance des autorités des églises nationales peuvent faire
+
+l’objet de recours auprès d’organes publics, dans les limites fixées par la législation.
+Il appartient à ces organes de contrôler la conformité des décisions en cause avec la
+constitution et le statut d’organisation.
+§ 115
+
+Rapports avec l’évêché de Bâle
+
+Les rapports d’évêché de l’Eglise catholique romaine seront conformes aux conventions signées par les cantons diocésains entre eux et avec la curie. La représentation
+du canton à la conférence diocésaine de l’évêché de Baie est assurée par les délégués
+de l’Eglise catholique romaine.
+
+Chapitre 8
+
+Régime financier
+
+§ 116
+
+Budget et planification financière
+
+1 La gestion du budget sera économique, adaptée à la conjoncture et, à la longue
+
+équilibrée. L’observation de ces principes devra faire l’objet d’un contrôle suffisant.
+2 Le canton et les communes veillent à une planification complète des tâches et des
+
+finances, qui doit concorder avec la planification financière de la Confédération.
+3 On examinera régulièrement les tâches et les dépenses quant à leur nécessité et à
+leur opportunité, leurs conséquences financières et leur tolérabilité.
+
+§ 117
+
+Bases légales
+
+1 Le budget cantonal, le prélèvement de taxes cantonales et la péréquation financière
+
+sont réglés par la loi. Le Grand Conseil est autorisé à fixer le taux d’imposition dans
+les limites fixées par la loi.
+2 Les communes perçoivent leurs impôts selon le droit cantonal. Elles fixent le taux
+
+d’imposition.
+28
+
+131.227
+
+Argovie
+
+§ 118
+
+Provenance des fonds
+
+1 Le canton et les communes se procurent les fonds qui leur sont nécessaires par:
+
+a)
+
+la perception d’impôts, d’émoluments et de contributions,
+
+b)
+
+les produits de la fortune,
+
+c)
+
+des contributions et des parts aux recettes de corporations, entreprises et établissements publics,
+
+d)
+
+par le recours à des prêts et emprunts.
+
+2 Les unions de communes couvrent leurs dépenses par des prestations de leurs
+
+membres ainsi que par des émoluments et des contributions.
+§ 119
+
+Aménagement des impôts
+
+1 Dans l’aménagement des impôts, on observera les principes de la solidarité et de la
+
+capacité des contribuables.
+2 On calculera les impôts de telle manière que la charge totale des contribuables soit
+
+socialement supportable, qu’on n’exige pas trop de la capacité productive de
+l’économie, que la volonté de se constituer un revenu et une fortune n’en soit pas
+affaiblie et que la prévoyance personnelle en soit encouragée.
+3 Les fraudes fiscales et les résistances à la perception des impôts seront réprimées
+
+efficacement.
+§ 120
+
+Péréquation financière
+
+1 Le canton assure la péréquation financière.
+2 La péréquation financière doit créer une situation d’équilibre dans l’imposition
+
+fiscale et dans les prestations des communes; elle permettra un développement des
+communes qui répond aux exigences de l’époque.
+3 Le versement de contributions à la péréquation financière peut, sur la base de la loi,
+être lié à des conditions et à des charges.
+
+Chapitre 9
+
+La revision de la constitution
+
+§ 121
+
+1. Possibilité de révision
+
+La constitution peut être revisée en tout temps, en tout ou en partie.
+§ 122
+
+2. Revisions partielles
+
+1 Les revisions partielles de la constitution seront entreprises par la voie législative et
+
+soumises obligatoirement au vote populaire.
+
+29
+
+131.227
+
+Constitutions cantonales
+
+2 Peuvent faire l’objet d’une revision partielle:
+
+a)
+
+une disposition constitutionnelle particulière, ou
+
+b)
+
+plusieurs dispositions constitutionnelles formant un domaine de réglementation uniforme.
+
+§ 123
+
+3. Révisions totales
+a) Introduction d’une revision totale
+
+1 Le peuple décide préalablement, sur la base d’une initiative populaire ou d’un
+
+arrêté du Grand Conseil, s’il convient d’entreprendre une revision totale de la constitution.
+2 La revision totale doit être entreprise par une constituante.
+
+§ 124
+
+b) Elaboration par la constituante
+
+1 La constituante est élue sur l’ordre du Conseil d’Etat, parmi tous les électeurs, avec
+
+le même nombre de membres et de la même manière que le Grand Conseil.
+2 La constituante édicte un règlement interne et détermine sa manière de procéder.
+
+§ 125
+
+c) Vote populaire
+
+La constitution revisée est soumise au vote du peuple.
+
+Chapitre 10 Régime transitoire
+§ 126
+
+Entrée en vigueur
+
+1 La présente constitution entrera en vigueur le 1er janvier de l’année qui suivra
+
+l’octroi de la garantie par l’Assemblée fédérale.47
+2 A cette même date sera abrogée la Constitution du canton d’Argovie du 23 avril
+
+1885.48
+§ 126a49
+
+Désignation des personnes et des fonctions
+
+Dans la Constitution cantonale, la désignation des personnes et des fonctions
+s’adresse aux deux sexes.
+
+47
+48
+49
+
+30
+
+L’octroi de la garantie a eu lieu le 15 déc. 1981 (FF 1981 III 1091).
+[Recueil des lois du Canton d’Argovie, AGS 1 1]
+Accepté en votation populaire du 5 juin 2005. Garantie par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 4 2725).
+
+131.227
+
+Argovie
+
+§ 127
+
+Abrogation du droit actuel
+
+Les dispositions du droit actuel qui sont incompatibles avec la présente constitution
+sont abrogées. Demeurent réservées les dispositions spéciales de ce régime transitoire.
+§ 128
+
+Maintien limité du droit actuel
+
+1 Les actes normatifs édictés selon une procédure qui n’est plus prévue dans la
+
+présente constitution demeurent en vigueur.
+2 La modification de ces actes normatifs se fera selon la présente constitution. Les
+dispositions qui, selon cette dernière, doivent être prises sous la forme de lois ne
+pourront être modifiées que par la voie de la législation.
+3 Les dispositions relatives à l’accomplissement de tâches publiques qui n’ont pas
+une base constitutionnelle au sens du § 26, al. 1, de la présente constitution demeurent en vigueur jusqu’à leur modification.
+4 Le § 82, al. 3, de la présente constitution s’applique à la modification des traités
+internationaux et intercantonaux actuellement en vigueur.
+5 Les propositions faites au Grand Conseil d’édicter des dispositions légales ou
+
+d’adopter des arrêtés selon le § 63 de la présente constitution sont traitées selon
+l’ancien droit si elles sont pendantes devant le Grand Conseil au moment de l’entrée
+en vigueur de la modification constitutionnelle du 18 décembre 2001.50
+§ 129
+
+Compétences accordées aux autorités: délais transitoires
+
+1 Cinq ans au plus tard après l’entrée en vigueur de la présente constitution, les
+
+compétences accordées au Grand Conseil et au Conseil d’Etat d’autoriser des dépenses, de souscrire des emprunts ou de légiférer deviennent caduques si elles ne sont
+pas conformes aux § 63, al. 1, 2 et 3, 78, al. 1 et 2 ou 91, al. 2 de la présente constitution.
+2 Le Grand Conseil peut, dans un délai de cinq ans à partir de l’entrée en vigueur de
+la présente constitution, adapter ces compétences accordées aux autorités aux dispositions des § 63, al. 2 et 3, 78, al. 2 et 91, al. 2. Dans la mesure où ces arrêtés ne
+peuvent pas être édictés sous forme de décrets ou d’ordonnances au sens des § 78,
+al. 2 et 91, al. 2, ils sont soumis au vote populaire conformément aux § 63, al. 1 et
+131 de la présente ordonnance.
+
+§ 130
+
+Droit nouveau
+
+1 Si du droit nouveau doit être édicté, les autorités l’élaboreront activement.
+2 La législation relative au §
+
+69, al. 3 et 4, devra être soumise au vote du peuple au
+plus tard une année avant le début de la législature 1985/89.
+
+50
+
+Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 6, 2002 6213).
+
+31
+
+131.227
+
+Constitutions cantonales
+
+3 Les églises nationales soumettront leurs statuts d’organisation au Grand Conseil,
+
+pour approbation, dans un délai de trois ans à partir de l’entrée en vigueur de la
+présente constitution.
+§ 131
+
+Demande de votations populaires facultatives
+
+Jusqu’à la promulgation de dispositions légales, on appliquera, en ce qui concerne le
+droit de demander des votes populaires facultatifs au sens du § 63, al. 1 de la présente constitution, les dispositions suivantes:
+
+51
+
+32
+
+a)
+
+Le délai référendaire est de 90 jours à partir de la publication officielle des
+actes normatifs et arrêtés soumis au référendum facultatif.
+
+b)
+
+L’adhésion à la demande de référendum s’exprime par la signature individuelle sur des listes de signatures.
+
+c)
+
+Chaque liste de signatures doit contenir la désignation de l’acte normatif ou
+de l’arrêté soumis au référendum avec la date de son adoption par le Grand
+Conseil, la commune politique du signataire ayant le droit de vote et la mention que celui qui aura falsifié le chiffre de signatures recueillies à l’appui
+d’une demande de référendum est punissable (art. 282 CP51).
+
+d)
+
+L’électeur doit apposer de sa main et lisiblement son nom sur la liste de signatures et donner toutes les indications permettant de vérifier son identité,
+telles que prénom, année de naissance et adresse. Il ne peut signer qu’une
+fois la même demande de référendum.
+
+e)
+
+Les listes de signatures doivent être adressées suffisamment tôt avant
+l’expiration du délai référendaire à la chancellerie de la commune politique
+où le signataire a le droit de vote. Le secrétaire communal atteste gratuitement que les signataires sont électeurs dans la commune et renvoie ensuite
+sans retard les listes aux expéditeurs.
+
+f)
+
+L’attestation doit indiquer en toutes lettres ou en chiffres le nombre des signatures attestées; elle doit être datée, signée de sa propre main par le secrétaire communal et munie du timbre de celui qui délivre l’attestation.
+
+g)
+
+L’attestation de la qualité d’électeur est refusée lorsque les conditions indiquées aux lettres c) et d) du présent paragraphe ne sont pas remplies. Le motif du refus est indiqué sur la liste de signatures. Si l’électeur a signé plusieurs fois la demande, seule l’une des signatures est attestée.
+
+h)
+
+La demande de référendum doit être déposée à la Chancellerie d’Etat avant
+l’expiration du délai référendaire.
+
+i)
+
+La Chancellerie d’Etat peut ordonner de remédier aux défauts affectant
+l’attestation avant et après l’expiration du délai référendaire, si
+l’aboutissement du référendum en dépend.
+
+RS 311.0
+
+131.227
+
+Argovie
+
+k)
+
+Sont nulles les signatures qui figurent sur des listes ne satisfaisant pas aux
+exigences mentionnées ou déposées après l’expiration du délai référendaire,
+ainsi que les signatures données par des personnes dont la qualité d’électeur
+n’a pas été attestée ou pour lesquelles l’attestation est nulle ou a été accordée
+à tort.
+
+1)
+
+Après l’expiration du délai référendaire, le Conseil d’Etat constate si le référendum a valablement abouti, et publie la décision y relative dans la Feuille
+officielle du canton d’Argovie, en indiquant le nombre des signatures valables et des signatures nulles.
+
+§ 132
+
+Dispositions transitoires diverses
+
+1 Les autorités et les fonctionnaires terminent selon le droit actuel la période admi-
+
+nistrative en cours au moment de l’entrée en vigueur de la présente constitution.
+2 Jusqu’à l’entrée en vigueur des actes législatifs au sens du § 69, al. 3 et 4, de la
+présente constitution, on appliquera les dispositions de la constitution actuelle en ce
+qui concerne les incompatibilités en raison de la parenté au sein des autorités ainsi
+que l’éligibilité au Grand Conseil.
+3 La réélection des suppléants des préfets qui sont en fonction au moment de l’entrée
+
+en vigueur de la présente constitution n’est pas soumise à la disposition du § 61, al.
+1, let. g.
+
+33
+
+131.227
+
+Constitutions cantonales
+
+Table des matières
+Chapitre 1 Principes généraux
+§ 1 ................................................................. Peuple et pouvoir de l’Etat
+§ 2 ...................................................... Orientation de l’activité publique
+§ 3 ......................................................... Rapports avec la Confédération
+§ 4 ........................................................ Rapports avec les autres cantons
+§ 5 ......................................................................................... Communes
+§ 6 ........................................................................................ Droit de cité
+
+Chapitre 2 Droits fondamentaux
+§ 7 ..................................................................................... 1. Application
+§ 8 ........................................................................................... 2. Limites
+§ 9 ............................................ 3. Sauvegarde de la dignité de l’homme
+.......................................................... 4. Les divers droits fondamentaux
+§ 10 ..................................................................... a) Egalité devant la loi
+§ 11 .......................................... b) Liberté de conscience et de croyance
+§ 12 .......................................... c) Liberté des communautés religieuses
+§ 13 .............................................. d) Liberté d’opinion et d’information
+§ 14 .................................................... e) Liberté de la science et des arts
+§ 15 ........................................................ f) Droit à la liberté personnelle
+..................................................... et à la sauvegarde de la sphère privée
+§ 16 ................................................................... g) Liberté de circulation
+§ 17 ........................................................................ h) Liberté de réunion
+§ 18 .....................................................................i) Liberté d’association
+§ 19 ........................................................................ k) Liberté de pétition
+§ 20 ..................................................................... 1) Liberté économique
+§ 21 .............................................................. m) Garantie de la propriété
+§ 22 ................................................ n) Garanties générales de procédure
+§ 23 ................................................. o) Garanties spéciales de procédure
+§ 24 .............................................p) Actes normatifs rétroactifs interdits
+
+Chapitre 3 Les tâches publiques
+A. Généralités
+§ 25 .................................................................................... Buts de l’Etat
+§ 26 ............................................................................... Bases juridiques
+§ 27 .................................................................. Ordre et sécurité publics
+
+34
+
+131.227
+
+Argovie
+
+B. Les diverses tâches
+........................................................................ 1. Education et formation
+§ 28 .............................................................................................. a) Base
+§ 29 .............. b) Ecoles primaires et enfantines, écoles spéciales, foyers
+§ 30 ........................ c) Ecoles secondaires, formation professionnelle et
+..................................................................................... perfectionnement
+§ 31 ........................................................................ d) Autorités scolaires
+§ 32 ....................................................................................e) Universités
+§ 33 ............................................................................... f) Ecoles privées
+§ 34 ............................................................... g) Prise en charge des frais
+§ 35 ..... h) Principes régissant renseignement dans les Écoles publiques
+§ 36 ....................................................................... 2. Politique culturelle
+§ 37 ............................................................ 3. Diversité de l’information
+...................................................................................... 4. Régime social
+§ 38 ................................................................ a) Protection de la famille
+§ 38bis ............................................................ abis) Intérêts de la jeunesse
+§ 39 ........................................................................ b) Assistance sociale
+§ 40 .................................................. c) Exécution des peines et mesures
+§ 41 ......................................................................5. Politique de la santé
+............................................................ 6. Protection de l’environnement
+§ 42 ....................................................................................a) Généralités
+§ 43 ............................................................................. b) Eaux minérales
+§ 44 ................................................................c) Elimination des déchets
+.......................................... 7. Organisation du territoire et constructions
+§ 45 .......................................................... a) Aménagement du territoire
+§ 46 ......................................................................... b) Choses publiques
+§ 47 ................................................................................c) Constructions
+§ 48 ...................................................................... 8. Minorités ethniques
+§ 49 ..................................................................................... 9. Transports
+.......................................................................... 10. Régime économique
+§ 50 ................................ a) Buts d’une politique économique cantonale
+§ 51 ........................................................... b) Agriculture et sylviculture
+§ 52 ...........................................c) Prescriptions en matière économique
+§ 53 .......................................................... d) Approvisionnement en eau
+§ 54 .................................................... e) Approvisionnement en énergie
+§ 55 ............................................................................. f) Droits régaliens
+§ 55bis ................................................................................... fbis) Loteries
+§ 56 ............................................................... g) Assurances obligatoires
+§ 57 ......................................................................... h) Banque cantonale
+
+35
+
+131.227
+
+Constitutions cantonales
+
+§ 58 ................................................................................ i) Participations
+
+Chapitre 4 Droits et devoirs politiques du peuple
+§ 59 .....................................................................................Droit de vote
+§ 60 ..................................................................Exercice du droit de vote
+§ 61 ......................................................................... Elections populaires
+§ 62 ........................................................... Votes populaires obligatoires
+§ 63 .............................................................. Votes populaires facultatifs
+§ 64 .......................................................... Dépôt d’initiatives populaires
+§ 65 ............................................... Traitement des initiatives populaires
+§ 66 .................................................................................... Consultations
+§ 67 ................................................................................ Partis politiques
+
+Chapitre 5 Les autorités et leurs fonctions
+A. Généralités
+§ 68 ................................ Les principes régissant l’efficacité de l’Etat et
+....................................................................... la séparation des pouvoirs
+§ 69 .......................................... Eligibilité, incompatibilité et récusation
+§ 70 .................................... Période administrative et rapports de travail
+§ 71 ................................................................................................. Siège
+§ 72 ............................................................................... Caractère public
+§ 73 .......................................................................................Information
+§ 74 ....................................... Engagement envers la constitution et la loi
+§ 75 .................................................................................Responsabilités
+
+B. Le Grand Conseil
+§ 76 ................................................................ 1. Position et composition
+§ 77 ........................................................................................ 2. Election
+.......................................................3. Les attributions du Grand Conseil
+§ 78 ..................................................................................... a) législation
+§ 79 ................................................................................. b) Planification
+§ 80 ................................................. c) Haute surveillance parlementaire
+§ 81 ..............................................d) Etablissement du budget et rapport
+§ 82 ........................................................................ e) Autres attributions
+......................................................................4. Règlement de procédure
+§ 83 .................................................................................. a) Constitution
+§ 84 .............................................................. b) Commissions et groupes
+§ 85 .................................................................... c) Droit de présentation
+§ 86 ..................................................................... 5. Droit d’organisation
+
+36
+
+131.227
+
+Argovie
+
+C. Le Conseil d’Etat
+§ 87 ................................................................ 1. Position et composition
+§ 88 .........................................................................................2. Election
+....................................................... 3. Les attributions du Conseil d’Etat
+§ 89 ........................................................ a) Activités, gouvernementales
+§ 90 ....................................................... b) Direction de l’administration
+§ 91 .................................................................................... c) Législation
+§ 92 ..........................................................................4. Système collégial
+§ 93 ............................................................. 5. Administration cantonale
+§ 94 ...................... 6. Droit relatif à l’organisation et aux établissements
+
+D. Les tribunaux
+§ 95 .................................................................... 1. Autonomie judiciaire
+§ 96 ................ 2. Administration de la justice et direction des tribunaux
+................................................... 3. Organisation judiciaire et procédure
+§ 97 ....................................................................................a) Généralités
+§ 98 ........................................................................... b) Tribunaux civils
+§ 99 .........................................................................c) Tribunaux pénaux
+§ 100 ............................................................ d) Tribunaux administratifs
+
+E. Ombudsman
+§ 101 ................................................................................... Ombudsman
+
+Chapitre 6 La division du canton
+A. Les districts
+§ 102 ............................................................................ Position et tâches
+§ 103 ................................................................................... Enumération
+
+B. Les communes
+§ 104 ............................................................................ Position et tâches
+§ 105 ............................................................................................ Effectif
+§ 106 ...................................................................................... Autonomie
+§ 107 .................................................................................... organisation
+§ 108 ............................................Collaboration des communes; fusions
+
+Chapitre 7 Etat et Eglise
+§ 109 ............................................................. Communautés Religieuses
+§ 110 .................................................. Autonomie des églises nationales
+§ 111 .............................................. Appartenance aux églises nationales
+§ 112 ......................................................................................... Paroisses
+§ 113 .......................................................................................... Finances
+§ 114 ........................................................................ Protection juridique
+37
+
+131.227
+
+Constitutions cantonales
+
+§ 115 ..................................................... Rapports avec l’évêché de Bâle
+
+Chapitre 8 Régime financier
+§ 116 .................................................. Budget et planification financière
+§ 117 .................................................................................. Bases légales
+§ 118 ..................................................................... Provenance des fonds
+§ 119 .............................................................. Aménagement des impôts
+§ 120 ....................................................................Péréquation financière
+
+Chapitre 9 La revision de la constitution
+§ 121 ................................................................ 1. Possibilité de révision
+§ 122 .................................................................... 2. Revisions partielles
+................................................................................. 3. Révisions totales
+§ 123 .............................................. a) Introduction d’une revision totale
+§ 124 .................................................. b) Elaboration par la constituante
+§ 125 ............................................................................ c) Vote populaire
+
+Chapitre 10 Régime transitoire
+§ 126 ........................................................................... Entrée en vigueur
+§ 126a ................................. Désignation des personnes et des fonctions
+§ 127 ............................................................. Abrogation du droit actuel
+§ 128 ....................................................... Maintien limité du droit actuel
+§ 129 ..............Compétences accordées aux autorités: délais transitoires
+§ 130 ................................................................................. Droit nouveau
+§ 131 ............................... Demande de votations populaires facultatives
+§ 132 ................................................... Dispositions transitoires diverses
+
+38
