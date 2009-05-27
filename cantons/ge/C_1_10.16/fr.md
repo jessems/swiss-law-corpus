@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.16"
 title: "Règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/175724/fr"
+version: "2009-05-28"
+source: "https://www.lexfind.ch/tolv/175725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31449"
 format: "pdf"
 ---
@@ -331,9 +331,8 @@ Equipes de formatrices et de formateurs – coordinatrices ou coordinateurs d’
 le fonctionnement des équipes.
 3 La coordinatrice ou le coordinateur d’un domaine siège au groupe d’orientation et d’analyse des pratiques.
 Art. 34 Conseil tripartite
-1 Le conseil tripartite est un organe de participation et de régulation qui réunit, sous la présidence d’un membre de la direction de l’institut, des maîtresses et maîtres en formation et
-des formatrices et formateurs.
-2 Il est composé de 21 membres, la personne chargée de la présidence y compris, élus selon les règles propres à chaque instance.
+Le conseil tripartite est un organe de participation et de régulation qui réunit, sous la présidence d’un membre de la direction de l’institut, des maîtresses et maîtres en formation et des
+formatrices et formateurs.
 
 Chapitre IV Partenariats au niveau cantonal et régional
 Art. 35 Partenariats
@@ -357,34 +356,34 @@ pédagogie pour la formation professionnelle de Lausanne.
 Titre IV(6) Dispositions finales et transitoires
 Art. 36 Clause abrogatoire
 Le règlement concernant l’obtention du certificat d’aptitude à l’enseignement secondaire, du 7 mai 1965, est abrogé.
-Art. 37(6) Dispositions transitoires pour l'année scolaire 2008-2009
-1 Les articles 3 à 20 du présent règlement ne s'appliquent pas aux maîtresses et maîtres en formation engagés avec effet dès le 1 er septembre 2008, hormis la formation à une 2 e
-discipline et les détenteurs d'une maîtrise en éducation physique pour l'enseignement de cette discipline.
+Art. 37(7) Dispositions transitoires pour les années scolaires 2008-2009 et 2009-2010
+1 Les articles 3 à 20 du présent règlement ne s'appliquent pas aux maîtresses et maîtres en formation engagés avec effet dès le 1 er septembre 2008.
 Evaluation
 
-2 Les résultats de l'évaluation correspondant à la phase I de la formation sont arrêtés par l'Université de Genève, conformément au règlement d'études du diplôme de certificat
-complémentaire (CC) en didactique de la discipline et en sciences de l'éducation dans les branches enseignées au secondaire I et II (non professionnel) de l'Université de Genève ou
-une formation jugée équivalente par l'Université et dispensée par elle.
-3 Le directeur ou la directrice de l'établissement scolaire de rattachement fait parvenir à l'institut de formation des maîtres et maîtresses de l’enseignement secondaire, à l'intention de
-l'Université, pour le 15 mai 2009 au plus tard, un rapport contenant ses observations factuelles pertinentes sur les prestations de la maîtresse ou du maître en formation, selon la forme
-et les critères définis par l'université.
+2 Les résultats de l'évaluation correspondant aux phases I et II de la formation sont arrêtés par l'Université de Genève, conformément au règlement d'études du certificat
+complémentaire (CC) en didactique de la discipline scolaire et en sciences de l'éducation dans les branches enseignées au secondaire I et II (non professionnel) de l'Université de
+Genève, au règlement d'études de la maîtrise universitaire d'études avancées en enseignement secondaire ou d'une formation jugée équivalente par l'université et/ou dispensée par
+elle.
+3 Le directeur ou la directrice de l'établissement scolaire de rattachement fait parvenir à l'institut de formation des maîtres et maîtresses de l'enseignement secondaire, à l'intention de
+l'université, pour le 15 mai 2009, respectivement pour le 15 mai 2010 au plus tard, un rapport contenant ses observations factuelles pertinentes sur les prestations de la maîtresse ou
+du maître en formation, selon la forme et les critères définis par l'université.
 Coordination entre l'Université de Genève et le département de l'instruction publique
 
-4 La direction de l'institut de formation est responsable, d'entente avec les directions générales concernées, de la coordination entre l'Université de Genève et les établissements
-scolaires du cycle d'orientation et de l'enseignement postobligatoire.
+4 La direction de l'institut de formation des maîtres et maîtresses de l'enseignement secondaire est responsable, d'entente avec les directions générales concernées, de la coordination
+entre l'Université de Genève et les établissements scolaires du cycle d'orientation et de l'enseignement postobligatoire.
 Art. 38(6) Disposition transitoire – Fin définitive de la formation en emploi
-
 Principe
 
-1 L'élimination de la formation universitaire ou l'échec définitif au diplôme de certificat complémentaire (CC) en didactique de la discipline et en sciences de l'éducation entraîne la fin
-définitive de la formation en emploi et la fin des rapports de service.
+1 L'élimination de la formation professionnelle en emploi ou l'échec définitif aux diplômes décernés par l'université entraîne la fin définitive de la formation en emploi et la fin des
+
+rapports de service. (7)
 Procédure
 
-2 L'Université communique dans les meilleurs délais copie de toute décision d'élimination de la formation à la direction de l'institut de formation des maîtres et maîtresses de
-l’enseignement secondaire qui constate, par décision conjointe avec la direction de l'établissement scolaire de rattachement, l'élimination ou l'échec définitif au diplôme de certificat
-complémentaire (CC) en didactique de la discipline et en sciences de l'éducation entraînant la fin des rapports de service. La formation et l'emploi étant intrinsèquement liés, la reprise
-de la formation au diplôme de certificat complémentaire (CC) en didactique de la discipline et en sciences de l'éducation, suite à une décision sur opposition ou recours contre
-élimination ou l'échec définitif, donne droit à une reprise de l'emploi indispensable.
+2 L'université communique dans les meilleurs délais copie de toute décision d'élimination de la formation à la direction de l'institut de formation des maîtres et maîtresses de
+l'enseignement secondaire qui constate, par décision conjointe avec la direction de l'établissement scolaire de rattachement, l'élimination de la formation professionnelle en emploi ou
+l'échec définitif aux diplômes décernés par l'université entraînant la fin des rapports de service. La formation et l'emploi étant intrinsèquement liés, la reprise de la formation au diplôme
+de certificat complémentaire (CC) en didactique de la discipline et en sciences de l'éducation, ou au diplôme de maîtrise universitaire d'études avancées en enseignement secondaire
+suite à une décision sur opposition ou recours contre élimination ou l'échec définitif, donne droit à une reprise de l'emploi indispensable.(7)
 3 Lorsqu'une décision universitaire d'élimination intervient en cours d'année scolaire, la maîtresse ou le maître est en principe libéré immédiatement de ses obligations de travail et le
 département renonce en règle générale à ses services avec effet immédiat. Dans ce cas, le salaire est versé pendant 3 mois supplémentaires jusqu'à la fin d'un mois. Les dispositions
 de l'article 94, alinéa 5, du règlement fixant le statut des membres du corps enseignant, du 12 juin 2002, restent réservées.
@@ -420,6 +419,10 @@ l'enseignement secondaire
 03.07.2008
 01.09.2008
 
+20.05.2009
+
+28.05.2009
+
 Modifications :
 1. n.t. : 4°cons.
 2. n.t. : 15A, 17, 19, 20/1c, 21-22
@@ -429,3 +432,4 @@ Modifications :
 6. n. : titre IV, 37, 38;
 n.t. : 1°cons., 3°cons., 1, 2, 15A/2b, 18, 19/1b, 21/1b, 22;
 a. : 6/2, 7, chap. V du titre III
+7. n.t. : 37, 38/1, 38/2; a. : 34/2
