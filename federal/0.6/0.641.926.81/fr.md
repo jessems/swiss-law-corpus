@@ -4,8 +4,8 @@ sr: "0.641.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/444"
 title: "Accord du 26 octobre 2004 entre la Confédération suisse et l'Union européenne sur l'échange automatique d'informations relatives aux comptes financiers en vue d'améliorer le respect des obligations fiscales au niveau international (avec annexes, prot., mémorandum d'entente et décl.)"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20050701-fr-pdf-a.pdf"
+version: "2009-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20090529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20090529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu le 26 octobre 2004
 Approuvé par l’Assemblée fédérale le 17 décembre 20041
 Entré en vigueur par échange de notes le 1er juillet 20052
 
-(Etat le 28 juin 2005)
+(Etat le 29 mai 2009)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse»,
@@ -43,11 +43,11 @@ d’intérêts. Le taux de cette retenue d’impôt est de 15 % au cours des tro
 années à compter de la date d’application du présent Accord, de 20 % au cours des
 trois années suivantes et de 35 % ensuite.
 2. Les paiements d’intérêts sur les créances qui sont émises par des débiteurs qui
-sont résidents de la Suisse ou qui se rattachent à des établissements stables de nonrésidents situés en Suisse sont exclus de la retenue d’impôt. Aux fins du présent Accord, l’expression «établissement stable» a le sens que lui confère la convention en
-vue d’éviter les doubles impositions applicable entre la Suisse et l’Etat de résidence
-du débiteur. En l’absence d’une telle convention, l’expression «établissement stable»
-désigne une installation fixe d’affaires par l’intermédiaire de laquelle le débiteur
-exerce tout ou partie de son activité.
+sont résidents de la Suisse ou qui se rattachent à des établissements stables de nonrésidents situés en Suisse sont exclus de la retenue d’impôt. Aux fins du présent
+Accord, l’expression «établissement stable» a le sens que lui confère la convention
+en vue d’éviter les doubles impositions applicable entre la Suisse et l’Etat de résidence du débiteur. En l’absence d’une telle convention, l’expression «établissement
+stable» désigne une installation fixe d’affaires par l’intermédiaire de laquelle le
+débiteur exerce tout ou partie de son activité.
 RO 2005 2571; FF 2004 5593
 1
 Art. 1 al. 1 let. a de l'AF du 17 déc. 2004 (RO 2005 2557)
@@ -63,20 +63,22 @@ paiements d’intérêts (RS 0.641.926.811).
 
 0.641.926.81
 
-Impôts
+Impôts indirects
 
 3. Toutefois, si la Suisse réduit à moins de 35 % le taux de l’impôt anticipé sur les
 paiements d’intérêts de source suisse aux personnes physiques résidentes d’un Etat
 membre, elle prélève une retenue d’impôt sur ces paiements d’intérêts. Le taux de
-cette retenue d’impôt est égal à la différence entre le taux de la retenue d’impôt prévue au par. 1 et le nouveau taux de l’impôt anticipé. Cependant, il ne peut être supérieur au taux prévu au par. 1.
+cette retenue d’impôt est égal à la différence entre le taux de la retenue d’impôt
+prévue au par. 1 et le nouveau taux de l’impôt anticipé. Cependant, il ne peut être
+supérieur au taux prévu au par. 1.
 Si la Suisse limite le champ d’application de la loi sur l’impôt anticipé sur les paiements d’intérêts aux personnes physiques résidentes d’un Etat membre, tout paiement d’intérêts ainsi exclu de l’impôt anticipé fait l’objet d’une retenue d’impôt aux
 taux prévus au par. 1.
-4. Le par. 2 n’est pas applicable aux intérêts payés par les fonds de placement suisses qui, à la date d’entrée en vigueur du présent Accord ou à une date ultérieure, sont
-exonérés de l’impôt anticipé suisse sur leurs paiements à des personnes physiques
-résidentes d’un Etat membre.
-5. La Suisse prend les mesures nécessaires afin de s’assurer de l’exécution des tâches requises pour la mise en œuvre du présent Accord par les agents payeurs établis
-sur son territoire et prévoit en particulier des dispositions relatives aux procédures et
-aux sanctions.
+4. Le par. 2 n’est pas applicable aux intérêts payés par les fonds de placement
+suisses qui, à la date d’entrée en vigueur du présent Accord ou à une date ultérieure,
+sont exonérés de l’impôt anticipé suisse sur leurs paiements à des personnes physiques résidentes d’un Etat membre.
+5. La Suisse prend les mesures nécessaires afin de s’assurer de l’exécution des
+tâches requises pour la mise en œuvre du présent Accord par les agents payeurs
+établis sur son territoire et prévoit en particulier des dispositions relatives aux procédures et aux sanctions.
 Art. 2
 
 Divulgation volontaire
@@ -142,7 +144,9 @@ dans le cas de paiement d’intérêts au sens de l’art. 7, par. 1, let. c): s
 montant des intérêts visés à cette lettre.
 
 2. Aux fins du par. 1, la retenue d’impôt est prélevée au prorata de la période de
-détention de la créance par le bénéficiaire effectif. Si l’agent payeur n’est pas en mesure de déterminer la période de détention sur la base des informations dont il dispose, il considère que le bénéficiaire effectif a détenu la créance pendant toute la
+détention de la créance par le bénéficiaire effectif. Si l’agent payeur n’est pas en
+mesure de déterminer la période de détention sur la base des informations dont il
+dispose, il considère que le bénéficiaire effectif a détenu la créance pendant toute la
 période d’existence de celle-ci, sauf si le bénéficiaire effectif fournit une preuve de
 la date d’acquisition.
 3. Les impôts et retenues autres que la retenue d’impôt prévue par le présent Accord
@@ -181,28 +185,29 @@ comme le bénéficiaire effectif.
 0.641.926.81
 Art. 5
 
-Impôts
+Impôts indirects
 
 Identité et résidence des bénéficiaires effectifs
 
 Pour établir l’identité du bénéficiaire effectif au sens de l’art. 4 et déterminer son
 lieu de résidence, l’agent payeur enregistre son nom, son prénom, son adresse et son
-lieu de résidence conformément à la législation suisse sur la lutte contre le blanchiment d’argent. Dans le cas de relations contractuelles établies, ou de transaction effectuée en l’absence de relations contractuelles, à compter du 1er janvier 2004, pour
-les personnes physiques présentant un passeport ou une carte d’identité officielle
-délivré par un Etat membre et qui déclarent être résidentes d’un Etat autre qu’un Etat
-membre ou que la Suisse, la résidence est établie sur la base d’un certificat de résidence fiscale délivré par l’autorité compétente de l’Etat dans lequel la personne physique déclare être résidente. À défaut de production de ce certificat, il est considéré
-que la résidence est située dans l’Etat membre qui a délivré le passeport ou tout autre
-document d’identité officiel.
+lieu de résidence conformément à la législation suisse sur la lutte contre le blanchiment d’argent. Dans le cas de relations contractuelles établies, ou de transaction
+effectuée en l’absence de relations contractuelles, à compter du 1er janvier 2004,
+pour les personnes physiques présentant un passeport ou une carte d’identité officielle délivré par un Etat membre et qui déclarent être résidentes d’un Etat autre qu’un
+Etat membre ou que la Suisse, la résidence est établie sur la base d’un certificat de
+résidence fiscale délivré par l’autorité compétente de l’Etat dans lequel la personne
+physique déclare être résidente. À défaut de production de ce certificat, il est considéré que la résidence est située dans l’Etat membre qui a délivré le passeport ou tout
+autre document d’identité officiel.
 Art. 6
 
 Définition de l’agent payeur
 
 Aux fins du présent Accord, on entend par «agent payeur» en Suisse les banques au
 sens de la législation suisse sur les banques, les négociants en valeurs mobilières au
-sens de la loi fédérale sur les bourses et le commerce des valeurs mobilières, les personnes physiques et morales résidant ou établies en Suisse, les sociétés de personnes
-et les établissements stables de sociétés étrangères qui, même à titre occasionnel,
-acceptent, détiennent, investissent ou transfèrent des actifs de tiers, ou simplement
-paient des intérêts ou en attribuent le paiement, dans le cadre de leur activité.
+sens de la loi fédérale sur les bourses et le commerce des valeurs mobilières, les
+personnes physiques et morales résidant ou établies en Suisse, les sociétés de personnes et les établissements stables de sociétés étrangères qui, même à titre occasionnel, acceptent, détiennent, investissent ou transfèrent des actifs de tiers, ou
+simplement paient des intérêts ou en attribuent le paiement, dans le cadre de leur
+activité.
 Art. 7
 
 Définition du paiement d’intérêts
@@ -268,10 +273,10 @@ présent Accord ou à une date ultérieure, sont exonérés de l’impôt antici
 élément concernant le pourcentage d’actifs investi dans des créances ou dans des
 parts ou des unités telles que définies dans ladite let. d), ce pourcentage est considéré
 comme supérieur à 40 %. Lorsqu’il ne peut déterminer le montant du revenu réalisé
-par le bénéficiaire effectif, le revenu est considéré comme étant le produit de la cession, du remboursement ou du rachat des parts ou unités.
+par le bénéficiaire effectif, le revenu est considéré comme étant le produit de la
+cession, du remboursement ou du rachat des parts ou unités.
 4. Les revenus provenant d’organismes ou d’entités qui ont investi jusqu’à 15 % de
-leurs actifs dans des créances au sens du par. 1, let. a), ne sont pas considérés
-comme un paiement d’intérêts au sens du par. 1, let. c) et d).
+leurs actifs dans des créances au sens du par. 1, let. a), ne sont pas considérés comme un paiement d’intérêts au sens du par. 1, let. c) et d).
 5. À compter du 1er janvier 2011, le pourcentage visé au par. 1, let. d), et au par. 3
 sera de 25 %.
 6. Les pourcentages visés au par. 1, let. d), et au par. 4 sont fixés en fonction de la
@@ -284,7 +289,7 @@ fonction de la composition réelle de l’actif de ces organismes ou entités.
 0.641.926.81
 Art. 8
 
-Impôts
+Impôts indirects
 
 Partage des recettes
 
@@ -303,7 +308,8 @@ d’impôt par un agent payeur établi en Suisse, l’Etat membre de résidence 
 bénéficiaire effectif lui accorde un crédit d’impôt égal au montant de cette retenue
 d’impôt. Lorsque ce montant est supérieur au montant de l’impôt dû, en vertu de sa
 législation nationale, sur le montant total des intérêts grevés de cette retenue
-d’impôt, l’Etat membre de résidence fiscale rembourse la différence prélevée en excès au bénéficiaire effectif.
+d’impôt, l’Etat membre de résidence fiscale rembourse la différence prélevée en
+excès au bénéficiaire effectif.
 2. Lorsque les intérêts reçus par un bénéficiaire effectif ont été grevés d’impôts et
 de retenues autres que celle prévue dans le présent Accord et que l’Etat membre de
 résidence fiscale accorde un crédit d’impôt au titre de ces impôts et retenues en vertu
@@ -312,21 +318,23 @@ retenues sont crédités avant l’application de la procédure prévue au par. 
 membre de résidence fiscale accepte les attestations émises par des agents payeurs
 suisses comme preuve suffisante de l’impôt ou de la retenue, étant entendu que
 l’autorité compétente de l’Etat membre de résidence fiscale peut obtenir des autorités suisses compétentes la vérification des informations contenues dans les attestations émises par des agents payeurs suisses.
-3. L’Etat membre de résidence fiscale du bénéficiaire effectif peut remplacer le mécanisme du crédit d’impôt prévu aux par. 1 et 2 par un remboursement de la retenue
-d’impôt prévue à l’art. 1.
+3. L’Etat membre de résidence fiscale du bénéficiaire effectif peut remplacer le
+mécanisme du crédit d’impôt prévu aux par. 1 et 2 par un remboursement de la
+retenue d’impôt prévue à l’art. 1.
 Art. 10
 
 Echange de renseignements
 
-1. Les autorités compétentes de la Suisse et de tout Etat membre échangent des renseignements sur les comportements constitutifs de fraude fiscale au regard de la législation de l’Etat requis, ou d’une infraction équivalente concernant des revenus
+1. Les autorités compétentes de la Suisse et de tout Etat membre échangent des
+renseignements sur les comportements constitutifs de fraude fiscale au regard de la
+législation de l’Etat requis, ou d’une infraction équivalente concernant des revenus
 couverts par le présent Accord. Par «infraction équivalente», on entend uniquement
-une infraction du même degré de gravité que dans le cas de la fraude fiscale au regard de la législation de l’Etat requis. En réponse à une requête dûment justifiée,
-l’Etat requis communique des renseignements sur les matières faisant l’objet ou susceptibles de faire l’objet d’enquêtes administratives, civiles ou pénales dans l’Etat
-requérant. Sans préjudice du champ d’application de l’échange de renseignements
-tel qu’il est défini dans le présent paragraphe, les renseignements sont échangés
-conformément aux procédures établies dans les conventions de double imposition
-entre la Suisse et les Etats membres et sont tenus secrets de la manière prévue dans
-ces conventions.
+une infraction du même degré de gravité que dans le cas de la fraude fiscale au
+regard de la législation de l’Etat requis. En réponse à une requête dûment justifiée,
+l’Etat requis communique des renseignements sur les matières faisant l’objet ou
+susceptibles de faire l’objet d’enquêtes administratives, civiles ou pénales dans
+l’Etat requérant. Sans préjudice du champ d’application de l’échange de renseignements tel qu’il est défini dans le présent paragraphe, les renseignements sont échangés conformément aux procédures établies dans les conventions de double imposition entre la Suisse et les Etats membres et sont tenus secrets de la manière prévue
+dans ces conventions.
 6
 
 Mesures équivalentes à celles prévues dans la directive 2003/48/CE
@@ -334,9 +342,11 @@ du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
 
 0.641.926.81
 
-2. Pour déterminer si des renseignements peuvent ou non être communiqués en réponse à une requête, l’Etat requis applique les règles de prescription applicables en
+2. Pour déterminer si des renseignements peuvent ou non être communiqués en
+réponse à une requête, l’Etat requis applique les règles de prescription applicables en
 vertu de la législation de l’Etat requérant et non pas celles de l’Etat requis.
-3. L’Etat requis communique des renseignements lorsque l’Etat requérant a de bonnes raisons de soupçonner que le comportement en cause pourrait constituer une
+3. L’Etat requis communique des renseignements lorsque l’Etat requérant a de
+bonnes raisons de soupçonner que le comportement en cause pourrait constituer une
 fraude fiscale ou une infraction équivalente. Ce soupçon de l’Etat requérant peut être
 fondé sur:
 a)
@@ -373,24 +383,27 @@ Consultations
 
 En cas de désaccord entre l’autorité suisse compétente et une ou plusieurs des autres
 autorités compétentes visées à l’art. 11 sur l’interprétation ou l’application du présent Accord, ces autorités s’efforcent de le régler par voie d’accord amiable. Elles
-informent immédiatement la Commission des Communautés européennes et les autorités compétentes des autres Etats membres des résultats de leurs consultations. En
-ce qui concerne les questions d’interprétation, la Commission peut participer aux
+informent immédiatement la Commission des Communautés européennes et les
+autorités compétentes des autres Etats membres des résultats de leurs consultations.
+En ce qui concerne les questions d’interprétation, la Commission peut participer aux
 consultations à la demande de toute autorité compétente.
 Art. 13
 
 Réexamen
 
 1. Les Parties contractantes se consultent mutuellement au moins tous les trois ans
-ou à la demande de l’une d’entre elles en vue d’examiner et – si elles l’estiment nécessaire – d’améliorer le fonctionnement technique du présent Accord et d’évaluer
+ou à la demande de l’une d’entre elles en vue d’examiner et – si elles l’estiment
+nécessaire – d’améliorer le fonctionnement technique du présent Accord et d’évaluer
 les développements internationaux. Les consultations ont lieu dans le mois qui suit
 la requête ou aussi tôt que possible dans les cas urgents.
-2. Sur la base de cette évaluation, les Parties contractantes peuvent se consulter mutuellement en vue d’examiner s’il y a lieu de modifier le présent Accord en fonction
-des développements internationaux.
+2. Sur la base de cette évaluation, les Parties contractantes peuvent se consulter
+mutuellement en vue d’examiner s’il y a lieu de modifier le présent Accord en
+fonction des développements internationaux.
 7
 
 0.641.926.81
 
-Impôts
+Impôts indirects
 
 3. Dès qu’elles ont acquis une expérience suffisante de la mise en œuvre intégrale
 de l’art. 1, par. 1, les Parties contractantes se consultent mutuellement afin d’examiner s’il y a lieu de modifier le présent Accord en fonction des développements
@@ -434,7 +447,8 @@ d’une exonération et toutes deux revêtent la forme d’une société de capi
 
 Toutefois, tant qu’elle perçoit un impôt sur les bénéfices distribués sans imposer les
 bénéfices non distribués, et au plus tard jusqu’au 31 décembre 2008, l’Estonie peut
-continuer d’appliquer cet impôt aux bénéfices distribués par des sociétés filiales estoniennes à leur société mère établie en Suisse.
+continuer d’appliquer cet impôt aux bénéfices distribués par des sociétés filiales
+estoniennes à leur société mère établie en Suisse.
 2. Sans préjudice de l’application des dispositions de la législation nationale ou de
 conventions visant à prévenir la fraude ou les abus en Suisse et dans les Etats membres, les paiements d’intérêts et de redevances effectués entre des sociétés associées
 ou leurs établissements stables ne sont pas imposés dans l’Etat de la source lorsque:
@@ -490,9 +504,9 @@ Art. 16
 Dispositions transitoires pour les titres de créance négociables5
 
 1. A compter de la date d’application du présent Accord et aussi longtemps qu’au
-moins l’un des Etats membres applique également des dispositions similaires, et jusqu’au 31 décembre 2010 au plus tard, les obligations domestiques et internationales
-et autres titres de créance négociables dont l’émission d’origine est antérieure au
-1er mars 2001 ou pour lesquels les prospectus d’émission d’origine ont été visés
+moins l’un des Etats membres applique également des dispositions similaires, et
+jusqu’au 31 décembre 2010 au plus tard, les obligations domestiques et internationales et autres titres de créance négociables dont l’émission d’origine est antérieure
+au 1er mars 2001 ou pour lesquels les prospectus d’émission d’origine ont été visés
 avant cette date par les autorités compétentes de l’Etat d’émission ne sont pas considérés comme des créances au sens de l’art. 7, par. 1, let. a), à condition qu’aucune
 nouvelle émission de ces titres de créance négociables ne soit réalisée à compter du
 1er mars 2002.
@@ -514,7 +528,7 @@ de créance négociables détenus par l’intermédiaire de fonds d’investisse
 
 0.641.926.81
 
-Impôts
+Impôts indirects
 
 Toutefois, aussi longtemps qu’au moins l’un des Etats membres applique également
 des dispositions similaires, les dispositions du présent article continuent à s’appliquer au-delà du 31 décembre 2010 à l’égard des titres de créance négociables:
@@ -576,7 +590,8 @@ du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
 
 0.641.926.81
 
-3. Le présent Accord demeure en vigueur tant qu’il n’a pas été dénoncé par une Partie contractante.
+3. Le présent Accord demeure en vigueur tant qu’il n’a pas été dénoncé par une
+Partie contractante.
 4. Chaque Partie contractante peut dénoncer le présent Accord par une notification
 adressée à l’autre partie. Dans ce cas, l’accord cessera d’être applicable douze mois
 après la notification.
@@ -600,11 +615,12 @@ pas que la condition sera remplie, elles adoptent d’un commun accord une nouve
 date aux fins de l’art. 17, par. 2.
 3. Nonobstant les par. 1 et 2, l’art. 15 prend effet en ce qui concerne l’Espagne à la
 date d’entrée en vigueur d’un accord bilatéral entre l’Espagne et la Suisse relatif à
-l’échange de renseignements sur demande dans les cas administratifs, civils ou pénaux de fraude fiscale tels que définis au regard de la législation de l’Etat requis, ou
-d’une infraction équivalente, portant sur des éléments de revenu ne relevant pas du
-présent Accord mais couverts par une convention ou un accord entre l’Espagne et la
-Suisse en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et
-sur la fortune.
+l’échange de renseignements sur demande dans les cas administratifs, civils ou
+pénaux de fraude fiscale tels que définis au regard de la législation de l’Etat requis,
+ou d’une infraction équivalente, portant sur des éléments de revenu ne relevant pas
+du présent Accord mais couverts par une convention ou un accord entre l’Espagne et
+la Suisse en vue d’éviter les doubles impositions en matière d’impôts sur le revenu
+et sur la fortune.
 4. L’application du présent Accord ou de parties de celui-ci peut être suspendue par
 l’une des Parties contractantes avec effet immédiat par une notification adressée à
 l’autre partie au cas où la directive ou une partie de celle-ci cesse d’être applicable
@@ -620,12 +636,13 @@ Accord sera à nouveau applicable dès que les mesures seront réintégrées.
 0.641.926.81
 Art. 19
 
-Impôts
+Impôts indirects
 
 Droits et règlement final
 
 1. En cas de dénonciation ou de suspension totale ou partielle de l’application du
-présent Accord, les droits des personnes physiques au titre de l’art. 9 ne sont pas affectés.
+présent Accord, les droits des personnes physiques au titre de l’art. 9 ne sont pas
+affectés.
 2. Dans ce cas, la Suisse établit un décompte final à la fin de la période
 d’applicabilité du présent Accord et effectue un paiement pour solde de tout compte
 aux Etats membres.
@@ -651,8 +668,9 @@ Art. 22
 
 Langues
 
-1. Le présent Accord est rédigé en deux exemplaires en langues allemande, française, italienne, anglaise, danoise, espagnole, estonienne, finnoise, grecque, hongroise, lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque, slovène,
-suédoise et tchèque, chacun de ces textes faisant également foi.
+1. Le présent Accord est rédigé en deux exemplaires en langues allemande, française, italienne, anglaise, danoise, espagnole, estonienne, finnoise, grecque, hongroise,
+lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque, slovène, suédoise
+et tchèque, chacun de ces textes faisant également foi.
 2. La version en langue maltaise du présent Accord sera authentifiée par les Parties
 contractantes sur la base d’un échange de lettres. Elles fera également foi, au même
 titre que les langues visées au par. 1.
@@ -684,15 +702,16 @@ António Vitorino
 
 0.641.926.81
 
-Impôts
+Impôts indirects
 
-Annexe I
+Annexe I6
 
 Liste des autorités compétentes
 Aux fins du présent Accord, on entend par «autorités compétentes»:
 a)
 
-en Suisse, le Directeur de l’Administration fédérale des contributions/der Direktor der Eidgenössischen Steuerverwaltung/il Direttore dell’Amministrazione federale delle contribuzioni ou son suppléant ou agent,
+en Suisse, le Directeur de l’Administration fédérale des contributions/der
+Direktor der Eidgenössischen Steuerverwaltung/il Direttore dell’Amministrazione federale delle contribuzioni ou son suppléant ou agent,
 
 b)
 
@@ -718,7 +737,7 @@ en Estonie: Rahandusminister ou un représentant autorisé,
 
 g)
 
-dans la République hellénique: Ο Υπουργός των Οικονοµικών ou un représentant agréé,
+dans la République hellénique: Ο Υπουργός των Οικονομικών ou un représentant agréé,
 
 h)
 
@@ -739,9 +758,11 @@ dans la République italienne: Il Capo del Dipartimento per le Politiche Fiscali
 
 l)
 
-à Chypre: Υπουργός Οικονοµικών ou un représentant autorisé,
+à Chypre: Υπουργός Οικονομικών ou un représentant autorisé,
 
 m) en Lettonie: Finanšu ministrs ou un représentant autorisé,
+
+6
 
 14
 
@@ -770,6 +791,13 @@ s)
 
 dans la République d’Autriche: Der Bundesminister für Finanzen ou un
 représentant agréé,
+Mise à jour selon l’échange de lettres des 19/29 mai 2009, en vigueur depuis le
+29 mai 2009 (RO 2011 1557).
+
+Mesures équivalentes à celles prévues dans la directive 2003/48/CE
+du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+
+0.641.926.81
 
 t)
 
@@ -780,12 +808,7 @@ u)
 dans la République portugaise: O Ministro das Finanças ou un représentant
 agréé,
 
-Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
-
 v)
-
-0.641.926.81
 
 en Slovénie: Minister za financií ou un représentant autorisé,
 
@@ -810,13 +833,18 @@ relatifs, notifiés le 19 avril 2000 aux Etats membres et aux institutions de
 l’Union européenne et dont une copie sera notifiée à la Suisse par le Secrétariat général du Conseil de l’Union européenne, et qui s’appliquent au présent
 Accord.
 
+aa) en Bulgarie: Изпълнителнлят директор на Националната агенция за
+приходите ou un représentant officiel,
+bb) en Roumanie: Preşedintele Agenţiei Naţionale de Administrare Fiscală ou un
+représentant officiel,
+
 15
 
 0.641.926.81
 
-Impôts
+Impôts indirects
 
-Annexe II
+Annexe II7
 
 Liste des entités assimilées
 Aux fins de l’art. 16 du présent Accord, les entités suivantes seront considérées
@@ -830,6 +858,9 @@ Région de Bruxelles – Capitale /Brussels Hoofdstedelijk Gewest
 Communauté française
 Vlaamse Gemeenschap (Communauté flamande)
 Deutschsprachige Gemeinschaft (Communauté germanophone)
+Bulgarie
+ОБщините (communes) Социалноосигурителни фондове (fonds d’assurance
+sociale)
 Espagne
 Xunta de Galicia (gouvernement de la communauté autonome de Galice)
 Junta de Andalucía (gouvernement de la communauté autonome d’Andalousie)
@@ -837,11 +868,25 @@ Junta de Extremadura (gouvernement de la communauté autonome d’Estrémadure)
 Junta de Castilla-La Mancha (gouvernement de la communauté autonome de Castille-La-Manche)
 Junta de Castilla-León (gouvernement de la communauté autonome de CastilleLeón)
 Gobierno Foral de Navarra (gouvernement de la communauté autonome de Navarre)
-Govern de les Illes Balears (gouvernement de la communauté autonome des îles Baléares)
+Govern de les Illes Balears (gouvernement de la communauté autonome des îles
+Baléares)
 Generalitat de Catalunya (gouvernement de la communauté autonome de Catalogne)
 Generalitat de Valencia (gouvernement de la communauté autonome de Valence)
 Diputación General de Aragón (gouvernement de la communauté autonome
 d’Aragon)
+
+7
+
+16
+
+Mise à jour selon l’échange de lettres des 19/29 mai 2009, en vigueur depuis le
+29 mai 2009 (RO 2011 1557).
+
+Mesures équivalentes à celles prévues dans la directive 2003/48/CE
+du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
+
+0.641.926.81
+
 Gobierno de las Islas Canarias (gouvernement de la communauté autonome des îles
 Canaries)
 Gobierno de Murcia (gouvernement de la communauté autonome de Murcie)
@@ -849,13 +894,6 @@ Gobierno de Madrid (gouvernement de la communauté autonome de Madrid)
 Gobierno de la Comunidad Autónoma del País Vasco/Euzkadi (gouvernement de la
 communauté autonome du Pays basque)
 Diputación Foral de Guipúzcoa (conseil provincial de Guipúzcoa)
-16
-
-Mesures équivalentes à celles prévues dans la directive 2003/48/CE
-du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
-
-0.641.926.81
-
 Diputación Foral de Vizcaya/Bizkaia (conseil provincial de Biscaye)
 Diputación Foral de Alava (conseil provincial d’Alava)
 Ayuntamiento de Madrid (commune de Madrid)
@@ -866,10 +904,10 @@ Instituto de Crédito Oficial (office de crédit de l’Etat)
 Instituto Catalán de Finanzas (institution financière publique de Catalogne)
 Instituto Valenciano de Finanzas (institution financière publique de Valence)
 Grèce
-Оργανισµός Тηλεπικοινωνιών Ελλάδος (organisme de télécommunications de
+Оργανισμός Тηλεπικοινωνιών Ελλάδος (organisme de télécommunications de
 Grèce)
-Оργανισµός Σιδηροδρόµων Ελλάδος (chemins de fer de Grèce)
-∆ηµόσια Επιχείρηση Ηλεκτρισµού (entreprise publique d’électricité)
+Оργανισμός Σιδηροδρόμων Ελλάδος (chemins de fer de Grèce)
+Δημόσια Επιχείρηση Ηλεκτρισμού (entreprise publique d’électricité)
 France
 La Caisse d’amortissement de la dette sociale (CADES)
 Agence française de développement (AFD)
@@ -883,18 +921,18 @@ Régions
 Provinces
 Communes
 Cassa Depositi e Prestiti (caisse de dépôts et de prêts)
+17
+
+0.641.926.81
+
+Impôts indirects
+
 Lettonie
 Pašvaldības (gouvernements locaux)
 Pologne
 gminy (communes)
 powiaty (districts)
 województwa (provinces)
-17
-
-0.641.926.81
-
-Impôts
-
 związki gmin (associations de communes)
 powiatów (association de districts)
 województw (association de provinces)
@@ -906,6 +944,8 @@ Portugal
 Região Autonoma de Madeira (région autonome de Madère)
 Região Autonoma dos Açores (région autonome des Açores)
 Communes
+Roumanie
+autorităţile administraţiei publice locale (autorités administratives publiques locales)
 Slovaquie
 mestá a obce (municipalités)
 Železnice Slovenskej republiky (Société de chemin de fer slovaque)
@@ -920,14 +960,6 @@ Banque africaine de développement
 Banque mondiale/BIRD/FMI
 Société financière internationale
 Banque interaméricaine de développement
-Fonds de développement social du Conseil de l’Europe
-EURATOM
-Communauté européenne
-Société andine de développement
-Eurofima
-Communauté européenne du charbon et de l’acier
-Banque nordique d’investissement
-Banque de développement des Caraïbes
 
 18
 
@@ -936,8 +968,17 @@ du Conseil en matière de fiscalité de l'épargne - Ac. avec la CE
 
 0.641.926.81
 
+Fonds de développement social du Conseil de l’Europe
+EURATOM
+Communauté européenne
+Société andine de développement
+Eurofima
+Communauté européenne du charbon et de l’acier
+Banque nordique d’investissement
+Banque de développement des Caraïbes
 Les dispositions de l’art. 16 sont sans préjudice de tout engagement international
-auquel les Parties contractantes pourraient avoir souscrit en ce qui concerne les entités internationales susmentionnées.
+auquel les Parties contractantes pourraient avoir souscrit en ce qui concerne les
+entités internationales susmentionnées.
 Entités dans les Etats tiers
 Les entités qui satisfont aux critères suivants:
 1.
@@ -965,7 +1006,7 @@ n’effectuera pas de remboursement anticipé en cas de clause de montant brut
 
 0.641.926.81
 
-Impôts
+Impôts indirects
 
 Mémorandum d’entente
 La Confédération suisse,
@@ -1010,7 +1051,8 @@ paiements d’intérêts (ci-après dénommée «la directive»). Le présent m�
 
 Assistance administrative dans les cas de fraude fiscale et d’infractions
 équivalentes
-Dès que l’accord est signé, la Suisse et chaque Etat membre de l’Union européenne engagent des négociations bilatérales en vue:
+Dès que l’accord est signé, la Suisse et chaque Etat membre de l’Union
+européenne engagent des négociations bilatérales en vue:
 
 20
 
@@ -1030,9 +1072,11 @@ au regard de la législation de l’Etat requis, ou les infractions équivalente
 couverts par leurs conventions respectives;
 de définir les catégories de cas constituant des «infractions équivalentes» au regard de la procédure d’imposition appliquée par ces Etats.
 
-Négociations avec d’autres Etats tiers en vue de l’adoption de mesures équivalentes
-Pendant la période transitoire prévue dans la directive, la Communauté engagera des discussions avec d’autres centres financiers importants en vue de
-favoriser l’adoption par ces entités de mesures équivalentes à celles
+Négociations avec d’autres Etats tiers en vue de l’adoption de mesures
+équivalentes
+Pendant la période transitoire prévue dans la directive, la Communauté
+engagera des discussions avec d’autres centres financiers importants en vue
+de favoriser l’adoption par ces entités de mesures équivalentes à celles
 appliquées par la Communauté.
 
 4.
@@ -1049,8 +1093,8 @@ l’accord, les Parties contractantes se consulteront sans délai conformément 
 l’art. 13, par. 1, de l’accord en vue de s’assurer que le caractère équivalent
 des mesures prévues par l’accord est maintenu.
 
-Signé à Luxembourg, le 26 octobre 2004 en double exemplaire en langues allemande, française, italienne, anglaise, danoise, espagnole, estonienne, finnoise, grecque, hongroise, lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque,
-slovène, suédoise et tchèque, chacun de ces textes faisant également foi.
+Signé à Luxembourg, le 26 octobre 2004 en double exemplaire en langues allemande, française, italienne, anglaise, danoise, espagnole, estonienne, finnoise, grecque,
+hongroise, lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque, slovène, suédoise et tchèque, chacun de ces textes faisant également foi.
 La version en langue maltaise sera authentifiée par les signataires sur la base d’un
 échange de lettres. Elles fera également foi, au même titre que les langues visées à
 l’alinéa précédent.
@@ -1062,4 +1106,4 @@ l’alinéa précédent.
 
 22
 
-Impôts
+Impôts indirects
