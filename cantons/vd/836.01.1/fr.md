@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "836.01.1"
 title: "RÈGLEMENT concernant la loi d’application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121571/fr"
+version: "2009-05-29"
+source: "https://www.lexfind.ch/tolv/121589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21967"
 format: "pdf"
 ---
 
-Adopté le 29.10.2008, entrée en vigueur le 29.05.2009 - Etat au 29.05.2009 (en vigueur)
+Adopté le 29.10.2008, entrée en vigueur le 29.05.2009 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 836.01.1
@@ -42,7 +42,7 @@ l’ayant-droit.
 2
 
 L'allocation augmentée est également octroyée sur requête à l'ayant droit dès le troisième enfant pour lequel il peut faire
-valoir un droit aux allocations familiales au sens de l'article 4 LAFam B à la condition que ces enfants vivent la plupart du
+valoir un droit aux allocations familiales au sens de l'article 4 LAFam Bà la condition que ces enfants vivent la plupart du
 temps dans le foyer de l'ayant droit ou y ont vécu jusqu'à leur majorité. Le droit au versement de l'allocation augmentée
 existe indépendamment du droit au versement des allocations familiales pour les enfants précédant le troisième.
 3
@@ -178,7 +178,7 @@ absolument nécessaire en raison notamment de la santé de la mère ou d’autre
 Art. 11
 Evaluation du revenu familial (art. 20, 21 loi)
 1
-Pour évaluer le revenu familial net au sens de la loi A, la CCAF prend en compte notamment :
+Pour évaluer le revenu familial net au sens de la loi, la CCAF prend en compte notamment :
 a.
 b.
 
@@ -471,7 +471,7 @@ Tableau des modifications ( RLVLAFam )
 836.01.1
 
 en vigueur
-Etat au 29.05.2009
+Etat au 01.01.2013
 
 Règlement concernant la loi d’application de la loi fédérale sur les
 allocations familiales et sur des prestations cantonales en faveur de
@@ -533,7 +533,11 @@ Alinéa(s)
 2
 3
 
+836.01.1-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
@@ -541,8 +545,31 @@ Modification
 Introduction
 Introduction
 
+(RA/FAO 19.06.2012)
+
 historique
 historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 19.06.2012)
+
+bloc le 30.05.2012
+Actes liés
+Art.
+11
+17a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+
 historique
 historique
 
@@ -559,14 +586,14 @@ familiales et sur des prestations cantonales en faveur de la famille (RLVLAFam)
 du 29.10.2008
 Préambule
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 1
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 Comm. B : Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 
 Art. 2
@@ -574,7 +601,7 @@ Art. 2
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 3
 
@@ -587,7 +614,7 @@ Art. 5
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 6
 
@@ -599,50 +626,60 @@ Art. 7
 
 lien vers article
 
-Comm. A : Loi fédérale du 20.12.1946 sur l'assurance-vieillesse et survivants (RS 831.10)
-Comm. B : Règlement du 31.10.1947 sur l'assurance vieillesse et survivants (RS 831.101)
+Comm. A : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+Comm. B : Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
 
 Art. 9
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 10
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 11
 
 lien vers article
 
-Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
 
 Art. 12
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 13
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 16
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
+
+Art. 17a
+
+lien vers article
+
+Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+Comm. B : Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises ( RSV 850.03.1)
 
 Art. 19
 
@@ -655,41 +692,41 @@ Art. 20
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 21
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 26
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 27
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 28
 
 lien vers article
 
-Comm. A : Loi fédérale du 20.12.1946 sur l'assurance-vieillesse et survivants (RS 831.10)
+Comm. A : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 29
 
 lien vers article
 
 Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
 
 Art. 30
 
@@ -697,4 +734,4 @@ lien vers article
 
 Comm. A : Actuellement Département de la santé et de l'action sociale
 Comm. B : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille (RSV 836.01)
+prestations cantonales en faveur de la famille ( RSV 836.01)
