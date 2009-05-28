@@ -4,8 +4,8 @@ sr: "0.641.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/444"
 title: "Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten (mit Anhängen, Prot., Memorandum und Erkl.)"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20050701-de-pdf-a.pdf"
+version: "2009-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20090529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20090529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen am 26. Oktober 2004
 Von der Bundesversammlung genehmigt am 17. Dezember 20041
 In Kraft getreten durch Notenaustausch am 1. Juli 20052
 
-(Stand am 28. Juni 2005)
+(Stand am 29. Mai 2009)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt,
@@ -113,8 +113,7 @@ andere Weise den Steuerbehörden des Mitgliedstaates, in dem er ansässig ist, w
 
 2
 
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
 0.641.926.81
 
@@ -230,8 +229,7 @@ c)
 direkte oder über eine Einrichtung im Sinne von Artikel 4 Absatz 2 der
 Richtlinie 2003/48/EG des Rates vom 3. Juni 2003 im Bereich der Besteuerung von Zinserträgen (im Folgenden «Richtlinie» genannt) laufende Zinserträge, die ausgeschüttet werden von
 
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
 0.641.926.81
 
@@ -277,13 +275,13 @@ haben, gelten nicht als Zinszahlung im Sinne von Absatz 1 Buchstaben c und d.
 1. Januar 2011 25 %.
 6. Massgebend für die Prozentanteile gemäss Absatz 1 Buchstabe d und Absatz 4 ist
 die im Fondsprospekt oder in der Gründungsurkunde der betreffenden Organismen
-5
+oder Einrichtungen dargelegte Anlagepolitik oder, in Ermangelung solcher Anga5
 
 0.641.926.81
 
 Steuern
 
-oder Einrichtungen dargelegte Anlagepolitik oder, in Ermangelung solcher Angaben, die tatsächliche Zusammensetzung des Vermögens der betreffenden Organismen oder Einrichtungen.
+ben, die tatsächliche Zusammensetzung des Vermögens der betreffenden Organismen oder Einrichtungen.
 Art. 8
 
 Aufteilung der Einnahmen
@@ -323,14 +321,13 @@ Informationsaustausch
 gelten oder ein ähnliches Delikt darstellen. Als «ähnlich» gelten ausschliesslich
 Delikte, die nach den Rechtsvorschriften des ersuchten Staates denselben Unrechtsgehalt wie Steuerbetrug aufweisen. Auf ein ordnungsgemäss begründetes Ersuchen
 hin übermittelt der ersuchte Staat Informationen über Angelegenheiten, die der
-ersuchende Staat in einem Verwaltungs-, Zivil- oder in einem Strafverfahren ermit6
+ersuchende Staat in einem Verwaltungs-, Zivil- oder in einem Strafverfahren ermittelt oder verfolgt, bzw. ermitteln und verfolgen kann. Im Rahmen des in diesem
+6
 
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
 0.641.926.81
 
-telt oder verfolgt, bzw. ermitteln und verfolgen kann. Im Rahmen des in diesem
 Absatz definierten Umfangs erfolgt der Informationsaustausch gemäss den in den
 Doppelbesteuerungsabkommen zwischen der Schweiz und den Mitgliedstaaten
 festgelegten Verfahren und wird nach den darin enthaltenen Bestimmungen vertraulich behandelt.
@@ -379,19 +376,19 @@ anderen zuständigen Behörden im Sinne von Artikel 11 Meinungsverschiedenheiten
 Kommission der Europäischen Gemeinschaften und die zuständigen Behörden der
 anderen Mitgliedstaaten vom Ergebnis ihrer Konsultationen. Auf Ersuchen einer der
 zuständigen Behörden kann die Kommission an Konsultationen zu Auslegungsfragen teilnehmen.
-
-7
-
-0.641.926.81
 Art. 13
-
-Steuern
 
 Überprüfung
 
 1. Die Vertragsparteien konsultieren sich mindestens alle drei Jahre oder auf Antrag
 einer der Vertragsparteien, um das technische Funktionieren dieses Abkommens zu
 prüfen und – falls die Vertragsparteien dies als notwendig erachten – zu verbessern,
+7
+
+0.641.926.81
+
+Steuern
+
 und um die internationalen Entwicklungen zu beurteilen. Die Konsultationen werden
 innerhalb eines Monats nach Antragstellung oder in dringenden Fällen so schnell
 wie möglich durchgeführt.
@@ -437,8 +434,7 @@ und die andere Gesellschaft in der Schweiz steuerlich ansässig ist und
 nach den Doppelbesteuerungsabkommen mit Drittstaaten keine der beiden
 Gesellschaften in diesem Drittstaat steuerlich ansässig ist und
 
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
 –
 
@@ -480,8 +476,7 @@ Sieht jedoch die Richtlinie 2003/49/EG des Rates vom 3. Juni 2003 über eine
 gemeinsame Steuerregelung für Zahlungen von Zinsen und Lizenzgebühren zwischen verbundenen Unternehmen verschiedener Mitgliedstaaten für einen Mitgliedstaat eine Übergangszeit vor, so wendet dieser Mitgliedstaat die oben beschriebene
 Regelung für Zahlungen von Zinsen und Lizenzgebühren erst nach Ablauf dieser
 Übergangszeit an.
-
-3
+3. Bestehende Doppelbesteuerungsabkommen zwischen der Schweiz und den Mitgliedstaaten, die zum Zeitpunkt des Inkrafttretens dieses Abkommens eine günsti3
 
 4
 
@@ -504,7 +499,7 @@ società in accomandita per azioni.
 
 Steuern
 
-3. Bestehende Doppelbesteuerungsabkommen zwischen der Schweiz und den Mitgliedstaaten, die zum Zeitpunkt des Inkrafttretens dieses Abkommens eine günstigere steuerliche Behandlung von Zahlungen von Dividenden, Zinsen und Lizenzgebühren vorsehen, bleiben unberührt.
+gere steuerliche Behandlung von Zahlungen von Dividenden, Zinsen und Lizenzgebühren vorsehen, bleiben unberührt.
 Art. 16
 
 Übergangsbestimmungen für umlauffähige Schuldtitel5
@@ -555,6 +550,8 @@ Aufzählung dieser Einrichtungen enthält Anhang II) am oder nach dem 1. März
 2002 eine Folgeemission eines der vorstehend genannten umlauffähigen Schuldtitel,
 so gilt die gesamte Emission, d. h. die erste und alle Folgeemissionen, als Forderung
 im Sinne von Artikel 7 Absatz 1 Buchstabe a.
+Tätigt eine von Unterabsatz 4 nicht erfasste Einrichtung am oder nach dem 1. März
+2002 eine Folgeemission eines der vorstehend genannten umlauffähigen Schuldtitel,
 
 5
 
@@ -563,13 +560,10 @@ im Sinne von Artikel 7 Absatz 1 Buchstabe a.
 Wie in der Richtlinie gelten diese Übergangsbestimmungen auch für von Anlagefonds
 gehaltene umlauffähige Schuldtitel.
 
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
 0.641.926.81
 
-Tätigt eine von Unterabsatz 4 nicht erfasste Einrichtung am oder nach dem 1. März
-2002 eine Folgeemission eines der vorstehend genannten umlauffähigen Schuldtitel,
 so gilt diese Folgeemission als Forderung im Sinne von Artikel 7 Absatz 1 Buchstabe a.
 2. Dieser Artikel hindert die Schweiz und die Mitgliedstaaten nicht daran, Erträge
 aus den in Absatz 1 genannten umlauffähigen Schuldtiteln weiterhin nach ihren
@@ -611,14 +605,14 @@ Zwecke von Artikel 17 Absatz 2 einvernehmlich ein neues Datum fest.
 3. Unbeschadet der Absätze 1 und 2 des vorliegenden Artikels wird Artikel 15 in
 Bezug auf Spanien mit dem Inkrafttreten einer bilateralen Vereinbarung zwischen
 Spanien und der Schweiz anwendbar, welche den Informationsaustausch auf Ersuchen in verwaltungs-, zivil- oder strafrechtlichen Fällen von Steuerbetrug im Sinne
+der Rechtsvorschriften des ersuchten Staates oder für ähnliche Delikte vorsieht, und
+welche Einkommensbestandteile betrifft, die nicht durch dieses Abkommen, aber
 11
 
 0.641.926.81
 
 Steuern
 
-der Rechtsvorschriften des ersuchten Staates oder für ähnliche Delikte vorsieht, und
-welche Einkommensbestandteile betrifft, die nicht durch dieses Abkommen, aber
 durch ein Abkommen zwischen Spanien und der Schweiz über die Vermeidung der
 Doppelbesteuerung auf dem Einkommen und dem Vermögen abgedeckt sind.
 4. Sollte die Richtlinie oder ein Teil der Richtlinie gemäss den gemeinschaftsrechtlichen Vorschriften vorübergehend oder dauerhaft nicht mehr anwendbar sein oder
@@ -656,19 +650,17 @@ an die andere Vertragspartei geändert werden, dies gilt für die Schweiz in Bez
 die unter Buchstabe a jenes Anhangs genannte Behörde und für die Gemeinschaft in
 Bezug auf die übrigen Behörden.
 Die Liste der verbundenen Einrichtungen in Anhang II kann in gegenseitigem Einvernehmen geändert werden.
-
-12
-
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
-
 Art. 22
-
-0.641.926.81
 
 Sprachen
 
 1. Dieses Abkommen ist in zwei Urschriften in deutscher, französischer, italienischer, dänischer, englischer, estnischer, finnischer, griechischer, lettischer, litauischer, niederländischer, polnischer, portugiesischer, schwedischer, slowakischer,
+12
+
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
+
+0.641.926.81
+
 slowenischer, spanischer, tschechischer und ungarischer Sprache abgefasst, wobei
 jeder Wortlaut gleichermassen verbindlich ist.
 2. Die maltesische Sprachfassung dieses Abkommens wird auf der Grundlage eines
@@ -695,7 +687,7 @@ António Vitorino
 
 Steuern
 
-Anhang I
+Anhang I6
 
 Liste der zuständigen Behörden
 Für die Zwecke dieses Abkommens gelten als «zuständige Behörden»
@@ -728,7 +720,7 @@ in Estland: Rahandusminister oder ein Beauftragter,
 
 g)
 
-in der Griechischen Republik: Ο Υπουργός των Οικονοµικών oder ein
+in der Griechischen Republik: Ο Υπουργός των Οικονομικών oder ein
 Beauftragter,
 
 h)
@@ -751,9 +743,11 @@ in der Italienischen Republik: Il Capo del Dipartimento per le Politiche Fiscali
 
 l)
 
-in Zypern: Υπουργός Οικονοµικών oder ein Beauftragter,
+in Zypern: Υπουργός Οικονομικών oder ein Beauftragter,
 
 m) in Lettland: Finanšu ministrs oder ein Beauftragter,
+
+6
 
 14
 
@@ -778,7 +772,14 @@ r)
 
 Im Königreich der Niederlande: De Minister van Financiën oder ein Beauftragter,
 
+Bereinigt gemäss Briefwechsel vom 19./29. Mai 2009, in Kraft seit 29. Mai 2009
+(AS 2011 1557).
+
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
+
 s)
+
+0.641.926.81
 
 in der Republik Österreich: Der Bundesminister für Finanzen oder ein
 Beauftragter,
@@ -786,11 +787,6 @@ Beauftragter,
 t)
 
 in Polen: Minister Finansów oder ein Beauftragter,
-
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
-
-0.641.926.81
 
 u)
 
@@ -820,7 +816,12 @@ den Mitgliedstaaten und den Organen der Europäischen Union mitgeteilten
 Abkommen bezüglich der Behörden von Gibraltar in Hinsicht der EU- und
 EG-Instrumente und damit in Beziehung stehende Verträge, von dem der
 Schweiz eine Kopie durch das Generalsekretariat des Rates der Europäischen Union notifiziert wird, und welches auf das vorliegende Abkommen
-Anwendung findet.
+Anwendung findet,
+
+aa) in Bulgarien: Изпълнителнлят директор на Националната агенция за
+приходите oder sein bevollmächtigter Vertreter,
+ab) in Rumänien: Preşedintele Agenţiei Naţionale de Administrare Fiscală oder
+sein bevollmächtigter Vertreter.
 
 15
 
@@ -828,7 +829,7 @@ Anwendung findet.
 
 Steuern
 
-Anhang II
+Anhang II7
 
 Liste der verbundenen Einrichtungen
 Für die Zwecke von Artikel 16 dieses Abkommens gelten die folgenden Einrichtungen als «verbundene Einrichtung oder eine Einrichtung, deren Rolle durch ein
@@ -841,6 +842,8 @@ Région de Bruxelles Capitale/Brussels Hoofdstedelijk Gewest (Region BrüsselHau
 Communauté française (Französische Gemeinschaft)
 Communauté flamande (Vlaamse Gemeenschap) (Flämische Gemeinschaft)
 Communauté germanofone (Deutschsprachige Gemeinschaft)
+Bulgarien
+общините (Gemeinden) Социалноосигурителни фондове (Sozialversicherungsfonds)
 Spanien
 Xunta de Galicia (Regierung der autonomen Gemeinschaft Galicien)
 Junta de Andalucía (Regierung der autonomen Gemeinschaft Andalusien)
@@ -855,19 +858,22 @@ Generalitat de Valencia (Regierung der autonomen Gemeinschaft Valencia)
 Diputación General de Aragón (Regierung der autonomen Gemeinschaft Aragón)
 Gobierno de las Islas Canarias (Regierung der autonomen Gemeinschaft Kanarische
 Inseln)
+7
+
+16
+
+Bereinigt gemäss Briefwechsel vom 19./29. Mai 2009, in Kraft seit 29. Mai 2009
+(AS 2011 1557).
+
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
+
+0.641.926.81
+
 Gobierno de Murcia (Regierung der autonomen Gemeinschaft Murcia)
 Gobierno de Madrid (Regierung der autonomen Gemeinschaft Madrid)
 Gobierno de la Comunidad Autónoma del País Vasco/Euzkadi (Regierung der
 autonomen Gemeinschaft Baskenland)
 Diputación Foral de Guipúzcoa (Provinzrat von Guipúzcoa)
-
-16
-
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
-
-0.641.926.81
-
 Diputación Foral de Vizcaya/Bizkaia (Provinzrat von Biskaya)
 Diputación Foral de Alava (Provinzrat von Alava)
 Ayuntamiento de Madrid (Stadt Madrid)
@@ -893,16 +899,16 @@ Entreprise minière et chimique (EMC) (Staatliche Bergbau- und Chemieholdinggese
 Italien
 Regionen
 Provinzen
-Städte und Gemeinden
-Cassa Depositi e Prestiti (Spar- und Kreditkasse)
-Lettland
-Pašvaldības (Selbstverwaltungsbehörden)
 17
 
 0.641.926.81
 
 Steuern
 
+Städte und Gemeinden
+Cassa Depositi e Prestiti (Spar- und Kreditkasse)
+Lettland
+Pašvaldības (Selbstverwaltungsbehörden)
 Polen
 gminy (Gemeinden)
 powiaty (Distrikte)
@@ -917,6 +923,8 @@ Portugal
 Região autónoma da Madeira (Autonome Region Madeira)
 Região autónoma dos Açores (Autonome Region Azoren)
 Städte und Gemeinden
+Rumänien
+autorităţile administraţiei publice locale (lokale öffentliche Verwaltungsbehörden)
 Slowakei
 mestá a obce (Städte und Gemeinden)
 Železnice Slovenskej republiky (Slowakische Eisenbahngesellschaft)
@@ -929,6 +937,13 @@ Europäische Investitionsbank
 Asiatische Entwicklungsbank
 Afrikanische Entwicklungsbank
 Weltbank/IBRD/IWF
+
+18
+
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
+
+0.641.926.81
+
 Internationale Finanzkorporation
 Interamerikanische Entwicklungsbank
 Sozialentwicklungsfonds des Europarats
@@ -936,13 +951,6 @@ EURATOM
 Europäische Gemeinschaft
 Corporación Andina de Fomento (CAF)(Anden-Entwicklungsgesellschaft)
 Eurofima
-18
-
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
-
-0.641.926.81
-
 Europäische Gemeinschaft für Kohle und Stahl
 Nordische Investitionsbank
 Karibische Entwicklungsbank
@@ -1024,8 +1032,7 @@ jeder Mitgliedstaat der Europäischen Gemeinschaft bilaterale Verhandlungen aufn
 
 20
 
-Regelungen im Bereich der Besteuerung von Zinserträgen
-- Abk. mit der EU
+Regelungen im Bereich der Besteuerung von Zinserträgen. Abk. mit der EU
 
 –
 

@@ -4,8 +4,8 @@ sr: "0.641.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/444"
 title: "Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e l'Unione europea sullo scambio automatico di informazioni finanziarie per migliorare l'adempimento fiscale interna¬zionale (con allegati, prot., memorandum d'intesa e dichiarazioni)"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20050701-it-pdf-a.pdf"
+version: "2009-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/444/20090529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-444-20090529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Concluso il 26 ottobre 2004
 Approvato dall’Assemblea federale il 17 dicembre 20041
 Entrato in vigore tramite scambio di note il 1° luglio 20052
 
-(Stato 28 giugno 2005)
+(Stato 29 maggio 2009)
 
 La Confederazione Svizzera,
 di seguito designata «Svizzera»,
@@ -126,7 +126,7 @@ altrimenti dichiari alle autorità fiscali del suo Stato membro di residenza i s
 2
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
 
 0.641.926.81
 
@@ -259,7 +259,7 @@ cui all’articolo 4, paragrafo 2, della direttiva 2003/48/CE del Consiglio del
 pagamento di interessi, di seguito nominata «la direttiva», distribuiti da:
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
 
 0.641.926.81
 
@@ -356,7 +356,7 @@ giustificata, lo Stato interpellato fornisce le informazioni riguardanti i compo
 6
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
 
 0.641.926.81
 
@@ -469,7 +469,7 @@ nessuna delle due società ha la residenza fiscale in uno Stato terzo sulla base
 di un accordo in materia di doppia imposizione con tale Stato terzo; e
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
 
 –
 
@@ -610,7 +610,7 @@ Come nella direttiva, queste disposizioni transitorie si applicano anche ai tito
 negoziabili posseduti da organismi di investimento collettivo.
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
 
 0.641.926.81
 
@@ -710,20 +710,20 @@ quanto riguarda l’autorità di cui al punto a) del suddetto allegato e da part
 Comunità per quanto riguarda le altre autorità.
 L’elenco degli enti collegati di cui all’allegato II può essere modificato per mutuo
 consenso.
+
+12
+
+Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
+
 Art. 22
+
+0.641.926.81
 
 Lingue
 
 1. Il presente accordo è redatto in duplice esemplare in lingua ceca, danese, estone,
 finlandese, francese, greca, inglese, italiana, lettone, lituana, olandese, polacca,
-
-12
-
-Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
-
-0.641.926.81
-
 portoghese, slovacca, slovena, spagnola, svedese, tedesca e ungherese, tutti i testi
 facenti ugualmente fede.
 2. La versione in lingua maltese del presente accordo è autenticata dalle parti
@@ -751,7 +751,7 @@ António Vitorino
 
 Imposte
 
-Allegato I
+Allegato I6
 
 Elenco delle autorità competenti
 Sono considerate «autorità competenti» ai fini del presente accordo:
@@ -784,7 +784,7 @@ in Estonia: Rahandusminister o un rappresentante autorizzato,
 
 g)
 
-nella Repubblica ellenica: Ο Υπουργός των Οικονοµικών o un rappresentante
+nella Repubblica ellenica: Ο Υπουργός των Οικονομικών o un rappresentante
 autorizzato,
 
 h)
@@ -807,9 +807,11 @@ un rappresentante autorizzato,
 
 l)
 
-a Cipro: Υπουργός Οικονοµικών o un rappresentante autorizzato,
+a Cipro: Υπουργός Οικονομικών o un rappresentante autorizzato,
 
 m) in Lettonia: Finanšu ministrs o un rappresentante autorizzato,
+
+6
 
 14
 
@@ -819,7 +821,8 @@ in Lituania: Finansų ministras o un rappresentante autorizzato,
 
 o)
 
-nel Granducato di Lussemburgo: Le Ministre des Finances o un rappresentante autorizzato; tuttavia, per l’applicazione dell’articolo 10, l’autorità competente è Le Procureur Général d’Etat luxembourgeois,
+nel Granducato di Lussemburgo: Le Ministre des Finances o un rappresentante autorizzato; tuttavia, per l’applicazione dell’articolo 10, l’autorità
+competente è Le Procureur Général d’Etat luxembourgeois,
 
 p)
 
@@ -837,6 +840,13 @@ autorizzato,
 s)
 
 nella Repubblica d’Austria: Der Bundesminister für Finanzen o un rappresentante autorizzato,
+Aggiornato dallo Scambio di note del 19/29 mag. 2009, in vigore dal 29 mag. 2009
+(RU 2011 1557).
+
+Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
+
+0.641.926.81
 
 t)
 
@@ -847,12 +857,7 @@ u)
 nella Repubblica del Portogallo: O Ministro das Finanças o un rappresentante
 autorizzato,
 
-Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
-
 v)
-
-0.641.926.81
 
 in Slovenia: Minister za finance o un rappresentante autorizzato,
 
@@ -879,13 +884,18 @@ membri e alle istituzioni dell’Unione europea il 19 aprile 2000, una copia dei
 quali viene notificata alla Svizzera dal Segretario generale del Consiglio
 dell’Unione europea ai fini dell’applicazione anche al presente accordo.
 
+aa) per la Bulgaria: Изпълнителнлят директор на Националната агенция за
+приходите o il suo rappresentante autorizzato,
+ab) per la Romania: Preşedintele Agenţiei Naţionale de Administrare Fiscală o il
+suo rappresentante autorizzato,
+
 15
 
 0.641.926.81
 
 Imposte
 
-Allegato II
+Allegato II7
 
 Elenco degli enti collegati
 Ai fini dell’articolo 16 del presente accordo, ognuno dei seguenti enti è considerato
@@ -899,6 +909,9 @@ Communauté française (Comunità francese)
 Vlaamse Gemeenschap (Comunità fiamminga)
 Communauté germanophone (Deutschsprachige Gemeinschaft) (Comunità di lingua
 tedesca)
+Bulgaria
+Bulgaria ОБщините (Comuni) Социалноосигурителни фондове (fondo
+dell’assicurazione sociale)
 Spagna
 Xunta de Galicia (amministrazione autonoma della Galizia)
 Junta de Andalucía (amministrazione autonoma dell’Andalusia)
@@ -912,19 +925,25 @@ Generalitat de Valencia (amministrazione autonoma di Valencia)
 Diputación General de Aragón (amministrazione autonoma di Aragona)
 Gobierno de las Islas Canarias (amministrazione autonoma delle isole Canarie)
 Gobierno de Murcia (amministrazione autonoma di Murcia)
+
+7
+
+16
+
+Aggiornato dallo Scambio di note del 19/29 mag. 2009, in vigore dal 29 mag. 2009
+(RU 2011 1557).
+
+Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
+
+0.641.926.81
+
 Gobierno de Madrid (amministrazione autonoma di Madrid)
 Gobierno de la Comunidad Autónoma del País Vasco/Euzkadi (amministrazione
 autonoma dei Paesi baschi)
 Diputación Foral de Guipúzcoa (Consiglio provinciale di Guipúzcoa)
 Diputación Foral de Vizcaya/Bizkaia (Consiglio provinciale di Biscaglia)
 Diputación Foral de Alava (Consiglio provinciale di Alava)
-16
-
-Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
-
-0.641.926.81
-
 Ayuntamiento de Madrid (Comune di Madrid)
 Ayuntamiento de Barcelona (Comune di Barcellona)
 Cabildo Insular de Gran Canaria (Consiglio dell’isola di Gran Canaria)
@@ -933,9 +952,9 @@ Instituto de Crédito Oficial (Istituto di Credito ufficiale)
 Instituto Catalán de Finanzas (Istituto finanziario catalano)
 Instituto Valenciano de Finanzas (Istituto finanziario di Valencia)
 Grecia
-Οργανισµός Τηλεπικοινωνιών Ελλάδος (Ente greco telecomunicazioni)
-Οργανισµός Σιδηροδρόµων Ελλάδος (Ferrovie greche)
-∆ηµόσια Επιχείρηση Ηλεκτρισµού (Azienda pubblica dell’elettricità)
+Οργανισμός Τηλεπικοινωνιών Ελλάδος (Ente greco telecomunicazioni)
+Οργανισμός Σιδηροδρόμων Ελλάδος (Ferrovie greche)
+Δημόσια Επιχείρηση Ηλεκτρισμού (Azienda pubblica dell’elettricità)
 Francia
 La Caisse d’amortissement de la dette sociale (CADES); (Cassa di ammortamento del
 debito sociale)
@@ -953,18 +972,17 @@ Comuni
 Cassa depositi e prestiti
 Lettonia
 Pašvaldības (governi locali)
-Polonia
-gminy (comuni)
-powiaty (distretti)
-województwa (province)
-związki gmin (associazioni di comuni)
-
 17
 
 0.641.926.81
 
 Imposte
 
+Polonia
+gminy (comuni)
+powiaty (distretti)
+województwa (province)
+związki gmin (associazioni di comuni)
 powiatów (associazione di distretti)
 województw (associazione di province)
 miasto stołeczne Warszawa (città di Varsavia)
@@ -975,6 +993,9 @@ Portogallo
 Região Autónoma da Madeira (Regione autonoma di Madera)
 Região Autónoma dos Açores (Regione autonoma delle Azzorre)
 Comuni
+Romania
+Romania autorităţile administraţiei publice locale (autorità locali
+dell’amministrazione pubblica)
 Slovakia
 mestá a obce (municipalità)
 Železnice Slovenskej republiky (Società delle ferrovie slovaccheSlovak Railway
@@ -991,6 +1012,13 @@ Banca mondiale/BIRS/FMI
 Società finanziaria internazionale
 Banca interamericana di sviluppo
 Fondo di sviluppo sociale del Consiglio d’Europa
+18
+
+Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
+
+0.641.926.81
+
 EURATOM
 Comunità europea
 Società di sviluppo andina
@@ -998,14 +1026,6 @@ Eurofima
 Comunità europea del carbone e dell’acciaio
 Banca nordica di investimento
 Banca di sviluppo dei Caraibi
-
-18
-
-Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
-
-0.641.926.81
-
 Le disposizioni dell’articolo 16 lasciano impregiudicati eventuali obblighi internazionali assunti dalle Parti contraenti nei riguardi dei summenzionati enti internazionali.
 Enti degli Stati terzi
 Enti che soddisfano i seguenti criteri:
@@ -1088,7 +1108,7 @@ reddito e del capitale disposizioni in merito all’assistenza amministrativa
 20
 
 Misure equivalenti a quelle definite nella direttiva del Consiglio 2003/48/CE
-in materia di tassazione dei redditi da risparmio – Acc. con la CE
+in materia di tassazione dei redditi da risparmio. Acc. con la CE
 
 –
 
