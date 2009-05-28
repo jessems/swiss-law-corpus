@@ -4,14 +4,13 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Convenzione del 25 ottobre 1980 volta a facilitare l'accesso internazionale alla giustizia (con all.)"
 lang: "it"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20041103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20041103-it-pdf-a.pdf"
+version: "2009-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20090529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20090529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.274.133
+Traduzione1
 
 Convenzione
 volta a facilitare l’accesso internazionale
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 28 ottobre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 1° marzo 2005)
+(Stato 29 maggio 2009)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di agevolare l’accesso internazionale alla giustizia,
@@ -40,8 +39,7 @@ abitualmente in uno Stato contraente nel quale è o sarà intrapresa una procedu
 giudiziaria, saranno ammesse al beneficio del patrocinio gratuito se il motivo
 dell’azione deriva da detta precedente residenza abituale.
 Negli Stati in cui esiste il patrocinio gratuito in materia amministrativa, sociale o
-fiscale, le disposizioni del presente articolo si applicano ai casi portati davanti ai
-tribunali competenti in dette materie.
+fiscale, le disposizioni del presente articolo si applicano ai casi portati davanti ai tribunali competenti in dette materie.
 Art. 2
 L’articolo 1 si applica alla consulenza giuridica, a condizione che il richiedente sia
 presente nello Stato in cui è chiesta la consulenza.
@@ -68,7 +66,8 @@ trasmette la domanda all’Autorità centrale competente del medesimo Stato cont
 Art. 4
 Ogni Stato contraente designa una o più autorità mittenti incaricate di trasmettere le
 domande di patrocinio gratuito all’Autorità centrale competente nello Stato richiesto.
-Le domande sono trasmesse, senza intervento di alcun’altra autorità, mediante modulo analogo a quello allegato alla presente Convenzione.
+Le domande sono trasmesse, senza intervento di alcun’altra autorità, mediante
+modulo analogo a quello allegato alla presente Convenzione.
 Ogni Stato contraente ha facoltà, per il medesimo scopo, di avvalersi della via
 diplomatica.
 Art. 5
@@ -88,15 +87,16 @@ Essa può rifiutare la domanda nel caso in cui questa le sembri manifestamente t
 All’occorrenza, assiste il richiedente per la traduzione gratuita dei documenti.
 Risponde alle richieste d’informazioni complementari rivolte dall’Autorità centrale
 ricevente dello Stato richiesto.
-Art. 7
-Le domande di patrocinio gratuito, i documenti giustificativi nonché qualsiasi
-comunicazione in risposta alle domande di informazioni supplementari devono essere
+
 2
 
 Accesso internazionale alla giustizia
 
 0.274.133
 
+Art. 7
+Le domande di patrocinio gratuito, i documenti giustificativi nonché qualsiasi
+comunicazione in risposta alle domande di informazioni supplementari devono essere
 redatti nella lingua o in una delle lingue ufficiali dello Stato richiesto oppure corredati
 di una traduzione in una di queste lingue.
 Tuttavia, se nello Stato richiedente è difficilmente ottenibile la traduzione in una
@@ -107,7 +107,8 @@ o in una delle lingue ufficiali di detto Stato oppure in inglese o in francese. 
 la domanda trasmessa dall’autorità mittente è redatta in lingua francese o inglese
 oppure è corredata di una traduzione in una di queste due lingue, le comunicazioni
 dell’Autorità centrale ricevente sono parimente redatte in una di dette lingue.
-Le spese di traduzione causate dall’applicazione dei capoversi precedenti sono a carico dello Stato richiedente. Tuttavia le traduzioni fatte, all’occorrenza, dallo Stato
+Le spese di traduzione causate dall’applicazione dei capoversi precedenti sono a
+carico dello Stato richiedente. Tuttavia le traduzioni fatte, all’occorrenza, dallo Stato
 richiesto sono a carico di quest’ultimo.
 Art. 8
 L’autorità centrale ricevente decide in merito alle domande di patrocinio gratuito o
@@ -125,8 +126,6 @@ I documenti trasmessi in applicazione del presente capitolo sono esenti dalla le
 Art. 11
 L’intervento delle autorità competenti per trasmettere, ricevere o decidere in merito a
 domande di patrocinio gratuito in virtù del presente capitolo è anch’esso gratuito.
-Art. 12
-L’istruzione delle domande di patrocinio gratuito avviene d’urgenza.
 
 3
 
@@ -134,6 +133,8 @@ L’istruzione delle domande di patrocinio gratuito avviene d’urgenza.
 
 Procedura civile
 
+Art. 12
+L’istruzione delle domande di patrocinio gratuito avviene d’urgenza.
 Art. 13
 Se il patrocinio gratuito è accordato in applicazione dell’articolo 1, le comunicazioni e
 le notificazioni, sotto qualsiasi forma e relative al processo del beneficiario, che
@@ -169,9 +170,6 @@ Stato richiesto.
 Ogni Stato contraente designa un’Autorità centrale incaricata di ricevere le domande e
 di adottare i provvedimenti idonei affinché sia presa una decisione definitiva in
 merito.
-Gli Stati federali e gli Stati nei quali vigono più sistemi giuridici hanno facoltà di
-designare più Autorità centrali. In caso di incompetenza dell’Autorità centrale adita,
-questa trasmette la domanda all’Autorità centrale competente nello Stato richiesto.
 
 4
 
@@ -179,6 +177,9 @@ Accesso internazionale alla giustizia
 
 0.274.133
 
+Gli Stati federali e gli Stati nei quali vigono più sistemi giuridici hanno facoltà di
+designare più Autorità centrali. In caso di incompetenza dell’Autorità centrale adita,
+questa trasmette la domanda all’Autorità centrale competente nello Stato richiesto.
 Le domande sono trasmesse senza l’intervento di alcun’altra autorità. Tuttavia, ogni
 Stato contraente ha facoltà di avvalersi della via diplomatica.
 Tranne nel caso in cui lo Stato richiesto abbia dichiarato di opporvisi, le disposizioni
@@ -219,15 +220,15 @@ Privazione della libertà personale e salvacondotto
 Art. 19
 La pena privativa della libertà personale, sia come mezzo esecutivo, sia come misura
 semplicemente cautelare, non potrà, in materia civile o commerciale, essere applicata
-ai cittadini di uno Stato contraente o alle persone residenti abitualmente in uno Stato
-contraente nel caso in cui non sarebbe applicabile ai cittadini di detto Stato. Qualsiasi
-fatto che potesse essere invocato da un cittadino residente abitualmente in detto Stato
 5
 
 0.274.133
 
 Procedura civile
 
+ai cittadini di uno Stato contraente o alle persone residenti abitualmente in uno Stato
+contraente nel caso in cui non sarebbe applicabile ai cittadini di detto Stato. Qualsiasi
+fatto che potesse essere invocato da un cittadino residente abitualmente in detto Stato
 per ottenere la sospensione della pena privativa della libertà personale può essere
 invocato con pari effetto da un cittadino di uno Stato contraente o da una persona
 residente abitualmente in uno Stato contraente, anche se detto fatto si è prodotto
@@ -248,8 +249,7 @@ lasciato.
 Capitolo V:
 Disposizioni generali
 Art. 21
-Fatte salve le disposizioni dell’articolo 22, nessuna disposizione della presente
-Convenzione sarà interpretata come suscettibile di limitare i diritti relativi alle materie
+Fatte salve le disposizioni dell’articolo 22, nessuna disposizione della presente Convenzione sarà interpretata come suscettibile di limitare i diritti relativi alle materie
 disciplinate nella medesima, che potrebbero essere riconosciuti a una persona conformemente alle leggi di uno Stato contraente o conformemente a qualsiasi altra
 convenzione cui detto Stato partecipa o parteciperà.
 Art. 22
@@ -257,11 +257,8 @@ La presente Convenzione sostituisce, nei rapporti tra gli Stati che l’avranno 
 gli articoli da 17 a 24 della Convenzione relativa alla procedura civile, firmata all’Aja
 il 17 luglio 19053, o gli articoli da 17 a 26 della Convenzione relativa alla procedura
 civile, firmata all’Aja il 1° marzo 19544, per gli Stati partecipi di una o dell’altra
-Convenzione, anche qualora sia fatta la riserva del capoverso 2 dell’articolo 28 lettera
-c.
-Art. 23
-Gli accordi addizionali alle Convenzioni del 1905 e del 1954, conclusi dagli Stati
-contraenti, sono considerati parimente applicabili alla presente Convenzione, nella
+Convenzione, anche qualora sia fatta la riserva del capoverso 2 dell’articolo 28 lettera c.
+
 3
 4
 
@@ -274,6 +271,9 @@ Accesso internazionale alla giustizia
 
 0.274.133
 
+Art. 23
+Gli accordi addizionali alle Convenzioni del 1905 e del 1954, conclusi dagli Stati
+contraenti, sono considerati parimente applicabili alla presente Convenzione, nella
 misura in cui siano compatibili con quest’ultima, a meno che gli Stati interessati non
 convengano altrimenti.
 Art. 24
@@ -307,15 +307,17 @@ Art. 28
 Ogni Stato può, al momento della ratificazione, accettazione, approvazione o adesione, riservarsi il diritto d’escludere l’applicazione dell’articolo 1 alle persone non
 cittadine di uno Stato contraente, ma abitualmente residenti in uno Stato contraente
 diverso da quello oggetto della riserva oppure che hanno abitualmente risieduto nello
-Stato che ha fatto la riserva, qualora non esista reciprocità tra lo Stato che ha fatto la
-riserva e lo Stato di cui è cittadino il richiedente l’assistenza giudiziaria.
-Ogni Stato contraente potrà, al momento della firma, ratificazione, accettazione, approvazione o adesione, riservarsi il diritto di escludere:
+
 7
 
 0.274.133
 
 Procedura civile
 
+Stato che ha fatto la riserva, qualora non esista reciprocità tra lo Stato che ha fatto la
+riserva e lo Stato di cui è cittadino il richiedente l’assistenza giudiziaria.
+Ogni Stato contraente potrà, al momento della firma, ratificazione, accettazione,
+approvazione o adesione, riservarsi il diritto di escludere:
 a)
 
 l’uso dell’inglese, del francese o di entrambe queste lingue, come previsto nel
@@ -378,16 +380,15 @@ il ritiro di qualsiasi riserva.
 Art. 30
 I modelli allegati alla presente Convenzione potranno essere emendati mediante
 decisione di una Commissione speciale cui saranno invitati tutti gli Stati contraenti e
-tutti gli Stati Membri della Conferenza dell’Aja e che sarà convocata dal Segretario
-generale della Conferenza dell’Aja. La proposta d’emendare i modelli dovrà essere
-inserita nell’ordine del giorno allegato alla convocazione.
-
 8
 
 Accesso internazionale alla giustizia
 
 0.274.133
 
+tutti gli Stati Membri della Conferenza dell’Aja e che sarà convocata dal Segretario
+generale della Conferenza dell’Aja. La proposta d’emendare i modelli dovrà essere
+inserita nell’ordine del giorno allegato alla convocazione.
 Gli emendamenti saranno adottati dalla Commissione speciale alla maggioranza degli
 Stati contraenti presenti e votanti. Entreranno in vigore per tutti gli Stati contraenti il
 primo giorno del settimo mese successivo alla data in cui il Segretario generale avrà
@@ -416,8 +417,7 @@ ricezione della notificazione prevista al numero 2 dell’articolo 36. Tale obie
 potrà essere parimenti sollevata da ogni Stato Membro al momento di una ratificazione, accettazione o approvazione della Convenzione, successiva all’adesione. Dette
 obiezioni saranno notificate al Ministero degli Affari Esteri del Regno dei Paesi Bassi.
 Art. 33
-Ogni Stato, al momento della firma, ratificazione, accettazione, approvazione o
-adesione, potrà dichiarare che la Convenzione si estenderà a tutti i territori che rappresenta a livello internazionale o a uno o più di essi.
+Ogni Stato, al momento della firma, ratificazione, accettazione, approvazione o adesione, potrà dichiarare che la Convenzione si estenderà a tutti i territori che rappresenta a livello internazionale o a uno o più di essi.
 Questa dichiarazione, come qualsiasi altra dichiarazione successiva, sarà notificata al
 Ministero degli Affari Esteri del Regno dei Paesi Bassi.
 
@@ -459,6 +459,8 @@ Membri della Conferenza, nonché agli Stati che avranno aderito conformemente al
 disposizioni dell’articolo 32:
 1.
 
+10
+
 le firme, ratificazioni, accettazioni e approvazioni di cui all’articolo 31;
 
 2.
@@ -486,15 +488,11 @@ le comunicazioni notificate in applicazione dell’articolo 29;
 
 le denunzie di cui all’articolo 35.
 
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente
-Convenzione.
-
-10
-
 Accesso internazionale alla giustizia
 
 0.274.133
 
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto all’Aja, il 25 ottobre 1980, in francese e in inglese, i due testi facenti ugualmente
 fede, in un solo esemplare che sarà depositato negli archivi del Governo del Regno dei
 Paesi Bassi e di cui una copia certificata conforme sarà inviata, per via diplomatica, a
@@ -521,8 +519,9 @@ centrale ricevente
 Indirizzo all’Autorità
 centrale di trasmissione
 
-L’autorità mittente sottoscritta ha l’onore di trasmettere in allegato all’Autorità centrale ricevente la domanda di patrocinio gratuito nonché il pertinente allegato (dichiarazione concernente la situazione economica del richiedente) allo scopo previsto
-nel capitolo I della Convenzione soprammenzionata.
+L’autorità mittente sottoscritta ha l’onore di trasmettere in allegato all’Autorità centrale ricevente la domanda di patrocinio gratuito nonché il pertinente allegato
+(dichiarazione concernente la situazione economica del richiedente) allo scopo
+previsto nel capitolo I della Convenzione soprammenzionata.
 Eventuali osservazioni concernenti la domanda e la dichiarazione:
 
 Altre osservazioni:
@@ -541,7 +540,11 @@ Accesso internazionale alla giustizia
 Modulo
 
 Domanda di patrocinio gratuito
-Convenzione dell’Aja del 25 ottobre 1980 volta a facilitare l’accesso internazionale alla giustizia
+Convenzione dell’Aja del 25 ottobre 1980 volta a facilitare l’accesso
+internazionale alla giustizia
+
+1
+
 1.
 
 Nome e indirizzo del richiedente il patrocinio gratuito
@@ -559,19 +562,19 @@ Oggetto(i) della controversia; eventualmente ammontare del valore litigioso
 b.
 
 All’occorrenza, elenco dei giustificativi relativi alla controversia avviata
-o prevista1)
+o prevista1
 
 c.
 
-Nome e indirizzo della controparte1)
+Nome e indirizzo della controparte1
 
 4.
 
-Tutti i termini o le date relative alla controversia che possano avere conseguenze giuridiche per il richiedente e giustifichino un trattamento particolarmente urgente della domanda1)
+Tutti i termini o le date relative alla controversia che possano avere conseguenze giuridiche per il richiedente e giustifichino un trattamento particolarmente urgente della domanda1
 
 5.
 
-Qualsiasi altra informazione utile1)
+Qualsiasi altra informazione utile1
 
 6.
 
@@ -583,7 +586,7 @@ Firma del richiedente
 
 , il
 
-1) Stralciare quanto non fa al caso.
+Stralciare quanto non fa al caso.
 
 13
 
@@ -595,8 +598,14 @@ Allegato alla domanda di patrocinio gratuito
 
 Dichiarazione concernente la situazione economica del richiedente
 I. Situazione personale
-8. Cognome (eventualmente cognome di nascita)
-9. Nome(i)
+8.
+
+Cognome (eventualmente cognome di nascita)
+
+9.
+
+Nome(i)
+
 10. Giorno e luogo di nascita
 11. Cittadinanza
 12. a.
@@ -731,150 +740,144 @@ esatti.
 
 Accesso internazionale alla giustizia
 
-Campo d’applicazione della convenzione il 3 novembre 2004
+Campo d'applicazione il 29 maggio 20095
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
 
+Albania*
 Belarus*
-Bosnia-Erzegovina*
+Bosnia e Erzegovina*
 Bulgaria*
+Ceca, Repubblica
 Cipro*
 Croazia*
 Estonia*
 Finlandia*
 Francia*
-Serbia e Montenegro*
 Lettonia*
 Lituania*
 Lussemburgo*
 Macedonia*
+Montenegro
 Paesi Bassi*
 Polonia*
-Repubblica Ceca*
 Romania*
+Serbia*
 Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
 
+15 ottobre
 18 dicembre
 1° ottobre
 23 novembre
+3 aprile
 27 luglio
 23 aprile
 2 febbraio
 13 giugno
 22 dicembre
-26 aprile
 20 dicembre
 4 agosto
 6 febbraio
 23 settembre
+1° marzo
 2 marzo
 10 agosto
-3 aprile
 21 agosto
+26 aprile
 11 marzo
 8 giugno
 8 febbraio
 15 gennaio
 28 ottobre
 
-*
-
 Entrata in vigore
 
+2007 A
 1997 A
 1993 S
 1999 A
+2001
 2000 A
 1993 S
 1996 A
 1988
 1982
-2001 S
 1999 A
 2000 A
 2003
 1993 S
+2007 S
 1992
 1992 A
-2001
 2003 A
+2001 S
 2003
 1992 S
 1988
 1987
 1994
 
+1° gennaio 2008
 1° marzo
-6 marzo
-1° febbraio
-1° ottobre
-8 ottobre
-1° maggio
-1° settembre
-1° maggio
-27 aprile
-1° marzo
-1° novembre
-1° maggio
-8 settembre
-1° giugno
-1° dicembre
-1° luglio
-1° novembre
-1° giugno
-25 giugno
-1° maggio
-1° maggio
-1° gennaio
-
 1998
+6 marzo
 1992
-2000
-2000
-1991
-1996
-1988
-1988
-1992
-2000
-2000
-2003
-1991
-1992
-1992
+1° febbraio 2000
+1° luglio
 2001
-2003
-2003
+1° ottobre
+2000
+8 ottobre
 1991
+1° maggio
+1996
+1° settembre 1988
+1° maggio
 1988
+1° marzo
+2000
+1° novembre 2000
+1° maggio
+2003
+8 settembre 1991
+3 giugno
+2006
+1° giugno
+1992
+1° dicembre 1992
+1° novembre 2003
+1° ottobre
 1988
-1995
+1° giugno
+2003
+25 giugno
+1991
+1° maggio
+1988
+1° maggio
+1988
+1° gennaio 1995
+
+*
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-Riserve e dichiarazioni
-Svizzera5
-1. Ad articoli 3 e 16
-Conformemente all’articolo 29 paragrafo 1, la Svizzera designa le autorità cantonali
-enumerate qui appresso in qualità di autorità centrali giusta gli articoli 3 e 16 della
-Convenzione. Le domande provenienti dall’estero in materia di patrocinio gratuito o
-di exequatur di condanne al pagamento delle spese e degli esborsi possono parimenti
-essere indirizzate al Dipartimento federale di giustizia e polizia a Berna, che si
-incaricherà di trasmetterle alle autorità centrali competenti.
 5
 
-Art. 3 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 17
 
@@ -882,6 +885,15 @@ Art. 3 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
 
 Procedura civile
 
+Riserve e dichiarazioni
+Svizzera6
+1. Ad articoli 3 e 16
+Conformemente all’articolo 29 paragrafo 1, la Svizzera designa le autorità cantonali
+enumerate qui appresso in qualità di autorità centrali giusta gli articoli 3 e 16 della
+Convenzione. Le domande provenienti dall’estero in materia di patrocinio gratuito o
+di exequatur di condanne al pagamento delle spese e degli esborsi possono parimenti
+essere indirizzate al Dipartimento federale di giustizia e polizia a Berna, che si
+incaricherà di trasmetterle alle autorità centrali competenti.
 Nella misura in cui il patrocinio gratuito o l’exequatur di condanne al pagamento delle
 spese e degli esborsi concernano procedure che, in virtù delle norme di competenza
 interna o dell’ordinamento interno delle istanze, devono svolgersi davanti alle autorità
@@ -910,23 +922,27 @@ soltanto difficilmente nello Stato richiedente.
 5. Ad articoli 17 paragrafo 1, 24 e 25
 Conformemente all’articolo 29, la Svizzera dichiara che, in merito agli articoli 17
 paragrafo 1, 24 e 25, la domanda d’exequatur della condanna al pagamento delle spese
-e degli esborsi e i suoi allegati devono essere redatti nella lingua dell’autorità richiesta, vale a dire in lingua tedesca, francese o italiana o accompagnate da una traduzione
-in una di queste lingue, in funzione della regione della Svizzera nella quale la domanda deve essere eseguita (cfr. lista delle autorità svizzere qui appresso).
-Elenco delle autorità svizzere
-a) Autorità centrali cantonali
-Un elenco aggiornato delle autorità centrali cantonali con il loro recapito può essere
-consultato su Internet all’indirizzo seguente:
-http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
-Per determinare l’autorità centrale competente localmente è possibile consultare la
-banca dati delle località e dei tribunali svizzeri, disponibile su Internet all’indirizzo
-seguente: http:/www.elorge.admin.ch
+e degli esborsi e i suoi allegati devono essere redatti nella lingua dell’autorità richie6
 
 18
+
+Art. 3 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
 
 Accesso internazionale alla giustizia
 
 0.274.133
 
+sta, vale a dire in lingua tedesca, francese o italiana o accompagnate da una traduzione
+in una di queste lingue, in funzione della regione della Svizzera nella quale la
+domanda deve essere eseguita (cfr. lista delle autorità svizzere qui appresso).
+Elenco delle autorità svizzere
+a) Autorità centrali cantonali
+Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
+essere consultata all’indirizzo seguente:
+http://www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
+Per determinare l’autorità centrale competente localmente è possibile consultare la
+banca dati delle località e dei tribunali svizzeri, disponibile su Internet all’indirizzo
+seguente: http:/www.elorge.admin.ch
 b) Autorità federali
 Dipartimento federale di giustizia e polizia, DFGP, Ufficio federale di giustizia, 3003
 Berna
