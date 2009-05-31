@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2007-04-01"
-source: "https://zh.odat.ch/cc/528.1-056.html"
+version: "2009-06-01"
+source: "https://zh.odat.ch/cc/528.1-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,9 +42,9 @@ beschliesst[^1]:
 In dieser Verordnung bedeuten:
 
 - a. ABC-Schutz Massnahmen zur Vorbereitung von Einsätzen bei und zur Bewältigung von A-, B- oder C-Ereignissen;
-- b. A-Ereignis Ereignis mit Freisetzung von radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
+- b. [^12] A-Ereignis Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
 - c. B-Ereignis Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von gentechnisch veränderten oder pathogenen Organismen, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
-- d. C-Ereignis Ereignis mit Freisetzung von toxischen oder umweltgefährdenden Stoffen einschliesslich Öl, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
+- d. [^12] C-Ereignis Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von toxischen oder umweltgefährdenden Stoffen einschliesslich Öl, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
 - e. Partnerorganisationen die Partnerorganisationen im Sinne von Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002[^2] sowie das Veterinärwesen;
 - f. Einsatzkräfte Personal und Angehörige der Partnerorganisationen, Fachleute, insbesondere B-Fachberatende, Chemiefachberatende und Angehörige des Gewässerschutzpiketts des Amtes für Abfall, Wasser, Energie und Luft (AWEL);
 - g. Messorganisation geführter und koordinierter Einsatz aller eigenen und zugewiesenen Mess- und Analysemittel zur Erfassung der Gefährdungslage im Kanton.
@@ -124,7 +124,7 @@ Das Amt für Landschaft und Natur berät die Einsatzkräfte beim Schutz von Bode
 
 <sup>2</sup> Sie bestimmt je nach Bedarf Gemeinden mit grösseren Feuerwehren oder Berufsfeuerwehren als Stützpunkte für den ABC-Schutz und erstattet diesen die Kosten in der Höhe ihrer ungedeckten Aufwendungen für den ABC-Schutz.
 
-<sup>3</sup> Die GVZ unterhält eine Inkassostelle für die von den Verursacherinnen oder Verursachern von A-, B- oder C-Ereignissen zu tragenden Kosten. Sie führt für die anspruchsberechtigten Stellen das Inkasso durch.
+<sup>3</sup> Die GVZ führt eine zentrale Inkassostelle für die von den Verursacherinnen und Verursachern von A-, B- oder C-Ereignissen zu tragenden Kosten. Sie erlässt eine Verfügung über den Kostenersatz.[^12]
 
 <sup>4</sup> Die GVZ führt für die finanzielle Abwicklung der ABC-Schutz-Leistungen eine eigene Kostenstelle.
 
@@ -195,7 +195,7 @@ Die Kantonspolizei
 
 ###### § 20 Messung und Untersuchung von Radioaktivität
 
-<sup>1</sup> Das Kantonale Labor Zürich, das Veterinäramt und das Amt für Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 1995[^12] zugewiesenen Bereichen die Messung und Beurteilung von radioaktiv belasteten Lebens- und Futtermitteln und von radioaktiv belastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
+<sup>1</sup> Das Kantonale Labor Zürich, das Veterinäramt und das Amt für Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 1995[^13] zugewiesenen Bereichen die Messung und Beurteilung von radioaktiv belasteten Lebens- und Futtermitteln und von radioaktiv belastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
 
 <sup>2</sup> Das Kantonale Labor Zürich führt die Radioaktivitätsmessungen durch.
 
@@ -203,7 +203,7 @@ Die Kantonspolizei
 
 <sup>1</sup> Die Gemeinden stellen in ihrem Zuständigkeitsbereich sicher, dass die zum Schutz der Bevölkerung angeordneten Massnahmen des Bundes und des Kantons durchgesetzt werden.
 
-<sup>2</sup> Die Gemeinden halten sich bereit, auf Anordnung des Bundes oder des Kantons die Abgabe der Jodtabletten an die Bevölkerung gemäss der Verordnung über die Versorgung der Bevölkerung mit Jodtabletten vom 1. Juli 1992[^13] vorzunehmen.
+<sup>2</sup> Die Gemeinden halten sich bereit, auf Anordnung des Bundes oder des Kantons die Abgabe der Jodtabletten an die Bevölkerung gemäss der Verordnung über die Versorgung der Bevölkerung mit Jodtabletten vom 1. Juli 1992[^14] vorzunehmen.
 
 ###### § 22 Aufgaben der Betriebe
 
@@ -215,7 +215,7 @@ Die Inhaberinnen und Inhaber von Betrieben, die mit radioaktiven Stoffen umgehen
 
 <sup>1</sup> Der B-Schutz ist Aufgabe des Kantons.
 
-<sup>2</sup> Das AWEL bildet die kantonale Fachstelle im Sinne der Freisetzungsverordnung vom 25. August 1999[^14] und der Einschliessungsverordnung vom 25. August 1999[^15].
+<sup>2</sup> Das AWEL bildet die kantonale Fachstelle im Sinne der Freisetzungsverordnung vom 25. August 1999[^15] und der Einschliessungsverordnung vom 25. August 1999[^16].
 
 ###### § 24 Einsatzkräfte für die Bewältigung von B-Ereignissen
 
@@ -231,7 +231,7 @@ Die Stützpunkt-, Berufs- und Betriebsfeuerwehren
 
 - a. bereiten Einsätze für die Bewältigung von B-Ereignissen vor und bewältigen B-Ereignisse in dem ihnen von der GVZ zugewiesenen Einsatzgebiet,
 - b. führen Dekontaminations- und Inaktivierungsmassnahmen durch,
-- c. [^16] bewahren die aktuelle Betriebs-Einsatzdokumentation B gemäss § 31 Abs. 1 und die Einsatzplanung der Betriebe gemäss § 31 Abs. 3 auf und nehmen diese Dokumente an den Schadenplatz mit,
+- c. [^17] bewahren die aktuelle Betriebs-Einsatzdokumentation B gemäss § 31 Abs. 1 und die Einsatzplanung der Betriebe gemäss § 31 Abs. 3 auf und nehmen diese Dokumente an den Schadenplatz mit,
 - d. stellen den Transport der B-Fachberatenden an den Einsatzort sicher,
 - e. entnehmen Proben und transportieren diese zum Labor.
 
@@ -243,8 +243,8 @@ Das AWEL
 - b. stellt einen Bereitschaftsdienst mit B-Fachberatenden sicher,
 - c. erarbeitet Entscheidungsgrundlagen für die Warnung, Alarmierung und Entwarnung,
 - d. beurteilt periodisch die Gefährdungslage,
-- e. führt einen Bio-Risikokataster, in dem die melde- und bewilligungspflichtigen Projekte gemäss Art. 9 und Anhang 2.3 der Einschliessungsverordnung vom 25. August 1999[^15] verzeichnet sind,
-- f. [^16] kontrolliert die Betriebs-Einsatzdokumentation B gemäss § 31 Abs. 1 und die Einsatzplanung der Betriebe gemäss § 31 Abs. 3 und verteilt diese Dokumente an die Feuerwehr,
+- e. führt einen Bio-Risikokataster, in dem die melde- und bewilligungspflichtigen Projekte gemäss Art. 9 und Anhang 2.3 der Einschliessungsverordnung vom 25. August 1999[^16] verzeichnet sind,
+- f. [^17] kontrolliert die Betriebs-Einsatzdokumentation B gemäss § 31 Abs. 1 und die Einsatzplanung der Betriebe gemäss § 31 Abs. 3 und verteilt diese Dokumente an die Feuerwehr,
 - g. unterstützt die Feuerwehr und das Veterinäramt bei Dekontaminations- und Inaktivierungsmassnahmen,
 - h. stellt die Triage und die Diagnostik von Umweltproben sicher,
 - i. stellt bei Gefährdung durch Organismen die Überwachung (Monitoring) sicher,
@@ -273,7 +273,7 @@ Das Veterinäramt stellt den Einsatzkräften für die Inaktivierung von freigese
 
 ###### § 31 Aufgaben der Betriebe
 
-<sup>1</sup> Bei Tätigkeiten der Klasse 2 gemäss Art. 7 der Einschliessungsverordnung vom 25. August 1999[^15] erstellen die Betriebsinhaberinnen und Betriebsinhaber eine Betriebs-Einsatzdokumentation B für die Bewältigung von B-Ereignissen.
+<sup>1</sup> Bei Tätigkeiten der Klasse 2 gemäss Art. 7 der Einschliessungsverordnung vom 25. August 1999[^16] erstellen die Betriebsinhaberinnen und Betriebsinhaber eine Betriebs-Einsatzdokumentation B für die Bewältigung von B-Ereignissen.
 
 <sup>2</sup> Die Betriebs-Einsatzdokumentation B gibt Auskunft über:
 
@@ -282,7 +282,7 @@ Das Veterinäramt stellt den Einsatzkräften für die Inaktivierung von freigese
 - c. die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte,
 - d. die Massnahmen zur Inaktivierung der Organismen.
 
-<sup>3</sup> Bei Tätigkeiten der Klasse 3 und höher gemäss Art. 7 der Einschliessungsverordnung sind die nach der Störfallverordnung vom 27. Februar 1991[^17] erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne von Anhang 3.2 lit. d Störfallverordnung. Die Einsatzplanung gibt zudem im Sinne von Abs. 2 lit. c Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
+<sup>3</sup> Bei Tätigkeiten der Klasse 3 und höher gemäss Art. 7 der Einschliessungsverordnung sind die nach der Störfallverordnung vom 27. Februar 1991[^18] erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne von Anhang 3.2 lit. d Störfallverordnung. Die Einsatzplanung gibt zudem im Sinne von Abs. 2 lit. c Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
 
 <sup>4</sup> Die Betriebsinhaberinnen und Betriebsinhaber reichen die Betriebs-Einsatzdokumentation B und die Einsatzplanung dem AWEL ein und sorgen für die dauernde Aktualität und Richtigkeit der Angaben.
 
@@ -343,9 +343,9 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 ###### § 39 Messung und Untersuchung von Schadstoffen
 
-<sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz[^18] zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
+<sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz[^19] zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
 
-<sup>2</sup> Das Kantonale Labor Zürich, das Veterinäramt und das Amt für Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 1995[^12] zugewiesenen Bereichen die Messung und Beurteilung von schadstoffbelasteten Lebens- und Futtermitteln und von schadstoffbelastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
+<sup>2</sup> Das Kantonale Labor Zürich, das Veterinäramt und das Amt für Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 1995[^13] zugewiesenen Bereichen die Messung und Beurteilung von schadstoffbelasteten Lebens- und Futtermitteln und von schadstoffbelastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
 
 <sup>3</sup> Der Wissenschaftliche Dienst der Stadtpolizei Zürich stellt die Untersuchung anderer Schadstoffe sicher.
 
@@ -359,7 +359,7 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 <sup>1</sup> Grössere öffentliche oder private Betriebe, bei denen ein erhöhtes Risiko eines C-Ereignisses besteht, organisieren eine Betriebsfeuerwehr und rüsten diese mit chemiewehrtauglichem, betriebsspezifischem Material aus. Die GVZ bestimmt diese Betriebe.
 
-<sup>2</sup> Die Inhaberinnen und Inhaber von Betrieben im Geltungsbereich der Störfallverordnung vom 27. Februar 1991[^17] erstellen eine Einsatzplanung für die Bewältigung von C-Ereignissen.
+<sup>2</sup> Die Inhaberinnen und Inhaber von Betrieben im Geltungsbereich der Störfallverordnung vom 27. Februar 1991[^18] erstellen eine Einsatzplanung für die Bewältigung von C-Ereignissen.
 
 <sup>3</sup> Sie reichen die Einsatzplanung der Feuerwehr ein (zuständige Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Richtigkeit der Angaben.
 
@@ -382,10 +382,11 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 [^9]: LS 711.1.
 [^10]: LS 861.1.
 [^11]: LS 862.1.
-[^12]: LS 817.1.
-[^13]: SR 814.52.
-[^14]: SR 814.911.
-[^15]: SR 814.912.
-[^16]: Fassung gemäss Berichtigung vom 28. März 2007 (OS 62, 95).
-[^17]: SR 814.012.
-[^18]: LS 711.11.
+[^12]: Fassung gemäss RRB vom 22. April 2009 (OS 64, 193; ABl 2009, 642). In Kraft seit 1. Juni 2009.
+[^13]: LS 817.1.
+[^14]: SR 814.52.
+[^15]: SR 814.911.
+[^16]: SR 814.912.
+[^17]: Fassung gemäss Berichtigung vom 28. März 2007 (OS 62, 95).
+[^18]: SR 814.012.
+[^19]: LS 711.11.
