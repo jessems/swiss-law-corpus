@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)"
 short: "LAVS"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20090101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per la vecchiaia e per i superstiti
 831.10
 
 (LAVS)1
-del 20 dicembre 1946 (Stato 1° gennaio 2009)
+del 20 dicembre 1946 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34quater della Costituzione federale2;3
@@ -2054,9 +2054,9 @@ Art. 43ter 200
 
 Mezzi ausiliari
 
-1 Il Consiglio federale stabilisce a quali condizioni i beneficiari di rendite di vec-
+1 Il Consiglio federale stabilisce a quali condizioni i beneficiari di rendite di vecchia-
 
-chiaia o di prestazioni complementari con domicilio e dimora abituale in Svizzera
+ia o di prestazioni complementari con domicilio e dimora abituale in Svizzera
 (art. 13 LPGA201) che abbisognano di apparecchi costosi per spostarsi, per stabilire
 contatti con il proprio ambiente o per attendere autonomamente alla propria persona,
 hanno diritto a mezzi ausiliari.202
@@ -2275,8 +2275,8 @@ federale;
 bbis.226 agli organi di un’altra assicurazione sociale e ad altri servizi o istituzioni
 autorizzati a utilizzare il numero d’assicurato, qualora i dati siano necessari
 per assegnare o verificare tale numero;
-bter.227 ai servizi incaricati dell’esercizio della banca dati centrale per documentare lo stato civile o incaricati di gestire il sistema d’informazione per il settore
-degli stranieri e dell’asilo, qualora i dati siano necessari per assegnare o verificare tale numero;
+bter.227 ai servizi incaricati dell’esercizio della banca dati centrale per documentare lo stato civile o incaricati di gestire il sistema d’informazione per il settore degli stranieri e dell’asilo, qualora i dati siano necessari per assegnare o
+verificare tale numero;
 
 220
 221
@@ -2355,9 +2355,9 @@ permettono di presumere che la comunicazione dei dati sia nell’interesse
 dell’assicurato.
 
 5 Possono essere comunicati solo i dati necessari per l’obiettivo perseguito.
-6 Il Consiglio federale disciplina le modalità di comunicazione e d’informazione del-
+6 Il Consiglio federale disciplina le modalità di comunicazione e d’informazione
 
-la persona interessata.
+della persona interessata.
 7 I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
@@ -2819,7 +2819,8 @@ la composizione e la nomina del comitato direttivo della cassa;
 
 c.
 
-i compiti e le competenze del comitato direttivo della cassa e del gerente della cassa;
+i compiti e le competenze del comitato direttivo della cassa e del gerente
+della cassa;
 
 d.
 
@@ -3125,7 +3126,9 @@ più associazioni professionali o che esercitano la loro attività in più di un
 Può parimenti stabilire a quali condizioni gli assicurati che cessano di esercitare
 un’attività lucrativa prima di raggiungere i limiti di età di cui all’articolo 21 capoverso 1 rimangono affiliate in qualità di persone non aventi un’attività lucrativa
 presso la cassa di compensazione professionale precedentemente competente.278
-5 I datori di lavoro, le persone esercitanti un’attività lucrativa indipendente, le persone che non hanno un’occupazione lucrativa e gli assicurati dipendenti da datori di
+5 I datori di lavoro, le persone esercitanti un’attività lucrativa indipendente, le per-
+
+sone che non hanno un’occupazione lucrativa e gli assicurati dipendenti da datori di
 lavoro non tenuti al pagamento dei contributi, devono, se non sono già affiliati,
 annunciarsi alla cassa cantonale di compensazione.279
 6 In deroga all’articolo 35 LPGA280, le controversie sull’affiliazione alle casse di
@@ -3965,10 +3968,12 @@ Abrogati dal n. I 1 della LF del 5 ott. 1984 (RU 1985 2002; FF 1981 III 677).
 
 Assicurazione per la vecchiaia e per i superstiti
 
-72–75 LPGA357 e i sussidi previsti nell’articolo 69 capoverso 2 della presente legge.358
-2 La Confederazione versa ogni mese il suo contributo al Fondo di compensazio-
+72–75 LPGA357 e i sussidi previsti nell’articolo 69 capoverso 2 della presente
+legge.358
+2 La
 
-ne.359
+Confederazione versa ogni mese il suo contributo al Fondo di compensazione.359
+
 3 Il Fondo di compensazione non deve, di regola, scendere sotto un importo uguale a
 
 quello delle uscite di un anno.360
@@ -4023,9 +4028,9 @@ giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2
 FF 1971 II 729).
 Nuovo testo giusta il n. I della LF del 6 ott. 2000, in vigore dal 1° feb. 2001
 (RU 2001 292 293; FF 2000 3447).
-Nuovo testo del primo e del secondo periodo giusta il n. II 5 dell'all. alla LF del 20 marzo
-2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2008
-(RU 2008 5941 5944; FF 2007 6027).
+Nuovo testo del primo e del secondo periodo giusta il n. II 5 dell’all. alla LF del
+20 marzo 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal
+1° gen. 2008 (RU 2008 5941 5944; FF 2007 6027).
 
 831.10
 
@@ -4080,14 +4085,12 @@ Art. 153a370
 
 zione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.
-
-l’Accordo del 21 giugno 1999372 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004373
-relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72374 nella loro
+a.372 l’Accordo del 21 giugno 1999373 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circola-zione delle persone (Accordo sulla libera circolazionedelle persone),
+nella versione dei Protocolli del 26 ottobre 2004374 e del 27 maggio 2008375
+relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72376 nella loro
 versione aggiornata;
-
-b.375 la Convenzione del 4 gennaio 1960376 istitutiva dell’Associazione europea
+b.377 la Convenzione del 4 gennaio 1960378 istitutiva dell’Associazione europea
 di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
@@ -4100,29 +4103,34 @@ membri della Comunità europea», questa espressione è riferita agli Stati cui 
 371
 
 372
+
 373
 374
-
 375
 376
+
+377
+378
 
 60
 
 Introdotta dal n. I 4 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta l’art. 2 n. 6 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
+Nuovo testo giusta l’art. 2 n. 6 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
+circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
+dal 1° apr. 2006 (RU 2006 979 993;FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
 sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
 riveduto.
+Nuovo testo giusta l'art. 3 n. 1 del DF del 13 giu. 2008 (rinnovo dell'Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
+RS 0.142.112.681.1
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
@@ -4135,7 +4143,7 @@ RS 0.632.31
 
 LAVS
 
-Parte quarta:377 Disposizioni finali
+Parte quarta:379 Disposizioni finali
 Art. 154
 
 Attuazione ed esecuzione
@@ -4148,33 +4156,33 @@ determinate disposizioni particolari relative all’organizzazione.
 2 Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le rela-
 
 tive disposizioni esecutive.
-Art. 155378
+Art. 155380
 
-Disposizioni finali della modifica del 28 giugno 1974379
-Disposizioni finali della modifica del 24 giugno 1977380
+Disposizioni finali della modifica del 28 giugno 1974381
+Disposizioni finali della modifica del 24 giugno 1977382
 (9a revisione dell’AVS)
-a. Primo adeguamento delle rendite da parte del Consiglio federale381
+a. Primo adeguamento delle rendite da parte del Consiglio federale383
 1 Il primo adeguamento delle rendite avviene allorché l’indice nazionale dei prezzi al
 consumo raggiunge 175,5 punti. In tale momento, l’indice delle rendite giusta l’articolo 33ter capoverso 2 della LAVS, come anche i suoi componenti indice dei prezzi
 e indice dei salari, saranno stabiliti a 100 punti.
-2 L’importo minimo della rendita semplice completa di vecchiaia a tenore dell’articolo 34 capoverso 2382 della LAVS sarà allora stabilito a 550 franchi, per la data più
+2 L’importo minimo della rendita semplice completa di vecchiaia a tenore dell’articolo 34 capoverso 2384 della LAVS sarà allora stabilito a 550 franchi, per la data più
 vicina possibile. Fino a tale momento, il Consiglio federale stabilisce d’anno in anno
-il fattore di rivalutazione secondo l’articolo 30 capoverso 4383 della LAVS in base a
+il fattore di rivalutazione secondo l’articolo 30 capoverso 4385 della LAVS in base a
 un indice di 167,5 punti.
 3 Allo stesso momento, il più presto, il Consiglio federale può anche adeguare corri-
 
 spondentemente i limiti di reddito stabiliti negli articoli 42 capoverso 1 della LAVS
 e 2 capoverso 1 della legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC), nonché la
 tavola scalare giusta gli articoli 6 e 8 della LAVS.
-377
-378
-
 379
-
 380
+
 381
+
 382
 383
+384
+385
 
 Originaria parte terza.
 Introdotto dal n. I 1 della LF del 5 ott. 1984 (RU 1985 2002; FF 1981 III 677). Abrogato
@@ -4195,17 +4203,17 @@ Questa disp. ha ora un nuovo testo.
 
 Assicurazione per la vecchiaia e per i superstiti
 
-b. a d. …384
-e. Applicazione del regresso nei confronti di terzi responsabili385
-Gli articoli 72–75 LPGA386 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
+b. a d. …386
+e. Applicazione del regresso nei confronti di terzi responsabili387
+Gli articoli 72–75 LPGA388 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
 f. Applicazione del nuovo articolo 30 capoversi 2 e 2bis della LAVS
-L’articolo 30 capoversi 2 e 2bis387 della LAVS s’applica alle rendite sorte dopo la
+L’articolo 30 capoversi 2 e 2bis389 della LAVS s’applica alle rendite sorte dopo la
 sua entrata in vigore. Alle rendite in corso a tale momento s’applicano le disposizioni previgenti, anche in caso di cambiamento del genere di rendita.
-g. …388
+g. …390
 
-Disposizioni finali della modifica del 20 marzo 1981389
-Disposizione finale della modifica del 7 ottobre 1983390
-Disposizione finale della modifica del 7 ottobre 1994391
+Disposizioni finali della modifica del 20 marzo 1981391
+Disposizione finale della modifica del 7 ottobre 1983392
+Disposizione finale della modifica del 7 ottobre 1994393
 (10a revisione dell’AVS)
 a. Assoggettamento
 1 Le persone finora assicurate in conformità all’articolo 1 capoverso 1 lettera c
@@ -4218,16 +4226,16 @@ applica il nuovo diritto.
 periodo inferiore a tre anni possono chiedere, d’intesa con il datore di lavoro,
 l’adesione all’assicurazione entro il termine di un anno a partire dell’entrata in
 vigore della presente modificazione.
-384
-385
 386
 387
 388
 389
-
 390
-
 391
+
+392
+
+393
 
 62
 
@@ -4252,7 +4260,7 @@ RU 1996 2466 II n. 1; FF 1990 II 1
 
 LAVS
 
-b. …392
+b. …394
 c. Introduzione di un nuovo sistema di rendite
 1 Le nuove disposizioni si applicano a tutte le rendite che insorgono dopo il 31 di-
 
@@ -4304,7 +4312,7 @@ prima del 1° gennaio 1997.
 dite di vecchiaia per coniugi saranno sostituite da rendite di vecchiaia giusta il nuovo
 diritto secondo i seguenti principi:
 
-392
+394
 
 a.
 
@@ -4397,7 +4405,7 @@ LAVS
 e. Soppressione della rendita completiva per la moglie nell’AVS
 1 L’età minima richiesta per la moglie che pretende una rendita completiva, giusta il
 
-previgente articolo 22bis capoverso 1393, è adeguata come segue: per ogni anno civile
+previgente articolo 22bis capoverso 1395, è adeguata come segue: per ogni anno civile
 trascorso a partire dell’entrata in vigore del nuovo articolo 22bis capoverso 1, il previgente limite di età di 55 anni è aumentato di un anno.
 2 La rendita completiva a favore della moglie accordata ad un assicurato che benefi-
 
@@ -4413,7 +4421,7 @@ si applicano anche agli eventi assicurati verificatisi prima del 1° gennaio 199
 Nondimeno, le prestazioni sono concesse solo su richiesta e al più presto a partire
 dall’entrata in vigore.
 g. Mantenimento del diritto previgente
-1 L’articolo 2 del decreto federale del 19 giugno 1992394 concernente il migliora-
+1 L’articolo 2 del decreto federale del 19 giugno 1992396 concernente il migliora-
 
 mento delle prestazioni AVS e AI e il loro finanziamento si applica anche dopo il
 31 dicembre 1995 per le rendite il cui diritto è sorto prima del 1° gennaio 1997.
@@ -4432,8 +4440,8 @@ l’entrata in vigore. L’articolo 18 capoverso 3 si applica per le persone all
 contributi AVS non sono ancora stati rimborsati e il cui diritto al rimborso non è
 ancora caduto in prescrizione.
 
-393
-394
+395
+396
 
 Questa disp. ha ora un nuovo testo.
 [RU 1992 1982, 1995 510 3517 n. I 5]
@@ -4444,35 +4452,33 @@ Questa disp. ha ora un nuovo testo.
 
 Assicurazione per la vecchiaia e per i superstiti
 
-Disposizioni finali della modifica del 19 marzo 1999395
-1 Il decreto federale del 4 ottobre 1985396 che stabilisce i contributi, federale e cantonale, all’assicurazione vecchiaia e superstiti è abrogato.
-2 …397
+Disposizioni finali della modifica del 19 marzo 1999397
+1 Il decreto federale del 4 ottobre 1985398 che stabilisce i contributi, federale e cantonale, all’assicurazione vecchiaia e superstiti è abrogato.
+2 …399
 
-Disposizioni finali della modifica del 23 giugno 2000398
+Disposizioni finali della modifica del 23 giugno 2000400
 1 I cittadini svizzeri che vivono in uno Stato membro della Comunità europea e sono
 
 assicurati facoltativamente all’entrata in vigore della presente legge possono restarlo
 durante 6 anni consecutivi al massimo a contare dall’entrata in vigore della presente
-legge399. Quelli di loro che hanno già compiuto il 50° anno di età al momento
+legge401. Quelli di loro che hanno già compiuto il 50° anno di età al momento
 dell’entrata in vigore della presente legge possono restare assicurati fino all’età
 legale del pensionamento.
 2 I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e
 
 sono assicurati facoltativamente al momento dell’entrata in vigore della presente
-legge400 possono restarlo finché adempiono le condizioni d’assicurazione.
+legge402 possono restarlo finché adempiono le condizioni d’assicurazione.
 3 Le prestazioni assistenziali attualmente versate agli Svizzeri all’estero continuano a
 esserlo dopo l’entrata in vigore della presente legge fino a concorrenza dell’ammontare ricevuto finora, fintantoché essi adempiono le condizioni in materia di reddito.
 
-Disposizioni finali della modifica del 14 dicembre 2001 401
+Disposizioni finali della modifica del 14 dicembre 2001 403
 1 Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in
 
-vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001402 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
+vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001404 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
 (AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere
-assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001403. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
+assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001405. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
 assicurato fino all’età legale di pensionamento.
 
-395
-396
 397
 398
 399
@@ -4480,6 +4486,8 @@ assicurato fino all’età legale di pensionamento.
 401
 402
 403
+404
+405
 
 66
 
@@ -4504,10 +4512,10 @@ Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l�
 ricevevano fino a quel momento, fintanto che adempieranno le condizioni in materia
 di redditi.
 
-Disposizione finale della modifica del 19 dicembre 2003404
-Disposizioni finali della modifica del 17 dicembre 2004405
+Disposizione finale della modifica del 19 dicembre 2003406
+Disposizioni finali della modifica del 17 dicembre 2004407
 1 Le persone che vivono a Cipro, in Estonia, Lettonia, Lituania, Malta, Polonia,
-Repubblica ceca, Repubblica slovacca, Slovenia o Ungheria e sono assicurate facoltativamente all’entrata in vigore del Protocollo del 26 ottobre 2004406 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della Comunità europea, possono restarlo durante sei anni consecutivi al massimo a contare
+Repubblica ceca, Repubblica slovacca, Slovenia o Ungheria e sono assicurate facoltativamente all’entrata in vigore del Protocollo del 26 ottobre 2004408 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della Comunità europea, possono restarlo durante sei anni consecutivi al massimo a contare
 dall’entrata in vigore del Protocollo. Coloro che hanno già compiuto il 50° anno di
 età al momento dell’entrata in vigore della presente modifica possono restare assicurati fino all’età legale del pensionamento.
 2 Le prestazioni assistenziali attualmente corrisposte a cittadini svizzeri residenti a
@@ -4518,7 +4526,7 @@ misura anche dopo l’entrata in vigore del Protocollo del 26 ottobre 2004 relat
 all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della CE,
 finché adempiono le condizioni di reddito.
 
-Disposizioni finali della modifica del 23 giugno 2006407
+Disposizioni finali della modifica del 23 giugno 2006409
 1 A tutte le persone che al momento dell’entrata in vigore della presente modifica
 
 sono in possesso di numeri d’assicurato secondo il diritto anteriore è assegnato un
@@ -4529,14 +4537,14 @@ sente modifica può essere assegnato un numero d’assicurato secondo il diritto
 3 I servizi e le istituzioni che non adempiono le condizioni per poter utilizzare sistematicamente il numero d’assicurato secondo il nuovo diritto possono continuare a
 utilizzare il numero d’assicurato secondo il diritto anteriore per un periodo di cinque
 anni.
-404
+406
 
 RU 2004 1633. Abrogate dal n. II 39 della LF del 20 mar. 2008
 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
 (RU 2008 3437 3453; FF 2007 5575).
-405 RU 2006 979; FF 2004 5203 5863
-406 RU 2006 995
-407 RU 2007 5259; FF 2006 471
+407 RU 2006 979; FF 2004 5203 5863
+408 RU 2006 995
+409 RU 2007 5259; FF 2006 471
 
 67
 
@@ -4544,40 +4552,57 @@ concernente l’aggiornamento formale del diritto federale, con effetto dal 1° 
 
 Assicurazione per la vecchiaia e per i superstiti
 
-Disposizione transitoria relativa alla modifica del 6 ottobre 2006408
+Disposizione transitoria relativa alla modifica del 6 ottobre 2006410
 1 Fino all’entrata in vigore di un disciplinamento cantonale relativo al finanziamento
 
 dell’assistenza e delle cure a domicilio, i Cantoni fissano il sussidio alle istituzioni
 private di utilità pubblica (Spitex) che ricevevano sussidi AVS conformemente
 all’articolo 101bis del diritto previgente, sulla base dei salari dell’anno precedente e
 dell’aliquota percentuale determinante per l’ammontare del contributo nell’anno
-civile prima dell’entrata in vigore della legge federale del 6 ottobre 2006409 che
+civile prima dell’entrata in vigore della legge federale del 6 ottobre 2006411 che
 emana e modifica atti legislativi per la nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC). Essi
 pagano inoltre 30 franchi per ogni giornata di permanenza nell’istituto diurno e un
 franco per ogni pasto consegnato.
-2 …410
+2 …412
 
-408
-409
+Disposizioni transitorie della modifica del 13 giugno 2008413
+1 Le persone che vivono in Bulgaria o in Romania e sono assicurate facoltativamente
+
+all’entrata in vigore del Protocollo del 27 maggio 2008414 relativo all’estensione
+dell’Accordo del 21 giugno 1999 sulla libera circolazione ai nuovi Stati membri
+della Comunità europea (Bulgaria e Romania), possono restarlo durante sei anni
+consecutivi al massimo a contare dall’entrata in vigore del Protocollo. Coloro che
+hanno già compiuto il 50° anno di età al momento dell’entrata in vigore della presente modifica possono restare assicurati fino all’età legale del pensionamento.
+2 Le prestazioni assistenziali attualmente corrisposte a cittadini svizzeri residenti in
+
+Bulgaria o in Romania continueranno ad essere loro versate nella stessa misura
+anche dopo l’entrata in vigore del Protocollo del 27 maggio 2008 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della CE (Bulgaria e Romania), fintantoché adempiono le condizioni di reddito.
+
 410
-
-68
+411
+412
 
 RU 2007 5779; FF 2005 5349
 RU 2007 5779
 Abrogato dal n. I 4 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione
 finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
 1° gen. 2008 (RU 2007 5953 5955; FF 2007 607).
+413 Introdotte dall'art. 3 n. 1 del DF del 13 giu. 2008 (rinnovo dell'Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
+414 RS 0.142.112.681.1
+
+68
 
 LAVS
 
 831.10
 Allegato
 
-Tariffa dei dazi sui tabacchi411
+Tariffa dei dazi sui tabacchi415
 
-411
+415
 
 Abrogata dall’art. 46 lett. a della LF del 21 mar. 1969 sull’imposizione del tabacco
 (RS 641.31).
