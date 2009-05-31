@@ -4,8 +4,8 @@ sr: "0.831.109.268.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/11"
 title: "Regolamento (CEE) n. 1408/71 del Consiglio del 14 giugno 1971 relativo all'applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all'interno della Comunità. Nella versione dell'Allegato II all'Accordo tra la Comunità europea ed i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall'altra, sulla libera circolazione delle persone e (con all.)"
 lang: "it"
-version: "2006-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/11/20060706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-11-20060706-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/11/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-11-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ e ai loro familiari che si spostano all’interno della Comunità1
 Nella versione dell’Allegato II all’Accordo tra la Comunità europea ed i
 suoi Stati membri, da una parte, e la Confederazione Svizzera,
 dall’altra, sulla libera circolazione delle persone2
-(Stato 6 luglio 2006)
+(Stato 1° giugno 2009)
 
 Titolo I: Disposizioni generali
 Art. 1
@@ -52,14 +52,12 @@ quadro di un regime di sicurezza sociale organizzato in modo uniforme
 
 RU 2004 121
 1
-Giusta la decisione del comitato misto del 15 lug. 2003, il presente testo corrisponde alle
-O in vigore, comprese le loro modifiche. Trattasi d’una pubblicazione eccezionale di
-diritto comunitario, che non lega la Svizzera.
-Aggiornato giusta l’art. 1 della Dec. n. 2/2003 del Comitato misto UE-Svizzera, del 15
-lug. 2003, in vigore dal 1° giu. 2002, il punto 3 lett. b è in vigore dal 1° giu. 2003
-(RU 2004 1277).
+Il presente testo comprende le modifiche secondo le decisoni n. 2/2003 del 15 lug. 2003
+(RU 2004 1277) e n. 1/2006 del 6 lug. 2006 (RU 2008 4273) del Comitato misto Svizzera-UE e secondo il Protocollo del 26 ott. 2004 relativo all’estensione dell’Accordo sulla
+libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219). Trattasi
+di una pubblicazione eccezionale di diritto comunitario, che non lega la Svizzera.
 2
-RS 0.142.112.68
+RS 0.142.112.681
 
 1
 
@@ -84,10 +82,9 @@ autonomo che esercita una attività professionale nel territorio di uno Stato
 membro e risiede nel territorio di un altro Stato membro dove, di massima,
 ritorna ogni giorno o almeno una volta alla settimana; tuttavia, il lavoratore
 frontaliero che è distaccato dall’impresa da cui dipende normalmente o che
-fornisce una prestazione di servizi nel territorio dello stesso o di un altro
-Stato membro, conserva la qualità di lavoratore frontaliero per un periodo
-non superiore a quattro mesi, anche se in questo periodo non può ritornare
-ogni giorno o almeno una volta alla settimana nel luogo di residenza;
+fornisce una prestazione di servizi nel territorio dello stesso o di un altro Stato membro, conserva la qualità di lavoratore frontaliero per un periodo non
+superiore a quattro mesi, anche se in questo periodo non può ritornare ogni
+giorno o almeno una volta alla settimana nel luogo di residenza;
 
 c)
 
@@ -127,7 +124,7 @@ come familiare oppure designata come componente il nucleo familiare
 dalla legislazione secondo la quale le prestazioni sono erogate o, nei casi di cui all’articolo 22 paragrafo 1 lettera a) e all’articolo 31 dalla legi-
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 ii)
 
@@ -136,9 +133,8 @@ ii)
 slazione dello Stato membro nel cui territorio essa risiede; tuttavia, se
 tali legislazioni considerano familiare o componente il nucleo familiare
 soltanto una persona che convive con il lavoratore subordinato o autonomo o con lo studente ove la persona in questione sia prevalentemente
-a carico di quest’ultimo si considererà soddisfatta tale condizione.
-Qualora la legislazione di uno Stato membro non permetta di identificare i familiari tra le altre persone alle quali essa si applica, il termine
-«familiare» è inteso secondo la definizione di cui all’allegato I;
+a carico di quest’ultimo si considererà soddisfatta tale condizione. Qualora la legislazione di uno Stato membro non permetta di identificare i
+familiari tra le altre persone alle quali essa si applica, il termine «familiare» è inteso secondo la definizione di cui all’allegato I;
 tuttavia, se si tratta di prestazioni a favore di minorati erogate in virtù
 della legislazione di uno Stato membro a tutti i cittadini di questo Stato
 che soddisfano i requisiti prescritti, il termine «familiare» designa per
@@ -242,7 +238,7 @@ le prestazioni nel luogo in cui l’interessato dimora, secondo la legislazione
 che tale istituzione applica o, se tale istituzione non esiste, l’istituzione designata dall’autorità competente dello Stato membro in questione;
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -373,7 +369,7 @@ destinate:
 6
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -495,7 +491,7 @@ Stato membro.
 8
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 Art. 10
 
@@ -589,7 +585,7 @@ dipende ha la propria sede o il proprio domicilio nel territorio di un altro
 Stato membro;
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -616,16 +612,14 @@ chiamata alle armi o al servizio civile o dopo il congedo dal servizio militare
 o dal servizio civile, i periodi di assicurazione compiuti sotto la legislazione
 di ogni altro Stato membro sono computati, nella misura necessaria, come se
 si trattasse di periodi di assicurazione compiuti sotto la legislazione del primo Stato. Il lavoratore subordinato o autonomo, chiamato o richiamato alle
-armi o al servizio civile, conserva la qualità di lavoratore subordinato o
-autonomo;
+armi o al servizio civile, conserva la qualità di lavoratore subordinato o autonomo;
 
 f)
 
 la persona cui cessi d’essere applicabile le legislazione di uno Stato membro
-senza che ad essa divenga applicabile la legislazione di un altro Stato membro in forza di una delle norme enunciate alle precedenti lettere o di una
-delle eccezioni o norme specifiche di cui agli articoli da 14 a 17, è soggetta
-alla legislazione dello Stato membro nel cui territorio risiede, in conformità
-delle disposizioni di questa sola legislazione.
+senza che ad essa divenga applicabile la legislazione di un altro Stato membro in forza di una delle norme enunciate alle precedenti lettere o di una delle eccezioni o norme specifiche di cui agli articoli da 14 a 17, è soggetta alla
+legislazione dello Stato membro nel cui territorio risiede, in conformità delle
+disposizioni di questa sola legislazione.
 
 Art. 14
 
@@ -640,8 +634,7 @@ la persona che esercita un’attività subordinata nel territorio di uno Stato
 membro presso un’impresa dalla quale dipende normalmente ed è distaccata
 da questa impresa nel territorio di un altro Stato membro per svolgervi un
 lavoro per conto della medesima, rimane soggetta alla legislazione del primo
-Stato membro, a condizione che la durata prevedibile di tale lavoro non
-superi i dodici mesi e che essa non sia inviata in sostituzione di un’altra persona giunta al termine del suo periodo di distacco;
+Stato membro, a condizione che la durata prevedibile di tale lavoro non superi i dodici mesi e che essa non sia inviata in sostituzione di un’altra persona giunta al termine del suo periodo di distacco;
 
 b)
 
@@ -664,8 +657,7 @@ a)
 
 la persona che fa parte del personale viaggiante o navigante di un’impresa
 che effettua, per conto terzi o per conto proprio, trasporti internazionali di
-passeggeri o di merci per ferrovia, su strada, per via aerea o per vie navigabili interne e che ha la propria sede nel territorio di un Stato membro è
-soggetta alla legislazione di quest’ultimo Stato. Tuttavia:
+passeggeri o di merci per ferrovia, su strada, per via aerea o per vie navigabili interne e che ha la propria sede nel territorio di un Stato membro è soggetta alla legislazione di quest’ultimo Stato. Tuttavia:
 i) la persona dipendente da una succursale o da una rappresentanza
 permanente dell’impresa in questione nel territorio di uno Stato membro diverso da quello nel quale essa ha la propria sede è soggetta alla
 legislazione dello Stato membro nel cui territorio tale succursale o rappresentanza permanente si trova,
@@ -709,15 +701,14 @@ se la durata del lavoro da effettuare si prolunga, per circostanze imprevedibili
 12
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
 del lavoro, a condizione che l’autorità competente dello Stato membro nel
 cui territorio si è recato l’interessato per svolgere detto lavoro o l’organismo
-designato da tale autorità abbia dato il proprio accordo; tale accordo deve
-essere richiesto prima che scada il periodo iniziale di dodici mesi; tuttavia,
-tale accordo non può essere concesso per un periodo superiore a dodici mesi.
+designato da tale autorità abbia dato il proprio accordo; tale accordo deve essere richiesto prima che scada il periodo iniziale di dodici mesi; tuttavia, tale
+accordo non può essere concesso per un periodo superiore a dodici mesi.
 2. La persona che di norma esercita un’attività autonoma nel territorio di due o più
 Stati membri è soggetta alla legislazione dello Stato membro nel cui territorio risiede, qualora essa eserciti parte della sua attività nel territorio di tale Stato membro.
 Qualora essa non eserciti un’attività nel territorio dello Stato membro in cui risiede,
@@ -766,8 +757,7 @@ in mare, svolge, senza far parte dell’equipaggio, un lavoro nelle acque territ
 
 Sicurezza sociale
 
-un altro Stato membro che si trovi nelle suddette acque territoriali o nel
-suddetto porto, è soggetta alla legislazione del primo Stato membro;
+un altro Stato membro che si trovi nelle suddette acque territoriali o nel suddetto porto, è soggetta alla legislazione del primo Stato membro;
 4.
 
 la persona che esercita un’attività subordinata a bordo di una nave che batte
@@ -797,9 +787,8 @@ nel cui territorio esercita un’attività subordinata, essendo questa legislazi
 determinata conformemente all’articolo 14 punti 2 o 3, qualora essa eserciti
 siffatta attività nel territorio di due o più Stati membri, e alla legislazione
 dello Stato membro nel cui territorio esercita un’attività autonoma, essendo
-questa legislazione determinata conformemente all’articolo 14bis punti 2, 3
-o 4, qualora essa eserciti siffatta attività nel territorio di due o più Stati
-membri.
+questa legislazione determinata conformemente all’articolo 14bis punti 2, 3 o
+4, qualora essa eserciti siffatta attività nel territorio di due o più Stati membri.
 
 Art. 14quinquies Disposizioni varie
 1. La persona di cui all’articolo 14 paragrafi 2 e 3, all’articolo 14bis paragrafi 2, 3
@@ -817,7 +806,7 @@ membro e menzionata nell’allegato 10 del regolamento di cui all’articolo 98.
 14
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 Art. 14sexies
 
@@ -841,8 +830,7 @@ sono assicurati in un regime speciale in uno di tali Stati
 
 La persona simultaneamente impiegata come dipendente pubblico in due o più Stati
 membri, o personale assimilato, che è assicurata in almeno uno di tali Stati membri
-in un regime speciale per i dipendenti pubblici, è soggetta alla legislazione di
-ciascuno di tali Stati membri.
+in un regime speciale per i dipendenti pubblici, è soggetta alla legislazione di ciascuno di tali Stati membri.
 Art. 15
 
 Norme concernenti l’assicurazione volontaria o l’assicurazione
@@ -907,8 +895,8 @@ spettanti in forza della legislazione di uno o più Stati membri
 
 Il titolare di una pensione o di una rendita spettante in forza della legislazione di uno
 Stato membro o di pensioni o di rendite spettanti in forza delle legislazioni di più
-Stati membri, che risiede nel territorio di un altro Stato membro, può essere esonerato, a sua richiesta, dall’applicazione della legislazione di quest’ultimo Stato, a
-condizione che non sia soggetto a detta legislazione a causa dell’esercizio di un’attività professionale.
+Stati membri, che risiede nel territorio di un altro Stato membro, può essere esonerato, a sua richiesta, dall’applicazione della legislazione di quest’ultimo Stato, a condizione che non sia soggetto a detta legislazione a causa dell’esercizio di un’attività
+professionale.
 
 Titolo III: Disposizioni specifiche alle varie categorie di prestazioni
 Capitolo 1: Malattia e maternità
@@ -923,7 +911,7 @@ di periodi di assicurazione, d’occupazione o di residenza, tiene conto, nella 
 16
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1038,7 +1026,7 @@ Nuovo testo giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2
 in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 i)
 
@@ -1146,7 +1134,7 @@ Abrogato dalla Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, co
 effetto per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1252,7 +1240,7 @@ l’onere delle prestazioni in natura, dopo la liquidazione della pensione o del
 22
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1364,7 +1352,7 @@ le prestazioni in denaro sono erogate eventualmente dall’istituzione competent
 previo accordo tra l’istituzione competente e l’istituzione del luogo di resi-
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1409,7 +1397,8 @@ di prestazioni in natura che si rendano necessarie sotto il profilo medico nel
 corso della dimora nel territorio di uno Stato membro diverso da quello di
 residenza, tenuto conto della natura delle prestazioni e della durata prevista
 della dimora. Queste prestazioni in natura sono erogate dall’istituzione del
-luogo di dimora, secondo la legislazione che essa applica, per conto dell’istituzione del luogo di residenza del titolare o dei familiari;
+luogo di dimora, secondo la legislazione che essa applica, per conto
+dell’istituzione del luogo di residenza del titolare o dei familiari;
 
 b)
 
@@ -1477,7 +1466,7 @@ Nuovo testo giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2
 in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1573,7 +1562,7 @@ del tipo di cui al paragrafo 1 in vigore nel suo territorio.
 28
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 Art. 38
 
@@ -1672,7 +1661,7 @@ sia del tipo previsto all’articolo 37 paragrafo 1, beneficia delle prestazioni
 30
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1785,7 +1774,7 @@ le prestazioni gli vengono corrisposte tenuto conto dell’aggravamento, conform
 32
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1877,7 +1866,7 @@ a tutte le legislazioni alle quali il lavoratore subordinato o autonomo è stato
 34
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -1977,7 +1966,7 @@ rapporto tra la durata dei periodi di assicurazione o di residenza compiuti
 sotto la sua sola legislazione e la durata dei periodi di assicurazione o di
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2091,7 +2080,7 @@ data ulteriore. In quest’ultimo caso, le clausole suddette sono applicate
 unicamente nel caso di cumulo di questa prestazione:
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2203,7 +2192,7 @@ alla media dei guadagni o degli importi forfettari corrispondenti ai periodi di
 assicurazione compiuti sotto legislazione che la suddetta istituzione applica;
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2310,7 +2299,7 @@ disposizioni non sono soddisfatte non consenta di determinare, a norma
 dell’articolo 46 paragrafo 1 lettera a) punto ii), un importo della prestazione più elevato.
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2407,7 +2396,7 @@ competente. Tali prestazioni sono erogate dall’istituzione competente secondo 
 44
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2505,7 +2494,7 @@ tutti questi Stati, alla data in cui hanno avuto inizio dette prestazioni.
 46
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2609,7 +2598,7 @@ dell’aggravamento e l’importo delle prestazioni che erano dovute prima
 dell’aggravamento.
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2695,7 +2684,7 @@ Le disposizioni delle sezioni da 1 a 4 si applicano per analogia agli studenti.
 50
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2799,7 +2788,7 @@ Tale disposizione non si applica se, nel Paese di residenza dei familiari, un’
 52
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -2910,7 +2899,7 @@ legislazione di tale Stato, come se risiedesse nel suo territorio; tali
 prestazioni sono erogate dall’istituzione competente;
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 ii)
 
@@ -3002,7 +2991,7 @@ Stato secondo la cui legislazione il lavoratore subordinato o autonomo disoccupa
 56
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3111,7 +3100,7 @@ membri alla quale il defunto è stato più lungamente soggetto, se il diritto ad
 predetta legislazione, tenendo conto eventualmente delle disposizioni
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3204,7 +3193,7 @@ Commissione.
 60
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 Art. 81
 
@@ -3272,7 +3261,7 @@ Art. 82
 Creazione, composizione e funzionamento
 
 1. È istituito un comitato consultivo per la sicurezza sociale dei lavoratori migranti,
-qui di seguito denominato «comitato consultivo», composto di 15013 membri titolari,
+qui di seguito denominato «comitato consultivo», composto di 16213 membri titolari,
 in ragione, per ogni Stato membro, di:
 a)
 
@@ -3315,12 +3304,12 @@ presi a maggioranza assoluta dei voti validi. Il comitato consultivo, a maggiora
 
 62
 
-Nuovo termine giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
+Nuovo numero giusta il Prot. del 27 mag. 2008 relativo all’estensione alla Bulgaria e alla
+Romania dell’Acc. sulla libera circolazione delle persone, in vigore per la Svizzera dal 1°
+giu. 2009 (RU 2009 4831).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3439,7 +3428,7 @@ Introdotto dalla Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, 
 per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3534,7 +3523,7 @@ procedure di ricupero forzoso.
 66
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 Art. 93
 
@@ -3639,7 +3628,7 @@ fra queste ultime prima del 1° ottobre 1972.
 68
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3721,7 +3710,7 @@ o la prescrizione dei diritti.
 Nell’ambito dell’Acc. sulla libera circolazione delle persone l’art. 95bis non si applica.
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3814,7 +3803,7 @@ dato luogo ad una liquidazione in capitale.
 72
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3900,7 +3889,7 @@ Un regolamento ulteriore stabilisce le modalità di applicazione del presente re
 74
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -3911,9 +3900,13 @@ I. Lavoratori subordinati e/o lavoratori autonomi
 (art. 1 lett. a) punti ii) e iii) del regolamento)
 A. Belgio
 Senza oggetto.
-B. Repubblica Ceca
+B. Bulgaria
+È considerata lavoratore autonomo ai sensi dell’articolo 1, lettera a), punto ii) del
+regolamento qualsiasi persona che lavori senza un contratto di lavoro ai sensi
+dell’articolo 4, paragrafo 3, punti 5 e 6 del Codice di sicurezza sociale.
+C. Repubblica Ceca
 Senza oggetto.
-C. Danimarca
+D. Danimarca
 1. È considerata lavoratore subordinato, ai sensi dell’articolo 1 lettera a) punto ii)
 del regolamento, qualsiasi persona che, per il fatto di esercitare un’attività subordinata, è soggetta:
 a)
@@ -3930,43 +3923,40 @@ il 1° settembre 1977.
 regolamento, designa la persona che, in conformità della legge sulle prestazioni in
 denaro in caso di malattia o di maternità ha diritto a tali assegni in base ad un reddito
 proveniente da un’attività professionale che non sia di tipo subordinato.
-D. Germania
+E. Germania
 Se per l’erogazione delle prestazioni familiari è competente un’istituzione tedesca,
 conformemente al titolo III capitolo 7 del regolamento, ai sensi dell’articolo 1 lettera a) punto ii) del regolamento, si considera:
+a)
 
 17
 
-a)
-
 lavoratore subordinato, la persona assicurata a titolo obbligatorio contro il
-rischio di disoccupazione o la persona che ottiene, in seguito a tale assicurazione, prestazioni in denaro dall’assicurazione malattia o prestazioni analoghe o l’impiegato pubblico di ruolo che a motivo del suo «status» di impiegato pubblico beneficia di uno stipendio almeno pari a quello che, nel caso
-di un lavoratore subordinato, darebbe luogo ad un’assicurazione obbligatoria
-contro la disoccupazione;
+rischio di disoccupazione o la persona che ottiene, in seguito a tale assicurazione, prestazioni in denaro dall’assicurazione malattia o prestazioni analo-
 
-b)
-
-lavoratore autonomo, la persona che esercita un’attività autonoma e che è
-tenuta:
-
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
+Aggiornato dai Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e del 27 mag. 2008
+relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera circolazione
+delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
 
 75
 
 0.831.109.268.1
-–
-–
 
 Sicurezza sociale
 
-ad assicurarsi o a versare contributi per il rischio vecchiaia in un regime
-previsto per lavoratori autonomi, o
-ad assicurarsi nell’ambito dell’assicurazione pensione obbligatoria.
+ghe o l’impiegato pubblico di ruolo che a motivo del suo «status» di impiegato pubblico beneficia di uno stipendio almeno pari a quello che, nel caso
+di un lavoratore subordinato, darebbe luogo ad un’assicurazione obbligatoria
+contro la disoccupazione;
+b)
 
-E. Estonia
+lavoratore autonomo, la persona che esercita un’attività autonoma e che è
+tenuta:
+– ad assicurarsi o a versare contributi per il rischio vecchiaia in un regime
+previsto per lavoratori autonomi, o
+– ad assicurarsi nell’ambito dell’assicurazione pensione obbligatoria.
+
+F. Estonia
 Senza oggetto.
-F. Grecia
+G. Grecia
 1. Sono considerate lavoratori subordinati, ai sensi dell’articolo 1 lettera a) punto
 iii) del regolamento, le persone assicurate nel contesto del regime OGA che esercitano unicamente un’attività subordinata oppure sono state soggette alla legislazione
 di un altro Stato membro, che, per tale fatto, hanno o hanno avuto la qualifica di
@@ -3974,10 +3964,13 @@ lavoratore subordinato, ai sensi dell’articolo 1 lettera a) del regolamento.
 2. Per la concessione degli assegni familiari del regime nazionale, sono considerati
 lavoratori subordinati, ai sensi dell’articolo 1 lettera a) punto ii) del regolamento, le
 persone di cui all’articolo 1 lettera a) punti i) e iii) del regolamento.
-G. Spagna
+H. Spagna
 Senza oggetto.
-H. Francia
+I. Francia
 Se un’istituzione francese è l’istituzione competente per l’erogazione delle prestazioni familiari in conformità del titolo III capitolo 7 del regolamento:
+
+76
+
 1.
 
 è considerata lavoratore subordinato, ai sensi dell’articolo 1 lettera a)
@@ -3992,7 +3985,12 @@ maternità, invalidità, o la persona che beneficia di dette prestazioni in dena
 tenuta ad assicurarsi e a pagare contributi per il rischio di vecchiaia in un
 regime di lavoratori autonomi.
 
-I. Irlanda
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+J. Irlanda
 1. Il termine «lavoratore subordinato» ai sensi dell’articolo 1 lettera a) punto ii) del
 regolamento, designa la persona che è assicurata a titolo obbligatorio o volontario in
 conformità di quanto disposto alle sezioni 9, 21 e 49 della legge codificata del 1993
@@ -4000,42 +3998,29 @@ sulla sicurezza sociale e i servizi sociali [Social Welfare (Consolidation) Act 
 2. È considerata lavoratore autonomo ai sensi dell’articolo 1 lettera a) punto ii) del
 regolamento la persona che è assicurata a titolo obbligatorio o volontario in conformità delle disposizioni delle sezioni 17 e 21 della legge codificata del 1993 sulla
 sicurezza sociale e i servizi sociali [Social Welfare (Consolidation) Act 1993].
-76
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-J. Italia
+K. Italia
 Senza oggetto.
-K. Cipro
+L. Cipro
 Senza oggetto.
-L. Lettonia
+M. Lettonia
 Senza oggetto.
-M. Lituania
+N. Lituania
 Senza oggetto.
-N. Lussemburgo
+O. Lussemburgo
 Senza oggetto.
-O. Ungheria
+P. Ungheria
 Senza oggetto.
-P. Malta
+Q. Malta
 Sono considerati lavoratori autonomi ai sensi dell’articolo 1, lettera a), punto ii) del
 regolamento le persone che esercitano un’attività autonoma ai sensi della legge sulla
 sicurezza sociale (Cap. 318) del 1987.
-Q. Paesi Bassi
+R. Paesi Bassi
 Il termine «lavoratore autonomo», ai sensi dell’articolo 1 lettera a) punto ii) del
 regolamento designa la persona che esercita un’attività lavorativa o una professione
 senza essere legata da un contratto di lavoro.
-R. Austria
+S. Austria
 Senza oggetto.
-S. Polonia
-Senza oggetto.
-T. Portogallo
-Senza oggetto.
-U. Slovenia
-Senza oggetto.
-V. Slovacchia
+T. Polonia
 Senza oggetto.
 
 77
@@ -4044,16 +4029,24 @@ Senza oggetto.
 
 Sicurezza sociale
 
-W. Finlandia
+U. Portogallo
+Senza oggetto.
+V. Romania
+Senza oggetto.
+W. Slovenia
+Senza oggetto.
+X. Slovacchia
+Senza oggetto.
+Y. Finlandia
 Sono considerate lavoratori subordinati o, rispettivamente, lavoratori autonomi ai
 sensi dell’articolo 1 lettera a) punto ii) del regolamento le persone che esercitano
 un’attività subordinata o autonoma ai sensi della legge sulle pensioni da lavoro.
-X. Svezia
+Z. Svezia
 Sono considerate lavoratori subordinati o, rispettivamente, lavoratori autonomi ai
 sensi dell’articolo 1 lettera a) punto ii) del regolamento le persone che esercitano
 un’attività subordinata o autonoma ai sensi della legislazione sull’assicurazione
 contro le malattie professionali e gli infortuni sul lavoro.
-Y. Regno Unito
+AA. Regno Unito
 I termini «lavoratore subordinato o autonomo», ai sensi dell’articolo 1 lettera a)
 punto ii) del regolamento, designano qualsiasi persona che abbia la qualità di lavoratore subordinato (employed earner) o di lavoratore autonomo (self – employed
 earner) ai sensi della legislazione della Gran Bretagna o della legislazione
@@ -4069,14 +4062,6 @@ legge federale sull’assicurazione per la vecchiaia e i superstiti18.
 regolamento qualsiasi persona considerata lavoratore indipendente ai sensi della
 legge federale sull’assicurazione per la vecchiaia e per i superstiti.
 
-II. Familiari (art. 1 lett. f) seconda frase del regolamento)
-A. Belgio
-Senza oggetto.
-B. Repubblica Ceca
-Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
-capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge e/o un figlio a
-carico ai sensi della legge n. 117/1995 Coll. relativa al sostegno sociale statale.
-
 18
 
 78
@@ -4084,11 +4069,20 @@ carico ai sensi della legge n. 117/1995 Coll. relativa al sostegno sociale stata
 RS 831.10
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
-C. Danimarca
+II. Familiari (art. 1 lett. f) seconda frase del regolamento)
+A. Belgio
+Senza oggetto.
+B. Bulgaria
+Senza oggetto.
+C. Repubblica Ceca
+Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
+capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge e/o un figlio a
+carico ai sensi della legge n. 117/1995 Coll. relativa al sostegno sociale statale.
+D. Danimarca
 Allorché si decide se a norma del regolamento esiste un diritto alle prestazioni in
 natura in caso di malattia o di maternità a norma dell’articolo 22 paragrafo 1 punto a) e dell’articolo 31 del regolamento, l’espressione «familiare» designa:
 1.
@@ -4103,76 +4097,80 @@ diritto a norma del regolamento, o
 un figlio di età inferiore a 18 anni affidato a una persona che ha la qualità di
 avente diritto del regolamento.
 
-D. Germania
+E. Germania
 Senza oggetto.
-E. Estonia
+F. Estonia
 Senza oggetto.
-F. Grecia
+G. Grecia
 Senza oggetto.
-G. Spagna
+H. Spagna
 Senza oggetto.
-H. Francia
+I. Francia
 Per determinare il diritto agli assegni familiari o alle prestazioni familiari, il termine
 «familiare» designa qualsiasi persona menzionata all’articolo L 512 – 3 del Codice
 della sicurezza sociale.
-I. Irlanda
+J. Irlanda
 Per determinare il diritto alle prestazioni in natura di malattia e maternità in base al
 regolamento, il termine «familiare» designa qualsiasi persona che si consideri a
-carico del lavoratore dipendente o autonomo per l’applicazione delle leggi sulla
-sanità 1947 1970 (Health Acts 1947–1970).
-J. Italia
-Senza oggetto.
-K. Cipro
-Senza oggetto.
-L. Lettonia
-Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
-capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge o un figlio di età
-inferiore a 18 anni.
 79
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-M. Lituania
+carico del lavoratore dipendente o autonomo per l’applicazione delle leggi sulla
+sanità 1947 1970 (Health Acts 1947–1970).
+K. Italia
+Senza oggetto.
+L. Cipro
+Senza oggetto.
+M. Lettonia
 Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
 capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge o un figlio di età
 inferiore a 18 anni.
-N. Lussemburgo
-Senza oggetto.
-O. Ungheria
-Senza oggetto.
-P. Malta
-Senza oggetto.
-Q. Paesi Bassi
-Senza oggetto.
-R. Austria
-Senza oggetto.
-S. Polonia
-Senza oggetto.
-T. Portogallo
-Senza oggetto.
-U. Slovenia
-Senza oggetto.
-V. Slovacchia
+N. Lituania
 Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
-capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge e/o un figlio a
-carico ai sensi della legge relativa agli assegni e alle integrazioni per i figli.
-W. Finlandia
-Per determinare il diritto alle prestazioni in natura conformemente al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un figlio ai sensi
-della legge sull’assicurazione malattia.
-X. Svezia
-Per determinare il diritto alle prestazioni in natura conformemente al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un figlio di età
+capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge o un figlio di età
 inferiore a 18 anni.
+O. Lussemburgo
+Senza oggetto.
+P. Ungheria
+Senza oggetto.
+Q. Malta
+Senza oggetto.
+R. Paesi Bassi
+Senza oggetto.
+S. Austria
+Senza oggetto.
+T. Polonia
+Senza oggetto.
+U. Portogallo
+Senza oggetto.
+V. Romania
+Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
+capitolo 1 del regolamento, il termine familiare designa il coniuge, un genitore a
+carico o un figlio di età inferiore a 18 anni (o di età inferiore a 26 anni e a carico).
 
 80
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
-Y. Regno Unito
+W. Slovenia
+Senza oggetto.
+X. Slovacchia
+Per determinare il diritto alle prestazioni in natura conformemente al titolo III,
+capitolo 1 del regolamento, il termine ‹familiare› designa il coniuge e/o un figlio a
+carico ai sensi della legge relativa agli assegni e alle integrazioni per i figli.
+Y. Finlandia
+Per determinare il diritto alle prestazioni in natura conformemente al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un figlio ai sensi
+della legge sull’assicurazione malattia.
+Z. Svezia
+Per determinare il diritto alle prestazioni in natura conformemente al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un figlio di età
+inferiore a 18 anni.
+AA. Regno Unito
 Per determinare il diritto alle prestazioni in natura il termine «familiare» designa:
 1. Per quanto riguarda le legislazioni della Gran Bretagna e dell’Irlanda del Nord:
 1)
@@ -4203,6 +4201,11 @@ base della propria assicurazione;
 
 un bambino per il quale la persona, il lavoratore dipendente, il lavoratore
 autonomo o potrebbe beneficiare di assegni familiari.
+81
+
+0.831.109.268.1
+
+Sicurezza sociale
 
 2. Per quanto riguarda la legislazione di Gibilterra: qualsiasi persona considerata
 «persona a carico» a norma dell’ordinanza sanitaria relativa alla medicina di gruppo
@@ -4212,11 +4215,12 @@ Per determinare il diritto alle prestazioni in natura in applicazione del titolo
 capitolo 1 del regolamento, il termine «familiare» designa il congiunto, nonché i
 figli di meno di 18 anni compiuti e quelli di meno di 25 anni compiuti che frequentano una scuola o compiono studi o si trovano in situazione di apprendistato.
 
-81
+82
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
-
-Sicurezza sociale
 
 Allegato II19
 (art. 1 lett. j) e u) del regolamento)
@@ -4226,46 +4230,46 @@ d’applicazione del regolamento a norma dell’articolo 1 lettera j)
 punto IV)
 A. Belgio
 Senza oggetto.
-B. Repubblica Ceca
+B. Bulgaria
 Senza oggetto.
-C. Danimarca
+C. Repubblica Ceca
 Senza oggetto.
-D. Germania
+D. Danimarca
+Senza oggetto.
+E. Germania
 Le istituzioni d’assicurazione e di previdenza (Versicherungs – und Versorgungs –
 werke) per medici, dentisti, veterinari, farmacisti, avvocati, agenti di brevetti (Patentanwälte), notai, revisori dei conti (Wirtschaftsprüfer), consulenti fiscali, mandatari
 fiscali (Steuerbevollmächtigte), piloti di bordo (Seelotsen) e architetti, istituite in
 virtù della legislazione dei «Länder», e altri enti di assicurazione e di previdenza,
 segnatamente gli enti assistenziali (Fürsorgeeinrichtungen) e il sistema d’estensione
 della ripartizione delle competenze (erweiterte Honorarverteilung).
-E. Estonia
+F. Estonia
 Senza oggetto.
-F. Grecia
+G. Grecia
 Senza oggetto.
-G. Spagna
+H. Spagna
 1. I lavoratori che esercitano un’attività autonoma nei termini dell’articolo 10 paragrafo 2 lettera c) del testo rielaborato dalla legge generale sulla sicurezza sociale
 (regio decreto legislativo n. 1/1994 del 20 giugno 1994) e dell’articolo 3 del decreto
 n. 2530/1970 del 20 agosto 1970 che disciplina il regime speciale dei lavoratori
 autonomi che si riuniscono in categoria professionale e scelgono di aderire alla
-mutua della categoria professionale, invece di iscriversi al regime speciale della
-sicurezza sociale dei lavoratori autonomi.
-
 19
 
-82
+Aggiornato dai Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e del 27 mag. 2008
+relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera circolazione
+delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+83
 
 0.831.109.268.1
 
+Sicurezza sociale
+
+mutua della categoria professionale, invece di iscriversi al regime speciale della
+sicurezza sociale dei lavoratori autonomi.
 2. Regimi previdenziali e/o aventi carattere di assistenza sociale o di beneficenza,
 gestiti da istituzioni non soggette alla legge generale sulla sicurezza sociale o alla
 legge del 6 dicembre 1941.
-H. Francia
+I. Francia
 1. Lavoratori non agricoli autonomi:
 a)
 
@@ -4280,55 +4284,65 @@ del 12 luglio 1966.
 2. Lavoratori agricoli autonomi: le assicurazioni contemplate agli articoli 1049 e
 1234.19 del codice rurale (code rural) rispettivamente in materia di malattia, maternità e vecchiaia e in materia di infortuni sul lavoro e di malattie professionali dei
 lavoratori agricoli autonomi.
-I. Irlanda
+J. Irlanda
 Senza oggetto.
-J. Italia
+K. Italia
 Senza oggetto.
-K. Cipro
+L. Cipro
 1. Regimi pensionistici per i medici liberi professionisti, definiti dai regolamenti del
 1999 (P.I. 295/99) (Pensioni e indennità) emanati in forza della legge 16/67, del
 1967, relativa alla professione medica (Albi, disciplina e fondo pensioni), modificata.
 2. Regimi pensionistici per gli avvocati, definiti dai regolamenti del 1966 (P.I.
 642/66) (Pensioni e indennità), modificati, emanati in forza della legge sulla professione legale, Cap. 2, modificata.
-L. Lettonia
+M. Lettonia
 Senza oggetto.
-M. Lituania
+N. Lituania
 Senza oggetto.
-N. Lussemburgo
+O. Lussemburgo
 Senza oggetto.
-O. Ungheria
-Senza oggetto.
-83
+
+84
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
-Sicurezza sociale
-
-P. Malta
+P. Ungheria
 Senza oggetto.
-Q. Paesi Bassi
+Q. Malta
 Senza oggetto.
-R. Austria
+R. Paesi Bassi
+Senza oggetto.
+S. Austria
 Le Istituzioni di assicurazione e di previdenza (Versicherungs – und Versorgungs –
 werke), segnatamente gli enti previdenziali (Fürsorgeeinrichtungen) e il sistema
 d’estensione della ripartizione degli onorari (erweiterte Honorarverteilung) per
 medici, veterinari, avvocati, consulenti legali e ingegneri civili (Ziviltechniker).
-S. Polonia
+T. Polonia
 Senza oggetto.
-T. Portogallo
+U. Portogallo
 Senza oggetto.
-U. Slovenia
+V. Romania
 Senza oggetto.
-V. Slovacchia
+W. Slovenia
 Senza oggetto.
-W. Finlandia
+X. Slovacchia
 Senza oggetto.
-X. Svezia
+Y. Finlandia
 Senza oggetto.
-Y. Regno Unito
+Z. Svezia
+Senza oggetto.
+AA. Regno Unito
 Senza oggetto.
 Svizzera
 Gli assegni familiari ai lavoratori autonomi in applicazione delle legislazioni cantonali pertinenti (Grigioni, Lucerna e San Gallo).
+
+85
+
+0.831.109.268.1
+
+Sicurezza sociale
 
 II. Assegni speciali di nascita e di adozione esclusi dal campo
 d’applicazione del regolamento a norma dell’articolo 1 lettera u)
@@ -4336,32 +4350,27 @@ punto i)
 A. Belgio
 a)
 
-84
-
 L’assegno di nascita.
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
 
 b)
 
-0.831.109.268.1
-
 Il premio di adozione.
 
-B. Repubblica Ceca
+B. Bulgaria
+Indennità forfettaria di maternità (Legge sugli assegni familiari per i figli).
+C. Repubblica Ceca
 Senza oggetto.
-C. Danimarca
+D. Danimarca
 Nulla.
-D. Germania
+E. Germania
 Nulla.
-E. Estonia
+F. Estonia
 Assegno di nascita.
-F. Grecia
+G. Grecia
 Nulla.
-G. Spagna
+H. Spagna
 Nulla.
-H. Francia
+I. Francia
 a)
 
 L’assegno per il figlio in tenera età erogato fino all’età di tre mesi.
@@ -4370,17 +4379,24 @@ b)
 
 Il premio di adozione.
 
-I. Irlanda
+J. Irlanda
 Nulla.
-J. Italia
+K. Italia
 Nulla.
-K. Cipro
+L. Cipro
 Nulla.
-L. Lettonia
+M. Lettonia
 Assegno di nascita.
-M. Lituania
+86
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+N. Lituania
 Assegno di nascita.
-N. Lussemburgo
+O. Lussemburgo
 a)
 
 L’assegno parentale.
@@ -4389,57 +4405,55 @@ b)
 
 L’assegno di nascita.
 
-85
+P. Ungheria
+Sussidio di maternità.
+Q. Malta
+Nulla.
+R. Paesi Bassi
+Nulla.
+S. Austria
+Nulla.
+T. Polonia
+Prestazione una tantum di assistenza sociale per la nascita di un figlio (legge del
+29 novembre 1990 sull’assistenza sociale).
+U. Portogallo
+Nulla.
+V. Romania
+Assegno di nascita.
+W. Slovenia
+Sussidio di natalità.
+X. Slovacchia
+Sussidio di natalità.
+Y. Finlandia
+Il pacchetto «maternità» o l’assegno forfettario di maternità in applicazione della
+legge sull’assegno di maternità.
+Z. Svezia
+Nulla.
+
+87
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-O. Ungheria
-Sussidio di maternità.
-P. Malta
-Nulla.
-Q. Paesi Bassi
-Nulla.
-R. Austria
-Nulla.
-S. Polonia
-Prestazione una tantum di assistenza sociale per la nascita di un figlio (legge del
-29 novembre 1990 sull’assistenza sociale).
-T. Portogallo
-Nulla.
-U. Slovenia
-Sussidio di natalità.
-V. Slovacchia
-Sussidio di natalità.
-W. Finlandia
-Il pacchetto «maternità» o l’assegno forfettario di maternità in applicazione della
-legge sull’assegno di maternità.
-X. Svezia
-Nulla.
-Y. Regno Unito
+AA. Regno Unito
 Nulla.
 Svizzera
 Gli assegni per la nascita e gli assegni per l’adozione in applicazione delle legislazioni cantonali pertinenti sulle prestazioni familiari (Friburgo, Ginevra, Giura,
 Lucerna, Neuchâtel, Sciaffusa, Svitto, Soletta, Uri, Vallese, Vaud).
-
-86
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
 
 III. Prestazioni speciali a carattere non contributivo ai sensi
 dell’articolo 4 paragrafo 2ter che non rientrano nel campo di
 applicazione del regolamento
 A. Belgio
 Nulla.
-B. Repubblica Ceca
+B. Bulgaria
 Nulla.
-C. Danimarca
+C. Repubblica Ceca
 Nulla.
-D. Germania
+D. Danimarca
+Nulla.
+E. Germania
 a)
 
 Le prestazioni accordate a norma delle legislazioni dei Länder a favore dei
@@ -4450,63 +4464,72 @@ b)
 Il supplemento sociale ai sensi della legge sul ravvicinamento delle pensioni
 del 28 giugno 1990.
 
-E. Estonia
+F. Estonia
 Nulla.
-F. Grecia
+G. Grecia
 Nulla.
-G. Spagna
+H. Spagna
 Nulla.
-H. Francia
+I. Francia
 Nulla.
-I. Irlanda
-Nulla.
-J. Italia
-Nulla.
-K. Cipro
-Nulla.
-L. Lettonia
-Nulla.
-
-87
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-M. Lituania
-Nulla.
-N. Lussemburgo
-Nulla.
-O. Ungheria
-Nulla.
-P. Malta
-Nulla.
-Q. Paesi Bassi
-Nulla.
-R. Austria
-Le prestazioni accordate a norma della legislazione dei Bundesländer a favore dei
-minorati e delle persone bisognose d’assistenza.
-S. Polonia
-Nulla.
-T. Portogallo
-Nulla.
-U. Slovenia
-Nulla.
-V. Slovacchia
-Nulla.
-W. Finlandia
-Nulla.
-X. Svezia
-Nulla.
-Y. Regno Unito
-Nulla.
-Svizzera
-Senza oggetto.
 
 88
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+J. Irlanda
+Nulla.
+K. Italia
+Nulla.
+L. Cipro
+Nulla.
+M. Lettonia
+Nulla.
+N. Lituania
+Nulla.
+O. Lussemburgo
+Nulla.
+P. Ungheria
+Nulla.
+Q. Malta
+Nulla.
+R. Paesi Bassi
+Nulla.
+S. Austria
+Le prestazioni accordate a norma della legislazione dei Bundesländer a favore dei
+minorati e delle persone bisognose d’assistenza.
+T. Polonia
+Nulla.
+U. Portogallo
+Nulla.
+V. Romania
+Nulla.
+W. Slovenia
+Nulla.
+
+89
+
+0.831.109.268.1
+X. Slovacchia
+Nulla.
+Y. Finlandia
+Nulla.
+Z. Svezia
+Nulla.
+AA. Regno Unito
+Nulla.
+Svizzera
+Senza oggetto.
+
+90
+
+Sicurezza sociale
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -4527,9 +4550,11 @@ c)
 
 Le prestazioni familiari garantite (legge del 20 luglio 1971).
 
-B. Repubblica Ceca
+B. Bulgaria
+Pensioni sociali di vecchiaia (art. 89 del Codice di sicurezza sociale).
+C. Repubblica Ceca
 Assegno sociale (legge n. 117/1995 Coll. relativa al sostegno sociale statale).
-C. Danimarca
+D. Danimarca
 a)
 
 La prestazione fissa di riabilitazione versata in base alla legge sugli aiuti
@@ -4546,9 +4571,9 @@ Prestazione temporanea per i disoccupati che sono stati assunti in un
 «impiego flessibile» per dodici mesi (ledighedsydelse) (legge n. 455 del
 10 giugno 1997).
 
-D. Germania
+E. Germania
 Nulla.
-E. Estonia
+F. Estonia
 a)
 
 Assegno per adulti disabili (legge del 27 gennaio 1999 relativa alle prestazioni sociali per i disabili)
@@ -4557,13 +4582,22 @@ b)
 
 Indennità statale di disoccupazione (legge del 1° ottobre 2000 sulla protezione sociale dei disoccupati).
 
-F. Grecia
+G. Grecia
+a)
 
 20
 
-a)
-
 Le prestazioni speciali per le persone anziane (legge n. 1296/82).
+
+Aggiornato dai Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e del 27 mag. 2008
+relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera circolazione
+delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
+
+91
+
+0.831.109.268.1
+
+Sicurezza sociale
 
 b)
 
@@ -4574,16 +4608,6 @@ c)
 
 L’assegno per figli a carico alle madri non attive i cui mariti sono prigionieri
 (legge n. 1483/84, art. 23 par. 2).
-
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
-
-89
-
-0.831.109.268.1
-
-Sicurezza sociale
 
 d)
 
@@ -4616,7 +4640,7 @@ i)
 
 Assegno per i non vedenti (legge n. 958/79).
 
-G. Spagna
+H. Spagna
 a)
 
 Prestazioni a norma della legge sull’integrazione sociale dei minorati (legge
@@ -4635,7 +4659,7 @@ del paragrafo 1 dell’articolo 38 del testo modificato della legge generale
 sulla sicurezza sociale, approvato con regio decreto legislativo n. 1/1994 del
 20 giugno 1994.
 
-H. Francia
+I. Francia
 a)
 
 L’assegno supplementare del Fondo nazionale di solidarietà (legge del
@@ -4649,9 +4673,9 @@ c)
 
 L’assegno speciale (legge del 10 luglio 1952).
 
-I. Irlanda
+J. Irlanda
 
-90
+92
 
 a)
 
@@ -4663,16 +4687,16 @@ b)
 Pensioni di vecchiaia e per non vedenti (non contributive) [Social Welfare
 (Consolidation) Act 1993, terza parte, capi 4 e 5].
 
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
 c)
 
 Pensione (non contributiva) di vedova, pensione (non contributiva) di vedovo e pensione (non contributiva) di orfano [Social Welfare (Consolidation)
 Act 1993, terza parte, capo 6, come modificato dalla quinta parte o del
 Social Welfare Act 1997].
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
 
 d)
 
@@ -4716,7 +4740,7 @@ l)
 L’assegno di rieducazione per minorati (Health Act del 1970, art. 68, 69
 e 72).
 
-J. Italia
+K. Italia
 a)
 
 La pensione sociale ai cittadini senza risorse (legge n. 153 del 30 aprile
@@ -4756,37 +4780,39 @@ h)
 
 Assegno sociale (legge n. 335 dell’8 agosto 1995).
 
-K. Cipro
+L. Cipro
 a)
 
 Pensione sociale (legge sulla pensione sociale 25(I)/95 del 1995, modificata).
+93
+
+0.831.109.268.1
+
+Sicurezza sociale
 
 b)
 
 Indennità per disabilità motoria grave (decisioni del Consiglio dei ministri
-nn. 38.210 del 16 ottobre 1992, 41.370 del 1° agosto 1994 e 46.183 dell’11 giugno 1997 e 53.675 del 16 maggio 2001).
+nn. 38.210 del 16 ottobre 1992, 41.370 del 1° agosto 1994 e 46.183
+dell’11 giugno 1997 e 53.675 del 16 maggio 2001).
 
-91
-
-0.831.109.268.1
 c)
-
-Sicurezza sociale
 
 Assegno speciale per non vedenti (legge 77(I)/96 sugli assegni speciali del
 1996, modificata).
 
-L. Lettonia
+M. Lettonia
 a)
 
-Prestazioni statali di sicurezza sociale (legge del 26 ottobre 1995 sull’assistenza sociale).
+Prestazioni statali di sicurezza sociale (legge del 26 ottobre 1995
+sull’assistenza sociale).
 
 b)
 
 Indennità di compensazione delle spese di trasporto per i disabili con ridotta
 capacità motoria (legge del 26 ottobre 1995 sull’assistenza sociale).
 
-M. Lituania
+N. Lituania
 a)
 
 Pensione sociale (legge del 1994 sulle pensioni sociali).
@@ -4795,7 +4821,7 @@ b)
 
 Compensazione speciale delle spese di trasporto per i disabili con ridotta capacità motoria (legge del 2000 sulle compensazioni per i trasporti, art. 7).
 
-N. Lussemburgo
+O. Lussemburgo
 a)
 
 L’assegno speciale per le persone gravemente minorate (legge del 16 aprile
@@ -4805,7 +4831,7 @@ b)
 
 L’assegno di maternità (legge del 30 aprile 1980).
 
-O. Ungheria
+P. Ungheria
 a)
 
 Pensione di invalidità (decreto n. 83/1987 [XII 27] del Consiglio dei ministri
@@ -4813,13 +4839,14 @@ sulle pensioni di invalidità).
 
 b)
 
-Indennità di vecchiaia a carattere non contributivo (legge III del 1993 sull’amministrazione sociale e le prestazioni sociali).
+Indennità di vecchiaia a carattere non contributivo (legge III del 1993
+sull’amministrazione sociale e le prestazioni sociali).
 
 c)
 
 Indennità di trasporto (decreto del Governo n. 164/1995 [XII 27] sulle indennità di trasporto per le persone portatrici di handicap fisici gravi).
 
-P. Malta
+Q. Malta
 a)
 
 Assegno supplementare (sezione 73 della legge del 1987 sulla sicurezza sociale).
@@ -4843,32 +4870,32 @@ sicurezza
 
 sociale
 
-Q. Paesi Bassi
+R. Paesi Bassi
 Prestazioni di incapacità di lavoro per i giovani disabili (legge del 24 aprile 1997).
-R. Austria
-
-92
-
+S. Austria
 a)
 
-Integrazione compensativa (legge federale del 9 settembre 1955 sulle assicurazioni sociali – ASGV, legge federale dell’11 ottobre 1978 sulle assicurazioni sociali per i lavoratori del commercio – GSVG e legge federale
-dell’11 ottobre 1978 sulle assicurazioni sociali per gli agricoltori – BSVG).
+94
 
+Integrazione compensativa (legge federale del 9 settembre 1955 sulle assicurazioni sociali – ASGV, legge federale dell’11 ottobre 1978 sulle assicura-
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+zioni sociali per i lavoratori del commercio – GSVG e legge federale
+dell’11 ottobre 1978 sulle assicurazioni sociali per gli agricoltori – BSVG).
 b)
 
 Assegno di assistenza (Pflegegeld) ai sensi della legge federale austriaca
 sugli assegni di assistenza (Bundespflegegeldgesetz), ad eccezione degli
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
 assegni di assistenza corrisposti dagli istituti di assicurazione contro gli
 infortuni per minorazioni causate da infortunio sul lavoro o malattia professionale.
-S. Polonia
+
+T. Polonia
 Pensione sociale (legge del 29 novembre 1990 sull’assistenza sociale).
-T. Portogallo
+U. Portogallo
 a)
 
 L’assegno familiare non contributivo per i figli e per i giovani e la sua maggiorazione a causa di invalidità (decreto legge n. 160/80 del 27 maggio
@@ -4902,7 +4929,11 @@ f)
 La pensione di vedovanza non contributiva (decreto regolamentare n. 52/81
 dell’11 novembre 1981).
 
-U. Slovenia
+V. Romania
+Indennità mensile per persone con disabilità (Ordinanza di emergenza n. 102/1999
+concernente la protezione speciale e l’occupazione delle persone con disabilità,
+approvata con legge n. 519/2002).
+W. Slovenia
 a)
 
 Pensione statale (legge del 23 dicembre 1999 sull’assicurazione pensioni e
@@ -4917,9 +4948,15 @@ c)
 
 Assegno di sussistenza (legge del 23 dicembre 1999 sull’assicurazione pensioni e invalidità).
 
-V. Slovacchia
+95
+
+0.831.109.268.1
+
+Sicurezza sociale
+
+X. Slovacchia
 Adeguamento delle pensioni come unica fonte di reddito (legge n. 100/1988 Zb.).
-W. Finlandia
+Y. Finlandia
 a)
 
 Assegno per la cura dei figli (legge sugli assegni per la cura dei figli,
@@ -4933,16 +4970,12 @@ c)
 
 Indennità di alloggio per pensionati (legge sulle indennità di alloggio per
 pensionati, 591/78).
-93
 
-0.831.109.268.1
 d)
-
-Sicurezza sociale
 
 Assegno per l’occupazione (legge sull’assegno per l’occupazione 1542/93).
 
-X. Svezia
+Z. Svezia
 a)
 
 Supplemento abitativo per i pensionati (legge 1994: 308).
@@ -4956,7 +4989,10 @@ c)
 
 Assegno per la cura dei figli minorati (legge 1962:381, ristampa 1982: 120).
 
-Y. Regno Unito
+AA. Regno Unito
+
+96
+
 a)
 
 ...
@@ -5002,6 +5038,11 @@ Indennità per richiedenti lavoro basate sui redditi [Jobseekers Act 1995,
 28 giugno 1995, sezioni I (2) (d) (ii) e 3 e Jobseekers (Northern Ireland)
 Order 1995, 18 ottobre 1995, art. 3 (2) (d) (ii) e 5].
 
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
 Svizzera
 a)
 
@@ -5010,24 +5051,13 @@ cantonali.
 
 a1) L’assegno per grandi invalidi22 (legge federale del 19 giugno 195923 relativa
 all’assicurazione invalidità e legge federale del 20 dicembre 194624
-21
-22
-23
-
-94
-
-RS 831.30
-Correzione comunicata dall’ufficio federale delle assicurazioni sociali.
-RS 831.20
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
 sull’assicurazione vecchiaia e superstiti, nelle loro versioni riviste
 dell’8 ottobre 1999).
 
+21
+
+22
+23
 24
 
 b)
@@ -5041,9 +5071,16 @@ c)
 Le prestazioni non contributive di tipo misto in caso di disoccupazione,
 previste dalle legislazioni cantonali.
 
+[RU 1965 535, 1971 32, 1972 2537 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
+1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 685 n. I 5 701 n. I 6 3371 all. n. 9 3453, 2003
+3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del
+
+6 ott. 2006 (RS 831.30).
+Correzione comunicata dall’ufficio federale delle assicurazioni sociali.
+RS 831.20
 RS 831.10
 
-95
+97
 
 0.831.109.268.1
 
@@ -5066,11 +5103,7 @@ quanto concerne dette disposizioni.
 A. Disposizioni di convenzioni di sicurezza sociale che rimangono
 applicabili nonostante l’articolo 6 del regolamento
 (art. 7 par. 2 lett. c) del regolamento)
-1. Belgio – Repubblica Ceca
-Senza oggetto.
-2. Belgio – Danimarca
-Senza oggetto.
-3. Belgio – Germania
+1. Belgio – Germania
 a)
 
 Gli articoli 3 e 4 del protocollo finale del 7 dicembre 1957 della convenzione
@@ -5083,255 +5116,44 @@ L’accordo complementare n. 3 del 7 dicembre 1957 alla convenzione generale del
 10 novembre 1960 (pagamento delle pensioni e rendite dovute per il periodo
 precedente l’entrata in vigore della convenzione).
 
-4. Belgio – Estonia
-Senza oggetto.
-
+2. Bulgaria – Germania
+(a) Articolo 28, paragrafo 1, lettera b) della convenzione sulla sicurezza sociale
+del 17 dicembre 1997.
+(b) Paragrafo 10 del protocollo finale di detta convenzione.
+3. Bulgaria – Austria
+Articolo 38, paragrafo 3 della convenzione sulla sicurezza sociale del 14 aprile
+2005.
 25
-
-96
-
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-5. Belgio – Grecia
-L’articolo 15 paragrafo 2, l’articolo 35 paragrafo 2 e l’articolo 37 della convenzione
-generale del 1° aprile 1958.
-6. Belgio – Spagna
-Nulla.
-7. Belgio – Francia
-a)
-
-Gli articoli 13, 16 e 23 dell’accordo complementare del 17 gennaio 1948 alla
-convenzione generale della stessa data (lavoratori delle miniere e imprese
-assimilate).
-
-b)
-
-Lo scambio di lettere del 27 febbraio 1953 (applicazione dell’art. 4 par. 2
-della convenzione generale del 17 gennaio 1948).
-
-c)
-
-Lo scambio di lettere del 29 luglio 1953 relativo all’assegno per i vecchi
-lavoratori subordinati.
-
-8. Belgio – Irlanda
-Senza oggetto.
-9. Belgio – Italia
-L’articolo 29 della convenzione del 30 aprile 1948.
-10. Belgio – Cipro
-Senza oggetto.
-11. Belgio – Lettonia
-Senza oggetto.
-12. Belgio – Lituania
-Senza oggetto.
-13. Belgio – Lussemburgo
-Articoli 2 e 4 dell’accordo del 27 ottobre 1971 (sicurezza sociale d’oltremare).
-14. Belgio – Ungheria
-Senza oggetto.
-15. Belgio – Malta
-Senza oggetto.
-16. Belgio – Paesi Bassi
-Articoli 2 e 4 dell’accordo del 4 febbraio 1969 (attività professionale d’oltremare).
-
-97
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-17. Belgio – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 4 aprile 1977 per
-quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto III del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedano in un Paese terzo.
-
-18. Belgio – Polonia
-Nulla.
-19. Belgio – Portogallo
-Articoli 1 e 5 della convenzione del 13 gennaio 1965 (sicurezza sociale degli impiegati del Congo Belga e del Ruanda – Urundi), nella formulazione di cui all’accordo
-in forma di scambio di lettere in data 18 giugno 1982.
-20. Belgio – Slovenia
-Nulla.
-21. Belgio – Slovacchia
-Senza oggetto.
-22. Belgio – Finlandia
-Senza oggetto.
-23. Belgio – Svezia
-Senza oggetto.
-24. Belgio – Regno Unito
-Nulla.
-Belgio – Svizzera
-a)
-
-L’articolo 3 paragrafo 1 della convenzione sulla sicurezza sociale del
-24 settembre 197526 per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
-
-b)
-
-Il punto 4 del protocollo finale di detta convenzione per quanto concerne il
-pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
-
-25. Repubblica Ceca – Danimarca
-Senza oggetto.
-26. Repubblica Ceca – Germania
-Senza oggetto.
-
-26
 
 98
 
-RS 0.831.109.172.1
+Aggiornato dai Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e del 27 mag. 2008
+relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera circolazione delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
-27. Repubblica Ceca – Estonia
+4. Bulgaria – Slovenia
+Articolo 32, paragrafo 2 della convenzione sulla sicurezza sociale del 18 dicembre
+1957.
+5. Repubblica Ceca – Germania
 Senza oggetto.
-28. Repubblica Ceca – Grecia
+6. Repubblica Ceca – Cipro
 Nulla.
-29. Repubblica Ceca – Spagna
+7. Repubblica Ceca – Lussemburgo
 Nulla.
-30. Repubblica Ceca – Francia
-Nulla.
-31. Repubblica Ceca – Irlanda
-Senza oggetto.
-32. Repubblica Ceca – Italia
-Senza oggetto.
-33. Repubblica Ceca – Cipro
-Nulla.
-34. Repubblica Ceca – Lettonia
-Senza oggetto.
-35. Repubblica Ceca – Lituania
-Nulla.
-36. Repubblica Ceca – Lussemburgo
-Nulla.
-37. Repubblica Ceca – Ungheria
-Nulla.
-38. Repubblica Ceca – Malta
-Senza oggetto.
-39. Repubblica Ceca – Paesi Bassi
-Senza oggetto.
-40. Repubblica Ceca – Austria
+8. Repubblica Ceca – Austria
 Articolo 32, paragrafo 3 della convenzione sulla sicurezza sociale del 20 luglio
 1999.
-
-99
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-41. Repubblica Ceca – Polonia
-Nulla.
-42. Repubblica Ceca – Portogallo
-Senza oggetto.
-43. Repubblica Ceca – Slovenia
-Nulla.
-44. Repubblica Ceca – Slovacchia
+9. Repubblica Ceca – Slovacchia
 Articolo 20 della convenzione sulla sicurezza sociale del 29 ottobre 1992.
-45. Repubblica Ceca – Finlandia
-Senza oggetto.
-46. Repubblica Ceca – Svezia
-Senza oggetto.
-47. Repubblica Ceca – Regno Unito
-Nulla.
-48. Danimarca – Germania
-a)
-
-Il punto 15 del protocollo finale della convenzione sulle assicurazioni sociali
-del 14 agosto 1953.
-
-b)
-
-L’accordo complementare del 14 agosto 1953 alla convenzione suddetta.
-
-49. Danimarca – Estonia
-Senza oggetto.
-50. Danimarca – Grecia
-Senza oggetto.
-51. Danimarca – Spagna
-Senza oggetto.
-52. Danimarca – Francia
-Nulla.
-53. Danimarca – Irlanda
-Senza oggetto.
-54. Danimarca – Italia
-Senza oggetto.
-
-100
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-55. Danimarca – Cipro
-Senza oggetto.
-56. Danimarca – Lettonia
-Senza oggetto.
-57. Danimarca – Lituania
-Senza oggetto.
-58. Danimarca – Lussemburgo
-Senza oggetto.
-59. Danimarca – Ungheria
-Senza oggetto.
-60. Danimarca – Malta
-Senza oggetto.
-61. Danimarca – Paesi Bassi
-Senza oggetto.
-62. Danimarca – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 16 giugno 1987 per
-quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto I del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-63. Danimarca – Polonia
-Senza oggetto.
-64. Danimarca – Portogallo
-Senza oggetto.
-65. Danimarca – Slovenia
-Nulla.
-66. Danimarca – Slovacchia
-Senza oggetto.
-67. Danimarca – Finlandia
+10. Danimarca – Finlandia
 Articolo 10 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992.
-
-101
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-68. Danimarca – Svezia
+11. Danimarca – Svezia
 Articolo 10 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992.
-69. Danimarca – Regno Unito
-Nulla.
-Danimarca – Svizzera
-L’articolo 6 della convenzione sulla sicurezza sociale del 5 gennaio 198327 modificata dagli accordi aggiuntivi n. 1 del 18 settembre 1985 e n. 2 dell’11 aprile 1996
-per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
-un Paese terzo.
-70. Germania – Estonia
-Senza oggetto.
-71. Germania – Grecia
+12. Germania – Grecia
 a)
 
 L’articolo 5 paragrafo 2 della convenzione generale del 25 aprile 1961.
@@ -5348,14 +5170,19 @@ Protocollo del 7 ottobre 1991, unitamente alla convenzione del 6 luglio 1984
 conclusa tra i governi della Repubblica democratica tedesca e della Grecia in
 materia di risoluzione di taluni problemi inerenti alle pensioni.
 
-72. Germania – Spagna
+13. Germania – Spagna
 L’articolo 4 paragrafo 1 e l’articolo 45 paragrafo 2 della convenzione di sicurezza
 sociale del 4 dicembre 1973.
-73. Germania – Francia
+14. Germania – Francia
 a)
 
 L’articolo 11 paragrafo 1, l’articolo 16 secondo comma e l’articolo 19 della
 convenzione generale del 10 luglio 1950.
+99
+
+0.831.109.268.1
+
+Sicurezza sociale
 
 b)
 
@@ -5378,44 +5205,14 @@ e)
 I punti 6, 7 e 8 del protocollo generale del 10 luglio 1950 della convenzione
 generale della stessa data.
 
-27
-
-102
-
-RS 0.831.109.314.1
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
 f)
-
-0.831.109.268.1
 
 I titoli II, III e IV dell’accordo del 20 dicembre 1963 (sicurezza sociale per
 quanto riguarda il Land della Saar).
 
-74. Germania – Irlanda
-Senza oggetto.
-75. Germania – Italia
-a)
-
-L’articolo 3 paragrafo 2, l’articolo 23 paragrafo 2, gli articoli 26 e 36 paragrafo 3 della convenzione del 5 maggio 1953 (assicurazioni sociali).
-
-b)
-
-L’accordo complementare del 12 maggio 1953 alla convenzione del
-5 maggio 1953 (pagamento delle pensioni e rendite dovute per il periodo
-precedente l’entrata in vigore della convenzione).
-
-76. Germania – Cipro
-Senza oggetto.
-77. Germania – Lettonia
-Senza oggetto.
-78. Germania – Lituania
-Senza oggetto.
-79. Germania – Lussemburgo
+15. Germania – Lussemburgo
 Gli articoli 4, 5, 6 e 7 del trattato dell’11 luglio 1959 (Ausgleichsvertrag) (regolamento del contenzioso tedesco lussemburghese).
-80. Germania – Ungheria
+16. Germania – Ungheria
 a)
 
 Articolo 27, paragrafo 3 e articolo 40, paragrafo 1, lettera b) della convenzione sulla sicurezza sociale del 2 maggio 1998.
@@ -5424,9 +5221,7 @@ b)
 
 Paragrafo 16 del protocollo finale di detta convenzione.
 
-81. Germania – Malta
-Senza oggetto.
-82. Germania – Paesi Bassi
+17. Germania – Paesi Bassi
 a)
 
 L’articolo 3 paragrafo 2 della convenzione del 29 marzo 1951.
@@ -5438,13 +5233,7 @@ convenzione del 29 marzo 1951 (regolamento dei diritti acquisiti nel regime
 tedesco di assicurazione sociale dai lavoratori olandesi fra il 13 maggio 1940
 e il 1° settembre 1945).
 
-103
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-83. Germania – Austria
+18. Germania – Austria
 a)
 
 Articolo 41 della convenzione sulla sicurezza sociale del 22 dicembre 1966
@@ -5469,7 +5258,16 @@ e)
 Articolo 4 paragrafo 1 della convenzione per quanto concerne la legislazione
 tedesca in virtù della quale gli infortuni (e malattie professionali) sopravvenuti fuori del territorio della Repubblica federale di Germania, nonché i
 periodi compiuti fuori di tale territorio, non danno luogo o danno luogo
-soltanto a determinate condizioni al pagamento di prestazioni, quando i titolari risiedono fuori del territorio della Repubblica federale di Germania, nel
+soltanto a determinate condizioni al pagamento di prestazioni, quando i tito-
+
+100
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+lari risiedono fuori del territorio della Repubblica federale di Germania, nel
 caso in cui:
 i) la prestazione sia già stata concessa o possa essere concessa al 1° gennaio 1994;
 ii) la persona interessata abbia stabilito la propria residenza in Austria anteriormente al 1° gennaio 1994 e la concessione di pensioni a titolo di
@@ -5477,7 +5275,6 @@ un’assicurazione pensioni e infortuni sia iniziata anteriormente al
 31 dicembre 1994; ciò vale anche per i periodi di riscossione di un’altra
 pensione, compresa una pensione di reversibilità, in sostituzione della
 prima, allorché i periodi di riscossione si susseguono senza interruzione.
-
 f)
 
 Paragrafo 19 lettera b) del protocollo finale di detta convenzione. All’atto
@@ -5499,7 +5296,7 @@ i)
 
 Paragrafo 10 del protocollo finale di detta convenzione.
 
-84. Germania – Polonia
+19. Germania – Polonia
 a)
 
 Accordo del 9 ottobre 1975 sulle disposizioni per la vecchiaia e gli infortuni
@@ -5512,16 +5309,17 @@ Articolo 11, paragrafo 3, articolo 19, paragrafo 4, articolo 27, paragrafo 5 e
 articolo 28, paragrafo 2 della convenzione sulla sicurezza sociale
 dell’8 dicembre 1990.
 
-104
+20. Germania – Romania
+a)
 
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+Articolo 28, paragrafo 1, lettera b) della convenzione sulla sicurezza sociale
+dell’8 aprile 2005.
 
-0.831.109.268.1
+b)
 
-85. Germania – Portogallo
-L’articolo 5 paragrafo 2 della convenzione del 6 novembre 1964.
-86. Germania – Slovenia
+Paragrafo 13 del protocollo finale di detta convenzione.
+
+21. Germania – Slovenia
 a)
 
 Articolo 42 della convenzione sulla sicurezza sociale del 24 settembre 1997.
@@ -5530,21 +5328,16 @@ b)
 
 Paragrafo 15 del protocollo finale di detta convenzione.
 
-87. Germania – Slovacchia
+22. Germania – Slovacchia
 Senza oggetto.
-88. Germania – Finlandia
-Articolo 4 dell’accordo sulla sicurezza sociale del 28 aprile 1979.
-89. Germania – Svezia
-a)
 
-Articolo 4 paragrafo 2 della convenzione sulla sicurezza sociale del
-27 febbraio 1976.
+101
 
-b)
+0.831.109.268.1
 
-Punto 8 lettera a) del protocollo finale di detta convenzione.
+Sicurezza sociale
 
-90. Germania – Regno Unito
+23. Germania – Regno Unito
 a)
 
 L’articolo 3 paragrafi 1 e 6 e l’articolo 7 paragrafi da 2 a 6 della convenzione sulla sicurezza sociale del 20 aprile 1960.
@@ -5559,20 +5352,104 @@ c)
 L’articolo 2 paragrafo 5 e l’articolo 5 paragrafi da 2 a 6 della convenzione
 sull’assicurazione disoccupazione del 20 aprile 1960.
 
-Germania – Svizzera
-
-28
-29
-
+24. Spagna – Portogallo
+Gli articoli 4 paragrafo 2, 6 paragrafo 2 e 22 della convenzione generale
+dell’11 giugno 1969.
+25. Irlanda – Regno Unito
+L’articolo 8 dell’accordo del 14 settembre 1971 sulla sicurezza sociale.
+26. Italia – Slovenia
 a)
+
+Accordo sul regolamento delle obbligazioni reciproche in materia di assicurazioni sociali, con riferimento al punto 7 dell’allegato XIV del trattato di
+pace (concluso con scambio di note del 5 febbraio 1959).
+
+b)
+
+Articolo 45(3) della Convenzione in materia di sicurezza sociale del 7 luglio
+1997 relativa alla ex zona B del territorio libero di Trieste.
+
+27. Lussemburgo – Slovacchia
+Senza oggetto.
+28. Ungheria – Austria
+Articolo 23, paragrafo 2 e articolo 36, paragrafo 3 della convenzione sulla sicurezza
+sociale del 31 marzo 1999.
+29. Ungheria – Slovenia
+Articolo 31 della convenzione sulla sicurezza sociale del 7 ottobre 1957.
+30. Paesi Bassi – Portogallo
+L’articolo 5 paragrafo 2 e l’articolo 31 della convenzione del 19 luglio 1979.
+31. Austria – Polonia
+Articolo 33, paragrafo 3 della convenzione sulla sicurezza sociale del 7 settembre
+1998.
+32. Austria – Slovenia
+Articolo 37 della convenzione sulla sicurezza sociale del 10 marzo 1997.
+33. Austria – Slovacchia
+Senza oggetto.
+102
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+34. Polonia – Regno Unito
+a)
+
+Articolo 3 della convenzione sulla sicurezza sociale del 22 luglio 1980 modificata dalle convenzioni complementari n. 1 del 9 dicembre 1985 e n. 2 del
+13 ottobre 1992 per quanto concerne le persone che risiedono in un Paese
+terzo.
+
+b)
+
+Protocollo riguardante le prestazioni in natura annesso a detta convenzione,
+ad eccezione dell’articolo 2 paragrafo 3 relativamente alle persone che non
+possono invocare le prestazioni di cui al titolo III capitolo 1 del regolamento.
+
+35. Finlandia – Svezia
+Articolo 10 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992.
+
+Belgio – Svizzera
+a)
+
+L’articolo 3 paragrafo 1 della convenzione sulla sicurezza sociale del
+24 settembre 197526 per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
+
+b)
+
+Il punto 4 del protocollo finale di detta convenzione per quanto concerne il
+pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
+
+Bulgaria – Svizzera
+Nulla
+Repubblica Ceca – Svizzera
+Nulla
+Danimarca – Svizzera
+L’articolo 6 della convenzione sulla sicurezza sociale del 5 gennaio 198327 modificata dagli accordi aggiuntivi n. 1 del 18 settembre 1985 e n. 2 dell’11 aprile 1996
+per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
+un Paese terzo.
+Germania – Svizzera
+a)
+
+26
+27
+28
 
 Per quanto concerne la convenzione sulla sicurezza sociale del 25 febbraio
 196428, modificata dalle convenzioni complementari n. 1 del 9 settembre
 1975 e n. 2 del 2 marzo 1989:
 i) l’articolo 4 paragrafo 2, per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo;
 ii) il punto 9b paragrafo 1 punti 2 a 4 del protocollo finale;
-iii) il punto 9e paragrafo 1 lettera b frasi 1, 2 e 4 del protocollo finale.
 
+RS 0.831.109.172.1
+RS 0.831.109.314.1
+RS 0.831.109.136.1
+
+103
+
+0.831.109.268.1
+
+Sicurezza sociale
+
+iii) il punto 9e paragrafo 1 lettera b frasi 1, 2 e 4 del protocollo finale.
 b)
 
 Per quanto concerne l’Accordo di assicurazione disoccupazione del 20
@@ -5580,201 +5457,14 @@ ottobre 198229, modificato dal protocollo addizionale del 22 dicembre 1992:
 i) l’articolo 7 paragrafo 1;
 ii) l’articolo 8 paragrafo 5. La Germania (comune di Büsingen) partecipa,
 per un importo pari al contributo cantonale secondo il diritto svizzero,
-
-RS 0.831.109.136.1
-RS 0.837.913.6
-
-105
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 al costo dei posti effettivi di misure relative al mercato del lavoro occupati da lavoratori soggetti a tale disposizione.
-91. Estonia – Grecia
-Senza oggetto.
-92. Estonia – Spagna
-Senza oggetto.
-93. Estonia – Francia
-Senza oggetto.
-94. Estonia – Irlanda
-Senza oggetto.
-95. Estonia – Italia
-Senza oggetto.
-96. Estonia – Cipro
-Senza oggetto.
-97. Estonia – Lettonia
-Nulla.
-98. Estonia – Lituania
-Nulla.
-99. Estonia – Lussemburgo
-Senza oggetto.
-100. Estonia – Ungheria
-Senza oggetto.
-101. Estonia – Malta
-Senza oggetto.
-102. Estonia – Paesi Bassi
-Senza oggetto.
-103. Estonia – Austria
-Senza oggetto.
 
-106
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-104. Estonia – Polonia
-Senza oggetto.
-105. Estonia – Portogallo
-Senza oggetto.
-106. Estonia – Slovenia
-Senza oggetto.
-107. Estonia – Slovacchia
-Senza oggetto.
-108. Estonia – Finlandia
-Nulla.
-109. Estonia – Svezia
-Nulla.
-110. Estonia – Regno Unito
-Senza oggetto.
-111. Grecia – Spagna
-Senza oggetto.
-112. Grecia – Francia
-L’articolo 16 quarto comma e l’articolo 30 della convenzione generale del 19 aprile
-1958.
-113. Grecia – Irlanda
-Senza oggetto.
-114. Grecia – Italia
-Senza oggetto.
-115. Grecia – Cipro
-Nulla.
-116. Grecia – Lettonia
-Senza oggetto.
-117. Grecia – Lituania
-Senza oggetto.
-
-107
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-118. Grecia – Lussemburgo
-Senza oggetto.
-119. Grecia – Ungheria
-Senza oggetto.
-120. Grecia – Malta
-Senza oggetto.
-121. Grecia – Paesi Bassi
-L’articolo 4 paragrafo 2 della convenzione generale del 13 settembre 1966.
-122. Grecia – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 14 dicembre 1979
-modificata dalla convenzione complementare del 21 maggio 1986 per quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-123. Grecia – Polonia
-Nulla.
-124. Grecia – Portogallo
-Senza oggetto.
-125. Grecia – Slovenia
-Senza oggetto.
-126. Grecia – Slovacchia
-Nulla.
-127. Grecia – Finlandia
-Articolo 5 paragrafo 2 e articolo 21 della convenzione sulla sicurezza sociale
-dell’11 marzo 1988.
-128. Grecia – Svezia
-Articolo 5 paragrafo 2 e articolo 23 della convenzione sulla sicurezza sociale del
-5 maggio 1978 modificata dalla convenzione complementare del 14 settembre 1984.
-129. Grecia – Regno Unito
-Senza oggetto.
-
-108
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
+Estonia – Svizzera
+Nessuna convenzione
 Grecia – Svizzera
-L’articolo 4 della convenzione sulla sicurezza sociale del 1° giugno 197330 per
-quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un
-Paese terzo.
-130. Spagna – Francia
-Nulla.
-131. Spagna – Irlanda
-Senza oggetto.
-132. Spagna – Italia
-L’articolo 5, l’articolo 18 paragrafo 1 lettera c) e l’articolo 23 della convenzione
-sulla sicurezza sociale del 30 ottobre 1979.
-133. Spagna – Cipro
-Senza oggetto.
-134. Spagna – Lettonia
-Senza oggetto.
-135. Spagna – Lituania
-Senza oggetto.
-136. Spagna – Lussemburgo
-a)
-
-L’articolo 5 paragrafo 2 della convenzione dell’8 maggio 1969.
-
-b)
-
-L’articolo 1 dell’accordo amministrativo del 27 giugno 1975 per l’applicazione della convenzione dell’8 maggio 1969 ai lavoratori autonomi.
-
-137. Spagna – Ungheria
-Senza oggetto.
-138. Spagna – Malta
-Senza oggetto.
-139. Spagna – Paesi Bassi
-L’articolo 23 paragrafo 2 della convenzione sulla sicurezza sociale del 5 febbraio
-1974.
-
-30
-
-RS 0.831.109.372.1
-
-109
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-140. Spagna – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 6 novembre 1981
-per quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-141. Spagna – Polonia
-Nulla.
-142. Spagna – Portogallo
-Gli articoli 4 paragrafo 2, 6 paragrafo 2 e 22 della convenzione generale
-dell’11 giugno 1969.
-143. Spagna – Slovenia
-Senza oggetto.
-144. Spagna – Slovacchia
-Senza oggetto.
-145. Spagna – Finlandia
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 19 dicembre 1985.
-146. Spagna – Svezia
-Articolo 5 paragrafo 2 e articolo 16 della convenzione sulla sicurezza sociale del
-4 febbraio 1983.
-147. Spagna – Regno Unito
-Nulla.
+L’articolo 4 della convenzione sulla sicurezza sociale del 1° giugno 197330 per quanto
+concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese
+terzo.
 Spagna – Svizzera
 a)
 
@@ -5788,582 +5478,41 @@ Il punto 17 del protocollo finale di detta convenzione; le persone assicurate
 nell’ambito dell’assicurazione spagnola in applicazione di tale disposizione
 sono esentate dall’affiliazione all’assicurazione malattie svizzera.
 
-148. Francia – Irlanda
-Senza oggetto.
-
-31
-
-110
-
-RS 0.831.109.332.2
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-149. Francia – Italia
-a)
-
-Gli articoli 20 e 24 della convenzione generale del 31 marzo 1948.
-
-b)
-
-Lo scambio di lettere del 3 marzo 1956 (prestazioni di malattia ai lavoratori
-stagionali nelle professioni agricole).
-
-150. Francia – Cipro
-Senza oggetto.
-151. Francia – Lettonia
-Senza oggetto.
-152. Francia – Lituania
-Senza oggetto.
-153. Francia – Lussemburgo
-Gli articoli 11 e 14 dell’accordo complementare del 12 novembre 1949 alla convenzione generale della stessa data (lavoratori delle miniere e imprese assimilate).
-154. Francia – Ungheria
-Senza oggetto.
-155. Francia – Malta
-Senza oggetto.
-156. Francia – Paesi Bassi
-L’articolo 11 dell’accordo complementare del 1° giugno 1954 alla convenzione
-generale del 7 gennaio 1950 (lavoratori delle miniere e imprese assimilate).
-157. Francia – Austria
-Nulla.
-158. Francia – Polonia
-Nulla.
-159. Francia – Portogallo
-Nulla.
-160. Francia – Slovenia
-Nulla.
-161. Francia – Slovacchia
-Nulla.
-
-111
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-162. Francia – Finlandia
-Nulla.
-163. Francia – Svezia
-Nulla.
-164. Francia – Regno Unito
-Lo scambio di note del 27 e del 30 luglio 1970 relativo alla situazione in merito alla
-sicurezza sociale dei professori del Regno Unito che esercitano temporaneamente la
-loro attività in Francia in base alla convenzione culturale del 2 marzo 1948.
 Francia – Svizzera
 L’articolo 3 paragrafo 1 della convenzione sulla sicurezza sociale del 3 luglio 197532
 per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
 un Paese terzo.
-165. Irlanda – Italia
-Senza oggetto.
-166. Irlanda – Cipro
-Senza oggetto.
-167. Irlanda – Lettonia
-Senza oggetto.
-168. Irlanda – Lituania
-Senza oggetto.
-169. Irlanda – Lussemburgo
-Senza oggetto.
-170. Irlanda – Ungheria
-Senza oggetto.
-171. Irlanda – Malta
-Senza oggetto.
-172. Irlanda – Paesi Bassi
-Senza oggetto.
-173. Irlanda – Austria
-Articolo 4 della convenzione sulla sicurezza sociale del 30 settembre 1988 per
-quanto concerne le persone che risiedono in un Paese terzo.
-32
-
-112
-
-RS 0.831.109.349.1
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-174. Irlanda – Polonia
-Senza oggetto.
-175. Irlanda – Portogallo
-Senza oggetto.
-176. Irlanda – Slovenia
-Senza oggetto.
-177. Irlanda – Slovacchia
-Senza oggetto.
-178. Irlanda – Finlandia
-Senza oggetto.
-179. Irlanda – Svezia
-Senza oggetto.
-180. Irlanda – Regno Unito
-L’articolo 8 dell’accordo del 14 settembre 1971 sulla sicurezza sociale.
-181. Italia – Cipro
-Senza oggetto.
-182. Italia – Lettonia
-Senza oggetto.
-183. Italia – Lituania
-Senza oggetto.
-184. Italia – Lussemburgo
-L’articolo 18 paragrafo 2 e l’articolo 24 della convenzione generale del 29 maggio
-1951.
-185. Italia – Ungheria
-Senza oggetto.
-186. Italia – Malta
-Senza oggetto.
-187. Italia – Paesi Bassi
-L’articolo 21 paragrafo 2 della convenzione generale del 28 ottobre 1952.
-
-113
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-188. Italia – Austria
-a)
-
-Articolo 5 paragrafo 3 e articolo 9 paragrafo 2 della convenzione sulla
-sicurezza sociale del 21 gennaio 1981.
-
-b)
-
-Articolo 4 di detta convenzione e paragrafo 2 del protocollo finale di detta
-convenzione per quanto concerne le persone che risiedono in un Paese terzo.
-
-189. Italia – Polonia
-Senza oggetto.
-190. Italia – Portogallo
-Senza oggetto.
-191. Italia – Slovenia
-a)
-
-Accordo sul regolamento delle obbligazioni reciproche in materia di assicurazioni sociali, con riferimento al punto 7 dell’allegato XIV del trattato di
-pace (concluso con scambio di note del 5 febbraio 1959).
-
-b)
-
-Articolo 45(3) della Convenzione in materia di sicurezza sociale del 7 luglio
-1997 relativa alla ex zona B del territorio libero di Trieste.
-
-192. Italia – Slovacchia
-Senza oggetto.
-193. Italia – Finlandia
-Senza oggetto.
-194. Italia – Svezia
-Articolo 20 della convenzione sulla sicurezza sociale del 25 settembre 1979.
-195. Italia – Regno Unito
-Nulla.
 Italia – Svizzera
 a)
 
 L’articolo 3 seconda frase della convenzione sulla sicurezza sociale del
-14 dicembre 196233, modificata dall’accordo complementare del 18 dicembre 1963, l’accordo aggiuntivo n. 1 del 4 luglio 1969, il protocollo aggiuntivo del 25 febbraio 1974 e l’accordo aggiuntivo n. 2 del 2 aprile 1980, per
-quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
+14 dicembre 196233, modificata dall’accordo complementare del 18 dicembre
+1963, l’accordo aggiuntivo n. 1 del 4 luglio 1969, il protocollo aggiuntivo
+del 25 febbraio 1974 e l’accordo aggiuntivo n. 2 del 2 aprile 1980, per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
+un Paese terzo.
 
 b)
 
 L’articolo 9 paragrafo 1 di detta convenzione.
 
-196. Cipro – Lettonia
-Senza oggetto.
+29
+30
+31
+32
 33
 
-114
+104
 
+RS 0.837.913.6
+RS 0.831.109.372.1
+RS 0.831.109.332.2
+RS 0.831.109.349.1
 RS 0.831.109.454.2
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
-
-197. Cipro – Lituania
-Senza oggetto.
-198. Cipro – Lussemburgo
-Senza oggetto.
-199. Cipro – Ungheria
-Senza oggetto.
-200. Cipro – Malta
-Senza oggetto.
-201. Cipro – Paesi Bassi
-Senza oggetto.
-202. Cipro – Austria
-Nulla.
-203. Cipro – Polonia
-Senza oggetto.
-204. Cipro – Portogallo
-Senza oggetto.
-205. Cipro – Slovenia
-Senza oggetto.
-206. Cipro – Slovacchia
-Senza oggetto.
-207. Cipro – Finlandia
-Senza oggetto.
-208. Cipro – Svezia
-Senza oggetto.
-209. Cipro – Regno Unito
-Nulla.
-210. Lettonia – Lituania
-Nulla.
-
-115
-
-0.831.109.268.1
-211. Lettonia – Lussemburgo
-Senza oggetto.
-212. Lettonia – Ungheria
-Senza oggetto.
-213. Lettonia – Malta
-Senza oggetto.
-214. Lettonia – Paesi Bassi
-Senza oggetto.
-215. Lettonia – Austria
-Senza oggetto.
-216. Lettonia – Polonia
-Senza oggetto.
-217. Lettonia – Portogallo
-Senza oggetto.
-218. Lettonia – Slovenia
-Senza oggetto.
-219. Lettonia – Slovacchia
-Senza oggetto.
-220. Lettonia – Finlandia
-Nulla.
-221. Lettonia – Svezia
-Nulla.
-222. Lettonia – Regno Unito
-Senza oggetto.
-223. Lituania – Lussemburgo
-Senza oggetto.
-224. Lituania – Ungheria
-Senza oggetto.
-225. Lituania – Malta
-Senza oggetto.
-116
-
-Sicurezza sociale
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-226. Lituania – Paesi Bassi
-Senza oggetto.
-227. Lituania – Austria
-Senza oggetto.
-228. Lituania – Polonia
-Senza oggetto.
-229. Lituania – Portogallo
-Senza oggetto.
-230. Lituania – Slovenia
-Senza oggetto.
-231. Lituania – Slovacchia
-Senza oggetto.
-232. Lituania – Finlandia
-Nulla.
-233. Lituania – Svezia
-Nulla.
-234. Lituania – Regno Unito
-Senza oggetto.
-235. Lussemburgo – Ungheria
-Senza oggetto.
-236. Lussemburgo – Malta
-Senza oggetto.
-237. Lussemburgo – Paesi Bassi
-Nulla.
-238. Lussemburgo – Austria
-a)
-
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del
-21 dicembre 1971 modificata dalle convenzioni complementari n. 1 del
-16 maggio 1973 e n. 2 del 9 ottobre 1978.
-
-b)
-
-Articolo 3 paragrafo 2 di detta convenzione per quanto concerne le persone
-che risiedono in un Paese terzo.
-
-117
-
-0.831.109.268.1
-c)
-
-Sicurezza sociale
-
-Punto III del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-239. Lussemburgo – Polonia
-Nulla.
-240. Lussemburgo – Portogallo
-L’articolo 3 paragrafo 2 della convenzione del 12 febbraio 1965.
-241. Lussemburgo – Slovenia
-Nulla.
-242. Lussemburgo – Slovacchia
-Senza oggetto.
-243. Lussemburgo – Finlandia
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 15 settembre
-1988.
-244. Lussemburgo – Svezia
-a)
-
-Articolo 4 e articolo 29 paragrafo 1 della convenzione sulla sicurezza sociale
-del 21 febbraio 1985 per quanto concerne le persone che risiedono in un
-Paese terzo.
-
-b)
-
-Articolo 30 di detta convenzione.
-
-245. Lussemburgo – Regno Unito
-Nulla.
-Lussemburgo – Svizzera
-L’articolo 4 paragrafo 2 della convenzione sulla sicurezza sociale del 3 giugno
-196734, modificata dalla convenzione complementare del 26 marzo 1976.
-246. Ungheria – Malta
-Senza oggetto.
-247. Ungheria – Paesi Bassi
-Nulla.
-248. Ungheria – Austria
-Articolo 23, paragrafo 2 e articolo 36, paragrafo 3 della convenzione sulla sicurezza
-sociale del 31 marzo 1999.
-
-34
-
-118
-
-RS 0.831.109.518.2
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-249. Ungheria – Polonia
-Nulla.
-250. Ungheria – Portogallo
-Senza oggetto.
-251. Ungheria – Slovenia
-Articolo 31 della convenzione sulla sicurezza sociale del 7 ottobre 1957.
-252. Ungheria – Slovacchia
-Nulla.
-253. Ungheria – Finlandia
-Nulla.
-254. Ungheria – Svezia
-Nulla.
-255. Ungheria – Regno Unito
-Nulla.
-256. Malta – Paesi Bassi
-Senza oggetto.
-257. Malta – Austria
-Senza oggetto.
-258. Malta – Polonia
-Senza oggetto.
-259. Malta – Portogallo
-Senza oggetto.
-260. Malta – Slovenia
-Senza oggetto.
-261. Malta – Slovacchia
-Senza oggetto.
-262. Malta – Finlandia
-Senza oggetto.
-
-119
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-263. Malta – Svezia
-Senza oggetto.
-264. Malta – Regno Unito
-Nulla.
-265. Paesi Bassi – Austria
-a)
-
-Articolo 3 della convenzione sulla sicurezza sociale del 7 marzo 1974 modificata dalla convenzione complementare del 5 novembre 1980 per quanto
-concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-266. Paesi Bassi – Polonia
-Senza oggetto.
-267. Paesi Bassi – Portogallo
-L’articolo 5 paragrafo 2 e l’articolo 31 della convenzione del 19 luglio 1979.
-268. Paesi Bassi – Slovenia
-Nulla.
-269. Paesi Bassi – Slovacchia
-Nulla.
-270. Paesi Bassi – Finlandia
-Senza oggetto.
-271. Paesi Bassi – Svezia
-Articolo 4 e articolo 24 paragrafo 3 della convenzione sulla sicurezza sociale del
-2 luglio 1976 per quanto concerne le persone che risiedono in un Paese terzo.
-272. Paesi Bassi – Regno Unito
-Nulla.
-Paesi Bassi – Svizzera
-L’articolo 4 seconda frase della convenzione sulla sicurezza sociale del 27 maggio
-197035.
-273. Austria – Polonia
-Articolo 33, paragrafo 3 della convenzione sulla sicurezza sociale del 7 settembre
-1998.
-35
-
-120
-
-RS 0.831.109.636.2
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-274. Austria – Portogallo
-Nulla.
-275. Austria – Slovenia
-Articolo 37 della convenzione sulla sicurezza sociale del 10 marzo 1997.
-276. Austria – Slovacchia
-Senza oggetto.
-277. Austria – Finlandia
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale dell’11 dicembre 1985
-modificata dalla convenzione complementare del 9 marzo 1993 per quanto
-concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-278. Austria – Svezia
-Convenzione sulla sicurezza sociale del 21 marzo 1996.
-279. Austria – Regno Unito
-a)
-
-Articolo 3 della convenzione sulla sicurezza sociale del 22 luglio 1980 modificata dalle convenzioni complementari n. 1 del 9 dicembre 1985 e n. 2 del
-13 ottobre 1992 per quanto concerne le persone che risiedono in un Paese
-terzo.
-
-b)
-
-Protocollo riguardante le prestazioni in natura annesso a detta convenzione,
-ad eccezione dell’articolo 2 paragrafo 3 relativamente alle persone che non
-possono invocare le prestazioni di cui al titolo III capitolo 1 del regolamento.
-
-Austria – Svizzera
-L’articolo 4 della convenzione sulla sicurezza sociale del 15 novembre 196736
-modificata dagli accordi aggiuntivi n. 1 del 17 maggio 1973, n. 2 del 30 novembre
-1977, n. 3 del 14 dicembre 1987 e n. 4 dell’11 dicembre 1996, per quanto concerne
-il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
-280. Polonia – Portogallo
-Senza oggetto.
-281. Polonia – Slovenia
-Nulla.
-
-36
-
-RS 0.831.109.163.1
-
-121
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-282. Polonia – Slovacchia
-Nulla.
-283. Polonia – Finlandia
-Senza oggetto.
-284. Polonia – Svezia
-Nulla.
-285. Polonia – Regno Unito
-Nulla.
-286. Portogallo – Slovenia
-Senza oggetto.
-287. Portogallo – Slovacchia
-Senza oggetto.
-288. Portogallo – Finlandia
-Senza oggetto.
-289. Portogallo – Svezia
-Articolo 6 della convenzione sulla sicurezza sociale del 25 ottobre 1978.
-290. Portogallo – Regno Unito
-a)
-
-L’articolo 2 paragrafo 1 del protocollo relativo al trattamento medico del
-15 novembre 1978.
-
-b)
-
-Per quanto concerne i lavoratori portoghesi e per il periodo dal 22 ottobre
-1987 e fino al termine del periodo transitorio previsto all’articolo 220 paragrafo 1 dell’atto di adesione della Spagna e del Portogallo: l’articolo 26 della
-convenzione sulla sicurezza sociale del 15 novembre 1978, così come modificata dallo scambio di lettere del 28 settembre 1987.
-
-Portogallo – Svizzera
-L’articolo 3 seconda frase della convenzione sulla sicurezza sociale dell’11 settembre 197537, modificata dall’accordo aggiuntivo dell’11 maggio 1994, per quanto
-concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese
-terzo.
-291. Slovenia – Slovacchia
-Nulla.
-
-37
-
-122
-
-RS 0.831.109.654.1
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-292. Slovenia – Finlandia
-Senza oggetto.
-293. Slovenia – Svezia
-Nulla.
-294. Slovenia – Regno Unito
-Nulla.
-295. Slovacchia – Finlandia
-Senza oggetto.
-296. Slovacchia – Svezia
-Senza oggetto.
-297. Slovacchia – Regno Unito
-Nulla.
-298. Finlandia – Svezia
-Articolo 10 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992.
-299. Finlandia – Regno Unito
-Nulla.
-Finlandia – Svizzera
-L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 28 giugno
-198538.
-300. Svezia – Regno Unito
-Articolo 4 paragrafo 3 della convenzione sulla sicurezza sociale del 29 giugno 1987.
-Svezia – Svizzera
-L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 20 ottobre
-197839.
-Repubblica Ceca – Svizzera
-Nulla
-Estonia – Svizzera
-Nessuna convenzione
-
-38
-39
-
-RS 0.831.109.345.1
-RS 0.831.109.714.1
-
-123
-
-0.831.109.268.1
-
-Sicurezza sociale
 
 Cipro – Svizzera
 Nulla
@@ -6371,16 +5520,55 @@ Lettonia – Svizzera
 Nessuna convenzione
 Lituania – Svizzera
 Nessuna convenzione
+Lussemburgo – Svizzera
+L’articolo 4 paragrafo 2 della convenzione sulla sicurezza sociale del 3 giugno
+196734, modificata dalla convenzione complementare del 26 marzo 1976.
 Ungheria – Svizzera
 Nulla
 Malta – Svizzera
 Nessuna convenzione
+Paesi Bassi – Svizzera
+L’articolo 4 seconda frase della convenzione sulla sicurezza sociale del 27 maggio
+197035.
+Austria – Svizzera
+L’articolo 4 della convenzione sulla sicurezza sociale del 15 novembre 196736
+modificata dagli accordi aggiuntivi n. 1 del 17 maggio 1973, n. 2 del 30 novembre
+1977, n. 3 del 14 dicembre 1987 e n. 4 dell’11 dicembre 1996, per quanto concerne
+il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
 Polonia – Svizzera
 Nessuna convenzione
+Portogallo – Svizzera
+L’articolo 3 seconda frase della convenzione sulla sicurezza sociale dell’11 settembre 197537, modificata dall’accordo aggiuntivo dell’11 maggio 1994, per quanto
+concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese
+terzo.
+Romania – Svizzera
+Nessuna convenzione
+34
+35
+36
+37
+
+RS 0.831.109.518.2
+RS 0.831.109.636.2
+RS 0.831.109.163.1
+RS 0.831.109.654.1
+
+105
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 Slovenia – Svizzera
 Nulla
 Slovacchia – Svizzera
 Nulla
+Finlandia – Svizzera
+L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 28 giugno
+198538.
+Svezia – Svizzera
+L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 20 ottobre
+197839.
 Regno Unito – Svizzera
 L’articolo 3 paragrafi 1 e 2 della convenzione sulla sicurezza sociale del 21 febbraio
 196840, per quanto concerne il pagamento di prestazioni in denaro a persone che
@@ -6389,91 +5577,64 @@ risiedono in un Paese terzo.
 B. Disposizioni di convenzioni il cui beneficio non è esteso
 a tutte le persone cui si applica il regolamento
 (art. 3 par. 3 del regolamento)
-1. Belgio – Repubblica Ceca
-Senza oggetto.
-2. Belgio – Danimarca
-Senza oggetto.
-
+1. Bulgaria – Austria
+Articolo 38, paragrafo 3 della convenzione sulla sicurezza sociale del 14 aprile
+2005.
+2. Repubblica Ceca – Cipro
+Nulla.
+3. Repubblica Ceca – Austria
+Articolo 32, paragrafo 3 della convenzione sulla sicurezza sociale del 20 luglio
+1999.
+4. Germania – Ungheria
+Paragrafo 16 del protocollo finale della convenzione sulla sicurezza sociale del
+2 maggio 1998.
+5. Germania – Slovenia
+a)
+38
+39
 40
 
-124
+106
 
+Articolo 42 della convenzione sulla sicurezza sociale del 24 settembre 1997.
+
+RS 0.831.109.345.1
+RS 0.831.109.714.1
 RS 0.831.109.367.1
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-3. …
-4. Belgio – Estonia
-Senza oggetto.
-5. Belgio – Grecia
-Nulla.
-6. Belgio – Spagna
-Nulla.
-7. Belgio – Francia
-a)
-
-Lo scambio di lettere del 29 luglio 1953 relativo all’assegno per i vecchi
-lavoratori subordinati.
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 b)
 
-Lo scambio di lettere del 27 febbraio 1953 (applicazione dell’art. 4 par. 2
-della convenzione generale del 17 gennaio 1948).
-
-8. Belgio – Irlanda
-Nulla.
-9. Belgio – Italia
-Nulla.
-10. Belgio – Cipro
-Senza oggetto.
-11. Belgio – Lettonia
-Senza oggetto.
-12. Belgio – Lituania
-Senza oggetto.
-13. Belgio – Lussemburgo
-Articoli 2 e 4 dell’accordo del 27 ottobre 1971 (sicurezza sociale d’oltremare).
-14. Belgio – Ungheria
-Senza oggetto.
-15. Belgio – Malta
-Senza oggetto.
-16. Belgio – Paesi Bassi
-Articoli 2 e 4 dell’accordo del 4 febbraio 1969 (attività professionale d’oltremare).
-
-125
-
 0.831.109.268.1
 
-Sicurezza sociale
+Paragrafo 15 del protocollo finale di detta convenzione.
 
-17. Belgio – Austria
+6. Italia – Slovenia
 a)
 
-Articolo 4 della convenzione sulla sicurezza sociale del 4 aprile 1977 per
-quanto concerne le persone che risiedono in un Paese terzo.
+Accordo sul regolamento delle obbligazioni reciproche in materia di assicurazioni sociali, con riferimento al punto 7 dell’allegato XIV del trattato di
+pace (concluso con scambio di note del 5 febbraio 1959).
 
 b)
 
-Punto III del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
+Articolo 45, paragrafo 3 della Convenzione in materia di sicurezza sociale
+del 7 luglio 1997 relativa alla zona B dell’ex territorio libero di Trieste.
 
-18. Belgio – Polonia
-Nulla.
-19. Belgio – Portogallo
-Articoli 1 e 5 della convenzione del 13 gennaio 1965 (Sicurezza sociale degli impiegati del Congo Belga e del Ruanda – Urundi) nella formulazione di cui all’accordo
-in forma di scambio di lettere in data 18 giugno 1982.
-20. Belgio – Slovenia
-Nulla.
-21. Belgio – Slovacchia
+7. Ungheria – Austria
+Articolo 36, paragrafo 3 della convenzione sulla sicurezza sociale del 31 marzo
+1999.
+8. Ungheria – Slovenia
+Articolo 31 della convenzione sulla sicurezza sociale del 7 ottobre 1957.
+9. Austria – Polonia
+Articolo 33, paragrafo 3 della convenzione sulla sicurezza sociale del 7 settembre
+1998.
+10. Austria – Slovenia
+Articolo 37 della convenzione sulla sicurezza sociale del 10 marzo 1997.
+11. Austria – Slovacchia
 Senza oggetto.
-22. Belgio – Finlandia
-Senza oggetto.
-23. Belgio – Svezia
-Senza oggetto.
-24. Belgio – Regno Unito
-Nulla.
+
 Belgio – Svizzera
 a)
 
@@ -6487,314 +5648,21 @@ Il punto 4 del protocollo finale di detta convenzione per quanto concerne il
 pagamento di prestazioni in denaro a persone che risiedono in un Paese
 terzo.
 
-25. Repubblica Ceca – Danimarca
-Senza oggetto.
-26. Repubblica Ceca – Germania
-Senza oggetto.
+Bulgaria – Svizzera
+Nulla
+Repubblica Ceca – Svizzera
+Nulla
 
-126
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-27. Repubblica Ceca – Estonia
-Senza oggetto.
-28. Repubblica Ceca – Grecia
-Nulla.
-29. Repubblica Ceca – Spagna
-Nulla.
-30. Repubblica Ceca – Francia
-Nulla.
-31. Repubblica Ceca – Irlanda
-Senza oggetto.
-32. Repubblica Ceca – Italia
-Senza oggetto.
-33. Repubblica Ceca – Cipro
-Nulla.
-34. Repubblica Ceca – Lettonia
-Senza oggetto.
-35. Repubblica Ceca – Lituania
-Nulla.
-36. Repubblica Ceca – Lussemburgo
-Nulla.
-37. Repubblica Ceca – Ungheria
-Nulla.
-38. Repubblica Ceca – Malta
-Senza oggetto.
-39. Repubblica Ceca – Paesi Bassi
-Senza oggetto.
-40. Repubblica Ceca – Austria
-Articolo 32, paragrafo 3 della convenzione sulla sicurezza sociale del 20 luglio
-1999.
-
-127
+107
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-41. Repubblica Ceca – Polonia
-Nulla.
-42. Repubblica Ceca – Portogallo
-Senza oggetto.
-43. Repubblica Ceca – Slovenia
-Nulla.
-44. Repubblica Ceca – Slovacchia
-Nulla.
-45. Repubblica Ceca – Finlandia
-Senza oggetto.
-46. Repubblica Ceca – Svezia
-Senza oggetto.
-47. Repubblica Ceca – Regno Unito
-Nulla.
-48. Danimarca – Germania
-a)
-
-Il punto 15 del protocollo finale della Convenzione sulle assicurazioni sociali del 14 agosto 1953.
-
-b)
-
-L’accordo complementare del 14 agosto 1953 alla convenzione suddetta.
-
-49. Danimarca – Estonia
-Senza oggetto.
-50. Danimarca – Grecia
-Senza oggetto.
-51. Danimarca – Spagna
-Senza oggetto.
-52. Danimarca – Francia
-Nulla.
-53. Danimarca – Irlanda
-Senza oggetto.
-54. Danimarca – Italia
-Senza oggetto.
-
-128
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-55. Danimarca – Cipro
-Senza oggetto.
-56. Danimarca – Lettonia
-Senza oggetto.
-57. Danimarca – Lituania
-Senza oggetto.
-58. Danimarca – Lussemburgo
-Senza oggetto.
-59. Danimarca – Ungheria
-Senza oggetto.
-60. Danimarca – Malta
-Senza oggetto.
-61. Danimarca – Paesi Bassi
-Senza oggetto.
-62. Danimarca – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 16 giugno 1987 per
-quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto I del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-63. Danimarca – Polonia
-Senza oggetto.
-64. Danimarca – Portogallo
-Senza oggetto.
-65. Danimarca – Slovenia
-Nulla.
-66. Danimarca – Slovacchia
-Senza oggetto.
-67. Danimarca – Finlandia
-Nulla.
-
-129
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-68. Danimarca – Svezia
-Nulla.
-69. Danimarca – Regno Unito
-Nulla.
 Danimarca – Svizzera
 L’articolo 6 della convenzione sulla sicurezza sociale del 5 gennaio 1983, modificata dagli accordi aggiuntivi n. 1 del 18 settembre 1985 e n. 2 dell’11 aprile 1996 per
 quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un
 Paese terzo.
-70. Germania – Estonia
-Senza oggetto.
-71. Germania – Grecia
-Protocollo del 7 ottobre 1991, unitamente alla convenzione del 6 luglio 1984 conclusa tra i governi della Repubblica democratica tedesca e della Grecia in materia di
-risoluzione di taluni problemi inerenti alle pensioni.
-72. Germania – Spagna
-L’articolo 4 paragrafo 1 e l’articolo 45 paragrafo 2 della convenzione di sicurezza
-sociale del 4 dicembre 1973.
-73. Germania – Francia
-a)
-
-L’articolo 16 secondo comma e l’articolo 19 della convenzione generale del
-10 luglio 1950.
-
-b)
-
-L’accordo complementare n. 4 del 10 luglio 1950 alla convenzione generale
-della stessa data, nel testo di cui alla clausola addizionale n. 2 del 18 giugno
-1955.
-
-c)
-
-I titoli I e II della clausola addizionale n. 2 del 18 giugno 1955.
-
-d)
-
-I punti 6, 7 e 8 del protocollo generale del 10 luglio 1950 della convenzione
-generale della stessa data.
-
-e)
-
-I titoli II, III e IV dell’accordo del 20 dicembre 1963 (sicurezza sociale per
-quanto riguarda il Land della Saar).
-
-74. Germania – Irlanda
-Senza oggetto.
-75. Germania – Italia
-a)
-
-130
-
-Gli articoli 3 paragrafo 2 e 26 della convenzione del 5 maggio 1953 (assicurazioni sociali).
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-b)
-
-0.831.109.268.1
-
-L’accordo complementare del 12 maggio 1953 alla convenzione del
-5 maggio 1953 (pagamento delle pensioni e rendite dovute per il periodo
-precedente l’entrata in vigore della convenzione).
-
-76. Germania – Cipro
-Senza oggetto.
-77. Germania – Lettonia
-Senza oggetto.
-78. Germania – Lituania
-Senza oggetto.
-79. Germania – Lussemburgo
-Gli articoli 4, 5, 6 e 7 del trattato dell’11 luglio 1959 (regolamento del contenzioso
-tedesco – lussemburghese).
-80. Germania – Ungheria
-Paragrafo 16 del protocollo finale della convenzione sulla sicurezza sociale del
-2 maggio 1998.
-81. Germania – Malta
-Senza oggetto.
-82. Germania – Paesi Bassi
-a)
-
-L’articolo 3 paragrafo 2 della convenzione del 29 marzo 1951.
-
-b)
-
-Gli articoli 2 e 3 dell’accordo complementare n. 4 del 21 dicembre 1956 alla
-convenzione del 29 marzo 1951 (regolamento dei diritti acquisiti nel regime
-tedesco di assicurazione sociale dai lavoratori olandesi fra il 13 maggio 1940
-e il 1° settembre 1945).
-
-83. Germania – Austria
-a)
-
-Articolo 41 della convenzione sulla sicurezza sociale del 22 dicembre 1966
-modificata dalle convenzioni complementari n. 1 del 10 aprile 1969, n. 2 del
-29 marzo 1974 e n. 3 del 29 agosto 1980.
-
-b)
-
-Paragrafo 20 lettera a) del protocollo finale di detta convenzione.
-
-c)
-
-Articolo 3 di detta convenzione per quanto concerne le persone che risiedono in un Paese terzo.
-
-d)
-
-Paragrafo 3 lettera g) del protocollo finale di detta convenzione.
-
-e)
-
-Articolo 4 paragrafo 1 della convenzione per quanto concerne la legislazione
-tedesca in virtù della quale gli infortuni (e malattie professionali) sopravvenuti fuori del territorio della Repubblica federale di Germania, nonché i
-periodi compiuti fuori di tale territorio, non danno luogo o danno luogo
-131
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-soltanto a determinate condizioni al pagamento di prestazioni, quando i
-titolari risiedono fuori del territorio della Repubblica federale di Germania,
-nel caso in cui:
-i) la prestazione sia già stata concessa o possa essere concessa al 1° gennaio 1994;
-ii) la persona interessata abbia stabilito la propria residenza in Austria
-anteriormente al 1° gennaio 1994 e la concessione di pensioni a titolo di
-un’assicurazione pensioni e infortuni sia iniziata anteriormente al
-31 dicembre 1994; ciò vale anche per i periodi di riscossione di un’altra
-pensione, compresa una pensione di reversibilità, in sostituzione della
-prima, allorché i periodi di riscossione si susseguono senza interruzione.
-f)
-
-Paragrafo 19 lettera b) del protocollo di detta convenzione. All’atto dell’applicazione del punto 3 lettera c) di detta disposizione, l’importo di cui l’istituzione competente tiene conto non può superare l’importo che, in funzione
-dei periodi corrispondenti, deve essere versato da tale istituzione.
-
-84. Germania – Polonia
-Nulla.
-85. Germania – Portogallo
-L’articolo 5 paragrafo 2 della convenzione del 6 novembre 1964.
-86. Germania – Slovenia
-a)
-
-Articolo 42 della convenzione sulla sicurezza sociale del 24 settembre 1997.
-
-b)
-
-Paragrafo 15 del protocollo finale di detta convenzione.
-
-87. Germania – Slovacchia
-Senza oggetto.
-88. Germania – Finlandia
-Articolo 4 dell’accordo sulla sicurezza sociale del 28 aprile 1997.
-89. Germania – Svezia
-Articolo 4 paragrafo 2 della convenzione sulla sicurezza sociale del 27 febbraio
-1976.
-90. Germania – Regno Unito
-a)
-
-L’articolo 3 paragrafi 1 e 6 e l’articolo 7 paragrafi da 2 a 6 della convenzione sulla sicurezza sociale del 20 aprile 1960.
-
-b)
-
-Gli articoli da 2 a 7 del protocollo finale della convenzione sulla sicurezza
-sociale del 20 aprile 1960.
-
-c)
-
-L’articolo 2 paragrafo 5 e l’articolo 5 paragrafi da 2 a 6 della convenzione
-sull’assicurazione disoccupazione del 20 aprile 1960.
-
-132
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
 Germania – Svizzera
 a)
 
@@ -6812,181 +5680,12 @@ ii) l’articolo 8 paragrafo 5. La Germania (comune di Büsingen) partecipa,
 per un importo pari al contributo cantonale secondo il diritto svizzero,
 al costo dei posti effettivi di misure relative al mercato del lavoro occupati da lavoratori soggetti a tale disposizione.
 
-91. Estonia – Grecia
-Senza oggetto.
-92. Estonia – Spagna
-Senza oggetto.
-93. Estonia – Francia
-Senza oggetto.
-94. Estonia – Irlanda
-Senza oggetto.
-95. Estonia – Italia
-Senza oggetto.
-96. Estonia – Cipro
-Senza oggetto.
-97. Estonia – Lettonia
-Nulla.
-98. Estonia – Lituania
-Nulla.
-99. Estonia – Lussemburgo
-Senza oggetto.
-100. Estonia – Ungheria
-Senza oggetto.
-
-133
-
-0.831.109.268.1
-101. Estonia – Malta
-Senza oggetto.
-102. Estonia – Paesi Bassi
-Senza oggetto.
-103. Estonia – Austria
-Senza oggetto.
-104. Estonia – Polonia
-Senza oggetto.
-105. Estonia – Portogallo
-Senza oggetto.
-106. Estonia – Slovenia
-Senza oggetto.
-107. Estonia – Slovacchia
-Senza oggetto.
-108. Estonia – Finlandia
-Nulla.
-109. Estonia – Svezia
-Nulla.
-110. Estonia – Regno Unito
-Senza oggetto.
-111. Grecia – Spagna
-Senza oggetto.
-112. Grecia – Francia
-Nulla.
-113. Grecia – Irlanda
-Senza oggetto.
-114. Grecia – Italia
-Senza oggetto.
-115. Grecia – Cipro
-Nulla.
-134
-
-Sicurezza sociale
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-116. Grecia – Lettonia
-Senza oggetto.
-117. Grecia – Lituania
-Senza oggetto.
-118. Grecia – Lussemburgo
-Senza oggetto.
-119. Grecia – Ungheria
-Senza oggetto.
-120. Grecia – Malta
-Senza oggetto.
-121. Grecia – Paesi Bassi
-Nulla.
-122. Grecia – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 14 dicembre 1979
-modificata dalla convenzione complementare del 21 maggio 1986 per quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-123. Grecia – Polonia
-Nulla.
-124. Grecia – Portogallo
-Senza oggetto.
-125. Grecia – Slovenia
-Senza oggetto.
-126. Grecia – Slovacchia
-Nulla.
-127. Grecia – Finlandia
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale dell’11 marzo 1988.
-128. Grecia – Svezia
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 5 maggio 1978
-modificata dalla convenzione complementare del 14 settembre 1984.
-135
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-129. Grecia – Regno Unito
-Senza oggetto.
+Estonia – Svizzera
+Nessuna convenzione
 Grecia – Svizzera
 L’articolo 4 della convenzione sulla sicurezza sociale del 1° giugno 1973 per quanto
 concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese
 terzo.
-130. Spagna – Francia
-Nulla.
-131. Spagna – Irlanda
-Senza oggetto.
-132. Spagna – Italia
-Gli articoli 5, 18 paragrafo 1 lettera c) e 23 della convenzione sulla sicurezza sociale
-del 30 ottobre 1979.
-133. Spagna – Cipro
-Senza oggetto.
-134. Spagna – Lettonia
-Senza oggetto.
-135. Spagna – Lituania
-Senza oggetto.
-136. Spagna – Lussemburgo
-a)
-
-L’articolo 5 paragrafo 2 della convenzione dell’8 maggio 1969.
-
-b)
-
-L’articolo 1 dell’accordo amministrativo del 27 giugno 1975 per l’applicazione della convenzione dell’8 maggio 1969 a lavoratori autonomi.
-
-137. Spagna – Ungheria
-Senza oggetto.
-138. Spagna – Malta
-Senza oggetto.
-139. Spagna – Paesi Bassi
-L’articolo 23 paragrafo 2 della convenzione sulla sicurezza sociale del 5 febbraio
-1974.
-
-136
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-140. Spagna – Austria
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale del 6 novembre 1981
-per quanto concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-141. Spagna – Polonia
-Nulla.
-142. Spagna – Portogallo
-Gli articoli 4 paragrafo 2, 16 paragrafo 2 e 22 della convenzione dell’11 giugno 1969.
-143. Spagna – Slovenia
-Senza oggetto.
-144. Spagna – Slovacchia
-Senza oggetto.
-145. Spagna – Finlandia
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 19 dicembre
-1985.
-146. Spagna – Svezia
-Articolo 5 paragrafo 2 e articolo 16 della convenzione sulla sicurezza sociale del
-4 febbraio 1983.
-147. Spagna – Regno Unito
-Nulla.
 Spagna – Svizzera
 a)
 
@@ -7000,537 +5699,83 @@ Il punto 17 del protocollo finale di detta convenzione; le persone assicurate
 nell’ambito dell’assicurazione spagnola in applicazione di tale disposizione
 sono esentate dall’affiliazione all’assicurazione malattia svizzera.
 
-148. Francia – Irlanda
-Senza oggetto.
-149. Francia – Italia
-Gli articoli 20 e 24 della convenzione generale del 31 marzo 1948.
-137
-
-0.831.109.268.1
-150. Francia – Cipro
-Senza oggetto.
-151. Francia – Lettonia
-Senza oggetto.
-152. Francia – Lituania
-Senza oggetto.
-153. Francia – Lussemburgo
-Nulla.
-154. Francia – Ungheria
-Senza oggetto.
-155. Francia – Malta
-Senza oggetto.
-156. Francia – Paesi Bassi
-Nulla.
-157. Francia – Austria
-Nulla.
-158. Francia – Polonia
-Nulla.
-159. Francia – Portogallo
-Nulla.
-160. Francia – Slovenia
-Nulla.
-161. Francia – Slovacchia
-Nulla.
-162. Francia – Finlandia
-Senza oggetto.
-163. Francia – Svezia
-Nulla.
-
-138
-
-Sicurezza sociale
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-164. Francia – Regno Unito
-Lo scambio di note del 27 e del 30 luglio 1970 relativo alla situazione in merito alla
-sicurezza sociale dei professori del Regno Unito che esercitano temporaneamente la
-loro attività in Francia in base alla convenzione culturale del 2 marzo 1948.
 Francia – Svizzera
 L’articolo 3 paragrafo 1 della convenzione sulla sicurezza sociale del 3 luglio 1975
 per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
 un Paese terzo.
-165. Irlanda – Italia
-Senza oggetto.
-166. Irlanda – Cipro
-Senza oggetto.
-167. Irlanda – Lettonia
-Senza oggetto.
-168. Irlanda – Lituania
-Senza oggetto.
-169. Irlanda – Lussemburgo
-Senza oggetto.
-170. Irlanda – Ungheria
-Senza oggetto.
-171. Irlanda – Malta
-Senza oggetto.
-172. Irlanda – Paesi Bassi
-Senza oggetto.
-173. Irlanda – Austria
-Articolo 4 della convenzione sulla sicurezza sociale del 30 settembre 1988 per
-quanto concerne le persone che risiedono in un Paese terzo.
-174. Irlanda – Polonia
-Senza oggetto.
-175. Irlanda – Portogallo
-Senza oggetto.
-
-139
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-176. Irlanda – Slovenia
-Senza oggetto.
-177. Irlanda – Slovacchia
-Senza oggetto.
-178. Irlanda – Finlandia
-Senza oggetto.
-179. Irlanda – Svezia
-Senza oggetto.
-180. Irlanda – Regno Unito
-Nulla.
-181. Italia – Cipro
-Senza oggetto.
-182. Italia – Lettonia
-Senza oggetto.
-183. Italia – Lituania
-Senza oggetto.
-184. Italia – Lussemburgo
-Nulla.
-185. Italia – Ungheria
-Senza oggetto.
-186. Italia – Malta
-Senza oggetto.
-187. Italia – Paesi Bassi
-Nulla.
-188. Italia – Austria
-a)
-
-Articolo 5 paragrafo 3 e articolo 9 paragrafo 2 della convenzione sulla
-sicurezza sociale del 21 gennaio 1981.
-
-b)
-
-Articolo 4 di detta convenzione e paragrafo 2 del protocollo finale di detta
-convenzione per quanto concerne le persone che risiedono in un Paese terzo.
-
-189. Italia – Polonia
-Senza oggetto.
-140
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-190. Italia – Portogallo
-Senza oggetto.
-191. Italia – Slovenia
-a)
-
-Accordo sul regolamento delle obbligazioni reciproche in materia di assicurazioni sociali, con riferimento al punto 7 dell’allegato XIV del trattato di
-pace (concluso con scambio di note del 5 febbraio 1959).
-
-b)
-
-Articolo 45, paragrafo 3 della Convenzione in materia di sicurezza sociale
-del 7 luglio 1997 relativa alla zona B dell’ex territorio libero di Trieste.
-
-192. Italia – Slovacchia
-Senza oggetto.
-193. Italia – Finlandia
-Senza oggetto.
-194. Italia – Svezia
-Articolo 20 della convenzione sulla sicurezza sociale del 25 settembre 1979.
-195. Italia – Regno Unito
-Nulla.
 Italia – Svizzera
 a)
+
+108
 
 L’articolo 3 seconda frase della convenzione sulla sicurezza sociale del
 14 dicembre 1962, modificata dall’accordo complementare del 18 dicembre
 1963, l’accordo aggiuntivo n. 1 del 4 luglio 1969, il protocollo aggiuntivo
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
 del 25 febbraio 1974 e l’accordo aggiuntivo n. 2 del 2 aprile 1980, per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
 un Paese terzo.
-
 b)
 
 L’articolo 9 paragrafo 1 di detta convenzione.
 
-196. Cipro – Lettonia
-Senza oggetto.
-197. Cipro – Lituania
-Senza oggetto.
-198. Cipro – Lussemburgo
-Senza oggetto.
-199. Cipro – Ungheria
-Senza oggetto.
-
-141
-
-0.831.109.268.1
-200. Cipro – Malta
-Senza oggetto.
-201. Cipro – Paesi Bassi
-Senza oggetto.
-202. Cipro – Austria
-Nulla.
-203. Cipro – Polonia
-Senza oggetto.
-204. Cipro – Portogallo
-Senza oggetto.
-205. Cipro – Slovenia
-Senza oggetto.
-206. Cipro – Slovacchia
-Nulla.
-207. Cipro – Finlandia
-Senza oggetto.
-208. Cipro – Svezia
-Senza oggetto.
-209. Cipro – Regno Unito
-Nulla.
-210. Lettonia – Lituania
-Nulla.
-211. Lettonia – Lussemburgo
-Senza oggetto.
-212. Lettonia – Ungheria
-Senza oggetto.
-213. Lettonia – Malta
-Senza oggetto.
-214. Lettonia – Paesi Bassi
-Senza oggetto.
-142
-
-Sicurezza sociale
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-215. Lettonia – Austria
-Senza oggetto.
-216. Lettonia – Polonia
-Senza oggetto.
-217. Lettonia – Portogallo
-Senza oggetto.
-218. Lettonia – Slovenia
-Senza oggetto.
-219. Lettonia – Slovacchia
-Senza oggetto.
-220. Lettonia – Finlandia
-Nulla.
-221. Lettonia – Svezia
-Nulla.
-222. Lettonia – Regno unito
-Senza oggetto.
-223. Lituania – Lussemburgo
-Senza oggetto.
-224. Lituania – Ungheria
-Senza oggetto.
-225. Lituania – Malta
-Senza oggetto.
-226. Lituania – Paesi Bassi
-Senza oggetto.
-227. Lituania – Austria
-Senza oggetto.
-228. Lituania – Polonia
-Senza oggetto.
-
-143
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-229. Lituania – Portogallo
-Senza oggetto.
-230. Lituania – Slovenia
-Senza oggetto.
-231. Lituania – Slovacchia
-Senza oggetto.
-232. Lituania – Finlandia
-Nulla.
-233. Lituania – Svezia
-Nulla.
-234. Lituania – Regno Unito
-Senza oggetto.
-235. Lussemburgo – Ungheria
-Senza oggetto.
-236. Lussemburgo – Malta
-Senza oggetto.
-237. Lussemburgo – Paesi Bassi
-Nulla.
-238. Lussemburgo – Austria
-a)
-
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del
-21 dicembre 1971 modificata dalle convenzioni complementari n. 1 del
-16 maggio 1973 e n. 2 del 9 ottobre 1978.
-
-b)
-
-Articolo 3 paragrafo 2 di detta convenzione per quanto concerne le persone
-che risiedono in un Paese terzo.
-
-c)
-
-Punto III del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-239. Lussemburgo – Polonia
-Nulla.
-240. Lussemburgo – Portogallo
-L’articolo 3 paragrafo 2 della convenzione del 12 febbraio 1965.
-241. Lussemburgo – Slovenia
-Nulla.
-144
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-242. Lussemburgo – Slovacchia
-Senza oggetto.
-243. Lussemburgo – Finlandia
-Articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 15 settembre 1988.
-244. Lussemburgo – Svezia
-Articolo 4 e articolo 29 paragrafo 1 della convenzione sulla sicurezza sociale del
-21 febbraio 1985 per quanto concerne le persone che risiedono in un Paese terzo.
-245. Lussemburgo – Regno Unito
-Nulla.
-Lussemburgo – Svizzera
-L’articolo 4 paragrafo 2 della convenzione sulla sicurezza sociale del 3 giugno 1967,
-modificata dalla convenzione complementare del 26 marzo 1976.
-246. Ungheria – Malta
-Senza oggetto.
-247. Ungheria – Paesi Bassi
-Nulla.
-248. Ungheria – Austria
-Articolo 36, paragrafo 3 della convenzione sulla sicurezza sociale del 31 marzo
-1999.
-249. Ungheria – Polonia
-Nulla.
-250. Ungheria – Portogallo
-Senza oggetto.
-251. Ungheria – Slovenia
-Articolo 31 della convenzione sulla sicurezza sociale del 7 ottobre 1957.
-252. Ungheria – Slovacchia
-Nulla.
-253. Ungheria – Finlandia
-Nulla.
-254. Ungheria – Svezia
-Nulla.
-145
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-255. Ungheria – Regno Unito
-Nulla.
-256. Malta – Paesi Bassi
-Senza oggetto.
-257. Malta – Austria
-Senza oggetto.
-258. Malta – Polonia
-Senza oggetto.
-259. Malta – Portogallo
-Senza oggetto.
-260. Malta – Slovenia
-Senza oggetto.
-261. Malta – Slovacchia
-Senza oggetto.
-262. Malta – Finlandia
-Senza oggetto.
-263. Malta – Svezia
-Senza oggetto.
-264. Malta – Regno Unito
-Nulla.
-265. Paesi Bassi – Austria
-a)
-
-Articolo 3 della convenzione sulla sicurezza sociale del 7 marzo 1974 modificata dalla convenzione complementare del 5 novembre 1980 per quanto
-concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-266. Paesi Bassi – Polonia
-Senza oggetto.
-267. Paesi Bassi – Portogallo
-L’articolo 5 paragrafo 2 della convenzione del 19 luglio 1979.
-
-146
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-268. Paesi Bassi – Slovenia
-Nulla.
-269. Paesi Bassi – Slovacchia
-Nulla.
-270. Paesi Bassi – Finlandia
-Senza oggetto.
-271. Paesi Bassi – Svezia
-Articolo 4 e articolo 24 paragrafo 3 della convenzione sulla sicurezza sociale del
-2 luglio 1976 per quanto concerne le persone che risiedono in un Paese terzo.
-272. Paesi Bassi – Regno Unito
-Nulla.
-Paesi Bassi – Svizzera
-L’articolo 4 seconda frase della convenzione sulla sicurezza sociale del 27 maggio
-1970.
-273. Austria – Polonia
-Articolo 33, paragrafo 3 della convenzione sulla sicurezza sociale del 7 settembre
-1998.
-274. Austria – Portogallo
-Nulla.
-275. Austria – Slovenia
-Articolo 37 della convenzione sulla sicurezza sociale del 10 marzo 1997.
-276. Austria – Slovacchia
-Senza oggetto.
-277. Austria – Finlandia
-a)
-
-Articolo 4 della convenzione sulla sicurezza sociale dell’11 novembre 1985
-modificata dalla convenzione complementare del 9 marzo 1993 per quanto
-concerne le persone che risiedono in un Paese terzo.
-
-b)
-
-Punto II del protocollo finale di detta convenzione per quanto concerne le
-persone che risiedono in un Paese terzo.
-
-278. Austria – Svezia
-Articolo 5 della convenzione sulla sicurezza sociale del 21 marzo 1996.
-
-147
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-279. Austria – Regno Unito
-a)
-
-Articolo 3 della convenzione sulla sicurezza sociale del 22 luglio 1980
-modificata dalle convenzioni complementari n. 1 del 9 dicembre 1985 e n. 2
-del 13 ottobre 1992 per quanto concerne le persone che risiedono in un
-Paese terzo.
-
-b)
-
-Protocollo riguardante le prestazioni in natura annesso a detta convenzione,
-ad eccezione dell’articolo 2 paragrafo 3 relativamente alle persone che non
-possono invocare le prestazioni di cui al titolo III capitolo 1 del regolamento.
-
-Austria – Svizzera
-L’articolo 4 della convenzione sulla sicurezza sociale del 15 novembre 1967, modificata dalle convenzioni completive n. 1 del 17 maggio 1973, n. 2 del 30 novembre
-1977, n. 3 del 14 dicembre 1987 e n. 4 dell’11 dicembre 1996, per quanto concerne
-il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
-280. Polonia – Portogallo
-Senza oggetto.
-281. Polonia – Slovenia
-Nulla.
-282. Polonia – Slovacchia
-Nulla.
-283. Polonia – Finlandia
-Senza oggetto.
-284. Polonia – Svezia
-Nulla.
-285. Polonia – Regno Unito
-Nulla.
-286. Portogallo – Slovenia
-Senza oggetto.
-287. Portogallo – Slovacchia
-Senza oggetto.
-288. Portogallo – Finlandia
-Senza oggetto.
-289. Portogallo – Svezia
-Articolo 6 della convenzione sulla sicurezza sociale del 25 ottobre 1978.
-148
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-290. Portogallo – Regno unito
-L’articolo 2 paragrafo 1 del protocollo relativo al trattamento medico del 15 novembre 1978.
-Portogallo – Svizzera
-L’articolo 3 seconda frase della convenzione sulla sicurezza sociale dell’11 settembre 1975, modificata dall’accordo aggiuntivo dell’11 maggio 1994 per quanto
-concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese
-terzo.
-291. Slovenia – Slovacchia
-Nulla.
-292. Slovenia – Finlandia
-Senza oggetto.
-293. Slovenia – Svezia
-Nulla.
-294. Slovenia – Regno Unito
-Nulla.
-295. Slovacchia – Finlandia
-Senza oggetto.
-296. Slovacchia – Svezia
-Senza oggetto.
-297. Slovacchia – Regno Unito
-Nulla.
-298. Finlandia – Svezia
-Nulla.
-299. Finlandia – Regno Unito
-Nulla.
-Finlandia – Svizzera
-L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 28 giugno
-1985.
-300. Svezia – Regno Unito
-Articolo 4 paragrafo 3 della convenzione sulla sicurezza sociale del 29 giugno 1987.
-
-149
-
-0.831.109.268.1
-
-Sicurezza sociale
-
-Svezia – Svizzera
-L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 20 ottobre
-1978.
-Repubblica Ceca – Svizzera
-Nulla
-Estonia – Svizzera
-Nessuna convenzione
 Cipro – Svizzera
 Nulla
 Lettonia – Svizzera
 Nessuna convenzione
 Lituania – Svizzera
 Nessuna convenzione
+Lussemburgo – Svizzera
+L’articolo 4 paragrafo 2 della convenzione sulla sicurezza sociale del 3 giugno 1967,
+modificata dalla convenzione complementare del 26 marzo 1976.
 Ungheria – Svizzera
 Nulla
 Malta – Svizzera
 Nessuna convenzione
-Polonia – Svizzera
+Paesi Bassi – Svizzera
+L’articolo 4 seconda frase della convenzione sulla sicurezza sociale del 27 maggio
+1970.
+Austria – Svizzera
+L’articolo 4 della convenzione sulla sicurezza sociale del 15 novembre 1967, modificata dalle convenzioni completive n. 1 del 17 maggio 1973, n. 2 del 30 novembre
+1977, n. 3 del 14 dicembre 1987 e n. 4 dell’11 dicembre 1996, per quanto concerne
+il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
+Pologna – Svizzera
 Nessuna convenzione
-Slovenia – Svizzera
+Portogallo – Svizzera
+L’articolo 3 seconda frase della convenzione sulla sicurezza sociale dell’11 settembre 1975, modificata dall’accordo aggiuntivo dell’11 maggio 1994 per quanto
+concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese
+terzo.
+
+109
+
+0.831.109.268.1
+
+Sicurezza sociale
+
+Romania – Svizzera
+Nessuna convenzione
+Slovenia - Svizzera
 Nulla
-Slovacchia – Svizzera
+Slovacchia - Svizzera
 Nulla
+Finlandia – Svizzera
+L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 28 giugno
+1985.
+Svezia – Svizzera
+L’articolo 5 paragrafo 2 della convenzione sulla sicurezza sociale del 20 ottobre
+1978.
 Regno Unito – Svizzera
 L’articolo 3 paragrafi 1 e 2 della convenzione sulla sicurezza sociale del 21 febbraio
 1968 per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un Paese terzo.
 
-150
+110
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 0.831.109.268.1
 
@@ -7559,13 +5804,18 @@ La legislazione concernente l’invalidità nel regime di sicurezza sociale
 d’oltremare e il regime di invalidità degli ex impiegati del Congo Belga e del
 Ruanda – Urundi.
 
-B. Repubblica Ceca
+B. Bulgaria
 Nulla.
-C. Danimarca
+C.Repubblica Ceca
 Nulla.
-D. Germania
+D. Danimarca
 Nulla.
-E. Estonia
+E. Germania
+Nulla.
+F. Estonia
+
+41
+
 a)
 
 Pensioni di invalidità concesse anteriormente al 1° aprile 2000 in base alla
@@ -7573,33 +5823,40 @@ legge sugli assegni statali e mantenute dalla legge sull’assicurazione pension
 
 b)
 
-Pensioni nazionali concesse per invalidità a norma della legge sull’assicurazione pensionistica statale.
+Pensioni nazionali concesse per invalidità
+sull’assicurazione pensionistica statale.
 
 c)
 
 Pensioni di invalidità concesse in base alle leggi sul servizio delle forze di
 difesa, sul servizio di polizia, sull’Ufficio del pubblico ministero, sullo status
-dei giudici, sui salari, le pensioni e altre garanzie sociali dei membri del Riigikogu e sulle prestazioni ufficiali per il Presidente della Repubblica.
 
-F. Grecia
-La legislazione relativa al regime di assicurazione agricola.
-41
+a
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
+norma
 
-151
+della
+
+legge
+
+Aggiornato dai Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e del 27 mag. 2008
+relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera circolazione
+delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
+
+111
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-G. Spagna
+dei giudici, sui salari, le pensioni e altre garanzie sociali dei membri del Riigikogu e sulle prestazioni ufficiali per il Presidente della Repubblica.
+G. Grecia
+La legislazione relativa al regime di assicurazione agricola.
+H. Spagna
 La legislazione sull’assicurazione contro l’invalidità del regime generale e dei
 regimi speciali, eccettuati i regimi speciali per i dipendenti pubblici, del personale
 militare e del personale dell’amministrazione giudiziaria.
-H. Francia
+I. Francia
 1.
 
 Lavoratori subordinati
@@ -7612,24 +5869,32 @@ Lavoratori autonomi
 La legislazione relativa all’assicurazione contro l’invalidità dei lavoratori
 agricoli autonomi.
 
-I. Irlanda
+J. Irlanda
 La parte II capitolo 15 della legge codificata del 1993 sulla sicurezza sociale e i
 servizi sociali [Social Welfare (Consolidation) Act 1993].
-J. Italia
+K. Italia
 Nulla.
-K. Cipro
+L. Cipro
 Nulla.
-L. Lettonia
+M. Lettonia
 Articolo 16, paragrafi 1 e 2 della legge sulle pensioni statali del 1° gennaio 1996.
-M. Lituania
+N. Lituania
 Nulla.
-N. Lussemburgo
+O. Lussemburgo
 Nulla.
-O. Ungheria
+P. Ungheria
 Nulla.
-P. Malta
+Q. Malta
 Nulla.
-Q. Paesi Bassi
+
+112
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+R. Paesi Bassi
 a)
 
 La legge del 18 febbraio 1966 sull’assicurazione contro l’invalidità, con le
@@ -7640,29 +5905,24 @@ b)
 Legge del 24 aprile 1997 sull’assicurazione di incapacità di lavoro degli
 autonomi (WAZ), come modificata.
 
-152
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-R. Austria
+S. Austria
 Nulla.
-S. Polonia
+T. Polonia
 Nulla.
-T. Portogallo
+U. Portogallo
 Nulla.
-U. Slovenia
+V. Romania
 Nulla.
-V. Slovacchia
+W. Slovenia
 Nulla.
-W. Finlandia
+X. Slovacchia
+Nulla.
+Y. Finlandia
 Pensioni nazionali ai minorati dalla nascita o dall’infanzia (legge nazionale sulle
 pensioni 547/93).
-X. Svezia
+Z. Svezia
 Nulla.
-Y. Regno Unito
+AA. Regno Unito
 a)
 
 Gran Bretagna
@@ -7679,38 +5939,39 @@ Articoli 15 e 36 della legge sulla sicurezza sociale nell’Irlanda del Nord del
 Articoli 16, 17 e 18 del regolamento sulle pensioni di sicurezza sociale
 nell’Irlanda del Nord del 1975 [Social Security Pensions (Northern Ireland)
 Order 1975].
-
-Svizzera
-Senza oggetto.
-
-153
+113
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+Svizzera
+Senza oggetto.
+
 B. Regimi speciali per lavoratori autonomi ai sensi dell’articolo 38
 paragrafo 3 e dell’articolo 45 paragrafo 3 del regolamento
 A. Belgio
 Nulla.
-B. Repubblica Ceca
+B. Bulgaria
 Nulla.
-C. Danimarca
+C. Repubblica Ceca
 Nulla.
-D. Germania
+D. Danimarca
+Nulla.
+E. Germania
 Assicurazione vecchiaia degli agricoltori (Alterssicherung für Landwirte).
-E. Estonia
+F. Estonia
 Nulla.
-F. Grecia
+G. Grecia
 Nulla.
-G. Spagna
+H. Spagna
 Regime di anticipazione dell’età di pensionamento per la gente di mare autonoma
 che esercita le attività di cui al regio decreto n. 2309 del 23 luglio 1970.
-H. Francia
+I. Francia
 Nulla.
-I. Irlanda
+J. Irlanda
 Nulla.
-J. Italia
+K. Italia
 Regimi di assicurazione pensioni per:
 –
 
@@ -7723,6 +5984,11 @@ farmacisti,
 –
 
 veterinari,
+
+114
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
 
 –
 
@@ -7748,11 +6014,6 @@ dottori commercialisti,
 
 ragionieri e periti commerciali,
 
-154
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
 –
 
 consulenti del lavoro,
@@ -7767,42 +6028,44 @@ spedizionieri doganali.
 
 0.831.109.268.1
 
-K. Cipro
+L. Cipro
 Nulla.
-L. Lettonia
+M. Lettonia
 Nulla.
-M. Lituania
+N. Lituania
 Nulla.
-N. Lussemburgo
+O. Lussemburgo
 Nulla.
-O. Ungheria
+P. Ungheria
 Nulla.
-P. Malta
+Q. Malta
 Nulla.
-Q. Paesi Bassi
+R. Paesi Bassi
 Nulla.
-R. Austria
+S. Austria
 Nulla.
-S. Polonia
+T. Polonia
 Nulla.
-T. Portogallo
-Nulla.
-U. Slovenia
-Nulla.
-V. Slovacchia
-Nulla.
-W. Finlandia
+U. Portogallo
 Nulla.
 
-155
+115
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-X. Svezia
+V. Romania
 Nulla.
-Y. Regno Unito
+W. Slovenia
+Nulla.
+X. Slovacchia
+Nulla.
+Y. Finlandia
+Nulla.
+Z. Svezia
+Nulla.
+AA. Regno Unito
 Nulla.
 Svizzera
 Senza oggetto.
@@ -7812,77 +6075,84 @@ in cui si può rinunciare al calcolo delle prestazioni conformemente
 all’articolo 46 paragrafo 2 del regolamento
 A. Belgio
 Nulla.
-B. Repubblica Ceca
+B. Bulgaria
+Tutte le richieste di pensioni per periodi assicurativi e di pensioni di vecchiaia e di
+invalidità a motivo di malattia generale, e di pensioni di reversibilità derivanti dalle
+summenzionate pensioni.
+C.Repubblica Ceca
 Pensioni di invalidità (totale o parziale) e di reversibilità (vedova/o e orfani).
-C. Danimarca
+D. Danimarca
 Tutte le domande di pensione contemplate dalla legge relativa alle pensioni sociali,
 eccetto le pensioni menzionate nell’allegato IV parte D.
-D. Germania
+E. Germania
 Nulla.
-E. Estonia
+
+116
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+F. Estonia
 Nulla.
-F. Grecia
+G. Grecia
 Nulla.
-G. Spagna
+H. Spagna
 Nulla.
-H. Francia
+I. Francia
 Tutte le richieste di prestazioni pensionistiche o pensioni di reversibilità basate su
 regimi pensionistici integrativi per i dipendenti, ad eccezione delle domande di
 pensione di vecchiaia o di reversibilità del regime complementare del personale
 navigante professionale dell’aeronautica civile.
-I. Irlanda
+J. Irlanda
 Tutte le domande di pensione di anzianità, di pensione di vecchiaia (contributiva), di
 pensione di vedova (contributiva) e di pensione di vedovo (contributiva).
-156
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-J. Italia
+K. Italia
 Tutte le domande di pensione di invalidità, di anzianità e per superstiti dei lavoratori
 subordinati, nonché delle seguenti categorie di lavoratori autonomi: coltivatori
 diretti, mezzadri, fattori, artigiani e commercianti.
-K. Cipro
+L. Cipro
 Tutte le richieste di pensioni di vecchiaia, invalidità e vedovili.
-L. Lettonia
+M. Lettonia
 Nulla.
-M. Lituania
+N. Lituania
 Nulla.
-N. Lussemburgo
+O. Lussemburgo
 Nulla.
-O. Ungheria
+P. Ungheria
 Richieste di pensioni di vecchiaia e invalidità per le quali il richiedente ha accumulato almeno 20 anni di contributi in Ungheria. Richieste di prestazioni ai superstiti nei
 casi in cui il deceduto aveva ottenuto una pensione completa esclusivamente in base
 alla legislazione ungherese.
-P. Malta
+Q. Malta
 Nulla.
-Q. Paesi Bassi
-Tutte le domande di pensione di vecchiaia ai sensi della legge del 31 maggio 1956
-relativa all’assicurazione vecchiaia generalizzata, con le successive modifiche.
-R. Austria
-Nulla.
-S. Polonia
-Tutte le richieste di pensioni di vecchiaia, invalidità e reversibilità.
-T. Portogallo
-Tutte le domande di pensione di invalidità, di vecchiaia e pensione di vedova.
-U. Slovenia
-Nulla.
-V. Slovacchia
-Nulla.
-157
+117
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-W. Finlandia
+R. Paesi Bassi
+Tutte le domande di pensione di vecchiaia ai sensi della legge del 31 maggio 1956
+relativa all’assicurazione vecchiaia generalizzata, con le successive modifiche.
+S. Austria
 Nulla.
-X. Svezia
+T. Polonia
+Tutte le richieste di pensioni di vecchiaia, invalidità e reversibilità.
+U. Portogallo
+Tutte le domande di pensione di invalidità, di vecchiaia e pensione di vedova.
+V. Romania
+Nulla.
+W. Slovenia
+Nulla.
+X. Slovacchia
+Nulla.
+Y. Finlandia
+Nulla.
+Z. Svezia
 Tutte le domande di pensione di vecchiaia di base e complementari, eccetto le
 pensioni menzionate nell’allegato IV parte D.
-Y. Regno Unito
+AA. Regno Unito
 Tutte le domande di pensione di anzianità e di vedova presentate in applicazione
 delle disposizioni di cui al titolo III capitolo 3 del regolamento, ad eccezione di
 quelle per le quali:
@@ -7898,9 +6168,17 @@ Unito;
 b)
 
 i periodi di assicurazione maturati sotto la legislazione vigente nel Regno
-Unito per i periodi anteriori al 5 luglio 1948 sarebbero presi in considerazione a norma dell’articolo 46 paragrafo 2 del regolamento mediante l’applicazione di periodi di assicurazione, di occupazione o di residenza sotto la
-legislazione di un altro Stato membro.
+Unito per i periodi anteriori al 5 luglio 1948 sarebbero presi in considerazione a norma dell’articolo 46 paragrafo 2 del regolamento mediante l’appli-
 
+118
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE n. 1408/71
+
+0.831.109.268.1
+
+cazione di periodi di assicurazione, di occupazione o di residenza sotto la
+legislazione di un altro Stato membro.
 Svizzera
 Tutte le domande di rendite di vecchiaia, superstiti e invalidità del regime di base
 nonché di rendite di vecchiaia del regime di previdenza professionale.
@@ -7923,19 +6201,11 @@ al 1° ottobre 1989;
 c)
 
 le pensioni nazionali estoni concesse in base alla legge sull’assicurazione
-pensionistica statale, le pensioni di vecchiaia concesse in base alle leggi sull’audit nazionale, sul servizio di polizia e sull’Ufficio del pubblico ministero
-e le pensioni di vecchiaia e di reversibilità concesse in base alle leggi sul
+pensionistica statale, le pensioni di vecchiaia concesse in base alle leggi
+sull’audit nazionale, sul servizio di polizia e sull’Ufficio del pubblico ministero e le pensioni di vecchiaia e di reversibilità concesse in base alle leggi
+sul Cancelliere legale, sul servizio delle forze di difesa, sullo status dei giudici, sui salari, le pensioni e altre garanzie sociali dei membri del Riigikogu
+e sulle prestazioni ufficiali per il Presidente della Repubblica;
 
-158
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Regolamento CEE n. 1408/71
-
-0.831.109.268.1
-
-Cancelliere legale, sul servizio delle forze di difesa, sullo status dei giudici,
-sui salari, le pensioni e altre garanzie sociali dei membri del Riigikogu e
-sulle prestazioni ufficiali per il Presidente della Repubblica;
 d)
 
 l’assegno in caso di morte e le pensioni di reversibilità erogati in Spagna
@@ -7965,9 +6235,14 @@ legge nazionale sulle pensioni (547/93), e l’importo integrativo della pension
 i)
 
 la pensione base svedese completa assegnata conformemente alla legislazione sulle pensioni base applicata anteriormente al 1° gennaio 1993 e la
+119
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 pensione base completa assegnata conformemente alle norme transitorie
 della legislazione applicata a decorrere da tale data.
-
 2. Prestazioni di cui all’articolo 46ter, paragrafo 2, lettera b) del regolamento, il cui
 importo è determinato in base a un periodo fittizio considerato compiuto tra la data
 in cui si è verificato il rischio e una data ulteriore:
@@ -8009,17 +6284,15 @@ h)
 le pensioni da lavoro finlandesi per le quali si tiene conto dei periodi futuri
 conformemente alla legislazione nazionale;
 
-159
-
-0.831.109.268.1
 i)
-
-Sicurezza sociale
 
 le pensioni di invalidità e di reversibilità svedesi per le quali si tiene conto di
 un periodo assicurativo fittizio e le pensioni di vecchiaia svedesi per le quali
-si tiene conto di un periodo fittizio già acquisito.
+si tiene conto di un periodo fittizio già acquisito;
 
+(j) Le rendite svizzere di superstiti e d’invalidità secondo la legge federale sulla
+previdenza professionale, vecchiaia, superstiti e invalidità del 25 giugno
+198242.
 3. Accordi di cui all’articolo 46ter, paragrafo 2, lettera b), punto i) del regolamento,
 conclusi per evitare di prendere in considerazione due o più volte il medesimo
 periodo fittizio:
@@ -8029,9 +6302,13 @@ Convenzione nordica del 15 giugno 1992 sulla sicurezza sociale;
 
 b)
 
-Accordo sulla sicurezza sociale, del 28 aprile 1997, tra la Repubblica federale di Germania e la Finlandia.»;
+Accordo sulla sicurezza sociale, del 28 aprile 1997, tra la Repubblica federale di Germania e la Finlandia.
 
-160
+42
+
+120
+
+RS 831.40
 
 1. Regime generale
 – III gruppo (assistenza terza persona)
@@ -8048,7 +6325,7 @@ Accordo sulla sicurezza sociale, del 28 aprile 1997, tra la Repubblica federale 
 
 Francia
 
-161
+121
 
 Regimi applicati dalle istituzioni degli Stati membri
 che hanno preso la decisione che riconosce lo stato
@@ -8059,6 +6336,8 @@ Stato membro
 Belgio
 
 (Articolo 40, paragrafo 4 del regolamento)
+
+Regime miniere
 
 Concordanza
 
@@ -8073,8 +6352,6 @@ Concordanza
 Non concordanza
 
 Invalidità generale
-
-Regime miniere
 
 Concordanza
 
@@ -8103,7 +6380,7 @@ Regimi applicabili dalle istituzioni belghe cui s’impone la decisione in caso 
 Concordanza delle condizioni relative allo stato d’invalidità fra le legislazioni degli stati membri
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 Non concordanza
 Non concordanza
@@ -8114,7 +6391,8 @@ Non concordanza
 
 OSSOM
 
-Allegato V (15)
+Allegato V
+(15)
 
 0.831.109.268.1
 
@@ -8189,7 +6467,7 @@ Regime gente di mare
 
 Regimi applicabili dalle istituzioni belghe cui s’impone la decisione in caso di concordanza
 
-162
+122
 
 Non concordanza
 
@@ -8204,7 +6482,7 @@ OSSOM
 
 0.831.109.268.1
 
-163
+123
 
 Italia
 
@@ -8216,17 +6494,18 @@ III gruppo Invalidità
 (assistenza 2/3
 terza
 persona)
+
 Invalidità
 totale
 
 Assistenza Invalidità Assistenza Invalidità Invalidità Invalidità Assistenza
-professio – generale 2/3 professio – terza
 terza
 generale 2/3 terza
+professio – generale 2/3 professio – terza
 persona
+nale totale persona
 persona
 nale
-nale totale persona
 
 Regime gente di mare
 
@@ -8437,7 +6716,7 @@ invalidità
 Francia
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 *
 **
@@ -8459,9 +6738,9 @@ terza
 generale 2/3 terza
 professio – generale 2/3 professio – terza
 persona
+nale totale persona
 persona
 nale
-nale totale persona
 
 Regime gente di mare
 
@@ -8532,7 +6811,7 @@ Non
 concor –
 danza
 
-164
+124
 
 Non
 concor –
@@ -8585,9 +6864,9 @@ I gruppo
 Stato membro Regimi applicabili dalle
 Regimi applicati dalle istituzioni francesi cui s’impone la decisione in caso di concordanza
 istituzioni degli Stati membri
-che hanno preso la decisione Regime generale
 Regime agricolo
 Regime miniere
+che hanno preso la decisione Regime generale
 che riconosce lo stato di
 invalidità
 
@@ -8620,7 +6899,7 @@ Belgio
 
 Francia
 
-165
+125
 
 Regimi applicabili dalle istituzioni degli Stati membri che
 hanno preso la decisione che riconosce lo stato di’nvalidità
@@ -8630,7 +6909,7 @@ Stato membro
 Italia
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 Concordanza
 
@@ -8692,7 +6971,7 @@ Regimi applicati dalle istituzioni italiane cui s’impone la decisione in caso 
 
 Sicurezza sociale
 
-Allegato VI42
+Allegato VI43
 
 Modalità particolari d’applicazione delle legislazioni
 di taluni Stati membri
@@ -8731,17 +7010,16 @@ assicurazione vecchiaia compiuti sotto la legislazione belga anteriormente al
 soltanto dei periodi durante i quali il lavoratore subordinato o autonomo era inabile
 al lavoro ai sensi della legislazione belga.
 
-42
+43
 
-166
+126
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e la Dec.
-n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera il
-6 lug. 2006 (RU 2008 4273).
+Aggiornato dal Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219), dalla Dec. n. 1/2006
+del Comitato misto UE-Svizzera del 6 lug. 2006 (RU 2008 4273) e dal Prot. del 27 mag.
+2008 relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera circolazione delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
@@ -8781,7 +7059,7 @@ a)
 conformemente alle disposizioni previste dalla legge del 9 agosto 1963 che
 istituisce e organizza un regime di assicurazione obbligatoria malattia e invalidità, se l’interessato, al momento in cui è prodotta l’incapacità di lavoro,
 era assicurato per questo rischio in forza della legislazione di un altro Stato
-167
+127
 
 0.831.109.268.1
 
@@ -8799,9 +7077,11 @@ l’incapacità di lavoro, era un lavoratore autonomo ai sensi dell’articolo 1
 12. L’evento dannoso di cui all’articolo 1 della legge del 9 marzo 1953 recante
 alcune modifiche delle pensioni militari e che prevede assistenza medica e prescrizioni gratuite ai militari colpiti da invalidità in tempo di pace costituisce un infortunio sul lavoro o una malattia professionale in base al capitolo 4 del titolo III del
 regolamento.
-B. Repubblica Ceca
+B. Bulgaria
 Nulla.
-C. Danimarca
+C. Repubblica Ceca
+Nulla.
+D. Danimarca
 1. ...
 2. Le persone che, ai sensi del titolo III capitolo 1 del regolamento, hanno diritto a
 prestazioni in natura in caso di soggiorno o di residenza in Danimarca, hanno diritto
@@ -8830,19 +7110,19 @@ Per il calcolo della pensione, i periodi di attività subordinata o autonoma
 compiuti in Danimarca anteriormente al 1° gennaio 1984 da un lavoratore
 subordinato o autonomo che non sia un lavoratore frontaliero o stagionale
 saranno considerati come periodi di residenza compiuti in Danimarca dal
+
+128
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 coniuge superstite, purché durante questi periodi quest’ultimo sia stato unito
 in matrimonio con il lavoratore subordinato autonomo senza separazione di
 corpo o di fatto a seguito di disaccordi e purché durante questi periodi il
 coniuge abbia risieduto nel territorio di un altro Stato membro.
-
-168
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
 d)
-
-0.831.109.268.1
 
 I periodi da prendere in considerazione in virtù delle lettere b) e c) non
 saranno tuttavia considerati qualora essi coincidano con i periodi prese in
@@ -8884,15 +7164,15 @@ legislazione, e
 b)
 
 si presume che, durante i periodi così presi in considerazione, un lavoratore
-autonomo o un lavoratore subordinato (se, nel caso di quest’ultimo, la retribuzione non si presta a fungere da base per il calcolo delle indennità giornaliere) abbia ricevuto una retribuzione o un salario medio di importo pari a
-quello adottato come base per il calcolo delle indennità giornaliere nel corso
-dei periodi compiuti sotto la legislazione danese durante i periodi di riferimento.
-169
+autonomo o un lavoratore subordinato (se, nel caso di quest’ultimo, la retribuzione non si presta a fungere da base per il calcolo delle indennità giorna129
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+liere) abbia ricevuto una retribuzione o un salario medio di importo pari a
+quello adottato come base per il calcolo delle indennità giornaliere nel corso
+dei periodi compiuti sotto la legislazione danese durante i periodi di riferimento.
 7. L’articolo 46bis paragrafo 3 lettera d) e l’articolo 46quater paragrafi 1 e 3 del regolamento e l’articolo 7 paragrafo 1 del regolamento di applicazione non si applicano
 alle pensioni liquidate nel quadro della legislazione danese.
 8. Ai fini dell’applicazione dell’articolo 67 del regolamento, le prestazioni di disoccupazione dei lavoratori autonomi assicurati in Danimarca vengono calcolate secondo la legislazione danese.
@@ -8917,7 +7197,7 @@ natura concesse in Danimarca, nella misura in cui le prestazioni in natura sono
 coperte dal regime speciale in questione e/o dal regime assicurativo individuale
 complementare. La presente disposizione si applica anche al coniuge e ai figli di età
 inferiore ai 18 anni di tale persona.
-D. Germania
+E. Germania
 1. L’articolo 10 del regolamento non pregiudica le disposizioni a norma delle quali
 gli infortuni (e malattie professionali) sopravvenuti fuori del territorio della Repubblica federale di Germania, nonché i periodi maturati fuori da tale territorio, non
 danno luogo o danno luogo soltanto a determinate condizioni al pagamento di
@@ -8938,14 +7218,14 @@ Per la presa in considerazione dei periodi tedeschi di sostituzione (Ersatzzeite
 
 3. Qualora l’applicazione del presente regolamento o dei regolamenti successivi in
 materia di sicurezza sociale comporti oneri eccezionali per talune istituzioni di
-assicurazione malattia, tali oneri possono essere totalmente o parzialmente compensati. L’organo di collegamento tedesco «assicurazione malattia – stranieri (Krankenversicherung – Ausland), Bonn» decide in merito a tale compensazione di comune accordo con le altre federazioni centrali di casse malattia. Le risorse necessarie
-170
+130
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
+assicurazione malattia, tali oneri possono essere totalmente o parzialmente compensati. L’organo di collegamento tedesco «assicurazione malattia – stranieri (Krankenversicherung – Ausland), Bonn» decide in merito a tale compensazione di comune accordo con le altre federazioni centrali di casse malattia. Le risorse necessarie
 all’attuazione della compensazione sono suddivise fra l’insieme delle istituzioni di
 assicurazione malattia, proporzionalmente al numero medio dei membri nel corso
 dell’anno precedente.
@@ -8986,16 +7266,15 @@ propria condizione di disoccupato, l’interessato abbia esercitato, a titolo pr
 un’attività autonoma per almeno un anno nel territorio della Repubblica federale di
 Germania e che non l’abbia abbandonata soltanto a titolo temporaneo.
 11. I periodi assicurativi compiuti sotto la legislazione di un altro Stato membro, a
-titolo di un regime speciale di assicurazione per vecchiaia di coltivatori diretti ovvero, in mancanza, in tale veste, a titolo del regime generale, vengono computati per
-soddisfare la condizione di durata di assicurazione prescritta per il versamento di
-contributi ai sensi dell’articolo 27 della legge sull’assicurazione per vecchiaia di
-
-171
+titolo di un regime speciale di assicurazione per vecchiaia di coltivatori diretti ovve131
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+ro, in mancanza, in tale veste, a titolo del regime generale, vengono computati per
+soddisfare la condizione di durata di assicurazione prescritta per il versamento di
+contributi ai sensi dell’articolo 27 della legge sull’assicurazione per vecchiaia di
 coltivatori diretti (Gesetz über die Alterssicherung der Landwirte – GAL) a condizione che:
 a)
 
@@ -9038,16 +7317,16 @@ far valere il suo diritto entro sei mesi civili a decorrere dalla data in cui ha
 essere soggetto all’assicurazione obbligatoria. L’articolo 210 paragrafo 6 del libro
 VI del codice sociale si applica soltanto per quanto riguarda i periodi durante i quali
 i contributi obbligatori al regime di assicurazione pensioni sono stati versati in
-aggiunta ai contributi al regime speciale greco per funzionari pubblici e per quanto
-riguarda i periodi di imputazione immediatamente successive ai periodi durante i
-quali tali contributi obbligatori sono stati versati.
-172
+132
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
+aggiunta ai contributi al regime speciale greco per funzionari pubblici e per quanto
+riguarda i periodi di imputazione immediatamente successive ai periodi durante i
+quali tali contributi obbligatori sono stati versati.
 16. ...
 17. Per l’erogazione delle prestazioni alle persone che necessitano di cure intensive,
 di cui agli articoli 53 e seguenti del volume V del codice di sicurezza sociale (SGB
@@ -9082,21 +7361,21 @@ autorità dello Stato membro di residenza che non desidera avvalersi dei diritti
 nazionale del suo Stato membro di residenza. Se del caso, ciò è possibile
 facendo riferimento all’articolo 17bis del regolamento.
 
-22. Nonostante le disposizioni del punto 21, per quanto riguarda le prestazioni in
-natura, si considera che le disposizioni dell’articolo 27 del regolamento si applichino
-a chiunque abbia diritto sia ad una pensione a norma del Beamteversorgungsrecht
-sia ad una pensione a norma della legislazione di un altro Stato membro.
-173
+133
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+22. Nonostante le disposizioni del punto 21, per quanto riguarda le prestazioni in
+natura, si considera che le disposizioni dell’articolo 27 del regolamento si applichino
+a chiunque abbia diritto sia ad una pensione a norma del Beamteversorgungsrecht
+sia ad una pensione a norma della legislazione di un altro Stato membro.
 23. Il capitolo 4 non si applica alle persone aventi diritto alle prestazioni in natura
 contemplate dall’assicurazione infortuni prevista per i dipendenti pubblici e il personale assimilato.
-E. Estonia
+F. Estonia
 Nulla.
-F. Grecia
+G. Grecia
 1. ...
 2. La legge n. 1469/84 concernente l’affiliazione facoltativa al regime pensionistico
 dei cittadini greci e di quelli stranieri di origine greca si applica ai cittadini di altri
@@ -9132,17 +7411,17 @@ obbligatoria per vecchiaia effettuati presso istituzioni greche di assicurazione
 di base, tali disposizioni si applicano anche in ordine a periodi di assicurazione
 obbligatoria per il settore pensioni effettuati in base alla legislazione di ogni altro
 Stato membro competente per il campo di applicazione materiale del presente regolamento.
-6. Il lavoratore che sia soggetto all’assicurazione obbligatoria di un altro Stato
-membro fino al 31 dicembre 1992 e diventi soggetto per la prima volta dopo il
-1° gennaio 1993 all’assicurazione obbligatoria greca (regime legale di base) è considerato come «ex assicurato» a norma delle disposizioni della legge 2084/920.
 
-174
+134
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
+6. Il lavoratore che sia soggetto all’assicurazione obbligatoria di un altro Stato
+membro fino al 31 dicembre 1992 e diventi soggetto per la prima volta dopo il
+1° gennaio 1993 all’assicurazione obbligatoria greca (regime legale di base) è considerato come «ex assicurato» a norma delle disposizioni della legge 2084/920.
 7. Per quanto riguarda i dipendenti pubblici e il personale assimilato assunti entro il
 31 dicembre 1982, le disposizioni dei capitoli 2 e 3 del titolo III del regolamento si
 applicano per analogia se le persone interessate hanno compiuto periodi di assicurazione in un altro Stato membro nel quadro di un regime pensionistico speciale per i
@@ -9154,7 +7433,7 @@ dipendenti pubblici o personale assimilato, l’applicazione dell’articolo 43b
 greca (codice relativo alle pensioni civili e militari) per quanto riguarda il trasferimento di periodi di assicurazione da un regime speciale per dipendenti pubblici al
 regime generale di assicurazione per lavoratori dipendenti, mediante il versamento
 dei contributi richiesti.
-G. Spagna
+H. Spagna
 1. Il requisito relativo all’esercizio di un’attività retribuita o meno, ovvero all’essere
 stato precedentemente iscritto a un’assicurazione obbligatoria contro lo stesso
 rischio, nel quadro di un regime destinato ai lavoratori autonomi o indipendenti dello
@@ -9180,19 +7459,20 @@ prestazione in virtù della legislazione di un altro Stato membro e per il
 medesimo rischio. Tale ultima condizione è tuttavia considerata soddisfatta
 nei casi di cui all’articolo 48 paragrafo 1.
 
-b)
-
-Ai fini dell’applicazione delle disposizioni del capitolo 3 titolo III del regolamento sono calcolati come anni di servizio compiuto per lo Stato quelli
-che mancano per il raggiungimento dell’età pensionabile o dell’età obbligatoria di cessazione del servizio di cui al punto 4 all’articolo 31 del testo
-consolidato della legge sui pensionati statali soltanto se, al momento del
-175
+135
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+b)
+
+Ai fini dell’applicazione delle disposizioni del capitolo 3 titolo III del regolamento sono calcolati come anni di servizio compiuto per lo Stato quelli
+che mancano per il raggiungimento dell’età pensionabile o dell’età obbligatoria di cessazione del servizio di cui al punto 4 all’articolo 31 del testo
+consolidato della legge sui pensionati statali soltanto se, al momento del
 verificarsi dell’evento che dà diritto alla pensione di invalidità o alla pensione per i superstiti, il beneficiario era coperto da un regime speciale spagnolo
 per i dipendenti pubblici o svolgeva un’attività coperta dallo stesso regime.
+
 4. a)
 
 In applicazione dell’articolo 47 del regolamento, il calcolo della prestazione
@@ -9232,22 +7512,23 @@ facendo riferimento all’articolo 17bis del regolamento.
 8. Nonostante le disposizioni del punto 7, per quanto riguarda le prestazioni in
 natura, si considera che le disposizioni dell’articolo 27 del regolamento si applichino
 a chiunque abbia diritto ad una pensione a titolo dei regimi speciali per i dipendenti
+
+136
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 pubblici, per il personale militare e per il personale dell’amministrazione giudiziaria,
 sia ad una pensione a norma della legislazione di un altro Stato membro.
 9. Il regime speciale spagnolo per gli studenti («Seguro Escolar») non si basa, per il
 riconoscimento del diritto alle prestazioni, sul compimento dei periodi di assicurazione, occupazione e residenza come definiti all’articolo 1 lettere r), s) e sbis) del
-176
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 regolamento. Le istituzioni spagnole non possono pertanto rilasciare i pertinenti
 certificati ai fini del cumulo dei periodi. Tuttavia, il regime speciale spagnolo per gli
 studenti si applica agli studenti che sono cittadini di altri Stati membri e studiano in
 Spagna, alle stesse condizioni degli studenti di nazionalità spagnola.
-H. Francia
+I. Francia
 1. a)
 
 L’assegno agli ex lavoratori subordinati nonché l’assegno agli ex lavoratori
@@ -9289,16 +7570,16 @@ per la stessa durata.
 
 Le condizioni che precedono valgono anche nel caso in cui si applichino a cittadini
 di altri Stati membri le disposizioni che consentono a un lavoratore dipendente
-francese che esercita la sua attività al di fuori della Francia di iscriversi volontariamente a un regime pensionistico integrativo francese per lavoratori dipendenti, sia
-direttamente, che tramite il datore di lavoro.
-4. La persona soggetta alla legislazione francese in applicazione dell’articolo
-14 paragrafo 1 o dell’articolo 14bis paragrafo 1 del regolamento ha diritto, per i
-177
+137
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+francese che esercita la sua attività al di fuori della Francia di iscriversi volontariamente a un regime pensionistico integrativo francese per lavoratori dipendenti, sia
+direttamente, che tramite il datore di lavoro.
+4. La persona soggetta alla legislazione francese in applicazione dell’articolo
+14 paragrafo 1 o dell’articolo 14bis paragrafo 1 del regolamento ha diritto, per i
 familiari che l’accompagnano nel territorio dello Stato membro nel quale effettua un
 lavoro, alle seguenti prestazioni familiari:
 a)
@@ -9339,18 +7620,20 @@ adempita, se deve essere concessa una prestazione per superstiti conformemente a
 legislazione di un altro Stato membro applicabile ai lavoratori salariati. Tuttavia,
 questa condizione è considerata soddisfatta nel caso menzionato all’articolo 48
 capoverso 1.
-9. La legislazione francese applicabile a un lavoratore dipendente o a un ex lavoratore dipendente per applicare le disposizioni del capitolo 3 del titolo III del regolamento si deve applicare sia al regime pensionistico di anzianità che al/ai regime/i
-pensionistici integrativi cui l’interessato ha aderito.
-I. Irlanda
-1. In caso di residenza o di dimora in Irlanda, i lavoratori subordinati o autonomi, i
-disoccupati, i richiedenti ed i titolari di pensione o rendita, nonché i loro familiari, di
-178
+9. La legislazione francese applicabile a un lavoratore dipendente o a un ex lavoratore dipendente per applicare le disposizioni del capitolo 3 del titolo III del regola-
+
+138
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
+mento si deve applicare sia al regime pensionistico di anzianità che al/ai regime/i
+pensionistici integrativi cui l’interessato ha aderito.
+J. Irlanda
+1. In caso di residenza o di dimora in Irlanda, i lavoratori subordinati o autonomi, i
+disoccupati, i richiedenti ed i titolari di pensione o rendita, nonché i loro familiari, di
 cui all’articolo 19 paragrafo 1, all’articolo 22 paragrafi 1 e 3, all’articolo 25 paragrafi 1 e 3, all’articolo 26 paragrafo 1 ed agli articoli 28bis, 29 e 31 del regolamento,
 beneficiano gratuitamente dell’insieme dell’assistenza sanitaria prevista dalla legislazione irlandese allorché dette prestazioni sono a carico dell’istituzione di uno
 Stato membro diverso dall’Irlanda.
@@ -9383,18 +7666,18 @@ subordinati di sesso maschile e femminile durante detto esercizio.
 soltanto dei periodi durante i quali il lavoratore subordinato o autonomo era inabile
 al lavoro ai sensi della legislazione irlandese.
 7. Per l’applicazione dell’articolo 44 paragrafo 2 si considera che il lavoratore
-subordinato ha chiesto espressamente di soprassedere alla liquidazione della pensione di vecchiaia cui avrebbe diritto ai sensi della legislazione irlandese se non è
-entrato effettivamente in pensione, quando questa condizione è richiesta per ottenere
-detta pensione.
-8. ...
-9. Un disoccupato che rientra in Irlanda dopo la scadenza del periodo di tre mesi
-durante i quali ha continuato a fruire delle prestazioni previste dalla legislazione
-179
+subordinato ha chiesto espressamente di soprassedere alla liquidazione della pensio139
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+ne di vecchiaia cui avrebbe diritto ai sensi della legislazione irlandese se non è
+entrato effettivamente in pensione, quando questa condizione è richiesta per ottenere
+detta pensione.
+8. ...
+9. Un disoccupato che rientra in Irlanda dopo la scadenza del periodo di tre mesi
+durante i quali ha continuato a fruire delle prestazioni previste dalla legislazione
 irlandese in applicazione dell’articolo 69 paragrafo 1 del regolamento ha diritto alle
 prestazioni di disoccupazione, nonostante l’articolo 69 paragrafo 2, se soddisfa alle
 condizioni previste da detta legislazione.
@@ -9414,36 +7697,35 @@ irlandese è sospeso, qualora nel corso dello stesso periodo e per lo stesso fam
 le prestazioni familiari siano dovute unicamente in virtù della legislazione del Regno
 Unito o in applicazione degli articoli 73, 74, 77, 78 o 78bis del regolamento fino a
 concorrenza dell’importo di tali prestazioni.
-J. Italia
+K. Italia
 Nulla.
-K. Cipro
+L. Cipro
 Ai fini dell’applicazione dell’articolo 18, paragrafo 1, dell’articolo 38, dell’articolo
 45, paragrafi 1, 2 e 3, dell’articolo 64, dell’articolo 67, paragrafi 1 e 2 e dell’articolo
 72 del regolamento, per ciascun periodo che inizia il 6 ottobre 1980 o dopo tale data,
 una settimana di assicurazione a norma della legislazione cipriota è determinata
 dividendo gli introiti totali assicurabili del periodo in questione per l’importo settimanale degli introiti di base assicurabili da applicare nel pertinente anno contributivo, a condizione che il numero di settimane così determinato non superi il numero di
 settimane civili nel periodo considerato.
-L. Lettonia
+M. Lettonia
 Nulla.
-M. Lituania
+N. Lituania
 Nulla.
-N. Lussemburgo
+O. Lussemburgo
 1. In deroga all’articolo 94 paragrafo 2 del regolamento, i periodi di assicurazione o
 equiparati maturati da un lavoratore subordinato o autonomo sotto la legislazione
+140
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 lussemburghese di assicurazione per la pensione di invalidità, vecchiaia o morte
 anteriormente al 1° gennaio 1946 o prima di una data anteriore stabilita da una
 convenzione bilaterale saranno presi in considerazione ai fini dell’applicazione di
 questa legislazione soltanto se l’interessato dimostra di aver maturato un periodo di
 assicurazione di sei mesi sotto il regime lussemburghese posteriormente alla data di
 cui trattasi. Nel caso in cui siano applicabili più convenzioni bilaterali, i periodi di
-
-180
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 assicurazione o equiparati sono presi in considerazione a decorrere dalla data più
 remota.
 2. Per l’attribuzione della quota fissa nelle pensioni lussemburghesi, i periodi di
@@ -9469,23 +7751,25 @@ sospese.
 7. Il riconoscimento dei periodi del regime legale lussemburghese si basa esclusivamente sui periodi maturati nel Lussemburgo.
 8. Le persone che beneficiano di assistenza malattia nel Granducato del Lussemburgo e che proseguono gli studi in un altro Stato membro sono dispensati dall’affiliazione in quanto studenti ai sensi della legislazione del Paese in cui sono svolti
 gli studi.
-O. Ungheria
+P. Ungheria
 Nulla.
-P. Malta
-Nulla.
-Q. Paesi Bassi
-1. Assicurazione spese di malattia
-a)
 
-Per quanto concerne il diritto alle prestazioni in natura ai sensi della legislazione olandese, come beneficiario delle prestazioni in natura ai fini dell’ap181
+141
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-plicazione del capitolo 1 del titolo III, si intende la persona assicurata o
+Q. Malta
+Nulla.
+R. Paesi Bassi
+1. Assicurazione spese di malattia
+a)
+
+Per quanto concerne il diritto alle prestazioni in natura ai sensi della legislazione olandese, come beneficiario delle prestazioni in natura ai fini dell’applicazione del capitolo 1 del titolo III, si intende la persona assicurata o
 coassicurata in virtù dell’assicurazione di cui alla legge olandese sulle casse
 malattia.
+
 b)
 
 ...
@@ -9522,9 +7806,15 @@ forza della legge generale sulle spese di malattia eccezionali (Algemene Wet
 Bijzondere Ziektekosten).
 
 2. Applicazione della legislazione olandese sull’assicurazione vecchiaia generalizzata (AOW)
+
+142
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
 a)
 
-182
+0.831.109.268.1
 
 La riduzione di cui all’articolo 13 paragrafo 1 dell’AOW non è applicabile
 agli anni civili, o alle parti di essi, antecedenti il 1° gennaio 1957, durante i
@@ -9532,14 +7822,9 @@ quali il titolare, che non soddisfa ai requisiti che gli consentirebbero di otte
 nei Paesi Bassi, tra il compimento del quindicesimo e quello del sessantacinquesimo anno di età, oppure durante i quali, pur risiedendo nel territorio
 di un altro Stato membro, ha svolto un lavoro subordinato nei Paesi Bassi,
 per un datore di lavoro stabilito in tale Paese.
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 In deroga all’articolo 7 dell’AOW, può ottenere detta equiparazione anche il
 titolare che abbia risieduto o lavorato nei Paesi Bassi solo prima del 1° gennaio 1957, alle condizioni precedentemente esposte.
+
 b)
 
 La riduzione di cui all’articolo 13 paragrafo 1 dell’AOW non è applicabile
@@ -9576,8 +7861,12 @@ e)
 Le disposizioni di cui alle lettere a), b), c) e d) sono applicabili esclusivamente qualora il titolare abbia risieduto durante sei anni nel territorio di uno
 o di più Stati membri dopo il compimento del cinquantanovesimo anno di
 età, e fintanto che vi risiede.
+143
 
+0.831.109.268.1
 f)
+
+Sicurezza sociale
 
 In deroga all’articolo 45 paragrafo 1 dell’AOW e all’articolo 63 paragrafo 1
 dell’ANW (assicurazione generalizzata dei superstiti), il coniuge di un lavoratore, subordinato o autonomo, soggetto al regime di assicurazione obbligatoria, residente in uno Stato membro diverso dai Paesi Bassi, è autorizzato
@@ -9585,12 +7874,6 @@ ad assicurarsi liberamente in virtù di tali legislazioni esclusivamente per i
 periodi posteriori al 2 agosto 1989, durante i quali il lavoratore subordinato o
 autonomo è o è stato soggetto all’assicurazione obbligatoria in virtù di tali
 legislazioni.
-183
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 Tale autorizzazione scade con decorrenza dal giorno in cui termina il periodo di assicurazione obbligatoria del lavoratore, subordinato o autonomo. Tale autorizzazione però non scade qualora l’assicurazione obbligatoria del lavoratore subordinato o autonomo sia stata interrotta dal decesso del
 lavoratore e la vedova riscuota esclusivamente una pensione in virtù della
 legislazione generale sull’assicurazione dei superstiti (AWW).
@@ -9605,6 +7888,7 @@ tal caso, è considerato come riscosso nei Paesi Bassi.
 Per il coniuge di un lavoratore subordinato o autonomo che si è iscritto
 all’assicurazione obbligatoria a decorrere dal 2 agosto 1989 o da data posteriore, il contributo è fissato in conformità delle disposizioni relative alla
 determinazione del premio di assicurazione volontaria in virtù dell’assicurazione vecchiaia generalizzata e dell’assicurazione generale dei superstiti.
+
 g)
 
 L’autorizzazione di cui alla lettera f) è concessa esclusivamente qualora il
@@ -9619,6 +7903,13 @@ Il coniuge non residente nei Paesi Bassi del lavoratore subordinato o autonomo a
 dell’articolo 14bis paragrafo 1 o dell’articolo 17 del regolamento non può valersi della facoltà prevista dalla lettera f) quarto comma, qualora, conformemente alle disposizioni della sola legislazione olandese, sia già o sia già stato
 autorizzato ad assicurarsi liberamente.
 
+144
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 h)
 
 Le lettere a), b), c), d) e f) non sono applicabili ai periodi coincidenti con periodi che possono essere presi in considerazione per il calcolo dei diritti a
@@ -9629,16 +7920,9 @@ i)
 
 Per l’applicazione dell’articolo 46 paragrafo 2 del regolamento vengono
 considerati come periodi di assicurazione soltanto i periodi di assicurazione
-
-184
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 maturati dopo il compimento del quindicesimo anno di età, ai sensi della
 legge generale olandese relativa all’assicurazione per la vecchiaia (AOW).
+
 3. Applicazione della legge generale olandese sull’assicurazione dei superstiti
 a)
 
@@ -9678,19 +7962,18 @@ a)
 I lavoratori, subordinati o autonomi, non più soggetti alla legge del
 18 febbraio 1966 relativa all’assicurazione di incapacità di lavoro (WAO)
 (applicabile ai lavoratori) e/o alla legge dell’11 dicembre 1975 relativa
+145
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 all’assicurazione generalizzata di incapacità di lavoro (AAW), e alla legge
 del 24 aprile 1997 sull’assicurazione di incapacità di lavoro degli autonomi
 (applicabile a tutti i residenti), sono considerati ancora assicurati al momento
 del verificarsi del rischio, ai fini dell’applicazione delle disposizioni del titolo III capitolo 3 del regolamento, qualora siano assicurati per lo stesso
 rischio in forza della legislazione di un altro Stato membro, oppure qualora
 abbiano diritto ad una prestazione in virtù della legislazione di un altro Stato
-
-185
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 membro per il medesimo rischio. Tale ultima condizione è tuttavia considerata soddisfatta nei casi contemplati all’articolo 48 paragrafo 1.
 b)
 
@@ -9731,25 +8014,25 @@ d)
 
 Per il calcolo della prestazione d’invalidità olandese in applicazione dell’articolo 40 paragrafo 1 del regolamento, gli organismi olandesi non tengono
 conto del supplemento eventualmente concesso al titolare della prestazione
-in virtù della legge sui supplementi. Il diritto a tale supplemento e il suo importo sono determinati esclusivamente in base alle disposizioni della legge
-sui supplementi.
+in virtù della legge sui supplementi. Il diritto a tale supplemento e il suo im-
 
-5. Applicazione della legislazione olandese sugli assegni familiari
-a)
-
-186
-
-Un lavoratore subordinato o autonomo cui la legislazione olandese sugli
-assegni familiari diventi applicabile durante un dato trimestre civile e che,
-nel primo giorno di tale trimestre, era assoggettato alla legislazione corri-
+146
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
-spondente d’un altro Stato membro è considerato come assicurato da tale
+porto sono determinati esclusivamente in base alle disposizioni della legge
+sui supplementi.
+5. Applicazione della legislazione olandese sugli assegni familiari
+a)
+
+Un lavoratore subordinato o autonomo cui la legislazione olandese sugli
+assegni familiari diventi applicabile durante un dato trimestre civile e che,
+nel primo giorno di tale trimestre, era assoggettato alla legislazione corrispondente d’un altro Stato membro è considerato come assicurato da tale
 primo giorno secondo la legislazione olandese.
+
 b)
 
 L’importo degli assegni familiari cui ha diritto il lavoratore subordinato o
@@ -9769,7 +8052,7 @@ quadro di un rapporto di lavoro, per conto di una società a responsabilità lim
 nella quale ha un «interesse significativo» ai sensi della legislazione olandese (ossia
 un interesse che comporti almeno il 50 % dei diritti di voto) è assimilata ad una
 persona che esercita un’attività indipendente.
-R. Austria
+S. Austria
 1. Ai fini dell’applicazione del regolamento, la legislazione austriaca in materia di
 trasferimento di periodi di assicurazioni mediante il pagamento di una somma di
 trasferimento resta valida se avviene il passaggio da un regime generale a un regime
@@ -9782,37 +8065,51 @@ del regolamento è maggiorato degli aumenti per i contributi per l’assicurazio
 complementare e delle prestazioni supplementari per i minatori.
 3. Ai fini dell’applicazione dell’articolo 46 paragrafo 2 del regolamento, nell’applicare la legislazione austriaca si considera come data di riferimento per una pensione
 (Stichtag) la data in cui il rischio si avvera.
-4. Dall’applicazione delle disposizioni del regolamento non può derivare una limitazione del diritto a prestazioni in virtù della legislazione austriaca per quanto
-concerne le persone la cui situazione sul piano della sicurezza sociale abbia subito
-pregiudizio per motivi politici o religiosi o a causa della loro ascendenza.
-5. Le disposizioni dell’articolo 22 paragrafo 1 lettera a) del regolamento si applicano anche alle persone coperte da assicurazione malattia a norma di una legge
-austriaca sulla sicurezza sociale (Versorgungsgesetz).
 
-187
+147
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+4. Dall’applicazione delle disposizioni del regolamento non può derivare una limitazione del diritto a prestazioni in virtù della legislazione austriaca per quanto
+concerne le persone la cui situazione sul piano della sicurezza sociale abbia subito
+pregiudizio per motivi politici o religiosi o a causa della loro ascendenza.
+5. Le disposizioni dell’articolo 22 paragrafo 1 lettera a) del regolamento si applicano anche alle persone coperte da assicurazione malattia a norma di una legge
+austriaca sulla sicurezza sociale (Versorgungsgesetz).
 6. Ai fini dell’applicazione del regolamento, le prestazioni a norma della legge
 sull’assistenza al personale militare (Heeresversorgungsgesetz – HVG) sono assimilate alle prestazioni per infortuni sul lavoro e malattie professionali.
 7. L’assistenza speciale conforme al decreto di assistenza speciale (Sonderunterstützungsgesetz) del 30 novembre 1973 sarà ritenuta pensione di anzianità per quanto
 riguarda l’applicazione del regolamento.
-S. Polonia
+T. Polonia
 Ai fini dell’applicazione dell’articolo 88 dello statuto degli insegnanti del
 26 gennaio 1982, relativamente al diritto degli insegnanti al pensionamento anticipato, i periodi di insegnamento completati in base alla legislazione di un altro Stato
 membro sono considerati periodi di insegnamento completati in base alla legislazione polacca e la cessazione di un rapporto di lavoro di insegnante posta in essere in
 base alla legislazione di un altro Stato membro è considerata cessazione di un rapporto di lavoro di insegnante in base alla legislazione polacca.»;
-T. Portogallo
+U. Portogallo
 Circa le persone coperte dal regime speciale previsto per i dipendenti pubblici e il
 personale assimilato che non prestano più servizio presso l’amministrazione portoghese al momento del collocamento a riposo o quando i loro diritti a pensione
 vengono determinati, si tiene conto, ai fini del calcolo della pensione, dell’ultima
 retribuzione versata loro da tale amministrazione.
-U. Slovenia
+V. Romania
+Per il calcolo dell’importo teorico di cui all’articolo 46, paragrafo 2, lettera a) del
+regolamento, nei regimi in cui le pensioni sono calcolate sulla base di punti di pensionamento, l’istituzione competente prende in considerazione, per ciascuno degli
+anni di assicurazione compiuti sotto la legislazione degli altri Stati membri, un
+numero di punti di pensionamento pari al quoziente del numero di punti di pensionamento acquisito a norma della legislazione che tale istituzione applica per il
+numero di anni corrispondenti a tali punti.
+W. Slovenia
 Nulla.
-V. Slovacchia
+X. Slovacchia
 Nulla.
-W. Finlandia
+
+148
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
+Y. Finlandia
 1. Onde stabilire se si debba tener conto del periodo che intercorre tra il momento in
 cui sopravviene l’evento pensionabile e l’età pensionabile (periodo futuro) all’atto di
 calcolare l’importo della pensione da lavoro finlandese, i periodi di assicurazione o
@@ -9827,13 +8124,6 @@ del periodo futuro come se si trattasse di periodi assicurativi in Finlandia.
 3. Qualora, in virtù della legislazione finlandese, un’istituzione finlandese debba
 pagare un aumento in seguito ad un ritardo nell’evadere una richiesta di prestazione,
 una richiesta presentata ad un’istituzione di un altro Stato membro è considerata, ai
-188
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 fini dell’applicazione e delle disposizioni della legislazione finlandese in merito a
 detto aumento, come se fosse stata presentata alla data in cui detta richiesta, con la
 necessaria documentazione, è pervenuta all’istituzione competente in Finlandia.
@@ -9858,11 +8148,18 @@ parte della Finlandia,
 essa è tenuta al pagamento dei costi delle prestazioni in natura concesse a lei o ai
 suoi familiari in Finlandia nella misura in cui queste sono coperte dal regime speciale per dipendenti pubblici e da un eventuale regime assicurativo individuale
 complementare.
-X. Svezia
+Z. Svezia
 1. Per l’applicazione dell’articolo 72 del regolamento, il diritto alle prestazioni per
 figli a carico sarà determinato considerando i periodi di assicurazione maturati in un
 altro Stato membro come basati su un reddito medio pari a quello corrispondente ai
 periodi di assicurazione in Svezia ai quali vengono sommati.
+
+149
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 2. Le disposizioni del regolamento sulla totalizzazione dei periodi assicurativi o di
 residenza non si applicano alle norme transitorie previste dalla legislazione svedese
 per quanto concerne il diritto ad un calcolo più favorevole delle pensioni base a
@@ -9877,13 +8174,6 @@ periodi assicurativi ai fini di una pensione complementare anche nel caso in cui
 bambino e la persona interessata risiedano in un altro Stato membro, a patto che la
 persona che si occupa del bambino si trovi in congedo parentale conformemente alle
 disposizioni della legge sui congedi per la cura dei bambini.
-
-189
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 5. Una persona coperta da un regime speciale per i dipendenti pubblici che risieda
 in Svezia e:
 a)
@@ -9898,7 +8188,7 @@ che non ha diritto al versamento di una pensione da parte della Svezia
 base alla legislazione svedese, si applicano ai non residenti nella misura in cui l’assistenza prestata è coperta dal regime speciale in questione e/o da un eventuale regime
 assicurativo individuale complementare. Questo si applica anche al coniuge e ai figli
 di età inferiore a 18 anni di tale persona.
-Y. Regno Unito
+AA. Regno Unito
 1. Se una persona risiede abitualmente nel territorio di Gibilterra o, a decorrere dal
 suo ultimo arrivo su tale territorio, è stata tenuta a versare i suoi contributi sotto la
 legislazione di Gibilterra in qualità di lavoratore subordinato e chiede, per incapacità
@@ -9916,6 +8206,14 @@ personali, ovvero se
 b)
 
 le condizioni contributive sono soddisfatte dal coniuge o dall’ex coniuge,
+
+150
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 purché in entrambi i casi il coniuge o l’ex coniuge sia o sia stato soggetto, in
 quanto lavoratore subordinato o autonomo, alla legislazione di due o più Stati membri, si applicano le disposizioni del capitolo 3 del titolo III del regolamento per determinare i suoi diritti alla pensione in virtù della legislazione
 del Regno Unito; in tal caso ogni riferimento nel suddetto capitolo 3a
@@ -9928,23 +8226,15 @@ ii) l’ex coniuge, se la domanda è presentata da una vedova che non beneficiav
 pensionabile o beneficiava unicamente di una pensione di vedova
 connessa con l’età, calcolata in applicazione dell’articolo 46 paragrafo
 2 del regolamento.
-
 3. a)
-
-190
 
 Se una persona fruisce delle prestazioni di disoccupazione previste dalla
 legislazione del Regno Unito in virtù dell’articolo 71 paragrafo 1 lettera a)
 punto ii) o lettera b) punto ii) del regolamento, i periodi di assicurazione, di
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 occupazione o di attività autonoma compiuti da tale persona sotto la legislazione di un altro Stato membro sono considerati, ai fini del diritto alle prestazioni per figli a carico (child benefit) che la legislazione del Regno Unito
 subordina a un periodo di presenza in Gran Bretagna o, se del caso, nell’Irlanda del Nord, come periodi di presenza in Gran Bretagna, o, se del caso,
 nell’Irlanda del Nord.
+
 b)
 
 Se, in virtù del titolo II del regolamento, ad esclusione dell’articolo 13 paragrafo 2 lettera f), la legislazione del Regno Unito è applicabile ad un lavoratore subordinato o autonomo che non soddisfa la condizione richiesta dalla
@@ -9964,6 +8254,13 @@ disposizioni di cui alle lettere a) e b).
 4. La prestazione a favore delle vedove (widow’s payment) erogata in base alla
 legislazione del Regno Unito è considerata, ai fini del capitolo 3 del regolamento,
 come una pensione di riversibilità.
+
+151
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 5. Per l’applicazione dell’articolo 10bis paragrafo 2 alle disposizioni che regolamentano il diritto al sussidio (attendance allowance), al sussidio per custodia di invalido
 ed al sussidio di sussistenza in caso di incapacità, viene preso in considerazione un
 periodo di occupazione, di attività non subordinata o di residenza svolta in un territorio di uno Stato membro diverso dal Regno Unito qualora ciò sia necessario per
@@ -9982,12 +8279,6 @@ per determinare se egli era un lavoratore subordinato (employed earner) ai
 sensi della legislazione della Gran Bretagna o della legislazione dell’Irlanda
 del Nord oppure un lavoratore subordinato (employed person) ai sensi della
 legislazione di Gibilterra, non tenendo conto della sua assenza da detti territori.
-
-191
-
-0.831.109.268.1
-
-Sicurezza sociale
 
 7. Il regolamento non si applica alle disposizioni della legislazione del Regno Unito
 destinate a porre in vigore un accordo di sicurezza sociale concluso tra il Regno
@@ -10009,6 +8300,13 @@ nel territorio di un altro Stato membro è considerato come residente nel territ
 questo altro Stato membro.
 13.1. Per il calcolo del coefficiente salariale (earnings factor) ai fini della determinazione del diritto alle prestazioni previste dalla legislazione del Regno Unito, salvo
 il punto 15, ogni settimana durante cui il lavoratore subordinato o autonomo è stato
+152
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 soggetto alla legislazione di un altro Stato membro e che è iniziata nel corso
 dell’anno di imposta sul reddito in questione ai sensi della legislazione del Regno
 Unito è presa in considerazione secondo le modalità seguenti:
@@ -10030,21 +8328,11 @@ i) per ogni settimana di assicurazione, di occupazione o di residenza come
 lavoratore subordinato, si considera che l’interessato abbia percepito
 una retribuzione settimanale pagando i relativi contributi come lavoratore subordinato, pari ai due terzi del limite salariale superiore per tale
 settimana,
-
-192
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-ii)
-
-c)
-
-0.831.109.268.1
-
-per ogni settimana di assicurazione, di attività autonoma o di residenza
+ii) per ogni settimana di assicurazione, di attività autonoma o di residenza
 come lavoratore autonomo, si considera che l’interessato abbia versato
 contributi di classe 2 come lavoratore autonomo;
+
+c)
 
 per ogni settimana completa durante la quale l’interessato ha maturato un
 periodo equiparato a un periodo di assicurazione, di occupazione o d’attività
@@ -10072,6 +8360,12 @@ legislazione del Regno Unito per l’applicazione dell’articolo 46 paragrafo 2
 lettera a) del regolamento, non si tiene conto dei periodi di assicurazione, di
 occupazione o di residenza compiuti in quell’anno.
 
+153
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 13.3. Per la conversione di un coefficiente salariale in periodi di assicurazione, il
 coefficiente salariale ottenuto durante l’anno di imposta sul reddito in questione ai
 sensi della legislazione del Regno Unito è diviso per il limite di retribuzione inferiore fissato per tale anno di imposta. Il quoziente ottenuto è espresso con un numero
@@ -10088,14 +8382,9 @@ a)
 
 le parole «guadagni», «contributi» e «maggiorazioni», di cui all’articolo 47
 paragrafo 1 lettera b) del regolamento, designano le eccedenze dei coefficienti salariali ai sensi della legge sulle pensioni di sicurezza sociale del
-193
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 1975 (Social Security Pensions Act 1975), o, se del caso, del regolamento
 sulle pensioni di sicurezza sociale (Irlanda del Nord) del 1975 [Social Security Pensions (Northern Ireland) Order 1975];
+
 b)
 
 la media delle eccedenze dei coefficienti salariali sarà calcolata in virtù
@@ -10117,10 +8406,17 @@ in conformità del titolo II del regolamento, ad esclusione dell’articolo 13 p
 lettera f):
 a)
 
+154
+
 è considerato come se fosse stato presente o avesse risieduto nel Regno Unito durante tutto il periodo nel quale ha esercitato un’attività subordinata o
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+0.831.109.268.1
+
 autonoma ed è stato soggetto alla legislazione del Regno Unito, pur essendo
 presente o residente in un altro Stato membro;
-
 b)
 
 ha diritto all’equiparazione a periodi di presenza o di residenza nel Regno
@@ -10142,13 +8438,6 @@ far sì che il Regno Unito diventi lo Stato competente per erogare le prestazion
 19. Fatta salva ogni convenzione stipulata con gli Stati membri, ai fini dell’articolo 13 paragrafo 2 lettera f) del regolamento e dell’articolo 10ter del regolamento di
 applicazione, la legislazione del Regno Unito cesserà di essere applicabile alla
 scadenza del più recente dei tre giorni sottoindicati a chiunque fosse precedentemente soggetto alla legislazione del Regno Unito come lavoratore subordinato o autonomo:
-194
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
-
 a)
 
 il giorno in cui la residenza è trasferita nell’altro Stato membro ai sensi
@@ -10184,9 +8473,14 @@ b)
 
 tale persona sia trattata come lavoratore subordinato o autonomo ai fini dei
 capitoli 7 e 8 del titolo III del regolamento o degli articoli 10 oppure 10bis
+155
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 del regolamento di applicazione, purché la prestazione britannica prevista
 dal capitolo 1 del titolo III le possa essere erogata a norma della lettera a).
-
 21. Nel caso di studenti oppure di familiari o superstiti di uno studente l’articolo 10bis paragrafo 2 del regolamento non si applica alle prestazioni il cui unico
 obiettivo è la protezione specifica delle persone disabili.
 22. Il diritto al credito familiare ai sensi della sola legislazione del Regno Unito è
@@ -10194,20 +8488,8 @@ sospeso qualora, per lo stesso periodo e per lo stesso familiare, le prestazioni
 degli articoli 73, 74, 77, 78 o 78bis del regolamento fino a concorrenza dell’importo
 di tali prestazioni.
 Svizzera
-1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti43 come anche l’articolo primo della legge federale sull’assicurazione invalidità44, che disciplinano l’assicurazione facoltativa per questi ambiti assicurativi per i
+1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti44 come anche l’articolo primo della legge federale sull’assicurazione invalidità45, che disciplinano l’assicurazione facoltativa per questi ambiti assicurativi per i
 cittadini svizzeri che risiedono in uno Stato in cui il presente Accordo non si applica,
-43
-44
-
-RS 831.10
-RS 831.20
-
-195
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 si applicano alle persone che risiedono fuori dalla Svizzera e che sono cittadini degli
 altri Stati cui si applica il presente Accordo nonché ai rifugiati e agli apolidi residenti sul territorio di tali Stati allorché tali persone dichiarano la loro adesione
 all’assicurazione facoltativa entro e non oltre un anno a decorrere dal giorno in cui
@@ -10225,6 +8507,11 @@ di essere assicurata.
 esenzione.
 a)
 
+44
+45
+
+156
+
 Le disposizioni giuridiche svizzere sull’assicurazione malattia obbligatoria si
 applicano alle seguenti persone che non risiedono in Svizzera:
 i) le persone soggette alle disposizioni giuridiche svizzere in virtù del titolo II del regolamento;
@@ -10233,30 +8520,30 @@ articoli 28, 28bis o 29 del regolamento;
 iii) le persone che ricevono indennità di disoccupazione dall’assicurazione
 svizzera;
 iv) i familiari delle persone citate ai punti i) e iii) o di un lavoratore autonomo o dipendente che risiede in Svizzera ed è assicurato nel regime
+
+RS 831.10
+RS 831.20
+
+Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
+
+v)
+
+b)
+
+0.831.109.268.1
+
 assicurativo di quel paese, quando i suoi familiari non risiedono in uno
 dei seguenti Stati: Danimarca, Spagna, Ungheria, Portogallo, Svezia e
 Regno Unito;
-v) i familiari delle persone citate al punto ii) o di un titolare di pensione o
+i familiari delle persone citate al punto ii) o di un titolare di pensione o
 di rendita che risiede in Svizzera ed è assicurato dal regime di assicurazione malattia svizzero quando questi familiari non risiedono in uno dei
 seguenti Stati: Danimarca, Portogallo, Svezia e Regno Unito.
 Per ’familiari’ si intendono quelle persone ritenute familiari in conformità con la legislazione dello Stato di residenza;
 
-b)
-
 le persone citate alla lettera a) possono, su richiesta, essere esentate
 dall’assicurazione obbligatoria per tutto il tempo in cui risiedono in uno dei
-seguenti Stati e dimostrano di beneficiare di una copertura in caso di malattia: Germania, Austria, Francia, Italia – nei casi di cui alla lettera a), punti iv) e v), Finlandia, – nei casi contemplati alla lettera a), punto ii), Portogallo45.
-
-45
-
-196
-
-In vigore dal 1° giugno 2004.
-
-Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
-
-0.831.109.268.1
+seguenti Stati e dimostrano di beneficiare di una copertura in caso di malattia: Germania, Austria, Francia, Italia – nei casi di cui alla lettera a), punti iv) e v), Finlandia, – nei casi contemplati alla lettera a), punto ii), Portogallo46.
 
 La domanda
 aa) dev’essere presentata entro i tre mesi successivi all’obbligo di assicurarsi in Svizzera; quando in casi giustificati, la richiesta è presentata
@@ -10273,8 +8560,21 @@ di malattia professionale anche se esiste un diritto a prestazioni da parte di u
 3ter. Le persone che lavorano ma non risiedono in Svizzera e che sono coperte da
 un’assicurazione obbligatoria nel loro Stato di residenza in virtù del punto 3ter beneficeranno delle disposizioni dell’articolo 22, paragrafo 1, lettera a), del regolamento
 per qualsiasi condizione che richieda prestazioni durante un soggiorno in Svizzera.
-4. Le persone che risiedono in Germania, Ungheria, Austria, Belgio, Francia46 o nei
+4. Le persone che risiedono in Germania, Ungheria, Austria, Belgio, Francia47 o nei
 Paesi Bassi, ma che sono assicurate in Svizzera per le cure medico – sanitarie beneficiano, in caso di soggiorno in Svizzera, dell’applicazione per analogia dell’articolo
+
+46
+47
+
+In vigore dal 1° giugno 2004.
+In vigore dal 1° gennaio 2004.
+
+157
+
+0.831.109.268.1
+
+Sicurezza sociale
+
 20 prima e seconda frase del regolamento. In tal caso, l’assicuratore svizzero prende
 in carico la totalità dei costi fatturati.
 5. Per l’applicazione degli articoli 22, 22a, 22b, 22c, 25 e 31 del regolamento
@@ -10289,98 +8589,95 @@ maternità o di malattia, allorché la persona si assicura presso un assicurator
 8. Malgrado le disposizioni del titolo III del regolamento, ciascun lavoratore dipendente o autonomo che non sia assicurato secondo la legislazione svizzera
 sull’assicurazione invalidità è considerato come assicurato da questa assicurazione
 per la durata di un anno a decorrere dall’interruzione del lavoro che precede
-46
-
-In vigore dal 1° gennaio 2004.
-
-197
-
-0.831.109.268.1
-
-Sicurezza sociale
-
 l’invalidità, qualora egli abbia dovuto rinunciare alla sua attività lucrativa o a
 un’attività autonoma in Svizzera in seguito a un infortunio o a una malattia e se
 l’invalidità è stata constatata in questo paese; egli deve pagare i contributi
-all’assicurazione vecchiaia, superstiti47 ed invalidità come se fosse domiciliato in
+all’assicurazione vecchiaia, superstiti48 ed invalidità come se fosse domiciliato in
 Svizzera. La presente disposizione non è applicabile se egli è soggetto alla legislazione di un altro Stato membro ai sensi dell’articolo 13, paragrafo 2, lettere da a) a
 e), e degli articoli da 14 a 14 septies o dell’articolo 17 del regolamento.
 9. Quando una persona che esercita in Svizzera un’attività lucrativa autonoma o
 dipendente che copre i fabbisogni vitali, ha dovuto cessare la sua attività in seguito a
-infortunio o malattia non è più sottoposta alla legislazione svizzera sull’assicurazione invalidità, si considera assicurata da questa assicurazione per la concessione di
-misure di integrazione e durante il periodo durante il quale essa beneficia di tali
-provvedimenti, purché non abbia ripreso una nuova attività al di fuori della Svizzera.
+infortunio o malattia non è più sottoposta alla legislazione svizzera
+sull’assicurazione invalidità, si considera assicurata da questa assicurazione per la
+concessione di misure di integrazione e durante il periodo durante il quale essa
+beneficia di tali provvedimenti, purché non abbia ripreso una nuova attività al di
+fuori della Svizzera.
 
-47
+48
 
-198
+158
 
 Correzione comunicata dall’ufficio federale delle assicurazioni sociali.
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
-Allegato VII48
+Allegato VII49
 
-Casi in cui una persona è soggetta simultaneamente
-alla legislazione di due stati membri
-(art. 14quater par. 1 lett. b) del regolamento)
+Casi in cui una persona è soggetta simultaneamente alla
+legislazione di due stati membri
+(Art. 14quater, par. 1, lett. b) del regolamento)
 1. Esercizio di un’attività autonoma in Belgio e di un’attività subordinata in un altro
 Stato membro.
-2. Esercizio di un’attività autonoma nella Repubblica ceca e di un’attività subordinata in un altro Stato membro.
-3. Esercizio di un’attività autonoma in Danimarca e di un’attività subordinata in un
+2. Esercizio di un’attività autonoma in Bulgaria e di un’attività subordinata in un
+altro Stato membro.
+3. Esercizio di un’attività autonoma nella Repubblica Ceca e di un’attività subordinata in un altro Stato membro.
+4. Esercizio di un’attività autonoma in Danimarca e di un’attività subordinata in un
 altro Stato membro da parte di una persona residente in Danimarca.
-4. Per i regimi di assicurazione contro gli infortuni e di assicurazione vecchiaia per
+5. Per i regimi di assicurazione contro gli infortuni e di assicurazione vecchiaia per
 gli agricoltori: esercizio di un’attività agricola autonoma in Germania e di un’attività
 subordinata in un altro Stato membro.
-5. Esercizio di un’attività autonoma in Estonia e di un’attività subordinata in un
+6. Esercizio di un’attività autonoma in Estonia e di un’attività subordinata in un
 altro Stato membro da parte di una persona residente in Estonia.
-6. Per i regimi di assicurazione pensioni per i lavoratori autonomi: esercizio di
+7. Per i regimi di assicurazione pensioni per i lavoratori autonomi: esercizio di
 un’attività autonoma in Grecia e di un’attività subordinata in un altro Stato membro.
-7. Esercizio di un’attività autonoma in Spagna e di un’attività subordinata in un
+8. Esercizio di un’attività autonoma in Spagna e di un’attività subordinata in un
 altro Stato membro da parte di una persona residente in Spagna.
-8. Esercizio di un’attività autonoma in Francia e di un’attività subordinata in un
+9. Esercizio di un’attività autonoma in Francia e di un’attività subordinata in un
 altro Stato membro, a eccezione del Lussemburgo.
-9. Esercizio di un’attività autonoma nel settore agricolo in Francia e di un’attività
+10. Esercizio di un’attività autonoma nel settore agricolo in Francia e di un’attività
 subordinata in Lussemburgo.
-10. Esercizio di un’attività autonoma in Italia e di un’attività subordinata in un altro
+11. Esercizio di un’attività autonoma in Italia e di un’attività subordinata in un altro
 Stato membro.
-11. Esercizio di un’attività autonoma a Cipro e di un’attività subordinata in un altro
+12. Esercizio di un’attività autonoma a Cipro e di un’attività subordinata in un altro
 Stato membro da parte di una persona residente a Cipro.
-12. Esercizio di un’attività autonoma a Malta e di un’attività subordinata in un altro
+13. Esercizio di un’attività autonoma a Malta e di un’attività subordinata in un altro
 Stato membro.
-13. Esercizio di un’attività autonoma in Portogallo e di un’attività subordinata in un
+14. Esercizio di un’attività autonoma in Portogallo e di un’attività subordinata in un
 altro Stato membro.
-14. Esercizio di un’attività autonoma in Finlandia e di un’attività subordinata in un
-altro Stato membro da parte di una persona residente in Finlandia.
+49
 
-48
+Nuovo testo giusta il Prot. del 27 mag. 2008 relativo all’estensione alla Bulgaria e alla
+Romania dell’Acc. sulla libera circolazione delle persone, in vigore per la Svizzera dal 1°
+giu. 2009 (RU 2009 4831).
 
-Nuovo testo giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera il
-1° apr. 2006 (RU 2008 4219).
-
-199
+159
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-15. Esercizio di un’attività autonoma in Slovacchia e di un’attività subordinata in un
+15. Esercizio di un’attività autonoma in Romania e di un’attività subordinata in un
 altro Stato membro.
-16. Esercizio di un’attività autonoma in Svezia e di un’attività subordinata in un
-altro Stato membro da parte di una persona residente in Svezia.»;
+16. Esercizio di un’attività autonoma in Finlandia e di un’attività subordinata in un
+altro Stato membro da parte di una persona residente in Finlandia.
+17. Esercizio di un’attività autonoma in Slovacchia e di un’attività subordinata in un
+altro Stato membro.
+18. Esercizio di un’attività autonoma in Svezia e di un’attività subordinata in un
+altro Stato membro da parte di una persona residente in Svezia.
+Esercizio di un’attività autonoma in Svizzera e di un’attività salariata in qualsiasi
+altro Stato cui si applica il presente Accordo.
 
-200
+160
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
-Allegato VIII49
+Allegato VIII50
 
 Regimi che prevedono per gli orfani unicamente assegni
 familiari o assegni supplementari o speciali
@@ -10399,83 +8696,87 @@ c)
 prestazioni familiari previste nel regime degli ex impiegati del Congo belga
 e del Ruanda – Urundi.
 
-B. Repubblica Ceca
+B. Bulgaria
 Nulla
-C. Danimarca
+C. Repubblica Ceca
+Nulla
+D. Danimarca
 Gli assegni familiari speciali per figli a carico nonché gli assegni familiari ordinari o
 supplementari concessi qualora il detentore dell’autorità parentale sia l’unico sostegno della famiglia.
 Inoltre, le prestazioni familiari previste a favore di tutti i figli di età inferiore a
 18 anni qualora essi siano residenti in Danimarca e il detentore dell’autorità parentale sia pienamente soggetto a imposta in virtù della legislazione danese.
-D. Germania
+E. Germania
 Nulla
-E. Estonia
+F. Estonia
 Nulla
-F. Grecia
-Nulla
-G. Spagna
+G. Grecia
 Nulla
 
-49
+50
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219) e la Dec.
-n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera il
-6 lug. 2006 (RU 2008 4273).
+Aggiornato dai Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE (RU 2008 4219), dalla Dec.
+n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006 (RU 2008 4273) e dal Prot. del
+27 mag. 2008 relativo all’estensione alla Bulgaria e alla Romania dell’Acc. sulla libera
+circolazione delle persone, in vigore per la Svizzera dal 1° giu. 2009 (RU 2009 4831).
 
-201
+161
 
 0.831.109.268.1
 
 Sicurezza sociale
 
-H. Francia
+H Spagna
+Nulla
+I. Francia
 Tutti i regimi di base di sicurezza sociale, tranne i regimi speciali per lavoratori
 subordinati (funzionari, operai alle dipendenze dello Stato, gente di mare, impiegati
 di notai, agenti dell’EFD – GDF, della SNCF e della RATP, personale dell’Opéra e
 della Comédie française, ecc.) diversi dal regime applicabile ai minatori.
-I. Irlanda
+J. Irlanda
 Le prestazioni per i figli, l’assegno (contributivo) per gli orfani e i supplementi di
 pensione (contributiva) di vedovanza spettanti per i figli che soddisfano le condizioni previste dalla legge codificata del 1993 sulla sicurezza sociale e i servizi sociali
 [Social Welfare (Consolidation) Act 1993] e successive modifiche.
-J. Italia
+K. Italia
 Nulla
-K. Cipro
+L. Cipro
 Nulla.
-L. Lettonia
+M. Lettonia
 Nulla.
-M. Lituania
+N. Lituania
 Nulla.
-N. Lussemburgo
+O. Lussemburgo
 Nulla
-O. Ungheria
+P. Ungheria
 Nulla.
-P. Malta
+Q. Malta
 Nulla.
-Q. Paesi Bassi
+R. Paesi Bassi
 Nulla
-R. Austria
+S. Austria
 Nulla
-S. Polonia
+T. Polonia
 Nulla.
-T. Portogallo
-Nulla
 
-202
+162
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
-U. Slovenia
-Nulla.
-V. Slovacchia
-Nulla.
-W. Finlandia
+U. Portogallo
 Nulla
-X. Svezia
+V. Romania
+Nulla.
+W. Slovenia
+Nulla.
+X. Slovacchia
+Nulla.
+Y. Finlandia
 Nulla
-Y. Regno Unito
+Z. Svezia
+Nulla
+AA. Regno Unito
 1. Gran Bretagna e Irlanda del Nord
 Disposizioni della legge sui contributi e le prestazioni di sicurezza sociale (Social
 Security Contributions and Benefits Act] del 1992 e della legge sui contributi e le
@@ -10491,7 +8792,7 @@ pensionati e l’assegno per i tutori.
 Svizzera
 Nulla.
 
-203
+163
 
 0.831.109.268.1
 
@@ -10557,10 +8858,10 @@ simultaneamente un’attività subordinata e/o autonoma nel
 territorio di uno o più Stati membri
 Art. 14sexies
 
-204
+164
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
@@ -10619,7 +8920,7 @@ Art. 22quater
 Art. 23
 Art. 24
 
-205
+165
 
 0.831.109.268.1
 
@@ -10683,12 +8984,12 @@ Regime applicabile in caso di pluralità di regimi nel Paese
 di residenza o di dimora – Affezione preesistente –
 Durata massima della concessione delle prestazioni
 
-206
+166
 
 Art. 35
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
@@ -10744,7 +9045,7 @@ Sezione 5: Persone coperte da un regime speciale
 per i dipendenti pubblici
 Art. 43bis
 
-207
+167
 
 0.831.109.268.1
 
@@ -10800,10 +9101,10 @@ Persone coperte dal regime speciale per i dipendenti
 pubblici
 Art. 51bis
 
-208
+168
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
@@ -10862,19 +9163,19 @@ Totalizzazione dei periodi di assicurazione o di residenza
 Diritto agli assegni quando la morte sopravviene o quando
 il beneficiario risiede in uno Stato membro diverso dallo
 Stato competente
-Erogazione delle prestazioni in caso di morte di un titolare
-di pensione o di rendita che risiedeva in uno Stato diverso
 
 Art. 64
 
 Art. 65
 
-209
+169
 
 0.831.109.268.1
 
 Sicurezza sociale
 
+Erogazione delle prestazioni in caso di morte di un titolare
+di pensione o di rendita che risiedeva in uno Stato diverso
 da quello ove trovasi l’istituzione cui incombeva l’onere
 delle prestazioni in natura
 Studenti
@@ -10923,7 +9224,7 @@ competente e della legislazione dello Stato membro di
 residenza dei familiari
 Studenti
 
-210
+170
 
 Art. 72
 Art. 72bis
@@ -10935,7 +9236,7 @@ Art. 76
 Art. 76bis
 
 Applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
-ai lavoratori autonomi e ai loro familiari – Reg. CEE
+ai lavoratori autonomi e ai loro familiari. Reg. CEE
 
 0.831.109.268.1
 
@@ -11003,7 +9304,7 @@ Art. 91
 Art. 92
 Art. 93
 
-211
+171
 
 0.831.109.268.1
 
@@ -11035,4 +9336,4 @@ Art. 97
 Regolamento di applicazione
 Art. 98
 
-212
+172
