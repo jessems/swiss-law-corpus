@@ -3,53 +3,70 @@ jurisdiction: "SH"
 number: "281.101"
 title: "Verordnung über die Betreibungskreise"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/70860/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/70866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14033"
 format: "pdf"
 ---
 
+281.101
+
 Verordnung
-über die Einteilung der Betreibungskreise
-vom 12. November 1996
+über die Betreibungskreise
+vom 28. April 2009
 
-Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 1) und Art. 1 des Einführungsgesetzes zum
-Bundesgesetz über Schuldbetreibung und Konkurs vom 23. August 1976 2),
+Der Regierungsrat des Kantons Schaffhausen
+gestützt auf Art. 1 des Bundesgesetzes über Schuldbetreibung und
+1)
+Konkurs vom 11. April 1889 und Art. 1 des Einführungsgesetzes
+zum Bundesgesetz über Schuldbetreibung und Konkurs vom 23.
+August 1976 2),
 verordnet:
-§ 1
-Betreibungskreise
-1 Der Kanton Schaffhausen besteht aus den Betreibungskreisen Schaffhausen, Stein, Reiat, Klettgau und Schleitheim.
-2 Die Gemeinden werden den Betreibungskreisen wie folgt zugeteilt:
+§1
+1
+Der Kanton Schaffhausen besteht aus den Betreibungskreisen Betreibungskreise
+Schaffhausen, Stein, Reiat und Klettgau.
+2
+Die Gemeinden werden den Betreibungskreisen wie folgt zugeteilt:
+1. Betreibungskreis Schaffhausen mit Schaffhausen als Hauptort
+sowie Bargen, Beringen, Buchberg, Merishausen, Neuhausen
+am Rheinfall und Rüdlingen;
+2. Betreibungskreis Stein mit Stein am Rhein als Hauptort sowie
+Buch, Hemishofen und Ramsen;
+3. Betreibungskreis Reiat mit Thayngen als Hauptort sowie Büttenhardt, Dörflingen, Lohn und Stetten;
+4. Betreibungskreis Klettgau mit Neunkirch als Hauptort sowie
+Beggingen, Gächlingen, Guntmadingen, Hallau, Löhningen,
+Oberhallau, Schleitheim, Siblingen, Trasadingen und Wilchingen.
+§2
+1
+Diese Verordnung ersetzt die Verordnung über die Einteilung der Inkrafttreten
+Betreibungskreise vom 12. November 1996.
 
-1.
+Amtsblatt 2009, S. 635
+Schaffhauser Rechtsbuch 1997
 
-Betreibungskreis Schaffhausen mit Schaffhausen als Hauptort sowie Bargen, Beringen, Buchberg, Merishausen, Neuhausen am Rheinfall
-und Rüdlingen; 7)
+2010
 
-2. Betreibungskreis Stein am Rhein mit Stein am Rhein als Hauptort sowie Buch, Hemishofen und Ramsen;
-3. Betreibungskreis Reiat mit Thayngen als Hauptort sowie Büttenhardt, Dörflingen, Lohn und Stetten. 7)
-4.
+1
 
-Betreibungskreis Klettgau mit Neunkirch als Hauptort sowie Gächlingen, Guntmadingen. Hallau, Löhningen, Oberhallau, Trasadingen und
-Wilchingen; 6)
+281.101
 
-5. Betreibungskreis Schleitheim mit Schleitheim als Hauptort sowie Beggingen und Siblingen.
-§ 2
-Inkrafttreten
-1 Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund zusammen mit dem Gesetz über die Einführung des revidierten
-Bundesgesetzes über die Schuldbetreibung und Konkurs vom 19. August 1996 3) auf den 1. Januar 1997 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+Verordnung über die Betreibungskreise
 
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 19. Dezember 1996.
+2
+Sie tritt unter Vorbehalt der Genehmigung durch den Bund am 1.
+Juni 2009 in Kraft.
+3
+Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+
+Vom Eidgenössischen Justiz und Polizeidepartement genehmigt
+am 25. Mai 2009.
 
 Fussnoten:
-Amtsblatt 1996, S. 1869
 1) SR 281.1.
 2) SHR 281.100.
-3) Amtsblatt 1996, S. 1171 und 1868.
-4) Amtsblatt 1996, S. 1869.
-6) Fassung gemäss RRB vom 7. Dezember 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1787).
-7) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am 1. Januar
-2009 (Amtsblatt 2008, 1783).
+3) Amtsblatt 2009, S. 635.
+
+2
+
+Schaffhauser Rechtsbuch 1997
