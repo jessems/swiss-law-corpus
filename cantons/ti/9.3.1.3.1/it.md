@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "9.3.1.3.1"
-title: "Legge concernente la raccolta di funghi"
+title: "Legge concernente la raccolta di funghi --> 9.3.1.3 / 483.100"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/109234/it"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/109249/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20535"
 format: "pdf"
 ---
@@ -23,46 +23,49 @@ d e c r e t a :
 
 Art. 1
 La raccolta di funghi deve avvenire nel pieno rispetto del loro spazio vitale e
-dell’ambiente naturale in genere. In particolare è vietato distruggere i funghi che non vengono
+dell'ambiente naturale in genere. In particolare è vietato distruggere i funghi che non vengono
 raccolti oppure fare uso di rastrelli, palette o ogni altro arnese che possa provocare danni
-all’ambiente o ai miceti.
+all'ambiente o ai miceti.
 Art. 2
 La raccolta di funghi è limitata ad un quantitativo complessivo giornaliero di 3 kg
-per persona. È vietata la raccolta dei funghi protetti dall’Ordinanza federale sulla protezione
+per persona. È vietata la raccolta dei funghi protetti dall'Ordinanza federale sulla protezione
 della natura e dal Regolamento cantonale sulla protezione della flora, della fauna e dei funghi.
-1La raccolta di funghi è inoltre vietata nei seguenti periodi:
+1La raccolta di funghi è inoltre vietata:
 Art. 3
-a) dalle 20.00 alle 07.00 (divieto notturno);
-b) dal 7 al 13 settembre (giorni di protezione).
+a) dalle 20.00 alle 7.00 (divieto notturno);
+b)
+eccezionalmente in zone ritenute degne di protezione temporanea (limitata al tempo di
+recupero) dall'Ufficio natura e paesaggio.[2]
 2È vietata la raccolta organizzata di funghi a scopo di lucro, come pure la distruzione
 intenzionale delle specie non oggetto di raccolta.
-1L’Uﬃcio protezione della natura[2] può rilasciare autorizzazioni in deroga alle
+1L'Uﬃcio protezione della natura[3] può rilasciare autorizzazioni in deroga alle
 Art. 4
 limitazioni previste dal presente regolamento per motivi didattici, di ricerca scientiﬁca oppure,
 in via del tutto eccezionale, per motivi commerciali, nei casi in cui le persone interessate
 traggono una parte considerevole del loro guadagno dalla raccolta di funghi.
 2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
-impugnabili davanti al Tribunale cantonale amministrativo.[3]
+impugnabili davanti al Tribunale cantonale amministrativo. [4]
 
 Art. 5
 Il controllo sulla raccolta dei funghi viene esercitato dal personale forestale, dai
 guardiacaccia e guardiapesca, dalle polizie cantonali e comunali e dalle guardie della natura.
-Essi hanno l’obbligo di notiﬁcare all’Uﬃcio protezione della natura[4] le infrazioni e di
+Essi hanno l'obbligo di notiﬁcare all'Uﬃcio protezione della natura[5] le infrazioni e di
 sequestrare il materiale abusivamente raccolto. I municipi e le autorità patriziali sono tenuti a
 collaborare.
 Art. 6
 Chiunque contravviene alle disposizioni del presente decreto legislativo è punibile
 con una multa massima ﬁno a fr. 10'000.--. Le multe sono inﬂitte dalla Sezione dei beni
-monumentali e ambientali.[5]
+monumentali e ambientali.[6]
 Art. 7
-Trascorsi i termini per l’esercizio del diritto di referendum, il presente Decreto
+Trascorsi i termini per l'esercizio del diritto di referendum, il presente Decreto
 legislativo è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato ne fissa la data di entrata in vigore.[6]
+Il Consiglio di Stato ne fissa la data di entrata in vigore.[7]
 Pubblicato nel BU 2005, 259.
 
 [1] Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40.
-[2] Denominazione modificata in «Ufficio natura e paesaggio» il 30.5.2006 - BU 2006, 180.
-[3] Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40.
-[4] Denominazione modificata in «Ufficio natura e paesaggio» il 30.5.2006 - BU 2006, 180.
-[5] Denominazione modificata in «Sezione dello sviluppo territoriale» il 30.5.2006 - BU 2006, 180.
-[6] Entrata in vigore: 1° settembre 2005 - BU 2005, 260.
+[2] Cpv. modificato dalla L 17.3.2009; in vigore dal 1.6.2009 - BU 2009, 217.
+[3] Denominazione modificata in «Ufficio natura e paesaggio» il 30.5.2006 - BU 2006, 180.
+[4] Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40.
+[5] Denominazione modificata in «Ufficio natura e paesaggio» il 30.5.2006 - BU 2006, 180.
+[6] Denominazione modificata in «Sezione dello sviluppo territoriale» il 30.5.2006 - BU 2006, 180.
+[7] Entrata in vigore: 1° settembre 2005 - BU 2005, 260.
