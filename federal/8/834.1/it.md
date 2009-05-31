@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090401-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 1° aprile 2009)
+del 25 settembre 1952 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -580,9 +580,9 @@ RS 832.20
 RS 833.1
 RS 837.0
 
-LF
-
 834.1
+
+LF
 
 a.
 
@@ -943,10 +943,9 @@ FF 1968 I 671).
 13
 
 834.1
+Art. 2894
 
 Indennità per perdita di guadagno
-
-Art. 2894
 
 Fondo di compensazione dell’ordinamento delle indennità
 per perdita di guadagno
@@ -964,51 +963,58 @@ Art. 28a97
 1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7198 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.
+a.99 l’Accordo del 21 giugno 1999100 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre 2004101 e
+del 27 maggio 2008 102 relativi all’estensione dell’Accordo ai nuovi Stati
+membri della Comunità europea, il suo allegato II e i regolamenti n. 1408/71 e
+n. 574/72103 nella loro versione aggiornata;
 
 94
+95
+96
+97
 
-l’Accordo del 21 giugno 199999 tra la Confederazione Svizzera, da una parte,
-e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004100
-relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72101 nella loro
-versione aggiornata;
+98
+
+99
+
+100
+101
+102
+103
+
+14
 
 Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
 (RU 1976 57 62; FF 1975 I 1185).
-95
 RS 831.10
-96
 Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
-97
-Nuovo testo giusta l’art. 2 n. 13 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
-98
+Nuovo testo giusta l’art. 2 n. 13 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
+circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
+dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
 sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
 riveduto.
-99
+Nuovo testo giusta l’art. 3 n. 8 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
 RS 0.142.112.681
-100 RU 2006 995
-101 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
+RU 2006 995
+RS 0.142.112.681.1
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
 applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 
-14
-
 834.1
 
 LF
 
-b.102 la Convenzione del 4 gennaio 1960103 istitutiva dell’Associazione europea di
+b.104 la Convenzione del 4 gennaio 1960105 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la
 Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
 n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -1016,42 +1022,42 @@ n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-Capo sesto: Disposizioni finali e transitorie104
-Art. 29105
+Capo sesto: Disposizioni finali e transitorie106
+Art. 29107
 
 Disposizioni applicabili
 
-Le disposizioni della legge sull’AVS106 concernenti il trattamento di dati personali,
+Le disposizioni della legge sull’AVS108 concernenti il trattamento di dati personali,
 l’effetto sospensivo, l’assunzione delle spese e le tasse postali sono applicabili per
 analogia.
-Art. 29a107
+Art. 29a109
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
-LPGA108, alle autorità incaricate di applicare la legge federale del 12 giugno 1959109
+LPGA110, alle autorità incaricate di applicare la legge federale del 12 giugno 1959111
 sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
 legge.
-2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS110, incluse
+2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS112, incluse
 le deroghe alla LPGA.
 
-Art. 30111
-Art. 31112
+Art. 30113
+Art. 31114
 
-102
-103
 104
 105
 106
 107
-
 108
 109
+
 110
 111
 112
+113
+114
 
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
@@ -1075,7 +1081,7 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575
 
 Indennità per perdita di guadagno
 
-Art. 32113
+Art. 32115
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1087,13 +1093,13 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 …114
+2 …116
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-Disposizione finale della modifica del 20 marzo 1981115
-Disposizioni finali della modifica del 3 ottobre 2003116
+Disposizione finale della modifica del 20 marzo 1981117
+Disposizioni finali della modifica del 3 ottobre 2003118
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
@@ -1108,15 +1114,15 @@ giorni precedenti l’entrata in vigore della presente modifica. In questi casi 
 indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
 restante del diritto all’indennità secondo l’articolo 16d.
 
-113
+115
 
 Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
 CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
-114 Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-115 RS 832.20 all. n. 3. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente
+116 Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
+117 RS 832.20 all. n. 3. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
 (RU 2008 3437 3453; FF 2007 5575).
-116 RU 2005 1429
+118 RU 2005 1429
 
 16
 
