@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)"
 short: "CEDH"
 lang: "fr"
-version: "2006-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20060614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20060614-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,26 +23,26 @@ Instrument de ratification déposé par la Suisse le 28 novembre 1974
 Entrée en vigueur pour la Suisse le 28 novembre 1974
 Amendée par le Protocole n° 11 du 11 mai 19943
 
-(Etat le 22 août 2006)
+(Etat le 1er juin 2009)
 
 Les Gouvernements signataires,
-Membres du Conseil de l’Europe,
-Considérant la Déclaration Universelle des Droits de l’homme, proclamée par l’Assemblée Générale des Nations Unies le 10 décembre 1948;
-Considérant que cette Déclaration tend à assurer la reconnaissance et l’application
-universelles et effectives des droits qui y sont énoncés;
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+membres du Conseil de l’Europe,
+considérant la Déclaration Universelle des Droits de l’homme, proclamée par l’Assemblée Générale des Nations Unies le 10 décembre 1948,
+considérant que cette Déclaration tend à assurer la reconnaissance et l’application
+universelles et effectives des droits qui y sont énoncés,
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres, et que l’un des moyens d’atteindre ce but est la sauvegarde et le
-développement des Droits de l’homme et des libertés fondamentales;
-Réaffirmant leur profond attachement à ces libertés fondamentales qui constituent les
+développement des Droits de l’homme et des libertés fondamentales,
+réaffirmant leur profond attachement à ces libertés fondamentales qui constituent les
 assises mêmes de la justice et de la paix dans le monde et dont le maintien repose
 essentiellement sur un régime politique véritablement démocratique, d’une part, et,
 d’autre part, sur une conception commune et un commun respect des Droits de
-l’homme dont ils se réclament;
-Résolus, en tant que gouvernements d’Etats européens animés d’un même esprit et
+l’homme dont ils se réclament,
+résolus, en tant que gouvernements d’Etats européens animés d’un même esprit et
 possédant un patrimoine commun d’idéal et de traditions politiques, de respect de la
 liberté et de prééminence du droit, à prendre les premières mesures propres à assurer
 la garantie collective de certains droits énoncés dans la Déclaration Universelle,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. 1
 
 Obligation de respecter les droits de l’homme
@@ -219,8 +219,7 @@ l’interrogation des témoins à décharge dans les mêmes conditions que les t
 
 e)
 
-se faire assister gratuitement d’un interprète, s’il ne comprend pas ou ne
-parle pas la langue employée à l’audience.
+se faire assister gratuitement d’un interprète, s’il ne comprend pas ou ne parle pas la langue employée à l’audience.
 
 Art. 7
 
@@ -418,7 +417,7 @@ Révocation
 
 Un juge ne peut être relevé de ses fonctions que si les autres juges décident, à la
 majorité des deux tiers, qu’il a cessé de répondre aux conditions requises.
-Art. 25
+Art. 254
 
 Greffe et référendaires
 
@@ -449,13 +448,33 @@ e)
 
 élit le greffier et un ou plusieurs greffiers adjoints.
 
-Art. 27
+Art. 275
 
 Comités, Chambres et Grande chambre
 
 1. Pour l’examen des affaires portées devant elle, la Cour siège en comités de trois
 juges, en Chambres de sept juges et en une Grande Chambre de dix-sept juges. Les
 Chambres de la Cour constituent les comités pour une période déterminée.
+
+4
+
+5
+
+8
+
+Voir toutefois la modification selon le Prot. no 14 du 13 mai 2004, appliquée
+provisoirement dès le 1er juin 2009 (RS 0.101.094). Une liste des Parties contractantes
+ayant accepté l’application provisoire des dispositions pertinentes du présent Protocole
+figure sur le site internet du Conseil de l’Europe: http://conventions.coe.int
+Voir toutefois la modification selon le Prot. no 14 du 13 mai 2004, appliquée
+provisoirement dès le 1er juin 2009 (RS 0.101.094). Une liste des Parties contractantes
+ayant accepté l’application provisoire des dispositions pertinentes du présent Protocole
+figure sur le site internet du Conseil de l’Europe: http://conventions.coe.int
+
+0.101
+
+Convention
+
 2. Le juge élu au titre d’un Etat Partie au litige est membre de droit de la Chambre et
 de la Grande Chambre; en cas d’absence de ce juge, ou lorsqu’il n’est pas en mesure
 de siéger, cet Etat partie désigne une personne qui siège en qualité de juge.
@@ -463,13 +482,7 @@ de siéger, cet Etat partie désigne une personne qui siège en qualité de juge
 l’article 43, aucun juge de la Chambre qui a rendu l’arrêt ne peut y siéger, à
 l’exception du président de la Chambre et du juge ayant siégé au titre de l’Etat partie
 intéressé.
-8
-
-0.101
-
-Convention
-
-Art. 28
+Art. 286
 
 Déclarations d’irrecevabilité par les comités
 
@@ -499,6 +512,9 @@ Art. 31
 Attributions de la Grande Chambre
 
 La Grande Chambre
+
+6
+
 a)
 
 se prononce sur les requêtes introduites en vertu de l’art. 33 ou de l’art. 34
@@ -509,7 +525,17 @@ b)
 
 examine les demandes d’avis consultatifs introduites en vertu de l’article 47.
 
+Voir toutefois la modification selon le Prot. no 14 du 13 mai 2004, appliquée
+provisoirement dès le 1er juin 2009 (RS 0.101.094). Une liste des Parties contractantes
+ayant accepté l’application provisoire des dispositions pertinentes du présent Protocole
+figure sur le site internet du Conseil de l’Europe: http://conventions.coe.int
+
+9
+
+0.101
 Art. 32
+
+Droits de l'homme et libertés fondamentales
 
 Compétence de la Cour
 
@@ -524,13 +550,7 @@ Affaires interétatiques
 
 Toute Haute Partie contractante peut saisir la Cour de tout manquement aux dispositions de la Convention et de ses protocoles qu’elle croira pouvoir être imputé à une
 autre Haute Partie contractante.
-
-9
-
-0.101
 Art. 34
-
-Droits de l'homme et libertés fondamentales
 
 Requêtes individuelles
 
@@ -567,6 +587,13 @@ Tierce intervention
 
 1. Dans toute affaire devant une Chambre ou la Grande Chambre, une Haute Partie
 contractante dont un ressortissant est requérant a le droit de présenter des observations écrites et de prendre part aux audiences.
+
+10
+
+0.101
+
+Convention
+
 2. Dans l’intérêt d’une bonne administration de la justice, le président de la Cour
 peut inviter toute Haute Partie contractante qui n’est pas partie à l’instance ou toute
 personne intéressée autre que le requérant à présenter des observations écrites ou à
@@ -577,9 +604,6 @@ Radiation
 
 1. A tout moment de la procédure, la Cour peut décider de rayer une requête du rôle
 lorsque les circonstances permettent de conclure
-
-10
-
 a)
 
 que le requérant n’entend plus la maintenir; ou
@@ -592,10 +616,6 @@ c)
 
 que, pour tout autre motif dont la Cour constate l’existence, il ne se justifie
 plus de poursuivre l’examen de la requête.
-
-0.101
-
-Convention
 
 Toutefois, la Cour poursuit l’examen de la requête si le respect des droits de
 l’homme garantis par la Convention et ses protocoles l’exige.
@@ -629,7 +649,13 @@ Audience publique et accès aux documents
 1. L’audience est publique à moins que la Cour n’en décide autrement en raison de
 circonstances exceptionnelles.
 2. Les documents déposés au greffe sont accessibles au public à moins que le président de la Cour n’en décide autrement.
+
+11
+
+0.101
 Art. 41
+
+Droits de l'homme et libertés fondamentales
 
 Satisfaction équitable
 
@@ -650,13 +676,6 @@ Renvoi devant la Grande Chambre
 1. Dans un délai de trois mois à compter de la date de l’arrêt d’une Chambre, toute
 partie à l’affaire peut, dans des cas exceptionnels, demander le renvoi de l’affaire
 devant la Grande Chambre.
-
-11
-
-0.101
-
-Droits de l'homme et libertés fondamentales
-
 2. Un collège de cinq juges de la Grande Chambre accepte la demande si l’affaire
 soulève une question grave relative à l’interprétation ou à l’application de la Convention ou de ses protocoles, ou encore une question grave de caractère général.
 3. Si le collège accepte la demande, la Grande Chambre se prononce sur l’affaire par
@@ -689,6 +708,13 @@ Motivation des arrêts et décisions
 1. Les arrêts, ainsi que les décisions déclarant des requêtes recevables ou irrecevables, sont motivés.
 2. Si l’arrêt n’exprime pas en tout ou en partie l’opinion unanime des juges, tout
 juge a le droit d’y joindre l’exposé de son opinion séparée.
+
+12
+
+0.101
+
+Convention
+
 Art. 46
 
 Force obligatoire et exécution des arrêts
@@ -709,13 +735,6 @@ sur les autres questions dont la Cour ou le Comité des Ministres pourraient avo
 connaître par suite de l’introduction d’un recours prévu par la Convention.
 3. La décision du Comité des Ministres de demander un avis à la Cour est prise par
 un vote à la majorité des représentants ayant le droit de siéger au Comité.
-
-12
-
-0.101
-
-Convention
-
 Art. 48
 
 Compétence consultative de la Cour
@@ -738,8 +757,18 @@ Art. 51
 
 Privilèges et immunités des juges
 
-Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe4 et dans les accords conclus au
+Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe7 et dans les accords conclus au
 titre de cet article.
+
+7
+
+RS 0.192.030
+
+13
+
+0.101
+
+Droits de l'homme et libertés fondamentales
 
 Titre III
 
@@ -762,20 +791,8 @@ Art. 54
 Pouvoirs du Comité des Ministres
 
 Aucune disposition de la présente Convention ne porte atteinte aux pouvoirs conférés
-au Comité des Ministres par le Statut du Conseil de l’Europe5.
-
-4
-5
-
-RS 0.192.030
-RS 0.192.030
-
-13
-
-0.101
+au Comité des Ministres par le Statut du Conseil de l’Europe8.
 Art. 55
-
-Droits de l'homme et libertés fondamentales
 
 Renonciation à d’autres modes de règlement des différends
 
@@ -799,6 +816,16 @@ Conseil de l’Europe aura reçu cette notification.
 article, peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des
 territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour
 connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention.
+8
+
+14
+
+RS 0.192.030
+
+0.101
+
+Convention
+
 Art. 57
 
 Réserves
@@ -820,12 +847,6 @@ adressée au Secrétaire Général du Conseil de l’Europe, qui en informe les 
 intéressée des obligations contenues dans la présente Convention en ce qui concerne
 tout fait qui, pouvant constituer une violation de ces obligations, aurait été accompli
 par elle antérieurement à la date à laquelle la dénonciation produit effet.
-14
-
-0.101
-
-Convention
-
 3. Sous la même réserve cesserait d’être Partie à la présente Convention toute Partie
 contractante qui cesserait d’être membre du Conseil de l’Europe.
 4. La Convention peut être dénoncée conformément aux dispositions des paragraphes précédents en ce qui concerne tout territoire auquel elle a été déclarée applicable aux termes de l’art. 56.
@@ -840,12 +861,6 @@ ratification.
 3. Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
 4. Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du
 Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
-Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera des copies
-certifiées conformes à tous les signataires.
-
-(Suivent les signatures)
 
 15
 
@@ -853,7 +868,13 @@ certifiées conformes à tous les signataires.
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 14 juin 20066
+Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes faisant
+également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
+l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera des copies
+certifiées conformes à tous les signataires.
+(Suivent les signatures)
+
+Champ d’application le 14 juin 20069
 Etats parties
 
 Ratification
@@ -893,13 +914,6 @@ Monaco*
 Norvège
 Pays-Bas
 Antilles néerlandaises a
-Pologne
-Portugal*
-Roumanie
-Royaume-Uni*
-Akrotiri et Dhekelia* a b
-Anguillaa c d
-Bermudesa c d
 
 2 octobre
 1996
@@ -956,19 +970,6 @@ Bermudesa c d
 31 août
 1954
 1er décembre 1955
-19 janvier
-1993
-9 novembre 1978
-20 juin
-1994
-8 mars
-1951
-1er avril
-2004
-23 octobre
-1953
-23 octobre
-1953
 
 2 octobre
 3 septembre
@@ -1003,15 +1004,8 @@ Bermudesa c d
 3 septembre
 31 août
 31 décembre
-19 janvier
-9 novembre
-20 juin
-3 septembre
-1er mai
-23 novembre
-23 novembre
 
-6
+9
 
 16
 
@@ -1048,16 +1042,9 @@ Bermudesa c d
 1953
 1954
 1955
-1993
-1978
-1994
-1953
-2004
-1953
-1953
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.101
 
@@ -1067,25 +1054,39 @@ Etats parties
 
 Ratification
 
+Pologne
+19 janvier
+Portugal*
+9 novembre
+Roumanie
+20 juin
+Royaume-Uni*
+8 mars
+Akrotiri et Dhekelia* a b
+1er avril
+Anguillaa c d
+23 octobre
+23 octobre
+Bermudesa c d
 Géorgie du Sud et Iles Sandwich
 du Suda c e
 23 octobre
+23 octobre
 Gibraltara c e
-23 octobre
-23 octobre
 Guerneseya c e
+23 octobre
 Ile de Mana b
 23 octobre
+23 octobre
 Iles Caymana e
-23 octobre
-23 octobre
 Iles Falklanda c
+23 octobre
 Iles Turques et Caïquesa d
 23 octobre
+23 octobre
 Iles Vierges britanniquesa
-23 octobre
-23 octobre
 Jerseya b
+23 octobre
 Montserrata c d
 23 octobre
 Sainte-Hélène et dépendances
@@ -1123,6 +1124,30 @@ e
 f
 
 Entrée en vigueur
+
+1993
+1978
+1994
+1951
+2004
+1953
+1953
+
+19 janvier
+9 novembre
+20 juin
+3 septembre
+1er mai
+23 novembre
+23 novembre
+
+1993
+1978
+1994
+1953
+2004
+1953
+1953
 
 1953
 1953

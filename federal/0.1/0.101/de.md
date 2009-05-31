@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)"
 short: "EMRK"
 lang: "de"
-version: "2006-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20060614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20060614-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 28. November 1974
 In Kraft getreten für die Schweiz am 28. November 1974
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 22. August 2006)
+(Stand am 1. Juni 2009)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarats in Anbetracht der Allgemeinen Erklärung der Menschenrechte, die am 10. Dezember
 1948 von der Generalversammlung der Vereinten Nationen verkündet worden ist;
@@ -39,11 +39,7 @@ der Freiheit und Rechtsstaatlichkeit besitzen, die ersten Schritte auf dem Weg z
 einer kollektiven Garantie bestimmter in der Allgemeinen Erklärung aufgeführter
 Rechte zu unternehmen –
 haben folgendes vereinbart:
-Art. 1
 
-Verpflichtung zur Achtung der Menschenrechte
-
-Die Hohen Vertragsparteien sichern allen ihrer Hoheitsgewalt unterstehenden Personen die in Abschnitt I bestimmten Rechte und Freiheiten zu.
 AS 1974 2151; BBl 1974 I 1035
 1
 Bereinigte Übersetzung der EMRK unter Berücksichtigung des Prot. Nr. 11
@@ -59,8 +55,13 @@ Siehe SR 0.101.09 Art. 1, 2 Ziff. 1-3
 1
 
 0.101
+Art. 1
 
 Menschenrechte und Grundfreiheiten
+
+Verpflichtung zur Achtung der Menschenrechte
+
+Die Hohen Vertragsparteien sichern allen ihrer Hoheitsgewalt unterstehenden Personen die in Abschnitt I bestimmten Rechte und Freiheiten zu.
 
 Abschnitt I: Rechte und Freiheiten
 Art. 2
@@ -97,6 +98,9 @@ Verbot der Sklaverei und der Zwangsarbeit
 (1) Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden.
 (2) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten.
 (3) Nicht als Zwangs- oder Pflichtarbeit im Sinne dieses Artikels gilt
+
+2
+
 a)
 
 eine Arbeit, die üblicherweise von einer Person verlangt wird, der unter den
@@ -116,6 +120,10 @@ d)
 
 eine Arbeit oder Dienstleistung, die zu den üblichen Bürgerpflichten gehört.
 
+0.101
+
+Konvention
+
 Art. 5
 
 Recht auf Freiheit und Sicherheit
@@ -125,13 +133,7 @@ den folgenden Fällen und nur auf die gesetzlich vorgeschriebene Weise entzogen
 werden:
 a)
 
-2
-
 rechtmässiger Freiheitsentzug nach Verurteilung durch ein zuständiges Gericht;
-
-0.101
-
-Konvention
 
 b)
 
@@ -170,14 +172,7 @@ zu beantragen, dass ein Gericht innerhalb kurzer Frist über die Rechtmässigkei
 Freiheitsentzugs entscheidet und ihre Entlassung anordnet, wenn der Freiheitsentzug
 nicht rechtmässig ist.
 (5) Jede Person, die unter Verletzung dieses Artikels von Festnahme oder Freiheitsentzug betroffen ist, hat Anspruch auf Schadensersatz.
-Art. 6
 
-Recht auf ein faires Verfahren
-
-(1) Jede Person hat ein Recht darauf, dass über Streitigkeiten in Bezug auf ihre zivilrechtlichen Ansprüche und Verpflichtungen oder über eine gegen sie erhobene strafrechtliche Anklage von einem unabhängigen und unparteiischen, auf Gesetz beruhenden Gericht in einem fairen Verfahren, öffentlich und innerhalb angemessener
-Frist verhandelt wird. Das Urteil muss öffentlich verkündet werden; Presse und
-Öffentlichkeit können jedoch während des ganzen oder eines Teiles des Verfahrens
-ausgeschlossen werden, wenn dies im Interesse der Moral, der öffentlichen Ordnung
 4
 
 Redaktionelle Änd. auf Grund der Übersetzungskonferenz der deutschsprachigen Länder
@@ -186,9 +181,16 @@ Redaktionelle Änd. auf Grund der Übersetzungskonferenz der deutschsprachigen L
 3
 
 0.101
+Art. 6
 
 Menschenrechte und Grundfreiheiten
 
+Recht auf ein faires Verfahren
+
+(1) Jede Person hat ein Recht darauf, dass über Streitigkeiten in Bezug auf ihre zivilrechtlichen Ansprüche und Verpflichtungen oder über eine gegen sie erhobene strafrechtliche Anklage von einem unabhängigen und unparteiischen, auf Gesetz beruhenden Gericht in einem fairen Verfahren, öffentlich und innerhalb angemessener
+Frist verhandelt wird. Das Urteil muss öffentlich verkündet werden; Presse und
+Öffentlichkeit können jedoch während des ganzen oder eines Teiles des Verfahrens
+ausgeschlossen werden, wenn dies im Interesse der Moral, der öffentlichen Ordnung
 oder der nationalen Sicherheit in einer demokratischen Gesellschaft liegt, wenn die
 Interessen von Jugendlichen oder der Schutz des Privatlebens der Prozessparteien es
 verlangen oder – soweit das Gericht es für unbedingt erforderlich hält – wenn unter
@@ -235,6 +237,13 @@ Strafe verhängt werden.
 (2) Dieser Artikel schliesst nicht aus, dass jemand wegen einer Handlung oder
 Unterlassung verurteilt oder bestraft wird, die zur Zeit ihrer Begehung nach den von
 den zivilisierten Völkern anerkannten allgemeinen Rechtsgrundsätzen strafbar war.
+
+4
+
+0.101
+
+Konvention
+
 Art. 8
 
 Recht auf Achtung des Privat- und Familienlebens
@@ -244,13 +253,6 @@ Wohnung und ihrer Korrespondenz.
 (2) Eine Behörde darf in die Ausübung dieses Rechts nur eingreifen, soweit der Eingriff gesetzlich vorgesehen und in einer demokratischen Gesellschaft notwendig ist
 für die nationale oder öffentliche Sicherheit, für das wirtschaftliche Wohl des Landes, zur Aufrechterhaltung der Ordnung, zur Verhütung von Straftaten, zum Schutz
 der Gesundheit oder der Moral oder zum Schutz der Rechte und Freiheiten anderer.
-
-4
-
-0.101
-
-Konvention
-
 Art. 9
 
 Gedanken-, Gewissens- und Religionsfreiheit
@@ -283,18 +285,19 @@ Versammlungs- und Vereinigungsfreiheit
 (1) Jede Person hat das Recht, sich frei und friedlich mit anderen zu versammeln
 und sich frei mit anderen zusammenzuschliessen; dazu gehört auch das Recht, zum
 Schutz seiner Interessen Gewerkschaften zu gründen und Gewerkschaften beizutreten.
+
+5
+
+0.101
+
+Menschenrechte und Grundfreiheiten
+
 (2) Die Ausübung dieser Rechte darf nur Einschränkungen unterworfen werden, die
 gesetzlich vorgesehen und in einer demokratischen Gesellschaft notwendig sind für
 die nationale oder öffentliche Sicherheit, zur Aufrechterhaltung der Ordnung oder
 zur Verhütung von Straftaten, zum Schutz der Gesundheit oder der Moral oder zum
 Schutz der Rechte und Freiheiten anderer. Dieser Artikel steht rechtmässigen Einschränkungen der Ausübung dieser Rechte für Angehörige der Streitkräfte, der Polizei oder der Staatsverwaltung nicht entgegen.
-
-5
-
-0.101
 Art. 12
-
-Menschenrechte und Grundfreiheiten
 
 Recht auf Eheschliessung
 
@@ -331,6 +334,13 @@ den Generalsekretär des Europarats umfassend über die getroffenen Massnahmen
 und deren Gründe. Sie unterrichtet den Generalsekretär des Europarats auch über den
 Zeitpunkt, zu dem diese Massnahmen ausser Kraft getreten sind und die Konvention
 wieder volle Anwendung findet.
+
+6
+
+0.101
+
+Konvention
+
 Art. 16
 
 Beschränkungen der politischen Tätigkeit ausländischer Personen
@@ -343,15 +353,7 @@ Verbot des Missbrauchs der Rechte
 
 Diese Konvention ist nicht so auszulegen, als begründe sie für einen Staat, eine
 Gruppe oder eine Person das Recht, eine Tätigkeit auszuüben oder eine Handlung
-vorzunehmen, die darauf abzielt, die in der Konvention festgelegten Rechte und Frei-
-
-6
-
-0.101
-
-Konvention
-
-heiten abzuschaffen oder sie stärker einzuschränken, als es in der Konvention vorgesehen ist.
+vorzunehmen, die darauf abzielt, die in der Konvention festgelegten Rechte und Freiheiten abzuschaffen oder sie stärker einzuschränken, als es in der Konvention vorgesehen ist.
 Art. 18
 
 Begrenzung der Rechtseinschränkungen
@@ -382,7 +384,13 @@ Rechtsgelehrte von anerkanntem Ruf sein.
 (2) Die Richter gehören dem Gerichtshof in ihrer persönlichen Eigenschaft an.
 (3) Während ihrer Amtszeit dürfen die Richter keine Tätigkeit ausüben, die mit ihrer
 Unabhängigkeit, ihrer Unparteilichkeit oder mit den Erfordernissen der Vollzeitbeschäftigung in diesem Amt unvereinbar ist; alle Fragen, die sich aus der Anwendung dieses Absatzes ergeben, werden vom Gerichtshof entschieden.
+
+7
+
+0.101
 Art. 22
+
+Menschenrechte und Grundfreiheiten
 
 Wahl der Richter
 
@@ -395,12 +403,6 @@ Amtszeit
 
 (1) Die Richter werden für sechs Jahre gewählt. Ihre Wiederwahl ist zulässig. Jedoch endet die Amtszeit der Hälfte der bei der ersten Wahl gewählten Richter nach
 drei Jahren.
-7
-
-0.101
-
-Menschenrechte und Grundfreiheiten
-
 (2) Die Richter, deren Amtszeit nach drei Jahren endet, werden unmittelbar nach
 ihrer Wahl vom Generalsekretär des Europarats durch das Los bestimmt.
 (3) Um soweit wie möglich sicherzustellen, dass die Hälfte der Richter alle drei
@@ -420,11 +422,24 @@ Art. 24
 Entlassung
 
 Ein Richter kann nur entlassen werden, wenn die anderen Richter mit Zweidrittelmehrheit entscheiden, dass er die erforderlichen Voraussetzungen nicht mehr erfüllt.
-Art. 25
+Art. 255
 
 Kanzlei und wissenschaftliche Mitarbeiter
 
 Der Gerichtshof hat eine Kanzlei, deren Aufgaben und Organisation in der Verfahrensordnung des Gerichtshofs festgelegt werden. Der Gerichtshof wird durch wissenschaftliche Mitarbeiter unterstützt.
+
+5
+
+8
+
+Siehe die provisorische Änderung gemäss Prot. Nr. 14 vom 13. Mai 2004, in Kraft seit
+1. Juni 2009 (SR 0.101.094). Eine Liste der Vetragsstaaten, welche die provisorische Anwendung dieser Bestimmung angenommen haben, ist auf http://conventions.coe.int zu
+finden.
+
+0.101
+
+Konvention
+
 Art. 26
 
 Plenum des Gerichtshofs
@@ -452,7 +467,7 @@ e)
 
 wählt den Kanzler und einen oder mehrere stellvertretende Kanzler.
 
-Art. 27
+Art. 276
 
 Ausschüsse, Kammern und Grosse Kammer
 
@@ -460,12 +475,6 @@ Ausschüsse, Kammern und Grosse Kammer
 Gerichtshof in Ausschüssen mit drei Richtern, in Kammern mit sieben Richtern und
 in einer Grossen Kammer mit siebzehn Richtern. Die Kammern des Gerichtshofs
 bilden die Ausschüsse für einen bestimmten Zeitraum.
-8
-
-0.101
-
-Konvention
-
 (2) Der Kammer und der Grossen Kammer gehört von Amts wegen der für den als
 Partei beteiligten Staat gewählte Richter oder, wenn ein solcher nicht vorhanden ist
 oder er an den Sitzungen nicht teilnehmen kann, eine von diesem Staat benannte
@@ -476,7 +485,7 @@ die Grosse Kammer verwiesen, so dürfen Richter der Kammer, die das Urteil gefä
 hat, der Grossen Kammer nicht angehören; das gilt nicht für den Präsidenten der
 Kammer und den Richter, welcher in der Kammer für den als Partei beteiligten Staat
 mitgewirkt hat.
-Art. 28
+Art. 287
 
 Unzulässigkeitserklärungen der Ausschüsse
 
@@ -484,7 +493,24 @@ Ein Ausschuss kann durch einstimmigen Beschluss eine nach Artikel 34 erhobene
 Individualbeschwerde für unzulässig erklären oder im Register streichen, wenn eine
 solche Entscheidung ohne weitere Prüfung getroffen werden kann. Die Entscheidung
 ist endgültig.
+
+6
+
+7
+
+Siehe die provisorische Änderung gemäss Prot. Nr. 14 vom 13. Mai 2004, in Kraft seit
+1. Juni 2009 (SR 0.101.094). Eine Liste der Vetragsstaaten, welche die provisorische Anwendung dieser Bestimmung angenommen haben, ist auf http://conventions.coe.int zu
+finden.
+Siehe die provisorische Änderung gemäss Prot. Nr. 14 vom 13. Mai 2004, in Kraft seit
+1. Juni 2009 (SR 0.101.094). Eine Liste der Vetragsstaaten, welche die provisorische Anwendung dieser Bestimmung angenommen haben, ist auf http://conventions.coe.int zu
+finden.
+
+9
+
+0.101
 Art. 29
+
+Menschenrechte und Grundfreiheiten
 
 Entscheidungen der Kammern über die Zulässigkeit und
 Begründetheit
@@ -515,12 +541,8 @@ oder wenn die Sache nach Artikel 43 an sie verwiesen worden ist, und
 b)
 
 behandelt Anträge nach Artikel 47 auf Erstattung von Gutachten.
-9
 
-0.101
 Art. 32
-
-Menschenrechte und Grundfreiheiten
 
 Zuständigkeit des Gerichtshofs
 
@@ -542,6 +564,12 @@ Individualbeschwerden
 Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisation
 oder Personengruppe, die behauptet, durch eine der Hohen Vertragsparteien in einem
 der in dieser Konvention oder den Protokollen dazu anerkannten Rechte verletzt zu
+10
+
+0.101
+
+Konvention
+
 sein, mit einer Beschwerde befasst werden. Die Hohen Vertragsparteien verpflichten
 sich, die wirksame Ausübung dieses Rechts nicht zu behindern.
 Art. 35
@@ -566,13 +594,6 @@ unzulässig, wenn er sie für unvereinbar mit dieser Konvention oder den Protoko
 dazu, für offensichtlich unbegründet oder für einen Missbrauch des Beschwerderechts hält.
 (4) Der Gerichtshof weist eine Beschwerde zurück, die er nach diesem Artikel für
 unzulässig hält. Er kann dies in jedem Stadium des Verfahrens tun.
-
-10
-
-0.101
-
-Konvention
-
 Art. 36
 
 Beteiligung Dritter
@@ -601,6 +622,11 @@ die Streitigkeit einer Lösung zugeführt worden ist oder
 c)
 
 eine weitere Prüfung der Beschwerde aus anderen vom Gerichtshof festgestellten Gründen nicht gerechtfertigt ist.
+11
+
+0.101
+
+Menschenrechte und Grundfreiheiten
 
 Der Gerichtshof setzt jedoch die Prüfung der Beschwerde fort, wenn die Achtung der
 Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt
@@ -630,13 +656,7 @@ Gütliche Einigung
 
 Im Fall einer gütlichen Einigung streicht der Gerichtshof durch eine Entscheidung,
 die sich auf eine kurze Angabe des Sachverhalts und der erzielten Lösung beschränkt, die Rechtssache in seinem Register.
-
-11
-
-0.101
 Art. 40
-
-Menschenrechte und Grundfreiheiten
 
 Öffentliche Verhandlung und Akteneinsicht
 
@@ -657,6 +677,13 @@ Art. 42
 Urteile der Kammern
 
 Urteile der Kammern werden nach Massgabe des Artikels 44 Absatz 2 endgültig.
+
+12
+
+0.101
+
+Konvention
+
 Art. 43
 
 Verweisung an die Grosse Kammer
@@ -692,13 +719,6 @@ wenn der Ausschuss der Grossen Kammer den Antrag auf Verweisung nach
 Artikel 43 abgelehnt hat.
 
 (3) Das endgültige Urteil wird veröffentlicht.
-
-12
-
-0.101
-
-Konvention
-
 Art. 45
 
 Begründung der Urteile und Entscheidungen
@@ -721,6 +741,13 @@ Gutachten
 
 (1) Der Gerichtshof kann auf Antrag des Ministerkomitees Gutachten über Rechtsfragen erstatten, welche die Auslegung dieser Konvention und der Protokolle dazu
 betreffen.
+
+13
+
+0.101
+
+Menschenrechte und Grundfreiheiten
+
 (2) Diese Gutachten dürfen keine Fragen zum Gegenstand haben, die sich auf den
 Inhalt oder das Ausmass der in Abschnitt I dieser Konvention und in den Protokollen
 dazu anerkannten Rechte und Freiheiten beziehen, noch andere Fragen, über die der
@@ -746,17 +773,11 @@ Art. 50
 Kosten des Gerichtshofs
 
 Die Kosten des Gerichtshofs werden vom Europarat getragen.
-
-13
-
-0.101
 Art. 51
-
-Menschenrechte und Grundfreiheiten
 
 Privilegien und Immunitäten der Richter
 
-Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats5 und den aufgrund jenes Artikels
+Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats8 und den aufgrund jenes Artikels
 geschlossenen Übereinkünften vorgesehen sind.
 
 Abschnitt III: Verschiedene Bestimmungen
@@ -772,14 +793,24 @@ Art. 53
 Wahrung anerkannter Menschenrechte
 
 Diese Konvention ist nicht so auszulegen, als beschränke oder beeinträchtige sie
-Menschenrechte und Grundfreiheiten, die in den Gesetzen einer Hohen Vertragspartei oder in einer anderen Übereinkunft, deren Vertragspartei sie ist, anerkannt
+Menschenrechte und Grundfreiheiten, die in den Gesetzen einer Hohen Vertrags8
+
+14
+
+SR 0.192.030
+
+0.101
+
+Konvention
+
+partei oder in einer anderen Übereinkunft, deren Vertragspartei sie ist, anerkannt
 werden.
 Art. 54
 
 Befugnisse des Ministerkomitees
 
 Diese Konvention berührt nicht die dem Ministerkomitee durch die Satzung des
-Europarats6 übertragenen Befugnisse.
+Europarats9 übertragenen Befugnisse.
 Art. 55
 
 Ausschluss anderer Verfahren zur Streitbeilegung
@@ -796,19 +827,6 @@ Generalsekretär des Europarats gerichtete Notifikation erklären, dass diese Ko
 findet, für deren internationale Beziehungen er verantwortlich ist.
 (2) Die Konvention findet auf jedes in der Erklärung bezeichnete Hoheitsgebiet ab
 dem dreissigsten Tag nach Eingang der Notifikation beim Generalsekretär des Europarats Anwendung.
-
-5
-6
-
-14
-
-SR 0.192.030
-SR 0.192.030
-
-0.101
-
-Konvention
-
 (3) In den genannten Hoheitsgebieten wird diese Konvention unter Berücksichtigung der örtlichen Notwendigkeiten angewendet.
 (4) Jeder Staat, der eine Erklärung nach Absatz 1 abgegeben hat, kann jederzeit
 danach für eines oder mehrere der in der Erklärung bezeichneten Hoheitsgebiete
@@ -822,7 +840,17 @@ Vorbehalte
 Konvention anbringen, soweit ein zu dieser Zeit in seinem Hoheitsgebiet geltendes
 Gesetz mit der betreffenden Bestimmung nicht übereinstimmt. Vorbehalte allgemeiner Art sind nach diesem Artikel nicht zulässig.
 (2) Jeder nach diesem Artikel angebrachte Vorbehalt muss mit einer kurzen Darstellung des betreffenden Gesetzes verbunden sein.
+
+9
+
+SR 0.192.030
+
+15
+
+0.101
 Art. 58
+
+Menschenrechte und Grundfreiheiten
 
 Kündigung
 
@@ -849,13 +877,6 @@ auf. Sie bedarf der Ratifikation. Die Ratifikationsurkunden werden beim Generals
 Kraft.
 (3) Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der
 Hinterlegung seiner Ratifikationsurkunde in Kraft.
-
-15
-
-0.101
-
-Menschenrechte und Grundfreiheiten
-
 (4) Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats
 das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie
 ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.
@@ -869,7 +890,7 @@ wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im 
 
 Konvention
 
-Geltungsbereich am 14. Juni 20067
+Geltungsbereich am 14. Juni 200610
 Vertragsstaaten
 
 Ratifikation
@@ -958,9 +979,9 @@ Spanien*
 28. Juni
 4. Oktober
 
-7
+10
 
-In-Kraft-Treten
+Inkrafttreten
 
 1996
 1996
@@ -1089,70 +1110,57 @@ In-Kraft-Treten
 1979
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
 
 17
 
 0.101
 
-Vertragsstaaten
-
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
 
 Ratifikation
 
 Tschechische Republik*
-18. März
 Türkei
-18. Mai
 Ukraine*
-11. September
 Ungarn
-5. November
 Vereinigtes Königreich*
-8. März
 Akrotiri und Dhekeliaa c
-1. April
-23. Oktober
 Anguillaa b d
 Bermudasa b d
-23. Oktober
-Britische Jungferninselna 23. Oktober
-23. Oktober
+Britische Jungferninselna
 Falklandinselna b e
 Gibraltara b e
-23. Oktober
 Guernseya b f
-23. Oktober
-23. Oktober
 Insel Mana c
 Jerseya c
-23. Oktober
 Kaimaninselna f
-23. Oktober
-23. Oktober
 Montserrata b d
-St. Helena und Nebengebiete (Ascension und Tristan
-da Cunha)a b d
-23. Oktober
+St. Helena und Nebengebiete (Ascension und
+Tristan da Cunha)a b d
 Südgeorgien und Südliche
-23. Oktober
 Sandwichinselna b e
-Turks- und Caicosinselna d 23. Oktober
+Turks- und Caicosinselna d
 Zypern
-6. Oktober
-*
 
-a
-b
-c
-d
-e
-f
-
-18
-
-In-Kraft-Treten
+18. März
+18. Mai
+11. September
+5. November
+8. März
+1. April
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
+23. Oktober
 
 1992
 1954
@@ -1205,11 +1213,17 @@ In-Kraft-Treten
 1953
 1953
 
+23. Oktober
+
 1953
 
 23. November
 
 1953
+
+23. Oktober
+23. Oktober
+6. Oktober
 
 1953
 1953
@@ -1223,11 +1237,23 @@ In-Kraft-Treten
 1953
 1962
 
+*
+
+a
+b
+c
+d
+e
+f
+
+18
+
+Inkrafttreten
+
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des Europarates:
+http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Anwendungserklärung nach Art. 56.
 Erklärung gemäss Art. 34 der Konvention.
 Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den
