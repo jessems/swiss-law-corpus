@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/179172/fr"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/179173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Chapitre 1
 Conditions de travail
 
 Art. 1 – Durée du travail
-– Janvier et février
+–Janvier et février
 
 37 heures ½ par semaine
 
@@ -103,15 +103,14 @@ d’un mois pour la fin d’un mois;
 
 de deux mois pour la fin d’un mois;
 
-– d ès la 10 e année de travail et l’âge de 40 ans
-révolus :
+– dès la 10 e année de travail et l’âge de 40 ans révolus :
 
 de trois mois pour la fin d’un mois.
 
 Les congés devront être signifiés par écrit.
-
 En cas de licenciement économique exclusivement, l’employeur accorde trois heures payées par semaine pour la recherche d’un nouvel emploi, cependant avec la réserve que
 l’ouvrier lui présente un justificatif prouvant ses démarches.
+
 6.1 – Résiliation immédiate
 Pourront être congédiés sur-le-champ les travailleurs coupables de manquements aux règlements du chantier, aux ordres et instructions donnés, aux règles de la convenance ou qui
 se présentent sur le chantier en état d’ivresse.
@@ -122,9 +121,26 @@ Lorsqu’une entreprise n’a pas la possibilité d’occuper des travailleurs p
 Commission professionnelle paritaire, de lui trouver un autre emploi. Si tel est le cas et si le cas de maladie en cours ou de l’accident est couvert par l’assurance, la protection contre
 le licenciement prévue à l’alinéa ci-dessus devient caduque.
 
-Chapitre 3 Salaires et indemnités
+Chapitre 3
+
+Salaires et indemnités
+
 Art. 8 (2) – Salaires (tarifs minima)
-Salaires horaires Salaires mensuels
+Les salaires réels de toutes les catégories professionnelles sont augmentés de 2% dès le 1 er janvier 2009.
+Lesdits salaires sont arrondis aux 5 centimes supérieurs concernant les salaires horaires, et aux 5 francs supérieurs concernant les salaires mensuels. (3)
+
+a)
+
+b)
+
+c)
+
+d)
+
+Salaires horaires
+
+Salaires mensuels
+
 2009
 
 2009
@@ -147,25 +163,68 @@ Salaires horaires Salaires mensuels
 
 5 300 F
 
-a) Chef d’équipe :
+1re année de pratique après l’apprentissage
 
-b) Jardinier avec CFC ou diplôme équivalent :
-1re année de pratique après l’apprentissage 24,50 F 4 510 F
-2e année de pratique après l’apprentissage 25,75 F 4 745 F
-3e année de pratique après l’apprentissage 26,75 F 4 930 F
-4e année de pratique après l’apprentissage 27,00 F 4 970 F
+24,50 F
 
-c) Aide-jardinier :
-1re année de pratique 23,40 F 4 310 F
+4 510 F
+
+2e année de pratique après l’apprentissage
+
+25,75 F
+
+4 745 F
+
+3e année de pratique après l’apprentissage
+
+26,75 F
+
+4 930 F
+
+4e année de pratique après l’apprentissage
+
+27,00 F
+
+4 970 F
+
+1re année de pratique
+
+23,40 F
+
+4 310 F
+
 dès le 4 e mois
 
-23,65 F 4 350 F
+23,65 F
 
-2e année de pratique 23,85 F 4 390 F
-3e année de pratique 24,10 F 4 440 F
-4e année de pratique 24,85 F 4 570 F
+4 350 F
 
-d) Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
+2e année de pratique
+
+23,85 F
+
+4 390 F
+
+3e année de pratique
+
+24,10 F
+
+4 440 F
+
+4e année de pratique
+
+24,85 F
+
+4 570 F
+
+Chef d’équipe :
+
+Jardinier avec CFC ou diplôme équivalent :
+
+Aide-jardinier :
+
+Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité
+prépondérante :
 Salaires horaires
 
 Salaires mensuels
@@ -222,9 +281,9 @@ b) pour les travaux du dimanche et des jours fériés
 
 Le nombre d’heures supplémentaires doit figurer sur les bulletins de salaire.
 Art. 11 – Allocation de fin d’année
+
 1. En fin d’année, ou au départ du travailleur, les entreprises verseront à tous les travailleurs rémunérés à l’heure un montant correspondant à 8,33% du salaire brut total réalisé au
 cours de l’année.
-
 2. Les travailleurs rémunérés au mois recevront un montant correspondant au salaire brut mensuel moyen réalisé au cours de l’année.
 Lorsque les rapports de travail n’ont pas duré pendant toute une année civile, les travailleurs reçoivent le jour de leur départ le 8,33% du salaire brut réalisé pendant la période
 concernée.
@@ -310,11 +369,19 @@ Lorsqu’un jour férié tombe sur un dimanche ou un jour non travaillé, c’es
 En outre, les chantiers seront fermés le 1 er mai.
 Art. 17 – Service militaire
 Les travailleurs ont droit, pendant les périodes de service obligatoire suisse, militaire, civil, ou dans la protection civile obligatoire, aux indemnités suivantes :
-a) inspection – sur présentation du livret de service et à condition que l’employé ait travaillé l’autre demi-journée prévue
+a)
+
+inspection – sur présentation du livret de service
+et à condition que l’employé ait travaillé l’autre demi-journée prévue
+
+b)
+
+cours de répétition
+
+c)
 
 100%
 
-b) cours de répétition
 –
 
 pour les travailleurs sans charge légale de famille
@@ -334,15 +401,15 @@ assurant une ou plusieurs charges légales effectives de famille
 
 100%
 
-c) journée de recrutement pour les jeunes travailleurs
+journée de recrutement pour les jeunes travailleurs
+
+100%
+
 17.1 – Droits aux indemnités
 Le droit aux indemnités est acquis à tout travailleur ayant travaillé pendant 300 jours au moins dans la profession dans le canton de Genève, dont au moins 150 dans l’année
 précédant immédiatement le cours. Une école de recrues ne peut être invoquée pour réduire ces délais.
 L’article 324a CO est réservé pour les cas où le travailleur ne remplirait pas les conditions posées par cette disposition.
 Art. 18 – Allocations familiales
-
-100%
-
 Les travailleurs assujettis à la loi genevoise sur les allocations familiales ont droit aux prestations fixées par la loi et les statuts ou règlements de la caisse de compensation.
 Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
 
@@ -419,6 +486,7 @@ professionnel, il est institué une contribution professionnelle dont le montant
 – pour le travailleur : 0,7% du salaire brut, selon décompte AVS, retenu à chaque paie par l’employeur;
 – pour les travailleurs liés à la présente convention, une contribution supplémentaire de 0,3% est prélevée au titre de la formation et du perfectionnement professionnels;
 – pour l’employeur : 0,5% du salaire brut de l’ensemble des travailleurs, selon décompte AVS.
+
 Cette contribution est ensuite versée par l’employeur au fonds paritaire géré par la Commission paritaire professionnelle, conformément à un règlement ad hoc signé par les parties
 contractantes.
 Les caisses de compensation professionnelles garantissent la répartition trimestrielle des fonds recueillis, entre la Commission paritaire professionnelle et chaque syndicat reconnu,
@@ -502,8 +570,8 @@ Intitulé
 
 J 1 50.61
 
-Convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à
-Genève le 21 février 2007
+Convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue
+à Genève le 21 février 2007
 
 Date
 d'adoption
@@ -517,12 +585,15 @@ vigueur
 
 23.04.2008
 25.02.2009
+29.04.2009
 
 01.06.2008
 01.05.2009
+01.06.2009
 
-a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
-fête légale et les jours fériés du 10.05.1844)
+a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
+et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 8
 2. n.t. : 8
+3. n. : avenant au chap. 3
