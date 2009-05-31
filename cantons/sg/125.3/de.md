@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.3"
 title: "Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80154/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/80155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16194"
 format: "pdf"
 ---
@@ -255,15 +255,16 @@ Wahlvorschläge
 a) Gültigkeit
 Art. 20bis.39
 1 Für Behörden, deren Mitglieder im Majorzwahlverfahren gewählt werden,
-können Wahlvorschläge eingereicht werden.
+können Wahlvorschläge eingereicht werden. Dem Wahlvorschlag für den
+Kreisgerichtspräsidenten sind die Belege für die Erfüllung der
+Wahlvoraussetzungen nach Art. 26 des Gerichtsgesetzes beizulegen.
 2
 Wahlvorschläge sind gültig, wenn sie:
 a) innert der angesetzten Frist der zuständigen Stelle der Gemeinde, bei
 kantonalen Wahlen dem zuständigen Departement eingereicht werden;
 b) unterzeichnet sind:
 1. von wenigstens 15 Stimmberechtigten des Wahlkreises bei der Wahl in
-Gemeindebehörden und Kreisgerichte sowie bei der Wahl von Vermittler
-und Vermittler-Stellvertreter;
+Gemeindebehörden und Kreisgerichte;
 2. von wenigstens 15 in kantonalen Angelegenheiten Stimmberechtigten bei
 der Wahl von Mitgliedern der Regierung und des Ständerates;
 b bis) höchstens gleich viele Kandidaten enthalten, als Mandate zu vergeben
@@ -277,7 +278,8 @@ Art. 20bisa.40
 Die Unterzeichner bestimmen einen Vertreter und einen Stellvertreter des
 Wahlvorschlags. Verzichten sie darauf, gelten die erste und zweite
 unterzeichnete Person als Vertreter und Stellvertreter.
-2 Der Vertreter, bei Verhinderung sein Stellvertreter, gibt im Namen der
+2
+Der Vertreter, bei Verhinderung sein Stellvertreter, gibt im Namen der
 Unterzeichner die zur Bereinigung von Wahlvorschlägen erforderlichen
 Erklärungen ab.
 Stille Wahl
@@ -287,14 +289,7 @@ Art. 20ter.41
 Stille Wahl ist möglich für:
 a) Ständerat und Regierung im zweiten Wahlgang;
 b) Kreisgerichte im ersten und im zweiten Wahlgang;
-c) Gemeindebehörden im zweiten Wahlgang;
-d) Vermittler und Vermittler-Stellvertreter im ersten und im zweiten
-
-Wahlgang, wenn die Gemeindeordnung sie vorsieht.
-Bestellen mehrere politische Gemeinden gemeinsam einen Vermittler und
-seinen Stellvertreter, ist stille Wahl im Wahlkreis möglich, wenn die
-Gemeindeordnungen der beteiligten Gemeinden sie vorsehen.
-2
+c) Gemeindebehörden im zweiten Wahlgang.
 
 b) Zustandekommen
 Art. 20quater.42
@@ -308,18 +303,17 @@ Departement, entscheidet über das Zustandekommen der stillen Wahl und
 veröffentlicht den Entscheid:
 a) bei der Wahl der Mitglieder von Ständerat und Regierung sowie von
 Kreisgerichten im kantonalen Amtsblatt;
-b) bei der Wahl von Gemeindebehörden sowie von Vermittler und
-Vermittler-Stellvertreter durch öffentlichen Anschlag sowie in den
-amtlichen Publikationsorganen.
+b) bei der Wahl von Gemeindebehörden durch öffentlichen Anschlag sowie
+in den amtlichen Publikationsorganen.
 Abgabe von Adressen
 Art. 21.
-1
-Der Stimmregisterführer hat die Adressen der Stimmberechtigten gegen
+1 Der Stimmregisterführer hat die Adressen der Stimmberechtigten gegen
 Bezahlung der Selbstkosten abzugeben, wenn sie für die
 Abstimmungswerbung verwendet werden.
 Stimmmaterial
 Art. 22.43
-1 Die Stimmberechtigten müssen spätestens drei Wochen vor dem
+1
+Die Stimmberechtigten müssen spätestens drei Wochen vor dem
 Abstimmungssonntag im Besitz des Stimmmaterials sein. Bei Proporzwahlen,
 bei zweiten Wahlgängen sowie bei am gleichen Tag stattfindenden weiteren
 Abstimmungen beträgt die Frist zehn Tage.
@@ -340,8 +334,7 @@ Wahlen vom zuständigen Departement erstellte kurze Wahlanleitung.
 Stimmzettel
 a) Gestaltung
 Art. 23.44
-1
-Der Stimmzettel trägt die Bezeichnung «Stimmzettel» und nennt den Kreis,
+1 Der Stimmzettel trägt die Bezeichnung «Stimmzettel» und nennt den Kreis,
 das Datum und den Gegenstand der Abstimmung.
 2
 Zur Unterscheidung verschiedener Vorlagen können die Stimmzettel
@@ -364,17 +357,22 @@ Art. 24bis.47
 Art. 24ter.48
 
 3. Durchführung der Abstimmung
-
 Stimmzettel
 a) Ausfüllen
 Art. 25.49
 1
 ...
-2 Stimmzettel sind handschriftlich auszufüllen oder zu ändern.
-3 Auf den Stimmzetteln für Majorzwahlen werden angekreuzt:
+
+2
+
+Stimmzettel sind handschriftlich auszufüllen oder zu ändern.
+Auf den Stimmzetteln für Majorzwahlen werden angekreuzt:
 a) Kandidatennamen, die auf den Stimmzetteln aufgedruckt sind;
 b) Namen von anderen wählbaren Personen, die der Stimmende auf leere
 Linien schreibt.
+
+3
+
 abis) Auszählung bei Majorzwahlen
 Art. 25bis.50
 1
@@ -390,13 +388,14 @@ Bei der Urne oder in einem Vorraum müssen jederzeit Stimmzettel in
 ausreichender Zahl vorhanden sein.
 Stimmgeheimnis
 Art. 27.
-1
-Das Stimmgeheimnis muss gewahrt werden.
-2 Das Urnenlokal ist so einzurichten, dass das Stimmgeheimnis gewährleistet
+1 Das Stimmgeheimnis muss gewahrt werden.
+2
+Das Urnenlokal ist so einzurichten, dass das Stimmgeheimnis gewährleistet
 ist.52
 Stimmabgabe
 Art. 28.
-1 Der Stimmberechtigte hat bei der Urne den Stimmausweis abzugeben.
+1
+Der Stimmberechtigte hat bei der Urne den Stimmausweis abzugeben.
 2 Darauf erhält er vom Stimmenzähler ein Kuvert, in das er einen Stimmzettel
 für jede Wahl und für jede Sachvorlage legen kann. Dann wirft der
 Stimmende das Kuvert in die Urne.
@@ -421,24 +420,25 @@ noch die Stimmenden in der Stimmabgabe beeinflussen oder ihnen beim
 Ausfüllen der Stimmzettel oder beim Einlegen in das Kuvert behilflich sein.
 Das gleiche Verbot gilt im Urnenraum oder bei der Wanderurne auch für
 andere Personen. Gebrechlichen darf eine Begleitperson helfen.
-4
-Niemand darf sich länger als nötig im Urnenraum oder bei der Wanderurne
+4 Niemand darf sich länger als nötig im Urnenraum oder bei der Wanderurne
 aufhalten.
 b) ausserhalb der Öffnungszeit
 Art. 30.
 1 Sofort nach Ablauf der Öffnungszeit ist die Urne so zu verschliessen und
 aufzubewahren, dass der Inhalt nicht verändert werden kann.
-2 Die Urne darf geöffnet werden: 54
+2
+Die Urne darf geöffnet werden: 54
 a) zur Fortsetzung der Abstimmung, wenn die für die Öffnungszeit
 zugeteilten Stimmenzähler anwesend sind;
 b) zur Zählung, wenn ein Ausschuss des Stimmbüros die Öffnung
 beaufsichtigt.
-
 Ungehinderter Urnenzugang
 Art. 31.
 1 Der ungehinderte Zugang zur Urne muss während der Öffnungszeit
 gewährleistet sein.
+
 2
+
 Es ist verboten, vor und im Gebäude: 55
 a) Stimmzettel oder Werbesachen zu verteilen;
 b) Gaben oder Unterschriften zu sammeln;
@@ -447,8 +447,7 @@ c) Getränke oder Speisen anzubieten.
 4. Ermittlung des Abstimmungsergebnisses
 Gültigkeit der Stimmzettel
 Art. 32.56
-1
-Ein Stimmzettel ist gültig, wenn er den Willen des Stimmenden klar
+1 Ein Stimmzettel ist gültig, wenn er den Willen des Stimmenden klar
 erkennen lässt.
 2 Ungültig sind Stimmzettel:
 a) die ohne Kuvert oder mit privatem Kuvert in die Urne geworfen worden
@@ -464,8 +463,7 @@ e) mit ehrverletzenden Bemerkungen.
 Wahlen
 a) massgebendes Stimmenmehr
 Art. 33.
-1
-Im ersten Wahlgang entscheidet das absolute Mehr. Es ist erreicht, wenn ein
+1 Im ersten Wahlgang entscheidet das absolute Mehr. Es ist erreicht, wenn ein
 Kandidat mehr als die Hälfte der gültigen Stimmen auf sich vereinigt.
 2 Das absolute Mehr wird für die Wahl jeder Behörde gesondert berechnet.
 3
@@ -483,11 +481,13 @@ Anwesenheit der Regierung57, bei den übrigen Wahlen in Anwesenheit des
 Stimmbüros durch den Vorsitzenden gezogen.
 c) Bereinigung der gültigen Stimmzettel
 Art. 35.58
-1 Auf den Stimmzetteln sind vom Stimmbüro zu streichen:
+1
+Auf den Stimmzetteln sind vom Stimmbüro zu streichen:
 a) die Kandidatennamen, soweit sie mehr als einmal geschrieben sind;
 b) Namen, die unleserlich sind oder den Kandidaten nicht genügend klar
 bezeichnen;
-b bis) Namen von nicht wählbaren Personen.
+bis
+b ) Namen von nicht wählbaren Personen.
 Sachabstimmungen
 Art. 36.
 1
@@ -505,13 +505,11 @@ a) eidgenössische Abstimmungen;
 b) kantonale Abstimmungen;
 c) Kreisgerichtswahlen;
 d) Gemeindeabstimmungen.
-
 3 Das Stimmbüro kann den Beginn der Zählarbeiten auf den Vormittag des
-
 Abstimmungssonntags festsetzen. Es stellt sicher, dass keine Teilergebnisse
 an die Öffentlichkeit gelangen.
-
 b) Auszählung
+
 Art. 38.
 1 Das Stimmbüro nimmt von der Zahl der Stimmberechtigten Kenntnis und
 ermittelt die Zahl60:
@@ -522,13 +520,15 @@ d) der für jeden Kandidaten oder der für oder gegen eine Vorlage
 abgegebenen gültigen Stimmen.
 c) Verfahren
 Art. 39.
-1 Ein Ausschuss des Stimmbüros vermischt den Inhalt der einzelnen Urnen
+1
+Ein Ausschuss des Stimmbüros vermischt den Inhalt der einzelnen Urnen
 vor der Auszählung.61
 2 Die Auszählung erfolgt in Gruppen von mindestens zwei Stimmenzählern. 62
 3
 Entstehen Meinungsverschiedenheiten oder Zweifel, so entscheidet das
 gesamte Stimmbüro.63
-4 Ein sehr knappes Abstimmungsergebnis ist nachzuzählen, bevor es zu
+4
+Ein sehr knappes Abstimmungsergebnis ist nachzuzählen, bevor es zu
 Protokoll genommen wird.64
 d) Protokoll
 Art. 40.65
@@ -536,7 +536,8 @@ Art. 40.65
 Das Stimmbüro der Gemeinde führt über die Abstimmungsergebnisse ein
 Protokoll. Es ist von Präsident, Schreiber und zwei weiteren Mitgliedern des
 Stimmbüros zu unterzeichnen.
-2 Die Protokolle der eidgenössischen und der kantonalen Abstimmungen sind
+2
+Die Protokolle der eidgenössischen und der kantonalen Abstimmungen sind
 sofort dem zuständigen Departement zuzustellen.
 3 Die Protokolle der Gemeindeabstimmungen sind dem zuständigen
 Departement zuzustellen.
@@ -544,20 +545,18 @@ e) Aufbewahrung der Stimmzettel
 Art. 41.66
 1 Die Stimmzettel werden, bei mehreren Abstimmungen getrennt, verpackt
 und vor dem gesamten Stimmbüro versiegelt.
-2
-Die Stimmzettel der eidgenössischen Abstimmungen sind sofort dem
+2 Die Stimmzettel der eidgenössischen Abstimmungen sind sofort dem
 zuständigen Departement zuzustellen oder nach Absprache mit dem
 Stimmbüro in geeigneter Weise in der Gemeindeverwaltung aufzubewahren.
-3
-Die Stimmzettel der kantonalen und der Gemeindeabstimmungen sind bis
+3 Die Stimmzettel der kantonalen und der Gemeindeabstimmungen sind bis
 zur rechtskräftigen Erledigung von Beschwerden, wenigstens aber einen
 Monat lang, von der Gemeinde aufzubewahren.
 f) Vorbehalt
 Art. 41bis.67
-1
-Gemeinden mit mehr als 10 000 Stimmberechtigten können das Verfahren
+1 Gemeinden mit mehr als 10 000 Stimmberechtigten können das Verfahren
 der Auszählung abweichend vom Gesetz durch Reglement ordnen.
-2 Das Reglement bedarf der Genehmigung des zuständigen Departementes. 68
+2
+Das Reglement bedarf der Genehmigung des zuständigen Departementes. 68
 Kantonales Ergebnis
 Art. 42. 69
 1 Das Stimmbüro meldet unverzüglich:
@@ -565,49 +564,50 @@ a) dem zuständigen Departement 70 die Ergebnisse der eidgenössischen und
 der kantonalen Abstimmungen;
 b) dem zuständigen Departement 71 zuhanden des Wahlbüros die Ergebnisse
 der National- und der Kantonsratswahlen;
-72
-c) ...
-2 Das zuständige Departement73 stellt das kantonale Abstimmungsergebnis
+c)72 ...
+2
+Das zuständige Departement73 stellt das kantonale Abstimmungsergebnis
 vorläufig zusammen. Die Regierung lässt es aufgrund der
 Abstimmungsprotokolle der Gemeinden endgültig feststellen.
 
 5. Bekanntgabe des Abstimmungsergebnisses
 Veröffentlichung
 Art. 43.
-1
-Das Gemeindeergebnis wird vom Stimmbüro durch öffentlichen Anschlag
+1 Das Gemeindeergebnis wird vom Stimmbüro durch öffentlichen Anschlag
 bekanntgegeben.
 2
 In eidgenössischen und kantonalen Abstimmungen gibt das zuständige
-
 Departement7475 das vorläufige kantonale Ergebnis bekannt. ... 76
-3 Die Regierung 77 lässt aufgrund der Protokolle das kantonale
+3
+Die Regierung 77 lässt aufgrund der Protokolle das kantonale
 Abstimmungsergebnis im Amtsblatt veröffentlichen.
 
 Wahlanzeige
 Art. 44. 78
-1 Dem vom Volk in eine kantonale Behörde oder in den Ständerat Gewählten
+1
+Dem vom Volk in eine kantonale Behörde oder in den Ständerat Gewählten
 zeigt das zuständige Departement79, dem durch die Bürgerschaft einer
 Gemeinde Gewählten der Rat die Wahl schriftlich an.
 Wahlablehnung und Rücktritt
 Art. 45.
-1 Mit der Wahlanzeige wird die Mitteilung verbunden, dass die Wahl als
+1
+Mit der Wahlanzeige wird die Mitteilung verbunden, dass die Wahl als
 angenommen gilt, wenn der Gewählte sie nicht innert vierzehn Tagen ablehnt.
 2 Rücktrittserklärungen sind der Behörde einzureichen, welche die Wahl
 angezeigt hat.
-3
-Die Vorschriften über den Amtszwang bleiben vorbehalten.
+3 Die Vorschriften über den Amtszwang bleiben vorbehalten.
 Beschwerden80
 Art. 46.
-1 Stimmberechtigte können bei kantonalen Abstimmungen bei der
+1
+Stimmberechtigte können bei kantonalen Abstimmungen bei der
 Regierung81 Beschwerde führen.82
-2 Die Beschwerde ist innert dreier Tage seit Bekanntwerden des
+2
+Die Beschwerde ist innert dreier Tage seit Bekanntwerden des
 Beschwerdegrundes schriftlich einzureichen, spätestens am dritten Tag nach
 der amtlichen Bekanntmachung des Ergebnisses. Die Beschwerde muss einen
 Antrag, eine kurze Darstellung des Sachverhaltes und eine Begründung
 enthalten. Sie ist zu unterzeichnen.83
-3
-Beschwerdegründe sind Unregelmässigkeiten, die bei der Vorbereitung oder
+3 Beschwerdegründe sind Unregelmässigkeiten, die bei der Vorbereitung oder
 Durchführung der Abstimmung vorgekommen sind. Als Kassationsgründe
 gelten sie, wenn sie von entscheidendem Einfluss auf das
 Abstimmungsergebnis gewesen sind oder sein konnten.84
@@ -626,13 +626,11 @@ Die Stimmberechtigten erhalten mit dem leeren Stimmzettel der
 Nationalratswahlen und der Kantonsratswahlen als weitere Stimmzettel alle
 amtlich veröffentlichten Wahllisten. Diese liegen auch bei der Urne oder in
 einem Vorraum auf.
-2
-Zusätzliche amtlich veröffentlichte Wahllisten werden zu den Selbstkosten
+2 Zusätzliche amtlich veröffentlichte Wahllisten werden zu den Selbstkosten
 abgegeben, wenn sie innert gesetzter Frist bestellt werden.
 b) kantonales Wahlbüro
 Art. 51.88
-1
-Die Regierung ernennt für die Nationalratswahlen und die
+1 Die Regierung ernennt für die Nationalratswahlen und die
 Kantonsratswahlen ein kantonales Wahlbüro. Die politischen Parteien sollen
 angemessen vertreten sein.
 2
@@ -640,7 +638,8 @@ Das kantonale Wahlbüro ermittelt unter Mitwirkung des zuständigen
 Departementes89 die Wahlergebnisse der Wahlkreise und des Kantons.
 Nationalrat
 Art. 52.
-1 Das zuständige Departement90 leitet das Vorverfahren der
+1
+Das zuständige Departement90 leitet das Vorverfahren der
 Nationalratswahlen.
 Kantonsrat
 a) Zahl der Mitglieder
@@ -648,42 +647,44 @@ Art. 53.91
 1
 Die Regierung stellt durch Verordnung die Zahl der Mitglieder des
 Kantonsrates im Wahlkreis fest.
-2 Grundlage der Berechnung ist die eidgenössische Statistik des jährlichen
-
+2
+Grundlage der Berechnung ist die eidgenössische Statistik des jährlichen
 Bevölkerungsstandes.
-3
-Stichtag ist der 1. Januar des zweitletzten Jahres vor dem Wahljahr.
-
+3 Stichtag ist der 1. Januar des zweitletzten Jahres vor dem Wahljahr.
 b) anwendbares Verfahrensrecht
+
 Art. 54.92
-1
-Die Mitglieder des Kantonsrates werden in sachgemässer Anwendung des in
+1 Die Mitglieder des Kantonsrates werden in sachgemässer Anwendung des in
 der Bundesgesetzgebung über die Wahl des Nationalrates vorgesehenen
 Verfahrens gewählt. 93
-2
-Für das Vorverfahren gelten in den Wahlkreisen gleiche Fristen.
+2 Für das Vorverfahren gelten in den Wahlkreisen gleiche Fristen.
 c) Vorverfahren
 Art. 55.94
-1 Das zuständige Departement leitet das Vorverfahren der Kantonsratswahlen.
+1
+Das zuständige Departement leitet das Vorverfahren der Kantonsratswahlen.
 cbis) Listenverbindungen
 Art. 55bis.95
-1 Unterzeichner von Wahlvorschlägen oder ihre Vertreter können
+1
+Unterzeichner von Wahlvorschlägen oder ihre Vertreter können
 übereinstimmend erklären, dass ihre Wahlvorschläge miteinander eine
 Listenverbindung bilden. Unterlistenverbindungen sind nicht zulässig.
-2 Gültig sind Listenverbindungen zwischen Wahlvorschlägen gleicher
+2
+Gültig sind Listenverbindungen zwischen Wahlvorschlägen gleicher
 Bezeichnung, wenn diese sich nur durch einen Zusatz zur Kennzeichnung des
 Geschlechtes, der Flügel einer Gruppierung, der Region oder des Alters
 unterscheiden.
-3 Listenverbindungen werden auf den Stimmzetteln angegeben.
+3
+Listenverbindungen werden auf den Stimmzetteln angegeben.
 d) Validierung
 Art. 56.96
-1
-Der Kantonsrat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
-2 Er entscheidet gleichzeitig auf Antrag der Regierung über
+1 Der Kantonsrat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
+2
+Er entscheidet gleichzeitig auf Antrag der Regierung über
 Kassationsbeschwerden.
 Verfassungsrat
 Art. 57.97
-1 Für den Verfassungsrat gelten die gleichen Vorschriften wie für den
+1
+Für den Verfassungsrat gelten die gleichen Vorschriften wie für den
 Kantonsrat.
 
 IV. Wahl der eidgenössischen Geschworenen98
@@ -693,7 +694,8 @@ Art. 58 bis 63. 99
 V. Strafbestimmungen
 Widerhandlungen
 Art. 64.100
-1 Mit Busse wird bestraft, wer:
+1
+Mit Busse wird bestraft, wer:
 a) einen Stimmausweis fälscht, verfälscht oder unberechtigterweise
 gebraucht;
 b) wissentlich einen gefälschten oder verfälschten Stimmausweis gebraucht
@@ -702,9 +704,11 @@ c) einem Stimmberechtigten einen ungültigen Stimmzettel aushändigt, um
 ihn zur ungültigen Stimmabgabe zu veranlassen;
 d) ...;
 e) vorsätzlich den Zugang zu den Urnen behindert oder stört.
-2 In leichten Fällen kann anstelle der Busse eine Verwarnung ausgesprochen
+2
+In leichten Fällen kann anstelle der Busse eine Verwarnung ausgesprochen
 werden.
-3 Versuch und Gehilfenschaft sind strafbar.
+3
+Versuch und Gehilfenschaft sind strafbar.
 4 Art. 279 ff. des Schweizerischen Strafgesetzbuches 101 bleiben vorbehalten.
 
 VI. Schlussbestimmungen
@@ -716,9 +720,9 @@ Verteilung des Stimmaterials und über die Gestaltung der Stimmzettel;
 b) die Vorschriften, die aufgrund von Art. 53, 54 und 55bis dieses Gesetzes
 für die Wahl des Kantonsrates gelten;
 c) weitere Vorschriften, soweit sie der Vollzug dieses Gesetzes erfordert.
-
 Änderung bisherigen Rechts
 a) Organisationsgesetz 104
+
 Art. 66. 105
 1
 
@@ -728,8 +732,7 @@ Art. 67. 107
 
 Aufhebung bisherigen Rechts
 Art. 68.
-1
-Das Gesetz über die Urnenabstimmungen vom 9. August 1954 108 wird
+1 Das Gesetz über die Urnenabstimmungen vom 9. August 1954 108 wird
 aufgehoben.
 Vollzugsbeginn
 Art. 69.
@@ -750,7 +753,8 @@ vom 11. April 1996, nGS 32-3 (sGS 125.1); IV. NG vom 1. April 1999, nGS
 34-42; V. Nachtrag vom 3. April 2003, nGS 38-39; Abschnitt II des III.
 Nachtrags zum GerG vom 7. November 2002, nGS 38-54 (sGS 941.1); VI.
 Nachtrag vom 30. Mai 2006, nGS 41-63; Abschnitt II Ziff. 1 des III.
-Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1);
+Abschnitt II Ziff. 1 des IV. Nachtrags zum GerG vom 1. Juni 2008, nGS 4452 (sGS 941.1).
 2 ABl 1969, 1465.
 3 nGS 25-61 (sGS 111.1)
 4 SR 312.0 (Art. 3 bis 6 sind aufgehoben).
@@ -789,10 +793,10 @@ Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 37 Fassung gemäss II. NG.
 38 Fassung gemäss VI. Nachtrag.
 
-39 Fassung gemäss VI. Nachtrag.
+39 Geändert durch IV. Nachtrag zum GerG.
 40 Fassung gemäss VI. Nachtrag.
-41 Fassung gemäss V. Nachtrag.
-42 Fassung gemäss VI. Nachtrag.
+41 Geändert durch IV. Nachtrag zum GerG.
+42 Geändert durch IV. Nachtrag zum GerG.
 43 Fassung gemäss VI. Nachtrag.
 44 Fassung gemäss VI. Nachtrag.
 45 Eingefügt durch VI. Nachtrag.
