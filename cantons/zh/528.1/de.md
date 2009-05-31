@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/131596/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/131602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "pdf"
 ---
@@ -38,38 +38,49 @@ eines A-, B- oder C-Ereignisses.
 2 Vorbehältlich des übergeordneten Rechts richtet sich der ABCSchutz auch bei bewaffneten Konflikten nach dieser Verordnung.
 § 2. In dieser Verordnung bedeuten:
 Begriffe
-a. ABC-Schutz
+ABC-Schutz
 Massnahmen zur Vorbereitung von Einsätzen bei und zur Bewältigung von A-, B- oder C-Ereignissen;
-b. A-Ereignis
-Ereignis mit Freisetzung von radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
+b.19 A-Ereignis
+Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
+radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden
+können;
+a.
 
-1. 4. 07 - 56
+1. 7. 09 - 65
 
 1
 
 528.1
+c.
+
+d.19
+
+e.
+
+f.
+
+g.
 
 Verordnung über den ABC-Schutz
 
-c. B-Ereignis
+B-Ereignis
 Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
 gentechnisch veränderten oder pathogenen Organismen, dessen
 Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
-d. C-Ereignis
-Ereignis mit Freisetzung von toxischen oder umweltgefährdenden
-Stoffen einschliesslich Öl, dessen Auswirkungen durch die direkt
-Betroffenen nicht bewältigt werden können;
-e. Partnerorganisationen
-die Partnerorganisationen im Sinne von Art. 3 des Bundesgesetzes
-über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober
-20028 sowie das Veterinärwesen;
-f. Einsatzkräfte
+C-Ereignis
+Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
+toxischen oder umweltgefährdenden Stoffen einschliesslich Öl,
+dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
+Partnerorganisationen
+die Partnerorganisationen im Sinne von Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 20028 sowie das Veterinärwesen;
+Einsatzkräfte
 Personal und Angehörige der Partnerorganisationen, Fachleute,
 insbesondere B-Fachberatende, Chemiefachberatende und Angehörige des Gewässerschutzpiketts des Amtes für Abfall, Wasser,
 Energie und Luft (AWEL);
-g. Messorganisation
+Messorganisation
 geführter und koordinierter Einsatz aller eigenen und zugewiesenen Mess- und Analysemittel zur Erfassung der Gefährdungslage
 im Kanton.
+
 Massnahmen
 zum Schutz der
 Bevölkerung in
@@ -130,7 +141,7 @@ Schutzmaterial zur Verfügung.
 Abs. 3 beim AMZ beantragen. Das AMZ stellt die Materialverteilung
 sicher.
 
-1. 4. 07 - 56
+1. 7. 09 - 65
 
 3
 
@@ -183,9 +194,8 @@ der Gebäudeversicherungsanstalt
 die Feuerwehr die ihr zugewiesenen Aufgaben im Bereich des ABCSchutzes erfüllen kann.
 2 Sie bestimmt je nach Bedarf Gemeinden mit grösseren Feuerwehren oder Berufsfeuerwehren als Stützpunkte für den ABC-Schutz
 und erstattet diesen die Kosten in der Höhe ihrer ungedeckten Aufwendungen für den ABC-Schutz.
-3 Die GVZ unterhält eine Inkassostelle für die von den Verursacherinnen oder Verursachern von A-, B- oder C-Ereignissen zu
-tragenden Kosten. Sie führt für die anspruchsberechtigten Stellen das
-Inkasso durch.
+3 Die GVZ führt eine zentrale Inkassostelle für die von den Verursacherinnen und Verursachern von A-, B- oder C-Ereignissen zu
+tragenden Kosten. Sie erlässt eine Verfügung über den Kostenersatz.19
 4 Die GVZ führt für die finanzielle Abwicklung der ABC-SchutzLeistungen eine eigene Kostenstelle.
 
 Vom Verursacher zu
@@ -235,7 +245,7 @@ ternehmen sowie öffentlichrechtlichen Körperschaften und Anstalten über die B
 Vereinbarungen über die künftige Beanspruchung von ABC-Schutz- spruchung
 ABC-Schutzleistungen abschliessen.
 leistungen
-1. 4. 07 - 56
+1. 7. 09 - 65
 
 5
 
@@ -346,7 +356,7 @@ sicher,
 e. entnehmen Proben und transportieren diese zum Labor.
 a.
 
-1. 4. 07 - 56
+1. 7. 09 - 65
 
 7
 
@@ -371,8 +381,7 @@ und verteilt diese Dokumente an die Feuerwehr,
 g. unterstützt die Feuerwehr und das Veterinäramt bei Dekontaminations- und Inaktivierungsmassnahmen,
 h. stellt die Triage und die Diagnostik von Umweltproben sicher,
 i.
-stellt bei Gefährdung durch Organismen die Überwachung
-(Monitoring) sicher,
+stellt bei Gefährdung durch Organismen die Überwachung (Monitoring) sicher,
 j.
 arbeitet zum Schutz der Einsatzkräfte vor Gefährdung durch
 Mikroorganismen mit dem Amt für Wirtschaft und Arbeit zusammen.
@@ -449,7 +458,7 @@ c. den Chemiefachberatenden und dem Gewässerschutzpikett des
 AWEL sowie den Gewässerschutzfachstellen in den Städten Zürich
 und Winterthur,
 d. weiteren nach Bedarf beigezogenen Stellen.
-1. 4. 07 - 56
+1. 7. 09 - 65
 
 9
 
@@ -505,19 +514,23 @@ wenn das Primärpikett nicht ausreicht.
 3 Die Chemiefachberatenden beraten die weiteren Einsatzkräfte
 bei der Bewältigung von C-Ereignissen.
 
+Schadenkataster und
+Meldepflicht
+
+§ 38. 1 Das AWEL führt einen Schadenkataster der C-Ereignisse
+im Kanton Zürich.
+
 10
 
 Verordnung über den ABC-Schutz
 
 528.1
 
-§ 38. 1 Das AWEL führt einen Schadenkataster der C-Ereignisse Schadenkataster und
-im Kanton Zürich.
-Meldepflicht
 2 Die Feuerwehren, die Gewässerschutzfachstellen der Städte
 Zürich und Winterthur, die Wasserschutzpolizei der Stadt Zürich und
 die kantonale Seepolizei melden dem AWEL die C-Ereignisse in
 ihrem Einsatzgebiet. Das AWEL erlässt hierzu eine Weisung.
+
 § 39. 1 Das Gewässerschutzlabor des AWEL stellt in den ihm Messung und
 gemäss § 6 der Verordnung über den Gewässerschutz4 zugewiesenen Untersuchung
 von SchadBereichen die Analyse von umweltrelevanten Schadstoffen sicher.
@@ -545,7 +558,7 @@ Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Ric
 Einsatzkräfte bei der Einsatzvorbereitung und im Einsatz mit den
 personellen und materiellen Mitteln des Betriebes.
 
-1. 4. 07 - 56
+1. 7. 09 - 65
 
 11
 
@@ -576,6 +589,8 @@ LS 131.1.
 16 SR 818.101.
 17 SR 916.40.
 18 Fassung gemäss Berichtigung vom 28. März 2007 (OS 62, 95).
+19 Fassung gemäss RRB vom 22. April 2009 (OS 64, 193; ABl 2009, 642). In Kraft
+seit 1. Juni 2009.
 2
 
 12
