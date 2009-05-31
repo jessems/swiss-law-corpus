@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli assegni familiari nell’agricoltura (LAF)1
 
 836.1
 
-del 20 giugno 1952 (Stato 1° gennaio 2009)
+del 20 giugno 1952 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera b e 64bis della Costituzione federale2;3
@@ -231,8 +231,8 @@ Specie e ammontare degli assegni
 
 Gli assegni familiari per gli agricoltori indipendenti comprendono gli assegni per i
 figli e gli assegni di formazione secondo l’articolo 3 capoverso 1 LAFam26. Gli
-importi di questi assegni corrispondono a quelli stabiliti nell’articolo 5 capoversi 1
-e 2 LAFam; nelle regioni di montagna tali importi sono aumentati di 20 franchi.
+importi di questi assegni corrispondono a quelli stabiliti nell’articolo 5 capoversi 1 e
+2 LAFam; nelle regioni di montagna tali importi sono aumentati di 20 franchi.
 Art. 8
 
 Compensazione
@@ -305,6 +305,7 @@ Esercizio concomitante delle attività di lavoratore agricolo
 e di piccolo contadino32
 
 1 I lavoratori agricoli, gli agricoltori indipendenti e gli alpigiani indipendenti hanno
+
 diritto ad assegni familiari conformemente alla presente legge soltanto se non riscuotono già altri assegni dello stesso genere per lo stesso figlio. Nessuno può ricevere
 simultaneamente gli assegni familiari come lavoratore agricolo, come agricoltore
 indipendente e come alpigiano indipendente. Il Consiglio federale disciplina i dettagli di questo concorso di diritti.33
@@ -533,7 +534,7 @@ ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis ca
 
 8
 
-RS 834.2
+[CS 5 807; RU 1954 460. RU 2008 3455 n. I 14]
 Nuovo testo giusta il n. I della LF del 10 ott. 1969, in vigore dal 1° gen. 1970
 (RU 1970 73 74; FF 1969 I 769).
 Abrogato dal n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
@@ -565,20 +566,18 @@ Art. 23a62
 1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7163 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.
-
-l’Accordo del 21 giugno 199964 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200465
-relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7266 nella loro
-versione aggiornata;
-
-b.67 la Convenzione del 4 gennaio 196068 istitutiva dell’Associazione europea di
+a.64 l’Accordo del 21 giugno 199965 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone, nella versione dei Protocolli del 26 ottobre
+200466 e del 27 maggio 200867 relativi all’estensione dell’Accordo ai nuovi
+Stati membri della Comunità europea, il suo allegato II e i regolamenti
+n. 1408/71 e n. 574/7268 nella loro versione aggiornata;
+b.69 la Convenzione del 4 gennaio 196070 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
 la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
-
 60
 61
 
@@ -587,28 +586,33 @@ membri della Comunità europea», questa espressione è riferita agli Stati cui 
 63
 
 64
+
 65
 66
-
 67
 68
+
+69
+70
 
 RS 831.10
 Introdotto dal n. I 11 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta l’art. 2 n. 14 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
+Nuovo testo giusta l’art. 2 n. 14 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
+circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
+dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
 sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
 riveduto.
+Nuovo testo giusta l’art. 3 n. 9 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
+RS 0.142.112.681.1
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
@@ -623,21 +627,21 @@ RS 0.632.31
 
 Assegni familiari
 
-VI.69 Disposizioni esecutive e finali
-Art. 2470
+VI.71 Disposizioni esecutive e finali
+Art. 2472
 
 Relazione con il diritto cantonale
 
 A complemento della presente legge, i Cantoni possono stabilire assegni più elevati
 o diversi e finanziarli riscuotendo contributi speciali.
-Art. 25 71
+Art. 25 73
 
-Applicabilità della LAFam72 e della LAVS73 74
+Applicabilità della LAFam74 e della LAVS75 76
 
-1 Nella misura in cui la presente legge e la LPGA75 non prevedono un’esaustiva
+1 Nella misura in cui la presente legge e la LPGA77 non prevedono un’esaustiva
 
 regolamentazione d’esecuzione, si applicano per analogia le disposizioni della
-LAFam e della LAVS.76
+LAFam e della LAVS.78
 2 L’articolo 49a della legge sull’AVS si applica per analogia al trattamento di dati
 
 personali; l’articolo 50a della legge sull’AVS è applicabile alla comunicazione di
@@ -653,14 +657,14 @@ Entrata in vigore ed esecuzione
 1 La presente legge entra in vigore il 1° gennaio 1953.
 2 Il Consiglio federale è incaricato di eseguirla; esso emana le disposizioni esecutive.
 
-69
-70
 71
 72
 73
 74
 75
 76
+77
+78
 
 10
 
