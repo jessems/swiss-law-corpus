@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.250.1"
 title: "Règlement d'utilisation du fonds cantonal des eaux"
 lang: "fr"
-version: "2007-02-07"
-source: "https://www.lexfind.ch/tolv/60352/fr"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/60353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11420"
 format: "pdf"
 ---
@@ -15,24 +15,33 @@ novembre
 1999
 
 Règlement
-d'utilisation du fonds cantonal des eaux
+d'utilisation du fonds cantonal des eaux (RUFCE)1)
+§
 
 Etat au
-7 février 2007
+er
+1 juin 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le fonds cantonal des eaux, du 23 juin 19991);
-vu la loi sur les eaux, du 24 mars 19532)
-vu la loi sur la protection des eaux, du 15 octobre 19843);
-vu la loi sur les subventions, du 1er février 19994);
+2)
+
+vu la loi sur le fonds cantonal des eaux, du 23 juin 1999 ;
+3)
+vu la loi sur les eaux, du 24 mars 1953
+4)
+vu la loi sur la protection des eaux, du 15 octobre 1984 ;
+er
+5)
+vu la loi sur les subventions, du 1 février 1999 ;
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
+
 CHAPITRE PREMIER
 Dispositions générales
 Buts
 
-Article premier5) 1Conformément à la législation, le fonds cantonal des eaux
+Article premier6) 1Conformément à la législation, le fonds cantonal des eaux
 (ci-après: le fonds) est destiné à financer les études, les mesures
 d'organisation du territoire, les ouvrages et installations nécessaires à:
 a) l'alimentation en eau potable;
@@ -40,68 +49,76 @@ b) l'évacuation et l'épuration des eaux.
 2
 
 Le fonds peut couvrir une partie des prestations du service de la protection de
-l'environnement (ci-après: SCPE), effectuées dans le domaine de la protection
-des eaux, concernant en particulier l'alimentation en eau potable, ainsi que
-l'évacuation et l'épuration des eaux.
+l'environnement (ci-après: le service), effectuées dans le domaine de la
+protection des eaux, concernant en particulier l'alimentation en eau potable,
+ainsi que l'évacuation et l'épuration des eaux.
 Département
 
 Art. 2 1Le Département de la gestion du territoire (ci-après: le département)
 est chargé de l'exécution de la loi sur le fonds cantonal des eaux, du 23 juin
-19996) (ci-après: la loi) et du présent règlement.
+19997) (ci-après: la loi) et du présent règlement.
 2
 
 Le département est l'autorité compétente, au sens de la loi sur les
 subventions, du 1er février 1999.
+
 3
 
 Il peut notamment établir des directives.
 
 Service
 
-Art. 3
+Art. 38)
 
 1
 
-Le SCPE est l'organe d'exécution du département.
+Le service est l'organe d'exécution du département.
 
 2
 
 Le financement des études et des frais de fonctionnement du service dans les
 domaines de l'adduction d'eau et dans celui des eaux usées, en particulier les
-activités en relation avec la surveillance des stations d'épuration des eaux
-FO 1999 No 93
+
 1)
-RSN 731.250
+
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+o
+§FO 1999 N 93
 2)
-RSN 731.101
-3)
-RSN 805.10
-4)
-RSN 601.8
-5)
-Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
-6)
 RSN 731.250
+3)
+RSN 731.101
+4)
+RSN 805.10
+5)
+RSN 601.8
+6)
+Teneur selon A du 6 septembre 2000 (FO 2000 N° 69) et A du 13 mai 2009 (FO 2009 N° 19)
+7)
+RSN 731.250
+8)
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 1
 
 731.250.1
+activités en relation avec la surveillance des stations d'épuration des eaux
 (STEP) et celle des nappes d'eau utilisées comme eau potable, est pris en
 charge par le fonds.
 3
 
 Le montant de cette prise en charge est fixé par le Conseil d'Etat, sur la
 proposition du département.
+
 Bénéficiaires
 
-Art. 4 1Ne peuvent bénéficier de subventions du fonds que l'Etat, les
+Art. 49) 1Ne peuvent bénéficier de subventions du fonds que l'Etat, les
 communes, les syndicats intercommunaux et les institutions reconnues d'utilité
 publique à qui incombe la réalisation des buts mentionnés à l'article premier.
 2
 
-Exceptionnellement, il en est de même des particuliers auxquels incombe
-légalement la réalisation de buts en matière d'alimentation en eau potable, en
-leur qualité de détenteurs de captages d'eaux souterraines d'intérêt public.
+Abrogé
+
 Etudes
 
 Art. 5 1Sous réserve de dispositions contraires, les études et avant-projets ne
@@ -111,6 +128,7 @@ sont subventionnés que s'ils débouchent sur une réalisation.
 Tous les rapports d'étude et de travaux géologiques et hydrologiques doivent
 être remis au département en deux exemplaires, dont l'un est déposé à
 l'institut de géologie de l'Université.
+
 Projets
 
 Art. 6 1Seul le projet économiquement le plus avantageux peut être l'objet
@@ -120,6 +138,7 @@ projet plus coûteux est choisi.
 
 Un projet ne peut pas donner lieu à un cumul de subventions cantonales
 portant sur le même objet.
+
 Coordination
 régionale
 
@@ -129,10 +148,12 @@ régionale.
 
 Toute subvention est refusée pour des travaux ou des ouvrages qui vont
 notoirement à l'encontre de réalisations de caractère régional.
+
 3
 
 Il est interdit de tirer un bénéfice d'ouvrages subventionnés, au détriment
 d'autres communes ou de leurs habitants.
+
 Ouvrages
 
 Art. 8 Tous les ouvrages sont conçus et exécutés selon les règles reconnues
@@ -160,26 +181,32 @@ du territoire
 
 Art. 11 Les frais résultant de la délimitation des zones et périmètres de
 protection des eaux souterraines sont subventionnés, à l'exclusion des frais
-d'acquisition des droits réels nécessaires ou les indemnités à verser en cas de
-restriction du droit de propriété.
+9)
 
 2
 
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+
 731.250.1
+d'acquisition des droits réels nécessaires ou les indemnités à verser en cas de
+restriction du droit de propriété.
 c) Travaux de
 captage
 
-Art. 127) 1Les travaux relatifs au captage de nouvelles eaux ne sont
+Art. 1210) 1Les travaux relatifs au captage de nouvelles eaux ne sont
 subventionnés que si les captages existants sont exploités de façon optimale
 et les conduites de distribution en parfait état.
 2
 
 Lorsqu'il existe plusieurs possibilités de captage, la préférence sera donnée à
 celle qui offre l'eau de la meilleure qualité.
+
 3
 
 Les eaux destinées à l'alimentation doivent être déclarées potables par le
-service de la consommation, le cas échéant après traitement.
+service de la consommation et des affaires vétérinaires, le cas échéant après
+traitement.
+
 d) Conduites
 
 Art. 13 1Les conduites de distribution doivent avoir un diamètre minimum de
@@ -189,6 +216,7 @@ inférieur.
 
 Des diamètres supérieurs peuvent être exigés partout où ils sont nécessaires
 pour assurer un débit suffisant.
+
 2. Eaux usées:
 a) Evacuation et
 épuration
@@ -207,14 +235,15 @@ d'Etat.
 
 Les STEP doivent répondre aux objectifs de rendement et de qualité
 d'effluents, fixés par le service.
+
 c) STEP
 commune
 
 Art. 16 Lorsqu'une commune relie ses égouts à la STEP existante d'une
 autre commune, l'indemnité réclamée par cette dernière, propriétaire de la
 STEP, comme participation rétroactive aux frais d'établissement des ouvrages
-collectifs, doit être calculée sur la base de la dépense, diminuée du montant de
-la subvention.
+collectifs, doit être calculée sur la base de la dépense, diminuée du montant
+de la subvention.
 
 CHAPITRE 2
 Redevance
@@ -232,24 +261,25 @@ Le taux de la redevance est fixé à 0 fr. 70 par mètre cube.
 Toutes les dispositions du présent chapitre s'appliquent également aux
 syndicats intercommunaux qui vendent de l'eau potable à des consommateurs
 finaux.
-Calcul
+10)
 
-Art. 18 1Jusqu'au 31 janvier de chaque année, les communes communiquent
-au service le volume défini à l'article 17, vendu l'année précédente, ainsi que
-
-7)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et se lon A du 13 mai 2009 (FO 2009 N°
+19)
 
 3
 
 731.250.1
+Calcul
+
+Art. 18 1Jusqu'au 31 janvier de chaque année, les communes communiquent
+au service le volume défini à l'article 17, vendu l'année précédente, ainsi que
 chaque volume d'eau faisant l'objet d'une exonération justifiée en application
 de l'article 22.
 2
 
 Le service calcule la redevance sur la base du volume net, selon le taux fixé à
 l'article 17.
+
 3
 
 L'article 9, alinéa 2, de la loi est réservé.
@@ -262,6 +292,7 @@ précédente, est adressée aux communes en septembre de l'année concernée.
 
 La facture définitive, se fondant sur le volume net de l'année concernée, est
 adressée aux communes en mars de l'année suivante.
+
 Paiement
 
 Art. 20
@@ -274,10 +305,12 @@ Les communes s'acquittent de la redevance en deux versements.
 
 Un acompte, correspondant aux 50% de la facture provisoire, est versé
 jusqu'au 31 octobre de l'année concernée.
+
 3
 
 Le solde, représentant la différence entre le montant de la facture définitive et
 l'acompte, est versé jusqu'au 30 avril de l'année suivante.
+
 Perception
 
 Art. 21 1Les communes sont tenues de répercuter le montant de la
@@ -292,9 +325,10 @@ Comme contribution financière aux frais de perception de la redevance, l'Etat
 verse aux communes, chaque année, une somme constituée d'une part
 forfaitaire de 1500 francs et d'un montant de 50 centimes par habitant selon le
 dernier recensement cantonal.
+
 Exonération
 
-Art. 228) 1Les entreprises et les particuliers possédant leur propre système
+Art. 2211) 1Les entreprises et les particuliers possédant leur propre système
 d'épuration, pour autant qu'ils ne soient pas reliés à une STEP, sont en
 principe exonérés de la redevance.
 2
@@ -318,17 +352,18 @@ requête écrite et motivée, être exceptionnellement exonérés par le Conseil
 d'Etat de la redevance, à condition de démontrer que cette dernière n'est pas
 supportable économiquement et qu'il n'existe aucune autre solution technique
 permettant de renoncer à utiliser l'eau du réseau.
-Rejets
 
-Art. 239) 1La redevance prévue à l'article 8 de la loi sur le fonds est perçue
-lors de déversements d'eaux non épurées d'une durée excédant un jour, s'ils
-8)
+11)
 
 4
 
 Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
 
 731.250.1
+Rejets
+
+Art. 2312) 1La redevance prévue à l'article 8 de la loi sur le fonds est perçue
+lors de déversements d'eaux non épurées d'une durée excédant un jour, s'ils
 résultent d'une intention, d'une négligence ou d'une omission dans
 l'exploitation, l'entretien ou la surveillance des ouvrages ou installations.
 2
@@ -336,6 +371,7 @@ l'exploitation, l'entretien ou la surveillance des ouvrages ou installations.
 La redevance est calculée sur le volume estimé des rejets, pondéré en
 fonction de la charge polluante et multiplié par cinq fois le taux fixé à l'article
 17, alinéa 2.
+
 3
 
 La redevance prévue est à la charge du propriétaire des ouvrages et
@@ -363,6 +399,7 @@ subvention, sous forme de décision.
 
 Il fixe, notamment, le taux et le montant de la subvention, ainsi que les
 conditions et les charges liées à son octroi.
+
 Réduction
 
 Art. 27 Lorsque le coût effectif n'atteint pas celui sur lequel la subvention a
@@ -371,15 +408,21 @@ Art. 27 Lorsque le coût effectif n'atteint pas celui sur lequel la subvention a
 Alimentation en
 eau potable
 
-Art. 2810) 1Le taux des subventions en matière d'alimentation en eau potable
+Art. 2813) 1Le taux des subventions en matière d'alimentation en eau potable
 est fixé selon le barème suivant:
 1. Etudes:
 a)
 b)
+c)
 
-zones de protection ..............................................................
+zones de protection ................................................................
+recherche d'eau ........................................................................
+plans directeurs de gestion des ressources et d'adduction
+de l'eau potable (y compris aspect défense incendie) ................
+
 40%
-recherche d'eau de ............................................................... 20 à 40%
+40%
+40%
 
 2. Ouvrages:
 a)
@@ -387,239 +430,258 @@ b)
 c)
 d)
 
-captages de sources, puits et réfections y relatives .............
-stations de pompage ............................................................
-installations de traitement de l'eau .......................................
-réservoirs ..............................................................................
+12)
+13)
+
+captages de sources, puits et réfections y relatives ..................
+stations de pompage ................................................................
+installations de traitement de l'eau ............................................
+réservoirs ..................................................................................
 
 20%
 20%
 20%
-10%
-
-3. Transport de l'eau – adduction:
-
-9)
-10)
-
-a)
-
-conduites destinées uniquement à l'adduction au réservoir
-ou au réseau de distribution de ............................................ 15 à 25%
-
-b)
-
-Transport d'eau intercommunal de ....................................... 15 à 25%
-
-c)
-
-interconnexion de réseaux de .............................................. 15 à 25%
-
-d)
-
-stations de pompage d'accélération de ................................ 15 à 25%
+20%
 
 Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
-Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
+Teneur selon A du 6 septembre 2000 (FO 2000 N° 69) et selon A du 13 mai 2009 (FO 2009
+N° 19)
 
 5
 
 731.250.1
-4. Divers:
+3. Adduction et transport d'eau:
 a)
 
-commande à distance ..........................................................
+conduites destinées uniquement à l'adduction au réservoir
+ou reliant celui-ci au périmètre d'urbanisation ............................
 
-10%
+20%
 
 b)
 
-recherche de fuites ...............................................................
+interconnexion de réseaux entre communes ou localités ...........
 
-10%
+20%
 
 c)
 
-l'établissement du cadastre des canalisations et les
-travaux géomatiques qui en découlent .................................
+mise en place de réseaux de secours d'intérêt régional...........
 
-20%
-
-aménagement de zones de protection .................................
-
-20%
+40%
 
 d)
+
+stations de pompage d'accélération de ......................................
+15 à 25%
+
+4. Divers:
+a)
+
+dispositif permettant la télégestion des installations...................
+
+20%
+
+b)
+
+établissement du cadastre des canalisations et les travaux
+géomatiques qui en découlent ...................................................
+
+40%
+
+travaux urgents en zone de protection dictés par des
+impératifs de santé.................................................................
+
+20%
+
+mise en place d'un dispositif de suivi quantitatif de la
+ressource, mesure de débit et/ou de niveau d'eau, mise en
+place d'un réseau piézométrique................................................
+
+40%
+
+c)
+d)
+
 2
 
-Dans le cas des subventions prévues sous chiffres 1, lettre b, et 3, le taux
-maximum sera appliqué aux travaux et aux ouvrages qui présentent un intérêt
-régional, un degré d'utilisation intercommunal ou un caractère d'adduction
-prépondérant.
+Abrogé
 
 Evacuation et
-Art. 2911)
-épuration des eaux
+épuration des
+eaux
 
-1
-
-Le taux des subventions aux communes et syndicats
+Art. 2914) 1Le taux des subventions aux communes et syndicats
 intercommunaux, pour les ouvrages et installations d'épuration et d'évacuation
 des eaux usées, est fixé selon le barème suivant:
 1. STEP:
 a)
 
-la construction de nouvelles STEP ..........................................
+la construction de nouvelles STEP ............................................
 
 20%
 
 b)
 
-les transformations et travaux visant à augmenter la
-capacité de STEP existantes ..................................................
+les travaux visant à augmenter la capacité de
+STEP existantes,
+sans
+renforcement
+des
+normes
+d'épuration .................................................................................
 
 20%
 
 les transformations et travaux visant à adapter les STEP
-existantes à des normes de rejets plus contraignantes ..........
-
-30%
-
-d)
-
-les installations de nitrification, dénitrification, filtration ...........
+existantes à des normes de rejets plus contraignantes ainsi
+que la nitrification, dénitrification, filtration et autres
+traitements complémentaires .....................................................
 
 40%
 
-e)
-
-les équipements et appareils nécessaires à leur contrôle et
-à leur gestion ...........................................................................
+les équipements et appareils nécessaires au contrôle, à la
+gestion, à l'acquisition et traitement de données des STEP.......
 
 30%
 
-les décanteurs primaires, les dégrilleurs fins, les
-compacteurs, les dessableurs et les laveurs de déchets ........
+les ouvrages de prétraitement mécanique (décanteur,
+dégrilleur, compacteur et laveur de déchets, dessableur). .........
 
 30%
 
-les installations de stockage et de déshydratation des boues
-d'épuration ...............................................................................
+les installations de stockage, d'épaississement et de
+déshydratation des boues d'épuration........................................
 
 20%
 
 les installations de digestion des boues d'épuration et de
-valorisation de l'énergie ...........................................................
+valorisation de l'énergie .............................................................
 
 30%
 
-i)
-
-les installations d'hygiénisation des boues d'épuration ...........
-
-40%
-
-j)
-
 les installations d'élimination des boues d'épuration au
-niveau cantonal .......................................................................
+niveau cantonal .........................................................................
 
 30%
 
 c)
 
+d)
+e)
 f)
 g)
 h)
 
-2. Plans généraux d'évacuation des eaux (PGEE), sur la base d'un cahier des
-charges, agréé par le service:
+14)
+
+6
+
+i)
+
+Abrogée
+
+j)
+
+Abrogée
+
+Teneur selon A du 6 septembre 2000 (FO 2000 N° 69) et selon A du 13 mai 2009 (FO 2009
+N° 19)
+
+731.250.1
+2. Etablissement et révision des plans généraux d'évacuation des eaux
+communaux (PGEE) et régionaux (PGEER), sur la base d'un cahier des
+charges agréé par le service et l'établissement de cadastres informatisés
+répondant aux exigences du SITN:
 a)
 
-les études et travaux liés aux données de projet ....................
+les études et travaux liés aux données de projet .......................
 
 40%
 
 b)
 
-les contrôles par télévision ......................................................
+les contrôles par télévision ........................................................
 
 20%
 
 c)
 
 l'établissement du cadastre des canalisations et les travaux
-géomatiques qui en découlent ................................................
+géomatiques qui en découlent ...................................................
 
-20%
+40%
 
-l'étude du concept d'évacuation et les avant-projets ...............
+l'étude du concept d'évacuation et les avant-projets .................
 
 30%
 
 d)
 
-11)
-
-6
-
-Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
-
-731.250.1
-3. Collecteurs situés hors de la zone à bâtir:
+3. Collecteurs:
 a)
 
-reliant un périmètre des égouts à un autre périmètre ou à
-une STEP ................................................................................
-
-20%
+reliant un périmètre des égouts à un autre périmètre, à une
+zone d’assainissement sanctionnée ou à une STEP..................
 
 b)
 
-desservant une zone d'assainissement sanctionnée ..............
-
-20%
+permettant de renoncer à des mesures complémentaires
+d'épuration, selon le chiffre 1, lettre b .......................................
 
 c)
 
 permettant de renoncer à des mesures complémentaires
-d'épuration, selon le chiffre 1, lettre b .....................................
+d'épuration, selon le chiffre 1, lettre c ........................................
+
+d)
+
+Abrogée
+
+e)
+
+Abrogée
 
 20%
-
-permettant de renoncer à des mesures complémentaires
-d'épuration, selon le chiffre 1, lettre c ......................................
+20%
 
 30%
 
-permettant de renoncer à des mesures complémentaires
-d'épuration, selon le chiffre 1, lettre d .....................................
+4. Travaux visant à séparer les eaux claires des eaux usées et à traiter les
+eaux pluviales:
+a) Séparation des eaux claires des eaux usées (système séparatif ou
+unitaire):
+– en zone d'urbanisation, un des deux collecteurs, pour autant
+que les bâtiments riverains soient raccordés correctement et
+que la séparation soit immédiatement et complètement
+effective .................................................................................
 
 40%
 
-d)
-e)
-
-4. Collecteurs principaux situés en zone à bâtir:
-a)
-
-b)
-
-le second collecteur d'une zone équipée d'un système toutà-l'égout que le PGEE sanctionné prévoit en système
-séparatif ou unitaire, pour autant que les bâtiments riverains
-soient raccordés selon l'un de ces systèmes et que la
-séparation soit effective ou planifiée dans un délai de dix
-ans ..........................................................................................
+– en zone d'urbanisation, un des deux collecteurs, pour autant
+que les bâtiments riverains soient raccordés correctement et
+que la séparation soit planifiée dans un délai de huit ans ......
 
 25%
 
-équipant un nouveau PGEE ne remplaçant pas un plan
-directeur existant .....................................................................
+– les collecteurs et les travaux de correction de cours d'eau
+permettant l'évacuation en séparatif des eaux claires hors
+d'un périmètre d'urbanisation.................................................
 
-20%
+25%
+
+– les mesures permettant de sortir les eaux claires des eaux
+usées.....................................................................................
+
+25%
+
+b) les bassins de rétention et les ouvrages de traitement des
+eaux pluviales ...........................................................................
+
+30%
 
 5. Les bassins de rétention et les ouvrages de traitement des eaux
-pluviales .....................................................................................
+pluviales ....................................................................................
 
 30%
 
@@ -629,19 +691,46 @@ Exceptionnellement, une subvention complémentaire peut être accordée aux
 communes qui doivent supporter des frais particulièrement élevés; toutefois, la
 subvention cantonale ne peut être supérieure à 60% des frais ou la somme
 des subventions fédérales et cantonales à 90%.
-Installation
-d’intérêt cantonal
 
-Art. 3012) Lorsqu’une installation ou un ouvrage dessert l’ensemble des
-communes du canton, son coût de construction peut être subventionné à
-100%.
+7
+
+731.250.1
+Régionalisation de Art. 3015) Le taux des subventions pour les études et investigations
+la gestion des
+permettant la gestion globale des eaux à l'échelle d'une région, est fixé selon
+eaux
+
+le barème suivant:
+
+Subvention
+complémentaire
+
+a) études liées aux données du projet .............................................
+
+40%
+
+b) l'établissement des cadastres souterrains et les travaux
+géomatiques qui en découlent.....................................................
+
+40%
+
+16)
+
+Art. 30a
+Exceptionnellement, une subvention complémentaire à celles
+prévues aux articles 28 et 29 peut être accordée aux communes et syndicats
+qui doivent supporter des frais particulièrement élevés; toutefois, la subvention
+cantonale ne peut être supérieure à 60% des frais ou la somme des
+subventions fédérales et cantonales à 90%.
 
 Dépenses ne
+Art. 31 Ne donnent
 donnant pas lieu à
+opérations suivantes:
 subvention
 
-Art. 31 Ne donnent pas lieu à subvention, les dépenses résultant des
-opérations suivantes:
+pas lieu à subvention, les dépenses résultant des
+
 a) l'équipement des zones d'urbanisation (art. 109 ss LCAT);
 b) l'amélioration, la réfection et le remplacement d'ouvrages existants, sauf s'il
 s'agit de ceux prévus aux articles 28, chiffre 2;
@@ -649,20 +738,11 @@ c) les achats de terrains nécessaires à l'établissement des ouvrages et la
 constitution de servitudes sur les terrains occupés par les ouvrages;
 d) l'exploitation et l'entretien des ouvrages;
 e) les recherches d'eau potable entreprises sans base scientifique suffisante;
-f) les groupes de pompage avec chaudron de compensation;
-g) les conduites, ouvrages et véhicules destinés à l'utilisation des boues et des
+f) les conduites, ouvrages et véhicules destinés à l'utilisation des boues et des
 gaz en dehors de STEP;
-
-12)
-
-Abrogé par A du 6 septembre 2000 (FO 2000 N° 69), réintroduit par A du 7 février 2007 (FO
-2007 N° 12)
-
-7
-
-731.250.1
-h) les installations de transport et d'utilisation de la chaleur ou de l'énergie
+g) les installations de transport et d'utilisation de la chaleur ou de l'énergie
 produite par les usines d'incinération ou les STEP.
+h) Abrogée
 
 CHAPITRE 4
 Dispositions finales
@@ -675,6 +755,7 @@ Art. 32 1En dérogation à l'article 18, alinéa 1, le délai de communication
 
 Pour les périodes de facturation courant sur 1999 et 2000, la redevance sera
 perçue prorata temporis.
+
 Exécution, entrée
 en vigueur et
 publication
@@ -685,5 +766,12 @@ entre en vigueur le 1er janvier 2000.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+15)
+
+Abrogé par A du 6 septembre 2000 (FO 2000 N° 69), ré introduit par A du 7 février 2007 (FO
+2007 N° 12), teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+16)
+Introduit par A du 13 mai 2009 (FO 2009 N° 19)
 
 8
