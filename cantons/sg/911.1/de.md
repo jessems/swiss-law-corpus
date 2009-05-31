@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/80105/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/80109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "pdf"
 ---
@@ -195,12 +195,12 @@ EG 78, 79 (Errichtung und Entgegennahme von öffentlichen letztwilligen
 Verfügungen),
 Abs. 2 (Entgegennahme von eigenhändigen letztwilligen Verfügungen),
 EG 81 (Entgegennahme mündlicher letztwilliger Verfügungen vom
-Kreisgerichtspräsidenten),
+Einzelrichter),
 EG 78, 79 (Errichtung und Entgegennahme von Erbverträgen),
-Abs. 2 (Mitteilung des Auftrages zur Vollstreckung einer letztwilligen
+Abs. 2 (Mitteilung des Auftrags zur Vollstreckung einer letztwilligen
 Verfügung),
 Abs. 1 (Anordnung und Durchführung von Massregeln zur Sicherung des
-Erbganges im allgemeinen),
+Erbgangs im Allgemeinen),
 EG 83 (Anordnung und Durchführung der Siegelung),
 (Anordnung und Aufnahme des Inventars),
 (Anordnung und allenfalls Durchführung der Erbschaftsverwaltung,
@@ -332,8 +332,8 @@ Erbenvertreter
 Art. 13.24
 1
 Gegen den Erbschaftsverwalter, den Willensvollstrecker und den amtlich
-eingesetzten Erbenvertreter kann beim Kreisgerichtspräsidenten Beschwerde
-erhoben werden.
+eingesetzten Erbenvertreter kann beim Einzelrichters des Kreisgerichtes
+Beschwerde erhoben werden.
 2 Verfahren und Rechtsmittel richten sich sachgemäss nach den Vorschriften
 über das summarische Verfahren25.
 4. Zivilrechtliche Streitigkeiten26
@@ -1096,27 +1096,27 @@ Aufbewahrung übergeben werden.
 (ZGB 507)
 Art. 81.165
 1 Die mündliche letztwillige Verfügung kann durch die Zeugen bei jedem
-st.gallischen Kreisgerichtspräsidenten abgegeben werden.
-2 Der Kreisgerichtspräsident hat die von den Zeugen verfasste Urkunde oder
-bei mündlicher Eröffnung das darüber aufgenommene Protokoll in Abschrift
-dem nach Massgabe des Wohnsitzes des Erblassers zuständigen Amtsnotariat
-zu übermitteln.
+Einzelrichter eines st.gallischen Kreisgerichtes abgegeben werden.
+2 Der Einzelrichter hat die von den Zeugen verfasste Urkunde oder bei
+mündlicher Eröffnung das darüber aufgenommene Protokoll in Abschrift der
+für die Eröffnung der letztwilligen Verfügung166 zuständigen Behörde zu
+übermitteln.
 
 4. Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs
-(BGBB166 11)
-Art. 81bis.167
+(BGBB167 11)
+Art. 81bis.168
 1
 Auf den Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs
-nach Art. 11 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht168
+nach Art. 11 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht169
 finden die Bestimmungen der Art. 78 und 79 dieses Gesetzes Anwendung.
 IV. Sicherung des Erbganges
 (ZGB 551 ff.)
 1. Benachrichtigung
 a) durch den Gemeindepräsidenten
-Art. 82.169
+Art. 82.170
 1
 Das Einwohneramt gibt dem Gemeindepräsidenten und dem Amtsnotariat
-von jedem eingetretenen Todesfall Kenntnis 170.
+von jedem eingetretenen Todesfall Kenntnis 171.
 2 Hält der Gemeindepräsident gesetzliche Sicherungsmassregeln für
 erforderlich oder werden solche anbegehrt, benachrichtigt er das Amtsnotariat
 und macht ihm die auf die Person der Erben und die besonderen Verhältnisse
@@ -1125,11 +1125,11 @@ der Erbschaft bezüglichen Mitteilungen.
 Amtsnotariat bei gegebenen Voraussetzungen die gesetzlichen
 Sicherungsmassregeln für den Erbgang an.
 b) durch die Vormundschaftsbehörde
-Art. 82bis.171
+Art. 82bis.172
 1
 Erhält die Vormundschaftsbehörde Kenntnis vom Erbfall, benachrichtigt sie
 die für die Anordnung des Inventars zuständige Behörde, wenn ein Erbe unter
-Vormundschaft steht172 oder zu bevormunden ist173.
+Vormundschaft steht173 oder zu bevormunden ist174.
 2. Siegelung
 (ZGB 552)
 Art. 83.
@@ -1140,7 +1140,7 @@ Art. 83.
 Verordnungswege geregelt.
 3. Verzicht auf Eröffnung
 (ZGB 557)
-Art. 83bis.174
+Art. 83bis.175
 1 Das Amtsnotariat verzichtet auf die Eröffnung einer letztwilligen Verfügung
 oder eines Erbvertrages, wenn alle darin getroffenen Anordnungen
 offensichtlich gegenstandslos oder unmöglich geworden sind.
@@ -1148,11 +1148,11 @@ offensichtlich gegenstandslos oder unmöglich geworden sind.
 V. Öffentliches Inventar
 1. Begehren
 (ZGB 580 bis 592)
-Art. 84. 175
+Art. 84. 176
 1 Das öffentliche Inventar ist mündlich oder schriftlich beim Amtsnotariat
 anzubegehren.
 2. Vorläufige Massnahmen
-Art. 85. 176
+Art. 85. 177
 1 Das Amtsnotariat nimmt den Namen, Wohnort und Todestag des Erblassers
 sowie Namen und Wohnort der Erben, die das öffentliche Inventar begehren,
 zu Protokoll.
@@ -1162,20 +1162,20 @@ nimmt das Inventar auf und entscheidet allfällig über die Fortsetzung des
 Gewerbes.
 3. Rechnungsruf
 (ZGB 582)
-Art. 86. 177
+Art. 86. 178
 1 Der Rechnungsruf ist gemäss Art. 28 dieses Gesetzes zu veröffentlichen.
 2 Die Eingaben sind dem das Inventar errichtenden Amtsnotariat
 einzureichen.
 4. Feststellung des Erbschaftsbestandes
 
-Art. 87. 178
+Art. 87. 179
 1
 Das Amtsnotariat gibt, nachdem das Verzeichnis gemäss Art. 581 des
 Zivilgesetzbuches bereinigt ist, den Erben vom Abschluss des Inventars
 Kenntnis.
 VI. Amtliche Teilung
 (ZGB 609)
-Art. 88. 179
+Art. 88. 180
 1 Ausser in dem durch Art. 609 Abs. 1 des Zivilgesetzbuches vorgesehenen
 Fall ist auch auf Begehren eines Erben durch das Amtsnotariat eine amtliche
 Teilung vorzunehmen.
@@ -1187,7 +1187,7 @@ Bleibt die Frist unbenützt, so nimmt die Teilung ihren Fortgang.
 4 Die gerichtliche Anfechtung der abgeschlossenen Teilung bleibt
 vorbehalten.
 VIbis. Willensvollstreckung durch Mitarbeiter des Amtsnotariates
-Art. 88bis.180
+Art. 88bis.181
 1 Mit der Willensvollstreckung können die Mitarbeiter des Amtsnotariates
 betraut werden.
 2 Werden Mitarbeiter nicht als Amtsperson, sondern persönlich als
@@ -1197,11 +1197,11 @@ dem Erblasser und dem Willensvollstrecker ein besonderes
 Vertrauensverhältnis besteht oder bestand.
 VII. Vorsorgliche Massnahmen
 (ZGB 621, 625)
-Art. 89. 181
+Art. 89. 182
 1
 
 VIII. Beschränkung der Güterzerstückelung
-Art. 90. 182
+Art. 90. 183
 1
 
 IV. Sachenrecht
@@ -1215,7 +1215,7 @@ grösserer Teil liegt, bei beweglichen Sachen die Behörden am Wohnsitz des
 Inhabers.
 II. Ausmarkung
 (ZGB 669)
-Art. 92 bis 95. 183
+Art. 92 bis 95. 184
 1
 
 III. Grenzabstände
@@ -1239,7 +1239,7 @@ Meter und achtzig Zentimeter nicht übersteigen.
 3. Bei Anpflanzungen
 
 (ZGB 688)
-Art. 98.184
+Art. 98.185
 1 Lebhäge sollen wenigstens fünfundvierzig Zentimeter von der Grenzlinie
 angepflanzt und alljährlich gestutzt werden; sie dürfen nicht mehr als die
 Höhe von einem Meter und zwanzig Zentimeter erreichen.
@@ -1266,13 +1266,13 @@ Meter von der Grenze entfernt sind, so kann die betreffende Fläche innert fünf
 Jahren in den frühern Abständen wieder aufgeforstet werden.
 4. Bei Gebäuden
 (ZGB 686)
-Art. 99. 185
+Art. 99. 186
 1
 
 IV. Bauvorschriften
 1. Bauanzeige, Visier
 (ZGB 686)
-Art. 100.186
+Art. 100.187
 1
 
 2. Brandmauer
@@ -1304,16 +1304,16 @@ Art. 102.
 nicht zulässig.
 2 Bestehende Eigentumsrechte an Bäumen auf fremdem Boden sind bis 1.
 Januar 1917 abzulösen.
-3 ...187
+3 ...188
 VI. Durchleitung von Röhren, Leitungen usw.
 
 (ZGB 691)
-Art. 103 bis 106. 188
+Art. 103 bis 106. 189
 1
 
 VII. Notweg und Notbrunnen
 (ZGB 694, 710)
-Art. 107 bis 109. 189
+Art. 107 bis 109. 190
 1
 
 VIII. Tret- und Ausstreckrecht
@@ -1328,7 +1328,7 @@ dem anstossenden Grundstück zu fahren,
 3 Das Ausstreckrecht gestattet dem Berechtigten, an der Stirnseite seines
 Ackers mit dem Pfluggespann bis vier Meter weit auf das anstossende
 Grundstück hinauszufahren und den Pflug dort zu wenden.
-4 190
+4 191
 ...
 5 Der Tretberechtigte kann Weidezäune entfernen, hat sie aber nach dem
 Pflügen wieder gleichwertig herzustellen.
@@ -1341,13 +1341,13 @@ Art. 111.
 bepflanzt oder mit hohem Gras bewachsen ist.
 2 Dem Besitzer des dienenden Grundstückes ist das Pflügen mindestens zwei
 Tage vorher anzuzeigen.
-3 191
+3 192
 ...
 4 Der Berechtigte hat den bei Ausübung seines Rechtes im dienenden
 Grundstück verursachten Schaden zu ersetzen.
-5 ...192
+5 ...193
 IX. Inanspruchnahme nachbarlichen Bodens
-(ZGB 695)193
+(ZGB 695)194
 Art. 112.
 1
 Steht eine Baute auf oder nahe der nachbarlichen Grenze, so darf zur
@@ -1355,13 +1355,13 @@ Ermöglichung von Ausbesserungsarbeiten der für den Bestand des Gerüstes
 benötigte nachbarliche Boden in Anspruch genommen werden.
 2 Sind Bauten oder Anlagen an der Grenze zulässig, so darf unbebauter
 nachbarlicher Boden in Anspruch genommen werden, wenn anders der Bau
-nicht oder nur mit unverhältnismässigen Kosten möglich wäre.194
+nicht oder nur mit unverhältnismässigen Kosten möglich wäre.195
 3 Dieses Recht erstreckt sich jedoch nur auf einen Bodenstreifen von
-höchstens einem Meter fünfzig Zentimeter Breite.195
+höchstens einem Meter fünfzig Zentimeter Breite.196
 4
-Allfällig entstehender Schaden ist zu vergüten. 196
+Allfällig entstehender Schaden ist zu vergüten. 197
 5 Öffentlich-rechtliche Bestimmungen über die Benützung des öffentlichen
-Grundes bleiben vorbehalten.197
+Grundes bleiben vorbehalten.198
 X. Wegrechte
 (ZGB 695)
 Art. 113.
@@ -1386,30 +1386,30 @@ voneinander getrennt, so besteht ohne besondere Vereinbarung keine
 Einfriedigungspflicht.
 
 2. Bedürfnis und Art
-Art. 115.198
+Art. 115.199
 1
 
 XII. Zutritt auf fremden Boden
 (ZGB 699 Abs. 2)
 Art. 116.
-1 Die öffentlich-rechtlichen Bestimmungen der Jagd- 199 und
-Fischereigesetzgebung 200 betreffend das Betreten fremden Eigentums bleiben
+1 Die öffentlich-rechtlichen Bestimmungen der Jagd- 200 und
+Fischereigesetzgebung 201 betreffend das Betreten fremden Eigentums bleiben
 vorbehalten.
 XIII. Öffentlich-rechtliche Beschränkungen
 (ZGB 702)
 1. Im allgemeinen
-Art. 117.201
+Art. 117.202
 1 Die öffentlich-rechtlichen Beschränkungen des Grundeigentums durch die
-Gesetzgebung über die Bau-202, die Feuer-203 und die Gesundheitspolizei 204
-sowie das Forst-205 und das Strassenwesen 206 bleiben vorbehalten.
-2 ...207
-Art. 117bis und 117ter. 208
+Gesetzgebung über die Bau-203, die Feuer-204 und die Gesundheitspolizei 205
+sowie das Forst-206 und das Strassenwesen 207 bleiben vorbehalten.
+2 ...208
+Art. 117bis und 117ter. 209
 1
 
 XIIIbis. Offenhalten von Skigelände
 (ZGB 702)
 1. Massnahmen
-Art. 117quater. 209
+Art. 117quater. 210
 1 Der Gemeinderat kann verfügen, dass Einfriedigungen, welche die
 Ausübung des Skisportes erschweren, durch die Besitzer vorübergehend
 weggenommen werden. Die Kosten für das Wegnehmen und
@@ -1419,70 +1419,70 @@ zu unterlassen, welche die Ausübung des Skisportes erheblich erschweren
 oder verunmöglichen. Erleidet ein Besitzer dadurch Schaden, so ist dieser von
 der politischen Gemeinde zu ersetzen.
 2. Kostenübertragung auf Dritte
-Art. 17quinquies. 210
+Art. 17quinquies. 211
 1 Soweit aus der Errichtung von Zonen und Massnahmen zum Offenhalten
 von Skigelände Kosten entstehen, können die Gemeinden von Personen und
 Personenvereinigungen, wie Bergbahnen, Ski- und Sesselliftunternehmen,
 denen daraus ein wirtschaftlicher Sondervorteil erwächst, angemessene
 Beiträge oder vollen Ersatz verlangen.
 3. Zuständigkeit
-Art. 117sexies. 211
+Art. 117sexies. 212
 1 Wenn Massnahmen zum Offenhalten von Skiabfahrts- und
 Skiübungsgelände durch mehrere Gemeinden ergriffen werden müssen und
-diese sich innert angemessener Frist nicht einigen, kann die Regierung212
+diese sich innert angemessener Frist nicht einigen, kann die Regierung213
 entsprechende Verfügungen treffen.
-2 213
+2 214
 ...
 XIV. Öffentliche Vermessungszeichen
 (ZGB 702)
-Art. 118 bis 120. 214
+Art. 118 bis 120. 215
 1
 
 XV. Verhinderung der Güterzerstückelung
 (ZGB 702)
-Art. 121 und 122. 215
+Art. 121 und 122. 216
 1
 
-Art. 123 und 124. 216
+Art. 123 und 124. 217
 1
 
 XVI. Naturschutz
 (ZGB 702)
 
-1. Vorschriften217
-Art. 124bis. 218
-1 Die Regierung 219 kann Verordnungsvorschriften erlassen zur Sicherung von
+1. Vorschriften218
+Art. 124bis. 219
+1 Die Regierung 220 kann Verordnungsvorschriften erlassen zur Sicherung von
 Naturkörpern, Altertümern und wertvollen Kunstgegenständen und zu ihrer
-Erhaltung im Kanton 220 sowie zum Schutze wildlebender Tiere und
-wildwachsender Pflanzen.221
-Art. 124ter. 222
+Erhaltung im Kanton 221 sowie zum Schutze wildlebender Tiere und
+wildwachsender Pflanzen.222
+Art. 124ter. 223
 XVII. Bodenverbesserungen
 (ZGB 703)
-Art. 125 bis 143. 223
+Art. 125 bis 143. 224
 1
 
 XVIII. Zusammenlegung landwirtschaftlicher Güter
-Art. 144 bis 147. 224
+Art. 144 bis 147. 225
 1
 
 XIX. Öffentliche Werke
 Art. 148.
 1 Die Regelung der von öffentlichen Behörden auszuführenden Fluss- und
 Bachverbauungen, der damit zusammenhängenden Entsumpfungen und
-ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.225
-2 Im Zweifelsfalle entscheidet die Regierung 226, ob ein geplantes
+ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.226
+2 Im Zweifelsfalle entscheidet die Regierung 227, ob ein geplantes
 Unternehmen dieser Spezialgesetzgebung zu unterstellen sei.
 XX. Umlegung von Baugebiet
-Art. 149 bis 157. 227
+Art. 149 bis 157. 228
 1
 
 XXI. Grenzregelung
-Art. 158.228
+Art. 158.229
 1
 
 XXII. Fortleitung von Quellen
 (ZGB 705)
-Art. 159 bis 162. 229
+Art. 159 bis 162. 230
 1
 
 XXIII. Benützung von Brunnen und Quellen Dritter
@@ -1504,7 +1504,7 @@ das Interesse des Besitzers zu geschehen; jeder entstehende Schaden ist zu
 ersetzen.
 XXIV. Verlegung einer Dienstbarkeit
 (ZGB 742)
-Art. 165 und 166. 230
+Art. 165 und 166. 231
 1
 
 XXV. Öffentlich-rechtliche Grundlasten
@@ -1512,27 +1512,27 @@ XXV. Öffentlich-rechtliche Grundlasten
 Gesetzliche Pfandrechte
 (ZGB 836)
 Art. 167.
-1 Die gemäss Gesetz 231 oder Gewohnheitsrecht bestehenden öffentlichen
+1 Die gemäss Gesetz 232 oder Gewohnheitsrecht bestehenden öffentlichen
 Strassen-, Weg-, Brücken- und Wasserbaupflichten und dergleichen gelten als
 öffentlich-rechtliche Grundlasten.
 2 Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten
-vorgeht, besteht besonders für:232
-1.233 die nach dem Gesetz über die Gebäudeversicherung234 und dem Gesetz
+vorgeht, besteht besonders für:233
+1.234 die nach dem Gesetz über die Gebäudeversicherung235 und dem Gesetz
 
 über den Feuerschutz auf den versicherten Gebäuden ruhenden
 Verpflichtungen,
 2. die Einkaufsforderungen nach Art. 101 Abs. 2,
-3.235 die durch die zuständigen Organe festgesetzten Beiträge für die Anlage,
-den Bau, die Korrektion und den Unterhalt von Strassen und Wegen236,
-Gewässerkorrektionen237, Abwasseranlagen 238, Bodenverbesserungen239
+3.236 die durch die zuständigen Organe festgesetzten Beiträge für die Anlage,
+den Bau, die Korrektion und den Unterhalt von Strassen und Wegen237,
+Gewässerkorrektionen238, Abwasseranlagen 239, Bodenverbesserungen240
 und dergleichen,
-3bis.240 Anschlussbeiträge für die Lieferung von Wasser und Elektrizität,
-4.241 die Forderung auf Deckung der Kosten, die nach dem Gesetz über den
+3bis.241 Anschlussbeiträge für die Lieferung von Wasser und Elektrizität,
+4.242 die Forderung auf Deckung der Kosten, die nach dem Gesetz über den
 Feuerschutz aus der Mängelbehebung durch den Gemeinderat zulasten des
-Eigentümers entstehen.242
-243
+Eigentümers entstehen.243
+244
 5. die Grundstückgewinnsteuern, Grundsteuern und
-Handänderungssteuern nach dem Steuergesetz 244. Das Pfandrecht erlöscht
+Handänderungssteuern nach dem Steuergesetz 245. Das Pfandrecht erlöscht
 drei Jahre nach Entstehen des Steueranspruchs.
 3 Die Perimeterpflichten sind im Grundbuch anzumerken, jedoch ohne
 Bezifferung der Beiträge.
@@ -1541,36 +1541,36 @@ XXVI. Amtliche Schätzung
 (ZGB 843 und 848)
 1. Pflicht zur Schätzung beim Schuldbrief
 Art. 168.
-1 245
+1 246
 
 2. Schätzungskommission für Schuldbrief und Gült
-Art. 169.246
+Art. 169.247
 1
 
 3. Vornahme der Schätzung
-Art. 170.247
+Art. 170.248
 1
 
 4. Verordnung
-Art. 171.248
+Art. 171.249
 XXVII. Gleichstellung altrechtlicher Pfandarten
 Art. 172.
 1 Die Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe
 des alten kantonalen Rechtes werden dem Schuldbriefe des
-Zivilgesetzbuches249 gleichgestellt. 250
-2 ...251
+Zivilgesetzbuches250 gleichgestellt. 251
+2 ...252
 XXVIII. Viehverpfändung
 (ZGB 885)
 Art. 173.
 1
-Das zuständige Departement252 kann Geldinstitute und Genossenschaften
+Das zuständige Departement253 kann Geldinstitute und Genossenschaften
 ermächtigen, sich zur Sicherung ihrer Darlehensforderungen ein Pfandrecht
-an Vieh ohne Übertragung des Besitzes bestellen zu lassen.253
+an Vieh ohne Übertragung des Besitzes bestellen zu lassen.254
 2
 Die hiefür erforderlichen Protokolle sind durch die Betreibungsbeamten zu
 führen.
 XXVIIIbis. Administrativer Besitzesschutz
-Art. 173bis. 254
+Art. 173bis. 255
 1
 Die politische Gemeinde erlässt auf Begehren des Besitzers zum Schutz
 eines Grundstücks ein allgemeinverbindliches Verbot, wenn dieser ein
@@ -1585,10 +1585,10 @@ Grundbuch aufzunehmen.
 b) Dingliche Rechte
 (ZGB 949)
 Art. 175.
-1 255
+1 256
 
 2. Anlage des Grundbuches
-Art. 176.256
+Art. 176.257
 
 1
 
@@ -1598,11 +1598,11 @@ Grundbuchkreis wird ein Grundbuch geführt.
 3. Organisation
 (ZGB 951, 953)
 a) Grundbuchkreise
-Art. 177.257
+Art. 177.258
 1 Jede politische Gemeinde bildet einen Grundbuchkreis.
 2
 Bei einer Vereinigung von politischen Gemeinden können deren
-Grundbuchkreise beibehalten werden.258
+Grundbuchkreise beibehalten werden.259
 3 Politische Gemeinden können durch rechtsetzende Vereinbarung einen
 gemeinsamen Grundbuchkreis bilden.
 b) Grundbuchverwalter
@@ -1613,13 +1613,13 @@ Der Grundbuchverwalter wird vom Gemeinderat gewählt.
 2
 Im Falle der Vereinigung mehrerer Gemeinden zu einem Grundbuchkreise
 wird die Wahl, sofern die Gemeinderäte sich darüber nicht einigen, auf deren
-Vorschlag von der Regierung259 getroffen.
+Vorschlag von der Regierung260 getroffen.
 bb) Fähigkeitsausweis
 Art. 179.
 1 Wählbar sind nur Personen, welche im Besitze eines von der
-Aufsichtsbehörde ausgestellten Fähigkeitsausweises sind. 260
+Aufsichtsbehörde ausgestellten Fähigkeitsausweises sind. 261
 cc) Kaution
-Art. 180.261
+Art. 180.262
 1
 
 dd) Haftung der Gemeinde
@@ -1633,39 +1633,39 @@ Gemeinde und im Falle der Vereinigung mehrerer Gemeinden zu einem
 Grundbuchkreise auf diese Gemeinden im Verhältnis ihrer Bevölkerungszahl.
 c) Aufsicht
 (ZGB 956)
-Art. 182.262
+Art. 182.263
 1
-Das zuständige Departement263 übt die Aufsicht über die
+Das zuständige Departement264 übt die Aufsicht über die
 Grundbuchführung aus.
 4. Einführung des Grundbuches
 a) Grundsätze der Durchführung
 Art. 183.
 1
 Die Einführung des Grundbuches erfolgt aufgrund von amtlichen
-Vermessungen.264
+Vermessungen.265
 2 Die Einführung kann gleichzeitig für das ganze Kantonsgebiet oder nach
 und nach für bestimmte Teile desselben stattfinden.
 3
-Die Regierung 265 setzt den Zeitpunkt der Einführung des Grundbuches fest;
-sie trifft die hiefür erforderlichen Anordnungen.266
+Die Regierung 266 setzt den Zeitpunkt der Einführung des Grundbuches fest;
+sie trifft die hiefür erforderlichen Anordnungen.267
 b) Bereinigung der dinglichen Rechte
 (ZGB Schlusstitel 43)
 Art. 184.
-1 Die Regierung 267 bestimmt das Verfahren für die Bereinigung der
-dinglichen Rechte.268
+1 Die Regierung 268 bestimmt das Verfahren für die Bereinigung der
+dinglichen Rechte.269
 2
 Mit der Bereinigung der dinglichen Rechte kann diejenige der Wasserrechte
 gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar
-1894269 verbunden werden. Die Regierung 270 kann die Bestimmungen des
+1894270 verbunden werden. Die Regierung 271 kann die Bestimmungen des
 angeführten Artikels auf dem Verordnungswege abändern oder ergänzen.
 c) Verordnung
 Art. 185.
 1 Die weiter erforderlichen Bestimmungen über das Grundbuchwesen,
 insbesondere über den zweckmässigen, sicheren und einheitlichen Einsatz der
-technischen Hilfsmittel für die Grundbuchführung271 und über die
+technischen Hilfsmittel für die Grundbuchführung272 und über die
 
 Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege
-erlassen.272
+erlassen.273
 
 d) Einstweilige Grundbuchwirkung
 (ZGB Schlusstitel 48)
@@ -1687,11 +1687,11 @@ Vormerkungsprotokoll;
 960 ZGB:der Vormerkung beim letzten Eigentumseintrag im
 Handänderungsprotokoll.
 XXX. Korporationsvermögen nach Art. 44 und 45
-1. Anteil- und Verfügungsrechte273
+1. Anteil- und Verfügungsrechte274
 Art. 187.
 1 Bei privatrechtlichen Korporationen nach Art. 44 und 45 mit selbständigen
 Anteilrechten können diese wie Grundstücke veräussert und verpfändet
-werden.274 Doch kann ein kleinerer Teil als ein Viertel eines Anteilrechtes,
+werden.275 Doch kann ein kleinerer Teil als ein Viertel eines Anteilrechtes,
 besonders eines Alpstosses, weder veräussert oder verpfändet noch in das
 Grundbuch aufgenommen werden. Andere Dienstbarkeiten als
 Nutzniessungsrechte können auf den Anteilrechten nicht errichtet werden.
@@ -1701,7 +1701,7 @@ Geldmitteln für Verbesserungen an demselben (Gebäude, Wege,
 Verbauungen usw.) Pfandrechte errichten, die allen eingetragenen
 Belastungen vorgehen. Die Pfandschuld ist jedoch durch Annuitäten von
 mindestens fünf Prozent der eingetragenen Pfandsumme nach Anordnung des
-zuständigen Departementes275 zu tilgen. 276,277
+zuständigen Departementes276 zu tilgen. 277,278
 2. Alpbuch
 Art. 188.
 1
@@ -1716,60 +1716,60 @@ eingetragen oder verpfändet worden, so sind sie als Anteilrechte im Sinne von
 Art. 187 von Amtes wegen samt ihrer Verpfändung in das Alpbuch
 einzutragen.
 2
-Die Regierung 278 erlässt durch Verordnung über die Einrichtung und
-Führung des Alpbuches die weiter erforderlichen Bestimmungen. 279
+Die Regierung 279 erlässt durch Verordnung über die Einrichtung und
+Führung des Alpbuches die weiter erforderlichen Bestimmungen. 280
 XXXI. Erlass provisorischer sachenrechtlicher Bestimmungen
 Art. 189.
 1
-Bis zur Einführung des Grundbuches erlässt die Regierung 280 alle weitern
+Bis zur Einführung des Grundbuches erlässt die Regierung 281 alle weitern
 zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches
-erforderlichen Vorschriften.281
+erforderlichen Vorschriften.282
 
-V. Obligationenrecht282
+V. Obligationenrecht283
 Feriendauer
-(OR 329a und 345a) 283
-Art. 189bis. 284
+(OR 329a und 345a) 284
+Art. 189bis. 285
 1
 
 Freiwillige Versteigerungen
 (OR 236)
-Art. 189a.285
+Art. 189a.286
 1 Bei der freiwilligen öffentlichen Versteigerung eines Grundstücks ist der
 Grundbuchverwalter anwesend.
 
-Art. 189b.286
+Art. 189b.287
 Werbung für Rechtsberatung
-Art. 189c.287
+Art. 189c.288
 1
 Für berufsmässige Beratung in Rechtsfragen darf Werbung gemacht
 werden, solange diese objektiv bleibt und dem Informationsbedürfnis der
 Öffentlichkeit entspricht.
 2
 Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November
-1993288 werden sachgemäss angewendet.
-Art. 189d.289
-Art. 189e.290
+1993289 werden sachgemäss angewendet.
+Art. 189d.290
+Art. 189e.291
 
 C. ÜBERGANGSBESTIMMUNGEN
 1. Fortbestand des kantonalen ehelichen Güterrechts
 (ZGB Schlusstitel 9)
-Art. 190 und 191. 291
+Art. 190 und 191. 292
 2. Strafbehörde nach Art. 943 OR
 Art. 192.
 1
 Art. 2 Abs. 3 des Gesetzes betreffend die Führung des Handelsregisters vom
-29. Dezember 1890292 erhält folgenden Wortlaut: Die Aufsichtsbehörde
+29. Dezember 1890293 erhält folgenden Wortlaut: Die Aufsichtsbehörde
 verhängt die in Art. 943 OR vorgesehenen Ordnungsbussen.
 3. Zuständiger Richter nach Art. 496 Abs. 2 und Art. 501 Abs. 2 OR
-Art. 193.293
+Art. 193.294
 1
 
 4. Weitere Vollzugsvorschriften
 Art. 194.
 1
-Die Regierung 294 erlässt durch Verordnung die zur Anwendung des
+Die Regierung 295 erlässt durch Verordnung die zur Anwendung des
 eidgenössischen Zivilrechtes weiter erforderlichen Bestimmungen, soweit
-nicht gesetzliche Vorschriften bestehen.295
+nicht gesetzliche Vorschriften bestehen.296
 5. Aufhebung bestehenden Rechts
 Art. 195.
 1
@@ -1778,18 +1778,18 @@ Gesetze widersprechenden Bestimmungen bestehender Gesetze und
 Verordnungen sowie die auf Grund solcher erlassenen Kreisschreiben,
 Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben,
 insbesondere:
-1. und 2. 296
-3. bis 31.297
-32.298
-33.299
-34.300
-35.301
-36.302
-37.303
-38.304
+1. und 2. 297
+3. bis 31.298
+32.299
+33.300
+34.301
+35.302
+36.303
+37.304
+38.305
 
 Schlussbestimmungen des VII. Nachtragsgesetzes vom 11. Januar
-1996305
+1996306
 IV.
 Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
 Vollzugsbeginns dieses Nachtragsgesetzes anhängig ist, dauert nach
@@ -1798,7 +1798,7 @@ Entscheide des Bezirksgerichtes und des zuständigen Departementes über die
 Bevormundung, Verbeiratung und Verbeiständung sind nach bisherigem
 Recht weiterziehbar.
 
-Schlussbestimmungen des VIII. Nachtragsgesetzes vom 1. April 2004306
+Schlussbestimmungen des VIII. Nachtragsgesetzes vom 1. April 2004307
 III.
 
 Die nach bisherigem Recht zuständige Instanz schliesst Verfahren, die bei
@@ -1856,7 +1856,8 @@ Abschnitt II Ziff. 2 der V über die Änderung des Gesundheitsgesetzes vom
 6. Dezember 2005, nGS 41-5 (sGS 311.110); Abschnitt II Ziff. 24 des V.
 Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Abschnitt
 II des VI. Nachtrags VRP vom 17. Juni 2007, nGS 42-99 (sGS 951.1); IX.
-Nachtrag vom 22. Januar 2008, nGS 43-77.
+Nachtrag vom 22. Januar 2008, nGS 43-77; Abschnitt II Ziff. 4 des IV.
+Nachtrags zum GerG vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
 2 Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom
 10. Dezember 1907, SR 210.
 3 ABl 1910 II, 353.
@@ -1867,11 +1868,11 @@ Nachtrag vom 22. Januar 2008, nGS 43-77.
 8 Fassung gemäss VIII. Nachtrag.
 9 Fassung gemäss VIII. Nachtrag.
 10 Geändert durch NG zum GG.
-11 Fassung gemäss VIII. Nachtrag.
+11 Geändert durch IV. Nachtrag zum GerG.
 12 Geändert durch V. Nachtrag zum VRP.
 13 Fassung gemäss VIII. Nachtrag.
-14 Art. 360b des BG betreffend die Ergänzung des Schweizerischen
 
+14 Art. 360b des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
 15 Fassung gemäss VII. NG.
@@ -1883,7 +1884,7 @@ Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 21 Art. 224 ff. ZPG, sGS 961.2.
 22 Art. 217 ff. ZPG, sGS 961.2.
 23 Art. 217 ff. ZPG, sGS 961.2.
-24 Fassung gemäss VIII. Nachtrag.
+24 Geändert durch IV. Nachtrag zum GerG.
 25 Art. 196 ff. ZPG, sGS 961.2.
 26 Fassung gemäss IV. NG.
 27 Aufgehoben durch Art. 312 ZPG.
@@ -1943,8 +1944,8 @@ SR 210.
 72 Eingefügt durch II. NG zum VG.
 73 Geändert durch Art. 219 OG.
 74 Geändert durch Art. 219 OG.
-75 Art. 109 KV, sGS 111.1; KonfG, sGS 171.1; VKK, sGS 173.5; VERK,
 
+75 Art. 109 KV, sGS 111.1; KonfG, sGS 171.1; VKK, sGS 173.5; VERK,
 sGS 175.1.
 76 Geändert durch Bereinigungsgesetz.
 77 Art. 13 ff. GG, sGS 151.2.
@@ -2016,8 +2017,8 @@ SR 211.222.338.
 133 Eingefügt durch VII. NG.
 134 Departement des Innern; Art. 22Bst. dbis GeschR, sGS 141.3.
 135 Fassung gemäss VII. NG.
-136 Aufgehoben durch StVG.
 
+136 Aufgehoben durch StVG.
 137 Fassung gemäss VII. NG.
 138 Art. 71a ff. VRP, sGS 951.1.
 139 Vgl. Abschnitt II des VI. NG.
@@ -2048,164 +2049,166 @@ durch V. NG.
 162 Fassung gemäss VII. NG.
 163 Geändert durch NG zum StVG.
 164 Geändert durch NG zum StVG.
-165 Geändert durch III. Nachtrag zum GerG.
-166 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
+165 Geändert durch IV. Nachtrag zum GerG.
+166 Art. 556 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember
+1907, SR 210.
+167 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
 211.412.11.
-167 Eingefügt durch EG zum BG über das bäuerliche Bodenrecht.
-168 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
+168 Eingefügt durch EG zum BG über das bäuerliche Bodenrecht.
+169 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
 211.412.11.
-169 Geändert durch V. Nachtrag zur VRP.
-170 Art. 49 der Zivilstandsverordnung, SR 211.112.2.
-171 Eingefügt durch VIII. Nachtrag.
-172 Art. 27 EV zum ZGB, sGS 911.11.
-173 Art. 553 Abs. 1 Ziff. 1 des Schweizerischen Zivilgesetzbuches vom
+170 Geändert durch V. Nachtrag zur VRP.
+171 Art. 49 der Zivilstandsverordnung, SR 211.112.2.
+172 Eingefügt durch VIII. Nachtrag.
+173 Art. 27 EV zum ZGB, sGS 911.11.
+174 Art. 553 Abs. 1 Ziff. 1 des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 1907, SR 210.
-174 Eingefügt durch VIII. Nachtrag.
-175 Geändert durch NG zum StVG.
+175 Eingefügt durch VIII. Nachtrag.
 176 Geändert durch NG zum StVG.
 177 Geändert durch NG zum StVG.
 178 Geändert durch NG zum StVG.
 179 Geändert durch NG zum StVG.
-180 Eingefügt durch VIII. Nachtrag.
-181 Aufgehoben durch EG zum BG über das bäuerliche Bodenrecht, sGS
-613.1.
+180 Geändert durch NG zum StVG.
+181 Eingefügt durch VIII. Nachtrag.
 182 Aufgehoben durch EG zum BG über das bäuerliche Bodenrecht, sGS
 613.1.
-183 Aufgehoben durch ZPG.
-184 Fassung gemäss VIII. Nachtrag.
-185 Aufgehoben durch BauG.
+183 Aufgehoben durch EG zum BG über das bäuerliche Bodenrecht, sGS
+613.1.
+184 Aufgehoben durch ZPG.
+185 Fassung gemäss VIII. Nachtrag.
 186 Aufgehoben durch BauG.
-187 Abs. 3 aufgehoben durch ZPG.
-188 Aufgehoben durch ZPG.
+187 Aufgehoben durch BauG.
+188 Abs. 3 aufgehoben durch ZPG.
 189 Aufgehoben durch ZPG.
-190 Aufgehoben durch VII. NG.
-191 Abs. 3 und 4 aufgehoben durch ZPG.
-192 Abs. 6 aufgehoben durch ZPG.
-193 Geändert durch BauG.
-194 Eingefügt durch BauG.
-195 Geändert durch BauG.
+190 Aufgehoben durch ZPG.
+191 Aufgehoben durch VII. NG.
+192 Abs. 3 und 4 aufgehoben durch ZPG.
+193 Abs. 6 aufgehoben durch ZPG.
+194 Geändert durch BauG.
+195 Eingefügt durch BauG.
 196 Geändert durch BauG.
-197 Eingefügt durch BauG.
-198 Aufgehoben durch ZPG.
-199 sGS 853.
-200 sGS 854.
-201 Fassung gemäss NG.
+197 Geändert durch BauG.
+198 Eingefügt durch BauG.
+199 Aufgehoben durch ZPG.
 
-202 sGS 731.
-203 sGS 871.
-204 sGS 311 ff.
-205 sGS 65.
-206 sGS 732.
-207 Abs. 2 und 3 aufgehoben durch BauG.
-208 Eingefügt durch NG. Aufgehoben durch BauG.
-209 Eingefügt durch II. NG.
+200 sGS 853.
+201 sGS 854.
+202 Fassung gemäss NG.
+203 sGS 731.
+204 sGS 871.
+205 sGS 311 ff.
+206 sGS 65.
+207 sGS 732.
+208 Abs. 2 und 3 aufgehoben durch BauG.
+209 Eingefügt durch NG. Aufgehoben durch BauG.
 210 Eingefügt durch II. NG.
 211 Eingefügt durch II. NG.
-212 Fassung gemäss VII. NG.
-213 Abs. 2 aufgehoben durch BauG.
-214 Aufgehoben durch VermG.
-215 Aufgehoben durch EG zum BG über das bäuerliche Bodenrecht, sGS
+212 Eingefügt durch II. NG.
+213 Fassung gemäss VII. NG.
+214 Abs. 2 aufgehoben durch BauG.
+215 Aufgehoben durch VermG.
+216 Aufgehoben durch EG zum BG über das bäuerliche Bodenrecht, sGS
 613.1.
-216 Aufgehoben durch BauG.
-217 Geändert durch BauG.
-218 Eingefügt durch NG; geändert durch BauG.
-219 Fassung gemäss VII. NG.
-220 V betreffend den Schutz von Naturkörpern und Altertümern, sGS
+217 Aufgehoben durch BauG.
+218 Geändert durch BauG.
+219 Eingefügt durch NG; geändert durch BauG.
+220 Fassung gemäss VII. NG.
+221 V betreffend den Schutz von Naturkörpern und Altertümern, sGS
 271.51; V über das Strahlen, sGS 271.52.
-221 NSV, sGS 671.1.
-222 Aufgehoben durch VI. Nachtrag zum VRP.
-223 Aufgehoben durch MelG.
+222 NSV, sGS 671.1.
+223 Aufgehoben durch VI. Nachtrag zum VRP.
 224 Aufgehoben durch MelG.
-225 sGS 734.
-226 Fassung gemäss VII. NG.
-227 Aufgehoben durch BauG.
+225 Aufgehoben durch MelG.
+226 sGS 734.
+227 Fassung gemäss VII. NG.
 228 Aufgehoben durch BauG.
-229 Aufgehoben durch GNG.
-230 Aufgehoben durch ZPG.
-231 sGS 732 und 734.
-232 Vgl. auch Art. 181 und 188 StG, sGS 811.1.
-233 Geändert durch II. NG zum FSG.
-234 sGS 873.1.
-235 Geändert durch EG zum eidg Gewässerschutzgesetz.
-236 sGS 732.
-237 sGS 734.
-238 sGS 752.
-239 sGS 633.
-240 Eingefügt durch II. NG zum FSG.
-241 Eingefügt durch FSG.
-242 Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
-243 Eingefügt durch StG.
-244 sGS 811.1.
-245 Aufgehoben durch VII. NG.
-246 Ausser Kraft gesetzt durch V über die amtlichen
+229 Aufgehoben durch BauG.
+230 Aufgehoben durch GNG.
+231 Aufgehoben durch ZPG.
+232 sGS 732 und 734.
+233 Vgl. auch Art. 181 und 188 StG, sGS 811.1.
+234 Geändert durch II. NG zum FSG.
+235 sGS 873.1.
+236 Geändert durch EG zum eidg Gewässerschutzgesetz.
+237 sGS 732.
+238 sGS 734.
+239 sGS 752.
+240 sGS 633.
+241 Eingefügt durch II. NG zum FSG.
+242 Eingefügt durch FSG.
+243 Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
+244 Eingefügt durch StG.
+245 sGS 811.1.
+246 Aufgehoben durch VII. NG.
+247 Ausser Kraft gesetzt durch V über die amtlichen
 Grundstückschätzungen, GS 18; 156 (aufgehoben).
-247 Aufgehoben durch VG.
-248 Aufgehoben durch GGS.
-249 Art. 842 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+248 Aufgehoben durch VG.
+249 Aufgehoben durch GGS.
+250 Art. 842 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-250 Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember
+251 Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember
 1907.
-251 Aufgehoben durch VII. NG.
-252 Sicherheits- und Justizpartement; Art. 26 lit. b GeschR, sGS 141.3.
-253 Geändert durch DelG.
-254 Eingefügt durch Art. 17 UeStG.
-255 Aufgehoben durch VII. NG.
-256 Fassung gemäss Ziff. 30 lit. m des Bereinigungsgesetzes.
-257 Fassung gemäss VIII. Nachtrag.
-258 In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden
+252 Aufgehoben durch VII. NG.
+253 Sicherheits- und Justizpartement; Art. 26 lit. b GeschR, sGS 141.3.
+254 Geändert durch DelG.
+255 Eingefügt durch Art. 17 UeStG.
+256 Aufgehoben durch VII. NG.
+257 Fassung gemäss Ziff. 30 lit. m des Bereinigungsgesetzes.
+258 Fassung gemäss VIII. Nachtrag.
+259 In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden
 und Bruggen.
-259 Fassung gemäss VII. NG.
-260 V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter,
+260 Fassung gemäss VII. NG.
+261 V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter,
 sGS 914.45.
-261 Aufgehoben durch NG zum VG.
-262 Geändert durch DelG.
-263 Departement des Innern; Art. 22 Bst. d bis GeschR, sGS 141.3.
-264 Geändert durch VermG.
-265 Fassung gemäss VII. NG.
-266 Geändert durch VermG.
+262 Aufgehoben durch NG zum VG.
+263 Geändert durch DelG.
+264 Departement des Innern; Art. 22 Bst. d bis GeschR, sGS 141.3.
 
-267 Fassung gemäss VII. NG.
-268 GBBV, sGS 914.31.
-269 bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
-270 Fassung gemäss VII. NG.
-271 Art. 949a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+265 Geändert durch VermG.
+266 Fassung gemäss VII. NG.
+267 Geändert durch VermG.
+268 Fassung gemäss VII. NG.
+269 GBBV, sGS 914.31.
+270 bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
+271 Fassung gemäss VII. NG.
+272 Art. 949a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-272 Fassung gemäss VII. NG.
-273 Geändert durch Bereinigungsgesetz.
+273 Fassung gemäss VII. NG.
 274 Geändert durch Bereinigungsgesetz.
-275 Departement des Innern; Art. 22 Bst, d bis GeschR, sGS 141.3.
-276 Zweiter Satz geändert durch DelG.
-277 Art. 820 und 821 des Schweizerischen Zivilgesetzbuchs vom 10.
+275 Geändert durch Bereinigungsgesetz.
+276 Departement des Innern; Art. 22 Bst, d bis GeschR, sGS 141.3.
+277 Zweiter Satz geändert durch DelG.
+278 Art. 820 und 821 des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210, SR 210.
-278 Fassung gemäss VII. NG.
-279 V über das Alpbuch, sGS 914.41.
-280 Fassung gemäss VII. NG.
-281 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; siehe ferner
+279 Fassung gemäss VII. NG.
+280 V über das Alpbuch, sGS 914.41.
+281 Fassung gemäss VII. NG.
+282 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; siehe ferner
 sGS 914.
-282 Eingefügt durch III. NG
-283 Fassung gemäss IV. NG.
-284 Eingefügt durch III. NG; aufgehoben durch ZPG.
-285 Fassung gemäss IX. Nachtrag.
-286 Aufgehoben durch VIII. Nachtrag.
-287 Geändert durch II. Nachtrag zum AnwG.
-288 sGS 963.70
-289 Aufgehoben durch VIII. Nachtrag.
+283 Eingefügt durch III. NG
+284 Fassung gemäss IV. NG.
+285 Eingefügt durch III. NG; aufgehoben durch ZPG.
+286 Fassung gemäss IX. Nachtrag.
+287 Aufgehoben durch VIII. Nachtrag.
+288 Geändert durch II. Nachtrag zum AnwG.
+289 sGS 963.70
 290 Aufgehoben durch VIII. Nachtrag.
-291 Überholt durch Art. 9 des Schlusstitels zum Schweizerischen
+291 Aufgehoben durch VIII. Nachtrag.
+292 Überholt durch Art. 9 des Schlusstitels zum Schweizerischen
 Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober
 1984 (AS 1986, 122).
-292 sGS 915.1.
-293 Überholt durch Art. 314 lit. a ZPG, sGS 961.2.
-294 Fassung gemäss VII. NG.
-295 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-296 Überholt durch Art. 118 Bst. a KV, sGS 111.1.
-297 Überholt durch Art. 4 GGA, sGS 0.1.
-298 Überholt durch Art. 65 MelG, sGS 633.1.
-299 Überholt durch Art. 4 GGA, sGS 0.1.
-300 Überholt durch Art. 71 EntG, sGS 735.1.
-301 Überholt durch Art. 44 lit. a FoG, sGS 651.1.
-302 Überholt durch Art. 4 GGA, sGS 0.1.
-303 Überholt durch Art. 12 Ziff. 1 bzw. Art. 4 GGA, sGS 0.1.
-304 Überholt durch Art. 4 GGA, sGS 0.1.
-305 nGS 31-53.
-306 nGS 39-63.
+293 sGS 915.1.
+294 Überholt durch Art. 314 lit. a ZPG, sGS 961.2.
+295 Fassung gemäss VII. NG.
+296 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
+297 Überholt durch Art. 118 Bst. a KV, sGS 111.1.
+298 Überholt durch Art. 4 GGA, sGS 0.1.
+299 Überholt durch Art. 65 MelG, sGS 633.1.
+300 Überholt durch Art. 4 GGA, sGS 0.1.
+301 Überholt durch Art. 71 EntG, sGS 735.1.
+302 Überholt durch Art. 44 lit. a FoG, sGS 651.1.
+303 Überholt durch Art. 4 GGA, sGS 0.1.
+304 Überholt durch Art. 12 Ziff. 1 bzw. Art. 4 GGA, sGS 0.1.
+305 Überholt durch Art. 4 GGA, sGS 0.1.
+306 nGS 31-53.
+307 nGS 39-63.
