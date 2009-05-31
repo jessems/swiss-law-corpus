@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordonnance 1 du DFF du 6 décembre 1967 relative à l'imputation forfaitaire d'impôt"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20080601-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ relative à l’imputation forfaitaire d’impôt1
 
 672.201.1
 
-du 6 décembre 1967 (Etat le 1er juin 2008)
+du 6 décembre 1967 (Etat le 1er juin 2009)
 
 Le Département fédéral des finances2,
 vu les art. 9, 10, 11 et 24 de l’ordonnance du 22 août 1967 relative à l’imputation
@@ -196,7 +196,7 @@ de 287 000 à 331 999
 Imputation forfaitaire d'impôt – O 1
 
 II. 10 Liste des Etats contractants
-(Etat le 1er avril 2008; valable pour les revenus échus au cours de l’année 200711)
+(Etat le 1er avril 2009; valable pour les revenus échus au cours de l’année 200811)
 L’imputation forfaitaire d’impôt doit actuellement être appliquée sur la base des
 conventions de double imposition mentionnées dans la liste ci-dessous; elle est
 accordée pour les revenus et impôts indiqués pour chaque Etat contractant.12
@@ -267,17 +267,16 @@ contractants
 15 [40]
 12 [3] [40]
 5
-15
 10
+10 [3]
 5
-10
-10
-
 [19]
+10
+10
 
-Nouvelle teneur selon le ch. I de l’O de l’AFC du 29 avril 2008, en vigueur depuis le
-1er juin 2008 (RO 2008 2121).
-Pour les revenus échus en 2006, voir RO 2007 899.
+Nouvelle teneur selon le ch. I de l’O de l’AFC du 29 avril 2009, en vigueur depuis le
+1er juin 2009 (RO 2009 1843).
+Pour les revenus échus en 2007, voir RO 2008 2121.
 Cette liste présente les dégrèvements des impôts sur la base des conventions de double
 imposition conclues par la Suisse. Sous certaines conditions l’art. 15 de l’ac. du
 26 oct. 2004 entre la Suisse et la CE concernant la fiscalité de l’épargne
@@ -385,10 +384,10 @@ contractants
 0
 0
 0
+0
 5
-5
-15
-10 [34]
+10
+10 [34][50]
 10 [4]
 5
 15
@@ -400,7 +399,7 @@ contractants
 15
 10 [3]
 5
-15
+5
 10 [3]
 5
 15
@@ -451,7 +450,6 @@ Redevances de licences
 Dividendes
 – de filiales (dès 20 %)
 – autres
-Intérêts
 Redevances de licences
 Dividendes
 – de filiales (dès 10 %)
@@ -475,6 +473,8 @@ Dividendes
 – payés à des personnes morales
 – payés à des personnes physiques
 Intérêts
+– payés à des personnes morales
+– autres
 Dividendes
 Intérêts
 Redevances de licences (leasing inclus)
@@ -494,7 +494,6 @@ Paiements pour services
 
 Estonie
 11.6.02
-
 Etats-Unis
 2.10.96
 Finlande
@@ -508,6 +507,7 @@ Grèce
 16.6.83
 Hongrie
 9.4.81
+
 Inde
 2.11.94
 
@@ -518,9 +518,8 @@ Indonésie
 15
 10 [3] [18] [49]
 5
-0
+5
 15
-10 [3] [45]
 10 [46]
 5 [35]
 15 [35] [44]
@@ -535,8 +534,10 @@ Indonésie
 5 [9]
 10 [18] [41]
 5
+0
 10
 10
+0
 10
 10 [29]
 10 [3] [30]
@@ -677,7 +678,7 @@ contractants
 5
 5
 5
-15
+10
 10 [3] [45]
 10 [46]
 
@@ -758,7 +759,7 @@ Moldova
 13.1.99
 Mongolie
 20.9.99
-(Serbie et) Monténégro
+Monténégro
 13.4.05
 Norvège
 7.9.87
@@ -807,8 +808,8 @@ contractants
 10 [25]
 10
 5
-15
-10 [3]
+10
+5[3]
 5
 
 9
@@ -843,9 +844,6 @@ Dividendes
 – autres
 Intérêts
 Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
 Intérêts
 Redevances de licences
 Dividendes
@@ -870,6 +868,7 @@ Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
+Redevances de licences
 
 Philippines
 24.6.98
@@ -881,7 +880,6 @@ Portugal
 
 République slovaque
 14.2.97
-
 République tchèque
 4.12.95
 Roumanie
@@ -889,7 +887,7 @@ Roumanie
 Russie
 15.11.95
 
-Serbie (et Monténégro)
+Serbie
 13.4.05
 Singapour
 25.11.75
@@ -917,8 +915,6 @@ contractants
 15
 10 [18]
 5
-5
-15
 10 [3]
 5
 5
@@ -931,12 +927,13 @@ contractants
 10 [3] [34]
 5
 15
-10
+5
 10 [14]
 10 [15]
 5 [17]
 5
 15
+5
 5
 
 672.201.1
@@ -1171,7 +1168,7 @@ pas d’impôt à la source sur les dividendes.
 [41] Dès le 1er janvier 1999, les intérêts d’obligations d’Etat ne sont plus soumis à l’impôt à
 la source grec. Il en va de même des obligations émises par des sociétés dès le 1er janvier
 2000. Dans ces cas, pas d’imputation forfaitaire.
-[42] Selon le droit croate, les paiements d’intérêts à des personnes physiques ne sont soumis à
+[42] Selon le droit croate, les paiements d'intérêts à des personnes physiques ne sont soumis à
 aucun impôt à la source.
 [43] Pas d’impôt à la source pour les dividendes de participations dès 50 % et d’une valeur
 d’au moins l million de dollars américains, si l’investissement a été approuvé par le
@@ -1196,6 +1193,7 @@ modèles, plans, formules ou procédés secrets ainsi que pour des informations 
 1er janvier 2004 et le 31 mars 2008 à des personnes morales ou à des personnes physiques détenant une participation inférieure à 5 %.
 [49] Pas d’imputation forfaitaire pour les dividendes de participations dès 25 % ni pour les
 intérêts dès le 1er juin 2007 et bénéficiant d’un taux 0 selon la convention.
+[50] 5 % pour les intérêts en relation avec des ventes à crédit.
 
 III.14 Art. 9 de l’ordonnance du Conseil fédéral, dans sa teneur
 du 6 décembre 1967
