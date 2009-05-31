@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "961.21"
 title: "Zivilprozessverordnung"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/72956/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/72957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14434"
 format: "pdf"
 ---
@@ -24,72 +24,71 @@ a) allgemein
 Art. 1.6
 1 Die im Anhang 1 zu diesem Erlass bezeichneten Gesetzesvorschriften
 werden im summarischen Verfahren angewendet.7
-abis) Gerichtsschreiber als Einzelrichter
 Art. 1bis.8
-1 Die Tätigkeit des als Einzelrichter im summarischen Verfahren eingesetzten
-Gerichtsschreibers 9 ist beschränkt auf dringende vorläufige Verfügungen
-sowie die im Anhang 2 zu diesem Erlass bezeichneten Gesetzesvorschriften.
 b) Anerkennung ausländischer Entscheidungen
-Art. 2.10
-1 Über die Vollstreckbarerklärung einer ausländischen Entscheidung 11
+Art. 2.9
+1 Über die Vollstreckbarerklärung einer ausländischen Entscheidung 10
 entscheidet im summarischen Verfahren:
-a) der Kreisgerichtspräsident;12
-b) in zweiter Instanz ein Einzelrichter des Kantonsgerichtes. 13
-2 Der Kreisgerichtspräsident verfügt Massnahmen zur Sicherung. 14
+a) der Kreisgerichtspräsident;11
+b) in zweiter Instanz ein Einzelrichter des Kantonsgerichtes. 12
+2 Der Kreisgerichtspräsident verfügt Massnahmen zur Sicherung. 13
 Änderung bisherigen Rechts
 a) Luftfahrt
 Art. 3.
 Die Vollzugsverordnung zu den eidgenössischen Vorschriften über die
-Luftfahrt vom 22. März 195115 wird wie folgt geändert:
+Luftfahrt vom 22. März 195114 wird wie folgt geändert:
 
 Art. 7 wird aufgehoben.
 b) Enteignung
 Art. 4.
 Die Verordnung über die Zuständigkeit zur Beurteilung von
 Schadenersatzansprüchen nach Art. 15 des eidgenössischen
-Enteignungsgesetzes vom 24. Dezember 195516 wird wie folgt geändert:
+Enteignungsgesetzes vom 24. Dezember 195515 wird wie folgt geändert:
 
 Art. 2.
-1 Zur Behandlung von Nichtigkeitsbeschwerden gegen
+1
+Zur Behandlung von Nichtigkeitsbeschwerden gegen
 Entscheide des Bezirksgerichtspräsidenten ist ein Einzelrichter
 des Kantonsgerichtes zuständig.
 c) Elektrizität
 Art. 5.
 Die Vollzugsverordnung zum eidgenössischen Elektrizitätsgesetz vom 6.
-September 196617 wird wie folgt geändert:
+September 196616 wird wie folgt geändert:
 
 Art. 2 Abs. 3.
 1 Die Vollstreckung richtet sich nach den Vorschriften des
-Gesetzes über die Verwaltungsrechtspflege18.
+Gesetzes über die Verwaltungsrechtspflege17.
 d) Schlichtungsstellen
 Art. 6.
 Die Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse
-vom 14. März 198819 wird wie folgt geändert:
+vom 14. März 198818 wird wie folgt geändert:
 
 Art. 4 bis 7 werden aufgehoben.
 Aufhebung bisherigen Rechts
 Art. 7.
 1 Aufgehoben werden:
+
 a) Regierungsratsbeschluss über die Zuständigkeit des Arbeitsgerichtes vom
-15. November 1988 20;
+15. November 1988 19;
 b) Regierungsratsbeschluss über Zuständigkeit und Verfahren bei Klagen auf
-Einräumung des Gegendarstellungsrechts vom 29. Mai 198521;
+Einräumung des Gegendarstellungsrechts vom 29. Mai 198520;
 c) Regierungsratsbeschluss über eherechtliche Verfahren vor dem
-Bezirksgerichtspräsidenten vom 8. September/15. Dezember 1987 22;
+Bezirksgerichtspräsidenten vom 8. September/15. Dezember 1987 21;
 d) Regierungsratsbeschluss über die Zuständigkeit im Miet- und Pachtrecht
-vom 29. Mai 199023.
+vom 29. Mai 199022.
+
 Vollzugsbeginn
 Art. 8.
-1
-Diese Verordnung wird ab 1. Juli 1991 angewendet.
+1 Diese Verordnung wird ab 1. Juli 1991 angewendet.
 
-Schlussbestimmungen des Nachtrags vom 19. November 199624
+Schlussbestimmungen des Nachtrags vom 19. November 199623
 II.
 Die Verordnung über die Sicherheitsleistung von Behördemitgliedern,
-Beamten und Angestellten vom 19. Mai 1981 25 wird wie folgt geändert:
+Beamten und Angestellten vom 19. Mai 1981 24 wird wie folgt geändert:
 
 Art. 1 Abs. 2 Ziff. 5.
-1 Art und Umfang der Sicherheitsleistung bestimmen:
+1
+Art und Umfang der Sicherheitsleistung bestimmen:
 5.für die ausseramtlichen Konkursverwaltungen, Sachwalter
 und Liquidatoren die richterliche Instanz, die zur Festsetzung
 des Honorars zuständig ist.
@@ -97,10 +96,10 @@ des Honorars zuständig ist.
 Anhang 1
 Gesetzesvorschriften, die im summarischen Verfahren angewendet werden
 
-I.Bundesgesetz über Schuldbetreibung und Konkurs 26
+I.Bundesgesetz über Schuldbetreibung und Konkurs 25
 1. Art. 68b (Anordnung der Gütertrennung)
 2. Art. 77 (Zulassung eines nachträglichen Rechtsvorschlags)
-3.27 Art. 80 bis 84 und 279 (Rechtsöffnung)
+3.26 Art. 80 bis 84 und 279 (Rechtsöffnung)
 4. Art. 85 (Aufhebung und Einstellung einer Betreibung)
 5. Art. 83, 162, 170 und 183 (Aufnahme eines Güterverzeichnisses und
 Anordnung vorsorglicher Massnahmen)
@@ -108,37 +107,38 @@ Anordnung vorsorglicher Massnahmen)
 7. Art. 181 (Bewilligung des Rechtsvorschlags in der Wechselbetreibung)
 8. Art. 193 und 196 (Anordnung und Einstellung der Liquidation einer
 Verlassenschaft)
-9.28 Art. 195 und 332 (Widerruf des Konkurses)
+9.27 Art. 195 und 332 (Widerruf des Konkurses)
 10. Art. 230 und 231 (Einstellung des Konkursverfahrens und Anordnung
 des summarischen Konkursverfahrens)
-10bis.29 Art. 265a (Bewilligung des Rechtsvorschlags bei Bestreitung neuen
+10bis.28 Art. 265a (Bewilligung des Rechtsvorschlags bei Bestreitung neuen
 Vermögens)
 11. Art. 268 (Schluss des Konkursverfahrens)
-12.30 Art. 272, 273 und 278 (Bewilligung eines Arrestes, Auferlegung oder
+12.29 Art. 272, 273 und 278 (Bewilligung eines Arrestes, Auferlegung oder
 Änderung einer Arrestkaution und Arresteinsprache)
-12bis.31 v293 bis 350 (Nachtlassverfahren, einvernehmliche private
+12bis.30 v293 bis 350 (Nachtlassverfahren, einvernehmliche private
 Schuldenbereinigung, Notstundung)
 
-II.Schweizerisches Zivilgesetzbuch 32
+II.Schweizerisches Zivilgesetzbuch 31
 a)Personenrecht
 
 13. Art. 28c (vorsorgliche Massnahmen zum Schutz der Persönlichkeit)
 14. Art. 281 (Einräumung des Gegendarstellungsrechts)
 15. Art. 35 (Verschollenerklärung)
-16.33 Art. 42 (Eintragung, Berichtigung oder Löschung einer Eintragung im
+16.32 Art. 42 (Eintragung, Berichtigung oder Löschung einer Eintragung im
 Zivilstandsregister)
-17.34 Art. 69b Abs. 2 (Anordnung der eingeschränkten Überprüfung der
+17.33 Art. 69b Abs. 2 (Anordnung der eingeschränkten Überprüfung der
 Buchführung durch eine Revisionsstelle)
-17bis35 Art. 69c (Massnahmen bei Mängeln in der Organisation des Vereins)
+17bis34 Art. 69c (Massnahmen bei Mängeln in der Organisation des Vereins)
 b)Familienrecht
 
-18.36 ...
-18bis.37 Art. 94 Abs. 2 (Zustimmung des gesetzlichen Vertreters zur
+18.35 ...
+18bis.36 Art. 94 Abs. 2 (Zustimmung des gesetzlichen Vertreters zur
 Eheschliessung der entmündigten Person)
-18ter. 38 Art. 132 (Anweisung an die Schuldner und Sicherstellung der
+
+18ter. 37 Art. 132 (Anweisung an die Schuldner und Sicherstellung der
 Unterhaltsbeiträge)
-19.39 ...
-20.40 Art. 137 Abs. 2 (vorsorgliche Massnahmen im Scheidungsverfahren)
+19.38 ...
+20.39 Art. 137 Abs. 2 (vorsorgliche Massnahmen im Scheidungsverfahren)
 21. Art. 166 Abs. 2 Ziff. 1 (Erweiterung der Vertretungsbefugnis eines
 Ehegatten)
 22. Art. 169 Abs. 2 (Massnahmen betreffend die Wohnung der Familie)
@@ -165,7 +165,7 @@ Unterhaltsbeiträge für das Kind)
 Unmündigen oder Entmündigten)
 c)Erbrecht
 
-34.41 Art. 507 (Entgegennahme der von Zeugen übermittelten letztwilligen
+34.40 Art. 507 (Entgegennahme der von Zeugen übermittelten letztwilligen
 mündlichen Verfügung und Weiterleitung an das Amtsnotariat zur
 Aufbewahrung)
 35. Art. 546 (Sicherstellung bei Verschollenheit)
@@ -177,13 +177,13 @@ d)Sachenrecht
 38. Art. 647 (Massnahmen zur Erhaltung der Sache bei Miteigentum)
 39. Art. 662, 731 und 783 (Eintragung dinglicher Rechte bei
 ausserordentlicher Ersitzung)
-40.42 Art. 712c, 712n, 712q und 712r (Einsprache gegen die Verfügung über
+40.41 Art. 712c, 712n, 712q und 712r (Einsprache gegen die Verfügung über
 ein Stockwerk, Einberufung der Versammlung der Stockwerkeigentümer
 sowie Ernennung und Abberufung des Verwalters bei
 Stockwerkeigentum)
 41. Art. 736, 742 und 781 Abs. 3 (Ablösung und Verlegung von
 Dienstbarkeiten)
-42. Art. 712i, 779d, 779k und 837 bis 839 sowie Art. 523 OR 43 (vorläufige
+42. Art. 712i, 779d, 779k und 837 bis 839 sowie Art. 523 OR 42 (vorläufige
 Eintragung gesetzlicher Grundpfandrechte)
 43. Art. 760, 762 und 763 (Fristansetzung zur Sicherstellung bei
 Nutzniessung, Entzug des Besitzes und Anordnung des Inventars)
@@ -198,11 +198,11 @@ und Gült)
 48. Art. 960, 961 und 966 (Vormerkung von Verfügungsbeschränkungen und
 vorläufigen Eintragungen im Grundbuch)
 49. Art. 976 sowie Art. 33c Abs. 4 und 5 der eidgenössischen Verordnung
-betreffend das Grundbuch 44 (Löschung untergegangener dinglicher
+betreffend das Grundbuch 43 (Löschung untergegangener dinglicher
 Rechte und Aufhebung von Stockwerkeigentum)
 50. Art. 977 (Berichtigung des Grundbuchs)
 
-III.Obligationenrecht45
+III.Obligationenrecht44
 a)Allgemeine Bestimmungen
 
 51. Art. 92 und 93 (Hinterlegung und Verkauf der geschuldeten Sache bei
@@ -234,49 +234,49 @@ literarischen oder künstlerischen Werkes)
 Bürgschaftsgläubigers durch Pfandrechte und Einstellung der Betreibung
 gegen den Bürgen bei Leistung von Realsicherheit)
 67. Art. 506 (Recht des Bürgen auf Sicherstellung)
-c)Handelsgesellschaften und Genossenschaft46
+c)Handelsgesellschaften und Genossenschaft45
 
-68.47 Art. 565 Abs. 2, Art. 603, 767 und 815 Abs. 2 (vorläufige Entziehung
+68.46 Art. 565 Abs. 2, Art. 603, 767 und 815 Abs. 2 (vorläufige Entziehung
 oder Beschränkung der Vertretungsbefugnis)
-69.48 Art. 584, 619 Abs. 1, Art. 690 Abs. 1, Art. 764 Abs. 3, Art. 792 Abs. 1
+69.47 Art. 584, 619 Abs. 1, Art. 690 Abs. 1, Art. 764 Abs. 3, Art. 792 Abs. 1
 Ziff. 1 und Art. 847 Abs. 4 (Bezeichnung eines gemeinsamen Vertreters)
 70. Art. 600 Abs. 3 (Bestellung des Sachverständigen zur Prüfung der
 Gewinn- und Verlustrechnung der Kommanditgesellschaft)
-71.49 Art. 731b, 819, 831 Abs. 2, Art. 908 und 941a Abs. 1 (Massnahmen bei
+71.48 Art. 731b, 819, 831 Abs. 2, Art. 908 und 941a Abs. 1 (Massnahmen bei
 Mängeln in der Organisation der Gesellschaft)
-72.50 ...
-73.51 Art. 890 Abs. 2 (Abberufung von Mitgliedern der Verwaltung und der
+72.49 ...
+73.50 Art. 890 Abs. 2 (Abberufung von Mitgliedern der Verwaltung und der
 Revisionsstelle der Genossenschaft sowie anderer von der
 Generalversammlung gewählter Bevollmächtigter und Beauftragter,
 Durchführung einer Neuwahl und danach erforderliche Massnahmen)
-74.52 Art. 583 Abs. 2, Art. 585 Abs. 3, Art. 619, Art. 741, 770, 826 Abs. 2
+74.51 Art. 583 Abs. 2, Art. 585 Abs. 3, Art. 619, Art. 741, 770, 826 Abs. 2
 und 913 (Ernennung, Abberufung und Ersetzung von Liquidatoren,
 Verkauf zu einem Gesamtübernahmepreis, Art der Veräusserung von
 Grundstücken)
-75.53 Art. 697 Abs. 4, Art. 802 Abs. 4 und Art. 857 Abs. 3 (Anordnung der
+75.52 Art. 697 Abs. 4, Art. 802 Abs. 4 und Art. 857 Abs. 3 (Anordnung der
 Auskunfterteilung an Aktionäre, Mitglieder einer Gesellschaft mit
 beschränkter Haftung und Genossenschafter)
-75bis.54 Art. 697a bis 697g (Sonderprüfung)
-76.55 Art. 699 Abs. 4, Art. 805 Abs. 5 Ziff. 2 und Art. 881 Abs. 3
+75bis.53 Art. 697a bis 697g (Sonderprüfung)
+76.54 Art. 699 Abs. 4, Art. 805 Abs. 5 Ziff. 2 und Art. 881 Abs. 3
 (Einberufung der Generalversammlung einer Aktiengesellschaft und einer
 Genossenschaft sowie der Gesellschafterversammlung einer Gesellschaft
 mit beschränkter Haftung)
-77.56 Art. 706a Abs. 2, Art. 808c und Art. 891 Abs. 1 (Bezeichnung eines
+77.55 Art. 706a Abs. 2, Art. 808c und Art. 891 Abs. 1 (Bezeichnung eines
 Vertreters der Gesellschaft oder der Genossenschaft bei Anfechtung von
 Generalversammlungsbeschlüssen oder von Beschlüssen der
 Gesellschafterversammlung durch die Verwaltung)
-77bis.57 ...
-78.58 Art. 744, 770, 826 Abs. 2 und 913 (Hinterlegung von
+77bis.56 ...
+78.57 Art. 744, 770, 826 Abs. 2 und 913 (Hinterlegung von
 Forderungsbeträgen bei der Liquidation)
-79.59 Art. 745, 770, 826 Abs. 2 und 913 (Verteilung des
+79.58 Art. 745, 770, 826 Abs. 2 und 913 (Verteilung des
 Gesellschaftsvermögens vor Ablauf eines Jahres seit dem dritten
 Schuldenruf)
-
-79bis.60 Art. 956 (vorsorgliche Massnahmen im Firmenrecht)
-79ter. 61 Art. 790 Abs. 4 (Einsichtnahme in das Anteilbuch durch
+79bis.59 Art. 956 (vorsorgliche Massnahmen im Firmenrecht)
+79ter. 60 Art. 790 Abs. 4 (Einsichtnahme in das Anteilbuch durch
 Gesellschafter)
-79quater.62 Art. 938a Abs. 2 (Aufrechterhaltung des Handelsregistereintrags)
-79quinquies.63 Art. 941a Abs. 3 (Massnahmen bei Verletzung zwingender
+
+79quater.61 Art. 938a Abs. 2 (Aufrechterhaltung des Handelsregistereintrags)
+79quinquies.62 Art. 941a Abs. 3 (Massnahmen bei Verletzung zwingender
 Vorschriften über die Revisionsstelle im Verein)
 d)Wertpapiere
 
@@ -292,56 +292,56 @@ Gläubigergemeinschaft bei Anleihensobligationen und erforderliche
 Massnahmen sowie Einberufung einer Gläubigerversammlung auf Gesuch
 der Anleihensgläubiger
 
-IV.Nebenerlasse zum Obligationenrecht 64
-84.65 Art. 162 Abs. 2, 4 und 5 der eidgenössischen
-Handelsregisterverordnung66 (Anordnung der Einsicht in die Anmeldung
+IV.Nebenerlasse zum Obligationenrecht 63
+84.64 Art. 162 Abs. 2, 4 und 5 der eidgenössischen
+Handelsregisterverordnung65 (Anordnung der Einsicht in die Anmeldung
 und die Belege sowie Anordnung der Registersperre)
-84bis.67 Art. 164 Abs. 1 und 3 der eidgenössischen
-Handelsregisterverordnung68 (Anordnung der Wiedereintragung einer
+84bis.66 Art. 164 Abs. 1 und 3 der eidgenössischen
+Handelsregisterverordnung67 (Anordnung der Wiedereintragung einer
 gelöschten Rechtseinheit)
-85. Art. 13 des Bundesgesetzes über den Versicherungsvertrag 69
+85. Art. 13 des Bundesgesetzes über den Versicherungsvertrag 68
 (Kraftloserklärung von Versicherungspolicen)
-86.70 Art. 65 des eidgenössischen Urheberrechtsgesetzes71, Art. 59 des
-eidgenössischen Markenschutzgesetzes72, Art.38 des eidgenössichen
-Designgesetzes73 und Art. 77 bis 80 des eidgenössischen Patentgesetzes 74
+86.69 Art. 65 des eidgenössischen Urheberrechtsgesetzes70, Art. 59 des
+eidgenössischen Markenschutzgesetzes71, Art.38 des eidgenössichen
+Designgesetzes72 und Art. 77 bis 80 des eidgenössischen Patentgesetzes 73
 (vorsorgliche Massnahmen im Bereich des geistigen Eigentums)
-87.75 Art. 14 des Bundesgesetzes gegen den unlauteren Wettbewerb 76 und
-Art. 17 des eidgenössischen Kartellgesetzes77 (vorsorgliche Massnahmen
+87.74 Art. 14 des Bundesgesetzes gegen den unlauteren Wettbewerb 75 und
+Art. 17 des eidgenössischen Kartellgesetzes76 (vorsorgliche Massnahmen
 bei Streitigkeiten über unlauteren Wettbewerb, über unzulässige
 Wettbewerbsbehinderungen und über Kartellverpflichtungen)
 88. Art. 14 und 36 der eidgenössischen Transportverordnung sowie Art. 48
 des Anhanges A und Art. 52 des Anhanges B zum Übereinkommen über
-den internationalen Eisenbahnverkehr (COTIF)78 (Tatbestandsfeststellung
+den internationalen Eisenbahnverkehr (COTIF)77 (Tatbestandsfeststellung
 im Eisenbahntransportrecht)
-89. Art. 80 bis 83 des Bundesgesetzes über die Luftfahrt 79 (Aufhebung der
+89. Art. 80 bis 83 des Bundesgesetzes über die Luftfahrt 78 (Aufhebung der
 Sicherungsbeschlagnahme von Luftfahrzeugen)
-90.80 Art. 84 Abs. 3 und Art. 86 Abs. 1 des eidgenössischen
-Kollektivanlagengesetzes81 (Anordnung der Untersuchung durch die
+90.79 Art. 84 Abs. 3 und Art. 86 Abs. 1 des eidgenössischen
+Kollektivanlagengesetzes80 (Anordnung der Untersuchung durch die
 Revisionsstelle oder einen Sachverständigen und Ernennung eines
 Vertreters der Anleger)
-90bis.82 Art. 106 des eidgenössischen Kollektivanlagengesetzes 83
+90bis.81 Art. 106 des eidgenössischen Kollektivanlagengesetzes 82
 (Anordnung der Auskunfterteilung an Kommanditäre)
-90ter. 84 Eidgenössisches Kollektivanlagengesetz 85, soweit dieses auf
+90ter. 83 Eidgenössisches Kollektivanlagengesetz 84, soweit dieses auf
 Bestimmungen des Obligationenrechtes verweist, die in diesem Anhang
 bezeichnet sind
-90quater.86 Art. 28 Abs. 3, Art. 50, 77 Abs. 2, Art. 85 Abs. 4, Art. 86 Abs. 2,
-Art. 96 Abs. 5 und Art. 98 Abs. 2 des eidgenössischen Fusionsgesetzes87
+90quater.85 Art. 28 Abs. 3, Art. 50, 77 Abs. 2, Art. 85 Abs. 4, Art. 86 Abs. 2,
+Art. 96 Abs. 5 und Art. 98 Abs. 2 des eidgenössischen Fusionsgesetzes86
 (Untersagung der Eintragung ins Handelsregister)
 
-V.Bundesgesetz über das bäuerliche Bodenrecht8889
-91.90 Art. 40 Abs. 2 (Massnahmen betreffend Veräusserung eines durch die
+V.Bundesgesetz über das bäuerliche Bodenrecht8788
+91.89 Art. 40 Abs. 2 (Massnahmen betreffend Veräusserung eines durch die
 Ehegatten gemeinsam bewirtschafteten landwirtschaftlichen Gewerbes)
 
-VI.Partnerschaftsgesetz92
+VI.Partnerschaftsgesetz91
 92. Art. 3 Abs. 2 (Zustimmung des gesetzlichen Vertreters zur Eintragung
 der Partnerschaft einer entmündigten Person)
 93. Art. 13 Abs. 2 und 3 (Festsetzung der Geldleistungen an den Unterhalt
 und Anweisung an die Schuldner)
 94. Art. 14 Abs. 2 (Massnahmen betreffend die gemeinsame Wohnung)
-
 95. Art. 15 Abs. 2 Bst. a und Abs. 4 (Erweiterung und Entzug der
 Vertretungsbefugnis eines eingetragenen Partners)
 96. Art. 16 Abs. 2 (Auskunftspflicht)
+
 97. Art. 17 Abs. 2 und 4 (Regelung des Getrenntlebens)
 98. Art. 20 (Aufnahme eines Inventars der Vermögenswerte)
 99. Art. 22 (Beschränkung der Verfügungsbefugnis)
@@ -353,42 +353,7 @@ Unterhaltsbeiträge)
 103. Art. 35 (vorsorgliche Massnahmen im Verfahren betreffend Auflösung
 der eingetragenen Partnerschaft)
 
-Anhang 293
-Gesetzesvorschriften, die von als Einzelrichter im summarischen Verfahren
-eingesetzten Gerichtsschreibern angewendet werden
-
-I.Bundesgesetz über Schuldbetreibung und Konkurs 94
-1. Art. 68b (Anordnung der Gütertrennung)
-2. Art. 77 (Zulassung des nachträglichen Rechtsvorschlags)
-3. Art. 80 bis 84 und 279 (Rechtsöffnung)
-4. Art. 85 (Aufhebung und Einstellung einer Betreibung)
-5. Art. 83, 162, 170 und 183 (Aufnahme eines Güterverzeichnisses und
-Anordnung vorsorglicher Massnahmen)
-6. Art. 166, 188, 190 bis 192 und 309 (Konkurseröffnung)
-7. Art. 181 (Bewilligung des Rechtsvorschlags in der Wechselbetreibung)
-8. Art. 193 und 196 (Anordnung und Einstellung der Liquidation einer
-Verlassenschaft)
-9. Art. 195 und 332 (Widerruf des Konkurses)
-10. Art. 230 und 231 (Einstellung des Konkursverfahrens und Anordnung
-des summarischen Konkursverfahrens)
-11. Art. 265a (Bewilligung des Rechtsvorschlags bei Bestreitung neuen
-Vermögens)
-12. Art. 268 (Schluss des Konkursverfahrens)
-13. Art. 272, 273 und 278 (Bewilligung eines Arrestes, Auferlegung oder
-Änderung einer Arrestkaution und Arresteinsprache)
-14. Art. 293 bis 350 (Nachlassverfahren, einvernehmliche private
-Schuldenbereinigung, Notstundung)
-
-II.Schweizerisches Zivilgesetzbuch 95
-15 Art. 132, 177, 291 und 292 (Anweisung an die Schuldner und
-Sicherstellung der Unterhaltsbeiträge)
-16. Art. 712i, 779d, 779k und 837 bis 839 sowie Art. 523 OR 96 (vorläufige
-Eintragung gesetzlicher Grundpfandrechte)
-17. Art. 870 und 871 (Kraftloserklärung von Grundpfandtiteln)
-
-III.Schweizerisches Obligationenrecht97
-18. Art. 971, 978, 981 bis 988, 1072 bis 1080, 1098 und 1143
-(Kraftloserklärung von Wertpapieren)
+Anhang 292
 
 1 nGS 26-40. In Vollzug ab 1. Juli 1991. Geändert durch Art. 7 der V zum
 EG zum BG über das bäuerliche Bodenrecht vom 1. März 1994, nGS 29-38
@@ -397,122 +362,117 @@ EG zum BG über das bäuerliche Bodenrecht vom 1. März 1994, nGS 29-38
 961.22); Art. 12 der V über die Amtsnotariate vom 13. Juni 2000, nGS 35-43
 (sGS 911.21); II. Nachtrag vom 13. Mai 2003, nGS 38-61; Abschnitt II Ziff. 4
 des X. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom
-13. Februar 2009, nGS 42-54 (sGS 911.11)III. Nachtrag vom 11. März 2008,
-nGS 43-80.
+13. Februar 2009, nGS 42-54 (sGS 911.11); III. Nachtrag vom 11. März
+2008, nGS 43-80; Abschnitt II des VII. Nachtrags zum GebT vom 26. Mai
+2009, nGS 44-90 (sGS 821.5).
 2 sGS 961.2.
 3 sGS 941.1.
 4 Fassung des Ingresses gemäss II. Nachtrag.
 5 Art. 201 ff. ZPG, sGS 961.2.
 6 Fassung gemäss II. Nachtrag.
 7 Art. 196 bis 200 ZPG, sGS 961.2.
-
-8 Eingefügt durch II. Nachtrag.
-9 Art. 33 Abs. 1 Bst. d GerG, sGS 941.1.
-10 Fassung gemäss II. Nachtrag.
-11 Art. 31 des Übereinkommens über die gerichtliche Zuständigkeit und die
+8 Aufgehoben durch VII. Nachtrag zum GebT.
+9 Fassung gemäss II. Nachtrag.
+10 Art. 31 des Übereinkommens über die gerichtliche Zuständigkeit und die
 Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen vom
 16. September 1988, SR 0.275.11 (im Folgenden: Lugano-Übereinkommen);
 Art. 29 des BG über das Internationale Privatrecht vom 18. Dezember 1987,
 SR 291.
-12 Art. 32 und 33 des Lugano-Übereinkommens; vgl. Art. 7 Bst. b ZPG,
+11 Art. 32 und 33 des Lugano-Übereinkommens; vgl. Art. 7 Bst. b ZPG,
 sGS 961.2.
-13 Art. 36, 37, 40 und 41 des Lugano-Übereinkommens; Art. 16 und 18
+12 Art. 36, 37, 40 und 41 des Lugano-Übereinkommens; Art. 16 und 18
 Abs. 1 Bst. b ZPG, sGS 961.2.
-14 Art. 39 des Lugano-Übereinkommens.
-15 sGS 715.1.
-16 sGS 735.5.
-17 sGS 871.5.
-18 Art. 101 ff. VRP, sGS 951.1.
-19 nGS 26-68 (sGS 941.112).
-20 nGS 23-90 (sGS 961.151).
-21 nGS 20-53 (sGS 961.161).
-22 nGS 22-89 (sGS 961.162).
-23 nGS 25-44 (sGS 961.163).
-24 nGS 31-139.
-25 sGS 161.11.
-26 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
+13 Art. 39 des Lugano-Übereinkommens.
+14 sGS 715.1.
+15 sGS 735.5.
+16 sGS 871.5.
+17 Art. 101 ff. VRP, sGS 951.1.
+18 nGS 26-68 (sGS 941.112).
+19 nGS 23-90 (sGS 961.151).
+20 nGS 20-53 (sGS 961.161).
+21 nGS 22-89 (sGS 961.162).
+22 nGS 25-44 (sGS 961.163).
+23 nGS 31-139.
+24 sGS 161.11.
+25 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
+26 Fassung gemäss Nachtrag.
 27 Fassung gemäss Nachtrag.
-28 Fassung gemäss Nachtrag.
-29 Eingefügt durch Nachtrag.
-30 Fassung gemäss Nachtrag.
-31 Eingefügt durch Nachtrag.
-32 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-33 Geändert durch V über das Scheindungsverfahren.
+28 Eingefügt durch Nachtrag.
+29 Fassung gemäss Nachtrag.
+30 Eingefügt durch Nachtrag.
+31 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+32 Geändert durch V über das Scheindungsverfahren.
+33 Eingefügt durch III. Nachtrag.
 34 Eingefügt durch III. Nachtrag.
-35 Eingefügt durch III. Nachtrag.
-36 Aufgehoben durch V über das Scheindungsverfahren.
+35 Aufgehoben durch V über das Scheindungsverfahren.
+36 Eingefügt durch V über das Scheindungsverfahren.
 37 Eingefügt durch V über das Scheindungsverfahren.
-38 Eingefügt durch V über das Scheindungsverfahren.
-39 Aufgehoben durch V über das Scheindungsverfahren.
-40 Geändert durch V über das Scheindungsverfahren.
-41 Geändert durch V über die Amtsnotariate.
-42 Fassung gemäss Nachtrag.
-43 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+38 Aufgehoben durch V über das Scheindungsverfahren.
+39 Geändert durch V über das Scheindungsverfahren.
+40 Geändert durch V über die Amtsnotariate.
+41 Fassung gemäss Nachtrag.
+
+42 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-44 EidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1.
-45 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+43 EidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1.
+44 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-46 Für Fälle aus dem Recht der Handelsgesellschaften und der
+45 Für Fälle aus dem Recht der Handelsgesellschaften und der
 Genossenschaft ist der Handelsgerichtspräsident zuständig, siehe Art. 9 ZPG,
 sGS 961.2.
+46 Fassung gemäss III. Nachtrag.
 47 Fassung gemäss III. Nachtrag.
 48 Fassung gemäss III. Nachtrag.
-49 Fassung gemäss III. Nachtrag.
-50 Aufgehoben durch III. Nachtrag.
+49 Aufgehoben durch III. Nachtrag.
+50 Fassung gemäss III. Nachtrag.
 51 Fassung gemäss III. Nachtrag.
-52 Fassung gemäss III. Nachtrag.
-53 Fassung gemäss III Nachtrag.
-54 Eingefügt durch Nachtrag.
-55 Fassung gemäss III Nachtrag.
-56 Fassung gemäss III. Nachtrag.
-57 Aufgehoben durch III. Nachtrag.
+52 Fassung gemäss III Nachtrag.
+53 Eingefügt durch Nachtrag.
+54 Fassung gemäss III Nachtrag.
+55 Fassung gemäss III. Nachtrag.
+56 Aufgehoben durch III. Nachtrag.
+57 Fassung gemäss III. Nachtrag.
 58 Fassung gemäss III. Nachtrag.
-59 Fassung gemäss III. Nachtrag.
-60 Eingefügt durch II. Nachtrag.
+59 Eingefügt durch II. Nachtrag.
+60 Eingefügt durch III. Nachtrag.
 61 Eingefügt durch III. Nachtrag.
 62 Eingefügt durch III. Nachtrag.
-63 Eingefügt durch III. Nachtrag.
-64 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+63 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-65 Fassung gemäss III. Nachtrag.
-66 eidg Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411.
-67 Eingefügt durch III. Nachtrag.
-68 eidg Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411.
-
-69 BG über den Versicherungsvertrag vom 2. April 1908, SR 221.229.1.
-70 Fassung gemäss II. Nachtrag.
-71 SR 231.1.
-72 SR 232.11.
-73 SR 232.12.
-74 SR 232.14.
-75 Fassung gemäss II. Nachtrag.
-76 SR 241.
-77 SR 251.
-78 Übereinkommen über den internationalen Eisenbahnverkehr vom 9. Mai
+64 Fassung gemäss III. Nachtrag.
+65 eidg Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411.
+66 Eingefügt durch III. Nachtrag.
+67 eidg Handelsregisterverordnung vom 17. Oktober 2007, SR 221.411.
+68 BG über den Versicherungsvertrag vom 2. April 1908, SR 221.229.1.
+69 Fassung gemäss II. Nachtrag.
+70 SR 231.1.
+71 SR 232.11.
+72 SR 232.12.
+73 SR 232.14.
+74 Fassung gemäss II. Nachtrag.
+75 SR 241.
+76 SR 251.
+77 Übereinkommen über den internationalen Eisenbahnverkehr vom 9. Mai
 1980, SR 0.742.403.1.
-79 BG über die Luftfahrt (Luftfahrtgesetz) vom 21. Dezember 1948, SR
+78 BG über die Luftfahrt (Luftfahrtgesetz) vom 21. Dezember 1948, SR
 748.0.
-80 Fassung gemäss Nachtrag.
-81 BG über die kollektiven Kapitalanlagen (Kollektivanlagengesetz) vom
+79 Fassung gemäss Nachtrag.
+80 BG über die kollektiven Kapitalanlagen (Kollektivanlagengesetz) vom
 23. Juni 2006, SR 951.31.
-82 Eingefügt durch III. Nachtrag.
-83 BG über die kollektiven Kapitalanlagen (Kollektivanlagengesetz) vom
+81 Eingefügt durch III. Nachtrag.
+82 BG über die kollektiven Kapitalanlagen (Kollektivanlagengesetz) vom
 23. Juni 2006, SR 951.31.
-84 Eingefügtdurch III. Nachtrag.
-85 BG über die kollektiven Kapitalanlagen (Kollektivanlagengesetz) vom
+83 Eingefügtdurch III. Nachtrag.
+84 BG über die kollektiven Kapitalanlagen (Kollektivanlagengesetz) vom
 23. Juni 2006, SR 951.31.
-86 Eingefügt durch III. Nachtrag.
-87 BG über Fusion, Spaltung, Umwandlung und Vermögensübertragung
+85 Eingefügt durch III. Nachtrag.
+86 BG über Fusion, Spaltung, Umwandlung und Vermögensübertragung
 (Fusionsgesetz) vom 3. Oktober 2003, SR 221.301.
-88 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
+87 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
 211.412.11.
+88 Eingefügt durch V zum EG zum BG über das bäuerliche Bodenrecht.
 89 Eingefügt durch V zum EG zum BG über das bäuerliche Bodenrecht.
-90 Eingefügt durch V zum EG zum BG über das bäuerliche Bodenrecht.
-91 Abschnitt eingefügt durch X. Nachtrag zur EV zum Schweizerischen
+90 Abschnitt eingefügt durch X. Nachtrag zur EV zum Schweizerischen
 Zivilgesetzbuch.
-92 SR 211.231.
-93 Eingefügt durch II. Nachtrag.
-94 SR 281.1.
-95 SR 210.
-96 SR 220.
-97 SR 220.
+91 SR 211.231.
+92 Aufgehoben durch VII. Nachtrag zum GebT.
