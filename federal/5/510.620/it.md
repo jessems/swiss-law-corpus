@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20080701-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° luglio 2008)
+del 21 maggio 2008 (Stato 1° giugno 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2, 13
@@ -115,11 +115,10 @@ Art. 3
 
 Qualità dei dati
 
-1 L’Ufficio federale di topografia stabilisce, in collaborazione con gli ulteriori servi-
+1 L’Ufficio federale di topografia stabilisce, in collaborazione con gli ulteriori ser-
 
-zi specializzati competenti della Confederazione, le norme vincolanti per i geodati di
-base e i geometadati. A tal proposito, considera lo stato della tecnica e le normative
-a livello internazionale.
+vizi specializzati competenti della Confederazione, le norme vincolanti per i geodati
+di base e i geometadati. A tal proposito, considera lo stato della tecnica e le normative a livello internazionale.
 2 Altri requisiti in materia di qualità possono essere stabiliti esclusivamente per i
 
 geodati di base e i geometadati unicamente se lo prevede un’ordinanza del Consiglio
@@ -141,8 +140,7 @@ sistema di riferimento planimetrico CH1903 con quadro di riferimento planimetric
 
 b.
 
-sistema di riferimento planimetrico CH1903+ con quadro di riferimento
-planimetrico MN95.
+sistema di riferimento planimetrico CH1903+ con quadro di riferimento planimetrico MN95.
 
 2 L’Ufficio federale di topografia stabilisce le definizioni geodetiche e disciplina i
 
@@ -315,9 +313,9 @@ Archiviazione
 
 Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19982
 sull’archiviazione e sulle relative prescrizioni di esecuzione.
-2 Se la competenza spetta ai Cantoni, questi ultimi designano mediante atto legislati-
+2 Se la competenza spetta ai Cantoni, questi ultimi designano mediante atto legisla-
 
-vo il servizio competente per l’archiviazione.
+tivo il servizio competente per l’archiviazione.
 3 L’Ufficio federale di topografia può stabilire la durata minima della conservazione.
 
 Art. 16
@@ -430,7 +428,8 @@ Livelli di autorizzazione all’accesso
 
 a.
 
-geodati di base pubblicamente accessibili: livello di autorizzazione all’accesso A;
+geodati di base pubblicamente accessibili: livello di autorizzazione
+all’accesso A;
 
 b.
 
@@ -467,7 +466,8 @@ compromettere la sicurezza interna o esterna della Svizzera;
 
 c.
 
-compromettere gli interessi di politica estera o le relazioni internazionali della Svizzera o di un Cantone;
+compromettere gli interessi di politica estera o le relazioni internazionali
+della Svizzera o di un Cantone;
 
 d.
 
@@ -547,7 +547,8 @@ l’utente è registrato;
 
 c.
 
-l’utente ha dichiarato lo scopo, l’intensità e la durata dell’utilizzazione commerciale;
+l’utente ha dichiarato lo scopo, l’intensità e la durata dell’utilizzazione
+commerciale;
 
 d.
 
@@ -1039,7 +1040,7 @@ La presente ordinanza entra in vigore il 1° luglio 2008.
 
 Geoinformazione. O
 
-Allegato 1
+Allegato 16
 (art. 1 cpv. 2)
 
 Servizio
@@ -1123,10 +1124,6 @@ B
 
 8
 
-UST
-
-B
-
 RS 0.700.1
 RS 0.748.0
 art. 37,
@@ -1153,12 +1150,8 @@ riori dati conformemente a cpv. 3, 970
 eGRISDM
 RS 211.432.1
 art. 6 segg.
-Registro federale degli
-RS 431.01
-edifici e delle abitazioni
-art. 10
-RS 431.841
-art. 1 segg.
+
+6
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1174,9 +1167,8 @@ all’accesso
 
 Catalogo dei geodati di base del diritto federale
 
-X
-
-9
+Aggiornato dal n. II dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 1835).
 
 15
 
@@ -1194,9 +1186,13 @@ Servizio di telecaricamento
 
 Identificatore
 
-Registro delle imprese e
-degli stabilimenti
+Registro federale degli
+edifici e delle abitazioni
 
+RS 431.01
+art. 10
+RS 431.841
+art. 1 segg.
 RS 431.01
 art. 10
 RS 431.903
@@ -1207,6 +1203,14 @@ RS 431.012.1
 allegato
 RS 431.012.1
 allegato
+
+UST
+
+B
+
+X
+
+9
 
 UST
 
@@ -1239,9 +1243,6 @@ A
 X
 
 13
-
-RS 431.012.1
-allegato
 
 Cantoni
 [USTRA]
@@ -1293,13 +1294,8 @@ X
 
 19
 
-UFAM
-
-A
-
-X
-
-20
+Registro delle imprese e
+degli stabilimenti
 
 Censimenti federali delle
 aziende
@@ -1314,6 +1310,9 @@ popolazione
 Inventario delle vie di
 comunicazione storiche in
 Svizzera (nazionale)
+
+RS 431.012.1
+allegato
 
 RS 431.112
 art. 1 segg.
@@ -1332,8 +1331,8 @@ locale)
 RS 172.217.1
 art. 10 cpv. 3
 lett. a
-Inventario federale dei
 RS 451 art. 5
+Inventario federale dei
 paesaggi, siti e monumenti RS 451.11
 naturali d’importanza
 art. 1 segg.
@@ -1344,13 +1343,6 @@ zone golenali
 RS 451.31
 d’importanza nazionale
 art. 1 segg.
-Inventario federale delle
-RS 451 art. 18a
-torbiere alte e delle
-RS 451.32
-torbiere di transizione di
-art. 1 segg.
-importanza nazionale
 
 16
 
@@ -1383,8 +1375,24 @@ Servizio di telecaricamento
 Identificatore
 
 Inventario federale delle
+torbiere alte e delle
+torbiere di transizione di
+importanza nazionale
+Inventario federale delle
 paludi di importanza
 nazionale
+
+RS 451 art. 18a
+RS 451.32
+art. 1 segg.
+
+UFAM
+
+A
+
+X
+
+20
 
 RS 451 art. 18a
 RS 451.33
@@ -1496,9 +1504,6 @@ X
 
 RS 454
 art. 1 segg.
-RS 510.51 art. 6
-RS 700.1
-art. 14 segg.
 
 UFAM
 
@@ -1507,14 +1512,6 @@ A
 X
 
 31
-
-DDPS
-
-A
-
-X
-
-32
 
 Inventario federale dei siti
 di riproduzione di anfibi
@@ -1548,7 +1545,6 @@ paesaggi palustri di
 particolare bellezza e di
 importanza nazionale
 Parco Nazionale Svizzero
-Piano settoriale militare
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1572,15 +1568,23 @@ Geoinformazione. O
 
 18
 
-Identificatore
-
 Catasto delle restrizioni di
 diritto pubblico della proprietà
 
+Identificatore
+
+DDPS
+
 Servizio di telecaricamento
 
+RS 510.51 art. 6
+RS 700.1
+art. 14 segg.
+Sistemi di riferimento
 RS 510.62
+geodetici (misurazione
 art. 22 segg.
+nazionale)
 RS 510.626
 art. 1 segg., 7
 RS 510.620
@@ -1631,12 +1635,6 @@ RS 510.62
 art. 22 segg.
 RS 510.626
 art. 7
-Dati altimetrici
-RS 510.62
-(misurazione nazionale)
-art. 22 segg.
-RS 510.626
-art. 7
 
 Servizio
 competente
@@ -1649,11 +1647,21 @@ della Confederazione]
 Livello di autorizzazione
 all’accesso
 
-Sistemi di riferimento
-geodetici (misurazione
-nazionale)
+Piano settoriale militare
 
 Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Organizzazione e amministrazione
+
+A
+
+X
+
+32
 
 swisstopo
 
@@ -1731,26 +1739,29 @@ X
 
 40
 
-swisstopo
-
-X
-
-A
-
-X
-
-41
-
-Geodati di riferimento
-
-Denominazione
-
-Organizzazione e amministrazione
-
 36
 
 510.620
 
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Dati altimetrici
+(misurazione nazionale)
+
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 7
 RS 510.62
 art. 22 segg.
 RS 510.626
@@ -1786,12 +1797,29 @@ RS 510.62
 art. 22 segg.
 RS 510.626.1
 art. 10
-RS 510.62
-art. 27 seg.
-RS 510.624
-art. 5 lett. a
 
 swisstopo
+
+X
+
+A
+
+X
+
+41
+
+swisstopo
+
+X
+
+A
+
+X
+
+42
+
+Carte nazionali
+1:25 000–1:1 mio.
 
 Atlante della Svizzera
 
@@ -1808,45 +1836,19 @@ Carte geotecniche
 
 Carte storiche
 
-Geologia nazionale
-(dati di base)
+Catasto delle restrizioni di
+diritto pubblico della proprietà
 
-X
+Base giuridica
 
-Identificatore
+Geodati di riferimento
 
-Carte nazionali
-1:25 000–1:1 mio.
-
-Servizio di telecaricamento
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
+Denominazione
 
 Livello di autorizzazione
 all’accesso
 
-Base giuridica
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Denominazione
-
-Geodati di riferimento
-
 Geoinformazione. O
-
-A
-
-X
-
-42
 
 swisstopo
 
@@ -1887,12 +1889,6 @@ A
 
 49
 
-A
-
-50
-
-swisstopo
-
 swisstopo
 
 X
@@ -1905,22 +1901,10 @@ X
 
 510.620
 
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
-Piano per il registro
-fondiario (misurazione
-ufficiale)
-
+RS 510.62
+art. 27 seg.
+RS 510.624
+art. 5 lett. a
 RS 510.62
 art. 29 segg.
 RS 211.432.2
@@ -1957,10 +1941,70 @@ RS 510.62
 art. 29 segg.
 RS 211.432.2
 art. 6
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
+
+swisstopo
+
+Piano per il registro
+fondiario (misurazione
+ufficiale)
+Piano di base–MU–CH
+(misurazione ufficiale)
+
+Punti fissi PFP1, PFA1
+(misurazione nazionale)
+
+Punti fissi PFP2, PFA2,
+PFP3, PFA3 (misurazione
+ufficiale)
+Copertura del suolo
+(misurazione ufficiale)
+
+Oggetti singoli
+(misurazione ufficiale)
+
+Altimetria (misurazione
+ufficiale)
+
+Nomenclatura
+(misurazione ufficiale)
+
+Beni immobili
+(misurazione ufficiale)
+
+20
+
+A
+
+Identificatore
+
+Geologia nazionale
+(dati di base)
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all’accesso
+
+Base giuridica
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Denominazione
+
+Geodati di riferimento
+
+Organizzazione e amministrazione
+
+50
 
 Cantoni
 [D+M]
@@ -2060,60 +2104,6 @@ X
 
 59
 
-Cantoni
-[D+M]
-
-X
-
-A
-
-X
-
-60
-
-Piano di base–MU–CH
-(misurazione ufficiale)
-
-Punti fissi PFP1, PFA1
-(misurazione nazionale)
-
-Punti fissi PFP2, PFA2,
-PFP3, PFA3 (misurazione
-ufficiale)
-Copertura del suolo
-(misurazione ufficiale)
-
-Oggetti singoli
-(misurazione ufficiale)
-
-Altimetria (misurazione
-ufficiale)
-
-Nomenclatura
-(misurazione ufficiale)
-
-Beni immobili
-(misurazione ufficiale)
-
-Indirizzi di edifici
-(misurazione ufficiale)
-
-20
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all’accesso
-
-Organizzazione e amministrazione
-
 510.620
 
 Servizio
@@ -2128,10 +2118,13 @@ Servizio di telecaricamento
 
 Identificatore
 
-Spostamenti di terreno
-permanenti (misurazione
-ufficiale)
+Indirizzi di edifici
+(misurazione ufficiale)
 
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
 RS 510.62
 art. 29 segg.
 RS 211.432.2
@@ -2150,6 +2143,17 @@ RS 211.432.2
 art. 6
 RS 746.1 art. 1
 RS 520.31 art. 3
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+60
 
 Cantoni
 [D+M]
@@ -2223,10 +2227,6 @@ RS 700.1
 art. 26 segg.
 RS 700.1 art. 28
 cpv. 2
-RS 700
-art. 6 segg.
-RS 700.1
-art. 4 segg.
 
 Cantoni
 [USTRA]
@@ -2246,11 +2246,9 @@ X
 
 68
 
-Cantoni
-[ARE]
-
-A
-
+Spostamenti di terreno
+permanenti (misurazione
+ufficiale)
 Confini giurisdizionali
 (misurazione ufficiale)
 
@@ -2271,7 +2269,6 @@ conformemente al Piano
 settoriale delle superfici
 per l’avvicendamento
 delle colture
-Piani direttori cantonali
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -2287,33 +2284,16 @@ all’accesso
 
 Geoinformazione. O
 
-69
-
 21
 
 510.620
 
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
+Organizzazione e amministrazione
 
-Servizio di telecaricamento
+Cantoni
+[ARE]
 
-Identificatore
-
-Piano settoriale dei
-trasporti, parte programmatica (traffico complessivo)
-Piano settoriale dei
-trasporti, parte Ferrovia
-/Trasporti pubblici
-
-RS 700 art. 13
-RS 700.1
-art. 14 segg.
+A
 
 ARE
 
@@ -2418,21 +2398,11 @@ UFE
 
 A
 
-X
-
-82
-
-Cantoni
-[UFE]
-Cantoni
-[UFE]
-
-A
-
-X
-
-83
-
+Piano settoriale dei
+trasporti, parte programmatica (traffico complessivo)
+Piano settoriale dei
+trasporti, parte Ferrovia
+/Trasporti pubblici
 Piano settoriale dei
 trasporti, parte Strade
 Piani di utilizzazione
@@ -2450,6 +2420,13 @@ sentieri
 Protezione e sicurezza
 contro le piene (dati di
 base)
+Protezione e sicurezza
+contro le piene (ulteriori
+rilevamenti)
+Compendio degli impianti
+idroelettrici (WASTA)
+
+22
 
 RS 700 art. 27
 RS 700.1 art. 14
@@ -2457,29 +2434,41 @@ RS 700.1
 art. 14 segg.
 RS 732.11 art. 5
 RS 704 art. 4, 16
-
 RS 721.100
 art. 13
 RS 721.100.1
 art. 26
-Protezione e sicurezza
 RS 721.100
-contro le piene (ulteriori
 art. 14
-rilevamenti)
 RS 721.100.1
 art. 27
-Compendio degli impianti RS 721.80
-idroelettrici (WASTA)
-art. 29a
-Compendio dei prelievi
 RS 721.80
-d’acqua
 art. 29a
-Registro dei diritti d’acqua RS 721.80
-art. 31
 
-22
+Identificatore
+
+RS 700
+art. 6 segg.
+RS 700.1
+art. 4 segg.
+RS 700 art. 13
+RS 700.1
+art. 14 segg.
+
+Servizio di telecaricamento
+
+Piani direttori cantonali
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -2490,41 +2479,18 @@ Geodati di riferimento
 
 Denominazione
 
-Livello di autorizzazione
-all’accesso
-
-Organizzazione e amministrazione
-
-B
+69
 
 72
 
 81
 
-84
+X
+
+82
 
 510.620
 
-RS 721.821
-art. 5
-RS 725.11 art. 9
-
-UFE
-
-Pianificazione delle strade
-nazionali
-Zone di progettazione
-riservate per le strade
-nazionali
-Determinazione degli
-allineamenti per le strade
-nazionali
-Piano di espropriazione
-per le strade nazionali
-Rete delle strade principali
-Centrali nucleari
-Piani d’opera delle linee
-elettriche in cavo
 Piano generale degli
 impianti elettrici
 
@@ -2537,19 +2503,70 @@ Zone di progettazione per
 gli impianti ferroviari
 Linee di costruzione per
 gli impianti ferroviari
-Linee e stazioni
-ferroviarie
-Funivie
+
+RS 734.0
+art. 3, 16
+RS 734.25
+art. 14
+RS 734.0 art. 16
+cpv. 5
+RS 700.1
+art. 14 segg.
+RS 741.51
+art. 128
+RS 742.101
+art. 18n
+RS 742.101
+art. 18q
 
 USTRA
 
-X
-
 Identificatore
 
-Zone tutelate dall’OIFI
+Cantoni
+[UFE]
+Cantoni
+[UFE]
+UFE
 
 Servizio di telecaricamento
+
+Compendio dei prelievi
+RS 721.80
+d’acqua
+art. 29a
+Registro dei diritti d’acqua RS 721.80
+art. 31
+Zone tutelate dall’OIFI
+RS 721.821
+art. 5
+Pianificazione delle strade RS 725.11 art. 9
+nazionali
+Zone di progettazione
+RS 725.11
+riservate per le strade
+art. 14
+nazionali
+Determinazione degli
+RS 725.11
+allineamenti per le strade
+art. 22
+nazionali
+Piano di espropriazione
+RS 725.11
+per le strade nazionali
+art. 39
+Rete delle strade principali RS 725.116.21
+art. 16,
+allegato 2
+Centrali nucleari
+RS 732.1
+art. 1 segg.
+Piani d’opera delle linee
+RS 734.0 art. 3
+elettriche in cavo
+RS 734.31
+art. 62
 
 Servizio
 competente
@@ -2577,6 +2594,18 @@ A
 
 X
 
+83
+
+B
+
+X
+
+84
+
+A
+
+X
+
 85
 
 A
@@ -2585,34 +2614,17 @@ X
 
 86
 
-RS 725.11
-art. 14
-
 USTRA
 
 A
 
 87
 
-RS 725.11
-art. 22
-
 USTRA
 
 A
 
 88
-
-RS 725.11
-art. 39
-RS 725.116.21
-art. 16,
-allegato 2
-RS 732.1
-art. 1 segg.
-RS 734.0 art. 3
-RS 734.31
-art. 62
 
 USTRA
 
@@ -2623,25 +2635,6 @@ B
 A
 
 90
-
-RS 734.0
-art. 3, 16
-RS 734.25
-art. 14
-RS 734.0 art. 16
-cpv. 5
-RS 700.1
-art. 14 segg.
-RS 741.51
-art. 128
-RS 742.101
-art. 18n
-RS 742.101
-art. 18q
-RS 742.121
-art. 5
-RS 743.011
-art. 10
 
 USTRA
 
@@ -2694,22 +2687,6 @@ X
 
 97
 
-UFT
-
-A
-
-X
-
-98
-
-UFT
-
-A
-
-X
-
-99
-
 X
 
 91
@@ -2734,18 +2711,32 @@ Servizio di telecaricamento
 
 Identificatore
 
-Rete della navigazione
-nelle acque e rete
-idrografica
-Piano settoriale delle
-idrovie
-Piano settoriale dei
-trasporti, parte Aviazione
-(Piano settoriale
-dell’infrastruttura aeronautica)
+Linee e stazioni
+ferroviarie
+Funivie
 
+RS 742.121
+art. 5
+RS 743.011
+art. 10
 RS 747.201
 art. 3, 5
+
+UFT
+
+A
+
+X
+
+98
+
+UFT
+
+A
+
+X
+
+99
 
 Cantoni
 [UFT]
@@ -2855,12 +2846,15 @@ A
 
 111
 
-UFAM
-
-C
-
-112
-
+Rete della navigazione
+nelle acque e rete
+idrografica
+Piano settoriale delle
+idrovie
+Piano settoriale dei
+trasporti, parte Aviazione
+(Piano settoriale
+dell’infrastruttura aeronautica)
 Zone di progettazione per
 gli impianti aeroportuali
 Linee di costruzione per
@@ -2880,18 +2874,11 @@ radiofoniche e televisive
 Ubicazioni degli impianti
 di radiocomunicazione
 (dati di esercizio)
-
 Catasto delle antenne
 degli impianti delle reti
 pubbliche di telefonia
 mobile e delle stazioni di
 radiodiffusione
-Catasto dei rischi (raccolta RS 814.01
-di dati dell’Ufficio
-art. 10
-federale)
-RS 814.012
-art. 17
 
 24
 
@@ -2909,14 +2896,106 @@ all’accesso
 
 Organizzazione e amministrazione
 
+Catasto dei rischi (raccolta RS 814.01
+di dati dell’Ufficio
+art. 10
+federale)
+RS 814.012
+art. 17
+Catasto dei rischi
+RS 814.01
+(rilevamenti dei Cantoni)
+art. 10
+RS 814.012
+art. 16
+Impianti di trattamento
+RS 814.01
+dei rifiuti
+art. 31
+RS 814.600
+art. 17, 18
+Inventario delle discariche RS 814.01
+art. 31
+RS 814.600
+art. 23
+Catasto dei siti inquinati
+RS 814.01
+art. 32c
+RS 814.680
+art. 5
+Catasto dei siti inquinati
+RS 814.01
+nel settore militare
+art. 32c
+RS 814.680
+art. 5
+Catasto dei siti inquinati
+RS 814.01
+nel settore degli aeroporti art. 32c
+civili
+RS 814.680
+art. 5
+Catasto dei siti inquinati
+RS 814.01
+nel settore dei trasporti
+art. 32c
+pubblici
+RS 814.680
+art. 5
+Carte dell’inquinamento
+RS 814.01
+fonico – panoramica
+art. 44
+nazionale
+Rete nazionale
+RS 814.01
+d’osservazione degli
+art. 44
+inquinanti atmosferici
+RS 814.318.142.1
+(NABEL)
+art. 39
+
+Servizio di telecaricamento
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Identificatore
+
 510.620
 
 Geoinformazione. O
+
+UFAM
+
+C
+
+112
 
 Cantoni
 [UFAM]
 
 C
+
+113
 
 Cantoni
 [UFAM]
@@ -2976,151 +3055,55 @@ UFAM
 
 A
 
-RS 814.01
 UFAM
-art. 44
-RS 814.318.142.1
-art. 39
-RS 814.01
-Cantoni
-art. 44
-[UFAM]
-RS 814.318.142.1
-art. 27
 
 A
 
+120
 X
 
 121
-
-A
-
-X
-
-122
-
-Impianti di trattamento
-dei rifiuti
-
-Inventario delle discariche
-
-Catasto dei siti inquinati
-
-Catasto dei siti inquinati
-nel settore militare
-
-Catasto dei siti inquinati
-nel settore degli aeroporti
-civili
-Catasto dei siti inquinati
-nel settore dei trasporti
-pubblici
-Carte dell’inquinamento
-fonico – panoramica
-nazionale
-Rete nazionale
-d’osservazione degli
-inquinanti atmosferici
-(NABEL)
-Rilevamenti cantonali
-dell’inquinamento
-atmosferico (reti di rilevamento)
-
-Identificatore
-
-RS 814.01
-art. 10
-RS 814.012
-art. 16
-RS 814.01
-art. 31
-RS 814.600
-art. 17, 18
-RS 814.01
-art. 31
-RS 814.600
-art. 23
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.01
-art. 44
-
-Servizio di telecaricamento
-
-Catasto dei rischi
-(rilevamenti dei Cantoni)
-
-Livello di autorizzazione
-all’accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-113
-
-120
 
 25
 
 510.620
 
-Organizzazione e amministrazione
+26
 
-UFAM
+Identificatore
 
-A
+Catasto delle restrizioni di
+diritto pubblico della proprietà
 
-123
-
-UFAM
-
-A
-
-124
-
-Cantoni
-[UFAM]
-
-A
-
-125
+Servizio di telecaricamento
 
 RS 814.01
+art. 44
+RS 814.318.142.1
+art. 27
+Carte nazionali dell’inqui- RS 814.01
+namento atmosferico
+art. 44
+Risultati dell’osservazione RS 814.01
+nazionale del deterioraart. 44
+mento del suolo (NABO) RS 814.12 art. 3
+RS 814.01
+Risultati della sorveart. 44
+glianza cantonale del
+deterioramento del suolo
+RS 814.12
+(servizi specializzati
+art. 4
+protezione del suolo)
+Catasto dei rumori –
+RS 814.01
+impianti ferroviari
 art. 44
 RS 814.41
 art. 37, 45
 Registro delle emissioni di RS 814.01
-sostanze inquinanti e dei
 art. 46 cpv. 2
+sostanze inquinanti e dei
 trasferimenti di rifiuti e di RS 814.017
 sostanze inquinanti nelle
 art. 8
@@ -3150,13 +3133,51 @@ art. 20
 RS 814.201
 art. 29, 30,
 allegato 4
-Aree di protezione delle
-RS 814.20
-acque sotterranee
-art. 21
-RS 814.201
-art. 29, 30,
-allegato 4
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all’accesso
+
+Rilevamenti cantonali
+dell’inquinamento
+atmosferico (reti di rilevamento)
+
+Base giuridica
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+122
+
+UFAM
+
+A
+
+123
+
+UFAM
+
+A
+
+124
+
+Cantoni
+[UFAM]
+
+A
+
+125
 
 UFT
 [UFAM]
@@ -3211,61 +3232,11 @@ X
 
 131
 
-Cantoni
-[UFAM]
-
-A
-
-X
-
-132
-
-Risultati della sorveglianza cantonale del
-deterioramento del suolo
-(servizi specializzati
-protezione del suolo)
-Catasto dei rumori –
-impianti ferroviari
-
-26
-
-Identificatore
-
-RS 814.01
-art. 44
-RS 814.01
-art. 44
-RS 814.12 art. 3
-RS 814.01
-art. 44
-RS 814.12
-art. 4
-
-Servizio di telecaricamento
-
-Carte nazionali dell’inquinamento atmosferico
-Risultati dell’osservazione
-nazionale del deterioramento del suolo (NABO)
-
-Livello di autorizzazione
-all’accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
 Geodati di riferimento
 
 Denominazione
+
+Organizzazione e amministrazione
 
 510.620
 
@@ -3281,17 +3252,25 @@ Servizio di telecaricamento
 
 Identificatore
 
-Qualità delle acque
-(rilevamenti di interesse
-nazionale)
-Qualità delle acque
-(ulteriori rilevamenti)
-Condizioni idrologiche
-(rilevamenti di interesse
-nazionale)
+Aree di protezione delle
+acque sotterranee
 
 RS 814.20
+art. 21
+RS 814.201
+art. 29, 30,
+allegato 4
+RS 814.20
 art. 57
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+132
 
 UFAM
 
@@ -3307,53 +3286,49 @@ RS 814.20
 art. 57
 RS 721.100
 art. 13
-Condizioni idrologiche
 RS 814.20
-(ulteriori rilevamenti)
 art. 58
 RS 721.100
 art. 14
-Approvvigionamento in
 RS 814.20
-acqua potabile (rilevamen- art. 57
-ti di interesse nazionale)
-Approvvigionamento in
-RS 814.20
-acqua potabile (ulteriori
-art. 58
-rilevamenti)
-Inventario delle falde
-RS 814.20
-freatiche e degli impianti
-art. 58
-adibiti all’approvvigionamento idrico
-Inventario dei prelievi
-RS 814.20
-d’acqua esistenti
-art. 82
-RS 814.201
-art. 36, 40
-Affioramenti, captazioni e RS 814.201
-impianti di ravvenamento art. 30
-della falda freatica
-Catasto dei rumori –
-RS 814.41
-strade nazionali
-art. 37, 45
-RS 814.01
-art. 41
-Catasto dei rumori –
-RS 814.41
-aerodromi militari
-art. 37, 45
-RS 814.01
-art. 44
+art. 57
 
 Cantoni
 [UFAM]
 UFAM
 
 B
+
+Qualità delle acque
+(rilevamenti di interesse
+nazionale)
+Qualità delle acque
+(ulteriori rilevamenti)
+Condizioni idrologiche
+(rilevamenti di interesse
+nazionale)
+Condizioni idrologiche
+(ulteriori rilevamenti)
+
+Approvvigionamento in
+acqua potabile (rilevamenti di interesse
+nazionale)
+Approvvigionamento in
+acqua potabile (ulteriori
+rilevamenti)
+Inventario delle falde
+freatiche e degli impianti
+adibiti
+all’approvvigionamento
+idrico
+Inventario dei prelievi
+d’acqua esistenti
+
+Affioramenti, captazioni e
+impianti di ravvenamento
+della falda freatica
+Catasto dei rumori –
+strade nazionali
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -3380,11 +3355,29 @@ UFAM
 
 A
 
+RS 814.20
+art. 58
+
 Cantoni
 [UFAM]
 
 B
 
+RS 814.20
+art. 58
+
+Cantoni
+[UFAM]
+
+A
+
+RS 814.20
+art. 82
+RS 814.201
+art. 36, 40
+RS 814.201
+art. 30
+
 Cantoni
 [UFAM]
 
@@ -3395,17 +3388,12 @@ Cantoni
 
 A
 
-Cantoni
-[UFAM]
-
-A
+RS 814.41
+art. 37, 45
+RS 814.01
+art. 41
 
 USTRA
-[UFAM]
-
-A
-
-DDPS
 [UFAM]
 
 A
@@ -3420,8 +3408,8 @@ X
 X
 
 137
-138
 
+138
 X
 
 139
@@ -3433,81 +3421,9 @@ X
 141
 142
 
-X
-
-143
-
 27
 
 510.620
-
-Catasto dei rumori –
-strade principali e altre
-strade
-
-RS 814.41
-art. 37, 45
-RS 814.01
-art. 44
-Gradi di sensibilità al
-RS 814.41
-rumore (in zone d’utilizza- art. 43
-zione)
-Schede dei dati sulle
-RS 814.710
-ubicazioni delle stazioni di art. 11
-base delle reti pubbliche
-di telefonia mobile (dati
-della pianificazione)
-Elenco di tutte le emissio- RS 814.911
-ni sperimentali autorizzate art. 35 cpv. 1
-Elenco degli organismi
-RS 814.911
-geneticamente modificati art. 35 cpv. 2
-direttamente emessi
-nell’ambiente la cui messa
-in commercio è stata
-autorizzata
-Catasto della produzione
-RS 910.1 art. 4
-agricola
-RS 912.1
-art. 1, 5
-Registro delle denominaRS 910.1 art. 16
-zioni d’origine protetta
-RS 910.12
-(DOP) e delle indicazioni art. 13
-geografiche (IGP)
-Catasto viticolo
-RS 910.1
-art. 61, 63
-RS 916.140
-art. 11, 13
-Zone declive e zone in
-RS 910.13
-forte pendenza
-art. 36, 38, 39
-Superfici agricole
-RS 910.13
-art. 40,
-allegato 1.2
-Sorveglianza del territorio RS 916.20
-(organismi nocivi)
-art. 28,
-allegato 2
-Epizoozie soggette
-RS 916.401
-all’obbligo di notifica
-art. 65
-
-28
-
-Identificatore
-
-Servizio di telecaricamento
-
-Livello di autorizzazione
-all’accesso
 
 Servizio
 competente
@@ -3517,28 +3433,45 @@ art. 8 cpv. 1)
 specializzato
 della Confederazione]
 
-Catasto delle restrizioni di
-diritto pubblico della proprietà
+Servizio di telecaricamento
 
-Base giuridica
+Identificatore
 
-Geodati di riferimento
+Catasto dei rumori –
+aerodromi militari
 
-Denominazione
+RS 814.41
+art. 37, 45
+RS 814.01
+art. 44
+RS 814.41
+art. 37, 45
+RS 814.01
+art. 44
+RS 814.41
+art. 43
 
-Organizzazione e amministrazione
+DDPS
+[UFAM]
+
+A
+
+X
+
+143
 
 Cantoni
 [UFAM]
 
 A
 
-144
-
 Cantoni
 [UFAM]
 
 A
+
+RS 814.710
+art. 11
 
 Cantoni
 [UFAM]
@@ -3547,17 +3480,30 @@ B
 
 146
 
+RS 814.911
+art. 35 cpv. 1
+
 UFAM
 
 A
 
 147
 
+RS 814.911
+art. 35 cpv. 2
+
 UFAM
 
 A
 
 148
+
+RS 910.1 art. 4
+RS 912.1
+art. 1, 5
+RS 910.1 art. 16
+RS 910.12
+art. 13
 
 UFAG
 
@@ -3568,6 +3514,16 @@ UFAG
 A
 
 150
+
+RS 910.1
+art. 61, 63
+RS 916.140
+art. 11, 13
+RS 910.13
+art. 36, 38, 39
+RS 910.13
+art. 40,
+allegato 1.2
 
 Cantoni
 [UFAG]
@@ -3582,9 +3538,74 @@ Cantoni
 [UFAG]
 
 A
+
+Catasto dei rumori –
+strade principali e altre
+strade
+Gradi di sensibilità al
+rumore (in zone
+d’utilizzazione)
+Schede dei dati sulle
+ubicazioni delle stazioni di
+base delle reti pubbliche
+di telefonia mobile (dati
+della pianificazione)
+Elenco di tutte le
+emissioni sperimentali
+autorizzate
+Elenco degli organismi
+geneticamente modificati
+direttamente emessi
+nell’ambiente la cui messa
+in commercio è stata
+autorizzata
+Catasto della produzione
+agricola
+Registro delle denominazioni d’origine protetta
+(DOP) e delle indicazioni
+geografiche (IGP)
+Catasto viticolo
+
+Zone declive e zone in
+forte pendenza
+Superfici agricole
+
+28
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Organizzazione e amministrazione
+
 A
 
+144
+
+X
+
+X
+
+X
+
+145
+
+149
+
+152
 153
+
+510.620
+
+Geoinformazione. O
 
 Cantoni
 [UFAG]
@@ -3598,22 +3619,6 @@ UFV
 A
 
 155
-
-X
-
-X
-
-X
-
-145
-
-149
-
-152
-
-510.620
-
-Geoinformazione. O
 
 Cantoni
 [UFAM]
@@ -3636,50 +3641,6 @@ A
 X
 
 158
-
-RS 921.0
-art. 17
-RS 921.0 art. 20
-cpv. 4
-RS 921.01
-art. 41
-Pianificazione forestale
-RS 921.0 art. 20
-(condizioni delle ubicaRS 921.01
-zioni, funzioni forestali)
-art. 18 cpv. 2
-Censimenti forestali
-RS 921.0
-cantonali (dati di base)
-art. 33, 34
-Inventario forestale
-RS 921.0
-nazionale svizzero (basi)
-art. 33, 34
-RS 921.01
-art. 37a
-Inventario forestale
-RS 921.0
-nazionale svizzero
-art. 33, 34
-(rapporto conclusivo)
-RS 921.01
-art. 37a
-Ricerca ecologica di lungo RS 921.0
-termine in ecosistemi
-art. 33, 34
-forestali e inventario
-RS 921.01
-Sanasilva
-art. 37a
-Carte dei pericoli
-RS 921.0 art. 36
-RS 721.100
-art. 6
-RS 921.01
-art. 15 segg.
-RS 721.100.1
-art. 21, 27
 
 Cantoni
 [UFAM]
@@ -3734,13 +3695,10 @@ B
 
 165
 
-Cantoni
-[UFAM]
-
-A
-
-166
-
+Epizoozie soggette
+all’obbligo di notifica
+Accertamenti del carattere
+forestale
 Margini delle foreste
 (in zone edificabili)
 Zone forestali con limitazioni dell’accesso
@@ -3749,8 +3707,49 @@ Linee di distanza dalle
 foreste
 Riserve forestali
 
+RS 921.0
+art. 17
+RS 921.0 art. 20
+cpv. 4
+RS 921.01
+art. 41
+Pianificazione forestale
+RS 921.0 art. 20
+(condizioni delle ubicaRS 921.01
+zioni, funzioni forestali)
+art. 18 cpv. 2
+Censimenti forestali
+RS 921.0
+cantonali (dati di base)
+art. 33, 34
+Inventario forestale
+RS 921.0
+nazionale svizzero (basi)
+art. 33, 34
+RS 921.01
+art. 37a
+Inventario forestale
+RS 921.0
+nazionale svizzero
+art. 33, 34
+(rapporto conclusivo)
+RS 921.01
+art. 37a
+Ricerca ecologica di lungo RS 921.0
+termine in ecosistemi
+art. 33, 34
+forestali e inventario
+RS 921.01
+Sanasilva
+art. 37a
+
 Identificatore
 
+RS 916.20
+art. 28,
+allegato 2
+RS 916.401
+art. 65
 RS 921.0 art. 10
 RS 921.01
 art. 12
@@ -3761,8 +3760,8 @@ art. 14
 
 Servizio di telecaricamento
 
-Accertamenti del carattere
-forestale
+Sorveglianza del territorio
+(organismi nocivi)
 
 Livello di autorizzazione
 all’accesso
@@ -3794,6 +3793,15 @@ Cantoni
 [UFAM]
 
 A
+
+166
+
+Cantoni
+[UFAM]
+
+A
+
+167
 
 Cantoni
 [UFAM]
@@ -3827,14 +3835,6 @@ X
 
 171
 
-RS 922.0 art. 11
-cpv. 4
-RS 922.0 art. 12
-RS 922.01
-art. 9
-RS 923 art. 4
-cpv. 3
-
 Cantoni
 [UFAM]
 Cantoni
@@ -3846,10 +3846,7 @@ X
 
 172
 
-Cantoni
-[UFAM]
-
-A
+Catasto dei pericoli
 
 Zone di caccia e bandite
 di caccia (cantonali)
@@ -3868,11 +3865,36 @@ Zone per le misure di
 autodifesa contro i danni
 causati dalla selvaggina
 Zone di protezione ittica
+Strutture della rete
+POLYCOM
 
 30
 
+RS 922.0 art. 11
+cpv. 4
+RS 922.0 art. 12
+RS 922.01
+art. 9
+RS 923 art. 4
+cpv. 3
+RS 520.19
+art. 4
+
+Cantoni
+[UFAM]
+UFPP
+
+A
+
 Identificatore
 
+RS 921.0 art. 36
+RS 721.100
+art. 6
+RS 921.01
+art. 15 segg.
+RS 721.100.1
+art. 21, 27
 RS 921.0 art. 36
 RS 721.100
 art. 6
@@ -3895,7 +3917,7 @@ art. 1 segg.
 
 Servizio di telecaricamento
 
-Catasto dei pericoli
+Carte dei pericoli
 
 Livello di autorizzazione
 all’accesso
@@ -3917,15 +3939,19 @@ Geodati di riferimento
 
 Denominazione
 
-167
+173
 
 A
-
-173
 
 X
 
 174
+
+C
+
+X
+
+175
 
 510.620
 
@@ -3937,32 +3963,32 @@ Allegato 2
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 7 marzo 20036 sull’organizzazione
+1. Ordinanza del 7 marzo 20037 sull’organizzazione
 del Dipartimento federale della difesa, della protezione
 della popolazione e dello sport
 Art. 13 lett. c
 …
 
-2. Ordinanza del 16 gennaio 19917 sulla protezione della natura e
+2. Ordinanza del 16 gennaio 19918 sulla protezione della natura e
 del paesaggio
 Art. 27b
 …
 
-3. Ordinanza del 26 novembre 19868 sui percorsi pedonali ed i sentieri
+3. Ordinanza del 26 novembre 19869 sui percorsi pedonali ed i sentieri
 Art. 10 cpv. 3
 …
 
-4. Ordinanza del 2 novembre 19949 sulla sistemazione dei
+4. Ordinanza del 2 novembre 199410 sulla sistemazione dei
 corsi d’acqua
 Art. 20a
 …
 Art. 27 cpv. 3
 …
 
-6
 7
 8
 9
+10
 
 RS 172.214.1. La modifica qui appresso é inserita nell’O menzionata.
 RS 451.1. La modifica qui appresso é inserita nell’O menzionata.
@@ -3975,34 +4001,34 @@ RS 721.100.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Organizzazione e amministrazione
 
-5. Ordinanza del 27 febbraio 199110 sulla protezione contro gli
+5. Ordinanza del 27 febbraio 199111 sulla protezione contro gli
 incidenti rilevanti
 Art. 23 cpv. 3
 …
 
-6. Ordinanza del 1° luglio 199811 contro il deterioramento del suolo
+6. Ordinanza del 1° luglio 199812 contro il deterioramento del suolo
 Art. 13 cpv. 3
 …
 
-7. Ordinanza del 28 ottobre 199812 sulla protezione delle acque
+7. Ordinanza del 28 ottobre 199813 sulla protezione delle acque
 Art. 49a
 …
 
-8. Ordinanza del 16 dicembre 198513 contro l’inquinamento atmosferico
+8. Ordinanza del 16 dicembre 198514 contro l’inquinamento atmosferico
 Art. 39a
 …
 
-9. Ordinanza del 15 dicembre 198614 contro l’inquinamento fonico
+9. Ordinanza del 15 dicembre 198615 contro l’inquinamento fonico
 Art. 45 rubrica
 …
 Art. 46
 …
 
-10
 11
 12
 13
 14
+15
 
 32
 
@@ -4016,22 +4042,22 @@ Geoinformazione. O
 
 510.620
 
-10. Ordinanza tecnica del 10 dicembre 199015 sui rifiuti
+10. Ordinanza tecnica del 10 dicembre 199016 sui rifiuti
 Art. 46 rubrica
 …
 Art. 46a
 …
 
-11. Ordinanza del 26 agosto 199816 sul risanamento dei siti inquinati
+11. Ordinanza del 26 agosto 199817 sul risanamento dei siti inquinati
 Art. 25a
 …
 
-12. Ordinanza del 23 dicembre 199917 sulla protezione dalle
+12. Ordinanza del 23 dicembre 199918 sulla protezione dalle
 radiazioni non ionizzanti
 Art. 19a
 …
 
-13. Ordinanza del 30 novembre 199218 sulle foreste
+13. Ordinanza del 30 novembre 199219 sulle foreste
 Art. 15 cpv. 4
 …
 Art. 16 cpv. 3
@@ -4041,10 +4067,10 @@ Titolo prima dell’articolo 32
 Titolo prima dell’articolo 37a
 …
 
-15
 16
 17
 18
+19
 
 RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 814.680. La modifica qui appresso é inserita nell’O menzionata.
@@ -4062,17 +4088,17 @@ Art. 37a
 Art. 66a
 …
 
-14. Ordinanza del 29 febbraio 198819 sulla caccia
+14. Ordinanza del 29 febbraio 198820 sulla caccia
 Art. 18 cpv. 3
 …
 
-15. Ordinanza del 24 novembre 199320 concernente la legge federale
+15. Ordinanza del 24 novembre 199321 concernente la legge federale
 sulla pesca
 Art. 17a cpv. 6
 …
 
-19
 20
+21
 
 34
 
