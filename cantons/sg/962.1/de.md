@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.1"
 title: "Strafprozessgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80733/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/80735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16343"
 format: "pdf"
 ---
@@ -224,9 +224,7 @@ Massnahme in Betracht kommt. Vorbehalten bleiben die Bussenerhebung auf
 
 der Stelle, die Bussenverfügung und der Strafbescheid.
 2
-Er entscheidet über Einsprachen gegen Strafbescheide. Das Kreisgericht
-kann diese Befugnis mit Zustimmung des Kantonsgerichtes erfahrenen
-Gerichtsschreibern übertragen.
+Er entscheidet über Einsprachen gegen Strafbescheide.
 
 Kreisgericht
 Art. 19.15
@@ -238,7 +236,8 @@ Es beurteilt strafbare Handlungen von Jugendlichen, wenn in Betracht
 kommt:
 a) Unterbringung;
 b) Freiheitsentzug von mehr als sechs Monaten.
-3 Es entscheidet über Berufungen gegen Urteile des Jugendanwaltes.
+3
+Es entscheidet über Berufungen gegen Urteile des Jugendanwaltes.
 Kantonsgericht
 Art. 20.16
 1
@@ -259,8 +258,7 @@ vorbehalten ist.
 Kantonsrat
 Art. 22.18
 1 Der Kantonsrat übt die Oberaufsicht über die Strafrechtspflege aus.
-2
-Er entscheidet über die Eröffnung des Strafverfahrens gegen die Mitglieder
+2 Er entscheidet über die Eröffnung des Strafverfahrens gegen die Mitglieder
 der Regierung, der kantonalen Gerichte und der Anklagekammer wegen
 strafbarer Handlungen, die deren Amtsführung betreffen.
 3
@@ -280,8 +278,7 @@ Art. 24.
 1
 Wer in den Ausstand tritt, teilt dies unverzüglich seinem Stellvertreter oder
 der Amtsstelle mit, die für die Stellvertretung zu sorgen hat.
-2
-Die Partei, die einen Ausstandsgrund geltend macht, stellt unverzüglich ein
+2 Die Partei, die einen Ausstandsgrund geltend macht, stellt unverzüglich ein
 begründetes Ausstandsbegehren.
 b) Entscheid
 Art. 25.
@@ -303,6 +300,7 @@ dringliche Anordnungen treffen.
 Sie werden ungültig, wenn dem Ausstandsbegehren stattgegeben wird.
 
 Zweiter Titel: Zuständigkeit und Rechtshilfe
+
 I. Zuständigkeit
 
 Prüfung
@@ -315,7 +313,8 @@ Erachtet sich eine Behörde als nicht zuständig, trifft sie die
 unaufschiebbaren Massnahmen.
 Sachliche Zuständigkeit
 Art. 28.
-1 Die sachliche Zuständigkeit der Gerichte zur Beurteilung strafbarer
+1
+Die sachliche Zuständigkeit der Gerichte zur Beurteilung strafbarer
 Handlungen richtet sich nach Art. 18 bis 20 dieses Gesetzes.
 2
 Mehrere strafbare Handlungen des gleichen Angeschuldigten oder strafbare
@@ -334,8 +333,7 @@ Kanton St.Gallen vornehmen.
 b) Zuständigkeitsentscheid
 1. innerkantonal
 Art. 30.
-1
-Anstände über die örtliche Zuständigkeit innerhalb des Kantons St.Gallen
+1 Anstände über die örtliche Zuständigkeit innerhalb des Kantons St.Gallen
 entscheidet im Untersuchungsverfahren der erste Staatsanwalt, im
 Gerichtsverfahren der Kantonsgerichtspräsident.
 2
@@ -349,8 +347,7 @@ entscheidet der Staatsanwalt über die Anerkennung oder Ablehnung der
 2
 Im Verfahren vor der Anklagekammer des Bundesgerichtes vertritt der
 Staatsanwalt den Kanton St.Gallen.
-3
-Die Anerkennung der örtlichen Zuständigkeit durch den Staatsanwalt ist für
+3 Die Anerkennung der örtlichen Zuständigkeit durch den Staatsanwalt ist für
 die übrigen kantonalen Behörden verbindlich. Vorbehalten bleiben neue
 Tatsachen und Erkenntnisse, die eine Änderung der örtlichen Zuständigkeit
 begründen können.
@@ -358,18 +355,18 @@ II. Rechtshilfe
 
 St.Gallische Behörden
 Art. 32.
-1
-Die Behörden der st.gallischen Strafrechtspflege leisten einander
+1 Die Behörden der st.gallischen Strafrechtspflege leisten einander
 Rechtshilfe.
 Bund und andere Kantone
 Art. 33.
-1 Die Rechtshilfe gegenüber Behörden des Bundes oder anderer Kantone
+1
+Die Rechtshilfe gegenüber Behörden des Bundes oder anderer Kantone
 richtet sich nach dem Bundesrecht21 sowie nach dem Konkordat über die
 Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen22.
-2
-Die st.gallischen Behörden können Rechtshilfe in Strafsachen des
+2 Die st.gallischen Behörden können Rechtshilfe in Strafsachen des
 kantonalen Rechts gewähren.
-3 Sie können Übertretungen ausserkantonalen Rechts verfolgen und
+3
+Sie können Übertretungen ausserkantonalen Rechts verfolgen und
 beurteilen, wenn sie auch nach st.gallischem Recht mit Strafe bedroht sind
 und der andere Kanton das Strafverfahren abgetreten hat. Anwendbar ist das
 mildere Recht.
@@ -378,9 +375,9 @@ Art. 34.
 1
 Die Rechtshilfe gegenüber ausländischen Behörden richtet sich nach dem
 Bundesrecht23 und den massgebenden Staatsverträgen 24.
-
 Durchführung
 a) Zuständigkeit und Verfahren
+
 Art. 35.
 1
 Rechtshilfegesuche behandelt die Behörde, die zur Durchführung der
@@ -400,19 +397,23 @@ Art. 36.28
 1 Der Untersuchungsrichter hört den Angeschuldigten vor der Auslieferung zu
 Protokoll an. Der Angeschuldigte kann eine solche Anhörung vor der
 Zuführung an einen anderen Kanton verlangen.
-2 Bei politischen oder durch eine Veröffentlichung in einem Medium
+2
+Bei politischen oder durch eine Veröffentlichung in einem Medium
 begangenen Verbrechen oder Vergehen entscheidet das zuständige
 Departement über die Zuführung des Angeschuldigten oder Verurteilten an
 einen anderen Kanton oder die Übernahme des Strafverfahrens.
 c) Strafübernahmebegehren
 Art. 37.
-1 Der Staatsanwalt nimmt zum Gesuch eines ausländischen Staates um
+1
+Der Staatsanwalt nimmt zum Gesuch eines ausländischen Staates um
 Übernahme der Strafverfolgung Stellung und stellt das Gesuch um
 Übertragung der Strafverfolgung an einen ausländischen Staat.
-2 Das zuständige Departement nimmt zum Gesuch eines ausländischen
+2
+Das zuständige Departement nimmt zum Gesuch eines ausländischen
 Staates um Übernahme der Strafvollstreckung Stellung. Es stellt das Gesuch
 um Übertragung der Strafvollstreckung an einen ausländischen Staat.
-3 Die Anklagekammer entscheidet über die Vollstreckbarerklärung
+3
+Die Anklagekammer entscheidet über die Vollstreckbarerklärung
 ausländischer Strafurteile. Ihr Entscheid kann innert vierzehn Tagen an das
 Kantonsgericht weitergezogen werden.
 
@@ -421,15 +422,14 @@ I. Allgemein
 
 Begriff
 Art. 38.29
-1 Parteien im Strafverfahren sind der Angeschuldigte und der Kläger.
-2
-Im Gerichts- und Rechtsmittelverfahren sowie bei nachträglicher
+1
+Parteien im Strafverfahren sind der Angeschuldigte und der Kläger.
+2 Im Gerichts- und Rechtsmittelverfahren sowie bei nachträglicher
 richterlicher Anordnung durch ein Gericht übt der Vertreter der
 Staatsanwaltschaft die Rechte einer Partei aus.
 Prozessfähigkeit
 Art. 39.
-1
-Die Fähigkeit des Angeschuldigten und des Klägers, prozessuale
+1 Die Fähigkeit des Angeschuldigten und des Klägers, prozessuale
 Handlungen vorzunehmen, richtet sich nach deren Handlungsfähigkeit.
 2 Der urteilsfähige Angeschuldigte kann neben dem gesetzlichen Vertreter
 selbständig die Rechte ausüben, die ihm um seiner Persönlichkeit willen
@@ -438,19 +438,20 @@ II. Angeschuldigter
 
 Rechtsstellung
 Art. 40.
-1 Der Angeschuldigte gilt bis zur rechtskräftigen Verurteilung als unschuldig.
-2
-Er muss sich nicht selbst belasten, hat sich aber den gesetzlich
+1
+Der Angeschuldigte gilt bis zur rechtskräftigen Verurteilung als unschuldig.
+2 Er muss sich nicht selbst belasten, hat sich aber den gesetzlich
 vorgesehenen Eingriffen in seine persönlichen Rechte zu unterziehen.
 Verhandlungsfähigkeit
 Art. 41.
-1 Der Angeschuldigte ist verhandlungsfähig, wenn er körperlich und geistig
+1
+Der Angeschuldigte ist verhandlungsfähig, wenn er körperlich und geistig
 fähig ist, den Verhandlungen zu folgen und seine Rechte angemessen
 wahrzunehmen.
-2 Sieht das Gesetz die Mitwirkung oder die Teilnahme des Angeschuldigten
+2
+Sieht das Gesetz die Mitwirkung oder die Teilnahme des Angeschuldigten
 vor und ist dieser nicht fähig, seine Rechte angemessen wahrzunehmen, wird
 er verbeiständet.
-
 III. Kläger
 
 Strafklage
@@ -516,18 +517,21 @@ Art. 49bis.33
 1
 Verfügungen der Beratungsstellen und des zuständigen Departementes
 können beim Versicherungsgericht angefochten werden.
-
 Rechte der Verwaltung
 Art. 50.34
+
 1 Betreffen Anzeigen und Klagen Bereiche, in denen der Staat oder eine
+
 Gemeinde Aufsichtsfunktionen wahrnimmt, gibt die Staatsanwaltschaft dem
 zuständigen Departement oder Gemeindepräsidium Kenntnis von der
 Eröffnung eines Strafverfahrens und dessen Erledigung. Die Regierung regelt
 durch Verordnung, für welche Bereiche die Mitteilungspflicht gilt.
-2 Das zuständige Departement übt bei Widerhandlungen gegen
+2
+Das zuständige Departement übt bei Widerhandlungen gegen
 Bestimmungen des Tier- und Umweltschutzes sowie in Jagd- und
 Fischereiangelegenheiten die Rechte eines Klägers aus.
-3 Bei Vernachlässigung von Unterhaltspflichten können neben dem
+3
+Bei Vernachlässigung von Unterhaltspflichten können neben dem
 Geschädigten die Vormundschafts- und Sozialbehörde Strafantrag einreichen
 und die Rechte des Klägers ausüben.
 IV. Vertretung und Verbeiständung
@@ -536,18 +540,15 @@ Freie Vertretung und Verbeiständung
 Art. 51.
 1 Angeschuldigter und Kläger können sich verbeiständen und, soweit nicht
 persönliches Handeln verlangt wird, vertreten lassen.
-2
-Als Vertreter oder Beistand kann jede handlungsfähige und
+2 Als Vertreter oder Beistand kann jede handlungsfähige und
 vertrauenswürdige Person beigezogen werden. Vorbehalten bleiben die
 Bestimmungen des Anwaltsgesetzes35 über die berufsmässige Vertretung.
-3
-Dem Vertreter und dem Beistand stehen die Informations- und
+3 Dem Vertreter und dem Beistand stehen die Informations- und
 Mitwirkungsrechte einer Partei zu, soweit nicht persönliches Handeln
 verlangt wird.
 Einschränkung und Ausschluss
 Art. 52.
-1
-Vertreter und Beistand können aus wichtigen Gründen in der Ausübung
+1 Vertreter und Beistand können aus wichtigen Gründen in der Ausübung
 ihrer Rechte eingeschränkt oder vom Verfahren ausgeschlossen werden, wenn
 feststeht oder begründeter Verdacht besteht, dass:
 a) sie ihre Rechte missbrauchen, insbesondere Zeugen, Auskunftspersonen
@@ -561,7 +562,8 @@ erscheinen;
 d) sie an der dem Angeschuldigten zur Last gelegten Straftat mitgewirkt
 haben.
 2 Vorbehalten bleiben straf- und disziplinarrechtliche Massnahmen.
-3 Werden Vertreter oder Beistand in der Ausübung ihrer Rechte eingeschränkt
+3
+Werden Vertreter oder Beistand in der Ausübung ihrer Rechte eingeschränkt
 oder vom Verfahren ausgeschlossen, wird der Angeschuldigte belehrt, dass er
 nicht zur Aussage verpflichtet ist und jederzeit einen Verteidiger beiziehen
 kann.
@@ -570,26 +572,27 @@ Art. 53.
 1
 Über die Einschränkung der Rechte des Vertreters oder Beistands
 entscheidet die Behörde, bei der das Verfahren hängig ist.
-2 Im Untersuchungsverfahren entscheidet:
+2
+Im Untersuchungsverfahren entscheidet:
 a) der Untersuchungsrichter im Rahmen seiner sitzungspolizeilichen
 Befugnisse und bei zeitlicher Dringlichkeit;
 b) der Staatsanwalt in den übrigen Fällen.
-3 Über den Ausschluss von der weiteren Mitwirkung am Verfahren
+3
+Über den Ausschluss von der weiteren Mitwirkung am Verfahren
 entscheidet die Anklagekammer auf Antrag des Verfahrensleiters der
 Behörde, bei der das Verfahren hängig ist.
 V. Verteidigung
 
 Verteidigungsrecht
 Art. 54.
-1 Der Angeschuldigte kann jederzeit einen Verteidiger beiziehen.
+1
+Der Angeschuldigte kann jederzeit einen Verteidiger beiziehen.
 Notwendige Verteidigung
 Art. 55.36
-1
-Das zuständige Departement bestellt auf Antrag des Untersuchungsrichters
+1 Das zuständige Departement bestellt auf Antrag des Untersuchungsrichters
 oder des Gerichtspräsidenten in wichtigen Fällen nach Art. 56 Abs. 3 dieses
 Gesetzes einen amtlichen Verteidiger, wenn der Angeschuldigte infolge
 geistiger oder körperlicher Beeinträchtigung oder aus anderen Gründen seine
-
 Rechte nicht ausreichend wahren kann und die Verbeiständung durch den
 gesetzlichen Vertreter oder der Beizug eines Übersetzers nicht genügt.
 
@@ -663,9 +666,9 @@ Art. 62.38
 1 Auf die Strafverfolgung oder Bestrafung kann verzichtet werden, wenn:
 a) das Verschulden und die Tatfolgen gering sind;
 b) die Tat neben einer anderen, dem Angeschuldigten zur Last gelegten
-
 strafbaren Handlung für die zu erwartende Gesamtstrafe oder Massnahme
 ohne wesentliche Bedeutung ist;
+
 c) von einer Zusatzstrafe nach Art. 49 Ziff. 2 StGB39 abgesehen werden kann
 oder eine nicht ins Gewicht fallende Zusatzstrafe auszufällen wäre;
 d) nach materiellem Recht von Strafe abgesehen oder Umgang genommen
@@ -675,26 +678,25 @@ bereit erklärt hat, die Verfolgung einzuleiten.
 
 Erforschung der Wahrheit
 Art. 63.
-1
-Die Behörden der Strafrechtspflege erstrecken die Beweiserhebung von
+1 Die Behörden der Strafrechtspflege erstrecken die Beweiserhebung von
 Amtes wegen auf alle Tatsachen, die für die Beurteilung von Bedeutung sein
 können.
-2
-Sie erforschen und berücksichtigen die entlastenden und die belastenden
+2 Sie erforschen und berücksichtigen die entlastenden und die belastenden
 Momente mit gleicher Sorgfalt.
 Erledigungsgrundsatz
 Art. 64.
-1 Jedes Strafverfahren wird durch einen auf Freispruch oder Verurteilung
+1
+Jedes Strafverfahren wird durch einen auf Freispruch oder Verurteilung
 lautenden Sachentscheid oder durch Einstellung des Verfahrens
 abgeschlossen.
-2 Vorbehalten bleibt die Abtretung des Verfahrens an eine ausserkantonale
+2
+Vorbehalten bleibt die Abtretung des Verfahrens an eine ausserkantonale
 Behörde.
 Verbot der doppelten Strafverfolgung
 Art. 65.
 1 Wer rechtskräftig freigesprochen oder verurteilt worden ist, darf wegen der
 nämlichen Tat nicht erneut verfolgt werden.
-2
-Vorbehalten bleiben Art. 3 StGB 40 und die Wiederaufnahme des
+2 Vorbehalten bleiben Art. 3 StGB 40 und die Wiederaufnahme des
 Verfahrens.
 II. Akten
 
@@ -708,41 +710,44 @@ c) Papiere und andere Informationsträger, die als Beweismittel dienen oder
 über den Gang der Untersuchung Aufschluss geben können.
 b) Verfügung über Strafakten
 Art. 67.
-1
-Die Anklagekammer regelt die Herausgabe von Strafakten und die Erteilung
+1 Die Anklagekammer regelt die Herausgabe von Strafakten und die Erteilung
 von Auskünften über ein Strafverfahren.
 2 Der Staatsanwalt entscheidet, wenn nichts anderes bestimmt ist.
 c) Beizug von amtlichen Akten
 Art. 68.41
-1 Behördemitglieder und Beamte nach Art. 110 Abs. 3 StGB bedürfen für die
+1
+Behördemitglieder und Beamte nach Art. 110 Abs. 3 StGB bedürfen für die
 Herausgabe amtlicher Akten der Zustimmung des zuständigen
 Departementes, wenn sich die Untersuchung nicht gegen sie selbst richtet.
 Vorbehalten bleiben abweichende Bestimmungen.
-2 Das zuständige Departement erteilt die Zustimmung, wenn nicht öffentliche
+2
+Das zuständige Departement erteilt die Zustimmung, wenn nicht öffentliche
 oder schutzwürdige private Interessen gegenüber den Interessen der
 Strafrechtspflege überwiegen.
 d) Aufbewahrung
 Art. 68bis.42
 1 Die im Zusammenhang mit einer Straftat erstellten Akten werden bei der
 Staatsanwaltschaft aufbewahrt.
-2 Vollzugsakten werden bei der zuständigen Vollzugsbehörde aufbewahrt.
+2
+Vollzugsakten werden bei der zuständigen Vollzugsbehörde aufbewahrt.
 e) Ablieferung
 Art. 68ter.43
-1
-Staatsanwaltschaft und Vollzugsbehörde liefern die Akten dem Staatsarchiv
+1 Staatsanwaltschaft und Vollzugsbehörde liefern die Akten dem Staatsarchiv
 ab, wenn sie diese nicht mehr benötigen, in der Regel nach 15 Jahren.
 2 Das Staatsarchiv kann angewiesen werden, Akten während einer
 bestimmten Zeit, längstens während 50 Jahren, nicht zu vernichten.
-
 Protokoll
 a) Protokollierungspflicht
+
 Art. 69.
-1 Die Beweiserhebung wird protokolliert.
+1
+Die Beweiserhebung wird protokolliert.
 2 Der Verfahrensleiter kann einen Protokollführer beiziehen.
 b) Inhalt
 1. allgemein
 Art. 70.
-1 Aus dem Protokoll sind ersichtlich:
+1
+Aus dem Protokoll sind ersichtlich:
 a) Ort, Beginn und Ende der Verhandlung;
 b) die an der Verhandlung mitwirkenden Personen;
 c) der Gang der Verhandlung;
@@ -751,19 +756,23 @@ e) die getroffenen Feststellungen;
 f) die wesentlichen Aussagen der befragten Personen.
 2. Protokollierung von Einvernahmen
 Art. 71.
-1 Bei Einvernahmen werden Fragen und Antworten gesondert protokolliert.
+1
+Bei Einvernahmen werden Fragen und Antworten gesondert protokolliert.
 Die Aussagen werden genau zu Protokoll genommen, wenn möglich mit den
 Worten des Einvernommenen und in Mundart, wenn dies für das Verständnis
 notwendig ist.
-2 Sie können zusätzlich auf einen Ton- oder Bildträger aufgenommen werden,
+2
+Sie können zusätzlich auf einen Ton- oder Bildträger aufgenommen werden,
 der Bestandteil der Akten bildet. Der Einzuvernehmende wird über die
 Aufnahme orientiert. Er kann die Aufnahme auf einen Tonträger verlangen.
 c) Bestätigung der Richtigkeit
 Art. 72.
-1 Am Schluss der Verhandlung wird das Protokoll den Beteiligten vorgelesen
+1
+Am Schluss der Verhandlung wird das Protokoll den Beteiligten vorgelesen
 oder zur Einsicht gegeben. Der Einvernommene wird darauf hingewiesen,
 dass er Ergänzungen oder Berichtigungen verlangen kann.
-2 Die Beteiligten unterzeichnen das Protokoll mit der Bestätigung der
+2
+Die Beteiligten unterzeichnen das Protokoll mit der Bestätigung der
 korrekten Wiedergabe der Aussagen. Eingefügte Berichtigungen und
 Nachträge werden kenntlich gemacht und gesondert unterzeichnet.
 3 Wird die Unterzeichnung verweigert, werden die Weigerung und deren
@@ -776,15 +785,15 @@ Art. 73.
 Berichtigung falscher Meldungen und zur Beruhigung der Öffentlichkeit,
 informiert der Untersuchungsrichter im Einvernehmen mit dem Staatsanwalt
 über den Stand des Verfahrens.
-2 Aufforderungen an die Öffentlichkeit zur Mitwirkung bei der Fahndung
+2
+Aufforderungen an die Öffentlichkeit zur Mitwirkung bei der Fahndung
 nach Tatverdächtigen sowie bei der Ermittlung von Spuren und Beweismitteln
 erlässt die Polizei im Einvernehmen mit dem Untersuchungsrichter.
 3 Die Persönlichkeitsrechte der Betroffenen werden gewahrt. Insbesondere
 wird der Unschuldsvermutung Rechnung getragen.
 Mitteilungen an Behörden
 Art. 74.
-1
-Erweisen sich im Rahmen eines Strafverfahrens vormundschaftliche,
+1 Erweisen sich im Rahmen eines Strafverfahrens vormundschaftliche,
 Sozialhilfe- oder andere nicht strafrechtliche Massnahmen als notwendig,
 wird der zuständigen Behörde Mitteilung gemacht.
 
@@ -793,8 +802,7 @@ I. Einvernahme des Angeschuldigten
 
 Pflicht
 Art. 75.
-1
-Der Angeschuldigte darf nur verurteilt werden, wenn er wenigstens einmal
+1 Der Angeschuldigte darf nur verurteilt werden, wenn er wenigstens einmal
 untersuchungsrichterlich einvernommen worden ist. Vorbehalten bleibt Art.
 170 dieses Gesetzes.
 2 Bei Übertretungen sowie zur Abklärung von Nebenumständen eines
@@ -802,10 +810,10 @@ Verbrechens oder Vergehens genügt die polizeiliche Einvernahme.
 Verzicht
 Art. 75bis.44
 1 Der Angeschuldigte kann auf die Einvernahme durch den
-
 Untersuchungsrichter verzichten.
-2
-Der Untersuchungsrichter stellt auf den Verzicht ab und sieht von der
+
+2 Der Untersuchungsrichter stellt auf den Verzicht ab und sieht von der
+
 Einvernahme ab, wenn:
 a) der Angeschuldigte polizeilich einvernommen wurde, dabei seine
 Verteidigungsrechte gewahrt wurden und er Gelegenheit hatte, zu den
@@ -813,7 +821,8 @@ Ergebnissen der Beweiserhebungen Stellung zu nehmen;
 b) der persönliche Eindruck für die Beurteilung nicht erforderlich ist;
 c) die Voraussetzungen für die Aufhebung oder Einstellung des Verfahrens
 oder den Erlass eines Strafbescheids gegeben sind.
-3 Hat der Untersuchungsrichter Anklage zu erheben, führt er eine
+3
+Hat der Untersuchungsrichter Anklage zu erheben, führt er eine
 Einvernahme durch.
 
 Einvernahme zur Sache
@@ -827,8 +836,7 @@ Mitangeschuldigten, Zeugen und Auskunftspersonen sowie zu den
 Ergebnissen anderer Beweiserhebungen Stellung zu nehmen.
 b) Geständnis und Bestreitung
 Art. 77.
-1
-Gesteht der Angeschuldigte die Straftat, wird die Glaubwürdigkeit des
+1 Gesteht der Angeschuldigte die Straftat, wird die Glaubwürdigkeit des
 Geständnisses geprüft sowie der Angeschuldigte einlässlich über den
 Tathergang und die Beweggründe befragt.
 2 Bestreitet er die ihm zur Last gelegte Straftat, werden ihm die belastenden
@@ -837,11 +845,13 @@ seiner Entlastung dienenden Tatsachen und Beweismittel anzuführen.
 Einvernahme zur Person
 Art. 78.
 1 Über den Angeschuldigten wird ein Auszug aus dem Strafregister eingeholt.
-2 Kommt die Anklageerhebung bei Gericht in Betracht oder ist es für die
+2
+Kommt die Anklageerhebung bei Gericht in Betracht oder ist es für die
 Beurteilung von Bedeutung, wird bei der Polizei oder einer anderen
 Amtsstelle ein Bericht über das Vorleben und die persönlichen Verhältnisse
 des Angeschuldigten eingeholt.
-3 Der Angeschuldigte wird zu seinen persönlichen Verhältnissen und zu
+3
+Der Angeschuldigte wird zu seinen persönlichen Verhältnissen und zu
 seinem Vorleben befragt. Er erhält Gelegenheit, zu den eingeholten Berichten
 und Auskünften Stellung zu nehmen.
 Einvernahmegrundsätze
@@ -849,11 +859,9 @@ a) allgemein
 Art. 79.
 1 Der Angeschuldigte wird vor der ersten Einvernahme belehrt, dass er nicht
 zur Aussage verpflichtet ist und einen Verteidiger beiziehen kann.
-2
-Die Fragen müssen klar und deutlich sein. Fragen, in denen eine nicht
+2 Die Fragen müssen klar und deutlich sein. Fragen, in denen eine nicht
 feststehende Tatsache als erwiesen angenommen wird, sind nicht zulässig.
-3
-Zur Ergänzung der Einvernahme kann der Angeschuldigte eine schriftliche
+3 Zur Ergänzung der Einvernahme kann der Angeschuldigte eine schriftliche
 Darstellung des Sachverhalts oder der persönlichen Verhältnisse zu den Akten
 geben.
 b) Anwesenheit des Verteidigers
@@ -865,7 +873,8 @@ Art. 81.
 1 Bei der Einvernahme dürfen weder Versprechungen oder Vorspiegelungen
 noch Drohungen oder andere Zwangsmittel eingesetzt werden, um den
 Angeschuldigten zu einer Aussage oder zu einem Geständnis zu bewegen.
-2 Mittel zur Erlangung von Aussagen, welche die Freiheit der Willensbildung
+2
+Mittel zur Erlangung von Aussagen, welche die Freiheit der Willensbildung
 oder der Willensbetätigung beeinträchtigen, sind nicht zulässig, auch wenn
 der Angeschuldigte der Anwendung zustimmt.
 3 Aussagen, die durch eine Einwirkung nach Abs. 1 und 2 dieser Bestimmung
@@ -873,14 +882,13 @@ erlangt worden sind, werden nicht verwertet.
 II. Zeuge
 
 Allgemein
-
 a) Begriff
+
 Art. 82.
 1 Personen, von denen ein wesentlicher Aufschluss über die Tat oder den
 Täter zu erwarten ist, werden als Zeugen einvernommen, soweit dieses Gesetz
 keine Ausnahme von der Zeugnispflicht vorsieht.
-2
-Bei Übertretungen und zur Abklärung von Nebenumständen eines
+2 Bei Übertretungen und zur Abklärung von Nebenumständen eines
 Verbrechens oder Vergehens kann an die Stelle der Zeugeneinvernahme die
 polizeiliche Einvernahme zu Protokoll treten.
 b) Wahrung der Anonymität
@@ -894,8 +902,7 @@ Zeugen wird vermieden.
 Zeugnisverweigerungsrecht
 a) Verwandtschaft und Vormundschaft
 Art. 84.
-1
-Das Zeugnis können verweigern:
+1 Das Zeugnis können verweigern:
 a) Bluts-, Adoptiv- und Stiefverwandte in gerader Linie, Geschwister sowie
 Schwager und Schwägerin des Angeschuldigten;
 b) Ehegatte und Partner des Angeschuldigten, mit dem er eheähnlich
@@ -913,7 +920,8 @@ gegen eine der in Abs.1 dieser Bestimmung genannten Personen, entfällt das
 Zeugnisverweigerungsrecht.
 b) Berufs- und Amtsgeheimnis
 Art. 85.45
-1 Zum Zeugnis können nicht verpflichtet werden:
+1
+Zum Zeugnis können nicht verpflichtet werden:
 a) Behördemitglieder und Beamte nach Art. 110 Abs. 3 StGB46 in Bezug auf
 Tatsachen, die dem Amtsgeheimnis unterstehen, solange sie von der
 zuständigen Behörde nicht zur Aussage ermächtigt worden sind;
@@ -936,15 +944,16 @@ Art. 87.
 den Grund glaubhaft.
 2 Das Zeugnis- und Aussageverweigerungsrecht kann jederzeit geltend
 gemacht werden.
-3
-Aussagen, die in Kenntnis des Zeugnis- oder Aussageverweigerungsrechts
+3 Aussagen, die in Kenntnis des Zeugnis- oder Aussageverweigerungsrechts
 erfolgt sind, können trotz nachträglicher Verweigerung verwertet werden.
 e) unberechtigte Zeugnisverweigerung
 Art. 88.
 1 Verweigert der Zeuge ohne gesetzlichen Grund die Aussage, kann die
-
 einvernehmende Behörde eine Ordnungsbusse bis Fr. 1000.- verhängen.
-2 Beharrt er trotz Busse auf seiner Weigerung, erlässt sie eine Verfügung nach
+
+2
+
+Beharrt er trotz Busse auf seiner Weigerung, erlässt sie eine Verfügung nach
 Art. 292 StGB48.
 
 Ablauf der Zeugeneinvernahme
@@ -955,20 +964,21 @@ Angeschuldigten und zum Geschädigten wird der Zeuge über die
 Zeugnispflicht und über ein allfälliges Zeugnis- oder
 Aussageverweigerungsrecht belehrt.
 2 Unterbleibt die Belehrung, wird die Zeugenaussage nicht verwertet.
-3 Der Zeuge wird aufgefordert, wahrheitsgetreu und vollständig auszusagen.
+3
+Der Zeuge wird aufgefordert, wahrheitsgetreu und vollständig auszusagen.
 Er wird auf die Straffolgen eines bewusst falschen Zeugnisses hingewiesen.
 b) Gegenstand der Einvernahme
 Art. 90.
 1 Dem Zeugen wird der Gegenstand der Einvernahme bekanntgegeben.
 2 Die Fragen müssen klar und deutlich sein. Der Zeuge darf durch die Art der
 Fragestellung nicht beeinflusst werden.
-3
-Bei der Einvernahme wird darauf geachtet, dass der Zeuge genau
+3 Bei der Einvernahme wird darauf geachtet, dass der Zeuge genau
 unterscheidet zwischen dem, was er selbst wahrgenommen hat, und dem, was
 er von anderen erfahren hat.
 c) Durchführung der Einvernahme
 Art. 91.49
-1 Zeugen werden einzeln einvernommen.
+1
+Zeugen werden einzeln einvernommen.
 2 Der Zeuge kann dem Angeschuldigten, einem anderen Zeugen, einer
 Auskunftsperson oder einem Sachverständigen gegenübergestellt werden,
 wenn es der Abklärung des Sachverhalts dient oder der Anspruch des
@@ -990,11 +1000,11 @@ Einvernahmeprotokoll Einsicht zu nehmen und Ergänzungsfragen zu stellen.
 Gesetzes.
 e) Behördemitglieder und Beamte
 Art. 93.51
-1
-Behördemitglieder und Beamte nach Art. 110 Abs. 3 StGB 52 bedürfen für
+1 Behördemitglieder und Beamte nach Art. 110 Abs. 3 StGB 52 bedürfen für
 die Erteilung von Auskünften über eigene Wahrnehmungen aus ihrer
 Amtstätigkeit der Zustimmung nach Art. 68 dieses Erlasses.
-2 Sie können einen schriftlichen Bericht erstatten.
+2
+Sie können einen schriftlichen Bericht erstatten.
 3 Sie werden als Zeuge einvernommen, wenn eine Partei dies beantragt oder
 wenn der Aussage für die Feststellung einer bestrittenen Tatsache wesentliche
 Bedeutung zukommt.
@@ -1010,9 +1020,11 @@ werden.
 III. Auskunftsperson
 
 Voraussetzungen
-
 Art. 95.
-1 Als Auskunftsperson werden einvernommen:
+
+1
+
+Als Auskunftsperson werden einvernommen:
 a) Personen, die als Täter oder Teilnehmer einer strafbaren Handlung, als
 Hehler oder als Begünstigte in Frage kommen;
 b) der Kläger oder andere Personen, die in besonders naher Beziehung zum
@@ -1021,12 +1033,12 @@ vorbehalten;
 c) Personen, die das 15. Altersjahr noch nicht zurückgelegt haben oder
 infolge ihres Zustands die Bedeutung des Zeugnisses nicht voll erfassen
 können.
+
 Rechtsstellung
 Art. 96.
 1 Die Auskunftsperson kann die Aussage ohne Angabe eines Grundes
 verweigern.
-2
-Im übrigen werden die für den Zeugen geltenden Bestimmungen
+2 Im übrigen werden die für den Zeugen geltenden Bestimmungen
 sachgemäss angewendet.
 IV. Sachverständiger
 
@@ -1039,8 +1051,7 @@ besondere Fachkenntnisse oder Fertigkeiten erfordert.
 Auftrag
 a) Pflicht zur Annahme
 Art. 98.
-1
-Wer über die erforderliche Sachkunde verfügt, kann zur Annahme eines
+1 Wer über die erforderliche Sachkunde verfügt, kann zur Annahme eines
 Auftrags als Sachverständiger verpflichtet werden, wenn besondere Umstände
 dies erfordern.
 2 Für den Sachverständigen gelten die Ausstandsgründe des
@@ -1051,26 +1062,24 @@ Art. 99.
 Gerichtspräsidenten ernannt.
 2 Er wird den Parteien vor der Ernennung bekanntgegeben, wenn der
 Untersuchungszweck dem nicht entgegensteht.
-3
-Erhebt eine Partei gegen den Sachverständigen begründete sachliche oder
+3 Erhebt eine Partei gegen den Sachverständigen begründete sachliche oder
 persönliche Einwände, wird ein anderer Sachverständiger ernannt.
 Instruktion
 a) Inhalt
 Art. 100.
-1
-Der Sachverständige wird zur gewissenhaften Erfüllung seiner Aufgabe
+1 Der Sachverständige wird zur gewissenhaften Erfüllung seiner Aufgabe
 ermahnt und auf die Straffolgen eines bewusst falschen Befundes oder
 Gutachtens hingewiesen.
 2 Ihm werden die zu beantwortenden Fragen gestellt, die erforderlichen
 Aufschlüsse erteilt sowie die als Unterlagen des Gutachtens dienenden
 Gegenstände und Akten zur Verfügung gestellt.
-3
-Er weist die den Auftrag erteilende Behörde auf Mängel der Fragestellung
+3 Er weist die den Auftrag erteilende Behörde auf Mängel der Fragestellung
 und der Unterlagen hin.
 b) Form
 Art. 101.
 1 Die Instruktion des Sachverständigen erfolgt schriftlich oder mündlich.
-2 Den Parteien wird die schriftliche Instruktion zugestellt. Sie können an einer
+2
+Den Parteien wird die schriftliche Instruktion zugestellt. Sie können an einer
 mündlichen Instruktion teilnehmen.
 3 Die Parteien erhalten Gelegenheit, sich zur Instruktion zu äussern und
 Ergänzungsanträge einzureichen.
@@ -1078,7 +1087,8 @@ Ermittlungen des Sachverständigen
 Art. 102.
 1 Der Sachverständige kann zu Prozesshandlungen beigezogen und
 ermächtigt werden, den Angeschuldigten und andere Personen zu befragen.
-2 Nimmt der Sachverständige eigene Ermittlungen vor, wahrt er die
+2
+Nimmt der Sachverständige eigene Ermittlungen vor, wahrt er die
 prozessualen Rechte der Betroffenen, insbesondere deren Zeugnis- und
 Aussageverweigerungsrechte.
 
@@ -3776,8 +3786,8 @@ b) Rechtsprechung
 
 Art. 12.189
 1 Das Kantonsgericht spricht Recht durch Kammern von drei
-Richtern. Vorbehalten bleibt die Zuständigkeit von
-Einzelrichtern.
+Richterinnen oder Richtern. Vorbehalten bleibt die
+Zuständigkeit von Einzelrichterinnen oder Einzelrichtern.
 Art. 60.
 1 190
 
@@ -3849,7 +3859,8 @@ nach bisherigem Recht vollzogen. Vorbehalten bleiben die bundesrechtlichen
 Referendumsfrist rechtsgültig geworden am 1. Juli 1999; in Vollzug ab 1. Juli
 2000. Geändert durch NG vom 4. April 2002, nGS 37-52; Abschnitt X des
 III. Nachtrags zum GerG vom 7. November 2002, nGS 38-54 (sGS 941.1);
-III. Nachtrag vom 21. November 2006, nGS 42-30.
+III. Nachtrag vom 21. November 2006, nGS 42-30; Abschnitt II Ziff. 7 des
+IV. Nachtrags zum GerG vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
 2 ABl 1998, 1457.
 3 sGS 111.1.
 4 BG über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 4.
@@ -3864,7 +3875,7 @@ Oktober 1991, SR 312.5.
 12 Fassung gemäss III. Nachtrag.
 13 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0;
 abgekürzt StGB).
-14 Fassung gemäss III. Nachtrag.
+14 Geändert durch IV. Nachtrag zum GerG.
 15 Fassung gemäss III. Nachtrag.
 16 Geändert durch III. Nachtrag zum GerG.
 17 Fassung gemäss III. Nachtrag.
@@ -3906,8 +3917,8 @@ in Strafsachen vom 5. November 1992, SR 351.71.
 abgekürzt StGB).
 40 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0;
 abgekürzt StGB).
-41 Fassung gemäss III. Nachtrag.
 
+41 Fassung gemäss III. Nachtrag.
 42 Eingefügt durch III. Nachtrag.
 43 Eingefügt durch III. Nachtrag.
 44 Eingefügt durch III. Nachtrag.
@@ -3973,8 +3984,8 @@ abgekürzt StGB).
 abgekürzt StGB).
 87 Eingefügt durch III. Nachtrag.
 88 eidg Ordnungsbussengesetz (OBG) vom 24. Juni 1970, SR 741.03.
-89 Fassung gemäss III. Nachtrag.
 
+89 Fassung gemäss III. Nachtrag.
 90 Fassung gemäss NG.
 91 Fassung gemäss NG.
 92 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0;
@@ -4046,8 +4057,8 @@ abgekürzt StGB).
 145 Eingefügt durch III. Nachtrag.
 146 Fassung gemäss III. Nachtrag.
 147 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
 
+abgekürzt StGB).
 148 Fassung gemäss III. Nachtrag.
 149 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0;
 abgekürzt StGB).
@@ -4094,7 +4105,7 @@ abgekürzt StGB).
 187 sGS 941.1.
 188 Überholt durch III. Nachtrag zum GerG vom 7. November 2002, nGS
 38-54 (sGS 941.1).
-189 Geändert durch StP.
+189 Fassung gemäss IV. Nachtrag.
 190 Überholt durch III. Nachtrag zum StPvom 21. November 2006, nGS 4230 (sGS 962.1).
 191 nGS 32-82 (sGS 962.1).
 192 nGS 42-30.
