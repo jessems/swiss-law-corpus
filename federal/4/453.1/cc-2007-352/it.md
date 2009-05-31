@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Ordinanza del DFI del 16 maggio 2007 sui controlli nell'ambito della convenzione sulla conservazione delle specie (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20080615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20080615-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla conservazione delle specie
 453.1
 
 (Ordinanza sui controlli CITES)
-del 16 maggio 2007 (Stato 15 giugno 2008)
+del 16 maggio 2007 (Stato 1° giugno 2009)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 1 capoverso 2, 8 capoverso 2 lettera b e 30 capoverso 1
@@ -172,6 +172,7 @@ ex 0106.3910–3990
 ex 0106.9000
 
 ex 0301.1000
+ex 0301.9200
 ex 0301.9910
 ex 0301.9980
 ex 9508.1000/9000
@@ -197,6 +198,7 @@ tutti gli invertebrati menzionati negli allegati CITES
 (p.es. lo scorpione imperatore e determinati ragni Migale)
 Barbo dalle sette linee (Caecobarbus geertsi),
 pesci Osteoglossidae, pesce napoleone (Cheilinus undulatus)
+Anguille (Anguilla anguilla)
 Tutte le specie di storioni (Acipenseriformes) e Arapaima gigas
 Pesce napoleone (Cheilinus undulatus), squalo gigante (Cetorhinus maximus), pesce sega (Pristidae spp.), squalo balena
 (Rhincodon typus), squalo bianco (Carcharodon carcharias)
@@ -210,16 +212,14 @@ Carne di primati
 Carne di balene, delfini e marsovini (mammiferi della specie
 dei cetacei); lamantini e dugonghi (mammiferi della specie
 dei Sireni)
-0208.5000; 0210.9300
-Carne di rettili
 
 5
 6
 
 4
 
-Aggiornato dal n. II dell'O del DFE del 2 giu. 2008, in vigore dal 15 giu. 2008
-(RU 2008 2433).
+Aggiornato dal n. II dell’O del DFE del 2 giu. 2008 (RU 2008 2433) e dal n. I dell’O del
+DFE del 6 mag. 2009, in vigore dal 1° giu. 2009 (RU 2009 1831).
 RS 0.453
 
 453.1
@@ -230,19 +230,28 @@ Voce di tariffa
 
 Designazione della merce
 
+0208.5000; 0210.9300
 ex 0208.9090; 0210.9990
 ex 0302.6500; 0303.7500
 
+Carne di rettili
 Carne di specie soggette alle disposizioni CITES
 Carne di squalo gigante (Cetorhinus maximus), squalo balena
 (Rhincodon typus), squalo bianco (Carcharodon carcharias)
-Carne di tutte le specie di storione (Acipenseriformes) e Arapaima gigas
+Carne di anguilla (Anguilla anguilla)
+Carne di tutte le specie di storione (Acipenseriformes)
+e Arapaima gigas
+Carne di pesce napoleone (Cheilinus undulatus) e pesce sega
+(Pristidae spp.)
+Carne di tutte le specie di storione (Acipenseriformes),
+Arapaima gigas e anguille (Anguilla anguilla)
 
-ex 0302.6910; 0303.7910;
-0304.1920; 0304.2920;
+ex 0302.6600; 0303.7600
+ex 0302.6910; 0303.7910
+ex 0302.6980; 0303.7980
+ex 0304.1920; 0304.2920;
 0305.3010; 0305.4910;
 0305.5910; 0305.6910
-ex 0302.6980; 0303.7980
 ex 0304.1990; 0304.2990;
 0305.3090; 0305.4990;
 0305.5990; 0305.6990
@@ -251,6 +260,7 @@ ex 0304.1990; 0304.2990;
 ex 0304.9990
 
 ex 0307.9100/9900
+
 ex 0407.0090
 ex 1602.9089
 ex 1604.3000
@@ -258,8 +268,6 @@ ex 1605.9000
 ex 2104.1000
 ex 3304.3000; 3304.9900
 
-Carne di pesce napoleone (Cheilinus undulatus) e pesce sega
-(Pristidae spp.)
 Carne di pesce napoleone (Cheilinus undulatus), squalo gigante
 (Cetorhinus maximus), pesce sega (Pristidae spp.), squalo
 balena (Rhincodon typus) e squalo bianco (Carcharodon
@@ -267,13 +275,15 @@ carcharias)
 Carne di squalo bianco (Carcharodon carcharias), squalo
 balena (Rhincodon typus), squalo gigante (Cetorhinus maximus)
 e pesce napoleone (Cheilinus undulatus)
-Carne di tutte le specie di storione (Acipenseriformes) Arapaima gigas, pesce napoleone
+Carne di tutte le specie di storione (Acipenseriformes),
+Arapaima gigas, anguille (Anguilla anguilla), pesce napoleone
 (Cheilinus undulatus), squalo gigante (Cetorhinus maximus),
-pesce sega (Pristidae spp.), squalo balena (Rhincodon typus) e
-squalo bianco (Carcharodon carcharias)
-Strombi giganti (Queen conch, Strombus gigas), Tridacne,
-coralli azzurri, coralli neri, coralli duri e diverse altre specie di
-coralli
+pesce sega (Pristidae ssp.), squalo balena (Rhincodon typus)
+e squalo bianco (Carcharodon carcharias)
+Strombi giganti (Queen conch, Strombus gigas), Tridacnidi
+(Tridacnidae); coralli azzurri, coralli neri, coralli duri, coralli
+rossi (Corallium elatius, C. japonicum, C. konjoi, C. secundum)
+e diverse altre specie di coralli
 Uova di uccelli selvatici
 Conserve di carne di strombi giganti (Queen Conch, Strombus
 gigas) e di coccodrillo (Crocodylia spp.)
@@ -295,18 +305,9 @@ ex 0507.9000
 Scaglia di tartaruga, greggia o semplicemente preparata, esclusi
 i rifiuti di tartaruga; corna, palchi e becchi
 ex 0508.0099
-Coralli azzurri, coralli neri, coralli duri e diverse altre specie di
-coralli
-ex 0510.0000
-Ambra grigia, zibetto, muschio, bile di orso, ghiandole di
-veleno del cobra dagli occhiali (Naja naja)
-ex 0511.9980
-Sanguisughe morte, sperma di animali protetti (p. es. sperma di
-elefanti, sperma di rinoceronte)
-ex 1504.3010–3099
-Grassi e oli di balena
-ex 1521.9010–9020
-Spermaceti
+Coralli azzurri, coralli neri, coralli duri, coralli rossi (Corallium
+elatius, C. japonicum, C. konjoi, C. secundum) e diverse altre
+specie di coralli
 
 5
 
@@ -318,8 +319,14 @@ Voce di tariffa
 
 Designazione della merce
 
-ex 3001.9000
+ex 0510.0000
 
+Ambra grigia, zibetto, muschio, bile di orso, ghiandole di
+veleno del cobra dagli occhiali (Naja naja)
+Sanguisughe morte, sperma di animali protetti (p. es. sperma di
+elefanti, sperma di rinoceronte)
+Grassi e oli di balena
+Spermaceti
 Veleno di serpente di specie CITES (p. es. del cobra dagli
 occhiali Naja naja)
 Campioni di tessuti di specie soggette alle disposizioni CITES
@@ -329,6 +336,10 @@ storione (Acipenseriformes)
 Pelli gregge e cuoio di bovini selvatici ed equini selvatici
 Pelli di pecari
 
+ex 0511.9980
+ex 1504.3010–3099
+ex 1521.9010–9020
+ex 3001.9000
 ex 3001.2000
 ex 3002.1000; 3002.9000
 ex 3304.3000; 3304.9900
@@ -435,7 +446,6 @@ ex 9004.1000–9000
 ex 9101; 9102; 9103;
 9105.2100–9900
 ex 9113.1000, 2000
-ex 9113.9000
 
 Calzature/cappelli in pelle di elefanti, pecari, uccelli, rettili o
 anfibi
@@ -448,8 +458,9 @@ Pelli e altre parti di uccelli, eccetto quelle di volatili domestici e
 di struzzi africani
 Perle di strombi giganti (Queen conch, Strombus gigas)
 Minuterie e oggetti di gioielleria nonché loro parti contenenti
-coralli azzurri, coralli neri, coralli duri e diverse altre specie di
-coralli
+coralli azzurri, coralli neri, coralli duri, coralli rossi (Corallium
+elatius, C. japonicum, C. konjoi, C. secundum) e diverse altre
+specie di coralli
 Coltelli e lame trancianti con parti in avorio o in scaglia di
 tartaruga
 Montature per occhiali o oggetti simili e loro parti, realizzati in
@@ -459,10 +470,8 @@ questa
 Orologeria con parti in avorio, scaglia di tartaruga o cuoio di
 rettili
 Cinturini di orologio contenenti parti di coralli azzurri, coralli
-neri, coralli duri e di diverse altre specie di coralli
-Cinturini di orologio contenenti parti in pelle di elefanti, pecari,
-uccelli, rettili o anfibi, oppure con coralli azzurri, coralli neri,
-coralli duri e diverse altre specie di coralli
+neri, coralli duri, coralli rossi (Corallium elatius, C. japonicum,
+C. konjoi, C. secundum) e diverse altre specie di coralli
 
 7
 
@@ -474,11 +483,12 @@ Voce di tariffa
 
 Designazione della merce
 
-ex
-ex
-ex
-ex
+ex 9113.9000
 
+Cinturini di orologio contenenti parti in pelle di elefanti, pecari,
+uccelli, rettili o anfibi, oppure con coralli azzurri, coralli neri,
+coralli duri, coralli rossi (Corallium elatius, C. japonicum,
+C. konjoi, C. secundum) e diverse altre specie di coralli
 Tastiera in avorio o con parti in avorio
 Strumenti acustici realizzati con armadillo o guscio di tartaruga
 Tastiera in avorio o con parti in avorio
@@ -487,6 +497,11 @@ soggette alle disposizioni CITES (p. es. di zebra)
 Carillon con parti in avorio o in scaglia di tartaruga
 Parti di tastiera con parti in avorio o in scaglia di tartaruga
 Armi con parti in avorio o in scaglia di tartaruga
+
+ex
+ex
+ex
+ex
 
 9201
 9202.9000
@@ -503,6 +518,7 @@ ex 9504.2000
 ex 9504.9000
 9601.1000
 ex 9601.9090
+
 ex
 ex
 ex
@@ -522,9 +538,11 @@ soggette alle disposizioni CITES (p. es. di zebra)
 Biliardi e loro accessori in avorio o con parti in avorio
 Scacchiera e pedine in avorio o con parti in avorio
 Avorio, lavorato
-Fanoni di balena autentici, scaglie di tartaruga; coralli azzurri,
-coralli neri e coralli duri nonché diverse altre specie di coralli,
-lavorati, e articoli fabbricati con questi materiali
+Fanoni di balena autentici, scaglie di tartaruga, coralli azzurri,
+coralli neri e coralli duri, coralli rossi (Corallium elatius,
+C. japonicum, C. konjoi, C. secundum) nonché diverse altre
+specie di coralli, lavorati, e articoli fabbricati con questi
+materiali
 9605.0000
 Astucci realizzati interamente o parzialmente in pelle
 di elefanti, pecari, uccelli, rettili o anfibi
