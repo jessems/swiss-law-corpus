@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090101-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,16 +17,16 @@ Hinterlassenen- und Invalidenversicherung
 831.30
 
 (ELG)
-vom 6. Oktober 20061 (Stand am 1. Januar 2009)
+vom 6. Oktober 2006 (Stand am 1. Juni 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 112a und 112c Absatz 2 der Bundesverfassung2,
-nach Einsicht in die Botschaft des Bundesrates vom 7. September 20053,
+gestützt auf die Artikel 112a und 112c Absatz 2 der Bundesverfassung1,
+nach Einsicht in die Botschaft des Bundesrates vom 7. September 20052,
 beschliesst:
 
 1. Kapitel: Anwendbarkeit des ATSG
 Art. 1
-1 Die Bestimmungen des Bundesgesetzes vom 6. Oktober 20004 über den Allgemei-
+1 Die Bestimmungen des Bundesgesetzes vom 6. Oktober 20003 über den Allgemei-
 
 nen Teil des Sozialversicherungsrechts (ATSG) sind auf die Leistungen nach dem
 2. Kapitel anwendbar, soweit das vorliegende Gesetz nicht ausdrücklich eine
@@ -51,14 +51,10 @@ Arbeitgeberbeiträgen ist ausgeschlossen.
 
 AS 2007 6055
 1
-Ziff. I 3 des BG über die Schaffung und die Änderung von Erlassen zur Neugestaltung
-des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA)
-(AS 2007 5779).
-2
 SR 101
-3
+2
 BBl 2005 6029
-4
+3
 SR 830.1
 
 1
@@ -80,7 +76,7 @@ b.
 
 der Vergütung von Krankheits- und Behinderungskosten.
 
-2 Die jährliche Ergänzungsleistung ist eine Geldleistung (Art. 15 ATSG5), die Ver-
+2 Die jährliche Ergänzungsleistung ist eine Geldleistung (Art. 15 ATSG4), die Ver-
 
 gütung von Krankheits- und Behinderungskosten eine Sachleistung (Art. 14 ATSG).
 
@@ -89,7 +85,7 @@ Art. 4
 
 Allgemeine Voraussetzungen
 
-1 Personen mit Wohnsitz und gewöhnlichem Aufenthalt (Art. 13 ATSG6) in der
+1 Personen mit Wohnsitz und gewöhnlichem Aufenthalt (Art. 13 ATSG5) in der
 
 Schweiz haben Anspruch auf Ergänzungsleistungen, wenn sie:
 a.
@@ -100,7 +96,7 @@ AHV;
 b.
 
 Anspruch hätten auf eine Rente der AHV, wenn:
-1. sie die Mindestbeitragsdauer nach Artikel 29 Absatz 1 des Bundesgesetzes vom 20. Dezember 19467 über die Alters- und Hinterlassenenversicherung (AHVG) erfüllen würden, oder
+1. sie die Mindestbeitragsdauer nach Artikel 29 Absatz 1 des Bundesgesetzes vom 20. Dezember 19466 über die Alters- und Hinterlassenenversicherung (AHVG) erfüllen würden, oder
 2. die verstorbene Person diese erfüllt hätte;
 
 c.
@@ -108,19 +104,19 @@ c.
 Anspruch haben auf eine Rente oder eine Hilflosenentschädigung der Invalidenversicherung (IV) oder ununterbrochen während mindestens sechs
 Monaten ein Taggeld der IV beziehen; oder
 
-d.8 Anspruch hätten auf eine Rente der IV, wenn sie die Mindestbeitragsdauer
-nach Artikel 36 Absatz 1 des Bundesgesetzes vom 19. Juni 19599 über die
-Invalidenversicherung erfüllen würden..
+d.7 Anspruch hätten auf eine Rente der IV, wenn sie die Mindestbeitragsdauer
+nach Artikel 36 Absatz 1 des Bundesgesetzes vom 19. Juni 19598 über die
+Invalidenversicherung erfüllen würden.
 2 Anspruch auf Ergänzungsleistungen haben auch getrennte Ehegatten und geschie-
 
 dene Personen mit Wohnsitz und gewöhnlichem Aufenthalt (Art. 13 ATSG) in der
 Schweiz, wenn sie eine Zusatzrente der AHV oder IV beziehen.
 
+4
 5
 6
 7
 8
-9
 
 2
 
@@ -172,7 +168,7 @@ Art. 8
 Verweigerung der Ergänzungsleistung
 
 Die Ergänzungsleistungen werden dauernd oder vorübergehend verweigert, wenn
-eine Rente gestützt auf Artikel 21 Absatz 1 oder 2 ATSG10 verweigert wird.
+eine Rente gestützt auf Artikel 21 Absatz 1 oder 2 ATSG9 verweigert wird.
 
 3. Abschnitt: Jährliche Ergänzungsleistung
 Art. 9
@@ -185,9 +181,9 @@ Ausgaben die anrechenbaren Einnahmen übersteigen.
 2 Die anerkannten Ausgaben sowie die anrechenbaren Einnahmen von Ehegatten
 
 und von Personen mit rentenberechtigten Waisen oder mit Kindern, die einen
-Anspruch auf eine Kinderrente der AHV oder IV begründen, werden zusammengerechnet. Dies gilt auch für rentenberechtigte Waisen, die im gleichen Haushalt leben.
-
-10
+Anspruch auf eine Kinderrente der AHV oder IV begründen, werden zusammengerechnet. Dies gilt auch für rentenberechtigte Waisen, die im gleichen Haushalt
+leben.
+9
 
 SR 830.1
 
@@ -238,7 +234,7 @@ der Mieterin oder vom Mieter direkt getragen werden müssen;
 g.
 
 die Koordination mit der Prämienverbilligung nach dem Bundesgesetz vom
-18. März 199411 über die Krankenversicherung (KVG);
+18. März 199410 über die Krankenversicherung (KVG);
 
 h.
 
@@ -251,7 +247,7 @@ Anerkannte Ausgaben
 1 Bei Personen, die nicht dauernd oder längere Zeit in einem Heim oder Spital leben
 
 (zu Hause lebende Personen), werden als Ausgaben anerkannt:
-a.12 als Betrag für den allgemeinen Lebensbedarf pro Jahr:
+a.11 als Betrag für den allgemeinen Lebensbedarf pro Jahr:
 1. bei alleinstehenden Personen: 18 140 Franken,
 2. bei Ehepaaren: 27 210 Franken,
 3. bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf
@@ -260,8 +256,8 @@ gelten für die ersten zwei Kinder der volle Betrag, für zwei weitere
 Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses
 Betrages;
 
+10
 11
-12
 
 4
 
@@ -329,11 +325,9 @@ Anrechenbare Einnahmen
 a.
 
 zwei Drittel der Erwerbseinkünfte in Geld oder Naturalien, soweit sie bei
-alleinstehenden Personen jährlich 1 000 Franken und bei Ehepaaren und
-Personen mit rentenberechtigten Waisen oder mit Kindern, die einen
-Anspruch auf eine Kinderrente der AHV oder IV begründen, 1 500 Franken
-übersteigen; bei invaliden Personen mit einem Anspruch auf ein Taggeld der
-IV wird das Erwerbseinkommen voll angerechnet;
+alleinstehenden Personen jährlich 1000 Franken und bei Ehepaaren und Personen mit rentenberechtigten Waisen oder mit Kindern, die einen Anspruch
+auf eine Kinderrente der AHV oder IV begründen, 1500 Franken übersteigen; bei invaliden Personen mit einem Anspruch auf ein Taggeld der IV
+wird das Erwerbseinkommen voll angerechnet;
 
 b.
 
@@ -382,7 +376,7 @@ den Vermögensverzehr auf höchstens einen Fünftel erhöhen.
 
 a.
 
-Verwandtenunterstützungen nach den Artikeln 328–330 des Zivilgesetzbuches13;
+Verwandtenunterstützungen nach den Artikeln 328–330 des Zivilgesetzbuches12;
 
 b.
 
@@ -421,10 +415,10 @@ eingereicht, so besteht der Anspruch ab Beginn des Monats des Heim- oder Spitale
 dahingefallen ist.
 4 Der Bundesrat regelt die Nachzahlung von Leistungen; er kann die in Artikel 24
 
-Absatz 1 ATSG14 festgelegte Dauer kürzen.
+Absatz 1 ATSG13 festgelegte Dauer kürzen.
 
+12
 13
-14
 
 6
 
@@ -450,7 +444,7 @@ gedeckt sind; die mit dem Heim- oder Spitalaufenthalt in direktem Zusammenhang
 stehenden Einnahmen werden dabei nicht berücksichtigt. Den Rest tragen die Kantone.
 3 Die Beiträge des Bundes werden aus allgemeinen Mitteln finanziert, soweit sie
 
-nicht der Rückstellung nach Artikel 111 AHVG15 entnommen werden können.
+nicht der Rückstellung nach Artikel 111 AHVG14 entnommen werden können.
 4 Der Bundesrat kann Regelungen für eine einfachere Berechnung des Bundesanteils
 
 erlassen; er regelt das Verfahren für dessen Ausrichtung.
@@ -491,14 +485,14 @@ Hilfsmittel; und
 
 g.
 
-die Kostenbeteiligung nach Artikel 64 KVG16.
+die Kostenbeteiligung nach Artikel 64 KVG15.
 
 2 Die Kantone bezeichnen die Kosten, die nach Absatz 1 vergütet werden können.
 
 Sie können die Vergütung auf im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung erforderliche Ausgaben beschränken.
 
+14
 15
-16
 
 SR 831.10
 SR 832.10
@@ -599,7 +593,7 @@ Stiftung Pro Juventute.
 
 2 Der Bundesrat erhöht die Obergrenze der Beiträge nach Absatz 1 bei der Neufest-
 
-setzung der Renten nach Artikel 33ter AHVG17.
+setzung der Renten nach Artikel 33ter AHVG16.
 3 Er setzt die Höhe der jährlichen Beiträge fest. Er erlässt Bestimmungen über die
 
 Verteilung der Beiträge zwischen den zentralen und den kantonalen oder regionalen
@@ -636,7 +630,7 @@ keine Leistungen nach Absatz 1 Buchstaben a und b gewährt werden.
 
 träge festzulegen.
 
-17
+16
 
 SR 831.10
 
@@ -666,7 +660,7 @@ Art. 19
 
 Anpassung der Leistungen
 
-Bei der Neufestsetzung der Renten nach Artikel 33ter AHVG18 kann der Bundesrat
+Bei der Neufestsetzung der Renten nach Artikel 33ter AHVG17 kann der Bundesrat
 die Höhe der anerkannten Ausgaben (Art. 10 Abs. 1), der anrechenbaren Einnahmen
 (Art. 11 Abs. 1) und der Krankheits- und Behinderungskosten (Art. 14 Abs. 3 und 4)
 in angemessener Weise anpassen.
@@ -701,7 +695,7 @@ Buchführung
 Der Bundesrat erlässt die erforderlichen Buchführungsvorschriften für die Organe
 nach Artikel 21 Absatz 2.
 
-18
+17
 
 10
 
@@ -720,7 +714,7 @@ Revision
 mindestens einmal eine Revision durchzuführen. Die Revision hat sich auf die materielle Rechtsanwendung, die Buchhaltung und die Geschäftsführung zu erstrecken.
 2 Für die Revision einer Ausgleichskasse, die Ergänzungsleistungen festsetzt und
 
-auszahlt, ist die Revisionsstelle zuständig, welche die Ausgleichskasse nach Artikel 68 AHVG19 revidiert.
+auszahlt, ist die Revisionsstelle zuständig, welche die Ausgleichskasse nach Artikel 68 AHVG18 revidiert.
 3 Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revi-
 
 sionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
@@ -744,27 +738,27 @@ Art. 25
 Haftung für Schäden
 
 Die Haftung der Organe nach Artikel 21 Absatz 2 richtet sich, in Abweichung von
-Artikel 78 ATSG20, nach kantonalem Recht.
-Art. 2621
+Artikel 78 ATSG19, nach kantonalem Recht.
+Art. 2620
 
 Anwendbarkeit der Bestimmungen des AHVG
 
-Die Bestimmungen des AHVG22 über das Bearbeiten von Personendaten und die
-Datenbekanntgabe sind mit ihren Abweichungen vom ATSG23 sinngemäss anwendbar; dies gilt auch für die Bestimmungen des AHVG über die Versichertennummer.
+Die Bestimmungen des AHVG21 über das Bearbeiten von Personendaten und die
+Datenbekanntgabe sind mit ihren Abweichungen vom ATSG22 sinngemäss anwendbar; dies gilt auch für die Bestimmungen des AHVG über die Versichertennummer.
 Art. 27
 
 Aufschiebende Wirkung
 
-Artikel 97 AHVG24 über den Entzug der aufschiebenden Wirkung ist sinngemäss
+Artikel 97 AHVG23 über den Entzug der aufschiebenden Wirkung ist sinngemäss
 anwendbar.
 
+18
 19
 20
-21
 
+21
 22
 23
-24
 
 SR 831.10
 SR 830.1
@@ -807,14 +801,14 @@ Art. 30
 
 Ausschluss des Rückgriffs
 
-Die Artikel 72–75 ATSG25 sind nicht anwendbar.
+Die Artikel 72–75 ATSG24 sind nicht anwendbar.
 Art. 31
 
 Strafbestimmungen
 
 1 Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss
 
-Strafgesetzbuch26 vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
+Strafgesetzbuch25 vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
 a.
 
 durch unwahre oder unvollständige Angaben oder in anderer Weise von
@@ -827,20 +821,20 @@ durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig 
 
 c.
 
-die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine amtliche oder berufliche Stellung zum Nachteil Dritter oder zum eigenen
-Vorteil missbraucht;
+die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes
+seine amtliche oder berufliche Stellung zum Nachteil Dritter oder zum eigenen Vorteil missbraucht;
 
-d.27 die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG28)verletzt.
+d.26 die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG27)verletzt.
 2 Falls
 
 nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu
 5000 Franken bestraft, wer:
 a.
 
+24
 25
 26
 27
-28
 
 12
 
@@ -861,24 +855,22 @@ b.
 sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder
 diese auf andere Weise verunmöglicht.
 
-3 Artikel 90 AHVG29 findet Anwendung.
+3 Artikel 90 AHVG28 findet Anwendung.
 
 5. Kapitel: Verhältnis zum europäischen Recht
 Art. 32
-1 Für die in Artikel 2 der Verordnung Nr. 1408/7130 bezeichneten Personen und in
+1 Für die in Artikel 2 der Verordnung Nr. 1408/7129 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.
-
-das Abkommen vom 21. Juni 199931 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 200432 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
-sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7233 in ihrer
-angepassten Fassung;
-
+a.30 das Abkommen vom 21. Juni 199931 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200432 und vom
+27. Mai 200833 über die Ausdehnung des Freizügigkeitsabkommens auf die
+neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
+Nr. 1408/71 und Nr. 574/7234 in ihrer angepassten Fassung;
 b.
 
-das Übereinkommen vom 4. Januar 196034 zur Errichtung der Europäischen
+das Übereinkommen vom 4. Januar 196035 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
 Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
@@ -889,14 +881,17 @@ angepassten Fassung.
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
+28
 29
+
 30
 
 31
 32
 33
-
 34
+
+35
 
 SR 831.10
 Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
@@ -904,12 +899,15 @@ Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren
 Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
 gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1), bzw. des
 revidierten EFTA-Übereinkommens.
+Fassung gemäss Art. 3 Ziff. 3 des BB vom 13. Juni 2008 (Weiterführung und Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien), in Kraft seit
+1. Juni 2009 (AS 2009 2411 2420; BBl 2008 2135).
 SR 0.142.112.681
 AS 2006 995
+SR 0.142.112.681.1
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
 SR 0.632.31
 
 13
@@ -924,32 +922,30 @@ Art. 33
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-
 Art. 34
 
 Übergangsbestimmungen
 
 Solange die Kantone die Kosten, welche nach Artikel 14 Absatz 1 vergütet werden
-können, nicht bezeichnet haben, gelten die Artikel 3–18 der Verordnung vom 29.
-Dezember 199735 über die Vergütung von Krankheits- und Behinderungskosten bei
-den Ergänzungsleistungen in der am 31. Dezember des Jahres vor dem Inkrafttreten
-des Bundesgesetzes vom 6. Oktober 200636 über die Schaffung von Erlassen zur
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen gültigen Fassung sinngemäss weiterhin, längstens jedoch für die Dauer
-von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
+können, nicht bezeichnet haben, gelten die Artikel 3–18 der Verordnung vom
+29. Dezember 199736 über die Vergütung von Krankheits- und Behinderungskosten
+bei den Ergänzungsleistungen in der am 31. Dezember des Jahres vor dem Inkrafttreten des Bundesgesetzes vom 6. Oktober 200637 über die Schaffung von Erlassen
+zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
+und Kantonen gültigen Fassung sinngemäss weiterhin, längstens jedoch für die
+Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
 Art. 35
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 19. März 196537 über Ergänzungsleistungen zur Alters-,
+Das Bundesgesetz vom 19. März 196538 über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung wird aufgehoben.
-Datum des Inkrafttreten: 1. Januar 200838
+Datum des Inkrafttreten: 1. Januar 200839
 
-35
 36
 37
-
 38
+
+39
 
 14
 
