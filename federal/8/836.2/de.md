@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090101-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.2
 
 (Familienzulagengesetz, FamZG)
-vom 24. März 2006 (Stand am 1. Januar 2009)
+vom 24. März 2006 (Stand am 1. Juni 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absätze 2 und 4 der Bundesverfassung1,
@@ -259,9 +259,9 @@ Art. 13
 
 Anspruch auf Familienzulagen
 
-1 Die als Arbeitnehmerinnen oder Arbeitnehmer in der AHV obligatorisch versicher-
+1 Die als Arbeitnehmerinnen oder Arbeitnehmer in der AHV obligatorisch versi-
 
-ten Personen, die von einem diesem Gesetz unterstellten Arbeitgeber beschäftigt
+cherten Personen, die von einem diesem Gesetz unterstellten Arbeitgeber beschäftigt
 werden, haben Anspruch auf Familienzulagen. Die Leistungen richten sich nach der
 Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 2. Der Anspruch
 10
@@ -435,11 +435,10 @@ Art. 19
 
 Anspruch auf Familienzulagen
 
-1 In der AHV obligatorisch versicherte Personen, die bei der AHV als nichterwerbs-
+1 In der AHV obligatorisch versicherte Personen, die bei der AHV als nichter-
 
-tätige Personen erfasst sind, gelten als Nichterwerbstätige. Sie haben Anspruch auf
-Familienzulagen nach den Artikeln 3 und 5. Artikel 7 Absatz 2 ist nicht anwendbar.
-Zuständig ist der Wohnsitzkanton.
+werbstätige Personen erfasst sind, gelten als Nichterwerbstätige. Sie haben Anspruch
+auf Familienzulagen nach den Artikeln 3 und 5. Artikel 7 Absatz 2 ist nicht anwendbar. Zuständig ist der Wohnsitzkanton.
 2 Der Anspruch auf Familienzulagen ist an die Voraussetzung geknüpft, dass das
 
 steuerbare Einkommen den anderthalbfachen Betrag einer maximalen vollen Altersrente der AHV nicht übersteigt und keine Ergänzungsleistungen zur AHV/IV bezogen werden.
@@ -496,16 +495,14 @@ Art. 24
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.
-
-das Abkommen vom 21. Juni 199916 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 200417 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
-sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7218 in ihrer
-angepassten Fassung;
-
+a.16 das Abkommen vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200418 und vom
+27. Mai 200819 über die Ausdehnung des Freizügigkeitsabkommens auf die
+neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
+Nr. 1408/71 und Nr. 574/7220 in ihrer angepassten Fassung;
 b.
 
-das Übereinkommen vom 4. Januar 196019 zur Errichtung der Europäischen
+das Übereinkommen vom 4. Januar 196021 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
 Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
@@ -519,10 +516,13 @@ das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 15
 
 16
+
 17
 18
-
 19
+20
+
+21
 
 8
 
@@ -531,13 +531,19 @@ Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren
 Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
 gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1), bzw. des
 revidierten EFTA-Übereinkommens (SR 0.632.31).
+Fassung gemäss Art. 3 Ziff. 10 des BB vom 13. Juni 2008 über die Genehmigung der
+Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und
+die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf
+Bulgarien und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411 2420;
+BBl 2008 2135).
 SR 0.142.112.681
 AS 2006 995
-Verordnung (EG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+SR 0.142.112.681.1
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens
-(SR 0.632.31).
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
 SR 0.632.31
 
 836.2
@@ -550,10 +556,10 @@ Art. 25
 Anwendbarkeit der AHV-Gesetzgebung
 
 Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen
-vom ATSG20 gelten sinngemäss für:
+vom ATSG22 gelten sinngemäss für:
 a.
 
-das Bearbeiten von Personendaten (Art. 49a AHVG21);
+das Bearbeiten von Personendaten (Art. 49a AHVG23);
 
 b.
 
@@ -591,7 +597,7 @@ Ausführungsbestimmungen
 1 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche
 
 Anwendung nötigen Ausführungsbestimmungen.
-2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG22 das
+2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG24 das
 
 Bundesamt für Sozialversicherung beauftragen, den mit der Durchführung dieses
 Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu
@@ -601,16 +607,10 @@ Art. 28
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 29
 
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt unter Vorbehalt von Absatz 3 das Inkrafttreten.
-
-20
-21
 22
+23
+24
 
 SR 830.1
 SR 831.10
@@ -619,17 +619,22 @@ SR 830.1
 9
 
 836.2
+Art. 29
 
 Familienzulagen
 
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt unter Vorbehalt von Absatz 3 das Inkrafttreten.
 3 Die Artikel 17 und 26 treten am ersten Tag des zweiten Monats nach dem unbe-
 
 nützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach
 Annahme des Gesetzes in der Volksabstimmung in Kraft.
-Datum des Inkrafttretens: 1. Januar 200923
+Datum des Inkrafttretens: 1. Januar 200925
 Art. 17 und 26: 1. März 2007
 
-23
+25
 
 10
 
@@ -644,11 +649,11 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundespersonalgesetz vom 24. März 200024
+1. Bundespersonalgesetz vom 24. März 200026
 Art. 31 Abs. 1
 …
 
-2. Bundesgesetz vom 20. Juni 195225 über die Familienzulagen
+2. Bundesgesetz vom 20. Juni 195227 über die Familienzulagen
 in der Landwirtschaft
 Art. 1a Abs. 3
 …
@@ -665,8 +670,8 @@ Art. 7
 Art. 9
 …
 
-24
-25
+26
+27
 
 SR 172.220.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
@@ -683,11 +688,11 @@ Art. 24
 Art. 25 Sachüberschrift und Abs. 1
 …
 
-3. Arbeitslosenversicherungsgesetz vom 25. Juni 198226
+3. Arbeitslosenversicherungsgesetz vom 25. Juni 198228
 Art. 22 Abs. 1
 …
 
-26
+28
 
 12
 
