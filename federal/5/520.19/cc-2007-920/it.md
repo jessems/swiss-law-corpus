@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/920"
 title: "Ordinanza del 14 dicembre 2007 sul coordinamento della telematica delle autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza (OCT-AOSS)"
 short: "OCT-AOSS"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/920/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-920-20080101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/920/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-920-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul coordinamento della telematica delle autorità
 e delle organizzazioni attive nel campo del salvataggio
 e della sicurezza
 (OCT-AOSS)
-del 14 dicembre 2007 (Stato 1° gennaio 2008)
+del 14 dicembre 2007 (Stato 1° giugno 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 19951 (LM);
@@ -71,12 +71,9 @@ Art. 4
 Compiti
 
 La Commissione telematica ha i compiti seguenti:
-a.
-
-coordina i progetti e i preparativi per la messa a disposizione e l’esercizio
+a.4 coordina i progetti e i preparativi per la messa a disposizione e l’esercizio
 dei sistemi telematici interdisciplinari, in particolare per quanto attiene alla
-comunicazione vocale e di dati, ai sistemi di gestione e alle reti di trasmissione;
-
+comunicazione vocale e di dati, ai sistemi di gestione e alle reti di trasmissione, e gestisce i dati tecnici e georeferenziati necessari a tal fine;
 b.
 
 partecipa al processo normativo nel campo delle telecomunicazioni, in particolare in materia di prestazioni in situazioni particolari e straordinarie e di
@@ -106,7 +103,7 @@ Composizione
 
 1 La Commissione telematica è una commissione consultiva secondo l’articolo 5
 
-capoverso 2 dell’ordinanza del 3 giugno 19964 sulle commissioni.
+capoverso 2 dell’ordinanza del 3 giugno 19965 sulle commissioni.
 2 È composta di:
 
 a.
@@ -128,11 +125,13 @@ Nomine
 I membri della Commissione telematica sono nominati dal capo del Dipartimento
 federale della difesa, della protezione della popolazione e dello sport su proposta
 dell’Ufficio federale della protezione della popolazione (UFFP).
-
 4
+5
 
 2
 
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 1835).
 RS 172.31
 
 Coordinamento della telematica delle autorità
@@ -158,7 +157,7 @@ Indennità e mezzi finanziari
 
 1 Le indennità giornaliere e le altre indennità versate ai membri della Commissione
 
-telematica sono disciplinate nell’articolo 17 dell’ordinanza del 3 giugno 19965 sulle
+telematica sono disciplinate nell’articolo 17 dell’ordinanza del 3 giugno 19966 sulle
 commissioni
 2 I mezzi finanziari necessari per le attività della Commissione telematica devono
 
@@ -169,7 +168,7 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 settembre 19776 sul coordinamento delle trasmissioni nell’ambito
+L’ordinanza del 7 settembre 19777 sul coordinamento delle trasmissioni nell’ambito
 della difesa integrata è abrogata.
 Art. 10
 
@@ -177,8 +176,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-5
 6
+7
 
 RS 172.31
 [RU 1977 1595]
