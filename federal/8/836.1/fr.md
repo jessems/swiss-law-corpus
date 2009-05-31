@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales dans l’agriculture
 836.1
 
 (LFA)1
-du 20 juin 1952 (Etat le 1er janvier 2009)
+du 20 juin 1952 (Etat le 1er juin 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 3, let. b, et 64bis de la constitution2,3
@@ -156,7 +156,7 @@ par ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations familiales
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
 le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737).
 
-Dans l'agriculture – LF
+Dans l’agriculture – LF
 
 836.1
 
@@ -271,7 +271,7 @@ familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2; RO 2008 6255).
 RS 836.2
 RS 831.10
 
-Dans l'agriculture – LF
+Dans l’agriculture – LF
 
 836.1
 
@@ -373,8 +373,7 @@ Art. 13
 Tâches des caisses de compensation
 
 Il incombe aux caisses de compensation cantonales prévues à l’art. 61 LAVS39
-(caisses de compensation) de déterminer et de payer les allocations familiales,
-comme aussi de prélever les contributions des employeurs conformément à l’art. 18.
+(caisses de compensation) de déterminer et de payer les allocations familiales, comme aussi de prélever les contributions des employeurs conformément à l’art. 18.
 Art. 14
 
 Exercice du droit aux allocations; paiement des allocations
@@ -423,7 +422,7 @@ Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
 avec effet au 1er janv. 2009 (RS 836.2).
 RS 831.10
 
-Dans l'agriculture – LF
+Dans l’agriculture – LF
 
 Art. 16
 
@@ -549,7 +548,7 @@ LAVS58 est applicable par analogie.59
 
 8
 
-RS 834.2
+[RS 5 851; RO 1954 578. RO 2008 3455 ch. I 14]
 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1969, en vigueur depuis
 le 1er janv. 1970 (RO 1970 73 74; FF 1969 I 1089).
 Abrogé par le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
@@ -565,7 +564,7 @@ RS 831.10
 Nouvelle teneur selon le ch. 114 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Dans l'agriculture – LF
+Dans l’agriculture – LF
 
 Art. 23
 
@@ -586,20 +585,13 @@ Art. 23a62
 également applicables aux personnes visées à l’art. 2 du règlement
 no 1408/7163 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
 qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.
-
-l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+a.64 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)64
-dans la version du protocole du 26 octobre 2004 relatif à l’extension de
-l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE65, son annexe II et les règlements nos 1408/71 et 574/7266 dans leur
-version adaptée;
-
-b.67 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange68 dans la version de l’Accord du 21 juin 2001 amendant la
-Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
-nos 1408/71 et 574/72 dans leur version adaptée.
+circulation des personnes (accord sur la libre circulation des personnes)65
+dans la version des protocoles du 26 octobre 200466 et du 27 mai 200867
+relatifs à l’extension de l’accord sur la libre circulation des personnes
+aux nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/7268 dans leur version adaptée;
 
 60
 61
@@ -609,9 +601,9 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 63
 
 64
+
 65
 66
-
 67
 68
 
@@ -619,27 +611,27 @@ RS 831.10
 Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
 des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon l’art. 2 ch. 14 de l’AF du 17 déc. 2004 portant approbation et mise
-en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
-nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
-1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Nouvelle teneur selon l’art. 2 ch. 14 de l’AF du 17 déc. 2004 (extension de l’ac. sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
+d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979 994;
+FF 2004 5523 6187).
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
 membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
 version en vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.1) et la Convention AELE révisée.
+Nouvelle teneur selon l’art. 3 ch. 9 de l’AF du 13 juin 2008 (reconduction et extension de
+l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
 RS 0.142.112.681
 RO 2006 995
+RS 0.142.112.681.1
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
 d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
 sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
 famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.11) et la Convention AELE révisée.
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 0.632.31
+vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
+Convention AELE révisée.
 
 9
 
@@ -647,28 +639,32 @@ RS 0.632.31
 
 Allocations familiales
 
+b.69 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange70 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
+nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-VI.69
+VI.71
 
 Dispositions d’exécution et dispositions finales
 
-Art. 2470
+Art. 2472
 
 Relation avec le droit cantonal
 
 En complément de la présente loi, les cantons peuvent fixer des allocations plus
 élevées ainsi que d’autres genres d’allocations familiales; ils peuvent en outre percevoir des contributions spéciales en vue de leur financement.
-Art. 2571
+Art. 2573
 
-Application de la LAFam72 et de la LAVS73 74
+Application de la LAFam74 et de la LAVS75 76
 
-1 Si la présente loi et la LPGA75 ne règlent pas l’exécution de manière exhaustive,
+1 Si la présente loi et la LPGA77 ne règlent pas l’exécution de manière exhaustive,
 
-les dispositions de la LAFam et de la LAVS sont applicables par analogie.76
+les dispositions de la LAFam et de la LAVS sont applicables par analogie.78
 2 L’art. 49a LAVS s’applique par analogie au traitement de données personnelles;
 l’art. 50a LAVS, y compris ses dérogations à la LPGA, s’applique par analogie à la
 communication de données.
@@ -692,9 +688,13 @@ cation.
 74
 75
 76
+77
+78
 
 10
 
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+RS 0.632.31
 Anciennement V.
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
 familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).

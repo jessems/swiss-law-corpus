@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090101-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.1
 
 (FLG)1
-vom 20. Juni 1952 (Stand am 1. Januar 2009)
+vom 20. Juni 1952 (Stand am 1. Juni 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe b und 64bis
@@ -142,10 +142,12 @@ Haushaltungszulage
 
 1 Anspruch auf Haushaltungszulage haben:
 
-a.19 Arbeitnehmer, die mit ihrem Ehegatten oder mit ihren Kindern einen gemeinsamen Haushalt führen;
+a.19 Arbeitnehmer, die mit ihrem Ehegatten oder mit ihren Kindern einen
+gemeinsamen Haushalt führen;
 b.
 
-Arbeitnehmer, die in Hausgemeinschaft mit dem Arbeitgeber leben, und deren Ehegatte oder deren Kinder einen eigenen Haushalt führen, für dessen
+Arbeitnehmer, die in Hausgemeinschaft mit dem Arbeitgeber leben, und
+deren Ehegatte oder deren Kinder einen eigenen Haushalt führen, für dessen
 Kosten der Arbeitnehmer aufzukommen hat;
 
 c.
@@ -169,7 +171,9 @@ Art. 421
 
 Anspruch auf Familienzulagen
 
-Bei Arbeitskräften in Dauerstellung werden nur ganze Zulagen ausgerichtet. Anspruch auf Zulagen hat, wer auf einem jährlichen Erwerbseinkommen, das mindestens dem halben jährlichen Betrag der minimalen vollen Altersrente der AHV entspricht, AHV-Beiträge entrichtet.
+Bei Arbeitskräften in Dauerstellung werden nur ganze Zulagen ausgerichtet.
+Anspruch auf Zulagen hat, wer auf einem jährlichen Erwerbseinkommen, das mindestens dem halben jährlichen Betrag der minimalen vollen Altersrente der AHV
+entspricht, AHV-Beiträge entrichtet.
 
 16
 17
@@ -202,7 +206,8 @@ Familienzulagen
 Bezahlung des ortsüblichen Lohnes
 
 Die Familienzulagen dürfen nur ausgerichtet werden, wenn der Arbeitgeber einen
-Lohn zahlt, der mindestens den ortsüblichen Ansätzen für landwirtschaftliche Arbeitnehmer entspricht.
+Lohn zahlt, der mindestens den ortsüblichen Ansätzen für landwirtschaftliche
+Arbeitnehmer entspricht.
 
 2. Familienzulagen für selbstständigerwerbende Landwirte23
 Art. 524
@@ -234,7 +239,8 @@ Art. 8
 
 Verrechnung
 
-Die Familienzulagen für selbstständigerwerbende Landwirte können mit den Beiträgen, die diese gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung28 (im folgenden AHVG genannt) sowie gemäss Artikel 18 dieses Gesetzes
+Die Familienzulagen für selbstständigerwerbende Landwirte können mit den Beiträgen, die diese gemäss Bundesgesetz vom 20. Dezember 194628 über die Alters- und
+Hinterlassenenversicherung (AHVG) sowie gemäss Artikel 18 dieses Gesetzes
 schulden, verrechnet werden.
 
 22
@@ -530,7 +536,7 @@ hat. Artikel 85bis Absätze 2 und 3 AHVG59 gilt sinngemäss.60
 
 8
 
-SR 834.2
+[AS 63 228, 1954 564. AS 2008 3455 Ziff. I 14].
 Fassung gemäss Ziff. I des BG vom 10. Okt. 1969, in Kraft seit 1. Jan. 1970
 (AS 1970 70 71; BBl 1969 I 1073).
 Aufgehoben durch Ziff. II 27 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
@@ -561,16 +567,11 @@ Art. 23a63
 
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
-a.
-
-das Abkommen vom 21. Juni 199965 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 200466 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
-sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7267 in ihrer
-angepassten Fassung;
-
-b.68 das Übereinkommen vom 4. Januar 196069 zur Errichtung der Europäischen
-Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
+a.65 das Abkommen vom 21. Juni 199966 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200467 und vom
+27. Mai 200868 über die Ausdehnung des Freizügigkeitsabkommens auf
+die neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
+Nr. 1408/71 und Nr. 574/7269 in ihrer angepassten Fassung;
 
 61
 62
@@ -580,9 +581,9 @@ zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie 
 64
 
 65
+
 66
 67
-
 68
 69
 
@@ -602,14 +603,19 @@ Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
 Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
 gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
 revidierten EFTA-Übereinkommens.
+Fassung gemäss Art. 3 Ziff. 9 des BB vom 13. Juni 2008 über die Genehmigung der
+Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und
+die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf
+Bulgarien und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411 2420;
+BBl 2008 2135).
 SR 0.142.112.681
 AS 2006 995
+SR 0.142.112.681.1
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
 Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
 Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 0.632.31
 
 9
 
@@ -617,25 +623,30 @@ SR 0.632.31
 
 Familienzulagen
 
+b.70 das Übereinkommen vom 4. Januar 196071 zur Errichtung der Europäischen
+Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
+Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
+angepassten Fassung.
 2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
-VI.70 Ausführungs- und Schlussbestimmungen71
-Art. 2472
+VI.72 Ausführungs- und Schlussbestimmungen73
+Art. 2474
 
 Verhältnis zum kantonalen Recht
 
 Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen
 festsetzen und zu deren Finanzierung besondere Beiträge erheben.
-Art. 2573
+Art. 2575
 
-Anwendbarkeit des FamZG74 und des AHVG75 76
+Anwendbarkeit des FamZG76 und des AHVG77 78
 
-1 Soweit dieses Gesetz und das ATSG77 den Vollzug nicht abschliessend regeln,
+1 Soweit dieses Gesetz und das ATSG79 den Vollzug nicht abschliessend regeln,
 
-gelten die Bestimmungen des FamZG und des AHVG sinngemäss.78
+gelten die Bestimmungen des FamZG und des AHVG sinngemäss.80
 2 Für das Bearbeiten von Personendaten gilt sinngemäss Artikel 49a AHVG, für die
 
 Datenbekanntgabe gilt Artikel 50a AHVG mit den Abweichungen vom ATSG.
@@ -653,17 +664,21 @@ Bundesrat wird mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmun
 
 70
 71
-
 72
 73
+
 74
 75
 76
 77
 78
+79
+80
 
 10
 
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+SR 0.632.31
 Ursprünglich V. Abschn.
 Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
 die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
