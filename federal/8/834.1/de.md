@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090401-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. April 2009)
+vom 25. September 1952 (Stand am 1. Juni 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -194,7 +194,7 @@ Ausdruck gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1393 1396; BBl 1985 I 797). Diese Änderung ist im ganzen Erlass
 berücksichtigt.
 Fassung gemäss Anhang Ziff. 3 des Unfallversicherungsgesetzes, in Kraft seit
-1. Jan. 1984 (SR 832.20; AS 1982 1724 Art. 1 Abs. 1).
+1. Jan. 1984 (SR 832.20. AS 1982 1724 Art. 1 Abs. 1).
 Fassung gemäss Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1571 1576; BBl 1998 3418).
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
@@ -748,11 +748,9 @@ SR 830.1
 
 Bundesgesetz
 
-2 Forderungen
+2 Forderungen nach diesem Gesetz, dem AHVG65 und dem Bundesgesetzes vom
 
-nach diesem Gesetz, dem AHVG65 und dem Bundesgesetz vom
-20. Juni 195266 über die Familienzulagen in der Landwirtschaft können mit fälligen
-Entschädigungen verrechnet werden.
+20. Juni 195266 über die Familienzulagen in der Landwirtschaft67, können mit fälligen Entschädigungen verrechnet werden.
 
 Zweiter Abschnitt: Die Organisation
 Art. 21
@@ -761,43 +759,45 @@ Organe und anwendbare Bestimmungen
 
 1 Die Durchführung der Erwerbsersatzordnung erfolgt durch die Organe der Alters-
 
-und Hinterlassenenversicherung unter Mitwirkung der Rechnungsführer der militärischen Stäbe und Einheiten. …67
+und Hinterlassenenversicherung unter Mitwirkung der Rechnungsführer der militärischen Stäbe und Einheiten. Für den Zivilschutz erfolgt die Durchführung unter
+Mitwirkung der Rechnungsführer der Schutzorganisationen und für den Zivildienst
+unter Mitwirkung der Vollzugsstelle für den Zivildienst und der Einsatzbetriebe.68
 2 Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten sinngemäss die Vor-
 
-schriften des AHVG68 über die Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Zentrale Ausgleichsstelle und die Versichertennummer. Die
+schriften des AHVG69 über die Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Zentrale Ausgleichsstelle und die Versichertennummer. Die
 Haftung für Schäden der AHV-Organe nach Artikel 49 AHVG richtet sich nach
-Artikel 78 ATSG69 und sinngemäss nach den Artikeln 52, 70 und 71a AHVG.70
+Artikel 78 ATSG70 und sinngemäss nach den Artikeln 52, 70 und 71a AHVG.71
 3 In Abweichung von Artikel 78 ATSG untersteht die Haftung der Rechnungsführer
 
-der militärischen Stäbe und Einheiten dem Militärgesetz vom 3. Februar 199571; die
-Haftung der Rechnungsführer der Schutzorganisation untersteht dem Zivilschutzgesetz vom 17. Juni 199472.73
-Art. 2274
+der militärischen Stäbe und Einheiten dem Militärgesetz vom 3. Februar 199572; die
+Haftung der Rechnungsführer der Schutzorganisation untersteht dem Zivilschutzgesetz vom 17. Juni 199473.74
+Art. 2275
 
 Deckung der Verwaltungskosten
 
 Zur Deckung ihrer Verwaltungskosten erheben die Ausgleichskassen von den ihnen
 angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen
-Verwaltungskostenbeiträge. Den Ausgleichskassen können ferner an ihre Verwaltungskosten Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung gewährt
-werden. Artikel 69 des AHVG75 findet Anwendung.
+Verwaltungskostenbeiträge. Den Ausgleichskassen können ferner an ihre Verwal-
 
 65
 66
 67
-
 68
+
 69
 70
 71
 72
-
 73
+
 74
 75
 
 SR 831.10
 SR 836.1
+SR 836.1
 Zweiter Satz eingefügt durch Art. 93 des BG vom 23. März 1962 über den Zivilschutz
-[AS 1962 1089]. Aufgehoben durch Ziff. II 2 des BG vom 3. Okt. 2008, mit Wirkung seit
+[AS 1962 1089]. Fassung gemäss Ziff. II 2 des BG vom 3. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 1093).
 SR 831.10
 SR 830.1
@@ -811,34 +811,36 @@ Eingefügt durch Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen T
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
-SR 831.10
 
 11
 
 834.1
-Art. 23
 
 Erwerbsersatz
 
-Aufsicht des Bundes (Art. 76 ATSG76)77
+tungskosten Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung gewährt
+werden. Artikel 69 des AHVG76 findet Anwendung.
+Art. 23
 
-1 Artikel 72 AHVG78 findet sinngemäss Anwendung.79
+Aufsicht des Bundes (Art. 76 ATSG77)78
+
+1 Artikel 72 AHVG79 findet sinngemäss Anwendung.80
 2 Die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenver-
 
-sicherung80 bestellt aus ihrer Mitte einen Ausschuss für die Erwerbsersatzordnung.
-…81 Dem Ausschuss obliegt die Begutachtung von Fragen über die Durchführung
+sicherung81 bestellt aus ihrer Mitte einen Ausschuss für die Erwerbsersatzordnung.
+…82 Dem Ausschuss obliegt die Begutachtung von Fragen über die Durchführung
 und Weiterentwicklung der Erwerbsersatzordnung zuhanden des Bundesrates. Er hat
 das Recht, dem Bundesrat von sich aus Anregungen zu unterbreiten.
 
 Dritter Abschnitt: Rechtspflege und Strafbestimmungen
-Art. 2482
+Art. 2483
 
 Besonderheiten der Rechtspflege
 
 1 Über
 
 Beschwerden gegen Verfügungen und Einsprachenentscheide kantonaler
-Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG83 das
+Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG84 das
 Versicherungsgericht am Ort der Ausgleichskasse.
 
 2 Über
@@ -846,15 +848,14 @@ Versicherungsgericht am Ort der Ausgleichskasse.
 Beschwerden von Personen im Ausland entscheidet in Abweichung von
 Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann
 vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz
-hat. Artikel 85bis Absätze 2 und 3 AHVG84 gilt sinngemäss.85
+hat. Artikel 85bis Absätze 2 und 3 AHVG85 gilt sinngemäss.86
 
 Art. 25
 
 Strafbestimmungen
 
-Die Artikel 87–91 des AHVG86 finden Anwendung auf Personen, die in einer in
+Die Artikel 87–91 des AHVG87 finden Anwendung auf Personen, die in einer in
 diesen Bestimmungen umschriebenen Weise die Vorschriften der Erwerbsersatzordnung verletzen.
-
 76
 77
 78
@@ -866,9 +867,11 @@ diesen Bestimmungen umschriebenen Weise die Vorschriften der Erwerbsersatzordnun
 84
 85
 86
+87
 
 12
 
+SR 831.10
 SR 830.1
 Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
@@ -892,42 +895,41 @@ SR 831.10
 Bundesgesetz
 
 Vierter Abschnitt: Die Finanzierung
-Art. 2687
+Art. 2688
 
 Grundsatz
 
 Die auf Grund dieses Gesetzes zu erbringenden Leistungen werden finanziert durch
 a.
 
-Zuschläge zu den Beiträgen gemäss AHVG88;
+Zuschläge zu den Beiträgen gemäss AHVG89;
 
 b.
 
 Mittel des Ausgleichsfonds der Erwerbsersatzordnung.
 
-Art. 2789
+Art. 2790
 
 Zuschläge zu den Beiträgen der Alters- und
 Hinterlassenenversicherung
 
-1 Beitragspflichtig sind die in den Artikeln 3 und 12 des AHVG90 genannten Versicherten und Arbeitgeber mit Ausnahme der freiwillig Versicherten.
+1 Beitragspflichtig sind die in den Artikeln 3 und 12 des AHVG91 genannten Versicherten und Arbeitgeber mit Ausnahme der freiwillig Versicherten.
 2 Für die Bemessung der Beiträge sind die Bestimmungen des AHVG sinngemäss
 
 anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung von
 Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen
 jedoch 0,5 Prozent nicht übersteigen. Die Nichterwerbstätigen entrichten je nach
-ihren sozialen Verhältnissen einen Beitrag, der im Minimum 1591 Franken und im
+ihren sozialen Verhältnissen einen Beitrag, der im Minimum 1592 Franken und im
 Maximum 500 Franken im Jahr nicht überschreiten darf. Die Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in gleicher Weise
 abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das
 Verhältnis zu wahren zwischen dem vorstehend erwähnten Prozentsatz und dem
 unverminderten Beitragssatz nach Artikel 8 Absatz 1 des AHVG. Dessen Artikel 9bis
-gilt sinngemäss.92
+gilt sinngemäss.93
 3 Die Beiträge werden als Zuschläge zu den Beiträgen der Alters- und Hinterlasse-
 
 nenversicherung erhoben. Die Artikel 11 und 14–16 AHVG sind sinngemäss
-anwendbar mit ihren jeweiligen Abweichungen vom ATSG93.94 95
+anwendbar mit ihren jeweiligen Abweichungen vom ATSG94.95 96
 
-87
 88
 89
 90
@@ -936,6 +938,7 @@ anwendbar mit ihren jeweiligen Abweichungen vom ATSG93.94 95
 93
 94
 95
+96
 
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
@@ -943,7 +946,7 @@ SR 831.10
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
 SR 831.10
-Heute: 14 Fr. (siehe Art. 9 der V 09 vom 26. Sept. 2008 - SR 831.108).
+Heute: 14 Fr. (siehe Art. 9 der V 09 vom 26. Sept. 2008 – SR 831.108).
 Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1393 1396; BBl 1985 I 797).
 SR 830.1
@@ -956,10 +959,9 @@ BBl 1968 I 602).
 13
 
 834.1
+Art. 2897
 
 Erwerbsersatz
-
-Art. 2896
 
 Ausgleichsfonds der Erwerbsersatzordnung
 
@@ -967,33 +969,32 @@ Unter der Bezeichnung «Ausgleichsfonds der Erwerbsersatzordnung» wird ein selb
 Leistungen gutgeschrieben oder belastet werden. Dieser Fonds soll in der Regel den
 Betrag einer halben Jahresausgabe nicht unterschreiten. Er wird durch die gleichen
 Organe verwaltet und in gleicher Weise angelegt wie der Ausgleichsfonds der
-Alters- und Hinterlassenenversicherung. Artikel 110 des AHVG97 findet Anwendung.
+Alters- und Hinterlassenenversicherung. Artikel 110 des AHVG98 findet Anwendung.
 
-Fünfter Abschnitt:98 Verhältnis zum europäischen Recht
-Art. 28a99
-1 Für die in Artikel 2 der Verordnung Nr. 1408/71100 bezeichneten Personen und in
+Fünfter Abschnitt:99 Verhältnis zum europäischen Recht
+Art. 28a100
+1 Für die in Artikel 2 der Verordnung Nr. 1408/71101 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.
+a.102 das Abkommen vom 21. Juni 1999103 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 2004104 und
+vom 27. Mai 2008105 über die Ausdehnung des Freizügigkeitsabkommens
 
-96
 97
 98
 99
-
 100
 
 101
+
 102
+
 103
+104
+105
 
 14
-
-das Abkommen vom 21. Juni 1999101 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 2004102 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
-sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72103 in ihrer
-angepassten Fassung;
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
 (AS 1976 57 62; BBl 1975 I 1193).
@@ -1011,18 +1012,23 @@ Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
 Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
 gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
 revidierten EFTA-Übereinkommens.
+Fassung gemäss Art. 3 Ziff. 8 des BB vom 13. Juni 2008 über die Genehmigung der
+Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und
+die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf
+Bulgarien und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411 2420;
+BBl 2008 2135).
 SR 0.142.112.681
 AS 2006 995
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+SR 0.142.112.681.1
 
 834.1
 
 Bundesgesetz
 
-b.104 das Übereinkommen vom 4. Januar 1960105 zur Errichtung der Europäischen
+auf die neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
+Nr. 1408/71 und Nr. 574/72106 in ihrer angepassten Fassung;
+b.107 das Übereinkommen vom 4. Januar 1960108 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
 Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
@@ -1032,39 +1038,45 @@ angepassten Fassung.
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
-Sechster Abschnitt:106 Schluss- und Übergangsbestimmungen
-Art. 29107
+Sechster Abschnitt:109 Schluss- und Übergangsbestimmungen
+Art. 29110
 
 Anwendbare Bestimmungen
 
-Die Bestimmungen des AHVG108 betreffend das Bearbeiten von Personendaten, die
+Die Bestimmungen des AHVG111 betreffend das Bearbeiten von Personendaten, die
 aufschiebende Wirkung, die Kostenübernahme und die Posttaxen sind sinngemäss
 anwendbar.
-Art. 29a109
+Art. 29a112
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzel-
 
 fall und auf schriftliches und begründetes Gesuch hin in Abweichung von Artikel 33
-ATSG110 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959111
+ATSG113 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959114
 über den Wehrpflichtersatz betrauten Behörden nach Artikel 24 des genannten
 Gesetzes bekannt gegeben werden.
-2 Im Übrigen ist Artikel 50a des AHVG112 mit seinen Abweichungen vom ATSG
+2 Im Übrigen ist Artikel 50a des AHVG115 mit seinen Abweichungen vom ATSG
 
 sinngemäss anwendbar.
 
-104
-105
 106
+
 107
 108
 109
-
 110
 111
 112
 
+113
+114
+115
+
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 SR 0.632.31
 Ursprünglich fünfter Abschn.
@@ -1084,9 +1096,9 @@ SR 831.10
 
 Erwerbsersatz
 
-Art. 30113
-Art. 31114
-Art. 32115
+Art. 30116
+Art. 31117
+Art. 32118
 Art. 33
 
 Anpassung der kantonalen Erlasse und der Kassenreglemente
@@ -1099,13 +1111,13 @@ Art. 34
 Inkrafttreten und Vollzug
 
 1 Dieses Gesetz tritt am 1. Januar 1953 in Kraft.
-2 …116
+2 …119
 3 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen
 
 Vorschriften.
 
-Schlussbestimmung der Änderung vom 20. März 1981117
-Schlussbestimmungen der Änderung vom 3. Oktober 2003118
+Schlussbestimmung der Änderung vom 20. März 1981120
+Schlussbestimmungen der Änderung vom 3. Oktober 2003121
 1. Entschädigung für Dienstleistende
 1 Die neuen Bestimmungen gelten für alle Dienstleistungen, die nach dem Inkraft-
 
@@ -1116,14 +1128,14 @@ ten dieser Änderung und endet sie erst danach, so werden ausschliesslich die ne
 Entschädigungsansätze angewendet. Massgebend ist die vom Rechnungsführer
 ausgewiesene Abrechnungsperiode.
 
-113
-114
-115
-
 116
 117
-
 118
+
+119
+120
+
+121
 
 16
 
