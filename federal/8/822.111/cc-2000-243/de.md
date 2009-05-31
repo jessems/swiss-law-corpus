@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20081201-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 1. Dezember 2008)
+vom 10. Mai 2000 (Stand am 1. Juni 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -164,7 +164,7 @@ c.
 
 Baumschulen und Obstbau, einschliesslich Stauden und Kleingehölze.
 
-2 ...6
+2 …6
 
 Art. 7
 
@@ -275,7 +275,7 @@ Art. 12
 Assistenzärzte, Erzieher und Fürsorger
 (Art. 3 Bst. e ArG)
 
-1 ...8
+1 …8
 2 Erzieher und Erzieherinnen sind Personen mit einer anerkannten pädagogischen
 
 Fachausbildung oder einer gleichwertigen Aus- und Weiterbildung.
@@ -375,7 +375,7 @@ Art. 16
 822.111
 
 Verteilung der Arbeitszeit
-(Art. 9 – 15a, 18 –21, 25 Abs. 2, 31 ArG)
+(Art. 9–15a, 18–21, 25 Abs. 2, 31 ArG)
 
 1 Die Woche im Sinne des Gesetzes (Arbeitswoche) beginnt mit dem Montag oder
 
@@ -565,7 +565,8 @@ Verkürzung der wöchentlichen Höchstarbeitszeit
 Feiertage auf einen Werktag fallen, an dem der Arbeitnehmer oder die Arbeitnehmerin üblicherweise zu arbeiten hat, wird die wöchentliche Höchstarbeitszeit anteilsmässig verkürzt.
 2 Arbeitnehmern und Arbeitnehmerinnen, die an einem den Sonntagen gleichge-
 
-stellten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für den Feiertag gewährt wird.
+stellten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der
+wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für den Feiertag gewährt wird.
 Art. 24
 
 Ausgleich ausfallender Arbeitszeit
@@ -1172,7 +1173,8 @@ Das Gesuch um eine Arbeitszeitbewilligung ist schriftlich einzureichen und hat f
 
 a.
 
-die Bezeichnung des Betriebes oder der Betriebsteile, für welche um die Bewilligung nachgesucht wird;
+die Bezeichnung des Betriebes oder der Betriebsteile, für welche um die
+Bewilligung nachgesucht wird;
 
 b.
 
@@ -1186,9 +1188,7 @@ Verordnung 1 zum Arbeitsgesetz
 c.
 
 den vorgesehenen Stundenplan, mit Einschluss der Ruhezeit und Pausen
-sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen
-Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen
-verwiesen werden;
+sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen verwiesen werden;
 
 d.
 
@@ -1406,7 +1406,7 @@ Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- oder Betreuungspflichten nach
 
 Arbeitnehmerschutz
 
-4. Kapitel:10 ...
+4. Kapitel:10 …
 Art. 47-59
 
 5. Kapitel: Sonderschutz von Frauen
@@ -1877,20 +1877,20 @@ i.
 
 Es vollzieht das Gesetz und seine Verordnungen in den Betrieben und Verwaltungen des Bundes.
 
-j.
-
-Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
-Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
-
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
 
 Verordnung 1 zum Arbeitsgesetz
 
+j.
+
 822.111
 
+Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
+Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
 Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199716
 durch.
+
 2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das Bundesamt Zutritt zu
 
 allen Betrieben.
@@ -1936,8 +1936,7 @@ Massnahmen der Oberaufsicht
 (Art. 42 ArG)
 
 Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
-widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
-zur Herbeiführung des gesetzmässigen Zustandes.
+widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechts-
 
 16
 17
@@ -1954,6 +1953,9 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 822.111
 
 Arbeitnehmerschutz
+
+güterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
+zur Herbeiführung des gesetzmässigen Zustandes.
 
 2. Abschnitt: Kantone
 Art. 79
@@ -2023,6 +2025,10 @@ b.
 die nach Artikel 20a Absatz 1 des Gesetzes den Sonntagen gleichgestellten
 Feiertage;
 
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 c.
 
 die gestützt auf das Gesetz erlassenen kantonalen Vollzugserlasse wie jede
@@ -2031,10 +2037,6 @@ die gestützt auf das Gesetz erlassenen kantonalen Vollzugserlasse wie jede
 d.
 
 Entscheide über Verwaltungsmassnahmen, Strafurteile und Einstellungsbeschlüsse in vollständiger und begründeter Ausfertigung.
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 2 Die Kantone liefern dem Bundesamt jährlich die für die Berichterstattung an das
 
@@ -2151,142 +2153,133 @@ Verordnung 1 zum Arbeitsgesetz
 822.111
 
 2. Abschnitt: Informations- und Dokumentationssysteme
-Art. 85
+Art. 8520
 
-Betriebsregister
-(Art. 44b ArG)
+Informations- und Dokumentationssystem des Bundes
+(Art. 44b ArG, Art. 96 UVG))
 
-1 Das Bundesamt führt für die Erfüllung seiner gesetzlichen Aufgaben ein Betriebs-
+1 Das Bundesamt führt im Rahmen seiner Aufsichts- und Vollzugstätigkeiten ein
 
-register (BR) für:
+automatisiertes Informations- und Dokumentationssystem für:
 a.
 
-industrielle Betriebe nach Artikel 5 des Gesetzes;
+die Arbeitszeitbewilligungen;
 
 b.
 
-Betriebe mit Dauerarbeitszeitbewilligungen;
+die Plangenehmigungsverfahren nach Artikel 7 Absatz 4 des Gesetzes;
 
 c.
 
-Betriebe, die im Rahmen des Vollzugs und der Oberaufsicht besucht werden;
+die arbeitsrechtliche Datenbank, die allgemeine Informationen zum öffentlichen und privaten Arbeitsrecht enthält;
 
 d.
-
-Betriebe, die der Plangenehmigungspflicht nach Artikel 7 Absatz 4 des
-Gesetzes unterstehen.
-
-2 Das Betriebsregister enthält folgende Daten:
-
-a.
-
-Name und Adresse des Betriebes und des Arbeitgebers;
-
-b.
-
-Anzahl der Arbeitnehmer und Arbeitnehmerinnen im Zeitpunkt der Unterstellung nach Artikel 5 Absatz 2 Buchstabe a des Gesetzes;
-
-c.
-
-sprechende Identifikationsnummern (BR-Nummern);
-
-d.
-
-die Art der wirtschaftlichen Tätigkeit;
-
-e.
-
-die besonderen Gefahren nach Artikel 5 Absatz 2 Buchstabe c des Gesetzes;
-
-f.
-
-Datum der Aufnahme in das BR sowie der Löschung des Eintrages;
-
-g.
-
-Protokolle über Betriebsbesuche;
-
-h.
-
-Pläne, Planbeschreibungen, Plangenehmigungen, Betriebsbewilligungen,
-Risikobeurteilungen, Gutachten, Verfügungen, Anzeigen und Strafurteile;
-
-i.
-
-den Grund des Eintrages.
-
-3 Die kantonale Behörde führt für alle Betriebe des Gesetzes ein kantonales BR,
-
-soweit es zur Aufgabenerfüllung notwendig ist. Das kantonale BR enthält die in
-Absatz 2 genannten Daten.
-Art. 86
-
-Automatisiertes Informations- und Dokumentationssystem
-(Art. 44b ArG, Art. 97a UVG)
-
-1 Für die Bearbeitung und Verwaltung der Aufsichts- und Vollzugstätigkeiten richtet
-
-das Bundesamt ein automatisiertes Informations- und Dokumentationssystem ein
-für:
-a.
-
-das Betriebsregister;
-
-b.
-
-die Unterstellung industrieller Betriebe;
-
-c.
-
-das Plangenehmigungs- und Betriebsbewilligungsverfahren;
-
-d.
-
-Arbeits- und Ruhezeitbewilligungen;
-
-e.
-
-die arbeitsrechtliche Datenbank (Auskünfte und Kartothek);
-33
-
-822.111
-f.
-
-Arbeitnehmerschutz
 
 die Vollzugsdatenbank der Eidgenössischen Koordinationskommission für
-Arbeitssicherheit;
+Arbeitssicherheit (EKAS), die Daten aus der Inspektionstätigkeit der Durchführungsorgane des Gesetzes und des UVG enthält;
 
-g.
+e.
 
-Betriebsbesuche;
+die Betriebsbesuche;
 
-h.
+f.
 
 die Adressverwaltung.
 
-2 Für nicht besonders schützenswerte Daten nach Absatz 1 Buchstaben a, b, c, f und
+2 Das System enthält zu jedem Betrieb:
 
-g kann eine Verknüpfung mit anderen automatisierten Informations- und Dokumentationssystemen der Vollzugs- und Aufsichtsbehörden des Arbeits- und Unfallversicherungsgesetzes für den gegenseitigen Informations- und Datenaustausch
-mittels Abrufverfahren eingerichtet werden.
-Art. 87
+a.
+
+den Namen, die Adresse und die Identifikationsnummer;
+
+b.
+
+den Status (industriell oder nicht industriell);
+
+c.
+
+die Art der wirtschaftlichen Tätigkeit;
+
+d.
+
+das Datum der Aufnahme in das System sowie das Datum der Löschung.
+
+3 Das System kann außerdem enthalten:
+
+a.
+
+Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen
+im Rahmen der Verfahren nach Artikel 7 Absatz 4 des Gesetzes;
+
+b.
+
+Protokolle über Betriebsbesuche;
+
+c.
+
+den Grund des Eintrags;
+
+d.
+
+Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
+
+Art. 8621
+
+Informations- und Dokumentationssysteme der Kantone
+(Art. 44b ArG)
+
+1 Die kantonale Behörde führt im Rahmen ihrer Aufsichts- und Vollzugstätigkeiten
+
+ein Informations- und Dokumentationssystem für industrielle Betriebe.
+
+20
+21
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
+
+33
+
+822.111
+
+Arbeitnehmerschutz
+
+2 Das System enthält zu jedem industriellen Betrieb:
+
+a.
+
+die Daten nach Artikel 85 Absatz 2;
+
+b.
+
+die Angabe, nach welchem Buchstaben von Artikel 5 Absatz 2 des Gesetzes
+der Betrieb unterstellt wurde;
+
+c.
+
+Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
+
+Art. 8722
 
 Datenaustausch und -sicherheit
-(Art. 44 Abs. 2 und 44b ArG)
+Art. 44 Abs. 2, 44a und 44b ArG)
 
-1 Die Kantone und der Bund tauschen ihre Daten gegenseitig aus, soweit es für die
+1 Die Behörden des Bundes und der Kantone, die für den Vollzug des Gesetzes oder
 
-Erfüllung des gesetzlichen Auftrages nötig ist.
-2 Kantone, die am automatisierten Informations- und Dokumentationssystem betei-
+des UVG zuständig sind, tauschen ihre Daten gegenseitig aus, soweit es für die
+Erfüllung ihrer Aufgaben nötig ist. Die kantonale Behörde teilt dem Bundesamt
+insbesondere die Daten nach Artikel 86 Absatz 2 Buchstaben a und b umgehend mit.
+2 Die Behörden des Bundes und der Kantone können ihre automatisierten Informa-
 
-ligt sind, können uneingeschränkt in nicht besonders schützenswerte Personendaten
-Einsicht nehmen. Das Gleiche gilt umgekehrt für das Bundesamt.
-3 Der Zugriff auf besonders schützenswerte Personendaten muss im Rahmen der
+tions- und Dokumentationssysteme verknüpfen.
+3 Sie
 
-gegenseitigen Rechtshilfe begründet werden.
-4 Das Bundesamt und die Kantone haben die erforderlichen Massnahmen zu ergrei-
+gewähren einander, wo eine solche Verknüpfung besteht, den Zugriff im
+Abrufverfahren auf alle nicht besonders schützenswerten Personendaten.
 
-fen, damit nicht unbefugte Dritte auf die Daten zugreifen können.
+4 Das Bundesamt und die Kantone ergreifen die erforderlichen Massnahmen, damit
+
+unbefugte Dritte nicht auf die Daten zugreifen können.
 Art. 88
 
 Eingabe, Mutation und Archivierung von Daten
@@ -2315,7 +2308,11 @@ Strafbestimmung
 Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht
 richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 
+22
+
 34
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
 
 Verordnung 1 zum Arbeitsgesetz
 
@@ -2324,7 +2321,7 @@ Verordnung 1 zum Arbeitsgesetz
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196620 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196623 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2333,20 +2330,20 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 9321
+Art. 9324
 
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
 
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200022 über
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200025 über
 die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
 Personendaten in Kraft.
 
-20
-21
-22
+23
+24
+25
 
 [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
@@ -2414,7 +2411,8 @@ Nacht- und Sonntagsarbeit für Brenn- und Trockenverfahren.
 Nachtarbeit für
 –
 
-die Bedienung von Elektroschmelzöfen, Vorwärmeöfen sowie der damit unmittelbar im Zusammenhang stehenden Anlagen;
+die Bedienung von Elektroschmelzöfen, Vorwärmeöfen sowie der damit
+unmittelbar im Zusammenhang stehenden Anlagen;
 
 –
 
