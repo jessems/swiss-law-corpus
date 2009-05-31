@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Loi sur le libre passage, LFLP)"
 short: "LFLP"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20080801-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.42
 
 (Loi sur le libre passage, LFLP)
-du 17 décembre 1993 (Etat le 1er août 2008)
+du 17 décembre 1993 (Etat le 1er juin 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34quater et 64 de la constitution1,2
@@ -219,10 +219,10 @@ Art. 8
 
 Décompte et information
 
-1 En cas de libre passage, l’institution de prévoyance doit établir à l’assuré un dé-
+1 En cas de libre passage, l’institution de prévoyance doit établir à l’assuré un
 
-compte de la prestation de sortie. Ce décompte doit comprendre les indications sur le
-calcul de la prestation de sortie, et mentionner le montant minimum (art. 17) et le
+décompte de la prestation de sortie. Ce décompte doit comprendre les indications sur
+le calcul de la prestation de sortie, et mentionner le montant minimum (art. 17) et le
 montant de l’avoir de vieillesse (art. 15 LPP13).
 2 L’institution de prévoyance doit indiquer à l’assuré toutes les possibilités législa-
 
@@ -494,7 +494,7 @@ Les institutions de prévoyance des corporations de droit public qui s’écarte
 le consentement de l’autorité de surveillance, du principe de l’établissement du bilan
 en caisse fermée ne sont pas autorisées à prendre en compte le découvert technique
 dans le calcul des prestations de sortie. Les autres institutions de prévoyance ne peuvent déduire ce découvert technique que lors d’une liquidation, partielle ou totale
-(art. 23, al. 3).
+(art. 23, al. 323).
 
 Section 5
 
@@ -523,14 +523,14 @@ pour autant que l’assuré change de caisse de prévoyance ou de plan de prévo
 2 Si le règlement prévoit une réglementation au moins aussi favorable pour l’assuré,
 
 il est possible de renoncer à établir un décompte.
-Art. 2223
+Art. 2224
 
 Divorce
 a. Principe
 
 1 En cas de divorce, les prestations de sortie acquises durant le mariage sont parta-
 
-gées conformément aux art. 122, 123, 141 et 142 du code civil24; les art. 3 à 5
+gées conformément aux art. 122, 123, 141 et 142 du code civil25; les art. 3 à 5
 s’appliquent par analogie au montant à transférer.
 2 Pour chaque conjoint, la prestation de sortie à partager correspond à la différence
 
@@ -542,9 +542,11 @@ divorce. Les paiements en espèces effectués durant le mariage ne sont pas pris
 compte.
 23
 24
+25
 
 8
 
+L’al. 3 est abrogé. Voir actuellement l’art. 23, al. 2.
 Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
 RS 210
@@ -558,7 +560,7 @@ Loi sur le libre passage
 au moyen de biens qui, dans le régime matrimonial de la participation aux acquêts,
 entreraient de par la loi dans les biens propres (art. 198 CC) doivent être déduits, y
 compris les intérêts, de la prestation de sortie à partager.
-Art. 22a25
+Art. 22a26
 
 b. Mariage antérieur au 1er janvier 1995
 
@@ -600,7 +602,7 @@ mariés et ont cotisé.
 
 1er janvier 1995.
 
-25
+26
 
 Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
@@ -608,7 +610,7 @@ Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis
 9
 
 831.42
-Art. 22b26
+Art. 22b27
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
@@ -616,39 +618,38 @@ c. Indemnisation
 
 1 Lorsqu’une indemnité équitable est versée à l’un des époux en vertu de l’art. 124
 
-du code civil27, le jugement de divorce peut prescrire qu’une partie de la prestation
+du code civil28, le jugement de divorce peut prescrire qu’une partie de la prestation
 de sortie sera imputée sur l’indemnité équitable.
 2 Le juge notifie d’office à l’institution de prévoyance le montant à transférer et lui
 
 fournit les indications nécessaires au maintien de la prévoyance; pour le transfert, les
 art. 3 à 5 sont applicables par analogie.
-Art. 22c28
+Art. 22c29
 
 d. Rachat
 
 En cas de divorce, l’institution de prévoyance doit accorder au conjoint débiteur la
-possibilité de racheter la prestation de sortie transférée. Les dispositions sur
-l’affiliation à une nouvelle institution de prévoyance sont applicables.
-Art. 22d29
+possibilité de racheter la prestation de sortie transférée. Les dispositions sur l’affiliation à une nouvelle institution de prévoyance sont applicables.
+Art. 22d30
 
 Partenariat enregistré
 
 Les dispositions applicables en cas de divorce s’appliquent par analogie à la dissolution judiciaire d’un partenariat enregistré.
-Art. 2330
+Art. 2331
 
 Liquidation partielle ou totale
 
 1 En cas de liquidation partielle ou totale de l’institution de prévoyance, un droit
 
 individuel ou collectif à des fonds libres s’ajoute au droit à la prestation de sortie.
-2 La liquidation partielle ou totale est régie par les art. 53b à 53d LPP31.
+2 La liquidation partielle ou totale est régie par les art. 53b à 53d LPP32.
 
-26
 27
 28
 29
 30
 31
+32
 
 10
 
@@ -668,30 +669,30 @@ Loi sur le libre passage
 831.42
 
 Section 6
-Information de l’assuré et documentation en vue d’un divorce32
+Information de l’assuré et documentation en vue d’un divorce33
 Art. 24
 1 L’institution de prévoyance renseigne l’assuré chaque année sur la prestation de
 
-sortie réglementaire selon l’art. 2.33
+sortie réglementaire selon l’art. 2.34
 2 L’institution de prévoyance doit renseigner l’assuré qui se marie ou qui conclut un
 
 partenariat enregistré sur sa prestation de libre passage à la date de la conclusion du
-mariage ou de l’enregistrement du partenariat.34 Elle est tenue de conserver cette
+mariage ou de l’enregistrement du partenariat.35 Elle est tenue de conserver cette
 donnée et de la transmettre à toute nouvelle institution de prévoyance ou à une
-éventuelle institution de libre passage en cas de sortie de l’assuré.35
+éventuelle institution de libre passage en cas de sortie de l’assuré.36
 3 En cas de divorce ou de dissolution judiciaire du partenariat enregistré, l’institution
 de prévoyance est tenue de renseigner, sur demande, l’assuré ou le juge sur les
-montants des avoirs déterminants pour le calcul de la prestation de sortie à partager.36
+montants des avoirs déterminants pour le calcul de la prestation de sortie à partager.37
 
-Section 6a37 Obligation d’annoncer, Centrale du 2e pilier
-Art. 24a38
+Section 6a38 Obligation d’annoncer, Centrale du 2e pilier
+Art. 24a39
 
 Avoirs oubliés
 
 Les institutions de prévoyance et les institutions qui gèrent des comptes ou des polices de libre passage annoncent à la Centrale du 2e pilier les avoirs auxquels ont droit
-les personnes qui ont atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP39, mais
+les personnes qui ont atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP40, mais
 pour lesquels aucun droit n’a encore été exercé (avoirs oubliés).
-Art. 24b40
+Art. 24b41
 
 Obligation d’annoncer
 
@@ -699,16 +700,16 @@ Obligation d’annoncer
 
 de libre passage doivent maintenir un contact périodique avec leurs assurés.
 
-32
 33
 34
 35
 36
-
 37
+
 38
 39
 40
+41
 
 Nouvelle teneur du tit. selon le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur
 depuis le 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
@@ -821,39 +822,38 @@ Art. 24f
 Conservation des données
 
 La Centrale du 2e pilier conserve les données. Cette obligation s’éteint dix ans après
-que l’assuré a atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP41.
+que l’assuré a atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP42.
 
-Section 6b42
+Section 6b43
 Prescription des droits et conservation des pièces
 Art. 24g
-L’art. 41 LPP43 s’applique par analogie à la prescription des droits et à la conservation des pièces.
+L’art. 41 LPP44 s’applique par analogie à la prescription des droits et à la conservation des pièces.
 
 Section 7
 
-Applicabilité de la LPP44
+Applicabilité de la LPP45
 
-Art. 2545
+Art. 2546
 
 Principe
 
-Les dispositions de la LPP46 sur l’utilisation systématique du numéro d’assuré AVS,
+Les dispositions de la LPP47 sur l’utilisation systématique du numéro d’assuré AVS,
 le contentieux, le traitement et la communication de données personnelles, la consultation du dossier, l’obligation de garder le secret et l’entraide administrative sont
 applicables par analogie.
-Art. 25a47
+Art. 25a48
 
 Procédure en cas de divorce
 
 1 En cas de désaccord des conjoints sur la prestation de sortie à partager en cas de
 
-divorce (art. 122 et 123 CC48), le juge du lieu du divorce compétent au sens de
-l’art. 73, al. 1, LPP49 doit, après que l’affaire lui a été transmise (art. 142 CC), exécuter d’office le partage sur la base de la clé de répartition déterminée par le juge du
+divorce (art. 122 et 123 CC49), le juge du lieu du divorce compétent au sens de
+l’art. 73, al. 1, LPP50 doit, après que l’affaire lui a été transmise (art. 142 CC), exécuter d’office le partage sur la base de la clé de répartition déterminée par le juge du
 divorce.
 2 Les conjoints et les institutions de prévoyance professionnelle ont qualité de partie
 
 dans cette procédure. Le juge leur impartit un délai raisonnable pour déposer leurs
 conclusions.
 
-41
 42
 43
 44
@@ -862,6 +862,7 @@ conclusions.
 47
 48
 49
+50
 
 RS 831.40
 Introduite par le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur
@@ -883,7 +884,7 @@ RS 831.40
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Section 850
+Section 851
 
 Relations avec le droit européen
 
@@ -899,9 +900,10 @@ de l’un des Etats de la Communauté européenne, de même que pour les réfugi
 les apatrides qui résident en Suisse ou dans un Etat de la Communauté européenne,
 ainsi que pour les membres de la famille de ces personnes, les dispositions de
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part,
-la Communauté européenne et ses Etats membres sur la libre circulation des personnes (accord sur la libre circulation des personnes)51 dans la version du protocole du
-26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux Etats membres de la CE52 relatives à la coordination des régimes
-de sécurité sociale sont applicables aux prestations comprises dans le champ d’application de la présente loi.53
+la Communauté européenne et ses Etats membres sur la libre circulation des personnes (accord sur la libre circulation des personnes)52 dans la version des protocoles du
+26 octobre 200453 et du 27 mai 200854 relatifs à l’extension de l’accord sur la libre
+circulation des personnes aux nouveaux Etats membres de la CE relatives à la coordination des régimes de sécurité sociale sont applicables aux prestations comprises
+dans le champ d’application de la présente loi.55
 2 Pour les travailleurs salariés et les indépendants qui sont ou qui ont été soumis à la
 
 législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du
@@ -910,20 +912,22 @@ de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou a
 en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi
 que pour les membres de la famille de ces personnes, les dispositions de l’accord du
 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association
-européenne de libre-échange54 (ci-après: la convention AELE révisée) relatives à la
+européenne de libre-échange56 (ci-après: la convention AELE révisée) relatives à la
 coordination des régimes de sécurité sociale sont applicables aux prestations comprises dans le champ d’application de la présente loi.
 3 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
-Etats auxquels s’applique l’accord cité à l’al. 1.55
-50
+Etats auxquels s’applique l’accord cité à l’al. 1.57
 
 51
+
 52
 53
-
 54
 55
+
+56
+57
 
 14
 
@@ -934,19 +938,15 @@ des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. 3 de l�
 (RO 2004 1677 1700; FF 2000 2495).
 RS 0.142.112.681
 RO 2006 995
-Nouvelle teneur selon l’art. 2 ch. 10 de l’AF du 17 déc. 2004 portant approbation et mise
-en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
-nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
-1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+RS 0.142.112.681.1
+Nouvelle teneur selon l’art. 3 ch. 5 de l’AF du 13 juin 2008 (reconduction et extension de
+l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
 RS 0.632.31
-Introduit par l’art. 2 ch. 10 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
-du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et
-ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats
-membres de la CE et portant approbation de la révision des mesures d’accompagnement
-concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006
-(RO 2006 979 994; FF 2004 5523 6187).
+Introduit par l’art. 2 ch. 10 de l’AF du 17 déc. 2004 (extension de l’ac. sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
+d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979 994;
+FF 2004 5523 6187).
 
 Loi sur le libre passage
 
@@ -959,11 +959,11 @@ Egalité de traitement
 1 Les personnes qui résident en Suisse ou dans l’un des Etats membres de la Com-
 
 munauté européenne et qui sont visées par l’art. 25b, al. 1, ont, pour autant que
-l’accord sur la libre circulation des personnes56 n’en dispose pas autrement, les
+l’accord sur la libre circulation des personnes58 n’en dispose pas autrement, les
 mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 2 Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et
 
-qui sont visées par l’art. 25b, al. 2, ont, pour autant que la convention AELE révisée57 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+qui sont visées par l’art. 25b, al. 2, ont, pour autant que la convention AELE révisée59 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 Art. 25d
 
 Interdiction des clauses de résidence
@@ -971,12 +971,12 @@ Interdiction des clauses de résidence
 Le droit aux prestations en espèces fondé sur la présente loi ne peut:
 a.
 
-dans la mesure où l’accord sur la libre circulation des personnes58 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au
+dans la mesure où l’accord sur la libre circulation des personnes60 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au
 motif que l’ayant droit réside dans un Etat membre de la Communauté européenne;
 
 b.
 
-dans la mesure où la convention AELE révisée59 n’en dispose pas autrement,
+dans la mesure où la convention AELE révisée61 n’en dispose pas autrement,
 être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit
 réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
 
@@ -993,14 +993,14 @@ de la CE, en Islande, en Norvège et au Liechtenstein
 
 1 L’assuré ne peut exiger le paiement en espèces de l’avoir de vieillesse visé à
 
-l’art. 5, al. 1, let a, qu’il a acquis selon l’art. 15 LPP60, au moment de sa sortie de
+l’art. 5, al. 1, let a, qu’il a acquis selon l’art. 15 LPP62, au moment de sa sortie de
 l’institution de prévoyance:
 
-56
-57
 58
 59
 60
+61
+62
 
 a.
 
@@ -1030,12 +1030,12 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 
 2 L’al. 1, let. a, entre en vigueur cinq ans après la date de l’entrée en vigueur de
 
-l’accord sur la libre circulation des personnes61.
+l’accord sur la libre circulation des personnes63.
 3 L’al. 1, let. b, entre en vigueur cinq ans après la date de l’entrée en vigueur de la
 
-convention AELE révisée62.
+convention AELE révisée64.
 
-Section 963
+Section 965
 
 Dispositions finales
 
@@ -1053,7 +1053,7 @@ déterminée en fonction des taux d’intérêt technique réellement appliqués
 3 Le Conseil fédéral fixe le taux d’intérêt applicable aux prestations de sortie et de
 libre passage acquises au moment de la conclusion du mariage et aux versements
 uniques qui doivent porter intérêt pour le calcul des prestations de sortie à partager
-conformément à l’art. 22.64
+conformément à l’art. 22.66
 
 Art. 27
 
@@ -1062,7 +1062,7 @@ Dispositions transitoires
 1 Les prestations d’entrée et de sortie sont déterminées selon le droit en vigueur au
 
 moment de l’entrée dans une institution de prévoyance ou de la sortie d’une institution.
-2 et 3 ...65
+2 et 3 …67
 
 Art. 28
 
@@ -1071,14 +1071,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199566
+Date de l’entrée en vigueur: 1er janvier 199568
 
-61
-62
 63
 64
 65
 66
+67
+68
 
 16
 
@@ -1095,25 +1095,25 @@ Loi sur le libre passage
 
 831.42
 
-Dispositions finales de la modification du 18 décembre 199867
+Dispositions finales de la modification du 18 décembre 199869
 Les art. 24a et 24b s’appliquent également aux institutions qui gèrent des avoirs de
 prévoyance ou de libre passage générés avant l’entrée en vigueur de la présente
-modification de la loi du 17 décembre 199368 sur le libre passage.
+modification de la loi du 17 décembre 199370 sur le libre passage.
 
-Dispositions finales de la modification du 14 décembre 200169
+Dispositions finales de la modification du 14 décembre 200171
 1 L’art. 5a, let. a et b, ch. 1, entre en vigueur cinq ans après l’entrée en vigueur de
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part,
-la Communauté européenne et ses Etats membres sur la libre circulation des personnes70.
+la Communauté européenne et ses Etats membres sur la libre circulation des personnes72.
 2 L’art. 5a, let. a et b, ch. 2, entre en vigueur cinq ans après l’entrée en vigueur de
 
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange71.
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange73.
 
-67
-68
 69
 70
 71
+72
+73
 
 RO 1999 1384; FF 1998 4873
 RS 831.42
@@ -1130,27 +1130,27 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 Annexe
 
 Modifications du droit en vigueur
-1. Le code civil72 est modifié comme suit:
-Art. 89bis, al. 473
-...
+1. Le code civil74 est modifié comme suit:
+Art. 89bis, al. 475
+…
 
-2. Le code des obligations74 est modifié comme suit:
+2. Le code des obligations76 est modifié comme suit:
 Art. 331, titre marginal, al. 1, 3 (ne concernent que le texte allemand) et 4
-...
+…
 Art. 331a
-...
+…
 Art. 331b
-...
+…
 Art. 331c
-...
+…
 Art. 361, al. 1
-...
+…
 Art. 362, al. 1
-...
+…
 
-72
-73
 74
+75
+76
 
 18
 
@@ -1163,34 +1163,34 @@ Loi sur le libre passage
 831.42
 
 3. La loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité75 est modifiée comme suit:
-Art. 5, al. 2, deuxième phrase76
-...
+vieillesse, survivants et invalidité77 est modifiée comme suit:
+Art. 5, al. 2, deuxième phrase78
+…
 Art. 10, al. 3, première phrase
-...
-Art. 15, al. 1, let. b77
-...
+…
+Art. 15, al. 1, let. b79
+…
 Art. 27
-...
+…
 Art. 28 à 30
 Abrogés
-Art. 5678, al. 1, let. c et d
-...
-Art. 59, al. 279
-...
+Art. 5680, al. 1, let. c et d
+…
+Art. 59, al. 281
+…
 Art. 60, al. 5
-...
-Art. 70, al. 380
-...
-Art. 72, al. 381
-...
-75
-76
+…
+Art. 70, al. 382
+…
+Art. 72, al. 383
+…
 77
 78
 79
 80
 81
+82
+83
 
 RS 831.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 Cette disposition a actuellement une nouvelle teneur.
