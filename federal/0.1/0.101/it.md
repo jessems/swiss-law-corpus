@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)"
 short: "CEDU"
 lang: "it"
-version: "2006-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20060614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20060614-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974
 Entrata in vigore per la Svizzera il 28 novembre 1974
 Emendata dal protocollo n. 11 dell’11 maggio 19943
 
-(Stato 22 agosto 2006)
+(Stato 1° giugno 2009)
 
 I Governi firmatari, Membri del Consiglio dell’Europa,
 considerata la Dichiarazione Universale dei Diritti dell’uomo, proclamata dall’Assemblea delle Nazioni Unite il 10 dicembre 1948;
@@ -46,7 +46,7 @@ i diritti e le libertà definiti al titolo primo della presente Convenzione.
 RU 1974 2151; FF 1974 I 1008
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta. Il testo originale inglese può essere ottenuto presso l'Ufficio federale
+presente Raccolta. Il testo originale inglese può essere ottenuto presso l’Ufficio federale
 delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 (RU 1975 614).
 2
@@ -413,7 +413,7 @@ Revoca
 Nessun giudice può essere revocato dall’incarico se non quando gli altri giudici
 decidono, a maggioranza dei due terzi, che lo stesso non soddisfa più le condizioni
 richieste.
-Art. 25
+Art. 254
 
 Cancelleria e referendari
 
@@ -444,7 +444,7 @@ e)
 
 elegge il cancelliere e uno o più vice-cancellieri.
 
-Art. 27
+Art. 275
 
 Comitati, sezioni e sezione allargata
 
@@ -452,19 +452,31 @@ Comitati, sezioni e sezione allargata
 giudici, in sezioni composte da sette giudici ed in una sezione allargata composta da
 diciassette giudici. Le sezioni della Corte istituiscono i comitati per un periodo di
 tempo determinato.
-2. Il giudice eletto a titolo di uno Stato parte alla procedura è membro di diritto della
-sezione e della sezione allargata; in caso di assenza di detto giudice o se è impossibilitato a sedere, tale Stato parte designa una persona che siede in qualità di giudice.
-3. Fanno parte della sezione allargata anche il presidente della Corte, i vice-presidenti, i presidenti delle sezioni ed altri giudici designati conformemente al regolamento della Corte. Quando viene rimessa alla sezione allargata una questione in
-virtù dell’articolo 43, nessun giudice della sezione che ha emesso il giudizio può
+
+4
+
+5
+
 8
+
+Vedi anche la modifica provvisoria giusta il Prot. n. 14 del 13 mag. 2004, in vigore dal
+1° giu. 2009 (RS 0.101.094). Una lista delle parti contraenti che hanno accettato
+l'applicazione provvisoria é visibile al sito Internet http://conventions.coe.int .
+Vedi anche la modifica provvisoria giusta il Prot. n. 14 del 13 mag. 2004, in vigore dal
+1° giu. 2009 (RS 0.101.094). Una lista delle parti contraenti che hanno accettato
+l'applicazione provvisoria é visibile al sito Internet http://conventions.coe.int .
 
 0.101
 
 Convenzione
 
+2. Il giudice eletto a titolo di uno Stato parte alla procedura è membro di diritto della
+sezione e della sezione allargata; in caso di assenza di detto giudice o se è impossibilitato a sedere, tale Stato parte designa una persona che siede in qualità di giudice.
+3. Fanno parte della sezione allargata anche il presidente della Corte, i vice-presidenti, i presidenti delle sezioni ed altri giudici designati conformemente al regolamento della Corte. Quando viene rimessa alla sezione allargata una questione in
+virtù dell’articolo 43, nessun giudice della sezione che ha emesso il giudizio può
 sedere, ad eccezione del presidente della sezione e del giudice che abbia partecipato
 al giudizio a titolo dello Stato parte interessato.
-Art. 28
+Art. 286
 
 Dichiarazione di irricevibilità da parte dei comitati
 
@@ -494,6 +506,9 @@ Art. 31
 Poteri della sezione allargata
 
 La sezione allargata:
+
+6
+
 a)
 
 si pronuncia sui ricorsi presentati in virtù dell’articolo 33 o dell’articolo 34
@@ -504,7 +519,16 @@ b)
 
 esamina le richieste di parere presentate in virtù dell’articolo 47.
 
+Vedi anche la modifica provvisoria giusta il Prot. n. 14 del 13 mag. 2004, in vigore dal
+1° giu. 2009 (RS 0.101.094). Una lista delle parti contraenti che hanno accettato
+l'applicazione provvisoria é visibile al sito Internet http://conventions.coe.int .
+
+9
+
+0.101
 Art. 32
+
+Diritti dell'uomo e libertà fondamentali
 
 Competenza della Corte
 
@@ -512,13 +536,7 @@ Competenza della Corte
 sottoposte nei termini previsti dagli articoli 33, 34 e 47.
 2. In caso di contestazione sulla competenza della Corte, la decisione sul punto
 spetta alla Corte.
-
-9
-
-0.101
 Art. 33
-
-Diritti dell'uomo e libertà fondamentali
 
 Cause interstatali
 
@@ -561,6 +579,13 @@ Intervento di terzi
 1. Per tutte le cause rimesse ad una sezione o alla sezione allargata, un’Alta Parte
 contraente il cui cittadino sia un ricorrente ha il diritto di presentare osservazioni
 scritte e di prendere parte alle udienze.
+
+10
+
+0.101
+
+Convenzione
+
 2. Nell’interesse di una buona amministrazione della giustizia, il presidente della
 Corte può invitare un’Alta Parte contraente che non è parte o ogni altra persona interessata che non sia il ricorrente a presentare osservazioni scritte o a prendere parte alle
 udienze.
@@ -570,13 +595,6 @@ Cancellazione dei ricorsi dal ruolo
 
 1. In qualsiasi momento della procedura, la Corte può decidere di cancellare un
 ricorso dal ruolo qualora le circostanze portino alla conclusione che:
-
-10
-
-0.101
-
-Convenzione
-
 a)
 
 il ricorrente non intenda più mantenerlo; o
@@ -622,7 +640,13 @@ Udienze pubbliche ed accesso ai documenti
 
 1. Le udienze sono pubbliche, a meno che la Corte non decida diversamente in circostanze eccezionali.
 2. I documenti depositati in archivio sono accessibili al pubblico a meno che il presidente della Corte non decida diversamente.
+
+11
+
+0.101
 Art. 41
+
+Diritti dell'uomo e libertà fondamentali
 
 Equa soddisfazione
 
@@ -635,13 +659,7 @@ Sentenze delle sezioni
 
 Le sentenze delle sezioni divengono definitive conformemente alle disposizioni
 dell’articolo 44 paragrafo 2.
-
-11
-
-0.101
 Art. 43
-
-Diritti dell'uomo e libertà fondamentali
 
 Rinvio alla sezione allargata
 
@@ -682,6 +700,13 @@ Motivazione delle sentenze e delle decisioni
 sono motivate.
 2. Se una sentenza non esprime, nella sua totalità o in parte, l’opinione unanime dei
 giudici, ogni giudice ha il diritto di allegare la sua opinione separata.
+
+12
+
+0.101
+
+Convenzione
+
 Art. 46
 
 Forza vincolante ed esecuzione delle sentenze
@@ -700,12 +725,6 @@ giuridiche concernenti l’interpretazione della Convenzione e dei suoi Protocol
 dei diritti e delle libertà di cui al titolo I della Convenzione e dei suoi Protocolli, né
 altre questioni che la Corte o il Comitato dei Ministri potrebbero dover esaminare a
 seguito dell’introduzione di un ricorso previsto dalla Convenzione.
-12
-
-0.101
-
-Convenzione
-
 3. Le decisioni del Comitato dei Ministri di richiedere un parere della Corte sono
 prese a maggioranza dei voti dei rappresentanti aventi diritto a sedere nel Comitato.
 Art. 48
@@ -730,8 +749,18 @@ Art. 51
 
 Privilegi e immunità dei giudici
 
-I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa4 e dagli accordi
+I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa7 e dagli accordi
 conclusi in virtù di detto articolo.
+
+7
+
+RS 0.192.030
+
+13
+
+0.101
+
+Diritti dell'uomo e libertà fondamentali
 
 Titolo III: Disposizioni diverse
 Art. 52
@@ -753,19 +782,8 @@ Art. 54
 
 Poteri del Comitato dei Ministri
 
-Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.5
-4
-5
-
-RS 0.192.030
-RS 0.192.030
-
-13
-
-0.101
+Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.8
 Art. 55
-
-Diritti dell'uomo e libertà fondamentali
 
 Rinuncia ad altri mezzi di risoluzione delle controversie
 
@@ -790,6 +808,16 @@ tenendo conto delle necessità locali.
 articolo può, in ogni momento, dichiarare relativamente a uno o a più territori previsti in tale dichiarazione che accetta la competenza della Corte a conoscere dei ricorsi
 di persone fisiche, di organizzazioni non governative, o di gruppi di privati come
 previsto dall’articolo 34 della Convenzione.
+8
+
+14
+
+RS 0.192.030
+
+0.101
+
+Convenzione
+
 Art. 57
 
 Riserve
@@ -811,13 +839,6 @@ nei suoi confronti e dando un preavviso di sei mesi mediante una notifica indiri
 al Segretario Generale del Consiglio d’Europa, che ne informa le Alte Parti Contraenti.
 2. Tale denuncia non può avere l’effetto di svincolare l’Alta Parte Contraente interessata dalle obbligazioni contenute nella presente Convenzione in ciò che concerne
 qualunque fatto che, potendo costituire una violazione di queste obbligazioni, fosse
-
-14
-
-0.101
-
-Convenzione
-
 stato compiuto da essa anteriormente alla data in cui la denuncia produce il suo
 effetto.
 3. Con la medesima riserva cessa d’esser Parte della presente Convenzione ogni
@@ -838,10 +859,6 @@ vigore dal momento del deposito dello strumento di ratifica.
 Consiglio d’Europa l’entrata in vigore della Convenzione, i nomi delle Alte Parti
 Contraenti che l’avranno ratificata, come anche il deposito di ogni altro strumento di
 ratifica che si sia avuto successivamente.
-Fatto a Roma, il 4 novembre 1950 in francese e in inglese, le due versioni facendo
-egualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale ne comunicherà copie certificate conformi a
-tutti i firmatari.
-(Seguono le firme)
 
 15
 
@@ -849,7 +866,18 @@ tutti i firmatari.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo d'applicazione il 14 giugno 20066
+Fatto a Roma, il 4 novembre 1950 in francese e in inglese, le due versioni facendo
+egualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale ne comunicherà copie certificate conformi a
+tutti i firmatari.
+(Seguono le firme)
+
+16
+
+0.101
+
+Convenzione
+
+Campo d’applicazione il 14 giugno 20069
 Stati partecipanti
 
 Ratifica
@@ -929,13 +957,11 @@ Anguillaa b d
 Bermudaa b d
 23 ottobre
 Georgia del Sud e Isole Sandwich
-del Suda b e
 23 ottobre
+del Suda b e
 Gibilterraa b e
 23 ottobre
-6
-
-16
+9
 
 Entrata in vigore
 
@@ -1062,14 +1088,16 @@ Entrata in vigore
 1953
 1953
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+17
 
 0.101
 
-Convenzione
-
 Stati partecipanti
+
+Diritti dell'uomo e libertà fondamentali
 
 Ratifica
 
@@ -1089,7 +1117,7 @@ Isole Vergini britannichea
 Jerseya c
 Montserrata b d
 23 ottobre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)a b d 23 ottobre
+Sant’Elena e dipendenze (Ascension e Tristan da Cunha)a b d 23 ottobre
 Repubblica Ceca*
 18 marzo
 Romania
@@ -1194,23 +1222,18 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet del Consiglio d’Europa:
-http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dichiarazione d'applicazione giusta l'art. 56.
-b Dichiarazione conforme all'art. 34.
-c Dichiarazione d'accettazione permanente della competenza della Corte conforme agli art. 34
+http://conventions.coe.int/Treaty/ITA/v3DefaultITA.asp
+oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+a Dichiarazione d’applicazione giusta l’art. 56.
+b Dichiarazione conforme all’art. 34.
+c Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34
 e 56.
-d Rinnovazione della dichiarazione d'accettazione della competenza della Corte conforme agli
+d Rinnovazione della dichiarazione d’accettazione della competenza della Corte conforme agli
 art. 34 et 56 par. 4 per cinque anni dal 14 gen. 2006
 e Dichiarazione d’accettazione permanente della competenza della Corte conforme agli
 art. 34 e 56, dal 14 gen. 2006.
 f Dichiarazione d’accettazione permanente della competenza della Corte conforme agli
 art. 34 e 56, dal 23 feb. 2006.
 
-17
-
-0.101
-
 18
-
-Diritti dell'uomo e libertà fondamentali
