@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.2"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77048/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/77050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15448"
 format: "pdf"
 ---
@@ -996,6 +996,8 @@ Dipl. Ingenieur XI
 Fachspezialist IX
 Gerichtsschreiber VII
 Jurist IX
+19
+Kreisrichter I
 Landw. Betriebsberater XIII
 Landwirtschaftslehrer VII
 Lehrer IX an einer Mittel- oder
@@ -1008,6 +1010,69 @@ Staatsanwalt-Stellvertreter I
 Steuerkommissär IX
 Untersuchungsrichter V
 Volkswirtschafter IX
+Klasse A 29
+Betriebswirtschafter XII
+Fr. 118 176.50 bis Fr. Dipl. Architekt XII
+145 358.20
+Dipl. Chemiker X
+Dipl. Ingenieur XII
+Gerichtsschreiber VIII
+Jurist X
+21
+Kreisrichter II
+Landw. Betriebsberater XIV
+Landwirtschaftslehrer VIII
+Lehrer X an einer Mittel- oder
+Berufsschule
+Leitender Mitarbeiter XI
+Polizeihauptmann II
+Polizeioberleutnant III
+Revisor X
+Steuerkommissär X
+Staatsanwalt-Stellvertreter II
+Untersuchungsrichter VI
+Volkswirtschafter X
+Klasse A 30
+Betriebswirtschafter XIII
+Fr. 123 470.10 bis Fr. Dipl. Architekt XIII
+151 867.30
+Dipl. Chemiker XI
+Dipl. Ingenieur XIII
+Gerichtsschreiber IX
+Jurist XI
+23
+Kreisrichter III
+Leitender Mitarbeiter XII
+Polizeihauptmann III
+Polizeioberleutnant IV
+Staatsanwalt-Stellvertreter III
+Untersuchungsrichter VII
+Volkswirtschafter XI
+Klasse A 31
+Abteilungspräsident
+Fr. 128 763.70 bis Fr. Versicherungsgericht
+158 377.70
+Abteilungspräsident
+Verwaltungsrekurskommission
+Betriebswirtschafter XIV
+Dipl. Architekt XIV
+Dipl. Chemiker XII
+Dipl. Ingenieur XIV
+Gerichtsschreiber X
+Jurist XII
+Kreisgerichtspräsident
+Kreisrichter IV25
+
+Klasse A 32
+Fr. 168 138.10
+
+Leitender Mitarbeiter XIII
+Polizeihauptmann IV
+Staatsanwalt
+Staatsanwalt-Stellvertreter IV
+Untersuchungsrichter VIII
+Volkswirtschafter XII
+Überklasse
 
 Betriebswirtschafterin X
 Dipl. Architektin X
@@ -1033,6 +1098,8 @@ Dipl. Ingenieurin XI
 Fachspezialistin IX
 Gerichtsschreiberin VII
 Juristin IX
+20
+Kreisrichterin I
 Landw. Betriebsberaterin XIII
 Landwirtschaftslehrerin VII
 Lehrerin IX an einer Mittel- oder
@@ -1045,67 +1112,14 @@ Staatsanwalt-Stellvertreterin I
 Steuerkommissärin IX
 Untersuchungsrichterin V
 Volkswirtschafterin IX
-
-Klasse A 29
-Betriebswirtschafter XII
-Fr. 118 176.50 bis Fr. Dipl. Architekt XII
-145 358.20
-Dipl. Chemiker X
-Dipl. Ingenieur XII
-Gerichtsschreiber VIII
-Jurist X
-Landw. Betriebsberater XIV
-Landwirtschaftslehrer VIII
-Lehrer X an einer Mittel- oder
-Berufsschule
-Leitender Mitarbeiter XI
-Polizeihauptmann II
-Polizeioberleutnant III
-Revisor X
-Steuerkommissär X
-Staatsanwalt-Stellvertreter II
-Untersuchungsrichter VI
-Volkswirtschafter X
-Klasse A 30
-Betriebswirtschafter XIII
-Fr. 123 470.10 bis Fr. Dipl. Architekt XIII
-151 867.30
-Dipl. Chemiker XI
-Dipl. Ingenieur XIII
-Gerichtsschreiber IX
-Jurist XI
-Leitender Mitarbeiter XII
-Polizeihauptmann III
-Polizeioberleutnant IV
-Staatsanwalt-Stellvertreter III
-Untersuchungsrichter VII
-Volkswirtschafter XI
-Klasse A 31
-Abteilungspräsident
-Fr. 128 763.70 bis Fr. Versicherungsgericht
-158 377.70
-Abteilungspräsident
-Verwaltungsrekurskommission
-Betriebswirtschafter XIV
-Dipl. Architekt XIV
-Dipl. Chemiker XII
-Dipl. Ingenieur XIV
-Gerichtsschreiber X
-Jurist XII
-Leitender Mitarbeiter XIII
-Polizeihauptmann IV
-Präsident Bezirksgericht
-Staatsanwalt
-Staatsanwalt-Stellvertreter IV
-Untersuchungsrichter VIII
-Volkswirtschafter XII
-
 Betriebswirtschafterin XII
 Dipl. Architektin XII
 Dipl. Chemikerin X
 Dipl. Ingenieurin XII
 Gerichtsschreiberin VIII
 Juristin X
+22
+Kreisrichterin II
 Landw. Betriebsberaterin XIV
 Landwirtschaftslehrerin VIII
 Lehrerin X an einer Mittel- oder
@@ -1124,6 +1138,8 @@ Dipl. Chemikerin XI
 Dipl. Ingenieurin XIII
 Gerichtsschreiberin IX
 Juristin XI
+24
+Kreisrichterin III
 Leitende Mitarbeiterin XII
 Polizeihauptmann III
 Polizeioberleutnant IV
@@ -1140,35 +1156,35 @@ Dipl. Chemikerin XII
 Dipl. Ingenieurin XIV
 Gerichtsschreiberin X
 Juristin XII
+Kreisgerichtspräsidentin
+Kreisrichterin IV26
 Leitende Mitarbeiterin XIII
 Polizeihauptmann IV
-Präsidentin Bezirksgericht
 Staatsanwältin
 Staatsanwalt-Stellvertreterin IV
 Untersuchungsrichterin VIII
 Volkswirtschafterin XII
+Überklasse
 
-Klasse A 32
-Fr. 168 138.10
 Klasse A 33
 Fr. 177 899.80
 Klasse A 34
 Fr. 187 666.70
-
-Überklasse
-
-Überklasse
-
-Überklasse
-
-Überklasse
-
-Überklasse
-
-Überklasse
-
 Klasse A 35
 Fr. 197 428.40
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
+Überklasse
+
 Klasse A 36
 Fr. 207 186.20
 Klasse A 37
@@ -1182,11 +1198,7 @@ Fr. 216 955.70
 
 Überklasse
 
-Überklasse
-
-Überklasse
-
-Anhang B 19;20
+Anhang B 27;28
 Klassenordnung für Ärzte, pflegerisches Fach- und Hilfspersonal
 (Anmerkung: Sobald die neuen offiziellen Funktionsbezeichnungen im
 Gesundheitsbereich bekannt sind, erfolgt eine Anpassung.)
@@ -1202,6 +1214,11 @@ Hilfspflegerin I
 Klasse B 02
 Fr. 31 778.50 bis Fr.
 39 085.80
+
+Hilfspfleger II
+
+Hilfspflegerin II
+
 Klasse B 03
 Fr. 33 949.50 bis Fr.
 41 757.30
@@ -1217,10 +1234,6 @@ Fr. 40 549.60 bis Fr.
 Klasse B 07
 Fr. 42 928.60 bis Fr.
 52 803.40
-
-Hilfspfleger II
-
-Hilfspflegerin II
 
 Hilfspfleger III
 
@@ -1348,18 +1361,6 @@ Klasse B 14
 Fr. 60 756.80 bis Fr.
 74 730.50
 
-Klasse B 15
-Fr. 63 407.50 bis Fr.
-77 989.60
-
-Klasse B 16
-Fr. 66 054.30 bis Fr.
-81 246.10
-
-Klasse B 17
-Fr. 69 227.60 bis Fr.
-85 151.30
-
 Anästhesie-/Operationspfleger I
 Dipl. Therapeut I
 Entbindungspfleger II
@@ -1396,6 +1397,11 @@ Pflegerin VI
 Techn. Operationsassistentin I
 mbA
 Techn. Operationsassistentin II
+
+Klasse B 15
+Fr. 63 407.50 bis Fr.
+77 989.60
+
 Anästhesie-/Operationspfleger II Anästhesie-/Operationsschwester
 Dipl. Therapeut II
 II
@@ -1433,6 +1439,11 @@ Gesundheitswesen
 Techn. Operationsassistentin III
 Unterrichtsassistentin I im
 Gesundheitswesen
+
+Klasse B 16
+Fr. 66 054.30 bis Fr.
+81 246.10
+
 Anästhesie-/Operationspfleger III Anästhesie-/Operationsschwester
 Dipl. Therapeut III
 III
@@ -1479,6 +1490,11 @@ Gesundheitswesen
 Techn. Operationsassistentin IV
 Unterrichtsassistentin II im
 Gesundheitswesen
+
+Klasse B 17
+Fr. 69 227.60 bis Fr.
+85 151.30
+
 Anästhesie-/Operationspfleger IV
 Dipl. Therapeut IV
 Entbindungspfleger V
@@ -1608,11 +1624,6 @@ Gesundheitswesen
 mbB
 Unterrichtsassistentin V im
 Gesundheitswesen
-
-Klasse B 20
-Fr. 79 547.00 bis Fr.
-97 843.20
-
 Anästhesie-/Operationspfleger VII Anästhesie-Operationsschweser
 Assistenzarzt I ohne FMH
 VII
@@ -1640,6 +1651,10 @@ Stv. Oberschwester V
 Gesundheitswesen
 Unterrichtsassistent VI im
 Gesundheitswesen
+
+Klasse B 20
+Fr. 79 547.00 bis Fr.
+97 843.20
 
 Klasse B 21
 Fr. 83 249.40 bis Fr.
@@ -1677,18 +1692,6 @@ Oberpfleger VI
 Schulleiter IV im
 Gesundheitswesen
 Stv. Oberpfleger VII
-
-Assistenzärztin III ohne FMH
-Lehrerin V im Gesundheitswesen
-Oberschwester VI
-Schulleiterin IV im
-Gesundheitswesen
-Stv. Oberschwester VII
-
-Klasse B 23
-Fr. 90 927.20 bis Fr.
-111 840.30
-
 Assistenzarzt IV ohne FMH
 Lehrer VI im Gesundheitswesen
 Leiter Pflegedienst I
@@ -1697,6 +1700,12 @@ Schulleiter V im
 Gesundheitswesen
 Stv. Oberpfleger VIII
 
+Assistenzärztin III ohne FMH
+Lehrerin V im Gesundheitswesen
+Oberschwester VI
+Schulleiterin IV im
+Gesundheitswesen
+Stv. Oberschwester VII
 Assistenzärztin IV ohne FMH
 Lehrerin VI im Gesundheitswesen
 Leiterin Pflegedienst I
@@ -1704,10 +1713,6 @@ Oberschwester VII
 Schulleiterin V im
 Gesundheitswesen
 Stv. Oberschwester VIII
-
-Klasse B 24
-Fr. 94 892.20 bis Fr.
-116 716.60
 
 Assistenzarzt mit FMH
 Assistenzarzt V ohne FMH
@@ -1724,6 +1729,14 @@ Leiterin Pflegedienst II
 Oberschwester VIII
 Schulleiterin VI im
 Gesundheitswesen
+
+Klasse B 23
+Fr. 90 927.20 bis Fr.
+111 840.30
+
+Klasse B 24
+Fr. 94 892.20 bis Fr.
+116 716.60
 
 Klasse B 25
 Fr. 98 865.00 bis Fr.
@@ -1805,7 +1818,7 @@ Oberärztin II
 
 Überklassen gemäss Anhang A
 
-Anhang C 21;22
+Anhang C 29;30
 Klassenordnung für das Betriebs-, Dienst- und Strassenpersonal
 
 Klasse C 01
@@ -2088,7 +2101,7 @@ Techn. Abteilungsleiterin VI
 Klasse C 18
 Fr. 72 660.90 bis Fr. 89 373.70
 
-Anhang D 23
+Anhang D 31
 
 1 nGS 31-91; nGS 38-68; nGS 40-65. Vom Grossen Rat genehmigt am
 7. Mai 1996; in Vollzug mit Ausnahme von Art. 26 dieser V ab 1. Januar
@@ -2100,7 +2113,7 @@ IV. Nachtrag vom 11. November 2003, nGS 39-101; VI. Nachtrag vom
 40-33; VII. Nachtrag vom 8. März 2005, nGS 40-49; VIII. Nachtrag vom
 16. Mai 2006, nGS 42-2; Art. 22 der V über die Besoldung der
 Kaderärztinnen und Kaderärzte vom 19. September 2006, nGS 42-9 (sGS
-320.41).
+320.41); IX. Nachtrag vom 20. Januar 2009, nGS 44-57.
 2 sGS 140.1.
 3 sGS 143.20.
 4 Eingefügt durch Nachtrag.
@@ -2124,12 +2137,36 @@ SR 834.11.
 16 BBl 2003, 6614.
 17 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
 angepasst.
-18 Fassung gemäss V. Nachtrag.
-19 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
+18 Fassung gemäss IX. Nachtrag.
+19 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+20 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+21 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+22 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+23 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+24 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+25 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+26 Gilt nur für Kreisrichterinnen und Kreisrichter, welche die
+Voraussetzungen nach Art. 26 GerG in der Fassung des IV. Nachtrags
+erfüllen.
+27 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
 angepasst.
-20 Fassung gemäss III. Nachtrag.
-21 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
+28 Fassung gemäss III. Nachtrag.
+29 Ansätze für das Jahr 2002; diese werden nach Art. 21 dieses Erlasses
 angepasst.
-22 Fassung gemäss III. Nachtrag.
-23 Aufgehoben durch V über die Besoldung der Kaderärztinnen und
+30 Fassung gemäss III. Nachtrag.
+31 Aufgehoben durch V über die Besoldung der Kaderärztinnen und
 Kaderärzte.
