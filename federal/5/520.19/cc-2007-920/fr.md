@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/920"
 title: "Ordonnance du 14 décembre 2007 sur la coordination de la télématique des autorités et organisations chargées du sauvetage et de la sécurité (OCoTél)"
 short: "OCoTél"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/920/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-920-20080101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/920/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-920-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organisations chargées du sauvetage et de la sécurité
 520.19
 
 (OCoTél)
-du 14 décembre 2007 (Etat le 1er janvier 2008)
+du 14 décembre 2007 (Etat le 1er juin 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -71,21 +71,18 @@ RS 172.010
 1
 
 520.19
+Art. 4
 
 Protection de la population et protection civile
-
-Art. 4
 
 Tâches
 
 Les tâches suivantes incombent à la Commission télématique:
-a.
-
-coordonner les travaux de conception et les préparatifs en vue de la mise en
+a.4 coordonner les travaux de conception et les préparatifs en vue de la mise en
 place et de l’exploitation des systèmes de télématique intersectorielle, en
 particulier quant à la communication vocale et à la transmission de données,
-de même que des systèmes de commande et des réseaux de transmission;
-
+de même que des systèmes de commande et des réseaux de transmission, et
+gérer les données techniques et géoréférencées nécessaires à cet effet;
 b.
 
 participer à la procédure législative en matière de télécommunications,
@@ -115,7 +112,7 @@ Composition
 
 1 La Commission télématique est une commission consultative au sens de l’art. 5,
 
-al. 2, de l’ordonnance du 3 juin 1996 sur les commissions4.
+al. 2, de l’ordonnance du 3 juin 1996 sur les commissions5.
 2 Elle se compose
 
 a.
@@ -144,30 +141,34 @@ Organisation
 1 Pour s’acquitter de ses tâches, la Commission télématique dispose d’un bureau
 
 dans les locaux de l’OFPP.
-2 Elle peut désigner des experts ou constituer des groupes de travail pour des tâches
-
-spéciales.
-3 Elle définit l’organisation dans un règlement interne.
 
 4
+5
 
 2
 
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1835).
 RS 172.31
 
 Coordination de la télématique des autorités et des
 organisations chargées du sauvetage et de la sécurité
 
-Art. 8
-
 520.19
+
+2 Elle peut désigner des experts ou constituer des groupes de travail pour des tâches
+
+spéciales.
+3 Elle définit l’organisation dans un règlement interne.
+
+Art. 8
 
 Indemnités et moyens financiers
 
 1 Les indemnités journalières et autres indemnités accordées aux membres de la
 
 Commission télématique sont fixées à l’art. 17 de l’ordonnance du 3 juin 1996 sur
-les commissions5.
+les commissions6.
 2 Les moyens financiers requis pour les activités de la Commission télématique
 
 doivent être inscrits au budget de l’OFPP.
@@ -181,21 +182,15 @@ Art. 9
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 septembre 1977 sur la coordination des transmissions dans le
-domaine de la défense générale6 est abrogée.
+domaine de la défense générale7 est abrogée.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-14 décembre 2007
-
-Au nom du Conseil fédéral suisse:
-La présidente de la Confédération, Micheline Calmy-Rey
-La chancelière de la Confédération, Annemarie Huber-Hotz
-
-5
 6
+7
 
 RS 172.31
 [RO 1977 1595]
