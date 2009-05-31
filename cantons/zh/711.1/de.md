@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/711.1-055.html"
+version: "2009-06-01"
+source: "https://zh.odat.ch/cc/711.1-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ Einführungsgesetz zum Gewässerschutzgesetz[^1]
 
 <sup>2</sup> Er trifft die ihm durch die Rechtsordnung vorbehaltenen Entscheide.
 
-<sup>3</sup> Er legt durch Verordnung die Zuständigkeiten und das Verfahren für Verwaltungstätigkeiten fest, die auf Grund der Bundesgesetzgebung über den Gewässerschutz erforderlich sind (Bewilligungen, Genehmigungen usw.).
+<sup>3</sup> Er legt durch Verordnung die Zuständigkeiten und das Verfahren für Verwaltungstätigkeiten fest, die aufgrund der Bundesgesetzgebung über den Gewässerschutz erforderlich sind (Bewilligungen, Genehmigungen usw.).
 
 ###### § 3 b. Der Baudirektion
 
@@ -144,7 +144,7 @@ Vor Erteilung einer Baubewilligung für ausserhalb der Bauzonen gelegene Bauten 
 
 <sup>3</sup> Das Amt für Abfall, Wasser, Energie und Luft[^5] oder der Gemeinderat kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
 
-###### § 21 Sanierungspläne im allgemeinen
+###### § 21 Sanierungspläne im Allgemeinen
 
 <sup>1</sup> Der Staat und die Gemeinden erstellen Sanierungspläne im Sinne der Bundesgesetzgebung über den Gewässerschutz[^3].
 
@@ -188,7 +188,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>1</sup> Der Verursacher trägt die Kosten der zur Vermeidung, Eindämmung und Behebung von Gewässerverunreinigungen erforderlichen Massnahmen.
 
-<sup>2</sup> Kann der Verursacher nicht ermittelt werden oder ist er zahlungsunfähig, trägt der Staat die Kosten. Auf Dritte, die aus staatlichen Massnahmen erheblichen Nutzen ziehen, kann Rückgriff genommen werden.[^4]
+<sup>2</sup> ...[^10]
 
 # V. Grundwasserschutz
 
@@ -240,7 +240,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 ###### § 39 Rechtsschutz
 
-<sup>1</sup> Die Pläne über die Ausscheidung von Schutzzonen und Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie den betroffenen Grundeigentümern mitzuteilen. Der Rechtsschutz der Betroffenen richtet sich nach dem Gesetz über das Gemeindewesen[^10] sowie nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^11].
+<sup>1</sup> Die Pläne über die Ausscheidung von Schutzzonen und Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie den betroffenen Grundeigentümern mitzuteilen. Der Rechtsschutz der Betroffenen richtet sich nach dem Gesetz über das Gemeindewesen[^11] sowie nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^12].
 
 <sup>2</sup> Wer durch die Festsetzung der Zonen A, B und C in seinen Rechten betroffen ist, kann im Bewilligungsverfahren den Beweis erbringen, dass die vorgenommene Abgrenzung der Gewässerschutzbereiche den hydrogeologischen Verhältnissen des Einzelfalles nicht gerecht wird.
 
@@ -258,7 +258,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 # VI. Beiträge und Gebühren
 
-###### § 42[^12] Mehrwertsbeiträge – a. Leistungspflicht
+###### § 42[^13] Mehrwertsbeiträge – a. Leistungspflicht
 
 <sup>1</sup> Die Grundeigentümer, deren Liegenschaften durch den Bau öffentlicher Abwasserleitungen eine Wertvermehrung erfahren, haben der Gemeinde Beiträge an die Kosten zu leisten.
 
@@ -295,7 +295,7 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>2</sup> Es können insbesondere auch zinsgünstige Darlehen, Risikogarantien oder Bürgschaften gewährt werden.
 
-§§ 47–50.[^13]
+§§ 47–50.[^14]
 
 ###### § 51 Öffentlicherklärung
 
@@ -307,13 +307,13 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 ###### § 52 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über das Gemeindewesen[^10] und nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^11].
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über das Gemeindewesen[^11] und nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^12].
 
-<sup>2</sup> Gegen Verfügungen des Amtes für Abfall, Wasser, Energie und Luft[^5] auf Grund dieses Gesetzes kann innert 20 Tagen[^14] mit schriftlicher Begründung bei der Baudirektion Rekurs erhoben werden.
+<sup>2</sup> Gegen Verfügungen des Amtes für Abfall, Wasser, Energie und Luft[^5] aufgrund dieses Gesetzes kann innert 20 Tagen[^15] mit schriftlicher Begründung bei der Baudirektion Rekurs erhoben werden.
 
 ###### § 53 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich gegen dieses Gesetz oder ausführende Erlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter Vorbehalt der Anwendung des Strafgesetzbuches[^15] und der Gewässerschutzgebung[^3] des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt. Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.[^16]
+<sup>1</sup> Wer vorsätzlich gegen dieses Gesetz oder ausführende Erlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter Vorbehalt der Anwendung des Strafgesetzbuches[^16] und der Gewässerschutzgebung[^3] des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt. Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.[^17]
 
 <sup>2</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -325,15 +325,15 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 ###### § 54 Aufhebung bisherigen Rechts
 
-Die mit diesem Gesetz in Widerspruch stehenden Bestimmungen früherer Gesetze werden aufgehoben, insbesondere: . . .[^17]
+Die mit diesem Gesetz in Widerspruch stehenden Bestimmungen früherer Gesetze werden aufgehoben, insbesondere: . . .[^18]
 
 ###### § 55 Änderung bisherigen Rechts – a. Wassergesetz
 
-Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. Dezember 1901/2. Juli 1967 wird wie folgt geändert: . . .[^17]
+Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. Dezember 1901/2. Juli 1967 wird wie folgt geändert: . . .[^18]
 
 ###### § 56 b. EG zum ZGB
 
-§ 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .[^17]
+§ 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .[^18]
 
 ###### § 57 Vollzug
 
@@ -343,7 +343,7 @@ Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. De
 
 ###### § 58 Inkrafttreten
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch den Bundesrat[^18] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^19].
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch den Bundesrat[^19] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^20].
 
 # Übergangsbestimmung zur Gesetzesänderung vom 15. März 2004
 
@@ -360,14 +360,15 @@ Für Gesuche, die vor dem Inkrafttreten des geänderten § 46 eingereicht werden
 [^7]: LS 711.11.
 [^8]: LS 781.
 [^9]: Eingefügt durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^10]: LS 131.1.
-[^11]: LS 175.2.
-[^12]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^13]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^14]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
-[^15]: SR 311.0.
-[^16]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^17]: Text siehe OS 45, 458.
-[^18]: Vom Bundesrat am 5. Juni 1975 genehmigt.
-[^19]: In Kraft seit 1. Juli 1975.
-[^20]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^10]: Aufgehoben durch G über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In Kraft seit 1. Juni 2009.
+[^11]: LS 131.1.
+[^12]: LS 175.2.
+[^13]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^14]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^15]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
+[^16]: SR 311.0.
+[^17]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^18]: Text siehe OS 45, 458.
+[^19]: Vom Bundesrat am 5. Juni 1975 genehmigt.
+[^20]: In Kraft seit 1. Juli 1975.
+[^21]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
