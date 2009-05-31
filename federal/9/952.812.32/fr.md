@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/508"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 30 juin 2005 sur la faillite de banques et de négociants en valeurs mobilières (Ordonnance de la FINMA sur la faillite bancaire, OFB-FINMA)"
 short: "OFB-FINMA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/508/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-508-20090101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/508/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-508-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ et de négociants en valeurs mobilières
 952.812.32
 
 (Ordonnance de la FINMA sur la faillite bancaire, OFB-FINMA)1
-du 30 juin 2005 (Etat le 1er janvier 2009)
+du 30 juin 2005 (Etat le 1er juin 2009)
 
-L’Autorité fédérale de surveillance des marchés financiers (FINMA), 2
+L’Autorité fédérale de surveillance des marchés financiers (FINMA),2
 vu l’art. 34, al. 3, de la loi du 8 novembre 1934 sur les banques (LB)3, 4
 arrête:
 
@@ -38,7 +38,7 @@ Art. 2
 
 Champ d’application
 
-Au sens de la présente ordonnance, on entend par "banque":
+Au sens de la présente ordonnance, on entend par «banque»:
 a.
 
 les banques au sens de la LB;
@@ -459,10 +459,10 @@ mentionnés aux art. 286 à 288 LP.
 4 Si le liquidateur de la faillite entend faire valoir en justice une créance contestée ou
 
 une prétention de la masse au sens des al. 2 ou 3, il demande à la FINMA son autorisation ainsi que les instructions nécessaires.
-5 S’il ne fait pas valoir en justice de telles créances ou prétentions, il offre aux créan-
+5 S’il ne fait pas valoir en justice de telles créances ou prétentions, il offre aux
 
-ciers la possibilité d’en demander la cession selon l’art. 260, al. 1 et 2, LP. Il leur
-fixe un délai raisonnable à cette fin.
+créanciers la possibilité d’en demander la cession selon l’art. 260, al. 1 et 2, LP. Il
+leur fixe un délai raisonnable à cette fin.
 6 A la place d’une offre de cession aux créanciers, le liquidateur de la faillite peut
 
 réaliser, selon l’art. 29, les créances et les autres prétentions de la masse qu’il
@@ -573,9 +573,7 @@ Ordonnance de la FINMA sur la faillite bancaire
 sens de l’art. 19, al. 2, de l’ordonnance du 3 octobre 1994 sur le libre passage19 sont
 considérées comme celles de chacun des preneurs de prévoyance ou assurés. Le
 dividende est toutefois versé à la fondation bancaire ou de libre passage.
-4 Les créances au sens de l’al. 3 sont privilégiées conformément à l’art. 37b LB dans
-la mesure où le montant maximum des créances immédiatement remboursables de
-chaque preneur de prévoyance ou assuré n’est pas déjà atteint.
+4 …20
 
 Art. 24
 
@@ -594,7 +592,7 @@ d’une attestation.
 
 par les propriétaires, sur les créances qui ne sont pas inscrites dans les livres de la
 banque. Les créances inscrites dans les livres de la banque sont présumées avoir été
-reconnues au sens de l’art. 265 LP20.
+reconnues au sens de l’art. 265 LP21.
 Art. 25
 
 Collocation
@@ -620,9 +618,12 @@ pour mémoire dans l’état de collocation.
 18
 19
 20
+21
 
 RS 831.461.3
 RS 831.425
+Abrogé par le ch. I de l’O de la FINMA du 19 mars 2009, avec effet au 1er juin 2009
+(RO 2009 1769).
 RS 281.1
 
 9
@@ -632,7 +633,7 @@ RS 281.1
 Banques et caisses d'épargne
 
 2 Si le liquidateur de la faillite renonce à poursuivre le procès, il offre aux créanciers
-la possibilité de demander la cession des droits selon l’art. 260, al. 1, LP21.
+la possibilité de demander la cession des droits selon l’art. 260, al. 1, LP22.
 3 Si le procès n’est poursuivi ni par la masse, ni par des créanciers cessionnaires, la
 
 créance est considérée comme reconnue et les créanciers n’ont plus le droit d’attaquer son admission à l’état de collocation.
@@ -662,7 +663,7 @@ Art. 28
 
 Action en contestation de l’état de collocation
 
-1 Les actions en contestation de l’état de collocation sont régies par l’art. 250 LP22.
+1 Les actions en contestation de l’état de collocation sont régies par l’art. 250 LP23.
 2 Le délai pour intenter l’action commence à courir à partir du moment où il devient
 
 possible de consulter l’état de collocation.
@@ -681,21 +682,24 @@ cède à cette dernière.
 2 Les biens sur lesquels il existe des droits de gage ne peuvent être réalisés autre-
 
 ment que par la voie des enchères publiques qu’avec l’accord des créanciers gagistes.
-3 Les biens peuvent être réalisés sans délai:
 
-a.
-21
 22
+23
 
 10
 
-lorsqu’ils sont exposés à une dépréciation rapide;
 RS 281.1
 RS 281.1
 
 Ordonnance de la FINMA sur la faillite bancaire
 
 952.812.32
+
+3 Les biens peuvent être réalisés sans délai:
+
+a.
+
+lorsqu’ils sont exposés à une dépréciation rapide;
 
 b.
 
@@ -713,7 +717,7 @@ Art. 30
 
 Enchères publiques
 
-1 Les enchères publiques ont lieu selon les art. 257 à 259 LP23 sous réserve des
+1 Les enchères publiques ont lieu selon les art. 257 à 259 LP24 sous réserve des
 
 dispositions suivantes.
 2 Le liquidateur de la faillite organise les enchères. Il peut fixer dans les conditions
@@ -729,7 +733,7 @@ Cession des droits
 
 1 Le liquidateur de la faillite définit dans l’attestation de cession des droits de la
 
-masse en faillite au sens de l’art. 260 LP24 le délai pendant lequel le créancier cessionnaire doit ouvrir l’action pour faire valoir la prétention. S’il n’en fait pas usage
+masse en faillite au sens de l’art. 260 LP25 le délai pendant lequel le créancier cessionnaire doit ouvrir l’action pour faire valoir la prétention. S’il n’en fait pas usage
 pendant ce délai, la cession est alors caduque.
 2 Les créanciers cessionnaires informent sans retard le liquidateur de la faillite et,
 
@@ -750,8 +754,8 @@ Dettes de la masse
 
 Sont couverts en premier lieu par la masse en faillite et dans l’ordre suivant:
 
-23
 24
+25
 
 1.
 
@@ -762,6 +766,15 @@ les engagements au sens de l’art. 37 LB,
 les engagements contractés par la masse en faillite pendant la durée de la
 procédure,
 
+RS 281.1
+RS 281.1
+
+11
+
+952.812.32
+
+Banques et caisses d'épargne
+
 3.
 
 l’ensemble des frais pour l’ouverture et la liquidation de la faillite bancaire,
@@ -771,15 +784,7 @@ et
 
 les engagements à l’encontre de tiers dépositaires au sens de l’art. 37d LB.
 
-RS 281.1
-RS 281.1
-
-11
-
-952.812.32
 Art. 33
-
-Banques et caisses d'épargne
 
 Distribution
 
@@ -790,7 +795,7 @@ effet un tableau provisoire de distribution et le soumet à l’approbation de l
 
 de l’actif et du passif de la masse sont terminés, le liquidateur de la faillite établit le
 tableau définitif de liquidation ainsi que le compte final et les soumet à l’approbation
-de la FINMA. Il n’est pas nécessaire d’attendre l’issue des procès intentés individuellement par des créanciers cessionnaires au sens de l’art. 260 LP25.
+de la FINMA. Il n’est pas nécessaire d’attendre l’issue des procès intentés individuellement par des créanciers cessionnaires au sens de l’art. 260 LP26.
 3 Après l’approbation du tableau de distribution, le liquidateur de la faillite procède
 
 au paiement des créanciers.
@@ -821,6 +826,11 @@ Rapport final et consignation
 lement de la faillite bancaire.
 2 Le rapport final contient en outre:
 
+26
+27
+
+12
+
 a.
 
 un exposé sur l’issue des procès ayant trait à la fixation de l’actif et du passif
@@ -829,30 +839,25 @@ de la masse;
 b.
 c.
 
-des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP26, et
+des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP27, et
 une liste des dividendes non encore versés ainsi que des valeurs déposées
 distraites de la masse et non encore restituées, avec pour chacun l’indication
 des motifs pour lesquels le versement ou la restitution n’ont pu être exécutés
 jusqu’ici.
-
-3 La FINMA adopte les dispositions nécessaires sur la consignation des dividendes
-non encore versés ainsi que des valeurs déposées distraites de la masse et non encore
-restituées.
-4 Elle publie la clôture de la faillite bancaire.
-
-25
-26
-
-12
 
 RS 281.1
 RS 281.1
 
 Ordonnance de la FINMA sur la faillite bancaire
 
-Art. 35
-
 952.812.32
+
+3 La FINMA adopte les dispositions nécessaires sur la consignation des dividendes
+non encore versés ainsi que des valeurs déposées distraites de la masse et non encore
+restituées.
+4 Elle publie la clôture de la faillite bancaire.
+
+Art. 35
 
 Acte de défaut de biens
 
@@ -860,7 +865,7 @@ Acte de défaut de biens
 
 de la faillite bancaire, auprès de la FINMA, contre paiement d’une contribution
 forfaitaire, un acte de défaut de biens pour le montant impayé de leur prétention,
-conformément à l’art. 265 LP27.
+conformément à l’art. 265 LP28.
 2 Le liquidateur de la faillite rend les créanciers attentifs à cette possibilité lors du
 
 paiement de leur part.
@@ -897,14 +902,7 @@ un délai raisonnable à cette fin.
 dix ans, seront, sous réserve d’une base légale spéciale contraire, également réalisés
 selon l’al. 1 et distribués selon l’al. 2.
 
-Chapitre 7
-
-Entrée en vigueur
-
-Art. 38
-La présente ordonnance entre en vigueur le 1er août 2005.
-
-27
+28
 
 RS 281.1
 
@@ -912,6 +910,13 @@ RS 281.1
 
 952.812.32
 
-14
+Chapitre 7
 
 Banques et caisses d'épargne
+
+Entrée en vigueur
+
+Art. 38
+La présente ordonnance entre en vigueur le 1er août 2005.
+
+14
