@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090501-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2009)
+del 4 aprile 2007 (Stato 1° giugno 2009)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -757,8 +757,8 @@ Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD d
 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
 5161), 26 nov. 2008 (RU 2008 5991), dai n. I delle O del DFF del 19 dic. 2008 (RU 2009
 87), della DFG del 23 dic. 2008 (RU 2009 89,) del 30 gen. 2009 (RU 2009 579), del
-27 feb. 2009 (RU 2009 1021), del 25 mar. 2009 (RU 2009 1507) e del 29 apr. 2009, in
-vigore dal 1° mag. 2009 (RU 2009 1837).
+27 feb. 2009 (RU 2009 1021), del 25 mar. 2009 (RU 2009 1507), del 29 apr. 2009 (RU
+2009 1837) e del 27 mag. in vigore dal 1° giu. 2009 (RU 2009 2619).
 RS 632.10 all.
 
 631.012
@@ -1259,7 +1259,7 @@ peso lordo
 
 9.––
 
-7.––
+6.––
 
 20.—
 20.—
@@ -1413,7 +1413,11 @@ di frumento segalato o di triticale, mondati o perlati
 29 22 – – – di miglio
 
 29 22 – – – di miglio
-29 32 – – – di orzo
+1104.
+
+29 32
+
+– – – di orzo
 
 29 32 – – – di orzo
 29 99 – – – di altri cereali
@@ -1462,9 +1466,10 @@ foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1489,7 +1494,7 @@ per il foraggiamento
 4.50
 
 10.—
-14.40
+13.20
 
 10.—
 10.—
@@ -2722,8 +2727,9 @@ per la fabbricazione di
 prodotti della voce di
 tariffa 2007
 
-––.10
 15.—
+
+––.10
 
 ––.10
 ––.10

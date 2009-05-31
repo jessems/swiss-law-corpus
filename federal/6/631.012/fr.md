@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090501-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2009)
+du 4 avril 2007 (Etat le 1er juin 2009)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -786,8 +786,8 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 du 30 sept. 2008 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008
 (RO 2008 5991), du DFF du 19 déc. 2008 (RO 2009 87), de la DGD du 23 déc. 2008
 (RO 2009 89), du 30 janv. 2009 (RO 2009 579), du 27 fév. 2009 (RO 2009 1021),
-du 25 mars 2009 (RO 2009 1507) et du 29 avril 2009, en vigueur depuis le 1er mai 2009
-(RO 2009 1837).
+du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837) et du 27 mai 2009,
+en vigueur depuis le 1er juin 2009 (RO 2009 2619).
 RS 632.10 annexe
 
 11
@@ -1287,7 +1287,7 @@ brut
 
 9.—
 
-7.—
+6.—
 
 20.—
 20.—
@@ -1534,7 +1534,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-14.40
+13.20
 
 10.—
 10.—
@@ -2798,6 +2798,14 @@ pour la mise en œuvre
 
 15.—
 
+––.10
+––.10
+1.—
+
+1.—
+
+10.—
+
 pour la fabrication de
 produits du numéro de
 tarif 2103.9000
@@ -2824,14 +2832,6 @@ profits de la Régie fédérale des alcools, pour
 réserves obligatoires
 
 4.—
-
-––.10
-––.10
-1.—
-
-1.—
-
-10.—
 
 ––.10
 ––.10
