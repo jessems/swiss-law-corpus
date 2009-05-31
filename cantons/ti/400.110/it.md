@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.110"
 title: "Regolamento della legge della scuola"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/114135/it"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/114138/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21032"
 format: "pdf"
 ---
@@ -40,12 +40,14 @@ b) tassa (art. 7 cpv. 4 Lsc)
 1Per l’ammissione dei non domiciliati è prelevata la tassa annua seguente:
 Art. 1b[3]
 a) scuola media
-fr. 4000.-b) scuole medie superiori e scuole speciali
-da fr. 5000.-- a fr. 7000.-c) scuole professionali
-da fr. 3000.-- a fr. 7000.-2Alla tassa va inoltre aggiunta la quota di mancato sussidio da terzi a motivo del domicilio
-all’estero, segnatamente per le scuole speciali.
-3Sono riservate le convenzioni con altri Cantoni o Paesi.
-4La tassa può essere ridotta secondo libero apprezzamento, segnatamente nel caso di allievi
+fr.
+4'700.-b) scuole medie superiori
+fr. 13’500.-c) scuole speciali
+fr. 44’000.-d) scuole professionali secondarie a tempo parziale
+fr.
+7’100.-e) scuole professionali secondarie a tempo pieno
+fr. 13’500.-2Sono riservate le convenzioni con altri Cantoni o Paesi.
+3La tassa può essere ridotta secondo libero apprezzamento, segnatamente nel caso di allievi
 ospiti nell’ambito di scambi scolastici.
 Innovazioni e sperimentazioni (art. 13 Lsc)
 a) proposte
@@ -861,10 +863,20 @@ laddove è il caso, anche alle attività organizzative che ne costituiscono la p
 2Con l’entrata in vigore del regolamento sono abrogate le decisione governative anteriori al
 presente regolamento e attinenti alla materia ivi contenuta.
 Pubblicato nel BU 1992, 177.
+Norma transitoria
+Le tasse di cui all’art. 1b si applicano per coloro che richiedono di frequentare per la prima
+volta queste scuole a partire dall’anno scolastico 2009/10; per coloro che già frequentano nel
+2008/09 queste scuole si applicano - ﬁno alla conclusione degli studi presso le scuole
+interessate - le tasse precedentemente previste.
+Tasse precedenti:
+a) scuola media
+fr. 4000.-b) scuole medie superiori e scuole speciali da fr. 5000.-- a fr. 7000.-c) scuole professionali
+da fr. 3000.-- a fr. 7000.-BU 2009, 179.
 
 [1] Titolo modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-[2] Art. introdotto dal R 15.11.1994; in vigore dall’ anno scolastico 1995-1996 - BU 1994, 607.
-[3] Art. introdotto dal R 15.11.1994; in vigore dall’ anno scolastico 1995-1996 - BU 1994, 607.
+[2] Art. introdotto dal R 15.11.1994; in vigore dall’anno scolastico 1995-1996 - BU 1994, 607.
+[3] Art. modiﬁcato dal R 8.4.2009; in vigore dal 1.6.2009 - BU 2009, 179; precedente modiﬁca: BU
+1994, 607.
 [4] Denominazione modiﬁcata in “Dipartimento dell’ educazione, della cultura e dello sport” DE del
 9.7.2002 in vigore dal 12.7.2002 - BU 2002, 195.
 [5] Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
@@ -895,6 +907,7 @@ BU 2003, 369.
 [28] Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
 [29] Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
 [30] Nota marginale modificata dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417.
+
 [31] Art. modificato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417.
 [32] Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417; precedente modiﬁca: BU
 1994, 77; BU 2002, 76; BU 2003, 369.
