@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29466/fr"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/29467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -144,8 +144,8 @@ a) le Secrétariat général (SG-DSAS) ;
 b) le Service de la santé publique (SSP) ;
 c) le Service du médecin cantonal (SMC) ;
 d) le Service dentaire scolaire (SDS) ;
-e) le Service psycho-social (SPsy) ;
-f) le Service de pédopsychiatrie (SPP) ;
+e) …
+f) …
 g) le Service de planning familial et d’information sexuelle (SPFIS) ;
 h) …
 i) le Service de la prévoyance sociale (SPS) ;
@@ -154,7 +154,7 @@ k) le Service de l’enfance et de la jeunesse (SEJ) ;
 l) …
 2 Lui sont rattachées administrativement les unités suivantes :
 a) le Réseau hospitalier fribourgeois (RHF) ;
-b) l’Hôpital psychiatrique cantonal (HPC) ;
+b) le Réseau fribourgeois de soins en santé mentale (RFSM) ;
 c) l’Etablissement cantonal des assurances sociales (ECAS).
 Art. 6
 Direction des finances (DFIN)
@@ -226,6 +226,6 @@ ordonnance, qui entre en vigueur le 1er janvier 2003.
 
 Annexe
 [Les organigrammes des Directions et de la Chancellerie d’Etat ne sont
-reproduits que dans le RSF et dans la version PDF.]
+reproduits que dans le RSF.]
 
 6
