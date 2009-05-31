@@ -1,171 +1,164 @@
 ---
 jurisdiction: "ZH"
 number: "861.2"
-title: "Verordnung über die Feuerwehr"
+title: "Feuerwehrverordnung"
 lang: "de"
-version: "2007-04-01"
-source: "https://zh.odat.ch/cc/861.2-056.html"
+version: "2009-06-01"
+source: "https://zh.odat.ch/cc/861.2-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21697"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Feuerwehr
+Feuerwehrverordnung
 
-(vom 14. Dezember 1994)[^1]
+(vom 22. April 2009)[^1]
 
-Der Regierungsrat beschliesst:
+Der Regierungsrat,
 
-# 1. Aufgaben und Kostenersatz
+gestützt auf § 36 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 1978[^2],
 
-###### § 1 Aufgaben
+beschliesst:
 
-<sup>1</sup> Die Feuerwehr ist zur Rettung von Menschen, Tieren und zur allgemeinen Schadenwehr verpflichtet.[^2] Sie trifft bei unmittelbarer Bedrohung durch solche Gefahren die erforderlichen Abwehrmassnahmen.
+# A. Aufgaben der Feuerwehr
 
-<sup>2</sup> Sie leistet Hilfe bei A-, B- oder C-Ereignissen im Sinne der Verordnung über den ABC-Schutz vom 28. Februar 2007[^3]. Die Gemeinden können die Feuerwehr auch für andere Aufgaben einsetzen.[^4]
+###### § 1 Kern- und Hilfeleistungsaufgaben
 
-<sup>3</sup> Jede Feuerwehr ist zur Hilfeleistung ausserhalb ihres Einsatzgebiets verpflichtet, sofern das die Aufgabenerfüllung in der eigenen Gemeinde nicht verunmöglicht.
+Die Feuerwehr erfüllt zusätzlich zu den Aufgaben nach § 16 a Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen (FFG) folgende Aufgaben:
 
-###### § 2[^5] Kostenersatz
+- a. Sie trifft bei unmittelbarer Bedrohung durch Gefahren nach § 16 a Abs. 1 lit. a FFG die erforderlichen Abwehrmassnahmen.
+- b. Sie leistet Hilfe
+  - 1. bei Unfällen im Strassen-, Schienen-, Schiffs- und Luftverkehr sowie bei Fahrzeugbränden,
+  - 2. bei Unglücksfällen und in Notlagen, insbesondere zur Rettung von Menschen und Tieren,
+  - 3. bei Wasserschäden im Gebäude, die nicht durch ein Elementarereignis verursacht wurden.
 
-# 2. Organisation
+###### § 2 Dienstleistungen
 
-###### § 3 Kategorien von Feuerwehren
+Die Gemeinden können die Feuerwehr für Dienstleistungen einsetzen, wenn die Erfüllung der Kern- und Hilfeleistungsaufgaben gewährleistet ist.
 
-Die Feuerwehren werden in folgende Kategorien eingeteilt:
+# B. Organisation der Feuerwehr
 
-- A. Ortsfeuerwehr
-- B. Stützpunktfeuerwehr
-- C. Stützpunktfeuerwehr mit Berufsfeuerwehr
-- D. Betriebsfeuerwehr
-- E. Berufsfeuerwehr Flughafen-Zürich
+###### § 3 Ortsfeuerwehr
 
-###### § 4 Ortsfeuerwehren
+Die Gemeinden legen die Organisation ihrer Ortsfeuerwehr entsprechend den örtlichen Verhältnissen und Bedürfnissen im Einvernehmen mit der Gebäudeversicherungsanstalt (GVZ) fest.
 
-Die Organisation und der Personalbestand der Ortsfeuerwehren werden im Einvernehmen mit der Gebäudeversicherungsanstalt[^2], entsprechend den örtlichen Verhältnissen und Bedürfnissen, festgelegt. Die Gebäudeversicherungsanstalt[^2] bestimmt nach Anhören der Gemeinde die Bestände der minimalen Basisorganisation.
+###### § 4 Stützpunktfeuerwehr
 
-###### § 5[^2] Stützpunktfeuerwehren
+<sup>1</sup> Die Stützpunktfeuerwehr
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt legt die Organisation der Stützpunkte fest. Die Stützpunktfeuerwehr gliedert sich in eine Ortsfeuerwehr für die Bedürfnisse der eigenen Gemeinde sowie in Einsatzformationen für die regionale oder kantonale Hilfeleistung bei grösseren Schadenereignissen.
+- a. erfüllt die Aufgaben der Ortsfeuerwehr und
+- b. leistet Hilfe bei regionalen Sonder- und Grossereignissen.
 
-<sup>2</sup> Die Gebäudeversicherungsanstalt trägt die zusätzlichen Kosten für die Investitionen, den Unterhalt und den Betrieb der Stützpunktaufgaben. Sie stellt den Stützpunktgemeinden die zusätzliche Ausrüstung zur Verfügung.
+<sup>2</sup> Die GVZ trägt die zusätzlichen Kosten für die Investitionen, den Unterhalt und den Betrieb der Stützpunktaufgaben. Sie stellt den Stützpunktgemeinden die zusätzliche Ausrüstung zur Verfügung.
 
 <sup>3</sup> Sie vereinbart mit den Gemeinden für die Betriebs- und Unterhaltsleistungen der Stützpunktfeuerwehren Pauschalbeiträge.
 
-###### § 5a[^6] Einsätze ausserhalb der Standortgemeinde
+###### § 5 Berufsfeuerwehr
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt übernimmt die Kosten für die Einsätze der Stützpunktfeuerwehr ausserhalb der Standortgemeinde, sofern
+Bezeichnet die GVZ Berufsfeuerwehren als Stützpunktfeuerwehren, nehmen diese die Stützpunktaufgaben mit der gleichen Basisorganisation wahr wie die übrigen Stützpunktfeuerwehren.
 
-- a. der Einsatz der örtlich zuständigen Feuerwehr nicht möglich war oder deren Mittel nicht ausgereicht hätten und
-- b. vom Verursacher kein Ersatz erhältlich ist.
+###### § 6 Betriebsfeuerwehr, Betriebslöschzug
 
-<sup>2</sup> Bei A-, B- oder C-Ereignissen im Sinne der Verordnung über den ABC-Schutz vom 28. Februar 2007[^3] übernimmt die Gebäudeversicherungsanstalt auch die Kosten für Einsätze innerhalb der Standortgemeinde.[^7]
+Die GVZ legt Organisation und Bestand einer Betriebsfeuerwehr oder eines Betriebslöschzuges entsprechend den betrieblichen Verhältnissen und Bedürfnissen im Einvernehmen mit der Standortgemeinde und dem Betrieb fest.
 
-###### § 6 Stützpunktfeuerwehr mit Berufsfeuerwehr
+###### § 7 Übernahme von Einsatzkosten
 
-Die Stützpunktfeuerwehren mit Berufsfeuerwehren bauen auf der gleichen Basisorganisation auf.
+<sup>1</sup> Leistet eine Feuerwehr Nachbarschaftshilfe oder wird eine Stützpunktfeuerwehr ausserhalb der Standortgemeinde eingesetzt, übernimmt die GVZ die Einsatzkosten, sofern
 
-###### § 7[^2] Betriebsfeuerwehr
+- a. die aufbietende Gemeinde oder Feuerwehrorganisation die Leistungsvorgaben der GVZ erfüllt,
+- b. der Einsatz der aufgebotenen Feuerwehr bzw. der Stützpunktfeuerwehr notwendig war und
+- c. von der Verursacherin oder vom Verursacher kein Kostenersatz erhältlich ist.
 
-Die Organisation und der Bestand einer Betriebsfeuerwehr werden von der Gebäudeversicherungsanstalt entsprechend den betrieblichen Verhältnissen und Bedürfnissen im Einvernehmen mit der Standortgemeinde und dem Betrieb festgelegt.
+<sup>2</sup> Die GVZ übernimmt die Kosten für Einsätze der Feuerwehren bei Verkehrsunfällen und Fahrzeugbränden sowie bei A-, B- oder C-Ereignissen, sofern die Kosten nicht gestützt auf §§ 28 und 29 FFG erhältlich gemacht werden können.
 
-###### § 7a[^8] Berufsfeuerwehr Flughafen Zürich – 1. Organisation und Einsatzgebiet
+###### § 8 Zusammenarbeit der Gemeinden
 
-<sup>1</sup> Der Flughafen Zürich unterhält eine Berufsfeuerwehr als Betriebsfeuerwehr.
+Benachbarte Gemeinden können im Einvernehmen mit der GVZ
 
-<sup>2</sup> Das Einsatzgebiet der Feuerwehr Flughafen Zürich umfasst das Flughafenareal mit Gebäuden und Anlagen.
+- a. sich für den Betrieb einer gemeinsamen Feuerwehr zusammenschliessen,
+- b. für einen rascheren Feuerwehreinsatz die Zuteilung einzelner Gemeindeteile zum Einsatzgebiet der Nachbargemeinde vereinbaren.
 
-###### § 7b[^8] 2. Einsatzleitung
+###### § 9 Besondere Einsatzbereiche
 
-<sup>1</sup> Die Einsatzleitung liegt bei Schadenereignissen, die den Einsatz einer Ortsfeuerwehr erfordern, beim Kommandanten der Feuerwehr Flughafen Zürich.
+Die GVZ kann für Einsätze bei Werken mit besonderen Risiken wie Autobahnen, Tunnels, Kraftwerke die zuständigen Feuerwehren bezeichnen.
 
-<sup>2</sup> Bei Schadenereignissen, die den Einsatz der Stützpunktfeuerwehr Kloten erfordern, leistet diese auf dem gesamten Flughafenareal ihren Einsatz als Ortsfeuerwehr. Die Einsatzleitung verbleibt beim Kommandanten der Feuerwehr Flughafen Zürich.
+###### § 10 Kantonale Einsatzleiter
 
-<sup>3</sup> Ist der Einsatz einer weiteren Stützpunktfeuerwehr erforderlich, übernimmt der ranghöchste Feuerwehroffizier dieses Stützpunkts die Einsatzleitung.
+<sup>1</sup> Die GVZ ernennt erfahrene Feuerwehroffizierinnen und -offiziere zu kantonalen Einsatzleiterinnen und Einsatzleitern.
 
-###### § 8 Zusammenarbeit der Gemeinden und besondere Einsatzbereiche
+<sup>2</sup> Die kantonalen Einsatzleiterinnen und Einsatzleiter
 
-<sup>1</sup> Benachbarte Gemeinden können sich im Einvernehmen mit der Gebäudeversicherungsanstalt[^2] für den Betrieb einer gemeinsamen Feuerwehr zusammenschliessen oder für einen rascheren Feuerwehreinsatz die Zuteilung einzelner Gemeindeteile zum Einsatzgebiet der Nachbargemeinde vereinbaren.
+- a. nehmen bei Bedarf Einsitz in die kantonale Führungsorganisation,
+- b. unterstützen die örtliche Einsatzleiterin oder den örtlichen Einsatzleiter bei Sonder- und Grossereignissen,
+- c. übernehmen in Absprache mit den Gemeinden die Einsatzleitung.
 
-<sup>2</sup> Einsätze bei Werken mit besonderen Risiken wie Autobahnen, Tunnels, Kraftwerke kann die Gebäudeversicherungsanstalt[^2] hiefür geeigneten Feuerwehren übertragen.
+<sup>3</sup> Die GVZ regelt die Einzelheiten.
 
-###### § 9[^2] Zusammenarbeit mit Partnerorganisationen
+###### § 11 Koordination mit Partnerorganisationen
 
-<sup>1</sup> Die Kantonale Feuerwehr koordiniert die Zusammenarbeit zwischen den Feuerwehren und den Partnerorganisationen.
+<sup>1</sup> Die Kantonale Feuerwehr koordiniert die Aufgaben der Feuerwehr mit denjenigen der Partnerorganisationen im Sinne des Bevölkerungsschutzgesetzes vom 4. Februar 2008[^3].
 
-<sup>2</sup> Zu den Partnerorganisationen zählen insbesondere die Polizei, das sanitätsdienstliche Rettungswesen, die technischen Betriebe und der Zivilschutz.
+<sup>2</sup> Die Starkstromunternehmungen stellen den Feuerwehren elektrotechnisch ausgebildetes Personal für die Ausbildung von Feuerwehrleuten und den Ernstfalleinsatz zur Verfügung.
 
-<sup>3</sup> Die Starkstromunternehmungen stellen den Feuerwehren elektrotechnisch ausgebildetes Personal für die Ausbildung von Feuerwehrleuten und den Ernstfalleinsatz zur Verfügung.
+###### § 12 Unfall- und Krankenversicherung
 
-###### § 10 Unfall- und Krankenversicherung
+Die Gemeinden und Betriebe sorgen dafür, dass gegen die Folgen von Unfall und Krankheit, deren Ursache der Feuerwehrdienst ist, versichert sind:
 
-<sup>1</sup> Die Gemeinden und Betriebe sorgen dafür, dass ihre Feuerwehrleute gegen die Folgen von Unfall und Krankheit, deren Ursache der Feuerwehrdienst ist, versichert sind.
+- a. ihre Feuerwehrleute,
+- b. Drittpersonen, die von der Feuerwehr zur Mithilfe herangezogen werden.
 
-<sup>2</sup> Die gleiche Verpflichtung obliegt den Gemeinden und Betrieben gegenüber Drittpersonen, die von der Feuerwehr zur Mithilfe herangezogen werden.
+# C. Ausbildung und Alarmierung der Feuerwehr
 
-# 3. Ausbildung
+###### § 13 Kurse und Übungen
 
-###### § 11 Kurse und Übungen
+<sup>1</sup> Die Ausbildung der Feuerwehrleute erfolgt nach den Weisungen der GVZ.
 
-<sup>1</sup> Die Ausbildung der Feuerwehrleute erfolgt nach den Weisungen der Gebäudeversicherungsanstalt.[^2]
+<sup>2</sup> Die GVZ führt Grund-, Beförderungs-, Fach- und Weiterbildungskurse durch und kann die zu diesem Zweck erforderliche Infrastruktur beschaffen, erstellen und betreiben.
 
-<sup>2</sup> Die Gebäudeversicherungsanstalt führt Grund-, Beförderungs-, Fach- und Weiterbildungsmodule durch und kann die zu diesem Zweck erforderliche Infrastruktur beschaffen, erstellen und betreiben.[^2]
+<sup>3</sup> Die Gemeinden und Betriebe sorgen für regelmässige Übungen, an denen der in den Kursen vermittelte Stoff gefestigt wird.
 
-<sup>3</sup> Die Gemeinden und Betriebe sorgen für regelmässige Übungen, an welchen der in den Kursen vermittelte Stoff gefestigt wird.
+###### § 14 Kurskosten und Entschädigungen
 
-###### § 12 Kurskosten und Entschädigungen
+<sup>1</sup> Die GVZ trägt die Kosten der von ihr durchgeführten oder veranlassten Kurse.
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt trägt die Kosten der von ihr durchgeführten oder veranlassten Kurse.[^2] Die Feuerwehren führen gemeinsame Übungen mit dem Zivilschutz und mit anderen Organisationen durch.
+<sup>2</sup> Bei den von ihr durchgeführten oder veranlassten Kursen richtet die GVZ eine Ausbildungskursentschädigung an die Arbeitgeberinnen und Arbeitgeber der Kursteilnehmenden und an selbstständig erwerbende Kursteilnehmende aus. Die Entschädigung erfolgt pauschal entsprechend dem Beschäftigungsgrad und nach Massgabe der Ansätze für den Erwerbsersatz.
 
-<sup>2</sup> Bei den von ihr durchgeführten oder veranlassten Kursen kann die Gebäudeversicherungsanstalt eine Lohnausfallentschädigung an die Arbeitgeber der Kursteilnehmer und an selbstständig erwerbende Kursteilnehmer ausrichten.[^6]
+###### § 15 Alarmierung
 
-# <sup>3</sup> a. Alarmierung[^6]
+<sup>1</sup> Die GVZ beschafft und unterhält Alarmierungskomponenten zur raschen und sicheren Alarmierung der Einsatzkräfte. Sie errichtet die dazu erforderlichen Einsatzleitzentralen und legt das Alarmierungskonzept fest.
 
-###### § 13[^2] Alarmierung
+<sup>2</sup> Sie kann anderen Organisationen Alarmierungskomponenten gegen Verrechnung der Kosten zur Verfügung stellen.
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt beschafft und unterhält Alarmierungskomponenten auf technisch neustem Stand zur raschen und sicheren Alarmierung der Einsatzkräfte. Sie errichtet die dazu erforderlichen Regionalen Alarmzentralen und legt das Alarmierungskonzept fest.
+# D. Aufgaben Dritter
 
-<sup>2</sup> Sie kann gegen Verrechnung Alarmierungskomponenten anderen Organisationen zur Verfügung stellen.
+###### § 16 Löschwasserversorgung
 
-# 4. Pflichten Privater
+<sup>1</sup> Gemeinden, Genossenschaften, Korporationen und Privatpersonen mit eigener Wasserversorgung sind dafür verantwortlich, dass die Wasserversorgung jederzeit in der Lage ist, genügend Wasser mit ausreichendem Druck für die Schadenbekämpfung abzugeben. Die GVZ erlässt im Einvernehmen mit der Baudirektion Richtlinien über die Löschwasserversorgung.
 
-###### § 14 Löschwasserversorgung
+<sup>2</sup> Grundeigentümerinnen und Grundeigentümer
 
-<sup>1</sup> Gemeinden, Genossenschaften, Korporationen und Privatpersonen mit eigener Wasserversorgung sind dafür verantwortlich, dass die Wasserversorgung jederzeit in der Lage ist, genügend Wasser mit ausreichendem Druck für die Schadenbekämpfung abzugeben. Die Gebäudeversicherungsanstalt erlässt Richtlinien für die Ausführung der Hydrantenanlagen.[^2]
+- a. dulden die Erstellung und den Unterhalt der für die Feuerwehr erforderlichen Wasserbezugsanlagen,
+- b. dulden die Benützung der Wasserbezugsanlagen durch die Feuerwehr,
+- c. ermöglichen jederzeit Zugang zu den Wasserbezugsanlagen,
+- d. überlassen der Feuerwehr die Wasserbezugsanlagen für Einsatz- und Übungszwecke unentgeltlich.
 
-<sup>2</sup> Die Grundeigentümer haben die Erstellung, den Unterhalt und die Benützung der erforderlichen Wasserbezugsorte für die Feuerwehr zu dulden und den Zugang jederzeit zu ermöglichen. Sie sind verpflichtet, der Feuerwehr die Wasserbezugsorte für Einsatz- und Übungszwecke unentgeltlich zu überlassen.
+<sup>3</sup> Die Gemeinden stellen der GVZ die nachgeführten Wasserversorgungsnetzpläne unentgeltlich zur Verfügung.
 
-<sup>3</sup> Die Gemeinden stellen der Gebäudeversicherungsanstalt die nachgeführten Wasserversorgungsnetzpläne zur Verfügung.[^2]
+###### § 17 Objekte mit erhöhtem Risiko
 
-###### § 15 Objekte mit besonderen Risiken
+<sup>1</sup> Wer ein Objekt mit erhöhtem Risiko oder erschwerten Einsatzbedingungen zum Eigentum hat oder wer ein solches Objekt betreibt,
 
-<sup>1</sup> Die Eigentümer oder Betreiber von Objekten mit besonderen Risiken oder erschwerten Einsatzbedingungen stellen der Feuerwehr aktualisierte Brandschutz- und Feuerwehreinsatzpläne, nach Vorgaben der Gebäudeversicherungsanstalt, unentgeltlich zur Verfügung.[^2]
+- a. stellt der Feuerwehr nach Vorgaben der GVZ aktualisierte Brandschutz- und Feuerwehreinsatzpläne unentgeltlich zur Verfügung,
+- b. trägt die Kosten für die Erstellung und Nachführung der Brandschutz- und Feuerwehreinsatzpläne.
 
-<sup>2</sup> Die Kosten für die Erstellung und Nachführung der Brandschutz- und Einsatzpläne trägt der Eigentümer oder Betreiber des Objektes.[^6]
+<sup>2</sup> Die Besitzerinnen und Besitzer von Futterstöcken nehmen nach jeder Ernte an jedem Futterstock Temperaturmessungen vor und treffen die nötigen Massnahmen zur Verhütung einer Selbstentzündung. Werden Temperaturen über 55 Grad Celsius gemessen, wird unverzüglich die Feuerwehr benachrichtigt.
 
-<sup>3</sup> Die Futterstockbesitzer nehmen nach jeder Ernte an jedem Futterstock Temperaturmessungen vor und treffen die nötigen Massnahmen zur Verhütung einer Selbstentzündung. Werden Temperaturen über 55 Grad Celsius gemessen, wird unverzüglich die Feuerwehr benachrichtigt.
+# E. Inkrafttreten
 
-# 5. Übergangs- und Schlussbestimmungen
+###### § 18
 
-###### § 16[^9]
+Diese Verordnung tritt am 1. Juni 2009 in Kraft.
 
-###### § 17[^10]
-
-###### § 18 Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 1995 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über die Feuerwehr vom 7. März 1979 aufgehoben.
-
-###### § 19
-
-Die Gebäudeversicherungsanstalt[^2] erlässt Vorschriften für den Vollzug.
-
-[^1]: OS 52, 995.
-[^2]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 334). In Kraft seit 1. Januar 2003.
-[^3]: LS 528.1.
-[^4]: Fassung gemäss RRB vom 28. Februar 2007 (OS 62, 86; ABl 2007, 380). In Kraft seit 1. April 2007.
-[^5]: Aufgehoben durch RRB vom 17. Dezember 1997 (OS 54, 461). In Kraft seit 1. Januar 1998.
-[^6]: Eingefügt durch RRB vom 20. November 2002 (OS 57, 334). In Kraft seit 1. Januar 2003.
-[^7]: Eingefügt durch RRB vom 28. Februar 2007 (OS 62, 86; ABl 2007, 380). In Kraft seit 1. April 2007.
-[^8]: Eingefügt durch RRB vom 23. Dezember 1998 (OS 54, 971). In Kraft seit 1. Januar 1999.
-[^9]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 334). In Kraft seit 1. Januar 2003.
-[^10]: Aufgehoben durch RRB vom 25. Juni 1997 (OS 54, 131). In Kraft seit 1. Juli 1997.
+[^1]: OS 64, 188; Begründung siehe ABl 2009, 642.
+[^2]: LS 861.1.
+[^3]: LS 520.
