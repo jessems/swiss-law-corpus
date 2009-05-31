@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29466/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/29467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -145,8 +145,8 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
-e) der Psychosoziale Dienst (PSD);
-f) der Kinder- und Jugendpsychiatrische Dienst (KJPD);
+e) …
+f) …
 g) der Dienst für Familienplanung und Sexualinformation (FSD);
 h) …
 i) das Sozialvorsorgeamt (SVA);
@@ -155,7 +155,8 @@ k) das Jugendamt (JA);
 l) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Freiburger Spitalnetz (FSN);
-b) das Kantonale Psychiatrische Spital (KPS);
+b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit
+(FPN);
 c) die Kantonale Sozialversicherungsanstalt (KSVA).
 Art. 6
 
@@ -184,30 +185,23 @@ GBGl, GBBr, GBVi).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Finanzinspektorat (FI);
 b) die Pensionskasse des Staatspersonals (PKSPF).
-Art. 7
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-Der Raumplanungs-, Umwelt und Baudirektion sind folgende
-Verwaltungseinheiten unterstellt:
+
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-a)
-b)
-c)
-d)
-e)
-f)
-
 122.0.13
 
-das Generalsekretariat (GS-RUBD);
-das Bau- und Raumplanungsamt (BRPA);
-das Amt für Umwelt (AfU);
-das Tiefbauamt (TBA);
-das Autobahnamt (ABA);
-das Hochbauamt (HBA).
-
+Art. 7
+Raumplanungs-, Umwelt- und Baudirektion (RUBD)
+Der Raumplanungs-, Umwelt und Baudirektion sind folgende
+Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-RUBD);
+b) das Bau- und Raumplanungsamt (BRPA);
+c) das Amt für Umwelt (AfU);
+d) das Tiefbauamt (TBA);
+e) das Autobahnamt (ABA);
+f) das Hochbauamt (HBA).
 Art. 8
 Staatskanzlei (SK)
 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
@@ -232,13 +226,14 @@ Vollzug und Inkrafttreten
 Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
 die am 1. Januar 2003 in Kraft tritt.
 
-Anhang
-[Die Organigramme der Direktionen und der Staatskanzlei können in der
-SGF und in der PDF-Datei eingesehen werden.]
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
+
+Anhang
+[Die Organigramme der Direktionen und der Staatskanzlei können in der
+SGF eingesehen werden.]
 
 6
