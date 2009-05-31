@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20070401-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Chemikaliengesetzgebung
 813.153.1
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 1. April 2007)
+vom 18. Mai 2005 (Stand am 1. Juni 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
@@ -141,10 +141,9 @@ Diese Verordnung tritt am 1. August 2005 in Kraft.
 SR 172.041.1
 SR 172.041.1
 
-813.153.1
-
 Chemikaliengebührenverordnung
 
+813.153.1
 Anhang6
 (Art. 4 Abs. 1)
 
@@ -162,13 +161,14 @@ technische Beschreibung nach Artikel 19 Buchstabe a
 ChemV
 
 1.2
+1.3
+
+1 000–13 000
 
 technische Beschreibung nach Artikel 19 Buchstaben b und c
 ChemV
 
 500– 8 000
-
-1.3
 
 technische Beschreibung nach Artikel 19 Buchstabe d
 ChemV
@@ -190,33 +190,32 @@ ChemV
 
 500– 7 500
 
-2.2
-
 Prüfnachweise nach Artikel 60 Absatz 1 Buchstabe b
 ChemV
 
 1 000–12 000
-
-2.3
 
 Prüfnachweise nach Artikel 60 Absatz 2 Buchstabe a
 ChemV
 
 500–12 000
 
-2.4
-
 Prüfnachweise nach Artikel 60 Absatz 2 Buchstabe b
 ChemV
 
 1 000–12 000
 
-2.5
-
 Prüfnachweise nach Artikel 60 Absatz 2 Buchstabe c
 ChemV
 
 2 000–25 000
+
+2.2
+2.3
+2.4
+2.5
+
+500
 
 3
 
@@ -236,33 +235,13 @@ Zubereitung (Art. 43 Abs. 2 ChemV)
 Bearbeitung eines Antrages zur Erleichterung
 der Kennzeichnung (Art. 47 Abs. 1bis ChemV)
 
-5
-
-Übergangsregelungen
-
-5.1
-
-Prüfung von Anmeldungen neuer Stoffe nach Artikel 107
-ChemV
-
-5.2
-
-Prüfung einer Mitteilung nach Artikel 108 ChemV
-
 6
 7
 
-1 000–13 000
-
-500
-
 200– 1 000
 
-500– 2 500
-500
-
-Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007, in Kraft seit 1. April 2007
-(AS 2007 857).
+Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007 (AS 2007 857) und Ziff. III der V vom
+22. April 2009, in Kraft seit 1. Juni 2009 (AS 2009 1759).
 SR 813.11
 
 3
@@ -273,7 +252,7 @@ Chemikalien
 
 II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20058
 (VBP)
-Die Gebührenrahmen in den Ziffern 1.1; 1.2.1; 1.2.3; 1.5 und 1.6 sind auf Biozidprodukte mit einem Wirkstoff ausgerichtet. Pro weiterer Wirkstoff werden
+Die Gebührenrahmen in den Ziffern 1.1; 1.2.1; 1.2.3; 1.5 und 1.6 sind auf Biozidprodukte mit einem Wirkstoff ausgerichtet. Pro weiterem Wirkstoff werden
 zusätzliche 720 Franken verrechnet. Für Biozidprodukte, die Mikroorganismen
 enthalten, wird ein Zuschlag von 1000–5000 Franken berechnet.
 Franken
@@ -293,7 +272,7 @@ Zulassung ZnL nach Artikel 7 Buchstabe a Ziffer 2 VBP
 
 1.2.1
 
-mit Empfehlung einer Behörde eines EU- oder EFTAMitgliedstaates (Art. 17 Abs. 3VBP)
+mit Empfehlung einer Behörde eines EU- oder EFTAMitgliedstaates (Art. 17 Abs. 3 VBP)
 
 7 200– 28 800
 
@@ -314,6 +293,12 @@ bereits zugelassen wurde
 
 Zulassung ZN nach Artikel 7 Buchstabe a Ziffer 3 VBP
 
+4 000– 11 500
+
+600–
+
+2 300
+
 1.4
 
 Zulassung ZA nach Artikel 7 Buchstabe a Ziffer 5 VBP
@@ -325,13 +310,6 @@ Zulassung ZA nach Artikel 7 Buchstabe a Ziffer 5 VBP
 Registrierung nach Artikel 7 Buchstabe b VBP
 
 2 300–
-
-4 000– 11 500
-
-600–
-
-2 300
-4 800
 
 1.6
 
@@ -356,12 +334,14 @@ einer Rahmenformulierung nach Artikel 15 VBP
 
 500
 
-2
-
 Bewilligung eines Versuches im Bereich Forschung und
 Entwicklung nach Artikel 32 VBP
 
 1 300– 32 000
+
+2
+
+4 800
 
 3
 
@@ -419,12 +399,11 @@ Buchstaben a–d VBP
 
 4.2
 
+5
+
 bei Aufnahme der Wirkstoffe in die Listen I oder IA, mit
 Anpassung der bestehenden Verfügung (Art. 22 Abs. 2
 VBP)
-
-5
-
 Widerruf nach Artikel 25 VBP
 
 6
@@ -441,11 +420,13 @@ VBP
 Zulassung ZnL nach Artikel 62 Absätze 2 und 3 VBP
 
 500– 10 000
+
 1 600–
 
 6 400
 
 500– 10 000
+
 200
 17 900– 71 600
 
@@ -470,7 +451,7 @@ Tag und Person
 
 900
 
-Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer VI
+Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer IV
 Absatz 3 des Anhangs der Verordnung vom 9. November 200111 über die Gebühren
 des Schweizerischen Heilmittelinstituts.
 
@@ -479,8 +460,10 @@ des Schweizerischen Heilmittelinstituts.
 11
 
 SR 814.81
-SR 813.116.5
-SR 812.214.5
+SR 813.112.1
+[AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute:
+die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 22. Juni 2006
+(SR 812.214.5).
 
 5
 
