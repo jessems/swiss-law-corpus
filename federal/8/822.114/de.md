@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564"
 title: "Verordnung 4 vom 18. August 1993 zum Arbeitsgesetz (ArGV 4) (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung)"
 short: "ArGV 4"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20081201-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Arbeitsgesetz
 
 (ArGV 4)
 (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung)1
-vom 18. August 1993 (Stand am 1. Dezember 2008)
+vom 18. August 1993 (Stand am 1. Juni 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 und 40 des Arbeitsgesetzes vom 13. März 19642
@@ -28,7 +28,7 @@ verordnet:
 1. Kapitel: Geltungsbereich4
 Art. 1
 
-...5
+…5
 
 1 Diese Verordnung regelt:
 
@@ -118,9 +118,10 @@ geplanten Einrichtungen ein Überschreiten der Mengenschwellen nach dem
 Anhang 1.1 der Störfallverordnung vom 27. Februar 199110 erlauben;
 
 m.11 Betriebe, die mit Mikroorganismen der Gruppe 3 oder 4 nach Artikel 3
-Absatz 2 der Verordnung vom 25. August 199912 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen
-umgehen;
-n.13 Betriebe mit Lagern oder Räumen, in denen die Luftzusammensetzung in potenziell gesundheitsschädlicher Weise vom natürlichen Zustand abweicht,
+Absatz 2 der Verordnung vom 25. August 199912 über den Schutz der
+Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen umgehen;
+n.13 Betriebe mit Lagern oder Räumen, in denen die Luftzusammensetzung in
+potenziell gesundheitsschädlicher Weise vom natürlichen Zustand abweicht,
 namentlich indem der Sauerstoffgehalt unter 18 Prozent liegt;
 o.14 Betriebe mit Arbeitsmitteln im Sinne von Artikel 49 Absatz 2 Ziffern 1, 2
 oder 6 der Verordnung vom 19. Dezember 198315 über die Verhütung von
@@ -219,7 +220,8 @@ a.
 17
 18
 
-der Raum, im rechten Winkel zu den Fassadenfenstern gemessen, eine geringe Tiefe aufweist;
+der Raum, im rechten Winkel zu den Fassadenfenstern gemessen, eine
+geringe Tiefe aufweist;
 
 Ursprünglich vor Art. 4. Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit
 1. Aug. 2000 (AS 2000 1636).
@@ -240,9 +242,9 @@ bei künstlicher Lüftung die Luft durch eine heruntergehängte Decke eingeführ
 
 c.
 
-die im betreffenden Raum geplante Arbeit im wesentlichen sitzend und unter
-geringer körperlicher Beanspruchung ausgeführt wird und das vorgesehene
-Arbeitsverfahren die Raumluft und das Raumklima nicht oder nur geringfügig belastet.
+die im betreffenden Raum geplante Arbeit im Wesentlichen sitzend und
+unter geringer körperlicher Beanspruchung ausgeführt wird und das vorgesehene Arbeitsverfahren die Raumluft und das Raumklima nicht oder nur
+geringfügig belastet.
 
 4 Die Behörde schreibt grössere Raumhöhen vor, wenn es die Gesundheitsvorsorge
 
@@ -309,8 +311,7 @@ Fluchtwege
 
 1 Arbeitsplätze, Räume, Gebäude und Betriebsgelände müssen bei Gefahr jederzeit
 
-rasch und sicher verlassen werden können. Verkehrswege, die bei Gefahr als
-Fluchtwege dienen, sind zweckmässig zu kennzeichnen und stets frei zu halten.
+rasch und sicher verlassen werden können. Verkehrswege, die bei Gefahr als Fluchtwege dienen, sind zweckmässig zu kennzeichnen und stets frei zu halten.
 2 Als Fluchtweg gilt der kürzeste Weg, der Personen zur Verfügung steht, um von
 
 einer beliebigen Stelle in Bauten und Anlagen ins Freie an einen sicheren Ort zu
@@ -351,7 +352,7 @@ der Stufen sind so zu bemessen, dass ein sicheres und bequemes Begehen gewährle
 
 sehen. Umwandete Treppen müssen beidseitig Handläufe aufweisen; für Treppen,
 die weniger als 1,5 m breit sind, genügen Handläufe auf einer Seite.
-5−7 ...23
+5−7 …23
 
 21
 22
@@ -485,13 +486,6 @@ als 1,2 m betragen.
 6 Bei natürlicher Lüftung sollen in Fassadenfenstern und Dachlichtern in der Regel
 
 auf 100 m2 Bodenfläche mindestens 3 m2 zur Lüftung geöffnet werden können.
-Art. 18
-
-Lüftungsanlagen
-
-1 Lüftungsanlagen müssen aus geeigneten Materialien bestehen. Insbesondere müs-
-
-sen Abluftanlagen für brennbare Gase, Dämpfe, Nebel und feste Stoffe aus nicht-
 
 25
 
@@ -501,10 +495,15 @@ Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 7
 
 822.114
+Art. 18
 
 Arbeitnehmerschutz
 
-brennbarem, beim Vorliegen besonderer Verhältnisse mindestens aus schwer brennbarem Material bestehen und dürfen nicht zu Funkenbildung Anlass geben.
+Lüftungsanlagen
+
+1 Lüftungsanlagen müssen aus geeigneten Materialien bestehen. Insbesondere müs-
+
+sen Abluftanlagen für brennbare Gase, Dämpfe, Nebel und feste Stoffe aus nichtbrennbarem, beim Vorliegen besonderer Verhältnisse mindestens aus schwer brennbarem Material bestehen und dürfen nicht zu Funkenbildung Anlass geben.
 2 Die Ausmündungen sind so anzuordnen, dass keine Entzündung durch äussere
 
 Einwirkung eintreten kann.
@@ -559,15 +558,6 @@ und der Arbeitsverfahren, zum Schutz der Arbeitnehmer vorschreiben, dass:
 
 8
 
-a.
-
-Gebäude oder Räume in Brandabschnitte unterteilt oder freistehende oder
-eingeschossige Gebäude erstellt werden;
-
-b.
-
-genügende Sicherheitsabstände eingehalten werden;
-
 Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
@@ -578,6 +568,15 @@ Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
 
 822.114
+
+a.
+
+Gebäude oder Räume in Brandabschnitte unterteilt oder freistehende oder
+eingeschossige Gebäude erstellt werden;
+
+b.
+
+genügende Sicherheitsabstände eingehalten werden;
 
 c.
 
@@ -590,9 +589,10 @@ d.
 die Fluchtwege von den einzelnen Arbeitsplätzen zu den Ausgängen eine der
 Gefährdung entsprechende Länge nicht überschreiten.
 
-3 Herstellung,
+3 Herstellung, Verarbeitung, Handhabung und Lagerung von besonders brandgefähr-
 
-Verarbeitung, Handhabung und Lagerung von besonders brandgefährlichen Stoffen in Räumen unter dem Erdboden können ausnahmsweise zugelassen werden, wenn die Sicherheit gewährleistet bleibt.
+lichen Stoffen in Räumen unter dem Erdboden können ausnahmsweise zugelassen
+werden, wenn die Sicherheit gewährleistet bleibt.
 Art. 21
 
 c. Höchstzahl der Arbeitnehmer, Betriebseinrichtungen,
@@ -617,13 +617,18 @@ d.
 
 die zu treffenden organisatorischen Massnahmen.
 
-...30
+…30
 Art. 22
 
 Betriebe mit Explosionsgefahr
 a. Geltungsbereich31
 
 Die Bestimmungen dieses Abschnitts gelten für Betriebe und Betriebsteile, in denen:
+
+29
+30
+31
+
 a.
 
 bei der Herstellung, Verarbeitung, Handhabung oder Lagerung brennbarer
@@ -637,32 +642,24 @@ c.
 
 Explosivstoffe hergestellt, verarbeitet, gehandhabt oder gelagert werden.
 
-Art. 23
-
-b. Bauweise32
-
-1 Fabrikationsräume sind nötigenfalls mit leichten Bauelementen in der Weise zu
-
-versehen, dass die Gefährdung von Arbeitnehmern in benachbarten Gebäuden, Räu29
-30
-31
-32
-
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
 Tit. aufgehoben durch Ziff. I der V vom 10. Mai 2000 (AS 2000 1636).
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
 
 9
 
 822.114
+Art. 23
 
 Arbeitnehmerschutz
 
-men und auf Verkehrswegen sowie in der Umgebung im Fall einer Explosion soweit
+b. Bauweise32
+
+1 Fabrikationsräume sind nötigenfalls mit leichten Bauelementen in der Weise zu
+
+versehen, dass die Gefährdung von Arbeitnehmern in benachbarten Gebäuden, Räumen und auf Verkehrswegen sowie in der Umgebung im Fall einer Explosion soweit
 möglich vermindert wird.
 2 Zwischen Gebäuden und zum Schutz von Verkehrswegen sowie der Umgebung
 
@@ -719,11 +716,14 @@ beschaffen sein, dass die Räume beim Betreten nicht verunreinigt werden.
 
 gen ist durch gut sichtbare Anschriften Unbefugten der Zutritt zu verbieten.
 
+32
 33
 34
 
 10
 
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
@@ -879,19 +879,21 @@ Krankheiten oder von Überbeanspruchung der Arbeitnehmer besonders gross
 ist.
 
 2. Abschnitt: Unterstellungsverfahren
-Art. 32
+Art. 3241
 
-Antrag auf Unterstellung
+Grundsatz
 
 1 Die kantonale Behörde ermittelt jeden Betrieb oder Betriebsteil, der die Vorausset-
 
-zungen eines industriellen Betriebes erfüllt, und beantragt dem Bundesamt schriftlich
-und begründet die Unterstellung unter die Sondervorschriften für industrielle Betriebe.41
-2 Der Antrag auf Unterstellung kann auch von der SUVA gestellt werden.
-3 Der Arbeitgeber hat der Behörde in einem Fragebogen Auskunft über die für die
+zungen eines industriellen Betriebes erfüllt, und leitet das Verfahren zur Unterstellung unter die Sondervorschriften für industrielle Betriebe ein.
+2 Die
 
-Unterstellung massgebenden Tatsachen zu geben; er kann sich dabei zur Frage der
-Unterstellung äussern. Der Fragebogen ist dem Antrag beizulegen.
+SUVA kann bei der kantonalen Behörde die Unterstellung eines Betriebs
+beantragen.
+
+3 Der Arbeitgeber muss der kantonalen Behörde in einem Fragebogen Auskunft über
+
+die für die Unterstellung maßgebenden Tatsachen geben.
 Art. 33
 
 Unterstellungsverfügung
@@ -901,55 +903,59 @@ Unterstellungsverfügung
 
 industrieller Betrieb auf einen anderen Arbeitgeber über, so dauert die Unterstellung
 fort, und die Unterstellungsverfügung ist entsprechend zu ändern.
-Art. 34
+Art. 3443
 
 Aufhebung der Unterstellung
 
 1 Erfüllt ein unterstellter Betrieb die Voraussetzungen für die Unterstellung nicht
 
-mehr, so hebt das Bundesamt die Unterstellung auf.
-2 Die Unterstellung wird insbesondere aufgehoben, wenn seit einem Jahr weniger als
+mehr, so hebt die kantonale Behörde die Unterstellung auf.
+2 Die
 
-sechs Arbeitnehmer im Betrieb beschäftigt werden oder diese Mindestzahl voraussichtlich nicht mehr erreicht wird.
-3 Die Artikel 32 Absätze 1 und 2 sowie 33 Absatz 1 sind sinngemäss anwendbar.
+Unterstellung wird insbesondere aufgehoben, wenn im Fall von Artikel 5
+Absatz 2 Buchstabe a des Gesetzes die Zahl von sechs Arbeitnehmern im Betrieb:
+a.
 
-Art. 35
+seit einem Jahr unterschritten wird; oder
 
-Eröffnung der Verfügung
+b.
 
-1 Die Verfügung über die Unterstellung eines Betriebes oder Betriebsteiles unter die
+seit weniger als einem Jahr unterschritten wird und voraussichtlich nicht
+mehr erreicht wird.
 
-Sondervorschriften für industrielle Betriebe oder über die Aufhebung der Unterstellung wird dem Arbeitgeber vom Bundesamt schriftlich und begründet eröffnet.
+3 Die SUVA kann die Aufhebung der Unterstellung beantragen.
 
 41
 42
+43
 
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2401).
 Aufgehoben durch Ziff. II 1 der V vom 24. April 2002 (AS 2002 1347).
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2401).
 
 13
 
 822.114
+Art. 3544
 
 Arbeitnehmerschutz
 
-2 Doppel der Verfügung werden der kantonalen Behörde und der SUVA übermit-
+Eröffnung der Verfügung
 
-telt.43
-Art. 3644
+1 Die kantonale Behörde eröffnet dem Arbeitgeber Verfügungen, welche die Unter-
 
-Mitteilungen von Änderungen
+stellung betreffen, mit schriftlicher Begründung.
+2 Die kantonale Behörde stellt dem Bundesamt und der SUVA Kopien der Ver-
 
-1 Die kantonale Behörde hat dem Bundesamt jede ihr zur Kenntnis gelangende Tat-
+fügungen zu.
+Art. 3645
 
-sache mitzuteilen, die zu einer Änderung der Unterstellungsverfügung Anlass geben
-kann.
-2 Das Bundesamt eröffnet die Änderung der Unterstellungsverfügung dem Arbeit-
+Mitteilungen des Bundesamtes an die kantonale Behörde
 
-geber und gibt diese der kantonalen Behörde sowie der SUVA bekannt.
+Das Bundesamt teilt der kantonalen Behörde jede ihm zur Kenntnis gelangende
+Tatsache mit, welche eine Unterstellung betreffen kann.
 
-4. Kapitel:45 Plangenehmigung und Betriebsbewilligung46
+4. Kapitel:46 Plangenehmigung und Betriebsbewilligung47
 1. Abschnitt: Plangenehmigungsverfahren
 Art. 37
 
@@ -965,18 +971,18 @@ Bundesverfahren) ist das Gesuch bei der zuständigen Bundesbehörde (Leitbehörd
 einzureichen.
 3 Bei Anlagen und Bauten des Bundes, die nicht im koordinierten Bundesverfahren
 
-genehmigt werden, ist das Gesuch um Plangenehmigung beim Bundesamt einzureichen.47
+genehmigt werden, ist das Gesuch um Plangenehmigung beim Bundesamt einzureichen.48
 Art. 38
 
 Pläne
 
 1 Folgende Pläne sind im Doppel einzureichen:
 
-43
 44
 45
 46
 47
+48
 
 14
 
@@ -993,10 +999,9 @@ Garderoben und Toiletten, sowie die Lage der Ausgänge, Treppen und Notausgänge
 c.
 
 die Fassadenpläne mit Angabe der Fensterkonstruktionen;
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2401).
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2401).
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
 Ursprünglich vor Art. 17.
@@ -1119,21 +1124,19 @@ Plangenehmigung
 den Entscheid samt einem Doppel der genehmigten Pläne und der Beschreibung zu.
 Das zweite Doppel der Pläne und der Beschreibung ist von der zuständigen Behörde
 während mindestens zehn Jahren aufzubewahren.
-3 Die
+3 Die kantonale Behörde und die Bundesbehörden stellen der SUVA Kopien ihrer
 
-kantonale Behörde und die Bundesbehörden bedienen einander mit einem
-Doppel ihrer Plangenehmigungen; ebenso erhält die SUVA ein Doppel der Plangenehmigung.
+Plangenehmigungen zu.49
 Art. 41
 
 Plangenehmigung im koordinierten Bundesverfahren
 
 1 Das Bundesamt ist die Fachbehörde im koordinierten Bundesverfahren nach den
-
 Artikeln 62a–62c des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 199748 (RVOG) für die Beurteilung, ob eine Plangenehmigung nach Artikel 7 oder 8 des Gesetzes erforderlich ist.49
+21. März 199750 (RVOG) für die Beurteilung, ob eine Plangenehmigung nach Artikel 7 oder 8 des Gesetzes erforderlich ist.51
 2 Die
 
-Leitbehörde hat das Bundesamt in jedem ordentlichen Plangenehmigungsverfahren nach Artikel 62a RVOG zu konsultieren; darüber hinaus ist es zur Mitwirkung beizuziehen, wenn:50
+Leitbehörde hat das Bundesamt in jedem ordentlichen Plangenehmigungsverfahren nach Artikel 62a RVOG zu konsultieren; darüber hinaus ist es zur Mitwirkung beizuziehen, wenn:52
 a.
 
 im koordinierten Bundesverfahren Bauten und Anlagen nach Artikel 7 oder
@@ -1152,17 +1155,19 @@ errichteten Bauten und Anlagen Arbeitnehmer beschäftigt werden.
 3 Das Bundesamt nimmt als Fachbehörde zuhanden der Leitbehörde Stellung zum
 
 eingereichten Plangenehmigungsgesuch und ist für Planbesprechungen beizuziehen,
-soweit es um Fragen des Arbeitnehmerschutzes geht.51
+soweit es um Fragen des Arbeitnehmerschutzes geht.53
 4 Für die Plangenehmigung im koordinierten Bundesverfahren sind die übrigen Vor-
 
 schriften des Gesetzes und dieser Verordnung über die Plangenehmigung anwendbar.
-48
 49
 50
 51
+52
+53
 
 16
 
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2401).
 SR 172.010
 Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
@@ -1197,11 +1202,9 @@ Betriebes vorhanden sind, die bei der Plangenehmigung nicht vorausgesehen werden
 konnten, so kann die zuständige Behörde, nach Anhörung des Arbeitgebers, die
 Bewilligung unter zusätzlichen Auflagen erteilen, sofern die festgestellten Mängel
 Leben oder Gesundheit der Arbeitnehmer gefährden.
-3 Die
+3 Die kantonale Behörde und die Bundesbehörden stellen der SUVA Kopien ihrer
 
-kantonale Behörde und die Bundesbehörden bedienen einander mit einem
-Doppel ihrer Betriebsbewilligungen; ebenso erhält die SUVA ein Doppel der
-Betriebsbewilligung.
+Betriebsbewilligungen zu.54
 Art. 44
 
 Betriebsbewilligung im koordinierten Bundesverfahren
@@ -1209,7 +1212,7 @@ Betriebsbewilligung im koordinierten Bundesverfahren
 1 Das Verfahren richtet sich nach Artikel 41, soweit dieser Artikel nichts anderes
 
 vorsieht.
-2 Das Bundesamt ist in jedem Fall durch die Leitbehörde beizuziehen:52
+2 Das Bundesamt ist in jedem Fall durch die Leitbehörde beizuziehen:55
 
 a.
 
@@ -1222,11 +1225,13 @@ bei der Abnahme des Betriebes oder der Anlage.
 3 Ergeben sich Mängel bei der Abnahme, dann verfährt die Leitbehörde nach Arti-
 
 kel 43 Absatz 2. Für die Erteilung der notwendigen Auflagen in der Betriebsbewilligung zum Schutz von Leben und Gesundheit der Arbeitnehmer konsultiert sie das
-Bundesamt.53
+Bundesamt.56
 
-52
-53
+54
+55
+56
 
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2401).
 Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
 Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
@@ -1253,8 +1258,8 @@ Nachträglich festgestellte Missstände
 
 1 Hat der Betrieb seine Tätigkeit aufgenommen und wird festgestellt, dass die Anlage
 
-den Vorschriften des Bundes nicht entspricht, so haben die Vollzugs- und Aufsichtsorgane den Arbeitgeber darauf aufmerksam zu machen und ihn aufzufordern,
-innert einer bestimmten Frist den vorschriftsgemässen Zustand herzustellen.
+den Vorschriften des Bundes nicht entspricht, so haben die Vollzugs- und Aufsichtsorgane den Arbeitgeber darauf aufmerksam zu machen und ihn aufzufordern, innert
+einer bestimmten Frist den vorschriftsgemässen Zustand herzustellen.
 2 Kommt der Arbeitgeber dieser Aufforderung nicht nach, so ist nach den Arti-
 
 keln 51 und 52 des Gesetzes zu verfahren.
@@ -1262,7 +1267,7 @@ keln 51 und 52 des Gesetzes zu verfahren.
 
 von Unfällen und Berufskrankheiten betrifft.
 
-5. Kapitel:54 Schlussbestimmungen55
+5. Kapitel:57 Schlussbestimmungen58
 Art. 47
 
 Übergangsbestimmung
@@ -1286,8 +1291,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
 
-54
-55
+57
+58
 
 18
 
