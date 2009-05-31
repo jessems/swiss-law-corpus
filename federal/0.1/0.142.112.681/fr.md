@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20070601-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,20 +23,22 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er juin 2007)
+(Etat le 1er juin 2009)
 
-La Confédération suisse, d’une part,
+La Confédération suisse,
+d’une part,
 et
-la Communauté européenne, le Royaume de Belgique, la République tchèque,
-le Royaume de Danemark, la République fédérale d’Allemagne, la République
-d’Estonie, la République hellénique, le Royaume d’Espagne, la République
-française, l’Irlande, la République italienne, la République de Chypre,
-la République de Lettonie, la République de Lituanie, le Grand-Duché
-de Luxembourg, la République de Hongrie, la République de Malte, le Royaume des
-Pays-Bas, la République d’Autriche, la République de Pologne, la République
-portugaise, la République de Slovénie, la République slovaque, la République de
-Finlande, le Royaume de Suède, le Royaume-Uni de Grande-Bretagne et d’Irlande
-du Nord, d’autre part,2
+la Communauté européenne, le Royaume de Belgique, la République de Bulgarie,
+la République tchèque, le Royaume de Danemark, la République fédérale
+d’Allemagne, la République d’Estonie, la République hellénique, le Royaume
+d’Espagne, la République française, l’Irlande, la République italienne,
+la République de Chypre, la République de Lettonie, la République de Lituanie,
+le Grand-Duché de Luxembourg, la République de Hongrie, la République de Malte,
+le Royaume des Pays-Bas, la République d’Autriche, la République de Pologne,
+la République portugaise, la Roumanie, la République de Slovénie, la République
+slovaque, la République de Finlande, le Royaume de Suède et le Royaume-Uni de
+Grande-Bretagne et d’Irlande du Nord,
+d’autre part,2
 ci-après dénommés les parties contractantes,
 convaincus que la liberté des personnes de circuler sur les territoires des parties
 contractantes constitue un élément important pour le développement harmonieux de
@@ -49,10 +51,9 @@ RO 2002 1529; FF 1999 5440
 1
 Art. 1 al. 1 let. g de l’AF du 8 oct. 1999 (RO 2002 1527 1528)
 2
-Nouvelle teneur selon l’art. 2 let. a du prot. du 26 oct. 2004 relatif à l’extension de
-l’accord sur la libre circulation des personnes aux nouveaux Etats membres de la CE,
-approuvé par l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006
-(RO 2006 995; FF 2004 5523 6187).
+Nouvelle teneur selon l'art. 2 let. a du prot. du 27 mai 2008 (participation de la Bulgarie et
+de la Roumanie à la suite de leur adhésion à l'UE), en vigueur depuis le 1er juin 2009
+(RS 0.142.112.681.1).
 
 1
 
@@ -270,19 +271,20 @@ République de Lituanie, de la République de Pologne, de la République de Slov
 et de la République slovaque sont supprimées. Ces Etats membres sont habilités à
 introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour
 les mêmes périodes.
-(2) Les parties contractantes peuvent, pendant une période maximale de deux ans,
-maintenir les contrôles de la priorité du travailleur intégré dans le marché régulier du
-travail et des conditions de salaire et de travail pour les ressortissants de l’autre partie contractante, y compris les personnes prestataires de services visées à l’art. 5.
-Avant la fin de la première année, le comité mixte examinera la nécessité du maintien de ces restrictions. Il peut raccourcir la période maximale de deux ans. Les
-prestataires de services libéralisés par un accord spécifique relatif à la prestation de
-services entre les parties contractantes (y inclus l’accord sur certains aspects relatifs
-au marchés publics pour autant qu’il couvre la prestation de service) ne sont pas
-soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du
-travail.
-(2a)5 La Suisse et la République tchèque, la République d’Estonie, la République de
-Lettonie, la République de Lituanie, la République de Hongrie, la République de
-Pologne, la République de Slovénie et la République slovaque peuvent maintenir,
-jusqu’au 31 mai 2007, à l’égard des travailleurs de l’une de ces parties contractantes
+(1b)5 Jusqu’à la fin de la deuxième année à compter de l’entrée en vigueur du
+protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, la Suisse peut maintenir des
+limites quantitatives à l’accès des travailleurs salariés occupant un emploi en Suisse
+et des indépendants, qui sont ressortissants de la République de Bulgarie et de la
+Roumanie, pour les deux catégories de séjour suivantes: pour une durée supérieure à
+quatre mois et inférieure à une année et pour une durée égale ou supérieure à une
+année. Les séjours inférieurs à quatre mois ne sont pas limités.
+Avant la fin de la période susmentionnée, le comité mixte examine, sur la base d’un
+rapport établi par la Suisse, le fonctionnement de la période transitoire appliquée aux
+ressortissants des nouveaux Etats membres. A l’issue de cet examen, et au plus tard
+à la fin de la période susmentionnée, la Suisse notifie au comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La
+Suisse peut continuer à appliquer de telles mesures jusqu’à la fin de la cinquième
+année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de
+
 3
 
 4
@@ -292,11 +294,10 @@ Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extensio
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
 l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
 FF 2004 5523 6187).
-Prorogées jusqu'à cette date par notification du 29 mai 2007 (RO 2008 573).
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
-FF 2004 5523 6187).
+Prorogées jusqu’à cette date par notification du 29 mai 2007 (RO 2008 573).
+Introduit par l'art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l'UE), en vigueur depuis le 1er juin 2009
+(RS 0.142.112.681.1).
 
 5
 
@@ -304,11 +305,30 @@ FF 2004 5523 6187).
 
 Amitié. Etablissement et séjour
 
+notification, la période transitoire prend fin au terme de la période de deux ans visée
+à l’al. 1.
+A la fin de la période transitoire définie au présent paragraphe, toutes les limites
+quantitatives applicables aux ressortissants de la République de Bulgarie et de la
+Roumanie sont supprimées. Ces Etats membres sont habilités à introduire les mêmes
+limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.
+(2) Les parties contractantes peuvent, pendant une période maximale de deux ans,
+maintenir les contrôles de la priorité du travailleur intégré dans le marché régulier du
+travail et des conditions de salaire et de travail pour les ressortissants de l’autre partie contractante, y compris les personnes prestataires de services visées à l’art. 5.
+Avant la fin de la première année, le comité mixte examinera la nécessité du maintien de ces restrictions. Il peut raccourcir la période maximale de deux ans. Les
+prestataires de services libéralisés par un accord spécifique relatif à la prestation de
+services entre les parties contractantes (y inclus l’accord sur certains aspects relatifs
+au marchés publics pour autant qu’il couvre la prestation de service) ne sont pas
+soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du
+travail.
+(2a)6 La Suisse et la République tchèque, la République d’Estonie, la République de
+Lettonie, la République de Lituanie, la République de Hongrie, la République de
+Pologne, la République de Slovénie et la République slovaque peuvent maintenir,
+jusqu’au 31 mai 2007, à l’égard des travailleurs de l’une de ces parties contractantes
 employés sur leur territoire, les contrôles de la priorité du travailleur intégré dans le
 marché régulier du travail et des conditions de salaire et de travail applicables aux
 ressortissants de la partie contractante concernée. Les mêmes contrôles peuvent être
 maintenus pour les personnes prestataires de services dans les quatre secteurs suivants: services annexes à la culture et aménagement des paysages; construction, y
-compris les domaines liés; enquêtes et sécurité; activités de nettoyage (NACE6
+compris les domaines liés; enquêtes et sécurité; activités de nettoyage (NACE7
 codes 01.41; 45.1 à 4; 74.60; 74.70 respectivement), visés à l’art. 5, par. 1, de
 l’accord. Pendant les périodes transitoires mentionnées aux par. 1a, 2a, 3a et 4a, la
 Suisse donne la préférence aux travailleurs qui sont ressortissants des nouveaux
@@ -319,45 +339,129 @@ les parties contractantes (y inclus l’accord sur certains aspects relatifs aux
 publics pour autant qu’il couvre la prestation de services) ne sont pas soumis au
 contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour
 la même période, des conditions de qualification peuvent être maintenues, pour des
-titres de séjour d’une durée inférieure à quatre mois7 et pour les personnes prestataires de services dans les quatre secteurs susmentionnés, visés à l’art. 5, par. 1, de
-l’accord.
-Avant le 31 mai 2007, le comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. A l’issue de cet examen, et au plus
-tard le 31 mai 2007, la partie contractante qui a appliqué les mesures transitoires
-prévues dans le présent paragraphe et qui a notifié au comité mixte son intention de
-continuer à les appliquer peut continuer à le faire jusqu’au 31 mai 20098. En
-l’absence de notification, la période transitoire prend fin le 31 mai 2007.
-A la fin de la période transitoire définie dans le présent paragraphe, toutes les restrictions visées ci dessus dans le présent paragraphe sont supprimées.
-(3) Dès l’entrée en vigueur du présent accord et pour une période allant jusqu’à la
-fin de la cinquième année, la Suisse réserve, à l’intérieur de ses contingents globaux,
-les minima suivants de nouveaux titres de séjour à des travailleurs salariés et indépendants de la Communauté européenne: titres de séjour d’une durée égale ou supérieure à une année: 15 000 par année; titres de séjour d’une durée supérieure à quatre
-mois et inférieure à une année: 115 500 par année.
 
 6
 
 7
-8
 
 6
 
+Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
+l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
+FF 2004 5523 6187).
 NACE: règlement (CEE) no 3037/90 du Conseil du 9.10.1990 relatif à la nomenclature
 statistique des activités économiques dans la Communauté européenne (JO L 293 du
 24.10.1990, p. 1), modifié en dernier lieu par le règlement (CE) no 29/2002 de
 la Commission du 19.12.2001 (JO L 6 du 10.1.2002, p. 3).
-Les travailleurs peuvent solliciter un titre de séjour de courte durée au titre de contingents
-mentionnés au par. 3a même pour une durée inférieure à quatre mois.
-Prorogées jusqu'à cette date par notification du 29 mai 2007 (RO 2008 573).
-
-0.142.112.681
 
 Libre circulation des personnes – Ac. avec la CE
 
-(3a)9 Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux Etats membres mentionnés
+0.142.112.681
+
+titres de séjour d’une durée inférieure à quatre mois8 et pour les personnes prestataires de services dans les quatre secteurs susmentionnés, visés à l’art. 5, par. 1, de
+l’accord.
+Avant le 31 mai 2007, le comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. A l’issue de cet examen, et au plus
+tard le 31 mai 2007, la partie contractante qui a appliqué les mesures transitoires
+prévues dans le présent paragraphe et qui a notifié au comité mixte son intention de
+continuer à les appliquer peut continuer à le faire jusqu’au 31 mai 20099. En
+l’absence de notification, la période transitoire prend fin le 31 mai 2007.
+A la fin de la période transitoire définie dans le présent paragraphe, toutes les restrictions visées ci dessus dans le présent paragraphe sont supprimées.
+(2b)10 La Suisse, la République de Bulgarie et la Roumanie peuvent, jusqu’à la fin
+de la deuxième année à compter de l’entrée en vigueur du protocole au présent
+accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, maintenir, à l’égard des travailleurs de l’une de
+ces parties contractantes employés sur leur territoire, les contrôles de la priorité du
+travailleur intégré dans le marché régulier du travail et des conditions de salaire et de
+travail applicables aux ressortissants de l’autre partie contractante en question. Les
+mêmes contrôles peuvent être maintenus pour les personnes prestataires de services,
+visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs suivants: services
+dans le domaine de l’horticulture; construction et branches connexes; activités dans
+le domaine de la sécurité et nettoyage industriel (codes NACE11 01.41; 45.1 à 4;
+74.60 et 74.70 respectivement). Pendant les périodes transitoires mentionnées aux
+par. 1b, 2b, 3b et 4c, la Suisse donne la préférence aux travailleurs ressortissants des
+nouveaux Etats membres par rapport aux travailleurs ressortissants de pays hors UE
+et hors AELE en ce qui concerne l’accès à son marché du travail. Les prestataires de
+services libéralisés par un accord spécifique relatif à la prestation de services entre
+les parties contractantes (y compris l’accord sur certains aspects relatifs aux marchés
+publics dans la mesure où il couvre la prestation de services) ne sont pas soumis au
+contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour
+la même période, des conditions de qualification peuvent être maintenues pour les
+titres de séjour d’une durée inférieure à quatre mois12 et pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs
+susmentionnés.
+8
+9
+10
+
+11
+
+12
+
+Les travailleurs peuvent solliciter un titre de séjour de courte durée au titre de contingents
+mentionnés au par. 3a même pour une durée inférieure à quatre mois.
+Prorogées jusqu’à cette date par notification du 29 mai 2007 (RO 2008 573).
+Introduit par l'art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l'UE), en vigueur depuis le 1er juin 2009
+(RS 0.142.112.681.1).
+NACE: règlement (CEE) no 3037/90 du Conseil du 9 oct. 1990 relatif à la
+nomenclature statistique des activités économiques dans la Communauté européenne
+(JO L 293 du 24.10.1990, p. 1), modifié en dernier lieu par le règlement (CE)
+no 1882/2003 du Parlement européen et du Conseil du 29 sept. 2003
+(JO L 284 du 31.10.2003, p. 1).
+Les travailleurs peuvent solliciter un titre de séjour de courte durée au titre des
+contingents mentionnés au par. 3b même pour une durée inférieure à quatre mois.
+
+7
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
+Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord
+concernant la participation, en tant que parties contractantes, de la République de
+Bulgarie et de la Roumanie, le comité mixte examine le fonctionnement des mesures
+transitoires prévues au présent paragraphe sur la base d’un rapport établi par
+chacune des parties contractantes qui les appliquent. A l’issue de cet examen, et au
+plus tard deux ans après l’entrée en vigueur du protocole susmentionné, la partie
+contractante qui a appliqué les mesures transitoires prévues au présent paragraphe et
+qui a notifié au comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur
+du protocole susmentionné. En l’absence de notification, la période transitoire prend
+fin au terme de la période de deux ans visée à l’al. 1.
+A la fin de la période transitoire définie au présent paragraphe, toutes les restrictions
+visées ci-dessus au présent paragraphe sont supprimées.
+(3) Dès l’entrée en vigueur du présent accord et pour une période allant jusqu’à la
+fin de la cinquième année, la Suisse réserve, à l’intérieur de ses contingents globaux,
+les minima suivants de nouveaux titres de séjour à des travailleurs salariés et indépendants de la Communauté européenne: titres de séjour d’une durée égale ou supérieure à une année: 15 000 par année; titres de séjour d’une durée supérieure à quatre
+mois et inférieure à une année: 115 500 par année.
+(3a)13 Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux Etats membres mentionnés
 ci-dessous, et jusqu’à la fin de la période décrite au par. 1a, la Suisse réserve, sur
 une base annuelle (pro rata temporis), à l’intérieur de ses contingents globaux pour
 les pays tiers, pour les travailleurs salariés occupant un emploi en Suisse et pour les
 indépendants, qui sont ressortissants de la République tchèque, de la République
 d’Estonie, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Pologne, de la République de Slovénie et de
-la République slovaque, un nombre minimum de nouveaux titres de séjour10 conformément au calendrier suivant:
+la République slovaque, un nombre minimum de nouveaux titres de séjour14
+conformément au calendrier suivant:
+
+13
+
+14
+
+8
+
+Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
+l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
+FF 2004 5523 6187).
+Ces titres sont délivrés en plus du contingent mentionné à l’art. 10 de l’accord qui sont
+réservés aux travailleurs salariés et indépendants qui sont des ressortissants des Etats
+membres à la date de signature de l’accord (21 juin 1999) ou des ressortissants de
+la République de Chypre ou de la République de Malte. Ces titres sont également délivrés
+en plus des titres délivrés par le biais des accords bilatéraux existants d’échange de
+stagiaires.
+
+0.142.112.681
+
+Libre circulation des personnes – Ac. avec la CE
+
 Jusqu’au
 
 Nombre de titres d’une durée
@@ -397,6 +501,39 @@ inférieure à une année
 
 22 600
 
+(3b)15 Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie et jusqu’à la fin de la période décrite au par. 1b, la Suisse réserve, sur une
+base annuelle (pro rata temporis) et dans les limites de ses contingents globaux pour
+les pays tiers, un nombre minimum de nouveaux titres de séjour16 aux travailleurs
+salariés occupant un emploi en Suisse et aux indépendants, qui sont ressortissants de
+ces nouveaux Etats membres, conformément au calendrier suivant:
+Jusqu’à la fin de la
+
+Nombre de titres de séjour d’une
+durée égale ou supérieure
+à une année
+
+Nombre de titres de séjour d’une
+durée supérieure à quatre mois et
+inférieure à une année
+
+première année
+deuxième année
+troisième année
+quatrième année
+cinquième année
+
+362
+523
+684
+885
+1046
+
+3 620
+4 987
+6 355
+7 722
+9 090
+
 (4) Nonobstant les dispositions du par. 3, les modalités suivantes sont convenues
 entre les parties contractantes: Si après cinq ans et jusqu’à 12 années après l’entrée
 en vigueur de l’accord, pour une année donnée, le nombre de nouveaux titres de
@@ -407,40 +544,38 @@ suivante, limiter le nombre de nouveaux titres de séjour de cette catégorie po
 travailleurs salariés et indépendants de la Communauté européenne à la moyenne
 des trois années précédentes plus 5 %. L’année suivante le nombre peut être limité
 au même niveau.
-Nonobstant les dispositions de l’alinéa précédent, le nombre de nouveaux titres de
-séjour délivrés à des travailleurs salariés ou indépendants de la Communauté européenne ne peut pas être limité à moins de 15 000 par année pour les nouveaux titres
-de séjour d’une durée égale ou supérieure à une année et à 115 500 par année pour
-les titres de séjour d’une durée supérieure à quatre mois et inférieure à une année.
+15
+
+16
+
+Introduit par l'art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l'UE), en vigueur depuis le 1er juin 2009
+(RS 0.142.112.681.1).
+Ces titres sont délivrés en plus des contingents mentionnés à l’art. 10 du présent accord
+qui sont réservés aux travailleurs salariés et indépendants ressortissants des États
+membres à la date de signature de l’accord (21 juin 1999) et des États membres qui sont
+devenus parties contractantes au présent accord par le biais du protocole de 2004. Ces
+titres viennent également en sus des titres délivrés dans le cadre des accords bilatéraux
+existants d’échange de stagiaires entre la Suisse et les nouveaux États membres.
 
 9
-
-10
-
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
-FF 2004 5523 6187).
-Ces titres sont délivrés en plus du contingent mentionné à l’art. 10 de l’accord qui sont
-réservés aux travailleurs salariés et indépendants qui sont des ressortissants des Etats
-membres à la date de signature de l’accord (21 juin 1999) ou des ressortissants de
-la République de Chypre ou de la République de Malte. Ces titres sont également délivrés
-en plus des titres délivrés par le biais des accords bilatéraux existants d’échange de
-stagiaires.
-
-7
 
 0.142.112.681
 
 Amitié. Etablissement et séjour
 
-(4a)11 A la fin de la période décrite au par. 1a et dans le présent paragraphe et
+Nonobstant les dispositions de l’alinéa précédent, le nombre de nouveaux titres de
+séjour délivrés à des travailleurs salariés ou indépendants de la Communauté européenne ne peut pas être limité à moins de 15 000 par année pour les nouveaux titres
+de séjour d’une durée égale ou supérieure à une année et à 115 500 par année pour
+les titres de séjour d’une durée supérieure à quatre mois et inférieure à une année.
+(4a)17 A la fin de la période décrite au par. 1a et dans le présent paragraphe et
 jusqu’à 12 années après l’entrée en vigueur de l’accord, les dispositions de l’art. 10,
 par. 4, de l’accord sont applicables.
 En cas de perturbations graves ou de menace de perturbations graves de son marché
 de l’emploi, la Suisse et chacun des nouveaux Etats membres qui a appliqué des mesures transitoires notifient ces circonstances au comité mixte pour le 31 mai 2009.
 Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés
 occupant un emploi sur son territoire les mesures décrites aux par. 1a, 2a et 3a
-jusqu’au 30 avril 2011. Dans ce cas, le nombre annuel de titres de séjour visé au
+jusqu’au 30 avril 201118. Dans ce cas, le nombre annuel de titres de séjour visé au
 par. 1a est le suivant:
 Jusqu’au
 
@@ -463,12 +598,73 @@ inférieure à une année
 
 29 000
 
-(4b)12 Lorsque Malte connaît ou prévoit des perturbations de son marché de
+(4b)19 Lorsque Malte connaît ou prévoit des perturbations de son marché de
 l’emploi de nature à menacer gravement le niveau de vie ou le niveau de l’emploi
 dans une région ou profession donnée, et décide d’invoquer les dispositions contenues dans la section 2 «Libre circulation des personnes» de l’annexe XI de l’acte
 d’adhésion, les mesures restrictives prises par Malte envers le reste des Etats membres de l’UE peuvent être appliquées également à la Suisse. Dans ce cas, la Suisse a
 le droit de prendre des mesures réciproques équivalentes vis-à-vis de Malte.
 Malte et la Suisse peuvent recourir à cette procédure jusqu’au 30 avril 2011.
+(4c)20 A la fin de la période décrite au par. 1b et au présent paragraphe et jusqu’à la
+fin de la dixième année à compter de l’entrée en vigueur du protocole au présent
+accord concernant la participation, en tant que parties contractantes, de la Républi-
+
+17
+
+18
+19
+
+20
+
+10
+
+Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
+l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
+FF 2004 5523 6187).
+Prorogées jusqu’à cette date par notification du 29 mai 2009 (RO 2009 3075).
+Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
+l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
+FF 2004 5523 6187).
+Introduit par l'art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l'UE), en vigueur depuis le 1er juin 2009
+(RS 0.142.112.681.1).
+
+0.142.112.681
+
+Libre circulation des personnes – Ac. avec la CE
+
+que de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du présent
+accord sont applicables aux ressortissants de ces nouveaux Etats membres.
+En cas de perturbations graves ou de menace de perturbations graves de leur marché
+du travail, la Suisse et chacun des nouveaux Etats membres ayant appliqué des
+mesures transitoires notifient ces circonstances au comité mixte avant la fin de la
+période transitoire de cinq ans précisée au par. 2b, al. 2. Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés occupant un emploi sur son
+territoire les mesures décrites aux par. 1b, 2b et 3b jusqu’à la fin de la septième
+année à compter de l’entrée en vigueur du protocole susmentionné. Dans ce cas, le
+nombre annuel de titres de séjour visé au par. 1b est le suivant:
+Jusqu’à la fin de la
+
+Nombre de titres de séjour d’une
+durée égale ou supérieure
+à une année
+
+Nombre de titres de séjour d’une
+durée supérieure à quatre mois et
+inférieure à une année
+
+sixième année
+
+1126
+
+10 457
+
+septième année
+
+1207
+
+11 664
+
 (5) Les dispositions transitoires des par. 1 à 4, et en particulier celles du par. 2 concernant la priorité du travailleur intégré dans le marché régulier du travail et le contrôle des conditions de salaire et de travail, ne s’appliquent pas aux travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur du présent accord, sont
 autorisés à exercer une activité économique sur le territoire des parties contractantes.
 Ces derniers jouissent notamment de la mobilité géographique et professionnelle.
@@ -479,26 +675,7 @@ est pas opposable. Les titulaires d’un titre de séjour d’une durée égale 
 travailleurs salariés et indépendants auront en conséquence à partir de l’entrée en
 vigueur de l’accord les droits liés à la libre circulation des personnes établis dans les
 dispositions de base du présent accord et spécialement de son art. 7.
-11
-
-12
-
-8
-
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
-FF 2004 5523 6187).
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
-FF 2004 5523 6187).
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-(5a)13 Les dispositions transitoires des par. 1a, 2a, 3a, 4a et 4b, et en particulier celles du par. 2a concernant la priorité des travailleurs intégrés dans le marché régulier
+(5a)21 Les dispositions transitoires des par. 1a, 2a, 3a, 4a et 4b, et en particulier celles du par. 2a concernant la priorité des travailleurs intégrés dans le marché régulier
 du travail et les contrôles des conditions de salaire et de travail, ne s’appliquent pas
 aux travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur du
 protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux Etats membres mentionnés aux paragraphes précités, sont autorisés à exercer une activité économique sur le territoire des parties contractantes. Ces
@@ -506,9 +683,34 @@ travailleurs jouissent notamment de la mobilité géographique et professionnell
 Les titulaires d’un titre de séjour d’une durée inférieure à une année ont droit au
 renouvellement de leur titre de séjour; l’épuisement des limites quantitatives ne leur
 est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure
+21
+
+Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
+l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
+FF 2004 5523 6187).
+
+11
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 à un an ont automatiquement droit à la prolongation de leur titre de séjour; ces travailleurs salariés et indépendants auront en conséquence à partir de l’entrée en
 vigueur de l’accord les droits liés à la libre circulation des personnes établis dans les
 dispositions de base du présent accord et notamment de son art. 7.
+(5b)22 Les dispositions transitoires des par. 1b, 2b, 3b et 4c, et en particulier celles
+du par. 2b concernant la priorité des travailleurs intégrés dans le marché régulier du
+travail et les contrôles des conditions de salaire et de travail, ne s’appliquent pas aux
+travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes,
+de la République de Bulgarie et de la Roumanie, sont autorisés à exercer une activité
+économique sur le territoire des parties contractantes. Ces travailleurs jouissent
+notamment de la mobilité géographique et professionnelle.
+Les titulaires d’un titre de séjour d’une durée inférieure à une année ont droit au
+renouvellement de leur titre de séjour; le dépassement des limites quantitatives ne
+leur est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure à un an ont automatiquement droit à la prolongation de leur titre de séjour. En
+conséquence, ces travailleurs salariés et indépendants jouiront, à partir de l’entrée en
+vigueur du protocole susmentionné, des droits liés à la libre circulation des personnes établis dans les dispositions de base du présent accord, et notamment son art. 7.
 (6) La Suisse communique régulièrement et rapidement au comité mixte les statistiques et informations utiles, y compris les mesures de mise en œuvre du par. 2. Chacune des parties contractantes peut demander un examen de la situation au sein du
 comité mixte.
 (7) Aucune limitation quantitative n’est applicable aux travailleurs frontaliers.
@@ -522,27 +724,27 @@ Traitement des recours
 (2) Les recours doivent être traités dans un délai raisonnable.
 (3) Les décisions rendues sur recours, ou l’absence de décision dans un délai raisonnable, donnent la possibilité, aux personnes visées par le présent accord, de faire
 appel à l’instance judiciaire nationale compétente.
+
+22
+
+12
+
+Introduit par l'art. 2 let. b du prot. du 27 mai 2008 (participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l'UE), en vigueur depuis le 1er juin 2009
+(RS 0.142.112.681.1).
+
+Libre circulation des personnes – Ac. avec la CE
+
 Art. 12
+
+0.142.112.681
 
 Dispositions plus favorables
 
 Le présent accord ne préjuge pas des dispositions nationales plus favorables qui
 puissent exister aussi bien pour les ressortissants des parties contractantes que pour
 les membres de leur famille.
-
-13
-
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995;
-FF 2004 5523 6187).
-
-9
-
-0.142.112.681
 Art. 13
-
-Amitié. Etablissement et séjour
 
 Stand still
 
@@ -579,7 +781,13 @@ Annexes et protocoles
 
 Les annexes et protocoles du présent accord en font partie intégrante. L’acte final
 contient les déclarations.
+
+13
+
+0.142.112.681
 Art. 16
+
+Amitié. Etablissement et séjour
 
 Référence au droit communautaire
 
@@ -588,13 +796,7 @@ prendront toutes les mesures nécessaires pour que les droits et obligations éq
 à ceux contenus dans les actes juridiques de la Communauté européenne auxquels il
 est fait référence trouvent application dans leurs relations.
 (2) Dans la mesure où l’application du présent accord implique des notions de droit
-communautaire, il sera tenu compte de la jurisprudence pertinente de la Cour de justice des Communautés européennes antérieure à la date de sa signature. La jurispru10
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-dence postérieure à la date de la signature du présent accord sera communiquée à la
+communautaire, il sera tenu compte de la jurisprudence pertinente de la Cour de justice des Communautés européennes antérieure à la date de sa signature. La jurisprudence postérieure à la date de la signature du présent accord sera communiquée à la
 Suisse. En vue d’assurer le bon fonctionnement de l’accord, à la demande d’une
 partie contractante, le comité mixte déterminera les implications de cette jurisprudence.
 Art. 17
@@ -631,7 +833,14 @@ Sauf disposition contraire découlant de l’annexe II, les accords de sécurit�
 bilatéraux entre la Suisse et les Etats membres de la Communauté européenne sont
 suspendus dès l’entrée en vigueur du présent accord, dans la mesure où la même
 matière est régie par le présent accord.
+
+14
+
+Libre circulation des personnes – Ac. avec la CE
+
 Art. 21
+
+0.142.112.681
 
 Relation avec les accords bilatéraux en matière de double imposition
 
@@ -640,13 +849,6 @@ Communauté européenne en matière de double imposition ne sont pas affectées 
 les dispositions du présent accord. En particulier les dispositions du présent accord
 ne doivent pas affecter la définition du travailleur frontalier selon les accords de
 double imposition.
-
-11
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 (2) Aucune disposition du présent accord ne peut être interprétée de manière à
 empêcher les parties contractantes d’établir une distinction, dans l’application des
 dispositions pertinentes de leur législation fiscale, entre les contribuables qui ne se
@@ -681,7 +883,13 @@ Champ d’application territorial
 Le présent accord s’applique d’une part, au territoire de la Suisse, d’autre part, aux
 territoires où le traité instituant la Communauté européenne est d’application et dans
 les conditions prévues par ledit traité.
+
+15
+
+0.142.112.681
 Art. 25
+
+Amitié. Etablissement et séjour
 
 Entrée en vigueur et durée
 
@@ -689,48 +897,37 @@ Entrée en vigueur et durée
 procédures qui leur sont propres. Il entrera en vigueur le premier jour du deuxième
 mois suivant la dernière notification du dépôt des instruments de ratification ou
 d’approbation de tous les sept accords suivants:
-
-14
-
-12
-
 –
 
 accord sur la libre circulation des personnes,
 
 –
 
-accord sur le transport aérien14,
-
-RS 0.748.127.192.68
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
+accord sur le transport aérien23,
 
 –
 
-accord sur le transport de marchandises et de voyageurs par rail et route15,
+accord sur le transport de marchandises et de voyageurs par rail et route24,
 
 –
 
-accord relatif aux échanges de produits agricoles16,
+accord relatif aux échanges de produits agricoles25,
 
 –
 
-accord sur la reconnaissance mutuelle en matière d’évaluation de la conformité17,
+accord sur la reconnaissance mutuelle en matière d’évaluation de la conformité26,
 
 –
 
-accord sur certains aspects relatifs aux marchés publics18,
+accord sur certains aspects relatifs aux marchés publics27,
 
 –
 
-accord sur la coopération scientifique et technologique19.
+accord sur la coopération scientifique et technologique28.
 
 (2) Le présent accord est conclu pour une période initiale de sept ans. Il est reconduit pour une durée indéterminée à moins que la Communauté européenne ou la
 Suisse ne notifie le contraire à l’autre partie contractante, avant l’expiration de la
-période initiale. En cas de notification, les dispositions du par. 4 s’appliquent.
+période initiale.29 En cas de notification, les dispositions du par. 4 s’appliquent.
 (3) La Communauté européenne ou la Suisse peut dénoncer le présent accord en
 notifiant sa décision à l’autre partie contractante. En cas de notification, les dispositions du par. 4 s’appliquent.
 (4) Les sept accords mentionnés dans le par. 1 cessent d’être applicables six mois
@@ -742,25 +939,29 @@ française, grecque, italienne, néerlandaise, portugaise et suédoise, chacun d
 textes faisant également foi.
 (Suivent les signatures)
 
-15
-16
-17
-18
-19
+23
+24
+25
+26
+27
+28
+29
 
+16
+
+RS 0.748.127.192.68
 RS 0.740.72
 RS 0.916.026.81
 RS 0.946.526.81
 RS 0.172.052.68
 RS 0.420.513.1
+Cet accord est reconduit pour une durée indéterminée (voir l'art. 1 de l'AF du 13 juin 2008
+– RO 2009 2411).
 
-13
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
-
-Annexe I20
+Annexe I30
 
 Libre circulation des personnes
 I. Dispositions générales
@@ -795,18 +996,19 @@ présent accord et au chap. VII de la présente annexe, les ressortissants d’u
 contractante ont le droit de séjourner et d’exercer une activité économique sur le territoire de l’autre partie contractante selon les modalités prévues aux chap. II à IV. Ce
 droit est constaté par la délivrance d’un titre de séjour ou spécifique pour les frontaliers.
 
-20
+30
 
-14
+Mise à jour selon les art. 2 let. c et 5 du prot. du 26 oct. 2004 (extension de l’ac. sur la
+libre circulation des personnes aux nouveaux Etats membres de la CE), approuvé par
+l’Ass. féd. le 17 déc. 2004 (RO 2006 995; FF 2004 5523 6187) et l'art. 2 let. c du prot. du
+27 mai 2008 (participation de la Bulgarie et de la Roumanie à la suite de leur adhésion à
+l'UE), en vigueur depuis le 1er juin 2009 (RS 0.142.112.681.1).
 
-Mise à jour selon l’art. 2 let. c et l’annexe I du prot. du 26 oct. 2004 relatif à l’extension
-de l’accord sur la libre circulation des personnes aux nouveaux Etats membres de la CE,
-approuvé par l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006
-(RO 2006 995; FF 2004 5523 6187).
-
-Libre circulation des personnes – Ac. avec la CE
+17
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 Les ressortissants des parties contractantes ont aussi le droit de se rendre dans une
 autre partie contractante ou d’y rester après la fin d’un emploi d’une durée inférieure
@@ -850,11 +1052,11 @@ contractante.
 (3) Pour la délivrance du titre de séjour aux membres de la famille d’un ressortissant d’une partie contractante, les parties contractantes ne peuvent demander que les
 documents énumérés ci-dessous:
 
-15
+18
+
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 a.
 
@@ -887,8 +1089,8 @@ Droit de demeurer
 droit de demeurer sur le territoire d’une autre partie contractante après la fin de leur
 activité économique.
 (2) Conformément à l’art. 16 de l’accord, il est fait référence au règlement (CEE)
-1251/70 (JO no L 142, 1970, p. 24)21 et à la directive 75/34/CEE (JO no L 14, 1975,
-p. 10)22.
+1251/70 (JO no L 142, 1970, p. 24)31 et à la directive 75/34/CEE (JO no L 14, 1975,
+p. 10)32.
 Art. 5
 
 Ordre public
@@ -897,16 +1099,14 @@ Ordre public
 que par des mesures justifiées par des raisons d’ordre public, de sécurité publique et
 de santé publique.
 (2) Conformément à l’art. 16 de l’accord, il est fait référence aux directives
-64/221/CEE (JO no 56, 1964, p. 850)23, 72/194/CEE (JO no L 121, 1972, p. 32)24 et
-75/35/CEE (JO no L 14, 1975, p. 10)25.
+64/221/CEE (JO no 56, 1964, p. 850)33, 72/194/CEE (JO no L 121, 1972, p. 32)34 et
+75/35/CEE (JO no L 14, 1975, p. 10)35.
 
-21
-22
-23
-24
-25
-
-16
+31
+32
+33
+34
+35
 
 Tels qu’en vigueur à la date de la signature de l’accord.
 Tels qu’en vigueur à la date de la signature de l’accord.
@@ -914,9 +1114,11 @@ Telles qu’en vigueur à la date de la signature de l’accord.
 Telles qu’en vigueur à la date de la signature de l’accord.
 Telles qu’en vigueur à la date de la signature de l’accord.
 
-Libre circulation des personnes – Ac. avec la CE
+19
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 II. Travailleurs salariés
 Art. 6
@@ -963,14 +1165,14 @@ Travailleurs frontaliers salariés
 a sa résidence sur le territoire d’une partie contractante et qui exerce une activité
 salariée sur le territoire de l’autre partie contractante en retournant à son domicile en
 principe chaque jour, ou au moins une fois par semaine.
-(2) Les travailleurs frontaliers n’ont pas besoin d’un titre de séjour.
 
-17
+20
+
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
-
+(2) Les travailleurs frontaliers n’ont pas besoin d’un titre de séjour.
 Cependant, l’autorité compétente de l’Etat d’emploi peut doter le travailleur frontalier salarié d’un titre spécifique pour une durée de cinq ans au moins ou pour la
 durée de son emploi si celle-ci est supérieure à trois mois et inférieure à un an. Il est
 prolongé pour cinq ans au moins pour autant que le travailleur frontalier produise la
@@ -1002,17 +1204,18 @@ où elle prévoit ou autorise des conditions discriminatoires à l’égard des 
 salariés non nationaux ressortissants des parties contractantes.
 (5) Un travailleur salarié ressortissant d’une partie contractante, occupé sur le territoire de l’autre partie contractante, bénéficie de l’égalité de traitement en matière
 d’affiliation aux organisations syndicales et d’exercice des droits syndicaux, y compris le droit de vote et l’accès aux postes d’administration ou de direction d’une
-organisation syndicale; il peut être exclu de la participation à la gestion
-d’organismes de droit public et de l’exercice d’une fonction de droit public. Il bénéficie, en outre, du droit d’éligibilité aux organes de représentation des travailleurs
-salariés dans l’entreprise.
-Ces dispositions ne portent pas atteinte aux législations ou réglementations qui, dans
-l’Etat d’accueil, accordent des droits plus étendus aux travailleurs salariés en provenance de l’autre partie contractante.
-18
+organisation syndicale; il peut être exclu de la participation à la gestion d’organismes de droit public et de l’exercice d’une fonction de droit public. Il bénéficie, en
+outre, du droit d’éligibilité aux organes de représentation des travailleurs salariés
+dans l’entreprise.
 
-Libre circulation des personnes – Ac. avec la CE
+21
 
 0.142.112.681
 
+Amitié. Etablissement et séjour
+
+Ces dispositions ne portent pas atteinte aux législations ou réglementations qui, dans
+l’Etat d’accueil, accordent des droits plus étendus aux travailleurs salariés en provenance de l’autre partie contractante.
 (6) Sans préjudice des dispositions de l’art. 26 de la présente annexe, un travailleur
 salarié ressortissant d’une partie contractante, occupé sur le territoire de l’autre partie contractante, bénéficie de tous les droits et de tous les avantages accordés aux
 travailleurs salariés nationaux en matière de logement, y compris l’accès à la propriété du logement dont il a besoin.
@@ -1053,6 +1256,13 @@ autant que l’indépendant produise la preuve aux autorités nationales compét
 qu’il exerce une activité économique non salariée.
 (3) Pour la délivrance des titres de séjour, les parties contractantes ne peuvent
 demander à l’indépendant que la présentation:
+
+22
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 a)
 
 du document sous le couvert duquel il a pénétré sur le territoire;
@@ -1060,12 +1270,6 @@ du document sous le couvert duquel il a pénétré sur le territoire;
 b)
 
 de la preuve visée aux par. 1 et 2.
-
-19
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
 
 (4) Le titre de séjour est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
 (5) Les interruptions de séjour ne dépassant pas six mois consécutifs ainsi que les
@@ -1103,18 +1307,18 @@ activité non salariée et à son exercice, un traitement non moins favorable qu
 accordé à ses propres ressortissants.
 (2) Les dispositions de l’art. 9 de la présente annexe sont applicables, mutatis
 mutandis, aux indépendants visés dans le présent chapitre.
+
+23
+
+0.142.112.681
 Art. 16
+
+Amitié. Etablissement et séjour
 
 Exercice de la puissance publique
 
 L’indépendant peut se voir refuser le droit de pratiquer une activité participant,
 même à titre occasionnel, à l’exercice de l’autorité publique.
-
-20
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
 
 IV. Prestation de services
 Art. 17
@@ -1155,17 +1359,16 @@ Art. 20
 fournir un service n’ont pas besoin de titre de séjour pour des séjours inférieurs ou
 égaux à 90 jours. Les documents visés par l’art. 1 sous le couvert duquel lesdites
 personnes ont pénétré sur le territoire couvrent leur séjour.
+24
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 (2) Les personnes visées à l’art. 17, point b), de la présente annexe ayant le droit de
 fournir un service d’une durée supérieure à 90 jours ou ayant été autorisées à fournir
 un service reçoivent, pour constater ce droit, un titre de séjour d’une durée égale à
 celle de la prestation.
-
-21
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 (3) Le droit de séjour s’étend à tout le territoire de la Suisse ou de l’Etat membre
 concerné de la Communauté européenne.
 (4) Pour la délivrance des titres de séjour, les parties contractantes ne peuvent
@@ -1180,7 +1383,8 @@ la preuve qu’elles effectuent ou désirent effectuer une prestation de service
 
 Art. 21
 (1) La durée totale d’une prestation de service visée par l’art. 17, point a), de la présente annexe, qu’il s’agisse d’une prestation ininterrompue ou de prestations successives, ne peut excéder 90 jours de travail effectif par année civile.
-(2) Les dispositions du premier paragraphe ne préjugent ni l’acquittement des obligations légales du prestataire de services au regard de l’obligation de garantie vis-àvis du destinataire de services ni de cas de force majeure.
+(2) Les dispositions du par. 1 ne préjugent ni l’acquittement des obligations légales
+du prestataire de services au regard de l’obligation de garantie vis-à-vis du destinataire de services ni de cas de force majeure.
 Art. 22
 (1) Sont exceptées de l’application des dispositions des art. 17 et 19 de la présente
 annexe, les activités participant, même à titre occasionnel, à l’exercice de l’autorité
@@ -1188,12 +1392,15 @@ publique dans la partie contractante concernée.
 (2) Les dispositions des art. 17 et 19 de la présente annexe, ainsi que les mesures
 prises en vertu de celles-ci ne préjugent pas de l’applicabilité des dispositions législatives, réglementaires et administratives prévoyant l’application de conditions de
 travail et d’emploi aux travailleurs détachés dans le cadre d’une prestation de services. Conformément à l’art. 16 du présent accord, il est fait référence à la directive
-96/71/CE du 16 décembre 1996 (JO no L 18, 1997, p. 1)26 relative au détachement
+96/71/CE du 16 décembre 1996 (JO no L 18, 1997, p. 1)36 relative au détachement
 des travailleurs dans le cadre d’une prestation de services.
 (3) Les dispositions des art. 17, point a), et 19 de la présente annexe ne préjugent
 pas de l’applicabilité des dispositions législatives, réglementaires et administratives
 existantes dans chaque partie contractante à l’entrée en vigueur du présent accord à
 propos
+
+36
+
 i)
 
 des activités des agences de travail temporaire et de travail intérimaire;
@@ -1203,22 +1410,19 @@ ii)
 des services financiers dont l’exercice exige une autorisation préalable sur le
 territoire d’une partie contractante et dont le prestataire est soumis à un contrôle prudentiel des autorités publiques de cette partie contractante.
 
+Telle qu’en vigueur à la date de la signature de l’accord.
+
+25
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 (4) Les dispositions des art. 17, point a), et 19 de la présente annexe ne préjugent
 pas de l’applicabilité des dispositions législatives, réglementaires et administratives
 de chaque partie contractante, en ce qui concerne les prestations de services inférieure ou égale à 90 jours de travail effectif, justifiées par des raisons impérieuses
 liées à un intérêt général.
-
-26
-
-22
-
-Telle qu’en vigueur à la date de la signature de l’accord.
-
-Libre circulation des personnes – Ac. avec la CE
-
 Art. 23
-
-0.142.112.681
 
 Destinataire de services
 
@@ -1246,7 +1450,7 @@ pendant leur séjour;
 
 b)
 
-d’une assurance-maladie couvrant l’ensemble des risques27.
+d’une assurance-maladie couvrant l’ensemble des risques37.
 
 Les parties contractantes peuvent, quand elles l’estiment nécessaire, demander la
 revalidation du titre de séjour au terme des deux premières années de séjour.
@@ -1257,6 +1461,18 @@ au niveau de la pension minimale de sécurité sociale versée par l’Etat d’
 (3) Les personnes qui ont occupé un emploi d’une durée inférieure à un an sur le
 territoire d’une partie contractante, peuvent y séjourner, pourvu qu’ils répondent aux
 conditions prévues au par. 1 du présent article. Les allocations de chômage auxquelles ils ont droit conformément aux dispositions de la législation nationale, le cas
+
+37
+
+26
+
+En Suisse, la couverture de l’assurance-maladie pour les personnes qui n’y élisent pas
+domicile doit comprendre aussi des prestations en matière d’accident et de maternité.
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 échéant complétée par les dispositions de l’annexe II, sont à considérer comme des
 moyens financiers au sens des par. 1 (a) et 2 du présent article.
 (4) Un titre de séjour, d’une durée limitée à celle de la formation ou à un an si la
@@ -1264,17 +1480,6 @@ durée de la formation dépasse un an, est délivré à l’étudiant qui ne dis
 droit de séjour sur le territoire de l’autre partie contractante sur la base d’une autre
 disposition du présent accord et qui par déclaration ou au choix de l’étudiant par tout
 autre moyen au moins équivalent, assure l’autorité nationale concernée de disposer
-27
-
-En Suisse, la couverture de l’assurance-maladie pour les personnes qui n’y élisent pas
-domicile doit comprendre aussi des prestations en matière d’accident et de maternité.
-
-23
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 de moyens financiers afin que lui, son conjoint et leurs enfants à charge, ne fassent
 appel, pendant leur séjour, à l’aide sociale de l’Etat d’accueil, et à condition qu’il
 soit inscrit dans un établissement agréé pour y suivre, à titre principal, une formation
@@ -1293,29 +1498,30 @@ validité du titre de séjour.
 conditions prévues au par. 1.
 
 VI. Acquisitions immobilières
-Art. 2528
+Art. 2538
 (1) Le ressortissant d’une partie contractante qui a un droit de séjour et qui constitue
 sa résidence principale dans l’Etat d’accueil bénéficie des mêmes droits qu’un ressortissant national dans le domaine de l’acquisition d’immeubles. Il peut à tout
 moment établir sa résidence principale dans l’Etat d’accueil, selon les règles nationales, indépendamment de la durée de son emploi. Le départ hors de l’Etat d’accueil
 n’implique aucune obligation d’aliénation.
 (2) Le ressortissant d’une partie contractante qui a un droit de séjour et qui ne constitue pas sa résidence principale dans l’Etat d’accueil bénéficie des mêmes droits
-qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’Etat d’accueil. Il peut également être autorisé à acquérir une résidence secondaire ou un logement de vacances. Pour cette
+qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’Etat d’accueil. Il peut également être auto38
+
+Voir toutefois les mesures transitoires relatives à l’acquisition de terrains et de résidences
+secondaires, à la fin de la présente annexe et celles de l'annexe 1 du prot. du 27 mai 2008
+(RS 0.142.112.681.1).
+
+27
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
+risé à acquérir une résidence secondaire ou un logement de vacances. Pour cette
 catégorie de ressortissants, le présent accord n’affecte pas les règles en vigueur concernant le placement pur de capitaux et le commerce de terrains non bâtis et de
 logements.
 (3) Un frontalier bénéficie des mêmes droits qu’un ressortissant national en ce qui
 concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique et d’une résidence secondaire; ces droits n’impliquent aucune obligation
 d’aliénation lors de son départ de l’Etat d’accueil. Il peut également être autorisé à
-28
-
-24
-
-Voir toutefois les mesures transitoires relatives à l’acquisition de terrains et de résidences
-secondaires, à la fin de la présente annexe.
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 acquérir un logement de vacances. Pour cette catégorie de ressortissants, le présent
 accord n’affecte pas les règles en vigueur dans l’Etat d’accueil concernant le placement pur de capitaux et le commerce de terrains non bâtis et de logements.
 
@@ -1340,31 +1546,31 @@ séjour est délivré pour autant que le travailleur salarié produise la preuve
 exercer une activité économique et que les limites quantitatives prévues à l’art. 10
 du présent accord ne soient pas atteintes. Il n’y a pas d’obligation de quitter le pays
 entre deux contrats de travail conformément à l’art. 24 de la présente annexe.
-(2) Pendant la période visée à l’art. 10, par. 2, 2a, 4a et 4b, du présent accord, une
-partie contractante peut, pour la délivrance d’un titre de séjour initial, exiger un
-contrat écrit ou une proposition de contrat.
+(2) Pendant la période visée à l’art. 10, par. 2, 2a, 2b, 4a, 4b et 4c, du présent accord, une partie contractante peut, pour la délivrance d’un titre de séjour initial,
+exiger un contrat écrit ou une proposition de contrat.
 (3) a) Les personnes qui ont occupé précédemment des emplois temporaires sur le
 territoire de l’Etat d’accueil pendant au moins 30 mois ont automatiquement
-le droit de prendre un emploi de durée non limitée29. Un épuisement éventuel du nombre des titres de séjour garanti ne leur est pas opposable.
+le droit de prendre un emploi de durée non limitée39. Un épuisement éventuel du nombre des titres de séjour garanti ne leur est pas opposable.
+
+39
+
+28
+
+Ils ne sont pas soumis à la priorité des travailleurs indigènes, ni au contrôle du respect des
+conditions de travail et de salaire dans la branche et le lieu.
+
+Libre circulation des personnes – Ac. avec la CE
+
 b)
 
-29
+Art. 28
+
+0.142.112.681
 
 Les personnes qui ont occupé précédemment un emploi saisonnier sur le territoire de l’Etat d’accueil d’une durée totale non inférieure à 50 mois durant
 les 15 dernières années et qui ne remplissent pas les conditions pour avoir
 droit à un titre de séjour selon les dispositions du point a) du présent paragraphe ont automatiquement le droit de prendre un emploi de durée non
 limitée.
-
-Ils ne sont pas soumis à la priorité des travailleurs indigènes, ni au contrôle du respect des
-conditions de travail et de salaire dans la branche et le lieu.
-
-25
-
-0.142.112.681
-Art. 28
-
-Amitié. Etablissement et séjour
-
 Travailleurs frontaliers salariés
 
 (1) Le travailleur frontalier salarié est un ressortissant d’une partie contractante qui
@@ -1400,21 +1606,20 @@ Mobilité géographique et professionnelle des salariés
 (2) Les titres spécifiques délivrés aux travailleurs frontaliers salariés donnent un
 droit à la mobilité professionnelle et géographique à l’intérieur de l’ensemble des
 zones frontalières de la Suisse ou des ses Etats limitrophes.
+
+29
+
+0.142.112.681
 Art. 31
+
+Amitié. Etablissement et séjour
 
 Réglementation du séjour des indépendants
 
-Le ressortissant d’une partie contractante désirant s’établir sur le territoire d’une autre partie contractante en vue d’exercer une activité indépendante (ci-après nommé
-indépendant) reçoit un titre de séjour d’une durée de six mois. Il reçoit un titre de
+Le ressortissant d’une partie contractante désirant s’établir sur le territoire d’une
+autre partie contractante en vue d’exercer une activité indépendante (ci-après nommé indépendant) reçoit un titre de séjour d’une durée de six mois. Il reçoit un titre de
 séjour d’une durée de cinq ans au moins pour autant qu’il produise, aux autorités
 nationales compétentes avant la fin de la période de six mois, la preuve qu’il exerce
-
-26
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 une activité indépendante. Cette période de six mois peut au besoin être prolongée
 de deux mois au maximum si celui-ci a de réelles chances de présenter cette preuve.
 Art. 32
@@ -1453,7 +1658,14 @@ qu’il peut exercer une activité économique.
 (3) Les jeunes qui ont quitté le territoire d’une partie contractante après y avoir
 séjourné au moins cinq ans avant l’âge de 21 ans auront le droit pendant un délai de
 quatre ans d’y retourner et d’y exercer une activité économique.
+
+30
+
+Libre circulation des personnes – Ac. avec la CE
+
 Art. 34
+
+0.142.112.681
 
 Mobilité géographique et professionnelle des indépendants
 
@@ -1462,12 +1674,6 @@ mobilité professionnelle et géographique à l’intérieur des zones frontali�
 Suisse ou des ses Etats limitrophes. Les titres de séjour (pour les frontaliers: les titres
 spécifiques) préalables d’une durée de six mois ne donnent un droit qu’à la mobilité
 géographique.
-
-27
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
 
 Mesures transitoires relatives à l’acquisition de terrains
 et de résidences secondaires
@@ -1497,6 +1703,13 @@ point a.
 e. Si la République tchèque soumet l’acquisition d’immeubles dans la République
 tchèque par des non-résidents à des conditions pendant la période de transition, celles-ci sont fondées sur des critères transparents, objectifs, stables et publics. Ces
 critères sont appliqués d’une manière non discriminatoire et n’établissent pas de distinction entre les ressortissants tchèques et suisses.
+
+31
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 f. S’il existe, à l’expiration de la période de transition, des indices suffisants de
 perturbations graves ou de menace de perturbations graves du marché immobilier
 agricole de la République tchèque, le comité mixte, à la demande de la République
@@ -1505,12 +1718,6 @@ tchèque, peut décider de proroger la période de transition de trois ans au ma
 a. L’Estonie peut maintenir en vigueur pendant sept ans à compter de son adhésion
 à l’UE sa législation en vigueur à la date de signature du présent protocole concernant l’acquisition de terres agricoles et de forêts par des ressortissants suisses et par
 des sociétés constituées conformément à la législation suisse qui ne sont ni établies
-28
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 ni immatriculées sur le territoire de la République d’Estonie et qui n’y ont ni succursale ni représentation. Un ressortissant suisse ne peut en aucun cas être traité, en ce
 qui concerne l’acquisition de terres agricoles et de forêts, moins favorablement qu’à
 la date de signature du présent protocole, ni être traité d’une manière plus restrictive
@@ -1538,6 +1745,9 @@ des non-chypriotes est soumise à l’approbation du Conseil des ministres. Le C
 des ministres a autorisé les officiers de district à accorder cette approbation en leur
 nom. Lorsque l’immeuble concerné dépasse 2 donums (1 donum = 1338 m2), cette
 approbation peut être accordée uniquement aux fins suivantes:
+
+32
+
 a.
 
 résidence principale ou secondaire ne dépassant pas une superficie de 3 donums;
@@ -1546,7 +1756,11 @@ b.
 
 locaux professionnels ou commerciaux;
 
+Libre circulation des personnes – Ac. avec la CE
+
 c.
+
+0.142.112.681
 
 entreprise dans des secteurs considérés comme bénéfiques pour l’économie
 chypriote.
@@ -1556,12 +1770,6 @@ aucune restriction aux ressortissants et aux sociétés de l’UE pour l’acqui
 immeuble liée à une résidence principale et à un investissement direct étranger, ni
 pour l’acquisition d’immeubles par des agents et promoteurs immobiliers de l’UE.
 En ce qui concerne l’acquisition de résidences secondaires, la loi dispose que pendant une période de cinq ans après l’adhésion de Chypre à l’UE, les ressortissants de
-29
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 l’UE qui ne résident pas en permanence à Chypre et les sociétés de l’UE qui n’ont
 pas leur siège statuaire, leur administration centrale ou leur établissement principal à
 Chypre ne peuvent acquérir des immeubles pour les utiliser comme résidence
@@ -1589,18 +1797,18 @@ ni succursale ni représentation. Un ressortissant suisse ne peut en aucun cas �
 traité, en ce qui concerne l’acquisition de terres agricoles et de forêts, moins favorablement qu’à la date de signature du présent protocole, ni être traité d’une manière
 plus restrictive qu’un ressortissant d’un pays tiers. En vertu de cette législation, les
 ressortissants et personnes morales suisses, ainsi que les organisations suisses sans
+33
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 personnalité juridique mais dotées de la capacité civile prévue par la législation
 suisse, ne peuvent acquérir des terres agricoles ni des forêts avant la fin de la période
 transitoire de sept ans définie par le traité d’adhésion de la République de Lituanie à
 l’Union européenne.
 b. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants et résider en Lituanie et qui y ont légalement résidé et exercé une activité agricole pendant au moins trois années sans interruption ne sont pas soumis aux dispositions du point a ni à des procédures autres que celles auxquelles sont soumis les
 ressortissants de la République de Lituanie.
-30
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
 troisième année suivant l’adhésion de la République de Lituanie à l’UE. A cet effet,
 la Commission soumet un rapport au comité mixte. Le comité mixte peut décider de
@@ -1626,18 +1834,18 @@ e. Ces mesures transitoires font l’objet d’un réexamen général dans le co
 troisième année suivant l’adhésion de la République de Hongrie à l’UE. A cet effet,
 la Commission soumet un rapport au comité mixte. Le comité mixte peut décider de
 raccourcir ou de clôturer la période transitoire prévue au point c.
+
+34
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 f. Si la Hongrie applique des procédures d’autorisation pour l’acquisition de résidences secondaires pendant la période transitoire, ces procédures sont fondées sur
 des critères transparents, objectifs, stables et publics. Ces critères sont appliqués de
 manière non discriminatoire.
 g. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole hongrois, le comité mixte, à la demande de la République de Hongrie, peut
 décider de proroger la période transitoire de trois ans au maximum.
-
-31
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 7. Malte
 Les acquisitions d’immeubles dans les îles maltaises sont régies par la loi sur la propriété immobilière (acquisitions par des non-résidents) (Cap. 246 de la législation
 maltaise). Cette loi dispose ce qui suit:
@@ -1674,6 +1882,13 @@ b. Les ressortissants suisses qui ont résidé légalement en Pologne pendant qu
 années sans interruption ne sont pas soumis, en ce qui concerne l’acquisition de
 résidences secondaires, aux dispositions du point a ni à des procédures autres que
 celles auxquelles sont soumis les ressortissants de la République de Pologne.
+
+35
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 c. La Pologne peut maintenir en vigueur pendant douze ans à compter de son adhésion à l’UE sa législation concernant l’acquisition de terres agricoles et de forêts. Un
 ressortissant suisse ou une personne morale constituée conformément à la législation
 suisse ne peut en aucun cas être traité, en ce qui concerne l’acquisition de terres
@@ -1681,13 +1896,7 @@ agricoles et de forêts, moins favorablement qu’à la date de signature du pr�
 protocole. Selon cette législation, un ressortissant suisse doit satisfaire aux exigences
 prévues dans la loi du 24 mars 1920 sur l’acquisition d’immeubles par des étrangers
 ((Dz.U. 1996, Nr. 54, poz. 245 et modifications), modifiée.
-d. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants en Pologne et qui y ont légalement résidé et loué des terres en tant que person32
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-nes physiques ou morales pendant au moins trois années sans interruption ne sont
+d. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants en Pologne et qui y ont légalement résidé et loué des terres en tant que personnes physiques ou morales pendant au moins trois années sans interruption ne sont
 pas soumis aux dispositions du point c ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République de Pologne en ce qui concerne l’acquisition de terres agricoles et de forêts à compter de l’adhésion à l’UE. Dans
 les régions de Warminsko-Mazurskie, Pomorskie, Kujawsko-Pomorskie, Zachodniopomorskie, Lubuskie, Dolnoślasskie, Opolskie et Wielkopolskie, la période de
 résidence et de location indiquée dans la phrase précédente est portée à sept années.
@@ -1715,6 +1924,12 @@ publics. Ces critères sont appliqués de manière non discriminatoire.
 a. Si, jusqu’à la fin d’une période de sept ans maximum après l’adhésion de la Slovénie à l’UE, des difficultés surviennent, qui sont graves et qui menacent de persister sur le marché immobilier ou qui pourraient entraîner une grave détérioration du
 marché immobilier d’une région donnée, la Slovénie peut demander l’autorisation de
 prendre des mesures de protection pour redresser la situation sur ce marché.
+36
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 b. A la demande de la Slovénie, le comité mixte détermine d’urgence les mesures de
 protection qu’il considère comme nécessaires, en précisant les conditions et modalités de leur mise en œuvre.
 c. En cas de graves difficultés sur le marché immobilier et à la demande expresse de
@@ -1722,13 +1937,6 @@ la Slovénie, le comité mixte agit dans les cinq jours ouvrables suivant la ré
 la demande accompagnée des informations nécessaires. Les mesures ainsi décidées
 sont immédiatement applicables et tiennent compte des intérêts de toutes les parties
 concernées.
-
-33
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 d. Les mesures autorisées en vertu du point b peuvent déroger aux règles du présent
 accord dans la mesure et pour la durée strictement nécessaires pour atteindre les
 objectifs visés au point a.
@@ -1755,12 +1963,13 @@ f. S’il existe, à l’expiration de la période transitoire, des indices suff
 slovaque, le comité mixte, à la demande de la République slovaque, peut décider de
 proroger la période transitoire de trois ans au maximum.
 
-34
-
-Libre circulation des personnes – Ac. avec la CE
+37
 
 0.142.112.681
-Annexe II30
+
+Amitié. Etablissement et séjour
+
+Annexe II40
 
 Coordination des systèmes de sécurité sociale
 Art. 1
@@ -1780,25 +1989,27 @@ Art. 3
 protocole à la présente annexe.
 (2) Le protocole fait partie intégrante de la présente annexe.
 
-30
+40
+
+38
 
 Mise à jour selon l’art. 1 de la D no 2/2003 du Comité mixte UE-Suisse du 15 juillet 2003
-(RO 2004 1277), l’annexe II du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur
-la libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 (RO 2006 995; FF 2004 5523 6187) et l’art. 1 de la
-D no 1/2006 du Comité mixte UE-Suisse du 6 juillet 2006 (RO 2006 5851).
+(RO 2004 1277), l’art. 5 du prot. du 26 oct. 2004 (extension de l’ac. sur la libre
+circulation des personnes aux nouveaux Etats membres de la CE), approuvé par l’Ass.
+féd. le 17 déc. 2004 (RO 2006 995; FF 2004 5523 6187), l’art. 1 de la D no 1/2006 du
+Comité mixte UE-Suisse du 6 juillet 2006 (RO 2006 5851) et l’art. 4 ch. 1 du prot. du
+27 mai 2008 (participation de la Bulgarie et de la Roumanie à la suite de leur adhésion à
+l’UE), en vigueur depuis le 1er juin 2009 (RS 0.142.112.681.1).
 
-35
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 Section A
 Actes auxquels il est fait référence
 1.
 
-371 R 140831: Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971,
+371 R 140841: Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971,
 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se
 déplacent à l’intérieur de la Communauté,
 
@@ -1814,9 +2025,7 @@ régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non 
 aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
 règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
 no 1408/71.
-31
-
-36
+41
 
 N.B. L’acquis tel qu’appliqué par les Etats membres de la Communauté européenne au
 sein de la Communauté européenne au moment de la signature de cet accord:
@@ -1843,7 +2052,7 @@ Le travailleur saisonnier peut faire valoir ses droits aux allocations de chôma
 l’Etat de son dernier emploi indépendamment de l’échéance de la saison. Il peut y
 séjourner après la fin de son emploi, pourvu qu’il réponde aux conditions décrites au
 paragraphe précédant. S’il se met à la disposition dans l’Etat de sa résidence, il bénéficie
-des prestations de chômage dans ce pays selon les dispositions de l’article 71
+des prestations de chômage dans ce pays selon les dispositions de l’art. 71
 du règlement 1408/71.
 Le travailleur frontalier peut se mettre à la disposition du marché du travail dans l’Etat de
 sa résidence ou, s’il y a conservé des liens personnels et professionnels tels qu’il y
@@ -1851,9 +2060,11 @@ dispose des meilleurs chances de réinsertion professionnelle, dans l’Etat de 
 travail. Il réalise ses droits aux allocations de chômage dans l’Etat où il se met à la
 disposition du marché du travail.
 
-Libre circulation des personnes – Ac. avec la CE
+39
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 398 R 1223: Règlement (CE) no 1223/98 du Conseil, du 4 juin 1998 (JO L 168 du
 13.6.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
@@ -1896,12 +2107,20 @@ Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités
 d’application du règlement (CEE) no 1408/71, en ce qui concerne l’alignement des
 droits et la simplification des procédures (JO L 100 du 6.4.2004, p.1).;
 
-37
+40
+
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
-
+Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement (CE)
+no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des sociétés, de la politique de la
+concurrence, de l’agriculture (y compris la législation vétérinaire et phytosanitaire),
+de la politique des transports, de la fiscalité, des statistiques, de l’énergie, de
+l’environnement, de la coopération dans les domaines de la justice et des affaires
+intérieures, de l’union douanière, des relations extérieures, de la politique étrangère
+et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et
+de la Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
 Aux fins du présent accord, le règlement est adapté comme suit:
 a) l’art. 95bis n’est pas applicable.
 b) l’art. 95ter n’est pas applicable.
@@ -1910,7 +2129,7 @@ Suisse
 Si une institution suisse est l’institution compétente pour l’octroi des prestations de
 soins de santé conformément au titre III, chap. 1, du règlement:
 Est considérée comme travailleur salarié au sens de l’art. 1, point a), ii), du règlement toute personne qui est travailleur salarié au sens de la Loi fédérale sur
-l’assurance-vieillesse et survivants32.
+l’assurance-vieillesse et survivants42.
 Est considérée comme travailleur non salarié au sens de l’art. 1, point a), ii), du
 règlement toute personne qui est travailleur non salarié au sens de la Loi fédérale sur
 l’assurance-vieillesse et survivants.
@@ -1922,6 +2141,17 @@ enfants de moins de 18 ans révolus et ceux de moins de 25 ans révolus qui fré
 e) l’annexe II, section I, est complétée par le texte suivant:
 Suisse
 Les allocations familiales aux indépendants en application des législations cantonales pertinentes (Grisons, Lucerne et Saint-Gall).
+
+42
+
+RS 831.10
+
+41
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 f) l’annexe II, section II, est complétée par le texte suivant:
 Suisse
 Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes sur les prestations familiales (Fribourg, Genève, Jura,
@@ -1929,32 +2159,21 @@ Lucerne, Neuchâtel, Schaffhouse, Schwyz, Soleure, Uri, Valais, Vaud).
 g) l’annexe II, section III, est complétée par le texte suivant:
 Suisse
 Néant.
-
-32
-
-38
-
-RS 831.10
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 h) l’annexe IIbis est complétée par le texte suivant:
 Suisse
 a)
 
-Les prestations complémentaires (loi fédérale sur les prestations complémentaires du 19 mars 196533) et les prestations similaires prévues par les
+Les prestations complémentaires (loi fédérale sur les prestations complémentaires du 19 mars 196543) et les prestations similaires prévues par les
 législations cantonales.
 
 a1) L’allocation pour impotent [loi fédérale du 19 juin 1959 sur l’assurance
-invalidité (LAI)34 et loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants (LAVS)35 dans leurs versions révisées du 8 octobre
+invalidité (LAI)44 et loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants (LAVS)45 dans leurs versions révisées du 8 octobre
 1999].
 b)
 
 Les rentes pour cas pénibles de l’assurance-invalidité (art. 28, par. 1bis, de la
 loi fédérale sur l’assurance-invalidité du 19 juin 1959 dans sa version révisée
-du 7 octobre 199436).
+du 7 octobre 199446).
 
 c)
 
@@ -1963,35 +2182,25 @@ par les législations cantonales.
 
 i) l’annexe III, partie A, est complétée par le texte suivant:
 Allemagne-Suisse
-
-33
-34
-35
-36
-37
-38
-39
-40
-41
-
 a)
 
-En ce qui concerne la convention de sécurité sociale du 25 février 196437
-modifiée par les conventions complémentaires no 138 du 9 septembre 1975 et
-no 239 du 2 mars 1989
+43
+44
+45
+46
+47
+48
+49
+
+42
+
+En ce qui concerne la convention de sécurité sociale du 25 février 196447
+modifiée par les conventions complémentaires no 148 du 9 septembre 1975 et
+no 249 du 2 mars 1989
 i) l’art. 4, par. 2, de ..., en ce qui concerne le paiement de prestations en
 espèces à des personnes résidant dans un Etat tiers;
 ii) le point 9b, par. 1, points 2 à 4, du protocole final;
 iii) le point 9e, par. 1, let. b, phrases 1, 2 et 4, du protocole final.
-
-b)
-
-En ce qui concerne l’accord d’assurance-chômage du 20 octobre 198240,
-modifié par le protocole additionnel du 22 décembre 199241,
-i) l’art. 7, par. 1;
-ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
-coût des places effectives de mesures relatives au marché du travail
-occupées par des travailleurs soumis à cette disposition.
 
 RS 831.30
 RS 831.20
@@ -2000,24 +2209,29 @@ RS 831.20
 RS 0.831.109.136.1
 RS 0.831.109.136.121
 RS 0.831.109.136.122
-RS 0.837.913.6
-RS 0.837.913.61
 
-39
+Libre circulation des personnes – Ac. avec la CE
+
+b)
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+En ce qui concerne l’accord d’assurance-chômage du 20 octobre 198250,
+modifié par le protocole additionnel du 22 décembre 199251,
+i) l’art. 7, par. 1;
+ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
+coût des places effectives de mesures relatives au marché du travail
+occupées par des travailleurs soumis à cette disposition.
 
 Autriche-Suisse
-L’art. 4 de la convention de sécurité sociale42 du 15 novembre 1967 modifiée par les
-conventions complémentaires no 143 du 17 mai 1973, no 244 du 30 novembre 1977,
-no 345 du 14 décembre 1987 et no 446 du 11 décembre 1996, en ce qui concerne le
+L’art. 4 de la convention de sécurité sociale52 du 15 novembre 1967 modifiée par les
+conventions complémentaires no 153 du 17 mai 1973, no 254 du 30 novembre 1977,
+no 355 du 14 décembre 1987 et no 456 du 11 décembre 1996, en ce qui concerne le
 paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 Belgique-Suisse
 a)
 
-L’art. 3, par. 1, de la convention de sécurité sociale47 du 24 septembre 1975
+L’art. 3, par. 1, de la convention de sécurité sociale57 du 24 septembre 1975
 en ce qui concerne le paiement de prestations en espèces à des personnes
 résidant dans un Etat tiers.
 
@@ -2026,40 +2240,33 @@ b)
 Le point 4 du protocole final de ladite convention en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 
 Danemark-Suisse
-L’art. 6 de la convention de sécurité sociale48 du 5 janvier 1983 modifiée par les
-conventions complémentaires no 149 du 18 septembre 1985 et no 250 du 11 avril
+L’art. 6 de la convention de sécurité sociale58 du 5 janvier 1983 modifiée par les
+conventions complémentaires no 159 du 18 septembre 1985 et no 260 du 11 avril
 1996, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 Espagne-Suisse
 a)
 
-L’art. 2 de la convention de sécurité sociale51 du 13 octobre 1969 modifiée
-par la convention complémentaire52 du 11 juin 1982, en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-
-b)
-
-Le point 17 du protocole final à ladite convention; les personnes assurées
-dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
-
-Finlande-Suisse
-L’art. 5, par. 2, de la convention de sécurité sociale53 du 28 juin 1985.
-
-42
-43
-44
-45
-46
-47
-48
-49
 50
 51
 52
 53
+54
+55
+56
+57
+58
+59
+60
+61
+62
 
-40
+L’art. 2 de la convention de sécurité sociale61 du 13 octobre 1969 modifiée
+par la convention complémentaire62 du 11 juin 1982, en ce qui concerne le
+paiement de prestations en espèces à des personnes résidant dans un Etat
+tiers.
 
+RS 0.837.913.6
+RS 0.837.913.61
 RS 0.831.109.163.1
 RO 1974 1168
 RO 1979 1595
@@ -2071,58 +2278,59 @@ RS 0.831.109.314.111
 RS 0.831.109.314.112
 RS 0.831.109.332.2
 RO 1983 1369
-RS 0.831.109.345.1
 
-Libre circulation des personnes – Ac. avec la CE
+43
 
 0.142.112.681
+b)
 
+Amitié. Etablissement et séjour
+
+Le point 17 du protocole final à ladite convention; les personnes assurées
+dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
+
+Finlande-Suisse
+L’art. 5, par. 2, de la convention de sécurité sociale63 du 28 juin 1985.
 France-Suisse
-L’art. 3, par. 1, de la convention de sécurité sociale54 du 3 juillet 1975 en ce qui
+L’art. 3, par. 1, de la convention de sécurité sociale64 du 3 juillet 1975 en ce qui
 concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
 tiers.
 Grèce-Suisse
-L’art. 4 de la convention de sécurité sociale55 du 1er juin 1973 en ce qui concerne le
+L’art. 4 de la convention de sécurité sociale65 du 1er juin 1973 en ce qui concerne le
 paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 Italie-Suisse
 a)
 
-L’art. 3 deuxième phrase de la convention de sécurité sociale56 du
-14 décembre 1962 modifiée par la convention complémentaire57 du
-18 décembre 1963, l’accord complémentaire no 158 du 4 juillet 1969, le protocole supplémentaire59 du 25 février 1974 et l’accord complémentaire
-no 260 du 2 avril 1980, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers;
+L’art. 3 deuxième phrase de la convention de sécurité sociale66 du
+14 décembre 1962 modifiée par la convention complémentaire67 du
+18 décembre 1963, l’accord complémentaire no 168 du 4 juillet 1969, le protocole supplémentaire69 du 25 février 1974 et l’accord complémentaire
+no 270 du 2 avril 1980, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers;
 
 b)
 
 L’art. 9, par. 1, de ladite convention.
 
 Luxembourg-Suisse
-L’art. 4, par. 2, de la convention de sécurité sociale61 du 3 juin 1967 modifiée par la
-convention complémentaire62 du 26 mars 1976.
+L’art. 4, par. 2, de la convention de sécurité sociale71 du 3 juin 1967 modifiée par la
+convention complémentaire72 du 26 mars 1976.
 Pays-Bas-Suisse
-L’art. 4, deuxième phrase, de la convention de sécurité sociale63 du 27 mai 1970.
-Portugal-Suisse
-L’art. 3, deuxième phrase, de la convention de sécurité sociale64 du 11 septembre
-1975 modifiée par l’avenant65 du 11 mai 1994, en ce qui concerne le paiement de
-prestations en espèces à des personnes résidant dans un Etat tiers.
-Royaume-Uni-Suisse
-L’art. 3, par. 1 et 2, de la convention de sécurité sociale66 du 21 février 1968 en ce
-qui concerne le paiement de prestations en espèces à des personnes résidant dans un
-Etat tiers.
-54
-55
-56
-57
-58
-59
-60
-61
-62
+L’art. 4, deuxième phrase, de la convention de sécurité sociale73 du 27 mai 1970.
+
 63
 64
 65
 66
+67
+68
+69
+70
+71
+72
+73
 
+44
+
+RS 0.831.109.345.1
 RS 0.831.109.349.1
 RS 0.831.109.372.1
 RS 0.831.109.454.2
@@ -2133,18 +2341,21 @@ RS 0.831.109.454.24
 RS 0.831.109.518.2
 RO 1977 2094
 RS 0.831.109.636.2
-RS 0.831.109.654.1
-RS 0.831.109.654.11
-RS 0.831.109.367.1
 
-41
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
-
+Portugal-Suisse
+L’art. 3, deuxième phrase, de la convention de sécurité sociale74 du 11 septembre
+1975 modifiée par l’avenant75 du 11 mai 1994, en ce qui concerne le paiement de
+prestations en espèces à des personnes résidant dans un Etat tiers.
+Royaume-Uni-Suisse
+L’art. 3, par. 1 et 2, de la convention de sécurité sociale76 du 21 février 1968 en ce
+qui concerne le paiement de prestations en espèces à des personnes résidant dans un
+Etat tiers.
 Suède-Suisse
-L’art. 5, par. 2, de la convention de sécurité sociale67 du 20 octobre 1978.
+L’art. 5, par. 2, de la convention de sécurité sociale77 du 20 octobre 1978.
 République tchèque–Suisse
 Néant
 Estonie–Suisse
@@ -2163,15 +2374,31 @@ Pologne–Suisse
 Pas de convention
 Slovénie–Suisse
 Néant
+
+74
+75
+76
+77
+
+RS 0.831.109.654.1
+RO 1996 949
+RS 0.831.109.367.1
+RS 0.831.109.714.1
+
+45
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 Slovaquie–Suisse
 Néant
+Bulgarie–Suisse
+Néant.
+Roumanie–Suisse
+Pas de convention.
 j) l’annexe III, partie B, est complétée par le texte suivant:
 Allemagne-Suisse
-
-67
-
-42
-
 a)
 
 En ce qui concerne la convention de sécurité sociale du 25 février 1964
@@ -2182,18 +2409,8 @@ b)
 
 En ce qui concerne l’accord d’assurance-chômage du 20 octobre 1982,
 modifié par le protocole additionnel du 22 décembre 1992,
-
-RS 0.831.109.714.1
-
-Libre circulation des personnes – Ac. avec la CE
-
-i)
-ii)
-
-0.142.112.681
-
-l’art. 7, par. 1;
-l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
+i) l’art. 7, par. 1;
+ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
 coût des places effectives de mesures relatives au marché du travail
 occupées par des travailleurs soumis à cette disposition.
 
@@ -2216,6 +2433,13 @@ Danemark-Suisse
 L’art. 6 de la convention de sécurité sociale du 5 janvier 1983 modifiée par les conventions complémentaires no 1 du 18 septembre 1985 et no 2 du 11 avril 1996, en ce
 qui concerne le paiement de prestations en espèces à des personnes résidant dans un
 Etat tiers.
+
+46
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 Espagne-Suisse
 a)
 
@@ -2236,13 +2460,6 @@ tiers.
 Grèce-Suisse
 L’art. 4 de la convention de sécurité sociale du 1er juin 1973 en ce qui concerne le
 paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-
-43
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 Italie-Suisse
 a)
 
@@ -2269,6 +2486,12 @@ Royaume-Uni-Suisse
 L’art. 3, par. 1 et 2, de la convention de sécurité sociale du 21 février 1968 en ce qui
 concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
 tiers.
+47
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 Suède-Suisse
 L’art. 5, par. 2, de la convention de sécurité sociale du 20 octobre 1978.
 République tchèque–Suisse
@@ -2281,13 +2504,6 @@ Lettonie–Suisse
 Pas de convention
 Lituanie–Suisse
 Pas de convention
-
-44
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 Hongrie–Suisse
 Néant
 Malte–Suisse
@@ -2298,9 +2514,20 @@ Slovénie–Suisse
 Néant
 Slovaquie–Suisse
 Néant
+Bulgarie–Suisse
+Néant.
+Roumanie–Suisse
+Pas de convention.
 k) l’annexe IV, partie A, est complétée par le texte suivant:
 Suisse
 Néant.
+
+48
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 l) l’annexe IV, partie B, est complétée par le texte suivant:
 Suisse
 Néant.
@@ -2309,7 +2536,7 @@ Suisse
 Toutes les demandes de rentes de vieillesse, survivants et invalidité du régime de
 base ainsi que de rentes de vieillesse du régime de prévoyance professionnelle.
 n) l’annexe IV, partie D2, est complétée par le texte suivant:
-Les rentes de survivants et d’invalidité selon la Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin 198268.
+Les rentes de survivants et d’invalidité selon la Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin 198278.
 o) l’annexe VI est complétée par le texte suivant:
 1. L’art. 2 de la Loi fédérale sur l’assurance-vieillesse et survivants ainsi que l’art. 1
 de la Loi fédérale sur l’assurance-invalidité, qui régissent l’assurance facultative
@@ -2319,17 +2546,6 @@ hors de Suisse ressortissants des autres Etats auxquels le présent accord s’a
 ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats, lorsque ces
 personnes déclarent leur adhésion à l’assurance facultative au plus tard une année à
 compter du jour où elles ont cessé d’être assurées à l’assurance-vieillesse, survivants
-
-68
-
-RS 831.40
-
-45
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq
 ans.
 2. Lorsqu’une personne cesse d’être assurée à l’assurance-vieillesse, survivants et
@@ -2340,6 +2556,8 @@ du jour où elle cesse d’être assurée.
 3. Assurance obligatoire dans l’assurance maladie suisse et possibilités d’exemption.
 a)
 
+78
+
 Les dispositions légales suisses sur l’assurance maladie obligatoire sont
 applicables aux personnes suivantes qui ne résident pas en Suisse:
 i) les personnes soumises aux dispositions légales suisses en vertu du
@@ -2348,6 +2566,15 @@ ii) les personnes pour lesquelles la Suisse est l’Etat compétent en vertu des
 art. 28, 28bis ou 29 du règlement;
 iii) les personnes admises au bénéfice de prestations de chômage de
 l’assurance suisse;
+
+RS 831.40
+
+49
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 iv) les membres de la famille des personnes visées aux points i) et iii) ou
 d’un travailleur salarié ou non salarié qui réside en Suisse et est assuré
 dans le cadre de l’assurance maladie suisse, lorsque ces membres de la
@@ -2358,7 +2585,6 @@ l’assurance maladie suisse, lorsque ces membres de la famille ne résident pas
 Royaume-Uni.
 On entend par ‹membres de la famille› les personnes définies comme
 membres de la famille dans la législation de l’Etat de résidence.
-
 b)
 
 Les personnes visées au point a) peuvent sur demande être exemptées de
@@ -2373,13 +2599,6 @@ demande est déposée après ce délai, l’exemption déploie ses effets dès
 le début de l’assujettissement à l’assurance obligatoire;
 bb) vaut pour l’ensemble des membres de la famille qui résident dans le
 même Etat.
-
-46
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 3bis. Lorsqu’une personne soumise aux dispositions légales suisses en vertu du
 titre II du règlement est assujettie pour l’assurance maladie aux dispositions légales
 d’un autre Etat partie au présent accord en application du point 3 b), les coûts des
@@ -2391,12 +2610,19 @@ existe un droit à prestations de la part d’un organisme d’assurance maladie
 de résidence.
 3ter. Les personnes qui travaillent mais ne résident pas en Suisse et qui sont affiliées
 à l’assurance maladie légale de leur Etat de résidence en application du point 3 b),
-bénéficient des dispositions de l’art. 22, par. 1, point a), pour tout état venant à nécessiter des prestations lors d’un séjour en Suisse.
+bénéficient des dispositions de l’art. 22, par. 1, point a), pour tout état venant à
+nécessiter des prestations lors d’un séjour en Suisse.
 4. Les personnes qui résident en Allemagne, Hongrie, Autriche, Belgique, France
 ou aux Pays-Bas mais qui sont assurées en Suisse pour les soins en cas de maladie
 bénéficient en cas de séjour en Suisse de l’application par analogie de l’art. 20,
 première et deuxième phrase du règlement. Dans ces cas, l’assureur suisse prend en
 charge la totalité des coûts facturés.
+50
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 5. Pour l’application des art. 22, 22a, 22b, 22c, 25 et 31 du règlement, l’assureur
 suisse prend en charge la totalité des coûts facturés.
 6. Le remboursement des prestations d’assurance-maladie versées par l’institution
@@ -2418,12 +2644,6 @@ ne s’applique pas s’il est soumis à la législation d’un autre Etat membr
 salariée couvrant ses besoins vitaux a dû cesser son activité à la suite d’un accident
 ou d’une maladie et qu’elle n’est plus soumise à la législation suisse sur l’assurance
 invalidité, elle est considérée comme couverte par cette assurance pour l’octroi de
-47
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 mesures de réadaptation et durant toute la période pendant laquelle elle bénéficie de
 ces mesures, à condition qu’elle n’ait pas repris une nouvelle activité hors de Suisse.
 p) l’annexe VII est complétée par le texte suivant:
@@ -2444,6 +2664,12 @@ mis à jour par:
 397 R 118: Règlement (CE) no 118/97 du Conseil, du 2 décembre 1996 (JO L 28 du
 30.1.1997, p. 1) portant modification et mise à jour du règlement (CEE) no 1408/71
 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux
+51
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur
 de la Communauté, et du règlement (CEE) no 574/72 fixant les modalités
 d’application du règlement (CEE) no 1408/71.
@@ -2465,13 +2691,6 @@ régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non 
 aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
 règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
 no 1408/71, en vue d’étendre leur application aux régimes spéciaux des fonctionnaires.
-
-48
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 399 R 307: Règlement (CE) no 307/1999 du Conseil, du 8 février 1999 (JO L 38 du
 12.2.1999, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
@@ -2490,6 +2709,13 @@ l’application des régimes de sécurité sociale aux travailleurs salariés, a
 non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
 Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités
 d’application du règlement (CEE) no 1408/71 (JO L 187 du 10.7.2001, p. 1).
+
+52
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 301 R 0089: Règlement (CE) no 89/2001 de la Commission du 17 janvier 2001
 modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités
 d’application du règlement (CEE) n° 1408/71 relatif à l’application des régimes de
@@ -2512,12 +2738,6 @@ sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
 22.10.2003, p. 3) et, une fois que le protocole à l’accord entre la Confédération
 suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part,
 sur la libre circulation des personnes, concernant la participation, en tant que parties
-49
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
 contractantes, de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la
 République de Hongrie, de la République de Malte, de la République de Pologne, de
 la République de Slovénie et de la République de Slovaquie concernant leur adhésion à l’Union européenne, sera entré en vigueur.
@@ -2526,13 +2746,28 @@ la République tchèque, de la République d’Estonie, de la République de Chy
 la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de
 Slovénie et de la République slovaque, et aux adaptations des traités sur lesquels est
 fondée l’Union européenne, du 16 avril 2003.
-304 R 631: Règlement (CE) no 631/2004 du Parlement européen et du Conseil du 31
-mars 2004, modifiant le règlement (CEE) no 1408/71 du Conseil relatif à
+304 R 631: Règlement (CE) no 631/2004 du Parlement européen et du Conseil du
+31 mars 2004, modifiant le règlement (CEE) no 1408/71 du Conseil relatif à
 l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
 non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
 Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités
 d’application du règlement (CEE) no 1408/71, en ce qui concerne l’alignement des
 droits et la simplification des procédures (JO L 100 du 6.4.2004, p.1).
+
+53
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
+Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement (CE)
+no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des sociétés, de la politique de la
+concurrence, de l’agriculture (y compris la législation vétérinaire et phytosanitaire),
+de la politique des transports, de la fiscalité, des statistiques, de l’énergie, de
+l’environnement, de la coopération dans les domaines de la justice et des affaires
+intérieures, de l’union douanière, des relations extérieures, de la politique étrangère
+et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et
+de la Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
 Aux fins du présent accord, le règlement est adapté comme suit:
 a) l’annexe 1 est complétée par le texte suivant:
 Suisse
@@ -2553,19 +2788,19 @@ Bade-Wurtemberg), Karlsruhe›;
 2. au point 2 «Assurance pension des ouvriers, assurance pension des employés et
 assurance pension des travailleurs des mines», le point b) i), première phrase, est
 complété comme suit:
+‹si la dernière cotisation en vertu de la législation d’un autre Etat membre a été
+versée à une institution d’assurance pension suisse: Landesversicherungsanstalt
+Baden-Württemberg (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe›
 
-50
+54
 
 Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
 
-‹si la dernière cotisation en vertu de la législation d’un autre Etat membre a été
-versée à une institution d’assurance pension suisse: Landesversicherungsanstalt
-Baden-Württemberg (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe›
 Suisse
 1. Maladie et maternité
-Versicherer – Assureur – Assicuratore selon la Loi fédérale sur l’assurance-maladie69, auprès duquel l’intéressé est assuré.
+Versicherer – Assureur – Assicuratore selon la Loi fédérale sur l’assurance-maladie79, auprès duquel l’intéressé est assuré.
 2. Invalidité
 a)
 
@@ -2610,7 +2845,7 @@ assuré.
 
 5. Chômage
 
-69
+79
 
 a)
 
@@ -2624,7 +2859,7 @@ Caisse d’assurance-chômage choisie par l’employeur.
 
 RS 832.10
 
-51
+55
 
 0.142.112.681
 
@@ -2635,9 +2870,11 @@ a)
 
 Régime fédéral:
 i) Travailleurs salariés:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione, à laquelle est affilié l’employeur.
+Kantonale Ausgleichskasse – Caisse cantonale de compensation –
+Cassa cantonale di compensazione, à laquelle est affilié l’employeur.
 ii) Travailleurs non salariés:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione – du canton de résidence.
+Kantonale Ausgleichskasse – Caisse cantonale de compensation –
+Cassa cantonale di compensazione – du canton de résidence.
 
 b)
 
@@ -2672,7 +2909,7 @@ Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 
 3. Vieillesse et décès
 
-52
+56
 
 a)
 
@@ -2744,7 +2981,7 @@ Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro
 gli incidenti, Lucerna.
 
-53
+57
 
 0.142.112.681
 
@@ -2777,7 +3014,7 @@ j) l’annexe 10 est complétée par le texte suivant:
 Suisse
 1. Pour l’application de l’art. 11, par. 1, du règlement d’application:
 
-54
+58
 
 a)
 
@@ -2809,7 +3046,8 @@ Cassa die compensazione dell’assicurazione vecchiaia, superstiti e invalidità
 b)
 
 en relation avec l’art. 17 du règlement:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
+Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
+sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 
 3. Pour l’application de l’art. 12bis du règlement d’application:
 Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de
@@ -2846,7 +3084,7 @@ Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
 d’Etat à l’économie, Direction du travail, Berne – Segretariato di Stato
 dell’economia, Direzione del lavoro, Berna – (State Secretariat for Economic Affairs, Directorate of Labour, Berne).
 
-55
+59
 
 0.142.112.681
 
@@ -2909,7 +3147,7 @@ d’assurance invalidité-vieillesse-décès (JO C 75 du 19.9.1973, p. 9).
 application de l’art. 45, par. 2, du règlement (CEE) no 1408/71 (JO C 75 du
 19.9.1973, p. 11).
 
-56
+60
 
 Libre circulation des personnes – Ac. avec la CE
 
@@ -2983,9 +3221,9 @@ l’application de l’art. 50 du règlement (CEE) no 1408/71 (JO C 117 du
 
 4.16
 
-...
+…
 
-57
+61
 
 0.142.112.681
 
@@ -3009,7 +3247,14 @@ des traités sur lesquels se fonde l’Union européenne (JO C 241 du
 29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
 12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la
 République de Pologne, de la République de Slovénie et de la République
-slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003.
+slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003 et 4.77: Décision no 192.
+Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
+(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
+sociétés, de la politique de la concurrence, de l’agriculture (y compris la législation vétérinaire et phytosanitaire), de la politique des transports, de la
+fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
+dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
+Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
 Aux fins du présent accord, la décision est adaptée comme suit:
 à l’art. 2, le point 2 est complété comme suit:
 Suisse
@@ -3025,6 +3270,12 @@ Genève – Cassa svizzera di compensazione, Ginevra.
 383 D 1102 (03): Décision no 119, du 24 février 1983, concernant
 l’interprétation des art. 76 et 79, par. 3, du règlement (CEE) no 1408/71, ainsi que de l’art. 10, par. 1, du règlement (CEE) no 574/72, relatifs aux cumuls
 de prestations ou allocations familiales (JO C 295 du 2.11. 1983, p. 3).
+
+62
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
 
 4.21
 
@@ -3049,12 +3300,6 @@ no 1408/71 du Conseil du 14 juin 1971 (JO C 271 du 9.10.1987, p. 3).
 387 D 284: Décision no 133, du 2 juillet 1987, concernant l’application de
 l’art. 17, par. 7, et de l’art. 60, par. 6, du règlement (CEE) no 574/72 (JO C
 284 du 22.10.1987, p. 3, et JO C 64 du 9.3.1988, p. 13).
-
-58
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
 
 4.25
 
@@ -3089,25 +3334,33 @@ prise en considération des périodes d’assurance accomplies sous la législat
 de la République de Finlande et du Royaume de Suède et aux adaptations
 des traités sur lesquels se fonde l’Union européenne (JO C 241 du
 29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
+
+63
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la
 République de Pologne, de la République de Slovénie et de la République
 slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003.
+Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
+(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
+sociétés, de la politique de la concurrence, de l’agriculture (y compris la
+législation vétérinaire et phytosanitaire), de la politique des transports, de la
+fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
+dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
+Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
 Aux fins du présent accord, la décision est adaptée comme suit:
 l’annexe est complétée par le texte suivant:
 Suisse
 Néant.
-
 4.28
 
 389 D 606: Décision no 137, du 15 décembre 1988, concernant l’application
 de l’art. 15, par. 3, du règlement (CEE) no 574/72 (JO C 140 du 6.6.1989,
 p. 3).
-
-59
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
 
 4.29
 
@@ -3130,9 +3383,15 @@ dans l’Etat compétent (JO C 94 du 12.4.1990, p. 4).
 
 4.32
 
-...
+…
+
+64
+
+Libre circulation des personnes – Ac. avec la CE
 
 4.33
+
+0.142.112.681
 
 390 Y 0330 (01): Décision no 142, du 13 février 1990, concernant
 l’application des art. 73, 74 et 75 du règlement (CEE) no 1408/71 (JO C 80
@@ -3169,17 +3428,24 @@ modifiée par:
 de la République de Finlande et du Royaume de Suède et aux adaptations
 des traités sur lesquels se fonde l’Union européenne (JO C 241 du
 29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
-12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la Répu-
+12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la
+République de Pologne, de la République de Slovénie et de la République
+slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003.
+Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
+(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
+sociétés, de la politique de la concurrence, de l’agriculture (y compris la
+législation vétérinaire et phytosanitaire), de la politique des transports, de la
+fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
+dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
 
-60
-
-Libre circulation des personnes – Ac. avec la CE
+65
 
 0.142.112.681
 
-blique de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque,
-et aux adaptations des traités sur lesquels est fondée l’Union européenne, du
-16 avril 2003.
+Amitié. Etablissement et séjour
+
+Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
 Aux fins du présent accord, la décision est adaptée comme suit:
 Suisse
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
@@ -3227,11 +3493,12 @@ formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
 
 395 D 0419: Décision no 156, du 7 avril 1995, concernant les règles de priorité en matière de droits à l’assurance-maladie et maternité (JO L 249 du
 17.10.1995, p. 41).
-61
+
+66
+
+Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 4.43
 
@@ -3253,10 +3520,10 @@ l’art. 71, par. 1, point b), ii), du règlement (CEE) no 1408/71 du Conseil
 relatif au droit aux prestations de chômage des travailleurs autres que les travailleurs frontaliers qui, au cours de leur dernier emploi, résidaient sur le territoire d’un Etat membre autre que l’Etat compétent (JO C 49 du 28.2.1996,
 p. 31).
 
-4.46 et 4.47 ...
+4.46 et 4.47 …
 4.48
 
-...
+…
 
 4.49
 
@@ -3299,21 +3566,21 @@ sociale des travailleurs migrants (JO no L 195 du 11.7.1998 p. 46).
 prévus à l’art. 94, par. 4, et à l’art. 95, par. 4, du règlement (CEE) no 574/72
 du Conseil du 21 mars 1972 (JO no L 275 du 10.10.1998, p. 40).
 
+67
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
 4.56
 
 399 D 0370: Décision no 171 du 9 décembre 1998 portant modification de la
 décision no 135 du 1er juillet 1987 concernant l’octroi des prestations en
 nature visées à l’art. 17, par. 7, et à l’art. 60, par. 6, du règlement (CEE)
 no 574/72 et la notion d’urgence au sens de l’art. 20 du règlement (CEE)
-
-62
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 no 1408/71 et d’urgence absolue au sens de l’art. 17, par. 7, et de l’art. 60,
 par. 6, du règlement (CEE) no 574/72 (JO L 143 du 8.6.1999, p. 11).
+
 4.57
 
 399 D 0371: Décision no 172 du 9 décembre 1998 concernant le modèle des
@@ -3334,7 +3601,7 @@ l’art. 22bis du règlement (CEE) no 1408/71 (JO L 47 du 19.2.2000, p. 30).
 
 300 D 0142: Décision no 175 du 23 juin 1999 concernant l’interprétation de
 la notion de ‹prestations en nature› en cas de maladie ou de maternité visée à
-l’art. 19, par. 1 et 2, aux articles 22, 22bis et 22ter, à l’art. 25, par. 1, 3 et 4, à
+l’art. 19, par. 1 et 2, aux art. 22, 22bis et 22ter, à l’art. 25, par. 1, 3 et 4, à
 l’art. 26, à l’art. 28, par. 1, ainsi qu’aux art. 28bis, 29, 31, 34 bis et 34ter du
 règlement (CEE) n° 1408/71 du Conseil et concernant la détermination des
 montants à rembourser en vertu des art. 93, 94 et 95 du règlement (CEE)
@@ -3373,6 +3640,12 @@ E 127) (JO L 54 du 25.2.2002, p. 1).
 formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
 (CEE) no 574/72 du Conseil (E 211 et E 212) (JO L 23 du 25.1.2001, p. 33).
 
+68
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 4.66
 
 301 D 0891: Décision no 181 du 13 décembre 2000 concernant
@@ -3381,12 +3654,6 @@ par. 1 et 2, du règlement (CEE) no 1408/71 du Conseil relatifs à la législati
 applicable aux travailleurs salariés détachés et aux travailleurs non salariés
 qui exercent temporairement une activité en dehors de l’Etat compétent (JO
 L 329 du 14.12.2001, p. 73).
-
-63
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
 
 4.67
 
@@ -3451,18 +3718,26 @@ E 111 et E 111B par la carte européenne d’assurance maladie (JO L 276 du
 Décision no 192 du 29 octobre 2003 relative aux conditions d’application de
 l’art. 50, par. 1, point b), du règlement (CEE) no 574/72 du Conseil (JO L
 104 du 8.4.2004, p.114)
+
+69
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
+Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
+(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
+sociétés, de la politique de la concurrence, de l’agriculture (y compris la
+législation vétérinaire et phytosanitaire), de la politique des transports, de la
+fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
+dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
+Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
 Aux fins du présent Accord, la décision est modifiée comme suit:
 le point 2.4 est complété comme suit:
 Suisse
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
-
-64
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 4.78
 
 Décision no 193 du 29 octobre 2003 concernant le traitement des demandes
@@ -3477,9 +3752,8 @@ membre du séjour (JO L 104 du 8.4.2004, p.127)
 4.80
 
 Décision no 195 du 23 mars 2004 relative à l’application uniforme de
-l’art. 22, par. 1, point a) i), du règlement (CEE) no 1408/71 en ce qui
-concerne les prestations relatives à la grossesse et à l’accouchement (JO
-L 160 du 30.4.2004, p.134)
+l’art. 22, par. 1, point a) i), du règlement (CEE) no 1408/71 en ce qui concerne les prestations relatives à la grossesse et à l’accouchement (JO L 160 du
+30.4.2004, p.134)
 
 4.81
 
@@ -3497,6 +3771,12 @@ l’art. 5 de la décision no 191 (JO L 343 du 19.11.2004, p. 28)
 Décision no 198 du 23 mars 2004 concernant le remplacement et la suppression des modèles de formulaires nécessaires à l’application des règlements
 (CEE) no 1408/71 et 574/72 du Conseil (E110, E111, E111B, E113, E114,
 E119, E128, E128B) (JO L 259 du 5.8.2004, p. 1);
+
+70
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
 
 Section C
 Actes dont les Parties contractantes prennent acte
@@ -3528,12 +3808,6 @@ p. 3).
 
 386 Y 0028: Recommandation no 18, du 28 février 1986, relative à la législation applicable aux chômeurs occupés à temps réduit dans un Etat membre
 autre que l’Etat de résidence (JO no C 284 du 11.11.1986, p. 4).
-
-65
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
 
 5.6
 
@@ -3567,6 +3841,12 @@ famille qui se déplacent à l’intérieur de la Communauté (JO no C 139 du
 (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se
 déplacent à l’intérieur de la Communauté (JO no C 143 du 13.6.1981, p. 1).
+
+71
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
 
 6.1
 
@@ -3606,26 +3886,35 @@ l’intérieur de la Communauté (JO no L 90 du 2.4.1987, p. 39).
 Recommandation no 23 du 29 octobre 2003 concernant le traitement des
 demandes de pensions (JO L 104 du 8.4.2004, p.125).
 
-66
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
 Protocole à l’annexe II de l’accord sur la libre circulation
 des personnes
 Assurance-chômage
-1.70
+1.80
+
+80
+
+72
 
 En ce qui concerne l’assurance-chômage des travailleurs salariés au bénéfice
 d’un titre de séjour d’une durée inférieure à un an, le régime suivant est
 applicable:
 
+Pour les travailleurs qui sont ressortissants de la République tchèque, de la République
+d’Estonie, de la République de Lettonie, de la République de Lituanie, de la République
+de Hongrie, de la République de Pologne, de la République de Slovénie et de la
+République slovaque, les dispositions de ce par. sont applicables jusqu’au 30 avril 2011 et
+pour les travailleurs qui sont ressortissants de la République de Bulgarie et de Roumanie
+jusqu'au 31 déc. 2016.
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
 1.1
 
 Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale
 exigée par la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité
-en cas d’insolvabilité71 (LACI)72 et qui remplissent en outre les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de
+en cas d’insolvabilité81 (LACI)82 et qui remplissent en outre les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de
 l’assurance-chômage dans les conditions prévues par la loi.
 
 1.2
@@ -3652,31 +3941,8 @@ l’employeur et du travailleur).
 b) Du montant ainsi calculé, une partie correspondant au pourcentage des
 indemnités de chômage par rapport à toutes les autres sortes d’indemnités mentionnées au point 1.2 sera remboursée aux Etats d’origine des
 travailleurs et une réserve pour les prestations ultérieures retenue par la
-Suisse73.
-
-70
-
-71
-72
-73
-
-Pour les travailleurs qui sont ressortissants de la République tchèque, de la République
-d’Estonie, de la République de Lettonie, de la République de Lituanie, de la République
-de Hongrie, de la République de Pologne, de la République de Slovénie et de la
-République slovaque, les dispositions de ce par. sont applicables jusqu’au 30 avril 2011.
-RS 837.0
-Actuellement 6 mois, 12 mois en cas de chômage répété.
-Cotisations rétrocédées pour des travailleurs qui exerceront leur droit à l’assurancechômage en Suisse après avoir cotisé pendant six mois au moins – en plusieurs séjours –
-en l’espace de deux ans.
-
-67
-
-0.142.112.681
-c)
-
-Amitié. Etablissement et séjour
-
-La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande,
+Suisse83.
+c) La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande,
 les bases de calcul et le montant des rétrocessions. Les Etats d’origine
 communiquent annuellement à la Suisse le nombre des bénéficiaires de
 prestations de chômage selon le point 1.2.
@@ -3686,7 +3952,21 @@ prestations de chômage selon le point 1.2.
 La rétrocession des cotisations des frontaliers à l’assurance-chômage suisse
 telle que réglée dans des accords bilatéraux respectifs continue d’être appliquée.
 
+81
+82
+83
+
+RS 837.0
+Actuellement 6 mois, 12 mois en cas de chômage répété.
+Cotisations rétrocédées pour des travailleurs qui exerceront leur droit à l’assurancechômage en Suisse après avoir cotisé pendant six mois au moins – en plusieurs séjours –
+en l’espace de deux ans.
+
+73
+
+0.142.112.681
 3.
+
+Amitié. Etablissement et séjour
 
 Le régime selon les ch. 1 et 2 est applicable pour une durée de sept ans à
 partir de l’entrée en vigueur de l’accord. En cas de difficulté pour un Etat
@@ -3702,21 +3982,21 @@ pouvoirs publics.
 Prévoyance professionnelle vieillesse, survivants et invalidité
 Nonobstant l’art. 10, par. 2, du règlement no 1408/71, la prestation de sortie prévue
 par la Loi fédérale suisse sur le libre passage dans la prévoyance professionnelle
-vieillesse, survivants et invalidité du 17 décembre 199374 sera versée sur demande à
+vieillesse, survivants et invalidité du 17 décembre 199384 sera versée sur demande à
 un travailleur salarié ou non salarié qui a l’intention de quitter la Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les dispositions du titre
 II du règlement, à la condition que cette personne quitte la Suisse dans les cinq ans
 après l’entrée en vigueur du présent accord.
 
-74
+84
 
-68
+74
 
 RS 831.42
 
 Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
-Annexe III75
+Annexe III85
 
 Reconnaissance mutuelle des qualifications professionnelles
 Section A
@@ -3751,7 +4031,7 @@ modifiant les annexes C et D de la directive 92/51/CEE du Conseil relative à un
 professionnelles, qui complète la directive 89/48/CEE (JO no L 184 du
 3.8.1995, p. 21).
 
-75
+85
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2004 du comité mixte UE-Suisse du
 30 avril 2004 (RO 2004 4203). Mise à jour selon l’annexe III du prot. du 26 oct. 2004
@@ -3759,7 +4039,7 @@ relatif à l’extension de l’accord sur la libre circulation des personnes au
 membres de la CE, approuvé par l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le
 1er avril 2006 (RO 2006 995; FF 2004 5523 6187).
 
-69
+75
 
 0.142.112.681
 –
@@ -3805,7 +4085,7 @@ portant mesures transitoires, et complétant le système général de reconnaiss
 B. Professions juridiques
 4.
 
-70
+76
 
 377 L 0249: Directive 77/249/CEE du Conseil, du 22 mars 1977, tendant à
 faciliter l’exercice effectif de la libre prestation de services par les avocats
@@ -3846,7 +4126,8 @@ C. Activités médicales et paramédicales
 381 L 1057: Directive 81/1057/CEE du Conseil, du 14 décembre 1981,
 complétant les directives 75/362/CEE, 77/452/CEE, 78/686/CEE et
 78/1026/CEE concernant la reconnaissance mutuelle des diplômes, certificats et autres titres respectivement de médecin, d’infirmier responsable des
-soins généraux, de praticien de l’art dentaire et de vétérinaire, en ce qui concerne les droits acquis (JO no L 385 du 31.12.1981, p. 25).
+soins généraux, de praticien de l’art dentaire et de vétérinaire, en ce qui
+concerne les droits acquis (JO no L 385 du 31.12.1981, p. 25).
 
 Médecins
 7.
@@ -3866,7 +4147,7 @@ circulation des médecins et la reconnaissance mutuelle de leurs diplômes, cert
 libre circulation des médecins et la reconnaissance mutuelle de leurs
 diplômes, certificats et autres titres (JO no L 253 du 15.9.1998, p. 24).
 
-71
+77
 
 0.142.112.681
 –
@@ -3929,7 +4210,7 @@ le diplôme
 …»
 b)
 
-72
+78
 
 L’art. 5 est remplacé par l’Annexe B sur les diplômes, certificats et autres
 titres de médecin spécialiste, qui est complétée comme suit:
@@ -4002,7 +4283,7 @@ Chirurgia
 Neurochirurgie
 Durée minimale de formation: 5 ans
 
-73
+79
 
 0.142.112.681
 
@@ -4076,7 +4357,7 @@ Urologia
 Orthopédie
 Durée minimale de formation: 5 ans
 
-74
+80
 
 Organisme qui délivre le diplôme
 
@@ -4149,7 +4430,7 @@ Plastische, rekonstruktive und
 Chirurgia plastica, ricostruttiva ed
 estetica
 
-75
+81
 
 0.142.112.681
 
@@ -4221,7 +4502,7 @@ Endocrinologia-diabetologia
 Médecine physique et de réadaptation
 Durée minimale de formation: 3 ans
 
-76
+82
 
 Libre circulation des personnes – Ac. avec la CE
 
@@ -4294,7 +4575,7 @@ toxicologie
 Klinische Pharmakologie und
 Toxikologie
 Farmacologia clinica e tossicologia
-77
+83
 
 0.142.112.681
 
@@ -4357,7 +4638,7 @@ ii) dénominations de titres professionnels:
 Infirmiers
 8.
 
-78
+84
 
 377 L 0452: Directive 77/452/CEE du Conseil, du 27 juin 1977, visant à la
 reconnaissance mutuelle des diplômes, certificats et autres titres d’infirmier
@@ -4415,10 +4696,9 @@ infermiera, infermiere»
 b)
 
 l’art. 3 est remplacé par l’Annexe sur les diplômes, les certificats et autres
-titres d’infirmiers (responsables en soins généraux) qui est complétée
-comme suit:
+titres d’infirmiers (responsables en soins généraux) qui est complétée comme suit:
 
-79
+85
 
 0.142.112.681
 
@@ -4482,7 +4762,7 @@ médecin (JO L 26 du 31.7.2001, p. 1).
 Praticiens de l’art dentaire
 10.
 
-80
+86
 
 378 L 0686: Directive 78/686/CEE du Conseil, du 25 juillet 1978, visant la
 reconnaissance mutuelle des diplômes, certificats et autres titres du praticien
@@ -4538,7 +4818,7 @@ b)
 l’art. 3 est remplacé par l’Annexe A sur les diplômes, certificats et autres
 titres de praticien de l’art dentaire, qui est complétée comme suit:
 
-81
+87
 
 0.142.112.681
 
@@ -4577,8 +4857,7 @@ le diplôme
 c)
 
 L’art. 5 point 1 est remplacé par l’Annexe B sur les diplômes, certificats et
-autres titres de praticien de l’art dentaire spécialiste, qui est complétée
-comme suit:
+autres titres de praticien de l’art dentaire spécialiste, qui est complétée comme suit:
 
 «Annexe B
 Diplômes, certificats et autres titres de l’art dentaire spécialiste
@@ -4614,7 +4893,7 @@ dell’interno e Società
 Svizzera di Odontologia e
 Stomatologia
 
-82
+88
 
 Certificat qui
 accompagne
@@ -4691,7 +4970,7 @@ L 362 du 23.12.1978, p. 1), modifiée par:
 – 1 79 H: Acte relatif aux conditions d’adhésion et aux adaptations des
 traités – Adhésion aux Communautés européennes de la République
 hellénique (JO no L 291 du 19.11.1979, p. 92),
-83
+89
 
 0.142.112.681
 –
@@ -4763,7 +5042,7 @@ le diplôme
 ...»
 13.
 
-84
+90
 
 378 L 1027: Directive 78/1027/CEE du Conseil, du 18 décembre 1978,
 visant à la coordination des dispositions législatives, réglementaires et administratives concernant les activités du vétérinaire (JO no L 362 du
@@ -4818,7 +5097,7 @@ de praticien de l’art dentaire, de vétérinaire, de sage-femme,
 d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
 p. 1).
 
-85
+91
 
 0.142.112.681
 
@@ -4872,7 +5151,7 @@ le diplôme
 ...»
 15.
 
-86
+92
 
 380 L 0155: Directive 80/155/CEE du Conseil, du 21 janvier 1980, visant la
 coordination des dispositions législatives, réglementaires et administratives
@@ -4938,7 +5217,7 @@ Aux fins du présent Accord, la directive est adaptée comme suit:
 l’art. 4 est remplacé par l’Annexe sur les diplômes, certificats et autres titres en
 pharmacie, qui est complétée comme suit:
 
-87
+93
 
 0.142.112.681
 
@@ -4979,7 +5258,7 @@ le diplôme
 D. Architecture
 18.
 
-88
+94
 
 385 L 0384: Directive 85/384/CEE du Conseil, du 10 juin 1985, visant à la
 reconnaissance mutuelle des diplômes, certificats et autres titres du domaine
@@ -5062,7 +5341,7 @@ modalités des mesures transitoires dans le domaine des activités relevant du
 commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités
 d’intermédiaires (JO no 307 du 18.11.1974, p. 1).
 
-89
+95
 
 0.142.112.681
 21bis.
@@ -5111,7 +5390,7 @@ du 25.1.2002, p. 48).
 H. Industrie cinématographique
 25.
 
-90
+96
 
 Les directives numéros 363 L 0607, 365 L 0264, 368 L 0369 et 370 L 0451
 sont abrogées par la directive 1999/42/CE du Parlement européen et du
@@ -5170,7 +5449,7 @@ B. Professions juridiques
 faciliter l’exercice effectif de la libre prestation de services par les avocats
 (JO L 78 du 26.3.1977, p. 17).
 
-91
+97
 
 0.142.112.681
 3.
@@ -5233,7 +5512,7 @@ droit d’établissement et de libre prestation des services (JO L 33 du
 Pharmacie
 10.
 
-92
+98
 
 385 L 0433: Directive 85/433/CEE du Conseil, du 16 septembre 1985,
 visant à la reconnaissance mutuelle des diplômes, certificats et autres titres
@@ -5280,7 +5559,7 @@ contingents spécifiques pour des permis de travail de courte durée, ainsi que 
 De plus, 5000 travailleurs de courte durée par an sont admis pour un séjour inférieur
 à quatre mois.
 
-93
+99
 
 0.142.112.681
 
@@ -5335,7 +5614,7 @@ des textes concernant la liberté d’établissement et la libre prestation de s
 1986, concernant les ressortissants du Grand-Duché de Luxembourg porteurs d’un diplôme de médecin généraliste délivré dans un Etat tiers (JO no L
 267 du 19.9.1986, p. 30).
 
-94
+100
 
 Libre circulation des personnes – Ac. avec la CE
 
@@ -5393,7 +5672,7 @@ Les Parties contractantes conviennent que le Protocole no 2 de l’Acte d’Adh�
 Finlande à l’Union Européenne concernant les îles Åland s’applique également à cet
 accord.
 
-95
+101
 
 0.142.112.681
 
@@ -5429,7 +5708,7 @@ Déclaration relative à la participation de la Suisse aux comités.
 Fait à Luxembourg, le vingt et un juin de l’an mil neuf cent quatre-vingt-dix-neuf.
 (Suivent les signatures)
 
-96
+102
 
 Libre circulation des personnes – Ac. avec la CE
 
@@ -5454,7 +5733,7 @@ l’accord conclu entre elles.
 Déclaration commune relative à des futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention
 d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 276 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+d’intérêt commun tels que la mise à jour du Protocole 286 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
 pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
@@ -5463,20 +5742,20 @@ La Suisse déclare qu’elle se déterminera, sur base de ses procédures intern
 
 Déclaration de la Suisse sur la politique de migration et d’asile
 La Suisse réaffirme sa volonté de renforcer la coopération avec l’UE et ses Etats
-membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en matière de demandes d’asile et propose l’engagement de négociations pour la conclu76
+membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en
+matière de demandes d’asile et propose l’engagement de négociations pour la
+86
 
 RS 0.632.401.2
 
-97
+103
 
 0.142.112.681
 
 Amitié. Etablissement et séjour
 
-sion d’une convention parallèle à la Convention de Dublin (Convention relative à la
-détermination de l’Etat responsable de l’examen d’une demande d’asile présentée
-dans l’un des Etats membres des Communautés européennes, signée à Dublin le
-15 juin 1990).
+conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’Etat responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres des Communautés européennes, signée à Dublin
+le 15 juin 1990).
 
 Déclaration de la Suisse sur la reconnaissance
 des diplômes d’architectes
@@ -5520,9 +5799,37 @@ votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
-la formule de l’art. 100 de l’accord EEE77.
-77
+la formule de l’art. 100 de l’accord EEE87.
+87
 
-98
+104
 
 FF 1992 IV 655
+
+Libre circulation des personnes – Ac. avec la CE
+
+0.142.112.681
+
+Déclaration conjointe
+sur l’adaptation de l’annexe III de l’accord
+Les parties contractantes déclarent qu’afin d’assurer la bonne exécution de l’accord,
+son annexe III sera adaptée dès que possible de manière à y intégrer, entre autres, la
+directive 2005/36/CE, telle que modifiée par la directive 2006/100/CE, et de nouvelles entrées suisses.
+
+Déclaration
+de la Suisse sur les mesures autonomes à la date de la signature
+La Suisse donne provisoirement accès à son marché de l’emploi aux citoyens des
+nouveaux Etats membres, sur la base de sa législation, avant l’entrée en vigueur des
+dispositions provisoires prévues par le présent protocole. A cette fin, la Suisse
+ouvrira des contingents spécifiques pour des permis de travail de courte et de longue
+durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens des nouveaux
+Etats membres, à compter de la date de signature du présent protocole. Ces contingents sont de 282 permis de longue durée et de 1006 permis de courte durée par an.
+En outre, 2011 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
+
+105
+
+0.142.112.681
+
+106
+
+Amitié. Etablissement et séjour
