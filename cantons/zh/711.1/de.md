@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121188/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/121192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ I. Allgemeine Bestimmungen, Zuständigkeiten
 Bundesgesetzgebung über den Gewässerschutz8 die Reinheit des
 Wassers zu erhalten und zu verbessern.15
 2 Zum Schutz der ober- und unterirdischen natürlichen und künstlich geschaffenen öffentlichen und privaten Gewässer sind diejenigen
-Massnahmen zu ergreifen, die geboten sind, um bestehende Verunreinigungen zu bekämpfen, neue schädliche Vorkehren zu verhindern und Gefährdungen vorsorglich zu beheben.
+Massnahmen zu ergreifen, die geboten sind, um bestehende Verunreinigungen zu bekämpfen, neue schädliche Vorkehren zu verhindern
+und Gefährdungen vorsorglich zu beheben.
 3 Dem öffentlichrechtlichen Schutz wird auch die mengenmässige
 Erhaltung des Wassers unterstellt.
 § 2. 1 Dem Regierungsrat obliegt die Aufsicht über den Vollzug Aufgaben
@@ -30,8 +31,8 @@ a. Des
 2 Er trifft die ihm durch die Rechtsordnung vorbehaltenen Ent- Regierungsrates
 scheide.
 3 Er legt durch Verordnung die Zuständigkeiten und das Verfahren
-für Verwaltungstätigkeiten fest, die auf Grund der Bundesgesetzgebung über den Gewässerschutz erforderlich sind (Bewilligungen,
-Genehmigungen usw.).
+für Verwaltungstätigkeiten fest, die aufgrund der Bundesgesetzgebung
+über den Gewässerschutz erforderlich sind (Bewilligungen, Genehmigungen usw.).
 § 3. 1 Die Baudirektion trifft die zum Schutz der Gewässer erfor- b. Der
 derlichen Entscheide und Anordnungen, soweit dazu nicht andere Baudirektion
 Organe zuständig erklärt werden. Sie überwacht und koordiniert die
@@ -47,7 +48,7 @@ desgesetzgebung ist das Amt für Abfall, Wasser, Energie und Luft18. Abfall, Was
 Energie und
 Luft18
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 1
 
@@ -133,7 +134,7 @@ wenn für die Durchführung von Ersatzvornahmen mit verhältnismässig hohen Kos
 die sichergestellten Mittel zur Schaffung des vorschriftsgemässen Zustandes zu verwenden sind, wenn der Bewilligungsinhaber innert der
 angesetzten Frist seinen Verpflichtungen nicht nachkommt.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 3
 
@@ -145,8 +146,8 @@ II. Ableitung und Reinigung der Abwässer
 Generelles
 Kanalisationsprojekt
 
-§ 14. 1 Die Gemeinden erstellen für das im Zonenplan ausgeschiedene Baugebiet ein generelles Kanalisationsprojekt, das ausser den
-öffentlichen Leitungen die zentralen Abwasserreinigungsanlagen,
+§ 14. 1 Die Gemeinden erstellen für das im Zonenplan ausgeschiedene Baugebiet ein generelles Kanalisationsprojekt, das ausser
+den öffentlichen Leitungen die zentralen Abwasserreinigungsanlagen,
 Regenwasserentlastungen usw. und, soweit möglich, die Nebenleitungen enthält. Das generelle Kanalisationsprojekt bedarf der Genehmigung des Regierungsrates.
 2 Öffentliche und private Kanalisationen und Abwasserreinigungsanlagen sind in Übereinstimmung mit dem generellen Kanalisationsprojekt und nach Massgabe der Erschliessungsplanung oder, wo eine
 solche fehlt, der baulichen Entwicklung zu erstellen.
@@ -210,7 +211,7 @@ an das öffentliche Kanalnetz und an zentrale Reinigungsanlagen be- der Abwasser
 das öffentliche Kanalnetz und an zentrale Reinigungsanlagen angeschlossen werden können oder für deren Abwässer die zentrale Reinigung nicht geeignet ist, ordnet das Amt für Abfall, Wasser, Energie
 und Luft18 die besondere Art der Behandlung an.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 5
 
@@ -221,7 +222,7 @@ Einführungsgesetz zum Gewässerschutzgesetz
 3 Das Amt für Abfall, Wasser, Energie und Luft18 oder der Gemeinderat kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
 
 Sanierungspläne im
-allgemeinen
+Allgemeinen
 
 § 21. 1 Der Staat und die Gemeinden erstellen Sanierungspläne
 im Sinne der Bundesgesetzgebung über den Gewässerschutz8.
@@ -275,9 +276,7 @@ Massnahmen zu treffen.
 einzugreifen.
 § 33. 1 Der Verursacher trägt die Kosten der zur Vermeidung, Kostentragung
 Eindämmung und Behebung von Gewässerverunreinigungen erforderlichen Massnahmen.
-2 Kann der Verursacher nicht ermittelt werden oder ist er zahlungsunfähig, trägt der Staat die Kosten. Auf Dritte, die aus staatlichen
-Massnahmen erheblichen Nutzen ziehen, kann Rückgriff genommen
-werden.15
+2 . . .21
 
 V. Grundwasserschutz
 § 34. 1 Als Gewässerschutzbereiche im Sinne der Bundesgesetz- Gewässerschutzbereiche
@@ -290,8 +289,11 @@ künftige künstliche Anreicherung von Grundwasser von Bedeutung sind.
 2 Die Grundwasserschutzzonen und die Grundwasserschutzareale
 bilden zusammen die Zone S.
 3 Die Zonen A, B und C sowie die Grundwasserschutzareale werden von der Baudirektion nach Anhören der interessierten Gemeinden, die Grundwasserschutzzonen vom Gemeinderat festgelegt.
+4 Die Baudirektion erstellt für sämtliche Gewässerschutzbereiche
+eine Gewässerschutzkarte, welche laufend den neuen Erkenntnissen
+anzupassen ist.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 7
 
@@ -299,9 +301,6 @@ bilden zusammen die Zone S.
 
 Einführungsgesetz zum Gewässerschutzgesetz
 
-4 Die Baudirektion erstellt für sämtliche Gewässerschutzbereiche
-eine Gewässerschutzkarte, welche laufend den neuen Erkenntnissen
-anzupassen ist.
 5 Beim Inkrafttreten dieses Gesetzes bereits festgesetzte Gewässerschutzbereiche bleiben bestehen. Ihre Änderung erfolgt nach den
 Vorschriften dieses Gesetzes.
 
@@ -330,23 +329,28 @@ für welche noch keine Schutzzone besteht, kann bei der Baudirektion
 um ein auf längstens zwei Jahre befristetes Verbot gegen Vorkehren
 nachgesucht werden, welche die Verwirklichung der Schutzzone verunmöglichen oder beeinträchtigen könnten.
 
+b. Schutzvorschriften
+
+§ 36. 1 Die Schutzzonen sind in einen Fassungsbereich sowie in
+eine engere und eine weitere Schutzzone zu unterteilen. Im Fassungsbereich und in der engeren Schutzzone ist das Erstellen neuer und das
+Erweitern bestehender Bauten, Anlagen und Einrichtungen, die nicht
+der Wasserfassung dienen, verboten; Nutzungen des Bodens sind
+verboten, wenn sie das Wasser oder die Fassungsanlagen gefährden. In
+der weiteren Schutzzone sind die nach der Bundesgesetzgebung8 in
+Zone A zu beachtenden Schutzmassnahmen und nötigenfalls weitere
+Schutzvorkehren zu treffen.
+
 8
 
 Einführungsgesetz zum Gewässerschutzgesetz
 
 711.1
 
-§ 36. 1 Die Schutzzonen sind in einen Fassungsbereich sowie in b. Schutzeine engere und eine weitere Schutzzone zu unterteilen. Im Fassungs- vorschriften
-bereich und in der engeren Schutzzone ist das Erstellen neuer und das
-Erweitern bestehender Bauten, Anlagen und Einrichtungen, die nicht
-der Wasserfassung dienen, verboten; Nutzungen des Bodens sind verboten, wenn sie das Wasser oder die Fassungsanlagen gefährden. In der
-weiteren Schutzzone sind die nach der Bundesgesetzgebung8 in Zone
-A zu beachtenden Schutzmassnahmen und nötigenfalls weitere
-Schutzvorkehren zu treffen.
 2 Der Gemeinderat ordnet die erforderlichen Schutzmassnahmen
 nach Massgabe der bundesrechtlichen Vorschriften sowie der örtlichen
 Bedürfnisse im Einzelfall an. Die Baudirektion erlässt die notwendigen Richtlinien. Rechtskräftig verfügte Anordnungen können im
 Grundbuch angemerkt werden.
+
 § 37. 1 Die Baudirektion setzt nach Anhören der interessierten GrundwasserGemeinden Areale fest, die für die künftige Nutzung und die künftige schutzareale
 künstliche Anreicherung von Grundwasser von Bedeutung sind, und
 ordnet nach Massgabe der örtlichen Bedürfnisse die im einzelnen
@@ -367,18 +371,17 @@ Schutzarealen sowie die zugehörigen Schutzvorschriften sind nach
 ihrer Festsetzung öffentlich bekannt zu machen und aufzulegen sowie
 den betroffenen Grundeigentümern mitzuteilen. Der Rechtsschutz
 der Betroffenen richtet sich nach dem Gesetz über das Gemeindewesen2 sowie nach dem Gesetz über den Rechtsschutz in Verwaltungssachen3.
+2 Wer durch die Festsetzung der Zonen A, B und C in seinen Rechten betroffen ist, kann im Bewilligungsverfahren den Beweis erbringen, dass die vorgenommene Abgrenzung der Gewässerschutzbereiche
+den hydrogeologischen Verhältnissen des Einzelfalles nicht gerecht
+wird.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 9
 
 711.1
 
 Einführungsgesetz zum Gewässerschutzgesetz
-
-2 Wer durch die Festsetzung der Zonen A, B und C in seinen Rechten betroffen ist, kann im Bewilligungsverfahren den Beweis erbringen, dass die vorgenommene Abgrenzung der Gewässerschutzbereiche
-den hydrogeologischen Verhältnissen des Einzelfalles nicht gerecht
-wird.
 
 Kostentragung
 
@@ -416,17 +419,20 @@ dem Mehrwertsbeitrag verrechnet.
 der Anlage Eigentümer des Grundstücks ist, für das die Beitragspflicht
 besteht.
 
+c. Fälligkeit
+
+§ 44. 1 Die Beiträge sind, soweit sie nicht verrechnet werden, in
+der Regel innert sechs Monaten seit der rechtskräftigen Feststellung
+von Bestand und Umfang der Beitragspflicht und der allfälligen
+Abtretungsentschädigung für das betreffende Grundstück, frühestens
+jedoch sechs Monate nach der Bauvollendung, zu bezahlen.
+
 10
 
 Einführungsgesetz zum Gewässerschutzgesetz
 
 711.1
 
-§ 44. 1 Die Beiträge sind, soweit sie nicht verrechnet werden, in c. Fälligkeit
-der Regel innert sechs Monaten seit der rechtskräftigen Feststellung
-von Bestand und Umfang der Beitragspflicht und der allfälligen
-Abtretungsentschädigung für das betreffende Grundstück, frühestens
-jedoch sechs Monate nach der Bauvollendung, zu bezahlen.
 2 Die Zahlungsfrist kann ausnahmsweise, wenn die Verhältnisse
 des Beitragspflichtigen es rechtfertigen, bis auf fünf Jahre erstreckt
 werden. Die Beitragssumme ist in diesem Fall vom Zeitpunkt des
@@ -434,6 +440,7 @@ Ablaufes der ordentlichen Zahlungsfrist an zum Zinsfuss der Zürcher
 Kantonalbank für neue erste Hypotheken auf Wohnliegenschaften zu
 verzinsen. Fallen die Gründe für die Erstreckung der Zahlungsfrist
 dahin, wird die Stundung widerrufen.
+
 § 45.15 1 Für die Benützung der öffentlichen Abwasser- und Gebühren
 Abfallbeseitigungsanlagen erheben die Gemeinden kostendeckende
 Gebühren.
@@ -454,7 +461,7 @@ liche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenk
 2 Dem Bauherrn stehen die den öffentlichen Unternehmungen
 durch die kantonale Gesetzgebung über die Abtretung von Privatrechten5 eingeräumten Rechte zu.18
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 11
 
@@ -469,7 +476,7 @@ Rechtsschutz
 Gemeindewesen2 und nach dem Gesetz über den Rechtsschutz in
 Verwaltungssachen3.
 2 Gegen Verfügungen des Amtes für Abfall, Wasser, Energie und
-Luft18 auf Grund dieses Gesetzes kann innert 20 Tagen16 mit schriftlicher Begründung bei der Baudirektion Rekurs erhoben werden.
+Luft18 aufgrund dieses Gesetzes kann innert 20 Tagen16 mit schriftlicher Begründung bei der Baudirektion Rekurs erhoben werden.
 
 Strafbestimmung
 
@@ -548,11 +555,12 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 Kraft seit 1. Januar 1996 (OS 53, 46).
 2
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 13
 
 711.1
+
 15
 
 Einführungsgesetz zum Gewässerschutzgesetz
@@ -570,5 +578,7 @@ seit 1. Januar 1996 (OS 53, 46).
 20 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+21 Aufgehoben durch G über die Anpassung des Feuerwehrwesens an das Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383). In
+Kraft seit 1. Juni 2009.
 
 14
