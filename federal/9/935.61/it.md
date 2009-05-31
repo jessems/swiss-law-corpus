@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Legge federale del 23 giugno 2000 sulla libera circolazione degli avvocati (Legge sugli avvocati, LLCA)"
 short: "LLCA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20070101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla libera circolazione degli avvocati
 935.61
 
 (Legge sugli avvocati, LLCA)
-del 23 giugno 2000 (Stato 1° gennaio 2007)
+del 23 giugno 2000 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 95 della Costituzione federale1;
@@ -44,6 +44,7 @@ rappresentanza in giudizio in Svizzera nell’ambito di un monopolio.
 le modalità secondo cui gli avvocati cittadini degli Stati membri
 dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS)
 possono esercitare la rappresentanza in giudizio.4
+
 3 Tali modalità si applicano anche ai cittadini svizzeri abilitati a esercitare l’avvo-
 
 catura in uno Stato membro dell’UE o dell’AELS5 con uno dei titoli professionali
@@ -645,9 +646,9 @@ Diritto vigente: abrogazione e modifica
 
 La legge federale del 16 dicembre 194310 sull’organizzazione giudiziaria è modificata come segue:
 Ingresso
-...
+…
 Art. 29 cpv. 2
-...
+…
 Art. 29 cpv. 3
 3 Abrogato
 
@@ -689,8 +690,8 @@ entrata in vigore dell’Accordo del 21 giugno 199911 tra la Confederazione Sviz
 da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
 3 Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’artico-
 
-lo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 200112 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del
-21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
+lo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 200112 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo
+del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
 dell’Associazione europea di libero scambio (AELS).13
 Data dell’entrata in vigore: 1° giugno 200214
 
@@ -714,10 +715,11 @@ Servizi
 Allegato15
 (art. 21 cpv. 1 e 27 cpv. 1)
 
-Elenco dei titoli professionali negli Stati membri dell’UE
-e dell’AELS secondo le direttive 77/249/CEE e 98/5/CE
+Elenco dei titoli professionali negli Stati membri dell’UE e
+dell’AELS secondo le direttive 77/249/CEE e 98/5/CE
 Austria
 Belgio
+Bulgaria
 Cipro
 Danimarca
 Estonia
@@ -739,11 +741,9 @@ Polonia
 Portogallo
 Regno Unito
 Repubblica Ceca
+Romania
 Slovacchia
 Slovenia
-Spagna
-Svezia
-Ungheria
 
 15
 
@@ -751,6 +751,7 @@ Ungheria
 
 Rechtsanwalt
 Avocat/Advocaat/Rechtsanwalt
+Aдвокат
 Δικηγόρος
 Advokat
 Vandeadvokaat
@@ -772,15 +773,33 @@ Adwokat/Radca prawny
 Advogado
 Advocate/Barrister/Solicitor
 Advokát
+Avocat
 Advokát/Komerčný právnik
 Odvetnik/Odvetnica
+
+Aggiornato dal n. I della LF del 22 mar. 2002 (RU 2002 2134; FF 2002 2381) e dall’art. 2
+n. 16 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera circolazione delle persone
+ai nuovi Stati membri della CE e misure collaterali) (RU 2006 979; FF 2004 5203 5863)
+(RU 2006 979; FF 2004 5203 5863) e dall’art. 3 n. 12 del DF del 13 giu. 2008
+(rinnovo dell’Acc. sulla libera circolazione delle persone ed estensione alla Bulgaria e
+alla Romania), in vigore dal 1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
+
+935.61
+
+Legge sugli avvocati
+
+Spagna
+Svezia
+Ungheria
+
 Abogado/Advocat/Avogado/Abokatu
 Advokat
 Ügyvéd
 
-Aggiornato dal n. I della LF del 22 mar. 2002 (RU 2002 2134 2135; FF 2002 2381) e
-dall’art. 2 n. 16 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero,
-mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati
-membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
+13
+
+935.61
+
+14
+
+Servizi

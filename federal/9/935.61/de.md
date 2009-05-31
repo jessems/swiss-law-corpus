@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)"
 short: "BGFA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20070101-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.61
 
 (Anwaltsgesetz, BGFA)
-vom 23. Juni 2000 (Stand am 14. November 2006)
+vom 23. Juni 2000 (Stand am 1. Juni 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 95 der Bundesverfassung1,
@@ -197,10 +197,9 @@ sie müssen in der Lage sein, den Anwaltsberuf unabhängig auszuüben; sie
 können Angestellte nur von Personen sein, die ihrerseits in einem kantonalen
 Register eingetragen sind.
 
-2 Anwältinnen und Anwälte, die bei anerkannten gemeinnützigen Organisationen angestellt sind, können sich ins Register eintragen lassen, sofern die Voraussetzungen
-nach Absatz 1 Buchstaben a–c erfüllt sind und sich die Tätigkeit der Parteivertretung
-strikte auf Mandate im Rahmen des von der betroffenen Organisation verfolgten
-Zwecks beschränkt.
+2 Anwältinnen und Anwälte, die bei anerkannten gemeinnützigen Organisationen
+
+angestellt sind, können sich ins Register eintragen lassen, sofern die Voraussetzungen nach Absatz 1 Buchstaben a–c erfüllt sind und sich die Tätigkeit der Parteivertretung strikte auf Mandate im Rahmen des von der betroffenen Organisation verfolgten Zwecks beschränkt.
 
 6
 7
@@ -666,9 +665,9 @@ Art. 35
 
 Das Bundesrechtspflegegesetz vom 16. Dezember 194310 wird wie folgt geändert:
 Ingress
-...
+…
 Art. 29 Abs. 2
-...
+…
 Art. 29 Abs. 3
 Aufgehoben
 Art. 36
@@ -743,6 +742,7 @@ Anhang15
 Liste der Berufsbezeichnungen in den Mitgliedstaaten der EU
 und der EFTA gemäss den Richtlinien 77/249/EWG und 98/5/EG
 Belgien:
+Bulgarien
 Dänemark:
 Deutschland:
 Estland
@@ -762,6 +762,7 @@ Norwegen:
 Österreich:
 Polen
 Portugal:
+Rumänien
 Schweden:
 Slowakische Republik
 Slowenien
@@ -774,6 +775,7 @@ Zypern
 15
 
 Avocat/Advocaat/Rechtsanwalt
+Aдвокат
 Advokat
 Rechtsanwalt
 Vandeadvokaat
@@ -793,6 +795,7 @@ Advokat
 Rechtsanwalt
 Adwokat/Radca prawny
 Advogado
+Avocat
 Advokat
 Advokát/Komerčný právnik
 Odvetnik/Odvetnica
@@ -803,12 +806,12 @@ Advocate/Barrister/Solicitor
 Δικηγόρος
 
 Bereinigt gemäss Ziff. I des BG vom 22. März 2002 (AS 2002 2134 2135;
-BBl 2002 2637) sowie Art. 2 Ziff. 16 des BB vom 17. Dez. 2004 über die Genehmigung
-und Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die
-neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits
-und der EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der
-Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit
-1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
+BBl 2002 2637), Art. 2 Ziff. 16 des BB vom 17. Dez. 2004 (Ausdehnung des
+Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten sowie Revision der
+flankierenden Massnahmen)(AS 2006 979; BBl 2004 5891 6565), sowie Art. 3 Ziff. 12
+des BB vom 13. Juni 2008 (Weiterführung des Freizügigkeitsabkommens sowie
+Ausdehnung auf Bulgarien und Rumänien), in Kraft seit 1. Juni 2009
+(AS 2009 2411 2420; BBl 2008 2135).
 
 13
 
