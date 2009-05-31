@@ -1,209 +1,187 @@
 ---
 jurisdiction: "SG"
 number: "941.13"
-title: "Verordnung über die Entschädigung nebenamtlicher Richter"
+title: "Verordnung über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/70060/de"
+version: "2009-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.13/versions/1030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13823"
-format: "pdf"
+format: "lexwork"
 ---
 
 941.13
 
-Verordnung
-über die Entschädigung nebenamtlicher Richter
-vom 14. Mai 1991 1
-Landammann und Regierungsrat 2 des Kantons St.Gallen
+Verordnung<br>über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden (Entschädigungsverordnung)
+
+vom 19.05.2009 (Stand 01.06.2009)
+
+Kantonsgericht und Verwaltungsgericht des Kantons St.Gallen
+
 erlassen
-in Anwendung von Art. 98 des Gerichtsgesetzes vom 2. April 1987 3
-als Verordnung:
 
-I. Allgemeine Bestimmungen
-Geltungsbereich
-a) nebenamtliche Richter
-Art. 1.
-1 Diese Verordnung regelt die Entschädigung der nebenamtlichen Richter,
-Ersatzrichter, Fachrichter und Fachleute staatlicher Gerichte.
-2 ...4
-3 Die politische Gemeinde bestimmt die Entschädigung des Vermittlers.
-b) Gleichstellung
-Art. 2.
-1 Gleichgestellt sind:
-a) die nebenamtlichen Gerichtsschreiber des Arbeits- und des
-Kassationsgerichtes den Richtern dieser Gerichte;
-b) die Mitglieder der Aufsichts- und der Prüfungskommission für Anwälte
-und Rechtsagenten den Ersatzrichtern des Kantonsgerichtes.
-c) Sonderfälle
-Art. 3.5
-1 Der Kreisgerichtspräsident erhält als Ersatzrichter des Kantonsgerichtes die
-Entschädigung für Aktenstudium und Referat. Die Spesenvergütung richtet
-sich nach den Vorschriften für das Staatspersonal.
-2 Der nebenamtliche Weibel des Kreisgerichtes erhält ein Taggeld von Fr.
-100.- und die Spesenvergütung.
-3 Fachrichter der Abteilungen II und V der Verwaltungsrekurskommission
-werden sachgemäss nach den für Verwaltungsverrichtungen geltenden
-Vorschriften6 entschädigt.
-Zuständigkeit
-Art. 4.7
-1
-Der Gerichtspräsident bestimmt die Entschädigungen im Rahmen dieser
-Verordnung.
-2 ...
-3
-Das Sicherheits- und Justizdepartement kann allgemeine Weisungen über
-die Anwendung dieser Verordnung erlassen.
+in Ausführung von Art. 98 Abs. 1 Bst. c des Gerichtsgesetzes vom 2. April 1987[^1]
 
-II. Taggeld, Zuschläge und feste Entschädigung
-Taggeld
-a) Ansätze
-Art. 5.8
-1 Das Taggeld beträgt:
-Fr.
+als Verordnung:[^2]
 
-a)
-Schlichtungsstelle und Arbeitsgericht:
-abis) Familienrichter: je Stunde
-jedoch höchstens je Tag
-b)
-Kreisgericht, Verwaltungsrekurskommission und Versicherungsgericht
-c)
-Kantonsgericht, Handelsgericht, Anklagekammer und Verwaltungsgericht
-d)
-Kassationsgericht
+# (1.) I. Allgemeine Bestimmungen
 
-b) Bemessung
-Art. 6.
+###### Art. 1 Geltungsbereich
 
-150.50.400.200.250.270.-
+<sup>1</sup> Dieser Erlass regelt die Entschädigung:
 
-1 Soweit kein Stundenansatz festgelegt ist, wird bei einem Zeitaufwand:
+- a) der nicht fest angestellten Richterinnen und Richter;
+- b) der Ersatzrichterinnen und Ersatzrichter;
+- c) der Fachrichterinnen und Fachrichter kantonaler Gerichte;
+- d) der Schlichtungsbehörden.
 
-a) bis vier Stunden das halbe Taggeld ausgerichtet;
-b) über vier Stunden das ganze Taggeld ausgerichtet.
-2
-Hin- und Rückreise werden angerechnet.
+<sup>2</sup> Die Mitglieder der Anwaltskammer sowie der Prüfungskommission für Rechtsanwältinnen und Rechtsanwälte sowie Rechtsagentinnen und Rechtsagenten sind den nicht fest angestellten Richterinnen und Richtern des Kantonsgerichtes gleichgestellt.
 
-c) finanzielle Einbusse
-Art. 7.9
-1 Führt die Tätigkeit als Richter zu einer erheblichen finanziellen Einbusse, so
-wird das Taggeld bis zum doppelten Ansatz erhöht.
-2 Für ordentliche nebenamtliche Richter des Kantonsgerichtes und des
-Verwaltungsgerichtes beträgt das Taggeld Fr. 800.-, sofern ein Richter mehr
-als 45 Taggelder je Kalenderjahr beanspruchen kann. Die Erhöhung wird
-rückwirkend ausbezahlt, sobald die Grenze von 45 Taggeldern im
-Kalenderjahr überschritten ist.
-3 Der Rahmen kann für besonders schwierige und zeitraubende Fälle
-überschritten werden.
-Zuschläge
-a) Aktenstudium
-Art. 8.10
-1
-Für Aktenstudium wird entsprechend dem Zeitaufwand ein Zuschlag nach
-Taggeldansatz ausgerichtet.
-2 Der Zuschlag beträgt für:
-a) Kreisrichter in der Regel die Hälfte eines Taggeldes;
-b) Mitglieder der Schlichtungsstellen für Miet- und Pachtverhältnisse Fr. 25.je Fall. Rufen mehrere Mieter des gleichen Vermieters die
-Schlichtungsstelle aus dem gleichen Grund an, so setzt der Präsident die
-Entschädigung nach dem Zeitaufwand fest;
-c) Arbeitsrichter in der Regel die Hälfte eines Taggeldes.
-b) erweitertes Aktenstudium
-Art. 9.11
-1
-Für Aktenstudium mit Referat oder Ausarbeitung einer Urteilsbegründung
-wird ein Zuschlag zwischen Fr. 200.- und Fr. 4000.- ausgerichtet.
-2 In besonderen Fällen kann der Zuschlag erhöht werden.
-c) Beweiserhebung und Protokollaufnahme
-Art. 10.12
-1 Führt ein Richter Beweiserhebungen oder Protokollaufnahmen ausserhalb
-der Gerichtsverhandlung durch, so erhält er eine Entschädigung von Fr. 45.je Stunde.
-2
-Art. 5 Bst. abis dieser Verordnung bleibt vorbehalten.
-d) Vorsitz
-Art. 11.13
-1
-Ein Richter, der in Vertretung des Präsidenten den Vorsitz des Gerichtes
-führt oder einzelrichterliche Befugnisse wahrnimmt, erhält als Zuschlag eine
-Entschädigung nach Taggeldansatz.
-2
-Der Präsident der Schlichtungsstelle erhält das doppelte Taggeld.
-Feste Entschädigung
-Art. 12.
-1
-Die Regierung 14 bestimmt eine feste Entschädigung:
-a) für Präsident und Schreiber des Arbeitsgerichtes;
-b) für Präsident und Schreiber des Kassationsgerichtes;
-c) wenn besondere Gründe, insbesondere die Gewinnung sachverständiger
-Richter, sie rechtfertigen.
-2
-Die Regierung 15 bestimmt, wieweit die feste Entschädigung an die Stelle
-des Taggeldes und der Zuschläge zum Taggeld tritt.
-Art. 12bis.16
+###### Art. 2 Sonderfälle
 
-III. Spesenvergütungen
-Barauslagen
-Art. 13.
-1
-Barauslagen, die aus der richterlichen Tätigkeit entstehen, werden
-entschädigt.
-2 Auslagen für auswärtige Verpflegung sind durch das Taggeld abgegolten.
+<sup>1</sup> Fest angestellte Kreisrichterinnen und Kreisrichter erhalten als Ersatzrichterinnen und Ersatzrichter des Kantonsgerichtes eine Entschädigung für Aktenstudium und Referat.
 
-Reise
-a) öffentliches Verkehrsmittel
-Art. 14.
-1 Für Fahrten mit Bahn, Postauto oder Schiff werden entschädigt:
-a) in der Regel die halben Kosten der Fahrkarte erster Klasse;
-b) bei häufiger Benützung die Kosten des Abonnementes.
-b) privates Motorfahrzeug
-Art. 15.
-1
-Der Benützer eines privaten Motorfahrzeugs erhält eine Entschädigung nach
-der Verordnung über die Spesenvergütungen an das Staatspersonal17.
-2
-Mit der Entschädigung sind alle Kosten einschliesslich der Behebung von
-Schäden abgegolten.
-3 Reisen, die mit öffentlichen Verkehrsmitteln ohne wesentlich höheren
-Zeitaufwand und ohne andere Nachteile ausgeführt werden können, werden
-nach Art. 14 dieser Verordnung entschädigt.
-Übernachten
-Art. 16.
-1
-Ist auswärtiges Übernachten notwendig, so werden die angemessenen
-tatsächlichen Kosten entschädigt.
+<sup>2</sup> Die Fachrichterinnen und Fachrichter der Verwaltungsrekurskommission können für bestimmte Tätigkeiten nach der Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung vom 10. Februar 1970[^3] sowie der Verordnung über die Entschädigung der Ärzte für amtliche Verrichtungen vom 10. Januar 1989[^4] entschädigt werden.
 
-IV. Schlussbestimmungen
-Aufhebung bisherigen Rechts
-Art. 17.
-1
-Die Verordnung über die Entschädigungen an die nebenamtlichen Richter
-der Verwaltungsrekurskommission, des Versicherungsgerichtes und des
-Verwaltungsgerichtes vom 13. Juni 196618 wird aufgehoben.
-Vollzugsbeginn
-Art. 18.
-1
-Diese Verordnung wird ab 1. Juli 1991 angewendet.
+<sup>3</sup> Die nebenamtliche Weibelin oder der nebenamtliche Weibel des Kreisgerichtes erhält ein Taggeld von Fr. 140.–.
 
-1 nGS 26-70. In Vollzug ab 1. Juli 1991. Geändert durch Nachtrag vom
-23. November 1993, nGS 28-115; II. Nachtrag vom 12. Januar 1998, nGS 3317; Abschnitt II des III. Nachtrags zur V über die Organisation der
-Verwaltungsrekurskommission vom 16. Januar 2001, nGS 36-27 (sGS
-941.113); III. Nachtrag vom 25. März 2003, nGS 38-60; Abschnitt II Ziff. 73
-des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS
-141.3).
-2 Fassung gemäss II. Nachtrag.
-3 sGS 941.1.
-4 Aufgehoben durch II. Nachtrag.
-5 Fassung gemäss III. Nachtrag.
-6 VEnAe, sGS 311.5.
-7 Geändert durch VI. Nachtrag zum GeschR.
-8 Fassung gemäss III. Nachtrag.
-9 Fassung gemäss III. Nachtrag.
-10 Fassung gemäss III. Nachtrag.
-11 Fassung gemäss III. Nachtrag.
-12 Fassung gemäss III. Nachtrag.
-13 Fassung gemäss III. Nachtrag.
-14 Fassung gemäss II. Nachtrag.
-15 Fassung gemäss II. Nachtrag.
-16 Aufgehoben durch III. Nachtrag zur V über die Organisation der
-Verwaltungsrekurskommission.
-17 sGS 143.6.
-18 nGS 25-33 (sGS 957.1).
+###### Art. 3 Entschädigungen a) Arten
+
+<sup>1</sup> Es können ausgerichtet werden:
+
+- a) Taggelder;
+- b) Zuschläge;
+- c) feste Entschädigungen;
+- d) Pauschalen;
+- e) Spesen.
+
+###### Art. 4 b) Taggeld 1. Bemessung
+
+<sup>1</sup> Es wird ausgerichtet:
+
+- a) das halbe Taggeld bei einem Zeitaufwand bis vier Stunden;
+- b) das ganze Taggeld bei einem Zeitaufwand über vier Stunden.
+
+###### Art. 5 2. Erhöhung
+
+<sup>1</sup> Das Taggeld wird bis zum doppelten Ansatz erhöht, wenn die Tätigkeit zu einer erheblichen finanziellen Einbusse führt.
+
+<sup>2</sup> Das Taggeld beträgt für nicht fest angestellte Richterinnen und Richter des Kantonsgerichtes, des Verwaltungsgerichtes, des Handelsgerichtes und der Anklagekammer, die mehr als 45 Taggelder je Kalenderjahr beanspruchen können, Fr. 800.–. Das erhöhte Taggeld wird rückwirkend ausgerichtet, sobald die Grenze von 45 Taggeldern im Kalenderjahr überschritten ist.
+
+###### Art. 6 c) Zuschläge 1. Aktenstudium
+
+<sup>1</sup> Für das Aktenstudium wird nach Massgabe des Zeitaufwandes ein Zuschlag nach Taggeldansatz ausgerichtet.
+
+###### Art. 7 2. erweitertes Aktenstudium
+
+<sup>1</sup> Für ein Aktenstudium mit Referat oder mit Ausarbeitung einer Urteilsbegründung wird ein Zuschlag zwischen Fr. 500.– und Fr. 5000.– ausgerichtet.
+
+<sup>2</sup> In besonderen Fällen kann der Zuschlag erhöht werden.
+
+###### Art. 8 Zuständigkeit
+
+<sup>1</sup> Die Präsidentin oder der Präsident des Gerichtes oder der Schlichtungsstelle entscheidet über:
+
+- a) die Höhe des Taggeldes;
+- b) die Ausrichtung von Zuschlägen und deren Höhe.
+
+<sup>2</sup> Kantonsgericht und Verwaltungsgericht können für ihren Zuständigkeitsbereich Weisungen erlassen.
+
+###### Art. 9 Feste Entschädigung
+
+<sup>1</sup> Kantonsgericht und Verwaltungsgericht setzen für ihren Zuständigkeitsbereich eine feste Entschädigung fest, wenn besondere Gründe diese rechtfertigen.
+
+<sup>2</sup> Die feste Entschädigung richtet sich sachgemäss nach der Besoldungsverordnung vom 27. Februar 1996.[^5]
+
+<sup>3</sup> Kantonsgericht und Verwaltungsgericht bestimmen, wie weit die feste Entschädigung an die Stelle des Taggeldes und der Zuschläge zum Taggeld sowie der Pauschalen tritt.
+
+###### Art. 10 Fallpauschale und Jahrespauschale
+
+<sup>1</sup> Mit der Fallpauschale werden der fallbezogene Zeitaufwand und die fallbezogenen allgemeinen Auslagen abgegolten. Fallbezogene Barauslagen werden zusätzlich entschädigt.
+
+<sup>2</sup> Für Beweiserhebungen kann eine zusätzliche Fallpauschale ausgerichtet werden.
+
+<sup>3</sup> Mit der Jahrespauschale (Wartgeld) werden der nicht fallbezogene Zeitaufwand und die nicht fallbezogenen Auslagen abgegolten.
+
+# (2.) II. Entschädigungsansätze
+
+###### Art. 11 Taggeld für nicht fest angestellte Richterinnen und Richter, Ersatzrichterinnen und Ersatzrichter sowie Fachrichterinnen und Fachrichter
+
+<sup>1</sup> Das Taggeld beträgt für nicht fest angestellte Richterinnen und Richter, Ersatzrichterinnen und Ersatzrichter sowie Fachrichterinnen und Fachrichter:
+
+- a) von Kreisgericht, Verwaltungsrekurskommission und Versicherungsgericht: Fr. 270.–
+- b) von Kantonsgericht, Handelsgericht, Anklagekammer und Verwaltungsgericht: Fr. 340.–
+
+###### Art. 12 Fallpauschale für Vermittlerin und Vermittler
+
+<sup>1</sup> Die Fallpauschale für Vermittlerin und Vermittler beträgt Fr. 200.–. Sie wird anstelle eines Taggeldes ausgerichtet.
+
+###### Art. 13 Taggeld für Mitglieder sowie Präsidentinnen und Präsidenten von Schlichtungsstellen
+
+<sup>1</sup> Das Taggeld beträgt:
+
+- a) für die Mitglieder von Schlichtungsstellen: Fr. 200.–
+- b) für Präsidentinnen und Präsidenten von Schlichtungsstellen: Fr. 270.–
+
+<sup>2</sup> Art. 4 bis 6 dieses Erlasses werden sachgemäss angewendet.
+
+###### Art. 14 Sekretariat von Kreisgerichten und Schlichtungsbehörden a) Grundsatz
+
+<sup>1</sup> Das Sekretariat der Schlichtungsbehörden wird angemessen entschädigt.
+
+<sup>2</sup> Die Entschädigung richtet sich nach der Belastung, der Grösse des Kreises und dem Aufwand.
+
+<sup>3</sup> Sie deckt auch die Beratungstätigkeit, soweit diese nicht von der Präsidentin oder vom Präsidenten oder der Stellvertreterin oder dem Stellvertreter wahrgenommen wird.
+
+###### Art. 15 b) Festsetzung der Entschädigung
+
+<sup>1</sup> Das Kantonsgericht stellt die Entschädigung auf Antrag des Kreisgerichtes fest.
+
+# (3.) III. Spesen
+
+###### Art. 16 Auslagen
+
+<sup>1</sup> Auslagen, die aus der Tätigkeit für ein Gericht oder eine Schlichtungsbehörde entstehen, werden entschädigt.
+
+<sup>2</sup> Vorbehalten bleibt die Pauschalentschädigung.
+
+<sup>3</sup> Die Gerichtspräsidentin oder der Gerichtspräsident kann im Rahmen der durch Voranschlag bewilligten Mittel für die Zurverfügungstellung von privater Infrastruktur eine angemessene Entschädigung festsetzen.
+
+###### Art. 17 Spesenansätze
+
+<sup>1</sup> Die Spesenansätze richten sich nach der Spesenverordnung vom 6. Dezember 2004.[^6]
+
+# (IV.) Schlussbestimmungen
+
+###### Art. 18 Übergangsbestimmung
+
+<sup>1</sup> Das Taggeld für die Mitglieder des Kassationsgerichtes beträgt Fr. 370.–.
+
+<sup>2</sup> Die Bestimmungen dieses Erlasses werden sachgemäss angewendet.
+
+<sup>3</sup> Die Regierung setzt die feste Entschädigung der Präsidentin oder des Präsidenten sowie der Schreiberin oder des Schreibers des Kassationsgerichtes in analoger Anwendung von Art. 12 Abs. 1 Bst. b der Verordnung über die Entschädigung nebenamtlicher Richter vom 14. Mai 1991[^7] fest.
+
+###### Art. 19 Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung wird ab 1. Juni 2009 angewendet.
+
+nGS 44–93
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 44–93 | 19.05.2009 | 01.06.2009 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 19.05.2009 | 01.06.2009 | Erlass | Grunderlass | 44–93 |
+
+[^1]: sGS 941.1.
+[^2]: Im Amtsblatt veröffentlicht am 2 Juni 2009, ABl 2009, 1741 ff.; in Vollzug ab 1. Juni 2009.
+[^3]: sGS 145.1.
+[^4]: sGS 311.5.
+[^5]: sGS 143.2.
+[^6]: sGS 143.6.
+[^7]: nGS 38–78 (sGS 941.13).
