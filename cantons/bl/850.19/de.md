@@ -3,37 +3,46 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/14219/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/14220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
 
-850.19
+> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 1
+
+Erlasstitel
 
 Kantonale Asylverordnung (kAV)
 
+Kantonale Asylverordnung (kAV)
+
+SGS-Nr.
+
 850.19
 
-2
+GS-Nr.
 
-Verordnung.
-3
-Sie melden dem Kanton innert zwei Wochen jede Gewährung, Änderung oder
-Beendigung einer Unterstützung.
+36.0303
+
+Erlass-Datum
+
+16. Oktober 2007
+
+In Kraft seit
+
+1. Januar 2008
+
+Inkrafttreten der
+letzten Änderung
+
+1. Juni 2009
+
+850.19
 
 Vom 16. Oktober 2007
-§4
-Programme
-Der Kanton kann für die Personen gemäss § 1 Tagesstruktur- und
-Beschäftigungsprogram-me bereitstellen.
-2
-Die Gemeinden bieten Personen gemäss § 1 Buchstabe b zur Teilnahme an
-Programmen zur Förderung der beruflichen Eingliederung sowie der Deutschkenntnisse auf.
-
-1
 
 GS 36.0303
 
@@ -51,82 +60,63 @@ Diese Verordnung gilt für:
 a. Asylsuchende mit Ausweis N;
 b. vorläufig Aufgenommene mit Ausweis F;
 c. Schutzbedürftige ohne Aufenthaltsbewilligung mit Ausweis S;
-d. Personen mit einer rechtskräftigen Wegweisungsverfügung;
+d. Personen mit einer rechtskräftigen W egweisungsverfügung;
 e. Personen, deren Asylverfahren mit einem rechtskräftigen Nichteintretensentscheid abgeschlossen worden ist.
 §2
 Zuweisung
-1
 Der Kanton weist die Personen gemäss § 1 den Gemeinden zu. Er unterstützt
 diese bei deren Zusammenarbeit.
 2
 Der Standortgemeinde eines kantonalen Erstaufnahmeheimes wird dessen
 Anzahl Plätze an der Anzahl Personen gemäss § 1 angerechnet.
+
+1
+
 §3
 Betreuung, Unterkunft und Unterstützung
 Die Gemeinden betreuen die Personen gemäss § 1 und weisen ihnen eine
 Individual- oder eine Kollektivunterkunft zu.
 2
 Sie unterstützen bedürftige Personen gemäss § 1 nach Massgabe dieser
+Verordnung.
+
+1
+
+1
+2
+
+GS 29.276, SGS 100
+GS 34.143, SGS 850
+
+83 - 1.9.2009
+
+2
+
+850.19
+
+3
+
+Sie melden dem Kanton innert zwei W ochen jede Gewährung, Änderung oder
+Beendigung einer Unterstützung.
+§4
+Programme
+1
+Der Kanton kann für die Personen gemäss § 1 Tagesstruktur- und
+Beschäftigungsprogram-me bereitstellen.
+2
+Die Gemeinden bieten Personen gemäss § 1 Buchstabe b zur Teilnahme an
+Programmen zur Förderung der beruflichen Eingliederung sowie der Deutschkenntnisse auf.
 
 §5
 Zuständigkeiten
+1
 Die Sozialhilfebehörden vollziehen die Gemeindeaufgaben dieser Verordnung.
 2
 Das Kantonale Sozialamt (kurz: Amt) vollzieht die Kantonsaufgaben dieser
 Verordnung. Es ist Kontaktstelle zum Bund und gibt ein Handbuch zum Vollzug
 der Asylgesetzgebung heraus.
 
-1
-
-§6
-Übertragung
-Der Regierungsrat ist zuständig für die Übertragung der Führung von Erstaufnahmeheimen an Dritte.
-2
-Die Gemeinden können die Betreuung der Personen gemäss § 1 sowie die
-Ausrichtung der Unterstützungen an diese Dritten übertragen.
 3
-Die Verfügungskompetenz ist nicht übertragbar.
-1
-
-B.
-
-Unterstützung
-
-§7
-Anrechnung von Einkünften und Vermögen
-Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle
-Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Absatz 2.
-2
-Bei Personen gemäss § 1 Buchstaben a, b und c werden Erwerbseinkünfte von
-400 Fr. pro Person und Monat oder von 700 Fr. pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich nach dem
-Beschäftigungsgrad.
-
-1
-
-1
-
-1
-2
-
-§8
-Individualunterkünfte
-1
-Die Unterstützungen an bedürftige Personen gemäss § 1 Buchstaben a, b und
-c in Individualunterkünften betragen pro Haushalt und Monat bei
-
-GS 29.276, SGS 100
-GS 34.143, SGS 850
-
-80 - 1.1.2008
-
-80 - 1.1.2008
-
-850.19
-
-3
-a. einer Person:
-b. zwei Personen:
-c. drei Personen:
 d. vier Personen:
 e. fünf Personen:
 f. sechs Personen:
@@ -137,9 +127,7 @@ k. zehn Personen:
 l. elf Personen:
 m. zwölf Personen:
 
-578 Fr.
-943 Fr.
-1'341 Fr.
+850.19
 1'703 Fr.
 2'022 Fr.
 2'280 Fr.
@@ -155,15 +143,27 @@ m. zwölf Personen:
 Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon,
 Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren, Transportkosten sowie Prämien für Hausrat- und Haftpflichtversicherung.
+
 §9
 Kollektivunterkünfte
-1
 Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben a, b und c
 in Kollektivunterkünften beträgt pro Person und Monat 380 Fr., jedoch höchstens
 die Beträge gemäss § 8 Absatz 1.
 2
 Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
+1
+
+§6
+Übertragung
+1
+Der Regierungsrat ist zuständig für die Übertragung der Führung von Erstaufnahmeheimen an Dritte.
+2
+Die Gemeinden können die Betreuung der Personen gemäss § 1 sowie die
+Ausrichtung der Unterstützungen an diese Dritten übertragen.
+3
+Die Verfügungskompetenz ist nicht übertragbar.
+
 § 10
 Übrige Personen
 Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben d und e
@@ -174,30 +174,76 @@ Möglichkeit in Form von Sachleistungen abzugeben.
 3
 Sie wird nur auf Verlangen hin abgegeben.
 
-4
+1
 
-850.19
+B.
 
-§ 12
-Aufwendungen für medizinische Behandlung und Pflege
-Der Kanton gewährt in Ausnahmefällen bedürftigen Personen gemäss § 1
-Unterstützungen an die Aufwendungen für absolut unerlässliche medizinische
-Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversicherung nicht gedeckt sind. Vorbehalten bleibt Absatz 2.
+Unterstützung
+
+§7
+Anrechnung von Einkünften und Vermögen
+1
+Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle
+Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Absatz 2.
+2
+Bei Personen gemäss § 1 Buchstaben a, b und c werden Erwerbseinkünfte von
+400 Fr. pro Person und Monat oder von 700 Fr. pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich nach dem
+Beschäftigungsgrad.
+§8
+Individualunterkünfte
+1
+Die Unterstützungen an bedürftige Personen gemäss § 1 Buchstaben a, b und
+c in Individualunterkünften betragen pro Haushalt und Monat bei
+a. einer Person:
+578 Fr.
+b. zwei Personen:
+943 Fr.
+c. drei Personen:
+1'341 Fr.
+83 - 1.9.2009
+
+§ 11
+Kranken- und Unfallversicherung
+Der Kanton schliesst für die Personen gemäss § 1 die obligatorische Krankenund Unfallversicherung ab und trägt bei deren Bedürftigkeit die Prämien, die
+Franchisen und die Selbstbehalte. Vorbehalten bleibt Absatz 2.
 2
 Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
 seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
 Absatz 1.
 1
 
+§ 12
+Aufwendungen für medizinische Behandlung und Pflege
+Der Kanton gewährt in Ausnahmefällen bedürftigen Personen gemäss § 1
+Unterstützungen an die Aufwendungen für absolut unerlässliche medizinische
+Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversi-
+
+1
+
+83 - 1.9.2009
+
+4
+
+850.19
+
+cherung nicht gedeckt sind. Vorbehalten bleibt Absatz 2.
+Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
+seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
+Absatz 1.
+
+2
+
 § 13
 Verfahren
-1
 Gesuche um Unterstützung gemäss § 12 sind der Sozialhilfebehörde einzureichen. Diese prüft sie vor und leitet sie mit ihrem Bericht an das Amt weiter.
 2
 Das Amt kann von der gesuchstellenden Person eine Überprüfung durch einen
-Vertrauensarzt seiner Wahl verlangen.
+Vertrauensarzt seiner W ahl verlangen.
 3
 Der Kanton trägt die Kosten der Überprüfung, sofern sie nicht von der Krankenund Unfallversicherung der gesuchstellenden Person übernommen werden.
+
+1
+
 § 14
 Zahnbehandlungen, Kostenvoranschlag
 1
@@ -209,45 +255,40 @@ für einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen
 des Sozialversicherungstarifs.
 3
 Die gesuchstellende Person hat einen Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen.
-
-1
-
-§ 11
-Kranken- und Unfallversicherung
-1
-Der Kanton schliesst für die Personen gemäss § 1 die obligatorische Krankenund Unfallversicherung ab und trägt bei deren Bedürftigkeit die Prämien, die
-Franchisen und die Selbstbehalte. Vorbehalten bleibt Absatz 2.
-2
-Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
-seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
-Absatz 1.
-
-80 - 1.1.2008
-
 § 15
 Verfahren
-1
 Gesuche um Unterstützung gemäss § 14 sind der Sozialhilfebehörde einzureichen.
 2
 Die Sozialhilfebehörde entscheidet über die Gesuche bis 300 Fr. direkt. Höhere
 Gesuche leitet sie an das Amt weiter.
 3
-Das Amt unterbreitet die Gesuche dem kantonszahnärztlichen Dienst der
-Volkswirtschafts- und Sanitätsdirektion zur Plausibilitätsprüfung. Dieser erstattet
-dem Amt Bericht.
+Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person
+gemäss § 14 Absatz 3 der Sozialhilfeverordnung 1 . Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Absatz 3 der
+Sozialhilfeverordnung.2
 4
 Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den
 Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt der
 Kanton.
 5
-Das Amt leitet den Bericht des kantonszahnärztlichen Dienstes sowie gegebenenfalls des Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid
+Das Amt leitet den Bericht der zahnärztlichen Person sowie gegebenenfalls des
+Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid über das Gesuch
+weiter.3
 
-80 - 1.1.2008
+1
 
-850.19
+1
+2
+3
+
+GS 34.262, SGS 850.11
+Fassung vom 26. Mai 2009 (GS 36.1106), in Kraft seit 1. Juni 2009.
+Fassung vom 26. Mai 2009 (GS 36.1106), in Kraft seit 1. Juni 2009.
+
+83 - 1.9.2009
 
 5
-über das Gesuch weiter.
+
+850.19
 
 § 16
 Herabsetzung
@@ -256,14 +297,15 @@ um einen Fünftel der Unterstützungen gemäss den §§ 8 - 10 herabgesetzt
 werden.
 § 17
 Überprüfung von Arztzeugnissen durch den Vertrauensarzt
-1
 Die Sozialhilfebehörde kann von der unterstützten oder gesuchstellenden
 Person eine
 Überprüfung des vorgelegten Arztzeugnisses durch einen Vertrauensarzt ihrer
-Wahl verlangen.
+W ahl verlangen.
 2
 Die Kosten der Überprüfung trägt die Gemeinde, sofern sie nicht von der Krankenversicherung der unterstützten oder gesuchstellenden Person übernommen
 werden.
+
+1
 
 C.
 
@@ -280,11 +322,29 @@ b. der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit
 
 1
 
-850.19
+2
+
+Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
+3
+Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen
+entstanden sind
+a. durch die Programme zur Förderung der beruflichen Eingliederung sowie der
+Deutschkenntnisse gemäss § 4 Absatz 2,
+b. durch die Unterstützungen an die Aufwendungen für Zahnbehandlungen
+gemäss § 14 Absätze 1 und 2,
+c. durch die Überprüfung von Arztzeugnissen gemäss § 17 Absatz 2,
+d. im Zusammenhang mit der Ausreise von Personen gemäss § 1.
+§ 19
+Dauer
+Der Kanton richtet die Entschädigungen wie folgt aus:
+a. für Personen gemäss § 1 Buchstabe a längstens bis zum Tag der W egweisung,
+
+83 - 1.9.2009
 
 6
 
-a. für Personen gemäss § 1 Buchstabe a längstens bis zum Tag der Wegweisung,
+850.19
+
 b. für Personen gemäss § 1 Buchstabe b diejenigen gemäss § 18 Absatz 1
 Buchstabe a und Absatz 3 Buchstaben b und c längstens während sieben
 Jahren seit Einreise in die Schweiz,
@@ -309,23 +369,6 @@ Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001 3 wird aufgehoben.
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2
-
-Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
-3
-Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen
-entstanden sind
-a. durch die Programme zur Förderung der beruflichen Eingliederung sowie der
-Deutschkenntnisse gemäss § 4 Absatz 2,
-b. durch die Unterstützungen an die Aufwendungen für Zahnbehandlungen
-gemäss § 14 Absätze 1 und 2,
-c. durch die Überprüfung von Arztzeugnissen gemäss § 17 Absatz 2,
-d. im Zusammenhang mit der Ausreise von Personen gemäss § 1.
-§ 19
-Dauer
-Der Kanton richtet die Entschädigungen wie folgt aus:
-80 - 1.1.2008
-
 1
 2
 3
@@ -334,4 +377,4 @@ GS 34.262, SGS 850.11
 GS 36.308
 GS 34.49, SGS 850.19
 
-80 - 1.1.2008
+83 - 1.9.2009
