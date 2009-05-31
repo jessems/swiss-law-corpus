@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)"
 short: "LAI"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20090101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per l’invalidità
 831.20
 
 (LAI)1
-del 19 giugno 1959 (Stato 1° gennaio 2009)
+del 19 giugno 1959 (Stato 1° giugno 2009) (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34quater della Costituzione federale2;3
@@ -212,8 +212,9 @@ i medici e chiropratici curanti dell’assicurato;
 
 e.
 
-l’assicuratore di indennità giornaliera in caso di malattia, ai sensi dell’articolo 12 della legge federale del 18 marzo 199426 sull’assicurazione malattie
-(LAMal);
+l’assicuratore di indennità giornaliera in caso di malattia, ai sensi
+dell’articolo 12 della legge federale del 18 marzo 199426 sull’assicurazione
+malattie (LAMal);
 
 f.
 
@@ -446,8 +447,9 @@ Art. 7a50
 
 Provvedimenti ragionevolmente esigibili
 
-È considerato ragionevolmente esigibile ogni provvedimento che serve all’integrazione dell’assicurato; fanno eccezione i provvedimenti che non sono adatti allo stato
-di salute dell’assicurato.
+È considerato ragionevolmente esigibile ogni provvedimento che serve
+all’integrazione dell’assicurato; fanno eccezione i provvedimenti che non sono adatti
+allo stato di salute dell’assicurato.
 Art. 7b51
 
 Sanzioni
@@ -1307,7 +1309,7 @@ testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigor
 
 Assicurazione per l’invalidità
 
-Art. 23ter - sexies 122
+Art. 23ter–sexies 122
 Art. 24123
 
 Importo massimo e minimo dell’indennità giornaliera
@@ -1361,8 +1363,8 @@ Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), i
 RS 832.20
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
-Abrogato dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal 1° gen.
-2008 (RU 2007 5129 5148; FF 2005 3989).
+Abrogato dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal
+1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
 Introdotto dal n. II cpv. 3 della LF del 3 ott. 1975 (RU 1976 57; FF 1975 I 1185).
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
@@ -1596,9 +1598,10 @@ sioni consuete e dal quale non si può ragionevolmente esigere che intraprenda u
 
 mente nell’azienda del coniuge, l’invalidità per questa attività è valutata secondo
 l’articolo 16 LPGA. Se svolge anche le mansioni consuete, l’invalidità per questa
-attività è determinata secondo il capoverso 2. In tal caso, occorre determinare la parte dell’attività lucrativa o della collaborazione gratuita nell’azienda del coniuge e la
-parte dello svolgimento delle mansioni consuete e valutare il grado d’invalidità nei
-due ambiti.
+attività è determinata secondo il capoverso 2. In tal caso, occorre determinare la
+parte dell’attività lucrativa o della collaborazione gratuita nell’azienda del coniuge e
+la parte dello svolgimento delle mansioni consuete e valutare il grado d’invalidità
+nei due ambiti.
 Art. 29146
 
 Inizio del diritto e versamento della rendita
@@ -1655,7 +1658,6 @@ supera 1500 franchi all’anno.
 2 Solo i due terzi dell’importo che supera questo limite di 1500 franchi sono presi in
 
 considerazione per la revisione della rendita.
-
 Art. 32 e 33151
 Art. 34152
 Art. 35153
@@ -2453,9 +2455,9 @@ Art. 59b246
 Revisione dei conti
 
 La gestione contabile degli uffici AI è verificata, nell’ambito della revisione delle
-casse di compensazione competenti per gli uffici AI secondo l’articolo 68 capoverso 1 LAVS247, da uffici di revisione esterni indipendenti, specializzati e riconosciuti
-dall’Ufficio federale. Quest’ultimo può procedere direttamente alle necessarie revisioni complementari o farle effettuare dall’Ufficio centrale di compensazione o da
-un ufficio di revisione esterno.
+casse di compensazione competenti per gli uffici AI secondo l’articolo 68 capoverso 1 LAVS247, da uffici di revisione esterni indipendenti, specializzati e riconosciuti dall’Ufficio federale. Quest’ultimo può procedere direttamente alle necessarie
+revisioni complementari o farle effettuare dall’Ufficio centrale di compensazione o
+da un ufficio di revisione esterno.
 
 241
 242
@@ -2496,7 +2498,8 @@ a.
 collaborare all’accertamento dei presupposti assicurativi;
 
 b.250 calcolare l’importo delle rendite, delle indennità giornaliere, degli assegni
-per il periodo d’introduzione e degli assegni per spese di custodia e d’assistenza;
+per il periodo d’introduzione e degli assegni per spese di custodia e
+d’assistenza;
 c.251 versare le rendite, le indennità giornaliere, gli assegni per il periodo d’introduzione, gli assegni per spese di custodia e d’assistenza e, per quanto riguarda gli assicurati maggiorenni, gli assegni per grandi invalidi.
 2 Per altro, l’articolo 63 della LAVS252 si applica per analogia.
 3 Il Consiglio federale può emanare prescrizioni sulla composizione delle controver-
@@ -3205,14 +3208,12 @@ Art. 80a325
 1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71326 e in relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 
-a.
-
-l’Accordo del 21 giugno 1999327 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004328
-relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72329 nella loro
-versione aggiornata;
-
-b.330 la Convenzione del 4 gennaio 1960331 istitutiva dell’Associazione europea
+a.327 l’Accordo del 21 giugno 1999328 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone, nella versione dei Protocolli del 26 ottobre
+2004329 e del 27 maggio 2008330 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità europea, il suo allegato II e i regolamenti
+n. 1408/71 e n. 574/72331 nella loro versione aggiornata;
+b.332 la Convenzione del 4 gennaio 1960333 istitutiva dell’Associazione europea
 di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
@@ -3225,31 +3226,35 @@ membri della Comunità europea», questa espressione è riferita agli Stati cui 
 326
 
 327
+
 328
 329
-
 330
 331
+
+332
+333
 
 Introdotta dal n. I 5 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta l’art. 2 n. 7 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
+Nuovo testo giusta l’art. 2 n. 7 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
+circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
+dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei
 regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
 che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS riveduto.
+Nuovo testo giusta l'art. 3 n. 2 del DF del 13 giu. 2008 (rinnovo dell'Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal 1°
+giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
+RS 0.142.112.681.1
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
 
@@ -3259,17 +3264,17 @@ RS 0.632.31
 
 Assicurazione per l’invalidità
 
-Parte quinta:332 Disposizioni finali e transitorie
-Art. 81333
-Art. 82334
+Parte quinta:334 Disposizioni finali e transitorie
+Art. 81335
+Art. 82336
 Art. 83
 
 Modifica di altre leggi federali
 
-1 …335
-2 …336
+1 …337
+2 …338
 
-Art. 84337
+Art. 84339
 Art. 85
 
 Disposizione transitoria
@@ -3278,7 +3283,7 @@ Disposizione transitoria
 
 legittimate alle prestazioni conformemente a questa. A tale scopo, è ammesso che
 l’invalidità si sia manifestata al momento dell’entrata in vigore della presente legge.
-2 e 3 …338
+2 e 3 …340
 
 Art. 86
 
@@ -3290,12 +3295,10 @@ tutte le misure per l’attuazione tempestiva dell’assicurazione.
 2 Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le
 
 necessarie disposizioni. Può delegare la competenza di emanare tali disposizioni
-all’Ufficio federale.339
-Data dell’entrata in vigore: 1° gennaio 1960340
-Art. 27 cpv. 1 e 2, 53 a 59, 60 cpv. 2, 62, 64, 66,67 cpv. 1, 81, 84: 15 ottobre 1959341
+all’Ufficio federale.341
+Data dell’entrata in vigore: 1° gennaio 1960342
+Art. 27 cpv. 1 e 2, 53 a 59, 60 cpv. 2, 62, 64, 66,67 cpv. 1, 81, 84: 15 ottobre 1959343
 
-332
-333
 334
 335
 336
@@ -3304,6 +3307,8 @@ Art. 27 cpv. 1 e 2, 53 a 59, 60 cpv. 2, 62, 64, 66,67 cpv. 1, 81, 84: 15 ottobre
 339
 340
 341
+342
+343
 
 48
 
@@ -3326,20 +3331,20 @@ DCF del 28 set. 1959 (RU 1959 871).
 
 LAI
 
-Disposizioni finali della modifica del 24 giugno 1977342
+Disposizioni finali della modifica del 24 giugno 1977344
 (9a revisione dell’AVS)
 a. …
-b. …343
+b. …345
 c. …
-d. …344
+d. …346
 e. Responsabilità dell’assicurazione e regresso nei confronti
 dei terzi responsabili
-L’articolo 11 LAI e gli articoli 72–75 LPGA345 si applicano ai casi in cui l’evento
+L’articolo 11 LAI e gli articoli 72–75 LPGA347 si applicano ai casi in cui l’evento
 che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti
-disposizioni.346
-f. …347
+disposizioni.348
+f. …349
 
-Disposizioni finali della modifica del 9 ottobre 1986348
+Disposizioni finali della modifica del 9 ottobre 1986350
 (2a revisione dell’AI)
 1 Dalla sua entrata in vigore, il nuovo articolo 28 è applicabile anche alle rendite
 
@@ -3349,16 +3354,16 @@ d’invalidità in corso, con le restrizioni seguenti.
 no essere rivedute (art. 41 LAI) entro un anno dall’entrata in vigore della presente
 legge. Se la revisione rileva un grado d’invalidità del 33 1/3 per cento almeno, l’importo della rendita in corso è mantenuto fintanto che siano adempiuti i presupposti
 per i casi di rigore.
-3 …349
+3 …351
 
-342
-343
 344
 345
 346
 347
 348
 349
+350
+351
 
 RU 1978 391 n. III 2; FF 1976 III 1
 Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
@@ -3380,7 +3385,7 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575
 
 Assicurazione per l’invalidità
 
-Disposizioni finali della modifica del 22 marzo 1991350
+Disposizioni finali della modifica del 22 marzo 1991352
 (3a revisione dell’AI)
 1 I Cantoni devono attuare la nuova organizzazione entro tre anni dall’entrata in
 
@@ -3389,11 +3394,11 @@ vigore della presente legge.
 
 sottoposti per approvazione alla Confederazione, al più tardi entro due anni dall’entrata in vigore della presente legge.
 
-Disposizioni finali della modifica del 7 ottobre 1994351
+Disposizioni finali della modifica del 7 ottobre 1994353
 (10a revisione dell’AVS)
 1 Le lettere c capoversi 1–9, f capoverso 2 e g capoverso 1 delle disposizioni transi-
 
-torie relative alla LAVS352 si applicano per analogia.
+torie relative alla LAVS354 si applicano per analogia.
 2…
 3 L’articolo 9 capoverso 3 si applica anche ai casi assicurativi verificatisi prima
 
@@ -3402,27 +3407,27 @@ dell’entrata in vigore della presente disposizione. Nondimeno, il diritto ai p
 
 per analogia.
 
-Disposizione finale della modifica del 23 giugno 2000353
+Disposizione finale della modifica del 23 giugno 2000355
 1 I cittadini svizzeri che vivono in uno Stato membro della Comunità europea e sono
 assicurati facoltativamente all’entrata in vigore della presente legge possono restarlo
 durante 6 anni consecutivi al massimo a contare dall’entrata in vigore della presente
 legge. Quelli di loro che hanno già compiuto il 50° anno di età al momento dell’entrata in vigore della presente legge possono restare assicurati fino all’età legale del
-pensionamento.354
+pensionamento.356
 2 I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e
 
 sono assicurati facoltativamente al momento dell’entrata in vigore della presente
-legge possono restarlo finché adempiono le condizioni d’assicurazione.355
+legge possono restarlo finché adempiono le condizioni d’assicurazione.357
 3 Le persone che, al momento della nascita del diritto alla rendita, sono sottoposte
 
 all’assicurazione facoltativa hanno diritto a una rendita d’invalidità anche se non
 spettasse loro una rendita conformemente all’articolo 6 capoverso 1bis.
 
-350
-351
 352
 353
 354
 355
+356
+357
 
 50
 
@@ -3449,10 +3454,10 @@ continuano a esserlo dopo l’entrata in vigore della presente legge fino a conc
 dell’ammontare ricevuto finora, fintantoché essi adempiono le condizioni in materia
 di reddito.
 
-Disposizioni finali della modifica del 14 dicembre 2001 356
+Disposizioni finali della modifica del 14 dicembre 2001 358
 1 Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in
 
-vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001357 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
+vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001359 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
 (AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere
 assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001. Chi ha già compiuto
 50 anni al momento dell’entrata in vigore di detta modifica può rimanere assicurato
@@ -3463,7 +3468,7 @@ Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l�
 ricevevano fino a quel momento, fintanto che adempieranno le condizioni in materia
 di redditi.
 
-Disposizioni finali della modifica del 21 marzo 2003358
+Disposizioni finali della modifica del 21 marzo 2003360
 (4a revisione dell’AI)
 a. Aumento degli assegni per grandi invalidi; trasferimento dei sussidi di assistenza
 per minorenni e dei contributi alle spese per le cure a domicilio nell’assegno per
@@ -3476,9 +3481,9 @@ riesaminati nel corso dell’anno successivo all’entrata in vigore della prese
 
 dall’entrata in vigore della presente modifica di legge. È fatto salvo il capoverso 4.
 
-356
-357
 358
+359
+360
 
 RU 2002 688; FF 2001 4435
 RS 0.632.31
@@ -3552,7 +3557,7 @@ legge, la mezza rendita dell’assicurazione per l’invalidità continua ad ess
 fino a quando le seguenti condizioni sono adempiute:
 a.
 
-il domicilio e la dimora abituale (art. 13 LPGA359) si trovano in Svizzera.
+il domicilio e la dimora abituale (art. 13 LPGA361) si trovano in Svizzera.
 Questa condizione deve essere adempiuta anche dai familiari per i quali è
 pretesa una prestazione;
 
@@ -3586,15 +3591,15 @@ per determinare il caso di rigore secondo il diritto anteriore è adempiuta.
 rendita è competente per l’esame del caso di rigore e il versamento delle rendite
 secondo i capoversi 2 e 3. Il Consiglio federale disciplina gli altri dettagli della
 procedura.
-e. …360
+e. …362
 f. Garanzia dei diritti acquisiti riguardo alle rendite intere correnti
 Le rendite intere correnti versate per un grado d’invalidità del 662/3 per cento
 almeno continuano ad essere assegnate anche dopo l’entrata in vigore della 4a revisione dell’AI a tutti i beneficiari che in quel momento hanno già compiuto 50 anni.
 Tutte le altre rendite intere per un grado di invalidità inferiore al 70 per cento
 devono essere rivedute entro un anno dall’entrata in vigore della 4a revisione
 dell’AI.
-359
-360
+361
+362
 
 RS 830.1
 Abrogata dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal
@@ -3607,7 +3612,7 @@ Abrogata dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto
 Assicurazione per l’invalidità
 
 Disposizioni finali della modifica del 16 dicembre 2005
-(misure per la semplificazione della procedura)361
+(misure per la semplificazione della procedura)363
 Il diritto previgente si applica:
 a.
 
@@ -3626,7 +3631,7 @@ o la Commissione federale di ricorso in materia di AVS e AI al momento
 dell’entrata in vigore della modifica del 16 dicembre 2005.
 
 Disposizione transitoria della modifica del 6 ottobre 2006
-(5a revisione dell’AI)362
+(5a revisione dell’AI)364
 Garanzia dei diritti acquisiti per le indennità giornaliere versate
 per i provvedimenti d’integrazione in corso
 Le indennità giornaliere versate secondo il diritto anteriore per i provvedimenti d’integrazione accordati secondo il diritto anteriore continueranno a essere versate sino
@@ -3636,12 +3641,12 @@ accordati secondo il diritto anteriore, le indennità giornaliere versate second
 diritto anteriore continueranno a essere versate sino alla conclusione di questi
 provvedimenti supplementari.
 
-Disposizione transitoria relativa alla modifica del 6 ottobre 2006363
+Disposizione transitoria relativa alla modifica del 6 ottobre 2006365
 1 Se, prima che siano trascorsi 25 anni dall’ultimo pagamento di contributi secondo
 
 il previgente articolo 73, le costruzioni sono distolte dallo scopo cui erano destinate
 o sono trasferite a un soggetto giuridico che non è di utilità pubblica i contributi
-devono essere restituiti al Fondo di compensazione secondo l’articolo 107 LAVS364
+devono essere restituiti al Fondo di compensazione secondo l’articolo 107 LAVS366
 a favore del conto dell’assicurazione invalidità.
 2 L’importo da rimborsare è diminuito del quattro per cento per ogni anno di utiliz-
 
@@ -3650,10 +3655,10 @@ zazione conforme alla destinazione prevista.
 
 cambiamento di destinazione.
 
-361
-362
 363
 364
+365
+366
 
 54
 
@@ -3678,18 +3683,18 @@ dalla Confederazione con un contributo a fondo perso di 981 milioni di franchi s
 b.
 
 dai Cantoni con un contributo complessivo a fondo perso di 490 milioni di
-franchi sul conto separato.365
+franchi sul conto separato.367
 
 5 Le prestazioni finanziate secondo il capoverso 4 lettera a sono escluse dal contri-
 
-buto della Confederazione di cui all’articolo 78 capoverso 1. Nell’allegato gli importi complessivi di cui al capoverso 4 lettera b sono suddivisi per singolo Cantone.366
+buto della Confederazione di cui all’articolo 78 capoverso 1. Nell’allegato gli importi complessivi di cui al capoverso 4 lettera b sono suddivisi per singolo Cantone.368
 
-365
+367
 
 Nuovo testo giusta il n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5953 5955; FF 2007 607).
-366 Introdotto dal n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione
+368 Introdotto dal n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
 1° gen. 2008 (RU 2007 5953 5955; FF 2007 607).
 
@@ -3699,12 +3704,12 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in v
 
 Assicurazione per l’invalidità
 
-Allegato367
+Allegato369
 
 Ripartizione delle prestazioni dei Cantoni
 Prestazioni 2005 secondo il calcolo definitivo dei contributi dei Cantoni all’AI per il
 2005 in milioni di franchi
-Capacità finanziaria secondo l’ordinanza del 9 novembre 2005368 che stabilisce la
+Capacità finanziaria secondo l’ordinanza del 9 novembre 2005370 che stabilisce la
 capacità finanziaria dei Cantoni per gli anni 2006 e 2007
 Calcolo della chiave di ripartizione
 Capacità
@@ -3927,7 +3932,7 @@ Total
 
 490 000 000
 
-367
+369
 
 Ripartizione
 in %
@@ -3944,6 +3949,6 @@ AI 2005
 Introdotto dal n. II della LF del 22 giu. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
 1° gen. 2008 (RU 2007 5953 5955; FF 2007 607)
-368 RS 613.11
+370 RS 613.11
 
 56
