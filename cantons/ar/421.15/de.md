@@ -3,181 +3,85 @@ jurisdiction: "AR"
 number: "421.15"
 title: "Verordnung über die Kantonsbibliothek"
 lang: "de"
-version: "1896-02-04"
-source: "https://www.lexfind.ch/tolv/7761/de"
+version: "2009-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/421.15/versions/394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2126"
-format: "pdf"
+format: "lexwork"
 ---
 
-Ausserrhodische Gesetzessammlung
-
 421.15
 
-Verordnung
-über die Kantonsbibliothek
-vom 4. Februar 1896
+Verordnung<br>über die Kantonsbibliothek
 
-Der Regierungsrat des Kantons Appenzell A.Rh.
+vom 07.04.2009 (Stand 01.06.2009)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 3 Abs. 1 lit. b und Abs. 2 des Kulturförderungsgesetzes vom 28. November 2005[^1] sowie den Vertrag vom 16./20. August 1896 betreffend Überlassung der Gemeindebibliothek in Trogen an den Kanton zum Zwecke der Gründung einer Kantonsbibliothek[^2],
+
 verordnet:
 
-I. Organisation
-Art. 1
-Die Kantonsbibliothek ist eine öffentliche Staatsanstalt, welche den Zweck
-hat, das geistige Leben des Kantons zu fördern und der wissenschaftlichen
-Tätigkeit soviel als möglich die nötigen Hülfsmittel an die Hand zu geben.
-Art. 2
-1
-Die Vermehrung der Kantonsbibliothek soll nach folgenden Grundsätzen
-geschehen:
+###### Art. 1 Gegenstand
 
-a) in erster Linie sind zu sammeln alle im Kanton erscheinenden oder sich
-auf denselben beziehenden Publikationen. Die möglichste Ergänzung
-derselben aus der Vergangenheit hat die besondere Aufgabe des Bibliothekars zu bilden;
-b) in zweiter Linie sind zu berücksichtigen: Werke, welche die Schweiz,
-besonders die östliche Schweiz, betreffen, als Werke aus den Gebieten
-der Geschichte, Geographie, Gesetzgebung, Politik und Nationalökonomie, der Philosophie und Pädagogik, der Naturwissenschaften, im
-Ferneren Sammelwerke, Enzyklopädien usw.;
-c) in dritter Linie und soweit die vorhandenen Mittel es gestatten, soll berücksichtigt werden die Literatur des Auslandes in ihren hervorragenden
-Erscheinungen, soweit sie dem wissenschaftlichen Leben im Kanton dienen kann.
+<sup>1</sup> Diese Verordnung regelt die Aufgaben und den Betrieb der Kantonsbibliothek.
 
-aGS II/191
+###### Art. 2 Auftrag
 
-1
+<sup>1</sup> Die Kantonsbibliothek stellt in Zusammenarbeit mit dem Staatsarchiv eine koordinierte dokumentarische Überlieferung für Appenzell Ausserrhoden sicher.
 
-421.15
-2
+<sup>2</sup> Sie sorgt für die Bewahrung, die wissenschaftliche Bearbeitung und die Vermittlung des kulturellen Erbes.
 
-Kantonsbibliothek
+###### Art. 3 Aufgaben
 
-Ausgeschlossen sind dagegen:
+<sup>1</sup> Die Kantonsbibliothek:
 
-a) alle Publikationen von vorübergehendem Wert, Tagesbelletristik usw.;
-b) spezielle theologische, juridische, medizinische usw. Schriften, die kein
-allgemeines Interesse haben.
-Art. 3
-1
-Die Kosten der Erhaltung, Vermehrung und Verwaltung der Bibliothek
-trägt der Kanton; den Umfang derselben bestimmt ein alljährlich vom Kantonsrat festzusetzender Staatsbeitrag. Die Entschädigung des Bibliothekars wird vom Regierungsrat festgesetzt.
-2
+- a) sammelt und bewahrt Dokumente auf, die im Kanton veröffentlicht worden sind, einen thematischen Bezug zum Kanton aufweisen oder deren Urheberschaft im Kanton ansässige oder durch kantonale Fördergelder unterstützte Personen, Institutionen und öffentliche Organisationen sind;
+- b) übernimmt Dokumente, mittels derer die historisch gewachsenen Sammlungen ausserhalb des Sammelgebietes nach lit. a ergänzt werden;
+- c) übernimmt unpublizierte Sammlungen zur kantonalen Kunst, Kultur und Wissenschaft;
+- d) macht alle Bestände in zeitgemässer Form zugänglich;
+- e) erschliesst und verwaltet die kantonale Kunstsammlung;
+- f) ist Auskunfts- und Informationsstelle für Fragen zur Kultur und Geschichte von Appenzell Ausserrhoden;
+- g) arbeitet mit anderen Bibliotheken und Institutionen zusammen;
+- h) führt und begleitet wissenschaftliche und kulturelle Projekte;
+- i) veröffentlicht die Appenzeller Bibliografie;
+- j) berät in den Bereichen Information und Dokumentation;
+- k) unterstützt die Aus- und Weiterbildung von Bibliothekarinnen und Bibliothekaren im Kanton.
 
-Vermächtnisse, Geschenke usw. zugunsten der Kantonsbibliothek werden, wenn nicht ausdrücklich etwas anderes bestimmt ist, kapitalisiert; die
-Zinsen fallen in die laufende Kasse.
+###### Art. 4 Benützung
 
-II. Verwaltung
-Art. 4
-Die Verwaltung der Bibliothek geschieht unter der Oberaufsicht des Regierungsrates durch eine Bibliothekkommission und einen Bibliothekar.
-Art. 5
-Die Bibliothekkommission besteht aus drei1) vom Regierungsrat gewählten
-Mitgliedern. Sie überwacht die gesamte Verwaltung, Vermehrung und innere
-Einrichtung der Bibliothek sowie die Tätigkeit des Bibliothekars. Insbesondere hat sie folgende Obliegenheiten:
-a) sie entscheidet über alle die Bibliothek betreffenden Verhältnisse, soweit
-sie nicht in die Befugnisse des Bibliothekars fallen oder einer Oberbehörde zur Entscheidung vorgelegt werden müssen;
-b) sie beschliesst auf Grund des Gutachtens eines Fachmannes oder des
-Bibliothekars über grössere zu machende Anschaffungen,
-c) sie nimmt alljährlich einmal den Bericht des Bibliothekars über die Revision und den Stand der Bibliothek entgegen und unterzieht die Bibliothek einer Inspektion;
-d) sie prüft die vom Bibliothekar geführte Rechnung und Kasse.
-————————————
-1)
+<sup>1</sup> Die Kantonsbibliothek ist im Rahmen der Benützungsbestimmungen für die Öffentlichkeit zugänglich.
 
-2
+<sup>2</sup> Der Zugang zu Dokumenten, an denen öffentliche oder private Schutzinteressen bestehen, richtet sich nach dem Informationsgesetz[^3].
 
-Heute: fünf
+<sup>3</sup> Die Benützung kann im Einzelfall mit besonderen Auflagen und Bedingungen verbunden werden. Wer in grober Weise oder wiederholt gegen die Benützungsbestimmungen verstösst, kann von der Benützung ausgeschlossen werden.
 
-Kantonsbibliothek
+<sup>4</sup> Die Benützerinnen und Benützer haften gegenüber dem Gemeinwesen für Schäden, die sie bei der Benützung der Bestände verursachen.
 
-421.15
+<sup>5</sup> Das Departement Inneres und Kultur erlässt ein Benützungs- sowie ein Gebührenreglement.
 
-Art. 6
-1
-Der Bibliothekar wird auf Vorschlag der Bibliothekkommission vom Regierungsrat jeweilen auf die Dauer eines Jahres gewählt. Ihm liegt unter Oberaufsicht der Bibliothekkommission die spezielle Beaufsichtigung und Verwaltung der Bibliothek ob. Er ist für den Stand und die besondere Verwaltung derselben verantwortlich; nur in Fällen, die auf einer Verfügung der
-obern Behörde beruhen, ist er der Verantwortlichkeit enthoben.
-2
-Im Besondern kommen ihm folgende Obliegenheiten zu:
-a) er ist verpflichtet, an den Bibliothektagen und zu den durch die Verordnung festgesetzten Stunden im Lokal der Bibliothek anwesend zu sein;
-b) er hat die Ausgabe und Entgegennahme ausgeliehener Bücher und
-Schriften zu besorgen und auf schriftliche und mündliche Anfragen Auskunft zu erteilen, soweit dies in seiner Kompetenz liegt;
-c) er besorgt den Verkehr mit Buchhandlungen und Antiquariaten und
-macht der Bibliothekkommission Vorschläge betreffend Anschaffungen.
-Für kleinere Anschaffungen in dringenden Fällen hat der Bibliothekar eine
-Kompetenz bis auf Fr. 25.–;
-d) er hat jeden Anlass zu benutzen, in der Bibliothek vorhandene Lücken zu
-ergänzen;
-e) er hat den Katalog in Ordnung zu halten, denselben weiterzuführen und
-dafür zu sorgen, dass alle neuen Erwerbungen an ihren gehörigen Platz
-kommen und mit dem Stempel der Bibliothek versehen werden;
-f) er führt ein Journal mit gesonderter Eintragung der gekauften und geschenkten Werke und hat die Letzteren den Gebern im Auftrag der
-Bibliothekkommission zu verdanken;
-g) er führt die Bibliothekkasse und hat auf Ende des Jahres der Bibliothekkommission Rechnung abzulegen;
-h) er hat alljährlich einmal eine Revision der Bibliothek vorzunehmen und
-darüber wie über den Stand der Bibliothek der Bibliothekkommission
-Bericht zu erstatten;
-i) er wohnt den Sitzungen der Bibliothekkommission mit beratender Stimme bei und führt das Protokoll;
-k) er hat, sooft es nötig ist, die Reinigung der Bibliothek anzuordnen und zu
-überwachen;
-I) wegen der Bibliothekferien und allfälligen Urlaubes hat er sich mit der
-Bibliothekkommission ins Einverständnis zu setzen.
+###### Art. 5 Aufhebung bisherigen Rechts
 
-3
+<sup>1</sup> Die Verordnung vom 4. Februar 1896 über die Kantonsbibliothek[^4] wird aufgehoben.
 
-421.15
+###### Art. 6 Inkrafttreten
 
-Kantonsbibliothek
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2009 in Kraft.
 
-III. Benutzung der Bibliothek
-Art. 7
-1
+Lf. Nr. / Abl. 1108
 
-Die Bibliothek steht nach Bedürfnis allwöchentlich an ein bis zwei Nachmittagen je zwei Stunden jedermann zur Benutzung offen. Die Bibliothekkommission bezeichnet das Nähere.
-2
-Ausgenommen hievon ist nur die Zeit der Bibliothekferien und die Zeit der
-Revision.
+# Änderungstabelle - Nach Beschluss
 
-Art. 8
-Schriftliche Bücherbestellungen nach auswärts sollen in dringenden Fällen
-vom Bibliothekar auch an andern als den Bibliothektagen ausgeführt werden. Das Porto ist Sache der Empfänger (Besteller).
-Art. 9
-1
-Jeder, dem ein Buch im Lokal der Bibliothek oder ins Haus zur Benutzung
-übergeben wird, übernimmt damit die Garantie für das ihm anvertraute Gut
-im ganzen Umfange.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 07.04.2009 | 01.06.2009 | Erlass | Erstfassung | 1108 |
 
-Wer ein Buch verliert, hat den Wert desselben zu vergüten. Verliert er einzelne Bände eines Werkes, so hat er dieselben zu ersetzen oder den Wert
-des gesamten Werkes gegen Aushändigung des unverlorenen Restes zu
-erlegen. Wer ein Buch beschädigt oder beschmutzt, hat auf seine Kosten
-den Schaden sofort reparieren zu lassen, eventuell den Wert des Buches zu
-vergüten. In Wiederholungsfällen kann den Betreffenden das Recht der
-Benutzung der Bibliothek entzogen werden.
-Art. 10
-Der Empfänger eines Buches hat für dasselbe einen Revers zu unterzeichnen. An Minderjährige werden keine Bücher abgegeben. Ausnahmsweise
-können Bücher von Schülern durch Vermittlung des betreffenden Lehrers
-oder des Direktors oder gegen Garantieschein einer dem Bibliothekar genehmen Persönlichkeit bezogen werden.
-Art. 11
-Die Ausgabe von Büchern an Einwohner anderer Kantone oder an Ausländer erfolgt nur dann direkt, wenn die Empfänger der Bibliothekkommission oder dem Bibliothekar genügend bekannt sind; ansonst erfolgt
-die Zusendung nur durch Vermittlung der nächsten öffentlichen Bibliothek.
-Kostbarere Drucke, Werke mit Kupfern etc. und Manuskripte werden –
-anderweitige Verfügungen der Bibliothekkommission oder der Oberbehörde
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 07.04.2009 | 01.06.2009 | Erstfassung | 1108 |
 
-Kantonsbibliothek
-
-421.15
-
-vorbehalten – nur an öffentliche Bibliotheken zur Benutzung in deren Räumen gesandt, nicht an Private.
-Art. 12
-Da die Bibliothek im Wesentlichen nur Werke wissenschaftlicher Natur enthält, wird die Dauer der Lesezeit nicht beschränkt, immerhin hat der Bibliothekar das Recht, ausgeliehene Werke jederzeit zurückzuverlangen.
-
-IV. Schlussbestimmungen
-Art. 13
-Gegenwärtige Verordnung tritt nach erfolgter Übergabe an den Staat1) in
-Kraft und wird in die kantonale Gesetzessammlung aufgenommen.
-
-————————————
-1)
-
-Vgl. Vertrag vom 16./20. August 1896 betreffend Überlassung der
-Gemeindebibliothek in Trogen an den Kanton zum Zwecke der Gründung einer
-Kantonsbibliothek (bGS 421.14)
-
-5
+[^1]: bGS 420.1
+[^2]: bGS 421.14
+[^3]: bGS 133.1
+[^4]: bGS 421.15 (aGS II/191)
