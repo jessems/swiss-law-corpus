@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)"
 short: "LAINF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20080101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione contro gli infortuni
 832.20
 
 (LAINF)
-del 20 marzo 1981 (Stato 1° gennaio 2008)
+del 20 marzo 1981 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34bis della Costituzione federale1;2
@@ -415,7 +415,7 @@ Ammontare
 
 all’80 per cento del guadagno assicurato.24 Essa è ridotta in proporzione in caso di
 incapacità lavorativa parziale.
-2 ...25
+2 …25
 3 Per il calcolo delle indennità giornaliere, il Consiglio federale allestisce tabelle
 vincolanti.
 
@@ -438,10 +438,10 @@ Inizio e fine del diritto
 
 attendersi un sensibile miglioramento della salute dell’assicurato e siano conclusi
 eventuali provvedimenti d’integrazione dell’AI. Il diritto alla cura medica ed alle
-indennità giornaliere cessa con la nascita del diritto alla rendita. ... .29
+indennità giornaliere cessa con la nascita del diritto alla rendita. … .29
 2 Il diritto si estingue con l’assegnazione di un’indennità unica complessiva, con il
 
-riscatto della rendita o con la morte dell’assicurato. ... .30
+riscatto della rendita o con la morte dell’assicurato. … .30
 3 Il Consiglio federale emana disposizioni particolareggiate sulla nascita del diritto
 
 alla rendita qualora dalla continuazione della cura medica non sia da attendersi un
@@ -522,7 +522,7 @@ d.
 
 è incapace di guadagno e il suo stato di salute può essere migliorato sensibilmente con cure mediche o queste ne possono impedire un notevole peggioramento.
 
-2 L’assicuratore può ordinare il ripristino della cura medica. ... .33
+2 L’assicuratore può ordinare il ripristino della cura medica. … .33
 3 In caso di ricadute e di postumi tardivi o se l’assicuratore ordina il ripristino della
 
 cura medica, il beneficiario della rendita ha diritto anche alle prestazioni sanitarie e
@@ -597,7 +597,7 @@ Diritto
 1 In caso di grande invalidità (art. 9 LPGA37), l’assicurato ha diritto all’assegno per
 
 grandi invalidi.38
-2 ...39
+2 …39
 
 36
 37
@@ -658,7 +658,7 @@ obblighi nei confronti dei figli.43
 
 qualora il coniuge superstite diventi invalido per almeno due terzi. Esso si estingue
 con il passaggio a nuove nozze, con la morte dell’avente diritto o col riscatto della
-rendita. ... .44
+rendita. … .44
 
 40
 41
@@ -697,7 +697,7 @@ alimentare.
 
 rato o del genitore superstite. Esso si estingue al compimento del 18.mo anno d’età,
 con la morte dell’orfano o col riscatto della rendita.45 Per i figli che sono ancora a
-tirocinio o agli studi il diritto alla rendita dura sino alla fine degli stessi, ma al massimo sino al compimento del 25.mo anno d’età. ... .46
+tirocinio o agli studi il diritto alla rendita dura sino alla fine degli stessi, ma al massimo sino al compimento del 25.mo anno d’età. … .46
 Art. 31
 
 Ammontare delle rendite
@@ -828,7 +828,7 @@ superstiti sono adeguatamente ridotte se il danno alla salute o la morte è solo
 imputabile all’infortunio. Per la riduzione delle rendite non si terrà tuttavia conto
 delle affezioni anteriori non pregiudizievoli alla capacità di guadagno.
 
-...54
+…54
 Art. 37
 
 Colpa dell’assicurato
@@ -873,7 +873,7 @@ ti possono essere ridotte, in deroga all’articolo 21 capoverso 2 LPGA, al mass
 della metà.57
 Art. 3858
 
-...59
+…59
 Art. 3960
 
 Pericoli straordinari e atti temerari
@@ -883,10 +883,10 @@ il rifiuto di tutte le prestazioni o la riduzione delle prestazioni in contanti 
 di assicurazione contro gli infortuni non professionali. Può ordinare il rifiuto e la
 riduzione in deroga all’articolo 21 capoversi 1–3 LPGA61.
 
-...62
+…62
 Art. 4063
 
-...64
+…64
 Art. 4165
 
 57
@@ -1010,7 +1010,7 @@ Cura adeguata
 1 L’assicuratore può ordinare le misure necessarie alla cura adeguata dell’assicurato,
 
 tenendo equamente conto degli interessi di quest’ultimo e dei suoi congiunti.
-2 ...73
+2 …73
 
 Art. 4974
 
@@ -1026,7 +1026,7 @@ d’indennità giornaliere dell’AVS/AI, dell’assicurazione militare, dell’
 contro la disoccupazione e dell’assicurazione contro le malattie e di prestazioni
 complementari all’AVS/AI possono essere compensati con prestazioni esigibili.
 
-...76
+…76
 Art. 51 e 5277
 
 72
@@ -1341,7 +1341,7 @@ determinare le tariffe dei premi;
 
 h.
 
-...89;
+…89;
 
 i.
 
@@ -1603,10 +1603,6 @@ Istituzione
 suppletiva. Il consiglio di fondazione è composto pariteticamente di rappresentanti
 degli assicuratori e delle organizzazioni dei datori di lavoro e dei lavoratori. L’atto di
 fondazione ed i regolamenti vanno approvati dal Consiglio federale.
-2 Questi
-
-assicuratori devono versare alla cassa suppletiva una parte dei premi
-dell’assicurazione contro gli infortuni. Questa parte è calcolata in modo che detta
 
 102
 
@@ -1632,7 +1628,12 @@ RS 830.1
 
 LF
 
+2 Questi
+
+assicuratori devono versare alla cassa suppletiva una parte dei premi
+dell’assicurazione contro gli infortuni. Questa parte è calcolata in modo che detta
 cassa possa finanziare tutte le spese non coperte da introiti diretti e costituire adeguate riserve per le prestazioni di lunga durata.
+
 3 Se gli assicuratori non istituiscono la cassa suppletiva, il Consiglio federale provvede in merito. Esso emana le dovute prescrizioni se gli assicuratori non possono
 intendersi in merito alla gestione della stessa.107
 
@@ -1670,7 +1671,6 @@ non già assicurato all’INSAI, tra quest’ultimo e un assicuratore ai sensi d
 2 Le amministrazioni e le aziende formanti un’entità unica sono assicurate presso lo
 
 stesso assicuratore.
-
 107
 108
 109
@@ -1749,7 +1749,7 @@ Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del 
 assicurazioni sociali (RS 830.1).
 113 Introdotto dal. n. 21 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore
-dal 1° gen. 1994 (RS 173.51).
+dal 1° gen. 1994 [RU 1993 901].
 
 26
 
@@ -2612,11 +2612,9 @@ assicurazioni sociali (RS 830.1).
 175 Introdotto dal n. I 10 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-176 Nuovo testo giusta l’art. 2 n. 12 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
+176 Nuovo testo giusta l’art. 2 n. 12 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
+circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
+dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 177 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Acc.
@@ -2629,60 +2627,56 @@ riveduto.
 
 LF
 
-l’Accordo del 21 giugno 1999178 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004179
-relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72180 nella loro
-versione aggiornata;
-
-a.
-
-b.181 la Convenzione del 4 gennaio 1960182 istitutiva dell’Associazione europea
+a.178 l’Accordo del 21 giugno 1999179 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone, nella versione dei Protocolli del 26 ottobre
+2004180 e del 27 maggio 2008181 relativi all’estensione dell’Accordo ai nuovi Stati membri della Comunità europea, il suo allegato II e i regolamenti
+n. 1408/71 e n. 574/72182 nella loro versione aggiornata;
+b.183 la Convenzione del 4 gennaio 1960184 istitutiva dell’Associazione europea
 di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-Titolo undicesimo:183 Disposizioni finali
+Titolo undicesimo:185 Disposizioni finali
 Capitolo 1: Abrogazione e modificazione di disposizioni legali
 Art. 116
+1.
 
 178
+
 179
 180
-
 181
 182
+
 183
 184
-
 185
 186
 
+187
+
 Abrogazioni
 
-1.
-
 Sono abrogati:
-a. i titoli secondo e terzo della legge federale del 13 giugno 1911184
+a. i titoli secondo e terzo della legge federale del 13 giugno 1911186
 sull’assicurazione contro le malattie e gli infortuni;
-b. la legge federale del 18 giugno 1915185 di complemento della legge
+b. la legge federale del 18 giugno 1915187 di complemento della legge
 federale del 13 giugno 1911 sull’assicurazione contro le malattie e gli
 infortuni;
-c. la legge federale del 20 dicembre 1962186 sulle indennità di rincaro ai
-beneficiari di pensioni dell’Istituto nazionale svizzero di assicurazione
-contro gli infortuni e del servizio del lavoro, militare e civile.
 
-2.
-
-Sono parimenti abrogate le disposizioni cantonali sull’assicurazione obbligatoria contro gli infortuni.
-
+Nuovo testo giusta l’art. 3 n. 7 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
+RS 0.142.112.681.1
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
 Originario: Titolo decimo.
@@ -2691,13 +2685,22 @@ Originario: Titolo decimo.
 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511, 1998 3125 all. n. 4. RU 1995 1328
 all. n. 1]. Vedi ora la LF del 18 mar. 1994 sull’assicurazione malattie (RS 832.10).
 [CS 8 310; CS 3 499 in fine, disp. fin. mod. 20 dic. 1968 cpv. 1 n. II]
-[RU 1963 283]
 
 41
 
 832.20
 
 Assicurazione contro gli infortuni
+
+c.
+
+2.
+
+la legge federale del 20 dicembre 1962188 sulle indennità di rincaro ai
+beneficiari di pensioni dell’Istituto nazionale svizzero di assicurazione
+contro gli infortuni e del servizio del lavoro, militare e civile.
+
+Sono parimenti abrogate le disposizioni cantonali sull’assicurazione obbligatoria contro gli infortuni.
 
 Art. 117
 
@@ -2719,6 +2722,11 @@ secondo il diritto precedente.
 
 per i casi previsti al capoverso 1, sono applicabili agli assicurati
 dell’INSAI, a partire dalla loro entrata in vigore, le disposizioni in materia di:
+
+188
+
+42
+
 a.
 
 cura medica accordata successivamente alla determinazione della rendita
@@ -2752,31 +2760,24 @@ beneficiari di rendite mediante le rendite assegnate secondo il diritto preceden
 di rendite del servizio del lavoro militare e civile continuano ad essere a
 carico della Confederazione.
 
-3 Per la concessione delle rendite per orfani, è considerato figlio dell’assicurato
-
-anche il figlio illegittimo, a’ sensi del Codice civile, nel tenore del 10 dicembre
-1907187, cui l’assicurato defunto era tenuto a versare contributi per il mantenimento
-in forza di una decisione giudiziaria o di un contratto.
-4 Le prestazioni assicurative versate per infortuni non professionali avvenuti prima
-dell’entrata in vigore della modifica della presente legge del 9 ottobre 1998188 sono
-rette dal diritto precedente. Le prestazioni in denaro sono tuttavia versate secondo il
-
-187
-188
-
-42
-
-[CS 2 3]
-RU 1999 1321
+[RU 1963 283]
 
 832.20
 
 LF
 
+3 Per la concessione delle rendite per orfani, è considerato figlio dell’assicurato
+
+anche il figlio illegittimo, a’ sensi del Codice civile, nel tenore del 10 dicembre
+1907189, cui l’assicurato defunto era tenuto a versare contributi per il mantenimento
+in forza di una decisione giudiziaria o di un contratto.
+4 Le prestazioni assicurative versate per infortuni non professionali avvenuti prima
+dell’entrata in vigore della modifica della presente legge del 9 ottobre 1998190 sono
+rette dal diritto precedente. Le prestazioni in denaro sono tuttavia versate secondo il
 nuovo diritto se la pretesa insorge dopo l’entrata in vigore della modifica del
-9 ottobre 1998.189
+9 ottobre 1998.191
 5 Se la pretesa è insorta prima dell’entrata in vigore della modifica del 15 dicembre
-2000, la rendita d’invalidità è concessa secondo il diritto previgente.190
+2000, la rendita d’invalidità è concessa secondo il diritto previgente.192
 
 Art. 119
 
@@ -2790,7 +2791,7 @@ Art. 120
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:191 1° gennaio 1984
+Data dell’entrata in vigore:193 1° gennaio 1984
 Art. 57 cpv. 3: 1° ottobre 1982
 Art. 6: 1° ottobre 1982
 Art. 63 cpv.: 1° ottobre 1982
@@ -2807,12 +2808,16 @@ Art. 108 cpv.: 1° ottobre 1982
 Art. 109 cpv.: 1° ottobre 1982
 
 189
+190
+191
 
+[CS 2 3]
+RU 1999 1321
 Introdotto dal n. I del DF del 9 ott. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1321 1322; FF 1997 III 530 539).
-190 Introdotto dal n. I della LF del 15 dic. 2000, in vigore dal 1° lug. 2001
+192 Introdotto dal n. I della LF del 15 dic. 2000, in vigore dal 1° lug. 2001
 (RU 2001 1491 1492; FF 2000 1184 1491).
-191 Art. 1 dell’O del 20 set. 1982 [RU 1982 1724].
+193 Art. 1 dell’O del 20 set. 1982 [RU 1982 1724].
 
 43
 
@@ -2823,34 +2828,34 @@ Assicurazione contro gli infortuni
 Allegato
 
 Modifica di leggi federali
-1. Legge federale del 13 giugno 1911192 sull’assicurazione contro le
+1. Legge federale del 13 giugno 1911194 sull’assicurazione contro le
 malattie e gli infortuni
 Titolo generale
-...
+…
 Titolo d’ordine
 Abrogato
 Art. 26 cpv. 4
-...
+…
 Art. 41
-...
+…
 
-2. Legge federale del 20 dicembre 1946193 sull’assicurazione per la
+2. Legge federale del 20 dicembre 1946195 sull’assicurazione per la
 vecchiaia e per i superstiti (LAVS)
 Modificazione di termini e di rinvii
-...
+…
 Art. 27 e 28
-...
+…
 Art. 33 cpv. 2
-...
+…
 
-192
+194
 
 [CS 8 273; CS 2 193 in fine n.. II art. 6 n.. 2 disp. fin. e trans. tit. X; RU 1959 876,
 1964 981, 1968 65, 1977 2249 n. I 611, 1982 196 2184 art. 114, 1990 1091,
 1991 362 n. II 412, 1992 288 all. n.. 37, 1995 511, 1998 3125 all. n. 4.
 RU 1995 1328 all. n. 1]. Vedi ora la LF del 18 mar. 1994 sull’assicurazione malattie
 (RS 832.10).
-193 RS 831.10. Le modifiche qui appresso sono inserite nella L menzionata.
+195 RS 831.10. Le modifiche qui appresso sono inserite nella L menzionata.
 
 44
 
@@ -2859,36 +2864,36 @@ LF
 832.20
 
 Art. 43bis cpv. 1 e 4bis
-...
+…
 Art. 48
 Abrogato
 Disposizioni transitorie
-...
+…
 
-3. Legge federale del 25 settembre 1952194 sull’ordinamento delle
+3. Legge federale del 25 settembre 1952196 sull’ordinamento delle
 indennità di perdita di guadagno per gli obbligati al servizio militare e
 di protezione civile (LIPG)
 Art. 6 cpv. 2
-...
+…
 Disposizioni transitorie
 
-4. Legge federale del 19 giugno 1959195 sull’assicurazione
+4. Legge federale del 19 giugno 1959197 sull’assicurazione
 per l’invalidità
 Art. 25bis
-...
+…
 Art. 42 cpv. 1 e 4
-...
+…
 Art. 44
-...
+…
 Art. 45
 Abrogato
 
-194
+196
 
 RS 834.1. Ora: LF 25 set. 1952 sulle indennità di perdita di guadagno per chi presta
 servizio e in caso di maternità. Le modifiche qui appresso sono inserite nel testo
 menzionato.
-195 RS 831.20. Le modifiche qui appresso sono inserite nella L menzionata.
+197 RS 831.20. Le modifiche qui appresso sono inserite nella L menzionata.
 
 45
 
@@ -2896,39 +2901,39 @@ menzionato.
 
 Assicurazione contro gli infortuni
 
-5. Legge federale del 20 settembre 1949196 su l’assicurazione militare
+5. Legge federale del 20 settembre 1949198 su l’assicurazione militare
 Art. 25bis
-...
+…
 Art. 49 cpv. 2
-...
+…
 Capo sesto: Assicurazione militare e altre assicurazioni sociali
 Art. 51 e 52
-...
+…
 Art. 53 e 54
 Abrogati
 
-6. Legge federale del 3 ottobre 1951197 sull’agricoltura
+6. Legge federale del 3 ottobre 1951199 sull’agricoltura
 Art. 98
-...
+…
 Art. 99 e 100
 Abrogati
 
-7. Legge federale del 19 dicembre 1958198 sulla circolazione stradale
+7. Legge federale del 19 dicembre 1958200 sulla circolazione stradale
 Art. 78
 Abrogato
 
-196
+198
 
 [RU 1949 1775, 1956 815, 1959 316, 1964 245 n. I, II, 1968 588, 1972 1069 art. 15 n. 1,
 1982 2184 art. 116, 1990 1882 appendice n. 9, 1991 362 n. II 414. RU 1993 3043
 all. n. 1].
-197 [RU 1953 1133; CS 2 193 in fine, disp. fin. e trans. tit. X art. 6 n. 7; RU 1962 1191
+199 [RU 1953 1133; CS 2 193 in fine, disp. fin. e trans. tit. X art. 6 n. 7; RU 1962 1191
 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060,
 1982 1671 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611,
 1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11,
 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2558 all. n. 2,
 1997 1187 1190, 1998 1822 art. 15. RU 1998 3033 all. lett. c]
-198 RS 741.01. Le modifiche qui appresso sono inserite nella L menzionata.
+200 RS 741.01. Le modifiche qui appresso sono inserite nella L menzionata.
 
 46
 
@@ -2937,34 +2942,34 @@ LF
 832.20
 
 Art. 80
-...
+…
 
-8. Legge federale del 23 dicembre 1959199 su l’uso pacifico dell’energia
+8. Legge federale del 23 dicembre 1959201 su l’uso pacifico dell’energia
 nucleare e la protezione contro le radiazioni
 Art. 20 cpv. 1
-...
+…
 
-9. Legge del 13 marzo 1964200 sul lavoro
+9. Legge del 13 marzo 1964202 sul lavoro
 II. Igiene e approvazione dei piani
 Art. 6 a 8
-...
+…
 Art. 59 a 61
-...
+…
 
-10. Legge del 21 marzo 1969201 sui veleni
+10. Legge del 21 marzo 1969203 sui veleni
 Art. 15 cpv. 4
-...
+…
 Art. 17 cpv. 2
-...
+…
 Art. 27
-...
+…
 
-199
+201
 
 [RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4].
-200 RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
-201 [RU 1972 360, 1977 2249 n. I 541, 1984 1122 art. 66 n. 4, 1985 660 n. I 41,
+202 RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
+203 [RU 1972 360, 1977 2249 n. I 541, 1984 1122 art. 66 n. 4, 1985 660 n. I 41,
 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
 
 47
@@ -2973,29 +2978,29 @@ n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4].
 
 Assicurazione contro gli infortuni
 
-11. Legge federale del 11 aprile 1889202 sull’esecuzione e sul fallimento
+11. Legge federale del 11 aprile 1889204 sull’esecuzione e sul fallimento
 Art. 219 cpv. 4 seconda classe lett. c
-...
+…
 
-12. Codice delle obbligazioni203
+12. Codice delle obbligazioni205
 Art. 324b cpv. 3
-...
+…
 Art. 327b cpv. 3
 Abrogato
 
-13. Legge federale del 16 dicembre 1943204 sull’organizzazione
+13. Legge federale del 16 dicembre 1943206 sull’organizzazione
 giudiziaria
 Art. 129 cpv. 1 lett. e
-...
+…
 
-14. Legge federale del 25 marzo 1977205 sugli esplosivi
+14. Legge federale del 25 marzo 1977207 sugli esplosivi
 Art. 23 cpv. 2
-...
+…
 Art. 30 cpv. 3
-...
-202
-203
+…
 204
+205
+206
 
 RS 281.1. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 220. Le modifiche qui appresso sono inserite nel testo menzionato.
@@ -3010,7 +3015,7 @@ n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art
 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-205 RS 941.41. Le modifiche qui appresso sono inserite nella L menzionata.
+207 RS 941.41. Le modifiche qui appresso sono inserite nella L menzionata.
 
 48
 
@@ -3019,9 +3024,9 @@ LF
 832.20
 
 Art. 34
-...
+…
 Art. 40 cpv. 4
-...
+…
 
 49
 
