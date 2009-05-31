@@ -3,371 +3,245 @@ jurisdiction: "GR"
 number: "490.250"
 title: "Benutzungsordnung der Kantonsbibliothek Graubünden"
 lang: "it"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/46240/it"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/46254/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8652"
 format: "pdf"
 ---
 
-490.250 Regolamento di consultazione della Biblioteca cantonale dei Grigioni
-emanato dal Governo il 20 dicembre 1994
-I.
+490.250
 
-Disposizioni generali
+Regolamento di consultazione della Biblioteca cantonale dei
+Grigioni
+del 19 maggio 2009 (stato 1 giugno 2009)
 
-Art.
+emanato dal Governo il 19 maggio 2009
+visto l'art. 45 cpv. 1 della Costituzione cantonale1)
 
+1. Disposizioni generali
+Art. 1
+Cerchia di utenti
 1
-
-Persone ammesse
-
-La Biblioteca cantonale è pubblica e accessibile a chiunque si attenga al presente regolamento di consultazione.
-Art.
-
+La Biblioteca cantonale è pubblica e accessibile a chiunque (utente, persona).
 2
-
-Orari d'apertura
-
-Gli orari di apertura della Biblioteca cantonale vengono stabiliti e resi noti pubblicamente dal dipartimento competente.
-Art.
+Nel caso di persone senza domicilio fisso, il prestito può essere limitato o può essere richiesta una garanzia.
+Art. 2
+Orari di apertura
 1
-
-3
-
+Gli orari di apertura della Biblioteca cantonale vengono stabiliti dal Dipartimento
+competente su proposta della direzione della Biblioteca e resi noti pubblicamente.
+Art. 3
 Iscrizione
+1
+Al primo prestito, ogni persona viene iscritta e riceve una tessera della biblioteca. Il
+personale della Biblioteca verifica i dati personali.
+2
+La tessera della Biblioteca è personale e non trasmissibile. Cambiamenti di nome e
+di indirizzo, così come pure lo smarrimento della tessera vanno comunicati senza indugio alla Biblioteca cantonale. La sostituzione è soggetta a spese.
+3
+I dati degli utenti vengono utilizzati soltanto per scopi bibliotecari interni al sistema bibliotecario.
 
-1 Al momento del primo prestito, ogni persona viene iscritta quale utente. Il personale della Biblioteca verifica le
+1)
 
-generalità.
+CSC 110.100
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+490.250
+2. Consultazione e prestito di media
+Art. 4
+Consultazione
+1
+Tutti i servizi della Biblioteca cantonale sono soggetti a spese o presuppongono il
+possesso di una tessera della Biblioteca.
+2
+I media nell'area di libero accesso possono essere consultati sul posto senza bisogno della tessera della Biblioteca.
+Art. 5
+Termini di prestito
+1
+I termini di prestito per i singoli tipi di media sono fissati dalla direzione della bi blioteca e resi noti pubblicamente.
+Art. 6
+Rispetto dei termini di prestito
+1
+La responsabilità per il rispetto dei termini di prestito spetta all'utente.
+2
+Per media non restituiti entro il termine, dopo la scadenza del termine di prestito
+vengono riscosse tasse di sollecito.
+Art. 7
+Disposizioni particolari
+1
+Il fondo di consultazione della Biblioteca cantonale può in linea di principio essere
+consultato solo negli spazi della Biblioteca. Gli esemplari unici e quelli rari sono ac cessibili in accordo con la direzione della Biblioteca.
+2
+Le fotocopie da giornali e da media di valore possono essere fatte solo dal personale della Biblioteca. L'osservanza e il rispetto dei diritti d'autore vigenti spettano agli
+utenti.
+3
+Nella Biblioteca cantonale sono a disposizione apparecchi per la riproduzione di
+supporti audiovisivi d'archivio che non possono essere dati in prestito per motivi legati ai diritti d'autore.
+Art. 8
+Cura
+1
+Gli utenti sono tenuti a trattare con cura gli oggetti di proprietà della Biblioteca e a
+restituire i media presi in prestito nello stato in cui li hanno ricevuti.
+2
+Si presuppone il buono stato del media prima del prestito.
+Art. 9
+Ausili tecnici
+1
+Ausili tecnici come computer, apparecchi di riproduzione, ecc., che la Biblioteca
+cantonale mette a disposizione dei propri utenti non possono venire manipolati.
+Eventuali spese di ripristino vengono fatturate all'utente.
+2
+Le infrazioni possono essere denunciate.
+
 2
 
-2 Essa riceve una tessera della Biblioteca. Per la sostituzione di una tessera viene riscossa una tassa.
+490.250
+Art. 10
+Regolamento interno
+1
+Ulteriori disposizioni concernenti il comportamento nella Biblioteca cantonale si
+trovano nel regolamento interno.
+2
+Vanno in ogni caso seguite le istruzioni del personale della Biblioteca per il rispetto
+del regolamento interno.
+
+3. Tasse
+Art. 11
+Servizi soggetti a tassa
+1
+Per i servizi della Biblioteca cantonale vengono riscosse le tasse indicate in allega to.
+2
+Sono esentati dalla tassa di utilizzazione annuale e mensile le persone di meno di
+20 anni e gli studenti immatricolati a una scuola universitaria cantonale o a una
+scuola specializzata superiore cantonale.
+3
+Per lo smarrimento di un media della biblioteca vengono fatturate le spese per il
+riacquisto, nonché ulteriori tasse amministrative.
+
+4. Ulteriori disposizioni
+Art. 12
+Esclusione della responsabilità
+1
+La responsabilità della Biblioteca cantonale è esclusa per quanto ammesso dalla
+legge.
+2
+In particolare viene esclusa ogni responsabilità per danni dovuti a supporti audiovisivi dati in prestito.
+Art. 13
+Contravvenzioni
+1
+In caso di contravvenzioni al regolamento di consultazione, di disturbo dell'attività
+della Biblioteca, nonché di danneggiamento intenzionale della proprietà della Biblioteca, il diritto di utilizzazione può venire limitato, in caso di contravvenzioni
+gravi o ripetute può venire revocato temporaneamente.
+
+5. Disposizioni finali
+Art. 14
+Abrogazione del diritto previgente
+1
+Il Regolamento di consultazione della Biblioteca cantonale dei Grigioni del 20 dicembre 19941) è abrogato.
+
+1)
+
+AGS 1994, 3256; AGS 1998, 4234 e AGS 2003, FUC 1886 e FUC 3958
 
 3
 
-3 Alle persone che non hanno residenza fissa nei Grigioni può essere richiesta una prestazione di garanzia.
+490.250
+Art. 15
+Entrata in vigore
+1
+La presente ordinanza entra in vigore il 1° giugno 2009.
 
 4
 
-4 I dati personali vengono salvati in un file comune del sistema bibliotecario e gestiti in comune dalle biblioteche
-
-affiliate. I dati restano ad uso interno.
-Art.
-
-4 5
-
-Art.
-
-5
-
-Comportamento
-
-1 In tutta la Biblioteca domina un'atmosfera tranquilla. Vige il divieto generale di fumare. Mangiare e bere è permesso
-
-unicamente nella Caffetteria.
-2 Il personale addetto alla Biblioteca è autorizzato ad ammonire gli utenti causanti disturbo e ad allontanarli.
-
-II.
-
-Consultazione e prestito di media
-
-Art.
-
-6 6
-
-Consultazione
-
-1 La tessera della Biblioteca dà diritto al prestito di media a domicilio o nei locali della Biblioteca destinati a tale scopo.
-2 Persone che hanno compiuto 20 anni pagano una tassa di prestito.
-3 I media disponibili nell’area di libero accesso della Biblioteca possono essere consultati gratuitamente senza tessera
-
-della Biblioteca.
-4 Utenti della Biblioteca che richiedono l’invio postale, si fanno carico delle spese di porto.
-
-Art.
-1
-
-7 7
-
-Termini, sollecito
-
-8 La durata del prestito è di quattro settimane per i media stampati e di due settimane per i media audiovisivi e le carte.
-
-2 Se i media prestati non vengono richiesti da altri utenti, il termine viene tacitamente prorogato a 12 rispettivamente 6
-
-settimane. L’utente può prorogare i suoi media al massimo fino a 36 settimane rispettivamente 18 settimane. Durante il
-periodo di proroga i media possono essere richiesti indietro in ogni momento.
-3
-
-9 Qualora i media non venissero ritornati entro il termine prescritto, l'utente viene dapprima avvisato, poi sollecitato. Per
-
-i solleciti viene riscossa una tassa d'ingiunzione per documento. Dopo il terzo sollecito all'utente è imposto il blocco fino
-al pagamento delle sue tasse.
-Art.
-
-8 10
-
-Tasse
-
-Vengono riscosse le seguenti tasse:
-–
-
-tessera della Biblioteca
-gratis/sostituzione fr. 10.–
-
-–
-
-tassa di prestito (a partire dai 20 anni)
-
-fr. 30.–/anno o fr. 11.–/giorno
-–
-
-avviso alla scadenza del termine di prestito: gratis
-
-–
-
-1° sollecito due settimane dopo la scadenza del termine di prestito
-fr. 10.–/documento
-
-–
-
-2° sollecito tre settimane dopo la scadenza del termine di prestito
-fr. 20.–/documento
-
-–
-
-3° sollecito quattro settimane dopo la scadenza del termine di prestito
-fr. 35.–/documento
-
-–
-
-fattura (raccomandata): fr. 35.– di tassa d’ingiunzione, più fr. 20.– di spese di elaborazione
-
-–
-
-perdita: spese per il riacquisto più fr. 40.– di spese di elaborazione
-
-–
-
-invio postale nel Cantone dei Grigioni
-forfettaria fr. 10.– per pacco e lettera
-
-–
-
-invio postale nel resto della Svizzera
-fr. 10.–/documento
-
-–
-
-prestito interbibliotecario in Svizzera
-fr. 10.–/documento
-
-–
-
-prestito interbibliotecario all’estero
-secondo il dispendio, almeno fr. 15.–
-
-–
-
-consultazione di Internet nella Biblioteca
-consultazione breve fino a 15 min. gratis/per ogni ulteriori 15 min. fr. 2.–
-
-–
-
-smarrimento della chiave della cassetta di sicurezza
-fr. 82.–
-
-–
-
-fotocopie
-fr. 0,20/per fotocopia A4 o A3
-
-–
-
-tessere per la fotocopiatrice
-fr. 10.–/60 fotocopie
-
-–
-
-fotocopie effettuate dal personale della Biblioteca
-fr. 8.– per 1-20 fotocopie dallo stesso volume, più fr. 5.– in caso di fatturazione
-
-–
-
-foto, microfilm, scanning ecc.
-secondo il dispendio
-
-Art.
-
-9
-
-Responsabilità
-
-L'utente è responsabile dell'utilizzazione scrupolosa e adeguata, della conservazione e restituzione dei media.
-Art.
-
-10
-
-Perdita/ danneggiamento
-
-I documenti danneggiati o andati persi vengono rimpiazzati a spese dell'utente, computando le spese di acquisizione e di
-elaborazione.
-Art.
-
-11 11
-
-Art.
-
-12
-
-Effettivi di valore
-
-I media più vecchi e non sostituibili nonché le opere di consultazione possono essere consultati solo in Biblioteca.
-Art.
-1
-
-13
-
-Prestiti interbibliotecari
-
-12 Nel prestito interbibliotecario, l’utente si assume i costi per i servizi particolari, in special modo le tasse riscosse da
-
-altre biblioteche come pure i costi per i moduli speciali.
-2 Fanno stato le condizioni di prestito della biblioteca che prende in prestito.
-
-III.
-
-Sala di lettura
-
-Art.
-
-14
-
-Sala di lettura
-
-La sala di lettura serve da una parte agli utenti, che intendono lavorare a scadenza differita e in tranquillità su un tema e
-d'altra parte agli utenti di pubblicazioni specializzate e di documenti di valore, che non possono essere prestati a
-domicilio.
-Art.
-
-15
-
-Posto di lavoro
-
-Gli utenti, che lavorano per lungo tempo nella sala di lettura, possono depositare il loro materiale negli appositi scaffali.
-La sera i posti di lavoro devono essere sgomberati.
-Art.
-
-16
-
-Tranquillità
-
-Onde permettere di lavorare in tutta tranquillità, nella sala di lettura non è permesso discutere. Vanno evitati i disturbi, ad
-esempio quelli creati dall'utilizzo di personal computer privati.
-IV.
-
-Diversi
-
-Art.
-
-17
-
-Copie
-
-Le copie da giornali e da libri di valore possono essere fatte solo dal personale della Biblioteca.
-Art.
-
-18 13
-
-Media audiovisivi
-
-Per l'ascolto di supporti audio come pure per la riproduzione di video sono a disposizione le apparecchiature al
-pianterreno.
-Art.
-
-19 14
-
-Art.
-
-20 15
-
-Ricorsi
-
-I ricorsi vanno indirizzati alla Direzione della Biblioteca.
-Art.
-
-21
+490.250
+
+Tabella modifiche - Secondo decisione
+Decisione
+19.05.2009
 
 Entrata in vigore
+01.06.2009
 
-Il presente regolamento di consultazione entra in vigore il 1o gennaio 1995 16 e sostituisce il regolamento di
-consultazione della Biblioteca cantonale del 12 luglio 1967 17 .
-Note finali
-1
+Elemento
+atto normativo
 
-Testo giusta DG del 1° apr. 2003
+Cambiamento
+prima versione
 
-2
-
-Testo giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
-
-3
-
-Testo giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
-
-4
-
-Introduzione giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
+Rimando AGS
+-
 
 5
 
-Abrogazione giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
+490.250
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
 
 6
 
-Testo giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
+Decisione
+19.05.2009
 
-7
+Entrata in vigore
+01.06.2009
 
-Testo giusta DG del 1° apr. 2003
+Cambiamento
+prima versione
 
-8
+Rimando AGS
+-
 
-Testo giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
+490.250-A1
 
-9
+Appendice 1: Tasse della Biblioteca cantonale
+(art. 11 Abs. 1)
+(stato 1° giugno 2009)
 
-Introduzione giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
+Per i servizi della Biblioteca cantonale vengono riscosse le seguenti tasse:
+1. Tassa di utilizzazione:
+a) Tassa di utilizzazione annuale (consegna della tessera della Biblioteca) fr. 30.–
+b) Tassa di utilizzazione mensile (consegna della tessera della Biblioteca) fr. 10.–
+2. Sostituzione della tessera della Biblioteca
+fr. 10.–
+3. Spese di spedizione
+a) Cantone dei Grigioni (forfait per pacco o lettera)
+fr. 10.–
+b) nel resto della Svizzera
+a seconda delle spese
+4. Solleciti (per media)
+a) 1° sollecito
+fr. 10.–
+b) 2° sollecito
+fr. 20.–
+c) 3° sollecito
+fr. 35.–
+d) fattura (in caso di 3° sollecito infruttuoso: tassa di sollecito fr. 35.00 più tassa
+amministrativa di fr. 20.00)
+fr. 55.–
+5. Sostituzione di media smarriti:
+spese di riacquisto del media da sostituire più fr. 40.00 di tassa amministrativa (gratis se acquistato personalmente)
+6. Prestito interbibliotecario:
+a) in Svizzera
+a seconda delle spese
+b) dall'estero
+a seconda delle spese
+7. Consultazione di internet nella Biblioteca:
+breve consultazione fino a un massimo di 15 minuti una volta al giorno
+gratuito
+(per utenti iscritti gratis senza limitazioni)
+8. Smarrimento della chiave dell'armadietto
+fr. 100.–
+9. Riproduzioni:
+a) fotocopie (pagina A4 o A3)
+fr. 0.20
+b) incarichi di fotocopiatura
+a seconda delle spese
+Per servizi particolari possono essere riscosse tasse a seconda dell'onere, in ragione
+delle aliquote per servizi dell'Amministrazione cantonale a favore di terzi.
 
-10
-
-Testo giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
-
-11
-
-Abrogazione giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
-
-12
-
-Testo giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
-
-13
-
-Testo giusta DG del 27 ott. 1998
-
-14
-
-Abrogazione giusta DG del 16 dic. 2003; entra in vigore il 1° gen. 2004
-
-15
-
-Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
-FUC 2006_5028; entrato in vigore il 1° gen. 2007
-
-16
-
-Pubblicato nel FUC del 13 gen. 1995; le modifiche giusta DG del 1° apr. 2003 entrano in vigore il 15 apr. 2003
-
-17
-
-AGS 1967, 409 e modifiche giusta indice alfabetico CSC
+1
