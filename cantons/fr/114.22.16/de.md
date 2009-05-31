@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20295/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/20296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "pdf"
 ---
@@ -76,8 +76,10 @@ für vorläufig aufgenommene Personen
 i) für den Ersatz eines Ausländerausweises
 65.–
 j) für die Adressänderung innerhalb des Wohnsitzkantons
-oder der Wohnsitzgemeinde und bei Grenzgängerinnen
-und Grenzgängern
+oder der Wohnsitzgemeinde, für die Adressänderung
+bei Grenzgängerinnen und Grenzgängern und für die
+Adressänderung im Zentralen
+Migrationsinformationssystem (ZEMIS)
 25.–
 k) für alle übrigen Änderungen eines Ausländerausweises
 65.–
@@ -104,7 +106,6 @@ b) Andere Gebühren
 1 Für die übrigen Verfügungen, Erklärungen und Leistungen des Amtes
 
 werden folgende Gebühren erhoben:
-
 Fr.
 
 2
@@ -138,8 +139,7 @@ g) für die Aufhebung der Wegweisungsverfügung
 h) für die vorgängige Bewilligung über Ausnahmen
 von den Zulassungsbedingungen
 60.– bis 120.–
-i) für die Erteilung eines Rückreisevisums
-45.–
+i) …
 j) für die Verlängerung der Gültigkeitsdauer eines Visums
 45.–
 k) für die Eintragung der An- und Abmeldung
