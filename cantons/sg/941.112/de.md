@@ -1,94 +1,203 @@
 ---
 jurisdiction: "SG"
 number: "941.112"
-title: "Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse"
+title: "Verordnung über die Schlichtungsbehörden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/80617/de"
+version: "2009-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.112/versions/535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16317"
-format: "pdf"
+format: "lexwork"
 ---
 
 941.112
 
-Verordnung
-über die Schlichtungsstellen für Miet- und Pachtverhältnisse
-vom 11. Februar 2003 1
-Die Regierung des Kantons St.Gallen
+Verordnung<br>über die Schlichtungsbehörden
+
+vom 14.11.2008 (Stand 01.06.2009)
+
+Das Kantonsgericht des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 98 Abs. 1 Bst. a des Gerichtsgesetzes vom 2. April 1987 2,
-in Ausführung von Art. 253 ff. des Obligationenrechtes vom 30. März 19113
-als Verordnung:
 
-Schlichtungsstelle
-a) Zusammensetzung
-Art. 1.
-1 Der Schlichtungsstelle gehören im Gerichtskreis St.Gallen an:
-a) die Präsidentin oder der Präsident und drei Stellvertretungen;
-b) vier Mieterinnen oder Mieter und vier Vermieterinnen oder Vermieter;
-c) eine Pächterin oder ein Pächter und eine Verpächterin oder ein Verpächter.
-2 Der Schlichtungsstelle gehören in den übrigen Gerichtskreisen an:
-1. die Präsidentin oder der Präsident und eine Stellvertretung;
-2. eine Mieterin oder ein Mieter und eine Vermieterin oder ein Vermieter
-sowie je eine Stellvertretung;
-3. eine Pächterin oder ein Pächter und eine Verpächterin oder ein Verpächter
-sowie je eine Stellvertretung.
-b) Wahl
-Art. 2.4
-1 Die Schlichtungsstelle wird vom neu gewählten Kreisgericht vor Beginn der
-Amtsdauer gewählt.
-2 Das Kreisgericht hört vor der Wahl der Fachleute 5 die entsprechenden
-Organisationen an.
-3 Das Kreisgericht teilt Wahl und Ersatzwahlen dem Kantonsgericht sowie
-dem Sicherheits- und Justizdepartement mit.
-c) ausserordentliche Stellvertretung
-Art. 3.
-1 Die Mitglieder der Schlichtungsstelle sind ausserordentliche
-Stellvertreterinnen und Stellvertreter in den benachbarten Gerichtskreisen.
-d) Amtssitz, Sekretariat
-Art. 4.6
-1 Die Schlichtungsstelle hat ihren Amtssitz in der politischen Gemeinde im
-Gerichtskreis, in der das Sekretariat geführt wird.
-2 Das Kreisgericht bezeichnet als Sekretariat in der Regel eine Dienststelle
-einer politischen Gemeinde. Es teilt den Beschluss dem Kantonsgericht sowie
-dem Sicherheits- und Justizdepartement mit.
-3 Der Kanton entrichtet für das Sekretariat eine angemessene Entschädigung.
-Bericht über die Geschäftstätigkeit
-Art. 5.7
-1
-Die Schlichtungsstelle erstattet dem Sicherheits- und Justizdepartement
-zuhanden des Eidgenössischen Volkswirtschaftsdepartementes halbjährlich
-Bericht über die Geschäftstätigkeit.
-Formulare
-Art. 6.8
-1
-Das Sicherheits- und Justizdepartement genehmigt Formulare zur Mitteilung
-von:
-a) Miet- und Pachtzinserhöhungen und anderen einseitigen
-Vertragsänderungen;
-b) Kündigungen.
-2
-Die Staatskanzlei gibt den politischen Gemeinden zuhanden der
-Vermieterinnen und Vermieter sowie der Verpächterinnen und Verpächter die
-Formulare zum Selbstkostenpreis ab.
-Aufhebung bisherigen Rechts
+in Ausführung von Art. 98 Abs. 2 Ziff. 2 des Gerichtsgesetzes vom 2. April 1987[^1]
 
-Art. 7.
-1 Die Verordnung über die Schlichtungsstellen für Miet- und
-Pachtverhältnisse vom 14. März 19889 wird aufgehoben.
-Vollzugsbeginn
-Art. 8.
-1
-Diese Verordnung wird ab 1. Juli 2003 angewendet.
+als Verordnung:[^2]
 
-1 nGS 38-58. In Vollzug ab 1. Juli 2003. Geändert durch Abschnitt II
-Ziff. 70 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101
-(sGS 141.3).
-2 sGS 941.1.
-3 SR 220.
-4 Geändert durch VI. Nachtrag zum GeschR.
-5 Art. 9 Abs. 1 GerG, sGS 941.1.
-6 Geändert durch VI. Nachtrag zum GeschR.
-7 Geändert durch VI. Nachtrag zum GeschR.
-8 Geändert durch VI. Nachtrag zum GeschR.
-9 nGS 26-68 (sGS 941.112).
+# (1.) 1. Allgemeine Bestimmungen
+
+###### Art. 1 Geltungsbereich
+
+<sup>1</sup> Dieser Erlass regelt die Organisation der Schlichtungsbehörden.
+
+<sup>2</sup> Schlichtungsbehörden sind:
+
+- a) das Vermittlungsamt;
+- b) die Schlichtungsstelle für Miet- und Pachtverhältnisse;
+- c) die Schlichtungsstelle für Arbeitsverhältnisse;
+- d) die Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz.[^3]
+
+###### Art. 2 Vermittlungskreise
+
+<sup>1</sup> Das Kreisgericht teilt den Gerichtskreis in höchstens vier Vermittlungskreise ein.
+
+###### Art. 3 Rechtsberatung
+
+<sup>1</sup> Die Schlichtungsstellen sind im Rahmen ihres Aufgabenbereichs auch Rechtsberatungsstellen.
+
+###### Art. 4 Berichterstattung
+
+<sup>1</sup> Vermittlungsämter und Schlichtungsstellen erstatten jährlich Bericht über die Geschäftstätigkeit.
+
+<sup>2</sup> Das Kantonsgericht erlässt Weisungen.
+
+###### Art. 5 Genehmigung von Formularen
+
+<sup>1</sup> Das Kantonsgericht genehmigt Formulare über die Mitteilung von:
+
+- a) Miet- und Pachtzinserhöhungen und anderen einseitigen Vertragsänderungen;
+- b) Kündigungen von Miet- und Pachtverhältnissen.
+
+# (2.) II. Zusammensetzung und Wahl
+
+###### Art. 6 Zusammensetzung a) Schlichtungsstelle für Miet- und Pachtverhältnisse
+
+<sup>1</sup> Im Gerichtskreis St.Gallen gehören der Schlichtungsstelle für Miet- und Pachtverhältnisse an:
+
+- a) die Präsidentin oder der Präsident;
+- b) drei Stellvertreterinnen oder Stellvertreter der Präsidentin oder des Präsidenten;
+- c) vier Mieterinnen oder Mieter sowie vier Vermieterinnen oder Vermieter;
+- d) zwei Pächterinnen oder Pächter sowie zwei Verpächterinnen oder Verpächter.
+
+<sup>2</sup> In den übrigen Gerichtskreisen gehören der Schlichtungsstelle für Miet- und Pachtverhältnisse an:
+
+- 1. die Präsidentin oder der Präsident;
+- 2. die Stellvertreterin oder der Stellvertreter der Präsidentin oder des Präsidenten;
+- 3. zwei Mieterinnen oder Mieter sowie zwei Vermieterinnen oder Vermieter;
+- 4. zwei Pächterinnen oder Pächter sowie zwei Verpächterinnen oder Verpächter.
+
+###### Art. 7 b) Schlichtungsstelle für Arbeitsverhältnisse
+
+<sup>1</sup> Im Gerichtskreis St.Gallen gehören der Schlichtungsstelle für Arbeitsverhältnisse an:
+
+- a) die Präsidentin oder der Präsident;
+- b) drei Stellvertreterinnen oder Stellvertreter der Präsidentin oder des Präsidenten;
+- c) sechs Arbeitgeberinnen oder Arbeitgeber sowie sechs Arbeitnehmerinnen oder Arbeitnehmer.
+
+<sup>2</sup> In den übrigen Gerichtskreisen gehören der Schlichtungsstelle für Arbeitsverhältnisse an:
+
+- 1. die Präsidentin oder der Präsident;
+- 2. die Stellvertreterin oder der Stellvertreter der Präsidentin oder des Präsidenten;
+- 3. vier Arbeitgeberinnen oder Arbeitgeber sowie vier Arbeitnehmerinnen oder Arbeitnehmer.
+
+###### Art. 8 c) Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz
+
+<sup>1</sup> Der Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz[^4] gehören in der nach Geschlechtern paritätischen Zusammensetzung an:
+
+- a) die Präsidentin oder der Präsident;
+- b) die Stellvertreterin oder der Stellvertreter der Präsidentin oder des Präsidenten;
+- c) zwei Arbeitgeberinnen oder Arbeitgeber sowie zwei Arbeitnehmerinnen oder Arbeitnehmer.
+
+###### Art. 9 Wahl a) Grundsätze
+
+<sup>1</sup> Als Vermittlerin oder Vermittler und als Stellvertreterin oder Stellvertreter der Vermittlerin oder des Vermittlers sowie als Mitglied einer Schlichtungsstelle ist wählbar, wer stimmfähig ist.
+
+<sup>2</sup> Die Vermittlerin oder der Vermittler und die Stellvertreterin oder der Stellvertreter der Vermittlerin oder des Vermittlers sowie die Mitglieder der Schlichtungsstelle für Miet- und Pachtverhältnisse und der Schlichtungsstelle für Arbeitsverhältnisse können ihr Amt nur ausüben, wenn sie im Gerichtskreis des örtlichen Zuständigkeitsbereichs wohnen.
+
+###### Art. 10 b) Zuständigkeit
+
+<sup>1</sup> Das Kreisgericht wählt:
+
+- a) die Vermittlerin oder den Vermittler;
+- b) die Stellvertreterin oder den Stellvertreter der Vermittlerin oder des Vermittlers;
+- c) die Mitglieder der Schlichtungsstelle für Miet- und Pachtverhältnisse;
+- d) die Mitglieder der Schlichtungsstelle für Arbeitsverhältnisse.
+
+<sup>2</sup> Das Kantonsgericht wählt die Mitglieder der Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz.
+
+###### Art. 11 c) Verfahren
+
+<sup>1</sup> Das Amt der Vermittlerin oder des Vermittlers und der Stellvertreterin oder des Stellvertreters der Vermittlerin oder des Vermittlers sowie die Mitgliedschaft in den Schlichtungsstellen werden öffentlich ausgeschrieben.
+
+<sup>2</sup> Kreisgerichte und Kantonsgericht hören vor der Wahl die sich im Aufgabenbereich der Schlichtungsstellen betätigenden Vereinigungen an.
+
+###### Art. 12 Unvereinbarkeit
+
+<sup>1</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber sind im Gerichtskreis, in dem sie das Amt ausüben, nicht gleichzeitig Vermittlerin oder Vermittler, Stellvertreterin oder Stellvertreter der Vermittlerin oder des Vermittlers oder Mitglied einer Schlichtungsstelle.
+
+###### Art. 13 Ausserordentliche Stellvertretung
+
+<sup>1</sup> Das Kreisgericht kann als ausserordentliche Stellvertretung einsetzen:
+
+- a) für Vermittlungsämter die Vermittlerin oder der Vermittler und die Stellvertreterin oder der Stellvertreter der Vermittlerin oder des Vermittlers eines benachbarten Gerichtskreises;
+- b) für Schlichtungsstellen für Miet- und Pachtverhältnisse sowie Schlichtungsstellen für Arbeitsverhältnisse die Mitglieder der entsprechenden Schlichtungsstelle eines benachbarten Gerichtskreises.
+
+<sup>2</sup> Das Kantonsgericht ordnet die ausserordentliche Stellvertretung für die Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz.
+
+###### Art. 14 Weiterbildung
+
+<sup>1</sup> Das Kantonsgericht sorgt für die Weiterbildung.
+
+# (3.) III. Entschädigungen
+
+###### Art. 15 Vermittlerin oder Vermittler
+
+<sup>1</sup> Die Vermittlerin oder der Vermittler und die Stellvertreterin oder der Stellvertreter der Vermittlerin oder des Vermittlers erhalten eine pauschale Fallentschädigung.
+
+<sup>2</sup> Vorbehalten bleiben:
+
+- a) die Ausrichtung einer zusätzlichen Jahrespauschale;
+- b) die Entschädigung im Rahmen einer festen Anstellung.
+
+###### Art. 16 Mitglieder der Schlichtungsstellen
+
+<sup>1</sup> Die Mitglieder der Schlichtungsstellen erhalten ein Taggeld.
+
+<sup>2</sup> Vorbehalten bleiben:
+
+- a) die Ausrichtung einer zusätzlichen Jahrespauschale;
+- b) die Entschädigung im Rahmen einer festen Anstellung.
+
+###### Art. 17 Festsetzung
+
+<sup>1</sup> Das Kantonsgericht legt die Entschädigungsansätze fest.
+
+# (4.) IV. Sekretariate
+
+###### Art. 18 Bezeichnung
+
+<sup>1</sup> Das Kreisgericht bezeichnet die Sekretariate der Vermittlungsämter sowie der Schlichtungsstelle für Miet- und Pachtverhältnisse und der Schlichtungsstelle für Arbeitsverhältnisse. Es kann Sekretariate zusammenlegen.
+
+<sup>2</sup> Die Sekretariate werden getrennt von jenen der Kreisgerichte geführt.
+
+<sup>3</sup> Das Kantonsgericht bezeichnet das Sekretariat der Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz.
+
+###### Art. 19 Kostentragung
+
+<sup>1</sup> Der Kanton trägt die Kosten für die Sekretariate der Vermittlungsämter und der Schlichtungsstellen.
+
+<sup>2</sup> Vorbehalten bleibt die Verpflichtung der politischen Gemeinden zur unentgeltlichen Überlassung von angemessenen Räumen für den Vermittlungsvorstand und für die Verhandlungen der Schlichtungsstellen.
+
+# (5.) V. Schlussbestimmung
+
+###### Art. 20 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Juni 2009 angewendet.
+
+nGS 44–91
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 44–91 | 14.11.2008 | 01.06.2009 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 14.11.2008 | 01.06.2009 | Erlass | Grunderlass | 44–91 |
+
+[^1]: sGS 941.1.
+[^2]: Im Amtsblatt veröffentlicht am 2. Juni 2009, ABl 2009, 1751 ff.; in Vollzug ab 1. Juni 2009.
+[^3]: BG über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995; SR 151.1.
+[^4]: BG über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995; SR 151.1.
