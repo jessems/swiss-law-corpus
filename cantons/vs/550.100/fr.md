@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/181960/fr"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/181963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -194,35 +194,30 @@ critères, les bases territoriales et les groupes sont dirigés par un sergent-m
 ou un sergent, respectivement par un inspecteur principal ou un inspecteur I.
 4
 Demeure réservé l'engagement des fonctionnaires administratifs et scientifiques de police à ces différents postes lorsque la nécessité en est établie.
-Art. 134
-Effectif
+Art. 134,8 Effectif
 1
-L'effectif maximal de la police cantonale est de 420 policiers. Demeure réservée une augmentation de l'effectif conforme aux normes de la Confédération lors de l'ouverture de nouveaux tronçons de la route nationale. L'effectif
-maximal peut, selon les besoins fluctuants, être momentanément augmenté par
-décision du Conseil d’Etat.
+L'effectif de la police cantonale est déterminé par le Conseil d’Etat. Il est au
+maximum de un policier pour 650 habitants.
 2
-La dotation, dans les limites de l'effectif maximal, intervient en fonction des
-disponibilités budgé taires.
+La dotation intervient en fonction des disponibilités budgétaires.
 3
 Ne sont pas comptabilisés dans l'effectif du corps:
 a) les fonctionnaires administratifs de police qui, par la nature de leurs fonctions, secondent de manière étroite et permanente les membres du corps
-dans l'accomplissement de leurs missions;
+dans l'accomplissement des missions ne requérant pas la formation de policier;
 b) le personnel civil qui assure l'intendance.
-4
-Selon les besoins, le Conseil d'Etat peut engager de nouveaux fonctionnaires
-administratifs de police.
-
-550.100
--5Art. 142
+Art. 142
 Délégation de compétence, voie de service, ordre de service
 1
 Sauf instruction contraire du commandant, chaque officier est investi d'une
 délégation générale de compétence pour toutes les affaires ordinaires dévolues
 à son service. Il peut déléguer, sous sa responsabilité, une partie de ses pouvoirs au lieutenant/adjudant, respectivement à l'inspecteur-chef.
-2
+
+550.100
+-52
+
 La voie de service est la règle.
-3
 Le commandant élabore le règlement de service et édicte les ordres de service nécessaires à la bonne marche du corps de police.
+3
 
 Chapitre 3: Recrutement, admission, avancement et mutation
 des policiers
@@ -262,14 +257,14 @@ Art. 172
 Formation continue
 La formation continue est assurée par la section formation et prévention. Le
 personnel désigné par le commandant est tenu de participer aux cours dispensés par cette section et à ceux qui pourraient être organisés par d'autres autorités ou institutions.
-
-550.100
--6Art. 182,6 Avancement
+Art. 182,6 Avancement
 1
 L'avancement des policiers relève de la compétence du Conseil d'Etat. Sa
 décision se fonde:
 a) sur la qualité de la prestation fournie dans la fonction occupée et
-b) sur le résultat d'examens établissant l'aptitude des postulants, et
+
+550.100
+-6b) sur le résultat d'examens établissant l'aptitude des postulants, et
 c) sur la base des années de service, soit en principe au plus tôt après:
 – trois ans pour le grade d'appointé ou d'inspecteur III;
 – neuf ans pour le grade de caporal ou d'inspecteur II;
@@ -318,14 +313,14 @@ inexactes.
 3
 Le matériel photographique, dactylographique ou autre recueilli sera détruit
 conformément à la loi concernant les dossiers de police judiciaire.
-
-550.100
--7Art. 23
+Art. 23
 Contrôle des véhicules et contenants
 S'il y a péril en la demeure, les policiers peuvent fouiller les véhicules et
 contenants susceptibles de renfermer des objets de provenance délictueuse
 ainsi que des objets ayant servi ou devant servir à commettre des infractions.
-Art. 242
+
+550.100
+-7Art. 242
 Fouille des personnes
 1
 Les policiers peuvent fouiller, pour des raisons de sécurité, les personnes qui:
@@ -371,16 +366,14 @@ c) l'informe de son droit de requérir du juge civil une mesure de protection au
 sens des articles 28b et suivants du code civil suisse dans un délai n'exc édant pas la durée de validité de l'expulsion;
 d) communique, dans les 24 heures, un double de sa décision au juge civil
 compétent pour la mesure de protection.
-
-550.100
--87
-
-Art. 25b b) exécution de la décision d'expulsion
+Art. 25b7 b) exécution de la décision d'expulsion
 1
 Sous la surveillance d'un agent de la police, l'auteur de l'atteinte peut emporter les objets dont il a absolument besoin.
 2
 Il doit déposer toutes les clés donnant accès au logement auprès de l'agent de
-la police.
+
+550.100
+-8la police.
 3
 Il doit fournir une adresse à laquelle des notifications peuvent lui être adressées.
 4
@@ -427,13 +420,12 @@ Domicile
 Sauf circonstance exceptionnelle, les membres de la police cantonale doivent
 être domiciliés à un endroit leur permettant de se rendre à leur lieu habituel de
 travail dans un délai fixé par le commandant selon les impératifs de la fonction.
-
-550.100
--92
-
+2
 Pour les besoins du service, ils peuvent être tenus d'occuper les logements de
 service.
-Art. 30
+
+550.100
+-9Art. 30
 Durée du travail, congés et vacances
 1
 Les membres de la police cantonale sont tenus d'effectuer les heures de service supplémentaires que requiert la bonne marche du service.
@@ -480,12 +472,12 @@ octobre 1966, de la loi sur les affiches-réclame (texte inséré dans le règle
 4. L'article 18 du règlement d'exécution du 21 avril 1954 de la loi sur le
 timbre du 14 novembre 1953 (texte inséré dans le règlement d'exécution
 mentionné).
-
-550.100
-- 10 5. L'article 27 du règlement d'exécution du 3 mai 1937 de la loi du 11 novembre 1926 concernant l'exécution de la loi fédérale du 8 juin 1923 sur
+5. L'article 27 du règlement d'exécution du 3 mai 1937 de la loi du 11 novembre 1926 concernant l'exécution de la loi fédérale du 8 juin 1923 sur
 les loteries et les paris professionnels (texte inséré dans le règlement
 d'exécution mentionné).
-6. Sans objet par l'approbation de la loi sur les représentations cinématographiques et autres spectacles analogues.
+
+550.100
+- 10 6. Sans objet par l'approbation de la loi sur les représentations cinématographiques et autres spectacles analogues.
 7. Sans objet par l'abrogation de la loi sur les contraventions de la police.
 8. L'article 6, alinéa 1, de l'arrêté, du 3 avril 1936 concernant la protection
 des plantes sauvages (texte inséré dans l'arrêté mentionné).
@@ -535,7 +527,9 @@ modification du 16 février 2006: n.t.: art. 18
 7
 modification du 14 mars 2007: n.: art. 25a, 25b,
 25c
-a.: abrogé; n.: nouveau; n.t.: nouvelle t eneur
+8
+modification du 16 décembre 2008: n.t.: art. 13
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
 
@@ -557,13 +551,15 @@ RO/VS 1996, 213
 RO/VS 1996, 217
 RO/VS 2001, 163
 RO/VS 2005, 143
-BO No 17/2006
+RO/VS 2006, 101
 
 1.1.1997
 1.1.2002
 1.1.2005
 1.1.2006
 
-BO No 28/2007
+RO/VS 2007, 211
+BO No 20/2008
 
 1.7.2007
+1.6.2007
