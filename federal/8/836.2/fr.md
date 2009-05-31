@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam)"
 short: "LAFam"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales∗
 836.2
 
 (Loi sur les allocations familiales, LAFam)
-du 24 mars 2006 (Etat le 1er janvier 2009)
+du 24 mars 2006 (Etat le 1er juin 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 116, al. 2 et 4, de la Constitution1,
@@ -387,9 +387,8 @@ Compétences des cantons
 les et en transfèrent la gestion à la caisse cantonale de compensation AVS.
 2 Les caisses de compensation pour allocations familiales sont soumises à la surveil-
 
-lance des cantons. Sous réserve et en complément de la présente loi, en tenant
-compte également des structures organisationnelles et de la procédure régissant
-l’AVS, les cantons édictent les dispositions nécessaires. Ils règlent en particulier:
+lance des cantons. Sous réserve et en complément de la présente loi, en tenant compte également des structures organisationnelles et de la procédure régissant l’AVS, les
+cantons édictent les dispositions nécessaires. Ils règlent en particulier:
 a.
 
 la création obligatoire d’une caisse cantonale de compensation;
@@ -528,23 +527,23 @@ Chapitre 5
 Relation avec le droit européen
 
 Art. 24
-1 S’appliquent aux personnes visées à l’art. 2 du Règlement no 1408/7115 en ce qui
-concerne les prestations prévues à l’art. 4 de ce règlement tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+1 Sont
 
-a.
-
-l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+également applicables aux personnes visées à l’art. 2 du Règlement
+no 1408/7115 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+tant qu’elles sont comprises dans le champ d’application matériel de la présente
+loi:16
+a.17 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)16
-dans la version du protocole du 26 octobre 2004 relatif à l’extension de
-l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE17, son annexe II et les règlements nos 1408/71 et 574/7218 dans leur
-version adaptée;
-
+circulation des personnes (accord sur la libre circulation des personnes)18
+dans la version des protocoles du 26 octobre 200419 et du 27 mai 200820
+relatifs à l’extension de l’accord sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/7221 dans leur version adaptée;
 b.
 
 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange19 dans la version de l’accord du 21 juin 2001 amendant la
+libre-échange22 dans la version de l’accord du 21 juin 2001 amendant la
 convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 
@@ -552,6 +551,47 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
+
+15
+
+16
+
+17
+
+18
+19
+20
+21
+
+22
+
+8
+
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
+Nouvelle teneur selon l’art. 3 ch. 10 de l’AF du 13 juin 2008 (reconduction et extension
+de l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
+Nouvelle teneur selon l’art. 3 ch. 10 de l’AF du 13 juin 2008 (reconduction et extension
+de l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
+RS 0.142.112.681
+RO 2006 995
+RS 0.142.112.681.1
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
+Convention AELE révisée.
+RS 0.632.31
+
+836.2
+
+Loi fédérale
 
 Chapitre 6
 
@@ -561,48 +601,14 @@ Art. 25
 
 Application de la législation sur l’AVS
 
-Sont applicables les dispositions de la législation sur l’AVS, y compris les dérogations à la LPGA20, concernant:
-
-15
-
-16
-17
-18
-
-19
-20
-21
-
-8
-
+Sont applicables les dispositions de la législation sur l’AVS, y compris les dérogations à la LPGA23, concernant:
 a.
 
-le traitement de données personnelles (art. 49a LAVS21);
+le traitement de données personnelles (art. 49a LAVS24);
 
 b.
 
 la communication de données (art. 50a LAVS);
-
-Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’Accord sur la libre circulation des personnes
-(RS 0.831.109.268.1), et la Convention AELE révisée (RS 0.632.31).
-RS 0.142.112.681
-RO 2006 995
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
-d’application du Règlement (CEE) no 1408/71 relatif à l’application des régimes de
-sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de
-leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11), et la
-Convention AELE révisée (RS 0.632.31).
-RS 0.632.31
-RS 830.1
-RS 831.10
-
-836.2
-
-Loi fédérale
 
 c.
 
@@ -639,7 +645,7 @@ Dispositions d’exécution
 nécessaires pour garantir une application uniforme.
 2 Pour assumer le rôle d’autorité de surveillance qui lui est conféré par l’art. 76
 
-LPGA22, il peut charger l’Office fédéral des assurances sociales de donner des
+LPGA25, il peut charger l’Office fédéral des assurances sociales de donner des
 directives aux services chargés de l’exécution de la présente loi et d’établir des
 statistiques harmonisées.
 Art. 28
@@ -653,18 +659,14 @@ Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur, sous réserve de l’al. 3.
-3 Les art. 17 et 26 entrent en vigueur, en l’absence de référendum, le premier jour du
 
-deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
-premier jour du quatrième mois qui suit son acceptation par le peuple.
-Date de l’entrée en vigueur23: 1er janvier 2009
-Art. 17 et 26, al. 3: 1er mars 2007
-
-22
 23
+24
+25
 
 RS 830.1
-ACF du 31 oct. 2007 (RO 2008 140)
+RS 831.10
+RS 830.1
 
 9
 
@@ -672,18 +674,35 @@ ACF du 31 oct. 2007 (RO 2008 140)
 
 Allocations familiales
 
+3 Les art. 17 et 26 entrent en vigueur, en l’absence de référendum, le premier jour du
+
+deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
+premier jour du quatrième mois qui suit son acceptation par le peuple.
+Date de l’entrée en vigueur26: 1er janvier 2009
+Art. 17 et 26, al. 3: 1er mars 2007
+
+26
+
+10
+
+ACF du 31 oct. 2007 (RO 2008 140)
+
+836.2
+
+Loi fédérale
+
 Annexe
 (art. 28)
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi du 24 mars 2000 sur le personnel de la Confédération24
+1. Loi du 24 mars 2000 sur le personnel de la Confédération27
 Art. 31, al. 1
 …
 
 2. Loi fédérale du 20 juin 1952 sur les allocations familiales
-dans l’agriculture25
+dans l’agriculture28
 Art. 1a, al. 3
 …
 Art. 2, titre et al. 1, 3 et 4
@@ -699,17 +718,17 @@ Art. 7
 Art. 9
 …
 
-24
-25
-
-10
+27
+28
 
 RS 172.220.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 836.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-Loi fédérale
+11
 
 836.2
+
+Allocations familiales
 
 Art. 10, titre et al. 2 et 3
 …
@@ -720,18 +739,12 @@ Art. 24
 Art. 25, titre et al. 1
 …
 
-3. Loi du 25 juin 1982 sur l’assurance-chômage26
+3. Loi du 25 juin 1982 sur l’assurance-chômage29
 Art. 22, al. 1
 …
 
-26
-
-RS 837. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-11
-
-836.2
+29
 
 12
 
-Allocations familiales
+RS 837. La modification mentionnée ci-dessous est insérée dans ladite loi.
