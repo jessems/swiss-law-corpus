@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Verordnung des EDI vom 16. Mai 2007 über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung)"
 lang: "de"
-version: "2008-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20080615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20080615-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Artenschutz-Übereinkommens
 453.1
 
 (Artenschutz-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 15. Juni 2008)
+vom 16. Mai 2007 (Stand am 1. Juni 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 1 Absatz 2, 8 Absatz 2 Buchstabe b und 30 Absatz 1
@@ -167,6 +167,7 @@ ex 0106.3910–3990
 ex 0106.9000
 
 ex 0301.1000
+ex 0301.9200
 ex 0301.9910
 ex 0301.9980
 ex 9508.1000/9000
@@ -191,6 +192,7 @@ die wirbellosen Tierarten aus den CITES-Anhängen
 (z.B. Kaiserskorpion, gewisse Vogelspinnen)
 Blindbarbe (Caecobarbus geertsi), Knochenzüngler
 (Osteoglossidae), Napoleonfisch (Cheilinus undulatus)
+Europäischer Aal (Anguilla anguilla)
 alle Störarten (Acipenseriformes) sowie Arapaima gigas
 Napoleonfisch (Cheilinus undulatus), Riesenhai
 (Cetorhinus maximus), Sägefisch (Pristidae spp), Walhai
@@ -208,12 +210,11 @@ von Sirenen und Seekühen (Sirenia)
 Fleisch von Reptilien
 ex 0208.9090; 0210.9990
 Fleisch von CITES-Arten
-
 5
 6
 
-Bereinigt gemäss Ziff. II der V des EFD vom 2. Juni 2008, in Kraft seit 15. Juni 2008
-(AS 2008 2433).
+Bereinigt gemäss Ziff. II der V des EFD vom 2. Juni 2008 (AS 2008 2433) und Ziff. I der
+V des EVD vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 1831).
 SR 0.453
 
 3
@@ -230,20 +231,26 @@ ex 0302.6500; 0303.7500
 
 Fleisch von: Riesenhai (Cetorhinus maximus), Walhai
 (Rhincodon typus), Weissem Hai (Carcharodon carcharias)
+Fleisch vom Europäischen Aal (Anguilla anguilla)
 Fleisch von: allen Störarten (Acipenseriformes) und
 Arapaima gigas
+Fleisch von: Napoleonfisch (Cheilinus undulatus) und Sägefisch (Pristidae spp.)
+Fleisch von: allen Störarten (Acipenseriformes), Arapaima
+gigas und Europäischem Aal (Anguilla anguilla)
 
-ex 0302.6910; 0303.7910;
-0304.1920; 0304.2920;
+ex 0302.6600; 0303.7600
+ex 0302.6910; 0303.7910
+ex 0302.6980; 0303.7980
+ex 0304.1920; 0304.2920;
 0305.3010; 0305.4910;
 0305.5910; 0305.6910
-ex 0302.6980; 0303.7980
 ex 0304.1990; 0304.2990;
 0305.3090; 0305.4990;
 0305.5990; 0305.6990
 ex 0304.9990
 
 ex 0307.9100/9900
+
 ex 0407.0090
 ex 1602.9089
 ex 1604.3000
@@ -251,16 +258,16 @@ ex 1605.9000
 ex 2104.1000
 ex 3304.3000; 3304.9900
 
-Fleisch von: Napoleonfisch (Cheilinus undulatus) und Sägefisch (Pristidae spp.)
 Fleisch von: Napoleonfisch (Cheilinus undulatus), Riesenhai
 (Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
 (Rhincodon typus) und Weissem Hai (Carcharodon carcharias)
 Fleisch von: allen Störarten (Acipenseriformes), Arapaima
-gigas , Napoleonfisch (Cheilinus undulatus), Riesenhai
-(Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
-(Rhincodon typus) und Weissem Hai (Carcharodon carcharias)
+gigas, Europäischem Aal (Anguilla anguilla), Napoleonfisch
+(Cheilinus undulatus), Riesenhai (Cetorhinus maximus), Sägefisch (Pristidae ssp.), Walhai (Rhincodon typus) und Weissem
+Hai (Carcharodon carcharias)
 Fechterschnecken (Queen conch, Strombus gigas), Mördermuscheln (Tridacnidae); Blaue Korallen, Schwarze Korallen,
-Steinkorallen und verschiedene andere Korallenarten
+Steinkorallen, Rote Korallen (Corallium elatius, C. japonicum,
+C. konjoi, C. secundum) und verschiedene andere Korallenarten
 Eier von Wildvögeln
 Fleischkonserven von Fechterschnecken (Queen conch,
 Strombus gigas) und Krokodilen (Crocodylia spp.)
@@ -281,8 +288,9 @@ Abfälle davon
 ex 0507.9000
 Schildpatt, roh oder einfach bearbeitet, ausgenommen Schildpattabfälle; Hörner, Geweihe und Schnäbel
 ex 0508.0099
-Blaue Korallen, Schwarze Korallen, Steinkorallen und
-verschiedene andere Korallenarten
+Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote
+Korallen (Corallium elatius, C. japonicum, C. konjoi,
+C. secundum) und verschiedene andere Korallenarten
 ex 0510.0000
 graue Ambra, Zibet, Moschus, Bärengalle, Schlangengiftdrüsen
 von Brillenschlangen (Naja naja)
@@ -293,13 +301,6 @@ ex 1504.3010–3099
 Fette und Öle von Walen
 ex 1521.9010–9020
 Walrat (Spermaceti)
-ex 3001.9000
-Schlangengift von CITES-Arten (z.B. von Brillenschlange Naja
-naja)
-ex 3001.2000
-Gewebeproben von CITES-Arten
-ex 3002.1000; 3002.9000
-Blut und Blutbestandteile von CITES-Arten
 
 4
 
@@ -311,14 +312,21 @@ Zolltarifnummer
 
 Warenbezeichnung
 
-ex 3304.3000; 3304.9900
+ex 3001.9000
 
+Schlangengift von CITES-Arten (z.B. von Brillenschlange Naja
+naja)
+Gewebeproben von CITES-Arten
+Blut und Blutbestandteile von CITES-Arten
 Kaviarextrakt von allen Störarten (Acipenseriformes)
 enthaltende Produkte
 rohe Felle, Häute und Leder von Wildrindern (Bovinae) und
 Wildpferden (Equidae)
 Pekarileder und -häute
 
+ex 3001.2000
+ex 3002.1000; 3002.9000
+ex 3304.3000; 3304.9900
 ex 4101; 4104
 ex 4103.3000;
 4106.3100–3200;
@@ -438,8 +446,9 @@ oder in Verbindung mit Elfenbein oder Reptilleder
 Vogelbälge und andere Vogelteile, ausgenommen von Hausgeflügel und afrikanischen Straussen
 Perlen aus der Fechterschnecke (Queen conch, Strombus gigas)
 Bijouterie und Juwelierwaren sowie Teile davon in Verbindung
-mit Blauen Korallen, Schwarzen Korallen, Steinkorallen und
-sowie verschiedenen anderen Korallenarten
+mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten
+Korallen (Corallium elatius, C. japonicum, C. konjoi,
+C. secundum) sowie verschiedenen anderen Korallenarten
 Besteck und Messerschmiedewaren in Verbindung mit Elfenbein oder Schildpatt
 Fassungen für Brillen oder für ähnliche Waren und Teile davon
 aus oder in Verbindung mit Schildpatt
@@ -447,8 +456,9 @@ Brillen und ähnliche Waren aus oder in Verbindung mit Schildpatt
 Uhrmacherwaren in Verbindung mit Schildpatt, Elfenbein,
 Reptilienleder
 Uhrenarmbänder in Verbindung mit Blauen Korallen,
-Schwarzen Korallen, Steinkorallen sowie verschiedenen
-anderen Korallenarten
+Schwarzen Korallen, Steinkorallen, Roten Korallen (Corallium
+elatius, C. japonicum, C. konjoi, C. secundum) sowie
+verschiedenen anderen Korallenarten
 
 Artenschutz-Kontrollverordnung
 
@@ -462,7 +472,9 @@ ex 9113.9000
 
 Uhrenarmbänder in Verbindung mit Elefanten-, Pekari-,
 Vogel-, Reptil- oder Lurchenleder, Blauen Korallen, Schwarzen
-Korallen, Steinkorallen sowie verschiedenen anderen Korallenarten
+Korallen, Steinkorallen, Roten Korallen (Corallium elatius,
+C. japonicum, C. konjoi, C. secundum) sowie verschiedenen
+anderen Korallenarten
 Klaviaturen aus oder in Verbindung mit Elfenbein
 Klangkörper gefertigt aus Gürteltier (Armadillo) oder Schildkrötenpanzer
 Klaviaturen aus oder in Verbindung mit Elfenbein
@@ -486,6 +498,7 @@ ex 9504.2000
 ex 9504.9000
 9601.1000
 ex 9601.9090
+
 ex
 ex
 ex
@@ -502,9 +515,10 @@ Sitzmöbel in Verbindung mit Häuten oder Fellen von CITESArten (z.B. Zebra)
 Billards und -zubehör aus oder in Verbindung mit Elfenbein
 Spielbretter und -figuren aus oder in Verbindung mit Elfenbein
 Elfenbein, bearbeitet
-echtes Walfischbein, Schildpatt; Blaue Korallen, Schwarze
-Korallen und Steinkorallen sowie verschiedene anderen
-Korallenarten, bearbeitet, und Waren aus diesen Stoffen
+echtes Walfischbein, Schildpatt, Blaue Korallen, Schwarze
+Korallen und Steinkorallen, Rote Korallen (Corallium elatius,
+C. japonicum, C. konjoi, C. secundum) sowie verschiedene
+andere Korallenarten, bearbeitet, und Waren aus diesen Stoffen
 9605.0000
 Etuis aus oder in Verbindung mit Elefanten-, Pekari-, Vogel-,
 Reptil- oder Lurchenleder
@@ -633,7 +647,8 @@ Indische Narde (Nardostachys grandiflora), Königin der Nacht
 striata, Dendrobium spp., Gastrodia elata; ausgenommen
 Früchte von Vanilla spp.), Peyote (Lophophora williamsii),
 Picorhiza kurrooa, Rotsandelholzbaum oder Padouk oder
-Kaliaturholzbaum (Pterocarpus santalinus), San Pedro (Trichocereus =
+Kaliaturholzbaum (Pterocarpus santalinus), San Pedro
+(Trichocereus =
 Echinopsis pachanoi), Schlangenholz (Rauvolfia serpentina),
 Schneeglöckchen (Galanthus spp.), Vegetabilisches Lamm
 (Cibotium barometz), Venus-Fliegenfalle (Dionaea muscipula),
@@ -674,8 +689,8 @@ Natur- und Heimatschutz
 Warenbezeichnung
 
 Riechstoffe, Körperpflege- und Schönheitsmittel
-ex 3301.2980
 Agaröl (Aquilaria spp. und Gyrinops spp.)
+ex 3301.2980
 3302.1000–9000
 3307.4100–4900
 d. Holz und Holzwaren
@@ -754,9 +769,10 @@ pterocarpa), Guajakholz oder Lignum-Vitae oder Pockholz
 oder Palo Santo (Guaiacum spp., Bulnesia sarmientoi), Macacauba
 (Platymiscium pleiostachyum), Palisander (diverse): Cocobolo
 oder Black bzw. Nicaraguan Rosewood oder palissandre
-cocobolo (Dalbergia retusa mit Ursprung Guatemala), Honduras-Palisander oder Honduras Rosewood oder palissandre du
-Honduras (Dalbergia stevensonii mit Ursprung Guatemala),
-Piquia (Caryocar costaricense)
+cocobolo (Dalbergia retusa mit Ursprung Guatemala),
+Honduras-Palisander oder Honduras Rosewood oder
+palissandre du Honduras (Dalbergia stevensonii mit Ursprung
+Guatemala), Piquia (Caryocar costaricense)
 Ährenblütiger Scheinjudasbaum (Tetracentron sinense),
 Fernambuk- oder Pernambuco-Holz oder pau-Brasil oder
 Brazilwood (Caesalpinia echinata), Taungme-Baum (Magnolia
@@ -834,10 +850,11 @@ Lignum-Vitae oder Pockholz oder Palo Santo (Guaiacum spp.,
 Bulnesia sarmientoi), Macacauba
 (Platymiscium pleiostachyum), Palisander (diverse): Cocobolo
 oder Black bzw. Nicaraguan Rosewood oder palissandre
-cocobolo (Dalbergia retusa mit Ursprung Guatemala), Honduras-Palisander oder Honduras Rosewood oder palissandre du
-Honduras (Dalbergia stevensonii mit Ursprung Guatemala),
-Piquia (Caryocar costaricense), Taungme-Baum (Magnolia
-liliifera var. obovata)
+cocobolo (Dalbergia retusa mit Ursprung Guatemala),
+Honduras-Palisander oder Honduras Rosewood oder
+palissandre du Honduras (Dalbergia stevensonii mit Ursprung
+Guatemala), Piquia (Caryocar costaricense), Taungme-Baum
+(Magnolia liliifera var. obovata)
 Holz profiliert, einschliesslich Parkettfriese
 ex 4409.1000
 Araukarie oder Andentanne (Araucaria araucana), Asiatische
