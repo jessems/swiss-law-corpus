@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/85649/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/85651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Rückwirkung
 
 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
 
-2/2006
+2/2009
 
 1
 
@@ -103,7 +103,7 @@ werden, als es der besondere Zweck des Abhängigkeitsverhältnisses erfordert.
 § 9
 Die Grundrechte gelten sinngemäss auch unter Privaten.
 
-2/2006
+2/2009
 
 Kantonsverfassung
 
@@ -147,7 +147,7 @@ gebunden.
 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine
 Organe verursacht wird.
 
-2/2006
+2/2009
 
 Rechtsschutz
 
@@ -212,7 +212,7 @@ gemäss G vom 7. März 1991; gewährleistet durch BB am
 
 4
 
-2/2006
+2/2009
 
 Kantonsverfassung
 
@@ -255,7 +255,7 @@ unterbreiten.
 Entscheidet sich das Volk für die Abberufung, finden innert drei
 Monaten Neuwahlen statt.
 
-2/2006
+2/2009
 
 101
 
@@ -324,7 +324,7 @@ unterbreiten.
 Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die
 Bundesversammlung ausgeübt werden.
 
-2/2006
+2/2009
 
 101
 
@@ -344,50 +344,58 @@ nicht dem Grossen Rat angehören.
 Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dürfen nicht dem Regierungsrat angehören.
 4
 Weitere Unvereinbarkeiten regelt das Gesetz.
-§ 30
+§ 30 2)
 1
-Dem Grossen Rat dürfen Verwandte in gerader Linie und Ehegatten
-nicht gleichzeitig angehören.
+Der gleichen Behörde dürfen nicht gleichzeitig angehören:
+1. Ehegatten;
+2. Eltern und Kinder sowie ihre Ehegatten;
+3. Geschwister und ihre Ehegatten.
 2
-Den übrigen Behörden dürfen ausserdem Verwandte und Verschwägerte
-bis zum zweiten Grad der Seitenlinie nicht gleichzeitig angehören.
+Personen in eingetragener Partnerschaft sowie Personen in faktischer
+Lebensgemeinschaft sind den Ehegatten gleichgestellt.
+3
+Der Verwandtenausschluss gilt nicht für den Grossen Rat und die
+Gemeindeparlamente.
+4
+Weitere Ausnahmen vom Verwandtenausschluss regelt das Gesetz.
 § 31
 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in
 einer Angelegenheit ein unmittelbares oder ein erhebliches mittelbares
 Interesse haben.
-§ 32 2)
-Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder
-vom Grossen Rat gewählt werden oder für die das Gesetz die Wahl auf
-Amtsdauer vorsieht, beträgt vier Jahre.
 
 Unvereinbarkeit
 
-Verwandtschaft
+Verwandtenausschluss
 
 Ausstand
-
-Amtsdauer
 
 1) Fassung
 
 gemäss G vom 9. Juni 1999; gewährleistet durch BB am
 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
-2) Fassung gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
-23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
+2) Fassung gemäss G vom 13. August 2008, in Kraft gesetzt auf den 1. Juni 2009.
 
-2/2006
+2/2009
 
 7
 
 101
 
+Kantonsverfassung
+
+Amtsdauer
+
+§ 32 1)
+Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder
+vom Grossen Rat gewählt werden oder für die das Gesetz die Wahl auf
+Amtsdauer vorsieht, beträgt vier Jahre.
+
 Hauptort,
 Tagungsort,
 Sitz
 
-Kantonsverfassung
-
 § 33
+1
 Der Hauptort des Kantons ist Frauenfeld.
 2
 Der Grosse Rat tagt im Sommer in Frauenfeld, im Winter in Weinfelden.
@@ -395,7 +403,6 @@ Der Grosse Rat tagt im Sommer in Frauenfeld, im Winter in Weinfelden.
 Der Regierungsrat hat seinen Sitz in Frauenfeld.
 4
 Der Sitz der kantonalen Gerichte wird durch das Gesetz bestimmt.
-1
 
 B. Grosser Rat
 Mitglieder,
@@ -404,10 +411,6 @@ Stellung
 Öffentlichkeit
 
 Rechtssetzung
-
-Aufsicht
-
-8
 
 § 34
 1
@@ -432,19 +435,26 @@ Regierungsrat zuständig ist. Staatsverträge und Konkordate sind in ihrer
 Wirkung Gesetzen gleichgestellt.
 3
 Er kann Verordnungen erlassen, soweit ihn die Verfassung dazu ermächtigt.
+
+1) Fassung
+
+gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
+23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
+
+8
+
+2/2009
+
+101
+
+Kantonsverfassung
+
 § 37
 1
 Der Grosse Rat übt die oberste Aufsicht im Kanton aus.
 2
 Er genehmigt jährlich die Rechenschaftsberichte des Regierungsrates
 und der kantonalen Gerichte sowie die Geschäftsberichte der selbständigen kantonalen Anstalten.
-
-2/2006
-
-101
-
-Kantonsverfassung
-
 § 38
 1
 Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den
@@ -481,6 +491,8 @@ Er übt das Begnadigungsrecht aus.
 7
 Das Gesetz kann ihm weitere Befugnisse übertragen.
 
+Aufsicht
+
 Wahlen
 
 Finanzbefugnisse
@@ -488,20 +500,12 @@ Finanzbefugnisse
 Weitere
 Befugnisse
 
-C. Regierungsrat
-§ 41
-1
-Der Regierungsrat besteht aus fünf Mitgliedern.
-
-Mitglieder,
-Kollegialprinzip
-
 1) Fassung
 
 gemäss G vom 9. Juni 1999; gewährleistet durch BB am
 27. September 2000, in Kraft gesetzt auf den 1. November 2000.
 
-2/2006
+2/2009
 
 9
 
@@ -509,10 +513,9 @@ gemäss G vom 9. Juni 1999; gewährleistet durch BB am
 
 Kantonsverfassung
 
-2
-Er handelt als Kollegialbehörde. Seine Beschlüsse bedürfen der Mitwirkung von mindestens drei Mitgliedern.
-3
-Nur ein Mitglied darf der Bundesversammlung angehören.
+C. Regierungsrat
+Mitglieder,
+Kollegialprinzip
 
 Verhältnis zum
 Grossen Rat
@@ -525,6 +528,13 @@ Finanzbefugnisse
 
 10
 
+§ 41
+1
+Der Regierungsrat besteht aus fünf Mitgliedern.
+2
+Er handelt als Kollegialbehörde. Seine Beschlüsse bedürfen der Mitwirkung von mindestens drei Mitgliedern.
+3
+Nur ein Mitglied darf der Bundesversammlung angehören.
 § 42
 1
 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des
@@ -560,6 +570,13 @@ Spätestens nach einem Jahr treten sie ausser Kraft.
 § 45
 1
 Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
+
+2/2009
+
+101
+
+Kantonsverfassung
+
 2
 Er beschliesst über die Aufnahme von Krediten oder Darlehen und über
 Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis
@@ -567,12 +584,6 @@ zu 500 000 Franken.
 3
 Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken
 und über neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
-
-2/2006
-
-101
-
-Kantonsverfassung
 
 § 46
 1
@@ -606,13 +617,6 @@ Die Weiterübertragung ist unzulässig.
 § 49 1)
 Der Regierungsrat regelt das Dienstverhältnis des Staatspersonals und der
 Lehrkräfte, soweit die Verfassung nichts anderes vorsieht.
-§ 50
-Durch Gesetz, Verordnung oder durch Beschluss des Regierungsrates
-können Kommissionen eingesetzt werden, die den Regierungsrat oder
-einzelne Departemente in besonderen Fragen beraten.
-2
-Diese Kommissionen haben keine Entscheidungsbefugnisse.
-1
 
 Vertretung,
 Leitung,
@@ -625,22 +629,29 @@ Vollzugsdelegation
 
 Personal
 
-Kommissionen
-
 1) Fassung
 
 gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2006
+2/2009
 
 11
 
 101
 
+Kommissionen
+
 Kantonsverfassung
 
+§ 50
+Durch Gesetz, Verordnung oder durch Beschluss des Regierungsrates
+können Kommissionen eingesetzt werden, die den Regierungsrat oder
+einzelne Departemente in besonderen Fragen beraten.
+2
+Diese Kommissionen haben keine Entscheidungsbefugnisse.
 1)3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden.
+1
 
 D. Richterliche Behörden
 Unabhängigkeit
@@ -670,12 +681,6 @@ Das Gesetz kann besondere Gerichte vorsehen und die Schiedsgerichtsbarkeit anerk
 2. die Bezirksgerichte und die Bezirksgerichtlichen Kommissionen;
 3. die Jugendanwaltschaft;
 4. die Bezirksämter.
-2
-Die Strafverfolgung üben aus:
-1. die Anklagekammer;
-2. die Staatsanwaltschaft;
-3. die Jugendanwaltschaft;
-4. die Untersuchungsrichter.
 
 1) Fassung
 
@@ -688,11 +693,18 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 12
 
-2/2006
+2/2009
 
 101
 
 Kantonsverfassung
+
+2
+Die Strafverfolgung üben aus:
+1. die Anklagekammer;
+2. die Staatsanwaltschaft;
+3. die Jugendanwaltschaft;
+4. die Untersuchungsrichter.
 
 § 54
 Das Verwaltungsgericht übt letztinstanzlich die Verwaltungsrechtspflege
@@ -731,12 +743,8 @@ Rechtes.
 Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht
 das Gesetz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind
 Träger des Bürgerrechtes.
-3
-Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das Gesetz regelt Stellung, Organisation und Einzugsgebiet.
-4
-Die Bürgergemeinden verwalten das Bürgergut.
 
-2/2006
+2/2009
 
 Stellung, Arten,
 Aufgaben
@@ -744,6 +752,13 @@ Aufgaben
 13
 
 101
+
+Kantonsverfassung
+
+3
+Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das Gesetz regelt Stellung, Organisation und Einzugsgebiet.
+4
+Die Bürgergemeinden verwalten das Bürgergut.
 
 Bestand, Gebiet
 
@@ -753,9 +768,8 @@ Zusammenarbeit
 
 Zweckverbände
 
-Kantonsverfassung
-
 § 58
+1
 Der Bestand der politischen Gemeinden ist im Rahmen der Verfassung
 gewährleistet.
 2
@@ -766,8 +780,6 @@ gewährleistet.
 Aus triftigen Gründen kann der Grosse Rat Änderungen in Bestand oder
 Gebiet politischer Gemeinden beschliessen, sofern mindestens die Hälfte
 der betroffenen Gemeinden zustimmt.
-1
-
 § 59
 1
 Die politischen Gemeinden bestimmen ihre Organisation im Rahmen
@@ -799,7 +811,7 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 14
 
-2/2006
+2/2009
 
 101
 
@@ -839,7 +851,7 @@ Vorsorge-, Fürsorge- oder Nachsorgeeinrichtungen führen.
 Kanton und Gemeinden können innerhalb und ausserhalb des Kantons
 humanitäre Hilfe leisten.
 
-2/2006
+2/2009
 
 Soziale
 Sicherheit
@@ -912,7 +924,7 @@ Der Besuch öffentlicher Schulen ist für Kantonseinwohner unentgeltlich.
 Der Kanton kann Privatschulen oder Erziehungsheime unterstützen.
 Grundsatz und Bestand der öffentlichen Schule müssen gewahrt bleiben.
 
-2/2006
+2/2009
 
 101
 
@@ -973,7 +985,7 @@ Bauwesen
 
 2000, in Kraft gesetzt auf den 1. Oktober 2001.
 
-2/2006
+2/2009
 
 17
 
@@ -1034,7 +1046,7 @@ Sie können Versorgungs- oder Kraftwerke führen.
 § 83
 Der Kanton unterhält eine Kantonalbank und eine Anstalt zur obligatorischen Versicherung der Gebäude.
 
-2/2006
+2/2009
 
 101
 
@@ -1082,7 +1094,7 @@ und mittelfristig ausgeglichen zu führen. Die Wirtschaftslage ist angemessen zu
 2
 Für Voranschlag und Rechnung gilt der Grundsatz der Öffentlichkeit.
 
-2/2006
+2/2009
 
 Steuerhoheit
 
@@ -1146,7 +1158,7 @@ werden.
 2
 Eine Teilrevision kann eine einzelne Bestimmung oder mehrere zusammenhängende Bestimmungen betreffen.
 
-2/2006
+2/2009
 
 101
 
@@ -1208,7 +1220,7 @@ Gemeinden
 gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2006
+2/2009
 
 21
 
@@ -1229,4 +1241,4 @@ die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft.
 1
 
-2/2006
+2/2009
