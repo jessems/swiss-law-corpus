@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "971.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/74557/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/74559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14772"
 format: "pdf"
 ---
@@ -91,11 +91,11 @@ Art. 11.
 III. Aufsichtsbehörden15
 Untere Aufsichtsbehörde
 Art. 12.16
-1 Der Kreisgerichtspräsident ist untere Aufsichtsbehörde über die
+1 Der Einzelrichter des Kreisgerichtes ist untere Aufsichtsbehörde über die
 Betreibungsämter seines Gerichtskreises.
 2
 Wird ein Betreibungskreis aus Gemeinden mehrerer Gerichtskreise gebildet,
-so führt der Gerichtspräsident die Aufsicht, in dessen Gerichtskreis das
+führt der Einzelrichter die Aufsicht, in dessen Gerichtskreis das
 Betreibungsamt seinen Sitz hat.
 Kantonale Aufsichtsbehörde
 Art. 13.
@@ -281,11 +281,12 @@ Rechtsmittel und Rechtsmittelinstanz richten sich nach dem neuen Recht.
 
 1 nGS 15-79; nGS 26-77. Vom Grossen Rat erlassen am 27. Februar 1980;
 nach unbenützter Referendumsfrist rechtsgültig geworden am 10. April 1980;
-in Vollzug ab 1. Januar 1981. Geändert durch Abschnitt II Ziff. 2 des NG
-zum VG vom 4. Dezember 1980, nGS 15-60 (sGS 161.1); Art. 316 ZPG vom
+in Vollzug ab 1. Januar1981. Geändert durch Abschnitt II Ziff. 2 des NG zum
+VG vom 4. Dezember 1980, nGS 15-60 (sGS 161.1); Art. 316 ZPG vom
 20. Dezember 1990, nGS 26-39 (sGS 961.2); NG vom 7. November 1996,
 nGS 31-140; Abschnitt XII des III. Nachtrags zum GerG vom 7. November
-2002, nGS 38-54 (sGS 941.1).
+2002, nGS 38-54 (sGS 941.1); Abschnitt II Ziff. 9 des IV. Nachtrags zum
+GerG vom 1. Juni 2008, nGS 44-52 (sGS 941.1).
 2 ABl 1979, 791.
 3 SR 28.
 4 Art. 1 und 2 des BG über Schuldbetreibung und Konkurs vom 11. April
@@ -303,7 +304,7 @@ nGS 31-140; Abschnitt XII des III. Nachtrags zum GerG vom 7. November
 14 Fassung gemäss NG.
 15 Art. 13 und 14 des BG über Schuldbetreibung und Konkurs vom 11.
 April 1889, SR 281.1.
-16 Geändert durch III. Nachtrag zum GerG.
+16 Geändert durch IV. Nachtrag zum GerG.
 17 Art. 17 des BG über Schuldbetreibung und Konkurs vom 11. April 1889,
 SR 281.1.
 18 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
@@ -334,8 +335,8 @@ SR 281.1.
 38 Art. 2 ff. des Konkordates über die Gewährung gegenseitiger Rechtshilfe
 zur Vollstreckung öffentlich-rechtlicher Ansprüche, sGS 971.31.
 39 BG über die Schuldbetreibung gegen Gemeinden und andere
-Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947,
 
+Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947,
 SR 282.11.
 40 Art. 5 Abs. 3 des BG über Schuldbetreibung und Konkurs vom 11. April
 1889, SR 281.1.
