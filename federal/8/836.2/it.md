@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Legge federale del 24 marzo 2006 sugli assegni familiari e sugli aiuti finanziari a organizzazioni familiari (Legge sugli assegni familiari, LAFam)"
 short: "LAFam"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli assegni familiari
 836.2
 
 (Legge sugli assegni familiari, LAFam)
-del 24 marzo 2006 (Stato 1° gennaio 2009)
+del 24 marzo 2006 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 116 capoversi 2 e 4 della Costituzione federale1;
@@ -147,14 +147,15 @@ Art. 6
 
 Divieto di cumulare gli assegni
 
-Per figlio è versato un solo assegno dello stesso tipo. È fatto salvo il versamento della differenza di cui all’articolo 7 capoverso 2.
+Per figlio è versato un solo assegno dello stesso tipo. È fatto salvo il versamento
+della differenza di cui all’articolo 7 capoverso 2.
 Art. 7
 
 Concorso di diritti
 
-1 Qualora più persone abbiano diritto agli assegni familiari per lo stesso figlio in vir-
+1 Qualora più persone abbiano diritto agli assegni familiari per lo stesso figlio in
 
-tù di una regolamentazione federale o cantonale, il diritto spetta, nell’ordine, a:
+virtù di una regolamentazione federale o cantonale, il diritto spetta, nell’ordine, a:
 a.
 
 la persona che esercita un’attività lucrativa;
@@ -492,17 +493,15 @@ rispettivamente della Conv. AELS riveduta (RS 0.632.31).
 
 Assegni familiari
 
-a.
-
-l’Accordo del 21 giugno 199916 tra la Confederazione Svizzera, da una
+a.16 l’Accordo del 21 giugno 199917 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
-circolazione delle persone, nella versione del Protocollo del 26 ottobre
-200417 relativo alla partecipazione dei nuovi Stati membri della CE, il suo
-Allegato II e i regolamenti CEE n. 1408/71 e CE n. 574/7218 nelle loro versioni rivedute;
-
+circolazione delle persone, nella versione dei Protocolli del 26 ottobre
+200418 e del 27 maggio 200819 relativi all’estensione dell’Accordo ai nuovi
+Stati membri della Comunità europea, il suo Allegato II e i regolamenti n.
+1408/71 e n. 574/7220 nelle loro versioni rivedute;
 b.
 
-la Convenzione del 4 gennaio 196019 istitutiva dell’Associazione europea di
+la Convenzione del 4 gennaio 196021 istitutiva dell’Associazione europea di
 libero scambio, nella versione dell’Accordo di emendamento del 21 giugno
 2001, il suo Allegato K con la rispettiva appendice 2, nonché i regolamenti
 CEE n. 1408/71 e n. CE 574/72 nelle loro versioni rivedute.
@@ -517,10 +516,10 @@ Art. 25
 Applicabilità della legislazione sull’AVS
 
 Le disposizioni della legislazione sull’AVS, con le loro eventuali deroghe alla
-LPGA20, si applicano per analogia:
+LPGA22, si applicano per analogia:
 a.
 
-al trattamento di dati personali (art. 49a LAVS21);
+al trattamento di dati personali (art. 49a LAVS23);
 
 b.
 
@@ -545,28 +544,31 @@ Prescrizioni dei Cantoni
 1 I Cantoni adeguano i loro ordinamenti sugli assegni familiari in vista dell’entrata in
 
 vigore della presente legge e emanano le disposizioni d’esecuzione di cui all’articolo 17.
-2 Qualora non sia possibile emanare tempestivamente le disposizioni definitive, il
-
-governo cantonale può adottare una normativa provvisoria.
 
 16
+
 17
 18
-
 19
 20
+
 21
+22
+23
 
 8
 
+Nuovo testo giusta l’art. 3 n. 10 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
 RS 0.142.112.681
 RU 2006 995
-Regolamento (CE) n. 574/72 del Consiglio del 21 mar. 1972 che stabilisce le modalità di
-applicazione del Reg. (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
-sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano
-all’interno della Comunità; nell’ultima versione vigente dell’Acc. sulla libera circolazione
-delle persone (RS 0.831.109.268.11), rispettivamente della Conv. AELS riveduta
-(RS 0.632.31).
+RS 0.142.112.681.1
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
+di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 RS 0.632.31
 RS 830.1
 RS 831.10
@@ -575,6 +577,9 @@ RS 831.10
 
 Legge federale
 
+2 Qualora non sia possibile emanare tempestivamente le disposizioni definitive, il
+
+governo cantonale può adottare una normativa provvisoria.
 3 Le disposizioni cantonali d’esecuzione sono portate a conoscenza delle autorità
 
 federali.
@@ -585,7 +590,7 @@ Disposizioni d’esecuzione
 1 Il Consiglio federale è incaricato dell’esecuzione. Emana le disposizioni d’esecu-
 
 zione necessarie per un’applicazione uniforme.
-2 Per espletare la sua funzione di vigilanza secondo l’articolo 76 LPGA22, il Consi-
+2 Per espletare la sua funzione di vigilanza secondo l’articolo 76 LPGA24, il Consi-
 
 glio federale può incaricare l’Ufficio federale delle assicurazioni sociali di impartire
 istruzioni agli organi cui sono affidati compiti d’attuazione della presente legge e di
@@ -605,11 +610,11 @@ Referendum ed entrata in vigore
 
 alla scadenza inutilizzata del termine di referendum o il primo giorno del quarto
 mese dopo l’accettazione della legge in votazione popolare.
-Data dell’entrata in vigore: 1° gennaio 200923
+Data dell’entrata in vigore: 1° gennaio 200925
 Art. 17 e 26 cpv. 3: 1° marzo 2007
 
-22
-23
+24
+25
 
 RS 830.1
 DCF del 31 ott. 2007 (RU 2008 139)
@@ -626,11 +631,11 @@ Allegato
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Legge federale del 24 marzo 200024 sul personale federale
+1. Legge federale del 24 marzo 200026 sul personale federale
 Art. 31 cpv. 1
 …
 
-2. Legge federale del 20 giugno 195225 sugli assegni familiari
+2. Legge federale del 20 giugno 195227 sugli assegni familiari
 nell’agricoltura
 Art. 1a cpv. 3
 …
@@ -647,8 +652,8 @@ Art. 7
 Art. 9
 …
 
-24
-25
+26
+27
 
 10
 
@@ -668,12 +673,12 @@ Art. 24
 Art. 25 rubrica e cpv. 1
 …
 
-3. Legge del 25 giugno 198226 sull’assicurazione contro
+3. Legge del 25 giugno 198228 sull’assicurazione contro
 la disoccupazione
 Art. 22 cpv. 1
 …
 
-26
+28
 
 RS 837.0. La modifica qui appresso é inserita nella LF menzionata.
 
