@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’AVS et à l’AI∗
 831.30
 
 (Loi sur les prestations complémentaires; LPC)
-du 6 octobre 20061 (Etat le 1er janvier 2009)
+du 6 octobre 20061 (Etat le 1er juin 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112a et 112c, al. 2, de la Constitution2,
@@ -275,8 +275,6 @@ dans un home ou dans un hôpital (personnes vivant à domicile), les dépenses r
 a.12 les montants destinés à la couverture des besoins vitaux, soit, par année:
 1. 18 140 francs pour les personnes seules,
 2. 27 210 francs pour les couples,
-3. 9480 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
-montant déterminant étant prise en compte pour les deux premiers
 
 11
 12
@@ -288,12 +286,17 @@ Ces montants sont respectivement fixés à 18 720 fr., 28 080 fr. et 9780 fr. ( 
 09 du 26 sept. 2008 sur les adaptations dans le régime des prestations complémentaires à
 l’AVS/AI - RS 831.304).
 
-831.30
-
 Loi fédérale
 
+831.30
+
+3.
+
+9480 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
+montant déterminant étant prise en compte pour les deux premiers
 enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
 des enfants suivants;
+
 b.
 
 le loyer d’un appartement et les frais accessoires y relatifs; en cas de présentation d’un décompte final des frais accessoires, ni demande de restitution, ni
@@ -354,19 +357,22 @@ Revenus déterminants
 a.
 
 deux tiers des ressources en espèces ou en nature provenant de l’exercice
-d’une activité lucrative, pour autant qu’elles excèdent annuellement 1000
-francs pour les personnes seules et 1500 francs pour les couples et les personnes qui ont des enfants ayant droit à une rente d’orphelin ou donnant
-droit à une rente pour enfant de l’AVS ou de l’AI; pour les personnes invalides ayant droit à une indemnité journalière de l’AI, le revenu de l’activité
-lucrative est intégralement pris en compte;
+d’une activité lucrative, pour autant qu’elles excèdent annuellement
+1000 francs pour les personnes seules et 1500 francs pour les couples et les
+personnes qui ont des enfants ayant droit à une rente d’orphelin ou donnant
+droit à une rente pour enfant de l’AVS ou de l’AI; pour les personnes invali-
 
-b.
-
-le produit de la fortune mobilière et immobilière;
 5
 
 831.30
 
 Prestations complémentaires à l’AVS et à l’AI
+
+des ayant droit à une indemnité journalière de l’AI, le revenu de l’activité
+lucrative est intégralement pris en compte;
+b.
+
+le produit de la fortune mobilière et immobilière;
 
 c.
 
@@ -441,7 +447,6 @@ annuelles
 1 Le droit à une prestation complémentaire annuelle prend naissance le premier jour
 
 du mois au cours duquel la demande est déposée, pour autant que toutes les conditions légales soient remplies.
-
 13
 
 6
@@ -673,8 +678,13 @@ cier des prestations visées à l’al. 1, let. a et b.
 3 Les institutions d’utilité publique définissent les principes régissant l’affectation
 
 des subventions.
+4 Le Conseil fédéral peut:
+
+a.
 
 17
+
+édicter des dispositions complémentaires sur l’affectation des subventions;
 
 RS 831.10
 
@@ -683,12 +693,6 @@ RS 831.10
 831.30
 
 Prestations complémentaires à l’AVS et à l’AI
-
-4 Le Conseil fédéral peut:
-
-a.
-
-édicter des dispositions complémentaires sur l’affectation des subventions;
 
 b.
 
@@ -739,7 +743,13 @@ Comptabilité
 
 Le Conseil fédéral édicte les dispositions nécessaires concernant la comptabilité des
 organes visés à l’art. 21, al. 2.
+Art. 23
 
+Révision
+
+1 Les services qui fixent et versent les prestations complémentaires doivent être
+
+révisés au moins une fois par an. La révision doit s’étendre à l’application des dispositions légales quant au fond, à la comptabilité et à la gestion en général.
 18
 
 10
@@ -750,13 +760,6 @@ RS 831.10
 
 Loi fédérale
 
-Art. 23
-
-Révision
-
-1 Les services qui fixent et versent les prestations complémentaires doivent être
-
-révisés au moins une fois par an. La révision doit s’étendre à l’application des dispositions légales quant au fond, à la comptabilité et à la gestion en général.
 2 La révision d’une caisse de compensation qui fixe et verse les prestations complé-
 
 mentaires incombe au bureau de révision compétent en vertu de l’art. 68 LAVS19.
@@ -796,7 +799,14 @@ Art. 27
 Effet suspensif
 
 L’art. 97 LAVS24 sur le retrait de l’effet suspensif est applicable par analogie.
+Art. 28
 
+Surveillance de la Confédération
+
+1 Le Conseil fédéral surveille l’exécution de la présente loi. Il peut charger l’Office
+
+fédéral des assurances sociales de donner aux services chargés d’appliquer la législation sur les prestations complémentaires des instructions garantissant une pratique
+uniforme.
 19
 20
 21
@@ -817,16 +827,9 @@ RS 831.10
 11
 
 831.30
-Art. 28
 
 Prestations complémentaires à l’AVS et à l’AI
 
-Surveillance de la Confédération
-
-1 Le Conseil fédéral surveille l’exécution de la présente loi. Il peut charger l’Office
-
-fédéral des assurances sociales de donner aux services chargés d’appliquer la législation sur les prestations complémentaires des instructions garantissant une pratique
-uniforme.
 2 Les cantons et les institutions d’utilité publique doivent fournir tous les renseigne-
 
 ments utiles aux autorités désignées par le Conseil fédéral et leur soumettre toutes
@@ -876,12 +879,16 @@ d.27 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA28).
 2 Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèvent de
 
 l’al. 1:
+a.
+
 25
 26
 27
 28
 
 12
+
+celui qui, en violation de son obligation, donne sciemment des renseignements inexacts ou refuse d’en donner;
 
 RS 830.1
 RS 311.0
@@ -892,10 +899,6 @@ RS 830.1
 831.30
 
 Loi fédérale
-
-a.
-
-celui qui, en violation de son obligation, donne sciemment des renseignements inexacts ou refuse d’en donner;
 
 b.
 
@@ -914,20 +917,19 @@ Art. 32
 également applicables aux personnes visées à l’art. 2 du règlement
 no 1408/7130 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.
-
-l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+a.31 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes31,
-dans la version du protocole du 26 octobre 2004 relatif à l’extension de
-l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE32, son annexe II et les règlements nos 1408/71 et 574/7233 dans leur
-version adaptée;
-
+circulation des personnes (accord sur la libre circulation des personnes)32
+dans la version des protocoles du 26 octobre 200433 et du 27 mai 200834
+relatifs à l’extension de l’accord sur la libre circulation des personnes
+aux nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/7235 dans leur version adaptée;
 b.
 
 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange (AELE)34 dans la version de l’Accord du 21 juin 2001 amendant la Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos 1408/71 et 574/72 dans leur version adaptée.
+libre-échange (AELE)36 dans la version de l’Accord du 21 juin 2001
+amendant la Convention, son annexe K, l’appendice 2 de l’annexe K et les
+règlements nos 1408/71 et 574/72 dans leur version adaptée.
 
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
@@ -938,10 +940,13 @@ Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 30
 
 31
+
 32
 33
-
 34
+35
+
+36
 
 RS 831.10
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
@@ -949,14 +954,18 @@ régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non 
 membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
 version en vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.1) et la Convention AELE révisée.
+Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 13 juin 2008 (reconduction et extension de
+l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
 RS 0.142.112.681
 RO 2006 995
-Règlement (CEE) no 574/72 du Conseil, du 21 mars 1972 fixant les modalités
+RS 0.142.112.681.1
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
 d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
 sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
 famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.11) et la Convention AELE révisée.
+vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
+Convention AELE révisée.
 RS 0.632.31
 
 13
@@ -981,24 +990,24 @@ Disposition transitoire
 Tant que les cantons n’ont pas défini les frais susceptibles d’être remboursés au sens
 de l’art. 14, al. 1, de la présente loi, les art. 3 à 18 de l’ordonnance du 29 décembre
 1997 relative au remboursement des frais de maladie et des frais résultant de
-l’invalidité en matière de prestations complémentaires35 dans sa version en vigueur
+l’invalidité en matière de prestations complémentaires37 dans sa version en vigueur
 le 31 décembre de l’année précédant l’entrée en vigueur de loi fédérale du 6 octobre
 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de
 la péréquation financière et de la répartition des tâches entre la Confédération et les
-cantons36, restent applicables par analogie, mais pour une durée maximale de trois
+cantons38, restent applicables par analogie, mais pour une durée maximale de trois
 ans à compter de l’entrée en vigueur de la présente loi.
 Art. 35
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité37 est abrogée.
-Date de l’entrée en vigueur: 1er janvier 200838
+La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité39 est abrogée.
+Date de l’entrée en vigueur: 1er janvier 200840
 
-35
-36
 37
-
 38
+39
+
+40
 
 14
 
