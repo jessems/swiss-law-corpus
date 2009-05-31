@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/181960/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/181963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -193,25 +193,19 @@ bzw. von einem Chefinspektor oder Hauptinspektor geleitet. Aufgrund gleicher Kri
 geleitet.
 4
 Vorbehalten bleibt die Anstellung von Verwaltungsbeamten und wissenschaftlichen Mitarbeitern für diese verschiedenen Posten, wenn ein entsprechendes Bedürfnis nachgewiesen ist.
-Art. 134
-Bestand
+Art. 134,8 Bestand
 1
-Die Kantonspolizei hat einen Höchstbestand von 420 Polizeibeamten. Vorbehalten bleibt eine Erhöhung dieses Bestandes entsprechend den Normen des
-Bundes bei der Eröffnung neuer Autobahnteilstücke. Der Höchstbestand kann
-mittels Staatsratsentscheid je nach Bedarf vorübergehend erhöht werden.
-
-550.100
--52
-
-Die Erhöhung im Rahmen des Höchstbestandes erfolgt gemäss den im Budget verfügbaren Mitteln.
+Der Bestand der Kantonspolizei wird durch den Staatsrat bestimmt. Er beläuft sich maximal auf einen Polizeibeamten für 650 Einwohner.
+2
+Die Personalbeschaffung erfolgt gemäss den im Budget verfügbaren Mitteln.
 3
 Im Bestand des Polizeikorps nicht inbegriffen sind:
-a) die Verwaltungsbeamten der Polizei, welche aufgrund ihrer Funktion die
-Mitglieder des Polizeikorps in der Ausübung ihrer Aufgaben eng und stetig
-unterstützen;
+
+550.100
+-5a) die Verwaltungsbeamten der Polizei, welche aufgrund ihrer Funktion die
+Mitglieder des Polizeikorps in der Ausübung der Aufgaben, welche keine
+Polizeiausbildung erfordern, eng und stetig unterstützen;
 b) das Zivilpersonal, welches die Intendanz wahrnimmt.
-4
-Je nach Bedarf kann der Staatsrat zusätzliche Verwaltungsbeamte einstellen.
 Art. 142
 Kompetenzübertragung, Dienstweg, Dienstbefehle
 1
@@ -246,13 +240,14 @@ den Kandidaten aus dem Korps der Vorzug gegeben.
 3
 Ein endgültig ernannter Beamte kann sein Dienstverhältnis mittels sechsmonatiger Kündigungs frist jederzeit auflösen; der Staatsrat ist für die Verkürzung
 dieser Frist zuständig. Wird das Dienstverhältnis auf Anfrage des Beamten hin
-
-550.100
--6oder aufgrund eines schweren Fehlers seinerseits aufgelöst, bevor die Frist
+oder aufgrund eines schweren Fehlers seinerseits aufgelöst, bevor die Frist
 von fünf Jahren abgelaufen ist, sind die vom Kanton bezahlten Kosten für die
 berufliche Ausbildung in der Höhe eines Betrages von 10'000 Franken zurück
 zu vergüten, wobei für jedes volle Dienstjahr 2'000 Franken abgezogen wird.
-4
+
+550.100
+-64
+
 Jeder Aspirant, der kündigt oder aus eigenem Verschulden entlassen wird,
 hat eine durch das Reglement des Staatsrates über die Aspirantenschule festgesetzte Entschädigung zu leisten.
 Art. 172
@@ -294,11 +289,11 @@ Feststellung der Person
 1
 Die Polizeibeamten haben das Recht, von allen Personen, die sie in Ausübung ihres Dienstes anhalten, den Nachweis ihrer Identität zu verlangen.
 2
-Kann die Person diesen Nachweis nicht erbringen und erweist sich eine nä-
+Kann die Person diesen Nachweis nicht erbringen und erweist sich eine nähere Überprüfung als notwendig, kann sie zur Identifizierung auf einen Polizeiposten oder ein anderes Polizeibüro geführt werden.
 
 550.100
--7here Überprüfung als notwendig, kann sie zur Identifizierung auf einen Polizeiposten oder ein anderes Polizeibüro geführt werden.
-3
+-73
+
 Diese Überprüfung hat unverzüglich zu erfolgen. Ist die Identität festgestellt,
 verlässt die betroffene Person sofort die Räume der Polizei.
 Art. 22
@@ -347,14 +342,8 @@ Ausser bei Ertappen auf frischer Tat eröffnet der Polizeibeamte dem Betroffenen
 Ist der Polizeibeamte nicht im Besitze des Haftbefehls, gibt er dem Betroffenen den Grund seiner Verhaftung bekannt.
 
 550.100
--87
-
-Art. 25a
-
-Häusliche Gewalt: a) Ausweisungsentscheid
-
+-8Art. 25a7 Häusliche Gewalt: a) Ausweisungsentscheid
 1
-
 Der Dienst habende Offizier verordnet die Anhörung des Opfers häuslicher
 Gewalt und der verletzenden Person. Es wird ihnen die Gelegenheit gegeben,
 sich zur Massnahme einer sofortigen Ausweisung zu äussern.
@@ -375,12 +364,8 @@ der Ausweisungsfrist eine Schutzmassnahme im Sinne der Artikel 28b und
 folgende des schweizerischen Zivilgesetzbuches zu beantragen;
 d) übermittelt dem zuständigen Zivilgericht innerhalb von 24 Stunden ein
 Doppel ihres Entscheides über die Schutzmassnahme.
-Art. 25b7
-
-b) Ausführung des Ausweisungsentscheids
-
+Art. 25b7 b) Ausführung des Ausweisungsentscheids
 1
-
 Unter Aufsicht eines Polizeibeamten kann die verletzende Person die für sie
 absolut notwendigen Sachen mitnehmen.
 2
@@ -547,6 +532,8 @@ Art. 26.
 Änderung vom 15. Februar 2006: n.W.: Art. 18
 7
 Änderung vom 14. März 2007: n.: Art. 25a, 25b, 25c
+8
+Änderung vom 16. Dezember 2008: n.W.: Art. 13
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -569,10 +556,12 @@ GS/VS 1996, 223
 GS/VS 2001, 169
 GS/VS 2005, 147
 GS/VS 2006, 106
-Abl. Nr. 28/2007
+GS/VS 2007, 259
+Abl. Nr. 20/2009
 
 1.1.1997
 1.1.2002
 1.1.2005
 1.1.2006
 1.7.2007
+1.6.2009
