@@ -3,99 +3,202 @@ jurisdiction: "SG"
 number: "941.10"
 title: "Kantonsratsbeschluss über die Zahl der Richter"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/80178/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/80189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
 format: "pdf"
 ---
 
 941.10
 
+Gesetzessammlung des Kantons St.Gallen
+
 Kantonsratsbeschluss
-über die Zahl der Richter1
-vom 27. November 1990 2
+über die Zahl der Richter*
+vom 27. November 1990 (Stand 1. Juni 2008)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 14. August 1990 3 Kenntnis
-genommen und
+hat von der Botschaft des Regierungsrates vom 14. August 19901 Kenntnis genommen und
 erlässt
-gestützt auf Art. 97 des Gerichtsgesetzes vom 2. April 1987 4
-als Beschluss:
+gestützt auf Art. 97 des Gerichtsgesetzes vom 2. April 19872
+als Beschluss: 3
+Art. 1*
+1
 
 Kreisgerichte
-Art. 1.5
-1 Die Zahl der Kreisgerichtspräsidenten und der Richter beträgt:
+
+Die Zahl der Richter beträgt:
+
 Gerichtskreis
-
-Kreisgerichtspräsidenten
-
-Richter
-
 St.Gallen
 Rorschach
 Rheintal
-Werdenberg-Sargans
-Gaster-See
-Obertoggenburg-Neutoggenburg
-Alttoggenburg-Wil
-Untertoggenburg-Gossau
+Werdenberg-Sarganserland
+See-Gaster
+Toggenburg
+Wil
 
-6
-2
-4
-3
-3
-1
-2
-3
+Mindestzahl
+28
+12
+16
+16
+16
+12
+16
 
+Art. 2*
+
+…
+
+Art. 3*
+
+Kantonsgericht4
+
+Höchstzahl
+36
+16
 20
-12
+20
+20
 16
-16
-14
-12
-14
-16
+20
 
-Art. 2.6
-Kantonsgericht
-Art. 3.7
-1 Dem Kantonsgericht gehören an:
+Dem Kantonsgericht gehören an:
 a) neun hauptamtliche Richter;
 b) ausser den Kreisgerichtspräsidenten fünf bis acht Ersatzrichter.
-Handelsgericht
-Art. 4.
-1 Dem Handelsgericht gehören ausser Präsident und Vizepräsident 25
-Handelsrichter an.8
-Verwaltungsgericht
-Art. 5.
 1
-Dem Verwaltungsgericht gehören ausser dem Präsidenten an: 9
+
+1
+2
+3
+4
+
+ABl 1990,1889 ff.
+sGS 941.1.
+nGS 26–28; 28–114; 30–68; 35–33; 38–56; 39–51; 40–47. In Vollzug ab 1. Juli 1990 (Art. 3 bis
+5) bzw. 1. Juli 1991 (übrige Bestimmungen).
+Fassung gemäss VI. Nachtrag.
+
+nGS 26–28
+
+941.10
+Art. 4
+
+Handelsgericht
+
+Dem Handelsgericht gehören ausser Präsident und Vizepräsident 25 Handelsrichter an.5
+1
+
+Art. 5
+
+Verwaltungsgericht
+
+Dem Verwaltungsgericht gehören ausser dem Präsidenten an:67
 a) vier Richter;
 b) vier Ersatzrichter.
+1
+
+Art. 6
+
 Aufhebung bisherigen Rechts
-Art. 6.
-1 Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom
-28. November 1978 10 wird aufgehoben.
+
+Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 19788 wird aufgehoben.
+1
+
+Art. 7
+
 Vollzugsbeginn
-Art. 7.
-1 Dieser Beschluss wird wie folgt angewendet:
+
+Dieser Beschluss wird wie folgt angewendet:
 a) Art. 3 bis 5 ab 1. Juli 1990;
 b) übrige Bestimmungen ab 1. Juli 1991.
+1
 
-1 Fassung gemäss V. Nachtrag.
-2 nGS 26-28; 28-114; 30-68; 35-33; 38-56; 39-51. In Vollzug ab 1. Juli
-1990 (Art. 3 bis 5) / 1. Juli 1991 (übrige Bestimmungen). Geändert durch
-Nachtrag vom 29. November 1993, nGS 28-113; II. Nachtrag vom
-28. September 1994, nGS 30-67; III. Nachtrag vom 29. November 1999, nGS
-35-32; IV. Nachtrag vom 25. September 2002, nGS 38-55; V. Nachtrag vom
-17. Februar 2004, nGS 39-50; VI. Nachtrag vom 25. April 2005, nGS 40-46.
+5
+6
+7
+8
 
-3 ABl 1990, 1889 ff.
-4 sGS 941.1.
-5 Fassung gemäss IV. Nachtrag.
-6 Aufgehoben durch IV. Nachtrag.
-7 Fassung gemäss VI. Nachtrag.
-8 Art. 13 und 97 Bst. d GerG, sGS 941.1.
-9 Art. 18 und 97 Bst. e GerG, sGS 941.1.
-10 nGS 13-97 (sGS 961.21).
+2
+
+Art. 13 und 97 Bst. d GerG, sGS 941.1.
+Art. 18 und 97 Bst. e GerG, sGS 941.1.
+Art. 18 und 97 Bst. e GerG, sGS 941.1.
+nGS 13–97 (sGS 961.21).
+
+941.10
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Erlasstitel
+Art. 1
+Art. 2
+Art. 3
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+26–28
+39–50
+44–54
+38–55
+40–46
+
+Erlassdatum
+27.11.1990
+17.02.2004
+01.06.2008
+25.09.2002
+25.04.2005
+
+Vollzugsbeginn
+01.07.1990
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+aufgehoben
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+26–28
+38–55
+39–50
+40–46
+44–54
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+27.11.1990
+25.09.2002
+17.02.2004
+25.04.2005
+01.06.2008
+
+Vollzugsbeginn
+01.07.1990
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 2
+Erlasstitel
+Art. 3
+Art. 1
+
+3
