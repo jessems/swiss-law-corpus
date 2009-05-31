@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/76405/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/76406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -725,8 +725,8 @@ ________________
 3
 4
 
-§ 42 Fassung nach § 20 Ziffer 4 Schuljahrverordnung vom 27. Oktober 1987; GS
-90, 994.
+§ 42 Fassung nach § 20 Ziffer 4 Schuljahrverordnung vom 27. Oktober 1987;
+GS 90, 994.
 § 43 Absatz 1 Fassung vom 4. April 2006.
 § 45 Fassung vom 4. April 2006.
 § 48 Fassung vom 4. April 2006.
@@ -763,9 +763,9 @@ ________________
 
 12
 
-Fassung vom 19. September 1983, GS 89, 317
-Fassung vom 19. September 1983, GS 89, 317
-Fassung vom 19. September 1983; GS 89, 317
+Fassung vom 19. September 1983, GS 89, 317.
+Fassung vom 19. September 1983, GS 89, 317.
+Fassung vom 19. September 1983; GS 89, 317.
 § 50 aufgehoben am 4. April 2006.
 
 413.121.1
@@ -1484,7 +1484,7 @@ bis
 § 97 aufgehoben am 22. Dezember 1998.
 neue Departementsbezeichnung ab 1. August 2000.
 BGS 413.311.51.
-§ 98 Absatz 2 Buchstabe f angefügt am
+§ 98 Absatz 2 Buchstabe f angefügt am 18. Dezember 2007.
 
 413.121.1
 § 99. Genehmigung durch den Kantonsrat
