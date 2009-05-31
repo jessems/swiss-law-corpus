@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.1"
 title: "Gesetz über die Feuerpolizei und das Feuerwehrwesen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/125047/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/125054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22426"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Feuerpolizei
 sicherungsanstalt ausgeübt.
 Organisation
 
-1. 4. 09 - 64
+1. 7. 09 - 65
 
 1
 
@@ -138,16 +138,21 @@ angehört.
 dem Verwaltungsrechtspflegegesetz3 der Beschwerde an das Verwaltungsgericht.
 
 II. Feuerwehrwesen
-§ 16. 1 Die Feuerwehr ist zur Rettung und Schadenbekämpfung Aufgaben
-bei Bränden, Explosionen und Elementarereignissen verpflichtet. der Feuerwehr
-Durch die kantonale Feuerwehrverordnung können ihr weitere Aufgaben übertragen werden.
-2 Feuerwehr und Zivilschutz koordinieren ihre Ausbildungen, Einsätze und Ausrüstungen.13
-§ 17. 1 Das Feuerwehrwesen wird von den politischen Gemein- Gemeinden
-Zuständigkeit
-den besorgt.
-2 Die Gemeinden bestellen hiefür fachkundige Organe.
+§ 16.16
 
-1. 4. 09 - 64
+In diesem Gesetz bedeuten:
+
+Begriffe
+
+a. ABC-Schutz
+Massnahmen zur Vorbereitung von Einsätzen bei und zur Bewältigung von A-, B- oder C-Ereignissen,
+b. A-Ereignis
+Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen
+durch die direkt Betroffenen nicht bewältigt werden können,
+c. B-Ereignis
+Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von gentechnisch veränderten oder pathogenen Organismen, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können,
+
+1. 7. 09 - 65
 
 3
 
@@ -155,101 +160,86 @@ den besorgt.
 
 Gesetz über die Feuerpolizei und das Feuerwehrwesen
 
-Obliegenheiten
-a. Feuerwehr
+d. C-Ereignis
+Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
+toxischen oder umweltgefährdenden Stoffen einschliesslich Öl, dessen
+Auswirkungen durch die direkt Betroffenen nicht bewältigt werden
+können.
+Aufgaben der
+Feuerwehr
 
-§ 18. 1 Die Gemeinden sind verpflichtet, eine den örtlichen Verhältnissen und Bedürfnissen entsprechende Feuerwehr zu unterhalten.
-Sie stellen der Feuerwehr die erforderlichen Ausrüstungen, Geräte,
-Fahrzeuge und Gebäulichkeiten zur Verfügung, errichten und unterhalten die notwendigen Alarm- und Löschwasseranlagen und sorgen
-für genügende Ausbildung der Feuerwehr.
-2 Die Gemeinden können ihre Obliegenheiten im Rahmen von
-Zweckverbänden oder Zusammenarbeitsverträgen gemeinschaftlich
-besorgen.14
+§ 16 a.15 1 Die Feuerwehr
+a. ist zur Rettung von Menschen und Tieren sowie zur Schadenbekämpfung bei Bränden, Explosionen, Elementarereignissen und
+Erdbeben verpflichtet,
+b. leistet Hilfe bei atomaren, biologischen und chemischen Schadenereignissen (ABC-Schutz),
+c. leistet Nachbarschaftshilfe ausserhalb ihres Einsatzgebietes.
+2 Durch die kantonale Feuerwehrverordnung können der Feuerwehr weitere mit dem Auftrag gemäss Abs. 1 zusammenhängende Aufgaben übertragen werden.
+3 Die Feuerwehr und die weiteren Partnerorganisationen im Sinne
+des Bevölkerungsschutzgesetzes4 koordinieren ihre Ausbildungen,
+Alarmierung, Einsätze und Ausrüstungen.
 
-b. Feuerwehrpikett
+Allgemeine
+Zuständigkeit
+der Gemeinden16
 
-§ 19.14 Grössere Gemeinden oder Gemeinden mit besondern
-Risiken organisieren ein Feuerwehrpikett.
+§ 17. 1 Das Feuerwehrwesen wird von den politischen Gemeinden besorgt.
+2 Die Gemeinden bestellen hiefür fachkundige Organe.
 
-c. Stützpunkt
+Ortsfeuerwehr
 
-§ 20. 1 Für die regionale Hilfeleistung bei grösseren Brand- und
-Elementarereignissen, Unfällen und Katastrophen können Gemeinden mit grösseren Feuerwehrpiketts oder Berufsfeuerwehren als
-Stützpunkt bestimmt werden.
+§ 18.16 1 Die Gemeinden
+a. unterhalten eine den örtlichen Verhältnissen und Bedürfnissen
+entsprechende Feuerwehr,
+b. stellen ihrer Feuerwehr die erforderlichen Ausrüstungen, Geräte,
+Fahrzeuge und Gebäude zur Verfügung,
+c. errichten und unterhalten die notwendigen Alarm- und Löschwasseranlagen,
+d. sorgen für die Ausbildung ihrer Feuerwehr.
+2 Die Gemeinden können diese Aufgaben gemeinschaftlich besorgen.
+
+Stützpunktfeuerwehr
+
+§ 19.16 1 Die Gebäudeversicherungsanstalt kann Gemeinden und
+Berufsfeuerwehren als Stützpunkte für die regionale Hilfeleistung bei
+Sonder- oder Grossereignissen bestimmen.
 2 Die Gebäudeversicherungsanstalt legt Organisation und Einsatzgebiet des Stützpunktes fest.
 
-d. Berufsfeuerwehr
-
-§ 21. Die Städte Zürich und Winterthur unterhalten im Einvernehmen mit der Gebäudeversicherungsanstalt eine Berufsfeuerwehr.
-
-Betriebe
-
-§ 22. 1 In grösseren öffentlichen oder privaten Betrieben mit
-hoher Brandgefährlichkeit, hoher Personengefährdung oder erschwerter Einsatzmöglichkeit der Ortsfeuerwehr sind Betriebsfeuerwehren
-zu organisieren.
-2 Die Kantonale Feuerwehr kann die Betriebsfeuerwehren als
-selbstständige Feuerwehr anerkennen. Sie erlässt über die Bedingungen und Folgen der Anerkennung ein Reglement.14
-
-Statthalter
-
-§ 23. 1 Der Statthalter beaufsichtigt das Feuerwehrwesen der
-Gemeinden. Er inspiziert unter Beizug von Feuerwehrexperten in
-jeder Gemeinde mindestens alle drei Jahre eine Alarm- oder Hauptübung der Gemeinde- und Betriebsfeuerwehren.
-2 Die Gemeinde erstattet dem Statthalter jährlich Bericht über die
-Tätigkeit der Feuerwehr. Der Statthalter leitet die Berichte mit seinen
-Bemerkungen und Anträgen an die Gebäudeversicherungsanstalt weiter und sorgt für die Behebung allfälliger Mängel. Ferner erstattet er
-Bericht über seine Inspektionen und jeden grösseren Schadenfall
-sowie über die von ihm zur Behebung der Mängel getroffenen Massnahmen.
-
-Kantonale
-Feuerwehr
-Organisation
-
-§ 24.14 Die Kantonale Feuerwehr wird durch die Gebäudeversicherungsanstalt ausgeübt.
 4
 
 Gesetz über die Feuerpolizei und das Feuerwehrwesen
 
 861.1
 
+§ 20.16 Die Städte Zürich und Winterthur unterhalten eine Berufs- Berufsfeuerwehr. Im Einvernehmen mit der Gebäudeversicherungsanstalt feuerwehr
+können weitere Gemeinden und Betriebe eine Berufsfeuerwehr unterhalten.
+§ 21.16 1 Grössere öffentliche oder private Betriebe mit hoher BetriebsBrandgefährlichkeit, hoher Personengefährdung oder erschwerter Ein- feuerwehr,
+satzmöglichkeit der Ortsfeuerwehr unterhalten eine Betriebsfeuer- Betriebslöschzug
+wehr oder einen Betriebslöschzug. Betriebsfeuerwehren und Betriebslöschzüge leisten auch Hilfe ausserhalb des Betriebsareals.
+2 Die Kantonale Feuerwehr kann eine Betriebsfeuerwehr als selbstständige Feuerwehr anerkennen. Sie erlässt über die Bedingungen und
+Folgen der Anerkennung ein Reglement. Betriebslöschzüge sind der
+Ortsfeuerwehr der Standortgemeinde unterstellt.
+§ 22.16 Die Gemeinden und Betriebe organisieren sich so, dass die EinsatzEinsatzbereitschaft gemäss Leistungsvorgaben der Gebäudeversiche- bereitschaft
+rungsanstalt gewährleistet ist.
+§ 23.16 1 Der Statthalter beaufsichtigt das Feuerwehrwesen der Statthalter
+Gemeinden. Bei Mängeln veranlasst er deren Behebung und erstattet
+der Gebäudeversicherungsanstalt Bericht.
+2 Der Statthalter inspiziert unter Beizug von Feuerwehrexperten
+mindestens alle drei Jahre die Orts-, Stützpunkt-, Berufs- und Betriebsfeuerwehren sowie die Betriebslöschzüge.
+§ 24.14 Die Kantonale Feuerwehr wird durch die Gebäudever- Kantonale
+Feuerwehr16
+sicherungsanstalt ausgeübt.
 § 24 a.13 1 Der Regierungsrat ist die oberste Aufsichtsinstanz über Kantonale
 Aufsicht
 das Feuerwehrwesen.
 2 Die Kantonale Feuerwehr überwacht insbesondere Organisation,
 Alarmierung, Ausbildung und Ausrüstung der Feuerwehren.
-3 Die Kantonale Feuerwehr kann den Gemeinden Weisungen
-erteilen. Sie kann ferner durch ihre Mitarbeiter oder von ihr ernannte
-Fachleute Inspektionen in den Gemeinden durchführen.
+3 Die Kantonale Feuerwehr kann den Gemeinden und Betrieben
+Weisungen erteilen. Sie kann durch ihre Mitarbeiter oder von ihr
+ernannte Fachleute Inspektionen in den Gemeinden und Betrieben
+durchführen.16
 4 Sie trifft die erforderlichen Anordnungen, wenn in einer Gemeinde
-die Brandbekämpfung nicht gewährleistet ist.
-§ 25.11 1 Der Feuerwehrdienst ist freiwillig.
-Feuerwehr2 Die Gemeinden können geeignete Personen für längstens fünf dienst
-Jahre zum Feuerwehrdienst verpflichten, wenn sich nicht genügend a. Grundsatz
-Freiwillige gewinnen lassen. Die Einzelheiten werden in den Feuerwehrverordnungen der Gemeinden geregelt.
-§ 26.11 1 Das zuständige Gemeindeorgan setzt die Zahl der Feuer- b. Bestand und
-wehrleute im Einvernehmen mit der Gebäudeversicherungsanstalt Entschädigung
-fest.
-2 Die Feuerwehrleute werden durch die Gemeinden angemessen
-entschädigt.
-§ 27. 1 Die Gemeinde verfügt den Ersatz der Kosten des Feuer- Kostenersatz
-wehreinsatzes gegenüber Personen, die den Einsatz der Feuerwehr
-durch eine vorsätzliche, rechtswidrige Handlung oder Unterlassung
-nötig gemacht oder veranlasst haben. Die Rettung von Menschen und
-Tieren aus Notlagen ist kostenlos.
-2 Eine Kostenauflage erfolgt ausserdem gegenüber
-a. dem Besitzer der Brandmelde- oder Löschanlage bei wiederholtem
-Fehlalarm;
-b. dem Verursacher bei Öl-, Chemie- und Strahlenereignissen im
-Sinne des Gewässerschutzgesetzes;
-c. dem Verursacher bei Verkehrsunfällen;
-d. dem Gebäudeeigentümer bei Wasserschäden im Gebäude, welche
-nicht durch ein Elementarereignis verursacht wurden;
-e. dem Auftraggeber für Dienstleistungen der Feuerwehr bei besonderen Vorkommnissen oder Veranstaltungen.
-3 Bei Einsätzen der Feuerwehr ausserhalb ihres Einsatzgebiets
-können die Gemeinden der Hilfe anfordernden Gemeinde die Personal- und Wiederbereitstellungskosten in Rechnung stellen.
-§§ 28–30.10
+oder in einem Betrieb die Einsatzbereitschaft gemäss Leistungsvorgaben der Gebäudeversicherungsanstalt nicht gewährleistet ist.16
 
-1. 4. 09 - 64
+1. 7. 09 - 65
 
 5
 
@@ -257,17 +247,93 @@ können die Gemeinden der Hilfe anfordernden Gemeinde die Personal- und Wiederbe
 
 Gesetz über die Feuerpolizei und das Feuerwehrwesen
 
-Subventionen
+Feuerwehrdienst
+a. Grundsatz
 
-§ 31.11 1 Die Gebäudeversicherungsanstalt kann Gemeinden und
-Betrieben mit anerkannter Betriebsfeuerwehr Subventionen für Bauten und Anschaffungen der Feuerwehr gewähren.
+§ 25.11 1 Der Feuerwehrdienst ist freiwillig.
+2 Die Gemeinden können geeignete Personen für längstens fünf
+Jahre zum Feuerwehrdienst verpflichten, wenn sich nicht genügend
+Freiwillige gewinnen lassen. Die Einzelheiten werden in den Feuerwehrverordnungen der Gemeinden geregelt.
+
+b. Bestand und
+Entschädigung
+
+§ 26. 1 Die Gebäudeversicherungsanstalt legt die minimalen Mannschaftsbestände im Einvernehmen mit dem zuständigen Gemeindeorgan fest.16
+2 Die Feuerwehrleute werden durch die Gemeinden angemessen
+entschädigt.
+
+Kostenersatz
+a. Allgemein
+
+§ 27.16 1 Einsätze der Feuerwehr bei Bränden, Explosionen, Elementarereignissen und Erdbeben sind unentgeltlich, ausgenommen
+Einsätze nach Abs. 2 sowie §§ 28 und 29.
+2 Die Gemeinde verfügt den Ersatz der Kosten des Feuerwehreinsatzes gegenüber
+a. Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche,
+rechtswidrige Handlung oder Unterlassung nötig gemacht oder
+veranlasst haben,
+b. dem Besitzer einer Brandmelde- oder Löschanlage bei wiederholtem Fehlalarm,
+c. Personen, die Hilfeleistungen beansprucht haben, wie insbesondere zur Rettung von Menschen und Tieren,
+d. dem Gebäudeeigentümer bei Wasserschäden im Gebäude, die
+nicht durch ein Elementarereignis verursacht wurden,
+e. dem Auftraggeber für Dienstleistungen der Feuerwehr bei besonderen Vorkommnissen oder Veranstaltungen.
+3 Im Strafverfahren gegen den Verursacher hat die Gemeinde die
+Stellung einer Geschädigten.
+
+b. Verkehrsunfälle und
+Fahrzeugbrände
+
+§ 28.15 1 Bei Unfällen im Strassen-, Schienen-, Schiffs- und Luftverkehr sowie bei Bränden von Fahrzeugen aller Art trägt der Halter
+des Fahrzeuges die Kosten der Feuerwehr für den Einsatz und für
+Rettungen einschliesslich eines angemessenen Anteils für die Einsatzvorbereitung.
+2 Sind mehrere Fahrzeughalter beteiligt, tragen sie die Kosten entsprechend ihren Anteilen an der Beanspruchung des Feuerwehreinsatzes.
+3 Die Gebäudeversicherungsanstalt führt eine zentrale Inkassostelle und erlässt eine Verfügung über den Kostenersatz.
+4 Die Gebäudeversicherungsanstalt erlässt einen Tarif über die zu
+verrechnenden Kosten.
+6
+
+Gesetz über die Feuerpolizei und das Feuerwehrwesen
+
+861.1
+
+§ 29.15 1 Der Verursacher eines A-, B- oder C-Ereignisses trägt c. ABC-Schutz
+sämtliche Aufwendungen für den Einsatz und die nachfolgende Sanierung einschliesslich eines nach der Schwere des Ereignisses bemessenen Anteils an die Aufwendungen für
+a. den Unterhalt und Betrieb der Stützpunkte im Bereich des ABCSchutzes sowie des B-Regionallabors,
+b. die altersbedingte Erneuerung der für den ABC-Schutz erforderlichen Anlagen, Fahrzeuge, Maschinen, Ausrüstungen und Materialien,
+c. die Ausbildung im ABC-Schutz.
+2 Sind mehrere Verursacher beteiligt, tragen sie die Kosten entsprechend ihren Anteilen an der Verursachung.
+3 Die Gebäudeversicherungsanstalt führt eine zentrale Inkassostelle und erlässt eine Verfügung über den Kostenersatz.
+4 Die Gebäudeversicherungsanstalt und das Amt für Abfall, Wasser,
+Energie und Luft erlassen einen Tarif über die zu verrechnenden
+Kosten.
+5 Bei fehlendem, unbekanntem oder zahlungsunfähigem Verursacher kann die Gebäudeversicherungsanstalt den Gemeinden, die
+einen Stützpunkt für den ABC-Schutz betreiben, angemessenen Ersatz für die Kosten des Feuerwehreinsatzes leisten.
+§ 30.15 Die Gemeinden und die Gebäudeversicherungsanstalt Hoheitliche
+nehmen die ihnen durch dieses Gesetz und die kantonale Feuerwehr- Tätigkeit
+verordnung6 übertragenen Aufgaben im Feuerwehrwesen mit hoheitlichen Befugnissen wahr.
+§ 31.16 1 Die Gebäudeversicherungsanstalt kann Gemeinden und Subventionen
+Betrieben, die eine anerkannte Betriebsfeuerwehr oder einen Betriebslöschzug unterhalten, Subventionen für Bauten und Anschaffungen
+der Feuerwehr gewähren.
 2 Gemeinden mit Stützpunktfeuerwehr kann die Gebäudeversicherungsanstalt auch Subventionen an die Unterhalts- und Betriebskosten leisten. Sie kann die Kosten für die zusätzliche Stützpunktausrüstung sowie für Einsätze ausserhalb der Standortgemeinde
 übernehmen.
-3 Die Gebäudeversicherungsanstalt kann Gemeinden, Genossenschaften, Korporationen und Privaten Subventionen an die Erstellung
-und Erneuerung von Wasserversorgungsanlagen gewähren, soweit
-diese dem Feuerlöschwesen dienen.
-4 Die Subventionen richten sich nach der Finanzlage der Gebäudeversicherungsanstalt. Sie betragen, soweit dieses Gesetz nichts anderes
-bestimmt, höchstens 80% der beitragsberechtigten Kosten. Der Regierungsrat regelt die Einzelheiten.
+3 Die Gebäudeversicherungsanstalt kann Gemeinden, Genossenschaften, Korporationen und Privaten Subventionen an die Erstellung,
+Erneuerung und den Unterhalt von Hydranten gewähren, soweit diese
+dem Feuerlöschwesen dienen.
+4 Die Subventionen richten sich nach der Finanzlage der Gebäudeversicherungsanstalt. Der Regierungsrat regelt die Einzelheiten.
+
+1. 7. 09 - 65
+
+7
+
+861.1
+
+Gesetz über die Feuerpolizei und das Feuerwehrwesen
+
+Zentraler
+Materialeinkauf
+
+§ 31 a.15 Die Gebäudeversicherungsanstalt kann einen zentralen
+Einkauf von Feuerwehrmaterial und -fahrzeugen für die Feuerwehren
+betreiben. Sie kann auch damit zusammenhängende Leistungen anbieten und weitere Abnehmer beliefern.
 
 Übertragung
 von Aufgaben
@@ -287,14 +353,14 @@ b. Hilfeleistungspflicht
 § 34. Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe befindet, kann von der Feuerwehr zur Mithilfe bei Lösch-,
 Sicherungs- und Rettungsarbeiten herangezogen werden.
 
-d. Benützung
+c. Benützung
 von Sachen
 Dritter
 
 § 35. 1 Die Feuerwehr ist berechtigt, im Ernstfall und bei Übungen Liegenschaften und Gebäude Dritter zu benützen. Im Ernstfall
 kann sie auch Fahrzeuge und Geräte Dritter gegen angemessene Entschädigung benützen.
-2 Die Eigentümer sind bei grösseren Übungen vorgängig und im
-Ernstfall so bald als möglich vom Feuerwehrkommandanten zu orientieren.
+2 Die Übungs- oder Einsatzleitung orientiert die Eigentümer bei
+grösseren Übungen vorgängig oder im Ernstfall so bald als möglich.16
 3 Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu
 nehmen.
 
@@ -304,22 +370,26 @@ Vollzugsvorschriften
 Verordnung über das Feuerwehrwesen6.
 2 Alle übrigen Vollzugsvorschriften erlässt die Gebäudeversicherungsanstalt.
 
-6
+Rechtsschutz
+
+§ 37.16 1 Gegen Anordnungen der Feuerwehrorgane der Gemeinden kann an das Statthalteramt rekurriert werden. § 57 Abs. 3 des
+Gemeindegesetzes2 findet keine Anwendung.
+2 Gegen Anordnungen der Kantonalen Feuerwehr kann bei der
+Rekurskommission der Gebäudeversicherung Rekurs erhoben werden. Gegen Entscheide der Rekurskommission kann Beschwerde an
+das Verwaltungsgericht nach §§ 41–71 VRG3 erhoben werden.
+
+8
 
 Gesetz über die Feuerpolizei und das Feuerwehrwesen
 
 861.1
 
-§ 37.14 1 Gegen Anordnungen der Feuerwehrorgane der Gemein- Rechtsschutz
-den kann an das Statthalteramt rekurriert werden, das letztinstanzlich
-entscheidet. § 57 Abs. 3 des Gemeindegesetzes2 findet keine Anwendung.
-2 Gegen Anordnungen der Kantonalen Feuerwehr kann bei der
-Rekurskommission der Gebäudeversicherung Rekurs erhoben werden.
-
 III. Straf- und Schlussbestimmungen
-§ 38. Widerhandlungen gegen dieses Gesetz und die dazugehöri- Strafbestimgen Vollzugsvorschriften sowie gegen ausführende Verfügungen wer- mungen
-den mit Übertretungsstrafen gemäss §§ 1–3 des kantonalen Straf- und
-Vollzugsgesetzes4 geahndet.
+§ 38.16 1 Mit Busse wird bestraft, wer
+Strafa. gegen Anordnungen, die gestützt auf § 1 Abs. 1 erlassen worden bestimmungen
+sind, insbesondere gegen ein allgemeines Feuerverbot verstösst,
+b. gegen § 12 verstösst.
+2 In leichten Fällen kann ein Verweis erteilt werden.
 § 39. 1 Die §§ 21 Abs. 1 und 62–74 des Gesetzes über die Gebäude- Aufhebung bisherigen Rechts
 versicherung vom 28. Januar 1934 werden aufgehoben.
 2 Die aufgrund bisherigen Rechts erlassenen Ausführungsbestimmungen bleiben in Kraft, bis sie durch neue Vorschriften ersetzt oder
@@ -334,23 +404,11 @@ Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimme
 OS 46, 935 und GS VI, 573.
 LS 131.1.
 3 LS 175.2.
-4 LS 331.
+4 LS 520.
 5 LS 861.12.
 6 LS 861.2.
-2
-
-1. 4. 09 - 64
-
-7
-
-861.1
-
-7
-
-Gesetz über die Feuerpolizei und das Feuerwehrwesen
-
-In Kraft seit 1. Januar 1980.
-Text siehe OS 46, 942.
+7 In Kraft seit 1. Januar 1980.
+8 Text siehe OS 46, 942.
 9 Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
 10 Aufgehoben durch G vom 2. Juni 1991 (OS 51, 704). In Kraft seit 1. Juli 1991
@@ -359,10 +417,27 @@ seit 1. Januar 1991 (OS 51, 350).
 (OS 51, 706).
 12 Fassung gemäss G vom 28. September 1997 (OS 54, 374). In Kraft seit
 1. Januar 1998 (OS 54, 460).
-13 Eingefügt durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999
+2
+
+1. 7. 09 - 65
+
+9
+
+861.1
+
+13
+
+Gesetz über die Feuerpolizei und das Feuerwehrwesen
+
+Eingefügt durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999
 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
 14 Fassung gemäss Gesetz über die Gebäudeversicherung vom 7. Februar 1999
 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-8
+15 Eingefügt durch Gesetz über die Anpassung des Feuerwehrwesens an das
+Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383).
+In Kraft seit 1. Juni 2009.
+16 Fassung gemäss Gesetz über die Anpassung des Feuerwehrwesens an das
+Konzept Feuerwehr 2010 vom 1. Dezember 2008 (OS 64, 181; ABl 2008, 383).
+In Kraft seit 1. Juni 2009.
 
-8
+10
