@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20081201-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er décembre 2008)
+du 10 mai 2000 (Etat le 1er juin 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -167,7 +167,7 @@ c.
 pépinières et cultures fruitières, y compris les cultures de plantes vivaces et
 d’arbustes.
 
-2 ...6
+2 …6
 
 Art. 7
 
@@ -221,8 +221,7 @@ par le droit public de l’Etat d’envoi;
 b.
 
 le personnel des missions permanentes auprès des organisations internationales avec lesquelles la Suisse a conclu un accord de siège, dans la mesure
-où il accomplit des tâches relevant de la puissance publique ou dans la mesure où ses relations de travail sont réglées par le droit public de l’Etat
-d’envoi;
+où il accomplit des tâches relevant de la puissance publique ou dans la mesure où ses relations de travail sont réglées par le droit public de l’Etat d’envoi;
 
 c.
 
@@ -231,7 +230,8 @@ conclu un accord de siège;
 
 d.
 
-le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et aériens, sous réserve des dérogations résultant d’accords internationaux.
+le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et
+aériens, sous réserve des dérogations résultant d’accords internationaux.
 
 2 Le Secrétariat d’Etat à l’économie (office fédéral) dresse, en accord avec la Direction du droit international public du Département fédéral des affaires étrangères, la
 liste des organisations qui remplissent les conditions fixées à l’al. 1, let. b et c.
@@ -257,17 +257,16 @@ de la définition des objectifs, de l’exécution et de la répartition de cett
 2 Le terme de recherche s’applique, outre à la recherche fondamentale, à la recher-
 
 che appliquée, mais n’englobe pas leur application pratique, à savoir le développement et la production.
+3 Le personnel technique et le personnel administratif engagés dans la recherche sont
 
+soumis aux dispositions de la loi et de ses ordonnances concernant la durée du travail et du repos.
 4
 
 O 1 relative à la loi sur le travail
 
-822.111
-
-3 Le personnel technique et le personnel administratif engagés dans la recherche sont
-
-soumis aux dispositions de la loi et de ses ordonnances concernant la durée du travail et du repos.
 Art. 11
+
+822.111
 
 Activité artistique indépendante
 (art. 3, let. d, LTr)
@@ -280,7 +279,7 @@ Art. 12
 Médecins-assistants, éducateurs et assistants sociaux
 (art. 3, let. e, LTr)
 
-1 ...8
+1 …8
 2 Sont réputées éducateurs les personnes ayant achevé une formation pédagogique
 
 spécialisée reconnue ou une formation de base suivie d’une formation complémentaire équivalente.
@@ -312,6 +311,7 @@ son domicile.
 4 Le temps qu’un travailleur consacre à une formation complémentaire ou continue,
 
 soit sur ordre de l’employeur, soit, en vertu de la loi, parce que son activité professionnelle l’exige, est réputé temps de travail.
+
 8
 
 Abrogé par le ch. I de l’O du 7 avril 2004, avec effet au 1er janv. 2005 (RO 2004 2411).
@@ -648,7 +648,8 @@ l’entreprise, directement provoquées par un cas de force majeure;
 
 e.
 
-nécessité de parer ou de remédier à des perturbations dans l’approvisionnement en énergie ou en eau ainsi que dans la circulation des transports publics ou privés;
+nécessité de parer ou de remédier à des perturbations dans l’approvisionnement en énergie ou en eau ainsi que dans la circulation des transports
+publics ou privés;
 
 f.
 
@@ -696,10 +697,9 @@ d’événements de société ou de manifestations d’ordre culturel ou sportif
 procédant des spécificités et coutumes locales ou des besoins particuliers de
 la clientèle.
 
-2 Il y a besoin urgent de travail de nuit au sens de l’art. 17, al. 4, de la loi lors-
+2 Il y a besoin urgent de travail de nuit au sens de l’art. 17, al. 4, de la loi lorsqu’une
 
-qu’une entreprise dont le système d’organisation du temps de travail comporte deux
-équipes:
+entreprise dont le système d’organisation du temps de travail comporte deux équipes:
 a.
 
 est régulièrement tributaire d’une durée d’exploitation de 18 heures en raison de sa charge quotidienne de travail;
@@ -724,7 +724,8 @@ Indispensabilité du travail de nuit et du dimanche
 peuvent être interrompus ou reportés, notamment en raison:
 a.
 
-des inconvénients majeurs et inacceptables que leur interruption ou leur report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
+des inconvénients majeurs et inacceptables que leur interruption ou leur
+report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
 
 b.
 
@@ -917,7 +918,8 @@ supplémentaire
 1 Le temps de repos supplémentaire selon l’art. 17b, al. 3, let. a et b, de la loi n’est
 
 pas dû lorsque la durée maximale du travail hebdomadaire fixée par le système
-d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un emploi à temps complet:
+d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un
+emploi à temps complet:
 a.
 
 35 heures, pauses comprises, en cas de durée de poste réduite à 7 heures en
@@ -981,9 +983,9 @@ Travail en équipes
 Travail en équipes et rotation des équipes
 (art. 25, 6, al. 2, et 26, LTr)
 
-1 Il y a travail en équipes lorsque deux ou plusieurs groupes de travailleurs se re-
+1 Il y a travail en équipes lorsque deux ou plusieurs groupes de travailleurs se
 
-layent dans un ordre échelonné et alternant à un même poste de travail d’après un
+relayent dans un ordre échelonné et alternant à un même poste de travail d’après un
 horaire déterminé.
 2 L’aménagement du travail en équipes prend en considération les connaissances
 
@@ -1009,7 +1011,8 @@ c.
 9
 10
 
-le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une période de repos ou de repos compensatoire légale.
+le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une
+période de repos ou de repos compensatoire légale.
 
 Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5181).
@@ -1238,7 +1241,8 @@ la confirmation du consentement du travailleur;
 
 f.
 
-le résultat de l’examen médical concernant l’aptitude du travailleur, pour autant qu’il soit prévu par la loi ou par l’ordonnance;
+le résultat de l’examen médical concernant l’aptitude du travailleur, pour
+autant qu’il soit prévu par la loi ou par l’ordonnance;
 
 g.
 
@@ -1438,13 +1442,13 @@ le soutien de l’employeur aux travailleurs assumant des tâches d’éducation
 ou de prise en charge au sens de l’art. 36 de la loi, pour leur permettre
 d’assumer eux-mêmes ces charges ou de les confier à des tiers.
 
-Chapitre 411 ...
+Chapitre 411 …
 Art. 47 à 59
 
 11
 
-Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
-effet au 1er janv. 2008 (RS 822.115).
+Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs,
+avec effet au 1er janv. 2008 (RS 822.115).
 
 21
 
@@ -1896,7 +1900,8 @@ veiller à l’uniformité de l’application du droit;
 
 b.
 
-d’assurer la formation continue et le perfectionnement professionnel des autorités d’exécution;
+d’assurer la formation continue et le perfectionnement professionnel des
+autorités d’exécution;
 
 c.
 
@@ -2034,8 +2039,8 @@ Protection des travailleurs
 
 b.
 
-de conseiller, en matière d’application de la loi et des ordonnances, les employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes
-chargées de tâches prévues par la loi;
+de conseiller, en matière d’application de la loi et des ordonnances, les
+employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes chargées de tâches prévues par la loi;
 
 c.
 
@@ -2079,7 +2084,8 @@ Communication et présentation de rapports
 
 a.
 
-la composition des autorités d’exécution et les autorités de recours qu’ils désignent, conformément à l’art. 41, al. 1, de la loi;
+la composition des autorités d’exécution et les autorités de recours qu’ils
+désignent, conformément à l’art. 41, al. 1, de la loi;
 
 b.
 
@@ -2092,12 +2098,15 @@ les ordonnances cantonales d’exécution ainsi que toutes leurs modifications;
 
 d.
 
-les décisions concernant les mesures d’ordre administratif, les décisions pénales et les ordonnances de non-lieu en version intégrale et motivée.
+les décisions concernant les mesures d’ordre administratif, les décisions
+pénales et les ordonnances de non-lieu en version intégrale et motivée.
 
-2 Les cantons communiquent annuellement à l’office fédéral les données que re-
+2 Les
 
-quiert l’établissement du rapport à l’intention de l’Organisation internationale du
+cantons communiquent annuellement à l’office fédéral les données que
+requiert l’établissement du rapport à l’intention de l’Organisation internationale du
 travail et celles qui sont nécessaires à l’exercice de la haute surveillance.
+
 3 Les données que requiert l’office fédéral sont communiquées dans les trois mois
 
 qui suivent l’année de référence.
@@ -2219,158 +2228,153 @@ Section 2
 
 Systèmes d’information et de documentation
 
-Art. 85
+Art. 8521
 
-Registre des entreprises
-(art. 44b LTr)
+Système d’information et de documentation de la Confédération
+(art. 44b LTr, art. 96 LAA)
 
-1 L’office fédéral tient, aux fins d’assumer ses tâches légales, un registre des entre-
+1 L’office fédéral exploite, dans le cadre de son activité de surveillance et d’exécu-
 
-prises (RE) pour:
+tion, un système d’information et de documentation automatisé pour:
+
+21
 
 32
 
 a.
 
-les entreprises industrielles selon l’art. 5 de la loi;
+les permis concernant la durée du travail;
 
 b.
 
-les entreprises bénéficiant de permis de longue durée concernant le temps de
-travail;
+les procédures d’approbation des plans selon l’art. 7, al. 4, de la loi;
 
-c.
-
-les entreprises visitées dans le cadre de la haute surveillance et de l’exécution;
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
 
 O 1 relative à la loi sur le travail
 
-d.
-
 822.111
 
-les entreprises soumises à la procédure d’approbation des plans selon l’art. 7,
-al. 4, LTr.
-
-2 Le registre des entreprises comporte les données suivantes:
-
-a.
-
-nom et adresse de l’entreprise et de l’employeur;
-
-b.
-
-nombre de travailleurs au moment de l’assujettissement au sens de l’art. 5,
-al. 2, let. a, de la loi;
-
 c.
 
-numéros d’identification significatifs (numéros RE);
+la banque de données sur le droit du travail, qui contient des informations
+générales sur le droit du travail public et privé;
 
 d.
-
-activité économique;
-
-e.
-
-dangers particuliers selon l’art. 5, al. 2, let. c, de la loi;
-
-f.
-
-dates de l’enregistrement au RE et de la radiation de l’inscription;
-
-g.
-
-procès-verbaux des visites d’entreprise;
-
-h.
-
-plans et descriptifs, approbation des plans, autorisations d’exploiter, analyses
-de risques, expertises, décisions, dénonciations et sanctions pénales;
-
-i.
-
-motif de l’inscription au registre.
-
-3 Pour autant que l’exige l’accomplissement de ses tâches, l’autorité cantonale tient,
-
-pour toutes les entreprises assujetties à la loi, un RE cantonal comportant les données citées à l’al. 2.
-Art. 86
-
-Système automatisé d’information et de documentation
-(art. 44b LTr, art. 97a LAA)
-
-1 Aux fins de traiter et de gérer les activités de surveillance et d’exécution, l’office
-
-fédéral met en place un système automatisé d’information et de documentation pour:
-a.
-
-le registre des entreprises;
-
-b.
-
-l’assujettissement des entreprises industrielles;
-
-c.
-
-les procédures d’approbation des plans et d’autorisation d’exploiter;
-
-d.
-
-les permis concernant la durée du travail et du repos;
-
-e.
-
-la banque de données sur le droit du travail (renseignements et fichier);
-
-f.
 
 la banque de données sur l’exécution, gérée par la Commission fédérale de
-coordination pour la sécurité au travail;
+coordination pour la sécurité au travail (CFST) et contenant les données relatives à l’activité d’inspection des organes d'exécution de la loi et de la LAA;
 
-g.
+e.
 
 les visites d’entreprises;
 
-h.
+f.
 
 la gestion des adresses.
 
-2 Les données non sensibles au sens de l’al. 1, let. a, b, c, f et g, peuvent faire l’objet
+2 Le système contient pour chaque entreprise:
 
-d’une connexion avec les systèmes automatisés d’information et de documentation
-gérés par les autorités d’exécution et de surveillance de la loi et de la loi fédérale du
-20 mars 1981 sur l’assurance-accidents, afin de permettre, sur la base d’une procédure d’appel, l’accès mutuel aux données.
+a.
+
+le nom, l’adresse et le numéro d’identification;
+
+b.
+
+le statut (entreprise industrielle ou non industrielle);
+
+c.
+
+le type d’activité économique;
+
+d.
+
+la date de l’enregistrement dans le système ainsi que la date de l’effacement.
+
+3 Le système peut contenir en outre:
+
+a.
+
+des plans, des descriptifs de plans, des approbations des plans et des autorisations d’exploiter selon l’art. 7, al. 4, de la loi;
+
+b.
+
+des procès-verbaux de visites d’entreprises;
+
+c.
+
+le motif de l’inscription dans le système;
+
+d.
+
+des décisions, des analyses de risques, des expertises, des dénonciations et
+des sanctions pénales.
+
+Art. 8622
+
+Systèmes d’information et de documentation des cantons
+(art. 44b LTr)
+
+1 L’autorité
+
+cantonale exploite, dans le cadre de son activité de surveillance et
+d’exécution, un système d’information et de documentation sur les entreprises
+industrielles.
+2 Le système contient pour chaque entreprise industrielle:
+
+22
+
+a.
+
+les données visées à l’art. 85, al. 2;
+
+b.
+
+l’indication de la lettre de l’art. 5, al. 2, de la loi selon laquelle l’entreprise a
+été assujettie;
+
+c.
+
+les plans, les descriptifs de plans, les approbations des plans et les autorisations d’exploiter.
+
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
 
 33
 
 822.111
-Art. 87
+Art. 8723
 
 Protection des travailleurs
 
 Echange de données et sécurité des données
-(art. 44, al. 2, et 44b, LTr)
+(art. 44, al. 2, 44a et 44b LTr)
 
-1 Les cantons et la Confédération s’accordent mutuellement accès à leurs données,
+1 Les
 
-pour autant que l’exige l’accomplissement de leur tâche légale.
-2 Les cantons qui participent au système automatisé d’information et de documenta-
+autorités de la Confédération et des cantons qui sont compétentes pour
+l’exécution de la loi ou de la LAA s’accordent mutuellement accès à leurs données,
+pour autant que l’accomplissement de leurs tâches l’exige. L’autorité cantonale
+communique sans délai à l’office fédéral en particulier les données visées à l’art. 86,
+al. 2, let. a et b.
 
-tion ont qualité pour consulter librement les données non sensibles. Il en va de même
-pour la Confédération, eu égard à la réciprocité de ce droit.
-3 L’accès aux données sensibles doit être motivé dans le cadre de l’entraide judi-
+2 Les autorités de la Confédération et des cantons peuvent connecter leurs systèmes
 
-ciaire.
-4 La Confédération et les cantons prennent les mesures qui s’imposent de façon à
+d’information et de documentation automatisés.
+3 Là où une telle connexion existe, elles s’octroient mutuellement la possibilité de
 
-interdire l’accès des données à des tiers non autorisés.
+consulter toutes les données non sensibles.
+4 L’office fédéral et les cantons prennent les mesures qui s’imposent pour empêcher
+
+les tiers non autorisés d’accéder aux données.
 Art. 88
 
 Saisie, modification et archivage de données
 (art. 44b LTr)
 
 1 Les données personnelles sont gérées de façon centralisée par l’office fédéral pour
+
 la Confédération, par l’autorité compétente en la matière pour le canton.
 2 Les données personnelles sont, pour autant qu’elles ne doivent pas être transmises
 
@@ -2391,7 +2395,12 @@ Disposition pénale
 La poursuite pénale pour violation de la protection des données ou infraction à
 l’obligation de renseigner est régie par la loi fédérale du 19 juin 1992 sur la protection des données.
 
+23
+
 34
+
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
 
 O 1 relative à la loi sur le travail
 
@@ -2404,7 +2413,7 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail21 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail24 est abrogée.
 
 Section 2
 
@@ -2417,7 +2426,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9322
+Art. 9325
 
 Section 3
 
@@ -2429,11 +2438,11 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles23.
+de données personnelles26.
 
-21
-22
-23
+24
+25
+26
 
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
@@ -2539,7 +2548,8 @@ Protection des travailleurs
 Travail de nuit et du dimanche pour le creusement et les tâches imposées par la
 sécurité.
 15. Industrie horlogère
-Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
+Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie
+mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
 chronomètres.
 16. Industrie électronique
 Travail de nuit et du dimanche pour la production de circuits intégrés (microélectronique).
