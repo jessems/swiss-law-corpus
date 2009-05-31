@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20295/fr"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/20296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "pdf"
 ---
@@ -73,9 +73,11 @@ pour les personnes admises à titre provisoire
 65.–
 i) pour le remplacement du livret pour étrangers
 65.–
-j) pour le changement d’une adresse à l’intérieur
-du canton ou de la commune de domicile
-et pour le changement d’adresse d’un frontalier
+j) pour le changement d’une adresse à l’intérieur du
+canton ou de la commune de domicile et pour le
+changement d’adresse d’un frontalier, ou pour le
+changement d’adresse dans le système d’information
+central sur la migration (SYMIC)
 25.–
 k) pour toute autre modification du livret pour étrangers
 65.–
@@ -123,7 +125,7 @@ f) pour la suspension provisoire de la décision de renvoi
 g) pour la levée de la décision de renvoi
 h) pour l’autorisation préalable en dérogation
 aux conditions d’admission
-i) pour l’octroi d’un visa de retour
+i) …
 j) pour la prolongation de la durée d’un visa
 k) pour l’annonce d’arrivée et de départ
 l) pour la délivrance d’une déclaration de domicile
@@ -148,7 +150,6 @@ b) pour les frais de port, de téléphone ou de fax
 60.–
 90.–
 60.– à 120.–
-45.–
 45.–
 30.–
 30.–
