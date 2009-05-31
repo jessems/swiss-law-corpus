@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Verordnung vom 17. Mai 1972 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20090101-de-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20090601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 952.02
 
 (Bankenverordnung, BankV1)2
-vom 17. Mai 1972 (Stand am 1. Januar 2009)
+vom 17. Mai 1972 (Stand am 1. Juni 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 4 Absatz 2, 4bis Absatz 2,
@@ -59,7 +59,7 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 1989, in Kraft seit 1. Jan. 1990
 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
 7
-Aufgehoben durch Art. 57 Ziff. 1 der Börsenverodnung vom 2. Dez. 1996 (SR 954.11).
+Aufgehoben durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996 (SR 954.11).
 
 1
 
@@ -319,7 +319,7 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
 Fassung gemäss Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
 1. Febr. 1997 (SR 954.11).
-Aufgehoben durch Art. 57 Ziff. 1 der Börsenverodnung vom 2. Dez. 1996 (SR 954.11).
+Aufgehoben durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996 (SR 954.11).
 
 5
 
@@ -659,6 +659,17 @@ Zu verrechnende kurzfristige Verbindlichkeiten43
 1 Zu verrechnen sind folgende kurzfristige Verbindlichkeiten, wenn sie innerhalb
 
 eines Monats fällig werden:44
+
+38
+39
+40
+41
+42
+43
+44
+
+10
+
 a.
 
 Bankenkreditoren auf Sicht oder auf Zeit;
@@ -684,20 +695,6 @@ f.
 
 unter den sonstigen Passiven bilanzierte Verbindlichkeiten.
 
-2 Die gegen Verpfändung liquider Aktiven eingegangenen kurzfristigen Verbind-
-
-lichkeiten (Art. 16 Abs. 3) dürfen vorweg abgezogen werden und fallen nicht in die
-Verrechnung.45
-38
-39
-40
-41
-42
-43
-44
-
-10
-
 Fassung gemäss Ziff. I der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1988 106).
 Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. Jan. 2005
@@ -715,9 +712,13 @@ Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. Jan. 2005
 
 Bankenverordnung
 
-Art. 1846
-
 952.02
+
+2 Die gegen Verpfändung liquider Aktiven eingegangenen kurzfristigen Verbind-
+
+lichkeiten (Art. 16 Abs. 3) dürfen vorweg abgezogen werden und fallen nicht in die
+Verrechnung.45
+Art. 1846
 
 Unterlegungssatz, Meldepflicht und Konsolidierung47
 
@@ -747,6 +748,7 @@ Artikel 16 halten.
 2 Die Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die
 
 Summe:
+a.
 
 45
 46
@@ -756,16 +758,8 @@ Summe:
 50
 51
 52
-53
-
-a.
 
 der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Artikel 25 Absatz 1 Ziffern 2.3–2.5 ausgewiesenen Einlagen;
-
-b.
-
-der Einlagen nach Buchstabe a, die nach den Artikeln 37b des Gesetzes
-und 23 der Bankenkonkursverordnung vom 30. Juni 2005 (BKV)53 privilegiert sind;
 
 Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 2875).
@@ -782,28 +776,31 @@ Fassung gemäss Anhang 7 Ziff. 1 Eigenmittelverordnung vom 29. Sept. 2006, in Kr
 seit 1. Jan. 2007 (SR 952.03).
 Aufgehoben durch Ziff. I der V vom 24. März 2004 (AS 2004 2875). Fassung gemäss
 Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4849).
-SR 952.812.32
 
 11
 
 952.02
-c.
+b.
 
 Kredit
 
-der Einlagen nach Buchstabe b, die pro Einleger nicht mehr als 5000 Franken
-betragen.
+der Einlagen nach Buchstabe a, die nach den Artikeln 37b des Gesetzes
+und 23 der Bankenkonkursverordnung vom 30. Juni 2005 (BKV)53 privilegiert sind;
 
-3 Die FINMA berechnet gestützt auf die nach Absatz 2 Buchstabe b gemeldeten
+c.54 der Einlagen nach Buchstabe b, die nach Artikel 37h des Gesetzes gesichert
+sind.
+3 Die FINMA berechnet gestützt auf die nach Absatz 2 Buchstabe c gemeldeten
 
-Angaben die erforderliche Zusatzliquidität und teilt diese den einzelnen Banken mit.
+Angaben die erforderliche Zusatzliquidität und teilt diese den einzelnen Banken
+mit.55
 4 Die Zusatzliquidität ist jeweils ab dem 1. Juli anteilmässig sicherzustellen.
 5 Die
 
 FINMA kann ausnahmsweise verlangen, dass einzelne Banken den nach
-Absatz 2 Buchstabe b zu meldenden Betrag in geeigneter Weise offen legen, wenn
-dies zum Schutz der nicht privilegierten Gläubiger als notwendig erscheint.
-Art. 2054
+Absatz 2 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn
+dies zum Schutz der nicht privilegierten Gläubiger als notwendig erscheint.56
+
+Art. 2057
 
 Liquiditätsausweis
 
@@ -815,10 +812,10 @@ dität bei.
 Banken haben vierteljährlich einen Liquiditätsausweis zu erstellen. Die
 FINMA legt ein entsprechendes Formular fest.
 
-6.55…
+6.58…
 Art. 21−22
 
-7.56 Jahresrechnungen
+7.59 Jahresrechnungen
 Art. 23
 
 Inhalt
@@ -827,6 +824,34 @@ Inhalt
 
 Sie wird durch den Jahresbericht ergänzt; dieser enthält auch Angaben über alle
 wesentlichen Ereignisse, die nach dem Bilanzstichtag eingetreten sind.
+53
+54
+55
+56
+57
+58
+59
+
+12
+
+SR 952.812.32
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 2875).
+Aufgehoben durch Anhang 7 Ziff. 1 Eigenmittelverordnung vom 29. Sept. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 952.03).
+Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 253).
+
+Bankenverordnung
+
+952.02
+
 2 Banken, die eine Bilanzsumme von wenigstens 100 Millionen Franken ausweisen
 
 und das Bilanzgeschäft in wesentlichem Umfang betreiben, müssen als weiteren
@@ -839,23 +864,6 @@ Konzernrechnung
 
 oder mehreren Gesellschaften beteiligt oder übt sie auf diese in anderer Weise einen
 beherrschenden Einfluss aus (Bankkonzern), so erstellt sie zusätzlich eine konsolidierte Jahresrechnung (Konzernrechnung). Sind die beherrschten Gesellschaften für
-54
-55
-56
-
-12
-
-Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 2875).
-Aufgehoben durch Anhang 7 Ziff. 1 Eigenmittelverordnung vom 29. Sept. 2006,
-mit Wirkung seit 1. Jan. 2007 (SR 952.03).
-Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 253).
-
-Bankenverordnung
-
-952.02
-
 die Zielsetzungen der Konzernrechnung unwesentlich, ist keine Konzernrechnung zu
 erstellen.
 2 Die Konzernrechnung wird nach den allgemein anerkannten Grundsätzen der Kon-
@@ -911,6 +919,13 @@ Zwischenabschluss
 
 halbjährlich einen Zwischenabschluss, konsolidierungspflichtige Banken einen konsolidierten Zwischenabschluss erstellen.
 2 Der Zwischenabschluss besteht aus Bilanz und Erfolgsrechnung.
+
+13
+
+952.02
+
+Kredit
+
 3 Die Zwischenabschlüsse sind nach den gleichen Grundsätzen zu erstellen und zu
 
 bewerten wie die Jahresrechnung.
@@ -924,13 +939,6 @@ Ordnungsmässige Rechnungslegung
 
 so aufzustellen, dass die Vermögens-, Finanz- und Ertragslage der Bank möglichst
 zuverlässig beurteilt werden kann.
-
-13
-
-952.02
-
-Kredit
-
 2 Die Rechnungslegung erfolgt insbesondere nach den Grundsätzen der:
 
 a.
@@ -996,6 +1004,19 @@ Gliederung der Bilanz
 1.3
 1.4
 1.5
+14
+
+Aktiven
+Flüssige Mittel
+Forderungen aus Geldmarktpapieren
+Forderungen gegenüber Banken
+Forderungen gegenüber Kunden
+Hypothekarforderungen
+
+Bankenverordnung
+
+952.02
+
 1.6
 1.7
 1.8
@@ -1005,14 +1026,8 @@ Gliederung der Bilanz
 1.12
 1.13
 1.13.1
-14
+1.13.2
 
-Aktiven
-Flüssige Mittel
-Forderungen aus Geldmarktpapieren
-Forderungen gegenüber Banken
-Forderungen gegenüber Kunden
-Hypothekarforderungen
 Handelsbestände in Wertschriften und Edelmetallen
 Finanzanlagen
 Beteiligungen
@@ -1022,13 +1037,6 @@ Sonstige Aktiven
 Nicht einbezahltes Gesellschaftskapital
 Total Aktiven
 Total nachrangige Forderungen
-
-Bankenverordnung
-
-952.02
-
-1.13.2
-
 Total Forderungen gegenüber Konzerngesellschaften und qualifiziert
 Beteiligten
 
@@ -1104,6 +1112,12 @@ Verpflichtungskredite
 Derivative Finanzinstrumente
 Treuhandgeschäfte
 
+15
+
+952.02
+
+Kredit
+
 2 Für eine Bank wesentliche weitere Positionen sind in der Bilanz oder im Anhang
 
 zusätzlich auszuweisen. Positionen ohne Saldo können weggelassen werden. Unwesentliche Positionen können sachgerecht zusammengefasst werden.
@@ -1111,13 +1125,6 @@ zusätzlich auszuweisen. Positionen ohne Saldo können weggelassen werden. Unwes
 können wahlweise in der entsprechenden Position auf der Aktivseite direkt verrechnet oder auf der Passivseite unter der Position Wertberichtigungen und Rückstellungen nach Absatz 1 Ziffer 2.9 ausgewiesen werden. Die gewählte Methode ist stetig
 anzuwenden und unter den Bewertungsgrundsätzen im Anhang anzugeben. Die
 direkt verrechneten Wertberichtigungen sind ebenfalls im Anhang auszuweisen.
-
-15
-
-952.02
-
-Kredit
-
 4 Auf
 
 den gesonderten Ausweis der Reserven für allgemeine Bankrisiken nach
@@ -1164,9 +1171,6 @@ Ertrag und Aufwand aus dem ordentlichen Bankgeschäft
 1.4.6
 1.5
 1.5.1
-1.5.2
-1.5.3
-1.6
 
 Erfolg aus dem Zinsengeschäft
 Zins- und Diskontertrag
@@ -1190,6 +1194,15 @@ Anderer ordentlicher Aufwand
 Subtotal übriger ordentlicher Erfolg
 Geschäftsaufwand
 Personalaufwand
+
+16
+
+Bankenverordnung
+
+1.5.2
+1.5.3
+1.6
+
 Sachaufwand
 Subtotal Geschäftsaufwand
 Bruttogewinn
@@ -1202,21 +1215,15 @@ Jahresgewinn/Jahresverlust
 2.2
 2.3
 2.4
-
-Bruttogewinn
-Abschreibungen auf dem Anlagevermögen
-Wertberichtigungen, Rückstellungen und Verluste
-Zwischenergebnis
-
-16
-
-Bankenverordnung
-
 2.5
 2.6
 2.7
 2.8
 
+Bruttogewinn
+Abschreibungen auf dem Anlagevermögen
+Wertberichtigungen, Rückstellungen und Verluste
+Zwischenergebnis
 Ausserordentlicher Ertrag
 Ausserordentlicher Aufwand
 Steuern
@@ -1265,12 +1272,6 @@ wenn der Jahresgewinn oder der Jahresverlust in wesentlichem Ausmass durch ausse
 
 fer 1.1.2 kann weggelassen werden, wenn der Refinanzierungsaufwand für Handelsgeschäfte in der Position Erfolg aus dem Handelsgeschäft nach Absatz 1 Ziffer 1.3 verrechnet und der Zins- und Dividendenertrag aus den Handelsbeständen
 ebenfalls in dieser Position ausgewiesen wird.
-6 Banken, welche nach Artikel 23b Zwischenabschlüsse erstellen müssen, können
-
-die Erfolgsrechnung auf den Ausweis bis zur Position Bruttogewinn nach Absatz 1
-Ziffer 1.6 beschränken; in diesem Fall müssen anstelle der Positionen nach Absatz 1
-Ziffer 2 der Risikoverlauf sowie die Wertberichtigungen und Rückstellungen erläutert werden. Im Übrigen ist die Erfolgsrechnung des Zwischenabschlusses nach
-Absatz 1 zu gliedern.
 
 17
 
@@ -1278,6 +1279,12 @@ Absatz 1 zu gliedern.
 
 Kredit
 
+6 Banken, welche nach Artikel 23b Zwischenabschlüsse erstellen müssen, können
+
+die Erfolgsrechnung auf den Ausweis bis zur Position Bruttogewinn nach Absatz 1
+Ziffer 1.6 beschränken; in diesem Fall müssen anstelle der Positionen nach Absatz 1
+Ziffer 2 der Risikoverlauf sowie die Wertberichtigungen und Rückstellungen erläutert werden. Im Übrigen ist die Erfolgsrechnung des Zwischenabschlusses nach
+Absatz 1 zu gliedern.
 Art. 25b
 
 Gliederung der Mittelflussrechnung
@@ -1311,9 +1318,8 @@ Art. 25c
 
 Gliederung des Anhanges
 
-1 Im Einzelabschluss hat der Anhang mindestens folgende Informationen zu enthal-
+1 Im Einzelabschluss hat der Anhang mindestens folgende Informationen zu enthalten:
 
-ten:
 1
 
 Erläuterungen über den Umfang der einzelnen Geschäftsbereiche und
@@ -1352,6 +1358,12 @@ und Verpflichtungen, die zu Marktwerten bewertet werden (Handelsbestände) und d
 
 Firmenname, Sitz, Geschäftstätigkeit, Gesellschaftskapital und Beteiligungsquote (Stimm- und Kapitalanteile sowie allfällige vertragliche Bindungen) der wesentlichen Beteiligungen;
 
+18
+
+Bankenverordnung
+
+952.02
+
 3.4
 
 Anlagespiegel;
@@ -1363,13 +1375,8 @@ Brandversicherungswerte anzugeben;
 
 3.4.2
 
-Anzugeben ist ebenfalls der Gesamtbetrag der nicht bilanzierten Leasingverbindlichkeiten;
-
-18
-
-Bankenverordnung
-
-952.02
+Anzugeben ist ebenfalls der Gesamtbetrag der nicht bilanzierten
+Leasingverbindlichkeiten;
 
 3.5
 
@@ -1439,6 +1446,12 @@ Privatbankiers können auf die Angaben nach Ziffer 3.10 verzichten;
 
 Nachweis des Eigenkapitals und dessen Veränderung vor Gewinnverwendung/Verlustausgleich;
 
+19
+
+952.02
+
+Kredit
+
 3.12
 
 Fälligkeitsstruktur des Umlaufvermögens, der Finanzanlagen und des
@@ -1453,11 +1466,6 @@ Forderungen und Verpflichtungen gegenüber verbundenen Gesellschaften sowie Orga
 Aufgliederung der Aktiven und Passiven nach In- und Ausland gemäss
 Domizilprinzip, sofern die Bank eine Bilanzsumme von wenigstens
 1 Milliarde Franken oder mehr als 50 Beschäftigte aufweist;
-19
-
-952.02
-
-Kredit
 
 3.15
 
@@ -1524,6 +1532,12 @@ mit dem Handelserfolg verrechnet wird;
 Zweckmässige Aufgliederung des Erfolges aus dem Handelsgeschäft
 nach Geschäftssparten;
 
+20
+
+Bankenverordnung
+
+952.02
+
 5.3
 
 Aufgliederung der Position Personalaufwand in Gehälter, Sozialleistungen und übriger Personalaufwand;
@@ -1534,12 +1548,6 @@ Aufgliederung der Position Sachaufwand in Raumaufwand, in Aufwand
 für EDV, Maschinen, Mobiliar, Fahrzeuge und übrige Einrichtungen und
 in übriger Geschäftsaufwand;
 
-20
-
-Bankenverordnung
-
-952.02
-
 5.5
 
 Erläuterungen zu wesentlichen Verlusten, ausserordentlichen Erträgen
@@ -1547,7 +1555,7 @@ und Aufwänden sowie zu wesentlichen Auflösungen von stillen Reserven, Reserven
 
 5.6
 
-Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts57); die Aufwertungen
+Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts60); die Aufwertungen
 sind zu begründen;
 
 5.7
@@ -1586,13 +1594,8 @@ kann, sind grundsätzlich nach der Equity-Methode zu erfassen. Sie können jedoc
 nach der Quotenkonsolidierung einbezogen werden, wenn die Vorschriften über die
 eigenen Mittel eine solche vorschreiben. Ein bedeutender Einfluss wird bei einer
 Beteiligung ab 20 Prozent am stimmberechtigten Kapital angenommen.
-4 Versicherungsgesellschaften sind grundsätzlich nach Absatz 3 zu behandeln; im
 
-Falle einer Mehrheitsbeteiligung oder einer Beherrschung auf andere Weise können
-sie vollkonsolidiert werden. In beiden Fällen sind wesentliche Einflüsse auf einzelne
-Positionen der Jahresrechnung im Anhang aufzuzeigen.
-
-57
+60
 
 SR 220
 
@@ -1602,6 +1605,11 @@ SR 220
 
 Kredit
 
+4 Versicherungsgesellschaften sind grundsätzlich nach Absatz 3 zu behandeln; im
+
+Falle einer Mehrheitsbeteiligung oder einer Beherrschung auf andere Weise können
+sie vollkonsolidiert werden. In beiden Fällen sind wesentliche Einflüsse auf einzelne
+Positionen der Jahresrechnung im Anhang aufzuzeigen.
 5 Beteiligungen
 
 von 50 Prozent an Gemeinschaftsunternehmen können nach der
@@ -1650,7 +1658,13 @@ erfassten und der übrigen nicht konsolidierten Beteiligungen auszuweisen.
 auszuweisen.
 4 Artikel 25a Absätze 2 sowie 4–6 sind ebenfalls anzuwenden.
 
+22
+
+Bankenverordnung
+
 Art. 25h
+
+952.02
 
 Gliederung der Konzernmittelflussrechnung
 
@@ -1660,13 +1674,7 @@ und 3 zu gliedern.
 2 Die Positionen sind den Besonderheiten der Konzernrechnung entsprechend zu
 
 erweitern.
-22
-
-Bankenverordnung
-
 Art. 25i
-
-952.02
 
 Anhang der Konzernrechnung
 
@@ -1713,6 +1721,13 @@ jedermann, der es verlangt, zur Verfügung zu stellen.
 
 schweizerischen Zeitung zu veröffentlichen; sie können auch von einem Bankenverband gemeinsam in einer gedruckten Übersicht herausgegeben werden, welche
 wie die übrigen Zwischenabschlüsse zu veröffentlichen ist.
+
+23
+
+952.02
+
+Kredit
+
 3 Privatbankiers, die sich öffentlich zur Annahme fremder Gelder empfehlen, sowie
 
 Banken mit einer Bilanzsumme von weniger als 5 Millionen Franken können sich
@@ -1721,13 +1736,7 @@ Schalter der Öffentlichkeit zur Einsicht zur Verfügung zu halten.
 4 Der FINMA und der Schweizerischen Nationalbank sind je drei Exemplare des
 
 Geschäftsberichtes und des Zwischenabschlusses einzusenden.
-
-23
-
-952.02
 Art. 27
-
-Kredit
 
 Fristen für die Veröffentlichung
 
@@ -1748,15 +1757,30 @@ sind die Richtlinien der FINMA zu befolgen.
 2 Die FINMA kann in ihren Richtlinien eine von den vorstehenden Bestimmungen
 
 abweichende Rechnungslegung zulassen, wenn diese nach anerkannten internationalen Standards erfolgt, welche eine mindestens gleichwertige Information des
-Publikums gewährleisten.58
+Publikums gewährleisten.61
 
-8.59 …
+8.62 …
 Art. 29
 
-9.60 …
+9.63 …
 Art. 30
 
-10.61 …
+61
+62
+63
+
+24
+
+Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
+Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
+Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
+
+Bankenverordnung
+
+952.02
+
+10.64 …
 Art. 31 und 32
 
 11. Verpfändungsverträge
@@ -1765,26 +1789,9 @@ Art. 33
 
 zur Weiterverpfändung eines Faustpfandes ermächtigte Bank hat gemäss
 Artikel 17 Absatz 2 des Gesetzes dafür zu sorgen, dass an den weiterverpfändeten
-
-58
-59
-60
-61
-
-24
-
-Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
-Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
-Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (SR 956.161).
-Aufgehoben durch Ziff. I der V vom 30. Okt. 1996 (AS 1996 3094).
-
-Bankenverordnung
-
-952.02
-
 Titeln keine Rechte Dritter, namentlich keine Retentionsrechte, für einen höheren
 Betrag entstehen, als sie von ihrem Pfandschuldner zu fordern hat. Sie ist verpflichtet, nach vertragsgemässer Bezahlung der Pfandschuld die Pfandtitel dem Verpfänder sofort freizugeben.
+
 2 Die Ermächtigung zur Verwendung eines Faustpfandes für Reportgeschäfte der
 
 Bank muss die Angabe des Zeitpunktes enthalten, auf den die Bank dem Verpfänder
@@ -1797,17 +1804,18 @@ dafür zu sorgen, dass gegenüber ihrem Schuldner keine höheren Forderungen
 begründet werden, als sie ihm gegenüber selber hat.
 
 12. …
-Art. 3462
-Art. 35–4063
-Art. 40a64
-Art. 41 und 4265
-
-62
-63
+Art. 3465
+Art. 35–4066
+Art. 40a67
+Art. 41 und 4268
 64
-
 65
+66
+67
 
+68
+
+Aufgehoben durch Ziff. I der V vom 30. Okt. 1996 (AS 1996 3094).
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
 Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
@@ -1824,28 +1832,28 @@ mit Wirkung seit 1. Jan. 2009 (SR 956.161).
 Kredit
 
 13. …
-Art. 43–4766
-Art. 47a67
-Art. 48 und 4968
+Art. 43–4769
+Art. 47a70
+Art. 48 und 4971
 
 14. …
-Art. 5069
-Art. 50a70
-Art. 5171
-Art. 51a und 51b72
-Art. 52–5473
+Art. 5072
+Art. 50a73
+Art. 5174
+Art. 51a und 51b75
+Art. 52–5476
 
-66
-67
-
-68
 69
 70
 
 71
 72
-
 73
+
+74
+75
+
+76
 
 26
 
@@ -1873,28 +1881,23 @@ Bankenverordnung
 
 952.02
 
-15.74 Einlagensicherung
+15.77 Einlagensicherung
 Art. 55
 
 Mitteilungspflicht
 
-Die FINMA teilt die Anordnung einer Schutzmassnahme nach Artikel 26 Absatz 1
-Buchstaben e–h des Gesetzes oder die Eröffnung des Bankenkonkurses nach Artikel
-33 des Gesetzes dem Träger der Einlagensicherung mit und informiert ihn über die
-letzten nach Artikel 19 Absatz 2 Buchstaben b und c gemeldeten Angaben.
+1 Die FINMA teilt die Anordnung einer Schutzmassnahme nach Artikel 26 Absatz 1
 
-1
-
+Buchstaben e–h des Gesetzes oder die Eröffnung des Bankenkonkurses nach Artikel 33 des Gesetzes dem Träger der Einlagensicherung mit und informiert ihn über
+die letzten nach Artikel 19 Absatz 2 Buchstabe c gemeldeten Angaben.78
 2 Sie kann die Mitteilung unterlassen, solange im Rahmen einer Sanierung:
 
 a.
 
 begründete Aussicht besteht, dass die angeordneten Schutzmassnahmen wieder aufgehoben werden; oder
 
-b.
-
-die nach Artikel 37b des Gesetzes und Artikel 23 BKV75 privilegierten Forderungen von den angeordneten Schutzmassnahmen nicht betroffen sind.
-
+b.79 die nach Artikel 37h des Gesetzes gesicherten Forderungen von den
+angeordneten Schutzmassnahmen nicht betroffen sind.
 Art. 56
 
 Frist
@@ -1913,7 +1916,9 @@ Auszahlungsplan
 1 Der
 
 von der FINMA eingesetzte Konkursliquidator, Sanierungs- oder Untersuchungsbeauftragte (Beauftragter) erstellt einen Auszahlungsplan mit den aus den
-Büchern ersichtlichen Forderungen, die nach Artikel 37b des Gesetzes und Artikel 23 BKV76 als privilegierte Einlagen gelten und nicht nach Artikel 37a des Gesetzes befriedigt werden.
+Büchern ersichtlichen Forderungen, die nach Artikel 37h des Gesetzes als gesicherte
+Einlagen gelten und nicht nach Artikel 37abis des Gesetzes befriedigt werden.80
+
 2 Der Beauftragte ist nicht verpflichtet, die aufgrund der Bücher in den Auszah-
 
 lungsplan aufzunehmenden Forderungen zu prüfen. Offensichtlich unberechtigte
@@ -1921,44 +1926,48 @@ Forderungen werden nicht in den Auszahlungsplan aufgenommen.
 3 Der Träger der Einlagensicherung kann beim Beauftragten Einsicht in den Aus-
 
 zahlungsplan nehmen.
-Art. 58
 
-Auszahlung der gesicherten Einlagen
-
-1 Der Träger der Einlagensicherung stellt dem Beauftragten den zur Auszahlung
-
-notwendigen Betrag zur Verfügung. Der Beauftragte zahlt die privilegierten Einlagen aus.
-
-74
-75
-76
+77
+78
+79
+80
 
 Aufgehoben durch Ziff. I der V vom 31. März 2004 (AS 2004 2777). Fassung gemäss
 Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4849).
-SR 952.812.32
-SR 952.812.32
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
 
 27
 
 952.02
+Art. 58
 
 Kredit
 
+Auszahlung der gesicherten Einlagen
+
+1 Der Träger der Einlagensicherung stellt dem Beauftragten den zur Auszahlung not-
+
+wendigen Betrag zur Verfügung. Der Beauftragte zahlt die gesicherten Einlagen aus.81
 2 Genügt dieser Betrag nicht zur Auszahlung sämtlicher im Auszahlungsplan aufge-
 
 nommenen Forderungen, so erfolgt die Auszahlung anteilmässig.
-Art. 59
+Art. 5982
 
 Anspruch der Einleger
 
 Nach Ablauf der Frist nach Artikel 56 haben die Einleger gegenüber dem Träger der
-Einlagensicherung einen Anspruch auf Auszahlung ihrer nach Artikel 37h des
-Gesetzes gesicherten Einlagen.
-Art. 60 und 6177
+Einlagensicherung einen Anspruch auf Auszahlung ihrer in den Auszahlungsplan
+nach Artikel 57 aufgenommenen gesicherten Einlagen.
+Art. 60 und 6183
 
-16. Schlussbestimmungen78
-Art. 6279
-Art. 62a80
+16. Schlussbestimmungen84
+Art. 6285
+Art. 62a86
 
 Übergangsbestimmungen der Änderung vom 14. März 2008
 
@@ -1971,22 +1980,20 @@ genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilli
 3 In besonderen Fällen kann die Aufsichtsbehörde die in diesem Artikel genannten
 
 Fristen erstrecken.
-Art. 63
 
-Inkrafttreten81
-
-1 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
-2 …82
-
-77
-78
-79
-80
 81
 82
+83
+84
+85
+86
 
 28
 
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juni 2009
+(AS 2009 2465).
 Aufgehoben durch Ziff. I der V vom 31. März 2004, mit Wirkung seit 1. Juli 2004
 (AS 2004 2777).
 Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
@@ -1994,27 +2001,36 @@ Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 Aufgehoben durch Anhang Ziff. 7 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (SR 956.161).
 Eingefügt durch Ziff. I der V vom 14. März 2008 (AS 2008 1199).
+
+Bankenverordnung
+
+Art. 63
+
+952.02
+
+Inkrafttreten87
+
+1 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
+2 …88
+
+Schlussbestimmungen der Änderung vom 23. August 198989
+Schlussbestimmungen der Änderung vom 4. Dezember 198990
+Schlussbestimmungen der Änderung vom 12. Dezember 199491
+Schlussbestimmungen der Änderung vom 29. November 199592
+Schlussbestimmungen der Änderung vom 8. Dezember 199793
+
+87
+88
+89
+90
+91
+92
+93
+
 Eingefügt durch Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4849).
 Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit 1. Jan. 2006
 (AS 2005 4849).
-
-Bankenverordnung
-
-952.02
-
-Schlussbestimmungen der Änderung vom 23. August 198983
-Schlussbestimmungen der Änderung vom 4. Dezember 198984
-Schlussbestimmungen der Änderung vom 12. Dezember 199485
-Schlussbestimmungen der Änderung vom 29. November 199586
-Schlussbestimmungen der Änderung vom 8. Dezember 199787
-
-83
-84
-85
-86
-87
-
 AS 1989 1772. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
 1. Jan. 2006 (AS 2005 4849).
 AS 1989 2542. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
@@ -2032,9 +2048,9 @@ AS 1998 16. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
 
 Kredit
 
-Anhang I88
+Anhang I94
 
-88
+94
 
 30
 
@@ -2044,9 +2060,9 @@ Aufgehoben durch Ziff. II der V vom 24. März 2004, mit Wirkung seit 1. Jan. 200
 Bankenverordnung
 
 952.02
-Anhang II89
+Anhang II95
 
-89
+95
 
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
 

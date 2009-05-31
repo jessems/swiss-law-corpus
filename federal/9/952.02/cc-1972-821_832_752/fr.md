@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Ordonnance du 17 mai 1972 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB)"
 short: "OB"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20090101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.02
 
 (Ordonnance sur les banques, OB1)2
-du 17 mai 1972 (Etat le 1er janvier 2009)
+du 17 mai 1972 (Etat le 1er juin 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 4, al. 2, 4bis, al. 2, 6, al. 5, 20, al. 1, 21, al. 1, 23, al. 4,
@@ -804,22 +804,18 @@ b.
 des dépôts inscrits au bilan selon la let. a et qui sont privilégiés selon les
 art. 37b de la loi et 23 de l’ordonnance du 30 juin 2005 sur la faillite bancaire56;
 
-c.
+c.57 des dépôts selon la let. b qui sont garantis par l’art. 37h de la loi.
+3 La FINMA calcule, sur la base des données communiquées selon l’al. 2, let. c, les
 
-des dépôts privilégiés selon la let. b qui ne dépassent pas 5000 francs par
-déposant.
-
-3 La FINMA calcule, sur la base des données communiquées selon l’al. 2, let. b, les
-
-liquidités complémentaires nécessaires et les communique à chaque banque.
+liquidités complémentaires nécessaires et les communique à chaque banque. 58
 4 Les liquidités complémentaires doivent être garanties proportionnellement dès le
 
 1er juillet.
 5 La FINMA peut exceptionnellement exiger d’une banque qu’elle publie de manière
 
-appropriée le montant à annoncer selon l’al. 2, let. b, si cela parait nécessaire à la
-protection des créanciers non privilégiés.
-Art. 2057
+appropriée le montant à annoncer selon l’al. 2, let. c, si cela parait nécessaire à la
+protection des créanciers non privilégiés.59
+Art. 2060
 
 Etat de liquidité
 
@@ -829,12 +825,14 @@ tions relatives à la liquidité.
 2 Les banques établissent trimestriellement un état de liquidité. La FINMA élabore le
 
 formulaire prévu à cet effet.
-
 53
 54
 55
 56
 57
+58
+59
+60
 
 12
 
@@ -844,6 +842,12 @@ en vigueur depuis le 1er janv. 2007 (RS 952.03).
 Abrogé par le ch. I de l’O du 24 mars 2004 (RO 2004 2875). Nouvelle teneur selon le
 ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4849).
 RS 952.812.32
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2875).
 
@@ -851,10 +855,10 @@ Ordonnance sur les banques
 
 952.02
 
-6.58 …
+6.61 …
 Art. 21 à 22
 
-7.59 Comptes annuels
+7.62 Comptes annuels
 Art. 23
 
 Eléments constitutifs
@@ -886,8 +890,8 @@ qui occupent moins de 50 personnes sont libérés de l’obligation de dresser d
 comptes consolidés.
 4 Les comptes consolidés doivent néanmoins être établis si:
 
-58
-59
+61
+62
 
 a.
 
@@ -1597,10 +1601,10 @@ provisions devenus libres.
 5.6
 
 Réévaluations au sein de l’actif immobilisé au plus à concurrence de la
-valeur d’acquisition (art. 665 à 665a CO60); les réévaluations doivent
+valeur d’acquisition (art. 665 à 665a CO63); les réévaluations doivent
 être motivées.
 
-60
+63
 
 RS 220
 
@@ -1813,15 +1817,15 @@ ments intermédiaires, les directives de la FINMA doivent être observées.
 2 La
 
 FINMA peut admettre dans ses directives que l’établissement de comptes
-s’écarte des dispositions précitées, lorsqu’ils sont dressés selon des normes internationales reconnues qui garantissent une information du public au moins équivalente.61
+s’écarte des dispositions précitées, lorsqu’ils sont dressés selon des normes internationales reconnues qui garantissent une information du public au moins équivalente.64
 
 8. Taux d’intérêt des obligations de caisse
-Art. 2962
+Art. 2965
 
-9.63 …
+9.66 …
 Art. 30
 
-10.64 …
+10.67 …
 Art. 31 et 32
 
 11. Contrats de nantissement
@@ -1832,10 +1836,10 @@ mettre en nantissement le gage qu’elle a reçu doit veiller à ce qu’aucun d
 particulier aucun droit de rétention, ne soit constitué au profit de tiers pour un montant dépassant celui dont elle est elle-même créancière à l’égard de son débiteur
 gagiste. Elle est tenue de libérer le gage dès que la somme qui le grève lui a été remboursée en conformité du contrat.
 
-61
-62
-63
 64
+65
+66
+67
 
 Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
 Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
@@ -1861,25 +1865,25 @@ réescompte, à ce qu’on ne puisse faire valoir contre le débiteur des droits
 à ceux qu’elle possède elle-même.
 
 12. …
-Art. 3465
-Art. 35 à 4066
-Art. 40a67
-Art. 41 et 4268
+Art. 3468
+Art. 35 à 4069
+Art. 40a70
+Art. 41 et 4271
 
 13. …
-Art. 43 à 4769
-Art. 47a70
-Art. 48 et 4971
-
-65
-66
-67
+Art. 43 à 4772
+Art. 47a73
+Art. 48 et 4974
 
 68
 69
 70
 
 71
+72
+73
+
+74
 
 26
 
@@ -1904,13 +1908,13 @@ Ordonnance sur les banques
 952.02
 
 14. …
-Art. 5072
-Art. 50a73
-Art. 5174
-Art. 51a et 51b75
-Art. 52 à 5476
+Art. 5075
+Art. 50a76
+Art. 5177
+Art. 51a et 51b78
+Art. 52 à 5479
 
-15.77 Garantie des dépôts
+15.80 Garantie des dépôts
 Art. 55
 
 Devoir de communication
@@ -1919,31 +1923,28 @@ Devoir de communication
 
 mesures protectrices au sens de l’art. 26, al. 1, let. e à h, de la loi ou l’ouverture de la
 faillite bancaire au sens de l’art. 33 de la loi et l’informe des dernières données
-communiquées selon l’art. 19, al. 2, let. b et c.
+communiquées selon l’art. 19, al. 2, let. c. 81
 2 Elle peut s’abstenir de cette communication aussi longtemps que, dans le cadre
 
 d’un assainissement:
-
-72
-73
-
-74
-75
-
-76
-77
-78
-
 a.
 
 il existe une perspective fondée que les mesures protectrices ordonnées
 seront levées, ou
 
-b.
+b.82 les créances garanties au sens de l’art. 37h de la loi ne sont pas affectées par
+les mesures protectrices ordonnées.
 
-les créances privilégiées au sens des art. 37b de la loi et 23 de l’ordonnance
-du 30 juin 2005 sur la faillite bancaire78 ne sont pas affectées par les mesures
-protectrices ordonnées.
+75
+76
+
+77
+78
+
+79
+80
+81
+82
 
 Abrogé par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RS 956.161).
@@ -1959,7 +1960,10 @@ Abrogés par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des 
 financiers, avec effet au 1er janv. 2009 (RS 956.161).
 Abrogé par le ch. I de l’O du 31 mars 2004 (RO 2004 2777). Nouvelle teneur selon le
 ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4849).
-RS 952.812.32
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
 
 27
 
@@ -1984,9 +1988,8 @@ Plan de remboursement
 1 Le liquidateur, le chargé d’assainissement ou le chargé d’enquête (mandataire)
 
 nommé par la FINMA dresse un plan de remboursement comprenant les créances
-inscrites dans les livres de la banque qui sont considérées comme dépôts privilégiés
-au sens des art. 37b de la loi et 23 de l’ordonnance du 30 juin 2005 sur la faillite
-bancaire79 et ne sont pas remboursées selon l’art. 37a de la loi.
+inscrites dans les livres de la banque qui sont considérées comme dépôts garantis au
+sens de l’art. 37h de la loi et ne sont pas remboursées selon l’art. 37abis de la loi. 83
 2 Aucune obligation n’incombe au mandataire de vérifier les créances à inscrire dans
 
 le plan de remboursement sur la base des livres de la banque. Les créances manifestement injustifiées ne sont pas inscrites dans le plan de remboursement.
@@ -2000,26 +2003,33 @@ Remboursement des dépôts garantis
 
 1 L’organisme de garantie des dépôts met à la disposition du mandataire le montant
 
-nécessaire au remboursement. Le mandataire rembourse les dépôts privilégiés.
+nécessaire au remboursement. Le mandataire rembourse les dépôts garantis. 84
 2 Si le montant mis à disposition ne suffit pas à rembourser l’ensemble des créances
-
 inscrites dans le plan de remboursement, le paiement de chacune d’elles est effectué
 de manière proportionnelle.
-Art. 59
+
+Art. 5985
 
 Droits des déposants
 
 A l’échéance du délai fixé à l’art. 56, les déposants disposent envers l’organisme de
-garantie des dépôts d’un droit au remboursement de leurs dépôts garantis au sens de
-l’art. 37h de la loi.
-Art. 60 et 6180
+garantie des dépôts d’un droit au remboursement de leurs dépôts garantis inscrits
+dans le plan de remboursement selon l’art. 57.
+Art. 60 et 6186
 
-79
-80
+83
+84
+85
+86
 
 28
 
-RS 952.812.32
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
+Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2465).
 Abrogés par le ch. I de l’O du 31 mars 2004, avec effet au 1er juillet 2004
 (RO 2004 2777).
 
@@ -2027,9 +2037,9 @@ Ordonnance sur les banques
 
 952.02
 
-16. Dispositions finales81
-Art. 6282
-Art. 62a83
+16. Dispositions finales87
+Art. 6288
+Art. 62a89
 
 Dispositions transitoires de la modification du 14 mars 2008
 
@@ -2047,23 +2057,23 @@ de surveillance peut, dans des cas particuliers, prolonger les délais
 mentionnés dans le présent article.
 Art. 63
 
-Entrée en vigueur84
+Entrée en vigueur90
 
 1 La présente ordonnance entre en vigueur le 1er juillet 1972.
-2 …85
+2 …91
 
-Dispositions finales de la modification du 1er décembre 198086
-Dispositions finales de la modification du 23 août 198987
-Dispositions finales de la modification du 4 décembre 198988
+Dispositions finales de la modification du 1er décembre 198092
+Dispositions finales de la modification du 23 août 198993
+Dispositions finales de la modification du 4 décembre 198994
 
-81
-82
-83
-84
-85
-86
 87
 88
+89
+90
+91
+92
+93
+94
 
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
@@ -2087,13 +2097,13 @@ RO 1989 2542. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1
 
 Surveillance des banques, des caisses d'épargne et des fonds de placement
 
-Dispositions finales de la modification du 12 décembre 199489
-Dispositions transitoires de la modification du 29 novembre 199590
-Dispositions finales de la modification du 8 décembre 199791
+Dispositions finales de la modification du 12 décembre 199495
+Dispositions transitoires de la modification du 29 novembre 199596
+Dispositions finales de la modification du 8 décembre 199797
 
-89
-90
-91
+95
+96
+97
 
 30
 
@@ -2107,9 +2117,9 @@ RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er
 Ordonnance sur les banques
 
 952.02
-Annexe I92
+Annexe I98
 
-92
+98
 
 Abrogée par le ch. II de l’O du 24 mars 2004, avec effet au 1er janv. 2005
 (RO 2004 2875).
@@ -2120,9 +2130,9 @@ Abrogée par le ch. II de l’O du 24 mars 2004, avec effet au 1er janv. 2005
 
 Surveillance des banques, des caisses d'épargne et des fonds de placement
 
-Annexe II93
+Annexe II99
 
-93
+99
 
 32
 
