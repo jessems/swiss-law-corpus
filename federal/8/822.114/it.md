@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564"
 title: "Ordinanza 4 del 18 agosto 1993 concernente la legge sul lavoro (OLL 4) (Aziende industriali, approvazione dei piani e permesso d'esercizio)"
 short: "OLL 4"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20081201-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente la legge sul lavoro
 
 (OLL 4)
 (Aziende industriali, approvazione dei piani e permesso d’esercizio)1
-del 18 agosto 1993 (Stato 1° dicembre 2008)
+del 18 agosto 1993 (Stato 1° giugno 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 e 40 della legge federale del 13 marzo 19642 sul lavoro
@@ -30,7 +30,7 @@ ordina:
 Capitolo 1: Campo d’applicazione4
 Art. 1
 
-...5
+…5
 
 1 La presente ordinanza stabilisce:
 
@@ -90,8 +90,6 @@ d.
 
 aziende per il taglio di pietre;
 
-Tutela dei lavoratori
-
 e.
 
 aziende che fabbricano prodotti in calcestruzzo;
@@ -99,6 +97,8 @@ aziende che fabbricano prodotti in calcestruzzo;
 f.
 
 fonderie per ferro, acciaio ed altri metalli;
+
+Tutela dei lavoratori
 
 g.
 
@@ -157,8 +157,10 @@ Introdotta dall’art. 18 dell’O 25 ago. 1999 sulla protezione dei lavoratori 
 derivante da microrganismi, in vigore dal 1° nov. 1999 (RS 832.321). Nuovo testo giusta
 il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
 RS 832.321
-Introdotta dal n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5183).
-Introdotta dal n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5183).
+Introdotta dal n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5183).
+Introdotta dal n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5183).
 RS 832.30
 
 Aziende industriali, approvazione dei piani e permesso d’esercizio
@@ -223,11 +225,12 @@ a.
 18
 
 la profondità del locale, misurata perpendicolarmente alle finestre della facciata, è relativamente esigua;
-
 Primitivo avanti art. 4. Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal
 1° ago. 2000 (RU 2000 1636).
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
 
 3
 
@@ -292,13 +295,13 @@ oltre 15 metri dalle estremità dell’edificio.
 5 Negli edifici con oltre 8 piani completi o che superano i 25 metri di altezza, le
 
 necessarie rampe di scale devono essere concepite come rampe di scale di sicurezza.
-
 19
 20
 
 4
 
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
 Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
 (RU 2006 4183).
 
@@ -353,7 +356,7 @@ scalini devono consentire un passaggio agevole e sicuro. Per piani molto distanz
 4 Scale, passerelle e pianerottoli che non toccano la parete devono essere provvisti di
 
 ringhiera sui due lati. Le scale che toccano le pareti devono essere provviste di corrimano sui due lati. Se la scala è di larghezza inferiore a 1,5 metri basta un solo corrimano.
-5 a 7 ...23
+5 a 7 …23
 
 21
 22
@@ -495,11 +498,11 @@ Impianti di ventilazione
 1 Gli impianti di ventilazione devono essere costruiti con materiali adeguati. In par-
 
 ticolare, gli impianti di evacuazione di gas, vapori, nebbie e materie solide combustibili devono essere realizzati con materiali incombustibili oppure, in determinate
-circostanze, almeno con materiali difficilmente combustibili e non devono provocare
-la formazione di scintille.
+
 26
 
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
 
 7
 
@@ -507,6 +510,8 @@ Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2
 
 Tutela dei lavoratori
 
+circostanze, almeno con materiali difficilmente combustibili e non devono provocare
+la formazione di scintille.
 2 Gli orifizi d’evacuazione devono essere disposti in modo da escludere qualsiasi
 
 rischio d’infiammazione dovuto ad influssi esterni.
@@ -561,16 +566,8 @@ di lavoro impiegati:
 
 8
 
-a.
-
-la suddivisione di edifici o locali in sezioni tagliafuoco oppure la costruzione
-di edifici isolati o a un piano solo;
-
-b.
-
-l’osservanza di sufficienti distanze di sicurezza;
-
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1636).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
@@ -579,6 +576,15 @@ Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 200
 Aziende industriali, approvazione dei piani e permesso d’esercizio
 
 822.114
+
+a.
+
+la suddivisione di edifici o locali in sezioni tagliafuoco oppure la costruzione
+di edifici isolati o a un piano solo;
+
+b.
+
+l’osservanza di sufficienti distanze di sicurezza;
 
 c.
 
@@ -619,7 +625,7 @@ d.
 
 i necessari provvedimenti organizzativi.
 
-...31
+…31
 Art. 22
 
 Aziende esposte a pericoli d’esplosione
@@ -735,9 +741,9 @@ Art. 26
 
 Direttive
 
-1 Il Segretariato di Stato dell’economia (Ufficio federale) può elaborare direttive
+1 La Segreteria di Stato dell’economia37 (Ufficio federale) può elaborare direttive
 
-concernenti le esigenze menzionate nella presente ordinanza e relative alla costruzione e alla trasformazione di aziende nell’ambito dell’approvazione dei piani.37
+concernenti le esigenze menzionate nella presente ordinanza e relative alla costruzione e alla trasformazione di aziende nell’ambito dell’approvazione dei piani.38
 2 Prima di emanare le direttive dev’essere consultata la Commissione federale del
 
 lavoro, le autorità cantonali, l’Istituto nazionale svizzero d’assicurazione contro gli
@@ -761,15 +767,40 @@ a.
 b.
 
 l’applicazione della prescrizione provocherebbe rigori eccessivi e la deroga
-non compromette la protezione dei lavoratori.38
+non compromette la protezione dei lavoratori.39
 
 2 Prima di presentare la domanda, il datore di lavoro deve consentire ai lavoratori
 interessati o a una delegazione dei medesimi in seno all’impresa di esprimere il loro
 parere. Egli deve trasmettere all’autorità il risultato di questa consultazione.
 3 Prima di concedere deroghe, l’autorità cantonale consulta l’Ufficio federale. Se
-necessario, quest’ultimo sente il parere dell’INSAI.39
+necessario, quest’ultimo sente il parere dell’INSAI.40
 
-Capitolo 3:40 Aziende industriali41
+36
+37
+
+38
+39
+40
+
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali
+(RS 170.512.1).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+11
+
+822.114
+
+Tutela dei lavoratori
+
+Capitolo 3:41 Aziende industriali42
 Sezione 1: Disposizioni generali
 Art. 28
 
@@ -778,30 +809,6 @@ Definizioni
 1 Fra le aziende che producono, trasformano o trattano beni, nel senso dell’articolo 5
 
 capoverso 2 della legge, rientrano anche le aziende di incinerazione o trasformazione
-36
-37
-38
-39
-40
-41
-
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Primitivo avanti art. 6.
-
-11
-
-822.114
-
-Tutela dei lavoratori
-
 delle immondizie e quelle di approvvigionamento con acqua e di depurazione delle
 acque.
 2 Sono aziende che generano, trasformano o trasportano energia, in particolare le
@@ -846,95 +853,106 @@ Aziende particolarmente pericolose
 
 Sono aziende che espongono a pericoli particolari la vita o la salute dei lavoratori
 (art. 5 cpv. 2 lett. c della legge) in particolare:
+a.
+
+41
+42
 
 12
 
-a.
-
 le aziende, nelle quali materie esplosive, particolarmente infiammabili o particolarmente nocive sono trasformate o immagazzinate;
 
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Primitivo avanti art. 6.
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
 b.
+
+822.114
 
 le altre aziende, nelle quali il pericolo di infortuni, malattie e spossamento
 per i lavoratori è, secondo l’esperienza, particolarmente grande.
 
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
-822.114
-
 Sezione 2: Procedura di assoggettamento
-Art. 32
+Art. 3243
 
-Proposta di assoggettamento
+Principio
 
 1 L’autorità cantonale accerta ogni azienda o parte di azienda che soddisfa le condi-
 
-zioni di un’azienda industriale e ne propone all’Ufficio federale, per scritto e con
-motivazione, l’assoggettamento alle prescrizioni speciali sulle aziende industriali.42
-2 La proposta di assoggettamento può essere fatta anche dall’INSAI.
+zioni di un’azienda industriale e avvia la procedura di assoggettamento alle prescrizioni speciali sulle aziende industriali.
+2 L’INSAI può proporre all’autorità cantonale l’assoggettamento di un’azienda.
 3 Il datore di lavoro, rispondendo a un apposito questionario, deve fornire all’autorità
 
-le informazioni sui fatti determinanti per l’assoggettamento; in tale occasione, egli
-può esprimersi sull’assoggettamento medesimo. Il questionario è allegato alla proposta.
+cantonale le informazioni sui fatti determinanti per l’assoggettamento.
 Art. 33
 
 Decisione di assoggettamento
 
-1 ...43
+1 …44
 2 L’assoggettamento rimane in vigore fino a quando è abrogato. Se l’azienda indu-
 
 striale è trasferita a un altro datore di lavoro, l’assoggettamento continua e la decisione è modificata di conseguenza.
-Art. 34
+Art. 3445
 
 Abrogazione dell’assoggettamento
 
-1 Se un’azienda non adempie più le condizioni per l’assoggettamento, l’Ufficio fede-
+1 Se un’azienda non adempie più le condizioni per l’assoggettamento, l’autorità
 
-rale abroga l’assoggettamento.
-2 L’assoggettamento è in particolare abrogato se da un anno l’azienda occupa meno
+cantonale abroga l’assoggettamento.
+2 L’assoggettamento è in particolare abrogato se, nel caso previsto dall’articolo 5
 
-di sei lavoratori o se presumibilmente tale effettivo minimo non sarà più raggiunto.
-3 Gli articoli 32 capoversi 1 e 2 e 33 capoverso 1 sono applicabili per analogia.
+capoverso 2 lettera a della legge, il numero di sei lavoratori nell’azienda:
+a.
 
-Art. 35
+non è raggiunto da almeno un anno; o
+
+b.
+
+non è raggiunto da meno di un anno e presumibilmente non sarà più raggiunto.
+
+3 L’INSAI può proporre l’abrogazione dell’assoggettamento.
+
+Art. 3546
 
 Notificazione della decisione
 
-1 La decisione di assoggettamento di un’azienda o di una sua parte alle prescrizioni
+1 L’autorità cantonale notifica al datore di lavoro, con motivazione scritta, le deci-
 
-speciali sulle aziende industriali o di abrogazione dell’assoggettamento è notificata
-al datore di lavoro dall’Ufficio federale, per scritto e con motivazione.
-2 Una copia della decisione d’assoggettamento è trasmessa all’autorità cantonale e
+sioni concernenti l’assoggettamento.
 
-all’INSAI.44
-
-42
 43
 44
+45
+46
 
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2401).
 Abrogato dal n. II 1 dell’O del 24 apr. 2002 (RU 2002 1347).
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2401).
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2401).
 
 13
 
 822.114
-Art. 3645
 
 Tutela dei lavoratori
 
-Notificazione di modifiche
+2 L’autorità cantonale trasmette all’Ufficio federale e all’INSAI una copia delle
 
-1 L’autorità cantonale comunica all’Ufficio federale ogni fatto a sua conoscenza, che
+decisioni.
+Art. 3647
 
-possa comportare una modifica della decisione di assoggettamento.
-2 L’Ufficio federale notifica la modifica della decisione di assoggettamento al datore
+Comunicazioni dell’Ufficio federale all’autorità cantonale
 
-di lavoro e la comunica all’autorità cantonale e all’INSAI.
+L’Ufficio federale comunica all’autorità cantonale ogni fatto a sua conoscenza che
+possa riguardare un assoggettamento.
 
-Capitolo 4:46 Approvazione dei piani e permesso d’esercizio47
+Capitolo 4:48 Approvazione dei piani e permesso d’esercizio49
 Sezione 1: Procedura di approvazione dei piani
 Art. 37
 
@@ -949,12 +967,19 @@ federale coordinata) la domanda è presentata all’autorità federale competent
 3 Per gli impianti e gli edifici della Confederazione non approvati nella procedura
 
 federale coordinata la domanda di approvazione dei piani è presentata all’Ufficio
-federale.48
+federale.50
 Art. 38
 
 Piani
 
 1 I seguenti piani devono essere inoltrati in due esemplari:
+
+47
+48
+49
+50
+
+14
 
 a.
 
@@ -980,18 +1005,8 @@ e.
 
 se si tratta di trasformazioni, i piani della costruzione anteriore, qualora questa non risulti visibile dai nuovi piani.
 
-2 I piani secondo il capoverso 1 lettere b–d sono presentati nella scala di 1:50, 1:100
-
-o 1:200, con le misure iscritte.
-45
-46
-47
-48
-
-14
-
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2401).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1636).
 Primitivo avanti art. 17.
@@ -1002,6 +1017,9 @@ Aziende industriali, approvazione dei piani e permesso d’esercizio
 
 822.114
 
+2 I piani secondo il capoverso 1 lettere b–d sono presentati nella scala di 1:50, 1:100
+
+o 1:200, con le misure iscritte.
 3 I piani devono indicare in particolare l’ubicazione dei posti di lavoro, delle mac-
 
 chine e dei seguenti impianti tecnici:
@@ -1101,23 +1119,22 @@ Approvazione dei piani
 
 dente, con un esemplare dei piani approvati e della descrizione. Il secondo esemplare
 è conservato dall’autorità competente per almeno dieci anni.
-3 L’autorità cantonale e le autorità federali si forniscono reciprocamente una copia
+3 L’autorità cantonale e le autorità federali trasmettono all’INSAI una copia delle
 
-delle loro approvazioni dei piani; anche l’INSAI riceve una copia dell’approvazione
-dei piani.
+loro approvazioni dei piani.51
 Art. 41
 
 Approvazione dei piani nella procedura federale coordinata
 
 1 L’Ufficio federale è l’autorità specializzata ai sensi della procedura federale coor-
 
-dinata secondo gli articoli 62a-62c della legge del 21 marzo 199749 sull’organizzazione del Governo e dell’Amministrazione (LOGA) per valutare se è necessaria
-un’approvazione dei piani secondo gli articoli 7 o 8 della legge.50
+dinata secondo gli articoli 62a-62c della legge del 21 marzo 199752 sull’organizzazione del Governo e dell’Amministrazione (LOGA) per valutare se è necessaria
+un’approvazione dei piani secondo gli articoli 7 o 8 della legge.53
 2 L’autorità
 
 direttiva consulta l’Ufficio federale in ogni procedura ordinaria di
 approvazione dei piani secondo l’articolo 62a LOGA; inoltre, lo invita a collaborare
-se:51
+se:54
 a.
 
 costruzioni e impianti secondo gli articoli 7 o 8 della legge sono costruiti o
@@ -1137,19 +1154,22 @@ occupati all’interno oppure su queste costruzioni o questi impianti.
 3 Quale autorità specializzata, l’Ufficio federale esprime, all’indirizzo dell’autorità
 
 direttiva, un parere in merito alla domanda di approvazione dei piani ed è consultato
-per le discussioni relative ai piani, sempreché si tratti di questioni legate alla protezione dei lavoratori.52
+per le discussioni relative ai piani, sempreché si tratti di questioni legate alla protezione dei lavoratori.55
 4 Le altre prescrizioni sull’approvazione dei piani della legge e della presente ordi-
 
 nanza si applicano all’approvazione dei piani nell’ambito della procedura federale
 coordinata.
 
-49
-50
 51
 52
+53
+54
+55
 
 16
 
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2401).
 RS 172.010
 Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1347).
@@ -1187,9 +1207,9 @@ competente, sentito il datore di lavoro, può rilasciare il permesso subordinand
 condizioni suppletive qualora le lacune accertate espongano a pericolo la vita o la
 salute dei lavoratori.
 
-3 L’autorità cantonale e le autorità federali si forniscono reciprocamente una copia
+3 L’autorità cantonale e le autorità federali trasmettono all’INSAI una copia dei loro
 
-dei loro permessi d’esercizio; anche l’INSAI riceve una copia del permesso d’esercizio.
+permessi d’esercizio.56
 Art. 44
 
 Permesso d’esercizio nella procedura federale coordinata
@@ -1197,7 +1217,7 @@ Permesso d’esercizio nella procedura federale coordinata
 1 La procedura si svolge conformemente all’articolo 41, sempreché tale articolo non
 
 disponga diversamente.
-2 L’autorità direttiva consulta in ogni caso l’Ufficio federale:53
+2 L’autorità direttiva consulta in ogni caso l’Ufficio federale:57
 
 a.
 
@@ -1208,9 +1228,8 @@ b.
 al momento del collaudo dell’azienda o dell’impianto.
 
 3 Se il collaudo rivela lacune, l’autorità direttiva applica l’articolo 43 capoverso 2.
-
 Essa consulta l’Ufficio federale per stabilire le condizioni necessarie nel permesso
-d’esercizio per proteggere la vita e la salute dei lavoratori.54
+d’esercizio per proteggere la vita e la salute dei lavoratori.58
 
 Sezione 3: Disposizioni particolari
 Art. 45
@@ -1218,9 +1237,12 @@ Art. 45
 Trasformazione degli impianti interni
 
 È necessario chiedere l’approvazione dei piani e il permesso d’esercizio conformemente agli articoli 7 o 8 della legge anche per la trasformazione di impianti interni
-53
-54
+56
+57
+58
 
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2401).
 Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1347).
 Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
@@ -1250,7 +1272,7 @@ prevista negli articoli 51 e 52 della legge.
 
 nali, una copia è trasmessa all’INSAI.
 
-Capitolo 5:55 Disposizioni finali56
+Capitolo 5:59 Disposizioni finali60
 Art. 47
 
 Disposizione transitoria
@@ -1274,8 +1296,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1993.
 
-55
-56
+59
+60
 
 18
 
