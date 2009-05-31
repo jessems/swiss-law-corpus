@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20070401-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la législation sur les produits chimiques
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques,
 OEChim)
-du 18 mai 2005 (Etat le 1er avril 2007)
+du 18 mai 2005 (Etat le 1er juin 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 47 de la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -158,58 +158,51 @@ substances
 
 1.1
 
-Dossier technique selon art. 19, let. a, OChim
-
-1.2
-
-Dossier technique selon art. 19, let. b et c, OChim
+Contenu d’une notification selon art. 18, al. 2, OChim pour
+une quantité déterminante selon art. 16a OChim inférieure
+à 10 tonnes par an
 
 500– 8 000
 
+Contenu d’une notification selon art. 18, al. 2, OChim
+pour une quantité déterminante selon art. 16a OChim égale
+ou supérieure à 10 tonnes par an et inférieure à 100 tonnes
+par an
+
+1 000–13 000
+
 1.3
 
-Dossier technique selon art. 19, let. d, OChim
+Contenu d’une notification selon art. 18, al. 2, OChim
+pour une quantité déterminante selon art. 16a OChim égale
+ou supérieure à 100 tonnes par an
 
-500– 5 000
+2 000–25 000
 
 1.4
+
+Examen d’une notification selon art. 18b, al. 1, OChim
+
+1.5
 
 Examen d’une notification selon art. 20 OChim
 
 2
 
-Traitement des données d’essais complémentaires ayant trait
-à des substances notifiées
+Traitement des données d’essais complémentaires ayant
+trait à des substances notifiées
 
 2.1
 
-Données d’essais selon art. 60, al. 1, let. a, OChim
+Informations selon art. 60, al. 1, let. a, OChim
 
-500– 7 500
+1 000–12 000
 
 2.2
 
-Données d’essais selon art. 60, al. 1, let. b, OChim
+Informations selon art. 60, al. 1, let. b ou c OChim
 
-1 000–12 000
-
-2.3
-
-Données d’essais selon art. 60, al. 2, let. a, OChim
-
-500–12 000
-
-2.4
-
-Données d’essais selon art. 60, al. 2, let. b, OChim
-
-1 000–12 000
-
-2.5
-
-Données d’essais selon art. 60, al. 2, let. c, OChim
-
-2 000–25 000
+1 000–23 000
 
 3
 
@@ -224,38 +217,23 @@ la composition d’une préparation (art. 43, al. 2, OChim)
 
 400
 
+Traitement d’une demande de dérogation aux conditions
+d’étiquetage et d’emballage (art. 48a OChim)
+
+200– 1 000
+
+1.2
+
 4a
-
-Traitement d’une demande de simplification de l’étiquetage
-(art. 47, al. 1bis, OChim)
-
-5
-
-Dispositions transitoires
-
-5.1
-
-Examen d’une notification pour une nouvelle substance
-selon art. 107 OChim
-
-5.2
-
-Examen d’une déclaration selon art. 108 OChim
 
 6
 7
 
-1 000–13 000
-
+500– 8 000
 500
 
-200– 1 000
-
-500– 2 500
-500
-
-Mise à jour selon le ch. I de l'O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 857).
+Mise à jour selon le ch. I de l’O du 28 fév. 2007 (RO 2007 857) et le ch. III de l’O du
+22 avril 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1759).
 RS 813.11
 
 3
@@ -293,19 +271,20 @@ ou de l’AELE (art. 17, al. 3, OPBio)
 
 7 200– 28 800
 
-1.2.2
-
 sans recommandation émanant d’un Etat membre de l’UE
 ou de l’AELE (examen complet)
 
 35 800–143 300
 
-1.2.3
-
 lorsque la nouvelle substance active a déjà été autorisée
 dans un autre produit biocide
 
 2 500– 10 000
+
+1.2.2
+1.2.3
+
+4 000– 11 500
 
 1.3
 
@@ -334,22 +313,28 @@ de l’AELE
 
 2 900
 
-1.6.2
-
 d’un enregistrement émanant d’un Etat membre de l’UE ou
 de l’AELE
 
 2 200
 
+1.6.2
 1.7
-
-Autorisation ou enregistrement sur la base d’une
-formulation-cadre ou établissement d’une formulationcadre selon art. 15 OPBio
 
 2
 
+600–
+
+Autorisation ou enregistrement sur la base d’une
+formulation-cadre ou établissement d’une formulationcadre selon art. 15 OPBio
 Autorisation d’un essai à des fins de recherche et de
 développement selon art. 32 OPBio
+
+2 300
+4 800
+
+500
+1 300– 32 000
 
 3
 
@@ -366,7 +351,7 @@ Autorisation AL, AnL, AE
 
 Enregistrement
 
-500– 5 000
+500–
 
 8
 
@@ -374,16 +359,7 @@ Enregistrement
 
 RS 813.12
 
-4 000– 11 500
-
-600–
-
-2 300
-4 800
-
-500
-
-1 300– 32 000
+5 000
 
 Emoluments
 
@@ -410,12 +386,11 @@ let. a à d, OPBio
 
 4.2
 
+5
+
 en cas d’inscription de la substance active dans la liste I
 ou IA, avec adaptation de la décision correspondante
 (art. 22, al. 2, OPBio)
-
-5
-
 Révocation selon art. 25 OPBio
 
 6
@@ -432,7 +407,9 @@ Autorisation AnL selon art. 62, al. 2 et 3, OPBio
 
 500– 1 300
 500
+
 500– 10 000
+
 1 600–
 
 6 400
@@ -463,7 +440,7 @@ par demi-journée et par inspecteur
 900
 
 Les émoluments perçus par l’Institut suisse des produits thérapeutiques sont fixés au
-ch. VI, al. 3, de l’annexe de l’ordonnance du 9 novembre 2001 sur les émoluments
+ch. IV, al. 3, de l’annexe de l’ordonnance du 9 novembre 2001 sur les émoluments
 de l’Institut suisse des produits thérapeutiques11.
 
 9
@@ -471,8 +448,9 @@ de l’Institut suisse des produits thérapeutiques11.
 11
 
 RS 814.81
-RS 813.116.5
-RS 812.214.5
+RS 813.112.1
+[RO 2001 3525, 2002 3321, 2004 1367, 2005 2129 ch II. RO 2006 3681 art. 14].
+Voir actuellement l'O du 22 juin 2006 (RS 812.214.5).
 
 5
 
