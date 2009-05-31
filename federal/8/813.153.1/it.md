@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20070401-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di prodotti chimici da parte
 delle autorità federali
 (Ordinanza sugli emolumenti in materia di prodotti chimici,
 OEPChim)
-del 18 maggio 2005 (Stato 1° aprile 2007)
+del 18 maggio 2005 (Stato 1° giugno 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 della legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -129,6 +129,11 @@ Art. 7
 Disposizione transitoria
 
 Gli emolumenti per atti amministrativi che all’entrata in vigore della presente ordinanza sono pendenti ma non ancora conclusi sono calcolati in base al diritto previgente.
+Art. 8
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° agosto 2005.
 
 4
 5
@@ -138,22 +143,9 @@ Gli emolumenti per atti amministrativi che all’entrata in vigore della present
 RS 172.041.1
 RS 172.041.1
 
-813.153.1
-
 Emolumenti
 
-Art. 8
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° agosto 2005.
-
-3
-
 813.153.1
-
-Prodotti chimici
-
 Allegato6
 (art. 4 cpv. 1)
 
@@ -167,24 +159,38 @@ Esame delle notifiche di nuove sostanze
 
 1.1
 
-Descrizione tecnica secondo l’articolo 19 lettera a OPChim
-
-1.2
-
-Descrizione tecnica secondo l’articolo 19 lettere b e c
-OPChim
+Contenuto di una notifica secondo l’art. 18 cpv. 2 OPChim
+per una quantità determinante secondo l’art. 16a OPChim
+inferiore a 10 tonnellate all’anno
 
 500– 8 000
 
+1.2
+
+Contenuto di una notifica secondo l’art. 18 cpv. 2 OPChim
+per una quantità determinante secondo l’art. 16a OPChim
+uguale o superiore a 10 tonnellate all’anno e inferiore
+a 100 tonnellate all’anno
+
+1 000– 13 000
+
 1.3
 
-Descrizione tecnica secondo l’articolo 19 lettera d OPChim
+Contenuto di una notifica secondo l’art. 18 cpv. 2 OPChim
+per una quantità determinante secondo l’art. 16a OPChim
+uguale o superiore a 100 tonnellate all’anno
 
-500– 5 000
+2 000– 25 000
 
 1.4
 
-Esame di una notifica secondo l’articolo 20 OPChim
+Esame di una notifica secondo l’art. 18b cpv. 1 OPChim
+
+500– 8 000
+
+1.5
+
+Esame di una notifica secondo l’art. 20 OPChim
 
 2
 
@@ -192,38 +198,15 @@ Trattamento di ulteriori prove d’esame di sostanze notificate
 
 2.1
 
-Prove d’esame secondo l’articolo 60 capoverso 1 lettera a
-OPChim
+Informazioni secondo l’art. 60 cpv. 1 lett. a OPChim
 
-500– 7 500
+1 000–12 000
 
 2.2
 
-Prove d’esame secondo l’articolo 60 capoverso 1 lettera b
-OPChim
+Informazioni secondo l’art. 60 cpv. 1 lett. b o c OPChim
 
-1 000–12 000
-
-2.3
-
-Prove d’esame secondo l’articolo 60 capoverso 2 lettera a
-OPChim
-
-500–12 000
-
-2.4
-
-Prove d’esame secondo l’articolo 60 capoverso 2 lettera b
-OPChim
-
-1 000–12 000
-
-2.5
-
-Prove d’esame secondo l’articolo 60 capoverso 2 lettera c
-OPChim
-
-2 000–25 000
+1 000–23 000
 
 3
 
@@ -233,51 +216,32 @@ Trattamento di una comunicazione (art. 25 OPChim)
 
 4
 
-Trattamento di una domanda di protezione della ricetta
-di un preparato (art. 43 cpv. 2 OPChim)
+Trattamento di una domanda di protezione della ricetta di
+un preparato (art. 43 cpv. 2 OPChim)
 
 400
 
-4a
-
-Trattamento di una domanda di agevolazione per quanto
-riguarda l’etichettatura (art. 47 cpv. 1bis OPChim)
+Trattamento di una domanda di deroga alle condizioni di
+etichettatura e di imballaggio (art. 48a OPChim)
 
 200– 1 000
 
-5
-
-Disciplinamenti transitori
-
-5.1
-
-Esame della notifica di nuove sostanze secondo
-l’articolo 107 OPChim
-
-5.2
-
-Esame di una comunicazione secondo l’articolo 108
-OPChim
+4a
 
 6
 7
 
-4
-
-1 000 –13 000
-
 500
 
-500– 2 500
-
-Aggiornato dal n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 857).
+Aggiornato dal n. I dell’O del 28 feb. 2007 (RU 2007 857) e dal n. III dell’O del
+22 apr. 2009, in vigore dal 1° giu. 2009 (RU 2009 1759).
 RS 813.11
 
-500
-
-Emolumenti
+3
 
 813.153.1
+
+Prodotti chimici
 
 II. Emolumenti secondo l’ordinanza del 18 maggio 20058 sui biocidi
 (OBioc)
@@ -306,22 +270,27 @@ OBioc:
 con raccomandazione di un’autorità di uno Stato membro
 dell’UE o dell’AELS (art. 17 cpv. 3 OBioc)
 
+4 000– 11 500
+
+7 200– 28 800
+
 1.2.2
 
-senza raccomandazione di un’autorità di uno Stato membro 35 800–143 300
+senza raccomandazione di un’autorità di uno Stato membro
 dell’UE o dell’AELS (esame completo)
+35 800–143 300
 
 1.2.3
 
 se il nuovo principio attivo è già stato omologato per un
 altro biocida
 
-1.3
+2 500– 10 000
 
 Omologazione ON secondo l’articolo 7 lettera a numero 3
 OBioc
 
-1.4
+600– 2 300
 
 Omologazione Oe secondo l’articolo 7 lettera a numero 5
 OBioc
@@ -337,17 +306,6 @@ Registrazione secondo l’articolo 7 lettera b OBioc
 1.6
 
 Riconoscimento secondo l’articolo 7 lettera c OBioc:
-
-4 000– 11 500
-
-7 200– 28 800
-
-2 500– 10 000
-600–
-
-2 300
-
-4 800
 
 1.6.1
 
@@ -369,10 +327,17 @@ secondo l’articolo 15 OBioc
 
 500
 
+1.3
+1.4
+
 2
 
 Autorizzazione di un esperimento nel settore ricerca e
 sviluppo secondo l’articolo 32 OBioc
+
+4 800
+
+1 300– 32 000
 
 3
 
@@ -389,29 +354,25 @@ Omologazione OE, OnE, Oe
 
 Registrazione
 
-500– 5 000
-
-3.3
-
-Riconoscimento
-
 500–
 
 8
 
-1 300– 32 000
-
-1 300
+4
 
 RS 813.12
 
-5
+5 000
 
 813.153.1
 
-Prodotti chimici
+Emolumenti
 
 Fr.
+
+3.3
+
+Riconoscimento
 
 3.4
 
@@ -450,13 +411,19 @@ l’allegato 9 OBioc
 Omologazione OnE secondo l’articolo 62 capoversi 2 e 3
 OBioc
 
+500–
+
+1 300
 500
+
 500– 10 000
+
 1 600–
 
 6 400
 
 500– 10 000
+
 200
 17 900– 71 600
 
@@ -481,15 +448,21 @@ mezza giornata e per persona
 900
 
 Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono definiti
-nel numero VI capoverso 3 dell’allegato all’ordinanza del 9 novembre 200111 sugli
+nel numero IV capoverso 3 dell’allegato all’ordinanza del 9 novembre 200111 sugli
 emolumenti dell’Istituto svizzero per gli agenti terapeutici.
-
 9
 10
 11
 
+RS 814.81
+RS 813.112.1
+[RU 2001 3525, 2002 3321, 2004 1367, 2005 2129 n II. RU 2006 3681 art. 14].
+Vedi ora l'O del 22 giu. 2006 (RS 812.214.5).
+
+5
+
+813.153.1
+
 6
 
-RS 814.81
-RS 813.116.5
-RS 812.214.5
+Prodotti chimici
