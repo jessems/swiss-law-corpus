@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090101-it-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 20061 (Stato 1° gennaio 2009)
+del 6 ottobre 20061 (Stato 1° giugno 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112a e 112c capoverso 2 della Costituzione federale2;
@@ -39,13 +39,12 @@ Art. 2
 
 Principio
 
-1 La Confederazione e i Cantoni accordano alle persone che adempiono le condizio-
+1 La Confederazione e i Cantoni accordano alle persone che adempiono le condi-
 
-ni di cui agli articoli 4–6 prestazioni complementari per coprire il fabbisogno esistenziale.
-2 I Cantoni possono accordare prestazioni oltre i limiti della presente legge e stabili-
-
-re al riguardo particolari condizioni. La riscossione di contributi dei datori di lavoro
-è esclusa.
+zioni di cui agli articoli 4–6 prestazioni complementari per coprire il fabbisogno
+esistenziale.
+2 I Cantoni possono accordare prestazioni oltre i limiti della presente legge e stabilire al riguardo particolari condizioni. La riscossione di contributi dei datori di
+lavoro è esclusa.
 
 RU 2007 6055
 1
@@ -64,7 +63,7 @@ RS 830.1
 831.30
 Art. 3
 
-Prestazioni complementari all'AVS ed all'AI
+Prestazioni complementari all’AVS ed all’AI
 
 Componenti delle prestazioni complementari
 
@@ -199,7 +198,7 @@ RS 830.1
 
 831.30
 
-Prestazioni complementari all'AVS ed all'AI
+Prestazioni complementari all’AVS ed all’AI
 
 5 Il Consiglio federale disciplina:
 
@@ -357,7 +356,7 @@ analoga;
 
 831.30
 
-Prestazioni complementari all'AVS ed all'AI
+Prestazioni complementari all’AVS ed all’AI
 
 f.
 
@@ -524,7 +523,7 @@ RS 832.10
 
 831.30
 
-Prestazioni complementari all'AVS ed all'AI
+Prestazioni complementari all’AVS ed all’AI
 
 5 L’importo è aumentato secondo il capoverso 4 anche in caso di riscossione di un
 
@@ -584,10 +583,9 @@ federale aumenta gli importi massimi dei sussidi di cui al capoverso 1.
 
 sulla ripartizione dei sussidi fra gli organi centrali e quelli cantonali o regionali delle
 istituzioni di utilità pubblica.
-4 I sussidi alle Fondazioni svizzere Pro Senectute e Pro Juventute sono prelevati dal-
+4 I sussidi alle Fondazioni svizzere Pro Senectute e Pro Juventute sono prelevati
 
-le risorse finanziarie dell’AVS; il sussidio all’Associazione Pro Infirmis è prelevato
-dalle risorse finanziarie dell’AI.
+dalle risorse finanziarie dell’AVS; il sussidio all’Associazione Pro Infirmis è prelevato dalle risorse finanziarie dell’AI.
 
 17
 
@@ -673,7 +671,7 @@ RS 831.10
 
 831.30
 
-Prestazioni complementari all'AVS ed all'AI
+Prestazioni complementari all’AVS ed all’AI
 
 2 I Cantoni designano gli organi incaricati di ricevere le domande e di determinare e
 
@@ -763,9 +761,9 @@ Art. 29
 
 Approvazione delle disposizioni d’esecuzione e dei principi
 
-1 Le disposizioni d’esecuzione emanate dai Cantoni sono sottoposte per approvazio-
+1 Le disposizioni d’esecuzione emanate dai Cantoni sono sottoposte per approva-
 
-ne alla Confederazione.
+zione alla Confederazione.
 2 I principi delle istituzioni di utilità pubblica sono sottoposti per approvazione
 
 all’Ufficio federale delle assicurazioni sociali e sono vincolanti per gli organi delle
@@ -809,7 +807,7 @@ RS 311.0
 
 831.30
 
-Prestazioni complementari all'AVS ed all'AI
+Prestazioni complementari all’AVS ed all’AI
 
 b.
 
@@ -840,28 +838,16 @@ modo lo impedisce.
 
 Capitolo 5: Rapporto con il diritto europeo
 Art. 32
-1 Per le persone designate nell’articolo 2 del regolamento (CEE) n. 1408/7130 e in
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7130 e in relazione
 
-relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché
-siano comprese nel campo d’applicazione della presente legge, sono applicabili
-anche:
-a.
+con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 
 27
 28
 29
 30
 
-31
-32
-33
-
 12
-
-l’Accordo del 21 giugno 199931 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200432
-relativo alla partecipazione dei nuovi Stati membri dell’Unione europea, il
-suo allegato II e i regolamenti n. 1408/71 e n. 574/7233 nella loro versione
-aggiornata;
 
 Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008
 (RU 2007 5129 5148; FF 2005 3989).
@@ -871,21 +857,20 @@ R (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione 
 di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
 si spostano all’interno della Comunità; nella versione dell’Acc. sulla libera circolazione
 delle persone (RS 0.831.109.268.1), rispettivamente della Conv. AELS riveduta.
-RS 0.142.112.681
-RU 2006 995
-R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
-applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione dell’Acc. sulla libera circolazione
-delle persone (RS 0.831.109.268.11), rispettivamente della Conv. AELS riveduta.
 
 831.30
 
 Legge federale
 
+a.31 l’Accordo del 21 giugno 199932 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone, nella versione dei Protocolli del 26 ottobre
+200433 e del 27 maggio 200834 relativi all’estensione dell’Accordo ai nuovi
+Stati membri della Comunità europea, il suo allegato II e i regolamenti
+n. 1408/71 e n. 574/7235 nella loro versione aggiornata;
 b.
 
-la Convenzione del 4 gennaio 196034 istitutiva dell’Associazione europea di
+la Convenzione del 4 gennaio 196036 istitutiva dell’Associazione europea di
 libero scambio, nella versione dell’Accordo di emendamento del 21 giugno
 2001, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
 n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -904,38 +889,58 @@ Art. 34
 
 Disposizione transitoria
 
-Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199735
+Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199737
 sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di
-prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200636 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
+prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200638 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
 ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
 per una durata massima di tre anni a contare dall’entrata in vigore della presente
 legge.
-Art. 35
 
-Diritto previgente: abrogazione
+31
 
-La legge federale del 19 marzo 196537 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
-Data dell’entrata in vigore: 1° gennaio 200838
-
+32
+33
 34
 35
+
 36
 37
-
 38
 
+Nuovo testo giusta l’art. 3 n. 3 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411 2420; FF 2008 1823).
+RS 0.142.112.681
+RU 2006 995
+RS 0.142.112.681.1
+R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
+applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 RS 0.632.31
 [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
 RU 2007 5779
-[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
-1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
-all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
-DCF del 7 nov. 2007 (RU 2007 6068).
 
 13
 
 831.30
+Art. 35
+
+Prestazioni complementari all’AVS ed all’AI
+
+Diritto previgente: abrogazione
+
+La legge federale del 19 marzo 196539 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+Data dell’entrata in vigore: 1° gennaio 200840
+
+39
+
+40
 
 14
 
-Prestazioni complementari all'AVS ed all'AI
+[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
+1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453,
+2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
+DCF del 7 nov. 2007 (RU 2007 6068).
