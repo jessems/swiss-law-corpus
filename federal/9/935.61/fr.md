@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA)"
 short: "LLCA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20070101-fr-pdf-a.pdf"
+version: "2009-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20090601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la libre circulation des avocats
 935.61
 
 (Loi sur les avocats, LLCA)
-du 23 juin 2000 (Etat le 14 novembre 2006)
+du 23 juin 2000 (Etat le 1er juin 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 95 de la Constitution1,
@@ -661,9 +661,9 @@ Modification du droit en vigueur
 La loi fédérale du 16 décembre 1943 d’organisation judiciaire10 est modifiée comme
 suit:
 Préambule
-...
+…
 Art. 29, al. 2
-...
+…
 Art. 29, al. 3
 Abrogé
 Art. 36
@@ -672,14 +672,7 @@ Droit transitoire
 
 Les titulaires de brevets d’avocat délivrés conformément à l’ancien droit cantonal
 sont inscrits à un registre cantonal s’ils pouvaient obtenir une autorisation de pratiquer dans les autres cantons en vertu de l’art. 196, ch. 5, de la Constitution.
-Art. 37
 
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1,
-
-let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin
 10
 
 10
@@ -700,8 +693,16 @@ ch. III. RO 2006 1205 art. 131 al. 1].
 
 Loi sur les avocats
 
+Art. 37
+
 935.61
 
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1,
+
+let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin
 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté
 européenne et ses Etats membres sur la libre circulation des personnes11 entre luimême en vigueur.
 3 Pour les ressortissants des Etats membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1,
@@ -735,6 +736,7 @@ Liste des titres professionnels dans les Etats membres de l’UE et
 de l’AELE selon les directives 77/249/CEE et 98/5/CE
 Allemagne
 Autriche
+Bulgarie
 Belgique
 Chypre
 Danemark
@@ -757,10 +759,8 @@ Pays-Bas
 Pologne
 Portugal:
 République tchèque
+Roumanie
 Royaume-Uni
-Slovaquie
-Slovénie
-Suède
 
 15
 
@@ -768,6 +768,7 @@ Suède
 
 Rechtsanwalt
 Rechtsanwalt
+Aдвокат
 Avocat/Advocaat/Rechtsanwalt
 Δικηγόρος
 Advokat
@@ -790,15 +791,32 @@ Advocaat
 Adwokat/Radca prawny
 Advogado
 Advokát
+Avocat
 Advocate/Barrister/Solicitor
+
+Mise à jour selon le ch. I de la LF du 22 mars 2002 (RO 2002 2134; FF 2002 2477),
+l’art. 2 ch. 16 de l’AF du 17 déc. 2004 (extension de l’ac. sur la libre circulation des
+personnes aux nouveaux Etats membres de la CE et mesures d’accompagnement)
+(RO 2006 979; FF 2004 5523 6187) et l’art. 3 ch. 12 de l’AF du 13 juin 2008
+(reconduction et extension de l’ac. sur la libre circulation des personnes à la Bulgarie et à
+la Roumanie), en vigueur depuis le 1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
+
+935.61
+
+Loi sur les avocats
+
+Slovaquie
+Slovénie
+Suède
+
 Advokát/Komerčný právnik
 Odvetnik/Odvetnica
 Advokat
 
-Mise à jour selon le ch. I de la LF du 22 mars 2002 (RO 2002 2134; FF 2002 2477)
-et l’art. 2 ch. 16 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot.
-relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats
-membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE et portant approbation de la révision des mesures d’accompagnement concernant
-la libre circulation des personnes, en vigueur depuis le 1er avril 2006
-(RO 2006 979 994; FF 2004 5523 6187).
+13
+
+935.61
+
+14
+
+Services
