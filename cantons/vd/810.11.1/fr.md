@@ -1,782 +1,1237 @@
 ---
 jurisdiction: "VD"
 number: "810.11.1"
-title: "RÈGLEMENT sur les Hospices cantonaux"
+title: "RÈGLEMENT d’application de la loi du 16 novembre 1993 sur les Hospices cantonaux"
 lang: "fr"
-version: "1995-02-22"
-source: "https://www.lexfind.ch/tolv/99203/fr"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/99211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19410"
 format: "pdf"
 ---
 
-Adopté le 22.02.1995, entrée en vigueur le 22.02.1995 - Etat au 01.04.2004 (en vigueur)
+Adopté le 20.05.2009, entrée en vigueur le 01.06.2009 - Etat au 01.06.2009 (en vigueur)
 
 RÈGLEMENT
-sur les Hospices cantonaux
+d’application de la loi du 16 novembre 1993 sur les Hospices cantonaux
 (RLHC)
 
 810.11.1
 
-du 22 février 1995
+du 20 mai 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 16 novembre 1993 sur les Hospices cantonaux (LHC) A
-vu les articles 155 et 163 de la loi du 29 mai 1985 sur la santé publique (LSP) B
-vu l'article 64 de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat C
-vu le préavis du Département de l'intérieur et de la santé publique D(ci-après: le DISP)
+vu la loi du 16 novembre 1993 sur les Hospices cantonaux (ci-après : LHC)
+
+A
+
+vu la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d’intérêt public (ci-après :
+B
+LPFES)
+vu l’article 155 de la loi du 29 mai 1985 sur la santé publique (ci-après : LSP)
+
+C
+
+vu l’article 64 de la loi du 11 février 1970 sur l’organisation du Conseil d’Etat (ci-après : LOCE)
+
+D
+
+vu le préavis du Département de la santé et de l’action sociale (ci-après : le département en charge de la santé)
 arrête
 
 Chapitre I
+Art. 1
+1
 
 Dispositions générales
+Champ d’application
+A
 
-Art. 1
-Champ d'application
-1
-Le présent règlement fixe l'organisation générale des Hospices cantonaux (ci-après: les Hospices), ainsi que les règles
-financières et de gestion du personnel.
+Le présent règlement fixe les dispositions d’application de la loi du 16 novembre 1993 sur les Hospices cantonaux .
+
 2
 
-Les dispositions concernant les écoles cantonales de formation aux professions de la santé font l'objet de règlements
-particuliers du Conseil d'Etat.
+Il décrit l’organisation générale du Centre hospitalier universitaire vaudois (ci-après : le CHUV) et détermine les règles
+financières et de gestion qui lui sont applicables.
+
+Chapitre II
 Art. 2
+
+Organisation
+Principes d’organisation
+
 1
 
-Les Hospices administrent
-1. les établissements sanitaires cantonaux,
-2. les instituts sanitaires cantonaux,
-3. les écoles cantonales de formation aux professions de la santé.
-
+Le CHUV est organisé en départements, dénommés également unités de gestion, qui sont dirigés par des chefs de
+département.
 2
 
-Les établissements sanitaires cantonaux comprennent:
-1. le Centre hospitalier universitaire vaudois (CHUV);
-2. le Centre universitaire de traitement et de réadaptation Cevey-Sylvana (CUTR);
-3. les établissements psychiatriques, répartis en 3 secteurs (Centre, Ouest et Nord);
-4. l'Etablissement thermal de Lavey-les-Bains.
-
-3
-
-Pour une partie de leurs activités, les instituts sanitaires cantonaux collaborent avec des institutions extérieures aux
-Hospices au sein d'une unité fonctionnelle dite Département de médecine et santé communautaires (cf. art. 45 ci-dessous).
-4
-
-Au sens du présent règlement, le Département de médecine et santé communautaires et l'ensemble des écoles constituent
-chacun un établissement.
+Les départements sont eux-mêmes organisés en services dénommés également unités de base. Ces derniers sont dirigés
+par des chefs de service.
 Art. 3
-Collaboration avec d'autres institutions
+
+Direction
+
 1
-Dans l'exercice de leur mission, les Hospices peuvent collaborer avec des institutions sanitaires de droit public ou privé,
-vaudoises ou suisses, ayant des missions semblables aux leurs, dans le but de regrouper des activités communes. Lorsqu'il
-s'agit d'établissements universitaires, ces collaborations sont instaurées d'entente avec la Faculté de médecine.
+
+Le CHUV est dirigé par un directeur général. Ce dernier a rang de chef de service sur le plan de l’administration
+cantonale.
 2
 
-Si les conventions de collaboration sont susceptibles d'entraîner une modification de mission d'un établissement sanitaire,
-le Service de la santé publique est consulté.
-3
-
-Les délégations d'activité ou conventions de collaboration sont soumises à l'approbation du Conseil d'Etat.
-
+Le directeur général s’adjoint les compétences d’un comité de direction, chargé de la direction opérationnelle du CHUV.
+Ce comité est présidé par le directeur général.
 Art. 4
-Collaboration avec l'Université de Lausanne
-1
-Les activités de recherche et d'enseignement des établissements universitaires que les Hospices administrent sont placées
-sous la responsabilité de l'Université de Lausanne et de sa Faculté de médecine. La nomination et la cessation des fonctions
-des membres du corps enseignant exerçant une fonction aux Hospices sont menées conjointement par les Départements de
-l'intérieur et de la santé publique Aet de l'instruction publique et des cultes B.
-2
 
-Les règles de procédure font l'objet d'un règlement particulier du Conseil d'Etat Célaboré d'entente entre les deux
-départements précités.
+Compétences du directeur général
+
+1
+
+Sous réserve des compétences du Conseil d’Etat, du chef du département et de l’Université de Lausanne, par sa faculté de
+biologie et médecine en ce qui concerne les domaines de l’enseignement et de la recherche, le directeur général a
+notamment les compétences suivantes :
+
+
+
+
+
+
+
+de décider des collaborations avec d’autres établissements sanitaires, des délégations de missions ou d’activités
+au sens de l’article 9 du présent règlement et de leur financement éventuel ;
+de signer les contrats engageant le CHUV, y compris en matière de recherche ;
+de fixer l’organisation des directions transversales du CHUV ;
+de décider du budget des unités de gestion du CHUV ;
+de nommer les titulaires des fonds de département et de service au sens de l’article 42, alinéa 2 du présent
+règlement ;
+de valider la nomination des titulaires des fonds de recherche au sens de l’article 42, alinéa 3 du présent
+règlement ;
 
 810.11.1
-Chapitre II
+
+
+
+
 
-R. Hospices cantonaux
+R. d'applic LHC
 
-Organisation des Hospices
+d'avaliser la politique du personnel proposée par la direction des ressources humaines ;
+de décider de l’engagement du personnel du CHUV ;
+d'émettre les directives nécessaires au bon fonctionnement du CHUV ;
+de définir les besoins du CHUV en matière de locaux et d’infrastructures.
 
+2
+
+Le directeur général peut déléguer ses compétences par le biais d’une directive. Il porte cette dernière à la connaissance du
+chef du département.
 Art. 5
-Direction
-1
-Les Hospices sont dirigés par un directeur général qui a rang de chef de service sur le plan de l'administration cantonale.
-Son cahier des charges et ses objectifs sont définis par le chef du DISP A.
-2
 
-Il est secondé par le directeur du CHUV, responsable également du CUTR, le directeur des Institutions responsable des
-autres établissements mentionnés à l'article 2 ci-dessus (ci-après: les Institutions), ainsi que par les responsables des offices
-mentionnés à l'article 9 ci-après, qui constituent l'administration des Hospices.
+Directions transversales
+
+1
+
+Le CHUV comprend des directions transversales en matière notamment d’administration et finances, de ressources
+humaines, de systèmes d’information, de constructions, ingénierie et technique et logistique. Elles font l’objet des
+dispositions du chapitre V du présent règlement.
 Art. 6
-Gestion décentralisée
+
+Directions médicale et des soins
+
 1
-Dans le but de réaliser une large délégation de responsabilités et de compétences, les établissements des Hospices sont
-organisés en unités de gestion. Chaque unité de gestion comporte une ou plusieurs unités de base partageant un domaine
-commun.
-2
 
-Les unités de base sont des services et divisions cliniques ou médico-techniques, des instituts, des écoles et des services
-de soutien.
-3
-
-Les responsables des unités de gestion sont désignés par le chef du DISP A, après concertation avec la Faculté de
-médecine.
+Le CHUV comprend une direction médicale et une direction des soins qui soutiennent le directeur général dans la mise en
+œuvre des missions du CHUV décrites à l'article 8 du présent règlement, notamment par la définition et l'application de
+standards de prise en charge des patients et d'organisation des professionnels médicaux et paramédicaux.
 Art. 7
 
-Conseil des Hospices
-a) attributions
+Collèges
+
 1
-Le Conseil des Hospices est un organe d'information, de réflexion et de préavis sur les décisions qui portent sur
-l'ensemble des Hospices ou qui concernent les relations extérieures. Le conseil est un organe de concertation avec la
-Faculté de médecine. Il participe à l'élaboration de la politique générale des Hospices, à la définition des objectifs
-périodiques et des principales règles.
+
+Le CHUV comprend également le collège des chefs de département, le collège des directeurs administratifs ainsi que le
+collège des directeurs des soins.
 2
 
-Le conseil préavise sur la nomination des responsables des unités de gestion et des unités de base.
+Ces collèges assument des tâches d’exécution, d’information et de consultation au sein du CHUV.
 
-b) composition
+Chapitre III
 Art. 8
 1
-Le Conseil est constitué de quinze à vingt membres, parmi lesquels :
-– un représentant de l'Hôpital cantonal universitaire de Genève
-– un représentant de l'Ecole polytechnique fédérale de Lausanne
-– un représentant du Rectorat de l'Université de Lausanne
-– le doyen de la Faculté de médecine de l'Université de Lausanne
-– le directeur général des Hospices
-– le directeur du CHUV
-– le directeur des Institutions
-– le président du Collège des chefs de service du CHUV
-– le président de la Commission de coordination psychiatrique
+
+Missions du CHUV
+
+Missions
+
+Le CHUV a pour missions :
+
+
+
+
+
+
+
+Art. 9
+
+d’assurer les soins somatiques, psychiatriques et de médecine et santé communautaire de pratique courante
+selon l’organisation sanitaire cantonale ;
+d’assurer les soins somatiques, psychiatriques et de santé communautaire hautement spécialisés pour
+l’ensemble du canton et pour les cantons voisins, sous réserve des conventions intercantonales ;
+d’assurer une fonction d’enseignement, de formation postgraduée et de recherche en collaboration avec
+l’Université de Lausanne, par sa faculté de biologie et de médecine ;
+d’assurer les formations post-diplômes pour le personnel infirmier ainsi que des formations continues ;
+de collaborer à la formation des autres professions de la santé aux niveaux pré- et post-gradué et des formations
+continues en offrant notamment des stages pratiques ;
+de dispenser des prestations en matière de transfert de technologie, cas échéant en collaboration avec
+l’Université de Lausanne.
+Délégations d’activités et conventions de collaboration
+
+1
+
+Dans l’exercice des missions attribuées au CHUV, le directeur général décide, sous réserve de l’alinéa 4, de la passation
+de conventions et contrats cadres de collaboration avec d’autres établissements sanitaires de droit public ou privé, reconnus
+d’intérêt public ou non, ayant des missions semblables. Ses décisions font l’objet d’une liste.
 2
+
+Lorsqu’il s’agit d’établissements universitaires, les collaborations sont instaurées d’entente avec l’Université de Lausanne,
+par sa faculté de biologie et médecine.
+3
+
+Le directeur général peut décider du versement d’une contribution financière en lien avec les conventions et contrats
+cadres de collaboration.
+4
+
+Les décisions du directeur général impliquant une délégation de mission ou d’activité du CHUV et les conventions de
+collaboration y relatives sont soumises à l’approbation du Conseil d’Etat.
+
+Chapitre IV
+Art. 10
+1
+
+Conseil du CHUV
+
+Attributions
+
+Le Conseil du CHUV est un organe d'information, de réflexion et de préavis sur les décisions d’ordre stratégique touchant
+le CHUV.
+
+810.11.1
+
+Hôpitaux et cliniques
+2
+
+Il participe à l’élaboration de la politique générale du CHUV, à la définition des objectifs périodiques et des principales
+règles.
+Art. 11
+1
+
+Le Conseil du CHUV est composé de 12 à 15 membres, parmi lesquels :
+
+
+
+
+
+
+
+2
+
+Composition
+un représentant des Hôpitaux universitaires de Genève ;
+un représentant de l'Ecole polytechnique fédérale de Lausanne ;
+un représentant de la Direction de l'Université de Lausanne ;
+le doyen de la faculté de biologie et médecine de l’Université de Lausanne ;
+un représentant du Service de la santé publique ;
+le directeur général du CHUV.
 
 Il comporte en outre des personnalités choisies en fonction de leur intérêt pour la chose publique.
 
 3
 
-Le conseil est nommé par le Conseil d'Etat pour une période de quatre ans renouvelable. Il est présidé par le chef du
-Département de l'intérieur et de la santé publique Aet, en son absence, par le directeur général des Hospices.
-
-Chapitre III
-
-Administration
-
-Art. 9
-Administration
-1
-L'administration des Hospices comprend l'Office du personnel, prévu par l'article 9 LHC A, et des offices des finances, de
-planification et évaluation, d'informatique, et des constructions.
-2
-
-Les offices apportent leur soutien à tous les établissements administrés par les Hospices.
-
-SECTION I
-
-PERSONNEL
-
-Art. 10
-Office du personnel
-1
-L'Office du personnel des Hospices est chargé d'appliquer la loi sur le statut général des fonctions publiques cantonales A,
-ainsi que la politique définie par le Conseil d'Etat en matière de personnel, pour ce qui est du personnel des Hospices. Il le
-fait en concertation avec le Service du personnel de l'Etat de Vaud.
-2
-
-L'office est également chargé de déterminer les besoins en personnel, d'adapter les méthodes de gestion aux spécificités
-des Hospices et de coordonner, avec le Service du personnel de l'Etat de Vaud, l'établissement de politiques d'appréciation
-du personnel et de formation continue.
-3
-
-L'office est responsable du paiement des salaires.
-
-810.11.1
-
-Hôpitaux et cliniques
-
-Art. 11
-Commissions du personnel
-1
-Une commission consultative du personnel peut être constituée au sein de chacun des établissements des Hospices dans le
-but de renforcer la collaboration et de faciliter l'information mutuelle. Une décision du chef du DISP Afixe les modalités
-d'élection des membres et le règlement de la commission.
-
-SECTION II
-
-FINANCES
-
-Art. 12
-L'Office des finances
-1
-L'Office des finances est responsable de l'application des dispositions légales et réglementaires Arelatives à la gestion de la
-trésorerie, la tenue de la comptabilité, l'établissement et l'exploitation du budget, la présentation du budget et des comptes,
-la gestion des immobilisations, le recouvrement des créances, la gestion des fonds figurant au bilan des Hospices et
-l'administration des fonds hors bilan.
-2
-
-Pour ce qui est des activités de recherche et d'enseignement, l'élaboration du budget se fait en concertation avec la Faculté
-de médecine.
-Art. 13
-Gestion de la trésorerie
-1
-L'Office des finances assure toutes les opérations de trésorerie dont la gestion lui incombe selon les modalités fixées
-d'entente entre le département et le Département des finances.
-2
-
-Les besoins de trésorerie des Hospices sont couverts par l'Etat, d'une part par une avance permanente destinée à assurer
-les besoins du fonds de roulement et du crédit d'inventaire et, d'autre part, par un compte courant destiné à assurer les
-besoins de trésorerie courante. L'avance permanente et le compte courant portent intérêts.
-Art. 14
-Taux d'intérêt
-1
-Le Département des finances fixe:
-– le taux d'intérêt de l'avance permanente basé sur le taux moyen de la dette consolidée de l'Etat de Vaud;
-– le taux d'intérêt débiteur du compte courant basé sur le taux du compte courant de l'Etat auprès de la Banque
-Cantonale Vaudoise;
-– le taux d'intérêt créancier du compte courant basé sur la moyenne des taux de placement à trois mois de la
-période considérée.
-Art. 15
-Tenue des comptes
-1
-Les Hospices tiennent un compte d'exploitation et un bilan selon leur propre système comptable.
-2
-
-En fin d'exercice, le bilan des Hospices est intégré à celui de l'Etat selon le même plan de comptes que celui de l'Etat.
-
-3
-
-L'Office des finances tient une seule comptabilité pour l'ensemble des Hospices cantonaux.
-
-Art. 16
-Etablissement du budget
-1
-L'Office des finances est chargé de l'établissement du budget en collaboration avec les directeurs du CHUV et des
-Institutions.
-2
-
-Le budget est établi par unité de base dans le cadre de l'unité de gestion.
-
-3
-
-Chaque unité de base reçoit une enveloppe budgétaire dont elle dispose sous réserve des dispositions légales et
-réglementaires applicables à l'engagement du personnel Aet à l'achat de biens et services.
-4
-
-L'unité de base est responsable de ses résultats. Des directives internes fixent les modalités.
-
-Art. 17
-Présentation du budget
-1
-Le budget des Hospices approuvé par le Conseil d'Etat figure en annexe du budget de l'Etat. Il est présenté selon le même
-plan de comptes que celui de l'Etat. Les établissements au sens du présent règlement constituent les unités budgétaires.
-Art. 18
-Exploitation du budget
-1
-Les Hospices exploitent leur budget selon le principe de l'enveloppe budgétaire par analogie avec les dispositions des
-articles 28 et suivants de la loi sur la planification et le financement des établissements sanitaires A.
-Art. 19
-Présentation des comptes
-1
-Les comptes d'exploitation des Hospices approuvés par le Conseil d'Etat figurent en annexe des comptes de l'Etat. La
-présentation des comptes d'exploitation est identique à celle du budget.
-Art. 20
-Gestion des immobilisations
-1
-L'Office des finances tient la comptabilité des immobilisations selon les dispositions prises par le Grand Conseil.
-
-810.11.1
-
-R. Hospices cantonaux
-
-Art. 21
-Recouvrement des créances
-1
-Les établissements sont responsables de la gestion de la facturation, des débiteurs et du recouvrement des créances, selon
-les règles fixées par l'Office des finances.
-Art. 22
-Fonds du bilan
-1
-L'Office des finances gère les fonds figurant au bilan des Hospices.
-Art. 23
-Fonds hors bilan
-1
-Les fonds hors bilan attribués aux Hospices font l'objet d'un règlement du Conseil d'Etat. Ils sont administrés par les
-Hospices et gérés par le Département des finances.
-
-SECTION III
-
-PLANIFICATION ET ÉVALUATION
-
-Art. 24
-Office de la planification et de l'évaluation
-1
-L'Office de la planification et de l'évaluation a pour mission d'établir et de tenir à jour une planification permettant de
-prévoir les tendances, d'analyser les forces et faiblesses des établissements et d'optimiser l'utilisation des ressources
-disponibles.
-2
-
-Il est également chargé d'élaborer, de mettre en oeuvre et d'adapter le système de suivi de gestion et d'indicateurs
-statistiques.
-3
-
-En liaison avec les responsables des services concernés, l'office assure l'évaluation du fonctionnement et de l'organisation
-des établissements des Hospices.
-4
-
-L'office coordonne son action avec la Faculté de médecine lorsqu'il s'agit d'activités de recherche et d'enseignement.
-
-SECTION IV
-
-INFORMATIQUE
-
-Art. 25
-Office de l'informatique
-1
-L'Office de l'informatique est responsable du fonctionnement de l'ensemble de l'informatique des Hospices, ainsi que de la
-politique des acquisitions de matériel et de logiciels.
-2
-
-Il est chargé en particulier de définir les orientations et procédures en matière d'informatique, de bureautique et de réseaux
-dans tous les domaines d'activité des Hospices, cela en coordination avec la Commission cantonale d'informatique (CCI).
-3
-
-Il consulte la CCI notamment en matière d'application des directives du Conseil d'Etat concernant le développement de
-l'informatique à l'Etat de Vaud, et l'informe de ses projets et de leur mise en oeuvre.
-4
-
-L'office coordonne son action avec la Faculté de médecine lorsqu'il s'agit d'activités de recherche et d'enseignement.
-
-SECTION V
-
-CONSTRUCTIONS
-
-Art. 26
-Office des constructions
-1
-L'Office des constructions est responsable des schémas directeurs d'aménagement, des plans d'aménagement et de la
-planification des constructions pour les immeubles - terrains et bâtiments sanitaires - mis à disposition par l'Etat (cf. art.
-27).
-2
-
-L'office collabore avec le Service des bâtiments de l'Etat Aet le Rectorat de l'Université de Lausanne pour l'application de
-la politique de constructions du Conseil d'Etat.
-Art. 27
-Immeubles mis à disposition par l'Etat
-1
-Les immeubles mis à disposition des Hospices par l'Etat, conformément à l'article 14 LHC A, font l'objet d'une liste
-approuvée par le Conseil d'Etat; ils sont classés par code Etablissement cantonal d'assurance contre l'incendie et les
-éléments naturels.
-Art. 28
-Calcul de la compensation financière
-1
-La compensation financière versée à l'Etat par les Hospices pour les immeubles mis à leur disposition, conformément à
-l'article 14 LHC A, correspond aux amortissements légaux des décrets relatifs à ces immeubles selon le compte
-d'investissement de l'Etat pour l'année considérée auquel s'ajoute un intérêt sur le solde à amortir au 1er janvier diminué du
-50 % des amortissements de l'année en cours. Le taux d'intérêt est celui de la dette consolidée de l'Etat. Il est fixé par le
-Département des finances.
-Art. 29
-Entretien et transformation des immeubles
-1
-Les Hospices assurent l'entretien des immeubles et installations mis à leur disposition par l'Etat, ainsi que les
-transformations nécessitées par l'exploitation et dont le coût est inférieur à 1 million de francs par objet.
-
-810.11.1
-
-Hôpitaux et cliniques
-
-Art. 30
-Fonds d'entretien et de transformation
-1
-Les Hospices alimentent annuellement un fonds porté à leur bilan et destiné à financer les dépenses d'entretien et de
-transformation, à l'exception du petit entretien annuel et des contrats d'entretien.
-2
-
-Les dépenses réelles de chaque exercice sont portées au compte d'exploitation. Elles sont couvertes en contrepartie par un
-prélèvement équivalent sur le fonds d'entretien et de transformation.
-3
-
-Le fonds d'entretien et de transformation ne peut pas être débiteur.
-
-Chapitre IV
-
-Centre hospitalier universitaire vaudois
-
-Art. 31
-Mission
-1
-Le CHUV est un hôpital universitaire en soins généraux. Conformément à la planification hospitalière cantonale, il a pour
-mission:
-a. d'assurer les soins de pratique courante pour la zone sanitaire I, ainsi que les soins palliatifs;
-b. d'assurer des soins hautement spécialisés pour l'ensemble du canton et pour les cantons voisins, sous réserve
-des conventions intercantonales;
-c. d'assurer une fonction d'enseignement, de formation post-graduée et de recherche sous la responsabilité de la
-Faculté de médecine;
-d. de mettre les infrastructures et les moyens dont il dispose au service de la Faculté de médecine, afin de lui
-permettre d'assumer dans les meilleures conditions possibles sa fonction d'enseignement et de recherche;
-e. de contribuer, en collaboration avec les écoles, à la formation aux professions de la santé.
-Art. 32
-Délégations d'activités
-1
-Le CHUV collabore avec la Fondation de l'Asile des aveugles (Hôpital ophtalmique), l'Hôpital orthopédique de la Suisse
-romande, l'Hôpital de l'Enfance, la Fondation du Centre pluridisciplinaire d'oncologie et la Policlinique médicale
-universitaire de Lausanne, établissements auxquels l'Etat a confié des missions de soins, de recherche et d'enseignement.
-2
-
-Ces mandats font l'objet de conventions passées entre l'Etat de Vaud et ces établissements.
-
-Art. 33
-Direction
-1
-Le CHUV est dirigé par un directeur, subordonné au directeur général des Hospices.
-2
-
-Il est secondé dans ses tâches par trois directeurs adjoints chargés des affaires médicales, des soins infirmiers et de la
-logistique.
-Art. 34
-Collège des chefs de service
-1
-Les professeurs chefs de service, les chefs de divisions autonomes, le pharmacien-chef, le médecin directeur du Centre de
-transfusion sanguine, ainsi que deux représentants des autres médecins-cadres, désignés par leurs pairs, constituent le
-collège des chefs de service. Ce collège est une instance consultative; son cahier des charges est élaboré d'entente entre le
-directeur du CHUV et le directeur général des Hospices et soumis à l'approbation du chef du DISP A.
-2
-
-Le président du collège siège d'office au Conseil des Hospices.
-
-Art. 35
-Unités de gestion
-1
-Les services et divisions cliniques du CHUV sont regroupés en unités de gestion au sens de l'article 6 du présent
-règlement.
-2
-
-Les unités de gestion sont placées sous la responsabilité d'un médecin-cadre. Le responsable est secondé par un cadre
-infirmier ou médico-technique et un administrateur. Il répond devant la direction du CHUV du fonctionnement de son
-département.
+Le Conseil du CHUV est nommé par le chef du département pour une période de quatre ans renouvelable. Il est présidé
+par le chef du département et, en son absence, par le directeur général du CHUV.
 
 Chapitre V
 
-Les Institutions
-
-Art. 36
-Direction
-1
-Les trois secteurs psychiatriques cantonaux, le Département de médecine et santé communautaires, l'Etablissement
-thermal de Lavey-les-Bains et les écoles de formation aux professions de la santé sont placés sous la responsabilité du
-directeur des Institutions. Il est secondé par un directeur adjoint, un répondant médical et un répondant infirmier.
-2
-
-Le directeur des Institutions est subordonné au directeur général. Conformément au principe de la décentralisation, chaque
-établissement a sa propre direction.
+Directions transversales
 
 SECTION I
 
-LES SECTEURS PSYCHIATRIQUES
+DIRECTION DES RESSOURCES HUMAINES
 
-Art. 37
-Organisation de la psychiatrie vaudoise
+Art. 12
+
+Compétences de la direction des ressources humaines
+
 1
-Les soins psychiatriques dans le canton sont organisés en quatre secteurs comprenant chacun la psychiatrie de l'enfant et
-de l'adolescent, la psychiatrie adulte et la psychogériatrie. Chaque secteur comprend des unités d'hospitalisation et
-ambulatoires.
 
-810.11.1
+La direction des ressources humaines du CHUV est responsable de la gestion opérationnelle, du développement et de
+l’application de la politique définie par le Conseil d’Etat en matière de personnel pour ce qui est du personnel du CHUV.
+Elle se concerte sur les principes avec le Service du personnel de l’Etat de Vaud.
 2
 
-R. Hospices cantonaux
-
-Les secteurs psychiatriques Centre, Nord et Ouest sont des établissements cantonaux administrés par les Hospices.
-
+Elle émet les directives et instructions internes nécessaires, après les avoir soumises au Service du personnel de l'Etat de
+Vaud.
 3
 
-La gestion du secteur psychiatrique Est est confiée à la Fondation de Nant, à Corsier-sur-Vevey. Ce mandat fait l'objet
-d'une convention passée entre l'Etat de Vaud et la Fondation de Nant.
-Art. 38
-
-Secteur psychiatrique Centre
-a) Mission
-1
-Le secteur psychiatrique Centre est un établissement universitaire qui a pour mission:
-a. d'assurer les soins en psychiatrie;
-b. d'assurer une fonction d'enseignement, de formation post-graduée et de recherche sous la responsabilité de la
-Faculté de médecine;
-c. de mettre l'infrastructure et les moyens dont il dispose au service de la Faculté de médecine, afin de lui
-permettre d'assumer dans les meilleures conditions possibles sa fonction d'enseignement et de recherche;
-d. de contribuer, en collaboration avec les écoles, à la formation aux professions de la santé.
-b) Structures
-Art. 39
-1
-Le secteur comprend le service universitaire de psychiatrie de l'enfant et de l'adolescent, le département universitaire de
-psychiatrie adulte et le service universitaire de psychogériatrie, chacun constituant une unité de gestion au sens de l'article 6
-du présent règlement.
-2
-
-Chaque unité de gestion est placée sous la responsabilité d'un médecin-cadre, secondé par l'administrateur du secteur et un
-cadre soignant.
-Art. 40
-Secteurs psychiatriques Nord et Ouest
-1
-Les secteurs psychiatriques Nord et Ouest ont pour mission:
-a. d'assurer les soins en psychiatrie;
-b. d'assurer une fonction d'enseignement et de formation post-graduée, sous la responsabilité de la Faculté de
-médecine;
-c. de contribuer, en collaboration avec les écoles, à la formation aux professions de la santé.
-2
-
-Chacun de ces deux secteurs constitue une unité de gestion placée sous la responsabilité d'un médecin-cadre, secondé par
-un administrateur et un cadre soignant.
-Art. 41
-
-Commission de coordination psychiatrique
-a) Mission
-1
-La Commission cantonale de coordination psychiatrique est un organe consultatif et de coordination entre les quatre
-secteurs psychiatriques. Elle examine les questions d'intérêt général pour la psychiatrie vaudoise, sur demande des autorités
-sanitaires ou de sa propre initiative.
-2
-
-Sur demande du directeur général ou du directeur des Institutions, elle peut aussi examiner des questions de portée
-générale concernant les Hospices.
-b) Composition
-Art. 42
-1
-La commission comprend:
-a. le chef du département universitaire de psychiatrie adulte du secteur psychiatrique Centre,
-b. le chef du service universitaire de psychiatrie de l'enfant et de l'adolescent du secteur psychiatrique Centre,
-c. le chef du service universitaire de psychogériatrie du secteur psychiatrique Centre,
-d. les médecins directeurs des secteurs Est, Nord et Ouest,
-e. les administrateurs des secteurs.
-c) Organisation
-Art. 43
-1
-La commission s'organise elle-même. Elle élit son président parmi ses membres médecins, pour une période de deux ans,
-renouvelable. Son président la représente au Conseil des Hospices, dont il est membre d'office.
-2
-
-La commission peut faire appel en consultation à toute personne dont l'avis peut être utile à sa mission.
+Elle est responsable notamment du paiement des salaires.
 
 SECTION II
+Art. 13
 
-L'ETABLISSEMENT DE LAVEY-LES-BAINS
+DIRECTION DES SYSTÈMES D’INFORMATION
+Compétence de la direction des systèmes d’information
 
-Art. 44
 1
 
-L'Etablissement thermal cantonal de Lavey-les-Bains est un établissement spécialisé dans le traitement des affections de
-l'appareil locomoteur. Il travaille en liaison étroite avec le CHUV et collabore avec les établissements sanitaires du canton
-et de la région.
+La direction des systèmes d’information du CHUV est responsable de la planification, de l’exploitation et du
+fonctionnement des systèmes d’information propres au CHUV.
 2
 
-L'établissement comprend un centre médical et un hôtel.
+Elle est responsable des achats de matériel informatique et de logiciels.
 
 3
 
-Les conditions d'engagement du personnel de l'hôtel font l'objet d'une décision particulière du Conseil d'Etat.
+Elle collabore avec l’Université de Lausanne pour les besoins informatiques relatifs aux activités liées à la recherche et à
+l’enseignement.
 
-4
+SECTION III
+Art. 14
 
-L'établissement contribue, en collaboration avec les écoles, à la formation aux professions de la santé.
+DIRECTION DES CONSTRUCTIONS, INGÉNIERIE ET TECHNIQUE
+Compétences de la direction des constructions, ingénierie et technique
+
+1
+
+La direction des constructions, ingénierie et technique est responsable des schémas directeurs d’aménagement, des plans
+d’aménagement et de la planification des constructions pour les immeubles – terrains et bâtiments sanitaires – mis à
+disposition par l’Etat.
+2
+
+Elle répond de l’application de la directive émise par le directeur général en matière de gestion du fonds d’entretien et de
+transformation au sens de l’article 39 du présent règlement.
+3
+
+Elle collabore avec le Service Immeubles, Patrimoine et Logistique ainsi qu'avec le Service des bâtiments et travaux de
+l’Université de Lausanne pour l’application de la politique mise en œuvre par l’Etat en matière de constructions.
+
+SECTION IV
+Art. 15
+1
+2
+
+DIRECTION DE LA LOGISTIQUE
+Compétences de la direction de la logistique
+
+La direction de la logistique est responsable de la logistique générale du CHUV.
+
+Elle prévoit et assure le bon fonctionnement du CHUV, notamment dans les domaines des achats, des
+approvisionnements, des aménagements extérieurs, des communications, de l’hygiène, de l’ingénierie biomédicale, des
+locaux et parkings, de la restauration et des transports.
+
+810.11.1
+
+R. d'applic LHC
+
+SECTION V
+Art. 16
+
+DIRECTION ADMINISTRATIVE ET FINANCIÈRE
+Compétences de la direction administrative et financière
+
+1
+
+La direction administrative et financière est responsable notamment de l'application des dispositions légales et
+réglementaires relatives à la négociation des conventions tarifaires, à la gestion de la trésorerie, la tenue de la comptabilité,
+l'établissement et le suivi du budget, la présentation du budget et des comptes, la gestion des immobilisations, le
+recouvrement des créances et la gestion des fonds figurant au bilan du CHUV.
+Art. 17
+
+Contrôle de gestion
+
+1
+
+La direction administrative et financière est responsable du développement d’instruments d’information et de contrôle de
+gestion adéquats à l’attention du directeur général et des directions des unités de gestion.
+Art. 18
+
+Système de contrôle interne
+
+1
+
+La direction administrative et financière assure la mise en œuvre et l’amélioration continue d’un système de contrôle
+interne efficace et efficient.
+2
+
+Dans ce cadre, elle collabore avec :
+
+
+
+3
+
+les directions des unités de gestion, responsables de la mise en œuvre décentralisée du système de contrôle
+interne ;
+A
+le service d’audit interne et l’organe d’audit externe au sens de l’article 16 LHC .
+
+Les responsables des unités de gestion assurent une mise à jour régulière, mais au minimum une fois par an :
+
+
+
+Art. 19
+
+des directives et procédures internes régissant les autorisations, le contrôle et le suivi ;
+de la réglementation des signatures et des systèmes de visa (manuels et informatiques) en respectant la
+séparation des fonctions.
+Trésorerie
+
+1
+
+Les besoins de trésorerie du CHUV sont couverts par l’Etat par un compte courant destiné à assurer les besoins de
+trésorerie du CHUV.
+2
+
+Ce compte courant porte intérêts.
+
+Art. 20
+1
+
+Taux d’intérêts
+A
+
+Le département en charge des finances fixe :
+
+
+
+le taux d'intérêt débiteur du compte courant basé sur le taux moyen de la dette consolidée de l'Etat de Vaud ;
+le taux d'intérêt créancier du compte courant basé sur la moyenne des taux de placement à trois mois de la
+période considérée.
+
+Chapitre VI
+Art. 21
+
+Plan stratégique de développement
+
+Elaboration et transmission
+
+1
+
+Le CHUV élabore le plan stratégique de développement et le transmet, après concertation avec le Service de la santé
+publique , l’Université de Lausanne et la Direction générale de l'enseignement supérieur, au département en charge de la
+A
+santé , pour soumission au Conseil d’Etat. Ce dernier le transmet au Grand Conseil pour adoption.
+Art. 22
+1
+
+Eléments constitutifs
+
+Le plan stratégique de développement comprend :
+
+
+
+
+
+
+une analyse du contexte politique, social, sanitaire et économique du CHUV ;
+une description des forces et faiblesses du CHUV, ainsi que des menaces et opportunités qui impactent son
+développement ;
+les objectifs stratégiques essentiels en matière de prise en charge sanitaire, formation et recherche, ainsi que de
+santé publique ;
+les méthodes utilisées pour mesurer l’atteinte des objectifs stratégiques ;
+une description des programmes nécessaires à la mise en œuvre du plan stratégique, ainsi que de leur impact
+financier.
 
 810.11.1
 
 Hôpitaux et cliniques
-5
 
-Cet établissement constitue une unité de gestion placée sous la responsabilité d'un directeur et d'un médecin-chef désignés
-par le chef du DISP A.
+Art. 23
 
-SECTION III
+Procédure d’évaluation
 
-LE DÉPARTEMENT DE MÉDECINE ET SANTÉ COMMUNAUTAIRES
+1
+
+Le CHUV adresse un rapport intermédiaire durant la troisième année de législature, et un rapport final d’évaluation du
+A
+plan stratégique de développement au département en charge de la santé pour soumission au Conseil d’Etat puis au Grand
+Conseil. Ce dernier en prend acte et adopte cas échéant les avenants évoqués à l’article 24 selon la procédure mentionnée à
+l’article 21.
+Art. 24
+1
+
+
+
+
+Art. 25
+1
+
+Rapport intermédiaire
+
+Le rapport intermédiaire relatif à la mise en œuvre du plan stratégique de développement comprend :
+une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de leurs coûts ;
+une première évaluation des données relatives à l’atteinte des objectifs ;
+les avenants nécessaires en cas de modifications importantes dans l’environnement du CHUV.
+Rapport final
+
+Le rapport final concernant la mise en œuvre du plan écoulé comprend :
+
+
+
+
+une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de leurs coûts ;
+une évaluation de l’atteinte des objectifs ;
+les leçons à tirer, notamment au niveau du choix des objectifs et des mesures correctrices éventuelles pour
+améliorer l’atteinte des objectifs, de la mise en œuvre du plan stratégique de développement.
+
+Chapitre VII
+Art. 26
+
+Contrat annuel de prestations
+
+Portée
+
+1
+
+Le contrat annuel de prestations couvre les prestations cliniques et de santé publique du CHUV ainsi que des institutions
+ayant signé une convention particulière de collaboration avec le CHUV et impliquant un financement au sens de l’article 9.
+Art. 27
+
+Procédure d’établissement
+
+1
+
+A
+
+Le CHUV et le département en charge de la santé , par son Service de la santé publique, élaborent le contrat annuel de
+prestations. Ce dernier est transmis au Conseil d’Etat ainsi qu’aux présidents de la Commission Thématique de Santé
+Publique, de la Commission de gestion et de la Commission des finances du Grand Conseil à l’appui de la demande de
+participation financière de l’Etat au CHUV.
+2
+
+Le CHUV et le département en charge de la santé, par son Service de la santé publique élaborent également l’annexe
+technique au contrat annuel de prestations en principe avant le 30 juin de chaque année. Cette annexe est transmise pour
+information au Conseil d’Etat ainsi qu’aux présidents de la Commission Thématique de Santé Publique, de la Commission
+de gestion et de la Commission des finances du Grand Conseil.
+Art. 28
+1
+
+Contenu du contrat annuel de prestations et de son annexe technique
+
+Le contrat annuel de prestations comprend :
+
+
+
+
+
+
+
+le budget de charges et de revenus du CHUV, les revenus par prestation et leur évolution, le détail de la
+participation de l’Etat et son évolution par rapport à l’année précédente ;
+le catalogue des prestations fournies par le CHUV ;
+les indicateurs utilisés pour mesurer la quantité et la qualité des prestations fournies par le CHUV ;
+les engagements relatifs à l'information statistique et financière nécessaire à la négociation et au contrôle du
+contrat de prestations ;
+les autres engagements de nature administrative ou financière, communs à l’ensemble des hôpitaux ou
+spécifiques au CHUV ;
+A
+les règles de budgétisation, de financement et de correction, en application de la LPFES .
+
+2
+
+L’annexe technique au contrat annuel de prestations comprend pour sa part la fixation définitive du budget, de la quantité
+des prestations à fournir et des niveaux de référence pour les indicateurs de qualité.
+Art. 29
+1
+
+Procédure d’évaluation
+A
+
+Sur la base des informations fournies par le CHUV avant le 15 mars, le département en charge de la santé , par son
+Service de la santé publique, élabore le rapport d’évaluation du contrat annuel de prestations avant le 30 juin. Ce rapport est
+transmis pour information au Conseil d’Etat ainsi qu’aux présidents de la Commission Thématique de Santé Publique, de la
+Commission de gestion et de la Commission des finances du Grand Conseil.
+
+810.11.1
+Art. 30
+1
+
+R. d'applic LHC
+
+Contenu du rapport d’évaluation
+
+Le rapport d’évaluation comprend :
+
+
+
+
+une analyse du contexte politique, social, sanitaire et économique du CHUV ;
+une analyse du respect des engagements du CHUV tels que formulés dans le contrat annuel de prestations ;
+les recommandations éventuelles pour améliorer le respect des engagements du CHUV.
+
+Chapitre VIII
+Art. 31
+
+Budget et tenue des comptes
+
+Etablissement du budget
+
+1
+
+Le budget du CHUV est établi dans le cadre de la procédure déterminée pour le contrat de prestations selon l’article 28 du
+présent règlement.
+Art. 32
+1
+2
+3
+
+Le CHUV tient un compte d'exploitation et un bilan selon son propre système comptable.
+La direction administrative et financière tient une seule comptabilité pour l'ensemble du CHUV.
+En fin d'exercice, le bilan du CHUV est intégré à celui de l'Etat selon le même plan de comptes que celui de l'Etat.
+
+Art. 33
+1
+
+Tenue des comptes
+
+Présentation du budget et des comptes
+
+Le budget du CHUV figure en annexe du budget de l’Etat selon le même plan comptable que ce dernier.
+
+2
+
+Les comptes de résultats du CHUV approuvés par le Conseil d’Etat figurent en annexe des comptes de l’Etat. La
+présentation des comptes de résultats est identique à celle du budget.
+Art. 34
+
+Exploitation et suivi du budget
+
+1
+
+Le CHUV exploite son budget selon le principe de l’enveloppe budgétaire et en faisant application par analogie des règles
+A
+définies par la LPFES pour le financement des autres hôpitaux subventionnés.
+2
+
+Un suivi budgétaire est établi de manière trimestrielle par la direction administrative et financière à l’attention du directeur
+B
+général. Le suivi budgétaire est transmis pour information au département en charge de la santé .
+Art. 35
+
+Budget des unités de gestion
+
+1
+
+La direction administrative et financière est chargée de l'établissement du budget des unités de gestion du CHUV. Il est
+A
+soumis à l’approbation du directeur général et transmis au département en charge de la santé .
+2
+3
+
+Le budget est établi par unité de base dans le cadre de l'unité de gestion.
+L'unité de gestion est responsable du résultat consolidé de ses unités de base. Des directives fixent les modalités.
+
+4
+
+Le budget des unités de gestion du CHUV est transmis pour information à la Commission des Finances du Grand Conseil
+jusqu’au 15 janvier de chaque année.
+
+Chapitre IX
+Art. 36
+
+Immobilisations
+
+Immeubles mis à disposition du CHUV par l’Etat
+
+1
+
+Le CHUV tient une liste des immeubles mis à sa disposition par l’Etat, classés selon le code de l’Etablissement cantonal
+d’assurance contre l’incendie et les éléments naturels.
+Art. 37
+1
+
+Calcul de la compensation financière
+
+La compensation financière versée à l'Etat par le CHUV pour les immeubles mis à sa disposition, conformément à
+A
+l'article 14 LHC , correspond aux amortissements légaux des décrets relatifs à ces immeubles selon le compte
+d'investissement de l'Etat pour l'année considérée auquel s'ajoute un intérêt sur le solde à amortir au 1er janvier diminué
+du 50 % des amortissements de l'année en cours. Le taux d'intérêt est celui de la dette consolidée de l'Etat. Il est fixé par le
+B
+département en charge des finances .
+
+810.11.1
+
+Hôpitaux et cliniques
+
+Art. 38
+
+Entretien et transformation des immeubles et installations
+
+1
+
+Le CHUV assure l'entretien des immeubles et installations mis à sa disposition par l'Etat, ainsi que les transformations
+nécessitées par l'exploitation et dont le coût est inférieur ou égal à un million de francs par objet. Sont inclus dans ce
+périmètre les travaux effectués aux alentours des bâtiments du CHUV et les transformations en relation avec l’installation
+de nouveaux équipements.
+Art. 39
+
+Fonds d’entretien et de transformation
+
+1
+
+Le CHUV alimente annuellement un fonds porté à son bilan et destiné à financer les dépenses d’entretien et de
+transformation.
+2
+
+Les dépenses réelles de chaque exercice sont portées au compte d’exploitation. Elles sont couvertes en contrepartie par un
+prélèvement équivalent sur le fonds d’entretien et de transformation.
+3
+
+Le fonds d’entretien et de transformation ne peut pas être débiteur.
+
+Chapitre X
+Art. 40
+1
+
+Catégories
+
+Les fonds affectés inscrits au bilan du CHUV sont classés en deux catégories :
+
+
+
+2
+
+Fonds affectés inscrits au bilan du CHUV
+
+les fonds institutionnels et de réserve des départements, nommés ci-après fonds en relation avec l’activité
+hospitalière ;
+les fonds de département et/ou service et les fonds de recherche, nommés ci-après fonds affectés à la recherche.
+
+Les sous-catégories de fonds couverts par les litt. a) et b) ci-dessus sont listées en annexe au présent règlement.
+
+Art. 41
+
+Compétences
+
+1
+
+Les fonds en relation avec l’activité hospitalière au sens de l’article 40, alinéa 1, litt. a) sont gérés d’entente entre le
+A
+B
+département en charge de la santé et le département en charge des finances .
+2
+
+Sous réserve des dispositions contractuelles relatives à l’utilisation de fonds de tiers, les fonds affectés à la recherche au
+sens de l’article 40, alinéa 1, litt. b) sont gérées par le directeur général en concertation avec l’Université de Lausanne, par
+le Décanat de la faculté de biologie et médecine. Une directive règle notamment les principes et la stratégie de placement
+des fonds.
+Art. 42
+1
+
+Titulaires
+
+Les fonds institutionnels et de réserve des départements sont gérés par le directeur général.
+
+2
+
+Pour les fonds de département et de service, le titulaire d'office est le responsable du département, respectivement du
+service concerné, sous réserve d’une décision contraire du directeur général.
+3
+
+Les titulaires des fonds affectés à la recherche sont désignés par le chef de département concerné, sous réserve des fonds
+alloués par des tiers à des collaborateurs du CHUV en particulier. Dans tous les cas, ces désignations sont validées par le
+directeur général.
+Art. 43
+
+Rôle et responsabilités
+
+1
+
+Le titulaire est responsable de la bonne gestion des fonds affectés et de l'équilibre financier lié à l'utilisation de ceux-ci
+dans les limites de leur affectation. La vérification de la gestion et de l’utilisation conforme des fonds sont du ressort de la
+direction administrative départementale dont le titulaire de fonds dépend.
+2
+
+Le directeur général fixe les détails des règles de gestion dans des directives spécifiques.
+
+3
+
+Demeurent réservées notamment les dispositions régissant la gestion des fonds de service, inscrites dans le règlement
+du 9 janvier 2008 sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins
+A
+agréés et médecins hospitaliers du CHUV .
+Art. 44
+1
+2
+
+Organe de surveillance
+
+Les fonds affectés inscrits au bilan du CHUV sont supervisés par la direction administrative et financière du CHUV.
+
+La conformité de l’attribution et de l’utilisation des fonds affectés inscrits au bilan du CHUV est vérifiée par l’audit
+interne et externe du CHUV.
+
+810.11.1
+3
+
+Les compétences du Contrôle cantonal des finances sont réservées.
 
 Art. 45
 1
 
-Le Département de médecine et santé communautaires associe des institutions universitaires dont la mission comporte des
-activités communes en matière clinique, de recherche ou d'enseignement concernant la santé, la société et l'environnement.
-2
+Alimentation
 
-Le département regroupe des instituts universitaires rattachés aux Hospices, ainsi que des institutions ayant un statut
-indépendant administrées avec la participation des Hospices.
-3
-
-Le département contribue, en collaboration avec les écoles, à la formation aux professions de la santé.
-
-SECTION IV
-
-LE DÉPARTEMENT DES ÉCOLES
+Les fonds affectés inscrits au bilan du CHUV sont alimentés:
+
+
+
 
 Art. 46
 1
 
-Les écoles cantonales de formation aux professions de la santé constituent une unité de gestion placée sous la
-responsabilité d'un de leurs directeurs, secondé par un administrateur.
+conformément aux dispositions légales et réglementaires ou selon décision du Conseil d’Etat ;
+par des donations ou contributions affectées ;
+par le bénéfice d’exploitation de fonds d’une même catégorie (fonds liés à l’activité hospitalière ou fonds
+affectés à la recherche selon l’article 40 litt. a) respectivement litt. b).
+Prélèvements
 
-Chapitre VI
-
-Vignobles des Hospices
+Les prélèvements sur les fonds affectés inscrits au bilan du CHUV sont effectués:
+
+
+
 
 Art. 47
-Gestion
 1
-Les vignobles des Hospices (immeubles et vignes) sont gérés par la préfecture du district d'Aigle qui tient les comptes
-séparément des comptes de l'Etat.
+
+R. d'applic LHC
+
+conformément aux dispositions légales et réglementaires ou selon décision du Conseil d’Etat ;
+sur décision du titulaire en vertu des compétences qui lui ont été déléguées ;
+pour la couverture des pertes d’exploitation d’une même catégorie (fonds liés à l’activité hospitalière ou fonds
+affectés à la recherche selon l’article 40 litt. a) respectivement litt. b).
+Garantie
+
+Un fonds affecté inscrit au bilan du CHUV ne peut être débiteur sans un fonds de garantie.
+
+Chapitre XI
+
+Audit interne
+
+SECTION I
+
+SERVICE D’AUDIT INTERNE
+
 Art. 48
-Investissements
+
+Service d’audit interne
+
 1
-Les investissements en équipements et immeubles sont décidés par le Conseil d'Etat et prélevés sur le Fonds des Hospices.
+
+Le CHUV est doté d’un service d’audit interne, rattaché administrativement au directeur général. Ce service est
+autonome et indépendant. Par autonomie et indépendance, on entend l’absence de lien hiérarchique avec le directeur
+général ainsi que la capacité pour l’audit interne d’agir sans directive ni contrainte concernant l’élaboration, la
+programmation ou la conduite des contrôles.
+2
+
+Demeurent réservés les mandats confiés par le directeur général et le comité d’audit.
+
+3
+
+Le chef du service d’audit interne est un spécialiste de la révision. Il est nommé par le directeur général du CHUV sur
+préavis du comité d’audit.
 Art. 49
-Résultats d'exploitation
 1
-Les résultats d'exploitation sont versés ou prélevés sur le Fonds des Hospices par une décision du Conseil d'Etat qui
-approuve les comptes une fois par année.
 
-Chapitre VII
+Fonctionnement
 
-Dispositions transitoires et finales
+Le service d’audit interne exerce ses missions en toute autonomie et indépendance.
+
+2
+
+Le service d’audit interne se dote d’un règlement d’organisation interne ou d’une charte, qui est préavisé par le comité
+d’audit et soumis à l’approbation du directeur général.
+3
+
+Son fonctionnement est soumis à un audit externe au moins tous les deux ans.
 
 Art. 50
-Bilan initial au 1er janvier 1995
-1
-Le bilan initial des Hospices au 1er janvier 1995 fait l'objet d'une décision du Conseil d'Etat sur proposition du
-Département des finances et du DISP A.
-Art. 51
+
+Missions du Service d’audit interne
+
 1
 
-Le Département de l'intérieur et de la santé publique Aest chargé de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
+Le service d’audit interne fixe ses missions sur une base annuelle. Des missions ponctuelles peuvent également lui être
+confiées directement par le directeur général ou le comité d’audit.
+2
+
+Le service d’audit interne intervient notamment dans les domaines suivants:
+
+
+
+
+
+
+
+3
+
+évaluation du système de contrôle interne ;
+vérification du système d’information tant médico-économique que financier ;
+contrôle de l’utilisation économique des ressources en adéquation avec les objectifs de l’institution ;
+analyse des projets et programmes afin de s’assurer de l’application des méthodologies, du suivi de l’atteinte
+des objectifs et du respect des modalités en vigueur relatives au financement ;
+examen de l’ensemble des opérations du CHUV dans les domaines de l’organisation de l’administration des
+biens et services et de la gestion économique et financière ;
+vérification auprès des entités auditées de la mise en œuvre des recommandations émises.
+
+Dans le cadre de l’accomplissement de ses missions, il bénéficie d’un accès illimité à toutes les fonctions, documents,
+informations, et procédures du CHUV.
+
+810.11.1
+
+Hôpitaux et cliniques
+
+Art. 51
+
+Rapports
+
+1
+
+Le service d’audit interne rapporte au directeur général et au secteur audité. Il rapporte également au comité d’audit en ce
+qui concerne les mandats confiés par ce dernier. Il formule dans ses rapports des recommandations de correction ou
+d’amélioration du fonctionnement du domaine audité.
+2
+
+Il fournit régulièrement à l’attention du directeur général un état de situation des recommandations non traitées, et
+l’informe également des retards dans la mise en œuvre des recommandations.
+3
+
+Il établit chaque année à l’attention du comité d’audit un rapport d’activité sur les missions effectuées, sur la
+communication des rapports d’audit interne, et sur les principaux renseignements contenus dans ceux-ci.
+
+SECTION II
+Art. 52
+
+COMITÉ D’AUDIT DU CHUV
+Comité d'audit
+
+1
+
+Le CHUV est doté d’un comité d’audit, dont les membres sont nommés par le Conseil d’Etat. Le chef du département en
+assure la présidence.
+Art. 53
+1
+
+Fonctionnement
+
+Le comité d’audit décide de son organisation et de ses règles de fonctionnement.
+
+2
+
+Il se réunit au minimum deux fois par année. A la demande d’un de ses membres, une séance extraordinaire peut être
+tenue.
+3
+
+Il a la mission d’évaluer la capacité de fonctionnement du système de contrôle interne (SCI) et d’apprécier l’efficacité de
+l’audit externe, du service d’audit interne, ainsi que de leur coopération. Il prend en outre connaissance des faits pouvant
+avoir un impact sur le système financier du CHUV et préavise le Conseil d’Etat en la matière.
+4
+
+Dans le cadre de l’exercice de ses missions, il a notamment les compétences suivantes:
+
+
+
+
+
+
+Art. 54
+1
+
+il conduit la procédure de désignation de l’organe de révision externe et propose la nomination de ce dernier au
+Conseil d’Etat ;
+il s’assure de l’indépendance de l’audit externe et évalue les honoraires. Il vérifie si le mandat d’audit externe
+est compatible avec d’éventuels autres mandats confiés par la direction du CHUV ;
+il réceptionne les rapports sur les comptes annuels émis par l’organe d’audit externe et préavise sur la
+proposition de recommandation au Conseil d’Etat d’approuver les comptes du CHUV ;
+il préavise la désignation du responsable du service d’audit interne et se prononce sur le règlement ou la charte
+d’organisation du service d’audit interne ;
+il reçoit le programme de travail annuel du service d’audit interne et il peut confier des mandats au service
+d’audit interne, respectivement requérir la mise à disposition d’un rapport émis par le service d’audit interne.
+Rapports
+
+Le comité d’audit rapporte annuellement au Conseil d’Etat sur son activité.
+
+Chapitre XII
+Art. 55
+
+Vignobles du CHUV
+
+Gestion
+
+1
+
+Les vignobles du CHUV (immeubles et vignes) sont gérés par l’office cantonal de la viticulture qui tient les comptes
+séparément des comptes de l’Etat.
+
+Chapitre XIII
+Art. 56
+
+Dispositions finales
+
+Abrogation des règlements en vigueur
+
+1
+
+Le règlement du 22 février 1995 sur les Hospices cantonaux, ainsi que du règlement du 10 décembre 1997 sur les réserves
+spéciales affectées au bilan des Hospices cantonaux sont abrogés.
+Art. 57
+1
+
+Entrée en vigueur
+
+Le département en charge de la santé est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juin 2009.
+
+ANNEXE
+Catégories et sous-catégories de fonds
+1.
+
+Sont considérés comme des fonds en relation avec l'activité hospitalière au
+sens de l'article 40, alinéa 1, litt. a) :
+a)
+
+b)
+
+Fonds institutionnels :
+•
+
+Le fonds de réserve
+
+•
+
+Le fonds de développement et de restructuration)
+
+•
+
+Le fonds de perfectionnement
+
+•
+
+Le fonds RC
+
+•
+
+Le fonds d'entretien et de transformation
+
+•
+
+Le fonds du service social général
+
+•
+
+Le fonds d'entraide en faveur du personnel du CHUV
+
+•
+
+Le fonds des honoraires et le fonds de compensation.
+
+Fonds des unités :
+•
+
+2.
+
+Les fonds de réserve des Unités de Gestion (UG)
+
+Sont considérés comme fonds affectés à la recherche au sens du de l'article
+40, alinéa 1, litt. b) :
+•
+
+Les fonds de département (UG) et de service (UB)
+
+•
+
+Le fonds de recherche de la section des sciences cliniques
+
+•
+
+Les fonds de tiers.
 
 Tableau des modifications ( RLHC )
 
 810.11.1
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.06.2009
 
-Règlement sur les Hospices cantonaux (RLHC)
-du 22.02.1995
+Règlement d’application de la loi du 16 novembre 1993 sur les
+Hospices cantonaux (RLHC)
+du 20.05.2009
 
-(RA/FAO 1995 19)
+(RA/FAO 02.06.2009)
 
-ev le 22.02.1995
+ev le 01.06.2009
 
-(RA/FAO 1995 19)
+(RA/FAO 02.06.2009)
 
 810.11.1
 
 Tableau des commentaires (RLHC)
 
-lien vers acte en vigueur
-
-Règlement sur les Hospices cantonaux (RLHC)
-du 22.02.1995
-Préambule
-Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
-Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. C : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
-Comm. D : Actuellement Département de la santé et de l'action sociale
-
-Art. 4
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-Comm. B : Actuellement Département de la formation et de la jeunesse
-Comm. C : Voir règlement du 03.03.2000 sur les médecins-cadres ( RSV 811.13.1)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-
-Art. 6
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-
-Art. 8
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-
-Art. 9
-
-lien vers article
-
-Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
-
-Art. 10
-
-lien vers article
-
-Comm. A : Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-
-Art. 12
-
-lien vers article
-
-Comm. A : Voir notamment loi du 20.09.2005 sur les finances ( RSV 610.11)
-
-Art. 16
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-
 en vigueur
 
+lien vers acte en vigueur
+
+Règlement d’application de la loi du 16 novembre 1993 sur les Hospices
+cantonaux (RLHC)
+du 20.05.2009
+Préambule
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
+Comm. B : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
+public ( RSV 810.01)
+Comm. C : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. D : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
+
+Art. 1
+
+lien vers article
+
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
+
 Art. 18
+
+lien vers article
+
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
+
+Art. 20
+
+lien vers article
+
+Comm. A : Actuellement Département des finances et des relations extérieures
+
+Art. 21
+
+lien vers article
+
+Comm. A : Actuellement Département de la santé et de l'action sociale
+
+Art. 23
+
+lien vers article
+
+Comm. A : Actuellement Département de la santé et de l'action sociale
+
+Art. 27
+
+lien vers article
+
+Comm. A : Actuellement Département de la santé et de l'action sociale
+
+Art. 28
 
 lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
 public ( RSV 810.01)
 
-Art. 26
+Art. 29
 
 lien vers article
 
-Comm. A : Actuellement Service des bâtiments, monuments et archéologie
-
-Art. 27
-
-lien vers article
-
-Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
-
-Art. 28
-
-lien vers article
-
-Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
+Comm. A : Actuellement Département de la santé et de l'action sociale
 
 Art. 34
 
 lien vers article
 
-Comm. A : Actuellement Département de la santé et de l'action sociale
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
+public ( RSV 810.01)
 
-Art. 44
+Comm. B : Actuellement Département de la santé et de l'action sociale
 
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-
-Art. 50
+Art. 35
 
 lien vers article
 
 Comm. A : Actuellement Département de la santé et de l'action sociale
 
-Art. 51
+Art. 37
+
+lien vers article
+
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
+Comm. B : Actuellement Département de l'économie
+
+Art. 41
 
 lien vers article
 
 Comm. A : Actuellement Département de la santé et de l'action sociale
+Comm. B : Actuellement Département de l'économie
+
+Art. 43
+
+lien vers article
+
+Comm. A : Règlement du 09.01.2008 sur les médecins chefs de département, les médecins chefs de
+service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV (
+RSV 811.13.1)
+
+ANNEXE
+Catégories et sous-catégories de fonds
+1.
+
+Sont considérés comme des fonds en relation avec l'activité hospitalière au
+sens de l'article 40, alinéa 1, litt. a) :
+a)
+
+b)
+
+Fonds institutionnels :
+•
+
+Le fonds de réserve
+
+•
+
+Le fonds de développement et de restructuration)
+
+•
+
+Le fonds de perfectionnement
+
+•
+
+Le fonds RC
+
+•
+
+Le fonds d'entretien et de transformation
+
+•
+
+Le fonds du service social général
+
+•
+
+Le fonds d'entraide en faveur du personnel du CHUV
+
+•
+
+Le fonds des honoraires et le fonds de compensation.
+
+Fonds des unités :
+•
+
+2.
+
+Les fonds de réserve des Unités de Gestion (UG)
+
+Sont considérés comme fonds affectés à la recherche au sens du de l'article
+40, alinéa 1, litt. b) :
+•
+
+Les fonds de département (UG) et de service (UB)
+
+•
+
+Le fonds de recherche de la section des sciences cliniques
+
+•
+
+Les fonds de tiers.
