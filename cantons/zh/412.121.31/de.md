@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse"
 lang: "de"
-version: "2008-08-15"
-source: "https://www.lexfind.ch/tolv/121348/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/121355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "pdf"
 ---
@@ -33,25 +33,32 @@ des Lehrplans (Pflicht-, Frei- und Wahlfächer).
 je auf Ende Januar und auf Ende des Schuljahres.
 
 B. Notengebung und Beurteilung
-§ 4. Auf der Kindergartenstufe, in der Einschulungsklasse und in Zeugnis
-der 1. Klasse der Primarstufe werden keine Noten erteilt. Statt einer ohne Noten
+§ 4. 1 Auf der Kindergartenstufe, in der Einschulungsklasse und Zeugnis
+in der 1. Klasse der Primarstufe werden keine Noten erteilt. Statt einer ohne Noten
 Benotung erfolgen Elterngespräche. Diese finden mindestens zweimal
 jährlich statt, in der Regel je ein Gespräch pro Semester. Im Zeugnis
 wird die Durchführung der Elterngespräche bestätigt.
-§ 5. 1 In der 2. und 3. Klasse der Primarstufe werden keine Noten Fächer ohne
-erteilt in Englisch, Realien, Lebenskunde, Handarbeit, Zeichnen, Noten in der
-2. und 3. Klasse
-Musik, Sport sowie in Religion und Kultur.
-der Primarstufe
-2 In Englisch werden die Leistungen in zwei Teilbereichen ausgewiesen.
+2 Auf der Kindergartenstufe kann auf die Durchführung eines
+zweiten Gesprächs verzichtet werden, wenn die Eltern bzw. die Erziehungsberechtigten dies ausdrücklich wünschen und die verantwortliche Kindergartenlehrperson damit einverstanden ist. Der Verzicht ist
+schriftlich festzuhalten.3
 
-1. 1. 09 - 63
+1. 10. 10 - 70
 
 1
 
 412.121.31
 
 Zeugnisreglement
+
+Fächer ohne
+Noten in der
+2. und 3. Klasse
+der Primarstufe
+
+§ 5. 1 In der 2. und 3. Klasse der Primarstufe werden keine Noten
+erteilt in Englisch, Realien, Lebenskunde, Handarbeit, Zeichnen,
+Musik, Sport sowie in Religion und Kultur.
+2 In Englisch werden die Leistungen in zwei Teilbereichen ausgewiesen.
 
 Religion
 und Kultur
@@ -101,9 +108,6 @@ Schülerinnen
 und Schülern
 
 § 11. 1 Ab der zweiten Klasse werden das Arbeits- und Lernverhalten sowie das Sozialverhalten beurteilt.
-2 Die Darstellung erfolgt in vier Abstufungen: erste Spalte von
-links = sehr gut, zweite Spalte von links = gut (Regelfall), dritte Spalte
-von links = genügend und vierte Spalte von links = ungenügend.
 
 2
 
@@ -111,6 +115,9 @@ Zeugnisreglement
 
 412.121.31
 
+2 Die Darstellung erfolgt in vier Abstufungen: erste Spalte von
+links = sehr gut, zweite Spalte von links = gut (Regelfall), dritte Spalte
+von links = genügend und vierte Spalte von links = ungenügend.
 3 Anmerkungen über die Charaktereigenschaften einer Schülerin
 oder eines Schülers dürfen nicht im Zeugnis eingetragen werden. Ausserordentliche Bemerkungen zum Verhalten einer Schülerin oder
 eines Schülers können in einem separaten Lernbericht festgehalten
@@ -139,40 +146,24 @@ stufe) oder im Religionsunterricht (Sekundarstufe) anstelle einer Note
 die Bemerkung «besucht» eingetragen.
 2 § 8 des Reglements über die Ausstellung der Schulzeugnisse an
 der Volksschule vom 30. Mai 1989 bleibt bis 15. August 2010 in Kraft.
-§ 18. Dieses Reglement tritt rückwirkend auf den 16. August 2008 Inkrafttreten
-in Kraft.
 
-1
-2
-
-OS 63, 603.
-LS 412.100.
-
-1. 1. 09 - 63
+1. 10. 10 - 70
 
 3
 
 412.121.31
+Inkrafttreten
 
 Zeugnisreglement
 
-Anhang
-
-Reglement
-über die Ausstellung der Schulzeugnisse
-an der Volksschule
-(Zeugnisreglement)1
-(vom 30. Mai 1989)
-Benotung in der
-Sonderklasse B
-
-§ 8. In der Sonderklasse B werden keine Noten erteilt. Stattdessen
-erstellt der Lehrer zweimal jährlich einen schriftlichen Bericht über
-die Leistungen, die Fortschritte und das Verhalten des Schülers.
+§ 18. Dieses Reglement tritt rückwirkend auf den 16. August 2008
+in Kraft.
 
 1
 
-4
+OS 63, 603.
+LS 412.100.
+3 Eingefügt durch B vom 27. April 2009 (OS 64, 250). In Kraft seit 1. Juni 2009.
+2
 
-In Kraft bis 15. August 2010 (vgl. § 17 Abs. 2 des Zeugnisreglements vom
-1. September 2008 und OS 63, 602).
+4
