@@ -3,364 +3,264 @@ jurisdiction: "GR"
 number: "490.250"
 title: "Benutzungsordnung der Kantonsbibliothek Graubünden"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/46240/rm"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/46254/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8652"
 format: "pdf"
 ---
 
-490.250 Urden da diever da la biblioteca chantunala dal Grischun
-relaschà da la regenza ils 20 da december 1994
-I.
+490.250
 
-Disposiziuns generalas
+Urden da diever da la biblioteca chantunala dal Grischun
+dals 19-05-2009 (versiun dals 01-06-2009)
 
-Art.
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
+relaschà da la regenza ils 19 da matg 2009
 
+1. Disposiziuns generalas
+Art. 1
+Circul d'utilisadras e d'utilisaders
 1
-
-Admissiun
-
-La biblioteca chantunala è publica ed accessibla per tut las persunas che sa tegnan vi da quest urden da diever.
-Art.
-
+La biblioteca chantunala è publica ed accessibla a tut las persunas (utilisadras ed
+utilisaders).
 2
-
+En cas da persunas senza domicil fix po l'emprest vegnir restrenschì u i po vegnir
+pretendida ina prestaziun da garanzia.
+Art. 2
 Uras d'avertura
-
-Las uras d'avertura da la biblioteca chantunala vegnan fixadas dal departament cumpetent e vegnan communitgadas
+1
+Las uras d'avretura da la biblioteca chantunala vegnan fixadas dal departament
+cumpetent sin dumonda da la direcziun da la biblioteca e vegnan communitgadas
 publicamain.
-Art.
+Art. 3
+Inscripziun
+1
+Mintga persuna vegn inscritta a chaschun da l'emprim emprest e survegn ina carta
+da biblioteca. Las persunalias vegnan controlladas dal persunal da la biblioteca.
+2
+La carta da biblioteca è persunala e n'è betg transferibla. Midadas dal num e da
+l'adressa sco er la perdita da la carta da biblioteca ston vegnir communitgadas
+immediatamain a la direcziun da la biblioteca. Il remplazzament da la carta da
+biblioteca vegn mess a quint.
+3
+Las datas da las utilisadras e dals utilisaders vegnan duvradas mo per intents
+bibliotecars entaifer la rait da bibliotecas.
+
+1)
+
+DG 110.100
+
+* tabellas da las modificaziuns a la fin dal relasch
+
 1
 
+490.250
+2. Diever ed emprest dals mediums
+Art. 4
+Diever
+1
+Tut ils servetschs da la biblioteca chantunala vegnan mess a quint u premettan che
+l'utilisadra u che l'utilisader possedia ina carta da biblioteca.
+2
+Mediums en la partiziun a liber access pon vegnir consultads al lieu senza carta da
+biblioteca.
+Art. 5
+Termins d'emprest
+1
+Ils termins d'emprest per ils singuls tips da mediums vegnan fixads da la direcziun
+da la biblioteca e communitgads publicamain.
+Art. 6
+Observaziun dals termins d'emprest
+1
+La responsabladad per observar ils termins d'emprest è chaussa da l'utilisadra u da
+l'utilisader.
+2
+Sche mediums na vegnan betg returnads entaifer il termin fixà, vegnan incassadas
+taxas d'admoniziun, suenter ch'il termin d'emprest è scadì.
+Art. 7
+Disposiziuns spezialas
+1
+L'effectiv da preschientscha da la biblioteca chantunala dastga vegnir consultà da
+princip mo en las localitads da la biblioteca. Unicats e mediums rars èn accessibels
+en enclegientscha cun la direcziun da la biblioteca.
+2
+Copias or da gasettas ed or da mediums prezius dastgan vegnir fatgas mo dal
+persunal da la biblioteca. Il resguard e l'observaziun dals dretgs d'autura u d'autur è
+chaussa da las utilisadras e dals utilisaders.
 3
-
-Inscripziun
-
-1 Mintga persuna vegn inscritta tar l'emprim emprest sco utilisader. (Utilisader vala en quai che suonda adina er per
-
-utilisadra). Il persunal da la biblioteca controllescha las persunalias.
+Per tadlar e per guardar purtaders da mediums d'archiv audiovisuals che na dastgan
+betg vegnir emprestads stattan a disposiziun apparats en la biblioteca chantunala.
+Art. 8
+Tractament cun quità
+1
+Las utilisadras ed ils utilisaders èn obligads da tractar cun quità la proprietad da la
+biblioteca sco er da returnar ils mediums emprestads en quel stadi, en il qual ellas ed
+els als han retschavids.
+2
+Tar l'emprest vegni premess ch'il medium sa chattia en in bun stadi.
+Art. 9
+Meds d'agid tecnics
+1
+Meds d'agid tecnics sco computers, apparats per tadlar discs u per guardar films e
+DVDs e.u.v., che la biblioteca chantunala metta a disposiziun a sias utilisadras ed a
+ses utilisaders, na dastgan betg vegnir manipulads. Eventuals custs da restabiliment
+vegnan mess a quint a l'utilisadra u a l'utilisader.
+2
+Cuntravenziuns pon vegnir denunziadas.
 2
 
-2 Ella survegn ina carta da biblioteca. Per remplazzar ina carta vegn incassada ina taxa.
+490.250
+Art. 10
+Reglament da chasa
+1
+Ulteriuras disposiziuns che concernan il cumportament en la biblioteca chantunala
+sa chattan en il reglament da chasa.
+2
+Las directivas che vegnan dadas dal persunal da la biblioteca per mantegnair il
+reglament da chasa ston vegnir observadas en mintga cas.
+
+3. Taxas
+Art. 11
+Servetschs suttamess a taxas
+1
+Per ils servetschs da la biblioteca chantunala vegnan incassadas las taxas che
+vegnan numnadas en l'agiunta.
+2
+Deliberads da la taxa d'utilisaziun annuala e mensila èn persunas sut 20 onns sco er
+studentas e students ch'èn immatriculads ad ina scola auta chantunala u ad ina scola
+professiunala superiura.
+3
+Sch'in medium da la biblioteca va a perder, vegnan mess a quint ils custs da
+reacquisiziun sco er supplementarmain taxas administrativas.
+
+4. Ulteriuras disposiziuns
+Art. 12
+Exclusiun da la responsabladad
+1
+La responsabladad da la biblioteca chantunala vegn exclusa en la dimensiun ch'è
+admessa da la lescha.
+2
+En spezial vegn exclusa mintga responsabladad per donns che vegnan chaschunads
+da purtaders da datas audiovisualas.
+Art. 13
+Cuntravenziuns
+1
+En cas da cuntravenziuns cunter l'urden da diever, en cas da disturbis dal manaschi
+da la biblioteca sco er en cas da donns vi da la proprietad da la biblioteca che vegnan
+chaschunads intenziunadamain po il dretg d'utilisaziun vegnir restrenschì, en cas da
+grevas cuntravenziuns u da cuntravenziuns repetidas po el vegnir sistì per in tschert
+temp.
+
+5. Disposiziuns finalas
+Art. 14
+Aboliziun dal dretg vertent
+1
+L'urden da diever da la biblioteca chantunala dal Grischun dals 20 da december
+19941) vegn abolì.
+1)
+
+CUL 1994, 3256; CUL 1998, 4234 e CUL 2003, FUC 1886 e FUC 3958
 
 3
 
-3 Da persunas senza domicil en il Grischun po vegnir pretendida ina prestaziun da garanzia.
+490.250
+Art. 15
+Entrada en vigur
+1
+Questa ordinaziun entra en vigur il 1. da zercladur 2009.
 
 4
 
-4 Las datas da persunas vegnan arcunadas en ina datoteca communabla da l'uniun da bibliotecas ed administradas
-
-communablamain da las bibliotecas da l'uniun. Las datas restan internas.
-Art.
-
-4 5
-
-Art.
-
-5
-
-Depurtament
-
-1 En tut la biblioteca èsi in'atmosfera quieta. I vala in scumond general da fimar. Igl è permess da mangiar e da baiver
-
-mo en la cafeteria.
-2 Il persunal da la biblioteca è autorisà d'admonir u da trametter davent utilisaders che disturban.
-
-II.
-
-Utilisaziun ed emprest dals mediums
-
-Art.
-
-6 6
-
-Utilisaziun
-
-1 La carta da biblioteca permetta l'emprest da medias a chasa u en las localitads da la biblioteca assegnadas per quai.
-2 Persunas a partir da 20 onns pajan ina taxa da diever.
-3 Medias da la partiziun a liber access pon vegnir utilisadas en la biblioteca gratuitamain senza ina carta da biblioteca.
-4 Utilisaders da la biblioteca che fan diever da la spediziun per posta surpiglian las spesas da porto.
-
-Art.
-1
-
-7 7
-
-Termins, admoniziun
-
-8 Il termin d'emprest importa quatter emnas per mediums stampads e duas emnas per mediums audiovisuals e per
-
-chartas.
-2 Sch'ils mediums emprestads na vegnan betg duvrads d'auters utilisaders, vegn il termin prolungà tacitamain sin 12
-
-respectivamain 6 emnas. L'utilisader po prolungar ses mediums per maximalmain 36 emnas respectivamain 18 emnas.
-En il temp da prolungaziun pon ils mediums vegnir clamads enavos da tut temp.
-3
-
-9 Sche mediums na vegnan betg returnads entaifer il termin fixà, vegn l'utilisader regurdà l'emprima giada, alura
-
-admonì. Per admoniziuns vegn incassada ina taxa d'admoniziun per medium. Suenter la terza admoniziun vegn
-l'utilisader serrà fin ch'el ha pajà sias taxas.
-Art.
-
-8 10
-
-Taxas
-
-I vegnan messas a quint las suandantas taxas:
-–
-
-carta da biblioteca
-gratuita/remplazzament fr. 10.–
-
-–
-
-taxa da diever (davent dal 20avel onn da vegliadetgna)
-
-fr. 30.–/onn u fr. 11.–/di
-–
-
-regurdanza suenter la scadenza da la durada d'emprest: gratuit
-
-–
-
-1. admoniziun duas emnas suenter la scadenza da la durada d'emprest
-fr. 10.–/medium
-
-–
-
-2. admoniziun trais emnas suenter la scadenza da la durada d'emprest
-fr. 20.–/medium
-
-–
-
-3. admoniziun quatter emnas suenter la scadenza da la durada d'emprest
-fr. 35.–/medium
-
-–
-
-quint (recumandà): fr. 35.– taxa d'admoniziun, plus fr. 20.– custs d'elavuraziun
-
-–
-
-perdita: custs da reacquisiziun plus fr. 40.– custs d'elavuraziun
-
-–
-
-spediziun postala en il chantun Grischun
-pauschalmain fr. 10.– per pachet u per brev
-
-–
-
-spediziun postala en il rest da la Svizra
-fr. 10.–/medium
-
-–
-
-traffic d'emprest interbibliotecar en Svizra
-fr. 10.–/medium
-
-–
-
-traffic d'emprest interbibliotecar a l'exteriur
-tenor la lavur, almain fr. 15.–
-
-–
-
-utilisaziun da l'internet en chasa
-gratuit per in'utilisaziun curta fin a 15 minutas/per mintga ulteriuras
-15 minutas fr. 2.–
-
-–
-
-clav da chascha da segirtad persa
-fr. 82.–
-
-–
-
-fotocopias
-fr. 0.20/copia A4 u A3
-
-–
-
-carta da copias
-fr. 10.– per 60 copias
-
-–
-
-fotocopias dal persunal da la biblioteca
-fr. 8.– per 1-20 paginas da model or d'in volum, plus fr. 5.– en cas da facturaziun
-
-–
-
-fotos, microfilms, scan etc.
-scuntrada tenor expensas
-
-Art.
-
-9
-
-Responsabladad
-
-L'utilisader è responsabel ch'ils mediums vegnian utilisads, conservads e restituids cun quità ed a moda adequata.
-Art.
-
-10
-
-Perdita/
-donnegiament
-
-Documents donnegiads u ids a perder vegnan remplazzads sin donn e cust da l'utilisader cun metter a quint ils custs
-d'acquist e d'elavuraziun.
-
-Art.
-
-11 11
-
-Art.
-
-12
-
-Exemplars prezius
-
-Mediums pli vegls e betg remplazzabels sco er ovras da consultaziun ston vegnir consultads en la biblioteca.
-Art.
-
-13
-
-Traffic d'emprest interbibliotecar
-
-12 En cas ch'il traffic d'emprest interbibliotecar vegn utilisà, vegnan indossads a l'utilisader ils custs per prestaziuns
-spezialas, en spezial las taxas incassadas d'autras bibliotecas sco er ils custs per formulars spezials.
-1
-
-2 I valan las cundiziuns d'emprest da la biblioteca emprestanta.
-
-III.
-
-Sala da lectura
-
-Art.
-
-14
-
-Sala da lectura
-
-La sala da lectura serva d'ina vart als utilisaders che vulan lavurar a lunga vista ed en quietezza vi d'in tema, da l'autra
-vart als utilisaders da revistas spezialisadas e da documents prezius che na pon betg vegnir emprestads a chasa.
-Art.
-
-15
-
-Plazza da lavur
-
-Utilisaders che lavuran per pli lung temp en la sala da lectura pon deponer lur material sin las curunas previsas per quai.
-La saira ston vegnir rumidas las plazzas da lavur.
-Art.
-
-16
-
-Quietezza
-
-Per pussibilitar ina lavur quieta na dastga betg vegnir discurrì en la sala da lectura. Disturbis che derivan per exempel
-dal diever da computers persunals privats ston vegnir evitads.
-IV.
-
-Varia
-
-Art.
-
-17
-
-Copiar
-
-Copias or da gasettas e cudeschs prezius dastgan vegnir fatgas mo dal persunal da la biblioteca.
-Art.
-
-18 13
-
-Medias audiovisualas
-
-Per tadlar registraziuns sonoras sco er per guardar videos stattan a disposiziun apparats al plaun sutterran.
-Art.
-
-19 14
-
-Art.
-
-20
-
-Recurs
-
-Reclamaziuns ston vegnir drizzadas a la direcziun da la biblioteca.
-Art.
-
-21
+490.250
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+19-05-2009
 
 Entrada en vigur
+01-06-2009
 
-Quest urden da diever entra en vigur il 1. da schaner 1995 15 e remplazza l'urden da diever da la biblioteca chantunala
-dal Grischun dals 12 da fanadur 1967. 16
-annotaziun finala
-1
+Element
+relasch
 
-versiun tenor CR dal 1. d'avrigl 2003
+Modificaziun
+emprima versiun
 
-2
-
-versiun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
-
-3
-
-versiun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
-
-4
-
-integraziun tenor CR dal 1. d'avrigl 2003
+Publicaziun en la CUL
+-
 
 5
 
-abolì tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
+490.250
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
 
 6
 
-versiun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
+Conclus
+19-05-2009
 
-7
+Entrada en vigur
+01-06-2009
 
-versiun tenor CR dal 1. d'avrigl 2003
+Modificaziun
+emprima versiun
 
-9
+Publicaziun en la CUL
+-
 
-integraziun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
+490.250-A1
 
-10
+Agiunta 1: Taxas da la biblioteca chantunala
+(art. 11 al. 1)
+(versiun dals 01-06-2009)
 
-versiun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
+Per ils servetschs da la biblioteca chantunala vegnan incassadas las suandantas taxas:
+1. taxa d'utilisaziun:
+a) taxa d'utilisaziun annuala (consegna da la carta da biblioteca)
+30.– francs
+b) taxa d'utilisaziun mensila (consegna da la carta da biblioteca)
+10.– francs
+2. remplazzament da la carta da biblioteca
+10.– francs
+3. custs da spediziun
+a) chantun Grischun (pauschala per pachet u per brev)
+10.– francs
+b) rest da la Svizra
+tenor custs
+4. admoniziuns (per medium):
+a) 1. admoniziun
+10.– francs
+b) 2. admoniziun
+20.– francs
+c) 3. admoniziun
+35.– francs
+d) quint (en cas d'ina 3. admoniziun senza success: taxas d'admoniziun da 35.–
+francs e supplementarmain custs d'elavuraziun da 20.– francs)
+55.– francs
+5. remplazzament da mediums pers:
+custs da reacquisiziun dal medium che sto vegnir remplazzà plus ina taxa
+d'elavuraziun da 40.– francs (croda en cas d'ina cumpra persunala)
+6. emprest per correspundenza:
+a) en Svizra
+tenor custs
+b) da l'exteriur
+tenor custs
+7. utilisaziun da l'internet en chasa:
+utilisaziun curta fin maximalmain 15 minutas ina giada per di
+gratuit
+(per utilisadras e per utilisaders inscrits utilisaziun gratuita illimitada)
+8. clav da la chascha da segirezza persa
+100.– francs
+9. reproducziuns:
+a) fotocopias (pagina A4 u A3)
+0.20 francs
+b) incumbensas da copiar
+tenor custs
+Per servetschs spezials pon vegnir mess a quint taxas tenor il temp impundì u tenor
+ils custs a norma da las tariffas da cumpensaziun per servetschs da l'administraziun
+chantunala che vegnan furnids a terzas persunas.
 
-11
-
-abolì tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
-
-12
-
-versiun tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
-
-13
-
-versiun tenor CR dals 27 d'october 1998
-
-14
-
-abolì tenor CR dals 16 da december 2003; entra en vigur il 1. da schaner 2004
-
-15
-
-publitgà en il FUC dals 13 da schaner 1995; las midadas tenor CR dal 1. d'avrigl 2003 entran en vigur ils 15 d'avrigl
-2003
-
-16
-
-CUL 1967, 409 e midadas tenor il register da materias DG
+1
