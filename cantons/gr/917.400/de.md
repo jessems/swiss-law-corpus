@@ -3,58 +3,62 @@ jurisdiction: "GR"
 number: "917.400"
 title: "Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/40179/de"
+version: "2009-06-01"
+source: "https://www.lexfind.ch/tolv/40184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7793"
 format: "pdf"
 ---
 
-917.400 Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein
-(Weinverordnung)
-Gestützt auf Artikel 36 des kantonalen Landwirtschaftsgesetzes 1 und Artikel 23 der kantonalen
-Landwirtschaftsverordnung 2
+917.400
+
+Ausführungsbestimmungen zur Verordnung über
+den Rebbau und die Einfuhr von Wein (Weinverordnung)
+Gestützt auf Artikel 36 des kantonalen Landwirtschaftsgesetzes 1) und Artikel 23 der kantonalen Landwirtschaftsverordnung 2)
 von der Regierung erlassen am 1. Juli 2002
+
 I.
 
 Allgemeine Bestimmungen
-1 3
 
-Art.
+Art. 1 3)
+Diese Ausführungsbestimmungen regeln den Vollzug der eidgenössischen Geltungsbereich
+Weinverordnung 4) im Kanton Graubünden.
+Art. 2 5)
+Der Vollzug obliegt dem Departement für Volkswirtschaft und Soziales Zuständige
+(Departement), soweit er nicht der Fachstelle Weinbau (Fachstelle) oder Behörden
+dem Amt für Lebensmittelsicherheit und Tiergesundheit übertragen wird.
+Art. 3
+Gestützt auf die eidgenössische und kantonale Gesetzgebung werden ins- Branchenbesondere folgende Aufgaben an die Branchenorganisation (Bündner organisation
+Weinbauverein) übertragen:
+a) Festlegen der zulässigen Höchstmengen;
+b) Unterstützung beim Vollzug von Massnahmen;
+c) ... 6)
+d) ... 7)
 
-Geltungsbereich
+1) BR 910.000
+2) BR 910.050
+3) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) SR 916.140
+5)
 
-Diese Ausführungsbestimmungen regeln den Vollzug der eidgenössischen Weinverordnung 4 im Kanton Graubünden.
-2 5
+Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
-Art.
+6) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+7) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
-Zuständige Behörden
+1.07.2009
 
-Der Vollzug obliegt dem Departement für Volkswirtschaft und Soziales (Departement), soweit er nicht der Fachstelle
-Weinbau (Fachstelle) oder dem Amt für Lebensmittelsicherheit und Tiergesundheit übertragen wird.
-Art.
+1
 
-3
+917.400
 
-Branchenorganisation
+Bewilligungspflicht
 
-Gestützt auf die eidgenössische und kantonale Gesetzgebung werden insbesondere folgende Aufgaben an die
-Branchenorganisation (Bündner Weinbauverein) übertragen:
-a)
+Gesuche
 
-Festlegen der zulässigen Höchstmengen;
+Kommissionen
 
-b)
-
-Unterstützung beim Vollzug von Massnahmen;
-
-c)
-
-... 6
-
-d)
-
-... 7
+Ausführungsbestimmungen zur Weinverordnung
 
 II.
 
@@ -64,714 +68,583 @@ Rebpflanzungen
 
 NEUPFLANZUNGEN
 
-Art.
-
-4
-
-Bewilligungspflicht
-
+Art. 4
 Neupflanzungen gemäss Artikel 2 Absätze 1 und 2 Weinverordnung bedürfen einer Bewilligung.
-Art.
-
-5
-
-Gesuche
-
-1 Gesuche für Neupflanzungen sind mindestens ein Jahr vor der Pflanzung auf dem amtlichen Formular unter Beilage
-
-eines Grundbuchplanes bei der Fachstelle einzureichen.
-2 ... 8
-
-Art.
-
-6
-
-Kommissionen
-
-1 Das Departement ernennt nach Anhören der Berufsorganisationen je eine Kommission für Nordbünden und das Misox.
-
-9 Die Kommissionen bestehen aus höchstens fünf Weinbauern der Region. Die Fachstelle und ein Vertreter des Amtes
-für Natur und Umwelt gehören den Kommissionen mit beratender Funktion an.
+Art. 5
+1
+Gesuche für Neupflanzungen sind mindestens ein Jahr vor der Pflanzung
+auf dem amtlichen Formular unter Beilage eines Grundbuchplanes bei der
+Fachstelle einzureichen.
 2
-
-3 Die Kommissionen beurteilen die weinbauliche Eignung der Standorte gemäss Artikel 2 Absatz 2 Weinverordnung.
-4 Sie unterbreiten der Fachstelle einen begründeten Antrag.
-
-Art.
-
-7
+... 1)
+Art. 6
+1
+Das Departement ernennt nach Anhören der Berufsorganisationen je eine
+Kommission für Nordbünden und das Misox.
+2 2)
+Die Kommissionen bestehen aus höchstens fünf Weinbauern der Region. Die Fachstelle und ein Vertreter des Amtes für Natur und Umwelt
+gehören den Kommissionen mit beratender Funktion an.
+3
+Die Kommissionen beurteilen die weinbauliche Eignung der Standorte
+gemäss Artikel 2 Absatz 2 Weinverordnung.
+4
+Sie unterbreiten der Fachstelle einen begründeten Antrag.
+Art. 7
+Die Fachstelle entscheidet über die Erteilung der Bewilligung.
+2
+Die Bewilligung kann mit Auflagen verbunden werden.
 
 Bewilligung
 
-1 Die Fachstelle entscheidet über die Erteilung der Bewilligung.
-2 Die Bewilligung kann mit Auflagen verbunden werden.
+1
+
+Pflanzungen für
+Eigengebrauch
+
+1 3)
+Neupflanzungen, die nicht der Weinerzeugung dienen, sowie einma-
 
 Art.
-1
 
 8
 
-Pflanzungen für Eigengebrauch
+lige Neupflanzungen auf einer Fläche ab 100 m2 bis höchstens 400 m2,
+deren Produkte ausschliesslich dem privaten Eigengebrauch der bewirtschaftenden Person dienen, sind mindestens 1 Jahr vor der Pflanzung auf
+amtlichem Formular der Fachstelle zu melden.
+2
+Es ist untersagt, einen Rebberg von mehr als 400 m2 zu erstellen und
+diesen nachträglich in Parzellen von höchstens 400 m2 aufzuteilen.
 
-10 Neupflanzungen, die nicht der Weinerzeugung dienen, sowie einmalige Neupflanzungen auf einer Fläche ab 100 m2
+1) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
-bis höchstens 400 m2, deren Produkte ausschliesslich dem privaten Eigengebrauch der bewirtschaftenden Person
+2
 
-dienen, sind mindestens 1 Jahr vor der Pflanzung auf amtlichem Formular der Fachstelle zu melden.
-2 Es ist untersagt, einen Rebberg von mehr als 400 m2 zu erstellen und diesen nachträglich in Parzellen von höchstens
+1.07.2009
 
-400 m2 aufzuteilen.
-3 Ebenso ist es untersagt, eine unbestockte zusammenhängende Fläche von mehr als 400 m2 in Parzellen von
+Ausführungsbestimmungen zur Weinverordnung
 
-höchstens 400 m2 aufzuteilen und sie anschliessend zu bepflanzen.
-11 Der Abstand zwischen zwei Pflanzungen ausserhalb des Rebbaukatasters muss mindestens 10 m betragen.
-Derselbe Minimalabstand ist auch von der Rebbauzone einzuhalten.
-4
+917.400
 
-ÄNDERUNGEN VON REBFLÄCHEN 12
-
-2.
-Art.
-1
-
-9
-
-Meldepflicht
-
-13 Rodungen und Erneuerungen gemäss Artikel 3 Weinverordnung sind jeweils bis spätestens 31. Mai der Fachstelle
-
-zu melden.
-2 Diese Pflicht besteht auch für die Erneuerung von Rebflächen von höchstens 400 m2, deren Produkte ausschliesslich
-
-dem privaten Eigengebrauch der bewirtschaftenden Person dienen.
 3
 
-14 Erfolgt die Meldung nicht fristgerecht, wird eine Bearbeitungsgebühr bis 100 Franken erhoben.
+Ebenso ist es untersagt, eine unbestockte zusammenhängende Fläche
+von mehr als 400 m2 in Parzellen von höchstens 400 m2 aufzuteilen und
+sie anschliessend zu bepflanzen.
+4 1)
+Der Abstand zwischen zwei Pflanzungen ausserhalb des Rebbaukatasters muss mindestens 10 m betragen. Derselbe Minimalabstand ist auch
+von der Rebbauzone einzuhalten.
+
+2.
+
+ÄNDERUNGEN VON REBFLÄCHEN 2)
+
+Art. 9
+1 3)
+Rodungen und Erneuerungen gemäss Artikel 3 Weinverordnung sind Meldepflicht
+jeweils bis spätestens 31. Mai der Fachstelle zu melden.
+2
+Diese Pflicht besteht auch für die Erneuerung von Rebflächen von höchstens 400 m2, deren Produkte ausschliesslich dem privaten Eigengebrauch
+der bewirtschaftenden Person dienen.
+3 4)
+Erfolgt die Meldung nicht fristgerecht, wird eine Bearbeitungsgebühr
+bis 100 Franken erhoben.
 
 3.
-Art.
 
 REBBAUKATASTER
-10
 
-Führung
-
-Die Fachstelle führt den Rebbaukataster. Die Rebbauzone ist auf den entsprechenden Plänen für das Grundbuch
-einzutragen und nachzuführen.
-Art.
-
-11
-
-Nicht erfasste Flächen
-
-Parzellen, die nach Artikel 2 Absatz 4 Weinverordnung bepflanzt wurden, werden im Rebbaukataster nicht erfasst.
+Art. 10
+Die Fachstelle führt den Rebbaukataster. Die Rebbauzone ist auf den ent- Führung
+sprechenden Plänen für das Grundbuch einzutragen und nachzuführen.
+Art. 11
+Parzellen, die nach Artikel 2 Absatz 4 Weinverordnung bepflanzt wurden, Nicht erfasste
+Flächen
+werden im Rebbaukataster nicht erfasst.
 
 4.
-Art.
 
 WIDERRECHTLICH GEPFLANZTE REBEN
-12
 
-Beseitigung
+Art. 12
+Das Departement verfügt die Beseitigung widerrechtlich gepflanzter Re- Beseitigung
+ben und ordnet allenfalls deren Rodung auf Kosten der fehlbaren Person
+an.
 
-Das Departement verfügt die Beseitigung widerrechtlich gepflanzter Reben und ordnet allenfalls deren Rodung auf
-Kosten der fehlbaren Person an.
+1) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
-5.
-Art.
-III.
-Art.
+1.07.2009
 
-REBSORTEN
-13 15
-Weinlesekontrolle
-14
+3
 
-Zuständige Behörde
+917.400
 
-Die Fachstelle organisiert die Weinlesekontrolle. Sie erstattet dem Bundesamt Meldung gemäss Artikel 9
-Weinverordnung.
-Art.
+Zuständige
+Behörde
 
-15
-
-Weinlese-Kontrollattest
-
-1 Für jeden Traubenposten wird ein Weinlese-Kontrollattest ausgestellt.
-2 Der Zuckergehalt und das Traubengewicht werden unmittelbar nach der Ernte der Trauben bestimmt. Dies gilt auch für
-
-spezielle Kelterungsverfahren wie das Herstellen von Strohwein.
-3 Jeder Traubenposten muss gewogen werden.
-4 Das Traubengewicht ist grundsätzlich mit einem gedruckten Waagschein zu belegen.
-
-16 16
-
-Art.
+WeinleseKontrollattest
 
 Ausnahmen
 
-1 Das Traubengewicht kann mit Bewilligung der Fachstelle ohne gedruckten Waagschein ermittelt werden, wenn der
+Ausführungsbestimmungen zur Weinverordnung
 
-Betrieb noch über eine Waage verfügt, mit der sich keine Waagscheine drucken lassen.
-2 In diesen Fällen sind die Traubengewichte aufzulisten und mit Unterschrift zu bestätigen.
-3 ...
-4 ...
-5 ...
+5.
+
+REBSORTEN
+
+Art.
+
+13 1)
+
+III.
+
+Weinlesekontrolle
+
+Art. 14
+Die Fachstelle organisiert die Weinlesekontrolle. Sie erstattet dem Bundesamt Meldung gemäss Artikel 9 Weinverordnung.
+Art. 15
+1
+Für jeden Traubenposten wird ein Weinlese-Kontrollattest ausgestellt.
+2
+Der Zuckergehalt und das Traubengewicht werden unmittelbar nach der
+Ernte der Trauben bestimmt. Dies gilt auch für spezielle Kelterungsverfahren wie das Herstellen von Strohwein.
+3
+Jeder Traubenposten muss gewogen werden.
+4
+Das Traubengewicht ist grundsätzlich mit einem gedruckten Waagschein
+zu belegen.
+Art. 16 2)
+Das Traubengewicht kann mit Bewilligung der Fachstelle ohne gedruckten Waagschein ermittelt werden, wenn der Betrieb noch über eine Waage
+verfügt, mit der sich keine Waagscheine drucken lassen.
+2
+In diesen Fällen sind die Traubengewichte aufzulisten und mit Unterschrift zu bestätigen.
+3
+...
+4
+...
+5
+...
+1
 
 IV.
-
-Kontrollierte Ursprungsbezeichnung 17
-
-Art.
-1
-
-17
-
 Produktionsgebiete
 
-18 Folgende Gemeinden werden zu einheitlichen Produktionsgebieten zusammengefasst:
-19 Nordbünden: die Gemeinden der Bündner Herrschaft, bestehend aus Fläsch, Maienfeld, Jenins und Malans,
-
-a)
-
-zusammen mit den Gemeinden des Churer Rheintals, bestehend aus Igis, Zizers, Trimmis, Chur, Felsberg,
-Domat/Ems und Bonaduz;
-20 Misox: Lostallo, Cama, Verdabbio, Leggia, Castaneda, Grono, Roveredo, San Vittore.
-
-b)
-
-2 ... 21
-
-Art.
-
-18
-
-Mischverhältnisse
-
-1 Der Anteil des Weines der Gemeinde innerhalb eines Produktionsgebietes, unter deren Name er in Verkehr gebracht
-
-wird, muss mindestens 51 Prozent betragen.
-2
-
-22 Wein, der unter dem Namen einer Gemeinde der Bündner Herrschaft in Verkehr gebracht wird, darf höchstens 10
-
-Prozent Wein aus den Gemeinden des Churer Rheintals enthalten und umgekehrt.
-Art.
-
-19 23
-
-Verzeichnisse
-
-1 Die Fachstelle führt folgende Verzeichnisse:
-
-a)
-
-Verzeichnis der zugelassenen Rebsorten: In dieser Liste sind die im Kanton zur gewerblichen Weinerzeugung
-angebauten Rebsorten aufgeführt. Die Rebsortenliste wird auf der Basis des kantonalen Rebbaukatasters
-aktualisiert;
-
-b)
-
-Verzeichnis der zugelassenen Anbaumethoden: Die Rebflächen müssen nach der guten fachlichen Praxis
-bewirtschaftet werden;
-
-c)
-
-Verzeichnis der zugelassenen Methoden der Weinbereitung: Zur Bereitung von Weinen zugelassen sind die
-Methoden der guten önologischen Praxis;
-
-d)
-
-Verzeichnis der festgelegten Ursprungsbezeichnungen sowie der traditionellen schweizerischen Bezeichnungen
-von Wein, soweit sie vom Kanton zu regeln sind. Als Ursprung für Trauben gilt ein festgelegtes geografisches
-Gebiet wie der Kanton, ein Kantonsteil, eine Stadt, eine Gemeinde, ein Gemeindeteil, ein Weiler, eine Lage, ein
-Schloss oder ein Weingut.
-
-2 Das Gesuch um Aufnahme einer Rebsorte, Methode oder Bezeichnung in das betreffende Verzeichnis ist an die
-
-Fachstelle zu richten.
-3 Die Rebsorte, Methode oder Bezeichnung darf erst verwendet werden, wenn sie in das Verzeichnis aufgenommen
-
-worden ist.
-Art.
-
-19a 24
-
-Höchstertrag und Mindestzuckergehalt
-
-1 Die Traubenposten dürfen die nach Artikel 22 festgelegten maximalen Erträge pro Flächeneinheit für AOC-Weine nicht
-
-überschreiten.
-2 Der natürliche Mindestzuckergehalt beträgt für
-
-a)
-
-Blauburgunder 19,4 Prozent Brix (80 °Oe);
-
-b)
-Art.
-
-übrige Rebsorten 17,2 Prozent Brix (70 °Oe).
-19b 25
-
-Meldepflicht
-
-1 Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung verwenden wollen, haben sich bei der
-
-Fachstelle anzumelden. Die Anmeldung hat bis 31. März desjenigen Jahres zu erfolgen, in dem erstmals Wein mit einer
-Ursprungsbezeichnung hergestellt werden soll.
-2 Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung nicht mehr verwenden wollen, haben sich
-
-bei der Fachstelle ebenfalls bis spätestens 31. März abzumelden.
-Art.
-
-19c 26 Analyse und sensorische Prüfung
-1. Gegenstand
-
-1 Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden stichprobenweise einer Analyse und
-
-sensorischen Prüfung unterzogen. Analyse und Prüfung erfolgen am verkaufsfertigen Wein und gelten für das
-betreffende Los.
-2 Die Analyse umfasst mindestens den Alkoholgehalt und die gesamte schweflige Säure.
-3 Die sensorische Prüfung umfasst Aussehen, Geruch und Geschmack.
-
-Art.
-
-19d 27
-
-2. Proben
-
-1 Die Produzenten sind verpflichtet, ihre Weine (Muster) kostenlos zur Verfügung zu stellen.
-2 Die Fachstelle erhebt die Stichproben und bestimmt, wie viele Muster abzugeben sind.
-
-Art.
-
-19e 28
-
-3. Kosten
-
-Der Produzent trägt die Kosten der Analyse und sensorischen Prüfung.
-Art.
-
-19f 29
-
-Ausschluss
-
-Wird die Meldepflicht nach Artikel 19b Absatz 1 nicht beachtet, darf keine kontrollierte Ursprungsbezeichnung verwendet
-werden.
-V.
-Art.
-
-Mengenbegrenzung
-20
-
-Rebbergregister und Meldepflicht
-
-1 Die Fachstelle führt das Rebbergregister mit folgenden Angaben:
-
-a)
-
-Rebgemeinde und Reblage;
-
-b)
-
-Parzellennummer;
-
-c)
-
-Rebfläche;
-
-d)
-
-Rebsorte;
-
-e)
-
-Pflanzjahr;
-
-f)
-
-bewirtschaftende Person.
-
-2 Die Fachstelle stellt jährlich jeder bewirtschaftenden Person einen Registerauszug zu. Diese ist verpflichtet, Rodungen,
-
-Erneuerungen und Neupflanzungen bis spätestens 31. Mai zu melden.
-Art.
-
-21
-
-Anrechenbare Fläche
-
-1 In der Regel gilt die Grundstücksfläche als anrechenbare Fläche.
-2 Ist nur eine Teilfläche einer Parzelle mit Reben bestockt und wird die übrige Teilfläche anderweitig genutzt (Gebäude,
-
-Wege, Garten, usw.), errechnet sich die für den Traubenpass anrechenbare Fläche aufgrund der effektiv bestockten
-Rebfläche plus maximal 10 Prozent.
-Art.
-
-22
-
-Höchstmengen
-
-1 Die Branchenorganisation legt für Nordbünden die maximal zulässigen Erträge pro m2 und Sorte fest. Sie sorgt dafür,
-
-dass der Beschluss im Kantonsamtsblatt bis Ende April veröffentlicht wird.
-
-2 ... 30
-
-Art.
-
-23
-
-Traubenpass und –kontingent
-
-1 Jede bewirtschaftende Person erhält jährlich den Traubenpass mit den zulässigen Erträgen pro Traubensorte,
-
-Kategorie und Gemeinde (Traubenkontingent).
-2 Junganlagen im ersten Standjahr werden im Traubenpass nicht berücksichtigt. Junganlagen im zweiten Standjahr wird
-
-generell ein Kontingent von 200 Gramm pro m2 angerechnet.
-3
-
-31 Traubensaft, Sauser, Hauswein und allfällige andere Produkte aus gärfähigen Trauben sind im Kontingent enthalten.
-
-4 Der Kontingentshandel ist verboten.
-
-Art.
-1
-
-24
-
-Branchenorganisation
-
-32 Die Branchenorganisation unterstützt die zuständigen Behörden beim Vollzug von Massnahmen, indem sie u.a.
-
-Kontrollaufgaben übernimmt. Sie kann beispielsweise Ertragsschätzungen und Auflagen für die Weinlese veranlassen
-oder Sanktionen gegen Produzenten und Verarbeiter vorschlagen.
-2 ... 33
-
-Art.
-
-25
-
-Toleranzmenge
-
-Die Toleranzmenge beträgt 5 Prozent.
-Art.
-
-26 34
-
-Deklassierung
-
-1 Die in den Toleranzbereich fallende Menge muss deklassiert werden.
-2 ...
-3 ...
-
-VI.
-Art.
-
-Buch- und Kellerkontrolle
-27
-
-Buch- und Kellerkontrolle
-
-1 Der Eidgenössischen Weinhandelskommission sind unterstellt:
-
-a)
-
-wer mit Wein handelt;
-
-b)
-
-Produzenten, die ihre eigenen Produkte verarbeiten und verkaufen und jährlich mehr als 20 hl aus dem gleichen
-Produktionsgebiet zukaufen.
-
-2
-
-35 Für die übrigen Kelterungsbetriebe wird eine gleichwertige kantonale Kontrolle durch das Amt für
-
-Lebensmittelsicherheit und Tiergesundheit durchgeführt..
-VII.
-
-Misox 36
-
-Art.
-
-28 37
-
-Geltungsbereich der Verordnung
-
-Die Bestimmungen der Kapitel I bis VI finden Anwendung, sofern nachfolgend keine abweichenden Bestimmungen
-angeführt werden.
-Art.
-
-29 38
-
-Anrechenbare Fläche
-
-In Abweichung von Artikel 21 gilt für Parzellen mit grossen Pflanzdistanzen ein maximaler Standraum von 3 m2
-beziehungsweise 4 m2 für Pergolareben.
-Art.
-
-30 39
-
-Weinlesekontrolle und Erntedeklaration
-
-1 Für die Weinlesekontrolle gelten die Bestimmungen des Kantons Tessin.
-2 Die Verwerter im Misox müssen die Erntedeklaration bis spätestens 31. Oktober der Fachstelle Weinbau des Kantons
-
-Tessin einreichen. Ansonsten werden ihre Weine von der kontrollierten Ursprungsbezeichnung ausgeschlossen.
-Art.
-
-31 40
-
-Kontrollierte Ursprungsbezeichnung
-1. Anwendbares Recht
-
-1 Auf das Produktionsgebiet gemäss Artikel 17 Absatz 1 litera b sind die jeweils geltenden Bestimmungen des Kantons
-
-Tessin betreffend Mindestzuckergehalt und Höchsterträge je Flächeneinheit anwendbar.
-2 Bezüglich Meldepflicht, Analyse, sensorische Prüfung, Probenerhebung und Kosten sind die Artikel 19b–19e
-
-anwendbar.
-Art.
-
-32 41
-
-2. Kantonsübergreifende kontrollierte Ursprungsbezeichnung
-
-Für Trauben aus Rebbergen, die durch die Gemeindegrenzen San Vittore GR / Lumino TI getrennt werden, kann die
-Ursprungsbezeichnung "San Vittore" verwendet werden.
-Art.
-
-33 42
-
-Zuständigkeiten
-
-1 Soweit aufgrund der vorstehenden Bestimmungen das Recht des Kantons Tessin anwendbar ist, obliegt der Vollzug
-
-der Fachstelle des Kantons Tessin.
-2 Meldungen betreffend Rodungen oder Erneuerungen von Rebflächen im Sinne von Artikel 9 sind an die Fachstelle des
-
-Kantons Tessin zu richten.
-3 Die Fachstelle des Kantons Tessin kann Erhebungen bezüglich der Rebfläche durchführen.
-4 Die Fachstelle des Kantons Tessin kann die Weinlesekontrolle organisieren und stellt den Traubenpass aus.
-
-VIII.
-
-Verwaltungsrechtspflege 43
-
-Art.
-
-34 44
-
-Verfügungen in Bereichen, in denen auch die Fachstelle des Kantons Tessin zuständig ist, können mittels Einsprache
-innerhalb von 30 Tagen beim Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof angefochten werden.
-Schlussbestimmungen 45
-
-IX.
-Art.
-
-35 46
-
-Übergangsbestimmungen
-
-1 Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung nach dieser Verordnung verwenden wollen,
-
-haben sich bei der Fachstelle bis 31. März 2008 anzumelden.
-2 Die Bestimmungen über die kontrollierte Ursprungsbezeichnung gelten erstmals für den Jahrgang 2008.
-
-Art.
-
-36 47
-
-In-Kraft-Treten, Aufhebung bisherigen Rechts
-
-Diese Ausführungsbestimmungen treten am 1. Juli 2002 in Kraft und ersetzen diejenigen vom 24. August 1999 48 .
-Endnoten
-1
-
-BR 910.000
-
-2
-
-BR 910.050
-
-3
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Kontrollierte Ursprungsbezeichnung 3)
+
+Art. 17
+1 4)
+Folgende Gemeinden werden zu einheitlichen Produktionsgebieten zusammengefasst:
+
+1) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2)
+
+Fassung der Absätze 1 und 2 sowie Aufhebung der Absätze 3 – 5 gemäss RB
+vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) Fassung gemäss RB vom 2. November 2004; tritt rückwirkend auf den 1. Oktober 2004 in Kraft
 
 4
 
-SR 916.140
+1.07.2009
+
+Ausführungsbestimmungen zur Weinverordnung
+
+a)
+
+b)
+2
+
+917.400
+
+1)Nordbünden: die Gemeinden der Bündner Herrschaft, bestehend
+aus Fläsch, Maienfeld, Jenins und Malans, zusammen mit den Gemeinden des Churer Rheintals, bestehend aus Igis, Zizers, Trimmis,
+Chur, Felsberg, Domat/Ems und Bonaduz;
+2)Misox: Lostallo, Cama, Verdabbio, Leggia, Castaneda, Grono, Roveredo, San Vittore.
+
+... 3)
+
+Art. 18
+Der Anteil des Weines der Gemeinde innerhalb eines Produktionsgebie- Mischverhältnisse
+tes, unter deren Name er in Verkehr gebracht wird, muss mindestens 51
+Prozent betragen.
+2 4)
+Wein, der unter dem Namen einer Gemeinde der Bündner Herrschaft
+in Verkehr gebracht wird, darf höchstens 10 Prozent Wein aus den
+Gemeinden des Churer Rheintals enthalten und umgekehrt.
+1
+
+Art. 19 5)
+Verzeichnisse
+Die Fachstelle führt folgende Verzeichnisse:
+a) Verzeichnis der zugelassenen Rebsorten: In dieser Liste sind die im
+Kanton zur gewerblichen Weinerzeugung angebauten Rebsorten aufgeführt. Die Rebsortenliste wird auf der Basis des kantonalen Rebbaukatasters aktualisiert;
+b) Verzeichnis der zugelassenen Anbaumethoden: Die Rebflächen müssen nach der guten fachlichen Praxis bewirtschaftet werden;
+c) Verzeichnis der zugelassenen Methoden der Weinbereitung: Zur Bereitung von Weinen zugelassen sind die Methoden der guten önologischen Praxis;
+d) Verzeichnis der festgelegten Ursprungsbezeichnungen sowie der traditionellen schweizerischen Bezeichnungen von Wein, soweit sie
+vom Kanton zu regeln sind. Als Ursprung für Trauben gilt ein festgelegtes geografisches Gebiet wie der Kanton, ein Kantonsteil, eine
+Stadt, eine Gemeinde, ein Gemeindeteil, ein Weiler, eine Lage, ein
+Schloss oder ein Weingut.
+2
+Das Gesuch um Aufnahme einer Rebsorte, Methode oder Bezeichnung
+in das betreffende Verzeichnis ist an die Fachstelle zu richten.
+3
+Die Rebsorte, Methode oder Bezeichnung darf erst verwendet werden,
+wenn sie in das Verzeichnis aufgenommen worden ist.
+1
+
+1) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4)
+
+Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+
+5) Fassung von Absatz 1 sowie Einfügung der Absätze 2 und 3 gemäss RB vom
+
+11. Februar 2008; am 1. März 2008 in Kraft getreten.
+1.07.2009
 
 5
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+917.400
+
+Höchstertrag und
+Mindestzuckergehalt
+
+Meldepflicht
+
+Ausführungsbestimmungen zur Weinverordnung
+
+Art. 19a 1)
+1
+Die Traubenposten dürfen die nach Artikel 22 festgelegten maximalen
+Erträge pro Flächeneinheit für AOC-Weine nicht überschreiten.
+2
+Der natürliche Mindestzuckergehalt beträgt für
+a) Blauburgunder 19,4 Prozent Brix (80 °Oe);
+b) übrige Rebsorten 17,2 Prozent Brix (70 °Oe).
+Art. 19b 2)
+1
+Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung verwenden wollen, haben sich bei der Fachstelle anzumelden. Die
+Anmeldung hat bis 31. März desjenigen Jahres zu erfolgen, in dem erstmals Wein mit einer Ursprungsbezeichnung hergestellt werden soll.
+2
+Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung nicht mehr verwenden wollen, haben sich bei der Fachstelle ebenfalls bis spätestens 31. März abzumelden.
+Art. 19c 3)
+Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden stichprobenweise einer Analyse und sensorischen Prüfung
+unterzogen. Analyse und Prüfung erfolgen am verkaufsfertigen Wein und
+gelten für das betreffende Los.
+2
+Die Analyse umfasst mindestens den Alkoholgehalt und die gesamte
+schweflige Säure.
+3
+Die sensorische Prüfung umfasst Aussehen, Geruch und Geschmack.
+
+Analyse und
+sensorische
+Prüfung
+1. Gegenstand
+
+1
+
+2. Proben
+
+1
+
+3. Kosten
+
+Art. 19d 4)
+Die Produzenten sind verpflichtet, ihre Weine (Muster) kostenlos zur
+Verfügung zu stellen.
+2
+Die Fachstelle erhebt die Stichproben und bestimmt, wie viele Muster
+abzugeben sind.
+Art. 19e 5)
+Der Produzent trägt die Kosten der Analyse und sensorischen Prüfung.
+
+1) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+5) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
 6
 
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+1.07.2009
+
+Ausführungsbestimmungen zur Weinverordnung
+
+917.400
+
+Art. 19f 1)
+Wird die Meldepflicht nach Artikel 19b Absatz 1 nicht beachtet, darf Ausschluss
+keine kontrollierte Ursprungsbezeichnung verwendet werden.
+Art. 19g 2)
+1
+Zur Bezeichnung der Weine dürfen unter Einhaltung der bundesrechtli- Weinspezifische
+chen sowie der nachstehenden Vorgaben folgende Begriffe verwendet Begriffe
+werden:
+a) Auslese;
+b) Spätlese;
+c) Beerenauslese;
+d) Schloss.
+2
+Als Auslese darf ein Wein mit kontrollierter Ursprungsbezeichnung bezeichnet werden, der aus Trauben überdurchschnittlicher Qualität besteht
+oder einem speziellen Kelterungsverfahren unterzogen wurde. Die Qualitätskriterien und ihre Einhaltung beziehungsweise das Kelterungsverfahren sind zu dokumentieren.
+3
+Der Begriff Spätlese darf verwendet werden, wenn der natürliche
+Zuckergehalt mindestens 0,77 Prozent Brix (3°Oe) über dem Jahresdurchschnitt (Kantonsmittel) liegt.
+4
+Der Begriff Beerenauslese darf verwendet werden, wenn der Mindestzuckergehalt den bundesrechtlichen Minimalvorgaben entspricht.
+5
+Der Begriff Schloss darf verwendet werden, wenn der Inhaber eines
+Weinbaubetriebes im Kanton Graubünden eine Liegenschaft mit einem
+repräsentativen Gebäude besitzt, das historisch als Schloss bezeichnet
+wird, sowie eigene oder gepachtete Reben in einem Produktionsgebiet bewirtschaftet.
+
+V.
+
+Mengenbegrenzung
+
+Art. 20
+1
+Die Fachstelle führt das Rebbergregister mit folgenden Angaben:
+a) Rebgemeinde und Reblage;
+b) Parzellennummer;
+c) Rebfläche;
+d) Rebsorte;
+e) Pflanzjahr;
+f) bewirtschaftende Person.
+
+Rebbergregister
+und Meldepflicht
+
+1) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Einfügung gemäss RB vom 26. Mai 2009; am 1. Juni 2009 in Kraft getreten.
+
+1.07.2009
 
 7
 
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+917.400
 
-8
+Ausführungsbestimmungen zur Weinverordnung
+2
 
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Die Fachstelle stellt jährlich jeder bewirtschaftenden Person einen Registerauszug zu. Diese ist verpflichtet, Rodungen, Erneuerungen und Neupflanzungen bis spätestens 31. Mai zu melden.
 
-9
+Anrechenbare
+Fläche
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Höchstmengen
 
-10
+Traubenpass und
+–kontingent
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Art. 21
+1
+In der Regel gilt die Grundstücksfläche als anrechenbare Fläche.
+2
+Ist nur eine Teilfläche einer Parzelle mit Reben bestockt und wird die
+übrige Teilfläche anderweitig genutzt (Gebäude, Wege, Garten, usw.), errechnet sich die für den Traubenpass anrechenbare Fläche aufgrund der
+effektiv bestockten Rebfläche plus maximal 10 Prozent.
+Art. 22
+1
+Die Branchenorganisation legt für Nordbünden die maximal zulässigen
+Erträge pro m2 und Sorte fest. Sie sorgt dafür, dass der Beschluss im
+Kantonsamtsblatt bis Ende April veröffentlicht wird.
+2
+... 1)
+Art. 23
+1
+Jede bewirtschaftende Person erhält jährlich den Traubenpass mit den
+zulässigen Erträgen pro Traubensorte, Kategorie und Gemeinde (Traubenkontingent).
+2
+Junganlagen im ersten Standjahr werden im Traubenpass nicht berücksichtigt. Junganlagen im zweiten Standjahr wird generell ein Kontingent
+von 200 Gramm pro m2 angerechnet.
+3 2)
+Traubensaft, Sauser, Hauswein und allfällige andere Produkte aus gärfähigen Trauben sind im Kontingent enthalten.
+4
+Der Kontingentshandel ist verboten.
+Art.
 
-11
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-12
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-13
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-14
-
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-15
-
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-17
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-18
-
-Fassung gemäss RB vom 2. November 2004; tritt rückwirkend auf den 1. Oktober 2004 in Kraft
-
-19
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-20
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-21
-
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-22
-
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-23
-
-Fassung von Absatz 1 sowie Einfügung der Absätze 2 und 3 gemäss RB vom 11. Februar 2008; am 1. März 2008 in
-Kraft getreten.
+Branchenorganisation
 
 24
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+1 3)
+Die Branchenorganisation unterstützt die zuständigen Behörden beim
 
-25
+Vollzug von Massnahmen, indem sie u.a. Kontrollaufgaben übernimmt.
+Sie kann beispielsweise Ertragsschätzungen und Auflagen für die Weinlese veranlassen oder Sanktionen gegen Produzenten und Verarbeiter vorschlagen.
+2
+... 4)
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+1) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getre-
 
-26
+ten.
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+8
 
-27
+1.07.2009
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Ausführungsbestimmungen zur Weinverordnung
 
-28
+Art. 25
+Die Toleranzmenge beträgt 5 Prozent.
+Art. 26 1)
+Die in den Toleranzbereich fallende Menge muss deklassiert werden.
+2
+...
+3
+...
+1
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+VI.
 
-29
+917.400
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Toleranzmenge
 
-30
+Deklassierung
 
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Buch- und Kellerkontrolle
 
-31
+Art. 27
+1
+Buch- und
+Der Eidgenössischen Weinhandelskommission sind unterstellt:
+Kellerkontrolle
+a) wer mit Wein handelt;
+b) Produzenten, die ihre eigenen Produkte verarbeiten und verkaufen
+und jährlich mehr als 20 hl aus dem gleichen Produktionsgebiet zukaufen.
+2 2)
+Für die übrigen Kelterungsbetriebe wird eine gleichwertige kantonale
+Kontrolle durch das Amt für Lebensmittelsicherheit und Tiergesundheit
+durchgeführt..
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+VII.
 
-32
+Misox 3)
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Art. 28 4)
+Die Bestimmungen der Kapitel I bis VI finden Anwendung, sofern Geltungsbereich
+der Verordnung
+nachfolgend keine abweichenden Bestimmungen angeführt werden.
+Art. 29 5)
+In Abweichung von Artikel 21 gilt für Parzellen mit grossen Pflanzdistan- Anrechenbare
+zen ein maximaler Standraum von 3 m2 beziehungsweise 4 m2 für Pergo- Fläche
+lareben.
 
-33
+1) Fassung von Absatz 1 sowie Aufhebung der Absätze 2 und 3 gemäss RB vom
 
-Aufgehoben gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+11. Februar 2008; am 1. März 2008 in Kraft getreten
+2) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+5) Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
-34
+1.07.2009
 
-Fassung von Absatz 1 sowie Aufhebung der Absätze 2 und 3 gemäss RB vom 11. Februar 2008; am 1. März 2008 in
-Kraft getreten
+9
 
-35
+917.400
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Ausführungsbestimmungen zur Weinverordnung
 
-36
+Art. 30 1)
+Weinlesekontrolle 1 Für die Weinlesekontrolle gelten die Bestimmungen des Kantons Tessin.
+und Erntedeklara- 2
+Die Verwerter im Misox müssen die Erntedeklaration bis spätestens
+tion
+31 Oktober der Fachstelle Weinbau des Kantons Tessin einreichen. Ansonsten werden ihre Weine von der kontrollierten Ursprungsbezeichnung
+ausgeschlossen.
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Kontrollierte
+Ursprungsbezeichnung
+1. Anwendbares
+Recht
 
-37
+Art. 31 2)
+Auf das Produktionsgebiet gemäss Artikel 17 Absatz 1 litera b sind die
+jeweils geltenden Bestimmungen des Kantons Tessin betreffend Mindestzuckergehalt und Höchsterträge je Flächeneinheit anwendbar.
+2
+Bezüglich Meldepflicht, Analyse, sensorische Prüfung, Probenerhebung
+und Kosten sind die Artikel 19b - 19e anwendbar.
+1
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Art. 32 3)
+2. KantonsüberFür Trauben aus Rebbergen, die durch die Gemeindegrenzen San Vittore
+greifende kontrol- GR / Lumino TI getrennt werden, kann die Ursprungsbezeichnung „San
+lierte UrsprungsVittore“ verwendet werden.
+bezeichnung
 
-38
+Zuständigkeiten
 
-Fassung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Art. 33 4)
+1
+Soweit aufgrund der vorstehenden Bestimmungen das Recht des Kantons Tessin anwendbar ist, obliegt der Vollzug der Fachstelle des Kantons
+Tessin.
+2
+Meldungen betreffend Rodungen oder Erneuerungen von Rebflächen im
+Sinne von Artikel 9 sind an die Fachstelle des Kantons Tessin zu richten.
+3
+Die Fachstelle des Kantons Tessin kann Erhebungen bezüglich der Rebfläche durchführen.
+4
+Die Fachstelle des Kantons Tessin kann die Weinlesekontrolle organisieren und stellt den Traubenpass aus.
 
-39
+VIII. Verwaltungsrechtspflege 5)
+Art. 34 6)
+Verfügungen in Bereichen, in denen auch die Fachstelle des Kantons Tessin zuständig ist, können mittels Einsprache innerhalb von 30 Tagen beim
+1) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+2) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+3) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+4) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+5) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+6) Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+10
 
-40
+1.07.2009
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Ausführungsbestimmungen zur Weinverordnung
 
-41
+917.400
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof angefochten werden.
 
-42
+IX.
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+Schlussbestimmungen 1)
 
-43
+Art. 35 2)
+1
+Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeich- Übergangsbenung nach dieser Verordnung verwenden wollen, haben sich bei der Fach- stimmungen
+stelle bis 31. März 2008 anzumelden.
+2
+Die Bestimmungen über die kontrollierte Ursprungsbezeichnung gelten
+erstmals für den Jahrgang 2008.
+Art. 36 3)
+Diese Ausführungsbestimmungen treten am 1. Juli 2002 in Kraft und er- In-Kraft-Treten,
+Aufhebung
+setzen diejenigen vom 24. August 1999 4).
+bisherigen Rechts
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+1) Neue Numerierung gemäss gemäss RB vom 11. Februar 2008; am 1. März 2008
 
-44
+in Kraft getreten.
+2) Einfügung gemäss RB vom 11. Februar 2008;.
+3) Neue Numerierung (ehemals Art. 29) als Folge der Einfügung verschiedener
 
-Einfügung gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
+neuer Artikel; am 1. März 2008 in Kraft getreten.
+4) AGS 1999, 4523
 
-45
+1.07.2009
 
-Neue Numerierung gemäss gemäss RB vom 11. Februar 2008; am 1. März 2008 in Kraft getreten.
-
-46
-
-Einfügung gemäss RB vom 11. Februar 2008;.
-
-47
-
-Neue Numerierung (ehemals Art. 29) als Folge der Einfügung verschiedener neuer Artikel; am 1. März 2008 in Kraft
-getreten.
+11
