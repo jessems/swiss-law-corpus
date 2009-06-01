@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090601-fr-pdf-a.pdf"
+version: "2009-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090602-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er juin 2009)
+du 7 décembre 1998 (Etat le 2 juin 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -5687,7 +5687,7 @@ l’OFAG du 14 juin 2007 (RO 2007 2949), du 23 août 2007 (RO 2007 4131) le ch. 
 l’O du DFE du 17 oct. 2007 (RO 2007 4971), le ch. III 2 de l’O du 27 juin 2007
 (RO 2007 3417), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de
 l’O du 25 juin 2008 (RO 2008 3559), le ch. I de l’O du 12 nov. 2008 (RO 2008 5269) et
-le ch. I de l’O du DFE du 1er mai 2009, en vigueur depuis le 7 mai 2009 (RO 2009 1767).
+le ch. I de l’O du DFE du 28 mai 2009, en vigueur depuis le 2 juin 2009 (RO 2009 2583).
 
 916.01
 
@@ -6581,11 +6581,14 @@ Augmentation temporaire du contingent
 tarifaire pour 200971
 Augmentation temporaire du contingent
 tarifaire pour 200972
+Augmentation temporaire du contingent
+tarifaire pour 200973
 Produits à base de pommes de terre
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 0701. 1010
@@ -6597,6 +6600,10 @@ Produits à base de pommes de terre
 0701. 9010
 
 4 200
+
+0701. 9010
+
+2 700
 
 0710. 1010
 9021
@@ -6637,28 +6644,26 @@ Légumes
 
 71
 72
+73
 
 Numéro(s)
 du tarif
 [1]
-
-0702. 0010
-0011
-0020
-0021
-0030
-0031
 
 Contingent
 tarifaire
 (en tonnes)
 [1]
 
+0702. 0010
+0011
+
 166 076
 [2]
 
 valable à partir du 3 février 2009
 valable à partir du 7 mai 2009
+valable à partir du 2 juin 2009
 
 57
 
@@ -6676,6 +6681,10 @@ Numéro(s)
 du tarif
 [1]
 
+0020
+0021
+0030
+0031
 0090
 0091
 0703. 1011
@@ -6726,10 +6735,6 @@ du tarif
 0705. 1111
 1118
 1120
-1121
-1191
-1198
-1910
 
 58
 
@@ -6757,6 +6762,10 @@ tarifaire
 (en tonnes)
 [1]
 
+1121
+1191
+1198
+1910
 1911
 1920
 1921
@@ -6808,10 +6817,6 @@ ex
 0011
 0020
 0021
-0030
-0031
-0040
-0041
 
 59
 
@@ -6829,6 +6834,10 @@ Numéro(s)
 du tarif
 [1]
 
+0030
+0031
+0040
+0041
 0050
 0708. 1010
 1011
@@ -7340,7 +7349,7 @@ Caséine
 
 Importations agricoles
 
-Annexe 4a73
+Annexe 4a74
 (art. 22a, et 22b à 22g)
 
 Dispositions spécifiques aux organisations de marché:
@@ -7395,7 +7404,7 @@ Numéro du tarif
 0508.
 0511.
 
-73
+74
 
 9011
 0091
@@ -9328,7 +9337,7 @@ Acides gras monocarboxyliques industriels; huiles acides de raffinage:
 
 Agriculture
 
-Annexe 4b74
+Annexe 4b75
 (art. 22e)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9346,7 +9355,7 @@ Périodes réservées à l’importation au taux du contingent
 1er juillet – 31 décembre
 1er octobre – 31 décembre
 
-74
+75
 
 86
 
@@ -9358,7 +9367,7 @@ selon le ch. I de l’O de l’OFAG du 19 déc. 2008, en vigueur depuis le 1er j
 
 Importations agricoles
 
-Annexe 575
+Annexe 576
 (art. 26)
 
 Exceptions au régime du permis général d’importation pour les
@@ -9397,7 +9406,7 @@ Raisins de cuve
 Jus de raisin, même additionnés d’eau ou d’acide carbonique
 Vins naturels, rouges et blancs
 
-75
+76
 
 20 kg
 20 kg
@@ -9430,7 +9439,7 @@ le 1er janv. 2008 (RO 2007 6225).
 
 Agriculture
 
-Annexe 676
+Annexe 677
 (art. 26)
 
 Importations dans le trafic des voyageurs non imputées
@@ -9463,7 +9472,7 @@ poiré
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-76
+77
 
 88
 
@@ -9504,7 +9513,7 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 16 mai 2007 (RO 2007 2327).
 
 Importations agricoles
 
-Annexe 777
+Annexe 778
 (art. 29)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -9522,7 +9531,7 @@ g.
 
 h.
 
-77
+78
 
 Emolument par lot de
 marchandise
@@ -9560,7 +9569,7 @@ le 1er janv. 2008 (RO 2007 6225).
 
 Agriculture
 
-Annexe 878
+Annexe 879
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -9583,7 +9592,7 @@ Numéro du tarif
 1517. 1092
 1517. 1097
 
-78
+79
 
 90
 

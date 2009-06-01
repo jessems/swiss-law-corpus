@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090601-de-pdf-a.pdf"
+version: "2009-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090602/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Juni 2009)
+vom 7. Dezember 1998 (Stand am 2. Juni 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5767,12 +5767,13 @@ weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetre
 (AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311), Ziff. II der V
 vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom 28. Juni 2006
 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1
-der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des BLW vom 14. Juni 2007 (AS
-2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. III 2 der V vom 27. Juni 2007
+der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des BLW vom 14. Juni 2007
+(AS 2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. III 2 der V vom 27. Juni 2007
 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971), Ziff. III
 Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni
-2008 (AS 2008 3559), Ziff. I der V vom 12. Nov. 2008 (AS 2008 5269) und Ziff. I der V
-des EVD vom 1. Mai 2009, in Kraft seit 7. Mai 2009 (AS 2009 1767).
+2008 (AS 2008 3559), Ziff. I der V vom 12. Nov. 2008 (AS 2008 5269), Ziff. I der V
+vom 1. Mai 2009 (AS 2009 1767) und Ziff. I der V des EVD vom 28. Mai 2009, in Kraft
+seit 2. Juni 2009 (AS 2009 2583).
 
 49
 
@@ -6614,8 +6615,8 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
-Kartoffelprodukte
+7. Marktordnung Kartoffeln, inklusive Saatkartoffeln,
+sowie Kartoffelprodukte
 Nummer des
 Zollkontingentes
 
@@ -6668,11 +6669,18 @@ gültig ab 3. Februar 2009
 
 916.01
 
+14.1.3
 14.2
 
 Landwirtschaft
 
+Vorübergehende Erhöhung des
+Zollkontingentes für 200976
 Kartoffelprodukte
+
+0701. 9010
+
+2 700
 
 0710. 1010
 9021
@@ -6708,8 +6716,10 @@ Erzeugnis
 Gemüse
 
 75
+76
 
 gültig ab 7. Mai 2009
+gültig ab 2. Juni 2009
 
 58
 
@@ -6745,9 +6755,6 @@ Zollkontingentes
 1061
 1070
 1071
-9010
-9011
-9020
 
 166 076
 [2]
@@ -6771,6 +6778,9 @@ Zollkontingentes
 
 [1]
 
+9010
+9011
+9020
 9021
 9090
 0704. 1010
@@ -6822,9 +6832,6 @@ Zollkontingentes
 2910
 2911
 2920
-2921
-2930
-2931
 
 59
 
@@ -6847,6 +6854,9 @@ Zollkontingentes
 
 [1]
 
+2921
+2930
+2931
 2940
 2941
 2950
@@ -6899,9 +6909,6 @@ ex
 2098
 9080
 9081
-0709. 2010
-2011
-2090
 
 60
 
@@ -6924,6 +6931,9 @@ Zollkontingentes
 
 [1]
 
+0709. 2010
+2011
+2090
 3010
 3011
 4010
@@ -7113,7 +7123,6 @@ ex
 
 2009. 7111
 7121
-7910
 
 244
 
@@ -7140,6 +7149,7 @@ Zollkontingentes
 
 [1]
 
+7910
 8028
 8031
 8041
@@ -7368,7 +7378,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 4a76
+Anhang 4a77
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7429,7 +7439,7 @@ Warenbezeichnung
 
 9110
 
-76
+77
 
 66
 
@@ -9322,7 +9332,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Landwirtschaft
 
-Anhang 4b77
+Anhang 4b78
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9340,7 +9350,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 1. Juli – 31. Dezember
 1. Oktober – 31. Dezember
 
-77
+78
 
 86
 
@@ -9351,7 +9361,7 @@ gemäss Ziff. I der V des BLW vom 19. Dez. 2008, in Kraft seit 1. Jan. 2009
 Agrareinfuhrverordnung
 
 916.01
-Anhang 578
+Anhang 579
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9389,7 +9399,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-78
+79
 
 Maximalmenge
 
@@ -9424,7 +9434,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 679
+Anhang 680
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9456,7 +9466,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-79
+80
 
 88
 
@@ -9482,7 +9492,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 780
+Anhang 781
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9499,7 +9509,7 @@ f.
 g.
 h.
 
-80
+81
 
 Gebühr pro
 veranlagte Warenpartie in Franken
@@ -9532,7 +9542,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 881
+Anhang 882
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9555,7 +9565,7 @@ Tarifnummer
 1517. 1092
 1517. 1097
 
-81
+82
 
 90
 
