@@ -4,8 +4,8 @@ sr: "0.741.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253"
 title: "Convenzione del 4 maggio 1971 sulla legge applicabile in materia di incidenti della circolazione stradale"
 lang: "it"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253/20031023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2253_2253_2253-20031023-it-pdf-a.pdf"
+version: "2009-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253/20090602/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2253_2253_2253-20090602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19852
 Istrumenti di ratificazione depositati dalla Svizzera il 3 novembre 1986
 Entrata in vigore per la Svizzera il 3 novembre 1987
 
-(Stato 27 gennaio 2004)
+(Stato 2 giugno 2009)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di stabilire regole comuni circa la legge applicabile alla
@@ -45,7 +45,8 @@ di veicoli;
 2.
 
 alla responsabilità del proprietario della via di circolazione o di ogni altra
-persona che debba curare la manutenzione della via o la sicurezza degli utenti;
+persona che debba curare la manutenzione della via o la sicurezza degli
+utenti;
 
 3.
 
@@ -57,11 +58,11 @@ del veicolo e di quella del committente;
 ai diritti di regresso tra persone responsabili;
 
 RU 1986 2253; FF 1984 III 895
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 1986 2252
-1
 
 1
 
@@ -93,7 +94,8 @@ a)
 Se un solo veicolo è coinvolto nell’incidente e se tale veicolo è immatricolato in uno Stato diverso da quello sul cui territorio è avvenuto l’incidente, la
 legge interna dello Stato d’immatricolazione è applicabile alla responsabilità
 – nei confronti del conducente, del detentore o di ogni altra persona che
-vanti diritti sul veicolo, senza che si tenga conto della loro residenza abituale;
+vanti diritti sul veicolo, senza che si tenga conto della loro residenza
+abituale;
 – nei confronti di una vittima che era passeggero, se questa aveva residenza abituale in uno Stato diverso da quello sul cui territorio è accaduto l’incidente;
 – nei confronti di una vittima che si trovava sul luogo dell’incidente, fuori
 dal veicolo, se questa aveva la sua residenza abituale nello Stato
@@ -103,14 +105,16 @@ In caso di pluralità di vittime, la legge applicabile è determinata separatame
 b)
 
 Se più veicoli sono coinvolti nell’incidente, le disposizioni della lettera a)
-sono applicabili soltanto se tutti i veicoli sono immatricolati nello stesso Stato.
+sono applicabili soltanto se tutti i veicoli sono immatricolati nello stesso
+Stato.
 
 c)
 
 Se le persone che si trovano sul luogo dell’incidente, fuori dal veicolo, o dai
 veicoli sono coinvolte nell’incidente, le disposizioni delle lettere a) e b) sono
 applicabili soltanto se tutte queste persone avevano la loro residenza abituale
-nello Stato d’immatricolazione. Lo stesso vale anche se tali persone sono anche vittime dell’incidente.
+nello Stato d’immatricolazione. Lo stesso vale anche se tali persone sono
+anche vittime dell’incidente.
 
 Art. 5
 La legge applicabile in virtù degli articoli 3 e 4 alla responsabilità nei confronti del
@@ -119,7 +123,7 @@ che appartengono al passeggero o che gli sono affidate.
 
 2
 
-Incidenti della circolazione stradale – Conv.
+Incidenti della circolazione stradale. Conv.
 
 0.741.31
 
@@ -216,7 +220,7 @@ extracontrattuale risultante da un incidente della circolazione stradale.
 
 4
 
-Incidenti della circolazione stradale – Conv.
+Incidenti della circolazione stradale. Conv.
 
 0.741.31
 
@@ -289,8 +293,7 @@ e)
 
 le disdette previste nell’articolo 20 capoverso 3.
 
-In fede di che, i sottoscritti debitamente autorizzati, hanno firmato la presente
-Convenzione.
+In fede di che, i sottoscritti debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto all’Aia, il 4 maggio 1971, in francese e in inglese, i due testi facenti parimente
 fede, in un solo esemplare, che sarà depositato negli archivi del Governo dei Paesi
 Bassi e di cui copia certificata conforme sarà consegnata, per via diplomatica, a
@@ -302,9 +305,9 @@ diritto internazionale privato.
 
 0.741.31
 
-Incidenti della circolazione stradale – Conv.
+Incidenti della circolazione stradale. Conv.
 
-Campo d'applicazione della convenzione il 23 ottobre 2003
+Campo d'applicazione il 2 giugno 20093
 Stati partecipanti
 
 Ratifica
@@ -316,16 +319,19 @@ Austria
 Belarusa b
 Belgio
 Bosnia e Erzegovina
+Ceca, Repubblica
 Croazia
 Francia
 Lettoniaa b
+Lituaniaa b
 Lussemburgo
 Macedonia
+Montenegro
 Paesi Bassi
 Antille olandesi
 Aruba
-Repubblica Ceca
-Serbia e Montenegro
+Poloniaa b
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -335,15 +341,18 @@ Svizzera
 16 aprile
 4 aprile
 1° ottobre
+28 gennaio
 23 aprile
 7 febbraio
 16 agosto
+23 gennaio
 14 ottobre
 23 settembre
+1° marzo
 31 ottobre
 31 ottobre
 29 gennaio
-28 gennaio
+29 marzo
 26 aprile
 26 aprile
 8 giugno
@@ -354,6 +363,8 @@ a
 
 b
 
+3
+
 Entrata in vigore
 
 1975
@@ -361,14 +372,17 @@ Entrata in vigore
 1975
 1993 S
 1993 S
+1993 S
 1972
 2000 A
+2002 A
 1980
 1993 S
+2007 S
 1978
 1978
 1986
-1993 S
+2002
 2001 S
 1993 S
 1992 S
@@ -379,15 +393,18 @@ Entrata in vigore
 18 maggio
 3 giugno
 6 marzo
+1° gennaio
 8 ottobre
 3 giugno
 18 maggio
+29 marzo
 13 dicembre
 8 settembre
+3 giugno
 30 dicembre
 30 dicembre
 1° gennaio
-1° gennaio
+29 marzo
 16 dicembre
 1° gennaio
 25 giugno
@@ -398,25 +415,32 @@ Entrata in vigore
 2001
 1975
 1992
+1993
 1991
 1975
 2001
+2008
 1980
 1991
+2006
 1978
 1978
 1986
-1993
+2008
 1975
 1993
 1991
 1987
 1987
 
-Secondo l’art. 18, l’adesione ha effetto solo nei rapporti tra lo Stato aderente e gli Stati
-contraenti che hanno dichiarato di accettare tale adesione. Per ulteriori informazioni
-consultare l’indirizzo Internet della Conferenza dell’Aia: www.hcch.net./f/status.
+Secondo l’art. 18, l’adesione ha effetto solo nei rapporti tra lo Stato aderente e gli
+Stati contraenti che hanno dichiarato di accettare tale adesione. Per ulteriori informazioni
+consultare l’indirizzo Internet della Conferenza dell’Aia:
+http://hcch.e-vision.nl/index_fr.php.
 Data dell’entrata in vigore tra la Svizzera e tale Paese.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
