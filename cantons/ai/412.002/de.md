@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.002"
 title: "Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/5431/de"
+version: "2009-06-02"
+source: "https://www.lexfind.ch/tolv/5432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1452"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
 1
 
 412.002
@@ -55,9 +55,9 @@ A.Rh. bezahlen die Inhaber der elterlichen Sorge das Schulgeld von Fr. 13'000.--
 Für Schüler der 3. - 6. Gymnasialklasse mit Wohnsitz im Kanton Appenzell A.Rh.
 bezahlen der Kanton Appenzell A.Rh. gemäss der Vereinbarung der Kantone Appenzell A.Rh. und Appenzell I.Rh. über die Zusammenarbeit auf dem Gebiet der
 
-1 Mit Revision vom 20. Januar 2009.
+1 Mit Revisionen vom 20. Januar 2009 und 2. Juni 2009.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
 
 412.002
 
@@ -113,7 +113,7 @@ Die Kosten für das normierte Angebot werden durch das Gymnasium übernommen.
 Die über das normierte Angebot hinaus beanspruchte Zeit der Beratungsstelle wird
 den Inhabern der elterlichen Sorge in Rechnung gestellt.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
 3
 
 412.002
@@ -152,16 +152,17 @@ Ab dem 4. Schuljahr wird pro Frei- resp. Wahlpflichtfach ein Kursgeld von Fr. 50
 
 Schülern, welche ein Wahlpflichtfach besuchen, wird das im Fach verwendete
 Verbrauchsmaterial semesterweise in Rechnung gestellt.
-Art. 12
-Prüfungsgebühren für Diplome in Sprachfächern (Französisch, Englisch u.a.m.) und
-Buchhaltung/Informatik gehen zu Lasten der Inhaber der elterlichen Sorge.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
 
 412.002
 
 4
 
+Art. 121
+Prüfungsgebühren für Diplome in Sprachfächern (Französisch, Englisch u.a.m.) und
+Buchhaltung/Informatik gehen für Schüler ab der 4. Gymnasialklasse zu Lasten der
+Inhaber der elterlichen Sorge.
 VIII. Besondere Kosten
 
 Art. 13
@@ -194,6 +195,14 @@ Semesterrechnung aufgenommen.
 
 Verloren gegangene Bücher oder Medien sind vollwertig zu ersetzen. Die Wiederbeschaffung erfolgt durch die Bibliothekarin. Sie stellt Antrag zur Rechnungsstellung
 an den betreffenden Schüler bzw. dessen Inhaber der elterlichen Sorge.
+
+1 Abgeändert durch Departementsbeschluss vom 2. Juni 2009.
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
+5
+
+412.002
+
 X. Raumvermietungen
 
 Art. 15
@@ -201,11 +210,11 @@ Für die Benützung von Räumlichkeiten erhebt das Gymnasium Mietgebühren gemä
 XI. Inkrafttreten
 Dieser Beschluss tritt auf den Beginn des Schuljahres 2007/08 in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
 
 412.002
 
-5
+6
 
 Anhang I
 
@@ -244,11 +253,11 @@ Maturareise
 Die Schüler der 6. Klasse erhalten an die Kosten ihrer Maturareise einen Beitrag
 des Gymnasiums von Fr. 150.--. Die Ziffer 1.2 findet sinngemässe Anwendung.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2009
 
 412.002
 
-6
+7
 
 Anhang II1
 Benützung von Räumlichkeiten
