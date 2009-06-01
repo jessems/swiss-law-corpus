@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090601-it-pdf-a.pdf"
+version: "2009-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090602/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° giugno 2009)
+del 7 dicembre 1998 (Stato 2 giugno 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -5852,8 +5852,8 @@ dell’O dell’8 nov. 2006 (RU 2006 4845), il n. II cpv. 1 dell’O del 16 mag.
 (RU 2007 4131), il n. I dell’O del DFE del 17 ott. 2007 (RU 2007 4971), il n. III 2 dell’O
 dell’UFAG del 27 giu. 2007 (RU 2007 3417), il n. III cpv. 1 dell’O del 14 nov. 2007
 (RU 2007 6225), il n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), il n. I dell’O del
-12 nov. 2008 (RU 2008 5269) e il n. I dell'O del DFE del 1° mag. 2009, in vigore dal 7
-mag. 2009 (RU 2009 1767).
+12 nov. 2008 (RU 2008 5269) e il n. I dell'O del DFE del 28 mag. 2009, in vigore dal
+2 giu. 2009 (RU 2009 2583).
 
 47
 
@@ -6407,221 +6407,117 @@ macello (zone franche)
 
 Importazione di prodotti agricoli
 
-4. Disciplinamento del mercato: latticini
+7. Disciplinamento del mercato: patate, comprese patate
+da semina e prodotti a base di patate
 Numero del
 contingente
 doganale
-[1]
 
 Prodotto
 
-Voce di
-tariffa
-
-[1]
-
-[1]
-
-07
-
-Latte e latticini, in equivalente latte:
-
-0401.
-
-0406
-[2]
-
-0401.
-
-1010
-2010
-
-62 128
-[3]
-
-di cui:
+Voce/i
+di tariffa
 
 Contingente
 doganale
 (tonnellate)
+
 [1]
 
-527 000
-(litri al giorno)
+[1]
 
-07.1
+[1]
 
-Latte proveniente dalle zone franche
+[1]
 
-07.2
+14
 
-Polvere di latte
+Patate, comprese patate da semina e prodotti
+a base di patate, di cui:
+Patate, comprese patate da semina
+0701.
 
-0402.2111
-2911
+14.1
+14.1.1
+14.1.2
+14.1.3
+14.2
 
-300
-
-07.3
-
-Latticini diversi
-
-0403.1091
-9041
-
-200
-
-07.4
-
-Burro e altre materie grasse del latte
-
-07.41
-
-07.42
-07.5
-
-Fresco, non salato
-Altro
 Aumento temporaneo del contingente
-doganale per il 2007
+doganale per il 200974
 Aumento temporaneo del contingente
-doganale per il 2007
-altre materie grasse del latte
-«Contingente Fontal»
+doganale per il 200975
+Aumento temporaneo del contingente
+doganale per il 200976
+Prodotti a base di patate
 
-07.6
+18 250
 
-Altri latticini
+0701.
 
-07.41.1
-07.41.2
+1010
+9010
+9010
 
-9051
-ex0403.9091
-0404.9081
-0405.2011
-2019
-0405.1011
-1091
-0405.
-0405.
-0405.
-0405.
-ex 0406.
-ex
-0401.
-0402.
-
-0403.
-
-0404.
+0701.
 
 9010
-1011
-1091
-1011
-1091
-1011
-1091
+
+4 200
+
+0701.
+
 9010
-9051
-9059
-3010
-3020
-1000
-2120
-2920
-9110
-9120
-9910
-9920
-1020
+
+2 700
+
+0710.
+
+1010
+9021
+9021
+1011
+2011
 9031
-9039
-9061
-9069
-9072
-9079
-1000
+1012
+1013
+1092
+1093
+9028
+9051
+2021
+2022
+2092
+2093
+9921
+9951
 
-100
+4 000
 
-1100
-3000
-4000
-10
-2624
-[7]
-[8]
+0712.
+1105.
+2001.
+2004.
+
+2005.
+
+9 000
+
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+
+74
+75
+76
+
+valido dal 3 feb. 2009
+valido dal 7 mag. 2009
+valido dal 2 giu. 2009
 
 53
 
 916.01
 
-Numero del
-contingente
-doganale
-[1]
-
 Agricoltura
-
-Prodotto
-
-Voce di
-tariffa
-
-[1]
-
-[1]
-
-0406.
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
-9011
-9019
-9099
-1010
-1020
-1090
-2010
-2090
-3010
-3090
-4010
-4021
-4029
-4081
-4089
-9011
-9019
-9021
-9031
-9039
-9051
-9059
-9060
-9091
-9099
-
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-[2] Escluse le voci 0401.1090, 2090; 0402.2119, 2919; 0403.1010; 0403.1099, 9049, 9059,
-9099; 0404.9081; 0405.1019, 1099, 2091/2099, 9090.
-[3] In equivalenti latte: 23 360 tonnellate
-[4] Importazione sulla base di una chiave di ritiro.
-[5] in equivalenti latte: 1000 tonnellate
-[6] …
-[7] in equivalenti latte: 26 240 tonnellate
-[8] È possibile superare il quantitativo previsto dal contingente doganale
-
-54
-
-916.01
-
-Importazione di prodotti agricoli
 
 5. Disciplinamento del mercato: uova e prodotti di uova
 Numero del
@@ -6653,11 +6549,11 @@ Uova destinate al consumo
 Uova di trasformazione per
 l’industria alimentare
 Uova di trasformazione per
-l’industria alimentare per il 200874
+l’industria alimentare per il 200877
 Possono essere importate soltanto uova
 di pollame domestico tenuto conformemente alle esigenze dell’allegato 1
 tabella 9 dell’ordinanza del 23 aprile
-200875 sulla protezione degli animali.
+200878 sulla protezione degli animali.
 
 0407. 0010
 0407. 0010
@@ -6711,6 +6607,16 @@ Fiori recisi
 
 0603.
 
+[1] È possibile superare il quantitativo previsto dal contingente doganale
+
+77
+78
+
+54
+
+valido dal 1° dic. 2008
+RS 455.1
+
 Contingente
 doganale
 (tonnellate)
@@ -6722,19 +6628,9 @@ doganale
 1911
 1919
 
-[1] È possibile superare il quantitativo previsto dal contingente doganale
-
-74
-75
-
-valido dal 1° dic. 2008
-RS 455.1
-
-55
-
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
 7. Disciplinamento del mercato: patate, comprese patate
 da semina e prodotti a base di patate
@@ -6772,9 +6668,9 @@ Patate, comprese patate da semina
 14.2
 
 Aumento temporaneo del contingente
-doganale per il 200976
+doganale per il 200979
 Aumento temporaneo del contingente
-doganale per il 200977
+doganale per il 200980
 Prodotti a base di patate
 
 18 250
@@ -6846,13 +6742,11 @@ Ortaggi o legumi
 
 0702.
 
-76
-77
+79
+80
 
 valido dal 3 febbraio 2009
 valido dal 7 maggio 2009
-
-56
 
 Contingente
 doganale
@@ -6870,14 +6764,16 @@ doganale
 166.076
 [2]
 
-916.01
+55
 
-Importazione di prodotti agricoli
+916.01
 
 Numero del
 contingente
 doganale
 [1]
+
+Agricoltura
 
 Prodotto
 
@@ -6893,6 +6789,8 @@ di tariffa
 0704.
 
 0705.
+
+56
 
 Contingente
 doganale
@@ -6955,16 +6853,14 @@ doganale
 1911
 1920
 
-57
-
 916.01
+
+Importazione di prodotti agricoli
 
 Numero del
 contingente
 doganale
 [1]
-
-Agricoltura
 
 Prodotto
 
@@ -6980,8 +6876,6 @@ di tariffa
 0707.
 
 0708.
-
-58
 
 Contingente
 doganale
@@ -7044,14 +6938,16 @@ doganale
 1010
 1011
 
-916.01
+57
 
-Importazione di prodotti agricoli
+916.01
 
 Numero del
 contingente
 doganale
 [1]
+
+Agricoltura
 
 Prodotto
 
@@ -7121,11 +7017,11 @@ doganale
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
-59
+58
 
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
 9. Disciplinamento del mercato: ortaggi e legumi surgelati
 Numero del
@@ -7241,11 +7137,11 @@ doganale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 [3] Esclusi i prodotti destinati alla trasformazione industriale
 
-60
+59
 
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
 11. Disciplinamento del mercato: frutta per sidro e prodotti di frutta
 Numero del
@@ -7284,11 +7180,6 @@ Prodotti a base di frutta a granella
 contingente doganale autonomo
 
 ex
-
-Contingente
-doganale
-(tonnellate)
-[1]
 
 0808. 1011
 2011
@@ -7336,11 +7227,16 @@ ex
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
-61
+60
+
+Contingente
+doganale
+(tonnellate)
+[1]
 
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
 12. Disciplinamento del mercato: grano duro, cereali panificabili e
 cereali grezzi
@@ -7411,6 +7307,9 @@ doganale
 0031
 9021
 
+70.000.00
+[2]
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
@@ -7464,14 +7363,11 @@ doganale
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
-62
-
-70.000.00
-[2]
+61
 
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
 14. Preparazioni dei tipi utilizzati per l’alimentazione degli animali
 Numero del
@@ -7526,13 +7422,13 @@ Caseina
 
 [1] È possibile superare il quantitativo previsto dal contingente doganale.
 
-63
+62
 
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
-Allegato 4a78
+Allegato 4a81
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7591,9 +7487,7 @@ Voce di tariffa
 
 9110
 
-78
-
-64
+81
 
 Designazione della merce
 
@@ -7612,17 +7506,17 @@ e molluschi, anche macinati, per l’alimentazione di animali
 Introdotto dal n. III cpv. 3 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6225).
 
-Importazione di prodotti agricoli
+63
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
 
 0708.
 0709.
 0712.
-
-916.01
-
-Designazione della merce
 
 9911
 9919
@@ -7720,11 +7614,11 @@ Wilczek:
 3911
 3912
 
-65
+64
 
-916.01
+Designazione della merce
 
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
@@ -7763,7 +7657,7 @@ Voce di tariffa
 3220
 0813.
 
-66
+916.01
 
 Designazione della merce
 
@@ -7824,7 +7718,11 @@ Altre frutta a guscio, fresche o secche, anche sgusciate o decorticate:
 Frutta secche, diverse da quelle delle voci da 0801 a 0806; miscugli
 di frutta secche o di frutta a guscio di questo capitolo:
 
-Importazione di prodotti agricoli
+65
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
 
@@ -7869,10 +7767,10 @@ Voce di tariffa
 
 1004.
 
+66
+
 0010
 0020
-
-916.01
 
 Designazione della merce
 
@@ -7932,11 +7830,7 @@ Avena:
 – per fabbricare malto per birra o birra
 – altra:
 
-67
-
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
@@ -7983,7 +7877,7 @@ Voce di tariffa
 9033
 9034
 
-68
+916.01
 
 Designazione della merce
 
@@ -8044,7 +7938,11 @@ Grano saraceno, miglio e scagliola; altri cereali
 – – – per l’alimentazione di animali
 – – – per usi tecnici
 
-Importazione di prodotti agricoli
+67
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
 
@@ -8082,7 +7980,7 @@ Voce di tariffa
 2021
 2022
 
-916.01
+68
 
 Designazione della merce
 
@@ -8142,11 +8040,7 @@ Semole, semolini e agglomerati in forma di pellets, di cereali:
 – – – per fabbricare malto per birra o birra
 – – – per l’alimentazione di animali
 
-69
-
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
@@ -8184,7 +8078,7 @@ Voce di tariffa
 3091
 3093
 
-70
+916.01
 
 Designazione della merce
 
@@ -8243,7 +8137,11 @@ schiacciati, in fiocchi o macinati:
 – – – – per fabbricare malto per birra o birra
 – – – – per l’alimentazione di animali
 
-Importazione di prodotti agricoli
+69
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
 
@@ -8279,7 +8177,7 @@ Voce di tariffa
 2010
 2020
 
-916.01
+70
 
 Designazione della merce
 
@@ -8339,11 +8237,7 @@ Amidi e fecole; inulina:
 – – per fabbricare la birra
 – – per l’alimentazione di animali
 
-71
-
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
@@ -8388,7 +8282,7 @@ Voce di tariffa
 0026
 0027
 
-72
+916.01
 
 Designazione della merce
 
@@ -8446,7 +8340,11 @@ Semi di lino, anche frantumati:
 – – – mediante estrazione
 – – – mediante pressatura
 
-Importazione di prodotti agricoli
+71
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
 
@@ -8482,8 +8380,9 @@ Voce di tariffa
 0024
 0026
 0027
+0040
 
-916.01
+72
 
 Designazione della merce
 
@@ -8542,16 +8441,12 @@ Semi di girasole, anche frantumati:
 – – – – mediante estrazione
 – – – – mediante pressatura
 – sgusciati:
+– – per l’alimentazione di animali, esclusi quelli per produrre olio
 
-73
-
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
-0040
 0041
 0053
 0054
@@ -8585,12 +8480,12 @@ Voce di tariffa
 9921
 9922
 9923
+9924
 
-74
+916.01
 
 Designazione della merce
 
-– – per l’alimentazione di animali, esclusi quelli per produrre olio
 – – per produrre olio:
 – – – per l’alimentazione di animali
 – – – per produrre olio commestibile:
@@ -8647,12 +8542,16 @@ Altri semi e frutti oleosi, anche frantumati:
 – – – – per l’alimentazione di animali
 – – – – per produrre olio commestibile:
 – – – – – mediante estrazione
+– – – – – mediante pressatura
 
-Importazione di prodotti agricoli
+73
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
 
-9924
 9925
 9926
 9931
@@ -8699,12 +8598,12 @@ ex
 1010
 
 2911
+2912
 
-916.01
+74
 
 Designazione della merce
 
-– – – – – mediante pressatura
 – – – – altri:
 – – – – – mediante estrazione
 – – – – – mediante pressatura
@@ -8760,16 +8659,12 @@ Semi, frutti e spore da semina:
 – – altri:
 – – – di vecce e di lupino:
 – – – – per l’alimentazione di animali
+– – – – per usi tecnici
+– altri:
 
-75
-
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
-
-2912
 
 9911
 9912
@@ -8800,12 +8695,12 @@ Voce di tariffa
 0022
 0023
 
-76
+1502.
+
+916.01
 
 Designazione della merce
 
-– – – – per usi tecnici
-– altri:
 – – altri:
 – – – semi di tamarindo:
 – – – – per l’alimentazione di animali
@@ -8858,46 +8753,18 @@ delle voci 0209 o 1503:
 – – – greggi
 – – – altri
 
-Importazione di prodotti agricoli
+Grassi di animali della specie bovina, ovina o caprina, diversi da quelli
 
-Voce di tariffa
-
-1502.
-0011
-0012
-0019
-1503.
-0010
-1504.
-
-1091
-2010
-3010
-1505.
-0011
-0091
-1506.
-0011
-0012
-0019
-1507.
-1010
-
-9011
-9091
-1508.
-1010
-
-9011
-9091
-1509.
-1010
+75
 
 916.01
 
-Designazione della merce
+Agricoltura
 
-Grassi di animali della specie bovina, ovina o caprina, diversi da quelli
+Voce di tariffa
+
+1010
+
 della voce 1503:
 – per l’alimentazione di animali:
 – – non fusi né altrimenti estratti
@@ -8950,15 +8817,48 @@ Olio d’oliva e sue frazioni, anche raffinati, ma non modificati chimicamente:
 – vergini:
 – – per l’alimentazione di animali
 
-77
+9010
 
-916.01
+– altri:
+– – per l’alimentazione di animali
 
-Agricoltura
+0011
+0012
+0019
+1503.
+0010
+1504.
+
+1091
+2010
+3010
+1505.
+0011
+0091
+1506.
+0011
+0012
+0019
+1507.
+1010
+
+9011
+9091
+1508.
+1010
+
+9011
+9091
+1509.
+
+76
+
+Designazione della merce
+
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
-9010
 1510.
 0010
 1511.
@@ -8985,12 +8885,12 @@ Voce di tariffa
 2911
 2991
 
-78
+1514.
+
+916.01
 
 Designazione della merce
 
-– altri:
-– – per l’alimentazione di animali
 Altri oli e loro frazioni, ottenuti esclusivamente dalle olive, anche raffinati,
 ma non modificati chimicamente e miscele di tali oli o frazioni con gli oli o
 le frazioni della voce 1509:
@@ -9042,11 +8942,15 @@ di palmisti o di babassù:
 – – – altri:
 – – – – per l’alimentazione di animali
 
-Importazione di prodotti agricoli
+Oli di ravizzone, di colza o di senape, e loro frazioni, anche raffinati,
+
+77
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
-
-1514.
 
 1110
 1910
@@ -9073,12 +8977,12 @@ Voce di tariffa
 
 1010
 9010
+1518.
 
-916.01
+78
 
 Designazione della merce
 
-Oli di ravizzone, di colza o di senape, e loro frazioni, anche raffinati,
 ma non modificati chimicamente:
 – olio di ravizzone o di colza, a basso tenore di acido erucico
 – – oli greggi:
@@ -9132,16 +9036,11 @@ grassi e dagli oli alimentari e loro frazioni della voce 1516:
 – – per l’alimentazione di animali
 – altra:
 – – per l’alimentazione di animali
+Grassi e oli animali e vegetali e loro frazioni cotti, ossidati, disidratati,
 
-79
-
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
-
-1518.
 
 0011
 0081
@@ -9166,12 +9065,12 @@ Voce di tariffa
 1905.
 
 9021
+2102.
 
-80
+916.01
 
 Designazione della merce
 
-Grassi e oli animali e vegetali e loro frazioni cotti, ossidati, disidratati,
 solforati, soffiati, standolizzati o altrimenti modificati chimicamente,
 esclusi quelli della voce 1516; miscugli o preparazioni non alimentari di
 grassi o di oli animali o vegetali o di frazioni di differenti grassi o oli di
@@ -9226,12 +9125,15 @@ di formaggio o di frutta:
 – – – non condizionati per la vendita al dettaglio:
 – – – – grattatura di pane:
 – – – – – per l’alimentazione di animali
+Lieviti (vivi o morti); altri microrganismi monocellulari morti (esclusi i
 
-Importazione di prodotti agricoli
+79
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
-
-2102.
 
 1091
 2011
@@ -9261,11 +9163,12 @@ Voce di tariffa
 2010
 3010
 
-916.01
+2304.
+
+80
 
 Designazione della merce
 
-Lieviti (vivi o morti); altri microrganismi monocellulari morti (esclusi i
 vaccini della voce 3002):
 – lieviti vivi:
 – – diversi dal lievito pressato (lievito da panetteria):
@@ -9318,15 +9221,12 @@ della fabbricazione dello zucchero:
 – avanzi della fabbricazione della birra e della distillazione degli alcol:
 – – per l’alimentazione di animali
 
-81
+Pannelli e altri residui solidi macinati o agglomerati in forma di pellets
 
-916.01
-
-Agricoltura
+Importazione di prodotti agricoli
 
 Voce di tariffa
 
-2304.
 0010
 2305.
 0010
@@ -9357,11 +9257,12 @@ Voce di tariffa
 9082
 9089
 
-82
+3505.
+
+916.01
 
 Designazione della merce
 
-Pannelli e altri residui solidi macinati o agglomerati in forma di pellets
 dell’estrazione dell’olio di soia:
 – per l’alimentazione di animali
 Pannelli e altri residui solidi macinati o agglomerati in forma di pellets
@@ -9415,11 +9316,15 @@ nonché per conigli e volatili da cortile:
 di oligoelementi, vitamine o agenti medicinali attivi
 – – – – – altri
 
-Importazione di prodotti agricoli
+Destrina e altri amidi e fecole modificati (ad es. amidi e fecole pregelati-
+
+81
+
+916.01
+
+Agricoltura
 
 Voce di tariffa
-
-3505.
 
 1010
 2010
@@ -9431,11 +9336,11 @@ Voce di tariffa
 1210
 1910
 
-916.01
+82
 
 Designazione della merce
 
-Destrina e altri amidi e fecole modificati (ad es. amidi e fecole pregelatinizzati o esterificati); colle a base di amidi o di fecole, di destrina o di altri
+nizzati o esterificati); colle a base di amidi o di fecole, di destrina o di altri
 amidi e fecole modificati:
 – destrina e altri amidi e fecole modificati:
 – – per l’alimentazione di animali
@@ -9455,13 +9360,11 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 – – altri (esclusi gli acidi grassi del tallolio):
 – – – per l’alimentazione di animali
 
-83
-
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
-Allegato 4b79
+Allegato 4b82
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9480,17 +9383,18 @@ del contingente
 1° luglio – 31 dicembre
 1° ottobre – 31 dicembre
 
-79
-
-84
+82
 
 Introdotto dal n. III cpv. 3 dell’O del 14 nov. 2007 (RU 2007 6225). Nuovo testo giusta il
 n. I dell’O dell’UFAG del 19 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 157).
 
-Importazione di prodotti agricoli
+83
 
 916.01
-Allegato 580
+
+Agricoltura
+
+Allegato 583
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9524,7 +9428,9 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-80
+83
+
+84
 
 Quantitativo
 massimo
@@ -9553,13 +9459,11 @@ illimitato
 Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6225).
 
-85
-
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
-Allegato 681
+Allegato 684
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9595,9 +9499,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-81
-
-86
+84
 
 complessivamente 3,5 kg
 comples- 1,0 kg
@@ -9617,11 +9519,13 @@ complessivamente 20,0 l
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
+85
+
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
-Allegato 782
+Allegato 785
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9639,7 +9543,9 @@ f.
 g.
 h.
 
-82
+85
+
+86
 
 Tassa per lotto di
 merci soggetto a
@@ -9658,6 +9564,9 @@ sperma della specie bovina, come pure insaccati e prodotti simili,
 compresi carne secca, conserve di carne ecc.
 Vino bianco e rosso, vini dolci e succo d’uva
 
+Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6225).
+
 5.–
 5.–
 5.–
@@ -9667,16 +9576,11 @@ Vino bianco e rosso, vini dolci e succo d’uva
 5.–
 3.–
 
-Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6225).
-
-87
-
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
-Allegato 883
+Allegato 886
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9701,9 +9605,7 @@ Voce di tariffa
 1517. 9062
 1517. 9067
 
-83
-
-88
+86
 
 Designazione delle merci
 
@@ -9756,3 +9658,11 @@ grasse del latte:
 
 Introdotto dal n. II cpv. 3 dell’O del 23 giu. 2004 (RU 2004 3055). Nuovo testo giusta il
 n. IV cpv. 2 dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3559).
+
+87
+
+916.01
+
+88
+
+Agricoltura
