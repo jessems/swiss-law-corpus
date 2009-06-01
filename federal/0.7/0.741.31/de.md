@@ -4,8 +4,8 @@ sr: "0.741.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253"
 title: "Übereinkommen vom 4. Mai 1971 über das auf Strassenverkehrsunfälle anzuwendende Recht"
 lang: "de"
-version: "2003-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253/20031023/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2253_2253_2253-20031023-de-pdf-a.pdf"
+version: "2009-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253/20090602/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2253_2253_2253-20090602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1986
 In Kraft getreten für die Schweiz am 2. Januar 1987
 
-(Stand am 27. Januar 2004)
+(Stand am 2. Juni 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, gemeinsame Bestimmungen über das auf die ausservertragliche
@@ -54,7 +54,8 @@ auf die Haftung für Dritte, ausgenommen die Haftung des Fahrzeugeigentümers od
 
 AS 1986 2253; BBl 1984 III 915
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1986 2252
 
@@ -207,15 +208,16 @@ alle oder nur auf eines oder mehrere seiner Rechtssysteme erstreckt; er kann die
 Erklärung jederzeit durch eine neue Erklärung ändern.
 Diese Erklärungen werden dem Ministerium für Auswärtige Angelegenheiten der
 Niederlande notifiziert, sie haben anzugeben, auf welche Rechtssysteme das Übereinkommen anzuwenden ist.
-Art. 15
-Dieses Übereinkommen hat keinen Vorrang gegenüber anderen Übereinkommen,
-deren Vertragsparteien die Vertragsstaaten sind oder werden und die auf besonderen
+
 4
 
 Auf Strassenverkehrsunfälle anzuwendendes Recht
 
 0.741.31
 
+Art. 15
+Dieses Übereinkommen hat keinen Vorrang gegenüber anderen Übereinkommen,
+deren Vertragsparteien die Vertragsstaaten sind oder werden und die auf besonderen
 Gebieten die ausservertragliche zivilrechtliche Haftung aus einem Strassenverkehrsunfall regeln.
 Art. 16
 Dieses Übereinkommen liegt für die auf der Elften Tagung der Haager Konferenz
@@ -245,8 +247,6 @@ Annahmeerklärung in Kraft.
 Art. 19
 Jeder Staat kann bei der Unterzeichnung, der Ratifizierung oder dem Beitritt erklären, dass dieses Übereinkommen sich auf alle Hoheitsgebiete, deren internationale
 Beziehungen er wahrnimmt, oder auf eines oder mehrere dieser Hoheitsgebiete
-erstreckt. Diese Erklärung wird wirksam, sobald das Übereinkommen für diesen
-Staat in Kraft tritt.
 
 5
 
@@ -254,6 +254,8 @@ Staat in Kraft tritt.
 
 Strassenverkehr
 
+erstreckt. Diese Erklärung wird wirksam, sobald das Übereinkommen für diesen
+Staat in Kraft tritt.
 Später wird jede derartige Erstreckung dem Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert.
 Das Übereinkommen tritt für die Hoheitsgebiete, auf die es erstreckt wird, am sechzigsten Tag nach der in Absatz 1 bezeichneten Notifizierung in Kraft.
 Art. 20
@@ -269,6 +271,9 @@ Art. 21
 Das Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert den in
 Artikel 16 bezeichneten Staaten und den Staaten, die nach Artikel 18 beigetreten
 sind,
+
+6
+
 a)
 
 jede Unterzeichnung und Ratifikation nach Artikel 16;
@@ -291,6 +296,10 @@ e)
 
 jede Kündigung nach Artikel 20 Absatz 3.
 
+Auf Strassenverkehrsunfälle anzuwendendes Recht
+
+0.741.31
+
 Zu Urkund dessen haben die hiezu gehörig Bevollmächtigten dieses Übereinkommen unterzeichnet.
 Geschehen in Den Haag am 4. Mai 1971 in französischer und englischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
@@ -299,18 +308,20 @@ Tagung der Haager Konferenz für Internationales Privatrecht vertretenen Staat a
 diplomatischem Wege eine beglaubigte Abschrift übermittelt wird.
 (Es folgen die Unterschriften)
 
-6
+7
 
 0.741.31
 
-Auf Strassenverkehrsunfälle anzuwendendes Recht
+Strassenverkehr
 
-Geltungsbereich des Übereinkommens am 23. Oktober 2003
+Geltungsbereich des Übereinkommens am 2. Juni 20093
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Belarusa b
 Belgien
@@ -318,108 +329,111 @@ Bosnien und Herzegowina
 Frankreich
 Kroatien
 Lettlanda b
+Litauena b
 Luxemburg
 Mazedonien
+Montenegro
 Niederlande
 Aruba
 Niederländische Antillen
 Österreich
+Polena b
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 
 16. April
-4. April
-1. Oktober
-7. Februar
-23. April
-16. August
-14. Oktober
-23. September
-31. Oktober
-29. Januar
-31. Oktober
-12. März
-3. November
-26. April
-26. April
-8. Juni
-22. September
-28. Januar
-
-In-Kraft-Treten
-
 1999 B
+4. April
 1975
+1. Oktober
 1993 N
+7. Februar
 1972
+23. April
 1993 N
+16. August
 2000 B
+23. Januar
+2002 B
+14. Oktober
 1980
-1993 N
+23. September 1993 N
+1. März
+2007 N
+31. Oktober
 1978
+29. Januar
 1986
+31. Oktober
 1978
+12. März
 1975
-1986
+29. März
+2002
+3. November 1986
+26. April
 2001 N
+26. April
 1993 N
+8. Juni
 1992 N
-1987
+22. September 1987
+28. Januar
 1993 N
 
 18. Mai
+2001
 3. Juni
+1975
 6. März
-3. Juni
-8. Oktober
-18. Mai
-13. Dezember
-8. September
-30. Dezember
-1. Januar
-30. Dezember
-3. Juni
-2. Januar
-16. Dezember
-1. Januar
-25. Juni
-21. November
-1. Januar
-
-2001
-1975
 1992
+3. Juni
 1975
+8. Oktober
 1991
+18. Mai
 2001
-1980
-1991
-1978
+29. März
+2008
+13. Dezember 1980
+8. September 1991
+3. Juni
+2006
+30. Dezember 1978
+1. Januar
 1986
-1978
+30. Dezember 1978
+3. Juni
 1975
+29. März
+2008
+2. Januar
 1987
-1975
+16. Dezember 1975
+1. Januar
 1993
+25. Juni
 1991
-1987
+21. November 1987
+1. Januar
 1993
 
 a
 
-In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden
-Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
-b Datum des In-Kraft-Tretens zwischen der Schweiz und diesem Staat. Für weiter Auskünfte
-s. http://www.hcch.net.Geltungsbereich des Übereinkommens am 1. April 1993
+b
 
-7
-
-0.741.31
+3
 
 8
 
-Strassenverkehr
+In Anwendung von Artikel 18 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
+Weitere Auskunfte können auf der Internetseite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php
+Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
