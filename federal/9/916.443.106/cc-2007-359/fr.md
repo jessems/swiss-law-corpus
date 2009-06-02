@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090501-fr-pdf-a.pdf"
+version: "2009-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er mai 2009)
+du 16 mai 2007 (Etat le 3 juin 2009)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -257,7 +257,8 @@ des O de l’OVF du 4 juin 2008 (RO 2008 2639), du 30 juin 2008 (RO 2008 3171),
 du 6 août 2008 (RO 2008 3849), du 26 août 2008 (RO 2008 4039), du 3 oct. 2008
 (RO 2008 4661), du 21 oct. 2008 (RO 2008 4795), du 13 janv. 2009 (RO 2009 161), du
 23 fév. 2009 (RO 2009 875), du 6 mars 2009 (RO 2009 1031), du 31 mars 2009
-(RO 2009 1279) et du 17 avril 2009, en vigueur depuis le 20 avril 2009 (RO 2009 1615).
+(RO 2009 1279), du 17 avril 2009 (RO 2009 1615) et du 26 mai 2009, en vigueur depuis
+le 3 juin 2009 (RO 2009 2521).
 
 Ordonnance sur les contrôles OITE
 
@@ -308,12 +309,13 @@ produits de volailles peuvent être importés dans la
 Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire
 (JO L 226 du 23.8.2008, p. 1)
-modifié en dernier lieu par le règlement (CE) no 1291/2008 de
-la Commission du 18 décembre 2008 concernant l’approbation
-de programmes de contrôle des salmonelles dans certains pays
-tiers conformément au règlement (CE) no 2160/2003 du Parlement européen et du Conseil, établissant une liste de programmes de surveillance de l’influenza aviaire dans certains pays
-tiers et modifiant l’annexe I du règlement (CE) no 798/2008
-(JO L 340 du 19.12.2008, p. 22)
+modifié en dernier lieu par le règlement (CE) no 411/2009 de la
+Commission du 18 mai 2009 modifiant le règlement (CE)
+no 798/2008 de la Commission établissant une liste des pays
+tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de volailles peuvent être
+importés dans la Communauté et transiter par celle-ci ainsi que
+les règles en matière de certification vétérinaire
+(JO L 124 du 20.5.2009, p. 3)
 Décision 2004/432/CE de la Commission du 29 avril 2004
 concernant l’approbation des plans de surveillance des résidus
 présentés par les pays tiers conformément à la directive
@@ -1219,14 +1221,18 @@ produits de volailles peuvent être importés dans la
 Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire
 (JO L 226 du 23.8.2008, p. 1)
-modifié en dernier lieu par le règlement (CE) no 1291/2008 de
-la Commission du 18 décembre 2008 concernant l’approbation
-de programmes de contrôle des salmonelles dans certains pays
-tiers conformément au règlement (CE) no 2160/2003 du
-Parlement européen et du Conseil, établissant une liste de
-programmes de surveillance de l’influenza aviaire dans certains pays tiers et modifiant l’annexe I du règlement
-(CE) no 798/2008
-(JO L 340 du 19.12.2008, p. 22)
+modifié en dernier lieu par le règlement (CE) no 411/2009 de
+la Commission du 18 mai 2009 modifiant le règlement (CE)
+no 798/2008 de la Commission établissant une liste des pays
+tiers, territoires, zones ou compartiments en provenance
+desquels les volailles et les produits de volailles peuvent être
+importés dans la Communauté et transiter par celle-ci ainsi que
+les règles en matière de certification vétérinaire
+(JO L 124 du 20.5.2009, p. 3)
+Décision 2004/432/CE de la Commission du 29 avril 2004
+concernant l’approbation des plans de surveillance des résidus
+présentés par les pays tiers conformément à la directive
+96/23/CE du Conseil
 
 Ordonnance sur les contrôles OITE
 
@@ -1236,10 +1242,6 @@ Catégorie
 
 Texte législatif communautaire
 
-Décision 2004/432/CE de la Commission du 29 avril 2004
-concernant l’approbation des plans de surveillance des résidus
-présentés par les pays tiers conformément à la directive
-96/23/CE du Conseil
 (JO L 154 du 30.4.2004, p. 43)
 modifiée en dernier lieu par la décision 2008/772/CE de la
 Commission du 1er octobre 2008 modifiant la décision
@@ -1290,23 +1292,23 @@ Décision 2002/613/CE de la Commission du 19 juillet 2002
 établissant les conditions d’importation de sperme d’animaux
 domestiques de l’espèce porcine
 (JO L 196 du 25.7.2002, p. 45)
-
-19
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 modifiée en dernier lieu par la décision 2008/856/CE de la
 Commission du 6 novembre 2008 modifiant la décision
 2002/613/CE en ce qui concerne les centres agréés de collecte
 de sperme d’animaux de l’espèce porcine du Canada et des
 États-Unis
 (JO L 302 du 13.11.2008, p. 26)
+
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 16. sperme d’animaux de
 l’espèce équine
 
