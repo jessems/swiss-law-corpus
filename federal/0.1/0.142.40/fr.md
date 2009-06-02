@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2006-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20060918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20060918-fr-pdf-a.pdf"
+version: "2009-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20090603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20090603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 7 novembre 2006)
+(Etat le 3 juin 2009)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -46,10 +46,6 @@ Définition du terme «apatride»
 
 1. Aux fins de la présente Convention, le terme «apatride» désigne une personne
 qu’aucun Etat ne considère comme son ressortissant par application de sa législation.
-2. Cette Convention ne sera pas applicable:
-i)
-
-Aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre
 
 RO 1972 2374; FF 1971 II 425
 1
@@ -65,8 +61,13 @@ RS 0.142.30
 
 Apatrides
 
+2. Cette Convention ne sera pas applicable:
+i)
+
+Aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre
 que le Haut-Commissaire des Nations Unies pour les réfugiés, tant qu’elles
 bénéficieront de ladite protection ou de ladite assistance;
+
 ii)
 
 Aux personnes considérées par les autorités compétentes du pays dans lequel
@@ -109,9 +110,6 @@ L’expression «dans les mêmes circonstances»
 
 Aux fins de cette Convention, les termes «dans les mêmes circonstances» impliquent
 que toutes les conditions (et notamment celles qui ont trait à la durée et aux conditions de séjour ou de résidence) que l’intéressé devrait remplir pour pouvoir exercer
-le droit en question, s’il n’était pas un apatride, doivent être remplies par lui, à
-l’exception des conditions qui, en raison de leur nature, ne peuvent pas être remplies
-par un apatride.
 
 2
 
@@ -119,6 +117,9 @@ par un apatride.
 
 Statut
 
+le droit en question, s’il n’était pas un apatride, doivent être remplies par lui, à
+l’exception des conditions qui, en raison de leur nature, ne peuvent pas être remplies
+par un apatride.
 Art. 7
 
 Dispense de réciprocité
@@ -157,22 +158,22 @@ Aucune des dispositions de la présente Convention n’a pour effet d’empêche
 Etat contractant, en temps de guerre ou dans d’autres circonstances graves et exceptionnelles, de prendre provisoirement à l’égard d’une personne déterminée les mesures que cet Etat estime indispensables à la sécurité nationale, en attendant qu’il soit
 établi par ledit Etat contractant que cette personne est effectivement un apatride et
 que le maintien desdites mesures est nécessaire à son égard dans l’intérêt de la sécurité nationale.
+
+3
+
+0.142.40
 Art. 10
+
+Apatrides
 
 Continuité de résidence
 
 1. Lorsqu’un apatride a été déporté au cours de la deuxième guerre mondiale et
 transporté sur le territoire de l’un des Etats contractants et y réside, la durée de ce
 séjour forcé comptera comme résidence régulière sur ce territoire.
-
-3
-
-0.142.40
-
-Apatrides
-
 2. Lorsqu’un apatride a été déporté du territoire d’un Etat contractant au cours de la
-deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
+deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette
+Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
 déportation seront considérées, à toutes les fins pour lesquelles une résidence ininterrompue est nécessaire, comme ne constituant qu’une seule période ininterrompue.
 Art. 11
 
@@ -210,15 +211,14 @@ Propriété intellectuelle et industrielle
 En matière de protection de la propriété industrielle, notamment d’inventions, dessins, modèles, marques de fabrique, nom commercial, et en matière de protection de
 la propriété littéraire, artistique et scientifique, tout apatride bénéficiera dans le pays
 où il a sa résidence habituelle de la protection qui est accordée aux nationaux dudit
-pays. Dans le territoire de l’un quelconque des autres Etats contractants, il bénéficiera de la protection qui est accordée dans ledit territoire aux nationaux du pays
-dans lequel il a sa résidence habituelle.
-
 4
 
 0.142.40
 
 Statut
 
+pays. Dans le territoire de l’un quelconque des autres Etats contractants, il bénéficiera de la protection qui est accordée dans ledit territoire aux nationaux du pays
+dans lequel il a sa résidence habituelle.
 Art. 15
 
 Droit d’association
@@ -261,7 +261,6 @@ Les Etats contractants accorderont aux apatrides se trouvant régulièrement sur
 territoire un traitement aussi favorable que possible et, de toute façon, un traitement
 qui ne soit pas moins favorable que celui qui est accordé, dans les mêmes circonstances, aux étrangers en général, en ce qui concerne l’exercice d’une profession non
 salariée dans l’agriculture, l’industrie, l’artisanat et le commerce, ainsi que la création de sociétés commerciales et industrielles.
-
 5
 
 0.142.40
@@ -363,9 +362,10 @@ Art. 25
 
 Aide administrative
 
-1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants sur
-le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par leurs
-propres autorités.
+1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le
+concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants
+sur le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par
+leurs propres autorités.
 
 7
 
@@ -580,8 +580,10 @@ Dénonciation
 2. La dénonciation prendra effet pour l’Etat intéressé un an après la date à laquelle
 elle aura été reçue par le Secrétaire général des Nations Unies.
 3. Tout Etat qui a fait une déclaration ou une notification conformément à l’art. 36
-pourra notifier ultérieurement au Secrétaire général des Nations Unies que la Convention cessera de s’appliquer à tout territoire désigné dans la notification. La Convention cessera alors de s’appliquer au territoire en question un an après la date à
-laquelle le Secrétaire général aura reçu cette notification.
+pourra notifier ultérieurement au Secrétaire général des Nations Unies que la
+Convention cessera de s’appliquer à tout territoire désigné dans la notification. La
+Convention cessera alors de s’appliquer au territoire en question un an après la date
+à laquelle le Secrétaire général aura reçu cette notification.
 
 11
 
@@ -814,35 +816,19 @@ Lieu et date de naissance
 
 Sexe
 
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
-..............................
-
-...............................
-
-..............................
-
-...............................
-
-..............................
-
-...............................
-
-..............................
-
-...............................
-
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
@@ -910,6 +896,7 @@ qui proroge la validité du titre:
 
 Prorogation de validité
 Taxe perçue: ......................................
+Fait à: ..................................................
 
 du
 
@@ -918,8 +905,6 @@ du
 au
 
 ........................................................
-
-Fait à: ..................................................
 
 le
 
@@ -998,7 +983,7 @@ Reproduire dans chaque visa le nom du titulaire.
 
 Apatrides
 
-Champ d’application le 18 septembre 20065
+Champ d’application 3 juin 20095
 Etats parties
 
 Ratification
@@ -1013,6 +998,7 @@ Antigua-et-Barbuda*
 Argentine*
 Arménie
 Australie
+Autriche*
 Azerbaïdjan
 Barbade*
 Belgique
@@ -1043,8 +1029,6 @@ Kiribati*
 Lesotho*
 Lettonie*
 Libéria
-Libye
-Lituanie
 
 23 juin
 15 juillet
@@ -1053,6 +1037,7 @@ Lituanie
 1er juin
 18 mai
 13 décembre
+8 février
 16 août
 6 mars
 27 mai
@@ -1069,6 +1054,7 @@ Lituanie
 1972 A
 1994 A
 1973 A
+2008 A
 1996 A
 1972
 1960
@@ -1085,6 +1071,7 @@ Lituanie
 30 août
 16 août
 13 mars
+8 mai
 14 novembre
 30 novembre
 25 août
@@ -1101,6 +1088,7 @@ Lituanie
 1972
 1994
 1974
+2008
 1996
 1960
 1960
@@ -1131,8 +1119,6 @@ Lituanie
 4 novembre
 5 novembre
 11 septembre
-16 mai
-7 février
 
 1997
 1962 A
@@ -1155,8 +1141,6 @@ Lituanie
 1974
 1999 A
 1964 A
-1989 A
-2000 A
 
 1er juillet
 20 novembre
@@ -1179,8 +1163,6 @@ Lituanie
 4 octobre
 3 février
 10 décembre
-14 août
-7 mai
 
 1997
 1962
@@ -1203,8 +1185,6 @@ Lituanie
 1966
 2000
 1964
-1989
-2000
 
 5
 
@@ -1213,7 +1193,7 @@ Lituanie
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.142.40
 
@@ -1226,66 +1206,81 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Libye
+Lituanie
 Luxembourg
-27 juin
 Macédoine
-18 janvier
 Mexique*
-7 juin
+Monténégro
 Norvège
-19 novembre
 Ouganda
-15 avril
 Pays-Bas*
-12 avril
 République tchèque*
-19 juillet
 Roumanie*
-27 janvier
 Royaume-Uni
-16 avril
-Saint-Vincent-et-les Grenadines* 27 avril
+Rwanda
+Saint-Vincent-et-les Grenadines*
 Sénégal
-21 septembre
 Serbie
-12 mars
 Slovaquie*
-3 avril
 Slovénie
-6 juillet
 Suède*
-2 avril
 Suisse
-3 juillet
 Swaziland
-16 novembre
 Tchad
-12 août
 Trinité-et-Tobago
-11 avril
 Tunisie
-29 juillet
 Uruguay
-2 avril
 Zambie*
-1er novembre
 Zimbabwe
+
+16 mai
+7 février
+27 juin
+18 janvier
+7 juin
+23 octobre
+19 novembre
+15 avril
+12 avril
+19 juillet
+27 janvier
+16 avril
+4 octobre
+27 avril
+21 septembre
+12 mars
+3 avril
+6 juillet
+2 avril
+3 juillet
+16 novembre
+12 août
+11 avril
+29 juillet
+2 avril
+1er novembre
 1er décembre
+
 *
 
 a
 
 Entrée en vigueur
 
+1989 A
+2000 A
 1960
 1994 S
 2000 A
+2006 S
 1956
 1965 A
 1962
 2004 A
 2006 A
 1959
+2006 A
 1999 S
 2005 A
 2001 S
@@ -1301,15 +1296,19 @@ Entrée en vigueur
 1974
 1998 S
 
+14 août
+7 mai
 25 septembre
-17 septembre
+17 novembre
 5 septembre
+3 juin
 17 février
 14 juillet
 11 juillet
 17 octobre
 27 avril
 15 juillet
+2 janvier
 27 octobre
 20 décembre
 27 avril
@@ -1325,15 +1324,19 @@ Entrée en vigueur
 24 octobre
 18 avril
 
+1989
+2000
 1960
 1991
 2000
+2006
 1957
 1965
 1962
 2004
 2006
 1959
+2007
 1979
 2005
 1992
@@ -1352,7 +1355,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 19 mars 1963 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
