@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2006-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20060918/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20060918-de-pdf-a.pdf"
+version: "2009-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20090603/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20090603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 7. November 2006)
+(Stand am 3. Juni 2009)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -810,35 +810,19 @@ Geburtsort und -datum
 
 Geschlecht
 
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
-..............................
-
-...............................
-
-..............................
-
-...............................
-
-..............................
-
-...............................
-
-..............................
-
-...............................
-
-..............................
+.............................. ............................... ..............................
 
 ...............................
 
@@ -948,7 +932,7 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 Rechtsstellung
 
-Geltungsbereich am 18. September 20066
+Geltungsbereich am 3. Juni 20096
 Vertragsstaaten
 
 Ratifikation
@@ -970,7 +954,7 @@ Bosnien und Herzegowina
 Botsuana*
 Brasilien
 China
-Hongkong* a
+Hongkonga
 Costa Rica
 Dänemark*
 Deutschland*
@@ -1128,7 +1112,7 @@ Mazedonien
 14. August
 7. Mai
 25. September
-17. September
+17. November
 
 1997
 1978
@@ -1157,10 +1141,10 @@ Mazedonien
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 23
 
@@ -1175,8 +1159,11 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Mexiko*
+Montenegro
 Niederlande*
 Norwegen
+Österreich*
+Ruanda
 Rumänien*
 Sambia*
 Schweden*
@@ -1200,8 +1187,11 @@ Uruguay
 Vereinigtes Königreich*
 
 7. Juni
+23. Oktober
 12. April
 19. November
+8. Februar
+4. Oktober
 27. Januar
 1. November
 2. April
@@ -1214,8 +1204,11 @@ Vereinigtes Königreich*
 12. Mai
 
 2000 B
+2006 N
 1962
 1956
+2008 B
+2006 B
 2006 B
 1974
 1965
@@ -1228,8 +1221,11 @@ Vereinigtes Königreich*
 1997 B
 
 5. September
+3. Juni
 11. Juli
 17. Februar
+8. Mai
+2. Januar
 27. April
 24. Oktober
 1. Juli
@@ -1242,8 +1238,11 @@ Vereinigtes Königreich*
 10. August
 
 2000
+2006
 1962
 1957
+2008
+2007
 2006
 1964
 1965
@@ -1305,12 +1304,12 @@ a
 
 24
 
-In-Kraft-Treten
+Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.

@@ -4,13 +4,14 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2006-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20060918/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20060918-it-pdf-a.pdf"
+version: "2009-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20090603/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20090603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.142.40
 Traduzione dai testi originali francese e inglese 1
+
+0.142.40
 
 Convenzione sullo statuto degli apolidi
 Conchiusa a Nuova York il 28 settembre 1954
@@ -18,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 7 novembre 2006)
+(Stato 3 giugno 2009)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -42,6 +43,11 @@ Definizione del termine «apolide»
 
 1. Ai fini della presente Convenzione, il termine «apolide» indica una persona che
 nessuno Stato considera come suo cittadino nell’applicazione della sua legislazione.
+2. Questa Convenzione non sarà applicabile:
+i)
+
+alle persone che beneficiano attualmente di una protezione o di un’assistenza
+da parte di un organismo o di un’istituzione delle Nazioni Unite che non sia
 
 RU 1972 2150; FF 1971 II 181
 1
@@ -60,13 +66,7 @@ RS 0.142.30
 
 Apolidi
 
-2. Questa Convenzione non sarà applicabile:
-i)
-
-alle persone che beneficiano attualmente di una protezione o di un’assistenza
-da parte di un organismo o di un’istituzione delle Nazioni Unite che non sia
 l’Alto Commissariato delle Nazioni Unite per i rifugiati, fin tanto che beneficieranno di detta protezione o assistenza;
-
 ii)
 
 alle persone considerate dalle autorità competenti dei Paese nel quale le stesse hanno stabilito la loro residenza come aventi i diritti e gli obblighi connessi al possesso della cittadinanza di questo Paese;
@@ -113,6 +113,7 @@ implica che tutte le condizioni (segnatamente quelle riguardanti la durata e le 
 poter esercitare il diritto in causa, se non fosse un apolide, devono essere adempiute
 dallo stesso, escluse le condizioni che per loro natura non possono essere adempiute
 da un apolide.
+
 2
 
 0.142.40
@@ -376,6 +377,7 @@ straniero dalle sue autorità nazionali o per il loro tramite.
 3. I documenti o gli attestati rilasciati in tal modo sostituiscono gli atti ufficiali
 rilasciati agli stranieri dalle loro autorità nazionali o per il loro tramite e fanno fede
 fino a prova del contrario.
+4. Con riserva delle eccezioni che potrebbero essere ammesse in favore degli indigenti, per i servizi indicati nel presente articolo possono essere riscosse delle tasse,
 
 7
 
@@ -383,7 +385,6 @@ fino a prova del contrario.
 
 Apolidi
 
-4. Con riserva delle eccezioni che potrebbero essere ammesse in favore degli indigenti, per i servizi indicati nel presente articolo possono essere riscosse delle tasse,
 che devono tuttavia essere moderate e corrispondere a quelle imposte ai cittadini
 dello Stato di cui si tratta, per servizi analoghi.
 5. Le disposizioni dei presente articolo non pregiudicano affatto gli articoli 27 e 28.
@@ -771,11 +772,11 @@ paese nel quale il titolare desidera recarsi non esige che tale documento implic
 
 16
 
+0.142.40
+
 Stato giuridico
 
 3.
-
-0.142.40
 
 In caso di trasferimento del domicilio in un paese diverso da quello in cui il
 presente titolo è stato rilasciato, il titolare deve, se intende trasferirsi nuovamente, richiedere un nuovo titolo alle autorità competenti dei paese di residenza.
@@ -783,17 +784,6 @@ presente titolo è stato rilasciato, il titolare deve, se intende trasferirsi nu
 nuovo, al fine di rinviarlo all’autorità che l’ha rilasciato5).
 
 (Il presente titolo consta di 32 pagine, copertina esclusa).
-
-5
-
-La frase tra parentesi può venire inserita dai Governi che lo desiderano.
-
-17
-
-0.142.40
-
-Apolidi
-
 (2)
 Luogo e data di nascita .................................................................................................
 Professione ....................................................................................................................
@@ -825,54 +815,50 @@ Sesso
 
 ...............................
 
-..............................
-
-...............................
+............................... ...............................
 
 ..............................
 
 ...............................
 
-..............................
-
-...............................
+............................... ...............................
 
 ..............................
 
 ...............................
 
-..............................
-
-...............................
+............................... ...............................
 
 ..............................
 
 ...............................
 
-..............................
-
-...............................
+............................... ...............................
 
 (Il presente titolo consta di 32 pagine, copertina esclusa).
+
+5
+
+La frase tra parentesi può venire inserita dai Governi che lo desiderano.
+
+17
+
+0.142.40
+
+Apolidi
+
+(3)
+Fotografia del titolare e sigillo dell’autorità che rilascia il titolo Impronte digitali del
+titolare (facoltativo)
+Firma dei titolare:
+.....................................................................
+(Il presente titolo consta di 32 pagine, copertina esclusa)
 
 18
 
 0.142.40
 
 Stato giuridico
-
-(3)
-Fotografia del titolare e sigillo dell’autorità che rilascia il titolo Impronte digitali del
-titolare (facoltativo)
-Firma dei titolare:
-....................................................................
-(Il presente titolo consta di 32 pagine, copertina esclusa)
-
-19
-
-0.142.40
-
-Apolidi
 
 (4)
 1. Questo titolo è rilasciato per i paesi seguenti:
@@ -882,12 +868,59 @@ Apolidi
 2. Documento (i) sulla cui base il presente titolo è rilasciato:
 .......................................................................................................................................
 .......................................................................................................................................
-Rilasciato a ....................................................................................................................
+Rilasciato a ...................................................................................................................
 Data: ..............................................................................................................................
 Firma e sigillo dell’autorità che rilascia
 il titolo:
-.....................................................................
+....................................................................
 Tassa riscossa: .........................................
+(Il presente titolo consta di 32 pagine, copertina esclusa)
+
+19
+
+0.142.40
+
+Apolidi
+
+(5)
+Proroga
+Tassa riscossa: ....................................
+Fatto a ................................................
+
+dal
+
+.......................................................
+
+al
+
+.......................................................
+
+il
+
+.......................................................
+Firma e sigillo dell’autorità
+di proroga:
+.........................................................
+
+Proroga
+Tassa riscossa: ....................................
+Fatto a ................................................
+
+dal
+
+.......................................................
+
+al
+
+.......................................................
+
+il
+
+.......................................................
+Firma e sigillo dell’autorità
+di proroga:
+.........................................................
+
 (Il presente titolo consta di 32 pagine, copertina esclusa)
 
 20
@@ -896,7 +929,7 @@ Tassa riscossa: .........................................
 
 Stato giuridico
 
-(5)
+(6)
 Proroga
 Tassa riscossa: ...................................
 Fatto a ................................................
@@ -918,6 +951,7 @@ di proroga:
 
 Proroga
 Tassa riscossa: ...................................
+Fatto a ................................................
 
 dal
 
@@ -926,8 +960,6 @@ dal
 al
 
 ........................................................
-
-Fatto a ................................................
 
 il
 
@@ -944,53 +976,6 @@ di proroga:
 
 Apolidi
 
-(6)
-Proroga
-Tassa riscossa: ....................................
-Fatto a ................................................
-
-dal
-
-.......................................................
-
-al
-
-.......................................................
-
-il
-
-.......................................................
-Firma e sigillo dell’autorità
-di proroga:
-.........................................................
-
-Proroga
-Tassa riscossa: ....................................
-Fatto a ................................................
-
-dal
-
-.......................................................
-
-al
-
-.......................................................
-
-il
-
-.......................................................
-Firma e sigillo dell’autorità
-di proroga:
-.........................................................
-
-(Il presente titolo consta di 32 pagine, copertina esclusa)
-
-22
-
-Stato giuridico
-
-0.142.40
-
 (7–32)
 Visti
 Iscrivere in ogni visto il nome del titolare.
@@ -1000,13 +985,13 @@ Iscrivere in ogni visto il nome del titolare.
 .......................................................................................................................................
 .......................................................................................................................................
 
-23
+22
 
 0.142.40
 
-Apolidi
+Stato giuridico
 
-Campo di applicazione il 18 settembre 20066
+Campo d'applicazione il 3 giugno 20096
 Stati partecipanti
 
 Ratifica
@@ -1020,6 +1005,7 @@ Antigua e Barbuda*
 Argentina*
 Armenia
 Australia
+Austria*
 Azerbaigian
 Barbados*
 Belgio
@@ -1028,6 +1014,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana*
 Brasile
+Ceca, Repubblica*
 Ciad
 Cina
 Cina-Hong Kong*
@@ -1051,7 +1038,6 @@ Lesotho*
 Lettonia*
 Liberia
 Libia
-Lituania
 
 23 giugno
 15 luglio
@@ -1059,6 +1045,7 @@ Lituania
 1° giugno
 18 maggio
 13 dicembre
+8 febbraio
 16 agosto
 6 marzo
 27 maggio
@@ -1067,6 +1054,7 @@ Lituania
 1° settembre
 25 febbraio
 13 agosto
+19 luglio
 12 agosto
 
 2003 A
@@ -1075,6 +1063,7 @@ Lituania
 1972 A
 1994 A
 1973 A
+2008 A
 1996 A
 1972
 1960
@@ -1083,6 +1072,7 @@ Lituania
 1993 S
 1969
 1996
+2004 A
 1999 A
 
 22 settembre 2003
@@ -1095,6 +1085,8 @@ Lituania
 1994
 13 marzo
 1974
+8 maggio
+2008
 14 novembre 1996
 30 novembre 1960
 25 agosto
@@ -1106,6 +1098,8 @@ Lituania
 1992
 30 settembre 1966
 11 novembre 1996
+17 ottobre
+2004
 10 novembre 1999
 
 10 giugno
@@ -1129,7 +1123,6 @@ Lituania
 5 novembre
 11 settembre
 16 maggio
-7 febbraio
 
 1997
 1962 A
@@ -1152,7 +1145,6 @@ Lituania
 1999 A
 1964 A
 1989 A
-2000 A
 
 1° luglio
 20 novembre
@@ -1175,11 +1167,8 @@ Lituania
 3 febbraio
 10 dicembre
 14 agosto
-7 maggio
 
 6
-
-24
 
 Entrata in vigore
 
@@ -1204,14 +1193,15 @@ Entrata in vigore
 2000
 1964
 1989
-2000
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+23
 
 0.142.40
 
-Stato giuridico
+Apolidi
 
 Stati partecipanti
 
@@ -1222,14 +1212,16 @@ successione (S)
 
 Entrata in vigore
 
+Lituania
 Lussemburgo
 Macedonia
 Messico*
+Montenegro
 Norvegia
 Paesi Bassi*
 Regno Unito*
-Repubblica Ceca*
 Romania*
+Ruanda
 Saint Vincent e Grenadine*
 Senegal
 Serbia
@@ -1247,20 +1239,24 @@ Uruguay
 Zambia*
 Zimbabwe
 
+7 febbraio
+2000 A
 27 giugno
 1960
 18 gennaio
 1994 S
 7 giugno
 2000 A
+23 ottobre
+2006 S
 19 novembre 1956
 12 aprile
 1962
 16 aprile
 1959
-19 luglio
-2004 A
 27 gennaio
+2006 A
+4 ottobre
 2006 A
 27 aprile
 1999 S
@@ -1290,14 +1286,16 @@ Zimbabwe
 1° novembre 1974
 1° dicembre 1998 S
 
+7 maggio
 25 settembre
-17 settembre
+17 novembre
 5 settembre
+3 giugno
 17 febbraio
 11 luglio
 17 luglio
-17 ottobre
 27 aprile
+2 gennaio
 27 ottobre
 20 dicembre
 27 aprile
@@ -1317,14 +1315,18 @@ Zimbabwe
 
 *
 
+24
+
+2000
 1960
 1991
 2000
+2006
 1957
 1962
 1959
-2004
 2006
+2007
 1979
 2005
 1992
@@ -1343,15 +1345,7 @@ Zimbabwe
 1980
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-25
-
-0.142.40
-
-26
-
-Apolidi
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
