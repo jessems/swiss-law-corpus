@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090501-de-pdf-a.pdf"
+version: "2009-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Mai 2009)
+vom 16. Mai 2007 (Stand am 3. Juni 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -251,8 +251,8 @@ Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385),
 (AS 2008 3171), vom 6. Aug. 2008 (AS 2008 3849), vom 26. Aug. 2008 (AS 2008 4039),
 vom 3. Okt. 2008 (AS 2008 4661), vom 21. Okt. 2008 (AS 2008 4795), vom
 13. Jan. 2009 (AS 2009 161), vom 23. Febr. 2009 (AS 2009 875), vom 6. März 2009
-(AS 2009 1031), vom 31. März 2009 (AS 2009 1279) und vom 17. April 2009, in Kraft
-seit 20. April 2009 (AS 2009 1615).
+(AS 2009 1031), vom 31. März 2009 (AS 2009 1279), vom 17. April 2009
+(AS 2009 1615) und vom 26. Mai 2009, in Kraft seit 3. Juni 2009 (AS 2009 2521).
 
 916.443.106
 
@@ -284,8 +284,7 @@ in die Gemeinschaft zugelassen ist
 (ABl. L 277 vom 18.10.2008, S. 36)
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert
-pathogenfreie Eier; Fleisch,
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
 Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
@@ -298,20 +297,21 @@ von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
 und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen
 (ABl. L 226 vom 23.8.2008, S. 1)
-zuletzt geändert durch Verordnung (EG) Nr. 1291/2008 der
-Kommission vom 18. Dezember 2008 über die Genehmigung
-von Programmen zur Salmonellenbekämpfung in bestimmten
-Drittländern gemäss der Verordnung (EG) Nr. 2160/2003 des
-Europäischen Parlaments und des Rates, zur Auflistung von
-Programmen zur Überwachung auf aviäre Influenza in bestimmten Drittländern und zur Änderung von Anhang I der
-Verordnung (EG) Nr. 798/2008
-(ABl. L 340 vom 19.12.2008, S. 22)
+zuletzt geändert durch Verordnung (EG) Nr. 411/2009 der
+Kommission vom 18. Mai 2009 zur Änderung der Verordnung
+(EG) Nr. 798/2008 zur Erstellung einer Liste von Drittländern,
+Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
+von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
+zur Festlegung der diesbezüglichen Veterinärbescheinigungen
+(ABl. L 124 vom 20.5.2009, S. 3)
 Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
 (ABl. L 154 vom 30.4.2004, S. 43)
 zuletzt geändert durch Entscheidung 2008/772/EG der
-Kommission vom 1. Oktober 2008 zur Änderung der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
+Kommission vom 1. Oktober 2008 zur Änderung der
+Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
 Rückstandsüberwachungspläne
 (ABl. L 263 vom 2.10.2008, S. 20)
 
@@ -1064,8 +1064,10 @@ und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beit
 
 7. …
 8. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel, einschliesslich Laufvögeln und
-Wildgeflügel; Eier und
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
+einschliesslich Laufvögeln
+und Wildgeflügel; Eier und
 Eiprodukte
 
 Verordnung (EG) Nr. 798/2008 der Kommission vom
@@ -1075,23 +1077,24 @@ von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
 und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen
 (ABl. L 226 vom 23.8.2008, S. 1)
-zuletzt geändert durch Verordnung (EG) Nr. 1291/2008 der
-Kommission vom 18. Dezember 2008 über die Genehmigung
-von Programmen zur Salmonellenbekämpfung in bestimmten
-Drittländern gemäss der Verordnung (EG) Nr. 2160/2003 des
-Europäischen Parlaments und des Rates, zur Auflistung von
-Programmen zur Überwachung auf aviäre Influenza in bestimmten Drittländern und zur Änderung von Anhang I der
-Verordnung (EG) Nr. 798/2008
-(ABl. L 340 vom 19.12.2008, S. 22)
+
+zuletzt geändert durch Verordnung (EG) Nr. 411/2009 der
+Kommission vom 18. Mai 2009 zur Änderung der Verordnung
+(EG) Nr. 798/2008 zur Erstellung einer Liste von Drittländern,
+Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
+von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
+zur Festlegung der diesbezüglichen Veterinärbescheinigungen
+(ABl. L 124 vom 20.5.2009, S. 3)
 Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
 (ABl. L 154 vom 30.4.2004, S. 43)
 zuletzt geändert durch Entscheidung 2008/772/EG der
-Kommission vom 1. Oktober 2008 zur Änderung der Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
+Kommission vom 1. Oktober 2008 zur Änderung der
+Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
 Rückstandsüberwachungspläne
 (ABl. L 263 vom 2.10.2008, S. 20)
-
 9.–12. …
 
 18
