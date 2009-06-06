@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/18570/de"
+version: "2009-06-07"
+source: "https://www.lexfind.ch/tolv/18571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Ein einzelner Ferientag entspricht der vereinbarten durchschnittlichen tägliche
 9. 5. 2009).
 
 1
-1. 1. 2009 81
+1. 7. 2009 82
 
 162.410
 
@@ -133,7 +133,7 @@ der Anspruch auf den Erwerbsersatz beschränkt.
 2008).
 
 3
-1. 1. 2009 81
+1. 7. 2009 82
 
 162.410
 
@@ -200,10 +200,10 @@ Urlaub in folgendem Umfang:
 Mitarbeiterin bzw. des Mitarbeiters . . . . . . . . . . . 2 Arbeitstage
 2. Heirat oder Eintragung der Partnerschaft von
 nahen Angehörigen . . . . . . . . . . . . . . . . . . . . . . . . 1 Arbeitstag
-3. Geburt des Kindes der Partnerin sowie der Aufnahme eines Kindes im Hinblick auf eine spätere
-Adoption . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 Arbeitstage
+3. Geburt des Kindes der Partnerin . . . . . . . . . . . . . 5 Arbeitstage
 Der Bezug dieser fünf Arbeitstage hat innert drei Monaten zu erfolgen.
-4. Grundsätzlich können Mitarbeiterinnen und Mitarbeiter bei Erkrankung des eigenen Kindes, sofern es an der notwendigen Betreuung
+4. Grundsätzlich können Mitarbeiterinnen und Mitarbeiter bei Erkran
+kung des eigenen Kindes, sofern es an der notwendigen Betreuung
 fehlt, frei nehmen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang von maximal sechs Einzeltagen, davon maximal zwei Tage pro
 Ereignis gewährt.
 5. Bei Erkrankung von nahen Angehörigen, die im gleichen Haushalt
@@ -220,11 +220,12 @@ bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
 4)
 
 § 18: Abs. 1 Ziff. 1 und 2 sowie Abs. 2 in der Fassung des RRB vom 11. 7. 2006
-(wirksam seit 10. 12. 2006); Abs. 1 Ziff 4 und 5 in der Fassung des RRB vom
-11. 12. 2007 (wirksam seit 1. 1. 2008).
+(wirksam seit 10. 12. 2006); Abs. 1 Ziff. 3 in der Fassung des RRB vom 2. 6. 2009
+(wirksam seit 7. 6. 2009); Abs. 1 Ziff 4 und 5 in der Fassung des RRB vom 11. 12.
+2007 (wirksam seit 1. 1. 2008).
 
 5
-1. 1. 2009 81
+1. 7. 2009 82
 
 162.410
 
@@ -238,20 +239,45 @@ Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt
 Person, mit welcher eine faktische Lebensgemeinschaft geführt wird,
 die Kinder, die Eltern, die Geschwister, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder der Ehegattin bzw. des Ehegatten, der
 eingetragenen Partnerin bzw. des eingetragenen Partners und der Person, mit welcher eine faktische Lebensgemeinschaft geführt wird.
+Adoptionsurlaub
+§ 18a.5) Bei Aufnahme eines Kindes im Hinblick auf eine spätere
+Adoption haben Mitarbeiterinnen und Mitarbeiter des Kantons BaselStadt Anspruch auf bezahlten Urlaub im Umfang von acht Wochen, sofern das Adoptivkind bisher nicht im selben Haushalt lebte und nicht
+älter ist als 5 Jahre.
+2
+Arbeiten beide künftigen Adoptiveltern beim Kanton Basel-Stadt,
+so besteht insgesamt nur ein Anspruch auf bezahlten Urlaub im Umfang von acht Wochen. Die künftigen Adoptiveltern können den Anspruch nach eigenem Ermessen unter sich aufteilen.
+3
+Krankheit oder Unfall nach Antritt des Adoptionsurlaubs verlängert
+den Urlaub nicht.
 Objektive Arbeitsverhinderung
 § 19. Kein bezahlter Urlaub wird gewährt, wenn eine Mitarbeiterin
 oder ein Mitarbeiter aus einem Grund, der nicht in den persönlichen
 Verhältnissen der Mitarbeiterin oder des Mitarbeiters liegt, oder
 wegen höherer Gewalt an der Arbeitsleistung verhindert ist.
 iv. unbezahlter urlaub
-§ 20.5) Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
+§ 20.6) Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
 2
 Beginn und Ende des unbezahlten Urlaubes müssen immer festgelegt werden.
 3
 Vor Gewährung eines unbezahlten Urlaubes, der länger als einen
 Monat dauert, ist die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtlichen und sozialversicherungsrechtlichen Folgen aufzuklären. Diese Aufklärung ist in die schriftliche
 Bewilligung aufzunehmen.
+
+5)
+6)
+
+6
+
+§ 18a eingefügt durch RRB vom 2. 6. 2009 (wirkam seit 7. 6. 2009).
+§ 20 Abs. 4 und 5 beigefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008,
+publiziert am 6. 9. 2008).
+
+Ferien- und UrlaubsV
+
+162.410
+
 4
+
 Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des Arbeitgebers weiterhin von diesem übernommen,
 wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits bezogenen unbezahlten Urlaubstage angerechnet werden. Die Mitarbeiterin
 bzw. der Mitarbeiter hat jeweils den gemäss Pensionskassengesetz zu
@@ -261,18 +287,6 @@ Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw.
 dem Mitarbeiter bezüglich der Pensionskassenversicherung das Wahlrecht zu, entweder die Vollversicherung unter Übernahme sowohl der
 Arbeitnehmer- als auch der Arbeitgeberbeiträge für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen oder aber nur eine
 Risikoversicherung für Tod und Invalidität abzuschliessen unter Übernahme des Risikobeitrags für die gesamte Dauer des unbezahlten Urlaubs.
-
-5)
-
-6
-
-§ 20 Abs. 4 und 5 beigefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008,
-publiziert am 6. 9. 2008).
-
-Ferien- und UrlaubsV
-
-162.410
-
 v. schluss- und übergangsbestimmungen
 Übergangsbestimmung
 § 21. Allfällige Ferienrestanzen aus den Jahren 2004 und früher sind
@@ -284,4 +298,4 @@ Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons
 2005 wirksam.
 
 7
-1. 1. 2009 81
+1. 7. 2009 82
