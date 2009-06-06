@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.100"
 title: "Strafprozessordnung des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/13878/de"
+version: "2009-06-07"
+source: "https://www.lexfind.ch/tolv/13881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3351"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ ordentlichen Verfahren und der Parteien im Privatklageverfahren . . . . .
 
 10
 10
-10
+11
 11
 11
 12
@@ -109,7 +109,7 @@ Sitzungspolizei . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 12
 
 1
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -328,7 +328,7 @@ Geheimhaltung in der Hauptverhandlung . . . . . . . . . . . . . . . . . . . . . 
 36
 
 3
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -561,7 +561,7 @@ Rekurslegitimation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 60
 
 5
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -715,7 +715,7 @@ anderen Strafverfolgungsbehörden nach Bedarf beigezogen werden.
 § 1 Abs. 2: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt die Jugendstrafprozessordnung vom 15. 11. 2006 (SG 257.500).
 
 7
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -791,7 +791,7 @@ Nach einem Weiterzug des erstinstanzlichen Entscheides an das Appellationsgerich
 Präsidentin oder Präsidenten.
 
 9
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -820,7 +820,7 @@ e) die Geschädigten, die privatrechtliche Ansprüche aus der strafbaren Handlun
 f) die Klägerinnen und Kläger sowie die Beklagten im Privatklageverfahren.
 2
 Die Behörden wahren die Persönlichkeitsrechte des Opfers in allen
-Abschnitten des Strafverfahrens (Art. 5 Abs. 1 Opferhilfegesetz).
+Abschnitten des Strafverfahrens (Art. 34 Abs. 1 Opferhilfegesetz).2a)
 Verteidigung
 § 13. Die angeschuldigte Person hat nach der ersten protokollarischen Befragung zur Sache in jedem weiteren Stadium des Verfahrens
 das Recht, zu ihrer Verteidigung eine Anwältin oder einen Anwalt beizuziehen. Hierüber ist sie vor der erwähnten Befragung zu belehren.
@@ -828,6 +828,18 @@ das Recht, zu ihrer Verteidigung eine Anwältin oder einen Anwalt beizuziehen. H
 Die angeschuldigte Person kann, soweit das Gesetz nichts anderes
 bestimmt, ihre Rechte persönlich ausüben oder sie durch ihre Verteidigerin oder ihren Verteidiger ausüben lassen, letzteres jedoch nicht
 gegen ihren ausdrücklichen Willen.
+
+2a)
+
+10
+
+§ 12 Abs. 2 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009 (wirksam
+seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
+
+Strafprozessordnung
+
+257.100
+
 Notwendige Verteidigung
 § 14. Angeschuldigten wird eine Verteidgerin oder ein Verteidiger
 beigegeben, sobald ersichtlich ist, dass sie sich wegen ihrer Jugend oder
@@ -835,15 +847,7 @@ Unerfahrenheit, der schwierigen Sach- oder Rechtslage oder aus anderen Gründen 
 ist, dass weder die Verbeiständung durch die gesetzliche Vertreterin
 oder den gesetzlichen Vertreter noch der Beizug einer Übersetzerin
 oder eines Übersetzers genügt.
-
-10
-
-Strafprozessordnung
-
-257.100
-
 2
-
 Wenn eine Freiheitsstrafe von mehr als zwei Jahren oder eine freiheitsentziehende Massnahme nach den Umständen zu erwarten oder
 beantragt ist, fordert die Verfahrensleitung die angeschuldigte Person
 auf, sich durch eine Verteidigerin oder einen Verteidiger verbeiständen
@@ -871,16 +875,6 @@ der Gerichtspräsident.
 Über Begehren von unvermögenden Betroffenen um unentgeltliche
 Verteidigung im Haftverfahren entscheidet die Haftrichterin oder der
 Haftrichter endgültig.
-3
-Die Verfahrensleitung sorgt für die Einhaltung der Vorschrift über
-die notwendige Verteidigung. Unternimmt die angeschuldigte Person
-nach Aufforderung nicht selber die nötigen Schritte, so ist bis zur Überweisung an das Gericht die Haftrichterin oder der Haftrichter, im
-Hauptverfahren die Gerichtspräsidentin oder der Gerichtspräsident
-zur amtlichen Bestellung einer Verteidigerin oder eines Verteidigers
-zuständig.
-4
-Bei der Bezeichnung von Verteidigerinnen und Verteidigern sind
-Wünsche der Angeschuldigten nach Möglichkeit zu berücksichtigen.
 
 3)
 
@@ -893,12 +887,23 @@ Nr. 05.0022.02).
 05.0022.02).
 
 11
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
 Strafprozess · Rechtshilfe · Opferhilfe
 
+3
+
+Die Verfahrensleitung sorgt für die Einhaltung der Vorschrift über
+die notwendige Verteidigung. Unternimmt die angeschuldigte Person
+nach Aufforderung nicht selber die nötigen Schritte, so ist bis zur Überweisung an das Gericht die Haftrichterin oder der Haftrichter, im
+Hauptverfahren die Gerichtspräsidentin oder der Gerichtspräsident
+zur amtlichen Bestellung einer Verteidigerin oder eines Verteidigers
+zuständig.
+4
+Bei der Bezeichnung von Verteidigerinnen und Verteidigern sind
+Wünsche der Angeschuldigten nach Möglichkeit zu berücksichtigen.
 Entschädigung amtlich bestellter Verteidigerinnen und Verteidiger
 § 17. Die Behörde, welche das Verfahren abschliesst, legt die angemessene Entschädigung für die Bemühungen und Auslagen der unentgeltlichen Verteidigerin oder des unentgeltlichen Verteidigers in einer
 Verfügung fest, in welcher allfällige Abweichungen von der beantragten Entschädigung schriftlich begründet werden. Über diese vom Staat
@@ -966,7 +971,7 @@ zu behandeln.
 seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 
 13
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1050,7 +1055,7 @@ Ist die Frist für eine Einsprache oder ein Rechtsmittel versäumt worden, so mu
 Über die Wiedereinsetzung entscheidet die Behörde, für deren Verfahren die Fristbestimmung massgebend ist.
 
 15
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1130,7 +1135,7 @@ Nr. 05.0022.02).
 Nr. 05.0022.02).
 
 17
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1201,7 +1206,7 @@ so kann sie sich durch eine Vertrauensperson begleiten lassen, wenn sie
 als Zeugin, Zeuge oder Auskunftsperson befragt wird. Sie kann die
 Aussage zu Fragen verweigern, die ihre Intimsphäre betreffen.
 3
-Die Opfer von Straftaten gegen die sexuelle Integrität können verlangen, dass sie von Angehörigen des gleichen Geschlechts einvernommen werden (Art. 6 Abs. 3 Satz 1 Opferhilfegesetz).
+Die Opfer von Straftaten gegen die sexuelle Integrität können verlangen, dass sie von Angehörigen des gleichen Geschlechts einvernommen werden (Art. 35 lit. a Opferhilfegesetz).9a)
 Zeugnisverweigerungsrecht der Angehörigen
 § 45. Das Zeugnis können verweigern:
 a) die Ehegatten der Angeschuldigten;
@@ -1214,13 +1219,16 @@ c) die mit der oder dem Angeschuldigten durch Verlöbnis, eingetragene Partnersc
 Zeugnisverweigerungsrechte, die auf einer Ehe beruhen, bestehen
 auch nach Auflösung dieser Ehe.
 
-10)
+9a)
 
+§ 44 Abs. 3 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009 (wirksam
+seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
+10)
 § 45 Abs. 1 lit. c in der Fassung von Abschn. II. Ziff. 9. des GRB vom 18. 10.
 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 
 19
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1279,18 +1287,19 @@ wegen besonders nahen Beziehungen zu der oder dem Angeschuldigten oder zum Proze
 Die Auskunftsperson wird ohne Hinweis auf die Straffolgen des falschen Zeugnisses zur Wahrheit ermahnt. Sie kann nicht zur Aussage gezwungen werden. Im übrigen gelten die Vorschriften über das Zeugnisverweigerungsrecht und die Zeugeneinvernahme sinngemäss.
 Schutz der Persönlichkeit von Kindern als Opfer im Strafverfahren
 § 51a.11) Die Behörden beachten die besonderen Bestimmungen der
-Art. 10a–10c des Opferhilfegesetzes über den Schutz der Persönlichkeit von Kindern, die im Strafverfahren als Opfer mitwirken.
+Art. 41–44 des Opferhilfegesetzes über den Schutz der Persönlichkeit
+von Kindern, die im Strafverfahren als Opfer mitwirken.
 Entschädigung von Zeuginnen, Zeugen und Auskunftspersonen
 § 52. Zeuginnen, Zeugen und Auskunftspersonen erhalten auf Begehren eine angemessene Entschädigung für ihren Zeitaufwand sowie
 die Vergütung der notwendigen Auslagen.
 
 11)
 
-§ 51a eingefügt durch GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002, publiziert
-am 17. 5. 2003).
+§ 51a (eingefügt durch GRB vom 14. 5. 2003) in der Fassung von Abschn. II.
+des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
 
 21
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1371,7 +1380,7 @@ Entschädigung von Sachverständigen,
 ihre Mitwirkung eine angemessene Vergütung. Sind sie Staatsangestellte, so bleiben spezielle Regelungen vorbehalten.
 
 23
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1458,7 +1467,7 @@ gesamte Dauer der Frist darf 72 Stunden in keinem Fall übersteigen.
 Nr. 05.0022.02).
 
 25
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1539,7 +1548,7 @@ Das Appellationsgericht und das Gericht für Strafsachen führen regelmässig Vi
 Nr. 05.0022.02).
 
 27
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1626,7 +1635,7 @@ Das Zeugnisverweigerungsrecht schliesst die Vornahme einer körperlichen Untersu
 Die körperliche Untersuchung ist durch eine Person gleichen Geschlechts, die Blutentnahme durch eine Medizinalperson durchzuführen.
 
 29
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1707,7 +1716,7 @@ Verzeichnis anzulegen. Die bisherige Besitzerin oder der bisherige Besitzer hat 
 Nr. 05.0022.02).
 
 31
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1785,7 +1794,7 @@ ohne die Überwachungen wesentlich erschwert würden.19)
 § 86 Abs. 3 in der Fassung von Abschn. II. 7. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 33
-1. 1. 2009 81
+1. 7. 2009 82
 
 257.100
 
@@ -1875,7 +1884,7 @@ geheime Überwachung (§§ 87–89).
 Die Staatsanwaltschaft instruiert, begleitet und überwacht den Einsatz von verdeckten Ermittlerinnen und Ermittlern.
 
 35
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1961,7 +1970,7 @@ Melden Anzeigepflichtige die Straftat einer vorgesetzten Person,
 geht die Anzeigepflicht auf diese über.
 
 37
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -1977,7 +1986,7 @@ Wird das Verfahren nicht eingeleitet, kann das Opfer im Sinne des
 Opferhilfegesetzes Einsprache bei der Ersten Staatsanwältin oder
 beim Ersten Staatsanwalt erheben. Den Entscheid über die Einsprache
 kann es an die Rekurskommission des Strafgerichts weiterziehen
-(Art. 8 Abs. 1 lit. b Opferhilfegesetz).
+(Art. 37 Abs. 1 lit. b Opferhilfegesetz).20a)
 
 3. Ausschluss der Öffentlichkeit
 Grundsatz und Ausnahmen
@@ -1990,7 +1999,7 @@ geboten ist, kann sie die Öffentlichkeit orientieren. Dabei sind die Persönlic
 4
 Behörden und Private dürfen ausserhalb eines öffentlichen Gerichtsverfahrens die Identität des Opfers nur veröffentlichen, wenn dies im
 Interesse der Strafverfolgung notwendig ist oder das Opfer zustimmt
-(Art. 5 Abs. 2 Opferhilfegesetz).
+(Art. 34 Abs. 2 Opferhilfegesetz).20b)
 2
 
 4. Rechte der Parteien
@@ -2004,11 +2013,14 @@ erscheint.
 Die Staatsanwaltschaft gewährt den Verteidigerinnen und Verteidigern auf Antrag Akteneinsicht. Angeschuldigten ohne Verteidigerin
 oder Verteidiger wird auf Gesuch gestattet, die Akten unter Aufsicht
 einzusehen.
-3
-Die Akteneinsicht darf nur verweigert werden, wenn dadurch die Ermittlungstätigkeit ernsthaft gefährdet würde.
-4
-Geschädigte sowie Anzeigestellerinnen und Anzeigesteller haben
-Anspruch auf Akteneinsicht, soweit dies für die Ausübung ihrer prozessualen Rechte erforderlich ist.
+
+20a)
+
+§ 100 Abs. 2 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009 (wirksam
+seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
+20b)
+§ 101 Abs. 4 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009 (wirksam
+seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
 
 38
 
@@ -2016,7 +2028,14 @@ Strafprozessordnung
 
 257.100
 
+3
+
+Die Akteneinsicht darf nur verweigert werden, wenn dadurch die Ermittlungstätigkeit ernsthaft gefährdet würde.
+4
+Geschädigte sowie Anzeigestellerinnen und Anzeigesteller haben
+Anspruch auf Akteneinsicht, soweit dies für die Ausübung ihrer prozessualen Rechte erforderlich ist.
 Recht auf Antragstellung
+
 § 104. Die Angeschuldigten und, zur Wahrung ihrer privatrechtlichen Ansprüche, auch die Zivilklägerinnen und Zivilkläger können Beweismassnahmen beantragen.
 2
 Solche Anträge sind zu protokollieren. Es ist ihnen zu entsprechen,
@@ -2036,26 +2055,28 @@ ihrem Verteidiger ist auf Gesuch Gelegenheit zu geben, an Einvernahmen von Zeugi
 Die Verfahrensleiterin oder der Verfahrensleiter kann die angeschuldigte Person von der persönlichen Teilnahme ausschliessen, wenn ihre
 Anwesenheit für die einzuvernehmende Person eine unzumutbare Belastung wäre. Auf Verlangen des Opfers vermeiden die Behörden eine
 Begegnung mit der angeschuldigten Person und tragen deren Anspruch auf rechtliches Gehör in anderer Weise Rechnung. Eine Gegenüberstellung kann angeordnet werden, wenn der Anspruch der angeschuldigten Person auf rechtliches Gehör nicht auf andere Weise gewährleistet werden kann oder wenn ein überwiegendes Interesse der
-Strafverfolgung sie zwingend erfordert (Art. 5 Abs. 4 Opferhilfegesetz). Bei Straftaten gegen die sexuelle Integrität darf eine Gegenüberstellung gegen den Willen des Opfers nur angeordnet werden, wenn der
+Strafverfolgung sie zwingend erfordert (Art. 34 Abs. 4 Opferhilfegesetz). Bei Straftaten gegen die sexuelle Integrität darf eine Gegenüberstellung gegen den Willen des Opfers nur angeordnet werden, wenn der
 Anspruch der angeschuldigten Person auf rechtliches Gehör nicht auf
-andere Weise gewährleistet werden kann (Art. 5 Abs. 5 Opferhilfegesetz).21)
-3
-Geschädigten kann auf Gesuch die Teilnahme an einzelnen Einvernahmen oder Augenscheinen gestattet werden, wenn ihre Interessen
-dies rechtfertigen und keine Beeinträchtigung des Verfahrenszwecks
-zu befürchten ist.
-
+andere Weise gewährleistet werden kann (Art. 35 lit. d Opferhilfegesetz).21)
 21)
 
-§ 106 Abs. 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002,
-publiziert am 17. 5. 2003).
+§ 106 Abs. 2 Sätze 1 und 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam
+seit 1. 10. 2002, publiziert am 17. 5. 2003); Sätze 3 und 4 in der Fassung von
+Abschn. II. des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009, Ratschlag
+Nr. 08.1776.01).
 
 39
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
 Strafprozess · Rechtshilfe · Opferhilfe
 
+3
+
+Geschädigten kann auf Gesuch die Teilnahme an einzelnen Einvernahmen oder Augenscheinen gestattet werden, wenn ihre Interessen
+dies rechtfertigen und keine Beeinträchtigung des Verfahrenszwecks
+zu befürchten ist.
 Teilnahme der Verteidigerin oder des Verteidigers an Einvernahmen
 der angeschuldigten Person
 § 107. Die Verteidigerin oder der Verteidiger hat auf Gesuch das
@@ -2075,37 +2096,39 @@ Die Teilnahmeberechtigten können bezüglich Durchführung der Beweisaufnahme An
 
 5. Abschluss des Vorverfahrens
 Einstellung
-§ 109. Ergeben die Ermittlungen, dass zureichende Gründe für die
+§ 109.22) Ergeben die Ermittlungen, dass zureichende Gründe für die
 Erhebung einer Anklage fehlen oder ist gemäss § 21 auf die Verfolgung
 einer strafbaren Handlung zu verzichten, so verfügt die Staatsanwaltschaft die Einstellung des Verfahrens und entscheidet, wer die Verfahrenskosten zu tragen hat.
 2
 Der Einstellungsbeschluss ist schriftlich mitzuteilen:
 a) den Angeschuldigten;
 b) den Anzeigestellerinnen und Anzeigestellern, den Geschädigten
-und den Opfern im Sinne des Opferhilfegesetzes (Art. 8 Abs. 1
+und den Opfern im Sinne des Opferhilfegesetzes (Art. 37 Abs. 1
 lit. b Opferhilfegesetz), wenn sie nicht auf Benachrichtigung verzichtet oder auf andere Weise bekundet haben, dass sie am weiteren Verfahren nicht interessiert sind.
 3
 In der Ausfertigung des Beschlusses wird auf das Rekursrecht hingewiesen werden. Die Angeschuldigten sind zudem über das Entschädigungsverfahren wegen ungerechtfertigter Verfolgungsmassnahmen
 (§§ 37 und 38) zu orientieren.
-4
-Ein eingestelltes Verfahren darf wieder eröffnet werden, wenn sich
-neue tatsächliche Anhaltspunkte für ein strafbares Verhalten der oder
-des Angeschuldigten ergeben.
-5
-Ausnahmsweise verfügt die Staatsanwaltschaft die Einstellung des
-Verfahrens gestützt auf Art. 10d des Opferhilfegesetzes zum Schutz der
-Persönlichkeit von Kindern, die im Strafverfahren als Opfer mitwirken.22)
 
 22)
 
 40
 
-§ 109 Abs. 5 beigefügt durch GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002, publiziert am 17. 5. 2003).
+§ 109 Abs. 2 lit. b und Abs. 5 in der Fassung von Abschn. II. des GRB vom 22. 4.
+2009 (wirksam seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
 
 Strafprozessordnung
 
 257.100
 
+4
+
+Ein eingestelltes Verfahren darf wieder eröffnet werden, wenn sich
+neue tatsächliche Anhaltspunkte für ein strafbares Verhalten der oder
+des Angeschuldigten ergeben.
+5
+Ausnahmsweise verfügt die Staatsanwaltschaft die Einstellung des
+Verfahrens gestützt auf Art. 44 des Opferhilfegesetzes zum Schutz der
+Persönlichkeit von Kindern, die im Strafverfahren als Opfer mitwirken.
 Vorläufige Einstellung
 § 110. Konnte die Täterschaft nicht ermittelt werden oder bestehen
 vorübergehende Prozesshindernisse wie Abwesenheit oder Verhandlungsunfähigkeit der oder des Angeschuldigten, so kann die Staatsanwaltschaft die vorläufige Einstellung des Verfahrens anordnen; sie hat
@@ -2138,7 +2161,7 @@ ist. Während der Hauptverhandlung beschliesst das Gericht über
 Zwangsmassnahmen.
 
 41
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2216,7 +2239,7 @@ Erscheint die Zivilpartei nicht vor Gericht und lässt sie sich nicht vertreten,
 Entschädigungsbegehren.
 
 43
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2232,7 +2255,7 @@ Auf Antrag kann die Staatsanwältin oder der Staatsanwalt von der
 Präsidentin oder dem Präsidenten vom Erscheinen in der Hauptverhandlung dispensiert werden, sofern keine Freiheitsstrafe von mehr als
 zwei Jahren zu erwarten ist und keine freiheitsentziehende Massnahme
 beantragt wird. Gleichzeitig mit dem Gesuch um Dispensation ist der
-Antrag zur Sache schriftlich zu stellen.24)
+Antrag zur Sache schriftlich zu stellen.23a)
 
 2. Hauptverhandlung
 Öffentlichkeit, Mündlichkeit, Unmittelbarkeit
@@ -2241,8 +2264,8 @@ Aufnahmegeräten (Ton und Bild) ist untersagt; vorbehalten bleibt eine
 abweichende Anordnung des Gerichts. Wenn der Schutz des Opfers,
 die öffentliche Ordnung und Sicherheit oder andere schutzwürdige Interessen es erfordern, kann das Gericht die Öffentlichkeit ganz oder
 teilweise ausschliessen. Bei Straftaten gegen die sexuelle Integrität
-wird die Öffentlichkeit auf Antrag des Opfers ausgeschlossen (Art. 5
-Abs. 3 Opferhilfegesetz).
+wird die Öffentlichkeit auf Antrag des Opfers ausgeschlossen (Art. 35
+lit. e Opferhilfegesetz).24)
 2
 Die Hauptverhandlung ist mündlich.
 3
@@ -2256,23 +2279,27 @@ Die Präsidentin oder der Präsident führt die Einvernahmen durch.
 Die Mitglieder des Gerichts, die Gerichtsschreiberin oder der Gerichtsschreiber und die Parteien haben das Recht, durch die Präsidentin oder
 den Präsidenten weitere Fragen stellen zu lassen oder mit deren oder
 dessen Einverständnis direkt zu stellen.
-3
-Über die Verhandlung wird von der Gerichtsschreiberin oder vom
-Gerichtsschreiber ein Protokoll geführt. Die Präsidentin oder der Präsident kann in der Verhandlung anordnen, dass Protokolle der Aussagen von Sachverständigen oder Zeuginnen oder Zeugen verlesen und
-von der einvernommenen Person unterzeichnet werden.
 
-24)
-
-44
+23a)
 
 § 120 Abs. 2 geändert durch Abschn. II Ziff. 3 des GRB vom 15. 11. 2006
 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht
 Nr. 05.0022.02).
+24)
+§ 121 Abs. 1 Satz 4 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009
+(wirksam seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
+
+44
 
 Strafprozessordnung
 
 257.100
 
+3
+
+Über die Verhandlung wird von der Gerichtsschreiberin oder vom
+Gerichtsschreiber ein Protokoll geführt. Die Präsidentin oder der Präsident kann in der Verhandlung anordnen, dass Protokolle der Aussagen von Sachverständigen oder Zeuginnen oder Zeugen verlesen und
+von der einvernommenen Person unterzeichnet werden.
 Eröffnung der Verhandlung
 § 123. Zu Beginn der Hauptverhandlung stellt die Präsidentin oder
 der Präsident die Anwesenheit der Parteien sowie der andern auf diesen Zeitpunkt vorgeladenen Personen fest und teilt die Besetzung des
@@ -2280,7 +2307,7 @@ Gerichts mit.
 2
 Die Parteien können Einwendungen gegen die Besetzung des Gerichtes oder dessen Zuständigkeit erheben oder andere Vorfragen aufwerfen, welche die Zulässigkeit der Durchführung der Verhandlung
 betreffen. Die Opfer von Straftaten gegen die sexuelle Integrität können verlangen, dass dem urteilenden Gericht wenigstens eine Person
-gleichen Geschlechts angehört (Art. 10 Opferhilfegesetz).
+gleichen Geschlechts angehört (Art. 35 lit. b Opferhilfegesetz).24a)
 3
 Die Präsidentin oder der Präsident bestimmt die Verhandlungsordnung und gibt sie nach der Entscheidung allfälliger Vorfragen durch
 das Gericht bekannt. Über Einwendungen und Abänderungsanträge
@@ -2303,8 +2330,13 @@ Monate, so ist mit der Hauptverhandlung neu zu beginnen; dabei darf
 mit Zustimmung der Parteien die Wiederholung bereits erfolgter Beweisaufnahmen ganz oder teilweise durch die Verlesung des Protokolls
 der abgebrochenen Hauptverhandlung ersetzt werden.
 
+24a)
+
+§ 123 Abs. 2 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009 (wirksam
+seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
+
 45
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2320,10 +2352,10 @@ sind sie mit der oder dem Angeklagten oder unter sich zu konfrontieren. Auf Verl
 mit der angeklagten Person und trägt deren Anspruch auf rechtliches
 Gehör in anderer Weise Rechnung. Eine Gegenüberstellung kann angeordnet werden, wenn der Anspruch der angeklagten Person auf
 rechtliches Gehör nicht auf andere Weise gewährleistet werden kann
-oder wenn ein überwiegendes Interesse der Strafverfolgung sie zwingend erfordert (Art. 5 Abs. 4 Opferhilfegesetz). Bei Straftaten gegen
+oder wenn ein überwiegendes Interesse der Strafverfolgung sie zwingend erfordert (Art. 34 Abs. 4 Opferhilfegesetz). Bei Straftaten gegen
 die sexuelle Integrität darf eine Gegenüberstellung gegen den Willen
 des Opfers nur angeordnet werden, wenn der Anspruch der angeklagten Person auf rechtliches Gehör nicht auf andere Weise gewährleistet
-werden kann (Art. 5 Abs. 5 Opferhilfegesetz).25)
+werden kann (Art. 35 lit. d Opferhilfegesetz).25)
 3
 Die Präsidentin oder der Präsident bringt dem Gericht alle für die
 Entscheidfindung wesentlichen Beweise unmittelbar zur Kenntnis; ist
@@ -2350,21 +2382,25 @@ Hierauf folgen der Vortrag der Verteidigung und die Beantwortung
 der Zivilklage. Danach ist die angeklagte Person zu befragen, ob sie
 noch etwas beizufügen habe. Ist keine Verteidigung bestellt worden,
 nimmt die oder der Angeklagte selbst Stellung.
-4
-Die Staatsanwältin oder der Staatsanwalt und die Zivilpartei können
-eine Replik vortragen. Gegebenenfalls hat die oder der Angeklagte das
-Recht zur Duplik. Das letzte Wort steht immer der oder dem Angeklagten persönlich zu.
+
 25)
 
 46
 
-§ 125 Abs. 2 in der Fassung des GRB vom 14. 5. 2003 (wirksam seit 1. 10. 2002,
-publiziert am 17. 5. 2003).
+§ 125 Abs. 2 Sätze 1, 2 und 3 in der Fassung des GRB vom 14. 5. 2003 (wirksam
+seit 1. 10. 2002, publiziert am 17. 5. 2003); Sätze 4 und 5 in der Fassung von
+Abschn. II. des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009, Ratschlag
+Nr. 08.1776.01).
 
 Strafprozessordnung
 
 257.100
 
+4
+
+Die Staatsanwältin oder der Staatsanwalt und die Zivilpartei können
+eine Replik vortragen. Gegebenenfalls hat die oder der Angeklagte das
+Recht zur Duplik. Das letzte Wort steht immer der oder dem Angeklagten persönlich zu.
 Urteilsfällung
 § 127. Nach Schluss der Parteivorträge fällt das Gericht aufgrund der
 in der Hauptverhandlung erhobenen Beweise in geheimer Beratung
@@ -2377,7 +2413,7 @@ an die rechtliche Würdigung in der Anklage gebunden. Eine Verurteilung aufgrund
 3
 Über geltend gemachte zivilrechtliche Ansprüche entscheidet das
 Gericht, sofern diese in tatsächlicher und rechtlicher Hinsicht abgeklärt sind. Andernfalls weist es die geschädigte Partei auf den Zivilweg.
-Art. 9 des Opferhilfegesetzes bleibt vorbehalten.
+Art. 38 des Opferhilfegesetzes bleibt vorbehalten.25a)
 Eröffnung des Urteils
 § 128. Sobald das Urteil gefällt ist, wird es den Parteien in öffentlicher Sitzung verkündet.
 2
@@ -2390,18 +2426,23 @@ Das Dispositiv enthält:
 a) die Bezeichnung des Gerichtes unter Anführung der mitwirkenden Richterinnen und Richter sowie Ort und Tag der Verhandlung;
 b) die Bezeichnung der Parteien;
 c) das Datum der Anklageschrift und den Gegenstand der Anklage;
-d) die Urteilsformel (Schuldspruch, Freispruch, Einstellung oder
-Nichteintreten, Strafen, Massnahmen, Entscheid über die zivilrechtlichen Ansprüche, Kosten, allfällige Entschädigung);
-e) die Unterschrift der Präsidentin oder des Präsidenten und der Gerichtsschreiberin oder des Gerichtsschreibers;
-f) die Belehrung über die Rechtsmittel.
+
+25a)
+
+§ 127 Abs. 3 in der Fassung von Abschn. II. des GRB vom 22. 4. 2009 (wirksam
+seit 7. 6. 2009, Ratschlag Nr. 08.1776.01).
 
 47
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
 Strafprozess · Rechtshilfe · Opferhilfe
 
+d) die Urteilsformel (Schuldspruch, Freispruch, Einstellung oder
+Nichteintreten, Strafen, Massnahmen, Entscheid über die zivilrechtlichen Ansprüche, Kosten, allfällige Entschädigung);
+e) die Unterschrift der Präsidentin oder des Präsidenten und der Gerichtsschreiberin oder des Gerichtsschreibers;
+f) die Belehrung über die Rechtsmittel.
 Ausfertigung des begründeten Urteils
 § 130. Lautet das Urteil auf eine Freiheitsstrafe von mehr als zwei
 Jahren oder auf eine freiheitsentziehende Massnahme, so ist in jedem
@@ -2486,7 +2527,7 @@ Forderung diese im Strafverfahren geltend mache.
 seit 1. 1. 2007; Ratschlag Nr. 05.1795.01, Kommissionsbericht Nr. 05.1795.02).
 
 49
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2577,7 +2618,7 @@ sinngemäss, soweit nichts anderes bestimmt wird.
 Die Akten und die Beweisliste werden zur Einsicht der Parteien aufgelegt.
 
 51
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2671,7 +2712,7 @@ Die Präsidentin oder der Präsident kann die Einsichtnahme in Vorakten gegenüb
 Nr. 05.1795.02).
 
 53
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2747,7 +2788,7 @@ Präsidentin oder der Präsident und bei einem Rückzug während der
 Verhandlung das Gericht.
 
 55
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2832,7 +2873,7 @@ Wird das Urteil gemäss § 161 aufgehoben, so entfällt die Möglichkeit
 der Anfechtung durch ein ordentliches Rechtsmittel; ein bereits hängiges Appellationsverfahren wird abgebrochen.
 
 57
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2907,7 +2948,7 @@ nicht eingetreten oder fällt es nachträglich dahin, trägt die Verfahrenskoste
 im Falle eines Weiterzuges durch die Staatsanwaltschaft der Staat.
 
 59
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -2992,7 +3033,7 @@ weist die untersuchende Behörde oder die Staatsanwaltschaft an, innert einer be
 Angelegenheit weiter abzuklären.
 
 61
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -3069,7 +3110,7 @@ nimmt die Erklärung allfälliger Anschlussappellationen entgegen und
 05.0022.02).
 
 63
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -3153,7 +3194,7 @@ oder des Präsidenten der Rekurskammer
 Strafverfolgungsmassnahmen (§ 37) sind mit Beschwerde an das Appellationsgericht weiterziehbar.
 
 65
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -3233,7 +3274,7 @@ sind.
 05.0022.02).
 
 67
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -3319,7 +3360,7 @@ in Haft.
 05.0022.02).
 
 69
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
@@ -3394,7 +3435,7 @@ Das Gericht holt, wenn tunlich, vor seinem Entscheid eine Vernehmlassung der Geg
 Nr. 05.0022.02).
 
 71
-1. 1. 2007 75
+1. 7. 2009 82
 
 257.100
 
