@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.11"
 title: "Organisationsreglement der Zürcher Kantonalbank"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/191377/de"
+version: "2009-06-08"
+source: "https://www.lexfind.ch/tolv/191378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32993"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Organisationsreglement
 der Zürcher Kantonalbank
 (vom 16. Dezember 2004)1
 Der Bankrat der Zürcher Kantonalbank,
-gestützt auf § 15 Abs. 4 Ziffer 6 und § 23 des Gesetzes über die Zürcher
+gestützt auf § 15 Abs. 4 Ziff. 6 und § 23 des Gesetzes über die Zürcher
 Kantonalbank vom 28. September 19972,
 erlässt das folgende Organisationsreglement:
 A. Allgemeines
@@ -41,7 +41,7 @@ Grundsätze über die Bewirtschaftung, Begrenzung und Überwachung
 von Risiken wie im Wirtschaftsraum Zürich.
 4 Für das Geschäft im Ausland legt der Bankrat besondere Parameter fest.
 
-1. 10. 05 - 50
+1. 7. 10 - 69
 
 1
 
@@ -120,7 +120,7 @@ werden als Bürgen nicht angenommen.
 § 11. Der Betrieb der Pfandleihkasse wird durch ein Spezialregle- Pfandleihkasse
 ment des Bankrates geordnet.
 
-1. 10. 05 - 50
+1. 7. 10 - 69
 
 3
 
@@ -154,7 +154,7 @@ der Finanzplanung,
 4. der Erlass von Reglementen, wo das Gesetz über die Zürcher Kantonalbank2 und dieses Organisationsreglement es vorsehen,
 5. die Genehmigung von Spezialreglementen, welche die Generaldirektion erlässt,
 6. die Abfassung des jährlichen Geschäftsberichts,
-7. die Festlegung des Richtsatzes für variable Hypotheken,
+7. . . .6
 8. der Erlass von Bestimmungen über die Ausgabe von Partizipationsscheinen und die Rechtsstellung der Partizipanten,
 9. der Erlass von Richtlinien zur Personalpolitik im Rahmen der
 Gesamtbankstrategie,
@@ -204,7 +204,7 @@ geführt, woraus die Meinungsbildung ersichtlich wird. In Ausnahmefällen kann e
 Bankrat damit nicht eine andere Person betraut, die nicht Mitglied des
 Bankrates zu sein braucht.
 
-1. 10. 05 - 50
+1. 7. 10 - 69
 
 5
 
@@ -293,7 +293,7 @@ Kenntnis zu bringen.
 tokoll geführt, woraus die Meinungsbildung ersichtlich wird. In Ausnahmefällen kann ein Bankpräsidiumsmitglied die wörtliche Protokollierung verlangen. Das Bankpräsidium bezeichnet den Protokollführer.
 Dieser braucht nicht Mitglied des Bankpräsidiums zu sein.
 
-1. 10. 05 - 50
+1. 7. 10 - 69
 
 7
 
@@ -308,8 +308,8 @@ Befugnisse
 § 26. Ausser den im Gesetz über die Zürcher Kantonalbank2
 erwähnten Aufgaben und Befugnissen steht der Generaldirektion zu:
 1. die Organisation des Bankbetriebes sowie die Führung der Mitarbeitenden, mit Ausnahme des Personals des Inspektorates,
-2. die Orientierung des Bankrates und des Bankpräsidiums über den
-Geschäftsgang,
+2. die Orientierung des Bankrates und des Bankpräsidiums über
+den Geschäftsgang,
 3. die Vorbereitung der vom Bankpräsidium und vom Bankrat zu
 behandelnden Geschäfte,
 4. die Festlegung der Themen für die Strategien der Geschäftseinheiten im Rahmen der vom Bankrat genehmigten Gesamtbankstrategie,
@@ -320,22 +320,19 @@ Budgetierung,
 8. die Aufstellung der Jahresrechnung,
 9. die Genehmigung der Verpfändung von Vermögenswerten der
 Bank,
-10. die Festlegung von Richtlinien für Zinssätze für nicht variable
-Hypotheken und andere Hypothekarmodelle,
-11. die Festlegung der Zinssätze für Kassenobligationen und des Sparsortimentes sowie der Richtlinien im Hypothekargeschäft im Rahmen des bankrätlichen Richtsatzes,
-12. die Errichtung und Leitung von Anlagefonds sowie die Übernahme
-von weiteren Funktionen im Zusammenhang mit dem Anlagefondsgeschäft gemäss § 5 Ziffer 12 dieses Reglementes,
-13. die Festlegung der nicht vom Bankpräsidium festgelegten Gehälter,
-mit Ausnahme des Personals des Inspektorates,
+10.5 die Festlegung von Richtlinien für Zinssätze für Hypotheken (inkl.
+variable Hypotheken) und andere Hypothekarmodelle,
+11. die Festlegung der Zinssätze für Kassenobligationen und des
+Sparsortimentes sowie der Richtlinien im Hypothekargeschäft im
+Rahmen des bankrätlichen Richtsatzes,
+12. die Errichtung und Leitung von Anlagefonds sowie die Übernahme von weiteren Funktionen im Zusammenhang mit dem Anlagefondsgeschäft gemäss § 5 Ziff. 12 dieses Reglementes,
+13. die Festlegung der nicht vom Bankpräsidium festgelegten Gehälter, mit Ausnahme des Personals des Inspektorates,
 14. die Berichterstattung an die Eidgenössische Bankenkommission,
-15. der Erlass von allgemeinen Geschäftsbedingungen und Weisungen
-über die Abwicklung der Geschäfte,
-16. der Erlass eines Spezialreglementes über die Funktion Compliance,
-das der Genehmigung durch den Bankrat bedarf,
+15. der Erlass von allgemeinen Geschäftsbedingungen und Weisungen über die Abwicklung der Geschäfte,
+16. der Erlass eines Spezialreglementes über die Funktion Compliance, das der Genehmigung durch den Bankrat bedarf,
 17. der Erlass einer Compliance-Politik und die jährliche Berichterstattung über die Einhaltung der Compliance-Grundsätze innerhalb der Bank an das Bankpräsidium,
-18. die Abordnung von Vertretern der Bank in Organisationen, denen
-die Bank als Mitglied angehört, die nicht unter § 21 Ziffer 6 dieses
-Reglementes fallen.
+18. die Abordnung von Vertretern der Bank in Organisationen, denen die Bank als Mitglied angehört, die nicht unter § 21 Ziff. 6
+dieses Reglementes fallen.
 8
 
 Organisationsreglement ZKB
@@ -367,7 +364,7 @@ D. Verschiedenes
 § 31. Die Zeichnung für die Bank erfolgt kollektiv zu zweien. Die ZeichnungsGeneraldirektion regelt in einem Reglement die Abweichungen von berechtigung
 dieser Vorschrift. Dieses Reglement ist vom Bankrat und der Eidgenössischen Bankenkommission zu genehmigen.
 
-1. 10. 05 - 50
+1. 7. 10 - 69
 
 9
 
@@ -440,8 +437,12 @@ LS 951.1.
 3 SR 952.0.
 4 Von der Eidgenössischen Bankenkommission genehmigt am 17. Dezember
 2004.
+5 Fassung gemäss B des Bankrates vom 28. August 2008 (OS 65, 160). In Kraft
+seit 8. Juni 2009.
+6 Aufgehoben durch B des Bankrates vom 28. August 2008 (OS 65, 160). In
+Kraft seit 8. Juni 2009.
 2
 
-1. 10. 05 - 50
+1. 7. 10 - 69
 
 11
