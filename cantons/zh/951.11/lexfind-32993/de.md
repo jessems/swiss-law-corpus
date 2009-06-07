@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.11"
 title: "Organisationsreglement der Zürcher Kantonalbank"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/951.11-050.html"
+version: "2009-06-08"
+source: "https://zh.odat.ch/cc/951.11-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32993"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Organisationsreglement der Zürcher Kantonalbank
 
 Der Bankrat der Zürcher Kantonalbank,
 
-gestützt auf § 15 Abs. 4 Ziffer 6 und § 23 des Gesetzes über die Zürcher Kantonalbank vom 28. September 1997[^2],
+gestützt auf § 15 Abs. 4 Ziff. 6 und § 23 des Gesetzes über die Zürcher Kantonalbank vom 28. September 1997[^2],
 
 erlässt das folgende Organisationsreglement:
 
@@ -121,7 +121,7 @@ Der Betrieb der Pfandleihkasse wird durch ein Spezialreglement des Bankrates geo
 - 4. der Erlass von Reglementen, wo das Gesetz über die Zürcher Kantonalbank[^2] und dieses Organisationsreglement es vorsehen,
 - 5. die Genehmigung von Spezialreglementen, welche die Generaldirektion erlässt,
 - 6. die Abfassung des jährlichen Geschäftsberichts,
-- 7. die Festlegung des Richtsatzes für variable Hypotheken,
+- 7. . . .[^3]
 - 8. der Erlass von Bestimmungen über die Ausgabe von Partizipationsscheinen und die Rechtsstellung der Partizipanten,
 - 9. der Erlass von Richtlinien zur Personalpolitik im Rahmen der Gesamtbankstrategie,
 - 10. der Erlass der Dienst- und Gehaltsordnung,
@@ -235,15 +235,15 @@ Ausser den im Gesetz über die Zürcher Kantonalbank[^2] erwähnten Aufgaben und
 - 7. die Ausarbeitung der Mittelfrist- und Jahresplanung sowie der Budgetierung,
 - 8. die Aufstellung der Jahresrechnung,
 - 9. die Genehmigung der Verpfändung von Vermögenswerten der Bank,
-- 10. die Festlegung von Richtlinien für Zinssätze für nicht variable Hypotheken und andere Hypothekarmodelle,
+- 10. [^4] die Festlegung von Richtlinien für Zinssätze für Hypotheken (inkl. variable Hypotheken) und andere Hypothekarmodelle,
 - 11. die Festlegung der Zinssätze für Kassenobligationen und des Sparsortimentes sowie der Richtlinien im Hypothekargeschäft im Rahmen des bankrätlichen Richtsatzes,
-- 12. die Errichtung und Leitung von Anlagefonds sowie die Übernahme von weiteren Funktionen im Zusammenhang mit dem Anlagefondsgeschäft gemäss § 5 Ziffer 12 dieses Reglementes,
+- 12. die Errichtung und Leitung von Anlagefonds sowie die Übernahme von weiteren Funktionen im Zusammenhang mit dem Anlagefondsgeschäft gemäss § 5 Ziff. 12 dieses Reglementes,
 - 13. die Festlegung der nicht vom Bankpräsidium festgelegten Gehälter, mit Ausnahme des Personals des Inspektorates,
 - 14. die Berichterstattung an die Eidgenössische Bankenkommission,
 - 15. der Erlass von allgemeinen Geschäftsbedingungen und Weisungen über die Abwicklung der Geschäfte,
 - 16. der Erlass eines Spezialreglementes über die Funktion Compliance, das der Genehmigung durch den Bankrat bedarf,
 - 17. der Erlass einer Compliance-Politik und die jährliche Berichterstattung über die Einhaltung der Compliance-Grundsätze innerhalb der Bank an das Bankpräsidium,
-- 18. die Abordnung von Vertretern der Bank in Organisationen, denen die Bank als Mitglied angehört, die nicht unter § 21 Ziffer 6 dieses Reglementes fallen.
+- 18. die Abordnung von Vertretern der Bank in Organisationen, denen die Bank als Mitglied angehört, die nicht unter § 21 Ziff. 6 dieses Reglementes fallen.
 
 ###### § 27 Organisation
 
@@ -253,7 +253,7 @@ Die Organisation der Generaldirektion und die Verteilung der Aufgaben und Kompet
 
 ###### § 28 Revisionsstelle
 
-<sup>1</sup> Als Revisionsstelle nach kantonalem Recht ist sie bei der Erfüllung ihrer Aufgaben gegenüber dem Kanton und dessen Organen zur strikten Wahrung des Bankgeheimnisses nach Art. 47 des Bundesgesetzes über die Banken und Sparkassen[^3] verpflichtet.
+<sup>1</sup> Als Revisionsstelle nach kantonalem Recht ist sie bei der Erfüllung ihrer Aufgaben gegenüber dem Kanton und dessen Organen zur strikten Wahrung des Bankgeheimnisses nach Art. 47 des Bundesgesetzes über die Banken und Sparkassen[^5] verpflichtet.
 
 <sup>2</sup> Als bankengesetzliche Revisionsstelle nimmt sie die ihr vom Bundesgesetz über die Banken und Sparkassen vorgeschriebenen Aufgaben nach Massgabe des Bundesrechtes wahr.
 
@@ -303,7 +303,7 @@ Mit dem Inkrafttreten dieses Reglementes wird das Geschäftsreglement vom 23. Ok
 
 ###### § 37 Inkrafttreten/ Ausführungsbestimmungen
 
-<sup>1</sup> Dieses Organisationsreglement tritt nach der Genehmigung[^4] durch die Eidgenössische Bankenkommission am 1. Januar 2005 in Kraft.
+<sup>1</sup> Dieses Organisationsreglement tritt nach der Genehmigung[^6] durch die Eidgenössische Bankenkommission am 1. Januar 2005 in Kraft.
 
 <sup>2</sup> Der Bankrat, das Bankpräsidium und die Generaldirektion erlassen die für den Vollzug dieses Organisationsreglementes notwendigen Ausführungsbestimmungen.
 
@@ -311,5 +311,7 @@ Mit dem Inkrafttreten dieses Reglementes wird das Geschäftsreglement vom 23. Ok
 
 [^1]: OS 60, 16.
 [^2]: LS 951.1.
-[^3]: SR 952.0.
-[^4]: Von der Eidgenössischen Bankenkommission genehmigt am 17. Dezember 2004.
+[^3]: Aufgehoben durch B des Bankrates vom 28. August 2008 (OS 65, 160). In Kraft seit 8. Juni 2009.
+[^4]: Fassung gemäss B des Bankrates vom 28. August 2008 (OS 65, 160). In Kraft seit 8. Juni 2009.
+[^5]: SR 952.0.
+[^6]: Von der Eidgenössischen Bankenkommission genehmigt am 17. Dezember 2004.
