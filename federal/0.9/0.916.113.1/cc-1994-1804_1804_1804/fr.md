@@ -4,22 +4,21 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2007-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20070607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20070607-fr-pdf-a.pdf"
+version: "2009-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20090608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20090608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+Accord international de 1992 sur le sucre
+
 0.916.113.1
 
-Texte original
-
-Accord international de 1992 sur le sucre
 Conclu à Genève le 20 mars 1992
 Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 7 juin 2007)
+(Etat le 8 juin 2009)
 
 Chapitre premier
 Objectifs
@@ -28,8 +27,8 @@ Art. 1
 Objectifs
 
 Les objectifs de l’Accord international de 1992 sur le sucre (ci-après dénommé «le
-présent Accord») sont, à la lumière des termes de la résolution 93 (IV) adoptée par la
-Conférence des Nations Unies sur le commerce et le développement:
+présent Accord») sont, à la lumière des termes de la résolution 93 (IV) adoptée par
+la Conférence des Nations Unies sur le commerce et le développement:
 a)
 
 D’accroître la coopération internationale concernant les questions qui ont directement ou indirectement trait au sucre dans le monde;
@@ -66,6 +65,11 @@ Le terme «Conseil» désigne le Conseil international du sucre visé au paragra
 
 Le terme «Membre» désigne une Partie au présent Accord;
 
+4.
+
+Par «vote spécial», il convient d’entendre un vote requérant les deux tiers au
+moins des suffrages exprimés par les Membres présents et votants, à condi-
+
 RO 1994 1804; FF 1993 II 349
 1
 RO 1994 1803
@@ -76,11 +80,7 @@ RO 1994 1803
 
 Agriculture
 
-4.
-
-Par «vote spécial», il convient d’entendre un vote requérant les deux tiers au
-moins des suffrages exprimés par les Membres présents et votants, à condition que ces suffrages soient exprimés par les deux tiers au moins des Membres présents et votants;
-
+tion que ces suffrages soient exprimés par les deux tiers au moins des Membres présents et votants;
 5.
 
 Par «vote à la majorité simple», il convient d’entendre un vote requérant
@@ -127,6 +127,7 @@ fonctions définis dans le présent Accord.
 2. L’Organisation a son siège à Londres, à moins que le Conseil, par un vote spécial, n’en décide autrement.
 3. L’Organisation exerce ses fonctions par l’intermédiaire du Conseil international
 du sucre, de son Comité administratif, de son Directeur exécutif et de son personnel.
+
 2
 
 2
@@ -400,8 +401,8 @@ Art. 19
 Election au Comité administratif
 
 1. Les Membres choisis parmi les Membres versant les plus grosses contributions
-financières chaque année sont, conformément à la procédure visée aux paragraphes 1
-ou 2 de l’article 18, nommés au Comité administratif.
+financières chaque année sont, conformément à la procédure visée aux paragraphes
+1 ou 2 de l’article 18, nommés au Comité administratif.
 2. L’élection des huit Membres supplémentaires du Comité administratif se déroule
 au Conseil. Chaque Membre éligible conformément aux dispositions des paragraphes 1, 2 et 3 de l’article 18 porte sur un seul candidat toutes les voix dont il dispose
 au titre de l’article 11 et conformément aux dispositions de l’article 25. Tout Membre peut porter sur un autre candidat les voix qu’il est autorisé à utiliser en vertu du
@@ -450,8 +451,7 @@ Nomination du Directeur exécutif et de tout haut fonctionnaire conformément à
 
 c)
 
-Adoption du budget administratif et fixation des contributions conformément
-à l’article 25;
+Adoption du budget administratif et fixation des contributions conformément à l’article 25;
 
 d)
 
@@ -678,8 +678,7 @@ laquelle ils le deviennent.
 2. Si un Membre ne verse pas intégralement sa contribution au budget administratif
 dans un délai de quatre mois à compter de la date à laquelle sa contribution est exigible en vertu du paragraphe 1 du présent article, le Directeur exécutif lui demande
 d’en effectuer le paiement le plus tôt possible. Si, à l’expiration d’un délai de deux
-mois à compter de la date de la demande du Directeur exécutif, le Membre en question n’a toujours pas versé sa contribution, ses droits de vote au Conseil et au Comité
-administratif sont suspendus jusqu’au versement intégral de la contribution.
+mois à compter de la date de la demande du Directeur exécutif, le Membre en question n’a toujours pas versé sa contribution, ses droits de vote au Conseil et au Comité administratif sont suspendus jusqu’au versement intégral de la contribution.
 3. Le Conseil peut décider, par un vote spécial, qu’un Membre qui n’a pas payé sa
 contribution depuis deux ans cesse de jouir des droits reconnus aux Membres ou
 cesse d’être pris en compte aux fins du budget. Ce Membre reste tenu de verser sa
@@ -934,7 +933,6 @@ Durée, prorogation et fin de l’Accord
 1. Le présent Accord restera en vigueur jusqu’au 31 décembre 1995, à moins qu’il
 ne soit prorogé en application du paragraphe 2 du présent article ou qu’il n’y soit
 mis fin auparavant en application du paragraphe 3 de ce même article.
-
 18
 
 Ac. International de 1992 sur le sucre
@@ -971,14 +969,13 @@ Les textes du présent Accord en langues anglaise, arabe, chinoise, espagnole, f
 
 6
 
-Cet accord a été prorogé jusqu’au 31 déc. 1997 par Résolution du Conseil international du
-sucre du 1er déc. 1995 (RO 1996 1116), jusqu’au 31 déc. 1999 par Résolution du Conseil
-international du sucre du 29 mai 1997 (RO 1997 2450), jusqu’au 31 déc. 2001 par Résolution du Conseil international du sucre du 27 mai 1999 (RO 1999 2513), jusqu’au 31 déc.
-2003 par Résolution du Conseil international du sucre du 30 mai 2001 (RO 2001 2746),
-jusqu’au 31 déc. 2005 par Résolution du Conseil international du sucre du 29 mai 2003
-(RO 2003 2451), jusqu’au 31 déc. 2007 par Résolution du Conseil international du
-sucre du 26 mai 2005 (RO 2005 2643) et jusqu’au 31 déc. 2009 par Résolution du Conseil
-international du sucre du 31 mai 2007 (RO 2007 3625).
+Cet accord a été prorogé par les Résolutions du Conseil international du sucre du 1er déc.
+1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au 31 déc. 1999
+(RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du 30 mai 2001
+jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au 31 déc. 2005
+(RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du 31 mai 2007
+jusqu’au 31 déc. 2009 (RO 2007 3625) et du 28 mai 2009 jusqu'au 31 déc. 2011
+(RO 2009 3435).
 [RO 1991 454]
 
 19
@@ -1125,7 +1122,7 @@ international de 1987 sur le sucre
 
 Agriculture
 
-Champ d’application le 7 juin 20077
+Champ d’application le 8 juin 20097
 Etats parties
 
 Ratification
@@ -1144,6 +1141,7 @@ Communauté européenne
 Congo (Brazzaville)
 Corée (Sud)
 Costa Rica
+Croatie
 Côte d’Ivoire
 Cuba
 Egypte
@@ -1151,6 +1149,7 @@ Emirats arabes unis
 Equateur
 Ethiopie
 Fidji
+Ghana
 Guatemala
 Guyana
 Honduras
@@ -1161,6 +1160,7 @@ Jamaïque
 Kenya
 Lettonie
 Malawi
+Maroc
 Maurice
 Mexique
 Moldova
@@ -1168,9 +1168,6 @@ Mozambique
 Nigéria
 Ouganda
 Pakistan
-Paraguay
-Philippines
-Roumanie
 
 22 décembre
 24 décembre
@@ -1212,6 +1209,7 @@ Roumanie
 26 avril
 15 avril
 11 octobre
+3 mars
 23 mars
 14 octobre
 20 octobre
@@ -1219,6 +1217,7 @@ Roumanie
 29 décembre
 8 août
 21 décembre
+28 août
 31 mai
 24 décembre
 27 octobre
@@ -1229,6 +1228,7 @@ Roumanie
 6 novembre
 7 juillet
 13 septembre
+8 avril
 18 décembre
 16 juin
 9 juin
@@ -1236,14 +1236,12 @@ Roumanie
 19 octobre
 9 mars
 22 janvier
-19 septembre
-14 novembre
-10 décembre
 
 1992
 2007 A
 1993
 1996 A
+2008 A
 1993 A
 1994
 1998 A
@@ -1251,6 +1249,7 @@ Roumanie
 1993 A
 2002 A
 1992
+2008 A
 2006
 1992
 1998 A
@@ -1261,6 +1260,7 @@ Roumanie
 1995 A
 1994 A
 1993 A
+2009 A
 1992
 1997 A
 1998 A
@@ -1268,14 +1268,12 @@ Roumanie
 1999 A
 2007 A
 2002 A
-2005 A
-1996 A
-1999 A
 
 10 décembre
 26 avril
 10 décembre
 10 décembre
+3 mars
 10 décembre
 10 décembre
 20 octobre
@@ -1283,6 +1281,7 @@ Roumanie
 10 décembre
 8 août
 10 décembre
+28 août
 31 mai
 10 décembre
 27 octobre
@@ -1293,6 +1292,7 @@ Roumanie
 10 décembre
 10 décembre
 10 décembre
+8 avril
 10 décembre
 16 juin
 9 juin
@@ -1300,14 +1300,12 @@ Roumanie
 19 octobre
 9 mars
 22 janvier
-19 septembre
-10 décembre
-10 décembre
 
 1996
 2007
 1996
 1996
+2008
 1996
 1996
 1998
@@ -1315,6 +1313,7 @@ Roumanie
 1996
 2002
 1996
+2008
 2006
 1996
 1998
@@ -1325,6 +1324,7 @@ Roumanie
 1996
 1996
 1996
+2009
 1996
 1997
 1998
@@ -1332,9 +1332,6 @@ Roumanie
 1999
 2007
 2002
-2005
-1996
-1999
 
 7
 
@@ -1343,7 +1340,7 @@ Roumanie
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.916.113.1
 
@@ -1354,12 +1351,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Paraguay
+Philippines
+Roumanie
 Russie
 République dominicaine
 Serbie
 Suisse
 Swaziland
 Tanzanie
+Tchad
 Thaïlande
 Trinité-et-Tobago
 Tunisie
@@ -1369,12 +1370,16 @@ Vietnam
 Zambie
 Zimbabwe
 
+19 septembre
+14 novembre
+10 décembre
 7 janvier
 19 mars
 14 mai
 27 janvier
 23 décembre
 31 octobre
+11 décembre
 8 avril
 9 septembre
 11 janvier
@@ -1386,12 +1391,16 @@ Zimbabwe
 
 Entrée en vigueur
 
+2005 A
+1996 A
+1999 A
 2003 A
 1998
 2002 A
 1994
 1992
 2002 A
+2007 A
 1993
 1993
 2007 A
@@ -1401,12 +1410,16 @@ Entrée en vigueur
 2000
 1994 A
 
+19 septembre
+10 décembre
+10 décembre
 7 janvier
 19 mars
 14 mai
 10 décembre
 10 décembre
 31 octobre
+11 décembre
 10 décembre
 10 décembre
 11 janvier
@@ -1416,12 +1429,16 @@ Entrée en vigueur
 21 juin
 10 décembre
 
+2005
+1996
+1999
 2003
 1998
 2002
 1996
 1996
 2002
+2007
 1996
 1996
 2007
@@ -1434,7 +1451,6 @@ Entrée en vigueur
 Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
 Argentine
 El Salvador
-Maroc
 Panama
 Soudan
 
