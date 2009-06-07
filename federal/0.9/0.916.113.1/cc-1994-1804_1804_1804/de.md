@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2007-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20070607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20070607-de-pdf-a.pdf"
+version: "2009-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20090608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20090608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 7. Juni 2007)
+(Stand am 8. Juni 2009)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -380,6 +380,7 @@ gewählt.
 werden, die den jeweils nächstkleineren Finanzbeitrag leisten bzw. mit Mitgliedern,
 die sich der Wahl stellen. Nach Benennung dieser zehn Exekutivausschussmitglieder
 werden aus der Mitte der verbleibenden Ratsmitglieder weitere acht Ausschussmitglieder gewählt.
+
 7
 
 0.916.113.1
@@ -553,7 +554,8 @@ vollen Stimmenzahl gerundet werden.
 
 d)
 
-Stimmen gemäss dem Anhang, die zum Zeitpunkt des Inkrafttretens des Übereinkommens nicht zugeteilt sind, werden auf die Mitglieder, die über
+Stimmen gemäss dem Anhang, die zum Zeitpunkt des Inkrafttretens des
+Übereinkommens nicht zugeteilt sind, werden auf die Mitglieder, die über
 mehr als die im Anhang genannten sechs Stimmen verfügen, verteilt. Diese
 nicht zugeteilten Stimmen werden entsprechend dem Anteil der im Anhang
 aufgeführten Stimmen an der Gesamtstimmenzahl an alle Mitglieder mit
@@ -953,9 +955,9 @@ Der arabische, englische, französische, russische und spanische Wortlaut dieses
 Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom
 1. Dez. 1995 (AS 1996 1116), bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997
 (AS 1997 2450) , bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999
-2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746), bis 31.
-Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451) und bis 31. Dez. 2007
-mit der Resolution vom 26. Mai 2005 (AS 2005 2643).
+2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746), bis
+31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451), bis 31. Dez. 2007
+mit der Resolution vom 26. Mai 2005 (AS 2005 2643) und bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435).
 [AS 1991 454]
 
 19
@@ -1095,7 +1097,7 @@ wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internat
 
 Internationales Zucker-Übereinkommen von 1992
 
-Geltungsbereich am 7. Juni 20078
+Geltungsbereich am 8. Juni 20098
 Vertragsstaaten
 
 Ratifikation
@@ -1117,6 +1119,7 @@ Ecuador
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Fidschi
+Ghana
 Guatemala
 Guyana
 Honduras
@@ -1128,9 +1131,11 @@ Kenia
 Kolumbien
 Kongo (Brazzaville)
 Korea (Süd-)
+Kroatien
 Kuba
 Lettland
 Malawi
+Marokko
 Mauritius
 Mexiko
 Moldau
@@ -1140,9 +1145,6 @@ Pakistan
 Paraguay
 Philippinen
 Rumänien
-Russland
-Sambia
-Schweiz
 
 20. Oktober
 1998 B
@@ -1181,6 +1183,8 @@ Schweiz
 
 20. November 1992
 21. Dezember 1992
+28. August
+2008 B
 31. Mai
 2006
 24. Dezember 1992
@@ -1200,11 +1204,15 @@ Schweiz
 2007 B
 15. April
 1993
+3. März
+2008 B
 14. Oktober
 1994
 7. Juli
 1994 B
 13. September 1993 B
+8. April
+2009 B
 18. Dezember 1992
 16. Juni
 1997 B
@@ -1219,15 +1227,11 @@ Schweiz
 19. September 2005 B
 14. November 1996 B
 10. Dezember 1999 B
-7. Januar
-2003 B
-21. Juni
-2000
-27. Januar
-1994
 
 10. Dezember 1996
 10. Dezember 1996
+28. August
+2008
 31. Mai
 2006
 10. Dezember 1996
@@ -1244,9 +1248,13 @@ Schweiz
 26. April
 2007
 10. Dezember 1996
+3. März
+2008
 10. Dezember 1996
 10. Dezember 1996
 10. Dezember 1996
+8. April
+2009
 10. Dezember 1996
 16. Juni
 1997
@@ -1261,16 +1269,11 @@ Schweiz
 19. September 2005
 10. Dezember 1996
 10. Dezember 1999
-7. Januar
-2003
-21. Juni
-2000
-10. Dezember 1996
 
 8
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 21
 
@@ -1285,6 +1288,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Russland
+Sambia
+Schweiz
 Serbien
 Simbabwe
 Südafrika
@@ -1292,6 +1298,7 @@ Swasiland
 Tansania
 Thailand
 Trinidad und Tobago
+Tschad
 Tunesien
 Türkei
 Uganda
@@ -1300,6 +1307,12 @@ Ungarn
 Vereinigte Arabische Emirate
 Vietnam
 
+7. Januar
+2003 B
+21. Juni
+2000
+27. Januar
+1994
 14. Mai
 2002 B
 14. Dezember 1994 B
@@ -1310,6 +1323,7 @@ Vietnam
 8. April
 1993
 9. September 1993
+11. Dezember 2007 B
 11. Januar
 2007 B
 21. Januar
@@ -1324,6 +1338,11 @@ Vietnam
 2007 B
 16. November 2000 B
 
+7. Januar
+2003
+21. Juni
+2000
+10. Dezember 1996
 14. Mai
 2002
 10. Dezember 1996
@@ -1333,6 +1352,7 @@ Vietnam
 2002
 10. Dezember 1996
 10. Dezember 1996
+11. Dezember 2007
 11. Januar
 2007
 21. Januar
@@ -1348,7 +1368,6 @@ Vietnam
 Folgende Staaten wenden das Übereinkommen gemäss Artikel 39 vorläufig an:
 Argentinien
 El Salvador
-Marokko
 Panama
 Sudan
 
