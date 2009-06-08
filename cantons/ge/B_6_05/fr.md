@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175997/fr"
+version: "2009-06-09"
+source: "https://www.lexfind.ch/tolv/175999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -123,7 +123,10 @@ Chapitre I Election et composition
 Art. 4 Election
 Le conseil municipal est élu pour une durée de 4 ans, selon le mode et la procédure prévus par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 Art. 5 Composition
-Il se compose de : Habitants
+Il se compose de :
+
+Habitants
+
 1. 9 membres dans les communes jusqu’à
 
 600
@@ -207,6 +210,7 @@ Art. 7 Incompatibilités
 a) magistrats communaux
 
 1 Les conseillers administratifs, les maires et les adjoints des communes de plus de 800 habitants ne peuvent pas siéger au conseil municipal.
+
 b) fonctionnaires communaux
 
 2 Les fonctionnaires communaux peuvent faire partie du conseil municipal sous réserve d’une disposition contraire du statut du personnel.
@@ -296,6 +300,7 @@ Art. 20 Quorum de vote
 Majorité simple
 
 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple.
+
 Majorité qualifiée
 
 2 Les délibérations portant sur la clause d’urgence, l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels,
@@ -388,8 +393,8 @@ p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
 r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction; (16)
 s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu en cinquième zone dont la surface de plancher habitable excède 25% de la surface du
-terrain;
 
+terrain;
 t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 u) la création de groupements intercommunaux, l’adhésion de la commune et son retrait;
 v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
@@ -398,7 +403,7 @@ x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toute
 ou le maire de préaviser sur ces demandes;(10)
 y) la validité des initiatives municipales; (5)
 z) le préavis à donner sur les plans localisés de chemin pédestre. (13)
-2 Le Conseil municipal peutégalement adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des
+2 Le conseil municipal peutégalement adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des
 communes. (18)
 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
 Art. 30A(7) Fonctions consultatives
@@ -474,8 +479,8 @@ Art. 36D(5) Acceptation
 1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
-contreprojet.
 
+contreprojet.
 Art. 36E (5) Refus
 Sans contreprojet
 
@@ -555,13 +560,14 @@ c) de présenter au conseil municipal le budget annuel 2 semaines au moins avant
 d) de présenter au conseil municipal 2 semaines au moins avant la délibération, le compte de fonctionnement, le compte d’investissement, le compte de variation de la fortune et
 le compte rendu financier qui doit contenir le bilan et les tableaux demandés par le département chargé de la surveillance des communes (ci-après : le département);(9)
 e) de présenter au conseil municipal un rapport administratif annuel;
-f) d’assermenter les agents de sécurité municipaux, les agents municipaux ainsi que les autres personnes qui sont tenues au secret par une disposition légale expresse; (12)
+f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que les autres personnes qui sont tenues au secret par une disposition
+légale expresse; (12)
 g) d’exécuter les délibérations du conseil municipal;
 h) de préaviser sur tous les objets qui ne sont pas expressément de la compétence du conseil municipal;
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
+
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
-
 l) de conclure des baux dont la durée n’excède pas 12 ans;
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
@@ -642,9 +648,9 @@ Le Conseil d’Etat peut se faire représenter aux séances du conseil municipal
 Art. 63 Information aux communes
 1 Les départements doivent informer les communes des problèmes de portée générale concernant ces dernières, notamment avant de prendre toute décision d’exécution.
 2 A leur demande, les autorités communales doivent être entendues.
+
 Art. 64 Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut pas être suivi, le département concerné est tenu de l’en informer par écrit,
-
 avec motifs à l’appui.
 Art. 65(17) Registres
 Le Conseil d’Etat statue par voie de règlement sur la tenue des registres communaux.
@@ -724,9 +730,9 @@ Art. 76(9) Inscription d’office
 charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter le nombre des centimes additionnels.
 Art. 77 Equilibre du budget
 1 Le budget de fonctionnement de la commune doit être équilibré. (9)
+
 2 Toutefois, la commune peut présenter un budget de fonctionnement comportant un excédent de charges à concurrence maximale de ses amortissements, pour autant que cet
 excédent soit couvert par sa fortune nette.(9)
-
 3 Le règlement fixe les conditions d’application. (6)
 4 Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les
 charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.(9)
@@ -778,7 +784,7 @@ sur la procédure administrative, du 12 septembre 1985.
 Art. 86(15) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours au Tribunal administratif, ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause.
 2 Le Tribunal administratif peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
-Art. 86A(15) Personnel communal
+Art. 86A(15)(a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
 personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
@@ -873,6 +879,12 @@ Entrée en vigueur
 01.07.2008
 01.01.2009
 
+03.04.2009
+—
+
+09.06.2009
+—
+
 Modifications :
 1. n.t. : 86/2
 2. n.t. : 54/1
@@ -907,3 +919,5 @@ a. : 27
 28. n.t. : 23
 29. n. : (d. : 86A/2 >> 86A/1) 86A/2;
 a. : 86A/1, 86A/3, 86A/4
+30. n.t. : 30A/2
+a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
