@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convenzione internazionale del 1992 del 27 novembre 1992 sull'istituzione di un Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento da idrocarburi (Convenzione del 1992 sull'istituzione del Fondo)"
 lang: "it"
-version: "2006-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20061010/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20061010-it-pdf-a.pdf"
+version: "2009-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20090609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20090609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2005
 Entrata in vigore per la Svizzera il 10 ottobre 2006
 
-(Stato 10 ottobre 2006)
+(Stato 9 giugno 2009)
 
 Disposizioni generali
 Art. 1
@@ -49,7 +49,7 @@ aggiunti alcuni distillati (detti anche greggi «flussati» o «ricostituiti»);
 RU 2007 1913; FF 1995 IV 229
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
-presente Raccolta.)
+presente Raccolta.
 2
 Art. 1 cpv. 1 lett. b del DF dell'11 dic. 1995 ( RU 1998 1015).
 3
@@ -109,7 +109,7 @@ ii) nella zona economica esclusiva di uno Stato contraente, definita conformemen
 istituito tale zona, in una fascia di mare, determinata da quello Stato in
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -225,7 +225,7 @@ alla presente Convenzione può essere corrisposto anche se il proprietario della
 4
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -310,7 +310,7 @@ della persona indennizzata.
 6
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -410,7 +410,7 @@ paragrafo 2 lettera a) e quelli ricevuti in base all’articolo 12 paragrafo 2 l
 8
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -488,7 +488,7 @@ che restano in carica sino alla seguente sessione ordinaria;
 10
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -565,9 +565,9 @@ loro assistenza è necessaria per il regolamento delle domande introdotte contro
 
 e)
 
-adottare tutte le misure per la liquidazione delle richieste di risarcimento presentate al Fondo, nei limiti e alle condizioni fissate dal regolamento interno,
-inclusa la liquidazione finale delle richieste di risarcimento senza la previa
-approvazione dell’assemblea ove il regolamento interno lo preveda;
+adottare tutte le misure per la liquidazione delle richieste di risarcimento
+presentate al Fondo, nei limiti e alle condizioni fissate dal regolamento interno, inclusa la liquidazione finale delle richieste di risarcimento senza la
+previa approvazione dell’assemblea ove il regolamento interno lo preveda;
 
 f)
 
@@ -586,7 +586,7 @@ giorno, i rendiconti e le informazioni richiesti per i lavori dell’assemblea e
 dei suoi organi sussidiari.
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -680,7 +680,7 @@ più presto il centoventesimo giorno successivo a tale data.
 14
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
@@ -741,10 +741,12 @@ annui erogabili relativamente agli idrocarburi soggetti a contributo ricevuti da
 singolo Stato contraente in un anno solare non può essere superiore al 27,5 per cento
 dell’importo totale dei contributi annui relativi a quell’anno solare, in conformità
 con il Protocollo del 1992 di emendamento alla Convenzione del 1971 sull’istituzione del Fondo.
-2. Se, applicando le disposizioni dell’articolo 12 paragrafi 2 e 3, risulta che l’importo totale dei contributi erogabili da parte dei contribuenti in un singolo Stato contraente relativamente a un certo anno solare è superiore al 27,5 per cento del totale dei
-contributi annui, i contributi erogabili da parte di tutti i contribuenti in quello Stato
-saranno ridotti pro rata, in modo tale che i contributi totali corrispondano al 27,5 per
-cento del totale dei contributi annui versati al Fondo relativamente a quell’anno.
+2. Se, applicando le disposizioni dell’articolo 12 paragrafi 2 e 3, risulta che
+l’importo totale dei contributi erogabili da parte dei contribuenti in un singolo Stato
+contraente relativamente a un certo anno solare è superiore al 27,5 per cento del
+totale dei contributi annui, i contributi erogabili da parte di tutti i contribuenti in
+quello Stato saranno ridotti pro rata, in modo tale che i contributi totali corrispondano al 27,5 per cento del totale dei contributi annui versati al Fondo relativamente a
+quell’anno.
 3. Se i contributi erogabili da parte delle persone in un determinato Stato contraente
 sono ridotti in base al paragrafo 2 del presente articolo, i contributi erogabili da parte
 delle persone in tutti gli altri Stati contraenti sono aumentati pro rata, al fine di
@@ -777,13 +779,14 @@ Fondo sarà rappresentato dal presidente dell’assemblea del Fondo.
 
 c)
 
-L’amministratore nonché il personale e gli esperti da lui nominati che espletano le proprie mansioni ai sensi della presente Convenzione e della Convenzione del 1971 sull’istituzione del Fondo, non violano le disposizioni
+L’amministratore nonché il personale e gli esperti da lui nominati che espletano le proprie mansioni ai sensi della presente Convenzione e della Con-
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
 0.814.292
 
+venzione del 1971 sull’istituzione del Fondo, non violano le disposizioni
 dell’articolo 30 della presente Convenzione nella misura in cui assolvono i
 loro doveri in conformità con il presente articolo.
 d)
@@ -821,8 +824,8 @@ riferimenti agli Stati contraenti di quel Protocollo.
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione il 10 ottobre 20067
-Stati Parte
+Campo d'applicazione il 9 giugno 20097
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -833,6 +836,7 @@ Angola
 Antigua e Barbuda
 Argentina*
 Australia
+Azerbaigian
 Bahamas
 Bahrein
 Barbados
@@ -854,7 +858,9 @@ Corea (Sud)*
 Croazia
 Danimarca
 Dominica
-Emirati arabi uniti
+Dominicana, Repubblica
+Ecuador
+Emirati Arabi Uniti
 Estonia
 Figi
 Filippine
@@ -862,11 +868,6 @@ Finlandia
 Francia
 Gabon
 Georgia
-Germania*
-Ghana
-Giamaica
-Giappone
-Gibuti
 
 30 giugno
 11 giugno
@@ -874,6 +875,7 @@ Gibuti
 14 giugno
 13 ottobre
 9 ottobre
+16 luglio
 1° aprile
 3 maggio
 7 febbraio
@@ -892,6 +894,7 @@ Gibuti
 2000 A
 2000 A
 1995 A
+2004
 1997 A
 1996 A
 1998 A
@@ -910,6 +913,7 @@ Gibuti
 14 giugno
 13 ottobre
 9 ottobre
+16 luglio
 1° aprile
 3 maggio
 7 febbraio
@@ -928,6 +932,7 @@ Gibuti
 2001
 2001
 1996
+2005
 1998
 1997
 1999
@@ -949,6 +954,8 @@ Gibuti
 12 gennaio
 30 maggio
 31 agosto
+24 giugno
+11 dicembre
 19 novembre
 8 agosto
 30 novembre
@@ -957,11 +964,6 @@ Gibuti
 29 settembre
 31 maggio
 18 aprile
-29 settembre
-3 febbraio
-24 giugno
-24 agosto
-8 gennaio
 
 1999
 1997 A
@@ -972,6 +974,8 @@ Gibuti
 1998 A
 1995
 2001 A
+1999 A
+2007 A
 1997 A
 2004 A
 1999 A
@@ -980,11 +984,6 @@ Gibuti
 1994
 2002 A
 2000 A
-1994
-2003 A
-1997 A
-1994 A
-2001 A
 
 5 gennaio
 12 maggio
@@ -995,6 +994,8 @@ Gibuti
 12 gennaio
 30 maggio
 31 agosto
+24 giugno
+11 dicembre
 19 novembre
 8 agosto
 30 novembre
@@ -1003,11 +1004,6 @@ Gibuti
 30 maggio
 31 maggio
 18 aprile
-30 maggio
-3 febbraio
-24 giugno
-30 maggio
-8 gennaio
 
 2000
 1998
@@ -1018,6 +1014,8 @@ Gibuti
 1999
 1996
 2002
+2000
+2008
 1998
 2005
 2000
@@ -1026,11 +1024,6 @@ Gibuti
 1996
 2003
 2001
-1996
-2004
-1997
-1996
-2002
 
 7
 
@@ -1038,119 +1031,125 @@ Gibuti
 
 Entrata in vigore
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
-da idrocarburi - Conv.
+da idrocarburi. Conv.
 
-Stati Parte
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Germania*
+Ghana
+Giamaica
+Giappone
+Gibuti
 Grecia
-9 ottobre
 Grenada
-7 gennaio
 Guinea
-2 ottobre
 India
-21 giugno
+Iran
 Irlanda*
-15 maggio
 Islanda
-13 novembre
+Isole Cook
 Isole Marshall
-16 ottobre
 Israele
-21 ottobre
 Italia
-16 settembre
 Kenya
-2 febbraio
+Kiribati
 Lettonia
-6 aprile
 Liberia
-5 ottobre
 Lituania
-27 giugno
 Lussemburgo
-21 novembre
 Madagascar
-21 maggio
 Malaysia
-9 giugno
 Maldive
-20 maggio
 Malta
-6 gennaio
 Marocco
-22 agosto
 Maurizio*
-6 dicembre
 Messico
-13 maggio
 Monaco
-8 novembre
 Mozambico
-26 aprile
 Namibia
-18 dicembre
 Nigeria
-24 maggio
 Norvegia
-3 aprile
 Nuova Zelanda*
-25 giugno
 Oman
-8 luglio
 Paesi Bassi
-15 novembre
-Antille Olandesi
-21 dicembre
+Antille olandesi
 Panama
-18 marzo
 Papua Nuova Guinea
-23 gennaio
 Polonia
-21 dicembre
 Portogallo
+
+29 settembre
+3 febbraio
+24 giugno
+24 agosto
+8 gennaio
+9 ottobre
+7 gennaio
+2 ottobre
+21 giugno
+5 novembre
+15 maggio
 13 novembre
-Qatar
-20 novembre
-Regno Unito
-29 settembre
-Akrotiri e Dhekelia
-20 febbraio
-Anguilla
-20 febbraio
-Bermuda
-20 febbraio
-Gibilterra
-15 maggio
-Guernesey
-20 febbraio
-Isola di Man
-29 settembre
-Isole Caimane
-15 maggio
-Isole Falkland e dipendenze 29 settembre
+12 marzo
+16 ottobre
+21 ottobre
+16 settembre
+2 febbraio
+5 febbraio
+6 aprile
+5 ottobre
+27 giugno
+21 novembre
+21 maggio
+9 giugno
+20 maggio
+6 gennaio
+22 agosto
+6 dicembre
+13 maggio
+8 novembre
+26 aprile
+18 dicembre
+24 maggio
+3 aprile
+25 giugno
+8 luglio
+15 novembre
+21 dicembre
+18 marzo
+23 gennaio
+21 dicembre
+13 novembre
 
 0.814.292
 
 Entrata in vigore
 
+1994
+2003 A
+1997 A
+1994 A
+2001 A
 1995
 1998 A
 2002 A
 2000 A
+2008 A
 1997 A
 1998 A
+2007 A
 1995 A
 2004 A
 1999 A
 2000 A
+2007 A
 1998 A
 1995 A
 2000 A
@@ -1175,27 +1174,25 @@ Entrata in vigore
 2001 A
 1999
 2001 A
-2001 A
-1994 A
-1998
-1998
-1998
-1998
-1998
-1994
-1998
-1994
 
+30 maggio
+3 febbraio
+24 giugno
+30 maggio
+8 gennaio
 9 ottobre
 7 gennaio
 2 ottobre
 21 giugno
+5 novembre
 16 maggio
 13 novembre
+12 marzo
 16 ottobre
 21 ottobre
 16 settembre
 2 febbraio
+5 febbraio
 6 aprile
 5 ottobre
 27 giugno
@@ -1220,27 +1217,25 @@ Entrata in vigore
 23 gennaio
 21 dicembre
 13 novembre
-20 novembre
-30 maggio
-20 febbraio
-20 febbraio
-20 febbraio
-15 maggio
-20 febbraio
-30 maggio
-15 maggio
-30 maggio
 
 1996
+2004
+1997
+1996
+2002
+1996
 1999
 2003
 2001
+2009
 1998
 1999
+2008
 1996
 2005
 2000
 2001
+2008
 1999
 1996
 2001
@@ -1265,91 +1260,158 @@ Entrata in vigore
 2002
 2000
 2002
-2002
-1996
-1998
-1998
-1998
-1998
-1998
-1996
-1998
-1996
+
 19
 
 0.814.292
 
-Stati Parte
-
-(Georgia del Sud e Isole
-Sandwich del Sud)
-Isole Turche e Caicos
-Isole Vergini britanniche
-Jersey
-Montserrat
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
-Terra antartica britannica
-Territorio britannico
-dell’Oceano Indiano
-Gruppo Pitcairn (Ducie,
-Oeno, Henderson e
-Pitcairn)
-Repubblica Dominicana
-Russia
-Saint Lucia
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
-Samoa
-Seicelle
-Sierra Leone
-Singapore
-Slovenia
-Spagna*
-Sri Lanka
-Sudafrica
-Svezia
-Svizzera
-Tanzania
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia*
-Tuvalu
-Uruguay
-Vanuatu
-Venezuela
-*
-
-20
+Stati partecipanti
 
 Protezione dell'equilibrio ecologico
 
 Ratifica
 Adesione (A)
 
+Qatar
+20 novembre
+Regno Unito
+29 settembre
+Akrotiri e Dhekelia
+20 febbraio
+Anguilla
+20 febbraio
+Bermuda
+20 febbraio
+Gibilterra
+15 maggio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+20 febbraio
+Guernesey
+20 febbraio
+Isola di Man
+29 settembre
+Isole Caimane
+15 maggio
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
+29 settembre
+Isole Turche e Caicos
+20 febbraio
+Isole Vergini britanniche
+20 febbraio
+Jersey
+29 settembre
+Montserrat
+29 settembre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+15 maggio
+Terra antartica britannica
+20 febbraio
+Territorio britannico dell'Oceano
+Indiano
+20 febbraio
+Russia
+20 marzo
+Saint Kitts e Nevis
+2 marzo
+Saint Lucia
+20 maggio
+Saint Vincent e Grenadine
+9 ottobre
+Samoa
+1° febbraio
+Seicelle
+23 luglio
+Sierra Leone
+4 giugno
+Singapore
+31 dicembre
+Siria
+24 aprile
+Slovenia
+19 luglio
+Spagna*
+6 luglio
+Sri Lanka
+22 gennaio
+Sudafrica
+1° ottobre
+Svezia
+25 maggio
+Svizzera
+10 ottobre
+Tanzania
+19 novembre
+Tonga
+10 dicembre
+Trinidad e Tobago
+6 marzo
+Tunisia
+29 gennaio
+Turchia*
+17 agosto
+
+20
+
 Entrata in vigore
 
-20 febbraio
-20 febbraio
-29 settembre
-29 settembre
+2001 A
+1994 A
+1998
+1998
+1998
+1998
 
+20 novembre
+30 maggio
+20 febbraio
+20 febbraio
+20 febbraio
+15 maggio
+
+2002
+1996
+1998
+1998
+1998
+1998
+
+1998
+1998
+1994
+1998
+
+20 febbraio
+20 febbraio
+30 maggio
+15 maggio
+
+1998
+1998
+1996
+1998
+
+1994
 1998
 1998
 1994
 1994
 
+30 maggio
 20 febbraio
 20 febbraio
 30 maggio
 30 maggio
 
+1996
 1998
 1998
 1996
 1996
+
+1998
+1998
 
 15 maggio
 20 febbraio
@@ -1357,56 +1419,16 @@ Entrata in vigore
 1998
 1998
 
-15 maggio
-20 febbraio
-
 1998
-1998
-
-20 febbraio
-
-1998
-
-20 febbraio
-
-1998
-
-20 febbraio
-24 giugno
-20 marzo
-20 maggio
-2 marzo
-9 ottobre
-1° febbraio
-23 luglio
-4 giugno
-31 dicembre
-19 luglio
-6 luglio
-22 gennaio
-1° ottobre
-25 maggio
-10 ottobre
-19 novembre
-10 dicembre
-6 marzo
-29 gennaio
-17 agosto
-30 giugno
-9 luglio
-18 febbraio
-22 luglio
-
-1998
-1999 A
 2000 A
-2004 A
 2005 A
+2004 A
 2001 A
 2002 A
 1999 A
 2001 A
 1997 A
+2009 A
 2000 A
 1995 A
 1999 A
@@ -1418,21 +1440,17 @@ Entrata in vigore
 2000 A
 1997 A
 2001 A
-2004 A
-1997 A
-1999 A
-1998 A
 
 20 febbraio
-24 giugno
 20 marzo
-20 maggio
 2 marzo
+20 maggio
 9 ottobre
 1° febbraio
 23 luglio
 4 giugno
 31 dicembre
+24 aprile
 19 luglio
 16 maggio
 22 gennaio
@@ -1444,21 +1462,17 @@ Entrata in vigore
 6 marzo
 29 gennaio
 17 agosto
-30 giugno
-9 luglio
-18 febbraio
-22 luglio
 
 1998
-2000
 2001
-2005
 2006
+2005
 2002
 2003
 2000
 2002
 1998
+2010
 2001
 1998
 2000
@@ -1470,7 +1484,47 @@ Entrata in vigore
 2001
 1998
 2002
+
+Fondo internazionale per il risarcimento dei danni dovuti ad inquinamento
+da idrocarburi. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Tuvalu
+Ungheria
+Uruguay
+Vanuatu
+Venezuela
+
+30 giugno
+30 marzo
+9 luglio
+18 febbraio
+22 luglio
+
+*
+
+0.814.292
+
+Entrata in vigore
+
+2004 A
+2007 A
+1997 A
+1999 A
+1998 A
+
+30 giugno
+30 marzo
+9 luglio
+18 febbraio
+22 luglio
+
 2005
+2008
 1998
 2000
 1999
@@ -1481,3 +1535,11 @@ consultati sul sito Internet dell’Organizzazione marittima internazionale (IMO
 http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
+
+21
+
+0.814.292
+
+22
+
+Protezione dell'equilibrio ecologico
