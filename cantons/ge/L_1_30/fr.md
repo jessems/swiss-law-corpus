@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2009-04-28"
-source: "https://www.lexfind.ch/tolv/172420/fr"
+version: "2009-06-09"
+source: "https://www.lexfind.ch/tolv/172421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -40,20 +40,27 @@ fédérales et les besoins du canton, il en est également tenu compte.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
-Art. 3 Etudes de base
-1 Le département effectue des études de base en collaboration avec les autres services cantonaux exerçant des activités ayant des effets dans le domaine de l’aménagement du
-territoire et dans celui de la protection de l’environnement.(23)
-Projet de concept de l’aménagement
+Art. 3 (48) Elaboration et contenu du plan directeur cantonal
+1 Le plan directeur cantonal est un document destiné notamment à la coordination avec la Confédération et les cantons ainsi qu'avec les régions limitrophes. Il comprend le concept de
+l'aménagement cantonal, ainsi que le schéma directeur cantonal, et renseigne sur les données de base, les coordinations réglées, les coordinations en cours et les informations
+préalables.
+Etudes de base
 
-2 Le département établit une première synthèse de ces études et dégage des principes qui constituent le projet de concept de l’aménagement cantonal. Le projet de concept comporte,
-d’une part, des principes généraux pour l’organisation future du territoire cantonal ainsi que les objectifs retenus et, d’autre part, des principes particuliers pour chaque domaine d’étude.
-Les principes sont accompagnés de propositions de mesures d’application.
-Concept de la protection de l’environnement
+2 Le département effectue des études de base en collaboration avec les autres services cantonaux exerçant des activités ayant des effets dans le domaine de l'aménagement du
+territoire et dans celui de la protection de l'environnement.
+Projet de concept de l'aménagement
 
-3 Le département tient compte du concept cantonal de la protection de l’environnement. (23)
+3 Le département établit une première synthèse de ces études et dégage des principes qui constituent le projet de concept de l'aménagement cantonal. Le projet de concept comporte,
+d'une part, des principes généraux pour l'organisation future du territoire cantonal ainsi que les objectifs retenus et, d'autre part, des principes particuliers pour chaque domaine d'étude.
+A cet effet, il tient compte des concepts et des planifications d’importance cantonale relevant de ces autres domaines. Les principes sont accompagnés de propositions de mesures
+d'application.
+Projet de schéma directeur cantonal
+
+4 Se fondant sur le concept de l'aménagement cantonal et les études de base, le département établit des cartes et des fiches de mesures dont l'ensemble constitue le schéma
+directeur cantonal.
 Art. 4 Commission pour l’aménagement du territoire
-1 Il est institué une commission consultative cantonale pour l’aménagement du territoire (ci-après : la commission) qui participe avec le département à la définition du projet de concept
-de l’aménagement cantonal.
+1 Il est institué une commission consultative cantonale pour l'aménagement du territoire (ci-après : la commission) qui participe avec le département à la définition des projets de
+concept de l'aménagement cantonal et de schéma directeur cantonal. (48)
 2 La commission est également chargée de participer, avec le département, au développement du Projet d’agglomération franco-valdo-genevois. Dans ce cadre, elle a pour mission :
 a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois;
 b) d’assurer un accompagnement de ce projet;
@@ -73,47 +80,41 @@ h) 20 membres représentatifs des organismes et milieux intéressés par les que
 4 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci. (47)
 5 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés selon la nature des objets et documents qu’elles
 ont à traiter. Les dossiers traités par les sous-commissions font l’objet d’un rapport soumis à la commission plénière. (47)
-Art. 5 Information
-1 Le projet de concept de l’aménagement cantonal fait l’objet d’une large information du public, en particulier par la voie de la presse.
+Art. 5 (48) Information, consultation et adoption
+1 Le projet de concept de l'aménagement cantonal et le projet de schéma directeur cantonal font l'objet d'une large information du public, en particulier par la voie de la presse, de
+manière consécutive ou simultanée.
 Enquête publique
 
-2 Il est soumis à une enquête publique, d’une durée de 60 jours.
-3 Les communes se déterminent sous forme d’avis de leur conseil municipal dans un délai de 4 mois après le terme de l’enquête publique.
-Art. 6 Prononcé du Grand Conseil
-Le Conseil d’Etat adresse un rapport au Grand Conseil sur le projet de concept de l’aménagement cantonal en vue de son approbation. Le Grand Conseil se prononce sous forme de
-résolution dans un délai de 6 mois dès réception du rapport.
-Art. 7 Schéma directeur cantonal
-1 Se fondant sur le concept de l’aménagement cantonal approuvé par le Grand Conseil et les études de base, le département établit des plans sectoriels dont l’ensemble constitue le
-schéma directeur cantonal.
-2 Le schéma directeur cantonal indique dans chaque domaine correspondant aux plans sectoriels les projets en cours touchant à l’aménagement du territoire pour une échéance
-moyenne (10-15 ans).
-3 Par plans sectoriels, il faut entendre les études faites dans les divers secteurs relevant de l’aménagement du territoire comportant, sous forme de dossiers techniques, aussi bien les
-plans d’affectation du sol en vigueur, que les projets en cours et les études à entreprendre en application du concept.
-Art. 8 Plan directeur cantonal
-1 Le plan directeur cantonal est un document destiné notamment à la coordination avec la Confédération et les cantons ainsi qu’avec les régions limitrophes. Il comprend le concept de
-l’aménagement cantonal, ainsi que le schéma directeur cantonal, et renseigne sur les données de base, les mesures arrêtées, les questions en suspens et les informations préalables.
-2 Le projet de plan directeur cantonal fait l’objet d’une large information du public, en particulier par la voie de la presse.
-3 Sur proposition du Conseil d’Etat, le Grand Conseil adopte, sous forme de résolution, le plan directeur cantonal établi conformément à l’article 8 de la loi fédérale.
-4 L’approbation du plan directeur cantonal par le Conseil fédéral fait l’objet d’une publication dans la Feuille d’avis officielle. Conformément à l’article 9, alinéa 1, de la loi fédérale, le
-plan directeur a force obligatoire pour les autorités.
-5 Un exemplaire est déposé au département et dans les communes où il peut être consulté.
-Art. 9 Modification du plan directeur cantonal
+2 Ils sont soumis à une enquête publique, d'une durée de 60 jours, de manière consécutive ou simultanée.
+3 Les communes se déterminent sur le projet de concept de l'aménagement cantonal et le projet de schéma directeur cantonal sous forme de résolution de leur conseil municipal dans
+un délai de 4 mois après le terme de l'enquête publique.
+Prononcé du Grand Conseil
 
-1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies, proposer des modifications du plan directeur en s’adressant à cet effet
-au Conseil d’Etat.
-2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 8).
+4 Le Conseil d'Etat adresse un rapport au Grand Conseil sur le projet de concept de l'aménagement cantonal en vue de son approbation. Le Grand Conseil se prononce sous forme de
+résolution dans un délai de 6 mois dès réception du rapport.
+5 Le Conseil d'Etat adresse un rapport au Grand Conseil sur le projet de schéma directeur cantonal. Sur proposition du Conseil d'Etat, le Grand Conseil adopte, sous forme de
+résolution dans un délai de 6 mois dès réception du rapport, le plan directeur cantonal.
+6 L'approbation du plan directeur cantonal par le Conseil fédéral fait l'objet d'une publication dans la Feuille d'avis officielle. Conformément à l'article 9, alinéa 1, de la loi fédérale, le
+plan directeur a force obligatoire pour les autorités.
+7 Un exemplaire est déposé au département et dans les communes où il peut être consulté.
+Art. 6 (48) Modification du plan directeur cantonal
+1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies, proposer des modifications du plan directeur cantonal en s’adressant à
+cet effet au Conseil d’Etat.
+2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
-au Conseil fédéral.
+
+pour approbation à l’office fédéral compétent.
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
-Art. 10 Réexamen
+Art. 7 (48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
-2 La procédure des articles 3 à 8 doit être suivie.
-Art. 11 Avancement des études d’aménagement
-L’office fédéral de l’aménagement du territoire est tenu au courant de l’avancement des études d’aménagement faites dans le cadre de l’élaboration du concept de l’aménagement
-cantonal et du plan directeur. Il en est de même pour les projets d’adaptation et de remaniement de ce dernier.
+2 La procédure des articles 3 à 5 doit être suivie.
+Art. 8 (48) Avancement des études d’aménagement
+L’office fédéral compétent est tenu au courant de l’avancement des études d’aménagement faites dans le cadre de l’élaboration du plan directeur cantonal. Il en est de même pour les
+projets d’adaptation et de remaniement de ce dernier.
+Art. 9 (48)
 
 Chapitre II(35) Plan directeur localisé
-Art. 11bis (35) Plan directeur localisé
+Art. 10(48) Plan directeur localisé
 Objet
 
 1 Le plan directeur localisé fixe les orientations futures de l’aménagement de tout ou partie du territoire d’une ou plusieurs communes. Il est compatible avec les exigences de
@@ -147,9 +148,10 @@ Approbation
 de résolution, dans un délai de 90 jours. Le Conseil d’Etat statue dans un délai de 60 jours à moins que le conseil municipal n’ait apporté des modifications non conformes.
 Effets
 
-8 Le plan directeur localisé adopté par une commune et approuvé par le Conseil d'Etat a force obligatoire pour ces autorités. Il ne produit aucun effet juridique direct à l'égard des
-particuliers. Pour autant que cela soit compatible avec les exigences de l'aménagement cantonal, les autorités cantonales, lors de l'adoption des plans d'affectation du sol relevant de
-leur compétence, veillent à ne pas s'écarter sans motifs des orientations retenues par le plan directeur localisé.(45)
+8 Le plan directeur localisé adopté par une commune et approuvé par le Conseil d'Etat a force obligatoire pour ces autorités. Il ne produit aucun effet juridique à l’égard des particuliers,
+lesquels ne peuvent former aucun recours à son encontre, ni à titre principal, ni à titre préjudiciel. (48) Pour autant que cela soit compatible avec les exigences de l'aménagement
+cantonal, les autorités cantonales, lors de l'adoption des plans d'affectation du sol relevant de leur compétence, veillent à ne pas s'écarter sans motifs des orientations retenues par le
+plan directeur localisé.(45)
 Révision
 
 9 Le plan directeur localisé peut être réexaminé et, si nécessaire, adapté selon la même procédure. Le plan directeur communal doit faire l’objet d’un nouvel examen au plus tard trois
@@ -161,10 +163,12 @@ frais liés à l’établissement d’un tel document.
 
 Titre III Plans d’affectation du sol
 Chapitre I Généralités
-Art. 11A(33) Conformité au plan directeur cantonal
+Art. 11(48) Conformité au plan directeur cantonal
 1 Conformément à l’article 2, alinéa 3, les autorités cantonales et communales appliquent les principes et les objectifs du plan directeur cantonal, notamment en veillant à ce que les
-plans d’affectation du sol soient conformes au plan directeur cantonal et à son concept de l’aménagement cantonal.
+plans d’affectation du sol soient conformes au plan directeur cantonal et à son concept de l’aménagement cantonal. L’adoption d’un plan d’affectation du sol n’est pas subordonnée à
+celle, préalable, d’un plan directeur localisé. (48)
 5 e zone
+
 2 Les autorités cantonales et communales veillent à une utilisation judicieuse des zones à bâtir existantes. Au vu des réserves limitées de terrain à bâtir aux fins de construction de
 logements collectifs répondant aux besoins prépondérants d'intérêt général, elles prennent les mesures nécessaires afin de promouvoir une utilisation rationnelle des réserves de
 terrains en 5e zone de construction (zone résidentielle destinée aux villas).
@@ -615,6 +619,63 @@ L d’application de la loi fédérale sur l’aménagement du territoire
 
 01.08.1987
 
+1. n. : chap. III du titre III (18-27),
+chap. IV du titre III, 28,
+chap. V du titre III, 29, chap. VI du titre III, 30, titre IV, 31, titre V (32-33);
+n.t. : 12
+2. n.t. : 19/3
+3. n. : 34;
+n.t. : 13/1, 14, 17/1, 19/2b, 29/c-f, 32,
+titre V
+a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement
+4. n. : 29/h
+5. n. : 22/2-3
+6. n. : 26A; n.t. : 22/1; a. : 26/3
+7. n.t. : dénomination du département (20/3)
+8. n.t. : 17/2
+9. n. : 29/i
+10. n.t. : 22/1
+11. n. : 30A-30B; a. : 19/6
+12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6
+13. n. : 19/6; n.t. : 19/1-2
+14. n.t. : 22/3
+15. n.t. : dénomination du département (2/4, 4/2a, 34)
+16. n.t. : 22/1-2
+17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; n.t. : 24/4
+18. n.t. : 28
+19. n.t. : 19/3
+20. n.t. : 19/2
+21. n.t. : 22/2
+22. n. : 29/j
+23. n. : 3/3; n.t. : 3/1, 13
+24. n. : 16/7, 35; n.t. : 13, 34
+25. n. : 13/1h, 13/2; n.t. : 13/1e
+26. n.t. : 23/1-2; a. : 23/3-4
+27. n.t. : 16/5, 30B/8, 35/3
+28. n. : 13/I, 15/2, 20/4; n.t. : 35/1
+29. n.t. : 20/2
+30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4
+31. n. : 13/3
+32. n. : 13/1j
+33. n. : 11A; a. : 13/2
+34. n. : 13/1k, 29/2-4
+35. n. : chap. I-II du titre II, 11bis, 36;
+n.t. : titre II
+36. n. : 2° cons., 27A-27D;
+n.t. : 22/1, 26, 27;
+a. : 26A
+37. n. : 13/1l, 20/1c, 20/5-9; n.t. : 15/2
+38. n. : (d. : section 3-5 du chap. III du titre III >> section 4-6 du chap. III du titre III) section 3 du chap. III du titre III
+39. n. : 29/k
+40. n. : 13A-13B; n.t. : 34; a. : 17
+41. a. : 27D/2d
+42. n.t. : 13/1e
+43. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34)
+44. a. : 20/9
+45. n.t. : 11bis/8
+46. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/6)
+47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3
+
 18.09.1987
 
 26.11.1987
@@ -719,60 +780,12 @@ L d’application de la loi fédérale sur l’aménagement du territoire
 11.11.2008
 28.04.2009
 
+48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2,
+11/1 phr. 2;
+a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
+
+03.04.2009
+
+09.06.2009
+
 Modifications et commentaire :
-1. n. : chap. III du titre III (18-27),
-chap. IV du titre III, 28,
-chap. V du titre III, 29, chap. VI du titre III, 30, titre IV, 31, titre V (32-33);
-n.t. : 12
-2. n.t. : 19/3
-3. n. : 34;
-n.t. : 13/1, 14, 17/1, 19/2b, 29/c-f, 32,
-titre V
-a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement
-4. n. : 29/h
-5. n. : 22/2-3
-6. n. : 26A; n.t. : 22/1; a. : 26/3
-7. n.t. : dénomination du département (20/3)
-8. n.t. : 17/2
-9. n. : 29/i
-10. n.t. : 22/1
-11. n. : 30A-30B; a. : 19/6
-12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6
-13. n. : 19/6; n.t. : 19/1-2
-14. n.t. : 22/3
-15. n.t. : dénomination du département (2/4, 4/2a, 34)
-16. n.t. : 22/1-2
-17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; n.t. : 24/4
-18. n.t. : 28
-19. n.t. : 19/3
-20. n.t. : 19/2
-21. n.t. : 22/2
-22. n. : 29/j
-23. n. : 3/3; n.t. : 3/1, 13
-24. n. : 16/7, 35; n.t. : 13, 34
-25. n. : 13/1h, 13/2; n.t. : 13/1e
-26. n.t. : 23/1-2; a. : 23/3-4
-27. n.t. : 16/5, 30B/8, 35/3
-28. n. : 13/I, 15/2, 20/4; n.t. : 35/1
-29. n.t. : 20/2
-30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4
-31. n. : 13/3
-32. n. : 13/1j
-33. n. : 11A; a. : 13/2
-34. n. : 13/1k, 29/2-4
-35. n. : chap. I-II du titre II, 11bis, 36;
-n.t. : titre II
-36. n. : 2° cons., 27A-27D;
-n.t. : 22/1, 26, 27;
-a. : 26A
-37. n. : 13/1l, 20/1c, 20/5-9; n.t. : 15/2
-38. n. : (d. : section 3-5 du chap. III du titre III >> section 4-6 du chap. III du titre III) section 3 du chap. III du titre III
-39. n. : 29/k
-40. n. : 13A-13B; n.t. : 34; a. : 17
-41. a. : 27D/2d
-42. n.t. : 13/1e
-43. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34)
-44. a. : 20/9
-45. n.t. : 11bis/8
-46. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/6)
-47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3
