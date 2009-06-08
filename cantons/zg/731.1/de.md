@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.1"
 title: "Gesetz über die Gewässer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109309/de"
+version: "2009-06-09"
+source: "https://www.lexfind.ch/tolv/109313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20544"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ den Schutz der Gewässer vom 24. Jan. 1991 (SR 814.20), über den Wasserbau vom 
 2)
 
 1
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 2
@@ -141,7 +141,7 @@ Aufgehoben durch Änderung vom 30. Okt. 2008.
 2)
 
 3
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 § 101)
@@ -224,7 +224,7 @@ Fassung gemäss Änderung vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 200
 Aufgehoben durch Änderung vom 30. Okt. 2008.
 
 5
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 § 17a1)
@@ -302,7 +302,7 @@ Fassung gemäss Änderung vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 200
 Aufgehoben durch Änderung vom 30. Okt. 2008.
 
 7
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 § 23
@@ -390,7 +390,7 @@ Grundeigentümer nicht notwendig.
 Fassung gemäss Änderung vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 2009.
 
 9
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 V. Bewilligungsverfahren und Rechtserwerb1)
@@ -481,7 +481,7 @@ vom 26. Jan. 1995 (BGS 933.21).
 2)
 
 11
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 II. Bewilligungspflichtige Nutzung
@@ -560,7 +560,7 @@ Wasserkräfte auf kleinere Wasserwerke vom 26. Dez. 1917 (SR 721.801) i.V.m. Art
 2)
 
 13
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 2
@@ -640,7 +640,7 @@ Umbauten oder die Erweiterungen erheblich sind;
 c) einer neuen Konzession, sofern dadurch der Wasserlauf, der -verbrauch,
 die -qualität oder die Abflussverhältnisse beeinflusst werden.
 15
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 2
@@ -717,7 +717,7 @@ bedarf der kantonalen Genehmigung.
 Art. 29 ff. GSchG
 
 17
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 3
@@ -801,7 +801,7 @@ a) eine Einleitungsbewilligung in die Kanalisation und legt dabei die Vorbehandl
 § 39 PBG
 
 19
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 b) die notwendigen Anweisungen für die zweckmässige Beseitigung, wenn
@@ -877,7 +877,7 @@ Fassung gemäss Änderung vom 1. Juli 2004 (GS 28, 171); in Kraft am 11. Sept. 2
 1998 (V EG USG; BGS 811.11).
 
 21
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 langfristig selber bewirtschafteten Fläche verwertet werden können. Davon
@@ -955,7 +955,7 @@ Fassung gemäss § 28 Ziff. 11 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft a
 2)
 
 23
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 6. Abschnitt
@@ -1037,7 +1037,7 @@ Die Gemeinden können ihre Kosten mit Hilfe eines Perimeters vollständig oder t
 Fassung gemäss Änderung vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 2009.
 
 25
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 4
@@ -1120,7 +1120,7 @@ Fassung gemäss Änderung vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 200
 Aufgehoben durch Änderung vom 30. Okt. 2008.
 
 27
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 Sie erlassen Vorschriften über die Anschluss-, Betriebs- und Unterhaltsgebühren.
@@ -1197,7 +1197,7 @@ Fassung gemäss Änderung vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 200
 2)
 
 29
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 2
@@ -1267,7 +1267,7 @@ Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten.5)
 
 Anhang:
-Verzeichnis der öffentlichen Oberflächenund privaten Gewässer 1. Klasse
+Verzeichnis der öffentlichen Oberflächengewässer
 
 BGS 311.1
 Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
@@ -1281,12 +1281,12 @@ Inkrafttreten am 1. Mai 2000
 2)
 
 31
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 8. 2009 – 8
 
 731.1
 Anhang
-Verzeichnis der öffentlichen Oberflächenund privaten Gewässer 1. Klasse
-Öffentliche Oberflächengewässer sind vorläufig:
+Verzeichnis der öffentlichen Oberflächengewässer
+Öffentliche Oberflächengewässer sind:
 Zugersee
 Ägerisee
 Wilersee
@@ -1295,7 +1295,14 @@ Sihl
 Lorze (alt und neu)
 Biber
 Hüribach (ab Einmündung des Furenbachs)
-Dorfbach Oberägeri
+Dorfbach Oberägeri, inkl. Moosrusenbach ab km 3.82
 Dorfbach Steinhausen (ab A4a)
+Göblibach (Kanal), ab Einmündung Grossacherbach1)
+Sijentalbach, ab Querung SBB1)
+Aabach, inkl. Laubbach1)
+
+1)
+
+Fassung gemäss RRB vom 9. Juni 2009 (§ 7 Abs. 2 GewG).
 
 32
