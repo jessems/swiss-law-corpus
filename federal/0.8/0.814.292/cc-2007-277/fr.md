@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Convention Internationale de 1992 du 27 novembre 1992 portant création d'un Fonds international d'indemnisation pour les dommages dus à la pollution par les hydrocarbures (Convention de 1992 portant création du Fonds)"
 lang: "fr"
-version: "2006-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20061010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20061010-fr-pdf-a.pdf"
+version: "2009-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20090609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20090609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 11 décembre 19951
 Instrument de ratification déposé par la Suisse le 10 octobre 2005
 Entrée en vigueur pour la Suisse le 10 octobre 2006
 
-(Etat le 10 octobre 2006)
+(Etat le 9 juin 2009)
 
 Dispositions générales
 Art. 1
@@ -640,8 +640,7 @@ lorsqu’une majorité des trois quarts ou des deux tiers est requise, à la maj
 
 d)
 
-aux fins du présent article, l’expression «membres présents» signifie «membres présents à la séance au moment du vote». Le membre de phrase «membres présents et votants» désigne les «membres présents et exprimant un
-vote affirmatif ou négatif». Les membres qui s’abstiennent sont considérés
+aux fins du présent article, l’expression «membres présents» signifie «membres présents à la séance au moment du vote». Le membre de phrase «membres présents et votants» désigne les «membres présents et exprimant un vote affirmatif ou négatif». Les membres qui s’abstiennent sont considérés
 comme ne votant pas.
 
 13
@@ -717,10 +716,10 @@ du Protocole de 1992 modifiant la Convention de 1971 portant création du Fonds:
 
 a)
 
-Aux fins de l’application de l’art. 2, par. 1a), de la présente Convention,
-toute mention de la Convention de 1992 sur la responsabilité vise la Convention internationale de 1969 sur la responsabilité civile pour les dommages
-dus à la pollution par les hydrocarbures4, dans la version initiale ou telle que
-modifiée par le Protocole de 19765 y relatif (dénommée ci-après dans le présent article la «Convention de 1969 sur la responsabilité»), et également la
+Aux fins de l’application de l’art. 2, par. 1a), de la présente Convention, toute mention de la Convention de 1992 sur la responsabilité vise la Convention
+internationale de 1969 sur la responsabilité civile pour les dommages dus à
+la pollution par les hydrocarbures4, dans la version initiale ou telle que modifiée par le Protocole de 19765 y relatif (dénommée ci-après dans le présent
+article la «Convention de 1969 sur la responsabilité»), et également la
 Convention de 1971 portant création du Fonds.
 
 b)
@@ -735,7 +734,8 @@ d’application de la présente Convention pour une Partie à la présente
 Convention qui n’est pas Partie à la Convention de 1971 portant création du
 Fonds, le Fonds verse une indemnisation à toute personne ayant subi un
 dommage par pollution seulement au cas et dans la mesure où une telle personne n’aurait pas pu obtenir une indemnisation intégrale et appropriée en
-réparation du dommage subi, si cet Etat avait été Partie à chacune des conventions susmentionnées.
+réparation du dommage subi, si cet Etat avait été Partie à chacune des
+conventions susmentionnées.
 
 RS 0.814.291
 RS 0.814.291.1
@@ -845,7 +845,7 @@ références aux Etats contractants à ce protocole.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 10 octobre 20066
+Champ d’application le 9 juin 20096
 Etats parties
 
 Ratification
@@ -859,6 +859,7 @@ Angola
 Antigua-et-Barbuda
 Argentine*
 Australie
+Azerbaïdjan
 Bahamas
 Bahreïn
 Barbade
@@ -882,15 +883,13 @@ Danemark
 Djibouti
 Dominique
 Emirats arabes unis
+Equateur
 Espagne*
 Estonie
 Fidji
 Finlande
 France
 Gabon
-Géorgie
-Ghana
-Grèce
 
 1er octobre
 30 juin
@@ -900,6 +899,7 @@ Grèce
 14 juin
 13 octobre
 9 octobre
+16 octobre
 1er avril
 3 mai
 7 février
@@ -920,6 +920,7 @@ Grèce
 2000 A
 2000 A
 1995 A
+2004
 1997 A
 1996 A
 1998 A
@@ -940,6 +941,7 @@ Grèce
 14 juin
 13 octobre
 9 octobre
+16 juillet
 1er avril
 3 mai
 7 février
@@ -960,6 +962,7 @@ Grèce
 2001
 2001
 1996
+2005
 1998
 1997
 1999
@@ -983,15 +986,13 @@ Grèce
 8 janvier
 31 août
 19 novembre
+11 décembre
 6 juillet
 8 août
 30 novembre
 24 novembre
 29 septembre
 31 mai
-18 avril
-3 février
-9 octobre
 
 1999
 1997 A
@@ -1004,15 +1005,13 @@ Grèce
 2001 A
 2001 A
 1997 A
+2007 A
 1995 A
 2004 A
 1999 A
 1995
 1994
 2002 A
-2000 A
-2003 A
-1995
 
 5 janvier
 12 mai
@@ -1025,15 +1024,13 @@ Grèce
 8 janvier
 31 août
 19 novembre
+11 décembre
 16 mai
 8 août
 30 novembre
 24 novembre
 30 mai
 31 mai
-18 avril
-3 février
-9 octobre
 
 2000
 1998
@@ -1046,15 +1043,13 @@ Grèce
 2002
 2002
 1998
+2008
 1998
 2005
 2000
 1996
 1996
 2003
-2001
-2004
-1996
 
 6
 
@@ -1063,7 +1058,7 @@ Grèce
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.814.292
 
@@ -1075,10 +1070,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Géorgie
+Ghana
+Grèce
 Grenade
 Guinée
+Hongrie
+Iles Cook
 Iles Marshall
 Inde
+Iran
 Irlande*
 Islande
 Israël
@@ -1086,6 +1087,7 @@ Italie
 Jamaïque
 Japon
 Kenya
+Kiribati
 Lettonie
 Libéria
 Lituanie
@@ -1111,19 +1113,17 @@ Antilles néerlandaises
 Philippines
 Pologne
 Portugal
-Qatar
-République dominicaine
-Royaume-Uni
-Akrotiri et Dhekelia
-Anguilla
-Bermudes
-Gibraltar
-Guernesey
 
+18 avril
+3 février
+9 octobre
 7 janvier
 2 octobre
+30 mars
+12 mars
 16 octobre
 21 juin
+5 novembre
 15 mai
 13 novembre
 21 octobre
@@ -1131,6 +1131,7 @@ Guernesey
 24 juin
 24 août
 2 février
+5 février
 6 avril
 5 octobre
 27 juin
@@ -1156,21 +1157,19 @@ Guernesey
 7 juillet
 21 décembre
 13 novembre
-20 novembre
-24 juin
-29 septembre
-20 février
-20 février
-20 février
-15 mai
-20 février
 
 Entrée en vigueur
 
+2000 A
+2003 A
+1995
 1998 A
 2002 A
+2007 A
+2007 A
 1995 A
 2000 A
+2008 A
 1997 A
 1998 A
 2004 A
@@ -1178,6 +1177,7 @@ Entrée en vigueur
 1997 A
 1994 A
 2000 A
+2007 A
 1998 A
 1995 A
 2000 A
@@ -1203,19 +1203,17 @@ Entrée en vigueur
 1997 A
 1999
 2001 A
-2001 A
-1999 A
-1994 A
-1998
-1998
-1998
-1998
-1998
 
+18 avril
+3 février
+9 octobre
 7 janvier
 2 octobre
+30 mars
+12 mars
 16 octobre
 21 juin
+5 novembre
 16 mai
 13 novembre
 21 octobre
@@ -1223,6 +1221,7 @@ Entrée en vigueur
 24 juin
 30 mai
 2 février
+5 février
 6 avril
 5 octobre
 27 juin
@@ -1248,19 +1247,17 @@ Entrée en vigueur
 7 juillet
 21 décembre
 13 novembre
-20 novembre
-24 juin
-30 mai
-20 février
-20 février
-20 février
-15 mai
-20 février
 
+2001
+2004
+1996
 1999
 2003
+2008
+2008
 1996
 2001
+2009
 1998
 1999
 2005
@@ -1268,6 +1265,7 @@ Entrée en vigueur
 1997
 1996
 2001
+2008
 1999
 1996
 2001
@@ -1293,14 +1291,7 @@ Entrée en vigueur
 1998
 2000
 2002
-2002
-2000
-1996
-1998
-1998
-1998
-1998
-1998
+
 19
 
 0.814.292
@@ -1312,6 +1303,22 @@ Protection de l'équilibre écologique
 Ratification
 Adhésion (A)
 
+Qatar
+20 novembre
+République dominicaine
+24 juin
+Royaume-Uni
+29 septembre
+Akrotiri et Dhekelia
+20 février
+Anguilla
+20 février
+Bermudes
+20 février
+Gibraltar
+15 mai
+Guernesey
+20 février
 Ile de Man
 29 septembre
 Iles Cayman
@@ -1338,8 +1345,8 @@ Territoire antarctique
 britannique
 20 février
 Territoire britannique de
-20 février
 l’Océan Indien
+20 février
 Russie
 20 mars
 Sainte-Lucie
@@ -1363,6 +1370,8 @@ Suède
 25 mai
 Suisse
 10 octobre
+Syrie
+24 avril
 Tanzanie
 19 novembre
 Tonga
@@ -1373,26 +1382,41 @@ Tunisie
 29 janvier
 Turquie*
 17 août
-Tuvalu
-30 juin
-Uruguay
-9 juillet
-Vanuatu
-18 février
-Venezuela
-22 juillet
-*
 
 20
 
 Entrée en vigueur
 
+2001 A
+1999 A
+1994 A
+1998
+1998
+1998
+1998
+1998
 1994
 1998
 
+20 novembre
+24 juin
+30 mai
+20 février
+20 février
+20 février
+15 mai
+20 février
 30 mai
 15 mai
 
+2002
+2000
+1996
+1998
+1998
+1998
+1998
+1998
 1996
 1998
 
@@ -1445,15 +1469,12 @@ Entrée en vigueur
 1999 A
 1995
 2005 A
+2009 A
 2002 A
 1999 A
 2000 A
 1997 A
 2001 A
-2004 A
-1997 A
-1999 A
-1998 A
 
 20 février
 20 mars
@@ -1468,15 +1489,12 @@ Entrée en vigueur
 22 janvier
 30 mai
 10 octobre
+24 avril
 19 novembre
 10 décembre
 6 mars
 29 janvier
 17 août
-30 juin
-9 juillet
-18 février
-22 juillet
 
 1998
 2001
@@ -1491,11 +1509,47 @@ Entrée en vigueur
 2000
 1996
 2006
+2010
 2003
 2000
 2001
 1998
 2002
+
+0.814.292
+
+Création d’un Fonds international d’indemnisation
+pour les dommages dus à la pollution par les hydrocarbures - conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tuvalu
+Uruguay
+Vanuatu
+Venezuela
+
+30 juin
+9 juillet
+18 février
+22 juillet
+
+*
+
+Entrée en vigueur
+
+2004 A
+1997 A
+1999 A
+1998 A
+
+30 juin
+9 juillet
+18 février
+22 juillet
+
 2005
 1998
 2000
@@ -1506,3 +1560,11 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglai
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
 http://www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+21
+
+0.814.292
+
+22
+
+Protection de l'équilibre écologique

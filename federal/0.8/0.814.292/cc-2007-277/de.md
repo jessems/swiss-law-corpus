@@ -4,8 +4,8 @@ sr: "0.814.292"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/277"
 title: "Internationales Übereinkommen von 1992 vom 27. November 1992 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden (Fondsübereinkommen von 1992)"
 lang: "de"
-version: "2006-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20061010/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20061010-de-pdf-a.pdf"
+version: "2009-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/277/20090609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-277-20090609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Ratifikationsurkunde von der Schweiz hinterlegt am 10. Oktober 2005
 In Kraft getreten für die Schweiz am 10. Oktober 2006
 
-(Stand am 10. Oktober 2006)
+(Stand am 9. Juni 2009)
 
 Allgemeine Bestimmungen
 Art. 1
@@ -111,7 +111,7 @@ eines Vertragsstaats oder, wenn ein Vertragsstaat eine solche Zone nicht
 festgelegt hat, in einem jenseits des Küstenmeers dieses Staates gelegenen, an diesen angrenzenden Gebiet, das von diesem Staat nach Völkerrecht festgelegt wird und sich nicht weiter als 200 Seemeilen von den
 Basislinien erstreckt, von denen aus die Breite seines Küstenmeers gemessen wird;
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 b)
 
@@ -195,8 +195,7 @@ dieser Vertragsparteien während des vorangegangenen Kalenderjahres erhalten hab
 
 d)
 
-Zinsen, die gegebenenfalls für einen nach Artikel V Absatz 3 des Haftungsübereinkommens von 1992 errichteten Fonds anfallen, werden für die
-Berechnung der vom Fonds nach diesem Artikel zu zahlenden Höchstentschädigung nicht berücksichtigt.
+Zinsen, die gegebenenfalls für einen nach Artikel V Absatz 3 des Haftungsübereinkommens von 1992 errichteten Fonds anfallen, werden für die Berechnung der vom Fonds nach diesem Artikel zu zahlenden Höchstentschädigung nicht berücksichtigt.
 
 e)
 
@@ -213,7 +212,7 @@ der Eigentümer des Schiffes keinen Fonds nach Artikel V Absatz 3 des Haftungsü
 des vorliegenden Artikels entsprechend Anwendung.
 4
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -295,7 +294,7 @@ nicht geringer als das eines Versicherers des Empfängers einer Entschädigung.
 
 6
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -323,8 +322,8 @@ beitragspflichtiges Öl nach dieser Vorschrift nur bei der ersten Entgegennahme 
 Für die Zwecke des Absatzes 1 zahlt in Fällen, in denen die Menge des im
 Hoheitsgebiet eines Vertragsstaats von einer Person während eines Kalenderjahrs erhaltenen beitragspflichtigen Öls, zusammengerechnet mit der
 Menge beitragspflichtigen Öls, das in diesem Vertragsstaat in demselben Jahr
-eine oder mehrere assoziierte Personen erhalten haben, 150 000 Tonnen überschreitet, die Person Beiträge für die tatsächlich erhaltene Menge, auch
-wenn diese Menge 150 000 Tonnen nicht überschreitet.
+eine oder mehrere assoziierte Personen erhalten haben, 150 000 Tonnen überschreitet, die Person Beiträge für die tatsächlich erhaltene Menge, auch wenn
+diese Menge 150 000 Tonnen nicht überschreitet.
 
 b)
 
@@ -367,8 +366,7 @@ etwaiger Zinsen,
 b) Jahresbeiträge, falls zur Ausgleichung des Haushalts erforderlich,
 c) sonstige Einnahmen.
 2. Die Versammlung setzt den Gesamtbetrag der zu erhebenden Beiträge fest. Auf
-der Grundlage dieses Beschlusses errechnet der Direktor in Bezug auf jeden Vertragsstaat für jede in Artikel 10 genannte Person die Höhe ihres Jahresbeitrags wie
-folgt:
+der Grundlage dieses Beschlusses errechnet der Direktor in Bezug auf jeden Vertragsstaat für jede in Artikel 10 genannte Person die Höhe ihres Jahresbeitrags wie folgt:
 a)
 
 soweit der Betrag der Befriedigung der in Absatz 1 Ziffer i Buchstaben a und
@@ -396,7 +394,7 @@ Fonds festzulegen sind, beschliessen, zwischen den nach Artikel 12 Absatz 2 Buch
 
 8
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -478,7 +476,7 @@ des sonstigen Personals;
 6. sie ernennt Rechnungsprüfer und genehmigt die Rechnungslegung des Fonds;
 10
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -552,8 +550,7 @@ d)
 
 soweit die Regelung von gegen den Fonds geltend gemachten Ansprüchen
 und die Durchführung der anderen Aufgaben des Fonds es erfordern,
-nimmt er die Hilfe von Rechts-, Finanz- und anderen Sachverständigen in
-Anspruch;
+nimmt er die Hilfe von Rechts-, Finanz- und anderen Sachverständigen in Anspruch;
 
 e)
 
@@ -581,7 +578,7 @@ und die von ihm bestimmten Sachverständigen von einer Regierung oder einer
 anderen Stelle ausserhalb des Fonds Weisungen weder erbitten noch entgegennehmen. Sie haben sich jeder Tätigkeit zu enthalten, die mit ihrer Stellung als internationale Bedienstete unvereinbar ist. Jeder Vertragsstaat verpflichtet sich seinerseits,
 12
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
@@ -617,8 +614,8 @@ d)
 
 im Sinne dieses Artikels bedeutet der Ausdruck «anwesende Mitglieder»
 «Mitglieder, die zur Zeit der Abstimmung bei der Sitzung anwesend sind»,
-der Ausdruck «anwesende und abstimmende Mitglieder» bedeutet «Mitglieder, die anwesend sind und eine Ja- oder Nein-Stimme abgeben». Mitglieder, die sich der Stimme enthalten, gelten als nicht an der Abstimmung
-teilnehmend.
+der Ausdruck «anwesende und abstimmende Mitglieder» bedeutet «Mitglieder, die anwesend sind und eine Ja- oder Nein-Stimme abgeben». Mitglieder,
+die sich der Stimme enthalten, gelten als nicht an der Abstimmung teilnehmend.
 
 Art. 33
 Folgende Beschlüsse der Versammlung bedürfen einer Zweidrittelmehrheit:
@@ -675,40 +672,37 @@ Der Generalsekretär der Organisation beruft die Versammlung zu ihrer ersten Tag
 ein. Diese Tagung findet so bald wie möglich nach Inkrafttreten dieses Übereinkommens statt, jedoch keinesfalls später als 30 Tage nach seinem Inkrafttreten.
 14
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 0.814.292
 
 Art. 36bis
-Folgende Übergangsbestimmungen gelten in der Zeit, im folgenden als «Übergangszeit» bezeichnet, die mit dem Tag des Inkrafttretens dieses Übereinkommens
-beginnt und mit dem Tag endet, an dem die in Artikel 31 des Protokolls von 1992 zum
+Folgende Übergangsbestimmungen gelten in der Zeit, im folgenden als «Übergangszeit» bezeichnet, die mit dem Tag des Inkrafttretens dieses Übereinkommens beginnt
+und mit dem Tag endet, an dem die in Artikel 31 des Protokolls von 1992 zum
 Fondsübereinkommen von 1971 vorgesehenen Kündigungen wirksam werden:
 a)
 
-Bei der Anwendung des Artikels 2 Absatz 1 Buchstabe a umfasst die
-Bezugnahme auf das Haftungsübereinkommen von 1992 die Bezugnahme auf
-das Internationale Übereinkommen von 1969 über die zivilrechtliche Haftung
-für Ölverschmutzungsschäden 5 entweder in seiner ursprünglichen Fassung
-oder in der durch das Protokoll von 19766 zu jenem Übereinkommen geänderten Fassung (in diesem Artikel als «Haftungsübereinkommen von 1969»
-bezeichnet) und auch auf das Fondsübereinkommen von 1971.
+Bei der Anwendung des Artikels 2 Absatz 1 Buchstabe a umfasst die Bezugnahme auf das Haftungsübereinkommen von 1992 die Bezugnahme auf das
+Internationale Übereinkommen von 1969 über die zivilrechtliche Haftung für
+Ölverschmutzungsschäden5 entweder in seiner ursprünglichen Fassung oder
+in der durch das Protokoll von 19766 zu jenem Übereinkommen geänderten
+Fassung (in diesem Artikel als «Haftungsübereinkommen von 1969» bezeichnet) und auch auf das Fondsübereinkommen von 1971.
 
 b)
 
 Hat ein Ereignis Verschmutzungsschäden innerhalb des Anwendungsbereichs
 dieses Übereinkommens verursacht, so zahlt der Fonds an eine Person, die
-Verschmutzungsschäden erlitten hat, eine Entschädigung nur, wenn und soweit diese Person nach dem Haftungsübereinkommen von 1969, dem
-Fondsübereinkommen von 1971 und dem Haftungsübereinkommen von 1992
-nicht voll und angemessen für den Schaden entschädigt werden konnte; in
-Bezug auf Verschmutzungsschäden innerhalb des Anwendungsbereichs des
-vorliegenden Übereinkommens für eine Vertragspartei des Übereinkommens,
-die nicht Vertragspartei des Fondsübereinkommens von 1971 ist, zahlt der
-Fonds an eine Person, die Verschmutzungsschäden erlitten hat, eine Entschädigung jedoch nur, wenn und soweit diese Person nicht voll und angemessen für den Schaden hätte entschädigt werden können, wenn der betreffende Staat Vertragspartei jedes der genannten Übereinkommen gewesen
-wäre.
+Verschmutzungsschäden erlitten hat, eine Entschädigung nur, wenn und soweit diese Person nach dem Haftungsübereinkommen von 1969, dem Fondsübereinkommen von 1971 und dem Haftungsübereinkommen von 1992 nicht
+voll und angemessen für den Schaden entschädigt werden konnte; in Bezug
+auf Verschmutzungsschäden innerhalb des Anwendungsbereichs des vorliegenden Übereinkommens für eine Vertragspartei des Übereinkommens, die
+nicht Vertragspartei des Fondsübereinkommens von 1971 ist, zahlt der Fonds
+an eine Person, die Verschmutzungsschäden erlitten hat, eine Entschädigung
+jedoch nur, wenn und soweit diese Person nicht voll und angemessen für den
+Schaden hätte entschädigt werden können, wenn der betreffende Staat Vertragspartei jedes der genannten Übereinkommen gewesen wäre.
 
 c)
 
-Bei der Anwendung des Artikels 4 umfasst der Betrag, der bei der Feststellung des Gesamtbetrags der vom Fonds zu zahlenden Entschädigung zu
-berücksichtigen ist, auch den gegebenenfalls auf Grund des Haftungsübereinkommens von 1969 tatsächlich gezahlten Entschädigungsbetrag sowie den
+Bei der Anwendung des Artikels 4 umfasst der Betrag, der bei der Feststellung des Gesamtbetrags der vom Fonds zu zahlenden Entschädigung zu berücksichtigen ist, auch den gegebenenfalls auf Grund des Haftungsübereinkommens von 1969 tatsächlich gezahlten Entschädigungsbetrag sowie den
 auf Grund des Fondsübereinkommens von 1971 tatsächlich gezahlten oder als
 gezahlt geltenden Entschädigungsbetrag.
 
@@ -787,7 +781,7 @@ Der Fonds kann in die Rechte, die Pflichten und das Vermögen des Fonds von
 1971 eintreten, wenn die Versammlung des Fonds von 1971 dies nach Artikel
 44 Absatz 2 des Fondsübereinkommens von 1971 beschliesst.
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 f)
 
@@ -810,7 +804,7 @@ des Protokolls.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 10. Oktober 20067
+Geltungsbereich am 9. Juni 20097
 Vertragsstaaten
 
 Ratifikation
@@ -821,6 +815,7 @@ Algerien
 Angola
 Antigua und Barbuda
 Argentinien*
+Aserbeidschan
 Australien
 Bahamas
 Bahrain
@@ -831,11 +826,13 @@ Brunei
 Bulgarien
 China*
 Hongkong
+Cook-Inseln
 Dänemark
 Deutschland*
 Dominica
 Dominikanische Republik
 Dschibuti
+Ecuador
 Estland
 Fidschi
 Finnland
@@ -847,21 +844,17 @@ Grenada
 Griechenland
 Guinea
 Indien
+Iran
 Irland*
 Island
 Israel
-Italien
-Jamaika
-Japan
-Kambodscha
-Kamerun
-Kanada*
 
 30. Juni
 11. Juni
 4. Oktober
 14. Juni
 13. Oktober
+16. Juli
 9. Oktober
 1. April
 3. Mai
@@ -876,6 +869,7 @@ Kanada*
 2001 B
 2000 B
 2000 B
+2004
 1995 B
 1997 B
 1996 B
@@ -890,6 +884,7 @@ Kanada*
 4. Oktober
 14. Juni
 13. Oktober
+16. Juli
 9. Oktober
 1. April
 3. Mai
@@ -904,6 +899,7 @@ Kanada*
 2002
 2001
 2001
+2005
 1996
 1998
 1997
@@ -914,11 +910,13 @@ Kanada*
 2006
 
 5. Januar
+12. März
 30. Mai
 29. September
 31. August
 24. Juni
 8. Januar
+11. Dezember
 8. August
 30. November
 24. November
@@ -930,22 +928,19 @@ Kanada*
 9. Oktober
 2. Oktober
 21. Juni
+5. November
 15. Mai
 13. November
 21. Oktober
-16. September
-24. Juni
-24. August
-8. Juni
-15. Oktober
-29. Mai
 
 1999
+2007 B
 1995
 1994
 2001 B
 1999 B
 2001 B
+2007 B
 2004 B
 1999 B
 1995
@@ -957,22 +952,19 @@ Kanada*
 1995
 2002 B
 2000 B
+2008 B
 1997 B
 1998 B
 2004 B
-1999 B
-1997 B
-1994 B
-2001 B
-2001 B
-1998 B
 
 5. Januar
+12. März
 30. Mai
 30. Mai
 31. August
 24. Juni
 8. Januar
+11. Dezember
 8. August
 30. November
 24. November
@@ -984,22 +976,19 @@ Kanada*
 9. Oktober
 2. Oktober
 21. Juni
+5. November
 16. Mai
 13. November
 21. Oktober
-16. September
-24. Juni
-30. Mai
-8. Juni
-15. Oktober
-29. Mai
 
 2000
+2008
 1996
 1996
 2002
 2000
 2002
+2008
 2005
 2000
 1996
@@ -1011,15 +1000,10 @@ Kanada*
 1996
 2003
 2001
+2009
 1998
 1999
 2005
-2000
-1997
-1996
-2002
-2002
-1999
 
 7
 
@@ -1027,19 +1011,26 @@ Kanada*
 
 Inkrafttreten
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-Entschädigung für Ölverschmutzungsschäden - Fondsübereinkommen von 1992
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Italien
+Jamaika
+Japan
+Kambodscha
+Kamerun
+Kanada*
 Kap Verde
 Katar
 Kenia
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1072,20 +1063,17 @@ Philippinen
 Polen
 Portugal
 Russland
-Samoa
-Schweden
-Schweiz
-Seychellen
-Sierra Leone
-Singapur
-Slowenien
-Spanien*
-Sri Lanka
-St. Kitts und Nevis
 
+16. September
+24. Juni
+24. August
+8. Juni
+15. Oktober
+29. Mai
 4. Juli
 20. November
 2. Februar
+5. Februar
 19. November
 5. Januar
 7. August
@@ -1118,24 +1106,21 @@ St. Kitts und Nevis
 21. Dezember
 13. November
 20. März
-1. Februar
-25. Mai
-10. Oktober
-23. Juli
-4. Juni
-31. Dezember
-19. Juli
-6. Juli
-22. Januar
-2. März
 
 0.814.292
 
 Inkrafttreten
 
+1999 B
+1997 B
+1994 B
+2001 B
+2001 B
+1998 B
 2003 B
 2001 B
 2000 B
+2007 B
 2001 B
 2000 B
 2002 B
@@ -1168,20 +1153,17 @@ Inkrafttreten
 1999
 2001 B
 2000 B
-2002 B
-1995
-2005 B
-1999 B
-2001 B
-1997 B
-2000 B
-1995 B
-1999 B
-2005 B
 
+16. September
+24. Juni
+30. Mai
+8. Juni
+15. Oktober
+29. Mai
 4. Juli
 20. November
 2. Februar
+5. Februar
 19. November
 5. Januar
 7. August
@@ -1214,20 +1196,17 @@ Inkrafttreten
 21. Dezember
 13. November
 20. März
-1. Februar
-30. Mai
-10. Oktober
-23. Juli
-4. Juni
-31. Dezember
-19. Juli
-16. Mai
-22. Januar
-2. März
 
+2000
+1997
+1996
+2002
+2002
+1999
 2004
 2002
 2001
+2008
 2002
 2001
 2003
@@ -1260,16 +1239,7 @@ Inkrafttreten
 2000
 2002
 2001
-2003
-1996
-2006
-2000
-2002
-1998
-2001
-1998
-2000
-2006
+
 19
 
 0.814.292
@@ -1281,11 +1251,33 @@ Schutz des ökologischen Gleichgewichts
 Ratifikation
 Beitritt (B)
 
+Samoa
+1. Februar
+Schweden
+25. Mai
+Schweiz
+10. Oktober
+Seychellen
+23. Juli
+Sierra Leone
+4. Juni
+Singapur
+31. Dezember
+Slowenien
+19. Juli
+Spanien*
+6. Juli
+Sri Lanka
+22. Januar
+St. Kitts und Nevis
+2. März
 St. Lucia
 20. Mai
 St. Vincent und die Grenadinen 9. Oktober
 Südafrika
 1. Oktober
+Syrien
+24. April
 Tansania
 19. November
 Tonga
@@ -1298,6 +1290,8 @@ Türkei*
 17. August
 Tuvalu
 30. Juni
+Ungarn
+30. März
 Uruguay
 9. Juli
 Vanuatu
@@ -1305,6 +1299,96 @@ Vanuatu
 Venezuela
 22. Juli
 Vereinigte Arabische Emirate 19. November
+
+20
+
+Inkrafttreten
+
+2002 B
+1995
+2005 B
+1999 B
+2001 B
+1997 B
+2000 B
+1995 B
+1999 B
+2005 B
+2004 B
+2001 B
+2004 B
+2009 B
+2002 B
+1999 B
+2000 B
+1997 B
+2001 B
+2004 B
+2007 B
+1997 B
+1999 B
+1998 B
+1997 B
+
+1. Februar
+30. Mai
+10. Oktober
+23. Juli
+4. Juni
+31. Dezember
+19. Juli
+16. Mai
+22. Januar
+2. März
+20. Mai
+9. Oktober
+1. Oktober
+24. April
+19. November
+10. Dezember
+6. März
+29. Januar
+17. August
+30. Juni
+30. März
+9. Juli
+18. Februar
+22. Juli
+19. November
+
+2003
+1996
+2006
+2000
+2002
+1998
+2001
+1998
+2000
+2006
+2005
+2002
+2005
+2010
+2003
+2000
+2001
+1998
+2002
+2005
+2008
+1998
+2000
+1999
+1998
+
+Entschädigung für Ölverschmutzungsschäden. Fondsübereinkommen von 1992
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
 Vereinigtes Königreich
 29. September
 Akrotiri und Dhekelia
@@ -1315,7 +1399,7 @@ Bermudas
 20. Februar
 Britische Jungferninseln
 20. Februar
-Britisches Antarktis-Territorium
+Britisches AntartisTerritorium
 20. Februar
 Britisches Territorium im
 Indischen Ozean
@@ -1347,61 +1431,22 @@ Zypern
 12. Mai
 *
 
-20
+0.814.292
 
 Inkrafttreten
 
-2004 B
-2001 B
-2004 B
-2002 B
-1999 B
-2000 B
-1997 B
-2001 B
-2004 B
-1997 B
-1999 B
-1998 B
-1997 B
 1994 B
 1998
 1998
 1998
 1998
 
-20. Mai
-9. Oktober
-1. Oktober
-19. November
-10. Dezember
-6. März
-29. Januar
-17. August
-30. Juni
-9. Juli
-18. Februar
-22. Juli
-19. November
 30. Mai
 20. Februar
 20. Februar
 20. Februar
 20. Februar
 
-2005
-2002
-2005
-2003
-2000
-2001
-1998
-2002
-2005
-1998
-2000
-1999
-1998
 1996
 1998
 1998
@@ -1463,7 +1508,14 @@ Inkrafttreten
 1998
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte
-können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI):
-http://www.imo.org/Conventions/mainframe.asp?topic_id=248 eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
+http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+21
+
+0.814.292
+
+22
+
+Schutz des ökologischen Gleichgewichts
