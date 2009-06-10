@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2008-09-11"
-source: "https://www.lexfind.ch/tolv/171205/fr"
+version: "2009-06-11"
+source: "https://www.lexfind.ch/tolv/171206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -101,37 +101,21 @@ médicaux, frais d’hospitalisation compris, et accorder en cas de tuberculose 
 Chapitre V(12)
 [Art. 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
 
-(12)
-
-Chapitre VI(9) Clientèle privée des professeurs à l’institut de médecine dentaire
-Art. 61(9) Principe général
-1 Les professeurs enseignant à temps plein à l’institut de médecine dentaire sont autorisés, sous les réserves figurant aux articles 62 à 65, à traiter leurs patients privés à l’institut.
-2 Les professeurs enseignant à temps partiel ne sont pas autorisés à traiter leurs patients privés à l’institut.
-Art. 62(9) Patients privés
-1 Les patients privés sont ceux qui font appel à un professeur à titre personnel.
-2 Sont également considérés comme patients privés :
-a) ceux pour lesquels une expertise est demandée par un tribunal ou par une compagnie d’assurances;
-b) ceux dont les cas sont soumis en consultation par des médecins ou médecins-dentistes;
-c) à titre exceptionnel, ceux pour lesquels l’intervention du professeur spécialiste est nécessaire.
-Art. 63(9) Horaire
-Les traitements privés ne doivent pas empiéter sur l’horaire normal d’enseignement et de recherche du professeur.
-Art. 64(13) Emolument
-Pour l’usage de l’installation et des instruments de l’institut de médecine dentaire, le professeur intéressé paie à l’Etat un émolument global et forfaitaire de 3 600 F par an. Lorsque le
-professeur intéressé obtient un congé scientifique ou qu’il est en mission officielle en Suisse ou à l’étranger pour une durée d’un mois ou plus, l’émolument dû à l’Etat est diminué
-proportionnellement.
-Art. 65(9) Instruments spéciaux, produits et matières premières
-Les instruments spéciaux, les produits et les matières premières destinés à des traitements, sont fournis par les professeurs ou facturés à ceux-ci par l’institut.
+Chapitre VI(17)
+[Art. 61, 62, 63, 64, 65] (17)
 
 Chapitre VII(9) Dispositions finales et transitoires
 Art. 66(9) Clause abrogatoire
 Sont abrogés :
 a) les règlements édictés par le Conseil d’Etat :
-1° le 31 mai 1887, concernant l’article 13 (ancien) de la loi sur l’instruction publique;
-2° le 9 avril 1953, sur la conférence de l’instruction publique;
+1° le 31 mai 1887, concernant l’article 13 (ancien) de la loi sur l’instruction publique,
+2° le 9 avril 1953, sur la conférence de l’instruction publique,
 3° le 23 octobre 1953, concernant l’interprétation de l’article 147 de la loi sur l’instruction publique;
 b) les arrêtés du Conseil d’Etat :
-1° du 12 mai 1925, concernant la commission de recours;
+1° du 12 mai 1925, concernant la commission de recours,
 2° du 3 mai 1949, portant exécution de l’article 14 de la loi sur l’instruction publique.
+
+(12)
 
 RSG
 
@@ -180,6 +164,7 @@ Entrée en vigueur
 27.04.1988
 28.03.2001
 03.09.2008
+03.06.2009
 
 21.06.1971
 31.07.1971
@@ -188,6 +173,7 @@ Entrée en vigueur
 01.05.1988
 05.04.2001
 11.09.2008
+11.06.2009
 
 Modifications :
 1. n. : (d. : chap. IV, 23 >> chap. V, 24)
@@ -209,3 +195,4 @@ chap. VI (61-65)
 14. n. : 7A-7B; n.t. : 3/1, 5
 15. a. : chap. III, 17-22
 16. n. : 2°cons., chap. II, 8, 9
+17. a. : chap. VI, 61, 62, 63, 64, 65
