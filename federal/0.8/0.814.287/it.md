@@ -4,8 +4,8 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Convenzione del 29 dicembre 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con Allegati e Memorandum)"
 lang: "it"
-version: "1994-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/19940220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-19940220-it-pdf-a.pdf"
+version: "2009-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20090611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20090611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Traduzione1
 
 Convenzione
 sulla prevenzione dell’inquinamento marino
-causato dallo scarico di rifiuti ed altre materie
+causato dallo scarico di rifiuti ed altre materie2
 Conclusa a Londra, Messico, Mosca e Washington il 29 dicembre 1972
-Approvata dall’Assemblea federale il 14 marzo 19792
+Approvata dall’Assemblea federale il 14 marzo 19793
 Strumento di ratifica depositato dalla Svizzera il 31 luglio 1979
 Entrata in vigore per la Svizzera il 30 agosto 1979
 
-(Stato 11 gennaio 2005)
+(Stato 31 luglio 2013)
 
 Le Parti contraenti della presente Convenzione,
 Riconoscendo che l’ambiente marino e gli organismi viventi che esso nutre sono di
@@ -48,15 +48,15 @@ Convinti che una azione internazionale di controllo dell’inquinamento dei mari
 dovuto ad operazioni di scarico può e deve essere portata avanti senza indugio, ma
 che questa azione non deve impedire lo studio di misure di lotta contro le altre fonti
 di inquinamento marino appena sarà possibile; e
-Desiderosi di migliorare la protezione dell’ambiente marino incoraggiando gli Stati
-che hanno degli interessi comuni in regioni geografiche determinate a concludere
-accordi adeguati per completare la presente Convenzione;
 
 RU 1979 1335; FF 1978 II 429
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
+Per le Parti contraenti della presente Conv., che sono nel contempo Membri del Prot. del
+1996 del 7 nov. 1996 (RS 0.814.287.1), il Prot. sostituirà la presente Conv.
+3
 RU 1979 1334
 
 1
@@ -65,7 +65,10 @@ RU 1979 1334
 
 Protezione dell’equilibrio ecologico
 
-Hanno convenuto quanto segue:
+Desiderosi di migliorare la protezione dell’ambiente marino incoraggiando gli Stati
+che hanno degli interessi comuni in regioni geografiche determinate a concludere
+accordi adeguati per completare la presente Convenzione,
+hanno convenuto quanto segue:
 Art. I
 Le Parti contraenti cercheranno di promuovere, individualmente e collettivamente, il
 controllo effettivo di tutte le fonti di inquinamento dell’ambiente marino e si impegnano in modo particolare ad adottare tutte le misure possibili per prevenire
@@ -91,9 +94,7 @@ altre opere che si trovano in mare.
 b.
 
 Il termine «scarico» non comprende:
-i. lo scarico in mare di rifiuti o altri materiali dovuti o provenienti
-dall’uso normale di navi, aeromobili, piattaforme e altre opere che si
-trovano in mare nonché il loro equipaggiamento, fatta eccezione per i
+i. lo scarico in mare di rifiuti o altri materiali dovuti o provenienti dall’uso normale di navi, aeromobili, piattaforme e altre opere che si trovano in mare nonché il loro equipaggiamento, fatta eccezione per i
 rifiuti o altri materiali trasportati da o trasbordati su navi, aeromobili,
 piattaforme o altre opere che si trovano in mare e che vengono utilizzati
 per lo scarico di questi materiali o provenienti dal trattamento di detti
@@ -103,18 +104,18 @@ ii. lo scarico di materiali per scopi diversi dalla loro semplice eliminazione
 con riserva che un tale scarico non sia incompatibile con il fine della
 presente Convenzione.
 
-c.
-
-Lo scarico di rifiuti o di altri materiali provenienti direttamente o indirettamente dall’esplorazione, dall’utilizzazione e dal trattamento in mare delle
-risorse minerali provenienti dal fondo marino non rientra nelle disposizioni
-della presente Convenzione.
-
 2
 
 Prevenzione dell’inquinamento marino
 causato dallo scarico di rifiuti ed altre materie
 
+c.
+
 0.814.287
+
+Lo scarico di rifiuti o di altri materiali provenienti direttamente o indirettamente dall’esplorazione, dall’utilizzazione e dal trattamento in mare delle
+risorse minerali provenienti dal fondo marino non rientra nelle disposizioni
+della presente Convenzione.
 
 2. Per «navi e aeromobili» si intendono dei veicoli che circolano sull’acqua,
 nell’acqua o nell’aria, di qualunque tipo. Questa locuzione include i veicoli su cuscino d’aria e i dispositivi galleggianti, ad autopropulsione oppure no.
@@ -125,13 +126,11 @@ tipo, forma e natura.
 5. Per «autorizzazione specifica» si intende l’autorizzazione concessa per ogni
 singolo caso su preventiva richiesta presentata secondo le disposizioni previste agli
 Allegati II e III.
-6. Per «autorizzazione generale» si intende l’autorizzazione preventivamente
-concessa secondo le disposizioni previste all’Allegato III.
+6. Per «autorizzazione generale» si intende l’autorizzazione preventivamente concessa secondo le disposizioni previste all’Allegato III.
 7. Per «Organizzazione» si intende l’organismo designato dalle Parti contraenti in
 conformità alle disposizioni dell’articolo XIV; paragrafo 2.
 Art. IV
-1. In conformità alle disposizioni della presente Convenzione, ciascuna Parte
-contraente vieterà lo scarico di ogni rifiuto o altro materiale in qualunque forma e in
+1. In conformità alle disposizioni della presente Convenzione, ciascuna Parte contraente vieterà lo scarico di ogni rifiuto o altro materiale in qualunque forma e in
 qualunque condizione, conformandosi alle seguenti disposizioni:
 a.
 
@@ -155,15 +154,15 @@ come impedimento per una Parte contraente di vietare, per quanto la concerne, lo
 scarico di rifiuti e di altri materiali non menzionati nell’Allegato I. La detta Parte
 notificherà all’Organizzazione tali misure di divieto.
 Art. V
-1. Le disposizioni dell’articolo IV non vengono applicate qualora si renda necessario assicurare la tutela della vita umana o la sicurezza delle navi, aeromobili, piattaforme o altre opere in mare in casi di forza maggiore dovuti ad intemperie o a qualunque altra causa e che mettono in pericolo delle vite umane o che costituiscono
-una diretta minaccia per una nave, un aeromobile, una piattaforma o altre opere in
-mare, con riserva che lo scarico risulti essere il solo mezzo per far fronte alla minaccia e comporti, con ogni probabilità, danni meno gravi di quelli che si verifichereb3
+1. Le disposizioni dell’articolo IV non vengono applicate qualora si renda necessario assicurare la tutela della vita umana o la sicurezza delle navi, aeromobili, piattaforme o altre opere in mare in casi di forza maggiore dovuti ad intemperie o a qua3
 
 0.814.287
 
 Protezione dell’equilibrio ecologico
 
-bero senza il ricorso a detto scarico. Lo scarico verrà effettuato in modo da ridurre al
+lunque altra causa e che mettono in pericolo delle vite umane o che costituiscono
+una diretta minaccia per una nave, un aeromobile, una piattaforma o altre opere in
+mare, con riserva che lo scarico risulti essere il solo mezzo per far fronte alla minaccia e comporti, con ogni probabilità, danni meno gravi di quelli che si verificherebbero senza il ricorso a detto scarico. Lo scarico verrà effettuato in modo da ridurre al
 minimo i rischi di danni alla vita umana nonché alla fauna e alla flora marine e verrà
 notificato al più presto all’Organizzazione.
 2. Una Parte contraente può rilasciare una autorizzazione specifica in deroga
@@ -199,6 +198,9 @@ Convenzione.
 2. La o le autorità competenti di una Parte contraente rilasceranno le preventive
 autorizzazioni generali o specifiche in conformità alle disposizioni del precedente
 paragrafo 1 per i materiali destinati allo scarico:
+
+4
+
 a.
 
 caricati sul suo territorio;
@@ -209,17 +211,14 @@ caricati da una nave o un aeromobile registrato sul suo territorio o battente la
 sua bandiera, qualora questo carico avvenga sul territorio di uno Stato non
 Parte alla presente Convenzione.
 
-3. Nel rilasciare le autorizzazioni previste al precedente paragrafo 1 lettere a e b, la
-o le autorità competenti si conformeranno alle disposizioni dell’Allegato III, nonché
-ai criteri, alle misure e condizioni ulteriori che ritenessero pertinenti.
-
-4
-
 Prevenzione dell’inquinamento marino
 causato dallo scarico di rifiuti ed altre materie
 
 0.814.287
 
+3. Nel rilasciare le autorizzazioni previste al precedente paragrafo 1 lettere a e b, la
+o le autorità competenti si conformeranno alle disposizioni dell’Allegato III, nonché
+ai criteri, alle misure e condizioni ulteriori che ritenessero pertinenti.
 4. Ciascuna Parte contraente comunica, direttamente o tramite un segretariato
 istituito con un accordo regionale, all’Organizzazione e, se del caso, alle altre Parti,
 le informazioni di cui alle lettere e e d del precedente paragrafo 1, nonché i criteri, le
@@ -242,10 +241,9 @@ le navi, gli aeromobili e le piattaforme fisse o mobili che sono sotto la sua
 giurisdizione e che effettuano presumibilmente delle operazioni di scarico.
 
 2. Ciascuna Parte adotta sul suo territorio le misure adeguate per prevenire e reprimere gli atti contrari alle disposizioni della presente Convenzione.
-3. Le Parti convengono di cooperare per l’elaborazione di procedure in vista
-dell’effettiva applicazione della presente Convenzione, soprattutto in alto mare,
-nonché di procedure per segnalare navi e aeromobili avvistati mentre effettuano
-operazioni di scarico contravvenendo alle disposizioni della presente Convenzione.
+3. Le Parti convengono di cooperare per l’elaborazione di procedure in vista dell’effettiva applicazione della presente Convenzione, soprattutto in alto mare, nonché
+di procedure per segnalare navi e aeromobili avvistati mentre effettuano operazioni
+di scarico contravvenendo alle disposizioni della presente Convenzione.
 4. La presente Convenzione non si applica alle navi e agli aeromobili che godono
 dell’immunità di Stato loro conferita dal diritto internazionale. Tuttavia, ciascuna
 Parte contraente controlla, adottando misure adeguate, affinché tali navi ed aeromobili di cui essa è proprietaria o utilizzatrice agiscano in conformità ai fini e agli
@@ -260,15 +258,14 @@ accordi regionali compatibili con la presente Convenzione in vista di prevenire
 l’inquinamento ed in particolare quello causato da scarico. Le Parti alla presente
 Convenzione cercheranno di agire in conformità agli obiettivi e alle disposizioni di
 detti accordi regionali che verranno loro comunicati dall’Organizzazione. Le Parti
-contraenti cercheranno di collaborare con le Parti agli accordi regionali al fine di
-armonizzare delle procedure destinate ad essere seguite dalle Parti contraenti delle
-
 5
 
 0.814.287
 
 Protezione dell’equilibrio ecologico
 
+contraenti cercheranno di collaborare con le Parti agli accordi regionali al fine di
+armonizzare delle procedure destinate ad essere seguite dalle Parti contraenti delle
 diverse convenzioni. Verrà riservata una particolare attenzione alla cooperazione nel
 settore del controllo e della ricerca scientifica.
 Art. IX
@@ -300,8 +297,7 @@ Le Parti contraenti, durante la loro prima riunione consultiva, esamineranno le
 procedure di composizione delle controversie riguardanti l’interpretazione e
 l’applicazione della presente Convenzione.
 Art. XII
-Le Parti contraenti si impegnano a promuovere, nel quadro delle istruzioni specializzate competenti e di altri organismi internazionali, misure di protezione
-dell’ambiente marino contro l’inquinamento dovuto a:
+Le Parti contraenti si impegnano a promuovere, nel quadro delle istruzioni specializzate competenti e di altri organismi internazionali, misure di protezione dell’ambiente marino contro l’inquinamento dovuto a:
 
 6
 
@@ -327,15 +323,14 @@ e.
 
 gli agenti destinati alla guerra biologica e chimica;
 
-f.
-
-i rifiuti o altri materiali provenienti direttamente o indirettamente dall’esplorazione, dallo sfruttamento e dal trattamento in mare di risorse minerali
-provenienti dal fondale marino.
-
 Prevenzione dell’inquinamento marino
 causato dallo scarico di rifiuti ed altre materie
 
+f.
+
 0.814.287
+
+i rifiuti o altri materiali provenienti direttamente o indirettamente dall’esplorazione, dallo sfruttamento e dal trattamento in mare di risorse minerali provenienti dal fondale marino.
 
 Le Parti cercheranno anche di promuovere, in seno alla organizzazione internazionale adeguata, la codificazione dei segnali che saranno adottati dalle navi utilizzate per
 lo scarico.
@@ -382,16 +377,15 @@ consultazioni con dette Parti e con gli organismi internazionali competenti e
 la comunicazione delle raccomandazioni alle Parti sulle questioni che sono
 collegate alla presente Convenzione senza essere da essa specificatamente
 previste;
-
-d.
-
-la comunicazione alle Parti interessate di tutte le notifiche ricevute
-dall’Organizzazione in conformità alle disposizioni degli articoli IV paragrafo 3, V paragrafi 1 e 2, VI paragrafo 4, XV, XX e XXI.
 7
 
 0.814.287
+d.
 
 Protezione dell’equilibrio ecologico
+
+la comunicazione alle Parti interessate di tutte le notifiche ricevute dall’Organizzazione in conformità alle disposizioni degli articoli IV paragrafo
+3, V paragrafi 1 e 2, VI paragrafo 4, XV, XX e XXI.
 
 Prima della designazione dell’Organizzazione, dette funzioni saranno assicurate, se
 del caso, da uno dei depositari, all’occorrenza il Governo del Regno Unito di Gran
@@ -421,8 +415,7 @@ e.
 elaborare o adottare, d’accordo con gli organismi internazionali competenti,
 le procedure previste dall’articolo V paragrafo 2, ivi compresi i criteri fondamentali relativi alla definizione dei casi eccezionali e d’urgenza, nonché le
 procedure di parere consultivo e di scarico in tutta sicurezza dei materiali in
-detti casi, ivi compresa la designazione delle zone di scarico adeguate e
-formulare tutte le raccomandazioni in tal senso;
+detti casi, ivi compresa la designazione delle zone di scarico adeguate e formulare tutte le raccomandazioni in tal senso;
 
 f.
 
@@ -445,10 +438,6 @@ L’Organizzazione informa tutte le Parti di qualunque richiesta di riunione
 speciale presentata in virtù delle disposizioni dell’articolo XIV e di qualunque emendamento adottato nel corso delle riunioni delle Parti nonché della
 data in cui tali emendamenti entreranno in vigore per ciascuna Parte.
 
-2. Gli emendamenti agli Allegati saranno basati su considerazioni d’ordine scientifico o tecnico. Gli emendamenti agli Allegati approvati da una maggioranza dei due
-terzi delle Parti presenti durante una riunione convocata in virtù delle disposizioni
-previste dall’articolo XIV avranno immediatamente effetto per ciascuna Parte
-contraente al momento della notifica della sua approvazione all’Organizzazione, e
 8
 
 Prevenzione dell’inquinamento marino
@@ -456,6 +445,9 @@ causato dallo scarico di rifiuti ed altre materie
 
 0.814.287
 
+2. Gli emendamenti agli Allegati saranno basati su considerazioni d’ordine scientifico o tecnico. Gli emendamenti agli Allegati approvati da una maggioranza dei due
+terzi delle Parti presenti durante una riunione convocata in virtù delle disposizioni
+previste dall’articolo XIV avranno immediatamente effetto per ciascuna Parte contraente al momento della notifica della sua approvazione all’Organizzazione, e
 avranno effetto cento giorni dopo l’adozione da parte della riunione per tutte le altre
 Parti, ad eccezione di quelle che avranno dichiarato, prima di tale termine di cento
 giorni, di non essere in grado di accettare l’emendamento in quel momento. Le Parti
@@ -483,9 +475,6 @@ Nord e dell’Unione delle Repubbliche Socialiste Sovietiche.
 Art. XIX
 1. La presente Convenzione entrerà in vigore trenta giorni dopo la data del deposito
 del quindicesimo strumento di ratifica o di adesione.
-2. Per ciascuna delle Parti contraenti che ratificherà la Convenzione o vi aderirà
-dopo il deposito del quindicesimo strumento di ratifica o di adesione, la Convenzione entrerà in vigore trenta giorni dopo il deposito, da parte di detta Parte, del suo
-strumento di ratifica o di adesione.
 
 9
 
@@ -493,6 +482,9 @@ strumento di ratifica o di adesione.
 
 Protezione dell’equilibrio ecologico
 
+2. Per ciascuna delle Parti contraenti che ratificherà la Convenzione o vi aderirà
+dopo il deposito del quindicesimo strumento di ratifica o di adesione, la Convenzione entrerà in vigore trenta giorni dopo il deposito, da parte di detta Parte, del suo
+strumento di ratifica o di adesione.
 Art. XX
 I depositari informeranno le Parti contraenti:
 a.
@@ -512,8 +504,7 @@ Art. XXII
 L’originale della presente Convenzione, i cui testi francese, inglese, russo e spagnolo
 fanno ugualmente fede, è depositato presso i Governi del Messico, del Regno Unito
 di Gran Bretagna e d’Irlanda del Nord, degli Stati Uniti d’America e dell’Unione
-delle Repubbliche Socialiste Sovietiche, che ne trasmettono copie certificate
-conformi a tutti gli Stati.
+delle Repubbliche Socialiste Sovietiche, che ne trasmettono copie certificate conformi a tutti gli Stati.
 In fede di che, i sottoscritti Plenipotenziari, debitamente autorizzati a tale scopo dai
 loro rispettivi governi, firmano la presente Convenzione.
 Fatto in quattro esemplari a Londra, Messico, Mosca e Washington, il ventinove
@@ -527,7 +518,7 @@ causato dallo scarico di rifiuti ed altre materie
 
 0.814.287
 
-Allegato I3
+Allegato I4
 1. I composti organo-alogenici.
 2. Il mercurio e i suoi composti.
 3. Il cadmio e i suoi composti.
@@ -541,8 +532,9 @@ prodotti, caricati a bordo per essere gettati in mare.
 6. Residui radioattivi e altri materiali radioattivi.
 7. I materiali prodotti per la guerra biologica e chimica sotto qualunque forma
 (solida, liquida, semi-liquida, gassosa o vivente).
-8. Fatta eccezione per il paragrafo 6, i paragrafi da 1 a 7 del presente Allegato non
-si applicano alle sostanze che vengono rapidamente rese innocue in mare, da processi fisici, chimici o biologici, purché
+8. Fatta eccezione per il paragrafo 6, i paragrafi da 1 a 7 del presente Allegato non si
+applicano alle sostanze che vengono rapidamente rese innocue in mare, da processi
+fisici, chimici o biologici, purché
 i.
 
 non alterino il gusto degli organismi marini commestibili o
@@ -569,7 +561,7 @@ b)
 L’incenerimento in mare di tutti gli altri rifiuti o materiali è subordinato
 all’ottenimento di un’autorizzazione specifica.
 
-3
+4
 
 Aggiornato giusta gli emendamenti del 12 ott. 1978 (RU 1998 1340), del 24 set. 1980
 (RU 1986 1346) e giusta le Ris. LC.49 (16), LC. 50 (16) e LC. 51 (16), adottate il
@@ -639,142 +631,6 @@ causato dallo scarico di rifiuti ed altre materie
 
 0.814.287
 
-Allegato II4
-Le sostanze e i materiali il cui scarico necessita di precauzioni speciali sono elencati
-qui di seguito ai sensi dell’articolo VI paragrafo 1 lettera a.
-A. I rifiuti contenenti quantità notevoli dei seguenti materiali:
-arsenico 
-
-berillio
-
-cromo
-nichelio 
-piombo  e i loro composti
-
-rame
-vanadio 
-
-zinco
-
-composti organosilicei
-cianuri
-fluoruri
-pesticidi e sottoprodotti di pesticidi non previsti dall’Allegato I.
-B. I contenitori, i rifiuti metallici e gli altri rifiuti voluminosi suscettibili di depositarsi sul fondo marino e di costituire un serio ostacolo per la pesca o la navigazione.
-C. Qualora le Parti contraenti concedano autorizzazioni specifiche per l’incenerimento di sostanze e di materiali elencati nel presente Allegato, esse applicano le
-Norme relative al controllo dell’incenerimento in mare di rifiuti e di altri materiali
-contenute nell’aggiunta all’Allegato I e tengono in debito conto le Direttive tecniche
-relative al controllo dell’incenerimento in mare di rifiuti e di altri materiali adottate
-dalle Parti contraenti di comune accordo, entro i limiti previsti da tali norme e direttive.
-D. I materiali che, ancorché non tossici per natura, possono divenire nocivi in
-ragione delle quantità immerse, o che possono diminuire sensibilmente la salubrità.
-
-4
-
-Aggiornato giusta gli emendamenti del 12 ott. 1978 (RU 1998 1340), del 24 set. 1980
-(RU 1986 1346) e giusta le Ris. LC.49 (16) e LC. 51 (16), adottate il 12 nov. 2003,
-in vigore dal 20 feb. 2004 (RU 2005 71).
-
-13
-
-0.814.287
-
-Protezione dell’equilibrio ecologico
-
-Allegato III5
-Le disposizioni che devono essere prese in considerazione per fissare i criteri che
-regolano le autorizzazioni di scarico di materiali, secondo le disposizioni dell’articolo IV, paragrafo 2, sono soprattutto le seguenti:
-
-A. Caratteristiche e composizione del materiale
-1. Quantità totale scaricata e composizione media del materiale (per esempio, per
-anno).
-2. Forma, per esempio solida, fangosa, liquida o gassosa.
-3. Proprietà fisiche (quali solubilità e densità), chimiche e biochimiche (quali richiesta di ossigeno, elementi nutritivi) e biologiche (quali presenza di virus, batteri,
-lieviti, parassiti).
-4. Tossicità.
-5. Persistenza: fisica, chimica e biologica.
-6. Accumulazione e trasformazione biologica nei materiali e nei sedimenti biologici.
-7. Sensibilità alle trasformazioni fisiche, chimiche e biochimiche e interazione
-nell’ambiente acquatico con altre materie organiche ed inorganiche sciolte.
-8. Probabilità di contaminazione e di altre alterazioni che diminuiscono il valore
-commerciale delle risorse marine (pesci, molluschi e crostacei, ecc.).
-9. All’atto del rilascio di un permesso di immersione, le Parti contraenti cercheranno di stabilire se, tenendo conto delle caratteristiche e della composizione della
-materia da immergere, esiste una base scientifica appropriata di valutazione dell’impatto di questa sulla fauna e la flora marine e la salute dell’uomo.
-
-B. Caratteristiche dei luoghi di scarico e metodi di scarico
-1. Luogo (coordinate della zona di scarico, profondità e distanza dalle coste), situazione in relazione ad altri luoghi (quali zone di interesse turistico, di uova di pesci,
-di coltivazione e di pesca, e di risorse sfruttabili).
-2. Frequenza dello scarico del materiale (per esempio, giornaliera, settimanale,
-mensile).
-3. Metodi di imballaggio e di confezione, se del caso.
-4. Diluizione iniziale realizzata con il metodo di scarico suggerito.
-5. Caratteristiche di dispersione (quali effetti delle correnti, delle maree e del vento
-sullo spostamento orizzontale e il rimescolamento verticale).
-5
-
-14
-
-Aggiornato giusta il n. I dell’emendamento del 3 nov. 1989, in vigore per la Svizzera il
-19 mar. 1990 (RU 1993 2746).
-
-Prevenzione dell’inquinamento marino
-causato dallo scarico di rifiuti ed altre materie
-
-0.814.287
-
-6. Caratteristiche dell’acqua (quali temperatura, pH, salinità, stratificazione, indici
-di inquinamento: soprattutto ossigeno sciolto (OD), richiesta biochimica di ossigeno
-(DBO), richiesta chimica di ossigeno (DCO), presenza di azoto sotto forma organica
-o minerale e soprattutto presenza di ammoniaca, di materiali in sospensione e di altri
-materiali nutritivi, produttività).
-7. Caratteristiche del fondale (quali la topografia, le caratteristiche geochimiche e
-geologiche, la produttività biologica).
-8. Esistenza ed effetti di altri scarichi effettuati nella zona di scarico (per esempio,
-rilievi indicanti la presenza di metalli pesanti a tenore in carbonio organico).
-9. All’atto del rilascio di una autorizzazione di scarico, le Parti contraenti cercheranno di stabilire se esiste una base scientifica di valutazione delle conseguenze
-dello scarico come indicato nel presente Allegato, tenendo anche conto delle variazioni stagionali.
-
-C. Considerazioni e circostanze generali
-1. Eventuali conseguenze sulle zone di interesse turistico (quali la presenza di
-materiali galleggianti o arenati, torbidità, odori sgradevoli, decolorazione, schiuma).
-2. Eventuali conseguenze sulla fauna e la flora marine, la pescicoltura e la conchigliocoltura, le riserve di pesce e le zone di pesca, la raccolta e la coltivazione di
-alghe.
-3. Eventuali conseguenze sugli altri usi del mare (quali l’alterazione della qualità
-dell’acqua per usi industriali, corrosione sottomarina delle opere in mare, alterazione
-del funzionamento delle navi da parte di materiale galleggiante, ostacoli alla pesca
-ed alla navigazione dovuti al deposito di rifiuti o di oggetti solidi sul fondo marino e
-protezione delle zone di particolare importanza dal punto di vista scientifico o della
-conservazione).
-4. Possibilità pratiche di ricorrere sulla terra ferma ad altri metodi di trattamento, di
-rigetto o di eliminazione, o a trattamenti che riducono la nocività dei materiali prima
-del loro scarico in mare.
-
-Memorandum tecnico della Conferenza
-La Conferenza ha convenuto, su parere del Gruppo di lavoro tecnico, che durante un
-periodo di cinque anni a decorrere dall’entrata in vigore della presente Convenzione,
-i rifiuti contenenti deboli quantità di composti inorganici di mercurio e di cadmio,
-solidificati per integrazione nel cemento, possono essere assegnati, in prima approssimazione, alla categoria dei rifiuti contenenti dette sostanze sotto forma di contaminanti allo stato di tracce, di cui è menzione nel paragrafo 9 dell’Allegato 1 alla
-Convenzione. Nondimeno, in tali casi i rifiuti in questione possono essere immersi
-solo a una profondità di almeno 3500 metri in condizioni tali da non nuocere
-all’ambiente marino e alle sue risorse biologiche.
-
-15
-
-0.814.287
-
-Protezione dell’equilibrio ecologico
-
-All’entrata in vigore della Convenzione, questo metodo di rigetto, che sarà utilizzato
-non oltre un periodo di cinque anni, sarà sottoposto alle disposizioni applicabili
-dell’articolo XIV paragrafo 4.
-
-16
-
-Prevenzione dell’inquinamento marino
-causato dallo scarico di rifiuti ed altre materie
-
-0.814.287
-
 Aggiunta
 Norme relative al controllo dell’incenerimento
 in mare di rifiuti e di altri materiali
@@ -821,17 +677,19 @@ dalla Parte contraente che rilascia la specifica autorizzazione.
 4) L’incenerimento in mare di rifiuti o di altri materiali non menzionati ai paragrafi
 1 e 3 della presente regola deve essere subordinato al rilascio di un’autorizzazione
 generale.
-5) Per il rilascio di autorizzazioni di cui ai paragrafi 3 e 4 della presente regola, le
-Parti contraenti devono tenere in debito conto tutte le disposizioni delle presenti
-regole e delle direttive tecniche relative al controllo dell’incenerimento in mare di
-rifiuti o di altri materiali applicabili ai rifiuti in questione.
+
 RU 1986 1341
 
-17
+13
 
 0.814.287
 
 Protezione dell’equilibrio ecologico
+
+5) Per il rilascio di autorizzazioni di cui ai paragrafi 3 e 4 della presente regola, le
+Parti contraenti devono tenere in debito conto tutte le disposizioni delle presenti
+regole e delle direttive tecniche relative al controllo dell’incenerimento in mare di
+rifiuti o di altri materiali applicabili ai rifiuti in questione.
 
 Parte seconda
 Regola 3
@@ -846,6 +704,9 @@ utilizzato e che il sistema d’incenerimento risponda alle disposizioni contenu
 presenti regole. Se la ispezione iniziale viene effettuata sotto la direzione di una
 Parte contraente, quest’ultima rilascia un’autorizzazione specifica sulla quale vengono indicati i collaudi richiesti. I risultati di ogni ispezione sono riportati in un
 verbale di ispezione.
+
+14
+
 a)
 
 Deve essere effettuata una ispezione iniziale allo scopo di assicurarsi che nel
@@ -874,18 +735,16 @@ c)
 
 Il sistema d’incenerimento deve essere oggetto di ispezioni almeno ogni due
 anni, allo scopo di assicurarsi che l’inceneritore sia sempre conforme alle
-presenti regole. L’ispezione biennale deve essere effettuata sulla base di una
-valutazione dei dati di funzionamento e di manutenzione relativi ai due anni
-precedenti.
-
-2) Al termine dell’ispezione, se questa è stata soddisfacente e se il sistema d’incenerimento viene giudicato conforme alle presenti regole, viene rilasciato un certificato
-18
 
 Prevenzione dell’inquinamento marino
 causato dallo scarico di rifiuti ed altre materie
 
 0.814.287
 
+presenti regole. L’ispezione biennale deve essere effettuata sulla base di una
+valutazione dei dati di funzionamento e di manutenzione relativi ai due anni
+precedenti.
+2) Al termine dell’ispezione, se questa è stata soddisfacente e se il sistema d’incenerimento viene giudicato conforme alle presenti regole, viene rilasciato un certificato
 di approvazione da una delle Parti contraenti. Una copia del verbale d’ispezione
 viene allegata al certificato di approvazione. Un certificato di autorizzazione rilasciato da una Parte contraente deve essere riconosciuto dalle altre Parti contraenti, a
 meno che non vi siano ragioni valide da far ritenere che il sistema d’incenerimento
@@ -918,31 +777,25 @@ Condizioni di funzionamento degli impianti d’incenerimento in mare
 1) Il funzionamento del sistema d’incenerimento deve essere controllato per assicurarsi che l’incenerimento dei rifiuti o di altri materiali non avvenga ad una temperatura di fiamma inferiore ai 1250 °C, fatte salve le condizioni di cui alla disposizione 4.
 2) Il tasso di combustione che deve essere di almeno 99,95 ± 0,05% si ottiene con la
 seguente formula:
-Tasso di combustione
 
-=
-
-CCO2 − CCO
-CCO2
-
-×100
-
-in cui
-
-19
+15
 
 0.814.287
 
 Protezione dell’equilibrio ecologico
 
+Tasso di combustione
+
+
+
+CCO2  CCO
 CCO2
 
-= concentrazione dell’anidride carbonica nel gas di combustione,
+100
 
-CCO
-
-= concentrazione dell’ossido di carbonio nel gas di combustione.
-
+in cui
+CCO2 = concentrazione dell’anidride carbonica nel gas di combustione,
+CCO = concentrazione dell’ossido di carbonio nel gas di combustione.
 3) Non devono esserci né fumo nero né fiamma al disopra del piano superiore
 dell’uscita del forno.
 4) L’impianto d’incenerimento in mare deve essere permanentemente preparato a
@@ -970,9 +823,8 @@ posizione della nave ottenuta con mezzi di navigazione appropriati;
 
 d)
 
-tasso d’alimentazione dei rifiuti e dei combustibili – per i rifiuti liquidi
-ed i combustibili, il tasso d’alimentazione deve essere registrato in modo
-continuo; quest’ultima disposizione non si applica alle navi in servizio al
+tasso d’alimentazione dei rifiuti e dei combustibili – per i rifiuti liquidi ed i
+combustibili, il tasso d’alimentazione deve essere registrato in modo continuo; quest’ultima disposizione non si applica alle navi in servizio al
 1° gennaio 1979 o prima di tale data;
 
 e)
@@ -993,7 +845,15 @@ Controllo della natura dei rifiuti inceneriti
 Una richiesta di autorizzazione per l’incenerimento in mare di rifiuti o di altri materiali deve essere accompagnata da informazioni sufficientemente particolareggiate
 sulle loro caratteristiche in modo da essere conformi a quanto prescritto dalla
 regola 9.
+
+16
+
+Prevenzione dell’inquinamento marino
+causato dallo scarico di rifiuti ed altre materie
+
 Regola 8
+
+0.814.287
 
 Luoghi d’incenerimento
 
@@ -1001,19 +861,13 @@ Luoghi d’incenerimento
 seguenti fattori, nonché dalle osservazioni di cui all’Allegato III della Convenzione;
 a)
 
-20
-
 le caratteristiche di dispersione nell’atmosfera della zona, in particolar modo
 la velocità e la direzione dei venti, la stabilità atmosferica, la frequenza delle
 inversioni e delle nebbie, i tipi di precipitazioni e la loro importanza,
-
-Prevenzione dell’inquinamento marino
-causato dallo scarico di rifiuti ed altre materie
-
-0.814.287
-
-l’umidità, in modo da determinare la possibile incidenza degli elementi inquinanti sfuggiti dall’impianto d’incenerimento in mare sull’ambiente circostante, rivolgendo una particolare attenzione all’eventualità del trasporto
+l’umidità, in modo da determinare la possibile incidenza degli elementi
+inquinanti sfuggiti dall’impianto d’incenerimento in mare sull’ambiente circostante, rivolgendo una particolare attenzione all’eventualità del trasporto
 atmosferico degli elementi inquinanti verso le zone costiere;
+
 b)
 
 le caratteristiche di dispersione oceanica della zona in modo da valutare il
@@ -1025,7 +879,7 @@ c)
 
 l’esistenza di aiuti alla navigazione.
 
-5) Le coordinate delle zone d’incenerimento designate in modo continuo devono
+2) Le coordinate delle zone d’incenerimento designate in modo continuo devono
 avere una larga diffusione ed essere comunicate all’Organizzazione.
 Regola 9
 
@@ -1034,13 +888,150 @@ Notifica
 Le Parti contraenti devono osservare le procedure di notifica adottate delle Parti
 contraenti di comune accordo.
 
+17
+
+0.814.287
+
+Protezione dell’equilibrio ecologico
+
+Allegato II5
+Le sostanze e i materiali il cui scarico necessita di precauzioni speciali sono elencati
+qui di seguito ai sensi dell’articolo VI paragrafo 1 lettera a.
+A. I rifiuti contenenti quantità notevoli dei seguenti materiali:
+arsenico 
+
+berillio
+
+cromo
+nichelio 
+piombo  e i loro composti
+
+rame
+vanadio 
+
+zinco
+
+composti organosilicei
+cianuri
+fluoruri
+pesticidi e sottoprodotti di pesticidi non previsti dall’Allegato I.
+B. I contenitori, i rifiuti metallici e gli altri rifiuti voluminosi suscettibili di depositarsi sul fondo marino e di costituire un serio ostacolo per la pesca o la navigazione.
+C. Qualora le Parti contraenti concedano autorizzazioni specifiche per l’incenerimento di sostanze e di materiali elencati nel presente Allegato, esse applicano le
+Norme relative al controllo dell’incenerimento in mare di rifiuti e di altri materiali
+contenute nell’aggiunta all’Allegato I e tengono in debito conto le Direttive tecniche
+relative al controllo dell’incenerimento in mare di rifiuti e di altri materiali adottate
+dalle Parti contraenti di comune accordo, entro i limiti previsti da tali norme e direttive.
+D. I materiali che, ancorché non tossici per natura, possono divenire nocivi in
+ragione delle quantità immerse, o che possono diminuire sensibilmente la salubrità.
+
+5
+
+18
+
+Aggiornato giusta gli emendamenti del 12 ott. 1978 (RU 1998 1340), del 24 set. 1980
+(RU 1986 1346) e giusta le Ris. LC.49 (16) e LC. 51 (16), adottate il 12 nov. 2003,
+in vigore dal 20 feb. 2004 (RU 2005 71).
+
+Prevenzione dell’inquinamento marino
+causato dallo scarico di rifiuti ed altre materie
+
+0.814.287
+
+Allegato III6
+Le disposizioni che devono essere prese in considerazione per fissare i criteri che
+regolano le autorizzazioni di scarico di materiali, secondo le disposizioni dell’articolo IV, paragrafo 2, sono soprattutto le seguenti:
+
+A. Caratteristiche e composizione del materiale
+1. Quantità totale scaricata e composizione media del materiale (per esempio, per
+anno).
+2. Forma, per esempio solida, fangosa, liquida o gassosa.
+3. Proprietà fisiche (quali solubilità e densità), chimiche e biochimiche (quali richiesta di ossigeno, elementi nutritivi) e biologiche (quali presenza di virus, batteri,
+lieviti, parassiti).
+4. Tossicità.
+5. Persistenza: fisica, chimica e biologica.
+6. Accumulazione e trasformazione biologica nei materiali e nei sedimenti biologici.
+7. Sensibilità alle trasformazioni fisiche, chimiche e biochimiche e interazione
+nell’ambiente acquatico con altre materie organiche ed inorganiche sciolte.
+8. Probabilità di contaminazione e di altre alterazioni che diminuiscono il valore
+commerciale delle risorse marine (pesci, molluschi e crostacei, ecc.).
+9. All’atto del rilascio di un permesso di immersione, le Parti contraenti cercheranno di stabilire se, tenendo conto delle caratteristiche e della composizione della
+materia da immergere, esiste una base scientifica appropriata di valutazione dell’impatto di questa sulla fauna e la flora marine e la salute dell’uomo.
+
+B. Caratteristiche dei luoghi di scarico e metodi di scarico
+1. Luogo (coordinate della zona di scarico, profondità e distanza dalle coste), situazione in relazione ad altri luoghi (quali zone di interesse turistico, di uova di pesci,
+di coltivazione e di pesca, e di risorse sfruttabili).
+2. Frequenza dello scarico del materiale (per esempio, giornaliera, settimanale,
+mensile).
+3. Metodi di imballaggio e di confezione, se del caso.
+4. Diluizione iniziale realizzata con il metodo di scarico suggerito.
+
+6
+
+Aggiornato giusta il n. I dell’emendamento del 3 nov. 1989, in vigore per la Svizzera il
+19 mar. 1990 (RU 1993 2746).
+
+19
+
+0.814.287
+
+Protezione dell’equilibrio ecologico
+
+5. Caratteristiche di dispersione (quali effetti delle correnti, delle maree e del vento
+sullo spostamento orizzontale e il rimescolamento verticale).
+6. Caratteristiche dell’acqua (quali temperatura, pH, salinità, stratificazione, indici
+di inquinamento: soprattutto ossigeno sciolto (OD), richiesta biochimica di ossigeno
+(DBO), richiesta chimica di ossigeno (DCO), presenza di azoto sotto forma organica
+o minerale e soprattutto presenza di ammoniaca, di materiali in sospensione e di altri
+materiali nutritivi, produttività).
+7. Caratteristiche del fondale (quali la topografia, le caratteristiche geochimiche e
+geologiche, la produttività biologica).
+8. Esistenza ed effetti di altri scarichi effettuati nella zona di scarico (per esempio,
+rilievi indicanti la presenza di metalli pesanti a tenore in carbonio organico).
+9. All’atto del rilascio di una autorizzazione di scarico, le Parti contraenti cercheranno di stabilire se esiste una base scientifica di valutazione delle conseguenze
+dello scarico come indicato nel presente Allegato, tenendo anche conto delle variazioni stagionali.
+
+C. Considerazioni e circostanze generali
+1. Eventuali conseguenze sulle zone di interesse turistico (quali la presenza di
+materiali galleggianti o arenati, torbidità, odori sgradevoli, decolorazione, schiuma).
+2. Eventuali conseguenze sulla fauna e la flora marine, la pescicoltura e la conchigliocoltura, le riserve di pesce e le zone di pesca, la raccolta e la coltivazione di
+alghe.
+3. Eventuali conseguenze sugli altri usi del mare (quali l’alterazione della qualità
+dell’acqua per usi industriali, corrosione sottomarina delle opere in mare, alterazione
+del funzionamento delle navi da parte di materiale galleggiante, ostacoli alla pesca
+ed alla navigazione dovuti al deposito di rifiuti o di oggetti solidi sul fondo marino e
+protezione delle zone di particolare importanza dal punto di vista scientifico o della
+conservazione).
+4. Possibilità pratiche di ricorrere sulla terra ferma ad altri metodi di trattamento, di
+rigetto o di eliminazione, o a trattamenti che riducono la nocività dei materiali prima
+del loro scarico in mare.
+
+Memorandum tecnico della Conferenza
+La Conferenza ha convenuto, su parere del Gruppo di lavoro tecnico, che durante un
+periodo di cinque anni a decorrere dall’entrata in vigore della presente Convenzione,
+i rifiuti contenenti deboli quantità di composti inorganici di mercurio e di cadmio,
+solidificati per integrazione nel cemento, possono essere assegnati, in prima approssimazione, alla categoria dei rifiuti contenenti dette sostanze sotto forma di contaminanti allo stato di tracce, di cui è menzione nel paragrafo 9 dell’Allegato 1 alla
+Convenzione. Nondimeno, in tali casi i rifiuti in questione possono essere immersi
+
+20
+
+Prevenzione dell’inquinamento marino
+causato dallo scarico di rifiuti ed altre materie
+
+0.814.287
+
+solo a una profondità di almeno 3500 metri in condizioni tali da non nuocere
+all’ambiente marino e alle sue risorse biologiche.
+All’entrata in vigore della Convenzione, questo metodo di rigetto, che sarà utilizzato
+non oltre un periodo di cinque anni, sarà sottoposto alle disposizioni applicabili
+dell’articolo XIV paragrafo 4.
+
 21
 
 0.814.287
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione della convenzione il 10 marzo 2004
+Campo d’applicazione il 31 luglio 20137
 Stati partecipanti
 
 Ratifica
@@ -1050,14 +1041,16 @@ successione (S)
 
 Afghanistan
 Antigua e Barbuda
-Argentina
+Argentina* **
 Australia
 Azerbaigian
 Barbados
 Belarus
 Belgio*
-Boliviaa
+Benin
+Bolivia
 Brasile
+Bulgaria
 Canada
 Capo Verde
 Cile
@@ -1068,11 +1061,12 @@ Cipro
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Isole Faeröer
+Dominicana, Repubblica
 Egitto
 Emirati Arabi Uniti
 Filippine
@@ -1082,13 +1076,6 @@ Gabon
 Germania
 Giamaica
 Giappone
-Giordania
-Grecia*
-Guatemala
-Guinea equatoriale
-Haiti
-Honduras
-Iran
 
 2 aprile
 6 gennaio
@@ -1098,8 +1085,10 @@ Iran
 4 maggio
 29 gennaio
 12 giugno
+28 aprile
 10 luglio
 26 luglio
+25 gennaio
 13 novembre
 26 maggio
 4 agosto
@@ -1110,11 +1099,12 @@ Iran
 16 settembre
 21 dicembre
 16 giugno
+9 ottobre
 23 settembre
 1° dicembre
-9 ottobre
 23 ottobre
 2 novembre
+7 dicembre
 30 giugno
 9 agosto
 10 agosto
@@ -1124,13 +1114,8 @@ Iran
 8 novembre
 22 marzo
 15 ottobre
-11 novembre
-10 agosto
-14 luglio
-21 gennaio
-28 agosto
-2 maggio
-20 gennaio
+
+7
 
 22
 
@@ -1144,8 +1129,10 @@ Entrata in vigore
 1994 A
 1976
 1985
+2011 A
 1999 A
 1982 A
+2006 A
 1975
 1977 A
 1977 A
@@ -1156,11 +1143,12 @@ Entrata in vigore
 1975 A
 1993 A
 1986
+1987 A
 1992 S
 1975 A
-1987 A
 1974
 1976 A
+1973
 1992 A
 1974 A
 1973
@@ -1170,13 +1158,6 @@ Entrata in vigore
 1977
 1991 A
 1980
-1974
-1981
-1975
-2004
-1975
-1980
-1997 A
 
 30 agosto
 5 febbraio
@@ -1186,8 +1167,10 @@ Entrata in vigore
 3 giugno
 28 febbraio
 12 luglio
+28 maggio
 9 agosto
 25 agosto
+24 febbraio
 13 dicembre
 25 giugno
 3 settembre
@@ -1198,11 +1181,12 @@ Entrata in vigore
 16 ottobre
 20 gennaio
 16 luglio
+8 novembre
 8 ottobre
 31 dicembre
-8 novembre
 30 agosto
 15 novembre
+30 agosto
 30 luglio
 30 agosto
 30 agosto
@@ -1212,13 +1196,6 @@ Entrata in vigore
 8 dicembre
 21 aprile
 14 novembre
-30 agosto
-9 settembre
-30 agosto
-20 febbraio
-27 settembre
-1° giugno
-19 febbraio
 
 1975
 1989
@@ -1228,8 +1205,10 @@ Entrata in vigore
 1994
 1976
 1985
+2011
 1999
 1982
+2006
 1975
 1977
 1977
@@ -1240,11 +1219,12 @@ Entrata in vigore
 1975
 1994
 1986
+1987
 1991
 1975
-1987
 1975
 1976
+1975
 1992
 1975
 1975
@@ -1254,13 +1234,11 @@ Entrata in vigore
 1977
 1991
 1980
-1975
-1981
-1975
-2004
-1975
-1980
-1997
+
+RU 1979 1335, 1982 1816, 1983 261, 1985 887, 1986 1172, 1987 1225, 1991 360, 1993
+2746, 2005 73, 2009 3727 e 2013 2667.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.814.287
 
@@ -1274,89 +1252,88 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Giordania
+Grecia*
+Guatemala
+Guinea equatoriale
+Haiti
+Honduras
+Iran
 Irlanda
-17 febbraio
 Islanda
-24 maggio
 Italia*
-30 aprile
 Kenya
-7 gennaio
 Kiribati
-3 giugno
 Libia
-22 novembre
 Lussemburgo
-21 febbraio
 Malta
-28 dicembre
 Marocco
-18 febbraio
 Messico
-7 aprile
 Monaco
-16 maggio
+Montenegro
 Nauru
-26 luglio
 Nigeria
-19 marzo
 Norvegia
-4 aprile
-Nuova Zelanda*
-30 aprile
+Nuova Zelanda* a
 Oman
-14 marzo
 Paesi Bassi
-2 dicembre
-Antille olandesi
-2 dicembre
 Aruba
-1° gennaio
+Curaçao
+Parte caraibica, Sant'Eustachio e
+Saba)
+Sint Maartin
 Pakistan
-9 marzo
 Panama
-31 luglio
 Papua Nuova Guinea
-10 marzo
 Polonia
-23 gennaio
 Portogallo
-14 aprile
 Regno Unito
-17 novembre
-Akrotiri e Dhekelia
-17 novembre
 Bermuda
-17 novembre
 Guernesey
-17 novembre
-Honduras britannico
-17 novembre
 Isola di Man
-17 novembre
 Isole Caimane
-17 novembre
-Isole Ellice (Tuvalu)
-17 novembre
 Isole Falkland e dipendenze
 (Georgia del Sud e Isole
 Sandwich del Sud)
-17 novembre
-Isole Turche e Caicos
-17 novembre
-Isole Vergini britanniche
-17 novembre
-Jersey
-5 marzo
-Montserrat
-17 novembre
-Sant'Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
-17 novembre
 
-Entrata in vigore
+11 novembre
+10 agosto
+14 luglio
+21 gennaio
+28 agosto
+2 maggio
+20 gennaio
+17 febbraio
+24 maggio
+30 aprile
+7 gennaio
+3 giugno
+22 novembre
+21 febbraio
+28 dicembre
+18 febbraio
+7 aprile
+16 maggio
+9 gennaio
+26 luglio
+19 marzo
+4 aprile
+30 aprile
+14 marzo
+2 dicembre
+2 dicembre
+2 dicembre
+2 dicembre
 
+1974
+1981
+1975
+2004
+1975
+1980
+1997 A
 1982
 1973
 1984
@@ -1368,6 +1345,7 @@ Entrata in vigore
 1977
 1975
 1977
+2007 S
 1982 A
 1976 A
 1974
@@ -1375,21 +1353,16 @@ Entrata in vigore
 1984 A
 1977
 1977
-1986
-1995 A
-1975
-1980 A
-1979 A
-1978
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1975
+1977
+1977
 
+30 agosto
+9 settembre
+30 agosto
+20 febbraio
+27 settembre
+1° giugno
+19 febbraio
 19 marzo
 30 agosto
 30 maggio
@@ -1401,6 +1374,7 @@ Entrata in vigore
 20 marzo
 30 agosto
 15 giugno
+3 giugno
 25 agosto
 18 aprile
 30 agosto
@@ -1409,20 +1383,15 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-8 aprile
-30 agosto
-9 aprile
-22 febbraio
-14 maggio
-17 dicembre
-17 dicembre
-17 dicembre
-17 dicembre
-17 dicembre
-17 dicembre
-17 dicembre
-17 dicembre
+1° gennaio
 
+1975
+1981
+1975
+2004
+1975
+1980
+1997
 1982
 1975
 1984
@@ -1434,6 +1403,7 @@ Entrata in vigore
 1977
 1975
 1977
+2006
 1982
 1976
 1975
@@ -1441,7 +1411,46 @@ Entrata in vigore
 1984
 1978
 1978
-1986
+1978
+1978
+
+2 dicembre
+9 marzo
+31 luglio
+10 marzo
+23 gennaio
+14 aprile
+17 novembre
+17 novembre
+17 novembre
+17 novembre
+17 novembre
+
+1977
+1995 A
+1975
+1980 A
+1979 A
+1978
+1975
+1975
+1975
+1975
+1975
+
+1° gennaio
+8 aprile
+30 agosto
+9 aprile
+22 febbraio
+14 maggio
+17 dicembre
+17 dicembre
+17 dicembre
+17 dicembre
+17 dicembre
+
+1978
 1995
 1975
 1980
@@ -1452,34 +1461,14 @@ Entrata in vigore
 1975
 1975
 1975
-1975
-1975
-1975
 
-1975
-1975
-1975
-1976 A
-1975
-
-17 dicembre
-17 dicembre
-17 dicembre
-4 aprile
-17 dicembre
-
-1975
-1975
-1975
-1976
-1975
+17 novembre
 
 1975
 
 17 dicembre
 
 1975
-
 23
 
 0.814.287
@@ -1493,14 +1482,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Territorio britannico dell'Oceano Indiano
+Isole Turche e Caicos
 17 novembre
-gruppo Pitcairn (Ducie,
-Oeno, Henderson e
-Pitcairn)
+Isole Vergini britanniche
 17 novembre
-Repubblica Dominicana
-7 dicembre
+Jersey
+5 marzo
+Montserrat
+17 novembre
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 17 novembre
+Territorio britannico dell'Oceano
+Indiano
+17 novembre
+Pitcairn (Ducie, Oeno, Henderson
+e Pitcairn)
+17 novembre
 Russia
 30 dicembre
 Saint Lucia
@@ -1511,8 +1508,12 @@ Salomone, Isole
 6 marzo
 Seicelle
 29 ottobre
-Serbia e Montenegro
+Serbia
 25 giugno
+Sierra Leone
+12 marzo
+Siria
+6 maggio
 Slovenia
 27 maggio
 Spagna
@@ -1527,6 +1528,8 @@ Svezia
 21 febbraio
 Svizzera
 31 luglio
+Tanzania
+28 luglio
 Tonga
 8 novembre
 Tunisia
@@ -1538,9 +1541,28 @@ Ungheria
 Vanuatu
 22 settembre
 *
+**
+
 a
 
+24
+
 Entrata in vigore
+
+1975
+1975
+1976 A
+1975
+
+17 dicembre
+17 dicembre
+4 aprile
+17 dicembre
+
+1975
+1975
+1976
+1975
 
 1975
 
@@ -1549,13 +1571,20 @@ Entrata in vigore
 1975
 
 1975
-1973
+
+17 dicembre
+
+1975
+
+1975
 1975
 1985 A
 2001 A
 1984 S
 1984 A
 1976 A
+2008 A
+2009 A
 1992 S
 1974
 1974
@@ -1563,6 +1592,7 @@ Entrata in vigore
 1980 A
 1974
 1979
+2008 A
 1995 A
 1976
 1976
@@ -1570,13 +1600,14 @@ Entrata in vigore
 1992 A
 
 17 dicembre
-30 agosto
 29 gennaio
 22 settembre
 23 novembre
 7 luglio
 28 novembre
 25 luglio
+11 aprile
+5 giugno
 25 giugno
 30 agosto
 30 agosto
@@ -1584,6 +1615,7 @@ Entrata in vigore
 20 novembre
 30 agosto
 30 agosto
+27 agosto
 8 dicembre
 13 maggio
 6 marzo
@@ -1591,13 +1623,14 @@ Entrata in vigore
 22 ottobre
 
 1975
-1975
 1976
 1985
 2001
 1978
 1984
 1976
+2008
+2009
 1991
 1975
 1975
@@ -1605,59 +1638,16 @@ Entrata in vigore
 1980
 1975
 1979
+2008
 1995
 1976
 1976
 1976
 1992
 
-Riserve e dichiarazioni, vedi qui appresso.
-Gli strumenti di ratifica o d'adesione sono stati depositati presso i Governi degli Stati Uniti,
-del Messico, del Regno Unito e dell'Unione Sovietica, sia simultaneamente, sia in date
-diverse, sia presso uno o più dei citati Governi. Le date elencate si riferiscono alla prima
-ratifica, rispettivamente adesione.
-
-Riserve e dichiarazioni
-Belgio
-Il Governo belga ritiene che nello stato attuale del diritto internazionale e tenuto
-conto dei lavori in corso in questo campo, nessuna disposizione della presente convenzione può essere interpretata come conferente a uno Stato costiero il diritto di
-controllare immersioni fuori dalle condizioni generalmente ammesse dal diritto
-internazionale.
-Ritiene inoltre che la presente convenzione non può essere interpretata come modificante in qualsiasi modo lo stato attuale del diritto internazionale per quanto concerne
-i principi di responsabilità.
-24
-
-Prevenzione dell’inquinamento marino
-causato dallo scarico di rifiuti ed altre materie
-
-0.814.287
-
-Francia
-1) Il Governo francese ritiene che nello stato attuale del diritto internazionale e
-tenuto conto dei lavori in corso in questo campo, nessuna disposizione della presente
-convenzione può essere interpretata come conferente a uno Stato costiero il diritto di
-controllare immersioni fuori dalle condizioni generalmente ammesse dal diritto
-internazionale.
-Ritiene inoltre che la presente convenzione non può essere interpretata come modificante in qualsiasi modo lo stato attuale del diritto internazionale per quanto concerne
-i principi di responsabilità.
-2) Nei casi in cui le disposizioni della presente convenzione fossero interpretate
-come ostacolo ad attività ch’esso reputa necessarie per la sua difesa nazionale, il
-Governo francese non applicherebbe le suddette disposizioni a queste attività.
-Grecia
-L’articolo VII paragrafo 1 c) dovrà essere interpretato in concomitanza con le disposizioni dell’articolo XIII. Il vero senso delle disposizioni dell’articolo XIII è che, per
-quanto concerne il controllo dello scarico, ad uno Stato costiero non spetta alcun
-diritto che vada oltre alle disposizioni del diritto internazionale.
-Italia
-Il Governo italiano ritiene che la presente convenzione non può essere interpretata
-come modificante in qualche modo lo stato attuale del Diritto internazionale per
-quanto attiene ai principi di responsabilità.
-Nuova Zelanda
-La Convenzione non s’applica alle Isole Cook, Nioué e Tokélau.
-
-25
-
-0.814.287
-
-26
-
-Protezione dell’equilibrio ecologico
+Riserve e dichiarazioni vedi qui appresso.
+Obiezioni, vedi qui appresso.
+Le riserve, dichiarazione e obiezioni non sono pubblicate nella RU. Il testo, in inglese,
+può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non vale per le isole Cook, Niue e Tokelau.
