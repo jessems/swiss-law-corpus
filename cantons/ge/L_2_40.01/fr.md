@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 40.01"
 title: "Règlement d’application de la loi instituant deux fonds pour le développement des énergies renouvelables et les économies d’énergie"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170264/fr"
+version: "2009-06-11"
+source: "https://www.lexfind.ch/tolv/170265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30925"
 format: "pdf"
 ---
@@ -113,8 +113,7 @@ c) le potentiel de développement technologique du projet.
 2 La nature et le montant de la prestation prend en compte la disponibilité du fonds et sa capacité à permettre la réalisation d’autres projets.
 Art. 13 Préavis et décision
 1 Sur la base de la requête et du rapport du centre, la commission rend son préavis et le communique au département.
-2 Sur la base du préavis, le département rend une décision. Elle est susceptible d’un recours au Conseil d’Etat dans les dix jours dès sa notification. La procédure devant le Conseil
-d’Etat est réglée par la loi sur la procédure administrative, du 12 septembre 1985.
+2 Sur la base du préavis, le département rend une décision. (5)
 3 Les modalités de la prestation sont fixées contractuellement et peuvent comprendre des garanties de la part du requérant.
 Art. 14 Charges pour le bénéficiaire de prestations
 1 En règle générale, les travaux ne doivent pas avoir commencé avant la décision prononcée par le département.
@@ -171,8 +170,7 @@ c) le potentiel de développement technologique du projet.
 habitants et de moins de 3 000 habitants au prorata des montants facturés par les Services industriels de Genève à ces différentes entités.
 Art. 22 Préavis et décision
 1 Sur la base de la requête et du rapport du centre, la commission rend son préavis et le communique au département.
-2 Sur la base du préavis, le département rend une décision. Elle est susceptible d’un recours au Conseil d’Etat dans les dix jours dès sa notification. La procédure devant le Conseil
-d’Etat est réglée par la loi sur la procédure administrative, du 12 septembre 1985.
+2 Sur la base du préavis, le département rend une décision. (5)
 Art. 23 Charges pour le bénéficiaire de subventions
 En règle générale, les travaux ne doivent pas avoir commencé avant la décision prononcée par le département.
 Sous peine de perdre la subvention ou de devoir la restituer, le bénéficiaire doit :
@@ -186,7 +184,6 @@ Art. 24 Versement de la subvention
 Le département verse la subvention après l’achèvement des travaux ou d’une étape de ceux-ci sur préavis positif du centre.
 
 Chapitre IV Dispositions finales et transitoires
-
 Art. 25 Evaluation
 Dans le courant du premier semestre 2003, le Conseil d’Etat confie à un organisme externe le mandat d’évaluer le fonctionnement de la loi.
 
@@ -209,14 +206,17 @@ les économies d’énergie
 28.02.2006
 02.04.2008
 11.11.2008
+03.06.2009
 
 01.07.2001
 28.02.2006
 10.04.2008
 11.11.2008
+11.06.2009
 
 Modifications :
 1. n.t. : 3, 10/1, 11/1, 19/1, 20/1
 2. n.t. : rectification selon 7C/1, B 2 05 (5)
 3. n.t. : 9/1
 4. n.t. : rectification selon 7C/1, B 2 05 (3)
+5. n.t. : 13/2, 22/2
