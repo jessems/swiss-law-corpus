@@ -4,8 +4,8 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Übereinkommen vom 29. Dezember 1972 über die Verhütung der Meeresverschmutzung durch das Versenken von Abfällen und anderen Stoffen (mit Anlagen und Memorandum)"
 lang: "de"
-version: "1994-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/19940220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-19940220-de-pdf-a.pdf"
+version: "2009-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20090611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20090611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ format: "pdf"
 
 Übereinkommen
 über die Verhütung der Meeresverschmutzung
-durch das Versenken von Abfällen und anderen Stoffen
+durch das Versenken von Abfällen und anderen Stoffen2
 Abgeschlossen in London, Mexiko, Moskau und Washington am 29. Dezember 1972
-Von der Bundesversammlung genehmigt am 14. März 19792
+Von der Bundesversammlung genehmigt am 14. März 19793
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Juli 1979
 In Kraft getreten für die Schweiz am 30. August 1979
 
-(Stand am 11. Januar 2005)
+(Stand am 31. Juli 2013)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass die Meeresumwelt und die von ihr lebenden Organismen für
@@ -47,12 +47,16 @@ Erzeugnisse und Verfahren entwickeln, welche die Menge der zu beseitigenden
 schädlichen Abfälle verringern;
 überzeugt, dass unverzüglich internationale Vorkehrungen zur Überwachung der
 Meeresverschmutzung durch Versenkungsoperationen getroffen werden können und
-müssen, dass diese Vorkehrungen jedoch eine möglichst baldige Prüfung von Massnahmen zur Überwachung anderer Ursachen der Meeresverschmutzung nicht ausschliessen sollen; und
+müssen, dass diese Vorkehrungen jedoch eine möglichst baldige Prüfung von Mass-
 
 AS 1979 1335; BBl 1978 II 445
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
+Für die Vertragsparteien des Prot. vom 7. Nov. 1996, die auch Vertragsparteien des
+Übereink. sind, ersetzt das Prot. das Übereink. (siehe SR 0.814.287.1 Art. 23).
+3
 AS 1979 1334
 
 1
@@ -61,6 +65,7 @@ AS 1979 1334
 
 Schutz des ökologischen Gleichgewichts
 
+nahmen zur Überwachung anderer Ursachen der Meeresverschmutzung nicht ausschliessen sollen; und
 von dem Wunsche geleitet, den Schutz der Meeresumwelt dadurch zu verbessern,
 dass Staaten mit gemeinsamen Interessen in bestimmten geographischen Gebieten
 ermutigt werden, geeignete Übereinkünfte zur Ergänzung dieses Übereinkommens
@@ -73,8 +78,7 @@ durch die Versenkung von Abfällen und sonstigen Stoffen zu treffen, welche die
 menschliche Gesundheit gefährden, die lebenden Schätze sowie die Tier- und Pflanzenwelt des Meeres schädigen, die Annehmlichkeiten der Umwelt beeinträchtigen
 oder andere rechtmässige Nutzungen des Meeres behindern könnten.
 Art. II
-Die Vertragsparteien treffen nach Massgabe der folgenden Artikel einzeln im Rahmen ihrer jeweiligen wissenschaftlichen, technischen und wirtschaftlichen Möglichkeiten sowie gemeinsam geeignete Massnahmen zur Verhütung der Meeresverschmutzung durch Versenkungen und stimmen ihre diesbezügliche Politik
-aufeinander ab.
+Die Vertragsparteien treffen nach Massgabe der folgenden Artikel einzeln im Rahmen ihrer jeweiligen wissenschaftlichen, technischen und wirtschaftlichen Möglichkeiten sowie gemeinsam geeignete Massnahmen zur Verhütung der Meeresverschmutzung durch Versenkungen und stimmen ihre diesbezügliche Politik aufeinander ab.
 Art. III
 Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende
 Bedeutung:
@@ -94,8 +98,6 @@ von Abfällen oder sonstigen Stoffen, die durch zur Beseitigung dieser
 Stoffe betriebene Schiffe, Luftfahrzeuge, Plattformen oder sonstige auf
 See errichtete Bauwerke befördert oder auf sie verladen werden, sowie
 von Abfällen und sonstigen Stoffen, die aus der Behandlung solcher
-Abfälle oder sonstigen Stoffe auf solchen Schiffen, Luftfahrzeugen,
-Plattformen oder Bauwerken herrühren;
 
 2
 
@@ -108,6 +110,8 @@ c.
 
 0.814.287
 
+Abfälle oder sonstigen Stoffe auf solchen Schiffen, Luftfahrzeugen,
+Plattformen oder Bauwerken herrühren;
 die Lagerung von Stoffen zu einem anderen Zweck als der blossen Beseitigung, sofern diese Lagerung nicht den Zielen dieses Übereinkommens widerspricht.
 
 Die Beseitigung von Abfällen oder sonstigen Stoffen, die unmittelbar oder
@@ -121,7 +125,7 @@ oder ohne Eigenantrieb.
 jeder Art, jeder Form und jedes Typs.
 5. Der Ausdruck «Sondergenehmigung» bezeichnet die im Einzelfall auf vorherigen
 Antrag und nach den Anlagen II und III erteilte Genehmigung.
-6. Der Ausdruck «allgemeine Genehmigung» bezeichnet die im voraus und nach
+6. Der Ausdruck «allgemeine Genehmigung» bezeichnet die im Voraus und nach
 Anlage III erteilte Genehmigung.
 7. Der Ausdruck «Organisation» bezeichnet die von den Vertragsparteien nach
 Artikel XIV Absatz 2 bezeichnete Organisation.
@@ -163,9 +167,8 @@ Fällen, die eine Gefahr für Menschenleben oder eine unmittelbare Bedrohung von
 Schiffen, Luftfahrzeugen, Plattformen oder sonstigen auf See errichteten Bauwerken
 darstellen, zu gewährleisten, wenn die Versenkung als einzige Möglichkeit zur
 Abwendung der Bedrohung erscheint und wenn der aus der Versenkung entstehende
-Schaden aller Wahrscheinlichkeit nach geringer ist als der Schaden, der sonst eintreten würde. Diese Versenkung ist so durchzuführen, dass das Risiko der Schädigung
-von Menschenleben oder der Tier- und Pflanzenwelt des Meeres möglichst gering
-bleibt, und ist umgehend der Organisation zu notifizieren.
+Schaden aller Wahrscheinlichkeit nach geringer ist als der Schaden, der sonst eintreten würde. Diese Versenkung ist so durchzuführen, dass das Risiko der Schädigung von Menschenleben oder der Tier- und Pflanzenwelt des Meeres möglichst
+gering bleibt, und ist umgehend der Organisation zu notifizieren.
 2. Eine Vertragspartei kann abweichend von Artikel IV Absatz 1 Buchstabe a in
 Notlagen, die unzumutbare Gefahren für die menschliche Gesundheit bilden und
 keine andere Lösung zulassen, eine Sondergenehmigung erteilen. Zuvor konsultiert
@@ -269,8 +272,9 @@ geographischen Gebiets, unter Berücksichtigung charakteristischer regionaler Me
 Zielen und Bestimmungen solcher regionaler Übereinkünfte zu handeln, die ihnen
 von der Organisation mitgeteilt werden. Die Vertragsparteien werden bestrebt sein,
 mit den Vertragsparteien regionaler Übereinkünfte zusammenzuarbeiten, um für die
-Vertragsparteien der verschiedenen in Frage kommenden Übereinkünfte verbindliche abgestimmte Verfahren zu entwickeln. Der Zusammenarbeit auf dem Gebiet der
-ständigen Überwachung und der wissenschaftlichen Forschung ist besondere Aufmerksamkeit zu schenken.
+Vertragsparteien der verschiedenen in Frage kommenden Übereinkünfte verbindliche abgestimmte Verfahren zu entwickeln. Der Zusammenarbeit auf dem Gebiet
+der ständigen Überwachung und der wissenschaftlichen Forschung ist besondere
+Aufmerksamkeit zu schenken.
 Art. IX
 Die Vertragsparteien fördern durch Zusammenarbeit innerhalb der Organisation und
 anderer internationaler Gremien die Unterstützung derjenigen Vertragsparteien, die
@@ -297,8 +301,7 @@ worden sind, verpflichten sich die Vertragsparteien, Verfahren zur Feststellung 
 Haftung und zur Beilegung von Streitigkeiten über Versenkungen zu entwickeln.
 Art. XI
 Die Vertragsparteien prüfen auf ihrer ersten Konsultationssitzung Verfahren zur
-Beilegung von Streitigkeiten über die Auslegung und Anwendung dieses
-Übereinkommens.
+Beilegung von Streitigkeiten über die Auslegung und Anwendung dieses Übereinkommens.
 6
 
 Verhütung der Meeresverschmutzung durch das Versenken
@@ -362,7 +365,7 @@ Schutz des ökologischen Gleichgewichts
 a.
 
 die Anberaumung von mindestens zweijährlichen Konsultationssitzungen
-der Vertragsparteien und von Sondersitzungen der Vertragsparteien, sooft
+der Vertragsparteien und von Sondersitzungen der Vertragsparteien, so oft
 zwei Drittel der Vertragsparteien dies beantragen;
 
 b.
@@ -452,11 +455,12 @@ Vertragspartei in Kraft.
 3. Eine Annahme oder Ablehnung der Annahme auf Grund dieses Artikels erfolgt
 durch Hinterlegung einer Urkunde bei der Organisation. Diese notifiziert allen
 Vertragsparteien den Eingang einer derartigen Urkunde.
-4. Vor Bezeichnung der Organisation werden die ihr hiermit übertragenen Sekretariatsaufgaben vorübergehend von der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland als einem der Depositare dieses Obereinkommens wahrgenommen.
+4. Vor Bezeichnung der Organisation werden die ihr hiermit übertragenen Sekretariatsaufgaben vorübergehend von der Regierung des Vereinigten Königreichs
+Grossbritannien und Nordirland als einem der Depositare dieses Obereinkommens
+wahrgenommen.
 Art. XVI
-Dieses Übereinkommen liegt für alle Staaten vom 29. Dezember 1972 bis zum 31.
-Dezember 1973 in London, Mexiko, Moskau und Washington zur Unterzeichnung
-auf.
+Dieses Übereinkommen liegt für alle Staaten vom 29. Dezember 1972 bis zum
+31. Dezember 1973 in London, Mexiko, Moskau und Washington zur Unterzeichnung auf.
 Art. XVII
 Dieses Übereinkommen bedarf der Ratifikation. Die Ratifikationsurkunden werden
 bei den Regierungen Mexikos, der Union der Sozialistischen Sowjetrepubliken, des
@@ -506,7 +510,7 @@ von Abfällen und anderen Stoffen
 
 0.814.287
 
-Anlage I 3
+Anlage I4
 1. Organische Halogenverbindungen.
 2. Quecksilber und Quecksilberverbindungen.
 3. Cadmium und Cadmiumverbindungen.
@@ -517,8 +521,8 @@ behindern.
 6. Radioaktive Abfälle oder sonstige radioaktive Stoffe.
 7. Stoffe in jeglicher Form (z. B. fest, flüssig, halbflüssig, gasförmig oder lebend),
 die für die biologische und chemische Kriegsführung hergestellt worden sind.
-8. Mit Ausnahme von Absatz 6 gelten die vorstehenden Absätze nicht für Stoffe,
-die durch physikalische, chemische oder biologische Prozesse im Meer rasch unschädlich gemacht werden, sofern sie nicht
+8. Mit Ausnahme von Absatz 6 gelten die vorstehenden Absätze nicht für Stoffe, die
+durch physikalische, chemische oder biologische Prozesse im Meer rasch unschädlich gemacht werden, sofern sie nicht
 i.
 
 den Geschmack essbarer Meereslebewesen beeinträchtigen oder
@@ -545,35 +549,32 @@ Abwasserschlamm ist untersagt.
 
 b)
 
-Die Verbrennung auf See von allen anderen Abfällen und Stoffen bedarf
-einer Sondergenehmigung.
+Die Verbrennung auf See von allen anderen Abfällen und Stoffen bedarf einer Sondergenehmigung.
+
+4
+
+Bereinigt gemäss den Änderungen vom 12. Okt. 1978 (AS 1986 1340),
+vom 24. Sept. 1980 (AS 1986 1346) und den Res. LC.49-51 (16), angenommen am
+12. Nov. 1993 und in Kraft getreten am 20. Febr. 1994 (AS 2005 73).
+
+11
+
+0.814.287
+
+Schutz des ökologischen Gleichgewichts
 
 c)
 
 Bei der Erteilung von Sondergenehmigungen zur Verbrennung auf See wenden die Vertragsparteien die im Rahmen dieses Übereinkommens erlassenen
 Regeln an.
 
-3
-
-Bereinigt gemäss den Änderungen vom 12. Okt. 1978 (AS 1986 1340), vom 24. Sept.
-1980 (AS 1986 1346) und den Res. LC.49-51 (16), angenommen am 12. Nov. 1993 und
-in Kraft getreten am 20. Febr. 1994 (AS 2005 73).
-
-11
-
-0.814.287
 d)
-
-Schutz des ökologischen Gleichgewichts
 
 Im Sinne dieser Anlage:
 i) bezeichnet der Ausdruck «See-Verbrennungsanlage» ein Schiff, eine
-Plattform oder ein sonstiges Bauwerk, die zur Verbrennung auf See
-betrieben werden.
-ii) bezeichnet der Ausdruck «Verbrennung auf See» das vorsätzliche Verbrennen von Abfällen oder sonstigen Stoffen in See-Verbrennungsanlagen zum Zweck ihrer thermischen Vernichtung. Tätigkeiten, die
-mit dem normalen Betrieb von Schiffen, Plattformen oder sonstigen
-Bauwerken zusammenhängen, sind von dieser Begriffsbestimmung
-ausgenommen.
+Plattform oder ein sonstiges Bauwerk, die zur Verbrennung auf See betrieben werden.
+ii) bezeichnet der Ausdruck «Verbrennung auf See» das vorsätzliche Verbrennen von Abfällen oder sonstigen Stoffen in See-Verbrennungsanlagen zum Zweck ihrer thermischen Vernichtung. Tätigkeiten, die mit
+dem normalen Betrieb von Schiffen, Plattformen oder sonstigen Bauwerken zusammenhängen, sind von dieser Begriffsbestimmung ausgenommen.
 
 11. Industrieabfälle ab dem 1. Januar 1996.
 Im Sinne dieser Anlage:
@@ -584,160 +585,17 @@ bezieht sich der Begriff «Industrieabfälle» auf Abfälle aus Herstellungs- un
 (d) Schiffe und Plattformen oder andere auf See errichtete Bauwerke, sofern
 Materialien, die zu schwimmendem Abfall (Treibgut) werden oder auf sonstige Weise zur Verschmutzung der Meeresumwelt beitragen können, entfernt
 worden sind;
-(e) unverschmutztes träges geologisches Material, bei dessen chemischen
-Bestandteilen keine Gefahr besteht, dass sie in das Meer austreten;
+(e) unverschmutztes träges geologisches Material, bei dessen chemischen Bestandteilen keine Gefahr besteht, dass sie in das Meer austreten;
 (f) unverschmutztes organisches Material natürlichen Ursprungs.
 Die Versenkung von Abfällen und sonstigen Stoffen nach Buchstabe (a)–(f) unterliegt allen übrigen Bestimmungen der Anlage I sowie den Bestimmungen der Anlagen II und III.
 Dieser Absatz ist nicht auf radioaktive Abfälle und sonstige radioaktive Stoffe
 gemäss Absatz 6 dieser Anlage anwendbar.
 12. Innerhalb von 25 Jahren ab dem Inkrafttreten der Änderung von Absatz 6 und
 jeweils nach weiteren 25 Jahren führen die Vertragsparteien eine wissenschaftliche
-Studie über alle radioaktiven Abfälle und sonstigen radioaktiven Stoffe mit Ausnahme hochgradig radioaktiver Abfälle oder Stoffe durch, wobei nach dem Ermessen der Vertragsparteien andere Faktoren zu berücksichtigen sind, und überprüfen das Verbot der Versenkung dieser Stoffe in Anlage I nach den in Artikel XV
-genannten Verfahren.
+Studie über alle radioaktiven Abfälle und sonstigen radioaktiven Stoffe mit Ausnahme hochgradig radioaktiver Abfälle oder Stoffe durch, wobei nach dem Ermessen der Vertragsparteien andere Faktoren zu berücksichtigen sind, und überprüfen
+das Verbot der Versenkung dieser Stoffe in Anlage I nach den in Artikel XV genannten Verfahren.
 
 12
-
-Verhütung der Meeresverschmutzung durch das Versenken
-von Abfällen und anderen Stoffen
-
-0.814.287
-
-Anlage II 4
-Folgende Stoffe und Gegenstände, die mit besonderer Sorgfalt zu behandeln sind,
-werden für die Zwecke des Artikels VI Absatz 1 Buchstabe a aufgeführt.
-A. Abfälle, die bedeutende Mengen folgender Stoffe enthalten:
-
-Arsen
-
-Beryllium
-
-Blei
-
- und ihre Verbindungen
-Chrom
-
-Kupfer
-
-Nickel
-
-
-Vanadium
-
-Zink
-organische Siliciumverbindungen
-Cyranide
-Fluoride
-Schädlingsbekämpfungsmittel und ihre Nebenprodukte, soweit sie nicht
-unter Anlage I fallen.
-B. Behälter, Schrott und sonstige sperrige Abfälle, welche auf den Meeresboden
-sinken und die Fischerei oder die Schifffahrt ernstlich behindern können.
-C. In dem in diesen Regeln und Richtlinien vorgesehenen Ausmass wenden die
-Vertragsparteien bei der Erteilung von Sondergenehmigungen zur Verbrennung der
-in dieser Anlage aufgeführten Stoffe und Gegenstände die im Zusatz zu Anlage I
-enthaltenen Regeln für die Überwachung der Verbrennung von Abfällen und sonstigen Stoffen auf See an und berücksichtigen in vollem Umfang die von den Vertragsparteien auf dem Wege der Konsultation angenommenen technischen Richtlinien für die Überwachung der Verbrennung von Abfällen und sonstigen Stoffen auf
-See.
-D. Stoffe, die zwar nicht giftig sind, jedoch wegen der Menge, in der sie eingebracht werden, schädlich werden können oder welche die Annehmlichkeiten der
-Umwelt ernstlich verringern können.
-
-4
-
-Bereinigt gemäss den Änderungen vom 12. Okt. 1978 (AS 1986 1340), vom 24. Sept.
-1980 (AS 1986 1346) und den Res. LC.49 (16) und LC. 51 (16), angenommen am
-12. Nov. 1993 und in Kraft getreten am 20. Febr. 1994 (AS 2005 73).
-
-13
-
-0.814.287
-
-Schutz des ökologischen Gleichgewichts
-
-Anlage III5
-Bei der Aufstellung von Kriterien für die Erteilung von Erlaubnissen für die Versenkung von Stoffen ins Meer nach Massgabe des Artikels IV Absatz 2 sind insbesondere folgende Umstände zu berücksichtigen:
-
-A. Eigenschaften und Zusammensetzung der Stoffe
-1. Gesamtmenge und durchschnittliche Zusammensetzung der versenkten Stoffe
-(z. B. pro Jahr).
-2. Form, z. B. fest, schlammförmig, flüssig oder gasförmig.
-3. Eigenschaften: physikalische (z. B. Löslichkeit und Dichte), chemische und
-biochemische (z. B. Sauerstoffbedarf, Nährstoffe) und biologische (z. B. Vorhandensein von Viren, Bakterien, Hefepilzen, Parasiten).
-4. Giftigkeit.
-5. Beständigkeit: physikalische, chemische und biologische.
-6. Anreicherung und biologische Umwandlung in biologischen Stoffen oder
-Sedimenten.
-7. Anfälligkeit für physikalische, chemische und biochemische Veränderungen und
-Wechselwirkung mit anderen gelösten organischen und anorganischen Stoffen in der
-Wasserumwelt.
-8. Wahrscheinlichkeit von Beeinträchtigungen oder sonstigen Veränderungen,
-welche den Marktwert der Meeresschätze (Fische, Weichtiere, Schalentiere usw.)
-verringern.
-9. Bei der Erteilung einer Erlaubnis für das Einbringen sollen die Vertragsparteien
-prüfen, ob im Hinblick auf die Eigenschaften und Zusammensetzung des einzubringenden Stoffes eine angemessene wissenschaftliche Grundlage für die Beurteilung
-der Auswirkung des Stoffes auf die Tier- und Pflanzenwelt des Meeres sowie auf die
-menschliche Gesundheit besteht.
-
-B. Eigenschaften des Versenkungsorts und Art des Lagerns
-1. Lage (z. B. Koordinaten des Versenkungsgebiets, Wassertiefe und Entfernung
-von der Küste), Lage im Verhältnis zu anderen Gebieten (z. B. Erholungsgebieten,
-Laich-Aufzucht und Fischereigebieten sowie nutzbaren Schätzen).
-2. Beseitigungsrate (z. B. Menge je Tag, Woche, Monat).
-3. Gegebenenfalls Art der Verpackung und des Behälters.
-4. Anfangsverdünnung, die durch die geplante Art des Freisetzens erreicht wird.
-5
-
-14
-
-Bereinigt gemäss Ziff. I der Änd. vom 3. Nov. 1989, in Kraft getreten für die Schweiz am
-19. Mai 1990 (AS 1993 2746).
-
-Verhütung der Meeresverschmutzung durch das Versenken
-von Abfällen und anderen Stoffen
-
-0.814.287
-
-5. Ausbreitungseigenschaften (z. B. Wirkung von Strömungen, Gezeiten und Wind
-auf die waagrechte Fortbewegung und das senkrechte Mischen).
-6. Wassereigenschaften (z. B. Temperatur, pH-Wert, Salzgehalt, Schichtung, Sauerstoffanzeichen für Verschmutzung – gelöster Sauerstoff [GS], chemischer Sauerstoffbedarf [CSB], biochemischer Sauerstoffbedarf [BSB] – in organischer und
-anorganischer Form vorhandener Stickstoff einschliesslich Ammoniak, schwebende
-Teilchen, sonstige Nährstoffe und Produktivität).
-7. Eigenschaften des Meeresbodens (z. B. Topographie, geochemische und geologische Eigenschaften und biologische Produktivität).
-8. Vorhandensein und Wirkung früherer Versenkungen im Versenkungsgebiet (z. B.
-Schwermetallwerte und Gehalt an organischem Kohlenstoff).
-9. Bei der Erteilung einer Genehmigung zur Versenkung sollen die Vertragsparteien
-unter Berücksichtigung jahreszeitlicher Veränderungen prüfen, ob eine ausreichende
-wissenschaftliche Grundlage für die Beurteilung der Folgen dieser Versenkung nach
-Massgabe dieser Anlage vorhanden ist.
-
-C. Allgemeine Erwägungen und Bedingungen
-Mögliche Auswirkung auf Annehmlichkeiten der Umwelt (z. B. Vorhandensein
-treibender oder angetriebener Stoffe, Trübung, unangenehmer Geruch, Verfärbung
-und Schaumbildung).
-2. Mögliche Auswirkung auf die Tier- und Pflanzenwelt des Meeres, Fisch- und
-Weichtierzucht, Fischbestände und Fischerei, Algenernte und -zucht.
-3. Mögliche Auswirkung auf sonstige Nutzungen des Meeres (z. B. Beeinträchtigung der Qualität des Wassers für industrielle Zwecke, Unterwasserkorrosion von
-Bauwerken, Behinderung des Schiffsbetriebs durch treibende Gegenstände, Behinderung der Fischerei oder Schifffahrt durch das Absetzen von Abfällen oder festen
-Gegenständen auf dem Meeresboden und Schutz der Gebiete, die von besonderer
-Bedeutung für wissenschaftliche Zwecke oder Zwecke der Erhaltung sind.
-4. Praktische Möglichkeiten der anderweitigen Behandlung, Beseitigung oder
-Vernichtung an Land oder der Behandlung der Stoffe vor ihrer Versenkung ins Meer
-zur Verringerung ihrer Schädlichkeit.
-
-Technisches Memorandum der Konferenz
-Die Konferenz kam auf Anraten der Technischen Arbeitsgruppe überein, dass fünf
-Jahre lang vom Tag des Inkrafttretens dieses Übereinkommens an Abfälle, die fest
-in Beton eingebettete geringe Mengen anorganischer Quecksilber- und Cadmiumverbindungen enthalten, als Abfälle eingestuft werden können, die diese Stoffe als
-Spurenverunreinigungen im Sinne des Absatzes 9 der Anlage I des Übereinkommens enthalten; in solchen Fällen dürfen jedoch diese Abfälle nur in Wassertiefen
-
-15
-
-0.814.287
-
-Schutz des ökologischen Gleichgewichts
-
-von mindestens 3500 Meter unter Bedingungen versenkt werden, welche die Meeresumwelt und ihre lebenden Schätze nicht schädigen.
-Sobald das Übereinkommen in Kraft tritt, unterliegt diese Beseitigungsmethode, die
-nicht länger als fünf Jahre angewendet werden darf, den entsprechenden Bestimmungen des Artikels XIV Absatz 4.
-
-16
 
 Verhütung der Meeresverschmutzung durch das Versenken
 von Abfällen und anderen Stoffen
@@ -779,9 +637,8 @@ Schädlingsbekämpfungsmittel und ihre Nebenprodukte, soweit sie nicht unter Anl
 
 (2) Bevor die Vertragsparteien nach diesen Regeln eine Genehmigung für die
 Verbrennung auf See erteilen, prüfen sie zunächst praktische Möglichkeiten der
-anderweitigen Behandlung, Beseitigung oder Vernichtung an Land oder der Behandlung der Abfälle oder sonstigen Stoffe zur Verringerung ihrer Schädlichkeit. Durch
-die Verbrennung auf See soll keinesfalls die Entwicklung umweltfreundlicherer
-Lösungen einschliesslich der Entwicklung neuer Techniken aufgehalten werden.
+anderweitigen Behandlung, Beseitigung oder Vernichtung an Land oder der Behandlung der Abfälle oder sonstigen Stoffe zur Verringerung ihrer Schädlichkeit.
+Durch die Verbrennung auf See soll keinesfalls die Entwicklung umweltfreundlicherer Lösungen einschliesslich der Entwicklung neuer Techniken aufgehalten werden.
 (3) Die Verbrennung von in Absatz 10 der Anlage I und Abschnitt E der Anlage II
 bezeichneten Abfällen oder sonstigen Stoffen auf See, bei denen es sich nicht um die
 in Absatz 1 dieser Regel bezeichneten Abfälle oder sonstigen Stoffe handelt, wird
@@ -792,7 +649,7 @@ handelt, bedarf einer allgemeinen Genehmigung.
 
 AS 1986 1341
 
-17
+13
 
 0.814.287
 
@@ -815,7 +672,7 @@ Wird die erste Überprüfung nach Weisung einer Vertragspartei durchgeführt, so
 erteilt diese eine Sondergenehmigung, welche die Prüfungsanforderungen aufführt.
 Die Ergebnisse jeder Überprüfung werden in einem Prüfbericht festgehalten.
 
-18
+14
 
 a)
 
@@ -844,17 +701,15 @@ c)
 
 0.814.287
 
-Das Verbrennungssystem wird mindestens alle zwei Jahre überprüft, um
-sicherzustellen, dass der Verbrennungsofen weiterhin diesen Regeln entspricht. Der Umfang der zweijährigen Überprüfung richtet sich nach einer
+Das Verbrennungssystem wird mindestens alle zwei Jahre überprüft, um sicherzustellen, dass der Verbrennungsofen weiterhin diesen Regeln entspricht. Der Umfang der zweijährigen Überprüfung richtet sich nach einer
 Auswertung der Betriebsdaten und der Wartungsunterlagen der vergangenen
 zwei Jahre.
 
 (2) Wird nach Abschluss der Überprüfung festgestellt, dass das Verbrennungssystem diesen Regeln entspricht, so erteilt die Vertragspartei eine Zulassung. Der
-Zulassung wird eine Abschrift des Prüfberichts beigefügt. Eine von einer
-Vertragspartei erteilte Zulassung wird von den anderen Vertragsparteien anerkannt,
-sofern nicht eindeutige Gründe für die Annahme vorliegen, dass das
-Verbrennungssystem diesen Regeln nicht entspricht. Eine Abschrift jeder Zulassung
-mit Prüfbericht wird der Organisation vorgelegt.
+Zulassung wird eine Abschrift des Prüfberichts beigefügt. Eine von einer Vertragspartei erteilte Zulassung wird von den anderen Vertragsparteien anerkannt, sofern
+nicht eindeutige Gründe für die Annahme vorliegen, dass das Verbrennungssystem
+diesen Regeln nicht entspricht. Eine Abschrift jeder Zulassung mit Prüfbericht wird
+der Organisation vorgelegt.
 (3) Nach Abschluss einer Überprüfung dürfen ohne Genehmigung der Vertragspartei, welche die Zulassung erteilt hat, keine wesentlichen Änderungen durchgeführt
 werden, die sich auf den Betrieb des Verbrennungssystems auswirken könnten.
 Regel 4
@@ -885,26 +740,23 @@ erwähnten Umstände vorliegen.
 (2) Der Wirkungsgrad der Verbrennung muss 99,95 ± 0,05 v. H. betragen, wobei
 folgende Formel zugrunde gelegt wird:
 
-19
+15
 
 0.814.287
 
 Schutz des ökologischen Gleichgewichts
 
 Wirkungsgrad der Verbrennung
-=
+
 
-C CO2 − C CO
+C CO2  C CO
 C CO2
 
-× 100;
+ 100;
 
 dabei ist
 CCO2 = Konzentration von Kohlendioxyd in den Abgasen,
-CCO
-
-= Konzentration von Kohlenmonoxyd in den Abgasen.
-
+CCO = Konzentration von Kohlenmonoxyd in den Abgasen.
 (3) Oberhalb des Verbrennungsofens darf es weder schwarzen Rauch noch Flammen geben.
 (4) Die See-Verbrennungsanlage muss während der Verbrennung jederzeit sofort
 auf Funksprüche antworten.
@@ -954,7 +806,7 @@ sonstigen Stoffen auf See muss Angaben über die Eigenschaften der Abfälle oder
 sonstigen Stoffe enthalten, die ausreichen, um den Erfordernissen der Regel 9 zu
 entsprechen.
 
-20
+16
 
 Verhütung der Meeresverschmutzung durch das Versenken
 von Abfällen und anderen Stoffen
@@ -985,7 +837,7 @@ c)
 das Vorhandensein von Navigationshilfen.
 
 (2) Die Koordinaten auf Dauer festgelegter Verbrennungsgebiete werden allgemein
-bekanntgemacht und der Organisation mitgeteilt.
+bekannt gemacht und der Organisation mitgeteilt.
 Regel 9
 
 Benachrichtigung
@@ -993,13 +845,152 @@ Benachrichtigung
 Die Vertragsparteien haben die auf dem Wege der Konsultation beschlossenen
 Benachrichtigungsverfahren einzuhalten.
 
+17
+
+0.814.287
+
+Schutz des ökologischen Gleichgewichts
+
+Anlage II5
+Folgende Stoffe und Gegenstände, die mit besonderer Sorgfalt zu behandeln sind,
+werden für die Zwecke des Artikels VI Absatz 1 Buchstabe a aufgeführt.
+A. Abfälle, die bedeutende Mengen folgender Stoffe enthalten:
+
+Arsen
+
+Beryllium
+
+Blei
+
+ und ihre Verbindungen
+Chrom
+
+Kupfer
+
+Nickel
+
+
+Vanadium
+
+Zink
+organische Siliciumverbindungen
+Cyranide
+Fluoride
+Schädlingsbekämpfungsmittel und ihre Nebenprodukte, soweit sie nicht
+unter Anlage I fallen.
+B. Behälter, Schrott und sonstige sperrige Abfälle, welche auf den Meeresboden
+sinken und die Fischerei oder die Schifffahrt ernstlich behindern können.
+C. In dem in diesen Regeln und Richtlinien vorgesehenen Ausmass wenden die
+Vertragsparteien bei der Erteilung von Sondergenehmigungen zur Verbrennung der
+in dieser Anlage aufgeführten Stoffe und Gegenstände die im Zusatz zu Anlage I
+enthaltenen Regeln für die Überwachung der Verbrennung von Abfällen und sonstigen Stoffen auf See an und berücksichtigen in vollem Umfang die von den Vertragsparteien auf dem Wege der Konsultation angenommenen technischen Richtlinien für die Überwachung der Verbrennung von Abfällen und sonstigen Stoffen
+auf See.
+D. Stoffe, die zwar nicht giftig sind, jedoch wegen der Menge, in der sie eingebracht werden, schädlich werden können oder welche die Annehmlichkeiten der
+Umwelt ernstlich verringern können.
+
+5
+
+18
+
+Bereinigt gemäss den Änderungen vom 12. Okt. 1978 (AS 1986 1340),
+vom 24. Sept. 1980 (AS 1986 1346) und den Res. LC.49 (16) und LC. 51 (16),
+angenommen am 12. Nov. 1993 und in Kraft getreten am 20. Febr. 1994 (AS 2005 73).
+
+Verhütung der Meeresverschmutzung durch das Versenken
+von Abfällen und anderen Stoffen
+
+0.814.287
+
+Anlage III6
+Bei der Aufstellung von Kriterien für die Erteilung von Erlaubnissen für die Versenkung von Stoffen ins Meer nach Massgabe des Artikels IV Absatz 2 sind insbesondere folgende Umstände zu berücksichtigen:
+
+A. Eigenschaften und Zusammensetzung der Stoffe
+1. Gesamtmenge und durchschnittliche Zusammensetzung der versenkten Stoffe
+(z. B. pro Jahr).
+2. Form, z. B. fest, schlammförmig, flüssig oder gasförmig.
+3. Eigenschaften: physikalische (z. B. Löslichkeit und Dichte), chemische und biochemische (z. B. Sauerstoffbedarf, Nährstoffe) und biologische (z. B. Vorhandensein von Viren, Bakterien, Hefepilzen, Parasiten).
+4. Giftigkeit.
+5. Beständigkeit: physikalische, chemische und biologische.
+6. Anreicherung und biologische Umwandlung in biologischen Stoffen oder Sedimenten.
+7. Anfälligkeit für physikalische, chemische und biochemische Veränderungen und
+Wechselwirkung mit anderen gelösten organischen und anorganischen Stoffen in der
+Wasserumwelt.
+8. Wahrscheinlichkeit von Beeinträchtigungen oder sonstigen Veränderungen,
+welche den Marktwert der Meeresschätze (Fische, Weichtiere, Schalentiere usw.)
+verringern.
+9. Bei der Erteilung einer Erlaubnis für das Einbringen sollen die Vertragsparteien
+prüfen, ob im Hinblick auf die Eigenschaften und Zusammensetzung des einzubringenden Stoffes eine angemessene wissenschaftliche Grundlage für die Beurteilung
+der Auswirkung des Stoffes auf die Tier- und Pflanzenwelt des Meeres sowie auf die
+menschliche Gesundheit besteht.
+
+B. Eigenschaften des Versenkungsorts und Art des Lagerns
+1. Lage (z. B. Koordinaten des Versenkungsgebiets, Wassertiefe und Entfernung
+von der Küste), Lage im Verhältnis zu anderen Gebieten (z. B. Erholungsgebieten,
+Laich-Aufzucht und Fischereigebieten sowie nutzbaren Schätzen).
+2. Beseitigungsrate (z. B. Menge je Tag, Woche, Monat).
+3. Gegebenenfalls Art der Verpackung und des Behälters.
+6
+
+Bereinigt gemäss Ziff. I der Änd. vom 3. Nov. 1989, in Kraft getreten für die Schweiz am
+19. Mai 1990 (AS 1993 2746).
+
+19
+
+0.814.287
+
+Schutz des ökologischen Gleichgewichts
+
+4. Anfangsverdünnung, die durch die geplante Art des Freisetzens erreicht wird.
+5. Ausbreitungseigenschaften (z. B. Wirkung von Strömungen, Gezeiten und Wind
+auf die waagrechte Fortbewegung und das senkrechte Mischen).
+6. Wassereigenschaften (z. B. Temperatur, pH-Wert, Salzgehalt, Schichtung, Sauerstoffanzeichen für Verschmutzung – gelöster Sauerstoff [GS], chemischer Sauerstoffbedarf [CSB], biochemischer Sauerstoffbedarf [BSB] – in organischer und
+anorganischer Form vorhandener Stickstoff einschliesslich Ammoniak, schwebende
+Teilchen, sonstige Nährstoffe und Produktivität).
+7. Eigenschaften des Meeresbodens (z. B. Topographie, geochemische und geologische Eigenschaften und biologische Produktivität).
+8. Vorhandensein und Wirkung früherer Versenkungen im Versenkungsgebiet (z. B.
+Schwermetallwerte und Gehalt an organischem Kohlenstoff).
+9. Bei der Erteilung einer Genehmigung zur Versenkung sollen die Vertragsparteien
+unter Berücksichtigung jahreszeitlicher Veränderungen prüfen, ob eine ausreichende
+wissenschaftliche Grundlage für die Beurteilung der Folgen dieser Versenkung nach
+Massgabe dieser Anlage vorhanden ist.
+
+C. Allgemeine Erwägungen und Bedingungen
+1. Mögliche Auswirkung auf Annehmlichkeiten der Umwelt (z. B. Vorhandensein
+treibender oder angetriebener Stoffe, Trübung, unangenehmer Geruch, Verfärbung
+und Schaumbildung).
+2. Mögliche Auswirkung auf die Tier- und Pflanzenwelt des Meeres, Fisch- und
+Weichtierzucht, Fischbestände und Fischerei, Algenernte und -zucht.
+3. Mögliche Auswirkung auf sonstige Nutzungen des Meeres (z. B. Beeinträchtigung der Qualität des Wassers für industrielle Zwecke, Unterwasserkorrosion von
+Bauwerken, Behinderung des Schiffsbetriebs durch treibende Gegenstände, Behinderung der Fischerei oder Schifffahrt durch das Absetzen von Abfällen oder festen
+Gegenständen auf dem Meeresboden und Schutz der Gebiete, die von besonderer
+Bedeutung für wissenschaftliche Zwecke oder Zwecke der Erhaltung sind.
+4. Praktische Möglichkeiten der anderweitigen Behandlung, Beseitigung oder
+Vernichtung an Land oder der Behandlung der Stoffe vor ihrer Versenkung ins Meer
+zur Verringerung ihrer Schädlichkeit.
+
+Technisches Memorandum der Konferenz
+Die Konferenz kam auf Anraten der Technischen Arbeitsgruppe überein, dass fünf
+Jahre lang vom Tag des Inkrafttretens dieses Übereinkommens an Abfälle, die fest
+in Beton eingebettete geringe Mengen anorganischer Quecksilber- und Cadmiumverbindungen enthalten, als Abfälle eingestuft werden können, die diese Stoffe als
+Spurenverunreinigungen im Sinne des Absatzes 9 der Anlage I des Übereinkommens enthalten; in solchen Fällen dürfen jedoch diese Abfälle nur in Wassertiefen
+20
+
+Verhütung der Meeresverschmutzung durch das Versenken
+von Abfällen und anderen Stoffen
+
+0.814.287
+
+von mindestens 3500 Meter unter Bedingungen versenkt werden, welche die Meeresumwelt und ihre lebenden Schätze nicht schädigen.
+Sobald das Übereinkommen in Kraft tritt, unterliegt diese Beseitigungsmethode, die
+nicht länger als fünf Jahre angewendet werden darf, den entsprechenden Bestimmungen des Artikels XIV Absatz 4.
+
 21
 
 0.814.287
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 10. März 2004
+Geltungsbereich am 31. Juli 20137
 Vertragsstaaten
 
 Ratifikation
@@ -1010,20 +1001,22 @@ Afghanistan
 Ägypten
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien
+Argentinien* **
 Aserbaidschan
 Australien
 Barbados
 Belarus
 Belgien*
-Boliviena
+Benin
+Bolivien
 Brasilien
+Bulgarien
 Chile
 China
 Hongkong
 Macau
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Färöer
 Deutschland
@@ -1042,12 +1035,6 @@ Italien*
 Jamaika
 Japan
 Jordanien
-Kanada
-Kap Verde
-Kenia
-Kiribati
-Kongo (Kinshasa)
-Korea (Süd-)
 
 2. April
 30. Juni
@@ -1059,8 +1046,10 @@ Korea (Süd-)
 4. Mai
 29. Januar
 12. Juni
+28. April
 10. Juli
 26. Juli
+25. Januar
 4. August
 22. Oktober
 3. Juni
@@ -1085,16 +1074,12 @@ Korea (Süd-)
 22. März
 15. Oktober
 11. November
-13. November
-26. Mai
-7. Januar
-3. Juni
-16. September
-21. Dezember
+
+7
 
 22
 
-In-Kraft-Treten
+Inkrafttreten
 
 1975 B
 1992 B
@@ -1106,8 +1091,10 @@ In-Kraft-Treten
 1994 B
 1976
 1985
+2011 B
 1999 B
 1982 B
+2006 B
 1977 B
 1985 B
 1997
@@ -1132,98 +1119,75 @@ In-Kraft-Treten
 1991 B
 1980
 1974
-1975
-1977 B
-1976 B
-1982 N
-1975 B
-1993 B
 
 30. August
+1975
 30. Juli
-5. Februar
-20. Februar
-12. Oktober
-31. Juli
-20. September
-3. Juni
-28. Februar
-12. Juli
-9. August
-25. August
-3. September
-21. November
-1. Januar
-20. Dezember
-16. Juli
-8. November
-30. August
-15. November
-8. Dezember
-30. August
-2. Juni
-5. März
-7. März
-9. September
-30. August
-27. September
-1. Juni
-19. Februar
-19. März
-30. August
-30. Mai
-21. April
-14. November
-30. August
-13. Dezember
-25. Juni
-6. Februar
-12. Juli
-16. Oktober
-20. Januar
-
-1975
 1992
+5. Februar
 1989
+20. Februar
 2004
-1979
+12. Oktober 1979
+31. Juli
 1997
-1985
+20. September 1985
+3. Juni
 1994
+28. Februar
 1976
+12. Juli
 1985
+28. Mai
+2011
+9. August
 1999
+25. August
 1982
-1977
-1985
+24. Februar
+2006
+3. September 1977
+21. November 1985
+1. Januar
 1997
-1999
+20. Dezember 1999
+16. Juli
 1986
-1987
+8. November 1987
+30. August
 1975
-1976
-1977
+15. November 1976
+8. Dezember 1977
+30. August
 1975
+2. Juni
 1979
+5. März
 1977
+7. März
 1982
-1981
+9. September 1981
+30. August
 1975
-1975
+27. September 1975
+1. Juni
 1980
+19. Februar
 1997
+19. März
 1982
+30. August
 1975
+30. Mai
 1984
+21. April
 1991
-1980
+14. November 1980
+30. August
 1975
-1975
-1977
-1976
-1979
-1975
-1994
+
+AS 1979 1335, 1982 1816, 1983 261, 1985 887, 1986 1172, 1987 1225, 1991 360,
+1993 2746, 2005 73, 2009 3727 und 2013 2667. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.287
 
@@ -1236,8 +1200,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kanada
+Kap Verde
+Kenia
+Kiribati
+Kongo (Kinshasa)
+Korea (Süd-)
 Kroatien
 Kuba
 Libyen
@@ -1245,12 +1215,16 @@ Luxemburg
 Malta
 Marokko
 Mexiko
-Monaco*
+Monaco
+Montenegro
 Nauru
-Neuseeland*
+Neuseelanda
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
 Norwegen
 Oman
@@ -1262,25 +1236,22 @@ Polen
 Portugal
 Russland
 Salomoninseln
-St. Lucia
-St. Vincent und die
-Grenadinen
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Seychellen
+Sierra Leone
 Slowenien
 Spanien
-Südafrika
-Suriname
-Tonga
-Tunesien
-Ukraine
-Ungarn
-Vanuatu
-Vereinigte Arabische Emirate
-Vereinigte Staaten
+St. Lucia
+St. Vincent und die Grenadinen
 
+13. November
+26. Mai
+7. Januar
+3. Juni
+16. September
+21. Dezember
 23. September
 1. Dezember
 22. November
@@ -1289,10 +1260,71 @@ Vereinigte Staaten
 18. Februar
 7. April
 16. Mai
+9. Januar
 26. Juli
 30. April
 2. Dezember
+2. Dezember
+2. Dezember
+
+1975
+1977 B
+1976 B
+1982 N
+1975 B
+1993 B
+1992 N
+1975 B
+1976 B
+1991
+1989 B
+1977
+1975
+1977
+2007 N
+1982 B
+1975
+1977
+1977
+1977
+
+13. Dezember 1975
+25. Juni
+1977
+6. Februar
+1976
+12. Juli
+1979
+16. Oktober 1975
+20. Januar
+1994
+8. Oktober 1991
+31. Dezember 1975
+22. Dezember 1976
+23. März
+1991
+27. Januar
+1990
+20. März
+1977
+30. August
+1975
+15. Juni
+1977
+3. Juni
+2006
+25. August
+1982
+30. August
+1975
 1. Januar
+1978
+1. Januar
+1978
+1. Januar
+1978
+
+2. Dezember
 2. Dezember
 19. März
 4. April
@@ -1305,20 +1337,17 @@ Vereinigte Staaten
 14. April
 30. Dezember
 6. März
+21. Februar
+31. Juli
+25. Juni
+29. Oktober
+12. März
+27. Mai
+31. Juli
 23. August
+24. Oktober
 
-1992 N
-1975 B
-1976 B
-1991
-1989 B
 1977
-1975
-1977
-1982 B
-1975
-1977
-1986
 1977
 1976 B
 1974
@@ -1331,69 +1360,105 @@ Vereinigte Staaten
 1978
 1975
 1984 N
-1985 B
-
-8. Oktober
-31. Dezember
-22. Dezember
-23. März
-27. Januar
-20. März
-30. August
-15. Juni
-25. August
-30. August
-1. Januar
-1. Januar
-1. Januar
-18. April
-30. August
-13. April
-8. April
-30. August
-9. April
-30. August
-22. Februar
-14. Mai
-29. Januar
-7. Juli
-22. September
-
-1991
-1975
-1976
-1991
-1990
-1977
-1975
-1977
-1982
-1975
-1978
-1986
-1978
-1976
-1975
-1984
-1995
-1975
-1980
-1975
+1974
 1979
-1978
-1976
-1978
-1985
+1976 B
+1984 B
+2008 B
+1992 N
+1974
+1985 B
+2001 B
 
-24. Oktober
-21. Februar
-31. Juli
+1. Januar
+1978
+1. Januar
+1978
+18. April
+1976
+30. August
+1975
+13. April
+1984
+8. April
+1995
+30. August
+1975
+9. April
+1980
+30. August
+1975
+22. Februar
+1979
+14. Mai
+1978
+29. Januar
+1976
+7. Juli
+1978
+30. August
+1975
+30. August
+1979
+25. Juli
+1976
+28. November 1984
+11. April
+2008
 25. Juni
-29. Oktober
-27. Mai
-31. Juli
+1991
+30. August
+1975
+22. September 1985
+23. November 2001
+23
+
+0.814.287
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Südafrika
+Suriname
+Syrien
+Tansania
+Tonga
+Tunesien
+Ukraine
+Ungarn
+Vanuatu
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Bermudas
+Britische Jungferninseln
+Britisches Territorium im
+Indischen Ozean
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan
+da Cunha)
+Turks- und Caicosinseln
+Zypern
+
 7. August
 21. Oktober
+6. Mai
+28. Juli
 8. November
 13. April
 5. Februar
@@ -1401,16 +1466,23 @@ Vereinigte Staaten
 22. September
 9. August
 29. April
+17. November
+17. November
+17. November
 
-2001 B
-1974
-1979
-1976 B
-1984 B
-1992 N
-1974
+*
+**
+
+a
+
+24
+
+Inkrafttreten
+
 1978 B
 1980 B
+2009 B
+2008 B
 1995 B
 1976
 1976
@@ -1418,123 +1490,50 @@ Vereinigte Staaten
 1992 B
 1974 B
 1974
+1975
+1975
+1975
 
-23. November
-30. August
-30. August
-25. Juli
-28. November
-25. Juni
-30. August
-6. September
-20. November
-8. Dezember
+6. September 1978
+20. November 1980
+5. Juni
+2009
+27. August
+2008
+8. Dezember 1995
 13. Mai
+1976
 6. März
+1976
 6. März
-22. Oktober
+1976
+22. Oktober 1992
 30. August
+1975
 30. August
-
-2001
 1975
-1979
-1976
-1984
-1991
-1975
-1978
-1980
-1995
-1976
-1976
-1976
-1992
-1975
-1975
+17. Dezember 1975
+17. Dezember 1975
+17. Dezember 1975
 
-23
+17. November 1975
 
-0.814.287
+17. Dezember 1975
 
-Vertragsstaaten
-
-Schutz des ökologischen Gleichgewichts
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Vereinigtes Königreich
 17. November
-Akrotiri und Dhekelia
 17. November
-Bermudas
 17. November
-Britisch-Honduras
-17. November
-Britische Jungferninseln
-17. November
-Britisches Territorium im
-Indischen Ozean
-17. November
-Ellice-Inseln (Tuvalu)
-17. November
-Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
-17. November
-Guernsey
-17. November
-Insel Man
-17. November
-Jersey
 5. März
-Kaimaninseln
 17. November
-Montserrat
 17. November
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 17. November
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-17. November
-Turks- und Caicosinseln
-17. November
-Zypern
-7. Juni
-*
-a
 
-In-Kraft-Treten
-
-1975
-1975
-1975
-1975
-1975
-
-17. Dezember
-17. Dezember
-17. Dezember
-17. Dezember
-17. Dezember
-
-1975
-1975
-1975
-1975
-1975
-
-1975
-1975
-
-17. Dezember
-17. Dezember
-
-1975
-1975
+17. Dezember 1975
+17. Dezember 1975
+17. Dezember 1975
+4. April
+1976
+17. Dezember 1975
+17. Dezember 1975
 
 1975
 1975
@@ -1543,86 +1542,23 @@ In-Kraft-Treten
 1975
 1975
 
-17. Dezember
-17. Dezember
-17. Dezember
-4. April
-17. Dezember
-17. Dezember
+17. November 1975
 
-1975
-1975
-1975
-1976
-1975
-1975
+17. Dezember 1975
 
-1975
-
-17. Dezember
-
-1975
-
-1975
-1975
+17. November 1975
+17. November 1975
+7. Juni
 1990 B
 
-17. Dezember
-17. Dezember
+17. Dezember 1975
+17. Dezember 1975
 7. Juli
-
-1975
-1975
 1990
 
 Vorbehalte und Erklärungen siehe hiernach.
-Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten
-Staaten von Amerika, Mexikos, des Vereinigten Königreichs und der Sowjetunion hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder mehreren
-dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene
-Hinterlegung.
-
-Vorbehalte und Erklärungen
-Belgien
-Nach der Auffassung der belgischen Regierung können gewisse Bestimmungen des
-Übereinkommens angesichts des gegenwärtigen Standes des internationalen Rechts
-und in Anbetracht der auf diesem Gebiet unternommenen Arbeiten nicht dahingehend ausgelegt werden, dass sie einem Küstenstaat das Kontrollrecht über Versenkungen ausserhalb der vom internationalen Recht allgemein anerkannten Grenzen
-zubilligten.
-24
-
-Verhütung der Meeresverschmutzung durch das Versenken
-von Abfällen und anderen Stoffen
-
-0.814.287
-
-Die belgische Regierung ist ebenfalls der Ansicht, dass das vorliegende Übereinkommen nicht so ausgelegt werden kann, dass der gegenwärtige Stand des internationalen Rechts auf dem Gebiet der Haftpflicht in irgendeiner Weise geändert wird.
-Frankreich
-1) Die französische Regierung ist der Meinung, dass angesichts des gegenwärtigen
-Standes des Völkerrechts sowie der diesbezüglich unternommenen Anstrengungen
-keine Bestimmung dieses Übereinkommens so ausgelegt werden darf, als sei ein
-Küstenstaat dazu berechtigt, Versenkungen ausserhalb der vom Völkerrecht allgemein zugelassenen Bedingungen zu kontrollieren.
-Sie ist ebenfalls der Ansicht, dass dieses Übereinkommen nicht so ausgelegt werden
-darf, dass der gegenwärtige Stand des Völkerrechts in bezug auf die Prinzipien der
-Haftpflicht in irgendeiner Weise geändert wird.
-2) Die französische Regierung wird die Bestimmungen dieses Übereinkommens
-nicht auf Tätigkeiten anwenden, welche sie als notwendig für die staatliche Verteidigung erachtet, falls diese Bestimmungen so ausgelegt werden, dass die erwähnten
-Tätigkeiten behindert würden.
-Griechenland
-Artikel VII Absatz 1 c) müsste im Zusammenhang mit den Bestimmungen von
-Artikel XIII ausgelegt werden.
-Genau bedeuten die Bestimmungen von Artikel XIII, dass einem Küstenstaat kein
-Recht zur Versenkungskontrolle über die Bestimmungen des Völkerrechts hinaus
-zusteht.
-Italien
-Die italienische Regierung ist der Auffassung, dass das Übereinkommen nicht dahin
-ausgelegt werden kann, als modifiziere es in irgendeiner Weise den gegenwärtigen
-Stand des Völkerrechts hinsichtlich der Grundsätze der Staatenverantwortlichkeit.
-Neuseeland
-Das Übereinkommen gilt nicht für die Inseln Cook, Niue und Tokelau.
-
-25
-
-0.814.287
-
-26
-
-Schutz des ökologischen Gleichgewichts
+Einwendungen, siehe hiernach.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Gilt nicht für die Cook-Inseln, Niue und Tokelau.
