@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178025/fr"
+version: "2009-06-11"
+source: "https://www.lexfind.ch/tolv/178026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -164,6 +164,7 @@ Principe
 
 1 L’installation, la modification ou le renouvellement d’installations de climatisation dans les bâtiments sont sujets à autorisation du département conformément à l’article 22B de la loi.
 Conditions
+
 2 L’autorisation peut être accordée si les conditions suivantes sont réunies :
 a) le besoin est démontré conformément aux alinéas 4 et 5 ci-dessous;
 b) la puissance frigorifique est calculée au plus juste;
@@ -174,6 +175,7 @@ f) les rejets de chaleur sont valorisés.
 3 Des conditions supplémentaires peuvent être exigées pour les gros consommateurs. Dans ce cas, le département peut exiger une évaluation des impacts de l’installation, l’étude de
 variantes et le suivi des installations ou le contrôle de leurs performances et des résultats énergétiques.
 Preuve du besoin
+
 4 Le besoin de réfrigérer ou d’humidifier est établi si, malgré la mise en place de mesures constructives, des conditions de confort raisonnables ou celles requises par une affectation
 particulière ne peuvent pas être garanties. Les mesures constructives requises sont définies dans la norme SIA 180 en vigueur. Dans les bâtiments existants, elles doivent être prises
 pour autant que cela soit techniquement réalisable, économiquement supportable et que cela ne s’oppose pas à des intérêts prépondérants de la protection du patrimoine bâti.
@@ -353,15 +355,15 @@ Solaire
 notamment sur :
 a) l’utilisation de l’installation et la substitution recherchée;
 b) les surfaces de captage;
-c) la technologie et le matériel mis en oeuvre;
+c) la technologie et le matériel mis en œuvre;
 d) les performances calculées;
 e) le délai de réalisation;
 f) le délai de mise en service (réception de l’installation).
 3 La requête présentée en application de l’article 16A comprendra en outre l’engagement de transmettre au département :
 a) un rapport de réception lors de la mise en service de l’installation;
-b) sur simple demande, des relevés d’exploitation durant les cinq premières années de service.
-4 En règle générale, le maître d’oeuvre doit, pour la réalisation des travaux subventionnés, faire appel à des entreprises établies à Genève.
-5 Aucune subvention ne peut être accordée pour des installations dont la réalisation a commencé avant que le département ait statué.
+b) sur simple demande, des relevés d’exploitation durant les 5 premières années de service.
+4 En règle générale, le maître d’œuvre doit, pour la réalisation des travaux subventionnés, faire appel à des entreprises établies à Genève.
+5 La requête en octroi d'une subvention doit être déposée avant le début des travaux faisant l'objet de la subvention. (16)
 Art. 22 Retrait de l’aide financière
 1 L’aide financière prend fin et les montants déjà versés doivent immédiatement être remboursés par son bénéficiaire, si :
 a) le cahier des charges n’est pas respecté;
@@ -429,20 +431,22 @@ Le tarif des émoluments est le suivant :
 1. Autorisations, dérogations et préavis
 a) Chauffage électrique
 
-100 F/kW puissance permanente maximale de chauffage
+100 F / kW puissance permanente maximale de chauffage
 
-b) Installation de production d’électricité à partir d’énergie fossile 10 F/kVA
+b) Installation de production d’électricité à partir d’énergie
+fossile
+
+10 F/ kVA
+
 c) Chauffage d’endroit ouvert
 
 200 F
 
 d) Climatisation
-
-10 F/kW frigorifique
-
 e) Concept énergétique, y compris contrôle après réalisation
 
-0.20 F/m² de surface de référence énergétique
+10 F /kW frigorifique
+0,20 F / m² de surface de référence énergétique
 
 2. Prestations de concessionnaires indépendants agréés
 Calcul annuel d’un indice de dépense chaleur
@@ -450,14 +454,18 @@ Calcul annuel d’un indice de dépense chaleur
 au maximum 100 F / construction
 
 3. Autres prestations
-a) Prêt de matériel, pénalités de retard et en cas de perte ou de Prêt : calculé sur la base de la valeur et de l’entretien du matériel et d’un amortissement sur 5 ans
-dégâts
+a) Prêt de matériel, pénalités
+de retard et en cas de perte
+ou de dégâts
+
+Prêt : calculé sur la base de la valeur et de l’entretien du matériel et d’un amortissement sur 5 ans
+
 Pénalité de retard : 50% en sus du montant prévu pour le prêt à chaque échéance dépassée
-Dégât, perte ou destruction : remise en état du matériel à concurrence de sa valeur résiduelle (amortissement
-sur 5 ans)
+Dégât, perte ou destruction : remise en état du matériel à concurrence de sa valeur résiduelle (amortissement sur 5
+ans)
 b) Expertise et autres prestations équivalentes
 
-100 F/heure
+100 F / heure
 
 RSG
 
@@ -506,12 +514,14 @@ Entrée en vigueur
 11.11.2008
 08.12.2008
 18.02.2009
+03.06.2009
 
 28.02.2006
 31.07.2008
 11.11.2008
 16.12.2008
 01.01.2009
+11.06.2009
 
 Modifications :
 1. n. : 13A-13C; n.t. : 13
@@ -533,3 +543,4 @@ a. : 8
 13. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 14. n. : section 5 du chap. IV, 26A
 15. a. : chap. V, 27, 28, 28A, 28B
+16. n.t. : 21/5
