@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2008-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20080828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20080828-de-pdf-a.pdf"
+version: "2009-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20090611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20090611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 28. August 2008)
+(Stand am 11. Juni 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -58,7 +58,7 @@ Energie
 a)
 
 «Kernmaterial» Plutonium mit Ausnahme von Plutonium mit einer mehr als
-80 %igen Konzentration des Isotops Plutonium 238; Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; Uran, das die in der Natur vorkommende Isotopen-Mischung enthält, sofern es sich nicht um Erz oder Erzrückstände handelt; jedes Material, das einen oder mehrere der genannten
+80%igen Konzentration des Isotops Plutonium 238; Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; Uran, das die in der Natur vorkommende Isotopen-Mischung enthält, sofern es sich nicht um Erz oder Erzrückstände handelt; jedes Material, das einen oder mehrere der genannten
 Stoffe enthält;
 
 b)
@@ -143,7 +143,7 @@ der glaubhaften Androhung einer solchen Tat zu unterrichten und gegebenenfalls i
 3
 
 0.732.031
-b
+b)
 
 Energie
 
@@ -195,14 +195,13 @@ oder Anwendung von Gewalt oder durch eine andere Form der Einschüchterung beste
 
 Physischer Schutz von Kernmaterial
 
-e)
-
 0.732.031
 
+e)
+
 einer Drohung,
-Kernmaterial dazu zu verwenden, den Tod oder eine schwere Körperverletzung eines anderen oder bedeutenden Sachschaden zu verursachen, oder
+i) Kernmaterial dazu zu verwenden, den Tod oder eine schwere Körperverletzung eines anderen oder bedeutenden Sachschaden zu verursachen, oder
 ii) eine unter Buchstabe b beschriebene Straftat zu begehen, um eine natürliche oder juristische Person, eine internationale Organisation oder einen Staat zu einer Handlung oder Unterlassung zu zwingen,
-i)
 
 f)
 
@@ -551,8 +550,8 @@ weniger als
 10 kg, jedoch
 mehr als 1 kg
 
-–
 – Uran angereichert
+–
 auf 10 % 235 U und
 mehr, jedoch weniger
 als 20 %
@@ -616,13 +615,12 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial
 
-Geltungsbereich am 28. August 20083
+Geltungsbereich am 11. Juni 20093
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -652,6 +650,7 @@ Costa Rica
 Dänemark*
 Deutschland**
 Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
@@ -662,8 +661,6 @@ Fidschi
 Finnland**
 Frankreich* **
 Gabun
-Georgien
-Ghana
 
 12. September 2003 B
 5. März
@@ -708,6 +705,8 @@ Ghana
 6. September 1991
 6. September 1991
 8. November 2004 B
+30. April
+2009
 22. Juni
 2004 B
 17. Januar
@@ -764,6 +763,8 @@ Ghana
 6. Oktober
 1991
 8. Dezember 2004
+30. Mai
+2009
 22. Juli
 2004
 16. Februar
@@ -780,25 +781,20 @@ Ghana
 6. September 1991
 19. Februar
 2008 B
-7. September 2006 B
-16. Oktober
-2002 B
 
 6. Oktober
-1991
 22. Juni
-2008
 22. Oktober
-1989
 6. Oktober
-1991
 20. März
-2008
-7. Oktober
-2006
-15. November 2002
 
 3
+
+1991
+2008
+1989
+1991
+2008
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
@@ -813,15 +809,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Georgien
+Ghana
 Grenada
 Griechenland**
 Guatemala*
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Indien*
@@ -858,17 +856,18 @@ Mali
 Malta
 Marokko
 Marshallinseln
-Mauretanien
-Mazedonien
-Mexiko
-Moldau
 
+7. September 2006 B
+16. Oktober
+2002 B
 9. Januar
 2002 B
 6. September 1991
 23. April
 1985
 29. November 2005 B
+8. Oktober
+2008
 13. September 2007 B
 28. Januar
 2004 B
@@ -928,14 +927,10 @@ Moldau
 2002
 7. Februar
 2003 B
-29. Januar
-2008 B
-20. September 1996 N
-4. April
-1988 B
-7. Mai
-1998 B
 
+7. Oktober
+2006
+15. November 2002
 8. Februar
 2002
 6. Oktober
@@ -943,6 +938,7 @@ Moldau
 8. Februar
 1987
 29. Dezember 2005
+7. November 2008
 13. Oktober
 2007
 27. Februar
@@ -1007,13 +1003,6 @@ Moldau
 22. September 2002
 9. März
 2003
-28. Februar
-2008
-17. November 1991
-4. Mai
-1988
-6. Juni
-1998
 
 14
 
@@ -1025,11 +1014,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mauretanien
+Mazedonien
+Mexiko
+Moldau
 Monaco
 Mongolei
 Montenegro
@@ -1054,6 +1046,7 @@ Polen*
 Portugal**
 Rumänien*
 Russland*
+St. Kitts und Nevis
 Saudi-Arabien
 Schweden**
 Schweiz**
@@ -1068,13 +1061,14 @@ Sudan
 Swasiland
 Tadschikistan
 Tansania
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei*
 
+29. Januar
+2008 B
+20. September 1996 N
+4. April
+1988 B
+7. Mai
+1998 B
 9. August
 1996 B
 28. Mai
@@ -1115,8 +1109,10 @@ Türkei*
 23. November 1993
 25. Mai
 1983
-16. Oktober
-2003 B
+29. August
+2008 B
+7. Januar
+2009 B
 1. August
 1980
 9. Januar
@@ -1140,19 +1136,14 @@ Türkei*
 1996 B
 24. Mai
 2006 B
-7. Juni
-2006 B
-24. Januar
-2003 B
-25. April
-2001 B
-24. März
-1993 N
-8. April
-1993 B
-27. Februar
-1985
 
+28. Februar
+2008
+17. November 1991
+4. Mai
+1988
+6. Juni
+1998
 8. September 1996
 8. Februar
 1987
@@ -1196,7 +1187,9 @@ Türkei*
 23. Dezember 1993
 8. Februar
 1987
-15. November 2003
+28. September 2008
+6. Februar
+2009
 8. Februar
 1987
 8. Februar
@@ -1221,18 +1214,7 @@ Türkei*
 1996
 23. Juni
 2006
-7. Juli
-2006
-23. Februar
-2003
-25. Mai
-2001
-1. Januar
-1993
-8. Mai
-1993
-8. Februar
-1987
+
 15
 
 0.732.031
@@ -1243,11 +1225,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei*
 Turkmenistan
 Uganda
 Ukraine
@@ -1263,6 +1250,18 @@ Jersey
 Zentralafrikanische Republik
 Zypern*
 
+7. Juni
+2006 B
+24. Januar
+2003 B
+25. April
+2001 B
+24. März
+1993 N
+8. April
+1993 B
+27. Februar
+1985
 7. Januar
 2005 B
 10. Dezember 2003 B
@@ -1286,6 +1285,18 @@ Zypern*
 23. Juli
 1998 B
 
+7. Juli
+2006
+23. Februar
+2003
+25. Mai
+2001
+1. Januar
+1993
+8. Mai
+1993
+8. Februar
+1987
 6. Februar
 2005
 10. Januar
@@ -1316,7 +1327,7 @@ Zypern*
 ** Einwendungen
 
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Der englische Text kann auf der Internet-Seite der Internationalen Atomenergie Agentur (IAEA): www.iaea.org eingesehen oder bei der Direktion für
+Ausnahme jener der Schweiz. Der englische Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA): www.iaea.org eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Einwendung der Schweiz
@@ -1329,10 +1340,23 @@ Inhalt nach einen Vorbehalt darstellt.
 Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags
 vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser
 Vorbehalt Zweifel an der Verpflichtung der Islamischen Republik Pakistan in Bezug
+
+16
+
+Physischer Schutz von Kernmaterial
+
+0.732.031
+
 auf Ziel und Zweck des Übereinkommens aufkommen. Die schweizerische Regierung erhebt deshalb Einspruch gegen diesen Vorbehalt.
 Der Einspruch steht dem Inkrafttreten des Übereinkommens zwischen der Schweiz
 und der Islamischen Republik Pakistan nicht entgegen. Das Übereinkommen tritt
 somit zwischen den beiden Staaten in seiner Gesamtheit in Kraft, ohne dass die
 Islamische Republik Pakistan aus ihrem Vorbehalt Nutzen ziehen kann.
 
-16
+17
+
+0.732.031
+
+18
+
+Energie

@@ -4,14 +4,13 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2008-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20080828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20080828-it-pdf-a.pdf"
+version: "2009-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20090611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20090611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.732.031
+Traduzione1
 
 Convenzione
 sulla protezione fisica delle materie nucleari
@@ -20,7 +19,7 @@ Approvata dall’Assemblea federale il 30 settembre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 28 agosto 2008)
+(Stato 11 giugno 2009)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi,
@@ -44,7 +43,6 @@ Ai fini della presente Convenzione:
 a)
 
 con «materie nucleari» si intende il plutonio, eccetto quello la cui concentrazione isotopica di plutonio 238 supera l’80%, l’uranio arricchito d’uranio
-235 o 233, l’uranio contenente la miscela d’isotopi che si trova in natura in
 
 RU 1987 505; FF 1985 II 329
 1
@@ -59,6 +57,7 @@ RU 1987 504
 
 Energia
 
+235 o 233, l’uranio contenente la miscela d’isotopi che si trova in natura in
 forme diverse da quelle di minerale o residui di minerale, nonché ogni materia contenente uno o più dei detti elementi o isotopi;
 b)
 
@@ -97,14 +96,15 @@ trasporto nucleare internazionale, conformemente ai livelli definiti nell’alle
 uno Stato impartecipe, solo dopo aver ricevuto l’assicurazione che dette materie
 verranno protette, durante il trasporto nucleare internazionale, conformemente ai
 livelli definiti nell’allegato I.
-3. Ogni Partecipante autorizzerà il transito, sul suo territorio, di materie nucleari
-trasportate, tra Stati impartecipi, per terra o per acqua (oppure sul territorio dei porti
+
 2
 
 Protezione fiscia delle materie nucleari. Conv.
 
 0.732.031
 
+3. Ogni Partecipante autorizzerà il transito, sul suo territorio, di materie nucleari
+trasportate, tra Stati impartecipi, per terra o per acqua (oppure sul territorio dei porti
 aerei o marittimi) solo dopo aver ricevuto, quanto possibile, l’assicurazione che dette
 materie verranno protette, durante il trasporto nucleare internazionale, conformemente ai livelli definiti nell’allegato I.
 4. Ogni Partecipante, giusta la legislazione nazionale, applicherà i livelli di protezione definiti nell’allegato I alle materie nucleari trasportate, da un punto all’altro
@@ -141,15 +141,14 @@ ii) si presteranno assistenza qualora venisse domandata;
 iii) assicureranno la restituzione delle materie nucleari rubate o prelevate,
 in seguito agli avvenimenti summenzionati.
 
-Le modalità concrete di questa cooperazione verranno definite dai Partecipanti
-interessati.
-
 3
 
 0.732.031
 
 Energia
 
+Le modalità concrete di questa cooperazione verranno definite dai Partecipanti
+interessati.
 3. I Partecipanti si coadiuvano e consultano, ove occorra, direttamente o tramite le
 organizzazioni internazionali, onde ottenere pareri sulla concezione, la manutenzione e il perfezionamento dei sistemi di protezione fisica delle materie nucleari nella
 fase di trasporto internazionale.
@@ -203,7 +202,6 @@ partecipazione ad un reato dei commi da a) ad f)
 è considerata, da ogni Partecipante, come un illecito punibile in virtù del diritto
 nazionale.
 2. Ogni Partecipante applicherà, ai reati previsti nel presente articolo, pene adeguate, proporzionate alla gravità dei medesimi.
-
 4
 
 Protezione fiscia delle materie nucleari. Conv.
@@ -608,7 +606,7 @@ Andorra
 Antigua e Barbuda
 4 agosto
 Arabia Saudita
-16 ottobre
+7 gennaio
 Argentina*
 6 aprile
 Armenia
@@ -684,7 +682,7 @@ Entrata in vigore
 2003 A
 2006 A
 1993 A
-2003 A
+2009 A
 1989
 1993 A
 1987
@@ -716,7 +714,7 @@ Entrata in vigore
 30 maggio
 27 luglio
 3 settembre
-15 novembre
+6 febbraio
 6 maggio
 23 settembre
 22 ottobre
@@ -748,7 +746,7 @@ Entrata in vigore
 2003
 2006
 1993
-2003
+2009
 1989
 1993
 1987
@@ -814,6 +812,7 @@ Dichiarazione di
 successione (S)
 
 Dominica
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -834,6 +833,7 @@ Grenada
 Guatemala*
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Honduras
 India*
@@ -855,10 +855,9 @@ Lussemburgo**
 Macedonia
 Madagascar
 Mali
-Malta
-Marocco
 
 8 novembre
+30 aprile
 17 gennaio
 15 dicembre
 16 ottobre
@@ -879,6 +878,7 @@ Marocco
 23 aprile
 29 novembre
 24 novembre
+8 ottobre
 13 settembre
 28 gennaio
 12 marzo
@@ -900,12 +900,11 @@ Marocco
 20 settembre
 28 ottobre
 7 maggio
-16 ottobre
-23 agosto
 
 Entrata in vigore
 
 2004 A
+2009
 1996
 2006 A
 2003 A
@@ -926,6 +925,7 @@ Entrata in vigore
 1985
 2005 A
 2003 A
+2008
 2007 A
 2004 A
 2002 A
@@ -947,10 +947,9 @@ Entrata in vigore
 1996 S
 2003 A
 2002 A
-2003 A
-2002
 
 8 dicembre
+30 maggio
 16 febbraio
 14 gennaio
 15 novembre
@@ -971,6 +970,7 @@ Entrata in vigore
 8 febbraio
 29 dicembre
 24 dicembre
+7 novembre
 13 ottobre
 27 febbraio
 11 aprile
@@ -992,10 +992,9 @@ Entrata in vigore
 17 novembre
 27 novembre
 6 giugno
-15 novembre
-22 settembre
 
 2004
+2009
 1996
 2007
 2003
@@ -1016,6 +1015,7 @@ Entrata in vigore
 1987
 2005
 2003
+2008
 2007
 2004
 2002
@@ -1037,8 +1037,6 @@ Entrata in vigore
 1991
 2003
 2002
-2003
-2002
 13
 
 0.732.031
@@ -1052,6 +1050,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Malta
+Marocco
 Mauritania
 Messico
 Moldova
@@ -1083,6 +1083,7 @@ Jersey
 Repubblica Centrafricana
 Romania*
 Russia*
+Saint Kitts e Nevis
 Senegal
 Serbia
 Seychelles
@@ -1093,10 +1094,9 @@ Stati Uniti
 Sudafrica*
 Sudan
 Svezia**
-Svizzera**
-Swaziland
-Tagikistan
 
+16 ottobre
+23 agosto
 29 gennaio
 4 aprile
 7 maggio
@@ -1128,6 +1128,7 @@ Tagikistan
 20 febbraio
 23 novembre
 25 maggio
+29 agosto
 3 novembre
 5 febbraio
 13 agosto
@@ -1138,14 +1139,13 @@ Tagikistan
 17 settembre
 18 maggio
 1° agosto
-9 gennaio
-17 aprile
-11 luglio
 
 14
 
 Entrata in vigore
 
+2003 A
+2002
 2008 A
 1988 A
 1998 A
@@ -1177,6 +1177,7 @@ Entrata in vigore
 2008 A
 1993
 1983
+2008 A
 2003 A
 2002 S
 2003 A
@@ -1187,10 +1188,9 @@ Entrata in vigore
 2007
 2000 A
 1980
-1987
-2003 A
-1996 A
 
+15 novembre
+22 settembre
 28 febbraio
 4 maggio
 6 giugno
@@ -1222,6 +1222,7 @@ Entrata in vigore
 21 marzo
 23 dicembre
 8 febbraio
+28 settembre
 3 dicembre
 27 aprile
 12 settembre
@@ -1232,10 +1233,9 @@ Entrata in vigore
 17 ottobre
 17 giugno
 8 febbraio
-8 febbraio
-17 maggio
-10 agosto
 
+2003
+2002
 2008
 1988
 1998
@@ -1267,6 +1267,7 @@ Entrata in vigore
 2008
 1993
 1987
+2008
 2003
 1992
 2003
@@ -1277,9 +1278,6 @@ Entrata in vigore
 2007
 2000
 1987
-1987
-2003
-1996
 
 0.732.031
 
@@ -1292,6 +1290,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera**
+Swaziland
+Tagikistan
 Tanzania
 Togo
 Tonga
@@ -1306,6 +1307,9 @@ Uruguay
 Uzbekistan
 Yemen
 
+9 gennaio
+17 aprile
+11 luglio
 24 maggio
 7 giugno
 24 gennaio
@@ -1322,6 +1326,9 @@ Yemen
 
 Entrata in vigore
 
+1987
+2003 A
+1996 A
 2006 A
 2006 A
 2003 A
@@ -1336,6 +1343,9 @@ Entrata in vigore
 1998 A
 2007 A
 
+8 febbraio
+17 maggio
+10 agosto
 23 giugno
 7 luglio
 23 febbraio
@@ -1350,6 +1360,9 @@ Entrata in vigore
 11 marzo
 30 giugno
 
+1987
+2003
+1996
 2006
 2006
 2003
@@ -1383,7 +1396,6 @@ rispetto all’oggetto e allo scopo della Convenzione. Di conseguenza, la Svizze
 Questa obiezione non esclude l’entrata in vigore della Convenzione tra la Svizzera e
 la Repubblica islamica del Pakistan. La Convenzione entra in vigore integralmente
 tra i due Stati, senza che la Repubblica islamica del Pakistan profitti della riserva.
-
 15
 
 0.732.031
