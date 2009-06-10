@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175170/fr"
+version: "2009-06-11"
+source: "https://www.lexfind.ch/tolv/175171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -143,10 +143,10 @@ Art. 25 Feux
 1 Les feux nécessaires à l’entretien de la forêt et des milieux naturels sont placés sous le contrôle de la direction générale (7).
 2 Dans tous les cas, l’initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise.
 3 En cas de sécheresse, la direction générale (7) peut interdire tous feux en forêt.
-4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
-moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air(7) et qu'une situation météorologique
-stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de tous feux en plein
-air est prononcée par arrêté du département. (5)
+4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
+(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air, qu'une situation
+météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur le territoire d'au moins un
+autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département.(8)
 Art. 26 Substances dangereuses
 La formation et les examens en vue de l’utilisation de substances dangereuses sont organisés de manière intercantonale dans les centres de formation forestière.
 
@@ -292,12 +292,12 @@ R d'application de la loi sur les forêts
 31.08.2000
 
 14.02.2001
-06.12.2004
-28.02.2006
-30.05.2006
-13.12.2006
-05.12.2007
-11.11.2008
+06.12.200447
+28.02.200651
+30.05.200652
+13.12.200655
+05.12.200759
+11.11.200863
 
 01.07.2001
 14.12.2004
@@ -306,6 +306,10 @@ R d'application de la loi sur les forêts
 21.12.2006
 13.12.2007
 11.11.2008
+
+03.06.200966
+
+11.06.2009
 
 Modifications :
 1. n.t. : 40/2
@@ -316,3 +320,4 @@ Modifications :
 6. n. : 41A
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2, 5/1, 5/3, 6/1, 8, 21/2, 25/1, 25/3, 25/4, 28/1, 28/2, 28/3, 28/4, 30, 31/1, 35/1, 37/2, 39, 40/2, 42/2, 46 (note), 46/1,
 46/2)
+8. n.t. : 25/4
