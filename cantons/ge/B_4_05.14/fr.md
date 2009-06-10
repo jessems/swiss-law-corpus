@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.14"
 title: "Règlement sur les secrétaires généraux de départements et le collège des secrétaires généraux"
 lang: "fr"
-version: "2005-12-01"
-source: "https://www.lexfind.ch/tolv/173277/fr"
+version: "2009-06-11"
+source: "https://www.lexfind.ch/tolv/173279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31225"
 format: "pdf"
 ---
@@ -40,8 +40,10 @@ Art. 4 (2) Composition
 1 Le chancelier d'Etat, ainsi que les secrétaires généraux de la chancellerie d'Etat et des départements forment le collège des secrétaires généraux (ci-après : le collège).
 2 Le collège est présidé par le chancelier d’Etat; en cas d’absence ou d’empêchement de celui-ci, c’est le secrétaire général de la chancellerie d’Etat qui assure la présidence, ou, si ce
 dernier est lui-même empêché, le doyen du collège.
-3 En cas d’empêchement durable d’un des membres du collège, le chef du département ou le chancelier d’Etat peut désigner, pour le membre titulaire qui lui est subordonné, un
+Empêchement(3)
+3 En cas d'empêchement durable d'un des membres du collège, le chef du département ou le chancelier d'Etat peut désigner, pour le membre titulaire qui lui est subordonné, un
 suppléant doté des mêmes prérogatives.
+4 En cas d’empêchement passager d’un des membres du collège, le membre empêché peut désigner son suppléant. (3)
 Art. 5 (2) Compétences
 1 Le collège a la responsabilité de coordonner et d’harmoniser la gestion des fonctions transversales de l’administration cantonale. Il édicte à ces fins les directives nécessaires.
 2 Le collège est chargé de préparer les dossiers du Conseil d’Etat, afin de faciliter sa prise de décision quant aux objets portés à l’ordre du jour de ses séances.
@@ -62,8 +64,19 @@ Art. 7 (2) Procédure
 4 Les participants invités aux séances du collège en application de l’article 6, alinéas 2 et 3, n’ont qu’une voix consultative.
 5 Les séances du collège se tiennent à huis clos.
 
-Chapitre III(2) Dispositions finales et transitoires
-Art. 8 (2) Clause abrogatoire
+Chapitre III(3) Collèges spécialisés
+Art. 8 (3) Compétences et composition
+1 Le collège peut constituer des collèges spécialisés chargés, à titre permanent ou temporaire, de l’examen ou du suivi d’affaires relevant de leur champ d’activités. Ceux-ci préavisent
+et soumettent toute décision utile au collège.
+2 Le collège fixe la composition et la présidence des collèges spécialisés. Ils sont composés des collaborateurs de l’administration en charge du domaine concerné.
+3 Les collèges spécialisés peuvent associer à leurs travaux tout service de l’administration ou toute personne extérieure à celle-ci dont le concours est jugé utile.
+Art. 9 (3) Séances et procédure
+1 Les collèges spécialisés élaborent leurs propositions par consensus et rapportent régulièrement au collège.
+2 Les séances des collèges spécialisés se tiennent à huis clos.
+3 Au surplus, les règles relatives au collège s’appliquent par analogie.
+
+Chapitre IV(3) Dispositions finales et transitoires
+Art. 10(3) Clause abrogatoire
 Le règlement des services de l’administration cantonale, du 1 er mars 1929, est abrogé.
 
 RSG
@@ -88,7 +101,12 @@ Entrée en vigueur
 29.01.2004
 01.12.2005
 
+03.06.2009
+
+11.06.2009
+
 Modifications :
 1. n.t. : 5/2
 2. n. : chap. I, II, III, ( d. : 6 >> 8) 6, 7;
 n.t. : intitulé du règlement, 4, 5, 6
+3. n. : 4/3 (sous-note), 4/4, ( d. : chap. III >> chap. IV) chap. III, ( d. : 8 >> 10) 8, 9
