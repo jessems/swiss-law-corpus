@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173843/fr"
+version: "2009-06-11"
+source: "https://www.lexfind.ch/tolv/173844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -128,10 +128,10 @@ pas être compostées;
 b) l'incinération de déchets agricoles, tels que les ceps de vignes ou de plantes-hôtes d'organismes nuisibles de quarantaine, les souches avec racines d'arbres fruitiers et les
 déchets secs naturels, pour autant qu'il s'agisse d'une quantité de moins de 3 m3 . Dans la mesure du possible, le bois naturel non contaminé est valorisé sous forme de bois de
 chauffage.
-3 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
-moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air(19) et qu'une situation
-météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
-toute incinération en plein air de déchets est prononcée par arrêté du département.
+3 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
+(µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air, qu'une situation
+météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur le territoire d'au moins un
+autre canton romand, une interdiction temporaire de toute incinération en plein air de déchets est prononcée par arrêté du département.(21)
 
 Chapitre II Déchets ménagers
 Art. 16 Principes
@@ -429,9 +429,11 @@ b) pour l'enregistrement d'une demande définitive
 300 F
 
 c) pour la délivrance de l'autorisation d'exploiter, selon la complexité du dossier
-d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
 
 de 1 000 à 12 000 F
+
+d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
+
 de 500 à 12 000 F
 
 2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires.
@@ -542,15 +544,31 @@ particularités nécessite un broyage préalable avant leur déversement dans le
 
 0
 
+261
+
+0
+
+318
+
+0
+
+406
+
+0
+
+416
+
+0
+
+428
+
+0
+
 Déchets urbains industriels
 10
 
 Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage »
-
-261
-
-0
 
 10A
 
@@ -558,37 +576,21 @@ Déchets composés de restes d'aliments provenant des services de restauration �
 (restes d'aliments étrangers) « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage »
 
-318
-
-0
-
 11
 
 Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage »
-
-406
-
-0
 
 12
 
 Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être incinérés, soit
 introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial ne peuvent pas être déchargés dans les fosses de stockage ou
 dans les barges »
-
-416
-
-0
-
 Autres déchets industriels
+
 13
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
-
-428
-
-0
 
 15
 
@@ -609,6 +611,10 @@ Cheneviers et dont la qualité est jugée suffisante pour être déversés direc
 
 0
 
+406
+
+0
+
 17
 
 Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes,
@@ -616,10 +622,6 @@ etc.) et les solutions huileuses à l'exception des cosmétiques contenant des s
 douanes ou des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des
 opérations préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés
 dans les fosses de stockage
-
-406
-
-0
 
 18
 
@@ -643,6 +645,10 @@ traitements grossiers à l'entrée d'installations)
 
 0
 
+123
+
+0
+
 Boues d'épuration
 20
 
@@ -655,10 +661,6 @@ d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la 
 Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), dont la qualité est
 jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
 
-123
-
-0
-
 40
 
 Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
@@ -669,8 +671,6 @@ fosses de stockage et dont la qualité est jugée suffisante par l'usine des Che
 
 0
 
-41
-
 Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
 cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
@@ -678,9 +678,6 @@ préalable avant leur déversement dans les fosses de stockage et dont la qualit
 341
 
 0
-
-Déchets de chantier
-42
 
 Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers
 souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
@@ -690,8 +687,6 @@ stockage »
 
 0
 
-43
-
 Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
 papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable
 avant leur déversement dans les fosses de stockage »
@@ -699,6 +694,13 @@ avant leur déversement dans les fosses de stockage »
 406
 
 0
+
+41
+
+Déchets de chantier
+42
+
+43
 
 Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
 50
@@ -908,6 +910,10 @@ vigueur
 11.11.2008
 01.01.2009
 
+03.06.2009
+
+11.06.2009
+
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
 b. PCT: terphényles polychlorés
@@ -952,3 +958,4 @@ n.t. : 31, 33, 38/1a, 47, 53/2, 53/3, 53/4, annexe;
 a. : 48, taxes de traitement/3-6
 (d. : taxes de traitement/7-8 >>
 taxes de traitement/3-4)
+21. n.t. : 15B/3
