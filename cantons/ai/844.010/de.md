@@ -1,279 +1,161 @@
 ---
 jurisdiction: "AI"
 number: "844.010"
-title: "Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten"
+title: "Verordnung über die Unterstützung von Wohnbausanierungen"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187825/de"
+version: "2009-06-15"
+source: "https://ai.clex.ch/api/de/texts_of_law/844.010/versions/1388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/690"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+844.010
 
-973
+Verordnung über die Unterstützung von Wohnbausanierungen
 
-Verordnung
-über die Verbesserung der Wohnverhältnisse in
-Berggebieten
-vom 30. März 19921
+(WSV)
+
+vom 15.06.2009 (Stand 15.06.2009)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf das Bundesgesetz über die Verbesserung der Wohnverhältnisse in
-Berggebieten vom 20. März 1970 und die zugehörige Verordnung vom 17. April 1991
-sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
-1872,2
+
+gestützt auf Art. 13 des Gesetzes über die Unterstützung von Wohnbausanierungen vom 26. April 2009 (WSG),
+
 beschliesst:
-l. Allgemeine Bestimmungen
-Art. 13
-1
 
-Der Kanton unterstützt die Massnahmen zur Schaffung zeitgemässer und gesunder
-Wohnverhältnisse in Berggebieten im Sinne der Bundesgesetzgebung.
+# I. Verfahren
 
-Grundsatz
+###### Art. 1 Gesuchseinreichung
 
-2
+<sup>1</sup> Das Beitragsgesuch ist dem Meliorationsamt einzureichen.
 
-Der Kanton leistet Kantonsbeiträge unter der Voraussetzung der Finanzhilfe durch
-den Bund.
-Art. 2
-Bei der Projektierung und Ausführung der Verbesserungen der Wohnverhältnisse ist
-der Schutz und die Pflege des Landschaftsbildes und der Umwelt angemessen zu
-berücksichtigen.
+###### Art. 2 Pflichten des Gesuchstellers
 
-Berücksichtigung
-des
-Landschaftsbildes
+<sup>1</sup> Der Gesuchsteller[^1] ist verpflichtet, über Belange, die für die Bearbeitung des Beitragsgesuchs von Bedeutung sind, wahrheitsgemäss Auskunft zu erteilen und auf Verlangen die ihm zur Verfügung stehenden Unterlagen einzureichen.
 
-II. Zuständigkeiten
-Art. 3
-Der Standeskommission obliegt:
-a) Die Verteilung der Finanzhilfe bei Gesuchsüberhang;
-b) Die Zusprechung der Kantonsbeiträge;
-c) Die Entscheidung über eine eventuelle Rückerstattung von Kantonsbeiträgen.
+<sup>2</sup> Er hat dem Meliorationsamt sämtliche Veränderungen zu melden, die sich auf die Beitragsberechtigung auswirken können, namentlich Heirat, Aufgabe einer Berufstätigkeit, Berufswechsel oder Erbschaften.
 
-1 Mit Revisionen vom 18. November 2002 und 31. Oktober 2005.
-2 Ingress abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 31. Oktober 2005.
+###### Art. 3 Information
 
-Standeskommission
+<sup>1</sup> Das Meliorationsamt orientiert den Gesuchsteller über das Beitragsverfahren, die Einkommens- und Vermögensgrenzen, die Anforderungen an Umfang und Inhalt der Gesuchsunterlagen sowie über die Erfolgsaussichten des Gesuches.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+###### Art. 4 Abklärung Bewohnerschaft
 
-973
+<sup>1</sup> Das Meliorationsamt klärt ab, welche Einzelperson oder welche Personengemeinschaft nach Abschluss der Bauarbeiten im betreffenden Haushalt leben wird.
 
-2
+<sup>2</sup> Als Personengemeinschaften gelten alle Formen des Zusammenlebens mehrerer Personen in einem gemeinsamen Haushalt, insbesondere Familien, Alleinerziehende mit Kindern, Konkubinatspaare oder Wohngemeinschaften.
 
-Art. 41
-Land- und
-Forstwirtschaftsdepartement
+\*Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
 
-Die Aufsicht über den Vollzug der Gesetzgebung obliegt dem Land- und Forstwirtschaftsdepartement.
-Art. 5
+###### Art. 5 Abklärung finanzielle Verhältnisse
 
-Meliorationsamt
+<sup>1</sup> Das Meliorationsamt prüft die finanziellen Verhältnisse des Gesuchstellers.
 
-1
+<sup>2</sup> Die Steuerbehörden sind verpflichtet, dem Meliorationsamt die nötigen Angaben zu den Einkommens- und Vermögensverhältnissen des Gesuchstellers ohne besondere Ermächtigung zu machen.
 
-Das kantonale Meliorationsamt (nachfolgend Meliorationsamt genannt) vollzieht die
-Vorschriften über die Verbesserung der Wohnverhältnisse in Berggebieten, sofern
-weder Bundesrecht noch kantonales Recht eine andere Behörde oder Amtsstelle als
-zuständig bezeichnen.
-2
+###### Art. 6 Abklärungsergebnis
 
-Es ist insbesondere zuständig für:
-a) die Finanzierungsplanung und die Überprüfung der Tragbarkeit des Bauvorhabens;
-b) die Festlegung der maximal zulässigen Miete ausser bei der Verpachtung landwirtschaftlicher Liegenschaften;
-c) die Bewilligung eines vorzeitigen Baubeginnes, von Projektänderungen sowie
-nachträglichen Änderungen der Arbeitsvergebungen.
-III. Beitragsleistungen
-Art. 62
-Umfang
+<sup>1</sup> Das Meliorationsamt teilt dem Gesuchsteller das Ergebnis der Abklärungen über die Beitragsberechtigung schriftlich mit.
 
-1
+###### Art. 7 Anrechenbare Baukosten
 
-Der kantonale Beitrag beträgt 15% der anrechenbaren Baukosten.
+<sup>1</sup> Das Meliorationsamt bestimmt die anrechenbaren Baukosten.
 
-2
+<sup>2</sup> Nicht anrechenbar sind die Kosten für Unterhalt und Reparaturen, für Bauzinsen sowie für nicht zu Wohnzwecken benutzte Gebäudeteile wie Garagen oder Werkstätten.
 
-Der Bezirk der gelegenen Sache hat dem Kanton einen Anteil von 6% zurückzuerstatten.
-3
+###### Art. 8 Offertwesen, Arbeitsvergebung
 
-Bei übermässiger Belastung des Gesuchstellers gemäss Art. 6 des Bundesgesetzes über die Verbesserung der Wohnverhältnisse in Berggebieten (nachfolgend
-Bundesgesetz genannt) beträgt der Kantonsbeitrag 25%, wobei der Bezirk 11% zurückzuvergüten hat.
-4
+<sup>1</sup> Dem Meliorationsamt sind pro Arbeitsgattung mit einem Umfang von über Fr. 5'000.--, ausser bei Eigenleistungen und -lieferungen, zwei Konkurrenzofferten abzugeben. Das Meliorationsamt kann Ausnahmen gestatten.
 
-Bei einem Steuerfuss von 65–74% wird der Bezirksbeitrag zulasten des Kantons
-um 10%, bei einem Steuerfuss von über 74% um 20% ermässigt.
-5
+<sup>2</sup> Das Meliorationsamt stellt einen Vergebungsvorschlag zusammen. Ein vom Gesuchsteller gewähltes teureres Angebot wird für die Beitragsgewährung nur berücksichtigt, wenn der Mehrpreis zum günstigsten Angebot nicht mehr als 3% ausmacht.
 
-Kanton und Bezirke gleichen Kürzungen oder Erhöhungen des Bundesbeitrages
-infolge Veränderung der kantonalen Finanzkraft je zur Hälfte aus.
-Art. 73
-Voraussetzungen und Rückerstattung
+<sup>3</sup> Vereinbarungen über die Ausführung in Regie oder zu Pauschalpreisen werden für die Beitragsgewährung berücksichtigt, wenn die Ausführung dadurch nicht verteuert wird.
 
-1
+<sup>4</sup> Mit der Zusicherung des Beitrages werden die Arbeitsvergebungen verbindlich.
 
-Anspruchsvoraussetzungen, Auflagen und Bedingungen sowie Leistungsverweigerung und Rückforderung der ausgerichteten Finanzhilfe richten sich nach dem Bundesgesetz und den dazugehörenden Verordnungen.
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
-2 Angefügt (Abs. 5) durch GrRB vom 18. November 2002 (rückwirkend auf den 1. Januar 2002 in
-Kraft gesetzt). Abgeändert (Abs. 3) durch GrRB vom 31. Oktober 2005.
-3 Abgeändert (Abs. 2) durch GrRB vom 31. Oktober 2005.
+###### Art. 9 Antrag
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
+<sup>1</sup> Das Meliorationsamt reicht die bearbeiteten Beitragsgesuche mit den nötigen Unterlagen dem Bezirksrat der gelegenen Sache und anschliessend der Standeskommission weiter und stellt Antrag.
 
-973
+###### Art. 10 Baubeginn
 
-2
+<sup>1</sup> Die Bauarbeiten müssen innerhalb von sechs Monaten nach der Beitragszusicherung begonnen und möglichst ohne Unterbrechung abgeschlossen werden. Vorbehalten bleibt die Baugesetzgebung.
 
-Die Rückerstattungspflicht gemäss Art. 13 des Bundesgesetzes ist als öffentlichrechtliche Eigentumsbeschränkung gebührenfrei im Grundbuch anzumerken. Die
-Anmeldung erfolgt durch das Meliorationsamt.
-Art. 81
-Die Steuerverwaltung ist verpflichtet, dem Meliorationsamt ohne besondere Ermächtigung Auskünfte über die Einkommens- und Vermögensverhältnisse der Gesuchsteller oder der künftigen Bewohner der zu verbessernden oder neu zu erstellenden Wohnungen zu erteilen.
+<sup>2</sup> Vor Baubeginn ist das zu sanierende Objekt gegen Feuer- und Elementarschäden zu versichern. Dem Meliorationsamt ist vor Baubeginn die Deckungszusage und bei der Bauabnahme die entsprechende Versicherungspolice zur Überprüfung vorzulegen.
 
-Auskunftpflicht
+###### Art. 11 Änderung Arbeitsvergebung oder Projekt
 
-IV. Verfahren
-Art. 9
-Die Beitragsgesuche sind dem Meliorationsamt einzureichen.
+<sup>1</sup> Nachträgliche Änderungen bei den Arbeitsvergebungen oder des Projektes sind dem Meliorationsamt rechtzeitig und unter Angabe der dadurch entstehenden Minder- oder Mehrkosten zur Bewilligung anzumelden. Vorbehalten bleibt die Baugesetzgebung.
 
-Anmeldung
+###### Art. 12 Baukontrolle
 
-Art. 10
-1
+<sup>1</sup> Das Meliorationsamt kann die Bauarbeiten jederzeit kontrollieren.
 
-Das Meliorationsamt orientiert den Gesuchsteller über Ablauf und Folgen eines Beitragsverfahrens, über die maximal zulässigen Einkommens- und Vermögensgrenzen sowie über die Anforderungen an Umfang und Inhalt der Gesuchsunterlagen.
+###### Art. 13 Abschluss Wohnbausanierung
 
-Aufgaben
-des
-Meliorationsamtes
+<sup>1</sup> Nach Abschluss der Sanierungsarbeiten ist dem Meliorationsamt die Bauabrechnung mit den diesbezüglichen Belegen zusammen mit einer Auflistung der eigenen Leistungen zur Prüfung einzureichen.
 
-2
+<sup>2</sup> Das Meliorationsamt nimmt eine bauliche Schlussabnahme vor und veranlasst den Eintrag der Grundbuchanmerkung sowie die Auszahlung der Beiträge.
 
-Es ist für den Verkehr zwischen Gesuchsteller, Bezirk, Standeskommission und
-Bundesamt für Wohnungswesen verantwortlich.
-Art. 11
-1
+###### Art. 14 Teilzahlung
 
-Erfolgt keine öffentliche Ausschreibung, sind für Beträge über Fr. 2000.— mindestens zwei Offerten pro Arbeitsgattung vorzulegen.
-2
+<sup>1</sup> Bei grösseren oder lang andauernden Bauvorhaben kann das Meliorationsamt nach erfolgter Zwischenabnahme aufgrund einer Kostenschätzung eine Teilzahlung bis höchstens 80% der zugesicherten Beiträge anordnen.
 
-Mit der Zusprechung der Finanzhilfe werden die Arbeitsvergebungen für den Gesuchsteller verbindlich.
+# II. Rückerstattung
 
-Offertwesen/
-Arbeitsvergebungen
+###### Art. 15 Kontrolle
 
-Art. 12
-1
+<sup>1</sup> Das Meliorationsamt kontrolliert nach vier, acht und vor Ablauf von zwölf Jahren nach der Schlusszahlung, ob die Voraussetzungen für die Beitragsgewährung noch bestehen.
 
-Eigene Leistungen des Gesuchstellers an Arbeit und Material werden berücksichtigt, sofern Voranschläge dafür vorliegen und das Bauvorhaben dadurch nicht verteuert wird.
+###### Art. 16 Wegfall Beitragsvoraussetzungen
 
-Eigene
-gen
+<sup>1</sup> Die Voraussetzungen für eine Beitragsgewährung gelten insbesondere als nicht mehr erfüllt, wenn
 
-Leistun-
+- 1. die Einkommens- oder Vermögensgrenze gemäss Gesetz über die Unterstützung von Wohnbausanierungen vom 26. April 2009 unter Berücksichtigung der allgemeinen Teuerung während mindestens drei Jahren um mehr als 20% überschritten wird;
+- 2. die sanierte Wohnung nachträglich ganz oder teilweise zu anderen als zu Wohnzwecken verwendet wird.
 
-2
+###### Art. 17 Gewinn aus Handänderung
 
-Die eigenen Leistungen sind während der Ausführung aufzuzeichnen und werden
-bei der Schlussabrechnung vom Meliorationsamt geprüft.
-Art. 13
-Der Gesuchsteller hat dem Meliorationsamt innert 30 Tagen nach der Eröffnung der
-Zusicherung der Finanzhilfe die Annahme der daran geknüpften Bedingungen zu
-erklären.
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
+<sup>1</sup> Ein rückerstattungspflichtiger Gewinn aus Handänderung besteht, wenn die Liegenschaft innerhalb der Anmerkungsfrist zu einem Preis veräussert wird, der höher liegt als der vor der Sanierung entrichtete Kaufpreis zuzüglich Baukosten und die wertvermehrenden Investitionen seit der Schlusszahlung, abzüglich Beiträge.
 
-Annahmeerklärung
+<sup>2</sup> Sofern der Verkehrswert der Liegenschaft vor Sanierungsbeginn höher geschätzt ist als der vor der Sanierung entrichtete Kaufpreis, ist dieser anstelle des Kaufpreises massgebend.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+###### Art. 18 Rückerstattung
 
-973
+<sup>1</sup> Das Meliorationsamt stellt dem Bezirksrat der gelegenen Sache und der Standeskommission Antrag auf Rückerstattung. Es ist bei der Koordination des diesbezüglichen Verfahrens behilflich.
 
-4
+<sup>2</sup> In Härtefällen kann auf die Rückerstattung verzichtet werden.
 
-Art. 141
-Baubeginn
+<sup>3</sup> Im Falle einer Rückerstattung wird für jedes nach der Schlusszahlung abgelaufene Jahr eine Reduktion von fünf Prozent gewährt.
 
-1
+# III. Schlussbestimmungen
 
-Mit den Bauarbeiten darf im Rahmen der zugesicherten Beiträge erst begonnen
-werden, wenn:
-a) der Gesuchsteller die Beitragszusicherung vom Meliorationsamt schriftlich erhalten hat;
-b) die Restfinanzierung sichergestellt ist;
-c) die Bewilligungen der Baubewilligungsbehörden vorliegen;
-d) zusätzliche Auflagen und Bedingungen erfüllt sind.
-2
+###### Art. 19 Aufhebung bisherigen Rechts
 
-An Arbeiten, die bereits in Ausführung begriffen oder abgeschlossen sind, wird keine Finanzhilfe ausgerichtet.
-Art. 15
-Aufsicht
+<sup>1</sup> Die Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten vom 30. März 1992 wird aufgehoben.
 
-1
+###### Art. 20 Übergangsbestimmungen
 
-Das Meliorationsamt kann die Bauarbeiten jederzeit einer Kontrolle unterziehen und
-technische Weisungen erteilen.
-2
+<sup>1</sup> Das Meliorationsamt vollzieht weiterhin den Auftrag gemäss Art. 16 der Bundesverordnung über die Verbesserung der Wohnverhältnisse in Berggebieten vom 17. April 1991, unter Beachtung des Bundesgesetzes über die Verbesserung der Wohnverhältnisse in Berggebieten vom 20. März 1970.
 
-Bauherrschaft und Bauleitung sind verpflichtet, dem Meliorationsamt die verlangten
-Auskünfte zu erteilen und Einsicht in die Baubelege zu gewähren.
-Art. 16
-Schlussabnahme
+<sup>2</sup> Dieser Auftrag endet 20 Jahre nach der Schlusszahlung an die letzte Wohnbausanierung nach altem Recht.
 
-Nach Abschluss der Arbeiten wird die Wohnbausanierung oder der Ersatzneubau
-vom Meliorationsamt im Beisein der Bauherrschaft abgenommen.
-Art. 17
+###### Art. 21 Inkrafttreten
 
-Schlussabrechnung
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat gleichzeitig mit dem Gesetz über die Unterstützung von Wohnbausanierungen vom 26. April 2009 in Kraft.
 
-1
+cGS -
 
-Das Meliorationsamt prüft die Schlussabrechnung und legt sie dem Bundesamt für
-Wohnungswesen vor.
-2
+# Änderungstabelle – Nach Beschluss
 
-Nach der Genehmigung der Schlussabrechnung veranlasst das Meliorationsamt die
-Auszahlung der Beiträge.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 15.06.2009 | 15.06.2009 | Erlass | Erstfassung | - |
 
-Das Meliorationsamt meldet dem Grundbuchamt die Nettoanlagekosten.
+# Änderungstabelle – Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 15.06.2009 | 15.06.2009 | Erstfassung | - |
 
-An Kostenüberschreitungen werden keine Beiträge ausgerichtet.
-Art. 18
-
-Abschlagszahlung
-
-Das Meliorationsamt kann bei grösseren oder langandauernden Bauvorhaben eine
-Abschlagszahlung veranlassen.
-
-1 Abgeändert (Abs. 1 lit. c) durch GrRB vom 31. Oktober 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
-
-973
-
-Art. 191
-V. Straf- und Schlussbestimmungen2
-Art. 20
-Für eine allfällige strafrechtliche Verfolgung gemäss Art. 17 und 18 des Bundesgesetzes gelten die Bestimmungen der kantonalen Strafprozessordnung.
-
-Strafverfahren
-
-Art. 21
-Die Standeskommission kann Ausführungsvorschriften erlassen.
-
-Ausführungsvorschriften
-
-Art. 22 - Art. 233
-Art. 24
-Die Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-1 Aufgehoben durch GrRB vom 31. Oktober 2005.
-2 Abschnittsnummerierung abgeändert durch GrRB vom 31. Oktober 2005.
-3 Aufgehoben durch GrRB vom 31. Oktober 2005.
-
-Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
