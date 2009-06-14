@@ -4,14 +4,13 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Convenzione del 1<sup>o</sup> marzo 1954 relativa alla procedura civile"
 lang: "it"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20060620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20060620-it-pdf-a.pdf"
+version: "2009-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20090615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20090615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.274.12
+Traduzione1
 
 Convenzione relativa alla procedura civile2
 Conchiusa all’Aia il 1° marzo 1954
@@ -19,7 +18,7 @@ Approvata dall’Assemblea federale il 5 marzo 19573
 Istrumento di ratificazione depositato dalla Svizzera il 6 maggio 1957
 Entrata in vigore per la Svizzera il 5 luglio 1957
 
-(Stato 22 agosto 2006)
+(Stato 31 luglio 2009)
 
 Gli Stati firmatari della presente convenzione,
 animati dal desiderio di apportare alla convenzione del 17 luglio 19054 relativa alla
@@ -29,9 +28,8 @@ le seguenti disposizioni:
 
 I. Comunicazione di atti giudiziali e stragiudiziali
 Art. 1
-In materia civile o commerciale, le notificazioni di atti destinati a persone che si
-trovano all’estero si faranno, negli Stati contraenti, a domanda del console dello
-Stato richiedente trasmessa all’autorità che sarà designata dallo Stato richiesto. La
+In materia civile o commerciale, le notificazioni di atti destinati a persone che si trovano all’estero si faranno, negli Stati contraenti, a domanda del console dello Stato
+richiedente trasmessa all’autorità che sarà designata dallo Stato richiesto. La
 domanda contenente l’indicazione dell’autorità da cui emana l’atto trasmesso, il
 nome e la qualità delle parti, l’indirizzo del destinatario, la natura dell’atto del quale
 si tratta, dev’essere redatta nella lingua dell’autorità richiesta. Questa autorità manderà al console il documento che costata la notificazione o che indica il fatto che l’ha
@@ -68,14 +66,11 @@ Art. 3
 L’atto da notificarsi sarà allegato, in doppio esemplare, alla domanda.
 Se l’atto da notificarsi è compilato, sia nella lingua dell’autorità richiesta, sia nella
 lingua convenuta tra i due Stati interessati, o se è corredato di una traduzione in una
-di queste lingue, l’autorità richiesta, ove il desiderio le sia stato espresso nella
-domanda, farà notificare l’atto nella forma prescritta nella sua legislazione interna
-per l’esecuzione di notificazioni analoghe o in una forma speciale, purché questa
-non sia contraria a detta legislazione. Se siffatto desiderio non è stato espresso,
-l’autorità richiesta procurerà, dapprima, di eseguire la consegna nei termini
-dell’articolo 2.
-Salvo intesa contraria, la traduzione, prevista nel capoverso precedente, sarà certificata conforme dall’agente diplomatico consolare dello Stato richiedente o dal
-traduttore giurato dello Stato richiesto.
+di queste lingue, l’autorità richiesta, ove il desiderio le sia stato espresso nella domanda, farà notificare l’atto nella forma prescritta nella sua legislazione interna per
+l’esecuzione di notificazioni analoghe o in una forma speciale, purché questa non sia
+contraria a detta legislazione. Se siffatto desiderio non è stato espresso, l’autorità
+richiesta procurerà, dapprima, di eseguire la consegna nei termini dell’articolo 2.
+Salvo intesa contraria, la traduzione, prevista nel capoverso precedente, sarà certificata conforme dall’agente diplomatico consolare dello Stato richiedente o dal traduttore giurato dello Stato richiesto.
 Art. 4
 L’esecuzione della notificazione prevista negli articoli 1, 2 e 3 non potrà esser ricusata se non quando lo Stato, sul cui territorio la notificazione dovrebbe essere eseguita, la ritiene tale da portar pregiudizio alla sua sovranità o alla sua sicurezza.
 Art. 5
@@ -102,14 +97,13 @@ dagli uscieri o dai funzionari competenti del paese di destinazione;
 
 la facoltà per ogni Stato di fare eseguire direttamente dai suoi agenti diplomatici o consolari, le notificazioni destinate alle persone che si trovano
 all’estero. In ognuno di questi casi, la facoltà prevista non sussiste che se le
+convenzioni stipulate fra gli Stati interessati l’ammettono o se, in mancanza
 
-Convenzione del 1954
+Conv. del 1954
 
 0.274.12
 
-convenzioni stipulate fra gli Stati interessati l’ammettono o se, in mancanza
-di convenzioni, lo Stato sul cui territorio la notificazione deve essere
-eseguita non vi si oppone. Questo Stato non potrà opporvisi qualora, nel caso
+di convenzioni, lo Stato sul cui territorio la notificazione deve essere eseguita non vi si oppone. Questo Stato non potrà opporvisi qualora, nel caso
 del primo capoverso, numero 3, l’atto debba essere notificato senza coercizione a un cittadino dello Stato richiedente.
 Art. 7
 Le notificazioni non potranno giustificare il rimborso di tasse o di spese di qualsiasi
@@ -126,9 +120,8 @@ commissione rogatoria all’autorità competente di un altro Stato contraente pe
 giudiziari.
 Art. 9
 Le commissioni rogatorie saranno trasmesse dal console dello Stato richiedente
-all’autorità che sarà designata dallo Stato richiesto. Quest’autorità manderà al
-console il documento che costata l’esecuzione della commissione rogatoria o che
-indica il fatto che ne ha impedito l’esecuzione.
+all’autorità che sarà designata dallo Stato richiesto. Quest’autorità manderà al console il documento che costata l’esecuzione della commissione rogatoria o che indica il
+fatto che ne ha impedito l’esecuzione.
 Tutte le difficoltà che sorgessero all’atto di tale trasmissione saranno regolate per via
 diplomatica.
 Ciascuno Stato contraente può chiedere, per mezzo di una comunicazione agli altri
@@ -137,7 +130,9 @@ trasmesse per via diplomatica.
 Le disposizioni che precedono non s’oppongono a che due Stati contraenti s’intendano per ammettere la trasmissione diretta delle commissioni rogatorie fra le loro
 autorità rispettive.
 Art. 10
-Salvo intesa contraria, la commissione rogatoria dev’essere compilata, sia nella lingua dell’autorità richiesta, sia nella lingua convenuta tra i due Stati interessati, oppure deve essere corredata di una traduzione in una di queste lingue, certificata
+Salvo intesa contraria, la commissione rogatoria dev’essere compilata, sia nella lingua dell’autorità richiesta, sia nella lingua convenuta tra i due Stati interessati,
+oppure deve essere corredata di una traduzione in una di queste lingue, certificata
+conforme da un agente diplomatico o consolare dello Stato richiedente o da un traduttore giurato dello Stato richiesto.
 
 3
 
@@ -145,14 +140,10 @@ Salvo intesa contraria, la commissione rogatoria dev’essere compilata, sia nel
 
 Procedura civile
 
-conforme da un agente diplomatico o consolare dello Stato richiedente o da un
-traduttore giurato dello Stato richiesto.
 Art. 11
-L’autorità giudiziaria a cui è diretta la commissione rogatoria sarà obbligata a
-eseguirla, servendosi degli stessi mezzi coercitivi che per l’esecuzione d’una
-commissione delle autorità dello Stato richiesto o d’una domanda formulata a questo
-scopo da una parte interessata. L’uso di tali mezzi coercitivi non è necessario, ove si
-tratti della comparsa di parti in causa.
+L’autorità giudiziaria a cui è diretta la commissione rogatoria sarà obbligata a eseguirla, servendosi degli stessi mezzi coercitivi che per l’esecuzione d’una commissione delle autorità dello Stato richiesto o d’una domanda formulata a questo scopo
+da una parte interessata. L’uso di tali mezzi coercitivi non è necessario, ove si tratti
+della comparsa di parti in causa.
 L’autorità richiedente sarà, se lo domanda, avvertita della data e del luogo ove si
 procederà alla misura sollecitata, affinché la parte interessata possa assistervi.
 L’esecuzione della commissione rogatoria non potrà essere ricusata che:
@@ -166,14 +157,12 @@ se, nello Stato richiesto, l’esecuzione della commissione rogatoria non rientr
 
 3.
 
-se lo Stato, sul cui territorio la commissione rogatoria dovrebbe essere
-eseguita, la giudica di natura tale da portare pregiudizio alla sua sovranità o
-alla sua sicurezza.
+se lo Stato, sul cui territorio la commissione rogatoria dovrebbe essere eseguita, la giudica di natura tale da portare pregiudizio alla sua sovranità o alla
+sua sicurezza.
 
 Art. 12
-In caso d’incompetenza dell’autorità richiesta, la commissione rogatoria sarà
-trasmessa, d’ufficio, all’autorità giudiziaria competente dello stesso Stato, secondo
-le norme stabilite nella legislazione di questo.
+In caso d’incompetenza dell’autorità richiesta, la commissione rogatoria sarà trasmessa, d’ufficio, all’autorità giudiziaria competente dello stesso Stato, secondo le
+norme stabilite nella legislazione di questo.
 Art. 13
 In tutti i casi, in cui la commissione rogatoria non sia eseguita dall’autorità richiesta,
 questa ne darà subito avviso all’autorità richiedente, indicando, nel caso dell’articolo
@@ -188,14 +177,15 @@ Art. 15
 Le disposizioni degli articoli che precedono non escludono la facoltà per ogni Stato
 di fare eseguire direttamente dai suoi agenti diplomatici o consolari le commissioni
 rogatorie, se delle convenzioni stipulate fra gli Stati interessati l’ammettono e se lo
+Stato, sul cui territorio la commissione rogatoria deve essere eseguita, non vi si
+oppone.
+
 4
 
-Convenzione del 1954
+Conv. del 1954
 
 0.274.12
 
-Stato, sul cui territorio la commissione rogatoria deve essere eseguita, non vi si
-oppone.
 Art. 16
 L’esecuzione delle commissioni rogatorie non potrà giustificare il rimborso di tasse
 o di spese di qualsiasi natura.
@@ -216,17 +206,18 @@ Le convenzioni, con le quali gli Stati contraenti avessero stipulato per i loro 
 la dispensa dalla cauzione judicatum solvi o dal versamento delle spese giudiziarie
 senza condizione di domicilio, continuano a essere applicate.
 Art. 18
-Le condanne alle spese e ai disborsi processuali, pronunciate in uno degli Stati
-contraenti contro l’attore o l’interveniente dispensati dalla cauzione, dal deposito o
-dal versamento in virtù, sia dell’articolo 17, capoversi primo e secondo, sia della
-legge dello Stato dove l’azione è intentata, saranno, a domanda effettuata per via
-diplomatica, dichiarate gratuitamente esecutive dall’autorità competente in ciascuno
-degli altri Stati contraenti.
+Le condanne alle spese e ai disborsi processuali, pronunciate in uno degli Stati contraenti contro l’attore o l’interveniente dispensati dalla cauzione, dal deposito o dal
+versamento in virtù, sia dell’articolo 17, capoversi primo e secondo, sia della legge
+dello Stato dove l’azione è intentata, saranno, a domanda effettuata per via diplomatica, dichiarate gratuitamente esecutive dall’autorità competente in ciascuno degli
+altri Stati contraenti.
 La stessa regola è applicabile alle decisioni giudiziarie, per le quali l’importo delle
 spese del processo è stabilito ulteriormente.
 Le precedenti disposizioni non si oppongono a che due Stati contraenti s’intendano
 per permettere che la domanda di exequatur sia pure presentata direttamente dalla
 parte interessata.
+Art. 19
+Le decisioni relative alle spese e ai disborsi saranno dichiarate esecutive senza sentire le parti, ma riservato il ricorso ulteriore della parte condannata, in conformità
+alla legislazione del paese, ove l’esecuzione è effettuata.
 
 5
 
@@ -234,10 +225,6 @@ parte interessata.
 
 Procedura civile
 
-Art. 19
-Le decisioni relative alle spese e ai disborsi saranno dichiarate esecutive senza
-sentire le parti, ma riservato il ricorso ulteriore della parte condannata, in conformità
-alla legislazione del paese, ove l’esecuzione è effettuata.
 L’autorità competente per statuire sulla domanda d’exequatur si limiterà a esaminare:
 1.
 
@@ -250,10 +237,8 @@ se, giusta la medesima legge, la decisione è cresciuta in giudicato;
 
 3.
 
-se il dispositivo della decisione è redatto, sia nella lingua dell’autorità
-richiesta, sia nella lingua convenuta tra i due Stati interessati, oppure se è
-corredata di una traduzione in una di queste lingue, salvo intesa contraria
-certificata conforme da un agente diplomatico o consolare dello Stato richiedente o da un traduttore giurato dello Stato richiesto.
+se il dispositivo della decisione è redatto, sia nella lingua dell’autorità richiesta, sia nella lingua convenuta tra i due Stati interessati, oppure se è corredata di una traduzione in una di queste lingue, salvo intesa contraria certificata conforme da un agente diplomatico o consolare dello Stato richiedente
+o da un traduttore giurato dello Stato richiesto.
 
 Per adempiere le condizioni prescritte nel secondo capoverso, numeri 1 e 2, basterà,
 sia una dichiarazione dell’autorità competente dello Stato richiedente costatante che
@@ -261,11 +246,9 @@ la decisione è cresciuta in giudicato, sia la presentazione di documenti debita
 legalizzati, atti per la loro stessa natura, a stabilire che la decisione è cresciuta in
 giudicato. La competenza dell’autorità qui sopra indicata, sarà, salvo intesa contraria5, certificata dal più alto funzionario preposto all’amministrazione della giustizia
 nello Stato richiedente. La dichiarazione e il certificato testè citati devono essere
-redatti o tradotti conformemente alla norma contenuta nel secondo capoverso,
-numero 3.
+redatti o tradotti conformemente alla norma contenuta nel secondo capoverso, numero 3.
 L’autorità competente a statuire sulla domanda d’exequatur valuterà, in quanto la
-parte lo domandi contemporaneamente, l’importo delle spese di attestazione, di
-traduzione e di legalizzazione, nel senso del secondo capoverso, numero 3. Queste
+parte lo domandi contemporaneamente, l’importo delle spese di attestazione, di traduzione e di legalizzazione, nel senso del secondo capoverso, numero 3. Queste
 spese sono considerate come spese e disborsi processuali.
 
 IV. Assistenza giudiziaria
@@ -276,21 +259,20 @@ come i propri cittadini, conformandosi alla legislazione dello Stato, nel quale 
 Negli Stati, in cui l’assistenza giudiziaria esiste anche in materia amministrativa, le
 disposizioni del precedente capoverso sono applicabili pure agli affari portati
 davanti ai tribunali competenti in detta materia.
-
-5
+Art. 21
+In ogni caso, l’attestato o la dichiarazione d’indigenza deve essere rilasciato o ricevuto dalle autorità della residenza abituale dello straniero o, in mancanza di queste,
+dalle autorità della sua residenza attuale. Qualora queste ultime autorità non appar5
 
 6
 
 Vedi l’art. 3 cpv. 2 della dichiarazione del 30 apr. 1910 fra la Svizzera e la Germania per
 la semplificazione delle relazioni in materia d’assistenza giudiziaria (RS 0.274.181.362).
 
-Convenzione del 1954
+Conv. del 1954
 
 0.274.12
 
-Art. 21
-In ogni caso, l’attestato o la dichiarazione d’indigenza deve essere rilasciato o ricevuto dalle autorità della residenza abituale dello straniero o, in mancanza di queste,
-dalle autorità della sua residenza attuale. Qualora queste ultime autorità non appartenessero a uno Stato contraente e non ricevessero o non rilasciassero attestati o
+tenessero a uno Stato contraente e non ricevessero o non rilasciassero attestati o
 dichiarazioni di tale natura, basterà un attestato o una dichiarazione, rilasciato o ricevuto da un agente diplomatico o consolare del paese, al quale appartiene lo straniero.
 Se il richiedente non risiede nel paese, dove è formulata la domanda, l’attestato o la
 dichiarazione d’indigenza sarà legalizzato gratuitamente da un agente diplomatico o
@@ -348,16 +330,14 @@ Per ogni deposito degli strumenti di ratificazione sarà steso un processo verba
 cui una copia certificata conforme sarà trasmessa, per via diplomatica, a ciascuno
 degli Stati firmatari.
 Art. 28
-La presente convenzione entrerà in vigore il sessantesimo giorno dalla data di
-deposito del quarto strumento di ratificazione previsto nell’articolo 27, secondo
-capoverso.
+La presente convenzione entrerà in vigore il sessantesimo giorno dalla data di deposito del quarto strumento di ratificazione previsto nell’articolo 27, secondo capoverso.
 Per ciascuno Stato firmatario, che la ratificherà dopo, la convenzione entrerà in
 vigore il sessantesimo giorno dalla data di deposito dello strumento di ratificazione
 di detto Stato.
 
 8
 
-Convenzione del 1954
+Conv. del 1954
 
 0.274.12
 
@@ -365,35 +345,30 @@ Art. 29
 La presente convenzione sostituirà, nei rapporti fra gli Stati che l’avranno ratificata, la convenzione relativa alla procedura civile, firmata all’Aia il 17 luglio
 19056.
 Art. 30
-La presente convenzione è applicabile di pieno diritto ai territori metropolitani
-degli Stati contraenti.
+La presente convenzione è applicabile di pieno diritto ai territori metropolitani degli
+Stati contraenti.
 Uno Stato contraente, se desidera metterla in vigore per tutti gli altri territori che
 rappresenta nelle relazioni internazionali o per taluni di detti territori, notificherà la
-sua intenzione a questo scopo mediante un atto che sarà depositato presso il
-Ministero degli affari esteri dei Paesi Bassi. Questo ne invierà, per via diplomatica,
-una copia certificata conforme a ciascuno degli Stati contraenti.
+sua intenzione a questo scopo mediante un atto che sarà depositato presso il Ministero degli affari esteri dei Paesi Bassi. Questo ne invierà, per via diplomatica, una
+copia certificata conforme a ciascuno degli Stati contraenti.
 La convenzione entrerà in vigore nei rapporti fra gli Stati, che non solleveranno
 obiezioni entro sei mesi da questa comunicazione, e il territorio o i territori che lo
 Stato interessato rappresenta nelle relazioni internazionali e per il quale o per i
 quali la notificazione è stata effettuata.
 Art. 31
-Qualsiasi Stato, non rappresentato alla settima sessione della conferenza, può
-aderire alla presente convenzione, salvo che uno o più Stati aventi ratificato la
-convenzione vi si oppongano entro un termine di sei mesi dalla data della comunicazione, da parte del Governo dei Paesi Bassi, di detta adesione. L’adesione sarà
-effettuata nella forma prevista nell’articolo 27, secondo capoverso.
+Qualsiasi Stato, non rappresentato alla settima sessione della conferenza, può aderire alla presente convenzione, salvo che uno o più Stati aventi ratificato la convenzione vi si oppongano entro un termine di sei mesi dalla data della comunicazione,
+da parte del Governo dei Paesi Bassi, di detta adesione. L’adesione sarà effettuata
+nella forma prevista nell’articolo 27, secondo capoverso.
 È inteso che le adesioni potranno essere effettuate solo dopo l’entrata in vigore
 della presente convenzione, in virtù dell’articolo 28, primo capoverso.
 Art. 32
-Ciascuno Stato contraente, firmando o ratificando la presente convenzione o
-aderendovi, può riservarsi il diritto di limitare l’applicazione dell’articolo 17 ai
-cittadini degli Stati contraenti che hanno la loro residenza abituale sul suo territorio.
-Lo Stato, che avrà usato della facoltà prevista nel precedente capoverso, potrà
-pretendere l’applicazione dell’articolo 17, da parte degli altri Stati contraenti, solo
-a beneficio dei suoi cittadini che hanno la loro residenza abituale sul territorio dello
+Ciascuno Stato contraente, firmando o ratificando la presente convenzione o aderendovi, può riservarsi il diritto di limitare l’applicazione dell’articolo 17 ai cittadini degli Stati contraenti che hanno la loro residenza abituale sul suo territorio.
+Lo Stato, che avrà usato della facoltà prevista nel precedente capoverso, potrà pretendere l’applicazione dell’articolo 17, da parte degli altri Stati contraenti, solo a
+beneficio dei suoi cittadini che hanno la loro residenza abituale sul territorio dello
 Stato contraente davanti ai cui tribunali essi sono attori o intervenienti.
 Art. 33
-La presente convenzione avrà una durata di cinque anni dalla data indicata
-nell’articolo 28, primo capoverso, qui sopra.
+La presente convenzione avrà una durata di cinque anni dalla data indicata nell’articolo 28, primo capoverso, qui sopra.
+
 6
 
 RS 0.274.11
@@ -424,9 +399,9 @@ sarà trasmessa, per via diplomatica, a ciascuno degli Stati rappresentati alla 
 
 0.274.12
 
-Convenzione del 1954
+Conv. del 1954
 
-Campo d'applicazione il 20 giugno 20067
+Campo d'applicazione il 31 luglio 20097
 Stati partecipanti
 
 Ratifica
@@ -440,7 +415,8 @@ Austria
 Belarus
 Belgio
 Bosnia e Erzegovina
-Cina*
+Ceca, Repubblica
+Cina
 Macao*
 Cipro*
 Città del Vaticano*
@@ -458,6 +434,7 @@ Riunione
 St. Pierre e Miquelon
 Germania
 Giappone
+Islanda*
 Israele
 Italia
 Kirghizistan
@@ -468,11 +445,8 @@ Lussemburgo
 Macedonia
 Marocco
 Moldova
+Montenegro
 Norvegia
-Paesi Bassi
-Antille olandesi
-Aruba
-Polonia*
 
 23 settembre
 6 maggio
@@ -480,12 +454,14 @@ Polonia*
 17 maggio
 24 aprile
 1° ottobre
+28 gennaio
 
 1987 A
 1996 A
 1956
 1993 S
 1958
+1993 S
 1993 S
 
 9 luglio
@@ -494,6 +470,7 @@ Polonia*
 21 dicembre
 23 giugno
 6 marzo
+1° gennaio
 
 1988
 1997
@@ -501,6 +478,7 @@ Polonia*
 1991
 1958
 1992
+1993
 
 10 dicembre
 27 aprile
@@ -519,6 +497,7 @@ Polonia*
 23 luglio
 2 novembre
 28 maggio
+10 novembre
 21 giugno
 11 febbraio
 22 novembre
@@ -529,11 +508,8 @@ Polonia*
 20 marzo
 17 luglio
 4 febbraio
+1° marzo
 21 maggio
-28 aprile
-8 settembre
-29 gennaio
-12 gennaio
 
 1999
 2000 A
@@ -552,6 +528,7 @@ Polonia*
 1960
 1959
 1970
+2008 A
 1968 A
 1957
 1996 A
@@ -562,11 +539,8 @@ Polonia*
 1996 S
 1972 A
 1993 A
+2007 S
 1958
-1959
-1967
-1986
-1963 A
 
 20 dicembre
 1° marzo
@@ -585,6 +559,7 @@ Polonia*
 25 febbraio
 1° gennaio
 26 luglio
+31 luglio
 19 agosto
 12 aprile
 14 agosto
@@ -595,11 +570,8 @@ Polonia*
 17 settembre
 14 settembre
 3 novembre
+3 giugno
 20 luglio
-27 giugno
-2 aprile
-1° gennaio
-13 marzo
 
 1999
 2001
@@ -618,6 +590,7 @@ Polonia*
 1961
 1960
 1970
+2009
 1968
 1957
 1997
@@ -628,18 +601,15 @@ Polonia*
 1991
 1972
 1993
+2006
 1958
-1959
-1968
-1986
-1963
 
 7
 
 Entrata in vigore
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -654,9 +624,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassi
+Antille olandesi
+Aruba
+Polonia*
 Portogallo*
 Territori portoghesi d'oltremare
-Repubblica Ceca
 Romania*
 Russia*
 Serbia
@@ -671,9 +644,12 @@ Ucraina*
 Ungheria
 Uzbekistan
 
+28 aprile
+8 settembre
+29 gennaio
+12 gennaio
 3 luglio
 25 settembre
-28 gennaio
 1° dicembre
 28 maggio
 26 aprile
@@ -688,11 +664,18 @@ Uzbekistan
 21 dicembre
 5 marzo
 
+*
+
+12
+
 Entrata in vigore
 
+1959
+1967
+1986
+1963 A
 1967
 1967
-1993 S
 1971 A
 1967 A
 2001 S
@@ -707,12 +690,15 @@ Entrata in vigore
 1965 A
 1996 A
 
+27 giugno
+2 aprile
+1° gennaio
+13 marzo
 31 agosto
 23 aprile
-1° gennaio
 29 gennaio
 26 luglio
-27 aprile
+11 dicembre
 1° gennaio
 25 giugno
 19 novembre
@@ -724,12 +710,15 @@ Entrata in vigore
 18 febbraio
 2 dicembre
 
+1959
+1968
+1986
+1963
 1967
 1968
-1993
 1972
 1967
-1992
+1962
 1993
 1991
 1961
@@ -741,10 +730,8 @@ Entrata in vigore
 1966
 1996
 
-* Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-12
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
