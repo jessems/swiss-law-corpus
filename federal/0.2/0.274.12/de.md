@@ -4,8 +4,8 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Übereinkunft vom 1. März 1954 betreffend Zivilprozessrecht"
 lang: "de"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20060620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20060620-de-pdf-a.pdf"
+version: "2009-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20090615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20090615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 5. März 19573
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Mai 1957
 In Kraft getreten für die Schweiz am 5. Juli 19574
 
-(Stand am 22. August 2006)
+(Stand am 31. Juli 2009)
 
 Die Signatarstaaten dieser Übereinkunft,
 vom Wunsche geleitet, an der Übereinkunft vom 17. Juli 19055 betreffend Zivilprozessrecht die nach der Erfahrung gebotenen Verbesserungen vorzunehmen,
@@ -147,8 +147,9 @@ beglaubigt ist.
 Art. 11
 Die Gerichtsbehörde, an die das Ersuchen gerichtet wird, ist verpflichtet, ihm zu
 entsprechen und dabei dieselben Zwangsmittel anzuwenden, wie bei der Erledigung
-eines Ersuchens der Behörden des ersuchten Staates oder eines dahingehenden Begehrens einer beteiligten Partei. Diese Zwangsmittel brauchen nicht angewendet zu
-werden, wenn es sich um das persönliche Erscheinen streitender Parteien handelt.
+eines Ersuchens der Behörden des ersuchten Staates oder eines dahingehenden
+Begehrens einer beteiligten Partei. Diese Zwangsmittel brauchen nicht angewendet
+zu werden, wenn es sich um das persönliche Erscheinen streitender Parteien handelt.
 Die ersuchende Behörde ist auf ihr Verlangen von der Zeit und dem Orte der auf das
 Ersuchen vorzunehmenden Handlung zu benachrichtigen, damit die beteiligte Partei
 ihr beizuwohnen in der Lage ist.
@@ -198,7 +199,8 @@ Art. 16
 Für die Erledigung von Ersuchen dürfen Gebühren oder Kosten irgendwelcher Art
 nicht erhoben werden.
 Jedoch ist, vorbehältlich anderweitiger Vereinbarung, der ersuchte Staat berechtigt,
-von dem ersuchenden Staate die Erstattung der an Zeugen oder Sachverständige bezahlten Entschädigungen sowie der Kosten zu verlangen, welche für die wegen
+von dem ersuchenden Staate die Erstattung der an Zeugen oder Sachverständige
+bezahlten Entschädigungen sowie der Kosten zu verlangen, welche für die wegen
 Nichterscheinens der Zeugen erforderlich gewordene Mitwirkung eines Vollziehungsbeamten oder durch die Anwendung des Artikels 14 Absatz 2 entstanden sind.
 
 III. Sicherheitsleistung für die Prozesskosten
@@ -251,10 +253,7 @@ ist, die, vorbehältlich anderweitiger Übereinkunft, durch einen diplomatischen
 
 Den Erfordernissen des Absatzes 2 Ziffern 1 und 2 wird genügt entweder durch eine
 Erklärung der zuständigen Behörde des ersuchenden Staates, dass die Entscheidung
-die Rechtskraft erlangt hat, oder durch die Vorlegung gehörig beglaubigter Urkunden, die dartun, dass die Entscheidung in Rechtskraft erwachsen ist. Die Zuständigkeit dieser Behörde ist, vorbehältlich anderweitiger Vereinbarung6, durch den
-höchsten Justizverwaltungsbeamten des ersuchenden Staates zu bescheinigen. Die
-Erklärung und die Bescheinigung, die soeben erwähnt worden sind, müssen nach
-Vorschrift des Absatzes 2 Ziffer 3 abgefasst und übersetzt sein.
+die Rechtskraft erlangt hat, oder durch die Vorlegung gehörig beglaubigter Urkunden, die dartun, dass die Entscheidung in Rechtskraft erwachsen ist. Die Zuständigkeit dieser Behörde ist, vorbehältlich anderweitiger Vereinbarung6, durch den höchsten Justizverwaltungsbeamten des ersuchenden Staates zu bescheinigen. Die Erklärung und die Bescheinigung, die soeben erwähnt worden sind, müssen nach Vorschrift des Absatzes 2 Ziffer 3 abgefasst und übersetzt sein.
 
 6
 
@@ -311,7 +310,8 @@ von Anträgen auf Bewilligung des Armenrechts und ihrer Beilagen.
 Art. 24
 Ist das Armenrecht einem Angehörigen eines der Vertragsstaaten bewilligt worden,
 so hat der ersuchende Staat für Zustellungen jeglicher Art, die sich auf denselben
-Prozess beziehen und die in einem andern Vertragsstaat vorzunehmen sind, dem ersuchten Staat keinerlei Auslagen zu vergüten.
+Prozess beziehen und die in einem andern Vertragsstaat vorzunehmen sind, dem
+ersuchten Staat keinerlei Auslagen zu vergüten.
 Dasselbe gilt auch für Ersuchungsschreiben, mit Ausnahme der an Sachverständige
 bezahlten Entschädigungen.
 
@@ -323,9 +323,11 @@ Ausweise werden von den diplomatischen oder konsularischen Vertretern der Vertra
 
 VI. Personalhaft
 Art. 26
-Die Personalhaft findet in Zivil- oder Handelssachen gegen die einem der Vertragsstaaten angehörenden Ausländer nur in den Fällen statt, in denen sie auch gegen Inländer anwendbar sein würde. Eine Tatsache, auf Grund deren ein im Inlande wohnhafter Inländer die Aufhebung der Personalhaft verlangen kann, soll zugunsten des
-Angehörigen eines Vertragsstaates die gleiche Wirkung auch dann haben, wenn sich
-diese Tatsache im Ausland ereignet hat.
+Die Personalhaft findet in Zivil- oder Handelssachen gegen die einem der Vertragsstaaten angehörenden Ausländer nur in den Fällen statt, in denen sie auch gegen
+Inländer anwendbar sein würde. Eine Tatsache, auf Grund deren ein im Inlande
+wohnhafter Inländer die Aufhebung der Personalhaft verlangen kann, soll zugunsten
+des Angehörigen eines Vertragsstaates die gleiche Wirkung auch dann haben, wenn
+sich diese Tatsache im Ausland ereignet hat.
 
 8
 
@@ -376,9 +378,10 @@ Es versteht sich, dass Beitritte erst erfolgen können, nachdem diese Übereinku
 gemäss Artikel 28 Absatz 1 in Kraft getreten ist.
 Art. 32
 Jeder Vertragsstaat kann sich anlässlich der Unterzeichnung oder der Ratifizierung
-der vorstehenden Übereinkunft oder anlässlich seines Beitritts vorbehalten, die Anwendung des Artikels 17 auf die Angehörigen der Vertragsstaaten zu beschränken,
-die ihren gewöhnlichen Aufenthalt auf seinem Gebiete haben.
-Ein Staat, der von der im vorhergehenden Absatz vorgesehenen Möglichkeit Gebrauch gemacht hat, kann die Anwendung des Artikels 17 durch die anderen Vertragsstaaten nur zugunsten derjenigen seiner Angehörigen beanspruchen, die ihren
+der vorstehenden Übereinkunft oder anlässlich seines Beitritts vorbehalten, die
+Anwendung des Artikels 17 auf die Angehörigen der Vertragsstaaten zu beschränken, die ihren gewöhnlichen Aufenthalt auf seinem Gebiete haben.
+Ein Staat, der von der im vorhergehenden Absatz vorgesehenen Möglichkeit
+Gebrauch gemacht hat, kann die Anwendung des Artikels 17 durch die anderen Vertragsstaaten nur zugunsten derjenigen seiner Angehörigen beanspruchen, die ihren
 gewöhnlichen Aufenthalt auf dem Gebiete des Vertragsstaates haben, vor dessen
 Gerichten sie als Kläger oder Intervenienten auftreten.
 Art. 33
@@ -404,13 +407,12 @@ soll, die auf der siebenten Tagung der Haager Konferenz für internationales Pri
 
 Zivilprozessrecht – Übereinkommen von 1954
 
-Geltungsbereich am 20. Juni 20068
+Geltungsbereich am 31. Juli 20098
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -433,6 +435,7 @@ Martinique
 Neukaledonien
 Réunion
 St. Pierre und Miquelon
+Island*
 Israel
 Italien
 Japan
@@ -445,12 +448,12 @@ Luxemburg
 Marokko
 Mazedonien
 Moldau
+Montenegro
 Niederlande
 Aruba
 Niederländische Antillen
 Norwegen
 Österreich
-Polen*
 
 18. September 1981 B
 23. September 1987 B
@@ -460,7 +463,8 @@ Polen*
 1993 N
 24. April
 1958
-1. Oktober 1993 N
+1. Oktober
+1993 N
 
 16. November 1981
 9. Juli
@@ -490,6 +494,7 @@ Polen*
 28. Dezember 1960
 23. Juli
 1960
+10. November 2008 B
 21. Juni
 1968 B
 11. Februar
@@ -510,6 +515,8 @@ Polen*
 1996 N
 4. Februar
 1993 B
+1. März
+2007 N
 28. April
 1959
 29. Januar
@@ -519,8 +526,6 @@ Polen*
 1958
 1. März
 1956
-12. Januar
-1963 B
 
 20. Dezember 1999
 18. November 1958
@@ -544,6 +549,8 @@ Polen*
 1961
 25. Februar
 1961
+31. Juli
+2009
 19. August
 1968
 12. April
@@ -564,6 +571,8 @@ Polen*
 14. September 1972
 17. September 1991
 3. November 1993
+3. Juni
+2006
 27. Juni
 1959
 1. Januar
@@ -574,13 +583,11 @@ Polen*
 1958
 12. April
 1957
-13. März
-1963
 
 8
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
@@ -592,11 +599,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Polen*
 Portugal*
 Portugiesische Überseegebiete
 Rumänien*
@@ -616,6 +623,8 @@ Usbekistan
 Vatikanstadt*
 Zypern*
 
+12. Januar
+1963 B
 3. Juli 1967
 25. September 1967
 1. Dezember 1971 B
@@ -647,6 +656,8 @@ Zypern*
 27. April
 2000 B
 
+13. März
+1963
 31. August
 1967
 23. April
@@ -687,6 +698,6 @@ Zypern*
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+und englischen Texte können auf der Internetseite der Haager Konferenz:
 http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
