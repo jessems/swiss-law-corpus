@@ -1,52 +1,107 @@
 ---
 jurisdiction: "GE"
 number: "I 1 25"
-title: "Loi sur le contrôle facultatif des montres"
+title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 lang: "fr"
-version: "1959-10-23"
-source: "https://www.lexfind.ch/tolv/177696/fr"
+version: "2009-06-15"
+source: "https://www.lexfind.ch/tolv/177697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31628"
 format: "pdf"
 ---
 
-Loi sur le contrôle facultatif des montres
-(LCFM)
+Loi relative au Laboratoire d’horlogerie et de
+microtechnique de Genève
+(LLHM)
 
 I 1 25
 
 Tableau historique
-du 6 novembre 1886
-(Entrée en vigueur : 11 décembre 1886)
+du 18 décembre 2008
+(Entrée en vigueur : 15 juin 2009)
 
-Le GRAND CONSEIL de la République et canton de Genève
+Le GRAND CONSEIL de la République et canton de Genève,
+vu les statuts de l'Association pour le contrôle officiel suisse des chronomètres, du 29 juin 2007;
+vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le
+contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part;
+vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 44A et 44B;
+vu la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, en particulier son article 29,
 décrète ce qui suit :
-Art. 1
-Il est institué, dans le canton de Genève, un bureau de contrôle facultatif des montres de Genève.
-Art. 2
-Ce bureau est chargé :
-a) d'apposer, sur les montres présentées par des fabricants établis à Genève, le poinçon officiel de l'Etat; ce poinçon est apposé sur une pièce du mouvement et le plus en vue
-possible;
-b) de délivrer ou de légaliser des certificats d'origine ou de placer, pour les montres poinçonnées, une marque spéciale, extérieure.
-Art. 3
-Sont poinçonnées les montres qui, après examen, sont reconnues posséder toutes les qualités de bienfacture de nature à assurer une marche régulière et durable et dont le minimum
-de travail fixé par la commission est fait par des ouvriers habitant le canton de Genève.
-Art. 4 (3)
-Le bureau de contrôle est placé sous la direction d'une commission de sept membres nommés tous les quatre ans par le Conseil d'Etat, dès le 1 er mars qui suit la date du
-renouvellement du Grand Conseil et du Conseil d'Etat.
-Art. 5
-La commission est chargée de déterminer le degré exigé de bienfacture des différentes parties techniques de la montre, ainsi que le minimum de celles qui doivent être faites par des
-ouvriers habitant le canton de Genève.
-Art. 6
-La commission est chargée de désigner la pièce du mouvement qui doit recevoir le poinçon.
-Art. 7 (1)
-La taxe (2) pour le contrôle est fixée par le règlement. A titre exceptionnel et temporaire, et sous réserve de l'approbation du Conseil d'Etat, le contrôle peut être gratuit.
-Art. 8
-Les recettes sont perçues directement par le bureau et versées chaque mois dans la caisse de l'Etat.
-Art. 9
-Le Conseil d'Etat nomme et révoque les employés du bureau de contrôle et fixe leurs traitements, sous réserve de leur approbation par le Grand Conseil dans ses budgets annuels. Il
-fait l'avance de ces traitements ainsi que des frais généraux du bureau.
-Art. 10
-Le Conseil d'Etat est chargé de faire les règlements nécessaires pour l'organisation du bureau de contrôle.
+Art. 1 But
+Afin de répondre aux besoins avérés depuis 1886 de certification de haute qualité en horlogerie, de bienfacture, de marche régulière et durable et de certificats d'origine, d'une part, de
+développement de la formation professionnelle, de recherche appliquée et développement dans ce domaine, d'autre part, il est institué dans le canton de Genève un laboratoire
+d'horlogerie et de microtechnique.
+Art. 2 Missions
+1 L'Etat de Genève délègue au Laboratoire d'horlogerie et de microtechnique de Genève (ci-après : Laboratoire), qui regroupe trois activités distinctes, la mission d'exploiter :
+a) le Bureau du poinçon de Genève, chargé :
+1° du contrôle facultatif des montres fabriquées et assemblées dans le canton de Genève, en apposant notamment sur les montres présentées par des fabricants établis à
+Genève le poinçon officiel de l'Etat de Genève, selon les critères d'exigence définis dans les directives de la commission technique instituée par l'article 6 de la présente loi,
+2° de l'établissement ou de la légalisation de certificats d'origine ou de placer, pour les montres poinçonnées, une marque spéciale;
+b) le Bureau officiel de Genève, laboratoire accrédité par l'Office fédéral de métrologie, chargé d'assurer le contrôle officiel de la marche des chronomètres et de certifier que les
+mouvements horlogers déposés répondent aux exigences du titre de chronomètre;
+c) l'unité de compétence chargée :
+1° de contribuer au développement de la formation professionnelle, de la recherche appliquée et du développement en horlogerie et microtechnique par une collaboration
+étroite notamment avec l'école d'horlogerie du centre de formation professionnelle technique, les écoles techniques supérieures et les hautes écoles,
+2° d’offrir aux entreprises et aux particuliers un service public par la mise à disposition d'un laboratoire de métrologie dans le domaine de l'horlogerie et de la microtechnique,
+3° de se doter d'accréditations auprès d'instances indépendantes et reconnues en fonction de l'évolution de la demande et de ses activités.
+2 En outre, le Laboratoire est chargé d'assurer et de promouvoir ses activités.
+Art. 3 Statut juridique
+1 Le Laboratoire estconstitué en une fondation de droit privé.
+2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
+a) 3 représentants proposés par le département de l'instruction publique, dont au moins 1 proposé par l'école d'horlogerie du centre de formation professionnelle technique et 1
+proposé par la Haute école de Genève;
+b) 2 représentants proposés par le département de l'économie et de la santé;
+c) 1 représentant proposé par le département des finances;
+d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais.
+3 Le siège est dans le canton de Genève.
+4 La présidence est assurée par l'un des représentants proposés par le département de l'instruction publique.
+5 Le conseil de fondation soumet le règlement d'organisation ainsi que les conditions générales de travail du personnel assermenté pour approbation au Conseil d'Etat.
+6 Le directeur ou la directrice du Laboratoire de même que les présidents ou présidentes des commissions techniques et scientifique peuvent être appelés à participer aux séances
+avec voix consultative.
+Art. 4 Principes de rémunération
+Le Conseil d'Etat établit les principes de rémunérations applicables :
+a) aux membres du conseil de fondation;
+b) aux membres de ses commissions;
+c) aux membres du personnel du Laboratoire.
+Art. 5 Récusation et droit de révocation
+1 Un membre du conseil de fondation doit se récuser en cas de conflit d'intérêt.
+2 Le Conseil d'Etat peut en tout temps révoquer un membre du conseil de fondation pour de justes motifs, tels que l'absence durable, même excusable, aux séances convoquées,
+l'incapacité de bien gérer ou un manquement grave à sa mission, un conflit d'intérêt durable.
+3 Les alinéas 1 et 2 du présent article s'appliquent au directeur ou à la directrice du Laboratoire ainsi qu'aux membres des deux commissions, la révocation étant prononcée le cas
+échéant par le conseil de fondation.
+4 Le conseil de fondation statue à la majorité des membres présents sur les cas ponctuels de récusation.
+Art. 6 Commission technique du poinçon de Genève
+1 L'activité du poinçon de Genève est placée sous la direction technique d'une commission de 7 membres, nommés pour leurs compétences et connaissances tous les 4 ans par le
+conseil de fondation.
+2 Elle est présidée par le directeur ou la directrice du centre de formation professionnelle technique qui peut déléguer cette compétence à un autre membre de la direction.
+Art. 7 Mission de la commission technique du poinçon de Genève
+1 La commission du poinçon de Genève est chargée de déterminer le degré de bienfacture exigé par les différentes parties techniques de la montre.
+2 En outre, elle est chargée de désigner la pièce du mouvement qui doit recevoir le poinçon.
+Art. 8 Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
+L'activité de l'unité de compétences en horlogerie et en microtechnique est placée sous la direction technique et scientifique d'une commission de 5 membres, nommés pour leurs
+compétences et connaissances tous les 4 ans par le conseil de fondation.
+Art. 9 Mission de la commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
+1 La commission technique et scientifique est chargée d'examiner les projets de recherche et développement, d'y apporter son expertise et de les valider.
+2 Elle est présidée par l'un de ses membres désigné par le conseil de fondation.
+Art. 10 Direction et personnel
+1 Le conseil de fondation engage le directeur ou la directrice du Laboratoire.
+2 Le directeur ou la directrice du Laboratoire engage les autres membres du personnel.
+4 Les membres du personnel sont assermentés par le conseil de fondation. Sauf disposition spécifique de la présente loi ou des conditions générales de travail, les articles 319 et
+suivants du code des obligations s'appliquent aux membres du personnel du Laboratoire.
+Art. 11 Budget et financement
+1 Le budget annuel du Laboratoire est arrêté par le conseil de fondation.
+2 Sous réserve de l'article 13 de la présente loi, le Laboratoire est financé par le produit de ses propres activités et ne perçoit ni indemnité, ni aide financière de l'Etat de Genève.
+3 Une convention d'objectifs lie le Laboratoire à l'Etat de Genève.
+Art. 12 Transfert de ressources
+1 Les membres du personnel affectés au Bureau officiel sont transférés à la fondation avec les droits et obligations liés à leur ancien statut.
+2 Le capital de dotation de la fondation est fourni par l'Etat de Genève. Il est constitué par le capital du Bureau officiel de Genève disponible après répartition selon le bilan arrêté au 31
+décembre 2007.
+
+Art. 13 Exécution
+Le département de l'instruction publique est chargé de l'exécution de la présente loi.
+Art. 14 Clause abrogatoire
+La loi sur le contrôle facultatif des montres, du 6 novembre 1886, est abrogée.
+Art. 15 Entrée en vigueur
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
 
@@ -54,28 +109,12 @@ Intitulé
 
 I 1 25
 
-L sur le contrôle facultatif des montres
+L relative au Laboratoire d’horlogerie et de microtechnique de Genève
+
+Modification : néant
 
 Date d'adoption
+18.12.2008
 
 Entrée en vigueur
-
-06.11.1886
-
-12.12.1886
-
-27.05.1891
-15.11.1958
-
-04.07.1891
-01.04.1959
-
-12.09.1959
-
-23.10.1959
-
-Modifications :
-1. n.t. : 7
-2. n.t. : 7 phr. 1
-Création du RSG
-3. n.t. : 4
+15.06.2009
