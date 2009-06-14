@@ -4,8 +4,8 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Convention du 1<sup>er</sup> mars 1954 relative à la procédure civile"
 lang: "fr"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20060620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20060620-fr-pdf-a.pdf"
+version: "2009-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20090615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20090615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,12 +19,12 @@ Approuvée par l’Assemblée fédérale le 5 mars 19572
 Instrument de ratification déposé par la Suisse le 6 mai 1957
 Entrée en vigueur pour la Suisse le 5 juillet 1957
 
-(Etat le 22 août 2006)
+(Etat le 31 juillet 2009)
 
 Les Etats signataires de la présente convention,
-Désirant apporter à la convention du 17 juillet 19053, relative à la procédure civile,
+désirant apporter à la convention du 17 juillet 19053, relative à la procédure civile,
 les améliorations suggérées par l’expérience;
-Ont résolu de conclure une nouvelle convention à cet effet et sont convenus des dispositions suivantes:
+ont résolu de conclure une nouvelle convention à cet effet et sont convenus des dispositions suivantes:
 
 I. Communication d’actes judiciaires et extrajudiciaires
 Art. 1
@@ -37,7 +37,8 @@ la pièce prouvant la signification ou indiquant le fait qui l’a empêchée.
 Toutes les difficultés qui s’élèveraient à l’occasion de la demande du consul seront
 réglées par la voie diplomatique.
 Chaque Etat contractant peut déclarer, par une communication adressée aux autres
-Etats contractants, qu’il entend que la demande de signification à faire sur son territoire, contenant les mentions indiquées au 1er alinéa, lui soit adressée par la voie diplomatique.
+Etats contractants, qu’il entend que la demande de signification à faire sur son territoire, contenant les mentions indiquées au 1er alinéa, lui soit adressée par la voie
+diplomatique.
 Les dispositions qui précèdent ne s’opposent pas à ce que deux Etats contractants
 s’entendent pour admettre la communication directe entre leurs autorités respectives.
 
@@ -57,18 +58,20 @@ Procédure civile
 
 Art. 2
 La signification se fera par les soins de l’autorité compétente selon les lois de l’Etat
-requis. Cette autorité, sauf les cas prévus dans l’article 3, pourra se borner à effectuer la signification par la remise de l’acte au destinataire qui l’accepte volontairement.
+requis. Cette autorité, sauf les cas prévus dans l’art. 3, pourra se borner à effectuer la
+signification par la remise de l’acte au destinataire qui l’accepte volontairement.
 Art. 3
 La demande sera accompagnée de l’acte à signifier en double exemplaire.
 Si l’acte à signifier est rédigé, soit dans la langue de l’autorité requise, soit dans la
 langue convenue entre les deux Etats intéressés, ou s’il est accompagné d’une traduction dans l’une de ces langues, l’autorité requise, au cas où le désir lui en serait
 exprimé dans la demande, fera signifier l’acte dans la forme prescrite par sa législation intérieure pour l’exécution de significations analogues, ou dans une forme spéciale, pourvu qu’elle ne soit pas contraire à cette législation. Si un pareil désir n’est
-pas exprimé, l’autorité requise cherchera d’abord à effectuer la remise dans les termes de l’article 2.
+pas exprimé, l’autorité requise cherchera d’abord à effectuer la remise dans les termes de l’art. 2.
 Sauf entente contraire, la traduction, prévue dans l’alinéa précédent, sera certifiée
 conforme par l’agent diplomatique ou consulaire de l’Etat requérant ou par un traducteur assermenté de l’Etat requis.
 Art. 4
-L’exécution de la signification prévue par les articles 1er , 2 et 3 ne pourra être refusée que si l’Etat, sur le territoire duquel elle devrait être faite, la juge de nature à
-porter atteinte à sa souveraineté ou à sa sécurité.
+L’exécution de la signification prévue par les art. 1, 2 et 3 ne pourra être refusée que
+si l’Etat, sur le territoire duquel elle devrait être faite, la juge de nature à porter
+atteinte à sa souveraineté ou à sa sécurité.
 Art. 5
 La preuve de la signification se fera au moyen, soit d’un récépissé daté et légalisé du
 destinataire, soit d’une attestation de l’autorité de l’Etat requis, constatant le fait, la
@@ -82,31 +85,30 @@ Les dispositions des articles qui précèdent ne s’opposent pas:
 
 1.
 
-A la faculté d’adresser directement par la voie de la poste des actes aux intéressés se trouvant à l’étranger;
+à la faculté d’adresser directement par la voie de la poste des actes aux intéressés se trouvant à l’étranger;
 
 2.
 
-A la faculté pour les intéressés de faire faire des significations directement
+à la faculté pour les intéressés de faire faire des significations directement
 par les soins des officiers ministériels ou des fonctionnaires compétents du
 pays de destination;
 
-Convention de 1954
-
 3.
+
+à la faculté pour chaque Etat de faire faire directement, par les soins de ses
+agents diplomatiques ou consulaires, les significations destinées aux personnes se trouvant à l’étranger.
+
+Convention de 1954
 
 0.274.12
 
-A la faculté pour chaque Etat de faire faire directement, par les soins de ses
-agents diplomatiques ou consulaires, les significations destinées aux personnes se trouvant à l’étranger.
-
 Dans chacun de ces cas, la faculté prévue n’existe que si des conventions intervenues entre les Etats intéressés l’admettent ou si, à défaut de convention, l’Etat sur le
 territoire duquel la signification doit être faite ne s’y oppose pas. Cet Etat ne pourra
-s’y opposer lorsque, dans le cas du 1er alinéa, numéro 3, l’acte doit être signifié sans
-contrainte à un ressortissant de l’Etat requérant.
+s’y opposer lorsque, dans le cas de l’al. 1, no 3, l’acte doit être signifié sans contrainte à un ressortissant de l’Etat requérant.
 Art. 7
 Les significations ne pourront donner lieu au remboursement de taxes ou de frais de
 quelque nature que ce soit.
-Toutefois, sauf entente contraire, l’Etat requis aura le droit d’exiger de l’Etat requérant le remboursement des frais occasionnés par l’intervention d’un officier ministériel ou par l’emploi d’une forme spéciale dans les cas de l’article 3.
+Toutefois, sauf entente contraire, l’Etat requis aura le droit d’exiger de l’Etat requérant le remboursement des frais occasionnés par l’intervention d’un officier ministériel ou par l’emploi d’une forme spéciale dans les cas de l’art. 3.
 
 II. Commissions rogatoires
 Art. 8
@@ -117,13 +119,20 @@ Art. 9
 Les commissions rogatoires seront transmises par le consul de l’Etat requérant à
 l’autorité qui sera désignée par l’Etat requis. Cette autorité enverra au consul la pièce
 constatant l’exécution de la commission rogatoire ou indiquant le fait qui en a empêché l’exécution.
-Toutes les difficultés qui s’élèveraient à l’occasion de cette transmission seront réglées par la voie diplomatique.
+Toutes les difficultés qui s’élèveraient à l’occasion de cette transmission seront
+réglées par la voie diplomatique.
 Chaque Etat contractant peut déclarer, par une communication adressée aux autres
 Etats contractants, qu’il entend que les commissions rogatoires à exécuter sur son
 territoire lui soient transmises par la voie diplomatique.
 Les dispositions qui précèdent ne s’opposent pas à ce que deux Etats contractants
 s’entendent pour admettre la transmission directe des commissions rogatoires entre
 leurs autorités respectives.
+Art. 10
+Sauf entente contraire, la commission rogatoire doit être rédigée, soit dans la langue
+de l’autorité requise, soit dans la langue convenue entre les deux Etats intéressés, ou
+bien elle doit être accompagnée d’une traduction faite dans une de ces langues et
+certifiée conforme par un agent diplomatique ou consulaire de l’Etat requérant ou
+par un traducteur assermenté de l’Etat requis.
 
 3
 
@@ -131,47 +140,49 @@ leurs autorités respectives.
 
 Procédure civile
 
-Art. 10
-Sauf entente contraire, la commission rogatoire doit être rédigée, soit dans la langue
-de l’autorité requise, soit dans la langue convenue entre les deux Etats intéressés, ou
-bien elle doit être accompagnée d’une traduction faite dans une de ces langues et
-certifiée conforme par un agent diplomatique ou consulaire de l’Etat requérant ou
-par un traducteur assermenté de l’Etat requis.
 Art. 11
 L’autorité judiciaire à laquelle la commission rogatoire est adressée sera obligée d’y
 satisfaire en usant des mêmes moyens de contrainte que pour l’exécution d’une
 commission des autorités de l’Etat requis ou d’une demande formée à cet effet par
-une partie intéressée. Ces moyens de contrainte ne sont pas nécessairement employés s’il s’agit de la comparution de parties en cause.
+une partie intéressée. Ces moyens de contrainte ne sont pas nécessairement
+employés s’il s’agit de la comparution de parties en cause.
 L’autorité requérante sera, si elle le demande, informée de la date et du lieu où il
 sera procédé à la mesure sollicitée, afin que la partie intéressée soit en état d’y
 assister.
 L’exécution de la commission rogatoire ne pourra être refusée que:
 1.
 
-Si l’authenticité du document n’est pas établie;
+si l’authenticité du document n’est pas établie;
 
 2.
 
-Si, dans l’Etat requis, l’exécution de la commission rogatoire ne rentre pas
+si, dans l’Etat requis, l’exécution de la commission rogatoire ne rentre pas
 dans les attributions du pouvoir judiciaire;
 
 3.
 
-Si l’Etat sur le territoire duquel l’exécution devrait avoir lieu la juge de nature à porter atteinte à sa souveraineté ou à sa sécurité.
+si l’Etat sur le territoire duquel l’exécution devrait avoir lieu la juge de
+nature à porter atteinte à sa souveraineté ou à sa sécurité.
 
 Art. 12
 En cas d’incompétence de l’autorité requise, la commission rogatoire sera transmise
 d’office à l’autorité judiciaire compétente du même Etat, suivant les règles établies
 par la législation de celui-ci.
 Art. 13
-Dans tous les cas où la commission rogatoire n’est pas exécutée par l’autorité requise, celle-ci en informera immédiatement l’autorité requérante, en indiquant, dans
-le cas de l’article 11, les raisons pour lesquelles l’exécution de la commission rogatoire a été refusée et, dans le cas de l’article 12, l’autorité à laquelle la commission
+Dans tous les cas où la commission rogatoire n’est pas exécutée par l’autorité
+requise, celle-ci en informera immédiatement l’autorité requérante, en indiquant,
+dans le cas de l’art. 11, les raisons pour lesquelles l’exécution de la commission
+rogatoire a été refusée et, dans le cas de l’art. 12, l’autorité à laquelle la commission
 est transmise.
 Art. 14
 L’autorité judiciaire qui procède à l’exécution d’une commission rogatoire appliquera les lois de son pays en ce qui concerne les formes à suivre.
 Toutefois, il sera déféré à la demande de l’autorité requérante, tendant à ce qu’il soit
 procédé suivant une forme spéciale, pourvu que cette forme ne soit pas contraire à la
 législation de l’Etat requis.
+Art. 15
+Les dispositions des articles qui précèdent n’excluent pas la faculté pour chaque Etat
+de faire exécuter directement par ses agents diplomatiques ou consulaires les commissions rogatoires si des conventions intervenues entre les Etats intéressés l’admettent ou si l’Etat sur le territoire duquel la commission rogatoire doit être exécutée
+ne s’y oppose pas.
 
 4
 
@@ -179,17 +190,13 @@ Convention de 1954
 
 0.274.12
 
-Art. 15
-Les dispositions des articles qui précèdent n’excluent pas la faculté pour chaque Etat
-de faire exécuter directement par ses agents diplomatiques ou consulaires les commissions rogatoires si des conventions intervenues entre les Etats intéressés l’admettent ou si l’Etat sur le territoire duquel la commission rogatoire doit être exécutée
-ne s’y oppose pas.
 Art. 16
 L’exécution des commissions rogatoires ne pourra donner lieu au remboursement de
 taxes ou de frais de quelque nature que ce soit.
 Toutefois, sauf entente contraire, l’Etat requis aura le droit d’exiger de l’Etat requérant le remboursement des indemnités payées aux témoins ou aux experts, ainsi que
 des frais occasionnés par l’intervention d’un officier ministériel, rendue nécessaire
 parce que les témoins n’ont pas comparu volontairement, ou des frais résultant de
-l’application éventuelle de l’article 14, 2e alinéa.
+l’application éventuelle de l’art. 14, al. 2.
 
 III. Caution «judicatum solvi»
 Art. 17
@@ -201,18 +208,10 @@ Les conventions par lesquelles des Etats contractants auraient stipulé pour leu
 Art. 18
 Les condamnations aux frais et dépens du procès, prononcées dans un des Etats
 contractants contre le demandeur ou l’intervenant dispensés de la caution, du dépôt
-ou du versement en vertu soit de l’article 17, 1er et 2e alinéas, soit de la loi de l’Etat
-où l’action est intentée, seront, sur une demande faite par la voie diplomatique, rendues gratuitement exécutoires par l’autorité compétente dans chacun des autres Etats
-contractants.
+ou du versement en vertu soit de l’art. 17, al. 1 et 2, soit de la loi de l’Etat où l’action
+est intentée, seront, sur une demande faite par la voie diplomatique, rendues gratuitement exécutoires par l’autorité compétente dans chacun des autres Etats contractants.
 La même règle s’applique aux décisions judiciaires par lesquelles le montant des
 frais du procès est fixé ultérieurement.
-
-5
-
-0.274.12
-
-Procédure civile
-
 Les dispositions qui précèdent ne s’opposent pas à ce que deux Etats contractants
 s’entendent pour permettre que la demande d’exequatur soit aussi faite directement
 par la partie intéressée.
@@ -220,40 +219,52 @@ Art. 19
 Les décisions relatives aux frais et dépens seront déclarées exécutoires sans entendre
 les parties, mais sauf recours ultérieur de la partie condamnée, conformément à la
 législation du pays où l’exécution est poursuivie.
+
+5
+
+0.274.12
+
+Procédure civile
+
 L’autorité, compétente pour statuer sur la demande d’exequatur, se bornera à examiner:
 1.
 
-Si, d’après la loi du pays où la condamnation a été prononcée, l’expédition
+si, d’après la loi du pays où la condamnation a été prononcée, l’expédition
 de la décision réunit les conditions nécessaires à son authenticité;
 
 2.
 
-Si, d’après la même loi, la décision est passée en force de chose jugée;
+si, d’après la même loi, la décision est passée en force de chose jugée;
 
 3.
 
-Si le dispositif de la décision est rédigé, soit dans la langue de l’autorité requise, soit dans la langue convenue entre les deux Etats intéressés, ou bien
+si le dispositif de la décision est rédigé, soit dans la langue de l’autorité
+requise, soit dans la langue convenue entre les deux Etats intéressés, ou bien
 s’il est accompagné d’une traduction, faite dans une de ces langues et, sauf
 entente contraire, certifiée conforme par un agent diplomatique ou consulaire
 de l’Etat requérant ou par un traducteur assermenté de l’Etat requis.
 
-Pour satisfaire aux conditions prescrites par le 2e alinéa, numéros 1 et 2, il suffira,
-soit d’une déclaration de l’autorité compétente de l’Etat requérant constatant que la
-décision est passée en force de chose jugée, soit de la présentation de pièces dûment
-légalisées de nature à établir que la décision est passée en force de chose jugée. La
-compétence de l’autorité ci-dessus mentionnée sera, sauf entente contraire4, certifiée
-par le plus haut fonctionnaire préposé à l’administration de la justice dans l’Etat requérant. La déclaration et le certificat dont il vient d’être parlé doivent être rédigés
-ou traduits conformément à la règle contenue dans le 2e alinéa, numéro 3.
+Pour satisfaire aux conditions prescrites par l’al. 2, nos 1 et 2, il suffira, soit d’une
+déclaration de l’autorité compétente de l’Etat requérant constatant que la décision est
+passée en force de chose jugée, soit de la présentation de pièces dûment légalisées
+de nature à établir que la décision est passée en force de chose jugée. La compétence de l’autorité ci-dessus mentionnée sera, sauf entente contraire4, certifiée par le
+plus haut fonctionnaire préposé à l’administration de la justice dans l’Etat requérant.
+La déclaration et le certificat dont il vient d’être parlé doivent être rédigés ou traduits
+conformément à la règle contenue dans l’al. 2, no 3.
 L’autorité compétente pour statuer sur la demande d’exequatur évaluera, pourvu
-que la partie le demande en même temps, le montant des frais d’attestation, de traduction et de légalisation visés au 2e alinéa, numéro 3. Ces frais seront considérés
-comme des frais et dépens du procès.
+que la partie le demande en même temps, le montant des frais d’attestation, de traduction et de légalisation visés à l’al. 2, no 3. Ces frais seront considérés comme des
+frais et dépens du procès.
 
 IV. Assistance judiciaire gratuite
 Art. 20
 En matière civile et commerciale, les ressortissants de chacun des Etats contractants
 seront admis dans tous les autres Etats contractants au bénéfice de l’assistance judiciaire gratuite, comme les nationaux eux-mêmes, en se conformant à la législation de
 l’Etat où l’assistance judiciaire gratuite est réclamée.
-
+Dans les Etats où existe l’assistance judiciaire en matière administrative, les dispositions édictées dans l’alinéa ci-dessus s’appliqueront également aux affaires portées devant les tribunaux compétents en cette matière.
+Art. 21
+Dans tous les cas, le certificat ou la déclaration d’indigence doit être délivré ou reçu
+par les autorités de la résidence habituelle de l’étranger, ou, à défaut de celles-ci, par
+les autorités de sa résidence actuelle. Dans le cas où ces dernières autorités n’appartiendraient pas à un Etat contractant et ne recevraient pas ou ne délivreraient pas des
 4
 
 6
@@ -265,12 +276,8 @@ Convention de 1954
 
 0.274.12
 
-Dans les Etats où existe l’assistance judiciaire en matière administrative, les dispositions édictées dans l’alinéa ci-dessus s’appliqueront également aux affaires portées devant les tribunaux compétents en cette matière.
-Art. 21
-Dans tous les cas, le certificat ou la déclaration d’indigence doit être délivré ou reçu
-par les autorités de la résidence habituelle de l’étranger, ou, à défaut de celles-ci, par
-les autorités de sa résidence actuelle. Dans le cas où ces dernières autorités n’appartiendraient pas à un Etat contractant et ne recevraient pas ou ne délivreraient pas des
-certificats ou des déclarations de cette nature, il suffira d’un certificat ou d’une déclaration, délivré ou reçu par un agent diplomatique ou consulaire du pays auquel
+certificats ou des déclarations de cette nature, il suffira d’un certificat ou d’une
+déclaration, délivré ou reçu par un agent diplomatique ou consulaire du pays auquel
 l’étranger appartient.
 Si le requérant ne réside pas dans le pays où la demande est formée, le certificat ou
 la déclaration d’indigence sera légalisé gratuitement par un agent diplomatique ou
@@ -285,23 +292,20 @@ Lorsque l’indigent se trouve dans un pays autre que celui dans lequel l’assi
 judiciaire gratuite doit être demandée, sa demande tendant à obtenir l’assistance
 judiciaire, accompagnée des certificats, déclarations d’indigence et, le cas échéant,
 d’autres pièces justificatives utiles à l’instruction de la demande, pourra être transmise, par le consul de son pays, à l’autorité compétente pour statuer sur ladite demande ou à l’autorité désignée par l’Etat où la demande doit être instruite.
-Les dispositions contenues dans l’article 9, 2e, 3e et 4e alinéas, et dans les articles
-10 et 12 ci-dessus concernant les commissions rogatoires, sont applicables à la
-transmission des requêtes en obtention de l’assistance judiciaire gratuite et de leurs
-annexes.
+Les dispositions contenues dans l’art. 9, al. 2, 3 et 4, et dans les art. 10 et 12 cidessus concernant les commissions rogatoires, sont applicables à la transmission
+des requêtes en obtention de l’assistance judiciaire gratuite et de leurs annexes.
 Art. 24
 Si le bénéfice de l’assistance judiciaire a été accordé à un ressortissant d’un des Etats
 contractants, les significations, quelle qu’en soit la forme, relatives à son procès, et
 qui seraient à faire dans un autre de ces Etats, ne donneront lieu à aucun remboursement de frais par l’Etat requérant à l’Etat requis.
+Il en sera de même des commissions rogatoires, exception faite des indemnités
+payées à des experts.
 
 7
 
 0.274.12
 
 Procédure civile
-
-Il en sera de même des commissions rogatoires, exception faite des indemnités
-payées à des experts.
 
 V. Délivrance gratuite d’extraits des actes de l’état civil
 Art. 25
@@ -328,8 +332,9 @@ copie certifiée conforme sera remise, par la voie diplomatique, à chacun des E
 signataires.
 Art. 28
 La présente convention entrera en vigueur le soixantième jour à partir du dépôt du
-quatrième instrument de ratification prévu par l’article 27, 2e alinéa.
-Pour chaque Etat signataire ratifiant postérieurement, la convention entrera en vigueur le soixantième jour à partir de la date du dépôt de son instrument de ratification.
+quatrième instrument de ratification prévu par l’art. 27, al. 2.
+Pour chaque Etat signataire ratifiant postérieurement, la convention entrera en
+vigueur le soixantième jour à partir de la date du dépôt de son instrument de ratification.
 
 8
 
@@ -354,17 +359,18 @@ Art. 31
 Tout Etat, non représenté à la septième session de la Conférence, est admis à adhérer à la présente convention, à moins qu’un Etat ou plusieurs Etats ayant ratifié la
 convention ne s’y opposent, dans un délai de six mois à dater de la communication
 faite par le gouvernement néerlandais, de cette adhésion. L’adhésion se fera de la
-manière prévue par l’article 27, 2e alinéa.
+manière prévue par l’art. 27, al. 2.
 Il est entendu que les adhésions ne pourront avoir lieu qu’après l’entrée en vigueur
-de la présente convention, en vertu de l’article 28, 1er alinéa.
+de la présente convention, en vertu de l’art. 28, al. 1.
 Art. 32
 Chaque Etat contractant, en signant ou ratifiant la présente convention ou en y
-adhérant, peut se réserver de limiter l’application de l’article 17 aux nationaux des
+adhérant, peut se réserver de limiter l’application de l’art. 17 aux nationaux des
 Etats contractants ayant leur résidence habituelle sur son territoire.
-L’Etat qui aura fait usage de la faculté prévue à l’alinéa précédent ne pourra prétendre à l’application de l’article 17 par les autres Etats contractants qu’au bénéfice de ses nationaux ayant leur résidence habituelle sur le territoire de l’Etat contractant devant les tribunaux duquel ils sont demandeurs ou intervenants.
+L’Etat qui aura fait usage de la faculté prévue à l’alinéa précédent ne pourra prétendre à l’application de l’art. 17 par les autres Etats contractants qu’au bénéfice
+de ses nationaux ayant leur résidence habituelle sur le territoire de l’Etat contractant devant les tribunaux duquel ils sont demandeurs ou intervenants.
 Art. 33
 La présente convention aura une durée de cinq ans à partir de la date indiquée dans
-l’article 28, 1er alinéa, de la présente convention.
+l’art. 28, al. 1, de la présente convention.
 
 5
 
@@ -377,9 +383,10 @@ RS 0.274.11
 Procédure civile
 
 Ce terme commencera à courir de cette date, même pour les Etats qui l’auront ratifiée ou y auront adhéré postérieurement.
-La convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation. La dénonciation devra, au moins six mois avant l’expiration du terme, être notifiée au Ministère des affaires étrangères des Pays-Bas, qui en donnera connaissance à tous les autres Etats contractants.
+La convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation. La dénonciation devra, au moins six mois avant l’expiration du terme, être
+notifiée au Ministère des affaires étrangères des Pays-Bas, qui en donnera connaissance à tous les autres Etats contractants.
 La dénonciation peut se limiter aux territoires ou à certains des territoires indiqués
-dans une notification faite conformément à l’article 30, 2e alinéa.
+dans une notification faite conformément à l’art. 30, al. 2.
 La dénonciation ne produira son effet qu’à l’égard de l’Etat qui l’aura notifiée. La
 convention restera en vigueur pour les autres Etats contractants.
 En foi de quoi, les soussignés, dûment autorisés par leurs Gouvernements respectifs,
@@ -395,7 +402,7 @@ remise, par la voie diplomatique, à chacun des Etats représentés à la septi�
 
 Convention de 1954
 
-Champ d’application le 20 juin 20066
+Champ d’application le 31 juillet 20096
 Etats parties
 
 Ratification
@@ -428,6 +435,7 @@ Polynésie française
 Réunion
 Saint-Pierre-et-Miquelon
 Hongrie
+Islande*
 Israël
 Italie
 Japon
@@ -439,8 +447,8 @@ Luxembourg
 Macédoine
 Maroc
 Moldova
+Monténégro
 Norvège
-Ouzbékistan
 
 2 novembre
 23 septembre
@@ -491,6 +499,7 @@ Ouzbékistan
 28 décembre
 23 juillet
 21 décembre
+10 novembre
 21 juin
 11 février
 28 mai
@@ -502,8 +511,8 @@ Ouzbékistan
 20 mars
 17 juillet
 4 février
+1er mars
 21 mai
-5 mars
 
 1999
 2000 A
@@ -522,6 +531,7 @@ Ouzbékistan
 1960
 1960
 1965 A
+2008 A
 1968 A
 1957
 1970
@@ -533,8 +543,8 @@ Ouzbékistan
 1996 S
 1972 A
 1993 A
+2007 S
 1958
-1996 A
 
 20 décembre
 1er mars
@@ -553,6 +563,7 @@ Ouzbékistan
 17 juillet
 25 février
 18 février
+31 juillet
 19 août
 12 avril
 26 juillet
@@ -564,8 +575,8 @@ Ouzbékistan
 17 septembre
 14 septembre
 3 novembre
+3 juin
 20 juillet
-2 décembre
 
 1999
 2001
@@ -584,6 +595,7 @@ Ouzbékistan
 1961
 1961
 1966
+2009
 1968
 1957
 1970
@@ -595,15 +607,15 @@ Ouzbékistan
 1991
 1972
 1993
+2006
 1958
-1996
 
 6
 
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 11
 
@@ -618,13 +630,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pays-Bas*
+Ouzbékistan
+Pays-Bas
 Antilles néerlandaises
 Aruba
 Pologne*
 Portugal*
 Territoires portugais
 d’Outre-mer
+République tchèque
 Roumanie*
 Russie*
 Serbie
@@ -633,28 +647,31 @@ Slovénie
 Suède
 Suisse
 Suriname
-République tchèque
 Turquie*
 Ukraine*
 
+5 mars
 28 avril
 8 septembre
 29 janvier
 12 janvier
 3 juillet
 
+1996 A
 1959
 1967
 1986
 1963 A
 1967
 
+2 décembre
 27 juin
 2 avril
 1er janvier
 13 mars
 31 août
 
+1996
 1959
 1968
 1986
@@ -662,6 +679,7 @@ Ukraine*
 1967
 
 25 septembre
+28 janvier
 1er décembre
 28 mai
 26 avril
@@ -670,11 +688,11 @@ Ukraine*
 21 décembre
 6 mai
 10 juillet
-28 janvier
 13 mai
 10 juin
 
 1967 D
+1993 S
 1971 A
 1967 A
 2001 S
@@ -683,11 +701,11 @@ Ukraine*
 1957
 1957
 1977 A
-1993 S
 1973 A
 1999 S
 
 23 avril
+1er janvier
 29 janvier
 26 juillet
 27 avril
@@ -696,11 +714,11 @@ Ukraine*
 19 février
 5 juillet
 7 septembre
-1er janvier
 11 juillet
 24 août
 
 1968
+1993
 1972
 1967
 1992
@@ -709,7 +727,6 @@ Ukraine*
 1958
 1957
 1977
-1993
 1973
 1991
 
