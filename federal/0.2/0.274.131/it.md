@@ -4,14 +4,13 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale"
 lang: "it"
-version: "2006-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20060418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20060418-it-pdf-a.pdf"
+version: "2009-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20090615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20090615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.274.131
+Traduzione1
 
 Convenzione
 relativa alla notificazione e alla comunicazione
@@ -22,7 +21,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 6 giugno 2006)
+(Stato 1° luglio 2009)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando creare i mezzi idonei affinché gli atti giudiziari e extragiudiziari che
@@ -44,7 +43,6 @@ Art. 2
 Ciascuno Stato contraente designa una Autorità centrale che assume, in conformità
 agli articoli da 3 a 6, l’onere di ricevere le richieste di notificazione o di comunicazione provenienti da un altro Stato contraente e di darvi seguito.
 L’Autorità centrale è organizzata secondo le modalità previste dallo Stato richiesto.
-
 RU 1994 2809, 1995 934; FF 1993 III 1005
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -459,7 +457,7 @@ all’Aja il 15 novembre 1965
 Convention relative à la signification et à la notification à l’étranger des actes
 judiciaires et extrajudiciaires en matière civile ou commerciale,
 signée à La Haye, le 15 novembre 1965
-Indennità e indirizzo
+Identità e indirizzo
 del richiedente
 
 Indirizzo dell’autorità destinataria
@@ -686,7 +684,7 @@ Rayer les mentions inutiles.
 
 Procedura civile
 
-Campo d'applicazione il 18 aprile 200613
+Campo d'applicazione il 1° luglio 200913
 Stati partecipanti
 
 Ratifica
@@ -694,20 +692,26 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Albania
 Antigua e Barbuda*
 Argentina*
 Bahamas*
-Barbados
+Barbados*
 Belarus*
 Belgio*
+Bosnia e Erzegovina
 Botswana*
 Bulgaria*
 Canada*
+Ceca, Repubblica*
 Cina*
 Hong Kong* a
 Macao* b
 Cipro*
 Corea (Sud)*
+Croazia*
 Danimarca*
 Egitto*
 Estonia*
@@ -716,95 +720,79 @@ Francia*
 Germania*
 Giappone*
 Grecia*
+India*
 Irlanda*
+Islanda*
 Israele*
 Italia*
 Kuwait*
 Lettonia*
 Lituania*
 Lussemburgo*
-Malawi
-Messico*
-Norvegia*
-Paesi Bassi*
-Aruba*
 
+1° novembre 2006 A
 17 maggio
-2 febbraio
-17 giugno
-27 settembre
-6 giugno
-19 novembre
-28 agosto
-23 novembre
-10 aprile
-6 maggio
-16 giugno
-10 dicembre
-15 maggio
-13 gennaio
-2 agosto
-12 dicembre
-2 febbraio
-11 settembre
-3 luglio
-27 aprile
-28 maggio
-20 luglio
-5 aprile
-14 agosto
-25 novembre
-8 maggio
-28 marzo
-2 agosto
-9 luglio
-25 novembre
-30 maggio
-2 agosto
-3 novembre
-28 maggio
-
-13
-
-16
-
-Entrata in vigore
-
 1985 S
+2 febbraio
 2001 A
+17 giugno
 1997 A
-1969 A
+27 settembre 1969 A
+6 giugno
 1997 A
-1970
+19 novembre 1970
+16 giugno
+2008 A
+28 agosto
 1969 A
-1999 A
+23 novembre 1999 A
+10 aprile
 1989 A
+28 gennaio
+1993 S
+6 maggio
 1991 A
+16 giugno
 1997
-1999
+10 dicembre 1999
+15 maggio
 1983 A
+13 gennaio
 2000 A
+28 febbraio
+2006 A
+2 agosto
 1969
-1968
+12 dicembre 1968
+2 febbraio
 1996 A
-1969
+11 settembre 1969
+3 luglio
 1972
+27 aprile
 1979
+28 maggio
 1970
+20 luglio
 1983
+23 novembre 2006 A
+5 aprile
 1994
+10 novembre 2008 A
+14 agosto
 1972
-1981
+25 novembre 1981
+8 maggio
 2002 A
+28 marzo
 1995 A
+2 agosto
 2000 A
+9 luglio
 1975
-1972 A
-2000 A
-1969
-1975
-1986
 
+1° luglio
+2007
 1° novembre 1981
 1° dicembre 2001
 1° febbraio 1998
@@ -813,11 +801,13 @@ Entrata in vigore
 1° febbraio 1998
 18 gennaio
 1971
+1° febbraio 2009
 1° settembre 1969
 1° agosto
 2000
 1° maggio
 1989
+1° gennaio 1993
 1° gennaio 1992
 1° luglio
 1997
@@ -826,6 +816,7 @@ Entrata in vigore
 1983
 1° agosto
 2000
+1° novembre 2006
 1° ottobre
 1969
 10 febbraio
@@ -839,8 +830,12 @@ Entrata in vigore
 27 luglio
 1970
 18 settembre 1983
+1° agosto
+2007
 4 giugno
 1994
+1° luglio
+2009
 13 ottobre
 1972
 24 gennaio
@@ -850,18 +845,13 @@ Entrata in vigore
 1° giugno
 2001
 7 settembre 1975
-1° dicembre 1972
-1° giugno
-2000
-1° ottobre
-1969
-2 gennaio
-1976
-27 luglio
-1986
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+13
+
+16
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 Notificazione e comunicazione all'estero degli atti giudiziari
 e extragiudiziari in materia civile o commerciale
@@ -877,6 +867,12 @@ successione (S)
 
 Entrata in vigore
 
+Malawi
+Messico*
+Monaco*
+Norvegia*
+Paesi Bassi*
+Aruba*
 Pakistan*
 Polonia*
 Portogallo*
@@ -884,6 +880,8 @@ Regno Unito*
 Anguilla
 Bermuda
 Gibilterra
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 Guernesey
 Isola di Man
 Isole Caimane
@@ -894,12 +892,9 @@ Jersey
 Montserrat
 San Vincenzo
 Sant'Elena
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Repubblica Ceca*
 Romania*
 Russia*
-Saint Vincent e Grenadine
+Saint Vincent e Grenadine*
 San Marino*
 Seicelle*
 Slovacchia*
@@ -907,12 +902,18 @@ Slovenia*
 Spagna* **
 Sri Lanka*
 Stati Uniti*
-Commonwealth delle Isole Marianne Settentrionali
+Commonwealth delle Isole
+Marianne Settentrionali
 Svezia*
 Svizzera*
 Turchia*
-Ucraina*
 
+25 novembre
+30 maggio
+1° marzo
+2 agosto
+3 novembre
+28 maggio
 6 luglio
 13 febbraio
 27 dicembre
@@ -920,17 +921,13 @@ Ucraina*
 30 luglio
 20 maggio
 20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
 
+1972 A
+2000 A
+2007 A
+1969
+1975
+1986
 1989 A
 1996 A
 1973
@@ -938,37 +935,41 @@ Ucraina*
 1982
 1970
 1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
 
+1° dicembre 1972
+1° giugno
+2000
+1° novembre 2007
+1° ottobre
+1969
+2 gennaio
+1976
+27 luglio
+1986
 1° agosto
-1° settembre
+1989
+1° settembre 1996
 25 febbraio
+1974
 10 febbraio
-28 settembre
+1969
+28 settembre 1982
 19 luglio
+1970
 19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
-19 luglio
+1970
 
 20 maggio
-28 gennaio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
+20 maggio
 21 agosto
 1° maggio
 6 gennaio
@@ -981,7 +982,16 @@ Ucraina*
 24 agosto
 
 1970
-1993 S
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
 2003 A
 2001 A
 2005 S
@@ -995,7 +1005,26 @@ Ucraina*
 
 19 luglio
 1970
-1° gennaio 1993
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
+19 luglio
+1970
 1° aprile
 2004
 1° dicembre 2001
@@ -1018,43 +1047,21 @@ Ucraina*
 2 agosto
 2 novembre
 28 febbraio
-1° febbraio
 
 1994
 1969
 1994
 1972
-2001 A
 
 30 maggio
 1° ottobre
 1° gennaio
 28 aprile
-1° dicembre
-
-1989
-1996
-1974
-1969
-1982
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
-1970
 
 1994
 1969
 1995
 1972
-2001
 
 17
 
@@ -1069,9 +1076,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina*
 Ungheria*
 Venezuela*
 
+1° febbraio
 13 luglio
 29 ottobre
 
@@ -1084,31 +1093,34 @@ b
 
 Entrata in vigore
 
+2001 A
 2004 A
 1993 A
 
+1° dicembre 2001
 1° aprile
-1° luglio
-
 2005
+1° luglio
 1994
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francese e inglese si possono consultare sul Sito Internet della
-Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, , eccetto quelle della Svizzera, non sono pubblicate
+nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet della
+Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una
-dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997, Hong
-Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
+dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997,
+Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
 popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dice. 1984,
 gli accordi che erano applicabili a Hong Kong prima della sua retrocessione alla
 Repubblica popolare di Cina rimangono applicabili alla RAS.
-Dall’11 feb. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In base alla
-dichiarazione cinese del 13 apr. 1987 la Conv. è applicabile dal 20 dic. 1999 alla RAS
-Macao.
+Dall’11 feb. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In base
+alla dichiarazione cinese del 13 apr. 1987 la Conv. è applicabile dal 20 dic. 1999 alla
+RAS Macao.
 
 Riserve e dichiarazioni
 Svizzera14
@@ -1122,10 +1134,7 @@ derogare in particolare agli articoli 1 e 15 comma 1 lettera b) della Convenzion
 cantonali elencate qui appresso in quanto autorità centrali ai sensi degli articoli 2 e
 18. Le richieste di notifica o comunicazione di atti potranno essere parimenti inviate
 al Dipartimento federale di giustizia e polizia a Berna che le trasmetterà alle competenti autorità centrali.
-Articolo 5 comma 3
-3. La Svizzera dichiara che qualora il destinatario non accetti volontariamente la
-consegna dell’atto, quest’ultimo potrà essergli notificato o comunicato formalmente
-in conformità dell’articolo 5 comma 1 se redatto nella lingua dell’autorità richiesta,
+
 14
 
 18
@@ -1137,6 +1146,10 @@ e extragiudiziari in materia civile o commerciale
 
 0.274.131
 
+Articolo 5 comma 3
+3. La Svizzera dichiara che qualora il destinatario non accetti volontariamente la
+consegna dell’atto, quest’ultimo potrà essergli notificato o comunicato formalmente
+in conformità dell’articolo 5 comma 1 se redatto nella lingua dell’autorità richiesta,
 vale a dire nelle lingue tedesca, francese o italiana, o corredato di una traduzione in
 una di queste lingue secondo la regione di Svizzera nella quale l’atto deve essere
 notificato o comunicato (cfr. elenco delle autorità svizzere qui appresso).
@@ -1152,15 +1165,16 @@ all’uso, sul proprio territorio, delle vie di trasmissione previste negli arti
 centrali cantonali come autorità competenti a ricevere gli atti trasmessi per via consolare ai sensi dell’articolo 9 della Convenzione.
 Elenco delle autorità svizzere15
 a) Autorità centrali cantonali
-Un elenco delle autorità centrali cantonali corredato degli indirizzi completi è disponibile su Internet al seguente indirizzo:
-http:/www.rhf.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
+essere consultata all’indirizzo seguente:
+http://www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
 b) Autorità federali
 Dipartimento federale di giustizia e polizia, Ufficio federale di giustizia, 3003 Berna.
 
 15
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 19
 
