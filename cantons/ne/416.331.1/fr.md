@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.1"
 title: "Règlement d'études et d'examens du baccalauréat universitaire en sciences économiques"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/63212/fr"
+version: "2009-06-15"
+source: "https://www.lexfind.ch/tolv/63213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12038"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mai
 Règlement
 d'études et d'examens du baccalauréat universitaire en
 sciences économiques
+§
+
+Etat au
+15 juin 2009
 
 Le Conseil de faculté de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -36,12 +40,14 @@ d’acquisition du titre de baccalauréat universitaire en sciences économiques
 
 Il détermine en outre les étudiants concernés par un changement de régime
 (chapitre 7).
+
 3
 
 La faculté peut, dans le cadre de l'article 17, alinéa 5, de la loi sur l'Université,
 du 5 novembre 2002, convenir avec une ou d'autres facultés (suisses ou
 étrangères) de plans d'études aboutissant à la délivrance de titres communs
 ou coordonnés.
+
 4
 
 Dans le cadre du baccalauréat universitaire en sciences économiques, la
@@ -64,13 +70,10 @@ novembre 2002.
 Sont réservées, dans la mesure où elles dérogent au présent règlement, les
 conventions de mobilité qui régissent le statut des étudiants d'autres
 universités ou établissements d'enseignement supérieur.
-Objectifs de la
-filière d’études
 
-Art. 3 La filière menant au baccalauréat universitaire en sciences
-économiques doit permettre à toute personne candidate d'acquérir une solide
-formation de base en sciences économiques.
-FO 2008 No 42
+o
+
+FO 2008 N 42
 1)
 RSN 416.10
 2)
@@ -79,6 +82,13 @@ RSN 416.182
 1
 
 416.331.1
+Objectifs de la
+filière d’études
+
+Art. 3 La filière menant au baccalauréat universitaire en sciences
+économiques doit permettre à toute personne candidate d'acquérir une solide
+formation de base en sciences économiques.
+
 Conditions
 d'admission
 
@@ -107,6 +117,7 @@ réussite du mode d'évaluation.
 Les prestations d’études acquises et les crédits ECTS y relatifs ne peuvent
 être comptabilisés qu'une seule fois dans le cadre des filières de bachelor et
 de master d’une même discipline (branche).
+
 Langues de
 l'enseignement
 
@@ -137,11 +148,13 @@ doivent être obtenus dans un délai maximum de 10 semestres, à compter du
 début des études dans la filière menant au baccalauréat universitaire en
 sciences économiques. Sur requête motivée et pour de justes motifs, le
 décanat peut prolonger ce délai.
+
 3
 
 Lorsqu'il existe de justes motifs, le décanat peut autoriser des études à temps
 partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et l'étudiant concerné.
+
 Plan d'études
 
 Art. 8 1Le Conseil de faculté adopte un plan d'études et le soumet à
@@ -150,6 +163,7 @@ l'approbation du rectorat.
 
 Le plan d’études de la filière menant au baccalauréat universitaire en sciences
 économiques est composé de modules.
+
 3
 
 Le plan d'études précise les conditions générales d'obtention du baccalauréat
@@ -157,13 +171,13 @@ universitaire en sciences économiques, notamment en déterminant:
 a) la composition des modules et le nombre de crédits ECTS par module;
 b) les enseignements pour chacun des semestres, avec leur dotation en
 heures d'enseignement et en crédits ECTS;
-c) les modalités des examens ou des modes alternatifs d'évaluation des
-connaissances et des compétences, ainsi que les conditions de validation
-des crédits ECTS.
 
 2
 
 416.331.1
+c) les modalités des examens ou des modes alternatifs d'évaluation des
+connaissances et des compétences, ainsi que les conditions de validation
+des crédits ECTS.
 Conditions
 générales
 d'obtention du
@@ -219,22 +233,22 @@ Les crédits ECTS relatifs aux 1er et 2e semestres doivent être acquis dans un
 délai de 4 semestres, à compter du début des études dans la filière menant au
 baccalauréat universitaire en sciences économiques. Sur requête motivée et
 pour de justes motifs, le décanat peut prolonger ce délai.
+
 3
 
 Tous les autres crédits doivent être acquis dans le délai prévu à l’article 7,
 alinéa 2.
-Elimination
-
-Art. 12 1Est éliminé des études menant au baccalauréat universitaire en
-sciences économiques, l’étudiant qui:
-a) échoue trois fois à l’évaluation du même enseignement obligatoire,
-conformément à l’article 16, alinéa 2;
-b) échoue trois fois au même module obligatoire, conformément à l’article 16,
-alinéa 6;
 
 3
 
 416.331.1
+Elimination
+
+Art. 123) 1Est éliminé des études menant au baccalauréat universitaire en
+sciences économiques, l’étudiant qui:
+a) échoue trois fois à l’évaluation du même enseignement obligatoire,
+conformément à l’article 16, alinéa 2;
+b) Abrogée;
 c) n’obtient pas tous les crédits des 1er et 2e semestres dans le délai prévu à
 l’article 11, alinéa 2;
 d) n’obtient pas tous les crédits du baccalauréat universitaire en sciences
@@ -265,6 +279,7 @@ correspondant lui est conféré.
 
 En plus du titre de baccalauréat universitaire en sciences économiques,
 l'étudiant reçoit un supplément au diplôme.
+
 3
 
 La cérémonie de remise des diplômes a lieu une fois par année.
@@ -286,42 +301,52 @@ ensemble, faire l’objet d’une seule évaluation.
 L'évaluation peut également prendre la forme d’un contrôle continu des
 connaissances; elle peut aussi porter sur des projets de recherche ou de
 mémoires rédigés par l’étudiant (modes alternatifs d'évaluation).
+
 3
 
 Toute évaluation est sanctionnée par une note, conformément à l’article 16.
 
+3)
+
+4
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 26)
+
+416.331.1
 Notes et
 conditions de
 réussite
 
-Art. 16 1Chaque évaluation est appréciée par une note dont l'échelle va de 1
+Art. 164) 1Chaque évaluation est appréciée par une note dont l'échelle va de 1
 à 6, 6 étant la meilleure note et 1 la plus mauvaise. Une note inférieure à 4
 représente une prestation insuffisante. Seule la fraction 0,5 est admise.
 2
 
-Toute évaluation dont la note est inférieure à 3 entraîne un échec et doit être
-répétée, si l'enseignement est obligatoire.
+Toute évaluation dont la note est inférieure à 4 entraîne un échec et doit être
+répétée, si l’enseignement est obligatoire. Elle peut faire l’objet d’une
+compensation au sens de l’alinéa suivant.
+
 3
 
 Au sein d’un même module déterminé par le plan d’études, toute note
 inférieure à 4, mais supérieure ou égale à 3, peut être compensée.
+
 4
 
 Lorsqu’une évaluation est répétée, la dernière note obtenue est prise en
 compte.
 
-4
-
-416.331.1
 5
 
 Toute évaluation dont la note est égale ou supérieure à 4 est considérée
 comme acquise et ne peut être répétée.
+
 6
 
 L'étudiant doit obtenir la moyenne de 4 au moins à chaque module déterminé
 par le plan d’études, sous peine d’échec. La compensation entre modules n’est
 pas possible.
+
 Acquisition et
 comptabilisation
 des crédits ECTS
@@ -337,6 +362,7 @@ prestations d'études correspondantes.
 
 La répétition d’une évaluation ne donne pas droit à des crédits ECTS
 supplémentaires.
+
 Procès-verbal de
 baccalauréat
 universitaire en
@@ -362,6 +388,7 @@ centième.
 
 Les éventuelles équivalences accordées le sont avec leur note et comptent
 dans le calcul de la moyenne du baccalauréat universitaire (voir alinéa 1).
+
 3
 
 Les crédits supplémentaires acquis, non requis pour l’obtention du
@@ -375,29 +402,29 @@ cas de mobilité
 Art. 20 1Tout projet de mobilité, qu’il soit interne ou externe, fait l’objet d’un
 contrat d’études signé par les parties concernées, à savoir l’étudiant, la faculté
 et l’établissement d’accueil.
+4)
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 26)
+
+5
+
+416.331.1
 2
 
 La faculté accorde à l’étudiant concerné l’équivalence des prestations prévues
 dans le contrat d’études, pour autant que l’étudiant ait rempli les conditions de
 réussite de l’université d’accueil.
-Equivalences dans Art. 21
+
+Equivalences dans Art. 21 1Le décanat décide des équivalences à accorder pour des prestations
 les autres cas
-
-1
-
-Le décanat décide des équivalences à accorder pour des prestations
 d'études déjà effectuées auprès d'une institution d'enseignement supérieur
+
 suisse ou étrangère, en s'inspirant, dans la mesure du possible, des principes
 applicables en cas de mobilité.
-
 2
 
 La demande d’équivalence doit être faite au moment de l'inscription dans la
 filière d'études. Elle doit contenir les éléments suivants:
-
-5
-
-416.331.1
 a) les prestations d'études (cours, séminaires, travaux écrits) effectuées dans
 l'université d'origine pour lesquelles une équivalence est demandée avec,
 s'il y a lieu, un descriptif des prestations;
@@ -432,11 +459,13 @@ Le décanat peut organiser des sessions extraordinaires.
 En début d'année universitaire, le décanat annonce les dates des sessions
 ordinaires et extraordinaires d'examens, ainsi que les délais d'inscription et de
 retrait.
+
 4
 
 Une session de rattrapage est organisée avant le semestre d’automne pour
 les étudiants ayant échoué, ayant été absents pour de justes motifs aux
 sessions ordinaires ou s'étant retirés conformément à l'article 24.
+
 Inscription aux
 évaluations
 
@@ -450,6 +479,10 @@ s'est pas inscrit aux évaluations dans les délais est réputé avoir échoué 
 Pour sa première tentative, l’étudiant doit s’inscrire à l’évaluation
 correspondant au semestre pour lequel il est inscrit au cours. Pour les
 deuxième et troisième tentatives, l’étudiant doit s’inscrire soit à l’évaluation de
+
+6
+
+416.331.1
 la session de rattrapage suivante, soit à l'évaluation correspondant au
 semestre durant lequel le cours est à nouveau dispensé.
 Retrait de la
@@ -466,12 +499,8 @@ L’inscription est alors caduque pour tous les examens de la session.
 Retrait avant le
 premier examen
 
-6
-
 Art. 25 1Passé le délai fixé à l'article 24, la personne candidate ne peut se
 retirer que pour justes motifs (par exemple maladie, accident, décès d'un
-
-416.331.1
 proche), moyennant une requête écrite adressée sans délai au décanat,
 accompagnée des justificatifs nécessaires.
 2
@@ -487,6 +516,7 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
+
 Retrait en cours de Art. 26
 session
 
@@ -495,13 +525,13 @@ session
 Lorsque la personne candidate se retire après avoir déjà passé un ou
 plusieurs examens, les notes obtenues pour chaque examen passé sont
 maintenues, que le retrait soit admis ou non.
-
 2
 
 Lorsque le retrait n'est pas admis ou que la personne concernée ne se
 présente pas, sans motif impérieux, à un ou plusieurs examens, elle est
 réputée avoir échoué aux examens auxquels elle ne s'est pas présentée. Cela
 ne l'empêche pas de se présenter aux examens ultérieurs de la session.
+
 3
 
 Lorsque l'absence ou le retrait est admis, l'inscription est réputée caduque
@@ -512,22 +542,31 @@ session.
 
 L'alinéa 1 de l'article 25 est applicable par analogie à l'admission du retrait ou
 de l'absence.
+
 Fraude
 
-Art. 27 1En cas de fraude à un examen, l’étudiant est réputé avoir échoué à
+Art. 275) 1En cas de fraude à un examen, l’étudiant est réputé avoir échoué à
 tous les examens de la session auxquels il est inscrit, y compris les examens
 auxquels il s'est déjà présenté, quel que soit le résultat.
 2
 
 En cas de fraude à un mode alternatif d’évaluation, l’étudiant est réputé avoir
 échoué à celui-ci.
+
 3
 
-Le plagiat est considéré comme un cas de fraude et doit être signalé au
-rectorat. Des sanctions supplémentaires allant jusqu’à l’exclusion peuvent être
-proposées par la faculté et décidées par le rectorat (cf. art. 12 du règlement
-général de l'Université (RGU), du 1er août 20083)).
+En cas de fraude, une procédure disciplinaire est réservée. Des sanctions
+allant jusqu’à l’exclusion peuvent être proposées par la Faculté et décidées par
+le rectorat. Le plagiat est considéré comme un cas de fraude et doit être
+signalé au rectorat.
 
+5)
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 26)
+
+7
+
+416.331.1
 Section 2: Déroulement des examens, procédure d’évaluation spéciale
 et communication des résultats
 Examens oraux
@@ -538,23 +577,18 @@ d’études et elle ne peut être inférieure à quinze minutes.
 
 L’examen se passe dans la langue dans laquelle l’enseignement a été
 dispensé (art. 6, al. 2). Si l’étudiant le demande, il peut s’exprimer en français.
+
 3
 
 Les examens se déroulent devant un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le décanat désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
+
 4
 
 Les autres membres du jury sont désignés par le décanat.
 
-3)
-
-RSN 416.101
-
-7
-
-416.331.1
 Examens écrits
 
 Art. 29
@@ -567,6 +601,7 @@ Les examens écrits durent deux heures.
 
 L’examen se passe dans la langue dans laquelle l’enseignement a été
 dispensé (art. 6, al. 2). Si l’étudiant le demande, il peut s’exprimer en français.
+
 3
 
 Les examens se déroulent sous la surveillance d'un membre du corps
@@ -577,6 +612,7 @@ L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le décanat désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
+
 Procédure
 d'évaluation
 spéciale
@@ -588,6 +624,7 @@ personnes qui se trouvent en situation éliminatoire.
 
 Le décanat convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
+
 3
 
 Avec l'accord du jury de l'examen concerné, le décanat peut corriger le
@@ -596,6 +633,7 @@ résultat en faveur de l’étudiant.
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
 leur propre chef les notes décernées.
+
 Communication
 des résultats,
 procès-verbal
@@ -607,12 +645,16 @@ la session.
 
 Chaque étudiant reçoit la communication de ses résultats par voie
 électronique.
+
 3
 
 Les décisions d'échec définitif sont communiquées sous forme de procèsverbal d'examens, au sens de l'article 32, alinéa 2. Sur demande de l'étudiant,
 les autres résultats peuvent aussi faire l'objet d'un procès-verbal d'examens au
 sens de l'article 32, alinéa 2.
 
+8
+
+416.331.1
 CHAPITRE 6
 Procédure et voies de recours
 Décision, droit
@@ -629,20 +671,13 @@ Les procès-verbaux d'examens valent décision dans tous les cas.
 3
 
 Au surplus, les règles de procédure de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794), sont applicables.
+administratives (LPJA), du 27 juin 19796), sont applicables.
 Voies de recours
 
 Art. 33 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours auprès du rectorat, conformément à l'article 80 de la
 loi sur l'Université, du 5 novembre 2002.
 
-4)
-
-8
-
-RSN 152.130
-
-416.331.1
 CHAPITRE 7
 Dispositions transitoires
 Dispositions
@@ -658,6 +693,7 @@ baccalauréat universitaire en sciences économiques.
 Les étudiants ayant commencé leurs études avant octobre 2002 restent
 soumis au règlement des examens du 1er juillet 1999, en vue de l’obtention
 d’une licence en sciences économiques.
+
 3
 
 Une commission désignée par le Conseil de faculté statue sur les cas qui
@@ -671,7 +707,7 @@ Dispositions finales
 Abrogation
 
 Art. 35 Le règlement d'études et d'examens du baccalauréat universitaire en
-sciences économiques, du 22 juin 20045), est abrogé.
+sciences économiques, du 22 juin 20047), est abrogé.
 
 Entrée en vigueur
 
@@ -679,8 +715,10 @@ Art. 36 Le présent règlement entre en vigueur le 1er août 2008.
 
 Règlement ratifié par le rectorat le 7 juillet 2008.
 
-5)
+6)
+7)
 
+RSN 152.130
 FO 2004 N° 72
 
 9
