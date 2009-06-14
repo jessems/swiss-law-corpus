@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang)"
 lang: "de"
-version: "2006-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20060418/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20060418-de-pdf-a.pdf"
+version: "2009-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20090615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20090615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 6. Juni 2006)
+(Stand am 1. Juli 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, durch geeignete Massnahmen sicherzustellen, dass gerichtliche und
@@ -466,7 +466,8 @@ Die ersuchende Stelle beehrt sich, der Bestimmungsbehörde – in zwei Exemplare
 die unten angegebenen Schriftstücke mit der Bitte zu übersenden, davon nach Artikel 5 des Übereinkommens ein Exemplar unverzüglich dem Empfänger zustellen zu
 lassen, nämlich
 Le requérant soussigné a l’honneur de faire parvenir – en double exemplaire – à
-l’autorité destinataire les documents ci-dessous énumérés, en la priant, conformément à l’art. 5 de la Convention précitée, d’en faire remettre sans retard un exemplaire au destinataire, à savoir:
+l’autorité destinataire les documents ci-dessous énumérés, en la priant, conformément à l’art. 5 de la Convention précitée, d’en faire remettre sans retard un
+exemplaire au destinataire, à savoir:
 (Name und Adresse)
 (identité et adresse)
 
@@ -682,7 +683,7 @@ Rayer les mentions inutiles
 
 Zivilrechtspflege
 
-Geltungsbereich am 18. April 200611
+Geltungsbereich am 1. Juli 200911
 Vertragsstaaten
 
 Ratifikation
@@ -690,12 +691,14 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Ägypten*
+Albanien
 Antigua und Barbuda*
 Argentinien*
 Bahamas*
 Barbados
 Belarus*
 Belgien*
+Bosnien und Herzegowina
 Botsuana*
 Bulgarien*
 China*
@@ -707,35 +710,34 @@ Estland*
 Finnland*
 Frankreich*
 Griechenland*
+Indien*
 Irland*
+Island*
 Israel*
 Italien*
 Japan*
 Kanada*
 Korea (Süd-)*
+Kroatien*
 Kuwait*
 Lettland*
 Litauen*
 Luxemburg*
 Malawi*
 Mexiko*
+Monaco*
 Niederlande*
 Aruba*
-Norwegen*
-Pakistan*
-Polen*
-Portugal*
-Rumänien*
-Russland*
-San Marino*
 
 12. Dezember
+1. November
 17. Mai
 2. Februar
 17. Juni
 27. September
 6. Juni
 19. November
+16. Juni
 28. August
 23. November
 6. Mai
@@ -747,41 +749,40 @@ San Marino*
 11. September
 3. Juli
 20. Juli
+23. November
 5. April
+10. November
 14. August
 25. November
 28. Mai
 10. April
 13. Januar
+28. Februar
 8. Mai
 28. März
 2. August
 9. Juli
 25. November
 30. Mai
+1. März
 3. November
 28. Mai
-2. August
-6. Juli
-13. Februar
-27. Dezember
-21. August
-1. Mai
-15. April
 
 11
 
 16
 
-In-Kraft-Treten
+Inkrafttreten
 
 1968
+2006 B
 1985 N
 2001 B
 1997 B
 1969 B
 1997 B
 1970
+2008 B
 1969 B
 1999 B
 1991 B
@@ -793,35 +794,34 @@ In-Kraft-Treten
 1969
 1972
 1983
+2006 B
 1994
+2008 B
 1972
 1981
 1970
 1989 B
 2000 B
+2006 B
 2002 B
 1995 B
 2000 B
 1975
 1972 B
 2000 B
+2007 B
 1975
 1986
-1969
-1989 B
-1996 B
-1973
-2003 B
-2001 B
-2002 B
 
 10. Februar
+1. Juli
 1. November
 1. Dezember
 1. Februar
 1. Oktober
 1. Februar
 18. Januar
+1. Februar
 1. September
 1. August
 1. Januar
@@ -833,35 +833,34 @@ In-Kraft-Treten
 10. November
 1. September
 18. September
+1. August
 4. Juni
+1. Juli
 13. Oktober
 24. Januar
 27. Juli
 1. Mai
 1. August
+1. November
 1. Dezember
 1. November
 1. Juni
 7. September
 1. Dezember
 1. Juni
+1. November
 2. Januar
 27. Juli
-1. Oktober
-1. August
-1. September
-25. Februar
-1. April
-1. Dezember
-1. November
 
 1969
+2007
 1981
 2001
 1998
 1969
 1998
 1971
+2009
 1969
 2000
 1992
@@ -873,30 +872,27 @@ In-Kraft-Treten
 1969
 1972
 1983
+2007
 1994
+2009
 1972
 1982
 1970
 1989
 2000
+2006
 2002
 1995
 2001
 1975
 1972
 2000
+2007
 1976
 1986
-1969
-1989
-1996
-1974
-2004
-2001
-2002
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.274.131
 
@@ -909,6 +905,15 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Norwegen*
+Pakistan*
+Polen*
+Portugal*
+Rumänien*
+Russland*
+San Marino*
 Schweden*
 Schweiz*
 Seychellen*
@@ -944,14 +949,14 @@ Montserrat
 Pitcairn-Inseln (Ducie,
 Oeno, Henderson und
 Pitcairn)
-St. Christoph und Nevis
-(St. Kitts und Nevis)
-St. Helena
-St. Lucia
-St. Vincent
-Turks- und Caicosinseln
-Zypern
 
+2. August
+6. Juli
+13. Februar
+27. Dezember
+21. August
+1. Mai
+15. April
 2. August
 2. November
 18. Juni
@@ -961,6 +966,13 @@ Zypern
 30. August
 
 1969
+1989 B
+1996 B
+1973
+2003 B
+2001 B
+2002 B
+1969
 1994
 1981 B
 1993 N
@@ -969,6 +981,13 @@ Zypern
 2000 B
 
 1. Oktober
+1. August
+1. September
+25. Februar
+1. April
+1. Dezember
+1. November
+1. Oktober
 1. Januar
 1. Juli
 1. Januar
@@ -976,6 +995,13 @@ Zypern
 3. August
 1. Juni
 
+1969
+1989
+1996
+1974
+2004
+2001
+2002
 1969
 1995
 1981
@@ -1092,12 +1118,40 @@ Zypern
 
 1970
 
+17
+
+0.274.131
+
+Vertragsstaaten
+
+St. Christoph und Nevis
+(St. Kitts und Nevis)
+St. Helena
+St. Lucia
+St. Vincent
+Turks- und Caicosinseln
+Zypern
+*
+**
+
+a
+
+b
+
+Zivilrechtspflege
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
 2. März
 20. Mai
 20. Mai
 20. Mai
 20. Mai
 15. Mai
+
+Inkrafttreten
 
 1983
 1970
@@ -1120,37 +1174,12 @@ Zypern
 1970
 1983
 
-*
-
-In-Kraft-Treten
-
 Vorbehalte und Erklärungen
-
-17
-
-0.274.131
-
-Vertragsstaaten
-
-**
-
-a
-
-b
-
-Zivilrechtspflege
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-In-Kraft-Treten
-
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
 Internet-Seite der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
 des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet
 Hong Kong eine besondere Verwaltungsregion (SAR) der Volksrepublik China.
@@ -1171,12 +1200,7 @@ Artikeln 1 und 15 Absatz 1 Buchstabe b unvereinbar wäre.
 2. Zu den Artikeln 2 und 18
 Gemäss Artikel 21 Absatz 1 Buchstabe a bezeichnet die Schweiz als Zentralbehörden im Sinne der Artikel 2 und 18 des Übereinkommens nachstehend genannten
 kantonalen Behörden. Ersuchen um Zustellung von Schriftstücken werden nebst den
-genannten Zentralbehörden auch vom Eidgenössischen Justiz- und Polizeidepartement in Bern entgegengenommen und an die im Einzelfall zuständigen Zentralbehörden weitergeleitet.
-3. Zu Artikel 5 Absatz 3
-Verweigert der Empfänger die freiwillige Annahme des Schriftstückes, kann es ihm
-gemäss Artikel 5 Absatz 1 nur formell zugestellt werden, wenn das Schriftstück in
-der Sprache der ersuchten Behörde, d. h. in Deutsch, Französisch bzw. Italienisch
-abgefasst oder mit einer Übersetzung in eine dieser Sprachen versehen ist, je nach-
+genannten Zentralbehörden auch vom Eidgenössischen Justiz- und Polizeideparte-
 
 12
 
@@ -1189,7 +1213,12 @@ im Ausland in Zivil- oder Handelssachen
 
 0.274.131
 
-dem, in welchen Teil der Schweiz das Schriftstück zugestellt werden muss (s. nachstehend die Liste der schweizerischen Behörden).
+ment in Bern entgegengenommen und an die im Einzelfall zuständigen Zentralbehörden weitergeleitet.
+3. Zu Artikel 5 Absatz 3
+Verweigert der Empfänger die freiwillige Annahme des Schriftstückes, kann es ihm
+gemäss Artikel 5 Absatz 1 nur formell zugestellt werden, wenn das Schriftstück in
+der Sprache der ersuchten Behörde, d. h. in Deutsch, Französisch bzw. Italienisch
+abgefasst oder mit einer Übersetzung in eine dieser Sprachen versehen ist, je nachdem, in welchen Teil der Schweiz das Schriftstück zugestellt werden muss (s. nachstehend die Liste der schweizerischen Behörden).
 4. Zu Artikel 6
 Gemäss Artikel 21 Absatz 1 Buchstabe b bezeichnet die Schweiz als Behörde, die
 das in Artikel 6 vorgesehene Zeugnis ausstellt, das Gericht des zuständigen Kantons
@@ -1203,9 +1232,9 @@ Schriftstücke entgegennehmen, welche nach Artikel 9 des Übereinkommens auf
 konsularischem Weg übermittelt werden, die kantonalen Zentralbehörden.
 Liste der schweizerischen Behörden13
 a) kantonale Zentralbehörden
-Eine Liste der kantonalen Zentralbehörden mit den vollständigen Adressen ist im
-Internet an folgender Adresse abrufbar:
-http:/www.rhf.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+Eine aktualisierte Liste der kantonalen Zentralebehörden mit den vollständigen
+Adressen ist im Internet an folgender Adresse abrufbar:
+http://www.rhf.admin.ch/rhf/de/home/zivil/behoerden/zentral.html
 b) Bundesbehörden
 Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 3003 Bern
