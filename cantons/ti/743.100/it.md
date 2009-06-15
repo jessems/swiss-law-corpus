@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "743.100"
 title: "Legge istituente l’Azienda elettrica ticinese"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/113823/it"
+version: "2009-06-16"
+source: "https://www.lexfind.ch/tolv/113824/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20982"
 format: "pdf"
 ---
@@ -118,12 +118,13 @@ energia, e segnatamente quelli relativi ai nuovi impianti, partecipazioni, rinno
 importanti, o anche quelli commerciali, in quanto domandino l’accensione di mutui eccedenti il
 normale fabbisogno d’esercizio o la concessione di importanti garanzie a lunga scadenza, sono
 soggetti all’approvazione del Gran Consiglio.
-Commissione del controllo del
-mandato pubblico dell’AET
-1L’adempimento del mandato pubblico attribuito all’azienda dalla presente
+Commissione del controllo
+del mandato pubblico dell’AET
+1L’adempimento del mandato pubblico attribuito all’Azienda dalla presente
 Art. 5a[14]
-legge viene veriﬁcato da una Commissione composta da cinque membri, nominati dal Gran
-Consiglio tra i membri della Commissione speciale dell’energia per la durata della legislatura.
+legge viene veriﬁcato da una Commissione di controllo composta da un membro per gruppo
+parlamentare, nominati dal Gran Consiglio tra i membri della Commissione speciale
+dell’energia per la durata della legislatura.
 2I membri sono rieleggibili.
 3La nomina decade se il deputato non fa più parte della Commissione speciale dell’energia.
 4La carica di membro della Commissione è incompatibile con quella di membro del Consiglio
@@ -139,9 +140,10 @@ Gli organi dell’ azienda sono:
 3. La direzione;
 4. L’ufficio di revisione.
 a) Consiglio di amministrazione; composizione
+1
+
 1Il consiglio di amministrazione si compone di undici membri scelti fra cittadini
 Art. 7[15]
-
 svizzeri domiciliati nel Cantone. Esso è nominato dal Consiglio di Stato.
 2Non sono eleggibili i membri dei consigli di amministrazione, di consigli direttivi, il personale
 dirigente di aziende elettriche private, i funzionari e gli impiegati dello Stato.
@@ -150,6 +152,7 @@ l’ordine di uscita è determinato dalla sorte. I membri uscenti sono sempre ri
 4Verificandosi una vacanza il nuovo eletto subentrerà nel turno del sostituito.
 5Il consiglio di amministrazione nomina tra i suoi membri un presidente e un vice-presidente.
 6Nomina pure un segretario scelto fra i dipendenti dell’azienda.
+
 Convocazioni e sedute
 Art. 8
 Il consiglio si riunisce, su convocazione del presidente o del vice-presidente, ogni
@@ -208,8 +211,8 @@ La direzione gestisce gli aﬀari correnti dell’azienda, e provvede al suo svi
 Essa rappresenta l’azienda e istruisce le pratiche di competenza del comitato e del consiglio,
 formulando il suo preavviso.
 La direzione eseguisce le decisioni degli organi superiori.
-d) L’Ufficio di revisione: composizione e nomina
 
+d) L’Ufficio di revisione: composizione e nomina
 Art. 14
 L’uﬃcio di revisione, composto di tre membri e un supplente, è nominato dal Gran
 Consiglio per un periodo di tre anni.
@@ -269,12 +272,13 @@ precedente modifica: BU 1994, 105.
 [9] Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
 precedente modifica: BU 1994, 105.
 [10] Cpv. modiﬁcato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324; precedente
-modifica: BU 1969, 69.
 
+modifica: BU 1969, 69.
 [11] Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
 [12] Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
 [13] Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-[14] Art. introdotto dalla L 30.1.2007; in vigore dal 1.10.2007 - BU 2007, 621.
+[14] Art. modiﬁcato dalla L 22.4.2009; in vigore dal 16.6.2009 - BU 2009, 250; precedente modiﬁca:
+BU 2007, 621.
 [15] Art. modificato dalla L 25.10.1988; in vigore dal 9.12.1988 - BU 1988, 347.
 [16] Art. modiﬁcato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; precedente modiﬁca:
 BU 1969, 69.
