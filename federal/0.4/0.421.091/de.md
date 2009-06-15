@@ -4,8 +4,8 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Übereinkommen vom 10. Mai 1973 zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2004-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20040709/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20040709-de-pdf-a.pdf"
+version: "2009-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20090616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20090616-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,12 @@ Von der Bundesversammlung genehmigt am 12. Dezember 19731
 Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 1973
 In Kraft getreten für die Schweiz am 4. Juli 1974
 
-(Stand am 14. September 2004)
+(Stand am 16. Juni 2009)
 
 Das Königreich Dänemark, die Bundesrepublik Deutschland, die Französische
-Republik, der Staat Israel, die Italienische Republik, das Königreich der Niederlande, die Republik Österreich, das Königreich Schweden, die Schweizerische Eidgenossenschaft, das Vereinigte Königreich von Grossbritannien und Nordirland,
+Republik, der Staat Israel, die Italienische Republik, das Königreich der
+Niederlande, die Republik Österreich, das Königreich Schweden, die Schweizerische
+Eidgenossenschaft, das Vereinigte Königreich von Grossbritannien und Nordirland,
 die Vertragsparteien des am 13. Februar 19692 in Genf unterzeichneten Übereinkommens zur Gründung einer Europäischen Konferenz für Molekularbiologie (im
 folgenden als «EKMB» bezeichnet) sind;
 in der Erwägung, dass die bestehende internationale Zusammenarbeit auf dem
@@ -169,11 +171,10 @@ eine Mindestzeit für die Beteiligung an dem erwähnten Programm und den
 
 Wissenschaft und Forschung
 
-Höchstbetrag der Mittel fest, bis zu dem während dieser Zeit Verpflichtungen eingegangen oder Ausgaben geleistet werden dürfen. Diese Zeit und dieser Betrag dürfen später nicht mehr geändert werden, es sei denn, dass der
-Rat ihn durch einstimmigen Beschluss der anwesenden und abstimmenden
-Mitgliedstaaten ändert. Nach Ablauf der erwähnten Zeit bestimmt der Rat
-auf die gleiche Weise den Höchstbetrag der Mittel für einen neuen Zeitraum,
-der vom Rat festgelegt wird;
+Höchstbetrag der Mittel fest, bis zu dem während dieser Zeit Verpflichtungen eingegangen oder Ausgaben geleistet werden dürfen. Diese Zeit
+und dieser Betrag dürfen später nicht mehr geändert werden, es sei denn,
+dass der Rat ihn durch einstimmigen Beschluss der anwesenden und abstimmenden Mitgliedstaaten ändert. Nach Ablauf der erwähnten Zeit bestimmt der Rat auf die gleiche Weise den Höchstbetrag der Mittel für einen
+neuen Zeitraum, der vom Rat festgelegt wird;
 c)
 
 verabschiedet mit Zweidrittelmehrheit der anwesenden und abstimmenden
@@ -238,8 +239,10 @@ Europäisches Laboratorium für Molekularbiologie
 
 0.421.091
 
-satz (4) Buchstabe a) in Kraft getreten ist, ohne Stimmrecht auf Tagungen des Rates vertreten lassen und an seinen Arbeiten teilnehmen.
-iii) Ein Mitgliedstaat, der mit der Zahlung seiner Beiträge in Rückstand geraten ist, hat auf einer Tagung des Rates kein Stimmrecht, auf der der
+satz (4) Buchstabe a) in Kraft getreten ist, ohne Stimmrecht auf
+Tagungen des Rates vertreten lassen und an seinen Arbeiten teilnehmen.
+iii) Ein Mitgliedstaat, der mit der Zahlung seiner Beiträge in Rückstand
+geraten ist, hat auf einer Tagung des Rates kein Stimmrecht, auf der der
 Generaldirektor feststellt, dass der Betrag der Rückstände die Höhe der
 in den vorausgehenden zwei Rechnungsjahren füllig gewordenen Beiträge dieses Staates erreicht oder überschreitet.
 b)
@@ -253,7 +256,8 @@ c)
 Der Rat ist verhandlungs- und beschlussfähig, wenn auf der Tagung Delegierte der Mehrheit der Mitgliedstaaten anwesend sind.
 
 Nachgeordnete Gremien
-(7) a) Der Rat setzt durch Beschluss, der mit Zweidrittelmehrheit aller Mitgliedstaaten gefasst wird, einen Beratenden Wissenschaftsausschuss, einen Finanzausschuss und alle weiteren nachgeordneten Gremien ein, die sich als
+(7) a) Der Rat setzt durch Beschluss, der mit Zweidrittelmehrheit aller Mitgliedstaaten gefasst wird, einen Beratenden Wissenschaftsausschuss, einen
+Finanzausschuss und alle weiteren nachgeordneten Gremien ein, die sich als
 notwendig erweisen.
 b)
 
@@ -275,11 +279,11 @@ Art. VII
 Generaldirektor und Personal
 
 (1) a) Der Rat ernennt mit Zweidrittelmehrheit aller Mitgliedstaaten auf eine
-bestimmte Zeit einen Generaldirektor; er kann diesen mit der gleichen Stimmenmehrheit entlassen.
+bestimmte Zeit einen Generaldirektor; er kann diesen mit der gleichen
+Stimmenmehrheit entlassen.
 b)
 
-Der Rat kann die Ernennung des Generaldirektors nach einem späteren
-Freiwerden der Stelle so lange aufschieben, wie er es für erforderlich hält. In
+Der Rat kann die Ernennung des Generaldirektors nach einem späteren Freiwerden der Stelle so lange aufschieben, wie er es für erforderlich hält. In
 diesem Fall ernennt der Rat anstelle des Generaldirektors eine Person, deren
 Befugnisse und Verantwortlichkeiten er bestimmt.
 
@@ -288,7 +292,6 @@ des Laboratoriums.
 (3) a) Der Generaldirektor unterbreitet dem Rat:
 i) den Entwurf des in Artikel VI Absatz (3) Buchstabe b) dieses Übereinkommens erwähnten Rahmenplans;
 ii) den in Artikel VI Absatz (3) Buchstaben c) und d) dieses Übereinkommens vorgesehenen Haushaltsplan und den vorläufigen Voranschlag;
-
 5
 
 0.421.091
@@ -305,7 +308,10 @@ Jahresbericht.
 (4) Dem Generaldirektor steht das vom Rat bewilligte wissenschaftliche, technische, Verwaltungs- und Büropersonal zur Seite.
 (5) Das Personal wird vom Generaldirektor eingestellt und entlassen. Der Rat
 genehmigt die Einstellung und Entlassung des leitenden Personals, das in der
-Personalordnung als solches bezeichnet wird. Beginn und Beendigung aller Arbeitsverhältnisse erfolgen nach Massgabe der Personalordnung. Nicht zum Personal gehörende Personen, die eingeladen werden, in dem Laboratorium zu arbeiten, unterstehen dem Generaldirektor und haben allen vom Rat erlassenen allgemeinen Vorschriften nachzukommen.
+Personalordnung als solches bezeichnet wird. Beginn und Beendigung aller Arbeitsverhältnisse erfolgen nach Massgabe der Personalordnung. Nicht zum Personal
+gehörende Personen, die eingeladen werden, in dem Laboratorium zu arbeiten,
+unterstehen dem Generaldirektor und haben allen vom Rat erlassenen allgemeinen
+Vorschriften nachzukommen.
 (6) Jeder Mitgliedstaat hat den ausschliesslich internationalen Charakter der Verantwortlichkeiten des Generaldirektors und des Personals in bezug auf das Laboratorium zu beachten. Bei der Wahrnehmung ihrer Dienstobliegenheiten dürfen sie von
 einem Mitgliedstaat, einer Regierung oder einer anderen Stelle ausserhalb des Laboratoriums Weisungen weder anfordern noch entgegennehmen.
 Artikel VIII
@@ -363,7 +369,8 @@ Grundlage des durchschnittlichen Nettovolkseinkommens zu Faktorkosten eines
 jeden Mitgliedstaates während der letzten drei Kalenderjahre, für welche Statistiken
 vorliegen.
 (2) Der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, die
-besonderen Verhältnisse eines Mitgliedstaates zu berücksichtigen und dessen Beitrag den Gegebenheiten anzupassen. Besondere Verhältnisse im Sinne dieser Bestimmung sind vor allem dann gegeben, wenn das Volkseinkommen je Kopf der
+besonderen Verhältnisse eines Mitgliedstaates zu berücksichtigen und dessen Beitrag den Gegebenheiten anzupassen. Besondere Verhältnisse im Sinne dieser
+Bestimmung sind vor allem dann gegeben, wenn das Volkseinkommen je Kopf der
 Bevölkerung eines Mitgliedstaates niedriger ist als ein vom Rat mit der gleichen
 Mehrheit zu beschliessender Betrag, oder wenn ein Mitgliedstaat gehalten ist, mehr
 als dreissig Prozent der Gesamtsumme der vom Rat, nach dem in Absatz (1) dieses
@@ -386,7 +393,8 @@ oder hört er auf, Vertragspartei zu sein, so wird der in Absatz (1) erwähnte B
 
 Wissenschaft und Forschung
 
-(5) Der Generaldirektor notifiziert den Mitgliedstaaten die Höhe ihrer Jahresbeiträge und, im Einvernehmen mit dem Finanzausschuss, die Termine, zu denen die Zahlungen fällig werden.
+(5) Der Generaldirektor notifiziert den Mitgliedstaaten die Höhe ihrer Jahresbeiträge und, im Einvernehmen mit dem Finanzausschuss, die Termine, zu denen die
+Zahlungen fällig werden.
 (6) Der Generaldirektor sorgt für die richtige Verbuchung aller Einnahmen und
 Ausgaben.
 (7) Der Rat ernennt Rechnungsprüfer zur Überprüfung der Buchführung des Laboratoriums. Die Rechnungsprüfer legen dem Rat einen Bericht über die Jahresabrechnungen vor.
@@ -408,7 +416,8 @@ Beilegung von Streitigkeiten
 
 Jede Streitigkeit zwischen zwei oder mehr Mitgliedstaaten über die Auslegung oder
 Anwendung dieses Übereinkommens, die nicht durch die guten Dienste des Rates
-beigelegt wird, ist auf Ersuchen einer der Streitparteien dem Internationalen Gerichtshof vorzulegen, sofern sich die betreffenden Mitgliedstaaten nicht innerhalb
+beigelegt wird, ist auf Ersuchen einer der Streitparteien dem Internationalen
+Gerichtshof vorzulegen, sofern sich die betreffenden Mitgliedstaaten nicht innerhalb
 von drei Monaten auf eine andere Art der Beilegung einigen, nachdem der Präsident
 des Rates festgestellt hat, dass die Streitigkeit nicht durch die guten Dienste des
 Rates beigelegt werden kann.
@@ -461,7 +470,8 @@ c)
 
 Die Beitrittsurkunden werden bei der schweizerischen Regierung hinterlegt.
 
-(4) a) Dieses Übereinkommen tritt in Kraft, sobald es von der Mehrheit der Staaten, die in der Präambel dieses Übereinkommens aufgeführt sind, einschliesslich des Staates, in dem sich der Sitz des Laboratoriums befindet, ratifiziert, angenommen oder genehmigt worden ist, vorausgesetzt, dass die
+(4) a) Dieses Übereinkommen tritt in Kraft, sobald es von der Mehrheit der Staaten, die in der Präambel dieses Übereinkommens aufgeführt sind, einschliesslich des Staates, in dem sich der Sitz des Laboratoriums befindet,
+ratifiziert, angenommen oder genehmigt worden ist, vorausgesetzt, dass die
 Summe der Beiträge dieser Staaten mindestens siebzig Prozent der gesamten
 Beiträge ausmacht, die in dem diesem Übereinkommen beigefügten Schlüssel angegeben sind.
 b)
@@ -505,8 +515,8 @@ ein Vertragsstaat es vorbehaltlich des Artikels VI Absatz (3) Buchstabe b) diese
 wirksam.
 (2) Kommt ein Mitgliedstaat seinen Verpflichtungen aus diesem Übereinkommen
 nicht nach, so kann ihm seine Mitgliedschaft durch einen mit Zweidrittelmehrheit
-aller Mitgliedstaaten gefassten Beschluss des Rates entzogen werden. Diesen Beschluss notifiziert der Generaldirektor den Unterzeichnerstaaten und beigetretenen
-Staaten.
+aller Mitgliedstaaten gefassten Beschluss des Rates entzogen werden. Diesen
+Beschluss notifiziert der Generaldirektor den Unterzeichnerstaaten und beigetretenen Staaten.
 Art. XVII
 
 Notifikationen und Registrierung
@@ -587,16 +597,16 @@ Dieser Schlüssel dient lediglich der Anwendung des Artikels XV Absatz (4) a)
 dieses Übereinkommens. Er greift den Beschlüssen nicht vor, welche die Konferenz
 nach Artikel X Absatz (1) über künftige Beitragsschlüssel zu fassen haben wird.
 %
-Dänemark ....................................................................................................
-Bundesrepublik Deutschland ......................................................................
-Frankreich ...................................................................................................
-Israel ............................................................................................................
-Italien ..........................................................................................................
-Niederlande .................................................................................................
-Österreich ....................................................................................................
-Schweden ....................................................................................................
-Schweiz .......................................................................................................
-Vereinigtes Königreich von Grossbritannien und Nordirland ....................
+Dänemark
+Bundesrepublik Deutschland
+Frankreich
+Israel
+Italien
+Niederlande
+Österreich
+Schweden
+Schweiz
+Vereinigtes Königreich von Grossbritannien und Nordirland
 
 12
 
@@ -616,11 +626,13 @@ Vereinigtes Königreich von Grossbritannien und Nordirland ....................
 
 Europäisches Laboratorium für Molekularbiologie
 
-Geltungsbereich des Übereinkommens am 9. Juli 2004
+Geltungsbereich des Übereinkommens am 16. Juni 20094
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Dänemark
 Deutschland
@@ -628,8 +640,11 @@ Finnland
 Frankreich
 Griechenland
 Irland
+Island
 Israel
 Italien
+Kroatien
+Luxemburg
 Niederlande*
 Norwegen
 Österreich
@@ -639,89 +654,93 @@ Schweiz
 Spanien
 Vereinigtes Königreich
 
-12. November
+12. November 1973
 10. Oktober
+1973
 19. Juni
+1985 B
 4. Juli
+1974
 13. Mai
-21. November
+1985 B
+21. November 2003 B
+26. Februar
+2007 B
 17. April
+1974
 28. Juni
+1976
+29. August
+2006 B
+25. Oktober
+2007 B
 13. März
+1974
 8. Oktober
-26. September
+1986 B
+26. September 1975
 11. Februar
+1999
 15. Februar
-14. Dezember
-24. November
-11. Dezember
+1974
+14. Dezember 1973
+24. November 1987 B
+11. Dezember 1973
+
+4. Juli
+1974
+4. Juli
+1974
+19. Juni
+1985
+4. Juli
+1974
+13. Mai
+1985
+21. November 2003
+26. Februar
+2007
+4. Juli
+1974
+28. Juni
+1976
+29. August
+2006
+25. Oktober
+2007
+4. Juli
+1974
+8. Oktober
+1986
+26. September 1975
+11. Februar
+1999
+4. Juli
+1974
+4. Juli
+1974
+24. November 1987
+4. Juli
+1974
 
 *
-
-In-Kraft-Treten
-
-1973
-1973
-1985 B
-1974
-1985 B
-2003 B
-1974
-1976
-1974
-1986 B
-1975
-1999
-1974
-1973
-1987 B
-1973
-
-4. Juli
-4. Juli
-19. Juni
-4. Juli
-13. Mai
-21. November
-4. Juli
-28. Juni
-4. Juli
-8. Oktober
-26. September
-11. Februar
-4. Juli
-4. Juli
-24. November
-4. Juli
-
-1974
-1974
-1985
-1974
-1985
-2003
-1974
-1976
-1974
-1986
-1975
-1999
-1974
-1974
-1987
-1974
 
 Vorbehalt und Erklärung siehe hiernach.
 
 Vorbehalt und Erklärung
 Niederlande
-Bei der am heutigen Tag erfolgten Unterzeichnung des Übereinkommens zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie beehre ich mich zu
-erklären, dass das Übereinkommen vorläufig nur auf das Gebiet des Königreichs in
-Europa Anwendung finden wird, mit Rücksicht auf das übereinstimmende öffentliche Recht in den Niederlanden, Surinam und den Niederländischen Antillen, die
+Bei der am heutigen Tag erfolgten Unterzeichnung des Übereinkommens zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie beehre ich mich
+zu erklären, dass das Übereinkommen vorläufig nur auf das Gebiet des Königreichs
+in Europa Anwendung finden wird, mit Rücksicht auf das übereinstimmende öffentliche Recht in den Niederlanden, Surinam und den Niederländischen Antillen, die
 Regierung des Königreichs der Niederlande sich jedoch vorbehält, auf Begehren der
 Regierung von Surinam und/oder der Regierung der Niederländischen Antillen,
 anlässlich der Hinterlegung der Ratifikationsurkunde des Königreichs oder zu einem
 späteren Zeitpunkt, die Geltung des Übereinkommens auf diese Länder zu erweitern.
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 13
 
