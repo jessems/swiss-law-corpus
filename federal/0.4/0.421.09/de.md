@@ -4,8 +4,8 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Übereinkommen vom 13. Februar 1969 zur Gründung einer Europäischen Konferenz für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2004-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20040708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20040708-de-pdf-a.pdf"
+version: "2009-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20090616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20090616-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Oktober 19691
 Schweizerische Ratifikationsurkunde hinterlegt am 24. November 1969
 In Kraft getreten für die Schweiz am 2. April 1970
 
-(Stand am 14. September 2004)
+(Stand am 16. Juni 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 überzeugt von der Bedeutung der Molekularbiologie für den Fortschritt der Wissenschaft und für das Wohl der Menschheit;
@@ -47,9 +47,6 @@ Ziele
 Gebiete der Grundlagenforschung in der Molekularbiologie und in anderen hiermit
 eng zusammenhängenden Forschungsbereichen.
 2. Das Allgemeine Programm, das unter der Verantwortung der Konferenz durchzuführen ist, umfasst in erster Linie
-a)
-
-die Vergabe von Ausbildungs-, Lehr- und Forschungsstipendien;
 
 AS 1970 562; BBl 1969 I 1033
 1
@@ -60,6 +57,10 @@ AS 1970 561
 0.421.09
 
 Wissenschaft und Forschung
+
+a)
+
+die Vergabe von Ausbildungs-, Lehr- und Forschungsstipendien;
 
 b)
 
@@ -99,7 +100,6 @@ Antrag von zwei Dritteln aller Mitgliedstaaten kann sie ferner zu einer ausseror
 2. Jeder Mitgliedstaat wird durch höchstens zwei Delegierte vertreten, die von
 Beratern begleitet sein können. Die Konferenz wählt einen Präsidenten und zwei
 Vizepräsidenten, deren Amtszeit bis zur nächsten ordentlichen Tagung währt.
-3. Die Konferenz
 
 2
 
@@ -107,6 +107,7 @@ Europäische Konferenz für Molekularbiologie
 
 0.421.09
 
+3. Die Konferenz
 a)
 
 fasst die erforderlichen Beschlüsse, um die in Artikel II bezeichneten Ziele
@@ -174,17 +175,18 @@ vertreten lassen und an ihren Arbeiten teilnehmen.
 während zweier aufeinanderfolgender Rechnungsjahre seine Beiträge
 nicht geleistet hat.
 
+3
+
+0.421.09
+
+Wissenschaft und Forschung
+
 b)
 
 Soweit in diesem Übereinkommen nichts anderes vorgesehen ist, bedürfen
 die Beschlüsse der Konferenz der Mehrheit der anwesenden und abstimmenden Mitgliedstaaten.
 
-3
-
-0.421.09
 c)
-
-Wissenschaft und Forschung
 
 Die Konferenz ist verhandlungs- und beschlussfähig, wenn in der Sitzung
 die Delegierten der Mehrheit der Mitgliedstaaten anwesend sind.
@@ -226,35 +228,38 @@ Jahres für das folgende Rechnungsjahr vom 1. Januar bis zum 31. Dezember das
 ordentliche Jahresbudget, das die aus der Durchführung des Allgemeinen Programms entstehenden und die mit der Tätigkeit der Konferenz zusammenhängenden
 Ausgaben sowie die veranschlagten Einnahmen enthält.
 2. Die Ausgaben des ordentlichen Budgets werden wie folgt gedeckt:
+
+4
+
 a)
 
 durch die finanziellen Beiträge der Mitgliedstaaten;
 
 b)
 
-durch alle von den Mitgliedstaaten neben ihren finanziellen Beiträgen gewährten Schenkungen, sofern sie mit den Zielen der Konferenz vereinbar
+durch alle von den Mitgliedstaaten neben ihren finanziellen Beiträgen
+gewährten Schenkungen, sofern sie mit den Zielen der Konferenz vereinbar
 sind;
 
 c)
 
-durch alle sonstigen Einnahmen, insbesondere jegliche von privaten Organisationen und Privatpersonen angebotenen Schenkungen; deren Annahme bedarf jedoch der mit Zweidrittelmehrheit der anwesenden und abstimmenden
-Mitgliedstaaten erteilten vorherigen Genehmigung durch die Konferenz.
+durch alle sonstigen Einnahmen, insbesondere jegliche von privaten Organisationen und Privatpersonen angebotenen Schenkungen; deren Annahme
+bedarf jedoch der mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitgliedstaaten erteilten vorherigen Genehmigung durch die Konferenz.
+
+Europäische Konferenz für Molekularbiologie
 
 Art. VII
+
+0.421.09
 
 Beiträge und Rechnungsprüfung
 
 1. Jeder Mitgliedstaat leistet Beiträge zu den aus der Durchführung des Allgemeinen Programms entstehenden und zu den mit der Tätigkeit der Konferenz zusammenhängenden Ausgaben nach einem Schlüssel, den die Konferenz alle drei Jahre
-4
-
-Europäische Konferenz für Molekularbiologie
-
-0.421.09
-
 mit Zweidrittelmehrheit aller Mitgliedstaaten beschliesst, und zwar auf der Grundlage des durchschnittlichen Nettovolkseinkommens zu Faktorkosten eines jeden Mitgliedstaates während der letzten drei Jahre, für welche Statistiken vorliegen.
 2. Die Konferenz kann mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen,
 die besonderen Verhältnisse eines Mitgliedstaates zu berücksichtigen und dessen
-Beitrag den Gegebenheiten anzupassen. Besondere Verhältnisse im Sinne dieser Bestimmung sind vor allem dann gegeben, wenn das Volkseinkommen je Kopf der
+Beitrag den Gegebenheiten anzupassen. Besondere Verhältnisse im Sinne dieser
+Bestimmung sind vor allem dann gegeben, wenn das Volkseinkommen je Kopf der
 Bevölkerung eines Mitgliedstaates niedriger ist als ein von der Konferenz mit der
 gleichen Mehrheit beschlossener Betrag.
 3. Wird ein Staat Vertragsstaat des Übereinkommens oder hört er auf’, Vertragsstaat
@@ -288,7 +293,6 @@ durch alle Mitgliedstaaten der Konferenz; diese notifizieren die Annahme schrift
 der schweizerischen Regierung.
 4. Änderungen treten dreissig Tage nach Hinterlegung der letzten schriftlichen
 Annahme in Kraft.
-
 5
 
 0.421.09
@@ -318,13 +322,14 @@ hinterlegt.
 4. a)
 
 Dieses Übereinkommen tritt in Kraft, sobald es von der Mehrheit der Staaten, die es abgefasst haben, ratifiziert, angenommen oder genehmigt worden
-ist, vorausgesetzt, dass die Summe der Beiträge dieser Staaten mindestens 70
-Prozent der gesamten Beiträge ausmacht, die in dem diesem Übereinkommen beigefügten Schlüssel angegeben sind.
+ist, vorausgesetzt, dass die Summe der Beiträge dieser Staaten mindestens
+70 Prozent der gesamten Beiträge ausmacht, die in dem diesem Übereinkommen beigefügten Schlüssel angegeben sind.
 
 b)
 
 Für jeden weiteren Unterzeichnerstaat oder beitretenden Staat tritt dieses
-Übereinkommen mit der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+Übereinkommen mit der Hinterlegung seiner Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunde in Kraft.
 
 c)
 
@@ -396,12 +401,7 @@ Absatz 1 bezeichneten Frist wird auf der Grundlage der tatsächlichen Ausgaben e
 endgültige Kostenteilung zwischen diesen Staaten vorgenommen. Zahlungen, die ein
 Staat über seinen auf diese Weise bestimmten endgültigen Anteil hinaus geleistet
 hat, werden ihm gutgeschrieben.
-Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
-Geschehen zu Genf, am 13. Februar 1969, in deutscher, englischer und französischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
-im Archiv der schweizerischen Regierung hinterlegt wird; diese übermittelt allen
-Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
-(Es folgen die Unterschriften)
+
 2
 
 SR 0.120
@@ -412,6 +412,18 @@ SR 0.120
 
 Wissenschaft und Forschung
 
+Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+Geschehen zu Genf, am 13. Februar 1969, in deutscher, englischer und französischer
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
+im Archiv der schweizerischen Regierung hinterlegt wird; diese übermittelt allen
+Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
+(Es folgen die Unterschriften)
+
+8
+
+Europäische Konferenz für Molekularbiologie
+
+0.421.09
 Anlage
 
 Beitragsschlüssel, berechnet von CERN
@@ -421,19 +433,19 @@ Dieser Schlüssel dient lediglich der Anwendung des Artikels XI Absatz 4 a). Er
 greift den Beschlüssen nicht vor, welche die Konferenz nach Artikel VII Absatz 1
 über künftige Beitragsschlüssel zu fassen haben wird.
 %
-Belgien ...........................................................................................................
-Dänemark .......................................................................................................
-Bundesrepublik Deutschland .........................................................................
-Frankreich ......................................................................................................
-Griechenland ..................................................................................................
-Italien .............................................................................................................
-Niederlande ....................................................................................................
-Norwegen .......................................................................................................
-Österreich .......................................................................................................
-Schweden .......................................................................................................
-Schweiz ..........................................................................................................
-Spanien ...........................................................................................................
-Vereinigtes Königreich von Grossbritannien und Nordirland .......................
+Belgien
+Dänemark
+Bundesrepublik Deutschland
+Frankreich
+Griechenland
+Italien
+Niederlande
+Norwegen
+Österreich
+Schweden
+Schweiz
+Spanien
+Vereinigtes Königreich von Grossbritannien und Nordirland
 
 3,51
 2,02
@@ -450,20 +462,23 @@ Vereinigtes Königreich von Grossbritannien und Nordirland .....................
 21,84
 100,00
 
-8
+9
 
 0.421.09
 
-Europäische Konferenz für Molekularbiologie
+Wissenschaft und Forschung
 
-Geltungsbereich des Übereinkommens am 8. Juli 2004
+Geltungsbereich des Übereinkommens am 16. Juni 20093
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich
 Griechenland
@@ -472,6 +487,7 @@ Island
 Israel
 Italien*
 Kroatien
+Luxemburg
 Niederlande*
 Norwegen
 Österreich
@@ -479,6 +495,7 @@ Polen
 Portugal
 Schweden
 Schweiz
+Slowakei
 Slowenien
 Spanien
 Tschechische Republik
@@ -487,104 +504,104 @@ Ungarn
 Vereinigtes Königreich*
 
 10. April
+1970
 30. Juni
+1969
+30. Januar
+2006 B
 21. Juni
-31. Dezember
-11. Februar
-7. Oktober
-20. Februar
-1. September
-20. Juni
-2. März
-10. Februar
-27. Januar
-8. April
-1. November
-7. Februar
-13. Februar
-24. November
-24. Juni
-10. November
-11. Oktober
-15. Juli
-6. Mai
-2. April
-
-*
-
-In-Kraft-Treten
-
-1970
-1969
 1977 B
-1969
+31. Dezember 1969
+11. Februar
 1972
+7. Oktober
 1974 B
+20. Februar
 1978 B
-1970 B
+1. September 1970 B
+20. Juni
 1972
+2. März
 1998 B
+25. Oktober
+2007 B
+10. Februar
 1970
+27. Januar
 1970
+8. April
 1970
-1999 B
+1. November 1999 B
+7. Februar
 1994 B
+13. Februar
 1969
-1969
+24. November 1969
+30. Mai
+2007 B
+24. Juni
 1997 B
-1970
+10. November 1970
+11. Oktober
 1994 B
+15. Juli
 1993 B
+6. Mai
 1992 B
+2. April
 1970
 
 10. April
+1970
 2. April
+1970
+30. Januar
+2006
 21. Juni
-2. April
-11. Februar
-7. Oktober
-20. Februar
-1. September
-20. Juni
-2. März
-2. April
-2. April
-8. April
-1. November
-7. Februar
-2. April
-2. April
-24. Juni
-10. November
-11. Oktober
-15. Juli
-6. Mai
-2. April
-
-1970
-1970
 1977
+2. April
 1970
+11. Februar
 1972
+7. Oktober
 1974
+20. Februar
 1978
-1970
+1. September 1970
+20. Juni
 1972
+2. März
 1998
+25. Oktober
+2007
+2. April
 1970
+2. April
 1970
+8. April
 1970
-1999
+1. November 1999
+7. Februar
 1994
+2. April
 1970
+2. April
 1970
+30. Mai
+2007
+24. Juni
 1997
-1970
+10. November 1970
+11. Oktober
 1994
+15. Juli
 1993
+6. Mai
 1992
+2. April
 1970
+
+*
 
 Vorbehalte und Erklärungen siehe hiernach.
 
@@ -595,16 +612,21 @@ Nationen in Genf mit Note vom 13. Februar 1969 bekannt gegeben, dass in bezug
 auf Artikel VII des Übereinkommens zur Gründung einer europäischen Konferenz
 für Molekularbiologie der finanzielle Beitrag Italiens als beschränkt auf einen Anteil
 von 69 804 $ (neunundsechzigtausendachthundertundvier Dollar) oder 11,08 Prozent des Gesamtbudgets zu betrachten ist.
+3
+
+10
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
+Europäische Konferenz für Molekularbiologie
+
+0.421.09
+
 Niederlande
 Anlässlich der Unterzeichnung hat der niederländische Bevollmächtigte erklärt, dass
 das Übereinkommen vorerst nur auf das europäische Gebiet des Königreichs und die
 Niederländischen Antillen anwendbar sein werde.
-9
-
-0.421.09
-
-Wissenschaft und Forschung
-
 Vereinigtes Königreich
 Anlässlich der Unterzeichnung des Übereinkommens wurde die folgende Erklärung
 abgegeben, die von Grossbritannien bei der Hinterlegung der Ratifikationsurkunden
@@ -619,4 +641,10 @@ Dies kann durch die Umwandlung der Statistiken über Nettovolkseinkommen zu
 dem im Zeitpunkt der Berechnungen gültigen Wechselkurs oder durch gleichwertige
 Massnahmen geschehen.»
 
-10
+11
+
+0.421.09
+
+12
+
+Wissenschaft und Forschung
