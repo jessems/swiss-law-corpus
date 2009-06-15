@@ -4,13 +4,12 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Accordo del 13 febbraio 1969 istitutivo della Conferenza europea di biologia molecolare (con All.)"
 lang: "it"
-version: "2004-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20040708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20040708-it-pdf-a.pdf"
+version: "2009-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20090616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20090616-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.421.09
-
 Traduzione1
 
 Accordo
@@ -21,7 +20,7 @@ Approvato dall’Assemblea federale il 2 ottobre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 24 novembre 1969
 Entrato in vigore per la Svizzera il 2 aprile 1970
 
-(Stato 14 settembre 2004)
+(Stato 16 giugno 2009)
 
 Gli Stati partecipi del presente Accordo,
 coscienti dell’importanza della biologia molecolare per il progresso della scienza e
@@ -58,11 +57,11 @@ l’aiuto alle università e ad altri istituti nazionali d’insegnamento superi
 ricerca che desiderano accogliere professori invitati;
 
 RU 1970 563; FF 1969 I 737
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 1970 562
-1
 
 1
 
@@ -92,8 +91,9 @@ Conferenza
 votanti, può permettere ad altri Stati europei, come pure agli Stati che hanno recato
 importanti contributi ai lavori dell’OEBM a contare dalla sua fondazione, di divenire
 Membri aderendo al presente Accordo dopo la sua entrata in vigore.
-3. La Conferenza, con una decisione presa all’unanimità dei Membri presenti e votanti, può disporre di cooperare con Stati non Membri, con organizzazioni nazionali Q
-con organizzazioni internazionali governative o non governative. Le condizioni e le
+3. La Conferenza, con una decisione presa all’unanimità dei Membri presenti e
+votanti, può disporre di cooperare con Stati non Membri, con organizzazioni nazionali
+Q con organizzazioni internazionali governative o non governative. Le condizioni e le
 modalità di tale cooperazione sono fissate dalla Conferenza, secondo le circostanze di
 ogni caso specifico, all’unanimità dei Membri presenti e votanti.
 Art. IV
@@ -198,8 +198,7 @@ necessari per l’amministrazione corrente della Conferenza.
 2. Il Segretario Generale presenta alla Conferenza:
 a)
 
-il disegno del piano indicativo menzionato nell’articolo IV paragrafo 3 lettera
-f;
+il disegno del piano indicativo menzionato nell’articolo IV paragrafo 3 lettera f;
 
 b)
 
@@ -220,8 +219,7 @@ d)
 i conti annuali verificati e il rapporto annuale menzionati nell’articolo IV
 paragrafo 3 lettere k e l.
 
-3. Per l’adempimento dei suoi compiti il Segretario Generale ricorre ai servizi
-dell’OEBM.
+3. Per l’adempimento dei suoi compiti il Segretario Generale ricorre ai servizi dell’OEBM.
 Art. VI
 
 Bilancio di previsione
@@ -257,8 +255,7 @@ Membri e secondo la media del reddito nazionale netto al costo dei fattori di ci
 Membro durante gli ultimi tre anni per i quali esistano statistiche.
 2. La Conferenza può decidere, alla maggioranza di due terzi di tutti i Membri, di
 tener conto della condizione speciale di un Membro e di modificare in conformità il
-suo contributo. Nell’applicazione della presente disposizione, è segnatamente
-«speciale» la condizione nella quale il reddito nazionale per abitante d’un Membro è
+suo contributo. Nell’applicazione della presente disposizione, è segnatamente «speciale» la condizione nella quale il reddito nazionale per abitante d’un Membro è
 inferiore a una somma determinata dalla Conferenza alla stessa maggioranza.
 3. Se uno Stato diventa partecipe dell’Accordo o cessa di esserlo, il piano di ripartizione dei contributi menzionato nel numero 1 viene modificato. Il nuovo piano di
 ripartizione è applicato all’inizio dell’esercizio finanziario successivo.
@@ -281,8 +278,7 @@ Art. VIII
 Controversie
 
 Ogni controversia tra due o più Membri circa l’interpretazione o l’applicazione del
-presente Accordo, quando non possa essere composta con la mediazione della
-Conferenza, è sottoposta, a richiesta di una parte in causa, alla Corte internazionale di
+presente Accordo, quando non possa essere composta con la mediazione della Conferenza, è sottoposta, a richiesta di una parte in causa, alla Corte internazionale di
 Giustizia, salvo che i Membri interessati non decidano di comune intesa un altro
 mezzo di composizione entro un termine ragionevole.
 Art. IX
@@ -390,8 +386,7 @@ Art. XII
 
 Disposizioni transitorie
 
-1. Per il periodo che corre dall’entrata in vigore dell’Accordo al 31 dicembre
-successivo, la Conferenza prende disposizioni di bilancio e le uscite sono coperte dai
+1. Per il periodo che corre dall’entrata in vigore dell’Accordo al 31 dicembre successivo, la Conferenza prende disposizioni di bilancio e le uscite sono coperte dai
 contributi dei Membri, stabiliti conformemente ai due numeri seguenti.
 2. Gli Stati partecipi dell’Accordo il giorno della sua entrata in vigore come pure
 quelli che ne divengono parti nel corso del periodo che termina il 31 dicembre successivo sopportano congiuntamente le spese previste negli ordinamenti di bilancio che
@@ -429,27 +424,27 @@ Scienza e ricerca
 Allegato
 
 Piano di ripartizione dei contributi stabilito dal CERN,
-per l’anno 1967,
-in base alla media dei redditi nazionali degli anni 1962 a 1964
+per l’anno 1967, in base alla media dei redditi nazionali
+degli anni 1962 a 1964
 Il presente piano di ripartizione è stato accluso esclusivamente per l’applicazione
 dell’articolo XI paragrafo 4 lettera a. Esso non pregiudica affatto le decisioni prese
 dalla Conferenza circa ulteriori piani di ripartizione dei contributi in virtù dell’articolo
 VII paragrafo 1.
 %
 
-Austria ..........................................................................................................
-Belgio ...........................................................................................................
-Danimarca ....................................................................................................
-Francia .........................................................................................................
-Grecia ...........................................................................................................
-Italia .............................................................................................................
-Norvegia .......................................................................................................
-Paesi Bassi ...................................................................................................
-Repubblica federale di Germania ................................................................
-Regno Unito della Gran Bretagna e dell’Irlanda del Nord ..........................
-Spagna ..........................................................................................................
-Svezia ...........................................................................................................
-Svizzera ........................................................................................................
+Austria
+Belgio
+Danimarca
+Francia
+Grecia
+Italia
+Norvegia
+Paesi Bassi
+Repubblica federale di Germania
+Regno Unito della Gran Bretagna e dell’Irlanda del Nord
+Spagna
+Svezia
+Svizzera
 
 1,87
 3,51
@@ -472,15 +467,17 @@ Svizzera .......................................................................
 
 Conferenza europea di biologia molecolare
 
-Campo d'applicazione dell’accordo l'8 luglio 2004
+Campo d'applicazione il 16 giugno 20094
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria
+Ceca, Repubblica
 Croazia
 Danimarca
+Estonia
 Finlandia
 Francia
 Germania
@@ -489,12 +486,15 @@ Irlanda
 Islanda
 Israele
 Italia*
+Lussemburgo
 Norvegia
 Paesi Bassi*
+Antille olandesi
+Aruba
 Polonia
 Portogallo
 Regno Unito*
-Repubblica Ceca
+Slovacchia
 Slovenia
 Spagna
 Svezia
@@ -503,8 +503,10 @@ Turchia
 Ungheria
 
 8 aprile
+11 ottobre
 2 marzo
 10 aprile
+30 gennaio
 21 giugno
 31 dicembre
 30 giugno
@@ -513,26 +515,20 @@ Ungheria
 20 febbraio
 1° settembre
 20 giugno
+25 ottobre
 27 gennaio
 10 febbraio
-1° novembre
-7 febbraio
-2 aprile
-11 ottobre
-24 giugno
-10 novembre
-13 febbraio
-24 novembre
-15 luglio
-6 maggio
+10 febbraio
 
 *
 
 Entrata in vigore
 
 1970
+1994 A
 1998 A
 1970
+2006 A
 1977 A
 1969
 1969
@@ -541,65 +537,80 @@ Entrata in vigore
 1978 A
 1970 A
 1972
+2007 A
 1970
 1970
-1999 A
+1970
+
+1° novembre 1999 A
+7 febbraio
 1994 A
+2 aprile
 1970
-1994 A
+30 maggio
+2007 A
+24 giugno
 1997 A
-1970
+10 novembre 1970
+13 febbraio
 1969
-1969
+24 novembre 1969
+15 luglio
 1993 A
+6 maggio
 1992 A
 
 8 aprile
-2 marzo
-10 aprile
-21 giugno
-2 aprile
-2 aprile
-11 febbraio
-7 ottobre
-20 febbraio
-1° settembre
-20 giugno
-2 aprile
-2 aprile
-1° novembre
-7 febbraio
-2 aprile
+1970
 11 ottobre
-24 giugno
-10 novembre
-2 aprile
-2 aprile
-15 luglio
-6 maggio
-
-1970
+1994
+2 marzo
 1998
+10 aprile
 1970
+30 gennaio
+2006
+21 giugno
 1977
+2 aprile
 1970
+2 aprile
 1970
+11 febbraio
 1972
+7 ottobre
 1974
+20 febbraio
 1978
-1970
+1° settembre 1970
+20 giugno
 1972
+25 ottobre
+2007
+2 aprile
 1970
+2 aprile
 1970
-1999
+2 aprile
+1970
+1° gennaio 1986
+1° novembre 1999
+7 febbraio
 1994
+2 aprile
 1970
-1994
+30 maggio
+2007
+24 giugno
 1997
+10 novembre 1970
+2 aprile
 1970
+2 aprile
 1970
-1970
+15 luglio
 1993
+6 maggio
 1992
 
 Riserve e dichiarazioni, vedi qui appresso.
@@ -609,11 +620,10 @@ Italia
 Con nota del 13 febbraio 1969, nel corso dei negoziati, la missione permanente
 d’Italia presso le organizzazioni internazionali in Ginevra, ha reso noto che la partecipazione finanziaria italiana, in relazione con l’articolo VII dell’Accordo istitutivo
 della Conferenza europea di biologia molecolare, sarà da considerarsi come limitata
-ad una quota parte di 69 804 $ (sessantanovemilaottocentoquattro dollari4) corrispondenti all’11,08 per cento del bilancio totale previsto.
-
 4
 
-RU 1980 662
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 9
 
@@ -621,6 +631,7 @@ RU 1980 662
 
 Scienza e ricerca
 
+ad una quota parte di 69 804 $ (sessantanovemilaottocentoquattro dollari5) corrispondenti all’11,08 per cento del bilancio totale previsto.
 Paesi Bassi
 All’atto della firma, il plenipotenziario dei Paesi Bassi ha dichiarato che l’accordo si
 applica per ora solo al territorio del Regno sito in Europa come anche alle Antille
@@ -637,4 +648,8 @@ sia mediante conversione, nelle statistiche sul reddito nazionale netto, al camb
 applicabile nel momento dell’allestimento di detta scala, sia mediante qualsiasi altro
 metodo equivalente».
 
+5
+
 10
+
+RU 1980 662

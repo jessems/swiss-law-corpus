@@ -4,8 +4,8 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Accord du 13 février 1969 instituant la Conférence européenne de biologie moléculaire (avec annexe)"
 lang: "fr"
-version: "2004-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20040708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20040708-fr-pdf-a.pdf"
+version: "2009-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20090616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20090616-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,19 +21,19 @@ Approuvé par l’Assemblée fédérale le 2 octobre 19691
 Instrument de ratification déposé par la Suisse le 24 novembre 1969
 Entré en vigueur pour la Suisse le 2 avril 1970
 
-(Etat le 14 septembre 2004)
+(Etat le 16 juin 2009)
 
 Les Etats parties au présent Accord,
-Conscients du rôle important joué par la biologie moléculaire pour le progrès de la
-science et le bien-être de l’humanité;
-Considérant qu’il y a lieu de compléter et d’intensifier par une action intergouvernementale la coopération internationale existant déjà dans ce domaine;
-Désireux de développer la coopération européenne dans le domaine de la biologie
+conscients du rôle important joué par la biologie moléculaire pour le progrès de la
+science et le bien-être de l’humanité,
+considérant qu’il y a lieu de compléter et d’intensifier par une action intergouvernementale la coopération internationale existant déjà dans ce domaine,
+désireux de développer la coopération européenne dans le domaine de la biologie
 moléculaire en vue de favoriser des activités qui se distinguent par leurs mérites
-scientifiques;
-Prenant acte de l’acceptation par l’Organisation européenne de biologie moléculaire,
+scientifiques,
+prenant acte de l’acceptation par l’Organisation européenne de biologie moléculaire,
 appelée ci-après «l’OEBM», des dispositions contenues dans le présent Accord et la
-concernant;
-Sont convenus de ce qui suit:
+concernant,
+sont convenus de ce qui suit:
 Art. I
 
 Institution de la Conférence
@@ -67,8 +67,8 @@ c)
 
 Science et recherche
 
-l’établissement de programmes de cours et l’organisation de réunions d’étude coordonnés avec les programmes des universités et d’autres institutions
-d’enseignement supérieur et de recherche.
+l’établissement de programmes de cours et l’organisation de réunions
+d’étude coordonnés avec les programmes des universités et d’autres institutions d’enseignement supérieur et de recherche.
 
 La réalisation du Programme Général est confiée par la Conférence à l’OEBM.
 Le Programme Général ou les conditions de sa mise en œuvre pourront être modifiés
@@ -106,7 +106,7 @@ Membres.
 
 a)
 
-prend les décisions nécessaires pour atteindre les objectifs prévus à l’article II;
+prend les décisions nécessaires pour atteindre les objectifs prévus à l’art. II;
 
 b)
 
@@ -114,7 +114,11 @@ décide du lieu de ses réunions;
 
 c)
 
-peut détenir des fonds et conclure des contrats; d) adopte son Règlement intérieur;
+peut détenir des fonds et conclure des contrats;
+
+d)
+
+adopte son Règlement intérieur;
 
 e)
 
@@ -127,8 +131,7 @@ Conférence européenne de biologie moléculaire
 f)
 
 approuve un plan indicatif d’exécution du Programme Général mentionné à
-l’article II, 2, et en fixe la durée. En approuvant ce plan, la Conférence détermine, par un vote unanime des Membres présents et votants, le montant
-maximum des engagements pour la période précitée. Ce montant ne peut être
+l’art. II, 2, et en fixe la durée. En approuvant ce plan, la Conférence détermine, par un vote unanime des Membres présents et votants, le montant maximum des engagements pour la période précitée. Ce montant ne peut être
 modifié Par la suite sans une décision de la Conférence, prise à l’unanimité
 des Membres présents et votants;
 
@@ -191,11 +194,12 @@ gestion des affaires courantes de la Conférence.
 2. Le Secrétaire Général présente à la Conférence:
 a)
 
-le projet du plan indicatif mentionné à l’article IV, 3, f);
+le projet du plan indicatif mentionné à l’art. IV, 3, f);
 
 b)
 
-le budget annuel ordinaire et l’estimation provisoire mentionnés à l’article IV, 3, g) et h);
+le budget annuel ordinaire et l’estimation provisoire mentionnés à l’art. IV,
+3, g) et h);
 3
 
 0.421.09
@@ -205,12 +209,12 @@ Science et recherche
 c)
 
 les dispositions financières particulières relatives à chaque Projet Spécial,
-conformément à l’article IV, 3, i);
+conformément à l’art. IV, 3, i);
 
 d)
 
-les comptes annuels vérifiés et le rapport annuel mentionné à l'article IV,
-3 k) et 1).
+les comptes annuels vérifiés et le rapport annuel mentionné à l’art. IV, 3 k)
+et 1).
 
 3. Pour l’accomplissement de ses tâches, le Secrétaire Général aura recours aux
 services de l’OEBM.
@@ -254,18 +258,19 @@ conséquence. Pour l’application de la présente disposition, on considère no
 qu’il y a «circonstances spéciales» lorsque le revenu national par habitant dans un
 Etat Membre est inférieur à un montant qui sera déterminé par la Conférence à la
 même majorité.
-3. Lorsqu’un Etat devient partie à l’Accord ou cesse de l’être, le barème des contributions mentionné au paragraphe 1 est modifié. Le nouveau barème prend effet au
-début de l’exercice financier suivant.
+3. Lorsqu’un Etat devient partie à l’Accord ou cesse de l’être, le barème des contributions mentionné au par. 1 est modifié. Le nouveau barème prend effet au début de
+l’exercice financier suivant.
 4. Le Secrétaire Général informe les Membres du montant de leurs contributions en
 unités de compte, définies par un poids de 0,88867088 gramme d’or fin, et des dates
 de versement.
-5. Le Secrétaire Général tient des comptes détaillés de toutes les dépenses et recettes. La Conférence désigne des Vérificateurs aux comptes pour vérifier ses comptes
+
 4
 
 Conférence européenne de biologie moléculaire
 
 0.421.09
 
+5. Le Secrétaire Général tient des comptes détaillés de toutes les dépenses et recettes. La Conférence désigne des Vérificateurs aux comptes pour vérifier ses comptes
 et pour examiner, conformément à son Règlement financier, les comptes de
 l’OEBM. Le Secrétaire Général et l’OEBM mettent à la disposition des Vérificateurs
 aux comptes tous les renseignements susceptibles de les aider dans l’exécution de
@@ -307,12 +312,7 @@ Clauses finales
 1. Le présent Accord sera ouvert à la signature des Etats qui l’ont établi.
 2. Le présent Accord est soumis à ratification, acceptation ou approbation. Les
 instruments correspondants sont déposés auprès du Gouvernement suisse.
-3. Tout Etat non signataire du présent Accord peut y adhérer s’il remplit les conditions fixées à l’article III, 2. Les instruments d’adhésion sont déposés auprès du
-Gouvernement suisse.
-4. a)
-
-Le présent Accord entrera en vigueur quand la majorité des Etats qui l’ont
-établi l’aura ratifié, accepté ou approuvé et à condition que l’ensemble des
+3. Tout Etat non signataire du présent Accord peut y adhérer s’il remplit les conditions fixées à l’art. III, 2. Les instruments d’adhésion sont déposés auprès du Gouvernement suisse.
 
 5
 
@@ -320,7 +320,12 @@ Le présent Accord entrera en vigueur quand la majorité des Etats qui l’ont
 
 Science et recherche
 
-contributions de ces Etats représente au moins 70% du total des contributions figurant au barème annexé au présent Accord.
+4. a)
+
+Le présent Accord entrera en vigueur quand la majorité des Etats qui l’ont
+établi l’aura ratifié, accepté ou approuvé et à condition que l’ensemble des
+contributions de ces Etats représente au moins 70 % du total des contributions figurant au barème annexé au présent Accord.
+
 b)
 
 Pour tout autre Etat signataire ou adhérent l’Accord entrera en vigueur à la
@@ -331,8 +336,9 @@ c)
 
 Le présent Accord demeurera tout d’abord en vigueur pendant une durée de
 cinq ans. Un an au moins avant cette échéance, la Conférence se réunira afin
-de décider, à la majorité des deux tiers de tous les Membres, soit de reconduire l’Accord tel quel, soit d’amender cet Accord, soit de renoncer à la
-poursuite de la coopération européenne en matière de biologie moléculaire
+de décider, à la majorité des deux tiers de tous les Membres, soit de
+reconduire l’Accord tel quel, soit d’amender cet Accord, soit de renoncer à
+la poursuite de la coopération européenne en matière de biologie moléculaire
 dans le cadre de cet Accord.
 
 5. Après que le présent Accord aura été en vigueur pendant cinq années, tout Etat
@@ -367,7 +373,7 @@ l’entrée en vigueur du présent Accord;
 
 d)
 
-toute acceptation écrite notifiée en vertu de l’article IX, 3;
+toute acceptation écrite notifiée en vertu de l’art. IX, 3;
 
 e)
 
@@ -375,17 +381,11 @@ l’entrée en vigueur de tout amendement; et
 
 f)
 
-toute dénonciation faite en vertu de l’article XI, 5.
+toute dénonciation faite en vertu de l’art. XI, 5.
 
-8. Dès l’entrée en vigueur du présent Accord, le Gouvernement suisse le fera enregistrer auprès du Secrétaire Général des Nations Unies, conformément à l’article 102
-de la Charte des Nations Unies2.
-Art. XII
+8. Dès l’entrée en vigueur du présent Accord, le Gouvernement suisse le fera enregistrer auprès du Secrétaire Général des Nations Unies, conformément à l’art. 102 de
+la Charte des Nations Unies2.
 
-Dispositions transitoires
-
-1. Pour la période commençant à la date de l’entrée en vigueur de l’Accord et
-prenant fin le 31 décembre suivant, la Conférence prendra des dispositions budgétaires et les dépenses seront couvertes par des contributions des Membres, fixées
-conformément aux deux paragraphes suivants.
 2
 
 6
@@ -394,23 +394,31 @@ RS 0.120
 
 Conférence européenne de biologie moléculaire
 
+Art. XII
+
 0.421.09
 
+Dispositions transitoires
+
+1. Pour la période commençant à la date de l’entrée en vigueur de l’Accord et
+prenant fin le 31 décembre suivant, la Conférence prendra des dispositions budgétaires et les dépenses seront couvertes par des contributions des Membres, fixées
+conformément aux deux paragraphes suivants.
 2. Les Etats qui seront parties à l’Accord à la date de son entrée en vigueur et ceux
 qui pourront y devenir parties au cours de la période qui prendra fin le 31 décembre
 suivant supporteront ensemble la totalité des dépenses prévues par les arrangements
-budgétaires que la Conférence pourra adopter conformément au paragraphe 1 du
-présent article.
-3. Les contributions des Etats visés au paragraphe 2 du présent article seront
-d’abord fixées à titre provisoire, selon les besoins, conformément à l’article VII, 1.
-A la fin de la période visée au paragraphe 1 du présent article, une répartition définitive aura lieu entre ces Etats sur la base des dépenses effectives. Toute somme
-versée par un Membre en plus du montant ainsi fixé rétroactivement sera portée à
-son crédit.
+budgétaires que la Conférence pourra adopter conformément au par. 1 du présent
+article.
+3. Les contributions des Etats visés au par. 2 du présent article seront d’abord fixées
+à titre provisoire, selon les besoins, conformément à l’art. VII, 1. A la fin de la
+période visée au par. 1 du présent article, une répartition définitive aura lieu entre
+ces Etats sur la base des dépenses effectives. Toute somme versée par un Membre en
+plus du montant ainsi fixé rétroactivement sera portée à son crédit.
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés à cet effet, ont
 signé le présent Accord.
 Fait à Genève, ce 13 février 1969, dans les langues française, anglaise et allemande,
 les trois textes faisant également foi, en un exemplaire unique qui sera déposé dans
-les archives du Gouvernement suisse, lequel en délivrera des copies certifiées conformes aux Etats signataires et adhérents.
+les archives du Gouvernement suisse, lequel en délivrera des copies certifiées
+conformes aux Etats signataires et adhérents.
 (Suivent les signatures)
 
 7
@@ -424,24 +432,23 @@ Annexe
 Barème des contributions établi par le CERN,
 pour l’année 1967, sur la base de la moyenne des revenus
 nationaux des années 1962 à 1964
-Ce barème est mentionné ici exclusivement aux fins de l’alinéa a) du paragraphe 4
-de l’article XI. Il ne préjuge en aucune façon les décisions qui devront être prises par
-la Conférence en vertu du paragraphe 1 de l’article VII au sujet des barèmes futurs
-des contributions.
+Ce barème est mentionné ici exclusivement aux fins de l’al. a) du par. 4 de l’art. XI.
+Il ne préjuge en aucune façon les décisions qui devront être prises par la Conférence
+en vertu du par. 1 de l’art. VII au sujet des barèmes futurs des contributions.
 %
-Autriche .........................................................................................................
-Belgique .........................................................................................................
-Danemark .......................................................................................................
-Espagne ..........................................................................................................
-France .............................................................................................................
-Grèce ..............................................................................................................
-Italie ...............................................................................................................
-Norvège ..........................................................................................................
-Pays-Bas .........................................................................................................
-République fédérale d’Allemagne .................................................................
-Royaume-Uni de Grande-Bretagne et d’Irlande du Nord ..............................
-Suède ..............................................................................................................
-Suisse .............................................................................................................
+Autriche
+Belgique
+Danemark
+Espagne
+France
+Grèce
+Italie
+Norvège
+Pays-Bas
+République fédérale d’Allemagne
+Royaume-Uni de Grande-Bretagne et d’Irlande du Nord
+Suède
+Suisse
 
 1,87
 3,51
@@ -464,7 +471,7 @@ Suisse .........................................................................
 
 Conférence européenne de biologie moléculaire
 
-Champ d’application de l’accord le 8 juillet 2004
+Champ d’application le 16 juin 20093
 Etats parties
 
 Ratification
@@ -475,6 +482,7 @@ Autriche
 Croatie
 Danemark
 Espagne
+Estonie
 Finlande
 France
 Grèce
@@ -483,12 +491,14 @@ Irlande
 Islande
 Israël
 Italie*
+Luxembourg
 Norvège
 Pays-Bas*
 Pologne
 Portugal
 République tchèque
 Royaume-Uni*
+Slovaquie
 Slovénie
 Suède
 Suisse
@@ -499,6 +509,7 @@ Turquie
 2 mars
 10 avril
 10 novembre
+30 janvier
 21 juin
 31 décembre
 11 février
@@ -507,12 +518,14 @@ Turquie
 20 février
 1er septembre
 20 juin
+25 octobre
 27 janvier
 10 février
 1er novembre
 7 février
 11 octobre
 2 avril
+30 mai
 24 juin
 13 février
 24 novembre
@@ -527,6 +540,7 @@ Entrée en vigueur
 1998 A
 1970
 1970
+2006 A
 1977 A
 1969
 1972
@@ -535,12 +549,14 @@ Entrée en vigueur
 1978 A
 1970 A
 1972
+2007 A
 1970
 1970
 1999 A
 1994 A
 1994 A
 1970
+2007 A
 1997 A
 1969
 1969
@@ -551,6 +567,7 @@ Entrée en vigueur
 2 mars
 10 avril
 10 novembre
+30 janvier
 21 juin
 2 avril
 11 février
@@ -559,12 +576,14 @@ Entrée en vigueur
 20 février
 1er septembre
 20 juin
+25 octobre
 2 avril
 2 avril
 1er novembre
 7 février
 11 octobre
 2 avril
+30 mai
 24 juin
 2 avril
 2 avril
@@ -575,6 +594,7 @@ Entrée en vigueur
 1998
 1970
 1970
+2006
 1977
 1970
 1972
@@ -583,12 +603,14 @@ Entrée en vigueur
 1978
 1970
 1972
+2007
 1970
 1970
 1999
 1994
 1994
 1970
+2007
 1997
 1970
 1970
@@ -600,30 +622,31 @@ Réserves et déclarations
 Italie
 Par note du 13 février 1969, en cours de négociation, la mission permanente d’Italie
 auprès des organisations internationales à Genève a fait connaître qu’en relation
-avec l’article VII de l’Accord institutif de la Conférence européenne de biologie
-moléculaire, la contribution financière italienne doit être considérée comme limitée à
-une quote-part de 69 804 $ (soixante-neuf mille huit cent quatre dollars) équivalant à
-11,08 pour cent du budget total prévu.
-Pays-Bas
-En procédant à la signature, le plénipotentiaire des Pays-Bas a déclaré que l’accord
-ne s’appliquera pour le moment qu’au territoire du Royaume situé en Europe et aux
-Antilles Néerlandaises.
+avec l’art. VII de l’Accord institutif de la Conférence européenne de biologie moléculaire, la contribution financière italienne doit être considérée comme limitée à une
+quote-part de 69 804 $ (soixante-neuf mille huit cent quatre dollars) équivalant à
+11,08 % du budget total prévu.
+3
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 9
 
 0.421.09
 
 Science et recherche
 
+Pays-Bas
+En procédant à la signature, le plénipotentiaire des Pays-Bas a déclaré que l’accord
+ne s’appliquera pour le moment qu’au territoire du Royaume situé en Europe et aux
+Antilles Néerlandaises.
 Royaume-Uni
 Lors de la signature de l’accord, le Royaume-Uni a fait la déclaration suivante
 qu’elle a confirmée en déposant ses instruments de ratification:
 «En signant le présent Accord, je déclare, au nom de mon Gouvernement, qu’il doit
-être entendu que, conformément à la déclaration faite par le représentant du
-Royaume-Uni le 25 janvier 1968, lors de la deuxième session de la Conférence
-préparatoire, les dispositions de l’Accord doivent être comprises en ce sens que, lors
-de l’établissement du barème des contributions à la Conférence européenne de
-biologie moléculaire, il sera tenu dûment compte de la dévaluation de la livre sterling intervenue en novembre 1967, soit par conversion dans les statistiques sur le
-revenu national net au taux de change applicable au moment de l’établissement de ce
-barème, soit par toute autre méthode équivalente.»
+être entendu que, conformément à la déclaration faite par le représentant du Royaume-Uni le 25 janvier 1968, lors de la deuxième session de la Conférence préparatoire, les dispositions de l’Accord doivent être comprises en ce sens que, lors de
+l’établissement du barème des contributions à la Conférence européenne de biologie
+moléculaire, il sera tenu dûment compte de la dévaluation de la livre sterling intervenue en novembre 1967, soit par conversion dans les statistiques sur le revenu
+national net au taux de change applicable au moment de l’établissement de ce barème, soit par toute autre méthode équivalente.»
 
 10
