@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2009-02-13"
-source: "https://www.lexfind.ch/tolv/123297/it"
+version: "2009-06-16"
+source: "https://www.lexfind.ch/tolv/123301/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4915,13 +4915,16 @@ territori esposti a pericoli naturali
 
 CdS
 
-DA
+Ufficio pericoli naturali,
+incendi e progetti
 
 NO
 
 L
 
 7.1.2.1
+
+R
 
 7
 
@@ -4934,6 +4937,12 @@ SG
 
 NO
 
+7.1.2.1.1 47
+
+violazioni materiali
+
+NO
+
 R
 
 7.1.2.1.1 52
@@ -4943,8 +4952,8 @@ nei Comuni
 
 Ufficio delle domande di
 costruzione
-
-NO
+Ufficio delle domande di
+costruzione
 
 L
 
@@ -5163,6 +5172,12 @@ Sezione della mobilità
 
 NO
 
+DT
+
+NO
+
+NO
+
 L
 
 7.2.1.4
@@ -5172,8 +5187,6 @@ L
 piano finanziario per nuovi sentieri
 
 Sezione della mobilità
-
-NO
 
 NO
 
@@ -5399,9 +5412,11 @@ L
 8 cpv. 2 revoca della patente ottenuta in
 contrasto all’art. 8 L CC
 
-DT
-
 Ufficio caccia e pesca
+
+NO
+
+DT
 
 NO
 
@@ -5412,16 +5427,8 @@ L
 17 lett.
 a
 
-CdS
-
-DA
-
-NO
-
 estensione provvisoria dei periodi di
 caccia
-
-NO
 
 L
 
@@ -5429,6 +5436,20 @@ L
 
 34 cpv.
 4
+
+L
+
+8.5.1.1
+
+L
+
+8.5.1.1
+
+L
+
+DA
+
+NO
 
 rilascio del permesso per l’uso di
 DT
@@ -5441,9 +5462,10 @@ Ufficio caccia e pesca
 
 NO
 
-L
-
-8.5.1.1
+36 cpv.
+1
+36 cpv.
+2
 
 corsi, formazione, ricerca
 
@@ -5453,23 +5475,12 @@ Ufficio caccia e pesca
 
 NO
 
-L
-
-8.5.1.1
-
-36 cpv.
-1
-36 cpv.
-2
-
 deroghe a scopo di studio riguardanti CdS
 animali cacciabili
 
 Ufficio caccia e pesca
 
 NO
-
-L
 
 8.5.1.1
 
@@ -5545,6 +5556,8 @@ NO
 richiesta di risarcimento dei danni al
 patrimonio faunistico in assenza di
 procedura contravvenzionale
+
+CdS
 
 NO
 
@@ -6219,8 +6232,8 @@ B U 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3
 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005, 452; BU
 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006, 259; BU 2006, 308; BU
 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; B U 2007,
-616; BU 2008, 205; BU 2008, 703; BU 2009, 107.
-L’allegato è aggiornato al 13 febbraio 2009.
+616; BU 2008, 205; BU 2008, 703; BU 2009, 107; BU 2009, 168; BU 2009, 254.
+L’allegato è aggiornato al 16 giugno 2009.
 
 [1] Ora R sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
 [2] Validità sospesa per mandati esterni superiori a fr. 5000.--, risoluzione governativa del 28 aprile
