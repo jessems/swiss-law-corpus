@@ -4,13 +4,12 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accordo del 10 maggio 1973 istitutivo del Laboratorio europeo di biologia molecolare (con All.)"
 lang: "it"
-version: "2004-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20040709/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20040709-it-pdf-a.pdf"
+version: "2009-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20090616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20090616-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.421.091
-
 Traduzione1
 
 Accordo
@@ -21,7 +20,7 @@ Approvato dall’Assemblea federale il 12 dicembre 19732
 Istrumento di ratificazione depositato dalla Svizzera il 14 dicembre 1973
 Entrato in vigore per la Svizzera il 4 luglio 1974
 
-(Stato 14 settembre 2004)
+(Stato 16 giugno 2009)
 
 La Repubblica d’Austria, il Regno di Danimarca, la Repubblica francese,
 la Repubblica federale di Germania, lo Stato d’Israele, la Repubblica italiana,
@@ -50,13 +49,13 @@ molecolare, come ente intergovernativo, denominato qui di seguito «il Laborator
 (2) Sede del Laboratorio è Heidelberg, Repubblica federale di Germania.
 
 RU 1974 1332; FF 1973 II 29
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta
 2
 RU 1974 1331
 3
 RS 0.421.09
-1
 
 1
 
@@ -67,8 +66,7 @@ Scienza e ricerca
 
 Finalità e mezzi
 
-(1) Il Laboratorio incrementa la cooperazione tra gli Stati europei nella ricerca
-fondamentale, la messa in punto di un’attrezzatura moderna e lo sviluppo d’un insegnamento approfondito in biologia molecolare, come anche nelle altre discipline
+(1) Il Laboratorio incrementa la cooperazione tra gli Stati europei nella ricerca fondamentale, la messa in punto di un’attrezzatura moderna e lo sviluppo d’un insegnamento approfondito in biologia molecolare, come anche nelle altre discipline
 essenzialmente connesse; all’uopo si sforza di concentrare le proprie attività su
 compiti che già non siano, abitualmente o agevolmente, effettuati in istituti nazionali.
 I risultati dei lavori sperimentali e teorici del Laboratorio vanno pubblicati o
@@ -91,8 +89,7 @@ d)
 
 una formazione ed un insegnamento approfonditi.
 
-(3) Il Laboratorio può approntare e gestire gli impianti necessari ai fini del suo
-programma.
+(3) Il Laboratorio può approntare e gestire gli impianti necessari ai fini del suo programma.
 Il Laboratorio comprende:
 a)
 
@@ -172,13 +169,11 @@ degli obblighi e delle spese per il periodo precitato. Il suddetto periodo ed il
 suddetto montante non possono venir modificati successivamente se non per
 decisione del Consiglio, presa all’unanimità dei Membri presenti e votanti.
 Scaduto il periodo suddetto, il Consiglio determina nello stesso modo il
-massimo dei crediti destinati a un nuovo periodo definito dal Consiglio
-stesso;
+massimo dei crediti destinati a un nuovo periodo definito dal Consiglio stesso;
 
 c)
 
-adotta il preventivo annuo con la maggioranza dei due terzi dei Membri
-presenti e votanti, sotto riserva sia che l’insieme dei contributi dei Membri
+adotta il preventivo annuo con la maggioranza dei due terzi dei Membri presenti e votanti, sotto riserva sia che l’insieme dei contributi dei Membri
 costituisca almeno i due terzi del totale dei contributi al preventivo del Laboratorio, sia che i Membri presenti e votanti si pronuncino favorevolmente
 all’unanimità meno uno;
 
@@ -191,15 +186,15 @@ e)
 
 adotta il Regolamento finanziario del Laboratorio con la maggioranza dei due
 terzi dei Membri presenti e votanti;
+
+f)
+
+approva e pubblica i conti annui controllati;
 3
 
 0.421.091
 
 Scienza e ricerca
-
-f)
-
-approva e pubblica i conti annui controllati;
 
 g)
 
@@ -315,9 +310,9 @@ approvato dal Consiglio, conformemente al paragrafo (3) g) dell’Articolo VI.
 (4) Il Direttore generale è coadiuvato dal personale scientifico, tecnico, amministrativo e di segreteria autorizzato dal Consiglio.
 (5) Il Direttore generale nomina e licenzia il personale. E Consiglio approva la
 nomina e il licenziamento del personale superiore, definito come tale nello Statuto del
-personale. Ogni nomina ed ogni licenziamento vanno fatti giusta lo Statuto del
-personale. Ogni persona, estranea al personale, invitata a lavorare presso il Laboratorio, cade sotto l’autorità del Direttore generale e sotto l’insieme delle condizioni
-generali approvate dal Consiglio.
+personale. Ogni nomina ed ogni licenziamento vanno fatti giusta lo Statuto del personale. Ogni persona, estranea al personale, invitata a lavorare presso il Laboratorio,
+cade sotto l’autorità del Direttore generale e sotto l’insieme delle condizioni generali
+approvate dal Consiglio.
 (6) Ciascun Stato Membro rispetta, per quanto concerne il Laboratorio, il carattere
 strettamente internazionale delle responsabilità del Direttore generale e del personale.
 Questi, nell’esercizio delle loro funzioni, non sono tenuti né a sollecitare né a ricevere
@@ -326,9 +321,7 @@ Art. VIII
 
 Comitato consultivo scientifico
 
-(1) Il Comitato consultivo scientifico, istituito conformemente al paragrafo (7)
-dell’Articolo VI, dà dei pareri al Consiglio, segnatamente per quanto concerne le
-proposte del Direttore generale sull’esecuzione del programma del Laboratorio.
+(1) Il Comitato consultivo scientifico, istituito conformemente al paragrafo (7) dell’Articolo VI, dà dei pareri al Consiglio, segnatamente per quanto concerne le proposte del Direttore generale sull’esecuzione del programma del Laboratorio.
 
 5
 
@@ -381,11 +374,9 @@ di ciascun membro durante i tre ultimi anni civili per i quali si dispone di sta
 (2) Il Consiglio può decidere, con la maggioranza dei due terzi dei membri, di tener
 conto di eventuali circostanze speciali, proprie a un membro, onde modificarne in
 conseguenza il contributo. Per l’applicazione del presente disposto, si considera
-segnatamente che si è in presenza di «circostanze speciali» allorché il reddito nazionale per abitante di un membro risulta inferiore ad una somma determinata dal
-Consiglio con la maggioranza dei due terzi, oppure risulta tale che un membro è
-tenuto a contribuire per oltre il 30 per cento dell’ammontare sociale dei contributi
-stabiliti dal Consiglio, giusta la scala menzionata nel paragrafo (1) del presente
-Articolo.
+segnatamente che si è in presenza di «circostanze speciali» allorché il reddito nazionale per abitante di un membro risulta inferiore ad una somma determinata dal Consiglio con la maggioranza dei due terzi, oppure risulta tale che un membro è tenuto a
+contribuire per oltre il 30 per cento dell’ammontare sociale dei contributi stabiliti dal
+Consiglio, giusta la scala menzionata nel paragrafo (1) del presente Articolo.
 
 6
 
@@ -395,8 +386,7 @@ Laboratorio europeo di biologia molecolare
 
 (3) a) Gli Stati, che si fanno partecipi del presente Accordo dopo il 31 dicembre
 dell’anno della sua entrata in vigore, pagano, oltre al loro contributo alle spese
-future in capitale e alle spese correnti di funzionamento, un contributo
-speciale sulle spese in capitale precedentemente sostenute dal Laboratorio.
+future in capitale e alle spese correnti di funzionamento, un contributo speciale sulle spese in capitale precedentemente sostenute dal Laboratorio.
 L’ammontare di questo contributo speciale è stabilito dal Consiglio con la
 maggioranza dei due terzi di tutti i membri.
 b)
@@ -437,20 +427,18 @@ qualunque parte in lite, sottoposta alla Corte Internazionale di Giustizia, tran
 membri interessati non abbiano convenuto altro modo di composizione, in un termine
 di tre mesi a partire dalla data nella quale il presidente del Consiglio constata che la
 vertenza non può essere composta tramite i buoni uffici del medesimo.
-Art. XIII
-
-Emendamenti
-
-(1) Qualunque proposta di uno Stato membro intesa ad emendare il presente Accordo
-va inserita nell’ordine del giorno della sessione ordinaria del Consiglio imme-
 
 7
 
 0.421.091
+Art. XIII
 
 Scienza e ricerca
 
-diatamente successiva al deposito della proposta presso il Direttore generale. Tale
+Emendamenti
+
+(1) Qualunque proposta di uno Stato membro intesa ad emendare il presente Accordo
+va inserita nell’ordine del giorno della sessione ordinaria del Consiglio immediatamente successiva al deposito della proposta presso il Direttore generale. Tale
 proposta può pure formare oggetto di una sessione straordinaria.
 (2) Ogni emendamento all’Accordo esige l’accettazione unanime degli Stati membri.
 Questi notificano tale loro accettazione per iscritto al Governo svizzero.
@@ -465,8 +453,7 @@ riserva d’eventuali intese conchiuse tra i membri al momento della dissoluzion
 Stato, sul cui territorio il Laboratorio ha sede, è incaricato della liquidazione. Tranne
 contraria decisione dei membri, l’attivo va ripartito tra gli Stati che sono membri del
 Laboratorio all’epoca della dissoluzione, in proporzione dei pagamenti da essi
-effettuati. Se v’è un passivo, questo è addossato ai detti Stati al pro rata dei loro
-contributi stabiliti per l’esercizio finanziario in corso.
+effettuati. Se v’è un passivo, questo è addossato ai detti Stati al pro rata dei loro contributi stabiliti per l’esercizio finanziario in corso.
 Art. XV
 
 Firma, ratifica, adesione, entrata in vigore
@@ -480,41 +467,40 @@ strumenti vanno depositati presso il Governo svizzero.
 Accordo può aderirvi in qualunque momento successivo.
 b)
 
-La cessazione dell’Accordo istitutivo della CEBM non impedisce che al
-presente Accordo abbia ad aderire uno Stato già partecipe dell’Accordo istitutivo della CEBM, oppure già ammesso, per decisione presa giusta il paragrafo (2) dell’Articolo III del medesimo, ad aderirvi.
+La cessazione dell’Accordo istitutivo della CEBM non impedisce che al presente Accordo abbia ad aderire uno Stato già partecipe dell’Accordo istitutivo
+della CEBM, oppure già ammesso, per decisione presa giusta il paragrafo (2)
+dell’Articolo III del medesimo, ad aderirvi.
 
 c)
 
 Gli strumenti d’adesione vanno depositati presso il Governo svizzero.
 
-(4) a) Il presente Accordo entrerà in vigore non appena sarà stato ratificato, accettato o approvato dalla maggioranza degli Stati elencati nel Preambolo,
-compreso lo Stato sul cui territorio ha sede il Laboratorio e con riserva che
+(4) a) Il presente Accordo entrerà in vigore non appena sarà stato ratificato, accettato o approvato dalla maggioranza degli Stati elencati nel Preambolo, compreso lo Stato sul cui territorio ha sede il Laboratorio e con riserva che
 l’insieme dei contributi dei detti Stati rappresenti almeno il 70 per cento del
 totale dei contributi figuranti nella scala recata in allegato.
+b)
 
 8
-
-b)
 
 Dopo la sua entrata in vigore giusta il paragrafo (4) a) qui sopra, il presente
 Accordo entrerà in vigore, per qualunque Stato firmatario che lo ratifichi,
 l’accetti o l’approvi successivamente, alla data del deposito dello strumento di
 ratifica, d’accettazione o d’approvazione.
 
+Laboratorio europeo di biologia molecolare
+
+0.421.091
+
 c)
 
 Per qualunque Stato aderente al presente Accordo, questo entrerà in vigore
 alla data del deposito dello strumento d’adesione.
-
-Laboratorio europeo di biologia molecolare
 
 d)
 
 i)
 
 ii)
-
-0.421.091
 
 Il presente Accordo resterà inizialmente in vigore per un periodo di sette
 anni. Successivamente resterà vigente per una durata indeterminata, a
@@ -569,13 +555,7 @@ ogni recesso dal presente Accordo.
 
 (2) All’entrata in vigore del presente Accordo, il Governo svizzero lo fa registrare
 presso la Segreteria delle Nazioni Unite, conformemente all’articolo 102 della Carta4.
-Art. XVIII
 
-Disposizioni transitorie
-
-(1) Per il periodo che inizia all’entrata in vigore del presente Accordo e cessa il
-31 dicembre seguente, tocca al Consiglio prendere le disposizioni concernenti il
-preventivo, e le spese sono coperte mediante contributi dei membri, fissati conformemente ai due paragrafi seguenti.
 4
 
 RS 0.120
@@ -583,9 +563,15 @@ RS 0.120
 9
 
 0.421.091
+Art. XVIII
 
 Scienza e ricerca
 
+Disposizioni transitorie
+
+(1) Per il periodo che inizia all’entrata in vigore del presente Accordo e cessa il
+31 dicembre seguente, tocca al Consiglio prendere le disposizioni concernenti il
+preventivo, e le spese sono coperte mediante contributi dei membri, fissati conformemente ai due paragrafi seguenti.
 (2) Gli Stati partecipi del presente Accordo alla data della sua entrata in vigore e gli
 Stati che ne saranno divenuti parte prima del 31 dicembre successivo, si addossano
 insieme la totalità delle spese previste dalle disposizioni finanziarie che il Consiglio
@@ -620,16 +606,16 @@ Consiglio dovesse prendere giusta il paragrafo (1) dell’Articolo X e che doves
 concernere le future scale di contributi.
 %
 
-Austria ..........................................................................................................
-Danimarca .....................................................................................................
-Francia ..........................................................................................................
-Israele ............................................................................................................
-Italia ..............................................................................................................
-Paesi Bassi ....................................................................................................
-Regno Unito della Gran Bretagna e d’Irlanda del Nord ...............................
-Repubblica federale di Germania .................................................................
-Svezia ............................................................................................................
-Svizzera ........................................................................................................
+Austria
+Danimarca
+Francia
+Israele
+Italia
+Paesi Bassi
+Regno Unito della Gran Bretagna e d’Irlanda del Nord
+Repubblica federale di Germania
+Svezia
+Svizzera
 
 2,063
 2,282
@@ -649,21 +635,24 @@ Svizzera .......................................................................
 
 Scienza e ricerca
 
-Campo d'applicazione dell’accordo il 9 luglio 2004
+Campo d'applicazione il 16 giugno 20095
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria
+Croazia
 Danimarca
 Finlandia
 Francia
 Germania
 Grecia
 Irlanda
+Islanda
 Israele
 Italia
+Lussemburgo
 Norvegia
 Paesi Bassi*
 Portogallo
@@ -673,14 +662,17 @@ Svezia
 Svizzera
 
 26 settembre
+29 agosto
 12 novembre
 19 giugno
 4 luglio
 10 ottobre
 13 maggio
 21 novembre
+26 febbraio
 17 aprile
 28 giugno
+25 ottobre
 8 ottobre
 13 marzo
 11 febbraio
@@ -694,14 +686,17 @@ Svizzera
 Entrata in vigore
 
 1975
+2006 A
 1973
 1985 A
 1974
 1973
 1985 A
 2003 A
+2007 A
 1974
 1976
+2007 A
 1986 A
 1974
 1999
@@ -711,14 +706,17 @@ Entrata in vigore
 1973
 
 26 settembre
+29 agosto
 4 luglio
 19 giugno
 4 luglio
 4 luglio
 13 maggio
 21 novembre
+26 febbraio
 4 luglio
 28 giugno
+25 ottobre
 8 ottobre
 4 luglio
 11 febbraio
@@ -728,14 +726,17 @@ Entrata in vigore
 4 luglio
 
 1975
+2006
 1974
 1985
 1974
 1974
 1985
 2003
+2007
 1974
 1976
+2007
 1986
 1974
 1999
@@ -757,4 +758,9 @@ l’applicazione, su domanda del Governo del Surinam o del Governo delle Antille
 Olandesi, a questi Paesi, a decorrere dal deposito dello strumento di ratificazione da
 parte del Regno, oppure a decorrere da una successiva data.
 
+5
+
 12
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
