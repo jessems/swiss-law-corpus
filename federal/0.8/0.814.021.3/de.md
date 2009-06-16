@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20071004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20071004-de-pdf-a.pdf"
+version: "2009-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20090617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20090617-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 9. Januar 2008)
+(Stand am 9. August 2009)
 
 Art. 1
 
@@ -31,7 +31,7 @@ Nach Artikel 4 Absatz 1ter des Protokolls3 wird folgender Absatz eingefügt:
 1quater. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
 Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der
 nicht Vertragspartei des Protokolls ist.
-B. Artikel 4 Absatz2quater
+B. Artikel 4 Absatz 2quater
 Nach Artikel 4 Absatz 2ter des Protokolls wird folgender Absatz eingefügt:
 2quater. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
 Vertragspartei die Ausfuhr des geregelten Stoffes in Anlage E in jeden Staat, der
@@ -64,8 +64,7 @@ SR 0.814.021
 Schutz des ökologischen Gleichgewichts
 
 die von den Vertragsparteien einvernehmlich als wesentlich erachtet worden sind,
-einzustellen, so verbietet sie die Ausfuhr gebrauchter, wiederverwerteter und
-zurückgewonnener Mengen dieses Stoffes, sofern die Ausfuhr nicht zum Zweck der
+einzustellen, so verbietet sie die Ausfuhr gebrauchter, wiederverwerteter und zurückgewonnener Mengen dieses Stoffes, sofern die Ausfuhr nicht zum Zweck der
 Vernichtung geschieht.
 2. Absatz 1 dieses Artikels gilt unbeschadet der Wirkungsweise des Artikels 11 des
 Übereinkommens und des nach Artikel 8 des Protokolls entwickelten Nichteinhaltungsverfahrens.
@@ -122,7 +121,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 9. Januar 20084
+Geltungsbereich am 9. August 20094
 Vertragsstaaten
 
 Ratifikation
@@ -134,9 +133,11 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
 Australien
 Bahamas
@@ -145,10 +146,13 @@ Bangladesch
 Barbados
 Belarus
 Belgien
+Belize
+Benin
 Bhutan
 Bolivien
 Bosnien und Herzegowina
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -163,13 +167,6 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
-Fidschi
-Finnland
-Frankreich
-Gabun
-Georgien
 
 17. Juni
 2004 B
@@ -179,12 +176,15 @@ Georgien
 2006 B
 6. August
 2007
+26. Januar
+2009 B
 10. Februar
 2000
 11. Juli
 2007 B
 15. Februar
 2001
+18. Dezember 2008
 28. September 2000
 5. Januar
 1999
@@ -199,6 +199,9 @@ Georgien
 2007
 11. August
 2004
+17. Januar
+2008
+16. November 2007
 23. August
 2004 B
 12. April
@@ -207,6 +210,8 @@ Georgien
 2003 B
 30. Juni
 2004
+3. März
+2009 B
 24. November 1999
 11. November 2002
 18. Oktober 2001
@@ -233,9 +238,11 @@ Georgien
 18. Oktober
 23. August
 4. November
+26. April
 10. Mai
 9. Oktober
 16. Mai
+18. März
 27. Dezember
 10. November
 14. Juni
@@ -244,10 +251,13 @@ Georgien
 10. März
 11. Juni
 9. November
+16. April
+14. Februar
 21. November
 10. November
 9. November
 28. September
+1. Juni
 22. Februar
 9. Februar
 16. Januar
@@ -263,13 +273,19 @@ Georgien
 3. Oktober
 10. Juli
 
+4
+
+4
+
 2004
 2000
 2006
 2007
+2009
 2000
 2007
 2001
+2009
 2000
 1999
 2005
@@ -278,10 +294,13 @@ Georgien
 2003
 2007
 2004
+2008
+2008
 2004
 1999
 2003
 2004
+2009
 2000
 2003
 2002
@@ -297,49 +316,21 @@ Georgien
 2005
 2003
 
-17. November 2000
-19. Februar
-2007 B
-18. Juni
-2001
-25. Juli
-2003
-4. Dezember 2000 B
-12. Juli
-2000 B
-
-15. Februar
-20. Mai
-16. September
-23. Oktober
-4. März
-10. Oktober
-
-2001
-2007
-2001
-2003
-2001
-2000
-
-4
-
-4
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
-0.814.021.3
-
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
+Europäische Gemeinschaft
+(EG/EU/EWG)
+Fidschi
+Finnland
+Frankreich
+Gabun
+Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
@@ -347,9 +338,11 @@ Guatemala
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -362,6 +355,7 @@ Jordanien
 Kambodscha
 Kanada
 Kap Verde
+Katar
 Kenia
 Kirgisistan
 Kiribati
@@ -374,18 +368,26 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Laos
-Lettland
-Libanon
-Liberia
-Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
-Malaysia
-Malediven
-Mali
 
+0.814.021.3
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+17. November 2000
+19. Februar
+2007 B
+18. Juni
+2001
+25. Juli
+2003
+4. Dezember 2000 B
+30. April
+2008
+12. Juli
+2000 B
 8. August
 2005 B
 20. Mai
@@ -399,11 +401,15 @@ Mali
 1999
 29. März
 2000 B
+5. Mai
+2008 B
 14. September 2007 B
 3. März
 2003 B
 26. Januar
 2006
+25. Juni
+2008 B
 17. Oktober
 2001
 6. Oktober
@@ -427,6 +433,8 @@ Mali
 1998
 31. Juli
 2001 B
+29. Januar
+2009
 12. Juli
 2000
 13. Mai
@@ -447,26 +455,20 @@ Mali
 12. September 2005
 13. Juni
 2003 B
-28. Juni
-2006 B
-14. Juni
-2002
-31. Juli
-2000 B
-30. November 2004 B
-23. Dezember 2003
-17. März
-2004
-8. Februar
-1999
-16. Januar
-2002 B
-26. Oktober
-2001
-27. September 2001
-7. März
-2003
 
+15. Februar
+2001
+20. Mai
+2007
+16. September 2001
+23. Oktober
+2003
+4. März
+2001
+29. Juli
+2008
+10. Oktober
+2000
 6. November 2005
 10. November 1999
 27. April
@@ -478,11 +480,14 @@ Mali
 10. November 1999
 27. Juni
 2000
+3. August
+2008
 13. Dezember 2007
 1. Juni
 2003
 26. April
 2006
+23. September 2008
 15. Januar
 2002
 4. Januar
@@ -503,6 +508,8 @@ Mali
 10. November 1999
 29. Oktober
 2001
+29. April
+2009
 10. Oktober
 2000
 11. August
@@ -521,24 +528,6 @@ Mali
 7. Dezember 2000
 11. Dezember 2005
 11. September 2003
-26. September 2006
-12. September 2002
-29. Oktober
-2000
-28. Februar
-2005
-22. März
-2004
-15. Juni
-2004
-10. November 1999
-16. April
-2002
-24. Januar
-2002
-26. Dezember 2001
-5. Juni
-2003
 5
 
 0.814.021.3
@@ -552,6 +541,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos
+Lettland
+Libanon
+Liberia
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
 Malta
 Marshallinseln
 Mauretanien
@@ -578,26 +579,35 @@ Pakistan
 Palau
 Panama
 Paraguay
+Peru
 Philippinen
 Polen
 Portugal
 Ruanda
 Rumänien
 Russland
-Salomoninseln
-Sambia
-Samoa
-São Tomé und Príncipe
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Singapur
-Slowakei
-Slowenien
 
+28. Juni
+2006 B
+14. Juni
+2002
+31. Juli
+2000 B
+30. November 2004 B
+23. Dezember 2003
+17. März
+2004
+8. Februar
+1999
+16. Januar
+2002 B
+27. Februar
+2009
+26. Oktober
+2001
+27. September 2001
+7. März
+2003
 22. Dezember 2003
 27. Januar
 2003 B
@@ -643,6 +653,8 @@ Slowenien
 1999
 27. April
 2001
+20. Mai
+2008 B
 23. Mai
 2006
 6. Dezember 1999
@@ -653,29 +665,27 @@ Slowenien
 21. Mai
 2001
 14. Dezember 2005
-17. August
-1999 B
-11. Oktober
-2007 B
-4. Oktober
-2001
-19. November 2001 B
-12. Juli
-1999
-28. August
-2002
-12. August
-1999 B
-22. März
-2005 B
-26. August
-2002 B
-29. August
-2001 B
-22. September 2000 B
-3. November 1999
-15. November 1999
 
+26. September 2006
+12. September 2002
+29. Oktober
+2000
+28. Februar
+2005
+22. März
+2004
+15. Juni
+2004
+10. November 1999
+16. April
+2002
+28. Mai
+2009
+24. Januar
+2002
+26. Dezember 2001
+5. Juni
+2003
 21. März
 2004
 27. April
@@ -718,6 +728,8 @@ Slowenien
 10. November 1999
 26. Juli
 2001
+18. August
+2008
 21. August
 2006
 5. März
@@ -730,25 +742,6 @@ Slowenien
 2001
 14. März
 2006
-15. November 1999
-9. Januar
-2008
-2. Januar
-2002
-17. Februar
-2002
-10. November 1999
-26. November 2002
-10. November 1999
-20. Juni
-2005
-24. November 2002
-27. November 2001
-21. Dezember 2000
-1. Februar
-2000
-13. Februar
-2000
 
 6
 
@@ -763,6 +756,21 @@ Beitritt (B)
 
 Inkrafttreten
 
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
 Somalia
 Spanien
 Sri Lanka
@@ -773,6 +781,7 @@ Sudan
 Suriname
 Swasiland
 Syrien
+Tadschikistan
 Tansania
 Thailand
 Togo
@@ -782,6 +791,7 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Tuvalu
 Uganda
 Ukraine
@@ -791,10 +801,33 @@ Usbekistan
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich
-Vietnam
-Zypern
 
+11. Mai
+2009 B
+17. August
+1999 B
+11. Oktober
+2007 B
+4. Oktober
+2001
+23. April
+2009 B
+19. November 2001 B
+12. Juli
+1999
+28. August
+2002
+12. August
+1999 B
+22. März
+2005 B
+26. August
+2002 B
+29. August
+2001 B
+22. September 2000 B
+3. November 1999
+15. November 1999
 1. August
 2001 B
 11. Mai
@@ -812,6 +845,8 @@ Zypern
 2006 B
 16. Dezember 2005 B
 30. November 1999 B
+7. Mai
+2009 B
 6. Dezember 2002
 23. Juni
 2003
@@ -822,10 +857,10 @@ Zypern
 30. Mai
 2001
 5. November 1999
-19. Oktober
-1999
-24. Oktober
-2003
+19. Oktober 1999
+24. Oktober 2003
+28. März
+2008 B
 31. August
 2000
 23. November 1999 B
@@ -835,82 +870,147 @@ Zypern
 1999
 16. Februar
 2000 B
-31. Oktober
-2006
+31. Oktober 2006
 13. Mai
 2002
 16. Februar
 2005 B
-1. Oktober
-2003
-12. Oktober
-2001
-3. Dezember 2004
-2. Juni
-2003
+1. Oktober 2003
 
+9. August
+15. November
+9. Januar
+2. Januar
+22. Juli
+17. Februar
+10. November
+26. November
+10. November
+20. Juni
+24. November
+27. November
+21. Dezember
+1. Februar
+13. Februar
 30. Oktober
-2001
-10. November 1999
-18. November 1999
-10. November 1999
-22. November 1999
+10. November
+18. November
+10. November
+22. November
 9. Februar
-2005
 16. August
-2004
 27. Juni
-2006
 16. März
-2006
 28. Februar
-2000
+5. August
 6. März
-2003
-22. September 2003
+22. September
 24. Februar
-2002
 24. Februar
-2004
-10. November 1999
+10. November
 28. August
-2001
 3. Februar
-2000
 17. Januar
-2000
 24. Januar
-2004
-29. November 2000
+26. Juni
+29. November
 21. Februar
-2000
 2. August
-2007
-10. November 1999
+10. November
 16. Mai
-2000
 29. Januar
-2007
 11. August
-2002
 17. Mai
-2005
-30. Dezember 2003
-10. Januar
+30. Dezember
+
+2009
+1999
+2008
 2002
-3. März
+2009
+2002
+1999
+2002
+1999
 2005
-31. August
+2002
+2001
+2000
+2000
+2000
+2001
+1999
+1999
+1999
+1999
+2005
+2004
+2006
+2006
+2000
+2009
 2003
-
-a
-
-Die Änd. gilt nicht für die Färöer.
-
+2003
+2002
+2004
+1999
+2001
+2000
+2000
+2004
+2008
+2000
+2000
+2007
+1999
+2000
+2007
+2002
+2005
+2003
 7
 
 0.814.021.3
 
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+12. Oktober 2001
+3. Dezember 2004
+29. Mai
+2008
+2. Juni
+2003
+
+10. Januar
+3. März
+27. August
+31. August
+
+a
+*
+
 8
 
-Schutz des ökologischen Gleichgewichts
+2002
+2005
+2008
+2003
+
+Die Änd. gilt nicht für die Färöer-Inseln.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
