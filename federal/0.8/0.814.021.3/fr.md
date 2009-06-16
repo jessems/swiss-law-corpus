@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20071004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20071004-fr-pdf-a.pdf"
+version: "2009-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20090617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20090617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 9 janvier 2008)
+(Etat le 9 août 2009)
 
 Art. 1
 
@@ -128,7 +128,7 @@ ratification, d’acceptation ou d’approbation.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 9 janvier 20083
+Champ d’application le 9 août 20093
 Etats parties
 
 Ratification
@@ -139,8 +139,10 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Antigua-et-Barbuda
 Argentine
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -150,10 +152,13 @@ Bangladesh
 Barbade
 Bélarus
 Belgique
+Belize
+Bénin
 Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -169,19 +174,16 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)
-Costa Rica
-Croatie
-Cuba
-Danemarka
 
 17 juin
 11 novembre
 25 mai
 6 août
 5 janvier
+26 janvier
 10 février
 15 février
+18 décembre
 5 janvier
 7 août
 28 septembre
@@ -191,10 +193,13 @@ Danemarka
 10 décembre
 13 mars
 11 août
+17 janvier
+16 novembre
 23 août
 12 avril
 11 août
 30 juin
+3 mars
 24 novembre
 11 novembre
 18 octobre
@@ -210,8 +215,10 @@ Danemarka
 2006 A
 2007
 1999
+2009 A
 2000
 2001
+2008
 1999
 2000
 2000
@@ -221,10 +228,13 @@ Danemarka
 2002 A
 2007
 2004
+2008
+2007
 2004 A
 1999 A
 2003 A
 2004
+2009 A
 1999
 2002
 2001
@@ -240,8 +250,10 @@ Danemarka
 23 août
 4 novembre
 10 novembre
+26 avril
 10 mai
 16 mai
+18 mars
 10 novembre
 5 novembre
 27 décembre
@@ -251,10 +263,13 @@ Danemarka
 10 mars
 11 juin
 9 novembre
+16 avril
+14 février
 21 novembre
 10 novembre
 9 novembre
 28 septembre
+1er juin
 22 février
 9 février
 16 janvier
@@ -270,8 +285,10 @@ Danemarka
 2006
 2007
 1999
+2009
 2000
 2001
+2009
 1999
 2000
 2000
@@ -281,10 +298,13 @@ Danemarka
 2003
 2007
 2004
+2008
+2008
 2004
 1999
 2003
 2004
+2009
 2000
 2003
 2002
@@ -300,44 +320,24 @@ Danemarka
 19 octobre
 23 mars
 13 décembre
-19 août
-1er décembre
-8 septembre
-12 septembre
-24 septembre
 
 2000
 2002 A
 2001 A
 2005 A
 2001 A
-1998
-2005
-2000
-2005
-2003
 
 15 février
 2 mars
 17 janvier
 21 juin
 13 mars
-10 novembre
-1er mars
-7 décembre
-11 décembre
-23 décembre
 
 2001
 2003
 2002
 2005
 2002
-1999
-2006
-2000
-2005
-2003
 
 3
 
@@ -346,7 +346,7 @@ Danemarka
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.814.021.3
 
@@ -357,6 +357,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
+Croatie
+Cuba
+Danemarka
 Djibouti
 Dominique
 Egypte
@@ -371,13 +376,14 @@ Fidji
 Finlande
 France
 Gabon
+Gambie
 Géorgie
 Ghana
 Grèce
 Grenade
 Guatemala
-Guinée-Bissau
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -388,20 +394,19 @@ Iles Salomon
 Inde
 Indonésie
 Iran
+Iraq
 Irlande
 Islande
 Israël
 Italie
 Jamaïque
 Japon
-Jordanie
-Kenya
-Kirghizistan
-Kiribati
-Koweït
-Laos
-Lettonie
 
+19 août
+1er décembre
+8 septembre
+12 septembre
+24 septembre
 30 juillet
 7 mars
 20 juillet
@@ -416,13 +421,14 @@ Lettonie
 18 juin
 25 juillet
 4 décembre
+30 avril
 12 juillet
 8 août
 27 janvier
 20 mai
 21 janvier
-12 novembre
 11 juillet
+12 novembre
 23 juillet
 29 mars
 14 septembre
@@ -433,22 +439,21 @@ Lettonie
 3 mars
 26 janvier
 17 octobre
+25 juin
 6 octobre
 8 février
 28 mai
 1er mai
 24 septembre
 30 août
-3 février
-12 juillet
-13 mai
-9 août
-13 juin
-28 juin
-14 juin
 
 Entrée en vigueur
 
+1998
+2005
+2000
+2005
+2003
 1999 A
 2006 A
 2000
@@ -463,13 +468,14 @@ Entrée en vigueur
 2001
 2003
 2000 A
+2008
 2000 A
 2005 A
 2006
 1999 A
 2002 A
-2002 A
 2007 A
+2002 A
 1999
 2000 A
 2007 A
@@ -480,20 +486,19 @@ Entrée en vigueur
 2003 A
 2006
 2001
+2008 A
 2005
 2000
 2003
 2001
 2003 A
 2002
-1999
-2000
-2003
-2004 A
-2003 A
-2006 A
-2002
 
+10 novembre
+1er mars
+7 décembre
+11 décembre
+23 décembre
 10 novembre
 5 juin
 18 octobre
@@ -508,13 +513,14 @@ Entrée en vigueur
 16 septembre
 23 octobre
 4 mars
+29 juillet
 10 octobre
 6 novembre
 27 avril
 10 novembre
 21 avril
-10 février
 9 octobre
+10 février
 10 novembre
 27 juin
 13 décembre
@@ -525,23 +531,22 @@ Entrée en vigueur
 1er juin
 26 avril
 15 janvier
+23 septembre
 4 janvier
 8 mai
 26 août
 30 juillet
 23 décembre
 28 novembre
-10 novembre
-10 octobre
-11 août
-7 novembre
-11 septembre
-26 septembre
-12 septembre
 
 1999
 2006
 2000
+2005
+2003
+1999
+2006
+2000
 2001
 2005
 2007
@@ -553,13 +558,14 @@ Entrée en vigueur
 2001
 2003
 2001
+2008
 2000
 2005
 2006
 1999
 2002
-2003
 2007
+2003
 1999
 2000
 2007
@@ -570,18 +576,12 @@ Entrée en vigueur
 2003
 2006
 2002
+2008
 2006
 2000
 2003
 2001
 2003
-2002
-1999
-2000
-2003
-2004
-2003
-2006
 2002
 5
 
@@ -594,6 +594,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jordanie
+Kenya
+Kirghizistan
+Kiribati
+Koweït
+Laos
+Lettonie
 Liban
 Libéria
 Liechtenstein
@@ -602,6 +609,7 @@ Luxembourg
 Macédoine
 Madagascar
 Malaisie
+Malawi
 Maldives
 Mali
 Malte
@@ -629,17 +637,16 @@ Palaos
 Panama
 Paraguay
 Pays-Bas
+Pérou
 Philippines
-Pologne
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
 
+3 février
+12 juillet
+13 mai
+9 août
+13 juin
+28 juin
+14 juin
 31 juillet
 30 novembre
 23 décembre
@@ -648,6 +655,7 @@ Saint-Kitts-et-Nevis
 31 août
 16 janvier
 26 octobre
+27 février
 27 septembre
 7 mars
 22 décembre
@@ -675,21 +683,20 @@ Saint-Kitts-et-Nevis
 5 mars
 27 avril
 21 février
+20 mai
 23 mai
-6 décembre
-3 octobre
-5 novembre
-21 mai
-12 octobre
-14 décembre
-7 janvier
-24 août
-25 février
 
 6
 
 Entrée en vigueur
 
+1999
+2000
+2003
+2004 A
+2003 A
+2006 A
+2002
 2000 A
 2004 A
 2003
@@ -698,6 +705,7 @@ Entrée en vigueur
 1999 A
 2002 A
 2001
+2009
 2001
 2003
 2003
@@ -725,17 +733,16 @@ Entrée en vigueur
 1999
 2001
 2000
+2008 A
 2006
-1999
-2003
-1999
-2001
-2001
-2005
-2004 A
-1999 A
-1999
 
+10 novembre
+10 octobre
+11 août
+7 novembre
+11 septembre
+26 septembre
+12 septembre
 29 octobre
 28 février
 22 mars
@@ -744,6 +751,7 @@ Entrée en vigueur
 29 novembre
 16 avril
 24 janvier
+28 mai
 26 décembre
 5 juin
 21 mars
@@ -771,17 +779,16 @@ Entrée en vigueur
 10 novembre
 26 juillet
 21 mai
+18 août
 21 août
-5 mars
-1er janvier
-3 février
-19 août
-10 janvier
-14 mars
-6 avril
-22 novembre
-10 novembre
 
+1999
+2000
+2003
+2004
+2003
+2006
+2002
 2000
 2005
 2004
@@ -790,6 +797,7 @@ Entrée en vigueur
 1999
 2002
 2002
+2009
 2001
 2003
 2004
@@ -817,16 +825,8 @@ Entrée en vigueur
 1999
 2001
 2000
+2008
 2006
-2000
-2004
-2000
-2001
-2002
-2006
-2004
-1999
-1999
 
 0.814.021.3
 
@@ -837,6 +837,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -854,6 +868,7 @@ Suisse
 Suriname
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
@@ -861,15 +876,26 @@ Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
 Uruguay
-Venezuela
-Vietnam
-Yémen
-Zambie
 
+6 décembre
+3 octobre
+29 janvier
+29 mai
+5 novembre
+21 mai
+12 octobre
+14 décembre
+7 janvier
+24 août
+25 février
+23 avril
+5 mai
+11 mai
 4 octobre
 19 novembre
 12 août
@@ -887,6 +913,7 @@ Zambie
 29 mars
 16 décembre
 30 novembre
+7 mai
 6 décembre
 30 mai
 23 juin
@@ -894,19 +921,28 @@ Zambie
 26 novembre
 10 juin
 19 octobre
+28 mars
 24 octobre
 31 août
 4 mai
 16 février
-13 mai
-3 décembre
-23 avril
-11 octobre
-
-a
 
 Entrée en vigueur
 
+1999
+2003
+2009
+2008
+1999
+2001
+2001
+2005
+2004 A
+1999 A
+1999
+2009 A
+2008 A
+2009 A
 2001
 2001 A
 1999 A
@@ -924,6 +960,7 @@ Entrée en vigueur
 2006 A
 2005 A
 1999 A
+2009 A
 2002
 2001
 2003
@@ -931,15 +968,26 @@ Entrée en vigueur
 2003
 1999
 1999
+2008 A
 2003
 2000
 2007
 2000 A
-2002
-2004
-2001 A
-2007 A
 
+5 mars
+1er janvier
+29 avril
+27 août
+3 février
+19 août
+10 janvier
+14 mars
+6 avril
+22 novembre
+10 novembre
+22 juillet
+3 août
+9 août
 2 janvier
 17 février
 10 novembre
@@ -957,6 +1005,7 @@ Entrée en vigueur
 27 juin
 16 mars
 28 février
+5 août
 6 mars
 28 août
 22 septembre
@@ -964,54 +1013,103 @@ Entrée en vigueur
 24 février
 10 novembre
 17 janvier
+26 juin
 24 janvier
 29 novembre
 2 août
 16 mai
+
+2000
+2004
+2009
+2008
+2000
+2001
+2002
+2006
+2004
+1999
+1999
+2009
+2008
+2009
+2002
+2002
+1999
+2005
+2002
+2001
+2000
+2000
+2000
+2001
+2004
+1999
+1999
+2002
+2006
+2006
+2000
+2009
+2003
+2001
+2003
+2002
+2004
+1999
+2000
+2008
+2004
+2000
+2007
+2000
+7
+
+0.814.021.3
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Venezuela
+Vietnam
+Yémen
+Zambie
+
+13 mai
+3 décembre
+23 avril
+11 octobre
+
+*
+
+a
+
+8
+
+Entrée en vigueur
+
+2002
+2004
+2001 A
+2007 A
+
 11 août
 3 mars
 22 juillet
 9 janvier
 
-2002
-2002
-1999
-2005
-2002
-2001
-2000
-2000
-2000
-2001
-2004
-1999
-1999
-2002
-2006
-2006
-2000
-2003
-2001
-2003
-2002
-2004
-1999
-2000
-2004
-2000
-2007
-2000
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+L’amendement ne s’applique pas aux Iles Féroé.
+
 2002
 2005
 2001
 2008
-
-L’amendement ne s’applique pas aux Iles Féroé.
-
-7
-
-0.814.021.3
-
-8
-
-Protection de l'équilibre écologique
