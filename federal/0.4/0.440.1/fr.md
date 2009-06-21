@@ -4,8 +4,8 @@ sr: "0.440.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/935_972_973"
 title: "Convention culturelle européenne du 19 décembre 1954"
 lang: "fr"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/935_972_973/20030827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-935_972_973-20030827-fr-pdf-a.pdf"
+version: "2009-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/935_972_973/20090622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-935_972_973-20090622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,23 +19,25 @@ Approuvée par l’Assemblée fédérale le 5 juin 19621
 Instrument d’adhésion déposé par la Suisse le 13 juillet 1962
 Entrée en vigueur pour la Suisse le 13 juillet 1962
 
-(Etat le 23 septembre 2003)
+(Etat le 22
 
-Les Gouvernements signataires de la présente Convention, Membres du Conseil de
-l’Europe,
+juin 2009)
+
+Les Gouvernements signataires de la présente Convention, Membres du Conseil
+de l’Europe,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres, notamment afin de sauvegarder et de promouvoir les idéaux et
 les principes qui sont leur patrimoine commun,
 Considérant que le développement de la compréhension mutuelle entre les peuples
 d’Europe permettrait de progresser vers cet objectif;
 Considérant qu’il est souhaitable à ces fins, non seulement de conclure des conventions culturelles bilatérales entre les Membres du Conseil, mais encore d’adopter une
-politique d’action commune visant à sauvegarder la culture européenne et à en encourager le développement;
+politique d’action commune visant à sauvegarder la culture européenne et à en
+encourager le développement;
 Ayant résolu de conclure une Convention culturelle européenne générale en vue de
 favoriser chez les ressortissants de tous les Membres du Conseil, et de tels autres
 Etats européens qui adhéreraient à cette Convention, l’étude des langues, de
 l’histoire et de la civilisation des autres Parties Contractantes, ainsi que de leur civilisation commune,
 Sont convenus de ce qui suit:
-
 Art. 1
 Chaque Partie Contractante prendra les mesures propres à sauvegarder son apport au
 patrimoine culturel commun de l’Europe et à en encourager le développement.
@@ -43,25 +45,23 @@ Art. 2
 Chaque Partie Contractante, dans la mesure du possible,
 a)
 
-encouragera chez ses nationaux l’étude des langues, de l’histoire et de la civilisation des autres Parties Contractantes, et offrira à ces dernières sur son
+encouragera chez ses nationaux l’étude des langues, de l’histoire et de la
+civilisation des autres Parties Contractantes, et offrira à ces dernières sur son
 territoire des facilités en vue de développer semblables études, et
 
 RO 1962 972; FF 1961 II 1249
+1
 RO 1962 971
 
 1
 
-1
-
 0.440.1
-
 b)
 
 Arts. Culture
 
-s’efforcera de développer l’étude de sa langue ou de ses langues, de son
-histoire et de sa civilisation sur le territoire des autres Parties Contractantes
-et d’offrir aux nationaux de ces dernières la possibilité de poursuivre semblables études sur son territoire.
+s’efforcera de développer l’étude de sa langue ou de ses langues, de son histoire et de sa civilisation sur le territoire des autres Parties Contractantes et
+d’offrir aux nationaux de ces dernières la possibilité de poursuivre semblables études sur son territoire.
 
 Art. 3
 Les Parties Contractantes se consulteront dans le cadre du Conseil de l’Europe afin
@@ -69,7 +69,7 @@ de concerter leur action en vue du développement des activités culturelles d�
 européen.
 Art. 4
 Chaque Partie Contractante devra, dans la mesure’ du possible, faciliter la circulation et l’échange des personnes ainsi que des objets de valeur culturelle aux fins
-d’application des articles 2 et 3.
+d’application des art. 2 et 3.
 Art. 5
 Chaque Partie Contractante considérera les objets présentant une valeur culturelle
 européenne qui se trouveront placés sous son contrôle comme faisant partie intégrante du patrimoine culturel commun de l’Europe, prendra les mesures nécessaires
@@ -77,7 +77,8 @@ pour les sauvegarder et en facilitera l’accès.
 Art. 6
 1. Les propositions relatives à l’application des dispositions de la présente Convention et les questions concernant son interprétation seront examinées lors des réunions
 du Comité des experts culturels du Conseil de l’Europe.
-2. Tout Etat non membre du Conseil de l’Europe, ayant adhéré à la présente Convention conformément aux dispositions du paragraphe 4 de l’article 9, pourra déléguer un ou plusieurs représentants aux réunions prévues au paragraphe précédent.
+2. Tout Etat non membre du Conseil de l’Europe, ayant adhéré à la présente Convention conformément aux dispositions du par. 4 de l’art. 9, pourra déléguer un ou
+plusieurs représentants aux réunions prévues au paragraphe précédent.
 3. Les conclusions adoptées au cours des réunions prévues au paragraphe premier
 du présent article seront soumises sous forme de recommandations au Comité des
 Ministres du Conseil de l’Europe, à moins qu’il ne s’agisse de décisions relevant de
@@ -96,12 +97,12 @@ Convention culturelle européenne
 0.440.1
 
 6. Dans le cas où certaines propositions relatives à l’application de la présente Convention n’intéresseraient qu’un nombre limité de Parties Contractantes, l’examen de
-ces propositions pourrait être poursuivi conformément aux dispositions de l’article 7
+ces propositions pourrait être poursuivi conformément aux dispositions de l’art. 7
 pourvu que leur réalisation n’entraîne pas de dépenses pour le Conseil de l’Europe.
 Art. 7
 Si, en vue d’atteindre les buts de la présente Convention, deux Parties Contractantes,
 ou plus, désirent organiser au siège du Conseil de l’Europe des rencontres autres que
-celles prévues au paragraphe premier de l’article 6, le Secrétaire Général du Conseil
+celles prévues au paragraphe premier de l’art. 6, le Secrétaire Général du Conseil
 leur prêtera toute l’aide administrative nécessaire.
 Art. 8
 Aucune disposition de la présente Convention ne devra être regardée comme susceptible d’affecter
@@ -123,7 +124,8 @@ Secrétaire Général du Conseil de l’Europe.
 3. Pour tout Gouvernement signataire qui la ratifiera ultérieurement, la présente
 Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
 4. Le Comité des Ministres du Conseil de l’Europe pourra décider, à l’unanimité,
-d’inviter, selon les modalités qu’il jugera opportunes, tout Etat européen non membre du Conseil à adhérer à la présente Convention. Tout Etat ayant reçu cette invitation pourra donner son adhésion en déposant son instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe; l’adhésion prendra effet dès la réception
+d’inviter, selon les modalités qu’il jugera opportunes, tout Etat européen non membre du Conseil à adhérer à la présente Convention. Tout Etat ayant reçu cette invitation pourra donner son adhésion en déposant son instrument d’adhésion près le
+Secrétaire Général du Conseil de l’Europe; l’adhésion prendra effet dès la réception
 dudit instrument.
 5. Le Secrétaire Général du Conseil de l’Europe notifiera à tous les Membres du
 Conseil ainsi qu’aux Etats adhérents le dépôt de tous les instruments de ratification
@@ -142,7 +144,8 @@ de l’Europe une déclaration qui sera communiquée par ce dernier à toutes le
 Parties contractantes.
 Art. 11
 1. Passé un délai de cinq ans à dater de son entrée en vigueur, la présente Convention pourra à tout moment être dénoncée par chacune des Parties Contractantes.
-Cette dénonciation se fera par voie de notification écrite adressée au Secrétaire Général du Conseil de l’Europe qui en avisera les autres Parties Contractantes.
+Cette dénonciation se fera par voie de notification écrite adressée au Secrétaire
+Général du Conseil de l’Europe qui en avisera les autres Parties Contractantes.
 2. Cette dénonciation prendra effet pour la Partie Contractante intéressée six mois
 après la date de sa réception par le Secrétaire Général du Conseil de l’Europe.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs Gouvernements
@@ -153,14 +156,20 @@ l’Europe. Le Secrétaire Général en communiquera copie certifiée conforme �
 des Gouvernements signataires et adhérents.
 (Suivent les signatures)
 
-Champ d’application de la convention le 27 août 2003
+4
+
+0.440.1
+
+Convention culturelle européenne
+
+Champ d’application le 22 juin 20092
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
-Allemagne
+Allemagne*
 Andorre
 Arménie
 Autriche
@@ -172,76 +181,6 @@ Bulgarie
 Chypre
 Croatie
 Danemark
-
-25 juin
-17 novembre
-22 janvier
-25 avril
-4 mars
-25 avril
-18 octobre
-11 mai
-29 décembre
-2 septembre
-23 septembre
-27 janvier
-7 mai
-
-4
-
-Entrée en vigueur
-
-1992 A
-1955
-1996
-1997 A
-1958
-1997 A
-1993 A
-1955
-1994 A
-1991 A
-1969
-1993 A
-1955
-
-25 juin
-17 novembre
-22 janvier
-25 avril
-4 mars
-25 avril
-18 octobre
-11 mai
-29 décembre
-2 septembre
-23 septembre
-27 janvier
-7 mai
-
-1992
-1955
-1996
-1997
-1958
-1997
-1993
-1955
-1994
-1991
-1969
-1993
-1955
-
-0.440.1
-
-Convention culturelle européenne
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
 Espagne
 Estonie
 Finlande
@@ -260,6 +199,7 @@ Macédoine
 Malte
 Moldova
 Monaco
+Monténégro
 Norvège
 Pays-Bas*
 Pologne
@@ -268,19 +208,20 @@ République tchèque**
 Roumanie
 Royaume-Uni
 Gibraltar
-Ile de Man
-Jersey
-Russie
-Saint-Marin
-Saint-Siège
-Serbie-et-Monténégro
-Slovaquie**
-Slovénie
-Suède
-Suisse*
-Turquie
-Ukraine
 
+25 juin
+17 novembre
+22 janvier
+25 avril
+4 mars
+25 avril
+18 octobre
+11 mai
+29 décembre
+2 septembre
+23 septembre
+27 janvier
+7 mai
 4 juillet
 7 mai
 23 janvier
@@ -299,6 +240,7 @@ Ukraine
 12 décembre
 24 mai
 6 juillet
+6 juin
 24 janvier
 8 février
 16 novembre
@@ -307,23 +249,24 @@ Ukraine
 19 décembre
 5 mai
 27 mai
-28 janvier
-19 mars
-21 février
-13 février
-10 décembre
-28 février
-10 mai
-2 juillet
-16 juin
-13 juillet
-10 octobre
-13 juin
 
-*
+2
 
 Entrée en vigueur
 
+1992 A
+1955
+1996
+1997 A
+1958
+1997 A
+1993 A
+1955
+1994 A
+1991 A
+1969
+1993 A
+1955
 1957 A
 1992 A
 1970 A
@@ -342,6 +285,7 @@ Entrée en vigueur
 1966
 1994 A
 1994 A
+2006 S
 1956
 1956
 1989 A
@@ -350,19 +294,20 @@ Entrée en vigueur
 1991 A
 1955
 1998
-1994
-1999
-1991 A
-1986 A
-1962 A
-2001 A
-1990 A
-1992 A
-1958
-1962 A
-1957
-1994 A
 
+25 juin
+17 novembre
+22 janvier
+25 avril
+4 mars
+25 avril
+18 octobre
+11 mai
+29 décembre
+2 septembre
+23 septembre
+27 janvier
+7 mai
 4 juillet
 7 mai
 23 janvier
@@ -381,6 +326,7 @@ Entrée en vigueur
 12 décembre
 24 mai
 6 juillet
+6 juin
 24 janvier
 8 février
 16 novembre
@@ -389,19 +335,20 @@ Entrée en vigueur
 19 décembre
 5 mai
 27 mai
-28 janvier
-19 mars
-21 février
-13 février
-10 décembre
-28 février
-1er janvier
-2 juillet
-16 juin
-13 juillet
-10 octobre
-13 juin
 
+1992
+1955
+1996
+1997
+1958
+1997
+1993
+1955
+1994
+1991
+1969
+1993
+1955
 1957
 1992
 1970
@@ -420,6 +367,7 @@ Entrée en vigueur
 1966
 1994
 1994
+2006
 1956
 1956
 1989
@@ -428,6 +376,79 @@ Entrée en vigueur
 1991
 1955
 1998
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+5
+
+0.440.1
+
+Arts. Culture
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Ile de Man
+Jersey
+Russie
+Saint-Marin
+Saint-Siège
+Serbie
+Slovaquiea
+Slovénie
+Suède
+Suisse*
+Turquie
+Ukraine
+
+28 janvier
+19 mars
+21 février
+13 février
+10 décembre
+28 février
+10 mai
+2 juillet
+16 juin
+13 juillet
+10 octobre
+13 juin
+
+*
+
+a
+
+Entrée en vigueur
+
+1994
+1999
+1991 A
+1986 A
+1962 A
+2001 A
+1990 A
+1992 A
+1958
+1962 A
+1957
+1994 A
+
+28 janvier
+19 mars
+21 février
+13 février
+10 décembre
+28 février
+1er janvier
+2 juillet
+16 juin
+13 juillet
+10 octobre
+13 juin
+
 1994
 1999
 1991
@@ -441,33 +462,21 @@ Entrée en vigueur
 1957
 1994
 
-Réserves et déclarations, voir ci-après.
-
-** Date du dépôt de l'instrument d'adhésion de la République fédérative tchèque et slovaque.
-
-5
-
-0.440.1
-
-Arts. Culture
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Date du dépôt de l’instrument d’adhésion de la République fédérative tchèque et
+slovaque.
 
 Réserves et déclarations
-Grèce
-«Au moment de la signature de la présente Convention, je déclare que le Gouvernement hellénique donne au membre de phrase ‹dans la mesure du possible›, figurant
-aux articles 2 et 4 de la Convention, la signification suivante: ‹compte tenu de la législation de chaque pays et dans la mesure où le lui permettent les conditions internes qui lui sont propres›.»
-Pays-Bas
-La convention est applicable au Royaume en Europe seulement.
-Royaume-Uni
-Conformément aux dispositions de l’article 10 de la Convention, ladite ratification
-s’entend du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord mais non des
-autres territoires pour lesquels le Gouvernement du Royaume-Uni assume la responsabilité des relations internationales.
-Suisse2
+Suisse3
 «En raison de la structure fédérative de la Suisse et notamment de la compétence des
 cantons en matière d’éducation et de culture, telle qu’elle découle de la constitution
 fédérale, ladite compétence est réservée quant à l’application de la convention par la
 Suisse.»
 
-2
+3
 
 6
 
