@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2009-03-07"
-source: "https://www.lexfind.ch/tolv/177013/fr"
+version: "2009-06-23"
+source: "https://www.lexfind.ch/tolv/177014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -189,6 +189,7 @@ Art. 15 Buts
 – des dérogations exceptionnelles à d’autres dispositions légales et réglementaires (al. 5);
 – un bonus à la rénovation (art. 16 à 24).
 Moyens
+
 2 Lors de travaux de rénovation, le propriétaire peut demander à bénéficier des subventions prévues pour les immeubles des catégories 1 à 4 (HLM, HBM, HCM et HM), de l’article 16
 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, si les loyers après travaux correspondent aux besoins prépondérants de la population.
 3 Dans ce cas et en dérogation à l’article 31 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, le propriétaire ne peut être requis de résilier le bail
@@ -225,8 +226,11 @@ Crédit complémentaire d’investissement
 
 5 Un crédit complémentaire de 10 000 000 F au sens de l’alinéa 1 est ouvert au Conseil d’Etat. Ce crédit ne figure pas au budget d’investissement 1997. Il sera comptabilisé au compte
 d’investissement en 1997 sous la rubrique 52.01.00.568.01.(1)
+Evaluation
+
 6 Tous les deux ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8)
 Crédit d’investissement
+
 7 Un second crédit supplémentaire de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et permettre la mise
 en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01. (8)
 Loi sur la gestion administrative et financière de l’Etat
@@ -270,7 +274,7 @@ Art. 24 Décision
 1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention.
 Voie de recours
 
-2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. La décision du Conseil d’Etat est définitive. (3)
+2 Cette décision est susceptible d'un recours au Conseil d'Etat dans les 10 jours dès sa notification. (11)
 
 Chapitre VII Mesures visant à lutter contre la pénurie d’appartements locatifs
 Section 1 Appartements assujettis
@@ -294,8 +298,8 @@ dépasse de manière abusive le loyer admissible en vertu du droit fédéral.
 Art. 28 Motif légitime
 Constitue notamment un motif légitime de maintenir un appartement vide le dépôt d’une requête en autorisation de démolir ou de transformer, lorsque, sur la base du dossier, le
 département considère :
-a) soit que la démolition est susceptible d’être autorisée;
 
+a) soit que la démolition est susceptible d’être autorisée;
 b) soit que l’état de l’immeuble impose à l’évidence sa transformation hors la présence des occupants.
 Art. 29 Obligation d’annoncer
 Tout appartement laissé vide doit être annoncé par son propriétaire ou son gérant dans les 3 mois à l’office cantonal de la population. Celui-ci avise alors le département.
@@ -385,8 +389,8 @@ Art. 42 Restrictions
 l’exécution des travaux qu’elles concernent rend nécessaires des démolitions ou transformations interdites par la présente loi.
 2 L’autorisation de démolir peut être délivrée par le département alors même que le bâtiment est encore occupé. Dans ce cas, le département informe individuellement les locataires
 des dispositions des alinéas 4 et 5 du présent article.
-3 L’autorisation de transformer ou de changer d’affectation stipule si les travaux imposent le départ ou non de tout ou partie des locataires. Le cas échéant, le département informe
 
+3 L’autorisation de transformer ou de changer d’affectation stipule si les travaux imposent le départ ou non de tout ou partie des locataires. Le cas échéant, le département informe
 individuellement les locataires des dispositions des alinéas 4 et 5 du présent article.
 4 L’ouverture du chantier est subordonnée au relogement des locataires touchés par l’autorisation définitive.
 5 Lorsque le revenu des locataires est modeste, l’office du logement social assiste le propriétaire, afin que les locataires soient relogés à des conditions économiques et sociales
@@ -415,28 +419,25 @@ individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraie
 3 La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent solidairement de l’amende et des frais.
 
 Chapitre X Voies de recours
-Art. 45 Recours à la commission cantonale de recours en matière de constructions (3)
+Art. 45(11) Recours à la commission cantonale de recours en matière administrative
 1 Les décisions prises et autorisations délivrées par le département en application de la présente loi doivent être publiées dans la Feuille d’avis officielle et sont susceptibles d’un
-recours, dans les 30 jours, auprès de la commission cantonale de recours en matière de constructions. La publication mentionne l’application de la présente loi.(3)
-2 Toutefois, les sanctions relatives à des travaux entrepris sans autorisation ainsi que les décisions prises par le département ou le Conseil d’Etat en vertu des articles 26 à 38 de la
-présente loi sont susceptibles d’un recours dans le délai de 30 jours auprès du Tribunal administratif. Dans le cas d’application des articles 26 à 38 de la présente loi, le recours n’a pas
-d’effet suspensif, sauf s’il est restitué à la requête du recourant.(3)
+recours, dans les 30 jours, auprès de la commission cantonale de recours en matière administrative. La publication mentionne l’application de la présente loi.
+2 Les décisions prises par le département ou le Conseil d'Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d'un recours dans le délai de 30 jours auprès du Tribunal
+administratif. Dans le cas d'application des articles 26 à 38 de la présente loi, le recours n'a pas d'effet suspensif, sauf s'il est restitué à la requête du recourant.
 Composition de la commission de recours
 
-3 Pour les causes relevant de l’application de la présente loi, la commission de recours siège dans la composition suivante :
-a) le président;
-b) un architecte représentant les milieux professionnels de sa branche;
-c) un représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
-d) un représentant des milieux immobiliers;
-e) un représentant des organisations de défense des locataires.
-4 A cet effet, le Conseil d’Etat désigne 4 membres titulaires supplémentaires et 4 suppléants choisis sur proposition des organisations représentatives intéressées.
-5 Les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, concernant la durée du mandat et les causes de récusation des membres de la
-commission de recours sont applicables aux membres désignés en conformité des alinéas 3 et 4.
+3 Pour les causes relevant de l’application de la présente loi, la commission cantonale de recours en matière administrative siège dans la composition suivante :
+a) 1 juge au Tribunal de première instance, qui la préside;
+b) 1 architecte représentant les milieux professionnels de sa branche;
+c) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
+d) 1 représentant des milieux immobiliers;
+e) 1 représentant des organisations de défense des locataires.
+4 A cet effet, le Conseil d'Etat désigne 4 membres titulaires supplémentaires et 4 suppléants choisis sur proposition des organisations représentatives intéressées.
 Qualité pour recourir
 
-6 Ont la qualité pour recourir auprès de la commission de recours et du Tribunal administratif contre les décisions prises en vertu de la présente loi, les personnes visées à l’article 60
-de la loi de procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de propriétaires d’importance cantonale,
-qui existent depuis trois ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
+5 Ont la qualité pour recourir auprès de la commission cantonale de recours en matière administrative et du Tribunal administratif contre les décisions prises en vertu de la présente loi
+les personnes visées à l’article 60 de la loi sur la procédure administrative, du 12 septembre 1985, ainsi que les associations régulièrement constituées d’habitants, de locataires et de
+propriétaires d’importance cantonale, qui existent depuis 3 ans au moins, et dont le champ d’activité statutaire s’étend à l’objet concerné.
 Art. 46(3) Recours au Tribunal administratif
 Au surplus, le recours au Tribunal administratif contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi
 sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
@@ -488,6 +489,7 @@ faveur des locataires et de l’emploi)
 01.10.2003
 28.02.2006
 22.02.2008
+18.09.2008
 
 13.01.2001
 02.06.2001
@@ -496,6 +498,7 @@ faveur des locataires et de l’emploi)
 29.11.2003
 28.02.2006
 07.03.2009
+23.06.2009
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -510,3 +513,4 @@ a. : 24/3, 47
 8. n.t. : 17/6-7
 9. n.t. : rectification selon 7C/1, B 2 05 (4)
 10. n. : (d. : 8/3 >> 8/4) 8/3, 11/4
+11. n.t. : 24/2, 45
