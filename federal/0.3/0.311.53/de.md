@@ -4,8 +4,8 @@ sr: "0.311.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386"
 title: "Übereinkommen vom 8. November 1990 über Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung von Erträgen aus Straftaten"
 lang: "de"
-version: "2005-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386/20051130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2386_2386_2386-20051130-de-pdf-a.pdf"
+version: "2009-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386/20090623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2386_2386_2386-20090623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,20 +21,20 @@ Von der Bundesversammlung genehmigt am 2. März 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993
 Inkrafttreten für die Schweiz: 1. September 1993
 
-(Stand am 28. Februar 2006)
+(Stand am 1. August 2009)
 
 Präambel
 Die Mitgliedstaaten des Europarats
 und
 die anderen Staaten, die dieses Übereinkommen unterzeichnen –
-in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung
-zwischen seinen Mitgliedern herbeizuführen;
+in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
 überzeugt von der Notwendigkeit, eine gemeinsame Strafrechtspolitik zu verfolgen,
 die den Schutz der Gesellschaft zum Ziel hat;
 in der Erwägung, dass der Kampf gegen die Schwerkriminalität, die immer mehr zu
 einem internationalen Problem wird, die Anwendung moderner und wirksamer
 Methoden auf internationaler Ebene erfordert;
-in der Auffassung, dass eine dieser Methoden darin besteht, dem Straftäter die Erträge aus der Straftat zu entziehen;
+in der Auffassung, dass eine dieser Methoden darin besteht, dem Straftäter die
+Erträge aus der Straftat zu entziehen;
 in der Erwägung, dass zur Erreichung dieses Zieles auch ein angemessenes System
 der internationalen Zusammenarbeit eingerichtet werden muss – sind wie folgt übereingekommen:
 
@@ -51,10 +51,9 @@ bezeichnet der Ausdruck «Ertrag» jeden wirtschaftlichen Vorteil, der durch
 Straftaten erlangt wird. Dieser Vorteil kann aus jedem Vermögenswert im
 Sinne des Buchstabens b bestehen;
 
-AS 1993 2386; BBl 1992 Vl 9
+AS 1993 2386; BBl 1992 VI 9
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 des BB vom 2. März 1993 (AS 1993 2384).
 
@@ -79,8 +78,8 @@ verwendet werden oder verwendet werden sollen;
 d.
 
 bezeichnet der Ausdruck «Einziehung» eine Strafe oder Massnahme, die von
-einem Gericht im Anschluss an ein eine Straftat oder mehrere Straftaten betreffendes Verfahren angeordnet wurde und die zur endgültigen Entziehung
-des Vermögenswertes führt;
+einem Gericht im Anschluss an ein eine Straftat oder mehrere Straftaten
+betreffendes Verfahren angeordnet wurde und die zur endgültigen Entziehung des Vermögenswertes führt;
 
 e.
 
@@ -180,12 +179,14 @@ c.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-kann auf Kenntnis, Vorsatz oder Zweck als Merkmal für eine in Ziffer 1 genannte Straftat aus den objektiven tatsächlichen Umständen geschlossen
+kann auf Kenntnis, Vorsatz oder Zweck als Merkmal für eine in Ziffer 1
+genannte Straftat aus den objektiven tatsächlichen Umständen geschlossen
 werden.
 
 3. Jede Vertragspartei kann die von ihr als erforderlich angesehenen Massnahmen
 treffen, um alle oder einige der in Ziffer 1 genannten Handlungen in einzelnen oder
-allen nachstehenden Fällen nach ihrem innerstaatlichen Recht als Straftaten zu umschreiben, wenn der Täter
+allen nachstehenden Fällen nach ihrem innerstaatlichen Recht als Straftaten zu
+umschreiben, wenn der Täter
 a.
 
 annehmen musste, dass es sich bei dem Vermögenswert um einen Ertrag
@@ -229,8 +230,7 @@ Geldbetrags besteht;
 
 b.
 
-auf Unterstützung bei Ermittlungen und auf vorläufige Massnahmen im
-Hinblick auf eine der beiden unter Buchstabe a genannten Formen der Einziehung.
+auf Unterstützung bei Ermittlungen und auf vorläufige Massnahmen im Hinblick auf eine der beiden unter Buchstabe a genannten Formen der Einziehung.
 
 Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
 von Erträgen aus Straftaten
@@ -269,7 +269,8 @@ Verpflichtung zur Anordnung vorläufiger Massnahmen
 
 1. Eine Vertragspartei trifft auf Ersuchen einer anderen Vertragspartei, die ein
 Strafverfahren oder ein Einziehungsverfahren eingeleitet hat, die notwendigen vorläufigen Massnahmen wie Einfrieren oder Beschlagnahme, um jedes Geschäft, jede
-Übertragung oder jede Veräusserung in Bezug auf einen Vermögenswert zu verhindern, der später Gegenstand eines Ersuchens um Einziehung werden oder der es ermöglichen könnte, dass einem solchen Ersuchen entsprochen wird.
+Übertragung oder jede Veräusserung in Bezug auf einen Vermögenswert zu verhindern, der später Gegenstand eines Ersuchens um Einziehung werden oder der es
+ermöglichen könnte, dass einem solchen Ersuchen entsprochen wird.
 2. Eine Vertragspartei, die ein Ersuchen um Einziehung nach Artikel 13 erhalten
 hat, trifft, sofern sie darum ersucht wird, die in Ziffer 1 vorgesehenen Massnahmen
 in Bezug auf einen Vermögenswert, der Gegenstand des Ersuchens ist oder der es
@@ -296,7 +297,8 @@ Art. 13
 
 Verpflichtung zur Einziehung
 
-1. Eine Vertragspartei, die von einer anderen Vertragspartei ein Ersuchen um Einziehung von in ihrem Hoheitsgebiet befindlichen Tatwerkzeugen oder Erträgen erhalten hat, wird
+1. Eine Vertragspartei, die von einer anderen Vertragspartei ein Ersuchen um Einziehung von in ihrem Hoheitsgebiet befindlichen Tatwerkzeugen oder Erträgen
+erhalten hat, wird
 a.
 
 eine Einziehungsentscheidung eines Gerichts der ersuchenden Vertragspartei
@@ -315,25 +317,26 @@ ersuchten Vertragspartei befinden. Wird in diesen Fällen Zahlung nicht erlangt,
 befriedigt die ersuchte Vertragspartei bei der Vollstreckung der Einziehung nach
 Ziffer 1 die Forderung aus jedem zu diesem Zweck verfügbaren Vermögenswert.
 4. Betrifft ein Ersuchen um Einziehung einen bestimmten Vermögenswert, so können die Vertragsparteien vereinbaren, dass die ersuchte Vertragspartei die Einziehung in Form einer Verpflichtung zur Zahlung eines dem Wert des Vermögenswertes entsprechenden Geldbetrags durchführen kann.
+Art. 14
+
+Vollstreckung der Einziehung
+
+1. Für Verfahren zur Erwirkung und Vollstreckung der Einziehung nach Artikel 13
+ist das Recht der ersuchten Vertragspartei massgebend.
 
 6
 
 Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
 von Erträgen aus Straftaten
 
-Art. 14
-
 0.311.53
 
-Vollstreckung der Einziehung
-
-1. Für Verfahren zur Erwirkung und Vollstreckung der Einziehung nach Artikel 13
-ist das Recht der ersuchten Vertragspartei massgebend.
 2. Die ersuchte Vertragspartei ist an die tatsächlichen Feststellungen gebunden,
 soweit sie in einer Verurteilung oder einer gerichtlichen Entscheidung der ersuchenden Vertragspartei dargelegt sind oder der Verurteilung oder Entscheidung stillschweigend zugrunde liegen.
 3. Jede Vertragspartei kann bei der Unterzeichnung oder bei der Hinterlegung ihrer
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den
-Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass Ziffer 2 nur vorbehältlich ihrer Verfassungsgrundsätze und der Grundzüge ihrer Rechtsordnung angewandt wird.
+Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass Ziffer 2 nur vorbehältlich ihrer Verfassungsgrundsätze und der Grundzüge ihrer Rechtsordnung
+angewandt wird.
 4. Besteht die Einziehung in der Verpflichtung zur Zahlung eines Geldbetrags, so
 rechnet die zuständige Behörde der ersuchten Vertragspartei den Betrag in ihre Landeswährung zu dem Wechselkurs um, der in dem Zeitpunkt gilt, in dem die Entscheidung über die Vollstreckung der Einziehung getroffen wird.
 5. Im Fall des Artikels 13 Ziffer 1 Buchstabe a hat nur die ersuchende Vertragspartei das Recht, über einen Antrag auf Abänderung der Einziehungsentscheidung zu
@@ -394,12 +397,15 @@ die Straftat, auf die sich das Ersuchen bezieht, eine politische oder fiskalisch
 
 e.
 
-nach Auffassung der ersuchten Vertragspartei die erbetene Massnahme gegen den Grundsatz «ne bis in idem» verstiesse oder
+nach Auffassung der ersuchten Vertragspartei die erbetene Massnahme
+gegen den Grundsatz «ne bis in idem» verstiesse oder
 
 f.
 
 die Straftat, auf die sich das Ersuchen bezieht, nach dem Recht der ersuchten
-Vertragspartei keine Straftat wäre, wenn sie in ihrem Hoheitsbereich begangen worden wäre. Dieser Ablehnungsgrund findet jedoch auf die in Abschnitt 2 vorgesehene Zusammenarbeit nur insoweit Anwendung, als die erbetene Unterstützung Zwangsmassnahmen umfasst.
+Vertragspartei keine Straftat wäre, wenn sie in ihrem Hoheitsbereich begangen worden wäre. Dieser Ablehnungsgrund findet jedoch auf die in
+Abschnitt 2 vorgesehene Zusammenarbeit nur insoweit Anwendung, als die
+erbetene Unterstützung Zwangsmassnahmen umfasst.
 
 2. Die Zusammenarbeit nach Abschnitt 2, soweit die erbetene Unterstützung
 Zwangsmassnahmen umfasst, und nach Abschnitt 3 kann auch abgelehnt werden,
@@ -427,8 +433,8 @@ von Erträgen aus Straftaten
 b.
 
 sie unbeschadet der Verpflichtung nach Artikel 13 Ziffer 3 den Grundsätzen
-des innerstaatlichen Rechts der ersuchten Vertragspartei bezüglich der Beschränkung der Einziehung im Hinblick auf den Zusammenhang zwischen
-einer Straftat und
+des innerstaatlichen Rechts der ersuchten Vertragspartei bezüglich der
+Beschränkung der Einziehung im Hinblick auf den Zusammenhang zwischen einer Straftat und
 i) einem wirtschaftlichen Vorteil, der als Ertrag daraus gelten könnte, oder
 ii) den Vermögenswerten, die als Tatwerkzeuge gelten könnten, widerspräche;
 
@@ -452,9 +458,8 @@ kann oder
 
 f.
 
-das Ersuchen sich auf eine Einziehungsentscheidung bezieht, die in Abwesenheit der Person, gegen die sie erlassen wurde, ergangen ist und nach Auffassung der ersuchten Vertragspartei in dem von der ersuchenden Vertragspartei eingeleiteten Verfahren, das zu dieser Entscheidung geführt hat,
-die jedem Angeklagten zustehenden Mindestrechte der Verteidigung nicht
-gewahrt wurden.
+das Ersuchen sich auf eine Einziehungsentscheidung bezieht, die in Abwesenheit der Person, gegen die sie erlassen wurde, ergangen ist und nach Auffassung der ersuchten Vertragspartei in dem von der ersuchenden Vertragspartei eingeleiteten Verfahren, das zu dieser Entscheidung geführt hat, die
+jedem Angeklagten zustehenden Mindestrechte der Verteidigung nicht gewahrt wurden.
 
 5. Als Abwesenheitsentscheidung im Sinne von Ziffer 4 Buchstabe f gilt eine Entscheidung nicht, wenn sie
 a.
@@ -472,9 +477,11 @@ Umstand, dass der Betroffene bewusst versucht hat, sich der Justiz zu entziehen,
 oder sich dafür entschieden hat, kein Rechtsmittel gegen die Abwesenheitsentscheidung einzulegen, obwohl er die Möglichkeit dazu gehabt hat. Dies gilt auch, wenn
 sich der Betroffene nach ordnungsgemässer Vorladung dafür entschieden hat, weder
 zu erscheinen noch eine Vertagung zu beantragen.
-7. Eine Vertragspartei darf nicht jegliche Zusammenarbeit nach diesem Kapitel unter Berufung auf das Bankgeheimnis ablehnen. Wenn ihr innerstaatliches Recht dies
-erfordert, kann eine Vertragspartei verlangen, dass ein Ersuchen um Zusammenarbeit, das die Aufhebung des Bankgeheimnisses umfassen würde, von einem Strafrichter oder einer anderen in Strafsachen tätigen Justizbehörde einschliesslich der
-Staatsanwaltschaft genehmigt ist.
+7. Eine Vertragspartei darf nicht jegliche Zusammenarbeit nach diesem Kapitel
+unter Berufung auf das Bankgeheimnis ablehnen. Wenn ihr innerstaatliches Recht
+dies erfordert, kann eine Vertragspartei verlangen, dass ein Ersuchen um Zusammenarbeit, das die Aufhebung des Bankgeheimnisses umfassen würde, von einem
+Strafrichter oder einer anderen in Strafsachen tätigen Justizbehörde einschliesslich
+der Staatsanwaltschaft genehmigt ist.
 
 9
 
@@ -502,7 +509,8 @@ Art. 19
 
 Aufschub
 
-Die ersuchte Vertragspartei kann die Durchführung der in einem Ersuchen genannten Massnahmen aufschieben, wenn die Gefahr besteht, dass sie die von ihren Behörden geführten Ermittlungen oder Verfahren beeinträchtigen.
+Die ersuchte Vertragspartei kann die Durchführung der in einem Ersuchen genannten Massnahmen aufschieben, wenn die Gefahr besteht, dass sie die von ihren
+Behörden geführten Ermittlungen oder Verfahren beeinträchtigen.
 Art. 20
 
 Teilweise oder bedingte Erfüllung eines Ersuchens
@@ -539,7 +547,8 @@ von Erträgen aus Straftaten
 
 0.311.53
 
-sofern nicht die andere Vertragspartei bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde eine gegenteilige Erklärung an den Generalsekretär des Europarats richtet.
+sofern nicht die andere Vertragspartei bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde eine
+gegenteilige Erklärung an den Generalsekretär des Europarats richtet.
 3. Bei der Zustellung gerichtlicher Schriftstücke, die von einer Vertragspartei
 stammen, an Personen im Ausland, die durch von dieser Vertragspartei angeordnete
 vorläufige Massnahmen oder Einziehungsentscheidungen betroffen sind, unterrichtet
@@ -548,7 +557,9 @@ Art. 22
 
 Anerkennung ausländischer Entscheidungen
 
-1. Die mit einem Ersuchen um Zusammenarbeit nach den Abschnitten 3 und 4 befasste ersuchte Vertragspartei erkennt jede von der ersuchenden Vertragspartei erlassene gerichtliche Entscheidung im Hinblick auf die von Dritten beanspruchten
+1. Die mit einem Ersuchen um Zusammenarbeit nach den Abschnitten 3 und 4
+befasste ersuchte Vertragspartei erkennt jede von der ersuchenden Vertragspartei
+erlassene gerichtliche Entscheidung im Hinblick auf die von Dritten beanspruchten
 Rechte an.
 2. Die Anerkennung kann abgelehnt werden, wenn
 a.
@@ -568,7 +579,8 @@ unvereinbar ist oder
 
 d.
 
-die Entscheidung entgegen den im Recht der ersuchten Vertragspartei vorgesehenen Bestimmungen über die ausschliessliche Zuständigkeit ergangen ist.
+die Entscheidung entgegen den im Recht der ersuchten Vertragspartei vorgesehenen Bestimmungen über die ausschliessliche Zuständigkeit ergangen
+ist.
 
 Abschnitt 7
 Verfahrens- und andere allgemeine Vorschriften
@@ -582,23 +594,24 @@ Ersuchen abzusenden, zu beantworten, zu erledigen oder an die für die Erledigun
 zuständigen Behörden weiterzuleiten.
 2. Jede Vertragspartei teilt dem Generalsekretär des Europarats bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde die Bezeichnung und Anschrift der nach Ziffer 1 bestimmten
 Behörden mit.
-
-11
-
-0.311.53
 Art. 24
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Unmittelbarer Schriftverkehr
 
 1. Die Zentralbehörden verkehren unmittelbar miteinander.
+11
+
+0.311.53
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. In dringenden Fällen können die in diesem Kapitel vorgesehenen Ersuchen und
 Mitteilungen unmittelbar von den Justizbehörden einschliesslich der Staatsanwaltschaften der ersuchenden Vertragspartei an solche Behörden der ersuchten Vertragspartei übermittelt werden. In diesen Fällen ist gleichzeitig über die Zentralbehörde der ersuchenden Vertragspartei eine Abschrift an die Zentralbehörde der
 ersuchten Vertragspartei zu senden.
 3. Jedes Ersuchen oder jede Mitteilung nach Ziffer 1 und 2 kann über die Internationale Kriminalpolizeiliche Organisation (Interpol) übermittelt werden.
 4. Wird ein Ersuchen nach Ziffer 2 übermittelt und ist die befasste Behörde für die
-Erledigung nicht zuständig, so leitet sie das Ersuchen an die zuständige Behörde ihres Landes weiter und setzt die ersuchende Vertragspartei unmittelbar davon in
+Erledigung nicht zuständig, so leitet sie das Ersuchen an die zuständige Behörde
+ihres Landes weiter und setzt die ersuchende Vertragspartei unmittelbar davon in
 Kenntnis.
 5. Ersuchen oder Mitteilungen nach Abschnitt 2, die keine Zwangsmassnahmen
 umfassen, können unmittelbar von der zuständigen Behörde der ersuchenden Vertragspartei der zuständigen Behörde der ersuchten Vertragspartei übermittelt werden.
@@ -616,26 +629,22 @@ den Generalsekretär des Europarats gerichtete Erklärung das Recht vorbehalten,
 verlangen, dass die Ersuchen und beigefügten Schriftstücke mit einer Übersetzung in
 ihre eigene Sprache oder in eine der Amtssprachen des Europarats oder in die von
 ihr bezeichnete Amtssprache übermittelt werden. Jede Vertragspartei kann bei dieser
-Gelegenheit ihre Bereitschaft erklären, Übersetzungen in jede andere von ihr bezeichnete Sprache entgegenzunehmen. Die anderen Vertragsparteien können den
+Gelegenheit ihre Bereitschaft erklären, Übersetzungen in jede andere von ihr
+bezeichnete Sprache entgegenzunehmen. Die anderen Vertragsparteien können den
 Grundsatz der Gegenseitigkeit anwenden.
 Art. 26
 
 Legalisation
 
 Die nach diesem Kapitel übermittelten Unterlagen sind von jeder Legalisationsförmlichkeit befreit.
-
-12
-
-Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
-von Erträgen aus Straftaten
-
 Art. 27
-
-0.311.53
 
 Inhalt des Ersuchens
 
 1. Jedes Ersuchen um Zusammenarbeit nach diesem Kapitel muss folgende Angaben enthalten:
+
+12
+
 a.
 
 die Behörde, von der es ausgeht, und die Behörde, die die Ermittlungen oder
@@ -645,10 +654,14 @@ b.
 
 den Gegenstand und den Grund des Ersuchens;
 
+Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
+von Erträgen aus Straftaten
+
+0.311.53
+
 c.
 
-ausser im Fall eines Zustellungsersuchens die Sache, die Gegenstand der
-Ermittlungen oder des Verfahrens ist, einschliesslich der rechtserheblichen
+ausser im Fall eines Zustellungsersuchens die Sache, die Gegenstand der Ermittlungen oder des Verfahrens ist, einschliesslich der rechtserheblichen
 Tatsachen (wie Tatzeit, Tatort und Tatumstände);
 
 d.
@@ -676,7 +689,8 @@ f.
 
 jedes von der ersuchenden Vertragspartei gewünschte besondere Verfahren.
 
-2. Ist ein Ersuchen um vorläufige Massnahmen nach Abschnitt 3 auf die Beschlagnahme eines Vermögenswertes gerichtet, der Gegenstand einer Einziehungsentscheidung sein könnte, die in der Verpflichtung zur Zahlung eines Geldbetrags besteht, so muss dieses Ersuchen auch den Höchstbetrag angeben, der aus diesem
+2. Ist ein Ersuchen um vorläufige Massnahmen nach Abschnitt 3 auf die Beschlagnahme eines Vermögenswertes gerichtet, der Gegenstand einer Einziehungsentscheidung sein könnte, die in der Verpflichtung zur Zahlung eines Geldbetrags
+besteht, so muss dieses Ersuchen auch den Höchstbetrag angeben, der aus diesem
 Vermögenswert erlangt werden soll.
 3. Ausser den in Ziffer 1 erwähnten Angaben muss jedes nach Abschnitt 4 gestellte
 Ersuchen folgendes enthalten:
@@ -687,29 +701,32 @@ i) eine beglaubigte Abschrift der Einziehungsentscheidung des Gerichts
 der ersuchenden Vertragspartei und eine Darstellung der Gründe, auf
 die sich die Entscheidung stützt, sofern sie nicht in der Entscheidung
 selbst angegeben sind;
-ii) eine Bescheinigung der zuständigen Behörde der ersuchenden Vertragspartei, dass die Einziehungsentscheidung vollstreckbar ist und
-nicht mehr mit ordentlichen Rechtsmitteln angefochten werden kann;
+ii) eine Bescheinigung der zuständigen Behörde der ersuchenden Vertragspartei, dass die Einziehungsentscheidung vollstreckbar ist und nicht
+mehr mit ordentlichen Rechtsmitteln angefochten werden kann;
+iii) Informationen über den Umfang, in dem die Entscheidung vollstreckt
+werden soll, und
+iv) Informationen über die Notwendigkeit, vorläufige Massnahmen zu
+ergreifen;
+
+b.
+
+im Fall des Artikels 13 Ziffer 1 Buchstabe b eine Darstellung des von der
+ersuchenden Vertragspartei dem Ersuchen zugrunde gelegten Sachverhalts,
+
 13
 
 0.311.53
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-iii) Informationen über den Umfang, in dem die Entscheidung vollstreckt
-werden soll, und
-iv) Informationen über die Notwendigkeit, vorläufige Massnahmen zu ergreifen;
-b.
-
-im Fall des Artikels 13 Ziffer 1 Buchstabe b eine Darstellung des von der ersuchenden Vertragspartei dem Ersuchen zugrunde gelegten Sachverhalts, die
-ausreicht, um es der ersuchten Vertragspartei zu ermöglichen, nach ihrem
-innerstaatlichen Recht eine Entscheidung zu erwirken;
-
+die ausreicht, um es der ersuchten Vertragspartei zu ermöglichen, nach
+ihrem innerstaatlichen Recht eine Entscheidung zu erwirken;
 c.
-
-wenn Dritte die Möglichkeit gehabt haben, Rechte geltend zu machen, Unterlagen, aus denen dies hervorgeht.
 
 Art. 28
 
+wenn Dritte die Möglichkeit gehabt haben, Rechte geltend zu machen,
+Unterlagen, aus denen dies hervorgeht.
 Mängel der Ersuchen
 
 1. Entspricht das Ersuchen nicht den Bestimmungen dieses Kapitels oder reichen
@@ -717,7 +734,8 @@ die zur Verfügung gestellten Informationen nicht aus, um es der ersuchten Vertr
 zusätzliche Informationen zu ergänzen.
 2. Die ersuchte Vertragspartei kann für den Eingang dieser Änderungen oder Informationen eine Frist setzen.
 3. Bis zum Eingang der erbetenen Änderungen oder Informationen zu einem nach
-Abschnitt 4 gestellten Ersuchen kann die ersuchte Vertragspartei alle in den Abschnitten 2 und 3 angeführten Massnahmen anordnen.
+Abschnitt 4 gestellten Ersuchen kann die ersuchte Vertragspartei alle in den
+Abschnitten 2 und 3 angeführten Massnahmen anordnen.
 Art. 29
 
 Mehrheit von Ersuchen
@@ -737,17 +755,13 @@ Art. 31
 Informationen
 
 1. Die ersuchte Vertragspartei unterrichtet die ersuchende Vertragspartei unverzüglich über
-a.
 
 14
 
+a.
+
 die aufgrund eines nach diesem Kapitel gestellten Ersuchens getroffenen
 Massnahmen;
-
-Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
-von Erträgen aus Straftaten
-
-0.311.53
 
 b.
 
@@ -763,9 +777,16 @@ d.
 alle Umstände, die die Durchführung der erbetenen Massnahmen unmöglich
 machen oder sie wahrscheinlich erheblich verzögern werden;
 
+Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
+von Erträgen aus Straftaten
+
 e.
 
-im Fall vorläufiger Massnahmen, die aufgrund eines Ersuchens nach Abschnitt 2 oder 3 ergriffen worden sind, die Bestimmungen ihres innerstaatlichen Rechts, die unmittelbar zur Aufhebung der Massnahme führen würden.
+0.311.53
+
+im Fall vorläufiger Massnahmen, die aufgrund eines Ersuchens nach
+Abschnitt 2 oder 3 ergriffen worden sind, die Bestimmungen ihres innerstaatlichen Rechts, die unmittelbar zur Aufhebung der Massnahme führen
+würden.
 
 2. Die ersuchende Vertragspartei unterrichtet die ersuchte Vertragspartei unverzüglich über
 a.
@@ -780,7 +801,8 @@ jede Änderung in tatsächlicher oder rechtlicher Hinsicht, die dazu führt, das
 Massnahmen aufgrund dieses Kapitels nicht mehr gerechtfertigt sind.
 
 3. Ersucht eine Vertragspartei um die Einziehung von Vermögenswerten im
-Hoheitsgebiet mehrerer Vertragsparteien auf der Grundlage ein und derselben Einziehungsentscheidung, so setzt sie alle von der Vollstreckung der Entscheidung betroffenen Vertragsparteien davon in Kenntnis.
+Hoheitsgebiet mehrerer Vertragsparteien auf der Grundlage ein und derselben Einziehungsentscheidung, so setzt sie alle von der Vollstreckung der Entscheidung
+betroffenen Vertragsparteien davon in Kenntnis.
 Art. 32
 
 Beschränkung der Verwendung
@@ -799,8 +821,13 @@ Art. 33
 Vertraulichkeit
 
 1. Die ersuchende Vertragspartei kann verlangen, dass die ersuchte Vertragspartei
-das Ersuchen und seinen Inhalt vertraulich behandelt, soweit die Erledigung des Ersuchens nichts anderes gebietet. Kann die ersuchte Vertragspartei der verlangten
+das Ersuchen und seinen Inhalt vertraulich behandelt, soweit die Erledigung des
+Ersuchens nichts anderes gebietet. Kann die ersuchte Vertragspartei der verlangten
 Vertraulichkeit nicht entsprechen, so setzt sie die ersuchende Vertragspartei umgehend davon in Kenntnis.
+2. Die ersuchende Vertragspartei hat, wenn sie darum ersucht wird und wenn dies
+den Grundlagen ihres innerstaatlichen Rechts nicht widerspricht, alle von der
+ersuchten Vertragspartei übermittelten Beweismittel und Informationen vertraulich
+zu behandeln, soweit die in dem Ersuchen beschriebenen Ermittlungen oder Verfahren nichts anderes gebieten.
 
 15
 
@@ -808,10 +835,6 @@ Vertraulichkeit nicht entsprechen, so setzt sie die ersuchende Vertragspartei um
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-2. Die ersuchende Vertragspartei hat, wenn sie darum ersucht wird und wenn dies
-den Grundlagen ihres innerstaatlichen Rechts nicht widerspricht, alle von der ersuchten Vertragspartei übermittelten Beweismittel und Informationen vertraulich zu
-behandeln, soweit die in dem Ersuchen beschriebenen Ermittlungen oder Verfahren
-nichts anderes gebieten.
 3. Vorbehältlich der Bestimmungen ihres innerstaatlichen Rechts hat eine Vertragspartei, die nach Artikel 10 unaufgefordert übermittelte Informationen erhalten hat,
 die von der übermittelnden Vertragspartei verlangte Vertraulichkeit zu wahren.
 Kann die andere Vertragspartei einem solchen Verlangen nicht entsprechen, so setzt
@@ -820,9 +843,10 @@ Art. 34
 
 Kosten
 
-Die ersuchte Vertragspartei trägt die gewöhnlichen Kosten der Erledigung eines Ersuchens. Verursacht die Erledigung eines Ersuchens erhebliche oder aussergewöhnliche Kosten, so konsultieren die Vertragsparteien einander, um festzulegen, unter
-welchen Bedingungen das Ersuchen erledigt werden kann und auf welche Weise die
-Kosten getragen werden.
+Die ersuchte Vertragspartei trägt die gewöhnlichen Kosten der Erledigung eines
+Ersuchens. Verursacht die Erledigung eines Ersuchens erhebliche oder aussergewöhnliche Kosten, so konsultieren die Vertragsparteien einander, um festzulegen,
+unter welchen Bedingungen das Ersuchen erledigt werden kann und auf welche
+Weise die Kosten getragen werden.
 Art. 35
 
 Schadenersatz
@@ -855,6 +879,9 @@ indem sie es vorbehältlich der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen.
 
 2. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
+3. Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
+Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem drei Staaten, von denen
+mindestens zwei Mitgliedstaaten des Europarats sind, nach Ziffer 1 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 
 16
 
@@ -863,9 +890,6 @@ von Erträgen aus Straftaten
 
 0.311.53
 
-3. Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
-Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem drei Staaten, von denen
-mindestens zwei Mitgliedstaaten des Europarats sind, nach Ziffer 1 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 4. Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch das
 Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
 auf einen Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem er nach Ziffer
@@ -892,9 +916,19 @@ Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
 dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
 von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
-3. Jede nach Ziffer 1 und 2 abgegebene Erklärung kann in Bezug auf jedes darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation
+3. Jede nach Ziffer 1 und 2 abgegebene Erklärung kann in Bezug auf jedes darin
+bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation
 zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation
 beim Generalsekretär folgt.
+Art. 39
+
+Verhältnis zu anderen Übereinkommen und Vereinbarungen
+
+1. Dieses Übereinkommen lässt die Rechte und Pflichten aus mehrseitigen völkerrechtlichen Übereinkünften über besondere Fragen unberührt.
+2. Die Vertragsparteien des Übereinkommens können untereinander zwei- oder
+mehrseitige Übereinkünfte über Fragen schliessen, die in diesem Übereinkommen
+geregelt sind, um seine Bestimmungen zu ergänzen oder zu verstärken oder die
+Anwendung der darin enthaltenen Grundsätze zu erleichtern.
 
 3
 
@@ -903,20 +937,14 @@ SR 0.192.030
 17
 
 0.311.53
-Art. 39
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Verhältnis zu anderen Übereinkommen und Vereinbarungen
-
-1. Dieses Übereinkommen lässt die Rechte und Pflichten aus mehrseitigen völkerrechtlichen Übereinkünften über besondere Fragen unberührt.
-2. Die Vertragsparteien des Übereinkommens können untereinander zwei- oder
-mehrseitige Übereinkünfte über Fragen schliessen, die in diesem Übereinkommen
-geregelt sind, um seine Bestimmungen zu ergänzen oder zu verstärken oder die Anwendung der darin enthaltenen Grundsätze zu erleichtern.
 3. Haben zwei oder mehrere Vertragsparteien bereits eine Vereinbarung oder einen
 Vertrag über einen Gegenstand geschlossen, der in diesem Übereinkommen geregelt
-ist, oder haben sie ihre Beziehungen hinsichtlich dieses Gegenstands anderweitig geregelt, so sind sie berechtigt, anstelle dieses Übereinkommens die Vereinbarung, den
-Vertrag oder die Regelung anzuwenden, wenn dies die internationale Zusammenarbeit erleichtert.
+ist, oder haben sie ihre Beziehungen hinsichtlich dieses Gegenstands anderweitig
+geregelt, so sind sie berechtigt, anstelle dieses Übereinkommens die Vereinbarung,
+den Vertrag oder die Regelung anzuwenden, wenn dies die internationale Zusammenarbeit erleichtert.
 Art. 40
 
 Vorbehalte
@@ -947,13 +975,6 @@ Ausschuss für Strafrechtsfragen unterbreitete Stellungnahme und kann die Änder
 annehmen.
 4. Der Wortlaut jeder vom Ministerkomitee nach Ziffer 3 angenommenen Änderung
 wird den Vertragsparteien zur Annahme übermittelt.
-18
-
-Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
-von Erträgen aus Straftaten
-
-0.311.53
-
 5. Jede nach Ziffer 3 angenommene Änderung tritt am dreissigsten Tag nach dem
 Tag in Kraft, an dem alle Vertragsparteien dem Generalsekretär mitgeteilt haben,
 dass sie sie angenommen haben.
@@ -963,6 +984,13 @@ Beilegung von Streitigkeiten
 
 1. Der Europäische Ausschuss für Strafrechtsfragen des Europarats wird über die
 Auslegung und Anwendung dieses Übereinkommens auf dem laufenden gehalten.
+18
+
+Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
+von Erträgen aus Straftaten
+
+0.311.53
+
 2. Im Fall einer Streitigkeit zwischen den Vertragsparteien über die Auslegung oder
 Anwendung dieses Übereinkommens bemühen sich die Vertragsparteien, die Streitigkeit durch Verhandlungen oder andere friedliche Mittel ihrer Wahl beizulegen,
 einschliesslich der Befassung des Europäischen Ausschusses für Strafrechtsfragen,
@@ -974,7 +1002,8 @@ Kündigung
 
 1. Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
 Generalsekretär des Europarats gerichtete Notifikation kündigen.
-2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär
+folgt.
 3. Dieses Übereinkommen bleibt jedoch für die Vollstreckung einer Einziehung
 nach Artikel 14, um die in Übereinstimmung mit dem Übereinkommen vor dem
 Tag, an dem die Kündigung wirksam wird, ersucht worden ist, weiterhin anwendbar.
@@ -982,7 +1011,8 @@ Art. 44
 
 Notifikationen
 
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der diesem Übereinkommen beigetreten ist,
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und
+jedem Staat, der diesem Übereinkommen beigetreten ist,
 a.
 
 jede Unterzeichnung;
@@ -1004,13 +1034,14 @@ e.
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+
 19
 
 0.311.53
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Strassburg am 8. November 1990 in englischer und französischer
 Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
 im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den Nichtmitgliedstaten, die sich an der
@@ -1024,7 +1055,7 @@ Ausarbeitung des Übereinkommens beteiligt haben, sowie allen zum Beitritt zu di
 Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung
 von Erträgen aus Straftaten
 
-Geltungsbereich am 30. November 20054
+Geltungsbereich am 23. Juni 20094
 Vertragsstaaten
 
 Ratifikation
@@ -1061,6 +1092,7 @@ Malta*
 Mazedonien*
 Moldau*
 Monaco*
+Montenegro*
 Niederlande*
 Aruba*
 Niederländische Antillen*
@@ -1070,7 +1102,6 @@ Polen*
 Portugal*
 Rumänien*
 Russland*
-San Marino*
 
 31. Oktober
 2001
@@ -1118,6 +1149,8 @@ San Marino*
 2002
 10. Mai
 2002 B
+19. Oktober
+2006 N
 10. Mai
 1993
 7. April
@@ -1134,8 +1167,6 @@ San Marino*
 2002
 2. August
 2001
-12. Oktober
-2000
 
 1. Februar
 2002
@@ -1183,6 +1214,8 @@ San Marino*
 1. September 2000
 1. September 2002
 1. September 2002
+6. Juni
+2006
 1. September 1993
 1. August
 1999
@@ -1197,13 +1230,11 @@ San Marino*
 1999
 1. Dezember 2002
 1. Dezember 2001
-1. Februar
-2001
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 21
 
@@ -1220,9 +1251,10 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+San Marino*
 Schweden*
 Schweiz*
-Serbien und Montenegro*
+Serbien*
 Slowakei*
 Slowenien*
 Spanien*
@@ -1235,6 +1267,8 @@ Guernsey*
 Insel Man*
 Zypern*
 
+12. Oktober
+2000
 15. Juli
 1996
 11. Mai
@@ -1260,6 +1294,8 @@ Zypern*
 1995
 15. November 1996
 
+1. Februar
+2001
 1. November 1996
 1. September 1993
 1. Februar
@@ -1290,9 +1326,9 @@ a
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
 
 Vorbehalte und Erklärungen
@@ -1300,13 +1336,11 @@ Schweiz5
 Vorbehalt zu Artikel 6
 Artikel 6 Ziffer 1 des Übereinkommens findet ausschliesslich Anwendung, wenn die
 Haupttat nach schweizerischem Recht ein Verbrechen darstellt (Art. 9 Abs. 1 StGB6
-in Verbindung mit den Straftatbeständen des Strafgesetzbuches und des
-Nebenstrafrechts).
+in Verbindung mit den Straftatbeständen des Strafgesetzbuches und des Nebenstrafrechts).
 Vorbehalt zu Artikel 21
 Die Zustellung von gerichtlichen Schriftstücken an Personen in der Schweiz hat
 durch Vermittlung der zuständigen schweizerischen Behörden (Bundesamt für
 Justiz7) zu erfolgen.
-
 5
 6
 7

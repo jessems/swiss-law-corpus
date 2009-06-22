@@ -4,8 +4,8 @@ sr: "0.311.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386"
 title: "Convention du 8 novembre 1990 relative au blanchiment, au dépistage, à la saisie et à la confiscation des produits du crime"
 lang: "fr"
-version: "2005-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386/20051130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2386_2386_2386-20051130-fr-pdf-a.pdf"
+version: "2009-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2386_2386_2386/20090623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2386_2386_2386-20090623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,13 @@ Approuvée par l’Assemblée fédérale le 2 mars 19931
 Instrument de ratification déposé par la Suisse le 11 mai 1993
 Entrée en vigueur pour la Suisse le 11 septembre 1993
 
-(Etat le 28 février 2006)
+(Etat le 23
+
+juin 2009)
 
 Préambule
-Les Etats membres du Conseil de l’Europe et les autres Etats signataires de la présente Convention,
+Les Etats membres du Conseil de l’Europe et les autres Etats signataires
+de la présente Convention,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
 Convaincus de la nécessité de poursuivre une politique pénale commune tendant à la
@@ -46,7 +49,8 @@ Aux fins de la présente Convention, l’expression:
 a.
 
 «produit» désigne tout avantage économique tiré d’infractions pénales. Cet
-avantage peut consister en tout bien tel que défini à l’alinéa b du présent article;
+avantage peut consister en tout bien tel que défini à l’alinéa b du présent
+article;
 
 b.
 
@@ -67,7 +71,8 @@ Répression de certains délits
 c.
 
 «instruments» désigne tous objets employés ou destinés à être employés de
-quelque façon que ce soit, en tout ou partie, pour commettre une ou des infractions pénales;
+quelque façon que ce soit, en tout ou partie, pour commettre une ou des
+infractions pénales;
 
 d.
 
@@ -79,7 +84,7 @@ e.
 
 «infraction principale» désigne toute infraction pénale à la suite de laquelle
 des produits sont générés et susceptibles de devenir l’objet d’une infraction
-selon l’article 6 de la présente Convention.
+selon l’art. 6 de la présente Convention.
 
 Chapitre II: Mesures à prendre au niveau national
 Art. 2
@@ -90,23 +95,25 @@ Mesures de confiscation
 pour lui permettre de confisquer des instruments et clés produits ou des biens dont la
 valeur correspond à ces produits.
 2. Chaque Partie peut, au moment de la signature ou au moment du dépôt de son
-instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que le paragraphe 1 du présent article ne s’applique qu’aux infractions ou catégories
-d’infractions précisées dans la déclaration.
+instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par une
+déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que le
+par. 1 du présent article ne s’applique qu’aux infractions ou catégories d’infractions
+précisées dans la déclaration.
 Art. 3
 
 Mesures d’investigation et mesures provisoires
 
 Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
-pour lui permettre d’identifier et de rechercher les biens soumis à confiscation conformément à l’article 2, paragraphe 1, et de prévenir toute opération, tout transfert ou
-toute aliénation relativement à ces biens.
+pour lui permettre d’identifier et de rechercher les biens soumis à confiscation conformément à l’art. 2, par. 1, et de prévenir toute opération, tout transfert ou toute
+aliénation relativement à ces biens.
 Art. 4
 
 Pouvoirs et techniques spéciaux d’investigation
 
 1. Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
 pour habiliter ses tribunaux ou ses autres autorités compétents à ordonner la communication ou la saisie de dossiers bancaires, financiers ou commerciaux afin de
-mettre en œuvre les mesures visées aux articles 2 et 3. Une Partie ne saurait invoquer
-le secret bancaire pour refuser de donner effet aux dispositions du présent article.
+mettre en œuvre les mesures visées aux art. 2 et 3. Une Partie ne saurait invoquer le
+secret bancaire pour refuser de donner effet aux dispositions du présent article.
 2. Chaque Partie envisage d’adopter les mesures législatives et autres qui se révèlent
 nécessaires pour lui permettre d’employer des techniques spéciales d’investigation
 facilitant l’identification et la recherche du produit ainsi que la réunion de preuves y
@@ -125,8 +132,8 @@ Art. 5
 Recours juridiques
 
 Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
-pour faire en sorte que les personnes affectées par les mesures prévues aux articles 2
-et 3 disposent de recours juridiques effectifs pour préserver leurs droits.
+pour faire en sorte que les personnes affectées par les mesures prévues aux art. 2 et 3
+disposent de recours juridiques effectifs pour préserver leurs droits.
 Art. 6
 
 Infractions de blanchiment
@@ -148,14 +155,15 @@ et, sous réserve de ses principes constitutionnels et des concepts fondamentaux
 son système juridique:
 c.
 
-l’acquisition, la détention ou l’utilisation de biens, dont celui qui les acquiert, les détient ou les utilise sait, au moment où il les reçoit, qu’ils constituent des produits;
+l’acquisition, la détention ou l’utilisation de biens, dont celui qui les
+acquiert, les détient ou les utilise sait, au moment où il les reçoit, qu’ils constituent des produits;
 
 d.
 
 la participation à l’une des infractions établies conformément au présent article ou à toute association, entente, tentative ou complicité par fourniture
 d’une assistance, d’une aide ou de conseils en vue de sa commission.
 
-2. Aux fins de la mise en œuvre ou de l’application du paragraphe 1 du présent article:
+2. Aux fins de la mise en œuvre ou de l’application du par. 1 du présent article:
 a.
 
 le fait que l’infraction principale soit ou non de la compétence des juridictions pénales de la Partie n’entre pas en ligne de compte;
@@ -172,7 +180,8 @@ circonstances factuelles objectives.
 
 3. Chaque Partie peut adopter les mesures qu’elle estime nécessaires pour conférer,
 en vertu de son droit interne, le caractère d’infractions pénales à la totalité ou à une
-partie des actes évoqués au paragraphe 1 dans l’un ou dans la totalité des cas suivants lorsque l’auteur:
+partie des actes évoqués au par. 1 dans l’un ou dans la totalité des cas suivants
+lorsque l’auteur:
 a.
 
 devait présumer que le bien constituait un produit;
@@ -184,6 +193,7 @@ a agi dans un but lucratif;
 c.
 
 a agi pour faciliter la continuation d’une activité criminelle.
+
 3
 
 0.311.53
@@ -191,7 +201,9 @@ a agi pour faciliter la continuation d’une activité criminelle.
 Répression de certains délits
 
 4. Chaque Partie peut, au moment de la signature ou au moment du dépôt de son
-instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que le paragraphe 1 du présent article s’applique seulement aux infractions principales ou catégories d’infractions principales précisées dans cette déclaration.
+instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que le par. 1 du
+présent article s’applique seulement aux infractions principales ou catégories
+d’infractions principales précisées dans cette déclaration.
 
 Chapitre III: Coopération internationale
 Section 1: Principes de coopération internationale
@@ -199,8 +211,10 @@ Art. 7
 
 Principes généraux et mesures de coopération internationale
 
-1. Les Parties coopèrent dans la mesure la plus large possible les unes avec les autres aux fins d’investigations et de procédures visant à la confiscation des instruments et des produits.
-2. Chaque Partie adopte les mesures législatives et autres qui se révéleront nécessaires pour lui permettre de répondre, aux conditions prévues dans ce chapitre, aux demandes:
+1. Les Parties coopèrent dans la mesure la plus large possible les unes avec les
+autres aux fins d’investigations et de procédures visant à la confiscation des instruments et des produits.
+2. Chaque Partie adopte les mesures législatives et autres qui se révéleront nécessaires pour lui permettre de répondre, aux conditions prévues dans ce chapitre, aux
+demandes:
 a.
 
 de confiscation de biens particuliers consistant en des produits ou instruments, ainsi que de confiscation des produits consistant en l’obligation de
@@ -224,22 +238,21 @@ Art. 9
 
 Exécution de l’entraide
 
-L’entraide prévue par l’article 8 est exécutée conformément au droit interne de la
-Partie requise et en vertu de celui-ci, et conformément aux procédures précisées dans
-la demande, dans la mesure où elles ne sont pas incompatibles avec ce droit interne.
-
-4
-
-Blanchiment, dépistage, saisie et confiscation des produits du crime
-
+L’entraide prévue par l’art. 8 est exécutée conformément au droit interne de la Partie
+requise et en vertu de celui-ci, et conformément aux procédures précisées dans la
+demande, dans la mesure où elles ne sont pas incompatibles avec ce droit interne.
 Art. 10
-
-0.311.53
 
 Transmission spontanée d’informations
 
 Sans préjudice de ses propres investigations ou procédures, une Partie peut, sans
-demande préalable, transmettre à une autre Partie des informations sur les instruments et les produits lorsqu’elle estime que la communication de ces informations
+demande préalable, transmettre à une autre Partie des informations sur les instru4
+
+Blanchiment, dépistage, saisie et confiscation des produits du crime
+
+0.311.53
+
+ments et les produits lorsqu’elle estime que la communication de ces informations
 pourrait aider la Partie destinataire à engager ou mener à bien des investigations ou
 des procédures, ou lorsque ces informations pourraient aboutir à une demande formulée par cette Partie en vertu du présent chapitre.
 
@@ -252,14 +265,14 @@ Obligation d’ordonner des mesures provisoires
 pénale ou une action en confiscation, les mesures provisoires qui s’imposent, telles
 que le gel ou la saisie, pour prévenir toute opération, tout transfert ou toute aliénation relativement à tout bien qui, par la suite, pourrait faire l’objet d’une demande de
 confiscation ou qui pourrait permettre de faire droit à une telle demande.
-2. Une Partie qui a reçu une demande de confiscation conformément à l’article 13
+2. Une Partie qui a reçu une demande de confiscation conformément à l’art. 13
 prend, si la demande en est faite, les mesures mentionnées au paragraphe 1 du présent article, relativement à tout bien qui fait l’objet de la demande ou qui pourrait
 permettre de faire droit à une telle demande.
 Art. 12
 
 Exécution des mesures provisoires
 
-1. Les mesures provisoires visées à l’article Il sont exécutées conformément au droit
+1. Les mesures provisoires visées à l’art. Il sont exécutées conformément au droit
 interne de la Partie requise et en vertu de celui-ci, et conformément aux procédures
 précisées dans la demande, dans la mesure où elles ne sont pas incompatibles avec
 ce droit interne.
@@ -275,11 +288,16 @@ Obligation et confiscation
 des instruments ou des produits, situés sur son territoire, doit:
 a.
 
-exécuter une décision de confiscation émanant d’un tribunal de la Partie requérante en ce qui concerne ces instruments ou ces produits; ou
+exécuter une décision de confiscation émanant d’un tribunal de la Partie
+requérante en ce qui concerne ces instruments ou ces produits; ou
 
 b.
 
 présenter cette demande à ses autorités compétentes pour obtenir une décision de confiscation et, si celle-ci est accordée, l’exécuter.
+
+2. Aux fins de l’application du par. 1.b du présent article, toute Partie a, si besoin
+est, compétence pour engager une procédure de confiscation en vertu de son droit
+interne.
 
 5
 
@@ -287,13 +305,9 @@ présenter cette demande à ses autorités compétentes pour obtenir une décisi
 
 Répression de certains délits
 
-2. Aux fins de l’application du paragraphe 1.b du présent article, toute Partie a, si
-besoin est, compétence pour engager une procédure de confiscation en vertu de son
-droit interne.
-3. Les dispositions du paragraphe 1 du présent article s’appliquent également à la
-confiscation consistant en l’obligation de payer une somme d’argent correspondant à
-la valeur du produit, si des biens sur lesquels peut porter la confiscation se trouvent
-sur le territoire de la Partie requise. En pareil cas, en procédant à la confiscation
+3. Les dispositions du par. 1 du présent article s’appliquent également à la confiscation consistant en l’obligation de payer une somme d’argent correspondant à la
+valeur du produit, si des biens sur lesquels peut porter la confiscation se trouvent sur
+le territoire de la Partie requise. En pareil cas, en procédant à la confiscation
 conformément au paragraphe 1, la Partie requise, à défaut de paiement, fait recouvrer sa créance sur tout bien disponible à cette fin.
 4. Si une demande de confiscation vise un bien déterminé, les Parties peuvent convenir que la Partie requise peut procéder à la confiscation sous forme d’une obligation de payer une somme d’argent correspondant à la valeur du bien.
 Art. 14
@@ -301,16 +315,18 @@ Art. 14
 Exécution de la confiscation
 
 1. Les procédures permettant d’obtenir et d’exécuter la confiscation en vertu de
-l’article 13 sont régies par la loi de la Partie requise.
+l’art. 13 sont régies par la loi de la Partie requise.
 2. La Partie requise est liée par la constatation des faits dans la mesure où ceux-ci
 sont exposés dans une condamnation ou une décision judiciaire de la Partie requérante, ou dans la mesure où celle-ci se fonde implicitement sur eux.
 3. Chaque Partie peut, au moment de la signature ou au moment du dépôt de son
-instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que le paragraphe 2 du présent article ne s’applique que sous réserve de ses principes constitutionnels et des concepts fondamentaux de son système juridique.
+instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par une
+déclaration adressée au Secrétaire Général du Conseil de l’Europe, déclarer que le
+par. 2 du présent article ne s’applique que sous réserve de ses principes constitutionnels et des concepts fondamentaux de son système juridique.
 4. Si la confiscation consiste en l’obligation de payer une somme d’argent, l’autorité
 compétente de la Partie requise en convertit le montant en devises de son pays au
 taux de change en vigueur au moment où est prise la décision d’exécuter la confiscation.
-5. Dans le cas visé à l’article 13, paragraphe La, la Partie requérante a seule le droit
-de statuer relativement à toute demande de révision de la décision de confiscation.
+5. Dans le cas visé à l’art. 13, par. 1.a, la Partie requérante a seule le droit de statuer
+relativement à toute demande de révision de la décision de confiscation.
 Art. 15
 
 Biens confisqués
@@ -321,25 +337,26 @@ Art. 16
 
 Droit d’exécution et montant maximal de la confiscation
 
-1. Une demande de confiscation faite conformément à l’article 13 ne porte pas atteinte au droit de la Partie requérante d’exécuter elle-même la décision de confiscation.
+1. Une demande de confiscation faite conformément à l’art. 13 ne porte pas atteinte
+au droit de la Partie requérante d’exécuter elle-même la décision de confiscation.
+2. Rien dans la présente Convention ne saurait être interprété comme permettant que
+la valeur totale des biens confisqués soit supérieure à la somme fixée par la décision
+de confiscation. Si une Partie constate que cela pourrait se produire, les Parties
+concernées procèdent à des consultations pour éviter une telle conséquence.
 
 6
 
 Blanchiment, dépistage, saisie et confiscation des produits du crime
 
-0.311.53
-
-2. Rien dans la présente Convention ne saurait être interprété comme permettant que
-la valeur totale des biens confisqués soit supérieure à la somme fixée par la décision
-de confiscation. Si une Partie constate que cela pourrait se produire, les Parties
-concernées procèdent à des consultations pour éviter une telle conséquence.
 Art. 17
+
+0.311.53
 
 Contrainte par corps
 
 La Partie requise ne peut pas prononcer la contrainte par corps ni prendre aucune
 autre mesure restrictive de liberté à la suite d’une demande présentée en vertu de
-l’article 13 si la Partie requérante l’a précisé dans la demande.
+l’art. 13 si la Partie requérante l’a précisé dans la demande.
 
 Section 5: Refus et ajournement de la coopération
 Art. 18
@@ -354,12 +371,14 @@ juridique de la Partie requise; ou
 
 b.
 
-l’exécution de la demande risque de porter atteinte à la souveraineté, à la sécurité, à l’ordre public ou à d’autres intérêts essentiels de la Partie requise;
+l’exécution de la demande risque de porter atteinte à la souveraineté, à la
+sécurité, à l’ordre public ou à d’autres intérêts essentiels de la Partie requise;
 ou
 
 c.
 
-la Partie requise estime que l’importance de l’affaire sur laquelle porte la demande ne justifie pas que soit prise la mesure sollicitée; ou
+la Partie requise estime que l’importance de l’affaire sur laquelle porte la
+demande ne justifie pas que soit prise la mesure sollicitée; ou
 
 d.
 
@@ -372,7 +391,8 @@ la Partie requise considère que la mesure sollicitée irait à l’encontre du 
 f.
 
 l’infraction à laquelle se rapporte la demande ne serait pas une infraction au
-regard du droit de la Partie requise si elle était commise sur le territoire relevant de sa juridiction. Toutefois, ce motif de refus ne s’applique à la coopération prévue par la section 2 que dans la mesure où l’entraide sollicitée implique des mesures coercitives.
+regard du droit de la Partie requise si elle était commise sur le territoire relevant de sa juridiction. Toutefois, ce motif de refus ne s’applique à la coopération prévue par la section 2 que dans la mesure où l’entraide sollicitée
+implique des mesures coercitives.
 
 2. La coopération prévue par la section 2, dans la mesure où l’entraide sollicitée implique des mesures coercitives, et celle prévue par la section 3 du présent chapitre
 peuvent également être refusées dans les cas où les mesures sollicitées ne pourraient
@@ -383,6 +403,10 @@ section 2, dans la mesure où l’entraide sollicitée implique des mesures coer
 celle prévue par la section 3 du présent chapitre peuvent aussi être refusées dans le
 cas où les mesures sollicitées ou toutes autres mesures ayant des effets analogues ne
 seraient pas autorisées par la législation de la Partie requérante, ou, en ce qui concerne les autorités compétentes de la Partie requérante, si la demande n’est autorisée
+ni par un juge ni par une autre autorité judiciaire, y compris le ministère public, ces
+autorités agissant en matière d’infractions pénales.
+4. La coopération prévue par la section 4 du présent chapitre peut aussi être refusée
+si:
 
 7
 
@@ -390,10 +414,6 @@ seraient pas autorisées par la législation de la Partie requérante, ou, en ce
 
 Répression de certains délits
 
-ni par un juge ni par une autre autorité judiciaire, y compris le ministère public, ces
-autorités agissant en matière d’infractions pénales.
-4. La coopération prévue par la section 4 du présent chapitre peut aussi être refusée
-si:
 a.
 
 la législation de la Partie requise ne prévoit pas la confiscation pour le type
@@ -401,8 +421,8 @@ d’infraction sur lequel porte la demande; ou
 
 b.
 
-sans préjudice de l’obligation relevant de l’article 13, paragraphe 3, elle irait
-à l’encontre des principes du droit interne de la Partie requise en ce qui concerne les possibilités de confiscation relativement aux liens entre une infraction et:
+sans préjudice de l’obligation relevant de l’art. 13, par. 3, elle irait à
+l’encontre des principes du droit interne de la Partie requise en ce qui concerne les possibilités de confiscation relativement aux liens entre une infraction et:
 i) un avantage économique qui pourrait être assimilé, à son produit; ou
 ii) des biens qui pourraient être assimilés à ses instruments; ou
 
@@ -413,7 +433,9 @@ peut plus être prononcée ou exécutée pour cause de prescription; ou
 
 d.
 
-la demande ne porte pas sur une condamnation antérieure, ni sur une décision de caractère judiciaire, ni sur une déclaration figurant dans une telle décision, déclaration selon laquelle une ou plusieurs infractions ont été commises, et qui est à l’origine de la décision ou de la demande de confiscation; ou
+la demande ne porte pas sur une condamnation antérieure, ni sur une décision de caractère judiciaire, ni sur une déclaration figurant dans une telle
+décision, déclaration selon laquelle une ou plusieurs infractions ont été
+commises, et qui est à l’origine de la décision ou de la demande de confiscation; ou
 
 e.
 
@@ -424,11 +446,12 @@ f.
 
 la demande se rapporte à une décision de confiscation rendue en l’absence
 de la personne visée par la décision et si, selon la Partie requise, la procédure
-engagée par la Partie requérante et qui a conduit à cette décision n’a pas satisfait aux droits minima de la défense reconnus à toute personne accusée
+engagée par la Partie requérante et qui a conduit à cette décision n’a pas
+satisfait aux droits minima de la défense reconnus à toute personne accusée
 d’une infraction.
 
-5. Aux fins du paragraphe 4.f du présent article, une décision n’est pas réputée avoir
-été rendue en l’absence de l’accusé:
+5. Aux fins du par. 4.f du présent article, une décision n’est pas réputée avoir été
+rendue en l’absence de l’accusé:
 a.
 
 si elle a été confirmée ou prononcée après opposition par l’intéressé; ou
@@ -438,8 +461,8 @@ b.
 si elle a été rendue en appel, à condition que l’appel ait été interjeté par
 l’intéressé.
 
-6. En examinant, pour les besoins du paragraphe 4.f du présent article, si les droits
-minima de la défense ont été respectés, la Partie requise tiendra compte du fait que
+6. En examinant, pour les besoins du par. 4.f du présent article, si les droits minima
+de la défense ont été respectés, la Partie requise tiendra compte du fait que
 l’intéressé a délibérément cherché à se soustraire à la justice ou que cette personne,
 après avoir eu la possibilité d’introduire un recours contre la décision rendue en son
 absence, a choisi de ne pas introduire un tel recours. Il en ira de même lorsque
@@ -448,13 +471,14 @@ l’intéressé, après avoir été dûment cité à comparaître, aura choisi d
 coopération prévue au présent chapitre. Lorsque son droit interne l’exige, une Partie
 peut exiger qu’une demande de coopération qui impliquerait la levée du secret bancaire soit autorisée, soit par un juge, soit par une autre autorité judiciaire, y compris
 le ministère public, ces autorités agissant en matière d’infractions pénales.
+
 8
 
 Blanchiment, dépistage, saisie et confiscation des produits du crime
 
 0.311.53
 
-8. Sans préjudice du motif de refus prévu au paragraphe Lia du présent article:
+8. Sans préjudice du motif de refus prévu au par. 1.a du présent article:
 a.
 
 le fait que la personne qui fait l’objet d’une investigation menée ou d’une
@@ -468,7 +492,7 @@ le fait que la personne physique contre laquelle a été rendue une décision de
 confiscation de produits soit décédée par la suite, ainsi que le fait qu’une
 personne morale contre laquelle a été rendue une décision de confiscation de
 produits ait été dissoute par la suite ne sauraient être invoqués comme des
-obstacles à l’entraide prévue par l’article 13, paragraphe 1.a.
+obstacles à l’entraide prévue par l’art. 13, par. 1.a.
 
 Art. 19
 
@@ -490,8 +514,8 @@ Art. 21
 
 Notification de documents
 
-1. Les Parties s’accordent mutuellement l’entraide la plus large possible pour la notification des actes judiciaires aux personnes concernées par des mesures provisoires
-et de confiscation.
+1. Les Parties s’accordent mutuellement l’entraide la plus large possible pour la
+notification des actes judiciaires aux personnes concernées par des mesures provisoires et de confiscation.
 2. Rien dans le présent article ne vise à faire obstacle:
 a.
 
@@ -559,10 +583,11 @@ Art. 24
 Correspondance directe
 
 1. Les autorités centrales communiquent directement entre elles.
-2. En cas d’urgence, les demandes et communications prévues par le présent chapitre peuvent être envoyées directement par les autorités judiciaires, y compris le ministère public, de la Partie requérante à de telles autorités. En pareil cas, une copie
+2. En cas d’urgence, les demandes et communications prévues par le présent chapitre peuvent être envoyées directement par les autorités judiciaires, y compris le
+ministère public, de la Partie requérante à de telles autorités. En pareil cas, une copie
 doit être envoyée simultanément à l’autorité centrale de la Partie requise par l’intermédiaire de l’autorité centrale de la Partie requérante.
-3. Toute demande ou communication formulée en application des paragraphes 1 et 2
-du présent article peut être présentée par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
+3. Toute demande ou communication formulée en application des par. 1 et 2 du
+présent article peut être présentée par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
 
 10
 
@@ -570,19 +595,18 @@ Blanchiment, dépistage, saisie et confiscation des produits du crime
 
 0.311.53
 
-4. Si une demande est présentée en vertu du paragraphe 2 du présent article et si
-l’autorité saisie n’est pas compétente pour y donner suite, elle la transmet à l’autorité
-compétente de son pays et en informe directement la Partie requérante.
+4. Si une demande est présentée en vertu du par. 2 du présent article et si l’autorité
+saisie n’est pas compétente pour y donner suite, elle la transmet à l’autorité compétente de son pays et en informe directement la Partie requérante.
 5. Les demandes ou communications, présentées en vertu de la section 2 du présent
-chapitre, qui n’impliquent pas de mesures coercitives, peuvent être transmises directement par l’autorité compétente de la Partie requérante à l’autorité compétente
-de la Partie requise.
+chapitre, qui n’impliquent pas de mesures coercitives, peuvent être transmises directement par l’autorité compétente de la Partie requérante à l’autorité compétente de la
+Partie requise.
 Art. 25
 
 Forme des demandes et langues
 
 1. Toutes les demandes prévues par le présent chapitre sont faites par écrit. Il est
 permis de recourir à des moyens modernes de télécommunications, tels que la télécopie.
-2. Sous réserve des dispositions du paragraphe 3 du présent article, la traduction des
+2. Sous réserve des dispositions du par. 3 du présent article, la traduction des
 demandes ou des pièces annexes ne sera pas exigée.
 3. Toute Partie peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, se réserver la faculté
 d’exiger que les demandes et pièces annexes soient accompagnées d’une traduction
@@ -632,9 +656,8 @@ e.
 
 si nécessaire, et dans la mesure du possible:
 i) des détails relativement à la ou les personne(s) concernée(s), y compris
-le nom, la date et le lieu de naissance, la nationalité et l’endroit où
-elle(s) se trouve(nt), et, lorsqu’il s’agit d’une personne morale, son
-siège; et
+le nom, la date et le lieu de naissance, la nationalité et l’endroit où elle(s) se trouve(nt), et, lorsqu’il s’agit d’une personne morale, son siège;
+et
 ii) les biens en relation desquels la coopération est sollicitée, leur emplacement, leurs liens avec la ou les personne(s) en question, tout lien avec
 l’infraction ainsi que toute information dont on dispose concernant les
 intérêts d’autrui afférents à ces biens; et
@@ -645,25 +668,24 @@ toute procédure particulière souhaitée par la Partie requérante.
 
 2. Lorsqu’une demande de mesures provisoires présentée en vertu de la section 3
 vise la saisie d’un bien qui pourrait faire l’objet d’une décision de confiscation consistant en l’obligation de payer une somme d’argent, cette demande doit aussi indiquer la somme maximale que l’on cherche à récupérer sur ce bien.
-3. En plus des indications mentionnées au paragraphe 1, toute demande formulée en
-application de la section 4 doit contenir:
+3. En plus des indications mentionnées au par. 1, toute demande formulée en application de la section 4 doit contenir:
 a.
 
-dans le cas de l’article 13, paragraphe La:
+dans le cas de l’art. 13, par. 1.a:
 i) une copie certifiée conforme de la décision de confiscation rendue par
 le tribunal de la Partie requérante et l’exposé des motifs à l’origine de la
 décision, s’ils ne sont pas indiqués dans la décision elle-même,
-ii) une attestation de l’autorité compétente de la Partie requérante selon laquelle la décision de confiscation est exécutoire et n’est pas susceptible
-de voies de recours ordinaires,
+ii) une attestation de l’autorité compétente de la Partie requérante selon
+laquelle la décision de confiscation est exécutoire et n’est pas susceptible de voies de recours ordinaires,
 iii) des informations concernant la mesure dans laquelle la décision devrait
 être exécutée; et
 iv) des informations concernant la nécessité de prendre des mesures provisoires,
 
 b.
 
-dans le cas de l’article 13, paragraphe 1. b, un exposé des faits invoqués par
-la Partie requérante qui soit suffisant pour permettre à la Partie requise
-d’obtenir une décision en vertu de son droit interne;
+dans le cas de l’art. 13, par. 1.b, un exposé des faits invoqués par la Partie
+requérante qui soit suffisant pour permettre à la Partie requise d’obtenir une
+décision en vertu de son droit interne;
 
 c.
 
@@ -676,7 +698,8 @@ Vices des demandes
 1. Si la demande n’est pas conforme aux dispositions du présent chapitre, ou si les
 informations fournies ne sont pas suffisantes pour permettre à 121 Partie requise de
 prendre une décision sur la demande, cette Partie peut demander à la Partie requérante de modifier la demande ou de la compléter par des informations supplémentaires.
-2. La Partie requise peut fixer un délai pour l’obtention de ces modifications ou informations.
+2. La Partie requise peut fixer un délai pour l’obtention de ces modifications ou
+informations.
 
 12
 
@@ -692,7 +715,8 @@ Art. 29
 Concours de demandes
 
 1. Lorsqu’une Partie requise reçoit plus d’une demande présentée en vertu des sections 3 et 4 du présent chapitre relativement à la même personne ou aux mêmes
-biens, le concours de demandes n’empêche pas la Partie requise de traiter les demandes qui impliquent que soient prises des mesures provisoires.
+biens, le concours de demandes n’empêche pas la Partie requise de traiter les
+demandes qui impliquent que soient prises des mesures provisoires.
 2. Dans le cas d’un concours de demandes présentées en vertu de la section 4 du
 présent chapitre, la Partie requise envisagera de consulter les Parties requérantes.
 Art. 30
@@ -765,15 +789,17 @@ Confidentialité
 
 1. La Partie requérante peut exiger de la Partie requise qu’elle garde confidentielles
 la demande et sa teneur, sauf dans la mesure nécessaire pour y faire droit. Si la Partie
-requise ne peut pas se conformer à cette condition de confidentialité, elle doit en informer la Partie requérante dans les plus brefs délais.
+requise ne peut pas se conformer à cette condition de confidentialité, elle doit en
+informer la Partie requérante dans les plus brefs délais.
 2. La Partie requérante doit, si la demande lui en est faite, et à condition que cela ne
 soit pas contraire aux principes fondamentaux de son droit interne, garder confidentiels tous moyens de preuve et informations communiqués par la Partie requise, sauf
-dans la mesure nécessaire aux investigations ou à la procédure décrites dans la demande.
+dans la mesure nécessaire aux investigations ou à la procédure décrites dans la
+demande.
 3. Sous réserve des dispositions de son droit interne, une Partie qui a reçu une
-transmission spontanée d’informations en vertu de l’article 10 doit se conformer à
-toute condition de confidentialité demandée par la Partie qui transmet l’information.
-Si l’autre Partie ne peut pas se conformer à une telle condition, elle doit en informer
-la Partie qui transmet l’information dans les plus brefs délais.
+transmission spontanée d’informations en vertu de l’art. 10 doit se conformer à toute
+condition de confidentialité demandée par la Partie qui transmet l’information. Si
+l’autre Partie ne peut pas se conformer à une telle condition, elle doit en informer la
+Partie qui transmet l’information dans les plus brefs délais.
 Art. 34
 
 Frais
@@ -818,19 +844,19 @@ de ratification, d’acceptation ou d’approbation.
 près le Secrétaire Général du Conseil de l’Europe.
 3. La présente Convention entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date à laquelle trois Etats, dont au
-moins deux Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention, conformément aux dispositions de l’alinéa 1.
+moins deux Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention, conformément aux dispositions de l’al. 1.
 4. Pour tout Etat signataire qui exprimera ultérieurement son consentement à être lié
 par la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit
-l’expiration d’une période de trois mois après la date de l’expression de son consentement à être lié par la Convention conformément aux dispositions du paragraphe 1.
+l’expiration d’une période de trois mois après la date de l’expression de son consentement à être lié par la Convention conformément aux dispositions du par. 1.
 Art. 37
 
 Adhésion à la Convention
 
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra, après avoir consulté les Etats contractants à la Convention, inviter tout Etat non membre du Conseil à adhérer à la présente Convention par
-une décision prise à la majorité prévue à l’article 20.d du Statut du Conseil de
-l’Europe2 et à l’unanimité des représentants des Etats contractants ayant le droit de
-siéger au Comité.
+une décision prise à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe2
+et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au
+Comité.
 2. Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
 qui suit l’expiration d’une période de trois mois après la date de dépôt de
 l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
@@ -870,16 +896,17 @@ ou multilatéraux relatifs aux questions réglées par la présente Convention, 
 de compléter ou renforcer les dispositions de celle-ci ou pour faciliter l’application
 des principes qu’elle consacre.
 3. Lorsque deux ou plusieurs Parties ont déjà conclu un accord ou un traité sur un
-sujet couvert par la présente Convention, ou lorsqu’elles ont établi d’une autre manière leurs relations quant à ce sujet, elles auront la faculté d’appliquer ledit accord,
-traité ou arrangement au lieu de la présente Convention, si celui-ci facilite la coopération internationale.
+sujet couvert par la présente Convention, ou lorsqu’elles ont établi d’une autre
+manière leurs relations quant à ce sujet, elles auront la faculté d’appliquer ledit
+accord, traité ou arrangement au lieu de la présente Convention, si celui-ci facilite la
+coopération internationale.
 Art. 40
 
 Réserves
 
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer faire usage
-d’une ou plusieurs réserves figurant aux articles 2, paragraphe 2; 6, paragraphe 4;
-14, paragraphe 3; 21, paragraphe 2; 25, paragraphe 3; et 32, paragraphe 2. Aucune
-autre réserve n’est admise.
+d’une ou plusieurs réserves figurant aux art. 2, par. 2; 6, par. 4; 14, par. 3; 21, par. 2;
+25, par. 3; et 32, par. 2. Aucune autre réserve n’est admise.
 2. Tout Etat qui a formulé une réserve en vertu du paragraphe précédent peut la retirer en tout ou en partie, en adressant une notification au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet à la date de réception de la notification par
 le Secrétaire Général.
 3. La Partie qui a formulé une réserve au sujet d’une disposition de la présente
@@ -893,7 +920,7 @@ Amendements
 Partie et toute proposition sera communiquée par le Secrétaire Général du Conseil de
 l’Europe aux Etats membres du Conseil et à chaque Etat non membre qui a adhéré
 ou a été invité à adhérer à la présente Convention conformément aux dispositions de
-l’article 37.
+l’art. 37.
 
 16
 
@@ -907,8 +934,10 @@ l’amendement proposé.
 3. Le Comité des Ministres examine l’amendement proposé et l’avis soumis par le
 Comité européen pour les problèmes criminels, et peut adopter l’amendement.
 4. Le texte de tout amendement adopté par le Comité des Ministres conformément
-au paragraphe 3 du présent article est transmis aux Parties pour acceptation.
-5. Tout amendement adopté conformément au paragraphe 3 du présent article entrera en vigueur le trentième jour après que toutes les Parties auront informé le Secrétaire Général qu’elles l’ont accepté.
+au par. 3 du présent article est transmis aux Parties pour acceptation.
+5. Tout amendement adopté conformément au par. 3 du présent article entrera en
+vigueur le trentième jour après que toutes les Parties auront informé le Secrétaire
+Général qu’elles l’ont accepté.
 Art. 42
 
 Règlement des différends
@@ -929,8 +958,8 @@ une notification au Secrétaire Général du Conseil de l’Europe.
 période de trois mois après la date de réception de la notification par le Secrétaire
 Général.
 3. Toutefois, la présente Convention continue de s’appliquer à l’exécution, en vertu
-de l’article 14, d’une confiscation demandée conformément à ses dispositions avant
-que la dénonciation ne prenne effet.
+de l’art. 14, d’une confiscation demandée conformément à ses dispositions avant que
+la dénonciation ne prenne effet.
 Art. 44
 
 Notifications
@@ -945,22 +974,21 @@ b.
 le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion;
 
-17
-
-0.311.53
-
-Répression de certains délits
-
 c.
 
 toute date d’entrée en vigueur de la présente Convention conformément à ses
-articles 36 et 37;
+art. 36 et 37;
 
 d.
 
-toute réserve en vertu de l’article 40, paragraphe 1;
+toute réserve en vertu de l’art. 40, par. 1;
 
+17
+
+0.311.53
 e.
+
+Répression de certains délits
 
 tout autre acte, notification ou communication ayant trait à la présente Convention.
 
@@ -972,16 +1000,22 @@ Etats non membres qui ont participé à l’élaboration de la Convention et à 
 invité à adhérer à celle-ci.
 (Suivent les signatures)
 
-Champ d'application le 30 novembre 20053
+18
+
+Blanchiment, dépistage, saisie et confiscation des produits du crime
+
+0.311.53
+
+Champ d’application le 23 juin 20093
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 Signature sans
 réserve de ratification
 (Si)
-
-Entrée en vigueur
 
 Albanie*
 Allemagne*
@@ -998,6 +1032,27 @@ Croatie*
 Danemark* a
 Espagne*
 Estonie*
+Finlande*
+France*
+Géorgie*
+Grèce*
+Hongrie*
+Irlande*
+Islande*
+Italie*
+Lettonie*
+Liechtenstein*
+Lituanie*
+Luxembourg*
+Macédoine*
+Malte*
+Moldova*
+Monaco**
+Monténégro*
+Norvège*
+Pays-Bas*
+Antilles néerlandaises*
+Aruba*
 
 31 octobre
 16 septembre
@@ -1014,35 +1069,31 @@ Estonie*
 19 novembre
 6 août
 10 mai
-
-1er février
-2002
-1er janvier
-1999
-1er novembre 1999
-1er mars
-2004
-1er novembre 1997
-1er novembre 1997
-1er novembre 2003
-1er mai
-1998
-1er juillet
-2004
-1er octobre
-1993
-1er mars
-1997
-1er février
-1998
-1er mars
-1997
-1er décembre 1998
-1er septembre 2000
+9 mars
+8 octobre
+13 mai
+22 juin
+2 mars
+28 novembre
+21 octobre
+20 janvier
+1er décembre
+9 novembre
+20 juin
+12 septembre
+19 mai
+19 novembre
+30 mai
+10 mai
+19 octobre
+16 novembre
+10 mai
+7 avril
+7 avril
 
 3
 
-18
+Entrée en vigueur
 
 2001
 1998
@@ -1059,44 +1110,121 @@ Estonie*
 1996
 1998
 2000
+1994
+1996
+2004
+1999
+2000
+1996
+1997
+1994
+1998
+2000
+1995
+2001
+2000
+1999
+2002
+2002 A
+2006 S
+1994
+1993
+1999
+1999
+
+1er février
+1er janvier
+1er novembre
+1er mars
+1er novembre
+1er novembre
+1er novembre
+1er mai
+1er juillet
+1er octobre
+1er mars
+1er février
+1er mars
+1er décembre
+1er septembre
+1er juillet
+1er février
+1er septembre
+1er octobre
+1er juillet
+1er mars
+1er février
+1er mai
+1er avril
+1er mars
+1er octobre
+1er janvier
+1er septembre
+1er mars
+1er septembre
+1er septembre
+6 juin
+1er mars
+1er septembre
+1er août
+1er août
+
+2002
+1999
+1999
+2004
+1997
+1997
+2003
+1998
+2004
+1993
+1997
+1998
+1997
+1998
+2000
+1994
+1997
+2004
+1999
+2000
+1997
+1998
+1994
+1999
+2001
+1995
+2002
+2000
+2000
+2002
+2002
+2006
+1995
+1993
+1999
+1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
-Blanchiment, dépistage, saisie et confiscation des produits du crime
+19
 
 0.311.53
+
+Répression de certains délits
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
-Finlande*
-France*
-Géorgie*
-Grèce*
-Hongrie*
-Irlande*
-Islande*
-Italie*
-Lettonie*
-Liechtenstein*
-Lituanie*
-Luxembourg*
-Macédoine*
-Malte*
-Moldova*
-Monaco*
-Norvège*
-Pays-Bas*
-Antilles néerlandaises*
-Aruba*
 Pologne*
 Portugal*
 République tchèque*
@@ -1106,7 +1234,7 @@ Guernesey*
 Ile de Man*
 Russie*
 Saint-Marin*
-Serbie-et-Monténégro*
+Serbie*
 Slovaquie*
 Slovénie*
 Suède*
@@ -1114,148 +1242,86 @@ Suisse*
 Turquie*
 Ukraine*
 
-9 mars
-1994
-8 octobre
-1996
-13 mai
-2004
-22 juin
-1999
-2 mars
-2000
-28 novembre 1996
-21 octobre
-1997
-20 janvier
-1994
-1er décembre 1998
-9 novembre 2000
-20 juin
-1995
-12 septembre 2001
-19 mai
-2000
-19 novembre 1999
-30 mai
-2002
-10 mai
-2002 A
-16 novembre 1994
-10 mai
-1993
-7 avril
-1999
-7 avril
-1999
-20 décembre 2000
+20 décembre
 19 octobre
-1998
-19 novembre 1996
+19 novembre
 6 août
-2002
-28 septembre 1992
-24 septembre 2002
+28 septembre
+24 septembre
 19 janvier
-1995
 2 août
-2001
 12 octobre
-2000
 9 octobre
-2003
 7 mai
-2001
 23 avril
-1998
 15 juillet
-1996
 11 mai
-1993
 6 octobre
-2004
 26 janvier
-1998
-
-1er juillet
-1994
-1er février
-1997
-1er septembre 2004
-1er octobre
-1999
-1er juillet
-2000
-1er mars
-1997
-1er février
-1998
-1er mai
-1994
-1er avril
-1999
-1er mars
-2001
-1er octobre
-1995
-1er janvier
-2002
-1er septembre 2000
-1er mars
-2000
-1er septembre 2002
-1er septembre 2002
-1er mars
-1995
-1er septembre 1993
-1er août
-1999
-1er août
-1999
-1er avril
-2001
-1er février
-1999
-1er mars
-1997
-1er décembre 2002
-1er septembre 1993
-1er janvier
-2003
-1er mai
-1995
-1er décembre 2001
-1er février
-2001
-1er février
-2004
-1er septembre 2001
-1er août
-1998
-1er novembre 1996
-1er septembre 1993
-1er février
-2005
-1er mai
-1998
 
 *
 
 a
 
+Entrée en vigueur
+
+2000
+1998
+1996
+2002
+1992
+2002
+1995
+2001
+2000
+2003
+2001
+1998
+1996
+1993
+2004
+1998
+
+1er avril
+1er février
+1er mars
+1er décembre
+1er septembre
+1er janvier
+1er mai
+1er décembre
+1er février
+1er février
+1er septembre
+1er août
+1er novembre
+1er septembre
+1er février
+1er mai
+
+2001
+1999
+1997
+2002
+1993
+2003
+1995
+2001
+2001
+2004
+2001
+1998
+1996
+1993
+2005
+1998
+
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-La convention n'est pas applicable aux Iles Féroé et au Groenland.
-
-19
-
-0.311.53
-
-Répression de certains délits
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+La convention n’est pas applicable aux Iles Féroé et au Groenland.
 
 Réserves et déclarations
 Suisse4
@@ -1266,6 +1332,22 @@ infractions prévues par le Code pénal suisse et le droit pénal accessoire).
 Réserve relative à l’art. 21
 La notification d’actes judiciaires à des personnes en Suisse doit être effectuée par
 l’intermédiaire des autorités suisses compétentes (Office fédéral de la Justice6).
+4
+5
+6
+
+20
+
+Art. 2 de l’AF du 2 mars 1993 (RO 1993 2384).
+RS 311.0
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+Blanchiment, dépistage, saisie et confiscation des produits du crime
+
+0.311.53
+
 Réserve relative à l’art. 25
 Les demandes et pièces annexes doivent être présentées en langue allemande, française ou italienne ou être accompagnées d’une traduction en l’une de ces langues.
 L’exactitude des traductions doit être officiellement certifiée.
@@ -1283,14 +1365,10 @@ téléphone: +41.31.322.11.20
 fax:
 +41.31.322.53.80
 
-4
-5
-6
+21
 
-20
+0.311.53
 
-Art. 2 de l’AF du 2 mars 1993 (RO 1993 2384).
-RS 311.0
-La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O
-du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+22
+
+Répression de certains délits
