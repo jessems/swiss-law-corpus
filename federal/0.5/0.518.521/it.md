@@ -4,14 +4,13 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati internazionali (Protocollo I) (con All.)"
 lang: "it"
-version: "2006-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20060426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20060426-it-pdf-a.pdf"
+version: "2009-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20090624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20090624-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.518.521
+Traduzione1
 
 Protocollo aggiuntivo
 alle Convenzioni di Ginevra del 12 agosto 1949
@@ -23,7 +22,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
 Entrato in vigore per la Svizzera il 17 agosto 1982
 
-(Stato 6 giugno 2006)
+(Stato 24 giugno 2009)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -37,9 +36,10 @@ Ritenendo tuttavia necessario riaffermare e sviluppare le disposizioni che prote
 l’applicazione,
 Esprimendo la loro convinzione che nessuna disposizione del presente Protocollo o
 delle Convenzioni di Ginevra del 12 agosto 19493 può essere interpretata nel senso
-di legittimare o autorizzare un qualsiasi atto di aggressione o un qualsiasi altro impiego della forza incompatibile con la Carta delle Nazioni Unite4.
-Riaffermando, inoltre, che le disposizioni delle Convenzioni di Ginevra del 12
-agosto 1949 e del presente Protocollo devono essere pienamente applicate in ogni
+di legittimare o autorizzare un qualsiasi atto di aggressione o un qualsiasi altro
+impiego della forza incompatibile con la Carta delle Nazioni Unite4.
+Riaffermando, inoltre, che le disposizioni delle Convenzioni di Ginevra del
+12 agosto 1949 e del presente Protocollo devono essere pienamente applicate in ogni
 circostanza a tutte le persone protette da detti strumenti, senza alcuna distinzione
 sfavorevole fondata sulla natura o l’origine del conflitto armato, o sulle cause invocate dalle Parti in conflitto, o ad esse attribuite.
 Hanno convenuto quanto segue:
@@ -114,18 +114,17 @@ c)
 
 con l’espressione «Potenza protettrice» si intende uno Stato neutrale o un
 altro Stato non Parte nel conflitto che, designato da una Parte nel conflitto e
-accettato dalla Parte avversaria, sia disposto a esercitare le funzioni asse-
 
 RS 0.518.12
 RS 0.518.23
 RS 0.518.42
 RS 0.518.51
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
-gnate alla Potenza protettrice ai sensi delle Convenzioni e del presente Protocollo;
+accettato dalla Parte avversaria, sia disposto a esercitare le funzioni assegnate alla Potenza protettrice ai sensi delle Convenzioni e del presente Protocollo;
 d)
 
 Art. 3
@@ -176,21 +175,22 @@ situazioni indicate nell’articolo 1, il Comitato internazionale della Croce Ro
 senza pregiudizio del diritto di qualsiasi altra organizzazione umanitaria di agire
 similmente, offrirà i propri buoni uffici alle Parti in conflitto in vista della designazione senza indugio di una Potenza protettrice che sia gradita alle Parti in conflitto.
 A tale scopo, il Comitato potrà, fra l’altro, chiedere a ciascuna Parte di rimettergli
-una lista di almeno cinque Stati che detta Parte giudichi idonei ad agire a suo nome
 3
 
 0.518.521
 
 Protezione delle vittime della guerra
 
+una lista di almeno cinque Stati che detta Parte giudichi idonei ad agire a suo nome
 in qualità di Potenza protettrice nei confronti di una Parte avversaria, e chiedere a
 ciascuna delle Parti avversarie di rimettergli una lista di almeno cinque Stati che essa
 sarebbe disposta ad accettare come Potenza protettrice dell’altra Parte. Dette liste
 dovranno essere comunicate al Comitato entro due settimane dalla ricezione della
 richiesta; esso le confronterà e solleciterà l’accordo di qualsiasi Stato il cui nome
 figurerà sulle due liste.
-4. Se, malgrado quanto precede, non ci fossero Potenze protettrici, le Parti in conflitto accetteranno senza indugio l’offerta eventualmente fatta dal Comitato internazionale della Croce Rossa o da qualsiasi altra organizzazione che offra tutte le garanzie di imparzialità e di efficacia, dopo le debite consultazioni con le dette Parti e
-tenuto conto dei risultati delle consultazioni stesse, per agire in qualità di sostituto.
+4. Se, malgrado quanto precede, non ci fossero Potenze protettrici, le Parti in conflitto accetteranno senza indugio l’offerta eventualmente fatta dal Comitato internazionale della Croce Rossa o da qualsiasi altra organizzazione che offra tutte le
+garanzie di imparzialità e di efficacia, dopo le debite consultazioni con le dette Parti
+e tenuto conto dei risultati delle consultazioni stesse, per agire in qualità di sostituto.
 L’esercizio delle sue funzioni da parte di un tale sostituto sarà subordinato al consenso delle Parti in conflitto; queste ultime faranno di tutto per facilitare il compito
 del sostituto nell’assolvimento della sua missione in conformità delle Convenzioni e
 del presente Protocollo.
@@ -219,7 +219,7 @@ nazionale saranno oggetto, in ogni singolo caso, di accordi speciali fra le Part
 
 4
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Art. 7
 
@@ -296,7 +296,8 @@ e)
 
 con l’espressione «unità sanitarie» si intendono gli stabilimenti e altre formazioni, militari o civili, organizzati per fini sanitari, ossia la ricerca, la raccolta, il trasporto, la diagnosi o il trattamento – compresi i primi soccorsi –
 dei feriti, malati e naufraghi, nonché la prevenzione delle malattie. Essa
-comprende, fra l’altro, gli ospedali e altre unità similari, i centri di trasfusione del sangue, i centri e istituti di medicina preventiva e i centri di approvvigionamento sanitario, nonché i magazzini di materiale sanitario e di
+comprende, fra l’altro, gli ospedali e altre unità similari, i centri di trasfusione del sangue, i centri e istituti di medicina preventiva e i centri di
+approvvigionamento sanitario, nonché i magazzini di materiale sanitario e di
 prodotti farmaceutici di dette unità. Le unità sanitarie possono essere fisse o
 mobili, permanenti o temporanee;
 
@@ -334,17 +335,17 @@ periodi limitati e per tutta la durata di detti periodi. A meno che non siano
 diversamente qualificate, le espressioni «personale sanitario», «unità sanitarie» e «mezzi di trasporto sanitario» comprendono personale, unità e mezzi
 di trasporto che possono essere sia permanenti che temporanei;
 
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
 1)
-
-con l’espressione «segno distintivo» si intende qualsiasi segno distintivo
-della croce rossa, della Mezzaluna Rossa o del Leone e Sole Rosso, su fondo
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
 
 0.518.521
 
+con l’espressione «segno distintivo» si intende qualsiasi segno distintivo
+della croce rossa, della Mezzaluna Rossa o del Leone e Sole Rosso, su fondo
 bianco, quando esso è usato per la protezione delle unità e mezzi di trasporto
 sanitario o del personale sanitario e religioso e del relativo materiale;
+
 m) con l’espressione «segnale distintivo» si intende qualsiasi segnale o messaggio specificato nel Capitolo III dell’Allegato I al presente Protocollo e destinato esclusivamente all’identificazione delle unità e mezzi di trasporto sanitario.
 Art. 9
 
@@ -388,9 +389,9 @@ Parte avversaria, o che sono internate, detenute o in qualsiasi altro modo priva
 della libertà a causa di una delle situazioni previste nell’articolo 1, non saranno
 compromesse da atti o omissioni ingiustificati. Di conseguenza, è vietato sottoporre
 le persone indicate nel presente articolo ad un qualsiasi intervento medico che non
-sia motivato dal loro stato di salute e che non sia conforme alle norme sanitarie generalmente riconosciute che la Parte responsabile dell’intervento applicherebbe in
+sia motivato dal loro stato di salute e che non sia conforme alle norme sanitarie
+generalmente riconosciute che la Parte responsabile dell’intervento applicherebbe in
 circostanze mediche analoghe ai propri cittadini che non sono privati della libertà.
-2. È, in particolare, vietato di praticare su dette persone, anche con il loro consenso:
 
 7
 
@@ -398,6 +399,7 @@ circostanze mediche analoghe ai propri cittadini che non sono privati della libe
 
 Protezione delle vittime della guerra
 
+2. È, in particolare, vietato di praticare su dette persone, anche con il loro consenso:
 a)
 
 mutilazioni fisiche;
@@ -418,7 +420,8 @@ mediche generalmente riconosciute e con i controlli effettuati nell’interesse 
 donatore che del ricevente.
 4. Ogni atto o omissione volontaria che metta in grave pericolo la salute o l’integrità
 fisica o psichica di una qualsiasi persona che si trova in potere di una Parte diversa
-da quella da cui dipende, e che o contravvenga ad uno dei divieti enunciati nei paragrafi 1 e 2, o non rispetti le condizioni prescritte nel paragrafo 3, costituirà una infrazione grave al presente Protocollo.
+da quella da cui dipende, e che o contravvenga ad uno dei divieti enunciati nei paragrafi 1 e 2, o non rispetti le condizioni prescritte nel paragrafo 3, costituirà una
+infrazione grave al presente Protocollo.
 5. Le persone indicate nel paragrafo 1 hanno il diritto di rifiutare qualsiasi intervento chirurgico. In caso di rifiuto, il personale sanitario procurerà di ottenere una
 dichiarazione scritta in tal senso, firmata o riconosciuta dal paziente.
 6. Ciascuna Parte in conflitto terrà una pratica sanitaria per ciascuna donazione di
@@ -454,7 +457,7 @@ dispensa alcuna delle Parti dall’osservare le disposizioni del paragrafo 1.
 
 8
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
@@ -494,7 +497,8 @@ Art. 14
 
 Limitazioni alla requisizione di unità sanitarie civili
 
-1. La Potenza occupante ha il dovere di assicurare che le esigenze di assistenza sanitaria della popolazione civile continuino ad essere soddisfatte nel territorio occupato.
+1. La Potenza occupante ha il dovere di assicurare che le esigenze di assistenza
+sanitaria della popolazione civile continuino ad essere soddisfatte nel territorio occupato.
 2. Di conseguenza, la Potenza occupante non potrà requisire le unità sanitarie civili,
 il loro equipaggiamento, il loro materiale o il loro personale fino a che detti mezzi
 siano necessari per soddisfare le esigenze di assistenza sanitaria della popolazione
@@ -543,7 +547,8 @@ Protezione generale della missione medica
 
 1. Nessuno sarà punito per avere esercitato un’attività di carattere medico conforme
 alla deontologia, quali che siano le circostanze o i beneficiari dell’ attività stessa.
-2. Le persone che esercitano un’attività di carattere medico non potranno essere costrette a compiere atti o ad effettuare lavori contrari alla deontologia o altre regole
+2. Le persone che esercitano un’attività di carattere medico non potranno essere
+costrette a compiere atti o ad effettuare lavori contrari alla deontologia o altre regole
 mediche volte a proteggere i feriti e i malati, o alle disposizioni delle Convenzioni o
 del presente Protocollo, né ad astenersi dal compiere atti imposti da dette regole e
 disposizioni.
@@ -565,7 +570,7 @@ Nessuno sarà molestato, perseguito, condannato o punito per tali atti umanitari
 
 10
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
@@ -583,7 +588,8 @@ Identificazione
 che le unità e i mezzi di trasporto sanitari, possano essere identificati.
 2. Ciascuna Parte in conflitto procurerà anche di adottare e attuare metodi e procedure che permettano di identificare le unità e i mezzi di trasporto sanitari che utilizzano il segno distintivo e dei segnali distintivi.
 3. Nel territorio occupato e nelle zone in cui si svolgono o si ritiene che possano
-svolgersi dei combattimenti, il personale sanitario civile e il personale religioso civile si faranno riconoscere per mezzo del segno distintivo e di una carta d’identità
+svolgersi dei combattimenti, il personale sanitario civile e il personale religioso
+civile si faranno riconoscere per mezzo del segno distintivo e di una carta d’identità
 che attesti il loro statuto.
 4. Con il consenso dell’autorità competente, le unità e i mezzi di trasporto sanitari
 dovranno portare il segno distintivo. Le navi e imbarcazioni indicate nell’articolo 22
@@ -676,16 +682,15 @@ Altre navi e imbarcazioni sanitarie
 1. Le navi e imbarcazioni sanitarie diverse da quelle indicate nell’articolo 22 del
 presente Protocollo e nell’articolo 38 della II Convenzione saranno, sia in mare che
 in altre acque, rispettate e protette nel modo previsto per le unità sanitarie mobili
-dalle Convenzioni e dal presente Protocollo. Dato che tale protezione può essere efficace solo se risulta possibile identificarle e riconoscerle come navi o imbarcazioni
-
+dalle Convenzioni e dal presente Protocollo. Dato che tale protezione può essere
+efficace solo se risulta possibile identificarle e riconoscerle come navi o imbarcazioni sanitarie, tali navi dovrebbero portare il segno distintivo e conformarsi al
 12
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
-sanitarie, tali navi dovrebbero portare il segno distintivo e conformarsi al massimo
-possibile alle disposizioni dell’articolo 43, secondo comma, della II Convenzione.
+massimo possibile alle disposizioni dell’articolo 43, secondo comma, della II Convenzione.
 2. Le navi e imbarcazioni indicate nel paragrafo 1 resteranno soggette al diritto bellico. L’ordine di fermarsi, di allontanarsi o di prendere una determinata rotta potrà
 essere loro impartito da qualsiasi nave da guerra navigante in superficie che sia in
 grado di far eseguire l’ordine immediatamente, ed esse dovranno obbedire a qualsiasi ordine del genere. Tali navi e imbarcazioni non potranno essere distolte dalla
@@ -738,7 +743,7 @@ Parti in conflitto, come previsto nell’articolo 29. Gli aeromobili sanitari ch
 essere rispettati quando saranno riconosciuti come tali.
 2. Con l’espressione «zone di contatto» si intende qualsiasi zona terrestre in cui gli
 elementi avanzati delle forze opposte siano in contatto fra di loro, specialmente laddove essi sono esposti al tiro diretto proveniente da terra.
-Articolo 27
+Art. 27
 
 Aeromobili sanitari nelle zone dominate dalla Parte avversaria
 
@@ -746,8 +751,12 @@ Aeromobili sanitari nelle zone dominate dalla Parte avversaria
 durante il tempo in cui sorvolano zone terrestri o marittime dominate di fatto da una
 Parte avversaria, a condizione di avere preventivamente ottenuto, per tali voli,
 l’accordo dell’autorità competente di detta Parte avversaria.
-2. Un aeromobile sanitario che sorvola una zona dominata di fatto da una Parte avversaria in assenza dell’accordo previsto nel paragrafo 1, o contravvenendo a un tale
-accordo, a causa di un errore di navigazione o di una situazione di urgenza concernente la sicurezza del volo, dovrà fare tutto il possibile per farsi identificare e informare la Parte avversaria della situazione in cui si trova. La Parte avversaria, non appena avrà riconosciuto detto aeromobile sanitario, dovrà fare ogni ragionevole
+2. Un aeromobile sanitario che sorvola una zona dominata di fatto da una Parte
+avversaria in assenza dell’accordo previsto nel paragrafo 1, o contravvenendo a un
+tale accordo, a causa di un errore di navigazione o di una situazione di urgenza
+concernente la sicurezza del volo, dovrà fare tutto il possibile per farsi identificare e
+informare la Parte avversaria della situazione in cui si trova. La Parte avversaria, non
+appena avrà riconosciuto detto aeromobile sanitario, dovrà fare ogni ragionevole
 sforzo per dare l’ordine di atterrare o di ammarare indicato nell’articolo 30 paragrafo 1, o per adottare altre misure onde salvaguardare i propri interessi e dare
 all’aeromobile, in ambedue i casi, il tempo di ottemperare, prima di ricorrere a un
 attacco.
@@ -768,7 +777,7 @@ leggere individuali occorrenti al personale sanitario presente a bordo per assic
 la propria difesa e quella dei feriti, malati e naufraghi ad esso affidati.
 14
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
@@ -780,7 +789,10 @@ Art. 29
 Notifiche e accordi concernenti gli aeromobili sanitari
 
 1. Le notifiche indicate nell’articolo 25 e le richieste di accordo preventivo indicate
-negli articoli 26, 27, 28 paragrafo 4 e 31 dovranno indicare il numero previsto di aeromobili sanitari, i loro piani di volo e i loro mezzi di identificazione; con tali notifiche si dovrà intendere che ciascun volo sarà effettuato conformemente alle disposizioni dell’articolo 28.
+negli articoli 26, 27, 28 paragrafo 4 e 31 dovranno indicare il numero previsto di
+aeromobili sanitari, i loro piani di volo e i loro mezzi di identificazione; con tali
+notifiche si dovrà intendere che ciascun volo sarà effettuato conformemente alle
+disposizioni dell’articolo 28.
 2. La Parte che riceve una notifica fatta in virtù dell’articolo 25 dovrà accusarne
 ricevuta senza indugio.
 3. La Parte che riceve una richiesta di accordo preventivo conformemente sia agli
@@ -807,7 +819,8 @@ Art. 30
 Atterraggio e ispezione degli aeromobili sanitari
 
 1. Agli aeromobili sanitari che sorvolano zone dominate di fatto dalla Parte avversaria, oppure zone il cui dominio non sia chiaramente stabilito, potrà essere intimato di
-atterrare o ammarare, a seconda dei casi, per permettere l’ispezione prevista nei paragrafi seguenti. Gli aeromobili sanitari dovranno obbedire a qualsiasi intimazione
+atterrare o ammarare, a seconda dei casi, per permettere l’ispezione prevista nei
+paragrafi seguenti. Gli aeromobili sanitari dovranno obbedire a qualsiasi intimazione
 del genere.
 2. Se un aeromobile sanitario atterra o ammara su intimazione o per altri motivi,
 potrà essere sottoposto a ispezione soltanto per verificare gli elementi menzionati nei
@@ -815,13 +828,14 @@ paragrafi 3 e 4. L’ispezione dovrà avere inizio senza ritardo ed essere effet
 siano sbarcati dall’aeromobile, salvo che lo sbarco sia indispensabile all’ispezione.
 Essa curerà in ogni caso che l’ispezione o lo sbarco non aggravi lo stato dei feriti e
 malati.
-3. Se l’ispezione rivela che l’aeromobile:
+
 15
 
 0.518.521
 
 Protezione delle vittime della guerra
 
+3. Se l’ispezione rivela che l’aeromobile:
 a)
 
 è un aeromobile sanitario ai sensi dell’articolo 8 comma j,
@@ -868,7 +882,8 @@ un altro Stato non Parte in conflitto, sia per errore di navigazione, sia a caus
 situazione di urgenza concernente la sicurezza del volo, dovrà fare tutto il possibile
 per notificare il proprio volo e per farsi identificare. Il detto Stato, non appena avrà
 riconosciuto un tale aeromobile, dovrà compiere ogni ragionevole sforzo per dare
-l’ordine di atterrare o di ammarare indicato nell’articolo 30 paragrafo 1, o per adottare altre misure onde salvaguardare i propri interessi e dare all’aeromobile, in ambedue i casi, il tempo di ottemperare, prima di ricorrere ad un attacco.
+l’ordine di atterrare o di ammarare indicato nell’articolo 30 paragrafo 1, o per adottare altre misure onde salvaguardare i propri interessi e dare all’aeromobile, in
+ambedue i casi, il tempo di ottemperare, prima di ricorrere ad un attacco.
 3. Se un aeromobile sanitario, in virtù di un accordo o nelle circostanze indicate nel
 paragrafo 2, atterra o ammara sul territorio di uno Stato neutrale o di un altro Stato
 non Parte in conflitto, in seguito a intimazione o per altri motivi, sarà soggetto a
@@ -878,14 +893,14 @@ Parte che procede all’ispezione non dovrà esigere che i feriti e malati che d
 dalla Parte che impiega l’aeromobile siano sbarcati dall’aeromobile, salvo che lo
 sbarco sia indispensabile all’ispezione. Essa curerà in ogni caso che l’ispezione o lo
 sbarco non aggravi lo stato di salute dei feriti e malati. Se l’ispezione rivela che si
-tratta effettivamente di un aeromobile sanitario, l’aeromobile stesso con le persone
-presenti a bordo, eccezion fatta di coloro che debbono essere presi in custodia in
 16
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
+tratta effettivamente di un aeromobile sanitario, l’aeromobile stesso con le persone
+presenti a bordo, eccezion fatta di coloro che debbono essere presi in custodia in
 virtù delle regole del diritto internazionale applicabile nei conflitti armati, sarà autorizzato a proseguire il volo e beneficerà di appropriate facilitazioni. Se l’ispezione
 rivela che l’aeromobile non è un aeromobile sanitario, l’aeromobile stesso sarà
 sequestrato e i suoi occupanti saranno trattati in conformità delle disposizioni del
@@ -894,7 +909,8 @@ paragrafo 4.
 naufraghi sbarcati da un aeromobile sanitario con il consenso dell’ autorità locale sul
 territorio di uno Stato neutrale o di un altro Stato non Parte in conflitto, saranno,
 salvo intese diverse fra detto Stato e le parti in conflitto, presi in custodia da detto
-Stato se lo richiedono le regole del diritto internazionale applicabile nei conflitti armati, in modo che essi non possano tornare a partecipare alle ostilità. Le spese di
+Stato se lo richiedono le regole del diritto internazionale applicabile nei conflitti
+armati, in modo che essi non possano tornare a partecipare alle ostilità. Le spese di
 spedalità e di internamento saranno a carico dello Stato dal quale dipendono dette
 persone.
 5. Gli stati neutrali o gli altri Stati non Parti in conflitto applicheranno in modo
@@ -909,7 +925,8 @@ Principio generale
 
 Nell’applicazione della presente Sezione, le attività delle Alti Parti contraenti, delle
 Parti in conflitto e delle organizzazioni umanitarie internazionali menzionate nelle
-Convenzioni e nel presente Protocollo, dovranno essere motivate soprattutto dal diritto che hanno le famiglie di conoscere la sorte dei loro membri.
+Convenzioni e nel presente Protocollo, dovranno essere motivate soprattutto dal
+diritto che hanno le famiglie di conoscere la sorte dei loro membri.
 Art. 33
 
 Persone disperse
@@ -927,7 +944,6 @@ registrare le informazioni indicate nell’articolo 138 della IV Convenzione
 relative a quelle fra dette persone che, a causa delle ostilità o della occupazione, siano state detenute, incarcerate o in qualsiasi altro modo tenute in
 cattività per un periodo superiore a due settimane, o che siano decedute nel
 corso di un periodo di detenzione;
-
 17
 
 0.518.521
@@ -948,7 +964,8 @@ che permettano ad apposite squadre di ricercare, identificare e raccogliere i mo
 nelle zone dei campi di battaglia; tali disposizioni potranno prevedere, occorrendolo,
 che dette squadre siano accompagnate da personale della Parte avversaria mentre
 svolgono il loro compito nelle zone che si trovano sotto il controllo di detta parte
-avversaria. Il personale di dette squadre dovrà essere rispettato e protetto mentre attende esclusivamente ai compiti in questione.
+avversaria. Il personale di dette squadre dovrà essere rispettato e protetto mentre
+attende esclusivamente ai compiti in questione.
 Art. 34
 
 Resti delle persone decedute
@@ -984,7 +1001,7 @@ tale offerta non sia stata accettata cinque anni dopo essere stata fatta, l’Al
 
 18
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
@@ -1030,7 +1047,8 @@ Art. 37
 
 Divieto della perfidia
 
-1. È vietato di uccidere, ferire o catturare un avversario ricorrendo alla perfidia. Costituiscono perfidia gli atti che fanno appello, con l’intenzione di ingannarla, alla
+1. È vietato di uccidere, ferire o catturare un avversario ricorrendo alla perfidia.
+Costituiscono perfidia gli atti che fanno appello, con l’intenzione di ingannarla, alla
 buona fede di un avversario per fargli credere che ha il diritto di ricevere o l’obbligo
 di accordare la protezione prevista dalle regole del diritto internazionale applicabile
 nei conflitti armati. Sono esempi di perfidia gli atti seguenti:
@@ -1096,7 +1114,7 @@ Salvaguardia del nemico fuori combattimento
 
 20
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
@@ -1118,8 +1136,7 @@ a condizione che, nei vari casi, essa si astenga da qualsiasi atto di ostilità 
 di evadere.
 3. Quando persone che hanno diritto alla protezione prevista per i prigionieri di
 guerra sono cadute in mano di una Parte avversaria in condizioni eccezionali di
-combattimento che impediscono di sgomberarle come previsto nel Titolo III, Sezione I della III Convenzione, esse dovranno essere liberate e tutte le precauzioni
-possibili dovranno essere prese per garantire la loro sicurezza.
+combattimento che impediscono di sgomberarle come previsto nel Titolo III, Sezione I della III Convenzione, esse dovranno essere liberate e tutte le precauzioni possibili dovranno essere prese per garantire la loro sicurezza.
 Art. 42
 
 Persone a bordo di aeromobili
@@ -1139,7 +1156,8 @@ unità armate e organizzate posti sotto un comando responsabile della condotta d
 propri subordinati di fronte a detta Parte, anche se quest’ ultima è rappresentata da
 un governo o da un’autorità non riconosciuti da una Parte avversaria. Dette forze
 armate dovranno essere soggette ad un regime di disciplina interna che assicuri, fra
-l’altro, il rispetto delle regole del diritto internazionale applicabile nei conflitti armati.
+l’altro, il rispetto delle regole del diritto internazionale applicabile nei conflitti
+armati.
 2. I membri delle forze armate di una Parte in conflitto (diversi dal personale sanitario e religioso indicato nell’articolo 33 della III Convenzione), sono combattenti,
 ossia hanno il diritto di partecipare direttamente alle ostilità.
 3. La Parte in conflitto che incorpora nelle proprie forze armate una organizzazione
@@ -1195,7 +1213,7 @@ dette Convenzioni, se essi sono feriti o malati o, nel caso della II Convenzione
 sono naufraghi in mare o in altre acque.
 22
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Art. 45
 
@@ -1215,9 +1233,10 @@ sia determinato da un tribunale competente.
 prigioniero di guerra e deve essere giudicata da detta Parte per un reato connesso con
 le ostilità, essa potrà far valere il proprio diritto allo statuto di prigioniero di guerra
 davanti a un organo giudiziario, e ottenere che tale questione sia risolta. Quando la
-procedura applicabile lo consenta, la questione dovrà essere risolta prima che si decida sul reato. I rappresentanti della Potenza protettrice avranno il diritto di assistere
-al dibattimento nel corso del quale detta questione deve essere risolta, salvo il caso
-eccezionale in cui il dibattimento avviene a porte chiuse nell’interesse della sicurezza dello Stato. In questo caso, la Potenza detentrice deve informare la Potenza
+procedura applicabile lo consenta, la questione dovrà essere risolta prima che si
+decida sul reato. I rappresentanti della Potenza protettrice avranno il diritto di assistere al dibattimento nel corso del quale detta questione deve essere risolta, salvo il
+caso eccezionale in cui il dibattimento avviene a porte chiuse nell’interesse della
+sicurezza dello Stato. In questo caso, la Potenza detentrice deve informare la Potenza
 protettrice.
 3. Ogni persona che, avendo preso parte alle ostilità, non ha diritto allo statuto di
 prigioniero di guerra e non beneficia di un trattamento più favorevole conformemente alla IV Convenzione, avrà diritto, in ogni momento, alla protezione
@@ -1284,7 +1303,8 @@ che non sia membro delle forze armate di una Parte in conflitto; e
 
 f)
 
-che non sia stato inviato da uno Stato non Parte nel conflitto in missione ufficiale quale membro delle forze armate di detto Stato.
+che non sia stato inviato da uno Stato non Parte nel conflitto in missione
+ufficiale quale membro delle forze armate di detto Stato.
 
 Titolo IV
 Popolazione civile
@@ -1304,7 +1324,7 @@ militari.
 
 24
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Art. 49
 
@@ -1323,8 +1343,8 @@ civili e i beni di carattere civile. Esse si applicheranno, inoltre, a tutti gli
 navali o aerei diretti contro obiettivi terrestri, ma non incideranno altrimenti sulle
 regole del diritto internazionale applicabile nei conflitti armati sul mare o in aria.
 4. Le disposizioni della presente Sezione completano le regole relative alla protezione umanitaria enunciate nella IV Convenzione, in particolare nel Titolo II, e negli
-altri accordi internazionali che vincolano le Alte Parti contraenti, nonché le altre regole del diritto internazionale relative alla protezione dei civili e dei beni di carattere
-civile contro gli effetti delle ostilità su terra, sul mare e in aria.
+altri accordi internazionali che vincolano le Alte Parti contraenti, nonché le altre
+regole del diritto internazionale relative alla protezione dei civili e dei beni di carattere civile contro gli effetti delle ostilità su terra, sul mare e in aria.
 
 Capitolo II
 Persone civili e popolazione civile
@@ -1342,8 +1362,10 @@ Protezione della popolazione civile
 
 1. La popolazione civile e le persone civili godranno di una protezione generale
 contro i pericoli derivanti da operazioni militari. Allo scopo di rendere effettiva tale
-protezione, saranno osservate, in ogni circostanza, le seguenti regole, le quali si aggiungono alle altre regole del diritto internazionale applicabile.
-2. Sia la popolazione civile che le persone civili non dovranno essere oggetto di attacchi. Sono vietati gli atti o minacce di violenza, il cui scopo principale sia di diffondere il terrore fra la popolazione civile.
+protezione, saranno osservate, in ogni circostanza, le seguenti regole, le quali si
+aggiungono alle altre regole del diritto internazionale applicabile.
+2. Sia la popolazione civile che le persone civili non dovranno essere oggetto di
+attacchi. Sono vietati gli atti o minacce di violenza, il cui scopo principale sia di diffondere il terrore fra la popolazione civile.
 3. Le persone civili godranno della protezione concessa dalla presente Sezione,
 salvo che esse partecipino direttamente alle ostilità e per la durata di detta partecipazione.
 
@@ -1372,23 +1394,26 @@ obiettivi militari e persone civili o beni di carattere civile.
 5. Saranno considerati indiscriminati, fra gli altri, i seguenti tipi di attacchi:
 a)
 
-gli attacchi mediante bombardamento, quali che siano i metodi e i mezzi impiegati, che trattino come obiettivo militare unico un certo numero di obiettivi militari chiaramente distanziati e distinti, situati in una città, un paese, un
-villaggio o in qualsiasi altra zona che contenga una concentrazione analoga
-di persone civili o di beni di carattere civile;
+gli attacchi mediante bombardamento, quali che siano i metodi e i mezzi
+impiegati, che trattino come obiettivo militare unico un certo numero di
+obiettivi militari chiaramente distanziati e distinti, situati in una città, un
+paese, un villaggio o in qualsiasi altra zona che contenga una concentrazione
+analoga di persone civili o di beni di carattere civile;
 
 b)
 
 gli attacchi dai quali ci si può attendere che provochino incidentalmente
 morti e feriti fra la popolazione civile, danni ai beni di carattere civile, o una
-combinazione di perdite umane e di danni, che risulterebbero eccessivi rispetto al vantaggio militare concreto e diretto previsto.
+combinazione di perdite umane e di danni, che risulterebbero eccessivi
+rispetto al vantaggio militare concreto e diretto previsto.
 
 6. Sono vietati gli attacchi diretti a titolo di rappresaglia contro la popolazione civile
 o le persone civili.
-7. La presenza o i movimenti della popolazione civile o di persone civili non dovranno essere utilizzati per mettere determinati punti o determinate zone al riparo da
-operazioni militari, in particolare per cercare di mettere obiettivi militari al riparo da
-attacchi, o di coprire, favorire o ostacolare operazioni militari. Le Parti in conflitto
-non dovranno dirigere i movimenti della popolazione civile o delle persone in modo
-da cercare di mettere degli obiettivi militari al riparto dagli attacchi o di coprire operazioni militari.
+7. La presenza o i movimenti della popolazione civile o di persone civili non
+dovranno essere utilizzati per mettere determinati punti o determinate zone al riparo
+da operazioni militari, in particolare per cercare di mettere obiettivi militari al riparo
+da attacchi, o di coprire, favorire o ostacolare operazioni militari. Le Parti in conflitto non dovranno dirigere i movimenti della popolazione civile o delle persone in
+modo da cercare di mettere degli obiettivi militari al riparto dagli attacchi o di coprire operazioni militari.
 8. Nessuna violazione di tali divieti potrà dispensare le Parti in conflitto dai loro
 obblighi giuridici nei confronti della popolazione civile e delle persone civili,
 incluso l’obbligo di prendere le misure di precauzione previste nell’ articolo 57.
@@ -1401,14 +1426,15 @@ Protezione generale dei beni di carattere civile
 
 1. I beni di carattere civile non dovranno essere oggetto di attacchi né di rappresaglie. Sono beni di carattere civile tutti i beni che non sono obiettivi militari ai sensi
 del paragrafo 2.
-2. Gli attacchi dovranno essere strettamente limitati agli obiettivi militari. Per
-quanto riguarda i beni, gli obiettivi militari sono limitati ai beni che per loro natura,
+
 26
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
+2. Gli attacchi dovranno essere strettamente limitati agli obiettivi militari. Per
+quanto riguarda i beni, gli obiettivi militari sono limitati ai beni che per loro natura,
 ubicazione, destinazione o impiego contribuiscono effettivamente all’azione militare, e la cui distruzione totale o parziale, conquista o neutralizzazione offre, nel caso
 concreto, un vantaggio militare preciso.
 3. In caso di dubbio, un bene che è normalmente destinato ad uso civile, quale un
@@ -1453,15 +1479,13 @@ per la sussistenza dei soli membri delle proprie forze armate;
 
 b)
 
-per fini diversi da detta sussistenza, come appoggio diretto ad una azione militare, a condizione, tuttavia, di non intraprendere in nessun caso, contro detti
-beni, azioni da cui ci si potrebbe attendere che lascino alla popolazione civile alimenti e acqua in misura talmente scarsa che essa sarebbe ridotta alla
+per fini diversi da detta sussistenza, come appoggio diretto ad una azione
+militare, a condizione, tuttavia, di non intraprendere in nessun caso, contro
+detti beni, azioni da cui ci si potrebbe attendere che lascino alla popolazione
+civile alimenti e acqua in misura talmente scarsa che essa sarebbe ridotta alla
 fame o costretta a spostarsi.
 
 5. Tali beni non dovranno essere oggetto di rappresaglie.
-6. Tenuto conto delle esigenze vitali di ciascuna Parte in conflitto per la difesa del
-proprio territorio contro l’invasione, deroghe ai divieti previsti dal paragrafo 2
-saranno permesse a una Parte in conflitto su detto territorio che si trovi sotto il suo
-controllo se lo esigono necessità militari imperiose.
 
 9
 
@@ -1470,9 +1494,14 @@ RS 0.520.3
 27
 
 0.518.521
-Art. 55
 
 Protezione delle vittime della guerra
+
+6. Tenuto conto delle esigenze vitali di ciascuna Parte in conflitto per la difesa del
+proprio territorio contro l’invasione, deroghe ai divieti previsti dal paragrafo 2
+saranno permesse a una Parte in conflitto su detto territorio che si trovi sotto il suo
+controllo se lo esigono necessità militari imperiose.
+Art. 55
 
 Protezione dell’ambiente naturale
 
@@ -1516,15 +1545,16 @@ misure di precauzione previste nell’articolo 57. Se la protezione cessa e se u
 opere e installazioni o uno degli obiettivi militari menzionati nel paragrafo 1 viene
 attaccato, tutte le precauzioni praticamente possibili dovranno essere prese per
 evitare che le forze pericolose siano liberate.
-4. È vietato di fare oggetto di rappresaglie una delle opere e installazioni o uno degli
-obiettivi militari menzionati nel paragrafo 1.
-5. Le Parti in conflitto faranno di tutto per non collocare obiettivi militari in prossimità delle opere o installazioni menzionate nel paragrafo 1. Nondimeno, gli apprestamenti costruiti al solo scopo di difendere contro gli attacchi le opere o installazioni predette, sono autorizzati e non saranno essi stessi oggetto di attacchi, a
+
 28
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
+4. È vietato di fare oggetto di rappresaglie una delle opere e installazioni o uno degli
+obiettivi militari menzionati nel paragrafo 1.
+5. Le Parti in conflitto faranno di tutto per non collocare obiettivi militari in prossimità delle opere o installazioni menzionate nel paragrafo 1. Nondimeno, gli apprestamenti costruiti al solo scopo di difendere contro gli attacchi le opere o installazioni predette, sono autorizzati e non saranno essi stessi oggetto di attacchi, a
 condizione che non siano utilizzati nella condotta delle ostilità, salvo che per le
 azioni difensive necessarie per rispondere agli attacchi contro le opere o istallazioni
 protette, e nell’intesa che il loro armamento sia limitato alle armi che possono servire solo a respingere un’azione nemica contro le opere o installazioni protette.
@@ -1532,7 +1562,8 @@ protette, e nell’intesa che il loro armamento sia limitato alle armi che posso
 che racchiudono forze pericolose.
 7. Per facilitare l’identificazione dei beni protetti dal presente articolo, le Parti in
 conflitto potranno contrassegnarle mediante un distintivo speciale consistente in un
-gruppo di tre cerchi di colore arancio vivo, disposti su uno stesso asse come specificato nell’articolo 16 dell’Allegato I al presente Protocollo. L’assenza di una tale segnaletica non dispensa in nulla le Parti in conflitto dagli obblighi derivanti dal presente articolo.
+gruppo di tre cerchi di colore arancio vivo, disposti su uno stesso asse come specificato nell’articolo 16 dell’Allegato I al presente Protocollo. L’assenza di una tale
+segnaletica non dispensa in nulla le Parti in conflitto dagli obblighi derivanti dal presente articolo.
 
 Capitolo IV
 Misure di precauzione
@@ -1556,28 +1587,32 @@ minimo il numero di morti e di feriti tra la popolazione civile, nonché i
 danni ai beni di carattere civile che potrebbero essere incidentalmente
 causati;
 iii) astenersi dal lanciare un attacco da cui ci si può attendere che provochi
-incidentalmente morti e feriti fra la popolazione civile, danni ai beni civili, o una combinazione di perdite umane e danni, che risulterebbero
+incidentalmente morti e feriti fra la popolazione civile, danni ai beni
+civili, o una combinazione di perdite umane e danni, che risulterebbero
 eccessivi rispetto al vantaggio militare concreto e diretto previsto;
+
+29
+
+0.518.521
+
+Protezione delle vittime della guerra
 
 b)
 
 un attacco sarà annullato o interrotto quando appaia che il suo obiettivo non
 è militare o beneficia di una protezione speciale, o che ci si può attendere
 che esso provochi incidentalmente morti e feriti fra la popolazione civile,
-danni ai beni di carattere civile, o una combinazione di perdite umane e danni, che risulterebbero eccessivi rispetto al vantaggio militare concreto e diretto previsto;
+danni ai beni di carattere civile, o una combinazione di perdite umane e danni, che risulterebbero eccessivi rispetto al vantaggio militare concreto e
+diretto previsto;
 
-29
-
-0.518.521
 c)
-
-Protezione delle vittime della guerra
 
 nel caso di attacchi che possono colpire la popolazione civile dovrà essere
 dato un avvertimento in tempo utile e con mezzi efficaci, salvo che le circostanze lo impediscano.
 
 3. Quando è possibile una scelta fra più obiettivi militari per ottenere un vantaggio
-militare equivalente, la scelta dovrà cadere sull’obiettivo nei cui riguardi si può pensare che l’attacco presenta il minor pericolo per le persone civili e per i beni di carattere civile.
+militare equivalente, la scelta dovrà cadere sull’obiettivo nei cui riguardi si può pensare che l’attacco presenta il minor pericolo per le persone civili e per i beni di
+carattere civile.
 4. Nella condotta delle operazioni militari sul mare o in aria, ciascuna Parte in conflitto dovrà prendere, conformemente ai diritti e ai doveri che discendono per essa
 dalle regole del diritto internazionale applicabile nei conflitti armati, tutte le precauzioni ragionevoli per evitare perdite di vita fra la popolazione civile e danni ai beni
 di carattere civile.
@@ -1603,7 +1638,8 @@ densamente popolate;
 c)
 
 prenderanno le altre precauzioni necessarie per proteggere contro i pericoli
-derivanti da operazioni militari la popolazione civile, le persone civili e i beni di carattere civile che si trovano sotto il loro controllo.
+derivanti da operazioni militari la popolazione civile, le persone civili e i
+beni di carattere civile che si trovano sotto il loro controllo.
 
 Capitolo V
 Località e zone sotto protezione speciale
@@ -1611,14 +1647,19 @@ Art. 59
 
 Località non difese
 
-1. È vietato alle Parti in conflitto di attaccare, con qualsiasi mezzo, località non difese.
+1. È vietato alle Parti in conflitto di attaccare, con qualsiasi mezzo, località non
+difese.
+
+30
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
+
 2. Le autorità competenti di una Parte in conflitto potranno dichiarare località non
 difesa ogni luogo abitato che si trovi in prossimità o all’interno di una zona in cui le
 forze armate sono in contatto e che sia aperta all’occupazione ad opera di una Parte
 avversaria. Una tale località dovrà rispondere alle seguenti condizioni:
-
-30
-
 a)
 
 tutti i combattenti, nonché le armi e il materiale militare mobili dovranno
@@ -1628,8 +1669,6 @@ b)
 
 non sarà fatto uso ostile delle installazioni o degli stabilimenti militari fissi;
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
 c)
 
 le autorità e la popolazione non commetteranno atti di ostilità;
@@ -1637,8 +1676,6 @@ le autorità e la popolazione non commetteranno atti di ostilità;
 d)
 
 non sarà svolta alcuna attività in appoggio a operazioni militari.
-
-0.518.521
 
 3. La presenza, in detta località, di persone protette in modo speciale dalle Convenzioni e dal presente Protocollo, e di forze di polizia trattenute al solo scopo di mantenere l’ordine pubblico, non è contraria alle condizioni poste dal paragrafo 2.
 4. La dichiarazione fatta in virtù del paragrafo 2 sarà indirizzata alla Parte avversaria e stabilirà, e indicherà, nel modo più preciso possibile, i confini della località non
@@ -1648,7 +1685,8 @@ siano effettivamente soddisfatte, nel qual caso essa ne informerà senza indugio
 Parte che avrà fatto la dichiarazione. Anche quando le condizioni poste dal paragrafo
 2 non sono soddisfatte, la località continuerà a beneficiare della protezione prevista
 dalle altre disposizioni del presente Protocollo e dalle altre regole del diritto internazionale applicabile nei conflitti armati.
-5. Le Parti in conflitto potranno stabilire accordi per la creazione di località non difese, anche se dette località non riuniscono le condizioni poste dal paragrafo 2.
+5. Le Parti in conflitto potranno stabilire accordi per la creazione di località non
+difese, anche se dette località non riuniscono le condizioni poste dal paragrafo 2.
 L’accordo dovrebbe stabilire e indicare, nel modo più preciso possibile, i confini
 della località non difesa; se necessario, potrà fissare le modalità di controllo.
 6. La Parte in potere nella quale si trova la località oggetto di un tale accordo dovrà
@@ -1657,7 +1695,8 @@ che dovranno essere collocati in luoghi dove siano chiaramente visibili, special
 7. Una località perderà lo statuto di località non difesa quando non riunirà più le
 condizioni poste dal paragrafo 2 o dall’accordo menzionato nel paragrafo S. In tale
 eventualità, la località continuerà a beneficiare della protezione prevista dalle altre
-disposizioni del presente Protocollo e dalle altre regole del diritto internazionale applicabile nei conflitti armati.
+disposizioni del presente Protocollo e dalle altre regole del diritto internazionale
+applicabile nei conflitti armati.
 Art. 60
 
 Zone smilitarizzate
@@ -1667,7 +1706,15 @@ quali abbiano conferito mediante accordo lo statuto di zone smilitarizzate, se u
 tale estensione è contraria alle disposizioni di detto accordo.
 2. Detto accordo dovrà essere esplicito; potrà essere stipulato verbalmente o per
 iscritto, direttamente o per il tramite di una Potenza protettrice o di una organizzazione umanitaria imparziale, e consistere in dichiarazioni reciproche e concordanti.
-Potrà essere stipulato sia in tempo di pace che dopo l’apertura delle ostilità, e dovrebbe stabilire e indicare, nel modo più preciso possibile, i confini della zona smilitarizzata; potrà fissare, se necessario, le modalità di controllo.
+Potrà essere stipulato sia in tempo di pace che dopo l’apertura delle ostilità, e
+31
+
+0.518.521
+
+Protezione delle vittime della guerra
+
+dovrebbe stabilire e indicare, nel modo più preciso possibile, i confini della zona
+smilitarizzata; potrà fissare, se necessario, le modalità di controllo.
 3. Oggetto di un tale accordo sarà normalmente una zona che risponda alle seguenti
 condizioni:
 a)
@@ -1678,11 +1725,6 @@ essere stati sgomberati;
 b)
 
 non sarà fatto uso ostile delle installazioni o degli stabilimenti militari fissi;
-31
-
-0.518.521
-
-Protezione delle vittime della guerra
 
 c)
 
@@ -1720,7 +1762,13 @@ a)
 32
 
 con l’espressione «protezione civile» si intende l’assolvimento di alcuni o di
-tutti i compiti umanitari qui di seguito elencati, che sono destinati a proteggere la popolazione civile dai pericoli delle ostilità o delle calamità, e ad aiutarla a superare gli effetti immediati, nonché ad assicurare le condizioni necessarie alla sopravvivenza. Tali compiti sono i seguenti:
+tutti i compiti umanitari qui di seguito elencati, che sono destinati a proteggere la popolazione civile dai pericoli delle ostilità o delle calamità, e ad aiutarla a superare gli effetti immediati, nonché ad assicurare le condizioni
+necessarie alla sopravvivenza. Tali compiti sono i seguenti:
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
+
 i) servizio di allarme;
 ii) sgombero;
 iii) organizzazione di ricoveri;
@@ -1729,11 +1777,6 @@ v) salvataggio;
 vi) servizi sanitari, inclusi i primi soccorsi, e assistenza religiosa;
 vii) lotta contro gli incendi;
 viii) individuazione e segnalamento delle zone pericolose;
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 ix) decontaminazione e altre misure analoghe di protezione;
 x) alloggiamenti di circostanza e approvvigionamenti d’urgenza;
 xi) aiuto in caso di urgenza per il ristabilimento e il mantenimento dell’ordine nelle zone sinistrate;
@@ -1751,7 +1794,8 @@ ed esclusivamente assegnati e impiegati per tali compiti;
 c)
 
 con il termine «personale» degli organismi di protezione civile si intendono
-le persone che una Parte in conflitto assegna esclusivamente all’assolvimento dei compiti elencati nel comma a, compreso il personale destinato esclusivamente all’amministrazione di detti organismi dall’autorità competente di detta Parte;
+le persone che una Parte in conflitto assegna esclusivamente all’assolvimento dei compiti elencati nel comma a, compreso il personale destinato
+esclusivamente all’amministrazione di detti organismi dall’autorità competente di detta Parte;
 
 d)
 
@@ -1768,6 +1812,13 @@ protetti, conformemente alle disposizioni del presente Protocollo, con particola
 riguardo alle disposizioni della presente Sezione. Essi avranno il diritto di assolvere i
 loro compiti di protezione civile, salvo il caso di necessità militare imperiosa.
 2. Le disposizioni del paragrafo 1 si applicheranno anche ai civili che, senza appartenere agli organismi civili di protezione civile, rispondono ad un appello delle autorità competenti e assolvono, sotto il controllo di queste, compiti di protezione civile.
+
+33
+
+0.518.521
+
+Protezione delle vittime della guerra
+
 3. Gli edifici e il materiale impiegati per scopi di protezione civile, nonché i ricoveri
 destinati alla popolazione civile ricadranno sotto l’articolo 52. I beni utilizzati per
 scopi di protezione civile non potranno essere né distrutti né distolti dalla loro destinazione, se non ad opera della Parte alla quale appartengono.
@@ -1779,13 +1830,7 @@ Protezione civile nei territori occupati
 autorità tutte le facilitazioni necessarie all’assolvimento dei loro compiti. In nessuna
 circostanza il loro personale sarà costretto ad attività che potrebbero ostacolare una
 confacente esecuzione di detti compiti. La Potenza occupante non potrà apportare
-alla struttura o al personale di detti organismi modifiche che potrebbero recare pregiudizio all’esatto assolvimento della loro missione. Tali organismi civili di prote33
-
-0.518.521
-
-Protezione delle vittime della guerra
-
-zione civile non saranno obbligati a dare priorità ai cittadini o agli interessi di detta
+alla struttura o al personale di detti organismi modifiche che potrebbero recare pregiudizio all’esatto assolvimento della loro missione. Tali organismi civili di protezione civile non saranno obbligati a dare priorità ai cittadini o agli interessi di detta
 Potenza.
 2. La Potenza occupante non obbligherà, costringerà o inciterà gli organismi civili
 di protezione civile ad assolvere i loro compiti in modo comunque pregiudizievole
@@ -1813,10 +1858,19 @@ Organismi civili di protezione civile di Stati neutrali
 o di altri Stati che non sono Parti in conflitto,
 e organismi internazionali di coordinamento
 
-1. Gli articoli 62, 63, 65 e 66 si applicheranno anche al personale e al materiale degli organismi civili di protezione civile di Stati neutrali o di altri Stati non Parti nel
+1. Gli articoli 62, 63, 65 e 66 si applicheranno anche al personale e al materiale
+degli organismi civili di protezione civile di Stati neutrali o di altri Stati non Parti nel
 conflitto che assolvono i compiti di protezione civile elencati all’articolo 61 sul territorio di una Parte in conflitto, con il consenso e sotto il controllo di detta Parte.
 Tale assistenza sarà notificata appena possibile a ciascuna Parte avversaria interessata. In nessuna circostanza detta attività sarà considerata come una ingerenza nel
-conflitto. Essa dovrà, comunque, essere esercitata tenendo conto gli interessi in materia di sicurezza delle Parti in conflitto interessate.
+
+34
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
+
+conflitto. Essa dovrà, comunque, essere esercitata tenendo conto gli interessi in
+materia di sicurezza delle Parti in conflitto interessate.
 2. Le Parti in conflitto che ricevono l’assistenza menzionata nel paragrafo 1 e le
 Alte Parti contraenti che la concedono, dovrebbero facilitare, se del caso, il coordinamento internazionale di dette attività di protezione civile. In tali casi, le disposizioni del presente Capitolo si applicheranno agli organismi internazionali competenti.
 3. Nei territori occupati, la Potenza occupante potrà escludere o ridurre le attività
@@ -1824,14 +1878,7 @@ degli organismi civili di protezione civile di Stati neutrali o di altri Stati c
 sono Parti in conflitto, e di organismi internazionali di coordinamento, soltanto nel
 caso in cui essa sia in grado di assicurare un assolvimento adeguato dei compiti di
 protezione civile con i propri mezzi o con quelli del territorio occupato.
-
-34
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
 Art. 65
-
-0.518.521
 
 Cessazione della protezione
 
@@ -1860,7 +1907,13 @@ civile e i combattenti. Ma anche se il personale della protezione civile porta a
 armi leggere individuali in dette zone, esso dovrà essere rispettato e protetto non
 appena sarà stato riconosciuto come tale.
 4. Il fatto che gli organismi civili della protezione civile siano militarmente organizzati, nonché il carattere obbligatorio del servizio richiesto al loro personale, non priverà detti organismi della protezione conferita con il presente Capitolo.
+
+35
+
+0.518.521
 Art. 66
+
+Protezione delle vittime della guerra
 
 Identificazione
 
@@ -1873,12 +1926,6 @@ internazionale della protezione civile.
 3. Nei territori occupati e nelle zone in cui si svolgono o si ritiene che debbano
 svolgersi dei combattimenti, il personale civile della protezione civile si farà riconoscere, come regola generale, per mezzo del segno distintivo internazionale della
 protezione civile e di una carta d’identità attestante il suo statuto.
-35
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 4. Il segno internazionale della protezione civile consiste in un triangolo equilatero
 blu su fondo arancio quando è utilizzato per la protezione degli organismi di protezione civile, degli edifici, del personale e del materiale loro pertinenti, o per la protezione dei ricoveri civili.
 5. Oltre al segno distintivo, le Parti in conflitto potranno mettersi d’accordo sull’uso
@@ -1899,6 +1946,9 @@ Membri delle forze armate e unità militari assegnati agli organismi
 di protezione civile
 
 1. I membri delle forze armate e le unità militari assegnate agli organismi di protezione civile saranno rispettati e protetti, a condizione:
+
+36
+
 a)
 
 che detto personale e dette unità siano assegnati in via permanente all’assolvimento di uno dei compiti indicati nell’articolo 61, e vi si dedichino in
@@ -1908,6 +1958,10 @@ b)
 
 che, se ha ricevuto una tale assegnazione, detto personale non svolga altri
 compiti militari durante il conflitto;
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
 
 c)
 
@@ -1934,12 +1988,6 @@ che detto personale e dette unità svolgano i compiti di protezione civile unica
 È vietata la non osservanza delle condizioni enunciate nel comma e da parte di un
 qualsiasi membro delle forze armate che sia vincolato alle condizioni prescritte nei
 comma a e b.
-36
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 2. Se cade in potere di una Parte avversaria, il personale militare che presta servizio
 negli organi di protezione civile sarà considerato prigioniero di guerra. In territorio
 occupato, potrà, nel solo interesse della popolazione civile di detto territorio, essere
@@ -1949,10 +1997,12 @@ se si tratta di lavori pericolosi, che si offra volontario.
 militari assegnate agli organismi di protezione civile dovranno essere chiaramente
 contrassegnati con il segno distintivo internazionale della protezione civile. Detto
 segno dovrà essere di dimensioni appropriate.
-4. Gli edifici e il materiale delle unità militari assegnate in via permanente agli organismi di protezione civile e destinati esclusivamente all’assolvimento di compiti di
-protezione civile, se cadono in potere di una Parte avversaria continueranno ad essere soggetti al diritto bellico. Eccettuato il caso di necessità militare imperiosa, non
-potranno però essere distratti dalla loro destinazione fino a che saranno necessari
-allo svolgimento dei compiti di protezione civile, salvo che siano state prese preventive disposizioni per provvedere in modo adeguato ai bisogni della popolazione civile.
+4. Gli edifici e il materiale delle unità militari assegnate in via permanente agli
+organismi di protezione civile e destinati esclusivamente all’assolvimento di compiti
+di protezione civile, se cadono in potere di una Parte avversaria continueranno ad
+essere soggetti al diritto bellico. Eccettuato il caso di necessità militare imperiosa,
+non potranno però essere distratti dalla loro destinazione fino a che saranno necessari allo svolgimento dei compiti di protezione civile, salvo che siano state prese
+preventive disposizioni per provvedere in modo adeguato ai bisogni della popolazione civile.
 
 Sezione II
 Soccorsi in favore della popolazione
@@ -1963,7 +2013,13 @@ Campo di applicazione
 Le disposizioni della presente Sezione si applicano alla popolazione civile ai sensi
 del presente Protocollo e completano gli articoli 23, 55, 59, 60, 61 e 62 e le altre
 disposizioni pertinenti della IV Convenzione.
+
+37
+
+0.518.521
 Art. 69
+
+Protezione delle vittime della guerra
 
 Bisogni essenziali nei territori occupati
 
@@ -1983,12 +2039,6 @@ Azioni di soccorso
 occupato, si trova sotto il controllo di una Parte in conflitto, sia insufficientemente
 approvvigionata per quanto riguarda il materiale e le derrate menzionate nell’articolo
 69, saranno intraprese azioni di soccorso di carattere umanitario e imparziale, da
-37
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 svolgere senza alcuna distinzione di carattere sfavorevole, previo il gradimento delle
 Parti interessate a dette azioni di soccorso. Le offerte di soccorso che riuniscano le
 suddette condizioni non saranno considerate né come ingerenza nel conflitto armato,
@@ -2019,7 +2069,13 @@ popolazione civile interessata.
 
 4. Le Parti in conflitto assicureranno la protezione degli invii di soccorsi e ne faciliteranno la rapida distribuzione.
 5. Le Parti in conflitto e le Alte Parti contraenti interessate incoraggeranno e faciliteranno un coordinamento internazionale efficace delle azioni di soccorso menzionate nel paragrafo I.
+38
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
 Art. 71
+
+0.518.521
 
 Personale che partecipa alle azioni di soccorso
 
@@ -2037,11 +2093,6 @@ propria missione stabiliti dal presente Protocollo. Esso dovrà, in particolare,
 conto delle esigenze di sicurezza della Parte sul cui territorio presta i propri servigi.
 Si potrà porre fine alla missione di un qualsiasi membro del personale di soccorso
 che non rispetti dette condizioni.
-38
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
 
 Sezione III
 Trattamento delle persone in potere di una parte in conflitto
@@ -2070,6 +2121,13 @@ Riunione delle famiglie divise
 Le Alte Parti contraenti e le Parti in conflitto faciliteranno il più possibile la riunione
 delle famiglie che si trovino divise a causa di conflitti armati, e incoraggeranno in
 particolare l’azione delle organizzazioni umanitarie che si dedicano a tale compito
+
+39
+
+0.518.521
+
+Protezione delle vittime della guerra
+
 secondo le disposizioni delle Convenzioni e del presente Protocollo, e conformemente alle rispettive regole di sicurezza.
 Art. 75
 
@@ -2090,15 +2148,10 @@ a)
 
 le violenze contro la vita, la salute e il benessere fisico o psichico delle persone, in particolare:
 i) l’omicidio;
-39
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 ii) la tortura sotto qualsiasi forma, sia essa fisica o psichica;
 iii) le pene corporali; e
 iv) le mutilazioni;
+
 b)
 
 gli oltraggi alla dignità della persona, specialmente i trattamenti umilianti e
@@ -2116,22 +2169,28 @@ e)
 
 la minaccia di commettere uno qualsiasi degli atti sopra citati.
 
-3. Ogni persona arrestata, detenuta o internata per atti connessi con il conflitto armato sarà informata senza ritardo, in una lingua che essa comprende, dei motivi per
-cui dette misure sono state prese. Salvo il caso di arresto o di detenzione per un
-reato, detta persona sarà liberata nei più brevi termini possibili e, comunque, non appena saranno venute meno le circostanze che avevano giustificato l’arresto, la detenzione o l’internamento.
+3. Ogni persona arrestata, detenuta o internata per atti connessi con il conflitto
+armato sarà informata senza ritardo, in una lingua che essa comprende, dei motivi
+per cui dette misure sono state prese. Salvo il caso di arresto o di detenzione per un
+reato, detta persona sarà liberata nei più brevi termini possibili e, comunque, non
+appena saranno venute meno le circostanze che avevano giustificato l’arresto, la
+detenzione o l’internamento.
 4. Nessuna condanna sarà pronunciata e nessuna pena sarà eseguita nei confronti di
 una persona riconosciuta colpevole di un reato connesso con il conflitto armato, se
 non in virtù di una sentenza pronunciata da un tribunale imparziale e regolarmente
 costituito, che si conformi ai principi generalmente riconosciuti di una procedura
 regolare comprendente le seguenti garanzie:
+a)
 
 40
-
-a)
 
 le norme di procedura disporranno che l’imputato deve essere informato
 senza indugio dei particolari del reato a lui addebitato, e assicureranno
 all’imputato stesso, prima o durante il processo, tutti i diritti e mezzi necessari alla sua difesa;
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
 
 b)
 
@@ -2163,10 +2222,6 @@ g)
 ogni persona accusata di un reato avrà diritto di interrogare o di fare interrogare i testimoni a carico, e di ottenere la comparizione e l’interrogatorio dei
 testimoni a discarico alle stesse condizioni dei testimoni a carico;
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 h)
 
 nessuno potrà essere processato né punito dalla stessa Parte per un reato che
@@ -2186,10 +2241,13 @@ diritto a ricorrere per via giudiziaria o altra via, nonché dei termini per ese
 custodite in locali diversi da quelli degli uomini. Esse saranno poste sotto la sorveglianza immediata di donne. Tuttavia, se vi sono famiglie detenute o internate, si
 dovrà preservare la loro unità, alloggiandole, per quanto possibile, in uno stesso
 luogo.
-6. Le persone arrestate, detenute o internate per motivi connessi con il conflitto armato beneficeranno delle protezioni concesse dal presente articolo fino alla loro liberazione definitiva, al loro rimpatrio o al loro stabilimento, anche dopo la fine del
+6. Le persone arrestate, detenute o internate per motivi connessi con il conflitto
+armato beneficeranno delle protezioni concesse dal presente articolo fino alla loro
+liberazione definitiva, al loro rimpatrio o al loro stabilimento, anche dopo la fine del
 conflitto armato.
 7. Affinché non sussista alcun dubbio circa l’azione penale a carico delle persone
-accusate di crimini di guerra o di crimini contro l’umanità, saranno applicati i seguenti principi:
+accusate di crimini di guerra o di crimini contro l’umanità, saranno applicati i
+seguenti principi:
 a)
 
 le persone accusate di tali crimini dovrebbero essere processate e giudicate
@@ -2197,10 +2255,16 @@ conformemente alle regole del diritto internazionale applicabile;
 
 b)
 
-ogni persona che non beneficia di un trattamento più favorevole in virtù delle Convenzioni o del presente Protocollo, dovrà ottenere il trattamento previsto nel presente articolo, indipendentemente dal fatto che i crimini di cui è
-accusata costituiscono o no infrazioni gravi alle Convenzioni o al presente
-Protocollo.
+ogni persona che non beneficia di un trattamento più favorevole in virtù
+delle Convenzioni o del presente Protocollo, dovrà ottenere il trattamento
+previsto nel presente articolo, indipendentemente dal fatto che i crimini di
+41
 
+0.518.521
+
+Protezione delle vittime della guerra
+
+cui è accusata costituiscono o no infrazioni gravi alle Convenzioni o al presente Protocollo.
 8. Nessuna disposizione del presente articolo potrà essere interpretata nel senso di
 limitare o ledere ogni altra disposizione più favorevole che accordi, in virtù delle
 regole del diritto internazionale applicabile, una maggiore protezione alle persone
@@ -2217,12 +2281,6 @@ al pudore.
 2. I casi delle donne incinte e delle madri di fanciulli in tenera età che dipendono da
 esse, che siano arrestate, detenute o internate per motivi connessi con il conflitto
 armato, saranno esaminati con priorità assoluta.
-41
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 3. Le Parti in conflitto cureranno il più possibile di evitare che la pena di morte sia
 pronunciata contro le donne incinte o le madri di fanciulli in tenera età che dipendono da esse, per reati connessi con il conflitto armato. Non saranno eseguite condanne a morte irrogate a dette donne per tali reati.
 Art. 77
@@ -2244,9 +2302,16 @@ concessa dal presente articolo, siano o no prigionieri di guerra.
 4. Se sono arrestati, detenuti o internati per motivi connessi con il conflitto armato, i
 fanciulli saranno custoditi in locali separati da quelli degli adulti, salvo nel caso di
 famiglie alloggiate in quanto unità familiari come previsto nel paragrafo 5 dell’articolo 75.
-5. Non saranno eseguite condanne a morte per un reato connesso con il confitto armato irrogate a persone che non avevano 18 anni al momento della commissione del
-reato stesso.
+5. Non saranno eseguite condanne a morte per un reato connesso con il confitto
+armato irrogate a persone che non avevano 18 anni al momento della commissione
+del reato stesso.
+42
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
 Art. 78
+
+0.518.521
 
 Sgombero dei fanciulli
 
@@ -2262,13 +2327,6 @@ caso, tutte le Parti in conflitto adotteranno le maggiori precauzioni possibili 
 2. Quando si procede ad uno sgombero nelle condizioni di cui al paragrafo 1, dovrà
 essere assicurata nel modo più continuo possibile l’educazione di ciascun fanciullo
 sgomberato, inclusa l’educazione religiosa e morale desiderata dai genitori.
-
-42
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 3. Allo scopo di facilitare il ritorno nelle loro famiglie e nel loro paese dei fanciulli
 sgomberati conformemente alle disposizioni del presente articolo, le autorità della
 Parte che procede allo sgombero e, quando opportuno, le autorità del paese ospitante, compileranno, per ciascun fanciullo, una scheda corredata di fotografia che
@@ -2297,7 +2355,8 @@ il cognome e il nome del padre;
 
 f)
 
-il cognome e il nome della madre ed eventualmente il suo cognome da ragazza;
+il cognome e il nome della madre ed eventualmente il suo cognome da
+ragazza;
 
 g)
 
@@ -2335,6 +2394,11 @@ la data e il luogo ove il fanciullo è stato trovato;
 p)
 
 la data in cui e il luogo dove il fanciullo ha lasciato il proprio paese;
+43
+
+0.518.521
+
+Protezione delle vittime della guerra
 
 q)
 
@@ -2359,13 +2423,6 @@ Misure di protezione dei giornalisti
 armato saranno considerati come persone civili ai sensi dell’articolo 50 paragrafo 1.
 2. Essi saranno protetti in quanto tali conformemente alle Convenzioni e al presente
 Protocollo, a condizione che si astengano da qualsiasi azione ledente il loro statuto
-
-43
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 di persone civili, e senza pregiudizio del diritto dei corrispondenti di guerra accreditati presso le forze armate, di beneficiare dello statuto previsto dall’articolo 4 A. 4)
 della III Convenzione.
 3. Essi potranno ottenere una carta d’identità conforme al modello unito all’Allegato II del presente Protocollo. Tale carta, che sarà rilasciata dal governo dello Stato
@@ -2392,6 +2449,13 @@ Attività della Croce Rossa e di altre organizzazioni umanitarie
 tutte le facilitazioni in loro potere affinché possa assolvere i compiti umanitari che
 gli sono attribuiti dalle Convenzioni e dal presente Protocollo al fine di assicurare
 protezione e assistenza alle vittime dei conflitti; il Comitato internazionale della
+
+44
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
+
 Croce Rossa potrà anche svolgere qualsiasi altra attività umanitaria in favore di dette
 vittime, con il consenso delle Parti in conflitto.
 2. Le Parti in conflitto accorderanno alle loro rispettive organizzazioni della Croce
@@ -2399,18 +2463,12 @@ Rossa (Mezzaluna Rossa, Leone e Sole Rossi) le facilitazioni necessarie allo svo
 fondamentali della Croce Rossa formulati dalle Conferenze internazionali della
 Croce Rossa.
 3. Le Alte Parti contraenti e le Parti in conflitto faciliteranno, nella maggiore misura
-possibile, l’assistenza che organizzazioni della Croce Rossa (Mezzaluna Rossa, Leone e Sole Rosso) e la Lega delle Società della Croce Rossa forniranno alle vittime
-dei conflitti, conformemente* alle disposizioni delle Convenzioni e del presente
+possibile, l’assistenza che organizzazioni della Croce Rossa (Mezzaluna Rossa,
+Leone e Sole Rosso) e la Lega delle Società della Croce Rossa forniranno alle vittime dei conflitti, conformemente* alle disposizioni delle Convenzioni e del presente
 Protocollo e ai principi fondamentali della Croce Rossa formulati dalle Conferenze
 internazionali della Croce Rossa.
 4. Le Alte Parti contraenti e le Parti in conflitto accorderanno, per quanto possibile,
 facilitazioni simili a quelle menzionate nei paragrafi 2 e 3, alle altre organizzazioni
-44
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 umanitarie indicate nelle Convenzioni e nel presente Protocollo, che siano debitamente autorizzate dalle Parti in conflitto e che esercitano la loro attività umanitaria
 conformemente alle disposizioni delle Convenzioni e del presente Protocollo.
 Art. 82
@@ -2440,6 +2498,12 @@ Leggi di applicazione
 
 Le Alte Parti contraenti si comunicheranno il più rapidamente possibile, per il tramite del depositario e, all’occorrenza, per il tramite delle Potenze protettrici, le traduzioni ufficiali del presente Protocollo, nonché le leggi e i regolamenti che ritenessero di adottare per assicurarne l’applicazione.
 
+45
+
+0.518.521
+
+Protezione delle vittime della guerra
+
 Sezione II
 Repressione delle infrazioni alle Convenzioni o al presente Protocollo
 Art. 85
@@ -2455,12 +2519,6 @@ feriti, malati o naufraghi della Parte avversaria protetti dal presente Protocol
 contro il personale sanitario o religioso, le unità sanitarie o i mezzi di trasporto
 sanitario che siano sotto il controllo della Parte avversaria e protetti dal presente
 Protocollo.
-45
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 3. Oltre alle infrazioni gravi definite nell’articolo 11, sono considerate infrazioni
 gravi al presente Protocollo i seguenti atti, quando siano commessi intenzionalmente, in violazione delle disposizioni pertinenti del presente Protocollo, e provochino la morte o lesioni gravi all’integrità fisica o alla salute:
 a)
@@ -2501,11 +2559,17 @@ a)
 il trasferimento da parte della Potenza occupante di una parte della propria
 popolazione civile nel territorio che essa occupa, oppure la deportazione o il
 trasferimento all’interno o fuori del territorio occupato della totalità o di una
-parte della popolazione del territorio stesso in violazione dell’articolo 49 della IV Convenzione;
+parte della popolazione del territorio stesso in violazione dell’articolo 49
+della IV Convenzione;
 
 b)
 
-qualsiasi ritardo ingiustificato nel rimpatrio dei prigionieri di guerra o dei civili;
+qualsiasi ritardo ingiustificato nel rimpatrio dei prigionieri di guerra o dei
+civili;
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
 
 c)
 
@@ -2518,8 +2582,9 @@ d)
 il fatto di dirigere un attacco contro monumenti storici, opere d’arte o luoghi
 di culto chiaramente riconosciuti, che costituiscono il patrimonio culturale o
 spirituale dei popoli, e ai quali sia stata concessa una protezione speciale in
-base ad accordo particolare, ad esempio nel quadro di una organizzazione internazionale competente, provocando ad essi, di conseguenza, distruzioni in
-grande scala, quando non esiste alcuna prova di violazione ad opera della
+base ad accordo particolare, ad esempio nel quadro di una organizzazione
+internazionale competente, provocando ad essi, di conseguenza, distruzioni
+in grande scala, quando non esiste alcuna prova di violazione ad opera della
 Parte avversaria dell’articolo 53 comma b, e quando i monumenti storici, le
 opere d’arte e i luoghi di culto in questione non siano situati in prossimità di
 obiettivi militari;
@@ -2529,18 +2594,16 @@ e)
 il fatto di privare una persona protetta dalle Convenzioni o indicata nel paragrafo 2 del presente articolo del diritto di essere giudicata regolarmente e
 imparzialmente.
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
-5. Con riserva dell’applicazione delle Convenzioni e del presente Protocollo, le infrazioni gravi a detti strumenti sono considerate come crimini di guerra.
+5. Con riserva dell’applicazione delle Convenzioni e del presente Protocollo, le
+infrazioni gravi a detti strumenti sono considerate come crimini di guerra.
 Art. 86
 
 Omissioni
 
 1. Le Alte Parti contraenti e le Parti in conflitto dovranno reprimere le infrazioni
 gravi, e prendere le misure necessarie per far cessare tutte le altre infrazioni alle
-Convenzioni o al presente Protocollo che risultino da una omissione contraria al dovere di agire.
+Convenzioni o al presente Protocollo che risultino da una omissione contraria al
+dovere di agire.
 2. Il fatto che una infrazione alle Convenzioni o al presente Protocollo sia stata
 commessa da un inferiore, non dispensa i superiori dalle loro responsabilità penali o
 disciplinari, a seconda dei casi, se sapevano o erano in possesso di informazioni che
@@ -2556,6 +2619,13 @@ altre persone poste sotto la loro autorità, impediscano che siano commesse infr
 alle Convenzioni e al presente Protocollo e, all’occorrenza, le reprimano e le denuncino alle autorità competenti.
 2. Allo scopo di impedire e reprimere le infrazioni, le Alte Parti contraenti e le Parti
 in conflitto esigeranno che i comandanti, secondo il rispettivo livello di responsabilità, si assicurino che i membri delle forze armate posti sotto il loro comando conoscano i doveri che loro incombono in virtù delle Convenzioni e del presente Protocollo.
+
+47
+
+0.518.521
+
+Protezione delle vittime della guerra
+
 3. Le Alte Parti contraenti e le Parti in conflitto esigeranno che ogni comandante
 venuto a conoscenza che i suoi dipendenti o altre persone poste sotto la sua autorità
 stanno per commettere o hanno commesso una infrazione alle Convenzioni o al presente Protocollo, adotti le misure necessarie per impedire tali infrazioni alle Convenzioni o al presente Protocollo, e, quando occorra, promuova un’azione disciplinare o
@@ -2569,13 +2639,6 @@ Assistenza giudiziaria in materia penale
 le Alte Parti contraenti coopereranno in materia di estrazione. Esse prenderanno in
 debita considerazione la richiesta dello Stato sul cui territorio è avvenuta l’infrazione
 allegata.
-
-47
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 3. In tutti i casi, la legge applicabile sarà quella dell’Alta Parte che riceve la richiesta. Tuttavia, le disposizioni dei paragrafi precedenti non incidono sugli obblighi
 derivanti dalle disposizioni di qualsiasi altro trattato di carattere bilaterale o multilaterale che regoli o regolerà, in tutto o in parte, il campo dell’assistenza giudiziaria in
 materia penale.
@@ -2610,6 +2673,12 @@ c)
 I membri della Commissione presteranno servizio a titolo personale ed eserciteranno il loro mandato fino alla elezione dei nuovi membri nella riunione
 successiva.
 
+48
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
+
 d)
 
 Al momento dell’elezione, le Alte Parti contraenti si assicureranno che ciascuna delle persone da eleggere possegga le qualità richieste, e cureranno
@@ -2638,12 +2707,6 @@ b)
 Le dichiarazioni sopra indicate saranno presentate al depositario che ne
 trasmetterà copia alle Alte Parti contraenti.
 
-48
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 c)
 
 La Commissione sarà competente per:
@@ -2665,19 +2728,29 @@ a qualsiasi presunta violazione del presente Protocollo.
 
 3. a)
 
-A meno che le parti interessate non dispongano diversamente di comune accordo, tutte le indagini saranno effettuate da una Sezione composta di sette
+A meno che le parti interessate non dispongano diversamente di comune
+accordo, tutte le indagini saranno effettuate da una Sezione composta di sette
 membri nominati come segue:
 i) cinque membri della Commissione, che non siano cittadini delle Parti in
 conflitto, saranno nominati dal Presidente della Commissione, in base
 ad un’equa rappresentanza delle regioni geografiche, previa
 consultazione delle Parti in conflitto;
-ii) due membri ad hoc, che non siano cittadini delle Parti in conflitto, saranno nominati rispettivamente da ciascuna di esse.
+ii) due membri ad hoc, che non siano cittadini delle Parti in conflitto,
+saranno nominati rispettivamente da ciascuna di esse.
 
 b)
 
 All’atto della ricezione di una richiesta di indagine, il Presidente della Commissione fisserà un termine conveniente per la costituzione di una Sezione.
-Se uno almeno dei due membri ad hoc non è stato nominato nel termine fissato, il Presidente procederà immediatamente alla nomina o alle nomine occorrenti per completare la composizione della Sezione.
+Se uno almeno dei due membri ad hoc non è stato nominato nel termine fis-
 
+49
+
+0.518.521
+
+Protezione delle vittime della guerra
+
+sato, il Presidente procederà immediatamente alla nomina o alle nomine
+occorrenti per completare la composizione della Sezione.
 4. a)
 
 La Sezione costituita conformemente alle disposizioni del paragrafo 3 per
@@ -2685,7 +2758,8 @@ procedere ad un’indagine, inviterà le Parti in conflitto ad assisterla e a pr
 
 b)
 
-Tutti gli elementi di prova saranno comunicati alle Parti interessate, che avranno il diritto di presentare alla Commissione proprie osservazioni.
+Tutti gli elementi di prova saranno comunicati alle Parti interessate, che
+avranno il diritto di presentare alla Commissione proprie osservazioni.
 
 c)
 
@@ -2706,14 +2780,10 @@ c)
 La Commissione non renderà pubbliche le proprie conclusioni, salvo che
 glielo abbiano chiesto tutte le Parti in conflitto.
 
-49
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 6. La Commissione stabilirà il proprio regolamento interno, comprese le norme
-concernenti la presidenza della Commissione e della Sezione. Il regolamento assicurerà che le funzioni del Presidente della Commissione siano esercitate in ogni momento e che, in caso di indagine, esse siano esercitate da persona che non sia cittadino di una delle Parti in conflitto.
+concernenti la presidenza della Commissione e della Sezione. Il regolamento assicurerà che le funzioni del Presidente della Commissione siano esercitate in ogni
+momento e che, in caso di indagine, esse siano esercitate da persona che non sia
+cittadino di una delle Parti in conflitto.
 7. Le spese amministrative della Commissione saranno coperte mediante contributi
 delle Alte Parti contraenti che avranno fatto la dichiarazione prevista nel paragrafo 2
 e mediante contributi volontari. La Parte o le Parti in conflitto che richiedono una
@@ -2727,7 +2797,14 @@ Art. 91
 Responsabilità
 
 La Parte in conflitto che violasse le disposizioni delle Convenzioni o del presente
-Protocollo sarà tenuta, se del caso, al pagamento di una indennità. Essa sarà responsabile di ogni atto commesso dalle persone che fanno parte delle proprie forze armate.
+Protocollo sarà tenuta, se del caso, al pagamento di una indennità. Essa sarà responsabile di ogni atto commesso dalle persone che fanno parte delle proprie forze
+armate.
+
+50
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
 
 Titolo VI
 Disposizioni finali
@@ -2756,13 +2833,6 @@ Entrata in vigore
 
 1. Il presente Protocollo entrerà in vigore sei mesi dopo il deposito di due strumenti
 di ratifica o di adesione.
-
-50
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
-
 2. Per ciascuna delle Parti delle Convenzioni che lo ratificherà o vi aderirà successivamente, il presente Protocollo entrerà in vigore sei mesi dopo il deposito ad opera
 di detta Parte del proprio strumento di ratifica o di adesione.
 Art. 96
@@ -2780,7 +2850,14 @@ in un conflitto armato del carattere indicato all’articolo 1 paragrafo 4, potr
 stesso, i seguenti effetti:
 a)
 
-le Convenzioni e il presente Protocollo entreranno in vigore per la detta autorità nella sua qualità di Parte in conflitto;
+le Convenzioni e il presente Protocollo entreranno in vigore per la detta
+autorità nella sua qualità di Parte in conflitto;
+
+51
+
+0.518.521
+
+Protezione delle vittime della guerra
 
 b)
 
@@ -2813,12 +2890,6 @@ riunione di esperti tecnici per sottoporre a revisione l’Allegato I e proporre
 emendamenti che apparissero opportuni. Salvo che, entro i sei mesi successivi alla
 comunicazione fatta alle Alte Parti contraenti di una proposta relativa a una tale
 riunione, vi si opponga un terzo di dette Parti, il Comitato internazionale della Croce
-51
-
-0.518.521
-
-Protezione delle vittime della guerra
-
 Rossa convocherà la riunione in questione, alla quale inviterà anche osservatori delle
 organizzazioni internazionali interessate. La riunione sarà del pari convocata dal
 Comitato internazionale della Croce Rossa in ogni momento, su richiesta di un terzo
@@ -2829,20 +2900,35 @@ esperti tecnici se, a seguito della riunione stessa, lo richiede il Comitato int
 3. Gli emendamenti all’Allegato I potranno essere adottati dalla suddetta conferenza
 a maggioranza dei due terzi delle Alte Parti contraenti presenti e votanti.
 4. Il depositario comunicherà alle Alte Parti contraenti e alle Parti delle Concezioni
-ogni emendamento in tal modo adottato. L’emendamento sarà considerato come accettato allo scadere di un periodo di un anno a partire dalla comunicazione, salvo
+ogni emendamento in tal modo adottato. L’emendamento sarà considerato come
+accettato allo scadere di un periodo di un anno a partire dalla comunicazione, salvo
 che, nel corso di detto periodo, sia stata comunicata al depositario da almeno un
 terzo delle Alte Parti contraenti una dichiarazione di non accettazione.
-5. Un emendamento considerato come accettato conformemente al paragrafo 4 entrerà in vigore tre mesi dopo la data di accettazione da Parte di tutte le Alte Parti
-contraenti, ad eccezione di quelle che avranno fatto una dichiarazione di non accettazione conformemente allo stesso paragrafo. Ogni Parte che abbia fatto una tale dichiarazione potrà ritirarla in qualsiasi momento, nel qual caso l’emendamento entrerà in vigore per detta Parte tre mesi dopo il ritiro.
+5. Un emendamento considerato come accettato conformemente al paragrafo 4
+entrerà in vigore tre mesi dopo la data di accettazione da Parte di tutte le Alte Parti
+contraenti, ad eccezione di quelle che avranno fatto una dichiarazione di non accettazione conformemente allo stesso paragrafo. Ogni Parte che abbia fatto una tale
+
+52
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
+
+0.518.521
+
+dichiarazione potrà ritirarla in qualsiasi momento, nel qual caso l’emendamento
+entrerà in vigore per detta Parte tre mesi dopo il ritiro.
 6. Il depositario farà conoscere alle Alte Parti contraenti e alle Parti delle Convenzioni l’entrata in vigore di ogni emendamento, le Parti vincolate da quest’ultimo, la
-data della sua entrata in vigore per ciascuna delle Parti, le dichiarazioni di non accettazione fatte conformemente al paragrafo 4 e i ritiri di tali dichiarazioni.
+data della sua entrata in vigore per ciascuna delle Parti, le dichiarazioni di non
+accettazione fatte conformemente al paragrafo 4 e i ritiri di tali dichiarazioni.
 Art. 99
 
 Denunzia
 
 1. Nel caso che un Alta Parte contraente denunzi il presente Protocollo, la denunzia
 avrà effetto soltanto un anno dopo la ricezione dello strumento di denunzia. Tuttavia,
-se allo scadere di detto anno la Parte denunziante si trova in una delle situazioni indicate nell’articolo 1, l’effetto della denunzia rimarrà sospeso fino alla fine del conflitto armato o dell’occupazione e, comunque, fino a quando non avranno avuto termine le operazioni di liberazione definitiva, di rimpatrio o di stabilimento delle
+se allo scadere di detto anno la Parte denunziante si trova in una delle situazioni
+indicate nell’articolo 1, l’effetto della denunzia rimarrà sospeso fino alla fine del
+conflitto armato o dell’occupazione e, comunque, fino a quando non avranno avuto
+termine le operazioni di liberazione definitiva, di rimpatrio o di stabilimento delle
 persone protette dalle Convenzioni o dal presente Protocollo.
 2. La denunzia sarà notificata per iscritto al depositario, che la comunicherà a tutte
 le Alte Parti contraenti.
@@ -2851,14 +2937,7 @@ le Alte Parti contraenti.
 contratti, in conseguenza del conflitto armato, dalla Parte denunziante in virtù del
 presente Protocollo, per qualsiasi atto commesso prima che la denunzia stessa
 divenga effettiva.
-
-52
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
 Art. 100
-
-0.518.521
 
 Notifiche
 
@@ -2892,7 +2971,16 @@ Art. 101
 
 Registrazione
 
-1. Dopo la sua entrata in vigore, il presente Protocollo sarà trasmesso a cura del depositario al Segretariato delle Nazioni Unite per essere registrato e pubblicato, conformemente all’articolo 102 della Carta delle Nazioni Unite.
+1. Dopo la sua entrata in vigore, il presente Protocollo sarà trasmesso a cura del
+depositario al Segretariato delle Nazioni Unite per essere registrato e pubblicato,
+conformemente all’articolo 102 della Carta delle Nazioni Unite.
+
+53
+
+0.518.521
+
+Protezione delle vittime della guerra
+
 2. Il depositario informerà anche il Segretariato delle Nazioni Unite di tutte le ratifiche, adesioni e denunzie ricevute nei riguardi del presente Protocollo.
 Art. 102
 
@@ -2903,13 +2991,13 @@ russo e spagnolo sono egualmente autentici, sarà depositato presso il depositar
 farà pervenire copie certificate conformi a tutte le Parti delle Convenzioni.
 (Seguono le firme)
 
-53
+54
+
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
 
-Protezione delle vittime della guerra
-
-Campo d’applicazione il 26 aprile 200610
+Campo d'applicazione il 24 giugno 200910
 Stati partecipanti
 
 Ratifica
@@ -2918,20 +3006,20 @@ Dichiarazione di
 successione (S)
 
 Albania
-Algeria*
+Algeria* a
 Angola*
 Antigua e Barbuda
 Arabia Saudita*
-Argentina* a b
+Argentina* a
 Armenia
 Australia* a
-Austria*
+Austria* a
 Bahamas
 Bahrein
 Bangladesh
 Barbados
-Belarus*
-Belgio*
+Belarus* a
+Belgio* a
 Belize
 Benin
 Boliviaa
@@ -2939,22 +3027,22 @@ Bosnia e Erzegovinaa
 Botswana
 Brasilea
 Brunei
-Bulgariaa c
+Bulgariaa
 Burkina Fasoa
 Burundi
 Cambogia
 Camerun
-Canada*
+Canada* a
 Capo Verdea
+Ceca, Repubblicaa
 Ciad
-Cile
+Cilea
 Cina*
 Hong Kong
-Macaod
-Ciproa c
+Macaob
+Ciproa
 Colombiaa
 Comore
-Congo (Brazzaville)
 
 16 luglio
 16 agosto
@@ -2985,6 +3073,7 @@ Congo (Brazzaville)
 16 marzo
 20 novembre
 16 marzo
+5 febbraio
 17 gennaio
 24 aprile
 14 settembre
@@ -2993,11 +3082,8 @@ Congo (Brazzaville)
 1° giugno
 1° settembre
 21 novembre
-10 novembre
 
 10
-
-54
 
 Entrata in vigore
 
@@ -3030,6 +3116,7 @@ Entrata in vigore
 1984 A
 1990
 1995 A
+1993 S
 1997 A
 1991
 1983 A
@@ -3038,7 +3125,6 @@ Entrata in vigore
 1979
 1993 A
 1985 A
-1983 A
 
 16 gennaio
 16 febbraio
@@ -3069,6 +3155,7 @@ Entrata in vigore
 16 settembre
 20 maggio
 16 settembre
+1° gennaio
 17 luglio
 24 ottobre
 14 marzo
@@ -3077,7 +3164,6 @@ Entrata in vigore
 1° dicembre
 1° marzo
 21 maggio
-10 maggio
 
 1994
 1990
@@ -3108,6 +3194,7 @@ Entrata in vigore
 1984
 1991
 1995
+1993
 1997
 1991
 1984
@@ -3116,14 +3203,15 @@ Entrata in vigore
 1979
 1994
 1986
-1984
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
+
+55
 
 0.518.521
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime della guerra
 
 Stati partecipanti
 
@@ -3132,66 +3220,69 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Congo (Kinshasa)a c
+Congo (Brazzaville)
+Congo (Kinshasa)a
 Corea (Nord)
 Corea (Sud)* a
-Costa Ricaa c
+Costa Ricaa
+Côte d'Ivoire
 Croaziaa
 Cuba
-Côte d’Ivoire
-Danimarca*
+Danimarca* a
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
-Emirati Arabi Unitia c
-Estonia
+Emirati Arabi Unitia
+Estonia* a
 Etiopia
-Finlandia*
+Figi
+Finlandia* a
 Francia*
 Gabon
 Gambia
 Georgia
-Germania*
+Germania* a
 Ghana
 Giamaica
 Giappone* a
 Gibuti
 Giordania
-Greciaa c
+Greciaa
 Grenada
 Guatemala
+Guineaa
 Guinea equatoriale
-Guineaa c
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
 Irlanda* a
-Islanda*
+Islanda* a
 Isole Cooka
-Italia*
+Italia* a
 Kazakstan
 Kenya
-Kirghizistan
-Kuwait
-Laosa c
-Lesotho
 
+10 novembre
 3 giugno
 9 marzo
 15 gennaio
 15 dicembre
+20 settembre
 11 maggio
 25 novembre
-20 settembre
 17 giugno
 25 aprile
+26 maggio
 10 aprile
 9 ottobre
 23 novembre
 9 marzo
 18 gennaio
 8 aprile
+30 luglio
 7 agosto
 11 aprile
 8 aprile
@@ -3206,10 +3297,11 @@ Lesotho
 31 marzo
 23 settembre
 19 ottobre
-24 luglio
 11 luglio
+24 luglio
 21 ottobre
 18 gennaio
+20 dicembre
 16 febbraio
 19 maggio
 10 aprile
@@ -3217,28 +3309,29 @@ Lesotho
 27 febbraio
 5 maggio
 23 febbraio
-18 settembre
-17 gennaio
-18 novembre
-20 maggio
+
+56
 
 Entrata in vigore
 
+1983 A
 1982 A
 1988 A
 1982
 1983 A
+1989
 1992 S
 1982 A
-1989
 1982
 1996 A
+1994 A
 1979
 1992
 1978
 1983 A
 1993 A
 1994 A
+2008 A
 1980
 2001 A
 1980 A
@@ -3253,10 +3346,11 @@ Entrata in vigore
 1989
 1998 A
 1987
-1986 A
 1984 A
 1986 A
+1986 A
 1988 A
+2006 A
 1995
 1999
 1987
@@ -3264,105 +3358,86 @@ Entrata in vigore
 1986
 1992 S
 1999 A
-1992 S
-1985 A
-1980
-1994 A
 
-3 dicembre
-9 settembre
-15 luglio
-15 giugno
-8 ottobre
-25 maggio
-20 marzo
-17 dicembre
-25 ottobre
-10 ottobre
-9 aprile
-23 maggio
-9 settembre
-18 luglio
-8 ottobre
-7 febbraio
-11 ottobre
-8 ottobre
-12 luglio
-14 marzo
-14 agosto
-7 dicembre
-29 gennaio
-28 febbraio
-8 ottobre
-1° novembre
-30 settembre
-23 marzo
-19 aprile
-24 gennaio
-11 gennaio
-21 aprile
-18 luglio
-16 agosto
-19 novembre
-10 ottobre
-7 novembre
-27 agosto
-21 dicembre
-23 agosto
-21 dicembre
-17 luglio
-18 maggio
-20 novembre
-
-1982
-1988
-1982
+10 maggio
 1984
-1991
-1983
-1990
+3 dicembre 1982
+9 settembre 1988
+15 luglio
 1982
-1996
-1979
-1993
-1979
+15 giugno
+1984
+20 marzo
+1990
+8 ottobre
+1991
+25 maggio
 1983
-1993
-1994
-1981
-2001
-1980
-1989
-1994
-1991
-1978
-1987
-2005
-1991
+17 dicembre 1982
+25 ottobre
+1996
+26 novembre 1994
+10 ottobre
 1979
-1989
-1999
-1988
-1987
-1985
-1987
-1988
-1995
-1999
-1987
-2002
-1986
-1991
-1999
-1991
-1985
-1981
+9 aprile
+1993
+23 maggio
+1979
+9 settembre 1983
+18 luglio
+1993
+8 ottobre
 1994
-55
+30 gennaio
+2009
+7 febbraio
+1981
+11 ottobre
+2001
+8 ottobre
+1980
+12 luglio
+1989
+14 marzo
+1994
+14 agosto
+1991
+7 dicembre 1978
+29 gennaio
+1987
+28 febbraio
+2005
+8 ottobre
+1991
+1° novembre 1979
+30 settembre 1989
+23 marzo
+1999
+19 aprile
+1988
+11 gennaio
+1985
+24 gennaio
+1987
+21 aprile
+1987
+18 luglio
+1988
+20 giugno
+2007
+16 agosto
+1995
+19 novembre 1999
+10 ottobre
+1987
+7 novembre 2002
+27 agosto
+1986
+21 dicembre 1991
+23 agosto
+1999
 
-0.518.521
-
-Protezione delle vittime della guerra
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Stati partecipanti
 
@@ -3371,51 +3446,55 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kirghizistan
+Kuwait
+Laosa
+Lesotho
 Lettonia
 Libano
 Liberia
 Libia
-Liechtenstein*
+Liechtenstein* a
 Lituaniaa
-Lussemburgoa c
+Lussemburgoa
 Macedonia* a
 Madagascara
 Malawi
 Maldive
-Malia c
-Malta*
+Malia
+Malta* a
 Mauritania
-Mauriziob
+Maurizio*
 Messico
 Micronesia
 Moldova
-Monaco
+Monacoa
 Mongolia* a
+Montenegroa
 Mozambico
-Namibiaa c
+Namibiaa
+Nauru
 Nicaragua
 Niger
 Nigeria
-Norvegia*
-Nuova Zelanda*
+Norvegiaa
+Nuova Zelanda* a c
 Oman
-Paesi Bassi*
+Paesi Bassi* a
 Antille olandesi
 Aruba
 Palau
-Panamaa c
+Panamaa
 Paraguaya
 Perù
 Poloniaa
 Portogalloa
-Qatara c
-Regno Unito* a
-Akrotiri e Dhekelia* a
-Anguilla* a
-Bermuda* a
-Georgia del Sud e Isole
-Sandwich del Sud* a
+Qatara
 
+18 settembre
+17 gennaio
+18 novembre
+20 maggio
 24 dicembre
 23 luglio
 30 giugno
@@ -3436,8 +3515,10 @@ Sandwich del Sud* a
 24 maggio
 7 gennaio
 6 dicembre
+2 agosto
 14 marzo
 18 ottobre
+27 giugno
 19 luglio
 8 giugno
 10 ottobre
@@ -3454,11 +3535,15 @@ Sandwich del Sud* a
 23 ottobre
 27 maggio
 5 aprile
-28 gennaio
-2 luglio
-2 luglio
-2 luglio
 
+0.518.521
+
+Entrata in vigore
+
+1992 S
+1985 A
+1980
+1994 A
 1991 A
 1997 A
 1988 A
@@ -3479,8 +3564,10 @@ Sandwich del Sud* a
 1993 A
 2000 A
 1995
+2006 A
 1983 A
 1983 A
+2006 A
 1999
 1979
 1988 A
@@ -3497,11 +3584,11 @@ Sandwich del Sud* a
 1991
 1992
 1988 A
-1998
-2002
-2002
-2002
 
+21 dicembre
+17 luglio
+18 maggio
+20 novembre
 24 giugno
 23 gennaio
 30 dicembre
@@ -3522,8 +3609,10 @@ Sandwich del Sud* a
 24 novembre
 7 luglio
 6 giugno
+2 febbraio
 14 settembre
 18 aprile
+27 dicembre
 19 gennaio
 8 dicembre
 10 aprile
@@ -3540,11 +3629,11 @@ Sandwich del Sud* a
 23 aprile
 27 novembre
 5 ottobre
-28 luglio
-2 gennaio
-2 gennaio
-2 gennaio
 
+1991
+1985
+1981
+1994
 1992
 1998
 1988
@@ -3565,8 +3654,10 @@ Sandwich del Sud* a
 1993
 2000
 1996
+2007
 1983
 1984
+2006
 2000
 1979
 1989
@@ -3583,161 +3674,159 @@ Sandwich del Sud* a
 1992
 1992
 1988
-1998
-2003
-2003
-2003
-
-2 luglio
-
-2002
-
-2 gennaio
-
-2003
-
-56
-
-Entrata in vigore
+57
 
 0.518.521
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
 Stati partecipanti
+
+Protezione delle vittime della guerra
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Regno Unito* a
+28 gennaio
+Akrotiri e Dhekelia* a
+2 luglio
+Anguilla* a
+2 luglio
+2 luglio
+Bermuda* a
+Georgia del Sud e Isole Sandwich
+del Sud* a
+2 luglio
+gruppo Pitcairn (Ducie, Oeno,
+2 luglio
+Henderson e Pitcairn)* a
 Isole Caimane* a
+2 luglio
+2 luglio
 Isole Falkland* a
 Isole Turche e Caicos* a
+2 luglio
 Isole Vergini britanniche* a
+2 luglio
+2 luglio
 Montserrat* a
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)* a
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)* a
+2 luglio
+2 luglio
 Terra antartica britannica* a
-Territorio britannico
-dell’Oceano Indiano* a
-gruppo Pitcairn (Ducie,
-Oeno, Henderson e
-Pitcairn)* a
+Territorio britannico dell'Oceano
+Indiano* a
+2 luglio
 Rep. Centrafricana
-Repubblica Cecaa
-Repubblica Dominicana
+17 luglio
+21 giugno
 Romaniaa
 Ruandaa
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Santa Sede
-Seicellea
-Senegal
-Serbia e Montenegroa
-Sierra Leone
-Siria
-Slovacchiaa
-Sloveniaa
-Spagna*
-Sudafrica
-Sudan
-Suriname
-Svezia*
-Svizzera*
-Swaziland
-São Tomé e Príncipe
-Tagikistana
-Tanzania
-
-2 luglio
-2 luglio
-2 luglio
-2 luglio
-2 luglio
-
-2002
-2002
-2002
-2002
-2002
-
-2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
-
-2003
-2003
-2003
-2003
-2003
-
-2 luglio
-2 luglio
-
-2002
-2002
-
-2 gennaio
-2 gennaio
-
-2003
-2003
-
-2 luglio
-
-2002
-
-2 gennaio
-
-2003
-
-2 luglio
-17 luglio
-5 febbraio
-26 maggio
-21 giugno
 19 novembre
 29 settembre
+Russia* a
+Saint Kitts e Nevis
 14 febbraio
+Saint Lucia
 7 ottobre
+Saint Vincent e Grenadine
 8 aprile
+Salomone, Isole
 19 settembre
+Samoa
 23 agosto
+San Marino
 5 aprile
+Santa Sede
 21 novembre
+São Tomé e Príncipe
+5 luglio
+Seicellea
 8 novembre
+Senegal
 7 maggio
+Serbiaa
 16 ottobre
+Sierra Leone
 21 ottobre
+Siria
 14 novembre
+Slovacchiaa
 2 aprile
 26 marzo
+Sloveniaa
+Spagna* a
 21 aprile
+Sudafrica
 21 novembre
+Sudan
 7 marzo
+Suriname
 16 dicembre
+Svezia a
 31 agosto
+Svizzera*
 17 febbraio
+Swaziland
 2 novembre
-5 luglio
-13 gennaio
-15 febbraio
+58
+
+Entrata in vigore
+
+1998
+2002
+2002
+2002
+
+28 luglio
+2 gennaio
+2 gennaio
+2 gennaio
+
+1998
+2003
+2003
+2003
+
+2002
+
+2 gennaio
+
+2003
+
+2002
+2002
+2002
+2002
+2002
+2002
+
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+
+2003
+2003
+2003
+2003
+2003
+2003
+
+2002
+2002
+
+2 gennaio
+2 gennaio
+
+2003
+2003
 
 2002
 1984 A
-1993 S
-1994 A
 1990
 1984 A
 1989
@@ -3748,6 +3837,7 @@ Tanzania
 1984 A
 1994
 1985
+1996 A
 1984 A
 1985
 2001 S
@@ -3762,14 +3852,9 @@ Tanzania
 1979
 1982
 1995 A
-1996 A
-1993 S
-1983 A
 
 2 gennaio
 17 gennaio
-1° gennaio
-26 novembre
 21 dicembre
 19 maggio
 29 marzo
@@ -3780,6 +3865,7 @@ Tanzania
 23 febbraio
 5 ottobre
 21 maggio
+5 gennaio
 8 maggio
 7 novembre
 27 aprile
@@ -3794,14 +3880,9 @@ Tanzania
 29 febbraio
 17 agosto
 2 maggio
-5 gennaio
-21 dicembre
-15 agosto
 
 2003
 1985
-1993
-1994
 1990
 1985
 1990
@@ -3812,6 +3893,7 @@ Tanzania
 1985
 1994
 1986
+1997
 1985
 1985
 1992
@@ -3826,14 +3908,8 @@ Tanzania
 1980
 1982
 1996
-1997
-1991
-1983
-57
 
-0.518.521
-
-Protezione delle vittime della guerra
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Stati partecipanti
 
@@ -3842,16 +3918,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tagikistana
+Tanzania
 Timor-Leste
-Togoa c
+Togoa
 Tongaa
 Trinidad e Tobagoa
 Tunisia
 Turkmenistan
-Ucraina*
+Ucrainaa
 Uganda
 Ungheriaa
-Uruguay*
+Uruguaya
 Uzbekistan
 Vanuatu
 Venezuela
@@ -3860,6 +3938,8 @@ Yemen
 Zambia
 Zimbabwe
 
+13 gennaio
+15 febbraio
 12 aprile
 21 giugno
 20 gennaio
@@ -3883,10 +3963,13 @@ Zimbabwe
 a
 b
 c
-d
+
+0.518.521
 
 Entrata in vigore
 
+1993 S
+1983 A
 2005 A
 1984
 2003 A
@@ -3905,6 +3988,8 @@ Entrata in vigore
 1995 A
 1992 A
 
+21 dicembre
+15 agosto
 12 ottobre
 21 dicembre
 20 luglio
@@ -3923,6 +4008,8 @@ Entrata in vigore
 4 novembre
 19 aprile
 
+1991
+1983
 2005
 1984
 2003
@@ -3942,34 +4029,22 @@ Entrata in vigore
 1993
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese possono essere consultati sul sito internet del Comitato
-internazionale della Croce Rossa: http://www.icrc.org/dih.nsf/WEB?OpenNavigator
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Comitato Internazionale della Croce Rossa: http://www.icrc.org/ oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna..
 Questo Stato partecipante riconosce la competenza della Commissione internazionale di
 accertamento dei fatti conformemente all’art. 90 del Prot.
-Pubblicazione al fine di menzionare l’obiezione di questo Stato nei confronti di una dichiarazione territoriale di un altro Stato partecipante.
-Pubblicazione al fine di menzionare la dichiarazione successiva di questo Stato partecipante conformemente all’art. 90 del Prot.
 In base a una dichiarazione della Repubblica Popolare Cinese del 31 mag. 1999, il Prot. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+Il Prot. non vale per Niue e Tokelau.
 
-Dichiarazione
-Svizzera 11
-Inoltre la Svizzera riconosce, giusta l’articolo 90 paragrafo 2 del Protocollo I, di
-pieno diritto e senza accordo speciale, rispetto ad ogni altra Alta Parte contraente che
-accetti tale obbligo, la competenza della Commissione internazionale di accertamento dei fatti per indagare sulle denunzie di detta altra Parte contraente.
-
-11
-
-58
-
-Art. 2 del DF del 9 ott. 1981 (RS 518.52).
-
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+59
 
 0.518.521
-Allegato I 12
+
+Protezione delle vittime della guerra
+
+Allegato I 11
 
 Regolamento relativo all’identificazione
 Art. 1
@@ -3986,8 +4061,8 @@ tale diritto retto dai pertinenti articoli delle Convenzioni e del Protocollo.
 e del Protocollo, disciplinare in qualsiasi momento l’utilizzazione, lo spostamento e
 l’illuminazione dei segni e dei segnali distintivi, come anche la possibilità di una
 loro individuazione.
-4. Le Alte Parti contraenti e, in particolare le Parti in conflitto, sono invitate a convenire segnali, mezzi o sistemi supplementari oppure di altra natura, in grado di migliorare le possibilità di identificazione facendo ricorso alle tecnologie più avanzate
-in questo settore.
+4. Le Alte Parti contraenti e, in particolare le Parti in conflitto, sono invitate a convenire segnali, mezzi o sistemi supplementari oppure di altra natura, in grado di
+migliorare le possibilità di identificazione facendo ricorso alle tecnologie più avanzate in questo settore.
 
 Capitolo I
 Carte di identità
@@ -3998,7 +4073,9 @@ civile e permanente
 
 1. La carta d’identità del personale sanitario e religioso, civile e permanente, prevista nell’articolo 18 paragrafo 3 dei Protocollo, dovrebbe:
 
-12
+11
+
+60
 
 a.
 
@@ -4027,13 +4104,11 @@ Convenzioni e del Protocollo;
 Nuovo testo giusta l’emendamento del 30 nov. 1993, in vigore dal 1° mar. 1994
 (RU 1994 786).
 
-59
-
-0.518.521
-
-Protezione delle vittime della guerra
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 f.
+
+0.518.521
 
 recare la fotografia del titolare nonché la sua firma o l’impronta del suo pollice o ambedue;
 
@@ -4054,8 +4129,8 @@ titolare.
 Parte contraente e, per quanto possibile, dello stesso tipo per tutte le Parti in conflitto. Le Parti in conflitto possono ispirarsi al modello in una sola lingua della figura
 I. All’inizio delle ostilità, le Parti in conflitto si trasmetteranno un esemplare della
 carta d’identità da esse usata, se tale carta differisce dal modello della figura 1. La
-carta d’identità sarà compilata, se possibile, in due copie, di cui una destinata ad essere conservata dall’autorità che la rilascia, la quale dovrebbe esercitare un controllo
-delle carte rilasciate.
+carta d’identità sarà compilata, se possibile, in due copie, di cui una destinata ad
+essere conservata dall’autorità che la rilascia, la quale dovrebbe esercitare un controllo delle carte rilasciate.
 3. In nessun caso, il personale sanitario e religioso, civile e permanente, potrà essere
 privato della carta d’identità. In caso di perdita della carta, il titolare ha diritto ad
 ottenere un duplicato.
@@ -4076,13 +4151,15 @@ Tale certificato dovrà indicare il nome e la data di nascita del titolare (o, i
 titolare, nonché il suo numero di matricola se ne ha uno. Dovrà recare la firma o
 l’impronta del suo pollice, o ambedue.
 
-60
+61
+
+62
 
 Carte No ..............................
 Signature de l’autorité
 délivrant la carte
 
-Date d’expiration.................................................................................
+Date d’expiration .................................................................................
 
 Date d’émission ...........................
 
@@ -4102,9 +4179,13 @@ Date de naissance (ou âge) ....................................................
 
 Nom ....................................................................................................
 
-sanitaire
 PERMANENT
+sanitaire
 pour le personnel religieux civil TEMPORAIRE
+
+CARTE D’IDENTITÉ
+
+Cheveux ...............
 
 Timbre
 
@@ -4124,30 +4205,23 @@ Yeux ....................
 
 (espace prévu pour le nom du pays
 et de l’autorité délivrant cette carte)
-
-CARTE D’IDENTITÉ
+Taille ....................
 
 VERSO
 
-RECTO
-
-61
-
-Cheveux ...............
-
 Figura 1
+
+Protezione delle vittime della guerra
+
+RECTO
 
 Modello di carta d’identità (formato: 74 mm × 105 mm)
 
-Taille ....................
-
 0.518.521
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
 0.518.521
-
-Protezione delle vittime della guerra
 
 Capitolo II
 Il segno distintivo
@@ -4157,7 +4231,7 @@ Forma
 
 Il segno distintivo (rosso su fondo bianco) dovrà avere le dimensioni richieste dalle
 circostanze. Le Alte Parti contraenti possono ispirarsi per la forma della croce, della
-mezzaluna o leone e sole13 ai modelli della figura 2.
+mezzaluna o leone e sole12 ai modelli della figura 2.
 Segni distintivi in rosso su fondo bianco
 
 Art. 5
@@ -4171,8 +4245,10 @@ superficie piana o adeguato alla configurazione dei terreno in modo da essere vi
 anche dall’aria.
 2. Di notte o con visibilità ridotta, il segno distintivo potrà essere luminescente o
 illuminato.
-3. Il segno distintivo può essere fatto di materiale che lo renda riconoscibile mediante mezzi tecnici di rilevamento. La parte rossa dovrebbe essere dipinta su fondo
-nero onde agevolare l’identificazione segnatamente mediante strumenti a infrarossi.
+3. Il segno distintivo può essere fatto di materiale che lo renda riconoscibile
+mediante mezzi tecnici di rilevamento. La parte rossa dovrebbe essere dipinta su
+fondo nero onde agevolare l’identificazione segnatamente mediante strumenti a
+infrarossi.
 4. Il personale sanitario e religioso che svolge i propri compiti sul campo di battaglia sarà dotato, per quanto possibile, di copricapo e di abiti muniti dei segno distintivo.
 
 Capitolo III
@@ -4186,16 +4262,15 @@ dalle unità e mezzi di trasporto sanitari.
 2. Tali segnali, di esclusiva utilizzazione delle unità e mezzi di trasporto sanitari,
 non devono essere impiegati per altri scopi, fatti salvi i segnali luminosi (vedi par. 3
 dappresso).
-
-13
-
-62
+12
 
 Dal 1980 l’emblema del leone e del sole non è più utilizzato.
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+63
 
 0.518.521
+
+Protezione delle vittime della guerra
 
 3. In mancanza di accordi speciali fra le Parti nel conflitto, che riservino l’uso delle
 luci blu intermittenti all’identificazione dei veicoli, navi e imbarcazioni sanitari,
@@ -4218,9 +4293,13 @@ lunga distanza. Le Alte Parti contraenti e, in particolare, le Parti in conflitt
 4. Il colore blu raccomandato si ottiene qualora la colorazione si situa entro i limiti
 del diagramma cromatico della CIE definito dalle seguenti coordinate:
 limite dei verdi
+limite dei bianchi
+limite dei porpora
+
 y = 0,065 + 0,805 x
-limite dei bianchi y = 0,400 – x
-limite dei porpora x = 0, 133 + 0,600 y
+y = 0,400 – x
+x = 0,133 + 0,600 y.
+
 La frequenza raccomandata della luce intermittente blu è di 60 a 100 lampi al minuto.
 Art. 8
 
@@ -4233,6 +4312,8 @@ al paragrafo 1, è emesso in inglese a intervalli appropriati su una o più freq
 specificate nel Regolamento delle radiocomunicazioni e contiene i seguenti elementi
 concernenti i trasporti sanitari:
 a.
+
+64
 
 indicativo di chiamata o altri mezzi riconosciuti di identificazione;
 
@@ -4252,12 +4333,11 @@ e.
 
 durata del viaggio e orario di partenza e di arrivo previsti, secondo i casi;
 
-63
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
-0.518.521
 f.
 
-Protezione delle vittime della guerra
+0.518.521
 
 qualsiasi altra informazione quali l’altitudine di volo, le radio frequenze di
 ascolto, le lingue utilizzate, i modi e i codici dei sistemi di radar secondari di
@@ -4265,7 +4345,7 @@ sorveglianza.
 
 3. Per facilitare le comunicazioni indicate nei paragrafi 1 e 2, nonché le comunicazioni indicate negli articoli 22, 23 e 25–31 del Protocollo, le Alte Parti contraenti, le
 Parti in conflitto o una di queste ultime, agendo di comune accordo o separatamente,
-possono stabilire, conformemente alla Tavola di ripartizione delle bande di frequenza inclusa nel Regolamento delle radiocomunicazioni14, e pubblicare le frequenze nazionali da esse scelte per tali comunicazioni. Dette frequenze dovranno
+possono stabilire, conformemente alla Tavola di ripartizione delle bande di frequenza inclusa nel Regolamento delle radiocomunicazioni13, e pubblicare le frequenze nazionali da esse scelte per tali comunicazioni. Dette frequenze dovranno
 essere notificate all’Unione internazionale delle telecomunicazioni, conformemente
 alla procedura approvata da una Conferenza amministrativa mondiale delle radiocomunicazioni.
 Art. 9
@@ -4273,38 +4353,40 @@ Art. 9
 Identificazione mediante mezzi elettronici
 
 1. Il sistema di radar secondario di sorveglianza (SSR), quale è specificato
-nell’Allegato 10 della Convenzione di Chicago del 7 dicembre 194415 sull’aviazione
+nell’Allegato 10 della Convenzione di Chicago del 7 dicembre 194414 sull’aviazione
 civile internazionale e relativi aggiornamenti periodici, potrà essere utilizzato per
 identificare e seguire il movimento di un aeromobile sanitario. Il modo e il codice
 SSR da riservare all’uso esclusivo degli aeromobili sanitari devono essere stabiliti
-dalle Alte Parti contraenti, dalle Parti in conflitto o da una Parte in conflitto, di comune accordo o separatamente, conformemente a procedure che siano raccomandate
-dall’Organizzazione dell’Aviazione civile internazionale.
+dalle Alte Parti contraenti, dalle Parti in conflitto o da una Parte in conflitto, di
+comune accordo o separatamente, conformemente a procedure che siano raccomandate dall’Organizzazione dell’Aviazione civile internazionale.
 2. I mezzi di trasporto sanitari protetti possono utilizzare, ai fini dell’identificazione
 e localizzazione, le trasmittenti radar aeronautiche normalizzate e/o trasmittenti SAR
 (search and rescue) marittime.
-I trasporti sanitari protetti dovrebbero poter essere identificati dalle altre navi o aeromobili dotati di un sistema radar di sorveglianza (SSR) grazie al codice emesso da
-una ricetrasmittente radar, ad esempio con metodo 3/A istallato a bordo dei detti trasporti sanitari.
+I trasporti sanitari protetti dovrebbero poter essere identificati dalle altre navi o
+aeromobili dotati di un sistema radar di sorveglianza (SSR) grazie al codice emesso
+da una ricetrasmittente radar, ad esempio con metodo 3/A istallato a bordo dei detti
+trasporti sanitari.
 Il codice emesso dalla trasmittente radar dei trasporto sanitario dovrebbe essere concesso dalle autorità competenti e notificato alle Parti in conflitto.
 3. I trasporti sanitari possono essere identificati dai sottomarini grazie all’emissione
 di appositi segnali acustici sottomarini.
 Il segnale acustico sottomarino deve essere costituito dall’indicativo di chiamata
 della nave (o da qualsiasi altro mezzo di identificazione riconosciuto dai trasporti
 sanitari) preceduto dal gruppo YYY emesso in codice morse su una apposita frequenza acustica, ad esempio 5kHz.
-Le Parti in conflitto che volessero utilizzare il segnale acustico sottomarino di identificazione qui innanzi lo comunicheranno appena possibile alle Parti interessate e
 
+13
 14
-15
-
-64
 
 RS 0.784.16. Vedi anche la Costituzione e la Conv. dell’Unione internazionale
 delle telecomunicazioni, del 22 dic. 1992 (RS 0.784.01/.02).
 RS 0.748.0
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
+65
 
 0.518.521
 
+Protezione delle vittime della guerra
+
+Le Parti in conflitto che volessero utilizzare il segnale acustico sottomarino di identificazione qui innanzi lo comunicheranno appena possibile alle Parti interessate e
 confermeranno la frequenza utilizzata notificando l’impiego delle loro navi ospedale.
 4. Le Parti in conflitto potranno, mediante accordo speciale adottare per l’uso fra di
 loro, un sistema elettronico analogo per l’identificazione dei veicoli sanitari e delle
@@ -4316,8 +4398,9 @@ Art. 10
 
 Radiocomunicazioni
 
-1. Il segnale d’urgenza e il segnale distintivo previsti dall’articolo 8 potranno precedere le apposite radiocomunicazioni delle unità sanitarie e dei mezzi di trasporto sanitario per l’applicazione delle procedure messe in opera conformemente agli articoli
-22, 23 e 25-31 del Protocollo.
+1. Il segnale d’urgenza e il segnale distintivo previsti dall’articolo 8 potranno precedere le apposite radiocomunicazioni delle unità sanitarie e dei mezzi di trasporto
+sanitario per l’applicazione delle procedure messe in opera conformemente agli
+articoli 22, 23 e 25-31 del Protocollo.
 2. I trasporti sanitari, a cui si riferiscono gli articoli 40 (Sezione II, n. 3209) e N 40
 (Sezione III, n. 3214) del Regolamento delle radiocomunicazioni dell’UIT, possono
 utilizzare per le loro comunicazioni anche i sistemi via satellite conformemente alle
@@ -4335,7 +4418,7 @@ Art. 12
 Altri mezzi di comunicazione
 
 Quando non sia possibile una radiocomunicazione bilaterale, potranno essere impiegati i segnali previsti nel Codice internazionale adottato dall’Organizzazione marittima. internazionale, o nel corrispondente Allegato della Convenzione di Chicago
-del 7 dicembre 194416 sull’Aviazione civile internazionale, e relativi aggiornamenti
+del 7 dicembre 194415 sull’Aviazione civile internazionale, e relativi aggiornamenti
 periodici.
 Art. 13
 
@@ -4344,22 +4427,23 @@ Piani di volo
 Gli accordi e notifiche relativi ai piani di volo indicati nell’articolo 29 del Protocollo
 saranno, per quanto possibile, formulati conformemente alle procedure stabilite
 dall’Organizzazione dell’Aviazione civile internazionale.
+15
 
-16
+66
 
 RS 0.748.0
 
-65
+Protezione delle vittime dei conflitti armati internazionali. Prot. I
 
-0.518.521
 Articolo 14
 
-Protezione delle vittime della guerra
+0.518.521
 
 Segnali e procedure per l’intercettazione degli aeromobili sanitari
 
-Se un aeromobile intercettatore viene impiegato per identificare un aeromobile sanitario in volo o per intimargli l’atterraggio in applicazione degli articoli 30 e 31 del
-Protocollo, dovrebbero essere utilizzati dall’aeromobile intercettore e dall’aeromobile sanitario le procedure normalizzate di intercettazione visiva e radio, prescritte nell’Allegato 2 della Convenzione di Chicago del 7 dicembre 194417
+Se un aeromobile intercettatore viene impiegato per identificare un aeromobile
+sanitario in volo o per intimargli l’atterraggio in applicazione degli articoli 30 e 31
+del Protocollo, dovrebbero essere utilizzati dall’aeromobile intercettore e dall’aeromobile sanitario le procedure normalizzate di intercettazione visiva e radio, prescritte nell’Allegato 2 della Convenzione di Chicago del 7 dicembre 194416
 sull’Aviazione civile internazionale, e relativi aggiornamenti periodici.
 
 Capitolo V
@@ -4375,11 +4459,13 @@ presente Regolamento.
 modello rappresentato nella figura 3.
 3. Se il personale della protezione civile è autorizzato a portare armi leggere individuali, la carta d’identità dovrebbe indicarlo.
 
-17
-
-66
+16
 
 RS 0.748.0
+
+67
+
+68
 
 Carte No ..............................
 Signature de l’autorité
@@ -4407,6 +4493,10 @@ Nom ............................................................................
 
 du personnel de la protection civile
 
+CARTE D’IDENTITÉ
+
+Cheveux ...............
+
 Timbre
 
 Signature ou empreinte
@@ -4425,32 +4515,25 @@ Yeux ....................
 
 (espace prévu pour le nom du pays
 et de l’autorité délivrant cette carte)
-
-CARTE D’IDENTITÉ
+Taille ....................
 
 VERSO
 
-RECTO
-
-67
-
-Cheveux ...............
-
 Figura 3
+
+Protezione delle vittime della guerra
+
+RECTO
 
 Modello di carta d’identità (formato: 74 mm × 105 mm)
 
-Taille ....................
-
 0.518.521
 
-Protezione delle vittime dei conflitti armati internazionali – Prot. I
-
-0.518.521
+Prottezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Art. 16
 
-Prottezione delle vittime della guerrra
+0.518.521
 
 Segno distintivo internazionale
 
@@ -4478,7 +4561,8 @@ che nessuno dei vertici del triangolo tocchi il bordo del fondo arancio.
 segno sarà, per quanto possibile, apposto su delle bandiere o su una superficie piana
 in modo da essere visibile da tutte le direzioni e dalla maggiore distanza possibile.
 Con riserva delle istruzioni dell’autorità competente, il personale della protezione
-civile sarà dotato, per quanto possibile, di copricapo e di abiti muniti del segno distintivo internazionale. Di notte e con visibilità ridotta, il segno potrà essere luminiscente o illuminato; potrà anche essere fatto di materiale che lo renda riconoscibile
+civile sarà dotato, per quanto possibile, di copricapo e di abiti muniti del segno
+distintivo internazionale. Di notte e con visibilità ridotta, il segno potrà essere luminiscente o illuminato; potrà anche essere fatto di materiale che lo renda riconoscibile
 mediante mezzi tecnici di rilevamento.
 
 Capitolo VI
@@ -4495,11 +4579,11 @@ asse e a distanza fra di loro pari al raggio, conformemente alla figura 5 che se
 su una grande superficie, essere ripetuto nel numero di volte richiesto dalle circostanze. Per quanto possibile, esso sarà apposto su bandiere o superfici piane in modo
 da essere visibile da tutte le possibili direzioni e dalla maggiore distanza possibile.
 
-68
-
-Prottezione delle vittime dei conflitti armati internazionali – Prot. I
+69
 
 0.518.521
+
+Prottezione delle vittime della guerrra
 
 3. Su una bandiera, la distanza fra i limiti esterni del segno e i lati adiacenti della
 bandiera sarà eguale al raggio dei cerchi. La bandiera sarà rettangolare e il fondo
@@ -4510,13 +4594,13 @@ potrà anche essere fatto di materiale che lo renda riconoscibile mediante mezzi
 Segno internazionale speciale per le opere e le installazioni
 che racchiudono forze pericolose
 
-Figura 5
+70
 
-69
+Figura 5
 
 0.518.521
 
-Prottezione delle vittime della guerrra
+Prottezione delle vittime dei conflitti armati internazionali. Prot. I
 
 Annesso II
 
@@ -4548,11 +4632,11 @@ du porteur
 
 Lieu .............................
 
-Poids .............. Cheveux ............................
+Poids ............. Cheveux .............................
 
 Date .............................
 
-Groupe sanguin ........... Facteur Rh ..........
+Groupe sanguin ........... Facteur Rh ...........
 
 (Timbre de l’autorité
 délivrant la carte)
@@ -4574,13 +4658,19 @@ Signes particuliers .......................................
 
 Lieu et date de naissance .............................
 
-.....................................................................
+......................................................................
 
 ......................................................................
-Correspondant de ........................................
+Correspondant de .........................................
 ......................................................................
 Catégorie professionelle ..............................
 ......................................................................
-Durée de validité .........................................
+Durée de validité ..........................................
 
-70
+71
+
+0.518.521
+
+72
+
+Prottezione delle vittime della guerrra
