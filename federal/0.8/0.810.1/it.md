@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Costituzione dell'Organizzazione mondiale della sanità del 22 luglio 1946"
 lang: "it"
-version: "2005-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20050915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20050915-it-pdf-a.pdf"
+version: "2009-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20090625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20090625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 dicembre 19462
 Strumenti di ratificazione depositati dalla Svizzera il 29 marzo 1947
 Entrata in vigore il 7 aprile 1948
 
-(Stato 7 marzo 2006)
+(Stato 25 giugno 2009)
 
 Gli Stati partecipanti alla presente costituzione dichiarano, conformemente alla Carta
 delle Nazioni Unite3, che alla base della felicità dei popoli, delle loro relazioni
@@ -48,7 +48,6 @@ I governi sono responsabili della sanità dei loro popoli; essi possono fare fro
 questa responsabilità, unicamente prendendo le misure sanitarie e sociali adeguate.
 Riconoscendo questi principi, ed allo scopo di cooperare tra di loro e con tutti per
 migliorare e proteggere la sanità di tutti i popoli, le Alte Parti contraenti accettano la
-
 RU 1948 976
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -126,13 +125,13 @@ sanitarie, il miglior impiego degli intervalli di risposo, il miglioramento dell
 condizioni economiche e di lavoro, come pure di tutti gli altri fattori
 dell’igiene dell’ambiente;
 
-j)
-
-Favorisce la cooperazione tra i gruppi scientifici e professionali che contribuiscono al progresso sanitario;
-
 Costituzione
 
 0.810.1
+
+j)
+
+Favorisce la cooperazione tra i gruppi scientifici e professionali che contribuiscono al progresso sanitario;
 
 k)
 
@@ -893,7 +892,7 @@ rappresentato alla Conferenza.
 
 Organizzazione mondiale della sanità
 
-Campo d'applicazione il 13 dicembre 2005
+Campo d'applicazione il 25 giugno 200911
 Stati partecipanti
 
 Ratifica
@@ -933,15 +932,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
 Cipro
 Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
 
 19 aprile
 26 maggio
@@ -976,15 +972,14 @@ Corea (Nord)
 6 maggio
 29 agosto
 5 gennaio
+22 gennaio
 1° gennaio
 15 ottobre
 22 luglio
 16 gennaio
 14 maggio
-9 dicembre
-26 ottobre
-24 febbraio
-19 maggio
+
+11
 
 20
 
@@ -1023,15 +1018,12 @@ Entrata in vigore
 1960
 1946
 1976
+1993
 1961
 1948
 1946 F
 1961
 1959
-1975
-1960
-1961
-1973
 
 19 aprile
 7 aprile
@@ -1066,15 +1058,15 @@ Entrata in vigore
 6 maggio
 7 aprile
 5 gennaio
+22 gennaio
 1° gennaio
 15 ottobre
 7 aprile
 16 gennaio
 14 maggio
-9 dicembre
-26 ottobre
-24 febbraio
-19 maggio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1948
 1948
@@ -1109,15 +1101,12 @@ Entrata in vigore
 1960
 1948
 1976
+1993
 1961
 1948
 1948
 1961
 1959
-1975
-1960
-1961
-1973
 
 0.810.1
 
@@ -1129,6 +1118,10 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -1136,6 +1129,7 @@ Croazia
 Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1168,12 +1162,11 @@ Honduras
 India
 Indonesia
 Iran
-Iraq
-Irlanda
-Islanda
-Isole Cook
-Isole Marshall
 
+9 dicembre
+26 ottobre
+24 febbraio
+19 maggio
 17 agosto
 17 marzo
 28 ottobre
@@ -1181,6 +1174,7 @@ Isole Marshall
 9 maggio
 19 aprile
 13 agosto
+21 giugno
 1° marzo
 16 dicembre
 22 giugno
@@ -1213,14 +1207,13 @@ Isole Marshall
 12 gennaio
 23 maggio
 23 novembre
-23 settembre
-20 ottobre
-17 giugno
-9 maggio
-5 giugno
 
 Entrata in vigore
 
+1975
+1960
+1961
+1973
 1949
 1949
 1960
@@ -1228,6 +1221,7 @@ Entrata in vigore
 1950
 1948
 1981
+1948
 1949
 1947
 1948
@@ -1260,12 +1254,11 @@ Entrata in vigore
 1948
 1950
 1946
-1947
-1947
-1948
-1984
-1991
 
+9 dicembre
+26 ottobre
+24 febbraio
+19 maggio
 17 agosto
 17 marzo
 28 ottobre
@@ -1273,6 +1266,7 @@ Entrata in vigore
 9 maggio
 19 aprile
 13 agosto
+21 giugno
 1° marzo
 16 dicembre
 22 giugno
@@ -1305,12 +1299,11 @@ Entrata in vigore
 7 aprile
 23 maggio
 7 aprile
-7 aprile
-7 aprile
-17 giugno
-9 maggio
-5 giugno
 
+1975
+1960
+1961
+1973
 1949
 1949
 1960
@@ -1318,6 +1311,7 @@ Entrata in vigore
 1950
 1948
 1981
+1948
 1949
 1947
 1948
@@ -1350,11 +1344,6 @@ Entrata in vigore
 1948
 1950
 1948
-1948
-1948
-1948
-1984
-1991
 21
 
 0.810.1
@@ -1367,6 +1356,11 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Iraq
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
 Israele
 Italia
 Kazakstan
@@ -1397,6 +1391,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1405,13 +1400,12 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Niue
-Norvegia
-Nuova Zelanda
-Oman
-Paesi Bassi
-Pakistan
 
+23 settembre
+20 ottobre
+17 giugno
+9 maggio
+5 giugno
 21 giugno
 11 aprile
 19 agosto
@@ -1442,6 +1436,7 @@ Pakistan
 4 maggio
 8 luglio
 18 aprile
+29 agosto
 11 settembre
 1° luglio
 23 aprile
@@ -1450,17 +1445,16 @@ Pakistan
 24 aprile
 5 ottobre
 25 novembre
-5 maggio
-18 agosto
-10 dicembre
-28 maggio
-25 aprile
-23 giugno
 
 22
 
 Entrata in vigore
 
+1947
+1947
+1948
+1984
+1991
 1949
 1947
 1992
@@ -1491,6 +1485,7 @@ Entrata in vigore
 1992
 1948
 1962
+2006
 1975
 1948
 1990
@@ -1499,13 +1494,12 @@ Entrata in vigore
 1950
 1960
 1960
-1994
-1947
-1946
-1971
-1947
-1948
 
+7 aprile
+7 aprile
+17 giugno
+9 maggio
+5 giugno
 21 giugno
 7 aprile
 19 agosto
@@ -1536,6 +1530,7 @@ Entrata in vigore
 4 maggio
 8 luglio
 18 aprile
+29 agosto
 11 settembre
 1° luglio
 23 aprile
@@ -1544,13 +1539,12 @@ Entrata in vigore
 24 aprile
 5 ottobre
 25 novembre
-5 maggio
-7 aprile
-7 aprile
-28 maggio
-7 aprile
-23 giugno
 
+1948
+1948
+1948
+1984
+1991
 1949
 1948
 1992
@@ -1581,6 +1575,7 @@ Entrata in vigore
 1992
 1948
 1962
+2006
 1975
 1948
 1990
@@ -1589,12 +1584,6 @@ Entrata in vigore
 1950
 1960
 1960
-1994
-1948
-1948
-1971
-1948
-1948
 
 0.810.1
 
@@ -1606,6 +1595,12 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Niue
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi
+Pakistan
 Palau
 Panama
 Papua Nuova Guinea
@@ -1616,8 +1611,6 @@ Portogallo
 Qatar
 Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -1630,7 +1623,7 @@ San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1646,11 +1639,13 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Timor-Leste
 
+5 maggio
+18 agosto
+10 dicembre
+28 maggio
+25 aprile
+23 giugno
 9 marzo
 20 febbraio
 29 aprile
@@ -1661,8 +1656,6 @@ Timor-Leste
 11 maggio
 22 luglio
 20 settembre
-22 gennaio
-21 giugno
 8 giugno
 7 novembre
 24 marzo
@@ -1691,13 +1684,15 @@ Timor-Leste
 28 agosto
 26 marzo
 16 aprile
-4 maggio
-26 aprile
-26 settembre
-27 settembre
 
 Entrata in vigore
 
+1994
+1947
+1946
+1971
+1947
+1948
 1995
 1951
 1976
@@ -1708,8 +1703,6 @@ Entrata in vigore
 1972
 1946 F
 1960
-1993
-1948
 1948
 1962
 1948
@@ -1738,11 +1731,13 @@ Entrata in vigore
 1947
 1947
 1973
-1992
-1964
-1947
-2002
 
+5 maggio
+7 aprile
+7 aprile
+28 maggio
+7 aprile
+23 giugno
 9 marzo
 20 febbraio
 29 aprile
@@ -1753,8 +1748,6 @@ Entrata in vigore
 11 maggio
 7 aprile
 20 settembre
-22 gennaio
-21 giugno
 8 giugno
 7 novembre
 7 aprile
@@ -1783,11 +1776,13 @@ Entrata in vigore
 7 aprile
 7 aprile
 16 aprile
-4 maggio
-26 aprile
-7 aprile
-27 settembre
 
+1994
+1948
+1948
+1971
+1948
+1948
 1995
 1951
 1976
@@ -1798,8 +1793,6 @@ Entrata in vigore
 1972
 1948
 1960
-1993
-1948
 1948
 1962
 1948
@@ -1828,10 +1821,6 @@ Entrata in vigore
 1948
 1948
 1973
-1992
-1964
-1948
-2002
 23
 
 0.810.1
@@ -1844,6 +1833,10 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Tagikistan
+Tanzania
+Thailandia
+Timor-Leste
 Togo
 Tonga
 Trinidad e Tobago
@@ -1863,6 +1856,10 @@ Yemen
 Zambia
 Zimbabwe
 
+4 maggio
+26 aprile
+26 settembre
+27 settembre
 13 maggio
 14 agosto
 3 gennaio
@@ -1878,7 +1875,7 @@ Zimbabwe
 7 marzo
 7 luglio
 22 ottobre
-6 maggio
+20 novembre
 2 febbraio
 16 maggio
 
@@ -1886,6 +1883,10 @@ Zimbabwe
 
 Entrata in vigore
 
+1992
+1964
+1947
+2002
 1960
 1975
 1963
@@ -1901,10 +1902,14 @@ Entrata in vigore
 1983
 1948
 1975
-1968
+1953 F
 1965 F
 1980
 
+4 maggio
+26 aprile
+7 aprile
+27 settembre
 13 maggio
 14 agosto
 3 gennaio
@@ -1920,10 +1925,14 @@ Entrata in vigore
 7 marzo
 7 luglio
 22 ottobre
-6 maggio
+20 novembre
 2 febbraio
 16 maggio
 
+1992
+1964
+1948
+2002
 1960
 1975
 1963
@@ -1939,6 +1948,6 @@ Entrata in vigore
 1983
 1948
 1975
-1968
+1953
 1965
 1980
