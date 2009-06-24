@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178746/fr"
+version: "2009-06-25"
+source: "https://www.lexfind.ch/tolv/178747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -173,9 +173,9 @@ c) dispose du personnel qualifié nécessaire;
 d) dispose des locaux et équipements nécessaires à l'exercice de son activité;
 e) est installé conformément aux règles en vigueur et aux exigences de la bonne pratique professionnelle.
 2 L'autorisation d'exploiter est délivrée à tout laboratoire effectuant d'autres analyses en plus des analyses des soins de base ou effectuant des analyses à la demande d'un tiers.
-3 L'autorisationdoit mentionner le champ d'activités du laboratoire, à savoir, notamment chimie clinique, immunologie clinique, microbiologie médicale, sérologie infectieuse,
+3 L'autorisation doit mentionner le champ d'activités du laboratoire, à savoir, notamment, chimie clinique, immunologie clinique, microbiologie médicale, sérologie infectieuse,
 
-hématologie, pathologie, cytologie.
+hématologie, pathologie, cytologie, ainsi que les éventuels centres de prélèvements rattachés au laboratoire.(5)
 4 Les laboratoires effectuant des analyses microbiologiques ou sérologiques, en vue de diagnostiquer les maladies transmissibles, au sens de l'article 5, alinéa 1, de la loi fédérale sur
 les épidémies, du 18 décembre 1970, doivent posséder en plus une attestation de reconnaissance délivrée par l'office fédéral de la santé publique.
 5 Les autorisations relatives aux analyses de sérologie transfusionnelle et de génétique médicale sont délivrées par l'autorité fédérale compétente.
@@ -185,7 +185,15 @@ a) du nom et des diplômes du futur chef de laboratoire;
 b) de la liste des postes et fonctions prévus;
 c) des domaines d'analyses envisagés au sens de l'article 25, alinéa 3;
 d) du nom et des diplômes des personnes désignées comme responsables des analyses mentionnées, avec leur accord écrit;
-e) du nom de la personne responsable de la qualité.
+e) du nom de la personne responsable de la qualité;
+f) le cas échéant, des adresses des centres de prélèvements. (5)
+Art. 26A(5) Autorisation limitée à l'exploitation d'un centre de prélèvements
+1 L'autorisation d'exploiter un centre de prélèvements peut être délivrée à un laboratoire autorisé dans un autre canton.
+2 Le centre doit être placé sous la responsabilité d'une personne au bénéfice du diplôme fédéral de médecin ou d'un titre de spécialiste délivré par la Foederatio Analyticorum
+Medicinalium Helveticorum (FAMH).
+3 En plus des documents requis à l'article 2, la demande d'exploiter doit être accompagnée :
+a) d'une copie conforme et actuelle de l'autorisation cantonale d'exploiter un laboratoire d'analyses médicales;
+b) du nom et des titres de la personne assumant la responsabilité du centre de prélèvements.
 
 Section 2 Personnel
 Art. 27 Chef de laboratoire
@@ -193,8 +201,9 @@ Art. 27 Chef de laboratoire
 a) du diplôme fédéral de médecin ou de pharmacien, ou ayant une formation universitaire au sens de l'article 42 de l’ordonnance fédérale sur les prestations de l’assurance des
 soins, du 29 septembre 1995, ou d'un diplôme universitaire jugé équivalent en vertu du droit fédéral;
 b) et d'un titre de spécialiste délivré par la Foederatio Analyticorum Medicinalium Helveticorum (FAMH) ou la Foederatio Medicorum Helveticorum (FMH).
-2 Le chef de laboratoire doit de plus être au bénéfice de deux ans de pratique en qualité de responsable d'analyses.
-3 Un chef de laboratoire ne peut être responsable que d'un seul laboratoire.
+2 Le chef de laboratoire doit de plus être au bénéfice de 2 ans de pratique en qualité de responsable d'analyses.
+3 Un chef de laboratoire peut être responsable de plusieurs laboratoires, mais au maximum de trois. Dans ce cas, il doit tenir un registre de son temps de présence hebdomadaire et de
+son activité dans chaque laboratoire. En son absence, sa suppléance doit être assurée par un responsable d'analyses dans chaque laboratoire.(5)
 4 Un laboratoire peut comporter plusieurs chefs de laboratoire, si les divers types d'analyses qu'il effectue l'exigent.
 Art. 28 Responsabilité du chef de laboratoire
 1 Le chef de laboratoire s'assure que toutes les dispositions légales en vigueur sont respectées par le laboratoire. Il est notamment responsable du choix des collaborateurs, des
@@ -203,7 +212,8 @@ et le patient des analyses confiées en sous-traitance.
 2 Le chef de laboratoire ou, sur délégation, le responsable d'analyses s'assure du respect du secret professionnel par tout le personnel du laboratoire.
 Art. 29 Responsable d'analyses
 1 La fonction de responsable d'analyses est réservée aux personnes qui sont titulaires des titres mentionnés à l'article 27.
-2 Un responsable d'analyse ne peut exercer que dans un seul lieu d'activités.
+2 Un responsable d'analyses peut exercer son activité dans plusieurs laboratoires, mais au maximum trois. Dans ce cas, il doit tenir un registre de son temps de présence
+hebdomadaire dans chaque laboratoire.(5)
 Art. 30 Compétences du chef de laboratoire et du responsable d'analyses
 1 Le chef de laboratoire et le responsable d'analyses ont le droit d'effectuer les analyses médicales prescrites conformément aux règles en vigueur et dans les limites des compétences
 attestées par leur formation.
@@ -227,6 +237,10 @@ Art. 34 Demande d'analyses
 communiqués par le laboratoire qu'au prescripteur, au patient ou à un autre médecin désigné par ceux-ci.
 2 Ne sont pas soumis aux dispositions de l'alinéa 1, les tests entrant dans le cadre d'enquêtes de portée générale et d'actions de prévention ou de dépistage agréées et autorisées par
 le département.
+Art. 34A(5) Prélèvement de sang
+1 Tout prélèvement de sang doit être effectué par un professionnel de la santé formé pour cette activité et inscrit dans le registre de sa profession.
+2 Les techniciens en analyses biomédicales diplômés ES (école supérieure) dûment annoncés auprès du pharmacien cantonal peuvent effectuer le prélèvement cité à l'alinéa 1, au sein
+du laboratoire et sous la responsabilité du chef de laboratoire.
 Art. 35 Dossiers
 1 Les demandes d'analyses doivent être conservées au moins un an, cinq ans pour l'immunohématologie et dix ans pour la cyto/histopathologie.
 2 Les rapports relatifs aux analyses effectuées doivent être conservés au moins deux ans et dix ans lorsque les directives de la Croix-Rouge suisse s'appliquent.
@@ -243,6 +257,7 @@ Art. 37 Inspections périodiques
 Le pharmacien cantonal procède à des inspections périodiques des laboratoires, au sens de l'article 9. Il peut requérir les modifications qu'il juge indispensables pour la poursuite de
 l'exploitation en fonction de l'évolution des normes scientifiques admises et des besoins de l'assurance de qualité.
 Art. 38 Contrôles et essais collectifs
+
 Si des faits venus à sa connaissance le justifient, le pharmacien cantonal peut proposer l'organisation d'essais collectifs pour contrôler la qualification technique des laboratoires et la
 qualité des analyses pratiquées.
 
@@ -258,7 +273,6 @@ Art. 40 Autorisation d’exploiter un service ou une entreprise d’ambulance
 L’autorisation d’exploiter un service public ou une entreprise privée d’ambulances prévue à l’article 3 est délivrée à tout service ou entreprise qui :
 a) a nommé un médecin responsable compétent;
 b) dispose du personnel nécessaire à l’exercice de son activité, ayant reçu une formation professionnelle adéquate;
-
 c) dispose au moins d’un véhicule fonctionnel et autorisé à intervenir en tant que tel;
 d) dispose des locaux et équipements nécessaires à l’exercice de son activité, notamment les moyens de transmission adéquats avec les organismes responsables et les autres
 ambulances. La direction générale de la santé définit régulièrement ces derniers de concert avec les services ou entreprises d’ambulances concernés;
@@ -273,7 +287,7 @@ b) les personnes exerçant dans l'établissement l'une des professions visées �
 de leur profession, conformément à l'article 79 de la loi;
 c) les locaux et installations ainsi que l'aménagement et l'équipement des ambulances sont conformes aux règles en vigueur.
 3 Le médecin responsable signale immédiatement au médecin cantonal toute infraction à la loi survenue dans l'institution.
-4 Tous les deux ans, le médecin responsable remet à la direction générale de la santé une attestation stipulant que les ambulanciers et les techniciens ambulanciers de l’entreprise ont
+4 Tous les 2 ans, le médecin responsable remet à la direction générale de la santé une attestation stipulant que les ambulanciers et les techniciens ambulanciers de l’entreprise ont
 suivi la formation continue répondant aux critères établis par la direction générale de la santé, durant la période bisannuelle écoulée.
 Art. 42 Types d’interventions
 Les interventions sont de 2 types :
@@ -329,6 +343,7 @@ Chapitre VI Institutions de lutte contre les dépendances
 Art. 49 Autorisation
 L'autorisation d'exploiter est délivrée à toute organisation de lutte contre les dépendances dont les prestations sont prises en charge par la loi fédérale sur l’assurance-maladie, du 18
 mars 1994.
+
 Art. 50 Conditions
 Une institution spécialisée dans la lutte contre les dépendances peut être autorisée :
 a) si elle est dirigée par un professionnel de la santé inscrit au registre de sa profession et qui dispose d'une formation spécifique dans ce domaine;
@@ -343,7 +358,6 @@ a) si elle est dirigée par un professionnel de la santé inscrit au registre de
 b) s’il est démontré dans la requête que l’institution projetée diffère dans ses structures et ses activités d’un cabinet.
 
 Chapitre VIII Autres institutions spécialisées
-
 Art. 53 Autorisation
 L'autorisation d'exploiter est délivrée à toute institution prodiguant des soins dans une seule spécialité, tels que des établissements, organisations ou instituts de chiropratique,
 d’ergothérapie, de logopédie, de médecine dentaire, de physiothérapie.
@@ -390,13 +404,12 @@ Art. 60 Locaux et équipements
 2 Les locaux doivent être bien éclairés, ventilés et rigoureusement propres.
 3 Les pharmacies nouvellement créées comprennent au minimum (les locaux mentionnés aux lettres a, b et c ayant entre eux une communication directe) :
 a) le local de vente, d'une superficie d'au moins 30 m 2 ;
-b) un laboratoire équipé, d'une superficie d'au moins 15 m 2 , permettant de fabriquer des médicaments conformément aux règles de bonnes pratiques de fabrication en vigueur,
-comprenant notamment une hotte d'aération pour l'évacuation des gaz et des vapeurs, ainsi qu'un lavabo;
+b) un laboratoire équipé, d'une superficie d'au moins 15 m 2 , permettant de fabriquer des médicaments conformément aux règles de bonnes pratiques de fabrication en vigueur et
+comprenant un lavabo; (5)
 c) un local pour le stockage des médicaments, d'une superficie d'au moins 25 m 2 ;
 d) un local pour l'entreposage des marchandises et du matériel d'au moins 20 m 2 ;
-e) un local ou une armoire anti-feu, rendant possible l'application stricte des prescriptions concernant les substances explosives ou facilement inflammables;
-f) une zone réservée au travail administratif;
-g) des vestiaires, des sanitaires, un deuxième lavabo.
+e) une zone réservée au travail administratif; (5)
+f) des vestiaires, des sanitaires, un deuxième lavabo. (5)
 4 Les pharmacies qui entendent procéder à des analyses médicales doivent en outre disposer d'un local pour le prélèvement et d'un local pour les analyses, qui sont munis des
 installations appropriées.
 5 Le pharmacien cantonal fixe par directive le matériel minimum à acquérir pour l'exploitation du laboratoire.
@@ -412,6 +425,7 @@ remise des médicaments.
 Section 4 Exploitation
 Art. 63 Service de garde
 1 L'Association des pharmacies du canton de Genève établit un plan de garde annuel et en adresse copie au pharmacien cantonal avant le début de l'année.
+
 2 Si tout pharmacien est tenu d'assurer le service de garde, seules les pharmacies faciles d'accès sont inclues dans le plan de garde.
 Art. 64 Examen et validation des ordonnances
 1 Seules des ordonnances originales peuvent être honorées.
@@ -428,7 +442,6 @@ médicament de liste A, au sens de la classification en vigueur, ne peut donner 
 informer le prescripteur.
 6 Le pharmacien signale au pharmacien cantonal toute ordonnance suspecte.
 7 L'ordonnance doit être visée par la personne qui l'a validée.
-
 Art. 65 Registre d’ordonnances
 1 La pharmacie tient un registre d’ordonnances dans lequel sont notamment inscrites les formules magistrales ainsi que les délivrances de stupéfiants non soustraits partiellement au
 contrôle, au sens de l’ordonnance fédérale sur les stupéfiants et les substances psychotropes, du 29 mai 1996. Ce registre est conservé pendant 10 ans au moins.
@@ -457,10 +470,8 @@ garantir, si nécessaire, un espace de confidentialité.
 Art. 69 Dossier du patient
 Le pharmacien responsable doit tenir, pour chaque patient, un dossier contenant au minimum les informations relatives à la remise de produits thérapeutiques sur ordonnance. Celui-ci
 doit contenir notamment le nom du prescripteur, le nom et la posologie des produits thérapeutiques remis ou les résultats des analyses médicales effectuées.
-Art. 70 Contenants
-Tous les contenants dans lesquels des substances ou des préparations sont remises au public doivent être conformes aux règles en vigueur. Ils portent en outre les indications
-suivantes : le nom et l’adresse de la pharmacie, le nom du pharmacien responsable, la nature ou le mode d’emploi du médicament ainsi que la date de conditionnement ou de
-fabrication et, si possible, une durée de validité.
+Art. 70(5) Contenants et étiquetage
+Tous les contenants dans lesquels des substances ou des préparations sont remises au public, ainsi que leur étiquetage, doivent être conformes aux dispositions de la pharmacopée.
 Art. 71 Stockage des produits thérapeutiques
 1 Les produits thérapeutiques sont stockés de façon à éviter toute méprise et à garantir leur qualité. Ils doivent être stockés séparément de toute autre marchandise.
 2 Le pharmacien responsable doit s’assurer de l’état de conservation des produits thérapeutiques qu’il vend ou qu’il utilise. A ce titre, il élimine tout produit périmé.
@@ -476,9 +487,9 @@ Le mot « pharmacie » ou toute appellation similaire, ainsi que la traduction d
 Art. 76 Enseignes et autres supports
 1 Toute pharmacie doit être signalée par une enseigne lumineuse du type « croix verte », visible de la voie publique.
 2 Le mot « pharmacie » doit figurer comme enseigne et précéder toute appellation similaire en français ou dans une autre langue.
-3 Conformément à l’article 17, le nom du pharmacien responsable, suivi de la mention « pharmacien responsable » écrite en toutes lettres, doit être inscrit lisiblement sur la porte
+3 Conformément à l'article 16, le nom du pharmacien responsable, suivi de la mention « pharmacien responsable » écrite en toutes lettres, doit être inscrit lisiblement sur la porte
 d’entrée et la devanture de la pharmacie, ainsi que sur les autres supports cités dans ce même article. Si le propriétaire d'une pharmacie n'est pas le pharmacien responsable, son nom
-ne peut être mentionné qu'avec l'indication de « propriétaire ».
+ne peut être mentionné qu'avec l'indication de « propriétaire ».(5)
 Art. 77 Conditions spécifiques à l’exécution des analyses médicales
 1 Une autorisation de procéder aux analyses médicales limitée aux analyses des soins de base peut être accordée, contre émolument, à une pharmacie requérante qui :
 a) dispose des locaux et des installations prévus à l’article 60, alinéa 4;
@@ -496,6 +507,7 @@ Art. 79 Définition
 dispensation pour la durée du traitement.
 2 Une pharmacie d’hospitalisation à domicile ne peut pas être simultanément une pharmacie ouverte au public.
 3 Les dispositions relatives aux pharmacies sont applicables par analogie à l’exception des articles 59, 60, 63, 67, 72, 74, 76, 77 et 78.
+
 Art. 80 Conditions de l’autorisation
 L’autorisation d’exploiter une pharmacie d’hospitalisation à domicile est subordonnée aux conditions suivantes :
 a) la pharmacie est dirigée par un pharmacien responsable inscrit dans le registre des pharmaciens, qui possède soit une expérience appropriée en pharmacie hospitalière de
@@ -506,14 +518,13 @@ d) elle fabrique ses médicaments en respectant les règles de bonnes pratiques 
 e) elle ne dispense que les médicaments prescrits par le médecin pour le traitement justifiant l’hospitalisation à domicile et aux seuls patients au bénéfice de celle-ci;
 f) elle assure le suivi thérapeutique dans les limites de la compétence des pharmaciens fixées par la loi;
 g) elle possède des locaux bien éclairés, ventilés, rigoureusement propres et séparés de tout autre local destiné à d’autres activités, qui comprennent au moins :
-1° un local de fabrication équipé d’un ou de plusieurs flux laminaires destinés à préparer des produits stériles ou à manipuler des substances dangereuses;
-2° un ou plusieurs locaux de stockage pour le matériel, les matières premières et les produits finis;
+1° un local de fabrication équipé d’un ou de plusieurs flux laminaires destinés à préparer des produits stériles ou à manipuler des substances dangereuses,
+2° un ou plusieurs locaux de stockage pour le matériel, les matières premières et les produits finis,
 3° un ou plusieurs locaux administratifs.
 
 Section 6 Pharmacie d'assistance pharmaceutique
 Art. 81 Conditions de l’autorisation
 L’autorisation d’exploiter une pharmacie d’assistance pharmaceutique, au sens de l’article 102 de la loi, est subordonnée aux conditions suivantes :
-
 a) la pharmacie est dirigée par un pharmacien responsable, au sens de l’article 56, qui dispose de la liberté nécessaire à l’exécution de ses responsabilités et dont le taux
 d’activité, en rapport avec la taille de l’établissement, est conforme aux directives émises par le pharmacien cantonal;
 b) elle dispose du personnel qualifié nécessaire apte à remplacer le pharmacien responsable durant ses absences;
@@ -580,12 +591,11 @@ ordonnance.
 garantir, si nécessaire, un espace de confidentialité.
 Art. 91 Dossier du patient
 Une droguerie n'est pas obligée de tenir un dossier du patient relatif aux médicaments qu'elle délivre.
-Art. 92 Contenants
-Tous les contenants dans lesquels des substances ou des préparations sont remises au public doivent être conformes aux règles en vigueur. Ils portent en outre les indications
-suivantes : le nom et l'adresse de la droguerie, le nom du droguiste responsable et la nature du produit, ainsi que la date de conditionnement ou de fabrication et, si possible, une durée
-de validité.
+Art. 92(5) Contenants et étiquetage
+Tous les contenants dans lesquels des substances ou des préparations sont remises au public, ainsi que leur étiquetage, doivent être conformes aux dispositions de la pharmacopée.
 Art. 93 Stockage des produits thérapeutiques
 1 Les produits thérapeutiques sont stockés de façon à éviter toute méprise et à garantir leur qualité. Les médicaments doivent être stockés séparément de toute autre marchandise.
+
 2 Le droguiste responsable doit s’assurer de l’état de conservation des produits thérapeutiques qu’il vend ou qu’il utilise. A ce titre, il doit éliminer tout produit périmé.
 Art. 94 Limitation du libre-service
 1 La présentation en libre-service de médicaments dont la dispensation au public est réservée aux drogueries est autorisée.
@@ -597,7 +607,6 @@ Art. 96 Enseignes et autres supports
 1 Le mot « droguerie » doit figurer sur l'enseigne et précéder toute appellation similaire en français ou dans une autre langue.
 2 Conformément à l’article 17, le nom du droguiste responsable, suivi de la mention « droguiste responsable » écrite en toutes lettres, doit être inscrit lisiblement sur la porte d’entrée et
 la devanture de la droguerie, ainsi que sur les autres supports cités dans ce même article.
-
 3 Si le propriétaire d'une droguerie n'est pas le droguiste responsable, son nom ne peut être mentionné qu'avec l'indication de « propriétaire ».
 Art. 97 Activités relevant d'autres professions et pratiques complémentaires
 1 Il n'est pas autorisé d'exercer, dans la droguerie, des activités relevant d'une autre profession de la santé.
@@ -674,14 +683,19 @@ Entrée en vigueur
 27.06.2007
 29.09.2008
 11.11.2008
+17.06.2009
 
 01.07.2007
 05.07.2007
 01.01.2009
 11.11.2008
+25.06.2009
 
 Modifications :
 1. n.t. : 11/1c
 2. n. : 24A, 24B; n.t. : 24/b
 3. n. : (d. : 57/2 >> 57/3) 57/2; a. : 108/2
 4. n.t. : rectification selon 7C/1, B 2 05 (46/1)
+5. n. : 26/f, 26A, 34A;
+n.t. : 25/3, 27/3, 29/2, 60/3b, 70, 76/3, 92;
+a. : 60/3e (d. : 60/3f-g >> 60/3e-f)
