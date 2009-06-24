@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946"
 lang: "de"
-version: "2005-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20050915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20050915-de-pdf-a.pdf"
+version: "2009-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20090625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20090625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 29. März 1947
 Von der Bundesversammlung genehmigt am 19. Dezember 19462
 Für die Schweiz in Kraft getreten am 7. April 1948
 
-(Stand am 7. März 2006)
+(Stand am 25. Juni 2009)
 
 Die an dieser Verfassung beteiligten Staaten erklären in Übereinstimmung mit der
 Satzung der Vereinten Nationen3, dass die folgenden Grundsätze für das Glück aller
@@ -121,8 +121,7 @@ Verfassung
 
 i.
 
-sie fördert, wenn nötig in Zusammenarbeit mit andern Spezialorganisationen, die Verbesserung der Ernährung, der Wohnungsbedingungen, der sanitären Einrichtungen, der Freizeitgestaltung, der wirtschaftlichen und der
-Arbeitsbedingungen und anderer Gebiete der Umgebungshygiene;
+sie fördert, wenn nötig in Zusammenarbeit mit andern Spezialorganisationen, die Verbesserung der Ernährung, der Wohnungsbedingungen, der sanitären Einrichtungen, der Freizeitgestaltung, der wirtschaftlichen und der Arbeitsbedingungen und anderer Gebiete der Umgebungshygiene;
 
 j.
 
@@ -139,9 +138,7 @@ l.
 sie fördert die Bestrebungen zugunsten der Gesundheit und des Wohlergehens von Mutter und Kind und entwickelt deren Fähigkeit, in einer in voller
 Umwandlung begriffenen Umgebung harmonisch zu leben;
 
-m. sie fördert die Bestrebungen auf dem Gebiete der geistigen Hygiene und
-besonders diejenigen, die auf die Herstellung harmonischer Beziehungen
-zwischen den Menschen abzielen;
+m. sie fördert die Bestrebungen auf dem Gebiete der geistigen Hygiene und besonders diejenigen, die auf die Herstellung harmonischer Beziehungen zwischen den Menschen abzielen;
 n.
 
 sie fördert und lenkt die Forschung auf dem Gebiete des Gesundheitswesens;
@@ -180,8 +177,7 @@ sie standardisiert, soweit dies notwendig ist, die Methoden der Diagnostik;
 
 u.
 
-sie entwickelt internationale Normen, setzt solche fest und fördert ihre
-Anwendung auf dem Gebiete der Lebensmittel, der biologischen, pharmazeutischen und ähnlicher Produkte;
+sie entwickelt internationale Normen, setzt solche fest und fördert ihre Anwendung auf dem Gebiete der Lebensmittel, der biologischen, pharmazeutischen und ähnlicher Produkte;
 
 v.
 
@@ -210,8 +206,7 @@ Art. 6
 Unter Vorbehalt der Bestimmungen irgendeines Abkommens zwischen den Vereinten Nationen und der Organisation, das gemäss Kapitel XVI genehmigt wird, können Staaten, die nicht nach den Bestimmungen der Artikel 4 und 5 Mitglieder werden, um Zulassung als Mitglieder ersuchen und Mitglieder werden, wenn ihr Gesuch
 durch einfachen Mehrheitsbeschluss der Gesundheitsversammlung genehmigt wird.
 Art. 7
-Wenn ein Mitgliedstaat seine finanzielle Verpflichtungen der Organisation gegenüber nicht erfüllt oder bei andern aussergewöhnlichen Umständen, kann die
-Gesundheitsversammlung unter den ihr gut scheinenden Bedingungen diesem Staate
+Wenn ein Mitgliedstaat seine finanzielle Verpflichtungen der Organisation gegenüber nicht erfüllt oder bei andern aussergewöhnlichen Umständen, kann die Gesundheitsversammlung unter den ihr gut scheinenden Bedingungen diesem Staate
 das Stimmrecht und die einem Mitglied zustehenden Leistungen entziehen. Die
 Gesundheitsversammlung ist ermächtigt, das Stimmrecht und diese Leistungen
 wieder herzustellen.
@@ -292,8 +287,7 @@ sie legt die Politik der Organisation fest;
 
 b.
 
-sie wählt die Staaten, die zur Bezeichnung eines Vertreters in den Rat
-berechtigt sind;
+sie wählt die Staaten, die zur Bezeichnung eines Vertreters in den Rat berechtigt sind;
 
 c.
 
@@ -333,8 +327,7 @@ tionen sollen jedoch nur mit der Zustimmung der entsprechenden Regierung
 erfolgen;
 i.
 
-sie prüft Empfehlungen der Generalversammlung, des Wirtschafts- und
-Sozialrates, des Sicherheitsrates oder des Treuhandschaftsrates der Vereinten
+sie prüft Empfehlungen der Generalversammlung, des Wirtschafts- und Sozialrates, des Sicherheitsrates oder des Treuhandschaftsrates der Vereinten
 Nationen auf dem Gebiete des Gesundheitswesens und erstattet diesen über
 die in Ausführung solcher Empfehlungen unternommenen Schritte Bericht;
 
@@ -409,12 +402,12 @@ Die Gesundheitsversammlung ist ermächtigt, den Mitgliedstaaten Empfehlungen
 Kapitel VI
 Der Exekutivrat
 Art. 245
-Der Rat besteht aus vierunddreissig von der gleichen Anzahl von Mitgliedern
-benannten Personen. Die Gesundheitsversammlung wählt unter Berücksichtigung
-einer ausgewogenen geographischen Verteilung die Mitglieder, die berechtigt sind,
-eine Persönlichkeit für den Rat zu benennen; dabei müssen mindestens drei dieser
-Mitglieder aus jeder der nach Artikel 44 errichteten regionalen Organisationen
-gewählt werden. Jedes dieser Mitglieder soll eine Persönlichkeit mit Fachkenntnissen im Gesundheitswesen in den Rat entsenden; ihr können Stellvertreter und Berater beigegeben werden.
+Der Rat besteht aus vierunddreissig von der gleichen Anzahl von Mitgliedern benannten Personen. Die Gesundheitsversammlung wählt unter Berücksichtigung einer
+ausgewogenen geographischen Verteilung die Mitglieder, die berechtigt sind, eine
+Persönlichkeit für den Rat zu benennen; dabei müssen mindestens drei dieser Mitglieder aus jeder der nach Artikel 44 errichteten regionalen Organisationen gewählt
+werden. Jedes dieser Mitglieder soll eine Persönlichkeit mit Fachkenntnissen im
+Gesundheitswesen in den Rat entsenden; ihr können Stellvertreter und Berater
+beigegeben werden.
 Art. 256
 Diese Mitglieder werden für drei Jahre gewählt und können wiedergewählt werden;
 jedoch ist die Amtszeit des zusätzlich gewählten Mitglieds unter den Mitgliedern die
@@ -637,8 +630,7 @@ Gesundheitswesens vor, die nach Ansicht des Regionalausschusses dazu beitragen, 
 
 d.
 
-er arbeitet mit den entsprechenden Regionalausschüssen der Vereinten
-Nationen und mit denjenigen anderer Spezialorganisationen zusammen und
+er arbeitet mit den entsprechenden Regionalausschüssen der Vereinten Nationen und mit denjenigen anderer Spezialorganisationen zusammen und
 ebenso mit weitern internationalen regionalen Organisationen, die mit der
 Organisation gemeinsame Interessen besitzen;
 
@@ -660,9 +652,7 @@ g.
 
 Weltgesundheitsorganisation
 
-er führt jede weitere Aufgabe durch, die dem Regionalausschuss von der
-Gesundheitsversammlung, vom Rat oder vom Generaldirektor übertragen
-werden kann.
+er führt jede weitere Aufgabe durch, die dem Regionalausschuss von der Gesundheitsversammlung, vom Rat oder vom Generaldirektor übertragen werden kann.
 
 Art. 51
 Das Regionalbüro untersteht der allgemeinen Autorität des Generaldirektors der
@@ -850,8 +840,7 @@ Unterzeichnung ohne Vorbehalt der Genehmigung;
 
 II.
 
-Unterzeichnung unter Vorbehalt der Genehmigung mit nachfolgender
-Annahme;
+Unterzeichnung unter Vorbehalt der Genehmigung mit nachfolgender Annahme;
 
 III. einfache Annahme.
 b Die Annahme wird wirksam durch die Hinterlegung einer offiziellen Urkunde
@@ -886,7 +875,7 @@ Nationen wird jeder an der Konferenz vertretenen Regierung beglaubigte Abschrift
 
 Verfassung
 
-Geltungsbereich am 13. Dezember 2005
+Geltungsbereich am 25. Juni 200911
 Vertragsstaaten
 
 Ratifikation
@@ -933,10 +922,6 @@ Côte d'Ivoire
 Dänemark
 Deutschland
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
 
 19. April
 1948
@@ -1008,14 +993,6 @@ El Salvador
 1951
 13. August
 1981
-21. Juni
-1948
-10. März
-1978
-1. März
-1949
-22. Juni
-1948
 
 19. April
 1948
@@ -1087,14 +1064,12 @@ El Salvador
 1951
 13. August
 1981
-21. Juni
-1948
-10. März
-1978
-1. März
-1949
-22. Juni
-1948
+
+11
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 21
 
 0.810.1
@@ -1109,6 +1084,10 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
 Eritrea
 Estland
 Fidschi
@@ -1149,11 +1128,15 @@ Kirgisistan
 Kiribati
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
 
+21. Juni
+1948
+10. März
+1978
+1. März
+1949
+22. Juni
+1948
 24. Juli
 1993
 31. März
@@ -1228,15 +1211,15 @@ Korea (Süd-)
 14. Mai
 1959
 9. Dezember 1975
-26. Oktober
-1960
-24. Februar
-1961
-19. Mai
-1973
-17. August
-1949
 
+21. Juni
+1948
+10. März
+1978
+1. März
+1949
+22. Juni
+1948
 24. Juli
 1993
 31. März
@@ -1313,14 +1296,6 @@ Korea (Süd-)
 14. Mai
 1959
 9. Dezember 1975
-26. Oktober
-1960
-24. Februar
-1961
-19. Mai
-1973
-17. August
-1949
 
 22
 
@@ -1336,6 +1311,10 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
@@ -1363,6 +1342,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1375,12 +1355,15 @@ Niger
 Nigeria
 Niue
 Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
 
+26. Oktober
+1960
+24. Februar
+1961
+19. Mai
+1973
+17. August
+1949
 11. Juni
 1992
 9. Mai
@@ -1431,6 +1414,8 @@ Panama
 1948
 18. April
 1962
+29. August
+2006
 11. September 1975
 1. Juli
 1948
@@ -1451,17 +1436,15 @@ Panama
 1994
 18. August
 1947
-28. Mai
-1971
-30. Juni
-1947
-23. Juni
-1948
-9. März
-1995
-20. Februar
-1951
 
+26. Oktober
+1960
+24. Februar
+1961
+19. Mai
+1973
+17. August
+1949
 11. Juni
 1992
 9. Mai
@@ -1512,6 +1495,8 @@ Panama
 1948
 18. April
 1962
+29. August
+2006
 11. September 1975
 1. Juli
 1948
@@ -1533,16 +1518,6 @@ Panama
 1994
 7. April
 1948
-28. Mai
-1971
-7. April
-1948
-23. Juni
-1948
-9. März
-1995
-20. Februar
-1951
 23
 
 0.810.1
@@ -1557,6 +1532,11 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Oman
+Österreich
+Pakistan
+Palau
+Panama
 Papua-Neuguinea
 Paraguay
 Peru
@@ -1578,7 +1558,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1596,12 +1576,17 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
-Timor-Leste
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
 
+28. Mai
+1971
+30. Juni
+1947
+23. Juni
+1948
+9. März
+1995
+20. Februar
+1951
 29. April
 1976
 4. Januar
@@ -1671,16 +1656,17 @@ Tschad
 26. April
 1964
 26. September 1947
-27. September 2002
-13. Mai
-1960
-14. August
-1975
-3. Januar
-1963
-1. Januar
-1961
 
+28. Mai
+1971
+7. April
+1948
+23. Juni
+1948
+9. März
+1995
+20. Februar
+1951
 29. April
 1976
 4. Januar
@@ -1752,15 +1738,6 @@ Tschad
 1964
 7. April
 1948
-27. September 2002
-13. Mai
-1960
-14. August
-1975
-3. Januar
-1963
-1. Januar
-1961
 
 24
 
@@ -1776,6 +1753,11 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Timor-Leste
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tunesien
 Türkei
@@ -1795,6 +1777,15 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+27. September 2002
+13. Mai
+1960
+14. August
+1975
+3. Januar
+1963
+1. Januar
+1961
 22. Januar
 1993
 14. Mai
@@ -1831,6 +1822,15 @@ Zypern
 16. Januar
 1961
 
+27. September 2002
+13. Mai
+1960
+14. August
+1975
+3. Januar
+1963
+1. Januar
+1961
 22. Januar
 1993
 14. Mai
