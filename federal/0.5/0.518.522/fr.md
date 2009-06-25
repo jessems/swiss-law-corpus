@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés non internationaux (Protocole II)"
 lang: "fr"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20060914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20060914-fr-pdf-a.pdf"
+version: "2009-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20090626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20090626-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,9 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 17 février 1982
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 28 novembre 2006)
+(Etat le 26
+
+juin 2009)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -44,9 +46,7 @@ Art. 1
 
 Champ d’application matériel
 
-1. Le présent Protocole, qui développe et complète l’article 3 commun aux Conventions de Genève du 12 août 19493 sans modifier ses conditions d’application actuelles, s’applique à tous les conflits armés qui ne sont pas couverts par l’article premier
-du Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la
-
+1. Le présent Protocole, qui développe et complète l’art. 3 commun aux Conventions de Genève du 12 août 19493 sans modifier ses conditions d’application actuelles, s’applique à tous les conflits armés qui ne sont pas couverts par l’art. 1 du Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la protection
 RO 1982 1432; FF 1981 I 973
 1
 Art. 1 al. 1 let. b de l’AF du 9 oct. 1981 (RS 518.52)
@@ -61,12 +61,10 @@ RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 Protection des victimes de la guerre
 
-protection des victimes des conflits armés internationaux (Protocole I)4, et qui se
-déroulent sur le territoire d’une Haute Partie contractante entre ses forces armées et
-des forces armées dissidentes ou des groupes armés organisés qui, sous la conduite
-d’un commandement responsable, exercent sur une partie de son territoire un
-contrôle tel qu’il leur permette de mener des opérations militaires continues et
-concertées et d’appliquer le présent Protocole.
+des victimes des conflits armés internationaux (Protocole I)4, et qui se déroulent sur
+le territoire d’une Haute Partie contractante entre ses forces armées et des forces
+armées dissidentes ou des groupes armés organisés qui, sous la conduite d’un commandement responsable, exercent sur une partie de son territoire un contrôle tel qu’il
+leur permette de mener des opérations militaires continues et concertées et d’appliquer le présent Protocole.
 2. Le présent Protocole ne s’applique pas aux situations de tensions internes, de
 troubles intérieurs, comme les émeutes, les actes isolés et sporadiques de violence et
 autres actes analogues, qui ne sont pas considérés comme des conflits armés.
@@ -81,13 +79,14 @@ caractère défavorable») à toutes les personnes affectées par un conflit arm
 de l’article premier.
 2. A la fin du conflit armé, toutes les personnes qui auront été l’objet d’une privation ou d’une restriction de liberté pour des motifs en relation avec ce conflit, ainsi
 que celles qui seraient l’objet de telles mesures après le conflit pour les mêmes
-motifs, bénéficieront des dispositions des articles 5 et 6 jusqu’au terme de cette
-privation ou de cette restriction de liberté.
+motifs, bénéficieront des dispositions des art. 5 et 6 jusqu’au terme de cette privation
+ou de cette restriction de liberté.
 Art. 3
 
 Non-intervention
 
-1. Aucune disposition du présent Protocole ne sera invoquée en vue de porter atteinte à la souveraineté d’un Etat ou à la responsabilité du gouvernement de maintenir ou de rétablir l’ordre public dans l’Etat ou de défendre l’unité nationale et
+1. Aucune disposition du présent Protocole ne sera invoquée en vue de porter
+atteinte à la souveraineté d’un Etat ou à la responsabilité du gouvernement de maintenir ou de rétablir l’ordre public dans l’Etat ou de défendre l’unité nationale et
 l’intégrité territoriale de l’Etat par tous les moyens légitimes.
 2. Aucune disposition du présent Protocole ne sera invoquée comme une justification d’une intervention directe ou indirecte, pour quelque raison que ce soit, dans un
 conflit armé ou dans les affaires intérieures ou extérieures de la Haute Partie
@@ -114,8 +113,9 @@ Garanties fondamentales
 hostilités, qu’elles soient ou non privées de liberté, ont droit au respect de leur personne, de leur honneur, de leurs convictions et de leurs pratiques religieuses. Elles
 seront en toutes circonstances traitées avec humanité, sans aucune distinction de
 caractère défavorable. Il est interdit d’ordonner qu’il n’y ait pas de survivants.
-2. Sans préjudice du caractère général des dispositions qui précèdent, sont et demeurent prohibés en tout temps et en tout lieu à l’égard des personnes visées au
-paragraphe 1:
+2. Sans préjudice du caractère général des dispositions qui précèdent, sont et
+demeurent prohibés en tout temps et en tout lieu à l’égard des personnes visées au
+par. 1:
 a)
 
 les atteintes portées à la vie, à la santé et au bien-être physique ou mental des
@@ -154,7 +154,9 @@ la menace de commettre les actes précités.
 3. Les enfants recevront les soins et l’aide dont ils ont besoin et, notamment:
 a)
 
-ils devront recevoir une éducation, y compris une éducation religieuse et morale, telle que la désirent leurs parents ou, en l’absence de parents, les personnes qui en ont la garde;
+ils devront recevoir une éducation, y compris une éducation religieuse et
+morale, telle que la désirent leurs parents ou, en l’absence de parents, les
+personnes qui en ont la garde;
 
 b)
 
@@ -170,29 +172,31 @@ d)
 la protection spéciale prévue par le présent article pour les enfants de moins
 de quinze ans leur restera applicable s’ils prennent directement part aux hostilités en dépit des dispositions de l’alinéa c et sont capturés;
 
-3
-
-0.518.522
 e)
-
-Art. 5
-
-Protection des victimes de la guerre
 
 des mesures seront prises, si nécessaires et, chaque fois que ce sera possible,
 avec le consentement des parents ou des personnes qui en ont la garde à titre
 principal en vertu de la loi ou de la coutume, pour évacuer temporairement
 les enfants du secteur où des hostilités ont lieu vers un secteur plus sûr du
+
+3
+
+0.518.522
+
+Protection des victimes de la guerre
+
 pays, et pour les faire accompagner par des personnes responsables de leur
 sécurité et de leur bien-être.
+Art. 5
+
 Personnes privées de liberté
 
-1. Outre les dispositions de l’article 4, les dispositions suivantes seront au minimum
+1. Outre les dispositions de l’art. 4, les dispositions suivantes seront au minimum
 respectées à J’égard des personnes privées de liberté pour des motifs en relation avec
 le conflit armé, qu’elles soient internées ou détenues:
 a)
 
-les blessés et les malades seront traités conformément à l’article 7;
+les blessés et les malades seront traités conformément à l’art. 7;
 
 b)
 
@@ -208,7 +212,8 @@ elles seront autorisées à recevoir des secours individuels ou collectifs;
 d)
 
 elles pourront pratiquer leur religion et recevoir à leur demande, si cela est
-approprié, une assistance spirituelle de personnes exerçant des fonctions religieuses, telles que les aumôniers;
+approprié, une assistance spirituelle de personnes exerçant des fonctions
+religieuses, telles que les aumôniers;
 
 e)
 
@@ -216,19 +221,21 @@ elles devront bénéficier, si elles doivent travailler, de conditions de travai
 de garanties semblables à celles dont jouit la population civile locale.
 
 2. Ceux qui sont responsables de l’internement ou de la détention des personnes
-visées au paragraphe 1 respecteront dans toute la mesure de leurs moyens les dispositions suivantes à l’égard de ces personnes:
+visées au par. 1 respecteront dans toute la mesure de leurs moyens les dispositions
+suivantes à l’égard de ces personnes:
 
 4
 
 a)
 
-sauf lorsque les hommes et les femmes d’une même famille sont logés ensemble, les femmes seront gardées dans des locaux séparés de ceux des
+sauf lorsque les hommes et les femmes d’une même famille sont logés
+ensemble, les femmes seront gardées dans des locaux séparés de ceux des
 hommes et seront placées sous la surveillance immédiate de femmes;
 
 b)
 
-les personnes visées au paragraphe 1 seront autorisées à expédier et à recevoir des lettres et des cartes dont le nombre pourra être limité par l’autorité
-compétente si elle l’estime nécessaire;
+les personnes visées au par. 1 seront autorisées à expédier et à recevoir des
+lettres et des cartes dont le nombre pourra être limité par l’autorité compétente si elle l’estime nécessaire;
 
 c)
 
@@ -247,17 +254,18 @@ leur santé et leur intégrité physiques ou mentales ne seront compromises par
 aucun acte ni par aucune omission injustifiés. En conséquence, il est interdit
 de soumettre les personnes visées au présent article à un acte médical qui ne
 serait pas motivé par leur état de santé et ne serait pas conforme aux normes
+médicales généralement reconnues et appliquées dans des circonstances
+médicales analogues aux personnes jouissant de leur liberté.
 
 Protection des victimes des conflits armés
 non internationaux – Protocole II
 
 0.518.522
 
-médicales généralement reconnues et appliquées dans des circonstances médicales analogues aux personnes jouissant de leur liberté.
 3. Les personnes qui ne sont pas couvertes par le paragraphe 1 mais dont la liberté
 est limitée de quelque façon que ce soit, pour des motifs en relation avec le conflit
-armé, seront traitées avec humanité conformément à l’article 4 et aux paragraphes 1
-a, c, d et 2 b du présent article.
+armé, seront traitées avec humanité conformément à l’art. 4 et aux par. 1 a, c, d et
+2 b du présent article.
 4. S’il est décidé de libérer des personnes privées de liberté, les mesures nécessaires
 pour assurer la sécurité de ces personnes seront prises par ceux qui décideront de les
 libérer.
@@ -269,8 +277,7 @@ Poursuites pénales
 en relation avec le conflit armé.
 2. Aucune condamnation ne sera prononcée ni aucune peine exécutée à l’encontre
 d’une personne reconnue coupable d’une infraction sans un jugement préalable
-rendu par un tribunal offrant les garanties essentielles d’indépendance et
-d’impartialité. En particulier:
+rendu par un tribunal offrant les garanties essentielles d’indépendance et d’impartialité. En particulier:
 a)
 
 la procédure disposera que le prévenu doit être informé sans délai des détails
@@ -338,7 +345,8 @@ Art. 8
 
 Recherches
 
-Chaque fois que les circonstances le permettront, et notamment après un engagement, toutes les mesures possibles seront prises sans retard pour rechercher et recueillir les blessés, les malades et les naufragés, les protéger contre le pillage et les
+Chaque fois que les circonstances le permettront, et notamment après un engagement, toutes les mesures possibles seront prises sans retard pour rechercher et
+recueillir les blessés, les malades et les naufragés, les protéger contre le pillage et les
 mauvais traitements et leur assurer les soins appropriés, ainsi que pour rechercher les
 morts, empêcher qu’ils soient dépouillés et leur rendre les derniers devoirs.
 Art. 9
@@ -346,7 +354,8 @@ Art. 9
 Protection du personnel sanitaire et religieux
 
 1. Le personnel sanitaire et religieux sera respecté et protégé. Il recevra toute l’aide
-disponible dans l’exercice de ses fonctions et ne sera pas astreint à des tâches incompatibles avec sa mission humanitaire.
+disponible dans l’exercice de ses fonctions et ne sera pas astreint à des tâches
+incompatibles avec sa mission humanitaire.
 2. Il ne sera pas exigé du personnel sanitaire que sa mission s’accomplisse en priorité au profit de qui que ce soit, sauf pour des raisons médicales.
 Art. 10
 
@@ -549,16 +558,16 @@ Le dépositaire informera les Hautes Parties contractantes ainsi que les Parties
 Conventions, qu’elles soient signataires ou non du présent Protocole:
 a)
 
-des signatures apposées au présent Protocole et des instruments de ratification et d’adhésion déposés conformément aux articles 21 et 22;
+des signatures apposées au présent Protocole et des instruments de ratification et d’adhésion déposés conformément aux art. 21 et 22;
 
 b)
 
 de la date à laquelle le présent Protocole entrera en vigueur conformément à
-l’article 23; et
+l’art. 23; et
 
 c)
 
-des communications et déclarations reçues conformément à l’article 24.
+des communications et déclarations reçues conformément à l’art. 24.
 
 Art. 27
 
@@ -566,7 +575,7 @@ Enregistrement
 
 1. Après son entrée en vigueur, le présent Protocole sera transmis par le dépositaire
 au Secrétariat des Nations Unies aux fins d’enregistrement et de publication,
-conformément à l’article 102 de la Charte des Nations Unies6.
+conformément à l’art. 102 de la Charte des Nations Unies6.
 2. Le dépositaire informera également le Secrétariat des Nations Unies de toutes les
 ratifications et adhésions qu’il pourra recevoir au sujet du présent Protocole.
 Art. 28
@@ -589,7 +598,7 @@ RS 0.120
 Protection des victimes des conflits armés
 non internationaux – Protocole II
 
-Champ d’application le 14 septembre 20067
+Champ d’application le 26 juin 20097
 Etats parties
 
 Ratification
@@ -634,6 +643,7 @@ Macaob
 Chypre
 Colombie
 Comores
+Congo (Brazzaville)
 
 21 novembre
 16 juillet
@@ -672,6 +682,7 @@ Comores
 18 mars
 14 août
 21 novembre
+10 novembre
 
 7
 
@@ -714,6 +725,7 @@ Entrée en vigueur
 1996 A
 1995 A
 1985 A
+1983 A
 
 21 mai
 16 janvier
@@ -752,6 +764,7 @@ Entrée en vigueur
 18 septembre
 14 février
 21 mai
+10 mai
 
 1996
 1994
@@ -790,9 +803,10 @@ Entrée en vigueur
 1996
 1996
 1986
+1984
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 11
 
@@ -807,7 +821,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
@@ -824,6 +837,7 @@ Equateur
 Espagne
 Estonie
 Ethiopie
+Fidji
 Finlande
 France
 Gabon
@@ -837,6 +851,7 @@ Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
+Haïti
 Honduras
 Hongrie
 Iles Cook
@@ -850,9 +865,7 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
-Laos
 
-10 novembre
 12 décembre
 15 janvier
 15 décembre
@@ -869,6 +882,7 @@ Laos
 21 avril
 18 janvier
 8 avril
+30 juillet
 7 août
 24 février
 8 avril
@@ -882,6 +896,7 @@ Laos
 24 juillet
 21 octobre
 18 janvier
+20 décembre
 16 février
 12 avril
 7 mai
@@ -895,13 +910,11 @@ Laos
 23 février
 18 septembre
 17 janvier
-18 novembre
 
 12
 
 Entrée en vigueur
 
-1983 A
 2002 A
 1982
 1983 A
@@ -918,6 +931,7 @@ Entrée en vigueur
 1989
 1993 A
 1994 A
+2008 A
 1980
 1984 A
 1980 A
@@ -931,6 +945,7 @@ Entrée en vigueur
 1986 A
 1986 A
 1988 A
+2006 A
 1995
 1989
 2002 A
@@ -944,9 +959,7 @@ Entrée en vigueur
 1999 A
 1992 S
 1985 A
-1980
 
-10 mai
 12 juin
 15 juillet
 15 juin
@@ -963,6 +976,7 @@ Entrée en vigueur
 21 octobre
 18 juillet
 8 octobre
+30 janvier
 7 février
 24 août
 8 octobre
@@ -976,6 +990,7 @@ Entrée en vigueur
 24 janvier
 21 avril
 18 juillet
+20 juin
 16 août
 12 octobre
 7 novembre
@@ -989,9 +1004,7 @@ Entrée en vigueur
 23 août
 21 décembre
 17 juillet
-18 mai
 
-1984
 2003
 1982
 1984
@@ -1008,6 +1021,7 @@ Entrée en vigueur
 1989
 1993
 1994
+2009
 1981
 1984
 1980
@@ -1021,6 +1035,7 @@ Entrée en vigueur
 1987
 1987
 1988
+2007
 1995
 1989
 2002
@@ -1034,7 +1049,6 @@ Entrée en vigueur
 1999
 1991
 1985
-1981
 
 0.518.522
 
@@ -1048,6 +1062,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Laos
 Lesotho
 Lettonie
 Liban
@@ -1090,8 +1105,8 @@ Philippines
 Pologne
 Portugal
 Qatar
-République centrafricaine
 
+18 novembre
 20 mai
 24 décembre
 23 juillet
@@ -1134,10 +1149,10 @@ République centrafricaine
 23 octobre
 27 mai
 5 janvier
-17 juillet
 
 Entrée en vigueur
 
+1980
 1994 A
 1991 A
 1997 A
@@ -1180,8 +1195,8 @@ Entrée en vigueur
 1991
 1992
 2005 A
-1984 A
 
+18 mai
 20 novembre
 24 juin
 23 janvier
@@ -1224,8 +1239,8 @@ Entrée en vigueur
 23 avril
 27 novembre
 5 juillet
-17 janvier
 
+1981
 1994
 1992
 1998
@@ -1268,7 +1283,6 @@ Entrée en vigueur
 1992
 1992
 2005
-1985
 13
 
 0.518.522
@@ -1282,6 +1296,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine
+17 juillet
 République dominicaine
 26 mai
 République tchèque
@@ -1296,9 +1312,9 @@ Anguilla
 2 juillet
 Bermudes
 2 juillet
-Géorgie du Sud et Iles
+Géorgie du Sud et Iles Sandwich
+du Sud
 2 juillet
-Sandwich du Sud
 Iles Cayman
 2 juillet
 Iles Falkland
@@ -1312,13 +1328,13 @@ Iles Vierges britanniques
 2 juillet
 Montserrat
 2 juillet
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
 2 juillet
-Territoire antarctique britan2 juillet
-nique
-Territoire britannique de
-l’Océan Indien
+Territoire antarctique britannique 2 juillet
+Territoire britannique de l’Océan
+Indien
 2 juillet
 Russie
 29 septembre
@@ -1332,7 +1348,8 @@ Saint-Marin
 5 avril
 Saint-Siège
 21 novembre
-Saint-Vincent-et-les Grenadines 8 avril
+Saint-Vincent-et-les Grenadines
+8 avril
 Salomon, Iles
 19 septembre
 Samoa
@@ -1365,6 +1382,7 @@ Swaziland
 
 Entrée en vigueur
 
+1984 A
 1994 A
 1993 S
 1990
@@ -1373,6 +1391,7 @@ Entrée en vigueur
 2002
 2002
 
+17 janvier
 26 novembre
 1er janvier
 21 décembre
@@ -1381,6 +1400,7 @@ Entrée en vigueur
 2 janvier
 2 janvier
 
+1985
 1994
 1993
 1990
@@ -1417,15 +1437,12 @@ Entrée en vigueur
 2003
 
 2002
-
-2 janvier
-
-2003
-
 2002
 
 2 janvier
+2 janvier
 
+2003
 2003
 
 2002
@@ -1609,16 +1626,15 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet du Comité international
-de la Croix Rouge: http://www.icrc.org/dih.nsf/WEB OpenNavigator
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+de la Croix Rouge: http://www.icrc.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 En vertu d’une déclaration de la République populaire de Chine du 14 avril 1999, le
 protocole est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir
 du 1er juillet 1997.
 En vertu d’une déclaration de la République populaire de Chine du 31 mai 1999,
 le protocole est applicable à la Région administrative spéciale (RAS) de Macao à partir du
 20 déc. 1999.
-Le protocole ne s'applique pas à Nioué et Tokélaou.
+Le protocole ne s’applique pas à Nioué et Tokélaou.
 
 15
 
