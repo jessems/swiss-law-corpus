@@ -4,13 +4,12 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati non internazionali (Protocollo II) (con All.)"
 lang: "it"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20060914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20060914-it-pdf-a.pdf"
+version: "2009-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20090626/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20090626-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.518.522
-
 Traduzione1
 
 Protocollo aggiuntivo
@@ -23,7 +22,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
 Entrato in vigore per la Svizzera il 17 agosto 1982
 
-(Stato 28 novembre 2006)
+(Stato 26 giugno 2009)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -45,8 +44,6 @@ Art. 1
 Campo di applicazione materiale
 
 1. Il presente Protocollo, che sviluppa e completa l’articolo 3 comune alle Convenzioni di Ginevra del 12 agosto 19494 senza modificarne le condizioni attuali di
-applicazione, si applicherà a tutti i conflitti armati che non rientrano nell’articolo 1
-del Protocollo aggiuntivo alle Convenzioni di Ginevra del 12 agosto 1949 relativo
 RU 1982 1432; FF 1981 I 901
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -64,6 +61,8 @@ RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 Protezione delle vittime della guerra
 
+applicazione, si applicherà a tutti i conflitti armati che non rientrano nell’articolo 1
+del Protocollo aggiuntivo alle Convenzioni di Ginevra del 12 agosto 1949 relativo
 alla protezione delle vittime dei conflitti armati internazionali (Protocollo I)5, e che
 si svolgono sul territorio di un’Alta Parte contraente fra le sue forze armate e forze
 armate dissidenti o gruppi armati organizzati che, sotto la condotta di un comando
@@ -90,8 +89,7 @@ Art. 3
 Non intervento
 
 1. Nessuna disposizione del presente Protocollo potrà essere invocata per attentare
-alla sovranità di uno Stato o alla responsabilità del governo di mantenere o di ristabilire l’ordine pubblico nello Stato, o di difendere l’unità nazionale e l’integrità
-territoriale dello Stato con tutti i mezzi legittimi.
+alla sovranità di uno Stato o alla responsabilità del governo di mantenere o di ristabilire l’ordine pubblico nello Stato, o di difendere l’unità nazionale e l’integrità territoriale dello Stato con tutti i mezzi legittimi.
 2. Nessuna disposizione del presente Protocollo potrà essere invocata per giustificare un intervento, diretto o indiretto, quale che ne sia la ragione, in un conflitto
 armato o negli affari interni o esterni dell’Alta Parte contraente sul cui territorio
 avviene detto conflitto.
@@ -104,25 +102,24 @@ Garanzie fondamentali
 
 1. Tutte le persone che non partecipano direttamente o non partecipano più alle
 ostilità, siano esse private o no della libertà, hanno diritto al rispetto della persona,
-dell’onore, delle convinzioni e delle pratiche religiose. Esse saranno trattate in ogni
 5
 
 2
 
 RS 0.518.521
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 0.518.522
 
+dell’onore, delle convinzioni e delle pratiche religiose. Esse saranno trattate in ogni
 circostanza con umanità e senza alcuna distinzione di carattere sfavorevole. È vietato
 di ordinare che non ci siano sopravvissuti.
 2. Senza pregiudizio del carattere delle disposizioni che precedono, sono e resteranno proibiti in ogni tempo e in ogni luogo nei confronti delle persone indicate nel
 paragrafo 1:
 a)
 
-le violenze contro la vita, la salute e il benessere fisico o psichico delle persone, in particolare l’omicidio, così come i trattamenti crudeli quali la
-tortura, le mutilazioni o ogni genere di pene corporali;
+le violenze contro la vita, la salute e il benessere fisico o psichico delle persone, in particolare l’omicidio, così come i trattamenti crudeli quali la tortura, le mutilazioni o ogni genere di pene corporali;
 
 b)
 
@@ -161,8 +158,7 @@ che ne hanno la custodia;
 
 b)
 
-saranno prese tutte le misure appropriate per facilitare la riunione delle
-famiglie temporaneamente divise;
+saranno prese tutte le misure appropriate per facilitare la riunione delle famiglie temporaneamente divise;
 
 c)
 
@@ -172,8 +168,7 @@ gruppi armati, né autorizzati a prendere parte alle ostilità;
 d)
 
 la protezione speciale prevista nel presente articolo per i fanciulli di meno di
-15 anni continuerà ad essere loro applicata anche se essi, malgrado le disposizioni del comma c, prendono parte direttamente alle ostilità e vengono
-catturati;
+15 anni continuerà ad essere loro applicata anche se essi, malgrado le disposizioni del comma c, prendono parte direttamente alle ostilità e vengono catturati;
 
 e)
 
@@ -186,8 +181,7 @@ Art. 5
 Persone private della libertà
 
 1. Oltre a quelle contenute nell’articolo 4, saranno, come minimo, osservate le
-seguenti disposizioni nei confronti delle persone private della libertà per motivi
-connessi con il conflitto armato, siano esse internate o detenute:
+seguenti disposizioni nei confronti delle persone private della libertà per motivi connessi con il conflitto armato, siano esse internate o detenute:
 
 3
 
@@ -217,7 +211,8 @@ funzioni religiose, quali i cappellani militari;
 
 e)
 
-beneficeranno, se debbono lavorare, di condizioni di lavoro e di garanzie simili a quelle di cui gode la popolazione civile locale.
+beneficeranno, se debbono lavorare, di condizioni di lavoro e di garanzie
+simili a quelle di cui gode la popolazione civile locale.
 
 2. Coloro che sono responsabili dell’internamento o della detenzione delle persone
 cui si riferisce il paragrafo 1 rispetteranno, in tutta la misura delle loro possibilità, le
@@ -235,8 +230,7 @@ competente che lo ritenga necessario;
 
 c)
 
-i luoghi d’internamento e di detenzione non saranno situati in prossimità
-della zona di combattimento. Le persone indicate nel paragrafo 1 saranno
+i luoghi d’internamento e di detenzione non saranno situati in prossimità della zona di combattimento. Le persone indicate nel paragrafo 1 saranno
 sgombrate quando i luoghi in cui sono internate o detenute diventano particolarmente esposti ai pericoli derivanti dal conflitto armato, sempre che il
 loro sgombero possa effettuarsi in sufficienti condizioni di sicurezza;
 
@@ -249,7 +243,8 @@ e)
 la loro salute e la loro integrità fisica o psichica non sarà compromessa da
 azioni od omissioni ingiustificate. Di conseguenza, è vietato di sottoporre le
 persone indicate nel presente articolo ad un intervento medico che non sia
-motivato dal loro stato di salute e non sia conforme alle norme sanitarie generalmente riconosciute e applicate in circostanze mediche analoghe alle
+motivato dal loro stato di salute e non sia conforme alle norme sanitarie
+generalmente riconosciute e applicate in circostanze mediche analoghe alle
 persone che godono della libertà.
 
 3. Le persone che non rientrano nel paragrafo 1, ma la cui libertà sia limitata in un
@@ -260,7 +255,7 @@ autori della decisione prenderanno i provvedimenti necessari per garantire la si
 
 4
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 Art. 6
 
@@ -296,8 +291,7 @@ colpevolezza non sia stata legalmente stabilita;
 
 e)
 
-ogni persona accusata di un reato avrà diritto ad essere giudicata in sua
-presenza;
+ogni persona accusata di un reato avrà diritto ad essere giudicata in sua presenza;
 
 f)
 
@@ -352,22 +346,21 @@ Art. 10
 
 Protezione generale della missione medica
 
-1. Nessuno sarà punito per avere esercitato una attività di carattere medico
-conforme alla deontologia, quali che siano stati le circostanze o i beneficiari
-dell’attività stessa.
+1. Nessuno sarà punito per avere esercitato una attività di carattere medico conforme alla deontologia, quali che siano stati le circostanze o i beneficiari dell’attività
+stessa.
 2. Le persone che esercitano una attività di carattere medico non potranno essere
 costrette a compiere atti o effettuare lavori contrari alla deontologia o ad altre regole
 mediche volte a proteggere i feriti e i malati, o alle disposizioni del presente Protocollo, né ad astenersi dal compiere atti imposti da dette regole o disposizioni.
 3. Gli obblighi professionali delle persone che esercitano attività di carattere medico
 nei riguardi delle informazioni da esse eventualmente acquisite sui feriti e sui malati
 da esse curati, dovranno essere rispettati, fatta salva la legislazione nazionale.
-4. Fatta salva la legislazione nazionale, nessuna persona che esercita attività di carattere medico potrà essere in qualunque modo oggetto di sanzioni per aver rifiutato
-od omesso di dare informazioni concernenti i feriti e i malati che essa ha avuto in
-cura.
+4. Fatta salva la legislazione nazionale, nessuna persona che esercita attività di
+carattere medico potrà essere in qualunque modo oggetto di sanzioni per aver rifiutato od omesso di dare informazioni concernenti i feriti e i malati che essa ha avuto
+in cura.
 
 6
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 Art. 11
 
@@ -473,7 +466,7 @@ Il presente Protocollo sarà diffuso il più largamente possibile.
 
 RS 0.520.3
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 Art. 20
 
@@ -573,11 +566,11 @@ farà pervenire copie certificate conformi a tutte le Parti delle Convenzioni.
 
 RS 0.120
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 0.518.522
 
-Campo di applicazione il 14 settembre 20068
+Campo d'applicazione il 26 giugno 20098
 Stati partecipanti
 
 Ratifica
@@ -622,8 +615,6 @@ Macaob
 Cipro
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 16 luglio
 16 agosto
@@ -662,8 +653,6 @@ Congo (Kinshasa)
 18 marzo
 14 agosto
 21 novembre
-10 novembre
-12 dicembre
 
 8
 
@@ -706,8 +695,6 @@ Entrata in vigore
 1996 A
 1995 A
 1985 A
-1983 A
-2002 A
 
 16 gennaio
 16 febbraio
@@ -746,8 +733,6 @@ Entrata in vigore
 18 settembre
 14 febbraio
 21 maggio
-10 maggio
-12 giugno
 
 1994
 1990
@@ -786,11 +771,9 @@ Entrata in vigore
 1996
 1996
 1986
-1984
-2003
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -805,6 +788,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -819,6 +804,7 @@ El Salvador
 Emirati Arabi Uniti
 Estonia
 Etiopia
+Figi
 Filippine
 Finlandia
 Francia
@@ -838,18 +824,15 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
 Irlanda*
 Islanda
 Isole Cook
 Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
-Laos
-Lesotho
 
+10 novembre
+12 dicembre
 15 gennaio
 15 dicembre
 20 settembre
@@ -864,6 +847,7 @@ Lesotho
 9 marzo
 18 gennaio
 8 aprile
+30 luglio
 11 dicembre
 7 agosto
 24 febbraio
@@ -883,22 +867,19 @@ Lesotho
 24 luglio
 21 ottobre
 18 gennaio
+20 dicembre
 16 febbraio
 19 maggio
 10 aprile
 7 maggio
 27 febbraio
-5 maggio
-23 febbraio
-18 settembre
-17 gennaio
-18 novembre
-20 maggio
 
 12
 
 Entrata in vigore
 
+1983 A
+2002 A
 1982
 1983 A
 1989
@@ -913,6 +894,7 @@ Entrata in vigore
 1983 A
 1993 A
 1994 A
+2008 A
 1986 A
 1980
 1984 A
@@ -932,18 +914,17 @@ Entrata in vigore
 1986 A
 1986 A
 1988 A
+2006 A
 1995
 1999
 1987
 2002 A
 1986
-1992 S
-1999 A
-1992 S
-1985 A
-1980
-1994 A
 
+10 maggio
+1984
+12 giugno
+2003
 15 luglio
 1982
 15 giugno
@@ -968,6 +949,8 @@ Entrata in vigore
 1993
 8 ottobre
 1994
+30 gennaio
+2009
 11 giugno
 1987
 7 febbraio
@@ -1004,6 +987,8 @@ Entrata in vigore
 1987
 18 luglio
 1988
+20 giugno
+2007
 16 agosto
 1995
 19 novembre 1999
@@ -1012,17 +997,8 @@ Entrata in vigore
 7 novembre 2002
 27 agosto
 1986
-21 dicembre 1991
-23 agosto
-1999
-21 dicembre 1991
-17 luglio
-1985
-18 maggio
-1981
-20 novembre 1994
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 Stati partecipanti
 
@@ -1031,6 +1007,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
+Laos
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -1069,11 +1051,13 @@ Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
-Akrotiri e Dhekelia
-Anguilla
-Bermuda
 
+5 maggio
+23 febbraio
+18 settembre
+17 gennaio
+18 novembre
+20 maggio
 24 dicembre
 23 luglio
 30 giugno
@@ -1112,15 +1096,17 @@ Bermuda
 23 ottobre
 27 maggio
 5 gennaio
-28 gennaio
-2 luglio
-2 luglio
-2 luglio
 
 0.518.522
 
 Entrata in vigore
 
+1992 S
+1999 A
+1992 S
+1985 A
+1980
+1994 A
 1991 A
 1997 A
 1988 A
@@ -1159,11 +1145,13 @@ Entrata in vigore
 1991
 1992
 2005 A
-1998
-2002
-2002
-2002
 
+21 dicembre
+23 agosto
+21 dicembre
+17 luglio
+18 maggio
+20 novembre
 24 giugno
 23 gennaio
 30 dicembre
@@ -1202,11 +1190,13 @@ Entrata in vigore
 23 aprile
 27 novembre
 5 luglio
-28 luglio
-2 gennaio
-2 gennaio
-2 gennaio
 
+1991
+1999
+1991
+1985
+1981
+1994
 1992
 1998
 1988
@@ -1245,11 +1235,6 @@ Entrata in vigore
 1992
 1992
 2005
-1998
-2003
-2003
-2003
-
 13
 
 0.518.522
@@ -1263,6 +1248,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito
+28 gennaio
+Akrotiri e Dhekelia
+2 luglio
+Anguilla
+2 luglio
+Bermuda
+2 luglio
 Georgia del Sud e Isole Sandwich
 del Sud
 2 luglio
@@ -1334,21 +1327,25 @@ Svezia
 31 agosto
 Svizzera
 17 febbraio
-Swaziland
-2 novembre
-Tagikistan
-13 gennaio
-Tanzania
-15 febbraio
-Timor-Leste
-12 aprile
-Togo
-21 giugno
-Tonga
-20 gennaio
+
 14
 
 Entrata in vigore
+
+1998
+2002
+2002
+2002
+
+28 luglio
+2 gennaio
+2 gennaio
+2 gennaio
+
+1998
+2003
+2003
+2003
 
 2002
 
@@ -1411,12 +1408,6 @@ Entrata in vigore
 1985 A
 1979
 1982
-1995 A
-1993 S
-1983 A
-2005 A
-1984
-2003 A
 
 2 gennaio
 17 gennaio
@@ -1443,12 +1434,6 @@ Entrata in vigore
 16 giugno
 29 febbraio
 17 agosto
-2 maggio
-21 dicembre
-15 agosto
-12 ottobre
-21 dicembre
-20 luglio
 
 2003
 1985
@@ -1475,14 +1460,8 @@ Entrata in vigore
 1986
 1980
 1982
-1996
-1991
-1983
-2005
-1984
-2003
 
-Protezione delle vittime dei conflitti armati non internazionali – Prot. II
+Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 Stati partecipanti
 
@@ -1491,6 +1470,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Swaziland
+Tagikistan
+Tanzania
+Timor-Leste
+Togo
+Tonga
 Trinidad e Tobago
 Tunisia
 Turkmenistan
@@ -1505,6 +1490,12 @@ Yemen
 Zambia
 Zimbabwe
 
+2 novembre
+13 gennaio
+15 febbraio
+12 aprile
+21 giugno
+20 gennaio
 20 luglio
 9 agosto
 10 aprile
@@ -1530,6 +1521,12 @@ c
 
 Entrata in vigore
 
+1995 A
+1993 S
+1983 A
+2005 A
+1984
+2003 A
 2001 A
 1979
 1992 S
@@ -1544,6 +1541,12 @@ Entrata in vigore
 1995 A
 1992 A
 
+2 maggio
+21 dicembre
+15 agosto
+12 ottobre
+21 dicembre
+20 luglio
 20 gennaio
 9 febbraio
 26 dicembre
@@ -1558,6 +1561,12 @@ Entrata in vigore
 4 novembre
 19 aprile
 
+1996
+1991
+1983
+2005
+1984
+2003
 2002
 1980
 1991
