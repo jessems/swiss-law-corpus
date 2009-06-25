@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer nicht internationaler bewaffneter Konflikte (Protokoll II)"
 lang: "de"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20060914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20060914-de-pdf-a.pdf"
+version: "2009-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20090626/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20090626-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,12 +23,13 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 28. November 2006)
+(Stand am 26. Juni 2009)
 
 Präambel
 Die Hohen Vertragsparteien,
-eingedenk dessen, dass die humanitären Grundsätze, die in dem den Genfer Abkommen vom 12. August 19493 gemeinsamen Art. 3 niedergelegt sind, die Grundlage für die Achtung der menschlichen Person im Fall eines nicht internationalen
-bewaffneten Konflikts darstellen,
+eingedenk dessen, dass die humanitären Grundsätze, die in dem den Genfer
+Abkommen vom 12. August 19493 gemeinsamen Art. 3 niedergelegt sind, die
+Grundlage für die Achtung der menschlichen Person im Fall eines nicht internationalen bewaffneten Konflikts darstellen,
 sowie eingedenk dessen, dass die internationalen Übereinkünfte über die Menschenrechte der menschlichen Person einen grundlegenden Schutz bieten,
 unter Betonung der Notwendigkeit, den Opfern dieser bewaffneten Konflikte einen
 besseren Schutz zu sichern,
@@ -46,15 +47,14 @@ für seine Anwendung zu ändern, findet auf alle bewaffneten Konflikte Anwendung
 die von Art. 1 des Zusatzprotokolls zu den Genfer Abkommen vorn 12. August 1949
 
 AS 1982 1432; BBl 1981 I 953
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. b des BB vom 9. Okt. 1981 (SR 518.52)
 3
 SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
 4
 SR 0.518.521
-1
 
 1
 
@@ -66,7 +66,8 @@ Schutz der Kriegsopfer
 erfasst sind und die im Hoheitsgebiet einer Hohen Vertragspartei zwischen deren
 Streitkräften und abtrünnigen Streitkräften oder anderen organisierten bewaffneten
 Gruppen stattfinden, die unter einer verantwortlichen Führung eine solche Kontrolle
-über einen Teil des Hoheitsgebiets der Hohen Vertragspartei ausüben, dass sie anhaltende, koordinierte Kampfhandlungen durchführen und dieses Protokoll anzuwenden vermögen.
+über einen Teil des Hoheitsgebiets der Hohen Vertragspartei ausüben, dass sie
+anhaltende, koordinierte Kampfhandlungen durchführen und dieses Protokoll anzuwenden vermögen.
 2. Dieses Protokoll findet nicht auf Fälle innerer Unruhen und Spannungen wie
 Tumulte, vereinzelt auftretende Gewalttaten und andere ähnliche Handlungen Anwendung, die nicht als bewaffnete Konflikte gelten.
 Art. 2
@@ -77,7 +78,8 @@ Persönlicher Anwendungsbereich
 Religion oder Glauben, politischen oder sonstigen Anschauungen, nationaler oder
 sozialer Herkunft, Vermögen, Geburt oder sonstiger Stellung oder auf irgendeinem
 anderen ähnlichen Unterscheidungsmerkmal beruhende nachteilige Unterscheidung
-(im folgenden als «nachteilige Unterscheidung» bezeichnet) auf alle Personen Anwendung, die von einem bewaffneten Konflikt im Sinne des Artikels 1 betroffen
+(im folgenden als «nachteilige Unterscheidung» bezeichnet) auf alle Personen
+Anwendung, die von einem bewaffneten Konflikt im Sinne des Artikels 1 betroffen
 sind.
 2. Mit Beendigung des bewaffneten Konflikts geniessen alle Personen, die aus
 Gründen im Zusammenhang mit dem Konflikt einem Entzug oder einer Beschränkung ihrer Freiheit unterworfen waren, sowie alle Personen, die nach dem Konflikt
@@ -89,7 +91,8 @@ Nichtintervention
 
 1. Dieses Protokoll darf nicht zur Beeinträchtigung der Souveränität eines Staates
 oder der Verantwortung der Regierung herangezogen werden, mit allen rechtmässigen Mitteln die öffentliche Ordnung im Staat aufrechtzuerhalten oder wiederherzustellen oder die nationale Einheit und territoriale Unversehrtheit des Staates zu verteidigen.
-2. Dieses Protokoll darf nicht zur Rechtfertigung einer wie immer begründeten unmittelbaren oder mittelbaren Intervention in den bewaffneten Konflikt oder in die
+2. Dieses Protokoll darf nicht zur Rechtfertigung einer wie immer begründeten
+unmittelbaren oder mittelbaren Intervention in den bewaffneten Konflikt oder in die
 inneren oder äusseren Angelegenheiten der Hohen Vertragspartei herangezogen
 werden, in deren Hoheitsgebiet dieser Konflikt stattfindet.
 
@@ -110,8 +113,10 @@ Art. 4
 Grundlegende Garantien
 
 1. Alle Personen, die nicht unmittelbar oder nicht mehr an Feindseligkeiten teilnehmen, haben, gleichviel ob ihnen die Freiheit entzogen ist oder nicht, Anspruch
-auf Achtung ihrer Person, ihrer Ehre, ihrer Überzeugungen und ihrer religiösen Gepflogenheiten. Sie werden unter allen Umständen mit Menschlichkeit und ohne jede
-nachteilige Unterscheidung behandelt. Es ist verboten, den Befehl zu erteilen, niemanden am Leben zu lassen.
+auf Achtung ihrer Person, ihrer Ehre, ihrer Überzeugungen und ihrer religiösen
+Gepflogenheiten. Sie werden unter allen Umständen mit Menschlichkeit und ohne
+jede nachteilige Unterscheidung behandelt. Es ist verboten, den Befehl zu erteilen,
+niemanden am Leben zu lassen.
 2. Unbeschadet der allgemeinen Gültigkeit der vorstehenden Bestimmungen sind
 und bleiben in Bezug auf die in Absatz 1 genannten Personen jederzeit und überall
 verboten
@@ -151,7 +156,8 @@ h) die Androhung einer dieser Handlungen.
 3. Kindern wird die Pflege und Hilfe zuteil, deren sie bedürfen, insbesondere
 a)
 
-erhalten sie die Erziehung, einschliesslich der religiösen und sittlichen Erziehung, die den Wünschen ihrer Eltern oder – bei deren Fehlen – der Personen entspricht, die für sie zu sorgen haben;
+erhalten sie die Erziehung, einschliesslich der religiösen und sittlichen
+Erziehung, die den Wünschen ihrer Eltern oder – bei deren Fehlen – der Personen entspricht, die für sie zu sorgen haben;
 
 b)
 
@@ -169,14 +175,14 @@ gilt der in diesem Art. für Kinder unter fünfzehn Jahren vorgesehene besondere
 
 e)
 
-werden bei Bedarf Massnahmen getroffen - nach Möglichkeit mit Zustimmung der Eltern oder der Personen, die nach Gesetz oder Brauch in erster
+werden bei Bedarf Massnahmen getroffen – nach Möglichkeit mit Zustimmung der Eltern oder der Personen, die nach Gesetz oder Brauch in erster
 3
 
 0.518.522
 
 Schutz der Kriegsopfer
 
-Linie für die Kinder zu sorgen haben -, um diese vorübergehend aus dem
+Linie für die Kinder zu sorgen haben –, um diese vorübergehend aus dem
 Gebiet, in dem Feindseligkeiten stattfinden, in ein sichereres Gebiet des
 Landes zu evakuieren und ihnen die für ihre Sicherheit und ihr Wohlergehen
 verantwortlichen Personen mitzugeben.
@@ -195,7 +201,9 @@ b)
 
 die in diesem Absatz genannten Personen werden im gleichen Umfang wie
 die örtliche Zivilbevölkerung mit Lebensmitteln und Trinkwasser versorgt:
-ihnen werden Gesundheitsfürsorge und Hygiene sowie Schutz vor den Unbilden der Witterung und den Gefahren des bewaffneten Konflikts gewährleistet;
+ihnen werden Gesundheitsfürsorge und Hygiene sowie Schutz vor den
+Unbilden der Witterung und den Gefahren des bewaffneten Konflikts
+gewährleistet;
 
 c)
 
@@ -225,8 +233,9 @@ denen der Männer getrennt sind, und unterstehen der unmittelbaren Überwachung 
 
 b)
 
-sie sind befugt, Briefe und Postkarten abzuschicken und zu empfangen; deren Anzahl kann von der zuständigen Behörde beschränkt werden, wenn sie
-es für erforderlich hält;
+sie sind befugt, Briefe und Postkarten abzuschicken und zu empfangen;
+deren Anzahl kann von der zuständigen Behörde beschränkt werden, wenn
+sie es für erforderlich hält;
 
 c)
 
@@ -251,14 +260,16 @@ Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
 schen Verfahren zu unterziehen, das nicht durch ihren Gesundheitszustand
 geboten ist und das nicht mit den allgemein anerkannten und unter entsprechenden medizinischen Umständen auf freie Personen angewandten medizinischen Grundsätzen im Einklang steht.
 3. Personen, die von Absatz 1 nicht erfasst sind, deren Freiheit jedoch aus Gründen
-im Zusammenhang mit dem bewaffneten Konflikt in irgendeiner Weise eingeschränkt ist, werden nach Art. 4 sowie nach Absatz 1 Buchstaben a, c und d und Absatz 2 Buchstabe b des vorliegenden Artikels mit Menschlichkeit behandelt.
+im Zusammenhang mit dem bewaffneten Konflikt in irgendeiner Weise eingeschränkt ist, werden nach Art. 4 sowie nach Absatz 1 Buchstaben a, c und d und
+Absatz 2 Buchstabe b des vorliegenden Artikels mit Menschlichkeit behandelt.
 4. Wird beschlossen, Personen freizulassen, denen die Freiheit entzogen wurde, so
 treffen diejenigen, die den entsprechenden Beschluss fassen, die notwendigen Massnahmen, um die Sicherheit dieser Personen zu gewährleisten.
 Art. 6
 
 Strafverfolgung
 
-1. Dieser Artikel findet auf die Verfolgung und Bestrafung solcher Straftaten Anwendung, die mit dem bewaffneten Konflikt im Zusammenhang stehen.
+1. Dieser Artikel findet auf die Verfolgung und Bestrafung solcher Straftaten
+Anwendung, die mit dem bewaffneten Konflikt im Zusammenhang stehen.
 2. Gegen eine Person, die für schuldig befunden wurde, eine Straftat begangen zu
 haben, darf eine Verurteilung nur in einem Urteil ausgesprochen und nur auf Grund
 eines Urteils eine Strafe vollstreckt werden, dieses Urteil muss von einem Gericht
@@ -307,7 +318,8 @@ Schutz der Kriegsopfer
 4. Die Todesstrafe darf nicht gegen Personen ausgesprochen werden, die bei Begehung der Straftat noch nicht achtzehn Jahre alt waren; sie darf nicht an schwangeren
 Frauen und Müttern kleiner Kinder vollstreckt werden.
 5. Bei Beendigung der Feindseligkeiten bemühen sich die an der Macht befindlichen Stellen, denjenigen Personen eine möglichst weitgehende Amnestie zu gewähren, die am bewaffneten Konflikt teilgenommen haben oder denen aus Gründen im
-Zusammenhang mit dem Konflikt die Freiheit entzogen wurde, gleichviel ob sie interniert oder in Haft gehalten sind.
+Zusammenhang mit dem Konflikt die Freiheit entzogen wurde, gleichviel ob sie
+interniert oder in Haft gehalten sind.
 
 Teil III
 Verwundete, Kranke und Schiffbrüchige
@@ -318,7 +330,8 @@ Schutz und Pflege
 1. Alle Verwundeten, Kranken und Schiffbrüchigen werden geschont und geschützt,
 gleichviel ob sie am bewaffneten Konflikt teilgenommen haben oder nicht.
 2. Sie werden unter allen Umständen mit Menschlichkeit behandelt und erhalten so
-umfassend und so schnell wie möglich die für ihren Zustand erforderliche medizinische Pflege und Betreuung. Aus anderen als medizinischen Gründen darf kein Unterschied zwischen ihnen gemacht werden.
+umfassend und so schnell wie möglich die für ihren Zustand erforderliche medizinische Pflege und Betreuung. Aus anderen als medizinischen Gründen darf kein
+Unterschied zwischen ihnen gemacht werden.
 Art. 8
 
 Suche
@@ -342,7 +355,8 @@ Art. 10
 Allgemeiner Schutz der ärztlichen Aufgabe
 
 1. Niemand darf bestraft werden, weil er eine ärztliche Tätigkeit ausgeübt hat, die
-mit dem ärztlichen Ehrenkodex im Einklang steht, gleichviel unter welchen Umständen und zu wessen Nutzen sie ausgeübt worden ist.
+mit dem ärztlichen Ehrenkodex im Einklang steht, gleichviel unter welchen
+Umständen und zu wessen Nutzen sie ausgeübt worden ist.
 
 6
 
@@ -365,7 +379,8 @@ Schutz von Sanitätseinheiten und -transportmitteln
 
 1. Sanitätseinheiten und -transportmittel werden jederzeit geschont und geschützt
 und dürfen nicht angegriffen werden.
-2. Der Sanitätseinheiten und -transportmitteln gebührende Schutz darf nur dann enden, wenn diese ausserhalb ihrer humanitären Bestimmung zu feindlichen Handlungen verwendet werden. Jedoch endet der Schutz erst, nachdem eine Warnung, die
+2. Der Sanitätseinheiten und -transportmitteln gebührende Schutz darf nur dann
+enden, wenn diese ausserhalb ihrer humanitären Bestimmung zu feindlichen Handlungen verwendet werden. Jedoch endet der Schutz erst, nachdem eine Warnung, die
 möglichst eine angemessene Frist setzt, unbeachtet geblieben ist.
 Art. 12
 
@@ -386,7 +401,8 @@ vor den von Kampfhandlungen ausgehenden Gefahren. Um diesem Schutz Wirksamkeit z
 2. Weder die Zivilbevölkerung als solche noch einzelne Zivilpersonen dürfen das
 Ziel von Angriffen sein. Die Anwendung oder Androhung von Gewalt mit dem
 hauptsächlichen Ziel, Schrecken unter der Zivilbevölkerung zu verbreiten, ist verboten.
-3. Zivilpersonen geniessen den durch diesen Teil gewährten Schutz, sofern und solange sie nicht unmittelbar an Feindseligkeiten teilnehmen.
+3. Zivilpersonen geniessen den durch diesen Teil gewährten Schutz, sofern und
+solange sie nicht unmittelbar an Feindseligkeiten teilnehmen.
 
 7
 
@@ -399,7 +415,8 @@ Schutz der für die Zivilbevölkerung lebensnotwendigen Objekte
 
 Das Aushungern von Zivilpersonen als Mittel der Kriegführung ist verboten. Es ist
 daher verboten, für die Zivilbevölkerung lebensnotwendige Objekte wie Nahrungsmittel, zur Erzeugung von Nahrungsmitteln genutzte landwirtschaftliche Gebiete,
-Ernte- und Viehbestände, Trinkwasserversorgungsanlagen und -vorräte sowie Bewässerungsanlagen zu diesem Zweck anzugreifen, zu zerstören, zu entfernen oder
+Ernte- und Viehbestände, Trinkwasserversorgungsanlagen und -vorräte sowie
+Bewässerungsanlagen zu diesem Zweck anzugreifen, zu zerstören, zu entfernen oder
 unbrauchbar zu machen.
 Art. 15
 
@@ -422,7 +439,8 @@ Art. 17
 Verbot von Zwangsverlegungen
 
 1. Die Verlegung der Zivilbevölkerung darf nicht aus Gründen im Zusammenhang
-mit dem Konflikt angeordnet werden, sofern dies nicht im Hinblick auf die Sicherheit der betreffenden Zivilpersonen oder aus zwingenden militärischen Gründen geboten ist. Muss eine solche Verlegung vorgenommen werden, so sind alle durchführbaren Massnahmen zu treffen, damit die Zivilbevölkerung am Aufnahmeort
+mit dem Konflikt angeordnet werden, sofern dies nicht im Hinblick auf die Sicherheit der betreffenden Zivilpersonen oder aus zwingenden militärischen Gründen
+geboten ist. Muss eine solche Verlegung vorgenommen werden, so sind alle durchführbaren Massnahmen zu treffen, damit die Zivilbevölkerung am Aufnahmeort
 befriedigende Bedingungen in Bezug auf Unterbringung, Hygiene, Gesundheit,
 Sicherheit und Ernährung vorfindet.
 2. Zivilpersonen dürfen nicht gezwungen werden, ihr eigenes Gebiet aus Gründen
@@ -433,7 +451,8 @@ Hilfsgesellschaften und Hilfsaktionen
 
 1. Die im Hoheitsgebiet der Hohen Vertragspartei gelegenen Hilfsgesellschaften,
 wie die Organisationen des Roten Kreuzes (Roten Halbmonds, Roten Löwen mit
-Roter Sonne) können ihre Dienste anbieten, um ihre herkömmlichen Aufgaben gegenüber den Opfern des bewaffneten Konflikts zu erfüllen. Die Zivilbevölkerung
+Roter Sonne) können ihre Dienste anbieten, um ihre herkömmlichen Aufgaben
+gegenüber den Opfern des bewaffneten Konflikts zu erfüllen. Die Zivilbevölkerung
 kann auch von sich aus ihre Bereitschaft erklären, Verwundete, Kranke und Schiffbrüchige zu bergen und zu pflegen.
 
 6
@@ -489,7 +508,8 @@ Art. 24
 Änderung
 
 1. Jede Hohe Vertragspartei kann Änderungen dieses Protokolls vorschlagen. Der
-Wortlaut jedes Änderungsvorschlags wird dem Depositar mitgeteilt; dieser beschliesst nach Konsultierung aller Hohen Vertragsparteien und des Internationalen
+Wortlaut jedes Änderungsvorschlags wird dem Depositar mitgeteilt; dieser
+beschliesst nach Konsultierung aller Hohen Vertragsparteien und des Internationalen
 Komitees vom Roten Kreuz, ob eine Konferenz zur Prüfung des Änderungsvorschlags einberufen werden soll.
 
 9
@@ -501,7 +521,10 @@ Schutz der Kriegsopfer
 2. Der Depositar lädt zu dieser Konferenz alle Hohen Vertragsparteien sowie die
 Vertragsparteien der Abkommen ein, gleichviel ob sie dieses Protokoll unterzeichnet
 haben oder nicht.
-Art. 25 Kündigung
+Art. 25
+
+Kündigung
+
 1. Kündigt eine Hohe Vertragspartei dieses Protokoll, so wird die Kündigung erst
 sechs Monate nach Eingang der Kündigungsurkunde wirksam. Ist jedoch bei Ablauf
 der sechs Monate für die kündigende Partei die in Art. 1 genannte Situation eingetreten, so wird die Kündigung erst bei Beendigung des bewaffneten Konflikts wirksam. Personen, die aus Gründen im Zusammenhang mit dem Konflikt einem Freiheitsentzug oder einer Freiheitsbeschränkung unterworfen waren, geniessen jedoch
@@ -549,16 +572,19 @@ beglaubigte Abschriften.
 
 SR 0.120
 
-Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
-
 0.518.522
 
-Geltungsbereich am 14. September 20068
+Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
+
+Geltungsbereich am 26. Juni 20098
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten*
 Albanien
@@ -593,179 +619,126 @@ Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark
-Deutschland*
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
 
 9. Oktober
+1992
 16. Juli
+1993 B
 16. August
+1989 B
 6. Oktober
+1986 B
 24. Juli
-26. November
+1986 B
+26. November 1986 B
 7. Juni
+1993 B
 8. April
+1994 B
 21. Juni
+1991
 10. April
+1980 B
 30. Oktober
-8. September
+1986 B
+8. September 1980 B
 19. Februar
+1990 B
 23. Oktober
+1989
 20. Mai
+1986
 29. Juni
+1984 B
 28. Mai
-8. Dezember
-31. Dezember
+1986 B
+8. Dezember 1983 B
+31. Dezember 1992 N
 23. Mai
+1979 B
 5. Mai
+1992 B
 14. Oktober
-26. September
+1991 B
+26. September 1989
 20. Oktober
+1987
 10. Juni
+1993 B
 24. April
-14. September
+1991
+14. September 1983 B
 14. April
+1999
 31. Mai
+1999
 7. Mai
-15. Dezember
-20. September
+2002 B
+15. Dezember 1983 B
+20. September 1989
 17. Juni
-14. Februar
-25. April
+1982
+
+9. April
+1993
+16. Januar
+1994
+16. Februar
+1990
+6. April
+1987
+24. Januar
+1987
 26. Mai
-8. April
-10. April
-23. November
+1987
+7. Dezember 1993
+8. Oktober
+1994
+21. Dezember 1991
+10. Oktober
+1980
+30. April
+1987
+8. März
+1981
+19. August
+1990
+23. April
+1990
+20. November 1986
+29. Dezember 1984
+28. November 1986
+8. Juni
+1984
+6. März
+1992
+23. November 1979
+5. November 1992
+14. April
+1992
+26. März
+1990
+20. April
+1988
+10. Dezember 1993
+24. Oktober
+1991
+14. März
+1984
+1. Juli
+1997
+20. Dezember 1999
+7. November 2002
+15. Juni
+1984
+20. März
+1990
+17. Dezember 1982
 
 8
 
-Inkrafttreten
-
-1992
-1993 B
-1989 B
-1986 B
-1986 B
-1986 B
-1993 B
-1994 B
-1991
-1980 B
-1986 B
-1980 B
-1990 B
-1989
-1986
-1984 B
-1986 B
-1983 B
-1992 N
-1979 B
-1992 B
-1991 B
-1989
-1987
-1993 B
-1991
-1983 B
-1999
-1999
-2002 B
-1983 B
-1989
-1982
-1991
-1996 B
-1994 B
-1991 B
-1979
-1978
-
-9. April
-16. Januar
-16. Februar
-6. April
-24. Januar
-26. Mai
-7. Dezember
-8. Oktober
-21. Dezember
-10. Oktober
-30. April
-8. März
-19. August
-23. April
-20. November
-29. Dezember
-28. November
-8. Juni
-6. März
-23. November
-5. November
-14. April
-26. März
-20. April
-10. Dezember
-24. Oktober
-14. März
-1. Juli
-20. Dezember
-7. November
-15. Juni
-20. März
-17. Dezember
-14. August
-25. Oktober
-26. November
-8. Oktober
-10. Oktober
-23. Mai
-
-1993
-1994
-1990
-1987
-1987
-1987
-1993
-1994
-1991
-1980
-1987
-1981
-1990
-1990
-1986
-1984
-1986
-1984
-1992
-1979
-1992
-1992
-1990
-1988
-1993
-1991
-1984
-1997
-1999
-2002
-1984
-1990
-1982
-1991
-1996
-1994
-1991
-1979
-1979
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 11
 
@@ -777,9 +750,19 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Deutschland*
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
 Estland
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -792,6 +775,7 @@ Guatemala
 Guinea
 Guinea-Bissau
 Guyana
+Haiti
 Heiliger Stuhl
 Honduras
 Irland*
@@ -815,6 +799,182 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
+
+14. Februar
+1991
+25. April
+1996 B
+26. Mai
+1994 B
+8. April
+1991 B
+10. April
+1979
+23. November 1978
+18. Januar
+1993 B
+30. Juli
+2008 B
+7. August
+1980
+24. Februar
+1984 B
+8. April
+1980 B
+12. Januar
+1989 B
+14. September 1993 B
+28. Februar
+1978
+23. September 1998 B
+15. Februar
+1993 B
+19. Oktober
+1987
+11. Juli
+1984 B
+21. Oktober
+1986 B
+18. Januar
+1988 B
+20. Dezember 2006 B
+21. November 1985
+16. Februar
+1995
+19. Mai
+1999
+10. April
+1987
+27. Februar
+1986
+29. Juli
+1986 B
+31. August
+2004 B
+17. April
+1990
+1. Mai
+1979
+14. Januar
+1998 B
+16. März
+1984 B
+20. November 1990
+16. März
+1995 B
+5. Mai
+1992 N
+5. Januar
+2005 B
+23. Februar
+1999 B
+18. September 1992 N
+14. August
+1995 B
+21. November 1985 B
+10. November 1983 B
+12. Dezember 2002 B
+15. Januar
+1982
+11. Mai
+1992 N
+
+14. August
+1991
+25. Oktober
+1996
+26. November 1994
+8. Oktober
+1991
+10. Oktober
+1979
+23. Mai
+1979
+18. Juli
+1993
+30. Januar
+2009
+7. Februar
+1981
+24. August
+1984
+8. Oktober
+1980
+12. Juli
+1989
+14. März
+1994
+7. Dezember 1978
+23. März
+1999
+15. August
+1993
+19. April
+1988
+11. Januar
+1985
+21. April
+1987
+18. Juli
+1988
+20. Juni
+2007
+21. Mai
+1986
+16. August
+1995
+19. November 1999
+10. Oktober
+1987
+27. August
+1986
+29. Januar
+1987
+28. Februar
+2005
+17. Oktober
+1990
+1. November 1979
+14. Juli
+1998
+16. September 1984
+20. Mai
+1991
+16. September 1995
+21. Dezember 1991
+5. Juli
+2005
+23. August
+1999
+21. Dezember 1991
+14. Februar
+1996
+21. Mai
+1986
+10. Mai
+1984
+12. Juni
+2003
+15. Juli
+1982
+8. Oktober
+1991
+
+12
+
+0.518.522
+
+Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Kuba
 Kuwait
 Laos
@@ -823,199 +983,6 @@ Lettland
 Libanon
 Liberia
 Libyen
-
-18. Januar
-7. August
-24. Februar
-8. April
-12. Januar
-14. September
-28. Februar
-23. September
-15. Februar
-19. Oktober
-11. Juli
-21. Oktober
-18. Januar
-21. November
-16. Februar
-19. Mai
-10. April
-27. Februar
-29. Juli
-31. August
-17. April
-1. Mai
-14. Januar
-16. März
-20. November
-16. März
-5. Mai
-5. Januar
-23. Februar
-18. September
-14. August
-21. November
-10. November
-12. Dezember
-15. Januar
-11. Mai
-23. Juni
-17. Januar
-18. November
-20. Mai
-24. Dezember
-23. Juli
-30. Juni
-7. Juni
-
-12
-
-Inkrafttreten
-
-1993 B
-1980
-1984 B
-1980 B
-1989 B
-1993 B
-1978
-1998 B
-1993 B
-1987
-1984 B
-1986 B
-1988 B
-1985
-1995
-1999
-1987
-1986
-1986 B
-2004 B
-1990
-1979
-1998 B
-1984 B
-1990
-1995 B
-1992 N
-2005 B
-1999 B
-1992 N
-1995 B
-1985 B
-1983 B
-2002 B
-1982
-1992 N
-1999 B
-1985 B
-1980
-1994 B
-1991 B
-1997 B
-1988 B
-1978 B
-
-18. Juli
-7. Februar
-24. August
-8. Oktober
-12. Juli
-14. März
-7. Dezember
-23. März
-15. August
-19. April
-11. Januar
-21. April
-18. Juli
-21. Mai
-16. August
-19. November
-10. Oktober
-27. August
-29. Januar
-28. Februar
-17. Oktober
-1. November
-14. Juli
-16. September
-20. Mai
-16. September
-21. Dezember
-5. Juli
-23. August
-21. Dezember
-14. Februar
-21. Mai
-10. Mai
-12. Juni
-15. Juli
-8. Oktober
-23. Dezember
-17. Juli
-18. Mai
-20. November
-24. Juni
-23. Januar
-30. Dezember
-7. Dezember
-
-1993
-1981
-1984
-1980
-1989
-1994
-1978
-1999
-1993
-1988
-1985
-1987
-1988
-1986
-1995
-1999
-1987
-1986
-1987
-2005
-1990
-1979
-1998
-1984
-1991
-1995
-1991
-2005
-1999
-1991
-1996
-1986
-1984
-2003
-1982
-1991
-1999
-1985
-1981
-1994
-1992
-1998
-1988
-1978
-
-Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Liechtenstein*
 Litauen
 Luxemburg
@@ -1052,6 +1019,170 @@ Philippinen
 Polen
 Portugal
 Ruanda
+
+23. Juni
+1999 B
+17. Januar
+1985 B
+18. November 1980
+20. Mai
+1994 B
+24. Dezember 1991 B
+23. Juli
+1997 B
+30. Juni
+1988 B
+7. Juni
+1978 B
+10. August
+1989
+13. Juli
+2000 B
+29. August
+1989
+8. Mai
+1992
+7. Oktober
+1991 B
+3. September 1991 B
+8. Februar
+1989 B
+17. April
+1989 B
+14. März
+1980 B
+22. März
+1982 B
+1. September 1993 N
+19. September 1995 B
+24. Mai
+1993 B
+7. Januar
+2000 B
+6. Dezember 1995
+12. November 2002 B
+18. Oktober
+1983 B
+27. Juni
+2006 B
+8. Februar
+1988
+19. Juli
+1999
+26. Juni
+1987
+26. Juni
+1987
+26. Juni
+1987
+8. Juni
+1979
+10. Oktober
+1988 B
+14. Dezember 1981
+29. März
+1984 B
+13. August
+1982
+25. Juni
+1996 B
+18. September 1995
+30. November 1990 B
+14. Juli
+1989
+11. Dezember 1986 B
+23. Oktober
+1991
+27. Mai
+1992
+19. November 1984 B
+
+23. Dezember 1999
+17. Juli
+1985
+18. Mai
+1981
+20. November 1994
+24. Juni
+1992
+23. Januar
+1998
+30. Dezember 1988
+7. Dezember 1978
+10. Februar
+1990
+13. Januar
+2001
+28. Februar
+1990
+8. November 1992
+7. April
+1992
+3. März
+1992
+8. August
+1989
+17. Oktober
+1989
+14. September 1980
+22. September 1982
+8. September 1991
+19. März
+1996
+24. November 1993
+7. Juli
+2000
+6. Juni
+1996
+12. Mai
+2003
+18. April
+1984
+27. Dezember 2006
+8. August
+1988
+19. Januar
+2000
+26. Dezember 1987
+26. Dezember 1987
+26. Dezember 1987
+8. Dezember 1979
+10. April
+1989
+14. Juni
+1982
+29. September 1984
+13. Februar
+1983
+25. Dezember 1996
+18. März
+1996
+30. Mai
+1991
+14. Januar
+1990
+11. Juni
+1987
+23. April
+1992
+27. November 1992
+19. Mai
+1985
+13
+
+0.518.522
+
+Schutz der Kriegsopfer
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Rumänien
 Russland
 Salomoninseln
@@ -1060,196 +1191,6 @@ Samoa
 San Marino
 St. Kitts und Nevis
 St. Lucia
-
-10. August
-13. Juli
-29. August
-8. Mai
-7. Oktober
-3. September
-8. Februar
-17. April
-14. März
-22. März
-1. September
-19. September
-24. Mai
-7. Januar
-6. Dezember
-12. November
-18. Oktober
-27. Juni
-8. Februar
-19. Juli
-26. Juni
-26. Juni
-26. Juni
-8. Juni
-10. Oktober
-14. Dezember
-29. März
-13. August
-25. Juni
-18. September
-30. November
-14. Juli
-11. Dezember
-23. Oktober
-27. Mai
-19. November
-21. Juni
-29. September
-19. September
-4. Mai
-23. August
-5. April
-14. Februar
-7. Oktober
-
-0.518.522
-
-Inkrafttreten
-
-1989
-2000 B
-1989
-1992
-1991 B
-1991 B
-1989 B
-1989 B
-1980 B
-1982 B
-1993 N
-1995 B
-1993 B
-2000 B
-1995
-2002 B
-1983 B
-2006 B
-1988
-1999
-1987
-1987
-1987
-1979
-1988 B
-1981
-1984 B
-1982
-1996 B
-1995
-1990 B
-1989
-1986 B
-1991
-1992
-1984 B
-1990
-1989
-1988 B
-1995 B
-1984 B
-1994
-1986 B
-1982 B
-
-10. Februar
-13. Januar
-28. Februar
-8. November
-7. April
-3. März
-8. August
-17. Oktober
-14. September
-22. September
-8. September
-19. März
-24. November
-7. Juli
-6. Juni
-12. Mai
-18. April
-27. Dezember
-8. August
-19. Januar
-26. Dezember
-26. Dezember
-26. Dezember
-8. Dezember
-10. April
-14. Juni
-29. September
-13. Februar
-25. Dezember
-18. März
-30. Mai
-14. Januar
-11. Juni
-23. April
-27. November
-19. Mai
-21. Dezember
-29. März
-19. März
-4. November
-23. Februar
-5. Oktober
-14. August
-7. April
-
-1990
-2001
-1990
-1992
-1992
-1992
-1989
-1989
-1980
-1982
-1991
-1996
-1993
-2000
-1996
-2003
-1984
-2006
-1988
-2000
-1987
-1987
-1987
-1979
-1989
-1982
-1984
-1983
-1996
-1996
-1991
-1990
-1987
-1992
-1992
-1985
-1990
-1990
-1989
-1995
-1985
-1994
-1986
-1983
-13
-
-0.518.522
-
-Vertragsstaaten
-
 St. Vincent und die
 Grenadinen
 São Tomé und Príncipe
@@ -1286,194 +1227,168 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Akrotiri und Dhekelia
-Anguilla
-Bermudas
-Britische Jungferninseln
-Britisches AntarktisTerritorium
+
+21. Juni
+1990
+29. September 1989
+19. September 1988 B
+4. Mai
+1995 B
+23. August
+1984 B
+5. April
+1994
+14. Februar
+1986 B
+7. Oktober
+1982 B
+
+21. Dezember 1990
+29. März
+1990
+19. März
+1989
+4. November 1995
+23. Februar
+1985
+5. Oktober
+1994
+14. August
+1986
+7. April
+1983
+
+8. April
+1983 B
+5. Juli
+1996 B
+28. November 2001 B
+31. August
+1979
+17. Februar
+1982
+7. Mai
+1985
+16. Oktober
+2001 N
+8. November 1984 B
+21. Oktober
+1986 B
+19. Oktober
+1992 B
+2. April
+1993 N
+26. März
+1992 N
+21. April
+1989
+21. November 1995 B
+13. Juli
+2006 B
+16. Dezember 1985 B
+2. November 1995 B
+13. Januar
+1993 N
+15. Februar
+1983 B
+12. April
+2005 B
+21. Juni
+1984
+20. Januar
+2003 B
+20. Juli
+2001 B
+17. Januar
+1997 B
+5. Februar
+1993 N
+9. August
+1979
+10. April
+1992 N
+13. März
+1991 B
+25. Januar
+1990
+12. April
+1989
+13. Dezember 1985 B
+8. Oktober
+1993 B
+28. Februar
+1985 B
+23. Juli
+1998 B
+9. März
+1983 B
+
+8. Oktober
+1983
+5. Januar
+1997
+28. Mai
+2002
+29. Februar
+1980
+17. August
+1982
+7. November 1985
+27. April
+1992
+8. Mai
+1985
+21. April
+1987
+19. April
+1993
+1. Januar
+1993
+25. Juni
+1991
+21. Oktober
+1989
+21. Mai
+1996
+13. Januar
+2007
+16. Juni
+1986
+2. Mai
+1996
+21. Dezember 1991
+15. August
+1983
+12. Oktober
+2005
+21. Dezember 1984
+20. Juli
+2003
+20. Januar
+2002
+17. Juli
+1997
+1. Januar
+1993
+9. Februar
+1980
+26. Dezember 1991
+13. September 1991
+25. Juli
+1990
+12. Oktober
+1989
+13. Juni
+1986
+8. April
+1994
+28. August
+1985
+23. Januar
+1999
+9. September 1983
 
 14
-
-Schutz der Kriegsopfer
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-8. April
-5. Juli
-28. November
-31. August
-17. Februar
-7. Mai
-16. Oktober
-8. November
-21. Oktober
-19. Oktober
-2. April
-26. März
-21. April
-21. November
-13. Juli
-16. Dezember
-2. November
-13. Januar
-15. Februar
-12. April
-21. Juni
-20. Januar
-20. Juli
-17. Januar
-5. Februar
-9. August
-10. April
-13. März
-25. Januar
-12. April
-13. Dezember
-8. Oktober
-28. Februar
-23. Juli
-9. März
-28. Januar
-2. Juli
-2. Juli
-2. Juli
-2. Juli
-
-1983 B
-1996 B
-2001 B
-1979
-1982
-1985
-2001 N
-1984 B
-1986 B
-1992 B
-1993 N
-1992 N
-1989
-1995 B
-2006 B
-1985 B
-1995 B
-1993 N
-1983 B
-2005 B
-1984
-2003 B
-2001 B
-1997 B
-1993 N
-1979
-1992 N
-1991 B
-1990
-1989
-1985 B
-1993 B
-1985 B
-1998 B
-1983 B
-1998
-2002
-2002
-2002
-2002
-
-8. Oktober
-5. Januar
-28. Mai
-29. Februar
-17. August
-7. November
-27. April
-8. Mai
-21. April
-19. April
-1. Januar
-25. Juni
-21. Oktober
-21. Mai
-13. Januar
-16. Juni
-2. Mai
-21. Dezember
-15. August
-12. Oktober
-21. Dezember
-20. Juli
-20. Januar
-17. Juli
-1. Januar
-9. Februar
-26. Dezember
-13. September
-25. Juli
-12. Oktober
-13. Juni
-8. April
-28. August
-23. Januar
-9. September
-28. Juli
-2. Januar
-2. Januar
-2. Januar
-2. Januar
-
-1983
-1997
-2002
-1980
-1982
-1985
-1992
-1985
-1987
-1993
-1993
-1991
-1989
-1996
-2007
-1986
-1996
-1991
-1983
-2005
-1984
-2003
-2002
-1997
-1993
-1980
-1991
-1991
-1990
-1989
-1986
-1994
-1985
-1999
-1983
-1998
-2003
-2003
-2003
-2003
-
-2. Juli
-
-2002
-
-2. Januar
-
-2003
 
 0.518.522
 
@@ -1483,32 +1398,35 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Britisches Territorium im
+Vereinigtes Königreich
+28. Januar
+Akrotiri und Dhekelia
 2. Juli
+Anguilla
+2. Juli
+Bermudas
+2. Juli
+Britische Jungferninseln
+2. Juli
+Britisches Antarktis-Territorium 2. Juli
+Britisches Territorium im
 Indischen Ozean
 Falklandinseln
-2. Juli
 Kaimaninseln
-2. Juli
 Montserrat
-2. Juli
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
-2. Juli
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-2. Juli
 Südgeorgien und Südliche
 Sandwichinseln
-2. Juli
 Turks- und Caicosinseln
-2. Juli
-Zentralafrikanische Republik 17. Juli
+Zentralafrikanische Republik
 Zypern
-18. März
 *
 **
 
@@ -1518,6 +1436,32 @@ c
 
 Inkrafttreten
 
+1998
+2002
+2002
+2002
+2002
+2002
+
+28. Juli
+2. Januar
+2. Januar
+2. Januar
+2. Januar
+2. Januar
+
+1998
+2003
+2003
+2003
+2003
+2003
+
+2. Juli
+2. Juli
+2. Juli
+2. Juli
+
 2002
 2002
 2002
@@ -1533,17 +1477,26 @@ Inkrafttreten
 2003
 2003
 
-2002
-
-2. Januar
-
-2003
+2. Juli
 
 2002
 
 2. Januar
 
 2003
+
+2. Juli
+
+2002
+
+2. Januar
+
+2003
+
+2. Juli
+2. Juli
+17. Juli
+18. März
 
 2002
 2002
@@ -1551,22 +1504,19 @@ Inkrafttreten
 1996 B
 
 2. Januar
+2003
 2. Januar
+2003
 17. Januar
-18. September
-
-2003
-2003
 1985
-1996
+18. September 1996
 
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite des Internationalen
-Komitees vom Roten Kreuz: http:www.icrc.org/dih.nsf/WEB?OpenNavigator eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+Die französischen und englischen Texte können auf der Internetseite des Internationalen
+Komitees vom Roten Kreuz: http:www.icrc.org eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Auf Grund einer Erklärung der Volksrepublik China vom 14. April 1999 ist das Protokoll
 seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
 Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Protokoll
