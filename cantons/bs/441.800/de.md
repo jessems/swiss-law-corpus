@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.800"
 title: "Studierenden-Ordnung der Universität Basel"
 lang: "de"
-version: "2006-10-22"
-source: "https://www.lexfind.ch/tolv/10008/de"
+version: "2009-06-28"
+source: "https://www.lexfind.ch/tolv/10009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2761"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ StudierendenO
 Studierenden-Ordnung der Universität Basel
 Vom 18. Mai 2005
 Vom Universitätsrat genehmigt am 23. Juni 2005
-Die Regenz der Universität Basel, gestützt auf § 11 lit. m–o des Universitätsstatuts vom 6. März 19961), beschliesst:
+Die Regenz der Universität Basel, gestützt auf § 12 lit. m und n des
+Statuts der Universität Basel vom 12. Dezember 20071), beschliesst:2)
 
 i. geltungsbereich und gegenstand
 Geltungsbereich
@@ -49,13 +50,15 @@ g) die studentischen Vereine.
 2
 Für Studierende, die an der Universität Basel angestellt sind, bleiben
 die arbeitsrechtlichen Bestimmungen und Vereinbarungen vorbehalten.
-
 1)
+2)
 
 SG 440.110.
+Ingress in der Fassung des Beschlusses der Regenz vom 8. 4. 2009 (wirksam seit
+28. 6. 2009).
 
 1
-1. 1. 2007 75
+1. 7. 2009 82
 
 441.800
 
@@ -95,18 +98,17 @@ erworben wurden.
 Die Anrechnung erfolgt nicht automatisch, sondern auf Antrag an
 die Fakultät. Die Fakultät rechnet diese Studienleistungen dann an,
 wenn die Fähigkeiten und Kenntnisse inhaltlicher Bestandteil des gewünschten Studiengangs der Universität Basel sind.
+Mobilität
+§ 6. Studierende können Kreditpunkte aufgrund eines Learning
+Agreements bzw. eines Studienabkommens ausserhalb der Universität
+Basel erwerben und diese Kreditpunkte an den Studiengang anrechnen
+lassen.
 
 2
 
 StudierendenO
 
 441.800
-
-Mobilität
-§ 6. Studierende können Kreditpunkte aufgrund eines Learning
-Agreements bzw. eines Studienabkommens ausserhalb der Universität
-Basel erwerben und diese Kreditpunkte an den Studiengang anrechnen
-lassen.
 
 iii. allgemeine rechte und pflichten der studierenden
 Benützungsrechte und verfassungsmässige Rechte
@@ -133,7 +135,7 @@ der Universität in geeigneter Form mitgeteilt.
 Die Studierenden erhalten regelmässig eine Datenabschrift über bestandene bzw. nicht bestandene Leistungsüberprüfungen und den aktuellen Stand der erworbenen Kreditpunkte.
 
 3
-1. 1. 2007 75
+1. 7. 2009 82
 
 441.800
 
@@ -189,7 +191,7 @@ veröffentlicht werden.
 3
 Wer an einer schweizerischen oder ausländischen Hochschule endgültig vom Weiterstudium in einem Studiengang ausgeschlossen worden ist, wird in der Regel nicht zum Studium im vergleichbaren Studiengang zugelassen.
 Allgemeines
-§ 14. Die Zulassung zum Studium setzt eine fristgerechte Anmeldung zum gewünschten Studium voraus.
+§ 14.3) Die Zulassung zum Studium setzt eine fristgerechte Anmeldung zum gewünschten Studium voraus.
 2
 Studienbewerberinnen und Studienbewerber, die über ein ausländisches Reifezeugnis der Sekundarstufe II verfügen, das nicht an einer
 Schule erworben wurde, deren offizielle Hauptunterrichtssprache
@@ -202,6 +204,10 @@ Universität Basel.
 Das Erfordernis des Nachweises ausreichender Deutschkenntnisse
 gilt nicht für Studierende in Mobilitäts- und Austauschprogrammen.
 5
+Sieht die Zulassung zum Studium den Nachweis ausreichender
+Kenntnisse einer anderen Sprache vor, so kann das Rektorat auch für
+den Nachweis dieser Sprachen Reglemente erlassen.
+6
 Die Daten der Immatrikulierten werden ausschliesslich für universitäre Zwecke verwendet.
 Zulassung zum Bachelorstudium
 § 15. Die Zulassung zum Bachelorstudium erfolgt gemäss den geltenden Zulassungsrichtlinien und setzt ein anerkanntes Reifezeugnis oder
@@ -215,31 +221,61 @@ Es können keine universitären Abschlussprüfungen abgelegt werden.
 Die Gaststudierenden haben im übrigen die Rechte und Pflichten der
 Studierenden.
 
+3)
+
+§ 14: Abs. 5 beigefügt durch Beschluss der Regenz vom 8. 4. 2009 (wirksam seit
+28. 6. 2009); dadurch wurde der bisherige Abs. 5 zu Abs. 6.
+
 5
-1. 1. 2007 75
+1. 7. 2009 82
 
 441.800
 
 Universität: Organisation · Behörden · Personal
 
 Zulassung zum Masterstudium
-§ 16. Die Zulassung zum Masterstudium setzt einen Bachelorabschluss im Umfang von 180 KP einer von der Universität Basel anerkannten Hochschule voraus.
+§ 16.4) Die Zulassung zum Masterstudium setzt einen Bachelorabschluss im Umfang von 180 Kreditpunkten einer von der Universität
+Basel anerkannten Hochschule voraus.
 2
-Inhaberinnen und Inhaber eines Bachelorabschlusses einer schweizerischen universitären Hochschule werden zu den universitären konsekutiven Master-Studiengängen in der entsprechenden Studienrichtung ohne zusätzliche Anforderungen zugelassen.
+Die Zulassung zum Masterstudium erfolgt auf Antrag der Prüfungskommission der Fakultät. Diese empfiehlt dem Rektorat die Zulassung. Eine allfällige Zulassungsverfügung ergeht vom Rektorat.
 3
-Die Zulassung für alle übrigen Bewerberinnen und Bewerber erfolgt
-nicht automatisch, sondern auf Antrag der Prüfungskommission der
-Fakultät. Diese empfiehlt dem Rektorat die Zulassung. Die Zulassungsverfügung ergeht vom Rektorat.
+Ein Bachelorabschluss einer anerkannten Hochschule berechtigt nur
+zum Masterstudium, wenn dieser im Hochschulsystem seines Erwerbs
+die Zulassung zum gewünschten Masterstudium erlaubt. Es kann der
+Nachweis eines Studienplatzes verlangt werden.
 4
-Wird ein Bachelorabschluss von der Fakultät nur teilweise als äquivalent anerkannt, kann die Zulassung zum Masterstudium mit der Auflage erfolgen, Kreditpunkte aus dem Bachelorstudiengang nachzuholen. Dies ist jedoch nur möglich, wenn die Auflagen 30 KP nicht überschreiten.
+Inhaberinnen und Inhaber eines Bachelorabschlusses einer schweizerischen universitären Hochschule werden zu den universitären konsekutiven Master-Studiengängen in der entsprechenden Studienrichtung ohne zusätzliche Anforderungen zugelassen. Der Abschluss des
+Masterstudiums kann jedoch vom Nachweis zusätzlicher Kenntnisse
+und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben worden sind. Der Umfang der fehlenden
+Studienleistungen wird in Kreditpunkten (höchstens 30) festgelegt und
+als Auflage verfügt.
 5
-Wird ein Bachelorabschluss einer anerkannten Hochschule für die
-Zulassung zu einem bestimmten Masterstudiengang nicht als äquivalent beurteilt (Abs. 4), kann die Fakultät eine Zulassung zur Vorbereitung auf das Masterstudium beantragen, um die fehlenden Kenntnisse
-und Fähigkeiten zu erwerben. Das Rektorat kann eine bedingte Zulassung beschliessen. Dabei gelten sinngemäss die Bestimmungen für
-Gaststudierende gemäss § 15 Abs. 2 dieser Ordnung.
+Inhaberinnen und Inhaber eines Bachelorabschlusses einer schweizerischen Fachhochschule oder Pädagogischen Hochschule werden zu
+den universitären konsekutiven Masterstudiengängen in der entsprechenden Studienrichtung zugelassen, sofern die Zulassungsvoraussetzungen für das Masterstudium im eigenen Hochschultyp erfüllt sind
+und höchstens Studienleistungen im Umfang von 60 KP nachgeholt
+werden müssen. Die fehlenden Studienleistungen werden in Kreditpunkten festgelegt und als Auflage verfügt. Wenn Studienleistungen im
+Umfang von mehr als 60 KP fehlen, ist vor dem Eintritt ins Masterstudium ein einschlägiges Bachelorstudium zu absolvieren.
 6
+Wird ein Bachelorabschluss von der Fakultät nur teilweise als äquivalent anerkannt, kann die Zulassung zum Masterstudium mit der Auflage erfolgen, Kreditpunkte aus dem Bachelorstudiengang nachzuholen. Dies ist jedoch nur möglich, wenn die Auflagen 30 KP nicht überschreiten.
+7
+Wird ein Bachelorabschluss einer anerkannten Hochschule für die
+Zulassung zu einem bestimmten Masterstudiengang nicht als äquivalent beurteilt, kann die Fakultät eine Zulassung zur Vorbereitung auf
+das Masterstudium beantragen, um die fehlenden Kenntnisse und Fähigkeiten zu erwerben. Das Rektorat kann eine bedingte Zulassung beschliessen. Dabei gelten sinngemäss die Bestimmungen für Gaststudierende gemäss § 15 Abs. 2 dieser Ordnung.
+8
 Auf Antrag der Fakultät kann das Rektorat Studienbewerberinnen
 und Studienbewerber für Masterstudiengänge, deren Unterrichtssprache hauptsächlich Englisch ist, vom Nachweis ausreichender Deutschkenntnisse befreien.
+
+4)
+
+6
+
+§ 16 in der Fassung des Beschlusses der Regenz vom 8. 4. 2009 (wirksam seit
+28. 6. 2009).
+
+StudierendenO
+
+441.800
+
 Zulassung zum Doktorat bzw. Graduiertenausbildung
 § 17. Die Zulassung zum Doktorat bzw. Graduiertenausbildung setzt
 einen anerkannten universitären Masterabschluss einer von der Universität Basel anerkannten Hochschule voraus.
@@ -252,22 +288,16 @@ eingeschrieben.
 Doktorierende in Promotionsstudiengängen sind in der Regel vom
 Nachweis ausreichender Deutschkenntnisse befreit, sofern die jeweilige Fakultät nicht das Ablegen der Deutschprüfung beantragt.
 
-6
-
-StudierendenO
-
-441.800
-
 v. anmeldung, immatrikulation und einschreibung
 Immatrikulationspflicht
-§ 18. Die Studierenden müssen sich für diejenige Zeit an der Universität Basel immatrikulieren, in der sie Leistungen der Universität beanspruchen.2)
+§ 18. Die Studierenden müssen sich für diejenige Zeit an der Universität Basel immatrikulieren, in der sie Leistungen der Universität beanspruchen.5)
 2
 Kreditpunkte können nur von Immatrikulierten erworben werden.
 Zuständigkeit
 § 19. Die Immatrikulation erfolgt durch das Rektorat.
 Anmeldung zum Studium
 § 20. In jedem Semester findet eine Immatrikulation statt. Der Anmeldetermin für das Frühjahrsemester ist der 30. November und für
-das Herbstsemester der 30. April. Vorbehalten bleiben frühere Anmeldefristen für Studiengänge mit Zulassungsbeschränkungen.3)
+das Herbstsemester der 30. April. Vorbehalten bleiben frühere Anmeldefristen für Studiengänge mit Zulassungsbeschränkungen.6)
 2
 Die Studierenden müssen die Unterlagen für die Anmeldung und die
 Immatrikulation vollständig und wahrheitsgetreu ausfüllen sowie die
@@ -284,6 +314,21 @@ Studium behandelt.
 6
 Eine verspätete Anmeldung wird nur bearbeitet, wenn wichtige
 Gründe nachgewiesen werden können.
+5)
+
+Vorbehalten bleiben die für die Universitäten verbindlichen Bestimmungen
+der Schweizerischen Universitätskonferenz (SUK).
+6)
+§ 20 Abs. 1 in der Fassung des Beschlusses der Regenz vom 14. 6. 2006 (wirksam
+seit 22. 10. 2006).
+
+7
+1. 7. 2009 82
+
+441.800
+
+Universität: Organisation · Behörden · Personal
+
 Bedingte und mehrfache Immatrikulation
 § 21. Bewerberinnen und Bewerber, welche die Zulassungsbedingungen mit Ausnahme des Nachweises ausreichender Deutschkenntnisse erfüllen und die Deutschprüfung nicht beim ersten Versuch bestehen, können sich für die Dauer von höchstens einem Semester bedingt
 immatrikulieren.
@@ -294,21 +339,6 @@ Hochschulen bedarf der Bewilligung des Rektorats.
 Ist für einen bestimmten Studiengang der gleichzeitige Besuch mehrerer Hochschulen unerlässlich, so soll die Immatrikulation da vorgenommen werden, wo der Abschluss erworben wird.
 4
 Studierende können sich in begründeten Fällen in mehreren Studiengängen einschreiben.
-2)
-
-Vorbehalten bleiben die für die Universitäten verbindlichen Bestimmungen
-der Schweizerischen Universitätskonferenz (SUK).
-3)
-§ 20 Abs. 1 in der Fassung der Regenz vom 14. 6. 2006 (wirksam seit 22. 10.
-2006).
-
-7
-1. 1. 2007 75
-
-441.800
-
-Universität: Organisation · Behörden · Personal
-
 Verfahren der Immatrikulation
 § 22. Das Immatrikulationsverfahren wird mit der schriftlichen und
 fristgerechten Anmeldung eröffnet. Der Entscheid über die Zulassung
@@ -335,7 +365,15 @@ Verfahren der Einschreibung
 Die Studierenden melden dem Studiensekretariat Änderungen der
 Adresse, der persönlichen Daten sowie Wechsel des Studienganges.
 Die Studierenden sind verpflichtet, die Unterlagen für die Semestereinschreibung vollständig und wahrheitsgetreu auszufüllen.
+
+8
+
+StudierendenO
+
+441.800
+
 3
+
 Die Semestereinschreibung ist erst gültig, wenn die Studierenden die
 Semestergebühr bezahlt und sich für Lehrveranstaltungen eingeschrieben haben.
 4
@@ -349,13 +387,6 @@ Ein Antrag auf Annullierung der Einschreibung mit Rückzahlung
 der Semestergebühr muss spätestens bis drei Wochen nach Vorlesungsbeginn eingereicht werden.
 7
 Im Übrigen regelt das Rektorat das Verfahren der Semestereinschreibung.
-
-8
-
-StudierendenO
-
-441.800
-
 Mobilitätssemester
 § 26. Studierende haben die Möglichkeit, im Rahmen eines Austauschprogrammes ein oder zwei Semester an einer anderen Universität zu studieren.
 2
@@ -384,9 +415,8 @@ c) durch Ausschluss von der Universität wegen Pflichtverletzung
 nach § 7 dieser Ordnung.
 2
 Die Studierenden erhalten eine Abgangsbestätigung.
-
 9
-1. 1. 2007 75
+1. 7. 2009 82
 
 441.800
 
@@ -479,7 +509,7 @@ Grundsatz
 schweizerischen Zivilgesetzbuches.
 
 11
-1. 1. 2007 75
+1. 7. 2009 82
 
 441.800
 
@@ -549,8 +579,8 @@ Basel.
 
 xi. rechtsverfahren
 Rechtsschutz
-§ 44. Der Rechtsschutz richtet sich nach § 27 des Universitätsgesetzes
-vom 8. November 1995.
+§ 44.7) Der Rechtsschutz richtet sich nach dem Vertrag zwischen den
+Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006.
 
 xii. schlussbestimmungen
 Wirksamkeit
@@ -560,5 +590,10 @@ wirksam.
 Sie ersetzt die Studierenden-Ordnung der Universität Basel vom
 27. Oktober 1999.
 
+7)
+
+§ 44 in der Fassung des Beschlusses der Regenz vom 8. 4. 2009 (wirksam seit
+28. 6. 2009).
+
 13
-1. 1. 2007 75
+1. 7. 2009 82
