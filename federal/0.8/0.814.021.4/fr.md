@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2007-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20070912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20070912-fr-pdf-a.pdf"
+version: "2009-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20090630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20090630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 9 janvier 2008)
+(Etat le 9 août 2009)
 
 Art. 1
 
@@ -193,7 +193,7 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 9 janvier 20085
+Champ d’application le 9 août 20095
 Etats parties
 
 Ratification
@@ -204,15 +204,20 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Argentine
+Arménie
 Australie
 Autriche
 Bahamas
 Barbade
 Bélarus
 Belgique
+Belize
+Bénin
 Bhoutan
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -228,31 +233,31 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
+Costa Rica
 Croatie
 Cuba
 Danemarka
 Dominique
-Emirats arabes unis
-Erythrée
-Espagne
-Estonie
-Etats-Unis
-Fidji
 
 17 juin
 11 novembre
 25 mai
 6 août
 28 octobre
+26 janvier
 28 août
+18 décembre
 17 août
 23 septembre
 16 mars
 10 décembre
 13 mars
 6 avril
+17 janvier
+16 novembre
 23 août
 30 juin
+3 mars
 15 avril
 11 novembre
 18 octobre
@@ -267,15 +272,20 @@ Fidji
 2006 A
 2007
 2002
+2009 A
 2006
+2008
 2005
 2004
 2005
 2002 A
 2007
 2006
+2008
+2007
 2004 A
 2004
+2009 A
 2002 A
 2002
 2001
@@ -293,7 +303,11 @@ Fidji
 4 novembre 2007
 26 janvier
 2003
+26 avril
+2009
 26 novembre 2006
+18 mars
+2009
 15 novembre 2005
 22 décembre 2004
 14 juin
@@ -304,8 +318,14 @@ Fidji
 2007
 5 juillet
 2006
+16 avril
+2008
+14 février
+2008
 21 novembre 2004
 28 septembre 2004
+1er juin
+2009
 14 juillet
 2002
 9 février
@@ -327,16 +347,11 @@ Fidji
 23 mars
 13 décembre
 9 janvier
+1er décembre
 25 avril
 12 septembre
 24 septembre
 7 mars
-16 février
-5 juillet
-19 février
-22 décembre
-1er octobre
-19 février
 
 2002
 2002 A
@@ -344,16 +359,11 @@ Fidji
 2005 A
 2001 A
 2004
+2008
 2002
 2005
 2003
 2006 A
-2005 A
-2005 A
-2002
-2003
-2003
-2007 A
 
 23 juin
 2 mars
@@ -361,16 +371,11 @@ Fidji
 21 juin
 13 mars
 8 avril
+1er mars
 24 juillet
 11 décembre
 23 décembre
 5 juin
-17 mai
-3 octobre
-20 mai
-21 mars
-30 décembre
-20 mai
 
 5
 
@@ -382,19 +387,14 @@ Entrée en vigueur
 2005
 2002
 2004
+2009
 2002
 2005
 2003
 2006
-2005
-2005
-2002
-2004
-2003
-2007
 
-Une version du champ d'application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 5
 
@@ -407,21 +407,32 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Egypte
+El Salvador
+Emirats arabes unis
+Erythrée
+Espagne
+Estonie
+Etats-Unis
+Fidji
 Finlande
 France
 Gabon
+Gambie
 Ghana
 Grèce
 Grenade
 Guatemala
-Guinée-Bissau
 Guinée équatoriale
+Guinée-Bissau
+Guyana
 Honduras
 Hongrie
 Iles Cook
 Iles Marshall
 Inde
 Indonésie
+Iraq
 Irlande
 Islande
 Israël
@@ -434,40 +445,40 @@ Kiribati
 Koweït
 Laos
 Lettonie
+Liban
 Libéria
 Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
 Madagascar
-Malaisie
-Maldives
-Mali
-Malte
-Maurice
-Mexique
-Micronésie
-Moldova
-Monténégro
-Monaco
-Nauru
-Niger
 
+6 mars
+13 novembre
+16 février
+5 juillet
+19 février
+22 décembre
+1er octobre
+19 février
 18 juin
 25 juillet
 4 décembre
+30 avril
 8 août
 27 janvier
 12 janvier
 21 janvier
-12 novembre
 11 juillet
+12 novembre
+2 juin
 14 septembre
 23 avril
 22 décembre
 19 mai
 3 mars
 26 janvier
+25 juin
 6 octobre
 31 mars
 15 avril
@@ -480,44 +491,44 @@ Niger
 30 juillet
 28 juin
 9 juillet
+21 novembre
 30 novembre
 23 décembre
 17 mars
 22 janvier
 23 mai
 16 janvier
-26 octobre
-3 septembre
-25 mars
-22 décembre
-24 mars
-12 septembre
-27 novembre
-5 décembre
-23 octobre
-3 avril
-10 septembre
-25 août
 
 6
 
 Entrée en vigueur
 
+2009
+2007 A
+2005 A
+2005 A
+2002
+2003
+2003
+2007 A
 2001
 2003
 2000 A
+2008
 2005 A
 2006
 2004 A
 2002 A
-2002 A
 2007 A
+2002 A
+2008
 2007 A
 2002
 2003 A
 2004 A
 2003 A
 2006
+2008 A
 2005
 2004
 2004
@@ -530,40 +541,40 @@ Entrée en vigueur
 2007 A
 2006 A
 2004
+2008 A
 2004 A
 2003
 2004
 2001
 2002 A
 2002 A
-2001
-2002 A
-2004
-2003
-2003
-2007
-2001 A
-2006 A
-2006 S
-2003
-2004 A
-2005
 
+4 juin
+11 février
+17 mai
+3 octobre
+20 mai
+21 mars
+30 décembre
+20 mai
 25 février
 23 octobre
 25 février
+29 juillet
 6 novembre
 27 avril
 11 avril
 21 avril
-10 février
 9 octobre
+10 février
+31 août
 13 décembre
 22 juillet
 21 mars
 17 août
 1er juin
 26 avril
+23 septembre
 4 janvier
 29 juin
 14 juillet
@@ -576,40 +587,40 @@ Entrée en vigueur
 28 octobre
 26 septembre
 7 octobre
+19 février
 28 février
 22 mars
 15 juin
 25 février
 21 août
 16 avril
-25 février
-2 décembre
-23 juin
-21 mars
-22 juin
-11 décembre
-25 février
-5 mars
-3 juin
-2 juillet
-9 décembre
-23 novembre
 
+2009
+2008
+2005
+2005
+2002
+2004
+2003
+2007
 2002
 2003
 2002
+2008
 2005
 2006
 2004
 2002
-2003
 2007
+2003
+2008
 2007
 2002
 2004
 2004
 2003
 2006
+2008
 2006
 2004
 2004
@@ -622,24 +633,13 @@ Entrée en vigueur
 2007
 2006
 2004
+2009
 2005
 2004
 2004
 2002
 2002
 2002
-2002
-2002
-2004
-2004
-2003
-2007
-2002
-2007
-2006
-2003
-2004
-2005
 
 0.814.021.4
 
@@ -650,6 +650,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
+Maurice
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
+Monténégro
+Namibie
+Nauru
+Niger
 Nigéria
 Nioué
 Norvège
@@ -666,35 +681,35 @@ Pays-Basb *
 Philippines
 Pologne
 Portugal
+Qatar
+République centrafricaine
 République tchèque
 Roumanie
 Royaume-Uni
 Russie
 Rwanda
 Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
 Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Tanzanie
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
 
+26 octobre
+27 février
+3 septembre
+25 mars
+22 décembre
+24 mars
+12 septembre
+27 novembre
+5 décembre
+3 avril
+24 juin
+23 octobre
+1er octobre
+10 septembre
+25 août
 24 mai
 22 décembre
 29 novembre
@@ -711,37 +726,37 @@ Tunisie
 23 mai
 13 avril
 8 mai
+29 janvier
+29 mai
 9 mai
 17 novembre
 12 octobre
 14 décembre
 7 janvier
 12 décembre
+8 janvier
+23 avril
+5 mai
+11 mai
 4 octobre
-19 novembre
-8 octobre
-22 mars
-26 août
-29 août
-10 janvier
-22 mai
-23 janvier
-1er août
-18 mai
-27 novembre
-28 mars
-28 août
-29 mars
-16 décembre
-6 décembre
-14 novembre
-26 novembre
-26 novembre
-29 octobre
-16 mai
 
 Entrée en vigueur
 
+2001
+2009
+2002 A
+2004
+2003
+2003
+2007
+2001 A
+2006 A
+2003
+2008
+2006 S
+2007
+2004 A
+2005
 2004
 2003 A
 2001
@@ -758,35 +773,44 @@ Entrée en vigueur
 2006
 2006
 2006
+2009
+2008
 2001
 2005
 2001
 2005
 2004 A
 2001
+2009
+2009 A
+2008 A
+2009 A
 2001
-2001 A
-2003
-2005 A
-2002 A
-2001 A
-2007 A
-2002
-2003
-2001 A
-2004 A
-2002
-2002
-2002
-2006 A
-2005 A
-2002
-2006
-2001
-2003
-2003
-2005 A
 
+25 février
+2002
+28 mai
+2009
+2 décembre 2002
+23 juin
+2004
+21 mars
+2004
+22 juin
+2003
+11 décembre 2007
+25 février
+2002
+5 mars
+2007
+2 juillet
+2003
+22 septembre 2008
+3 juin
+2006
+30 décembre 2007
+9 décembre 2004
+23 novembre 2005
 22 août
 2004
 21 mars
@@ -818,6 +842,10 @@ Entrée en vigueur
 2006
 6 août
 2006
+29 avril
+2009
+27 août
+2008
 25 février
 2002
 15 février
@@ -830,48 +858,16 @@ Entrée en vigueur
 2004
 12 mars
 2002
+8 avril
+2009
+22 juillet
+2009
+3 août
+2008
+9 août
+2009
 25 février
 2002
-25 février
-2002
-6 janvier
-2004
-20 juin
-2005
-24 novembre 2002
-25 février
-2002
-10 avril
-2007
-20 août
-2002
-23 avril
-2003
-25 février
-2002
-16 août
-2004
-25 février
-2003
-26 juin
-2002
-26 novembre 2002
-27 juin
-2006
-16 mars
-2006
-6 mars
-2003
-12 février
-2007
-25 février
-2002
-24 février
-2004
-27 janvier
-2004
-14 août
-2005
 7
 
 0.814.021.4
@@ -883,6 +879,29 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Tadjikistan
+Tanzanie
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
@@ -891,6 +910,29 @@ Venezuela
 Vietnam
 Zambie
 
+19 novembre
+8 octobre
+22 mars
+26 août
+29 août
+10 janvier
+22 mai
+23 janvier
+1er août
+18 mai
+27 novembre
+28 mars
+28 août
+29 mars
+16 décembre
+7 mai
+6 décembre
+14 novembre
+26 novembre
+26 novembre
+29 octobre
+16 mai
+28 mars
 24 octobre
 4 octobre
 4 mai
@@ -908,6 +950,29 @@ b
 
 Entrée en vigueur
 
+2001 A
+2003
+2005 A
+2002 A
+2001 A
+2007 A
+2002
+2003
+2001 A
+2004 A
+2002
+2002
+2002
+2006 A
+2005 A
+2009 A
+2002
+2006
+2001
+2003
+2003
+2005 A
+2008 A
 2003
 2004
 2007
@@ -916,6 +981,29 @@ Entrée en vigueur
 2004
 2007 A
 
+25 février
+6 janvier
+20 juin
+24 novembre
+25 février
+10 avril
+20 août
+23 avril
+25 février
+16 août
+25 février
+26 juin
+26 novembre
+27 juin
+16 mars
+5 août
+6 mars
+12 février
+25 février
+24 février
+27 janvier
+14 août
+26 juin
 24 janvier
 2 janvier
 2 août
@@ -924,6 +1012,37 @@ Entrée en vigueur
 3 mars
 9 janvier
 
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+L’amendement ne s’applique pas aux Iles Féroé.
+Pour le Royaume en Europe.
+
+2002
+2004
+2005
+2002
+2002
+2007
+2002
+2003
+2002
+2004
+2003
+2002
+2002
+2006
+2006
+2009
+2003
+2007
+2002
+2004
+2004
+2005
+2008
 2004
 2005
 2007
@@ -931,11 +1050,3 @@ Entrée en vigueur
 2007
 2005
 2008
-
-Déclarations.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
-être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-L’amendement ne s’applique pas aux Iles Féroé.
-Pour le Royaume en Europe.

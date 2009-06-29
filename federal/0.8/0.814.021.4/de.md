@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2007-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20070912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20070912-de-pdf-a.pdf"
+version: "2009-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20090630/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20090630-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 9. Januar 2008)
+(Stand am 9. August 2009)
 
 Art. 1
 
@@ -190,7 +190,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 9. Januar 20084
+Geltungsbereich am 9. August 20094
 Vertragsstaaten
 
 Ratifikation
@@ -201,25 +201,33 @@ Nachfolgeerklärung
 Inkrafttreten
 
 Afghanistan
+Ägypten
 Albanien
 Algerien
+Andorra
 Äquatorialguinea
 Argentinien
+Armenien
 Australien
 Bahamas
 Barbados
 Belarus
 Belgien
+Belize
+Benin
 Bhutan
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
 Chile
 Cook-Inseln
+Costa Rica
 Dänemarka
 Deutschland
 Dominica
+El Salvador
 Eritrea
 Estland
 Europäische Gemeinschaft
@@ -228,27 +236,24 @@ Fidschi
 Finnland
 Frankreich
 Gabun
+Gambia
 Ghana
-Grenada
-Griechenland
-Guatemala
-Guinea-Bissau
-Honduras
-Indien
-Indonesien
-Irland
-Island
 
 17. Juni
 2004 B
+6. März
+2009
 25. Mai
 2006 B
 6. August
 2007
+26. Januar
+2009 B
 11. Juli
 2007 B
 28. August
 2006
+18. Dezember 2008
 17. August
 2005
 16. März
@@ -258,10 +263,15 @@ Island
 2007
 6. April
 2006
+17. Januar
+2008
+16. November 2007
 23. August
 2004 B
 30. Juni
 2004
+3. März
+2009 B
 15. April
 2002 B
 11. November 2002
@@ -270,22 +280,30 @@ Island
 3. Mai
 2000
 22. Dezember 2003 B
+1. Dezember 2008
 24. September 2003
 28. Oktober
 2002
 7. März
 2006 B
+13. November 2007 B
 5. Juli
 2005 B
 22. Dezember 2003
 
 15. September 2004
+4. Juni
+2009
 23. August
 2006
 4. November 2007
+26. April
+2009
 9. Oktober
 2007
 26. November 2006
+18. März
+2009
 15. November 2005
 14. Juni
 2005
@@ -295,8 +313,14 @@ Island
 2007
 5. Juli
 2006
+16. April
+2008
+14. Februar
+2008
 21. November 2004
 28. September 2004
+1. Juni
+2009
 14. Juli
 2002
 9. Februar
@@ -307,11 +331,15 @@ Island
 2002
 21. März
 2004
+1. März
+2009
 23. Dezember 2003
 26. Januar
 2003
 5. Juni
 2006
+11. Februar
+2008
 3. Oktober
 2005
 21. März
@@ -326,24 +354,10 @@ Island
 25. Juli
 2003
 4. Dezember 2000 B
+30. April
+2008
 8. August
 2005 B
-12. Januar
-2004 B
-27. Januar
-2006
-21. Januar
-2002 B
-12. November 2002 B
-14. September 2007 B
-3. März
-2003 B
-26. Januar
-2006
-6. Oktober
-2005
-31. März
-2004
 
 23. Juni
 2002
@@ -355,29 +369,14 @@ Island
 2003
 25. Februar
 2002
+29. Juli
+2008
 6. November 2005
-11. April
-2004
-27. April
-2006
-21. April
-2002
-10. Februar
-2003
-13. Dezember 2007
-1. Juni
-2003
-26. April
-2006
-4. Januar
-2006
-29. Juni
-2004
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -394,6 +393,18 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Grenada
+Griechenland
+Guatemala
+Guinea-Bissau
+Guyana
+Heiliger Stuhl*
+Honduras
+Indien
+Indonesien
+Irak
+Irland
+Island
 Israel
 Italien
 Jamaika
@@ -401,6 +412,7 @@ Japan
 Jordanien
 Kambodscha
 Kanada
+Katar
 Kirgisistan
 Kiribati
 Kolumbien
@@ -414,30 +426,39 @@ Kuba
 Kuwait
 Laos
 Lettland
+Libanon
 Liberia
 Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Malaysia
 Malediven
 Mali
-Malta
-Marshallinseln
-Mauritius
-Mazedonien
-Mikronesien
-Moldau
-Monaco
-Montenegro
-Namibia
-Nauru
-Neuseeland
-Tokelau
-Niederlande*b
-Niger
-Nigeria
 
+12. Januar
+2004 B
+27. Januar
+2006
+21. Januar
+2002 B
+12. November 2002 B
+2. Juni
+2008
+5. Mai
+2008 B
+14. September 2007 B
+3. März
+2003 B
+26. Januar
+2006
+25. Juni
+2008 B
+6. Oktober
+2005
+31. März
+2004
 15. April
 2004
 22. Oktober
@@ -451,6 +472,8 @@ Nigeria
 2007 B
 9. Februar
 2001
+29. Januar
+2009
 5. Oktober
 2005
 9. August
@@ -473,6 +496,7 @@ Nigeria
 2006 B
 9. Juli
 2004
+21. November 2008 B
 30. November 2004 B
 23. Dezember 2003
 17. März
@@ -481,37 +505,36 @@ Nigeria
 2001
 16. Januar
 2002 B
+27. Februar
+2009
 26. Oktober
 2001
 3. September 2002 B
 25. März
 2004
-22. Dezember 2003
-19. Mai
-2004 B
-24. März
-2003
-23. Mai
-2002 B
-27. November 2001 B
-5. Dezember 2006 B
-3. April
-2003
-23. Oktober
-2006 N
-1. Oktober
-2007
-10. September 2004 B
-8. Juni
-2001
-8. Juni
-2001
-13. November 2001
-25. August
-2005
-24. Mai
-2004
 
+11. April
+2004
+27. April
+2006
+21. April
+2002
+10. Februar
+2003
+31. August
+2008
+3. August
+2008
+13. Dezember 2007
+1. Juni
+2003
+26. April
+2006
+23. September 2008
+4. Januar
+2006
+29. Juni
+2004
 14. Juli
 2004
 20. Januar
@@ -524,6 +547,8 @@ Nigeria
 2007
 25. Februar
 2002
+29. April
+2009
 3. Januar
 2006
 7. November 2004
@@ -546,6 +571,8 @@ Nigeria
 26. September 2006
 7. Oktober
 2004
+19. Februar
+2009
 28. Februar
 2005
 22. März
@@ -556,37 +583,12 @@ Nigeria
 2002
 16. April
 2002
+28. Mai
+2009
 25. Februar
 2002
 2. Dezember 2002
 23. Juni
-2004
-21. März
-2004
-17. August
-2004
-22. Juni
-2003
-21. August
-2002
-25. Februar
-2002
-5. März
-2007
-2. Juli
-2003
-3. Juni
-2006
-30. Dezember 2007
-9. Dezember 2004
-25. Februar
-2002
-25. Februar
-2002
-25. Februar
-2002
-23. November 2005
-22. August
 2004
 
 6
@@ -604,6 +606,23 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Malta
+Marshallinseln
+Mauritius
+Mazedonien
+Mexiko
+Mikronesien
+Moldau
+Monaco
+Mongolei
+Montenegro
+Namibia
+Nauru
+Neuseeland
+Tokelau
+Niederlande*b
+Niger
+Nigeria
 Niue
 Norwegen
 Oman
@@ -620,6 +639,7 @@ Rumänien
 Russland
 Sambia
 Samoa
+San Marino
 São Tomé und Príncipe
 Schweden
 Schweiz
@@ -629,25 +649,35 @@ Seychellen
 Sierra Leone
 Singapur
 Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Lucia
-Südafrika
-Sudan
-Suriname
-Swasiland
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Tuvalu
 
+22. Dezember 2003
+19. Mai
+2004 B
+24. März
+2003
+23. Mai
+2002 B
+12. September 2007
+27. November 2001 B
+5. Dezember 2006 B
+3. April
+2003
+24. Juni
+2008
+23. Oktober
+2006 N
+1. Oktober
+2007
+10. September 2004 B
+8. Juni
+2001
+8. Juni
+2001
+13. November 2001
+25. August
+2005
+24. Mai
+2004
 22. Dezember 2003 B
 29. November 2001
 19. Januar
@@ -673,6 +703,8 @@ Tuvalu
 2007 B
 4. Oktober
 2001
+23. April
+2009 B
 19. November 2001 B
 28. März
 2002
@@ -690,35 +722,36 @@ Tuvalu
 2007 B
 22. Mai
 2002
-23. Januar
-2003
-1. August
-2001 B
-19. Februar
-2002
-27. November 2002
-12. Dezember 2001
-11. November 2004 B
-18. Mai
-2004 B
-29. März
-2006 B
-16. Dezember 2005 B
-6. Dezember 2002
-14. November 2006
-26. November 2001
-26. November 2003
-29. Oktober
-2003
-9. Mai
-2001
-16. Mai
-2005 B
-24. Oktober
-2003
-4. Oktober
-2004
 
+21. März
+2004
+17. August
+2004
+22. Juni
+2003
+21. August
+2002
+11. Dezember 2007
+25. Februar
+2002
+5. März
+2007
+2. Juli
+2003
+22. September 2008
+3. Juni
+2006
+30. Dezember 2007
+9. Dezember 2004
+25. Februar
+2002
+25. Februar
+2002
+25. Februar
+2002
+23. November 2005
+22. August
+2004
 21. März
 2004
 27. Februar
@@ -749,6 +782,8 @@ Tuvalu
 2008
 25. Februar
 2002
+22. Juli
+2009
 25. Februar
 2002
 26. Juni
@@ -765,42 +800,6 @@ Tuvalu
 2007
 20. August
 2002
-23. April
-2003
-25. Februar
-2002
-20. Mai
-2002
-25. Februar
-2003
-12. März
-2002
-9. Februar
-2005
-16. August
-2004
-27. Juni
-2006
-16. März
-2006
-6. März
-2003
-12. Februar
-2007
-25. Februar
-2002
-24. Februar
-2004
-27. Januar
-2004
-25. Februar
-2002
-14. August
-2005
-24. Januar
-2004
-2. Januar
-2005
 
 7
 
@@ -817,6 +816,28 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Slowenien
+Somalia
+Spanien
+St. Kitts und Nevis
+Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -827,8 +848,45 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
 Vietnam
+Zentralafrikanische Republik
 Zypern
 
+23. Januar
+2003
+1. August
+2001 B
+19. Februar
+2002
+8. Januar
+2009
+27. November 2002
+12. Dezember 2001
+11. Mai
+2009 B
+11. November 2004 B
+18. Mai
+2004 B
+29. März
+2006 B
+16. Dezember 2005 B
+7. Mai
+2009 B
+6. Dezember 2002
+14. November 2006
+26. November 2001
+26. November 2003
+29. Oktober
+2003
+9. Mai
+2001
+16. Mai
+2005 B
+24. Oktober
+2003
+28. März
+2008 B
+4. Oktober
+2004
 27. Juli
 2007 B
 4. Mai
@@ -846,8 +904,54 @@ Zypern
 12. Oktober
 2001
 3. Dezember 2004
+29. Mai
+2008
 2. September 2004
 
+23. April
+2003
+25. Februar
+2002
+20. Mai
+2002
+8. April
+2009
+25. Februar
+2003
+12. März
+2002
+9. August
+2009
+9. Februar
+2005
+16. August
+2004
+27. Juni
+2006
+16. März
+2006
+5. August
+2009
+6. März
+2003
+12. Februar
+2007
+25. Februar
+2002
+24. Februar
+2004
+27. Januar
+2004
+25. Februar
+2002
+14. August
+2005
+24. Januar
+2004
+26. Juni
+2008
+2. Januar
+2005
 25. Oktober
 2007
 2. August
@@ -866,6 +970,8 @@ Zypern
 2002
 3. März
 2005
+27. August
+2008
 1. Dezember 2004
 
 a
@@ -878,7 +984,6 @@ b
 Die Änd. gilt nicht für die Färöer.
 Für das Königreich in Europa.
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
