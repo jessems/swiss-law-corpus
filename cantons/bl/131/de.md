@@ -3,22 +3,13 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/13149/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/13153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "pdf"
 ---
 
-1
-
-131
-
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
-Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
-finden sind. > Mehr
-Erlasstitel
+Erlasstitel:
 
 Landratsgesetz
 
@@ -30,24 +21,24 @@ GS-Nr.
 
 32.131
 
-Gesetz
-über die Organisation und die Geschäftsführung des
-Landrats (Landratsgesetz)
-Vom 21. November 1994 1
-GS 32.58
+1
 
 Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 In Kraft seit
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 70 Absatz 1 der
-Kantonsverfassung 2 , beschliesst:
+131
+
+Gesetz
+über die Organisation und die Geschäftsführung des
+Landrats (Landratsgesetz)
 
 1. Juli 1995
 
-A.
-
-Beginn der Amtsperiode, Eröffnung und Anlobung
-
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
+finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -56,6 +47,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+10.12.2008
+
+36.1117
+
+01.07.2009
+
+LRV 2008-052
 
 07.02.2002
 
@@ -88,6 +87,15 @@ LRV 2000/090
 01.07.1998
 
 LRV 1996/272
+
+Vom 21. November 1994 1
+GS 32.58
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 70 Absatz 1 der
+Kantonsverfassung 2 , beschliesst:
+A.
+
+Beginn der Amtsperiode, Eröffnung und Anlobung
 
 §1
 Beginn der Amtsperiode
@@ -124,7 +132,7 @@ Ratskonferenz, der Kommissionen und der Fraktionen.
 In der Volksabstimmung vom 12. März 1995 angenommen.
 GS 29.276, SGS 100
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 2
 
@@ -241,7 +249,7 @@ bleiben vorbehalten.
 
 Aufgehoben durch das Schweizerische Bundesgericht am 28. April 1999 (GS 33.682), mit Wirkung ab 28. April 1999.
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 4
 C.
@@ -362,7 +370,7 @@ Der Landrat wählt die Mitglieder der ständigen Kommissionen.
 
 1
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 6
 
@@ -382,7 +390,7 @@ c. im Rahmen der parlamentarischen Oberaufsicht für die Abklärung spezieller
 Vorkommnisse (Parlamentarische Untersuchungskommissionen, §§ 64 ff.
 dieses Gesetzes).
 
-2
+3
 
 1
 
@@ -416,21 +424,22 @@ weitere Mitarbeiter und Mitarbeiterinnen aus der Verwaltung zu ihren Sitzungen e
 c. unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mitarbeiterinnen und Mitarbeiter der Gerichte zu ihren Sitzungen einladen.
 § 21
 Auskünfte und Aktenherausgabe
+1
 Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte zu
 erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben
 benötigen.
-
+2
+Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidentinnen und Präsidenten des Kantonsgerichts.3
 1
+2
+3
 
 131
 
-Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidentinnen und Präsidenten des Kantonsgerichts.1
-3
 Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung
 oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des
 Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des
 Büros steht auch den einzelnen Kommissionsmitgliedern zu.
-
 § 22
 Regeln für die Durchführung der Kommissionssitzungen
 Die Sitzungen der Kommissionen und deren Protokolle sind nicht öffentlich. Die
@@ -444,6 +453,7 @@ Die Kommissionsmitglieder dürfen sich in den Fraktionen unbeschränkt über die
 Kommissionssitzungen äussern.
 4
 Die Mitglieder des Regierungsrats und die Sachverständigen aus der Verwaltung können den Regierungsrat vollumfänglich über die Kommissionssitzungen informieren.
+
 1
 
 § 23
@@ -473,17 +483,11 @@ Die Mindestgrösse einer Fraktion beträgt fünf Mitglieder.
 Aufgaben
 Die Fraktionen erörtern die Ratsgeschäfte und bereiten die W ahlen vor.
 
-1
-2
-
+Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-1
-
-Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
-
-69 - 1.9.2002
+83 - 1.9.2009
 
 8
 
@@ -550,29 +554,14 @@ b. im Büro auf dessen Beschluss.
 
 Entspringt ein Geschäft ihrer Initiative, müssen sie beigezogen werden.
 
-IV.
-
-Parlamentsdienste
-
-§ 30
-Landeskanzlei
-1
-Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Ratsmitgliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende
-Aufgaben:
-a. sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
-b. sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats,
-des Büros, der Ratskonferenz und der Kommissionen;
-c. sie beschafft Dokumente für den Landrat und seine Kommissionen sowie für
-die Fraktionen und die Ratsmitglieder;
-
 2
 
 Der Landrat kann der Landeskanzlei weitere Aufgaben übertragen.
 
-§ 32
+§ 32 1
 Finanzkontrolle
 Die Finanzkontrolle steht dem Landrat und seinen Kommissionen gemäss den
-Bestimmungen des Finanzhaushaltsgesetzes zur Verfügung.
+Bestimmungen des Finanzkontrollgesetzes zur Verfügung.
 § 33
 Aufträge an auswärtige Sachverständige
 1
@@ -603,11 +592,30 @@ d. einen Bericht vorzulegen.
 
 1
 
+IV.
+
+Parlamentsdienste
+
+§ 30
+Landeskanzlei
+1
+Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Ratsmitgliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende
+Aufgaben:
+a. sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
+b. sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats,
+des Büros, der Ratskonferenz und der Kommissionen;
+c. sie beschafft Dokumente für den Landrat und seine Kommissionen sowie für
+die Fraktionen und die Ratsmitglieder;
+
 2
 
 Ratsmitglieder, Kommissionen und Fraktionen können dem Landrat Motionen
 unterbreiten.
-69 - 1.9.2002
+1
+
+Fassung vom 10. Dezember 2008 (GS 36.1124), in Kraft seit 1. Juli 2009.
+
+83 - 1.9.2009
 
 10
 
@@ -732,19 +740,22 @@ unterbreiten dem Landrat die Geschäfte in Form von Vorlagen oder Berichten.2
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 12
 
 131
 
+2
+
 13
+
+131
 
 Die Vorlagen bestehen aus dem Antrag und dem ihn begründenden schriftlichen Bericht.
 
-IV.
-
-2
+behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen
+enthält und keine besondere Rechtsform aufweist.
 
 § 431
 Rückzug
@@ -752,14 +763,6 @@ Der Regierungsrat und das Kantonsgericht können ihre Vorlagen, nachdem sie
 den Ratsmitgliedern zugestellt worden sind, nur mit Zustimmung des Büros
 zurückziehen.
 
-131
-Petitionen
-
-§ 47
-Begriff
-Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat
-behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen
-enthält und keine besondere Rechtsform aufweist.
 § 48
 
 III.
@@ -781,13 +784,23 @@ c. an den Regierungsrat zurückweisen.
 
 Der Regierungsrat berichtet dem Landrat am Ende der Amtsperiode über die
 Umsetzung des Regierungsprogramms.
-
 § 45
 Jahresprogramm
 1
 Der Regierungsrat unterbreitet dem Landrat für jedes Kalenderjahr seine Vorhaben und Ziele und berichtet dabei namentlich über beabsichtigte Gesetzgebungsarbeiten, Planungen und Vertragsverhandlungen.
 2
 Der Landrat nimmt vom Jahresprogramm Kenntnis (§ 65 Absatz 3 KV).
+
+§ 46
+Amtsbericht
+1
+Der Regierungsrat, die Gerichte, der Ombudsman und die selbständigen Verwaltungsbetriebe berichten dem Landrat jährlich im Amtsbericht über ihre Tätigkeit.
+2
+Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV).
+
+IV.
+
+Petitionen
 
 Weiterleitung oder Beantwortung von Petitionen durch die
 zuständige Kommission oder das Büro
@@ -830,22 +843,19 @@ Geschäfte verlangen.
 
 1
 
-§ 46
-Amtsbericht
-1
-Der Regierungsrat, die Gerichte, der Ombudsman und die selbständigen Verwaltungsbetriebe berichten dem Landrat jährlich im Amtsbericht über ihre Tätigkeit.
-2
-Der Landrat genehmigt die Amtsberichte (§ 67 Absatz 1 Buchstabe a KV).
-
 § 50
 Verhandlungsfähigkeit
 Damit der Landrat gültig beraten und beschliessen kann, muss die Mehrheit der
 Ratsmitglieder anwesend sein.
+
+§ 47
+Begriff
+Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat
 1
 
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 14
 II.
@@ -964,7 +974,7 @@ Für die W ahlen gilt im ersten W ahlgang das absolute Mehr der gültigen Stimme
 
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 16
 F.
@@ -1081,7 +1091,7 @@ Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 18
 
@@ -1208,7 +1218,7 @@ Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
 
-69 - 1.9.2002
+83 - 1.9.2009
 
 20
 
@@ -1249,7 +1259,7 @@ Das Gesetz vom 30. Oktober 1941 7 betreffend die Einführung des Schweizerischen
 Inkrafttreten
 Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli
 in Kraft9 .
-
+www.bl.ch/lex
 1
 2
 3
