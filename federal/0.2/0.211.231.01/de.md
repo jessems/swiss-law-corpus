@@ -4,8 +4,8 @@ sr: "0.211.231.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/181_191_191"
 title: "Übereinkommen vom 5. Oktober 1961 über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen"
 lang: "de"
-version: "2005-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20050920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20050920-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 27. September 19663
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Dezember 1966
 In Kraft getreten für die Schweiz am 4. Februar 1969
 
-(Stand am 18. Oktober 2005)
+(Stand am 1. Juli 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, gemeinsame Bestimmungen über die Zuständigkeit der
@@ -46,10 +46,10 @@ AS 1969 181; BBl 1966 I 349
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Im Rahmen seines sachlichen Anwendungsbereiches geht das Übereink. vom
-25. Okt. 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung dem
-vorliegenden Übereink. vor, soweit die Staaten Vertragsparteien beider Übereink. sind
-(Art. 34 des genannten Übereink. – SR 0.211.230.02).
+Im Rahmen seines sachlichen Anwendungsbereiches geht das Übereink. vom 25. Okt.
+1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung dem vorliegenden Übereink. vor, soweit die Staaten Vertragsparteien beider Übereink. sind (Art. 34 des
+genannten Übereink. – SR 0.211.230.02). Das vorliegende Übereink. gilt heute nur noch
+im Verhältnis zu den Ländern, welche dem neuen Übereink. vom 19. Okt. 1996 nicht beigetreten sind (siehe SR 0.211.231.011 Art. 51).
 3
 AS 1969 181
 
@@ -103,7 +103,8 @@ anderen Staate als im Staat, in dem sie getroffen worden sind, so bestimmen sich
 ihre Anerkennung und Vollstreckung entweder nach dem innerstaatlichen Recht des
 Staates, in dem die Vollstreckung beantragt wird, oder nach internationalen Übereinkünften.
 Art. 8
-Unbeschadet der Bestimmungen der Artikel 3, 4 und 5 Absatz 3 dieses Übereinkommens können die Behörden des Staates, in dem der Minderjährige seinen gewöhnlichen Aufenthalt hat, Schutzmassnahmen ergreifen, wenn der Minderjährige
+Unbeschadet der Bestimmungen der Artikel 3, 4 und 5 Absatz 3 dieses Übereinkommens können die Behörden des Staates, in dem der Minderjährige seinen
+gewöhnlichen Aufenthalt hat, Schutzmassnahmen ergreifen, wenn der Minderjährige
 in seiner Person oder in seinem Vermögen ernsthaft gefährdet ist.
 Die Behörden der anderen Vertragsstaaten sind nicht verpflichtet, diese Massnahmen anzuerkennen.
 Art. 9
@@ -185,7 +186,8 @@ sechzigsten Tage nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
 Art. 21
 Jeder Staat, der auf der Neunten Tagung der Haager Konferenz für internationales
 Privatrecht nicht vertreten war, kann diesem Übereinkommen beitreten, nachdem es
-gemäss Artikel 20 Absatz 1 in Kraft getreten ist. Die Beitrittsurkunde ist beim Ministerium für Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
+gemäss Artikel 20 Absatz 1 in Kraft getreten ist. Die Beitrittsurkunde ist beim
+Ministerium für Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
 Der Beitritt wirkt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die erklärt haben, diesen Beitritt anzunehmen. Die Annahmeerklärung
 ist dem Ministerium für Auswärtige Angelegenheiten der Niederlande zu notifizieren.
 Das Übereinkommen tritt zwischen dem beitretenden Staat und dem Staat, der
@@ -206,11 +208,13 @@ Jeder Staat kann bei der Unterzeichnung, bei der Ratifizierung oder beim Beitrit
 erklären, dass dieses Übereinkommen auf alle oder auf einzelne der Gebiete ausgedehnt wird, deren internationale Beziehungen er wahrnimmt. Eine solche Erklärung
 wird wirksam, sobald das Übereinkommen für den Staat, der sie abgegeben hat, in
 Kraft tritt.
-Später kann dieses Übereinkommen auf solche Gebiete durch eine an das Ministerium für Auswärtige Angelegenheiten der Niederlande gerichtete Notifikation ausgedehnt werden.
+Später kann dieses Übereinkommen auf solche Gebiete durch eine an das Ministerium für Auswärtige Angelegenheiten der Niederlande gerichtete Notifikation
+ausgedehnt werden.
 Wird die Erklärung über die Ausdehnung durch einen Staat abgegeben, der das
 Übereinkommen unterzeichnet und ratifiziert hat, so tritt das Übereinkommen für
 die in Betracht kommenden Gebiete gemäss Artikel 20 in Kraft. Wird die Erklärung
-über die Ausdehnung durch einen Staat abgegeben, der dem Übereinkommen beigetreten ist, so tritt das Übereinkommen für die in Betracht kommenden Gebiete gemäss Artikel 21 in Kraft.
+über die Ausdehnung durch einen Staat abgegeben, der dem Übereinkommen beigetreten ist, so tritt das Übereinkommen für die in Betracht kommenden Gebiete
+gemäss Artikel 21 in Kraft.
 Art. 23
 Jeder Staat kann spätestens bei der Ratifizierung oder beim Beitritt die in den Artikeln 13 Absatz 3 und 15 Absatz 1 dieses Übereinkommens vorgesehenen Vorbehalte
 machen. Andere Vorbehalte sind nicht zulässig.
@@ -286,7 +290,7 @@ beglaubigte Abschrift auf diplomatischem Wege übermittelt wird.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 20. September 2005
+Geltungsbereich am 20. September 20055
 Vertragsstaaten
 
 China
@@ -313,12 +317,14 @@ a
 
 b
 
+5
+
 8
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 30. September 1999
 19. Juli
@@ -382,9 +388,9 @@ In-Kraft-Treten
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+und englischen Texte können auf der Internetseite der Haager Konferenz:
 http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 4. Febr. 1969 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
 Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
@@ -394,3 +400,6 @@ Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Anti
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
 Niederlande.
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
