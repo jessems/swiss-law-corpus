@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/124585/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/124607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -621,7 +621,8 @@ foyers et des familles à des personnes âgées ou handicapées (RSB 862.51):
 916.51):
 42. ACE du 2 décembre 1960 concernant les taxes pour commerce de bétail (RSB 916.761):
 43. Ordonnance du 24 avril 1985 portant introduction de la législation fédérale sur la protection des
-animaux (RSB 916.812):
+animaux (RSB 916.812) [Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux
+(OCPA); RSB 916.812]:
 44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier et des oiseaux (RSB
 922.111) [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
 45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)
@@ -7184,6 +7185,14 @@ Actions de recherche, par cas
 
 selon le temps requis
 
+1.9 [Introduit le 29. 4. 2009]
+
+Décisions liées à la procédure
+d’approbation en matière de
+vidéosurveillance
+
+200 à 1000
+
 2.
 
 Moyens, matériel et appareils
@@ -7493,8 +7502,6 @@ avec élaboration du dispositif
 d’intervention, mais sans
 dispositif d’alarme incendie
 
-600
-
 4.3
 
 Emolument pour fausse alarme
@@ -7585,18 +7592,20 @@ Les émoluments de la présente
 annexe peuvent être réduits
 lorsque
 
-6.1.1
-
-la perception totale de
-l’émolument ne respecterait
-manifestement pas le principe de
-proportionnalité
+600
 
 30
 
 40
 
 20
+
+6.1.1
+
+la perception totale de
+l’émolument ne respecterait
+manifestement pas le principe de
+proportionnalité
 
 6.1.2
 
@@ -7679,6 +7688,9 @@ matière fiscale
 
 Décisions de remise en matière
 fiscale portant sur un montant de
+
+2.4 [Abrogé le 27. 11. 2002]
+
 a
 
 moins de 2000 francs par
@@ -7688,13 +7700,11 @@ b
 
 2000 francs et plus
 
+...
+
 gratuit
 
 50 à 1000
-
-2.4 [Abrogé le 27. 11. 2002]
-
-...
 
 2.5 [Teneur du 27. 11. 2002]
 
@@ -7810,6 +7820,10 @@ de Tramelan
 
 Carte d’utilisateur annuelle
 
+200
+
+20
+
 1.2.2 [Introduit le 7. 11. 2007]
 
 Carte d’utilisateur annuelle pour 10
@@ -7829,10 +7843,6 @@ corps enseignant)
 Rappels
 
 10 à 50
-
-200
-
-20
 
 2.
 
@@ -7970,6 +7980,10 @@ Examen final
 
 200
 
+200
+
+de 50 à 150
+
 3.9 [Abrogé le 7. 11. 2007]
 
 ...
@@ -7978,17 +7992,13 @@ Examen final
 
 Office de l'enseignement
 supérieur
-
-200
-
-de 50 à 150
-
 Les émoluments indiqués aux
 chiffres 4.1 et 4.2 comprennent
 les frais d'établissement des
 diplômes et des brevets ainsi que
 des certificats d'équivalence ou
 de reconnaissance.
+
 4.1
 
 Brevet d'enseignant
@@ -8106,6 +8116,8 @@ sans notification écrite préalable
 
 Centre media Schulwarte Berne
 
+100
+
 4.4.1
 
 Abonnement mensuel pour les
@@ -8115,8 +8127,6 @@ d'autres cantons (sauf canton de
 Soleure), les institutions de
 formation privées et les
 particuliers
-
-100
 
 4.4.2
 
@@ -8219,13 +8229,13 @@ selon le temps requis.
 
 1.2
 
+1.3
+
 Energie
 a Demandes de dérogation
 concernant le coefficient K
 
 100
-
-1.3
 
 bDemandes de dérogation en
 matière de décompte individuel
@@ -8299,6 +8309,7 @@ d'œuvres cadastrales numériques
 
 Remise de données numériques,
 par hectare
+
 a
 
 Couche d'informations
@@ -8361,7 +8372,6 @@ Couche d'informations
 altimétrie
 
 8
-
 2
 0,5
 
@@ -8568,12 +8578,12 @@ a
 premier fichier de données,
 par commande
 
+135
+
 b
 
 tout fichier supplémentaire
 de la même commande
-
-135
 
 60
 
@@ -8647,12 +8657,12 @@ b
 
 Assurance immobilière
 
+5000
+
 c
 
 Communes [Teneur du 20.
 6. 2007]
-
-5000
 
 La base de calcul est le nombre
 de membres (P) de la commune
@@ -8707,6 +8717,9 @@ l'étude commune avec accès à
 GRUDIS. Sont déterminantes les
 conditions au 31 décembre de
 l'année précédente.
+
+2.7
+
 f
 
 Centrales
@@ -8732,16 +8745,12 @@ canton de Berne (CCB)
 
 gratuit
 
-2.7
-
 Documents imprimés au préalable 40 à 200
 
 2.8
 
 Travaux spéciaux
 Frais de préparation par heure
-
-90
 
 2.9
 
@@ -8750,6 +8759,8 @@ Frais de préparation par heure
 2.11
 
 3.
+
+90
 
 Marchés publics
 a
@@ -8850,6 +8861,7 @@ nombreuses et complexes
 100 à 500
 
 gratuit
+
 400 à 4000
 
 b
@@ -8965,6 +8977,7 @@ gratuit
 
 250
 310
+
 340
 
 3.4.2
@@ -9256,7 +9269,6 @@ heure
 d’intervention/hydrocarbures
 produits chimiques, par
 heure
-
 – Véhicule
 d’intervention/hydrocarbures,
 par heure
@@ -9318,9 +9330,6 @@ détenteurs de véhicules.
 3.12.3
 
 Intervention d’engins
-
-3.12.4
-
 a
 
 Barrage flottant, avec
@@ -9331,6 +9340,8 @@ b
 
 Brûleur Tarei, par heure
 
+3.12.4
+
 Remplacement/nettoyage de
 matériel: les produits et
 l’utilisation des installations de
@@ -9340,15 +9351,16 @@ indemnités du personnel de
 nettoyage sont régies par le
 chiffre 3.12.5.
 
+3.12..5
+
+Frais de personnel
+
 2à6
 
 5 à 10
 
 50 à 120
 
-3.12..5
-
-Frais de personnel
 a
 
 Equipes intervenant en cas
@@ -9482,13 +9494,14 @@ techniques
 Emolument forfaitaire
 de base
 
-100–800
 –
-
-b
 
 Emolument de
 traitement
+
+100–800
+
+b
 
 Autorisations de police des
 eaux
@@ -9562,9 +9575,6 @@ route pour des
 2008
 conduites, points par
 mètre linéaire
-
-10–40
-
 g
 
 ... [Abrogée le 29. 10. 2008]
@@ -9572,6 +9582,8 @@ g
 h
 
 ... [Abrogée le 29. 10. 2008]
+
+10–40
 
 iTeneur Utilisation d’une partie
 du 29. de la surface de la
@@ -9642,8 +9654,6 @@ Tarifs de l'Office des
 immeubles et des
 constructions
 
-30 à 1000
-
 7.1 [Introduit le 20. 10. 2004]
 
 Autorisation de poser une
@@ -9662,10 +9672,13 @@ d'une conduite
 Décisions concernant l'utilisation
 de voies d'eau publiques
 
-200 à 2000
-
 Annexe IX
 Emoluments des préfectures [Teneur du 19. 10. 2005]
+
+30 à 1000
+
+200 à 2000
+
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
@@ -9736,8 +9749,6 @@ Tutelle
 Institution ou révocation d'une
 tutelle ou d'un conseil légal
 
-100
-
 3.2
 
 Publication de l'institution ou de 50
@@ -9763,15 +9774,16 @@ pupille capable d'exercer une
 activité lucrative, apurement et
 transcription
 
+100
+
+20
+
 3.4.1
 
 Chaque pupille verse en outre un
 supplément calculé en fonction
 de sa fortune nette selon le
 barème suivant:
-
-20
-
 de plus de 10 000 francs à 20
 000 francs
 
@@ -9810,6 +9822,9 @@ de plus de 800 000 francs à 900 490
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
+
+540
+
 Le ou la pupille verse en outre
 l'équivalent de 150 points par
 tranche supplémentaire d'un
@@ -9818,9 +9833,6 @@ maximum de 1500 points, toute
 fraction supérieure à 500 000
 francs étant comptée pour un
 million de francs.
-
-540
-
 3.4.2
 
 Lorsque les fortunes de plusieurs
@@ -9846,6 +9858,8 @@ Opérations ayant trait à la
 répudiation d'une succession
 (art. 570, 574, 575 et 588 CCS
 [RS 210]), par personne
+
+30
 
 4.2
 
@@ -9896,8 +9910,6 @@ d’inventaires [RSB 214.431.1] )
 pour une fortune brute
 de plus de 25 000 francs à 200
 000 francs
-
-30
 
 50
 
@@ -9962,6 +9974,7 @@ officiel, réception et contrôle des
 écrits, transmission des dossiers
 au ou à la notaire pour une
 fortune brute
+
 jusqu'à 75 000 francs
 
 100
@@ -10079,13 +10092,13 @@ et la restauration [RSB 935.11])
 7.
 
 Loteries
+
 Emoluments couvrant les frais
 selon le temps requis
 des opérations accomplies par
 les préfets et les préfètes (art.
 29, 1er al. de la loi sur les loteries
 [RSB 935.52])
-
 8.
 
 Commerce et artisanat
@@ -10179,6 +10192,7 @@ de plus de 50 000 francs à 100
 
 de plus de 100 000 francs à 200 135
 000 francs
+
 de plus de 200 000 francs à 300 190
 000 francs
 de plus de 300 000 francs à 400 245
@@ -10259,6 +10273,7 @@ ROB 95–24; en vigueur dès le 1. 5. 1995
 Modifications
 9.8.1995 O
 ROB 95–48 (art. 15); O sur la formation du personnel enseignant et des spécialistes germanophones en
+
 sciences de l'éducation et de la formation; en vigueur dès le 1. 10. 1995
 20.9.1995 O
 ROB 95–63 (art. 16); O sur la pêche; en vigueur dès le 1. 1. 1996
@@ -10293,7 +10308,6 @@ ROB 96–97; en vigueur dès le 1. 1. 1997
 20.11.1996 O
 ROB 97–1; en vigueur dès le 1. 2. 1997
 11.12.1996 O
-
 ROB 97–10; en vigueur dès le 1. 1. 1997
 18.12.1996 O
 ROB 97–16; en vigueur dès le 1. 4. 1997
@@ -10311,6 +10325,7 @@ ROB 98–2; en vigueur dès le 1. 2. 1998
 ROB 98–7; en vigueur dès le 1. 4. 1998
 1.4.1998 O
 ROB 98–20; en vigueur dès le 1. 7. 1998
+
 17.6.1998 O
 ROB 98–44 (art.25); O concernant la recherche expérimentale sur l'homme; en vigueur dès le 1. 9. 1998
 24.6.1998 O
@@ -10346,7 +10361,6 @@ vigueur dès le 1. 1. 2000
 17.11.1999 O
 ROB 00–2 (art. 7); O sur la réclame extérieure et la réclame routière; en vigueur dès le 1. 3. 2000
 19.1.2000 O
-
 ROB 00–16; en vigueur dès le 1. 4. 2000 et le 1. 8. 2000
 5.7.2000 O
 ROB 00–60; en vigueur dès le 1. 10. 2000
@@ -10364,6 +10378,7 @@ de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1
 24.1.2001 O
 ROB 01–16; en vigueur dès le 1. 2. 2001
 24.10.2001 O
+
 ROB 01–75; en vigueur dès le 1. 1. 2001, le 1. 8. 2001 et le 1. 1. 2002
 Dispositions transitoires
 1. La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux participants au
@@ -10399,7 +10414,6 @@ d'organisation INS, OO INS); en vigueur dès le 1. 1. 2003
 ROB 03–9; en vigueur dès le 1. 1. 2003
 18.12.2002 O
 ROB 03–11 (art. 7); O sur les exceptions à la limitation de l'admission des fournisseurs de prestations à
-
 pratiquer à la charge de l'assurance-maladie obligatoire (O sur les exceptions à l'admission des
 fournisseurs de prestations, OEA); en vigueur dès le 1. 1. 2003
 22.1.2003 O
@@ -10418,6 +10432,7 @@ ROB 03–70 (II.); O sur les communes (OCo); en vigueur dès le 1. 9. 2003
 ROB 03–79 (II.); O sur les Archives de l'Etat de Berne; en vigueur dès le 1. 1. 2004
 17.9.2003 O
 ROB 03–88; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
+
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
 22.10.2003 O
@@ -10453,7 +10468,6 @@ ROB 05–25; en vigueur dès le 1. 6. 2005
 ROB 05–32 (art. 63); O sur les écoles cantonales de maturité spécialisée (OEMSp); en vigueur dès le 1. 8.
 2005
 27.4.2005 O
-
 ROB 05–35 (II); O sur l'organisation et les tâches de la Direction des finances (O d'organisation FIN, OO
 FIN); en vigueur dès le 1. 7. 2005
 25.5.2005 O
@@ -10472,6 +10486,7 @@ de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 9.11.2005 O
 ROB 05–136 (art. 151); O sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
+
 1.3.2006 O
 ROB 06–36 (art. 20); O sur la procédure de naturalisation et d'admission au droit de cité (O sur la
 naturalisation, ONat); en vigueur dès le 1. 6. 2006
@@ -10508,7 +10523,6 @@ ROB 07–108; en vigueur dès le 1. 1. 2008
 7.11.2007 O
 ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 7.5.2008 O
-
 ROB 08–57 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
@@ -10526,5 +10540,9 @@ ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des tr
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 26.11.2008 O
 ROB 09–2; en vigueur dès le 1. 2. 2009
+
 21.1.2009 O
 ROB 09–19 (art. 41); O cantonale sur la protection des animaux (OCPA); en vigueur dès le 1. 4. 2009
+29.4.2009 O
+ROB 09–49 (art. 16); O sur l’utilisation d’appareils de vidéosurveillance lors de manifestations de masse et
+dans les lieux publics (O sur la vidéosurveillance, OVid); en vigueur dès le 1. 7. 2009
