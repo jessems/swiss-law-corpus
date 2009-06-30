@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.22"
 title: "Beschluss betreffend Beitragsleistungen der Kantonalen Gebäudeversicherung an die Kosten für die Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/22108/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/22110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5046"
 format: "pdf"
 ---
@@ -121,20 +121,27 @@ Rubrik 12, Material.
 für die Installation der Zentrale, für die Mutations- und
 Abonnementskosten der Zentrale.
 19. Installation von Blitzableitern
-25 % einheitlicher Ansatz.
+25 % einheitlicher Ansatz. Für Arbeiten, die zwischen dem 1. Juli
+2009 und 31. Dezember 2010 für freiwillig errichtete Installationen
+ausgeführt werden, beträgt er jedoch 40 %, während der Ansatz
+von 25 % für obligatorische Installationen anwendbar bleibt.
 20. Bau von Brandmauern
-30 % einheitlicher Ansatz.
-21. Elektronische Futtersonden
-50 % einheitlicher Ansatz.
-22. Versicherung der Feuerwehrmänner
-30 % auf den Prämien, welche der Hilfskasse des Schweizerischen
-Feuerwehrverbandes bezahlt werden.
+30 % einheitlicher Ansatz. Für Arbeiten, die zwischen dem 1. Juli
+2009 und 31. Dezember 2010 für freiwillig errichtete Installationen
+ausgeführt werden, beträgt er jedoch 50 %, während der Ansatz
+von 30 % für obligatorische Installationen anwendbar bleibt.
+
 3
 
 Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
 
 731.0.22
 
+21. Elektronische Futtersonden
+50 % einheitlicher Ansatz.
+22. Versicherung der Feuerwehrmänner
+30 % auf den Prämien, welche der Hilfskasse des Schweizerischen
+Feuerwehrverbandes bezahlt werden.
 23. Feuerwehrstützpunkte
 a) 75 % für die Anschaffung der vollständig ausgerüsteten Geräte;
 b) 50 % des Soldes für Teilnehmer an kantonalen Kursen; die Kosten
@@ -164,6 +171,13 @@ darf verrechnet werden;
 i) 30 % für den Bau oder Umbau von Räumlichkeiten für die
 Aufnahme von Geräten und Material der Stützpunkte.
 24-27. ...
+
+4
+
+Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
+
+731.0.22
+
 Art. 2
 Die Beiträge werden nur auf die durch den Feuerschutz verursachten
 Mehrkosten berechnet.
@@ -171,11 +185,5 @@ Art. 3
 Der vorliegende Beschluss tritt rückwirkend auf den 1. Januar 1967 in
 Kraft. Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
-4
-
-Feuerschutz- und Feuerbekämpfung, Beitragsleistungen der KGV – B
-
-731.0.22
 
 5
