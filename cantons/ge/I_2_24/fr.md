@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "I 2 24"
-title: "Loi sur la vente à l'emporter des boissons alcooliques"
+title: "Loi sur la vente à l’emporter des boissons alcooliques"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/177060/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/177061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
 
-Loi sur la vente à l'emporter des boissons
+Loi sur la vente à l’emporter des boissons
 alcooliques
 (LVEBA)
 
@@ -77,12 +77,13 @@ b) lorsque les conditions de son octroi ne sont plus remplies.
 Art. 10 Obligations
 1 Les titulaires d'une autorisation prévue par la présente loi sont tenus d'informer sans délai le département de tous les faits qui peuvent affecter les conditions de l'autorisation.
 2 Ils sont tenus de respecter scrupuleusement les dispositions de la présente loi et celles de la législation fédérale relative à la vente de boissons alcooliques à l'emporter.
-3 Ils doivent exploiter leur commerce de manière à ne pas engendrer d'inconvénients graves ni de troubles de l'ordre public tant à l'intérieur du commerce que dans ses environs
+3 Ils doivent exploiter leur commerce de manière à ne pas engendrer d'inconvénients graves ni de troubles de l’ordre public tant à l’intérieur du commerce que dans ses environs
 immédiats.
-4 Si l'ordre est sérieusement troublé ou menacé de l'être, que ce soit à l'intérieur du commerce ou dans ses environs immédiats, l'exploitant doit faire appel à la police.
+4 Si l'ordre est sérieusement troublé ou menacé de l'être, que ce soit à l'intérieur du commerce ou dans ses environs immédiats, l’exploitant doit faire appel à la police.
 Art. 11 Horaire d'exploitation maximale
-1 La vente de boissons alcooliques à l'emporter est interdite de 21 h à 7 h, indépendamment des dispositions de la loi sur les heures de fermeture des magasins, du 15 novembre 1968.
-2 Font exception les établissements autorisés au sens de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
+1 La vente de boissons alcooliques à l'emporter est interdite de 21 h à 7 h, indépendamment des dispositions de la loi sur les heures d’ouverture des magasins, du 15 novembre
+1968.(3)
+2 Font exception les établissements autorisés au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987.
 Art. 12 Conditions de vente
 1 Les boissons distillées et fermentées vendues à l'emporter ne peuvent être vendues qu'en bouteilles ou en boîtes, fermées et cachetées.
 2 Le débit de toute boisson distillée ou fermentée à consommer sur place est strictement interdit, sous réserve de l'obtention d'une autorisation prévue par la loi sur la restauration, le
@@ -92,15 +93,15 @@ Art. 13 Sanction administrative : fermeture pour défaut d'autorisation
 2 A défaut d'exécution spontanée, il procède à la fermeture du commerce, avec apposition de scellés.
 Art. 14 Sanction administrative : fermeture pour cause de perturbation de l'ordre public
 1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture immédiate, avec apposition de scellés, pour une durée maximale de 4 jours, de tout commerce
-vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département.
 
+vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département.
 2 Le département peut en outre procéder à la fermeture, avec apposition de scellés, pour une durée maximum de 4 mois, de tout commerce vendant de boissons distillées et
 fermentées à l'emporter dont l'exploitation perturbe ou menace gravement l'ordre public, notamment la sécurité et la tranquillité publiques, ou, en dépit d'un avertissement, en cas de
 violation répétée des prescriptions.
 3 La réouverture du commerce peut toutefois être autorisée par le département avant l'expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont été
 prises pour assainir l'établissement et en garantir une exploitation régulière.
 Art. 15(2) Disposition pénale
-Les contrevenants à la présente loi sont passibles de l'amende.
+Les contrevenants à la présente loi sont passibles de l’amende.
 Art. 16 Emoluments
 1 L'examen des demandes d'autorisation prévues par la présente loi donne lieu à la perception d'un émolument.
 2 Le montant de l'émolument, compris entre 20 F et 500 F, est fixé par le règlement d'exécution.
@@ -133,10 +134,13 @@ Entrée en vigueur
 
 30.05.2006
 17.11.2006
+13.03.2009
 
 30.05.2006
 27.01.2007
+01.07.2009
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
 2. n.t. : 15
+3. n.t. : 11/1
