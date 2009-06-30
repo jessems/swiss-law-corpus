@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM)"
 short: "OOSM"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20061001-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’Istituto svizzero per gli agenti terapeutici
 concernente l’omologazione semplificata di medicamenti e
 l’omologazione di medicamenti con procedura di notifica
 (OOSM)
-del 22 giugno 2006 (Stato 12 settembre 2006)
+del 22 giugno 2006 (Stato 1° luglio 2009)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
 visti gli articoli 9 capoverso 4 e 14 capoverso 1 lettere a, c, d, e, f, g e capoverso 2
@@ -579,7 +579,8 @@ Un medicamento è omologato per una durata limitata se:
 a.
 
 serve per la diagnosi, la prevenzione o il trattamento di una malattia che nel
-suo decorso spontaneo di regola provoca un’invalidità grave cronica o a breve termine il decesso di un paziente o la morte di un animale;
+suo decorso spontaneo di regola provoca un’invalidità grave cronica o a
+breve termine il decesso di un paziente o la morte di un animale;
 
 b.
 
@@ -706,9 +707,9 @@ Art. 23
 
 Disposizioni speciali per i medicamenti veterinari
 
-1 Per i medicamenti veterinari per gli animali da reddito i requisiti di cui all’artico-
+1 Per i medicamenti veterinari per gli animali da reddito i requisiti di cui all’arti-
 
-lo 10 OOMed11 devono essere soddisfatti integralmente.
+colo 10 OOMed11 devono essere soddisfatti integralmente.
 2 Le condizioni di cui all’articolo 19 lettera c non devono essere soddisfatte per i
 
 medicamenti veterinari se l’autorizzazione temporanea permette di evitare danni alla
@@ -792,20 +793,16 @@ alla presente sezione sono esclusi dalla possibilità di cambiamento di destinaz
 cui all’articolo 6 OMVet16.
 
 Sezione 5: Medicamenti importati (art. 14 cpv. 2 LATer)
-Art. 28
+Art. 2817
 
 Principio
 
 1 Un medicamento importato secondo l’articolo 14 capoverso 2 LATer può essere
 
-omologato con procedura semplificata, a condizione che il medicamento omologato
-a favore del primo richiedente (preparato originale) non sia protetto mediante brevetto.
+omologato con procedura semplificata.
 2 L’Istituto rende noto al richiedente quali Paesi dispongono di un sistema di omolo-
 
 gazione equivalente ai sensi dell’articolo 14 capoverso 2 LATer.
-3 La procedura per far valere la protezione mediante brevetto è retta dall’articolo 18
-
-OM17.
 Art. 29
 
 Domanda
@@ -847,13 +844,6 @@ f.
 
 le prove secondo cui il fornitore estero del medicamento importato dispone
 di un’autorizzazione valida del Paese di esportazione che assicura l’osservanza delle norme della Buona prassi di distribuzione (GDP);
-RS 812.212.22
-RS 812.212.27
-RS 812.212.21
-
-Omologazione di medicamenti
-
-812.212.23
 
 g.
 
@@ -862,6 +852,15 @@ una descrizione dettagliata del procedimento di riconfezionamento conformemente 
 h.
 
 i dati amministrativi generali di cui all’articolo 2 lettera a dell’OOMed18.
+
+RS 812.212.22
+RS 812.212.27
+Nuovo testo giusta il n. I dell'O del Consiglio d’Istituto dell’8 mag. 2009, in vigore
+dal 1° luglio 2009 (RU 2009 2437).
+
+Omologazione di medicamenti
+
+812.212.23
 
 2 Inoltre:
 
@@ -900,16 +899,6 @@ Modifiche
 Se il preparato originale subisce modifiche rilevanti dal punto di vista della polizia
 sanitaria, queste modifiche devono essere proposte senza indugio anche per il medicamento importato.
 
-18
-
-RS 812.212.22
-
-13
-
-812.212.23
-
-Sostanze terapeutiche
-
 Capitolo 5: Procedura di notifica
 Sezione 1: Disposizioni generali
 Art. 32
@@ -920,6 +909,9 @@ Principio
 
 condizioni per una procedura semplificata di cui all’articolo 14 capoverso 1 LATer
 siano soddisfatte e:
+
+18
+
 a.
 
 in base alle conoscenze presentate all’Istituto la presentazione e l’esame dei
@@ -929,6 +921,14 @@ b.
 
 si tratti di medicamenti veterinari per i quali in base al potenziale di pericolo
 esiguo una perizia scientifica non risulti necessaria.
+
+RS 812.212.22
+
+13
+
+812.212.23
+
+Sostanze terapeutiche
 
 2 Il richiedente deve poter presentare all’Istituto, su semplice richiesta e in qualsiasi
 momento, una documentazione sulla qualità di cui agli articoli 3 rispettivamente 7
@@ -953,13 +953,6 @@ Art. 35
 Notifica
 
 La notifica all’Istituto deve contenere:
-
-19
-20
-21
-
-14
-
 a.
 
 una prova che il richiedente dispone di un’autorizzazione secondo l’articolo
@@ -975,27 +968,35 @@ una dichiarazione scritta del titolare dell’omologazione del preparato di base
 secondo la quale il richiedente è autorizzato a riferirsi integralmente alla
 documentazione scientifica di questo preparato;
 
-RS 812.212.22
-RS 812.212.21
-RS 812.212.22
-
-Omologazione di medicamenti
-
 d.
-
-Art. 36
-
-812.212.23
 
 una dichiarazione scritta del fabbricante secondo la quale il medicamento in
 co-marketing è identico al preparato di base dal punto di vista del procedimento di fabbricazione come pure della composizione qualitativa e quantitativa.
+
+Art. 36
+
 Informazione sul medicamento
 
 L’informazione professionale e l’informazione destinata ai pazienti per il medicamento in co-marketing devono essere identiche a quelle del preparato di base ad
 eccezione della designazione. Altre eccezioni sono consentite soltanto se sono
 necessarie poiché per i medicamenti in co-marketing non sono omologate tutte le
 misure della confezione del preparato di base.
+
+19
+20
+21
+
+14
+
+RS 812.212.22
+RS 812.212.21
+RS 812.212.22
+
+Omologazione di medicamenti
+
 Art. 37
+
+812.212.23
 
 Misure della confezione
 
@@ -1022,8 +1023,6 @@ Notifica
 
 1 La notifica all’Istituto deve contenere:
 
-22
-
 a.
 
 i documenti che dimostrano che i requisiti di cui all’articolo 32 capoverso 1
@@ -1033,14 +1032,6 @@ b.
 
 la prova che il richiedente dispone di un’autorizzazione di cui all’articolo 10
 capoverso 1 lettera b LATer;
-
-RS 812.212.27
-
-15
-
-812.212.23
-
-Sostanze terapeutiche
 
 c.
 
@@ -1063,7 +1054,19 @@ rapporto di cui all’articolo 40 capoverso 1 lettera d può essere sostituito d
 2 L’Istituto può esigere ulteriori documenti e dati, segnatamente i risultati degli
 
 esami eseguiti dall’autorità estera.
+
+22
+23
+
+RS 812.212.27
+RS 812.212.22
+
+15
+
+812.212.23
 Art. 42
+
+Sostanze terapeutiche
 
 Cambiamento di destinazione
 
@@ -1084,13 +1087,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2006.
 
-23
 24
 25
 
 16
 
-RS 812.212.22
 RS 812.212.27
 [RU 2001 3469]
 
