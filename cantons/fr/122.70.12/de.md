@@ -3,45 +3,43 @@ jurisdiction: "FR"
 number: "122.70.12"
 title: "Reglement über die Arbeitszeit des Staatspersonals"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28181/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/28183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6006"
 format: "pdf"
 ---
 
 122.70.12
 Reglement
-vom 7. Januar 1986
+vom 15. Juni 2009
 
 über die Arbeitszeit des Staatspersonals
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 22. Mai 1975 über das Dienstverhältnis des
-Staatspersonals;
-gestützt auf das Reglement vom 10. Juli 1985 für das Staatspersonal;
-auf Antrag der Finanzdirektion;
+gestützt auf den Artikel 58 des Gesetzes vom 17. Oktober 2001 über das
+Staatspersonal (StPG);
+gestützt auf die Artikel 40 und 48 des Reglements vom 17. Dezember 2002
+über das Staatspersonal (StPR);
+auf Antrag der Finanzdirektion,
 
 beschliesst:
-I. KAPITEL
+1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-Individuelle Arbeitszeit
-1 Der Mitarbeiter bestimmt seine Arbeitszeit selbst, es sei denn, die
-dienstlichen Bedürfnisse verlangten, dass ihm die Arbeitszeit teilweise
-oder ganz vorgeschrieben werde.
-2 Die individuelle Arbeitszeit setzt sich aus einer obligatorischen
-Präsenzzeit (Blockzeit) und einer vom Mitarbeiter bestimmten Präsenzzeit
-(frei wählbare Zeit) zusammen. Sie untersteht den im II. Kapitel dieses
-Reglements enthaltenen Bestimmungen.
+Zweck
+Dieses Reglement bestimmt die Arbeitszeitmodelle für das Staatspersonal
+und legt ihre Grenzen fest.
 Art. 2
-Teilweise vorgeschriebene Arbeitszeit
-1
-Gestatten die dienstlichen Bedürfnisse keine vollumfängliche
-Anwendung der individuellen Arbeitszeit, so erfährt die Arbeitszeit des
-Mitarbeiters die nötigen Einschränkungen.
-2 Die Anstellungsbehörde setzt die dauernden Einschränkungen fest und
-vermerkt sie im Pflichtenheft.
-3 Der Dienstchef setzt die vorübergehenden Einschränkungen fest.
+Geltungsbereich
+Dieses Reglement gilt für das gesamte dem StPG unterstellte Personal,
+ausser für das Lehrpersonal.
+2. KAPITEL
+Arbeitszeit
+Art. 3
+Bestimmung der Arbeitszeit
+1 Als Arbeitszeit gelten:
+a) die Arbeitsstunden, die im Rahmen der Arbeitszeit nach den Artikeln
+7–10 geleistet werden;
 
 1
 
@@ -49,44 +47,41 @@ Staatspersonal, Arbeitszeit – R
 
 122.70.12
 
-Art. 3
-Vollumfänglich vorgeschriebene Arbeitszeit
-1 Wenn die dienstlichen Verhältnisse es erfordern (Gruppenarbeit,
-durchgehende Arbeit), wird die Arbeitszeit dem Mitarbeiter
-vollumfänglich vorgeschrieben.
-2 Die Anstellungsbehörde setzt die vorgeschriebene Arbeitszeit fest und
-vermerkt sie im Pflichtenheft.
-3 Das Amt für Personal und Organisation gibt vorgängig seine
-Stellungnahme ab.
+b) die als solche anerkannten Überstunden;
+c) die Dauer von einer oder zwei Pausen von insgesamt höchstens 20
+Minuten pro normalem Arbeitstag;
+d) die Arbeits- und Fahrdauer bei Dienstreisen;
+e) die Dauer der im StPR vorgesehenen bewilligten Abwesenheiten;
+f) die Feriendauer;
+g) die Dauer des bezahlten Urlaubs;
+h) die Dauer einer Ausbildung gemäss den Spezialbestimmungen.
+2 Das Amt für Personal und Organisation (POA) erlässt Richtlinien
+darüber, wie die Elemente nach Absatz 1 berücksichtigt werden.
 Art. 4
 
-Zuständige Organe
-a) Amt für Personal und Organisation
-1 Das Amt für Personal und Organisation erlässt Richtlinien betreffend die
-Anwendung dieses Reglements.
-2 Es nimmt in den Dienststellen Kontrollen über die Einhaltung der
-Bestimmungen über die Arbeitszeit vor. Es benachrichtigt vorgängig die
-betreffenden Dienstchefs.
-3 Es übt die übrigen Befugnisse aus, die ihm durch dieses Reglement
-übertragen werden.
+Arbeitszeiterfassung
+
+1 Die Arbeitszeiterfassung erfolgt mit geeigneten Hilfsmitteln, die von den
+
+Anstellungsbehörden zur Verfügung gestellt werden.
+2 Jeweils am Monatsende übermitteln die Verwaltungseinheiten dem POA
+
+in einer mit der zentralen Software kompatiblen Datei die Abwesenheiten
+ihrer Mitarbeiterinnen und Mitarbeiter. In den Richtlinien des POA wird
+ausgeführt, was diese Datei genau zu beinhalten hat und wie sie übertragen
+werden soll.
 Art. 5
-b) Dienstchef
-1 Der Dienstchef ist mit der Anwendung dieses Reglements beauftragt.
-2 Er wacht über die Einhaltung der Arbeitszeit innerhalb seiner
-Dienststelle.
+Mittagspause
+Für die Mittagspause wird die Arbeit für mindestens 30 Minuten
+unterbrochen. Diese Pause gilt nicht als Arbeitszeit und muss zwischen
+11.00 und 14.00 Uhr ausserhalb des Arbeitsplatzes verbracht werden.
 Art. 6
-Arbeitszeit
-1 Als Arbeitszeit gelten:
-a) die am Arbeitsplatz geleisteten Arbeitsstunden;
-b) bei Dienstreisen die Arbeits- und die Fahrtdauer.
-2 Bei der Berechnung der Arbeitszeit werden zudem die im Reglement für
-das Staatspersonal vorgesehenen und durch folgende Gegebenheiten
-bedingten Absenzen berücksichtigt:
-a) Ferien;
-b) Urlaub;
-c) der Ausgleich von Überstunden;
-d) Krankheit oder Unfall;
-e) ein Arztbesuch;
+Kontrolle
+Die direkten Vorgesetzten kontrollieren regelmässig:
+a) die Anwesenheit der Mitarbeiterinnen und Mitarbeiter;
+b) die Einhaltung der Blockzeiten im Sinne von Artikel 16 dieses
+Reglements;
+c) die korrekte Berücksichtigung der Elemente nach Artikel 3.
 
 2
 
@@ -94,163 +89,373 @@ Staatspersonal, Arbeitszeit – R
 
 122.70.12
 
-f) die Erfüllung der Militärdienstpflicht;
-g) eine Verspätung der öffentlichen Verkehrsmittel, soweit diese
-Verspätung eine Viertelstunde überschreitet.
+3. KAPITEL
+Arbeitszeiten
 Art. 7
-Arbeitspausen
-1 Der Mitarbeiter hat je Arbeitstag Anspruch auf zwei Arbeitspausen zu je
-zehn Minuten.
-2 Diese Arbeitspausen gelten als Arbeitszeit.
-II. KAPITEL
-Individuelle Arbeitszeit
-1. Gleitende Arbeitszeit
+Flexible Arbeitszeit
+1 Die Mitarbeiterinnen und Mitarbeiter bestimmen unter Vorbehalt der
+Artikel 8 und 9 ihre Arbeitszeit selbst.
+2 Die flexible Arbeitszeit setzt sich aus einer obligatorischen Präsenzzeit
+(Blockzeit) und einer von der Mitarbeiterin oder vom Mitarbeiter
+bestimmten Präsenzzeit (Gleitzeit) zusammen. Sie ist nach den
+Bestimmungen im 5. Kapitel dieses Reglements geregelt.
 Art. 8
-Grundsatz
-Bei den Dienststellen, die über mechanische Kontrolleinrichtungen
-verfügen, kann der Mitarbeiter seine Arbeitszeit innerhalb der frei
-verfügbaren Zeit täglich selbst bestimmen.
-Art. 9
+Teilweise vorgeschriebene Arbeitszeit
+Kann die flexible Arbeitszeit aufgrund dienstlicher Bedürfnisse nicht
+vollumfänglich angewendet werden, so wird sie entsprechend
+eingeschränkt.
+2 Auf Dauer geltende Einschränkungen, die zu Nachtarbeit oder Arbeit an
+einem dienstfreien Tag verpflichten, werden in ihrem Grundsatz in einem
+vom Staatsrat oder der Anstellungsbehörde genehmigten spezifischen
+Reglement verankert oder im Standardpflichtenheft oder auch im
+individuellen Pflichtenheft festgehalten.
+1
 
-Normale Arbeitsdauer
-a) tägliche
-Die normale Arbeitsdauer beträgt:
-a) pro Tag: einen Fünftel der wöchentlichen Arbeitsdauer, die durch das
-Reglement für das Staatspersonal festgelegt ist;
-b) pro Halbtag: einen Zehntel der wöchentlichen Arbeitsdauer;
-c) am Vortag eines Feiertages: drei Viertel der unter Buchstabe a
-bestimmten Dauer.
+Art. 9
+Vollumfänglich vorgeschriebene Arbeitszeit
+Wenn die dienstlichen Bedürfnisse es erfordern (Schichtarbeit,
+ununterbrochener Betrieb), wird der Mitarbeiterin oder dem Mitarbeiter die
+Arbeitszeit vollumfänglich vorgeschrieben.
+2 Die vorgeschriebene Arbeitszeit wird in ihrem Grundsatz in einem vom
+Staatsrat oder der Anstellungsbehörde genehmigten spezifischen
+Reglement verankert oder im Standardpflichtenheft oder im individuellen
+Pflichtenheft festgehalten.
+1
+
 Art. 10
-b) monatliche
-Die normale monatliche Arbeitsdauer wird vom Amt für Personal und
-Organisation auf Grund der Anzahl Werktage des betreffenden Monats
-festgelegt; sie wird für jeden Monat im voraus mitgeteilt und bei jeder
-Dienststelle angeschlagen.
-Art. 11
-Blockzeit
-1 Der Mitarbeiter ist zur Arbeit verpflichtet:
-am Morgen von 08.00 bis 11.30 Uhr;
+Arbeitszeit bei Teilzeitbeschäftigung
+Die Arbeitszeit des in Teilzeit angestellten Personals ist grundsätzlich im
+Pflichtenheft festgelegt. Sie kann auf einem durchschnittlichen jährlichen
+Beschäftigungsgrad beruhen. Die Wünsche des betroffenen Personals
+werden berücksichtigt, sofern sie mit den dienstlichen Bedürfnissen und
+dem Grundsatz der Gleichbehandlung vereinbar sind. Im Übrigen gelten
+die Artikel 7–9.
+
 3
 
 Staatspersonal, Arbeitszeit – R
 
 122.70.12
 
-am Nachmittag vom 14.00 bis 16.30 Uhr;
-am Vortag von Feiertagen von 14.00 bis 16.00 Uhr.
-2 Während der Blockzeit darf sich der Mitarbeiter nur mit Erlaubnis des
-Dienstchefs aus privaten Gründen von der Arbeit entfernen. In diesem Fall
-gilt seine Abwesenheit nicht als Arbeitszeit.
-Art. 12
-Frei wählbare Zeit
-1 Der Mitarbeiter bestimmt den Arbeitsbeginn innerhalb folgender Grenzen
-selbst:
-am Morgen zwischen 07.00 und 08.00 Uhr;
-am Nachmittag zwischen 13.00 und 14.00 Uhr.
-2 Der Mitarbeiter bestimmt den Arbeitsschluss innerhalb folgender
-Grenzen selbst:
-am Morgen zwischen 11.30 und 12.15 Uhr;
-am Abend zwischen 16.30 und 18.30 Uhr;
-am Vortag von Feiertagen zwischen 16.00 und 17.00 Uhr.
-Art. 13
-Mittagspause
-Für die Mittagspause wird die Arbeit von 12.15 bis 13.00 Uhr
-unterbrochen. Diese Pause gilt nicht als Arbeitszeit und muss ausserhalb
-des Arbeitsplatzes verbracht werden.
-Art. 14
-Überstunden
-1 Als Überstunden während den normalen Arbeitstagen gelten die
-Arbeitsstunden, die auf Anordnung des Dienstchefs oder mit seinem
-Einverständnis zusätzlich zur normalen täglichen Arbeitsdauer geleistet
-werden.
-2 Die zwischen 07.00 und 18.30 Uhr (17.00 Uhr am Vortag von
-Feiertagen) geleisteten Arbeitsstunden gelten jedoch nur auf
-ausdrücklichen Entscheid des Dienstchefs als Überstunden.
-Art. 15
-Berechnung der Arbeitszeit bei Abwesenheit
-Bei der Berechnung der Arbeitszeit wird die Dauer der in Artikel 6 Abs. 2
-angeführten Absenzen bis höchstens zur normalen Arbeitsdauer (Art.9)
-berücksichtigt.
-Art. 16
+4. KAPITEL
+Vollzugsorgane
+Art. 11
 
-Übertrag des monatlichen Saldos
-a) Grundsatz
-Am Ende jedes Monats wird die Differenz zwischen der tatsächlichen
-monatlichen Arbeitsdauer und der normalen monatlichen Arbeitsdauer im
+Amt für Personal und Organisation (POA) und
+Personalfachstellen
+1 Soweit nötig erlässt das POA Richtlinien zur Anwendung dieses
+Reglements.
+2 Die Personalfachstellen erteilen den Verwaltungseinheiten Auskunft zu
+Fragen der Anwendung dieses Reglements. Sie können das POA um
+Unterstützung ersuchen.
+3 Das POA übt die übrigen Befugnisse aus, die ihm mit diesem Reglement
+übertragen werden.
+Art. 12
+
+Dienstchefinnen und Dienstchefs
+
+1 Die Dienstchefinnen und Dienstchefs sorgen für die Einhaltung dieses
+
+Reglements in ihrer Verwaltungseinheit. Zu diesem Zweck können sie
+jederzeit bei allen Mitarbeiterinnen und Mitarbeitern ihrer
+Verwaltungseinheit Kontrollen durchführen. Diese Aufgabe kann auch
+einer von der Dienstchefin oder vom Dienstchef bestimmten Person
+übertragen werden.
+2 Die Dienstchefinnen und Dienstchefs bestimmen die auf Dauer geltenden
+Einschränkungen im Sinne von Artikel 8 Abs. 1.
+Art. 13
+Direkte Vorgesetzte
+1 Die direkten Vorgesetzten kontrollieren gemäss Artikel 6, ob die
+Arbeitszeiten von ihren Untergebenen eingehalten werden.
+2 Sie sind für die vorübergehenden Einschränkungen der flexiblen
+Arbeitszeit zuständig.
+3 Sie üben die übrigen Befugnisse aus, die ihnen mit diesem Reglement
+übertragen werden.
+
 4
 
 Staatspersonal, Arbeitszeit – R
 
 122.70.12
 
-Umfang von höchstens zehn Stunden auf die normale Arbeitsdauer des
-folgenden Monats übertragen.
-Art. 17
-b) positiver Saldo
-1 Ergibt die Differenz zwischen der tatsächlichen und der normalen
-Arbeitsdauer einen positiven Saldo, so wird dieser Saldo im Umfang von
-höchstens zehn Stunden von der normalen Arbeitsdauer des folgenden
-Monats in Abzug gebracht.
-2 Entspricht der positive Saldo der normalen Arbeitsdauer eines halben
-oder eines ganzen Tages und gestatten es die dienstlichen Verhältnisse, so
-kann der Mitarbeiter im Verlaufe des folgenden Monats einen halben oder
-ganzen Tag von der Arbeit fernbleiben.
-Art. 18
-c) negativer Saldo
-1 Ergibt die Differenz zwischen der tatsächlichen und der normalen
-Arbeitsdauer einen negativen Saldo, so wird dieser Saldo zur normalen
-Arbeitsdauer des folgenden Monats hinzugerechnet.
-2 Beträgt der negative Saldo mehr als zehn Stunden, so müssen die darüber
-hinausgehenden Stunden im folgenden Monat nachgeholt werden. Sie
-gelten sonst als unbezahlte Absenzen.
-Art. 19
+5. KAPITEL
+Flexible Arbeitszeit
+1. Basismodell
+Art. 14
 
-Registrierung der Arbeitszeit
-a) Zähler
-1 Die zwischen 07.00 und 18.30 Uhr (17.00 Uhr am Vortag von
-Feiertagen) geleisteten Arbeitsstunden werden durch einen Zähler
-registriert.
-2 Der Mitarbeiter schaltet seinen Zähler unmittelbar vor Arbeitsbeginn
-persönlich ein und schaltet ihn bei Arbeitsschluss wieder aus.
-Art. 20
-b) Karte «Arbeitszeitbeleg»
-Bei Dienstreisen, Abwesenheit im Sinne von Artikel 6 Abs. 2,
-Verhinderung des Mitarbeiters seinen Zähler einzuschalten, bei Störungen
-des Zählers oder bei Leistung von Überstunden wird die Arbeitszeit vom
-Dienstchef oder seinem Stellvertreter auf eine persönliche Karte mit der
-Überschrift «Arbeitszeitbeleg» eingetragen.
-Art. 21
-c) Auswertung der Zähler und der Karten «Arbeitszeitbeleg»
-Am Ende jedes Monats wertet der Dienstchef oder sein Stellvertreter die
-Zähler und die Karten «Arbeitszeitbeleg« gemäss den Richtlinien des
-Amtes für Personal und Organisation aus.
+Arbeitsdauer
+a) Täglich
+1 Die normale Arbeitsdauer beträgt:
+a) pro Tag: ein Fünftel der wöchentlichen Arbeitsdauer nach StPR;
+b) pro Halbtag: die Hälfte der Arbeitsdauer nach Buchstabe a;
+c) am Vortag eines Feiertages: drei Viertel der in Buchstabe a bestimmten
+Arbeitsdauer.
+2
+Vorbehalten bleiben die vorgeschriebenen Arbeitszeiten für
+unregelmässige Tagesarbeitsdauern sowie die Arbeitszeiten bei
+Teilzeitbeschäftigung.
+Art. 15
+b) Monatlich
+Die monatliche Sollarbeitszeit wird vom Amt für Personal und
+Organisation auf Grund der Anzahl Werktage des betreffenden Monats für
+eine Vollzeitstelle festgelegt; sie wird den Dienststellen jeweils mitgeteilt.
+Art. 16
+
+Blockzeit und Gleitzeit
+
+1 Die in Vollzeit angestellten Mitarbeiterinnen und Mitarbeiter sind zur
+
+Arbeit verpflichtet:
+a) morgens von 8.30 bis 11.00 Uhr;
+b) nachmittags von 14.00 bis 16.30 Uhr.
+2 Die Gleitzeit umfasst den Zeitraum ausserhalb der Blockzeit und
+innerhalb der Rahmenzeit nach Artikel 17.
+3 Die Blockzeit des in Teilzeit angestellten Personals wird von der
+Dienstchefin oder vom Dienstchef festgelegt. Dabei wird den Wünschen
+der Mitarbeiterin oder des Mitarbeiters Rechnung getragen, soweit dies mit
+den dienstlichen Bedürfnissen und dem Grundsatz der Gleichbehandlung
+vereinbar ist.
+4 Während der Blockzeit dürfen sich die Mitarbeiterinnen und Mitarbeiter
+aus privaten Gründen nur mit Erlaubnis der Dienstchefin oder des
+Dienstchefs, der oder des direkten Vorgesetzten von der Arbeit entfernen.
+
 5
 
 Staatspersonal, Arbeitszeit – R
 
 122.70.12
 
-Art. 22
-Kontrolle
-Der Dienstchef kontrolliert regelmässig:
-a) die Anwesenheit des Mitarbeiters;
-b) die Einhaltung der Blockzeiten;
-c) das Ausschalten der Zähler am Mittag, am Abend und bei
-Abwesenheit.
-2. Feste Arbeitszeit
-Art. 23
-1 Bei Dienststellen, die nicht über Zähler verfügen, bleibt der Mitarbeiter
-bis zu deren Einführung weiterhin der festen Arbeitszeit unterstellt.
-2 Innerhalb der frei verfügbaren Zeit legt er seine Arbeitszeit auf längere
-Zeit hinaus fest.
-3 Der Stundenplan jedes Mitarbeiters wird angeschlagen.
-III. KAPITEL
-Schlussbestimmungen
-Art. 24
-Inkrafttreten
-1 Dieses Reglement tritt am 1. Januar 1986 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Diese Abwesenheiten gelten unter Vorbehalt von Artikel 3 Abs. 1 Bst. e
+und f nicht als Arbeitszeit.
+5 Die Vorschriften über die Öffnungszeiten der Kantonsverwaltung bleiben
+vorbehalten.
+Art. 17
+Rahmenzeit
+Die Mitarbeiterinnen und Mitarbeiter setzen ihre Arbeitszeit zwischen 6.30
+und 19.00 Uhr an. Die Artikel 12 und 16 bleiben vorbehalten.
+Art. 18
+Umwandlung von Ferien in Stunden
+Die Mitarbeiterinnen und Mitarbeiter können den über zwanzig Tage pro
+Jahr hinausgehenden Feriensaldo in Stunden umwandeln, die als
+Arbeitsstunden gelten. Sie ermöglichen ein Fernbleiben während der
+Gleitzeit sowie nach Einwilligung der oder des direkten Vorgesetzten
+während der Blockzeit.
+Art. 19
+
+Übertrag des monatlichen Saldos
+a) Grundsatz
+Jeweils am Monatsende wird die Differenz zwischen der geleisteten
+monatlichen Arbeitszeit und der monatlichen Sollarbeitszeit in den
+Grenzen der Artikel 20 und 21 auf die Sollarbeitszeit des folgenden
+Monats übertragen.
+
+Art. 20
+b) Positiver Saldo
+Ergibt die Differenz zwischen der geleisteten monatlichen Arbeitszeit
+und der monatlichen Sollarbeitszeit einen positiven Saldo, so wird dieser
+Saldo im Umfang von höchstens 40 Stunden bei Vollzeitbeschäftigung und
+der verhältnismässigen Stundenzahl bei Teilzeitbeschäftigung von der
+Sollarbeitszeit des folgenden Monats in Abzug gebracht.
+2 Möchte die Mitarbeiterin oder der Mitarbeiter den positiven Saldo mit
+Abwesenheit in der Blockzeit tageweise, halbtageweise oder stundenweise
+kompensieren, so schlägt sie oder er der oder dem direkten Vorgesetzten
+die gewünschten Daten frühzeitig vor. Die oder der direkte Vorgesetzte
+entscheidet unter Berücksichtigung der dienstlichen Bedürfnisse; Artikel
+22 Abs. 3 bleibt vorbehalten.
+3 Übersteigt die Abwesenheitsdauer zur Kompensation des positiven
+Saldos drei Tage pro Monat, so ist die Einwilligung der Dienstchefin oder
+des Dienstchefs erforderlich.
+4 Kann ein positiver Saldo nicht vor Auflösung des Dienstverhältnisses
+kompensiert werden, so wird er als Überstunden ausbezahlt.
+1
 
 6
+
+Staatspersonal, Arbeitszeit – R
+
+122.70.12
+
+Art. 21
+c) Negativer Saldo
+1 Ergibt die Differenz zwischen der geleisteten monatlichen Arbeitszeit
+und der monatlichen Sollarbeitszeit einen negativen Saldo, so wird dieser
+Saldo zur Sollarbeitszeit des folgenden Monats hinzugerechnet.
+2
+Beträgt der negative Saldo mehr als 20 Stunden bei
+Vollzeitbeschäftigung und mehr als die verhältnismässige Stundenzahl bei
+Teilzeitbeschäftigung, so müssen die darüber hinausgehenden Stunden im
+folgenden Monat nachgeholt werden. Sie gelten sonst als unbezahlte
+Abwesenheiten. Die Artikel 38ff. StPG sowie die Artikel 29ff. StPR
+bleiben vorbehalten.
+3 Bei Auflösung des Dienstverhältnisses muss der negative Saldo vor dem
+effektiven Ende des Dienstverhältnisses kompensiert werden, sonst wird
+auf dem letzten Gehalt ein Lohnabzug vorgenommen.
+Art. 22
+Überstunden
+1 Als Überstunden gelten die auf Anordnung oder mit Einwilligung der
+Dienstchefin oder des Dienstchefs über den maximalen positiven Saldo
+nach Artikel 20 hinaus geleisteten Arbeitsstunden.
+2 Die oder der direkte Vorgesetzte kann der Mitarbeiterin oder dem
+Mitarbeiter vorschreiben, wann die Überstunden kompensiert werden
+müssen.
+3 Die Kompensation von Überstunden hat Vorrang vor der Kompensation
+des positiven Saldos nach Artikel 20.
+4 In der Höchstzahl von 120 Überstunden, zu denen die Mitarbeiterinnen
+und Mitarbeiter nach Artikel 50 StPR verpflichtet werden können, ist der
+maximale positive Saldo nach Artikel 20 bereits enthalten.
+2. Arbeitszeitvereinbarung 1)
+1) Inkrafttreten der Artikel 23 bis 31: 1. Januar 2010.
+
+Art. 23
+Grundsatz
+Es kann eine Arbeitszeitvereinbarung abgeschlossen werden, wenn die
+folgenden Bedingungen erfüllt sind:
+a) die Arbeitszeitflexibilisierung entspricht den dienstlichen Bedürfnissen
+oder den für die Mitarbeiterin oder den Mitarbeiter geltenden
+Zielvereinbarungen, und
+
+7
+
+Staatspersonal, Arbeitszeit – R
+
+122.70.12
+
+b) die Arbeitszeitflexibilisierung entspricht dem Bedürfnis der
+Mitarbeiterin oder des Mitarbeiters, das Privatleben mit den
+beruflichen Verpflichtungen in Einklang zu bringen.
+Art. 24
+Inhalt der Vereinbarung
+1 Die Vereinbarung legt den Rahmen für die Arbeitszeitflexibilisierung für
+einen bestimmten Zeitraum fest.
+2 Dieser Zeitraum kann sich über höchstens zwei Jahre erstrecken.
+3 Der Arbeitszeitsaldo für die Plus- und Minusstunden beträgt bei
+Vollzeitbeschäftigung von – 100 Stunden bis + 160 Stunden.
+4 Es können bis zu drei Ferienwochen in Stunden umgewandelt werden.
+Art. 25
+Grenzen der täglichen und wöchentlichen Arbeit
+1 Die tägliche Höchstarbeitszeit beträgt 12 Stunden. Eine regelmässig über
+10 Stunden hinausgehende Arbeitszeit ist nur über einen vernünftigen
+Zeitraum hinweg erlaubt (grundsätzlich nicht länger als 4 Wochen
+nacheinander). Für die in Teilzeit angestellten Mitarbeiterinnen und
+Mitarbeiter
+werden
+diese
+Obergrenzen im Verhältnis zum
+Beschäftigungsgrad festgelegt. Vorbehalten bleibt die Festsetzung eines
+durchschnittlichen jährlichen Beschäftigungsgrads in Anwendung von
+Artikel 10.
+2 Zwischen 22.00 und 6.00 Uhr darf nicht gearbeitet werden;
+ausgenommen ist der Nachtdienst gemäss Artikel 8 Abs. 2.
+3 Im Übrigen können technische Gründe oder Sicherheitsgründe, die den
+Zutritt zu den Gebäuden einschränken, weitere Arbeitszeitbeschränkungen
+zur Folge haben.
+4 Arbeit, die freiwillig nachts, am Sonntag oder an einem dienstfreien Tag
+geleistet wird, gibt keinen Anspruch auf Entschädigungen nach dem StPR.
+Art. 26
+
+Verfahren
+
+1 Die Vereinbarung wird zwischen der oder dem direkten Vorgesetzten und
+
+der Mitarbeiterin oder dem Mitarbeiter anlässlich eines von der einen oder
+anderen Vereinbarungspartei verlangten Dienstgesprächs geschlossen.
+2 Die Vereinbarung darf der Mitarbeiterin oder dem Mitarbeiter keinesfalls
+aufgezwungen werden.
+3 Die Vereinbarung wird der Dienstchefin oder dem Dienstchef zur
+Genehmigung unterbreitet und anschliessend den beiden Unterzeichnenden
+mit Kopie an die Dienstchefin oder den Dienstchef zugestellt.
+
+8
+
+Staatspersonal, Arbeitszeit – R
+
+122.70.12
+
+Art. 27
+Überprüfung
+1 Die oder der direkte Vorgesetzte ist für die Einhaltung der Vereinbarung
+durch die Mitarbeiterin oder den Mitarbeiter verantwortlich.
+2 Die Mitarbeiterin oder der Mitarbeiter erfasst die Arbeitszeit gemäss
+Artikel 4. Sie oder er muss die direkte Vorgesetzte oder den direkten
+Vorgesetzten informieren, falls die Einhaltung der Vereinbarung
+Schwierigkeiten bereitet.
+3 Nach der Hälfte des in der Vereinbarung vorgesehenen Zeitraums zieht
+die oder der direkte Vorgesetzte eine Zwischenbilanz. Gegebenenfalls
+werden Korrekturmassnahmen getroffen; Artikel 28 bleibt vorbehalten.
+Art. 28
+
+Kündigung der Vereinbarung
+
+1 Die Vereinbarung kann jederzeit von beiden Parteien gekündigt werden,
+
+wenn die Voraussetzungen, die für sie massgebend waren, nicht mehr
+erfüllt sind. Die Dienstchefin oder der Dienstchef muss die Kündigung
+genehmigen.
+2 Für die Mitarbeiterin oder den Mitarbeiter gilt dann wieder die gleiche
+Arbeitszeitregelung wie vor Inkrafttreten der Vereinbarung.
+3 Die Abrechnung des positiven oder negativen Saldos erfolgt nach Artikel
+29 Abs. 2–5.
+Art. 29
+Ablauf der Vereinbarung
+1 Nach Ablauf der Vereinbarung erfolgt der Ausgleich zwischen positivem
+und negativem Saldo nach den Absätzen 2–5.
+2 Der Saldo der Plusstunden wird im Umfang von höchstens 40 Stunden
+auf den folgenden Monat übertragen.
+3 Ein Saldo von mehr als 40 Plusstunden wird nur dann übertragen, wenn
+er begründet ist, und nur bis zur in der Vereinbarung vorgesehenen
+Plusstundenzahl. Die Dienstchefin oder der Dienstchef entscheidet über
+diesen Übertrag, der in Form von Überstunden nach den Artikeln 51–53
+StPR erfolgt.
+4 Der Saldo der Minusstunden wird im Umfang von höchstens 20 Stunden
+auf den folgenden Monat übertragen.
+5 Ein Saldo von mehr als 20 Minusstunden kann bis zur in der
+Vereinbarung vorgesehenen Minusstundenzahl in den folgenden zwei
+Monaten kompensiert werden. Ist keine Kompensation möglich und in
+jedem Fall bei Unterschreitung der in der Vereinbarung vorgesehenen
+Minusstundenzahl, begründet der negative Saldo eine entsprechende
+Lohnkürzung, die grundsätzlich auf dem dreizehnten Monatsgehalt erfolgt.
+9
+
+Staatspersonal, Arbeitszeit – R
+
+122.70.12
+
+6
+
+Sind nach Ablauf der Vereinbarung Überstunden auszubezahlen oder
+muss ein Lohnabzug vorgenommen werden, so ist der Personalfachstelle
+oder gegebenenfalls dem POA eine Kopie der Vereinbarung zuzustellen.
+Art. 30
+Neue Vereinbarung
+1 Sind die Voraussetzungen nach Artikel 23 wieder erfüllt, so kann je nach
+Ergebnis der vorherigen Vereinbarung gemäss den Artikeln 24–29 eine
+neue Vereinbarung abgeschlossen werden.
+2 Wird keine neue Vereinbarung unterzeichnet, so gelten für die
+Mitarbeiterin oder den Mitarbeiter die Artikel 14–22.
+Art. 31
+Kontrolle
+Die Verwaltungseinheiten führen ein Inventar der abgeschlossenen
+Vereinbarungen. Sie erstatten dem POA gegebenenfalls über die
+Personalfachstellen Bericht über die Zahl der abgeschlossenen
+Vereinbarungen und über deren Verlauf.
+2
+Drei Jahre nach Inkrafttreten der Bestimmungen über die
+Arbeitszeitvereinbarungen führt das POA bei allen Verwaltungseinheiten
+eine Umfrage über die Zufriedenheit durch, auf deren Grundlage es einen
+Bericht zuhanden des Staatsrates verfasst; gegebenenfalls schlägt es
+Änderungen vor. Diese Umfrage kann in regelmässigen Abständen
+wiederholt werden.
+1
+
+6. KAPITEL
+Schlussbestimmungen
+Art. 32
+Aufhebung bisherigen Rechts
+Das Reglement vom 7. Januar 1986 über die Arbeitszeit des
+Staatspersonals (SGF 122.70.12) wird aufgehoben.
+Art. 33
+Inkrafttreten
+Dieses Reglement tritt am 1. Juli 2009 in Kraft, mit Ausnahme der Artikel
+23–31, die am 1. Januar 2010 in Kraft treten.
+
+10
