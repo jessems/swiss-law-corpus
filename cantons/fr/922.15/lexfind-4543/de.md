@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "922.15"
-title: "Verordnung über die Ausübung der Jagd in den Jahren 2006, 2007 und 2008"
+title: "Verordnung über die Ausübung der Jagd in den Jahren 2009, 2010 und 2011"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/19640/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/19644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
 
 922.15
 Verordnung
-vom 7. Juni 2006
+vom 15. Juni 2009
 
-über die Ausübung der Jagd in den Jahren 2006, 2007 und
-2008
+über die Ausübung der Jagd in den Jahren 2009, 2010 und
+2011
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -48,7 +48,7 @@ Fr.
 
 1
 
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
 
 922.15
 
@@ -71,8 +71,6 @@ als 13 kg
 c) Patent C
 – obligatorische Grundtaxe
 70.–
-– 1 Fasan
-25.–
 – Waldschnepfen
 70.–
 d) Patent für die Hirschjagd
@@ -102,17 +100,20 @@ Decke, mit Kopf, ganz ausgeweidet, ohne Herz und Lunge), aber die Taxe
 für ein Reh von 13 kg oder mehr bezahlt wurde. Wurde der Preiszuschlag
 nach Artikel 22 Abs. 3 JaG angewendet, so beträgt die Rückerstattung 240
 Franken.
+Art. 2
+
+Taxe und Depotgeld
+
+1 Für die Patente A, B und C sowie für das Patent für die Hirschjagd
+
+werden zusätzlich folgende Beträge erhoben:
 
 2
 
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
 
 922.15
 
-Art. 2
-Taxe und Depotgeld
-1 Für die Patente A, B und C sowie für das Patent für die Hirschjagd
-werden zusätzlich folgende Beträge erhoben:
 a) zugunsten des Fonds für das Wild: 160 Franken für die Personen, die
 im Kanton Freiburg wohnhaft sind, und 480 Franken für die Personen,
 die nicht im Kanton wohnen;
@@ -154,40 +155,36 @@ Umgebung), 0906 (Gros-Mont, Lapé, Petit-Mont und Umgebung),
 0907 (Hochmatt, der Tosse und Umgebung), 1001 (Pointe-de-Cray,
 Vanil-Carré, Les Millets, Pointe-de-Paray, Vanil-Noir, Cuâ und
 Umgebung), 1002 (Montbovon, Vanil-des-Artses, Allières,
-3
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 Bonaudon und Umgebung), 1003 (Dent-de-Lys, Vanil-Blanc und
 Umgebung), 1004 (Moléson, Vudalla, Entre-Deux-Dents und
 Umgebung), 1501 (Teysachaux, Vanil-des-Artses und Umgebung).
+3
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 Art. 5
 Herbstjagd im Gebirge
 1 Das Patent A berechtigt den Inhaber, in den Gebirgsgegenden nach
 Artikel 4 folgendes Wild abzuschiessen:
 – eine männliche oder weibliche Gämse beliebigen Alters (mit
 Ausnahme der führenden Gämsgeiss);
-– zwei erwachsene Murmeltiere sowie Wildschweine (mit Ausnahme der
-Bachen, die gestreifte Frischlinge führen), Füchse, Dachse,
-Baummarder und Steinmarder.
+– Wildschweine (mit Ausnahme der Bachen, die gestreifte Frischlinge
+führen), Füchse, Dachse, Baummarder und Steinmarder.
 2 Diese Jagd ist gestattet:
-– vom 18. bis 30. September 2006,
-– vom 17. bis 29. September 2007,
-– vom 22. September bis 4. Oktober 2008.
+– vom 21. September bis 3. Oktober 2009,
+– vom 20. September bis 2. Oktober 2010,
+– vom 19. September bis 1. Oktober 2011.
 3 Die Gämse darf nur abgeschossen werden, wenn die Taxe nach Artikel 1
 bezahlt wurde. Der Jäger, der das Recht erhält, an der Spezialjagd auf die
 Gämse nach Artikel 6 eine erwachsene Gämse zu erlegen, ist nicht
 berechtigt, eine Gämse nach diesem Artikel zu erlegen. Der Jäger, der das
 Recht erhält, einen Jährling während der Spezialjagd zu erlegen, darf
 keinen erwachsenen Gämsbock nach diesem Artikel erlegen.
-4 Murmeltiere, Wildschweine und Haarraubwild dürfen nur abgeschossen
-werden, wenn die Grundtaxe und die Taxe für die Gämse bezahlt wurden.
-5 Das Murmeltier darf nicht geschossen werden in den Wildsektoren Nr.
-0803 (Arsajoux, Charmey, Vounetse, Patraflon und Umgebung), 0805
-(Fornis, Vanil d’Arpille und Umgebung) und 0806 (Brenleire, Croset und
-Umgebung).
+4 Wildschweine und Haarraubwild dürfen nur abgeschossen werden, wenn
+die Grundtaxe und die Taxe für die Gämse bezahlt wurden.
+5 Die Jagd auf das Murmeltier ist zurzeit aufgehoben.
 6 Die Treibjagd ist verboten.
 7 Es wird kein Patent A nur mit der Grundtaxe ausgestellt, ausser für die
 Jäger, die an der Spezialjagd auf die Gämse teilnehmen dürfen.
@@ -195,22 +192,23 @@ Jäger, die an der Spezialjagd auf die Gämse teilnehmen dürfen.
 die im Kanton Freiburg wohnhaften Jäger verboten ist, können das Patent
 A nicht erwerben, ausser sie haben es seit 1982 mindestens einmal
 erhalten.
-
-4
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 Art. 6
 Spezialjagd auf die Gämse
-1 Eine Spezialjagd auf die Gämse kann in den eidgenössischen
+Eine Spezialjagd auf die Gämse kann in den eidgenössischen
 Jagdbanngebieten, in den kantonalen Wildschutzgebieten im Gebirge, in
 den kantonalen Wildschutzgebieten im Flachland und eventuell in
 gewissen Gebieten im Flachland stattfinden.
 2 Das Amt für Wald, Wild und Fischerei (das Amt) erstellt jedes Jahr eine
 Liste der Gebiete, in denen diese Jagd stattfindet. Es erstellt einen
 Abschussplan für jedes Gebiet. Der Abschussplan legt die zu erlegende
+1
+
+4
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 Anzahl Tiere und deren Verteilung nach Geschlecht und Alter (erwachsene
 Tiere, Jährlinge) fest.
 3 Die Jäger, die an dieser Spezialjagd teilnehmen wollen, müssen:
@@ -225,7 +223,7 @@ teilnehmen dürfen. Die Jäger, denen für die Spezialjagd in den beiden
 letzten Jahren keine Gämse zugeteilt wurde, nehmen mit Priorität an der
 Auslosung teil. Es bestimmt auch durch Auslosung die Abschussorte, das
 Geschlecht und die Altersklasse der zugeteilten Gämsen, wobei es die
-Wünsche der Jäger soweit als möglich berücksichtigt.
+Wünsche der Jäger so weit als möglich berücksichtigt.
 5 Die ausgelosten Jäger, die verzichten, dürfen an den Spezialjagden auf
 die Gämse in den beiden nächsten Jahren nicht teilnehmen.
 6
@@ -239,43 +237,37 @@ ein
 Spezialkontrollformular und eine Spezialkontrollmarke gegen Bezahlung
 einer Taxe von 280 Franken für eine erwachsene Gämse oder 150 Franken
 für einen Jährling. Der Preiszuschlag nach Artikel 22 Abs. 3 JaG ist
-anwendbar. Die Rückerstattung nach Artikel 1 Abs. 2 dieses Beschlusses
-ist ausgeschlossen. Im Falle des Abschusses eines Kitzes stellt aber der
-Wildhüter-Fischereiaufseher eine Bescheinigung aus, welche die
-Rückerstattung eines Betrages von 180 Franken erlaubt (540 Franken,
-wenn der Preiszuschlag nach Artikel 22 Abs. 3 JaG angewendet wurde),
-wenn der Jäger die Taxe für eine erwachsene Gämse bezahlt hat, oder von
-50 Franken (150 Franken, wenn der Preiszuschlag nach Artikel 22 Abs. 3
-JaG angewendet wurde), wenn er die Taxe für einen Jährling bezahlt hat.
+anwendbar. Wenn die erlegte Gämse weniger als 16 kg wiegt (in der
+Decke, mit Kopf, ganz ausgeweidet, ohne Herz, Leber und Lunge) oder ein
+Kitz ist, stellt der Wildhüter-Fischereiaufseher eine Bescheinigung aus, die
+Anrecht auf eine Rückerstattung von 180 Franken gibt (540 Franken, wenn
+der Preiszuschlag nach Artikel 22 Abs. 3 JaG angewendet wurde), wenn
+der Jäger den Betrag für eine erwachsene Gämse bezahlt hat, oder von 50
+Franken (150 Franken, wenn der Preiszuschlag nach Artikel 22 Abs. 3 JaG
+angewendet wurde), wenn er die Taxe für einen Jährling bezahlt hat.
 7 Jeder Jäger darf eine Gämse des zugeteilten Geschlechts und der
 zugeteilten Altersklasse, mit Ausnahme der führenden Gämsgeiss,
-
-5
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 abschiessen. Der Abschuss eines Kitzes oder eines Jährlings des anderen
 Geschlechts ist gestattet.
 8 Diese Spezialjagd ist gestattet:
-– vom 2. bis 7. Oktober 2006,
-– vom 1. bis 6. Oktober 2007,
-– vom 6. bis 11. Oktober 2008.
+– vom 5. bis 10. Oktober 2009,
+– vom 4. bis 9. Oktober 2010,
+– vom 3. bis 8. Oktober 2011.
 9 Der Jäger muss die erlegte Gämse mit der Kontrollmarke versehen und
 das Kontrollformular sowie das Kontrollheft gemäss den Bestimmungen
-des Reglementes über die Ausübung der Jagd ausfüllen. Die erlegten
+5
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
+des Reglements über die Ausübung der Jagd ausfüllen. Die erlegten
 Gämsen müssen auf der Heimkehr einem Wildhüter-Fischereiaufseher
 vorgewiesen werden.
 Art. 7
-
 Herbstjagd im Flachland
-
 1 Das Patent B berechtigt den Inhaber, folgendes Wild abzuschiessen:
-
-–
-
-ein männliches Reh von 13 kg oder mehr, ein weibliches Reh (mit
+– ein männliches Reh von 13 kg oder mehr, ein weibliches Reh (mit
 Ausnahme der führenden Rehgeiss) von 13 kg oder mehr und ein Reh
 mit einem Gewicht von weniger als 13 kg, wenn der Inhaber für drei
 Rehe bezahlt hat. Die Rehe von 13 kg oder mehr können durch Rehe
@@ -293,18 +285,12 @@ bezahlt hat;
 – ein Reh mit einem Gewicht von weniger als 13 kg, wenn der Inhaber
 nur für ein solches Reh bezahlt hat.
 2 Die Jagd auf das Rehwild im Flachland ist gestattet:
-– vom 18. September bis 14. Oktober 2006 (bis 21. Oktober 2006 in den
-Wildsektoren, für die ein Abschussplan besteht);
-– vom 17. September bis 13. Oktober 2007 (bis 20. Oktober 2007 in den
-Wildsektoren, für die ein Abschussplan besteht);
-– vom 22 September bis 18. Oktober 2008 (bis 25. Oktober 2008 in den
-Wildsektoren, für die ein Abschussplan besteht),
-6
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
+– vom 21. September bis 17. Oktober 2009 (bis 24. Oktober 2009 in den
+Wildsektoren, in denen der Abschussplan nicht erfüllt ist),
+– vom 20. September bis 16. Oktober 2010 (bis 23. Oktober 2010 in den
+Wildsektoren, in denen der Abschussplan nicht erfüllt ist),
+– vom 19. September bis 15. Oktober 2011 (bis 22. Oktober 2011 in den
+Wildsektoren, in denen der Abschussplan nicht erfüllt ist),
 ausser an Dienstagen und Freitagen.
 3 Ein Rehbock mit einem Gehörn, dessen Gesamtlänge (der beiden
 Stangen), von der Basis der Rosenstöcke gemessen, 16 cm nicht übersteigt
@@ -314,12 +300,21 @@ erlegt werden. Jeder Jäger darf insgesamt nur ein Reh in den Wildsektoren
 Nr. 0505 (Plasselbschlund und Umgebung), 0506 (Höllbach und
 Umgebung), 0704 (Estavannens, Broc und Umgebung), 0801 (Crésuz,
 Cerniat und Umgebung), 0802 (Tal des Javroz, rechtes Ufer und linkes
+6
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 Ufer zwischen dem Javroz und der Strasse Charmey–Les Reposoirs) und
 1005 (Montbovon, Grandvillard und Umgebung) abschiessen.
 5 Die Abschusspläne werden vom Amt erstellt und den Jägern vor der
-Eröffnung der Herbstjagd zur Kenntnis gebracht. Auskünfte über die
-Ausführung der Abschusspläne können während der Jagd über eine
-besondere Telefonnummer (026 305 23 53) eingeholt werden.
+Eröffnung der Herbstjagd zur Kenntnis gebracht. Ist der Abschussplan
+nach vier Jagdwochen nicht erfüllt, so wird die Jagd in diesen Sektoren um
+eine Woche verlängert. Um zu wissen, ob die Jagd verlängert wird, muss
+sich der Jäger am Freitag oder Samstag in der 4. Woche selber
+informieren. Auskünfte über die Erreichung der Abschusspläne können
+unter der Telefonnummer (026 305 23 53) eingeholt werden.
 6 Das Patent B berechtigt zudem den Inhaber, ausserhalb der
 Gebirgsgegenden nach Artikel 4 folgendes Wild abzuschiessen:
 – Wildschweine (mit Ausnahme der Bachen, die gestreifte Frischlinge
@@ -330,36 +325,34 @@ führen);
 Blässhühner, Kormorane;
 – Kolkraben, Raben- und Nebelkrähen, Elstern, Eichelhäher.
 7 Die Jagd auf die Tiere nach Absatz 6 ist gestattet:
-– vom 18. September bis 30. Oktober 2006,
-– vom 17. September bis 31. Oktober 2007,
-– vom 22. September bis 30. Oktober 2008,
+– vom 21. September bis 31. Oktober 2009,
+– vom 20. September bis 30. Oktober 2010,
+– vom 19. September bis 31. Oktober 2011,
 ausser an Dienstagen und Freitagen.
 8 Die vorgezogene Jagd auf Wildschweine ist ausserhalb von Wäldern
 gestattet:
-– vom 2. bis 16. September 2006,
-– vom 1. bis 15. September 2007,
-– vom 1. bis 20. September 2008,
+– vom 2. bis 19. September 2009,
+– vom 1. bis 18. September 2010,
+– vom 1. bis 17. September 2011,
 mit Ausnahme der Dienstage und der Freitage.
-
-7
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
-9
-
-Die Tiere nach Absatz 6 dürfen nur abgeschossen werden, wenn die
+9 Die Tiere nach Absatz 6 dürfen nur abgeschossen werden, wenn die
 Grundtaxe und die Taxe für das Reh bezahlt wurden.
 10 Der Jäger, der nur die Grundtaxe und die Taxe an den Fonds für das
 Wild bezahlt, darf an der Jagd aktiv teilnehmen; er darf jedoch keine
 Waffe tragen.
 11 Für alle Teilnehmer an einer Treibjagd ist der Kugelschuss (Waffe mit
 gezogenem Lauf) verboten.
-12 Für die Jagd auf Wildschweine in den Wildsektoren 1402 (Vallon,
-Delley, Portalban, Gletterens), 1406 (Forel, Autavaux, Estavayer) und
-1407 (Morens, Montbrelloz, Sévaz) dürfen die Hochsitze des Typs «LeiterSitz» 3 Tage vor der Öffnung dieser Jagd gebaut werden und bis 3 Tage
-nach Ende dieser Jagd auf dem Platz bleiben.
+7
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
+12 Hochsitze des Typs «Leiter-Sitz» dürfen 3 Tage vor der Öffnung dieser
+
+Jagd bis 3 Tage nach Ende dieser Jagd aufgestellt werden; der WildhüterFischereiaufseher muss vorgängig informiert werden. Ausserhalb der
+bewilligten Jagdperiode aufgestellte Hochsitze können vom Amt
+beschlagnahmt werden.
 13 An den Ufern des Montsalvens-Sees, soweit sie zur Gebirgsgegend
 gehören, ist die Wasserwildjagd nur bis zu einer Entfernung von höchstens
 100 m vom Ufer entfernt gestattet.
@@ -378,9 +371,9 @@ Jagd offenen Gebieten (Gebirgsgegenden und Flachland) einen männlichen
 oder weiblichen Hirsch, mit Ausnahme der führenden Hirschkuh,
 abzuschiessen.
 2 Die Hirschjagd ist gestattet:
-– vom 18. bis 30. September 2006,
-– vom 17. bis 29. September 2007,
-– vom 22. September bis 4. Oktober 2008.
+– vom 21. September bis 10. Oktober 2009,
+– vom 20. September bis 9. Oktober 2010,
+– vom 19. September bis 8. Oktober 2011.
 Im Flachland ist diese Jagd an Dienstagen und Freitagen nicht gestattet.
 3 Folgende Zusatztaxen sind vom Jäger zu entrichten, der einen Hirsch
 erlegt:
@@ -388,31 +381,33 @@ erlegt:
 bis 100 CIC-Punkten;
 – 200 Franken für den Abschuss eines männlichen Hirsches mit Geweih
 von 101 bis 120 CIC-Punkten;
-
-8
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
-–
-
-400 Franken für den Abschuss eines männlichen Hirsches mit Geweih
+– 400 Franken für den Abschuss eines männlichen Hirsches mit Geweih
 von 121 bis 140 CIC-Punkten;
 – 600 Franken für den Abschuss eines männlichen Hirsches mit Geweih
 von mehr als 140 CIC Punkten.
 Das Amt sorgt für das Einkassieren dieser Taxen.
-4 Werden vor Ende der in Absatz 2 festgesetzten Perioden 20 Hirsche
+4 Hochsitze des Typs «Leiter-Sitz» dürfen 3 Tage vor der Öffnung dieser
+Jagd bis 3 Tage nach Ende dieser Jagd aufgestellt werden; der Wildhüter8
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
+Fischereiaufseher muss vorgängig informiert werden. Ausserhalb der
+bewilligten Jagdperiode aufgestellte Hochsitze können vom Amt
+beschlagnahmt werden.
+5 Werden vor Ende der in Absatz 2 festgesetzten Perioden 25 Hirsche
 abgeschossen, so wird diese Jagd abgebrochen. Werden bis Ende dieser
-Perioden weniger als 20 Hirsche abgeschossen, so wird diese Jagd
+Perioden weniger als 25 Hirsche abgeschossen, so wird diese Jagd
 verlängert, bis diese Anzahl erreicht wird, höchstens jedoch um eine
 Woche.
-5 Werden 6 geweihte Hirsche vor Ende der in Absatz 2 festgesetzten
+6 Werden 8 geweihte Hirsche vor Ende der in Absatz 2 festgesetzten
 Perioden und ihrer allfälligen Verlängerung abgeschossen, so wird der
 Abschuss dieser Tiere abgeschlossen.
-6 Das Amt wird beauftragt, die nötigen Massnahmen zu treffen, um die
-Bestimmungen der Absätze 4 und 5 zu vollziehen. Ein Telefonbeantworter
-(026 305 23 53) gibt Auskunft über den Verlauf der Hirschjagd.
+7 Der Jäger muss sich täglich über die Erfüllung des Abschussplans und
+den Abbruch der Jagd auf geweihte Hirsche informieren. Ein
+Telefonbeantworter (026 305 23 53) gibt Auskunft über den Verlauf der
+Hirschjagd.
 Art. 9
 
 Nachjagden
@@ -427,40 +422,39 @@ für diese Jagden anmelden. Die Jäger, die das ihnen zustehende Wild
 (gemäss den gelösten Kontrollmarken) während der Herbstjagd nicht
 erlegten, können mit Vorrang daran teilnehmen. Sie dürfen jedoch nur
 Tiere erlegen, auf die eine Nachjagd durchgeführt wird.
-4 Das Amt regelt die übrigen Einzelheiten der Nachjagden.
+3 Das Amt regelt die übrigen Einzelheiten der Nachjagden.
 Art. 10
 Herbstjagd auf Federwild im Flachland
 Das Patent C berechtigt den Inhaber, folgendes Wild im Flachland
 abzuschiessen:
-a) fünf Fasane, davon höchstens eine Henne,
-– vom 18. September bis 30. Oktober 2006,
-– vom 17. September bis 31. Oktober 2007,
-– vom 22. September bis 30. Oktober 2008,
-mit Ausnahme der Dienstage und der Freitage;
+a) das Federwild nach Artikel 7 sowie zufällig gesichtete Füchse,
+– vom 21. September bis 30. November 2009,
+– vom 20. September bis 30. November 2010,
+– vom 19. September bis 30. November 2011,
+ausser an Dienstagen und Freitagen in den Monaten September und
+Oktober und an Freitagen im Monat November;
+b) Waldschnepfen,
 
 1
 
 9
 
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
 
 922.15
 
-b) das Federwild nach Artikel 7 sowie zufällig gesichtete Füchse,
-– vom 18. September bis 30. November 2006,
-– vom 17. September bis 29. November 2007,
-– vom 22. September bis 29. November 2008,
-ausser an Dienstagen und Freitagen in den Monaten September und
-Oktober und an Freitagen im Monat November;
-c) Waldschnepfen,
-– vom 2. Oktober bis 14. Dezember 2006,
-– vom 1. Oktober bis 13. Dezember 2007,
-– vom 1. Oktober bis 13. Dezember 2008,
+–
+–
+–
+
+vom 15. Oktober bis 14. Dezember 2009,
+vom 16. Oktober bis 14. Dezember 2010,
+vom 15. Oktober bis 14. Dezember 2011,
 ausser an Dienstagen und Freitagen im Monat Oktober und an
 Freitagen in den Monaten November und Dezember.
-2 Fasane und Waldschnepfen dürfen nur abgeschossen werden, wenn die
-Taxen nach Artikel 1 bezahlt wurden. Es ist verboten, pro Tag mehr als
-zwei Fasane oder mehr als zwei Waldschnepfen zu erlegen.
+2 Waldschnepfen dürfen nur abgeschossen werden, wenn die Taxen nach
+Artikel 1 bezahlt wurden. Es ist verboten, pro Tag mehr als zwei
+Waldschnepfen zu erlegen.
 3 Die anderen Vögel dürfen nur abgeschossen werden, wenn die Grundtaxe
 bezahlt wurde.
 4 An den Ufern des Montsalvens-Sees, soweit sie zur Gebirgsgegend
@@ -480,21 +474,12 @@ Jagd auf Haarraubwild im Gebirge
 nur in den Gebäuden und deren unmittelbaren Umgebung, Füchse, Dachse,
 Steinmarder und Baummarder abzuschiessen.
 2 Diese Jagd ist gestattet:
-– vom 2. November 2006 bis 31. Januar 2007
-(Dachse: bis 15. Januar 2007),
-– vom 3. November 2007 bis 31. Januar 2008
-(Dachse: bis 15. Januar 2008),
-
-10
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
-–
-
-vom 3. November 2008 bis 31. Januar 2009
-(Dachse: bis 15. Januar 2009),
+– vom 2. November 2009 bis 30. Januar 2010
+(Dachse: bis 14. Januar 2010),
+– vom 2. November 2010 bis 31. Januar 2011
+(Dachse: bis 15. Januar 2011),
+– vom 2. November 2011 bis 31. Januar 2012
+(Dachse: bis 14. Januar 2012),
 mit Ausnahme der Freitage.
 3 Die Treibjagd ist verboten.
 4 Für diese Jagd darf das Wild nur mit Schrot abgeschossen werden.
@@ -502,25 +487,36 @@ Art. 12
 Jagd auf Wildschweine im Gebirge
 Das Patent D berechtigt den Inhaber, in den Wildsektoren Nr. 0507
 (Schwyberg und Umgebung), 0508 (Ättenberg und Umgebung), 0511 (Les
-Recardets, Bürglenberg, Spielmannda und Umgebung), 0702 (Biffé und
-Umgebung), 0703 (Les Merlas, Dent-du-Bourgo, Dent-de-Broc und
-Umgebung), 1001 (Les Millets, la Cuâ und Umgebung) und 1004
+
+1
+
+10
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
+Recardets, Bürglenberg, Spielmannda und Umgebung) und 1004
 (Moléson, Vudalla, Entre-Deux-Dents und Umgebung) Wildschweine
 abzuschiessen.
 2 Diese Jagd ist gestattet:
-– vom 2. November bis 30. Dezember 2006,
-– vom 3. November bis 31. Dezember 2007,
-– vom 2. November bis 31. Dezember 2008,
-mit Ausnahme der Freitage.
-3 Es sind nur die Ansitzjagd und die Drückjagd gestattet.
-4 Der Einsatz von Hunden ist verboten, mit Ausnahme eines Hundes pro
+– vom 21. September bis 31. Dezember 2009,
+– vom 20. September bis 30. Dezember 2010,
+– vom 19. September bis 31. Dezember 2011,
+mit Ausnahme der Freitage in den Monaten November und Dezember.
+3 Die vorgezogene Jagd auf Wildschweine ist ausserhalb von Wäldern
+gestattet:
+– vom 2. bis 19. September 2009,
+– vom 1. bis 18. September 2010,
+– vom 1. bis 17. September 2011,
+mit Ausnahme der Dienstage und der Freitage.
+4 Es sind nur die Ansitzjagd und die Treibjagd gestattet.
+5 Der Einsatz von Hunden ist verboten, mit Ausnahme eines Hundes pro
 Jäger zum Aufspüren; dieser Hund muss immer an der Leine geführt
 werden. Der Einsatz von Schweisshunden für die Nachsuche von
 angeschossenem Wild ist gestattet.
-5 Bachen, die gestreifte Frischlinge führen dürfen nicht geschossen
+6 Bachen, die gestreifte Frischlinge führen, dürfen nicht geschossen
 werden.
-1
-
 Art. 13
 Jagd auf Haarraubwild und Wildschweine im Flachland
 Das Patent D berechtigt den Inhaber, im Flachland folgendes Wild
@@ -530,69 +526,43 @@ Hauskatzen sowie Krähenvögel nach Artikel 7;
 – Wildschweine (mit Ausnahme der Bachen, die gestreifte Frischlinge
 führen).
 2 Die Jagd auf Haarraubwild und Krähenvögel ist gestattet:
-– vom 2. November 2006 bis 14. Februar 2007
-(Dachse: bis 15. Januar 2007),
+– vom 2. November 2009 bis 13. Februar 2010
+(Dachse: bis 14. Januar 2010),
+– vom 2. November 2010 bis 14. Februar 2011
+(Dachse: bis 15. Januar 2011),
+– vom 2. November 2011 bis 14. Februar 2012
+(Dachse: bis 14. Januar 2012),
 1
 
 11
 
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
 
 922.15
 
-–
-
-vom 3. November 2007 bis 14. Februar 2008
-(Dachse: bis 15. Januar 2008),
-– vom 3. November 2008 bis 14. Februar 2009
-(Dachse: bis 15. Januar 2009),
 mit Ausnahme der Freitage.
 3 Die Jagd auf Wildschweine ist gestattet:
-– vom 2. November bis 30. Dezember 2006, 1)
-– vom 3. November bis 31. Dezember 2007,
-– vom 3. November bis 31. Dezember 2008, 2)
-1)
 
-Verlängert bis 31.1.2007 durch die Verordnung vom 15.12.2006 (ASF
-2007_005).
-Jagd auf Wildschweine in den Wildsektoren 1402 (Vallon, Delley,
-Portalban, Gletterens), 1406 (Forel, Autavaux, Estavayer) und 1407
-(Morens, Montbrelloz, Sévaz) durch die Verordnung vom 29.1.2007 (ASF
-2007_024) bis 28.2.2007 verlängert.
+–
+–
+–
 
-2)
-
-Jagd auf Wildschweine in den Wildsektoren 0202 (Le Mouret, Burgerwald,
-Joux-sous-le-Cousimbert), 0203 (Hauterive, Ependes, Treyvaux, Rossens,
-Pont-la-Ville), 0504 (Plasselb, Oberschrotwald, Chnöwis, Gurli), 0505
-(Plasselbschlund), 0506 (Plasselbschlund, Kapberg, Torry, La Berra),
-1101 (Vully), 1303 (Cheyres, Châtillon, Lully), 1304 (Cheyres, Châbles,
-Font), 1402 (Vallon, Delley, Portalban, Gletterens), 1406 (Font, Autavaux,
-Estavayer-le-Lac), 1407 (Morens, Montbrelloz, Sévaz), mit Ausnahme der
-Wildschutzgebiete und Teilschutzgebiete, durch die Verordnung vom
-19.12.2008 (ASF 2008_165) bis 31.1.2009 verlängert.
-
+vom 2. November bis 31. Dezember 2009,
+vom 2. November bis 30. Dezember 2010,
+vom 2. November bis 31. Dezember 2011,
 mit Ausnahme der Freitage. Ist die Anzahl der während dieser Perioden
 abgeschossenen Wildschweine ungenügend, so kann die Direktion der
 Institutionen und der Land- und Forstwirtschaft diese Jagd bis Ende
 Februar verlängern.
-4 Für die Jagd auf Wildschweine in den Wildsektoren 1402 (Vallon,
-Delley, Portalban, Gletterens), 1406 (Forel, Autavaux, Estavayer) und
-1407 (Morens, Montbrelloz, Sévaz), dürfen die Hochsitze des Typs
-«Leiter-Sitz» 3 Tage vor der Öffnung dieser Jagd gebaut werden und bis 3
-Tage nach Ende dieser Jagd auf dem Platz bleiben.
+4 Hochsitze des Typs «Leiter-Sitz» dürfen 3 Tage vor der Öffnung dieser
+Jagd bis 3 Tage nach Ende dieser Jagd aufgestellt werden; der WildhüterFischereiaufseher muss vorgängig informiert werden. Ausserhalb der
+bewilligten Jagdperiode aufgestellte Hochsitze können vom Amt
+beschlagnahmt werden.
 5 Für diese Jagd dürfen das Haarraubwild und die Krähenvögel nur mit
 Schrot abgeschossen werden. Die Verwendung von Schrotkörnern ist für
 den Abschuss des Wildschweins verboten. Für die Treibjagd auf
 Wildschweine ist der Kugelschuss mit der Waffe mit gezogenem Lauf
 gestattet.
-
-12
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 Art. 14
 
 Jagd auf Wildschweine im Wasser- und Zugvogelreservat
@@ -601,27 +571,35 @@ Chevroux–Portalban
 Ziff. 4 der Verordnung über die Wildschutzgebiete ist die Jagd auf
 Wildschweine gestattet.
 2 Diese Jagd ist gestattet:
-– vom 2. Oktober 2006 bis 31. Januar 2007,
-– vom 1. Oktober 2007 bis 31. Januar 2008,
-– vom 1. Oktober 2008 bis 31. Januar 2009,
-ausser an Dienstagen und Freitagen im Monat Oktober und an Freitagen in
-den Monaten November, Dezember und Januar;
+– vom 1. Oktober 2009 bis 30. Januar 2010,
+– vom 2. Oktober 2010 bis 31. Januar 2011,
+– vom 1. Oktober 2011 bis 31. Januar 2012,
+ausser an Dienstagen und Freitagen im Monat Oktober und an
+Freitagen in den Monaten November, Dezember und Januar.
 3 Diese Jagd steht nur Jägern offen, die Inhaber des Patentes D für die
 laufende Jagdsaison sind.
 4 Nur das Schiessen am Anstand ist erlaubt. Es darf nur vom Waldrand aus
 in der Nähe des Weges Portalban–Gletterens sowie in diesem Wald
 geschossen werden.
+
+12
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 5 Jegliches Schiessen im Abstand von weniger als 100 m von Häusern ist
+
 verboten, es sei denn, es wurde eine Zustimmung nach Artikel 6 Abs. 2
 Bst. a JaAusR erteilt; Chalets, Mobile Homes und Wohnwagen gelten als
 Häuser.
-6 Es dürfen nur Hochsitze des Typs «Leiter-Sitz» gebraucht werden; es
-dürfen keine Schrauben oder Nägel an den Bäumen befestigt werden.
-Diese Hochsitze dürfen 3 Tage vor der Öffnung dieser Jagd gebaut werden
-und bis 3 Tage nach Ende dieser Jagd auf dem Platz bleiben.
+6 Hochsitze des Typs «Leiter-Sitz» dürfen 3 Tage vor der Öffnung dieser
+Jagd bis 3 Tage nach Ende dieser Jagd aufgestellt werden; der WildhüterFischereiaufseher muss vorgängig informiert werden. Ausserhalb der
+bewilligten Jagdperiode aufgestellte Hochsitze können vom Amt
+beschlagnahmt werden.
 7 Der Einsatz von Hunden ist verboten, mit Ausnahme der Schweisshunde
 für die Nachsuche von angeschossenem Wild.
-8 Der Abschuss der Bachen, die gestreifte Frischlinge führen ist verboten.
+8 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 9 Die Kirrung mit höchstens 10 kg Mais pro Woche und Jäger ist gestattet.
 10 Die Jäger dürfen das Wildschutzgebiet höchstens 1 Stunde vor der
 Jagdöffnung betreten. Spätestens 30 Minuten nach Ende der Jagd müssen
@@ -629,19 +607,10 @@ sie das Wildschutzgebiet verlassen.
 Art. 15
 
 Winterjagd auf Wasserwild an den Ufern der Wasserläufe,
-Seen und Teichen
+Seen und Teiche
 1 Das Patent E berechtigt den Inhaber, das Wasserwild und die
 Krähenvögel nach Artikel 7 im Flachland abzuschiessen:
-
-13
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
-–
-
-auf folgenden Wasserläufen, mit Ausnahme ihrer Zuflüsse und der
+– auf folgenden Wasserläufen, mit Ausnahme ihrer Zuflüsse und der
 Abschnitte, die sich in Wildschutzgebieten befinden: Saane, Glane,
 Neirigue, Sionge, Sonnaz, Bibera (mit den Kanälen von Fräschels und
 Galmiz), Broye, Broyekanal, Arbogne (nur auf dem Gebiet von
@@ -653,11 +622,19 @@ gelegenen Uferbereiche) sowie des Lessoc- und des Lussysees, mit
 Ausnahme der Gebiete, die sich in Wildschutzgebieten befinden;
 – auf den Teichen von Lentigny, Grandsivaz (Gours) und Villarimboud.
 2 Diese Jagd ist gestattet:
-– vom 2. Dezember 2006 bis 31. Januar 2007,
-– vom 1. Dezember 2007 bis 31. Januar 2008,
-– vom 1. Dezember 2008 bis 31. Januar 2009,
+– vom 1. Dezember 2009 bis 30. Januar 2010,
+– vom 1. Dezember 2010 bis 31. Januar 2011,
+– vom 1. Dezember 2011 bis 31. Januar 2012,
 mit Ausnahme der Freitage.
+
+13
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 3 Die Jagd mit dem Patent E ist nur bis zu einer Entfernung von höchstens
+
 100 m vom Ufer gestattet. Ausserhalb dieser Grenze müssen die Waffen
 entladen sein. Die Jagd vom Schiff aus ist verboten. Bildet ein Wasserlauf
 die Grenze zu einem Wildschutzgebiet, so ist die Jagd nur vom Ufer aus
@@ -678,77 +655,60 @@ Das Patent G berechtigt den Inhaber, vom 1. Oktober bis 31. Januar auf
 dem Murtensee Wasserwild vom Schiff aus in den Grenzen, die vom
 Konkordat vom 19. Februar 1998 über die Jagd auf dem Murtensee
 festgesetzt wurden, abzuschiessen.
-
-14
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 Art. 18
 
 Jagd auf dem Greyerzer-, dem Schiffenen- und dem
 Montsalvenssee
 1 Das Patent H berechtigt den Inhaber,
-– vom 2. Oktober 2006 bis 31. Januar 2007,
-– vom 1. Oktober 2007 bis 31. Januar 2008,
-– vom 1. Oktober 2008 bis 31. Januar 2009,
+– vom 1. Oktober 2009 bis 30. Januar 2010,
+– vom 2. Oktober 2010 bis 31. Januar 2011,
+– vom 1. Oktober 2011 bis 31. Januar 2012,
 ausser an Dienstagen und Freitagen im Oktober und an Feitagen in den
-Monaten November, Dezember und Januar, auf dem Greyerzer-, dem
-Montsalvens- und dem Schiffenensee das Wasserwild nach Artikel 7 vom
-Schiff aus abzuschiessen.
+Monaten November, Dezember und Januar,
+auf dem Greyerzer-, dem Montsalvens- und dem Schiffenensee das
+Wasserwild nach Artikel 7 vom Schiff aus abzuschiessen.
 2 Der Abschuss der Kormorane ist auf dem Greyerzer- und dem
 Schiffenensee nicht gestattet.
+
+14
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 2. HUNDE
 Art. 19
-Allgemeine Proben
-Unter den Bedingungen nach Artikel 28 JaAusR sind die Hundeproben
+1 Unter den Bedingungen nach Artikel 28 JaAusR sind die Hundeproben
 erlaubt:
-– vom 21. August bis 17. September 2006,
-– vom 20. August bis 16. September 2007,
-– vom 25. August bis 21. September 2008,
+– vom 2. bis 19. September 2009,
+– vom 1. bis 18. September 2010,
+– vom 1. bis 17. September 2011,
 ausser an Dienstagen und Freitagen.
+2 Nach Rücksprache mit dem zuständigen Wildhüter-Fischereiaufseher
+können Hundeproben mit jungen Hunden (weniger als 3 Jahre alt) oder
+Hunden in Ausbildung bereits ab dem 15. August, mit Ausnahme der
+Dienstage und Freitage, durchgeführt werden.
 3. KONTROLLE DES ERLEGTEN WILDES
 Art. 20
 
 Kontrollformulare und Kontrollmarken
 
-1 Mit dem Patent A werden entsprechend den bezahlten Taxen abgegeben:
+1 Mit dem Patent A wird entsprechend den bezahlten Taxen abgegeben:
 
 –
 
-ein Kontrollformular und eine Kontrollmarke (Armband) für die
-Gämse;
-– Kontrollformulare für Wildschweine.
+eine Kontrollmarke (Armband) für die Gämse.
+
 2 Mit dem Patent B werden entsprechend den bezahlten Taxen abgegeben:
-– ein, zwei oder drei Kontrollformulare für das Reh;
-– eine oder zwei Kontrollmarken (Armband) für das Reh von 13 kg oder
+
+–
+
+eine oder zwei Kontrollmarken (Armband) für das Reh von 13 kg oder
 mehr;
-– eine Kontrollmarke (Armband) für das Reh von weniger als 13 kg;
-15
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-–
-
-922.15
-
-Kontrollformulare für Wildschweine.
-
-3 Mit dem Patent C werden entsprechend den bezahlten Taxen abgegeben:
-
-–
-
-fünf Kontrollmarken für die Fasane.
-
-4 Mit dem Patent für die Hirschjagd werden abgegeben:
-
-–
-
-ein Kontrollformular und eine Kontrollmarke (Armband) für den
-Hirsch.
-5 Mit dem Patent D werden abgegeben:
-– Kontrollformulare für das Wildschwein.
+– eine Kontrollmarke (Armband) für das Reh von weniger als 13 kg.
+3 Mit dem Patent für die Hirschjagd wird abgegeben:
+– eine Kontrollmarke (Armband) für den Hirsch.
+4 Die Kontrollformulare werden ins Kontrollheft integriert.
 Art. 21
 
 Irrtümlich erlegte Tiere
@@ -761,7 +721,16 @@ Entschädigungen bezahlen:
 nach Artikel 5 Abs. 3; für einen Gämsbock im Alter von 2½ Jahren
 beträgt diese Entschädigung 100 Franken; die Trophäe wird
 beschlagnahmt;
-– 250 Franken für eine Gämse im Alter von 2½ Jahren und älter des
+
+15
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
+–
+
+250 Franken für eine Gämse im Alter von 2½ Jahren und älter des
 anderen Geschlechts als desjenigen, das nach Artikel 6 zugeteilt wurde,
 oder für eine Gämse im Alter von 3½ Jahren und älter anstatt eines
 Jährlings; für eine Gämse im Alter von 2½ Jahren anstatt eines
@@ -772,22 +741,12 @@ beschlagnahmt;
 – 200 Franken für eine führende Rehgeiss;
 – 150 Franken für ein Reh von 13 kg oder mehr anstatt eines Rehs von
 weniger als 13 kg oder für einen Rehbock anstatt einer Rehgeiss oder
-umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt;
-– …
-– 20 Franken für eine zweite Fasanenhenne.
+umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt.
 2 Wird eine Bache, die gestreifte Frischlinge führt oder ein Wildschwein
 mit einem Sender oder Ortungsgerät erlegt, wird das Tier beschlagnahmt.
 3 Wird ein Gänsesäger oder eine nach dem kantonalen Recht geschützte
-Ente erlegt (namentlich: Knäckente, Schnatterente, Pfeiffente, Spiessente,
-Löffelente, Schellente), so muss das Tier einem Wildhüter-
-
-16
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
-Fischereiaufseher abgegeben werden; das Tier wird beschlagnahmt. Der
+Ente erlegt (namentlich Knäckente, Schnatterente, Pfeifente, Spiessente,
+Löffelente, Schellente), so muss das Tier einem WildhüterFischereiaufseher abgegeben werden; das Tier wird beschlagnahmt. Der
 Jäger muss eine Entschädigung von 30 Franken bezahlen.
 4 Das Amt setzt die Entschädigungen fest, die im Falle von irrtümlichen
 Abschüssen bei den Nachjagden zu bezahlen sind.
@@ -798,10 +757,10 @@ Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
 Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
 Art. 23
 Aufhebung bisherigen Rechts
-Die Verordnung vom 20. Mai 2003 über die Ausübung der Jagd in den
-Jahren 2003, 2004 und 2005 (SGF 922.15) wird aufgehoben
+Die Verordnung vom 7. Juni 2006 über die Ausübung der Jagd in den
+Jahren 2006, 2007 und 2008 (SGF 922.15) wird aufgehoben.
 Art. 24
 Inkrafttreten
-Diese Verordnung tritt am 1. Juli 2006 in Kraft.
+Diese Verordnung tritt am 1. Juli 2009 in Kraft.
 
-17
+16
