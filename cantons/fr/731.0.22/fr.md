@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.22"
 title: "Beschluss betreffend Beitragsleistungen der Kantonalen Gebäudeversicherung an die Kosten für die Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/22108/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/22110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5046"
 format: "pdf"
 ---
@@ -113,20 +113,26 @@ sinistre, à l’intérieur ou à proximité immédiate d’un bâtiment.
 60 % pour l’installation du central, les frais de mutation et
 d’abonnement au central.
 19. Installations de paratonnerres
-25 % taux unique.
+25 % taux unique. Toutefois, pour les travaux exécutés entre le 1er
+juillet 2009 et le 31 décembre 2010, ce taux est augmenté à 40 %
+pour les installations établies de plein gré, le taux de 25 % restant
+applicable aux installations obligatoires.
 20. Construction de murs coupe-feu
-30 % taux unique.
-21. Sondes électroniques à fourrages
-50 % taux unique.
-22. Assurance des sapeurs-pompiers
-30 % sur les primes d’assurance versées à la Caisse de secours de
-la Fédération suisse des sapeurs-pompiers.
+30 % taux unique. Toutefois, pour les travaux exécutés entre le 1er
+juillet 2009 et le 31 décembre 2010, ce taux est augmenté à 50 %
+pour les installations établies de plein gré, le taux de 30 % restant
+applicable aux installations obligatoires.
 3
 
 Prévention et défense contre l'incendie, subsides de l'ECAB – A
 
 731.0.22
 
+21. Sondes électroniques à fourrages
+50 % taux unique.
+22. Assurance des sapeurs-pompiers
+30 % sur les primes d’assurance versées à la Caisse de secours de
+la Fédération suisse des sapeurs-pompiers.
 23. Centre de renfort
 a) 75 % à l’achat des engins complètement équipés ;
 b) 50 % pour la solde des participants aux cours cantonaux ;
@@ -150,23 +156,23 @@ contrat, à l’exclusion des frais de réparation et de fournitures ;
 h) 100 % pour les frais d’intervention hors de la commune même du
 centre pour l’extinction des bâtiments et des véhicules sur les
 routes cantonales et communales;
-Les soldes admises sont celles prévues dans le règlement communal
-du corps des sapeurs-pompiers du centre ;
+Les soldes admises sont celles prévues dans le règlement
+communal du corps des sapeurs-pompiers du centre ;
 i) 30 % pour la construction ou la transformation de hangars destinés
 aux engins et au matériel du centre.
 24 à 27. …
 Art. 2
 Les subventions sont calculées sur le surplus des dépenses afférentes au
 service de défense contre l’incendie.
-Art. 3
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier 1967.
-Il sera publié dans la Feuille officielle, inséré au Bulletin des lois et
-imprimé en livrets.
-
 4
 
 Prévention et défense contre l'incendie, subsides de l'ECAB – A
 
 731.0.22
+
+Art. 3
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier 1967.
+Il sera publié dans la Feuille officielle, inséré au Bulletin des lois et
+imprimé en livrets.
 
 5
