@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.1"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/129088/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/129092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22991"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Gesetz keine Anwendung.
 Gesetzes solidarisch mit den vormundschaftlichen Behörden sowie
 dem Handelsregisterführer und seiner Aufsichtsbehörde.11
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 1
 
@@ -119,15 +119,9 @@ Haftungsgesetz
 170.1
 
 § 12. Für Schaden, der einem Dritten durch rechtmässige Tätig- B. Schädigung
-keit des Staates entsteht, haftet der Staat nur, sofern dies in einem aus rechtmässiger Tätigkeit
+keit des Staates entsteht, haftet der Staat nur, sofern dies in einem aus rechtmässiger Tätigkeit14
 Gesetz vorgesehen ist.
-1. Grundsatz
-
-§ 13. 1 Wenn einem Dritten durch polizeiliche Massnahmen, die 2. Notstand
-der Abwehr eines Notstandes dienen, Schaden entsteht, ist der Staat
-nach Billigkeit zum Ersatz verpflichtet.
-2 Diese Verpflichtung entfällt, wenn der Geschädigte den Notstand
-verursacht hat oder wenn ihn ein grobes Verschulden an der Entstehung des Schadens trifft.
+§ 13.15
 
 Dritter Abschnitt: Haftung für Schädigung des Staates
 § 14. 1 Der Beamte haftet für den Schaden, den er dem Staat A. Haftung
@@ -135,10 +129,9 @@ durch vorsätzliche oder grobfahrlässige Verletzung seiner Amtspflich- des Beam
 ten zufügt.
 2 Haben mehrere Beamte den Schaden gemeinsam verschuldet,
 haften sie bei Vorsatz solidarisch, bei grober Fahrlässigkeit anteilmässig nach der Grösse des Verschuldens.
-§ 15. 1 Hat der Staat einem geschädigten Dritten auf Grund B. Rückgriff
-dieses oder eines anderen Gesetzes Ersatz leisten müssen, steht ihm
-der Rückgriff auf den Beamten zu, der den Schaden vorsätzlich oder
-grobfahrlässig verschuldet hat.
+§ 15. 1 Hat der Staat einem geschädigten Dritten aufgrund dieses B. Rückgriff
+oder eines anderen Gesetzes Ersatz leisten müssen, steht ihm der
+Rückgriff auf den Beamten zu, der den Schaden vorsätzlich oder grobfahrlässig verschuldet hat.
 2 Haben mehrere Beamte den Schaden gemeinsam verschuldet,
 sind sie bei grober Fahrlässigkeit anteilmässig nach der Grösse des
 Verschuldens zu belangen. Bei Vorsatz kann jeder Beamte für den ganzen Schaden belangt werden.
@@ -152,19 +145,17 @@ geschädigten Dritten gegen den Staat das Recht der Nebenintervention zu.
 D. Deckung
 2 Ansprüche auf Besoldung, auf Leistungen aus Versicherungsein- des Schadens
 richtungen sowie auf ähnliche Vergütungen können mit Schadenersatzforderungen verrechnet werden, soweit sie nicht der Zwangsvollstreckung entzogen sind.
+3 Der Beamte kann auch nach Auflösung des Dienstverhältnisses
+oder bei Nichtwiederwahl belangt werden.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 3
 
 170.1
+E. Geltendmachung
 
 Haftungsgesetz
-
-3 Der Beamte kann auch nach Auflösung des Dienstverhältnisses
-oder bei Nichtwiederwahl belangt werden.
-
-E. Geltendmachung
 
 § 18. Schadenersatz- und Rückgriffsansprüche werden geltend
 gemacht
@@ -203,8 +194,7 @@ betreffenden Organisation
 F. Schädigung
 durch Private
 
-§ 18 a.9 Hat der Staat einem geschädigtem Dritten auf Grund
-dieses oder eines anderen Gesetzes für Schaden aus widerrechtlichen
+§ 18 a.9 Hat der Staat einem geschädigtem Dritten aufgrund dieses oder eines anderen Gesetzes für Schaden aus widerrechtlichen
 Verrichtungen von Privaten Ersatz leisten müssen, so steht ihm der
 Rückgriff auf die Privaten zu, die den Schaden verursacht haben. Der
 Rückgriff erfolgt nach Bundeszivilrecht. § 16 gilt sinngemäss.
@@ -213,7 +203,7 @@ G. Schadloshaltung des
 Staates durch
 die Gemeinde
 
-§ 18 b.9 1 Wenn der Staat auf Grund besonderer Gesetzesbestimmungen für eine Schadensverursachung durch Beamte oder Hilfspersonen einer Gemeinde haftet, ersetzt ihm diese die geleisteten
+§ 18 b.9 1 Wenn der Staat aufgrund besonderer Gesetzesbestimmungen für eine Schadensverursachung durch Beamte oder Hilfspersonen einer Gemeinde haftet, ersetzt ihm diese die geleisteten
 Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten
 Gerichtskosten und die Parteientschädigungen.
 2 Für die Gemeinde und ihre vom Rückgriff bedrohten Beamten
@@ -262,7 +252,7 @@ erhoben werden, wenn die zuständige Behörde zum Anspruch innert
 drei Monaten seit seiner schriftlichen Geltendmachung nicht oder
 ablehnend Stellung genommen hat.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 5
 
@@ -376,7 +366,7 @@ Bundesversammlung auf den vom Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft6.
 2 Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 7
 
@@ -408,6 +398,10 @@ genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
 13 Fassung gemäss G vom 11. Februar 2008 (OS 63, 415; ABl 2007, 1240). In
 Kraft seit 1. August 2008.
+14 Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856).
+In Kraft seit 1. Juli 2009.
+15 Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006,
+856). In Kraft seit 1. Juli 2009.
 2
 
 8
