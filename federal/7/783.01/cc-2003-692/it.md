@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordinanza sulle poste del 26 novembre 2003 (OPO)"
 short: "OPO"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20080101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle poste
 783.01
 
 (OPO)
-del 26 novembre 2003 (Stato 1° gennaio 2008)
+del 26 novembre 2003 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 4 capoverso 2, 5 capoverso 1, 6 capoversi 1 e 5,
@@ -60,14 +60,14 @@ pacchi: gli altri invii fino a 30 kg di peso;
 h.2
 
 invii della posta-lettere rapida: gli invii per il cui trasporto viene pagato un
-prezzo 3 volte superiore a quello applicato dalla Posta per il trasporto di una
-lettera della posta A della prima categoria di peso e di formato;
+prezzo due volte e mezzo superiore a quello applicato dalla Posta per il trasporto di una lettera della posta A della prima categoria di peso e di formato;
 
 RU 2003 4753
 1
 RS 783.0
 2
-Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
 
 1
 
@@ -90,10 +90,10 @@ Art. 2
 
 Servizi riservati
 
-1 I servizi riservati comprendono il trasporto degli invii della posta-lettere indirizzati
+1 I servizi riservati comprendono il trasporto di invii della posta-lettere indirizzati
 
-del traffico nazionale e di quelli provenienti dall’estero di peso non eccedente 100
-grammi.3
+del traffico nazionale e di quelli provenienti dall’estero di peso non eccedente
+50 grammi.3
 2 Dai servizi riservati sono esclusi il trasporto effettuato a titolo non professionale da
 
 parte del mittente o di una persona da lui incaricata e gli invii esclusi dal trasporto
@@ -103,11 +103,8 @@ Art. 34
 Servizi non riservati
 
 I servizi non riservati comprendono:
-a.
-
-il trasporto degli invii della posta-lettere indirizzati del traffico nazionale e di
-quelli provenienti dall’estero di peso eccedente 100 grammi;
-
+a.5 il trasporto di invii della posta-lettere indirizzati del traffico nazionale e di
+quelli provenienti dall’estero di peso eccedente 50 grammi;
 b.
 
 il trasporto di invii della posta-lettere a destinazione dell’estero;
@@ -132,6 +129,22 @@ Tenuto conto degli articoli 2 e 3 la Posta attribuisce i singoli servizi o prodo
 servizi riservati o a quelli non riservati, fatto salvo il consenso del Dipartimento
 federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento).
 
+3
+4
+5
+
+2
+
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
+
+783.01
+
+Ordinanza
+
 Sezione 3: Accesso al servizio universale
 Art. 5
 
@@ -139,18 +152,6 @@ Accesso alle prestazioni del servizio universale
 
 La Posta garantisce l’accesso alle prestazioni del servizio universale. In tal ambito
 tiene conto delle esigenze della popolazione e dell’economia.
-3
-4
-
-2
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
-
-783.01
-
-Ordinanza
-
 Art. 6
 
 Rete di uffici postali
@@ -201,16 +202,17 @@ minimo però cinque giorni alla settimana, all’indirizzo privato o professiona
 indicato; i giornali in abbonamento sono recapitati tutti i giorni feriali. La distribuzione a domicilio è garantita di massima in tutti gli insediamenti abitati tutto l’anno.
 2 Per la distribuzione a domicilio va installata una cassetta delle lettere adeguata o
 un’installazione di recapito adeguata; il Dipartimento disciplina i dettagli.
-3 Se il domicilio è raggiungibile soltanto con difficoltà sproporzionate, la Posta può
-
-sollecitare il destinatario a ritirare gli invii presso l’ufficio d’accettazione più vicino
-oppure ridurre la frequenza della distribuzione. Il destinatario dev’essere preventivamente consultato.
 
 3
 
 783.01
 
 Posta
+
+3 Se il domicilio è raggiungibile soltanto con difficoltà sproporzionate, la Posta può
+
+sollecitare il destinatario a ritirare gli invii presso l’ufficio d’accettazione più vicino
+oppure ridurre la frequenza della distribuzione. Il destinatario dev’essere preventivamente consultato.
 
 Sezione 4: Servizi liberi della Posta
 Art. 10
@@ -231,7 +233,7 @@ zioni preliminari ed accessorie (come le tessere di pagamento e gli assegni).
 2 La Posta è autorizzata ad offrire forme d’investimento sul mercato monetario a
 
 condizione che non sia richiesta un’autorizzazione giusta la legge del 24 marzo
-19955 sulle borse. Le condizioni per l’offerta di forme di investimento sul mercato
+19956 sulle borse. Le condizioni per l’offerta di forme di investimento sul mercato
 monetario saranno fissate tramite la convenzione di liquidità conclusa tra la Posta e
 l’Amministrazione federale delle finanze.
 3 La Posta può gestire per conto della clientela conti con o senza limiti di prelievo,
@@ -254,15 +256,7 @@ Nei servizi liberi rientrano anche la teletrasmissione di messaggi nell’ambito
 dell’erogazione di servizi postali e del traffico dei pagamenti nonché le relative
 prestazioni preliminari ed accessorie (come la consegna di programmi informatici).
 
-Sezione 5: Qualità del servizio universale
-Art. 14
-
-Obiettivi qualitativi
-
-Il Consiglio federale fissa per la Posta, nell’ambito degli obiettivi strategici, gli
-obiettivi qualitativi per l’adempimento del suo incarico di servizio universale.
-
-5
+6
 
 4
 
@@ -272,6 +266,13 @@ RS 954.1
 
 Ordinanza
 
+Sezione 5: Qualità del servizio universale
+Art. 14
+
+Obiettivi qualitativi
+
+Il Consiglio federale fissa per la Posta, nell’ambito degli obiettivi strategici, gli
+obiettivi qualitativi per l’adempimento del suo incarico di servizio universale.
 Art. 15
 
 Verifica indipendente della qualità
@@ -286,9 +287,9 @@ Art. 16
 
 Denuncia all’autorità di vigilanza
 
-1 Chiunque è autorizzato a presentare all’autorità di regolazione denunce relative
+1 Chiunque è autorizzato a presentare all’autorità di regolazione denunce relative al
 
-alla qualità del servizio universale e dell’accesso a quest’ultimo.
+servizio universale. Sono eccettuate le denunce relative ai prezzi del servizio universale.7
 2 L’autorità di regolazione accerta i fatti e risponde. La Posta e gli operatori conces-
 
 sionari forniscono tutte le informazioni necessarie e consentono all’autorità di regolazione di prendere visione degli atti, sempre che questo sia necessario per accertare
@@ -306,41 +307,71 @@ contabilità dei costi totali e allestisce la contabilità in modo tale che i co
 2 L’autorità di regolazione può fissare altre esigenze per il calcolo dei costi del
 
 servizio universale.
-Art. 18
+Art. 188
 
 Divieto di sovvenzionamento trasversale
 
-1 La Posta è tenuta a provare di rispettare il divieto di sovvenzionamento trasversale.
+1 La Posta fornisce ogni anno all’autorità di regolazione la prova che il prezzo dei
 
-A tal fine fornisce ogni anno all’autorità di regolazione la prova che il prezzo dei
 servizi liberi non è ridotto con proventi del servizio universale.
-2 Su denuncia o d’ufficio la Posta è tenuta a fornire la prova nel singolo caso anche
+7
+8
 
-al di fuori della prova ordinaria di cui al capoverso 1. L’autorità di regolazione può
-ordinare una verifica indipendente.
-3 La Posta può sottoporre al Consiglio federale per decisione una verifica ordinata
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
 
-dall’autorità di regolazione conformemente al capoverso 2.
-Art. 19
-
-Verifica indipendente
-
-1 Un
-
-ufficio di revisione esterno indipendente e abilitato verifica annualmente
-all’attenzione dell’autorità di regolazione la prova fornita dalla Posta in merito ai
-costi del servizio universale, il rispetto delle disposizioni in materia di contabilità dei
 5
 
 783.01
 
 Posta
 
-costi e delle prestazioni nonché il rispetto del divieto di sovvenzionamento trasversale. L’autorità di regolazione comunica al Dipartimento il risultato della verifica
-della conformità.
-2 La Posta concede all’autorità di regolazione e all’ufficio di revisione di prendere
+2 La Posta è tenuta a fornire tale prova, su denuncia o d’ufficio, anche nel singolo
 
-visione degli atti e fornisce tutte le informazioni necessarie.
+caso.
+Art. 18a9
+
+Competenze
+
+1 Il
+
+Dipartimento decide in merito al rispetto del divieto di sovvenzionamento
+trasversale.
+
+2 L’autorità di regolazione istruisce la procedura ed esegue le decisioni del Diparti-
+
+mento.
+Art. 1910
+
+Verifica indipendente
+
+1 Un
+
+ufficio di revisione esterno indipendente e abilitato verifica, all’attenzione
+dell’autorità di regolazione:
+a.
+
+la prova fornita dalla Posta sui costi del servizio universale secondo
+l’articolo 17 capoverso 1;
+
+b.
+
+se le disposizioni in materia di contabilità dei costi e delle prestazioni
+secondo l’articolo 17 capoverso 1 sono rispettate;
+
+c.
+
+la prova della Posta in merito al rispetto del divieto di sovvenzionamento
+trasversale secondo l’articolo 18 capoverso 1.
+
+2 L’autorità di regolazione può incaricare un ufficio di revisione di verificare la
+
+prova della Posta nel singolo caso secondo l’articolo 18 capoverso 2.
+3 La Posta concede al Dipartimento, all’autorità di regolazione e all’ufficio di revi-
+
+sione di prendere visione degli atti e fornisce tutte le informazioni necessarie.
 
 Sezione 7: Concessioni
 Art. 20
@@ -361,6 +392,19 @@ di regola siffatti invii tutti i giorni feriali.
 
 o invii della posta rapida o fornisce prestazioni di servizio di corriere o altri servizi
 liberi conformemente all’articolo 9 LPO.
+9
+10
+
+6
+
+Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009 (RU 2009 1665).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
+
+783.01
+
+Ordinanza
+
 Art. 21
 
 Obbligo di notifica
@@ -394,13 +438,6 @@ Domanda di concessione
 
 quattro mesi prima del previsto inizio delle attività soggette a concessione o prima
 della scadenza della concessione valida, una domanda scritta in tre esemplari.
-
-6
-
-783.01
-
-Ordinanza
-
 2 La domanda contiene segnatamente i dati seguenti:
 
 a.
@@ -444,6 +481,12 @@ vo della concessione.
 3 Ai fini dell’osservanza del diritto applicabile, delle condizioni relative alla concessione e delle condizioni di lavoro in uso nel settore la concessione può essere vincolata a oneri.
 4 In caso di violazioni la concessione può essere ritirata.
 
+7
+
+783.01
+
+Posta
+
 Art. 25
 
 Modifica, trasferimento e rinuncia
@@ -471,13 +514,6 @@ Obblighi di informare e statistica
 1 I concessionari forniscono all’autorità di regolazione tutte le informazioni necessa-
 
 rie all’adempimento del mandato e concedono di prendere visione degli atti.
-
-7
-
-783.01
-
-Posta
-
 2 Segnatamente presentano ogni anno, al più tardi il 1° aprile, i seguenti dati relativi
 
 all’anno precedente, per scritto e in forma elettronica:
@@ -527,6 +563,13 @@ rinuncia allo sfruttamento.
 
 oraria di franchi 290. L’autorità di regolazione adegua annualmente la tariffa oraria
 al rincaro.
+
+8
+
+783.01
+
+Ordinanza
+
 Art. 29
 
 Tasse di concessione
@@ -549,12 +592,6 @@ Inizio dell’assoggettamento e prescrizione
 
 mese successivo al rilascio della concessione.
 2 Le tasse di concessione si prescrivono in 5 anni a decorrere dalla loro esigibilità.
-
-8
-
-783.01
-
-Ordinanza
 
 Art. 31
 
@@ -593,7 +630,13 @@ volta all’anno e in modo indipendente.
 prova di cui al capoverso 1 e del rapporto relativo al rispetto degli standard di qualità
 di cui al capoverso 2, va inoltrata per scritto e in forma elettronica al più tardi il
 1° aprile per l’anno precedente.
+
+9
+
+783.01
 Art. 34
+
+Posta
 
 Finanziamento speciale e prestazione di garanzie
 
@@ -617,13 +660,7 @@ Sistema esterno di controllo
 
 L’autorità di regolazione può prevedere un sistema esterno di controllo al fine di
 controllare la correttezza dei dati forniti dai concessionari.
-
-9
-
-783.01
-Art. 366
-
-Posta
+Art. 3611
 
 Rimedi giuridici
 
@@ -637,8 +674,23 @@ Art. 37
 
 zo.
 
-Sezione 9:7 ...
+Sezione 9:12 …
 Art. 38
+
+11
+
+12
+
+10
+
+Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. I dell'O del 31 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5649).
+
+783.01
+
+Ordinanza
 
 Sezione 10:
 Trattamento e fornitura a terzi di elementi di indirizzi postali
@@ -659,22 +711,6 @@ del Dipartimento.
 
 vigilare sul mercato nonché a rendere possibile una concorrenza efficace nell’ambito
 della liberalizzazione graduale del mercato.
-
-6
-
-7
-
-10
-
-Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogata dal n. I dell'O del 31 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5649).
-
-783.01
-
-Ordinanza
-
 Art. 41
 
 Compiti dell’autorità di regolazione
@@ -691,11 +727,8 @@ b.
 garantisce la verifica indipendente del rispetto dei principi della contabilità
 dei costi e delle prestazioni nonché del divieto di sovvenzionamento trasversale;
 
-c.
-
-tratta le denunce che le sono presentate in quanto autorità di vigilanza sul
-servizio universale.
-
+c.13 tratta le denunce che le sono presentate in quanto autorità di vigilanza
+secondo l’articolo 16.
 2 Adempie inoltre, all’attenzione del Dipartimento, i compiti sovrani nel settore
 
 postale. Segnatamente:
@@ -721,6 +754,17 @@ Obblighi di informare della Posta
 1 La Posta presenta ogni anno all’autorità di regolazione, al più tardi il 1° aprile, i
 
 seguenti dati relativi all’anno precedente per scritto e in forma elettronica:
+13
+
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
+(RU 2009 1665).
+
+11
+
+783.01
+
+Posta
+
 a.
 
 il numero e il tipo delle trasformazioni di uffici postali nonché le loro conseguenze sull’accesso alle prestazioni del servizio universale per i gruppi di
@@ -771,11 +815,6 @@ k.
 
 l’evoluzione dei posti di lavoro della Posta secondo una suddivisione per
 Cantoni.
-11
-
-783.01
-
-Posta
 
 2 Informa ogni anno l’autorità di regolazione sui provvedimenti di base pianificati
 
@@ -805,21 +844,27 @@ pubblicati nel rapporto di attività dell’autorità di regolazione o nel rappo
 per l’adempimento dei compiti fissati dalla legislazione sulle poste e dalla presente
 ordinanza.
 
+12
+
+783.01
+
+Ordinanza
+
 Sezione 12: Disposizioni finali
 Art. 45
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 ottobre 19978 sulle poste è abrogata.
+L’ordinanza del 29 ottobre 199714 sulle poste è abrogata.
 Art. 46
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 dicembre 19999 sull’organizzazione del Dipartimento federale
+L’ordinanza del 6 dicembre 199915 sull’organizzazione del Dipartimento federale
 dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è modificata come
 segue:
 Art. 13a
-...
+…
 Art. 47
 
 Primo rilascio della concessione
@@ -827,24 +872,17 @@ Primo rilascio della concessione
 Chi, all’entrata in vigore della presente ordinanza, fornisce prestazioni soggette
 all’obbligo di concessione, inoltra entro 9 mesi dall’entrata in vigore una domanda
 di concessione.
-8
-9
-
-12
-
-[RU 1997 2461, 2000 1662]
-
-RS 172.217.1. La modifica qui appresso é inserita nell’O menzionata.
-
-783.01
-
-Ordinanza
-
 Art. 48
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
+
+14
+15
+
+[RU 1997 2461, 2000 1662]
+RS 172.217.1. La modifica qui appresso é inserita nell’O menzionata.
 
 13
 
