@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordinanza del 26 maggio 1999 concernente la produzione e la messa in commercio degli alimenti per animali (Ordinanza sugli alimenti per animali)"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20081001-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ degli alimenti per animali
 916.307
 
 (Ordinanza sugli alimenti per animali)
-del 26 maggio 1999 (Stato 1° ottobre 2008)
+del 26 maggio 1999 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27a capoverso 2, 148a capoverso 3, 158 capoverso 2,
@@ -109,7 +109,6 @@ forma di alimenti completi o di alimenti complementari;
 d.15 additivi: le sostanze, i microorganismi o le preparazioni, che non sono materie prime di alimenti per animali e premiscele, deliberatamente incorporati
 negli alimenti per animali o nell’acqua per svolgere segnatamente una o più
 funzioni di seguito elencate:
-1. avere un effetto positivo sulle caratteristiche degli alimenti per animali,
 
 9
 10
@@ -135,6 +134,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 Ordinanza sugli alimenti per animali
 
+1.
 2.
 3.
 4.
@@ -146,6 +146,7 @@ Ordinanza sugli alimenti per animali
 
 916.307
 
+avere un effetto positivo sulle caratteristiche degli alimenti per animali,
 avere un effetto positivo sulle caratteristiche dei prodotti d’origine animale,
 avere un effetto positivo sul colore dei pesci e degli uccelli da ornamento,
 soddisfare il fabbisogno nutritivo degli animali,
@@ -200,7 +201,6 @@ alimenti composti per animali che per la loro particolare composizione o le
 loro modalità di preparazione si distinguono chiaramente sia dai comuni
 alimenti, sia dagli alimenti medicinali, secondo le disposizioni dell’Istituto
 svizzero per gli agenti terapeutici (Istituto) e sono destinati a soddisfare particolari bisogni nutrizionali;
-
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 
@@ -318,8 +318,8 @@ conformemente alle prescrizioni.28
 
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
-Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4927). Nuovo testo giusta il n. I
-dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4927). Nuovo testo giusta
+il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Introdotta dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
 Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Originario avanti l’art. 5.
@@ -494,8 +494,7 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 200
 
 Agricoltura
 
-supplementari per un alimento per animali che figura sulla lista o annullare
-l’omologazione39.
+supplementari per un alimento per animali che figura sulla lista o annullare l’omologazione39.
 6 L’Ufficio federale può omologare materie prime che non figurano sulla lista degli
 alimenti per animali se sono messe in commercio in quantità limitata o in un raggio
 limitato.40
@@ -1532,8 +1531,8 @@ Prescrizioni generali in materia di caratterizzazione
 1 Sull’etichetta e sull’imballaggio di alimenti per animali non devono figurare indi-
 
 cazioni inesatte o incomplete. Non vanno sottaciuti i fatti che potrebbero ingannare
-l’acquirente sulla natura, il genere della composizione o l’utilizzabilità di un alimento per animali. Etichetta e imballaggio non devono attribuire all’alimento effetti o
-proprietà che in realtà non possiede né suggerire che esso possiede caratteristiche
+l’acquirente sulla natura, il genere della composizione o l’utilizzabilità di un alimento per animali. Etichetta e imballaggio non devono attribuire all’alimento effetti
+o proprietà che in realtà non possiede né suggerire che esso possiede caratteristiche
 particolari rispetto agli alimenti analoghi. La pubblicità e la presentazione degli
 alimenti per animali sottostanno alle medesime regole.102
 2 Sugli imballaggi o sulle relative etichette, sui documenti di accompagnamento in
@@ -1735,8 +1734,11 @@ alimenti per animali.
 registrati.114
 6 L’Ufficio federale può, dopo aver sentito gli Uffici interessati, stabilire tenori massimi provvisori di sostanze indesiderabili presenti negli alimenti per animali. In
 seguito sottopone la richiesta di modifica dell’allegato 10 al Dipartimento.
+7 L’Ufficio federale può adeguare gli allegati dell’ordinanza del 10 giugno 1999115
+sul libro dei prodotti destinati all’alimentazione degli animali alle modifiche del
+diritto comunitario, se queste sono di portata limitata.116
 
-Art. 25a115
+Art. 25a117
 
 Esigenze relative ai controlli
 
@@ -1745,8 +1747,31 @@ Esigenze relative ai controlli
 affinché:
 a.
 
+112
+113
+114
+115
+116
+117
+
 i controlli siano svolti regolarmente e in maniera proporzionata al rischio
 secondo procedure documentate che assicurino controlli di qualità uniformi;
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+RS 916.307.1
+Introdotto dal n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2599).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+
+25
+
+916.307
+
+Agricoltura
 
 b.
 
@@ -1759,22 +1784,7 @@ i laboratori incaricati dell’analisi ufficiale degli alimenti per animali lavo
 secondo procedure approvate a livello internazionale e utilizzino metodi di
 analisi convalidati;
 
-112
-
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-113 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-114 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-115 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-
-25
-
-916.307
 d.
-
-Agricoltura
 
 siano adottate misure adeguate in caso d’inosservanza delle disposizioni
 della presente ordinanza;
@@ -1798,12 +1808,12 @@ modo efficace ed efficiente.
 adeguate alla luce dei relativi risultati per garantire il raggiungimento degli obiettivi
 fissati dalla presente ordinanza. Tali audit sono oggetto di un esame indipendente e
 sono svolti in maniera trasparente.
-Art. 25b116
+Art. 25b118
 
 Esigenze relative ai laboratori
 
 I laboratori incaricati dell’analisi ufficiale degli alimenti per animali sono accreditati
-ed esercitano le loro attività in base alla norma europea EN ISO/CEI 17025 «Prescrizioni generali concernenti la competenza dei laboratori di taratura e di prova»117.
+ed esercitano le loro attività in base alla norma europea EN ISO/CEI 17025 «Prescrizioni generali concernenti la competenza dei laboratori di taratura e di prova»119.
 Art. 26
 
 Collaborazione tra autorità
@@ -1812,51 +1822,41 @@ Collaborazione tra autorità
 2 Nell’esecuzione
 
 di disposizioni concernenti alimenti per animali contenenti o
-costituiti di organismi geneticamente modificati, l’Ufficio federale conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM)118
+costituiti di organismi geneticamente modificati, l’Ufficio federale conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM)120
 e dell’Ufficio federale per la salute pubblica (UFAM). L’Ufficio federale decide con
-il consenso dell’UFAFP e dell’UFAM.119
+il consenso dell’UFAFP e dell’UFAM.121
 3 Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli
 
 definiti al capoverso 1, la partecipazione dell’UFAFP è retta dagli articoli 62a e 62b
-della legge del 21 marzo 1997120 sull’organizzazione del Governo e dell’Amministrazione.121
-
-116
-117
 
 118
 119
-
-120
-121
-
-26
 
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Il testo della presente norma può essere richiesto all’Associazione svizzera di normazione,
 Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
 fax 052 224 54 74, e-mail: verkauf@snv.ch
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+120 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
 stato tenuto conto in tutto il presente testo.
-Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
+121 Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con
 l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005
 (RU 2005 2695).
-RS 172.010
-Introdotto dal n. II 19 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
+
+26
 
 Ordinanza sugli alimenti per animali
 
-Art. 27
-
 916.307
 
-Consultazione dell’Istituto svizzero per gli agenti terapeutici122
+della legge del 21 marzo 1997122 sull’organizzazione del Governo e dell’Amministrazione.123
+Art. 27
+
+Consultazione dell’Istituto svizzero per gli agenti terapeutici124
 
 Nel settore degli additivi giusta l’articolo 2 capoverso 1 lettera d, segnatamente dei
 coccidiostatici, degli istomonostatici e dei probiotici, occorre sentire, come organo
-consultivo, l’Istituto:123
+consultivo, l’Istituto:125
 a.
 
 sulle questioni di principio concernenti le condizioni del rilascio e della
@@ -1867,7 +1867,7 @@ b.
 sulle questioni concernenti la delimitazione tra siffatti additivi e i medicinali
 per animali.
 
-Art. 27a124
+Art. 27a126
 
 Cooperazione con organismi di controllo
 
@@ -1876,7 +1876,7 @@ Cooperazione con organismi di controllo
 federale può delegare i controlli previsti dalla presente ordinanza a
 organismi di controllo accreditati conformemente alla norma europea ISO/IEC
 17020 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano
-attività di ispezione»125 o ad altra norma più pertinente ai fini dei compiti delegati in
+attività di ispezione»127 o ad altra norma più pertinente ai fini dei compiti delegati in
 materia.
 2 L’Ufficio federale provvede affinché tali organismi:
 
@@ -1896,21 +1896,19 @@ relativi agli organismi e ai controlli.
 
 un’ispezione emerge che tali organismi non svolgono correttamente i compiti loro
 delegati, la delega può essere revocata. La delega è revocata immediatamente qualora l’organismo di controllo non adotti per tempo misure correttive adeguate.
-Art. 28126
-
-Statistica della cifra d’affari
-
-Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o mettono in
-commercio o importano alimenti per animali sono tenute a fornire informazioni sui
-quantitativi da loro messi in commercio.
 
 122
 123
+
 124
 125
-
 126
+127
 
+RS 172.010
+Introdotto dal n. II 19 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3294).
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
@@ -1919,15 +1917,20 @@ Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2
 Il testo della presente norma può essere richiesto all’Associazione svizzera di
 normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
 fax 052 224 54 74, e-mail: verkauf@snv.ch
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
 
 27
 
 916.307
-Art. 28a127
+Art. 28128
 
 Agricoltura
+
+Statistica della cifra d’affari
+
+Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o mettono in
+commercio o importano alimenti per animali sono tenute a fornire informazioni sui
+quantitativi da loro messi in commercio.
+Art. 28a129
 
 Trattamento confidenziale dei dati
 
@@ -1983,51 +1986,51 @@ umano e il rischio di dispersione nell’ambiente.
 5 L’Ufficio federale può rendere accessibili al pubblico i dati della lista degli additivi
 e degli alimenti dietetici omologati (art. 7) che non sono considerati confidenziali.
 
+128
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+129 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+
+28
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 Capitolo 6: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza sugli alimenti per animali del 26 gennaio 1994128 è abrogata.
-
-127
-128
-
-28
-
-Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-[RU 1994 708, 1999 303 n. I 18]
-
-Ordinanza sugli alimenti per animali
-
-Art. 30129
-
-916.307
+L’ordinanza sugli alimenti per animali del 26 gennaio 1994130 è abrogata.
+Art. 30131
 
 Disposizioni transitorie relative alla modifica del 23 novembre 2005
 
-Le guide di buona pratica di cui all’articolo 20e devono essere approvate
-dall’Ufficio federale entro il 31 dicembre 2006.
+Le guide di buona pratica di cui all’articolo 20e devono essere approvate dall’Ufficio federale entro il 31 dicembre 2006.
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-Disposizione finale della modifica del 26 gennaio 2005130
-Disposizione transitoria della modifica del 25 giugno 2008131
+Disposizione finale della modifica del 26 gennaio 2005132
+Disposizione transitoria della modifica del 25 giugno 2008133
 Gli alimenti per animali possono essere messi in commercio alle condizioni del
 diritto anteriore fino al 31 dicembre 2008 e somministrati agli animali fino alla data
 di scadenza, ma al più tardi fino al 31 maggio 2009.
 
-129
+130
+131
 
+[RU 1994 708, 1999 303 n. I 18]
 Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-130 RU 2005 973. Abrogata dal n. IV 70 dell’O del 22 ago. 2007 concernente
+132 RU 2005 973. Abrogata dal n. IV 70 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
-131 RU 2008 3655
+133 RU 2008 3655
 
 29
 
