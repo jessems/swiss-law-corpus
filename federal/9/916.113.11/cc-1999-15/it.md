@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordinanza del 7 dicembre 1998 concernente la valorizzazione, l'importazione e l'esportazione di patate (Ordinanza sulle patate)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20070101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e l’esportazione di patate
 916.113.11
 
 (Ordinanza sulle patate)
-del 7 dicembre 1998 (Stato 2 agosto 2006)
+del 7 dicembre 1998 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoversi 2 e 4, 24 capoverso 1, 177 capoverso 1 e 180
@@ -80,211 +80,8 @@ per telefax o per posta elettronica (e-mail) è determinante l’ora di trasmiss
 accorda un termine suppletivo di tre giorni feriali per porre rimedio alle mancanze.
 
 Capitolo 2: Provvedimenti di valorizzazione
-Sezione 1: Principi
-Art. 4
-
-Contributi federali
-
-La Confederazione può versare contributi per:
-a.
-
-la valorizzazione delle patate;
-
-b.
-
-l’esportazione di patate da semina e di prodotti di patate.
-
-Art. 5
-
-Mandati di valorizzazione
-
-1 L’Ufficio
-
-federale dell’agricoltura (Ufficio federale) incarica organizzazioni di
-eseguire i provvedimenti nell’ambito della valorizzazione delle patate (organizzazioni incaricate).
-
-2 Il mandato è conferito mediante contratto scritto per al massimo quattro anni; può
-
-essere rinnovato. Non sussiste alcun diritto alla conclusione di un mandato di valorizzazione.
-Art. 6
-
-Spese amministrative
-
-Per coprire le spese amministrative derivanti dall’esecuzione del mandato di valorizzazione e non coperte dai contributi dei membri, l’organizzazione incaricata può
-riscuotere adeguate tasse. Queste tasse devono essere approvate dal Dipartimento
-federale dell’economia.
-
-2
-
-916.113.11
-
-Patate
-
-Sezione 2: Valorizzazione delle patate (escluse le patate da semina)
-Art. 73
-
-Contributi
-
-Per la valorizzazione delle patate (escluse le patate da semina), la Confederazione
-versa, annualmente, un contributo forfetario.
-Art. 8
-
-Provvedimenti di valorizzazione
-
-1 Sono oggetto del sostegno i seguenti provvedimenti di valorizzazione:
-
-a.
-
-l’impiego di patate declassate come foraggio fresco;
-
-b.
-
-la costituzione di scorte di patate da tavola;
-
-c.
-
-la trasformazione in alimenti per animali (essiccazione) di patate non cernite,
-di patate da tavola e di patate destinate alla valorizzazione.
-
-2 Si sostiene in primo luogo l’impiego come foraggio fresco e in secondo luogo la
-
-costituzione di scorte.
-3 I contributi per l’impiego delle patate come foraggio fresco possono ammontare al
-
-massimo a 15 franchi per 100 kg di patate declassate, quelli per le scorte al massimo
-a 55 franchi per 100 kg di patate da tavola.
-4 L’organizzazione incaricata assegna i contributi mediante decisione.
-
-Art. 9
-
-Contributi per l’impiego come foraggio fresco
-
-1 Ricevono contributi per l’impiego di patate declassate come foraggio fresco:
-
-a.
-
-i produttori che impiegano come alimenti per animali nell’azienda le patate
-che hanno prodotto e declassato a proprio rischio e pericolo o che le rivendono come tali;
-
-b.
-
-i detentori di scorte che impiegano come alimenti per animali nell’azienda le
-patate che hanno declassato a proprio rischio e pericolo o che le rivendono
-come tali.4
-
-2 I produttori devono, entro il 31 dicembre dell’anno corrente, inoltrare all’orga-
-
-nizzazione incaricata le domande di contributo, unitamente all’indicazione dei
-quantitativi.
-3 I detentori di scorte che intendono richiedere contributi devono, entro il 30 no-
-
-vembre dell’anno corrente, notificare all’Ufficio federale le proprie scorte. Le
-domande di contributo, unitamente all’indicazione dei quantitativi, devono essere
-inoltrate all’organizzazione incaricata entro il 31 maggio dell’anno seguente.5
-
-3
-4
-5
-
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4907).
-Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4062).
-Introdotto dal n. I dell’O del 30 ott. 2002 (RU 2002 4062). Nuovo testo giusta il n. I
-dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4062).
-
-3
-
-916.113.11
-Art. 10
-
-Agricoltura
-
-Controllo delle patate declassate
-
-1 L’organizzazione incaricata controlla le patate declassate, unitamente all’indica-
-
-zione dei quantitativi.
-2 Se un produttore o un detentore di scorte contesta il quantitativo corretto dal con-
-
-trollore, le patate sono pesate sotto sorveglianza. Nel caso in cui risulti uno scarto
-del 10 per cento o più rispetto all’indicazione del quantitativo del controllore,
-l’organizzazione incaricata sopporta i costi della pesatura. Negli altri casi, questi
-sono sostenuti dal produttore o dal detentore di scorte.6
-3 I costi della pesatura sono calcolati in base alla tariffa oraria abitualmente applicata
-
-per la manodopera agricola e agli altri costi comprovati.
-Art. 11
-
-Contributi per le scorte e l’essiccazione
-
-1 Si versano contributi per la costituzione di scorte di al massimo 3000 t di patate da
-
-tavola. Se questa merce è impiegata come foraggio o essiccata dopo il primo dell’anno, si versano contributi supplementari per compensare il minor valore.
-2 Le aziende d’essiccazione che trasformano in alimenti per animali le eccedenze di
-
-patate non cernite, di patate da tavola e di patate destinate alla valorizzazione ricevono contributi per l’essiccazione.
-Art. 12
-
-Conferimento dei mandati d’immagazzinamento
-e di valorizzazione
-
-1 L’organizzazione incaricata affida l’immagazzinamento di scorte e l’essiccazione a
-
-gestori di depositi e ad aziende di trasformazione.
-2 Il conferimento deve aver luogo nell’ambito della procedura libera o selettiva. Gli
-
-articoli 8–23, 26 e 27 della legge federale del 16 dicembre 19947 sugli acquisti pubblici nonché le disposizioni esecutive della relativa ordinanza dell’11 dicembre
-19958 si applicano per analogia. Nelle offerte vanno inclusi i costi di trasporto.
-3 I mandati di valorizzazione possono essere conferiti soltanto se l’offerente si impe-
-
-gna per scritto, nei confronti dell’organizzazione incaricata, a pagare ai produttori il
-prezzo minimo per le patate fornite fissato dall’organizzazione incaricata dopo aver
-sentito le cerchie interessate.
-
-6
-7
-8
-
-4
-
-Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4062).
-RS 172.056.1
-RS 172.056.11
-
-916.113.11
-
-Patate
-
-Sezione 3: Valorizzazione delle patate da semina
-Art. 139
-
-Contributo forfetario per la valorizzazione
-
-La Confederazione versa, annualmente, un contributo forfetario per la valorizzazione delle patate da semina indigene che non possono essere smerciate per la coltivazione in Svizzera.
-Art. 14
-
-Provvedimenti di valorizzazione
-
-1 Sono oggetto del sostegno i seguenti provvedimenti di valorizzazione:
-
-a.
-
-impiego come foraggio fresco;
-
-b.
-
-trasformazione in alimenti per animali mediante essiccazione;
-
-c.
-
-esportazione.
-
-2 Con i contributi federali si possono esportare complessivamente 3000 tal massimo
-
-di patate da semina indigene. Il contributo per l’esportazione non deve però superare
-l’importo di 800 000 franchi.
+Sezioni: 1 a 3 …
+Art. 4 a 143
 
 Sezione 4: Esportazione di prodotti di patate
 Art. 15
@@ -316,22 +113,19 @@ mediante un attestato doganale.
 2 L’Ufficio federale assegna i contributi in funzione dei mezzi a sua disposizione
 
 secondo l’ordine d’entrata delle domande.
-
-9
-
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4907).
-
-5
-
-916.113.11
-
-Agricoltura
-
 3 Nel giorno in cui i contributi limite o la limitazione quantitativa si esauriscono, i
 
 contributi vengono ridotti proporzionalmente in funzione delle domande giunte in
 quel giorno.
+3
+
+2
+
+Abrogati dal n. I dell’O del 25 giu. 2008, con effetto dal 1° lug. 2009 (RU 2008 3831).
+
+916.113.11
+
+Patate
 
 Capitolo 3: Importazione
 Sezione 1: Principi
@@ -370,7 +164,7 @@ patate destinate alla valorizzazione.
 categorie di merci:
 a.
 
-prodotti semilavorati per la fabbricazione di prodotti delle voci di tariffa10
+prodotti semilavorati per la fabbricazione di prodotti delle voci di tariffa4
 2103.9000 e 2104.1000;
 
 b.
@@ -379,7 +173,7 @@ prodotti semilavorati, altri;
 
 c.
 
-prodotti finiti.11
+prodotti finiti.5
 
 4 L’attribuzione delle voci di tariffa per le singole categorie di merci è disciplinata in
 
@@ -396,26 +190,25 @@ scaglionamento nel tempo.
 2 L’Ufficio federale stabilisce il periodo in cui le patate e i prodotti di patate asse-
 
 gnati possono essere importati.
-
-10
-11
-
-6
-
-RS 632.10 allegato
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4907).
-
-916.113.11
-
-Patate
-
 Art. 20
 
 Modifica dei contingenti doganali parziali
 
 Il Dipartimento federale dell’economia può, dopo aver sentito le cerchie interessate,
 incrementare temporaneamente i contingenti doganali parziali per le patate e i prodotti di patate in caso di insufficiente approvvigionamento del mercato indigeno.
+
+4
+5
+
+RS 632.10, All.
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4907).
+
+3
+
+916.113.11
+
+Agricoltura
 
 Sezione 2: Contingente doganale parziale per le patate
 Art. 21
@@ -470,11 +263,12 @@ valere.
 2 Viene assegnata una quota del contingente doganale soltanto se la prestazione
 
 all’interno del Paese supera le 100 tonnellate.
-7
+
+4
 
 916.113.11
 
-Agricoltura
+Patate
 
 Sezione 3: Contingente doganale parziale per i prodotti di patate
 Art. 25
@@ -487,8 +281,8 @@ asta.
 2 Per i prodotti semilavorati giusta l’articolo 18 capoverso 3 lettera a, hanno diritto a
 
 quote di contingente doganale soltanto coloro i quali sottopongono tali prodotti ad
-un’ulteriore lavorazione nella propria azienda.12
-Art. 2613
+un’ulteriore lavorazione nella propria azienda.6
+Art. 267
 
 Capitolo 4: Disposizioni finali
 Art. 27
@@ -497,17 +291,15 @@ Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza, nella misura in cui altre autorità non
 siano state incaricate della sua esecuzione.
-Art. 2814
+Art. 288
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-12
-13
-14
-
+6
+7
 8
 
 Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
@@ -515,11 +307,13 @@ Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5419).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5419).
 
+5
+
 916.113.11
 
-Patate
+Agricoltura
 
-Allegato15
+Allegato9
 (art. 18 cpv. 4)
 Voce di tariffa
 
@@ -554,7 +348,9 @@ Prodotti finiti
 2004.9028, 9051
 2005.2021, 2022
 
-15
+9
+
+6
 
 Patate, anche cotte in acqua o al vapore, congelate, importate nei
 limiti del contingente doganale n. 14
@@ -584,14 +380,12 @@ grasso o nell’olio, o prodotti estrusi, non congelate, importate nei
 limiti del contingente doganale n. 14 (ma non conservate nello
 zucchero)
 
-Aggiornato dal n. II 13 dell’all. 4 all’O del 28 giu. 2006 in vigore dal 1° gen. 2007
+Aggiornato dal n. II 13 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2995).
-
-9
 
 916.113.11
 
-Agricoltura
+Patate
 
 Voce di tariffa
 
@@ -611,4 +405,10 @@ sottovoci 2005.1000, nonché conservati con lo zucchero)
 
 2005.9921, 9951
 
-10
+7
+
+916.113.11
+
+8
+
+Agricoltura
