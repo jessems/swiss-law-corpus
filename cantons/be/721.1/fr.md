@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108253/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/108267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -1384,9 +1384,13 @@ enfants) ne doivent pas être orientées au nord.
 
 bâtiments industriels, les grands magasins, les hôpitaux et autres où l'éclairage et l'aération naturels ne
 sont pas possibles ou seulement au prix de dépenses excessives.
-4 Les locaux de débit des établissements d’hôtellerie et de restauration seront équipés d’une installation
+4 Les locaux de débit des établissements d’hôtellerie et de restauration et les fumoirs [Teneur du 1. 4.
 
-mécanique suffisante d’aération et d’évacuation de l’air. [Introduit le 9. 4. 2008]
+2009] seront équipés d’une installation mécanique suffisante d’aération et d’évacuation de l’air. [Introduit le
+9. 4. 2008]
+5 Pour les locaux sans installation mécanique d’aération, un épurateur d’air avec filtre haute efficacité
+
+pour les particules de l’air (HEPA) suffit. [Introduit le 1. 4. 2009]
 Art. 65
 3.2 Chauffage et isolation thermique
 1 Les locaux d'habitation et de travail doivent être pourvus d'une installation de chauffage ou offrir la
@@ -1438,10 +1442,10 @@ alinéa ci-après est réservé.
 suffisamment de lumière naturelle du reste de la pièce et être équipés d'une bonne aération artificielle; leur
 surface au plancher doit être ajoutée à celle de la pièce voisine pour le calcul des dimensions requises des
 fenêtres.
+
 Art. 69
 5. Installations sanitaires
 1 Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
-
 2 Tout appartement et tout lieu de travail doit être équipé d’un local de toilettes au moins satisfaisant aux
 
 conditions d’hygiène; il en est de même pour les pièces indépendantes situées dans les maisons locatives,
@@ -1503,6 +1507,7 @@ baraquements ou des locaux de séjour doivent être mis à la disposition des ou
 2 Les baraquements et les locaux de séjour doivent satisfaire aux exigences générales (art. 71) et aux
 
 prescriptions ci-après:
+
 a
 
 la hauteur moyenne des locaux doit être au minimum de 2,2 m et la surface au plancher de 1,5
@@ -1595,11 +1600,11 @@ de cette palissade pour retenir les objets qui pourraient tomber sur la voie pub
 
 l'apposition de panneaux en nombre voulu.
 Art. 76
+
 4.2 Empiétement sur la voie publique
 1 Si l'échafaudage, l'équipement du chantier, les dépôts de matériaux, les machines pivotantes et autres
 
 empiètent sur la voie publique et l'espace sus-jacent, l'autorisation du propriétaire de la route est requise.
-
 2 L'autorisation doit être accordée uniquement si la sécurité de tous les usagers du trafic reste assurée et
 
 que le trafic ne soit pas trop fortement entravé.
@@ -1677,6 +1682,7 @@ Art. 79
 autant que possible à ce que personne ne se tienne sous des charges suspendues. Il est interdit à
 quiconque de passer ou de stationner dans la zone de rotation des godets de pelles mécaniques et
 d'autres machines analogues.
+
 2 Lorsque des travaux tels que nettoyage ou réparation doivent être effectués sous les godets, pelles,
 
 bennes et autres relevés, ceux-ci doivent être étayés pour empêcher qu'ils ne tombent.
@@ -1746,12 +1752,12 @@ Art. 84
 1 Le dégagement de poussière pendant les travaux de construction doit être évité du mieux possible par
 
 des mesures appropriées. Lors des travaux de démolition, les lieux et les décombres doivent être
+
 suffisamment aspergés d'eau.
 2 Les ouvriers travaillant dans des bâtiments dont le gros-œuvre est terminé doivent être protégés contre
 
 les courants d'air durant la saison froide.
 XII. Mesures à prendre pour les handicapés
-
 Art. 85
 1. Généralités
 1 Les bâtiments et installations doivent être du mieux possible aménagés de manière à être facilement
@@ -1827,6 +1833,7 @@ piscines publiques.
 
 telles; leur emplacement et leurs dimensions doivent permettre de garer voiture et fauteuil roulant côte à
 côte (place nécessaire 3,5 m).
+
 Art. 88
 4. Installations routières
 1 Les chemins pour piétons et les trottoirs doivent si possible être conçus de manière à être praticables en
@@ -1901,10 +1908,10 @@ ceux devant être tolérés dans une zone mixte habitation/artisanat.
 2 Les communes peuvent déterminer ce secteur (espace de transition au sens de l'art. 87 de la loi sur les
 
 constructions [RSB 721.0]) et édicter des prescriptions plus sévères le régissant.
+
 XIV. Notions de la législation sur les constructions et sur l'aménagement du territoire
 Art. 92
 1. Degré de l'affectation
-
 1.1 Généralités
 1 Le degré de l'affectation autorisée en matière de construction est déterminé, à défaut de prescriptions
 
@@ -1996,6 +2003,7 @@ dans les pièces mansardées, la surface au-dessus de laquelle la hauteur est in
 ont fait l'objet de la demande de permis de construire, mais qui n'ont pas encore été affectés à la
 construction. On y ajoute la surface des routes contiguës de l'équipement de détail, dans la mesure où
 elles ont été distraites du terrain à bâtir et si, au moment du dépôt de la demande de permis de construire,
+
 il ne s'est pas écoulé plus de dix ans depuis la distraction. Ne sont pas comptées:
 a
 
@@ -2074,11 +2082,11 @@ et au surplus, à partir du niveau correspondant au mouvement naturel du sol aux
 3 Si le terrain est creusé, les mesures sont effectuées à partir du nouveau niveau s'il est situé plus bas
 
 que le terrain initial.
+
 4 Si le toit est habillé après coup d'une isolation extérieure, la forme initiale du toit reste déterminante pour
 
 le mesurage de la hauteur des bâtiments.
 Art. 98
-
 3. Distances entre les bâtiments; mesurage
 1 Pour déterminer les distances entre les bâtiments, on mesure l'écart entre les surfaces extérieures des
 
@@ -2137,13 +2145,13 @@ cantonal qui a créé une telle zone (art. 62, 2e al. LC).
 Art. 102 [Teneur du 29. 10. 1997]
 3. Compétence de l'Office des affaires communales et de l'organisation du territoire [Teneur du 29. 10.
 1997]
+
 1 L'Office des affaires communales et de l'organisation du territoire accorde la pleine compétence d'octroi
 
 du permis de construire aux communes de moins de 10 000 habitants (art. 33, 3e al. LC [RSB 721.0]).
 2 L'Office des affaires communales et de l'organisation du territoire donne son accord à l'octroi anticipé du
 
 permis de construire (art. 37, lit. c LC [RSB 721.0]).
-
 3 Il est le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 25. 5. 2005]
@@ -2224,6 +2232,7 @@ du requérant constituent le motif important déterminant.
 2 Les ayants cause du requérant ne peuvent utiliser le permis ou la dérogation que s'ils remplissent
 
 également les mêmes conditions.
+
 3 Dans les cas cités au 1er alinéa, les ayants cause doivent aviser l'autorité chargée de l'octroi du permis
 
 de construire compétente pour le projet de construction de l'usage prévu du permis ou de la dérogation. La
@@ -2231,7 +2240,6 @@ construction ne peut débuter que si l'autorité compétente (4e al.) a donné s
 4 L'autorité d'octroi du permis de construire autorise le début des travaux si les conditions légales sont
 
 remplies pour les ayants cause également; au besoin, elle entend préalablement les éventuels intéressés.
-
 [Teneur du 26. 10. 1994]
 5 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même titre que celles qui portent sur
 
@@ -2291,6 +2299,7 @@ ecclésiastiques est l'Office des affaires communales et de l'organisation du te
 chaussées est habilité à créer des zones réservées pour les plans de route ou les plans d'aménagement
 des eaux au sens de l'article 62 LC [RSB 721.0]. [Introduit le 29. 10. 1997]
 Art. 109a [Introduit le 10. 6. 1998]
+
 1.2 Demande préalable
 1 Au début des travaux d'aménagement, les communes peuvent demander à l'Office des affaires
 
@@ -2298,7 +2307,6 @@ communales et de l'organisation du territoire de leur communiquer les consignes 
 par le droit et les plans supérieurs qui sont importants pour l'aménagement projeté. A cette fin, elles lui
 adressent une description de l'aménagement qui précise en particulier l'objectif de ce dernier et le
 périmètre pris en compte.
-
 2 L'Office des affaires communales et de l'organisation du territoire consulte les autres services cantonaux
 
 spécialisés qui sont concernés afin qu'ils lui communiquent leurs consignes dans un délai d'un mois; il
@@ -2378,6 +2386,7 @@ Art. 112
 1 Les projets de plan directeur de la commune, accompagnés des rapports techniques ainsi que du
 
 rapport sur l'information et la participation de la population doivent être adressés en six exemplaires
+
 chacun à l'Office des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] ; celui-ci
 informe la commune de l'existence et de la nature des éléments faisant éventuellement obstacle à
 l'approbation.
@@ -2385,7 +2394,6 @@ l'approbation.
 
 directeur et le rapport technique en six exemplaires chacun à l'Office des affaires communales et de
 l'organisation du territoire [Teneur du 10. 11. 1993] pour approbation.
-
 Art. 113
 2.2 Plans directeurs régionaux
 1 Les projets de plan directeur de la région d’aménagement ou de la conférence régionale [Teneur du 24.
@@ -2440,6 +2448,7 @@ Art. 118
 l'information et la participation de la population et des explications requises ou des rapports techniques
 doivent être adressés pour examen préalable au préfet à l'intention de l'Office des affaires communales et
 de l'organisation du territoire, le nombre d'exemplaires étant fixé d'entente avec ce dernier, cas par cas.
+
 [Teneur du 26. 10. 1994]
 2 Pour les bâtiments et installations de nature particulière (art. 19 et 20 LC [RSB 721.0] ) et pour les plans
 
@@ -2449,7 +2458,6 @@ l'ombragement et l'utilisation.
 3 L'Office des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] peut renoncer
 
 à certains documents ou en exiger d'autres (p. ex. maquettes ou montages-photo) et prescrire la pose de
-
 profils. Si la nécessité de procéder à l'examen préalable en temps utile l'exige, il peut également réclamer
 des exemplaires supplémentaires des documents à lui adresser.
 4 Il examine
@@ -2530,7 +2538,6 @@ oppositions.
 plan de quartier. Dans sa décision, elle traite les oppositions non vidées. [Teneur du 25. 5. 2005]
 4 ... [Abrogé le 25. 5. 2005]
 5 ... [Abrogé le 25. 5. 2005]
-
 6 Si des plans sectoriels doivent être édictés, en vertu de la législation spéciale, en procédure
 
 d'élaboration du plan de quartier cantonal, les directions ou services déterminants d'après la législation
@@ -2599,7 +2606,6 @@ quartier.
 que si le résultat du concours est contraire aux conditions-cadres légales, à des dispositions de droit
 supérieur ou aux intérêts prépondérants de voisins, ou si le projet de construction n'est pas conforme au
 résultat du concours.
-
 6 La décision relative à la renonciation définitive est notifiée en même temps que celle qui concerne le
 
 permis de construire et peut être attaquée conjointement avec cette dernière par voie de recours.
@@ -2672,6 +2678,7 @@ audit office.
 communal compétent.
 XVII. Dispositions finales et transitoires
 Art. 123
+
 1. Entrée en vigueur; abrogation de prescriptions
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1986] de la présente ordonnance.
 2 L'entrée en vigueur entraîne l'abrogation de
@@ -2820,3 +2827,5 @@ ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+1.4.2009 O
+ROB 09–44 (art. 6); O sur la protection contre le tabagisme passif (OPTP); en vigueur dès le 1. 7. 2009
