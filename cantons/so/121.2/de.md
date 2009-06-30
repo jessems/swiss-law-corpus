@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78324/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/78328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-KRB vom 10. September 1991 (Stand 1. Januar 2008)
+KRB vom 10. September 1991 (Stand 1. Juli 2009)
 
 Der Kantonsrat von Solothurn
 1
@@ -545,7 +545,7 @@ ________________
 
 bis
 
-§ 31 eingefügt am 3. September 2003WoV.
+§ 31 eingefügt am 3. September 2003.
 
 121.2
 § 33. Konferenz der Präsidenten der ständigen Kommissionen
@@ -580,7 +580,7 @@ Die Ratsmitglieder erhalten ein Sitzungsgeld von 130 Franken für die
 Teilnahme an:
 a) Ratssitzungen;
 b) Kommissionssitzungen;
-c) jährlich höchstens zwei ausserordentlichen Fraktionssitzungen mehr als
+c) jährlich höchstens drei ausserordentlichen Fraktionssitzungen mehr als
 4
 Sessionen des Plenums stattfinden. )
 2
@@ -614,7 +614,7 @@ Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
 Titel Fassung vom 4. Dezember 2007.
 bis
 § 34 eingefügt am 4. Dezember 2007.
-§ 35 Absatz 1 Buchstabe c Fassung vom 19. Juni 2002 Parlamentsreform.
+§ 35 Absatz 1 Buchstabe c Fassung vom 3. März 2009.
 § 35 Absatz 3 Fassung vom 19. Juni 2002 Parlamentsreform.
 
 9
@@ -1672,7 +1672,8 @@ bis
 - 19. Juni 2002 am 3. Mai 2005;
 - 5. November 2003 am 1. August 2005;
 - 7. November 2006 am 2. März 2007;
-- 4. Dezember 2007 am 1. Januar 2008.
+- 4. Dezember 2007 am 1. Januar 2008;
+- 3. März 2009 am 1. Juli 2009.
 GS 81, 333.
 § 98 eingefügt am 3. September 2003 WoV.
 
