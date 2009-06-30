@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2009-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a2e1fdf4-4311-48bc-bac2-5e609177cb84/html"
+version: "2009-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b495e68f-12f5-48c6-ad94-a537312dd954/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -205,6 +205,8 @@ arrête
 ###### Art. 22 Chambre des tutelles[^14]
 
 <sup>1</sup> La Chambre des tutelles est l'autorité de surveillance et de recours en matière de tutelle (art. 76 LOJV et 6 LVCC).
+
+<sup>1bis</sup> En matière d'enlèvement international d'enfants, la Chambre des tutelles est l'instance cantonale judiciaire unique chargée d'ordonner la procédure de retour d'enfants et des mesures de protection (art.7 LF-EEA).
 
 <sup>2</sup> Par son président, elle sert d'intermédiaire pour les communications entre les autorités tutélaires du canton et celles de l'étranger.
 
