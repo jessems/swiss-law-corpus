@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.141.1"
 title: "Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/121983/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/121989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22029"
 format: "pdf"
 ---
@@ -52,15 +52,19 @@ sur la stérilisation a été réalisée.
 2 Les annonces au sens de l’article 10, alinéa 2 de la loi sur la stérilisation doivent être faites à l'Office du
 
 médecin cantonal.
-Art. 5
+Art. 5 [Teneur du 25. 3. 2009]
 Entrée en vigueur, limitation dans le temps
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er juillet 2005 et reste valable jusqu’au
-30 juin 2009.
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er juillet 2005 et reste valable jusqu’à
+l’entrée en vigueur de la modification du 19 décembre 2008 du code civil suisse (Protection de l’adulte,
+droit des personnes et droit de la filiation) [FF 2009 139] .
 Berne, le 19 octobre 2005
+
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-
 Appendice
 19.10.2005 Oi
 ROB 05–119; en vigueur dès le 1. 7. 2005
+Modification
+25.3.2009 Oi
+ROB 09–39; en vigueur dès le 1. 7. 2009
