@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128362/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/128374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -1180,7 +1180,7 @@ districts de Bienne et de Nidau.
 5. Commune municipale de Meiringen,
 6. Commune mixte de Schattenhalb.
 19. District germanophone du Haut-Simmental, ayant pour chef-lieu Blankenburg:
-1. Commune mixte de Boltigen,
+1. Commune mmunicipale de Boltigen, [Teneur du 5. 5. 2009]
 2. Commune municipale de Lenk,
 3. Commune municipale de St. Stephan,
 4. Commune municipale de Zweisimmen. [Teneur du 30. 1. 2001]
@@ -1250,6 +1250,7 @@ Commune municipale de Kaufdorf,
 25a Commune municipale de Wald (BE), [Introduit le 26. 11. 2003]
 26. Commune municipale de Wattenwil,
 27. ... [Abrogé le 26. 11. 2003]
+
 23. District germanophone de Signau, ayant pour chef-lieu Langnau:
 1. Commune municipale d'Eggiwil,
 2. Commune municipale de Langnau im Emmental,
@@ -1473,7 +1474,7 @@ a) Arrondissement administratif de la Haute-Argovie
 12. Commune municipale de Gondiswil,
 
 13. Commune municipale de Graben,
-14. Commune municipale de Gutenburg,
+14. ... [Abrogé le 5. 8. 2008]
 15. Commune municipale de Heimenhausen,
 16. Commune municipale de Hermiswil,
 17. Commune municipale de Herzogenbuchsee,
@@ -1489,14 +1490,14 @@ a) Arrondissement administratif de la Haute-Argovie
 27. Commune municipale de Niederönz,
 28. Commune municipale d’Obersteckholz,
 29. Commune municipale d’Oberbipp,
-30. Commune municipale d’Oberönz,
+30. ... [Abrogé le 16. 10. 2007]
 31. Commune municipale d’Ochlenberg,
 32. Commune municipale d’Oeschenbach,
 33. Commune municipale de Reisiswil,
 34. Commune municipale de Roggwil (BE),
 35. Commune municipale de Rohrbach,
 36. Commune municipale de Rohrbachgraben,
-37. Commune mixte de Röthenbach bei Herzogenbuchsee,
+37. ... [Abrogé le 29. 4. 2008]
 38. Commune municipale de Rumisberg,
 39. Commune municipale de Rütschelen,
 40. Commune municipale de Schwarzhäusern,
@@ -1510,7 +1511,7 @@ a) Arrondissement administratif de la Haute-Argovie
 48. Commune municipale de Walterswil (BE),
 49. Commune municipale de Wangen an der Aare,
 50. Commune municipale de Wangenried,
-51. Commune municipale de Wanzwil,
+51. ... [Abrogé le 29. 4. 2008]
 52. Commune municipale de Wiedlisbach,
 53. Commune mixte de Wolfisberg,
 54. Commune municipale de Wynau,
@@ -1567,7 +1568,7 @@ Berne-Mittelland
 
 1.
 
-Commune municipale d’Aeschlen,
+... [Abrogé le 5. 8. 2008]
 
 2.
 
@@ -1672,8 +1673,8 @@ Commune municipale de Bern,
 77. Commune municipale de Rüeggisberg,
 78. Commune municipale de Rümligen,
 79. Commune municipale de Rüschegg,
-80. Commune municipale de Rüti bei Riggisberg,
 
+80. ... [Abrogé le 5. 8. 2008]
 81. Commune municipale de Schalunen,
 82. Commune municipale de Scheunen,
 83. Commune municipale de Schlosswil,
@@ -1694,7 +1695,7 @@ Commune municipale de Bern,
 98. Commune municipale de Zauggenried,
 99. Commune municipale de Zäziwil,
 100. Commune municipale de Zollikofen,
-101. Commune municipale de Zuzwil (BE). ).
+101. Commune municipale de Zuzwil (BE).
 5. Région administrative germanophone de l’Oberland
 a) Arrondissement administratif de Thoune
 1. Commune municipale d’Amsoldingen,
@@ -1703,7 +1704,7 @@ a) Arrondissement administratif de Thoune
 4. Commune municipale de Burgistein,
 5. Commune municipale d’Eriz,
 6. Commune municipale de Fahrni,
-7. Commune municipale de Forst,
+7. Commune municipale de Forst-Längenbühl, [Teneur du 5. 8. 2008]
 8. Commune municipale de Gurzelen,
 9. Commune municipale de Heiligenschwendi,
 10. Commune municipale de Heimberg,
@@ -1712,7 +1713,7 @@ a) Arrondissement administratif de Thoune
 13. Commune municipale de Homberg,
 14. Commune municipale de Horrenbach-Buchen,
 15. Commune municipale de Kienersrüti,
-16. Commune municipale de Längenbühl,
+16. ... [Abrogé le 5. 8. 2008]
 17. Commune municipale de Niederstocken,
 18. Commune municipale d’Oberhofen am Thunersee,
 
@@ -1736,7 +1737,7 @@ a) Arrondissement administratif de Thoune
 36. Commune municipale de Zwieselberg.
 Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 b) Arrondissement administratif du Haut-Simmental et de Gessenay
-1. Commune mixte de Boltigen,
+1. Commune municipale de Boltigen, [Teneur du 5. 5. 2009]
 2. Commune municipale de Gsteig,
 3. Commune municipale de Lauenen,
 4. Commune municipale de Lenk,
@@ -1802,6 +1803,8 @@ ROB 01–54; en vigueur dès le 1. 10. 2001
 12.12.2001 L
 ROB 02–5; en vigueur dès le 25. 2. 2002
 
+26.3.2002 L
+ROB 03–115 (art. 91); L sur le pilotage des finances et des prestations (LFP); en vigueur dès le 1. 1. 2005
 17.2.2003 AGC
 ROB 03–32; en vigueur dès le 1. 5. 2003
 14.4.2003 L
@@ -1817,8 +1820,6 @@ ROB 03–116 (ch. 7); AGC concernant la fusion des communes municipales d'Englis
 Zimmerwald, de Niederwichtrach et d'Oberwichtrach, la transformation de la commune mixte de Wahlern
 en une commune municipale et en une commune bourgeoise ainsi que la suppression des corporations
 d'alpage d'Erlenbach et de Hintereggen (Oberwil i.S.); en vigueur dès le 1. 1. 2004
-26.3.2002 L
-ROB 03–115 (art. 91); L sur le pilotage des finances et des prestations (LFP); en vigueur dès le 1. 1. 2005
 19.4.2004 L
 ROB 04–72; L sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction des travaux publics, des transports et de
@@ -1861,13 +1862,19 @@ ROB 07–88; en vigueur dès le 1. 1. 2008
 16.10.2007 AGC
 ROB 07–139 (ch. 2); AGC concernant la fusion des communes municipales d'Oberönz et de
 Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur dès le 1. 1.
-2008
+2008 et le 1. 1. 2009
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
 29.4.2008 AGC
-ROB 08–59 (ch. 2) ; AGC concernant la fusion des communes municipales de Heimenhausen et de
+ROB 08–59 (ch. 2); AGC concernant la fusion des communes municipales de Heimenhausen et de
 Wanzwil ainsi que de la commune mixte de Röthenbach bei Herzogenbuchsee en une commune
 municipale du nom de Heimenhausen; en vigueur dès le 1. 1. 2009
 5.8.2008 AGC
-ROB 08–105 (ch. 2) ; AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
+ROB 08–104 (ch. 2); AGC concernant la fusion des communes municipales de Aeschlen et de
+Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2009
+5.8.2008 AGC
+ROB 08–105 (ch. 2); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
 Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
+5.5.2009 AGC
+ROB 09–43 (ch. 2); AGC concernant la transformation de la commune mixte de Boltigen en une commune
+municipale; en vigueur dès le 1. 7. 2009
