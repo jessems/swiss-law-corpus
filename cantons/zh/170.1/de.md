@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.1"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://zh.odat.ch/cc/170.1-062.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/170.1-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22991"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -86,15 +86,11 @@ Bei Tötung oder Körperverletzung kann der Richter unter Würdigung der besonde
 
 Wer in seiner Persönlichkeit widerrechtlich verletzt wird, hat Anspruch auf Feststellung der Verletzung, auf Schadenersatz und, sofern die Schwere der Verletzung es rechtfertigt und diese nicht anders wiedergutgemacht worden ist, auch auf Genugtuung.
 
-###### § 12 B. Schädigung aus rechtmässiger Tätigkeit – 1. Grundsatz
+###### § 12 B. Schädigung aus rechtmässiger Tätigkeit
 
 Für Schaden, der einem Dritten durch rechtmässige Tätigkeit des Staates entsteht, haftet der Staat nur, sofern dies in einem Gesetz vorgesehen ist.
 
-###### § 13 2. Notstand
-
-<sup>1</sup> Wenn einem Dritten durch polizeiliche Massnahmen, die der Abwehr eines Notstandes dienen, Schaden entsteht, ist der Staat nach Billigkeit zum Ersatz verpflichtet.
-
-<sup>2</sup> Diese Verpflichtung entfällt, wenn der Geschädigte den Notstand verursacht hat oder wenn ihn ein grobes Verschulden an der Entstehung des Schadens trifft.
+###### § 13[^7]
 
 # Dritter Abschnitt: Haftung für Schädigung des Staates
 
@@ -106,7 +102,7 @@ Für Schaden, der einem Dritten durch rechtmässige Tätigkeit des Staates entst
 
 ###### § 15 B. Rückgriff
 
-<sup>1</sup> Hat der Staat einem geschädigten Dritten auf Grund dieses oder eines anderen Gesetzes Ersatz leisten müssen, steht ihm der Rückgriff auf den Beamten zu, der den Schaden vorsätzlich oder grobfahrlässig verschuldet hat.
+<sup>1</sup> Hat der Staat einem geschädigten Dritten aufgrund dieses oder eines anderen Gesetzes Ersatz leisten müssen, steht ihm der Rückgriff auf den Beamten zu, der den Schaden vorsätzlich oder grobfahrlässig verschuldet hat.
 
 <sup>2</sup> Haben mehrere Beamte den Schaden gemeinsam verschuldet, sind sie bei grober Fahrlässigkeit anteilmässig nach der Grösse des Verschuldens zu belangen. Bei Vorsatz kann jeder Beamte für den ganzen Schaden belangt werden.
 
@@ -122,22 +118,28 @@ Für Schaden, der einem Dritten durch rechtmässige Tätigkeit des Staates entst
 
 <sup>2</sup> Ansprüche auf Besoldung, auf Leistungen aus Versicherungseinrichtungen sowie auf ähnliche Vergütungen können mit Schadenersatzforderungen verrechnet werden, soweit sie nicht der Zwangsvollstreckung entzogen sind.
 
-| <sup>3</sup>Der Beamte kann auch nach Auflösung des oder bei Nichtwiederwahl belangt werden. § 18. Schadenersatz- und gemacht gegen | Dienstverhältnisses Rückgriffsansprüche werden geltend durch |
+<sup>3</sup> Der Beamte kann auch nach Auflösung des Dienstverhältnisses oder bei Nichtwiederwahl belangt werden.
+
+*E. Geltendmachung*
+
+| § 18. Schadenersatz- und gemacht gegen | Rückgriffsansprüche werden geltend durch |
 |---|---|
-| a.<sup>[^7]</sup> Mitglieder des Regierungsrates, des Obergerichts, des Kassationsgerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts, die Ombudsperson, Mitglieder des Aufsichtsrats der Sozialversicherungsanstalt und der Kantonalen Familienausgleichskasse, den Leiter und das Personal der Finanzkontrolle | E. Geltendmachung den Kantonsrat |
+| a.<sup>[^8]</sup> Mitglieder des Regierungsrates, des Obergerichts, des Kassationsgerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts, die Ombudsperson, Mitglieder des Aufsichtsrats der Sozialversicherungsanstalt und der Kantonalen Familienausgleichskasse, den Leiter und das Personal der Finanzkontrolle | den Kantonsrat |
 | b. Mitglieder der Gemeindevorsteherschaft oder des Grossen Gemeinderates | den Bezirksrat |
 | c. Mitglieder des obersten Organs der Organisationen des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit, unter Vorbehalt von lit. a | den Regierungsrat oder die Gemeindevorsteherschaft je nach Zugehörigkeit der Organisation |
 | d. kantonale Beamte | den Regierungsrat |
 | e. Gemeindebehörden (unter Vorbehalt von lit. b) und Gemeindebeamte | die Gemeindevorsteherschaft |
 | f. Beamte der Organisationen des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit | das oberste Organ der betreffenden Organisation |
 
-###### § 18a[^8] F. Schädigung durch Private
+###### § 18a[^9] F. Schädigung durch Private
 
-Hat der Staat einem geschädigtem Dritten auf Grund dieses oder eines anderen Gesetzes für Schaden aus widerrechtlichen Verrichtungen von Privaten Ersatz leisten müssen, so steht ihm der Rückgriff auf die Privaten zu, die den Schaden verursacht haben. Der Rückgriff erfolgt nach Bundeszivilrecht. § 16 gilt sinngemäss.
+Hat der Staat einem geschädigtem Dritten aufgrund dieses oder eines anderen Gesetzes für Schaden aus widerrechtlichen Verrichtungen von Privaten Ersatz leisten müssen, so steht ihm der Rückgriff auf die Privaten zu, die den Schaden verursacht haben. Der Rückgriff erfolgt nach Bundeszivilrecht.
 
-###### § 18b[^8] G. Schadloshaltung des Staates durch die Gemeinde
+§ 16 gilt sinngemäss.
 
-<sup>1</sup> Wenn der Staat auf Grund besonderer Gesetzesbestimmungen für eine Schadensverursachung durch Beamte oder Hilfspersonen einer Gemeinde haftet, ersetzt ihm diese die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten und die Parteientschädigungen.
+###### § 18b[^9] G. Schadloshaltung des Staates durch die Gemeinde
+
+<sup>1</sup> Wenn der Staat aufgrund besonderer Gesetzesbestimmungen für eine Schadensverursachung durch Beamte oder Hilfspersonen einer Gemeinde haftet, ersetzt ihm diese die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten und die Parteientschädigungen.
 
 <sup>2</sup> Für die Gemeinde und ihre vom Rückgriff bedrohten Beamten und Hilfspersonen gilt § 16 sinngemäss.
 
@@ -147,9 +149,9 @@ Hat der Staat einem geschädigtem Dritten auf Grund dieses oder eines anderen Ge
 
 <sup>1</sup> Die kantonalen Zivilgerichte entscheiden über Ansprüche Dritter gegen den Staat, soweit nicht das Bundesgericht zuständig ist.
 
-<sup>2</sup> Das Verwaltungsgericht beurteilt als einzige Instanz unter Vorbehalt von Abs. 3 Ansprüche des Staates gegen Beamte und gegen Gemeinden sowie von Beamten gegen den Staat.[^9]
+<sup>2</sup> Das Verwaltungsgericht beurteilt als einzige Instanz unter Vorbehalt von Abs. 3 Ansprüche des Staates gegen Beamte und gegen Gemeinden sowie von Beamten gegen den Staat.[^10]
 
-<sup>3</sup> Das Bundesgericht beurteilt Ansprüche Dritter gegen den Staat, die mit widerrechtlichem Verhalten des Obergerichtes, des Kassationsgerichtes oder des Verwaltungsgerichtes begründet werden, und Ansprüche des Staates gegen Beamte des Verwaltungsgerichtes.[^10]
+<sup>3</sup> Das Bundesgericht beurteilt Ansprüche Dritter gegen den Staat, die mit widerrechtlichem Verhalten des Obergerichtes, des Kassationsgerichtes oder des Verwaltungsgerichtes begründet werden, und Ansprüche des Staates gegen Beamte des Verwaltungsgerichtes.[^11]
 
 ###### § 20 2. Örtliche Zuständigkeit
 
@@ -207,33 +209,33 @@ Die Körperschaft, bei welcher der Beamte bei der Schadenverursachung tätig gew
 
 ###### § 29 C. Ergänzendes Recht
 
-Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^11] ergänzend anzuwenden.
+Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^12] ergänzend anzuwenden.
 
 # Sechster Abschnitt: Übergangs- und Schlussbestimmungen
 
 ###### § 30 A. Änderung früherer Erlasse – 1. Gesetz über die Zürcher Kantonalbank
 
-Das Gesetz über die Zürcher Kantonalbank vom 28. Mai 1967 wird wie folgt geändert: . . .[^12]
+Das Gesetz über die Zürcher Kantonalbank vom 28. Mai 1967 wird wie folgt geändert: . . .[^13]
 
 ###### § 31 2. Gesetz betreffend die Elektrizitätswerke des Kantons Zürich
 
-Das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 wird wie folgt geändert: . . .[^12]
+Das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 15. März 1908 wird wie folgt geändert: . . .[^13]
 
 ###### § 32 3. Gesetz über die Organisation und die Geschäfts ordnung des Kantonsrates
 
-Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates vom 20. November 1932 wird wie folgt geändert: . . .[^12]
+Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates vom 20. November 1932 wird wie folgt geändert: . . .[^13]
 
 ###### § 33 4. Zivilprozessordnung
 
-Das Gesetz über den Zivilprozess vom 13. April 1913 wird wie folgt geändert: . . .[^12]
+Das Gesetz über den Zivilprozess vom 13. April 1913 wird wie folgt geändert: . . .[^13]
 
 ###### § 34 B. Aufhebung bisherigen Rechts
 
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben: . . .[^12]
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben: . . .[^13]
 
 ###### § 35 C. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten und nach Erwahrung des Abstimmungsergebnisses durch den Kantonsrat sowie nach Genehmigung von § 19 Abs. 3 durch die Bundesversammlung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13].
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten und nach Erwahrung des Abstimmungsergebnisses durch den Kantonsrat sowie nach Genehmigung von § 19 Abs. 3 durch die Bundesversammlung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
 
 <sup>2</sup> Vor dem Inkrafttreten verursachte Schäden werden nach bisherigem Recht beurteilt.
 
@@ -249,10 +251,12 @@ Vor dem 1. Januar 2007 verursachte Schäden werden nach bisheriger Regelung beur
 [^4]: LS 951.1, LS 732.1.
 [^5]: LS 101.
 [^6]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
-[^7]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^8]: Eingefügt durch G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^9]: Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^10]: Genehmigt durch BB vom 19. März 1970 (SR 173.114.11).
-[^11]: SR 220.
-[^12]: Text siehe OS 43, 341 f.
-[^13]: In Kraft seit 1. Juli 1970.
+[^7]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
+[^8]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
+[^9]: Eingefügt durch G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
+[^10]: Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
+[^11]: Genehmigt durch BB vom 19. März 1970 (SR 173.114.11).
+[^12]: SR 220.
+[^13]: Text siehe OS 43, 341 f.
+[^14]: In Kraft seit 1. Juli 1970.
+[^15]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
