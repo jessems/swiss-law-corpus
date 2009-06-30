@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090401-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2009)
+du 9 novembre 2001 (Etat le 1er juillet 2009)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -33,9 +33,11 @@ Pharmacopée
 Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
-Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, supplément
-6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la Pharmacopoea Europaea de mars 20077, la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea Europaea de juillet 20088, supplément 6.3 à la Pharmacopoea Europaea de mars
-20077 et supplément 6.4 à la Pharmacopoea Europaea de mars 20087;
+Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, supplément 6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la
+Pharmacopoea Europaea de mars 20077, la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea
+Europaea de juillet 20088, supplément 6.3 à la Pharmacopoea Europaea de
+mars 20077, supplément 6.4 à la Pharmacopoea Europaea de mars 20087 et
+supplément 6.5 à la Pharmacopoea Europaea de mars 20087;
 
 RO 2001 3008
 1
@@ -53,18 +55,17 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
 6
-Nouvelle teneur selon le ch. I de l’O de l’institut du 13 fév. 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 837).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 8 mai 2009, en vigueur
+depuis le 1er juillet 2009 (RO 2009 2439).
 7
-Original publié par le Conseil de l’Europe. On peut obtenir l’édition originale française
-à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par l’O du
-23 nov. 2005 sur les émoluments des publications (RS 172.041.11). Jusqu’à la publication
-de la version allemande, les épreuves des textes en langue allemande peuvent être
-obtenues auprès de la division Pharmacopée de Swissmedic, Institut suisse des produits
-thérapeutiques.
+Original publié par le Conseil de l’Europe. L’édition originale française peut être obtenue
+à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par
+l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11). Jusqu’à la
+publication de la version allemande, les épreuves des textes en langue allemande peuvent
+être obtenues auprès de la division Pharmacopée de Swissmedic, Institut suisse des
+produits thérapeutiques.
 8
-Les textes intégraux peuvent être obtenus auprès de la division Pharmacopée de
-Swissmedic, Institut suisse des produits thérapeutiques, ou téléchargés à l’adresse
+Les textes intégraux peuvent être obtenus auprès de la division Pharmacopée de Swissmedic, Institut suisse des produits thérapeutiques, ou téléchargés à l’adresse
 http://www.swissmedic.ch.
 
 1
@@ -95,14 +96,14 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 2
 
-Publiée par Swissmedic, Institut suisse des produits thérapeutiques; on peut l’obtenir
+Publiée par Swissmedic, Institut suisse des produits thérapeutiques; elle peut être obtenue
 à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées
 par l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
 
-Edition de la pharmacopée et reconnaissance d'autres pharmacopées
+Edition de la pharmacopée et reconnaissance d’autres pharmacopées
 
 812.214.11
 Annexe11
