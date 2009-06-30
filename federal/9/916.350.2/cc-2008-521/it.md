@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordinanza del 25 giugno 2008 concernente i supplementi e la registrazione dei dati nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090501-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente i supplementi e la registrazione dei dati
 nel settore lattiero
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 25 giugno 2008 (Stato 1° maggio 2009)
+del 25 giugno 2008 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 43 capoverso 1 e
@@ -242,6 +242,10 @@ relativa valorizzazione.
 2 Può notificare semestralmente la quantità mensile di latte e la relativa valorizza-
 
 zione se ha commercializzato meno di 600 kg di latte al mese.
+3 Le aziende di estivazione che praticano la commercializzazione diretta devono
+
+notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto
+direttamente come latte intero.4
 Art. 11
 
 Conservazione dei dati
@@ -256,6 +260,10 @@ gestione dei supplementi e della notifica dei dati concernenti il latte. Il serv
 d’amministrazione è indipendente dal profilo giuridico, organizzativo e finanziario
 nei confronti delle singole organizzazioni e imprese dell’industria lattiera.
 2 Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
+
+4
+
+4
 
 a.
 
@@ -277,20 +285,22 @@ gestione di una banca dati concernente i supplementi;
 e.
 
 rilevazione di ulteriori dati concernenti la produzione e la valorizzazione;
-
-f.
-
-messa a disposizione dell’UFAG dei dati concernenti il contratto, la produzione e la valorizzazione.
-
-3 Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
-
-4
+Introdotto dal n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
 
 Ordinanza sul sostegno del prezzo del latte
 
-Art. 13
+f.
 
 916.350.2
+
+messa a disposizione dell’UFAG dei dati concernenti il contratto, la produzione e la valorizzazione;
+
+g.5 adozione delle misure amministrative di cui all’articolo 169 capoverso 1
+lettere a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di
+notifica secondo gli articoli 7–10 non notificano i dati nonostante diffida.
+3 Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
+
+Art. 13
 
 Accordo di prestazione
 
@@ -302,7 +312,7 @@ richieste devono essere disciplinate in tale accordo.
 
 2 L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre
 
-19944 sugli acquisti pubblici.
+19946 sugli acquisti pubblici.
 
 Sezione 5: Disposizioni finali
 Art. 14
@@ -312,8 +322,9 @@ Esecuzione
 1 L’UFAG esegue la presente ordinanza sempre che il servizio d’amministrazione
 
 non se sia stato incaricato.
-2 Esso esegue ispezioni a campione e apre un’inchiesta se vi è sospetto di infrazione.
+2 L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infra-
 
+zione e adotta le misure amministrative del caso.7
 Art. 15
 
 Diritto previgente: abrogazione
@@ -321,11 +332,11 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 7 dicembre 19985 concernente i supplementi e gli aiuti nel settore lattiero;
+ordinanza del 7 dicembre 19988 concernente i supplementi e gli aiuti nel settore lattiero;
 
 2.
 
-ordinanza del DFE del 7 dicembre 19986 concernente l’importo degli aiuti
+ordinanza del DFE del 7 dicembre 19989 concernente l’importo degli aiuti
 per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
 
 Art. 16
@@ -335,11 +346,16 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2009.
 2 Gli articoli 7, 8 e 10 entrano in vigore il 1° maggio 2009.
 
-4
 5
 6
+7
+8
+9
 
+Introdotta dal n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
 RS 172.056.1
+Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2603).
 [RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
 2007 1469 all. 4 n. 57]
 [RU 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]

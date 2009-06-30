@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090501-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zulagen und die Datenerfassung im Milchbereich
 (Milchpreisstützungsverordnung, MSV)
-vom 25. Juni 2008 (Stand am 1. Mai 2009)
+vom 25. Juni 2008 (Stand am 1. Juli 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 43 Absatz 1 und 177
@@ -155,9 +155,8 @@ den Produzenten und Produzentinnen kaufen, müssen der Administrationsstelle
 melden:
 a.
 
-bis zum 10. Juli die mit den Produzenten und Produzentinnen oder ihren
-Organisationen für die Periode vom 1. Mai bis zum 30. April des Folgejahres oder für das Kalenderjahr vereinbarten Mengen und die Laufzeit der
-abgeschlossenen Milchkaufverträge;
+bis zum 10. Juli die mit den Produzenten und Produzentinnen oder ihren Organisationen für die Periode vom 1. Mai bis zum 30. April des Folgejahres
+oder für das Kalenderjahr vereinbarten Mengen und die Laufzeit der abgeschlossenen Milchkaufverträge;
 
 b.
 
@@ -237,6 +236,9 @@ Administrationsstelle melden.
 2 Sie können die Milchmenge pro Monat und deren Verwertung halbjährlich melden,
 
 wenn während eines Monats weniger als 600 kg vermarktet werden.
+3 Sömmerungsbetriebe mit Direktvermarktung müssen die Verwertungsdaten nach
+
+Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.4
 Art. 11
 
 Aufbewahrung der Daten
@@ -251,6 +253,10 @@ Art. 12
 daten eine verwaltungsexterne Stelle (Administrationsstelle). Die Administrationsstelle muss rechtlich, organisatorisch und finanziell von den einzelnen milchwirtschaftlichen Organisationen und Unternehmen unabhängig sein.
 2 Die Administrationsstelle hat namentlich folgende Aufgaben:
 
+4
+
+4
+
 a.
 
 Sie bearbeitet die Gesuche um Zulagen.
@@ -262,8 +268,7 @@ Gesuche und zur Auszahlung benötigt.
 
 c.
 
-Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder
-Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
+Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
 
 d.
 
@@ -273,27 +278,30 @@ e.
 
 Sie erhebt weitere Produktions- und Verwertungsdaten.
 
+Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
+
+Milchpreisstützungsverordnung
+
 f.
+
+916.350.2
 
 Sie stellt dem BLW die Vertrags-, Produktions- und Verwertungsdaten zur
 Verfügung.
 
+g.5 Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a
+oder h LwG, wenn Meldepflichtige nach den Artikeln 7–10 die Daten trotz
+Mahnung nicht melden.
 3 Die Administrationsstelle untersteht der Aufsicht des BLW.
 
-4
-
-Milchpreisstützungsverordnung
-
 Art. 13
-
-916.350.2
 
 Leistungsvereinbarung
 
 1 Das BLW legt die Aufgaben der Administrationsstelle in einer Leistungsvereinba-
 
 rung fest. Umfang, Verfahren, Bedingungen und Abgeltung der verlangten Leistungen sind in dieser Vereinbarung zu regeln.
-2 Die Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember 19944
+2 Die Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember 19946
 
 über das öffentliche Beschaffungswesen vergeben.
 
@@ -305,10 +313,9 @@ Vollzug
 1 Das BLW vollzieht diese Verordnung, soweit damit nicht die Administrationsstelle
 
 betraut ist.
-2 Es
+2 Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Wider-
 
-führt stichprobenweise Inspektionen durch und eröffnet bei Verdacht auf
-Widerhandlungen eine Untersuchung.
+handlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.7
 Art. 15
 
 Aufhebung bisherigen Rechts
@@ -316,11 +323,11 @@ Aufhebung bisherigen Rechts
 Die folgenden Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 7. Dezember 19985 über Zulagen und Beihilfen im Milchbereich,
+Verordnung vom 7. Dezember 19988 über Zulagen und Beihilfen im Milchbereich,
 
 2.
 
-Verordnung des EVD vom 7. Dezember 19986 über die Höhe der Beihilfen
+Verordnung des EVD vom 7. Dezember 19989 über die Höhe der Beihilfen
 für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
 
 Art. 16
@@ -330,11 +337,15 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2009 in Kraft.
 2 Die Artikel 7, 8 und 10 treten am 1. Mai 2009 in Kraft.
 
-4
 5
 6
+7
+8
+9
 
+Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
 SR 172.056.1
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
 [AS 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
 2007 1469 Anhang 4 Ziff. 57]
 [AS 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
