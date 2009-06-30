@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090501-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les suppléments et l’enregistrement des données
 dans le domaine du lait
 (Ordonnance sur le soutien du prix du lait, OSL)
-du 25 juin 2008 (Etat le 1er mai 2009)
+du 25 juin 2008 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 43, al. 1, et 177 de la loi du 29 avril 1998
@@ -186,9 +186,9 @@ Enregistrement et communication des données relatives
 
 1 Les utilisateurs de lait enregistrent chaque jour, en kilogrammes, les quantités de
 lait livrées par les producteurs.
-2 Ils communiquent tous les mois au service administratif les quantités livrées par les
+2 Ils communiquent tous les mois au service administratif les quantités livrées par
 
-producteurs, le 10 du mois suivant au plus tard.
+producteur, le 10 du mois suivant au plus tard.4
 3 Les données relatives à la production provenant d’exploitations d’estivage sont
 
 communiquées au service administratif au terme de la période d’estivage, au plus
@@ -201,6 +201,9 @@ Enregistrement et communication des données de mise en valeur
 
 tent sur demande les résultats aux organes de contrôle de l’OFAG. Il doit ressortir du
 contrôle d’utilisation quelles quantités de matière première ont été:
+
+4
+
 a.
 
 achetées;
@@ -212,6 +215,9 @@ vendues non transformées;
 c.
 
 transformées dans l’entreprise.
+
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2603).
 
 3
 
@@ -254,6 +260,10 @@ quantité et l’utilisation au service administratif, le 10 du mois suivant au 
 2 Ils peuvent communiquer la quantité mensuelle de lait et sa mise en valeur tous les
 
 six mois lorsque moins de 600 kg de lait sont commercialisés par mois.
+3 Les exploitations d’estivage pratiquant la vente directe doivent communiquer les
+
+données relatives à la mise en valeur visées à l’art. 9 et le lait vendu directement en
+tant que lait entier.5
 Art. 11
 
 Conservation des données
@@ -271,9 +281,19 @@ Art. 12
 suppléments et de la notification des donnés laitières (service administratif). Le
 service administratif conserve son indépendance juridique, organisationnelle et
 financière vis-à-vis de toute organisation et entreprise laitière.
-2 Le service a notamment les tâches suivantes:
+
+5
 
 4
+
+Introduit par le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2603).
+
+Ordonnance sur le soutien du prix du lait
+
+916.350.2
+
+2 Le service a notamment les tâches suivantes:
 
 a.
 
@@ -292,10 +312,6 @@ d.
 
 exploiter une banque de données sur les suppléments;
 
-Ordonnance sur le soutien du prix du lait
-
-916.350.2
-
 e.
 
 relever d’autres données relatives à la production et à la mise en valeur des
@@ -304,8 +320,11 @@ produits concernés;
 f.
 
 mettre à la disposition de l’OFAG les données relatives aux contrats, à la
-production et à la mise en valeur.
+production et à la mise en valeur;
 
+g.6 arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si
+des personnes soumises à l’obligation d’annoncer conformément aux art. 7 à
+10 ne communiquent pas les données en dépit d’une mise en demeure.
 3 Il est soumis à la surveillance de l’OFAG.
 
 Art. 13
@@ -318,7 +337,7 @@ tions. Le montant, la procédure, les conditions et la rétribution des prestati
 2 La
 
 convention de prestations est adjugée conformément à la loi fédérale du
-16 décembre 1994 sur les marchés publics4.
+16 décembre 1994 sur les marchés publics7.
 
 Section 5
 
@@ -331,47 +350,55 @@ Exécution
 1 L’OFAG est chargé de l’exécution de la présente ordonnance dans la mesure où
 
 cette tâche n’incombe pas au service administratif.
-2 Il effectue des inspections par sondage et ouvre une enquête s’il soupçonne des
+2 Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des
 
-infractions.
+infractions et arrête les mesures administratives qui s'imposent. 8
+
+6
+7
+8
+
+Introduite par le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2603).
+RS 172.056.1
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2603).
+
+5
+
+916.350.2
 Art. 15
+
+Agriculture
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-4
-5
-6
-
 1.
 
-l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait5,
+l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait9,
 
 2.
 
 l’ordonnance du DFE du 7 décembre 1998 concernant le montant des aides
 pour les produits laitiers et les dispositions relatives à l’importation de
-poudre de lait entier6.
+poudre de lait entier10.
 
-RS 172.056.1
-[RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
-2007 1469 annexe 4 ch. 57]
-[RO 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
-
-5
-
-916.350.2
 Art. 16
-
-Agriculture
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2009, sous réserve de l’al. 2.
 2 Les art. 7, 8 et 10 entrent en vigueur le 1er mai 2009.
 
+9
+10
+
 6
+
+[RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
+2007 1469 annexe 4 ch. 57]
+[RO 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
 
 Ordonnance sur le soutien du prix du lait
 
