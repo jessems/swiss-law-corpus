@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/212.81-059.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/212.81-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,34 +24,34 @@ Gesetz über das Sozialversicherungsgericht
 
 <sup>3</sup> Das Gericht erstattet dem Kantonsrat jährlich Bericht über seine Tätigkeit. Dazu gehören statistische Angaben über den Personalbestand, die Geschäftslast und die Bearbeitungszeiten der Geschäfte.
 
-###### § 2[^2] Zuständigkeit – a. Bundesrechtliche Streitigkeiten
+###### § 2 Zuständigkeit – a. Bundesrechtliche Streitigkeiten
 
-<sup>1</sup> Soweit das Bundesrecht vorschreibt, dass Beschwerden aus dem Gebiet des Sozialversicherungsrechts durch ein kantonales Versicherungsgericht beurteilt werden, ist hierfür das Sozialversicherungsgericht als einzige kantonale Gerichtsinstanz zuständig. Dies gilt insbesondere für Beschwerden nach Art. 56 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^3] in Verbindung mit den Bundesgesetzen über die
+<sup>1</sup> Soweit das Bundesrecht vorschreibt, dass Beschwerden aus dem Gebiet des Sozialversicherungsrechts durch ein kantonales Versicherungsgericht beurteilt werden, ist hierfür das Sozialversicherungsgericht als einzige kantonale Gerichtsinstanz zuständig. Dies gilt insbesondere für Beschwerden nach Art. 56 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^3] in Verbindung mit den Bundesgesetzen über die[^4]
 
-- Alters- und Hinterlassenenversicherung (AHVG)[^4],
-- Invalidenversicherung (IVG)[^5],
-- Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^6],
-- Krankenversicherung (KVG)[^7],
-- Unfallversicherung (UVG)[^8],
-- Militärversicherung (MVG)[^9],
-- Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz (EOG)[^10],
-- Familienzulagen in der Landwirtschaft (FLG)[^11],
-- obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)[^12].
+- a. Alters- und Hinterlassenenversicherung (AHVG)[^5],
+- b. Invalidenversicherung (IVG)[^6],
+- c. Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^7],
+- d. Krankenversicherung (KVG)[^8],
+- e. Unfallversicherung (UVG)[^9],
+- f. Militärversicherung (MVG)[^10],
+- g. Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz (EOG)[^11],
+- h. Familienzulagen in der Landwirtschaft (FLG)[^12],
+- i. obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)[^13],
+- j. Familienzulagen (FamZG)[^14].
 
 <sup>2</sup> Im Weiteren ist das Sozialversicherungsgericht zuständig für:
 
-- a. Klagen nach Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^13] einschliesslich die freiwillige Vorsorge der Personalvorsorgestiftungen gemäss Art. 89<sup>bis</sup> Abs. 5 und 6 des Schweizerischen Zivilgesetzbuches (ZGB)[^14] und Klagen nach Art. 142 ZGB[^14] in Verbindung mit Art. 25 a des Freizügigkeitsgesetzes (FZG)[^15] sowie nach Art. 25 FZG[^15],
-- b. Klagen über Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach Art. 47 Abs. 2 des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen (VAG)[^16],
-- c. Beschwerden betreffend Entschädigung und Genugtuung nach Art. 17 des Opferhilfegesetzes (OHG)[^17] sowie Beschwerden betreffend materielle Soforthilfe und Übernahme weiterer Kosten im Sinne von Art. 3 des Gesetzes.
+- a. Klagen nach Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^15] einschliesslich die freiwillige Vorsorge der Personalvorsorgestiftungen gemäss Art. 89<sup>bis</sup> Abs. 5 und 6 des Schweizerischen Zivilgesetzbuches (ZGB)[^16] und Klagen nach Art. 142 ZGB[^16] in Verbindung mit Art. 25 a des Freizügigkeitsgesetzes (FZG)[^17] sowie nach Art. 25 FZG[^17],
+- b. Klagen über Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach Art. 47 Abs. 2 des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen (VAG)[^18],
+- c. Beschwerden betreffend Entschädigung und Genugtuung nach Art. 17 des Opferhilfegesetzes (OHG)[^19] sowie Beschwerden betreffend materielle Soforthilfe und Übernahme weiterer Kosten im Sinne von Art. 3 des Gesetzes.
 
-###### § 3[^2] b. Kantonalrechtliche Streitigkeiten
+###### § 3[^4] b. Kantonalrechtliche Streitigkeiten
 
 Das Sozialversicherungsgericht beurteilt endgültig Beschwerden und Klagen aus dem Gebiet des Sozialversicherungsrechts, soweit dies die Gesetzgebung vorsieht, insbesondere:
 
-- a. Beschwerden betreffend Beihilfen und Gemeindezuschüsse nach §§ 13 und 20 des Gesetzes über die Zusatzleistungen zur Eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung[^18],
-- b. Beschwerden betreffend Kinderzulagen nach § 171 a des Gesetzes über die Förderung der Landwirtschaft[^19],
-- c. Beschwerden nach § 27 des Gesetzes über die Kinderzulagen für Arbeitnehmer[^20],
-- d. [^21] Beschwerden gemäss Art. 65 KVG[^7] sowie gemäss § 26 EG KVG[^22].
+- a. Beschwerden betreffend Beihilfen und Gemeindezuschüsse nach §§ 13 und 20 des Gesetzes über die Zusatzleistungen zur Eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung[^20],
+- b. Beschwerden betreffend Kinderzulagen nach § 171 a des Gesetzes über die Förderung der Landwirtschaft[^21],
+- c. [^22] Beschwerden gemäss Art. 65 KVG[^8] sowie gemäss § 26 EG KVG[^23].
 
 ###### § 4 c. Änderungen
 
@@ -61,21 +61,21 @@ Der Kantonsrat kann den Zuständigkeitsbereich des Sozialversicherungsgerichts a
 
 ###### § 5 Bestand und Wahl
 
-<sup>1</sup> Das Gericht besteht aus vollamtlichen und teilamtlichen Mitgliedern sowie ordentlichen und ausserordentlichen Ersatzmitgliedern. Der Kantonsrat legt die Zahl der Mitglieder und der ordentlichen Ersatzmitglieder fest.[^23]
+<sup>1</sup> Das Gericht besteht aus vollamtlichen und teilamtlichen Mitgliedern sowie ordentlichen und ausserordentlichen Ersatzmitgliedern. Der Kantonsrat legt die Zahl der Mitglieder und der ordentlichen Ersatzmitglieder fest.[^24]
 
-<sup>2</sup> Der Kantonsrat wählt die Mitglieder und die Hälfte der ordentlichen Ersatzmitglieder. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäftigungsgrad fest. Die weiteren ordentlichen Ersatzmitglieder und die ausserordentlichen Ersatzmitglieder werden vom Gericht gewählt.[^23]
+<sup>2</sup> Der Kantonsrat wählt die Mitglieder und die Hälfte der ordentlichen Ersatzmitglieder. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäftigungsgrad fest. Die weiteren ordentlichen Ersatzmitglieder und die ausserordentlichen Ersatzmitglieder werden vom Gericht gewählt.[^24]
 
-<sup>3</sup> Die voll- und teilamtlichen Mitglieder nehmen im Kanton Zürich Wohnsitz.[^24]
+<sup>3</sup> Die voll- und teilamtlichen Mitglieder nehmen im Kanton Zürich Wohnsitz.[^25]
 
-<sup>4</sup> Die Amtsdauer der Mitglieder und der ordentlichen Ersatzmitglieder beträgt sechs Jahre.[^23]
+<sup>4</sup> Die Amtsdauer der Mitglieder und der ordentlichen Ersatzmitglieder beträgt sechs Jahre.[^24]
 
-<sup>5</sup> Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder[^25].
+<sup>5</sup> Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder[^26].
 
-###### § 5a[^26] Offenlegung von Interessenbindungen
+###### § 5a[^27] Offenlegung von Interessenbindungen
 
-Für die Offenlegung von Interessenbindungen gilt § 3 a des Gerichtsverfassungsgesetzes[^27].
+Für die Offenlegung von Interessenbindungen gilt § 3 a des Gerichtsverfassungsgesetzes[^28].
 
-###### § 5b[^28] Unvereinbarkeit
+###### § 5b[^29] Unvereinbarkeit
 
 <sup>1</sup> Das Amt eines vollamtlichen Mitglieds des Sozialversicherungsgerichts ist mit einer anderen hauptberuflichen Tätigkeit sowie der berufsmässigen Vertretung dritter Personen vor den Gerichten oder den Verwaltungsbehörden unvereinbar.
 
@@ -83,9 +83,9 @@ Für die Offenlegung von Interessenbindungen gilt § 3 a des Gerichtsverfassungs
 
 <sup>3</sup> Für die Zugehörigkeit zur Verwaltung oder Geschäftsführung einer Handelsgesellschaft oder einer Genossenschaft zu wirtschaftlichen Zwecken ist für die vollamtlichen und teilamtlichen Mitglieder die Bewilligung des Kantonsrates erforderlich.
 
-<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^29][^30].
+<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^30][^31].
 
-###### § 5c[^24] Behandlung von Ausstandsbegehren
+###### § 5c[^25] Behandlung von Ausstandsbegehren
 
 <sup>1</sup> Über Ausstandsbegehren entscheidet das Plenum, wenn sie gerichtet sind:
 
@@ -158,7 +158,7 @@ Für die Offenlegung von Interessenbindungen gilt § 3 a des Gerichtsverfassungs
 
 ###### § 12[^2] Ergänzende Bestimmungen
 
-Ergänzend finden die Bestimmungen folgender Abschnitte und Teile des Gerichtsverfassungsgesetzes[^27] sinngemäss Anwendung:
+Ergänzend finden die Bestimmungen folgender Abschnitte und Teile des Gerichtsverfassungsgesetzes[^28] sinngemäss Anwendung:
 
 - a. Ausstand der Justizbeamten,
 - b. Auswärtige Amtshandlungen und Rechtshilfe,
@@ -197,7 +197,7 @@ Die Parteien können sich vertreten oder verbeiständen lassen.
 
 <sup>1</sup> Einer Partei wird auf Gesuch eine unentgeltliche Rechtsvertretung bestellt, wenn sie nicht in der Lage ist, den Prozess selber zu führen, ihr die nötigen Mittel fehlen und der Prozess nicht als aussichtslos erscheint.
 
-<sup>2</sup> Juristischen Personen wird die unentgeltliche Rechtsvertretung nicht gewährt.[^24]
+<sup>2</sup> Juristischen Personen wird die unentgeltliche Rechtsvertretung nicht gewährt.[^25]
 
 ###### § 17[^2] Aufschiebende Wirkung und vorsorgliche Massnahmen
 
@@ -213,7 +213,7 @@ Die Parteien können sich vertreten oder verbeiständen lassen.
 
 <sup>3</sup> Genügt die Eingabe den Anforderungen nicht, setzt das Gericht eine angemessene Frist zur Verbesserung an, mit der Androhung, dass sonst auf die Beschwerde oder die Klage nicht eingetreten werde.
 
-###### § 18a[^24] Beschwerde- und Klagegründe
+###### § 18a[^25] Beschwerde- und Klagegründe
 
 <sup>1</sup> Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Anordnung geltend gemacht werden.
 
@@ -245,7 +245,7 @@ Das juristische Sekretariat erteilt Rechtsauskünfte.
 
 <sup>1</sup> Die Parteien haben Anspruch auf Einsicht in die Akten. Die Wahrung wichtiger öffentlicher und schutzwürdiger privater Interessen durch das Gericht bleibt vorbehalten.
 
-<sup>2</sup> Die Information über Gerichtsverfahren und die Akteneinsicht am Gericht durch Dritte richtet sich nach der Verordnung.[^24]
+<sup>2</sup> Die Information über Gerichtsverfahren und die Akteneinsicht am Gericht durch Dritte richtet sich nach der Verordnung.[^25]
 
 ###### § 23[^2] Beweisverfahren
 
@@ -271,7 +271,7 @@ Die Verhandlungen des Gerichts sind öffentlich. Das Gericht kann die Öffentlic
 
 <sup>1</sup> Das Gericht kann die Angelegenheit zu neuer Entscheidung an die Vorinstanz zurückweisen, besonders wenn mit dem angefochtenen Entscheid nicht auf die Sache eingetreten oder der Sachverhalt ungenügend festgestellt wurde.
 
-<sup>2</sup> Im Verwaltungsverfahren sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel zulässig. Dem neuen Entscheid wird die rechtliche Beurteilung zugrunde gelegt, mit der die Rückweisung begründet wurde.[^24]
+<sup>2</sup> Im Verwaltungsverfahren sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel zulässig. Dem neuen Entscheid wird die rechtliche Beurteilung zugrunde gelegt, mit der die Rückweisung begründet wurde.[^25]
 
 ###### § 27 Inhalt und Mitteilung der Entscheide
 
@@ -281,7 +281,7 @@ Die Verhandlungen des Gerichts sind öffentlich. Das Gericht kann die Öffentlic
 
 ###### § 28[^2] Ergänzende Bestimmungen
 
-Ergänzend finden die Bestimmungen folgender Teile und Abschnitte der Zivilprozessordnung[^31] sinngemäss Anwendung:
+Ergänzend finden die Bestimmungen folgender Teile und Abschnitte der Zivilprozessordnung[^32] sinngemäss Anwendung:
 
 - a. Allgemeine Bestimmungen,
 - b. Rechtshängigkeit der Klage,
@@ -298,13 +298,13 @@ Gegen rechtskräftige Entscheide des Gerichts kann von den am Verfahren Beteilig
 
 - a. wenn sie neue erhebliche Tatsachen erfahren oder Beweismittel auffinden, die sie im früheren Verfahren nicht beibringen konnten,
 - b. wegen Einwirkung durch Verbrechen oder Vergehen,
-- c. wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^32] und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist.
+- c. wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^33] und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist.
 
 ###### § 30 Frist
 
 <sup>1</sup> Das Revisionsgesuch ist innert 90 Tagen, von der Entdeckung des Revisionsgrundes an gerechnet, beim Gericht schriftlich einzureichen.
 
-<sup>2</sup> Nach Ablauf von zehn Jahren seit der Mitteilung des Entscheids ist ein Revisionsgesuch nur noch aus den in § 29 lit. b und c genannten Gründen zulässig.[^24]
+<sup>2</sup> Nach Ablauf von zehn Jahren seit der Mitteilung des Entscheids ist ein Revisionsgesuch nur noch aus den in § 29 lit. b und c genannten Gründen zulässig.[^25]
 
 ###### § 31[^2] Gesuch
 
@@ -314,7 +314,7 @@ Gegen rechtskräftige Entscheide des Gerichts kann von den am Verfahren Beteilig
 
 ###### § 32 Ergänzende Bestimmungen
 
-Das Revisionsverfahren richtet sich im übrigen sinngemäss nach der Zivilprozessordnung[^31].
+Das Revisionsverfahren richtet sich im übrigen sinngemäss nach der Zivilprozessordnung[^32].
 
 # E. Kosten und Entschädigungen
 
@@ -336,7 +336,7 @@ Das Revisionsverfahren richtet sich im übrigen sinngemäss nach der Zivilprozes
 
 ###### § 35[^2] Allgemeines – 1. Zuständigkeit
 
-Das Schiedsgericht beurteilt als einzige kantonale Instanz Streitigkeiten nach Art. 89 KVG[^7], Art. 57 UVG[^8], Art. 26 Abs. 4 IVG[^5] und Art. 27 MVG.[^9]
+Das Schiedsgericht beurteilt als einzige kantonale Instanz Streitigkeiten nach Art. 89 KVG[^8], Art. 57 UVG[^9], Art. 26 Abs. 4 IVG[^6] und Art. 27 MVG.[^10]
 
 ###### § 36[^2] 2. Stellung und Aufsicht
 
@@ -407,7 +407,7 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> Die Sühnverhandlung ist nicht öffentlich.
 
-###### § 46[^24] 2. Vertretung
+###### § 46[^25] 2. Vertretung
 
 <sup>1</sup> Natürliche Personen erscheinen zur Sühnverhandlung persönlich. Juristische Personen, Verwaltungsstellen und Behörden entsenden eine Person, die zu Vergleichsabschlüssen ermächtigt ist.
 
@@ -415,7 +415,7 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> In besonderen Fällen kann das leitende Mitglied die Stellvertretung gestatten. Wird sie einer Partei zugestanden, darf sich auch die andere vertreten lassen.
 
-###### § 47[^24] 3. Abschluss
+###### § 47[^25] 3. Abschluss
 
 <sup>1</sup> Besteht Aussicht, dass sich die Parteien nach der Sühnverhandlung aussergerichtlich einigen werden, kann das leitende Mitglied im Einvernehmen mit den Parteien das Verfahren sistieren.
 
@@ -423,13 +423,13 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> Wird der Prozess im Sühnverfahren durch Vergleich erledigt, werden keine Entschädigungen zugesprochen. Abweichende Vereinbarungen der Parteien bleiben vorbehalten.
 
-###### § 48[^24] Instruktionsverfahren – 1. Schriftenwechsel; Beweisverfahren
+###### § 48[^25] Instruktionsverfahren – 1. Schriftenwechsel; Beweisverfahren
 
 <sup>1</sup> Findet keine Sühnverhandlung statt oder kann der Rechtsstreit im Sühnverfahren nicht erledigt werden, wird der klägerischen Partei Gelegenheit gegeben, die Klagebegründung zu ergänzen und weitere Beweismittel einzureichen.
 
 <sup>2</sup> Im Übrigen richten sich der Schriftenwechsel und die Durchführung eines Beweisverfahrens nach den Bestimmungen, wie sie vor dem Sozialversicherungsgericht gelten.
 
-###### § 49[^24] 2. Bezeichnung der weiteren Mitglieder
+###### § 49[^25] 2. Bezeichnung der weiteren Mitglieder
 
 <sup>1</sup> Sofern das Schiedsgericht nicht bereits für das Sühnverfahren entsprechend ergänzt worden ist, erhält jede Partei Gelegenheit, aus der ihre Seite betreffenden Gruppe der Versicherungsträger oder Leistungserbringer und dort aus der den Fall betreffenden Untergruppe eine Schiedsrichterin oder einen Schiedsrichter vorzuschlagen. Sie kann sich zum Vorschlag der Gegenpartei äussern.
 
@@ -437,21 +437,21 @@ Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, 
 
 <sup>3</sup> Stehen aus der betreffenden Untergruppe keine Schiedsrichterin und kein Schiedsrichter zur Verfügung, kann eine Schiedsrichterin oder ein Schiedsrichter einer andern Untergruppe der betreffenden Gruppe vorgeschlagen und bezeichnet werden.
 
-###### § 50[^24] Hauptverfahren
+###### § 50[^25] Hauptverfahren
 
 Das Schiedsgericht kann die Ergänzung des Instruktionsverfahrens anordnen, selbst weitere Schriftenwechsel oder, wenn es die Umstände rechtfertigen, eine mündliche Verhandlung durchführen sowie zusätzliche Beweise erheben.
 
-###### § 51[^24] Rechtsmittel
+###### § 51[^25] Rechtsmittel
 
 Gegen den Entscheid des Schiedsgerichts sind die Beschwerde an das Eidgenössische Versicherungsgericht und das Begehren um Revision zulässig.
 
-###### § 52[^24] Kosten und Entschädigungen
+###### § 52[^25] Kosten und Entschädigungen
 
-Die Bestimmungen des Abschnitts der Zivilprozessordnung[^31] über die Prozesskosten finden sinngemäss Anwendung.
+Die Bestimmungen des Abschnitts der Zivilprozessordnung[^32] über die Prozesskosten finden sinngemäss Anwendung.
 
 # G. Änderung bisherigen Rechts
 
-###### § 53[^24]
+###### § 53[^25]
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
@@ -459,31 +459,31 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 
 # EG KVG
 
-vom 13. Juni 1999: . . .[^33]
+vom 13. Juni 1999: . . .[^34]
 
 - b. Das
 
 # Gesetz über Kinderzulagen für Arbeitnehmer
 
-vom 8. Juni 1958: . . .[^33]
+vom 8. Juni 1958: . . .[^34]
 
 - c. Das
 
 # Landwirtschaftsgesetz
 
-vom 2. September 1979: . . .[^33]
+vom 2. September 1979: . . .[^34]
 
 - d. Das
 
 # Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 7. Februar 1971: . . .[^33]
+vom 7. Februar 1971: . . .[^34]
 
 - e. Das
 
 # Gesetz über den Rechtsschutz in Verwaltungssachen
 
-vom 24. Mai 1959: . . .[^33]
+vom 24. Mai 1959: . . .[^34]
 
 # Übergangsbestimmung zum G vom 30. August 2004
 
@@ -502,33 +502,35 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^1]: OS 52, 420.
 [^2]: Fassung gemäss G vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
 [^3]: SR 830.1.
-[^4]: SR 831.10.
-[^5]: SR 831.20.
-[^6]: SR 831.30.
-[^7]: SR 832.10.
-[^8]: SR 832.20.
-[^9]: SR 833.1.
-[^10]: SR 834.1.
-[^11]: SR 836.1.
-[^12]: SR 837.0.
-[^13]: SR 831.40.
-[^14]: SR 210.
-[^15]: SR 831.42.
-[^16]: SR 961.01.
-[^17]: SR 312.5.
-[^18]: LS 831.3.
-[^19]: LS 910.1.
-[^20]: LS 836.1.
-[^21]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^22]: LS 832.01.
-[^23]: Fassung gemäss G vom 19. Juni 2000 (OS 56, 288). In Kraft seit 1. Oktober 2000 (OS 56, 290).
-[^24]: Eingefügt durch G vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
-[^25]: LS 212.83.
-[^26]: Eingefügt durch G über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
-[^27]: LS 211.1.
-[^28]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^29]: LS 161.
-[^30]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^31]: LS 271.
-[^32]: SR 0.101.
-[^33]: Text siehe OS 59, 398.
+[^4]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
+[^5]: SR 831.10.
+[^6]: SR 831.20.
+[^7]: SR 831.30.
+[^8]: SR 832.10.
+[^9]: SR 832.20.
+[^10]: SR 833.1.
+[^11]: SR 834.1.
+[^12]: SR 836.1.
+[^13]: SR 837.0.
+[^14]: SR 836.2.
+[^15]: SR 831.40.
+[^16]: SR 210.
+[^17]: SR 831.42.
+[^18]: SR 961.01.
+[^19]: SR 312.5.
+[^20]: LS 831.3.
+[^21]: LS 910.1; heute: Landwirtschaftsgesetz.
+[^22]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^23]: LS 832.01.
+[^24]: Fassung gemäss G vom 19. Juni 2000 (OS 56, 288). In Kraft seit 1. Oktober 2000 (OS 56, 290).
+[^25]: Eingefügt durch G vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
+[^26]: LS 212.83.
+[^27]: Eingefügt durch G über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
+[^28]: LS 211.1.
+[^29]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+[^30]: LS 161.
+[^31]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^32]: LS 271.
+[^33]: SR 0.101.
+[^34]: Text siehe OS 59, 398.
+[^35]: LS 836.1.
