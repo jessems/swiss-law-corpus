@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.112"
 title: "Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/66854/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/66856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13000"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ vom 21. Mai 19911
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf die Verordnung über die eidgenössischen Jagdbanngebiete
-vom 19. August 19812 und Artikel 2, 16 und 29 der kantonalen Jagdverordnung vom 25. Januar 19913,
+vom 19. August 19812 und Artikel 2, 16 und 29 der kantonalen
+Jagdverordnung vom 25. Januar 19913,
 beschliesst:
 Art. 1
 
@@ -55,10 +56,12 @@ Stotziberggrat bis Wissberg (P. 2627.2). Von da in westlicher Richtung
 Chalberdössli und hinunter zum Tätschbach (rote Markierung). Den Bach
 abwärts bis oberhalb Wasserfassung (rote Markierung) und von hier zur
 Dagenstalhütte. Dann dem markierten Wanderweg nach abwärts bis zum
-Kiessammelbecken am Chüelauibach, dem Spazierweg nach Wegscheid-Rütelihöhe-Holzgass-Tellenstein-Matter, Berg-Winkelstein-Waldrand Schwändi, weiter den roten Markierungen bis zum Stall Vorderist
-Rüti, Vorderhorbis, dem Waldrand entlang bis hinter das Restaurant
-Ende der Welt, im linken Winkel den roten Markierungen folgend bis zum
-Bärenbach.
+Kiessammelbecken am Chüelauibach, dem Spazierweg nach
+Wegscheid-Rütelihöhe-Holzgass-Tellenstein-Matter,
+Berg-WinkelsteinWaldrand Schwändi, weiter den roten Markierungen bis zum Stall
+Vorderist Rüti, Vorderhorbis, dem Waldrand entlang bis hinter das
+Restaurant Ende der Welt, im linken Winkel den roten Markierungen
+folgend bis zum Bärenbach.
 
 AB über die Jagdbann-, Wildschutz- und Sondergebiete
 
@@ -98,13 +101,15 @@ bis Mändli (P. 2063), von da dem Grat entlang nach der Chringen
 bis zum Jänzimattsträssli, diesem und der Panoramastrasse entlang bis
 zur Einmündung des Brosmattsträssli.
 d. Sachsler Dorfbach7
-In 1000 m ü.M. vom Sachsler Dorfbach ausgehend der Wolflisbergstrasse folgend über Unterholz, entlang der neuen Müllerenschwandstrasse bis zum Selibach, dem Selibach nach bis zu dessen Ausgang,
-von da auf den Grat und allem Grat entlang bis Büeldössli, Stockalp
-(P. 2028.8), Stuckli (P. 1800), in Burgletsflue dem Waldrand entlang bis
-zur Erschliessungsstrasse, dieser folgend bis zur Riederbergstrasse und
-darauf zum Sachsler Dorfbach, von da dem Bach entlang bis zur
-Wolflisbergstrasse, dieser entlang bis zum Ausgangspunkt Sachsler
-Dorfbach.
+In 1000 m ü.M. vom Sachsler Dorfbach ausgehend der
+Wolflisbergstrasse folgend über Unterholz, entlang der neuen
+Müllerenschwandstrasse bis zum Selibach, dem Selibach nach bis zu
+dessen Ausgang, von da auf den Grat und allem Grat entlang bis
+Büeldössli, Stockalp (P. 2028.8), Stuckli (P. 1800), in Burgletsflue dem
+Waldrand entlang bis zur Erschliessungsstrasse, dieser folgend bis zur
+Riederbergstrasse und darauf zum Sachsler Dorfbach, von da dem Bach
+entlang bis zur Wolflisbergstrasse, dieser entlang bis zum
+Ausgangspunkt Sachsler Dorfbach.
 e. Ranft
 Vom Hotel Paxmontana in gerader östlicher Linie der Starkstromleitung
 EWO folgend über die Grosse Melchaa bis in die Strasse KernsSt. Niklausen-Melchtal, dieser Strasse in südlicher Richtung entlang bis
@@ -128,19 +133,30 @@ Art. 3
 
 Anwendbare Vorschriften
 
-Die Vorschriften der Verordnung über die eidgenössischen Jagdbanngebiete8, über das Jagdverbot, das Tragen von Schusswaffen, die Wildhut
-und die Hegeabschüsse sind auf die kantonalen Wildschutzgebiete
+Die
+Vorschriften
+der
+Verordnung
+über
+die
+eidgenössischen
+Jagdbanngebiete8, über das Jagdverbot, das Tragen von Schusswaffen, die
+Wildhut und die Hegeabschüsse sind auf die kantonalen Wildschutzgebiete
 sachgemäss anwendbar.
-Art. 49
+Art. 4
 
 Sondergebiete
 
 Als Sondergebiete mit besonderen Abschussbestimmungen, welche in den
 jährlichen Ausführungsbestimmungen über die Jagdausübung festgelegt
 werden, gelten:
-a. Sarneraatal:
+a. Sarneraatal:9
 Vom Lopper der Kantonsgrenze entlang Richtung Rengg bis Pilatus
-Kulm. Von dort der Kantonsgrenze in westlicher Richtung folgend bis zur
+Kulm. Der Zahnradbahnlinie abwärts bis Ämsigen, dem höheren Weg zur
+Schluecht folgend, nach der Vorderen Unteren Chretzenalp, weiter der
+Strasse entlang nach Lütholdsmatt und bis Schybachbrücke; weiter in
+nördlicher Richtung aufwärts nach Feldalp bis zur Kantonsgrenze
+(P. 1701); in westlicher Richtung der Kantonsgrenze folgend bis zur
 Panoramastrasse, dieser weiter bis zur Einmündung Brosmattsträssli,
 entlang dem Brosmattsträssli über Fluonalp zur Rüebenhütte, dann in
 südlicher Richtung zu den Hochspannungsmasten (Dundelegg). Der
@@ -152,7 +168,10 @@ der Strasse folgend über Wägis, Altersboden, Flüeli, Sachseln, Edisried
 zur Kantonsstrasse. In Giswil Abzweigung Mörlistrasse, über gedeckte
 Brücke über Laui nach Grossteil, Forst Wilen, Strasse über Husen nach
 Stalden, der Kantonsstrasse folgend nach Ramersberg, über Tumli zur
-Zimmertalstrasse, Schwandiriedstrasse, Schwarzenberg- und Guberstrasse nach Schoried, über Chlewigen zur Schlierenbrücke der
+Zimmertalstrasse,
+Schwandiriedstrasse,
+Schwarzenbergund
+Guberstrasse nach Schoried, über Chlewigen zur Schlierenbrücke der
 Kantonsstrasse, dieser folgend nach Alpnachstad, dem See entlang zum
 Lopper.
 b. ...10
@@ -180,8 +199,8 @@ LB XXI, 211 / ABl 1991, 582; geändert durch Nachtrag vom 25. Juni 1991, in Kraf
 Nachtrag vom 27. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 716), Nachtrag vom
 3. Juni 2003, in Kraft seit 1. Juli 2003 (ABl 2003, 693), Nachtrag vom 25. Mai 2004, in
 Kraft seit 1. Juli 2004 (ABl 2004, 732), Nachtrag vom 31. Mai 2005, in Kraft seit 1. Juli
-2005 (ABl 2005, 751), und Nachtrag vom 29. Mai 2007, in Kraft seit 1. Juli 2007
-(ABl 2007, 953)
+2005 (ABl 2005, 751), Nachtrag vom 29. Mai 2007, in Kraft seit 1. Juli 2007 (ABl 2007,
+953), und Nachtrag vom 2. Juni 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 954)
 SR 922.31
 GDB 651.11
 SR 922.31
@@ -189,5 +208,5 @@ Fassung gemäss Nachtrag vom 25. Juni 1991
 Fassung gemäss Nachtrag vom 27. Mai 2002
 Fassung gemäss Nachtrag vom 27. Mai 2002
 SR 922.31
-Fassung gemäss Nachtrag vom 29. Mai 2007
+Fassung gemäss Nachtrag vom 2. Juni 2009
 Aufgehoben durch Nachtrag vom 29. Mai 2007
