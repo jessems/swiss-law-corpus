@@ -1,235 +1,140 @@
 ---
 jurisdiction: "FR"
 number: "911.10.16"
-title: "Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten des Landwirtschaftlichen Instituts des Kantons Freiburg in Grangeneuve"
+title: "Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten im Bereich Bildungsleistungen des Landwirtschaftlichen Instituts des Kantons Freiburg"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/20949/fr"
+version: "2009-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.16/versions/5676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4792"
-format: "pdf"
+format: "lexwork"
 ---
 
 911.10.16
-Ordonnance
-du 5 juillet 2005
 
-fixant les écolages, les taxes et autres frais de l’Institut
-agricole de l’Etat de Fribourg, à Grangeneuve (OEIAG)
+Ordonnance fixant les écolages, les taxes et autres frais en matière de prestations de formation de l'Institut agricole de l'Etat de Fribourg
 
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 3 al. 4 de la loi du 19 février 1992 sur l’Institut agricole de
-Grangeneuve (LIAG) ;
-Considérant :
-Eu égard aux modifications qui sont survenues dans les diverses
-formations, les montants des écolages, des taxes et autres frais à facturer
-aux personnes en formation auprès des centres de formation de l’Institut
-agricole de l’Etat de Fribourg doivent être adaptés.
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
+(OEIAG)
 
-Arrête :
-Art. 1
-Sous réserve de dispositions contraires du droit fédéral ou de la législation
-spéciale, les écolages, les taxes et autres frais perçus par l’Institut agricole
-de l’Etat de Fribourg, à Grangeneuve (ci-après : l’Institut), auprès des
-personnes en formation sont fixés comme il suit :
-I. Centre de formation professionnelle agricole et forestière
-1. Apprentissages agricole et forestier
-a) taxe annuelle d’inscription
-b) enregistrement du contrat d’apprentissage
+du 09.02.2009 (version entrée en vigueur le 01.07.2009)
 
-Fr.
+Le Conseil d'Etat du canton de Fribourg
 
-50.–
-50.–
+Vu l'article 4 al. 2 let. b de la loi du 23 juin 2006 sur l'Institut agricole de l'Etat de Fribourg (LIAG);
 
-1
+Considérant:
 
-Institut agricole de l'Etat, écolages, taxes et autres frais – O
+Eu égard aux modifications survenues dans les diverses formations, les montants des écolages, taxes et autres frais à facturer aux personnes en formation auprès de l'Institut agricole de l'Etat de Fribourg doivent être adaptés.
 
-911.10.16
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-2. Ecoles professionnelles agricole et forestière
-a) taxe annuelle d’inscription
-b) frais et matériel
+Arrête:
 
-50.–
-coûts effectifs
+###### Art. 1
 
-3. Ecole d’agriculture
-a) taxe annuelle d’inscription
-50.–
-b) taxe annuelle d’inscription à un cours pratique
-à option
-50.–
-c) taxe annuelle d’utilisation des laboratoires et
-ateliers
-100.–
-d) frais et matériel
-coûts effectifs
-4. Cours préparatoires au brevet et au diplôme d’agriculteur et agricultrice
-a) taxe annuelle d’inscription
-50.–
-b) écolage, par demi-journée et module
-15.–
-c) frais et matériel
-coûts effectifs
-5. Cours préparatoire au brevet d’agro-commerçant et agrocommerçante
-a) taxe d’inscription
-(y compris émolument de la 1re année)
-150.–
-b) taxe annuelle d’inscription
-(émolument administratif 2e année)
-50.–
-c) écolage annuel
-4500.–
-d) frais et matériel
-coûts effectifs
-II. Centre de formation laitière et agro-alimentaire
-1. Ecole professionnelle de technologues en industrie laitière
-et en denrées alimentaires
-a) taxe annuelle d’inscription
+<sup>1</sup> Sous réserve de dispositions contraires du droit fédéral ou de la législation spéciale, les écolages, taxes et autres frais perçus par l'Institut agricole de l'Etat de Fribourg (ci-après: l'Institut) auprès des personnes en formation sont fixés comme il suit:
 
-50.–
+- I. Centre de formation des métiers de la terre et de la nature
+- I.1. Office d'apprentissage des agriculteurs et agricultrices:
+  -  enregistrement du contrat d'apprentissage: Fr. 50
+- I.2. Ecoles professionnelles agricole, horticole et forestière:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  frais et matériel: coûts effectifs
+- I.3. Ecole d'agriculture:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  taxe annuelle d'utilisation des ateliers, par atelier: Fr. 35
+  -  frais et matériel: coûts effectifs
+- I.4. Cours préparatoire au brevet et au diplôme d'agriculteur et agricultrice:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  écolage, par demi-journée et module: Fr. 20
+  -  frais et matériel: coûts effectifs
+  -  taxes d'examen selon décision et facturation de l'USP pour les Alémaniques et d'Agora pour les Francophones.
+- I.5. Ecole supérieure d'agrocommerce et d'agrotechnique:
+  -  taxe d'examen d'entrée, par session: Fr. 50
+  -  taxe annuelle d'inscription: Fr. 60
+  -  écolage annuel: Fr. 2500
+  -  taxe d'examen final, par session: Fr. 100
+  -  frais et matériel: coûts effectifs
+- II. Centre de formation laitière et agroalimentaire
+- II.1. Ecole professionnelle pour technologues en industrie laitière et pour technologues en denrées alimentaires:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  taxe annuelle d'utilisation des laboratoires et ateliers (analyses de base): Fr. 50
+  -  taxe annuelle d'utilisation des laboratoires et ateliers (approfondissement): Fr. 50
+  -  frais et matériel: coûts effectifs
+- II.2. Cours préparatoire au brevet et au diplôme fédéral de technologue en industrie laitière:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  taxe par module: Fr. 120
+  -  cours pour formateur ou formatrice en entreprise, selon facture: coûts effectifs
+  -  frais et matériel: coûts effectifs
+- II.3. Ecole supérieure technique agroalimentaire:
+  -  taxe d'examen d'entrée, par session: Fr. 50
+  -  taxe annuelle d'inscription: Fr. 60
+  -  écolage annuel: Fr. 2500
+  -  taxe d'examen final, par session: Fr. 100
+  -  frais et matériel: coûts effectifs
+- III. Centre de formation en économie familiale et intendance
+- III.1 Ecole professionnelle de gestionnaire en intendance – Apprentissage dual en entreprise:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  frais et matériel: coûts effectifs
+- III.2 Formation modulaire pour gestionnaire en intendance:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  frais d'admission (examen, entretien, plan de formation): Fr. 50
+  -  écolage pour un module à 20 périodes: Fr. 60
+  -  écolage pour un module à 30 périodes: Fr. 100
+  -  écolage pour un module à 40 périodes: Fr. 120
+  -  écolage pour un module à 50 périodes: Fr. 140
+  -  écolage unique pour les modules de culture générale: Fr. 620
+  -  taxe relative au bilan de compétence: Fr. 500
+  -  frais et matériel: coûts effectifs
+- III.3 Ecole professionnelle d'aide familiale:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  écolage annuel: Fr. 260
+  -  frais et matériel: coûts effectifs
+- III.4. Cours préparatoire modulaire pour le brevet de paysanne:
+  -  taxe annuelle d'inscription: Fr. 60
+  -  écolage, par demi-journée et module: Fr. 20
+  -  frais et matériel: coûts effectifs
 
-2
+###### Art. 2
 
-Institut agricole de l'Etat, écolages, taxes et autres frais – O
+<sup>1</sup> Par frais et matériel, au sens de la présente ordonnance, on entend notamment les coûts liés:
 
-911.10.16
+- a) à la fourniture de matériel et de moyens d'enseignement;
+- b) aux déplacements et excursions des classes et des parties de celles-ci;
+- c) aux assurances contractées en faveur des personnes en formation;
+- d) aux cours et examens dans les ateliers.
 
-b) taxe annuelle d’utilisation des laboratoires et
-ateliers
-(analyses de base)
-50.–
-c) taxe annuelle d’utilisation des laboratoires et
-ateliers
-(approfondissement)
-50.–
-d) frais et matériel
-coûts effectifs
-2. Ecole d’industrie laitière
-a) taxe annuelle d’inscription
-b) écolage 22 modules
-c) cours maîtres d’apprentissage
-d) frais et matériel
+###### Art. 3
 
-50.–
-2200.–
-coûts effectifs
-coûts effectifs
+<sup>1</sup> L'écolage est dû dès que les cours ont commencé.
 
-3. Ecole de chefs d’exploitation laitière
-a) taxe annuelle d’inscription
-b) écolage 13 modules
-c) frais et matériel
+<sup>2</sup> Les élèves qui quittent l'école en cours de période (année scolaire et semestre des formations de type école supérieure) ne peuvent prétendre un remboursement de l'écolage.
 
-50.–
-1300.–
-coûts effectifs
+###### Art. 4
 
-4. Ecole technique agro-alimentaire
-a) taxe d’examen d’entrée, par session
-50.–
-b) taxe annuelle d’inscription
-50.–
-c) écolage annuel
-2000.–
-d) taxe annuelle d’utilisation des laboratoires et
-ateliers
-100.–
-e) taxe d’examen final, par session
-100.–
-f) frais et matériel
-coûts effectifs
-III. Centre de formation en économie familiale
-1. Ecole professionnelle de gestionnaires en économie familiale
-a) taxe annuelle d’inscription
-50.–
-b) frais et matériel
-coûts effectifs
-3
+<sup>1</sup> Lorsque des circonstances exceptionnelles le justifient, l'Institut peut réduire le montant des taxes et écolages.
 
-Institut agricole de l'Etat, écolages, taxes et autres frais – O
+###### Art. 5
 
-911.10.16
+<sup>1</sup> Les décisions prises en application de la présente ordonnance sont sujettes aux voies de droit selon les articles 29 et suivants LIAG.
 
-2. Ecole et stage, tronc commun pour gestionnaires en économie
-familiale, aides familiales et assistants ou assistantes en soins
-en santé communautaire
-a) taxe annuelle d’inscription
-50.–
-b) écolage annuel
-260.–
-c) frais et matériel
-coûts effectifs
-3. Formation modulaire pour gestionnaires en économie familiale
-a) taxe annuelle d’inscription
-50.–
-b) frais d’admission (examen, entretien,
-plan de formation)
-50.–
-c) écolage pour un module à 20 périodes
-60.–
-d) écolage pour un module à 30 périodes
-80.–
-e) écolage pour un module à 40 périodes
-100.–
-f) écolage pour un module à 50 périodes
-130.–
-g) écolage unique pour les modules de culture générale
-620.–
-h) taxe relative au bilan de compétences
-500.–
-i) frais et matériel
-coûts effectifs
-4. Ecole professionnelle d’aides familiales
-a) taxe annuelle d’inscription
-b) écolage annuel
-c) frais et matériel
+###### Art. 6
 
-50.–
-260.–
-coûts effectifs
+<sup>1</sup> L'ordonnance du 5 juillet 2005 fixant les écolages, les taxes et autres frais de l'Institut agricole de l'Etat de Fribourg, à Grangeneuve (OEIAG) (RSF 911.10.16), est abrogée.
 
-5. Cours préparatoires pour le brevet de paysanne
-a) taxe annuelle d’inscription
-b) écolage, par demi-journée et module
-c) frais et matériel
+###### Art. 7
 
-50.–
-15.–
-coûts effectifs
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2009.
 
-Art. 2
-Par frais et matériel, au sens de la présente ordonnance, on entend
-notamment les coûts liés :
-a) à l’utilisation des ateliers et des laboratoires ;
-4
+2009_010
 
-Institut agricole de l'Etat, écolages, taxes et autres frais – O
+# Tableau des modifications – Par date d'adoption
 
-911.10.16
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 09.02.2009 | Acte | acte de base | 01.07.2009 | 2009_010 |
 
-b) à la fourniture de matériel et de moyens d’enseignement ;
-c) aux déplacements et excursions des classes et des parties de celles-ci ;
-d) aux assurances contractées en faveur des personnes en formation.
-Art. 3
-1 L’écolage est dû dès que les cours y relatifs ont commencé.
-2 Les élèves qui quittent l’école en cours de période ne peuvent prétendre
-un remboursement partiel de l’écolage.
-Art. 4
-Lorsque des circonstances exceptionnelles le justifient, l’Institut peut
-réduire le montant des taxes et écolages.
-Art. 5
-Les décisions prises en application de la présente ordonnance sont sujettes
-à recours conformément à l’article 29 LIAG.
-Art. 6
-L’ordonnance du 2 juillet 2002 fixant les écolages, les taxes et autres frais
-de l’Institut agricole de l’Etat de Fribourg, à Grangeneuve (OEIAG ; RSF
-911.10.16), est abrogée.
-Art. 7
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er juillet
-2005.
+# Tableau des modifications – Par article
 
-5
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 09.02.2009 | 01.07.2009 | 2009_010 |
