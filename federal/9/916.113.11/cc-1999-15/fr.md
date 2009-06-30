@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordonnance du 7 décembre 1998 concernant la mise en valeur ainsi que l'importation et l'exportation de pommes de terre (Ordonnance sur les pommes de terre)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20070101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant la mise en valeur ainsi que l’importation
 et l’exportation de pommes de terre
 (Ordonnance sur les pommes de terre)
-du 7 décembre 1998 (Etat le 2 août 2006)
+du 7 décembre 1998 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2 et 4, 24, al. 1, 177, al. 1, et 180, al. 3, de la loi du 29 avril 1998
@@ -56,14 +56,13 @@ destinées à la transformation.
 pommes de terre destinées à la transformation non triées que l’on entend affourager
 à l’état frais et qui sont à cette fin marquées à l’aide d’un colorant alimentaire autorisé.
 RO 1999 77
+1
 RS 910.1
+2
 RS 916.151
+3
 Désignation dans la loi du 9 oct. 1986 sur le tarif des douanes (RS 632.10) sous la
 dénomination «pommes de terre de semence» (RO 2001 328).
-
-1
-2
-3
 
 1
 
@@ -89,232 +88,9 @@ figurant sur l’E-Mail font foi.
 
 rant un délai supplémentaire de trois jours ouvrables pour la rectifier.
 
-Chapitre 2
-Section 1
-
-Mesures de mise en valeur
-Principes
-
-Art. 4
-
-Contributions fédérales
-
-La Confédération peut allouer des contributions pour:
-a.
-
-la mise en valeur des pommes de terre;
-
-b.
-
-l’exportation de plants de pommes de terre et de produits à base de pommes
-de terre.
-
-Art. 5
-
-Mandats de mise en valeur
-
-1 L’Office
-
-fédéral de l’agriculture (office) charge des organisations mandatées
-d’exécuter les mesures de mise en valeur des pommes de terre.
-
-2 Le mandat de mise en valeur est attribué par contrat écrit pour une période maxi-
-
-male de quatre ans et peut être renouvelé. Il n’existe aucun droit à la conclusion d’un
-mandat de mise en valeur.
-Art. 6
-
-Frais d’administration
-
-Pour régler les frais occasionnés par l’exécution du mandat de mise en valeur non
-couverts par les cotisations des membres, l’organisation mandatée peut prélever des
-taxes équitables. Celles-ci doivent être approuvées par le Département fédéral de
-l’économie (département).
-
-2
-
-916.113.11
-
-Pommes de terre
-
-Section 2
-
-Mise en valeur des pommes de terre (autres que les plants)
-
-Art. 74
-
-Contributions
-
-La Confédération verse un montant forfaitaire annuel pour la mise en valeur des
-pommes de terre (autres que les plants).
-Art. 8
-
-Mesures de mise en valeur
-
-1 La Confédération soutient les mesures de mise en valeur suivantes:
-
-a.
-
-affouragement à l’état frais de pommes de terre déclassées;
-
-b.
-
-stockage de pommes de terre de table;
-
-c.
-
-transformation en denrées fourragères, par déshydratation, de pommes de
-terre non triées, de pommes de terre de table et de pommes de terre destinées
-à la transformation.
-
-2 Elle soutient en premier lieu l’affouragement à l’état frais et, en deuxième lieu, le
-
-stockage.
-3 Les contributions pour l’affouragement à l’état frais peuvent se monter à 15 francs
-
-au plus par 100 kg de pommes de terre déclassées et celles pour le stockage à
-55 francs par 100 kg de pommes de terre de table.
-4 L’organisation mandatée alloue les contributions par voie de décision.
-
-Art. 9
-
-Contributions pour l’affouragement de pommes de terre à l’état frais
-
-1 Ont droit aux contributions pour l’affouragement à l’état frais de pommes de terre
-
-déclassées:
-a.
-
-les producteurs qui affouragent dans leur exploitation les pommes de terre
-qu’ils ont produites et déclassées à leurs risques et périls et pour leur propre
-compte ou qui les vendent pour l’affouragement;
-
-b.
-
-les entrepositaires qui affouragent dans l’exploitation les pommes de terre
-qu’ils ont déclassées à leurs risques et périls et pour leur propre compte ou
-qui les vendent pour l’affouragement.5
-
-2 Les producteurs doivent adresser leur demande de contributions à l’organisation
-
-mandatée, le 31 décembre de l’année en cours au plus tard, en indiquant les quantités.
-
-4
-5
-
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4907).
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4062).
-
-3
-
-916.113.11
-
-Agriculture
-
-3 Les entrepositaires qui souhaitent demander des contributions doivent annoncer
-
-leurs stocks à l’office, le 30 novembre au plus tard de l’année en cours. Ils doivent
-adresser leur demande de contributions, en indiquant les quantités, à l’organisation
-mandatée, le 31 mai de l’année suivante, au plus tard.6
-Art. 10
-
-Contrôle des pommes de terre déclassées
-
-1 L’organisation mandatée contrôle les pommes de terre déclassées et les quantités
-
-indiquées.
-2 Si le producteur ou l’entrepositaire conteste la quantité corrigée par le contrôleur,
-
-les pommes de terre sont pesées sous surveillance. Lorsque le résultat dépasse de
-10 % ou davantage l’estimation du contrôleur, l’organisation mandatée supporte les
-frais de pesage. Dans les autres cas, ceux-ci sont à la charge du producteur ou de
-l’entrepositaire.7
-3 Les frais de pesage sont calculés sur la base du salaire horaire usuel de la main-
-
-d’œuvre agricole ainsi que d’autres coûts attestés.
-Art. 11
-
-Contributions pour le stockage et la déshydratation
-
-1 La quantité de pommes de terre de table donnant droit aux contributions pour le
-
-stockage est limitée à 3000 t. Si ces pommes de terre de table sont affouragées ou
-déshydratées après le nouvel an, des contributions supplémentaires sont versées pour
-compenser la moins-value.
-2 Les contributions pour la déshydratation sont versées aux entreprises de déshydra-
-
-tation qui transforment en denrées fourragères les excédents de pommes de terre non
-triées, de pommes de terre de table et de pommes de terre destinées à la transformation.
-Art. 12
-
-Attribution des mandats de stockage et de transformation
-
-1 L’organisation mandatée confie aux entrepositaires et aux entreprises de transfor-
-
-mation les mandats de stockage et de déshydratation.
-2 Les attributions se font par procédure ouverte ou sélective. Sont applicables par
-
-analogie les art. 8 à 23, 26 et 27 de la loi fédérale du 16 décembre 1994 sur les marchés publics8 ainsi que les dispositions d’exécution contenues dans l’ordonnance du
-11 décembre 1995 sur les marchés publics9. Les frais de transport doivent être compris dans les offres.
-
-6
-7
-8
-9
-
-4
-
-Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4062).
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4062).
-RS 172.056.1
-RS 172.056.11
-
-916.113.11
-
-Pommes de terre
-
-3 Les mandats de transformation ne seront attribués que si l’offrant s’engage par
-
-écrit envers l’organisation mandatée à payer au producteur le prix minimum qu’elle
-a fixé pour les livraisons de pommes de terre après avoir consulté les milieux intéressés.
-
-Section 3
-
-Mise en valeur des plants de pommes de terre
-
-Art. 1310
-
-Montant forfaitaire pour la mise en valeur
-
-La Confédération verse un montant forfaitaire annuel pour la mise en valeur des
-plants de pommes de terre suisses qui n’ont pu être vendus pour être mis en culture
-dans le pays.
-Art. 14
-
-Mesures de mise en valeur
-
-1 La Confédération soutient les mesures de mise en valeur suivantes:
-
-a.
-
-affouragement de pommes de terre à l’état frais;
-
-b.
-
-transformation en denrées fourragères par la déshydratation;
-
-c.
-
-exportation.
-
-2 Seule une quantité maximale de 3000 t de plants de pommes de terre suisses peut
-
-être exportée à l’aide de contributions fédérales. Toutefois, les contributions à
-l’exportation ne doivent pas dépasser 800 000 francs.
+Chapitre 2 Mesures de mise en valeur
+Sections 1 à 3 …
+Art. 4 à 144
 
 Section 4
 
@@ -337,24 +113,23 @@ Demandes
 
 Les demandes de contributions à l’exportation doivent être présentées à l’office sur
 la formule destinée à cet usage, au plus tard trois mois après l’exportation.
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4907).
-
-5
-
-916.113.11
 Art. 17
-
-Agriculture
 
 Contributions à l’exportation
 
 1 Les contributions à l’exportation sont versées pour les exportations de produits à
 
 base de pommes de terre, convertis en équivalents de pommes de terre. Les exportations doivent être attestées au moyen d’un acquit de douane.
+4
+
+2
+
+Abrogés par le ch. I de l’O du 25 juin 2008, avec effet au 1er juillet 2009 (RO 2008 3831).
+
+916.113.11
+
+Pommes de terre
+
 2 L’office accorde les contributions en fonction des moyens dont il dispose et dans
 
 l’ordre d’arrivée des demandes de contributions.
@@ -404,7 +179,7 @@ pommes de terre destinées à la transformation.
 chandises comme suit:
 a.
 
-produits semi-finis destinés à la fabrication de produits des positions tarifaires11 2103.9000 et 2104.1000;
+produits semi-finis destinés à la fabrication de produits des positions tarifaires5 2103.9000 et 2104.1000;
 
 b.
 
@@ -412,25 +187,11 @@ produits semi-finis, autres;
 
 c.
 
-produits finis.12
+produits finis.6
 
 4 L’attribution des numéros du tarif douanier aux catégories de marchandises est
 
 réglementée dans l’annexe.
-
-11
-12
-
-6
-
-RS 632.10 annexe.
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4907).
-
-916.113.11
-
-Pommes de terre
-
 Art. 19
 
 Répartition des contingents tarifaires partiels entre les catégories
@@ -443,7 +204,19 @@ milieux concernés et en tenant compte de la situation du marché; il peut prév
 2 Il détermine la durée pendant laquelle les pommes de terre et les produits à base de
 
 pommes de terre attribués peuvent être importés.
+5
+6
+
+RS 632.10 annexe.
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4907).
+
+3
+
+916.113.11
 Art. 20
+
+Agriculture
 
 Modification de contingents tarifaires partiels
 
@@ -488,13 +261,7 @@ période contingentaire concernée.
 3 Les pièces accompagnant la demande doivent apporter la preuve exacte des presta-
 
 tions en faveur de la production suisse.
-
-7
-
-916.113.11
 Art. 23
-
-Agriculture
 
 Demandes
 
@@ -509,6 +276,13 @@ Parts de contingent tarifaire
 
 en fonction de la prestation en faveur de la production suisse par chaque organisation ou par chaque entreprise proportionnellement à l’ensemble des prestations que
 les requérants ont légalement fait valoir.
+
+4
+
+916.113.11
+
+Pommes de terre
+
 2 Une part de contingent tarifaire n’est attribuée que si la prestation en faveur de la
 
 production suisse équivaut à plus de 100 t.
@@ -525,8 +299,8 @@ buées par adjudication.
 2 Concernant les produits semi-finis visés à l’art. 18, al. 3, let. a, seules peuvent
 
 obtenir des parts de contingent tarifaire les personnes qui transforment ces produits
-dans leur propre entreprise.13
-Art. 2614
+dans leur propre entreprise.7
+Art. 268
 
 Chapitre 4
 
@@ -538,28 +312,29 @@ Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
-Art. 2815
+Art. 289
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
-13
-14
-15
 
+7
 8
+9
 
 Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4907).
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5419).
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5419).
 
+5
+
 916.113.11
 
-Pommes de terre
+Agriculture
 
-Annexe16
+Annexe10
 (art. 18, al. 4)
 Numéro du tarif
 douanier
@@ -607,7 +382,9 @@ Produits finis
 2004.9028, 9051
 2005.2021, 2022
 
-16
+10
+
+6
 
 Produits de pommes de terre, préparés ou conservés au vinaigre,
 importés dans les limites du contingent tarifaire no 14
@@ -625,11 +402,9 @@ importés dans les limites du contingent tarifaire no 14
 Mise à jour selon le ch. II 13 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 2995).
 
-9
-
 916.113.11
 
-Agriculture
+Pommes de terre
 
 Numéro du tarif
 douanier
@@ -651,4 +426,10 @@ du numéro 2005.1000 et que les produits confits au sucre)
 
 2005.9921, 9951
 
-10
+7
+
+916.113.11
+
+8
+
+Agriculture
