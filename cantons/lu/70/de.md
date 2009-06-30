@@ -1,84 +1,76 @@
 ---
 jurisdiction: "LU"
 number: "70"
-title: "Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates"
+title: "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/61188/de"
+version: "2009-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/70/versions/2261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11570"
-format: "pdf"
+format: "lexwork"
 ---
 
-Grossratsbeschluss
-über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates
-vom 19. Januar 2004 *
+70
 
-Der Grosse Rat des Kantons Luzern,
-gestützt auf § 87 des Grossratsgesetzes vom 28. Juni 1976 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 4. November 2003 2 ,
+Kantonsratsbeschluss<br>über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates
+
+vom 25.05.2009 (Stand 01.07.2009)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 87 des Kantonsratsgesetzes vom 28. Juni 1976[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 9. April 2009[^2],
 
 beschliesst:
-§1
 
-Grundentschädigung und Sitzungsgelder für die Teilnahme an Rats- und sonstigen Sitzungen
+###### § 1 Grundentschädigung und Sitzungsgelder für die Teilnahme an Rats- und sonstigen Sitzungen
 
-1 Die Mitglieder des Kantonsrates 3 erhalten eine jährliche Grundentschädigung von 4000 Franken. Sie wird
+<sup>1</sup> Die Mitglieder des Kantonsrates erhalten eine jährliche Grundentschädigung von 6000 Franken. Sie wird jährlich an die lineare Entwicklung der Löhne des Staatspersonals angepasst.
 
-jährlich an die lineare Entwicklung der Löhne des Staatspersonals angepasst.
+<sup>2</sup> Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung, des Büros, der Kommissionen und der Fraktionen wird den Ratsmitgliedern ein Sitzungsgeld von 150 Franken pro Halbtag ausgerichtet. Die Teilnahme an einer zusätzlichen Abendsitzung wird mit 75 Franken entschädigt.
 
-2 Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung, des Büros, der
+###### § 2 Zulagen für Rats-, Fraktions- und Kommissionspräsidentinnen und -präsidenten
 
-Kommissionen und der Fraktionen wird den Ratsmitgliedern ein Sitzungsgeld von 100 Franken pro Halbtag
-ausgerichtet. Die Teilnahme an einer zusätzlichen Abendsitzung wird mit 50 Franken entschädigt.
-§2
+<sup>1</sup> Die Präsidentin oder der Präsident des Kantonsrates erhält eine Grundentschädigung von 12 000 Franken.
 
-Zulagen für Rats-, Fraktions- und Kommissionspräsidentinnen und -präsidenten
+<sup>2</sup> Die Präsidentinnen und Präsidenten der Fraktionen erhalten eine Grundentschädigung von 9000 Franken.
 
-1 Die Präsidentin oder der Präsident des Kantonsrates erhält die doppelte Grundentschädigung.
+<sup>3</sup> Die Präsidentinnen und Präsidenten der ständigen Kommissionen mit Ausnahme der Redaktionskommission erhalten eine Grundentschädigung von 8000 Franken, der Präsident oder die Präsidentin der Redaktionskommission eine solche von 7000 Franken.
 
-2 Die Präsidentinnen und Präsidenten der Fraktionen und Kommissionen erhalten die anderthalbfache
+<sup>4</sup> Die Präsidentinnen und Präsidenten von Spezialkommissionen erhalten das doppelte Sitzungsgeld pro Sitzungshalbtag.
 
-Grundentschädigung.
-§3
+###### § 3 Reisespesenvergütung
 
-Reisespesenvergütung
+<sup>1</sup> Die Ratsmitglieder erhalten pro Sitzungstag eine Reisespesenvergütung von 65 Rappen pro Kilometer für die Fahrt vom Wohnort nach Luzern und zurück, unabhängig davon, wo die Sitzung stattfindet. Massgebend für die Kilometerberechnung ist der amtliche Distanzanzeiger.
 
-1 Die Ratsmitglieder erhalten pro Sitzungstag eine Reisespesenvergütung von 65 Rappen pro Kilometer für
+<sup>2</sup> Die Reisespesenvergütung beträgt mindestens 25 Franken pro Sitzungstag.
 
-die Fahrt vom Wohnort nach Luzern und zurück, unabhängig davon, wo die Sitzung stattfindet. Massgebend
-für die Kilometerberechnung ist der amtliche Distanzanzeiger.
+###### § 4 Fraktionsentschädigung
 
-2 Die Reisespesenvergütung beträgt mindestens 25 Franken pro Sitzungstag.
+<sup>1</sup> Jede Fraktion erhält jährlich einen Grundbeitrag von 15 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
 
-§4
+###### § 5 Aufhebung eines Erlasses
 
-Fraktionsentschädigung
+<sup>1</sup> Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 19. Januar 2004[^3] wird aufgehoben.
 
-Jede Fraktion erhält jährlich einen Grundbeitrag von 12 000 Franken sowie einen Zusatzbeitrag von 1000
-Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von
-1000 Franken.
-§5
+###### § 6 Inkrafttreten
 
-Aufhebung eines Erlasses
+<sup>1</sup> Der Kantonsratsbeschluss tritt am 1. Juli 2009 in Kraft. Er ist zu veröffentlichen.
 
-Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom
-14. Juni 1999 4 wird aufgehoben.
+K 2009 1475 | G 2009 175
 
-§6
+# Änderungstabelle - nach Paragraf
 
-Inkrafttreten
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 25.05.2009 | 01.07.2009 | Erstfassung | K 2009 1475 \| G 2009 175 |
 
-Der Grossratsbeschluss tritt rückwirkend auf den 1. Januar 2004 in Kraft. Er ist zu veröffentlichen.
+# Änderungstabelle - nach Beschlussdatum
 
-Luzern, 19. Januar 2004
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 25.05.2009 | 01.07.2009 | Erlass | Erstfassung | K 2009 1475 \| G 2009 175 |
 
-Im Namen des Grossen Rates
-Der Präsident: Hans Lustenberger
-Der Staatsschreiber: Viktor Baumeler
-
-* K 2004 241 und G 2004 24
-1 SRL Nr. 30
-2 Erscheint in den Verhandlungen des Grossen Rates 2004.
-3 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 2 die Bezeichnung
-«Grosser Rat» durch «Kantonsrat» ersetzt.
-4 G 1999 252 (SRL Nr. 70)
+[^1]: SRL Nr. 30
+[^2]: KR 2009 882
+[^3]: G 2004 24 (SRL Nr. 70)
