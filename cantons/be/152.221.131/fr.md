@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127225/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/127227/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -531,11 +531,17 @@ o
 approuve les règlements communaux au sens de l'article 7, 2e alinéa de la loi du 22 novembre 1989 sur la privation de
 liberté à des fins d'assistance et sur d'autres mesures de l'assistance personnelle [RSB 213.316]. [Introduite le 29. 10. 1997]
 
+p
+
+est l’autorité centrale au sens de l’article 2, alinéa 1 de la loi fédérale sur l’enlèvement international d’enfants et les
+conventions de La Haye sur la protection des enfants et des adultes (LF-EEA); il est l’autorité cantonale unique au sens de
+l’article 12, alinéa 1 LF-EEA lors de retours d’enfants. [Introduite le 8. 4. 2009]
+
 Art. 14
+
 Office juridique (OJ JCE)
 1. Généralités
 L'Office juridique
-
 a
 
 instruit les recours à l'intention du Conseil-exécutif et de la Direction;
@@ -675,7 +681,6 @@ organigramme
 Appendice
 18.10.1995 O
 ROB 95–92; en vigueur dès le 1. 1. 1996
-
 Modifications
 27.8.1997 O
 ROB 97–68; en vigueur dès le 1. 11. 1997
@@ -708,3 +713,5 @@ ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès 
 
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction administratives; en vigu
 dès le 1. 1. 2009
+8.4.2009 O
+ROB 09–47; en vigueur dès le 1. 7. 2009
