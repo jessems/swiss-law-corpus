@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.11"
 title: "Verordnung betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/28932/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/28934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6115"
 format: "pdf"
 ---
@@ -65,59 +65,80 @@ e) tient un inventaire du matériel de défense contre l’incendie et l’état
 nominatif du corps de sapeurs-pompiers ; il peut déléguer cette
 compétence à la commission locale du feu.
 Art. 3
+
 Commission locale du feu
-1 La commission locale du feu est composée d’au moins 3 membres. Le
-commandant du corps de sapeurs-pompiers en fait partie de droit. Un
-membre du conseil communal en est le président. En principe, le secrétaire
-communal est chargé des écritures.
+a) En général
+1 La commission locale du feu est composée d’un membre du conseil
+communal, qui la préside, et d’au moins deux autres membres. Le
+commandant du corps de sapeurs-pompiers en fait partie de droit ; il peut
+se faire représenter par un officier.
 2 En plus des attributions prévues à l’article 7 de la loi, la commission
 locale du feu :
-a) procède aux contrôles des bâtiments en construction ;
-b) effectue les visites du feu ;
+a) procède aux contrôles des bâtiments en construction avant de délivrer
+le permis d’occuper ;
+b) effectue les visites périodiques du feu ;
 c) veille à ce que les propriétaires remédient aux défectuosités constatées
 par les ramoneurs ;
 d) veille à ce que les prescriptions concernant la fermentation des
 fourrages soient observées ;
 e) donne les ordres nécessaires pour conformer les bâtiments et les
 installations aux prescriptions de la police du feu.
-3 La visite du feu doit se faire pour le moins une fois par an dans les
-bâtiments agricoles, les ateliers, les usines et autres bâtiments présentant
-des risques particuliers d’incendie. Cette visite se fera tous les 2 ans au
-moins dans les autres bâtiments. L’Etablissement peut autoriser, de cas en
+
 2
 
 Police du feu – R
 
 731.0.11
 
-cas, les communes à effectuer des visites plus espacées selon la nature des
-bâtiments.
-4 La visite a pour objet l’examen de tout ce qui présente un risque
-d’incendie de quelque nature qu’il soit. Le contrôle porte spécialement sur
-les foyers, cheminées, installations de chauffage et de cuisson, chambres à
-fumer, garages ainsi que sur les dépôts de liquides ou matières
-inflammables ou explosives.
-5 Les bâtiments et les locaux destinés à recevoir un grand nombre de
-personnes doivent faire l’objet de contrôles approfondis afin d’assurer la
-sécurité et l’évacuation rapide et sans danger des occupants.
-6 La commission locale du feu donne au propriétaire, par écrit, les ordres
+3 La commission locale du feu peut déléguer l’exécution des contrôles et
+
+visites à une personne disposant d’une formation reconnue d’expert
+communal de protection incendie. L’expert fait rapport à la commission.
+Art. 3a
+
+b) Contrôles des bâtiments en construction et visites
+périodiques du feu
+1 Le contrôle des bâtiments en construction et la visite périodique du feu
+ont pour objet le contrôle de l’ensemble des bâtiments et des constructions
+afin de veiller à la sécurité des personnes, des animaux et des biens
+conformément à la loi et au règlement.
+2 La visite du feu doit se faire :
+a) tous les dix ans dans les bâtiments d’habitation ;
+b) tous les cinq ans dans les bâtiments administratifs, artisanaux et
+industriels ;
+c) tous les trois ans dans les bâtiments agricoles ;
+d) chaque année dans les bâtiments scolaires, les établissements
+hébergeant des personnes, les restaurants, les grands magasins, les
+bâtiments contenant des locaux prévus pour un grand nombre de
+personnes, les établissements médico-sociaux, les hôpitaux et les
+établissements spécialisés pour les handicapés.
+3 La commission locale du feu peut procéder en tout temps aux visites
+qu’elle juge nécessaires, de sa propre initiative ou sur demande.
+L’Etablissement peut, de cas en cas et selon la nature des bâtiments,
+autoriser les communes à effectuer des visites plus espacées ou leur
+prescrire d’effectuer des visites plus rapprochées.
+4 La commission locale du feu donne au propriétaire, par écrit, les ordres
 de réparations, transformations ou améliorations jugées nécessaires et fixe
 un délai proportionné à l’importance et à l’urgence du travail à exécuter.
-7 Après l’expiration du délai fixé, une nouvelle inspection a lieu pour
+5 Après l’expiration du délai fixé, une nouvelle inspection a lieu pour
 vérifier l’exécution des ordres donnés.
-8 Si les réparations ne sont pas exécutées dans le délai fixé, la commission
-locale du feu en avise l’Etablissement.
+6 Si les travaux n’ont pas été exécutés dans le délai fixé, la commission
+locale du feu en avise la préfecture et l’Etablissement.
 Art. 4
 L’Etablissement cantonal d’assurance des bâtiments
 L’Etablissement s’acquitte des tâches d’application de la loi et du
 règlement par l’Inspection cantonale du feu, l’Inspection cantonale des
 installations électriques et l’Inspection cantonale des sapeurs-pompiers.
+
+3
+
+Police du feu – R
+
+731.0.11
+
 Art. 5
-
 Inspection cantonale du feu
-
 1 L’Inspection cantonale du feu notamment :
-
 a) procède aux inspections et contrôles qu’elle juge nécessaires, de sa
 propre initiative et sur demande ;
 b) signale, par écrit, au propriétaire, les irrégularités constatées en
@@ -131,12 +152,6 @@ e) donne son préavis sur toutes les demandes de permis ;
 f) examine les demandes de dérogation et donne son préavis à
 l’Etablissement ;
 g) pourvoit à l’exécution de la législation en matière de ramonage ;
-3
-
-Police du feu – R
-
-731.0.11
-
 h) avise la Direction de la sécurité et de la justice lorsque les ramoneurs
 violent leurs obligations ou ne remplissent plus les conditions d’octroi
 des concessions.
@@ -159,6 +174,13 @@ d) exerce toutes les autres tâches qui lui sont dévolues par le présent
 règlement.
 2 Les tâches et les compétences des organes chargés par la législation
 fédérale du contrôle des installations électriques sont réservées.
+
+4
+
+Police du feu – R
+
+731.0.11
+
 Art. 7
 Obligation de laisser contrôler
 Tout propriétaire a l’obligation d’accorder libre accès aux personnes
@@ -168,21 +190,11 @@ Préventions des incendies et des dommages causés par les éléments
 naturels
 A. Prévention des incendies
 Art. 8
-
 Mesures de précaution
-
 1 Chacun doit faire preuve de prudence avec la chaleur, l’électricité ou
-
 d’autres formes d’énergie, tout particulièrement avec le feu et les flammes
 nues, de même qu’avec les matières et marchandises présentant un danger
 d’incendie. Les machines, les installations et les appareils consommant de
-
-4
-
-Police du feu – R
-
-731.0.11
-
 l’énergie doivent être entreposés, installés ou utilisés de manière à éviter
 les incendies et les explosions.
 2 Il est en particulier interdit, sous peine des sanctions prévues par la loi :
@@ -204,6 +216,13 @@ d’explosion ;
 g) de tenir sans surveillance ni instructions à portée d’enfants ou de
 personnes incapables de discernement des briquets, des allumettes, des
 articles pyrotechniques ou d’autres objets similaires ;
+
+5
+
+Police du feu – R
+
+731.0.11
+
 h) d’utiliser ou de laisser sous tension des installations et des appareils
 électriques présentant des défauts apparents ;
 i) de chauffer, sans surveillance, les huiles, les graisses et les matières
@@ -223,13 +242,6 @@ Interdiction de faire du feu
 
 installations provisoires dangereuses, des installations à feu dans des
 locaux renfermant des matières ou des marchandises facilement
-
-5
-
-Police du feu – R
-
-731.0.11
-
 inflammables, des cheminées en mauvais état, la commission locale du feu
 prononce l’interdiction de faire du feu.
 2 Elle informe, par avis chargé, le propriétaire en mentionnant les
@@ -256,7 +268,14 @@ Les choses seront rangées de façon que la circulation dans ces locaux ne
 soit aucunement entravée. Les escaliers conduisant à la cave et au galetas
 seront en tout temps maintenus libres.
 2 Les granges seront périodiquement débarrassées des toiles d’araignées.
+6
+
+Police du feu – R
+
+731.0.11
+
 3 Le nettoyage des toits des silos à sciure et des séchoirs à herbe ou à
+
 grains doit se faire périodiquement.
 Art. 11 à 15
 ...
@@ -266,13 +285,6 @@ Les propriétaires et locataires de terrains situés sur le rivage fribourgeois
 des lacs de Neuchâtel et de Morat ont l’obligation de faucher, chaque
 année, au plus tard le 31 mai, les roseaux qui y poussent à moins de
 30 mètres des bâtiments.
-
-6
-
-Police du feu – R
-
-731.0.11
-
 B. Prévention des dommages causés par les éléments naturels
 Art. 17
 Interdiction de construire
@@ -281,8 +293,11 @@ exposés aux dangers d’avalanches, de glissements de terrains,
 d’éboulements de rochers, de chutes de pierres, d’inondations, de hautes
 eaux et d’autres éléments naturels.
 Art. 18
+
 Hautes eaux
+
 1 Les constructions, quelle que soit leur destination, édifiées au bord du lac
+
 de Neuchâtel, en dessous de la cote 431 et au bord du lac de Morat, en
 dessous de la cote 431,60 sont interdites.
 2 Lors de la présentation d’une demande de permis de construire aux bords
@@ -293,6 +308,13 @@ Neige
 En cas de fortes chutes de neige, le propriétaire d’un bâtiment est tenu de
 dégager les toits. Toutes précautions sont à prendre pour que la neige d’un
 toit surplombant ne puisse tomber sur un toit inférieur ou sur une terrasse.
+
+7
+
+Police du feu – R
+
+731.0.11
+
 CHAPITRE III
 Construction, équipement et utilisation des bâtiments
 Art. 20
@@ -308,16 +330,7 @@ b) du Service des constructions et de l’aménagement ;
 c) des préfectures ;
 d) des secrétariats communaux.
 L’Etablissement veille à l’exécution de cette disposition.
-
-7
-
-Police du feu – R
-
-731.0.11
-
-3 Les
-
-prescriptions des législations fédérale et cantonale en matière de
+3 Les prescriptions des législations fédérale et cantonale en matière de
 protection de l’environnement et de substances explosibles sont réservées.
 Art. 21
 
@@ -339,12 +352,15 @@ b) 6 mètres, lorsque l’une des parois extérieures présente une surface
 combustible et l’autre, une surface incombustible ;
 c) 4 mètres, lorsque les deux parois extérieures présentent une surface
 incombustible.
+8
+
+Police du feu – R
+
+731.0.11
+
 Art. 22
-
 b) A la limite de la parcelle
-
 1 La distance du bâtiment à la limite de la parcelle doit être au minimum
-
 de:
 a) 5 mètres, si la paroi concernée est combustible;
 b) 2,5 mètres, si la paroi concernée est incombustible.
@@ -357,13 +373,6 @@ distances aux limites, pourvu que les distances entre bâtiments soient
 respectées.
 3 Les distances prescrites par la législation sur l’aménagement du territoire
 et les constructions demeurent réservées.
-
-8
-
-Police du feu – R
-
-731.0.11
-
 Art. 23
 c) Exceptions pour les constructions de peu d’importance
 1 Les dispositions des articles 21 et 22 ne s’appliquent pas aux
@@ -387,6 +396,13 @@ pour autant que ces toitures ne mettent pas en danger, en cas d’incendie,
 les bâtiments eux-mêmes ou les bâtiments voisins.
 2 La distance entre bâtiments dont l’un au moins a un toit combustible doit
 être de 30 mètres au minimum.
+
+9
+
+Police du feu – R
+
+731.0.11
+
 Art. 25
 
 Cheminées en bois
@@ -407,24 +423,16 @@ C, formant une saillie d’au moins 40 centimètres.
 terminent verticalement et, autant que possible, dans l’axe de la cheminée.
 5 Dans les cheminées existantes, dont les planches sont disjointes, un
 revêtement intérieur en matériaux incombustibles peut être imposé.
-
-9
-
-Police du feu – R
-
-731.0.11
-
 6 Les cheminées en bois peuvent être fermées à leur base par une dalle de
-
 béton. Si le plancher est en bois, il sera recouvert d’une chape de ciment de
 6 centimètres d’épaisseur au moins.
 Art. 27
 Installations de chauffage
-1 Les installations de chauffage au bois avec une puissance supérieure à
-70 kW, les installations de chauffage à mazout ainsi que les installations
-fixes au gaz doivent faire l’objet d’une demande de permis selon la
-procédure prévue par la législation sur l’aménagement du territoire et les
-constructions.
+1 Les installations de chauffage à combustibles solides d’une puissance
+supérieure à 20 kW, les installations de chauffage automatiques à
+combustibles solides et liquides ainsi que les installations fixes au gaz
+doivent faire l’objet d’une demande de permis selon la procédure prévue
+par la législation sur l’aménagement du territoire et les constructions.
 2 La demande de permis est présentée sur une formule officielle spéciale.
 Elle est adressée, avec les plans nécessaires, en quatre exemplaires à
 l’autorité communale qui la transmet aux autres organes de préavis.
@@ -435,10 +443,33 @@ b) les plans (plan horizontal et coupe) des locaux contenant les
 installations et locaux voisins avec leur destination, sur lesquels
 figureront les canaux de fumée, les chaudières, les réservoirs d’huile,
 etc. ainsi que toutes les cotes et mesures ;
+
+10
+
+Police du feu – R
+
+731.0.11
+
 c) pour les citernes placées à l’extérieur des bâtiments, un plan de
 situation établi et signé par un géomètre patenté.
-4 Pour les poêles transportables, les plans ne sont pas nécessaires et la
-formule officielle suffit.
+4 Pour les fourneaux et poêles avec cheminées en tout genre, les plans ne
+sont pas nécessaires, la formule officielle et les fiches d’attestation
+d’utilisation AEAI (Association des établissements cantonaux d’assuranceincendie) des appareils sont suffisantes.
+5 Les prescriptions de la loi sur l’aménagement du territoire et les
+constructions sont réservées.
+Art. 27a Récipients fixes sous pression pour gaz combustibles
+Les récipients fixes sous pression pour gaz combustibles dans les
+entreprises soumises à l’ordonnance sur la prévention des accidents et des
+maladies professionnelles (OPA) doivent être annoncés à la SUVA.
+2 Pour les personnes et les entreprises non soumises à l’OPA, les projets
+pour ces récipients et leurs installations doivent être soumis pour préavis à
+un organisme reconnu (p. ex. la Société suisse de l’industrie du gaz et des
+eaux : SSIGE).
+3 Le contrôle de réception qui doit avoir lieu lors de la mise en service et
+les contrôles périodiques doivent être effectués par un organisme reconnu
+(p. ex. l’Association suisse d’inspection technique : ASIT).
+1
+
 Art. 28
 
 Paratonnerres
@@ -452,19 +483,19 @@ sont effectués par un installateur autorisé par l’Etablissement.
 le contrôle et prend les mesures nécessaires en cas de défaut.
 4 Toute installation atteinte par la foudre doit être signalée à
 l’Etablissement dans les dix jours par le propriétaire.
-
-10
-
-Police du feu – R
-
-731.0.11
-
 Art. 29
 b) Autorisation d’installer
 1 Tout maître d’état désirant être au bénéfice d’une autorisation pour
 l’installation de protection contre la foudre doit en faire la demande par
 écrit à l’Etablissement en justifiant de ses connaissances.
 2 L’autorisation est accordée à celui qui :
+
+11
+
+Police du feu – R
+
+731.0.11
+
 a) est en possession d’un certificat de capacité dans le domaine de la
 construction ou est au bénéfice d’une formation jugée équivalente ;
 b) a suivi avec succès les cours organisés par l’Etablissement et a
@@ -499,17 +530,20 @@ machines, réservoirs ou installations analogues.
 police du feu et celles qui régissent l’installation des appareils.
 1
 
-11
+Art. 31
+
+c) Procédure d’autorisation
+
+1 Avant les travaux, l’installateur doit fournir à l’Inspection cantonale des
+
+installations électriques :
+a) les données techniques de l’appareil ;
+12
 
 Police du feu – R
 
 731.0.11
 
-Art. 31
-c) Procédure d’autorisation
-1 Avant les travaux, l’installateur doit fournir à l’Inspection cantonale des
-installations électriques :
-a) les données techniques de l’appareil ;
 b) la liste des prescriptions, normes ou spécifications applicables à
 l’appareil.
 2 A la fin des travaux de pose et de remplacement de l’installation,
@@ -541,16 +575,15 @@ fédéral compétent les défauts constatés à l’appareil à l’occasion du
 contrôle cantonal.
 Art. 33 à 68ter
 ...
+CHAPITRE IV à IX
+Art. 69 à 416
+...
 
-12
+13
 
 Police du feu – R
 
 731.0.11
-
-CHAPITRE IV à IX
-Art. 69 à 416
-...
 
 CHAPITRE X
 Installations électriques
@@ -579,15 +612,15 @@ commandées par les circonstances, notamment la suppression de
 l’alimentation en électricité.
 3 Elle dénonce au préfet les propriétaires qui refusent de remédier aux
 défauts dûment constatés.
+Art. 431 à 433
+...
 
-13
+14
 
 Police du feu – R
 
 731.0.11
 
-Art. 431 à 433
-...
 CHAPITRE XI
 Service de ramonage
 Art. 434
@@ -621,7 +654,7 @@ Art. 436a Assurance responsabilité civile professionnelle
 La couverture d’assurance responsabilité civile professionnelle est fixée à
 un montant minimal de 3 millions de francs.
 
-14
+15
 
 Police du feu – R
 
@@ -675,7 +708,7 @@ c) Installations à combustibles gazeux
 doivent être contrôlées et, si nécessaire, nettoyées
 1 fois
 
-15
+16
 
 Police du feu – R
 
@@ -722,7 +755,7 @@ Les cas de mésentente sont tranchés par la direction de l’Etablissement.
 2 L’Etablissement peut aussi imposer des ramonages plus fréquents lorsque
 cela se révèle nécessaire.
 
-16
+17
 
 Police du feu – R
 
@@ -771,7 +804,7 @@ Art. 446
 
 Négligences du ramoneur
 
-17
+18
 
 Police du feu – R
 
@@ -820,7 +853,7 @@ ses frais, un service de défense contre l’incendie.
 cas d’incendie et de dommages causés par les éléments naturels, en
 particulier en cas d’inondations et autres catastrophes.
 
-18
+19
 
 Police du feu – R
 
@@ -866,7 +899,7 @@ et un cours cantonal pour commandants.
 suivi avec succès un cours pour commandants.
 1
 
-19
+20
 
 Police du feu – R
 
@@ -913,7 +946,7 @@ délais.
 survenus ou contractés en service commandé, au président de la dite
 1
 
-20
+21
 
 Police du feu – R
 
@@ -958,7 +991,7 @@ son avis sur les projets qui s’y rapportent. Elle coopère, par sa sous-
 
 1
 
-21
+22
 
 Police du feu – R
 
@@ -1000,7 +1033,7 @@ Art. 464 Obligation de participer aux cours et aux exercices
 Les membres des corps de sapeurs-pompiers sont tenus de participer aux
 cours et aux exercices auxquels ils sont convoqués.
 
-22
+23
 
 Police du feu – R
 
@@ -1049,7 +1082,7 @@ commandant.
 dans le local.
 2
 
-23
+24
 
 Police du feu – R
 
@@ -1089,7 +1122,7 @@ règlement du 9 avril 1948 sur la police du feu et des constructions ;
 – l’arrêté du 29 décembre 1959 modifiant l’article 23 du règlement du
 9 avril 1948 sur la police du feu et des constructions ;
 
-24
+25
 
 Police du feu – R
 
@@ -1153,7 +1186,7 @@ Art. 474 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er février 1966. Il sera publié par
 avis dans la Feuille officielle, imprimé en livrets, déposé dans chaque
 commune et inséré au Bulletin des lois.
-25
+26
 
 Police du feu – R
 
@@ -1190,7 +1223,7 @@ alimentation de sécurité, édition 2003
 2.15. Installations thermiques, édition 2003
 2.16. Installations aérauliques, édition 2003
 2.17. Matières dangereuses, édition 2003
-26
+27
 
 Police du feu – R
 
@@ -1237,7 +1270,7 @@ ascenseurs – Partie 1 : Ascenseurs électriques : SN EN 81-1,
 ascenseurs – Partie 2 : Ascenseurs hydrauliques : SN EN 81-2,
 édition 1998.
 
-27
+28
 
 Police du feu – R
 
@@ -1263,4 +1296,4 @@ chauffage à combustible gazeux, édition 1989.
 Ces textes peuvent être obtenus ou consultés auprès des secrétariats des
 institutions concernées.
 
-28
+29
