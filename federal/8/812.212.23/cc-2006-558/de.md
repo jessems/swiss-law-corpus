@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV)"
 short: "VAZV"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20061001-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Schweizerischen Heilmittelinstituts
 über die vereinfachte Zulassung von Arzneimitteln und
 die Zulassung von Arzneimitteln im Meldeverfahren
 (VAZV)
-vom 22. Juni 2006 (Stand am 12. September 2006)
+vom 22. Juni 2006 (Stand am 1. Juli 2009)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
 gestützt auf die Artikel 9 Absatz 4, 14 Absatz 1 Buchstaben a, c, d, e, f, g und 2
@@ -57,8 +57,7 @@ Formularium: eine Sammlung von Präparate-Monografien;
 
 b.
 
-Präparate-Monografie: eine Sammlung aller notwendigen Angaben zur
-Herstellung, Beschriftung und Aufbewahrung eines bestimmten Arzneimittels;
+Präparate-Monografie: eine Sammlung aller notwendigen Angaben zur Herstellung, Beschriftung und Aufbewahrung eines bestimmten Arzneimittels;
 
 c.
 
@@ -799,19 +798,16 @@ AMZV15 vollumfänglich zu erfüllen.
 von der Möglichkeit der Umwidmung nach Artikel 6 TAMV16 ausgenommen.
 
 5. Abschnitt: Eingeführte Arzneimittel (Art. 14 Abs. 2 HMG)
-Art. 28
+Art. 2817
 
 Grundsatz
 
 1 Ein nach Artikel 14 Absatz 2 HMG eingeführtes Arzneimittel kann vereinfacht
 
-zugelassen werden, sofern das für den Erstanmelder zugelassene Arzneimittel (Originalpräparat) nicht patentgeschützt ist.
+zugelassen werden.
 2 Das Institut gibt den Gesuchstellerinnen bekannt, welche Länder über ein gleich-
 
 wertiges Zulassungssystem im Sinne von Artikel 14 Absatz 2 HMG verfügen.
-3 Das Verfahren für die Geltendmachung des Patentschutzes richtet sich nach Arti-
-
-kel 18 VAM17.
 Art. 29
 
 Gesuch
@@ -821,6 +817,7 @@ Gesuch
 15
 16
 17
+18
 
 12
 
@@ -855,15 +852,6 @@ f.
 Belege dafür, dass die ausländische Bezugsquelle für das eingeführte Arzneimittel über eine gültige Bewilligung des Exportlandes verfügt, welche die
 Einhaltung der Regeln der guten Vertriebspraxis (GDP) sicherstellt;
 
-SR 812.212.22
-SR 812.212.27
-SR 812.212.21
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
-
 g.
 
 eine detaillierte Beschreibung des Umpackungsverfahrens entsprechend den
@@ -872,6 +860,17 @@ Regeln der Guten Herstellungspraxis (GMP);
 h.
 
 allgemeine administrative Unterlagen nach Artikel 2 Buchstabe a AMZV18.
+
+SR 812.212.22
+SR 812.212.27
+Fassung gemäss Ziff. I der V des Instituts vom 8. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2437).
+SR 812.212.22
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren
+
+812.212.23
 
 2 Zudem müssen:
 
@@ -923,17 +922,6 @@ Grundsatz
 
 aussetzungen für ein vereinfachtes Verfahren nach Artikel 14 Absatz 1 HMG erfüllt
 sind und:
-
-18
-
-SR 812.212.22
-
-13
-
-812.212.23
-
-Heilmittel
-
 a.
 
 auf Grund der dem Institut vorliegenden Erkenntnisse die Vorlage und Prüfung von Unterlagen zur Qualität, Wirksamkeit und Sicherheit des Arzneimittels nicht erforderlich erscheint; oder
@@ -942,6 +930,12 @@ b.
 
 es sich um Tierarzneimittel handelt, bei denen eine wissenschaftliche Begutachtung auf Grund ihres geringen Gefährdungspotenzials nicht erforderlich
 erscheint.
+
+13
+
+812.212.23
+
+Heilmittel
 
 2 Die Gesuchstellerin muss dem Institut auf einfache Aufforderung hin jederzeit eine
 
@@ -967,13 +961,6 @@ Art. 35
 Meldung
 
 Die Meldung an das Institut muss enthalten:
-
-19
-20
-21
-
-14
-
 a.
 
 einen Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt;
@@ -993,16 +980,7 @@ eine schriftliche Erklärung der Herstellerin, mit der diese bestätigt, dass da
 Co-Marketing-Arzneimittel in Bezug auf das Herstellungsverfahren sowie
 auf die qualitative und quantitative Zusammensetzung mit dem Basispräparat identisch ist.
 
-SR 812.212.22
-SR 812.212.21
-SR 812.212.22
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
 Art. 36
-
-812.212.23
 
 Arzneimittelinformation
 
@@ -1010,7 +988,23 @@ Die Fach- und Patienteninformation für das Co-Marketing-Arzneimittel muss mit
 derjenigen des Basispräparates mit Ausnahme der Bezeichnung identisch sein.
 Weitere Ausnahmen sind lediglich gestattet, soweit sie notwendig sind, weil vom
 Co-Marketing-Arzneimittel nicht alle Packungsgrössen des Basispräparates zugelassen sind.
+
+19
+20
+21
+
+14
+
+SR 812.212.22
+SR 812.212.21
+SR 812.212.22
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren
+
 Art. 37
+
+812.212.23
 
 Packungsgrössen
 
@@ -1058,18 +1052,7 @@ einen Bericht zur Wirksamkeit und Sicherheit des Tierarzneimittels.
 
 2 Das Institut kann zusätzliche Auskünfte und Unterlagen verlangen.
 
-22
-23
-
-SR 812.212.27
-SR 812.212.22
-
-15
-
-812.212.23
 Art. 41
-
-Heilmittel
 
 Im Ausland zugelassene Tierarzneimittel
 
@@ -1081,7 +1064,19 @@ ersetzt werden.
 2 Das Institut kann zusätzliche Auskünfte und Dokumente verlangen, namentlich die
 
 Ergebnisse der durchgeführten Prüfungen durch die ausländische Behörde.
+
+22
+23
+
+SR 812.212.27
+SR 812.212.22
+
+15
+
+812.212.23
 Art. 42
+
+Heilmittel
 
 Umwidmung
 
@@ -1217,9 +1212,10 @@ l.
 Validierungsunterlagen zu den Prüfungsvorschriften;
 
 m. Spezifikation und Eignung des Primärbehälters;
-n.
 
 18
+
+n.
 
 Stabilitätsunterlagen;
 

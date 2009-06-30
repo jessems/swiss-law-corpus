@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 22 juin 2006 sur l'autorisation simplifiée de médicaments et l'autorisation de médicaments fondée sur une déclaration (OASMéd)"
 short: "OASMéd"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20061001-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ l’autorisation de médicaments sur annonce
 812.212.23
 
 (OASMéd)
-du 22 juin 2006 (Etat le 12 septembre 2006)
+du 22 juin 2006 (Etat le 1er juillet 2009)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
 vu les art. 9, al. 4, 14, al. 1, let. a, c, d, e, f et g, et 2, de la loi du 15 décembre 2000
@@ -811,19 +811,16 @@ Section 5
 
 Médicaments importés (art. 14, al. 2, LPTh)
 
-Art. 28
+Art. 2817
 
 Principe
 
 1 L’institut peut autoriser sur simple annonce tout médicament importé au sens de
 
-l’art. 14, al. 2, LPTh, pour autant que le médicament autorisé pour le premier requérant (préparation originale) ne soit pas protégé par un brevet.
-2 L’institut communique au requérant la liste des pays ayant institué un système
+l’art. 14, al. 2, LPTh.
+2 Il communique au requérant la liste des pays ayant institué un système équivalent
 
-équivalent d’autorisation au sens de l’art. 14, al. 2, LPTh.
-3 La procédure applicable pour faire reconnaître la protection par brevet est décrite à
-
-l’art. 18 OMéd17.
+d’autorisation au sens de l’art. 14, al. 2, LPTh.
 Art. 29
 
 Demande
@@ -870,15 +867,6 @@ des preuves que le fournisseur étranger du médicament importé dispose
 d’une autorisation valide du pays d’exportation certifiant que les règles des
 Bonnes pratiques de distribution (BPD) sont respectées;
 
-RS 812.212.22
-RS 812.212.27
-RS 812.212.21
-
-Autorisation simplifiée de médicaments et autorisation
-de médicaments sur annonce
-
-812.212.23
-
 g.
 
 une description détaillée du procédé de reconditionnement, celui-ci devant
@@ -887,6 +875,16 @@ une description détaillée du procédé de reconditionnement, celui-ci devant
 h.
 
 les documents administratifs généraux visés à l’art. 2, let. a, OEMéd18.
+
+RS 812.212.22
+RS 812.212.27
+Nouvelle teneur selon le ch. I de l'O du Conseil de l’institut du 8 mai 2009, en vigueur
+depuis le 1er juillet 2009 (RO 2009 2437).
+
+Autorisation simplifiée de médicaments et autorisation
+de médicaments sur annonce
+
+812.212.23
 
 2 En outre, il faut:
 
@@ -940,23 +938,26 @@ Principe
 les conditions liées à une procédure simplifiée d’autorisation énoncées à
 l’art. 14, al. 1, LPTh sont remplies, l’institut peut ordonner l’autorisation sur simple
 annonce, pour autant que:
-a.
 
 18
 
+a.
+
 au vu de données dont dispose l’institut, il ne semble pas nécessaire que
 soient soumis et analysés des documents sur la qualité, la sécurité et l’efficacité du médicament;
+
+b.
+
+lorsqu’il s’agit de médicaments vétérinaires présentant un faible risque
+potentiel, un examen scientifique soit jugé inutile.
+
 RS 812.212.22
 
 13
 
 812.212.23
-b.
 
 Substances thérapeutiques
-
-lorsqu’il s’agit de médicaments vétérinaires présentant un faible risque
-potentiel, un examen scientifique soit jugé inutile.
 
 2 Le requérant doit cependant pouvoir présenter à tout moment une documentation
 
@@ -1013,7 +1014,12 @@ en co-marketing et de la préparation de base doivent être identiques, à l’e
 la dénomination. D’autres exceptions sont admises uniquement si elles s’avèrent
 nécessaires du fait que les tailles d’emballage de la préparation de base ne sont pas
 toutes autorisées pour le médicament en co-marketing.
+Art. 37
 
+Conditionnements
+
+Seuls les conditionnements autorisés pour la préparation de base seront autorisés
+pour le médicament en co-marketing.
 19
 20
 21
@@ -1027,15 +1033,9 @@ RS 812.212.22
 Autorisation simplifiée de médicaments et autorisation
 de médicaments sur annonce
 
-Art. 37
+Art. 38
 
 812.212.23
-
-Conditionnements
-
-Seuls les conditionnements autorisés pour la préparation de base seront autorisés
-pour le médicament en co-marketing.
-Art. 38
 
 Modifications
 
@@ -1091,25 +1091,26 @@ même indication dans un pays ayant instauré un contrôle équivalent des médi
 
 peut exiger des renseignements et des documents complémentaires,
 notamment les résultats des analyses effectuées par l’autorité étrangère.
-
-22
-23
-
-RS 812.212.27
-RS 812.212.22
-
-15
-
-812.212.23
 Art. 42
-
-Substances thérapeutiques
 
 Reconversion
 
 Les médicaments qui, en application de la présente section, ont été autorisés sur
 simple annonce ne peuvent pas faire l’objet de la reconversion prévue à l’art. 6
 OMédV24.
+22
+23
+24
+
+RS 812.212.27
+RS 812.212.22
+RS 812.212.27
+
+15
+
+812.212.23
+
+Substances thérapeutiques
 
 Chapitre 6
 
@@ -1127,12 +1128,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2006.
 
-24
 25
 
 16
 
-RS 812.212.27
 [RO 2001 3469]
 
 812.212.23
