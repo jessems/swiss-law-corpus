@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2005-06-15"
-source: "https://www.lexfind.ch/tolv/118855/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/118864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "pdf"
 ---
 
-Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 15.06.2005 (en vigueur)
+Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.07.2009 (en vigueur)
 
 LOI
 sur la police cantonale
@@ -63,6 +63,29 @@ Elle peut aussi s'associer à un centre intercantonal.
 
 Elle doit observer une stricte neutralité commerciale.
 
+Art. 1b
+Frais d'intervention 8
+1
+La police cantonale est autorisée à percevoir des frais pour son intervention, dans les cas où le comportement d'un
+administré contrevient aux règles fédérales et cantonales ou prévues par des dispositions communales. Cette perception est
+effectuée une fois que l'éventuel jugement est définitif et exécutoire.
+2
+
+Des frais sont également perçus lorsque l'intervention de la police cantonale résulte de circonstances ou de demandes
+particulières la rendant nécessaire. En principe, la perception de frais est exclue pour les manifestations à but idéal. L'alinéa
+premier de l'article 1b demeure réservé.
+3
+
+Les frais peuvent être perçus sous forme de forfait. Le montant maximal de celui-ci est de Fr. 3'000.–.
+
+4
+
+Dans les cas prévus par l'alinéa 2, la police cantonale calcule ses frais d'intervention selon les tarifs horaire et kilométrique
+en vigueur. Dans cette hypothèse, elle n'est pas limitée par le montant maximal arrêté par l'alinéa 3.
+5
+
+Les frais d'intervention de la police cantonale font l'objet de tarifs fixés par le Conseil d'Etat.
+
 Art. 2
 Rattachement 5
 1
@@ -89,6 +112,10 @@ Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité 
 
 Il fixe l'effectif du personnel de la police cantonale.
 
+133.11
+
+L. police cantonale
+
 Art. 5
 
 Coopération de la police cantonale et des polices municipales
@@ -106,11 +133,6 @@ Art. 6
 Les préfets, les syndics et, dans les cas urgents, les autres membres des municipalités peuvent requérir l'aide de la police
 cantonale lorsque la police municipale n'est pas en mesure, par ses seuls moyens, d'assurer l'ordre ou de le rétablir. Dans
 cette éventualité, la police cantonale peut aussi intervenir d'office; elle prend contact avec les autorités communales.
-
-133.11
-
-L. police cantonale
-
 2
 
 Les polices municipales sont également tenues, en cas de besoin, de prêter aide, même en dehors de leur territoire, à la
@@ -186,6 +208,11 @@ Le département fixe par dispositions générales, en tenant compte de la durée
 
 Le Conseil d'Etat fixe pour le surplus le statut des aspirants. Il peut décider de les affilier à la Caisse de pensions de l'Etat
 de Vaud.
+
+Police
+
+133.11
+
 Art. 13
 Promesse solennelle
 1
@@ -199,11 +226,6 @@ qui pourrait lui porter perte ou dommage».
 fidélité les devoirs qui vous sont imposés, de vous conformer strictement aux lois, de maintenir et d'observer
 une discipline sévère, d'obéir scrupuleusement et ponctuellement aux ordres de vos chefs; enfin d'observer le
 secret le plus absolu sur les choses et affaires qui ne se doivent pas révéler».
-
-Police
-
-133.11
-
 Art. 14
 Promotions 5
 1
@@ -284,6 +306,11 @@ de la police cantonale celle des autres fonctionnaires de police.
 
 Cette mesure doit être ratifiée dès que possible par l'autorité d'engagement et de désignation, qui statue également sur le
 maintien ou la suppression totale ou partielle du salaire.
+
+133.11
+
+L. police cantonale
+
 3
 
 La décision de suspension préventive peut être contestée devant le tribunal et dans le délai prévu par la loi sur le
@@ -297,11 +324,6 @@ a. démission;
 b. retraite;
 c. invalidité totale et définitive ou décès;
 d. résiliation.
-
-133.11
-
-L. police cantonale
-
 Art. 18c
 Démission 5
 1
@@ -378,6 +400,9 @@ leur culpabilité.
 
 Les mêmes mesures peuvent être prises à l'égard des personnes dont l'identité est douteuse.
 
+133.11
+
+Police
 3
 
 En cas de refus de la personne, la décision d'un officier de police est nécessaire.
@@ -395,10 +420,6 @@ et appréhender l'auteur.
 2
 
 Les dispositions du Code de procédure pénale Asont réservées.
-
-133.11
-
-Police
 
 Art. 23
 Accès aux lieux ouverts au public
@@ -483,6 +504,11 @@ personnel de l'Etat de Vaud A.
 
 Elles sont associées directement et dès le départ à tout projet visant à modifier le statut des fonctionnaires de police
 assermentés ou ayant une incidence importante sur leurs conditions sociales, salariales ou professionnelles.
+
+133.11
+
+L. police cantonale
+
 Art. 29
 Négociation et médiation 5
 1
@@ -504,11 +530,6 @@ le règlement des conflits collectifs A.
 
 Selon la nature et l'importance du litige, les parties désignent un arbitre unique ou trois arbitres. Dans ce dernier cas,
 chaque partie désigne un arbitre. Les deux arbitres désignés choisissent un surarbitre.
-
-133.11
-
-L. police cantonale
-
 3
 
 La décision de l'instance arbitrale est contraignante pour les parties.
@@ -586,6 +607,11 @@ Celle-ci comprend:
 1. un état-major;
 2. des services spécialisés;
 3. des postes répartis dans le canton et chargés de la police générale.
+
+133.11
+
+Police
+
 d) Loyers des postes 2
 Art. 38
 1
@@ -607,10 +633,6 @@ Art. 40
 1
 A la demande d'une commune, la gendarmerie peut être chargée de tâches de police ressortissant aux autorités
 municipales.
-
-133.11
-
-Police
 2
 
 Le département fixe le montant de l'indemnité due à l'Etat de ce chef.
@@ -645,7 +667,7 @@ La police de sûreté accomplit son service en tenue civile.
 
 Chapitre VI
 
-Dispositions finales
+Dispositions transitoires et finales 8
 
 Art. 43
 Dispositions d'application
@@ -658,6 +680,11 @@ La loi sur l'organisation de la police cantonale du 26 mai 1943, modifiée par l
 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions
 publiques cantonales, par la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud et par les lois du 8
 septembre 1954 et du 19 novembre 1956 est abrogée.
+Art. 44a
+Disposition transitoire 8
+1
+Dans un délai de deux ans à compter de l'entrée en vigueur de l'article 1b, les frais d'intervention de la police cantonale
+liés à certaines manifestations peuvent faire l'objet d'une exonération décidée par le Conseil d'Etat.
 Art. 45
 Exécution et entrée en vigueur
 1
@@ -669,7 +696,7 @@ Tableau des modifications ( LPol )
 133.11
 
 en vigueur
-Etat au 15.06.2005
+Etat au 01.07.2009
 
 Loi sur la police cantonale (LPol)
 du 17.11.1975
@@ -917,9 +944,9 @@ Abrogation
 
 133.11-06
 
-modif. en
-
 (RA/FAO 2004 854)
+
+modif. en
 
 historique
 historique
@@ -962,9 +989,9 @@ Alinéa(s)
 
 133.11-07
 
-modif. en
-
 (RA/FAO 22.04.2005)
+
+modif. en
 
 historique
 
@@ -995,11 +1022,15 @@ Alinéa(s)
 
 133.11-08
 
+(RA/FAO 24.04.2009)
+
 modif. en
 
 historique
 
-(RA/FAO 24.04.2009)
+ev le 01.07.2009
+
+(RA/FAO 30.06.2009)
 
 bloc le 31.03.2009
 Actes liés
@@ -1008,12 +1039,11 @@ C6
 1b
 44a
 
+133.11-09
+
 Alinéa(s)
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
@@ -1023,6 +1053,20 @@ Introduction
 historique
 historique
 historique
+
+(RA/FAO 16.06.2009)
+
+modif. en
+bloc le 19.05.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 133.11
 
