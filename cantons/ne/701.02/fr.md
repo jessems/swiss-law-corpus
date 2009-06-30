@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2009-04-03"
-source: "https://www.lexfind.ch/tolv/56690/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/56692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi cantonale
 sur l'aménagement du territoire (RELCAT)
 
 Etat au
-3 avril 2009
+er
+1 juillet 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
@@ -42,20 +43,20 @@ Il peut notamment établir des directives.
 
 b) réserve
 
-Art. 22) Le Département de l'économie et le service de l'économie agricole
-sont chargés de l'application des articles 73 à 75 du règlement.
+Art. 22) Le Département de l'économie et le service de l'agriculture sont
+chargés de l'application des articles 73 à 75 du règlement.
 
 Services
 a) principe
 
-Art. 3 1Le service de l'aménagement du territoire (ci-après: le service) est
+Art. 33) 1Le service de l'aménagement du territoire (ci-après: le service) est
 l'organe d'exécution du département.
 2
 
 Il collabore avec les autres services concernés de l'administration cantonale,
 en particulier les services des ponts et chaussées, de la protection de
-l'environnement, de l'économie agricole, des forêts et de la protection des
-monuments et des sites, ainsi qu'avec l'architecte cantonal.
+l'environnement, de l'agriculture, des forêts et de la protection des monuments
+et des sites, ainsi qu'avec l'architecte cantonal.
 
 b) réserve
 
@@ -78,7 +79,9 @@ FO 1996 N 79
 1)
 RSN 701.0
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et R du 22 juin 2009 (FO 2009 N°25)
+3)
+Teneur selon R du 22 juin 2009 (FO 2009 N°25)
 
 1
 
@@ -253,13 +256,13 @@ Il est exprimé en pour-cent.
 Section 2: Gabarits (art. 59, al. 1, lettre c, LCAT)
 Objectif
 
-Art. 183) Les gabarits ont pour objectif de fixer les distances entre les
+Art. 184) Les gabarits ont pour objectif de fixer les distances entre les
 bâtiments en fonction de leur hauteur, de façon à assurer à chacun l'espace,
 l'ensoleillement et la lumière nécessaires.
 
 Définition
 
-Art. 194)
+Art. 195)
 
 1
 
@@ -282,11 +285,11 @@ cône.
 Champ
 d'application
 
-Art. 205) Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
+Art. 206) Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
 habitables, ainsi qu'aux murs de soutènement.
-3)
 4)
 5)
+6)
 
 4
 
@@ -296,27 +299,28 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 
 701.02
 Principes
-Art. 216) Les gabarits doivent être appliqués de façon à éviter des inégalités
+Art. 217) Les gabarits doivent être appliqués de façon à éviter des inégalités
 a) terrains inclinés
 entre les terrains inclinés et les terrains horizontaux.
 et horizontaux
 b) bâtiments en
 ordre contigu
 
-Art. 227) Pour l'application des gabarits, les bâtiments en ordre contigu sont
+Art. 228) Pour l'application des gabarits, les bâtiments en ordre contigu sont
 considérés comme formant une seule construction.
 
 c) implantation
 obligatoire
 
-Art. 238) Lorsqu'un plan d'affectation impose une implantation ou une bande
+Art. 239) Lorsqu'un plan d'affectation impose une implantation ou une bande
 d'implantation, les gabarits ne s'appliquent pas dans la direction concernée.
 
 d) croisement de
 gabarits
 
-9)
-Art. 24 Les traces des gabarits de deux bâtiments ne doivent pas se
+10)
+Les traces des gabarits de deux bâtiments ne doivent pas se
+Art. 24
 croiser, même si ceux-ci sont situés sur une même parcelle.
 
 Application des
@@ -325,13 +329,13 @@ a) direction
 générale
 d'application
 
-Art. 2510) En l'absence de dispositions communales, les gabarits s'appliquent
+Art. 2511) En l'absence de dispositions communales, les gabarits s'appliquent
 pour chaque façade en fonction des points cardinaux.
 2
 
 Les gabarits s'appliquent perpendiculairement aux façades.
 
-b) terrains inclinés Art. 2611)
+b) terrains inclinés Art. 2612)
 vers le sud
 
 1
@@ -344,7 +348,7 @@ Pour tracer le gabarit sud, on projette le terrain sur un plan horizontal dont l
 niveau est situé à la cote moyenne du pied de la façade sud sur terrain
 naturel.
 
-c) terrains inclinés Art. 2712)
+c) terrains inclinés Art. 2713)
 différemment
 
 Les principes définis à l'article 26 s'appliquent par analogie, selon la
@@ -352,7 +356,7 @@ direction de la façade principale.
 
 d) attache du plan
 
-Art. 2813)
+Art. 2814)
 
 1
 
@@ -378,17 +382,15 @@ alignement fictif correspondant à l'axe des rues conduisant à cette place.
 
 e) degrés
 
-Art. 2914)
+Art. 2915)
 
 1
 
 Le degré des gabarits est de 30°, 45°, 60° ou 75°.
 
-6)
+7)
 
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-8)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 9)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
@@ -402,7 +404,9 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 14)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-7)
+15)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+8)
 
 5
 
@@ -416,14 +420,14 @@ f) application au
 haut des
 bâtiments
 
-Art. 3015) Les gabarits s'attachent:
+Art. 3016) Les gabarits s'attachent:
 – pour les immeubles à toitures en pente, à la corniche et pour les toitures à
 la mansarde ou les retraits, à l'intersection des combles supérieurs avec la
 façade;
 – pour les bâtiments à toits plats, au dernier élément plein de la construction,
 y compris les parapets pleins.
 
-Règles applicables Art. 3116) 1Les gabarits, déterminés depuis la limite de la propriété ou l'axe
+Règles applicables Art. 3117) 1Les gabarits, déterminés depuis la limite de la propriété ou l'axe
 en fonction de la
 d'une rue sont, pour les bâtiments orientés au sud, les suivants:
 hauteur de
@@ -469,7 +473,7 @@ bâtiments
 d'exploitation en
 zone agricole
 
-17)
+18)
 
 1
 
@@ -481,7 +485,7 @@ gabarit est de 75° de tous côtés.
 Le gabarit de la zone adjacente s'applique en bordure de la zone
 d'urbanisation.
 
-Règles applicables Art. 3318) 1En présence d'un plan d'alignement, les
+Règles applicables Art. 3319) 1En présence d'un plan d'alignement, les
 en fonction de la
 s'appliquent:
 hauteur de
@@ -509,7 +513,7 @@ a) direction
 générale
 applicable
 
-19)
+20)
 
 1
 
@@ -528,24 +532,24 @@ cardinaux.
 
 Abrogé
 
-15)
+16)
 
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-17)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 18)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 19)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-16)
+20)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+17)
 
 6
 
 701.02
 b) degrés
 
-Art. 3520) Pour les bâtiments de moins de 20 m de hauteur de corniche, les
+Art. 3521) Pour les bâtiments de moins de 20 m de hauteur de corniche, les
 communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou par
 quartier, le degré des gabarits dans les limites de l'article 29 (degrés des
 gabarits) et en dérogation aux articles 31 et 33 (règles applicables en fonction
@@ -560,7 +564,7 @@ Le report en plan des gabarits d'une construction se calcule
 trigonométriquement en divisant la hauteur de corniche par la tangente de
 l'angle égal au degré des gabarits:
 
-21)
+22)
 
 –
 –
@@ -582,17 +586,17 @@ Pour les bâtiments à pignons, les gabarits doivent envelopper cet élément.
 b) en coupe ou en
 élévation
 
-Art. 3722) En coupe ou en élévation, le gabarit, représenté linéairement, est
+Art. 3723) En coupe ou en élévation, le gabarit, représenté linéairement, est
 l'une des lignes de plus grande pente du gabarit total.
 Schémas articles 18 à 37
 
-20)
+21)
 
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-22)
+23)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-21)
+22)
 
 7
 
@@ -707,7 +711,7 @@ collectives
 Art. 45 Sont considérées comme habitations
 constructions comportant plus de trois logements.
 
-23)
+24)
 
 collectives
 
@@ -755,7 +759,7 @@ du plan du
 Dans les cas de toits à la mansarde et de retrait, on prendra l'intersection des
 combles supérieurs avec la façade.
 
-23)
+24)
 
 Teneur selon A du 5 juillet 2006 (FO 2006 N° 51)
 
@@ -774,11 +778,11 @@ communale.
 
 Hauteur au faîte
 
-Art. 5024) Sauf cas particuliers, la hauteur au faîte se mesure à l'intersection
+Art. 5025) Sauf cas particuliers, la hauteur au faîte se mesure à l'intersection
 de la ligne du faîte avec le plan de la façade considérée.
 Exemples de cas particuliers
 
-24)
+25)
 
 16
 
@@ -970,9 +974,9 @@ Intérêt moratoire
 Les contributions qui ne sont pas payées à l'échéance du délai de paiement
 ou qui sont différées sont soumises à un intérêt moratoire dont le taux est celui
 fixé par le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196525).
+novembre 196526).
 
-25)
+26)
 
 er
 
@@ -1016,7 +1020,7 @@ normes de l'USPR (VSS).
 
 CHAPITRE 11
 Taxes d'administration
-26)
+27)
 
 Département
 
@@ -1033,7 +1037,7 @@ Le préavis du département concernant des plans spéciaux ou des
 plans de quartier fait l'objet d'une taxe d'administration à charge de la
 commune, d'un montant maximum de 5000 francs.
 
-27)
+28)
 
 1
 
@@ -1044,7 +1048,7 @@ La commune peut reporter la taxe d'administration sur les propriétaires.
 b) plans de
 quartier
 
-Art. 71b28) 1La taxe d'administration est calculée à raison d'une taxe de base
+Art. 71b29) 1La taxe d'administration est calculée à raison d'une taxe de base
 d'un montant de 500 francs par dossier et de 0,40 franc par m2 de surface
 constructible comprise dans le plan de quartier.
 2
@@ -1061,22 +1065,22 @@ une taxe d'administration complémentaire est due selon le temps consacré,
 aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
 ponts et chaussées pour l'année en cours.
 
-26)
+27)
 
 Teneur selon A du 20 février 2006 (FO 2006 N° 15) e t A du 24 mai 2006 (FO 2006 N° 39)
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
-28)
+29)
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
-27)
+28)
 
 20
 
 701.02
 c) plans spéciaux
 
-Art. 71c29) 1La taxe d'administration est calculée à raison d'une taxe de base
+Art. 71c30) 1La taxe d'administration est calculée à raison d'une taxe de base
 d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
 correspondant à:
 2
@@ -1113,7 +1117,7 @@ plans de
 quartier et de
 plans spéciaux
 
-Art. 71d30) En cas de modification d'un plan de quartier ou d'un plan spécial,
+Art. 71d31) En cas de modification d'un plan de quartier ou d'un plan spécial,
 la taxe d'administration est calculée selon le temps consacré, aux 80% du tarif
 "honoraires des bureaux d'études" prévu par le service des ponts et
 chaussées pour l'année en cours.
@@ -1131,8 +1135,8 @@ Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 73 Les intérêts peuvent être pris en charge, au sens de l'article 41, lettre
-b, LCAT, lorsque:
+Art. 7332) Les intérêts peuvent être pris en charge, au sens de l'article 41,
+lettre b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
 foncier rural, en particulier ceux relatifs à l'accaparement de terres et au
@@ -1143,24 +1147,26 @@ loi fédérale sur les crédits d'investissements dans l'agriculture et l'aide a
 exploitations paysannes;
 c) le requérant engage ses propres ressources financières autant qu'on peut
 l'attendre de lui;
-29)
+30)
 
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
-30)
+31)
 Introduit par A du 20 février 2006 (FO 2006 N° 15)
+32)
+Teneur selon R du 22 juin 2009 (FO 2009 N°25)
 
 21
 
 701.02
-d) la requête est introduite auprès du service de l'économie agricole avant la
+d) la requête est introduite auprès du service de l'agriculture avant la
 conclusion de la transaction immobilière.
 b) quant à
 l'emprunt
 
 Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
-loi fédérale sur le droit foncier rural, du 4 octobre 199131), jusqu'à concurrence
+loi fédérale sur le droit foncier rural, du 4 octobre 199133), jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1188,7 +1194,7 @@ l'aide.
 
 Gestion
 
-Art. 76)32 Le fonds est géré par le Département de la justice, de la sécurité et
+Art. 76)34 Le fonds est géré par le Département de la justice, de la sécurité et
 des finances.
 
 Subventionnement Art. 77 Les études relatives aux plans d'aménagement communaux peuvent
@@ -1223,13 +1229,13 @@ Disposition
 abrogée
 
 Art. 80 Le règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 1er avril 199233), est abrogé.
+territoire (RELCAT), du 1er avril 199235), est abrogé.
 
 Entrée en vigueur
 
 Art. 81
 
-31)
+33)
 
 1
 
@@ -1243,9 +1249,9 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 
 RS 211.412.11
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-33)
+35)
 RLN XVI 314
-32)
+34)
 
 aux
 
@@ -1257,13 +1263,13 @@ neuchâteloise
 
 Disposition transitoire à la modification du 30 mars 2009
 
-34)
+36)
 
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-34)
+36)
 
 FO 2009 N° 13
 
