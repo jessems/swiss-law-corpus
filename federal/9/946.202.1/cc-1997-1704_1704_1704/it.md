@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20090101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° gennaio 2009)
+del 25 giugno 1997 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -167,17 +167,18 @@ loro sistemi vettori;
 
 b.
 
-l’esportatore è stato informato dalla SECO che i beni potrebbero essere destinati, totalmente o parzialmente, a uno degli scopi menzionati nella lettera a.
+l’esportatore è stato informato dalla SECO che i beni potrebbero essere
+destinati, totalmente o parzialmente, a uno degli scopi menzionati nella lettera a.
 
 2 L’obbligo di notifica di cui al capoverso 1 si applica pure ai beni degli allegati 2 e 3
 
 per i quali è già stato rilasciato un permesso d’esportazione o per i quali sono previste
 agevolazioni o deroghe all’obbligo del permesso.
-3 Nei 14 giorni che seguono la notifica, i beni possono essere esportati solo con l’ap-
+3 Nei 14 giorni che seguono la notifica, i beni possono essere esportati solo con
 
-provazione della SECO. La SECO verifica se l’esportazione è compatibile con l’articolo 7 della legge federale del 13 dicembre 19969 sul materiale bellico. Se il termine
-di 14 giorni non è sufficiente, può ordinare un divieto d’esportazione provvisorio o
-altri provvedimenti cautelari.
+l’approvazione della SECO. La SECO verifica se l’esportazione è compatibile con
+l’articolo 7 della legge federale del 13 dicembre 19969 sul materiale bellico. Se il
+termine di 14 giorni non è sufficiente, può ordinare un divieto d’esportazione provvisorio o altri provvedimenti cautelari.
 Art. 5
 
 Condizioni per il rilascio di un permesso individuale
@@ -222,7 +223,8 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 Commercio
 
-f.11 per l’esportazione di armi da fuoco12, relativi accessori e parti, nonché munizioni o elementi di munizioni: un permesso d’importazione dello Stato di
+f.11 per l’esportazione di armi da fuoco 12 , relativi accessori e parti, nonché
+munizioni o elementi di munizioni: un permesso d’importazione dello Stato di
 destinazione, sempreché il destinatario non sia un Governo estero o
 un’azienda che agisce per conto di quest’ultimo; al posto di un permesso
 d’importazione può essere fornita una prova che un permesso d’importazione
@@ -369,7 +371,7 @@ Commercio
 della legge federale del 13 dicembre 199621 sul materiale bellico, della
 legge federale del 25 giugno 198222 sulle misure economiche esterne o
 della legge federale del 21 marzo 200323 sull’energia nucleare; o
-3. ...24
+3. …24
 2 Se del caso, il PGO o il PGS è rifiutato per un anno. In casi motivati tale durata può
 
 essere ridotta a sei mesi.25
@@ -841,13 +843,22 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 O sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegati 1–357
+Allegati 1–257
+(art. 3 cpv. 1)
+Allegato 358
 (art. 3 cpv. 1)
 
 57
 
-I testi di questi allegati 1–3 non sono pubblicati nella RU (vedi RU 2008 569).
+58
+
+I testi di questi all. non sono pubblicati nella RU (vedi RU 2009 2647).
 Gli allegati sono disponibili su Internet al seguente indirizzo: www.seco.admin.ch
+[Temi/Politica economica esterna/Controlli delle esportazioni/Beni a duplice impiego].
+Pubblicazioni in estratto degli allegati possono essere chieste alla SECO, settore controlli
+all’esportazione/beni a duplice impiego. Fa fede il testo su Internet.
+Il testo di questo all. non é pubblicato nella RU (vedi RU 2008 569).
+L'all. é disponibile su Internet al seguente indirizzo: www.seco.admin.ch
 [Temi/Politica economica esterna/Controlli delle esportazioni/Beni a duplice impiego].
 Pubblicazioni in estratto degli allegati possono essere chieste alla SECO, settore controlli
 all’esportazione/beni a duplice impiego. Fa fede il testo su Internet.
@@ -858,7 +869,7 @@ all’esportazione/beni a duplice impiego. Fa fede il testo su Internet.
 
 Commercio
 
-Allegato 458
+Allegato 459
 (art. 8 e 13)
 
 Elenco degli Stati di cui agli articoli 8 e 13
@@ -892,7 +903,7 @@ Turchia
 Ucraina
 Ungheria
 
-58
+59
 
 14
 
@@ -902,15 +913,15 @@ Nuovo testo giusta il n. I dell’O del DFE del 1° lug. 2005, in vigore dal 1°
 O sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegato 559
+Allegato 560
 (art. 3 cpv. 1)
 
 Beni non soggetti ai controlli delle esportazioni concordati
 a livello internazionale
 
-59
 60
 61
+62
 
 1.
 
@@ -919,11 +930,11 @@ munizioni conformemente alla legge del 20 giugno 1997 sulle armi che non
 sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3
 della presente ordinanza. Fanno eccezione, nel commercio non professionale,
 pugnali e coltelli conformemente all’articolo 7 capoverso 2 dell’ordinanza del
-21 settembre 199860 sulle armi.
+21 settembre 199861 sulle armi.
 
 2.
 
-Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197761
+Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197762
 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e
 agli allegati 2 e 3 della presente ordinanza.
 
@@ -943,51 +954,51 @@ RS 941.41
 
 Commercio
 
-Allegato 662
+Allegato 663
 (art. 13 cpv. 4)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-62
 63
 64
 65
 66
 67
+68
 
 16
 
 a.
 
-l’Accordo del 26 ottobre 200463 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200464 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 2004 64 sotto forma di scambio di lettere tra il
+l’Accordo del 26 ottobre 2004 65 sotto forma di scambio di lettere tra il
 Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
 comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200465 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200466 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200566 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200567 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis
 di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la
 Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200867 tra la Confederazione Svizzera, l’Unione
+il Protocollo del 28 febbraio 200868 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
