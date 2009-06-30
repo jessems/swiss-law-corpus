@@ -1,358 +1,668 @@
 ---
 jurisdiction: "NE"
 number: "561.10"
-title: "Règlement d'exécution de la loi sur la police cantonale"
+title: "Règlement d'exécution de la loi sur la police neuchâteloise"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/62407/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/62408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11797"
 format: "pdf"
 ---
 
 561.10
-25
+13
 mai
-2005
+2009
 
 Règlement d'exécution
-de la loi sur la police cantonale
+de la loi sur la police neuchâteloise
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la police cantonale, du 23 mars 19881);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité,
+vu la loi sur la police neuchâteloise (LPol), du 20 février 20071;
+considérant que les titres et fonctions dans le présent règlement s'entendent
+aussi bien au masculin qu'au féminin;
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+sécurité et des finances,
 arrête:
 
-TITRE PREMIER
-Généralités
+TITRE I
+Dispositions générales
 CHAPITRE PREMIER
-Autorités compétentes
-Autorités
-compétentes
+Conseils de sécurité publique
+1. Conseil
+cantonal de
+sécurité
+publique
 
-Article premier
-cantonale.
-
-1
-
-Le Conseil d'Etat exerce la haute surveillance sur la police
-
+Article premier 1Le Conseil cantonal de sécurité publique (ci-après: Conseil
+cantonal) est composé de:
+a) le chef du Département de la justice, de la sécurité et des finances (ciaprès: le département) qui le préside;
+b) les conseillers communaux responsables de la sécurité publique des
+communes de plus de 10.000 habitants;
+c) les présidents des Conseils régionaux de sécurité publique;
+d) le procureur général;
+e) un représentant du milieux scolaire;
+f) un représentant des associations de personnes âgées;
+g) un représentant du milieu de l’aide à l’intégration des étrangers;
+h) un représentant des associations des commerçants;
+i) un représentant de l'économie;
+j) un représentant du domaine des infrastructures publiques;
+k) un représentant du milieu de la jeunesse.
 2
 
-La police cantonale est placée sous l'autorité du département en charge de la
-division de la sécurité (ci-après: le département).
+Le commandant de la police neuchâteloise ainsi qu’un représentant des
+associations professionnelles de la police neuchâteloise participent au Conseil
+cantonal avec voix consultative.
 3
 
-Dans l'exercice de ses tâches de police judiciaire, la police cantonale relève
-du ou de la magistrat-e désigné-e par le code de procédure pénale.
+Le chef du département peut compléter le Conseil cantonal par des directeurs
+de la sécurité publique des communes ayant signé un contrat de prestations et
+ce jusqu'à la constitution des Conseils régionaux de sécurité.
+o
 
-CHAPITRE 2
-Missions et réquisitions
-Missions
-
-Art. 2 Les missions essentielles de la police cantonale sont fixées par la loi.
-
-Réquisitions:
-1. Forme
-
-Art. 3 1Les autorités désignées à l'article 5, alinéa 1, de la loi sur la police
-cantonale exercent leur droit de requérir la police cantonale en s'adressant par
-écrit au ou à la commandant-e de la police cantonale.
-2
-
-Les autres départements, au sens de l'article 5, alinéa 2, de la loi sur la police
-cantonale, s'adressent par écrit au département qui transmet au ou à la
-commandant-e de la police cantonale; en cas de contestations, le Conseil
-d'Etat statue.
-2. Objet
-
-Art. 4 La réquisition doit mentionner l'objet sur lequel elle porte, la base
-légale sur laquelle elle se fonde, ainsi que la mission confiée à la police
-cantonale.
-
-FO 2005 No 40
-1)
+FO 2009 N 19
+1
 RSN 561.1
 
 1
 
 561.10
-3. Exécution
+Règlement interne
 
-Art. 5 A réception de la réquisition, le ou la commandant-e de la police
-cantonale donne les ordres nécessaires aux personnes chargées de son
-exécution.
+Art. 2 Le Conseil cantonal peut décider de son fonctionnement par le biais
+d’un règlement interne.
 
-4. Rapport
+Réunion
 
-Art. 6 Lorsque l'enquête ou les mesures ordonnées sont exécutées, le ou la
-commandant-e de la police cantonale adresse un rapport à l'auteur de la
-réquisition.
+Art. 3
 
-CHAPITRE 3
-Information et collaboration avec les tiers
+1
+
+Le Conseil cantonal se réunit au moins une fois par semestre.
+
+2
+
+Il peut en outre se réunir à la demande de l’un de ses membres avec l’accord
+de son président.
+
+Compétences
+
+Art. 4 Outre les compétences découlant de la loi sur la police neuchâteloise,
+du 20 février 2007 (ci-après: LPol), le Conseil cantonal traite, dans la
+perspective d'une approche globale de la sécurité publique, des tâches
+suivantes:
+a) préavise le découpage régional des Conseils régionaux de sécurité
+publique et leur composition;
+b) propose annuellement des objectifs de sécurité publique en appréciant
+notamment leurs incidences institutionnelles, organisationnelles et
+financières;
+c) propose des modifications du catalogue des tâches de la police
+neuchâteloise;
+d) s’informe régulièrement de l’évolution de la sécurité dans le canton;
+e) préavise les modalités d’exécution des remboursements des frais de la
+police neuchâteloise lors d’importants services d’ordre ou de protection.
+
+2. Conseil régional Art. 5 1Plusieurs communes d’une même région, mais au minimum cinq,
+de sécurité
+peuvent constituer un Conseil régional de sécurité publique (ci-après: Conseil
+publique
+
+régional).
+2
+
+Une région est définie par le regroupement géographique de communes sur le
+territoire cantonal et tient compte des projets régionaux communs.
+
+Composition
+
+Art. 6 1Un Conseil régional regroupe les conseillers communaux
+responsables de la sécurité publique des communes concernées.
+2
+
+Le Conseil régional élit un président pour chaque période législative
+cantonale.
+
+3
+
+Il peut solliciter l’intervention de partenaires, privés ou publics, dont les
+compétences peuvent être utiles aux réflexions concernant la sécurité
+publique.
+
+Réunion
+
+Art. 7
+
+1
+
+Chaque Conseil régional se réunit au moins une fois par semestre.
+
+2
+
+Il se réunit, en outre, à la demande de l’un de ses membres avec l’accord de
+son président.
+Règlement interne
+
+2
+
+Art. 8 Le Conseil régional peut décider de son fonctionnement par le biais
+d’un règlement interne.
+
+561.10
+CHAPITRE 2
+Tâches de police communale
+Section1: prestations payantes
+Compétences
+
+Art. 9 Le commandant de la police neuchâteloise définit le caractère onéreux
+des engagements de la police neuchâteloise dans les domaines de police de
+circulation et de proximité, lorsque ceux-ci dépassent quelques interventions
+isolées au sens de l’article 41, alinéa 3, LPol.
+
+Définition
+
+Art. 10 Lorsque la police neuchâteloise intervient à plus de six reprises
+durant les douze derniers mois écoulés dans les domaines de police de
+circulation et de proximité, tels que définis dans le catalogue des tâches
+annexé2), elle facture ses engagements supplémentaires à la commune.
+
 Information
 
-Art. 7 1En collaboration avec le ou la commandant-e de la police cantonale, le
-ou la chef-fe du département veille à assurer auprès du public une information
-aussi large que possible sur les missions et les activités de la police cantonale.
-2
+Art. 11 La police neuchâteloise informe les communes dans les plus brefs
+délais et par écrit de l'éventuelle participation financière à l’intervention.
 
-A cet effet, il ou elle peut notamment:
+Facturation
 
-a) présenter les diverses activités accomplies au sein de la police cantonale
-en organisant des conférences, des journées portes-ouvertes, etc.;
-b) avertir la population en cas de danger (vols ou cambriolages en série,
-accidents graves, pollutions, catastrophes, etc.), la renseigner sur les
-mesures prises ou à prendre et lui communiquer les résultats obtenus.
-Collaboration avec Art. 8
-les tiers
+Art. 12 Les interventions sont alors facturées sur la base de l’arrêté
+d’exécution de la loi du 10 novembre 1920 concernant les émoluments, du 7
+janvier 19213).
 
-Dans un but éducatif et préventif, la police cantonale peut collaborer
-avec des organismes publics ou privés, tels que des établissements
-d'enseignement ou des associations spécialisées, notamment en matière de
-prévention des accidents de la circulation routière, de vols ou de cambriolages,
-de lutte contre les stupéfiants, de risques de pollution, etc.
+Section2: manifestations extraordinaires
+Modalité de la
+convention
 
-Opérations
-menées avec les
-polices locales
+Art. 13 La convention relative à l’intervention de la police neuchâteloise lors
+de manifestations extraordinaires autorisées par la commune au sens de
+l’article 45 LPol doit être signée par le Conseil communal et par le
+commandant de la police neuchâteloise.
 
-Art. 9 Lorsque la police cantonale est appelée à intervenir en tant que police
-judiciaire, elle prend la direction des opérations menées conjointement avec
-les polices locales.
+Facturation
+
+Art. 14 La rémunération des prestations de la police neuchâteloise
+commandées par la commune est calculée:
+a) sur la base de l’arrêté d’exécution de la loi du 10 novembre 1920
+concernant les émoluments, du 7 janvier 1921, pour les communes n’ayant
+pas déclaré leur intention d’adhérer au projet de police unique;
+b) sur la base du coût moyen du policier, pour les communes ayant déclaré
+leur intention d’adhérer au projet de police unique.
 
 TITRE II
-Organisation
+Principes régissant les activités de la police neuchâteloise
 CHAPITRE PREMIER
-Police cantonale
-Commandant-e:
-1. Nomination et
-subordination
+Principes généraux
+Déontologie
 
-Art. 10 1Le ou la commandant-e de la police cantonale est nommé-e par le
-Conseil d'Etat qui fixe le statut de sa fonction.
+Art. 15 1Les membres de la police neuchâteloise doivent faire preuve
+d'initiative et exécuter consciencieusement les ordres qui leur sont donnés.
 2
 
-Il ou elle est directement subordonné-e au ou à la chef-fe du département.
+Ils appliquent en tout temps les règles du code de déontologie de la police
+neuchâteloise et les directives internes édictées par le commandant.
+2)
+3)
 
-3
-
-Les compétences des autorités judiciaires sont réservées en vertu du code de
-procédure pénale.
-2. Tâches
-
-Art. 11 1Ses tâches sont définies dans un cahier des charges arrêté par le ou
-la chef-fe du département.
-2
-
-Il ou elle dirige et coordonne les activités des sections de la police cantonale,
-constituées par la gendarmerie, la police de sûreté et les services généraux.
-
-2
-
-561.10
-3
-
-En accord avec le ou la chef-fe du département, il ou elle établit les directives
-nécessaires au bon fonctionnement des sections.
-Etat-major
-
-Art. 12 1Le ou la commandant-e de la police cantonale dispose d'un étatmajor constitué par:
-a) son adjoint-e;
-b) le ou la commandant-e de la gendarmerie;
-c) le ou la chef-fe de la police de sûreté;
-d) le ou la chef-fe des services généraux.
-2
-
-Sur décision du ou de la commandant-e de la police cantonale, l'état-major
-peut être élargi selon les besoins.
-Adjoint-e du ou de
-la commandant-e
-de la police
-cantonale:
-1. Nomination et
-subordination
-
-Art. 13 1L'adjoint-e du commandant de la police cantonale est nommé-e par
-le Conseil d'Etat qui fixe le statut de sa fonction.
-2
-
-Il ou elle est directement subordonné-e au ou à la commandant-e de la police
-cantonale dont il ou elle reçoit les ordres.
-3
-
-Les compétences des autorités judiciaires sont réservées en vertu du code de
-procédure pénale.
-2. Tâches
-
-Art. 14 1Ses tâches sont définies dans un cahier des charges arrêté par le ou
-la chef-fe du département.
-2
-
-Il ou elle assiste le ou la commandant-e de la police cantonale dans ses
-tâches et est appelé-e à le ou la remplacer en cas d'absence.
-3
-
-Il ou elle dirige et coordonne les activités des entités qui lui sont directement
-subordonnées, en particulier le groupe d'intervention, le bureau de l'instruction,
-le bureau des armes et de prévention ainsi que du domaine de la
-psychocriminologie.
-3
-
-Il ou elle coordonne les activités du service de presse et fonctionne comme
-porte-parole de la police cantonale.
-Membres de la
-police cantonale
-
-Art. 15
-
-1
-
-Les membres de la police cantonale sont:
-
-a) les officiers ou officières de police;
-b) les fonctionnaires de police;
-c) les cadres et le personnel des services généraux;
-d) les aspirant-e-s de la gendarmerie et de la police de sûreté.
-2
-
-Sont officiers ou officières de la police, le ou la commandant-e de la police
-cantonale, l'adjoint-e du ou de la commandant-e de la police cantonale, le ou la
-commandant-e de la gendarmerie, le ou la chef-fe de la police de sûreté, les
-officiers ou officières de la gendarmerie, les commissaires de la police de
-sûreté, et le ou la chef-fe du service de documentation et de signalements.
-3
-
-Sont fonctionnaires de police les autres membres de la police cantonale ayant
-une formation de policier-ère et les assistant-e-s de police.
-Habillement,
-équipement et
-armement
-
-Art. 16 1Sur la proposition du ou de la commandant-e de la police cantonale,
-le département détermine l'habillement et l'équipement dont disposent les
-membres de la police cantonale.
+non publié
+RSN 152.150.10
 
 3
 
 561.10
+Collaboration
+
+Art. 16 1Indépendamment de leur appartenance à une unité ou à un service,
+tous les membres de la police neuchâteloise ont l'obligation de s'entraider et
+de collaborer.
 2
 
-Sur la proposition du ou de la chef-fe du département, le Conseil d'Etat
-détermine l'armement et les munitions qui sont remis aux membres de la
-police cantonale.
+Ils privilégient, dans toute la mesure du possible, l'intérêt de l'Etat plutôt que
+leur intérêt personnel.
+Secret de fonction
 
-CHAPITRE 2
-Gendarmerie
-Commandant-e:
-1. Nomination et
-subordination
-
-Art. 17 1Le ou la commandant-e de la gendarmerie est nommé-e par le
-Conseil d'Etat qui fixe le statut de sa fonction.
+Art. 17 1Les membres de la police neuchâteloise sont soumis au secret de
+fonction conformément à l'article 20 de la loi sur le statut de la fonction
+publique, du 28 juin 19954) (ci-après LSt).
 2
 
-Il ou elle est directement subordonné-e au ou à la commandant-e de la police
-cantonale dont il ou elle reçoit les ordres.
+Ils ne peuvent déposer en justice en qualité de parties, de témoins ou
+d'experts, sur des faits dont ils ont eu connaissance dans leur activité officielle
+qu'avec l'autorisation écrite du Conseil d'Etat.
+
 3
 
-Les compétences des autorités judiciaires sont réservées en vertu du code de
-procédure pénale.
-2. Tâches
-
-Art. 18 1Ses tâches sont définies dans un cahier des charges arrêté par le ou
-la chef-fe du département.
-2
-
-Il ou elle commande la gendarmerie et veille à la collaboration avec les autres
-sections.
-Etat-major
-
-Art. 19 1Le ou la commandant-e de la gendarmerie dispose d'un état-major
-constitué par les officiers et officières de la gendarmerie ainsi que d'un sousofficier supérieur d'état-major.
-2
-
-Sur décision du ou de la commandant-e de la gendarmerie, l'état-major peut
-être élargi selon les besoins.
-Arrondissements
-
-Brigades
-
-Art. 20 La gendarmerie est répartie sur l'ensemble du territoire cantonal qui
-est divisé en deux arrondissements couvrant les districts suivants:
-a) Ier arrondissement:
-
-districts de Neuchâtel, de Boudry et du Val-deTravers;
-
-b) IIe arrondissement:
-
-districts du Val-de-Ruz, du Locle et de La Chaux-deFonds.
-
-Art. 21
-
-1
-
-La gendarmerie est constituée en brigades:
-
-a) les 1e, 2e et 3e brigades (Ier arrondissement);
-b) les 4e, 5e et 6e brigades (IIe arrondissement);
-c) la 7e brigade (police de la circulation);
-d) la 8e brigade (éducation routière);
-e) le groupe d'intervention permanent; celui-ci est directement subordonné à
-l'adjoint-e du ou de la commandant-e de la police cantonale.
-2
-
-Selon les besoins, des spécialistes provenant des diverses brigades peuvent
-être constitués en groupes.
-Postes
+L'audition des auteurs de rapports et de dénonciations par les juridictions
+pénales du canton n'est pas soumise à l'autorisation.
 
 4
 
-Art. 22 1Le ou la chef-fe du département, sur proposition du ou de la
-commandant-e de la police cantonale, fixe le nombre, le lieu et les effectifs des
-postes, selon les besoins du service.
+Les conséquences du droit de certaines autorités de requérir la police
+neuchâteloise sont réservées; il en est de même des dispositions sur la
+protection de la personnalité.
+Légitimation
 
-561.10
+Art. 18 1Conformément à l'article 54 LPol, les agents et les assistants de
+sécurité publique déclinent leur identité sur demande d'une personne
+interpellée.
 2
 
-Les postes collaborent entre eux et s'entraident mutuellement selon les
-nécessités du service.
-Hiérarchie
+Lors d'interventions particulières prévues par le commandant de la police
+neuchâteloise, ils s'identifient uniquement par le biais de leur numéro de
+matricule.
+Communication de Art. 19 1Conformément aux articles 14 et 20 de la loi cantonale sur la
+données policières protection des données (ci-après, LCPD), du 30 septembre 20085), la police
+à des tiers
 
-Art. 23
+neuchâteloise est habilitée à transférer des données personnelles à toute
+autorité de poursuite pénale fédérale, cantonale, communale ou étrangère,
+pour autant que la communication soit nécessaire à l'accomplissement de
+tâches de police.
+2
+
+Elle ne peut communiquer des informations à un autre département de
+l'administration cantonale ou à des tiers justifiant d'un intérêt légitime que
+moyennant l'autorisation du commandant de la police neuchâteloise.
+Effacement des
+Art. 20 1Conformément à l'article 31 LCPD, sur demande
+données policières personne mise formellement hors de cause, le commandant
+
+écrite d'une
+de la police
+neuchâteloise ou son collaborateur désigné par lui, ordonne la destruction des
+pièces du dossier, ainsi que du matériel photographique et dactyloscopique
+recueilli.
+
+2
+
+Conformément aux dispositions de la LCPD, aussi longtemps que la
+conservation des données représente un intérêt pour la poursuite pénale, le
+commandant en refuse la destruction.
+
+4)
+5)
+
+4
+
+RSN 152.510
+RSN 150.30
+
+561.10
+Information
+
+Art. 21 1En collaboration avec le commandant de la police neuchâteloise, le
+chef du département veille à assurer auprès du public une information aussi
+large que possible sur les missions et les activités de la police neuchâteloise.
+2
+
+A cet effet, il peut notamment:
+
+a) présenter les diverses activités accomplies au sein de la police
+neuchâteloise en organisant des conférences, des journées portesouvertes, etc.;
+b) avertir la population en cas de danger (vols ou cambriolages en série,
+accidents graves, pollutions, catastrophes, etc.), la renseigner sur les
+mesures prises ou à prendre et lui communiquer les résultats obtenus.
+3
+
+En matière de police judiciaire, la police neuchâteloise applique les directives
+émises par le procureur général.
+
+CHAPITRE 2
+Mesures policières
+Contrôle d'identité
+
+Art. 22 1Les agents de la police neuchâteloise ont le droit d'exiger de toute
+personne qu'ils interpellent dans l'exercice de leurs fonctions, qu'elle justifie
+son identité.
+2
+
+Le contrôle d'identité doit être effectué pour des raisons objectives et
+sérieuses.
+
+3
+
+Si la personne n'est pas en mesure de justifier son identité et qu'un contrôle
+se révèle nécessaire, elle peut être conduite dans un poste de police pour y
+être identifiée.
+
+4
+
+Cette identification doit être menée dans les plus brefs délais. Une fois cette
+formalité accomplie, la personne quitte les locaux de police.
+
+Mesures sur la
+personne
+
+Art. 23 Les personnes dont l'identité n'arrive pas à être établie à satisfaction,
+en particulier lorsque ces personnes sont soupçonnées de donner des
+indications inexactes, peuvent être soumises à des mesures d'identification
+telles que prise de photographies, d'empreintes ou d'un frottis de la muqueuse
+jugale, propres à établir leur identité.
+
+Contrôles des
+véhicules et des
+contenants
+
+Art. 24 Dans le cadre des missions de sécurité publique, les véhicules et
+contenants susceptibles de renfermer des objets de provenance délictueuse
+ainsi que des objets ayant servi ou devant servir à commettre des infractions
+peuvent être fouillés.
+
+Prise de
+déclarations
+
+Art. 25 Les agents de la police neuchâteloise recueillent les déclarations des
+personnes pouvant fournir des informations utiles à la prévention d'un danger
+ou à la cessation d'une perturbation de l'ordre et/ou de la sécurité publics.
+
+Fouille des
+personnes
+
+Art. 26
+qui:
 
 1
 
-Dans la gendarmerie, la hiérarchie s'établit comme suit:
+Les agents de la police neuchâteloise peuvent fouiller les personnes
 
-a) commandant-e de la gendarmerie: major ou lieutenant-colonel;
-b) adjoint-e du ou de la commandant-e de la gendarmerie: capitaine ou major;
-c) chef-fe de la police de la circulation et chef-fe-s d'arrondissement:
-lieutenants ou premiers-lieutenants;
-d) sous-officier supérieur d'état-major: sergent-major chef-fe ou adjudant;
-e) remplaçant-e-s des chef-fe-s de la police de la circulation
-d'arrondissement, avec le titre de chef-fe de brigade: adjudants;
+a) sont arrêtées ou mises à disposition d'un officier de police en vue de leur
+arrestation;
+b) sont soupçonnées d'avoir commis un crime ou un délit et de détenir le
+produit de leur infraction ou les instruments de sa commission;
+5
 
-et
-
-f) chef-fe-s de brigade: sergents-majors chef-fe-s;
-g) remplaçant-e-s de chef-fe-s de brigade, cité-e-s sous lettre e: sergentsmajors chef-fe-s;
-h) remplaçant-e-s de chef-fe-s de brigade cité-e-s sous lettre f: sergentsmajors;
-i) chef-fe des routes, chef-fe technique de la circulation routière, et
-remplaçant-e-s de chef-fe-s de poste, cité-e-s sous lettre g: sergentsmajors;
-j) chef-fe-s de poste, chef-fe-s de groupe et remplaçant-e du chef ou de la
-cheffe de la brigade d'éducation routière: sergents-chef-fe-s;
-k) sans commandement: sergents, caporaux, appointé-e-s, gendarmes,
-assistant-e-s de police, aspirant-e-s-gendarmes.
+561.10
+c) sont soupçonnées de porter des armes;
+d) sont inconscientes, en état de détresse ou décédées, si la fouille est
+nécessaire pour établir leur identité.
 2
 
-Le Conseil d'Etat peut, à titre personnel et exceptionnel, promouvoir un ou
-une collaborateur-trice à un grade supérieur à celui prévu pour la fonction qu'il
-ou elle occupe.
-Missions
+Ils peuvent fouiller, si des raisons de sécurité le justifient, les personnes
+retenues aux fins de vérification d'identité.
+3
 
-Art. 24
+Lorsqu'elle s'avère nécessaire, la fouille doit être adaptée aux circonstances
+et être aussi prévenante et décente que possible.
+4
+
+Sauf si la sécurité immédiate l'exige, les personnes fouillées ne doivent l'être
+que par des fonctionnaires de police de même sexe.
+
+Personne
+Art. 27 1Une personne dont la capacité de discernement est altérée et qui
+dangereuse pour représente un danger pour elle-même ou pour autrui, ou qui perturbe l'ordre
+elle-même ou pour
+public, peut être placée dans les cellules de la police sur ordre d'un officier de
+autrui, ou
+perturbant l'ordre police, pour la durée la plus brève possible.
+public
+2
+
+Elle est examinée sans délai par un médecin. Au surplus, l'arrêté concernant
+l'assistance médicale aux personnes privées de leur liberté, du 7 novembre
+19846), s'applique.
+
+Menottage
+
+Art. 28 En principe, tout individu interpellé ou arrêté par un agent de la police
+neuchâteloise doit être menotté. En fonction des circonstances, des risques de
+fuite et de danger, l'agent évalue s'il peut être renoncé au menottage.
+
+Directives internes
+
+Art. 29 Les mesures policières sont précisées par le commandant de la
+police neuchâteloise qui édicte des directives internes.
+
+CHAPITRE 3
+Réquisitions
+Forme
+
+Art. 30 1Les autorités désignées à l'article 18 alinéa 1 LPol exercent leur droit
+de requérir la police neuchâteloise en s'adressant par écrit au commandant de
+la police neuchâteloise.
+2
+
+Les autres départements, au sens de l'article 18 alinéa 2 LPol, s'adressent par
+écrit au département qui transmet au commandant de la police neuchâteloise;
+en cas de contestations, le Conseil d'Etat statue.
+
+3
+
+En cas d'urgence, les autorités désignées à l'article 18 alinéas 1 et 2 LPol
+peuvent requérir la police neuchâteloise par simple courrier électronique. La
+demande formelle sera adressée à l'autorité compétente dans les plus brefs
+délais.
+
+Objet
+
+Art. 31 La réquisition doit mentionner l'objet sur lequel elle porte, la base
+légale sur laquelle elle se fonde, ainsi que la mission confiée à la police
+neuchâteloise.
+
+Exécution
+
+Art. 32 A réception de la réquisition, le commandant de la police
+neuchâteloise donne les ordres nécessaires aux personnes chargées de son
+exécution.
+6)
+
+6
+
+RSN 352.2
+
+561.10
+Rapport
+
+Art. 33 Lorsque l'enquête ou les mesures ordonnées sont exécutées, le
+commandant de la police neuchâteloise adresse un rapport à l'auteur de la
+réquisition.
+
+TITRE III
+Organisation
+CHAPITRE PREMIER
+Police neuchâteloise
+Autorité
+compétente
+
+Art. 34 La police neuchâteloise est placée sous l'autorité du département en
+charge de la division de la sécurité.
+
+Commandant
+1. Nomination et
+subordination
+
+Art. 35 1Le commandant de la police neuchâteloise est nommé par le Conseil
+d'Etat qui fixe le statut de sa fonction. Il porte le grade de colonel.
+2
+
+Il est directement subordonné au chef du département.
+
+2. Tâches
+
+Art. 36 1Ses tâches sont définies dans un cahier des charges arrêté par le
+chef du département.
+2
+
+En accord avec le chef du département, il établit les directives nécessaires au
+bon fonctionnement des entités qui lui sont subordonnées.
+3. Remplacement
+
+Art. 37 En cas d'absence du commandant de la police neuchâteloise, celui-ci
+désigne son remplaçant parmi les membres du comité de direction.
+
+Adjoint du
+commandant:
+1. Nomination et
+subordination
+
+Art. 38 1L'adjoint du commandant de la police neuchâteloise est nommé par
+le Conseil d'Etat qui fixe le statut de sa fonction. Il porte le grade de
+commissaire divisionnaire.
+2
+
+Il est directement subordonné au commandant de la police neuchâteloise dont
+il reçoit les ordres.
+
+2. Tâches
+
+Art. 39 1Ses tâches sont définies dans un cahier des charges arrêté par le
+chef du département.
+2
+
+Il dirige le service de planification et de l'information. Il coordonne les activités
+du service de presse et fonctionne comme porte-parole de la police
+neuchâteloise
+
+Comité de
+direction
+
+Art. 40 1Le comité de direction de la police neuchâteloise est composé
+comme suit:
+a) le commandant;
+b) l'adjoint du commandant;
+c) le chef de l'État-major opérationnel;
+d) le chef de la police judiciaire.
+2
+
+Sur décision du commandant de la police neuchâteloise, le comité de
+direction peut être élargi selon les besoins.
+
+7
+
+561.10
+3
+
+Le comité de direction traite des questions stratégiques du service de la police
+neuchâteloise, notamment dans le cadre des relations avec le chef de
+département et le pouvoir judiciaire.
+
+Direction de la
+police
+neuchâteloise
+
+Art. 41 1Le commandant, ou son remplaçant, réunit hebdomadairement la
+direction de la police neuchâteloise qui comprend:
+a) l'adjoint du commandant;
+b) le chef de l'État-major opérationnel;
+c) le chef de la police judiciaire;
+d) les chefs des unités opérationnelles;
+e) le chef du service de l'administration et de la gestion;
+f) le chef du service des ressources humaines.
+2
+
+La direction de la police neuchâteloise coordonne l'activité opérationnelle et
+traite toutes les affaires d'importance relatives à sa gestion et à son bon
+fonctionnement.
+Membres de la
+police
+neuchâteloise
+
+Art. 42 Les membres de la police neuchâteloise sont:
+a) les officiers de police;
+b) les agents de police, regroupant les gendarmes et les inspecteurs;
+c) les assistants de sécurité publique;
+d) les aspirants de police;
+e) les cadres et le personnel administratif des différents services de la police
+neuchâteloise.
+
+Les officiers de la
+police
+neuchâteloise
+
+Art. 43 Sont officiers de police, le commandant, son adjoint, les officiers de la
+gendarmerie, le chef de la police judiciaire, ses adjoints et les officiers de la
+police judiciaire conformément aux articles 58 alinéa 1 et 76 alinéa 1 du
+présent règlement.
+
+Personnel
+administratif
+
+Art. 44 Le personnel administratif de la police neuchâteloise est attribué aux
+différents services et unités auxquels ils sont directement rattachés.
+
+Armement
+
+Art. 45 Sur la proposition du chef du département, le Conseil d'Etat détermine
+l'armement et les munitions qui sont remis aux membres de la police
+neuchâteloise.
+
+État-major
+opérationnel:
+1. Composition
+
+Art. 46 1L'état-major opérationnel est dirigé par son chef, nommé par le
+Conseil d'Etat qui fixe le statut de sa fonction. Il porte le grade de major ou de
+lieutenant-colonel.
+2
+
+L'Etat-major opérationnel est structuré hiérarchiquement. Il comprend les
+groupes suivants:
+a) le groupe renseignements;
+b) le groupe opérations;
+c) le groupe systèmes d'information et de conduite.
+
+3
+
+Le groupe systèmes d'information et de conduite comprend la centrale
+d'engagement et des télécommunications; le service de la documentation et
+des signalements et le service informatique et radio de la police neuchâteloise.
+4
+
+Le personnel de l'état-major opérationnel est composé de membres de la
+gendarmerie, de la police judiciaire, ainsi que de collaborateurs administratifs.
+
+8
+
+561.10
+2. Nomination et
+subordination
+
+Art. 47 Chaque groupe de l'état-major opérationnel est placé sous la direction
+de son chef, nommé par le Conseil d'Etat qui fixe le statut de leur fonction.
+
+3. Tâches
+
+Art. 48 Les tâches des membres de l'état-major opérationnel sont définies
+dans un cahier des charges arrêté par le commandant de la police
+neuchâteloise.
+
+4. Hiérarchie
+
+Art. 49 La hiérarchie de l'état-major opérationnel s'établit comme suit:
+a) le chef du groupe renseignements: commissaire
+b) le chef du groupe opérations: lieutenant ou premier-lieutenant
+c) le chef du groupe systèmes d'information et de conduite: commissaire
+principal
+d) l'adjoint au chef du groupe renseignements: commissaire-adjoint
+e) l'adjoint au chef du groupe opérations: adjudant
+f) les sous-officiers du groupe opérations: sergent-major
+g) les collaborateurs du groupe renseignements: inspecteur principal ou
+inspecteur scientifique
+
+CHAPITRE 2
+Gendarmerie
+Section 1: dispositions générales
+Gendarmerie:
+1. Composition
+
+Art. 50 1La gendarmerie est composée de gendarmes, d'assistants de
+sécurité publique, ainsi que de collaborateurs administratifs.
+2
+
+Dans la limite de leurs compétences, les gendarmes et les assistants de
+sécurité publique sont au bénéfice de la fonction d'agent de police judiciaire au
+sens de l'article 93 du Code de procédure pénale neuchâtelois, (CPPN), du 19
+avril 19457).
+
+2. Missions
+
+Art. 51
 
 1
 
@@ -361,610 +671,946 @@ Les missions de la gendarmerie sont fixées par la loi.
 2
 
 Dans l'accomplissement de leurs tâches, les membres de la gendarmerie
-effectueront un service à la fois éducatif, préventif et répressif consistant
+effectuent un service à la fois éducatif, préventif et répressif consistant
 notamment à:
-a) informer et instruire le public en général, la jeunesse en particulier, sur les
-dangers présentés par la circulation routière, sur les mesures à prendre
-pour se prémunir contre les vols et les cambriolages, etc.;
-b) contrôler la circulation routière;
-c) surveiller, en collaboration avec les polices locales, les lieux et
-manifestations publics;
-d) contrôler les établissements publics;
-e) collaborer à la lutte contre le bruit et les pollutions;
-f) surveiller et contrôler les individus suspects, les personnes de passage à la
-frontière ou à l'intérieur du territoire cantonal;
-g) procéder en cas de besoin à des contrôles d'identité;
-h) dénoncer les personnes qui n'ont pas déposé dans les délais leurs papiers
-de légitimation ainsi que les étrangers qui travaillent sans autorisation;
-5
+a) prévenir, rechercher et constater les infractions et en dénoncer les auteurs
+aux autorités compétentes;
+b) assurer la police d'ordre et de circulation;
+c) constater les accidents et en rechercher les causes;
+d) assurer l'éducation routière;
+e) se charger des tâches de police administrative;
+f) identifier et arrêter les individus surpris en flagrant délit;
+g) rechercher et, s'il y a lieu, arrêter les individus signalés;
+
+7)
+
+RSN 322.0
+
+9
 
 561.10
-i) prêter assistance à toute personne en cas de dangers graves, d'accidents
-ou de catastrophes, en requérant au besoin l'aide de tiers;
-j) constater les accidents et en rechercher les causes;
-k) rechercher les infractions et en dénoncer les auteurs aux autorités
-compétentes;
-l) identifier et arrêter les individus surpris en flagrant délit;
-m) rechercher et, s'il y a lieu, arrêter les individus signalés;
-n) aviser immédiatement les autorités compétentes dans les cas graves
-nécessitant des constatations immédiates;
-o) interdire l'accès des lieux où un crime ou un délit a été constaté et prendre
-les mesures nécessaires à la sauvegarde des preuves (traces, témoins,
-suspects);
-p) veiller, en cas d'incendie, d'accident, etc., à la garde des objets sauvés, se
+h) interdire l'accès des lieux où un crime ou un délit a été constaté et prendre
+les mesures nécessaires à la sauvegarde des preuves (traces, séquestre
+provisoire, témoins, suspects);
+i) veiller, en cas d'incendie, d'accident, etc., à la garde des objets sauvés, se
 mettre à la disposition de l'autorité judiciaire et collaborer avec l'autorité
 locale;
-q) enquêter sur la découverte des cadavres, les identifier et aviser les autorités
-compétentes;
-r) escorter et garder les personnes privées de liberté.
+j) transporter et garder les personnes privées de liberté.
 3
 
 Les membres de la gendarmerie sont autorisés à pénétrer dans un domicile
 particulier:
 a) en vertu d'un mandat délivré par l'autorité compétente;
+
 b) en cas d'incendie, d'inondation ou de tout autre événement portant atteinte
 à la sécurité générale;
 c) en cas d'appel au secours venant de l'intérieur;
 d) lorsqu'il y a apparence qu'il s'y commet un crime, un délit, un désordre
 grave ou une situation anormale;
 e) en vertu d'une autorisation de la personne concernée.
+Assistants de
+sécurité publique:
+Tâches
 
-CHAPITRE 3
-Police de sûreté
-Chef-fe:
+Art. 52 1Les tâches qui peuvent être exécutées par des assistants de sécurité
+publique sont:
+a) dénonciation des infractions soumises à la loi fédérale sur les amendes
+d’ordre (LAO), du 24 juin 19708);
+b) contrôle du trafic dormant;
+c) contrôle du trafic en mouvement par le biais d’installations fixes de
+surveillance du trafic;
+d) dénonciation des infractions à la loi sur la circulation routière (LCR), du 19
+décembre 19589), susceptibles de transaction conformément à l'arrêté du
+procureur général concernant les infractions pouvant donner lieu à
+transaction10);
+e) participation aux constats d'accidents de circulation;
+f) gestion manuelle du trafic;
+g) dénonciation des infractions aux règlements communaux;
+h) transports des détenus;
+i) remises de pièces judiciaires et administratives.
+2Ils
+
+accomplissent, en outre, certaines tâches administratives et de police
+judiciaire autorisées par le commandant de la police neuchâteloise et pour
+lesquelles ils ont reçu une formation adaptée.
+
+Unités
+opérationnelles de
+la gendarmerie:
 1. Nomination et
 subordination
 
-Art. 25 1Le ou la chef-fe de la police de sûreté est nommé-e par le Conseil
-d'Etat qui fixe le statut de sa fonction.
+Art. 53 1Les chefs des quatre unités opérationnelles de la gendarmerie sont
+nommés par le Conseil d'Etat, qui fixe le statut de leur fonction. Ils portent le
+grade de premier-lieutenant ou de capitaine.
 2
 
-Il ou elle est directement subordonné-e au ou à la commandant-e de la police
-cantonale dont il ou elle reçoit les ordres.
+Ils sont directement subordonnés au commandant de la police neuchâteloise.
+
+8)
+
+RS 741.03
+RS 741.01
+10)
+RSN 322.00
+9)
+
+10
+
+561.10
+2. Organisation
+
+Art. 54 1Les unités opérationnelles collaborent étroitement entre elles afin de
+garantir la sécurité sur le territoire neuchâtelois.
+2
+
+Les gendarmes et assistants de sécurité publique doivent être en mesure
+d'agir en tout temps au profit d'une autre unité opérationnelle de la police
+neuchâteloise.
+
+Armement des
+gendarmes
+
+Art. 55 Les gendarmes de la police neuchâteloise sont armés pour accomplir
+leur service.
+
+Assistants de
+sécurité publique
+1. Armement
+
+Art. 56 1Les assistants de sécurité publique ne portent en principe pas
+d’armes à feu. Le commandant de la police neuchâteloise statue sur les
+exceptions.
+2
+
+Au vu de leurs missions, ils peuvent porter une matraque et un spray de
+défense s’ils suivent la formation prévue.
+2. Mesures de
+contrainte
+
+Art. 57 Les assistants de sécurité publique peuvent avoir recours aux
+mesures de contrainte dans les situations suivantes:
+a) lors de transports de détenus;
+b) en cas d’état de nécessité;
+c) en cas de légitime défense;
+d) lorsqu’ils sont accompagnés par un agent de police.
+
+Hiérarchie de la
+gendarmerie
+
+Art. 58
+
+1Dans la gendarmerie, la hiérarchie des officiers s'établit comme suit:
+
+a) le chef de l'état-major opérationnel : major ou lieutenant-colonel;
+b) le chef de la police de proximité: premier-lieutenant ou capitaine;
+c) le chef de police secours: premier-lieutenant ou capitaine;
+d) le chef de la police mobile: premier-lieutenant ou capitaine;
+e) le chef de la police de circulation: premier-lieutenant ou capitaine;
+f) les adjoints des chefs de police de proximité et de police secours: lieutenant
+ou premier-lieutenant;
+g) l'officier instructeur: lieutenant ou premier-lieutenant;
+h) le chef du groupe opérations: lieutenant ou premier-lieutenant.
+2
+
+La hiérarchie des sous-officiers est la suivante: adjudants, sergents-majors
+chefs, sergents-majors, sergents-chefs.
 3
 
-Les compétences des autorités judiciaires sont réservées en vertu du code de
-procédure pénale.
-2. Tâches
+La hiérarchie des membres de la gendarmerie sans commandement s'établit
+comme suit: sergents, caporaux, appointés, gendarmes, assistants de sécurité
+publique, aspirants de police.
 
-Art. 26 1Ses tâches sont définies dans un cahier des charges arrêté par le ou
-la chef-fe du département.
+Section 2: police secours
+Police secours
+1. Organisation
+
+Art. 59 1Le chef de police secours dispose d'un adjoint nommé par le Conseil
+d'Etat, qui fixe le statut de sa fonction.
 2
 
-Il ou elle dirige la police de sûreté et veille à la collaboration avec les autres
-sections.
-Etat-major
+L'unité de police secours est structurée hiérarchiquement et est placée sous
+les ordres du chef de l'unité.
 
-6
+3
 
-Art. 27 1Le ou la chef-fe de la police de sûreté dispose d'un état-major
-constitué par les commissaires.
+Police secours est organisée en centres d'intervention régionaux (CIR).
+11
+
+561.10
+2. Stationnement
+
+Art. 60
+
+1
+
+Police secours est stationnée à Neuchâtel et à La Chaux-de-Fonds.
+
+2
+
+La mission de police secours pour Val-de-Travers et les communes
+avoisinantes est assumée de manière autonome par la brigade territoriale de
+proximité stationnée à Fleurier.
+
+3. Hiérarchie
+
+Art. 61
+
+1
+
+La hiérarchie de police secours s'établit comme suit:
+
+a) les chefs des centres d'intervention régionaux: adjudant;
+b) les adjoint des chefs CIR: sergent-major chef;
+c) le chef de quart: sergent-major;
+d) le chef de groupe: sergent-chef.
+2
+
+La hiérarchie des membres de l'unité police secours s'établit conformément à
+l'article 58 alinéa 3 du présent règlement.
+
+Section 3: police de proximité
+Police de proximité Art. 62 1Le chef de la police de proximité dispose d'un adjoint nommé par le
+1. Organisation
+Conseil d'Etat, qui fixe le statut de sa fonction.
+2
+
+L'unité de la police de proximité est structurée hiérarchiquement et est placée
+sous les ordres du chef de l'unité.
+
+3
+
+La police de proximité est constituée de brigades urbaines et de brigades
+territoriales organisées en postes et en quartiers, ainsi que du service
+administratif et transport.
+2. Stationnement
+
+Art. 63 Les postes de police de proximité sont répartis sur le territoire
+cantonal en fonction des critères démographiques et des besoins sécuritaires.
+
+3. Hiérarchie
+
+Art. 64
+
+1
+
+La hiérarchie de la police de proximité s'établit comme suit:
+
+a) les chefs des brigades urbaines de proximité: adjudant;
+b) les remplaçants des chefs de brigades urbaines de proximité: sergent-major
+chef;
+c) les chefs des brigades territoriales de proximité: sergent-major chef;
+d) le chef du service administratif et transport: sergent-major chef;
+e) les remplaçants des chefs de brigades territoriales de proximité: sergentmajor;
+f) le remplaçant du chef du service administratif et transport: sergent-major;
+g) le chef des postes de police de proximité: sergent-chef;
+h) le chef des groupes des brigades territoriales de proximité, chefs de
+quartiers des brigades urbaines de proximité: sergent-chef;
+i) le chef de groupe du service administratif et transport: sergent-chef.
+2
+
+La hiérarchie des membres de l'unité police de proximité s'établit
+conformément à l'article 58 alinéa 3 du présent règlement.
+
+12
+
+561.10
+Section 4: police de circulation
+Police de
+circulation
+1. Organisation
+
+Art. 65 1Le chef de la police de circulation dispose d'un adjoint dont les
+tâches sont fixées par le commandant de la police neuchâteloise. Il porte le
+grade d'adjudant.
+2
+
+L'unité de la police de circulation est structurée hiérarchiquement et est
+placée sous les ordres du chef de l'unité.
+3
+
+Elle regroupe l'éducation et la prévention routières, les groupes techniques
+accidents et véhicules, et la gestion du trafic mobile.
+2. Hiérarchie
+
+Art. 66
+
+1
+
+La hiérarchie de la police de circulation s'établit comme suit:
+
+a) le chef de l'éducation et la prévention routières: sergent-major chef;
+b) le chef des groupes techniques accidents et véhicules: sergent-major chef;
+c) le chef du groupe gestion du trafic mobile: sergent-major chef;
+d) le chef du groupe technique véhicules: sergent-major;
+e) le chef du groupe technique accidents: sergent-major;
+f) les chefs de secteur de l'éducation routière: sergent-chef;
+g) le remplaçant des chefs des groupes techniques accidents et véhicules:
+sergent-chef;
+h) le responsable opérationnel du groupe trafic mobile: sergent-chef;
+i) le responsable administratif du groupe trafic mobile: sergent-chef.
+2
+
+La hiérarchie des membres de l'unité police de circulation s'établit
+conformément à l'article 58 alinéa 3 du présent règlement.
+
+Section 5: police mobile
+Police mobile
+1. Organisation
+
+Art. 67 1Le chef de la police mobile dispose d'un adjoint dont les tâches sont
+fixées par le commandant de la police neuchâteloise. Il porte le grade
+d'adjudant.
+2
+
+L'unité de la police mobile est structurée hiérarchiquement et est placée sous
+les ordres du chef de l'unité.
+
+3
+
+La police mobile comprend le groupe d'intervention et la gendarmerie mobile,
+à laquelle est subordonnée l'unité canine.
+
+2. Hiérarchie
+
+Art. 68
+
+1
+
+La hiérarchie de la police mobile s'établit comme suit:
+
+a) le chef du poste de gendarmerie mobile: sergent-major chef;
+b) le chef du groupe d'intervention: sergent-major chef;
+c) le remplaçant du chef du groupe d'intervention: sergent-major;
+d) les chefs des groupes de la gendarmerie mobile: sergent-major;
+e) le chef de l'unité canine: sergent-major;
+f) le remplaçant des chefs de groupe de la gendarmerie mobile et de l'unité
+canine: sergent chef;
+g) les chefs des groupes du groupe d'intervention: sergent chef.
+
+13
 
 561.10
 2
 
-Sur décision du ou de la chef-fe de la police de sûreté, l'état-major peut être
-élargi selon les besoins.
-Détachements
+La hiérarchie des membres de l'unité police mobile s'établit conformément à
+l'article 58 alinéa 3 du présent règlement.
 
-Art. 28 1La police de sûreté comprend deux détachements stationnés, l'un à
-Neuchâtel, l'autre à La Chaux-de-Fonds.
+CHAPITRE 3
+Police judiciaire
+Chef de la police
+judiciaire
+1. Nomination et
+subordination
+
+Art. 69 1Le chef de la police judiciaire est nommé par le Conseil d'Etat qui fixe
+le statut de sa fonction. Il porte le grade de commissaire divisionnaire.
+
+2. Tâches
+
+Art. 70 1Ses tâches sont définies dans un cahier des charges arrêté par le
+chef du département.
+
 2
+
+Il est directement subordonné au commandant de la police neuchâteloise. Il
+dispose de deux adjoints qui portent le grade de commissaire principal,
+nommés par le Conseil d'Etat qui fixe le statut de leur fonction.
+
+2
+
+Il dirige la police judiciaire et veille à la collaboration avec les unités
+opérationnelles de la gendarmerie.
+
+Missions
+
+Art. 71
+
+1
+
+Les missions de la police judiciaire sont fixées par la loi.
+
+2
+
+La police judiciaire est spécialement chargée de mener et exécuter des
+enquêtes de police judiciaire, rechercher et constater les délits et les crimes,
+recueillir les indices et les preuves, établir les faits, rechercher et identifier les
+suspects, les dénoncer et les déférer à la justice, prévenir les infractions,
+notamment en surveillant les individus suspects et les milieux à risque,
+contrôler et surveiller les personnes dont la présence ou les activités peuvent
+porter atteinte à la sécurité de l'Etat, exécuter les commissions rogatoires,
+assurer la sécurité dans les lieux publics et procéder en cas de besoin à des
+contrôles d'identité.
+
+3
+
+En cas de nécessité, les membres de la police judiciaire exercent les mêmes
+activités que la gendarmerie prévues à l'article 51 du présent règlement; ils en
+réfèrent au chef de la police judiciaire.
+
+Organisation et
+stationnement
+
+Art. 72 1La police judiciaire est constituée de quatre brigades d'enquête
+(commissariats), d'une brigade d'observation et d'un service forensique
+stationnés à Neuchâtel et à La Chaux-de-Fonds.
+2
+
+Chaque commissariat est dirigé par un commissaire nommé par le Conseil
+d'Etat, qui fixe le statut de sa fonction
+
+3
 
 Leurs effectifs peuvent être engagés sur l'ensemble du territoire cantonal.
 
-Brigades
+Commissariats et
+brigades
 
-Art. 29 1Le ou la chef-fe du département, sur la proposition du ou de la
-commandant-e de la police cantonale, fixe le nombre, le lieu, les spécialistes et
-les effectifs des brigades.
+Art. 73 Le chef du département, sur la proposition du commandant de la
+police neuchâteloise, fixe le nombre, le lieu, les spécialistes et les effectifs des
+commissariats.
+
+Composition
+
+Art. 74 1La police judiciaire est composée d'inspecteurs, d'inspecteurs
+scientifiques et d'inspecteurs techniques, ainsi que de collaborateurs
+administratifs.
 2
 
-Les brigades collaborent entre elles et s'entraident mutuellement selon les
-nécessités du service.
-Service
-d'identification
-judiciaire
+Dans la limite de leurs compétences, les inspecteurs, les inspecteurs
+scientifiques et les inspecteurs techniques sont au bénéfice de la fonction
+d'agent de police judiciaire au sens de l'article 93 CPPN.
 
-Art. 30 La police de sûreté dispose d'un service d'identification judiciaire
-dirigé par un ou une commissaire.
+14
 
+561.10
+Service forensique Art. 75
+
+1
+
+Le service forensique de la police judiciaire est dirigé par un
+commissaire, nommé par le Conseil d'Etat qui fixe le statut de sa fonction.
+
+2
+
+Les agents du service forensique portent le titre d'inspecteur scientifique,
+d'inspecteur technique.
+3
+
+Ils sont soumis aux mêmes dispositions relatives à la hiérarchie et à
+l'avancement des inspecteurs de la police judiciaire, conformément aux articles
+76 alinéa 2 lettre b et 97 du présent règlement.
 Hiérarchie
 
-Art. 31 Dans la police de sûreté, la hiérarchie s'établit comme suit:
-a) chef-fe de la police de sûreté;
-b) adjoint-e au ou à la chef-fe de la police de sûreté: commissaire;
-c) chef-fe-s de détachement: commissaires;
-d) chef-fe du service d'identification judiciaire: commissaire;
-e) adjoint-e du ou de la chef-fe du service d'identification judiciaire:
-commissaire adjoint-e;
-f) remplaçant-e-s des chef-fe-s de détachement: commissaires-adjoint-e-s;
-g) chef-fe-s de brigade: inspecteurs ou inspectrices principales chef-fe-s de
-brigade;
-h) remplaçant-e-s des chef-fe-s de brigade: inspecteurs ou inspectrices
-principales;
-i) sans commandement: inspecteurs ou inspectrices principales adjointes,
-inspecteurs ou inspectrices I, inspecteurs ou inspectrices II, inspecteurs ou
-inspectrices;
-j) aspirants-inspecteurs ou aspirantes-inspectrices;
-
-Missions
-
-Art. 32
+Art. 76
+suit:
 
 1
 
-Les missions de la police de sûreté sont fixées par la loi.
+Dans la police judiciaire, la hiérarchie des officiers s'établit comme
 
+a) le chef de la police judiciaire: commissaire divisionnaire;
+b) les adjoints au chef de la police judiciaire: commissaires principaux;
+c) le chef du groupe systèmes d'information et de conduite: commissaire
+principal;
+d) les chefs des commissariats et du service forensique: commissaires;
+e) le chef du groupe renseignements: commissaire.
 2
 
-La police de sûreté est spécialement chargée des tâches de la police
-judiciaire et de la police administrative, notamment: rechercher et constater les
-crimes ou délits, recueillir les indices et les preuves, établir l'identité des
-délinquants, les rechercher et les mettre à la disposition de la justice, prévenir
-les infractions, notamment en surveillant les individus suspects et les lieux mal
-famés, contrôler et surveiller les personnes dont la présence ou les activités
-peuvent porter atteinte à la sécurité de l'Etat, exécuter les commissions
-rogatoires, exercer la police de la rue et procéder en cas de besoin à des
-contrôles d'identité.
-3
+La hiérarchie des membres de la police judiciaire s'établit comme suit:
 
-En cas de nécessité, les membres de la police de sûreté exercent les mêmes
-activités que celles prévues à l'article 24 du présent règlement à l'exception
-des lettres b et e; ils en réfèrent au ou à la chef-fe de la police de sûreté.
-7
+a) adjoints des chefs de commissariats et du chef du service forensique:
+commissaires adjoints;
+b) sans commandement: inspecteurs principaux, inspecteurs principaux
+adjoints, inspecteurs I, inspecteurs II, inspecteurs, aspirants de police.
+Armement
 
-561.10
-Habillement,
-équipement et
-armement
-
-Art. 33
-
-1
-
-Les membres de la police de sûreté travaillent en tenue civile.
-
-2
-
-Sauf ordre exprès contraire du ou de la chef-fe de la police de sûreté, les
-membres de la police de sûreté sont armés dans l'exercice de leur fonction.
+Art. 77 Sauf ordre exprès contraire du chef de la police judiciaire, les
+membres de la police judiciaire sont armés dans l'exercice de leur fonction.
 
 CHAPITRE 4
-Services généraux
-Chef-fe:
-1. Nomination et
-subordination
+Autres services de la police neuchâteloise
+Nomination des
+chefs de service
 
-Art. 34 1Le ou la chef-fe des services généraux est nommé-e par le Conseil
-d'Etat qui fixe le statut de sa fonction.
+Art. 78 Les chefs des services suivants sont nommés par le Conseil d'Etat
+qui fixe le statut de leur fonction:
+a) le service de la planification et de l'information, dirigé par l'adjoint du
+commandant;
+b) le service de l'administration et de la gestion;
+c) le service des ressources humaines.
+
+Hiérarchie du
+service de la
+planification et de
+l'information
+
+Art. 79 Sont subordonnés à l'adjoint du commandant de la police
+neuchâteloise, chef du service de la planification et de l'information:
+a) le bureau juridique;
+b) le chef du bureau des armes, des explosifs et des entreprises de sécurité,
+au grade de sergent-major chef ou d'inspecteur principal.
+
+Centre de
+formation de la
+police
+neuchâteloise
+
+Art. 80 Placé sous la responsabilité du chef des ressources humaines, le
+centre de formation de la police neuchâteloise (ci-après: centre de formation) a
+
+15
+
+561.10
+pour mission principale d'offrir une formation de base et continue au personnel
+de la police neuchâteloise, au sens de l'article 15 alinéa 3 LPol.
+Hiérarchie du
+centre de
+formation de la
+police
+neuchâteloise
+
+Art. 81 1Le centre de formation est dirigé par un officier instructeur, nommé
+par le Conseil d'Etat qui fixe le statut de sa fonction. Il dispose d'un adjoint.
 2
 
-Il ou elle est directement subordonné-e au ou à la commandant-e de la police
-cantonale dont il ou elle reçoit les ordres.
-2. Tâches
+Sont subordonnés à l'officier instructeur:
 
-Art. 35 1Ses tâches sont définies dans un cahier des charges arrêté par le ou
-la chef-fe du département.
+a) l'adjoint à l'officier instructeur et chef de la formation continue: adjudant;
+b) le chef de la formation de base: sergent-major chef;
+c) le chef de la formation de la police judiciaire: inspecteur principal;
+d) les instructeurs permanents chef de branches: sergent-chef.
+Missions et tâches
 
-Etat-major
-
-Art. 36 1Le ou la chef-fe des services généraux dispose d'un état-major
-constitué par les responsables de l'administration, des transmissions, des
-véhicules, de la centrale d'engagement et des transmissions (CET) et du
-service de documentation et signalements.
+Art. 82 1Les missions des autres services de la police neuchâteloise sont
+fixées par la loi.
 2
 
-Sur décision du ou de la chef-fe des services généraux, l'état-major peut être
-élargi selon les besoins.
-Missions
+Leurs tâches sont définies dans un cahier des charges arrêté par le chef de
+département.
 
-Art. 37
+TITRE IV
+Statut du personnel
+CHAPITRE PREMIER
+Dispositions générales
+Autorités
+compétentes pour
+les nominations
+des membres de
+la police
+neuchâteloise
+
+Serment
+
+Art. 83 1Les membres de la police neuchâteloise, à l'exception des fonctions
+spécifiquement nommées par le Conseil d'Etat, sont nommés par le chef du
+département.
+2Le
+
+commandant de la police neuchâteloise est compétent pour procéder à
+l'engagement provisoire du personnel policier et administratif de la police
+neuchâteloise ainsi qu'à l'engagement par contrat de droit privé des aspirants
+de police. Le service des ressources humaines de l'Etat est informé des
+engagements conclus.
+Art. 84
 
 1
 
-Les missions des services généraux sont fixées par la loi.
+Les membres de la police neuchâteloise sont assermentés.
 
 2
 
-Les services généraux constituent la section logistique de la police cantonale;
-ils s'occupent de toutes les tâches intéressant l'ensemble de la police
-cantonale. Ils sont formés de quatre services:
-a) administration:
-gestion du personnel, de la chancellerie, du secrétariat de l'état-major, de la
-comptabilité, de l'économat, des archives, de la bureautique, de
-l'habillement, de l'équipement, de l'armement, du matériel, des logements et
-locaux de service;
-b) transmissions;
-c) véhicules;
-d) centrale d'engagement et des transmissions (CET).
+L'assermentation des agents de police, des assistants de sécurité publique et
+des cadres intervient dès que possible.
+
 3
 
-Le personnel des services de documentation et signalements, de l'instruction,
-de la prévention de la criminalité et le personnel administratif de la
-gendarmerie et de la police de sûreté sont rattachés administrativement aux
-services généraux mais sont subordonnés aux chef-fe-s de section respectifsves.
-Habillement,
-équipement et
-armement
+Le personnel administratif est assermenté dans le courant de la première
+année de service.
 
-Art. 38 1Le personnel des services généraux travaille en tenue civile,
-exception faite du personnel de la centrale d'engagement et des transmissions
-et du bureau de l'instruction.
-2
-
-Le ou la commandant-e de la police cantonale détermine qui est détenteur
-d'une arme de service.
-
-8
-
-561.10
-TITRE III
-Statut
-CHAPITRE PREMIER
-Dispositions générales
-Principe
-
-Art. 39 Le statut des membres de la police cantonale est régi par la loi sur le
-statut de la fonction publique (LSt), du 28 juin 19952), et ses dispositions
-d'exécution, sous réserve des dispositions du présent titre.
-
-Autorité
-compétente
-
-Art. 40 1Les officiers ou officières de police et le ou la chef-fe des services
-généraux sont nommé-e-s par le Conseil d'Etat. Les autres membres de la
-police cantonale sont nommés par le ou la chef-fe du département.
-2
-
-Le ou la commandant-e de la police cantonale est compétent-e pour procéder
-à l'engagement provisoire des officiers ou officières et des fonctionnaires de
-police ainsi qu'à l'engagement par contrat de droit privé des aspirant-e-s. Le
-service du personnel est informé des engagements conclus.
-3
-
-Le service du personnel est compétent pour procéder à l'engagement
-provisoire des cadres et du personnel des services généraux.
+CHAPITRE 2
+Conditions d'admission à la police neuchâteloise
 Traitement des
 candidatures
 
-Art. 41 1Toutes les candidatures sont adressées au service des ressources
-humaines qui vérifie si elles remplissent les conditions prévues par les
-prescriptions légales et réglementaires en vigueur et par l'offre publique
-d'emploi.
+Art. 85 1Les candidatures sont adressées au service des ressources
+humaines de la police neuchâteloise qui transmet les dossiers au commandant
+de la police neuchâteloise. Il procède à l'engagement provisoire ou par contrat
+de droit privé.
 2
 
-Le service des ressources humaines transmet les dossiers au ou à la
-commandant-e de la police cantonale qui procède à l'engagement provisoire
-ou par contrat de droit privé.
-3
+Les dossiers des candidatures des aspirants de police sont transmis au centre
+de formation de la police neuchâteloise.
 
-Lorsque le poste à pourvoir doit faire l'objet d'une nomination, le ou la
-commandant-e de la police cantonale transmet le dossier au Conseil d'Etat
-avec son préavis.
-
-CHAPITRE 2
-Personnel nommé
-A. Personnel nommé des services généraux
-Section 1: Nomination
-I. Condition
-d'accès à une
-fonction
-1. En général
-
-Art. 42 1Seules peuvent être nommées comme officiers ou officières et
-fonctionnaires de police les personnes qui:
-a) remplissent les conditions prévues par la loi;
-b) sont de nationalité suisse;
-c) jouissent d'une bonne santé aux termes d'un certificat établi à leurs frais par
-un médecin de leur choix à l'intention du médecin cantonal.
-2
-
-Le Conseil d'Etat détermine les autres conditions d'accès aux fonctions
-d'officiers ou officières et de fonctionnaires de police.
-
-2)
-
-RSN 152.510
-
-9
+16
 
 561.10
-2. Gendarmerie
-a) commandant-e
+Conditions
+d'admission:
+1. Collaborateurs
+administratifs
 
-Art. 43 Le ou la commandant-e de la gendarmerie doit être au bénéfice de la
-formation théorique et pratique requise pour sa fonction et, en principe, officier
-dans l'armée.
+Art. 86 1Peuvent être nommés collaborateurs administratifs de police les
+personnes qui:
+a) sont âgées de 18 ans révolus;
+b) ont l'exercice des droits civils;
+c) sont de nationalité suisse ou détentrices du permis d’établissement;
+d) jouissent d'une bonne réputation et n'ont pas encouru de condamnations
+pénales incompatibles avec l'exercice de la fonction.
+2
 
-b) officiers ou
-officières
+En raison des exigences de la fonction, la nomination peut être subordonnée
+à la réalisation d’autres conditions que celles définies aux alinéas précédents
+ou à des conditions supplémentaires définies par le chef de département.
 
-Art. 44 Les officiers ou officières de police affecté-e-s à la gendarmerie
-doivent bénéficier de la formation théorique et pratique requise pour leur
-fonction.
+2. Assistants de
+sécurité
+publique
 
-c) gendarmes
+Art. 87 1Pour exercer la fonction d'assistants de sécurité publique, il faut
+remplir notamment les conditions suivantes:
+a) jouir d'une bonne réputation et ne pas avoir encouru de condamnations
+pénales incompatibles avec l'exercice de la fonction;
+b) être au bénéfice d'une bonne santé et posséder les aptitudes physiques et
+psychiques requises à la fonction;
+c) être âgé de 20 à 55 ans au plus;
+d) être au bénéfice d'une bonne instruction attestée par un certificat fédéral de
+capacité (CFC) ou d'une formation jugée équivalente;
+e) avoir une taille d'au moins 170 cm pour les hommes et 160 cm pour les
+femmes;
+f) avoir suivi avec succès une formation d'assistant de sécurité publique et
+obtenu le diplôme ou un titre équivalent;
+g) être au bénéfice d'un permis de conduire catégorie B.
+2
 
-Art. 45 Pour être admis dans la gendarmerie, il faut remplir notamment les
+Le commandant de la police neuchâteloise peut déroger aux critères c et e si
+le candidat présente d'autres qualités prééminentes.
+3. Gendarmes
+
+Art. 88 1Pour exercer la fonction de gendarme, il faut remplir notamment les
 conditions suivantes:
 a) jouir d'une bonne réputation et ne pas avoir encouru de condamnations
 pénales incompatibles avec l'exercice de la fonction;
 b) être au bénéfice d'une bonne santé et posséder les aptitudes physiques et
 psychiques requises à la fonction;
-c) être âgé de 20 à 32 ans au plus;
+c) être âgé de 20 à 40 ans au plus;
 d) être au bénéfice d'une bonne instruction attestée par un certificat fédéral de
 capacité (CFC) ou d'une formation jugée équivalente;
 e) avoir une taille d'au moins 170 cm pour les hommes et 160 cm pour les
 femmes;
 f) avoir suivi avec succès une école de police et obtenu le brevet fédéral de
 policier-ère ou un titre équivalent;
-g) être au bénéfice d'un permis de conduire catégorie B;
-h) être citoyen-ne suisse au moment de l'entrée en fonction.
-Avoir accompli une école de recrue ou une expérience jugée équivalente est
-un avantage.
-
-3. Police de sûreté Art. 46 Le ou la chef-fe de la police de sûreté, les commissaires et le ou la
-a) chef-fe-s et
-chef-fe du service d'identification judiciaire doivent avoir la formation théorique
-commissaires
-
-et pratique requise pour leur fonction.
-
-b) membres
-
-Art. 47 1Les inspecteurs ou inspectrices de la police de sûreté sont recruté-es en principe au sein de la gendarmerie. Ils ou elles doivent remplir notamment
-les conditions suivantes:
-a) avoir des connaissances d'une deuxième langue utile à l'exercice de la
-fonction;
-b) avoir subi avec succès la formation d'aspirant-inspecteur ou d'aspiranteinspectrice.
+g) être au bénéfice d'un permis de conduire catégorie B.
 2
 
-Pour des fonctions nécessitant des connaissances particulières ou face à une
+Le commandant de la police neuchâteloise peut déroger aux critères des
+lettres c et e si le candidat présente d'autres qualités prééminentes.
+17
+
+561.10
+4. Inspecteurs
+
+Art. 89 1Les inspecteurs de la police judiciaire sont recrutés en principe au
+sein de la gendarmerie. Ils doivent notamment remplir les conditions suivantes:
+a) avoir des connaissances d'une deuxième langue utile à l'exercice de la
+fonction;
+b) avoir effectué avec succès un stage en emploi à la police judiciaire d'une
+période de six mois.
+2Pour des fonctions nécessitant des connaissances particulières ou face à une
+
 insuffisance de candidatures qualifiées en provenance de la gendarmerie, une
 postulation publique sera ouverte.
-3
-
-Ces candidat-e-s doivent remplir notamment les conditions suivantes:
+3Ces candidats doivent remplir notamment les conditions suivantes:
 
 a) jouir d'une bonne réputation et ne pas avoir encouru de condamnations
 pénales incompatibles avec l'exercice de la fonction;
 b) être au bénéfice d'une bonne santé et posséder les aptitudes physiques et
 psychiques requises à la fonction;
-10
-
-561.10
-c) être âgé de 20 à 32 ans au plus;
+c) être âgé de 20 à 40 ans au plus;
 d) être au bénéfice d'une bonne instruction attestée par un certificat fédéral de
 capacité (CFC) ou d'une formation jugée équivalente;
 e) avoir suivi avec succès une école de police et obtenu le brevet fédéral de
 policier-ère ou un titre équivalent;
-f) être au bénéfice d'un permis de conduire catégorie B;
-g) être citoyen-ne suisse au moment de l'entrée en fonction.
-Avoir accompli une école de recrue ou une expérience jugée équivalente est
-un avantage.
-4. Services
-généraux
-
-Art. 48 1Les cadres et le personnel des services généraux doivent avoir la
-formation théorique et pratique requise pour leur fonction. Ils sont en outre
-soumis au statut régissant les fonctionnaires de police.
-2
-
-L'article 42, alinéa 1, lettre c, ne leur est toutefois pas applicable.
-
-3
-
-Selon les cas, le Conseil d'Etat peut renoncer à l'exigence de la nationalité
-suisse.
-II. Serment
-
-Art. 49
-
-1
-
-Les membres de la police cantonale sont assermentés.
-
-2
-
-Pour les policiers-ères et les cadres, l'assermentation intervient dès que
-possible.
-3
-
-Les collaborateurs-trices administratifs-tives sont assermentés-es dans le
-courant de la première année de service.
-
-Section 2: Avancement
-1. Gendarmerie
-
-Art. 50 1Les sous-officiers sont sélectionnés en règle générale sur la base
-d'une mise au concours interne parmi les agent-e-s de la gendarmerie.
-2
-
-Lors de la décision prévue à l'alinéa précédent, il est tenu compte des
-capacités, de l'activité, de la conduite et de l'ancienneté (date de la nomination
-d'agent-e de la gendarmerie).
-3
-
-Le ou la chef-fe du département peut nommer:
-
-a) au rang d'appointé-e, l'agent-e comptant au moins cinq ans de service
-ininterrompu dès sa nomination;
-b) au rang de caporal, l'agent-e comptant au moins dix ans de service
-ininterrompu dès sa nomination;
-c) au rang de sergent, l'agent-e comptant au moins quinze ans de service
-ininterrompu dès sa nomination.
+f) être au bénéfice d'un permis de conduire catégorie B.
 4
 
-Les nominations prévues à l'alinéa 3 sont subordonnées à la condition que le
-travail et la conduite de l'agent-e aient donné entière satisfaction; elles
-prennent effet au 1er janvier de l'année suivant celle où l'ensemble des
-conditions réglementaires est rempli.
-2. Police de sûreté Art. 51
+Le commandant de la police neuchâteloise peut déroger aux critères de la
+lettre c si le candidat présente d'autres qualités prééminentes.
 
-1
+5. Officiers
 
-Les cadres sont sélectionnés en règle générale sur la base d'une
-mise au concours interne parmi les agent-e-s de la police de sûreté.
+Art. 90 1Peuvent être nommés officiers de police les personnes qui
+remplissent les conditions d'admission à une fonction policière de la police
+neuchâteloise prévues par la loi.
+2
 
-11
+Les officiers de police doivent bénéficier de la formation théorique et pratique
+requise pour leur fonction.
+
+3
+
+Le Conseil d'Etat détermine les autres conditions d'accès aux fonctions
+d'officiers de la police neuchâteloise.
+
+Visite médicale
+
+Art. 91 Les candidats à une fonction policière apportent un certificat médical
+récent établi à leurs frais par un médecin de leur choix, à l'intention du médecin
+cantonal. Ce dernier informe le commandant de la police neuchâteloise de leur
+aptitude à servir au sein du corps.
+
+CHAPITRE 3
+Aspirants de police
+Conditions
+d'engagement
+
+Art. 92 1Les aspirants de police (ci-après: les aspirants) doivent remplir les
+conditions d'accès à une fonction dans la police neuchâteloise.
+2
+
+Au terme de leur formation, ils sont tenus de s'engager par écrit à rester au
+service de la police neuchâteloise pendant trois ans au moins dès leur
+nomination en qualité d'agent de police.
+
+18
 
 561.10
-2
-
-Lors de la décision prévue à l'alinéa précédent, il est tenu compte des
-capacités, de l'activité, de la conduite et de l'ancienneté (date de la nomination
-au sein de la police cantonale).
 3
 
-Une mise en postulation publique demeure réservée.
-
+Si ils démissionnent pour un motif étranger à un cas de force majeure ou si,
+en raison d'une faute commise par eux, leurs rapports de service prennent fin
+d'une autre manière avant l'expiration de ce délai, ils sont tenus de rembourser
+à l'Etat 400 francs par mois de service manquant avant l'expiration du délai
+mentionné à l'alinéa 2 du présent article.
 4
 
-Le ou la chef-fe du département peut nommer:
+Les alinéas 2 et 3 s'appliquent par analogie aux assistants de sécurité
+publique qui sont engagés, après leur formation, à la police neuchâteloise.
 
-a) au rang d'inspecteur ou inspectrice II, l'agent-e comptant au moins cinq ans
-de service ininterrompu dès sa nomination;
-b) au rang d'inspecteur ou inspectrice I, l'agent-e comptant au moins dix ans
-de service ininterrompu dès sa nomination;
-c) au rang d'inspecteur ou inspectrice principal-e adjoint-e, l'agent-e comptant
-au moins quinze ans de service ininterrompu dès sa nomination.
-5
+Autorité
+compétente et
+procédure
 
-Les nominations prévues à l'alinéa 4 sont subordonnées à la condition que le
-travail et la conduite de l'agent-e aient donné entière satisfaction; elles
-prennent effet au 1er janvier de l'année suivant celle où l'ensemble des
-conditions réglementaires est rempli.
+Art. 93 Les aspirants sont engagés par le commandant de la police
+neuchâteloise qui procède au préalable, en règle générale, à une offre
+publique d'emploi.
 
-Section 3: Obligations
-I. Horaire de
-travail
-a) principe
+Droits et
+obligations
 
-Art. 52 1La durée du travail hebdomadaire des membres de la police
-cantonale est de 41 heures et 5 minutes. La différence entre cette durée et
+Art. 94 Les aspirants sont soumis au surplus aux mêmes obligations que les
+agents de police, sous les réserves suivantes:
+a) ils ne sont pas assermentés;
+b) ils ne peuvent prétendre aux dédommagements et indemnités prévus aux
+articles 108 et 109 du présent règlement que moyennant l'accord du ou de
+la commandant-e de la police neuchâteloise.
+
+Fin de
+l'engagement
+
+Art. 95 1Sauf convention contraire, l'engagement peut être résilié par chaque
+partie moyennant un délai de congé de sept jours durant les trois premiers
+mois.
+2
+
+Après ce terme, le délai de résiliation est d'un mois jusqu'à la fin de la
+formation.
+
+CHAPITRE 4
+Promotions
+Gendarmerie
+
+Art. 96 1Les sous-officiers sont sélectionnés en règle générale sur la base
+d'une mise au concours interne parmi les agents de la gendarmerie.
+2Lors
+
+de la décision prévue à l'alinéa précédent, il est tenu compte des
+capacités, de l'activité, de la conduite et de l'ancienneté (date de la nomination
+d'agent de la gendarmerie).
+
+3Le chef du département peut nommer:
+
+a) au rang d'appointé, l'agent comptant au moins cinq ans de service
+ininterrompu dès sa nomination;
+b) au rang de caporal, l'agent comptant au moins dix ans de service
+ininterrompu dès sa nomination;
+c) au rang de sergent, l'agent comptant au moins quinze ans de service
+ininterrompu dès sa nomination.
+4Les nominations prévues à l'alinéa 3 sont subordonnées à la condition que le
+
+travail et la conduite de l'agent aient donné entière satisfaction; elles prennent
+effet au 1er janvier de l'année suivant celle où l'ensemble des conditions
+réglementaires est rempli.
+Police judiciaire
+
+Art. 97 1Les cadres sont sélectionnés en règle générale sur la base d'une
+mise au concours interne parmi les agents de la police judiciaire.
+
+19
+
+561.10
+2Lors
+
+de la décision prévue à l'alinéa précédent, il est tenu compte des
+capacités, de l'activité, de la conduite et de l'ancienneté (date de la nomination
+au sein de la police neuchâteloise).
+
+3Une mise en postulation publique demeure réservée.
+4Le chef du département peut nommer:
+
+a) au rang d'inspecteur II, l'agent comptant au moins cinq ans de service
+ininterrompu dès sa nomination;
+b) au rang d'inspecteur I, l'agent comptant au moins dix ans de service
+ininterrompu dès sa nomination;
+c) au rang d'inspecteur principal adjoint, l'agent comptant au moins quinze ans
+de service ininterrompu dès sa nomination.
+5Les nominations prévues à l'alinéa 4 sont subordonnées à la condition que le
+
+travail et la conduite de l'agent aient donné entière satisfaction; elles prennent
+effet au 1er janvier de l'année suivant celle où l'ensemble des conditions
+réglementaires est rempli.
+
+CHAPITRE 5
+Obligations
+Horaire de travail:
+1. Principe
+
+Art. 98 1La durée du travail hebdomadaire des membres de la police
+neuchâteloise est de 41 heures et 5 minutes. La différence entre cette durée et
 celle de l'horaire de travail de référence de l'administration cantonale fait l'objet
 d'un congé compensatoire.
 2
 
-Les membres des services généraux sont en principe soumis à l'horaire de
-référence de l'administration cantonale. Toutefois, le ou la commandant-e de la
-police cantonale peut leur imposer un horaire particulier compte tenu des
+Les membres des services administratifs sont en principe soumis à l'horaire
+de référence de l'administration cantonale. Toutefois, le commandant de la
+police neuchâteloise peut leur imposer un horaire particulier compte tenu des
 besoins du service.
+
 3
 
-Le ou la commandant-e de la police cantonale fixe l'horaire de travail dans les
-différentes sections.
-b) cas particulier
+Les chefs des diverses unités fixent les horaires de travail de leurs
+collaborateurs en fonction des évènements et des besoins.
 
-Art. 53 1En dehors de l'horaire normal, les membres de la police cantonale
-sont astreints à des services de piquet ou de permanence durant lesquels ils
-peuvent être requis.
+2. Cas particuliers
+
+Art. 99 1En dehors de l'horaire normal, les membres de la police
+neuchâteloise sont astreints à des services de piquet ou de permanence
+durant lesquels ils peuvent être requis.
 2
 
 Au surplus, ils sont tenus d'intervenir en cas de besoin même s'ils ne sont pas
 en service.
-II. Domicile
 
-Art. 54 1Pour autant que la marche du service le permette, les membres de la
-police cantonale peuvent choisir librement leur domicile en Suisse.
-2
+Domicile
 
-Les officiers ou officières de police sont tenu-e-s de prendre domicile sur le
+Art. 100 1Les officiers de police sont tenus de prendre domicile sur le
 territoire cantonal.
+2
+
+Le commandant de la police neuchâteloise émet les directives nécessaires,
+portant sur le stationnement des agents de police et des assistants de sécurité
+publique et sur les modalités de rappel, respectivement de mise de piquet
+desdits fonctionnaires, quel que soit le lieu de leur domicile privé.
+
 3
 
-Le ou la commandant-e de la police cantonale émet les directives
-nécessaires, portant sur le stationnement des fonctionnaires de police affectés
-à des postes à un ou une agent-e et sur les modalités de rappel,
-respectivement de mise de piquet desdits fonctionnaires, quel que soit le lieu
-de leur domicile privé.
-4
+Les agents de police et les assistants de sécurité publique qui prennent
+domicile à l'extérieur du canton doivent être à même de gagner leur lieu de
+stationnement, sur appel, dans un délai de 60 minutes; ils peuvent être
+appelés à répondre à des appels par téléphonie mobile pendant des durées
+déterminées, fixées par le chef de l'unité responsable.
 
-Les fonctionnaires de police qui prennent domicile à l'extérieur du canton
-doivent être à même de gagner leur lieu de stationnement, sur appel, dans un
-délai de 60 minutes; ils peuvent être appelés à répondre à des appels par
-
-12
+20
 
 561.10
-pager pendant des durées déterminées, fixées par l'état-major de la police
-cantonale.
-5
+4
 
-Les membres de la police cantonale appelés à effectuer un service de piquet
-ou de permanence doivent être à même de gagner leur lieu de stationnement
-dans un délai de 30 minutes.
-III. Mutations
+Les membres de la police neuchâteloise appelés à effectuer un service de
+piquet ou de permanence doivent être à même de gagner leur lieu de
+stationnement dans un délai de 30 minutes.
 
-Art. 55 Avant de statuer sur les mutations, le ou la commandant-e de la
-police cantonale entend les intéressé-e-s et tient compte, dans toute la mesure
-du possible, de leur situation personnelle et familiale.
+Mutations
 
-IV. Uniforme
+Art. 101 Avant de statuer sur les mutations, le commandant de la police
+neuchâteloise entend les intéressés et tient compte, dans toute la mesure du
+possible, de leur situation personnelle et familiale.
 
-Art. 56 1Les membres de la gendarmerie sont tenus de porter un uniforme de
-service.
+Chiens
+
+Art. 102 1Les agents de police qui font partie de l'unité canine sont tenus de
+se mettre avec leur bête à disposition et d'intervenir chaque fois que les
+circonstances l'exigent.
 2
 
-Le ou la commandant-e de la police cantonale fixe les règles relatives à la
-remise et au port de l'uniforme.
-V. Chiens
+Un service de piquet est organisé par le responsable de l'unité canine afin
+d'assurer un tournus équitable entre les différents conducteurs de chiens.
 
-Art. 57 Les fonctionnaires de police qui font partie du détachement des
-conducteurs ou conductrices de chiens sont tenus de se mettre avec leur bête
-à disposition et d'intervenir chaque fois que les circonstances l'exigent.
+Dons
 
-VI. Dons
-
-Art. 58 1Les dons reçus par un membre de la police cantonale dans ou en
-raison de l'exercice de ses fonctions doivent être annoncés sans délai par
-l'intéressé-e à son ou sa chef-fe direct-e.
+Art. 103 1Les dons reçus par un membre de la police neuchâteloise dans ou
+en raison de l'exercice de ses fonctions doivent être annoncés sans délai par
+l'intéressé à son chef direct.
 2
 
-Ils sont versés dans une caisse spéciale dont l'affectation est fixée par le ou la
-commandant-e de la police cantonale.
-VII.Obligation de
-
-garder le secret
-
-Art. 59 1Les fonctionnaires de police ne peuvent communiquer des
-renseignements ou des documents de service à un autre département de
-l'administration cantonale ou à des tiers justifiant d'un intérêt légitime que
-moyennant l'autorisation du ou de la commandant-e de la police cantonale.
-2
-
-Ils ne peuvent déposer en justice en qualité de parties, de témoins ou
-d'experts, sur des faits dont ils ont eu connaissance dans leur activité officielle
-qu'avec l'autorisation écrite du Conseil d'Etat.
+Ils sont versés dans une caisse spéciale dont l'affectation est fixée par le
+commandant de la police neuchâteloise.
 3
 
-L'audition des auteur-e-s de rapports et de dénonciations par les juridictions
-pénales du canton n'est pas soumise à l'autorisation.
-4
+Le commandant de la police neuchâteloise établit des directives à cet égard.
 
-Les conséquences du droit de certaines autorités de requérir la police
-cantonale sont réservées; il en est de même des dispositions sur la protection
-de la personnalité.
+Visite médicale
 
-Section 4: Droits
-I. Formation
+Art. 104 En cas de doute sur l'état de santé des agents de police et des
+assistants de sécurité publique qui pourrait mettre en péril la marche de
+service, le commandant de la police neuchâteloise peut astreindre ses
+subordonnés à un examen médical auprès d'un médecin de leur choix. Ce
+dernier établit un bilan de santé à l'intention du médecin cantonal qui évalue
+leur aptitude à servir au sein du corps et en informe le commandant.
 
-Art. 60 Le département veille à assurer aux membres de la police cantonale
-une formation de base et une formation continue qui soient adaptées à
-l'accomplissement des tâches qui leur sont confiées, ainsi qu'à l'évolution de
-ces dernières, notamment sous la forme de cours spécialisés, de conférences,
-de démonstrations, etc., traitant des différents problèmes intéressant la police.
+Port de l'uniforme
 
-II. Indemnités
-diverses
+Art. 105 Le port de l'uniforme de la police neuchâteloise est réglementé par
+une directive du commandant de la police neuchâteloise.
 
-Art. 61 1Sous réserve des articles 62 à 69 du présent règlement, les
-indemnités attribuées aux membres des différentes sections de la police
-cantonale sont les suivantes:
-13
+CHAPITRE 6
+Droits
+Formation des
+assistants de
+sécurité publique
+
+Art. 106 1La formation des assistants de sécurité publique doit être exécutée
+dans un délai de cinq ans après l’entrée en vigueur de la LPol.
+2
+
+Le commandant de la police neuchâteloise statue sur les cas particuliers de
+personnel déjà employé à cette fonction à l’entrée en vigueur de la LPol et qui
+n’est pas au bénéfice d’une formation reconnue par l’Institut suisse de police.
+
+Armement,
+habillement et
+équipement
+
+Art. 107 1L'armement, l'habillement et l'équipement individuels sont fournis
+par l'Etat et remis à titre de prêt. Il est incessible.
+2
+
+En cas de résiliation des rapports de service, ces effets doivent être restitués,
+sauf décision contraire du commandant de la police neuchâteloise.
+
+3
+
+En cas de départ à la retraite, l'agent reçoit à titre de souvenir son arme de
+service personnelle et sa carte de légitimation.
+
+21
 
 561.10
+Dédommagements Art. 108 1Les dédommagements de frais attribués aux
+de frais
+différents services de la police neuchâteloise sont les suivants:
+
+membres des
+
 a) Nettoyage des uniformes:
 80 francs par année, sous forme de bons.
 b) Automobile ou motocyclette privée pour les besoins du service:
@@ -973,497 +1619,169 @@ c) Chiens de police utilisés pour les besoins du service:
 5 francs par jour pour autant que l'animal ait moins de quatre ans, ou s'il est
 plus âgé, pour autant qu'il soit reconnu apte à effectuer un service de
 recherches policières.
-d) Déménagement consécutif à un changement de domicile ordonné par le ou
-la commandant-e de la police cantonale; domiciliation volontaire d'un ou
-d'une agent-e de la gendarmerie dans le rayon de surveillance de son
-stationnement ou d'un ou d'une agent-e de la police de sûreté qui accepte
-de se domicilier dans la commune siège de son détachement:
-indemnité prévue pour les fonctionnaires de l'Etat.
-e) Couverture des frais occasionnés par les investigations effectuées dans
-l'intérêt du service sous forme forfaitaire:
-indemnité selon les articles 62 à 69 du présent règlement.
-f) Couverture des frais de déplacements de service entraînant l'obligation de
+d) Couverture des frais occasionnés dans l'intérêt du service sous forme
+forfaitaire:
+indemnité selon les articles 110 à 112 du présent règlement.
+e) Couverture des frais de déplacements de service entraînant l'obligation de
 prendre un ou plusieurs repas principaux ou de passer une nuit en dehors
 du lieu de domicile:
 indemnité prévue pour les fonctionnaires de l'Etat.
-g) Les membres de la police cantonale effectuant une activité planifiée par les
-tableaux de service ou occasionnelle lors d'événements particuliers
-reçoivent une indemnité horaire se montant à 5 francs par heure de travail
-accomplie entre 20h00 et 07h00.
-h) Lorsque le tableau de service prévoit une activité lors de dimanches ou de
-jours fériés, un montant forfaitaire de 25 francs est versé aux membres de
-la police cantonale pour chaque demi-journée; ceux mobilisés les
-dimanches et les jours fériés, hors d'une activité planifiée, sont indemnisés
-à raison de 5 francs par heure d'engagement.
-i) Membres de la gendarmerie titulaires d'un poste à un ou une collaborateurtrice:
-2400 francs par an.
-j) Membres du groupe d'intervention (GI):
+f) Membres du groupe d'intervention (GI):
 3600 francs par an, pour autant qu'ils ne soient pas déjà au bénéfice de
-l'indemnité figurant sous lettre k ou l du présent article.
-k) Membres de la brigade des chiens:
+l'indemnité figurant sous lettre g ou h du présent article.
+g) Membres de la brigade des chiens:
 1200 francs par an, pour autant qu'ils répondent aux conditions fixées sous
-lettre c et ne soient pas déjà au bénéfice de l'indemnité figurant sous lettre j
-ou l du présent article.
-l) Membres du groupe de protection rapprochée:
+lettre c et ne soient pas déjà au bénéfice de l'indemnité figurant sous lettre f
+ou h du présent article.
+h) Membres du groupe de protection rapprochée:
 1200 francs par an, pour autant qu'ils ne soient pas déjà au bénéfice de
-l'indemnité figurant sous lettre j ou k du présent article.
-2
+l'indemnité figurant sous lettre f ou g du présent article.
+i) Membres du groupe de négociation:
+1200 francs par an, pour autant qu'ils ne soient pas déjà au bénéfice de
+l'indemnité figurant sous lettre f, g ou h du présent article.
+j) Une indemnité relative aux frais de téléphonie mobile est octroyée aux
+membres de la police neuchâteloise équipés d'un téléphone mobile
+professionnel. Le montant de l'indemnité est fixé annuellement par le chef
+de département sur proposition du commandant de la police neuchâteloise
+et du chef des ressources humaines. Cette indemnité est évaluée en
+fonction du coût de l'abonnement, des frais liés à la transmission des
+données ainsi que des frais de communication hors réseau ACN.
+2Les dédommagements de frais prévus par le présent article ne sont versés
 
-Les indemnités prévues par le présent article ne sont versées que si les objets
-ou locaux utilisés pour le service, le cas échéant le service exécuté, l'ont été
-14
+que si les objets ou locaux utilisés pour le service, le cas échéant le service
+exécuté, l'ont été sur ordre ou avec le consentement du commandant de la
+police neuchâteloise.
+3Les dédommagements de frais figurant sous lettres d, f, g, h et i du présent
+
+article ne sont pas versés lorsque les ayants droit sont absents durant une
+période continue de plus de 30 jours (maladie, accident, service militaire, etc.)
+jusqu'à leur retour.
+22
 
 561.10
-sur ordre ou avec le consentement du ou de la commandant-e de la police
-cantonale.
-3
-
-Les indemnités figurant sous lettres e, j, k et l du présent article ne sont pas
-versées lorsque les ayants droit sont absents durant une période continue de
-plus de 30 jours (maladie, accident, service militaire, etc.) jusqu'à leur retour.
 4
 
-Le ou la chef-fe du département peut décider en cas de besoin le
-remboursement de frais extraordinaires autres que ceux prévus par le présent
-article.
-III. Attribution des
-indemnités
-1. Officiers ou
-officières de
+Le commandant peut déroger au versement des indemnités prévues aux
+lettres f, g, h et i du présent article sur demande du collaborateur, en octroyant
+un congé compensatoire annuel, pour autant que la marche du service le
+permette.
+5Le chef du département peut décider en cas de besoin le remboursement de
+frais extraordinaires autres que ceux prévus par le présent article.
+
+Indemnités
+
+Art. 109 Les indemnités attribuées aux membres des différents services de la
+police neuchâteloise sont les suivantes:
+a) Indemnité horaire de 8 francs par heure de travail accomplie entre 20h00 et
+07h00;
+b) Indemnité horaire de 8 francs par heure de travail accomplie entre 07h00 et
+20h00 lors de dimanches ou de jours fériés.
+
+Dédommagements Art. 110 1Les membres nommés de la gendarmerie, à l'exception des
+forfaitaires de
+officiers et du personnel administratif, ont droit aux dédommagements
+frais:
+mentionnés à l'article 108 lettre d à raison de 85 francs par mois.
+1. Gendarmerie
+2
+
+Les alinéas 2 à 4 de l'article 108 du présent règlement sont au surplus
+applicables.
+
+2. Police judiciaire
+
+Art. 111 1Les membres nommés de la police judiciaire et du service
+forensique, à l'exception des officiers et du personnel administratif, ont droit
+aux dédommagements mentionnés à l'article 108 lettre d à raison de 250
+francs par mois.
+2
+
+Les alinéas 2 à 4 de l'article 108 du présent règlement sont au surplus
+applicables.
+
+Autres
+Art. 112 Les autres dédommagements forfaitaires sont les suivants:
+dédommagements
+forfaitaires
+a) officiers de police: 190 francs par mois;
+
+b) chef administration et gestion, et chef des ressources humaines: 190 francs
+par mois;
+c) responsable de la logistique: 85 francs par mois;
+d) personnel policier du centre de formation de la police: 190 francs par mois;
+e) psychocriminologue: 190 francs par mois;
+f) responsable du bureau des armes: 190 francs par mois;
+g) juriste: 190 francs par mois.
+Dédommagements Art. 113 1Le personnel administratif de la police neuchâteloise a droit aux
+des frais
+indemnités conformément à la loi sur le statut de la fonction publique et à ses
+1. Personnel
+règlements et arrêtés d'application.
+administratif
+2
+
+Il reçoit également les indemnités selon l'article 109 du présent règlement.
+
+2. Aspirants de
 police
 
-Art. 62 1Les officiers ou officières de police mentionné-e-s à l'article 15 du
-présent règlement ainsi que le ou la chef-fe des services généraux ont droit
-aux indemnités mentionnées à l'article 61, alinéa 1, lettres a, b, d, e, f, g et h.
+Art. 114 1Les aspirants ont droit, lorsqu'ils sont en stage à la gendarmerie ou
+à la police judiciaire, aux dédommagements et aux indemnités prévus aux
+articles 108 et 109 du présent règlement.
 
-2. Gendarmerie
-
-Art. 63 1Les membres nommés de la gendarmerie ont droit aux indemnités
-mentionnées à l'article 61, alinéa 1, lettres a, b ,c ,d, e (85 francs par mois), f, g
-, h , i , j, k, et l.
-
-2
-
-Les alinéas 2 à 4 de l'article 61 du présent règlement sont au surplus
-applicables.
-
-2
-
-Les alinéas 2 à 4 de l'article 61 du présent règlement sont au surplus
-applicables.
-3. Police de sûreté Art. 64
-
-1
-
-Les membres nommés de la police de sûreté ont droit aux
-indemnités mentionnées à l'article 61, alinéa 1, lettres b, c, d, e (250 francs par
-mois), f, g, h, i, j, k, et l.
-
-2
-
-Les alinéas 2 à 4 de l'article 61 du présent règlement sont au surplus
-applicables.
-4. Services
-généraux
-
-Art. 65 Les membres des services généraux rattachés aux différents services
-de la police cantonale ont droit aux indemnités suivantes:
-a) Chef-fe des services généraux et chef-fe des services administratifs:
-l'article 61, lettres b, e (190 francs par mois), f, g et h, est applicable.
-b) Responsable de la logistique:
-l'article 61, lettre e (85 francs par mois), f, g et h, est applicable.
-c) Personnel de l'administration, du service de documentation et des
-signalements, des véhicules, du service des transmissions et du service
-d'identification judiciaire:
-indemnités conformément à la loi sur le statut de la fonction publique (LSt),
-du 28 juin 1995, et à ses règlements et arrêtés d'application, et article 61,
-lettres g et h.
-d) Personnel de la centrale d'engagement et des transmissions:
-l'article 61, lettres a, b, d, f, g et h, est applicable.
-e) Personnel du bureau de l'instruction:
-l'article 61, alinéa 1, lettres a, b, d, e (190 francs par mois), f, g, h, j et l, est
-applicable.
-f) Chargé-e de prévention contre la criminalité:
-l'article 61, alinéa 1, lettres b, d, e (190 francs par mois), f, g et h est
-applicable.
-15
+23
 
 561.10
-5. Aspirant-e-s
-
-Art. 66 Les aspirant-e-s ont droit à des indemnités dont le montant est fixé
-par le Conseil d'Etat lorsqu'ils ou elles sont marié-e-s et/ou ont des enfants.
-
-6. Aspirant-e-s de
-la police de
-sûreté
-
-Art. 67 Les aspirant-e-s de la police de sûreté ont droit, lorsqu'ils ou elles
-effectuent des enquêtes avec des agent-e-s, à l'indemnité prévue à l'article 61,
-alinéa 1, lettre f.
-
-7. Assistant-e-s de Art. 68 1Les assistant-e-s de la gendarmerie ont droit aux indemnités prévues
-la gendarmerie à l'article 61, alinéa 1, lettres a, b, d, e (85 francs par mois), f, g et h.
 2
 
-Les alinéas 2 à 4 de l'article 61 sont au surplus applicables.
+Les aspirants ont droit à des indemnités dont le montant est fixé par le Conseil
+d'Etat lorsqu'ils sont mariés et/ou ont des enfants.
 
-8. Apprenti-e-s
+3. Apprentis et
+stagiaires
 
-Art. 69 Les apprenti-e-s de la police cantonale ont droit aux indemnités
-prévues pour les fonctionnaires de l'Etat.
+Art. 115 Les apprentis et stagiaires de la police neuchâteloise ont droit aux
+indemnités prévues pour les fonctionnaires de l'Etat.
 
-CHAPITRE 3
-Aspirant-e-s
-I. Engagement
-1. Conditions de
-fond
+CHAPITRE 7
+Procédure disciplinaire
+Procédure
+disciplinaire
 
-Art. 70 1Les aspirant-e-s-gendarmes et les aspirants-inspecteurs ou
-aspirantes-inspectrices (ci-après: les aspirant-e-s) doivent remplir les
-conditions d'accès à une fonction dans la police cantonale.
+Art. 116 1Les articles 45 à 51 LSt s'appliquent en cas de manquement aux
+devoirs des collaborateurs de la police neuchâteloise.
 2
 
-Au terme de leur formation, ils ou elles sont tenu-e-s de s'engager par écrit à
-rester au service de la police cantonale pendant trois ans au moins dès leur
-nomination en qualité de fonctionnaires de police.
-3
+Le commandant de la police neuchâteloise établit les directives relatives à la
+procédure disciplinaire.
 
-Si ils ou elles démissionnent pour un motif étranger à un cas de force majeure
-ou si, en raison d'une faute commise par eux, leurs rapports de service
-prennent fin d'une autre manière avant l'expiration de ce délai, ils ou elles sont
-tenu-e-s de rembourser à l'Etat 200 francs par mois de service manquant
-avant l'expiration du délai mentionné à l'alinéa 2 du présent article.
-2. Autorité
-compétente et
-procédure
-
-Art. 71 Les aspirant-e-s sont engagé-e-s par le ou la commandant-e de la
-police cantonale qui procède au préalable, en règle générale, à une offre
-publique d'emploi.
-
-II. Autres droits et
-obligations
-
-Art. 72 Les aspirant-e-s sont soumis-e-s au surplus aux mêmes obligations
-que les fonctionnaires de police, sous les réserves suivantes:
-a) ils ou elles ne sont pas assermenté-e-s;
-b) ils ou elles ne peuvent prétendre aux indemnités prévues à l'article 61 du
-présent règlement que moyennant l'accord du ou de la commandant-e de la
-police cantonale.
-
-III. Fin de
-l'engagement
-
-Art. 73 1Sauf convention contraire, l'engagement peut être résilié par chaque
-partie moyennant un délai de congé de sept jours durant les trois premiers
-mois.
-2
-
-Après ce terme, le délai de résiliation est d'un mois jusqu'à la fin de la
-formation.
-
-16
-
-561.10
-TITRE IV
+TITRE V
 Dispositions finales
-I. Dispositions
+Dispositions
 abrogées
 
-Art. 74 Le règlement d'exécution de la loi sur la police cantonale, du 19 avril
-19893), est abrogé.
+Art. 117 Sont abrogés les textes suivants:
+a) le règlement d'exécution de la police cantonale, du 25 mai 200511);
+b) l'arrêté provisoire d'exécution de la loi sur la police neuchâteloise, du 15
+août 200712);
+c) l'arrêté concernant l'indemnité versée aux membres de la police
+neuchâteloise relative aux frais de téléphonie mobile, du 18 février 200813).
 
-II. Entrée en
-vigueur
+Entrée en vigueur
 
-Art. 75 Le présent règlement entre en vigueur le 1er juin 2005.
+Art. 118 Le présent règlement entre en vigueur le 1er juillet 2009.
 
-III. Exécution et
-publication
+Publication
 
-Art. 76 1Le département est responsable de l'application du présent
-règlement, conjointement avec le département en charge des finances en ce
-qui concerne le titre III.
-2
+Art. 119 Le présent règlement est publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
-Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
-de la législation neuchâteloise.
+11)
 
-3)
+FO 2005 N° 40
+FO 2007 N° 61
+13)
+FO 2008 N° 14
+12)
 
-RLN XIV 183
-
-17
-
-561.10
-
-Règlement d'exécution de la loi sur la police cantonale
-TABLE DES MATIERES
-Articles
-
-TITRE I
-
-Généralités
-
-CHAPITRE 1
-
-Autorités compétentes
-Autorités compétentes .......................................
-
-CHAPITRE 2
-
-Missions et réquisitions
-Missions .............................................................
-Réquisitions .......................................................
-1. Forme ...........................................................
-2. Objet .............................................................
-3. Exécution ......................................................
-4. Rapport .........................................................
-
-CHAPITRE 3
-
-TITRE II
-
-Organisation
-
-CHAPITRE 1
-
-Police cantonale
-Commandant-e
-1. Nomination et subordination .........................
-2. Tâches ..........................................................
-Etat-major ..........................................................
-Adjoint-e du ou de la commandant-e de la police
-cantonale
-1. Nomination et subordination .........................
-2. Tâches ..........................................................
-Membres de la police cantonale ........................
-Habillement, équipement et armement ..............
-
-7
-8
-9
-
-10
-11
-12
-
-13
-14
-15
-1
-
-17
-18
-19
-20
-21
-22
-23
 24
-
-Police de sûreté
-Chef-fe
-1. Nomination et subordination .........................
-2. Tâches ..........................................................
-Etat-major ..........................................................
-Détachements ...................................................
-Brigades ............................................................
-Service d'identification judiciaire ........................
-
-18
-
-3
-4
-5
-6
-
-Gendarmerie
-Commandant-e
-1. Nomination et subordination .........................
-2. Tâches ..........................................................
-Etat-major ..........................................................
-Arrondissements ................................................
-Brigades ............................................................
-Postes ...............................................................
-Hiérarchie ..........................................................
-Missions ............................................................
-
-CHAPITRE 3
-
-2
-
-Information et collaboration avec les tiers
-Information ........................................................
-Collaboration avec les tiers ...............................
-Opérations menées avec les polices locales .....
-
-CHAPITRE 2
-
-1
-
-25
-26
-27
-28
-29
-30
-
-561.10
-Hiérarchie ..........................................................
-Missions ............................................................
-Habillement, équipement et armement ..............
-
-CHAPITRE 4
-
-Services généraux
-Chef:
-1. Nomination et subordination .........................
-2. Tâches ...........................................................
-Etat-major ..........................................................
-Missions ............................................................
-Habillement, équipement et armement ..............
-
-TITRE III
-
-Statut
-
-CHAPITRE 1
-
-Dispositions générales
-Principe .............................................................
-Autorité compétente ..........................................
-Traitement des candidatures .............................
-
-CHAPITRE 2
-
-31
-32
-33
-
-34
-35
-36
-37
-38
-
-39
-40
-41
-
-Personnel nommé
-A. Personnel nommé des services généraux
-
-Section 1
-
-Nomination
-I. Condition d'accès à une fonction
-1. En général ................................................
-2. Gendarmerie
-a) commandant-e .........................................
-b) officiers ou officières .................................
-c) gendarmes ...............................................
-3. Police de sûreté
-a) chef-fe-s et commissaires ........................
-b) membres ..................................................
-4. Services généraux ...................................
-II. Serment ........................................................
-
-Section 2
-
-46
-47
-48
-49
-50
-51
-
-Obligations
-I. Horaire de travail
-a) principe .....................................................
-b) cas particulier ...........................................
-II. Domicile ........................................................
-III. Mutations ......................................................
-IV. Uniforme .......................................................
-V. Chiens ...........................................................
-VI. Dons .............................................................
-VII.Obligation de garder le secret ......................
-
-Section 4
-
-43
-44
-45
-
-Avancement
-1. Gendarmerie .................................................
-2. Police de sûreté ............................................
-
-Section 3
-
-42
-
-52
-53
-54
-55
-56
-57
-58
-59
-
-Droits
-I. Formation ......................................................
-II. Indemnités diverses ......................................
-III. Attribution des indemnités
-1. Officiers ou officières de police ................
-2. Gendarmerie ............................................
-
-60
-61
-62
-63
-19
-
-561.10
-3. Police de sûreté .......................................
-4. Services généraux ...................................
-5. Aspirant-e-s ..............................................
-6. Aspirant-e-s de la police de sûreté ...........
-7. Assistant-e-s de la gendarmerie ..............
-8 .Apprenti-e-s .............................................
-
-CHAPITRE 3
-
-Aspirant-e-s
-I. Engagement
-1. Conditions de fond ...................................
-2. Autorité compétente et procédure ............
-II. Autres droits et obligations ...........................
-III. Fin de l'engagement .....................................
-
-TITRE IV
-
-70
-71
-72
-73
-
-Dispositions finales
-I. Dispositions abrogées ..................................
-II. Entrée en vigueur .........................................
-III. Exécution et publication ................................
-
-20
-
-64
-65
-66
-67
-68
-69
-
-74
-75
-76
