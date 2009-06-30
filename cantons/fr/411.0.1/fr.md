@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25460/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/25461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
@@ -231,11 +231,9 @@ Loi scolaire
 2 Elles contribuent à équilibrer la personnalité de l’enfant et à développer
 
 ses possibilités d’apprendre.
-
 3 Elles comprennent des degrés permettant de donner un enseignement à
 
 tous les élèves en âge de scolarité obligatoire.
-
 4 Lorsque des circonstances spéciales empêchent la création de classes de
 
 développement, la formation appropriée est donnée par le maître avec
@@ -330,7 +328,6 @@ Loi scolaire
 4 A l’école du cycle d’orientation, les élèves ont congé deux demi-jours par
 
 semaine, outre le dimanche et les jours légalement fériés.
-
 Art. 23
 b) Compétence
 1 La Direction établit le calendrier scolaire, après consultation des autorités
@@ -588,12 +585,10 @@ Démission
 1 Les maîtres engagés pour une durée indéterminée peuvent démissionner
 
 moyennant le respect d’un délai de résiliation de six mois.
-
 2 La démission est présentée pour la fin d’une année scolaire. Elle peut être
 
 présentée pour un autre terme en cas de justes motifs ou si les parties en
 conviennent.
-
 Art. 48
 Préavis en cas de licenciement
 Avant de mettre fin aux rapports de service d’un maître, l’autorité prend
@@ -627,7 +622,6 @@ Consultation des maîtres
 1 Les maîtres doivent être consultés par les autorités scolaires locales dans
 
 les affaires importantes.
-
 2 Ils peuvent soumettre des propositions aux autorités scolaires.
 3
 
@@ -661,7 +655,6 @@ b) En particulier
 1 Les communes sont tenues d’avoir une école et de veiller à son bon
 
 fonctionnement.
-
 2 Dans leur activité de gestion, elles doivent notamment :
 
 a) édicter un règlement scolaire local ;
@@ -740,9 +733,9 @@ Art. 60
 Commission scolaire
 a) Composition et fonctionnement
 1 La commission scolaire se compose de cinq à onze membres nommés par
-le conseil communal pour la période administrative communale.
-2 Lors de sa nomination en début de période administrative, la commission
-scolaire doit être composée d’une majorité de parents.
+le conseil communal pour la législature communale.
+2 Lors de sa nomination en début de législature, la commission scolaire
+doit être composée d’une majorité de parents.
 3 Le représentant des maîtres participe aux séances de la commission avec
 voix consultative. Il est désigné par le conseil communal sur préavis des
 maîtres. Il ne participe pas aux délibérations concernant l’engagement, le
@@ -810,6 +803,7 @@ entente intercommunale, la gestion de l’école relève :
 a) des assemblées communales ou des conseils généraux ;
 b) des conseils communaux ;
 c) d’une commission scolaire.
+
 17
 
 411.0.1
@@ -830,7 +824,6 @@ b) Commission scolaire
 1 La commission scolaire se compose de cinq à quinze membres, mais d’au
 
 moins un représentant par commune.
-
 2 Pour le reste, la composition, le fonctionnement et les attributions de la
 
 commission scolaire sont réglés par les articles 60 à 63.
@@ -862,7 +855,6 @@ c) Comité de direction
 1 Le comité de direction se compose de trois à sept membres, mais d’au
 
 moins un représentant par commune.
-
 2 Lorsque le cercle comprend un grand nombre de communes, les statuts
 
 peuvent prévoir que le comité de direction se compose de plus de sept
@@ -884,7 +876,7 @@ aa) Composition et fonctionnement
 moins un représentant par commune, répartis par les statuts entre les
 communes du cercle.
 2 Chaque conseil communal élit les représentants de sa commune à la
-commission scolaire pour la période administrative communale.
+commission scolaire pour la législature communale.
 3 Sont en outre applicables les alinéas 2 à 5 de l’article 60, le représentant
 des maîtres étant toutefois désigné par l’assemblée des délégués, sur
 préavis des maîtres.
@@ -895,7 +887,6 @@ bb) Attributions
 1 La commission scolaire est l’organe consultatif du comité de direction ;
 
 elle surveille le fonctionnement de l’école sous l’autorité de ce comité.
-
 2 Pour le reste, les articles 61 à 63 s’appliquent par analogie.
 
 CHAPITRE TROISIÈME
@@ -908,11 +899,9 @@ Principe
 1 Les communes d’un cercle scolaire du cycle d’orientation collaborent en
 
 constituant une association de communes.
-
 2 L’association de communes est régie par la législation sur les communes
 
 et par la présente loi.
-
 3 Si des circonstances exceptionnelles le commandent, la Direction peut
 
 autoriser les communes d’un cercle scolaire du cycle d’orientation à
@@ -944,13 +933,13 @@ aa) Composition
 1 Le comité d’école se compose de neuf à quinze membres ; il doit
 comprendre des parents et au moins un représentant de la commune siège
 de l’école.
-2 Les membres sont élus par l’assemblée des délégués pour la période
-administrative communale.
+2 Les membres sont élus par l’assemblée des délégués pour la législature
+communale.
 3 Le directeur d’école et le représentant des maîtres participent aux séances
 du comité d’école avec voix consultative. Le représentant des maîtres est
-désigné par l’assemblée des délégués pour la période administrative
-communale sur préavis des maîtres ; il ne participe pas aux délibérations
-concernant l’engagement, le statut ou l’activité de maîtres déterminés.
+désigné par l’assemblée des délégués pour la législature communale sur
+préavis des maîtres ; il ne participe pas aux délibérations concernant
+l’engagement, le statut ou l’activité de maîtres déterminés.
 4 L’inspecteur des écoles primaires et l’inspecteur des écoles du cycle
 d’orientation peuvent participer aux séances du comité d’école avec voix
 consultative.
@@ -1017,7 +1006,6 @@ e) Cercle à plusieurs écoles
 1 Les statuts peuvent prévoir la création de plusieurs écoles dans le même
 
 cercle.
-
 2 Dans ce cas, ils peuvent prévoir l’institution de comités locaux placés
 
 sous l’autorité du comité d’école ; ils déterminent leurs attributions.
@@ -1092,7 +1080,6 @@ Art. 86
 1 Les classes de développement font partie intégrante de l’école primaire et
 
 de l’école du cycle d’orientation.
-
 2 Elles sont rattachées, selon le degré de scolarité, à un cercle scolaire
 
 primaire ou à un cercle scolaire du cycle d’orientation.
@@ -1288,7 +1275,6 @@ Art. 104
 1 Les parents ont le droit de dispenser ou de faire dispenser à leurs enfants
 
 un enseignement à domicile.
-
 2 L’enseignement à domicile est soumis à l’autorisation de la Direction et
 
 placé sous sa surveillance.
@@ -1363,7 +1349,6 @@ Centre de ressources et de documentation pédagogiques
 1 Le centre de ressources et de documentation pédagogiques rassemble et
 
 diffuse la documentation pédagogique destinée aux maîtres.
-
 2 Il conseille les maîtres dans le choix de cette documentation.
 3 Il relève de la Haute Ecole pédagogique (HEP).
 
@@ -1497,15 +1482,12 @@ Direction
 1 La Direction 1) surveille l’enseignement et l’éducation dans les écoles et
 
 favorise le développement de l’école.
-
 2 Elle veille à l’accomplissement par les communes des tâches qui leur
 
 incombent en vertu de la présente loi et des règlements.
-
 3 Elle exerce en outre les compétences qui sont attribuées à l’Etat et que la
 
 loi ou le règlement ne réservent pas expressément à un autre organe.
-
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
 
 Art. 123
@@ -1564,7 +1546,6 @@ Attributions
 1 Un Conseil de l’éducation est institué comme organe consultatif de la
 
 Direction.
-
 2 Le Conseil de l’éducation donne son avis :
 
 a) sur les projets de modification de la présente loi et sur les projets de
