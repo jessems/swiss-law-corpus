@@ -4,24 +4,21 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20080101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
-sur le régime douanier préférentiel accordé
-aux aliments pour animaux et aux oléagineux
-
 916.112.231
-
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+Ordonnance du DFE
+sur les régimes douaniers préférentiels,
+les valeurs de rendement et les recettes standard1
+du 7 décembre 1998 (Etat le 1er juillet 2009)
 
 Le Département fédéral de l’économie,
-vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
-vu l’art. 22b, al. 3 et 4, de l’ordonnance générale du 7 décembre 1998 sur
-l’importation de produits agricoles (Ordonnance sur les importations agricoles,
-OIAgr)2,3
+vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture2,
+vu les art. 5b, al. 5, et 22b, al. 3 et 4, de l’ordonnance du 7 décembre 1998 sur
+les importations agricoles3,4
 arrête:
 Art. 1
 
@@ -31,54 +28,56 @@ Régime douanier préférentiel
 
 les marchandises figurant dans l’annexe 4a, ch. 2, de l’ordonnance du
 7 décembre 1998 sur les importations agricoles, originaires des zones franches de la
-Haute-Savoie et du Pays de Gex, le droit de douane s’élève à 94 % du taux normal.4
+Haute-Savoie et du Pays de Gex, le droit de douane s’élève à 94 % du taux normal.5
 2 Pour les oléagineux figurant dans l’annexe 1 servant à la fabrication d’aliments
 
 pour l’homme, d’aliments pour les animaux ou d’autres huiles, le droit de douane
 est, par 100 kg, inférieur de 13 francs au taux normal pour la part déterminante de
 tourteaux de pression ou d’extraction.
-Art. 2
+Art. 26
 
-Valeurs de rendement des produits transformés
+Valeurs de rendement
 
-Les valeurs de rendement des produits agricoles contenant de l’huile et des produits
-transformés figurent dans les annexes 1 et 2.
-Art. 2a5
-1 Pour les marchandises des numéros 2309.9011/9082/9089 du tarif douanier6, le
-droit de douane est calculé au prorata de la recette standard des aliments préparés
-pour animaux figurant à l’annexe 3. Un supplément de 2 francs par 100 kg est perçu
-sur le droit de douane ainsi calculé.7
+1 Les valeurs de rendement des produits agricoles sont fixées à l’annexe 1.
+2 Les valeurs de rendement des produits de transformation et des céréales destinées à
+
+l’alimentation humaine sont fixées à l’annexe 2.
 
 RO 1998 3234
 1
-RS 910.1
+Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le
+1er juillet 2009 (RO 2008 3827).
 2
-RS 916.01
+RS 910.1
 3
-Nouvelle teneur selon le ch. I de l’O du DFE du 16 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6261).
+RS 916.01
 4
+Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le
+1er juillet 2009 (RO 2008 3827).
+5
 Nouvelle teneur selon le ch. I de l’O du DFE du 16 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6261).
-5
-Introduit par le ch. I de l’O du DFE du 9 juin 2006 (RO 2006 2523).
 6
-RS 632.10 annexe
-7
-Nouvelle teneur selon le ch. I de l’O du DFE du 16 mai 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2347).
+Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le
+1er juillet 2009 (RO 2008 3827).
 
 1
 
 916.112.231
+Art. 2a7
 
 Agriculture
 
+Recettes standard des aliments préparés pour animaux
+
+1 Pour les marchandises des numéros 2309.9011/9082/9089 du tarif douanier8, le
+
+droit de douane est calculé au prorata de la recette standard des aliments préparés
+pour animaux figurant à l’annexe 3.
 2 Pour les marchandises du numéro 2309.9081 du tarif douanier, le droit de douane
 
 est calculé au prorata de la recette standard des aliments préparés pour animaux
-figurant à l’annexe 3. Un supplément de 2 francs par 100 kg est perçu sur le droit de
-douane ainsi calculé.
+figurant à l’annexe 3.
 Art. 3
 
 Paiement ultérieur de droits de douane
@@ -89,7 +88,7 @@ non utilisée pour l’alimentation des animaux se trouve, en moyenne d’une an
 civile, en dessous des valeurs de rendement fixées dans l’annexe 2, l’entreprise est
 tenue de s’acquitter des droits de douane sur la différence par rapport au rendement
 minimal, au taux applicable au moment de la naissance de l’obligation de payer la
-somme due à titre de droits de douane. Si ce moment ne peut être déterminé, on utilise la moyenne des taux qui ont été appliqués au cours de l’année civile concernée.8
+somme due à titre de droits de douane. Si ce moment ne peut être déterminé, on utilise la moyenne des taux qui ont été appliqués au cours de l’année civile concernée.9
 2 L’Administration fédérale des douanes décide du paiement ultérieur sur la base des
 
 rapports des entreprises de transformation ou des contrôles qu’elle y a effectués.
@@ -111,18 +110,31 @@ Entrée en vigueur
 
 La présente modification entre en vigueur le 1er janvier 1999.
 
+Disposition transitoire de la modification du 25 juin 200810
+Les droits de douane calculés conformément à l’art. 2a sont augmentés de un franc
+par 100 kg du 1er juillet 2009 au 30 juin 2011.
+
+7
+
 8
+9
+10
 
 2
 
+Introduit par le ch. I de l’O du DFE du 9 juin 2006 (RO 2006 2523). Nouvelle teneur
+selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le 1er juillet 2009
+(RO 2008 3827). Voir aussi la disp. trans. de cette modification à la fin du présent texte.
+RS 632.10 annexe
 Nouvelle teneur selon le ch. I de l’O du DFE du 18 déc. 2002 (RO 2003 131).
+RO 2008 3827
 
 916.112.231
 
 Régime douanier préférentiel accordé aux aliments pour animaux
 et aux oléagineux
 
-Annexe 19
+Annexe 111
 (art. 2)
 
 Valeurs de rendement des produits agricoles contenant de l’huile
@@ -160,7 +172,7 @@ Base: raffinées
 1023
 1024
 1026
-9
+11
 
 Autres fruits à coques, frais ou secs, même sans leurs
 coques ou décortiqués:
@@ -236,7 +248,7 @@ extraction
 55
 50
 
-Mise à jour selon le ch. I de l’O du DFE du 2 mai 2005 (RO 2005 2153).
+Mise à jour selon le ch. I des O du DFE du 2 mai 2005 (RO 2005 2153).
 
 3
 
@@ -764,10 +776,10 @@ extraction
 
 Agriculture
 
-Annexe 210
+Annexe 212
 (art. 2 et 3, al. 1)
 
-Valeurs de rendement des produits de transformation
+1 Valeurs de rendement des produits de transformation
 Numéro du tarif
 
 Désignation de la marchandise
@@ -829,10 +841,11 @@ rendement)
 
 1004.
 
-10
-11
-
 12
+
+13
+
+14
 
 8
 
@@ -886,20 +899,21 @@ pour usages techniques
 
 1003.0070
 
-6211
+6213
 75
 
 1003.0070
 1003.0070
 
-5012
+5014
 60
 
 1004.0040
 1004.0040
 
-Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131) et le ch. I de
-l’O du DFE du 17 mars 2006 (RO 2006 1137).
+Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131), le ch. I de
+l’O du DFE du 17 mars 2006 (RO 2006 1137) et le ch. II de l'O du 25 juin 2008,
+en vigueur depuis le 1er juillet 2009 (RO 2008 3827).
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
 céréales et de matières fourragères [RO 2002 4060] est inférieure à 15 %, le taux hors
 contingent prévu pour l’orge au no 1003.0069 du tarif douanier devra être versé
@@ -1005,7 +1019,7 @@ de millet:
 2220
 2922
 
-13
+15
 
 Charges lors de
 l’importation en
@@ -1029,7 +1043,7 @@ animaux
 (valeurs de
 rendement)
 
-5513
+5515
 80
 
 1005.9030
@@ -1123,8 +1137,6 @@ graines de tamarins
 2912
 9912
 
-10
-
 Charges lors de
 l’importation en
 pour-cent des
@@ -1169,12 +1181,170 @@ rendement)
 1209.2911
 1209.9911
 
+2 Valeurs de rendement des céréales destinées à l’alimentation humaine
+Numéro du tarif
+
+1101. 0043
+0048
+1102. 1049
+2010
+9011
+9051
+9061
+1103. 1119
+1199
+1390
+1919
+1929
+1939
+1992
+1999
+2019
+2029
+2099
+
+10
+
+Désignation de la marchandise
+
+Farine:
+d’épeautre
+de froment (blé) ou de méteil
+de seigle
+de maïs
+de triticale
+de riz
+d’autres céréales
+Gruaux et semoule:
+de blé dur
+d’autres blés
+de maïs
+de seigle, méteil ou triticale
+d’avoine
+de riz
+de froment (blé, épeautre inclus), seigle, méteil ou triticale
+d’autres céréales
+Agglomérés sous forme de pellets:
+de froment (blé)
+de seigle, méteil ou triticale
+d’autres céréales
+
+Charges sur les
+importations
+par 100 kg de
+marchandise brute
+
+52.5
+75.0
+75.0
+70.0
+75.0
+76.0
+75.0
+64.0
+75.0
+50.0
+75.0
+62.0
+70.0
+75.0
+75.0
+75.0
+75.0
+75.0
+
 Régime douanier préférentiel accordé aux aliments pour animaux
 et aux oléagineux
 
+Numéro du tarif
+
+1104. 1290
+1919
+1929
+1992
+1999
+2220
+2390
+2913
+2918
+2922
+2932
+2992
+2999
+3089
+1107. 1012
+1092
+1093
+2012
+2092
+2093
+2099
+
+Désignation de la marchandise
+
+Grains aplatis ou en flocons:
+d’avoine
+de froment (blé, épeautre inclus), seigle, méteil ou triticale
+d’orge
+de froment (blé, épeautre inclus), seigle, méteil ou triticale
+d’autres céréales
+Autres grains travaillés (p. ex. mondés, perlés, coupés ou
+concassés:
+d’avoine
+de maïs
+d’épeautre
+de froment (blé), seigle, méteil ou triticale
+de millet
+d’orge
+de froment (blé, épeautre inclus), seigle, méteil ou triticale
+d’autres céréales
+de germes de céréales, entiers, aplatis, en flocons ou moulus
+Malt, même torréfié:
+non torréfié, non concassé
+non torréfié :
+de froment (blé, épeautre inclus), seigle, méteil ou triticale
+d’autres céréales
+torréfié, non concassé
+de froment (blé, épeautre inclus), seigle, méteil ou triticale
+torréfié
+autre
+
 916.112.231
 
-Annexe 314
+Charges sur les
+importations
+par 100 kg de
+marchandise brute
+
+60.0
+75.0
+70.0
+75.0
+75.0
+65.0
+36.0
+70.0
+75.0
+75.0
+70.0
+75.0
+75.0
+75.0
+75.0
+75.0
+75.0
+75.0
+75.0
+75.0
+75.0
+
+11
+
+916.112.231
+
+Agriculture
+
+Annexe 316
 (art. 2a, al. 1 et 2)
 
 Recette standard des aliments préparés pour animaux figurant
@@ -1246,17 +1416,18 @@ Amidons et fécules
 
 Total
 
-14
+16
 
-100.00
+12
 
 Introduite par le ch. II de l’O du DFE du 9 juin 2006 (RO 2006 2523).
 
-11
+100.00
+
+Régime douanier préférentiel accordé aux aliments pour animaux
+et aux oléagineux
 
 916.112.231
-
-Agriculture
 
 Recette standard des aliments préparés pour animaux figurant
 au numéro 2309.9081 du tarif douanier
@@ -1309,6 +1480,12 @@ Prémélanges
 
 Total
 
-12
-
 100.0
+
+13
+
+916.112.231
+
+14
+
+Agriculture
