@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.1"
 title: "Loi sur la police neuchâteloise"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/57652/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/57653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10914"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Loi
 sur la police neuchâteloise (LPol)
+
+Etat au
+er
+1 juillet 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 92, alinéa 1, de la Constitution de la
@@ -46,6 +50,7 @@ Le Conseil d'Etat exerce la surveillance sur la police.
 
 Dans l’exercice de cette surveillance, il s'appuie sur un Conseil cantonal de
 sécurité publique.
+
 Conseil cantonal
 de sécurité
 publique
@@ -71,17 +76,20 @@ c) préaviser le catalogue des prestations prévues aux articles 42 à 44;
 d) prendre connaissance annuellement des comptes de la police et préaviser
 le mode de calcul du coût moyen du policier;
 e) agir en qualité d’organe de médiation (art. 44).
-4
 
-Pour le surplus, le Conseil d’Etat arrête les dispositions d’exécution
-nécessaires.
-FO 2007 No 15
+o
+
+FO 2007 N 15
 1)
 RSN 101
 
 1
 
 561.1
+4
+
+Pour le surplus, le Conseil d’Etat arrête les dispositions d’exécution
+nécessaires.
 Conseils
 régionaux de
 sécurité publique
@@ -94,6 +102,7 @@ sécurité publique.
 Les cadres de la gendarmerie territorialement compétents sont associés aux
 travaux et rencontrent à intervalles réguliers les membres des Conseils
 régionaux de sécurité publique.
+
 Missions de la
 police
 
@@ -116,21 +125,24 @@ g) de mener des actions de prévention et d’information.
 
 Elle empêche, dans la mesure du possible, la commission de tout acte
 punissable, notamment par une information du public.
+
 3
 
 Elle accomplit en outre les tâches qui lui sont attribuées par la législation
 spéciale tant fédérale que cantonale et communale.
-Police de proximité Art. 6 1La
+Police de proximité Art. 6
 
-police de proximité comprend les tâches de compétence
+1
+
+La police de proximité comprend les tâches de compétence
 communale se rapportant notamment à l'ordre, la sécurité, la tranquillité, la
 moralité, la santé et la salubrité publics, en général.
-
 2
 
 La lutte contre les infractions de peu de gravité et la résolution des problèmes
 de sécurité locaux constituent les missions prioritaires de la police de
 proximité.
+
 Police de
 circulation
 
@@ -150,12 +162,6 @@ Police judiciaire
 Art. 9 La police judiciaire accomplit les tâches qui lui sont attribuées par le
 code de procédure pénale neuchâtelois (CPPN), du 19 avril 19452).
 
-Subsidiarité des
-compétences
-
-Art. 10 La police agit si aucune autre autorité n'est compétente ou si l'autorité
-compétente n'est pas en mesure d'agir à temps.
-
 2)
 
 2
@@ -163,6 +169,12 @@ compétente n'est pas en mesure d'agir à temps.
 RSN 322.0
 
 561.1
+Subsidiarité des
+compétences
+
+Art. 10 La police agit si aucune autre autorité n'est compétente ou si l'autorité
+compétente n'est pas en mesure d'agir à temps.
+
 Information
 
 Art. 11 1La police veille à assurer auprès du public et des médias une
@@ -172,6 +184,7 @@ général.
 
 Dans un but éducatif et préventif, elle collabore avec d'autres organismes tant
 publics que privés.
+
 Entreprises de
 sécurité
 
@@ -197,6 +210,7 @@ contrôle du stationnement et le pouvoir de sanctionner des contraventions,
 peut être confiée à des assistant-e-s de sécurité publique qui portent un
 uniforme distinct des agent-e-s de police neuchâteloise. En cette qualité, ilselles sont agent-e-s de la police judiciaire au sens de l’article 93 du code de
 procédure pénale neuchâtelois (CPPN), du 19 avril 1945.
+
 Conditions
 d'admission
 
@@ -223,6 +237,14 @@ ou à des conditions supplémentaires se rapportant, notamment, à la formation,
 l'état de santé, aux aptitudes en particulier relationnelles, ainsi qu'aux
 connaissances linguistiques. Elle peut dépendre du résultat d'un examen ou
 d'un stage.
+
+3)
+
+RSN 568.10
+
+3
+
+561.1
 Formation
 
 Art. 15 1Le département veille à ce que les agent-e-s de police et les
@@ -232,13 +254,6 @@ instruction régulière.
 
 Ils-elles suivent une formation de base appropriée.
 
-3)
-
-RSN 568.10
-
-3
-
-561.1
 3
 
 Ils-elles suivent des cours de formation continue notamment en matière
@@ -257,6 +272,7 @@ unique, la police neuchâteloise.
 
 Elle assure pour tout le canton la réception et la transmission des appels
 d'urgence, des messages d'alarme et des avis de sinistre.
+
 Subordination
 
 Art. 17 1La police neuchâteloise est placée sous l'autorité du ou de la chef-fe
@@ -287,11 +303,13 @@ neuchâteloise sur le plan administratif.
 
 A défaut, les autres départements de l'administration cantonale peuvent
 requérir la police neuchâteloise par l'intermédiaire du département.
+
 4
 
 Une autorité ne peut exercer son droit de réquisition que dans la mesure
 nécessaire à l'accomplissement des tâches qui lui sont dévolues par les lois et
 règlements fixant son organisation et ses attributions.
+
 2. Exécution
 
 Art. 19 Le Conseil d'Etat détermine les conditions et les modalités de
@@ -299,32 +317,46 @@ l'intervention de la police neuchâteloise en cas de réquisition.
 
 Organisation
 
-Art. 20 1La police neuchâteloise comprend trois sections:
+Art. 204)
+
+1
+
+La police neuchâteloise regroupe les services suivants:
+
 a) la gendarmerie;
 b) la police judiciaire;
-c) les services généraux.
+c) l'état-major opérationnel;
+d) le service de la planification et de l'information;
+e) le service de l'administration et de la gestion;
+4)
+
+4
+
+er
+
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
+
+561.1
+f) le service des ressources humaines.
 2
 
-Ces trois sections sont placées sous la direction du ou de la commandant-e
-de la police neuchâteloise qui assure leur coordination.
+Ces services sont placés sous la direction du ou de la commandant-e de la
+police neuchâteloise qui assure leur coordination.
+
 3
 
 Le Conseil d'Etat détermine l'organisation interne, l'attribution des tâches et
 les effectifs de la police neuchâteloise, ainsi que les moyens mis à sa
 disposition, soit en particulier les armes et les munitions.
-Etat-major
 
-4
+Comité de
+direction
 
-Art. 21 1Le-la commandant-e de la police neuchâteloise dispose d'un étatmajor constitué notamment par:
-
-561.1
-a) le ou la commandant-e de la gendarmerie;
-b) le ou la chef-fe de la police judiciaire;
-c) le ou la chef-fe des services généraux.
+Art. 215) 1Le-la commandant-e de la police neuchâteloise dispose d'un comité
+de direction constitué des chefs de services désignés.
 2
 
-Le Conseil d'Etat détermine la composition de l’état-major et de ses membres.
+Le Conseil d'Etat détermine la composition du comité de direction.
 
 Gendarmerie
 1. Organisation
@@ -335,35 +367,40 @@ les ordres du ou de la commandant-e de la gendarmerie.
 
 Le Conseil d’Etat définit la structure hiérarchique de la gendarmerie.
 
-2. Arrondissement Art. 23
+2. Unités
+opérationnelles
 
-La gendarmerie est répartie sur l'ensemble du territoire cantonal qui
-est divisé en arrondissements couvrant un ou plusieurs districts déterminés par
-le département.
-1
+Art. 236) 1La gendarmerie est répartie sur l'ensemble du territoire cantonal et
+est subdivisée en quatre unités opérationnelles:
+a) police secours;
+b) police de proximité;
+c) police de circulation;
+d) police mobile.
+2
+
+La police mobile est l'unité d'appui des forces policières pour les missions
+relevant de l'ordre et de la sécurité publics.
+
+3
+
+Le Conseil d’Etat arrête l'organisation des unités opérationnelles et leur lieu
+de stationnement.
 
 3. Brigades et
 postes
 
-Art. 24
+Art. 247)
 
 4. Missions et
 tâches
 
 Art. 25 1La gendarmerie est chargée principalement des missions de la
 police-secours, de la police de la circulation et de la police de proximité.
-
-La gendarmerie est constituée en brigades.
-
-2
-
-Le Conseil d’Etat arrête le nombre des brigades, ainsi que leur lieu de
-stationnement.
-
 2
 
 Elle veille notamment au maintien de l'ordre, de la sécurité et de la tranquillité
 publics.
+
 3
 
 Elle effectue les tâches de police judiciaire, seule ou en collaboration avec la
@@ -386,11 +423,26 @@ Le Conseil d’Etat définit la structure hiérarchique de la police judiciaire.
 Art. 27 Le Conseil d’Etat arrête le nombre de détachements de la police
 judiciaire et leur lieu de stationnement.
 
+5)
+6)
+7)
+
+er
+
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
+er
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
+er
+Abrogé selon L du 28 janvier 2009 (FO 2009 N°5) ave c effet au 1 juillet 2009
+
+5
+
+561.1
 3. Brigades et
 services
 spécialisés
 
-Art. 28
+Art. 288)
 
 1
 
@@ -398,8 +450,8 @@ La police judiciaire est constituée en brigades spécialisées.
 
 2
 
-Elle dispose d'un service d'identification judiciaire et des services techniques
-nécessaires.
+Elle dispose d'un service forensique.
+
 3
 
 Le Conseil d’Etat arrête le nombre de brigades et leur spécialité.
@@ -407,7 +459,7 @@ Le Conseil d’Etat arrête le nombre de brigades et leur spécialité.
 4. Missions et
 tâches
 
-Art. 29
+Art. 299)
 
 1
 
@@ -417,33 +469,90 @@ Les missions de la police judiciaire sont fixées par la loi..
 
 La police judiciaire est spécialement chargée des tâches de police judiciaire
 qu'elle accomplit seule ou avec la collaboration de la gendarmerie.
+
 3
 
-Elle assume le service d'identification judiciaire ainsi que des tâches de police
-administrative.
-Services généraux Art. 30
+Elle assume le service de police scientifique et technique ainsi que des tâches
+de police administrative.
+L'Etat-major
+opérationnel
 
-1
+Art. 29a10) 1L'état-major opérationnel, placé sous la direction du ou de la cheffe d'état-major, a pour missions principales la planification et la conduite des
+évènements d'envergure, ainsi que le suivi des dossiers opérationnels du ou
+de la commandant-e de la police neuchâteloise.
+2
 
-Les services généraux, placés sous la direction de leur chef-fe,
-s'occupent de tâches intéressant l'ensemble de la police neuchâteloise
-s’agissant:
-5
+Le Conseil d’Etat arrête la composition et l'organisation du service de l'étatmajor opérationnel.
 
-561.1
+Le service de
+planification et de
+l'information
+
+Art. 29b11) 1Le service de planification et d'information, placé sous la direction
+de l'adjoint-e du ou de la commandant-e de la police neuchâteloise, assiste ce
+dernier dans le pilotage stratégique du service.
+2
+
+Il est notamment responsable de la planification, de l'information, du service
+juridique et du bureau des armes de la police neuchâteloise.
+
+Le service de
+l'administration et
+de la gestion
+
+Art. 3012) 1Le service de l'administration et de la gestion, placé sous la
+direction de son ou sa chef-fe, s'occupe de tâches intéressant l'ensemble de la
+police neuchâteloise s’agissant:
 a) de l'administration générale;
 b) de la comptabilité et de l'économat;
-c) de l'informatique, de la bureautique et des archives;
+c) des locaux, du mobilier, du matériel, de l'armement et des véhicules;
 d) des transmissions;
 e) des locaux, du matériel, de l'armement et des véhicules.
 2
 
-Ils collaborent étroitement avec la gendarmerie et la police judiciaire afin de
-permettre à celles-ci d'accomplir leurs missions.
+Il collabore étroitement avec les différents services de la police neuchâteloise
+et les différents services centraux de l'administration cantonale.
+Le service des
+ressources
+humaines
+
+Art. 30a13) 1Les ressources humaines, placées sous la direction de son ou sa
+chef-fe, regroupent l'ensemble des fonctions relevant de la gestion
+administrative et stratégique du personnel ainsi que du recrutement et de la
+formation.
+2
+
+Il est notamment composé du service psychologique et du centre de formation
+de la police neuchâteloise.
+
+8)
+
+er
+
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
+er
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
+10)
+er
+Introduit par L du 28 janvier 2009 (FO 2009 N°5) a vec effet au 1 juillet 2009
+11)
+er
+Introduit par L du 28 janvier 2009 (FO 2009 N°5) a vec effet au 1 juillet 2009
+12)
+er
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
+13)
+er
+Introduit par L du 28 janvier 2009 (FO 2009 N°5) a vec effet au 1 juillet 2009
+9)
+
+6
+
+561.1
 Statut
 
 Art. 31 Les membres de la police neuchâteloise sont soumis à la loi sur le
-statut de la fonction publique, du 28 juin 19954), sous réserve des conditions
+statut de la fonction publique, du 28 juin 199514), sous réserve des conditions
 particulières fixées par le Conseil d'Etat.
 
 Assermentation
@@ -454,6 +563,7 @@ fidèlement les devoirs de leur charge.
 
 Le ou la chef-fe du département procède à leur assermentation, en principe
 avant leur entrée en fonction.
+
 Promotion et
 avancement
 
@@ -504,13 +614,6 @@ La police neuchâteloise collabore avec les communes.
 
 Elles analysent ensemble la situation en matière de sécurité publique.
 
-4)
-
-6
-
-RSN 152.510
-
-561.1
 Exécution
 1. Principe
 
@@ -520,16 +623,33 @@ communale.
 
 Des collaborations intercommunales sont possibles.
 
+14)
+
+RSN 152.510
+
+7
+
+561.1
 2. Par la
 commune
 
-Art. 39 1Pour les tâches de police communale qui sont attribuées aux
+Art. 3915) 1Pour les tâches de police communale qui sont attribuées aux
 communes par la législation, les communes peuvent engager des assistant-e-s
 de sécurité publique conformément à l’article 13, alinéa 2, de la présente loi.
 2
 
-Au surplus, elles peuvent faire appel à des entreprises de sécurité privées aux
-conditions définies par l’article 12 de la présente loi.
+Les assistant-e-s de sécurité publique prêtent serment de remplir fidèlement
+les devoirs de leur charge.
+
+3
+
+Le Conseil communal procède à leur assermentation, en principe avant leur
+entrée en fonction.
+
+4
+
+Au surplus, les communes peuvent faire appel à des entreprises de sécurité
+privées aux conditions définies par l’article 12 de la présente loi.
 3. Par la police
 neuchâteloise
 
@@ -553,6 +673,7 @@ qu’elles se limitent à quelques interventions.
 Si cet engagement de la police neuchâteloise dépasse quelques interventions
 isolées, elle peut facturer ses prestations; préalablement, elle en avertit la
 commune.
+
 3
 
 Le Conseil d'Etat définit les critères permettant de distinguer les prestations
@@ -587,7 +708,13 @@ Ce coût moyen annuel d’un policier est fixé par le Conseil d’Etat, après
 consultation du Conseil cantonal de sécurité publique, sur la base des comptes
 de la police neuchâteloise.
 
-7
+15)
+
+8
+
+er
+
+Teneur selon L du 28 janvier 2009 (FO 2009 N°5) av ec effet au 1 juillet 2009
 
 561.1
 3. Différend
@@ -599,7 +726,7 @@ médiation.
 
 En cas d’échec de la médiation, le litige est porté devant le Tribunal
 administratif, par la voie de l’action de droit administratif, conformément à la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795).
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 197916).
 Manifestations
 extraordinaires
 
@@ -620,10 +747,12 @@ la commune sur le territoire de laquelle la contravention a eu lieu, lorsque
 celle-ci a été dénoncée dans le cadre d'un contrat de prestations. Il en va de
 même lorsqu’elle est constatée par un ou une assistant-e de sécurité publique
 engagé-e par la commune.
+
 3
 
 Les amendes pour les contraventions aux règlements communaux sont
 versées dans la caisse de la commune.
+
 4
 
 Le Conseil d’Etat veille à ce que le produit net des amendes perçues dans le
@@ -663,11 +792,11 @@ des décisions prises.
 Le Grand Conseil est informé des activités déployées au niveau fédéral ou
 intercantonal dans le cadre des rapports de gestion annuels du Conseil d’Etat.
 
-5)
-
-8
+16)
 
 RSN 152.130
+
+9
 
 561.1
 CHAPITRE 6
@@ -678,7 +807,6 @@ Principe de légalité Art. 50
 
 La police neuchâteloise est soumise à la Constitution et aux lois dans
 l'accomplissement de ses missions et l’exercice de ses tâches.
-
 2
 
 Elle respecte les droits fondamentaux.
@@ -699,6 +827,7 @@ la moins grave aux personnes et aux biens.
 
 Une mesure ne doit pas causer une atteinte disproportionnée par rapport au
 résultat recherché.
+
 3
 
 Une mesure doit être levée lorsque le but est atteint ou lorsqu'il se révèle
@@ -726,6 +855,7 @@ civile ou sur demande s'ils-elles sont en uniforme.
 
 En outre, à la demande d'une personne interpellée, l'agent-e ou l’assistant-e a
 le devoir de décliner son identité.
+
 Usage de la force
 
 Art. 55 Les agent-e-s de la police neuchâteloise et les assistant-e-s de
@@ -741,11 +871,13 @@ accomplir leur service.
 
 L'usage des armes doit être proportionné aux circonstances et n'est autorisé
 que comme ultime moyen de défense ou de contrainte.
+
 3
 
 Le ou la commandant-e de la police neuchâteloise fixe les modalités de
 l’usage des armes dans un règlement sanctionné par le Conseil d’Etat, publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
 Détention dans les Art. 57
 locaux de police
 
@@ -754,7 +886,7 @@ locaux de police
 Le personnel officier de police peut ordonner la détention d’une
 personne dans les locaux de police:
 
-9
+10
 
 561.1
 a) lorsque la protection de la personne ou d'un tiers contre un danger sérieux
@@ -769,6 +901,7 @@ renvoi, d'expulsion ou d’extradition.
 Demeurent réservées les compétences du personnel officier et des agent-e-s
 de la police judiciaire au sens du code de procédure pénale neuchâtelois
 (CPPN), du 19 avril 1945.
+
 Prise d'images
 
 Art. 58 1En cas de risque de graves troubles de l'ordre public, la police
@@ -790,7 +923,7 @@ Responsabilité
 Art. 59 L'Etat répond du dommage causé par les organes de la police
 neuchâteloise dans l'exercice de leurs fonctions, selon les dispositions de la loi
 sur la responsabilité des collectivités publiques et de leurs agents, du 26 juin
-19896).
+198917).
 
 Assistance de tiers Art. 60
 
@@ -818,27 +951,29 @@ Les manifestations politiques autorisées sont exemptes d’émoluments.
 
 Le Conseil d'Etat arrête les modalités d'exécution, sur préavis du Conseil
 cantonal de sécurité publique.
+
 Dispositifs
 d'alarme
 
 Art. 63 Le Conseil d'Etat fixe les règles applicables à l'installation et à
 l'utilisation de dispositifs d'alarme destinés à protéger les personnes et les
 biens.
-6)
-
-10
+17)
 
 RSN 150.10
+
+11
 
 561.1
 CHAPITRE 8
 Procédure et voies de recours
-Procédure et voies Art. 64 1Les décisions prises par la police neuchâteloise en vertu
+Procédure et voies Art. 64
 de recours
+
+1
+
+Les décisions prises par la police neuchâteloise en vertu de la
 présente loi peuvent faire l’objet d’un recours auprès du département.
-
-de la
-
 2
 
 Les décisions du département peuvent faire l’objet d’un recours au tribunal
@@ -890,22 +1025,23 @@ Pour les communes qui n’ont pas manifesté leur intention de conclure un
 contrat de prestations dans l’année qui suit l’entrée en vigueur de la présente
 loi, le Conseil d’Etat peut fixer de nouvelles conditions pour le transfert du
 personnel des polices communales.
+
 3
 
 Jusqu’au moment de son transfert dans la police neuchâteloise, le personnel
 des polices communales demeure régi par la loi sur la police locale, du 23
-janvier 19897), ainsi que par les accords et modalités prévalant au 1er janvier
+janvier 198918), ainsi que par les accords et modalités prévalant au 1er janvier
 2006, notamment en matière de police-secours.
 2. Formation
 nécessaire
 
 Art. 68 La police neuchâteloise n'est tenue de transférer dans son corps que
 les membres des polices communales aptes à servir dans la police et qui
-7)
+18)
+
+12
 
 RLN XIV 119
-
-11
 
 561.1
 remplissent les conditions de l’article 14, sous réserve de l'accomplissement
@@ -953,7 +1089,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 18 avril 2007.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2007.
 
-12
+13
 
 561.1
 Annexe
@@ -962,180 +1098,180 @@ Annexe
 Abrogation et modification du droit en vigueur
 I
 Sont abrogées:
-1. La loi sur la police cantonale, du 23 mars 19888).
-2. La loi sur la police locale, du 23 janvier 19899).
+1. La loi sur la police cantonale, du 23 mars 198819).
+2. La loi sur la police locale, du 23 janvier 198920).
 II
 Le droit en vigueur est modifié comme suit:
-1. Loi sur le contrôle des habitants (LCdH), du 3 février 199810)
-Art. 10, al. 1, let. g11)
-2. Loi sur les droits politiques (LDP), du 17 octobre 198412)
-Annexe, ch. 713)
-3. Loi sur les communes (LCo), du 21 décembre 196414)
-Art. 30, ch. 5, let. f15)
+1. Loi sur le contrôle des habitants (LCdH), du 3 février 199821)
+Art. 10, al. 1, let. g22)
+2. Loi sur les droits politiques (LDP), du 17 octobre 198423)
+Annexe, ch. 724)
+3. Loi sur les communes (LCo), du 21 décembre 196425)
+Art. 30, ch. 5, let. f26)
 4. Loi concernant l’introduction du code civil suisse (LICC), du 22 mars
-191016)
-Art. 917)
-5. Code de procédure civile (CPCN), du 30 septembre 199118)
-Art. 453, al. 2 et 319)
-Art. 45420)
-6. Code pénal neuchâtelois (CPN), du 20 novembre 194021)
-Art. 1222)
-8)
+191027)
+Art. 928)
+5. Code de procédure civile (CPCN), du 30 septembre 199129)
+Art. 453, al. 2 et 330)
+Art. 45431)
+6. Code pénal neuchâtelois (CPN), du 20 novembre 194032)
+Art. 1233)
+19)
 
 RLN XII 373
 RLN XIV 119
-10)
-RSN 132.0
-11)
-Texte inséré dans ladite L
-12)
-RSN 141
-13)
-Texte inséré dans ladite L
-14)
-RSN 171.1
-15)
-Texte inséré dans ladite L
-16)
-RSN 211.1
-17)
-Texte inséré dans ladite L
-18)
-RSN 251.1
-19)
-Texte inséré dans ledit code
-20)
-Texte inséré dans ledit code
 21)
-RSN 312.0
+RSN 132.0
 22)
-Texte inséré dans ledit code
-9)
-
-13
-
-561.1
-7. Code de procédure pénale neuchâtelois (CPPN), du 19 avril 194523)
-Art. 93, ch. 1 à 324)
-Art. 171g, al. 325)
-8. Loi sur les sépultures (inhumation gratuite), du 10 juillet 189426)
-Art. 15, al. 1 et 327)
-Art. 42, al. 228)
-9. Loi sur la taxe et la police des chiens, du 11 février 199729)
-Art. 2, al. 1, let. d30)
-Art. 12a, al. 131)
-10. Loi sur les routes et les voies publiques (LRVP), du 21 août 184932)
-Titre suivant l'art. 7133)
-11. Loi d’introduction des prescriptions fédérales sur la circulation
-routière, du 1er octobre 196834)
-Art. 435)
-12. Loi sur la taxe des véhicules automobiles, des remorques et des
-bateaux, du 6 octobre 199236)
-Art. 16, al. 2, let. d37)
-13. Loi d’introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 198638)
-Art. 1439)
-
-23)
-
-RSN 322.0
-Texte inséré dans ledit code
-25)
-Texte inséré dans ledit code
-26)
-RSN 565.1
-27)
 Texte inséré dans ladite L
+23)
+RSN 141
+24)
+Texte inséré dans ladite L
+25)
+RSN 171.1
+26)
+Texte inséré dans ladite L
+27)
+RSN 211.1
 28)
 Texte inséré dans ladite L
 29)
-RSN 636.20
+RSN 251.1
 30)
-Texte inséré dans ladite L
+Texte inséré dans ledit code
 31)
-Texte inséré dans ladite L
+Texte inséré dans ledit code
 32)
-RSN 735.10
+RSN 312.0
 33)
-Texte inséré dans ladite L
-34)
-RSN 761.10
-35)
-Texte inséré dans ladite L
-36)
-RSN 761.20
-37)
-Texte inséré dans ladite L
-38)
-RSN 766.10
-39)
-Texte inséré dans ladite L
-24)
+Texte inséré dans ledit code
+20)
 
 14
 
 561.1
-14. Loi de santé (LS), du 6 février 199540)
-Art. 63a, al. 241)
-15. Loi sur la police du feu (LPF), du 7 février 199642)
-Art. 46, al. 1, let. c; al. 343)
-16. Loi sur la faune sauvage, du 7 février 199544)
-Art. 58, let. d45)
-17. Loi sur la faune aquatique, du 26 août 199646)
-Art. 41, let. c47)
-Art. 4248)
-18. Loi sur les établissements publics (LEP), du 1er février 199349)
-Art. 1250)
-Art. 80, al. 351)
-Art. 81, al. 152)
-Art. 83, al. 1 et 353)
-Art. 8454)
-19. Loi sur la police du commerce (LPCom), du 30 septembre 199155)
-Art. 35, al. 356)
-20. Loi sur la prostitution et la pornographie (LProst), du 29 juin 200557)
-Art. 19, al. 258)
+7. Code de procédure pénale neuchâtelois (CPPN), du 19 avril 194534)
+Art. 93, ch. 1 à 335)
+Art. 171g, al. 336)
+8. Loi sur les sépultures (inhumation gratuite), du 10 juillet 189437)
+Art. 15, al. 1 et 338)
+Art. 42, al. 239)
+9. Loi sur la taxe et la police des chiens, du 11 février 199740)
+Art. 2, al. 1, let. d41)
+Art. 12a, al. 142)
+10. Loi sur les routes et les voies publiques (LRVP), du 21 août 184943)
+Titre suivant l'art. 7144)
+11. Loi d’introduction des prescriptions fédérales sur la circulation
+routière, du 1er octobre 196845)
+Art. 446)
+12. Loi sur la taxe des véhicules automobiles, des remorques et des
+bateaux, du 6 octobre 199247)
+Art. 16, al. 2, let. d48)
+13. Loi d’introduction de la législation fédérale en matière de navigation
+intérieure, du 14 octobre 198649)
+Art. 1450)
 
+34)
+
+RSN 322.0
+Texte inséré dans ledit code
+36)
+Texte inséré dans ledit code
+37)
+RSN 565.1
+38)
+Texte inséré dans ladite L
+39)
+Texte inséré dans ladite L
 40)
-
-RSN 800.1
+RSN 636.20
+41)
 Texte inséré dans ladite L
 42)
-RSN 861.10
+Texte inséré dans ladite L
 43)
-Texte inséré dans ladite L
+RSN 735.10
 44)
-RSN 922.10
+Texte inséré dans ladite L
 45)
-Texte inséré dans ladite L
+RSN 761.10
 46)
-RSN 923.10
-47)
 Texte inséré dans ladite L
+47)
+RSN 761.20
 48)
 Texte inséré dans ladite L
 49)
-RSN 933.10
+RSN 766.10
 50)
 Texte inséré dans ladite L
+35)
+
+15
+
+561.1
+14. Loi de santé (LS), du 6 février 199551)
+Art. 63a, al. 252)
+15. Loi sur la police du feu (LPF), du 7 février 199653)
+Art. 46, al. 1, let. c; al. 354)
+16. Loi sur la faune sauvage, du 7 février 199555)
+Art. 58, let. d56)
+17. Loi sur la faune aquatique, du 26 août 199657)
+Art. 41, let. c58)
+Art. 4259)
+18. Loi sur les établissements publics (LEP), du 1er février 199360)
+Art. 1261)
+Art. 80, al. 362)
+Art. 81, al. 163)
+Art. 83, al. 1 et 364)
+Art. 8465)
+19. Loi sur la police du commerce (LPCom), du 30 septembre 199166)
+Art. 35, al. 367)
+20. Loi sur la prostitution et la pornographie (LProst), du 29 juin 200568)
+Art. 19, al. 269)
+
 51)
-Texte inséré dans ladite L
-52)
+
+RSN 800.1
 Texte inséré dans ladite L
 53)
-Texte inséré dans ladite L
+RSN 861.10
 54)
 Texte inséré dans ladite L
 55)
-RSN 941.01
+RSN 922.10
 56)
 Texte inséré dans ladite L
 57)
-RSN 941.70
+RSN 923.10
 58)
 Texte inséré dans ladite L
-41)
+59)
+Texte inséré dans ladite L
+60)
+RSN 933.10
+61)
+Texte inséré dans ladite L
+62)
+Texte inséré dans ladite L
+63)
+Texte inséré dans ladite L
+64)
+Texte inséré dans ladite L
+65)
+Texte inséré dans ladite L
+66)
+RSN 941.01
+67)
+Texte inséré dans ladite L
+68)
+RSN 941.70
+69)
+Texte inséré dans ladite L
+52)
 
-15
+16
 
 561.1
 LOI SUR LA POLICE NEUCHATELOISE
@@ -1149,210 +1285,167 @@ CHAPITRE 3
 
 CHAPITRE 4
 
-16
-
 Dispositions générales
-Mission générale ........................................................
+Mission générale ................................................................ 1
 Surveillance ................................................................
-Conseil cantonal de sécurité publique .......................
-Conseils régionaux de sécurité publique ...................
-Missions de la police ..................................................
-Police de proximité .....................................................
-Police de circulation ...................................................
-Police-secours ............................................................
-Police judiciaire ..........................................................
-Subsidiarité des compétences ...................................
-Information .................................................................
-Entreprises de sécurité ..............................................
-
-1
 2
-3
-4
+Conseil cantonal de sécurité publique ................................ 3
+Conseils régionaux de sécurité publique ................................4
+Missions de la police ................................................................
 5
-6
-7
+Police de proximité ................................................................ 6
+Police de circulation ................................................................7
+Police-secours ................................................................
 8
+Police judiciaire ................................................................
 9
+Subsidiarité des compétences ............................................................
 10
+Information ................................................................
 11
+Entreprises de sécurité ................................................................
 12
-
 Agent-e-s de police et assistant-e-s de sécurité
 publique
-Principe ......................................................................
-Conditions d'admission ..............................................
-Formation ...................................................................
-
+Principe ..............................................................................................
 13
+Conditions d'admission ................................................................
 14
+Formation ...........................................................................................
 15
-
 Organisation de la police neuchâteloise
-Principe ......................................................................
-Subordination .............................................................
-Réquisition
-1. Principe ..................................................................
-2. Exécution ...............................................................
-Organisation ...............................................................
-Etat-major ...................................................................
-Gendarmerie
-1. Organisation ..........................................................
-2. Arrondissement .....................................................
-3. Brigades et postes .................................................
-4. Missions et tâches .................................................
-Police judiciaire
-1. Organisation ..........................................................
-2. Détachements .......................................................
-3. Brigades et services spécialisés ............................
-4. Missions et tâches .................................................
-Services généraux .....................................................
-Statut ..........................................................................
-Assermentation ..........................................................
-Promotion et avancement ..........................................
-Domicile .....................................................................
-Indemnités ..................................................................
-Tâches de police communale
-Principe ......................................................................
-Partenariat ..................................................................
-Exécution
-1. Principe ..................................................................
-2. Par la commune ....................................................
-3. Par la police neuchâteloise ....................................
-
+Principe ..............................................................................................
 16
+Subordination ................................................................
 17
+Réquisition
+1. Principe ................................................................
 18
+2. Exécution ................................................................
 19
+Organisation ................................................................
 20
+Comité de direction ................................................................
 21
-22
+Gendarmerie
+1. Organisation ................................................................ 22
+2. Unités opérationnelles ................................................................
 23
+Abrogé ...............................................................................................
 24
+4. Missions et tâches ................................................................
 25
-26
-27
+Police judiciaire
+1. Organisation ................................................................ 26
+2. Détachements ................................................................ 27
+3. Brigades et services spécialisés ................................
 28
+4. Missions et tâches ................................................................
 29
+L'Etat-major opérationnel ................................................................
+29a
+Le service de planification et de l'information ................................
+29b
+Le service de l'administration et de la gestion ................................
 30
+Le service des ressources humaines ................................ 30a
+Statut ................................................................................................
 31
-32
+Assermentation ................................................................ 32
+Promotion et avancement ................................................................
 33
+Domicile .............................................................................................
 34
+Indemnités ................................................................
 35
+Tâches de police communale
+Principe ..............................................................................................
 36
+Partenariat ................................................................
 37
-38
-39
-40
+Exécution
+17
 
 561.1
-
+1. Principe ................................................................
+38
+2. Par la commune ................................................................
+39
+3. Par la police neuchâteloise ............................................................
+40
+Prestations gratuites ................................................................
+41
+Contrats de prestations
+1. Principe ................................................................
+42
+2. Rémunération ................................................................ 43
+3. Différend ................................................................
+44
+Manifestations extraordinaires ............................................................
+45
+Amendes ............................................................................................
+46
+Collaboration
+Principes ............................................................................................
+47
+Conventions ................................................................
+48
+Entraide ..............................................................................................
+49
+CHAPITRE 6 Principes régissant l'action de la police
+neuchâteloise
+Principe de légalité ................................................................50
+Clause générale de police ................................................................
+51
+Principe de la proportionnalité ............................................................
+52
+Mode d'intervention ................................................................
+53
+Légitimation ................................................................
+54
+Usage de la force ................................................................ 55
+Usage des armes ................................................................ 56
+Détention dans les locaux de police ................................ 57
+Prise d'images ................................................................
+58
+CHAPITRE 7 Responsabilité – assistance de tiers –
+remboursement de frais
+Responsabilité ................................................................
+59
+Assistance de tiers ................................................................60
+Récompense ................................................................
+61
+Remboursement des frais ................................................................
+62
+Dispositifs d'alarme ................................................................
+63
+CHAPITRE 8 Procédures et voies de recours
+Procédures et voies de recours ..........................................................
+64
+CHAPITRE 9 Disposition pénale
+Port interdit de l'uniforme ................................................................
+65
+CHAPITRE 10 Dispositions transitoires
+Délais ................................................................................................
+66
+Personnel
+1. Principe ................................................................
+67
+2. Formation nécessaire ................................................................
+68
+3. Rémunération ................................................................ 69
+4. Caisse de pension ................................................................
+70
+5. Matériel ..........................................................................................
+71
+CHAPITRE 11 Dispositions finales
+Abrogation et modification du droit en vigueur ................................
+72
+Référendum ................................................................
+73
+Promulgation et entrée en vigueur ................................
+74
+Annexe (art. 72)
 CHAPITRE 5
 
-CHAPITRE 6
-
-CHAPITRE 7
-
-CHAPITRE 8
-CHAPITRE 9
-
-Prestations gratuites ..................................................
-Contrats de prestations
-1. Principe ..................................................................
-2. Rémunération ........................................................
-3. Différend ................................................................
-Manifestations extraordinaires ...................................
-Amendes ....................................................................
-
-41
-42
-43
-44
-45
-46
-
-Collaboration
-Principes ....................................................................
-Conventions ...............................................................
-Entraide ......................................................................
-
-47
-48
-49
-
-Principes régissant l'action de la police
-neuchâteloise
-Principe de légalité .....................................................
-Clause générale de police ..........................................
-Principe de la proportionnalité ....................................
-Mode d'intervention ....................................................
-Légitimation ................................................................
-Usage de la force .......................................................
-Usage des armes .......................................................
-Détention dans les locaux de police ...........................
-Prise d'images ............................................................
-
-50
-51
-52
-53
-54
-55
-56
-57
-58
-
-Responsabilité – assistance de tiers –
-remboursement de frais
-Responsabilité ............................................................
-Assistance de tiers .....................................................
-Récompense ..............................................................
-Remboursement des frais ..........................................
-Dispositifs d'alarme ....................................................
-
-59
-60
-61
-62
-63
-
-Procédures et voies de recours
-Procédures et voies de recours .................................
-
-64
-
-Disposition pénale
-Port interdit de l'uniforme ...........................................
-
-65
-
-CHAPITRE 10 Dispositions transitoires
-Délais .........................................................................
-Personnel
-1. Principe ..................................................................
-2. Formation nécessaire ............................................
-3. Rémunération ........................................................
-4. Caisse de pension .................................................
-5. Matériel ..................................................................
-
-67
-68
-69
-70
-71
-
-CHAPITRE 11 Dispositions finales
-Abrogation et modification du droit en vigueur ...........
-Référendum ...............................................................
-Promulgation et entrée en vigueur .............................
-
-72
-73
-74
-
-66
-
-Annexe (art. 72)
-
-17
+18
