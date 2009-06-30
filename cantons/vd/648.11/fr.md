@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "648.11"
 title: "LOI concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106789/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/106806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20265"
 format: "pdf"
 ---
 
-Adopté le 27.02.1963, entrée en vigueur le 01.07.1963 - Etat au 01.01.2009 (en vigueur)
+Adopté le 27.02.1963, entrée en vigueur le 01.07.1963 - Etat au 01.07.2009 (en vigueur)
 
 LOI
 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
@@ -74,7 +74,7 @@ tourbière et fonds semblables).
 
 L. droit de mutation et impôt sur les successions et donations
 
-b) exceptions 1, 17
+b) exceptions 1, 17, 19
 Art. 3
 1
 Le droit de mutation n'est pas perçu :
@@ -129,7 +129,11 @@ h.
 en cas de donation immobilière pour les dettes en relation directe avec
 l'immeuble qui sont reprises par le donataire. Font partie des dettes en
 relation directe avec l'immeuble celles garanties par un gage immobilier,
-sans égard à leur date de constitution.
+sans égard à leur date de constitution ;
+i.
+sur les transferts d'immeubles lors de restructurations au sens des
+articles 22 et 97, alinéas 1 et 3 de la loi du 4 juillet 2000 sur les impôts
+directs cantonaux G.
 Art. 4
 Contribuables
 1
@@ -248,10 +252,6 @@ b. ...
 c. les prestations versées ensuite de décès provenant d'assurances de capitaux privées susceptibles de rachat ainsi
 que d'assurances de rentes viagères relevant de la prévoyance individuelle libre.
 
-648.11
-
-L. droit de mutation et impôt sur les successions et donations
-
 Art. 12
 Objet de l'impôt sur les donations
 1
@@ -259,7 +259,11 @@ L'impôt sur les donations est perçu sur l'acquisition entre vifs et à titre g
 a. d'immeubles ou de parts d'immeubles situés dans le canton, de droits réels grevant des immeubles situés dans le
 canton, quel que soit le domicile du donateur ou du donataire;
 b. de tous les biens mobiliers, pour autant que le donateur soit domicilié dans le canton.
+
+648.11
 2
+
+L. droit de mutation et impôt sur les successions et donations
 
 L'impôt est également perçu:
 a. en cas d'affectation de biens à la création d'une fondation, par acte entre vifs;
@@ -332,11 +336,6 @@ Art. 19
 L'impôt sur les biens grevés d'usufruit, calculé conformément à l'article 32, est dû par le nu-propriétaire solidairement
 avec l'usufruitier; sauf convention contraire entre le nu-propriétaire et l'usufruitier, il est prélevé sur la substance des biens
 grevés.
-
-Droits de mutation, successions, donations
-
-648.11
-
 Art. 20
 Exemptions 7, 13, 14
 1
@@ -360,7 +359,11 @@ le conjoint ou le partenaire enregistré du défunt ou du donateur.
 Les autres cantons suisses, leurs communes ainsi que les personnes morales domiciliées dans ces cantons et qui ont un but
 de pure utilité publique, peuvent être exonérés de l'impôt sur les successions et sur les donations à condition que ces
 cantons garantissent la réciprocité.
+
+Droits de mutation, successions, donations
 3
+
+648.11
 
 Le Conseil d'Etat est compétent pour conclure des accords de réciprocité C.
 
@@ -422,11 +425,6 @@ Prestations périodiques viagères 1
 1
 Les rentes, pensions et autres prestations périodiques viagères, créées par donation entre vifs ou par disposition pour cause
 de mort, sont estimées à leur valeur capitalisée, calculée selon le barème prévu à l'article 9.
-
-648.11
-
-L. droit de mutation et impôt sur les successions et donations
-
 Déductions 17
 a) charge
 1
@@ -434,6 +432,10 @@ Lorsque les biens dévolus par donation ou succession sont grevés d'une charge 
 l'estimation en est faite sans déduction de la valeur de cette charge, sauf si la constitution de celle-ci donne ou a donné lieu,
 directement ou indirectement, à perception d'un droit de mutation ou d'un impôt sur les successions ou les donations.
 Art. 27
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
 
 b) en cas de succession 1, 7, 8
 Art. 28
@@ -518,11 +520,6 @@ le calcul du taux d'imposition sur la succession ou le legs et, le cas échéant
 Il est également tenu compte, pour la détermination du taux d'imposition et du dégrèvement afférents à la part d'un
 héritier, des montants déduits de l'actif brut de la succession, en application de l'article 28, lettre d, que cet héritier a
 prélevés à titre d'indemnité.
-
-Droits de mutation, successions, donations
-
-648.11
-
 Art. 31
 Montant exonéré 1, 7
 1
@@ -535,6 +532,10 @@ Si la part atteint 251'000 francs, la déduction est réduite de 1/250e par tran
 3
 
 Il est tenu compte des dégrèvements prévus aux alinéas 1 et 2 dans un barème spécial.
+
+Droits de mutation, successions, donations
+
+648.11
 
 4
 
@@ -602,17 +603,14 @@ Art. 36
 1
 L'impôt sur les successions d'étrangers ouvertes dans le canton est réduit de moitié.
 2
-3
 
 La même réduction est accordée pour les donations faites par des étrangers domiciliés dans le canton.
+
+3
 
 La présente disposition vise les étrangers à la Suisse qui n'y exercent et n'y ont jamais exercé d'activité lucrative, et pour la
 part de la masse successorale qui est entièrement imposable dans le canton de Vaud, sans participation étrangère due à
 l'application d'une convention de double imposition.
-
-648.11
-
-L. droit de mutation et impôt sur les successions et donations
 
 TITRE IV
 
@@ -622,10 +620,7 @@ Chapitre I
 
 Mesures préliminaires
 
-Art. 37
-
-6, 11
-
+Art. 37 6, 11
 1
 
 Les notaires, les préposés aux poursuites et faillites, les greffiers des tribunaux et le juge de paix, ainsi que les préposés
@@ -636,6 +631,11 @@ mois précédent et se rapportant à une opération imposable en vertu de la pr�
 
 Le conservateur vérifie et complète, s'il y a lieu, les désignations puis en transmet, pour le 20 de chaque mois, un
 exemplaire à l'Administration cantonale des impôts et un exemplaire au préposé aux impôts de son district.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
+
 3
 
 En outre, le conservateur désigne à l'Administration cantonale des impôts et au préposé aux impôts de son district les
@@ -717,10 +717,6 @@ mesures prévues à l'article 60 et délie le notaire de ses obligations.
 
 Lorsque la loi civile prévoit un inventaire civil, celui-ci sert de base à l'établissement de l'inventaire fiscal.
 
-Droits de mutation, successions, donations
-
-648.11
-
 6
 
 Un représentant de l'Administration cantonale des impôts peut assister aux opérations de l'inventaire civil de même qu'à
@@ -745,6 +741,11 @@ L'inventaire comprend l'ensemble des biens du défunt et de son conjoint.
 
 L'inventaire comprend également les biens qui doivent être revendiqués auprès de tiers ainsi que les biens revendiqués par
 des tiers.
+
+Droits de mutation, successions, donations
+
+648.11
+
 3
 
 Le notaire chargé de l'inventaire ou l'Administration cantonale des impôts procède à toutes investigations et recherches ; il
@@ -822,10 +823,7 @@ Art. 48a 6, 8
 
 Le Conseil d'Etat arrête les dispositions d'application relatives à l'inventaire fiscal Aet à la désignation du notaire.
 
-648.11
 Chapitre III
-
-L. droit de mutation et impôt sur les successions et donations
 
 Procédure de taxation
 
@@ -844,6 +842,10 @@ A cet effet, elle vérifie les actes, désignations ou déclarations et procède
 4
 
 Elle notifie la taxation au contribuable sous forme d'un bordereau ou, s'il y a lieu, d'un avis de taxation motivé.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
 
 5
 
@@ -939,11 +941,6 @@ procédure de taxation ou de recours.
 Cette révision peut intervenir dans les trois mois dès la découverte du motif de révision, mais au plus tard, pour les cas
 visés sous lettres a et b, dans les quatre ans dès la communication de la décision attaquée et, pour le cas prévu sous lettre c,
 dans les dix ans dès ladite communication.
-
-Droits de mutation, successions, donations
-
-648.11
-
 Art. 55
 Succession d'un absent
 1
@@ -957,6 +954,10 @@ ses conclusions.
 2
 
 Lorsque l'autorité admet la révision, elle annule sa décision et statue à nouveau.
+
+Droits de mutation, successions, donations
+
+648.11
 
 3
 
@@ -1029,11 +1030,7 @@ garanties prévues par le présent article.
 
 Les décisions rendues par l'Administration cantonale des impôts en vertu de l'alinéa 1er peuvent faire l'objet d'un recours
 au Tribunal cantonal.
-
-648.11
 Art. 61 2, 16
-
-L. droit de mutation et impôt sur les successions et donations
 
 …
 
@@ -1049,6 +1046,11 @@ L'hypothèque d'un montant supérieur à 1'000 francs est inscrite au registre f
 finances indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée
 d'une copie du bordereau certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de
 réclamation ou de recours.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
+
 Art. 62a 17
 1
 
@@ -1112,11 +1114,7 @@ chapitre peuvent faire l’objet d’une réclamation. L'autorité statue dans u
 
 Les articles 50 à 52 s’appliquent par analogie.
 
-Droits de mutation, successions, donations
-
 Chapitre VII
-
-648.11
 
 Infractions
 
@@ -1139,6 +1137,11 @@ Responsabilité du représentant
 1
 Si l'infraction a été commise par le représentant légal d'une personne physique, cette dernière ne doit que le montant
 soustrait et l'intérêt de retard. Le représentant légal est frappé de la peine prévue à l'article 68, alinéa 2.
+
+Droits de mutation, successions, donations
+
+648.11
+
 2
 
 Si l'infraction a été commise par un représentant contractuel, elle est imputée à la personne représentée, à moins que
@@ -1206,10 +1209,7 @@ Décès du contrevenant
 Au décès du contrevenant, l'obligation de payer le droit ou l'impôt soustrait, les intérêts et l'amende passe à ses héritiers;
 cette obligation ne peut excéder le montant de leur part héréditaire.
 
-648.11
 Chapitre VIII
-
-L. droit de mutation et impôt sur les successions et donations
 
 Prescription
 
@@ -1235,7 +1235,10 @@ Les créances découlant de la présente loi se prescrivent par cinq ans dès le
 
 L'article 170, alinéas 2 et 3 LI Aest applicable.
 
+648.11
 Chapitre IX
+
+L. droit de mutation et impôt sur les successions et donations
 
 Dispositions transitoires et finales
 
@@ -9225,7 +9228,7 @@ Tableau des modifications ( LMSD )
 648.11
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.07.2009
 
 Loi concernant le droit de mutation sur les transferts immobiliers et
 l'impôt sur les successions et donations (LMSD)
@@ -10054,6 +10057,36 @@ Alinéa(s)
 1e
 1
 
+historique
+historique
+historique
+historique
+
+(RA/FAO 23.01.2007)
+
+ev le 01.01.2007
+
+(RA/FAO 16.03.2007)
+
+1er débat :
+13.12.2006 pm 6934,
+19.12.2006 pm 7131,
+20.12.2006 am 7179
+
+2ème débat :
+09.01.2007, pm 7403
+
+3ème débat :
+09.01.2007, pm 7403
+
+Actes liés
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+
 648.11-14
 
 modif. en
@@ -10061,27 +10094,9 @@ modif. en
 EMPL :
 13.12.2006 pm 6839
 
-1er débat :
-13.12.2006 pm 6934,
-19.12.2006 pm 7131,
-20.12.2006 am 7179
-
 Art.
 3
 20
-
-En vigueur le
-
-(RA/FAO 23.01.2007)
-
-historique
-historique
-historique
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 16.03.2007)
 
 bloc le 09.01.2007
 
@@ -10092,12 +10107,6 @@ Alinéa(s)
 648.11-15
 
 modif. en
-
-Actes liés
-
-Etat
-Modification
-Introduction
 
 (RA/FAO 21.08.2007)
 
@@ -10193,8 +10202,6 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en
-
 Etat
 Introduction
 Introduction
@@ -10206,6 +10213,8 @@ Modification
 Introduction
 
 (RA/FAO 11.11.2008)
+
+modif. en
 
 historique
 historique
@@ -10241,8 +10250,6 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en
-
 Etat
 Modification
 Abrogation
@@ -10252,6 +10259,8 @@ Abrogation
 Modification
 
 (RA/FAO 30.12.2008)
+
+modif. en
 
 historique
 historique
@@ -10269,6 +10278,8 @@ Actes liés
 Art.
 3
 
+648.11-20
+
 Alinéa(s)
 1i
 
@@ -10278,6 +10289,20 @@ Etat
 Introduction
 
 historique
+
+(RA/FAO 25/29.12.2009)
+
+modif. en
+bloc le 09.12.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 648.11
 
@@ -10387,7 +10412,7 @@ les transferts immobiliers et l’impôt sur les successions et donations ( RSV 
 Art. 49 lien vers article
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
-Comm. B : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 49a lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
@@ -10395,11 +10420,11 @@ Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 50 lien vers article
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
-Comm. B : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 53 lien vers article
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
-Comm. B : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 58 lien vers article
 Comm. A : Voir règlement du 16.03.2005 concernant la perception des contributions ( RSV 642.11.6)
@@ -10421,7 +10446,7 @@ Comm. A : Voir loi du 27.09.2005 sur la dation en paiement d'impôt sur les succ
 648.21)
 
 Art. 73 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 78 lien vers article
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
