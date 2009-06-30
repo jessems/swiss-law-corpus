@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.4"
 title: "Arrêté relatif à l'inventaire annuel des stocks de vins dans les encavages neuchâtelois"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59113/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/59114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11187"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ relatif à l'inventaire annuel des stocks de vins
 dans les encavages neuchâtelois
 
 Etat au
-24 mai 2006
+er
+1 juillet 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur le contrôle du commerce des vins, du 28 mai 19971);
@@ -43,41 +44,48 @@ le produit est mis en vente avec une telle indication.
 
 L'inventaire doit être établi chaque année au 31 décembre, signé et envoyé à
 l'autorité de contrôle le 15 janvier suivant au plus tard.
+
 3
 
 Pour les vignerons-encaveurs définis à l'article 5, lettre b, de l'ordonnance
 fédérale, qui sont soumis au contrôle cantonal équivalent, la déclaration des
 stocks au sens de l'article 3 du présent arrêté fait office d'inventaire légal.
-
 b) autorité de
 contrôle
 
-Art. 2 1Pour les vignerons-encaveurs qui sont soumis au contrôle cantonal
-équivalent, l'autorité de contrôle de l'inventaire est le service cantonal de la
-viticulture.
+Art. 22) 1Pour les vignerons-encaveurs qui sont soumis au contrôle cantonal
+équivalent, l'autorité de contrôle de l'inventaire est le service de la
+consommation et des affaires vétérinaires.
 2
 
-Pour les autres producteurs, l'autorité de contrôle est la direction de la
-Commission fédérale de contrôle du commerce des vins.
+Pour les autres producteurs, l'autorité de contrôle est la direction du Contrôle
+suisse du commerce des vins.
+
 Statistique
 cantonale
 a) principe
 
-Art. 3 1Tous les encaveurs de vendange neuchâteloise sont tenus d'effectuer
-le relevé des stocks de vins de Neuchâtel en leur possession au 31 décembre
-de chaque année.
+Art. 33) 1Tous les encaveurs de vendange neuchâteloise sont tenus
+d'effectuer le relevé des stocks de vins de Neuchâtel en leur possession au 31
+décembre de chaque année.
 2
 
 Ils remplissent à cet effet un document ad hoc fourni par le service de la
-viticulture.
+consommation et des affaires vétérinaires.
+
 3
 
-Le document, dûment rempli, est renvoyé au service de la viticulture le 15
-janvier suivant au plus tard.
+Le document, dûment rempli, est renvoyé au service de la consommation et
+des affaires vétérinaires le 15 janvier suivant au plus tard.
+o
 
-FO 2003 No 98
+FO 2003 N 98
 1)
 RS 817.421
+2)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+3)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 
 1
 
@@ -85,33 +93,36 @@ RS 817.421
 4
 
 Cette déclaration des stocks ne remplace pas l'inventaire légal pour les
-producteurs soumis au contrôle de la Commission fédérale de contrôle du
-commerce des vins conformément à l'article 4 de l'ordonnance fédérale.
+producteurs soumis au contrôle du Contrôle suisse du commerce des vins
+conformément à l'article 4 de l'ordonnance fédérale.
+
 b) utilisation de la
 statistique
 cantonale
 
-Art. 4 1Le service de la viticulture établit une statistique globale qu'il transmet
-à l'Office fédéral de l'agriculture (OFAG).
+Art. 44) 1Le service de la consommation et des affaires vétérinaires établit une
+statistique globale qu'il transmet à l'Office fédéral de l'agriculture (OFAG).
 2
 
 Il transmet également un état des stocks au secrétariat de l'interprofession
 viti-vinicole neuchâteloise (IVN).
+
 3
 
 Les informations transmises à l'OFAG et à l'IVN ne comprennent que les
 quantités totales des vins disponibles au 31 décembre de chaque année dans
 le canton. Aucune donnée personnelle n'y est attachée.
+
 Abrogation
 
 Art. 5 L'arrêté relatif au relevé annuel des stocks de vins dans les encavages
-neuchâtelois, du 7 décembre 19982), est abrogé.
+neuchâtelois, du 7 décembre 19985), est abrogé.
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 63)
+Art. 66)
 arrêté.
 
 1
@@ -123,10 +134,12 @@ Le Département de l'économie est chargé de l'exécution du présent
 Il entre immédiatement en vigueur, sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
-2)
-3)
+4)
+5)
+6)
 
 2
 
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 FO 1998 N° 95
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
