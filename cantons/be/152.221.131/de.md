@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127225/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/127227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -521,8 +521,14 @@ Vormundschaftskreisen sowie die bezüglichen Reglemente (Art. 27 Abs. 1–3 EG Z
 o
 
 genehmigt die Gemeindereglemente im Sinne von Artikel 7 Absatz 2 des Gesetzes vom 22. November 1989 über die
-fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge [BSG 213.316]. [Eingefügt am 29.
+fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge [BSG 213.316]; [Eingefügt am 29.
 10. 1997]
+
+p
+
+ist Zentrale Behörde gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführungen und die
+Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) und einzige kantonale Behörde gemäss
+Artikel 12 Absatz 1 BG-KKE bei Kindesrückführungen. [Eingefügt am 8. 4. 2009]
 
 Art. 14
 Rechtsamt (RA JGK)
@@ -667,11 +673,11 @@ Anhang II
 18.10.1995 V
 BAG 95–92, in Kraft am 1. 1. 1996
 Änderungen
+
 27.8.1997 V
 BAG 97–68, in Kraft am 1. 11. 1997
 29.10.1997 V
 BAG 97–96, in Kraft am 1. 1. 1998
-
 17.3.1999 V
 BAG 99–30, in Kraft am 1. 6. 1999
 1.12.1999 V
@@ -698,3 +704,5 @@ BAG 08–45, in Kraft am 1. 7. 2008
 Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+8.4.2009 V
+BAG 09–47, in Kraft am 1. 7. 2009
