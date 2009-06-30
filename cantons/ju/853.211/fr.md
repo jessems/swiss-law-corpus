@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "853.211"
 title: "Ordonnance sur la politique de la jeunesse"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/50795/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/50796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9602"
 format: "pdf"
 ---
@@ -300,8 +300,8 @@ commission.
 3
 
 Les députés peuvent demander au Bureau l’octroi d’une indemnisation de
-leurs frais de transport pour se rendre du siège de leur école dans la localité
-où siègent le Parlement de la jeunesse, son Bureau et ses commissions.
+leurs frais de transport pour se rendre de leur domicile dans la localité où
+siègent le Parlement de la jeunesse, son Bureau et ses commissions.2)
 Budget
 
 Art. 24 1 Le Parlement de la jeunesse dispose des montants qui lui sont
@@ -442,7 +442,10 @@ Le chancelier : Sigismond Jacquod
 853.211
 
 1)
+2)
 
 RSJU 853.21
+Nouvelle teneur selon le ch. I de l'ordonnance du 5 mai 2009, en vigueur depuis le 1er juillet
+2009
 
 8
