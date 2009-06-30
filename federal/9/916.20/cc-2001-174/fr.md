@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordonnance du 28 février 2001 sur la protection des végétaux (OPV)"
 short: "OPV"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20090101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des végétaux
 916.20
 
 (OPV)
-du 28 février 2001 (Etat le 1er janvier 2009)
+du 28 février 2001 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 149, al. 2, 152, 153, 168, 177 et 180, al. 3, de la loi du 29 avril 1998
@@ -50,9 +50,10 @@ b.
 de protéger les cultures du secteur agricole et de l’horticulture productrice
 contre les autres organismes nuisibles.
 
-2 Les organismes nuisibles particulièrement dangereux sont désignés dans les an-
+2 Les
 
-nexes 1 et 2.
+organismes nuisibles particulièrement dangereux sont désignés dans les
+annexes 1 et 2.
 
 RO 2001 1191
 1
@@ -221,7 +222,8 @@ Agriculture
 
 n.15 matériaux d’emballage en bois non transformé: les matériaux d’emballage
 sous forme de cageots, caisses d’emballage, cylindres, palettes, plateaux de
-chargement, rehausses pour palettes, bois de calage et accessoires.
+chargement, rehausses pour palettes, bois de calage et accessoires;
+o.16 objets à protéger: peuplements de plantes de grande valeur hôtes d’organismes nuisibles, y compris leurs alentours dans un rayon délimité.
 2 Les zones protégées sont définies dans l’annexe 1, partie B, et dans l’annexe 2,
 
 partie B.
@@ -232,7 +234,7 @@ Section 1
 Importation, exportation et transit
 Importation
 
-Art. 416
+Art. 417
 
 Interdiction d’importer
 
@@ -256,8 +258,8 @@ Conditions assortissant l’importation de marchandises
 
 1 Les marchandises mentionnées à l’annexe 5, partie B, peuvent être importées de
 
-pays non membres de la Communauté européenne:17
-a.18 si elles sont accompagnées du certificat phytosanitaire visé à l’art. 8 ou,
+pays non membres de la Communauté européenne:18
+a.19 si elles sont accompagnées du certificat phytosanitaire visé à l’art. 8 ou,
 lorsqu’il s’agit de matériaux d’emballage en bois non transformé, si elles
 sont traitées et marquées conformément à l’annexe 8a;
 b.
@@ -270,10 +272,7 @@ si elles ne sont pas contaminées par les organismes nuisibles particulièrement
 
 1bis Les marchandises mentionnées à l’annexe 5, partie A, peuvent être importées de
 pays membres de la Communauté européenne si elles satisfont aux exigences de
-l’art. 17, al. 1.19
-2 Les marchandises mentionnées à l’al. 1 et figurant à l’annexe 5, partie A, ne peu-
-
-vent être importées que par les entreprises agréées conformément à l’art. 23.
+l’art. 17, al. 1.20
 15
 16
 17
@@ -283,21 +282,24 @@ vent être importées que par les entreprises agréées conformément à l’art
 4
 
 Introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+Introduite par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003 (RO 2003 1858).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1435).
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
 
 Protection des végétaux
 
 916.20
 
+2 Les marchandises mentionnées à l’al. 1 et figurant à l’annexe 5, partie A, ne peu-
+
+vent être importées que par les entreprises agréées conformément à l’art. 23.
 3 Les marchandises mentionnées à l’annexe 5, partie B, chap. II, destinées à une
 
 zone protégée, peuvent être importées de pays non membres de la Communauté
-européenne:20
+européenne:21
 a.
 
 si elles satisfont aux exigences de l’al. 1 et de l’annexe 4, partie B;
@@ -312,10 +314,10 @@ et si elles sont importées par une entreprise agréée conformément à l’art
 
 3bis Les marchandises mentionnées à l’annexe 5, partie A, chap. II, destinées à une
 
-zone protégée, peuvent être importées de pays membres de la Communauté européenne si elles satisfont aux exigences de l’art. 17, al. 2.21
-4 L’office compétent peut notamment ordonner, pour les marchandises importées,
+zone protégée, peuvent être importées de pays membres de la Communauté européenne si elles satisfont aux exigences de l’art. 17, al. 2.22
+4 L’office compétent peut notamment ordonner les mesures suivantes, lors de l’im-
 
-les mesures suivantes:
+portation des marchandises:23
 a.
 
 désinfection;
@@ -341,38 +343,40 @@ ne sont libérées que lorsque les résultats du contrôle phytosanitaire sont c
 6 Dans la mesure où il est compétent pour l’exécution de la présente ordonnance,
 
 l’OFAG peut fixer des facilités:
-a.22 pour les marchandises importées dans le cadre du trafic touristique et du trafic dans la zone frontière,
+a.24 pour les marchandises importées dans le cadre du trafic touristique et du trafic dans la zone frontière,
+b.
 
 20
 21
 22
 23
-
-b.
+24
 
 pour les marchandises provenant de pays membres de la Communauté européenne, ou
 
-c.
-
-dans les cas particuliers, pour les marchandises importées dans le cadre du
-trafic des marchandises bénéficiant d’une réduction où d’une exemption des
-droits de douane.23
-
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1435).
 Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1435).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
 Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
 
 5
 
 916.20
-Art. 6
+c.
 
 Agriculture
+
+dans les cas particuliers, pour les marchandises importées dans le cadre du
+trafic des marchandises bénéficiant d’une réduction où d’une exemption des
+droits de douane.25
+
+Art. 6
 
 Dérogations
 
@@ -387,7 +391,7 @@ sont destinés à la recherche, à la sélection, à la multiplication ou au dia
 b.
 
 font l’objet, dans la Communauté européenne, d’une dérogation temporaire
-aux règles d’importation.24
+aux règles d’importation.26
 
 2 Il peut assortir la dérogation de conditions et charges. Il peut notamment exiger la
 production d’un certificat phytosanitaire et ordonner la mise en quarantaine de la
@@ -395,8 +399,8 @@ marchandise importée.
 3 Pour l’importation d’organismes génétiquement modifiés destinés à être utilisés
 dans l’environnement, la dérogation est accordée par l’autorité compétente en vertu
 de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement
-(ODE)25. Celle-ci demande préalablement l’accord de l’office compétent visé à
-l’al. 1.26
+(ODE)27. Celle-ci demande préalablement l’accord de l’office compétent visé à
+l’al. 1.28
 
 Art. 7
 
@@ -406,24 +410,22 @@ Importation d’organismes nuisibles
 
 nuisibles autres que ceux visés à l’art. 4, let. a, est soumise à autorisation. L’office
 compétent délivre l’autorisation sur présentation d’une demande.
-2 Lorsque les dispositions de l’ODE27 sont applicables, l’office compétent selon l’al.
-1 accorde l’autorisation d’importation également pour l’utilisation dans
-l’environnement si les exigences de l’ODE sont également satisfaites et en accord
-avec l’Office fédéral de l’environnement (OFEV). Le dossier accompagnant la
-demande doit contenir également les données exigées à l’art. 28 ou 29 ODE. 28
-3 Pour l’importation d’organismes génétiquement modifiés destinés à être utilisés
-dans l’environnement, l’autorisation d’importation est accordée par l’autorité compétente en vertu de l’ODE. Celle-ci demande préalablement l’accord de l’office
-compétent visé à l’al. 1. 29
+2 Lorsque les dispositions de l’ODE29 sont applicables, l’office compétent selon
+l’al. 1 accorde l’autorisation d’importation également pour l’utilisation dans l’environnement si les exigences de l’ODE sont également satisfaites et en accord avec
+l’Office fédéral de l’environnement (OFEV). Le dossier accompagnant la demande
+doit contenir également les données exigées à l’art. 28 ou 29 ODE.30
 
-24
 25
 26
 27
 28
 29
+30
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003 (RO 2003 1858).
 RS 814.911
 Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
@@ -431,14 +433,16 @@ dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 RS 814.911
 Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 
 Protection des végétaux
 
-Art. 8
-
 916.20
+
+3 Pour l’importation d’organismes génétiquement modifiés destinés à être utilisés
+dans l’environnement, l’autorisation d’importation est accordée par l’autorité compétente en vertu de l’ODE. Celle-ci demande préalablement l’accord de l’office
+compétent visé à l’al. 1.31
+
+Art. 8
 
 Certificat phytosanitaire pour l’importation
 
@@ -458,47 +462,61 @@ provenance et les environs de ce lieu sont exempts des organismes nuisibles part
 été taxées selon la législation douanière, réparties en lots, entreposées ou réemballées dans un pays tiers, elles doivent être accompagnées, lors de l’importation, d’un
 certificat phytosanitaire de réexportation répondant aux exigences de l’annexe 7 et
 d’un certificat phytosanitaire du pays d’origine ou d’une copie certifiée conforme de
-ce certificat.30
-Art. 931
+ce certificat.32
+Art. 933
 
 Annonce, lieux et heures d’entrée
 
-1 Les personnes assujetties à l’obligation de déclarer doivent annoncer les marchan-
+1 Les personnes assujetties à l’obligation de déclarer conformément à l’art. 26 de la
 
-dises mentionnées à l’annexe 5, partie B, à l’office compétent au moins un jour
-ouvrable avant l’importation. Cette obligation vaut également pour les marchandises
-provenant de pays membres de la Communauté européenne.
-2 L’OFAG, après entente avec l’Administration fédérale des douanes, publie dans la
+loi du 18 mars 2005 sur les douanes34 doivent annoncer les marchandises d’origine
+étrangère provenant d’Etats non-membres de la CE, mentionnées à l’annexe 5,
+partie B, à l’office compétent au moins un jour ouvrable avant l’importation.35
+1bis L’OFAG peut ordonner l’annonce obligatoire dans la mesure où la situation
+phytosanitaire l’exige pour les marchandises en provenance des Etats membres de la
+CE, visées à l’annexe 5, partie A, à l’exception du bois, des arbres et arbustes forestiers.36
 
-Feuille officielle suisse du commerce la liste des bureaux de douane et des services
-de désinfection ouverts pour le contrôle phytosanitaire, ainsi que leurs heures
-d’ouverture.
-3 L’office compétent peut, sur demande, effectuer le contrôle au domicile du destina-
-
-taire, pour autant que celui-ci dispose de l’autorisation visée aux art. 100 à 112 de
-l’ordonnance du 1er novembre 2006 sur les douanes32.
-4 Si, en raison de la composition d’un envoi ou des propriétés particulières de la
-
-marchandise, l’exécution du contrôle à la frontière pose des difficultés techniques,
-l’office compétent peut, après entente avec le bureau de douane, effectuer ce
-contrôle au lieu de destination de l’envoi ou à un autre endroit approprié.
-
-30
 31
 32
+33
+34
+35
+36
 
+Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
 Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
-RS 631.01
+RS 631.0
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
 
 7
 
 916.20
-Art. 10
 
 Agriculture
+
+1ter Le Département fédéral de l’environnement, de l’énergie et de la communication
+
+(DETEC) peut ordonner l’annonce obligatoire dans la mesure où la situation phytosanitaire l’exige pour le bois et les arbres et arbustes forestiers visés à l’annexe 5,
+partie A, en provenance des Etats membres de la CE.37
+2 L’OFAG publie dans la Feuille officielle suisse du commerce la liste des bureaux
+
+de douane ouverts pour le contrôle phytosanitaire et leurs heures d’ouverture. 38
+3 L’office compétent peut, sur demande, effectuer le contrôle au domicile du destina-
+
+taire, pour autant que celui-ci dispose de l’autorisation visée aux art. 100 à 112 de
+l’ordonnance du 1er novembre 2006 sur les douanes39.
+4 Si, en raison de la composition d’un envoi ou des propriétés particulières de la
+
+marchandise, l’exécution du contrôle à la frontière pose des difficultés techniques,
+l’office compétent peut, après entente avec le bureau de douane, effectuer ce contrôle au lieu de destination de l’envoi ou à un autre endroit approprié.
+Art. 10
 
 Exécution du contrôle
 
@@ -518,17 +536,38 @@ les pays membres de la Communauté européenne, au passeport phytosanitaire;
 
 c.
 
-respecte les exigences phytosanitaires fixées à l’art. 5.33
+respecte les exigences phytosanitaires fixées à l’art. 5.40
 
-2 Si le contrôle a lieu par sondage, les lots de l’envoi destinés à être examinés doi-
-
-vent être désignés expressément. Le contrôle peut également être étendu à l’emballage et au moyen de transport.
+2 Le contrôle peut également être étendu à l’emballage et au moyen de transport.41
 3 S’il soupçonne que la marchandise est contaminée par un organisme nuisible parti-
 
 culièrement dangereux, l’office compétent effectue un contrôle approfondi. Il peut
 prélever des échantillons et les analyser ou les faire analyser.
 4 Le déchargement et le rechargement, le déballage et le réemballage ainsi que les
 autres manutentions nécessaires ou contrôle incombent au convoyeur de la marchandise.
+
+37
+38
+39
+40
+41
+
+8
+
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+RS 631.01
+Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+
+Protection des végétaux
+
+916.20
+
 5 Si le contrôle dure plus de 24 heures, l’envoi doit être placé en quarantaine à un
 
 endroit approprié jusqu’à ce que les résultats de l’analyse soient disponibles. Les
@@ -541,10 +580,10 @@ Désinfection, écorçage
 1 Les marchandises mentionnées à l’annexe 4 pour lesquelles une désinfection est
 
 prescrite doivent être désinfectées avec leur emballage.
-2 Les importateurs doivent acheminer les marchandises à leurs frais et à leurs risques
+2 Les importateurs doivent faire désinfecter les marchandises à leurs frais et à leurs
 
-vers une station de désinfection de l’office compétent, ou les faire désinfecter par
-une entreprise garantissant une désinfection dans les règles et une gestion irréprochable. L’office compétent peut édicter des exigences relatives à ladite désinfection.
+risques par une entreprise garantissant une désinfection dans les règles et une gestion
+irréprochable. L’office compétent peut édicter des exigences relatives à ladite désinfection. 42
 3 Si la marchandise importée provient d’une région ou fait partie d’une catégorie de
 
 marchandises ne donnant pas lieu de craindre l’introduction d’organismes nuisibles
@@ -554,18 +593,7 @@ cette mesure, des conditions à l’importation desdits envois.
 4 Si risquent d’être introduits des organismes nuisibles particulièrement dangereux
 
 lors de l’importation de bois non écorcé, l’OFEV peut exiger l’écorçage, la destruction de l’écorce ou d’autres mesures, aux frais de l’importateur.
-33
-
-8
-
-Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-
-Protection des végétaux
-
 Art. 12
-
-916.20
 
 Refoulement, destruction
 
@@ -577,7 +605,22 @@ corrections, un certificat phytosanitaire réglementaire, ou un passeport phytos
 présenté au plus tard avec la demande de dédouanement au bureau de douane, pour
 autant qu’il n’y ait pas lieu de craindre la propagation d’un organisme nuisible particulièrement dangereux. Si la marchandise est périssable, l’office compétent peut, à
 la demande de l’importateur, en autoriser l’introduction à condition qu’un contrôle
-phytosanitaire approfondi permette d’exclure toute propagation d’organismes nuisibles particulièrement dangereux.34
+phytosanitaire approfondi permette d’exclure toute propagation d’organismes nuisibles particulièrement dangereux.43
+
+42
+43
+
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
+
+9
+
+916.20
+
+Agriculture
+
 3 Les
 
 marchandises dont l’importation est interdite sont détruites aux frais de
@@ -586,13 +629,11 @@ a.
 
 si elles ne sont pas annoncées conformément à l’art. 9 ou
 
-b.35
-
-si elles n’ont pas fait l’objet d’une déclaration en douane ou que cette déclaration comporte des indications fausses.
+b.44 si elles n’ont pas fait l’objet d’une déclaration en douane ou que cette déclaration comporte des indications fausses.
 
 Section 2
 
-Exportation et transit
+Exportation45
 
 Art. 13
 
@@ -614,21 +655,6 @@ requérant, notamment s’il s’agit de marchandise importée.
 4 Il incombe à l’exportateur de vérifier que les certificats phytosanitaires établis
 
 répondent aux exigences du pays de destination.
-
-34
-35
-
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
-Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-
-9
-
-916.20
-
-Agriculture
-
 Art. 14
 
 Contrôle à l’exportation
@@ -638,27 +664,99 @@ Contrôle à l’exportation
 chandises pour lesquelles un certificat phytosanitaire a été délivré répondent aux
 exigences mentionnées à l’art. 13 ou, lorsqu’il s’agit de matériaux d’emballage en
 bois non transformé, que ces marchandises sont marquées conformément à l’annexe
-8a. Sur demande, l’exportateur doit signaler à l’avance à l’office le bureau de
-douane et la date choisis pour l’exportation.36
+8a. Sur demande, l’exportateur doit signaler à l’avance à l’office le bureau de douane et la date choisis pour l’exportation.46
 2 S’il est constaté, lors du contrôle, que la marchandise ne correspond pas au certifi-
 
 cat phytosanitaire, ce dernier est confisqué.
-Art. 14a37
+
+44
+45
+46
+
+10
+
+Nouvelle teneur selon le ch. 55 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+
+Protection des végétaux
+
+Art. 14a47
+
+916.20
 
 Traitement et marquage de matériaux d’emballage
 en bois non transformé destinés à l’exportation
 
 Lorsque le trafic transfrontalier l’exige, les matériaux d’emballage en bois non
 transformé doivent être traités et marqués conformément à l’annexe 8a.
+
+Section 3
+
+Transit48
+
 Art. 15
 
-Transit
+Disposition en cas de risque de propagation49
 
 1 Si des organismes nuisibles particulièrement dangereux risquent d’être introduits
 
 lors du transit de marchandises, l’office compétent peut assujettir le transit à des
 conditions permettant d’exclure la propagation d’organismes nuisibles particulièrement dangereux.
 2 Si une propagation ne peut être exclue, le transit est interdit.
+
+Art. 15a50
+
+Envois soumis au contrôle
+
+Lors du transit, les envois doivent être contrôlés par le Service phytosanitaire fédéral:
+a.
+
+lorsqu’ils arrivent en Suisse par la voie aérienne en provenance de pays nonmembres de la Communauté européenne, et
+
+b.
+
+qu’ils ne sont pas acheminés par la voie aérienne vers leur lieu de destination
+dans un Etat membre de la Communauté européenne.
+
+Art. 15b51
+
+Annonce des envois soumis au contrôle
+
+1 Les personnes assujetties à l’obligation de déclarer visées à l’art. 26 de la loi du
+
+18 mars 2005 sur les douanes52 doivent annoncer au Service phytosanitaire fédéral
+les envois soumis au contrôle.
+2 Elles doivent transmettre au Service phytosanitaire fédéral les manifestes de car-
+
+gaison des avions, les lettres de transport aérien, les documents d’accompagnement
+phytosanitaires et les autres documents sur support papier ou électronique.
+
+47
+48
+49
+50
+51
+52
+
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+RS 631.0
+
+11
+
+916.20
+
+Agriculture
 
 Chapitre 3
 
@@ -671,7 +769,8 @@ Interdiction de mise en circulation
 Il est interdit de mettre en circulation et de déplacer:
 a.
 
-les organismes nuisibles particulièrement dangereux mentionnés aux annexes 1 et 2;
+les organismes nuisibles particulièrement dangereux mentionnés aux
+annexes 1 et 2;
 
 b.
 
@@ -685,12 +784,6 @@ Conditions assortissant la mise en circulation
 1 Les marchandises mentionnées à l’annexe 5, partie A, chap. I, peuvent être mises
 
 en circulation ou déplacées:
-
-36
-37
-
-10
-
 a.
 
 si elles sont accompagnées du passeport phytosanitaire visé à l’annexe 8
@@ -699,14 +792,7 @@ b.
 
 si elles satisfont aux exigences fixées à l’annexe 4, partie A et
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-
-Protection des végétaux
-
 c.
-
-916.20
 
 si elles ne sont pas contaminées par les organismes nuisibles particulièrement dangereux visés à l’annexe 1, partie A, et à l’annexe 2, partie A.
 
@@ -743,7 +829,13 @@ particulièrement dangereux soit exclue.
 
 a.
 
+12
+
 lors du déplacement de marchandises constituant des effets de déménagement ou de succession;
+
+Protection des végétaux
+
+916.20
 
 b.
 
@@ -757,22 +849,8 @@ l’art. 23, al. 4, let. a.
 3 Pour la mise en circulation d’organismes génétiquement modifiés destinés à être
 
 utilisés dans l’environnement, la dérogation est accordée par l’autorité compétente
-en vertu de l’ODE38. Celle-ci demande préalablement l’accord de l’office compétent
-visé à l’al. 1. 39
-
-38
-39
-
-RS 814.911
-Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-
-11
-
-916.20
-
-Agriculture
-
+en vertu de l’ODE53. Celle-ci demande préalablement l’accord de l’office compétent
+visé à l’al. 1.54
 Art. 19
 
 Mesures en cas de non-respect des conditions de mise en circulation
@@ -790,7 +868,8 @@ traitement approprié de la marchandise,
 
 c.
 
-transport de la marchandise sous contrôle officiel dans une zone où la marchandise ne représente pas de risque supplémentaire de propagation d’un organisme nuisible particulièrement dangereux,
+transport de la marchandise sous contrôle officiel dans une zone où la marchandise ne représente pas de risque supplémentaire de propagation d’un
+organisme nuisible particulièrement dangereux,
 
 d.
 
@@ -808,15 +887,35 @@ Passeport phytosanitaire pour les marchandises produites en Suisse
 
 a.
 
-les parcelles de production ont été préalablement annoncées en tant que telles par une entreprise agréée;
+les parcelles de production ont été préalablement annoncées en tant que
+telles par une entreprise agréée;
 
-b.40 les cultures ainsi que les marchandises qui en sont issues ne sont pas contaminées par les organismes nuisibles particulièrement dangereux mentionnés
+b.55 les cultures ainsi que les marchandises qui en sont issues ne sont pas contaminées par les organismes nuisibles particulièrement dangereux mentionnés
 à l’annexe 1, partie A;
-c.41 les cultures ainsi que les marchandises qui en sont issues ne sont pas contaminées par les organismes nuisibles particulièrement dangereux mentionnés
+c.56 les cultures ainsi que les marchandises qui en sont issues ne sont pas contaminées par les organismes nuisibles particulièrement dangereux mentionnés
 à l’annexe 2, partie A;
 d.
+53
+54
+55
+56
 
-les marchandises ou les conditions dans lesquelles elles ont été produites satisfont aux exigences fixées à l’annexe 4, partie A, chap. II.
+les marchandises ou les conditions dans lesquelles elles ont été produites
+satisfont aux exigences fixées à l’annexe 4, partie A, chap. II.
+
+RS 814.911
+Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
+
+13
+
+916.20
+
+Agriculture
 
 2 Si des marchandises sont destinées à être mises en circulation dans une zone protégée, le contrôle visé à l’al. 1 porte également:
 
@@ -837,22 +936,11 @@ et, pour les marchandises concernées, sur les organismes nuisibles particulièr
 
 a.
 
-40
-41
-
-12
-
-soumettre aux contrôles visés aux al. 1 et 2 les plantes-hôtes de certains organismes nuisibles particulièrement dangereux situées à proximité des cultures;
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
-
-Protection des végétaux
+soumettre aux contrôles visés aux al. 1 et 2 les plantes-hôtes de certains
+organismes nuisibles particulièrement dangereux situées à proximité des
+cultures;
 
 b.
-
-916.20
 
 prescrire des contrôles spéciaux pour les marchandises mentionnées à
 l’art. 17, al. 2, afin de s’assurer que toute propagation d’organismes nuisibles
@@ -864,12 +952,12 @@ visés aux al. 1 à 3.
 Art. 21
 
 Passeport phytosanitaire pour les marchandises importées
-de pays non membres de la Communauté européenne42
+de pays non membres de la Communauté européenne57
 
 1 Un passeport phytosanitaire est établi pour les marchandises importées de pays non
 
 membres de la Communauté européenne s’il est constaté, lors du contrôle visé à
-l’art. 10, que les conditions d’importation sont remplies.43
+l’art. 10, que les conditions d’importation sont remplies.58
 2 Lorsque la marchandise importée est destinée à être mise en circulation dans une
 
 zone protégée, le passeport phytosanitaire spécial établi pour les zones protégées est
@@ -890,9 +978,23 @@ Le passeport de remplacement n’est établi que si l’identité de la marchand
 garantie et qu’il n’existe aucun risque de contamination par les organismes nuisibles
 particulièrement dangereux mentionnés aux annexes 1 et 2.
 
+57
+58
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1435).
+
+Protection des végétaux
+
+916.20
+
 Chapitre 4 Agrément et obligations des entreprises
 Section 1
-Agrément pour la production, l’importation et la mise en circulation44
+Agrément pour la production, l’importation et la mise en circulation59
 Art. 23
 
 Agrément
@@ -906,22 +1008,6 @@ l’annexe 5, partie B, doivent être agréées.
 obligations fixées à l’art. 24 et que leurs marchandises remplissent les conditions
 définies à l’art. 17. L’agrément porte sur chacune des marchandises visées à l’al. 1.
 L’office compétent attribue un numéro d’agrément aux entreprises.
-42
-43
-44
-
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er avril 2004
-(RO 2004 1435).
-Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-
-13
-
-916.20
-
-Agriculture
-
 3 Lors du dépôt de la demande d’agrément, le requérant doit annoncer toutes les
 
 marchandises visées à l’al. 1.
@@ -947,6 +1033,8 @@ Obligations
 
 1 Les entreprises sont tenues:
 
+59
+
 a.
 
 d’annoncer sans délai au service cantonal compétent et à l’office compétent
@@ -971,7 +1059,14 @@ d.
 d’appliquer les instructions données par l’office compétent en vertu de
 l’art. 19 et les mesures de lutte ordonnées en vertu de l’art. 29;
 
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+
+15
+
+916.20
 e.
+
+Agriculture
 
 d’annoncer tout changement par rapport aux informations communiquées
 lors de l’agrément, notamment de signaler les nouvelles marchandises
@@ -982,13 +1077,7 @@ qu’elles ont l’intention d’importer, de produire ou de mettre en circulati
 départements compétents édictent les prescriptions d’exécution relatives à
 l’obligation de tenir un registre fixée à l’al. 1, let. b.
 
-14
-
-Protection des végétaux
-
-916.20
-
-Section 245
+Section 260
 Agrément pour le traitement et le marquage de matériaux d’emballage
 en bois non transformé
 Art. 24a
@@ -1008,16 +1097,23 @@ Art. 24b
 Obligations
 
 Les entreprises sont tenues:
+
+60
+
+16
+
 a.
 
-de traiter conformément aux exigences définies à l’annexe 8a la marchandise achetée pour fabriquer des matériaux d’emballage en bois non transformé ou de se procurer cette marchandise auprès d’une entreprise agréée au
-sens de l’art. 24a;
+de traiter conformément aux exigences définies à l’annexe 8a la marchandise achetée pour fabriquer des matériaux d’emballage en bois non transformé
+ou de se procurer cette marchandise auprès d’une entreprise agréée au sens
+de l’art. 24a;
 
 b.
 
 de tenir un registre des achats, de la production, des ventes et des reventes de
 matériaux d’emballage en bois non transformé répondant aux exigences de
-l’annexe 8a et de conserver pendant deux ans au moins les bulletins de livraison et les factures;
+l’annexe 8a et de conserver pendant deux ans au moins les bulletins de
+livraison et les factures;
 
 c.
 
@@ -1033,20 +1129,21 @@ e.
 de désigner une personne responsable du respect des exigences mentionnées
 à l’annexe 8a.
 
+Introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+
+Protection des végétaux
+
 Section 3
 
-Révocation et charges46
+Révocation et charges61
 
 Art. 25
 
-…47
+…62
+
+916.20
 
 L’office compétent révoque l’agrément ou lie son maintien à des conditions:
-
-45
-46
-47
-
 a.
 
 si l’entreprise ne remplit plus ses obligations, ou
@@ -1055,16 +1152,6 @@ b.
 
 si les conditions relatives à l’établissement du passeport phytosanitaire ne
 sont plus remplies.
-
-Introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Abrogé par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-
-15
-
-916.20
-
-Agriculture
 
 Chapitre 5
 Section 1
@@ -1095,7 +1182,7 @@ végétaux ou de parties de végétaux très sensibles à des organismes nuisibl
 ques ou à des fins diagnostiques.
 Art. 27
 
-Obligation de prendre des mesures et obligation d’annoncer48
+Obligation de prendre des mesures et obligation d’annoncer63
 
 1 Toute personne qui produit, importe, met en circulation ou cultive des marchandi-
 
@@ -1104,26 +1191,28 @@ dangereux mentionnés dans les annexes 1 et 2 doit prendre toutes les mesures n�
 organismes sur les marchandises ou dans les cultures et leur environs et annoncer
 sans délai au service cantonal compétent leur apparition, même si elle ne fait qu’en
 soupçonner l’existence.
+
+61
+62
+63
+
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+Abrogé par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
+
+17
+
+916.20
+
+Agriculture
+
 2 Dans une zone contaminée, l’office compétent peut lever l’obligation de déclarer la
 
 présence d’un organisme déterminé dans les cultures.
 3 L’obligation de prendre des mesures et l’obligation d’annoncer prévues à l’al. 1
 
-valent également pour les mauvaises herbes particulièrement dangereuses mentionnées à l’annexe 10.49
-
-48
-49
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
-Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
-
-Protection des végétaux
-
+valent également pour les mauvaises herbes particulièrement dangereuses mentionnées à l’annexe 10.64
 Art. 28
-
-916.20
 
 Surveillance du territoire
 
@@ -1133,12 +1222,12 @@ ritoire; ils constatent l’apparition et la propagation des organismes nuisible
 compétent, auquel ils font part de leurs observations.
 2 L’al. 1 s’applique par analogie à la surveillance des mauvaises herbes particuliè-
 
-rement dangereuses mentionnées à l’annexe 10.50
+rement dangereuses mentionnées à l’annexe 10.65
 3 L’office compétent peut organiser avec les cantons des campagnes de surveillance
 
 en vue de clarifier la situation phytosanitaire en rapport avec certains organismes
 nuisibles ou mauvaises herbes particulièrement dangereux ou susceptibles de
-l’être.51
+l’être.66
 Art. 29
 
 Mesures de lutte
@@ -1157,8 +1246,11 @@ d’organismes nuisibles particulièrement dangereux mentionnés à l’annexe 1
 B, et à l’annexe 2, partie B, y est décelée.
 3 Les cantons peuvent notamment:
 
-50
-51
+64
+65
+66
+
+18
 
 a.
 
@@ -1173,6 +1265,13 @@ c.
 
 interdire la culture ou la plantation de plantes hôtes dans une parcelle contaminée par un organisme nuisible particulièrement dangereux ou par son
 vecteur, jusqu’à ce que le risque de contamination ait disparu;
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
+
+Protection des végétaux
+
+916.20
 
 d.
 
@@ -1181,15 +1280,6 @@ interdire la culture ou la plantation de végétaux très sensibles à des organ
 e.
 
 ordonner l’élimination de tels végétaux dans les environs des cultures sensibles;
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
-Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
-
-17
-
-916.20
-
-Agriculture
 
 f.
 
@@ -1202,15 +1292,15 @@ ordonner la destruction des marchandises contaminées ou présumées telles.
 4 Les exploitants des parcelles ou des plantes contaminées par un organisme nuisible
 
 particulièrement dangereux, ou les propriétaires de ces parcelles ou plantes, lorsque
-celles-ci ne sont pas exploitées, doivent prendre les mesures appropriées pour détruire les foyers d’infection. Ils peuvent être tenus d’exécuter les mesures définies à
-l’al. 3 sous la direction du service cantonal.
+celles-ci ne sont pas exploitées, doivent prendre les mesures appropriées pour détruire les foyers d’infection. Ils peuvent être tenus d’exécuter les mesures définies à l’al.
+3 sous la direction du service cantonal.
 5 Pour assurer l’application uniforme et appropriée des mesures de lutte contre les
 
 organismes nuisibles particulièrement dangereux, l’office compétent édicte des
 directives après avoir entendu les services cantonaux concernés.
 6 Les al. 1 à 5 s’appliquent par analogie à la lutte contre les mauvaises herbes parti-
 
-culièrement dangereuses mentionnées à l’annexe 10.52
+culièrement dangereuses mentionnées à l’annexe 10.67
 Art. 30
 
 Déclaration de zones contaminées
@@ -1222,6 +1312,16 @@ dangereux mentionné aux annexes 1 ou 2.
 2 Les zones contaminées sont publiées dans la Feuille officielle suisse du commerce
 
 ou d’une autre manière appropriée.
+Art. 30a68
+
+Délimitation des objets à protéger
+
+1 Les cantons peuvent délimiter les objets à protéger dans la zone contaminée et
+
+fixent la procédure de délimitation.
+2 La surveillance est assurée et des mesures de lutte appropriées sont prises dans les
+
+objets à protéger.
 Art. 31
 
 Séquestre
@@ -1234,20 +1334,25 @@ matériel avec lequel ces marchandises ont été en contact.
 2 Les objets séquestrés sont marqués. Il en est dressé un état complet, dont copie est
 
 remise au propriétaire.
+67
+68
+
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+
+19
+
+916.20
+
+Agriculture
+
 Art. 32
 
 Utilisation ou destruction sous surveillance officielle
 
 Les marchandises contaminées ou présumées contaminées par des organismes nuisibles particulièrement dangereux doivent être utilisées sous surveillance officielle et
 de manière à empêcher toute introduction ou propagation. Elles sont détruites lorsqu’il n’est pas possible de les mettre en valeur de façon appropriée.
-
-52
-
-18
-
-Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
-
-Protection des végétaux
 
 Section 2
 
@@ -1256,8 +1361,6 @@ Autres organismes nuisibles
 Art. 33
 
 Prévention
-
-916.20
 
 Les services phytosanitaires cantonaux organisent:
 a.
@@ -1308,11 +1411,11 @@ du pays contre les organismes nuisibles particulièrement dangereux lorsque que 
 mesures ne visent que la protection de plantes sauvages menacées ou de plantes
 ornementales autres que celles relevant de l’horticulture productrice.
 
-19
+20
+
+Protection des végétaux
 
 916.20
-
-Agriculture
 
 Section 2
 Dispositions particulières applicables à l’agriculture et à l’horticulture
@@ -1320,13 +1423,13 @@ productrice
 Art. 36
 
 Indemnisation des dommages résultant de mesures prises
-par la Confédération53
+par la Confédération69
 
 1 Les dommages résultant de l’application des mesures prises par l’OFAG en vertu
 
 de la présente ordonnance ne sont indemnisés que dans les cas particulièrement gra
 ves. Aucune indemnisation n’est accordée si le requérant n’a pas respecté les dispositions de la présente ordonnance. Les prescriptions de la loi du 14 mars 1958 sur la
-responsabilité54 sont réservées.55
+responsabilité70 sont réservées.71
 2 Les demandes d’indemnisation, dûment motivées, doivent être adressées à l’OFAG
 
 dès que le dégât a été constaté, mais au plus tard un an après que la mesure en cause
@@ -1351,21 +1454,19 @@ b.
 
 autres frais occasionnés par les mesures de prévention et de lutte;
 
-c.56 indemnités versées au propriétaire d’objets dont la valeur est réduite ou
+c.72 indemnités versées au propriétaire d’objets dont la valeur est réduite ou
 anéantie par suite de mesures de lutte ordonnées conformément à l’art. 29,
 al. 3 et 6.
 3 Les
 
 indemnités du personnel auxiliaire sont fixées dans l’ordonnance du
-6 décembre 1994 sur les indemnités dans l’agriculture57.
+6 décembre 1994 sur les indemnités dans l’agriculture73.
 
-53
-54
-55
-56
-57
-
-20
+69
+70
+71
+72
+73
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4925).
@@ -1375,9 +1476,11 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2531).
 RS 916.013
 
-Protection des végétaux
+21
 
 916.20
+
+Agriculture
 
 4 Le Département fédéral de l’économie (DFE) peut fixer le barème d’indemnisation
 
@@ -1401,14 +1504,12 @@ c.
 
 pour les mesures de lutte qui vont au-delà de celles prévues dans les directives de l’office compétent visées à l’art. 29;
 
-d.
-
-pour les frais résultant des mesures de lutte prises par les cantons dans les
+d.74 pour les frais résultant des mesures de lutte prises par les cantons dans les
 zones contaminées, telles que la destruction et l’élimination des végétaux et
 parties de végétaux contaminés; les mesures de lutte, reconnues par l’OFAG,
 qui sont prises en raison d’un danger de propagation particulièrement élevé
-ainsi que les mesures visées à l’art. 17, al. 3, sont réservées;
-
+ainsi que les mesures de lutte dans les zones de sécurité visées à l’art. 17,
+al. 3, et dans les objets à protéger, sont réservées;
 e.
 
 pour les frais résultant des activités mentionnées aux art. 33 et 34;
@@ -1427,32 +1528,29 @@ mesure en cause a été effectuée.
 mière fois et si le danger de propagation de cet organisme est particulièrement élevé
 et que l’on s’attende à pouvoir l’éradiquer dans le cas d’espèce, la Confédération
 rembourse 75 % des frais reconnus.
-Art. 3858
+Art. 3875
+
+74
+75
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004
+(RO 2003 4925).
+
+Protection des végétaux
 
 Section 3
 
-Dispositions particulières applicables aux forêts
-
-Art. 3959
-Les aides financières liées aux mesures de protection des végétaux forestiers sont
-régies par l’art. 40 de l’ordonnance du 30 novembre 1992 sur les forêts60.
-58
-59
-
-60
-
-Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004
-(RO 2003 4925).
-Nouvelle teneur selon le ch. I 20 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-RS 921.01
-
-21
-
 916.20
 
-Agriculture
+Dispositions particulières applicables aux forêts
+
+Art. 3976
+Les aides financières liées aux mesures de protection des végétaux forestiers sont
+régies par l’art. 40 de l’ordonnance du 30 novembre 1992 sur les forêts77.
 
 Chapitre 7
 
@@ -1469,9 +1567,9 @@ productrice.
 
 communication (DETEC) est compétent pour les arbres et arbustes forestiers à
 l’intérieur et à l’extérieur des forêts et pour les plantes sauvages menacées.
-3 Le DFE ou le DETEC adapte les annexes 1 à 8a de la présente ordonnance confor-
+3 Le DFE ou le DETEC adapte les annexes 1 à 8a de la présente ordonnance
+conformément aux compétences définies aux al. 1 et 2 afin:78
 
-mément aux compétences définies aux al. 1 et 2 afin:61
 a.
 
 d’empêcher l’introduction ou la propagation d’un nouvel organisme nuisible
@@ -1491,7 +1589,7 @@ de tenir compte de l’évolution de la situation phytosanitaire en Suisse.
 
 4 Lorsque le DFE et le DETEC sont tous deux compétents pour les adaptations
 
-visées à l’al. 3, le DFE modifie les annexes 1 à 8a en accord avec le DETEC.62
+visées à l’al. 3, le DFE modifie les annexes 1 à 8a en accord avec le DETEC.79
 5 Le DFE et de DETEC coordonnent leurs activités lors de l’application de la pré-
 
 sente ordonnance.
@@ -1506,6 +1604,25 @@ sitions qui en découlent pour les plantes agricoles cultivées et l’horticult
 
 sitions qui en découlent pour les arbres et arbustes forestiers à l’intérieur et à
 l’extérieur des forêts et pour les plantes sauvages menacées.
+76
+
+77
+78
+79
+
+Nouvelle teneur selon le ch. I 20 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+RS 921.01
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+
+23
+
+916.20
+
+Agriculture
+
 3 Lorsque les décisions d’application relèvent de la compétence des deux domaines
 
 mentionnées aux al. 1 et 2, l’OFAG décide en accord avec l’OFEV.
@@ -1517,24 +1634,14 @@ sanitaire au plan international.
 rente de la présente ordonnance.
 6 Si de nouveaux organismes nuisibles particulièrement dangereux qui ne figurent
 
-pas dans les annexes 1 ou 2, apparaissent pour la première fois, ou, si en raison
-d’une aggravation de la situation phytosanitaire dans un pays due à la présence d’un
-organisme nuisible particulièrement dangereux, l’importation de certaines marchan61
-62
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-
-Protection des végétaux
-
-916.20
-
-dises originaires dudit pays fait encourir un risque phytosanitaire accru pour tout ou
-partie de la Suisse, l’office compétent peut prescrire l’application de mesures préventives, comme celles prévues aux art. 4, 5, 16, 17, 26, 27, 28, 29, 31 et 32. Une
-proposition d’adaptation des annexes concernées est soumise dès que possible au
-département compétent.63
+pas dans les annexes 1 ou 2 apparaissent pour la première fois, ou, si la situation
+phytosanitaire dans un pays s’aggrave en raison de la présence d’un organisme
+nuisible particulièrement dangereux et que l’importation de certaines marchandises
+originaires dudit pays fait encourir un risque phytosanitaire accru pour tout ou partie
+de la Suisse, l’office compétent peut ordonner par analogie les mesures prévues aux
+art. 4, 5, 16, 17, 26, 27, 28, 29, 31 et 32 en attendant que les dégâts susceptibles
+d’être causés par les organismes nuisibles concernés aient été évalués de manière
+définitive.80
 Art. 42
 
 Tâches des offices
@@ -1576,7 +1683,19 @@ mandatés dans le cadre de la présente ordonnance.
 2 Lorsqu’une entreprise produit à la fois des plantes agricoles ou ornementales et des
 
 plantes forestières, les offices sont tenus d’éviter la duplication des contrôles.
+
+80
+
+24
+
+Nouvelle teneur selon le ch. I de l'O du 6 mai 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 2593).
+
+Protection des végétaux
+
 Art. 43
+
+916.20
 
 Service phytosanitaire fédéral
 
@@ -1596,17 +1715,7 @@ les activités qui lui sont déléguées.
 2 Le Service phytosanitaire fédéral est composé de collaborateurs de l’OFAG et de
 
 l’OFEV.
-
-63
-
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2003 (RO 2003 1858).
-
-23
-
-916.20
 Art. 44
-
-Agriculture
 
 Institut fédéral de recherches sur la forêt, la neige et le paysage
 
@@ -1645,7 +1754,8 @@ veillent à faire connaître les caractéristiques des organismes nuisibles part
 3 Les services cantonaux renseignent régulièrement les producteurs et les autres
 
 milieux intéressés sur l’apparition et les effets concrets des organismes nuisibles
-particulièrement dangereux. Ils donnent des renseignements, procèdent à des démonstrations ou donnent des cours afin que les mesures de lutte en question soient
+particulièrement dangereux. Ils donnent des renseignements, procèdent à des
+démonstrations ou donnent des cours afin que les mesures de lutte en question soient
 mises en œuvre à temps et correctement. Ce faisant, ils respectent les instructions de
 l’office compétent.
 Art. 46
@@ -1656,6 +1766,13 @@ Enquêtes et contrôles
 
 lités à prescrire les enquêtes et contrôles que requiert l’exécution de la présente
 ordonnance, dans la mesure où celle-ci n’en dispose pas autrement.
+
+25
+
+916.20
+
+Agriculture
+
 2 Ces organes ou leurs mandataires sont autorisés à demander les renseignements
 nécessaires à cet effet. Ils doivent avoir accès aux cultures, aux entreprises, aux
 biens-fonds, aux locaux commerciaux et aux entrepôts, et pouvoir, au besoin, consulter la comptabilité et la correspondance.
@@ -1665,22 +1782,17 @@ tructions concernant la protection des végétaux sont observées par les entrep
 les personnes qui sont
 a.
 
-24
-
 d’une manière ou d’une autre, en contact avec des organismes nuisibles particulièrement dangereux mentionnés aux annexes 1 et 2 ou des organismes
 contre lesquels des mesures préventives ont été ordonnées selon l’art. 41,
 al. 6;
 
-Protection des végétaux
-
 b.
-
-Art. 47
-
-916.20
 
 qui utilisent à titre professionnel des marchandises susceptibles de receler de
 tels organismes.
+
+Art. 47
+
 Autres organes
 
 1 Les offices compétents sont habilités à déléguer certaines tâches leur incombant
@@ -1691,7 +1803,7 @@ a.
 administration fédérale des douanes: contrôles à l’importation visés à
 l’art. 10, al. 1;
 
-b.64 organisations de contrôle indépendantes visées à l’art. 180 de la loi sur
+b.81 organisations de contrôle indépendantes visées à l’art. 180 de la loi sur
 l’agriculture et à l’art. 32 de la loi sur les forêts: contrôle des parcelles de
 production et établissement des passeports phytosanitaires mentionnés à
 l’art. 20, ainsi que contrôle des entreprises conformément à l’art. 24a;
@@ -1711,7 +1823,12 @@ Art. 48
 
 Emoluments
 
-1 L’office compétent perçoit un émolument de 90 à 150 francs par heure de travail:65
+1 L’office compétent perçoit un émolument de 90 à 150 francs par heure de travail:82
+
+81
+82
+
+26
 
 a.
 
@@ -1723,9 +1840,17 @@ b.
 lorsque la marchandise fait l’objet d’un contrôle approfondi en vertu de
 l’art. 10, al. 3;
 
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+
+Protection des végétaux
+
+916.20
+
 c.
 
-lorsque des mesures particulières telles que les mesures de quarantaine visées aux art. 5, al. 4, et 10, al. 5, sont ordonnées par l’office compétent;
+lorsque des mesures particulières telles que les mesures de quarantaine
+visées aux art. 5, al. 4, et 10, al. 5, sont ordonnées par l’office compétent;
 
 d.
 
@@ -1739,24 +1864,10 @@ f.
 
 pour les contrôles approfondis effectués en vertu de l’art. 20, al. 2 et 3, lorsque l’on soupçonne que la marchandise est contaminée;
 
-g.66 lorsqu’il verifie si les conditions d’agrément des entreprises fixées à
+g.83 lorsqu’il verifie si les conditions d’agrément des entreprises fixées à
 l’art. 24a sont respectées.
 2 Lorsqu’une analyse doit être effectuée en vertu de l’art. 10, al. 3, la totalité des
 frais en résultant sont à la charge de l’importateur.
-64
-65
-66
-
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-Introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
-
-25
-
-916.20
-
-Agriculture
-
 3 Pour l’établissement de certificats phytosanitaires pour l’exportation, il est perçu
 
 un émolument de 20 francs ainsi qu’un émolument de 50 centimes par kilomètre
@@ -1772,12 +1883,14 @@ contrôle supplémentaire, pour l’octroi de l’autorisation d’importation v
 
 a.
 
-l’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office fédéral de l’agriculture67, dans les domaines d’exécution relevant de l’OFAG
-(art. 41, al. 1);
+l’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office
+fédéral de l’agriculture84, dans les domaines d’exécution relevant de
+l’OFAG (art. 41, al. 1);
 
 b.
 
-l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV68, dans les domaines d’exécution relevant de l’OFEV (art. 41, al. 2).69
+l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV85, dans les
+domaines d’exécution relevant de l’OFEV (art. 41, al. 2).86
 
 Chapitre 8
 
@@ -1786,6 +1899,24 @@ Procédure d’opposition
 Art. 49
 Une opposition contre une décision prise en vertu de l’art. 41, al. 1 et 3, peut être
 déposée dans les dix jours auprès de l’OFAG.
+
+83
+84
+85
+86
+
+Introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1443).
+[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1.
+RO 2006 2689 art. 6]. Voir actuellement l’O du 16 juin 2006 (RS 910.11).
+RS 814.014
+Nouvelle teneur selon l’art. 8 ch. 2 de l’O du 3 juin 2005 sur les émoluments de l’OFEFP,
+en vigueur depuis le 1er août 2005 (RS 814.014)
+
+27
+
+916.20
+
+Agriculture
 
 Chapitre 9
 
@@ -1796,151 +1927,143 @@ Art. 50
 Abrogation du droit en vigueur
 
 Les actes législatifs suivants sont abrogés :
-
-67
-68
-69
-70
-
-71
-72
-
-26
-
 1.
 
-Ordonnance du 5 mars 1962 sur la protection des végétaux70;
+Ordonnance du 5 mars 1962 sur la protection des végétaux87;
 
 2.
 
 Ordonnance du DFE du 25 janvier 1982 sur la déclaration obligatoire des
-ravageurs et des maladies présentant un danger général71;
+ravageurs et des maladies présentant un danger général88;
 
 3.
 
 ACF du 5 mars 1962 concernant la lutte contre la gale noire et le nématode
-de la pomme de terre72;
-
-[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1.
-RO 2006 2689 art. 6]. Voir actuellement l’O du 16 juin 2006 (RS 910.11).
-RS 814.014
-Nouvelle teneur selon l’art. 8 ch. 2 de l’O du 3 juin 2005 sur les émoluments de l’OFEFP,
-en vigueur depuis le 1er août 2005 (RS 814.014)
-[RO 1962 207 781, 1968 1533 ch. II al. 2 ch. 9, 1972 2919, 1974 1227, 1977 931,
-1979 750, 1982 1508, 1984 298, 1985 670 ch. I 9, 1986 1420, 1989 86 300, 1990 770 ,
-1993 104 art. 43 ch. 1, 1995 2006 4932 art. 3 ch. 16 5627, 1997 1219, 1999 303 ch. I 15,
-2000 312 ch. I art. 24]
-[RO 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 ch. I 3].
-[RO 1962 240, 1968 1533 ch. II al. 2 ch. 11, 1972 2919 ch. II, 1999 303 ch. I 16]
-
-Protection des végétaux
-
-916.20
+de la pomme de terre89;
 
 4.
 
 Ordonnance du 28 avril 1982 sur la lutte contre le pou de San José, le feu
-bactérien et les viroses des arbres fruitiers présentant un danger général73;
+bactérien et les viroses des arbres fruitiers présentant un danger général90;
 
 5.
 
 Ordonnance du DFE du 17 juin 1987 fixant la tolérance et l’échantillonnage
 applicables lors du contrôle phytosanitaire de lots de fruits en vue de déceler
-leur éventuelle contamination par le pou de San José74;
+leur éventuelle contamination par le pou de San José91;
 
 6.
 
 Ordonnance du 30 novembre 1992 sur la protection des végétaux forestiers
-dans le cadre du trafic transfrontière de marchandises75.
+dans le cadre du trafic transfrontière de marchandises92.
 
 Art. 51
 
 Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
-1. Ordonnance du 19 août 1981 sur la conservation des espèces76
+1. Ordonnance du 19 août 1981 sur la conservation des espèces93
 Art. 2, al. 1
 …
-2. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement77
+2. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement94
 Art. 2, al. 5
 …
+
+87
+
+88
+89
+90
+91
+92
+93
+
+94
+
+28
+
+[RO 1962 207 781, 1968 1533 ch. II al. 2 ch. 9, 1972 2919, 1974 1227, 1977 931,
+1979 750, 1982 1508, 1984 298, 1985 670 ch. I 9, 1986 1420, 1989 86 300, 1990 770 ,
+1993 104 art. 43 ch. 1, 1995 2006 4932 art. 3 ch. 16 5627, 1997 1219, 1999 303 ch. I 15,
+2000 312 ch. I art. 24]
+[RO 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 ch. I 3].
+[RO 1962 240, 1968 1533 ch. II al. 2 ch. 11, 1972 2919 ch. II, 1999 303 ch. I 16]
+[RO 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 ch. I 17]
+[RO 1987 918, 1996 102]
+[RO 1993 104, 1995 4932 art. 3 ch. 19, 2000 703 ch. II 18]
+[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
+1998 708 ch. II 1822 art. 27, 2000 312, 2006 4705 ch. II 33, 2007 1469 annexe 4 ch. 8.
+RO 2007 2661 art. 42]
+[RO 1999 2748, 2001 522 annexe ch. 4 3294 ch. II 9, 2003 4793 ch. I 2, 2004 4801
+art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
+2006 4705 ch. II 81. RO 2008 4377 art. 60].
+
+Protection des végétaux
+
+916.20
+
 Art. 13, al. 2, let. c, i et j
 …
 Art. 28, al. 1, let. c et i
 …
-3. Ordonnance du 30 novembre 1992 sur les forêts78
+3. Ordonnance du 30 novembre 1992 sur les forêts95
 Art. 22, al. 2bis
 …
 Art. 30, al. 4
 …
-
-73
-74
-75
-76
-77
-
-78
-
-[RO 1982 707, 1991 1066, 1995 5630, 1996 1036, 1997 1223, 1999 303 ch. I 17]
-[RO 1987 918, 1996 102]
-[RO 1993 104, 1995 4932 art. 3 ch. 19, 2000 703 ch. II 18]
-RS 453. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1999 2748, 2001 522 annexe ch. 4 3294 ch. II 9, 2003 4793 ch. I 2, 2004 4801
-art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
-2006 4705 ch. II 81. RO 2008 4377 art. 60].
-RS 921.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-27
-
-916.20
-
-Agriculture
-
-4. Ordonnance du 6 décembre 1994 sur les indemnités dans l’agriculture79
+4. Ordonnance du 6 décembre 1994 sur les indemnités dans l’agriculture96
 Art. 1, let. d
 …
 Art. 13, al. 1bis
 …
 5. Ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office
-fédéral de l’agriculture80
+fédéral de l’agriculture97
 Art. 2, al. 2bis
 …
-Art. 5281
+Art. 5298
 Art. 53
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2001.
 
-Disposition finale de la modification du 20 avril 200482
-Disposition transitoire de la modification du 12 novembre 200883
-Les certificats phytosanitaires ainsi que les certificats phytosanitaires de réexportation
-peuvent être encore établis jusqu’au 31 décembre 2009 selon le droit en vigueur.
+95
+96
+97
+98
 
-79
-80
-81
-82
-83
-
-28
-
+RS 921.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 RS 916.013. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 [RO 2000 2698, 2003 152 ch. II 5319, 2005 3035 art. 69 ch. 1. RO 2006 2689 art. 6].
 Abrogé par le ch. IV 69 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+29
+
+916.20
+
+Agriculture
+
+Disposition finale de la modification du 20 avril 200499
+Disposition transitoire de la modification du 12 novembre 2008100
+Les certificats phytosanitaires ainsi que les certificats phytosanitaires de réexportation
+peuvent être encore établis jusqu’au 31 décembre 2009 selon le droit en vigueur.
+
+99
+
 RO 2004 2201. Abrogée par le ch. IV 69 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2008 5865
+100 RO 2008 5865
+
+30
 
 916.20
 
 Protection des végétaux
 
-Annexe 184
+Annexe 1101
 (art. 1, 3 à 5, 16, 17, 20, 22, 24, 26 à 30, 34, 40, 41 et 46)
 
 Partie A
@@ -2020,12 +2143,12 @@ Diabrotica undecimpunctata howardi Barber
 
 Diabrotica undecimpunctata undecimpunctata Mannerheim
 
-84
+101
 
 Mise à jour selon le ch. II de l’O du 16 juin 2003 (RO 2003 1858) et le ch. I de l’O du
 DFE du 16 mai 2007 (RO 2007 2369).
 
-29
+31
 
 916.20
 
@@ -2138,7 +2261,7 @@ Pardalaspis cyanescens Bezzi
 (r)
 Rhagoletis fausta (Osten-Sacken)
 
-30
+32
 
 Protection des végétaux
 
@@ -2253,7 +2376,7 @@ Tilletia indica Mitra
 
 Trechispora brinkmannii (Bresad.) Rogers
 
-31
+33
 
 916.20
 
@@ -2326,7 +2449,7 @@ Euphorbia mosaic virus
 e. Plantes parasites
 1.
 
-32
+34
 
 Arceuthobium spp. (espèces non européennes)
 
@@ -2411,13 +2534,13 @@ Zone(s) protégée(s)
 
 …
 
-33
+35
 
 916.20
 
 Agriculture
 
-Annexe 285
+Annexe 2102
 (art. 1, 3 à 5, 16, 17, 20, 22, 24, 26 à 30, 34, 40, 41 et 46)
 
 Partie A
@@ -2496,15 +2619,15 @@ Végétaux de Cydonia Mill., Malus Mill., Prunus L.
 et Pyrus L., à l’exception des semences, originaires
 de pays non européens
 
-85
+102
 
-34
+36
 
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945), du
-13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858),
-le ch. I al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE
-du 14 fév. 2005 (RO 2005 1103) et le ch. I al. 1 de l'O du DFE du 12 nov. 2008,
-en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
+13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858), le ch. I
+al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
+14 fév. 2005 (RO 2005 1103), du 4 oct. 2007 (RO 2007 4723) et le ch. I al. 1 de l’O du
+DFE du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
 
 916.20
 
@@ -2599,11 +2722,11 @@ Végétaux de Vitis L., à l’exception des fruits et
 semences
 
 c. Champignons
-Espèce
 
 1.
 1.1
-2.
+
+Espèce
 
 Objet de la contamination
 
@@ -2619,14 +2742,15 @@ semences, originaires de pays non européens
 Végétaux de Corylus L. destinés à la plantation,
 à l’exception des semences, originaires du Canada et
 des Etats-Unis d’Amérique
-Apiosporina morbosa (Schwein.) Végétaux de Prunus L. destinés à la plantation,
 
-35
+37
 
 916.20
 
-3.
+Espèce
 
+2.
+3.
 4.
 
 5.
@@ -2638,21 +2762,17 @@ Apiosporina morbosa (Schwein.) Végétaux de Prunus L. destinés à la plantatio
 
 Agriculture
 
-Espèce
-
 Objet de la contamination
 
+Apiosporina morbosa (Schwein.) Végétaux de Prunus L. destinés à la plantation,
 v. Arx
-Atropellis spp.
-
 à l’exception des semences
+Atropellis spp.
 Végétaux de Pinus L., à l’exception des fruits et
 semences, écorce isolée et bois de Pinus L.
-
 Ceratocystis virescens
-(Davidson) Moreau
-
 Végétaux d’Acer saccharum Marsh., à l’exception
+(Davidson) Moreau
 des fruits et semences, originaires des Etats-Unis
 d’Amérique et du Canada; bois d’Acer saccharum
 Marsh., y compris celui qui n’a pas gardé sa surface
@@ -2717,10 +2837,10 @@ Prunus serrula Franch., Prunus serrulata Lindl.,
 Prunus speciosa (Koidz.) Ingram, Prunus subhirtella Miq., Prunus yedoensis Matsum., ainsi que leurs
 hybrides et cultivars, destinés à la plantation,
 à l’exception des semences
-Virus de la Sharka (Plum pox
 Végétaux de Prunus L., destinés à la plantation,
-virus)
+Virus de la Sharka (Plum pox
 à l’exception des semences
+virus)
 Prunus necrotic ringspot virus (**) Végétaux de Rubus L. destinés à la plantation
 
 (*)
@@ -2733,7 +2853,7 @@ Le Prunus necrotic ringspot virus ne se trouve pas sur Rubus L. en Suisse
 
 11.1
 
-36
+38
 
 916.20
 
@@ -2776,8 +2896,8 @@ tubercules de pommes de terre (Solanum
 tuberosum L.), destinés à la plantation
 Ditylenchus dipsaci (Kühn)
 Semences et bulbes d’Allium ascalonicum L.,
-Filipjev
 Allium cepa L. et Allium schoenoprasum L.
+Filipjev
 destinés à la plantation et végétaux de Allium
 porrum L. destinés à la plantation, bulbes et
 cormes de Camassia Lindl., Chionodoxa Boiss.,
@@ -2805,7 +2925,7 @@ destinés à la plantation, autres que:
 – rhizomes,
 – semences.
 
-37
+39
 
 916.20
 
@@ -2854,11 +2974,11 @@ Végétaux de Dianthus L. destinés à la plantation,
 (Burkholder) Starr & Burkholder
 à l’exception des semences
 Pseudomonas syringae pv. persicae Végétaux de Prunus persica (L.) Batsch et Prunus
-persica var. nectarina (Ait.) Maxim, destinés à la
 (Prunier et al.) Young et al.
+persica var. nectarina (Ait.) Maxim, destinés à la
 plantation, à l’exception des semences
-Semences de Phaseolus L.
 Xanthomonas campestris pv.
+Semences de Phaseolus L.
 phaseoli (Smith) Dye
 Xanthomonas campestris pv. pruni Végétaux de Prunus L., destinés à la plantation,
 (Smith) Dye
@@ -2869,8 +2989,8 @@ vesicatoria (Doidge) Dye
 Karsten ex Farw. et Capsicum spp., destinés à la
 plantation
 Xanthomonas fragariae Kennedy & Végétaux de Fragaria L., destinés à la plantation,
-King
 à l’exception des semences
+King
 
 c. Champignons
 Espèce
@@ -2884,7 +3004,7 @@ Espèce
 5.
 7.
 
-38
+40
 
 Objet de la contamination
 
@@ -2900,8 +3020,8 @@ Colletotrichum acutatum
 Végétaux de Fragaria L., destinés à la plantation,
 Simmonds
 à l’exception des semences
-Cryphonectria parasitica
 Végétaux de Castanea Mill. et de Quercus L.,
+Cryphonectria parasitica
 (Murrill) Barr
 destinés à la plantation, à l’exception des semences
 Didymella ligulicola (Baker,
@@ -2909,8 +3029,8 @@ Végétaux de Dendranthema (DC.) Des Moul.
 Dimock & Davis) v. Arx
 Destinés à la plantation, à l’exception des
 semences
-Phialophora cinerescens
 Végétaux de Dianthus L., destinés à la plantation,
+Phialophora cinerescens
 (Wollenweber) van Beyma
 à l’exception des semences
 Phytophthora fragariae Hickman
@@ -3018,7 +3138,7 @@ Végétaux de Lycopersicon lycopersicum (L.)
 Karsten ex Farw. destinés à la plantation,
 à l’exception des semences
 
-39
+41
 
 916.20
 
@@ -3058,10 +3178,7 @@ Cantons de VD
 et du VS ainsi
 que les communes du district
 de la Broye du
-Canton de FR,
-Cantons de BE
-(sauf les districts de Signau
-et de Trachselwald) et GR
+Canton de FR
 
 …
 
@@ -3069,13 +3186,13 @@ b. Bactéries
 
 2.
 
-40
+42
 
 916.20
 
 Protection des végétaux
 
-Annexe 386
+Annexe 3103
 (art. 4 et 40)
 
 Partie A
@@ -3097,7 +3214,7 @@ Marchandises dont l’importation est interdite
 9.2
 10.
 
-86
+103
 
 Description
 
@@ -3160,12 +3277,12 @@ conformes aux normes internationales
 et reconnues comme telles par l’OFAG
 
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945),
-du 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858), le ch. I
-al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
-14 fév. 2005 (RO 2005 1103) et le ch. I al. 1 de l'O du DFE du 12 nov. 2008, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5865).
+du 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858),
+le ch. I al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
+14 fév. 2005 (RO 2005 1103), du 4 oct. 2007 (RO 2007 4723) et le ch. I al. 1 de l’O du
+DFE du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
 
-41
+43
 
 916.20
 
@@ -3220,7 +3337,7 @@ Bouteloua Lag., Calamagrostis, Cortaderia
 Stapf., Glyceria R. Br., Hakonechloa Mak. ex
 Honda, Hystrix, Molinia, Phalaris L., Shibataea, Spartina Schreb., Stipa L. et Uniola L.
 
-42
+44
 
 Agriculture
 
@@ -3292,8 +3409,7 @@ ou
 – zone protégée par rapport à Erwinia
 amylovora (Burr.) Winsl. et al.
 ou
-– «zone tampon» dans lesquelles les végétaux hôtes ont été soumis depuis une
-date appropriée à un système de lutte
+– «zone tampon» dans lesquelles les végétaux hôtes ont été soumis depuis une date appropriée à un système de lutte
 officiellement approuvé et contrôlé dans
 le but de réduire au minimum le risque
 de propagation d’Erwinia amylovora
@@ -3306,17 +3422,15 @@ européenne.
 
 Cantons de VD et du VS ainsi que les
 communes du district de la Broye du
-Canton de FR, Cantons de BE (sauf les
-districts de Signau et Trachselwald) et
-GR
+Canton de FR
 
-43
+45
 
 916.20
 
 Agriculture
 
-Annexe 487
+Annexe 4104
 (art. 5, 8, 11, 17, 20 et 40)
 
 Partie A
@@ -3390,17 +3504,17 @@ présente ordonnance, qui préciseront
 l’ingrédient actif, la pression (psi ou kPa) et
 la concentration (%).
 
-87
+104
 
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945), du
 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858), le ch. II
 al. 1 de l’O du 16 juin 2003 (RO 2004 1435), le ch. I al. 1 de l’O du DFE du 20 avril 2004
-(RO 2004 2201), le ch. I des O du DFE du 14 fév. 2005 (RO 2005 1103) et du
-16 mai 2007 (RO 2007 2369) et le ch. I al. 1 et 2 de l'O du DFE du 12 nov. 2008,
-en vigueur depuis le 1er janv. 2009 (RO 2008 5865). Voir aussi les disp. fin. mod.
-20.4.2004, ci-devant.
+(RO 2004 2201), le ch. I des O du DFE du 14 fév. 2005 (RO 2005 1103), et du
+16 mai 2007 (RO 2007 2369), du 4 oct. 2007 (RO 2007 4723), le ch. I al. 1 et 2 de l’O du
+DFE du 12 nov. 2008 (RO 2008 5865) et le ch. II de l’O du 6 mai 2009, en vigueur depuis
+le 1er juillet 2009 (RO 2009 2593). Voir aussi les disp. fin. mod. 20.4.2004, ci-devant.
 
-44
+46
 
 916.20
 
@@ -3501,7 +3615,7 @@ de la présente ordonnance, qui préciseront
 l’ingrédient actif, la pression (psi ou kPa) et
 la concentration (%).
 
-45
+47
 
 916.20
 
@@ -3536,7 +3650,8 @@ particules, sciures, déchets de bois
 et chutes, issus en tout ou en partie
 de ces conifères,
 – du matériel d’emballage en bois
-sous forme de caisses, boîtes, cageots, cylindres et autres
+sous forme de caisses, boîtes,
+cageots, cylindres et autres
 emballages similaires, palettes,
 caisses-palettes et autres plateaux
 de chargement, rehausses pour
@@ -3556,7 +3671,8 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié,
+selon un programme durée/température
+approprié,
 ou
 c) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV;
@@ -3587,10 +3703,11 @@ ou
 c) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
-«KD», ou toute autre mention reconnue au
-niveau international doit être apposée sur le
-bois ou sur son emballage conformément
+selon un programme durée/température
+approprié; la mention «kiln-dried», abrégée
+en «KD», ou toute autre mention reconnue
+au niveau international doit être apposée sur
+le bois ou sur son emballage conformément
 aux pratiques en vigueur,
 ou
 d) a subi un traitement thermique approprié
@@ -3603,7 +3720,7 @@ vigueur ainsi que sur les certificats visés à
 l’art. 8 de la présente ordonnance,
 ou
 
-46
+48
 
 916.20
 
@@ -3669,10 +3786,11 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
-«KD», ou toute autre mention reconnue au
-niveau international doit être apposée sur le
-bois ou sur son emballage conformément
+selon un programme durée/température
+approprié; la mention «kiln-dried», abrégée
+en «KD», ou toute autre mention reconnue
+au niveau international doit être apposée sur
+le bois ou sur son emballage conformément
 aux pratiques en vigueur,
 ou
 c) a subi une fumigation appropriée selon une
@@ -3700,7 +3818,7 @@ emballage conformément aux pratiques en
 vigueur ainsi que sur les certificats visés à
 l’art. 8 de la présente ordonnance.
 
-47
+49
 
 916.20
 
@@ -3721,7 +3839,8 @@ conifères (Coniferales), originaires:
 – de la Russie, du Kazakhstan et de la
 Turquie,
 – de pays non européens autres que le
-Canada, la Chine, le Japon, la République de Corée, le Mexique,
+Canada, la Chine, le Japon, la
+République de Corée, le Mexique,
 Taiwan et les Etats-Unis d’Amérique, pays dans lesquels la présence
 de Bursaphelenchus xylophilus
 (Steiner et Bührer) Nickle et al. est
@@ -3757,7 +3876,8 @@ ou
 c) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié,
+selon un programme durée/température
+approprié,
 ou
 d) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être indiqué sur les certificats
@@ -3796,7 +3916,7 @@ b) dans le cas de matériel d’emballage en
 bois fabriqué, réparé ou recyclé à partir
 du 1er mars 2005, le logo spécifié à
 
-48
+50
 
 916.20
 
@@ -3837,7 +3957,8 @@ placage, originaire des Etats-Unis
 d’Amérique et du Canada
 Bois de Quercus L., à l’exception du
 bois sous forme de:
-– copeaux, particules, sciures, déchets de bois et chutes,
+– copeaux, particules, sciures,
+déchets de bois et chutes,
 – futailles, cuves, baquets et autres
 ouvrages de tonnellerie et leurs
 parties, en bois, y compris les
@@ -3889,10 +4010,11 @@ d) s’il est scié, avec ou sans restes d’écorce, a
 été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
-«KD», ou toute autre mention reconnue au
-niveau international doit être apposée sur le
-bois ou sur son emballage conformément
+selon un programme durée/température
+approprié; la mention «kiln-dried», abrégée
+en «KD», ou toute autre mention reconnue
+au niveau international doit être apposée sur
+le bois ou sur son emballage conformément
 aux pratiques en vigueur.
 Constatation officielle que le bois a été séché
 au séchoir de façon que la teneur en humidité
@@ -3900,7 +4022,7 @@ soit inférieure à 20 %, exprimée en pourcentage de la matière sèche, obtenu
 programme durée/température approprié; la
 mention «kiln-dried», abrégée par «KD», ou
 
-49
+51
 
 916.20
 
@@ -3919,7 +4041,8 @@ ou
 – a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié; la mention «kiln-dried», abrégée
+selon un programme durée/température
+approprié; la mention «kiln-dried», abrégée
 par «KD», ou toute autre mention reconnue
 au niveau international doit être apposée sur
 le bois ou sur son emballage conformément
@@ -3930,7 +4053,8 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié,
+selon un programme durée/température
+approprié,
 ou
 c) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être indiqué sur les certificats
@@ -3947,7 +4071,8 @@ Constatation officielle que le bois:
 a) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température approprié,
+selon un programme durée/température
+approprié,
 ou
 b) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être attesté sur les certificats
@@ -3976,7 +4101,7 @@ chutes, issus en tout ou en partie:
 – d’Acer saccharum Marsh.
 originaire des Etats-Unis
 d’Amérique et du Canada,
-– de Platanus L. originaire des ÉtatsUnis d’Amérique ou d’Arménie
+– de Platanus L. originaire des EtatsUnis d’Amérique ou d’Arménie
 – de Populus L. originaire de pays du
 continent américain
 
@@ -3989,7 +4114,7 @@ chutes, issus en tout ou en partie de
 Quercus L., originaires des Etats-Unis
 d’Amérique
 
-50
+52
 
 Agriculture
 
@@ -4074,7 +4199,7 @@ dans des pépinières et que le lieu de production
 est exempt de Pissodes spp. (espèces non
 européennes).
 
-51
+53
 
 916.20
 
@@ -4166,7 +4291,7 @@ européens
 Quercus L., destinés à la plantation,
 à l’exception des semences
 
-52
+54
 
 916.20
 
@@ -4256,7 +4381,7 @@ sur le lieu de production ou dans ses environs
 immédiats depuis le début de la dernière
 période complète de végétation.
 
-53
+55
 
 916.20
 
@@ -4304,7 +4429,8 @@ végétaux visés aux points 9 et 18 de la partie A
 et au point 1 de la partie B de l’annexe 3, le cas
 échéant, constatation
 officielle:
-– que les végétaux sont originaires d’une région connue comme exempte de Monilinia
+– que les végétaux sont originaires d’une
+région connue comme exempte de Monilinia
 fructicola (Winter) Honey
 ou
 – que les végétaux sont originaires d’une
@@ -4348,10 +4474,8 @@ a) que les végétaux sont originaires de pays
 connus comme exempts de Radopholus
 similis (Cobb) Thorne
 ou
-b) que des échantillons représentatifs de terre
-et de racines du lieu de production ont été
 
-54
+56
 
 916.20
 
@@ -4405,6 +4529,8 @@ et al.;
 
 Exigences particulières
 
+b) que des échantillons représentatifs de terre
+et de racines du lieu de production ont été
 soumis, depuis le début de la dernière
 période complète de végétation, à un test
 nématologique officiel concernant au moins
@@ -4430,7 +4556,7 @@ constaté sur les végétaux du lieu de production
 depuis le début de la dernière période complète
 de végétation.
 
-55
+57
 
 916.20
 
@@ -4468,7 +4594,7 @@ suivants:
 du fraisier (Strawberry witches
 broom mycoplasm)
 
-56
+58
 
 Agriculture
 
@@ -4590,7 +4716,7 @@ périodes complètes de végétation, à au
 moins un test officiel concernant au
 moins les organismes nuisibles particulièrement dangereux déterminés et utilisant
 
-57
+59
 
 916.20
 
@@ -4606,7 +4732,7 @@ l’exception des semences, originaires
 de pays dans lesquels l’existence du
 virus de la Sharka est connue:
 
-58
+60
 
 Agriculture
 
@@ -4771,7 +4897,7 @@ suivants:
 – pour le cas visé sous b):
 – Cherry rasp leaf virus (américain),
 
-59
+61
 
 916.20
 
@@ -4868,7 +4994,7 @@ suivants:
 originaires de pays dans lesquels
 l’existence de Synchytrium endobioticum (Schilbersky) Pervical est connue
 
-60
+62
 
 Agriculture
 
@@ -4942,7 +5068,7 @@ de Pseudomonas solanacearum (Smith)
 Smith
 et
 
-61
+63
 
 916.20
 
@@ -4960,7 +5086,7 @@ semences de Lycopersicon lycopersicum (L.) Karsten ex. Farw., originaires
 de pays dans lesquels l’existence du
 Potato spindle tuber viroid est connue
 
-62
+64
 
 Agriculture
 
@@ -5108,10 +5234,8 @@ Sans préjudice des exigences applicables aux
 végétaux visés au point 27.1 et 27.2 de la
 partie A, chap. I, de l’annexe 4, constatation
 officielle:
-a) que les végétaux sont de la troisième
-génération au plus et issus de matériel qui
 
-63
+65
 
 916.20
 
@@ -5131,12 +5255,14 @@ qu’ils sont destinés à la vente directe à
 des consommateurs finals non impliqués dans la profession de la fleur
 coupée
 
-64
+66
 
 Agriculture
 
 Exigences particulières
 
+a) que les végétaux sont de la troisième
+génération au plus et issus de matériel qui
 s’est révélé exempt de viroïde nanifiant du
 chrysanthème (Chrysanthemum stunt
 viroid) lors de tests virologiques ou proviennent directement de matériels dont un
@@ -5273,7 +5399,7 @@ d’inspections officielles effectuées au moins
 une fois par mois durant les trois mois
 précédant l’exportation
 
-65
+67
 
 916.20
 
@@ -5306,7 +5432,7 @@ ou associés à des végétaux, constitués
 en tout ou en partie de terre ou de
 matières organiques solides telles que
 
-66
+68
 
 Agriculture
 
@@ -5460,7 +5586,7 @@ autres que:
 – semences,
 – tubercules
 
-67
+69
 
 916.20
 
@@ -5479,7 +5605,7 @@ semences, originaires des Etats-Unis
 d’Amérique et du Brésil
 39.
 
-68
+70
 
 Arbres et arbustes destinés à la plantation, à l’exception des semences et des
 végétaux en culture tissulaire,
@@ -5604,8 +5730,8 @@ partie B de l’annexe 3 et aux points 11.1, 11.2,
 11.3, 12, 13.1, 13.2, 14, 15, 17, 18, 19.1, 19.2,
 20, 22.1, 22.2, 23.1, 23.2, 24, 33, 36.1, 38.1,
 38.2, 39 et 45.1 de la partie A, chap. I, de
-l’annexe 4, le cas échéant, constatation officielle que les végétaux sont en repos végétatif
-et sans feuilles.
+l’annexe 4, le cas échéant, constatation officielle que les végétaux sont en repos végétatif et
+sans feuilles.
 Sans préjudice des dispositions applicables aux
 végétaux visés aux points 11 et 13 de la partie
 A de l’annexe 3 ou aux points 25.5, 25.6, 32.1,
@@ -5629,13 +5755,13 @@ ne portent ni fleurs ni fruits,
 – ont été inspectés aux moments opportuns
 avant l’exportation
 
-69
+71
 
 916.20
 
 43.
 
-70
+72
 
 Agriculture
 
@@ -5770,7 +5896,7 @@ certificat phytosanitaire prévu à l’art. 8 de
 la présente ordonnance, permettant ainsi
 l’identification des lots.
 
-71
+73
 
 916.20
 
@@ -5816,7 +5942,7 @@ destinés à la plantation, à l’exception
 des bulbes, cormes, rhizomes, semences et tubercules, originaires de pays
 non européens
 
-72
+74
 
 Agriculture
 
@@ -5931,7 +6057,7 @@ de production et que le lieu de production a
 été soumis à un traitement et à un monitorage adéquats, visant à garantir l’absence de
 Bemisia tabaci Genn.
 
-73
+75
 
 916.20
 
@@ -5939,7 +6065,7 @@ Bemisia tabaci Genn.
 
 47.
 
-74
+76
 
 Agriculture
 
@@ -6089,7 +6215,7 @@ originaires de pays dans lesquels
 l’existence de Clavibacter michiganensis ssp. insidiosus Davis et al. est
 connue
 
-75
+77
 
 916.20
 
@@ -6122,7 +6248,7 @@ indica Mitra est signalée
 
 54.
 
-76
+78
 
 Agriculture
 
@@ -6206,17 +6332,17 @@ gardé sa surface ronde naturelle,
 originaires de zones délimitées au
 Portugal au sens de la décision de la
 Commission européenne 2006/133/CE
-du 13 février 200688, modifiée en
+du 13 février 2006105, modifiée en
 dernier lieu par la décision
-2008/378/CE89 exigeant des Etats
+2008/378/CE106 exigeant des Etats
 membres qu’ils prennent provisoirement des mesures supplémentaires
 contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer)
 Nickle et al. (nématode du pin) à
 partir des zones du Portugal autres que
 celles où son absence est attestée
 
-88
-89
+105
+106
 
 JOCE no L 52 du 23.2.2006, p. 34 à 38
 JOCE no L 130 du 20.5.2008, p. 22 et 23
@@ -6244,7 +6370,7 @@ température à cœur à 56 °C pendant au moins
 30 minutes, afin de garantir l’absence de
 nématodes du pin vivants.
 
-77
+79
 
 916.20
 
@@ -6254,14 +6380,13 @@ nématodes du pin vivants.
 
 3.4
 
-90
-91
-92
-93
-94
-95
+107
+108
+109
+110
+111
 
-78
+80
 
 Agriculture
 
@@ -6276,12 +6401,15 @@ issus en tout ou en partie de ces
 conifères, originaires de zones
 délimitées au Portugal au sens de la
 décision de la Commission européenne 2006/133/CE du 13 février
-200690, modifiée en dernier lieu par la
-décision 2008/378/CE91 exigeant des
-Etats membres qu’ils prennent provisoirement des mesures supplémentaires contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer)
-Nickle et al. (nématode du pin) à
-partir des zones du Portugal autres que
-celles où son absence est attestée
+2006107, modifiée en dernier lieu par
+la décision 2008/378/CE108 exigeant
+des Etats membres qu’ils prennent
+provisoirement des mesures supplémentaires contre la propagation de
+Bursaphelenchus xylophilus (Steiner
+et Buhrer) Nickle et al. (nématode du
+pin) à partir des zones du Portugal
+autres que celles où son absence est
+attestée
 Bois de conifères (Coniferales) autres
 que Thuja L., sous forme de bois
 d’arrimage, entretoises et traverses,
@@ -6290,15 +6418,14 @@ surface ronde naturelle, originaires de
 zones délimitées au Portugal au sens
 de la décision de la Commission
 européenne 2006/133/CE du
-13 février 200692, modifiée en dernier
-lieu par la décision 2008/378/CE93
-exigeant des Etats membres qu’ils
-prennent provisoirement des mesures
-supplémentaires contre la propagation
-de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (nématode
-du pin) à partir des zones du Portugal
-autres que celles où son absence est
-attestée
+13 février 2006109, modifiée en
+dernier lieu par la décision
+2008/378/CE110 exigeant des Etats
+membres qu’ils prennent provisoirement des mesures supplémentaires
+contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer)
+Nickle et al. (nématode du pin) à
+partir des zones du Portugal autres que
+celles où son absence est attestée
 Bois de conifères (Coniferales) autres
 que Thuja L., sous forme de caisses
 d’emballage, caissettes, cageots, barils
@@ -6310,8 +6437,8 @@ d’objets de toutes sortes, originaires
 de zones délimitées au Portugal au
 sens de la décision de la Commission
 européenne 2006/133/CE du
-13 février 200694, modifiée en dernier
-lieu par la décision 2008/378/CE95
+13 février 2006111, modifiée en
+dernier lieu par la décision
 
 Constatation officielle que le bois a subi un
 traitement approprié par fumigation, afin de
@@ -6322,7 +6449,6 @@ JOCE no L 130 du 20.5.2008, p. 22 et 23
 JOCE no L 52 du 23.2.2006, p. 34 à 38
 JOCE no L 130 du 20.5.2008, p. 22 et 23
 JOCE no L 52 du 23.2.2006, p. 34 à 38
-JOCE no L 130 du 20.5.2008, p. 22 et 23
 
 Le bois doit:
 – être débarrassé de son écorce
@@ -6349,19 +6475,21 @@ Protection des végétaux
 
 Marchandises
 
+Exigences particulières
+
+2008/378/CE112 exigeant des Etats
+
 4.
 
 5.1
 
 6.
 
-exigeant des Etats membres qu’ils
-prennent provisoirement des mesures
-supplémentaires contre la propagation
-de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (nématode
-du pin) à partir des zones du Portugal
-autres que celles où son absence est
-attestée
+membres qu’ils prennent provisoirement des mesures supplémentaires
+contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer)
+Nickle et al. (nématode du pin) à
+partir des zones du Portugal autres que
+celles où son absence est attestée
 Végétaux de Pinus L. destinés à la
 plantation, à l’exception des semences
 
@@ -6372,12 +6500,15 @@ Carr., à l’exception des fruits et des
 semences, originaires de zones
 délimitées au Portugal au sens de la
 décision de la Commission européenne 2006/133/CE du 13 février
-200696, modifiée en dernier lieu par la
-décision 2008/378/CE97 exigeant des
-Etats membres qu’ils prennent provisoirement des mesures supplémentaires contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer)
-Nickle et al. (nématode du pin) à
-partir des zones du Portugal autres que
-celles où son absence est attestée
+2006113, modifiée en dernier lieu par
+la décision 2008/378/CE114 exigeant
+des Etats membres qu’ils prennent
+provisoirement des mesures supplémentaires contre la propagation de
+Bursaphelenchus xylophilus (Steiner
+et Buhrer) Nickle et al. (nématode du
+pin) à partir des zones du Portugal
+autres que celles où son absence est
+attestée
 Végétaux de Populus L., destinés à la
 plantation, à l’exception des semences
 
@@ -6392,13 +6523,13 @@ Quercus L., destinés à la plantation,
 Végétaux de Platanus L., destinés à la
 plantation, à l’exception des semences
 
-96
-97
+112
+113
+114
 
+JOCE no L 130 du 20.5.2008, p. 22 et 23
 JOCE no L 52 du 23.2.2006, p. 34 à 38
 JOCE no L 130 du 20.5.2008, p. 22 et 23
-
-Exigences particulières
 
 Constatation officielle qu’aucun symptôme de
 Scirrhia pini Funk & Parker n’a été observé sur
@@ -6409,9 +6540,8 @@ Sans préjudice des dispositions applicables, le
 cas échéant, aux végétaux visés aux points 4
 et 5 de la partie A, chap. II, de l’annexe 4,
 constatation officielle:
-– que les végétaux ont été soumis à un
-contrôle officiel où ils se sont révélés
-exempts de signes ou de symptômes
+– que les végétaux ont été soumis à un contrôle officiel où ils se sont révélés exempts de
+signes ou de symptômes
 témoignant d’une infestation par le
 nématode du pin
 – qu’aucun symptôme témoignant d’une
@@ -6440,7 +6570,7 @@ a) que les végétaux proviennent d’une région
 exempte de Ceratocystis fimbriata f.sp. platani Walter
 ou
 
-79
+81
 
 916.20
 
@@ -6489,7 +6619,7 @@ pruni (Smith) Dye;
 – pour Prunus persica (L.) Batsch:
 – Pseudomonas syringae pv. persicae (Prunier et al.) Young et al.;
 
-80
+82
 
 Agriculture
 
@@ -6611,7 +6741,7 @@ exigeant qu’ils proviennent en ligne
 directe de matériels maintenus dans
 des conditions appropriées et soumis à
 
-81
+83
 
 916.20
 
@@ -6647,7 +6777,7 @@ depuis le début des trois dernières
 périodes complètes de végétation.
 16.
 
-82
+84
 
 Végétaux des espèces suivantes de
 Prunus L., destinés à la plantation,
@@ -6782,7 +6912,7 @@ des fruits et semences
 18.1 Tubercules de Solanum tuberosum L.,
 destinés à la plantation.
 
-83
+85
 
 916.20
 
@@ -6793,9 +6923,9 @@ destinés à la plantation, à l’exception
 des plants certifiés de variétés
 officiellement admises
 
-98
+115
 
-84
+86
 
 RS 916.151.1
 
@@ -6828,7 +6958,7 @@ l’extérieur et par coupage des tubercules,
 les cas, au moment de la fermeture des
 emballages ou conteneurs avant commercialisation, conformément aux dispositions de l’ordonnance du DFE du
 7 décembre 1998 sur les semences et
-plants98 relatives à la fermeture, et
+plants115 relatives à la fermeture, et
 qu’aucun symptôme de Meloidogyne
 chitwoodi Golden et al. (toutes
 populations) et de Meloidogyne fallax
@@ -6921,7 +7051,7 @@ d’identifier les organismes nuisibles particulièrement dangereux à l’origi
 autres symptômes observés lors de
 l’examen visuel;
 
-85
+87
 
 916.20
 
@@ -6949,7 +7079,7 @@ Solanum melongena L.,
 destinés à la plantation, à l’exception
 des semences
 
-86
+88
 
 Agriculture
 
@@ -7084,7 +7214,7 @@ cas des boutures racinées, qu’aucun de ces
 mêmes symptômes n’a été observé sur ces
 dernières ou dans le milieu d’enracinement.
 
-87
+89
 
 916.20
 
@@ -7100,7 +7230,7 @@ des semences
 
 24.
 
-88
+90
 
 Bulbes de Tulipa L. et Narcissus L.,
 à l’exception de ceux dont l’emballage
@@ -7244,7 +7374,7 @@ Bemisia tabaci Genn.
 à la plantation, à l’exception des
 semences
 
-89
+91
 
 916.20
 
@@ -7296,10 +7426,10 @@ a) que les semences proviennent de régions
 connues comme exemptes de Clavibacter
 michiganensis ssp. insidiosus Davis et al.
 ou
-b) aa) que l’apparition de Clavibacter michiganensis ssp. insidiosus Davis et al. n’a été
-connue ni dans l’exploitation ni dans ses
-environs immédiats depuis le début des
-dix dernières années
+b) aa) que l’apparition de Clavibacter michiganensis ssp. insidiosus Davis et al. n’a
+été connue ni dans l’exploitation ni dans
+ses environs immédiats depuis le début
+des dix dernières années
 et:
 – que la culture appartient à une variété
 reconnue comme très résistante à
@@ -7311,7 +7441,7 @@ ou
 
 28.2 Semences de Medicago sativa L.
 
-90
+92
 
 Agriculture
 
@@ -7358,12 +7488,6 @@ ou
 b) qu’un échantillon représentatif des semences
 a été testé et s’est révélé exempt de Xanthomonas campestris pv. phaseoli (Smith) Dye.
 
-91
-
-916.20
-
-Agriculture
-
 Partie B
 Exigences particulières pour l’introduction et la mise
 en circulation de marchandises dans certaines zones protégées
@@ -7384,8 +7508,6 @@ l’exception des fruits et
 semences,
 a) d’origine suisse
 
-92
-
 Exigences particulières
 
 Zone(s)
@@ -7396,17 +7518,23 @@ et du VS ainsi
 que les communes du
 district de la
 Broye du
-Canton de FR,
-Cantons de BE
-(sauf les
-districts de
-Signau et de
-Trachselwald)
-et GR
+Canton de FR
+
 Sans préjudice de l’interdiction applicable,
 le cas échéant, aux végétaux visés à
 l’annexe 3, partie B, point 1, constatation
 officielle:
+
+93
+
+916.20
+
+Marchandises
+
+Agriculture
+
+Exigences particulières
+
 a) que les végétaux proviennent de zones
 protégées par rapport à Erwinia amylovora (Burr.) Winsl. et al. énumérées
 dans la colonne de droite
@@ -7432,23 +7560,6 @@ ladite «zone de sécurité» est mise à
 la disposition du Service phytosanitaire fédéral. Une fois la «zone de
 sécurité» mise en place, des inspections officielles sont menées dans la
 zone en excluant le champ lui-même
-
-916.20
-
-Protection des végétaux
-
-Marchandises
-
-b) d’origine étrangère:
-
-– pays membres de la
-Communauté européenne
-
-Exigences particulières
-
-Zone(s)
-protégée(s)
-
 et la zone qui l’entoure sur une largeur d’au moins 500 m, au minimum
 une fois à partir du début de la dernière période complète de végétation
 et au moment le plus opportun;
@@ -7466,13 +7577,38 @@ cc) qui, de même que la zone
 l’entourant sur une largeur d’au
 moins 500 m, s’est révélé exempt
 d’Erwinia amylovora (Burr.) Winsl.
+
+94
+
+Zone(s)
+protégée(s)
+
+916.20
+
+Protection des végétaux
+
+Marchandises
+
+b) d’origine étrangère:
+
+– pays membres de la
+Communauté européenne
+
+Exigences particulières
+
+Zone(s)
+protégée(s)
+
 et al. depuis le début de la dernière
 période complète de végétation, lors
 d’inspections officielles effectuées
 au moins:
-– deux fois dans le champ aux moments les plus opportuns, c’est-àdire une fois entre juin et août et
-une fois, après un laps de temps
-approprié, entre août et octobre,
+– deux fois dans le champ aux
+moments les plus opportuns,
+c’est-à-dire une fois entre juin et
+août et une fois, après un laps de
+temps approprié, entre août et
+octobre,
 et
 – une fois dans la zone environnante décrite, au moment le plus
 opportun, c’est-à-dire entre août et
@@ -7494,22 +7630,6 @@ zone officiellement déclarée comme
 zone protégée par rapport à Erwinia
 amylovora (Burr.) Winsl. et al.
 ou
-
-93
-
-916.20
-
-Agriculture
-
-Marchandises
-
-– autres pays
-
-Exigences particulières
-
-Zone(s)
-protégée(s)
-
 – que les végétaux ont été produits ou, en
 cas de transfert, détenus et maintenus
 tout au long d’une période d’au moins
@@ -7525,6 +7645,29 @@ dans le but de réduire au minimum le
 risque de propagation d’Erwinia amylovora (Burr.) Winsl. et al. à partir des
 végétaux qui y sont cultivés et d’où lesdits végétaux sont autorisés à être introduits dans les zones protégées par rapport à Erwinia amylovora (Burr.) Winsl.
 et al. des pays membres de la Communauté européenne;
+
+95
+
+916.20
+
+Agriculture
+
+Marchandises
+
+– autres pays
+
+…
+21.3 Du 15 mars au 30 juin,
+ruches
+
+32.
+
+Végétaux de Vitis L.,
+à l’exception des fruits
+et semences
+
+Exigences particulières
+
 a) que les végétaux sont originaires de
 pays reconnus par l’OFAG comme
 exempts d’Erwinia amylovora (Burr.)
@@ -7536,38 +7679,57 @@ Winsl. et al., établies en application des
 mesures phytosanitaires pertinentes
 conformes aux normes internationales
 et reconnues comme telles par l’OFAG.
-
-…
-21.3
-
-94
-
-Du 15 mars au 30 juin,
-ruches
-
 Des documents probants doivent être
-Cantons de VD
 fournis pour attester que les ruches:
-et du VS ainsi
-que les coma) proviennent de pays reconnus par
-munes du
+a) proviennent de pays reconnus par
 l’OFAG comme exempts d’Erwinia
-district de la
 amylovora (Burr.) Winsl. et al.
-Broye du
 ou
-Canton de FR,
-Cantons de BE
 b) proviennent d’une zone officiellement
-déclarée comme zone protégée par rap- (sauf les
-port à Erwinia amylovora (Burr.) Winsl. districts de
-et al. dans un pays membre de la Com- Signau et de
-Trachselwald)
-munauté européenne
-et GR
+déclarée comme zone protégée par rapport à Erwinia amylovora (Burr.) Winsl.
+et al. dans un pays membre de la Communauté européenne
 ou
 c) proviennent des zones protégées énumérées dans la colonne de droite
 ou
+d) ont été soumises à des mesures de
+quarantaine appropriées avant d’être
+déplacées
+Sans préjudice des dispositions applicables
+aux végétaux énumérés à l’annexe 3,
+partie A, ch. 15 et à l’annexe 4, partie A,
+chapitre II, ch. 17, constatation que les
+végétaux:
+a) proviennent d’un lieu de production
+situé dans un pays où la Grapevine
+flavescence dorée MLO est inconnue
+et ont grandi dans ce lieu
+ou
+b) proviennent d’un lieu de production
+situé dans une région exempte de la
+Grapevine flavescence dorée MLO telle
+qu’établie par l’organisation nationale
+de protection des végétaux, conformément aux normes internationales
+concernées, et ont grandi dans ce lieu
+ou
+
+96
+
+Zone(s)
+protégée(s)
+
+Cantons de VD
+et du VS ainsi
+que les communes du
+district de la
+Broye du
+Canton de FR
+
+Tous les
+cantons à
+l’exception du
+Tessin (TI) et
+de la vallée de
+Misox (GR)
 
 916.20
 
@@ -7580,17 +7742,40 @@ Exigences particulières
 Zone(s)
 protégée(s)
 
-d) ont été soumises à des mesures de
-quarantaine appropriées avant d’être
-déplacées
+c) proviennent d’une zone protégée
+mentionnée dans la colonne de droite,
+d’une zone protégée reconnue par la
+Communauté européenne en République tchèque, en France (ChampagneArdenne, Lorraine et Alsace) ou en
+Italie (Basilicata) et ont grandi dans ce
+lieu
+ou
+d) proviennent d’un lieu de production et
+ont grandi dans un lieu de production
+où:
+– aucun symptôme de mycoplasme de
+la flavescence dorée n’a été observé
+sur les plantes mères depuis le début
+des deux dernières périodes
+complètes de végétation, et
+– soit aucun symptôme de mycoplasme
+de la flavescence dorée n’a été
+observé sur les végétaux sur le lieu
+de production
+ou
+– les végétaux ont subi un traitement à
+l’eau chaude à une température d’au
+moins 50 °C pendant 45 minutes,
+dans le but d’éliminer la présence de
+la Grapevine flavescence dorée
+MLO.
 
-95
+97
 
 916.20
 
 Agriculture
 
-Annexe 599
+Annexe 5116
 (art. 5, 9, 17, 23, 24 et 40)
 
 Partie A
@@ -7632,23 +7817,24 @@ Végétaux de Vitis L., à l’exception des fruits et semences.
 Végétaux de Abies Mill., Cedrus Trew., Larix Mill., Picea A. Dietr., Pinus
 L., Pseudotsuga Carr. et Tsuga Carr., à l’exception des fruits et des
 semences, originaires de zones délimitées au Portugal au sens de la décision
-de la Commission européenne 2006/133/CE du 13 février 2006100, modifiée
-en dernier lieu par la décision 2008/378/CE101 exigeant des Etats membres
+de la Commission européenne 2006/133/CE du 13 février 2006117, modifiée
+en dernier lieu par la décision 2008/378/CE118 exigeant des Etats membres
 qu’ils prennent provisoirement des mesures supplémentaires contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al.
 (nématode du pin) à partir des zones du Portugal autres que celles où son
 absence est attestée.
 
-99
+116
 
 Mise à jour selon le ch. I de l’O du DFE du 15 avril 2002 (RO 2002 945), le ch. II de l’O
 du 16 juin 2003 (RO 2003 1858), le ch. II al. 1 de l’O du 16 juin 2003 (RO 2004 1435),
 le ch. I al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I des O du DFE du
-14 fév. 2005 (RO 2005 1103) et du 16 mai 2007 (RO 2007 2369) et le ch. I al. 2 de l'O du
-DFE du12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
-100 JOCE no L 52 du 23.2.2006, p. 34 à 38
-101 JOCE no L 130 du 20.5.2008, p. 22 et 23
+14 fév. 2005 (RO 2005 1103) et du 16 mai 2007 (RO 2007 2369), le ch. I al. 2 de l’O du
+DFE du 12 nov. 2008 (RO 2008 5865) et le ch. II de l’O du 6 mai 2009, en vigueur depuis
+le 1er juillet 2009 (RO 2009 2593).
+117 JOCE no L 52 du 23.2.2006, p. 34 à 38
+118 JOCE no L 130 du 20.5.2008, p. 22 et 23
 
-96
+98
 
 916.20
 
@@ -7703,8 +7889,8 @@ jointure digitale, d’une épaisseur excédant 6 mm
 
 Bois et écorces isolées de conifères (Coniferales) autres que Thuja L.,
 originaires de zones délimitées au Portugal au sens de la décision de la
-Commission européenne 2006/133/CE du 13 février 2006102, modifiée en
-dernier lieu par la décision 2008/378/CE103 exigeant des Etats membres
+Commission européenne 2006/133/CE du 13 février 2006119, modifiée en
+dernier lieu par la décision 2008/378/CE120 exigeant des Etats membres
 qu’ils prennent provisoirement des mesures supplémentaires contre la propagation de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al.
 (nématode du pin) à partir des zones du Portugal autres que celles où son
 absence est attestée.
@@ -7717,13 +7903,13 @@ sont préparés et prêts pour la vente au consommateur final, et pour lesquels
 il est garanti que leur production est nettement séparée de celle d’autres
 produits.
 
-102
-103
+119
+120
 
 JOCE no L 52 du 23.2.2006, p. 34 à 38
 JOCE no L 130 du 20.5.2008, p. 22 et 23
 
-97
+99
 
 916.20
 
@@ -7777,7 +7963,7 @@ Tigridia Juss et Tulipa L. destinés à la plantation produits par des producteu
 préparés et prêts pour la vente au consommateur final, et pour lesquels il est
 garanti que leur production est nettement séparée de celle d’autres produits.
 
-98
+100
 
 Protection des végétaux
 
@@ -7799,18 +7985,12 @@ Végétaux, produits végétaux et autres objets.
 
 Végétaux, à l’exception des fruits et des semences, d’Amelanchier Med., de
 Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Pyracantha Roem., Pyrus L. et Sorbus L.
+Mill., Mespilus L., Pyracantha Roem., Pyrus L. et Sorbus L. et Vitis L.
 
 1.4
 
 Pollen vivant destiné à la pollinisation d’Amelanchier Med., de Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
 Mespilus L., Pyracantha Roem., Pyrus L. et Sorbus L.
-
-99
-
-916.20
-
-Agriculture
 
 Partie B
 Marchandises d’origine étrangère provenant de pays
@@ -7841,10 +8021,15 @@ Solidago L. et fleurs coupées d’Orchidaceae,
 – Acer saccharum Marsh. originaire des Etats-Unis d’Amérique et du
 Canada,
 – Prunus L. originaire de pays non européens,
+101
+
+916.20
+
+Agriculture
+
 – fleurs coupées d’Aster spp., Eryngium L., Hypericum L., Lisianthus L.,
 Rosa L. et Trachelium L., originaires de pays non européens,
 – légumes-feuilles de Apium graveolens L. et Ocimum L.
-
 3.
 
 Fruits de:
@@ -7860,22 +8045,6 @@ Code SH
 
 4401.10
 4401.21
-
-100
-
-Désignation des marchandises
-
-Bois de chauffage en rondins, bûches, ramilles, fagots ou sous
-formes similaires
-Bois en plaquettes ou en particules:
-– de conifères
-
-916.20
-
-Protection des végétaux
-
-Code SH
-
 4401.22
 ex 4401.30
 ex 4403.20
@@ -7889,16 +8058,14 @@ ex 4404.20
 4406.10
 ex 4407.10
 
-ex 4407.91
-
-ex 4407.99
-
-ex 4415.10
-ex 4415.20
-ex 4416.00
+102
 
 Désignation des marchandises
 
+Bois de chauffage en rondins, bûches, ramilles, fagots ou sous
+formes similaires
+Bois en plaquettes ou en particules:
+– de conifères
 Bois en plaquettes ou en particules:
 – autres que de conifères
 Déchets et débris de bois, non agglomérés sous forme de
@@ -7930,26 +8097,40 @@ non rabotés, poncés ou collés par jointure
 digitale, d’une épaisseur excédant 6 mm, et notamment poutres,
 madriers, frises, planches, lattes:
 – de conifères
+
+916.20
+
+Protection des végétaux
+
+Code SH
+
+Désignation des marchandises
+
+ex 4407.91
+
 Bois sciés ou dédossés longitudinalement, tranchés ou déroulés,
 non rabotés, poncés ou collés par jointure
 digitale, d’une épaisseur excédant 6 mm, et notamment poutres,
 madriers, frises, planches, lattes:
 – de chêne (Quercus spp.)
+
+ex 4407.99
+
 Bois sciés ou dédossés longitudinalement, tranchés ou déroulés,
 non rabotés, poncés ou collés par jointure
 digitale, d’une épaisseur excédant 6 mm, et notamment poutres,
 madriers, frises, planches, lattes:
-– autres que de conifères, de bois tropicaux, de chêne (Quercus spp.) ou de hêtre (Fagus spp.)
+– autres que de conifères, de bois tropicaux, de chêne
+(Quercus spp.) ou de hêtre (Fagus spp.)
 Caisses, cageots et cylindres en bois
+
+ex 4415.10
+ex 4415.20
+ex 4416.00
+
 Palettes simples, palettes-caisses et autres plateaux de chargement, en bois
 Cuves en bois, y compris les merrains de chêne
 (Quercus spp.)
-
-101
-
-916.20
-
-Agriculture
 
 Les palettes simples et palettes-caisses (code SH ex 4415.20)
 bénéficient également de l’exemption si elles sont conformes aux
@@ -7981,11 +8162,20 @@ naturelle, originaire de pays du continent américain,
 – Acer saccharum Marsh., y compris le bois qui n’a pas gardé sa
 surface ronde naturelle, originaire des États-Unis d’Amérique et du
 Canada,
+
+103
+
+916.20
+
+Agriculture
+
+b)
+
 – Conifères (Coniferales), y compris le bois qui n’a pas gardé sa
 surface ronde naturelle, originaires de pays non européens, de la
 Russie, du Kazakhstan et de la Turquie,
 et
-b) lorsqu’il correspond à l’une des désignations suivantes
+lorsqu’il correspond à l’une des désignations suivantes
 Code SH
 
 4401.10 00
@@ -7999,7 +8189,27 @@ ex
 4401.30 00
 4403.10 00
 
-102
+ex
+
+4403.20
+4403.91
+
+ex
+
+4403.99
+
+ex
+
+4404
+4406
+4407.10
+4407.91
+
+ex
+
+104
+
+4407.99
 
 Désignation des marchandises
 
@@ -8013,17 +8223,6 @@ déchets et débris de bois agglomérés sous forme de bûches, briquettes, boul
 Bois bruts, enduits de peinture, de teinture, de créosote ou
 d’autres agents de conservation, même écorcés,
 désaubiérés ou grossièrement équarris
-
-916.20
-
-Protection des végétaux
-
-Code SH
-
-Désignation des marchandises
-
-ex
-
 Bois de conifères, bruts, même écorcés, désaubiérés ou
 grossièrement équarris, non enduits de peinture, de
 teinture, de créosote ou d’autres agents de conservation
@@ -8054,31 +8253,12 @@ chap. 44 et des autres bois tropicaux, des bois de chêne
 dédossés longitudinalement, tranchés ou déroulés, rabotés
 ou non, poncés ou collés par jointure digitale, d’une
 épaisseur excédant 6 mm
-Caisses, caissettes, cageots, cylindres et emballages
-similaires, en bois; tambours (tourets) pour câbles, en bois;
-palettes simples, palettes-caisses et autres plateaux de
-chargement, en bois; rehausses de palettes en bois
-Futailles, cuves, baquets et autres ouvrages de tonnellerie
-et leurs parties, en bois, y compris les merrains
-Constructions préfabriquées en bois
 
-4403.20
-4403.91
+916.20
 
-ex
+Protection des végétaux
 
-4403.99
-
-ex
-
-4404
-4406
-4407.10
-4407.91
-
-ex
-
-4407.99
+Code SH
 
 4415
 
@@ -8086,6 +8266,18 @@ ex
 9406.00 10
 
 7.
+
+8.
+
+Désignation des marchandises
+
+Caisses, caissettes, cageots, cylindres et emballages
+similaires, en bois; tambours (tourets) pour câbles, en bois;
+palettes simples, palettes-caisses et autres plateaux de
+chargement, en bois; rehausses de palettes en bois
+Futailles, cuves, baquets et autres ouvrages de tonnellerie
+et leurs parties, en bois, y compris les merrains
+Constructions préfabriquées en bois
 
 a)
 
@@ -8102,15 +8294,8 @@ constitués en partie de toute matière inorganique solide, destinés
 à maintenir la vitalité des végétaux, originaires:
 – de Turquie,
 – du Belarus, de Géorgie, de Moldova, de Russie et d’Ukraine,
-103
-
-916.20
-
-Agriculture
-
 – de pays non européens autres que l’Algérie, l’Égypte, Israël,
 la Libye, le Maroc et la Tunisie.
-8.
 
 Céréales des genres Triticum, Secale et X Triticosecale originaires
 d’Afghanistan, d’Afrique du Sud, d’Inde, d’Irak, d’Iran, du Mexique, du
@@ -8131,13 +8316,13 @@ Parties de végétaux, à l’exception des fruits et des semences, d’Amelanch
 Med., de Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya
 Lindl., Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L. et Sorbus L.
 
-104
+105
 
 916.20
 
-Protection des végétaux
+Agriculture
 
-Annexe 6104
+Annexe 6121
 (art. 8)
 
 Certificat phytosanitaire (modèle)
@@ -8193,18 +8378,18 @@ Nom de l’agent habilité
 
 Le présent certificat n’entraîne aucune responsabilité financière pour le Service phytosanitaire fédéral, ni
 pour aucun de ses agents ou représentants.
-104
+121
+
+106
 
 Nouvelle teneur selon le ch. II de l'O du DFE du 12 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5865).
 
-105
-
 916.20
 
-Agriculture
+Protection des végétaux
 
-Annexe 7105
+Annexe 7122
 (art. 8)
 
 Certificat phytosanitaire de réexportation (modèle)
@@ -8259,22 +8444,17 @@ Nom de l’agent habilité
 
 17 Informations supplémentaires
 (signature)
-105
-
-106
 
 (cachet de
 l’Organisation)
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 12 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5865).
-
-Protection des végétaux
-
-916.20
-
 Le présent certificat n’entraîne aucune responsabilité financière pour le Service phytosanitaire fédéral, ni
 pour aucun de ses agents ou représentants.
+
+122
+
+Nouvelle teneur selon le ch. II de l'O du DFE du 12 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5865).
 
 107
 
@@ -8282,7 +8462,7 @@ pour aucun de ses agents ou représentants.
 
 Agriculture
 
-Annexe 8106
+Annexe 8123
 (art. 10, 17, 21, 22 et 40)
 
 Passeport phytosanitaire
@@ -8312,7 +8492,7 @@ initialement
 10. Pour les marchandises étrangères provenant de pays non membres de la
 Communauté européenne, le nom du pays d’origine ou du pays d’expédition
 
-106
+123
 
 108
 
@@ -8323,13 +8503,13 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 16 juin 2003, en vigueur depui
 
 Protection des végétaux
 
-Annexe 8a107
+Annexe 8a124
 (Art. 5, 10, 14, 14a, 24a et 24b)
 
 Exigences à remplir en matière de traitement et marquage des
 matériaux d’emballage en bois non transformé
 (conformément à la norme internationale no 15 pour les mesures phytosanitaires, de
-la FAO108)
+la FAO125)
 
 1
 
@@ -8349,8 +8529,9 @@ Treatment = traitement HT)
 La chambre de traitement utilisée pour réaliser le traitement thermique doit:
 a. pouvoir atteindre une température de traitement de 65° C au moins et la
 maintenir durant le traitement;
-b. disposer d’un instrument de mesure qui permet de mesurer et d’enregistrer électroniquement la température de traitement dans la chambre en
-question ou dans le bois.
+b. disposer d’un instrument de mesure qui permet de mesurer et
+d’enregistrer électroniquement la température de traitement dans la
+chambre en question ou dans le bois.
 
 2
 
@@ -8372,8 +8553,8 @@ La marque doit être placée de façon à être bien visible.
 
 Les couleurs rouge et orange ne peuvent pas être utilisées.
 
-107
-108
+124
+125
 
 Introduite par le ch. II de l’O du 11 mars 2005 (RO 2005 1443).
 Directives pour la réglementation de matériaux d’emballage à base de bois dans le
@@ -8476,13 +8657,13 @@ cerisier, merisier
 
 Agriculture
 
-Annexe 10109
+Annexe 10126
 (art. 27 à 29)
 
 Mauvaises herbes particulièrement dangereuses
 1.
 
-109
+126
 
 112
 
