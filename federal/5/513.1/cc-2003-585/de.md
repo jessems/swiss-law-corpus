@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Verordnung der Bundesversammlung vom 4. Oktober 2002 über die Organisation der Armee (Armeeorganisation, AO)"
 short: "AO"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20080101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Bundesversammlung
 513.1
 
 (Armeeorganisation, AO)
-vom 4. Oktober 2002 (Stand am 1. Januar 2008)
+vom 4. Oktober 2002 (Stand am 1. Juli 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 93 und 149 des Militärgesetzes vom 3. Februar 19951 (MG),
@@ -41,8 +41,7 @@ Aktive Armee
 Die aktive Armee besteht aus den Angehörigen der Armee, die:
 a.
 
-zur Leistung von Ausbildungsdienst verpflichtet und in Formationen der
-aktiven Armee eingeteilt sind;
+zur Leistung von Ausbildungsdienst verpflichtet und in Formationen der aktiven Armee eingeteilt sind;
 
 b.
 
@@ -95,15 +94,12 @@ Gliederung
 
 1 In der Grundstruktur gliedert sich die Armee in:
 
-a.5 den Stab des Chefs der Armee, den Planungsstab der Armee, den Führungsstab der Armee und die Armeestabsteile;
+a.5 den Armeestab, den Führungsstab der Armee und die Armeestabsteile;
 b.
 
 das Kommando der höheren Kaderausbildung;
 
-c.6
-
-die Ausbildungsorganisationen der Armee: Lehrverbände, Schulen, Lehrgänge, Kurse, Kompetenzzentren;
-
+c.6 die Ausbildungsorganisationen der Armee: Lehrverbände, Schulen, Lehrgänge, Kurse, Kompetenzzentren;
 d.7 den Heeresstab;
 e.8 den Luftwaffenstab;
 f.
@@ -115,7 +111,9 @@ g.
 
 vier Stäbe der Territorialregionen;
 
-h.10 die Brigaden:
+h.10
+
+die Brigaden:
 1. zwei Panzerbrigaden,
 2. zwei Infanteriebrigaden,
 3. zwei Gebirgsinfanteriebrigaden,
@@ -123,6 +121,7 @@ h.10 die Brigaden:
 5. eine Gebirgsinfanteriebrigade der Reserve,
 6. eine Logistikbrigade,
 7. eine Führungsunterstützungsbrigade;
+
 hbis.11 die Militärische Sicherheit;
 
 5
@@ -135,8 +134,8 @@ hbis.11 die Militärische Sicherheit;
 
 2
 
-Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 2971; BBl 2006 6197).
+Fassung gemäss Ziff. III der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 3131).
 Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 2971; BBl 2006 6197).
 Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
@@ -155,8 +154,7 @@ Armeeorganisation. V der BVers
 i.
 
 die Truppenkörper:
-Bataillone, Abteilungen, Kommando Grenadiere, Flugplatzkommandos,
-Geschwader
+Bataillone, Abteilungen, Kommando Grenadiere, Flugplatzkommandos, Geschwader
 
 j.
 
@@ -233,7 +231,7 @@ den Dienstzweigen:
 2. Militärischer Nachrichtendienst,
 3. Militärjustiz,
 4. Armeeseelsorge,
-5. ...14
+5. …14
 6. Territorialdienst,
 7. Bereitschaftsdienst.
 
@@ -298,12 +296,10 @@ Art. 11
 
 Rekrutenschule
 
-1 Die
+1 Die Rekrutenschule dauert je nach Truppengattung 18 bis 21 Wochen. Die Ge-
 
-Rekrutenschule dauert je nach Truppengattung 18 bis 21 Wochen. Die
-Gesamtzahl der Tage Ausbildungsdienst wird dadurch nicht verändert. Der Bundesrat bezeichnet die Dauer für die Truppengattungen und für die Ausbildung von
-Spezialisten.
-
+samtzahl der Tage Ausbildungsdienst wird dadurch nicht verändert. Der Bundesrat
+bezeichnet die Dauer für die Truppengattungen und für die Ausbildung von Spezialisten.
 2 Die Rekrutenschule kann in zwei Teilen absolviert werden, wenn die dienstlichen
 
 Möglichkeiten es zulassen und eine Aufteilung wegen der zivilen Ausbildung oder
