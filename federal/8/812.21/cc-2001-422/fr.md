@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments et les dispositifs médicaux
 812.21
 
 (Loi sur les produits thérapeutiques, LPTh)
-du 15 décembre 2000 (Etat le 1er janvier 2009)
+du 15 décembre 2000 (Etat le 1er juillet 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 118, al. 2, de la Constitution1,
@@ -48,7 +48,8 @@ utilisés conformément à leur destination et avec modération;
 c.
 
 à contribuer à ce que l’approvisionnement en produits thérapeutiques, y
-compris l’information et le conseil spécialisés nécessaires, soit sûr et ordonné dans tout le pays.
+compris l’information et le conseil spécialisés nécessaires, soit sûr et
+ordonné dans tout le pays.
 
 3 Dans l’exécution de la présente loi, notamment lors de la mise au point des ordon-
 
@@ -195,10 +196,9 @@ b.
 
 ajoute des médicaments aux aliments pour animaux.
 
-2 Le
+2 Le Conseil fédéral règle les dérogations au régime de l’autorisation. Il peut notam-
 
-Conseil fédéral règle les dérogations au régime de l’autorisation. Il peut
-notamment:
+ment:
 a.
 
 soumettre à une autorisation cantonale ou à l’obligation d’annoncer la fabrication de médicaments d’après une formule magistrale, une formule officinale ou une formule propre à l’établissement, conformément à la Pharmacopée ou à une autre pharmacopée ou un formularium reconnus par l’institut
@@ -489,11 +489,8 @@ la distribution et pour lesquels il a obtenu une autorisation de mise sur le
 marché remplissent les mêmes exigences de sécurité et de qualité que ceux
 du premier requérant.
 
-3 Un médicament ne peut être autorisé au sens de l’al. 2 tant que le médicament qui
+3 …4
 
-fait l’objet d’une autorisation pour le premier requérant (préparation originale) est
-protégé par un brevet. Le Conseil fédéral règle la procédure visant à faire valoir
-l’existence d’une telle protection. Le droit de la propriété intellectuelle est réservé.
 Art. 15
 
 Obligation d’annoncer
@@ -517,6 +514,11 @@ peut, de sa propre initiative ou sur demande, adapter la décision d’octroi de
 ner les médicaments par groupes et au besoin adapter ou révoquer la décision
 d’octroi.
 4 Il renouvelle, sur demande, l’autorisation si les conditions sont remplies.
+
+4
+
+Abrogé par le ch. II de la LF du 19 déc. 2008, avec effet au 1er juillet 2009
+(RO 2009 2615 2616; FF 2008 257).
 
 7
 
@@ -578,14 +580,14 @@ les organisations internationales.
 
 4 L’entreposage dans un entrepôt douanier ou dans un dépôt franc sous douane est
 
-assimilé à une importation.4
+assimilé à une importation.5
 5 Le Conseil fédéral peut édicter des dispositions spéciales sur le transit.
 6 Si un autre Etat exige des certificats d’exportation et des attestations pour les
 
 médicaments à importer, l’institut peut délivrer ces pièces aux personnes autorisées
 à exporter.
 
-4
+5
 
 8
 
@@ -931,7 +933,7 @@ qui ne peuvent être remis que sur ordonnance;
 b.
 
 qui contiennent des stupéfiants ou des substances psychotropes visés par la
-loi du 3 octobre 1951 sur les stupéfiants5;
+loi du 3 octobre 1951 sur les stupéfiants6;
 
 c.
 
@@ -974,7 +976,7 @@ Autorisation d’exploitation
 
 quer des produits thérapeutiques ou encore de le remettre à des tiers à ces fins doit
 posséder une autorisation d’exploitation délivrée par l’institut.
-5
+6
 
 RS 812.121
 
@@ -1032,8 +1034,8 @@ compétence d’établir cette aptitude et les données qui doivent être relev�
 don de sang.
 Art. 37
 
-Règles des Bonnes pratiques de fabrication relatives au sang et aux
-produits sanguins
+Règles des Bonnes pratiques de fabrication relatives au sang et
+aux produits sanguins
 
 1 Toute opération en rapport avec le sang et les produits sanguins labiles, notamment
 
@@ -1187,9 +1189,9 @@ Prescription et remise
 1 Un médicament ne peut être prescrit ou remis pour un animal que si le prescripteur
 
 connaît l’animal ou le cheptel.
-2 Si le médicament est destiné à des animaux de rente, le prescripteur doit aussi con-
+2 Si le médicament est destiné à des animaux de rente, le prescripteur doit aussi
 
-naître l’état de santé des animaux.
+connaître l’état de santé des animaux.
 3 Le Conseil fédéral peut interdire pour les animaux de rente la prescription et la
 
 remise des médicaments qui sont préparés d’après une formule magistrale (art. 9,
@@ -1248,7 +1250,7 @@ les langues dans lesquelles doit être rédigée l’information sur le produit.
 4 L’institut désigne les normes techniques qui permettent de concrétiser les exigen-
 
 ces essentielles. Il désigne autant que possible des normes harmonisées sur le plan
-international. Toute dérogation doit être approuvée par l’autorité compétente6.
+international. Toute dérogation doit être approuvée par l’autorité compétente7.
 5 Le Conseil fédéral fixe les exigences applicables aux dispositifs médicaux destinés
 
 à des essais.
@@ -1277,7 +1279,7 @@ les documents exigés et la durée de leur archivage.
 
 3 Il peut:
 
-6
+7
 
 a.
 
@@ -1478,7 +1480,7 @@ en tout temps procéder à une inspection en vue de contrôler l’exécution d�
 clinique.
 5 Le Conseil fédéral peut remplacer l’obligation d’annoncer les essais par une auto-
 
-risation obligatoire pour certains essais cliniques tels que les essais de thérapie génique ou les essais effectués sur des sujets de recherches visés à l’art. 557 et ne leur
+risation obligatoire pour certains essais cliniques tels que les essais de thérapie génique ou les essais effectués sur des sujets de recherches visés à l’art. 558 et ne leur
 apportant pas de bénéfice direct.
 6 L’arrêt ou la fin d’un essai clinique doit être annoncé à l’institut.
 7 Le Conseil fédéral peut arrêter des dispositions relatives à la publication des essais
@@ -1493,7 +1495,7 @@ de discernement
 
 personnes mineures, interdites ou incapables de discernement que:
 
-7
+8
 
 20
 
@@ -1608,7 +1610,7 @@ cation, la distribution et la remise des produits thérapeutiques ainsi que la p
 médicaments sont conformes à l’autorisation de mise sur le marché et que les dispositifs médicaux satisfont aux exigences légales.
 3 L’institut est chargé de surveiller la sécurité des produits thérapeutiques. A cet
 
-effet, il procède notamment à la collecte des annonces visées à l’art. 598 et à leur
+effet, il procède notamment à la collecte des annonces visées à l’art. 599 et à leur
 évaluation, et prend les mesures administratives nécessaires.
 4 L’institut et les cantons peuvent prélever gratuitement les échantillons nécessaires
 
@@ -1643,7 +1645,7 @@ les bases de l’appréciation.
 3 Est aussi tenu d’annoncer tout effet indésirable grave ou jusque-là inconnu et tout
 
 incident ou défaut, quiconque, à titre professionnel, administre des produits thérapeutiques à l’être humain ou aux animaux ou en remet.
-8
+9
 
 22
 
@@ -1961,9 +1963,9 @@ l’organe de révision.
 2 Le Conseil fédéral nomme les membres du conseil de l’institut et son président.
 
 Les cantons peuvent proposer la nomination de trois membres au plus. L’art. 6a,
-al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération9 s’applique
+al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération10 s’applique
 par analogie aux honoraires et aux autres conditions contractuelles convenues avec
-les membres du conseil de l’institut.10
+les membres du conseil de l’institut.11
 3 Le Conseil fédéral nomme le directeur après avoir entendu le conseil de l’institut et
 désigne l’organe de révision.
 
@@ -1973,8 +1975,8 @@ Conseil de l’institut
 
 Le conseil de l’institut:
 
-9
 10
+11
 
 a.
 
@@ -2081,17 +2083,17 @@ Conditions d’engagement
 
 1 L’institut engage son personnel en tant qu’employeur de droit public. Dans des cas
 
-justifiés, il peut conclure des contrats selon le code des obligations11.
+justifiés, il peut conclure des contrats selon le code des obligations12.
 2 Le Conseil fédéral édicte les dispositions nécessaires. Ce faisant, il tient compte de
 
 l’autonomie nécessaire à l’institut pour accomplir ses tâches. L’art. 6a, al. 1 à 5, de
-la loi du 24 mars 2000 sur le personnel de la Confédération12 s’applique par analogie
+la loi du 24 mars 2000 sur le personnel de la Confédération13 s’applique par analogie
 au salaire et aux autres conditions contractuelles convenues avec les cadres directeurs de l’institut et les autres membres du personnel qui sont rémunérés de manière
-comparable.13
+comparable.14
 
-11
 12
 13
+14
 
 28
 
@@ -2125,8 +2127,9 @@ Art. 77
 Ressources financières
 
 1 La Confédération et les cantons peuvent allouer un capital de dotation à l’institut.
-2 Le conseil de l’institut peut décider que le capital de dotation sera productif
-d’intérêts.
+2 Le conseil de l’institut peut décider que le capital de dotation sera productif d’inté-
+
+rêts.
 3 L’institut finance ses dépenses notamment:
 
 a.
@@ -2169,9 +2172,9 @@ Art. 80
 Responsabilité
 
 L’institut répond de ses engagements. Pour le surplus, l’art. 19 de la loi du 14 mars
-1958 sur la responsabilité14 est applicable.
+1958 sur la responsabilité15 est applicable.
 
-14
+15
 
 RS 170.32
 
@@ -2237,17 +2240,18 @@ Procédure administrative et voies de droit
 
 Art. 84
 
-...15
+…16
 
 1 A moins que la présente loi n’en dispose autrement, la procédure administrative et
 
-les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative16, par la loi du 17 juin 2005 sur le Tribunal administratif fédéral17 et par la loi du 17 juin 2005 sur le Tribunal fédéral18.19
+les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative17, par la loi du 17 juin 2005 sur le Tribunal administratif fédéral18
+et par la loi du 17 juin 2005 sur le Tribunal fédéral19,20
 
-15
 16
 17
 18
 19
+20
 
 30
 
@@ -2265,12 +2269,12 @@ Médicaments et les dispositifs médicaux
 
 2 L’institut est habilité à utiliser les voies de recours du droit cantonal et du droit
 
-fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.20
-Art. 8521
+fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.21
+Art. 8522
 
 Chapitre 8
 
-Dispositions pénales22
+Dispositions pénales23
 
 Art. 86
 
@@ -2278,8 +2282,8 @@ Délits
 
 1 Est passible de l’emprisonnement ou d’une amende de 200 000 francs au plus, à
 
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal23 ou de la
-loi du 3 octobre 1951 sur les stupéfiants24, quiconque met intentionnellement en
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal24 ou de la
+loi du 3 octobre 1951 sur les stupéfiants25, quiconque met intentionnellement en
 danger la santé d’êtres humains du fait qu’il:
 a.
 
@@ -2294,7 +2298,7 @@ d’autres dispositions de la présente loi;
 
 c.
 
-remet des produits thérapeutiques25 sans y être habilité;
+remet des produits thérapeutiques26 sans y être habilité;
 
 d.
 
@@ -2320,14 +2324,14 @@ l’amende de 500 000 francs au plus.
 3 Si l’auteur agit par négligence, la peine d’emprisonnement est de six mois au plus
 
 ou l’amende de 100 000 francs au plus.
-20
-
 21
-22
 
+22
 23
+
 24
 25
+26
 
 Nouvelle teneur selon le ch. I 12 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
@@ -2375,7 +2379,7 @@ collaborer;
 e.
 
 enfreint l’obligation de garder le secret, à moins qu’il y ait infraction aux
-art. 162, 320 ou 321 du code pénal26;
+art. 162, 320 ou 321 du code pénal27;
 
 f.
 
@@ -2398,7 +2402,7 @@ Art. 88
 
 Application d’autres dispositions pénales
 
-Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce27 s’appliquent aux faux, aux constatations fausses, à l’obtention
+Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce28 s’appliquent aux faux, aux constatations fausses, à l’obtention
 frauduleuse de constatations fausses, à l’utilisation d’attestations fausses ou inexactes, à l’établissement non autorisé de déclarations de conformité, à l’apposition et à
 l’utilisation non autorisées de signes de conformité ainsi qu’aux avantages patrimoniaux acquis de façon illicite au sens des art. 23 à 29 de ladite loi.
 Art. 89
@@ -2406,11 +2410,11 @@ Art. 89
 Droit pénal administratif
 
 Les art. 6 et 7 (infractions commises dans une entreprise) de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif28 s’appliquent également à la poursuite
+22 mars 1974 sur le droit pénal administratif29 s’appliquent également à la poursuite
 pénale cantonale.
-26
 27
 28
+29
 
 32
 
@@ -2429,7 +2433,7 @@ Poursuite pénale
 1 La poursuite pénale dans le domaine d’exécution de la Confédération est assurée
 
 par l’institut, conformément aux dispositions de la loi fédérale du 22 mars 1974 sur
-le droit pénal administratif29.
+le droit pénal administratif30.
 2 La poursuite pénale dans le domaine d’exécution des cantons relève de la compé-
 
 tence de ceux-ci.
@@ -2476,7 +2480,7 @@ Dès la création de l’institut, la Confédération reprend le déficit de la 
 de pensions pour les assurés qui sont transférés de l’Office fédéral de la santé à
 l’institut.
 
-29
+30
 
 RS 313.0
 
@@ -2510,7 +2514,7 @@ en vigueur de la présente loi.
 2 Les autorisations cantonales de médicaments sont valables jusqu’au 31 décembre
 
 2013; les médicaments peuvent être autorisés par l’institut dans les deux ans suivant
-l’échéance du délai transitoire.30 Sont réservés:
+l’échéance du délai transitoire.31 Sont réservés:
 a.
 
 la révocation d’une autorisation par le canton;
@@ -2533,7 +2537,7 @@ l’entrée en vigueur de la présente loi.
 
 l’ancien droit sont valables jusqu’à l’expiration de la durée de leur validité ou pendant cinq ans au plus à compter de la date de l’entrée en vigueur de la présente loi.
 
-30
+31
 
 34
 
@@ -2558,13 +2562,10 @@ Art. 96
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:31
-art. 71 et 72:
+Date de l’entrée en vigueur:32 1er janv. 2002
+art. 71 et 72: 1er oct. 2001
 
-31
-
-1er janv. 2002
-1er oct. 2001
+32
 
 ACF du 28 sept. 2001 (RO 2001 2823)
 
@@ -2578,12 +2579,12 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi du 6 octobre 1989 sur la pharmacopée32 est abrogée.
+La loi du 6 octobre 1989 sur la pharmacopée33 est abrogée.
 II
 Le droit en vigueur est modifié comme suit:
 
 1. Loi fédérale du 17 mars 1972 encourageant la gymnastique et
-les sports33
+les sports34
 Préambule
 …
 Art. 1, let. h
@@ -2599,8 +2600,8 @@ Art. 11e
 …
 Art. 11f
 …
-32
 33
+34
 
 36
 
@@ -2611,16 +2612,16 @@ Médicaments et les dispositifs médicaux
 
 812.21
 
-2. Loi fédérale du 21 juin 1991 sur la radio et la télévision34
+2. Loi fédérale du 21 juin 1991 sur la radio et la télévision35
 Préambule
 …
 Art. 18, al. 5 et 6
 …
 
-3. Loi du 3 octobre 1951 sur les stupéfiants35
+3. Loi du 3 octobre 1951 sur les stupéfiants36
 Préambule
 …
-Remplacement d’un terme:36
+Remplacement d’un terme:37
 1 A l’art. 1, al. 4, le terme «Office fédéral de la santé publique» est remplacé par
 
 «Institut suisse des produits thérapeutiques (institut)».
@@ -2636,9 +2637,9 @@ Art. 17, al. 2
 Art. 31, al. 1
 …
 
-34
 35
 36
+37
 
 [RO 1992 601, 1993 3354, 1997 2187, 2000 1891, 2001 2790, 2002 1904, 2004 297 1633
 4929, 2006 1039. RO 2007 737 ch. I]
@@ -2651,13 +2652,13 @@ Dans les textes allemand et italien les 2 alinéas ci-après sont réunis en un 
 
 Substances thérapeutiques
 
-4. Loi du 7 octobre 1983 sur la protection de l’environnement37
+4. Loi du 7 octobre 1983 sur la protection de l’environnement38
 Préambule
 …
 Art. 44, al. 3
 …
 
-5. Loi du 9 octobre 1992 sur les denrées alimentaires38
+5. Loi du 9 octobre 1992 sur les denrées alimentaires39
 Préambule
 …
 Art. 5, phrase introductive
@@ -2667,7 +2668,7 @@ Art. 8, al. 6
 Art. 36, al. 5
 …
 
-6. Loi du 18 décembre 1970 sur les épidémies39
+6. Loi du 18 décembre 1970 sur les épidémies40
 Préambule
 …
 Art. 5, al. 1bis, 1ter et 2
@@ -2675,9 +2676,9 @@ Art. 5, al. 1bis, 1ter et 2
 Art. 30 et 30a
 Abrogés
 
-37
 38
 39
+40
 
 38
 
@@ -2700,7 +2701,7 @@ Art. 38a
 Abrogé
 
 7. Arrêté fédéral du 22 mars 1996 sur le contrôle du sang, des produits
-sanguins et des transplants40
+sanguins et des transplants41
 Titre
 …
 Préambule
@@ -2718,7 +2719,7 @@ Art. 4
 Chapitre 2 (art. 5 à 16)
 Abrogé
 
-40
+41
 
 [RO 1996 2296, 2001 1505 2790, 2002 3335, 2005 4779. RO 2007 1935 art. 72]
 
@@ -2768,7 +2769,7 @@ Art. 37, al. 3
 Annexe
 Abrogée
 
-8. Loi fédérale du 18 mars 1994 sur l’assurance-maladie41
+8. Loi fédérale du 18 mars 1994 sur l’assurance-maladie42
 Préambule
 …
 Art. 83, al. 2
@@ -2776,15 +2777,15 @@ Art. 83, al. 2
 Art. 92, let. d
 …
 
-9. Loi du 1er juillet 1966 sur les épizooties42
+9. Loi du 1er juillet 1966 sur les épizooties43
 Préambule
 …
 Art. 27, al. 1 et 3
 1 Abrogé
 3…
 
-41
 42
+43
 
 RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2795,14 +2796,14 @@ RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Substances thérapeutiques
 
-10. Loi fédérale du 5 octobre 1990 sur l’information des
-consommatrices et des consommateurs43
+10. Loi fédérale du 5 octobre 1990 sur l’information
+des consommatrices et des consommateurs44
 Préambule
 …
 Art. 2, al. 5
 …
 
-43
+44
 
 42
 

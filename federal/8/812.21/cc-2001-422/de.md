@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 812.21
 
 (Heilmittelgesetz, HMG)
-vom 15. Dezember 2000 (Stand am 1. Januar 2009)
+vom 15. Dezember 2000 (Stand am 1. Juli 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 der Bundesverfassung1,
@@ -427,9 +427,7 @@ Arzneimittel der Komplementärmedizin;
 
 c.
 
-Arzneimittel, die in einer öffentlichen Apotheke, einer Drogerie oder in
-einem andern Betrieb, der über eine Herstellungsbewilligung verfügt, nach
-einer eigenen Formel (Hausspezialitäten), nach der Pharmakopöe oder nach
+Arzneimittel, die in einer öffentlichen Apotheke, einer Drogerie oder in einem andern Betrieb, der über eine Herstellungsbewilligung verfügt, nach einer eigenen Formel (Hausspezialitäten), nach der Pharmakopöe oder nach
 einem andern vom Institut anerkannten Arzneibuch oder Formularium auf
 Vorrat hergestellt und an die eigene Kundschaft abgegeben werden;
 
@@ -469,11 +467,8 @@ b.
 dieser weitere Inverkehrbringer fortwährend sicherstellen kann, dass er für
 alle von ihm vertriebenen zugelassenen Arzneimittel die gleichen Sicherheits- und Qualitätsanforderungen erfüllt wie der Erstanmelder.
 
-3 Ein Arzneimittel darf nach Absatz 2 so lange nicht zugelassen werden, als das für
+3 …4
 
-den Erstanmelder zugelassene Arzneimittel (Originalpräparat) patentgeschützt ist.
-Der Bundesrat regelt das Verfahren für die Geltendmachung des Patentschutzes. Die
-Regeln des Immaterialgüterrechts bleiben im Übrigen vorbehalten.
 Art. 15
 
 Meldepflicht
@@ -496,6 +491,11 @@ oder widerrufen.
 4 Die Zulassung wird auf Gesuch hin erneuert, wenn die Voraussetzungen weiterhin
 
 erfüllt sind.
+
+4
+
+Aufgehoben durch Ziff. II des BG vom 19. Dez. 2008, mit Wirkung seit 1. Juli 2009
+(AS 2009 2615 2617; BBl 2008 303).
 
 7
 
@@ -551,7 +551,7 @@ b.
 
 internationale Organisationen.
 
-4 Die Einlagerung in ein Zolllager oder in ein Zollfreilager gilt als Einfuhr.4
+4 Die Einlagerung in ein Zolllager oder in ein Zollfreilager gilt als Einfuhr.5
 5 Der Bundesrat kann für die Durchfuhr besondere Bestimmungen erlassen.
 6 Verlangt ein anderer Staat Ausfuhrzertifikate und Bestätigungen für einzuführende
 
@@ -562,7 +562,7 @@ Bewilligungsvoraussetzungen
 
 1 Die Bewilligung wird erteilt, wenn:
 
-4
+5
 
 8
 
@@ -858,9 +858,10 @@ b.
 
 Publikumswerbung für nicht verschreibungspflichtige Arzneimittel.
 
-2 Der Bundesrat regelt die Voraussetzungen für die Bekanntgabe von Preisverglei-
+2 Der
 
-chen für verschreibungspflichtige Arzneimittel.
+Bundesrat regelt die Voraussetzungen für die Bekanntgabe von Preisvergleichen für verschreibungspflichtige Arzneimittel.
+
 3 Er kann zum Schutz der Gesundheit und zum Schutz gegen Täuschung die Wer-
 
 bung für bestimmte Arzneimittel oder Arzneimittelgruppen beschränken oder verbieten sowie für die grenzüberschreitende Werbung Bestimmungen erlassen.
@@ -897,7 +898,7 @@ nur auf ärztliche Verschreibung abgegeben werden dürfen;
 
 b.
 
-Betäubungsmittel oder psychotrope Stoffe im Sinne des Betäubungsmittelgesetzes vom 3. Oktober 19515 enthalten;
+Betäubungsmittel oder psychotrope Stoffe im Sinne des Betäubungsmittelgesetzes vom 3. Oktober 19516 enthalten;
 
 c.
 
@@ -945,7 +946,7 @@ Betriebsbewilligung
 Heilmitteln zu verwenden oder weiterzugeben, benötigt eine Betriebsbewilligung
 des Instituts.
 
-5
+6
 
 SR 812.121
 
@@ -1208,7 +1209,7 @@ die Sprachen für die Produktinformation.
 
 4 Das Institut bezeichnet die technischen Normen, die geeignet sind, die grund-
 
-legenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Abweichungen bedürfen der Zustimmung der zuständigen Behörde6.
+legenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Abweichungen bedürfen der Zustimmung der zuständigen Behörde7.
 5 Der Bundesrat regelt, welche Anforderungen für Medizinprodukte gelten, die für
 
 Versuche bestimmt sind.
@@ -1259,7 +1260,7 @@ sammeln, auszuwerten und dafür zu sorgen, dass die daraus gewonnenen Erkenntnis
 
 a.
 
-6
+7
 
 für das Inverkehrbringen bestimmter Medizinprodukte eine Meldepflicht
 vorsehen;
@@ -1673,12 +1674,10 @@ Art. 64
 
 Internationale Amtshilfe
 
-1 Die
+1 Die für den Vollzug dieses Gesetzes zuständigen Stellen des Bundes können zu-
 
-für den Vollzug dieses Gesetzes zuständigen Stellen des Bundes können
-zuständige ausländische Behörden oder internationale Organisationen um Auskünfte
+ständige ausländische Behörden oder internationale Organisationen um Auskünfte
 ersuchen.
-
 2 Nichtvertrauliche Daten, die nach diesem Gesetz erhoben worden sind, dürfen sie
 
 zuständigen ausländischen Behörden oder internationalen Organisationen bekannt geben.
@@ -1890,7 +1889,7 @@ die Revisionsstelle.
 dentin oder den Präsidenten. Die Kantone haben für die Ernennung von maximal
 drei Mitgliedern ein Antragsrecht. Für das Honorar der Mitglieder des Institutsrates
 und die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel
-6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20007 sinngemäss.8
+6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20008 sinngemäss.9
 3 Der Bundesrat ernennt die Direktorin oder den Direktor des Instituts nach Anhö-
 
 rung des Institutsrats und bezeichnet die Revisionsstelle.
@@ -1900,8 +1899,8 @@ Institutsrat
 
 Der Institutsrat:
 
-7
 8
+9
 
 a.
 
@@ -2006,16 +2005,16 @@ Anstellungsverhältnisse
 
 1 Das Institut stellt sein Personal öffentlich-rechtlich an. In begründeten Fällen kön-
 
-nen Verträge nach Obligationenrecht9 abgeschlossen werden.
+nen Verträge nach Obligationenrecht10 abgeschlossen werden.
 2 Der Bundesrat erlässt die erforderlichen Vorschriften. Er beachtet dabei die zur
 
 Aufgabenerfüllung notwendige Autonomie des Instituts. Für den Lohn der Angehörigen des geschäftsleitenden Kaders und weiteren Personals, das in vergleichbarer
 Weise entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom
-24. März 200010 sinngemäss.11
+24. März 200011 sinngemäss.12
 
-9
 10
 11
+12
 
 28
 
@@ -2086,7 +2085,7 @@ Art. 80
 
 Haftung
 
-Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195812 sinngemäss.
+Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195813 sinngemäss.
 Art. 81
 
 Steuerfreiheit
@@ -2096,7 +2095,7 @@ Steuerfreiheit
 Institut ist von jeder Besteuerung durch Bund, Kantone und Gemeinden
 befreit.
 
-12
+13
 
 SR 170.32
 
@@ -2148,22 +2147,22 @@ nicht ausdrücklich dem Bund übertragen sind.
 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 Art. 84
 
-…13
+…14
 
 1 Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfah-
 
-ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196814 über
-das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200515 und
-dem Bundesgerichtsgesetz vom 17. Juni 200516.17
+ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196815 über
+das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200516 und
+dem Bundesgerichtsgesetz vom 17. Juni 200517.18
 2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
 
-Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.18
-13
+Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.19
 14
 15
 16
 17
 18
+19
 
 30
 
@@ -2181,16 +2180,16 @@ Arzneimittel und Medizinprodukte
 
 812.21
 
-Art. 8519
+Art. 8520
 
-8. Kapitel: Strafbestimmungen20
+8. Kapitel: Strafbestimmungen21
 Art. 86
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch21 oder dem
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch22 oder dem
 
-Betäubungsmittelgesetz vom 3. Oktober 195122 vorliegt, wird mit Gefängnis oder
+Betäubungsmittelgesetz vom 3. Oktober 195123 vorliegt, wird mit Gefängnis oder
 mit Busse bis zu 200 000 Franken bestraft, wer die Gesundheit von Menschen
 gefährdet, indem er oder sie vorsätzlich:
 a.
@@ -2235,11 +2234,11 @@ Art. 87
 
 1 Mit Haft oder mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:
 
-19
 20
-
 21
+
 22
+23
 
 a.
 
@@ -2275,7 +2274,7 @@ Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verlet
 e.
 
 die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des
-Strafgesetzbuches23 verletzt sind;
+Strafgesetzbuches24 verletzt sind;
 
 f.
 
@@ -2305,25 +2304,25 @@ Anwendbarkeit anderer Strafandrohungen
 Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte
 Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im
-Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199524 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
+Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199525 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
 Art. 89
 
 Verwaltungsstrafrecht
 
 Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) des Bundesgesetzes
-vom 22. März 197425 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
+vom 22. März 197426 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
 Art. 90
 
 Strafverfolgung
 
 1 Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut nach den
 
-Bestimmungen des Bundesgesetzes vom 22. März 197426 über das Verwaltungsstrafrecht geführt.
+Bestimmungen des Bundesgesetzes vom 22. März 197427 über das Verwaltungsstrafrecht geführt.
 2 Die Strafverfolgung im Vollzugsbereich der Kantone ist Sache der Kantone.
-23
 24
 25
 26
+27
 
 32
 
@@ -2372,7 +2371,6 @@ Fehlbetrag der Pensionskasse des Bundes
 Auf den Zeitpunkt der Schaffung des Instituts übernimmt der Bund den Fehlbetrag
 der Pensionskasse des Bundes für Versicherte, die vom Bundesamt für Gesundheit
 in das Institut übertreten.
-
 Art. 94
 
 Hängige Verfahren
@@ -2403,7 +2401,7 @@ behalten ihre Gültigkeit bis spätestens fünf Jahre nach Inkrafttreten dieses 
 2 Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2013
 
 gültig; die Arzneimittel können innert zwei Jahren nach Ablaufen der Übergangsfrist
-vom Institut zugelassen werden.27 Vorbehalten bleiben:
+vom Institut zugelassen werden.28 Vorbehalten bleiben:
 a.
 
 der Widerruf einer Zulassung durch den Kanton;
@@ -2437,16 +2435,13 @@ Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:28
-Artikel 71 und 72:
+Datum des Inkrafttretens:29 1. Januar 2002
+Artikel 71 und 72: 1. Oktober 2001
 
-27
 28
+29
 
 34
-
-1. Januar 2002
-1. Oktober 2001
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4873 4875; BBl 2007 2393).
@@ -2459,11 +2454,11 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Pharmakopöegesetz vom 6. Oktober 198929 wird aufgehoben.
+Das Pharmakopöegesetz vom 6. Oktober 198930 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 17. März 197230 über die Förderung von Turnen
+1. Bundesgesetz vom 17. März 197231 über die Förderung von Turnen
 und Sport
 Ingress
 …
@@ -2480,8 +2475,8 @@ Art. 11e
 …
 Art. 11f
 …
-29
 30
+31
 
 [AS 1990 570]
 SR 415.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2492,13 +2487,13 @@ SR 415.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Heilmittel
 
-2. Bundesgesetz vom 21. Juni 199131 über Radio und Fernsehen
+2. Bundesgesetz vom 21. Juni 199132 über Radio und Fernsehen
 Ingress
 …
 Art. 18 Abs. 5 und 6
 …
 
-3. Betäubungsmittelgesetz vom 3. Oktober 195132
+3. Betäubungsmittelgesetz vom 3. Oktober 195133
 Ingress
 …
 Ersatz eines Begriffes:
@@ -2513,9 +2508,9 @@ Art. 17 Abs. 2
 Art. 31 Abs. 1
 …
 
-31
-
 32
+
+33
 
 36
 
@@ -2528,13 +2523,13 @@ Arzneimittel und Medizinprodukte
 
 812.21
 
-4. Umweltschutzgesetz vom 7. Oktober 198333
+4. Umweltschutzgesetz vom 7. Oktober 198334
 Ingress
 …
 Art. 44 Abs. 3
 …
 
-5. Lebensmittelgesetz vom 9. Oktober 199234
+5. Lebensmittelgesetz vom 9. Oktober 199235
 Ingress
 …
 Art. 5 Einleitungssatz
@@ -2544,7 +2539,7 @@ Art. 8 Abs. 6
 Art. 36 Abs. 5
 …
 
-6. Epidemiengesetz vom 18. Dezember 197035
+6. Epidemiengesetz vom 18. Dezember 197036
 Ingress
 …
 Art. 5 Abs. 1bis, 1ter und 2
@@ -2552,9 +2547,9 @@ Art. 5 Abs. 1bis, 1ter und 2
 Art. 30 und 30a
 Aufgehoben
 
-33
 34
 35
+36
 
 SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 817.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2576,7 +2571,7 @@ Aufgehoben
 Art. 38a
 Aufgehoben
 
-7. Bundesbeschluss vom 22. März 199636 über die Kontrolle von Blut,
+7. Bundesbeschluss vom 22. März 199637 über die Kontrolle von Blut,
 Blutprodukten und Transplantaten
 Titel
 …
@@ -2595,7 +2590,7 @@ Art. 4
 2. Kapitel (Art. 5–16)
 Aufgehoben
 
-36
+37
 
 38
 
@@ -2646,7 +2641,7 @@ Art. 37 Abs. 3
 Anhang
 Aufgehoben
 
-8. Bundesgesetz vom 18. März 199437 über die Krankenversicherung
+8. Bundesgesetz vom 18. März 199438 über die Krankenversicherung
 Ingress
 …
 Art. 83 Abs. 2
@@ -2654,21 +2649,21 @@ Art. 83 Abs. 2
 Art. 92 Bst. d
 …
 
-9. Tierseuchengesetz vom 1. Juli 196638
+9. Tierseuchengesetz vom 1. Juli 196639
 Ingress
 …
 Art. 27 Abs. 1 und 3
 1 Aufgehoben
 3…
 
-10. Konsumenteninformationsgesetz vom 5. Oktober 199039
+10. Konsumenteninformationsgesetz vom 5. Oktober 199040
 Ingress
 …
 Art. 2 Abs. 5
 …
-37
 38
 39
+40
 
 40
 
