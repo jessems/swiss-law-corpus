@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.130"
 title: "Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119786/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/119789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21704"
 format: "pdf"
 ---
@@ -94,9 +94,11 @@ l’alinéa 2, l’autorité qui s’est chargée de la même affaire à sa suit
 
 ordonnance doivent être communiqués, conformément aux articles 5, 6 et 7, au plus tard jusqu'au 28
 février 2006.
-Art. 10
+Art. 10 [Teneur du 25. 3. 2009]
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er septembre 2005 et reste valable jusqu’au 31 mai 2010.
+La présente ordonnance entre en vigueur le 1er septembre 2005 et reste valable jusqu’à l’entrée en
+vigueur du Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) [FF
+2007 6583].
 Berne, le 29 juin 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
@@ -104,6 +106,8 @@ le chancelier: Nuspliger
 Appendice
 29.6.2005 OC
 ROB 05–67; en vigueur dès le 1. 9. 2005
-Modification
+Modifications
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+25.3.2009 O
+ROB 09–41; en vigueur dès le 1. 7. 2009
