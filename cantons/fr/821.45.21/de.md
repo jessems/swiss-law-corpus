@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/30374/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/30375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -91,7 +91,7 @@ Bedingungen der Impfstoffbeschaffung
 den vom Kanton zugelassenen Lieferanten bestellt. Hierfür dürfen
 ausschliesslich die offiziellen Bestellformulare verwendet werden, die das
 Kantonsarztamt zur Verfügung stellt.
-2 Die Bestellung muss mindestens 9 Dosen umfassen. Allfällige
+2 Die Bestellung muss mindestens sechs Dosen umfassen. Allfällige
 Mehrkosten, die der Lieferant für kleinere Bestellungen verrechnet (zum
 Beispiel Verwaltungs- oder Lieferkosten für kleine Mengen), gehen zu
 2
@@ -118,10 +118,10 @@ Bezahlung der Ärztinnen und Ärzte
 
 1 Der Impfakt im Rahmen schulärztlicher Impfungen wird unabhängig vom
 
-Impfort (Schule oder Schularztpraxis) zum üblichen Pauschaltarif von 7.05
-Franken vergütet.
+Impfort (Schule oder Schularztpraxis) zum Pauschaltarif von 8.50 Franken
+vergütet.
 2 Impfakte ausserhalb des Rahmens schulärztlicher Impfungen werden zum
-Pauschaltarif von 15 Franken je Impfakt vergütet.
+Pauschaltarif von 17.50 Franken je Impfakt vergütet.
 3 Die Vergütung deckt sämtliche ärztliche Leistungen in Verbindung mit
 dem HPV-Impfakt. Dazu gehören namentlich die Kontrolle der
 Gegenindikationen für den Impfstoff durch die Ärztin oder den Arzt sowie
@@ -130,7 +130,7 @@ der für die Impftermine nötigen Impfstoffe und die Eintragung in das
 Impfbüchlein.
 4 Schulärztinnen und Schulärzte, die an den Informationssitzungen für die
 Schülerinnen und deren Eltern mitwirken, haben Anspruch auf eine
-Pauschalvergütung von 150 Franken je Präsentation (Vorbereitung
+Pauschalvergütung von 190 Franken je Präsentation (Vorbereitung
 inbegriffen), unabhängig von der Anzahl Personen, die der Präsentation
 beiwohnen. Die Anzahl Personen, die einer solchen Präsentation
 beiwohnen, sollte pro Schule idealerweise der Anzahl Schülerinnen eines

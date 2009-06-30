@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/30374/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/30375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ Les médecins commandent les vaccins directement auprès du ou des
 fournisseurs admis par le canton, uniquement à l’aide des formules de
 commande officielles mises à leur disposition par le Service du médecin
 cantonal.
-2 La commande doit être de neuf doses au minimum. D’éventuels coûts
+2 La commande doit être de six doses au minimum. D’éventuels coûts
 supplémentaires facturés par le fournisseur pour des commandes
 inférieures (p. ex. frais administratifs ou de livraison pour petites
 quantités) sont à la charge du ou de la médecin et seront déduits par le
@@ -114,10 +114,10 @@ Rémunération des médecins
 
 1 L’acte de vaccination effectué dans le cadre des vaccinations scolaires est
 
-rémunéré au tarif forfaitaire usuel de 7 fr. 05, indépendamment du lieu de
-la vaccination (école ou cabinet du ou de la médecin scolaire).
+rémunéré au tarif forfaitaire de 8 fr. 50, indépendamment du lieu de la
+vaccination (école ou cabinet du ou de la médecin scolaire).
 2 L’acte de vaccination effectué hors du cadre de la vaccination scolaire est
-rémunéré au tarif forfaitaire de 15 francs par acte.
+rémunéré au tarif forfaitaire de 17 fr. 50 par acte.
 3 La rémunération couvre l’ensemble des prestations médicales liées à
 l’acte de vaccination contre le HPV, notamment le contrôle par le ou la
 médecin des contre-indications aux vaccins ainsi que le contrôle préalable
@@ -125,7 +125,7 @@ des livrets de vaccinations en vue de la commande du nombre exact de
 vaccins nécessaires pour les séances de vaccinations et l’inscription dans le
 carnet de vaccinations.
 4 Les médecins scolaires participant aux séances d’information des élèves
-et de leurs parents ont droit à une rémunération au tarif forfaitaire de 150
+et de leurs parents ont droit à une rémunération au tarif forfaitaire de 190
 francs par présentation (y compris la préparation), indépendamment du
 nombre de personnes y assistant. L’audience d’une telle présentation
 devrait idéalement grouper les élèves d’une même année scolaire au sein
@@ -140,12 +140,12 @@ Obligations des médecins
 1 Les vaccins doivent exclusivement être utilisés pour les filles et jeunes
 
 femmes qui y ont droit selon l'article 2 al. 1.
-
 2 Le Service du médecin cantonal procède au contrôle systématique des
 
 vaccinations effectuées. A cette fin, il met à la disposition des médecins un
 tableau de contrôle que ceux-ci lui renvoient, dûment complété, au 31
 mars, au 30 juin, au 30 septembre et au 31 décembre.
+
 3
 
 Vaccination contre le cancer du col de l'utérus – O
@@ -160,7 +160,6 @@ b) date de naissance ;
 c) commune de domicile ;
 d) canton de domicile ;
 e) statut de la vaccination (1re, 2e ou 3e dose).
-
 Art. 7
 Contrôle
 En cas d’irrégularités, concernant notamment l’utilisation de vaccins
