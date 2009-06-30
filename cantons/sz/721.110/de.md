@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.110"
 title: "Verordnung über den Biotopschutz und den ökologischen Ausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83460/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/83461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16900"
 format: "pdf-layout"
 ---
@@ -27,25 +27,25 @@ beschliesst:
 
 <sup>2</sup> Der ökologische Ausgleich ergänzt inner- und ausserhalb von Siedlungen den Biotopschutz. Er bezweckt insbesondere die Vernetzung der einzelnen Biotope.
 
-###### § 2 2. Schutzwürdige Biotope
+###### § 2[^3] 2. Schutzwürdige Biotope
 
-Schutzwürdig sind Biotope, die eine ausgleichende Funktion im Naturhaushalt erfüllen oder besonders günstige Voraussetzungen für seltene und bedrohte Lebensgemeinschaften aufweisen, wie insbesondere Uferbereiche, Riedgebiete und Moore, seltene Waldgesellschaften, Hecken, Feldgehölze und Trockenrasen.
+Schutzwürdig sind Biotope, die eine ausgleichende Funktion im Naturhaushalt erfüllen oder besonders günstige Voraussetzungen für seltene und bedrohte Lebensgemeinschaften aufweisen, wie insbesondere Uferbereiche, Riedgebiete und Moore, seltene Waldgesellschaften, Hecken, Feldgehölze, Trockensteinmauern sowie Trockenwiesen und -weiden.
 
 ###### § 3 3. Ökologischer Ausgleich
 
 Als ökologische Ausgleichsflächen gelten Landschaftselemente und Lebensräume mit naturnaher und standortgemässer Vegetation wie beispielsweise Bachläufe, Kleingewässer, Uferbestockungen, Waldränder, Hecken, Feldgehölze, Feldobstbäume, extensiv und wenig intensiv genutzte Wiesen und Weiden sowie andere seltene oder bedrohte Lebensgemeinschaften.
 
-# II. Organisation und Zuständigkeiten
+# II. Schutzmassnahmen und Zuständigkeiten[^4]
 
-###### § 4 1. Kommunale Inventare
+###### § 4[^5] 1. Kommunale Inventare
 
 <sup>1</sup> Die Gemeinden erstellen Inventare der schutzwürdigen Biotope. Diese enthalten eine Umschreibung, Bewertung und Einstufung der Biotope sowie Aussagen über die erforderlichen Schutz- und Unterhaltsmassnahmen.
 
 <sup>2</sup> Die Bewertung und Einstufung erfolgt in Anwendung von Art. 14 Abs. 3 der Verordnung über den Natur- und Heimatschutz.
 
-<sup>3</sup> Die Mitwirkung der betroffenen Grundeigentümer und Bewirtschafter bei der Inventarisation ist zu gewährleisten.
+<sup>3</sup> Die Mitwirkung der betroffenen Grundeigentümerinnen und Grundeigentümer sowie Bewirtschafterinnen und Bewirtschafter bei der Inventarisation ist zu gewährleisten.
 
-###### § 5 2. Schutzmassnahmen – a) Arten
+###### § 5[^6] 2. Schutzmassnahmen – a) Instrumente
 
 Als Schutzmassnahmen fallen in Betracht:
 
@@ -93,15 +93,15 @@ Als Schutzmassnahmen fallen in Betracht:
 
 <sup>2</sup> Als massgebende Ertragseinbusse gelten der Ertragsrückgang sowie durch die Schutzmassnahmen begründete Kürzungen des Milchkontingentes oder von flächenabhängigen Beiträgen.
 
-###### § 11 b) Berechtigter
+###### § 11[^7] b) Berechtigung
 
-<sup>1</sup> Die Abgeltung der Ertragseinbusse wird vom zuständigen Departement berechnet. Sie wird an den Bewirtschafter, in der Regel jährlich oder gemäss verwaltungsrechtlichem Vertrag, längstens aber für eine Dauer von 25 Jahren ausgerichtet.
+<sup>1</sup> Die Abgeltung der Ertragseinbusse wird vom zuständigen Departement berechnet. Sie wird an die Bewirtschafterin oder den Bewirtschafter, in der Regel jährlich oder gemäss verwaltungsrechtlichem Vertrag, längstens aber für eine Dauer von 25 Jahren ausgerichtet. Für nicht landwirtschaftlich genutzte Flächen kann die Abgeltung ausnahmsweise der Grundeigentümerin oder dem Grundeigentümer ausgerichtet werden.
 
 <sup>2</sup> Die Grundsätze über die Entschädigung von Eigentumsbeschränkungen, die einer Enteignung gleichkommen, bleiben vorbehalten.
 
-###### § 12 c) Abschluss von verwaltungsrechtlichen Verträgen
+###### § 12[^8] c) Abschluss von verwaltungsrechtlichen Verträgen
 
-Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement einerseits sowie dem Grundeigentümer und dem Bewirtschafter anderseits.
+Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement einerseits sowie der Grundeigentümerin oder dem Grundeigentümer und der Bewirtschafterin oder dem Bewirtschafter anderseits.
 
 ###### § 13 2. Periodische kantonale Bewirtschaftungsbeiträge – a) Voraussetzung, Berechtigung
 
@@ -111,21 +111,21 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>3</sup> Beitragsberechtigt ist diejenige natürliche oder juristische Person oder Personengesamtheit, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
 
-###### § 14[^3] b) Beitragshöhe und -festsetzung für Streue- und Trockenstandorte
+###### § 14[^9] b) Beiträge für Streue- und Trockenstandorte
 
 <sup>1</sup> Der maximale Bewirtschaftungsbeitrag für Streue- und Trockenstandorte wird vom Regierungsrat festgelegt und ist periodisch der Teuerung anzupassen.
 
-<sup>2</sup> Die Höhe des Bewirtschaftungsbeitrages richtet sich nach der Nutzungsart und der Bewirtschaftungserschwernis. Der Mehraufwand für die Bewirtschaftung von Hang- und Steillagen gilt durch die Ausrichtung von Hangbeiträgen gemäss den Bestimmungen der Direktzahlungsverordnung und der Verordnung über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen als abgegolten.
+<sup>2</sup> Die Höhe des Bewirtschaftungsbeitrages richtet sich nach der Nutzungsart, den besonderen Erschwernissen und der naturschützerischen Leistung.
 
-<sup>3</sup> Das zuständige Departement setzt den Bewirtschaftungsbeitrag fest und eröffnet ihn dem Grundeigentümer und dem beitragsberechtigten Bewirtschafter. Dagegen kann beim zuständigen Departement Einsprache erhoben werden.
+<sup>3</sup> Der Bewirtschaftungsbeitrag bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement einerseits sowie der Grundeigentümerin oder dem Grundeigentümer und der beitragsberechtigten Bewirtschafterin oder dem beitragsberechtigten Bewirtschafter anderseits.
 
-###### § 15 c) Beitragshöhe und -festsetzung für die übrigen Objekte
+###### § 15[^10] c) Beiträge für die übrigen Objekte
 
 <sup>1</sup> Die Bewirtschaftungsbeiträge für die übrigen Objekte des Biotopschutzes und des ökologischen Ausgleichs werden in der Vollzugsverordnung des Regierungsrates festgesetzt.
 
 <sup>2</sup> Im Übrigen gilt § 14 sinngemäss.
 
-###### § 16[^4] d) Fälligkeit, Kürzung
+###### § 16[^11] d) Fälligkeit, Kürzung
 
 <sup>1</sup> Die Beiträge werden den beitragsberechtigten Bewirtschaftern jährlich Ende Dezember ausbezahlt.
 
@@ -137,11 +137,11 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>2</sup> Umfang der Pflegemassnahmen sowie Beitragshöhe bilden Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement und den für die Durchführung der Pflegemassnahmen Verantwortlichen.
 
-###### § 18[^5] 4. Anrechnung anderer Beiträge
+###### § 18[^12] 4. Abgrenzung zu den Landwirtschaftsbeiträgen
 
-Bewirtschaftungsbeiträge und Abgeltungen werden zusätzlich zu den Beiträgen nach der Landwirtschaftsgesetzgebung ausgerichtet.
+Bewirtschaftungsbeiträge und Abgeltungen werden für Leistungen ausgerichtet, welche zusätzlich zu den Mindestanforderungen nach der Landwirtschaftsgesetzgebung erbracht werden.
 
-###### § 19[^6] 5. Kommunale Abgeltungen und Bewirtschaftungsbeiträge
+###### § 19[^13] 5. Kommunale Abgeltungen und Bewirtschaftungsbeiträge
 
 Die Gemeinden richten nach den Grundsätzen der §§ 10-18 dieser Verordnung für kommunal geschützte Biotope und Planungszonen gemäss § 14 des Planungs- und Baugesetzes Abgeltungen und Bewirtschaftungsbeiträge aus. Vorhandene Ansätze und Richtlinien des Kantons sind für die Festsetzung der Höhe verbindlich.
 
@@ -155,7 +155,7 @@ Die Gemeinden richten nach den Grundsätzen der §§ 10-18 dieser Verordnung fü
 
 <sup>3</sup> Die Gemeinde trägt die Kosten des ökologischen Ausgleichs und kann sie Dritten übertragen.
 
-###### § 20a[^7] Programmvereinbarungen
+###### § 20a[^14] Programmvereinbarungen
 
 <sup>1</sup> Für die Massnahmen im Natur- und Landschaftsschutz kann der Regierungsrat Programmvereinbarungen mit dem Bund abschliessen.
 
@@ -202,7 +202,7 @@ Die kantonalen Bewirtschaftungsbeiträge für 1991 werden rückwirkend im Jahre 
 
 Mit dem Inkrafttreten dieser Verordnung wird nachstehender Erlass wie folgt geändert:
 
-Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 29. November 1927:[^8]
+Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 29. November 1927:[^15]
 
 § 3<sup>ter</sup> wird aufgehoben
 
@@ -216,14 +216,21 @@ Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertü
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^16]
 
-[^1]: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212) und vom 28. März 2007 (Umsetzung NFA, GS 21-115i).
+[^1]: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212), vom 28. März 2007 (Umsetzung NFA, GS 21-115i) und vom 18. Februar 2009 (GS 22-59).
 [^2]: Ingress in der Fassung vom 28. März 2007.
-[^3]: Abs. 1 und 2 in der Fassung vom 17. April 2002.
-[^4]: Abs. 1 in der Fassung vom 17. April 2002.
-[^5]: Fassung vom 17. April 2002; bisheriger Abs. 2 aufgehoben.
-[^6]: Abs. 2 am 28. März 2007 aufgehoben.
-[^7]: Neu eingefügt am 28. März 2007.
-[^8]: SRSZ 720.110.
-[^9]: 15. Dezember 1992 (Abl 1992 1527). Inkrafttreten der Änderungen: vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
+[^3]: Fassung vom 18. Februar 2009.
+[^4]: Fassung vom 18. Februar 2009.
+[^5]: Abs. 3 in der Fassung vom 18. Februar 2009.
+[^6]: Überschrift in der Fassung vom 18. Februar 2009.
+[^7]: Überschrift und Abs. 1 in der Fassung vom 18. Februar 2009.
+[^8]: Fassung vom 18. Februar 2009.
+[^9]: Abs. 1 in der Fassung vom 17. April 2002; Überschrift und Abs. 2 und 3 in der Fassung vom 18. Februar 2009.
+[^10]: Überschrift in der Fassung vom 18. Februar 2009.
+[^11]: Abs. 1 in der Fassung vom 17. April 2002.
+[^12]: Fassung vom 18. Februar 2009.
+[^13]: Abs. 2 am 28. März 2007 aufgehoben.
+[^14]: Neu eingefügt am 28. März 2007.
+[^15]: GS 10-372; SRSZ 720.110.
+[^16]: 15. Dezember 1992 (Abl 1992 1527). Inkrafttreten der Änderungen: vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 18. Februar 2009 am 1. Juli 2009 (Abl 2009 1466).
