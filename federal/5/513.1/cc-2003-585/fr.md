@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordonnance de l'Assemblée fédérale du 4 octobre 2002 sur l'organisation de l'armée (Organisation de l'armée, OOrgA)"
 short: "OOrgA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20080101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.1
 
 (Organisation de l’armée, OOrgA)
-du 4 octobre 2002 (Etat le 1er janvier 2008)
+du 4 octobre 2002 (Etat le 1er juillet 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 93 et 149 de la loi du 3 février 1995 sur l’armée (LAAM)1,
@@ -91,8 +91,8 @@ Structure
 
 1 Dans sa structure de base, l’armée est articulée comme suit:
 
-a.5 l’Etat-major du chef de l’Armée, l’Etat-major de planification de l’armée,
-l’Etat-major de conduite de l’armée et les fractions de l’état-major de l’armée;
+a.5 l’Etat-major du chef de l’Armée, l’Etat-major de conduite de l’armée et les
+fractions de l’état-major de l’armée;
 b.
 
 le commandement de l’instruction supérieure des cadres;
@@ -140,8 +140,8 @@ j.
 
 les unités de troupe: les compagnies, les batteries, les escadrilles, les colonnes.
 
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 2971; FF 2006 5899).
+Nouvelle teneur selon le ch. III de l’O du 24 juin 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 3131).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 2971; FF 2006 5899).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007, en vigueur depuis le

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs)"
 short: "OEs"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20080101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.1
 
 (Organizzazione dell’esercito, OEs)
-del 4 ottobre 2002 (Stato 1° gennaio 2008)
+del 4 ottobre 2002 (Stato 1° luglio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 93 e 149 della legge militare del 3 febbraio 19951 (LM);
@@ -93,17 +93,13 @@ Struttura
 
 1 Nella sua struttura di base l’esercito si articola in:
 
-a.5 Stato maggiore del capo dell’esercito, Stato maggiore di pianificazione
-del’esercito, Stato maggiore di condotta dell’esercito e frazioni dello stato
-maggiore dell’esercito;
+a.5 Stato maggiore dell’esercito, Stato maggiore di condotta dell’esercito e
+frazioni dello stato maggiore dell’esercito;
 b.
 
 il comando dell’istruzione superiore dei quadri;
 
-c.6
-
-organizzazioni d’istruzione dell’esercito: formazioni d’addestramento, scuole, corsi di formazione, corsi, centri di competenza;
-
+c.6 organizzazioni d’istruzione dell’esercito: formazioni d’addestramento, scuole, corsi di formazione, corsi, centri di competenza;
 d.7 Stato maggiore delle Forze terrestri;
 e.8 Stato maggiore delle Forze aeree;
 f.
@@ -111,23 +107,11 @@ f.
 base logistica dell’esercito;
 
 fbis.9 base d’aiuto alla condotta;
-
-5
-6
-7
-8
-9
-10
-
-2
-
 g.
 
 quattro stati maggiori delle regioni territoriali;
 
-h.10
-
-brigate:
+h.10 brigate:
 1. due brigate blindate,
 2. due brigate di fanteria,
 3. due brigate di fanteria di montagna,
@@ -135,9 +119,23 @@ brigate:
 5. una brigata di fanteria di montagna della riserva,
 6. una brigata logistica,
 7. una brigata d’aiuto alla condotta.
+hbis.11 la Sicurezza militare;
+i.
 
-Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2971; FF 2006 5899).
+5
+6
+7
+8
+9
+10
+11
+
+2
+
+i corpi di truppa: battaglioni, gruppi, comando dei granatieri, comandi
+d’aerodromo, squadre;
+Nuovo testo giusta il n. III dell’O del 24 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 3131).
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
@@ -147,16 +145,11 @@ Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore da
 Introdotta dal n. II 2 dell’O del 10 dic. 2004 (RU 2004 5257).
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
+Introdotta dal n. III dell’O del 3 dic. 2004 (RU 2004 5047).
 
 513.1
 
 O dell’AF
-
-hbis.11 la Sicurezza militare;
-i.
-
-i corpi di truppa: battaglioni, gruppi, comando dei granatieri, comandi
-d’aerodromo, squadre;
 
 j.
 
@@ -185,11 +178,10 @@ Armi, formazioni di professionisti e servizi ausiliari
 reclute. Per i servizi ausiliari non sono organizzate scuole reclute.
 2 L’esercito comprende:
 
-a.
-
-11
 12
 13
+
+a.
 
 le Armi:
 1. la fanteria,
@@ -206,7 +198,13 @@ le Armi:
 12. le truppe della sicurezza militare,
 13. le truppe di difesa ABC;
 
-Introdotta dal n. III dell’O del 3 dic. 2004 (RU 2004 5047).
+b.
+
+le formazioni di professionisti:
+1. parti delle formazioni delle Forze aeree,
+2. parti delle formazioni della sicurezza militare,
+3. il distaccamento d’esplorazione dell’esercito,
+
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
@@ -218,15 +216,10 @@ Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore da
 
 Organizzazione dell’esercito
 
-b.
-
-le formazioni di professionisti:
-1. parti delle formazioni delle Forze aeree,
-2. parti delle formazioni della sicurezza militare,
-3. il distaccamento d’esplorazione dell’esercito,
-4. parti delle compagnie di pronto intervento per l’aiuto in caso di catastrofe;
-
+4.
 c.
+
+parti delle compagnie di pronto intervento per l’aiuto in caso di catastrofe;
 
 i servizi ausiliari:
 1. il servizio di stato maggiore generale,
@@ -274,7 +267,14 @@ Costituzione dei corpi di truppa e delle formazioni
 1 Il Dipartimento presta attenzione affinché i corpi di truppa e le formazioni siano
 
 costituiti, se possibile, di militari provenienti dalla medesima regione.
+2 Esso provvede affinché per le persone soggette all’obbligo di leva vi siano ade-
 
+guate possibilità di scelta tra le Armi e i servizi ausiliari.
+3 Esso provvede affinché le funzioni superiori di comando siano occupate da un
+
+numero adeguato di ufficiali di milizia e da rappresentanti di tutte le lingue nazionali. La maggioranza dei comandanti dei corpi di truppa e delle unità di truppa come
+pure degli ufficiali di stato maggiore deve di regola essere composta di ufficiali di
+milizia. Gli stati maggiori di tutti i livelli, ad eccezione del livello esercito, sono stati
 14
 
 4
@@ -286,14 +286,6 @@ Abrogato dal n. I dell’O dell’AF del del 22 giu. 2007, con effetto dal 1° g
 
 O dell’AF
 
-2 Esso provvede affinché per le persone soggette all’obbligo di leva vi siano ade-
-
-guate possibilità di scelta tra le Armi e i servizi ausiliari.
-3 Esso provvede affinché le funzioni superiori di comando siano occupate da un
-
-numero adeguato di ufficiali di milizia e da rappresentanti di tutte le lingue nazionali. La maggioranza dei comandanti dei corpi di truppa e delle unità di truppa come
-pure degli ufficiali di stato maggiore deve di regola essere composta di ufficiali di
-milizia. Gli stati maggiori di tutti i livelli, ad eccezione del livello esercito, sono stati
 maggiori di milizia, fatti salvi singoli titolari di funzioni con particolari obblighi di
 presenza o di conoscenze specifiche.
 Art. 11
@@ -343,13 +335,16 @@ Art. 14
 Diritto previgente: abrogazione
 
 Il decreto federale del 3 febbraio 199517 sull’organizzazione dell’esercito è abrogato.
+
 15
 16
+17
 
 Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
 Introdotto dal n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2971; FF 2006 5899).
+[RU 1995 5341]
 
 5
 
@@ -363,10 +358,8 @@ Entrata in vigore
 Il Consiglio federale determina l’entrata in vigore.
 Data dell’entrata in vigore: 1° gennaio 200418
 
-17
 18
 
 6
 
-[RU 1995 5341]
 DCF del 22 ott. 2003 (RU 2003 4031).
