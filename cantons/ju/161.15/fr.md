@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.15"
 title: "Ordonnance concernant le registre des électeurs"
 lang: "fr"
-version: "1999-05-01"
-source: "https://www.lexfind.ch/tolv/45910/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/45911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8578"
 format: "pdf"
 ---
@@ -19,6 +19,7 @@ Le Gouvernement de la République et Canton du Jura,
 vu les articles premier, alinéa 2, et 4 de la loi du 26 octobre 1978 sur les droits
 politiques1),
 arrête :
+
 Etablissement du
 registre des
 électeurs
@@ -41,9 +42,13 @@ nouveau, avec indication de la date et des motifs.
 Forme du
 registre
 
-Art. 2 Le registre est paginé en série continue. Il peut être tenu sous forme
+Art. 2 1 Le registre est paginé en série continue. Il peut être tenu sous forme
 de cartothèque.
+2
 
+Pour le vote des Suisses de l'étranger, un registre est tenu par chaque
+commune. Celui-ci est informatisé et harmonisé dans tout le Canton. La
+Chancellerie d'Etat y a accès.3)
 Fourniture du
 matériel
 
@@ -55,18 +60,18 @@ registre
 
 Art. 4 1 Le registre des électeurs est tenu, sous la responsabilité du conseil
 communal, par le fonctionnaire que désigne le règlement communal.
-2
-
-Inscription
-
-Le registre des électeurs est public.
-
-Art. 5 Dès qu’ils ont obtenu la qualité d’électeur, les citoyens sont portés
-d’office sur le registre.
 
 1
 
 161.15
+2
+
+Le registre des électeurs est public.
+
+Inscription
+
+Art. 5 Dès qu’ils ont obtenu la qualité d’électeur, les citoyens sont portés
+d’office sur le registre.
 
 Inscriptions et
 radiations au
@@ -88,6 +93,7 @@ maladie mentale ou de faiblesse d’esprit, départ de la commune, etc.).
 
 Le préposé à la tenue du registre procède à l’inscription dès que les
 indications nécessaires lui ont été fournies officiellement.
+
 Date des
 inscriptions
 
@@ -113,9 +119,14 @@ peut demander au préposé de compléter le registre.
 
 La décision du préposé peut être attaquée dans les dix jours auprès du
 conseil communal. Celui-ci statue sans retard.
+
 3
 
 Pour le surplus sont applicables les dispositions de la présente ordonnance.
+
+2
+
+161.15
 
 Cas douteux
 
@@ -129,10 +140,6 @@ Oppositions
 Art. 11 Tout électeur qui estime qu’une personne est enregistrée à tort peut
 demander au conseil communal de corriger le registre. La personne dont
 l’enregistrement est contesté est, si possible, mise en mesure de se défendre.
-
-2
-
-161.15
 
 Révision du
 registre
@@ -179,6 +186,9 @@ Droit de recours
 
 Art. 16 Les voies de recours sont réglées par les législations fédérale et
 cantonale en la matière.
+3
+
+161.15
 
 Registre des
 électeurs en
@@ -201,9 +211,6 @@ qu’ils remplissent les conditions exigées par la disposition susmentionnée.
 
 3
 
-161.15
-3
-
 Pour le surplus, les prescriptions de la présente ordonnance sont
 applicables par analogie au registre des électeurs en matière bourgeoisiale.
 Abrogation du
@@ -224,14 +231,18 @@ Le président : François Mertenat
 Le chancelier : Joseph Boinay
 
 Ordonnance approuvée par le Conseil fédéral le 4 avril 1986.
-Modification du 9 février 1999 approuvée par la Chancellerie fédérale le 12 mars 1999.
+Modification du 9 février 1999 approuvée par la Chancellerie fédérale le 12 mars
+1999.
+Modification du 22 juin 2009 approuvée par la Chancellerie fédérale le 14 juillet 2009.
 
 1)
 2)
 
+3)
+
 RSJU 161.1
 Introduit par l’article 40 de l’ordonnance d’exécution de la loi sur les droits politiques du 9
-er
-février 1999, en vigueur depuis le 1 mai 1999
+février 1999, en vigueur depuis le 1er mai 1999
+Introduit par le ch. I de l’ordonnance du 22 juin 2009, en vigueur depuis le 1er juillet 2009
 
 4
