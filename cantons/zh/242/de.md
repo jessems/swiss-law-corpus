@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125140/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/125146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Diesen Kreisen können auch andere Gemeinden zugewiesen werden.
 § 3. 1 Das Obergericht bezeichnet für jedes Notariat ein benach- Stellvertretung
 bartes Notariat als stellvertretendes Amt.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 1
 
@@ -128,7 +128,7 @@ a. Im Beurkunmerkbare Rechte an Grundstücken;
 dungswesen
 c. zu Beglaubigungen.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 3
 
@@ -209,19 +209,28 @@ III. Haftung
 IV. Gebühren
 § 24. 1 Die Notariate erheben für ihre Amtshandlungen Gebühren. Grundsatz
 2 Die Gebühren fallen in die Staatskasse.
-§ 25. 1 Bei Eigentumsänderungen und Errichtung oder Erhöhung Handänderunvon Grundpfandrechten werden für die Beurkundung eine Gebühr gen und Pfandvon 1‰ und für den Grundbucheintrag eine Gebühr von 21/2‰ des rechte
-Verkehrswerts oder der Pfandsumme erhoben.
-2 Der Kantonsrat setzt Mindestansätze fest.
-3 Für Errichtung und Erhöhung von Grundpfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zu Lasten des
-gleichen Pfandes setzt der Kantonsrat ermässigte Gebühren fest.
-4 Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
-§ 26. 1 Für die öffentliche Beurkundung der Gründung einer Han- Gesellschaftsdelsgesellschaft oder der Erhöhung ihres Kapitals sowie der Abtretung recht
-von Anteilsrechten an einer solchen Gesellschaft wird eine Gebühr
-von 1‰ des Kapitals, des Erhöhungs- oder des abgetretenen Anteilsbetrages erhoben. Ist bei Abtretungen die Gegenleistung höher, wird
-die Gebühr darauf berechnet.
+§ 25.16 1 Die Gebühr für die öffentliche Beurkundung beträgt
+Handänderungen und Pfanda. bei Eigentumsänderungen 1‰ des Verkehrswertes,
+rechte
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der
+Pfandsumme.
+2 Die Gebühr für den Grundbucheintrag beträgt
+a. bei Eigentumsänderungen 1½‰ des Verkehrswertes,
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1½‰
+der Pfandsumme.
+3 Der Kantonsrat setzt Mindestansätze fest.
+4 Für die Errichtung und Erhöhung von Grundpfandrechten wird,
+soweit gleichzeitig solche Rechte zulasten desselben Pfandes gelöscht
+werden, nur eine Kanzleigebühr erhoben. Im übersteigenden Betrag
+wird die Promillegebühr gemäss Abs. 1 und 2 erhoben.
+5 Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+§ 26. 1 Die Gebühr für die öffentliche Beurkundung der Gründung Gründung
+einer Handelsgesellschaft oder der Erhöhung ihres Kapitals durch und Kapitalim
+Beschluss der General- oder Gesellschafterversammlung beträgt 1‰ erhöhung
+Gesellschaftsdes Gründungs- oder Erhöhungsbetrages.16
+recht
 2 Der Kantonsrat setzt Mindest- und Höchstansätze fest.
-
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 5
 
@@ -323,7 +332,7 @@ vom 14. Dezember 1873;
 b. das Gesetz betreffend die Organisation der Notariatskanzleien
 vom 28. Juli 1907.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 7
 
@@ -365,6 +374,8 @@ LS 175.2.
 1999 (OS 55, 62).
 15 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
+16 Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft
+seit 1. Juli 2009.
 2
 
 8
