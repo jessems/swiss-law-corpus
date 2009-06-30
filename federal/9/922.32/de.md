@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20080101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von internationaler und nationaler Bedeutung
 922.32
 
 (WZVV)
-vom 21. Januar 1991 (Stand am 1. Januar 2008)
+vom 21. Januar 1991 (Stand am 1. Juli 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -37,7 +37,8 @@ Art. 1
 Zweck
 
 Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung dienen
-dem Schutz und der Erhaltung der Zugvögel und der ganzjährig in der Schweiz lebenden Wasservögel.
+dem Schutz und der Erhaltung der Zugvögel und der ganzjährig in der Schweiz
+lebenden Wasservögel.
 Art. 2
 
 Bezeichnung
@@ -57,10 +58,6 @@ b.
 
 das Schutzziel;
 
-c.
-
-besondere Massnahmen für den Artenschutz und deren zeitliche Geltung;
-
 AS 1991 298
 1
 SR 922.0
@@ -72,17 +69,20 @@ SR 0.451.45
 1
 
 922.32
-d.
 
 Jagd
 
+c.4 besondere Bestimmungen und deren zeitliche Geltung (Art. 5 und 6);
+d.
+
 allenfalls einen Perimeter ausserhalb des Schutzgebietes, in welchem Wildschäden vergütet werden.
 
-3 Das Inventar ist Bestandteil dieser Verordnung, wird aber als Sonderdruck (An-
+3 Das Inventar ist Bestandteil dieser Verordnung, wird aber ausschliesslich in elekt-
 
-hang 2) ausserhalb der Amtlichen Sammlung des Bundesrechtes (AS) veröffentlicht
-(Art. 4 des BG vom 21. März 19864 über die Gesetzessammlungen und das Bundesblatt).
-Art. 35
+ronischer Form auf der Internetseite des Bundesamtes für Umwelt (Bundesamt)5
+ausserhalb der Amtlichen Sammlung des Bundesrechtes (AS) veröffentlicht (Art. 5
+des Publikationsgesetzes vom 18. Juni 20046).7
+Art. 38
 
 Geringfügige Änderungen
 
@@ -94,7 +94,9 @@ a.
 
 b.
 
-Verkleinerung des Perimeters um höchstens zehn Prozent der Fläche des Objektes, wenn der Perimeter mit einem mindestens gleich grossen neuen Gebietsteil erweitert wird.
+Verkleinerung des Perimeters um höchstens zehn Prozent der Fläche des
+Objektes, wenn der Perimeter mit einem mindestens gleich grossen neuen
+Gebietsteil erweitert wird.
 
 Art. 4
 
@@ -115,6 +117,9 @@ gen:
 
 4
 5
+6
+7
+8
 
 2
 
@@ -127,6 +132,18 @@ b.
 Tiere dürfen nicht gestört, vertrieben oder aus dem Gebiet herausgelockt
 werden.
 
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+www.bafu.admin.ch/jagd_wildtiere/00483/00789/index.html?lang=de
+SR 170.512
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+Fassung gemäss Ziff. II der V vom 18. Febr. 2004 (AS 2004 1265).
+
+Wasser- und Zugvogelreservate
+
+922.32
+
 c.
 
 Hunde sind an der Leine zu führen; vorbehalten sind besondere Bestimmungen nach Artikel 2 Absatz 2.
@@ -135,33 +152,31 @@ d.
 
 Das Tragen und Aufbewahren von Waffen und Fallen ist verboten. Die Kantone können für Personen, die innerhalb des Gebiets wohnen, Ausnahmen
 gestatten. Auf Wegen und Strassen dürfen Jagdberechtigte während der Jagd
-
-[AS 1987 600. AS 2004 4929 Art. 20]. Siehe heute das Publikationsgesetz vom
-18. Juni 2004 (SR 170.512).
-Fassung gemäss Ziff. II der V vom 18. Febr. 2004 (AS 2004 1265).
-
-Wasser- und Zugvogelreservate
-
-922.32
-
 und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiessund Inspektionspflicht) das Gebiet mit ungeladenen Waffen durchqueren.
-e.
 
-Militärische Übungen mit scharfer oder Übungsmunition sind verboten. Vorbehalten ist die vertraglich geregelte Benützung besonderer Schiessplätze
-und militärischer Anlagen.
-
-f.
-
-Die Kantone können besondere Massnahmen zur Förderung und zum Schutz
-der Fischbestände (fischereiliche Hegemassnahmen) bewilligen, sofern dadurch die Zielsetzung der Wasser- und Zugvogelreservate nicht beeinträchtigt wird.
-
+e.9 Militärische Übungen mit scharfer oder Übungsmunition sowie das Starten
+und das Landen mit militärischen Luftfahrzeugen zu Ausbildungs- und
+Übungszwecken sind verboten. Vorbehalten sind die vertraglich geregelte
+Benützung besonderer Schiessplätze und militärischer Anlagen sowie von
+der Luftwaffe im Einvernehmen mit dem Bundesamt festgelegte abweichende Regelungen für militärische Luftfahrzeuge.
+f.10 Das Starten und das Landen mit zivilen Luftfahrzeugen aller Art sowie der
+Betrieb von Modellluftfahrzeugen sind verboten; vorbehalten sind der
+Betrieb von bestehenden Flugplätzen und besondere Bestimmungen nach
+Artikel 2 Absatz 2.
+g.11 Das Fahren mit Drachensegelbrettern oder ähnlichen Geräten und der Betrieb
+von Modellbooten sind verboten; vorbehalten sind besondere Bestimmungen
+nach Artikel 2 Absatz 2.
+h.12 Die Kantone können besondere Massnahmen zur Förderung und zum Schutz
+der Fischbestände (fischereiliche Hegemassnahmen) bewilligen, sofern
+dadurch die Zielsetzung der Wasser- und Zugvogelreservate nicht beeinträchtigt wird.
 2 Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen Ver-
 
 anstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt werden kann. Die Veranstalter bedürfen einer kantonalen Bewilligung.
 3 Weitergehende
 
-oder anders lautende Artenschutzmassnahmen gemäss Artikel 2
-Absatz 2 bleiben vorbehalten.
+oder anders lautende Artenschutzbestimmungen nach Artikel 2
+Absatz 2 bleiben vorbehalten.13
+
 Art. 6
 
 Schutz der Lebensräume
@@ -170,15 +185,41 @@ Schutz der Lebensräume
 
 zielen der Wasser- und Zugvogelreservate Rechnung getragen wird. Liegen im
 Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
+9
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+Eingefügt durch Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+Eingefügt durch Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+
+3
+
+922.32
+
+Jagd
+
 1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das Bundesamt
-für Umwelt6 (Bundesamt) zuständig, so wirkt dieses nach den Artikeln 62a und 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19977 mit.8
+zuständig, so wirkt dieses nach den Artikeln 62a und 62b des Regierungs- und
+Verwaltungsorganisationsgesetzes vom 21. März 199714 mit.15
 2 Die Wasser- und Zugvogelreservate sind bei der Richt- und Nutzungsplanung zu
 
 berücksichtigen.
-3 Weitergehende oder anders lautende Biotopschutzmassnahmen nach Artikel 2 Ab-
+3 Weitergehende
 
-satz 2 dieser Verordnung und nach den Artikeln 18 ff. NHG bleiben vorbehalten.
+oder anders lautende Biotopschutzbestimmungen nach Artikel 2
+Absatz 2 dieser Verordnung und nach den Artikeln 18 ff. des Bundesgesetzes vom
+1. Juli 196616 über den Natur- und Heimatschutz bleiben vorbehalten.17
+
 Art. 7
 
 Markierung und Information
@@ -192,22 +233,6 @@ Markierung und Information
 gen Lebensräumen innerhalb der Gebiete sind Hinweistafeln mit Angaben zum
 Schutzgebiet, zum Schutzziel und zu den wichtigsten Schutzmassnahmen anzubringen.
 
-6
-7
-8
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-SR 172.010
-Fassung gemäss Ziff. II 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-3
-
-922.32
-
-Jagd
-
 3. Abschnitt: Wildschaden
 Art. 8
 
@@ -215,7 +240,8 @@ Verhütung von Wildschaden
 
 1 Die Reservatsaufseher der Wasser- und Zugvogelreservate können auf Anordnung
 
-der kantonalen Fachstelle jederzeit Massnahmen gegen einzelne jagdbare Tiere ergreifen, welche erheblichen Schaden anrichten.
+der kantonalen Fachstelle jederzeit Massnahmen gegen einzelne jagdbare Tiere
+ergreifen, welche erheblichen Schaden anrichten.
 2 Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
 
 schäden.
@@ -223,16 +249,40 @@ Art. 9
 
 Besondere Massnahmen
 
-1 Die Kantone können für die Regulierung von jagdbaren Säugetierarten in Wasser-
+1 Die Kantone können für die Regulierung von jagdbaren Tierarten in Wasser- und
 
-und Zugvogelreservaten besondere Massnahmen vorsehen, sofern dies zur Verhütung von untragbaren Schäden notwendig ist und die Schutzziele dadurch nicht beeinträchtigt werden. Diese Massnahmen bedürfen einer vorgängigen Bewilligung
-durch das Bundesamt.
+Zugvogelreservaten besondere Massnahmen vorsehen, sofern dies zur Verhütung
+von untragbaren Schäden notwendig ist und die Schutzziele dadurch nicht beeinträchtigt werden. Diese Massnahmen bedürfen einer vorgängigen Bewilligung durch
+das Bundesamt.18
+14
+15
+
+16
+17
+18
+
+4
+
+SR 172.010
+Eingefügt durch Ziff. II 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703). Fassung gemäss
+Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
+SR 451
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+
+Wasser- und Zugvogelreservate
+
+922.32
+
 2 Die kantonale Fachstelle sorgt dafür, dass solche Massnahmen mit der Fachstelle
 
 für Naturschutz und dem Forstdienst koordiniert werden.
-3 Sie können bei der Durchführung dieser Massnahmen neben den Reservatsaufse-
+3 Sie
 
-hern auch Wildhüter, Jagdaufseher und Jagdberechtigte beiziehen.
+können bei der Durchführung dieser Massnahmen neben den Reservatsaufsehern auch Wildhüter, Jagdaufseher und Jagdberechtigte beiziehen.
 Art. 10
 
 Hegeabschüsse
@@ -259,14 +309,7 @@ Stellungnahme vorzulegen.
 5 Liegen Wasser- und Zugvogelreservate in der Nähe der Landesgrenzen, sind auch
 
 die Grenzwächter mit den Aufgaben der Jagdpolizei zu betrauen.
-
-4
-
-Wasser- und Zugvogelreservate
-
 Art. 12
-
-922.32
 
 Aufgaben
 
@@ -306,6 +349,12 @@ h.
 Kontaktpflege, Information und Zusammenarbeit mit Vertretern der Gemeinden, der Land- und Forstwirtschaft, des Natur- und Landschaftsschutzes und
 der Jagd;
 
+5
+
+922.32
+
+Jagd
+
 i.
 
 Vertretung der Interessen des Artenschutzes bei kommunalen und regionalen
@@ -337,13 +386,7 @@ Ausbildung
 
 vate Weiterbildungskurse durch.
 
-5
-
-922.32
-
-Jagd
-
-5. Abschnitt:9 Abgeltungen
+5. Abschnitt:19 Abgeltungen
 Art. 14
 
 Aufsicht
@@ -372,6 +415,10 @@ Vermeidung von erheblicher Störung.
 
 2 Der Grundbeitrag beträgt pro Jahr:
 
+19
+
+6
+
 a.
 
 für alle Reservate von internationaler Bedeutung: 28 000 Franken;
@@ -380,7 +427,14 @@ b.
 
 für alle Reservate von nationaler Bedeutung: 14 000 Franken.
 
+Fassung gemäss Ziff. I 23 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+Wasser- und Zugvogelreservate
+
 Art. 15
+
+922.32
 
 Wildschäden
 
@@ -412,18 +466,7 @@ Abgeltungen gewährt.
 Art. 16
 Aufgehoben
 
-9
-
-6
-
-Fassung gemäss Ziff. I 23 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-Wasser- und Zugvogelreservate
-
 Art. 16a
-
-922.32
 
 Zuständigkeit und Verfahren
 
@@ -436,13 +479,13 @@ die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 3 Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte
 
 Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
-Artikel 10–11 der Verordnung vom 16. Januar 199110 über den Natur- und Heimatschutz sinngemäss.
+Artikel 10–11 der Verordnung vom 16. Januar 199120 über den Natur- und Heimatschutz sinngemäss.
 
 6. Abschnitt: Inkrafttreten
 Art. 17
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-10
+20
 
 SR 451.1
 
@@ -452,7 +495,7 @@ SR 451.1
 
 Jagd
 
-Anhang 111
+Anhang 121
 (Art. 2 Abs. 1)
 
 Reservate von internationaler Bedeutung
@@ -464,6 +507,8 @@ Kanton(e)
 
 Aufnahme
 
+Revision(en)
+
 1
 2
 3
@@ -474,12 +519,12 @@ Stein am Rhein
 Klingnauerstausee
 Fanel–Chablais de Cudrefin, Pointe
 de Marin
-Chevroux bis Portalban
-Yvonand bis Cheyres
-Grandson bis Champ-Pittet
+Chevroux jusqu’à Portalban
+Yvonand jusqu’à Cheyres
+Grandson jusqu’à Champ-Pittet
 Les Grangettes
-Rhône bis Verbois
-Versoix bis Genf
+Rade et Rhône genevois
+Versoix jusqu’à Genève
 
 TG
 SH, TG
@@ -498,30 +543,29 @@ GE
 1991
 1991
 
+2001/2009
+2009
+2001/2009
+
+1991
+1991
+1991
+1991
+1991
+2001
+
+2001
+2001
+2001
+2001/2009
+2001/2009
+
 5
 6
 7
 8
 9
 11
-
-Revision
-
-2001
-2001
-
-1991
-1991
-1991
-1991
-1991
-2001
-
-2001
-2001
-2001
-2001
-2001
 
 Reservate von nationaler Bedeutung
 Nr.
@@ -532,7 +576,7 @@ Kanton(e)
 
 Aufnahme
 
-Revision
+Revision(en)
 
 101
 102
@@ -555,9 +599,10 @@ Stausee Niederried
 Hagneckdelta und St. Petersinsel
 Häftli bei Büren
 Aare bei Solothurn und Naturschutzreservat Aare Flumenthal
-Plaine de l’Orbe: Chavornay bis
+Plaine de l’Orbe: Chavornay jusqu’à
 Bochuz
 Salavaux
+Mies/Versoix
 
 VS
 BE, SO
@@ -577,6 +622,8 @@ SZ
 AG
 
 2001
+
+2009
 
 BE
 BE
@@ -599,7 +646,9 @@ VD
 2001
 
 VD
+VD, GE
 
+2001
 2001
 
 106
@@ -611,12 +660,15 @@ VD
 113
 114
 115
-11
+116
+21
 
 8
 
-Fassung gemäss Ziff. I 1 der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1908).
+2009
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
 
 922.32
 
@@ -630,27 +682,57 @@ Kanton(e)
 
 Aufnahme
 
-116
+Revision(en)
+
 117
 118
 119
+120
+121
+122
+123
+124
+125
+126
+127
 
-Mies/Versoix
 Pointe de Promenthoux
-Port Noir bis Hermance
+Port Noir jusqu’à Hermance
 Bolle di Magadino
+Pfäffikersee
+Greifensee
+Neeracher Ried
+Wauwilermoos
+Lac de Pérolles
+Lac de la Gruyère à Broc
+Chablais (Lac de Morat)
+Kaltbrunner Riet
 
-VD, GE
 VD
 GE
 TI
+ZH
+ZH
+ZH
+LU
+FR
+FR
+FR
+SG
 
 2001
 2001
 2001
-2001
+2009
+2009
+2009
+2009
+2009
+2009
+2009
+2009
 
-Revision
+2009
 
 9
 
@@ -658,16 +740,11 @@ Revision
 
 Jagd
 
-Anhang 2
-(Art. 2 Abs. 2 und 3)
+Anhang 222
 
-Bundesinventar der Wasser- und Zugvogelreservate
-von internationaler und nationaler Bedeutung12
-
-12
+22
 
 10
 
-Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Dies gilt auch für seine Änderungen (siehe AS 1991 305, 1992 1311, 2001 1908).
-Der Text kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Umwelt und bei den
-Kantonen eingesehen werden.
+Aufgehoben durch Ziff. II Abs. 2 der V vom 13. Mai 2009, mit Wirkung seit 1. Juli 2009
+(AS 2009 2525).
