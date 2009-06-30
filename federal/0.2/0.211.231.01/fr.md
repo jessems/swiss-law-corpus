@@ -4,8 +4,8 @@ sr: "0.211.231.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/181_191_191"
 title: "Convention du 5 octobre 1961 concernant la compétence des autorités et la loi applicable en matière de protection des mineurs"
 lang: "fr"
-version: "2005-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20050920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20050920-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Texte original
 
 Convention
 concernant la compétence des autorités et la loi applicable
-en matière de protection des mineurs1
+en matière de protection des mineurs1 2
 Conclue à La Haye le 5 octobre 1961
-Approuvée par l’Assemblée fédérale le 27 septembre 19662
+Approuvée par l’Assemblée fédérale le 27 septembre 19663
 Instrument de ratification déposé par la Suisse le 9 décembre 1966
 Entrée en vigueur pour la Suisse le 4 février 1969
 
-(Etat le 18 octobre 2005)
+(Etat le 1er juillet 2009)
 
 Les Etats signataires de la présente Convention,
 Désirant établir des dispositions communes concernant la compétence des autorités
@@ -30,9 +30,9 @@ Ont résolu de conclure une Convention à cet effet et sont convenus des disposi
 suivantes:
 Art. 1
 Les autorités, tant judiciaires qu’administratives, de l’Etat de la résidence habituelle
-d’un mineur sont, sous réserve des dispositions des articles 3, 4 et 5, alinéa 3, de la
-présente Convention, compétentes pour prendre des mesures tendant à la protection
-de sa personne ou de ses biens.
+d’un mineur sont, sous réserve des dispositions des art. 3, 4 et 5, al. 3, de la présente
+Convention, compétentes pour prendre des mesures tendant à la protection de sa
+personne ou de ses biens.
 Art. 2
 Les autorités compétentes aux termes de l’article premier prennent les mesures prévues par leur loi interne.
 Cette loi détermine les conditions d’institution, modification et cessation desdites
@@ -48,6 +48,9 @@ Dans les matières auxquelles elle s’applique, la conv. du 25 oct. 1980 sur le
 civils de l’enlèvement international d’enfants prévaut sur la présente convention, entre les
 Etats Parties aux deux conventions (art. 34 de ladite convention RS 0.211.230.02).
 2
+Ne s'applique qu'aux Etats qui ne sont pas parties à la conv. du 19 oct. 1996
+(RS 0.211.231.011 art. 51).
+3
 RO 1969 190
 
 1
@@ -99,11 +102,11 @@ de protection des mineurs
 0.211.231.01
 
 Art. 8
-Nonobstant les dispositions des articles 3, 4 et 5, alinéa 3, de la présente Convention,
-les autorités de l’Etat de la résidence habituelle d’un mineur peuvent prendre des
-mesures de protection pour autant que le mineur est menacé d’un danger sérieux
-dans sa personne ou ses biens.
-Les autorités des autres Etats contractants ne sont pas tenues de reconnaître ces mesures.
+Nonobstant les dispositions des art. 3, 4 et 5, alinéa 3, de la présente Convention, les
+autorités de l’Etat de la résidence habituelle d’un mineur peuvent prendre des mesures de protection pour autant que le mineur est menacé d’un danger sérieux dans sa
+personne ou ses biens.
+Les autorités des autres Etats contractants ne sont pas tenues de reconnaître ces
+mesures.
 Art. 9
 Dans tous les cas d’urgence, les autorités de chaque Etat contractant sur le territoire
 duquel se trouvent le mineur ou des biens lui appartenant, prennent les mesures de
@@ -119,8 +122,8 @@ décisions sont encore en vigueur.
 Art. 11
 Toutes les autorités qui ont pris des mesures en vertu des dispositions de la présente
 Convention en informent sans délai les autorités de l’Etat dont le mineur est ressortissant et, le cas échéant, celles de l’Etat de sa résidence habituelle.
-Chaque Etat contractant désignera les autorités qui peuvent donner et recevoir directement les informations visées à l’alinéa précédent. Il notifiera cette désignation
-au Ministère des Affaires Etrangères des Pays-Bas.
+Chaque Etat contractant désignera les autorités qui peuvent donner et recevoir directement les informations visées à l’alinéa précédent. Il notifiera cette désignation au
+Ministère des Affaires Etrangères des Pays-Bas.
 Art. 12
 Aux fins de la présente Convention on entend par «mineur» toute personne qui a
 cette qualité tant selon la loi interne de l’Etat dont elle est ressortissante que selon la
@@ -136,21 +139,28 @@ Art. 13
 La présente Convention s’applique à tous les mineurs qui ont leur résidence habituelle dans un des Etats contractants.
 Toutefois les compétences attribuées par la présente Convention aux autorités de
 l’Etat dont le mineur est ressortissant sont réservées aux Etats contractants.
-Chaque Etat contractant peut se réserver de limiter l’application de la présente Convention aux mineurs qui sont ressortissants d’un des Etats contractants.
+Chaque Etat contractant peut se réserver de limiter l’application de la présente
+Convention aux mineurs qui sont ressortissants d’un des Etats contractants.
 Art. 14
 Aux fins de la présente Convention, si la loi interne de l’Etat dont le mineur est ressortissant consiste en un système non unifié, on entend par «loi interne de l’Etat dont
 le mineur est ressortissant» et par «autorités de l’Etat dont le mineur est ressortissant» la loi et les autorités déterminées par les règles en vigueur dans ce système et,
-à défaut de telles règles, par le lien le plus effectif qu’a le mineur avec l’une des législations composant ce système.
+à défaut de telles règles, par le lien le plus effectif qu’a le mineur avec l’une des
+législations composant ce système.
 Art. 15
-Chaque Etat contractant peut réserver la compétence de ses autorités appelées à statuer sur une demande en annulation, dissolution ou relâchement du lien conjugal entre les parents d’un mineur, pour prendre des mesures de protection de sa personne
+Chaque Etat contractant peut réserver la compétence de ses autorités appelées à statuer sur une demande en annulation, dissolution ou relâchement du lien conjugal
+entre les parents d’un mineur, pour prendre des mesures de protection de sa personne
 ou de ses biens.
-Les autorités des autres Etats contractants ne sont pas tenues de reconnaître ces mesures.
+Les autorités des autres Etats contractants ne sont pas tenues de reconnaître ces
+mesures.
 Art. 16
 Les dispositions de la présente Convention ne peuvent être écartées dans les Etats
-contractants que si leur application est manifestement incompatible avec l’ordre public.
+contractants que si leur application est manifestement incompatible avec l’ordre
+public.
 Art. 17
-La présente Convention ne s’applique qu’aux mesures prises après son entrée en vigueur.
-Les rapports d’autorité résultant de plein droit de la loi interne de l’Etat dont le mineur est ressortissant sont reconnus dès l’entrée en vigueur de la Convention.
+La présente Convention ne s’applique qu’aux mesures prises après son entrée en
+vigueur.
+Les rapports d’autorité résultant de plein droit de la loi interne de l’Etat dont le
+mineur est ressortissant sont reconnus dès l’entrée en vigueur de la Convention.
 
 4
 
@@ -161,7 +171,7 @@ de protection des mineurs
 
 Art. 18
 Dans les rapports entre les Etats contractants la présente Convention remplace la
-Convention pour régler la tutelle des mineurs signée à La Haye le 12 juin 19023).
+Convention pour régler la tutelle des mineurs signée à La Haye le 12 juin 19024).
 Elle ne porte pas atteinte aux dispositions d’autres conventions liant au moment de
 son entrée en vigueur des Etats contractants.
 Art. 19
@@ -170,24 +180,26 @@ Elle sera ratifiée et les instruments de ratification seront déposés auprès 
 des Affaires Etrangères des Pays-Bas.
 Art. 20
 La présente Convention entrera en vigueur le soixantième jour après le dépôt du
-troisième instrument de ratification prévu par l’article 19, alinéa 2.
+troisième instrument de ratification prévu par l’art. 19, al. 2.
 La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
 Art. 21
 Tout Etat non représenté à la Neuvième session de la Conférence de La Haye de
 droit international privé pourra adhérer à la présente Convention après son entrée en
-vigueur en vertu de l’article 20, alinéa premier. L’instrument d’adhésion sera déposé
+vigueur en vertu de l’art. 20, alinéa premier. L’instrument d’adhésion sera déposé
 auprès du Ministère des Affaires Etrangères des Pays-Bas.
-L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui auront déclaré accepter cette adhésion. L’acceptation sera notifiée au
-Ministère des Affaires Etrangères des Pays-Bas.
+L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats
+contractants qui auront déclaré accepter cette adhésion. L’acceptation sera notifiée
+au Ministère des Affaires Etrangères des Pays-Bas.
 La Convention entrera en vigueur, entre l’Etat adhérant et l’Etat ayant déclaré accepter cette adhésion, le soixantième jour après la notification mentionnée à l’alinéa
 précédent.
 Art. 22
-Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration
-aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
+Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra
+déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il
+représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
 Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires
 Etrangères des Pays-Bas.
 
-3
+4
 
 [RS 11 748; RO 1976 1846. RO 1977 766]
 
@@ -197,49 +209,53 @@ Etrangères des Pays-Bas.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Lorsque la déclaration d’extension sera faite par un Etat ayant signé et ratifié la Convention, celle-ci entrera en vigueur pour les territoires visés conformément aux dispositions de l’article 20. Lorsque la déclaration d’extension sera faite par un Etat
+Lorsque la déclaration d’extension sera faite par un Etat ayant signé et ratifié la
+Convention, celle-ci entrera en vigueur pour les territoires visés conformément aux
+dispositions de l’art. 20. Lorsque la déclaration d’extension sera faite par un Etat
 ayant adhéré à la Convention, celle-ci entrera en vigueur pour les territoires visés
-conformément aux dispositions de l’article 21.
+conformément aux dispositions de l’art. 21.
 Art. 23
 Tout Etat pourra, au plus tard au moment de la ratification ou de l’adhésion, faire les
-réserves prévues aux articles 13, alinéa 3, et 15, alinéa premier, de la présente Convention. Aucune autre réserve ne sera admise.
-Chaque Etat contractant pourra également, en notifiant une extension de la Convention conformément à l’article 22, faire ces réserves avec effet limité aux territoires
-ou à certains des territoires visés par l’extension.
+réserves prévues aux art. 13, al. 3, et 15, alinéa premier, de la présente Convention.
+Aucune autre réserve ne sera admise.
+Chaque Etat contractant pourra également, en notifiant une extension de la Convention conformément à l’art. 22, faire ces réserves avec effet limité aux territoires ou à
+certains des territoires visés par l’extension.
 Chaque Etat contractant pourra, à tout moment, retirer une réserve qu’il aura faite.
 Ce retrait sera notifié au Ministère des Affaires Etrangères des Pays-Bas.
 L’effet de la réserve cessera le soixantième jour après la notification mentionnée à
 l’alinéa précédent.
 Art. 24
 La présente Convention aura une durée de cinq ans à partir de la date de son entrée
-en vigueur conformément à l’article 20, alinéa premier, même pour les Etats qui
-l’auront ratifiée ou y auront adhéré postérieurement.
+en vigueur conformément à l’art. 20, al. 1, même pour les Etats qui l’auront ratifiée
+ou y auront adhéré postérieurement.
 La Convention sera renouvelée tacitement de cinq en cinq ans, sauf dénonciation.
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas.
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans,
+notifiée au Ministère des Affaires Etrangères des Pays-Bas.
 Elle pourra se limiter à certains des territoires auxquels s’applique la Convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
 Art. 25
 Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
-l’article 19, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
-l’article 21:
+l’art. 19, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
+l’art. 21:
 
 6
 
 a.
 
-Les notifications visées à l’article 11, alinéa 2;
+Les notifications visées à l’art. 11, al. 2;
 
 b.
 
-Les signatures et ratifications visées à l’article 19;
+Les signatures et ratifications visées à l’art. 19;
 
 c.
 
 La date à laquelle la présente Convention entrera en vigueur conformé ment
-aux dispositions de l’article 20, alinéa premier;
+aux dispositions de l’art. 20, al. 1;
 
 d.
 
-Les adhésions et acceptations visées à l’article 21 et la date à laquelle elles
+Les adhésions et acceptations visées à l’art. 21 et la date à laquelle elles
 auront effet;
 
 Compétence des autorités et loi applicable en matière
@@ -249,15 +265,15 @@ de protection des mineurs
 
 e.
 
-Les extensions visées à l’article 22 et la date à laquelle elles auront effet;
+Les extensions visées à l’art. 22 et la date à laquelle elles auront effet;
 
 f.
 
-Les réserves et retraits de réserves visés à l’article 23;
+Les réserves et retraits de réserves visés à l’art. 23;
 
 g.
 
-Les dénonciations visées à l’article 24, alinéa 3.
+Les dénonciations visées à l’art. 24, al. 3.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
 Fait à La Haye, le 5 octobre 1961, en un seul exemplaire, qui sera déposé dans les
@@ -271,7 +287,7 @@ remise, par la voie diplomatique, à chacun des Etats représentés à la Neuvi�
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d'application le 20 septembre 2005
+Champ d’application le 20 septembre 2005
 Etats parties
 
 Ratification
@@ -338,31 +354,21 @@ Turquie*
 1966
 1983 A
 
-20 décembre 1999
+20 décembre
 21 juillet
-1987
-10 novembre 1972
+10 novembre
 23 avril
-1995
 25 mars
-2001
-22 décembre 2001
+22 décembre
 4 février
-1969
-18 septembre 1971
-18 septembre 1971
+18 septembre
+18 septembre
 1er janvier
-1986
 25 juillet
-1993
 4 février
-1969
 1er avril
-1969
 4 février
-1969
 24 octobre
-1983
 
 *
 
@@ -373,6 +379,22 @@ b
 8
 
 Entrée en vigueur
+
+1999
+1987
+1972
+1995
+2001
+2001
+1969
+1971
+1971
+1986
+1993
+1969
+1969
+1969
+1983
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en

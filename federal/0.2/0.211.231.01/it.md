@@ -4,8 +4,8 @@ sr: "0.211.231.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/181_191_191"
 title: "Convenzione del 5 ottobre 1961 concernente la competenza delle autorità e la legge applicabile in materia di protezione di minorenni"
 lang: "it"
-version: "2005-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20050920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20050920-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/181_191_191/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-181_191_191-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Traduzione1
 
 Convenzione
 concernente la competenza delle autorità e la legge
-applicabile in materia di protezione dei minorenni2
+applicabile in materia di protezione dei minorenni2 3
 Conchiusa all’Aia il 5 ottobre 1961
-Approvata dall’Assemblea federale il 27 settembre 19663
+Approvata dall’Assemblea federale il 27 settembre 19664
 Istrumento di ratificazione depositato dalla Svizzera il 9 dicembre 1966
 Entrata in vigore per la Svizzera il 4 febbraio 1969
 
-(Stato 18 ottobre 2005)
+(Stato 1° luglio 2009)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di stabilire delle disposizioni comuni circa la competenza delle
@@ -49,8 +49,11 @@ Raccolta.
 2
 Nel suo campo d’applicazione per materia la Conv. del 25 ott. 1980 sugli aspetti civili del
 rapimento internazionale di minori prevale sulla presente convenzione fra gli Stati Parti
-alle due convenzioni (art. 34 della detta convenzione RS 0.211.230.02).
+alle due convenzioni (RS 0.211.230.02 art. 34).
 3
+La presente Conv. s'applica solo a quegli Stati non parti della Conv. del 19 ott. 1996
+(RS 0.211.231.011 art. 51).
+4
 RU 1969 190
 
 1
@@ -61,11 +64,13 @@ Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Art. 4
 Le autorità dello Stato di cui il minorenne è cittadino, ove lo giudichino necessario
-al suo interesse, possono, dopo averne avvisato le autorità dello Stato della sua dimora abituale, prendere, secondo la loro legge interna, delle misure intese a proteggerne la persona o i beni.
+al suo interesse, possono, dopo averne avvisato le autorità dello Stato della sua
+dimora abituale, prendere, secondo la loro legge interna, delle misure intese a proteggerne la persona o i beni.
 Questa legge determina le condizioni d’istituzione, modificazione e cessazione di
 tali misure. Essa ne regola parimente gli effetti quanto ai rapporti tra il minorenne e
 le persone o istituzioni che ne hanno la cura, e rispetto ai terzi.
-L’applicazione delle misure prese è assicurata dalle autorità dello Stato di cui il minorenne è cittadino.
+L’applicazione delle misure prese è assicurata dalle autorità dello Stato di cui il
+minorenne è cittadino.
 Le misure prese in virtù dei capoversi che precedono sono sostituite a quelle che
 fossero state prese dalle autorità dello Stato in cui il minorenne ha la dimora abituale.
 Art. 5
@@ -90,7 +95,7 @@ l’esecuzione è domandata oppure dalle convenzioni internazionali.
 
 2
 
-Competenza delle autorità e legge applicabile
+Competenza delle autorità e L applicabile
 in materia di protezione dei minorenni
 
 0.211.231.01
@@ -131,13 +136,12 @@ Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Art. 14
 Ai fini della presente Convenzione, se la legge interna dello Stato di cui il minorenne è cittadino consiste in un sistema non unificato, per «legge interna dello Stato di
-cui il minorenne è cittadino» e per «autorità dello Stato di cui il minorenne è cittadino» s’intendono la legge e le autorità determinate dalle regole vigenti in tale sistema
-e, in difetto di queste, dal vincolo più effettivo che il minorenne ha con una delle
-legislazioni componenti il sistema.
+cui il minorenne è cittadino» e per «autorità dello Stato di cui il minorenne è cittadino» s’intendono la legge e le autorità determinate dalle regole vigenti in tale
+sistema e, in difetto di queste, dal vincolo più effettivo che il minorenne ha con una
+delle legislazioni componenti il sistema.
 Art. 15
-Ogni Stato contraente può riservare la competenza delle sue autorità chiamate a decidere d’una domanda di nullità, scioglimento o allentamento del vincolo coniugale
-tra i genitori d’un minorenne, per prendere delle misure di protezione della persona o
-dei beni dello stesso.
+Ogni Stato contraente può riservare la competenza delle sue autorità chiamate a
+decidere d’una domanda di nullità, scioglimento o allentamento del vincolo coniugale tra i genitori d’un minorenne, per prendere delle misure di protezione della persona o dei beni dello stesso.
 Le autorità degli altri Stati contraenti non sono tenute a riconoscere queste misure.
 Art. 16
 Le disposizioni della presente Convenzione possono essere escluse negli Stati contraenti, solo qualora la loro applicazione sia palesemente incompatibile con l’ordine
@@ -148,7 +152,7 @@ vigore.
 I rapporti d’autorità derivanti di pieno diritto dalla legge interna dello Stato di cui il
 minorenne è cittadino sono riconosciuti a contare dall’entrata in vigore della Convenzione.
 Art. 18
-Nei rapporti tra gli Stati contraenti, la presente Convenzione è sostituita alla Convenzione per regolare la tutela dei minorenni, firmata all’Aia il 12 giugno 19024.
+Nei rapporti tra gli Stati contraenti, la presente Convenzione è sostituita alla Convenzione per regolare la tutela dei minorenni, firmata all’Aia il 12 giugno 19025.
 Essa non tocca le disposizioni d’altre convenzioni vincolanti gli Stati contraenti al
 momento della sua entrata in vigore.
 Art. 19
@@ -156,19 +160,20 @@ La presente Convenzione è aperta alla firma degli Stati rappresentati alla Nona
 Essa sarà ratificata e gli strumenti di ratificazione saranno depositati al Ministero
 degli Affari Esteri dei Paesi Bassi.
 
-4
+5
 
 4
 
 [CS 11 762; RU 1976 1846. RU 1977 766]
 
-Competenza delle autorità e legge applicabile
+Competenza delle autorità e L applicabile
 in materia di protezione dei minorenni
 
 0.211.231.01
 
 Art. 20
-La presente Convenzione entrerà in vigore il sessantesimo giorno da quello del deposito del terzo strumento di ratificazione previsto nell’articolo 19, capoverso 2.
+La presente Convenzione entrerà in vigore il sessantesimo giorno da quello del
+deposito del terzo strumento di ratificazione previsto nell’articolo 19, capoverso 2.
 La Convenzione entrerà in vigore per ogni Stato firmatario che la ratifichi successivamente, il sessantesimo giorno dopo il deposito del suo strumento di ratificazione.
 Art. 21
 Ogni Stato non rappresentato nella Nona sessione della Conferenza dell’Aia di diritto internazionale privato potrà aderire alla presente Convenzione dopo che sia entrata in vigore in virtù dell’articolo 20, capoverso 1. Lo strumento d’adesione sarà
@@ -228,7 +233,8 @@ alle disposizioni dell’articolo 20, capoverso 1;
 
 d.
 
-le adesioni e accettazioni, di cui all’articolo 21, e il giorno a contare dal quale avranno effetto;
+le adesioni e accettazioni, di cui all’articolo 21, e il giorno a contare dal
+quale avranno effetto;
 
 e.
 
@@ -252,10 +258,10 @@ Conferenza dell’Aia di diritto internazionale privato.
 
 0.211.231.01
 
-Competenza delle autorità e legge applicabile
+Competenza delle autorità e L applicabile
 in materia di protezione dei minorenni
 
-Campo d'applicazione il 20 settembre 2005
+Campo d’applicazione il 20 settembre 2005
 Stati partecipanti
 
 Ratifica
