@@ -3,137 +3,191 @@ jurisdiction: "SZ"
 number: "312.711"
 title: "Verordnung über den Weinbau"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82099/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/82103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16659"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Weinbau[^1]
+# Verordnung über den Weinbau (WBV)[^1]
 
-(Vom 19. September 2001)
+(Vom 23. Februar 2010)
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Ausführung von Artikel 60 bis 69 und 178 Abs. 2 des Bundesgesetzes über die Landwirtschaft[^2] und der Verordnung des Bundesrats über den Rebbau und die Einfuhr von Wein (Weinverordnung),[^3]
+in Ausführung der Art. 60 ff. des Bundesgesetzes über die Landwirtschaft (LwG) vom 29. April 1998[^2] sowie der Verordnung über den Rebbau und die Einfuhr von Wein (Weinverordnung) vom 14. November 2007,[^3]
 
 beschliesst:
 
 # I. Zuständigkeiten
 
-###### § 1[^4] Amt für Landwirtschaft
+###### § 1 Amt für Landwirtschaft
 
-<sup>1</sup> Das Amt für Landwirtschaft vollzieht die Bestimmungen über die Weinwirtschaft im Kanton.
+<sup>1</sup> Das Amt für Landwirtschaft vollzieht die Bestimmungen über den Weinbau.
 
 <sup>2</sup> Es ist insbesondere zuständig:
 
-- a) über die Bewilligung von Neuanpflanzungen zu entscheiden;
-- b) meldepflichtige Sachverhalte entgegen zu nehmen;
-- c) ein Rebbauverzeichnis und ein Verzeichnis der Ursprungs- und Herkunftsbezeichnungen zu führen;
-- d) von Betrieben für den Rebbau dienliche Daten zu erheben;
-- e) die Weinlesekontrolle zu organisieren und überwachen;
+- a) Neuanpflanzungen zu bewilligen;
+- b) Meldungen über Neuanpflanzungen oder die Erneuerung von bestehenden Rebflächen entgegenzunehmen;
+- c) einen Rebbaukataster und ein Verzeichnis der Weinbezeichnungen zu führen;
+- d) die für den Rebbau dienlichen Daten von den Betrieben zu erheben;
+- e) die Weinlesekontrolle zu organisieren und zu überwachen;
 - f) die Mengenbegrenzung zu regeln;
 - g) die Traubenernte zu klassieren;
 - h) die Beseitigung von widerrechtlich angepflanzten Reben anzuordnen;
+- i) die Anforderungen an die Weine mit kontrollierter Ursprungsbezeichnung festzulegen;
+- j) Weisungen zur Durchführung der kontrollierten Ursprungsbezeichnung zu erlassen;
+- k) die weinspezifischen Begriffe (Art. 19 Weinverordnung, Anhang 1) zu definieren.
 
-###### § 2[^5] Volkswirtschaftsdepartement
+###### § 2 Volkswirtschaftsdepartement
 
-Das Volkswirtschaftsdepartement übt die Aufsicht über den Weinbau aus.
+Das Volkswirtschaftsdepartement übt die Aufsicht über die Weinwirtschaft aus.
 
 # II. Rebpflanzungen
 
 ###### § 3 Bewilligungspflicht
 
-<sup>1</sup> Die der gewerblichen Weinerzeugung dienenden Neuanpflanzungen sind bewilligungspflichtig.
+<sup>1</sup> Neuanpflanzungen, die der Weinerzeugung dienen, sind bewilligungspflichtig (Art. 60 Abs. 1 LwG).
 
-<sup>2</sup> Ausgenommen von der Bewilligungspflicht sind Neuanpflanzungen für die Weinerzeugung auf einer Fläche von höchstens 400 m<sup>2</sup> für die Selbstversorgung.
+<sup>2</sup> Ausgenommen sind Neuanpflanzungen auf einer Fläche von höchstens 400 m², deren Produkte ausschliesslich dem Eigengebrauch dienen, sofern die Bewirtschafterin bzw. der Bewirtschafter innerhalb des Rebbaukatasters keine anderen Reben besitzt oder bewirtschaftet (Art. 2 Abs. 4 Weinverordnung).
 
-###### § 4[^6] Meldepflicht
+###### § 4 Meldepflicht
 
-<sup>1</sup> Alle nicht bewilligungspflichtigen Neuanpflanzungen sind dem Amt für Landwirtschaft zu melden.
+Dem Amt für Landwirtschaft zu melden sind:
 
-<sup>2</sup> Die Erneuerung von bestehenden Rebflächen muss dem Amt für Landwirtschaft gemeldet werden.
+- a) die Neuanpflanzungen gemäss § 3 Abs. 2;
+- b) die Erneuerung von bestehenden Rebflächen im Rebbaukataster.
 
 ###### § 5 Weinbaueignung
 
-<sup>1</sup> Die Eignung des Standorts für den Weinbau ist insbesondere nach den folgenden Kriterien zu beurteilen:
+<sup>1</sup> Die Eignung eines Standorts für den Weinbau (Art. 2 Abs. 2 Weinverordnung) ist insbesondere nach den folgenden Kriterien zu beurteilen:
 
 - a) Höhe: höchstens 500 m über Meer;
-- b) durchschnittliche Hangneigung: mindestens 15 Prozent;
-- c) Exposition: Südwest bis Südost;
-- d) Lokalklima: Gute Sonneneinstrahlung, Schutz vor Bise, geringes Frostrisiko;
+- b) durchschnittliche Hangneigung: mindestens 15%;
+- c) Exposition: Südost über Süden nach Südwest;
+- d) Lokalklima: Gute Sonneneinstrahlung, Schutz vor Bise, geringes Frostrisiko.
 
 <sup>2</sup> Bei besonderen kleinklimatischen Verhältnissen kann von den vorstehenden Kriterien abgewichen werden.
 
-###### § 6[^7] Verfahren
+###### § 6 Verfahren
 
-<sup>1</sup> Das Bewilligungsgesuch ist unter Beilage eines Grundbuchplanes spätestens bis am 30. September des Vorjahres dem Amt für Landwirtschaft einzureichen.
+<sup>1</sup> Das Bewilligungsgesuch ist dem Amt für Landwirtschaft, unter Beilage eines Grundbuchplanes, bis 30. September des dem Pflanzjahr vorangehenden Jahres einzureichen.
 
-<sup>2</sup> Das Amt für Landwirtschaft entscheidet über das Bewilligungsgesuch nach Anhörung des Amts für Raumplanung.
+<sup>2</sup> Dieses entscheidet über das Bewilligungsgesuch nach Anhörung des Amtes für Natur, Jagd und Fischerei (Art. 2 Abs. 5 Weinverordnung).
 
-# III. Kennzeichnung
+# III. Weine mit kontrollierter Ursprungsbezeichnung
 
-###### § 7 Produktionsgebiet
+###### § 7 Kontrollierte Ursprungsbezeichnung
 
-Die folgenden Gemeinden bilden ein Produktionsgebiet im Sinne von Artikel 10 Weinverordnung:
+<sup>1</sup> Die Bezeichnungen „Kontrollierte Ursprungsbezeichnung“ (KUB) und „Appellation d’ Origine Controlée“ (AOC) dürfen nur für die Kennzeichnung von Weinen verwendet werden, welche die Voraussetzungen der §§ 8 - 14 erfüllen.
 
-- a) Freienbach und Wollerau
-- a) Altendorf, Wangen, Tuggen und Schübelbach
-- b) Küssnacht
+<sup>2</sup> Die kontrollierten Ursprungsbezeichnungen sind im Anhang 1 dieser Verordnung aufgeführt.
 
-###### § 8 Mischverhältnis
+<sup>3</sup> AOC-Weine mit dem Zusatz „Spätlese“ müssen Wein aus Trauben, die frühestens sieben Tage nach dem für die Bezeichnung und die Rebsorte üblichen Erntedatum gelesen worden sind, enthalten. Der natürliche Zuckergehalt muss mindestens 3°Oe über dem kantonalen Jahresdurchschnitt liegen.
 
-<sup>1</sup> Der unter dem Namen einer Gemeinde in Verkehr gebrachte Wein muss aus mindestens 60 Prozent Trauben aus dieser Gemeinde hergestellt sein. Der Anteil aus der Gemeinde und dem betreffenden Produktionsgebiet muss zusammen mindestens 90 % betragen.
+###### § 8 Produktionsgebiet
 
-<sup>2</sup> Nach einer Lage benannte Weine dürfen nicht verschnitten werden. Vorbehalten bleibt der nach dem Lebensmittelrecht zulässige deklarationsfreie Verschnitt von 10 %.
+Das Produktionsgebiet umfasst den Kanton Schwyz gemäss Anhang 1.
 
-###### § 9 Ursprungs- und Herkunftsbezeichnungen
+###### § 9 Mischverhältnis
 
-Die Ursprungs- und Herkunftsbezeichnungen werden im Anhang zu dieser Verordnung genannt.
+<sup>1</sup> Der nach dem Namen des Kantons bezeichnete und in Verkehr gebrachte AOC-Wein muss aus Trauben des Kantons Schwyz hergestellt sein.
+
+<sup>2</sup> Wird die Lage als Zusatzbezeichnung aufgeführt, müssen die Trauben aus der betreffenden Lage stammen.
+
+<sup>3</sup> Wird der Name der Gemeinde als zusätzliche Bezeichnung aufgeführt, muss mindestens 60% des Weines aus Trauben der entsprechenden Gemeinde stammen.
+
+<sup>4</sup> Vorbehalten bleibt der deklarationsfreie Verschnitt nach Lebensmittelrecht.
+
+###### § 10 Rebsortenliste
+
+Für die Herstellung von Weinen mit kontrollierter Ursprungsbezeichnung dürfen nur die im Anhang 2 aufgeführten Rebsorten angebaut werden.
+
+###### § 11 Methoden des Anbaus und der Weinbereitung
+
+<sup>1</sup> Die Rebberge müssen nach der guten fachlichen Praxis bewirtschaftet werden. Sie umfasst die Anbauformen Draht- und Stickelbau in der Falllinie oder auf Kleinterrassen.
+
+<sup>2</sup> Die Weinbereitung muss nach den Methoden der guten önologischen Praxis sowie gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke[^4] erfolgen.
+
+###### § 12 Mindestzuckergehalte
+
+Es gelten die Mindestzuckergehalte gemäss Art. 21 Abs. 5 der Weinverordnung.
+
+###### § 13 Höchsterträge pro Flächeneinheit
+
+Es gelten die Höchsterträge pro Flächeneinheit gemäss Art. 21 Abs. 6 der Weinverordnung.
+
+###### § 14 Analyse und sensorische Prüfung, Resultate, Ausschluss
+
+<sup>1</sup> Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden beim Inverkehrbringen stichprobenweise einer Analyse und sensorischen Prüfung unterzogen. Analyse und Prüfung erfolgen am verkaufsfertigen Wein und gelten für das betreffende Los.
+
+<sup>2</sup> Die Analyse umfasst mindestens den Alkoholgehalt und die gesamte schweflige Säure.
+
+<sup>3</sup> Die sensorische Prüfung umfasst Aussehen, Geruch, Geschmack und Gesamteindruck.
+
+<sup>4</sup> Das Amt für Landwirtschaft erlässt Weisungen zur Durchführung der Analyse und sensorischen Prüfung.
+
+<sup>5</sup> Die Produzentinnen und Produzenten sind verpflichtet, die Proben gemäss Weisungen unentgeltlich zur Verfügung zu stellen und tragen die Kosten der Analyse und sensorischen Prüfung.
+
+<sup>6</sup> Das Untersuchungslabor oder das Amt für Landwirtschaft orientiert die Produzentinnen und Produzenten über die Resultate der Analyse und sensorischen Prüfung.
+
+<sup>7</sup> Genügt ein Los Wein den Anforderungen nicht, wird es von der Verwendung der kontrollierten Ursprungsbezeichnung ausgeschlossen.
 
 # IV. Schlussbestimmungen
 
-###### § 10 Verfahren und Gebühren
+###### § 15 Verfahren und Gebühren
 
-<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^8]
+<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^5]
 
-<sup>2</sup> Die Gebühren werden nach der Gebührenordnung für die Verwaltung und die Rechtspflege[^9] erhoben.
+<sup>2</sup> Die Gebühren werden nach der Gebührenordnung für die Verwaltung und der Rechtspflege[^6] erhoben.
 
-###### § 11 Inkrafttreten
+###### § 16 Aufhebung bisherigen Rechts
+
+Die Verordnung über den Weinbau vom 19. September 2001[^7] wird aufgehoben.
+
+###### § 17 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 2002 in Kraft.[^10]
+<sup>2</sup> Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft.[^8]
 
-# Anhang
+# Anhang 1
 
-Ursprungsbezeichnungen
+# Kontrollierte Ursprungsbezeichnungen
 
-| Region/ Produktionsgebiet | Gemeinden Ort/Gut/Hof/traditioneller Name |
-|---|---|
+| Kontrollierte Ursprungsbezeichnung | Betroffenes Produktionsgebiet | Zusatzbezeichnungen |
+|---|---|---|
+| AOC Schwyz | Gesamter Kanton Schwyz | Roter Schwyzer Weisser Schwyzer Altendorf\* - Schloss \* Weine der Gemeinde Altendorf dürfen den Namen St. Johann tragen. Wangen SZ - Eggenbüel - Sonnenrain (Rüteli, Nuolen) Schübelbach - Buttikon Tuggen - Bürg Freienbach\*\* - Leutschen Klostergut - Insel Ufnau / Insel Ufenau - Joch - Tal Wollerau\*\* - Studenbühl \*\* Die Weine der Gemeinden Freienbach und Wollerau dürfen die Namen Leutschen oder Leutschner tragen. Küssnacht - Immensee „Sunnehof“ Chiemer Gold, Chiemer Rubin Steinen |
 
-# Region Zürichsee
+# Anhang 2
 
-| - | Produktionsgebiet 1: | Altendorf | St. Johann Eggenbühl Wangen Sonnenrain (Rüteli, Nuolen) Buttikon Schübelbach Bürg Tuggen Wygärtli |
+# Zugelassene Rebsorten für AOC-Weine\*
+
+| Rotweine | Blauburgunder | Weissweine | Chardonnay |
 |---|---|---|---|
+|  | Blaufränkisch |  | Chasselas |
+|  | Cabernet Dorsa |  | Elbling |
+|  | Cabernet Jura |  | Freisamer |
+|  | Cabernet Sauvignon |  | Johanniter |
+|  | Cabertin |  | Muscat Oliver |
+|  | DeChaunac |  | Muscat Ottonel |
+|  | Diolinoir |  | Pinot gris |
+|  | Dornfelder |  | Räuschling |
+|  | Dunkelfelder |  | Rheinriesling |
+|  | Galotta |  | Riesling-Silvaner |
+|  | Gamaret |  | Sauvignon blanc |
+|  | Garanoir |  | Scheurebe |
+|  | Pinotin |  | Seyval blanc |
+|  | Regent |  | Solaris |
+|  | Zweigelt |  |  |
 
-| - | Produktionsgebiet 2: | Freienbach\* Leutschen Klostergut Insel Ufnau / Insel Ufenau Joch Tal Wollerau\* Studenbühl |
-|---|---|---|
+\* Die Verwendung von international gängigen Synonyma ist möglich.
 
-\* Die Weine der Gemeinden Freienbach und Wollerau dürfen die Namen Leutschen oder Leutschner tragen.
-
-# Region Vierwaldstättersee
-
-| - Produktionsgebiet 3: | Küssnacht | Immensee „Sunnehof“ |
-|---|---|---|
-
-[^1]: GS 20-161 mit Änderung vom 17. Juni 2008 (GS 22-22m).
+[^1]: GS 22-96.
 [^2]: SR 910.1.
 [^3]: SR 916.140.
-[^4]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-[^5]: Fassung vom 17. Juni 2008.
-[^6]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-[^7]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-[^8]: SRSZ 234.110.
-[^9]: SRSZ 173.111.
-[^10]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^4]: SR 817.022.110.
+[^5]: SRSZ 234.110.
+[^6]: SRSZ 173.111.
+[^7]: SRSZ 312.711; GS 20-161.
+[^8]: Abl 2010 517.
