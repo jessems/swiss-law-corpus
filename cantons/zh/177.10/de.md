@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/124398/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/124400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ gesehen ist.
 Staatsschreiber, das Kassationsgericht, das Obergericht, das Sozialversicherungsgericht, das Verwaltungsgericht, die Ombudsperson, die
 Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 1
 
@@ -123,7 +123,7 @@ sich diese nicht aus der Verfassung oder besondern gesetzlichen
 Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein
 Vertrag zulässig ist, und regelt das Verfahren der Anstellung.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 3
 
@@ -204,8 +204,8 @@ d. ab dem 10. Dienstjahr sechs Monate.
 ab dem 3. Dienstjahr sechs Monate. Der Regierungsrat bezeichnet die
 entsprechenden Funktionen.
 3 Vorbehalten bleibt im Einzelfall die Abkürzung oder Verlängerung der Kündigungsfrist im gegenseitigen Einvernehmen.
-4 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats
-beendet werden. Der Regierungsrat bezeichnet die Arbeitsverhältnisse, für welche abweichende Endtermine gelten.
+4 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats beendet werden. Der Regierungsrat bezeichnet die Arbeitsverhältnisse, für
+welche abweichende Endtermine gelten.
 § 18. 1 Die Kündigung wird durch die Anstellungsbehörde schrift- Kündigungslich mitgeteilt. Innerhalb von 30 Tagen kann die oder der Angestellte schutz
 eine Begründung verlangen, andernfalls wird das Recht auf Anfech- 1. Verfahren
 Voraustung verwirkt. In der Kündigung ist auf den Begründungsanspruch und und
@@ -218,7 +218,7 @@ den Bestimmungen des Obligationenrechts6 sein und setzt einen sachlich zureichen
 3 Erweist sich die Kündigung als missbräuchlich oder sachlich nicht
 gerechtfertigt, und wird der oder die Angestellte nicht wiedereingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des
 Obligationenrechts6 über die missbräuchliche Kündigung. Die Ausrichtung einer Abfindung nach § 26 bleibt vorbehalten.
-§ 19.10 1 Bevor die Anstellungsbehörde eine Kündigung auf Grund 2. Kündigung im
+§ 19.10 1 Bevor die Anstellungsbehörde eine Kündigung aufgrund 2. Kündigung im
 mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht, Zusammenhang
 der Leistung
 räumt sie der oder dem Angestellten eine angemessene Bewährungs- mit
@@ -226,7 +226,7 @@ oder mit dem
 frist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann Verhalten
 ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren
 Zweck nicht erfüllen kann.
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 5
 
@@ -248,10 +248,10 @@ des Arbeitsverhältnisses gemäss § 26 Abs. 6.10
 2 Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 
 4. Kündigungsschutz bei Diskriminierung
-auf Grund des
+aufgrund des
 Geschlechts
 
-§ 21.10 Der Kündigungsschutz bei Diskriminierung auf Grund des
+§ 21.10 Der Kündigungsschutz bei Diskriminierung aufgrund des
 Geschlechts richtet sich nach dem Gleichstellungsgesetz5.
 
 Fristlose Auflösung aus wichtigen Gründen
@@ -328,7 +328,7 @@ neuen Stelle wird das Anstellungsverhältnis aufgelöst und eine reduzierte Abfi
 7 Wer eine Abfindung zugesprochen erhalten hat, informiert die
 verfügende Stelle über das Einkommen während der Abfindungsdauer. Die verfügende Stelle fordert Abfindungen, die sich als ungerechtfertigt erweisen, zurück.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 7
 
@@ -404,9 +404,9 @@ Entscheidungen
 G. Datenschutz
 § 34. 1 Der Staat bearbeitet nur Personendaten seiner Angestell- Bearbeiten von
 ten, die für das Arbeitsverhältnis notwendig und geeignet sind. Zu Personendaten
-Angestelleinem andern Zweck dürfen Personendaten ohne Zustimmung der be- der
+Angestelleinem andern Zweck dürfen Personendaten ohne Zustimmung der der
 ten
-troffenen Person nicht bearbeitet werden.
+betroffenen Person nicht bearbeitet werden.
 2 Die Personendaten müssen richtig und, soweit es der Zweck des
 Bearbeitens verlangt, vollständig sein. Sie sind nach Möglichkeit bei
 der betroffenen Person zu beschaffen.
@@ -424,7 +424,7 @@ c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im
 2 Nach dem Austritt von Angestellten aus dem Staatsdienst ist die
 Bekanntgabe ihrer Personendaten nur nach Abs. 1 lit. a und b zulässig.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 9
 
@@ -487,8 +487,8 @@ Personalgesetz
 
 § 41. 1 Der Regierungsrat regelt den Anspruch auf Teuerungs- Teuerungszulagen und
 zulagen. Diese werden in den Grundlohn eingebaut und versichert.
-Kinderzulagen
-2 Die Angestellten haben Anspruch auf Kinderzulagen. Der Regierungsrat regelt das Nähere.
+Familienzulagen
+2 Die Angestellten haben Anspruch auf Familienzulagen. Der Regierungsrat regelt das Nähere.13
 § 42. Der Regierungsrat regelt
 Dienstliche
 Auslagen,
@@ -521,7 +521,7 @@ Leistungen und ihr Verhalten Auskunft gibt.
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 11
 
@@ -608,7 +608,7 @@ IV. Schlussbestimmungen
 Genehmigung des Kantonsrates.
 2 Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 13
 
@@ -679,8 +679,10 @@ das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft
 seit 1. Mai 2007 (OS 62, 152).
 12 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+13 Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008,
+1046). In Kraft seit 1. Juli 2009.
 5
 
-1. 10. 08 - 62
+1. 7. 09 - 65
 
 15
