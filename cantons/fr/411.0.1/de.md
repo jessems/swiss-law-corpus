@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25460/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/25461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
@@ -457,11 +457,9 @@ Recht auf Unterricht
 1 Jedes schulpflichtige Kind hat das Recht auf einen Unterricht, der seinem
 
 Alter und seinen Fähigkeiten entspricht.
-
 2 Während des Vorschuljahres hat jedes Kind das Recht, den Kindergarten
 
 zu besuchen.
-
 10
 
 Schulgesetz
@@ -706,6 +704,7 @@ b) die Schulräume erwerben, bauen oder mieten und unterhalten;
 c) den Lehrern und den Schülern das nötige Schulmaterial abgeben;
 d) für den Schülertransport sorgen;
 e) eine Schulbibliothek errichten und unterhalten;
+
 15
 
 411.0.1
@@ -752,7 +751,6 @@ Allgemeine Organisation
 1 Umfasst der Schulkreis eine einzige Gemeinde, so ist die Verwaltung der
 
 Schule Sache
-
 16
 
 411.0.1
@@ -770,8 +768,8 @@ Art. 60
 Schulkommission
 a) Zusammensetzung und Arbeitsweise
 1 Die Schulkommission besteht aus fünf bis elf Mitgliedern, die vom
-Gemeinderat für die Amtsperiode der Gemeinde ernannt werden.
-2 Bei ihrer Ernennung zu Beginn der Amtsperiode muss die
+Gemeinderat für die Legislaturperiode der Gemeinde ernannt werden.
+2 Bei ihrer Ernennung zu Beginn der Legislaturperiode muss die
 Schulkommission aus einer Mehrheit von Eltern bestehen.
 3 Der Vertreter der Lehrer nimmt mit beratender Stimme an den Sitzungen
 der Kommission teil. Er wird vom Gemeinderat auf Antrag der Lehrer
@@ -801,11 +799,9 @@ bb) Zusammenarbeit und Schlichtung
 1 Die Schulkommission ist um die Zusammenarbeit zwischen Schule und
 
 Eltern besorgt.
-
 2 Sie schlichtet Streitigkeiten, die zwischen Eltern, Lehrern und Schülern
 
 entstehen.
-
 17
 
 Schulgesetz
@@ -850,6 +846,7 @@ Art. 66
 b) Schulkommission
 1 Die Schulkommission setzt sich aus fünf bis fünfzehn Mitgliedern,
 jedoch mindestens aus einem Vertreter jeder Gemeinde, zusammen.
+
 18
 
 Schulgesetz
@@ -897,7 +894,7 @@ jedoch mindestens aus einem Vertreter jeder Gemeinde, zusammen. Die
 Aufteilung der Mitglieder auf die Gemeinden wird in den Statuten
 festgelegt.
 2 Jeder Gemeinderat wählt die Vertreter seiner Gemeinde in der
-Schulkommission für die Amtsperiode der Gemeinde.
+Schulkommission für die Legislaturperiode der Gemeinde.
 3 Ausserdem sind die Absätze 2 bis 5 des Artikels 60 anwendbar; der
 Vertreter der Lehrer wird jedoch von der Delegiertenversammlung auf
 Antrag der Lehrer bezeichnet.
@@ -923,7 +920,6 @@ Grundsatz
 1 Gemeinden eines Orientierungsschulkreises arbeiten zusammen, indem
 
 sie einen Gemeindeverband bilden.
-
 2 Der Gemeindeverband untersteht der Gesetzgebung über die Gemeinden
 
 und dem vorliegenden Gesetz.
@@ -970,13 +966,13 @@ Schulgesetz
 2
 
 Die Mitglieder werden von der Delegiertenversammlung für die
-Amtsperiode der Gemeinde gewählt.
+Legislaturperiode der Gemeinde gewählt.
 3 Der Schuldirektor und der Vertreter der Lehrer nehmen mit beratender
 Stimme an den Sitzungen des Schulvorstandes teil. Der Vertreter der
 Lehrer wird von der Delegiertenversammlung auf Antrag der Lehrer für
-die Amtsperiode der Gemeinde bezeichnet; er nimmt an den Beratungen
-über die Anstellung, das Dienstverhältnis oder die Tätigkeit bestimmter
-Lehrer nicht teil.
+die Legislaturperiode der Gemeinde bezeichnet; er nimmt an den
+Beratungen über die Anstellung, das Dienstverhältnis oder die Tätigkeit
+bestimmter Lehrer nicht teil.
 4 Der Primarschul- und der Orientierungsschulinspektor können mit
 beratender Stimme an den Sitzungen des Schulvorstandes teilnehmen.
 Art. 76
@@ -1043,7 +1039,6 @@ e) Kreis mit mehreren Schulen
 1 Die Statuten können die Errichtung mehrerer Schulen im gleichen Kreis
 
 vorsehen.
-
 2 In diesem Fall können die Statuten die Einsetzung örtlicher Vorstände
 
 vorsehen, die dem Schulvorstand unterstehen; sie bestimmen deren
@@ -1062,7 +1057,6 @@ a) der Gemeindeversammlung oder des Generalrates;
 b) des Gemeinderates;
 c) einer Schulkommission;
 d) des Schuldirektors.
-
 22
 
 411.0.1
@@ -1102,14 +1096,12 @@ Gemeinde mit mehreren Schulen
 1 Das örtliche Schulreglement kann die Errichtung mehrerer Schulen in der
 
 Gemeinde vorsehen.
-
 2 In diesem Fall bestimmt es unter Vorbehalt der Genehmigung durch den
 
 Staatsrat, ob es einen oder mehrere Schuldirektoren gibt.
 VIERTES KAPITEL
 Kindergarten
 Art. 85
-
 1 Deckt sich der Kreis des Kindergartens mit einem Primarschulkreis, so
 
 sind die örtlichen Organe der Primarschule auch die örtlichen Organe des
@@ -1266,7 +1258,6 @@ Transporte
 1 Die Gemeinden des Schulkreises tragen die Kosten der Transporte, die
 
 im Sinne von Artikel 6 unentgeltlich sind.
-
 2 Wird die Strecke nicht von einem Unternehmen mit Konzession I bedient
 
 und wird der Transport aufgrund einer Konzession II zu einem höheren
@@ -1312,7 +1303,6 @@ Bewilligung
 1 Die Eröffnung einer Privatschule bedarf der Bewilligung der Direktion.
 
 Die betroffene Gemeinde gibt vorher ihren Antrag ab.
-
 27
 
 411.0.1
