@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78132/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/78137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.1
 Gesetz über die Einführung des
 Schweizerischen Zivilgesetzbuches
-Vom 4. April 1954 (Stand 1. Januar 2008)
+Vom 4. April 1954 (Stand 1. Juli 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbu1
@@ -124,9 +124,9 @@ ________________
 
 2
 
-§ 4 Absatz 2 Fassung vom 10. Mai 2000 Anwaltsgesetz
+§ 4 Absatz 2 Fassung vom 10. Mai 2000 Anwaltsgesetz.
 bis
-§ 4 Absatz 2 eingefügt am 10. Mai 2000 Anwaltsgesetz
+§ 4 Absatz 2 eingefügt am 10. Mai 2000 Anwaltsgesetz.
 § 5 Absatz 1 Fassung vom 1. Dezember 1985.
 
 211.1
@@ -394,13 +394,13 @@ ________________
 
 6
 
-neue Departementsbezeichnung ab 1. August 2000
-neue Departementsbezeichnung ab 1. August 2000
-neue Departementsbezeichnung ab 1. August 2000
-neue Departementsbezeichnung ab 1. August 2000
-neue Departementsbezeichnung ab 1. August 2000
+Neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
+Neue Departementsbezeichnung ab 1. August 2000.
 § 21 Absatz 2 Fassung vom 1. Dezember 1985; GS 90, 305.
-neue Departementsbezeichnung ab 1. August 2000
+Neue Departementsbezeichnung ab 1. August 2000.
 
 211.1
 Dritte Abteilung
@@ -568,7 +568,7 @@ ________________
 2
 3
 
-§ 33 mit Marginalie Fassung vom 10. Mai 2000 Anwaltsgesetz
+§ 33 mit Marginalie Fassung vom 10. Mai 2000 Anwaltsgesetz.
 § 34 aufgehoben am 16. März 2004.
 bis
 § 34 eingefügt am 20. Mai 1979; GS 88, 102.
@@ -781,7 +781,7 @@ ________________
 
 12
 
-neue Departementsbezeichnung ab 1. August 2000
+Neue Departementsbezeichnung ab 1. August 2000.
 Fassung vom 20. Mai 1979; GS 88, 102.
 
 211.1
@@ -844,7 +844,7 @@ ________________
 4
 5
 
-§ 47 Fassung vom 6. Dezember 1987; GS 90, 1069;
+§ 47 Fassung vom 6. Dezember 1987; GS 90, 1069.
 Klagen auf Anfechtung eines Vereinsbeschlusses werden im ordentlichen Verfahren behandelt; Klagen auf Auflösung eines Vereins nach § 224 1. litera b
 ZPO dagegen im Untersuchungsverfahren.
 § 49 Fassung vom 4. Mai 1997.
@@ -1245,7 +1245,7 @@ ________________
 § 69 Fassung vom 28. Juni 2006.
 §§ 70 und 71 aufgehoben am 6. Dezember 1987.
 Siebenter und achter Titel mit den §§ 72-93 Fassung vom 4. Dezember 1977;
-GS 87, 370;
+GS 87, 370.
 §§ 73 und 75 Fassung vom 29. Januar 1995; GS 93, 462.
 
 19
@@ -3050,7 +3050,7 @@ ________________
 50
 
 § 219 Fassung vom 1. Dezember 1985; GS 90, 305.
-§ 220 Fassung vom 20. Mai 1979. GS 88, 102;
+§ 220 Fassung vom 20. Mai 1979. GS 88, 102.
 Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr
 für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig
 geworden ist.
@@ -3403,7 +3403,7 @@ bis
 § 237 eingefügt durch § 159 BauG.
 § 238 aufgehoben durch § 93 Absatz 2 litera c VRG vom 15. November 1970;
 GS 85, 244.
-§§ 241-243 aufgehoben durch § 159 BauG vom 3. Dezember 1978;
+§§ 241-243 aufgehoben durch § 159 BauG vom 3. Dezember 1978.
 
 211.1
 Neunzehnter Titel
@@ -3412,7 +3412,7 @@ Das Grundeigentum
 Erster Abschnitt
 
 Gegenstand, Erwerb und Verlust des Grundeigentums
-§ 244. A. Erwerb durch Anschwemmung
+§ 244 A. Erwerb durch Anschwemmung
 Art. 659 ZGB
 1
 Entsteht in einem Fluss (Aare, Emme, Birs) durch Anschwemmung oder
@@ -3497,21 +3497,31 @@ Dieses Regal wird durch besondere Gesetzgebung geordnet.
 § 249. ... )
 3
 
-§ 250. ) C. Grundbuchvermessung
+4
+
+§ 250. ) C. Amtliche Vermessung )
 Die Grundeigentümer haben ihre Grundstücke vermarken und vermessen
 zu lassen.
 2
-Für die Kostenberechnung gelten die vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigten Honorartarife. Die Kosten sind wie folgt
-zu tragen:
-a) die Kosten der Vermarkungsrevision und des Unterhalts der Grenzzeichen tragen die Grundeigentümer;
-b) die nach Abzug der Bundesbeiträge verbleibenden Kosten der Parzellarvermessung tragen Kanton und Gemeinden zu gleichen Teilen, wobei der Gemeindeanteil bis zu einem Drittel auf die Grundeigentümer
-überwälzt werden kann;
-c) die Kosten für die Nachführung der Vermessungswerke tragen die
-Verursacher.
+Die Berechnung der Kosten für die laufende Nachführung der amtlichen
+Vermessung legt der Regierungsrat in einer Verordnung fest. Die übrigen
+Arbeiten der amtlichen Vermessung werden nach den Vorschriften über
+5
+das öffentliche Beschaffungswesen vergeben. )
+2bis
+Die Kosten der amtlichen Vermessung sind wie folgt zu tragen:
+a) die Kosten der Vermarkung tragen die Grundeigentümer;
+b) die Kosten für die Nachführung der amtlichen Vermessung trägt jene
+Person oder Behörde, die sie verursacht, soweit diese bestimmbar ist;
+c) die nach Abzug der Bundesbeiträge verbleibenden übrigen Kosten der
+6
+amtlichen Vermessung trägt der Kanton. )
 3
-Der Regierungsrat regelt die Vermarkung und Parzellarvermessung, die
-Erstellung des Übersichtsplanes und die Nachführung der Vermessungswerke in der Vermessungsverordnung.
+Der Regierungsrat regelt die Vermarkung und die amtliche Vermessung,
+die Erstellung des Basisplans, die Vermarkung der Hoheitsgrenzen, die
+Nachführung der amtlichen Vermessung und die geografischen Namen in
+einer Verordnung. Er kann auch die Zuständigkeiten und Verfahren re7
+geln. )
 1
 
 ________________
@@ -3520,7 +3530,14 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
+6
+)
+7
+)
 2
 3
 
@@ -3529,19 +3546,43 @@ ________________
 § 246 Absatz 4 Fassung vom 11. April 2000.
 § 249 aufgehoben durch § 159 BauG vom 3. Dezember 1978; GS 87, 644.
 § 250 Fassung vom 20. Mai 1979. GS 88, 102.
+§ 250 Marginalie Fassung vom 10. Dezember 2008.
+§ 250 Absatz 2 Fassung vom 10. Dezember 2008.
+bis
+§ 250 Absatz 2 eingefügt am 10. Dezember 2008.
+§ 250 Absatz 3 Fassung vom 10. Dezember 2008.
 
 211.1
 4
 
 Der Regierungsrat kann die Ausführung von Arbeiten der amtlichen
-Vermessung patentierten Ingenieur-Geometern und qualifizierten Vermes1
-sungsfachleuten übertragen. )
+Vermessung patentierten und im Geometerregister eingetragenen Ingenieur-Geometerinnen und Ingenieur-Geometern sowie qualifizierten Ver1
+messungsfachleuten übertragen. )
 5
 Der Nachführungsgeometer kann die Rechnung für Kosten und Kostenvorschuss für gesetzlich vorgeschriebene Arbeiten als Verfügung erlassen.
 Gegen die Verfügung kann beim zuständigen Departement Beschwerde
 erhoben werden. Rechtskräftige Verfügungen des Nachführungsgeometers stehen vollstreckbaren gerichtlichen Urteilen gleich; der Nachführungsgeometer kann hierfür das gesetzliche Pfandrecht nach § 283 litera a
 2
 geltend machen. )
+6
+Die Abgabe von Auszügen, Auswertungen und Daten der amtlichen
+Vermessung erfolgt gegen Entgelt für den bei der Aufbereitung anfallenden Aufwand. Für die Beglaubigung wird zusätzlich eine vom Regierungsrat durch Verordnung festgelegte Gebühr erhoben. Im Übrigen sind Zugang, Nutzung und Weitergabe der Daten der amtlichen Vermessung
+3
+frei. )
+bis 4
+
+bis
+
+§ 250 . ) C . Geoinformation
+Der Regierungsrat regelt die Erhebung, den Unterhalt, die Speicherung
+und die Ausgabe von geografischen Informationen in einer Verordnung.
+Er regelt die Abgabe von geografischen Informationen gegen Entgelt für
+den bei der Aufbereitung anfallenden Aufwand. Im Übrigen sind Zugang,
+Nutzung und Weitergabe von geografischen Informationen frei.
+2
+Er erlässt eine Verordnung über die Führung des Katasters der öffentlichrechtlichen Eigentumsbeschränkungen.
+1
+
 § 251. D. Nachbarrecht
 I. Bauten Art. 686 ZGB
 1. Grenzabstand
@@ -3549,7 +3590,7 @@ a) Neubauten
 Ober- und unterirdische Neubauten müssen die in der Baugesetzgebung
 vorgeschriebenen Abstände von der nachbarlichen Grundstückgrenze und
 vom Strassengebiet sowie von Plätzen und Gewässern einhalten.
-3
+5
 
 § 252. ... )
 § 253. b) Schädliche Anlagen
@@ -3558,6 +3599,30 @@ dürfen, vorbehältlich der Bestimmungen der Baugesetzgebung, nur in
 einem Abstand von wenigstens 2 Metern der Anlagen von der Grenze
 errichtet werden. Der Eigentümer hat überdies seinem Grundstück die
 nötigen Vorkehren zur Vermeidung von Schaden zu treffen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 250 Absatz 4 Fassung vom 10. Dezember 2008.
+§ 250 Absatz 5 eingefügt am 4. Mai 1997.
+§ 250 Absatz 6 angefügt am 10. Dezember 2008.
+bis
+§ 250 eingefügt am 10. Dezember 2008.
+§ 252 aufgehoben durch § 159 BauG vom 3. Dezember 1978; GS 87, 644.
+
+59
+
+211.1
 § 254. 2. Vorbehalt anderer Vorschriften
 Vorbehalten bleiben die Bestimmungen der Bau- und Strassengesetzgebung und der Baureglemente, Bebauungspläne und Polizeivorschriften der
 Gemeinden.
@@ -3575,24 +3640,7 @@ verlangt werden.
 a) Neuanpflanzungen und Verjüngungen
 1
 Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von
-Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenig________________
-1
-
-)
-)
-)
-
-2
-3
-
-§ 250 Absatz 4 eingefügt am 4. Mai 1997.
-§ 250 Absatz 5 eingefügt am 4. Mai 1997.
-§ 252 aufgehoben durch § 159 BauG vom 3. Dezember 1978; GS 87, 644.
-
-59
-
-211.1
-stens 5 Metern und, wenn die Anpflanzungen auf der Südseite geschehen,
+Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens 5 Metern und, wenn die Anpflanzungen auf der Südseite geschehen,
 von wenigstens 9 Metern zu beachten.
 2
 Die nämlichen Bestimmungen gelten für Waldungen, die an öffentlichen
@@ -3619,6 +3667,26 @@ wird. )
 Art. 691 und 693 ZGB
 Über den Anspruch auf Durchleitung und Verlegung der Leitungen entscheidet der Amtsgerichtspräsident, soweit nicht das Enteignungsrecht
 massgebend ist.
+________________
+1
+
+)
+)
+
+2
+
+3
+
+)
+
+60
+
+Neue Departementsbezeichnung ab 1. August 2000.
+§ 257 Absatz 1 Fassung vom 20. Mai 1979. Satz 1 mit den Ergänzungen des § 8
+DelG vom 5. April 1981; GS 88, 683.
+§ 257 Absatz 2 Fassung vom 20. Mai 1979.
+
+211.1
 § 259. IV. Betreten des Nachbargrundstücks
 Art. 695 ZGB
 1. Zum Zwecke des Unterhalts
@@ -3634,35 +3702,9 @@ Eigentümer vorzeitig zu benachrichtigen.
 Er haftet ihm für allen Schaden.
 4
 Im Streitfall entscheidet der Amtsgerichtspräsident über den Bestand des
-4
+1
 Rechts. )
-
-________________
-1
-
-)
-)
-
-2
-
-3
-
-)
-)
-
-4
-
-60
-
-neue Departementsbezeichnung ab 1. August 2000
-§ 257 Absatz 1 Fassung vom 20. Mai 1979. Satz 1 mit den Ergänzungen des § 8
-DelG vom 5. April 1981; GS 88, 683.
-§ 257 Absatz 2 Fassung vom 20. Mai 1979.
-§ 259 Absatz 4 eingefügt am 20. Mai 1979; GS 88, 102.
-
-211.1
 § 260. 2. Tret- und Radwenderecht
-1
 Wo das Tret- oder das Radwenderecht in Geltung steht, ist der Berechtigte befugt, auf das Grundstück seines Nachbarn so weit hinauszutreten
 oder hinauszufahren, als zur Ausübung des Rechtes erforderlich ist und
 dadurch die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für
@@ -3670,8 +3712,10 @@ den Traktorenbetrieb beschränken sich diese Rechte auf das Pflügen der
 Grenzfurchen. Für Schaden, der durch übermässige oder ordnungswidrige
 Ausübung dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
 2
-Der Kantonsrat kann das Tret- und Radwenderecht einzeln oder zusam1
+Der Kantonsrat kann das Tret- und Radwenderecht einzeln oder zusam2
 men längs der Strassen I. und II. Klasse aufheben. )
+1
+
 § 261. V. Holzlass (Riese)
 Art. 695 ZGB
 Fehlt dem Eigentümer einer Bergwaldung ein genügender Weg für die
@@ -3691,6 +3735,21 @@ und Tiere sich nicht verletzen können. Diese Bestimmung ist auf Berggebiete nic
 Mangels gegenteiliger Vereinbarung dürfen neue Einfriedigungen, die
 auf der Grundstückgrenze oder in einem Abstand von weniger als 3 Metern von der Grenze entfernt stehen, eine Höhe von höchstens 2 Metern
 erreichen. Der Regierungsrat kann im Interesse der Verkehrssicherheit
+________________
+1
+
+)
+)
+
+2
+
+§ 259 Absatz 4 eingefügt am 20. Mai 1979; GS 88, 102.
+§ 260 Absatz 2 a. F. aufgehoben durch § 159 BauG vom 3. Dezember 1978. Der
+bisherige Absatz 3 wurde dabei neu zu Absatz 2.
+
+61
+
+211.1
 über den Abstand von Bäumen und Sträuchern sowie über die zulässige
 Höhe von Einfriedigungen längs öffentlichen Strassen besondere Vorschriften aufstellen.
 4
@@ -3699,18 +3758,6 @@ Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
 Art. 699 Abs.1 ZGB
 Der Amtsgerichtspräsident erlässt die im Interesse der Kulturen verlangten
 Verbote des Betretens von Wald und Weide und der Aneignung wildwachsender Beeren, Pilze und dergleichen.
-
-________________
-1
-
-)
-
-§ 260 Absatz 2 a. F. aufgehoben durch § 159 BauG vom 3. Dezember 1978. Der
-bisherige Absatz 3 wurde dabei neu zu Absatz 2.
-
-61
-
-211.1
 § 264. F. Ausübung von Jagd und Fischerei
 Art. 699 Abs. 2 ZGB
 1
@@ -3728,16 +3775,14 @@ haben den nötigen Reck- oder Schifferweg unentgeltlich einzuräumen.
 2
 
 § 266. ) II. Vermessungszeichen
-Art. 702 ZGB
+Artikel 702 ZGB
 1
-Die Grundeigentümer haben die Errichtung, die Sicherung und den Unterhalt der öffentlichen Vermessungszeichen (Vermessungsfixpunkte)
-unentgeltlich zu dulden. Erhebliche dauernde Schädigungen sind ihnen
-nach den Grundsätzen des Enteignungsrechts zu vergüten.
+Die Nachführung und Verwaltung der Lage- und Höhenfixpunkte sind
+Sache des Kantons. Werden sie durch eine Nachführung der amtlichen
+Vermessung verursacht, sind sie Sache jener Person oder Behörde, welche
+die Nachführung veranlasst hat.
 2
-Der Unterhalt der Triangulationspunkte IV. Ordnung und der kantonalen
-Nivellementspunkte ist Sache des Kantons. Für den Unterhalt der Polygonpunkte haben die Gemeinden aufzukommen.
-3
-Der Regierungsrat regelt die Erhaltung und Nachführung der Vermessungsfixpunkte in der Vermessungsverordnung.
+Der Regierungsrat regelt die Nachführung und Verwaltung der Vermessungsfixpunkte in einer Verordnung.
 § 267. III. Öffentliche und private Leitungen
 Art. 691 und 702 ZGB
 Öffentliche und dem Nachbarrecht unterliegende private Leitungen bestehen als gesetzliche Eigentumsbeschränkungen ohne Eintragung im
@@ -3748,15 +3793,7 @@ Art. 703 ZGB
 1
 Wenn mindestens ein Drittel der beteiligten Grundeigentümer, denen
 mehr als die Hälfte des einbezogenen Bodens gehört, Bodenverbesserungen, wie Entwässerungen, Weganlagen, Zusammenlegungen von landwirtschaftlichen Gütern und von Wald sowie Aufforstungen beschliesst, so
-sind die übrigen Grundeigentümer verpflichtet, dem Unternehmen beizutreten. Die bei der Grundeigentümerversammlung nicht erscheinenden
-4
-oder nicht stimmenden Grundeigentümer gelten als zustimmend. )
-2
-5
-... )
-3
-Der Regierungsrat erlässt die Durchführungsbestimmungen auf dem
-Verordnungsweg. Bei den Bodenverbesserungen soll den Grundeigentü________________
+sind die übrigen Grundeigentümer verpflichtet, dem Unternehmen beizu________________
 1
 
 )
@@ -3765,31 +3802,29 @@ Verordnungsweg. Bei den Bodenverbesserungen soll den Grundeigentü______________
 
 )
 )
-)
 
 3
-4
-
-5
-
-)
 
 62
 
 § 264 Absatz 2 aufgehoben durch § 43 des Fischereigesetzes vom 24. September
 1978; GS 87, 613.
-§ 266 Fassung vom 20. Mai 1979; GS 88, 102.
+§ 266 Fassung vom 10. Dezember 2008.
 § 267 Fassung vom 20. Mai 1979.
-§ 268 Absatz 1 Fassung nach § 159 Änderung des Baugesetzes vom 17. Mai
-1992; GS 92, 475.
-§ 268 Absatz 2 aufgehoben durch § 71 des Landwirtschaftsgesetzes vom
-4. Dezember 1994; GS 93, 344.
 
 211.1
-mern die Möglichkeit gegeben werden, die entstehenden Kosten weitgehend abzuverdienen.
+treten. Die bei der Grundeigentümerversammlung nicht erscheinenden
+1
+oder nicht stimmenden Grundeigentümer gelten als zustimmend. )
+2
+2
+... )
+3
+Der Regierungsrat erlässt die Durchführungsbestimmungen auf dem
+Verordnungsweg. Bei den Bodenverbesserungen soll den Grundeigentümern die Möglichkeit gegeben werden, die entstehenden Kosten weitgehend abzuverdienen.
 4
 Vorbehalten bleibt die Gesetzgebung über das Bauwesen, den Wasserbau und über die Forst- und Landwirtschaft.
-bis 1
+bis 3
 
 § 268 . ) H. Stockwerkeigentum
 Richterliche Zuständigkeit bei Streitigkeiten
@@ -3806,54 +3841,62 @@ Zwanzigster Titel
 Das Fahrniseigentum
 § 269. Fund
 Art. 720, 720a und 721 ZGB
-2
+4
 A. Fundanzeige und Bewilligung zur Versteigerung )
 1
-Zur Entgegennahme von Fundanzeigen ist ausser der Polizei der Gemein3
+Zur Entgegennahme von Fundanzeigen ist ausser der Polizei der Gemein5
 depräsident ) zuständig.
 2
-4
+6
 Beim Gemeindepräsidenten ) ist auch die Bewilligung zur Versteigerung
 einer gefundenen Sache nachzusuchen.
 § 270. B. Amtlich aufbewahrte Fundgegenstände
 Fundgegenstände, die von der Polizei oder von der Gemeinde zur Aufbewahrung entgegengenommen werden, sind nach Ablauf der in Artikel
 722 ZGB genannten fünfjährigen Frist dem Finder herauszugeben. Ist der
 Fundgegenstand nach Artikel 721 Absatz 2 ZGB vor Ablauf dieser Frist
-versteigert worden, so ist dem Finder nach 5 Jahren der Erlös herauszugeben.
-2
-Ist der Finder nicht bekannt oder verzichtet er auf seine Rechte, so ist der
-Fundgegenstand nach Anordnung des Polizeikommandos oder des Ge5
-meindepräsidenten ) zu versteigern.
-3
-Der Regierungsrat regelt das bei der Verwertung amtlich aufbewahrter
-Fundgegenstände einzuhaltende Verfahren und die Verwendung des vom
-Finder nicht beanspruchten Erlöses.
 1
 
 ________________
 1
 
 )
-)
-3
-)
-4
-)
-5
-)
+
 2
 
-bis
+)
 
+3
+
+)
+)
+)
+6
+)
+4
+5
+
+§ 268 Absatz 1 Fassung nach § 159 Änderung des Baugesetzes vom 17. Mai
+1992; GS 92, 475.
+§ 268 Absatz 2 aufgehoben durch § 71 des Landwirtschaftsgesetzes vom
+4. Dezember 1994; GS 93, 344.
+bis
 § 268 eingefügt am 20. Mai 1979; GS 88, 102.
 § 269 Marginalie Fassung vom 11. Mai 2004.
-Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
 
 63
 
 211.1
+versteigert worden, so ist dem Finder nach 5 Jahren der Erlös herauszugeben.
+2
+Ist der Finder nicht bekannt oder verzichtet er auf seine Rechte, so ist der
+Fundgegenstand nach Anordnung des Polizeikommandos oder des Ge1
+meindepräsidenten ) zu versteigern.
+3
+Der Regierungsrat regelt das bei der Verwertung amtlich aufbewahrter
+Fundgegenstände einzuhaltende Verfahren und die Verwendung des vom
+Finder nicht beanspruchten Erlöses.
 Zweite Abteilung
 
 Die beschränkten dinglichen Rechte
@@ -3879,16 +3922,23 @@ Weidrechte können vom Belasteten gegen Entschädigung abgelöst werden.
 2
 Wenn bei mehreren Weidrechten die Mehrheit der Belasteten oder die
 Eigentümer des grösseren Teiles des belasteten Landes die Ablösung verlangen, ist diese Erklärung auch für die anderen verbindlich.
+
+________________
+1
+
+)
+
+64
+
+Fassung vom 29. Januar 1995; GS 93, 462.
+
+211.1
 Zweiter Abschnitt
 
 Nutzniessung und andere Dienstbarkeiten
 § 273. A. Sicherstellung des Eigentümers durch den Nutzniesser
 Art. 760-762 ZGB
 Über die Sicherstellungsansprüche des Eigentümers gegenüber dem Nutzniesser und über die Anordnung der Beistandschaft entscheidet der Amtsgerichtspräsident.
-
-64
-
-211.1
 § 274. B. Inventaraufnahme bei Nutzniessung
 Art. 763 ZGB
 Das Inventar über die der Nutzniessung unterliegenden Gegenstände wird
@@ -3913,6 +3963,10 @@ Die Verpflichtungen zum Unterhalt von Werken einer Bodenverbesserung
 und Güterzusammenlegung oder von Anlagen auf öffentlichem oder
 privatem Grund bilden öffentlich-rechtliche Grundlasten, die ohne Eintrag
 im Grundbuch bestehen.
+
+65
+
+211.1
 Zweiundzwanzigster Titel
 
 Das Grundpfand
@@ -3923,9 +3977,6 @@ Art. 795 ZGB
 Die Vereinbarung, dass der Schuldner, der mit der Zahlung von Zinsen im
 Rückstand ist, höhere Zinsen entrichten soll, ist nichtig. Vorbehalten bleibt
 die Forderung von Verzugszinsen.
-65
-
-211.1
 1
 
 § 280. ) B. Unverpfändbarkeit von Verwaltungsvermögen
@@ -3947,14 +3998,25 @@ Die Grundpfandverschreibung
 Art. 833, 846 und 852 ZGB
 Die Verteilung der Pfandhaft bei Veräusserung eines Teiles des mit einem
 Grundpfand belasteten Grundstückes oder eines von mehreren verpfändeten Grundstücken desselben Eigentümers oder bei Zerstückelung des Unterpfandes wird, wenn sich die Beteiligten nicht einigen, durch den Amtschreiber vorgenommen.
-2
+
+________________
+1
+
+)
+
+66
+
+§ 280 Fassung vom 20. Mai 1979; GS 88, 102.
+
+211.1
+1
 
 § 283. )B. Gesetzliche Pfandrechte des kantonalen Rechtes
 I. Ohne Eintragung
 Art. 836 ZGB
 Nach kantonalem Recht besteht ohne Eintragung in das Grundbuch ein
 gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht:
-3
+2
 a) zugunsten des Staates für die Handänderungssteuer ), die staatlichen
 Verurkundungs- und Grundbuchgebühren sowie für die Kosten der
 Grundbuchvermessung und der Katasterschätzung, soweit sie rechtskräftig dem Grundeigentümer auferlegt sind;
@@ -3965,37 +4027,20 @@ c) in den von der Spezialgesetzgebung bezeichneten Fällen.
 Art. 836 ZGB
 1. Fälle
 Der Anspruch auf Errichtung eines gesetzlichen Grundpfandes mit Eintragung besteht:
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-66
-
-§ 280 Fassung vom 20. Mai 1979; GS 88, 102.
-§ 283 Fassung vom 20. Mai 1979; GS 88, 102.
-Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
-
-211.1
 a) zugunsten des Staates und der Gemeinden für die Kostenanteile an
 Erstellung, Korrektion und Erweiterung öffentlicher Strassen, Trottoirs
 und Plätze, Überbrückungen und Durchlässe;
 b) zugunsten des Staates und der Gemeinden für die Kostenanteile an
 Korrektion und Unterhalt von Gewässern;
-c) zugunsten des Staates und der Gemeinden für die Rückerstattungs1
+c) zugunsten des Staates und der Gemeinden für die Rückerstattungs3
 pflicht von Subventionen; )
 d) zugunsten der Gemeinden, öffentlich-rechtlichen Körperschaften und
 öffentlich-rechtlichen Anstalten für die Kostenanteile an Kanalisations-,
-2
-Wasserversorgungs- und Abwasserreinigungsanlagen; )
-e) zugunsten der Flurgenossenschaften für die Kostenanteile von Boden3
-verbesserungen nach § 268; )
 4
+Wasserversorgungs- und Abwasserreinigungsanlagen; )
+e) zugunsten der Flurgenossenschaften für die Kostenanteile von Boden5
+verbesserungen nach § 268; )
+6
 f) in den von der Spezialgesetzgebung bezeichneten Fällen. )
 § 285. 2. Rang und Verfahren
 1
@@ -4007,6 +4052,32 @@ Die Eintragung des Pfandrechtes muss spätestens 3 Monate nach Fälligkeit der F
 Das Begehren um Eintragung ist an das Grundbuchamt zu richten.
 4
 Verweigert der Eigentümer seine Mitwirkung, so entscheidet der Amtsgerichtspräsident über die vorläufige Eintragung.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+§ 283 Fassung vom 20. Mai 1979; GS 88, 102.
+Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
+§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
+§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
+§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
+
+67
+
+211.1
 § 286. III. Sicherung bei Pfandrecht der Handwerker und Unternehmer
 Art. 839 Abs. 3 ZGB
 Der Amtsgerichtspräsident entscheidet, ob der Eigentümer für die angemeldete Forderung hinreichend Sicherheit geleistet hat.
@@ -4020,25 +4091,6 @@ Jahre vereinbart werden.
 § 288. B. Gült, Amtliche Schätzung
 Art. 848 ZGB
 Die zur Ermittlung der Belastungsgrenze bei Errichtung von Gülten erforderlichen Schätzungen von nicht landwirtschaftlichen Grundstücken werden durch die Organe der Katasterschätzung vorgenommen.
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
-§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
-§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
-§ 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
-
-67
-
-211.1
 1
 
 § 289. ) C. Bestimmungen für Schuldbrief und Gült
@@ -4059,13 +4111,6 @@ früheren Wohnsitzes des Gläubigers zuständig.
 § 292. IV. Kraftloserklärung von Titeln und Coupons
 Art. 870 und 871 ZGB
 Zur Kraftloserklärung von Pfandtiteln oder Zinscoupons ist der Amtsgerichtspräsident zuständig.
-Vierter Abschnitt
-
-Ausgabe von Anleihenstiteln mit Grundpfandrecht
-§ 293. Auslosung und Tilgung von Serientiteln
-Art. 882 ZGB
-Die Auslosung von in Serientiteln ausgegebenen Gülten geschieht unter
-der Aufsicht des Amtsgerichtspräsidenten, der auch die Tilgung der ausgelosten Titel überwacht.
 
 ________________
 1
@@ -4077,6 +4122,12 @@ ________________
 § 289 Fassung vom 4. Mai 1997.
 
 211.1
+Vierter Abschnitt
+Ausgabe von Anleihenstiteln mit Grundpfandrecht
+§ 293. Auslosung und Tilgung von Serientiteln
+Art. 882 ZGB
+Die Auslosung von in Serientiteln ausgegebenen Gülten geschieht unter
+der Aufsicht des Amtsgerichtspräsidenten, der auch die Tilgung der ausgelosten Titel überwacht.
 Dreiundzwanzigster Titel
 
 Das Fahrnispfand
@@ -4097,6 +4148,10 @@ Das Versatzpfand
 § 295. Ordnung
 Art. 907 ZGB
 Der Regierungsrat ist befugt, über das Pfandleihgewerbe die erforderlichen Vorschriften zu erlassen.
+
+69
+
+211.1
 Dritte Abteilung
 
 Besitz und Grundbuch
@@ -4106,10 +4161,6 @@ Das Grundbuch
 § 296. A. Anlage des Grundbuches
 Art. 951 ZGB
 Für jede Gemeinde besteht ein eigenes Grundbuch.
-
-69
-
-211.1
 § 297. B. Grundbuchkreise und -ämter
 Art. 951 und 953 ZGB
 1
@@ -4144,16 +4195,6 @@ Art. 963 ZGB
 In den Fällen, in welchen der Amtschreiber die öffentliche Beurkundung
 vornimmt, gilt die Beurkundung, falls nicht ausdrücklich etwas anderes
 bestimmt ist, zugleich als Anmeldung der Eintragung.
-2
-Werden vom Amtschreiber oder einer andern Urkundsperson Beurkundungen vorgenommen, die eine Eintragung im Grundbuch eines andern
-Grundbuchamtes erheischen, so sind die erforderlichen Belege von Amtes
-wegen herzustellen und dem zuständigen Grundbuchamt zur Eintragung
-im Grundbuch zu übermitteln.
-§ 301. F. Vorläufige Eintragung auf richterlichen Befehl
-Art. 961 und 966 ZGB
-Für die Anordnung vorläufiger Eintragungen ist der Amtsgerichtspräsident
-zuständig.
-
 ________________
 1
 
@@ -4173,6 +4214,16 @@ ________________
 § 298 Fassung vom 7. Februar 1999.
 
 211.1
+2
+
+Werden vom Amtschreiber oder einer andern Urkundsperson Beurkundungen vorgenommen, die eine Eintragung im Grundbuch eines andern
+Grundbuchamtes erheischen, so sind die erforderlichen Belege von Amtes
+wegen herzustellen und dem zuständigen Grundbuchamt zur Eintragung
+im Grundbuch zu übermitteln.
+§ 301. F. Vorläufige Eintragung auf richterlichen Befehl
+Art. 961 und 966 ZGB
+Für die Anordnung vorläufiger Eintragungen ist der Amtsgerichtspräsident
+zuständig.
 § 302. G. Untergegangene Rechte, Berichtigungen
 Art. 976 und 977 ZGB
 Zur gerichtlichen Untersuchung und Feststellung des Unterganges eines
@@ -4479,7 +4530,7 @@ ________________
 
 Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 vom 28. September 1956 (SR 221.215.311).
-neue Departementsbezeichnung ab 1. August 2000
+Neue Departementsbezeichnung ab 1. August 2000.
 Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung;
 vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
 Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973
@@ -4518,9 +4569,11 @@ Auflage geschieht durch den Amtsgerichtspräsidenten.
 78
 
 211.1
-bis1
+Sechster Abschnitt
 
-Sechster Abschnitt )
+bis 1
+
+)
 
 2
 
@@ -4737,7 +4790,7 @@ c) zum Erlass der Verfügung über das Kontrollrecht des Aktionärs und
 1
 des Genossenschafters ( Art. 697 Abs. 4 und 857 Abs. 3 OR); )
 bis
-c )zu Verfügungen und Entscheidungen im Sonderprüfungsverfahren(Art. 697a-697g OR) sowie zum Entscheid über die Offenlegung von
+c ) zu Verfügungen und Entscheidungen im Sonderprüfungsverfahren(Art. 697a-697g OR) sowie zum Entscheid über die Offenlegung von
 2
 Jahresrechnung und Konzernrechnung (Art. 697h Abs. 2 OR); )
 d) zur Einberufung der Generalversammlung bei der Aktiengesellschaft
@@ -4998,7 +5051,7 @@ quater
 Die Zivilprozessordnung vom 11. September 1966 ) wird wie folgt geändert:
 a) litera k von § 224 lautet:
 Feststellung und Anfechtung des Kindesverhältnisses (Art. 253 ff. ZGB).
-b) litera 1 von § 224 lautet:
+b) litera l von § 224 lautet:
 Unterhalts- und Unterstützungsklagen (Art. 279, 286 und 329 ZGB).
 c) literae m-q von § 224 werden aufgehoben, die bisherige litera r wird
 zu m, s wird zu n und t wird zu litera o.
@@ -5034,7 +5087,7 @@ ________________
 88
 
 SR 141.0.
-neue Departementsbezeichnung ab 1. August 2000
+Neue Departementsbezeichnung ab 1. August 2000.
 GS 79, 186.
 GS 85, 1063.
 GS 83, 320.
@@ -5072,18 +5125,17 @@ septies 4
 Zur Ausübung des Notariats sind auch Personen mit solothurnischem Notariatspatent berechtigt, die bei Inkrafttreten der Gesetzesänderung vom 10.
 Mai 2000 im Besitz der Berufsausübungsbewilligung sind und in einem
 Anstellungsverhältnis stehen; die Berechtigung erlischt nach 3 Jahren.
-Zweite Abteilung
+Zur Revision vom 10. Dezember 2008
+octies 5
 
-Schlussbestimmungen
-5
-
-§ 369. ... )
-§ 370. B. Eisenbahntransportgesetz
-Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes
-über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei
-dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten
-auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze
+§ 368 . ) Finanzierung der Datenerhebung
 1
+Laufende Vermessungsarbeiten (Ersterhebungen und Erneuerungen) zum
+Zeitpunkt des Inkrafttretens dieser Revision werden nach bisherigem Recht
+finanziert.
+2
+Die wegen der Neuregelung des Finanzausgleichs zwischen Bund und
+Kantonen wegfallenden Bundesbeiträge an die Ersterhebung der amtlichen Vermessung Meltingen und an die Erneuerungen der amtlichen Vermessung Balm bei Messen, Biezwil, Lüterswil-Gächliwil und Messen werden vom Kanton übernommen.
 
 ________________
 1
@@ -5105,21 +5157,36 @@ eingefügt am 6. Dezember 1987; GS 90, 1069.
 sexies
 Vierter Abschnitt mit § 368
 eingefügt am 6. Dezember 1987; GS 90, 1069.
-neue Departementsbezeichnung ab 1. August 2000
+Neue Departementsbezeichnung ab 1. August 2000.
 septies
 § 368
-eingefügt am 10. Mai 2000 Anwaltsgesetz
-§ 369 aufgehoben am 20. Mai 1979; GS 88, 102.
+eingefügt am 10. Mai 2000 Anwaltsgesetz.
+octies
+§ 368
+angefügt am 10. Dezember 2008.
 
 89
 
 211.1
-3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über
+Zweite Abteilung
+
+Schlussbestimmungen
 1
+
+§ 369. ... )
+§ 370. B. Eisenbahntransportgesetz
+Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes
+über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei
+dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten
+auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze
+3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über
+2
 den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893 ).
 2
 Mit der Feststellung des Tatbestandes nach Artikel 24 des Transportgesetzes kann der Amtsgerichtspräsident in geringfügigen Fällen den Friedensrichter betrauen.
-2
+1
+
+3
 
 § 371. ) C. Gebührentarif
 Der Kantonsrat bestimmt im Gebührentarif die von den administrativen
@@ -5133,7 +5200,29 @@ Rechtsbeistand.
 Die rechtskräftigen Verfügungen und Entscheide der zuständigen Behörden oder Amtsstellen über die Festsetzung der Gebühren oder von andern
 auf das Zivilgesetzbuch oder dieses Gesetz gestützten Forderungen, inbegriffen diejenigen über die Unterstützungspflicht, sind vollstreckbaren
 gerichtlichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG).
+
+________________
+1
+
+)
+)
+
+2
+
+3
+
+)
+
+90
+
+§ 369 aufgehoben am 20. Mai 1979; GS 88, 102.
+Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom
+11. März 1948 (SR 742.40).
+§ 371 Fassung vom 10. Mai 2000 Anwaltsgesetz.
+
+211.1
 § 373. E. Aufhebung widersprechender Erlasse
+1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle mit ihm
 in Widerspruch stehenden Erlasse aufgehoben.
 2
@@ -5145,68 +5234,59 @@ Verfahren (§§ 3-5), die besonderen Prozessverfahren für Ehescheidung
 genannten Bestimmungen;
 b) das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften
 (Wuchergesetz) vom 19. Januar 1879;
-3
+1
 c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906 );
 d) die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der
 Titel XXIV bis XXXIII des Obligationenrechtes;
-4
+2
 e) die Verordnung des Regierungsrates vom 30. Juni 1942 ) über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und
 9;
-1
-
-________________
-1
-
-)
-
-2
-
-)
-)
-)
-
-3
-4
-
-90
-
-Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom
-11. März 1948 (SR 742.40).
-§ 371 Fassung vom 10. Mai 2000 Anwaltsgesetz
-Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
-GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
-
-211.1
 f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren
-1
+3
 beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919. )
 § 374. F. Inkrafttreten
 Dieses Gesetz tritt nach Annahme durch das Volk, nach der Publikation des
 Abstimmungsergebnisses im Amtsblatt und nach Genehmigung durch den
 Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in
 Kraft.
-2
-
-Vom Schweizerischen Bundesrat am 19. Juli 1954 genehmigt. )
-3
-Inkrafttreten am 1. Januar 1955. )
 
 ________________
 1
 
 )
 )
+)
 
 2
-
 3
+
+Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
+Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
+
+91
+
+211.1
+1
+
+Vom Schweizerischen Bundesrat am 19. Juli 1954 genehmigt. )
+2
+Inkrafttreten am 1. Januar 1955. )
+
+________________
+1
 
 )
 
-Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
+2
+
+)
+
+92
+
 Genehmigung der Teilrevisionen:
-- Revision vom 4. Dezember 1977 am 22. Dezember 1977.
-- Revision vom 3. Dezember 1978 (Baugesetz) am 28. Mai 1979.
+- Revision vom 4. Dezember 1977 am 22. Dezember 1977;
+- Revision vom 3. Dezember 1978 (Baugesetz) am 28. Mai 1979;
 - Revision vom 20. Mai 1979 am 12. Juli 1979;
 - Revision vom 1. Dezember 1985 am 24. Oktober 1985;
 - Revision vom 6. Dezember 1987 am 12. Januar 1988;
@@ -5215,18 +5295,17 @@ Genehmigung der Teilrevisionen:
 Inkrafttreten der Teilrevisionen:
 - Revision vom 4. Dezember 1977 am 1. Januar 1978;
 - Revision vom 3. Dezember 1978 am 1. Juli 1979;
-- Revision vom 20. Mai 1979.
 quater
-- am 15. Juli 1979 (§§ 188, 192-192
-. 283, 373);
-- am 1. Januar 1980 (übrige Bestimmungen ohne § 371);
-- am 13. Dezember 1979 (§ 371);
-- Revision vom 1. Dezember 1985 am 1. Januar 1986.
-- Revision vom 6. Dezember 1987 am 1. Januar 1988.
-- Revision vom 4. Dezember 1994 am 1. Januar 1996.
+- Revision vom 20. Mai 1979 am 15. Juli 1979 (§§ 188, 192-192
+, 283, 373), am
+1. Januar 1980 (übrige Bestimmungen ohne § 371), am 13. Dezember 1979
+(§ 371);
+- Revision vom 1. Dezember 1985 am 1. Januar 1986;
+- Revision vom 6. Dezember 1987 am 1. Januar 1988;
+- Revision vom 4. Dezember 1994 am 1. Januar 1996;
 - Revision vom 29. Januar 1995 am 1. Januar 1996;
 - Revision vom 4. Mai 1997 am 1. Juli 1997; §§ 49 und 53 am 1. Januar 1999;
-- Revision vom 7. Juni 1998 am 1. Januar 1999.
+- Revision vom 7. Juni 1998 am 1. Januar 1999;
 - Revision vom 7. Februar 1999 am 1. August 1999;
 - Revision vom 7 September 1999 am 1. Januar 2000;
 - Revision vom 15. September 1999 am 1. März 2000;
@@ -5239,6 +5318,5 @@ quater
 - 16. März 2004 am 1. Januar 2005;
 - 12. Juli 2005 am 1. August 2005;
 - 28. Juni 2006 am 1. Januar 2007;
-- 31. Januar 2007 am 1. Januar 2008.
-
-91
+- 31. Januar 2007 am 1. Januar 2008;
+- 10. Dezember 2008 am 1. Juli 2009.
