@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101"
 title: "Règlement d'exécution de la loi sur la faune sauvage"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/54469/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/54470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10237"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Règlement d'exécution
 de la loi sur la faune sauvage (RLFS)
 
 Etat au
-12 novembre 2008
+er
+1 juillet 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la faune sauvage, du 7 février 19951);
+1)
+
+vu la loi sur la faune sauvage, du 7 février 1995 ;
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -46,8 +49,8 @@ domestiques, dans les cultures et en forêt (art. 54).
 3
 
 Il se prononce sur l'indemnisation des dommages causés à la forêt, aux
-pâturages, aux cultures et aux animaux de rente par les différentes espèces de
-gibier, ainsi que par le lynx et le castor (art. 55 à 57).
+pâturages, aux cultures et aux animaux de rente par les différentes espèces
+de gibier, ainsi que par le lynx et le castor (art. 55 à 57).
 Service
 
 Art. 22) 1Le service de la faune, des forêts et de la nature, par sa section
@@ -59,17 +62,20 @@ prend toutes les décisions qui ne sont pas expressément réservées à une
 autre autorité. Il est notamment compétent pour:
 a) délivrer l'autorisation requise en matière de capture et détention d'animaux
 et d'oeufs (art. 13), de marquage des mammifères et des oiseaux (art. 18)
-et d'élimination des animaux sauvages qui causent des dommages dans les
-bâtiments (art. 51) ou à proximité (art. 52);
+et d'élimination des animaux sauvages qui causent des dommages dans
+les bâtiments (art. 51) ou à proximité (art. 52);
 b) fixer les conditions des lâchers destinés à renforcer ou à recréer les
 populations animales menacées ou disparues (art. 11);
 c) prendre les mesures nécessaires pour empêcher la propagation et la
 multiplication des animaux énumérés à l'article 8, alinéa 1, de l'ordonnance
-FO 1996 No 91
+o
+
+FO 1996 N 91
 1)
 RSN 922.10
 2)
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
+o
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 
 1
 
@@ -86,6 +92,7 @@ f) recevoir les avis et communications prévus aux articles 19, 51, alinéa 2, e
 Pour l'accomplissement de ses tâches, le service dispose des gardes-faune
 permanents et des gardes-faune auxiliaires. Il recourt au besoin à l'appui
 d'autres personnes.
+
 Gardes-faune
 permanents
 
@@ -97,17 +104,21 @@ Les gardes-faune permanents sont des fonctionnaires assermentés.
 
 2
 
-Ils sont en uniforme et portent l'arme de service. Dans la mesure nécessaire à
-l'exécution de leur tâche, ils sont autorisés à se munir d'une arme de chasse.
+Ils sont en uniforme et portent l'arme de service. Dans la mesure nécessaire
+à l'exécution de leur tâche, ils sont autorisés à se munir d'une arme de chasse.
+
 3
 
 Ils sont soumis aux dispositions du règlement sur l'usage des armes par la
-police, du 5 décembre 19884).
+4)
+police, du 5 décembre 1988 .
 Gardes-faune
 auxiliaires
 a) nomination
 
-Art. 4 1Au début de chaque période administrative, le chef du département
+1
+
+Art. 4 Au début de chaque période administrative, le chef du département
 nomme et assermente 6 à 10 gardes-faune auxiliaires par district chargés de
 la surveillance de la faune terrestre et de l'avifaune.
 2
@@ -169,7 +180,8 @@ le service.
 
 RS 922.01
 RSN 561.100
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
+o
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 
 922.101
 d) légitimation
@@ -190,23 +202,30 @@ Ils ne portent pas d'arme en tournée d'observation.
 bb) usage de
 l'arme
 
-Art. 96) 1Sous réserve de l’exécution de tâches spéciales confiées par le chef
-de la section faune, les gardes-faune auxiliaires ne peuvent faire usage de leur
-arme qu’en cas de légitime défense, ou pour achever un animal blessé ou
+6)
+
+1
+
+Art. 9
+Sous réserve de l’exécution de tâches spéciales confiées par le chef
+de la section faune, les gardes-faune auxiliaires ne peuvent faire usage de
+leur arme qu’en cas de légitime défense, ou pour achever un animal blessé ou
 malade.
 2
 
 Ils ne peuvent tirer de nuit qu’avec l’autorisation du chef de la section faune.
+7)
 
-f) rapport mensuel Art. 107)
+f) rapport
+mensuel
 
-Les gardes-faune auxiliaires adressent chaque mois au chef de la
+Art. 10 Les gardes-faune auxiliaires adressent chaque mois au chef de la
 section faune un rapport sur leur activité.
 
 g) indemnisation
 
-Art. 10a8) Des travaux exécutés par des gardes-faune auxiliaires peuvent être
-indemnisés aux conditions cumulatives suivantes:
+Art. 10a8) Des travaux exécutés par des gardes-faune auxiliaires peuvent
+être indemnisés aux conditions cumulatives suivantes:
 a) ces travaux ont été expressément commandés par le chef de la section
 faune;
 b) seul le temps effectif de travail est comptabilisé, à l'exclusion du temps de
@@ -223,13 +242,14 @@ milieux de la chasse, de la protection de la nature, de l'agriculture, de la
 sylviculture, du tourisme et des sports.
 2
 
-Elle est présidée par le chef du département. Son secrétariat est assuré par le
-service. Les chefs des services concernés de l'administration cantonale
+Elle est présidée par le chef du département. Son secrétariat est assuré par
+le service. Les chefs des services concernés de l'administration cantonale
 participent à ses travaux selon les nécessités.
 3
 
 La commission peut constituer des groupes de travail pour l'étude de
 questions particulières. Elle peut aussi recourir à la collaboration de tiers.
+
 4
 
 La commission se réunit en fonction des besoins, mais au moins une fois l'an
@@ -239,10 +259,14 @@ sur convocation de son président.
 7)
 8)
 
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
+o
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
+o
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 Introduit par A du 29 octobre 2003 (FO 2003 N° 84) et modifié par A du 12 novembre 2008
-(FO 2008 No 52)
+o
+(FO 2008 N 52)
 
 3
 
@@ -276,6 +300,7 @@ Elle doit être motivée.
 Le service s'assure que les conditions d'octroi de l'autorisation sont réalisées.
 Il procède aux investigations nécessaires et requiert au besoin tout
 renseignement ou justificatif utile.
+
 c) retrait
 
 Art. 14 1L'autorisation est retirée lorsque les conditions de son octroi ne sont
@@ -302,6 +327,7 @@ préalablement enregistré auprès du service.
 
 L'enregistrement doit avoir lieu immédiatement après l'entrée en possession
 de l'animal.
+
 b) données
 
 Art. 17 Font l'objet de l'enregistrement:
@@ -329,6 +355,7 @@ Celui-ci en est immédiatement informé.
 Le service dispose du chien si, après avoir été formellement invité à en
 reprendre possession, le détenteur de l'animal ne s'exécute pas dans le délai
 fixé.
+
 b) autres
 dispositions
 
@@ -345,7 +372,12 @@ Section 4 : Dommage causés par la faune
 Annonce
 immédiate
 
-Art. 219) 1Pour être indemnisés aux conditions prévues par les articles 55 et
+9)
+
+1
+
+Pour être indemnisés aux conditions prévues par les articles 55 et
+Art. 21
 56 de la loi, les dommages causés à la forêt, aux pâturages, aux cultures et
 aux animaux de rente par les différentes espèces de gibier, ainsi que par le
 lynx et le castor, doivent être annoncés par écrit au service dès leur
@@ -357,8 +389,8 @@ l’avoir rempli, daté et signé, l’adresse à l’expert désigné.
 Instruction de la
 demande
 
-Art. 2210) 1Le chef de la section faune fait immédiatement constater et estimer
-les dégâts par un des experts désignés par le département.
+Art. 2210) 1Le chef de la section faune fait immédiatement constater et
+estimer les dégâts par un des experts désignés par le département.
 2
 
 Le chef de la section faune:
@@ -377,7 +409,7 @@ l'indemnité
 
 Art. 2311) 1L'indemnité, qui ne dépasse pas 90% du dommage, est fixée selon
 un barème adopté par le département, après consultation du service de
-l'économie agricole.
+l'agriculture.
 2
 
 Elle est réduite ou supprimée:
@@ -392,11 +424,14 @@ lésé ait attesté les avoir exécutés (art. 23a, al. 1), et le montant déjà
 restitué; la poursuite pénale est réservée.
 9)
 
-Teneur selon A du 20 février 2006 (FO 2006 No 15)
-Teneur selon A du 7 mai 2003 (FO 2003 No 36), A du 20 février 2006 (FO 2006 N° 15) et A
+o
+
+Teneur selon A du 20 février 2006 (FO 2006 N 15)
+o
+Teneur selon A du 7 mai 2003 (FO 2003 N 36), A du 20 février 2006 (FO 2006 N° 15) et A
 du 12 novembre 2008 (FO 2008 N° 52)
 11)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) e t R du 22 juin 2009 (FO 2009 N° 25)
 10)
 
 5
@@ -414,9 +449,12 @@ constatés.
 
 Sous réserve du premier alinéa, l’indemnité est versée au plus tard à la fin de
 l’année civile au cours de laquelle le dommage a été constaté.
+
 Frais
 
-Art. 2413)
+13)
+
+Art. 24
 
 1
 
@@ -427,11 +465,13 @@ La procédure est en principe gratuite.
 Le département peut toutefois mettre des frais, notamment les frais
 d'expertise, à la charge du demandeur qui a agi avec témérité ou légèreté, ou
 usé de procédés de mauvaise foi.
+
 3
 
 En cas de contre-expertise (art. 22, al. 2, lit. c), les frais en résultant sont à la
 charge du demandeur si le second expert confirme l'expertise initiale; dans le
 cas contraire, les frais sont partagés par moitié entre l'Etat et le demandeur.
+
 Indemnités
 versées aux
 experts
@@ -444,6 +484,7 @@ En cas de rapport d'estimation écrit, ils reçoivent en outre une indemnité de
 secrétariat de:
 – 30 francs par jour;
 – 20 francs par demi-journée.
+
 3
 
 Ils ont également droit aux indemnités de transport et de subsistance prévues
@@ -465,13 +506,13 @@ contre les espèces d'animaux sauvages qui causent des dommages
 importants (art. 54), qui sont du ressort du département, le service est autorisé
 à accomplir tous les actes nécessités par la gestion ordinaire de la faune.
 
-Animaux tués sans Art. 28
-autorisation
+Animaux tués
+sans autorisation
+
+Art. 28 Le gibier et les animaux protégés tués sans autorisation sont acquis
+à l'Etat. Il en est de même des animaux blessés qui doivent être abattus.
 
 1
-
-Le gibier et les animaux protégés tués sans autorisation sont acquis
-à l'Etat. Il en est de même des animaux blessés qui doivent être abattus.
 
 2
 
@@ -485,7 +526,8 @@ est offerte, sur les lieux de l'accident, au conducteur lésé.
 12)
 
 Introduit par A du 20 février 2006 (FO 2006 N° 15)
-Teneur selon A du 7 mai 2003 (FO 2003 No 36)
+o
+Teneur selon A du 7 mai 2003 (FO 2003 N 36)
 14)
 Teneur selon A du 29 octobre 2003 (FO 2003 N° 84)
 13)
@@ -521,7 +563,8 @@ Art. 31 Sont abrogés:
 a) le règlement d'exécution de la loi cantonale sur la chasse, du 6 juillet
 197915);
 b) l'arrêté concernant la durée journalière de la chasse et de la pêche en cas
-d'introduction de l'heure d'été en Suisse, du 23 décembre 198116).
+16)
+d'introduction de l'heure d'été en Suisse, du 23 décembre 1981 .
 
 Entrée en vigueur
 
