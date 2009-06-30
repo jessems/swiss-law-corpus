@@ -4,8 +4,8 @@ sr: "642.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/595_595_595"
 title: "Ordinanza del DFF del 19 dicembre 1994 concernente l'esame delle domande di condono dell'imposta federale diretta (Ordinanza sul condono dell'imposta)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/595_595_595/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-595_595_595-20070101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/595_595_595/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-595_595_595-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ dell’imposta federale diretta
 642.121
 
 (Ordinanza sul condono dell'imposta)1
-del 19 dicembre 1994 (Stato 24 ottobre 2006)
+del 19 dicembre 1994 (Stato 1° luglio 2009)
 
 Il Dipartimento federale delle finanze,
-visti gli articoli 102 capoversi 2 e 4 e 167 della legge federale del 14 dicembre 19902
-sull’imposta federale diretta (LIFD),
+visto l’articolo 102 capoverso 4 della legge federale del 14 dicembre 19902
+sull’imposta federale diretta (LIFD),3
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -50,9 +50,7 @@ il quale il contribuente è caduto nel bisogno che fa valere.
 3 Trattandosi di imposta alla fonte, può presentare una domanda di condono soltanto
 
 il soggetto fiscale della prestazione imponibile o il rappresentante contrattuale da lui
-designato. Al debitore della prestazione imponibile non spetta tale diritto. I lavori di
-segreteria della CFC sono a cura dell’Amministrazione federale delle contribuzioni
-(AFC).
+designato. Al debitore della prestazione imponibile non spetta tale diritto.4
 
 RU 1995 595
 1
@@ -60,6 +58,12 @@ Nuovo testo giusta il n. I dell'O del DFF del 29 set. 2006, in vigore dal 1° ge
 (RU 2006 4181).
 2
 RS 642.11
+3
+Nuovo testo giusta il n. I dell'O del DFE del 2 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2621).
+4
+Nuovo testo giusta l'O del DFE del 2 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2621).
 
 1
 
@@ -79,21 +83,25 @@ dopo la tassazione, cui l’istanza si riferisce, nonché le prospettive future.
 
 potuto essere pretese dal contribuente restrizioni del tenore di vita. Simili restrizioni
 possono in principio essere pretese allorché le spese superano il costo della vita
-stabilito secondo le direttive per il calcolo del minimo esistenziale in materia d’esecuzione per debiti (art. 93 LEF3).
+stabilito secondo le direttive per il calcolo del minimo esistenziale in materia d’esecuzione per debiti (art. 93 LF dell’11 apr. 18895 sulla esecuzione e sul fallimento,
+LEF).
 3 Se al momento della scadenza il contribuente era in grado di pagare nel termine
 
 stabilito, la decisione di condono deve tenerne conto.
-Art. 4
+Art. 46
 
 Competenza
 
-1 La Commissione federale di condono (CFC) decide sulle domande di condono
+1 La Commissione federale di condono dell’imposta federale diretta (CFC) decide
 
-dell’imposta federale diretta di un importo uguale o superiore a 5000 franchi per
-anno.
+sulle domande di condono dell’imposta federale diretta di un importo uguale o
+superiore a 25 000 franchi per anno fiscale.
 2 L’autorità cantonale di condono decide sulle domande di condono dell’imposta
 
-federale diretta di un importo inferiore a 5000 franchi per anno.
+federale diretta di un importo inferiore a 25 000 franchi per anno fiscale.
+3 Se è presentata una domanda di condono per più anni fiscali e in uno di questi anni
+
+l’imposta è di almeno 25 000 franchi, la decisione sulla domanda spetta alla CFC.
 Art. 5
 
 Segreteria della CFC
@@ -107,16 +115,25 @@ I Cantoni disciplinano l’organizzazione delle loro autorità di condono nonch�
 procedura, in quanto non già regolate dal diritto federale. Ciò vale in particolare
 anche per la procedura di condono nel caso dell’imposta alla fonte.
 
+5
+6
+
+2
+
+RS 281.1
+Nuovo testo giusta giusta il n. I dell'O del DFE del 2 giu. 2009, in vigore dal
+1° lug. 2009 (RU 2009 2621). Vedi anche l'art. 29.
+
+Esame delle domande di condono
+
+642.121
+
 Sezione 2: Oggetto della domanda di condono
 Art. 7
 
 Oggetto della domanda di condono
 
 1 Oggetto della domanda di condono possono essere unicamente:
-
-3
-
-2
 
 a.
 
@@ -129,12 +146,6 @@ interessi o
 c.
 
 multe comminate in seguito a una violazione di obblighi procedurali o a contravvenzione.
-
-RS 281.1
-
-Esame delle domande di condono
-
-642.121
 
 2 Questi importi devono essere stati fissati da una decisione cresciuta in giudicato e
 
@@ -181,7 +192,13 @@ minimo d’esistenza, non può essere completamente estinto entro un termine rag
 
 né di reddito né di sostanza, oppure quando i poteri pubblici devono assumere il suo
 mantenimento e quello della famiglia.
+
+3
+
+642.121
 Art. 10
+
+Imposte
 
 Cause di bisogno
 
@@ -191,18 +208,14 @@ mente riconosciute:
 a.
 
 un peggioramento essenziale della situazione economica del contribuente
-dopo la tassazione, oggetto dell’istanza di condono, a seguito di un lungo periodo di disoccupazione, di elevati oneri familiari od obblighi di mantenimento;
+dopo la tassazione, oggetto dell’istanza di condono, a seguito di un lungo
+periodo di disoccupazione, di elevati oneri familiari od obblighi di mantenimento;
 
 b.
 
 un forte indebitamento dovuto a spese straordinarie che hanno la loro origine
-nella situazione personale dell’istante e per le quali il contribuente non è responsabile;
-
-3
-
-642.121
-
-Imposte
+nella situazione personale dell’istante e per le quali il contribuente non è
+responsabile;
 
 c.
 
@@ -234,26 +247,18 @@ suo valore venale. Le imposte sui benefici in capitale e sugli utili di liquidaz
 devono essere pagate ricorrendo, al bisogno, alla sostanza patrimoniale.
 2 Trattandosi tuttavia di sostanza che è parte integrante ed indispensabile della previdenza per la vecchiaia, l’autorità di condono può condonare l’imposta totalmente o
 parzialmente oppure accordare una dilazione di pagamento ed esigere delle garanzie
-per il credito fiscale. Le aspettative e le prestazioni di uscita non liberamente disponibili ai sensi della legge sul libero passaggio del 17 dicembre 19934 non vengono
+per il credito fiscale. Le aspettative e le prestazioni di uscita non liberamente disponibili ai sensi della legge sul libero passaggio del 17 dicembre 19937 non vengono
 considerate nel calcolo della sostanza.
 
 Art. 12
 
-Semplici fluttuazioni del reddito, privazione volontaria di fonti di
-reddito o di elementi della sostanza
+Semplici fluttuazioni del reddito, privazione volontaria di fonti
+di reddito o di elementi della sostanza
 
 1 Delle semplici fluttuazioni nel reddito del contribuente sono periodicamente prese
 
 in considerazione nella tassazione e non costituiscono un motivo di condono. Di
-regola un condono è escluso quando è stato tenuto conto di una diminuzione del
-reddito tramite una tassazione intermedia oppure quando la situazione è di nuovo
-migliorata.
-2 Quando il contribuente si è volontariamente privato delle proprie fonti di reddito o
-
-di elementi della sostanza, tale diminuzione del reddito o della sostanza non è presa
-in considerazione al momento in cui la domanda di condono viene giudicata.
-
-4
+7
 
 4
 
@@ -263,6 +268,14 @@ Esame delle domande di condono
 
 642.121
 
+regola un condono è escluso quando è stato tenuto conto di una diminuzione del
+reddito tramite una tassazione intermedia oppure quando la situazione è di nuovo
+migliorata.
+2 Quando il contribuente si è volontariamente privato delle proprie fonti di reddito o
+
+di elementi della sostanza, tale diminuzione del reddito o della sostanza non è presa
+in considerazione al momento in cui la domanda di condono viene giudicata.
+
 Sezione 4:
 Condono nella procedura di liquidazione e d’esecuzione forzata
 Art. 13
@@ -270,7 +283,7 @@ Art. 13
 Condono nella fase dell’esecuzione
 
 L’autorità di condono non entra nel merito di domande di condono presentate dopo
-la notificazione del precetto esecutivo (art. 38 cpv. 2 LEF5).
+la notificazione del precetto esecutivo (art. 38 cpv. 2 LEF8).
 Art. 14
 
 Fallimento, concordato, liquidazione
@@ -289,14 +302,13 @@ condono è escluso.
 
 3 Se il richiedente si trova in liquidazione, la sua istanza viene respinta.
 
-Art. 156
+Art. 159
 
 Concordato extragiudiziale
 
 L’autorità di esazione può aderire a un concordato extragiudiziale allorché vi avrà
 pure aderito la maggioranza degli altri creditori di pari grado che rappresentino
-almeno la metà dei crediti totali della 3a classe (art. 219 LEF7). La parte non coperta
-dell’ammontare d’imposta è considerata come condonata.
+almeno la metà dei crediti totali della 3a classe (art. 219 LEF10). La parte non coperta dell’ammontare d’imposta è considerata come condonata.
 Art. 16
 
 Riscatto degli attestati di carenza di beni
@@ -304,16 +316,9 @@ Riscatto degli attestati di carenza di beni
 Il riscatto degli attestati di carenza di beni è di competenza dell’autorità di esazione.
 I principi del condono non vengono applicati in materia.
 
-Sezione 5: Decesso del richiedente
-Art. 17
-1 L’istanza di un contribuente decade con il suo decesso.
-2 Gli eredi (art. 12 e 179 LIFD) possono, a loro volta, presentare una domanda di
-
-condono alle condizioni di cui all’articolo 167 DIFD. Un condono può essere accordato se l’eccedenza attiva della successione è necessaria per coprire i bisogni vitali
-degli eredi.
-5
-6
-7
+8
+9
+10
 
 RS 281.1
 Nuovo testo giusta il n. I dell'O del DFF del 29 set. 2006, in vigore dal 1° gen. 2007
@@ -325,6 +330,15 @@ RS 281.1
 642.121
 
 Imposte
+
+Sezione 5: Decesso del richiedente
+Art. 17
+1 L’istanza di un contribuente decade con il suo decesso.
+2 Gli eredi (art. 12 LIFD) possono, a loro volta, presentare una domanda di condono
+
+alle condizioni di cui all’articolo 167 LIFD. Un condono può essere accordato se
+l’eccedenza attiva della successione è necessaria per coprire i bisogni vitali degli
+eredi.11
 
 Sezione 6: Procedura
 Art. 18
@@ -357,6 +371,17 @@ Qualora s’imponga il completamento dello stato dei fatti, la segreteria della 
 provvede ai chiarimenti necessari. Essa elabora un progetto di decisione che trasmette, insieme alla proposta del Cantone e a quella del rappresentante dell’AFC, al
 presidente o al vicepresidente.
 
+11
+
+6
+
+Nuovo testo giusta il n. I dell'O del DFE del 2 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2621).
+
+Esame delle domande di condono
+
+642.121
+
 Sezione 7: Decisione e rimedi giuridici
 Art. 22
 
@@ -380,12 +405,6 @@ la respinge in quanto infondata oppure non entra in merito.
 buente accordandogli, invece del condono, facilitazioni di pagamento (art. 166
 LIFD), l’autorità di condono respinge, totalmente o parzialmente, la domanda e raccomanda alla competente autorità di esazione di accordare delle facilitazioni di
 pagamento.
-6
-
-Esame delle domande di condono
-
-642.121
-
 3 L’interesse sull’ammontare d’imposta non condonato resta dovuto, se non viene
 
 deciso altrimenti.
@@ -403,7 +422,18 @@ Notifica della decisione
 
 La decisione motivata della CFC, firmata dal presidente o dal vicepresidente è trasmessa all’AFC e, in due esemplari, al Cantone interessato, che ne consegna uno al
 richiedente.
-Art. 268
+Art. 2612
+
+12
+
+Abrogato dal n. I dell'O del DFF del 29 set. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4181).
+
+7
+
+642.121
+
+Imposte
 
 Sezione 8: Riscossione dell’imposta
 Art. 27
@@ -424,55 +454,42 @@ Art. 28
 Diritto previgente: abrogazione
 
 Sono abrogate:
-
-8
-9
-10
-
 a.
 
-l’ordinanza del Dipartimento federale delle finanze del 15 novembre 19829
+l’ordinanza del Dipartimento federale delle finanze del 15 novembre 198213
 concernente l’esame delle domande di condono dell’imposta federale diretta;
 
 b.
 
-le direttive della CFC del 1° luglio 198310 concernenti l’esame delle domande di condono dell’imposta federale diretta;
-
-Abrogato dal n. I dell'O del DFF del 29 set. 2006, con effetto dal 1° gen. 2007
-(RU 2006 4181).
-[RU 1982 2245]
-Non pubblicato nella RU.
-
-7
-
-642.121
-
-Imposte
-
-l’ordinanza del Dipartimento federale delle finanze del 30 luglio 199311 concernente l’esame delle domande di condono dell’imposta federale diretta.
+le direttive della CFC del 1° luglio 198314 concernenti l’esame delle domande di condono dell’imposta federale diretta;
 
 c.
 
-Art. 29
+l’ordinanza del Dipartimento federale delle finanze del 30 luglio 199315 concernente l’esame delle domande di condono dell’imposta federale diretta.
 
-Disposizioni transitorie
+Art. 2916
 
-L’ordinanza del Dipartimento federale delle finanze del 15 novembre 198212 e le
-direttive della CFC del 1° luglio 198313 concernenti l’esame delle domande di
-condono dell’imposta federale diretta sono ancora valide per le domande presentate
-prima del 1° gennaio 1995.
+Disposizione transitoria della modifica del 2 giugno 2009
+
+Alle domande presentate prima del 1° luglio 2009 si applica l’articolo 4 del diritto
+anteriore17.
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-11
-12
 13
+14
+15
+16
+17
 
 8
 
-[RU 1993 2576]
 [RU 1982 2245]
 Non pubblicato nella RU.
+[RU 1993 2576]
+Nuovo testo giusta il n. I dell'O del DFE del 2 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2621).
+RU 1995 595

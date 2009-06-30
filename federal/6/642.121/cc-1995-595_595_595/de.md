@@ -4,8 +4,8 @@ sr: "642.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/595_595_595"
 title: "Verordnung des EFD vom 19. Dezember 1994 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer (Steuererlassverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/595_595_595/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-595_595_595-20070101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/595_595_595/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-595_595_595-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung des EFD
 über die Behandlung von Erlassgesuchen für die direkte
 Bundessteuer
 (Steuererlassverordnung)1
-vom 19. Dezember 1994 (Stand am 24. Oktober 2006)
+vom 19. Dezember 1994 (Stand am 1. Juli 2009)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf die Artikel 102 Absätze 2 und 4 sowie Artikel 167 des Bundesgesetzes
-vom 14. Dezember 19902 über die direkte Bundessteuer (DBG),
+gestützt auf Artikel 102 Absatz 4 des Bundesgesetzes vom 14. Dezember 19902
+über die direkte Bundessteuer (DBG),3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -48,26 +48,29 @@ ist.
 
 von ihm bestimmte vertragliche Vertretung ein Erlassgesuch einreichen. Dem
 Schuldner oder der Schuldnerin der steuerbaren Leistung steht dieses Recht nicht zu.
-Art. 3
 
-Grundlage des Erlassentscheides
-
-1 Die Erlassbehörde berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen
-
-Verhältnisse der steuerpflichtigen Person. Massgebend ist dabei in erster Linie die
 AS 1995 595
 1
 Fassung gemäss Ziff. I der V des EFD vom 29. Sept. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4181).
 2
 SR 642.11
+3
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2621).
 
 1
 
 642.121
+Art. 3
 
 Steuern
 
+Grundlage des Erlassentscheides
+
+1 Die Erlassbehörde berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen
+
+Verhältnisse der steuerpflichtigen Person. Massgebend ist dabei in erster Linie die
 Situation im Zeitpunkt des Entscheides, daneben auch die Entwicklung seit der
 Veranlagung, auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die
 Zukunft.
@@ -75,23 +78,25 @@ Zukunft.
 
 der Lebenshaltung geboten und zumutbar sind oder gewesen wären. Einschränkungen
 gelten grundsätzlich als zumutbar, wenn die Auslagen die nach den Ansätzen für die
-Berechnung des betreibungsrechtlichen Existenzminimums (Art. 93 SchKG3 ) sich
-ergebenden Lebenshaltungskosten übersteigen.
+Berechnung des betreibungsrechtlichen Existenzminimums (Art. 93 des BG vom
+11. April 1889 4 über Schuldbetreibung und Konkurs, SchKG) sich ergebenden
+Lebenshaltungskosten übersteigen.
 3 Wäre der steuerpflichtigen Person im Zeitpunkt der Fälligkeit eine fristgerechte
 
 Zahlung möglich gewesen, so ist dies im Erlassentscheid zu berücksichtigen.
-Art. 4
+Art. 45
 
 Zuständigkeit
 
-1 Die Eidgenössische Erlasskommission (EEK) entscheidet über Eingaben, mit denen
+1 Die Eidgenössische Erlasskommission für die direkte Bundessteuer (EEK) ent-
 
-um Erlass der direkten Bundessteuer im Umfang von mindestens 5000 Franken pro
-Jahr ersucht wird.
-2 Die kantonale Erlassbehörde entscheidet über Eingaben, mit denen um Erlass der
+scheidet über Gesuche um Erlass der direkten Bundessteuer im Umfang von mindestens 25 000 Franken pro Steuerjahr.
+2 Die kantonale Erlassbehörde entscheidet über Gesuche um Erlass der direkten
 
-direkten Bundessteuer im Umfang von weniger als 5000 Franken pro Jahr ersucht
-wird.
+Bundessteuer im Umfang von weniger als 25 000 Franken pro Steuerjahr.
+3 Wird ein Gesuch für mehrere Steuerjahre gestellt und beträgt die Steuer in einem
+
+dieser Jahre mindestens 25 000 Franken, so entscheidet die EEK über das Gesuch.
 Art. 5
 
 Sekretariat der EEK
@@ -103,6 +108,19 @@ Kantonale Erlassbehörde
 
 Die Kantone regeln die Organisation ihrer Erlassbehörde sowie das Verfahren, soweit
 es nicht bundesrechtlich geregelt ist. Dies gilt insbesondere auch für das Erlassverfahren in Quellensteuerfällen.
+
+4
+5
+
+2
+
+SR 281.1
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2621). Siehe auch Art. 29.
+
+Erlassgesuche für die direkte Bundessteuer
+
+642.121
 
 2. Abschnitt: Gegenstand des Erlassgesuches
 Art. 7
@@ -124,17 +142,6 @@ c.
 Bussen wegen einer Verfahrensverletzung oder Übertretung.
 
 2 Diese müssen rechtskräftig festgesetzt und dürfen noch nicht bezahlt sein.
-
-3
-
-2
-
-SR 281.1
-
-Erlassgesuche für die direkte Bundessteuer
-
-642.121
-
 3 Auch nach der Bezahlung sind möglich:
 
 a.
@@ -175,7 +182,13 @@ trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in absehba
 
 wenn die öffentliche Hand für die Lebenshaltungskosten der steuerpflichtigen Person
 und deren Familie aufkommen muss.
+
+3
+
+642.121
 Art. 10
+
+Steuern
 
 Ursachen für eine Notlage
 
@@ -197,15 +210,9 @@ c.
 
 erhebliche Geschäfts- und Kapitalverluste bei Selbständigerwerbenden und
 juristischen Personen, wenn dadurch die wirtschaftliche Existenz der Unternehmung sowie Arbeitsplätze gefährdet sind. Ein Erlass soll jedoch in der
-
-3
-
-642.121
-
-Steuern
-
 Regel nur dann gewährt werden, wenn auch die anderen gleichrangigen
 Gläubiger auf einen Teil ihrer Forderungen verzichten;
+
 d.
 
 hohe Krankheitskosten, die nicht von Dritten getragen werden, sowie Pflegekosten, soweit sie für die steuerpflichtige Person eine Notlage herbeiführen.
@@ -228,25 +235,19 @@ dieses Vermögens nicht zumutbar ist. Dabei ist das Vermögen zu seinem Verkehrs
 
 Altersvorsorge, so kann die Erlassbehörde die Steuer ganz oder teilweise erlassen
 oder eine Stundung gewähren und die Sicherstellung der Steuerforderung verlangen.
-Anwartschaften und nicht frei verfügbare Austrittsleistungen gemäss dem Freizügigkeitsgesetz vom 17. Dezember 19934 bleiben bei der Vermögensberechnung unberücksichtigt.
+Anwartschaften und nicht frei verfügbare Austrittsleistungen gemäss dem Freizügigkeitsgesetz vom 17. Dezember 19936 bleiben bei der Vermögensberechnung
+unberücksichtigt.
 Art. 12
-
-Übliche Einkommensschwankungen, freiwillige Entäusserung von
-Einkommensquellen oder Vermögenswerten
-
 1 Übliche
+
+Übliche Einkommensschwankungen, freiwillige Entäusserung
+von Einkommensquellen oder Vermögenswerten
 
 Schwankungen in den Einkommensverhältnissen der steuerpflichtigen
 Person werden in der Veranlagung periodisch erfasst und bilden keinen Erlassgrund.
-Wurde dem Einkommensrückgang mit einer Zwischenveranlagung Rechnung getragen oder haben sich die Verhältnisse wieder gebessert, so ist ein Erlass in der Regel
-ausgeschlossen.
+Wurde dem Einkommensrückgang mit einer Zwischenveranlagung Rechnung getra-
 
-2 Hat sich die steuerpflichtige Person freiwillig ihrer Einkommensquellen oder Ver-
-
-mögenswerte entäussert, so wird ein solcher Einkommens- oder Vermögensrückgang
-bei der Beurteilung des Erlassgesuches nicht berücksichtigt.
-
-4
+6
 
 4
 
@@ -256,6 +257,13 @@ Erlassgesuche für die direkte Bundessteuer
 
 642.121
 
+gen oder haben sich die Verhältnisse wieder gebessert, so ist ein Erlass in der Regel
+ausgeschlossen.
+2 Hat sich die steuerpflichtige Person freiwillig ihrer Einkommensquellen oder Ver-
+
+mögenswerte entäussert, so wird ein solcher Einkommens- oder Vermögensrückgang
+bei der Beurteilung des Erlassgesuches nicht berücksichtigt.
+
 4. Abschnitt:
 Erlass im Liquidations- und Zwangsvollstreckungsverfahren
 Art. 13
@@ -263,7 +271,7 @@ Art. 13
 Erlass im Betreibungsstadium
 
 Auf Erlassgesuche, die nach Zustellung des Zahlungsbefehles (Art. 38 Abs. 2
-SchKG5) eingereicht werden, tritt die Erlassbehörde nicht ein.
+SchKG7) eingereicht werden, tritt die Erlassbehörde nicht ein.
 Art. 14
 
 Konkurs, Nachlassvertrag, Liquidation
@@ -281,14 +289,14 @@ Erlass ausgeschlossen.
 3 Befindet sich die gesuchstellende Person in Liquidation, so wird ihr Gesuch abge-
 
 wiesen.
-Art. 156
+Art. 158
 
 Aussergerichtlicher Nachlassvertrag
 
 Einem aussergerichtlichen Nachlassvertrag kann die zuständige Bezugsbehörde
 zustimmen, wenn die Mehrheit der übrigen gleichrangigen Gläubiger ebenfalls
 zustimmt und die von ihnen vertretenen Forderungen mindestens die Hälfte der
-gesamten Forderungen der 3. Klasse (Art. 219 SchKG 7 ) ausmachen. Der nicht
+gesamten Forderungen der 3. Klasse (Art. 219 SchKG 9 ) ausmachen. Der nicht
 gedeckte Teil des Steuerbetrages gilt als erlassen.
 Art. 16
 
@@ -296,15 +304,9 @@ Rückkauf von Verlustscheinen
 
 Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die Erlassgrundsätze finden dabei keine Anwendung.
 
-5. Abschnitt: Tod der gesuchstellenden Person
-Art. 17
-1 Das Gesuch einer steuerpflichtigen Person fällt mit ihrem Tode dahin.
-2 Die Erben (Art. 12 und 179 DBG) können nach den Voraussetzungen von Arti-
-
-kel 167 DBG ihrerseits ein Erlassgesuch stellen. Ein Erlass kann gewährt werden,
-5
-6
 7
+8
+9
 
 SR 281.1
 Fassung gemäss Ziff. I der V des EFD vom 29. Sept. 2006, in Kraft seit 1. Jan. 2007
@@ -317,7 +319,13 @@ SR 281.1
 
 Steuern
 
-soweit die Erben den Nachlassüberschuss zur Deckung ihres Lebensbedarfes benötigen.
+5. Abschnitt: Tod der gesuchstellenden Person
+Art. 17
+1 Das Gesuch einer steuerpflichtigen Person fällt mit ihrem Tode dahin.
+2 Die Erben (Art. 12 DBG) können nach den Voraussetzungen von Artikel 167 DBG
+
+ihrerseits ein Erlassgesuch stellen. Ein Erlass kann gewährt werden, soweit die Erben
+den Nachlassüberschuss zur Deckung ihres Lebensbedarfs benötigen.10
 
 6. Abschnitt: Verfahren
 Art. 18
@@ -354,6 +362,17 @@ erforderlichen Abklärungen vor. Es arbeitet einen Entscheidentwurf aus. Diesen
 der Vertreterin der ESTV dem Präsidenten oder der Präsidentin, dem Vizepräsidenten
 oder der Vizepräsidentin.
 
+10
+
+6
+
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2621).
+
+Erlassgesuche für die direkte Bundessteuer
+
+642.121
+
 7. Abschnitt: Entscheid und Rechtsmittel
 Art. 22
 
@@ -366,14 +385,7 @@ Kantons).
 2 Der Entscheid wird durch Mehrheitsbeschluss auf dem Wege der Aktenzirkulation
 
 oder anlässlich einer Sitzung gefällt.
-
-6
-
-Erlassgesuche für die direkte Bundessteuer
-
 Art. 23
-
-642.121
 
 Entscheid
 
@@ -383,7 +395,8 @@ gründet ab oder tritt darauf nicht ein.
 2 Kann der Lage der steuerpflichtigen Person im Erlassverfahren statt mit einem
 
 Erlass mit Zahlungserleichterungen (Art. 166 DBG) Rechnung getragen werden, so
-weist die Erlassbehörde das Gesuch ganz oder teilweise ab und empfiehlt der zuständigen Bezugsbehörde, Zahlungserleichterungen zu gewähren.
+weist die Erlassbehörde das Gesuch ganz oder teilweise ab und empfiehlt der
+zuständigen Bezugsbehörde, Zahlungserleichterungen zu gewähren.
 3 Der Zins auf einem nicht erlassenen Forderungsbetrag gilt als geschuldet, sofern
 
 nicht gegenteilig entschieden wird.
@@ -403,7 +416,18 @@ Der schriftlich begründete und vom Präsidenten oder von der Präsidentin, vom
 Vizepräsidenten oder von der Vizepräsidentin unterzeichnete Entscheid der EEK wird
 der ESTV sowie dem beteiligten Kanton für sich und zuhanden der gesuchstellenden
 Person eröffnet.
-Art. 268
+Art. 2611
+
+11
+
+Aufgehoben durch Ziff. I der V des EFD vom 29. Sept. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4181).
+
+7
+
+642.121
+
+Steuern
 
 8. Abschnitt: Steuerbezug
 Art. 27
@@ -417,17 +441,6 @@ Behandlung des Gesuches, wird der geschuldete Betrag nötigenfalls durch Zwangsv
 
 in diesem Umfang endgültig auf den geschuldeten Betrag.
 
-8
-
-Aufgehoben durch Ziff. I der V des EFD vom 29. Sept. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4181).
-
-7
-
-642.121
-
-Steuern
-
 9. Abschnitt: Schlussbestimmungen
 Art. 28
 
@@ -437,40 +450,40 @@ Es werden aufgehoben:
 a.
 
 die Verordnung des Eidgenössischen Finanzdepartements vom 15. November
-19829 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer;
+198212 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer;
 
 b.
 
-die Richtlinien der EEK vom 1. Juli 198310 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer; sowie
+die Richtlinien der EEK vom 1. Juli 198313 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer; sowie
 
 c.
 
 die Verordnung des Eidgenössischen Finanzdepartements vom 30. Juli
-199311 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer.
+199314 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer.
 
-Art. 29
+Art. 2915
 
-Übergangsbestimmungen
+Übergangsbestimmung zur Änderung vom 2. Juni 2009
 
-Die Verordnung des Eidgenössischen Finanzdepartements vom 15. November 198212
-und die Richtlinien der EEK vom 1. Juli 198313 über die Behandlung von Erlassgesuchen für die direkte Bundessteuer gelten weiterhin für Gesuche, die vor dem
-1. Januar 1995 eingereicht werden.
+Für Gesuche, die vor dem 1. Juli 2009 eingereicht worden sind, gilt Artikel 4 16
+bisherigen Rechts.
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-9
-10
-11
 12
 13
+14
+15
+16
 
 8
 
 [AS 1982 2245]
 In der AS nicht veröffentlicht.
 [AS 1993 2576]
-[AS 1982 2245]
-In der AS nicht veröffentlicht.
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2621).
+AS 1995 595
