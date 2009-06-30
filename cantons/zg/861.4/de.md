@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.4"
 title: "Gesetz über die Sozialhilfe im Kanton Zug"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108666/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/108675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20457"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ GS 22, 363
 BGS 111.1
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 861.4
 § 2bis 1)
@@ -119,7 +119,7 @@ Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 369); in Kr
 Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 861.4
 2
@@ -140,7 +140,34 @@ b) Fachstelle Berufsintegration.
 Der Kantonsrat kann durch einfachen Beschluss weitere kantonale Sozialdienste schaffen.
 5
 Der Regierungsrat kann bei Notständen, die grössere Bevölkerungsgruppen betreffen, vorübergehend zusätzliche Sozialdienste einsetzen.
-§ 12bis 1)
+
+§ 12bis 2)
+Sozialhilfe für Personen aus dem Asylbereich
+1
+Der Kanton gewährleistet
+a) Sozialhilfe an Personen aus dem Asylbereich, welche nicht im Besitz
+einer Niederlassungsbewilligung sind, soweit nicht der Bund zuständig ist;
+b) Nothilfe gemäss Art. 12 Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 19993) an Personen mit einem rechtskräftigen
+Nichteintretens- oder negativen Asylentscheid.
+2
+Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
+3
+Die Einwohnergemeinden sind verpflichtet, nach Massgabe der Bevölkerungszahlen und unter Berücksichtigung bisher untergebrachter Personen
+geeignete Unterkünfte bereitzustellen, soweit die Personen nicht in den bestehenden kantonalen Unterkünften untergebracht werden können. Sie können untereinander einen abweichenden Zuteilungsschlüssel vereinbaren.
+4
+In einer Verordnung regelt der Regierungsrat die Ausgestaltung und das
+Ausmass der Sozial- und Nothilfe an Personen aus dem Asylbereich.
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 29. Jan. 2009 (GS 30, 97); in Kraft am 1. Juli 2009.
+3)
+SR 101
+1)
+2)
+
+4
+
+861.4
+§ 12ter 1)
 Zusammenarbeitsverpflichtung
 1
 Um die Eingliederung der Hilfe Suchenden und ihre finanzielle Unabhängigkeit zu fördern, arbeiten die Sozialdienste mit den anderen dafür
@@ -156,14 +183,6 @@ Aufsicht und Koordination
 Die Direktion des Innern übt die Aufsicht aus, soweit diese keiner anderen Direktion obliegt.
 2
 Sie unterstützt die Gemeinden durch Beratung und Koordination.
-
-1)
-
-4
-
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-
-861.4
 3. Abschnitt
 
 Persönliche Hilfe
@@ -185,12 +204,19 @@ Massnahmen zur sozialen und beruflichen Integration
 1
 Mittel zur sozialen oder beruflichen Integration sind insbesondere berufliche Qualifizierungsmassnahmen, Anreizsysteme zur Selbstständigkeit,
 Integrationshilfen in den Arbeitsmarkt, Beschäftigungsprogramme, Familienarbeit sowie Freiwilligeneinsätze.
+1)
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+
+5
+2. A. – 1. 1. 2010 – 9
+
+861.4
 2
 Erbringen Hilfe Suchende die mit dem Sozialdienst vereinbarten Eigenleistungen im Rahmen einer Massnahme zur sozialen und beruflichen Integration, ist dies bei der Bemessung der Unterstützung zu berücksichtigen.
 3
 Zur Förderung der sozialen und beruflichen Integration von ausgesteuerten arbeitslosen Personen können die Einwohnergemeinden Massnahmen
-(Integrationsprojekte) realisieren, die eine Arbeitsleistung der Betroffenen
-sowie eine Gegenleistung des Gemeinwesens (Soziallohn) umfassen.
+(Integrationsprojekte) realisieren, die eine Arbeitsleistung der Betroffenen sowie eine Gegenleistung des Gemeinwesens (Soziallohn) umfassen.
 4
 Die Integrationsprojekte, welche mehreren ausgesteuerten arbeitslosen
 Personen eine Beschäftigungsmöglichkeit bieten, dürfen realisiert werden,
@@ -199,14 +225,6 @@ zu befürchten ist.
 5
 Ausgesteuerte arbeitslose Personen dürfen im Rahmen von Integrationsmassnahmen nur dann direkt bei Privatunternehmungen platziert werden, wenn
 a) der Arbeitgeber zu diesem Zweck kein bestehendes Arbeitsverhältnis auflöst;
-1)
-
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-
-5
-2. A. – 1. 1. 2008 – 3
-
-861.4
 b) der Arbeitsvertrag bei einer Probezeit von in der Regel drei bis maximal
 sechs Monaten für mindestens ein Jahr abgeschlossen wird;
 c) höchstens während der Probezeit ein Soziallohn entrichtet wird;
@@ -215,6 +233,7 @@ d) der Arbeitgeber nach der Probezeit einen branchenüblichen Lohn bezahlt.
 In begründeten Einzelfällen können die zuweisenden Gemeinden während höchstens drei Monaten nach Ablauf der Probezeit einen Beitrag von
 insgesamt maximal 30 % des branchenüblichen Lohnes bezahlen, sofern der
 betroffene Wirtschaftsverband damit einverstanden ist.
+
 § 161)
 Einbringen von Beiträgen
 1
@@ -225,8 +244,16 @@ vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der empfangenen
 3
 Die Sozialdienste können von Sozial- oder Privatversicherungen sowie
 von haftpflichtigen oder anderen Dritten gestützt auf diesen Forderungsübergang verlangen, dass Leistungen im rückerstattungspflichtigen Umfang direkt an die Sozialdienste ausbezahlt werden.
+1)
+
+6
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+
+861.4
 4
 Wo es die Umstände rechtfertigen, haben die Sozialdienste auch bei privaten und öffentlichen Institutionen um freiwillige Beiträge nachzusuchen.
+
 § 17
 Darlehen
 1
@@ -237,14 +264,6 @@ Verzinsbarkeit, Rückzahlungen und Sicherheitsleistungen sind vertraglich festzu
 Können Rückzahlungsverpflichtungen nicht eingehalten werden, so
 kann das Darlehen durch Beschluss der Sozialbehörde in eine Unterstützung
 gemäss §§ 19 ff. umgewandelt werden.
-
-1)
-
-6
-
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-
-861.4
 § 18
 Einkommensverwaltung
 1
@@ -271,6 +290,10 @@ Bestehen erhebliche vermögensrechtliche Ansprüche gegen Dritte, ist
 die Unterstützung davon abhängig zu machen, dass die Ansprüche dem unterstützenden Gemeinwesen abgetreten werden. Bestehen die Vermögenswerte
 des Hilfesuchenden in Grundstücken, ist die Forderung des unterstützenden
 Gemeinwesens grundpfandrechtlich sicherzustellen.
+7
+2. A. – 1. 1. 2010 – 9
+
+861.4
 § 201)
 Grundsatz
 1
@@ -281,21 +304,10 @@ Unterstützung kann auch im Rahmen der vorbeugenden Sozialhilfe geleistet werden
 Vorbehalten bleiben Einschränkungen für Personen, die gemäss dem
 Z.U.G.2) Anspruch auf Hilfe in Notfällen haben, die sich auf der Durchreise
 befinden oder sich illegal im Kanton aufhalten.
-1)
-2)
-
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-BG über die Zuständigkeit für die Unterstützung Bedürftiger; SR 851.1.
-
-7
-2. A. – 1. 1. 2008 – 3
-
-861.4
 4
 Die eigenen Mittel und die Leistungsansprüche gegenüber Dritten werden bei der Bemessung der Hilfe in angemessener Weise angerechnet.
 5
 Für die Tilgung von Schulden wird in der Regel keine Unterstützung gewährt.
-
 § 21
 Arten
 Unterstützung wird in Bargeld, durch Gutsprachen oder auf andere Weise
@@ -317,6 +329,15 @@ d) Auflagen und Weisungen missachten.
 2
 Die Hilfe Suchenden sind auf die Möglichkeit einer Leistungskürzung
 schriftlich aufmerksam zu machen.
+1)
+2)
+
+8
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+BG über die Zuständigkeit für die Unterstützung Bedürftiger; SR 851.1.
+
+861.4
 § 22
 Verpfändung und Abtretung
 Unterstützungen dürfen vom Empfänger weder verpfändet noch abgetreten werden.
@@ -325,20 +346,12 @@ Auskunfts- und Meldepflicht
 1
 Wer um Unterstützung nachsucht, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen
 einzureichen.
-1)
-
-8
-
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-
-861.4
 2
 Er hat erhebliche Änderungen in seinen Verhältnissen unverzüglich zu
 melden.
 3
 Die Sozialbehörden sind berechtigt, nötigenfalls bei Dritten Auskünfte
 einzuholen, in der Regel nach Orientierung des Betroffenen.
-
 § 24
 Verwandtenunterstützung
 1
@@ -361,6 +374,14 @@ d) wenn die Hilfe Suchenden rückwirkende Leistungen von Sozial- oder Privatvers
 entsprechend der Höhe der in der gleichen Zeitspanne ausgerichteten
 Unterstützungen, sofern nicht eine Forderungsabtretung gemäss § 16 Abs.
 2 und 3 erfolgt und durchgeführt worden ist;
+1)
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+
+9
+2. A. – 1. 1. 2010 – 9
+
+861.4
 e) wenn die Hilfe Suchenden diese für andere als die von den Sozialdiensten
 festgelegten Zwecke verwenden und dadurch bewirken, dass erneut
 Unterstützung geleistet werden muss.
@@ -373,21 +394,12 @@ Unterstützungen, die durch unwahre oder unvollständige Angaben erwirkt wurden,
 Art.104 Abs.1 OR.
 4
 Der Hilfesuchende ist über die Rückerstattungspflicht zu unterrichten.
-
-1)
-
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-
-9
-2. A. – 1. 1. 2008 – 3
-
-861.4
 § 261)
 Verwirkung
 1
 Die Rückerstattungspflicht erlischt:
 a) mit Ablauf von 10 Jahren seit der letzten Unterstützung in den Fällen von
-§ 25 Abs.1 Bst. a, c, d und e;
+§ 25 Abs. 1 Bst. a, c, d und e;
 b) mit Ablauf von 25 Jahren seit der letzten Unterstützung im Falle von § 25
 Abs. 1 Bst. b;
 c) mit Ablauf von drei Jahren seit dem Tode des Empfängers, sofern dieser
@@ -395,6 +407,7 @@ vor Ablauf der genannten Fristen stirbt. Die Rückerstattungspflicht beschränkt
 2
 Bei Unterstützungen, die durch unwahre oder unvollständige Angaben
 erlangt wurden, tritt keine Verwirkung ein.
+
 2. Zuständigkeit
 § 271)
 Einwohnergemeinden
@@ -404,15 +417,6 @@ ihrem Heimatort wohnende Bürger sind;
 b) sie sorgen für Aufenthalter in Notfällen (Art. 13, 20 und 21 Z.U.G.2));
 c) sie beantragen der Direktion des Innern die Rückkehr eines bedürftigen
 Aufenthalters an seinen Wohnort oder die Verlegung in seinen Heimatkanton bzw. Heimatstaat (Art. 13 Abs. 2 und Art. 21 Abs. 2 Z.U.G.);
-d) sie beanspruchen familienrechtliche Unterhalts- und Unterstützungsbeiträge (Art. 289 Abs. 2, 328/329 ZGB und § 24);
-e) sie machen Rückerstattungsforderungen geltend (§ 25).
-§ 281)
-Bürgergemeinden
-Die Bürgergemeinden haben folgende Aufgaben:
-a) Sie unterstützen ihre hilfebedürftigen, an ihrem Heimatort wohnenden
-Bürger;
-b) sie beanspruchen familienrechtliche Unterhalts- und Unterstützungsbeiträge (Art. 289 Abs. 2, 328/329 ZGB und § 24);
-c) sie machen Rückerstattungsforderungen geltend (§ 25).
 1)
 2)
 
@@ -422,6 +426,15 @@ SR 851.1
 10
 
 861.4
+d) sie beanspruchen familienrechtliche Unterhalts- und Unterstützungsbeiträge (Art. 289 Abs. 2, 328/329 ZGB und § 24);
+e) sie machen Rückerstattungsforderungen geltend (§ 25).
+§ 281)
+Bürgergemeinden
+Die Bürgergemeinden haben folgende Aufgaben:
+a) Sie unterstützen ihre hilfebedürftigen, an ihrem Heimatort wohnenden
+Bürger;
+b) sie beanspruchen familienrechtliche Unterhalts- und Unterstützungsbeiträge (Art. 289 Abs. 2, 328/329 ZGB und § 24);
+c) sie machen Rückerstattungsforderungen geltend (§ 25).
 § 29
 Regierungsrat
 Der Regierungsrat regelt die Voraussetzungen und den Umfang der Unterstützung gemäss § 20 und den Vermögensverzehr gemäss § 19 Abs. 2.
@@ -444,6 +457,14 @@ f) sie fordert Rückerstattungen gemäss Art. 26 Abs. 2 Z.U.G. und in Fällen
 von § 33 Abs. 1 Bst. d und Abs. 2 ein;
 g) sie ist zuständig für den Verkehr mit dem Bund und, soweit rechtlich zulässig, mit ausländischen Behörden hinsichtlich unterstützungsbedürftiger Kantonsbürger im Ausland und unterstützungsbedürftiger Ausländer
 in der Schweiz.
+1)
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+
+11
+2. A. – 1. 1. 2010 – 9
+
+861.4
 § 31
 Subsidiäre Anwendung des Z.U.G.
 Die Bestimmungen des Z.U.G. gelten sinngemäss auch für die Regelung
@@ -456,14 +477,9 @@ Einwohner- und Bürgergemeinden
 1
 Die Einwohner- und Bürgergemeinden tragen die Unterstützungskosten,
 die nach Abzug der Leistungen Dritter übrig bleiben.
-11
-2. A. – 1. 1. 2008 – 3
-
-861.4
 2
 Bei Wechsel des Unterstützungswohnsitzes innerhalb des Kantons Zug
 trägt die bis dahin unterstützungspflichtige Gemeinde die Unterstützungskosten bis zum Ablauf des darauf folgenden Kalendermonats.1)
-
 § 33
 Kanton
 Der Kanton vergütet:
@@ -478,6 +494,15 @@ dort wohnhafte Zuger Kantonsbürger, soweit bundesrechtlich keine andere Regelun
 Für Zuger Kantonsbürger, die keinen Unterstützungswohnsitz begründen können und in den Heimatkanton zurückkehren oder zurückverlegt werden, vergütet der Kanton der Aufenthaltsgemeinde die Unterstützungskosten.
 1
 
+1)
+2)
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
+
+12
+
+861.4
 5. Abschnitt
 Förderungshilfe
 § 341)
@@ -490,37 +515,56 @@ Ergänzung zu den Angeboten der Gemeinden eine geeignete Fachstelle für
 Jugendschutz und Jugendförderung. Er kann diese Aufgabe einer privaten
 Trägerschaft übertragen.
 3
-Der Regierungsrat kann zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke Beiträge an kantonal tätige Institutionen und
-Gruppen gewähren, die Kinder- und Jugendprobleme zu lösen suchen oder
-Kindern und Jugendlichen eine sinnvolle Freizeitgestaltung ermöglichen.
+Der Regierungsrat kann zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke Beiträge an kantonal tätige Institutionen
+und Gruppen gewähren, die Kinder- und Jugendprobleme zu lösen suchen
+oder Kindern und Jugendlichen eine sinnvolle Freizeitgestaltung ermöglichen.
+§ 351)
+Beiträge an Aufenthalte in sozialen Heimen
+und heimähnlichen Organisationen
+1
+Der Kanton kann an die Kosten von
+a) Aufenthalten in sozialen Heimen,
+b) Platzierungen in eine Pflegefamilie durch Familienplatzierungs-Organisationen,
+c) institutionellen oder
+d) heimassoziierten Pflegeplätzen
+Beiträge ausrichten, sofern die Notwendigkeit der Unterbringung durch Fachleute abgeklärt ist, die betroffene Person und ihre Angehörigen für einen angemessenen Teil der Kosten selbst aufkommen und diese nicht anderweitig
+gedeckt werden können. Vorbehalten bleiben Sonderregelungen nach anderen
+Erlassen.
+2
+Beiträge an Aufenthalte in sozialen Heimen oder heimähnlichen Organisationen bedürfen der Kostengutsprache durch den Kanton. Diese hat vor dem
+Heimeintritt, der Platzierung oder der Belegung des Pflegeplatzes zu erfolgen.
+Ausnahmen bedürfen einer Begründung.
+3
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+
 1)
 2)
 
 Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 311); in Kraft am 1. Jan. 2009.
 
-12
+13
+2. A. – 1. 1. 2010 – 9
 
 861.4
-§ 35
-Beiträge an Aufenthalte in sozialen Heimen1)
-1
-Der Kanton kann an die Kosten von Heimaufenthalten Beiträge ausrichten, sofern die Notwendigkeit der Unterbringung durch Fachleute abgeklärt
-ist, der Betroffene und seine Angehörigen für einen angemessenen Teil der
-Kosten selbst aufkommen und diese nicht anderweitig gedeckt werden können. Vorbehalten bleiben Sonderregelungen nach anderen Erlassen.
-2
-Beiträge an Aufenthalte in sozialen Heimen bedürfen der Kostengutsprache durch den Kanton. Diese hat vor dem Heimeintritt zu erfolgen.
-Ausnahmen bedürfen einer Begründung.1)
-3
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+§ 35bis 1)
+Beiträge an andere Betreuungsformen
+Wird eine Person nicht durch ein soziales Heim oder eine heimähnliche
+Organisation gemäss § 35 betreut und kommt keine Sonderregelung nach anderen Erlassen zur Anwendung, so kann die zuständige Gemeinde Beiträge
+ausrichten.
 § 361)
-Verträge mit sozialen Heimen
+Verträge mit sozialen Heimen und heimähnlichen Organisationen
 1
-Der Regierungsrat kann mit Heimen innerhalb und ausserhalb des Kantons Verträge über die Aufnahme von Einwohnern aus dem Kanton Zug abschliessen sowie Vereinbarungen über allgemeine Beiträge oder Defizitbeiträge treffen.
+Der Regierungsrat kann mit Heimen und heimähnlichen Organisationen
+innerhalb und ausserhalb des Kantons Verträge über die Aufnahme von
+Einwohnern aus dem Kanton Zug abschliessen sowie Vereinbarungen über
+allgemeine Beiträge oder Defizitbeiträge treffen.
 2
 Der Kanton trägt die aus solchen Verträgen entstehenden Kosten.
 3
-Beiträge an Aufenthalte in solchen Heimen bedürfen der Kostengutsprache durch den Kanton. Diese hat vor dem Heimeintritt zu erfolgen. Ausnahmen bedürfen einer Begründung.
+Beiträge an Aufenthalte in solchen Heimen oder heimähnlichen Organisationen bedürfen der Kostengutsprache durch den Kanton. Diese hat vor dem
+Heimeintritt, der Platzierung oder der Belegung des Pflegeplatzes zu erfolgen.
+Ausnahmen bedürfen einer Begründung.
 4
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 § 372)
@@ -531,29 +575,27 @@ und dessen Umsetzung privaten Institutionen überträgt. Der Regierungsrat
 schliesst zu diesem Zweck eine Leistungsvereinbarung ab.
 2
 Er kann privaten Institutionen der Sozialhilfe Betriebsbeiträge gewähren, sofern diese spezialisierte Beratungen oder Dienstleistungen auf kantonaler Ebene erbringen.
-
-1)
-2)
-
-Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 369); in Kraft am 1. Jan. 2008.
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-
-13
-2. A. – 1. 1. 2008 – 3
-
-861.4
 § 38
 Betriebsbeiträge an ausserkantonale Institutionen
 Der Regierungsrat kann an ausserkantonale Institutionen der Sozialhilfe
 mit privater oder öffentlicher Trägerschaft Betriebsbeiträge leisten, soweit im
 Kanton keine entsprechenden Dienste angeboten werden.
+
+1)
+2)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 311); in Kraft am 1. Jan. 2009.
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+
+14
+
+861.4
 § 39
 Mitsprache
 1
 Der Regierungsrat kann Beiträge an private Institutionen davon abhängig machen, dass ihm in den leitenden Organen ein angemessenes Mitspracherecht eingeräumt wird.
 2
 Der Regierungsrat kann die Gewährung von Beiträgen mit Auflagen verbinden.
-
 6. Abschnitt
 
 Heimaufsicht
@@ -574,15 +616,22 @@ eidgenössischen Verordnung über die Aufnahme von Pflegekindern1).
 2
 Die Direktion des Innern erteilt Betriebsbewilligungen und übt die Aufsicht aus, soweit nicht andere Stellen dafür zuständig sind.
 
-14
-
-861.4
-6.bis Abschnitt1)
+6.bis Abschnitt2)
 Strafbestimmung
-§ 41bis 1)
+§ 41bis 2)
 Unrechtmässiges Erwirken von Leistungen
 1
 Wer gegenüber Vertretern von Sozialdiensten unwahre oder unvollständige Angaben macht, Tatsachen oder veränderte Verhältnisse verschweigt
+1)
+2)
+
+SR 211.222.338
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
+
+15
+2. A. – 1. 1. 2010 – 9
+
+861.4
 oder sich in anderer Weise einen Vorteil zu verschaffen versucht, in der Absicht, für sich oder andere Leistungen nach diesem Gesetz unrechtmässig zu
 erwirken, wird mit Busse bestraft.
 2
@@ -594,36 +643,31 @@ Schluss- und Übergangsbestimmungen
 1. Änderung bisherigen Rechts
 § 42
 Abzuändernde Erlasse
-Folgende Erlasse werden geändert:2)
-
+Folgende Erlasse werden geändert:1)
 2. Aufhebung von Erlassen
 § 43
 Aufzuhebende Erlasse
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind aufgehoben:
-a) Das Gesetz über das Armenwesen vom 28. November 19183) in der Fassung vom 24. September 19654);
-b) der Kantonsratsbeschluss über den Beitritt des Kantons Zug zum Konkordat über die wohnörtliche Unterstützung vom 24. September 19655);
-c) die Verordnung zum Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 11. Dezember 19786).
-Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 59); in Kraft am 1. Jan. 2008.
-Die Änderungen sind bei den entsprechenden Erlassen publiziert.
-3)
-GS 10, 495; GS 19, 93
-4)
-GS 19, 91
-5)
-BGS 861.11
-6)
-GS 21, 189
-1)
-2)
+a) Das Gesetz über das Armenwesen vom 28. November 1918 in der Fassung vom 24. September 19652);
+b) der Kantonsratsbeschluss über den Beitritt des Kantons Zug zum Konkordat über die wohnörtliche Unterstützung vom 24. September 19653);
+c) die Verordnung zum Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 11. Dezember 19784).
 
-15
-2. A. – 1. 1. 2008 – 3
-
-861.4
 3. Übergangsbestimmungen
 § 44
 Gemeindliche Aufgaben
 Die Gemeinden haben innert einem Jahr die Voraussetzungen für die Erfüllung ihrer Aufgaben gemäss § 9 zu schaffen.
+Die Änderungen sind bei den entsprechenden Erlassen publiziert.
+GS 19, 93
+3)
+GS 19, 91
+4)
+GS 21, 189
+1)
+2)
+
+16
+
+861.4
 § 45
 Bestehende Erwachsenenheime
 Für die bei Inkrafttreten dieses Gesetzes bestehenden Erwachsenenheime
@@ -643,4 +687,5 @@ der Kantonsverfassung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kra
 2
 Der Regierungsrat hat das Gesetz zu vollziehen.
 
-16
+17
+2. A. – 1. 1. 2010 – 9
