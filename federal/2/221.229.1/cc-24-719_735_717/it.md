@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Legge federale del 2 aprile 1908 sul contratto d'assicurazione (Legge sul contratto d'assicurazione, LCA)"
 short: "LCA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul contratto d’assicurazione
 221.229.1
 
 (Legge sul contratto d’assicurazione, LCA)1
-del 2 aprile 1908 (Stato 1° gennaio 2009)
+del 2 aprile 1908 (Stato 1° luglio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 in esecuzione dell’articolo 64 della Costituzione federale2;3
@@ -236,8 +236,8 @@ di assicurazione
 collettiva
 
 Quando il contratto comprenda più cose o più persone e la reticenza si
-riferisca solamente ad alcune di queste cose o di queste persone, l’assicurazione rimane in vigore per le altre ove risulti dalle circostanze
-che l’assicuratore le avrebbe assicurate anche sole alle medesime condizioni.
+riferisca solamente ad alcune di queste cose o di queste persone,
+l’assicurazione rimane in vigore per le altre ove risulti dalle circostanze che l’assicuratore le avrebbe assicurate anche sole alle medesime condizioni.
 Art. 8
 
 Validità del
@@ -823,8 +823,7 @@ capoverso 1 lettera b LAI;
 
 c.
 
-agli istituti della previdenza professionale secondo l’articolo
-68bis capoverso 1 lettera c LAI.
+agli istituti della previdenza professionale secondo l’articolo 68bis capoverso 1 lettera c LAI.
 
 2 Possono essere comunicati soltanto i dati necessari allo scopo in que-
 
@@ -1016,12 +1015,14 @@ soltanto se:
 a.
 
 esercitano le assicurazioni complementari all’assicurazione
-sociale malattie previste nell’articolo 12 capoverso 2 della legge federale del 18 marzo 199432 sull’assicurazione malattie;
+sociale malattie previste nell’articolo 12 capoverso 2 della
+legge federale del 18 marzo 199432 sull’assicurazione malattie;
 
 b.
 
-sono iscritte nel registro degli assicuratori LAINF di cui all’articolo 68 capoverso 2 della legge federale del 20 marzo 198133
-sull’assicurazione contro gli infortuni e offrono le assicurazioni complementari alla LAINF.
+sono iscritte nel registro degli assicuratori LAINF di cui
+all’articolo 68 capoverso 2 della legge federale del 20 marzo
+198133 sull’assicurazione contro gli infortuni e offrono le assicurazioni complementari alla LAINF.
 
 II. Disposizioni speciali all’assicurazione contro i danni
 Art. 48
@@ -1108,30 +1109,31 @@ essa un utile illecito, gli assicuratori non sono vincolati in suo confronto al 
 3 Ogni assicuratore ha diritto a tutta la prestazione convenuta.
 
 Art. 5434
-Cambiamento
-di proprietario
+Cambiamento di
+proprietario
 
 1 Se
 
-l’oggetto del contratto d’assicurazione cambia proprietario, il
-contratto si estingue al momento del passaggio di proprietà. Sono fatti
-salvi il capoverso 2 e l’articolo 67 capoversi 1 e 2 della legge federale
-del 19 dicembre 195835 sulla circolazione stradale.
+l’oggetto del contratto d’assicurazione cambia proprietario, i
+diritti e gli obblighi derivanti dal contratto d’assicurazione passano al
+nuovo proprietario.
 
-2 Nei Cantoni in cui gli edifici sottostanno obbligatoriamente all’as-
+2 Il nuovo proprietario può rifiutare per scritto il trasferimento del
 
-sicurazione privata contro l’incendio e contro i danni dovuti a eventi
-naturali, il contratto d’assicurazione esistente passa al nuovo proprietario, eccetto che questi o l’assicuratore lo disdica entro 14 giorni dopo
-il trapasso di proprietà.
+contratto entro 30 giorni dal trapasso di proprietà.
+3 L’impresa di assicurazione può disdire il contratto entro 14 giorni dal
+
+momento in cui è venuta a conoscenza dell’identità del nuovo proprietario. Il contratto si estingue al più presto 30 giorni dopo la disdetta.
+4 Gli articoli 28–32 si applicano per analogia se il cambiamento di
+
+proprietario provoca un aggravamento del rischio.
 
 34
-35
 
 16
 
-Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
-(RU 2005 5245 5251; FF 2003 3233).
-RS 741.01
+Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° lug. 2009
+(RU 2009 2799 2800; FF 2008 6745 6755).
 
 Contratto d’assicurazione
 
@@ -1143,10 +1145,10 @@ dello stipulante
 
 1 In caso di fallimento dello stipulante, il contratto si estingue con la
 
-dichiarazione di fallimento.36
+dichiarazione di fallimento.35
 2 Se fra le cose assicurate si trovano dei beni esclusi dal pignoramento
 
-(art. 92 della LF dell’11 apr. 188937 sulla esecuzione e sul fallimento),
+(art. 92 della LF dell’11 apr. 188936 sulla esecuzione e sul fallimento),
 il diritto derivante per questi beni dall’assicurazione rimane al fallito
 ed alla sua famiglia.
 Art. 56
@@ -1184,9 +1186,8 @@ contro la responsabilità civile
 a. Estensione
 
 Quando lo stipulante si sia assicurato contro le conseguenze della
-responsabilità inerente per legge ad un esercizio industriale,
-l’assicurazione si estende anche alla responsabilità dei suoi rappresentanti ed a quella delle persone incaricate di dirigere o sorvegliare
-l’esercizio.
+responsabilità inerente per legge ad un esercizio industriale, l’assicurazione si estende anche alla responsabilità dei suoi rappresentanti
+ed a quella delle persone incaricate di dirigere o sorvegliare l’esercizio.
 
 b. Pegno legale
 del terzo
@@ -1196,8 +1197,8 @@ danneggiato
 
 Art. 60
 
+35
 36
-37
 
 civile il terzo danneggiato ha, fino a concorrenza del risarcimento a lui
 spettante, un diritto di pegno sulla indennità dovuta allo stipulante.
@@ -1484,7 +1485,8 @@ Disposizioni di complemento e d’applicazione del CO
 
 1.
 
-quando per effetto dell’indicazione inesatta dell’età si sia pagato un premio inferiore a quello che avrebbe dovuto essere
+quando per effetto dell’indicazione inesatta dell’età si sia
+pagato un premio inferiore a quello che avrebbe dovuto essere
 pagato secondo l’età reale d’entrata, la prestazione dell’assicuratore sarà ridotta nella proporzione esistente fra il premio
 convenuto ed il premio di tariffa per l’età reale d’entrata. Se
 l’assicuratore ha già adempiuto può ripetere, con gl’interessi,
@@ -1511,7 +1513,7 @@ a. Principio;
 estensione
 
 1 Lo stipulante ha diritto di designare un terzo come beneficiario senza
-il consenso dell’assicuratore.38
+il consenso dell’assicuratore.37
 
 b. Diritto di
 disposizione
@@ -1524,7 +1526,7 @@ dello stipulante
 ione o solo una parte di esso.
 Art. 77
 pulante può disporre liberamente, tra vivi e per causa di morte, del
-diritto derivante dall’assicurazione.39
+diritto derivante dall’assicurazione.38
 2 Il diritto di revoca del beneficio cessa solo quando lo stipulante abbia
 
 rinunciato a tale revoca con la propria firma nella polizza e consegnata
@@ -1534,8 +1536,8 @@ c. Natura del
 diritto del
 beneficiario
 
+37
 38
-39
 
 22
 
@@ -1562,10 +1564,11 @@ beneficio si estingue col pignoramento del credito derivante
 dall’assicurazione e con la dichiarazione di fallimento dello stipulante.
 Esso rinasce quando cessi il pignoramento o sia revocato il fallimento.
 
-2 Se lo stipulante ha rinunciato alla revoca del beneficio, il diritto cre-
+2 Se lo stipulante ha rinunciato alla revoca del beneficio, il diritto
 
-ato dall’assicurazione a favore del beneficiario non soggiace all’esecuzione a vantaggio dei creditori dello stipulante.
-Art. 8040
+creato dall’assicurazione a favore del beneficiario non soggiace
+all’esecuzione a vantaggio dei creditori dello stipulante.
+Art. 8039
 e. Esclusione
 del pignoramento e del
 fallimento
@@ -1576,14 +1579,14 @@ dello stipulante non soggiacciono, salvo gli eventuali diritti di pegno,
 all’esecuzione a vantaggio dei creditori dello stipulante.
 Art. 81
 
-f. Subingresso41
+f. Subingresso40
 
 1 Se i beneficiari d’un contratto di assicurazione sulla vita sono il
 
 coniuge, il partner registrato o i discendenti dello stipulante, essi gli
 subentrano nei diritti e negli obblighi derivanti dal contratto di assicurazione non appena venga rilasciato nei suoi confronti un attestato di
 carenza di beni o egli sia dichiarato in fallimento, eccettochè non
-rifiutino espressamente un tal subingresso.42
+rifiutino espressamente un tal subingresso.41
 2I
 
 beneficiari sono tenuti a notificare all’assicuratore il trapasso
@@ -1597,14 +1600,14 @@ g. Riserva
 della azione
 rivocatoria
 
+39
 40
 41
 42
-43
 
 Rimangono ferme, di fronte alle disposizioni della presente legge circa
 l’assicurazione a beneficio di terzi, le prescrizioni degli articoli 285 e
-seguenti della legge federale dell’11 aprile 188943 sulla esecuzione e
+seguenti della legge federale dell’11 aprile 188942 sulla esecuzione e
 sul fallimento.
 
 Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica
@@ -1631,13 +1634,13 @@ aa. I beneficiari
 
 nata, s’intendono per tali i discendenti che hanno diritto alla successione.
 2 Per coniuge s’intende il coniuge superstite.
-2bis Per partner registrato s’intende il partner registrato superstite.44
+2bis Per partner registrato s’intende il partner registrato superstite.43
 3 Per superstiti, eredi o aventi causa designati come beneficiari s’in-
 
 tendono i discendenti che hanno diritto alla successione ed il coniuge
 superstite o il partner registrato superstite, e quando non vi siano né
 discendenti che hanno diritto alla successione né coniuge superstite o
-partner registrato superstite, le altre persone successibili45
+partner registrato superstite, le altre persone successibili44
 Art. 84
 bb. Le quote
 
@@ -1646,7 +1649,7 @@ bb. Le quote
 successione ed al coniuge superstite o al partner registrato superstite in
 qualità di beneficiari, la somma assicurata spetta per una metà al
 coniuge o partner e per l’altra metà ai discendenti secondo il loro
-diritto successorio.46
+diritto successorio.45
 2 Se furono designati quali beneficiari altri eredi, l’assicurazione è loro
 
 devoluta secondo il rispettivo diritto successorio.
@@ -1659,14 +1662,14 @@ devoluta in parti uguali.
 4 Scomparendo uno dei beneficiari, la sua quota si aggiunge in parti
 
 uguali a quelle degli altri.
-Art. 8547
+Art. 8546
 i. Ripudio della
 successione
 
+43
 44
 45
 46
-47
 
 24
 
@@ -1687,7 +1690,7 @@ Contratto d’assicurazione
 
 221.229.1
 
-Art. 8648
+Art. 8647
 Realizzazione
 in via di
 esecuzione e
@@ -1711,7 +1714,7 @@ quando il credito stesso sia inferiore al prezzo di riscatto, verso pagamento di
 
 loro domanda all’ufficio d’esecuzione o all’amministrazione del
 fallimento prima della realizzazione del credito.
-Art. 8749
+Art. 8748
 Assicurazione
 collettiva contro
 gl’infortuni;
@@ -1754,8 +1757,8 @@ ulteriori.
 dichiarazione di recesso dev’essere data all’assicuratore per
 iscritto prima che cominci un nuovo periodo di assicurazione.
 
+47
 48
-49
 
 Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RS 211.231).
@@ -1769,7 +1772,7 @@ tit. X).
 
 Disposizioni di complemento e d’applicazione del CO
 
-Art. 89a50
+Art. 89a49
 Diritto di recesso
 dello stipulante
 in regime di
@@ -1781,7 +1784,7 @@ ha concluso, su base di reciprocità, un accordo internazionale che
 preveda il riconoscimento di prescrizioni e provvedimenti in materia di
 sorveglianza e garantisca che tale Stato applichi normative equivalenti
 a quelle svizzere (Stato contraente), finché tale accordo rimane in
-vigore:51
+vigore:50
 a.
 
 lo stipulante che ha concluso un contratto d’assicurazione sulla
@@ -1817,8 +1820,8 @@ Trasformazione
 e riscatto
 a. In genere
 
+49
 50
-51
 
 26
 
@@ -1840,7 +1843,7 @@ Contratto d’assicurazione
 
 tare totalmente o parzialmente ogni assicurazione sulla vita per la
 quale vi sia certezza che l’avvenimento assicurato accadrà purché si
-siano pagati i premi di tre anni almeno.52
+siano pagati i premi di tre anni almeno.51
 Art. 91
 b. Determinazione dei valori
 
@@ -1853,7 +1856,7 @@ essere inserte nelle condizioni generali di assicurazione.
 3 L’Autorità
 
 federale di vigilanza sui mercati finanziari (FINMA)
-decide se i valori di trasformazione e di riscatto previsti siano adeguati.53
+decide se i valori di trasformazione e di riscatto previsti siano adeguati.52
 
 Art. 92
 1 Su domanda dell’avente diritto, l’assicuratore è tenuto a calcolare
@@ -1867,10 +1870,10 @@ dell’avente diritto l’assicuratore deve inoltre fornirgli i dati necessari
 scadenza del
 prezzo di
 per calcolare a mezzo di periti il valore di trasformazione o di riscatto.
-riscatto54
+riscatto53
 2 Ad istanza dell’avente diritto, la FINMA verifica gratuitamente
 
-l’esattezza dei valori calcolati dall’assicuratore.55
+l’esattezza dei valori calcolati dall’assicuratore.54
 3 Se l’avente diritto domanda il riscatto, il prezzo di riscatto scade tre
 
 mesi dopo che la domanda sia giunta all’assicuratore.
@@ -1887,10 +1890,10 @@ valore di riscatto, dandone comunicazione all’avente diritto che ne faccia ric
 
 dere entro sei settimane da quando ricevette questa comunicazione,
 invece della trasformazione, il valore di riscatto dell’assicurazione.
+51
 52
 53
 54
-55
 
 Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà
 contrattuale per i contratti d’assicurazione (RS 221.229.11).
@@ -1915,7 +1918,7 @@ Le disposizioni della presente legge, relative alla trasformazione ed al
 riscatto dell’assicurazione sulla vita, si applicano anche alle prestazioni
 che l’assicuratore ha concesso all’avente diritto come partecipazioni
 agli utili dell’impresa sotto forma d’aumento delle prestazioni di assicurazione.
-Art. 94a56
+Art. 94a55
 Art. 95
 
 Diritto di
@@ -1946,16 +1949,16 @@ inderogabili
 1 Non si possono modificare mediante convenzione gli articoli 9, 10,
 
 13, 24, 41 capoverso 2, 46a, 47, 51, 53, 62, 63, 65 capoverso 2, 67
-capoverso 4, 71 capoverso 1, 73 e 74 capoverso 1 della presente legge.57
+capoverso 4, 71 capoverso 1, 73 e 74 capoverso 1 della presente legge.56
 2 Questa
 
 disposizione non si applica alle assicurazioni-trasporti in
 quanto si tratti delle prescrizioni degli articoli 47 e 71 capoverso 1
 della presente legge.
 
-56
+55
 
-57
+56
 
 28
 
@@ -1972,15 +1975,15 @@ Contratto d’assicurazione
 Art. 98
 Disposizioni che 1 Le seguenti disposizioni della presente legge non possono essere
 non possono
-essere modificate modificate mediante convenzione a danno dello stipulante o dell’avena danno dello
-te diritto: articoli 1, 2, 3 capoversi 1–3, 3a, 6, 11, 12, 14 capoverso 4,
-stipulante o
-15, 19 capoverso 2, 20–22, 28, 29 capoverso 2, 30, 32, 34, 39 capoverdell’avente
-diritto58
-so 2 numero 2, secondo periodo, 42 capoversi 1–3, 44–46, 54–57, 59,
+essere modificate modificate mediante convenzione a danno dello stipulante o dela danno dello
+l’avente diritto: articoli 1, 2, 3 capoversi 1–3, 3a, 6, 11, 12, 14 capostipulante o
+verso 4, 15, 19 capoverso 2, 20–22, 28, 29 capoverso 2, 30, 32, 34, 39
+dell’avente
+diritto57
+capoverso 2 numero 2, secondo periodo, 42 capoversi 1–3, 44–46, 54–
 
-60, 72 capoverso 3, 76 capoverso 1, 77 capoverso 1, 87, 88 capoverso
-1, 89, 89a, 90–94, 95 e 96.59
+57, 59, 60, 72 capoverso 3, 76 capoverso 1, 77 capoverso 1, 87, 88
+capoverso 1, 89, 89a, 90–94, 95 e 96.58
 2 Questa disposizione non si applica alle assicurazioni-trasporti.
 
 Art. 99
@@ -2001,16 +2004,16 @@ d’assicurazione è retto dalle disposizioni del diritto delle obbligazioni.
 2 Per
 
 gli stipulanti e gli assicurati considerati disoccupati ai sensi
-dell’articolo 10 della legge del 25 giugno 198260 sull’assicurazione
+dell’articolo 10 della legge del 25 giugno 198259 sull’assicurazione
 contro la disoccupazione sono inoltre applicabili per analogia gli
 articoli 71 capoversi 1 e 2 e 73 della legge federale del 18 marzo
-199461 sull’assicurazione malattie.62
+199460 sull’assicurazione malattie.61
 
+57
 58
 59
 60
 61
-62
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
 (RU 2005 5245 5251; FF 2003 3233).
@@ -2028,7 +2031,7 @@ in vigore dal 1° gen. 2006 (RU 2005 5245 5251; FF 2003 3233).
 
 Disposizioni di complemento e d’applicazione del CO
 
-Art. 10163
+Art. 10162
 Rapporti di diritto non soggetti
 alla presente
 legge
@@ -2039,29 +2042,30 @@ legge
 
 ai contratti di riassicurazione;
 
-2.64 ai rapporti di diritto privato tra le imprese di assicurazione non
-sottoposte alla sorveglianza (art. 2 cpv. 2 LSA65) e i loro assicurati, ad eccezione dei rapporti di diritto per il cui esercizio
+2.63 ai rapporti di diritto privato tra le imprese di assicurazione non
+sottoposte alla sorveglianza (art. 2 cpv. 2 LSA64) e i loro assicurati, ad eccezione dei rapporti di diritto per il cui esercizio
 tali imprese di assicurazione sono sottoposte alla sorveglianza.
-2 Questi rapporti di diritto sono retti dal Codice delle obbligazioni66.
+2 Questi rapporti di diritto sono retti dal Codice delle obbligazioni65.
 
-Art. 101a67
+Art. 101a66
 Disposizione
 particolare concernente l’applicazione del
 diritto nei
 rapporti con Stati
 contraenti
 
-Gli articoli 101b e 101c della presente legge si applicano finché rimane in vigore un accordo internazionale che preveda il riconoscimento
-di prescrizioni e provvedimenti di sorveglianza e garantisca che lo
-Stato contraente interessato applichi normative equivalenti a quelle
+Gli articoli 101b e 101c della presente legge si applicano finché
+rimane in vigore un accordo internazionale che preveda il riconoscimento di prescrizioni e provvedimenti di sorveglianza e garantisca che
+lo Stato contraente interessato applichi normative equivalenti a quelle
 svizzere.
-Art. 101b68
+Art. 101b67
 
 Diritto applicabile nel campo
 dell’assicurazione diretta
 diversa dall’assicurazione sulla
 vita
 
+62
 63
 64
 65
@@ -2069,7 +2073,6 @@ vita
 67
 68
 69
-70
 
 30
 
@@ -2077,13 +2080,15 @@ vita
 
 disposizioni seguenti si applicano ai contratti relativi a rami
 dell’assicurazione diretta diversa dall’assicurazione sulla vita designati
-dal Consiglio federale conformemente all’articolo 6 LSA69 qualora
-essi coprano rischi situati, ai sensi del capoverso 5, in uno Stato contraente:70
+dal Consiglio federale conformemente all’articolo 6 LSA68 qualora
+essi coprano rischi situati, ai sensi del capoverso 5, in uno Stato contraente:69
 a.
 
 se lo stipulante ha la residenza abituale o l’amministrazione
-centrale nello Stato contraente in cui il rischio è situato, il diritto applicabile al contratto d’assicurazione è quello di tale Stato. Tuttavia, qualora il diritto di tale Stato lo consenta, le parti
-possono scegliere il diritto di un altro Stato;
+centrale nello Stato contraente in cui il rischio è situato, il
+diritto applicabile al contratto d’assicurazione è quello di tale
+Stato. Tuttavia, qualora il diritto di tale Stato lo consenta, le
+parti possono scegliere il diritto di un altro Stato;
 
 b.
 
@@ -2129,7 +2134,7 @@ possono verificarsi in uno Stato contraente diverso da quello in
 cui il rischio è situato, le parti possono sempre scegliere il
 diritto del primo Stato;
 
-f.71 per l’assicurazione dei grandi rischi secondo il capoverso 6, le
+f.70 per l’assicurazione dei grandi rischi secondo il capoverso 6, le
 parti contraenti possono scegliere qualsiasi diritto;
 g.
 
@@ -2156,7 +2161,7 @@ contraente in cui il rischio è situato.
 2 Sono
 
 fatte salve le disposizioni del diritto svizzero che, ai sensi
-dell’articolo 18 della legge federale del 18 dicembre 198772 sul diritto
+dell’articolo 18 della legge federale del 18 dicembre 198771 sul diritto
 internazionale privato, disciplinano imperativamente la fattispecie
 indipendentemente dal diritto applicabile.
 
@@ -2164,8 +2169,8 @@ indipendentemente dal diritto applicabile.
 
 colo 19 della legge federale del 18 dicembre 1987 sul diritto internazionale privato, dello Stato contraente in cui il rischio è situato o di
 
+70
 71
-72
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
 (RU 2005 5245 5251; FF 2003 3233).
@@ -2201,12 +2206,12 @@ quattro mesi che copre i rischi di viaggio o vacanza, indipendentemente dal ramo
 d.
 
 lo stipulante dimora abitualmente oppure, se è una persona
-giuridica, possiede uno stabilimento a cui si riferisce il contratto.73
+giuridica, possiede uno stabilimento a cui si riferisce il contratto.72
 
 6 Per grandi rischi s’intendono:
 
+72
 73
-74
 
 32
 
@@ -2231,7 +2236,7 @@ stipulante superi almeno due dei tre valori seguenti:
 1. totale del bilancio: 6,2 milioni di euro,
 2. importo netto del volume d’affari: 12,8 milioni di euro,
 3. 250 dipendenti a tempo pieno occupati in media durante
-l’esercizio.74
+l’esercizio.73
 
 Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
 (RU 2005 5245 5251; FF 2003 3233).
@@ -2242,25 +2247,25 @@ Contratto d’assicurazione
 
 221.229.1
 
-Art. 101c75
+Art. 101c74
 Diritto applicabile nel campo
 dell’assicurazione sulla vita
 
 1 Il diritto applicabile ai contratti d’assicurazione sulla vita nei rami
 
-assicurativi designati dal Consiglio federale conformemente all’articolo 6 LSA76 è quello dello Stato contraente in cui lo stipulante dimora
+assicurativi designati dal Consiglio federale conformemente all’articolo 6 LSA75 è quello dello Stato contraente in cui lo stipulante dimora
 abitualmente oppure, se è una persona giuridica, possiede uno stabilimento a cui si riferisce il contratto. Tuttavia, se il diritto di tale Stato lo
-consente, le parti possono scegliere il diritto di un altro Stato.77
+consente, le parti possono scegliere il diritto di un altro Stato.76
 2 Quando lo stipulante è una persona fisica e ha la residenza abituale in
 
 uno Stato contraente diverso da quello di cui ha la cittadinanza, le parti
 possono scegliere il diritto dello Stato contraente di cui lo stipulante ha
 la cittadinanza.
-3 ...78
+3 …77
 4 Sono
 
 fatte salve le disposizioni del diritto svizzero che, ai sensi
-dell’articolo 18 della legge federale del 18 dicembre 198779 sul diritto
+dell’articolo 18 della legge federale del 18 dicembre 198778 sul diritto
 internazionale privato, disciplinano imperativamente la fattispecie
 indipendentemente dal diritto applicabile.
 
@@ -2291,11 +2296,11 @@ dello stipulante o dell’avente diritto un indirizzo nella Svizzera.
 sente legge, ma che dopo l’entrata in vigore di questa possono essere
 denunciati a norma delle relative clausole, soggiacciono inoltre dalla
 
+74
 75
 76
 77
 78
-79
 
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3175 3179; FF 1993 I 609).
@@ -2316,7 +2321,7 @@ data alla quale potevano essere denunciati alle disposizioni indicate
 negli articoli 97 e 98 della presente legge.
 4 Nel rimanente si applicano per analogia gli articoli 882 e 883 del
 
-Codice federale delle obbligazioni del 14 giugno 188180.
+Codice federale delle obbligazioni del 14 giugno 188179.
 Art. 103
 Abrogazione
 di disposizioni
@@ -2326,7 +2331,7 @@ esistenti
 
 prescrizione dell’articolo 102 capoverso 4 della stessa, le disposizioni
 dell’articolo 896 del Codice federale delle obbligazioni del 14 giugno
-188181 e tutte quelle contrarie contenute nelle leggi e ordinanze cantonali.
+188180 e tutte quelle contrarie contenute nelle leggi e ordinanze cantonali.
 2 Tuttavia, la presente legge non modifica le disposizioni delle leggi e
 
 ordinanze cantonali che reggono gli istituti di assicurazione organizzati
@@ -2337,15 +2342,15 @@ in vigore
 della legge
 
 Il Consiglio federale è incaricato, conformemente alle disposizioni
-della legge federale del 17 giugno 187482 concernente le votazioni
+della legge federale del 17 giugno 187481 concernente le votazioni
 popolari su leggi e risoluzioni federali, di pubblicare la presente legge
 e di fissare la data della sua entrata in vigore.
-Data dell’entrata in vigore: 1° gennaio 191083
+Data dell’entrata in vigore: 1° gennaio 191082
 
+79
 80
 81
 82
-83
 
 34
 
