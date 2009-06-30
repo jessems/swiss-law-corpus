@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.512"
 title: "Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/81641/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/81645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16564"
 format: "pdf-layout"
 ---
@@ -57,49 +57,38 @@ beschliesst:
 
 <sup>1</sup> Es werden folgende Gebühren erhoben:
 
-| Nr. |  |  | Fr. |
-|---|---|---|---|
-| 1 | Gebühr bei einem Handänderungswert oder bei Begründung oder Änderung von dinglichen oder persönlichen Rechten je Fr. 50’000.- bzw. Bruchteile davon Diese Gebühr gilt auch bei der Beurkundung von Kaufrechtsverträgen und Vorverträgen zu Kaufverträgen. Sie fällt jedoch bei der Ausübung des Kaufrechts bzw. bei Abschluss des Hauptvertrages weg. Eigentumsübergänge infolge Erbgangs an mehr als einen Erben, die nicht im Zusammenhang mit einer Erbteilung erfolgen, je Grundstück 50.- | bis | 45.- 250.- |
+| Nr. |  |  |  | Fr. |
+|---|---|---|---|---|
+| 1 | Gebühr bei einem Handänderungswert oder bei Begründung oder Änderung von dinglichen oder persönlichen Rechten je Fr. 50’000.- bzw. Bruchteile davon Diese Gebühr gilt auch bei der Beurkundung von Kaufrechtsverträgen und Vorverträgen zu Kaufverträgen. Sie fällt jedoch bei der Ausübung des Kaufrechts bzw. bei Abschluss des Hauptvertrages weg. Bei der Begründung von Stockwerkeigentum gelten 70% des Wertes als Grundlage für die Gebühr. Bei einem Wert von über 10 Mio. Franken wird die Gebühr auf dem Mehrbetrag um 50% reduziert. Eigentumsübergänge infolge Erbgangs an mehr als einen Erben, die nicht im Zusammenhang mit einer Erbteilung erfolgen, je Grundstück Die Gebühr beträgt insgesamt höchstens Fr. 13 500.--. | 50.- | bis | 45.- 250.- |
 
-| 2 | Errichtung und Erhöhung von Grundpfandrechten je Fr. 50 000.- bzw. Bruchteile davon |  | 45.- |
-|---|---|---|---|
-| 3 | Aufnahme von Geschäften jeder Art im Urkundenprotokoll, je Seite 6.- | bis | 20.- |
-| 4 | Ausfertigung von Schuldbriefen, je Seite 8.- | bis | 20.- |
-| 5 | Eintragungen, Vormerkungen, Anmerkungen, Bemerkungen und Löschungen im Grundbuch |  | 8.- |
-| Nr. |  |  | Fr. |
-| 6 | Neuanlage (Beschrieb) oder Löschung eines Grundbuchblattes |  | 35.- |
-|  | 7 Beurkundung von öffentlichen letztwilligen Verfügungen, Eheverträgen, Erbverträgen, Verpfründungsverträgen und ähnlichen Rechtsgeschäften 50.- | bis | 800.- |
-| 8 | Beurkundung und Gründung einer Aktiengesellschaft oder einer anderen juristischen Person 200.- | bis | 1300.- |
-| 9 | Beurkundung von andern Vorgängen bei Aktiengesellschaften und anderen juristischen Personen 100.- | bis | 1000.- |
-| 10 | Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag |  | 0.50 ‰ |
-|  | im Rahmen von 50.- | bis | 1000.- |
-
-| 11 Registratur eines Beleges, einer Quittung oder ähnliche Verrichtungen je Seite (A 4) | 3.- |
-|---|---|
-
-| 12 Eintrag oder Löschung in den Hilfsregistern gemäss Art. 108 der Grundbuchverordnung | 7.- |
-|---|---|
-
-13 Neben den Gebühren gemäss Nrn. 1, 2, 7, 8, 9 und 10 wird der Arbeitsaufwand, welcher die Dauer von zwei Stunden übersteigt, je nach Schwierigkeit und Verantwortung be-
-
-| rechnet und zwar pro Stunde | 50.- | bis | 170.- |
-|---|---|---|---|
-| Diese Gebühren kommen auch zur Anwendung für Geschäfte und Amtshandlungen, die im Tarif nicht besonders genannt sind. |  |  |  |
-
-14 Aufbewahrung und Ausrichtung von Depositen aller Art, je Ein- oder Auszahlung:
-
-|  | bis Fr. 50 000.- | 20.- |
+| Nr. |  | Fr. |
 |---|---|---|
-|  | über Fr. 50 000.- | 40.- |
-| 15 | Veröffentlichung der Eigentumsübertragung von Grundstücken 20.- |  |
+| 2 | Errichtung und Erhöhung von Grundpfandrechten je Fr. 50 000.-- bzw. Bruchteile davon Bei einer Pfandsumme von über 8 Mio. Franken wird die Gebühr auf dem Mehrbetrag um 50% reduziert. Die Gebühr beträgt insgesamt höchstens Fr. 10 350.--. | 45.- |
 
-| 16 | Erstellen eins Grundbuchsauszugs im informatisierten Grundbuch inkl. Beglaubigung pro Grundstück |  | 50.- |
-|---|---|---|---|
-|  | ohne Beglaubigung pro Grundstück |  | 30.- |
-| 17 | Zugriffe elektronisch über einen Internetgeo-Datenserver (mit Passwort) |  | 5.- |
-|  | 18 Dauerbezug elektronischer Grundbuchauszüge pro Jahr und Grundbuchamt | 500.- bis | 10000. |
+| 3 | Aufnahme von Geschäften jeder Art im Urkundenprotokoll, je Seite | 6.- | bis | 20.- |
+|---|---|---|---|---|
+| 4 | Ausfertigung von Schuldbriefen, je Seite | 8.- | bis | 20.- |
+| 5 | Eintragungen, Vormerkungen, Anmerkungen, Bemerkungen und Löschungen im Grundbuch |  |  | 8.- |
+| 6 | Neuanlage (Beschrieb) oder Löschung eines Grundbuchblattes |  |  | 35.- |
+| 7 | Beurkundung von öffentlichen letztwilligen Verfügungen, Eheverträgen, Erbverträgen, Verpfründungsverträgen und ähnlichen Rechtsgeschäften | 50.- | bis | 800.- |
+| 8 | Beurkundung und Gründung einer Aktiengesellschaft oder einer anderen juristischen Person | 200.- | bis | 1300.- |
+| 9 | Beurkundung von andern Vorgängen bei Aktiengesellschaften und anderen juristischen Personen | 100.- | bis | 1000.- |
+| 10 | Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag |  |  | 0.50 ‰ |
+|  | im Rahmen von | 50.- | bis | 1000.- |
+| 11 | Registratur eines Beleges, einer Quittung oder ähnliche Verrichtungen je Seite (A 4) |  |  | 3.- |
+| 12 | Eintrag oder Löschung in den Hilfsregistern gemäss Art. 108 der Grundbuchverordnung |  |  | 7.- |
+| 13 | Neben den Gebühren gemäss Nrn. 1, 2, 7, 8, 9 und 10 wird der Arbeitsaufwand, welcher die Dauer von zwei Stunden übersteigt, je nach Schwierigkeit und Verantwortung berechnet und zwar pro Stunde | 50.- | bis | 200.- |
+|  | Diese Gebühren kommen auch zur Anwendung für Geschäfte und Amtshandlungen, die im Tarif nicht besonders genannt sind. |  |  |  |
+| Nr. |  |  |  | Fr. |
+| 14 | Aufbewahrung und Ausrichtung von Depositen aller Art, je Ein- oder Auszahlung: bis Fr. 50 000.- |  |  | 20.- |
+|  | über Fr. 50 000.- |  |  | 40.- |
+| 15 | Veröffentlichung der Eigentumsübertragung von Grundstücken |  |  | 20.- |
+| 16 | Erstellen eins Grundbuchsauszugs im informatisierten Grundbuch inkl. Beglaubigung pro Grundstück |  |  | 50.- |
+|  | ohne Beglaubigung pro Grundstück |  |  | 30.- |
+| 17 | Zugriffe elektronisch über einen Internetgeo-Datenserver (mit Passwort) |  |  | 5.- |
+| 18 | Dauerbezug elektronischer Grundbuchauszüge pro Jahr und Grundbuchamt |  |  | 500.- bis 10000.- |
 
-<sup>2</sup> Auf jede Amtshandlung nach Nr. 1, 2, 4 – 6 und 12 wird zusätzlich eine Grundbuchpauschale von Fr. 10.50 erhoben, welche auf der Rechnung separat auszuweisen ist. Sie steht dem Träger der Kosten des Informatikgrundbuchs zu.
+<sup>2</sup> Auf jede Wertpauschale nach Nr. 1 und 2 sowie auf jede Amtshandlung nach Nr. 4 - 6 und 12 wird zusätzlich eine Grundbuchpauschale von Fr. 10.50 erhoben. Die Summe der Grundbuchpauschalen ist auf der Rechnung separat auszuweisen und beträgt pro Gebührenposition höchstens Fr. 3150.--. Die Grundbuchpauschalen stehen dem Träger der Kosten des Informatikgrundbuchs zu.
 
 # III. Schlussbestimmung
 
@@ -115,15 +104,15 @@ Die Verordnung über die Veröffentlichung von Eigentumsübertragungen von Grund
 
 <sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^12]
 
-[^1]: GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66), vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398) und vom 20. Dezember 2005 (GS 21-52).
+[^1]: GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66), vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember 2005 (GS 21-52) und vom 23. Juni 2009 (GS 22-68).
 [^2]: Titel in der Fassung vom 1. Juni 1999.
 [^3]: SRSZ 231.110; in der Fassung gemäss § 240 ZPO (GS 16-563).
 [^4]: Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 1. Juni 1999.
 [^5]: SRSZ 173.111.
 [^6]: Abs. 1 in der Fassung vom 1. Juni 1999. Abs. 2 neu eingefügt am 20. Dezember 2005; bisheriger Abs. 2 wird zu Abs. 3.
 [^7]: Abs. 2 neu eingefügt am 7. August 1990.
-[^8]: Abs. 1 Nrn. 16 – 18 und Abs. 2 neu eingefügt am 20. Dezember 2005.
+[^8]: Abs. 1 Nrn. 1, 2 und 13 und Abs. 2 in der Fassung vom 23. Juni 2009. Abs. 1 Nrn. 16 - 18 in der Fassung vom 20. Dezember 2005.
 [^9]: Neu eingefügt am 1. Juni 1999.
 [^10]: SRSZ 213.211.
 [^11]: In der Fassung vom 1. Juni 1999 wird der bisherige § 6 zu § 7.
-[^12]: 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855) und vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085) in Kraft gesetzt.
+[^12]: 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085) und vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1466) in Kraft gesetzt.
