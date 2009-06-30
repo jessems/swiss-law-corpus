@@ -1,25 +1,34 @@
 ---
 jurisdiction: "AG"
 number: "831.971"
-title: "Anstellungsreglement für die Angestellten der SVA Aargau Sozialversicherung"
+title: "Anstellungsreglement für die Angestellten der SVA Aargau"
 lang: "de"
-version: "1998-10-30"
-source: "https://www.lexfind.ch/tolv/2970/de"
+version: "2009-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.971/versions/826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/941"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.971
 
-Anstellungsreglement
-für die Angestellten der
-SVA Aargau Sozialversicherung
-Vom 30. Oktober 1998
+Anstellungsreglement für die Angestellten der SVA Aargau
 
-Dieser Erlass wird durch Verweisung publiziert. Er kann bei der Staatskanzlei oder bei der Sozialversicherungsanstalt des Kantons Aargau
-eingesehen und bezogen werden.
+Vom 30.10.1998 (Stand 01.07.2009)
 
-Änderungen:
-AGS 2003, S. 1
+Die von der Verwaltungskommission am 15. August 2008 beziehungsweise 31. März 2009 beschlossene und vom Regierungsrat am 6. Mai 2009 genehmigte Änderung dieses Erlasses[^1] wird durch Verweisung publiziert. Der Erlass kann bei der Staatskanzlei oder bei der SVA Aargau eingesehen und bezogen werden. Die Änderung tritt am 1. Juli 2009 in Kraft.
 
-1
+1999 S. 244
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 30.10.1998 | 30.10.1998 | Erlass | Erstfassung | 1999 S. 244 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.10.1998 | 30.10.1998 | Erstfassung | 1999 S. 244 |
+
+[^1]: AGS 1999 S. 244; AGS 2003 S. 1
