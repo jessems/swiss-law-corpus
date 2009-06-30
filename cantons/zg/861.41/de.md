@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/113847/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/113853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Aufgehoben durch Änderung vom 27. Nov. 2007 (GS 29, 475).
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2009 – 8
 
 861.41
 § 1bis 1)
@@ -102,9 +102,7 @@ den SKOS-Richtlinien erlassen oder festlegen, dass bestimmte Teile nicht anwendb
 § 102)
 Nothilfe
 1
-Personen, die sich illegal in der Schweiz aufhalten und in Not geraten,
-haben auf Gesuch hin Anspruch auf Nothilfe im Umfang von Art. 12 der
-Bundesverfassung.
+Personen, die sich illegal in der Schweiz aufhalten und in Not geraten, haben auf Gesuch hin Anspruch auf Nothilfe im Umfang von Art. 12 der Bundesverfassung. Für Personen mit einem rechtskräftigen Nichteintretens- oder negativen Asylentscheid, welche Nothilfe beanspruchen, gilt die Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich vom 27. Januar 20093).4)
 2
 Die Nothilfe umfasst die Mittel und Betreuung, die in zeitlicher und
 sachlicher Hinsicht für ein menschenwürdiges Dasein unerlässlich sind.
@@ -126,20 +124,24 @@ Unterstützung wird in der Regel in Form von Geldleistungen ausgerichtet.1)
 Besteht Gefahr, dass Unterstützung nicht zweckentsprechend verwendet
 wird, so kann sie auf andere Weise, insbesondere in der Form von direkten
 Zahlungen an Dritte, gewährt werden.
+Fassung gemäss Änderung vom 27. Nov. 2007 (GS 29, 475); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 1. Febr. 2005 (GS 28, 273); in Kraft am 1. März 2005.
+3)
+BGS 861.42
+4)
+Fassung gemäss § 13 V SH für Personen aus dem Asylbereich vom 27. Jan. 2009 (GS 30, 99); in Kraft am
+1. Juli 2009.
+1)
+2)
+
+3
+2. A. – 1. 8. 2009 – 8
+
+861.41
 3
 Bei stationärer Unterbringung sind subsidiäre oder definitive Gutsprachen zu erteilen, soweit die Kostendeckung nicht aus eigenen Mitteln
 (§ 19 SHG, § 5 SHV) gesichert ist. Zahlungen haben direkt an die betreffende Institution zu erfolgen.
 
-1)
-2)
-
-Fassung gemäss Änderung vom 27. Nov. 2007 (GS 29, 475); in Kraft am 1. Jan. 2008.
-Fassung gemäss Änderung vom 1. Febr. 2005 (GS 28, 273); in Kraft am 1. März 2005.
-
-3
-2. A. – 1. 1. 2008 – 3
-
-861.41
 3. Meldung von Unterstützungsfällen
 § 121)
 Meldepflichten
@@ -220,7 +222,7 @@ Aufgehoben durch Änderung vom 27. Nov. 2007 (GS 29, 475).
 Fassung gemäss Änderung vom 27. Nov. 2007 (GS 29, 475); in Kraft am 1. Jan. 2008.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2009 – 8
 
 861.41
 b) wenn der Heimleiter und eine genügende Anzahl von Mitarbeitern nach
@@ -282,4 +284,4 @@ Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 GS 15, 545
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2009 – 8
