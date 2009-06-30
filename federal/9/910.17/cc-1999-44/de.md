@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV)"
 short: "ABBV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20090101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ format: "pdf"
 Verordnung
 über Flächen- und Verarbeitungsbeiträge im Ackerbau
 (Ackerbaubeitragsverordnung, ABBV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2009)
+vom 7. Dezember 1998 (Stand am 1. Juli 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 170 Absatz 3, 177 Absatz 1 und 180 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19981,2
+gestützt auf die Artikel 170 Absatz 3 und 177 Absatz 1 des Landwirtschaftsgesetzes
+vom 29. April 19981,2
 verordnet:
 
 1. Kapitel: Anbaubeiträge
@@ -59,8 +60,8 @@ AS 1999 393
 1
 SR 910.1
 2
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6175).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Juli 2009
+(AS 2008 3809).
 3
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 3809).
@@ -76,7 +77,9 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
 
 Landwirtschaft
 
-2bis Voraussetzung für die Gewährung des Beitrages für Zuckerrüben ist die schriftliche Festlegung einer bestimmten Liefermenge zwischen dem Bewirtschafter oder
+3 Voraussetzung für die Gewährung des Beitrages für Zuckerrüben ist die schrift-
+
+liche Festlegung einer bestimmten Liefermenge zwischen dem Bewirtschafter oder
 der Bewirtschafterin und den Zuckerfabriken durch Vertrag. Im konventionellen
 Anbau wird der Normalbeitrag bei einer vereinbarten Liefermenge von mindestens
 8 Tonnen Zucker je Hektare und im biologischen Anbau von mindestens 6 Tonnen
@@ -84,38 +87,39 @@ Zucker je Hektare (Mindestertrag) ausgerichtet. Der Normalbeitrag wird reduziert
 wenn die vereinbarte Liefermenge den Mindestertrag nicht erreicht. In diesem Fall
 errechnet sich der Beitrag aus der vereinbarten Liefermenge dividiert durch den
 Mindestertrag, multipliziert mit dem Normalbeitrag.6
-3 Die Flächen der einzelnen Kulturen müssen pro Betrieb mindestens 20 Aren betra-
-
-gen.7
 4 Für angestammte Flächen in der ausländischen Wirtschaftszone betragen die Bei-
 
 tragssätze 75 Prozent der Sätze für das Inland.
-5 Von den Anbaubeiträgen werden die EU-Direktzahlungen abgezogen, die für an-
+5 Von
 
-gestammte Flächen in der ausländischen Wirtschaftszone gemäss Verordnung (EG)
-Nr. 1782/2003 des Rates vom 29. September 2003 ausgerichtet werden, soweit diese
-nicht gemäss Artikel 67 Absatz 4 Buchstabe d der Direktzahlungsverordnung vom
-7. Dezember 19988 von den Direktzahlungen abgezogen werden.9
+den Anbaubeiträgen werden die EU-Direktzahlungen abgezogen, die für
+angestammte Flächen in der ausländischen Wirtschaftszone gemäss Verordnung
+(EG) Nr. 1782/2003 des Rates vom 29. September 2003 ausgerichtet werden, soweit
+diese nicht gemäss Artikel 67 Absatz 4 Buchstabe d der Direktzahlungsverordnung
+vom 7. Dezember 19987 von den Direktzahlungen abgezogen werden.8
+
 6 Für die Berechnung der Abzüge sind die EU-Direktzahlungen massgebend, die für
 
-das Vorjahr ausgerichtet wurden.10
+das Vorjahr ausgerichtet wurden.9
 Art. 2
 
-Voraussetzungen11
+Voraussetzungen10
 
 1 Anbaubeiträge werden nur ausgerichtet, wenn:
 
 a.
 
-…12
+…11
 
 b.
 
 der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach dem 1. Titel 3. Kapitel der Direktzahlungsverordnung vom
-7. Dezember 199813 erbringt;
+7. Dezember 199812 erbringt;
 
-c.14 auf dem Betrieb ein Arbeitsbedarf von mindestens 0,25 Standard-Arbeitskräften besteht;
-
+c.13 auf dem Betrieb ein Arbeitsbedarf von mindestens 0,25 Standard-Arbeitskräften besteht;
+d.14 mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des
+Betriebs erforderlich sind, von betriebseigenen Arbeitskräften ausgeführt
+werden; der Arbeitsaufwand berechnet sich nach dem Arbeitsvoranschlag,
 6
 7
 8
@@ -128,10 +132,8 @@ c.14 auf dem Betrieb ein Arbeitsbedarf von mindestens 0,25 Standard-Arbeitskräf
 
 2
 
-Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5821).
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5821).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3809).
 SR 910.13
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 885).
@@ -144,14 +146,15 @@ Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 SR 910.13
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5345).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
 
 Ackerbaubeitragsverordnung
 
 910.17
 
-d.15 mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des Betriebs erforderlich sind, von betriebseigenen Arbeitskräften ausgeführt werden; der Arbeitsaufwand berechnet sich nach dem Arbeitsvoranschlag, Ausgabe 1996, der Eidgenössischen Forschungsanstalt für Agrarwirtschaft und
-Landtechnik Tänikon.
-2 …16
+Ausgabe 1996, der Eidgenössischen Forschungsanstalt für Agrarwirtschaft
+und Landtechnik Tänikon.
+2 …15
 
 Art. 3
 
@@ -170,10 +173,10 @@ c.
 
 Parzellen oder Parzellenteile mit hohem Besatz an Problemunkräutern, insbesondere Blacken, Ackerkratzdisteln, Quecken oder Flughafer;
 
-d.17 Flächen mit Raps, Soja, Sonnenblumen, Ölkürbissen, Lein, Ackerbohnen,
+d.16 Flächen mit Raps, Soja, Sonnenblumen, Ölkürbissen, Lein, Ackerbohnen,
 Eiweisserbsen und Lupinen, die vor ihrem Reifezustand und nicht zur Körnergewinnung geerntet werden;
-e.18 Flächen mit Faserpflanzen, die vor ihrem Reifezustand geerntet werden;
-f.19 Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden.
+e.17 Flächen mit Faserpflanzen, die vor ihrem Reifezustand geerntet werden;
+f.18 Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden.
 Art. 4
 
 Altersgrenze
@@ -196,13 +199,12 @@ Gesuche
 1 Anbaubeiträge werden nur auf schriftliches Gesuch hin ausgerichtet. Das Gesuch
 
 ist an die vom Wohnsitzkanton bezeichnete Behörde zu richten.
+
 15
 16
 17
 18
-19
 
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5345). Aufgehoben durch
 Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6175).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
@@ -219,7 +221,7 @@ Landwirtschaft
 
 2 Ergänzend zu den Betriebsstrukturdaten nach der Landwirtschaftlichen Datenver-
 
-ordnung vom 7. Dezember 199820 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde zwischen dem 15. April und
+ordnung vom 7. Dezember 199819 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde zwischen dem 15. April und
 dem 15. Mai:
 a.
 
@@ -228,7 +230,7 @@ die Parzellen der Kulturen, für die Anbaubeiträge ausgerichtet werden; und
 b.
 
 die für angestammte Flächen in der ausländischen Wirtschaftszone für das
-Vorjahr bezogenen EU-Direktzahlungen.21
+Vorjahr bezogenen EU-Direktzahlungen.20
 
 3 Der Kanton kann:
 
@@ -250,7 +252,7 @@ für die Ausrichtung der Anbaubeiträge nicht mehr erfüllen, müssen das Beitra
 2 Sie müssen Massnahmen, die zur Nichteinhaltung von Bedingungen oder Auflagen
 
 führen, der zuständigen Behörde schriftlich melden, bevor sie diese ergreifen.
-Art. 722
+Art. 721
 
 Kontrollen
 
@@ -258,7 +260,7 @@ Kontrollen
 
 gemässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichprobenweise überprüft. Die Kontrollen werden teilweise ohne Voranmeldung durchgeführt.
 2 Die Kontrolle richtet sich nach der Inspektionskoordinationsverordnung vom
-14. November 200723.
+14. November 200722.
 3 Die Kontrollstelle überprüft die Angaben der Bewirtschafter und Bewirtschafterin-
 
 nen, kontrolliert die Bewirtschaftungsart und beurteilt vor der Ernte den Stand der
@@ -266,14 +268,11 @@ Kulturen.
 4 Stellt die Kontrollstelle bei der Kontrolle unrichtige Flächengaben, einen unbefriedigenden Stand der Kulturen oder das Nichteinhalten der gemeldeten Bewirtschaftungs- oder Verwendungsart fest oder werden ihr entsprechende Tatbestände von
 den Abnehmern gemeldet, so gibt sie dem Bewirtschafter oder der Bewirtschafterin
 unverzüglich davon Kenntnis.
-5 Bestreitet der Bewirtschafter oder die Bewirtschafterin die Ergebnisse der Kon-
 
-trolle, so kann er oder sie innerhalb der drei folgenden Werktage verlangen, dass der
-
+19
 20
 21
 22
-23
 
 4
 
@@ -288,6 +287,9 @@ Ackerbaubeitragsverordnung
 
 910.17
 
+5 Bestreitet der Bewirtschafter oder die Bewirtschafterin die Ergebnisse der Kon-
+
+trolle, so kann er oder sie innerhalb der drei folgenden Werktage verlangen, dass der
 Kanton innerhalb von 48 Stunden eine weitere Betriebs- oder Feldkontrolle durchführt. Das beanstandete Feld darf nicht vor der Überprüfung abgeerntet werden.
 6 Die Kantone erstellen jährlich nach den Vorgaben des Bundesamtes für Landwirt-
 
@@ -313,7 +315,8 @@ Kantonsgebiet;
 
 c.
 
-stellt dem Bundesamt jährlich die Auszahlungslisten auf elektronischen Datenträgern zu;
+stellt dem Bundesamt jährlich die Auszahlungslisten auf elektronischen
+Datenträgern zu;
 
 d.
 
@@ -334,26 +337,12 @@ Ausgestaltung der Datenübernahme fest.
 bewilligten Gesamtbetrag.
 
 2. Kapitel: Verarbeitungsbeiträge
-Art. 924
+Art. 923
 
-Verarbeitung von Ölsaaten
+23
 
-1 Der Bund richtet für die Verarbeitung von Ölsaaten (Raps, Soja und Sonnenblu-
-
-men) Beiträge aus.
-2 Für die Zeit vom 1. Januar 2008 bis zum 30. Juni 2009 werden für die Beiträge
-
-nach Absatz 1 und Artikel 10 Absatz 4 dieser Verordnung sowie Artikel 18a der
-Saatgutverordnung vom 7. Dezember 199825 jährlich höchstens 8,5 Millionen Franken zur Verfügung gestellt.26
-24
-25
-26
-
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-SR 916.151
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6175).
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009
+(AS 2008 3809).
 
 5
 
@@ -361,7 +350,7 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
-Art. 1027
+Art. 1024
 
 Verarbeitung durch Pilot- und Demonstrationsanlagen
 
@@ -384,21 +373,29 @@ einer allfälligen Markteinführung ermöglichen.
 2bis Die Anerkennung für Pilot- und Demonstrationsanlagen wird für eine Dauer von
 höchstens drei Jahren erteilt. In begründeten Fällen kann, bei gleichzeitiger Kürzung
 des vorherigen Beitragssatzes um mindestens einen Drittel, die Anerkennung um
-höchstens zwei Jahre verlängert werden.28
+höchstens zwei Jahre verlängert werden.25
 2ter Je anerkannte Pilot- und Demonstrationsanlage wird jährlich ein Verarbeitungs-
 
-beitrag von maximal 400 000 Franken ausgerichtet.29
+beitrag von maximal 400 000 Franken ausgerichtet.26
 3 Keine Beiträge werden ausgerichtet für nachwachsende Rohstoffe, die zur Ernäh-
 
 rung von Menschen oder Tieren dienen. Die Beiträge werden nicht beschränkt, wenn
 Nebenprodukte, die bei der Verarbeitung entstehen, als Futtermittel verwendet
 werden.
-4 Die vom Bundesamt beauftragte Organisation teilt die Beiträge für die Verarbeitung von Ölsaaten zu.
+4 …27
 5 Das Bundesamt teilt die Beiträge für die auf landwirtschaftlicher Nutzfläche pro-
 
-duzierte Biomasse (ohne Ölsaaten) zu. Der Beitrag beträgt maximal 200 Franken pro
-Hektoliter daraus produziertem reinem Ethanol oder 4 Rappen pro Kilowattstunde
-daraus produzierter Energie.
+duzierte Biomasse zu. Der Beitrag beträgt:
+a.
+
+maximal 100 Franken pro Hektoliter aus Biomasse produziertem reinem
+Ethanol, Rohöl und Biodiesel;
+
+b.
+
+maximal 17 Rappen pro Kilowattstunde aus Biomasse produzierter Energie,
+falls es sich um einen anderen Energieträger als Ethanol, Rohöl oder Biodiesel handelt.28
+
 Art. 11
 
 Flächen im Ausland
@@ -406,15 +403,11 @@ Flächen im Ausland
 Verarbeitungsbeiträge werden auch ausgerichtet für das Erntegut von Kulturen, die
 auf angestammten Flächen in der ausländischen Wirtschaftszone, in der Enklave
 Büsingen und im Fürstentum Liechtenstein angebaut worden sind.
-Art. 11a30
-
-Ernteausgleich
-
-Geben Pilot- und Demonstrationsanlagen zum Ausgleich von kleinen Ernten inländischen Raps für industrielle Zwecke zur Speiseölgewinnung ab, so können sie den
+24
+25
+26
 27
 28
-29
-30
 
 6
 
@@ -424,14 +417,16 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft ab 1. Juli 2009
 (AS 2007 6175).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft ab 1. Juli 2009
 (AS 2007 6175).
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009
+(AS 2008 3809).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Juli 2009
+(AS 2008 3809).
 
 Ackerbaubeitragsverordnung
 
 910.17
 
-Verarbeitungsbeitrag für die entsprechende Menge importierten Raps, höchstens
-jedoch für 3000 t, geltend machen.
+Art. 11a29
 Art. 12
 
 Aufzeichnungen
@@ -445,70 +440,16 @@ b.
 
 Mengen und Abnehmer der Verarbeitungsprodukte.
 
-Art. 12a31
-
-Leistungsvereinbarung
-
-1 Das Bundesamt beauftragt eine Organisation (beauftragte Organisation) mit der
-
-Zuteilung der Beiträge nach Artikel 9 Absatz 1 und Artikel 10 Absatz 4.
-2 Der Auftrag wird für zwei Jahre durch schriftlichen Vertrag vergeben. Das Bun-
-
-desamt überprüft jährlich die Einhaltung der Vertragsbestimmungen und den Einsatz
-der Beiträge nach Absatz 3.
-3 Die beauftragte Organisation ist verpflichtet, die Beiträge zur Optimierung der
-
-Wertschöpfung und zur effizienten Verarbeitung einzusetzen. Dabei sind folgende
-Bedingungen einzuhalten:
-a.
-
-Es werden höchstens 35 Franken je 100 kg verarbeitete Ölsaaten ausbezahlt.
-
-b.32 Der Beitrag für die Verarbeitung von nachwachsenden Rohstoffen in Pilotund Demonstrationsanlagen ist für Importraps im Rahmen des Ernteausgleichs so zu bemessen, dass der Einstandspreis von Importware jenen
-von verbilligtem Inlandraps in der Regel nicht unterschreitet.
-c.
-
-Alle Gesuchsteller sind gleich zu behandeln. Über die Beitragsgesuche wird
-nach Anhörung der interessierten Kreise mittels Verfügung entschieden.
-
-d.
-
-Für die Deckung der Kosten, die bei der Durchführung der Leistungsvereinbarung entstehen, kann die beauftragte Organisation angemessene Gebühren
-erheben. Die Gebühren müssen zuvor vom Eidgenössischen Volkswirtschaftsdepartement genehmigt werden.
-
-Art. 1333
+Art. 12a30
+Art. 1331
 
 Gesuche
 
 1 Gesuche um Anerkennung als Pilot- oder Demonstrationsanlage müssen spätestens
 
 bis zum 1. Februar des Jahres, in dem die Beiträge geltend gemacht werden, beim
-Bundesamt eingereicht werden.34
-31
-32
-33
-34
-
-Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005
-(AS 2004 5471).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4829).
-
-7
-
-910.17
-
-Landwirtschaft
-
-2 Gesuche um Beiträge nach Artikel 9 Absatz 1 und Artikel 10 Absatz 4 müssen bis
-
-spätestens vier Monate nach der Verarbeitung der Ölsaaten bei der beauftragten
-Organisation eingereicht werden. Die Verarbeitungsbetriebe müssen die voraussichtliche Verarbeitungsmenge der nächsten Ernte der beauftragten Organisation bis
-zum 1. April mitteilen.
+Bundesamt eingereicht werden.32
+2 …33
 3 Gesuche um Beiträge nach Artikel 10 Absatz 5 müssen bis spätestens vier Monate
 
 nach der Verarbeitung des nachwachsenden Rohstoffes beim Bundesamt eingereicht
@@ -521,7 +462,33 @@ Behörde eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
 am der Einreichungsfrist folgenden Werktag nachgereicht wird. Als Zeitpunkt des
 Eingangs der Telefax- oder der Internet-Eingabe gilt der Aufdruck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit der Interneteingabe. Massgebend für
 die Nachreichung ist der Poststempel oder der Eingangsvermerk bei persönlicher
-Übergabe.35
+Übergabe.34
+
+29
+30
+31
+32
+33
+34
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250). Aufgehoben durch
+Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009 (AS 2008 3809).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2001 (AS 2001 2507). Aufgehoben
+durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009 (AS 2008 3809).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4829).
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Juli 2009
+(AS 2008 3809).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4829).
+
+7
+
+910.17
+
+Landwirtschaft
 
 3. Kapitel: Verwaltungssanktionen und Eröffnung von Verfügungen
 Art. 14
@@ -556,23 +523,9 @@ festgestellt werden.
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen für zwei bis höchstens fünf Jahre verweigern.
-3 Die Kürzung der Beiträge ist im Anhang festgelegt.36
+3 Die Kürzung der Beiträge ist im Anhang festgelegt.35
 
-35
-36
-
-8
-
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4829).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6175).
-
-Ackerbaubeitragsverordnung
-
-Art. 1537
-
-910.17
+Art. 1536
 
 Eröffnung von Verfügungen
 
@@ -580,16 +533,37 @@ Eröffnung von Verfügungen
 2 Die Kantone eröffnen dem Bundesamt die Beschwerdeentscheide.
 
 4. Kapitel: Schlussbestimmungen
-Art. 1638
+Art. 1637
 
 Vollzug
 
-1 Das Bundesamt vollzieht diese Verordnung, soweit nicht die Kantone oder die
+1 Das Bundesamt vollzieht diese Verordnung, soweit nicht die Kantone zuständig
 
-beauftragte Organisation zuständig sind.
+sind.38
 2 Das Bundesamt beaufsichtigt den Vollzug durch die Kantone und die beauftragte
 
 Organisation.
+
+35
+36
+37
+38
+
+8
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6175).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Juli 2009
+(AS 2008 3809).
+
+Ackerbaubeitragsverordnung
+
+910.17
+
 Art. 1739
 Art. 18
 
@@ -597,14 +571,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-37
-38
 39
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
 Aufgehoben durch Ziff. II 2 der V vom 6. Mai 2009, in Kraft seit 1. Jan. 2009
 (AS 2009 2575).
 
