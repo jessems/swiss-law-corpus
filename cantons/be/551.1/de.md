@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/111648/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/111686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -62,21 +62,27 @@ Gerichtliche Polizei
 Die gerichtliche Polizei umfasst die Massnahmen zur Verfolgung von Straftaten sowie vorsorgliche
 Massnahmen für eine zweckmässige Strafverfolgung nach den Vorschriften des Gesetzes über das
 Strafverfahren.
-Art. 3
+Art. 3 [Fassung vom 4. 9. 2008]
 Sicherheitspolizei
-Die Sicherheitspolizei umfasst die in Artikel 1 Absatz 1 Buchstaben a, b und c sowie Artikel 1 Absatz 2
+1 Die Sicherheitspolizei umfasst die in Artikel 1 Absatz 1 Buchstaben a, b und c sowie Artikel 1 Absatz 2
+
 umschriebenen Aufgaben. Ziel ist es insbesondere, die Begehung von unmittelbar bevorstehenden oder
 die Fortsetzung von bereits begonnenen Straftaten zu verhindern.
+2 Die Kantonspolizei ist für die Anordnung einer Überwachung des Fernmeldeverkehrs
+
+(Teilnehmeridentifikation und Verkehrsdaten) ausserhalb des Strafverfahrens zuständig, um vermisste
+Personen zu finden. Die richterliche Genehmigung richtet sich nach den Vorschriften des Gesetzes vom
+15. März 1995 über das Strafverfahren (StrV [BSG 321.1]).
 Art. 4
 Verkehrspolizei
 Die Verkehrspolizei umfasst Aufgaben im Rahmen der Überwachung, Regelung und kurzfristigen
 Signalisation des Strassenverkehrs.
 Art. 5 [Fassung vom 11. 3. 2007]
 Subsidiarität der Zuständigkeit
+
 Die Polizeiorgane des Kantons und der Gemeinden werden nur tätig, soweit nicht eine andere Behörde
 zuständig ist oder diese nicht rechtzeitig handeln kann.
 Art. 6 [Fassung vom 11. 3. 2007]
-
 Kantonspolizei
 1 Die Kantonspolizei übt ihre Aufgaben auf dem ganzen Kantonsgebiet aus.
 2 Sie stellt für das ganze Kantonsgebiet den Empfang und die Weitergabe von Schaden- und
@@ -86,9 +92,13 @@ Alarmmeldungen sicher.
 
 des Ausweises.
 2. Erfüllung der gerichtspolizeilichen Aufgaben [Titel Fassung vom 11. 3. 2007]
-Art. 7 [Fassung vom 11. 3. 2007]
+Art. 7 [Fassung vom 4. 9. 2008]
 Grundsatz
-Alle Aufgaben im Bereich der gerichtlichen Polizei werden von der Kantonspolizei wahrgenommen.
+1 Alle Aufgaben im Bereich der gerichtlichen Polizei werden von der Kantonspolizei wahrgenommen.
+2 Soweit die Kantonspolizei für die Überwachung des ruhenden Verkehrs zuständig bleibt, kann der
+
+Kanton, handelnd durch die Polizei- und Militärdirektion, die Erfüllung dieser Aufgabe an Dritte übertragen.
+Die Aufgabenübertragung umfasst die Kompetenz zur Bussenerhebung und Anzeigenerstattung.
 Art. 8 [Fassung vom 11. 3. 2007]
 Ausnahmen
 1 Der Kanton, handelnd durch die Polizei- und Militärdirektion, kann die Erfüllung einzelner geeigneter
@@ -206,7 +216,6 @@ zustande, erlässt die Polizei- und Militärdirektion auf Gesuch der Parteien hi
 gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG
 155.21]). Für Gemeinden ohne Vertrag gilt Artikel 14 Absatz 5.
 Art. 12b [Eingefügt am 11. 3. 2007]
-
 Abgeltung der bestellten Leistungen
 1 Die von der Gemeinde für die bestellten Leistungen zu entrichtende Abgeltung setzt sich aus einem
 
@@ -262,6 +271,7 @@ beauftragen, die zur Verbesserung der Situation erforderlichen geeigneten Massna
 
 Art. 12f [Eingefügt am 11. 3. 2007]
 Einzelereignisse
+
 1 Das zuständige Gemeindeorgan entscheidet im Rahmen seiner Zuständigkeiten über die Steuerung von
 
 Einsätzen bei sensiblen Einzelereignissen, wie Demonstrationen und Grossveranstaltungen, sowie von
@@ -273,7 +283,6 @@ handeln.
 3 Die Kantonspolizei legt die operativen und taktischen Belange fest, insbesondere die Einsatzstärke
 
 sowie die einzusetzenden Mittel.
-
 4 Die Gemeinde stellt sicher, dass eine zuständige Stelle oder Person für die Kantonspolizei erreichbar
 
 ist.
@@ -328,13 +337,13 @@ zusammenschliessen.
 zwischen den Polizeiorganen des Kantons und der Gemeinden in den Bereichen der Sicherheits- und der
 Verkehrspolizei sowie der Amts- und Vollzugshilfe zugunsten der Gemeindebehörden die zuständige
 Regierungsstatthalterin oder der zuständige Regierungsstatthalter.
+
 Art. 15
 Vereinbarungen
 Der Regierungsrat kann mit dem Bund und mit anderen Kantonen Vereinbarungen über die polizeiliche
 Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz abschliessen.
 Art. 16
 Grenzüberschreitender Polizeieinsatz
-
 1. Grundsatz
 Der Regierungsrat kann andere Kantone um Einsatz von Polizeikräften im Kanton Bern ersuchen oder auf
 Gesuch hin den Einsatz von Polizeibehörden ausserhalb des Kantons anordnen. In Fällen von zeitlicher
@@ -383,6 +392,7 @@ Die Polizeiorgane des Kantons und der Gemeinden treffen [Fassung vom 11. 3. 2007
 besondere gesetzliche Grundlage unaufschiebbare Massnahmen, um eingetretene, ernste Störungen oder
 unmittelbar drohende, ernste Gefahren für die öffentliche Sicherheit und Ordnung zu beseitigen oder
 abzuwehren.
+
 Art. 23
 Grundsatz der Verhältnismässigkeit
 1 Von mehreren geeigneten Massnahmen haben die Polizeiorgane des Kantons und der Gemeinden
@@ -392,7 +402,6 @@ am wenigsten beeinträchtigt.
 2 Eine Massnahme darf nicht zu einem Nachteil führen, der zum angestrebten Erfolg in einem
 
 erkennbaren Missverhältnis steht.
-
 3 Eine Massnahme ist aufzuheben, wenn ihr Zweck erreicht ist oder sich zeigt, dass er nicht erreicht
 
 werden kann.
@@ -449,6 +458,7 @@ Sachen in ihrem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und Behältnis
 werden, wenn ihre Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwierigkeiten
 festgestellt werden kann, oder wenn Zweifel an der Richtigkeit ihrer Angaben, an der Echtheit ihrer
 Ausweispapiere oder am rechtmässigen Besitz von Fahrzeugen oder anderen Sachen besteht.
+
 Art. 28
 Erkennungsdienstliche Massnahmen
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] darf erkennungsdienstliche Massnahmen ausser in den
@@ -538,6 +548,7 @@ Wohnung ein Zivilgericht um Anordnung von Schutzmassnahmen ersucht, verlängert 
 automatisch bis zum Entscheid, längstens aber um 14 Tage. Das Zivilgericht setzt die weggewiesene oder
 fern gehaltene Person sowie die anordnende Polizeibehörde unverzüglich über den Eingang des Gesuchs
 und den anschliessenden Entscheid in Kenntnis.
+
 Art. 30
 Ausschreibung
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] schreibt eine Person aus, deren Aufenthaltsort nicht
@@ -703,6 +714,7 @@ ausübt. Erfolgt die Massnahme in Abwesenheit dieser Person, wird ein Protokoll 
 Art. 38
 Betreten von Grundstücken
 Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, dürfen die Polizeiorgane des Kantons
+
 und der Gemeinden [Fassung vom 11. 3. 2007] private Grundstücke betreten.
 Art. 39
 Betreten und Durchsuchen von Räumlichkeiten
@@ -787,6 +799,7 @@ Schwierigkeiten verbunden ist.
 
 die Sicherheit von Menschen gefährden. In der Verfügung kann angeordnet werden, dass diese Sachen
 unbrauchbar gemacht oder vernichtet werden.
+
 Art. 43
 4. Herausgabe sichergestellter Sachen oder des Erlöses
 1 Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, sind die Sachen an die Person
@@ -798,7 +811,6 @@ Erheben mehrere Personen Anspruch auf eine herauszugebende Sache oder ist die Be
 zweifelhaft, wird den Ansprechern eine Frist zur Erwirkung eines richterlichen Entscheids auf Herausgabe
 angesetzt. Nach unbenutztem Ablauf dieser Frist wird die Verwahrung aufgehoben und die Sache der
 Person zurückgegeben, bei welcher sie sichergestellt worden ist.
-
 3 Sind die Sachen verwertet worden, ist der Erlös herauszugeben.
 
 Art. 44
@@ -919,13 +931,100 @@ ermächtigt, Personendaten den Polizeiorganen des Kantons und der Gemeinden [Fas
 Absatz 3]
 
 Art. 51
-
 Einsatz von Bild- und Tonaufzeichnungsgeräten bei Massenveranstaltungen
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann bei oder im Zusammenhang mit öffentlichen
 
-Veranstaltungen und Kundgebungen Personen oder Personengruppen sowie deren Äusserungen auf Bildund Tonträgern aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu
+Veranstaltungen und Kundgebungen Personen oder Personengruppen sowie deren Äusserungen auf Bild-
+
+und Tonträgern aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu
 strafbaren Handlungen gegen Menschen oder Sachen kommen.
 2 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+Art. 51a [Eingefügt am 4. 9. 2008]
+Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten
+1. an öffentlichen Orten
+Zur Verhinderung und Ahndung von Straftaten können die Gemeinden mit Zustimmung der
+Kantonspolizei an einzelnen öffentlichen und allgemein zugänglichen Orten, an denen Straftaten
+begangen worden sind oder an denen mit Straftaten zu rechnen ist, Bildübermittlungs- und
+Bildaufzeichnungsgeräte für die Videoüberwachung einsetzen.
+Art. 51b [Eingefügt am 4. 9. 2008]
+2. zum Schutz öffentlicher Gebäude
+1 Die Inhaberinnen und Inhaber des Hausrechts können mit Zustimmung der Kantonspolizei innerhalb und
+
+ausserhalb von öffentlichen und allgemein zugänglichen kantonalen Gebäuden Bildübermittlungs- und
+Bildaufzeichnungsgeräte für die Videoüberwachung einsetzen, sofern ein erhöhtes Schutzbedürfnis
+besteht und soweit dies zum Schutz der Gebäude und ihrer Benutzerinnen und Benutzer erforderlich ist.
+2 Die Rechte der Inhaberinnen und Inhaber des Hausrechts werden von den Direktionen, der
+
+Staatskanzlei, den obersten Gerichtsbehörden und der Generalprokuratur wahrgenommen.
+3 Unter den Voraussetzungen gemäss Absatz 1 können die Gemeinden ihre öffentlichen und allgemein
+
+zugänglichen Gebäude schützen. Sie regeln die Zuständigkeiten.
+Art. 51c [Eingefügt am 4. 9. 2008]
+3. Anordnung, Rechtsschutz
+1 Die zuständige Behörde ordnet den Einsatz an und veröffentlicht die Verfügung zusammen mit einer
+
+Rechtsmittelbelehrung.
+2 Bildübermittlungs- und Bildaufzeichnungsgeräte dürfen erst angebracht werden, wenn die Verfügung
+
+vollstreckbar ist.
+3 Der Einsatz von Bild- und Tonaufzeichnungsgeräten durch die Kantonspolizei nach Bundesrecht bleibt
+
+vorbehalten.
+4 Die Verfügungen der Gemeinden können mit Beschwerde bei der Polizei- und Militärdirektion
+
+angefochten werden.
+5 Die zuständige Aufsichtsstelle für Datenschutz kann Beschwerde führen.
+6 Für das Verfahren und den Rechtsschutz gelten im Übrigen die Bestimmungen des VRPG.
+
+Art. 51d [Eingefügt am 4. 9. 2008]
+4. Kennzeichnung
+Der Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten ist deutlich zu kennzeichnen.
+Art. 51e [Eingefügt am 4. 9. 2008]
+5. Auswertung
+1 Die Bildaufzeichnungen werden ausgewertet, falls eine Strafanzeige, ein Strafantrag oder konkrete
+
+Verdachtsgründe für eine Straftat vorliegen und damit zu rechnen ist, dass die Aufzeichnungen als
+Beweismittel dienen können. Andernfalls sind die Aufzeichnungen 100 Tage nach ihrer Erstellung
+unbearbeitet zu vernichten.
+2 Die Auswertung der Aufzeichnungen erfolgt durch die Kantonspolizei.
+3 Ergeben sich bei der Auswertung konkrete Verdachtsgründe auf andere Straftaten, die mit der
+
+abzuklärenden Tat in keinem Zusammenhang stehen, werden die entsprechenden Bildaufzeichnungen
+ebenfalls ausgewertet.
+4 Nach der Auswertung unterliegen die Bildaufzeichnungen den Bestimmungen des StrV.
+
+Art. 51f [Eingefügt am 4. 9. 2008]
+6. Verordnung
+
+Der Regierungsrat regelt das Nähere durch Verordnung. Insbesondere regelt er
+a
+
+das Zustimmungsverfahren nach den Artikeln 51a und 51b,
+
+b
+
+die Kennzeichnungspflicht,
+
+c
+
+die Evaluation der Wirksamkeit der Videoüberwachung,
+
+d
+
+die Informationspflicht der Gemeinden,
+
+e
+
+die technische Überprüfung der Bildaufzeichnungsgeräte,
+
+f
+
+die organisatorischen und technischen Massnahmen zum Datenschutz,
+
+g
+
+die Führung eines öffentlich einsehbaren Katasters der im Kantonsgebiet aufgestellten Kameras.
 
 Art. 52
 Datenbearbeitungssysteme der Kantonspolizei
@@ -1018,7 +1117,6 @@ Dienststellen.
 7.2 Polizeiliche Berichte zur Person
 Art. 54
 Handlungsfähigkeitszeugnis
-
 1 Auf Gesuch hin erstellen die Gemeinden Handlungsfähigkeitszeugnisse [Einleitungssatz Fassung vom 11.
 
 3. 2007]
@@ -1089,13 +1187,13 @@ geltenden Recht.
 3 Gesuche um Vollzugshilfe sind schriftlich zu stellen. Sie haben den Zweck und die Rechtsgrundlage der
 
 Massnahme anzugeben.
+
 4 In dringenden Fällen kann das Gesuch formlos gestellt werden. Es ist jedoch auf Verlangen
 
 unverzüglich schriftlich zu bestätigen.
 5 Hat das Gesuch um Vollzugshilfe eine Freiheitsentziehung zum Inhalt, ist auch die Entscheidung der
 
 zuständigen Behörde über die Zulässigkeit der Freiheitsentziehung vorzulegen oder im Gesuch zu
-
 bezeichnen.
 6 Vorbehalten bleiben besondere Bestimmungen über die Amts- und Rechtshilfe.
 
@@ -1151,10 +1249,10 @@ an deren Durchführung. Das Nähere regeln die Gemeinden und, soweit die Kantons
 Regierungsrat durch Verordnung.
 10. Pflichten Privater
 Art. 62
+
 1 Privatdetektive und Private, die gewerbsmässig Personen schützen oder Grundstücke, Gebäude,
 
 gefährliche Güter und Werttransporte bewachen, sind verpflichtet,
-
 a
 
 der Kantonspolizei [Fassung vom 11. 3. 2007] Auskunft über getroffene und geplante
@@ -1200,7 +1298,9 @@ Strassenfahrzeuge: [Aufgehoben durch Kantonales Strassenverkehrsgesetz vom 27. 3
 761.11]
 
 5. Gesetz vom 15. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter
-(RstG): [BSG 152.321]
+(RstG): [Aufgehoben durch G vom 28. 3. 2006 über die Regierungsstatthalterinnen und
+Regierungsstatthalter; BSG 152.321]
+
 6. Gesetz vom 15. März 1995 über das Strafverfahren (StrV): [BSG 321.1]
 Art. 66
 Inkrafttreten
@@ -1214,8 +1314,8 @@ Inkraftsetzung auf den 1. Januar 1998
 Anhang
 8.6.1997 G
 BAG 97–135, in Kraft am 1. 1. 1998
-Änderungen
 
+Änderungen
 11.6.2001 G
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 25.3.2002 G
@@ -1287,4 +1387,13 @@ gemäss Ziffer 5 erst ab dem jeweiligen Zeitpunkt des Übergangs der Einsatzvera
 dahin erfüllen diese Gemeinden die Aufgaben nach diesem Gesetz gemäss bestehender
 Kompetenzordnung.
 31.3.2008 G
+
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
+4.9.2008 G
+BAG 09–24, in Kraft am 1. 7. 2009
+Übergangsbestimmungen
+1. Die Bildübermittlungs- und Bildaufzeichnungsgeräte gemäss Artikel 51a, die bei Inkrafttreten
+dieser Änderung angebracht sind, müssen umgehend ausser Betrieb genommen werden.
+2. Der Einsatz bereits angebrachter Bildübermittlungs- und Bildaufzeichnungsgeräte an Orten
+gemäss Artikel 51b ist innert drei Monaten nach Inkrafttreten dieser Änderung nachträglich zu
+verfügen und mit einer Rechtsmittelbelehrung zu veröffentlichen.

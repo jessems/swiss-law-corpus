@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/111648/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/111686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -60,20 +60,26 @@ Police judiciaire
 La police judiciaire prend les mesures nécessaires à la poursuite d'actes punissables et les mesures
 provisoires nécessaires à une poursuite pénale efficace conformément aux dispositions du Code de
 procédure pénale.
-Art. 3
+Art. 3 [Teneur du 4. 9. 2008]
 Police de sécurité [Teneur du 11. 3. 2007]
-La police de sécurité [Teneur du 11. 3. 2007] accomplit les tâches définies à l'article premier, 1er alinéa,
-lettres a, b et c ainsi qu'à l'article premier, 2e alinéa. Il lui incombe en particulier d'empêcher la commission
-imminente d'actes punissables ou d'interrompre la commission de tels actes.
+1 La police de sécurité accomplit les tâches définies à l’article 1, alinéa 1, lettres a, b et c ainsi qu’à
+
+l’article 1, alinéa 2. Il lui incombe en particulier d’empêcher la commission imminente d’actes punissables
+ou d’interrompre la commission de tels actes.
+2 La Police cantonale est compétente pour ordonner la surveillance de la correspondance par
+
+télécommunication (identification des usagers et données relatives au trafic) en dehors d’une procédure
+pénale afin de retrouver des personnes disparues. L’autorisation du juge est régie par les prescriptions du
+Code de procédure pénale du 15mars 1995 (CPP) [RSB 321.1].
 Art. 4
 Police routière
 La police routière accomplit les tâches relevant de la surveillance, de la régulation et de la signalisation
 temporaire de la circulation routière.
 Art. 5 [Teneur du 11. 3. 2007]
+
 Subsidiarité des compétences
 Les organes de police du canton et des communes entrent en action uniquement si aucune autre autorité
 n’est compétente ou si l’autorité compétente n’est pas en mesure d’agir à temps.
-
 Art. 6 [Teneur du 11. 3. 2007]
 Police cantonale [Teneur du 11. 3. 2007]
 1 La Police cantonale accomplit sa mission sur l’ensemble du territoire cantonal.
@@ -84,9 +90,13 @@ et des avis de sinistre.
 
 présentant leur carte de légitimation.
 2. Accomplissement des tâches de police judiciaire [Teneur du 11. 3. 2007]
-Art. 7 [Teneur du 11. 3. 2007]
+Art. 7 [Teneur du 4. 9. 2008]
 Principe [Teneur du 11. 3. 2007]
-La Police cantonale assume toutes les tâches de police judiciaire.
+1 La Police cantonale assume toutes les tâches de police judiciaire.
+2 Dans la mesure où la Police cantonale reste compétente pour la surveillance du stationnement des
+
+véhicules, le canton, agissant par la Direction de la police et des affaires militaires, peut déléguer cette
+tâche à des tiers. Celle-ci comprend la perception d’amendes et la dénonciation pénale.
 Art. 8 [Teneur du 11. 3. 2007]
 Exceptions [Teneur du 11. 3. 2007]
 1 Le canton, agissant par la Direction de la police et des affaires militaires, peut déléguer à la commune
@@ -126,12 +136,11 @@ Entraide administrative et assistance à l’exécution [Teneur du 11. 3. 2007]
 1 La commune est compétente pour l’entraide administrative et l’assistance à l’exécution au profit d’autres
 
 communes, des préfectures, des offices des poursuites et des faillites, ainsi que des autorités judiciaires
-locales
+locales.
 2 Sont exceptées de la compétence de la commune selon l’alinéa 1 les tâches relevant de la police de
 
 sécurité auprès des tribunaux, qui incombent à la Police cantonale.
 Art. 10a [Introduit le 11. 3. 2007]
-
 Compétence exclusive de la commune
 1 La commune est seule compétente pour
 
@@ -196,6 +205,7 @@ l'article 12, alinéa 2.
 
 l’ampleur correspondent au vœu de la commune, dans la mesure où ne s’y opposent pas des motifs
 objectifs de nature à dissuader le canton de s’engager.
+
 5 Les contrats portent sur une durée indéterminée. Le délai de résiliation est de deux ans, pour le 31
 
 décembre. L’article 12d, alinéa 4 est réservé.
@@ -204,7 +214,6 @@ décembre. L’article 12d, alinéa 4 est réservé.
 parties tentent de trouver une solution à l’amiable. Si cette tentative échoue, et sur demande des parties,
 la Direction de la police et des affaires militaires rend une décision administrative. Au surplus, les
 dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
-
 s’appliquent. L’article 14, alinéa 5 s’applique aux communes qui n’ont pas conclu de contrat.
 Art. 12b [Introduit le 11. 3. 2007]
 Indemnité pour les prestations commandées
@@ -323,11 +332,11 @@ ou la préfète connaît des litiges de compétence entre organes de police du c
 d’une commune en ce qui concerne la police de sécurité, la police routière, l’entraide administrative ou
 l’assistance à l’exécution fournies aux autorités communales.
 Art. 15
+
 Conventions
 Le Conseil-exécutif peut conclure avec la Confédération et avec d'autres cantons des conventions sur la
 coopération en matière de police et sur les interventions de police extracantonales.
 Art. 16
-
 Interventions extracantonales
 1. Principe
 Le Conseil-exécutif peut requérir auprès d'autres cantons l'intervention de forces de police dans le canton
@@ -378,6 +387,7 @@ Les organes de police du canton et des communes prennent [Teneur du 11. 3. 2007]
 légale particulière, les mesures d'urgence indispensables pour rétablir l'ordre en cas de troubles graves ou
 pour écarter des dangers graves menaçant directement la sécurité et l'ordre public.
 Art. 23
+
 Principe de proportionnalité
 1 Les organes de police du canton et des communes choisissent [Teneur du 11. 3. 2007] entre plusieurs
 
@@ -385,7 +395,6 @@ mesures appropriées celle qui paraît devoir porter le moins atteinte aux perso
 2 Une mesure ne doit pas causer un préjudice visiblement disproportionné par rapport au résultat
 
 recherché.
-
 3 Une mesure doit être levée lorsque le but est atteint ou qu'il se révèle impossible à atteindre.
 
 Art. 24
@@ -444,6 +453,7 @@ Mesures d'identification
 1 La Police cantonale [Teneur du 11. 3. 2007] est habilitée à procéder à des mesures d'identification dans
 
 des cas autres que ceux qui sont prévus dans la loi,
+
 a
 
 à l'encontre des personnes dont l'identité ne peut être contrôlée autrement ou qu'au prix de
@@ -532,6 +542,7 @@ du dépôt d'une demande, puis de sa décision, l'autorité de police ainsi que 
 mesures.
 Art. 30
 Avis de recherche
+
 1 La Police cantonale [Teneur du 11. 3. 2007] lance un avis de recherche au sujet d'une personne dont le
 
 lieu de séjour est inconnu
@@ -618,6 +629,7 @@ compétentes doivent prendre immédiatement les mesures nécessaires pour que la
 réduite à un minimum. Le juge de l'arrestation ou, pour les mineurs, le Tribunal des mineurs peuvent
 ordonner des mesures substitutives. [Introduit le 14. 9. 2004]
 Art. 35
+
 4. Décision judiciaire
 1 Lorsqu'une personne est privée de liberté en vertu de la présente loi, la Police cantonale [Teneur du 11.
 
@@ -786,7 +798,6 @@ laquelle l'objet avait été enlevé.
 3 La restitution porte sur le produit de la réalisation de l'objet si celui-ci a été réalisé.
 
 Art. 44
-
 5. Frais
 1 Les dépenses engendrées par la mise en sûreté et la conservation ainsi que les frais liés à la réalisation
 
@@ -911,11 +922,97 @@ enregistrer leurs propos s'il y a de sérieuses raisons de présumer que des act
 être commis à l'encontre de personnes ou d'objets.
 2 Le Conseil-exécutif règle les détails par voie d'ordonnance.
 
+Art. 51a [Introduit le 4. 9. 2008]
+Vidéosurveillance
+1. Lieux publics
+Avec l’approbation de la Police cantonale, les communes peuvent utiliser des appareils d’enregistrement
+ou de transmission d’images dans des lieux publics déterminés librement accessibles si des actes
+punissables y ont été commis ou s’il faut s’attendre à ce qu’il y en soit commis.
+Art. 51b [Introduit le 4. 9. 2008]
+2. Bâtiments publics
+1 Avec l’approbation de la Police cantonale, les personnes qui ont le droit de disposer des locaux peuvent
+
+procéder à la vidéosurveillance interne et externe de bâtiments cantonaux publics librement accessibles
+s’il existe un besoin de protection accru et que cette mesure est requise pour protéger le bâtiment et ses
+
+utilisateurs et utilisatrices.
+2 Les droits découlant de celui de disposer des locaux sont exercés par les Directions, la Chancellerie
+
+d’Etat, les autorités judiciaires suprêmes et le Parquet général.
+3 Aux conditions décrites à l’alinéa 1, une commune peut protéger ses bâtiments librement accessibles au
+
+public. Elle définit les compétences en la matière.
+Art. 51c [Introduit le 4. 9. 2008]
+3. Décision, voies de droit
+1 L’autorité compétente ordonne la vidéosurveillance par voie de décision qu’elle publie en l’assortissant
+
+d’une indication des voies de droit.
+2 Les appareils d’enregistrement ou de transmission d’images ne peuvent être installés que lorsque la
+
+décision est exécutoire.
+3 L’utilisation d’enregistreurs d’images et de sons par la Police cantonale selon le droit fédéral est
+
+réservée.
+4 La décision rendue par une commune peut être contestée par un recours auprès de la Direction de la
+
+police et des affaires militaires.
+5 L’autorité de surveillance compétente en matière de protection des données peut recourir.
+6 Les dispositions de la loi sur la procédure et la juridiction administratives s’appliquent à la procédure et
+
+aux voies de droit.
+Art. 51d [Introduit le 4. 9. 2008]
+4. Signalisation
+L’utilisation d’appareils d’enregistrement ou de transmission d’images doit être signalée clairement.
+Art. 51e [Introduit le 4. 9. 2008]
+5. Analyse
+1 Les images enregistrées sont analysées en cas de dénonciation, de plainte pénale ou d’indices concrets
+
+de la commission d’un acte punissable et s’il faut s’attendre à ce que l’enregistrement puisse servir de
+preuve. Dans le cas contraire, les enregistrements ne sont pas traités et sont détruits après 100 jours.
+2 L’analyse est faite par la Police cantonale.
+3 Si l’analyse fait apparaître des indices concrets de la commission d’autres actes punissables qui ne sont
+
+pas en rapport avec le fait à élucider, les données correspondantes seront également analysées.
+4 Après analyse, les données sont traitées selon les dispositions du Code de procédure pénale.
+
+Art. 51f [Introduit le 4. 9. 2008]
+6. Ordonnance
+Le Conseil-exécutif règle les détails par voie d’ordonnance. Il définit en particulier
+a
+
+la procédure d’approbation selon les articles 51a et 51b,
+
+b
+
+l’obligation de signaler la vidéosurveillance,
+
+c
+
+l’évaluation de l’efficacité de la vidéosurveillance,
+
+d
+
+l’obligation d’informer des communes,
+
+e
+
+la vérification technique des appareils d’enregistrement,
+
+f
+
+les mesures techniques et organisationnelles à prendre pour assurer la protection des données,
+
+g
+
+la gestion d’un cadastre accessible au public des caméras de surveillance installées sur le
+territoire du canton.
+
 Art. 52
 Systèmes de traitement des données de la Police cantonale
 1 La Police cantonale se sert de systèmes de traitement des données adéquats pour l'accomplissement
 
 de ses tâches légales et pour le contrôle de la gestion de ses affaires.
+
 2 Elle peut se servir de ces systèmes pour traiter des données personnelles particulièrement dignes de
 
 protection et des profils de la personnalité.
@@ -926,7 +1023,6 @@ des autres données.
 
 données qu’elle gère pour l’accomplissement des tâches définies à l’article 1, alinéa 1, lettres a à e
 [Teneur du 11. 3. 2007] :
-
 a
 
 les services de la Police cantonale,
@@ -1029,6 +1125,7 @@ exercice des droits civils.
 3 Dans les cas prévus par la loi, un certificat de bonnes mœurs est établi avec les informations
 
 complémentaires définies dans la loi.
+
 Art. 55
 Rapport d'informations
 1 La Police cantonale établit des rapports d'informations à l'intention des autorités pénales et des services
@@ -1036,7 +1133,6 @@ Rapport d'informations
 civils et militaires qui le requièrent, si la loi le prévoit ou si l'accomplissement des tâches légales incombant
 à l'autorité requérante l'exige impérativement.
 2 La requête expose le but et la nature des informations demandées et fait état des bases légales.
-
 3 En cas de doute, la Direction de la police et des affaires militaires décide de l'établissement d'un rapport
 
 d'informations.
@@ -1091,6 +1187,7 @@ d’interventions dans le cadre des articles 12d à 12f. [Teneur du 11. 3. 2007]
 3 La responsabilité et la réparation morale sont exclues dans le cas de mesures licites exécutées contre
 
 des personnes par les organes de police du canton et des communes en vertu de l’article 24. Dans ces
+
 cas, une indemnité peut cependant être versée pour des raisons d’équité. [Teneur du 11. 3. 2007]
 4 ... [Abrogé le 11. 3. 2007]
 
@@ -1099,7 +1196,6 @@ Art. 58
 1 Les tiers qui prêtent assistance à la police dans l'accomplissement de ses tâches ont un droit à la
 
 réparation des dommages qu'ils ont subi de ce fait.
-
 2 Les prétentions opposables le cas échéant aux auteurs de dommages sont transférées de par la loi au
 
 canton ou à la commune pour le montant des dommages-intérêts.
@@ -1158,12 +1254,12 @@ Art. 63
 Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires de la présente loi.
 Art. 64
+
 Abrogation d'un acte législatif
 Le décret du 27 janvier 1920 sur la police locale est abrogé.
 Art. 65
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-
 1. Loi du 12 septembre 1985 sur l'établissement et le séjour des Suisses (LES) [RSB 122.11]
 2. Loi du 20 mai 1973 sur les communes [Abrogée par L du 16. 3. 1998 sur les communes; RSB
 170.11]
@@ -1174,7 +1270,9 @@ Les actes législatifs suivants sont modifiés:
 4. Loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [Abrogée,
 actuellement L cantonale du 27. 3. 2006 sur la circulation routière (LCCR); RSB 761.11]
 
-5. Loi du 16 mars 1995 sur les préfets et les préfétes (LPr) [RSB 152.321]
+5. Loi du 16 mars 1995 sur les préfets et les préfétes (LPr) [Abrogée par L du 28. 3. 2006 sur les
+préfets et les préfètes (LPr); RSB 152.321]
+
 6. Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]
 Art. 66
 Entrée en vigueur
@@ -1201,6 +1299,7 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 11.03.2007 L
 ROB 07–91; en vigueur dès le 1. 1. 2008
 Dispositions transitoires
+
 1. La Police cantonale transfère dans son corps les membres des polices communales aux
 conditions cumulatives suivantes:
 a
@@ -1222,7 +1321,6 @@ aux ressources humaines transférées.
 l’intégration dans une classe de traitement, il est tenu compte autant que faire se peut de la
 rétribution antérieure.
 Des solutions particulières sont réservées pour les cadres des polices communales.
-
 3. Les premières personnes de contact de la Police cantonale pour les communes de Berne,
 Biel/Bienne, Langenthal et Berthoud sont designées d’entente entre le canton et ces communes.
 4. Les contrats déjà conclus entre le canton et certaines communes sont résiliés selon les
@@ -1259,3 +1357,12 @@ Jusqu’à ce moment-là, les communes accomplissent les tâches prévues par la
 la réglementation actuelle des compétences.
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
+4.9.2008 L
+ROB 09–24; en vigueur dès le 1. 7. 2009
+Dispositions transitoires
+1. Les appareils d’enregistrement ou de transmission d’images au sens de l’article 51a déjà
+installés à la date d’entrée en vigueur de la présente modification doivent être mis hors service
+immédiatement.
+2. Pour les appareils déjà installés, la vidéosurveillance au sens de l’article 51b requiert une
+décision dans un délai de trois mois après l’entrée en vigueur de la présente modification; cette
+décision doit être publiée avec une indication des voies de droit.
