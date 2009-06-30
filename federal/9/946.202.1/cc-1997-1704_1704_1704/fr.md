@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20090101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,14 +18,14 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er janvier 2009)
+du 25 juin 1997 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
 des biens1,
 vu l’art. 22a, al. 1, let. b, de la loi du 20 juin 1997 sur les armes2,
-vu l’art. 150a, al. 2, let. c, de la loi du 3 février 1995 sur l’armée et l’administration
-militaire3,4
+vu l’art. 150a, al. 2, let. c, de la loi du 3 février 1995 sur l’armée et
+l’administration militaire3, 4
 arrête:
 
 Chapitre 1
@@ -40,10 +40,13 @@ Champ d’application
 
 lisables à des fins civiles et militaires et des biens militaires spécifiques qui font
 l’objet de mesures internationales de contrôle non obligatoires en droit international.
-2 Les biens utilisables à des fins civiles et militaires de la liste industrielle de l’Ar-
+2 Les
 
-rangement de Wassenaar (WA), du Régime de contrôle de la technologie des missiles (MTCR), de la liste des biens à double usage du Groupe des pays fournisseurs
-nucléaires (NSG) et du Groupe d’Australie (AG) sont mentionnés dans l’annexe 2.
+biens utilisables à des fins civiles et militaires de la liste industrielle de
+l’Arrangement de Wassenaar (WA), du Régime de contrôle de la technologie des
+missiles (MTCR), de la liste des biens à double usage du Groupe des pays fournisseurs nucléaires (NSG) et du Groupe d’Australie (AG) sont mentionnés dans
+l’annexe 2.
+
 3 Les biens militaires spécifiques de la liste des munitions de l’Arrangement de Was-
 
 senaar sont mentionnés dans l’annexe 3.
@@ -80,13 +83,16 @@ Définitions
 a.
 
 développement: toutes les étapes préalables à la production en série, telles
-que la conception, la recherche, l’analyse, l’élaboration des concepts, l’assemblage et l’essai de prototypes, l’élaboration des plans de production pilotes et des données de conception, le processus de transformation des données
-de conception en un produit, la conception de configuration, la conception
-d’intégration, plans;
+que la conception, la recherche, l’analyse, l’élaboration des concepts,
+l’assemblage et l’essai de prototypes, l’élaboration des plans de production
+pilotes et des données de conception, le processus de transformation des
+données de conception en un produit, la conception de configuration, la
+conception d’intégration, plans;
 
 b.
 
-production: toutes les étapes de la fabrication telles que l’ingénierie des produits, la production, l’intégration, l’assemblage, l’inspection, les essais, l’assurance de qualité;
+production: toutes les étapes de la fabrication telles que l’ingénierie des produits, la production, l’intégration, l’assemblage, l’inspection, les essais,
+l’assurance de qualité;
 
 c.
 
@@ -253,9 +259,9 @@ c.
 contribueront à l’armement conventionnel d’un Etat dont le comportement
 menace la sécurité régionale ou internationale.
 
-2 Au demeurant, les motifs de refus du permis énoncés à l’art. 6 de la loi sur le con-
+2 Au demeurant, les motifs de refus du permis énoncés à l’art. 6 de la loi sur le
 
-trôle des biens sont applicables.13
+contrôle des biens sont applicables.13
 3 La réexportation d’un bien importé peut également être refusée si l’Etat d’origine
 
 informe le SECO qu’il exige son consentement pour la réexportation et que celui-ci
@@ -372,11 +378,13 @@ s’il subsiste un des motifs de refus selon l’art. 6; ou
 b.
 
 si la personne physique ou morale ou ses organes ont été condamnés, au
-cours des deux années ayant précédé la présentation de la demande, pour infraction:
+cours des deux années ayant précédé la présentation de la demande, pour
+infraction:
 1. à la loi du 13 décembre 1996 sur le contrôle des biens;
-2.19 aux dispositions concernant l’exportation, l’importation et le transit figurant dans la loi du 13 décembre 1996 sur le matériel de guerre20, de
+2.19 aux dispositions concernant l’exportation, l’importation et le transit
+figurant dans la loi du 13 décembre 1996 sur le matériel de guerre20, de
 la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures21 ou de la loi du 21 mars 2003 sur l’énergie nucléaire22;
-3. ...23
+3. …23
 
 2 La LGO et la LGE peuvent le cas échéant être refusées pendant un an. Ce délai
 
@@ -410,16 +418,19 @@ Exceptions au régime du permis d’exportation
 
 a.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 0-099, vers les Etats énumérés dans l’annexe 4;
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
+répond au code 0-099, vers les Etats énumérés dans l’annexe 4;
 
 b.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 0-099, si la valeur des biens expédiés ne dépasse pas
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
+répond au code 0-099, si la valeur des biens expédiés ne dépasse pas
 5000 francs;
 
 c.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 101-399, si la valeur des biens expédiés ne dépasse pas
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
+répond au code 101-399, si la valeur des biens expédiés ne dépasse pas
 1000 francs;
 
 Nouvelle teneur selon le ch. 4 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
@@ -545,8 +556,8 @@ Recours à des experts aux fins d’expertises techniques
 1 Le
 
 SECO peut faire appel à d’autres autorités fédérales, à l’Association de
-l’industrie suisse des machines, des équipements électriques et des métaux
-(Swissmem), à la Société suisse des industries chimiques (SSIC), à d’autres organisations spécialisées ou à des experts pour des expertises techniques.33
+l’industrie suisse des machines, des équipements électriques et des métaux (Swissmem), à la Société suisse des industries chimiques (SSIC), à d’autres organisations
+spécialisées ou à des experts pour des expertises techniques.33
 
 2 Le personnel des organisations spécialisées et les experts sont tenus au secret de
 fonction au sens de l’art. 320 du code pénal suisse34.
@@ -712,7 +723,7 @@ Transit
 
 Art. 25
 
-...42
+…42
 
 946.202.1
 
@@ -887,23 +898,32 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 
 Commerce extérieur
 
-Annexes 1 à 358
+Annexes 1 et 258
+(art. 3, al. 1)
+Annexe 359
 (art. 3, al. 1)
 
 58
 
+59
+
 14
 
-Le texte des annexes 1 à 3 n’est plus publié dans le RO. Les annexes sont disponibles sur
+Le texte des annexes 1 et 2 n’est plus publié dans le RO. Les annexes sont disponibles sur
 Internet (www.seco.admin.ch [Rubrique: Politique économique extérieure/Contrôles
 à l’exportation/Produits industriels]). Des tirés à part des annexes peuvent être obtenus sur
+demande auprès du SECO, secteur contrôles à l’exportation/produits industriels.
+Le texte sur Internet fait foi (voir RO 2009 2647).
+Le texte de l'annexe 3 n’est plus publié dans le RO. L'annexe est disponible sur Internet
+(www.seco.admin.ch [Rubrique: Politique économique extérieure/Contrôles
+à l’exportation/Produits industriels]). Des tirés à part de l'annexe peuvent être obtenus sur
 demande auprès du SECO, secteur contrôles à l’exportation/produits industriels.
 Le texte sur Internet fait foi (voir RO 2008 569).
 
 Ordonnance sur le contrôle des biens
 
 946.202.1
-Annexe 459
+Annexe 460
 (art. 8 et 13)
 
 Liste des pays selon les art. 8 et 13
@@ -937,7 +957,7 @@ Suède
 Turquie
 Ukraine
 
-59
+60
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur depuis le
 1er août 2005 (RO 2005 3537).
@@ -948,16 +968,16 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur d
 
 Commerce extérieur
 
-Annexe 560
+Annexe 561
 (art. 3, al. 1)
 
 Biens qui ne sont pas soumis aux régimes internationaux
 de contrôle à l’exportation
 
-60
 61
-
 62
+
+63
 
 16
 
@@ -965,18 +985,20 @@ de contrôle à l’exportation
 
 Les armes, éléments essentiels d’armes, accessoires d’armes, munitions et
 éléments de munitions mentionnés dans la loi du 20 juin 1997 sur les armes,
-qui ne sont pas soumis à la législation sur le matériel de guerre ni à l’annexe 3 de la présente ordonnance. Sont exemptés du trafic à titre non professionnel les poignards et les couteaux selon l’art. 7, al. 2, de l’ordonnance du
-21 septembre 1998 sur les armes61.
+qui ne sont pas soumis à la législation sur le matériel de guerre ni à
+l’annexe 3 de la présente ordonnance. Sont exemptés du trafic à titre non
+professionnel les poignards et les couteaux selon l’art. 7, al. 2, de l’ordonnance du 21 septembre 1998 sur les armes62.
 
 2.
 
 Les matières explosives et la poudre de guerre mentionnées dans la loi du
-25 mars 1977 sur les explosifs62, qui ne sont pas soumises à la législation sur
+25 mars 1977 sur les explosifs63, qui ne sont pas soumises à la législation sur
 le matériel de guerre ni aux annexes 2 et 3 de la présente ordonnance.
 
 3.
 
-Les aéronefs, spécialement conçus ou modifiés pour l’entraînement militaire, ayant au maximum deux points d’emport, et les composants spécialement conçus.
+Les aéronefs, spécialement conçus ou modifiés pour l’entraînement militaire, ayant au maximum deux points d’emport, et les composants spécialement
+conçus.
 
 Introduite par le ch. II al. 3 de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -989,30 +1011,30 @@ RS 941.41
 
 Ordonnance sur le contrôle des biens
 
-Annexe 663
+Annexe 664
 (art. 13, al. 4)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-63
 64
 65
 66
 67
 68
+69
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen64;
+Schengen65;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs65;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs66;
 
 c.
 
@@ -1020,18 +1042,18 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège66;
+d’asile introduite en Suisse, en Islande ou en Norvège67;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne67;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne68;
 
 e.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen68.
+développement de l’acquis de Schengen69.
 
 Intoduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
 en vigueur depuis le 12 déc. 2008 (RS 514.541).
