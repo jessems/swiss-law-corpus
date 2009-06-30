@@ -4,18 +4,17 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20080701-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.916.111.311
+Traduzione1
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 1° luglio 2008)
+(Stato 1° luglio 2009)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -889,7 +888,8 @@ poteri e esercita le funzioni necessarie a tale scopo.
 
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
-internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349).
+internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), e fino al 30 giu. 2011 dalla
+Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385).
 
 17
 
@@ -2189,8 +2189,10 @@ fine del periodo di proroga.
 RU 1996 2643
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2008 dalla Dec. del Consiglio
-internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349) e fino al 30 giu. 2009 dalla
-Dec. del Comitato dell’aiuto alimentare del 6 giu. 2008 (RU 2008 3763).
+internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2009
+dalla Dec. del Comitato dell’aiuto alimentare del 6 giu. 2008 (RU 2008 3763) e fino
+al 30 giu. 2010 dalla Dec. del Comitato dell’aiuto alimentare del 5 giu. 2009
+(RU 2009 5385).
 
 Acc. internazionale sui cereali
 
@@ -2232,7 +2234,9 @@ decisione al comitato.
 h)
 
 Il membro che si ritira dalla presente convenzione potrà successivamente
-ridivenirne parte, notificando la sua decisione al comitato. Tuttavia, la riammissione è subordinata alla condizione che il membro in causa adempia integralmente i suoi obblighi annuali a decorrere dall’anno in cui ridiviene parte della convenzione.
+ridivenirne parte, notificando la sua decisione al comitato. Tuttavia, la riammissione è subordinata alla condizione che il membro in causa adempia
+integralmente i suoi obblighi annuali a decorrere dall’anno in cui ridiviene
+parte della convenzione.
 
 Art. XXVI
 
