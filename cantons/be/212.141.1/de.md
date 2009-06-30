@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.141.1"
 title: "Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/121983/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/121989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22029"
 format: "pdf"
 ---
@@ -50,13 +50,19 @@ oder den Regierungsstatthalter am Ort, an dem der Eingriff nach Artikel 2 Absatz
 Sterilisationsgesetzes durchgeführt worden ist.
 2 Meldungen nach Artikel 10 Absatz 2 des Sterilisationsgesetzes erfolgen an das Kantonsarztamt.
 
-Art. 5
+Art. 5 [Fassung vom 25. 3. 2009]
 Inkrafttreten, Befristung
-Diese Verordnung tritt rückwirkend auf den 1. Juli 2005 in Kraft und gilt bis zum 30. Juni 2009.
+Diese Verordnung tritt rückwirkend auf den 1. Juli 2005 in Kraft und gilt bis zum Inkrafttreten der Änderung
+vom 19. Dezember 2008 des Schweizerischen Zivilgesetzbuches (Erwachsenenschutz, Personenrecht
+und Kindesrecht) [BBl 2009 141] .
 Bern, 19. Oktober 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang
+
 19.10.2005 EV
 BAG 05–119, in Kraft am 1. 7. 2005
+Änderungen
+25.3.2009 EV
+BAG 09–39, in Kraft am 1. 7. 2009
