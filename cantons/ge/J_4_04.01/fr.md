@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/178959/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/178960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -62,9 +62,9 @@ a) jusqu'à 1 100 F pour 1 personne;
 b) jusqu'à 1 300 F pour 2 personnes;
 c) jusqu'à 1 600 F pour 3 à 5 personnes;
 d) au-delà de 5 personnes, le montant pris en considération sera déterminé sur la base de l'ensemble des éléments de la situation.
-2 Lorsque le loyer effectif est supérieur aux montants maximaux admis, il sera pris en charge, à concurrence d’un montant ne dépassant pas le 120% des montants
-maximaux admis, jusqu’à l’échéance contractuelle la plus proche, pour autant que le bénéficiaire mette tout en œuvre pour trouver rapidement une solution de relogement
-dont le coût se situe dans les montants maximaux admis. A défaut de telles démarches avérées, le loyer pris en compte sera ramené aux montants maximaux admis.
+2 Lorsque le loyer effectif est supérieur aux montants maximaux admis, il sera pris en charge, à concurrence d’un montant ne dépassant pas le 120% des montants maximaux admis,
+jusqu’à l’échéance contractuelle la plus proche, pour autant que le bénéficiaire mette tout en œuvre pour trouver rapidement une solution de relogement dont le coût se situe dans les
+montants maximaux admis. A défaut de telles démarches avérées, le loyer pris en compte sera ramené aux montants maximaux admis.
 3 Au-delà de l’échéance contractuelle, les montants maximaux admis s’appliquent.
 4 L’allocation de logement est déduite du loyer réel, et non des montants maximaux admis.
 5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve originale de paiement, les loyers suivants ne seront plus pris en compte.
@@ -89,53 +89,62 @@ par certificat médical et sur présentation de la facture de la Fondation des s
 accidents.
 Frais liés à une activité rémunérée
 
-4 Le bénéficiaire qui exerce une activité lucrative rémunérée est mis au
-bénéfice d'une indemnité forfaitaire mensuelle destinée à couvrir les frais supplémentaires liés à celle-ci. Cette indemnité est fixée selon l'échelle suivante :
-a) 100 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures de travail mensuelles);
-b) 150 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures de travail mensuelles);
-c) 200 F par mois pour une activité égale ou supérieure à 80% (139 heures de travail et plus par mois).
+4 Le bénéficiaire qui exerce une activité lucrative rémunérée est mis au bénéfice d'une indemnité forfaitaire mensuelle destinée à couvrir les frais supplémentaires liés à celle-ci. Cette
+indemnité est fixée selon l'échelle suivante :
+a) 100 F par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures de travail mensuelles);
+b) 125 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures de travail mensuelles);
+c) 150 F par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures de travail mensuelles);
+d) 175 F par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures de travail mensuelles);
+e) 200 F par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois). (3)
 Frais liés à une activité non rémunérée
 
 5 Le bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des programmes d'intégration ou de qualification, est mis au bénéfice d'une
 indemnité forfaitaire mensuelle, destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon l'échelle suivante :
 a) 50 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
-b) 100 F par mois pour une activité égale ou supérieure à 60% (de 104 à 138 heures d'activité mensuelles);
+b) 100 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité mensuelles);
 c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
 Frais de garde
 
 6 Les frais de garde effectifs et justifiés par pièces concernant les enfants de moins de 13 ans (crèche, garderie, maman de jour) sont pris en charge à concurrence du montant fixé par
 le service d'évaluation des lieux de placement de l'office de la jeunesse, lorsque les parents peuvent démontrer qu’ils sont dans l’impossibilité d’assurer la garde de leur(s) enfant(s) et
+
 si :
 a) les deux parents d'un groupe familial travaillent;
-
 b) le bénéficiaire célibataire, veuf, divorcé, séparé de corps ou de fait, ou dont le partenariat enregistré a été dissous, travaille ou bénéficie d’allocations de chômage et tient
 ménage indépendant avec le/les enfant(s) concerné(s) dont il a la garde.
 
 Section 3 Prestations à caractère incitatif
-Art. 6 Principes
-1 Il ne peut être alloué plus d’une prestation à caractère incitatif par personne.
-2 Les prestations à caractère incitatif accordées au groupe familial au sens de l'article 13 de la loi ne peuvent dépasser le montant mensuel de 850 F.
-Art. 7 Suppléments d’intégration
-1 Un supplément d’intégration mensuel de 100 F est accordé :
-a) à la signature du contrat d’aide sociale individuel (ci-après : CASI), pour une durée d’un mois;
-b) au bénéficiaire incapable de fournir une prestation d’intégration ou de signer un CASI malgré sa bonne disposition avérée.
-2 Un supplément d’intégration mensuel de 200 F est accordé :
-a) au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus;
-b) pour l’enfant à charge, âgé de 15 ans à 18 ans révolus, scolarisé, en formation, aux études dûment attestées, dès la naissance du droit aux prestations de son père et/ou de
-sa mère.
+Art. 6 (3) Définition et principes
+1 Sont des prestations à caractère incitatif :
+a) les suppléments d'intégration au sens des articles 21, alinéa 3, et 25, alinéa 1, lettre a, de la loi;
+b) la franchise sur le revenu au sens de l'article 22, alinéa 2, lettre f, de la loi.
+2 Il ne peut être alloué plus d'une prestation à caractère incitatif par personne.
+3 Les prestations à caractère incitatif accordées au groupe familial au sens de l'article 13 de la loi ne peuvent dépasser le montant mensuel de 850 F.
+Art. 7 (3) Suppléments d'intégration pris en compte dans le calcul du droit aux prestations d'aide financière
+En application de l'article 21, alinéa 3, de la loi, les suppléments d'intégration mensuels suivants sont accordés :
+a) 200 F pour l'enfant à charge, âgé de 15 ans à 18 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son père
+et/ou de sa mère;
+b) 300 F pour l'enfant à charge, âgé de 18 ans à 25 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son père
+et/ou de sa mère.
+Art. 7A (3) Suppléments d’intégration non pris en compte dans le calcul du droit aux prestations d'aide financière
+1 En application de l'article 25, alinéa 1, lettre a, de la loi, un supplément d’intégration mensuel de 100 F est accordé :
+a) à la signature du contrat d’aide sociale individuel (CASI), pour une durée d’un mois;
+b) au bénéficiaire incapable de fournir une prestation d’intégration ou de signer un contrat d’aide sociale individuel malgré sa bonne disposition avérée.
+2 Un supplément d’intégration mensuel de 200 F est accordé au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus.
 3 Un supplément d’intégration de 300 F est accordé :
-a) au bénéficiaire qui atteint l’objectif mensuel fixé dans son CASI. En cas d’objectif non atteint, le montant du supplément d’intégration peut être diminué à 100 F, voire supprimé;
-b) au bénéficiaire ou à son conjoint qui suit une première formation reconnue et qualifiante ou effectue un emploi temporaire fédéral;
-c) pour l’enfant à charge, âgé de 18 à 25 ans révolus, scolarisé, en formation, aux études dûment attestées, dès la naissance du droit aux prestations de son père et/ou de sa
-mère;
-d) au bénéficiaire en âge AVS qui n’exerce pas d’activité lucrative ou qui exerce une activité lucrative dont le taux est inférieur à 30% (moins de 52 heures par mois).
-Art. 8 Franchise sur le revenu provenant d’une activité lucrative
-1 Une franchise mensuelle sur le revenu provenant d’une activité lucrative, à l'exception du revenu provenant d’un apprentissage ou d’un stage de formation rémunéré, est accordée au
-bénéficiaire âgé de plus de 18 ans.
-2 La franchise s’élève à :
-a) 300 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
-b) 400 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité mensuelles);
-c) 500 F par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
+a) au bénéficiaire qui atteint l’objectif mensuel fixé dans son contrat d’aide sociale individuel. En cas d’objectif non atteint, le montant du supplément d’intégration peut être
+diminué à 100 F, voire supprimé;
+b) au bénéficiaire ou à son conjoint qui suit une première formation reconnue et qualifiante ou effectue un programme emploi formation (PEF);
+c) au bénéficiaire en âge AVS ou invalide.
+Art. 8 (3) Franchise sur le revenu provenant d’une activité lucrative
+1 En application de l'article 22, alinéa 2, lettre f, de la loi, une franchise mensuelle sur le revenu provenant d’une activité lucrative, à l'exception du revenu provenant d’un apprentissage
+ou d’un stage de formation rémunéré, est accordée aux personnes qui ont 18 ans et plus.
+2 Cette franchise s’élève à :
+a) 300 F par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures d'activité mensuelles);
+b) 350 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures d'activité mensuelles);
+c) 400 F par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures d'activité mensuelles);
+d) 450 F par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures d'activité mensuelles);
+e) 500 F par mois pour une activité égale ou supérieure à 90% (157 heures d'activité et plus par mois).
 
 Section 4 Autres prestations circonstancielles
 Art. 9 Liste des autres prestations circonstancielles
@@ -205,6 +214,7 @@ supplémentaire du groupe familial, sur présentation des factures originales.
 Frais de formation continue pour adultes
 
 17 Lorsque le bénéficiaire n’a pas droit à la prise en charge d’une formation continue par l’assurance-chômage ou par le service des allocations d’études et d’apprentissage, les frais liés
+
 à une telle formation sont remboursés à concurrence de 1 000 F par année civile si la formation choisie s'inscrit dans un projet d'insertion et si elle est reconnue par la loi cantonale sur
 la formation continue des adultes, du 18 mai 2000. Il n’est pas tenu compte du montant du chèque de formation éventuellement alloué.
 Arriérés de cotisations AVS
@@ -218,7 +228,6 @@ Frais pour besoin exceptionnel
 20 Un montant de 500 F au maximum par année civile et par dossier peut être accordé pour couvrir des besoins exceptionnels et indispensables.
 
 Section 5 Calcul de la prestation en cas de vie commune ou de cohabitation
-
 Art. 10 Communauté de majeurs
 1 La communauté de majeurs mentionnée à l'article 26, alinéa 1, de la loi est composée du bénéficiaire et de son groupe familial, du parent en ligne directe ascendante ou
 descendante, ainsi que, le cas échéant, du propre groupe familial de ces derniers.
@@ -246,14 +255,18 @@ trois mois.
 Chapitre II Aide financière exceptionnelle
 Section 1 Bénéficiaires et conditions
 Art. 13 Etudiants et personnes en formation
-1 Peut être mis au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l'article 19 du présent règlement, l’étudiant ou la personne en première formation qui
-remplit les conditions cumulatives suivantes :
-a) être au bénéfice d’allocations ou prêts d’études et d’apprentissage;
-b) ne pas faire ménage commun avec son père et/ou sa mère.
+1 Peut être mis au bénéfice d'une aide financière exceptionnelle, dont les modalités sont définies à l'article 19 du présent règlement, l'étudiant ou la personne en formation, qui remplit
+les conditions cumulatives suivantes :
+a) être au bénéfice d'allocations ou prêts d'études;
+b) ne pas faire ménage commun avec son père et/ou sa mère. (3)
 2 L’aide financière doit permettre de surmonter des difficultés passagères et de terminer la formation en cours. Elle est limitée à 6 mois. A titre exceptionnel, elle peut être reconduite.
 3 En complément aux prestations définies à l'article 19, l’étudiant ou la personne en première formation est mis au bénéfice d’un supplément d’intégration en application de l'article 7 du
 présent règlement.
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa mère est intégré au groupe familial de celui‑ci.
+5 Sont au bénéfice de l'aide ordinaire :
+a) les personnes en formation dans une filière professionnelle postobligatoire, de niveau secondaire II (attestation fédérale ou certificat fédéral de capacité) ou tertiaire non
+universitaire (écoles professionnelles supérieures);
+b) les étudiants ou personnes en formation dont le groupe familial compte un ou plusieurs enfants mineurs à charge. (3)
 Art. 14 Jeunes adultes sans formation qui ne suivent aucune formation
 1 Peut être mis au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19 du présent règlement, le jeune adulte âgé de 18 à 25 ans révolus qui ne
 suit aucune formation.
@@ -263,6 +276,7 @@ compétences, aptitudes et souhaits professionnels du jeune adulte.
 Cette aide est complétée par un supplément d’intégration.
 4 L’aide financière est suspendue en cas de refus de collaborer, d’entrer dans une démarche d’insertion ou de recherche d’emploi.
 5 Elle est rétablie, sans effet rétroactif, dès que le jeune adulte accepte d’entrer dans une démarche d’insertion ou de recherche d’emploi.
+6 Les personnes visées par l'article 14, alinéa 1, dont le groupe familial compte un ou plusieurs enfants mineurs à charge, bénéficient de l'aide ordinaire. (3)
 Art. 15 Ressortissants d’un Etat auquel la libre circulation des personnes s'applique
 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont déterminées par l'article 19 du présent règlement, la personne qui a le droit de se rendre à
 Genève pour y chercher un emploi et celle qui a le droit d’y rester après la fin d’un emploi d’une durée inférieure à une année, en vertu de l’Accord entre la Confédération suisse, d'une
@@ -289,8 +303,9 @@ groupe familial.
 Section 2 Prestations
 Art. 19 Prestations
 1 L’aide financière exceptionnelle est accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
-2 Elle comprend exclusivement les prestations mensuelles suivantes :
+2 Elle comprend les prestations mensuelles suivantes : (3)
 a) le forfait d’entretien, soit :
+
 – 325 F s'il s'agit de 1 personne,
 – 565 F s'il s'agit de 2 personnes,
 – 755 F s'il s'agit de 3 personnes,
@@ -306,28 +321,47 @@ bail et à la convention de chauffage, à concurrence des montants maximaux suiv
 – 400 F en cas de logement chez un tiers,
 – 600 F en cas de logement dans un studio,
 – 1 000 F en cas de logement dans un appartement;
-f) la prise en charge, dans les limites prévues par l'article 21, alinéa 2, lettre c, de la loi, de la prime d’assurance-maladie obligatoire des soins LAMal, pour la période
-d’intervention financière, sur présentation du certificat d’assurance-maladie, ainsi que des franchises et quote-part à charge de la personne sur présentation du décompte de
-
-prestations. (1)
+f) la prise en charge, dans les limites prévues par l'article 21, alinéa 2, lettre c, de la loi, de la prime d'assurance-maladie obligatoire des soins LAMal, pour la période
+d'intervention financière, sur présentation du certificat d'assurance-maladie;(3)
+g) l'allocation de régime au sens de l'article 5, alinéa 2. (3)
+3 Les personnes qui perçoivent une aide financière exceptionnelle en application de l'alinéa 2 ont droit à la prise en charge :
+a) des franchises et quote-part, au sens de l'article 9, alinéa 2, sur présentation du décompte de prestations;
+b) des frais dentaires au sens de l'article 9, alinéa 4;
+c) des frais de lunettes ou de lentilles au sens de l'article 9, alinéa 5;
+d) des frais spéciaux dus à la maladie ou au handicap au sens de l'article 9, alinéa 6;
+e) de la prime d'assurance responsabilité civile et inventaire du ménage au sens de l'article 9, alinéa 7;
+f) des frais de séjour temporaire d'un enfant au sens de l'article 9, alinéa 11. (3)
+4 Les membres composant le groupe familial qui ne sont pas visés par les articles 13, 14, 15 ou 17 du présent règlement sont mis au bénéfice :
+a) des prestations circonstancielles prévues par l'article 5;
+b) des prestations à caractère incitatif prévues par les articles 6 à 8;
+c) des autres prestations circonstancielles prévues par l'article 9. (3)
 
 Chapitre III Personnes séjournant dans un établissement
-Art. 20 Personnes majeures
-1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques ou socio-éducatives dans un établissement reconnu bénéficient d’une
-aide financière lorsque leurs ressources sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 3, lettres a, b et d.
+Art. 20(3) Personnes majeures
+1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques, socio-éducatives ou d'hébergement social dans un établissement
+reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
+règlement, sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 4, lettres a, b et c.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
-soumis à la Convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
+soumis à la convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
 où l'établissement a son siège.
-3 En outre, les prestations d’aide financière comprennent :
+3 Le contrat d'aide sociale individuel s'applique :
+a) pendant toute la durée du séjour dans un établissement n'offrant pas ou peu d'accompagnement social;
+b) pendant la phase de réinsertion professionnelle en cas de séjour dans un établissement thérapeutique offrant un encadrement socio-éducatif complet mais visant l'insertion
+professionnelle en fin de séjour.
+4 En outre, les prestations d’aide financière comprennent :
 a) un forfait mensuel pour dépenses personnelles de 360 F;
 b) la prime d’assurance-maladie obligatoire des soins, dans les limites prévues par l’article 21, alinéa 2, lettre c, de la loi;
-c) la participation aux frais médicaux dans les limites de l’article 9, alinéa 2, du présent règlement;
-d) les frais de transport en cas de nécessité;
-e) les autres prestations circonstancielles définies à l’article 9 du présent règlement qui répondent à un besoin dûment justifié.
-4 A titre exceptionnel, le loyer peut être pris en charge durant le séjour pour une durée maximum de trois mois aux conditions et dans les limites de l’article 3 du présent règlement.
-5 Les frais de pension d’un enfant placé sous la garde de la personne séjournant en établissement peuvent, à titre exceptionnel, être pris en charge aux conditions de la convention
-entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton et soumis à la Convention intercantonale relative aux institutions
-sociales, le prix de pension est défini par l'office de liaison de la Convention intercantonale relative aux institutions sociales du canton concerné.
+c) une indemnité forfaitaire mensuelle pour couvrir les frais supplémentaires liés à l'activité au sens de l'article 5, alinéas 4 et 5, du présent règlement;
+d) en présence d'un contrat d’aide sociale individuel, les suppléments d'intégration prévus par l'article 7A du présent règlement;
+e) les frais de nourriture durant les congés, en cas de séjour dans un établissement situé en dehors du canton de Genève, à hauteur de 20 F par jour à concurrence de 15 jours
+par trimestre;
+f) la participation aux frais médicaux dans les limites de l’article 9, alinéa 2, du présent règlement;
+g) les frais de transport en cas de nécessité;
+h) les autres prestations circonstancielles définies à l’article 9 du présent règlement qui répondent à un besoin dûment justifié.
+5 A titre exceptionnel, le loyer peut être pris en charge durant le séjour pour une durée maximum de 3 mois aux conditions et dans les limites de l’article 3 du présent règlement.
+6 Les frais de pension d’un enfant placé sous la garde de la personne séjournant en établissement peuvent, à titre exceptionnel, être pris en charge aux conditions de la convention
+entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton et soumis à la convention intercantonale relative aux institutions
+sociales, du 13 décembre 2002, le prix de pension est défini par l'office de liaison de la convention intercantonale relative aux institutions sociales du canton concerné.
 Art. 21 Personnes mineures
 1 En application de l’article 12, alinéa 1, de la loi, les mineurs qui séjournent dans une famille d’accueil ou dans un établissement spécialisé par décision de l’autorité de protection des
 mineurs ou du Tribunal tutélaire bénéficient d’une participation aux frais de placement.
@@ -364,6 +398,7 @@ Section 1 Prestations d'aide d'urgence accordées aux personnes dont la demande 
 en matière passée en force(1)
 Art. 24 Principe
 Les prestations d'aide d'urgence sont en principe fournies en nature. Elles consistent en :
+
 a) l'hébergement dans un foyer désigné par l'Hospice général;
 b) la fourniture de nourriture;
 c) la mise à disposition par l'Hospice général de bons pour vestiaires et articles d'hygiène de base;
@@ -447,6 +482,7 @@ Art. 33(1) Aide au départ cantonale
 activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
 L'évaluation mise en place par l'office fédéral des migrations (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la population. Elle
+
 porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
 
 Chapitre VI Réduction des prestations d’aide financière
@@ -460,7 +496,8 @@ circonstancielles sont supprimées, à l'exception de la participation aux frais
 
 Chapitre VII Contribution de la famille
 Art. 36 Principe
-En application de l'article 10 de la loi, l'Hospice général demande une contribution aux parents qui sont tenus de fournir des aliments en vertu de l'article 328 du code civil suisse.
+1 En application de l'article 10 de la loi, l'Hospice général demande une contribution aux parents qui sont tenus de fournir des aliments en vertu de l'article 328 du code civil suisse.
+2 Le service des prestations complémentaires exerce cette même compétence pour les prestations d'aide financière qu'il verse en application de l'article 3, alinéa 2, de la loi. (3)
 Art. 37 Jeunes adultes
 1 Pour les jeunes adultes au sens de l'article 11, alinéa 3, lettre b, de la loi une contribution est demandée aux parents, pour autant que leur revenu dépasse les montants suivants :
 – 60 000 F pour une personne seule;
@@ -477,9 +514,14 @@ Art. 38 Autres bénéficiaires
 (CSIAS).
 Art. 39 Montant de la contribution
 1 La contribution est déterminée en fonction d'une échelle fixée par directives, sur la base d'un accord négocié avec les parents, qui tient compte des éventuelles répercussions sur les
-
 bénéficiaires et le plan d'aide.
 2 En cas de refus ou de non-paiement par les parents et lorsque les conditions légales sont remplies, l'Hospice général intente l'action alimentaire devant le tribunal compétent.
+Art. 39A(3) Rentiers AVS ou AI en établissement : cas de dessaisissement
+1 Pour les personnes en âge AVS ou au bénéfice d'une rente AI qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes
+handicapées et qui sollicitent du service des prestations complémentaires des prestations d'aide financière après s'être dessaisies d'éléments patrimoniaux, une contribution est
+demandée aux parents bénéficiaires du dessaisissement pour autant que leur revenu dépasse les montants fixés par l'article 37.
+2 Dès que la contribution des parents atteint le montant du dessaisissement dont ils ont bénéficié, leur contribution est calculée en application de l'article 38.
+3 L'article 39 s'applique par analogie.
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 40 Clause abrogatoire
@@ -508,11 +550,19 @@ Entrée en vigueur
 n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
 2. n.t. : rectification selon 7C/1, B 2 05
 (22 (note), 22/1, 22/3)
+3. n. : (d. : 7 >> 7A) 7, 13/5, 14/6, 19/2g, 19/3, 19/4, 36/2, 39A;
+n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 
 10.12.2007
 
 01.01.2008
 
-Modifications :
+11.11.2008
 
-11.11.200811.11.2008
+11.11.2008
+
+17.06.2009
+
+01.07.2009
+
+Modifications :
