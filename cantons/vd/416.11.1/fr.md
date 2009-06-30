@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "416.11.1"
 title: "RÈGLEMENT d'application de la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/96040/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/96057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18960"
 format: "pdf"
 ---
 
-Adopté le 21.02.1975, entrée en vigueur le 21.02.1975 - Etat au 01.08.2006 (en vigueur)
+Adopté le 21.02.1975, entrée en vigueur le 21.02.1975 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 416.11.1
@@ -25,15 +25,17 @@ vu le préavis du Département de l'instruction publique et des cultes B
 arrête
 
 Art. 1
-(Loi art. 1) 4, 6
+(Loi art. 1) 4, 6, 7
 1
 Les élèves libérés de l'obligation scolaire fréquentant encore un établissement de la scolarité obligatoire ne peuvent
 bénéficier de l'aide financière prévue par la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle
 (ci-après : la loi) A.
 2
 
-…
-
+Les personnes qui ont bénéficié avant leur 26ème année d'un bilan social au sens de l'article 50, alinéa 1 de la loi
+du 2 décembre 2003 sur l'action sociale vaudoise (LASV) et pour lesquels le Service de prévoyance et d'aide sociales
+(ci-après : SPAS) a validé leur formation comme étant une mesure d'insertion sociale, au sens des articles 47 et suivants
+LASV, bénéficient d'une aide financière aux conditions spécifiées dans le présent règlement.
 Art. 2
 (Loi art. 4) 4
 1
@@ -73,14 +75,27 @@ formation professionnelle ou universitaire désiré.
 
 Si la fréquentation d'un établissement hors du Canton de Vaud est motivée par d'autres raisons, l'aide à fonds perdu ne
 dépassera pas le montant qui serait alloué pour les mêmes études poursuivies dans le canton.
+
+416.11.1
+
+R. d'applic. LAEF
+
 Art. 4
-(Loi art. 6, ch. 4)
+(Loi art. 6, ch. 4) 7
 1
-Sont considérées comme raisons impérieuses pour la fréquentation d'école privée:
-a. la nécessité d'un rattrapage scolaire pour des causes indépendantes de la volonté et des capacités du requérant,
-si ce rattrapage ne peut se faire dans une école publique reconnue;
-b. l'état de santé du requérant, qui rend temporairement ou définitivement impossible la fréquentation de l'école
+Sont considérées comme des raisons impérieuses pour la fréquentation d'une école privée, à condition que la formation
+envisagée permette l'obtention d'un titre reconnu:
+a.
+b.
+c.
+
+la nécessité d'un rattrapage scolaire pour des causes indépendantes de la volonté et des capacités du requérant,
+si ce rattrapage ne peut se faire dans une école publique ou reconnue ;
+le fait qu'aucune autre alternative ne soit envisageable, si la demande d'aide pour cette formation émane d'un
+requérant visé à l'article 1, alinéa 2 du présent règlement ;
+l'état de santé du requérant, qui rend temporairement ou définitivement impossible la fréquentation de l'école
 publique ou reconnue que ses capacités intellectuelles lui permettraient de suivre.
+
 2
 
 L'octroi d'une aide peut être subordonné au résultat d'une expertise médicale ou psychotechnique.
@@ -88,10 +103,6 @@ L'octroi d'une aide peut être subordonné au résultat d'une expertise médical
 3
 
 L'aide de l'Etat ne doit pas faire double emploi avec les prestations de l'assurance-invalidité.
-
-416.11.1
-
-R. d'applic. LAEF
 
 Art. 5
 (Loi art. 6, ch. 5) 1
@@ -108,10 +119,11 @@ deux bourses annuelles accordées à des requérants célibataires financièreme
 Le montant annuel ne peut en aucun cas excéder la valeur d'une bourse annuelle accordée à un requérant célibataire
 financièrement indépendant.
 Art. 5b 4, 6
+Art. 6
+1
 
 …
 
-Art. 6 1
 1
 
 L'octroi d'un prêt ne peut mettre le boursier au bénéfice d'une aide supérieure au maximum prévu par le barème.
@@ -154,50 +166,50 @@ fortune familiale (fortune des parents/père et mère et du conjoint) selon bar�
 Si le requérant majeur dispose d'une fortune personnelle, le montant de la bourse allouée peut être réduit selon barème du
 Conseil d'Etat.
 Art. 8
-(Loi art. 14, 16 et 18) 1, 4
+(Loi art. 14, 16 et 18) 1, 4, 7
 1
 La mesure dans laquelle les père et mère (ci-après: les parents) peuvent subvenir aux coûts des études et d'entretien du
 requérant dépendant est appréciée en comparant les revenus et la fortune de la famille avec ses charges normales.
 2
 
 Ces charges correspondent aux frais mensuels minimum d'une famille pour l'alimentation, le loyer, les services
-industriels, l'équipement, le ménage, l'habillement, les assurances, le dentiste, les impôts, les loisirs, les divers. Elles
-s'élèvent à :
-–
-–
-–
-–
-–
-3
-
-Fr. 3'100.- pour deux parents
-Fr. 2'500.- pour un parent
-auxquels s'ajoutent, par enfant à charge
-Fr. 700.- pour un enfant mineur
-Fr. 800.- pour un enfant majeur
-
-Le revenu et la part de la fortune familiale prise en considération (art. 10) constituent le revenu déterminant.
-
-Art. 8a
-(Loi art. 14, 16 et 18) 6
-1
-Les charges normales telles que définies à l'article 8 du présent règlement s'appliquent par analogie aux requérants
-indépendants avec charge de famille.
+industriels, l'équipement, le ménage, l'habillement, les assurances, le dentiste, les impôts, les loisirs et les divers.
 
 Bourses, subsides et prêts de formation
 
 416.11.1
 
-Art. 8b 6
-1
+2bis
 
-Les charges normales telles que définies à l'article 8 du présent règlement pour un requérant indépendant, marié ou lié par
-un partenariat enregistré et sans charge de famille s'élèvent à Fr. 2'500.- pour le couple.
-Art. 8c 6
-1
+Les charges mensuelles de la famille des requérants dépendants et celles des requérants indépendants sont fixées par le
+barème du Conseil d'Etat.
+3
 
-Les charges normales telles que définies à l'article 8 du présent règlement pour un requérant indépendant et sans charge de
-famille s'élèvent à Fr. 1'760.-.
+Le revenu et la part de la fortune familiale prise en considération (art. 10) constituent le revenu déterminant.
+
+Art. 8a
+(Loi art. 14, 16 et 18) 7
+1
+Les charges prévues par le barème pour les requérants indépendants s'appliquent, par analogie, aux requérants dépendants
+qui sont visés à l'article 1, alinéa 2 du présent règlement et pour lesquels le SPAS a validé la nécessité d'un logement
+séparé.
+2
+
+L'allocation versée aux requérants visés par l'alinéa précédent est constituée du montant de l'ensemble de leurs charges,
+frais d'études en sus.
+3
+
+L'allocation versée à ces requérants peut être réduite si le revenu déterminant de leur famille, pris isolément, montre un
+excédent ; la déduction correspond à la part afférente au requérant, soit l'excédent divisé par le nombre de personnes
+composant la famille.
+Art. 8b 6, 7
+
+…
+
+Art. 8c 6, 7
+
+…
+
 Art. 9
 (Loi art. 15) 1
 1
@@ -224,7 +236,7 @@ Art. 10a 4
 La part du ou des salaires bruts d'apprentissage, de formation ou d'appoint qui dépasse la franchise autorisée par le barème
 du Conseil d'Etat est comptée dans le calcul de la capacité financière de la famille selon le nombre de mois pour lesquels
 l'aide est demandée.
-Art. 10b 4, 6
+Art. 10b 4, 6, 7
 1
 
 L'Office procède à une évaluation du revenu déterminant lorsque :
@@ -237,12 +249,13 @@ A cet effet, il demande à la famille les éléments permettant d'établir un re
 de salaires, pensions, rentes diverses, etc.).
 3
 
-Les pensions alimentaires, les rentes d'orphelins, les rentes survivants sont comptées sans franchise ou déduction dans le
-calcul de la capacité financière de la famille.
+Sont notamment comptées sans franchise dans le calcul de la capacité financière de la famille, les pensions alimentaires,
+les rentes d'orphelins, les rentes survivants et invalidité. Seules les déductions forfaitaires admises par l'administration
+cantonale des impôts pourront être opérées.
 4
 
-Les salaires attestés par certificat font l'objet d'une déduction de vingt pour cent pour un revenu brut et de quinze pour
-cent pour un revenu net.
+…
+
 Art. 10c 4, 6
 1
 
@@ -256,6 +269,11 @@ base des éléments dont il dispose.
 
 Exceptionnellement, l'office peut renoncer à la recherche de ces informations, si leur obtention requiert la mise en oeuvre
 d'un dispositif manifestement disproportionné.
+
+416.11.1
+
+R. d'applic. LAEF
+
 Art. 10d 4
 1
 
@@ -266,29 +284,22 @@ Art. 10e 4
 
 Si le requérant financièrement dépendant dispose d'une fortune personnelle, le montant de la bourse alloué peut être réduit
 selon barème du Conseil d'Etat.
-Art. 11
-(Loi art. 18) 1, 4
+Art. 11 1, 4, 7 …
+Art. 11a 4, 5, 7 …
+Art. 11b 7
 1
-L'insuffisance ou l'excédent du revenu familial, par rapport aux charges normales, se répartit entre les membres de la
-famille, à raison d'une part par parent, une part par enfant en scolarité obligatoire et deux parts pour chaque enfant en
-formation.
 
-416.11.1
+Sous réserve de l'article 33, le droit à l'aide financière est déterminé comme suit :
+a.
+b.
+c.
 
-R. d'applic. LAEF
-
-Art. 11a
-(Loi art. 18) 4, 5
-1
-Si la part de l'excédent du revenu familial afférente au requérant est égale ou supérieure au coût des études, aucune
-allocation complémentaire n'est attribuée.
-2
-
-En cas d'insuffisance de ce revenu, une allocation complémentaire est allouée pour contribuer, en plus du coût des études,
-à couvrir des frais d'entretien du requérant.
-3
-
-Le Conseil d'Etat est compétent pour fixer le montant maximum de l'allocation complémentaire.
+l'insuffisance du revenu familial par rapport aux charges reconnues à l'article 8 est comblée jusqu'à concurrence
+du montant plafond fixé dans le barème, coût d'études en sus ;
+l'excédent du revenu familial par rapport aux charges reconnues à l'article 8 est réparti entre les membres de la
+famille, à raison d'une part par personne ;
+si la part de l'excédent du revenu familial afférente au requérant est égale ou supérieure au coût des études,
+aucune aide n'est octroyée.
 
 Art. 12
 (Loi art. 19) 1, 4, 6
@@ -341,7 +352,12 @@ Art. 14
 1
 La durée normale des études est déterminée par la loi régissant la formation en question ou par le règlement ou le plan
 d'études de l'établissement d'instruction.
+
+Bourses, subsides et prêts de formation
+
 2
+
+416.11.1
 
 Les motifs qui peuvent justifier la prolongation de l'aide jusqu'à une année supplémentaire sont:
 a. la maladie ou l'accident;
@@ -369,11 +385,6 @@ se justifie.
 
 Le cas du bénéficiaire qui omet de déclarer un fait nouveau au sens du premier alinéa du présent article est assimilé à celui
 du requérant qui a obtenu une aide sur la foi d'indications inexactes (loi, art. 30 A).
-
-Bourses, subsides et prêts de formation
-
-416.11.1
-
 Art. 15a
 (Loi art. 25) 6
 1
@@ -384,7 +395,7 @@ pendant laquelle la demande a été déposée.
 b. une augmentation supérieure à vingt pour cent des charges normales retenues lors du calcul de l'allocation,
 intervenue au cours de la période pour laquelle cette dernière a été octroyée.
 Art. 16
-(Loi art. 27 et 28) 1, 4, 6
+(Loi art. 27 et 28) 1, 4, 6, 7
 1
 Le bénéficiaire de l'aide se rend coupable de négligence si, sans raison valable, il ne se présente pas dans les délais
 normaux aux examens, ou s'il subit un échec imputable au manque d'assiduité ou à la paresse. Il appartient aux directions
@@ -395,6 +406,14 @@ Le boursier qui n'épuise pas toutes les possibilités offertes par le règlemen
 examens et d'obtenir le titre visé est réputé avoir abandonné ses études ou sa formation sans raison impérieuse. Il doit
 restituer les sommes reçues s'il ne reprend pas toutes autres études ou formation dans un délai de deux ans à compter de son
 abandon.
+3
+
+Pour les requérants visés à l'article 1, alinéa 2 du présent règlement, les années de formation achevées et réussies sont
+acquises. Les sommes versées pour ces années ne sont pas sujettes à remboursement.
+4
+
+La restitution des sommes perçues se fait aux mêmes conditions que le remboursement du prêt.
+
 Art. 17
 (Loi art. 30)
 1
@@ -422,7 +441,11 @@ séances du bureau avec voix consultative.
 
 S'il l'estime nécessaire, le bureau peut faire appel à des experts extérieurs et à des membres de la Commission cantonale
 des bourses d'études.
+
+416.11.1
 4
+
+R. d'applic. LAEF
 
 Le droit de saisine appartient au directeur de l'office.
 
@@ -453,11 +476,6 @@ notamment les barèmes;
 du présent règlement;
 8. sert d'office central d'information et de documentation sur l'aide aux études;
 9. soumet les cas dignes d'intérêt au bureau de la Commission cantonale des bourses d'études pour préavis.
-
-416.11.1
-
-R. d'applic. LAEF
-
 Art. 21
 (Loi art. 36)
 1
@@ -497,11 +515,11 @@ Art. 23
 L'allocation ou le prêt accordé à un requérant mineur est versé, sauf circonstances particulières, en main du représentant
 légal.
 Art. 24 1
+Art. 25
+
+1, 3
 
 …
-
-Art. 25 1, 3
-
 …
 
 Art. 26
@@ -509,15 +527,22 @@ Art. 26
 1
 Les décisions de l'office sont communiquées aux requérants ou à leurs représentants légaux. Elles indiquent les voies et
 délai de recours.
+
+Bourses, subsides et prêts de formation
+
 Art. 27 1, 3
 
 …
 
-Art. 28 1, 3
+Art. 28
+
+1, 3
 
 …
 
-Art. 29 1, 3
+Art. 29
+
+1, 3
 
 …
 
@@ -529,16 +554,36 @@ Art. 31 1, 3
 
 …
 
-Art. 32 1, 3
+1, 3
 
 …
+
+Art. 32
+
+416.11.1
+
+Art. 33
+Dispositions transitoires 7
+1
+Du 1er juillet au 31 décembre 2009, l'article 11b n'est applicable qu'aux requérants visés à l'article 1, alinéa 2 du présent
+règlement.
+2
+
+Si, au 1er juillet 2009, les requérants visés à l'alinéa précédent ou à l'article 8a ont déjà débuté leur formation ou la
+débutent à la rentrée 2009/2010, l'office devra établir, jusqu'au terme de celle-ci, la mesure du soutien financier des parents
+selon les normes retenues par l'autorité d'application du revenu d'insertion.
+3
+
+Si un requérant a déposé une demande de bourse avant le 1er janvier 2010 et s'il s’avère que l'application de l'article 11b
+lui aurait été plus favorable pour l'année de formation 2009/2010, l'office procédera à un nouveau calcul du droit à la
+bourse, pour la période de formation restante, selon l'article 11b.
+
+en vigueur
+Etat au 01.01.2014
 
 Tableau des modifications ( RLAEF )
 
 416.11.1
-
-en vigueur
-Etat au 01.08.2006
 
 Règlement d'application de la loi du 11 septembre 1973 sur l'aide
 aux études et à la formation professionnelle (RLAEF)
@@ -564,26 +609,121 @@ ev le 01.01.1980
 bloc le 28.12.1979
 Art.
 3
-5
-6
-8
-9
-10
-11
-12
-13a
-16
-24
-25
-26
-27
-28
-29
-30
-31
-32
 
 Alinéa(s)
+
+Etat
+Modification
+
+historique
+
+5
+
+Modification
+
+historique
+
+6
+
+Modification
+
+historique
+
+8
+
+Modification
+
+historique
+
+9
+
+Modification
+
+historique
+
+10
+
+Abrogation
+
+historique
+
+11
+
+Modification
+
+historique
+
+12
+
+Modification
+
+historique
+
+13a
+
+Introduction
+
+historique
+
+16
+
+Modification
+
+historique
+
+24
+
+Abrogation
+
+historique
+
+25
+
+Modification
+
+historique
+
+26
+
+Modification
+
+historique
+
+27
+
+Modification
+
+historique
+
+28
+
+Modification
+
+historique
+
+29
+
+Modification
+
+historique
+
+30
+
+Modification
+
+historique
+
+31
+
+Modification
+
+historique
+
+32
+
+Modification
+
+historique
 
 416.11.1-02
 
@@ -591,48 +731,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
 (RA/FAO 1990 134)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.07.1990
 
@@ -641,26 +740,29 @@ ev le 01.07.1990
 bloc le 28.03.1990
 Art.
 18a
-20
 
 Alinéa(s)
 
-En vigueur le
+20
 
 1 ch.9
 
 416.11.1-03
 
+En vigueur le
+
 modif. en
 
 Etat
 Introduction
+
+historique
+
 Introduction
 
-(RA/FAO 1991 239)
+historique
 
-historique
-historique
+(RA/FAO 1991 239)
 
 ev le 01.07.1991
 
@@ -669,14 +771,49 @@ ev le 01.07.1991
 bloc le 21.06.1991
 Art.
 25
-27
-28
-29
-30
-31
-32
 
 Alinéa(s)
+
+Etat
+Abrogation
+
+historique
+
+27
+
+Abrogation
+
+historique
+
+28
+
+Abrogation
+
+historique
+
+29
+
+Abrogation
+
+historique
+
+30
+
+Abrogation
+
+historique
+
+31
+
+Abrogation
+
+historique
+
+32
+
+Abrogation
+
+historique
 
 416.11.1-04
 
@@ -684,24 +821,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
 (RA/FAO 1996 236)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 10.07.1996
 
@@ -710,95 +830,160 @@ ev le 10.07.1996
 bloc le 10.07.1996
 Art.
 1
-2
-2
-2a
-5a
 
 Alinéa(s)
 2
+
 2
-4
+
+2
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
 Modification
-Introduction
-Introduction
+
+historique
+
+2
+
 Introduction
 
 historique
+
+2a
+
+4
+
+Introduction
+
 historique
-historique
-historique
+
+5a
+
+Introduction
+
 historique
 
 5b
-6a
-7a
-8
-10
-10a
-10b
-10c
-10d
-10e
-11
-11a
-12
-13a
-14
-16
-19
 
 Introduction
+
+historique
+
+6a
+
 Introduction
+
+historique
+
+7a
+
 Introduction
+
+historique
+
+8
+
 Modification
+
+historique
+
+10
+
 Modification
+
+historique
+
+10a
+
 Introduction
+
+historique
+
+10b
+
 Introduction
+
+historique
+
+10c
+
 Introduction
+
+historique
+
+10d
+
 Introduction
+
+historique
+
+10e
+
 Introduction
+
+historique
+
+11
+
 Modification
+
+historique
+
+11a
+
 Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
+
+historique
+
+12
 
 2,3
+
+Introduction
+
+historique
+
+13a
+
 3
+
+Introduction
+
+historique
+
+14
+
 3
+
+Introduction
+
+historique
+
+16
+
 2
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+19
 
 416.11.1-05
 
 modif. en
 
 (RA/FAO 1999 465)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 18.08.1999
 
@@ -830,71 +1015,261 @@ ev le 01.08.2006
 bloc le 23.08.2006
 Art.
 1
-1
-2a
-5b
-6a
-6b
-8a
-8b
-8c
-10
-10b
-10c
-12
-13a
-15a
-16
-21a
 
 Alinéa(s)
 1
-2
-1b
 
 1
+2a
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+2
+
+Abrogation
+
+historique
+
+1b
+
+Abrogation
+
+historique
+
+5b
+
+Abrogation
+
+historique
+
+6a
+
+Modification
+
+historique
+
+6b
+
+Introduction
+
+historique
+
+8a
+
+Introduction
+
+historique
+
+8b
+
+Introduction
+
+historique
+
+8c
+
+Introduction
+
+historique
+
+10
+
 1
+
+Modification
+
+historique
+
+10b
+
+1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+10c
+12
+
 1 d,3
+
+Modification
+
+historique
+
+13a
+
 3
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+15a
+16
+
+2
+
+21a
+
+416.11.1-07
+
+modif. diff. le 01.07.2009 (RA/FAO 01.09.2009)
+
+ev le 01.07.2009
+
+(RA/FAO 01.09.2009)
+Actes liés
+
+Art.
+1
+
+Alinéa(s)
+2
+
+4
+
+Etat
+Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+8
+
+2
+
+Modification
+
+historique
+
+8
+
+2bis
+
+Introduction
+
+historique
+
+8a
+
+Modification
+
+historique
+
+8b
+
+Abrogation
+
+historique
+
+8c
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+10b
+
+3
+
+En vigueur le
+
+10b
+
+Abrogation
+
+historique
+
+11
+
+4
+01.01.2010
+
+Abrogation
+
+historique
+
+11a
+
+01.01.2010
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+11b
+16
+
+3-4
+
+33
+
+416.11.1-08
+
+modif. en
+
+(RA/FAO 20.12.2013)
+
+ev le 01.01.2014
+
+(RA/FAO 20.12.2013)
+
+bloc le 11.12.2013
+Actes liés
+Art.
+1
+
+Alinéa(s)
 2
 
 En vigueur le
 
 Etat
 Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 historique
 
 Tableau des commentaires (RLAEF)
@@ -908,9 +1283,10 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 11 septembre 1973 sur l'aide aux études et
 à la formation professionnelle (RLAEF)
 du 21.02.1975
+
 Préambule
 Comm. A : Loi du 11.09.1973 sur l'aide aux études et à la formation professionnelle ( RSV 416.11)
-Comm. B : Actuellement Département de la formation et de la jeunesse
+Comm. B : Actuellement Département de l'intérieur
 
 Art. 1
 
