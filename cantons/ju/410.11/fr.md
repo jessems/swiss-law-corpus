@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école enfantine, l’école primaire et l’école secondaire"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/47316/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/47319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -1220,7 +1220,7 @@ au maximum.
 Période
 administrative
 
-Art. 89 1 La durée des fonctions est de six ans.
+Art. 89 1 …35)
 2
 
 Tout enseignant nommé en cours de période exerce sa fonction jusqu’à
@@ -2549,6 +2549,23 @@ administrative débutant le 1er août 1991.
 
 Les quatre années scolaires qui suivent la date d’entrée en vigueur de
 la présente loi sont dites "période transitoire".
+Prolongation de
+la période
+administrative
+échéant au 31
+juillet 2009
+
+Art. 170a36) La période administrative des enseignants des classes
+enfantines, primaires et secondaires, échéant au 31 juillet 2009, est
+prolongée jusqu'au 31 juillet 2010. Demeurent réservés les cas pour
+lesquels, à l'entrée en vigueur du présent article, l'autorité de nomination
+a déjà informé l'enseignant concerné qu'elle entendait renoncer à ses
+services.
+
+44
+
+410.11
+
 Changement de
 poste
 
@@ -2556,10 +2573,6 @@ Art. 171 Les changements de poste, d’école et de niveau scolaire
 auxquels les enseignants nommés peuvent être contraints durant la
 période transitoire sont réglés par les dispositions suivantes, en
 dérogation aux articles 84, 85 et 89.
-
-44
-
-410.11
 
 Mise au
 concours
@@ -2616,21 +2629,15 @@ secondaire
 
 secondaire sous réserve de compléter leur formation conformément aux
 plans proposés par le Département, dans un délai de trois ans.
-Enseignement
-des ACM
-
-3
-
-Les enseignants touchés par l’alinéa 1 de l’article 170 et au bénéfice
-d’un titre les habilitant à enseigner les activités sur textiles au sens de la
-loi sur la formation du corps enseignant peuvent être nommés pour
-I’enseignement des activités manuelles à l’école primaire sous réserve
-de compléter leur formation conformément aux plans proposés par le
-Département, dans un délai de trois ans.
 
 45
 
 410.11
+
+Enseignement
+des ACM
+
+3
 
 Autorisation
 d'enseigner pour
@@ -2640,8 +2647,15 @@ en place
 Art. 175a33) Les enseignants nommés au moment de l'entrée en vigueur
 de l'article 89a sont mis d'office au bénéfice d'une autorisation
 d'enseigner.
-SECTION 3 : Les classes
 
+Les enseignants touchés par l’alinéa 1 de l’article 170 et au bénéfice
+d’un titre les habilitant à enseigner les activités sur textiles au sens de la
+loi sur la formation du corps enseignant peuvent être nommés pour
+I’enseignement des activités manuelles à l’école primaire sous réserve
+de compléter leur formation conformément aux plans proposés par le
+Département, dans un délai de trois ans.
+
+SECTION 3 : Les classes
 Ouvertures et
 fermetures de
 classes
@@ -2676,6 +2690,11 @@ transition
 
 Art. 178 1 Pour le surplus, le Gouvernement règle les autres problèmes
 induits par la transition d’un système scolaire à l’autre.
+
+46
+
+410.11
+
 2
 
 II peut différer l’entrée en vigueur de certaines dispositions de la
@@ -2688,11 +2707,8 @@ Art. 178a20) Pendant les cinq ans qui suivent l’entrée en vigueur de la
 présente disposition et en dérogation à l’article 153, alinéa 2, la part des
 dépenses générales prise en charge par I’Etat est de 32 % pour les trois
 premières années et de 31,5 % pour les deux années suivantes.
-46
-
-410.11
-
 CHAPITRE IV : Référendum et entrée en vigueur
+
 Référendum
 
 Art. 179 1 La présente loi est soumise au référendum facultatif.
@@ -2711,30 +2727,34 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
 
-47
-
-410.11
 1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
 RSJU 101
 RSJU 410.100
-3)
 RSJU 410.210.1
-4)
 RSJU 173.11
-5)
 RSJU 173.112
-6)
 RS 220
-7)
 RS 412.10
-8)
 Nouvelle teneur selon la section 3 de la loi du 14 décembre 1994 modifiant la
 répartition des tâches et des charges entre I’Etat et les communes, en vigueur
 depuis le 1er janvier 1995. Nouvelle teneur selon l'article 43, alinéa 1, de la loi du
 20 octobre 2004 concernant la péréquation financière (RSJU 651), en vigueur depuis
 le 1er janvier 2005
+
+47
+
+410.11
+
 9)
+
 Nouvelle teneur selon le ch. I de la loi du 14 décembre 1994 portant modification des
 critères de la répartition des dépenses scolaires générales entre les communes, en
 vigueur depuis le 1er janvier 1995. Nouvelle teneur selon l'article 43, alinéa 1, de la
@@ -2803,7 +2823,10 @@ Nouvelle teneur selon le ch. l de la loi du 22 août 2007, en vigueur depuis le 
 Introduit(e) par le ch. l de la loi du 22 août 2007, en vigueur depuis le 1er août 2008
 34)
 Titre introduit par le ch. l de la loi du 22 août 2007, en vigueur depuis le 1er août 2008
-2)
+35)
+Abrogé par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er juillet 2009
+36)
+Introduit par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er juillet 2009
 
 48
 
@@ -3122,6 +3145,7 @@ Situations particulières.......................................................
 Article
 SECTION 2 : Les maîtres
 Nomination ................................................................................................................ 170
+Prolongation de la période administrative échéant au 31 juillet 2009 ...................... 170a
 Changement de poste ............................................................................................... 171
 Mise au concours....................................................................................................... 172
 Classification, droits acquis ....................................................................................... 173
@@ -3142,3 +3166,7 @@ Référendum ...................................................................
 Entrée en vigueur ...................................................................................................... 179
 
 57
+
+410.11
+
+58
