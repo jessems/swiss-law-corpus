@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119535/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/119542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -154,14 +154,25 @@ Ne pas être porteur de la carte
 23 mars 2001 sur le commerce
 itinérant [RS 943.1])
 
-2.
+2. [Teneur du 1. 4. 2009]
 
-En tant que client ou cliente, ne 20.pas quitter un établissement
+En tant que client ou cliente, ne 40.pas quitter un établissement
 d’hôtellerie ou de restauration à
 l’heure de fermeture (art. 49, al.
-1, lit. f de la loi du 11 novembre
+1, lit. f, de la loi du 11 novembre
 1993 sur l’hôtellerie et la
 restauration [LHR] [RSB 935.11])
+
+2a. [Introduit le 1. 4. 2009]
+
+En tant que client ou cliente, ne 40.pas respecter l’interdiction de
+fumer (art. 49, al. 1, lit. f, de la loi
+du 11 novembre 1993 sur
+l’hôtellerie et la restauration
+[LHR] [RSB 935.11] et art. 5 de la
+loi du 10 septembre 2008 sur la
+protection contre le tabagisme
+passif [LPTP] [RSB 811.51])
 
 3.
 
@@ -184,6 +195,9 @@ et de conduite inconvenante (art.
 15 de la loi du 6 octobre 1940 sur
 l’introduction du Code pénal
 suisse [LiCPS] [RSB 311.1]),
+
+C
+
 a
 
 tapage nocturne
@@ -198,15 +212,13 @@ c
 conduite inconvenante
 avec tapage nocturne
 
+Affaires vétérinaires
+
 CHF
 
 90.90.-
 
 180.-
-
-C
-
-Affaires vétérinaires
 
 5.
 
@@ -306,12 +318,11 @@ inférieur à cinq litres
 déchets ménagers urbains de
 diverses natures en quantités
 suivantes:
-
-F
-
 a
 
 de 5 à 17 litres
+
+100.-
 
 b
 
@@ -325,10 +336,12 @@ d
 
 de 60 à 110 litres
 
+150.220.300.-
+
+F
+
 Chasse et protection de la faune
 sauvage
-
-100.150.220.300.-
 
 15.
 
@@ -391,6 +404,8 @@ protection des mammifères et
 oiseaux sauvages [LChP] [RS
 922.0])
 
+20.-
+
 21.
 
 Ne pas être porteur des pièces
@@ -411,10 +426,6 @@ et 2 ODCh en relation avec l’art.
 chasseur ou chasseuse pour
 chaque chien en plus
 
-20.-
-
-50.-
-
 23.
 
 Dressage de chiens de chasse
@@ -428,6 +439,8 @@ b
 
 en violation des conditions
 de l’autorisation
+
+50.-
 
 100.50.-
 
@@ -534,3 +547,5 @@ ROB 06–66 (II.); O cantonale sur la circulation routière (OCCR); en vigueur d
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
 5.11.2008 O
 ROB 08–126; en vigueur dès le 1. 1. 2009
+1.4.2009 O
+ROB 09–44 (art. 6); O sur la protection contre le tabagisme passif (OPTP); en vigueur dès le 1. 7. 2009

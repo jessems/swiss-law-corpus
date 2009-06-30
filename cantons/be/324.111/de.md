@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119535/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/119542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -149,6 +149,8 @@ A
 
 Gewerbepolizei
 
+CHF
+
 1.
 
 Nichtmitführen der
@@ -161,12 +163,24 @@ Gewerbe der Reisenden [SR
 2.
 
 Nichtverlassen eines
-20.Gastwirtschaftsbetriebes als Gast
+40.Gastwirtschaftsbetriebes als Gast
 zur Schliessungsstunde (Art. 49
 Abs. 1 Bst. f des
 Gastgewerbegesetzes vom 11.
-November 1993 [GGG [BSG
-935.11]])
+November 1993 [BSG 935.11])
+[Fassung vom 1. 4. 2009]
+
+2a.
+
+Widerhandlung als Gast gegen
+40.das Rauchverbot (Art. 49 Abs. 1
+Bst. f des Gastgewerbegesetzes
+vom 11. November 1993 [GGG
+[BSG 935.11]]) und Art. 5 des
+Gesetzes vom 10. September
+2008 zum Schutz vor
+Passivrauchen [SchPG [BSG
+811.51]]) [Eingefügt am 1. 4. 2009]
 
 3.
 
@@ -196,12 +210,9 @@ Strafgesetzbuches [EG StGB
 a
 
 Nachtruhestörung
-
-CHF
+[Fassung vom 5. 11. 2008]
 
 90.-
-
-[Fassung vom 5. 11. 2008]
 
 b
 
@@ -216,9 +227,10 @@ c
 
 unanständiges Benehmen
 mit Nachtruhestörung
-[Fassung vom 5. 11. 2008]
 
 180.-
+
+[Fassung vom 5. 11. 2008]
 
 C
 
@@ -252,6 +264,8 @@ Juni 1995 [TSV [SR 916.401]])
 9.
 
 ... [Aufgehoben am 17. 5. 2006]
+
+40.-
 
 10.
 
@@ -313,6 +327,8 @@ Einzelne Kleinabfälle wie Dosen, 40.Flaschen, Papier, Verpackungen,
 Zigarettenstummel, Kaugummi,
 Essensreste
 
+40.-
+
 14.4
 
 Kleinabfälle wie Dosen, Flaschen, 80.Papier, Verpackungen,
@@ -328,12 +344,6 @@ a
 
 ab fünf bis 17 Liter
 
-40.-
-
-40.-
-
-100.-
-
 b
 
 ab 17 bis 35 Liter
@@ -346,7 +356,7 @@ d
 
 ab 60 bis 110 Liter
 
-150.220.300.-
+100.150.220.300.-
 
 F
 
@@ -408,6 +418,8 @@ den Schutz wildlebender
 Säugetiere und Vögel [JSG [SR
 922.0]])
 
+20.-
+
 21.
 
 Nichtmitführen der für Jägerinnen 20.und Jäger vorgeschriebenen
@@ -415,8 +427,6 @@ Ausweise und Papiere,
 insbesondere der gültigen
 persönlichen Jagdbewilligung
 (Art. 18 Abs. 4 JSG)
-
-20.-
 
 22.
 
@@ -491,10 +501,11 @@ Verordnung vom 26. Februar
 2003 über den Wildtierschutz
 [WTSchV [BSG 922.63]] i.V.m.
 Art. 31 Abs. 1 Bst. c JWG) [Die
-Ziffern 28 bis 30 entsprechen den
-bisherigen Ziffern 26 bis 28]
 
 100.-
+
+Ziffern 28 bis 30 entsprechen den
+bisherigen Ziffern 26 bis 28]
 
 29.
 
@@ -552,3 +563,6 @@ Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
 5.11.2008 V
 BAG 08–126, in Kraft am 1. 1. 2009
+1.4.2009 V
+
+zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
