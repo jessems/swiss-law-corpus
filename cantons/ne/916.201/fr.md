@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.201"
 title: "Règlement concernant la protection des végétaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58189/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/58191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11007"
 format: "pdf"
 ---
@@ -18,11 +18,13 @@ Règlement
 concernant la protection des végétaux
 
 Etat au
-24 mai 2006
+er
+1 juillet 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 20, 22 et 23 de la loi sur la promotion de l'agriculture, du 23 juin
-19971);
+1)
+1997 ;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
@@ -32,19 +34,24 @@ Dispositions générales
 Autorité
 compétente
 
-Article premier L'office phytosanitaire du service de l'économie agricole
-assume les tâches et prend les décisions que le droit fédéral réserve au
-service phytosanitaire cantonal.
+Article premier2) L'office phytosanitaire du service de l'agriculture assume
+les tâches et prend les décisions que le droit fédéral réserve au service
+phytosanitaire cantonal.
 
 Voies de droit
 
-Art. 22) 1Les décisions de l'office phytosanitaire peuvent faire l'objet d'un
+Art. 2
+Les décisions de l'office phytosanitaire peuvent faire l'objet d'un
 recours au Département de l'économie, puis au Tribunal administratif,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19793).
+du 27 juin 19794).
 2
 Les arrêts rendus par le Tribunal administratif en matière d'indemnités (art. 6
 à 9) sont sans appel.
+
+3)
+
+1
 
 CHAPITRE 2
 Lutte contre les maladies et les ravageurs présentant un danger
@@ -55,35 +62,39 @@ Art. 3 1Les mesures prescrites par le droit fédéral en vue de protéger les
 cultures contre les maladies et les ravageurs présentant un danger général
 sont du ressort de l'office phytosanitaire.
 2
-Les dispositions particulières de la loi sur la viticulture, du 30 juin 19764), et de
-son règlement d'exécution, du 8 janvier 19845), sont réservées.
+Les dispositions particulières de la loi sur la viticulture, du 30 juin 19765), et de
+son règlement d'exécution, du 8 janvier 19846), sont réservées.
 
 Mesures de
 détection
 
 Art. 4 1L'office phytosanitaire est habilité à prendre toutes les mesures utiles
-prescrites par le droit fédéral pour détecter une contamination ou une infection,
-notamment par des contrôles, des enquêtes, des prises d'échantillons et des
-mises sous séquestre.
-FO 1997 No 98
+prescrites par le droit fédéral pour détecter une contamination ou une
+
+o
+
+FO 1997 N 98
 1)
 RSN 910.1
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 3)
-RSN 152.130
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 4)
-RSN 916.120
+RSN 152.130
 5)
+RSN 916.120
+6)
 RSN 916.120.0
 
 1
 
 916.201
+infection, notamment par des contrôles, des enquêtes, des prises
+d'échantillons et des mises sous séquestre.
 2
-
-Les plantes-hôtes ne peuvent être mises dans le commerce qu'après avoir été
-libérées par l'office phytosanitaire.
+Les plantes-hôtes ne peuvent être mises dans le commerce qu'après avoir
+été libérées par l'office phytosanitaire.
 Frais
 
 Art. 5 1Sous réserve de la participation de la Confédération, les frais des
@@ -99,10 +110,10 @@ dommages
 a) demande
 
 Art. 6 Les demandes d'indemnité prévues par le droit fédéral pour couvrir les
-dommages résultant des mesures de lutte contre les maladies et les ravageurs
-présentant un danger général pour les végétaux doivent être adressées à
-l'office phytosanitaire sitôt les dommages constatés, mais au plus tard un an
-après l'exécution de la mesure en cause.
+dommages résultant des mesures de lutte contre les maladies et les
+ravageurs présentant un danger général pour les végétaux doivent être
+adressées à l'office phytosanitaire sitôt les dommages constatés, mais au plus
+tard un an après l'exécution de la mesure en cause.
 
 b) instruction
 
@@ -158,12 +169,15 @@ a) octroi
 
 Art. 13 1L'office phytosanitaire délivre les autorisations pour la lutte contre les
 campagnols terrestres à l'aide d'appâts dans les prairies et les pâturages.
-2
-Il procède préalablement à une estimation de la densité des campagnols.
-3
-Cette densité ne doit pas excéder 150 campagnols par hectare.
 
 916.201
+2
+
+Il procède préalablement à une estimation de la densité des campagnols.
+Cette densité ne doit pas excéder 150 campagnols par hectare.
+
+3
+
 b) conditions
 
 Art. 14 1L'autorisation est valable pour l'année en cours.
@@ -186,18 +200,17 @@ Celles-ci peuvent prévoir une participation des propriétaires intéressés jus
 
 CHAPITRE 4
 Dispositions finales
-Abrogation du droit Art. 17
-antérieur
+Abrogation du
+droit antérieur
 
-Sont abrogés:
-
+Art. 17 Sont abrogés:
 a) l'arrêté concernant les frais résultant de la lutte contre les taupes et les
-campagnols terrestres, du 7 septembre 19836);
+campagnols terrestres, du 7 septembre 19837);
 b) l'arrêté concernant la lutte contre le pou de San José, le feu bactérien et les
 viroses des arbres fruitiers présentant un danger général, du 11 août
-19827);
+19828);
 c) l'arrêté concernant la destruction des hannetons et des vers blancs, du 3
-avril 19518).
+avril 19519).
 
 Entrée en vigueur
 
@@ -206,9 +219,9 @@ Art. 18 1Le présent règlement entre en vigueur le 1er janvier 1998.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
 8)
+9)
 
 RLN IX 411
 RLN IX 18
