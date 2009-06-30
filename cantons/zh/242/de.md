@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/242-059.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/242-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -187,29 +187,37 @@ Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG[^4] und Art. 957 Abs. 2 ZGB[^5], di
 
 <sup>2</sup> Die Gebühren fallen in die Staatskasse.
 
-###### § 25 Handänderungen und Pfandrechte
+###### § 25[^7] Handänderungen und Pfandrechte
 
-<sup>1</sup> Bei Eigentumsänderungen und Errichtung oder Erhöhung von Grundpfandrechten werden für die Beurkundung eine Gebühr von 1‰ und für den Grundbucheintrag eine Gebühr von 2 <sup>1</sup>⁄<sub>2</sub> ‰ des Verkehrswerts oder der Pfandsumme erhoben.
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung beträgt
 
-<sup>2</sup> Der Kantonsrat setzt Mindestansätze fest.
+- a. bei Eigentumsänderungen 1‰ des Verkehrswertes,
+- b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der Pfandsumme.
 
-<sup>3</sup> Für Errichtung und Erhöhung von Grundpfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zu Lasten des gleichen Pfandes setzt der Kantonsrat ermässigte Gebühren fest.
+<sup>2</sup> Die Gebühr für den Grundbucheintrag beträgt
 
-<sup>4</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+- a. bei Eigentumsänderungen 1½‰ des Verkehrswertes,
+- b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1½‰ der Pfandsumme.
 
-###### § 26 Gesellschaftsrecht
+<sup>3</sup> Der Kantonsrat setzt Mindestansätze fest.
 
-<sup>1</sup> Für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals sowie der Abtretung von Anteilsrechten an einer solchen Gesellschaft wird eine Gebühr von 1‰ des Kapitals, des Erhöhungs- oder des abgetretenen Anteilsbetrages erhoben. Ist bei Abtretungen die Gegenleistung höher, wird die Gebühr darauf berechnet.
+<sup>4</sup> Für die Errichtung und Erhöhung von Grundpfandrechten wird, soweit gleichzeitig solche Rechte zulasten desselben Pfandes gelöscht werden, nur eine Kanzleigebühr erhoben. Im übersteigenden Betrag wird die Promillegebühr gemäss Abs. 1 und 2 erhoben.
+
+<sup>5</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+
+###### § 26 Gründung und Kapitalerhöhung im Gesellschaftsrecht
+
+<sup>1</sup> Die Gebühr für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals durch Beschluss der General- oder Gesellschafterversammlung beträgt 1‰ des Gründungs- oder Erhöhungsbetrages.[^7]
 
 <sup>2</sup> Der Kantonsrat setzt Mindest- und Höchstansätze fest.
 
 ###### § 27 Übrige Amtshandlungen
 
-Für die übrigen Amtshandlungen setzt der Kantonsrat die Gebühren durch Verordnung[^7] fest. Sie sollen dem Zeitaufwand und der Bedeutung des Geschäftes angepasst sein. Für Beurkundungen und Grundbucheinträge können sie, vorbehältlich höherer Mindestansätze, bis zu 1‰ des betroffenen Kapitals oder des Werts des betreffenden Rechts betragen.
+Für die übrigen Amtshandlungen setzt der Kantonsrat die Gebühren durch Verordnung[^8] fest. Sie sollen dem Zeitaufwand und der Bedeutung des Geschäftes angepasst sein. Für Beurkundungen und Grundbucheinträge können sie, vorbehältlich höherer Mindestansätze, bis zu 1‰ des betroffenen Kapitals oder des Werts des betreffenden Rechts betragen.
 
 ###### § 28 Verfahren, Gebührenfreiheit und Erlass
 
-Der Kantonsrat regelt durch Verordnung[^7] das Verfahren der Gebührenerhebung, die Gebührenfreiheit und den Gebührenerlass.
+Der Kantonsrat regelt durch Verordnung[^8] das Verfahren der Gebührenerhebung, die Gebührenfreiheit und den Gebührenerlass.
 
 ###### § 29 Gebührenschuldner
 
@@ -227,7 +235,7 @@ Der Kantonsrat regelt durch Verordnung[^7] das Verfahren der Gebührenerhebung, 
 
 ###### § 31 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen, die sich auf die Notariats- und Grundbuchgebühren beziehen, kann gemäss Verwaltungsrechtspflegegesetz[^8] bei der Finanzdirektion Rekurs erhoben werden.
+<sup>1</sup> Gegen Verfügungen, die sich auf die Notariats- und Grundbuchgebühren beziehen, kann gemäss Verwaltungsrechtspflegegesetz[^9] bei der Finanzdirektion Rekurs erhoben werden.
 
 <sup>2</sup> Gegen Rekursentscheide der Finanzdirektion kann beim Verwaltungsgericht Beschwerde erhoben werden.
 
@@ -239,15 +247,15 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 ###### § 33 Aufsicht – a. Bezirksgericht
 
-<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO[^9].
+<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO[^10].
 
-<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben werden. §§ 108 und 109 GVG[^10] sind sinngemäss anwendbar.
+<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben werden. §§ 108 und 109 GVG[^11] sind sinngemäss anwendbar.
 
 ###### § 34 b. Obergericht
 
 <sup>1</sup> Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG[^10] ist anwendbar.
+<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG[^11] ist anwendbar.
 
 ###### § 35 Notariatsinspektorat
 
@@ -263,9 +271,9 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 ###### § 36 Erlasse des Kantonsrates
 
-<sup>1</sup> Der Kantonsrat erlässt eine Verordnung über die Notariats- und Grundbuchgebühren[^7].
+<sup>1</sup> Der Kantonsrat erlässt eine Verordnung über die Notariats- und Grundbuchgebühren[^8].
 
-<sup>2</sup> Er beschliesst über die Einteilung des Kantons in Notariatskreise, deren Benennung und den Sitz der Notariate[^11].
+<sup>2</sup> Er beschliesst über die Einteilung des Kantons in Notariatskreise, deren Benennung und den Sitz der Notariate[^12].
 
 ###### § 37 Verordnungen des Obergerichtes
 
@@ -287,15 +295,15 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^12]
-- b. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^12]
-- c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913: . . .[^13]
+- a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^13]
+- b. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^13]
+- c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913: . . .[^14]
 
 ###### § 40 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^14].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 49, 423.
@@ -303,12 +311,13 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^4]: SR 281.1.
 [^5]: SR 210.0.
 [^6]: Aufgehoben durch Haftungsgesetz (Änderung vom 2. Dezember 1990; OS 51, 355). In Kraft seit 1. Juli 1991 (OS 51, 358).
-[^7]: LS 243.
-[^8]: LS 175.2.
-[^9]: LS 271.
-[^10]: LS 211.1.
-[^11]: LS 242.5.
-[^12]: Text siehe OS 49, 430.
-[^13]: Text siehe OS 49, 431.
-[^14]: In Kraft seit 1. Januar 1989 (OS 50, 530).
-[^15]: LS 312.
+[^7]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
+[^8]: LS 243.
+[^9]: LS 175.2.
+[^10]: LS 271.
+[^11]: LS 211.1.
+[^12]: LS 242.5.
+[^13]: Text siehe OS 49, 430.
+[^14]: Text siehe OS 49, 431.
+[^15]: In Kraft seit 1. Januar 1989 (OS 50, 530).
+[^16]: LS 312.
