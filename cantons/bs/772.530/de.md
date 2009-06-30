@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Verordnung betreffend Gastarife"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/15481/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/15483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -39,9 +39,10 @@ zum Kochen, für Durchlauferhitzer, nicht aber für die Raumheizung einsetzen.
 
 Energiepreis
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen Grundpreis pro Zähler.
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 20,70 Rp./kWh
-zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober 1999.
-Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 48.–/Jahr
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 19.90 Rp./kWh
+zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober
+1999.
+Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 48.–/Jahr
 
 1.3.
 
@@ -57,14 +58,15 @@ Zusätzlich sind Akontozahlungen zu leisten.
 2)
 
 SG 772.300.
-§ 1: Ziff. 1.2.1 in der Fassung des RRB vom 14. 10. 2008 (wirksam seit 1. 10.
-2008, publiziert am 18. 10. 2008); 1.2.2 in der Fassung des RRB vom 22. 4. 1997
-(wirksam seit 1. 5. 1997, publiziert am 5. 7. 1997); Abschn. II des letztgenannten
-RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt. Ziff. 1.3.2 in der Fassung des RRB vom 13. 2.
-1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996).
+§ 1: Ziff. 1.2.1 in der Fassung des RRB vom 24. 3. 2009 (wirksam seit 1. 4. 2009);
+1.2.2 in der Fassung des RRB vom 22. 4. 1997 (wirksam seit 1. 5. 1997, publiziert
+am 5. 7. 1997); Abschn. II des letztgenannten RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt
+der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt. Ziff. 1.3.2
+in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996, publiziert am
+24. 2. 1996).
 
 1
-1. 1. 2009 81
+1. 7. 2009 82
 
 772.530
 
@@ -90,10 +92,11 @@ Dieser Tarif gilt für alle Benützer der Gasversorgung, die Geräte für die Ra
 Energiepreis
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der
 Netzbelastung der angeschlossenen Apparate richtet.
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 7.90 Rp./kWh
-zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober 1999.
-Grundpreis: . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 12.–/kW/Jahr
-im Minimum . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 144.–/Jahr
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 5.25 Rp./kWh
+zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober
+1999.
+Grundpreis: . . . . . . . . . . . . . . . . . . . . . . . . CHF 12.–/kW/Jahr
+im Minimum . . . . . . . . . . . . . . . . . . . . . . . CHF 144.–/Jahr
 
 2.3.
 
@@ -122,11 +125,12 @@ Der Vertrag unterliegt der Genehmigung durch das für die Industriellen Werke Ba
 
 § 2: Ziff. 2.1 in der Fassung des RRB vom 13. 8. 1991 (wirksam seit 1. 10. 1991);
 Ziff. 2.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996,
-publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 16. 12. 2008
-(wirksam seit 1. 1. 2009); Ziff. 2.3.1. und 2.3.2. in der Fassung des vorgenannten
-RRB vom 13. 2. 1996; Ziff. 2.3.3 aufgehoben durch denselben RRB vom 13. 2.
-1996. Abschn. II dieses letztgenannten RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt
-der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
+publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 30. 6. 2009
+(wirksam seit 1. 7. 2009; publiziert am 4. 7. 2009); Ziff. 2.3.1. und 2.3.2. in der
+Fassung des vorgenannten RRB vom 13. 2. 1996; Ziff. 2.3.3 aufgehoben durch
+denselben RRB vom 13. 2. 1996. Abschn. II dieses letztgenannten RRB enthält
+folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und
+nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
 4)
 § 3: Ziff. 3.1 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996,
 publiziert am 24. 2. 1996); Abschn. II enthält folgende Übergangsbestimmung:
@@ -175,4 +179,4 @@ einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 19
 (wirksam seit 1. 1. 2008).
 
 3
-1. 1. 2009 81
+1. 7. 2009 82
