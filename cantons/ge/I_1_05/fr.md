@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "I 1 05"
-title: "Loi sur les heures de fermeture des magasins"
+title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/169576/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/169577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
 
-Loi sur les heures de fermeture des magasins
-(LHFM)
+Loi sur les heures d’ouverture des magasins(15)
+(LHOM)
 
 I 1 05
 
@@ -52,8 +52,9 @@ Art. 4 Exceptions générales
 Ne sont pas assujettis :
 a) les kiosques et entreprises de services aux voyageurs qui sont au bénéfice des dispositions dérogatoires découlant de l’article 26 de l’ordonnance 2 relative à la loi sur le
 travail, du 10 mai 2000; (12)
-b) les magasins de tabacs et journaux, à la condition qu’ils n’occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu’au-delà des heures de fermeture normales
-des magasins;(7)
+b) les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont
+pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie,
+l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au département;(15)
 c) les établissements régis par la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. En dehors des heures d’ouverture prescrites aux magasins
 d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration rapide »;(7)
 d) les bureaux de change, agences de voyages, galeries d’art, ateliers de garages et stations-service;
@@ -100,8 +101,8 @@ Chapitre II Fermeture le soir
 Section 1 Principes généraux
 Art. 9 (12) Heures normales de fermeture
 1 Sous réserve des régimes particuliers indiqués ci-après ou prévus par le règlement, et des dispositions relatives aux fermetures retardées, l’heure de fermeture ordinaire des
-magasins est 19 h.
 
+magasins est 19 h.
 2 L’heure de fermeture du vendredi est 19 h 30.
 3 L’heure de fermeture du samedi est 18 h.
 
@@ -177,8 +178,10 @@ L’exploitant du magasin est tenu de fournir au département tous les renseigne
 peut être exigée.
 
 Art. 30 Contrôle
-Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de
+1 Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de
 son règlement, au département ou aux agents désignés par lui à cet effet.
+2 Les travailleurs exerçant une fonction dirigeante élevée au sens de l'article 3, lettre d, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964,
+visés par l'article 4, lettre b, de la présente loi, sont tenus de s'annoncer au département.(15)
 Art. 31 Collaboration
 Les services de l’Etat et des communes doivent collaborer à l’application de la présente loi et de son règlement.
 Art. 31A(5) Dispositions fédérales réservées
@@ -189,8 +192,8 @@ magasin ou exposition dont l’exploitant aurait contrevenu de manière grave ou
 2 En cas de récidive, la durée de fermeture peut être portée à un mois.
 Art. 33(11)
 Art. 34(14) Dispositions pénales
-1 Les détenteurs de magasins, exploitants, gérants, employés responsables, clients et toutes autres personnes qui contreviennent aux dispositions de la présente loi ou de son
-règlement sont passibles d’une amende de 20 000 F au plus.
+1 Les détenteurs de magasins, exploitants, gérants, employés responsables, clients, ou toutes autres personnes qui contreviennent aux dispositions de la présente loi ou de son
+règlement sont passibles d'une amende de 100 000 F au plus.(15)
 2 La tentative et la complicité sont punissables.
 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 4 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
@@ -212,7 +215,7 @@ Intitulé
 
 I 1 05
 
-L sur les heures de fermeture des magasins
+L sur les heures d’ouverture des magasins
 
 Date d'adoption
 
@@ -256,9 +259,11 @@ Entrée en vigueur
 
 14.11.2006
 17.11.2006
+13.03.2009
 
 14.11.2006
 27.01.2007
+01.07.2009
 
 Modifications :
 1. n.t. : 33
@@ -282,3 +287,4 @@ n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18;
 a. : 13
 13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 14. n. : 34A; n.t. : 34
+15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1
