@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/700.1-055.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/700.1-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -106,7 +106,7 @@ Dem Staat obliegen ausser den ihm vorbehaltenen Planungen
 
 ###### § 13[^3] II. Aufgaben
 
-<sup>1</sup> Die regionalen Planungsverbände erarbeiten die Grundlagen und die Ziele der räumlichen Entwicklung ihres Gebietes und behandeln die Vorlagen zu den regionalen Richtplänen auf Grund von Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der zuständigen Direktion[^4].
+<sup>1</sup> Die regionalen Planungsverbände erarbeiten die Grundlagen und die Ziele der räumlichen Entwicklung ihres Gebietes und behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der zuständigen Direktion[^4].
 
 <sup>2</sup> Die Gemeinden können in der Verbandsordnung den Planungsverbänden weitere Aufgabenbereiche übertragen.
 
@@ -510,8 +510,9 @@ Die Bau- und Zonenordnung kann für das Bauen an die Grundstückgrenze unter Wah
 
 <sup>1</sup> Unter Vorbehalt von Absatz 4 steht der Gemeinde oder dem Kanton an Grundstücken und Grundstückteilen in der Freihalte- oder Erholungszone zu den Bedingungen des jeweiligen Käufers ein unbefristetes, in jedem Verkaufsfall gültiges gesetzliches Vorkaufsrecht zu, das vertraglichen Vorkaufsrechten vorgeht. Es ist im Grundbuch anzumerken.[^3]
 
-<sup>2</sup> Das Vorkaufsrecht kann nicht ausgeübt werden, wenn a.[^3] der Grundstückteil in der Freihalte- oder Erholungszone zum Umschwung eines überbauten Grundstücks gehört und zusammen mit diesem erworben wird;
+<sup>2</sup> Das Vorkaufsrecht kann nicht ausgeübt werden, wenn
 
+- a. [^3] der Grundstückteil in der Freihalte- oder Erholungszone zum Umschwung eines überbauten Grundstücks gehört und zusammen mit diesem erworben wird;
 - b. der Erwerber das Grundstück selbst landwirtschaftlich bewirtschaften will. Der Gemeinde steht jedoch ein auf zehn Jahre seit Übertragung des Eigentums befristetes Kaufsrecht zu den Bedingungen des seinerzeitigen Kaufvertrags zu, das ausgeübt werden kann, wenn der Erwerber oder seine Erben die landwirtschaftliche Bewirtschaftung nicht weiterführen; es ist im Grundbuch anzumerken.
 
 <sup>3</sup> Das Vorkaufsrecht ist innert drei Monaten seit der dem Grundbuchverwalter obliegenden Mitteilung des Verkaufs auszuüben.
@@ -970,7 +971,7 @@ Steht das erfasste Gebiet ganz oder teilweise im Eigentum von Landwirten, kann n
 
 <sup>1</sup> Die Bewertung des Landes erfolgt in der Regel nach Flächen unter Berücksichtigung der Wertunterschiede.
 
-<sup>2</sup> Erachtet der Gemeinderat auf Grund der Verhältnisse, insbesondere bei Verbindung mit einem Gestaltungsplan, die Bewertung nach dem Verhältnis der Werte der eingeworfenen Grundstücke als geboten, so verfügt er dies in der Regel vor Ausarbeitung des Quartierplanentwurfs; dieser Entscheid ist den beteiligten Grundeigentümern schriftlich mitzuteilen.
+<sup>2</sup> Erachtet der Gemeinderat aufgrund der Verhältnisse, insbesondere bei Verbindung mit einem Gestaltungsplan, die Bewertung nach dem Verhältnis der Werte der eingeworfenen Grundstücke als geboten, so verfügt er dies in der Regel vor Ausarbeitung des Quartierplanentwurfs; dieser Entscheid ist den beteiligten Grundeigentümern schriftlich mitzuteilen.
 
 <sup>3</sup> Im Einverständnis mit den Grundeigentümern können auch andere Bewertungsmethoden angewandt werden.
 
@@ -1221,7 +1222,7 @@ Wenn das Quartierplangebiet nach dem Erschliessungsplan noch nicht erschlossen w
 
 ###### § 169 3. Vergebung der Arbeiten
 
-<sup>1</sup> Die Arbeiten und Lieferungen werden durch die Gemeinde auf Grund eines Wettbewerbs oder freihändig vergeben, soweit die Gemeinde sie nicht selbst ausführt; die zahlungspflichtigen Grundeigentümer sind vorher anzuhören.
+<sup>1</sup> Die Arbeiten und Lieferungen werden durch die Gemeinde aufgrund eines Wettbewerbs oder freihändig vergeben, soweit die Gemeinde sie nicht selbst ausführt; die zahlungspflichtigen Grundeigentümer sind vorher anzuhören.
 
 <sup>2</sup> In der Regel ist das preisgünstigste Angebot zu berücksichtigen, sofern der Unternehmer für eine zeit- und sachgerechte Ausführung der Arbeit oder Lieferung Gewähr bietet.
 
@@ -1235,7 +1236,7 @@ Wenn das Quartierplangebiet nach dem Erschliessungsplan noch nicht erschlossen w
 
 ###### § 171 B. Rechtsverhältnisse – I. Erschliessungsanlagen
 
-Die Erschliessungsanlagen gehen nach ihrer Vollendung unentgeltlich in das Eigentum der Gemeinde oder des entsprechenden Werkträgers über, soweit das Eigentum nicht schon auf Grund der Zuteilung übertragen worden ist.
+Die Erschliessungsanlagen gehen nach ihrer Vollendung unentgeltlich in das Eigentum der Gemeinde oder des entsprechenden Werkträgers über, soweit das Eigentum nicht schon aufgrund der Zuteilung übertragen worden ist.
 
 ###### § 172 II. Gemeinschaftliche Ausstattungen und Ausrüstungen
 
@@ -1394,7 +1395,7 @@ Bei Gesamterneuerungen ist ein Gestaltungsplan zu erstellen, der Bestandteil des
 
 <sup>1</sup> Gebäude, deren Beseitigung wegen ihres Zustands und ihrer Lage wirtschaftlich nicht verantwortet werden kann, sind in ihrem Bestand zu erhalten, wenn ihre Eigentümer es begehren.
 
-<sup>2</sup> Hingegen können Anpassungen solcher Gebäude samt Nebenanlagen an den Quartierplan angeordnet werden; die Kosten dafür trägt das Unternehmen, wenn nicht auf Grund der seinerzeitigen baurechtlichen Bewilligung eine Anpassungspflicht des Eigentümers besteht.
+<sup>2</sup> Hingegen können Anpassungen solcher Gebäude samt Nebenanlagen an den Quartierplan angeordnet werden; die Kosten dafür trägt das Unternehmen, wenn nicht aufgrund der seinerzeitigen baurechtlichen Bewilligung eine Anpassungspflicht des Eigentümers besteht.
 
 ###### § 197 I. Bewertungsmassstab
 
@@ -1479,7 +1480,7 @@ Der Schutz erfolgt durch:
 
 ###### § 209 D. Vorsorgliche Schutzmassnahmen – I. Mit Inventar
 
-<sup>1</sup> . . .[^5]
+1 . . . 23
 
 <sup>2</sup> Die schriftliche Mitteilung an den Grundeigentümer über die Aufnahme seines Grundstücks in ein Inventar bewirkt das Verbot, am bezeichneten Objekt ohne Bewilligung der anordnenden Behörde tatsächliche Veränderungen vorzunehmen.
 
@@ -1802,7 +1803,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>1</sup> Die zulässige bauliche Grundstücknutzung ergibt sich nach Ausnützung, Bauweise und Nutzweise aus der Bau- und Zonenordnung und aus den Bauvorschriften.
 
-<sup>2</sup> Die Bau- und Zonenordnung geht dabei den Bauvorschriften des kantonalen Rechts vor, soweit sie sich innerhalb der Rechtssetzungsbefugnis der Gemeinde hält.
+<sup>2</sup> Die Bau- und Zonenordnung geht dabei den Bauvorschriften des kantonalen Rechts vor, soweit sie sich innerhalb der Rechtsetzungsbefugnis der Gemeinde hält.
 
 ###### § 251[^3] Ausnützung
 
@@ -1979,15 +1980,15 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Gebäude, die nich
 
 <sup>1</sup> Die zulässige Gebäudehöhe wird durch die erlaubte Vollgeschosszahl und, sofern die Bau- und Zonenordnung es nicht ausschliesst, durch die Verkehrsbaulinien bestimmt; entscheidend ist das geringere Mass.[^3]
 
-<sup>2</sup> Die Gebäudehöhe auf Grund der Baulinien gilt bis auf eine Tiefe von 15 m.
+<sup>2</sup> Die Gebäudehöhe aufgrund der Baulinien gilt bis auf eine Tiefe von 15 m.
 
 <sup>3</sup> Die höchstzulässige Gebäudehöhe beträgt unter Vorbehalt der Bestimmungen über die Hochhäuser 25 m.
 
 ###### § 279 II. Berechnung
 
-<sup>1</sup> Wo die Bau- und Zonenordnung nichts anderes bestimmt, ist für die Gebäudehöhe auf Grund der erlaubten Vollgeschosszahl mit einer Bruttogeschosshöhe von 3,3 m, in Zentrums- und Industriezonen von 4 m, und zusätzlich mit 1,5 m für die Erhebung des Erdgeschosses zu rechnen.[^3]
+<sup>1</sup> Wo die Bau- und Zonenordnung nichts anderes bestimmt, ist für die Gebäudehöhe aufgrund der erlaubten Vollgeschosszahl mit einer Bruttogeschosshöhe von 3,3 m, in Zentrums- und Industriezonen von 4 m, und zusätzlich mit 1,5 m für die Erhebung des Erdgeschosses zu rechnen.[^3]
 
-<sup>2</sup> Die Gebäudehöhe auf Grund der Verkehrsbaulinien ergibt sich aus deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass einer allfälligen Gebäuderückversetzung erhöht werden.
+<sup>2</sup> Die Gebäudehöhe aufgrund der Verkehrsbaulinien ergibt sich aus deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass einer allfälligen Gebäuderückversetzung erhöht werden.
 
 <sup>3</sup> Im Bereich unterschiedlicher Baulinienabstände ist bis auf eine Tiefe von 15 m der grössere Abstand massgebend.
 
@@ -2441,11 +2442,17 @@ Der Regierungsrat ordnet und überwacht den Geschäftsgang der Baurekurskommissi
 
 <sup>2</sup> Über den Umfang der aufschiebenden Wirkung entscheidet auf Gesuch einer Partei oder von Amtes wegen der Präsident der Rekurs- oder Beschwerdeinstanz endgültig.
 
+###### § 339a[^31] E. Behandlungsfristen
+
+<sup>1</sup> Die kantonalen Behörden entscheiden über ein Rechtsmittel innert sechs Monaten nach dessen Eingang.
+
+<sup>2</sup> Ist für das Bauvorhaben eine Umweltverträglichkeitsprüfung, ein Gutachten oder die Mitwirkung von Bundesstellen erforderlich, so entscheiden sie innert sieben Monaten.
+
 # VI. Titel: Strafen und Zwangsanwendung
 
 ###### § 340 Strafen
 
-<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^31] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^32]
+<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^32] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^33]
 
 <sup>2</sup> Handelt der Täter fahrlässig, ist die Strafe Busse bis zu Fr. 5000.
 
@@ -2507,7 +2514,7 @@ Das Baugesetz für Ortschaften mit städtischen Verhältnissen vom 23. April 189
 
 ###### § 349 2. Änderungen
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^33]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^34]
 
 ###### § 350[^5] B. Ausnahmen
 
@@ -2529,7 +2536,7 @@ Mit dem Inkrafttreten dieses Gesetzes sind alle bewilligungsbedürftigen Vorhabe
 
 ###### § 354 II. Nicht bewilligungs-bedürftige Vorhaben
 
-Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterliegen hinsichtlich Inhalt und Verfahren den neuen Vorschriften, soweit dies nicht auf Grund des fortgeschrittenen Baustadiums unzumutbar ist.
+Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterliegen hinsichtlich Inhalt und Verfahren den neuen Vorschriften, soweit dies nicht aufgrund des fortgeschrittenen Baustadiums unzumutbar ist.
 
 ###### § 355 B. Quartierpläne
 
@@ -2547,9 +2554,9 @@ Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterlie
 
 <sup>1</sup> Bestehende Bauten und Anlagen, die Bauvorschriften widersprechen, dürfen umgebaut, erweitert und anderen Nutzungen zugeführt werden, sofern sie sich für eine zonengemässe Nutzung nicht eignen, wenn keine überwiegenden öffentlichen oder nachbarlichen Interessen entgegenstehen. Für neue oder weiter gehende Abweichungen von Vorschriften bleiben die erforderlichen Ausnahmebewilligungen vorbehalten.[^3]
 
-<sup>2</sup> . . .[^5]
+<sup>2</sup> <sup>. . .23</sup>
 
-<sup>3</sup> . . .[^34]
+<sup>3</sup> <sup>. . .34</sup>
 
 <sup>4</sup> Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die im öffentlichen Interesse liegen und nach den Umständen zumutbar sind.
 
@@ -2637,7 +2644,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 
 <sup>3</sup> Durch Verordnung können der Wohnlichkeit oder der Arbeitsplatzgestaltung dienende Nebenräume als nicht anrechenbar erklärt werden.
 
-###### § 265 II. Von Strassen im besondern – 1. Bei fehlenden Baulinien
+###### § 265 II. Von Strassen im Besondern – 1. Bei fehlenden Baulinien
 
 <sup>1</sup> Fehlen Baulinien für öffentliche und private Strassen und Plätze sowie für öffentliche Wege und erscheint eine Festsetzung nicht nötig, so haben oberirdische Gebäude den gleichen Abstand wie von Nachbargrundstücken einzuhalten, mindestens jedoch 6 m gegenüber Strassen und Plätzen und 3,5 m gegenüber Wegen. Die Mindestabstände gelten auch für unterirdische Gebäude.
 
@@ -2649,7 +2656,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 
 Gebäude, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren grösste Höhe 4 m nicht übersteigt, können in einem Abstand von 3,5 m von andern Gebäuden errichtet werden.
 
-###### § 286 A. Grundordnung
+###### § 286 A. Grund-ordnung
 
 <sup>1</sup> Gebäude sind in offener Überbauung zu erstellen, soweit nicht die geschlossene Überbauung vorgeschrieben oder erlaubt ist.
 
@@ -2696,11 +2703,12 @@ Gebäude, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und
 [^28]: LS 211.1.
 [^29]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^30]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
-[^31]: SR 311.0.
-[^32]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^33]: Text siehe OS 45, 643 ff. und OS 51, 848.
-[^34]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^31]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
+[^32]: SR 311.0.
+[^33]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^34]: Text siehe OS 45, 643 ff. und OS 51, 848.
 [^35]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
 [^36]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
 [^37]: Vgl. auch OS 46, 41 und 833.
 [^38]: LS 131.1.
+[^39]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
