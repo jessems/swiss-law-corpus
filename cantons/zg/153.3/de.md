@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/102232/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/102239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 154.211
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 153.3
 3
@@ -88,98 +88,120 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 20
 
 153.3
 2
-Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden
-Verfügungen, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist.
-Ebenfalls entscheidet sie im Rahmen eines Zwischenentscheides über die
-Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen
-Rechtsbeistandes.1)
+Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Verfügungen, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann
+im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden.1)
 3
-Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben.1)
+Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben.2)
 4
-Die zuständige Direktion kann in folgenden Fällen Einsprachen gemäss
-§ 38 des Planungs- und Baugesetzes vom 26. November 19982), Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den
-Regierungsrat gerichtet sind, als erledigt abschreiben:1)
+Die zuständige Direktion kann in folgenden Fällen über Einsprachen
+gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19983), Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden,
+die an den Regierungsrat gerichtet sind, entscheiden:2)
 a) Der Regierungsrat ist offensichtlich nicht zuständig.
-b) Die Frist wurde offensichtlich nicht eingehalten.
-c) Die Beschwerde wird vollumfänglich zurückgezogen.
-d) Die angefochtene Verfügung wird in Wiedererwägung gezogen und vollumfänglich aufgehoben.
-e) Die Verfügung wird durch Vergleich im angefochtenen Teil aufgehoben.
-f) Der verlangte Kostenvorschuss wird innert der angesetzten Frist nicht geleistet.
+b) Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
+nicht zur Beschwerde legitimiert.1)
+c) Die Frist wurde offensichtlich nicht eingehalten.
+d) Die Beschwerde wird vollumfänglich zurückgezogen.
+e) Die angefochtene Verfügung wird in Wiedererwägung gezogen und vollumfänglich aufgehoben.
+f) Die Verfügung wird durch Vergleich im angefochtenen Teil aufgehoben.
+g) Der verlangte Kostenvorschuss oder die für die unentgeltliche Rechtspflege notwendigen Formulare oder Unterlagen werden innert der angesetzten Frist weder geleistet noch eingereicht.1)
 5
-In Fällen von Abs. 4 entscheidet die zuständige Direktion im Abschreibungsentscheid ausserdem über Verfahrenskosten, die Parteientschädigung
-sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen
-Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung
-der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes
-ergangen ist, wird darüber im Abschreibungsentscheid entschieden.1)
+In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid
+ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen
+ist, wird darüber im Abschreibungsentscheid entschieden.2)
+6
+Wird gegen einen Beschwerdeentscheid des Regierungsrats ein Rechtsmittel ergriffen, erstellt die instruierende Direktion die eingeforderte Vernehmlassung und stellt diese dem Gericht zu.1)
 
 §4
 Direktion des Innern
 Die Direktion des Innern entscheidet erstinstanzlich über folgende Geschäfte:
 a) Beistandspflicht gegenüber den Gemeinden (§ 35 GG, BGS 171.1);
-b) Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 26 des Jagdgesetzes vom 25. Oktober 1990, BGS 932.1);
-c) Beschluss über die Unterschutzstellung von Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an
-die Restaurierung.
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+3)
+BGS 721.11
 1)
 2)
 
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-BGS 721.11
-
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 153.3
+b) Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 26 des Jagdgesetzes vom 25. Oktober 1990, BGS 932.1);
+c) Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung.1)
 Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche
-erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr.200000.– nicht übersteigen wird und die
+erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr.200’000.– nicht übersteigen wird und die
 Standortgemeinde damit einverstanden ist (§§ 10 Abs. 1 Bst. a, b und d,
 25 Abs. 1 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11);
-d) Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB1) sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu genehmigen
+d) Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB2) sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu genehmigen
 oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat (§ 1 Abs. 2 und 45 Abs. 3 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);
-e) Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§ 29 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);2)
-f) Ablehnung oder Anfechtung der Wahl des Vormundes, Beirates oder Beistandes (Art. 388 Abs. 3 ZGB);3)
+e) Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§ 29 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);3)
+f) Ablehnung oder Anfechtung der Wahl des Vormundes, Beirates oder Beistandes (Art. 388 Abs. 3 ZGB);4)
 g) Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen
 oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 200000.– nicht übersteigt (§ 28 Bst. d des Einführungsgesetzes zum Bundesgesetz über den Wald vom 17. Dezember
-1998, BGS 931.1).2)
-h) Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 200000.– nicht
+1998, BGS 931.1);3)
+h) Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr.200 000.– nicht
 übersteigt (§ 28 Bst. e des Einführungsgesetzes zum Bundesgesetz über
-den Wald vom 17. Dezember 1998, BGS 931.1);2)
+den Wald vom 17. Dezember 1998, BGS 931.1);3)
 i) Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 200 000.– nicht übersteigt (§ 28 Bst. f des Einführungsgesetzes zum Bundesgesetz über den
-Wald vom 17. Dezember 1998, BGS 931.1);2)
+Wald vom 17. Dezember 1998, BGS 931.1);3)
 k) Bewilligung der unentgeltlichen Rechtspflege und des unentgeltlichen
-Rechtsbeistandes in Vormundschaftsfällen sowie des unentgeltlichen Rechtsbeistandes in Kindesschutzfällen, sofern diese vorbehaltlos erfolgen kann
-(§ 27 Abs. 1 VRG, BGS 162.1). Andernfalls entscheidet der Regierungsrat;4)
-l) Erlass der Handänderungsgebühren von gemeinnützigen Körperschaften,
-Anstalten und Stiftungen (§ 25 Abs. 2 des Grundbuchgebührentarifes vom
-28. Februar 1989, BGS 215.35);2)
+Rechtsbeistandes in Vormundschaftsfällen sowie des unentgeltlichen RechtsFassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 3)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 4)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 1)
 2)
 
 4
 
 153.3
+beistandes in Kindesschutzfällen, sofern diese vorbehaltlos erfolgen kann
+(§ 27 Abs. 1 VRG, BGS 162.1). Andernfalls entscheidet dern Regierungsrat;1)
+l) Erlass der Handänderungsgebühren von gemeinnützigen Körperschaften,
+Anstalten und Stiftungen (§ 25 Abs. 2 des Grundbuchgebührentarifes vom
+28. Februar 1989, BGS 215.35);2)
 m) Beschränkung der Zahl der Jagdpatente (§ 7 Gesetz über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS
-932.1);1)
+932.1);3)
 n) Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2
 Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel
-vom 25. Oktober 1990, BGS 932.1);1)
-o) Anerkennung von Institutionen (Art. 4 IFEG; SR 831.26);2)
+vom 25. Oktober 1990, BGS 932.1);3))
+o) Anerkennung von Institutionen (Art. 4 IFEG; SR 831.26);1)
 p) Genehmigung von Rechtshandlungen altrechtlicher Fideikommisse. Das
 Geschäft ist dem Regierungsrat vorzulegen, sofern die Direktion erwägt,
-das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden.1)
+das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden.3)
 q) Beiträge an kantonal tätige Institutionen und Gruppen, die Kinder- und
 Jugendprobleme zu lösen suchen oder Kindern und Jugendlichen eine
 sinnvolle Freizeitgestaltung ermöglichen, sofern sie im Einzelfall den
 Betrag von Fr. 10’000.– und insgesamt pro Jahr Fr. 200’000.– nicht
 übersteigen (§ 34 Abs. 3 SHG; BGS 861.4; § 9 Abs. 2 FHG; BGS 611.1;
 § 27bis Abs. 3 LotterieG; BGS 942.41). Die Direktion des Innern entscheidet aufgrund der Anträge einer vom Regierungsrat gewählten
-Fachkommission.2)
+Fachkommission.1)
+r) Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12
+des Bundesgesetzes über internationale Kindesentführungen und die
+Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom
+21. Dezember 2007 [BG-KKE]; SR 211.222.32);4)
+s) Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich
+der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im Einzelfall
+Fr. 10’000.– und insgesamt pro Jahr Fr. 200’000.– nicht übersteigen
+(§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);4)
+t) Bewilligungen von gemeindlichen Einbürgerungsreglementen (§ 15 Abs.
+2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.4)
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+3)
+Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+4)
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+1)
+2)
+
+5
+2. A. – 1. 1. 2010 – 9
+
+153.3
 §5
 Direktion für Bildung und Kultur
 Die Direktion für Bildung und Kultur entscheidet erstinstanzlich über folgende Geschäfte:
@@ -187,29 +209,18 @@ a) Bewilligung von Schulversuchen (§ 15 Abs. 1 des Schulgesetzes vom
 27. September 1990, SchulG, BGS 412.11);
 b) Genehmigung des Bauprojektes und Zusicherung von Kantonsbeiträgen
 bis zu einem Betrag von Fr. 200 000.– (§ 70 Abs. 3 SchulG);
-c) …3)
+c) …1)
 d) Genehmigung der Schlussabrechnungen von gemeindlichen Schulanlagen und Auszahlung des Restbetrages, sofern die Schlussabrechnung einen Kantonsbeitrag bis zu einem Betrag von Fr. 200’000.– vorsieht oder
 den vom Regierungsrat zugesicherten Beitrag nicht um mehr als 10 %
 übersteigt (§ 89bis SchulG; BGS 412.11);2)
 e) Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über
 die kantonalen Schulen vom 27. September 1990, BGS 414.11);
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-3)
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
-1)
-2)
-
-5
-2. A. – 1. 1. 2009 – 6
-
-153.3
 f) Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für
 wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall
 den Betrag von Fr. 10’000.– nicht übersteigen (§ 4 Abs. 1 G über die Förderung des kulturellen Lebens; BGS 421.1, § 9 Abs. 2 FHG; BGS 611.1,
-§ 27bis des Lotteriegesetzes, BGS 942.41).1)
-g) …2)
-h) …2)
+§ 27bis des Lotteriegesetzes, BGS 942.41).2)
+g) …1)
+h) …1)
 §6
 Volkswirtschaftsdirektion
 Die Volkswirtschaftsdirektion entscheidet erstinstanzlich über folgende
@@ -220,11 +231,20 @@ Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom
 b) Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt
 für Landwirtschaft (§ 2 EG Landwirtschaft vom 29. Juni 2000, BGS
 921.1; BGS 831.51; BGS 831.52);3)
-c) Erlass und Änderung der Schulreglemente des Gewerblich-industriellen
-und des Kaufmännischen Bildungszentrums sowie des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 2 Abs. 1 Bst. f EG zu den
-Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom
-30. August 2001, BGS 413.11);4)
-d) …5)
+c) Erlass und Änderung der Schulreglemente der Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG zu den
+Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+3)
+Das EG Landwirtschaft vom 25. Febr. 1971 ist aufgehoben.
+1)
+2)
+
+6
+
+153.3
+BG über die Berufsbildung und die Fachhochschulen vom 30. August
+2001; BGS 413.11);1)
+d) …2)
 e) Genehmigung der Rechnung des Vereins für Arbeitsmarktmassnahmen
 (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom
 29. August 1996, BGS 845.5);
@@ -235,120 +255,125 @@ g) Genehmigung der Rechnung der Zuger Techniker- und Informatikschule
 die Fachhochschulen vom 30. August 2001, BGS 413.11);
 h) Festlegung der Bedingungen für die Aufnahme von Schülern aus andern
 Kantonen und Beschluss über die Führung von Parallelkursen bei genügender Schülerzahl in der landwirtschaftlichen Schule;
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
-3)
-Das EG Landwirtschaft vom 25. Febr. 1971 ist aufgehoben.
-4)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-5)
-Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
-1)
-2)
-
-6
-
-153.3
 i) Änderung der Vereinbarung betreffend den im Kanton Zug angestellten
 Lehrlingen gegen Krankheit oder Unfall (§ 27 GO RR);
 k) Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 27 GO
 RR);
 l) Erlass von Belegungsvorschriften (§ 6 Abs. 3 des Kantonsratsbeschlusses
 betreffend Wohnbauförderung vom 26. März 1992, BGS 851.211);
-m) Anpassung des Zinssatzes an die veränderten Verhältnisse (§ 4 Abs. 3
-des Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom
-27. August 1992, BGS 851.212);
-n) …1)
+m) …3)
+n) …4)
 o) Beitrag an den Betrieb des Zuger Aktionszeltes bis zu einem Betrag von
 Fr. 50 000.– pro Jahr aus dem Fonds für wohltätige, gemeinnützige und
-kulturelle Zwecke (§ 9 Abs. 2 Finanzhaushaltgesetz, § 27bis Lotteriegesetz, BGS 942.41);2)
+kulturelle Zwecke (§ 9 Abs. 2 Finanzhaushaltgesetz, § 27bis Lotteriegesetz, BGS 942.41);5)
 p) Eingabe des Kantons zum Fahrplanentwurf gemäss Art. 8 Abs. 2 der Fahrplanverordnung vom 25. November 1998, SR 742.151.4 (§ 27 Abs. 1
 GO RR);
 q) Anerkennung als private Familienausgleichskasse und Festsetzung der
 Vergütung der kantonalen Familienausgleichskasse an die kantonale
-AHV-Ausgleichskasse für Verwaltungskosten (§§ 11 Abs. 2 und 17 Abs.
-2 der Vollziehungsverordnung zum Gesetz über die Kinderzulagen vom
-28. März 1983, BGS 844.411);
-r) Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs
-des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 20 EG
-Landwirtschaft vom 29. Juni 2000, BGS 921.1);3)
-s) Anpassung der Mindestzahl der Stellen von Kanton und Gemeinden für
-VAM-Beschäftigungsprogramme (§ 8 Abs. 2 des Einführungsgesetzes
-zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und
-die Insolvenzentschädigung vom 29. August 1996, BGS 845.5);
-t) Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§1
-des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);4)
-u) …1)
-v) …5)
+AHV-Ausgleichskasse für Verwaltungskosten (§§ 11 Abs. 3 und 17 Abs.
+2 EG BG über die Familienzulagen vom 3. April 2009 (FamZG; BGS
+844.4);1)
 
-Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 726); in Kraft am 15. Juli 2006.
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
 3)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+Aufgehoben durch Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
 4)
-Fassung gemäss Änderung vom 3. Okt. 2005 (GS 26, 731); in Kraft am 14. Okt. 2000.
+Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749).
 5)
-Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 726); in Kraft am 15. Juli 2006.
 1)
 2)
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 153.3
+r) Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs
+des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 20 EG
+Landwirtschaft vom 29. Juni 2000, BGS 921.1);1)
+s) …2)
+t) Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§1
+des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);3)
+u) …4)
+v) …5)
 w) Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe, die
-der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c EG Berufbildung, BGS 413.11);1)
+der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c EG Berufbildung, BGS 413.11);6)
 x) Entscheid über die Angebotsbereiche und die Rahmenbedingungen der
 vom Kanton geführten oder unterstützten Berufsschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung,
-BGS 413.11);1)
+BGS 413.11);6)
 y) Entscheid über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte, soweit
-keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g EG Berufsbildung, BGS 413.11);1)
+keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g EG Berufsbildung, BGS 413.11);6)
 za) Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung,
 der tertiären Bildung und der berufsorientierten Weiterbildung an private
-Bildungsanbietende (§ 2 Abs. 1 Bst. h EG Berufsbildung, BGS 413.11);2)
+Bildungsanbietende (§ 2 Abs. 1 Bst. h EG Berufsbildung, BGS 413.11);7)
 zb) Gewährung von Beiträgen an Lernende für den ausserkantonalen Schulbesuch; (§ 2 Abs. 1 Bst. i, zweiter Satzteil, EG Berufsbildung; BGS
-413.11);1)
+413.11);6)
 zc) Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung
-bis Fr. 50000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil, EG Berufsbildung, BGS 413.11);1)
+bis Fr. 50000.– pro Jahr (§ 2 Abs. 1 Bst. i, erster Satzteil, EG Berufsbildung, BGS 413.11);6)
 zd) Abhängigmachung von staatlichen Beiträgen an Weiterbildungsanbietende oder der Zusammenarbeit mit diesen von einer Akkreditierung bzw.
-Zertifizierung (§ 2 Abs. 1 Bst. j EG Berufsbildung, BGS 413.11);2)
+Zertifizierung (§ 2 Abs. 1 Bst. j EG Berufsbildung, BGS 413.11);7)
 ze) Genehmigung der Statuten von Bodenverbesserungsgenossenschaften
 und Regelung des Verfahrens von Bodenverbesserungsmassnahmen (§ 2
-Abs. 1 Bst. d EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);2)
-zf) Stellungnahmen im Rahmen von Anhörungen gemäss Art. 23 Abs. 2 des
-Bundesgesetzes über Radio und Fernsehen vom 21. Juni 1991 (SR
-784.40);2)
-zg) …3)
-zh) Festsetzung der Beiträge der Familienausgleichskassen und der befreiten
-Arbeitgebenden (§ 19 des Gesetzes über die Kinderzulagen vom 16. Dez.
-1982, BGS 844.4);2)
-zi) Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
-Handel vom 13. März 1964 (SR 822.11).2)
-zk) Festlegung der Tätigkeit des Kontrollorgans gemäss Art. 4 Abs. 1 des
-Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit
-vom 17. Juni 2005 (BGSA; SR 822.41); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
+Abs. 1 Bst. d EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);7)
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+Aufgehoben durch Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
 3)
+Fassung gemäss Änderung vom 3. Okt. 2005 (GS 26, 731); in Kraft am 14. Okt. 2006.
+4)
 Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+5)
+Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+6)
+Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
+7)
+Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 1)
 2)
 
 8
 
 153.3
-Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur
-Bekämpfung der Schwarzarbeit (SR 822.411);1)
-zl) Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IVStelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1).1)
+zf) Stellungnahmen im Rahmen von Anhörungen gemäss Art. 25 Abs. 2 des
+Bundesgesetzes über Radio und Fernsehen vom 24. März 2006 (SR
+784.40);1)
+zg) …2)
+zh) Festsetzung der Beiträge der Familienausgleichskassen und der befreiten
+Arbeitgebenden (§ 19 des Gesetzes über die Kinderzulagen vom 16. Dez.
+1982, BGS 844.4);3)
+zi) Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
+Handel vom 13. März 1964 (SR 822.11).3)
+zk) Festlegung der Tätigkeit des Kontrollorgans gemäss Art. 4 Abs. 1 des
+Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit
+vom 17. Juni 2005 (BGSA; SR 822.41); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an
+Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (SR 822.411);4)
+zl) Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IVStelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1);4)
+zm)Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB
+betr. Vergabe von Innovationspreisen im Wirtschaftsbereich vom
+23. März 2000);1)
+zn) Wahl der Vertretung des Kantons Zug im Stiftungsrat der Stiftung Ferienhaus Valle.1)
 §7
 Baudirektion
 Die Baudirektion entscheidet erstinstanzlich über folgende Geschäfte:
 a) Fortschreibung bzw. Anpassung des kantonalen Richtplanes aufgrund
 übergeordneter Beschlüsse des Kantonsrates (kleine Änderungen gemäss
-§ 3 Abs. 1 Bst. a PBG; BGS 721.11);1)
+§ 3 Abs. 1 Bst. a PBG; BGS 721.11);4)
 b) Auflage der bereinigten Entwürfe von kantonalen Zonen und Sondernutzungsplänen, bzw. Verzicht auf die Auflage (§ 38 Abs. 1 und 3 des Planungs- und Baugesetzes vom 26. November 1998, BGS 721.11);
 c) Beschlussfassung über kantonale Baulinien und Strassenpläne sowie Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen und Genehmigung von gemeindlichen Baulinien und Strassenplänen (§ 3 Abs. 1 Bst. c und § 3 Abs. 3 des Planungs- und Baugesetzes vom
-26. November 1998, BGS 721.11);2)
+26. November 1998, BGS 721.11);3)
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+Aufgehoben durch Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+3)
+Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+4)
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+1)
+2)
+
+9
+2. A. – 1. 1. 2010 – 9
+
+153.3
 Diese Delegation entfällt, wenn
 – im kantonalen Verfahren eine Einsprache durch Sachentscheid zu beurteilen ist, oder
 – im gemeindlichen Verfahren eine Einwendung nicht hat gütlich beigelegt
@@ -362,48 +387,24 @@ einzureichen. Sofern ein Projekt aus mehreren zusammenhängenden Einzelobjekten 
 e) Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öffentliche Zwecke
 dienen (Finanzvermögen) bis zu einem Betrag von Fr. 200’000.– (§ 35
 Abs. 2 Bst. b FHG; BGS 611.1);1)
-1)
-2)
-
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-
-9
-2. A. – 1. 1. 2009 – 6
-
-153.3
-f) Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche Zwecke dienen
-(Verwaltungsvermögen) bis zu einem Betrag von Fr. 200’000.–
-(§ 35 Abs. 3 FHG; BGS 611,1);1)
+f) …2)
 g) Entscheid über die Öffentlichkeit von Strassen und Wegen (§ 4 Abs. 2 des
 Gesetzes über Strassen und Wege vom 30. Mai 1996, BGS 751.14);
-h) Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200 000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004, BGS 740.1);2)
+h) Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbeiträgen bis zu einem Betrag von Fr. 200 000.– (§ 5 Abs. 1 des Energiegesetzes vom 1. Juli 2004, BGS 740.1);3)
 i) Nachführung der Anhänge I, II und III mit den Verzeichnissen der öffentlichen Strassen und Wege (§ 43 Abs. 1 des Gesetzes über Strassen und
-Wege vom 30. Mai 1996, BGS 751.14);3)
-k) Vollzug des Konkordates über die nichteidgenössisch konzessionierten
-Seilbahnen und Skilifte vom 15. Oktober 1951 (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966,
-BGS 752.5).4)
+Wege vom 30. Mai 1996, BGS 751.14);4)
+k) Vollzug des Konkordates über die nichteidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951 (§ 2 Abs. 2 des Kantonsratsbeschlusses über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai 1966, BGS 752.5).5)
 l) Genehmigung von Bauabrechnungen bis zum Betrage von 1 Million Franken, sofern keine Kostenüberschreitungen vorliegen und der Kantonsrat
-für die Genehmigung der Schlussabrechnung nicht zuständig ist.5)
-m) Unterhalt von Verwaltungsliegenschaften, sofern die damit verbundenen
-baulichen Massnahmen für Hochbauten den Betrag von Fr. 500’000.–
-nicht übersteigen (§ 35 Abs. 2 Bst. c FHG; BGS 611.1);1)
-n) Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG zum
-Bundesgesetz über den Umweltschutz vom 29. Jan. 1998, BGS 811.1).3)
-§8
-Sicherheitsdirektion
-Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
-a) Abgabe von Stellungnahmen zur Weiterentwicklung von SchengenRecht, wenn diese zeitlich nicht vom Regierungsrat ausgehen können; die
-Mitglieder des Regierungsrats und die Datenschutzstelle sind umgehend
-zu informieren;1)
-
+für die Genehmigung der Schlussabrechnung nicht zuständig ist.6)
 Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Fassung gemäss Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+Aufgehoben durch Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
 3)
-Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+Fassung gemäss Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
 4)
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 5)
+Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+6)
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
 1)
 2)
@@ -411,62 +412,86 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 20
 10
 
 153.3
+m) Unterhalt von Verwaltungsliegenschaften, sofern die damit verbundenen
+baulichen Massnahmen für Hochbauten den Betrag von Fr. 500’000.–
+nicht übersteigen (§ 35 Abs. 2 Bst. c FHG; BGS 611.1);1)
+n) Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG zum
+Bundesgesetz über den Umweltschutz vom 29. Jan. 1998, BGS 811.1).2)
+o) Entscheid über die Öffentlichkeit von Gewässern und Nachführung des
+Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov. 1999;
+BGS 731.1);3)
+p) Erlass von Gewässerlinien an öffentlichen Gewässern (§ 14 Abs. 1 GewG
+vom 25. Nov. 1999; BGS 731.1).3)
+§8
+Sicherheitsdirektion
+Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
+a) Abgabe von Stellungnahmen zur Weiterentwicklung von SchengenRecht, wenn diese zeitlich nicht vom Regierungsrat ausgehen können; die
+Mitglieder des Regierungsrats und die Datenschutzstelle sind umgehend
+zu informieren;1)
 b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS
 422.1);
-c) …1)
-d) …2)
-e) …3)
-f) …1)
+c) …4)
+d) …5)
+e) …5)
+f) …4)
 g) Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über
 den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 h) Wahl der Verwaltungskommission des zugerischen Winkelriedfonds (§ 9
 Abs. 1 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 i) Oberaufsicht über Zeltplätze (§ 7 Abs. 3 der Verordnung über die Errichtung und den Betrieb von Zeltplätzen vom 10. April 1962, BGS 943.15);
-k) Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen Rechts
-(§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige Wetten vom
-6. Juli 1978, BGS 942.41).4)
-§ 95)
-Gesundheitsdirektion
-Die Gesundheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
-a) Teiländerungen von bestehenden Verträgen mit ausserkantonalen Leistungserbringern im Gesundheitswesen, sofern die Änderung nicht den
-Kerngehalt berührt (§ 27 Abs. 1 GO RR);
-b) Genehmigung der gemeindlichen Begräbnisreglemente (§ 48 Abs. 2 des
-Gesetzes über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970,
-BGS 821.1).
-Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen
-oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem
-Regierungsrat zum Entscheid vorzulegen.4)
-c) Wahl der Stellvertretung der Kantonsärztin bzw. des Kantonsarztes;
-d) Wahl der Stellvertretung der Kantonstierärztin bzw. des Kantonstierarztes;
-e) Wahl von nebenamtlichen Arztpersonen für Legalinspektionen;
-f) Wahl der Stellvertretung der Kantonschemikerin bzw. des Kantonschemikers.
-Aufgehoben durch Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
-Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
-3)
-Diese Bestimmung ist im Fachreglement aufgenommen.
-4)
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-5)
+
 Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
+3)
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+4)
+Aufgehoben durch Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
+5)
+Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
 1)
 2)
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 153.3
-§ 101)
+k) Erhöhung der Höchstspielsumme für eine Lotterie des kantonalen Rechts
+(§ 15 Abs. 2 des Gesetzes über Lotterien und gewerbsmässige Wetten vom
+6. Juli 1978, BGS 942.41).1)
+§ 92)
+Gesundheitsdirektion
+Die Gesundheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
+a) Teiländerungen von bestehenden Verträgen mit ausserkantonalen Leistungserbringern im Gesundheitswesen, sofern die Änderung nicht den
+Kerngehalt berührt (§ 27 Abs. 1 GO RR);
+b) …3)
+c) Wahl der Stellvertretung der Kantonsärztin bzw. des Kantonsarztes;
+d) Wahl der Stellvertretung der Kantonstierärztin bzw. des Kantonstierarztes;
+e) Wahl von nebenamtlichen Arztpersonen für Legalinspektionen;
+f) Wahl der Stellvertretung der Kantonschemikerin bzw. des Kantonschemikers.
+§ 102)
 Finanzdirektion
 Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
 a) Abschluss von Versicherungsverträgen (§ 27 Abs. 1 GO RR);
 b) Erlass von Vorschriften zum Finanz- und Rechnungswesen (§ 59 GO RR;
 § 38 Bst. a und b FHG; BGS 611.1);
-c) Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal
-zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs Monate
-und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG; BGS 611.1);
+c) Gewährung von Darlehen bis 1 Mio. Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs
+Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger
+Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d FHG;
+BGS 611.1);
 d) Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für eine
 bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes vom 31.
 August 2006, BGS 611.1).
+
+Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+3)
+Hinfällig durch GesG § 61 Abs. 2 (BGS 821.1).
+1)
+2)
+
+12
+
+153.3
 § 11
 Staatskanzlei
 Die Staatskanzlei entscheidet erstinstanzlich über die Gratisabgabe der
@@ -485,24 +510,13 @@ e) Fischereikommission
 Direktion für Bildung und Kultur:
 a) Kommission für Jugend und Sport
 b) Sport-Toto-Kommission
-c) Erwachsenenbildungskommission2)
-1
-
-1)
-2)
-
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
-Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-
-12
-
-153.3
-Volkswirtschaftsdirektion1)
+c) Erwachsenenbildungskommission1)
+3
+Volkswirtschaftsdirektion2)
 a) GIBZ-Kommission (Gewerblich-industrielles Bildungszentrum)
 b) KBZ-Kommission (Kaufmännisches Bildungszentrum)
 c) LBBZ-Kommission (Landwirtschaftliches Bildungs- und Beratungszentrum)
-d) Schulkommission Berufsschule für Gesundheits- und Krankenpflege
-Zug2)
+d) Schulkommission Berufsschule für Gesundheits- und Krankenpflege Zug3)
 e) STZ-Kommission (Schreiner-Technikerschule)
 f) HFW-Kommission (Höhere Fachschule für Wirtschaft)
 g) Kommission für Wirtschafts- und Konjunkturfragen
@@ -510,40 +524,39 @@ h) Einigungsamt
 i) Tripartite Kommission RAV
 k) Schlichtungsbehörde in Mietsachen
 l) Schlichtungsstelle in Pachtstreitigkeiten
-4
-Baudirektion:
-Kommission für Belange des behinderten- und betagtengerechten Bauens
-5
-Gesundheitsdirektion:2)
-a) Kommission für Tierversuche
-b) Stiftungsrat Wohnheim Eichholz
-c) Viehschätzungskommission
-d) Kommission für Suchtprobleme
-3
+1
 
-§ 13
-Sammlung von Regierungsratsbeschlüssen
-Die Staatskanzlei führt eine Sammlung der wichtigsten direktionsübergreifenden Regierungsratsbeschlüsse. Sie stellt diese Sammlung allen Direktionen zu und aktualisiert sie.
-
-14
-Änderung bisherigen Rechts
-Die Personalverordnung vom 12. Dezember 19943) wird wie folgt ergänzt:
+Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
 3)
-GS 24, 591 (BGS 154.211); die Änderung ist in die Personalverordnung aufgenommen und wird hier nicht
-abgedruckt.
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
 1)
 2)
 
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 153.3
+Baudirektion:
+Kommission für Belange des behinderten- und betagtengerechten Bauens
+5
+Gesundheitsdirektion:1)
+a) Kommission für Tierversuche
+b) Stiftungsrat Wohnheim Eichholz
+c) Viehschätzungskommission
+d) Kommission für Suchtprobleme
+4
+
+§ 13
+Sammlung von Regierungsratsbeschlüssen
+Die Staatskanzlei führt eine Sammlung der wichtigsten direktionsübergreifenden Regierungsratsbeschlüsse. Sie stellt diese Sammlung allen Direktionen zu und aktualisiert sie.
+14
+Änderung bisherigen Rechts
+Die Personalverordnung vom 12. Dezember 19942) wird wie folgt ergänzt:
 § 15
 Aufhebung bisherigen Rechts
 Die Verordnung über die Zuteilung der verwaltungsrechtlichen Befugnisse
-der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben1).
+der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben3).
 § 16
 Übergangsbestimmung
 Geschäfte, die zum Zeitpunkt des Inkrafttretens dieser Verordnung beim
@@ -553,12 +566,20 @@ oder der Staatskanzlei fallen, werden vom Regierungsrat erstinstanzlich entschie
 Redaktionelle Anpassungen
 Die Staatskanzlei wird ermächtigt, die in dieser Verordnung aufgeführten
 Erlasse redaktionell an diese Verordnung anzupassen.
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+GS 24, 591 (BGS 154.211); die Änderung ist in die Personalverordnung aufgenommen und wird hier nicht
+abgedruckt.
+3)
+GS 14, 345
+1)
+2)
+
+14
+
+153.3
 § 18
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-1)
-
-GS 14, 345
-
-14
+15
+2. A. – 1. 1. 2010 – 9
