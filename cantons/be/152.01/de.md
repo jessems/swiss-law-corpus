@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128362/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/128374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -1172,7 +1172,7 @@ und der Amtsgrenze Biel-Nidau.
 5. Einwohnergemeinde Meiringen,
 6. Gemischte Gemeinde Schattenhalb.
 19. Deutschsprachiger Amtsbezirk Obersimmental mit Hauptort Blankenburg:
-1. Gemischte Gemeinde Boltigen,
+1. Einwohnergemeinde Boltigen, [Fassung vom 5. 5. 2009]
 2. Einwohnergemeinde Lenk,
 3. Einwohnergemeinde St. Stephan,
 4. Einwohnergemeinde Zweisimmen. [Fassung vom 30. 1. 2001]
@@ -1284,6 +1284,7 @@ Einwohnergemeinde Kaufdorf,
 27. Einwohnergemeinde Zwieselberg.
 Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden
 Gemeinden.
+
 25. Deutschsprachiger Amtsbezirk Trachselwald mit Hauptort Trachselwald:
 1. Einwohnergemeinde Affoltern im Emmental,
 2. Einwohnergemeinde Dürrenroth,
@@ -1402,6 +1403,7 @@ a) Verwaltungskreis Biel/Bienne
 18. Einwohnergemeinde Sutz-Lattrigen,
 19. Einwohnergemeinde Tüscherz-Alfermée,
 20. Einwohnergemeinde Twann.
+
 b) Verwaltungskreis Seeland
 1. Einwohnergemeinde Aarberg,
 2. Einwohnergemeinde Arch,
@@ -1421,8 +1423,8 @@ b) Verwaltungskreis Seeland
 16. Einwohnergemeinde Gampelen,
 17. Einwohnergemeinde Grossaffoltern,
 18. Einwohnergemeinde Hagneck,
-19. Einwohnergemeinde Hermrigen,
 
+19. Einwohnergemeinde Hermrigen,
 20. Einwohnergemeinde Jens,
 21. Einwohnergemeinde Ins,
 22. Einwohnergemeinde Kallnach,
@@ -1455,8 +1457,8 @@ Neuenburg.
 
 3. Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
 a) Verwaltungskreis Oberaargau
-
 1. Einwohnergemeinde Aarwangen,
+
 2. Einwohnergemeinde Attiswil,
 3. Einwohnergemeinde Auswil,
 4. Einwohnergemeinde Bannwil,
@@ -1469,7 +1471,7 @@ a) Verwaltungskreis Oberaargau
 11. Einwohnergemeinde Farnern,
 12. Einwohnergemeinde Gondiswil,
 13. Einwohnergemeinde Graben,
-14. Einwohnergemeinde Gutenburg,
+14. ... [Aufgehoben am 5. 8. 2008]
 15. Einwohnergemeinde Heimenhausen,
 16. Einwohnergemeinde Hermiswil,
 17. Einwohnergemeinde Herzogenbuchsee,
@@ -1485,21 +1487,21 @@ a) Verwaltungskreis Oberaargau
 27. Einwohnergemeinde Niederönz,
 28. Einwohnergemeinde Obersteckholz,
 29. Einwohnergemeinde Oberbipp,
-30. Einwohnergemeinde Oberönz,
+30. ... [Aufgehoben am 16. 10. 2007]
 31. Einwohnergemeinde Ochlenberg,
 32. Einwohnergemeinde Oeschenbach,
 33. Einwohnergemeinde Reisiswil,
 34. Einwohnergemeinde Roggwil (BE),
 35. Einwohnergemeinde Rohrbach,
 36. Einwohnergemeinde Rohrbachgraben,
-37. Gemischte Gemeinde Röthenbach bei Herzogenbuchsee,
+37. ... [Aufgehoben am 29. 4. 2008]
 38 Einwohnergemeinde Rumisberg,
 39. Einwohnergemeinde Rütschelen,
 40. Einwohnergemeinde Schwarzhäusern,
 41. Einwohnergemeinde Seeberg,
 42. Einwohnergemeinde Thörigen,
-
 43. Einwohnergemeinde Thunstetten,
+
 44. Einwohnergemeinde Untersteckholz,
 45. Einwohnergemeinde Ursenbach,
 46. Einwohnergemeinde Walliswil bei Niederbipp,
@@ -1507,7 +1509,7 @@ a) Verwaltungskreis Oberaargau
 48. Einwohnergemeinde Walterswil (BE),
 49. Einwohnergemeinde Wangen an der Aare,
 50. Einwohnergemeinde Wangenried,
-51. Einwohnergemeinde Wanzwil,
+51. ... [Aufgehoben am 29. 4. 2008]
 52. Einwohnergemeinde Wiedlisbach,
 53. Gemischte Gemeinde Wolfisberg,
 54. Einwohnergemeinde Wynau,
@@ -1610,8 +1612,8 @@ Einwohnergemeinde Bern,
 22. Einwohnergemeinde Ferenbalm,
 23. Einwohnergemeinde Frauenkappelen,
 24. Einwohnergemeinde Freimettigen,
-25. Einwohnergemeinde Gelterfingen,
 
+25. Einwohnergemeinde Gelterfingen,
 26. Einwohnergemeinde Gerzensee,
 27. Einwohnergemeinde Golaten,
 28. Einwohnergemeinde Grafenried,
@@ -1667,7 +1669,7 @@ Einwohnergemeinde Bern,
 77. Einwohnergemeinde Rüeggisberg,
 78. Einwohnergemeinde Rümligen,
 79. Einwohnergemeinde Rüschegg,
-80. Einwohnergemeinde Rüti bei Riggisberg,
+80. ... [Aufgehoben am 5. 8. 2008]
 81. Einwohnergemeinde Schalunen,
 82. Einwohnergemeinde Scheunen,
 83. Einwohnergemeinde Schlosswil,
@@ -1699,7 +1701,7 @@ a) Verwaltungskreis Thun
 4. Einwohnergemeinde Burgistein,
 5. Einwohnergemeinde Eriz,
 6. Einwohnergemeinde Fahrni,
-7. Einwohnergemeinde Forst,
+7. Einwohnergemeinde Forst-Längenbühl, [Fassung vom 5. 8. 2008]
 8. Einwohnergemeinde Gurzelen,
 9. Einwohnergemeinde Heiligenschwendi,
 10. Einwohnergemeinde Heimberg,
@@ -1708,7 +1710,7 @@ a) Verwaltungskreis Thun
 13. Einwohnergemeinde Homberg,
 14. Einwohnergemeinde Horrenbach-Buchen,
 15. Einwohnergemeinde Kienersrüti,
-16. Einwohnergemeinde Längenbühl,
+16. ... [Aufgehoben am 5. 8. 2008]
 17. Einwohnergemeinde Niederstocken,
 18. Einwohnergemeinde Oberhofen am Thunersee,
 19. Einwohnergemeinde Oberlangenegg,
@@ -1733,7 +1735,7 @@ Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der
 anliegenden Gemeinden.
 
 b) Verwaltungskreis Obersimmental-Saanen
-1. Gemischte Gemeinde Boltigen,
+1. Einwohnergemeinde Boltigen, [Fassung vom 5. 5. 2009]
 2. Einwohnergemeinde Gsteig,
 3. Einwohnergemeinde Lauenen,
 4. Einwohnergemeinde Lenk,
@@ -1789,7 +1791,6 @@ Dazu kommt das Gebiet des Brienzersees zwischen den Grenzen der
 anliegenden Gemeinden.
 
 Anhang 3
-
 20.6.1995 G
 BAG 95–116, in Kraft am 1. 1. 1996
 Änderungen
@@ -1836,16 +1837,18 @@ BAG 06–39, in Kraft am 1. 1. 2007
 2009
 8.8.2006 GRB
 BAG 06–98, in Kraft am 1. 1. 2007
+
 8.8.2006 GRB
 BAG 06–99, in Kraft am 1. 1. 2007
 28.11.2006 G
-
 BAG 07–88, in Kraft am 1. 1. 2008
 16.10.2007 GRB
-BAG 07–139, in Kraft am 1. 1. 2008
+BAG 07–139, in Kraft am 1. 1. 2008 bzw. 1. 1. 2009
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
 5.8.2008 GRB
 BAG 08–105, in Kraft am 1. 1. 2009
+5.5.2009 GRB
+BAG 09–43, in Kraft am 1. 7. 2009
