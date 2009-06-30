@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/116622/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/116629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -1397,7 +1397,8 @@ Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la Direction de l’instruction
 publique (OO INS) [RSB 152.221.181]:
-2. Ordonnance du 30 janvier 1985 sur les jardins d’enfants (OJE) [RSB 432.111]:
+2. Ordonnance du 30 janvier 1985 sur les jardins d’enfants (OJE) Titre modifié le 22. 10. 2008, ROB
+08–117; [RSB 432.111]:
 3. Ordonnance du 4 août 1993 sur l’école obligatoire (OEO) Abrogée par O du 28. 5. 2008 sur l’école
 obligatoire (OEO); [RSB 432.211.1]:
 4. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) Abrogée par O du 7. 11.
@@ -1471,8 +1472,7 @@ d’enseignantes selon la
 communication des programmes par
 école (à l’excl. des enseignants et
 des enseignantes spécialisés).
-er
-Les chiffres rapportés au 1 juin pour le 1er août suivant sont déterminants pour le calcul du
+Les chiffres rapportés au 1er juin pour le 1er août suivant sont déterminants pour le calcul du
 volume du pool de direction.
 La formule porte sur 39 semaines d’école par an. L’Office de l’enseignement préscolaire et
 obligatoire, du conseil et de l’orientation fixe le facteur de conversion à appliquer pour calculer le
