@@ -1,51 +1,59 @@
 ---
 jurisdiction: "BE"
 number: "551.332"
-title: "Verordnung über den Einsatz von Bild- und Tonaufzeichnungsgeräten durch die Polizei bei Massenveranstaltungen"
+title: "Verordnung über den Einsatz von Videoüberwachungsgeräten bei Massenveranstaltungen und an öffentlichen Orten"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111535/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/111545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20748"
 format: "pdf"
 ---
 
 551.332
-20 décembre 1989
+29 avril 2009
 
 Ordonnance
-sur l'usage par la Police cantonale d'enregistreurs d'images et de
-sons lors de manifestations de masse
-(Ordonnance sur les enregistrements vidéo) [Teneur du 17. 10. 2007]
+sur l’utilisation d’appareils de vidéosurveillance lors de
+manifestations de masse et dans les lieux publics (Ordonnance sur la
+vidéosurveillance, OVid)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 51, 2e alinéa de la loi du 8 juin 1997 sur la police (LPol) [RSB 551.1],
-sur proposition de la Direction de la police et des affaires militaires, [Préambule selon teneur du 29. 10. 1997]
+vu les articles 51, alinéa 2 et 51f de la loi du 8 juin 1997 sur la police (LPol) [RSB 551.1],
+sur proposition de la Direction de la police et des affaires militaires,
 arrête:
-I. Dispositions générales
-Article premier [Teneur du 29. 10. 1997]
-But
-La présente ordonnance a pour but de protéger les droits fondamentaux des personnes participant à des
-manifestations et à des réunions publiques, en particulier la liberté personnelle, la liberté de réunion et
-d'association, la liberté d'opinion, la liberté d'information ainsi que le droit fondamental à la protection des
-données. Elle règle l'usage légal par la police d'enregistreurs d'images et de sons ainsi que l'utilisation et
-la conservation légales de ces enregistrements.
+1. Dispositions générales
+Art. 1
+Objet
+1 La présente ordonnance règle l’utilisation par la Police cantonale d’enregistreurs d’images et de sons
+
+lors de manifestations ou de réunions publiques au sens de l’article 51, alinéa1 LPol [RSB 551.1], ainsi
+que la production, l’utilisation et la conservation des enregistrements d’images et de sons.
+2 Elle régit conformément à l’article 51f LPol les mesures de vidéosurveillance appliquées dans les lieux
+
+publics et pour protéger les bâtiments publics.
+3 Le Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1] et la surveillance exercée par la
+
+Police cantonale au moyen de l’enregistrement et de la transmission d’images et de sons selon le droit
+fédéral sont réservés.
 Art. 2
-Champ d'application
-1 La présente ordonnance s'applique à la production, à l'utilisation et à la conservation des
+But
+1 La présente ordonnance sert à garantir la sécurité et l’ordre publics en respectant les droits
 
-enregistrements d'images et de sons faits par la Police cantonale [Teneur du 17. 10. 2007] lors de
-manifestations et de réunions publiques.
-2 Si la Police cantonale [Teneur du 17. 10. 2007] traite des enregistrements d'images et de sons dans le
+fondamentaux des personnes lors de manifestations publiques ainsi que dans les lieux et les bâtiments
+publics visés aux articles 51a et 51b, alinéas 1 et 3 LPol, notamment la liberté personnelle, la liberté de
+réunion, d’association, d’information et d’expression ainsi que le droit fondamental à la protection des
+données.
+2 Le recours à la surveillance en vertu des articles 51, alinéa 1, 51a et 51b, alinéas 1 et 3 LPol doit
 
-cadre d'une procédure pénale, le code de procédure pénale est applicable. [Teneur du 29.10.1997]
-II. Engagement d'enregistreurs d'images et de sons
+respecter le principe de proportionnalité.
+2. Enregistrement d’images et de sons lors de manifestations de masse
 Art. 3
 Conditions
-1 La Police cantonale [Teneur du 17. 10. 2007] peut, à l'occasion ou en relation avec des manifestations ou
+1 Lors de manifestations publiques ou dans le contexte de telles manifestations, la Police cantonale peut
 
-des réunions publiques, enregistrer des personnes ou des groupes de personnes sur des supports
-d'images et de sons lorsque des éléments d'information concrets permettent de penser que des actes de
-violence pourraient se produire contre des personnes ou des biens.
-2 Les conditions requises pour les enregistrements d'images et de sons sont remplies, notamment lorsque
+filmer ou photographier des personnes ou des groupes de personnes et enregistrer leurs propos s’il y a de
+sérieuses raisons de présumer que des actes punissables pourraient être commis à l’encontre de
+personnes ou d’objets.
+2 Les conditions requises pour les enregistrements d’images et de sons sont remplies notamment lorsque
 
 a
 
@@ -53,73 +61,280 @@ des incitations à la violence sont proférées avant une manifestation ou une r
 
 b
 
-des actes de violence ont été commis dans le passé à l'occasion de manifestations ou de
+des actes de violence ont été commis dans le passé à l’occasion de manifestations ou de
 réunions similaires;
 
 c
 
-des actes de violence spontanés sont probables en raison des organisateurs, des participants ou
-des participantes, du thème de la manifestation ou de la réunion ou à cause du climat politique
-général ou
+des actes de violence spontanés sont probables compte tenu des organisateurs, des participants
+ou des participantes, du thème de la manifestation ou de la réunion ou vu le climat politique
+général; ou lorsque
 
 d
 
-un public chahuteur est attendu à l'occasion de manifestations sportives, en particulier lors de
-matchs de football ou de hockey sur glace.
+un public susceptible de commettre des actes de vandalisme est attendu à l’occasion de
+manifestations sportives, en particulier lors de matchs de football ou de hockey sur glace.
 
 Art. 4
-Ordre d'engagement
-Le Commandant, son suppléant ou, en cas d'urgence, l'officier de police chargé de l'intervention décide
-de l'engagement d'enregistreurs d'images et de sons.
+Ordre et utilisation
+1 La personne qui exerce la fonction de commandant ou de suppléant ou, en cas d’urgence, un membre
 
-III. Utilisation des enregistrements d'images et de sons
-Art. 5
-Affectation à des buts précis
-Les enregistrements d'images et de sons sur lesquels des personnes isolées sont identifiables ne
-peuvent être utilisés que dans les buts suivants:
+du corps de police à partir de l’échelon 3 ou la personne qui le supplée décide de l’utilisation
+d’enregistreurs d’images et de sons.
+2 Des membres du corps de police en uniforme procèdent aux enregistrements d’images et de sons. Il est
+
+admissible d’utiliser des appareils fixes d’enregistrement d’images sur les lieux de manifestations
+publiques ainsi qu’à l’intérieur et à l’extérieur des stades. Les enregistrements d’images et de sons
+peuvent en outre être effectués depuis des bâtiments publics ou privés et depuis des véhicules ainsi que
+des appareils volants reconnaissables comme moyens d’engagement de la police.
+3 Il n’est pas admissible
+
 a
 
-identification du ou des auteurs en cas d'actes punissables;
+d’enregistrer des images et des sons, qui permettent d’identifier des personnes isolées, depuis
+des appareils volants sans équipage,
 
 b
 
-documentation sur l'intervention policière en vue d'éventuelles procédures pénales ou
-disciplinaires ainsi que de demandes en indemnisation et à titre de réparation morale contre la
+d’appliquer des appareils d’enregistrements d’images et de sons à des objets portés par les
+personnes participant à la manifestation de masse,
+
+c
+
+de diffuser des enregistrements d’images et de sons en dehors du groupe de coordination de
+l’intervention par le biais de moyens usuels de communication.
+
+Art. 5
+Affectation à des buts précis
+Les enregistrements d’images et de sons sur lesquels des personnes isolées sont identifiables ne
+peuvent être utilisés que dans les buts suivants:
+a
+
+identification des auteurs en cas d’actes punissables;
+
+b
+
+documentation sur l’intervention policière en vue d’éventuelles procédures pénales ou
+disciplinaires ainsi que de demandes d’indemnisation et de réparation morale formulées contre la
 police;
 
 c
 
-formation interne des fonctionnaires de police.
+formation interne des agents et agentes de police.
 
 Art. 6
-Exploitation
-L'identification d'individus n'est admissible que si elle est indispensable à la réalisation des buts visés à
-l'article 5, lettres a et b.
+Analyse
+L’identification d'individus n’est admissible que si elle est indispensable à la réalisation des objectifs visés
+à l’article 5, lettres a et b.
 Art. 7
 Destruction
-1 Les enregistrements qui ne sont pas nécessaires à la réalisation des buts visés à l'article 5 doivent être
+1 Les enregistrements qui ne sont pas nécessaires à la réalisation des buts visés à l’article 5 doivent être
 
-détruits au plus tard 30 jours après la manifestation ou la réunion. Chaque destruction d'enregistrement fait
-l'objet d'un procès-verbal.
-2 Les enregistrements qui sont gardés en vue d'une procédure pénale, disciplinaire ou civile (art. 5, lit. a et
+détruits au plus tard 30 jours après la manifestation ou la réunion. Toute destruction d’enregistrement est
+consignée dans un procès-verbal.
+2 Les enregistrements conservés à titre de moyens de preuves en vue d’une procédure pénale,
 
-b ) doivent être détruits au plus tard après l'expiration du délai de prescription applicable. Les
-enregistrements destinés à la formation interne des fonctionnaires de la Police cantonale [Teneur du 17.
-10. 2007] (art. 5 lit. c), sur lesquels des personnes isolées sont identifiables peuvent être gardés au plus
-pendant 10 ans.
-3 Les dispositions régissant les archives publiques sont réservées.
+disciplinaire ou civile au sens de l’article 5, lettres a et b sont détruits au plus tard après l’expiration du
+délai de prescription.
+3 Les enregistrements destinés à la formation interne des agents et agentes de la Police cantonale au
 
-IV. Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 1990.
-Berne, 20 décembre 1989
+sens de l’article 5, lettre c, sur lesquels des personnes isolées sont identifiables, peuvent être conservés
+au plus pendant dix ans. Les visages des personnes qui ne doivent pas être reconnaissables pour les
+besoins de la formation doivent être rendus méconnaissables par des moyens techniques sur les
+enregistrements effectués dès l’entrée en vigueur de la présente ordonnance.
+3. Transmission et enregistrement d’images dans le cadre de la vidéosurveillance dans les lieux
+publics et pour protéger les bâtiments publics
+Art. 8
+Approbation et ordre d’utilisation
+1 Les autorités compétentes demandent l’approbation de la Police cantonale avant d’ordonner la
+
+vidéosurveillance au sens des articles 51a et 51b, alinéas 1 et 3 LPol.
+
+2 La demande doit parvenir par écrit à la Police cantonale. Elle doit notamment indiquer
+
+a
+
+le plan de situation,
+
+b
+
+le but et les motifs de la vidéosurveillance,
+
+c
+
+l’autorité responsable de l’installation et de l’utilisation,
+
+d
+
+les horaires d’utilisation des appareils de vidéosurveillance,
+
+e
+
+la manière dont la vidéosurveillance est signalée, et à quels endroits,
+
+f
+
+le nombre d’appareils de vidéosurveillance ainsi que leur fiche technique,
+
+g
+
+si, outre l’enregistrement, une surveillance en temps réel doit également être effectuée,
+
+h
+
+quels systèmes ou programmes de traitement des données doivent être utilisés et quelles
+mesures doivent être prises en termes de sécurité des données lors de la sauvegarde, de la
+transmission à la Police cantonale et de la destruction des données,
+
+i
+
+quelles mesures plus légères et adéquates en termes de prévention de la criminalité ont été
+prises au préalable sur le lieu à risque.
+
+3 La Police cantonale prononce une décision d’approbation ou de rejet. L’approbation peut être assortie
+
+de conditions.
+4 Si, après l’obtention de l’approbation, l’utilisation de la vidéosurveillance fait l’objet de changements par
+
+rapport aux indications de l’autorité compétente visées à l’alinéa 2, lettres a à h, ces changements doivent
+être annoncés au préalable à la Police cantonale. En cas de changement important, une nouvelle
+approbation est nécessaire.
+5 L’autorité compétente ordonne la vidéosurveillance après avoir obtenu l’approbation de la Police
+
+cantonale. La décision est publiée dans la feuille officielle d’avis avec les indications principales ainsi que
+les voies de droit.
+Art. 9
+Limites de la vidéosurveillance
+1 Le recours à la vidéosurveillance se limite, dans le temps et dans l'espace, à l’utilisation nécessaire pour
+
+atteindre le but recherché.
+2 Le domaine secret des personnes au sens de l’article 179quater du Code pénal suisse du 21 décembre
+
+1937 (CP) [RS 311.0] ne peut pas faire l’objet d’une surveillance.
+Art. 10
+Signalisation
+1 La vidéosurveillance au sens de l’article 51a LPol doit être signalée de manière bien visible au moyen
+
+de pictogrammes assortis d’indications dans les deux langues officielles, sur les voies d’accès principales
+à l’extérieur et à proximité du lieu surveillé, avec mention de la commune compétente.
+2 La vidéosurveillance au sens de l’article 51b, alinéas 1 et 3 LPol est signalée à l’entrée du bâtiment
+
+concerné.
+3 Dans le cadre de la procédure d’approbation, la Police cantonale veille à ce que la vidéosurveillance soit
+
+signalée de manière uniforme.
+Art. 11
+Obligation d’informer
+1 La décision d’approbation de la Police cantonale entrée en force ainsi que les données et les
+
+documents dont il est question à l’article 14, alinéas 2 et 4 peuvent être consultés par le public auprès de
+l’autorité compétente.
+2 Les communes tiennent une liste des appareils de vidéosurveillance installés et de leur emplacement, et
+
+la rendent accessible au public. La Police cantonale tient une liste, accessible au public, pour l’ensemble
+du canton.
+3 L’autorité compétente pour ordonner la vidéosurveillance établit tous les cinq ans un rapport
+
+d’évaluation sur l’efficacité des appareils de vidéosurveillance en service, et le rend accessible au public.
+4 Le rapport d’évaluation contient notamment
+
+a
+
+le nombre d’analyses des enregistrements d’images et leur éventuelle utilisation comme moyen
+de preuve dans une procédure pénale,
+
+b
+
+l’évolution de la criminalité sur le lieu surveillé,
+
+c
+
+les réactions éventuelles de la population,
+
+d
+
+les coûts de la vidéosurveillance.
+
+Art. 12
+Conservation des informations et protection des données
+1 L’autorité compétente pour ordonner la vidéosurveillance désigne un service central chargé de
+
+sauvegarder les enregistrements d’images.
+2 L’autorité compétente prend les mesures organisationnelles et techniques nécessaires pour mettre les
+
+données personnelles à l’abri des personnes non autorisées et pour transmettre de façon sûre les
+données à la Police cantonale. La transmission se fait de manière cryptée.
+3 La Police cantonale définit les mesures à prendre sur la base d’une analyse des risques faite
+
+conformément aux connaissances techniques actuelles ainsi qu’à des normes éprouvées. Elle édicte les
+directives et consignes nécessaires à la mise en oeuvre des mesures en question, et les rend accessibles
+sous une forme appropriée.
+4 Au surplus, les dispositions de la loi du 19 février 1986 sur la protection des données (LCPD) [RSB
+
+152.04] sont applicables.
+
+Art. 13
+Analyse et surveillance en temps réel
+1 La Police cantonale est compétente pour l’analyse des enregistrements d’images.
+2 L’autorité compétente pour ordonner la vidéosurveillance peut surveiller en temps réel la transmission
+
+des images.
+3 En cas de surveillance en temps réel conformément à l’article 51a LPol, les visages des personnes
+
+enregistrées doivent être rendus méconnaissables par des moyens techniques. En cas de situation
+critique, les images peuvent être rendues visibles sans restriction.
+Art. 14
+Contrôle technique et destruction des enregistrements d’images
+1 Le visionnement des enregistrements d’images par l’autorité compétente pour ordonner la
+
+vidéosurveillance n’est admissible qu’à des fins de contrôle technique des enregistreurs d’images, de
+façon ponctuelle et à intervalles espacés.
+2 L’autorité compétente consigne dans un procès-verbal le contrôle technique. Elle relève les noms des
+
+personnes qui y ont participé ainsi que la date, l’étendue et le résultat du contrôle.
+3 L’autorité compétente pour ordonner la vidéosurveillance se charge de détruire les enregistrements
+
+d’images qu’elle a sauvegardés, après les avoir transmis à la Police cantonale. Les enregistrements
+d’images sont détruits de manière automatisée une fois passé le délai prévu à l’article 51e, alinéa 1, 2e
+phrase LPol.
+4 L’autorité compétente consigne dans un procès-verbal la destruction des enregistrements d’images
+
+conformément à l’alinéa 3, 1re phrase. La destruction automatisée des données doit être consignée dans
+un procès-verbal établi par des moyens techniques. Les procès-verbaux contiennent les éléments
+mentionnés à l’alinéa 2, 2e phrase.
+Art. 15
+Coûts et émoluments
+1 L’autorité compétente pour ordonner la vidéosurveillance prend en charge les coûts d’installation et
+
+d’exploitation des enregistreurs et transmetteurs d’images ainsi que les coûts de l’infrastructure
+nécessaire.
+2 Le canton prend en charge les coûts d’analyse des enregistrements d’images.
+3 La décision d’approbation ou de rejet prononcée par la Police cantonale au sens de l’article 8, alinéa 3
+
+est soumise à un émolument conformément aux dispositions de l’ordonnance du 22 février 1995 fixant les
+émoluments de l’administration cantonale (ordonnance sur les émoluments; OEmo) [RSB 154.21].
+4. Dispositions finales
+Art. 16
+Modification d’un acte législatif
+L’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les
+émoluments; OEmo) [RSB 154.21] est modifiée comme suit:
+Art. 17
+Abrogation d’un acte législatif
+L’ordonnance du 20 décembre 1989 sur l’usage par la Police cantonale d’enregistreurs d'images et de
+sons lors de manifestations de masse (ordonnance sur les enregistrements vidéo; RSB 551.332) est
+abrogée.
+Art. 18
+Entrée en vigueur
+1 La présente ordonnance entre en vigueur le 1er juillet 2009, sous réserve de l'alinéa 2.
+2 Les articles 4, alinéas 2 et 3, et 13 entrent en vigueur le 1er octobre 2009. [Introduit le 3. 6. 2009]
+
+Berne, le 29 avril 2009
 Au nom du Conseil-exécutif,
-le président: Augsburger
-Le chancelier: Nuspliger
+la présidente: Egger-Jenzer
+le chancelier: Nuspliger
 Appendice
-20.12.1989 O
-BL 1989/478; en vigueur dès le 1. 1. 1990
-Modifications
-29.10.1997 O
-ROB 97–89; en vigueur dès le 1. 1. 1998
-17.10.2007 O
-ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+29.4.2009 O
+ROB 09–49; en vigueur dès le 1. 7. 2009
+Modification
+3.6.2009 O
+ROB 09–59; en vigueur dès le 1.7.2009
