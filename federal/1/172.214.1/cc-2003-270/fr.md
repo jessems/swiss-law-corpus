@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20090101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org-DDPS)
-du 7 mars 2003 (Etat le 1er janvier 2009)
+du 7 mars 2003 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi fédérale du 21 mars 1997
@@ -149,6 +149,8 @@ c.
 il met en oeuvre les objectifs stratégiques du Conseil fédéral et du chef du
 DDPS, formule les objectifs politiques correspondants et veille à leur application par les groupements et les offices du DDPS;
 
+cbis.6 il assiste le chef du Département dans l’élaboration et la réalisation de la
+politique de sécurité et de défense;
 d.
 
 il assure la gestion stratégique des ressources;
@@ -157,7 +159,7 @@ e.
 
 il veille à recueillir les informations et la documentation, à planifier l’information et à assurer la communication;
 
-f.6
+f.7
 
 il dirige les affaires relevant de la bibliothèque, de la documentation et des
 archives au sein du DDPS et de l’armée;
@@ -167,8 +169,8 @@ g.
 il pourvoit à la législation et à l’application du droit et donne des conseils
 juridiques;
 
-h.7 il est responsable de la gestion de la sécurité au DDPS.
-Art. 5a8
+h.8 il est responsable de la gestion de la sécurité au DDPS.
+Art. 5a9
 
 Direction des bibliothèques de l’administration fédérale
 
@@ -178,7 +180,7 @@ thèques de l’administration fédérale.
 2 Il veille à la collaboration au sein de l’administration fédérale dans le domaine de
 
 la préservation et de la mise à disposition de l’information et de la documentation.
-Art. 69
+Art. 610
 
 Etat-major de la Délégation du Conseil fédéral pour la sécurité
 (EM Délséc)
@@ -188,15 +190,7 @@ Etat-major de la Délégation du Conseil fédéral pour la sécurité
 ment au Secrétariat général du DDPS.
 2 Ses tâches sont réglées par l’ordonnance du 24 octobre 2007 sur l’organisation de
 
-la conduite de la politique de sécurité du Conseil fédéral10.
-Art. 6a11
-
-Protection des informations et des objets
-
-1 La Protection des informations et des objets est l’unité du DDPS qui assure la
-
-gestion de la sécurité au DDPS dans des domaines définis tels que les informations,
-les personnes et les biens.
+la conduite de la politique de sécurité du Conseil fédéral11.
 
 6
 7
@@ -205,6 +199,8 @@ les personnes et les biens.
 10
 11
 
+Introduite par le ch. I de l'O du 24 juin 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 3131).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6405).
 Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
@@ -214,33 +210,38 @@ Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv.
 Nouvelle teneur selon l’art. 14 de l’O du 24 oct. 2007 sur l’organisation de la conduite de
 la politique de sécurité du Conseil fédéral, en vigueur depuis le 1er déc. 2007 (RS 120.71)
 RS 120.71
-Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6405).
 
 3
 
 172.214.1
+Art. 6a12
 
 Chancellerie fédérale et départements fédéraux
 
+Protection des informations et des objets
+
+1 La Protection des informations et des objets est l’unité du DDPS qui assure la
+
+gestion de la sécurité au DDPS dans des domaines définis tels que les informations,
+les personnes et les biens.
 2 Elle accomplit les tâches prévues par l’art. 2 de l’ordonnance du 14 décembre 1998
 
-sur la sécurité militaire12.
+sur la sécurité militaire13.
 3 Elle assume en outre les tâches interdépartementales suivantes:
 
 a.
 
 les tâches prévues par l’art. 20 de l’ordonnance du 4 juillet 2007 concernant
-la protection des informations13;
+la protection des informations14;
 
 b.
 
 les tâches prévues par l’ordonnance du 19 décembre 2001 sur les contrôles
-de sécurité relatifs aux personnes14;
+de sécurité relatifs aux personnes15;
 
 c.
 
-les tâches prévues par l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires15.
+les tâches prévues par l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires16.
 
 4 La Protection des informations et des objets édicte des directives et des lignes
 
@@ -248,49 +249,13 @@ directrices sur la sécurité lors de la manipulation des munitions et des explo
 l’armée ainsi que dans l’administration et dans les exploitations de l’armée.
 5 Elle est subordonnée au Secrétariat général du DDPS.
 
-Section 2
+Section 217
 
-Direction de la politique de sécurité
+...
 
 Art. 7
-1 La Direction de la politique de sécurité est au service du chef du DDPS en tant
 
-qu’état-major pour diriger les affaires essentielles dans les domaines de la défense,
-de la protection de la population et de l’armement.
-2 Pour atteindre cet objectif, elle assume les tâches suivantes:
-
-a.
-
-elle établit, à l’intention de la direction du DDPS, les directives politiques à
-partir des objectifs stratégiques du Conseil fédéral et du chef du DDPS, et
-soutient le chef du DDPS dans la gestion de leur mise en œuvre par les
-groupements et les offices;
-
-b.
-
-elle crée les conditions politiques de la coordination et de l’application des
-mesures civiles et militaires pour la sécurité du pays et la protection de la
-population qui relèvent de la compétence du DDPS.
-
-3 En outre, elle soutient le chef du DDPS en tant que membre du Conseil fédéral
-
-dans les affaires des autres départements relevant de la politique de sécurité.
-
-12
-13
-14
-15
-
-4
-
-RS 513.61
-RS 510.411
-RS 120.4
-RS 732.143.3
-
-Organisation du DDPS
-
-Section 316
+Section 318
 
 Renseignement civil
 
@@ -298,14 +263,37 @@ Art. 8
 
 Direction du Service d’analyse et de prévention
 
-172.214.1
-
 1 La Direction du Service d’analyse et de prévention accomplit des tâches préven-
 
 tives relevant de la protection de l’Etat. Elle garantit le service de renseignement
 intérieur conformément aux dispositions légales et aux prescriptions du département.
 Elle prend les mesures de prévention et d’accompagnement pour atteindre les buts
 suivants:
+
+12
+13
+14
+15
+16
+17
+18
+
+4
+
+Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6405).
+RS 513.61
+RS 510.411
+RS 120.4
+RS 732.143.3
+Abrogée par le ch. I de l'O du 24 juin 2009, avec effet au 1er juillet 2009 (RO 2009 3131).
+Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6401).
+
+Organisation du DDPS
+
+172.214.1
+
 a.
 
 sauvegarder la sécurité intérieure de la Suisse;
@@ -359,18 +347,7 @@ gnement de la Confédération, avec d’autres services de l’administration f�
 avec les cantons.
 3 Elle est subordonnée en tant qu’état-major au chef du département.
 
-16
-
-Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6401).
-
-5
-
-172.214.1
-
 Section 4
-
-Chancellerie fédérale et départements fédéraux
 
 Office de l’auditeur en chef
 
@@ -385,6 +362,12 @@ b.
 
 il crée les conditions générales d’une jurisprudence des tribunaux militaires
 de haute qualité.
+
+5
+
+172.214.1
+
+Chancellerie fédérale et départements fédéraux
 
 2 Pour atteindre ces objectifs, il assume les tâches suivantes:
 
@@ -430,8 +413,6 @@ il assure le développement de l’armée dans la perspective des exigences futu
 
 3 Pour atteindre ces objectifs, il assume les tâches suivantes:
 
-6
-
 a.
 
 il apprécie la situation qui importe pour l’armée;
@@ -456,25 +437,34 @@ f.
 
 il confie des mandats au groupement armasuisse.
 
-Organisation du DDPS
-
 Art. 11
-
-172.214.1
 
 Unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés au Groupement Défense avec les fonctions suivantes:
-a.
+a.19 l’Etat-major de l’armée:
+1. appuie le chef de l’armée dans la conduite du Groupement Défense,
 
-l’Etat-major du chef de l’armée:
-il appuie le chef de l’armée dans la conduite du Groupement Défense;
+19
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 24 juin 2009, en vigueur depuis le 1er juillet 2009
+(RO 2009 3131).
+
+Organisation du DDPS
+
+2.
+
+172.214.1
+
+établit la planification stratégique et militaire globale, la doctrine
+militaire et les bases pour le développement du Groupement Défense et
+de l’armée.
 
 b.
 
-l’Etat-major de planification de l’armée:
-il établit la planification militaire globale, la doctrine militaire et les bases
-pour le développement du Groupement Défense et de l’armée;
+... 20
 
 c.
 
@@ -504,27 +494,14 @@ g.
 la base logistique de l’armée:
 elle assume les tâches transversales des Forces terrestres et des Forces aériennes et appuie celles-ci pour l’instruction et l’engagement;
 
-h.17 la Base d’aide au commandement:
+h.21 la Base d’aide au commandement:
 elle fournit des prestations pour l’ensemble de l’aide au commandement de
 l’armée et pour le soutien technique de la gestion nationale des crises dans
 les domaines des technologies de l’information et de la communication
 (TIC), des infrastructures de conduite, des méthodes de conduite, de la
 conduite de la guerre électronique, de la cryptologie et de la radio d’ambassade; elle fournit également des prestations ordinaires dans le domaine TIC
 au profit de l’administration du DDPS.
-Art. 11a18
-
-17
-18
-
-Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
-Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O
-du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6405).
-
-7
-
-172.214.1
-
-Chancellerie fédérale et départements fédéraux
+Art. 11a22
 
 Section 6
 
@@ -538,13 +515,28 @@ Objectifs et fonctions
 
 directives politiques, le Groupement armasuisse assure un approvisionnement de
 l’armée, du DDPS et des tiers en produits et services dans les domaines des systèmes
-d’armes, des systèmes informatiques, du matériel et des constructions; cet approvisionnement est effectué selon les principes économiques et dans les délais.19
+20
+21
+22
+
+Abrogée par le ch. I de l'O du 24 juin 2009, avec effet au 1er juillet 2009 (RO 2009 3131).
+Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
+Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O
+du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6405).
+
+7
+
+172.214.1
+
+Chancellerie fédérale et départements fédéraux
+
+d’armes, des systèmes informatiques, du matériel et des constructions; cet approvisionnement est effectué selon les principes économiques et dans les délais.23
 2 Pour poursuivre cet objectif, le Groupement armasuisse assume les tâches suivan-
 
-tes:20
-a. 21 il évalue des biens et des services pour le DDPS, l’armée et l’administration
+tes:24
+a. 25 il évalue des biens et des services pour le DDPS, l’armée et l’administration
 fédérale et les acquiert conformément à l’ordonnance du 22 novembre 2006
-sur l’organisation des marchés publics de la Confédération22; il liquide les
+sur l’organisation des marchés publics de la Confédération26; il liquide les
 systèmes, le matériel et les constructions qui ne figurent plus dans l’inventaire militaire;
 b.
 
@@ -561,7 +553,7 @@ d.
 il offre, en tant que centre spécialisé dans le domaine topographique de la
 Confédération, des données de référence géographiques.
 
-Art. 1323
+Art. 1327
 
 Unités administratives subordonnées et leurs fonctions
 
@@ -569,21 +561,24 @@ Sont subordonnés au Groupement armasuisse avec les fonctions suivantes:
 a.
 
 l’Office fédéral pour l’acquisition d’armement:
-il comprend les domaines de compétences Systèmes de conduite et d’exploration, Systèmes terrestres et Systèmes aériens qui assurent, chacun dans le
-domaine technique qui lui est attribué, l’évaluation préliminaire, l’évaluation, l’acquisition, l’introduction ainsi que la mise hors service et font profiter les responsables des systèmes de leurs compétences pour les phases de
-planification, d’utilisation et de mise hors service;
+il comprend les domaines de compétences Systèmes de conduite et
+d’exploration, Systèmes terrestres et Systèmes aériens qui assurent, chacun
+dans le domaine technique qui lui est attribué, l’évaluation préliminaire,
+l’évaluation, l’acquisition, l’introduction ainsi que la mise hors service et
+font profiter les responsables des systèmes de leurs compétences pour les
+phases de planification, d’utilisation et de mise hors service;
 
 b.
 
 le domaine de compétences Achats et coopérations:
 il acquiert les biens et services pour l’ensemble de l’administration fédérale
-dans le domaine technique qui lui est attribué, exploite un centre de compé-
+dans le domaine technique qui lui est attribué, exploite un centre de compétences pour les appels d’offres OMC et examine systématiquement les possibilités de coopérations;
 
-19
-20
-21
-22
 23
+24
+25
+26
+27
 
 8
 
@@ -598,15 +593,14 @@ Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1
 
 Organisation du DDPS
 
-172.214.1
-
-tences pour les appels d’offres OMC et examine systématiquement les possibilités de coopérations;
 c.
+
+172.214.1
 
 le domaine de compétences armasuisse Immobilier:
 il assume le rôle de l’organe chargé des constructions et des immeubles pour
 le portefeuille immobilier du DDPS selon l’ordonnance du 14 décembre
-1998 concernant la gestion de l’immobilier et la logistique de la Confédération24;
+1998 concernant la gestion de l’immobilier et la logistique de la Confédération28;
 
 d.
 
@@ -620,10 +614,10 @@ e.
 l’Office fédéral de topographie (swisstopo):
 il gère la mensuration nationale géodésique, topographique et cartographique, établit les cartes nationales, assume la direction générale et la haute
 surveillance de la mensuration officielle, garantit la réalisation d’un relevé
-géologique du pays et fournit des prestations commerciales dans son domaine de spécialité; il coordonne les besoins de l’administration fédérale
-dans les domaines de la géoinformation et de la géologie nationale en gérant
-un organe de coordination pour chacun d’entre eux, habilité à donner des directives; il accomplit d’autres tâches qui lui sont attribuées par la législation
-sur la géoinformation.
+géologique du pays et fournit des prestations commerciales dans son domaine de spécialité; il coordonne les besoins de l’administration fédérale dans
+les domaines de la géoinformation et de la géologie nationale en gérant un
+organe de coordination pour chacun d’entre eux, habilité à donner des directives; il accomplit d’autres tâches qui lui sont attribuées par la législation sur
+la géoinformation.
 
 Section 7
 
@@ -633,9 +627,6 @@ Art. 14
 1 L’Office fédéral de la protection de la population poursuit les objectifs suivants
 
 conformément aux directives politiques:
-
-24
-
 a.
 
 il contribue, en collaboration avec les cantons et les communes, à la protection globale de la population, de ses moyens d’existence et des biens culturels contre les conséquences de catastrophes, de situations d’urgence et de
@@ -645,25 +636,30 @@ b.
 
 il contribue, avec le concours de ses partenaires, à faire face à de tels événements.
 
+2 Pour ces objectifs, il assume les tâches suivantes:29
+
+a.
+
+28
+
+29
+
+il détermine les menaces et les dangers auxquels sont exposés la population,
+ses moyens d’existence et les biens culturels, développe des stratégies et des
+technologies pour faire face à ces événements et pourvoit à la recherche et
+au développement nécessaires;
+
 [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2,
 2007 2819 5957 annexe 4 ch. II 1. RO 2008 6279 art. 42]. Voir actuellement l’O du
 5 déc. 2008 (RS 172.010.21).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
 
 9
 
 172.214.1
 
 Chancellerie fédérale et départements fédéraux
-
-2 Pour ces objectifs, il assume les tâches suivantes:25
-
-a.
-
-il détermine les menaces et les dangers auxquels sont exposés la population,
-ses moyens d’existence et les biens culturels, développe des stratégies et des
-technologies pour faire face à ces événements et pourvoit à la recherche et
-au développement nécessaires;
 
 b.
 
@@ -680,7 +676,7 @@ d.
 il surveille l’exécution par les cantons des prescriptions fédérales concernant
 la protection civile et appuie ces derniers lors de l’instruction et de l’engagement des organisations de la protection de la population;
 
-e.26 il permet la diffusion des informations lors de situations extraordinaires en
+e.30 il permet la diffusion des informations lors de situations extraordinaires en
 mettant à disposition les infrastructures techniques nécessaires en cas de défaillance des moyens civils ordinaires.
 
 Section 8
@@ -695,11 +691,6 @@ développement diversifié et durable du sport pour la jeunesse, les adultes et 
 aînés.
 
 2 Dans ce cadre, il exerce les fonctions suivantes:
-
-25
-26
-
-10
 
 a.
 
@@ -720,11 +711,6 @@ d.
 
 il fournit des prestations sociales annexes dans son domaine.
 
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
-
-Organisation du DDPS
-
 Chapitre 3
 
 Dispositions finales
@@ -733,16 +719,25 @@ Art. 16
 
 Règlement d’organisation
 
-172.214.1
-
 Le DDPS édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
+
+30
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
+
+Organisation du DDPS
+
 Art. 17
+
+172.214.1
 
 Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de
 
-la défense, de la protection de la population et des sports27 est abrogée.
+la défense, de la protection de la population et des sports31 est abrogée.
 2 La modification du droit actuel figure dans l’annexe.
 
 Art. 18
@@ -751,7 +746,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-27
+31
 
 [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 appendice 2 ch. 1 1453, 2003 237]
 
@@ -765,10 +760,10 @@ Annexe
 (art. 17, al. 2)
 
 Modification du droit en vigueur
-L’annexe de l’OLOGA28 est modifiée comme suit:
+L’annexe de l’OLOGA32 est modifiée comme suit:
 …
 
-28
+32
 
 12
 
